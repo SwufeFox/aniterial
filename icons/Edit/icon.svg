@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="edit-icon" role="img" aria-label="Edit">
+  <style>
+    .edit-icon .pencil { transform-origin: 2.6px 21.5px; animation: edit-write .8s ease-in-out }
+    .edit-icon .mark { transform-origin: 2.6px 21.5px; opacity: 0; animation: edit-ink .8s ease-in-out }
+    .edit-icon .cap { transform-origin: 16.8px 7.2px; animation: edit-bounce .8s ease-in-out }
+    svg.edit-icon:hover .pencil { animation-name: edit-rewrite }
+    svg.edit-icon:hover .mark { animation-name: edit-reink }
+    svg.edit-icon:hover .cap { animation-name: edit-rebound }
+    @keyframes edit-write {
+      0%,100% { transform: none }
+      16% { transform: scale(1.02,.91) }
+      54% { transform: translateX(7px) rotate(-16deg) scale(.79) }
+      68% { transform: translate(5px,-1.4px) rotate(-10deg) scale(.8) }
+      87% { transform: translateX(-.45px) rotate(2deg) scale(1.02,.98) }
+    }
+    @keyframes edit-ink {
+      0%,16% { opacity: 0; transform: scaleX(0) }
+      20% { opacity: 1 }
+      54%,64% { opacity: 1; transform: scaleX(1) }
+      90%,100% { opacity: 0; transform: translateX(7px) scaleX(0) }
+    }
+    @keyframes edit-bounce {
+      0%,17%,100% { transform: none }
+      30% { transform: translate(-.48px,.48px) }
+      61% { transform: translate(.55px,-.55px) }
+      89% { transform: translate(-.25px,.25px) }
+    }
+    @keyframes edit-rewrite {
+      0%,100% { transform: none }
+      16% { transform: scale(1.02,.91) }
+      54% { transform: translateX(7px) rotate(-16deg) scale(.79) }
+      68% { transform: translate(5px,-1.4px) rotate(-10deg) scale(.8) }
+      87% { transform: translateX(-.45px) rotate(2deg) scale(1.02,.98) }
+    }
+    @keyframes edit-reink {
+      0%,16% { opacity: 0; transform: scaleX(0) }
+      20% { opacity: 1 }
+      54%,64% { opacity: 1; transform: scaleX(1) }
+      90%,100% { opacity: 0; transform: translateX(7px) scaleX(0) }
+    }
+    @keyframes edit-rebound {
+      0%,17%,100% { transform: none }
+      30% { transform: translate(-.48px,.48px) }
+      61% { transform: translate(.55px,-.55px) }
+      89% { transform: translate(-.25px,.25px) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .edit-icon .pencil, .edit-icon .mark, .edit-icon .cap { animation: none !important }
+    }
+  </style>
+  <path class="mark" d="M2.6 21.5h7" stroke="#FFC83D" stroke-width="1.45" stroke-linecap="round" opacity="0"/>
+  <g class="pencil" fill="#F58200">
+    <path class="tip" d="M3.24 15.45Q3.36 14.95 3.73 15.32L8.68 20.27Q9.05 20.64 8.55 20.76L3.45 21.97C2.53 22.19 1.81 21.47 2.03 20.55Z"/>
+    <path class="barrel" fill="#FFC83D" d="M4.2 14.23Q3.76 13.79 4.2 13.35L12.29 5.26Q12.61 4.94 12.93 5.26L18.74 11.07Q19.06 11.39 18.74 11.71L10.65 19.8Q10.21 20.24 9.77 19.8Z"/>
+    <path class="cap" d="M13.8 4.35Q13.47 4.02 13.8 3.69L14.45 3.04C15.94 1.55 18.17 1.55 19.66 3.04L20.96 4.34C22.45 5.83 22.45 8.06 20.96 9.55L20.31 10.2Q19.98 10.53 19.65 10.2Z"/>
+  </g>
+</svg>
