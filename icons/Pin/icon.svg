@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="pin" role="img" aria-label="Pin">
+  <style>
+    svg.pin { pointer-events: bounding-box }
+    .pin .drive { transform-origin: 12px 23.8px }
+    .pin .cap { transform-origin: 12px 7.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .pin .drive, .pin .cap { animation-duration: .8s; animation-timing-function: ease-in-out }
+      .pin .drive { animation-name: pin-drive }
+      .pin .cap { animation-name: pin-cap }
+      svg.pin:hover .drive { animation-name: pin-drive-again }
+      svg.pin:hover .cap { animation-name: pin-cap-again }
+    }
+    @keyframes pin-drive {
+      0%, 100% { transform: none }
+      24% { transform: translateY(-1.8px) scale(.96,.99) }
+      42% { transform: translateY(.65px) scale(1.09,.86) }
+      60% { transform: rotate(-4deg) scale(.98,1.02) }
+      77% { transform: rotate(2deg) scale(1.01,.99) }
+    }
+    @keyframes pin-drive-again {
+      0%, 100% { transform: none }
+      24% { transform: translateY(-1.8px) scale(.96,.99) }
+      42% { transform: translateY(.65px) scale(1.09,.86) }
+      60% { transform: rotate(-4deg) scale(.98,1.02) }
+      77% { transform: rotate(2deg) scale(1.01,.99) }
+    }
+    @keyframes pin-cap {
+      0%, 36%, 100% { transform: none }
+      49% { transform: translateY(.8px) scale(1.06,.84) }
+      67% { transform: translateY(-.35px) scale(.98,1.06) }
+      83% { transform: translateY(.15px) }
+    }
+    @keyframes pin-cap-again {
+      0%, 36%, 100% { transform: none }
+      49% { transform: translateY(.8px) scale(1.06,.84) }
+      67% { transform: translateY(-.35px) scale(.98,1.06) }
+      83% { transform: translateY(.15px) }
+    }
+  </style>
+  <g transform="rotate(32 12 12)" fill="#C21853">
+    <g class="drive">
+      <g class="needle">
+        <path d="M10.45 16h3.1l-.4 6.7a1.15 1.15 0 0 1-2.3 0Z"/>
+      </g>
+      <g class="body" fill="#FF496D">
+        <path d="M8.2 5.4h7.6v6.1c2.35 1.15 3.7 2.85 3.7 4.55 0 2.55-3.55 2.95-7.5 2.95s-7.5-.4-7.5-2.95c0-1.7 1.35-3.4 3.7-4.55Z"/>
+      </g>
+      <g class="cap">
+        <rect x="6" y="3" width="12" height="4.4" rx="2.2"/>
+      </g>
+    </g>
+  </g>
+</svg>
