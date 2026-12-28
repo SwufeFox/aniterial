@@ -349,5 +349,6 @@ const gallery = {
   "mi_outbox": [3, "outbox"],
   "mi_drafts": [3, "drafts"],
   "mi_send_and_archive": [3, "send_and_archive"],
-  "mi_schedule_send": [3, "schedule_send"]
+  "mi_schedule_send": [3, "schedule_send"],
+  "mi_cancel_schedule_send": [3, "cancel_schedule_send"]
 }
