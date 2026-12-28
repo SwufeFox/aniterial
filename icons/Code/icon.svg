@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="ani-code" role="img" aria-label="Code">
+  <style>
+    .ani-code .bracket { transform-origin: 5px 12px; }
+    .ani-code .slash { transform-origin: 12px 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ani-code .bracket, .ani-code .slash {
+        animation: code-open 0.8s cubic-bezier(.4,0,.2,1) 1;
+      }
+      .ani-code .slash { animation-name: code-insert; }
+      svg.ani-code:hover .replay { animation-name: code-open; }
+      svg.ani-code:hover .slash.replay { animation-name: code-insert; }
+      .ani-code .replay { animation-name: none; }
+    }
+    @keyframes code-open {
+      0%, 100% { transform: none; }
+      24% { transform: translateX(1.85px) scale(.8,.89); }
+      48% { transform: translateX(-1.15px) scale(1.07,1.08); }
+      70% { transform: translateX(.24px) scale(.97,.96); }
+      86% { transform: translateX(-.09px) scale(1,1.015); }
+    }
+    @keyframes code-insert {
+      0%, 12%, 100% { transform: none; }
+      33% { transform: rotate(15deg) scale(1.12,.24); }
+      57% { transform: rotate(-3deg) scale(.92,1.18); }
+      76% { transform: rotate(2deg) scale(1.04,.94); }
+      90% { transform: rotate(-.5deg) scale(1,1.02); }
+    }
+  </style>
+  <g fill="none" stroke="#7105F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g class="bracket">
+      <g class="bracket replay">
+        <path d="M7 8 3 12 7 16"/>
+      </g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="bracket">
+        <g class="bracket replay">
+          <path d="M7 8 3 12 7 16"/>
+        </g>
+      </g>
+    </g>
+    <g class="slash" stroke="#9067FA" stroke-width="2.7">
+      <g class="slash replay">
+        <path d="M13.5 6 10.5 18"/>
+      </g>
+    </g>
+  </g>
+</svg>
