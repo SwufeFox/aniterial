@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_agenda" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF" role="img" aria-label="View agenda">
+  <style>
+    svg.mi_view_agenda .agenda-first { transform-origin: 12px 11px; }
+    svg.mi_view_agenda .agenda-second { transform-origin: 12px 22px; }
+    @keyframes mi_view_agenda_drop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      12% { transform: translateY(-.78px) scale(.97, 1.04); animation-timing-function: ease-in; }
+      25% { transform: translateY(1.85px) scale(.98, 1.065); animation-timing-function: ease-out; }
+      36% { transform: translateY(3.45px) scale(1.095, .79); }
+      54% { transform: translateY(-.58px) scale(.945, 1.07); }
+      69% { transform: translateY(.6px) scale(1.035, .95); }
+      84% { transform: translateY(-.19px) scale(.99, 1.018); }
+    }
+    @keyframes mi_view_agenda_catch {
+      0%, 25%, 100% { transform: translateY(0) scale(1); }
+      36% { transform: translateY(.22px) scale(1.085, .81); }
+      41% { transform: translateY(.33px) scale(1.105, .77); }
+      59% { transform: translateY(-.72px) scale(.95, 1.075); }
+      74% { transform: translateY(.36px) scale(1.035, .945); }
+      88% { transform: translateY(-.14px) scale(.99, 1.018); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_view_agenda .agenda-first.agenda-load,
+      svg.mi_view_agenda:hover .agenda-first.agenda-replay {
+        animation: mi_view_agenda_drop .8s cubic-bezier(.4, 0, .28, 1) 1;
+      }
+      svg.mi_view_agenda .agenda-second.agenda-load,
+      svg.mi_view_agenda:hover .agenda-second.agenda-replay {
+        animation: mi_view_agenda_catch .8s cubic-bezier(.4, 0, .28, 1) 1;
+      }
+      svg.mi_view_agenda:hover .agenda-load { transform: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="agenda-second agenda-replay">
+    <g class="agenda-second agenda-load">
+      <path fill="#7353DE" d="M2.25 18H21.75V19.6C21.75 21.08 20.83 22 19.35 22H4.65C3.17 22 2.25 21.08 2.25 19.6Z"/>
+      <path d="M4.65 13H19.35C20.83 13 21.75 13.92 21.75 15.4V18.6C21.75 20.08 20.83 21 19.35 21H4.65C3.17 21 2.25 20.08 2.25 18.6V15.4C2.25 13.92 3.17 13 4.65 13Z"/>
+    </g>
+  </g>
+  <g class="agenda-first agenda-replay">
+    <g class="agenda-first agenda-load">
+      <path fill="#7353DE" d="M2.25 7H21.75V8.6C21.75 10.08 20.83 11 19.35 11H4.65C3.17 11 2.25 10.08 2.25 8.6Z"/>
+      <path d="M4.65 2H19.35C20.83 2 21.75 2.92 21.75 4.4V7.6C21.75 9.08 20.83 10 19.35 10H4.65C3.17 10 2.25 9.08 2.25 7.6V4.4C2.25 2.92 3.17 2 4.65 2Z"/>
+    </g>
+  </g>
+</svg>
