@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-face" fill="#001CB9">
+  <style>
+    .mi-face .head, .mi-face .fringe, .mi-face .wink {
+      transform-origin: 12px 12px;
+      animation: mi-face-tilt 800ms ease-in-out 1;
+    }
+    .mi-face .fringe { animation-name: mi-face-sway }
+    .mi-face .wink { transform-origin: 15px 13px; animation-name: mi-face-wink }
+    svg.mi-face:hover .head { animation-name: mi-face-tilt-again }
+    svg.mi-face:hover .fringe { animation-name: mi-face-sway-again }
+    svg.mi-face:hover .wink { animation-name: mi-face-wink-again }
+    @keyframes mi-face-tilt {
+      0%,100% { transform: none }
+      18% { transform: translateY(.65px) scale(1.06,.93) }
+      41% { transform: translateY(-.85px) rotate(-12deg) scale(.97,1.05) }
+      70% { transform: translateY(.22px) rotate(3deg) scale(1.02,.98) }
+    }
+    @keyframes mi-face-tilt-again {
+      0%,100% { transform: none }
+      18% { transform: translateY(.65px) scale(1.06,.93) }
+      41% { transform: translateY(-.85px) rotate(-12deg) scale(.97,1.05) }
+      70% { transform: translateY(.22px) rotate(3deg) scale(1.02,.98) }
+    }
+    @keyframes mi-face-sway {
+      0%,22%,100% { transform: none }
+      43% { transform: rotate(6deg) }
+      76% { transform: rotate(-3deg) }
+    }
+    @keyframes mi-face-sway-again {
+      0%,22%,100% { transform: none }
+      43% { transform: rotate(6deg) }
+      76% { transform: rotate(-3deg) }
+    }
+    @keyframes mi-face-wink {
+      0%,29%,78%,100% { transform: none }
+      41%,53% { transform: scale(1.27,.27) }
+      66% { transform: scale(.96,1.12) }
+    }
+    @keyframes mi-face-wink-again {
+      0%,29%,78%,100% { transform: none }
+      41%,53% { transform: scale(1.27,.27) }
+      66% { transform: scale(.96,1.12) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-face * { animation: none !important }
+    }
+  </style>
+  <g class="head">
+    <circle cx="12" cy="12" r="10"/>
+    <circle cx="12" cy="12" r="8" fill="#10EFDA"/>
+    <g class="fringe">
+      <path d="M3 12.2A9 9 0 0 1 20.7 9.7Q20 9.65 19.3 9.8C15.9 10.45 12.25 9.17 10.12 6.68Q9.84 6.36 9.62 6.8C8.36 9.45 5.94 11.45 3 12.2Z"/>
+    </g>
+    <g class="eyes">
+      <circle cx="9" cy="13" r="1.32"/>
+      <circle class="wink" cx="15" cy="13" r="1.32"/>
+    </g>
+  </g>
+</svg>
