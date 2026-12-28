@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_save_alt" role="img" aria-label="Save">
+  <style>
+    svg.mi_save_alt .msa-arrow,
+    svg.mi_save_alt .msa-tray,
+    svg.mi_save_alt .msa-check {
+      transform-box: view-box;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.3,0,.26,1);
+    }
+    svg.mi_save_alt .msa-arrow { transform-origin: 12px 15.4px; animation-name: msa-drop; }
+    svg.mi_save_alt .msa-tray { transform-origin: 12px 19px; animation-name: msa-catch; }
+    svg.mi_save_alt .msa-check { transform-origin: 12px 10px; animation-name: msa-done; }
+    svg.mi_save_alt:hover .msa-arrow { animation-name: msa-drop-again; }
+    svg.mi_save_alt:hover .msa-tray { animation-name: msa-catch-again; }
+    svg.mi_save_alt:hover .msa-check { animation-name: msa-done-again; }
+
+    @keyframes msa-drop {
+      0%,100% { transform: none; opacity: 1; }
+      13% { transform: translateY(-1.6px) scale(1.04,.95); animation-timing-function: cubic-bezier(.55,0,.87,.58); }
+      32% { transform: translateY(3.6px) scale(.93,1.12); opacity: 1; }
+      40% { transform: translateY(4.5px) scale(1.14,.57); opacity: 1; }
+      47%,71% { transform: translateY(4px) scale(.45,.03); opacity: 0; }
+      77% { transform: translateY(-1.45px) scale(.73,.67); opacity: 0; }
+      90% { transform: translateY(.55px) scale(.97,1.08); opacity: 1; }
+      96% { transform: translateY(-.24px) scale(1.02,.97); }
+    }
+    @keyframes msa-drop-again {
+      0%,100% { transform: none; opacity: 1; }
+      13% { transform: translateY(-1.6px) scale(1.04,.95); animation-timing-function: cubic-bezier(.55,0,.87,.58); }
+      32% { transform: translateY(3.6px) scale(.93,1.12); opacity: 1; }
+      40% { transform: translateY(4.5px) scale(1.14,.57); opacity: 1; }
+      47%,71% { transform: translateY(4px) scale(.45,.03); opacity: 0; }
+      77% { transform: translateY(-1.45px) scale(.73,.67); opacity: 0; }
+      90% { transform: translateY(.55px) scale(.97,1.08); opacity: 1; }
+      96% { transform: translateY(-.24px) scale(1.02,.97); }
+    }
+    @keyframes msa-catch {
+      0%,32%,86%,100% { transform: none; }
+      42% { transform: translateY(1.05px) scale(1.075,.77); }
+      56% { transform: translateY(-.67px) scale(.94,1.13); }
+      69% { transform: translateY(.28px) scale(1.027,.95); }
+      78% { transform: translateY(-.09px) scale(.99,1.02); }
+    }
+    @keyframes msa-catch-again {
+      0%,32%,86%,100% { transform: none; }
+      42% { transform: translateY(1.05px) scale(1.075,.77); }
+      56% { transform: translateY(-.67px) scale(.94,1.13); }
+      69% { transform: translateY(.28px) scale(1.027,.95); }
+      78% { transform: translateY(-.09px) scale(.99,1.02); }
+    }
+    @keyframes msa-done {
+      0%,43% { transform: translateY(6px) scale(.25) rotate(-16deg); opacity: 0; }
+      56% { transform: translateY(-.7px) scale(1.14) rotate(4deg); opacity: 1; }
+      64%,70% { transform: none; opacity: 1; }
+      79%,100% { transform: translateY(-1.3px) scale(.53); opacity: 0; }
+    }
+    @keyframes msa-done-again {
+      0%,43% { transform: translateY(6px) scale(.25) rotate(-16deg); opacity: 0; }
+      56% { transform: translateY(-.7px) scale(1.14) rotate(4deg); opacity: 1; }
+      64%,70% { transform: none; opacity: 1; }
+      79%,100% { transform: translateY(-1.3px) scale(.53); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_save_alt .msa-arrow, svg.mi_save_alt .msa-tray, svg.mi_save_alt .msa-check {
+        animation: none !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g fill="none" stroke="#47B5FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="msa-arrow">
+      <path d="M12 3.2V14.2M7.95 10.15 12 14.2l4.05-4.05"/>
+    </g>
+    <g class="msa-check" opacity="0">
+      <path d="m7.8 9.9 2.85 2.85 5.65-5.65"/>
+    </g>
+  </g>
+  <g class="msa-tray">
+    <path fill="#0799EE" d="M4.1 17.65Q4.35 19 5.8 19h12.4q1.45 0 1.7-1.35v3.1H4.1Z"/>
+    <path fill="#47B5FF" d="M2 13.15a1.25 1.25 0 0 1 2.5 0v5.05q0 1.95 1.95 1.95h11.1q1.95 0 1.95-1.95v-5.05a1.25 1.25 0 0 1 2.5 0v4.95Q22 22 18.1 22H5.9Q2 22 2 18.1Z"/>
+  </g>
+</svg>

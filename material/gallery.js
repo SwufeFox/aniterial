@@ -226,5 +226,6 @@ const gallery = {
   "mi_cloud_off": [2, "cloud_off"],
   "mi_cloud_queue": [2, "cloud_queue"],
   "mi_cloud_circle": [2, "cloud_circle"],
-  "mi_save": [2, "save"]
+  "mi_save": [2, "save"],
+  "mi_save_alt": [2, "save_alt"]
 }
