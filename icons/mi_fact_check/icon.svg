@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_fact_check">
+  <style>
+    svg.mi_fact_check .mifc-panel { transform-origin: 12px 12px; --mifc-action: mifc-recoil }
+    svg.mi_fact_check .mifc-face { transform-origin: 12px 19.4px; --mifc-action: mifc-press }
+    svg.mi_fact_check .mifc-first { transform-origin: 4.4px 7.35px; --mifc-action: mifc-first }
+    svg.mi_fact_check .mifc-second { transform-origin: 4.4px 11.15px; --mifc-action: mifc-second }
+    svg.mi_fact_check .mifc-third { transform-origin: 4.4px 14.95px; --mifc-action: mifc-third }
+    svg.mi_fact_check .mifc-mark { transform-origin: 16.35px 11.15px; --mifc-action: mifc-confirm }
+    svg.mi_fact_check .mifc-replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_fact_check .mifc-load,
+      svg.mi_fact_check:hover .mifc-replay {
+        animation: var(--mifc-action) 0.8s cubic-bezier(.32,0,.22,1) 1;
+      }
+    }
+    @keyframes mifc-first {
+      0%, 29%, 100% { transform: scale(1) }
+      9% { transform: scale(.32,1.08) }
+      20% { transform: scale(1.18,.93) }
+    }
+    @keyframes mifc-second {
+      0%, 9%, 38%, 100% { transform: scale(1) }
+      18% { transform: scale(.32,1.08) }
+      29% { transform: scale(1.18,.93) }
+    }
+    @keyframes mifc-third {
+      0%, 18%, 47%, 100% { transform: scale(1) }
+      27% { transform: scale(.32,1.08) }
+      38% { transform: scale(1.18,.93) }
+    }
+    @keyframes mifc-confirm {
+      0%, 100% { transform: none; opacity: 1; stroke-dashoffset: 0 }
+      14%, 39% { transform: translateY(.6px) rotate(-15deg) scale(.52); opacity: 0; stroke-dashoffset: 11 }
+      48% { transform: rotate(-8deg) scale(.83); opacity: 1; stroke-dashoffset: 7.9 }
+      60% { transform: translateY(-.34px) rotate(4deg) scale(1.19); opacity: 1; stroke-dashoffset: 0 }
+      71% { transform: translateY(.15px) rotate(-2deg) scale(.93,1.02) }
+      84% { transform: translateY(-.07px) rotate(.7deg) scale(1.04) }
+    }
+    @keyframes mifc-recoil {
+      0%, 100% { transform: none }
+      21% { transform: rotate(-1.6deg) scale(.99,1.015) }
+      45% { transform: translateY(-.25px) rotate(.8deg) scale(.98,1.025) }
+      63% { transform: translateY(.52px) scale(1.035,.928) }
+      76% { transform: translateY(-.3px) rotate(-.9deg) scale(.984,1.035) }
+      89% { transform: translateY(.1px) scale(1.009,.989) }
+    }
+    @keyframes mifc-press {
+      0%, 53%, 100% { transform: translateY(0) }
+      66% { transform: translateY(.86px) }
+      80% { transform: translateY(-.26px) }
+      92% { transform: translateY(.09px) }
+    }
+  </style>
+  <g class="mifc-load mifc-panel">
+    <g class="mifc-replay">
+      <rect fill="#079976" x="1.75" y="4.6" width="20.5" height="16.5" rx="4.1"/>
+      <g class="mifc-load mifc-face">
+        <g class="mifc-replay">
+          <rect fill="#22CA91" x="1.75" y="2.9" width="20.5" height="16.5" rx="4.1"/>
+          <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <g class="mifc-load mifc-first">
+              <g class="mifc-replay"><path d="M5.4 7.35h4.2"/></g>
+            </g>
+            <g class="mifc-load mifc-second">
+              <g class="mifc-replay"><path d="M5.4 11.15h4.2"/></g>
+            </g>
+            <g class="mifc-load mifc-third">
+              <g class="mifc-replay"><path d="M5.4 14.95h4.2"/></g>
+            </g>
+            <g class="mifc-load mifc-mark" stroke-width="2.12" stroke-dasharray="11 12">
+              <g class="mifc-replay"><path d="M13.3 11.15 15.22 13.1 19.08 9.1"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
