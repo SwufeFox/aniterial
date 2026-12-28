@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_alarm_off" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    svg.mi_alarm_off .mao-rock {
+      transform-origin: 12px 13.4px;
+      animation: mao-ring .8s ease-in-out both;
+    }
+    svg.mi_alarm_off .mao-rim {
+      transform-origin: 12px 13.4px;
+      animation: mao-stop .8s ease-in-out both;
+    }
+    svg.mi_alarm_off .mao-left {
+      transform-origin: 5.7px 4.1px;
+      --mao-up: 11deg;
+      --mao-down: -10deg;
+      animation: mao-bell .8s ease-in-out both;
+    }
+    svg.mi_alarm_off .mao-right {
+      transform-origin: 18.8px 4.2px;
+      --mao-up: -11deg;
+      --mao-down: 10deg;
+      animation: mao-bell .76s ease-in-out .04s both;
+    }
+    svg.mi_alarm_off .mao-strike {
+      transform-origin: 12px 13.4px;
+      stroke-dasharray: 30 30;
+      animation: mao-mute .8s ease-out both;
+    }
+    svg.mi_alarm_off:hover .mao-rock { animation-name: mao-ring-again }
+    svg.mi_alarm_off:hover .mao-rim { animation-name: mao-stop-again }
+    svg.mi_alarm_off:hover .mao-left,
+    svg.mi_alarm_off:hover .mao-right { animation-name: mao-bell-again }
+    svg.mi_alarm_off:hover .mao-strike { animation-name: mao-mute-again }
+
+    @keyframes mao-ring {
+      0%, 100% { transform: none }
+      8% { transform: translate(-.32px,.12px) rotate(-4.5deg) }
+      17% { transform: translate(.36px,.08px) rotate(4.8deg) }
+      26% { transform: translate(-.34px,.1px) rotate(-4.5deg) }
+      35% { transform: translate(.38px,0) rotate(3.8deg) }
+      44% { transform: translate(.17px,0) rotate(-1.7deg) }
+      57% { transform: translate(.44px,.42px) rotate(1.6deg) }
+      71% { transform: translate(-.11px,-.11px) rotate(-.65deg) }
+      86% { transform: translate(.04px,.05px) rotate(.2deg) }
+    }
+    @keyframes mao-ring-again {
+      0%, 100% { transform: none }
+      8% { transform: translate(-.32px,.12px) rotate(-4.5deg) }
+      17% { transform: translate(.36px,.08px) rotate(4.8deg) }
+      26% { transform: translate(-.34px,.1px) rotate(-4.5deg) }
+      35% { transform: translate(.38px,0) rotate(3.8deg) }
+      44% { transform: translate(.17px,0) rotate(-1.7deg) }
+      57% { transform: translate(.44px,.42px) rotate(1.6deg) }
+      71% { transform: translate(-.11px,-.11px) rotate(-.65deg) }
+      86% { transform: translate(.04px,.05px) rotate(.2deg) }
+    }
+    @keyframes mao-stop {
+      0%, 39%, 100% { transform: none }
+      9%, 27% { transform: scale(1.035,.956) }
+      18% { transform: scale(.975,1.034) }
+      56% { transform: translateY(.35px) scale(1.09,.895) }
+      70% { transform: translateY(-.12px) scale(.954,1.05) }
+      82% { transform: scale(1.018,.982) }
+      92% { transform: scale(.995,1.005) }
+    }
+    @keyframes mao-stop-again {
+      0%, 39%, 100% { transform: none }
+      9%, 27% { transform: scale(1.035,.956) }
+      18% { transform: scale(.975,1.034) }
+      56% { transform: translateY(.35px) scale(1.09,.895) }
+      70% { transform: translateY(-.12px) scale(.954,1.05) }
+      82% { transform: scale(1.018,.982) }
+      92% { transform: scale(.995,1.005) }
+    }
+    @keyframes mao-bell {
+      0%, 93%, 100% { transform: none }
+      5%, 22%, 39% { transform: translateY(-.17px) rotate(var(--mao-up)) }
+      13%, 30%, 47% { transform: translateY(.14px) rotate(var(--mao-down)) }
+      58% { transform: translateY(.49px) rotate(var(--mao-up)) }
+      69% { transform: translateY(-.29px) rotate(var(--mao-down)) }
+      80% { transform: translateY(.11px) rotate(3deg) }
+    }
+    @keyframes mao-bell-again {
+      0%, 93%, 100% { transform: none }
+      5%, 22%, 39% { transform: translateY(-.17px) rotate(var(--mao-up)) }
+      13%, 30%, 47% { transform: translateY(.14px) rotate(var(--mao-down)) }
+      58% { transform: translateY(.49px) rotate(var(--mao-up)) }
+      69% { transform: translateY(-.29px) rotate(var(--mao-down)) }
+      80% { transform: translateY(.11px) rotate(3deg) }
+    }
+    @keyframes mao-mute {
+      0%, 24% { opacity: 0; stroke-dashoffset: 30; transform: none }
+      29% { opacity: 1; stroke-dashoffset: 24.5; transform: none; animation-timing-function: cubic-bezier(.45,0,.5,1) }
+      58% { opacity: 1; stroke-dashoffset: 0; transform: translate(.56px,.56px) }
+      72% { transform: translate(-.2px,-.2px) }
+      85% { transform: translate(.08px,.08px) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mao-mute-again {
+      0%, 24% { opacity: 0; stroke-dashoffset: 30; transform: none }
+      29% { opacity: 1; stroke-dashoffset: 24.5; transform: none; animation-timing-function: cubic-bezier(.45,0,.5,1) }
+      58% { opacity: 1; stroke-dashoffset: 0; transform: translate(.56px,.56px) }
+      72% { transform: translate(-.2px,-.2px) }
+      85% { transform: translate(.08px,.08px) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_alarm_off g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_alarm_off-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mao-strike" stroke="black" stroke-width="4.2">
+        <path d="M2.82 4 20 21.18"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_alarm_off-cut)" stroke="#FF602D">
+    <g class="mao-rock">
+      <g class="mao-rim" stroke-width="2.3">
+        <circle cx="12" cy="13.4" r="7.35"/>
+      </g>
+      <g class="mao-left" stroke-width="2.62">
+        <path d="M4.08 5.35 7.45 2.85"/>
+      </g>
+      <g class="mao-right" stroke-width="2.62">
+        <path d="M16.55 2.85 20.17 5.5"/>
+      </g>
+    </g>
+  </g>
+  <g class="mao-strike" stroke="#E93C0C" stroke-width="2.56">
+    <path d="M2.82 4 20 21.18"/>
+  </g>
+</svg>
