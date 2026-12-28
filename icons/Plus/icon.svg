@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plus-icon" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Add">
+  <style>
+    .plus-icon g {
+      transform-origin: 12px 12px;
+      transform-box: view-box;
+    }
+    @keyframes plus-grow {
+      0%, 100% { transform: scale(1); }
+      22% { transform: scale(1.16, .21); }
+      49% { transform: scale(.9, 1.14); }
+      69% { transform: scale(1.05, .94); }
+      85% { transform: scale(.99, 1.02); }
+    }
+    @keyframes plus-recoil {
+      0%, 22%, 100% { transform: scale(1); }
+      38% { transform: scale(.8, 1.14); }
+      60% { transform: scale(1.11, .91); }
+      80% { transform: scale(.97, 1.03); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .plus-icon .stem, svg.plus-icon:hover .stem-replay {
+        animation: plus-grow 0.8s ease-in-out 1;
+      }
+      .plus-icon .bar, svg.plus-icon:hover .bar-replay {
+        animation: plus-recoil 0.8s ease-in-out 1;
+      }
+      /* Avoid multiplying scales if hover begins during autoplay. */
+      svg.plus-icon:hover .stem, svg.plus-icon:hover .bar {
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="bar"><g class="bar-replay">
+    <rect x="2" y="9.6" width="20" height="4.8" rx="2.4" fill="#F6A01A"/>
+  </g></g>
+  <g class="stem"><g class="stem-replay">
+    <rect x="9.6" y="2" width="4.8" height="20" rx="2.4" fill="#FFCE45"/>
+  </g></g>
+</svg>
