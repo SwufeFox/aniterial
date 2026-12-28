@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="history" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="History">
+  <style>
+    svg.history .dial, svg.history .hands { transform-origin: 14px 12px }
+    svg.history .dial { --motion: historyPulse }
+    svg.history .hands { --motion: historyRewind }
+    svg.history .trail { --motion: historyTrail; transform-origin: 5.25px 12px }
+    svg.history .middle { transform-origin: 4.25px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.history .load, svg.history:hover .replay {
+        animation: var(--motion) .8s ease-in-out 1;
+      }
+    }
+    @keyframes historyPulse {
+      0%, 100% { transform: scale(1) }
+      14% { transform: scale(1.04,.89) }
+      35% { transform: scale(.95,1.065) }
+      66% { transform: scale(1.035,.96) }
+      83% { transform: scale(.99,1.015) }
+    }
+    @keyframes historyRewind {
+      0% { transform: rotate(0deg) }
+      14% { transform: rotate(13deg) }
+      71% { transform: rotate(-375deg) }
+      86% { transform: rotate(-356deg) }
+      100% { transform: rotate(-360deg) }
+    }
+    @keyframes historyTrail {
+      0%, 21%, 100% { transform: scaleX(1) }
+      39% { transform: scaleX(.56) }
+      63% { transform: scaleX(1.15) }
+      83% { transform: scaleX(.94) }
+    }
+  </style>
+  <g fill="#ff9000">
+    <g class="trail replay">
+      <g class="trail load">
+        <rect x="2" y="6.75" width="3.25" height="2" rx="1"/>
+        <rect x="2" y="15.25" width="3.25" height="2" rx="1"/>
+      </g>
+    </g>
+    <g class="trail middle replay">
+      <rect class="trail middle load" x=".75" y="11" width="3.5" height="2" rx="1"/>
+    </g>
+  </g>
+  <g class="dial replay">
+    <g class="dial load">
+      <circle cx="14" cy="12" r="9" fill="#ffbf00"/>
+      <g class="hands replay">
+        <path class="hands load" d="M14 7.4V12l3.5 2.2" fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
