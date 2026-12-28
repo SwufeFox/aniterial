@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_priority_high" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_priority_high .stem,
+    svg.mi_priority_high .stem > g {
+      transform-box: view-box;
+      transform-origin: 12px 15.35px;
+    }
+    svg.mi_priority_high .dot,
+    svg.mi_priority_high .dot > g {
+      transform-box: view-box;
+      transform-origin: 12px 22.15px;
+    }
+    @keyframes mi_priority_high_drop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      13% {
+        transform: translateY(-2px) scale(1.08, .92);
+        animation-timing-function: cubic-bezier(.55, 0, .87, .48);
+      }
+      29% { transform: translateY(1.9px) scale(.93, 1.08); }
+      37% { transform: translateY(3.4px) scale(1.27, .76); }
+      48% { transform: translateY(-.65px) scale(.99, 1.01); }
+      54% { transform: translateY(-1.6px) scale(1.05, .95); }
+      69% { transform: translateY(.58px) scale(1.06, .94); }
+      82% { transform: translateY(-.23px) scale(.98, 1.025); }
+      92% { transform: translateY(.08px) scale(1.01, .99); }
+    }
+    @keyframes mi_priority_high_bounce {
+      0%, 29%, 100% { transform: translateY(0) scale(1); }
+      37% { transform: translateY(.55px) scale(1.24, .8); }
+      41% { transform: translateY(.9px) scale(1.36, .68); }
+      48% { transform: translateY(-.05px) scale(.89, 1.14); }
+      58% {
+        transform: translateY(-1.85px) scale(1.02, .99);
+        animation-timing-function: ease-in;
+      }
+      70% { transform: translateY(.1px) scale(.94, 1.06); }
+      75% { transform: translateY(.21px) scale(1.14, .87); }
+      86% { transform: translateY(-.51px) scale(.97, 1.03); }
+      94% { transform: translateY(.05px) scale(1.03, .97); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_priority_high .stem > g,
+      svg.mi_priority_high:hover > .stem {
+        animation: mi_priority_high_drop .8s ease-out;
+      }
+      svg.mi_priority_high .dot > g,
+      svg.mi_priority_high:hover > .dot {
+        animation: mi_priority_high_bounce .8s ease-out;
+      }
+      svg.mi_priority_high:hover > g > g { transform: none !important; }
+    }
+  </style>
+  <g class="stem">
+    <g>
+      <path fill="#FFC544" d="M12 1.85a2.6 2.6 0 0 1 2.6 2.6v8.3a2.6 2.6 0 0 1-5.2 0v-8.3A2.6 2.6 0 0 1 12 1.85Z"/>
+    </g>
+  </g>
+  <g class="dot">
+    <g>
+      <circle cx="12" cy="19.7" r="2.45" fill="#FF962C"/>
+    </g>
+  </g>
+</svg>
