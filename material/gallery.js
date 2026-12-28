@@ -277,5 +277,6 @@ const gallery = {
   "mi_dashboard": [1, "dashboard"],
   "mi_dashboard_customize": [1, "dashboard_customize"],
   "mi_space_dashboard": [1, "space_dashboard"],
-  "mi_view_quilt": [1, "view_quilt"]
+  "mi_view_quilt": [1, "view_quilt"],
+  "mi_view_compact": [1, "view_compact"]
 }

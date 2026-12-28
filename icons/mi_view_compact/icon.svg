@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_view_compact" width="128" height="128" viewBox="0 0 24 24">
+  <title>View compact</title>
+  <style>
+    svg.mi_view_compact .row {
+      transform-origin: 12px 12px;
+      animation: mvc-pack 680ms cubic-bezier(.35,0,.28,1) var(--lag) both;
+    }
+    svg.mi_view_compact .row use {
+      transform-origin: 0 0;
+      animation: mvc-spring 680ms cubic-bezier(.35,0,.28,1) var(--lag) both;
+    }
+    svg.mi_view_compact:hover .row { animation-name: mvc-pack-again }
+    svg.mi_view_compact:hover .row use { animation-name: mvc-spring-again }
+    @keyframes mvc-pack {
+      0%,100% { transform: scale(1) }
+      12% { transform: scale(1.04,1.055) }
+      34% { transform: scale(.76,.80) }
+      43% { transform: scale(.78,.81) }
+      64% { transform: scale(1.073,1.115) }
+      81% { transform: scale(.978,.96) }
+      92% { transform: scale(1.008,1.012) }
+    }
+    @keyframes mvc-pack-again {
+      0%,100% { transform: scale(1) }
+      12% { transform: scale(1.04,1.055) }
+      34% { transform: scale(.76,.80) }
+      43% { transform: scale(.78,.81) }
+      64% { transform: scale(1.073,1.115) }
+      81% { transform: scale(.978,.96) }
+      92% { transform: scale(1.008,1.012) }
+    }
+    @keyframes mvc-spring {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(.96,1.04) }
+      37% { transform: scale(1.16,.98) }
+      49% { transform: scale(1.035,1.105) }
+      68% { transform: scale(.94,.92) }
+      84% { transform: scale(1.04,1.025) }
+      94% { transform: scale(.99,.985) }
+    }
+    @keyframes mvc-spring-again {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(.96,1.04) }
+      37% { transform: scale(1.16,.98) }
+      49% { transform: scale(1.035,1.105) }
+      68% { transform: scale(.94,.92) }
+      84% { transform: scale(1.04,1.025) }
+      94% { transform: scale(.99,.985) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_view_compact .row, svg.mi_view_compact .row use { animation: none !important }
+    }
+  </style>
+  <defs>
+    <g id="mi_view_compact_tile">
+      <path fill="#FF870A" d="M-2.05.13h4.1v.8c0 .67-.45 1.12-1.12 1.12H-.93c-.67 0-1.12-.45-1.12-1.12Z"/>
+      <rect x="-2.05" y="-2.05" width="4.1" height="3.5" rx="1.1" fill="#FFC544"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="row" style="--lag:0ms">
+    <g transform="translate(3.9 6.6)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(9.3 6.6)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(14.7 6.6)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(20.1 6.6)"><use xlink:href="#mi_view_compact_tile"/></g>
+  </g>
+  <g class="row" style="--lag:60ms">
+    <g transform="translate(3.9 12)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(9.3 12)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(14.7 12)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(20.1 12)"><use xlink:href="#mi_view_compact_tile"/></g>
+  </g>
+  <g class="row" style="--lag:120ms">
+    <g transform="translate(3.9 17.4)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(9.3 17.4)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(14.7 17.4)"><use xlink:href="#mi_view_compact_tile"/></g>
+    <g transform="translate(20.1 17.4)"><use xlink:href="#mi_view_compact_tile"/></g>
+  </g>
+</svg>
