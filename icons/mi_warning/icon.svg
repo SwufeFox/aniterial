@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-warning" role="img" aria-label="Warning">
+  <style>
+    svg.mi-warning .mw-sign { transform-origin: 12px 18.5px }
+    svg.mi-warning .mw-stem { transform-origin: 12px 15.25px }
+    svg.mi-warning .mw-dot { transform-origin: 12px 18px }
+
+    svg.mi-warning .mw-sign.mw-load,
+    svg.mi-warning:hover .mw-sign.mw-replay {
+      animation: mi-warning-rock 0.8s cubic-bezier(.38,0,.23,1);
+    }
+    svg.mi-warning .mw-stem.mw-load,
+    svg.mi-warning:hover .mw-stem.mw-replay {
+      animation: mi-warning-spring 0.8s cubic-bezier(.34,0,.2,1);
+    }
+    svg.mi-warning .mw-dot.mw-load,
+    svg.mi-warning:hover .mw-dot.mw-replay {
+      animation: mi-warning-bounce 0.8s cubic-bezier(.32,0,.24,1);
+    }
+    svg.mi-warning:hover .mw-load { animation-duration: 0s }
+
+    @keyframes mi-warning-rock {
+      0%, 96%, 100% { transform: none }
+      13% { transform: translateY(.36px) rotate(-2.5deg) scale(1.08,.86) }
+      26% { transform: translateY(-.68px) rotate(6deg) scale(.95,1.05) }
+      39% { transform: translateY(.18px) rotate(-7deg) scale(1.03,.96) }
+      52% { transform: translateY(-.2px) rotate(4.5deg) scale(.985,1.02) }
+      65% { transform: translateY(.08px) rotate(-2.5deg) scale(1.01,.985) }
+      80% { transform: translateY(0) rotate(1deg) scale(.997,1.005) }
+    }
+    @keyframes mi-warning-spring {
+      0%, 5%, 94%, 100% { transform: none }
+      16% { transform: translateY(.25px) rotate(-3deg) scale(1.16,.72) }
+      29% { transform: translateY(-.85px) rotate(-5deg) scale(.9,1.21) }
+      39% { transform: translateY(-.48px) rotate(6deg) scale(.97,1.05) }
+      48% { transform: translateY(.26px) rotate(1deg) scale(1.08,.87) }
+      60% { transform: translateY(-.3px) rotate(-3deg) scale(.96,1.075) }
+      72% { transform: translateY(.08px) rotate(1.5deg) scale(1.02,.97) }
+      83% { transform: translateY(-.05px) rotate(-.6deg) scale(.99,1.018) }
+    }
+    @keyframes mi-warning-bounce {
+      0%, 12%, 100% { transform: none }
+      23% { transform: translateY(.48px) scale(1.2,.78) }
+      38% { transform: translateY(-.95px) scale(.9,1.12) }
+      52% { transform: translateY(.62px) scale(1.23,.77) }
+      65% { transform: translateY(-.46px) scale(.95,1.08) }
+      77% { transform: translateY(.19px) scale(1.08,.92) }
+      89% { transform: translateY(-.09px) scale(.985,1.025) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi-warning .mw-load, svg.mi-warning .mw-replay { animation: none !important }
+    }
+  </style>
+  <g class="mw-sign mw-load">
+    <g class="mw-sign mw-replay">
+      <g fill="#FFBF14">
+        <path d="M9.9 3.49a2.4 2.4 0 0 1 4.2 0l8 14.45A2.4 2.4 0 0 1 20 21.5H4a2.4 2.4 0 0 1-2.1-3.56Z"/>
+        <path fill="#EB9300" d="M1.92 20.3A2.4 2.4 0 0 0 4 21.5h16a2.4 2.4 0 0 0 2.08-1.2Q12 17.1 1.92 20.3Z"/>
+      </g>
+      <g fill="#FFF">
+        <g class="mw-stem mw-load">
+          <rect class="mw-stem mw-replay" x="10.5" y="7.75" width="3" height="7.5" rx="1.5"/>
+        </g>
+        <g class="mw-dot mw-load">
+          <circle class="mw-dot mw-replay" cx="12" cy="18" r="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
