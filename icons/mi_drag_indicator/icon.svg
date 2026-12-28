@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_drag_indicator" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    svg.mi_drag_indicator .grip,
+    svg.mi_drag_indicator .dot {
+      transform-origin: 0px 0px;
+      transform-box: view-box;
+    }
+    svg.mi_drag_indicator .dot,
+    svg.mi_drag_indicator:hover .grip {
+      animation: mi_drag_indicator_pull calc(.8s - var(--lag)) cubic-bezier(.42,0,.32,1) var(--lag) both;
+    }
+    @keyframes mi_drag_indicator_pull {
+      0%, 100% { transform: translate(0,0) scale(1); }
+      16% { transform: translate(var(--pinch),var(--lift)) scale(.91,.9); }
+      31% { transform: translate(calc(1.25px + var(--pinch) * .36),calc(var(--lift) * .76)) scale(1.1,.88); }
+      44% { transform: translate(var(--pull),calc(var(--lift) * .45)) scale(.9,1.07); }
+      59% { transform: translate(.15px,0) scale(1.16,.88); }
+      68% { transform: translate(-.97px,calc(var(--lift) * -.33)) scale(.9,1.06); }
+      82% { transform: translate(.39px,calc(var(--lift) * .14)) scale(1.04,.97); }
+      93% { transform: translate(-.1px,0) scale(.985,1.01); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_drag_indicator .dot,
+      svg.mi_drag_indicator:hover .grip { animation: none; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(8.35 4.75)" style="--pinch:.64px;--lift:1.02px;--pull:2.18px;--lag:44ms">
+    <g class="grip">
+      <g class="dot">
+        <circle r="2.75"/>
+        <path fill="#EE2852" d="M2.2-1.65A2.75 2.75 0 0 1-1.65 2.2C.86 3.04 3.04.86 2.2-1.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(15.65 4.75)" style="--pinch:-.64px;--lift:1.02px;--pull:2.18px;--lag:30ms">
+    <g class="grip">
+      <g class="dot">
+        <circle r="2.75"/>
+        <path fill="#EE2852" d="M2.2-1.65A2.75 2.75 0 0 1-1.65 2.2C.86 3.04 3.04.86 2.2-1.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(8.35 12)" style="--pinch:.64px;--lift:0px;--pull:2.58px;--lag:14ms">
+    <g class="grip">
+      <g class="dot">
+        <circle r="2.75"/>
+        <path fill="#EE2852" d="M2.2-1.65A2.75 2.75 0 0 1-1.65 2.2C.86 3.04 3.04.86 2.2-1.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(15.65 12)" style="--pinch:-.64px;--lift:0px;--pull:2.58px;--lag:0ms">
+    <g class="grip">
+      <g class="dot">
+        <circle r="2.75"/>
+        <path fill="#EE2852" d="M2.2-1.65A2.75 2.75 0 0 1-1.65 2.2C.86 3.04 3.04.86 2.2-1.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(8.35 19.25)" style="--pinch:.64px;--lift:-1.02px;--pull:2.18px;--lag:74ms">
+    <g class="grip">
+      <g class="dot">
+        <circle r="2.75"/>
+        <path fill="#EE2852" d="M2.2-1.65A2.75 2.75 0 0 1-1.65 2.2C.86 3.04 3.04.86 2.2-1.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(15.65 19.25)" style="--pinch:-.64px;--lift:-1.02px;--pull:2.18px;--lag:60ms">
+    <g class="grip">
+      <g class="dot">
+        <circle r="2.75"/>
+        <path fill="#EE2852" d="M2.2-1.65A2.75 2.75 0 0 1-1.65 2.2C.86 3.04 3.04.86 2.2-1.65Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
