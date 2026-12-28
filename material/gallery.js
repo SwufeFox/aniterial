@@ -247,5 +247,6 @@ const gallery = {
   "mi_hourglass_empty": [1, "hourglass_empty"],
   "mi_hourglass_full": [1, "hourglass_full"],
   "mi_hourglass_bottom": [1, "hourglass_bottom"],
-  "mi_hourglass_top": [1, "hourglass_top"]
+  "mi_hourglass_top": [1, "hourglass_top"],
+  "mi_hourglass_disabled": [1, "hourglass_disabled"]
 }

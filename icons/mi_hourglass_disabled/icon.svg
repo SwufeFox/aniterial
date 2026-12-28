@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hourglass_disabled" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Hourglass disabled">
+  <style>
+    svg.mi_hourglass_disabled .hgd-turn {
+      --hgd-motion: hgd-interrupt;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_hourglass_disabled .hgd-rim {
+      --hgd-motion: hgd-flex;
+      transform-origin: 12px 3.25px;
+    }
+    svg.mi_hourglass_disabled .hgd-strike {
+      --hgd-motion: hgd-cross;
+      transform-origin: 3.3px 3.3px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_hourglass_disabled .hgd-load,
+      svg.mi_hourglass_disabled:hover .hgd-replay {
+        animation: var(--hgd-motion) .8s cubic-bezier(.35,0,.24,1) both;
+      }
+      svg.mi_hourglass_disabled:hover .hgd-load { animation-duration: 0s }
+    }
+    @keyframes hgd-interrupt {
+      0%, 100% { transform: none }
+      13% { transform: rotate(-11deg) scale(1.03,.94) }
+      36% { transform: rotate(33deg) scale(.9,.89) }
+      51% { transform: rotate(-7deg) scale(1.12,.84) }
+      65% { transform: rotate(3deg) scale(.945,1.055) }
+      79% { transform: rotate(-1.3deg) scale(1.032,.975) }
+      91% { transform: rotate(.45deg) scale(.99,1.01) }
+    }
+    @keyframes hgd-flex {
+      0%, 35%, 100% { transform: none }
+      45% { transform: translateY(-.26px) scale(.96,1.08) }
+      56% { transform: translateY(.45px) scale(1.075,.84) }
+      71% { transform: translateY(-.2px) scale(.97,1.08) }
+      85% { transform: translateY(.08px) scale(1.012,.97) }
+    }
+    @keyframes hgd-cross {
+      0%, 21% { transform: rotate(45deg) scale(0) rotate(-45deg) }
+      27% {
+        transform: rotate(45deg) scale(.055,1.15) rotate(-45deg);
+        animation-timing-function: cubic-bezier(.44,0,.16,1);
+      }
+      50% { transform: rotate(45deg) scale(1.04,.91) rotate(-45deg) }
+      62% { transform: rotate(45deg) scale(.965,1.1) rotate(-45deg) }
+      76% { transform: rotate(45deg) scale(1.013,.965) rotate(-45deg) }
+      88% { transform: rotate(45deg) scale(.996,1.012) rotate(-45deg) }
+      100% { transform: rotate(45deg) scale(1) rotate(-45deg) }
+    }
+  </style>
+  <defs>
+    <mask id="mi-hourglass-disabled-clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="hgd-strike hgd-replay">
+        <g class="hgd-strike hgd-load">
+          <path d="M3.3 3.3 20.7 20.7" stroke="black" stroke-width="4.2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi-hourglass-disabled-clearance)" fill="#FF602D">
+    <g class="hgd-turn hgd-replay">
+      <g class="hgd-turn hgd-load">
+        <path d="M5.5 3.25H7.95V5.85
+          C7.95 7.92 9.16 8.98 10.46 10.09
+          C11.13 10.66 11.48 11.24 11.48 12
+          S11.13 13.34 10.46 13.91
+          C9.16 15.02 7.95 16.08 7.95 18.15
+          V20.75H5.5V18.15
+          C5.5 15.29 6.93 13.8 8.5 12.47
+          Q9.04 12 8.5 11.53
+          C6.93 10.2 5.5 8.71 5.5 5.85Z
+          M18.5 3.25H16.05V5.85
+          C16.05 7.92 14.84 8.98 13.54 10.09
+          C12.87 10.66 12.52 11.24 12.52 12
+          S12.87 13.34 13.54 13.91
+          C14.84 15.02 16.05 16.08 16.05 18.15
+          V20.75H18.5V18.15
+          C18.5 15.29 17.07 13.8 15.5 12.47
+          Q14.96 12 15.5 11.53
+          C17.07 10.2 18.5 8.71 18.5 5.85Z"/>
+        <g class="hgd-rim hgd-replay">
+          <g class="hgd-rim hgd-load">
+            <rect x="4.75" y="1.9" width="14.5" height="2.7" rx="1.35"/>
+          </g>
+        </g>
+        <g transform="rotate(180 12 12)">
+          <g class="hgd-rim hgd-replay">
+            <g class="hgd-rim hgd-load">
+              <rect x="4.75" y="1.9" width="14.5" height="2.7" rx="1.35"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="hgd-strike hgd-replay">
+    <g class="hgd-strike hgd-load">
+      <path d="M3.3 3.3 20.7 20.7" stroke="#E94A09" stroke-width="2.55" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
