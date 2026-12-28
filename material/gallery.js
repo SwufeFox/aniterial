@@ -185,6 +185,7 @@ const gallery = {
   "mi_upload": [2, "upload"],
   "mi_volume_down": [4, "volume_down"],
   "mi_volume_mute": [4, "volume_mute"],
+  "mi_volume_off": [4, "volume_off"],
   "mi_volume_up": [4, "volume_up"],
   "mi_warning": [6, "warning"]
 }
