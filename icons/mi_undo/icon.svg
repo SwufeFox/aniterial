@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-undo" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Undo">
+  <style>
+    .mi-undo .undo-arc,
+    .mi-undo .undo-turn,
+    .mi-undo .undo-tip {
+      transform-box: view-box;
+      transform-origin: 12.12px 16.5px;
+      animation: mi-undo-arc 0.8s cubic-bezier(.37,0,.3,1) 1;
+    }
+    .mi-undo .undo-turn { animation-name: mi-undo-turn }
+    .mi-undo .undo-tip {
+      transform-origin: 4.5px 14.7px;
+      animation-name: mi-undo-tip;
+    }
+    svg.mi-undo:hover .undo-arc { animation-name: mi-undo-replay-arc }
+    svg.mi-undo:hover .undo-turn { animation-name: mi-undo-replay-turn }
+    svg.mi-undo:hover .undo-tip { animation-name: mi-undo-replay-tip }
+
+    @keyframes mi-undo-turn {
+      0%,100% { transform: rotate(0deg) }
+      23% { transform: rotate(32deg); animation-timing-function: cubic-bezier(.56,0,.28,1) }
+      48% { transform: rotate(-12deg) }
+      66% { transform: rotate(5deg) }
+      82% { transform: rotate(-1.6deg) }
+    }
+    @keyframes mi-undo-arc {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      27% { transform: rotate(19deg) scale(.96,1.06) }
+      54% { transform: rotate(-11deg) scale(1.03,.92) }
+      72% { transform: rotate(4deg) scale(.99,1.03) }
+      87% { transform: rotate(-1deg) scale(1.005,.99) }
+    }
+    @keyframes mi-undo-tip {
+      0%,100% { transform: scale(1) }
+      22% { transform: scale(1.08,.9) }
+      39% { transform: scale(.91,1.16) }
+      50% { transform: scale(1.1,.84) }
+      66% { transform: scale(.95,1.07) }
+      82% { transform: scale(1.02,.97) }
+    }
+
+    @keyframes mi-undo-replay-turn {
+      0%,100% { transform: rotate(0deg) }
+      23% { transform: rotate(32deg); animation-timing-function: cubic-bezier(.56,0,.28,1) }
+      48% { transform: rotate(-12deg) }
+      66% { transform: rotate(5deg) }
+      82% { transform: rotate(-1.6deg) }
+    }
+    @keyframes mi-undo-replay-arc {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      27% { transform: rotate(19deg) scale(.96,1.06) }
+      54% { transform: rotate(-11deg) scale(1.03,.92) }
+      72% { transform: rotate(4deg) scale(.99,1.03) }
+      87% { transform: rotate(-1deg) scale(1.005,.99) }
+    }
+    @keyframes mi-undo-replay-tip {
+      0%,100% { transform: scale(1) }
+      22% { transform: scale(1.08,.9) }
+      39% { transform: scale(.91,1.16) }
+      50% { transform: scale(1.1,.84) }
+      66% { transform: scale(.95,1.07) }
+      82% { transform: scale(1.02,.97) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-undo .undo-arc, .mi-undo .undo-turn, .mi-undo .undo-tip {
+        animation: none !important;
+      }
+    }
+  </style>
+  <g class="undo-arc">
+    <path d="M20.5 15.92 A8.4 8.4 0 0 0 4.26 13.55" fill="none" stroke="#FF9D43" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g class="undo-turn">
+    <g class="undo-tip">
+      <path fill="#FF602B" d="M1.75 11.36
+        A1.2 1.2 0 0 1 3.8 10.51
+        L8.88 15.59
+        A1.2 1.2 0 0 1 8.03 17.64
+        H3.05
+        C2.33 17.64 1.75 17.06 1.75 16.34Z"/>
+    </g>
+  </g>
+</svg>
