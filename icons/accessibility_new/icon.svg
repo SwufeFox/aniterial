@@ -1,63 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" fill="#00DFC2">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="an-accessibility-new" fill="#49B5FF">
   <style>
-    .anew-person, .anew-arm, .anew-head { animation: anew-rise 800ms ease-in-out both }
-    .anew-person { transform-origin: 12px 21px }
-    .anew-arm { transform-origin: 10px 7.8px; animation-name: anew-open }
-    .anew-head { transform-origin: 12px 4px; animation-name: anew-bob }
-    svg:hover .anew-person { animation-name: anew-rise-again }
-    svg:hover .anew-arm { animation-name: anew-open-again }
-    svg:hover .anew-head { animation-name: anew-bob-again }
-    @keyframes anew-rise {
-      0%,100% { transform: none }
-      19% { transform: scale(1.07,.86) }
-      46% { transform: scale(.97,1.065) }
-      72% { transform: scale(1.02,.97) }
+    .an-accessibility-new .figure { --move: aan-rise; transform-origin: 12px 22px }
+    .an-accessibility-new .left { --move: aan-reach; --dip: -43deg; --up: 15deg; --back: -5deg; transform-origin: 9px 9.5px }
+    .an-accessibility-new .right { --move: aan-reach; --dip: 43deg; --up: -15deg; --back: 5deg; transform-origin: 15px 9.5px }
+    .an-accessibility-new .head { --move: aan-nod; transform-origin: 12px 4.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .an-accessibility-new .motion { animation: var(--move) .8s cubic-bezier(.35,0,.25,1) }
+      svg.an-accessibility-new:hover .replay { animation: var(--move) .8s cubic-bezier(.35,0,.25,1) }
+      svg.an-accessibility-new:hover .motion { animation-delay: -.8s }
     }
-    @keyframes anew-rise-again {
+    @keyframes aan-rise {
       0%,100% { transform: none }
-      19% { transform: scale(1.07,.86) }
-      46% { transform: scale(.97,1.065) }
-      72% { transform: scale(1.02,.97) }
+      19% { transform: scale(1.06,.87) }
+      45% { transform: scale(.97,1.055) }
+      67% { transform: scale(1.02,.965) }
+      83% { transform: scale(.99,1.012) }
     }
-    @keyframes anew-open {
+    @keyframes aan-reach {
       0%,100% { transform: none }
-      22% { transform: rotate(-38deg) }
-      53% { transform: rotate(29deg) }
-      78% { transform: rotate(-6deg) }
+      21% { transform: rotate(var(--dip)) }
+      49% { transform: rotate(var(--up)) scaleX(1.06) }
+      70% { transform: rotate(var(--back)) }
+      87% { transform: rotate(calc(var(--up) * .12)) scaleX(1.01) }
     }
-    @keyframes anew-open-again {
-      0%,100% { transform: none }
-      22% { transform: rotate(-38deg) }
-      53% { transform: rotate(29deg) }
-      78% { transform: rotate(-6deg) }
-    }
-    @keyframes anew-bob {
+    @keyframes aan-nod {
       0%,12%,100% { transform: none }
-      29% { transform: translateY(.45px) scale(1.04,.94) }
-      58% { transform: translateY(-.32px) }
-      82% { transform: translateY(.18px) }
-    }
-    @keyframes anew-bob-again {
-      0%,12%,100% { transform: none }
-      29% { transform: translateY(.45px) scale(1.04,.94) }
-      58% { transform: translateY(-.32px) }
-      82% { transform: translateY(.18px) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .anew-person, .anew-arm, .anew-head { animation: none !important }
+      29% { transform: translateY(.35px) scale(1.06,.94) }
+      55% { transform: translateY(-.5px) scale(.98,1.03) }
+      75% { transform: translateY(.22px) }
+      90% { transform: translateY(-.08px) }
     }
   </style>
-  <g class="anew-person">
-    <g fill="#073EF0">
-      <path d="M9.1 13.7H14.9V20a1 1 0 0 1-2 0v-4.6q0-.2-.2-.2h-1.4q-.2 0-.2.2V20a1 1 0 0 1-2 0Z"/>
+  <g class="figure replay"><g class="figure motion">
+    <path fill="#1086FA" d="M9.2 13.5H14.8Q14.95 14.5 15.35 15.3L17.55 19.8A1.6 1.6 0 0 1 14.65 21.2L12.45 16.65Q12 15.75 11.55 16.65L9.35 21.2A1.6 1.6 0 0 1 6.45 19.8L8.65 15.3Q9.05 14.5 9.2 13.5Z"/>
+    <g>
+      <g class="left replay"><rect class="left motion" x="2.5" y="8" width="8" height="3" rx="1.5"/></g>
+      <g class="right replay"><rect class="right motion" x="13.5" y="8" width="8" height="3" rx="1.5"/></g>
+      <path d="M9 8H15A1.5 1.5 0 0 1 15.6 10.875C14.8 11.22 14.7 12.2 14.85 13.95Q12 15.6 9.15 13.95C9.3 12.2 9.2 11.22 8.4 10.875A1.5 1.5 0 0 1 9 8Z"/>
     </g>
-    <g stroke="#00DFC2" stroke-width="2.1" stroke-linecap="round" fill="none">
-      <path class="anew-arm" d="M4.5 7Q7.1 7.6 10 7.75"/>
-      <g transform="translate(24 0) scale(-1 1)">
-        <path class="anew-arm" d="M4.5 7Q7.1 7.6 10 7.75"/>
-      </g>
-    </g>
-    <path d="M9.1 7.7Q9.1 6.64 10 6.7Q12 6.81 14 6.7Q14.9 6.64 14.9 7.7V13.9H9.1Z"/>
-    <circle class="anew-head" cx="12" cy="3.9" r="1.96"/>
-  </g>
+    <g class="head replay"><circle class="head motion" cx="12" cy="4.5" r="2.55"/></g>
+  </g></g>
 </svg>
