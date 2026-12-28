@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="monitor" width="128" height="128" viewBox="0 0 24 24" fill="#0ba6fa" role="img" aria-label="Monitor">
+  <style>
+    @keyframes monitorWake {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.65px) scale(1.055,.86) }
+      39% { transform: translateY(-.55px) scale(.96,1.08) }
+      58% { transform: translateY(.2px) scale(1.02,.965) }
+      78% { transform: scale(.995,1.012) }
+    }
+    @keyframes monitorBlink {
+      0%, 12%, 100% { transform: none }
+      23%, 29% { transform: translateY(.5px) scaleY(.14) }
+      48% { transform: translateY(-.3px) scaleY(1.19) }
+      66% { transform: translateY(.12px) scaleY(.93) }
+      82% { transform: scaleY(1.025) }
+    }
+    .monitor .display { transform-origin: 12px 18px }
+    .monitor .eyes { transform-origin: 12px 10px }
+    @media (prefers-reduced-motion: no-preference) {
+      .monitor .load.display, svg.monitor:hover .replay.display {
+        animation: monitorWake .8s ease-in-out;
+      }
+      .monitor .load.eyes, svg.monitor:hover .replay.eyes {
+        animation: monitorBlink .8s ease-in-out;
+      }
+      svg.monitor:hover .load { transform: none !important }
+    }
+  </style>
+  <g class="stand">
+    <rect x="10.25" y="16" width="3.5" height="5" rx="1.75"/>
+    <rect x="7" y="19.25" width="10" height="2.5" rx="1.25"/>
+  </g>
+  <g class="load display">
+    <g class="replay display">
+      <rect x="2" y="2.25" width="20" height="15.75" rx="4.5"/>
+      <rect x="4.25" y="4.75" width="15.5" height="10.5" rx="2.25" fill="white"/>
+      <g class="load eyes" fill="#003bea">
+        <g class="replay eyes">
+          <rect x="8.4" y="8" width="2.2" height="4" rx="1.1"/>
+          <rect x="13.4" y="8" width="2.2" height="4" rx="1.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
