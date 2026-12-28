@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_comfortable" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_view_comfortable .mvc-top {
+      transform-origin: 12px 7.25px;
+      --mvc-motion: mvc-open-top;
+    }
+    svg.mi_view_comfortable .mvc-square {
+      transform-origin: 5.25px 16.75px;
+      --mvc-motion: mvc-open-square;
+    }
+    svg.mi_view_comfortable .mvc-wide {
+      transform-origin: 16.75px 16.75px;
+      --mvc-motion: mvc-open-wide;
+    }
+    svg.mi_view_comfortable .mvc-load {
+      transform-origin: inherit;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_view_comfortable .mvc-load,
+      svg.mi_view_comfortable:hover .mvc-replay {
+        animation: var(--mvc-motion) .8s cubic-bezier(.34,0,.22,1) both;
+      }
+      svg.mi_view_comfortable:hover .mvc-load {
+        animation-duration: 0s;
+      }
+      svg.mi_view_comfortable rect {
+        animation: mvc-soften .8s ease-in-out;
+      }
+      svg.mi_view_comfortable:hover rect {
+        animation-name: mvc-soften, mvc-soften-again;
+      }
+    }
+    @keyframes mvc-open-top {
+      0%, 100% { transform: translateY(0) scale(1); }
+      12% { transform: translateY(.4px) scale(.97,1.07); }
+      35% { transform: translateY(-2.15px) scale(1.055,.79); }
+      46% { transform: translateY(-1.85px) scale(1.015,.92); }
+      64% { transform: translateY(.43px) scale(.985,1.06); }
+      79% { transform: translateY(-.26px) scale(1.01,.965); }
+      91% { transform: translateY(.08px) scale(.998,1.01); }
+    }
+    @keyframes mvc-open-square {
+      0%, 5%, 100% { transform: translate(0,0) scale(1); }
+      16% { transform: translate(.38px,-.25px) scale(1.04,1.05); }
+      39% { transform: translate(-1.38px,2.2px) scale(.81,.88); }
+      50% { transform: translate(-1.05px,1.86px) scale(.92,.96); }
+      68% { transform: translate(.35px,-.4px) scale(1.08,1.035); }
+      82% { transform: translate(-.19px,.28px) scale(.95,.98); }
+      93% { transform: translate(.06px,-.05px) scale(1.012,1); }
+    }
+    @keyframes mvc-open-wide {
+      0%, 9%, 100% { transform: translate(0,0) scale(1); }
+      20% { transform: translate(-.38px,-.31px) scale(1.045,1.02); }
+      44% { transform: translate(1.45px,2.05px) scale(.83,.87); }
+      54% { transform: translate(1.08px,1.78px) scale(.925,.97); }
+      72% { transform: translate(-.41px,-.35px) scale(1.055,1.04); }
+      85% { transform: translate(.23px,.21px) scale(.97,.98); }
+      94% { transform: translate(-.05px,-.06px) scale(1.01,1.01); }
+    }
+    @keyframes mvc-soften {
+      0%, 100% { rx: 2.2px; }
+      15%, 68% { rx: 1.9px; }
+      40%, 49% { rx: 3.35px; }
+      83% { rx: 2.45px; }
+    }
+    @keyframes mvc-soften-again {
+      0%, 100% { rx: 2.2px; }
+      15%, 68% { rx: 1.9px; }
+      40%, 49% { rx: 3.35px; }
+      83% { rx: 2.45px; }
+    }
+  </style>
+  <g class="mvc-replay mvc-top">
+    <g class="mvc-load">
+      <rect x="1.5" y="4.15" width="21" height="6.85" rx="2.2" fill="#FF8800"/>
+      <rect x="1.5" y="3.5" width="21" height="6.85" rx="2.2" fill="#FFC544"/>
+    </g>
+  </g>
+  <g class="mvc-replay mvc-square">
+    <g class="mvc-load">
+      <rect x="1.5" y="13.65" width="7.5" height="6.85" rx="2.2" fill="#FF8800"/>
+      <rect x="1.5" y="13" width="7.5" height="6.85" rx="2.2" fill="#FFC544"/>
+    </g>
+  </g>
+  <g class="mvc-replay mvc-wide">
+    <g class="mvc-load">
+      <rect x="11" y="13.65" width="11.5" height="6.85" rx="2.2" fill="#FF8800"/>
+      <rect x="11" y="13" width="11.5" height="6.85" rx="2.2" fill="#FFC544"/>
+    </g>
+  </g>
+</svg>

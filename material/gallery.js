@@ -279,5 +279,6 @@ const gallery = {
   "mi_space_dashboard": [1, "space_dashboard"],
   "mi_view_quilt": [1, "view_quilt"],
   "mi_view_compact": [1, "view_compact"],
-  "mi_view_timeline": [1, "view_timeline"]
+  "mi_view_timeline": [1, "view_timeline"],
+  "mi_view_comfortable": [1, "view_comfortable", "view_comfy"]
 }
