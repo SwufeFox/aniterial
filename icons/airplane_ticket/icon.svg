@@ -1,41 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128" class="airplane-ticket">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="airplane-ticket">
   <style>
-    .airplane-ticket .pass { transform-origin:12px 12px; animation:ticket-recoil 800ms ease-in-out }
-    .airplane-ticket .jet { transform-origin:13px 12px; animation:ticket-takeoff 800ms ease-in-out }
-    svg.airplane-ticket:hover .pass { animation-name:ticket-recoil-replay }
-    svg.airplane-ticket:hover .jet { animation-name:ticket-takeoff-replay }
-    @keyframes ticket-takeoff {
-      0%,100% { transform:none }
-      23% { transform:translate(-1.8px,1px) rotate(11deg) scale(.9,1.06) }
-      54% { transform:translate(1.95px,-1.85px) rotate(-13deg) scale(1.08,.97) }
-      80% { transform:translate(-.35px,.3px) rotate(3deg) }
+    .airplane-ticket .pass { transform-origin: 12px 12px; --motion: ticketBounce }
+    .airplane-ticket .jet { transform-origin: 10px 12px; --motion: ticketFly }
+    .airplane-ticket .stub { transform-origin: 17px 12px; --motion: ticketFlex }
+    .airplane-ticket .load, svg.airplane-ticket:hover .replay {
+      animation: var(--motion) 0.8s cubic-bezier(.4,0,.25,1) both;
     }
-    @keyframes ticket-takeoff-replay {
-      0%,100% { transform:none }
-      23% { transform:translate(-1.8px,1px) rotate(11deg) scale(.9,1.06) }
-      54% { transform:translate(1.95px,-1.85px) rotate(-13deg) scale(1.08,.97) }
-      80% { transform:translate(-.35px,.3px) rotate(3deg) }
+    svg.airplane-ticket:hover .load { animation-play-state: paused; animation-delay: -0.8s }
+    @keyframes ticketBounce {
+      0%,100% { transform: none }
+      16% { transform: translateY(.7px) scale(1.045,.88) rotate(2deg) }
+      39% { transform: translateY(-1px) scale(.97,1.11) rotate(-5deg) }
+      62% { transform: translateY(.32px) scale(1.02,.95) rotate(2deg) }
+      81% { transform: translateY(-.12px) rotate(-.8deg) }
     }
-    @keyframes ticket-recoil {
-      0%,28%,100% { transform:none }
-      49% { transform:translate(-.38px,.5px) rotate(4deg) scale(1.04,.92) }
-      69% { transform:translate(.1px,-.25px) rotate(-2deg) scale(.98,1.04) }
-      86% { transform:rotate(.6deg) scale(1.01,.99) }
+    @keyframes ticketFly {
+      0%,100% { transform: none }
+      15% { transform: translate(-.9px,.55px) rotate(6deg) scale(.93) }
+      42% { transform: translate(12px,-10px); animation-timing-function: step-end }
+      43% { transform: translate(-12px,10px) }
+      72% { transform: translate(.8px,-.55px) scale(1.05) }
+      86% { transform: translate(-.25px,.18px) scale(.98) }
     }
-    @keyframes ticket-recoil-replay {
-      0%,28%,100% { transform:none }
-      49% { transform:translate(-.38px,.5px) rotate(4deg) scale(1.04,.92) }
-      69% { transform:translate(.1px,-.25px) rotate(-2deg) scale(.98,1.04) }
-      86% { transform:rotate(.6deg) scale(1.01,.99) }
+    @keyframes ticketFlex {
+      0%,24%,100% { transform: none }
+      47% { transform: skewY(13deg) scaleX(.85) }
+      68% { transform: skewY(-8deg) scaleX(1.07) }
+      85% { transform: skewY(3deg) scaleX(.97) }
     }
-    @media (prefers-reduced-motion:reduce) {
-      .airplane-ticket g { animation:none !important }
+    @media (prefers-reduced-motion: reduce) {
+      .airplane-ticket .load, svg.airplane-ticket:hover .replay { animation: none }
     }
   </style>
-  <g class="pass" fill="#05369D">
-    <path d="M4 4H20A2 2 0 0 1 22 6V18A2 2 0 0 1 20 20H4A2 2 0 0 1 2 18V14A2 2 0 0 0 2 10V6A2 2 0 0 1 4 4Z"/>
-  </g>
-  <g class="jet" fill="#00F3CB">
-    <path d="M7.55 13.4C7.24 12.84 7.9 12.29 8.39 12.66L9.45 13.48 11.86 12.84 9.91 9.6C9.4 8.74 10.47 7.94 11.16 8.58L14.8 12.04 17.21 11.4A1 1 0 0 1 17.73 13.33L9.35 15.55Q8.88 15.68 8.62 15.25Z"/>
+  <defs>
+    <path id="airplane-ticket-face" d="M17 6H4a2.5 2.5 0 0 0-2.5 2.5V10a2 2 0 0 1 0 4v1.5A2.5 2.5 0 0 0 4 18h13Z"/>
+    <clipPath id="airplane-ticket-window"><use href="#airplane-ticket-face"/></clipPath>
+  </defs>
+  <g class="pass load">
+    <g class="pass replay">
+      <g class="stub load">
+        <g class="stub replay">
+          <path fill="#0759DF" d="M16.8 6H20a2.5 2.5 0 0 1 2.5 2.5V10a2 2 0 0 0 0 4v1.5A2.5 2.5 0 0 1 20 18h-3.2Z"/>
+        </g>
+      </g>
+      <use href="#airplane-ticket-face" fill="#299EFF"/>
+      <g clip-path="url(#airplane-ticket-window)">
+        <g class="jet load">
+          <g class="jet replay">
+            <path fill="white" d="M12.8 8.32c.8-.63 1.61-.61 1.96-.12.36.5.17 1.26-.61 1.88l-1.6 1.28-.42 3.68c-.1.89-1.25 1-1.45.11l-.41-1.92-2.03 1.54-.47 1.16c-.24.6-1.1.53-1.23-.11l-.21-1.07-.99-.57c-.59-.34-.29-1.26.39-1.17l1.42.19 1.62-1.33-2.42-.9c-.88-.33-.51-1.55.48-1.44l4.08.43Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
   </g>
 </svg>
