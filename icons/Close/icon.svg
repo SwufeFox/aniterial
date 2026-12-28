@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="aniterial-close" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Close">
+  <style>
+    svg.aniterial-close { pointer-events: bounding-box }
+    .aniterial-close .arm, .aniterial-close .replay {
+      transform-origin: 12px 12px;
+      transform-box: view-box;
+    }
+    .aniterial-close .arm, svg.aniterial-close:hover .replay {
+      animation: var(--close-motion) 0.8s cubic-bezier(.38,0,.2,1) 1;
+    }
+    @keyframes close-front {
+      0%, 90%, 100% { transform: rotate(0deg) scale(1) }
+      28% { transform: rotate(45deg) scale(.46,1.18) }
+      54% { transform: rotate(-7deg) scale(1.07,.91) }
+      72% { transform: rotate(2deg) scale(.97,1.03) }
+    }
+    @keyframes close-back {
+      0%, 9%, 100% { transform: rotate(0deg) scale(1) }
+      36% { transform: rotate(-45deg) scale(.46,1.18) }
+      63% { transform: rotate(7deg) scale(1.07,.91) }
+      81% { transform: rotate(-2deg) scale(.97,1.03) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .aniterial-close .arm, svg.aniterial-close:hover .replay { animation: none }
+    }
+  </style>
+  <g transform="rotate(45 12 12)" style="--close-motion: close-back">
+    <g class="replay">
+      <rect class="arm" x="0" y="9.7" width="24" height="4.6" rx="2.3" fill="#d51456"/>
+    </g>
+  </g>
+  <g transform="rotate(-45 12 12)" style="--close-motion: close-front">
+    <g class="replay">
+      <rect class="arm" x="0" y="9.7" width="24" height="4.6" rx="2.3" fill="#ff496b"/>
+    </g>
+  </g>
+</svg>
