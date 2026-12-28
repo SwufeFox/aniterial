@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_drafts" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    svg.mi_drafts .drafts-motion {
+      transform-box: view-box;
+      transform-origin: 12px 10.25px;
+      animation: var(--drafts-action) .8s cubic-bezier(.36,0,.24,1);
+    }
+    svg.mi_drafts:hover .drafts-motion {
+      animation-name: var(--drafts-action), var(--drafts-action);
+    }
+    svg.mi_drafts .drafts-body { --drafts-action: drafts-bounce; }
+    svg.mi_drafts .drafts-pocket { --drafts-action: drafts-squash; }
+    svg.mi_drafts .drafts-lip { --drafts-action: drafts-follow; }
+    svg.mi_drafts .drafts-flap { --drafts-action: drafts-open; }
+    svg.mi_drafts .drafts-inside { --drafts-action: drafts-reveal; }
+
+    @keyframes drafts-bounce {
+      0%, 100% { transform: translateY(0) scaleX(1); }
+      24% { transform: translateY(1.35px) scaleX(1.066); }
+      46% { transform: translateY(-.44px) scaleX(.957); }
+      65% { transform: translateY(.4px) scaleX(1.027); }
+      82% { transform: translateY(-.12px) scaleX(.99); }
+    }
+    @keyframes drafts-squash {
+      0%, 9%, 100% { transform: scaleY(1); }
+      27% { transform: scaleY(.866); }
+      49% { transform: scaleY(1.078); }
+      68% { transform: scaleY(.946); }
+      85% { transform: scaleY(1.016); }
+    }
+    @keyframes drafts-follow {
+      0%, 15%, 100% { transform: scaleY(1); }
+      30% { transform: scaleY(.938); }
+      54% { transform: scaleY(1.118); }
+      73% { transform: scaleY(.962); }
+      90% { transform: scaleY(1.013); }
+    }
+    @keyframes drafts-open {
+      0%, 100% { transform: scaleY(1); }
+      10% { transform: scaleY(.035); animation-timing-function: ease-out; }
+      20% { transform: scaleY(-.59); animation-timing-function: ease-in; }
+      31% { transform: scaleY(.035); animation-timing-function: ease-out; }
+      49% { transform: scaleY(1.113); }
+      66% { transform: scaleY(.91); }
+      82% { transform: scaleY(1.034); }
+      93% { transform: scaleY(.988); }
+    }
+    @keyframes drafts-reveal {
+      0%, 9%, 32%, 100% { opacity: 1; }
+      11%, 30% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_drafts .drafts-motion, svg.mi_drafts:hover .drafts-motion { animation: none; }
+    }
+  </style>
+  <g class="drafts-body drafts-motion">
+    <g class="drafts-pocket drafts-motion">
+      <path d="M1.7 10.25H22.3V17.97C22.3 20.4 20.93 21.75 18.46 21.75H5.54C3.07 21.75 1.7 20.4 1.7 17.97Z"/>
+      <path fill="#fff" d="M3.56 10.25H20.44L19.5 14.2 12 18.2 4.5 14.2Z"/>
+      <path fill="#00966F" d="M1.7 11.62C1.7 10.34 3.13 9.79 4.42 10.54L10.62 14.28C11.54 14.84 12.46 14.84 13.38 14.28L19.58 10.54C20.87 9.79 22.3 10.34 22.3 11.62L21.18 15.64 12 19.06 2.82 15.64Z"/>
+      <g class="drafts-lip drafts-motion">
+        <path d="M1.7 12.05C1.7 11.19 2.43 10.85 3.23 11.32L10.18 15.42C11.33 16.1 12.67 16.1 13.82 15.42L20.77 11.32C21.57 10.85 22.3 11.19 22.3 12.05V17.2L20.6 19.28 12 19.95 3.4 19.28 1.7 17.2Z"/>
+      </g>
+    </g>
+    <g class="drafts-flap drafts-motion">
+      <path d="M1.7 10.32C1.7 9.04 2.22 8.18 3.31 7.39L9.91 2.79C11.2 1.88 12.8 1.88 14.09 2.79L20.69 7.39C21.78 8.18 22.3 9.04 22.3 10.32Z"/>
+      <g class="drafts-inside drafts-motion">
+        <path fill="#fff" d="M3.56 10.32C3.56 9.83 3.84 9.47 4.39 9.09L10.68 4.7C11.54 4.11 12.46 4.11 13.32 4.7L19.61 9.09C20.16 9.47 20.44 9.83 20.44 10.32L17.2 11.25H6.8Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
