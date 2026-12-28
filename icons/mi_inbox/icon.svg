@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_inbox" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Inbox">
+  <style>
+    svg.mi_inbox .inbox-tray,
+    svg.mi_inbox .inbox-mail,
+    svg.mi_inbox .inbox-lip {
+      transform-box: view-box;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.33,0,.26,1);
+      animation-iteration-count: 1;
+    }
+    svg.mi_inbox .inbox-tray {
+      transform-origin: 12px 21.8px;
+      animation-name: mi_inbox_catch;
+    }
+    svg.mi_inbox .inbox-mail {
+      transform-origin: 12px 10px;
+      animation-name: mi_inbox_drop;
+    }
+    svg.mi_inbox .inbox-lip {
+      transform-origin: 12px 19.9px;
+      animation-name: mi_inbox_open;
+    }
+    svg.mi_inbox:hover .inbox-tray { animation-name: mi_inbox_catch_again }
+    svg.mi_inbox:hover .inbox-mail { animation-name: mi_inbox_drop_again }
+    svg.mi_inbox:hover .inbox-lip { animation-name: mi_inbox_open_again }
+
+    @keyframes mi_inbox_catch {
+      0%, 100% { transform: none }
+      10% { transform: scale(1.047,.91) }
+      25% { transform: translateY(-.38px) scale(.97,1.035) }
+      40% { transform: translateY(-.15px) scale(1.02,1.01) }
+      54% { transform: translateY(.62px) scale(1.105,.835) }
+      69% { transform: translateY(-.3px) scale(.956,1.042) }
+      82% { transform: translateY(.08px) scale(1.024,.967) }
+      92% { transform: scale(.993,1.01) }
+    }
+    @keyframes mi_inbox_drop {
+      0%, 7% { opacity: 0; transform: translate(-1.5px,-6.7px) rotate(-17deg) scale(.4) }
+      19% { opacity: 1; transform: translate(-.6px,-3.9px) rotate(-10deg) scale(1.04) }
+      32% { opacity: 1; transform: translate(.26px,-1.8px) rotate(6deg) scale(1.12); animation-timing-function: cubic-bezier(.45,0,.75,.52) }
+      47% { opacity: 1; transform: translateY(3.1px) rotate(-2deg) scale(.99,1.09); animation-timing-function: linear }
+      56% { opacity: 1; transform: translateY(8.52px) scale(.79,.48) }
+      59%, 100% { opacity: 0; transform: translateY(8.52px) scale(.79,.48) }
+    }
+    @keyframes mi_inbox_open {
+      0%, 100% { transform: none }
+      11% { transform: scaleY(1.17) }
+      29% { transform: scaleY(.75) }
+      43% { transform: scaleY(.9) }
+      57% { transform: scaleY(.645) }
+      71% { transform: scaleY(1.2) }
+      84% { transform: scaleY(.936) }
+      94% { transform: scaleY(1.022) }
+    }
+
+    @keyframes mi_inbox_catch_again {
+      0%, 100% { transform: none }
+      10% { transform: scale(1.047,.91) }
+      25% { transform: translateY(-.38px) scale(.97,1.035) }
+      40% { transform: translateY(-.15px) scale(1.02,1.01) }
+      54% { transform: translateY(.62px) scale(1.105,.835) }
+      69% { transform: translateY(-.3px) scale(.956,1.042) }
+      82% { transform: translateY(.08px) scale(1.024,.967) }
+      92% { transform: scale(.993,1.01) }
+    }
+    @keyframes mi_inbox_drop_again {
+      0%, 7% { opacity: 0; transform: translate(-1.5px,-6.7px) rotate(-17deg) scale(.4) }
+      19% { opacity: 1; transform: translate(-.6px,-3.9px) rotate(-10deg) scale(1.04) }
+      32% { opacity: 1; transform: translate(.26px,-1.8px) rotate(6deg) scale(1.12); animation-timing-function: cubic-bezier(.45,0,.75,.52) }
+      47% { opacity: 1; transform: translateY(3.1px) rotate(-2deg) scale(.99,1.09); animation-timing-function: linear }
+      56% { opacity: 1; transform: translateY(8.52px) scale(.79,.48) }
+      59%, 100% { opacity: 0; transform: translateY(8.52px) scale(.79,.48) }
+    }
+    @keyframes mi_inbox_open_again {
+      0%, 100% { transform: none }
+      11% { transform: scaleY(1.17) }
+      29% { transform: scaleY(.75) }
+      43% { transform: scaleY(.9) }
+      57% { transform: scaleY(.645) }
+      71% { transform: scaleY(1.2) }
+      84% { transform: scaleY(.936) }
+      94% { transform: scaleY(1.022) }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_inbox .inbox-tray,
+      svg.mi_inbox .inbox-mail,
+      svg.mi_inbox .inbox-lip { animation: none !important }
+    }
+  </style>
+  <g class="inbox-tray" fill="#22CA91">
+    <path fill="#0BA87F" d="M2.2 15.6H21.8V17.75C21.8 20.23 20.23 21.8 17.75 21.8H6.25C3.77 21.8 2.2 20.23 2.2 17.75Z"/>
+    <path d="M6.25 2.2H17.75C20.23 2.2 21.8 3.77 21.8 6.25V17.04C21.8 19.5 20.23 21.06 17.75 21.06H6.25C3.77 21.06 2.2 19.5 2.2 17.04V6.25C2.2 3.77 3.77 2.2 6.25 2.2Z"/>
+    <rect x="4.12" y="4.12" width="15.76" height="14.15" rx="2.33" fill="#FFF"/>
+    <g class="inbox-mail" opacity="0">
+      <rect x="8.4" y="7.6" width="7.2" height="4.8" rx="1.25" fill="#FFC545"/>
+      <path d="M9.52 8.93 12 10.6 14.48 8.93" fill="none" stroke="#FFF" stroke-width=".86" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="inbox-lip">
+      <path d="M3.4 12.4H7.48C8.12 12.4 8.58 12.77 8.85 13.37C9.43 14.7 10.49 15.57 12 15.57C13.51 15.57 14.57 14.7 15.15 13.37C15.42 12.77 15.88 12.4 16.52 12.4H20.6V17.45Q20.6 19.9 18.15 19.9H5.85Q3.4 19.9 3.4 17.45Z"/>
+    </g>
+  </g>
+</svg>
