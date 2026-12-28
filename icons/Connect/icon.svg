@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="connect" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Connect">
+  <style>
+    #connect .plug { transform-origin:12px 14px; --dir:-1 }
+    #connect .socket { transform-origin:12px 10px; --dir:1 }
+    #connect .spark { transform-origin:6px 6px; opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      #connect .plug, #connect .socket { animation:connectJoin .8s ease-in-out }
+      #connect .spark { animation:connectFlash .8s ease-out }
+      svg#connect:hover .plug, svg#connect:hover .socket { animation-name:connectJoin,connectReplay }
+      svg#connect:hover .spark { animation-name:connectFlash,connectGlint }
+    }
+    @keyframes connectJoin {
+      0%,100% { transform:none }
+      15% { transform:translateY(calc(-.85px * var(--dir))) scale(1.05,.94) }
+      36% { transform:translateY(calc(2.15px * var(--dir))) scale(.96,1.06) }
+      43% { transform:translateY(calc(2px * var(--dir))) scale(1.1,.87) }
+      58% { transform:translateY(calc(2px * var(--dir))) }
+      80% { transform:translateY(calc(-.42px * var(--dir))) scale(.98,1.04) }
+    }
+    @keyframes connectReplay {
+      0%,100% { transform:none }
+      15% { transform:translateY(calc(-.85px * var(--dir))) scale(1.05,.94) }
+      36% { transform:translateY(calc(2.15px * var(--dir))) scale(.96,1.06) }
+      43% { transform:translateY(calc(2px * var(--dir))) scale(1.1,.87) }
+      58% { transform:translateY(calc(2px * var(--dir))) }
+      80% { transform:translateY(calc(-.42px * var(--dir))) scale(.98,1.04) }
+    }
+    @keyframes connectFlash {
+      0%,37% { opacity:0; transform:rotate(-25deg) scale(0) }
+      50% { opacity:1; transform:scale(1.18) }
+      62% { opacity:1; transform:scale(.88) }
+      81%,100% { opacity:0; transform:rotate(25deg) scale(0) }
+    }
+    @keyframes connectGlint {
+      0%,37% { opacity:0; transform:rotate(-25deg) scale(0) }
+      50% { opacity:1; transform:scale(1.18) }
+      62% { opacity:1; transform:scale(.88) }
+      81%,100% { opacity:0; transform:rotate(25deg) scale(0) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(45 12 12)" fill="#2da3ff" stroke-linecap="round">
+    <g class="plug">
+      <path stroke="#005ace" stroke-width="2.2" d="M12 20v4.2"/>
+      <path stroke="#2da3ff" stroke-width="2" d="M10.2 15v-3M13.8 15v-3"/>
+      <path d="M8.25 14h7.5a1 1 0 0 1 1 1v3.5a2.75 2.75 0 0 1-2.75 2.75h-4a2.75 2.75 0 0 1-2.75-2.75V15a1 1 0 0 1 1-1Z"/>
+    </g>
+    <g class="socket">
+      <path stroke="#005ace" stroke-width="2.2" d="M12 4V-.2"/>
+      <rect x="7.25" y="2.75" width="9.5" height="7.25" rx="2.75"/>
+      <path stroke="#005ace" stroke-width="1.5" d="M10.2 6.5v1.7M13.8 6.5v1.7"/>
+    </g>
+  </g>
+  <path class="spark" fill="#ffc544" d="M5.65 3.8Q6 2.8 6.35 3.8C6.8 5 7 5.2 8.2 5.65Q9.2 6 8.2 6.35C7 6.8 6.8 7 6.35 8.2Q6 9.2 5.65 8.2C5.2 7 5 6.8 3.8 6.35Q2.8 6 3.8 5.65C5 5.2 5.2 5 5.65 3.8Z"/>
+</svg>
