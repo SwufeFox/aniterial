@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_view_carousel" role="img" aria-label="View carousel">
+  <style>
+    svg.mi_view_carousel > .previous {
+      transform-origin: 4px 12px;
+      --slide: mi_view_carousel_wrap;
+    }
+    svg.mi_view_carousel > .selected {
+      transform-origin: 12px 12px;
+      --slide: mi_view_carousel_yield;
+    }
+    svg.mi_view_carousel > .next {
+      transform-origin: 20px 12px;
+      --slide: mi_view_carousel_focus;
+    }
+    svg.mi_view_carousel > g > g { transform-origin: inherit }
+    svg.mi_view_carousel > g,
+    svg.mi_view_carousel:hover > g > g {
+      animation: var(--slide) .8s cubic-bezier(.42,0,.36,1);
+    }
+    @keyframes mi_view_carousel_wrap {
+      0%, 100% { transform: translateX(0) scale(1) }
+      10% { transform: translateX(.4px) scale(1.04,.93) }
+      26% { transform: translateX(-2.9px) scale(0,.6) }
+      26.1% { transform: translateX(18.9px) scale(0,.6) }
+      49% { transform: translateX(15.8px) scale(1.04,.95) }
+      56% { transform: translateX(16.15px) scale(.97,1.04) }
+      69% { transform: translateX(18.9px) scale(0,.6) }
+      69.1% { transform: translateX(-2.9px) scale(0,.6) }
+      87% { transform: translateX(.34px) scale(1.04,.94) }
+      95% { transform: translateX(-.12px) scale(.98,1.03) }
+    }
+    @keyframes mi_view_carousel_yield {
+      0%, 100% { transform: translateX(0) scale(1); fill: #977AFF }
+      12% { transform: translateX(.65px) scale(1.05,.92); fill: #977AFF }
+      42% { transform: translateX(-8.45px) scale(.38,.74); fill: #7044E4 }
+      53% { transform: translateX(-8px) scale(.4,.69); fill: #7044E4 }
+      82% { transform: translateX(.54px) scale(1.04,.93); fill: #977AFF }
+      91% { transform: translateX(-.16px) scale(.98,1.04); fill: #977AFF }
+    }
+    @keyframes mi_view_carousel_focus {
+      0%, 100% { transform: translateX(0) scale(1); fill: #7044E4 }
+      14% { transform: translateX(.78px) scale(.87,1.06); fill: #7044E4 }
+      44% { transform: translateX(-8.45px) scale(2.57,1.54); fill: #977AFF }
+      53% { transform: translateX(-8px) scale(2.5,1.45); fill: #977AFF }
+      81% { transform: translateX(.88px) scale(.91,1.09); fill: #7044E4 }
+      91% { transform: translateX(-.18px) scale(1.05,.95); fill: #7044E4 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_view_carousel > g,
+      svg.mi_view_carousel:hover > g > g { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="previous" fill="#7044E4">
+    <g><rect x="2" y="7" width="4" height="10" rx="1.45" ry="1.6"/></g>
+  </g>
+  <g class="selected" fill="#977AFF">
+    <g><rect x="7" y="4.75" width="10" height="14.5" rx="2.45" ry="2.35"/></g>
+  </g>
+  <g class="next" fill="#7044E4">
+    <g><rect x="18" y="7" width="4" height="10" rx="1.45" ry="1.6"/></g>
+  </g>
+</svg>
