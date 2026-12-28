@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="columns" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Columns">
+  <style>
+    .columns .middle { transform-origin: 12px 12px; --motion: columns-expand }
+    .columns .left { transform-origin: 4.25px 12px; --out: -0.8px; --in: 0.25px }
+    .columns .right { transform-origin: 19.75px 12px; --out: 0.8px; --in: -0.25px }
+    .columns g { transform-box: view-box }
+    .columns g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.columns > g, svg.columns:hover > g > g {
+        animation: var(--motion, columns-shift) 0.8s cubic-bezier(.35,0,.25,1) 1;
+      }
+    }
+    @keyframes columns-expand {
+      0%, 100% { transform: none }
+      14% { transform: scale(.85,1.06) }
+      40% { transform: scale(1.39,.91) }
+      68% { transform: scale(.91,1.04) }
+      85% { transform: scale(1.03,.99) }
+    }
+    @keyframes columns-shift {
+      0%, 14%, 100% { transform: none }
+      46% { transform: translateX(var(--out)) scale(.76,1.06) }
+      74% { transform: translateX(var(--in)) scale(1.06,.96) }
+      89% { transform: scale(.98,1.01) }
+    }
+  </style>
+  <g class="left" fill="#A17BFF">
+    <g><rect x="1.5" y="3" width="5.5" height="18" rx="2.65"/></g>
+  </g>
+  <g class="middle" fill="#5931F5">
+    <g><rect x="8" y="3" width="8" height="18" rx="2.75"/></g>
+  </g>
+  <g class="right" fill="#A17BFF">
+    <g><rect x="17" y="3" width="5.5" height="18" rx="2.65"/></g>
+  </g>
+</svg>
