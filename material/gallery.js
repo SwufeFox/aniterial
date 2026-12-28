@@ -169,6 +169,7 @@ const gallery = {
   "mi_play_circle_fill": [4, "play_circle_fill", "play_circle_filled"],
   "mi_play_circle_outline": [4, "play_circle_outline"],
   "mi_public": [3, "public"],
+  "mi_queue_music": [4, "queue_music"],
   "mi_record_voice_over": [3, "record_voice_over"],
   "mi_redo": [1, "redo"],
   "mi_remove_circle": [1, "remove_circle"],

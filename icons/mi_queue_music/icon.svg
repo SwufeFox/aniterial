@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_queue_music" width="128" height="128" viewBox="0 0 24 24" fill="#47B5FF">
+  <style>
+    .mi_queue_music .mqm-first  { --mqm-motion: mqm-first;  transform-origin: 2.95px 6.25px; }
+    .mi_queue_music .mqm-second { --mqm-motion: mqm-second; transform-origin: 2.95px 10.95px; }
+    .mi_queue_music .mqm-third  { --mqm-motion: mqm-third;  transform-origin: 2.95px 15.65px; }
+    .mi_queue_music .mqm-note   { --mqm-motion: mqm-note;   transform-origin: 15.55px 16.25px; }
+    .mi_queue_music .mqm-stem   { --mqm-motion: mqm-stem;   transform-origin: 17.6px 16.25px; }
+    .mi_queue_music .mqm-glint  { --mqm-motion: mqm-glint;  transform-origin: 15.55px 16.25px; }
+
+    .mi_queue_music .mqm-play > g { transform-origin: inherit; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_queue_music .mqm-play,
+      svg.mi_queue_music:hover .mqm-play > g {
+        animation: var(--mqm-motion) 0.8s cubic-bezier(.35, 0, .25, 1) both;
+      }
+      svg.mi_queue_music:hover .mqm-play { transform: none !important; }
+    }
+
+    @keyframes mqm-first {
+      0%, 51%, 100% { transform: none; }
+      9%  { transform: translate(-.34px, -.2px) scale(.79, 1.15); }
+      20% { transform: translate(.33px, .17px) scale(1.065, .88); }
+      31% { transform: translate(-.12px, -.09px) scale(.93, 1.06); }
+      41% { transform: scale(1.022, .98); }
+    }
+    @keyframes mqm-second {
+      0%, 10%, 61%, 100% { transform: none; }
+      19% { transform: translate(-.34px, -.2px) scale(.79, 1.15); }
+      30% { transform: translate(.33px, .17px) scale(1.065, .88); }
+      41% { transform: translate(-.12px, -.09px) scale(.93, 1.06); }
+      51% { transform: scale(1.022, .98); }
+    }
+    @keyframes mqm-third {
+      0%, 20%, 71%, 100% { transform: none; }
+      29% { transform: translate(-.34px, -.2px) scale(.74, 1.17); }
+      40% { transform: translate(.38px, .17px) scale(1.1, .87); }
+      51% { transform: translate(-.12px, -.09px) scale(.9, 1.07); }
+      61% { transform: scale(1.034, .97); }
+    }
+    @keyframes mqm-note {
+      0%, 34%, 96%, 100% { transform: none; }
+      44% { transform: translate(.22px, .74px) scale(1.075, .84); }
+      59% { transform: translate(.67px, -1.33px) scale(.96, 1.09); }
+      73% { transform: translate(-.06px, .42px) scale(1.055, .92); }
+      85% { transform: translate(.07px, -.24px) scale(.98, 1.035); }
+    }
+    @keyframes mqm-stem {
+      0%, 38%, 100% { transform: none; }
+      49% { transform: rotate(-5deg); }
+      61% { transform: rotate(1.7deg); }
+      68% { transform: rotate(2.7deg); }
+      79% { transform: rotate(-2.6deg); }
+      90% { transform: rotate(1deg); }
+    }
+    @keyframes mqm-glint {
+      0%, 38%, 100% { transform: none; }
+      50% { transform: rotate(21deg); }
+      66% { transform: rotate(-29deg); }
+      80% { transform: rotate(13deg); }
+      91% { transform: rotate(-5deg); }
+    }
+  </style>
+  <rect x="1.65" y="4.95" width="20.7" height="14.45" fill="none" pointer-events="all"/>
+  <g class="mqm-play mqm-first">
+    <g><rect x="1.65" y="4.95" width="12.9" height="2.6" rx="1.3"/></g>
+  </g>
+  <g class="mqm-play mqm-second">
+    <g><rect x="1.65" y="9.65" width="12.9" height="2.6" rx="1.3"/></g>
+  </g>
+  <g class="mqm-play mqm-third">
+    <g><rect x="1.65" y="14.35" width="8.8" height="2.6" rx="1.3"/></g>
+  </g>
+  <g class="mqm-play mqm-note">
+    <g>
+      <g class="mqm-play mqm-stem">
+        <g>
+          <path d="M16.5 16.25V7.22A2.27 2.27 0 0 1 18.77 4.95H21.12A1.23 1.23 0 0 1 21.12 7.41H19.18Q18.7 7.41 18.7 7.89V16.25A1.1 1.1 0 0 1 16.5 16.25Z"/>
+        </g>
+      </g>
+      <circle cx="15.55" cy="16.25" r="3.15"/>
+      <g class="mqm-play mqm-glint">
+        <g>
+          <path fill="#008CF5" d="M13.78 18.06C15.83 18.23 17.51 16.81 17.77 14.99C18.47 16.35 17.91 17.89 16.61 18.52C15.67 18.97 14.55 18.78 13.78 18.06Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
