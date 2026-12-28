@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pause_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_pause_circle .pc-disc,
+    svg.mi_pause_circle .pc-wave { transform-origin: 12px 12px }
+    svg.mi_pause_circle .pc-disc { --pc-motion: mi_pause_circle_press }
+    svg.mi_pause_circle .pc-wave { --pc-motion: mi_pause_circle_rock }
+    svg.mi_pause_circle .pc-left { --pc-motion: mi_pause_circle_left; transform-origin: 9.5px 12px }
+    svg.mi_pause_circle .pc-right { --pc-motion: mi_pause_circle_right; transform-origin: 14.5px 12px }
+    svg.mi_pause_circle .pc-start,
+    svg.mi_pause_circle:hover .pc-replay {
+      transform-box: view-box;
+      animation: var(--pc-motion) .8s cubic-bezier(.34,0,.28,1) 1;
+    }
+    @keyframes mi_pause_circle_press {
+      0%, 100% { transform: none }
+      13% { transform: translateY(.5px) scale(.955,.88) }
+      25% { transform: translateY(-.21px) scale(.972,1.031) }
+      36% { transform: translateY(.57px) scale(1.047,.914) }
+      43% { transform: translateY(-.1px) scale(.992,1.012) }
+      51% { transform: translateY(.65px) scale(1.05,.91) }
+      65% { transform: translateY(-.18px) scale(.98,1.028) }
+      79% { transform: translateY(.12px) scale(1.013,.981) }
+      91% { transform: scale(.996,1.005) }
+    }
+    @keyframes mi_pause_circle_rock {
+      0%, 100% { transform: rotate(0) }
+      20% { transform: rotate(-14deg) }
+      39% { transform: rotate(30deg) }
+      56% { transform: rotate(-19deg) }
+      72% { transform: rotate(9deg) }
+      86% { transform: rotate(-3deg) }
+    }
+    @keyframes mi_pause_circle_left {
+      0%, 88%, 100% { transform: none }
+      9% { transform: translateY(.52px) scale(1.1,.85) }
+      20% { transform: translate(-.34px,-2.04px) rotate(-6deg) scale(.96,.96); animation-timing-function: ease-in }
+      30% { transform: translateY(-.24px) scale(.9,1.16) }
+      36% { transform: translateY(1.5px) scale(1.2,.72) }
+      49% { transform: translateY(-.81px) rotate(3deg) scale(.95,1.1) }
+      62% { transform: translateY(.39px) scale(1.06,.925) }
+      75% { transform: translateY(-.16px) scale(.98,1.025) }
+    }
+    @keyframes mi_pause_circle_right {
+      0%, 13%, 100% { transform: none }
+      23% { transform: translateY(.52px) scale(1.1,.85) }
+      35% { transform: translate(.34px,-2.04px) rotate(6deg) scale(.96,.96); animation-timing-function: ease-in }
+      45% { transform: translateY(-.24px) scale(.9,1.16) }
+      51% { transform: translateY(1.5px) scale(1.2,.72) }
+      64% { transform: translateY(-.81px) rotate(-3deg) scale(.95,1.1) }
+      76% { transform: translateY(.39px) scale(1.06,.925) }
+      88% { transform: translateY(-.16px) scale(.98,1.025) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_pause_circle .pc-start,
+      svg.mi_pause_circle:hover .pc-replay { animation: none }
+    }
+  </style>
+  <g class="pc-disc pc-start">
+    <g class="pc-disc pc-replay">
+      <circle cx="12" cy="12" r="10.2" fill="#339CFF"/>
+      <g class="pc-wave pc-start">
+        <g class="pc-wave pc-replay">
+          <path fill="#147BEF" d="M6.6 20.65C8.5 19.5 11.04 18.98 13.87 18.76C17.05 18.51 19.59 17.58 21.6 15.45A10.2 10.2 0 0 1 6.6 20.65Z"/>
+        </g>
+      </g>
+      <g class="pc-left pc-start" fill="white">
+        <g class="pc-left pc-replay">
+          <rect x="8" y="7.35" width="3" height="9.3" rx="1.5"/>
+        </g>
+      </g>
+      <g class="pc-right pc-start" fill="white">
+        <g class="pc-right pc-replay">
+          <rect x="13" y="7.35" width="3" height="9.3" rx="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
