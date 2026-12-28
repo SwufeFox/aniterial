@@ -35,6 +35,10 @@ aside{position:fixed;top:94px;bottom:14px;left:14px;width:var(--side);background
 h2,h1,p{margin:0}
 h2{font-size:17px;display:flex;align-items:center;gap:10px;font-weight:550}
 .blue{color:var(--blue)}
+button:disabled,input:disabled{cursor:default}
+#play:disabled,.toggle:has(input:disabled){opacity:.58}
+#repeat:disabled{color:var(--muted)}
+#repeat:disabled svg{display:none}
 #reset{font-size:13px;padding:8px}
 .range{padding:0 10px}
 output{background:var(--wash);padding:4px 12px;border-radius:9px;font-variant-numeric:tabular-nums}
@@ -207,8 +211,15 @@ const title=n=>{
  return !official[n].length&&officialKeys.has(normalize(n))?label+' · Jelly':label
 }
 const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const previewSrc=n=>src(n,reduced.matches?'png':'svg')
 const cache=new Map()
 async function replay(img,n){
+ if(reduced.matches){
+  delete img.dataset.replay
+  img.src=src(n,'png')
+  return
+ }
  if(location.protocol==='file:'){img.src=src(n)+'?play='+performance.now();return}
  if(!cache.has(n))cache.set(n,fetch(src(n)).then(r=>{if(!r.ok)throw Error();return r.blob()}))
  img.dataset.replay=n
@@ -227,7 +238,7 @@ function counters(){
  const scope=available.filter(inBatch)
  el('count').textContent=shown.length
  el('empty').hidden=shown.length>0
- el('play').disabled=!shown.length
+ el('play').disabled=reduced.matches||!shown.length
  $('#empty p').textContent=onlySaved&&!saved.size?'点击图标详情里的爱心即可收藏':'没有找到匹配的图标'
  document.querySelectorAll('nav small').forEach((v,i)=>v.textContent=i?scope.filter(n=>meta[n]?.group===i).length:scope.length)
 }
@@ -251,8 +262,8 @@ function render(){
   b.innerHTML='<img alt="" loading="lazy"><span>'+title(n)+'</span>'
   const img=b.firstChild
   img.onerror=()=>{if(location.protocol==='file:'){available=available.filter(x=>x!==n);shown=shown.filter(x=>x!==n);b.remove();counters()}}
-  img.src=src(n)
-  b.onpointerenter=e=>{if(e.pointerType==='mouse'&&el('motion').checked)replay(img,n)}
+  img.src=previewSrc(n)
+  b.onpointerenter=e=>{if(e.pointerType==='mouse'&&!reduced.matches&&el('motion').checked)replay(img,n)}
   b.onclick=()=>openDetail(n)
   grid.append(b)
  }
@@ -319,6 +330,21 @@ document.onkeydown=e=>{
  if(e.key==='Escape')document.body.classList.remove('open')
  if(e.key==='/'&&document.activeElement!==q&&!detail.open){e.preventDefault();q.focus()}
 }
+function respectMotionPreference(){
+ for(const id of ['motion','stage','repeat','play']){
+  const button=el(id)
+  button.disabled=reduced.matches||(id==='play'&&!shown.length)
+  button.title=reduced.matches?'已按系统设置减少动态效果':''
+ }
+ el('repeat').lastChild.textContent=reduced.matches?'已按系统设置显示静态图':'重播动画'
+ grid.querySelectorAll('img').forEach((img,i)=>{
+  delete img.dataset.replay
+  img.src=previewSrc(shown[i])
+ })
+ if(detail.open)replay($('#stage img'),current)
+}
+reduced.addEventListener('change',respectMotionPreference)
+respectMotionPreference()
 const params=new URLSearchParams(location.search)
 for(const field of [sort,batch]){
  const value=params.get(field.id)
