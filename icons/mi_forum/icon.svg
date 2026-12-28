@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_forum" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_forum .mi_forum-say { transform-origin: 9.5px 9px }
+    svg.mi_forum .mi_forum-reply { transform-origin: 15px 15px }
+    svg.mi_forum .mi_forum-load,
+    svg.mi_forum:hover .mi_forum-replay {
+      animation: mi_forum-speak .8s cubic-bezier(.36,0,.2,1) 1;
+    }
+    svg.mi_forum .mi_forum-reply.mi_forum-load,
+    svg.mi_forum:hover .mi_forum-reply.mi_forum-replay {
+      animation-name: mi_forum-answer;
+    }
+    svg.mi_forum:hover .mi_forum-load { animation-duration: 1ms }
+    @keyframes mi_forum-speak {
+      0%, 100% { transform: none }
+      10% { transform: translate(.1px,.74px) rotate(2deg) scale(1.05,.85) }
+      23% { transform: translate(-.16px,-.49px) rotate(-3deg) scale(1.045,1.1) }
+      34% { transform: translate(.2px,.24px) rotate(1.5deg) scale(1.03,.93) }
+      44% { transform: translate(-.12px,-.32px) rotate(-1.5deg) scale(1.025,1.055) }
+      60% { transform: translate(-.76px,-.72px) rotate(-4deg) scale(.86,.84) }
+      75% { transform: translate(.12px,.13px) rotate(1deg) scale(1.02,1.035) }
+      88% { transform: translate(0,-.08px) scale(.99,.985) }
+    }
+    @keyframes mi_forum-answer {
+      0%, 27%, 100% { transform: none }
+      45% { transform: translate(-.25px,.74px) rotate(-3deg) scale(.9,.74) }
+      61% { transform: translate(.18px,-1.52px) rotate(4deg) scale(1.05,1.13) }
+      74% { transform: translate(0,.46px) rotate(-1.8deg) scale(1.03,.91) }
+      86% { transform: translate(.05px,-.3px) rotate(.8deg) scale(.99,1.04) }
+      94% { transform: translate(0,.09px) scale(1.005,.985) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_forum .mi_forum-load,
+      svg.mi_forum:hover .mi_forum-replay { animation: none !important }
+    }
+  </style>
+  <defs>
+    <path id="mi_forum-bubble" d="M9.8 2.05
+      C15.24 2.05 17.64 4.15 17.64 8.43
+      C17.64 12.95 15.01 14.9 10.65 14.9
+      C9.24 14.9 8.39 14.72 7.47 15.14
+      C6.48 15.59 5.8 16.91 4.64 16.91
+      C3.91 16.91 3.66 16.41 3.82 15.54
+      C4 14.5 4.08 14.08 3.37 13.45
+      C2.03 12.27 1.6 10.7 1.6 8.55
+      C1.6 4.11 4.24 2.05 9.8 2.05Z"/>
+    <mask id="mi_forum-gap" x="0" y="0" width="24" height="24" maskUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="mi_forum-say mi_forum-replay">
+        <g class="mi_forum-say mi_forum-load">
+          <use xlink:href="#mi_forum-bubble" fill="#000" stroke="#000" stroke-width="2.35" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_forum-gap)" fill="#086BFA">
+    <g class="mi_forum-reply mi_forum-replay">
+      <g class="mi_forum-reply mi_forum-load">
+        <path d="M14.4 6.36
+          C19.92 6.36 22.4 8.69 22.4 13.46
+          C22.4 15.95 21.78 17.46 20.16 18.59
+          C19.47 19.07 19.52 19.59 19.65 20.56
+          C19.76 21.4 19.46 21.95 18.75 21.95
+          C17.61 21.95 16.84 20.62 15.81 20.2
+          C14.75 19.77 13.6 20.02 11.86 20.02
+          C7.46 20.02 5.48 17.68 5.48 13.5
+          C5.48 8.91 8.4 6.36 14.4 6.36Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_forum-say mi_forum-replay" fill="#48B5FF">
+    <g class="mi_forum-say mi_forum-load">
+      <use xlink:href="#mi_forum-bubble"/>
+    </g>
+  </g>
+</svg>
