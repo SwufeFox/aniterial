@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_timelapse" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Time lapse">
+  <style>
+    svg.mi_timelapse .tl-rim,
+    svg.mi_timelapse .tl-sector {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+      animation-duration: 800ms;
+      animation-timing-function: ease-in-out;
+    }
+    svg.mi_timelapse .tl-rim.tl-entry,
+    svg.mi_timelapse:hover .tl-rim.tl-replay {
+      animation-name: mi_timelapse_ripple;
+    }
+    svg.mi_timelapse .tl-sector.tl-entry,
+    svg.mi_timelapse:hover .tl-sector.tl-replay {
+      animation-name: mi_timelapse_sweep;
+    }
+    svg.mi_timelapse:hover .tl-entry { animation-duration: 0ms; }
+
+    @keyframes mi_timelapse_sweep {
+      0%   { transform: rotate(0deg) scale(1); }
+      14%  { transform: rotate(-23deg) scale(.9);
+             animation-timing-function: cubic-bezier(.36,.02,.22,1); }
+      64%  { transform: rotate(378deg) scale(1.065); }
+      78%  { transform: rotate(354deg) scale(.974); }
+      90%  { transform: rotate(362deg) scale(1.01); }
+      100% { transform: rotate(360deg) scale(1); }
+    }
+    @keyframes mi_timelapse_ripple {
+      0%, 5% { transform: rotate(0deg) scale(1); }
+      19%  { transform: rotate(-12deg) scale(1.068,.912); }
+      36%  { transform: rotate(16deg) scale(.958,1.08); }
+      54%  { transform: rotate(28deg) scale(1.017,.982); }
+      69%  { transform: rotate(38deg) scale(.947,1.092); }
+      83%  { transform: rotate(25deg) scale(1.033,.975); }
+      94%  { transform: rotate(15deg) scale(.992,1.012); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_timelapse .tl-rim,
+      svg.mi_timelapse .tl-sector { animation: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="tl-rim tl-entry">
+    <g class="tl-rim tl-replay">
+      <circle cx="12" cy="12" r="8.9" fill="none" stroke="#FF602D" stroke-width="2.2"/>
+    </g>
+  </g>
+  <g class="tl-sector tl-entry">
+    <g class="tl-sector tl-replay">
+      <path fill="#E8471B" d="M12 6.72
+        C12 6.29 12.35 5.99 12.77 6.05
+        A6 6 0 1 1 8.34 16.75
+        C8.01 16.49 7.98 16.01 8.28 15.72
+        L11.78 12.22 Q12 12 12 11.69 Z"/>
+    </g>
+  </g>
+</svg>
