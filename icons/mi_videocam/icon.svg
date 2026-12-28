@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_videocam" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_videocam .vc-aim {
+      transform-origin: 9.3px 12px;
+      --vc-motion: mi_videocam_aim;
+    }
+    svg.mi_videocam .vc-zoom {
+      transform-origin: 16.6px 12px;
+      --vc-motion: mi_videocam_zoom;
+    }
+    svg.mi_videocam .vc-case {
+      transform-origin: 9.3px 12px;
+      --vc-motion: mi_videocam_case;
+    }
+    svg.mi_videocam .vc-light {
+      transform-origin: 5px 8.35px;
+      --vc-motion: mi_videocam_light;
+    }
+    svg.mi_videocam .vc-start, svg.mi_videocam:hover .vc-replay {
+      animation: var(--vc-motion) .8s cubic-bezier(.4,0,.22,1) both;
+    }
+    @keyframes mi_videocam_aim {
+      0%, 100% { transform: translate(0,0) rotate(0deg) }
+      18% { transform: translate(.35px,.55px) rotate(5deg) }
+      41% { transform: translate(-.24px,-.65px) rotate(-9deg) }
+      63% { transform: translate(.14px,.18px) rotate(2.8deg) }
+      81% { transform: translate(-.06px,-.08px) rotate(-1deg) }
+    }
+    @keyframes mi_videocam_zoom {
+      0%, 100% { transform: scale(1) }
+      20% { transform: scale(.52,.81) }
+      43% { transform: scale(1.065,1.14) }
+      59% { transform: scale(.84,.96) }
+      75% { transform: scale(1.04,1.035) }
+      89% { transform: scale(.98,.99) }
+    }
+    @keyframes mi_videocam_case {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(1.055,.86) }
+      36% { transform: scale(.935,1.085) }
+      58% { transform: scale(1.027,.963) }
+      77% { transform: scale(.99,1.016) }
+    }
+    @keyframes mi_videocam_light {
+      0%, 12%, 100% { transform: scale(1); opacity: 1 }
+      30%, 39% { transform: scale(.45); opacity: 0 }
+      54% { transform: scale(1.55); opacity: 1 }
+      68% { transform: scale(.81); opacity: 1 }
+      82% { transform: scale(1.12); opacity: 1 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_videocam .vc-start, svg.mi_videocam:hover .vc-replay { animation: none }
+    }
+  </style>
+  <g class="vc-aim vc-start">
+    <g class="vc-aim vc-replay">
+      <g class="vc-zoom vc-start">
+        <g class="vc-zoom vc-replay">
+          <path fill="#6938F5" d="M14 10.65H16.5L19.82 7.75C20.8 6.9 22.2 7.51 22.2 8.82V15.18C22.2 16.49 20.8 17.1 19.82 16.25L16.5 13.35H14Z"/>
+        </g>
+      </g>
+      <g class="vc-case vc-start">
+        <g class="vc-case vc-replay">
+          <path fill="#977AFF" d="M5.65 5.25H12.95C15.57 5.25 16.8 6.48 16.8 9.1V14.9C16.8 17.52 15.57 18.75 12.95 18.75H5.65C3.03 18.75 1.8 17.52 1.8 14.9V9.1C1.8 6.48 3.03 5.25 5.65 5.25Z"/>
+          <g class="vc-light vc-start">
+            <g class="vc-light vc-replay">
+              <circle fill="#fff" cx="5" cy="8.35" r="1.04"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
