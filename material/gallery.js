@@ -272,5 +272,6 @@ const gallery = {
   "mi_view_array": [1, "view_array"],
   "mi_view_carousel": [1, "view_carousel"],
   "mi_view_day": [1, "view_day"],
-  "mi_view_week": [1, "view_week"]
+  "mi_view_week": [1, "view_week"],
+  "mi_view_stream": [1, "view_stream"]
 }

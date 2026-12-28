@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_stream" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="View stream">
+  <style>
+    svg.mi_view_stream .lead, svg.mi_view_stream .lead > g {
+      transform-origin: 12px 8px;
+      --mi-stream-action: mi_view_stream_wrap;
+    }
+    svg.mi_view_stream .next, svg.mi_view_stream .next > g {
+      transform-origin: 12px 16px;
+      --mi-stream-action: mi_view_stream_rise;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_view_stream > g, svg.mi_view_stream:hover > g > g {
+        animation: var(--mi-stream-action) .8s cubic-bezier(.33,0,.3,1) 1;
+      }
+      svg.mi_view_stream:hover > g {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+    @keyframes mi_view_stream_wrap {
+      0% { transform: none; opacity: 1 }
+      11% { transform: translateY(.5px) scale(1.035,.9); animation-timing-function: cubic-bezier(.5,0,.58,1) }
+      23% { opacity: 1 }
+      33% { transform: translateY(-6.15px) scale(.84,.26); opacity: 0 }
+      34% { transform: translateY(14.1px) scale(.86,.26); opacity: 0 }
+      49% { opacity: 1 }
+      64% { transform: translateY(7.48px) scale(.977,1.075) }
+      78% { transform: translateY(8.22px) scale(1.022,.95) }
+      89% { transform: translateY(7.92px) scale(.995,1.015) }
+      98% { transform: translateY(8px); animation-timing-function: step-end }
+      100% { transform: none; opacity: 1 }
+    }
+    @keyframes mi_view_stream_rise {
+      0% { transform: none }
+      15% { transform: translateY(.72px) scale(1.045,.89); animation-timing-function: cubic-bezier(.36,0,.75,.8) }
+      35% { transform: translateY(-4.6px) scale(.953,1.13); animation-timing-function: cubic-bezier(.24,.57,.4,1) }
+      55% { transform: translateY(-8.53px) scale(1.035,.92) }
+      69% { transform: translateY(-7.81px) scale(.985,1.04) }
+      81% { transform: translateY(-8.07px) scale(1.008,.982) }
+      94%,98% { transform: translateY(-8px); animation-timing-function: step-end }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="lead">
+    <g>
+      <rect x="2" y="5" width="20" height="6" rx="2.1" fill="#977AFF"/>
+      <path fill="#6728F5" d="M2 8.9C2.12 9.56 2.97 10.04 4.1 10.04H19.9C21.03 10.04 21.88 9.56 22 8.9A2.1 2.1 0 0 1 19.9 11H4.1A2.1 2.1 0 0 1 2 8.9Z"/>
+    </g>
+  </g>
+  <g class="next">
+    <g>
+      <rect x="2" y="13" width="20" height="6" rx="2.1" fill="#977AFF"/>
+      <path fill="#6728F5" d="M2 16.9C2.12 17.56 2.97 18.04 4.1 18.04H19.9C21.03 18.04 21.88 17.56 22 16.9A2.1 2.1 0 0 1 19.9 19H4.1A2.1 2.1 0 0 1 2 16.9Z"/>
+    </g>
+  </g>
+</svg>
