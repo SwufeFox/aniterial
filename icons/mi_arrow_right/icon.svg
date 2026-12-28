@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_arrow_right" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_arrow_right .mar-dart {
+      transform-origin: 12px 12px;
+      animation: mar-point 800ms cubic-bezier(.36,0,.24,1) both;
+    }
+    svg.mi_arrow_right .mar-sweep {
+      transform-origin: 19.8px 12px;
+      animation: mar-ripple 800ms ease-in-out both;
+    }
+    svg.mi_arrow_right:hover .mar-dart { animation-name: mar-point-again }
+    svg.mi_arrow_right:hover .mar-sweep { animation-name: mar-ripple-again }
+
+    @keyframes mar-point {
+      0%, 100% { transform: none }
+      19% { transform: translateX(-2.15px) scale(.84,1.065) }
+      39% { transform: translateX(1.85px) scale(1.16,.84) }
+      50% { transform: translateX(2.6px) scale(.93,1.075) }
+      68% { transform: translateX(-.65px) scale(1.04,.965) }
+      83% { transform: translateX(.28px) scale(.985,1.016) }
+    }
+    @keyframes mar-ripple {
+      0%, 9%, 100% { transform: none }
+      25% { transform: rotate(-4deg) }
+      45% { transform: rotate(7deg) scale(1.025,.95) }
+      59% { transform: rotate(-3.6deg) }
+      76% { transform: rotate(2.3deg) }
+      91% { transform: rotate(-.65deg) }
+    }
+    @keyframes mar-point-again {
+      0%, 100% { transform: none }
+      19% { transform: translateX(-2.15px) scale(.84,1.065) }
+      39% { transform: translateX(1.85px) scale(1.16,.84) }
+      50% { transform: translateX(2.6px) scale(.93,1.075) }
+      68% { transform: translateX(-.65px) scale(1.04,.965) }
+      83% { transform: translateX(.28px) scale(.985,1.016) }
+    }
+    @keyframes mar-ripple-again {
+      0%, 9%, 100% { transform: none }
+      25% { transform: rotate(-4deg) }
+      45% { transform: rotate(7deg) scale(1.025,.95) }
+      59% { transform: rotate(-3.6deg) }
+      76% { transform: rotate(2.3deg) }
+      91% { transform: rotate(-.65deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_arrow_right .mar-dart, svg.mi_arrow_right .mar-sweep { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_arrow_right_contour">
+      <path d="M5.75 4.45C5.75 2.18 8.42 .96 10.13 2.45L18.95 10.05C20.14 11.08 20.14 12.92 18.95 13.95L10.13 21.55C8.42 23.04 5.75 21.82 5.75 19.55Z"/>
+    </clipPath>
+  </defs>
+  <g class="mar-dart">
+    <g clip-path="url(#mi_arrow_right_contour)">
+      <path fill="#339BFF" d="M5 1H20V23H5Z"/>
+      <g class="mar-sweep">
+        <path fill="#107FF8" d="M3 17C5.05 21.1 6.72 21.02 10.55 18.52L17.9 13.73C19.25 12.85 19.9 12.24 19.95 11.17L22 12V25H3Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
