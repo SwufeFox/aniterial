@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_create_new_folder" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_create_new_folder .cnf-folder { --cnf-motion: cnf-spring; --cnf-origin: 12px 20.2px; }
+    svg.mi_create_new_folder .cnf-back { --cnf-motion: cnf-tab; --cnf-origin: 12px 13.4px; }
+    svg.mi_create_new_folder .cnf-insert { --cnf-motion: cnf-paper; --cnf-origin: 12px 13px; }
+    svg.mi_create_new_folder .cnf-front { --cnf-motion: cnf-open; --cnf-origin: 12px 20.2px; }
+    svg.mi_create_new_folder .cnf-plus { --cnf-motion: cnf-create; --cnf-origin: 14.55px 14.5px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_create_new_folder .cnf-play,
+      svg.mi_create_new_folder:hover .cnf-repeat {
+        transform-box: view-box;
+        transform-origin: var(--cnf-origin);
+        animation: var(--cnf-motion) 0.8s cubic-bezier(.34,0,.24,1);
+      }
+      svg.mi_create_new_folder:hover .cnf-play { animation-duration: 0s; }
+    }
+
+    @keyframes cnf-spring {
+      0%, 100% { transform: none; }
+      14% { transform: scale(1.055,.91); }
+      32% { transform: translateY(-.65px) scale(.967,1.04); }
+      51% { transform: scale(1.035,.951); }
+      68% { transform: translateY(-.17px) scale(.989,1.017); }
+      84% { transform: scale(1.006,.994); }
+    }
+    @keyframes cnf-tab {
+      0%, 100% { transform: none; }
+      17% { transform: scaleY(.9); }
+      36% { transform: scaleY(1.11); }
+      55% { transform: scaleY(.945); }
+      73% { transform: scaleY(1.025); }
+      88% { transform: scaleY(.993); }
+    }
+    @keyframes cnf-paper {
+      0%, 100% { transform: none; }
+      18% { transform: translateY(.95px); }
+      40% { transform: translateY(-1.25px) rotate(-3deg); }
+      58% { transform: translateY(.68px) rotate(1.5deg); }
+      76% { transform: translateY(-.23px) rotate(-.5deg); }
+      90% { transform: translateY(.07px); }
+    }
+    @keyframes cnf-open {
+      0%, 100% { transform: none; }
+      13% { transform: scaleY(1.045); }
+      33% { transform: scale(1.045,.863); }
+      53% { transform: scale(.994,1.05); }
+      72% { transform: scale(1.007,.976); }
+      87% { transform: scaleY(1.006); }
+    }
+    @keyframes cnf-create {
+      0%, 100% { transform: none; opacity: 1; }
+      18%, 24% { transform: translateY(.8px) rotate(-28deg) scale(.1); opacity: 0; }
+      33% { opacity: 1; }
+      46% { transform: translateY(-.26px) rotate(8deg) scale(1.19,1.24); }
+      61% { transform: translateY(.19px) rotate(-4deg) scale(.95,.88); }
+      76% { transform: rotate(1.8deg) scale(1.046,1.071); }
+      89% { transform: rotate(-.6deg) scale(.989,.978); }
+    }
+  </style>
+  <g class="cnf-play cnf-folder">
+    <g class="cnf-repeat">
+      <g class="cnf-play cnf-back">
+        <g class="cnf-repeat">
+          <path fill="#F6A326" d="M2.1 6.65C2.1 4.87 3.17 3.8 4.95 3.8H8.48C9.5 3.8 10.18 4.09 10.88 4.79L11.97 5.88Q12.29 6.2 12.8 6.2H18.87C20.76 6.2 21.9 7.34 21.9 9.23V13.3Q21.9 15.9 19.3 15.9H4.7Q2.1 15.9 2.1 13.3Z"/>
+        </g>
+      </g>
+      <g class="cnf-play cnf-insert">
+        <g class="cnf-repeat">
+          <rect x="3.78" y="7.68" width="16.44" height="8.9" rx="2.04" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="cnf-play cnf-front">
+        <g class="cnf-repeat">
+          <path fill="#FFC649" d="M4.42 9.06H19.58C21.29 9.06 22.36 10.2 22.25 11.91L21.91 16.87C21.76 19.04 20.48 20.2 18.22 20.2H5.78C3.52 20.2 2.24 19.04 2.09 16.87L1.75 11.91C1.64 10.2 2.71 9.06 4.42 9.06Z"/>
+          <rect x="3.84" y="10.32" width="5.5" height="1.24" rx=".62" fill="#FFE29D"/>
+          <g class="cnf-play cnf-plus">
+            <g class="cnf-repeat">
+              <path d="M11.85 14.5H17.25M14.55 11.8V17.2" fill="none" stroke="#FFF" stroke-width="2.1" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
