@@ -301,5 +301,6 @@ const gallery = {
   "mi_check_box_outline_blank": [1, "check_box_outline_blank"],
   "mi_clear": [1, "clear"],
   "mi_highlight_off": [1, "highlight_off", "highlight_remove"],
-  "mi_disabled_by_default": [1, "disabled_by_default"]
+  "mi_disabled_by_default": [1, "disabled_by_default"],
+  "mi_remove": [1, "remove"]
 }

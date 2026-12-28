@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_remove" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Remove">
+  <style>
+    svg.mi_remove .mi-remove-bar {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_remove .mi-remove-sweep {
+      transform-box: view-box;
+      transform-origin: 22px 14px;
+    }
+    @keyframes mi-remove-subtract {
+      0%, 100% { transform: scale(1); }
+      11% { transform: scale(1.045, .91); }
+      31% { transform: scale(.53, 1.36); }
+      53% { transform: scale(1.065, .84); }
+      71% { transform: scale(.936, 1.075); }
+      86% { transform: scale(1.019, .975); }
+    }
+    @keyframes mi-remove-ripple {
+      0%, 11%, 100% { transform: scale(1); }
+      28% { transform: scale(.59, .7); }
+      42% { transform: scale(1.67, 1.19); }
+      62% { transform: scale(.69, .8); }
+      78% { transform: scale(1.16, 1.08); }
+      91% { transform: scale(.96, .97); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_remove .mi-remove-bar.start,
+      svg.mi_remove:hover .mi-remove-bar.replay {
+        animation: mi-remove-subtract .8s cubic-bezier(.38, 0, .25, 1);
+      }
+      svg.mi_remove .mi-remove-sweep.start,
+      svg.mi_remove:hover .mi-remove-sweep.replay {
+        animation: mi-remove-ripple .8s cubic-bezier(.35, 0, .26, 1);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi-remove-contour">
+      <rect x="2" y="10" width="20" height="4" rx="2"/>
+    </clipPath>
+  </defs>
+  <g class="mi-remove-bar start">
+    <g class="mi-remove-bar replay">
+      <g clip-path="url(#mi-remove-contour)">
+        <rect x="2" y="10" width="20" height="4" fill="#FF4769"/>
+        <g class="mi-remove-sweep start">
+          <g class="mi-remove-sweep replay">
+            <path fill="#E93157" d="M14 14C16.2 13.62 20.95 12.81 21.56 10.65L22 10V14Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
