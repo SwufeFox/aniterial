@@ -320,5 +320,6 @@ const gallery = {
   "mi_shield": [6, "shield"],
   "mi_gpp_good": [6, "gpp_good"],
   "mi_gpp_bad": [6, "gpp_bad"],
-  "mi_gpp_maybe": [6, "gpp_maybe"]
+  "mi_gpp_maybe": [6, "gpp_maybe"],
+  "mi_privacy_tip": [6, "privacy_tip"]
 }

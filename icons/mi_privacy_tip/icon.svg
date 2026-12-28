@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_privacy_tip" role="img" aria-label="Privacy tip">
+  <style>
+    svg.mi_privacy_tip .tip-shield { transform-origin: 12px 12px; }
+    svg.mi_privacy_tip .tip-stem { transform-origin: 12px 17.45px; }
+    svg.mi_privacy_tip .tip-dot { transform-origin: 12px 7px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_privacy_tip .tip-enter.tip-shield,
+      svg.mi_privacy_tip:hover .tip-replay.tip-shield {
+        animation: mi_privacy_tip_rise 800ms cubic-bezier(.36,0,.32,1);
+      }
+      svg.mi_privacy_tip .tip-enter.tip-stem,
+      svg.mi_privacy_tip:hover .tip-replay.tip-stem {
+        animation: mi_privacy_tip_spring 800ms cubic-bezier(.38,0,.32,1);
+      }
+      svg.mi_privacy_tip .tip-enter.tip-dot,
+      svg.mi_privacy_tip:hover .tip-replay.tip-dot {
+        animation: mi_privacy_tip_hop 800ms cubic-bezier(.36,0,.4,1);
+      }
+      svg.mi_privacy_tip:hover .tip-enter { animation-duration: 0s; }
+    }
+
+    @keyframes mi_privacy_tip_rise {
+      0%, 100% { transform: translateY(0) scale(1); }
+      15% { transform: translateY(1.06px) scale(1.075,.9); }
+      33% { transform: translateY(-.47px) scale(.956,1.048); }
+      43% { transform: translateY(-.92px) scale(.994,1.006); }
+      61% { transform: translateY(.51px) scale(1.046,.948); }
+      77% { transform: translateY(-.22px) scale(.983,1.018); }
+      90% { transform: translateY(.07px) scale(1.006,.993); }
+    }
+    @keyframes mi_privacy_tip_spring {
+      0%, 100% { transform: scale(1); }
+      17% { transform: scale(1.14,.84); }
+      33% { transform: scale(.91,1.095); }
+      49% { transform: scale(1.04,.955); }
+      57% { transform: scale(.985,1.012); }
+      65% { transform: scale(1.1,.89); }
+      79% { transform: scale(.96,1.041); }
+      91% { transform: scale(1.013,.984); }
+    }
+    @keyframes mi_privacy_tip_hop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      18% {
+        transform: translateY(1.27px) scale(1.18,.8);
+        animation-timing-function: cubic-bezier(.45,0,.76,.48);
+      }
+      28% {
+        transform: translateY(-.32px) scale(.87,1.18);
+        animation-timing-function: cubic-bezier(.16,.62,.38,1);
+      }
+      45% {
+        transform: translateY(-2.15px) scale(1.05,.97);
+        animation-timing-function: cubic-bezier(.47,0,.83,.58);
+      }
+      60% { transform: translateY(.18px) scale(.93,1.12); }
+      65% { transform: translateY(.93px) scale(1.2,.77); }
+      79% { transform: translateY(-.52px) scale(.96,1.06); }
+      91% { transform: translateY(.17px) scale(1.04,.96); }
+    }
+  </style>
+  <g class="tip-shield tip-enter">
+    <g class="tip-shield tip-replay">
+      <path fill="#22CA91" d="M12 1.75C12.88 1.75 13.48 1.96 14.22 2.22L18.42 3.7C19.72 4.16 20.5 5.2 20.5 6.6V11.4C20.5 13.46 19.84 15.44 18.74 17.12C16.86 19.99 13.72 22.25 12 22.25C10.28 22.25 7.14 19.99 5.26 17.12C4.16 15.44 3.5 13.46 3.5 11.4V6.6C3.5 5.2 4.28 4.16 5.58 3.7L9.78 2.22C10.52 1.96 11.12 1.75 12 1.75Z"/>
+      <path fill="#09AF7D" d="M5.26 17.12C7.14 19.99 10.28 22.25 12 22.25C13.72 22.25 16.86 19.99 18.74 17.12C16.64 19.76 13.64 21.47 12 21.47C10.36 21.47 7.36 19.76 5.26 17.12Z"/>
+      <g class="tip-stem tip-enter" fill="#fff">
+        <g class="tip-stem tip-replay">
+          <path d="M12 9.75A1.39 1.39 0 0 1 13.39 11.14V16.06A1.39 1.39 0 0 1 10.61 16.06V11.14A1.39 1.39 0 0 1 12 9.75Z"/>
+        </g>
+      </g>
+      <g class="tip-dot tip-enter" fill="#fff">
+        <g class="tip-dot tip-replay">
+          <path d="M12 5.43A1.57 1.57 0 1 1 12 8.57A1.57 1.57 0 1 1 12 5.43Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
