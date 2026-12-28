@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="aniterial-bolt" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Lightning bolt">
+  <style>
+    .aniterial-bolt .strike { transform-origin: 12px 12px }
+    .aniterial-bolt .spark { opacity: 0 }
+    .aniterial-bolt .west { transform-origin: 5px 6px; --dx: -2.7px; --dy: -1.8px }
+    .aniterial-bolt .east { transform-origin: 19px 18px; --dx: 2.7px; --dy: 1.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .aniterial-bolt .strike { animation: bolt-strike .8s cubic-bezier(.3,0,.2,1) }
+      .aniterial-bolt .spark { animation: bolt-arc .8s ease-out }
+      svg.aniterial-bolt:hover .strike { animation-name: bolt-restrike }
+      svg.aniterial-bolt:hover .spark { animation-name: bolt-rearc }
+      .aniterial-bolt .east { animation-delay: .055s; animation-duration: .745s }
+    }
+    @keyframes bolt-strike {
+      0%, 100% { transform: none }
+      22% { transform: translate(1.1px,-1.5px) scale(1.07,.83) }
+      34% { transform: translate(-.55px,.65px) scale(.89,1.1) }
+      43% { transform: translate(-.8px,1.25px) scale(1.16,.82) }
+      61% { transform: translate(.25px,-.35px) scale(.96,1.04) }
+      79% { transform: scale(1.02,.98) }
+    }
+    @keyframes bolt-restrike {
+      0%, 100% { transform: none }
+      22% { transform: translate(1.1px,-1.5px) scale(1.07,.83) }
+      34% { transform: translate(-.55px,.65px) scale(.89,1.1) }
+      43% { transform: translate(-.8px,1.25px) scale(1.16,.82) }
+      61% { transform: translate(.25px,-.35px) scale(.96,1.04) }
+      79% { transform: scale(1.02,.98) }
+    }
+    @keyframes bolt-arc {
+      0%, 36% { opacity: 0; transform: scale(.1) }
+      49% { opacity: 1; transform: scale(1.2) }
+      78%, 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(.28) }
+    }
+    @keyframes bolt-rearc {
+      0%, 36% { opacity: 0; transform: scale(.1) }
+      49% { opacity: 1; transform: scale(1.2) }
+      78%, 100% { opacity: 0; transform: translate(var(--dx),var(--dy)) scale(.28) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="strike">
+    <path fill="#ff9000" d="M6.75 15 8 13.8 19.48 10.65 19.35 11.3
+      Q19.24 11.54 19 11.82L10.55 21.5
+      C9.35 22.88 7.12 21.86 7.6 19.87L8.7 15.36
+      Q8.79 15 8.42 15Z"/>
+    <path fill="#ffd000" d="M6.75 15H6
+      C4.38 15 3.85 13.43 4.9 12.18L13.25 2.54
+      C14.52 1.08 16.8 2.18 16.32 4.17L15.14 9H18.05
+      C19.31 9 19.87 10.23 19.35 11.3Z"/>
+  </g>
+  <g fill="none" stroke="#ff9000" stroke-width="1.35" stroke-linecap="round" pointer-events="none">
+    <path class="spark west" d="M4.25 5.5 5.75 6.5"/>
+    <path class="spark east" d="M18.25 17.5 19.75 18.5"/>
+  </g>
+</svg>
