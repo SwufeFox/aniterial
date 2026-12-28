@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="context-gauge" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Context">
+  <style>
+    .context-gauge .dial { transform-origin: 12px 12px }
+    .context-gauge .foot { transform-origin: 12px 21px }
+    @media (prefers-reduced-motion: no-preference) {
+      .context-gauge .start, svg.context-gauge:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.33,0,.22,1) 1;
+      }
+      .context-gauge .needle { --motion: context-sweep }
+      .context-gauge .track { --motion: context-charge }
+      .context-gauge .foot { --motion: context-bounce }
+    }
+    @keyframes context-sweep {
+      0%, 100% { transform: rotate(0deg) }
+      22% { transform: rotate(-144deg) }
+      60% { transform: rotate(24deg) }
+      79% { transform: rotate(-7deg) }
+      91% { transform: rotate(2deg) }
+    }
+    @keyframes context-charge {
+      0%, 22% { stroke-dashoffset: 100; opacity: 0 }
+      28% { opacity: .48 }
+      47% { stroke-dashoffset: 0; opacity: .48 }
+      76%, 100% { stroke-dashoffset: 0; opacity: 0 }
+    }
+    @keyframes context-bounce {
+      0%, 46%, 100% { transform: none }
+      61% { transform: translateY(.45px) scale(1.11,.72) }
+      76% { transform: translateY(-.4px) scale(.87,1.2) }
+      90% { transform: translateY(.1px) scale(1.03,.94) }
+    }
+  </style>
+  <g fill="none" stroke-width="3.2" stroke-linecap="round">
+    <path stroke="#1CD495" d="M5.64 18.36A9 9 0 1 1 18.36 18.36"/>
+    <g stroke="#007E6A" stroke-dasharray="100" fill="none">
+      <path class="track start" pathLength="100" opacity="0" d="M5.64 18.36A9 9 0 0 1 12 3"/>
+      <path class="track replay" pathLength="100" opacity="0" d="M5.64 18.36A9 9 0 0 1 12 3"/>
+    </g>
+  </g>
+  <g class="dial needle start" fill="#007E6A">
+    <g class="dial needle replay">
+      <circle cx="12" cy="12" r="2.35"/>
+      <path d="M10.94 11.1 14.64 6.93A1.1 1.1 0 0 1 16.34 8.33L13.06 12.9Z"/>
+    </g>
+  </g>
+  <g class="foot start">
+    <rect class="foot replay" x="7.9" y="19.8" width="8.2" height="2.4" rx="1.2" fill="#1CD495"/>
+  </g>
+</svg>
