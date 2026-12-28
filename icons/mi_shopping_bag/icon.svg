@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-shopping-bag" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Shopping bag">
+  <style>
+    .mi-shopping-bag .bag-lift {
+      transform-origin: 12px 22px;
+      animation: miBagLift 800ms ease-in-out 1;
+    }
+    .mi-shopping-bag .bag-grip {
+      transform-origin: 12px 10px;
+      animation: miBagFlex 800ms ease-in-out 1;
+    }
+    svg.mi-shopping-bag:hover .bag-lift { animation-name: miBagLiftReplay }
+    svg.mi-shopping-bag:hover .bag-grip { animation-name: miBagFlexReplay }
+    @keyframes miBagLift {
+      0%,100% { transform: none }
+      15% { transform: scale(1.06,.92) }
+      39% { transform: translateY(-1.5px) rotate(6deg) scale(.98,1) }
+      62% { transform: rotate(-2deg) scale(1.08,.89) }
+      79% { transform: scale(.98,1.035) }
+      91% { transform: scale(1.01,.99) }
+    }
+    @keyframes miBagLiftReplay {
+      0%,100% { transform: none }
+      15% { transform: scale(1.06,.92) }
+      39% { transform: translateY(-1.5px) rotate(6deg) scale(.98,1) }
+      62% { transform: rotate(-2deg) scale(1.08,.89) }
+      79% { transform: scale(.98,1.035) }
+      91% { transform: scale(1.01,.99) }
+    }
+    @keyframes miBagFlex {
+      0%,12%,100% { transform: none }
+      23% { transform: scaleY(.85) }
+      44% { transform: skewX(7deg) scaleY(.98) }
+      55% { transform: scaleY(1.08) }
+      68% { transform: skewX(-4deg) scaleY(.81) }
+      84% { transform: scaleY(1.06) }
+    }
+    @keyframes miBagFlexReplay {
+      0%,12%,100% { transform: none }
+      23% { transform: scaleY(.85) }
+      44% { transform: skewX(7deg) scaleY(.98) }
+      55% { transform: scaleY(1.08) }
+      68% { transform: skewX(-4deg) scaleY(.81) }
+      84% { transform: scaleY(1.06) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-shopping-bag g { animation: none !important }
+    }
+  </style>
+  <g class="bag-lift">
+    <rect x="4" y="6" width="16" height="16" rx="2.2" fill="#00D6B6"/>
+    <g class="bag-grip">
+      <path d="M9 10V6a3 3 0 0 1 6 0v4" fill="none" stroke="#0928C9" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
