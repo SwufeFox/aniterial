@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_chat_bubble">
+  <style>
+    .mi_chat_bubble .inflate { transform-origin: 5px 18px }
+    .mi_chat_bubble .flick { transform-origin: 7.6px 17.6px }
+    .mi_chat_bubble .rim { transform-origin: 14px 14px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_chat_bubble .inflate.start,
+      svg.mi_chat_bubble:hover .inflate.replay {
+        animation: mi_chat_bubble_inflate .8s cubic-bezier(.28,0,.34,1);
+      }
+      .mi_chat_bubble .flick.start,
+      svg.mi_chat_bubble:hover .flick.replay {
+        animation: mi_chat_bubble_flick .8s cubic-bezier(.38,0,.29,1);
+      }
+      .mi_chat_bubble .rim.start,
+      svg.mi_chat_bubble:hover .rim.replay {
+        animation: mi_chat_bubble_rim .8s ease-in-out;
+      }
+    }
+    @keyframes mi_chat_bubble_inflate {
+      0% { transform: scale(.43,.4) }
+      10% { transform: scale(.55,.31) }
+      31% { transform: scale(.94,1.055) }
+      45% { transform: scale(1.03,.91) }
+      61% { transform: scale(.985,1.03) }
+      78% { transform: scale(1.008,.99) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_chat_bubble_flick {
+      0%, 24% { transform: skewX(22deg) scale(.51,.28) }
+      45% { transform: skewX(-12deg) scale(1,1.12) }
+      60% { transform: skewX(10deg) scale(.9,.84) }
+      74% { transform: skewX(-4deg) scale(1,1.055) }
+      87% { transform: skewX(1.5deg) scale(.99,.98) }
+      100% { transform: skewX(0deg) scale(1) }
+    }
+    @keyframes mi_chat_bubble_rim {
+      0%, 20% { transform: scaleY(.82) }
+      36% { transform: scaleY(1.045) }
+      55% { transform: scaleY(.94) }
+      72% { transform: scaleY(1.02) }
+      100% { transform: scaleY(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="inflate replay" fill="#48B5FF">
+    <g class="inflate start">
+      <g class="rim replay">
+        <g class="rim start" fill="#096CFF">
+          <path d="M6.1 14.5 22.15 12C22.15 15.85 19.83 18.45 15.99 18.45H8.5Q6.1 18.45 6.1 16Z"/>
+        </g>
+      </g>
+      <g class="flick replay">
+        <g class="flick start">
+          <path fill="#096CFF" d="M4.55 21.68C6.69 20.75 8.06 18.45 11.67 18.45L11.98 15.25 5.6 15.25Z"/>
+          <path d="M3.15 15.2C4.46 16.76 3.95 17.86 3.02 20.12 2.48 21.45 3.81 22.38 4.92 21.39 7.35 19.21 8.95 17.6 12.12 17.6V14.4H3.15Z"/>
+        </g>
+      </g>
+      <path d="M7.62 2.6H16.38C19.98 2.6 22.15 4.89 22.15 8.38V11.85C22.15 15.3 19.68 17.6 15.97 17.6H7.62C4.03 17.6 1.85 15.33 1.85 11.85V8.38C1.85 4.89 4.02 2.6 7.62 2.6Z"/>
+    </g>
+  </g>
+</svg>
