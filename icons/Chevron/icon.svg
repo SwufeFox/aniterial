@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="aniterial-chevron" width="128" height="128" viewBox="0 0 24 24">
+  <title>Chevron down</title>
+  <style>
+    .aniterial-chevron g {
+      transform-origin: 12px 15.75px;
+      animation-duration: 0.8s;
+      animation-timing-function: ease-in-out;
+    }
+    .aniterial-chevron .drop, svg.aniterial-chevron:hover .repeat-drop {
+      animation-name: chevron-drop;
+    }
+    .aniterial-chevron .left, svg.aniterial-chevron:hover .repeat-left {
+      animation-name: chevron-left;
+    }
+    .aniterial-chevron .right, svg.aniterial-chevron:hover .repeat-right {
+      animation-name: chevron-right;
+    }
+    @keyframes chevron-drop {
+      0%, 100% { transform: none }
+      18% { transform: translateY(-1.2px) scale(1.03,.92) }
+      39% { transform: translateY(2.7px) scale(.95,1.1) }
+      49% { transform: translateY(2.2px) scale(1.04,.82) }
+      70% { transform: translateY(-.65px) scale(.99,1.04) }
+      86% { transform: translateY(.18px) scale(1,.98) }
+    }
+    @keyframes chevron-left {
+      0%, 100% { transform: rotate(0deg) }
+      18% { transform: rotate(-4deg) }
+      38% { transform: rotate(7deg) }
+      54% { transform: rotate(-9deg) }
+      74% { transform: rotate(3deg) }
+    }
+    @keyframes chevron-right {
+      0%, 6%, 100% { transform: rotate(0deg) }
+      24% { transform: rotate(4deg) }
+      44% { transform: rotate(-7deg) }
+      60% { transform: rotate(9deg) }
+      80% { transform: rotate(-3deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .aniterial-chevron g { animation: none !important }
+    }
+  </style>
+  <g class="repeat-drop" fill="none" stroke-width="4.5" stroke-linecap="round">
+    <g class="drop">
+      <g class="repeat-left">
+        <g class="left"><path stroke="#2CA3FF" d="M4.5 8.25 12 15.75"/></g>
+      </g>
+      <g class="repeat-right">
+        <g class="right"><path stroke="#0667FF" d="M12 15.75 19.5 8.25"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
