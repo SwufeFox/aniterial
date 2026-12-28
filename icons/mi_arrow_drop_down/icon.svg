@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_arrow_drop_down" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_arrow_drop_down .caret {
+      transform-origin: 12px 18.85px;
+      animation: mi_arrow_drop_down_fall .8s cubic-bezier(.34,0,.32,1) 1;
+    }
+    svg.mi_arrow_drop_down .fold {
+      transform-origin: 21.66px 10.06px;
+      animation: mi_arrow_drop_down_curl .8s ease-in-out 1;
+    }
+    svg.mi_arrow_drop_down:hover .caret { animation-name: mi_arrow_drop_down_fall_hover }
+    svg.mi_arrow_drop_down:hover .fold { animation-name: mi_arrow_drop_down_curl_hover }
+    @keyframes mi_arrow_drop_down_fall {
+      0%, 100% { transform: translateY(0) scale(1) }
+      17% { transform: translateY(-1.7px) scale(1.045,.9); animation-timing-function: cubic-bezier(.52,0,.85,.5) }
+      37% { transform: translateY(3.6px) scale(.91,1.17) }
+      46% { transform: translateY(3.6px) scale(1.09,.74) }
+      64% { transform: translateY(-.95px) scale(.955,1.09) }
+      78% { transform: translateY(.52px) scale(1.032,.952) }
+      90% { transform: translateY(-.14px) scale(.992,1.014) }
+    }
+    @keyframes mi_arrow_drop_down_fall_hover {
+      0%, 100% { transform: translateY(0) scale(1) }
+      17% { transform: translateY(-1.7px) scale(1.045,.9); animation-timing-function: cubic-bezier(.52,0,.85,.5) }
+      37% { transform: translateY(3.6px) scale(.91,1.17) }
+      46% { transform: translateY(3.6px) scale(1.09,.74) }
+      64% { transform: translateY(-.95px) scale(.955,1.09) }
+      78% { transform: translateY(.52px) scale(1.032,.952) }
+      90% { transform: translateY(-.14px) scale(.992,1.014) }
+    }
+    @keyframes mi_arrow_drop_down_curl {
+      0%, 9%, 100% { transform: rotate(0) }
+      26% { transform: rotate(-5deg) }
+      42% { transform: rotate(7deg) }
+      55% { transform: rotate(-6deg) }
+      72% { transform: rotate(3deg) }
+      86% { transform: rotate(-1.25deg) }
+    }
+    @keyframes mi_arrow_drop_down_curl_hover {
+      0%, 9%, 100% { transform: rotate(0) }
+      26% { transform: rotate(-5deg) }
+      42% { transform: rotate(7deg) }
+      55% { transform: rotate(-6deg) }
+      72% { transform: rotate(3deg) }
+      86% { transform: rotate(-1.25deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_arrow_drop_down .caret, svg.mi_arrow_drop_down .fold { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_arrow_drop_down_silhouette">
+      <path d="M3.75 6.65H20.25A2 2 0 0 1 21.66 10.06L13.49 18.23C12.67 19.05 11.33 19.05 10.51 18.23L2.34 10.06A2 2 0 0 1 3.75 6.65Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="caret">
+    <path fill="#339DFD" d="M3.75 6.65H20.25A2 2 0 0 1 21.66 10.06L13.49 18.23C12.67 19.05 11.33 19.05 10.51 18.23L2.34 10.06A2 2 0 0 1 3.75 6.65Z"/>
+    <g clip-path="url(#mi_arrow_drop_down_silhouette)">
+      <g class="fold" fill="#1081F6">
+        <path d="M21.66 10.06C18.2 13.42 11.22 14.94 10.76 18.44Q10.49 20.48 12.7 20.03L22.75 10.6Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
