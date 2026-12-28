@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_do_not_disturb" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_do_not_disturb .dnd-rim,
+    .mi_do_not_disturb .dnd-gate,
+    .mi_do_not_disturb .dnd-joins,
+    .mi_do_not_disturb .dnd-stop {
+      transform-box: view-box;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.34,0,.28,1);
+    }
+    .mi_do_not_disturb .dnd-rim { transform-origin: 12px 12px }
+    .mi_do_not_disturb .dnd-gate { transform-origin: 4.1px 12px }
+    .mi_do_not_disturb .dnd-stop { transform-origin: 20.45px 12px }
+    .mi_do_not_disturb .dnd-load.dnd-rim,
+    svg.mi_do_not_disturb:hover .dnd-replay.dnd-rim { animation-name: mi-dnd-impact }
+    .mi_do_not_disturb .dnd-load.dnd-gate,
+    svg.mi_do_not_disturb:hover .dnd-replay.dnd-gate { animation-name: mi-dnd-close }
+    .mi_do_not_disturb .dnd-load.dnd-joins,
+    svg.mi_do_not_disturb:hover .dnd-replay.dnd-joins { animation-name: mi-dnd-join }
+    .mi_do_not_disturb .dnd-load.dnd-stop,
+    svg.mi_do_not_disturb:hover .dnd-replay.dnd-stop { animation-name: mi-dnd-latch }
+    @keyframes mi-dnd-close {
+      0% { transform: rotate(-34deg) scale(.54,1) }
+      14% { transform: rotate(-45deg) scale(.43,1.09); animation-timing-function: cubic-bezier(.43,0,.75,.47) }
+      38% { transform: rotate(0deg) scale(1,1) }
+      46% { transform: rotate(4deg) scale(.98,1.07) }
+      60% { transform: rotate(-3deg) scale(.97,.96) }
+      73% { transform: rotate(1deg) scale(1,1.02) }
+      88%,100% { transform: rotate(0deg) scale(1,1) }
+    }
+    @keyframes mi-dnd-impact {
+      0% { transform: translateX(0) scale(1,1) }
+      18% { transform: translateX(-.2px) scale(.96,1.03) }
+      38% { transform: translateX(0) scale(1,1) }
+      47% { transform: translateX(.37px) scale(1.092,.916) }
+      61% { transform: translateX(-.16px) scale(.954,1.047) }
+      75% { transform: translateX(.07px) scale(1.021,.981) }
+      87% { transform: translateX(0) scale(.993,1.007) }
+      100% { transform: translateX(0) scale(1,1) }
+    }
+    @keyframes mi-dnd-join {
+      0%,37% { opacity: 0 }
+      42%,100% { opacity: 1 }
+    }
+    @keyframes mi-dnd-latch {
+      0%,37% { opacity: 0; transform: scale(.55,.65) }
+      44% { opacity: 1; transform: scale(.75,1.34) }
+      54% { opacity: 1; transform: scale(1.05,.82) }
+      69% { opacity: 1; transform: scale(.94,1.1) }
+      83% { opacity: 1; transform: scale(1.02,.97) }
+      100% { opacity: 1; transform: scale(1,1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_do_not_disturb .dnd-load,
+      svg.mi_do_not_disturb:hover .dnd-replay { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g transform="rotate(45 12 12)">
+    <g class="dnd-load dnd-rim">
+      <g class="dnd-replay dnd-rim">
+        <circle cx="12" cy="12" r="8.85" stroke="#FF4769" stroke-width="2.8" fill="none"/>
+        <g class="dnd-load dnd-gate">
+          <g class="dnd-replay dnd-gate">
+            <path d="M4.1 10.6H19.9a1.4 1.4 0 0 1 0 2.8H4.1a1.4 1.4 0 0 1 0-2.8Z"/>
+          </g>
+        </g>
+        <g class="dnd-load dnd-joins">
+          <g class="dnd-replay dnd-joins">
+            <path d="M5.96 10.6C5.13 10.6 4.72 10.07 5.11 9.19H4.25V14.81H5.11C4.72 13.93 5.13 13.4 5.96 13.4Z
+                     M18.04 10.6C18.87 10.6 19.28 10.07 18.89 9.19H19.75V14.81H18.89C19.28 13.93 18.87 13.4 18.04 13.4Z"/>
+          </g>
+        </g>
+        <g class="dnd-load dnd-stop">
+          <g class="dnd-replay dnd-stop">
+            <path fill="#E92C58" d="M19.36 10.34C20.4 10.18 22.08 10.41 22.08 12C22.08 13.59 20.4 13.82 19.36 13.66Q20.33 12 19.36 10.34Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
