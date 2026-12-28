@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_note_add" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Add note">
+  <style>
+    svg.mi_note_add .mna-paper { transform-origin: 12px 12px }
+    svg.mi_note_add .mna-fold { transform-origin: 17.55px 4.4px }
+    svg.mi_note_add .mna-cross, svg.mi_note_add .mna-bar, svg.mi_note_add .mna-stem {
+      transform-origin: 12px 14.15px
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_note_add .mna-load, svg.mi_note_add:hover .mna-replay {
+        animation: var(--mna-motion) .8s cubic-bezier(.36,0,.22,1) both
+      }
+      svg.mi_note_add .mna-paper { --mna-motion: mna-paper }
+      svg.mi_note_add .mna-fold { --mna-motion: mna-fold }
+      svg.mi_note_add .mna-cross { --mna-motion: mna-cross }
+      svg.mi_note_add .mna-bar { --mna-motion: mna-bar }
+      svg.mi_note_add .mna-stem { --mna-motion: mna-stem }
+    }
+    @keyframes mna-paper {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.72px) rotate(-3deg) scale(1.06,.9) }
+      34% { transform: translateY(-.2px) rotate(1deg) scale(.97,1.015) }
+      46% { transform: translateY(.25px) rotate(-.5deg) scale(1.025,.963) }
+      58% { transform: translateY(-.12px) scale(.98,1.012) }
+      69% { transform: translateY(.32px) scale(1.04,.95) }
+      83% { transform: translateY(-.08px) scale(.99,1.01) }
+    }
+    @keyframes mna-fold {
+      0%, 53%, 100% { transform: rotate(45deg) scaleY(1) rotate(-45deg) }
+      18% { transform: rotate(45deg) scaleY(.045) rotate(-45deg) }
+      36% { transform: rotate(45deg) scaleY(1.14) rotate(-45deg) }
+      45% { transform: rotate(45deg) scaleY(.95) rotate(-45deg) }
+    }
+    @keyframes mna-cross {
+      0%, 100% { transform: none }
+      21%, 37% { transform: translateY(.6px) rotate(-18deg) scale(.76) }
+      55% { transform: translateY(-.32px) rotate(5deg) }
+      69% { transform: translateY(.24px) rotate(-2deg) }
+      84% { transform: translateY(-.05px) rotate(.75deg) }
+    }
+    @keyframes mna-bar {
+      0%, 89%, 100% { transform: none }
+      22%, 38% { transform: scale(.26,.95) }
+      54% { transform: scale(1.2,.91) }
+      67% { transform: scale(.92,1.08) }
+      78% { transform: scale(1.045,.99) }
+    }
+    @keyframes mna-stem {
+      0%, 100% { transform: none }
+      19%, 46% { transform: scale(.95,.26) }
+      63% { transform: scale(.91,1.17) }
+      74% { transform: scale(1.09,.9) }
+      86% { transform: scale(.98,1.045) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_note_add_page">
+      <path d="M8.6 1.75H13.3C14.43 1.75 15.33 2.18 16.05 2.9L19.05 5.9C19.82 6.67 20.25 7.58 20.25 8.75V17.38C20.25 20.55 18.55 22.25 15.38 22.25H8.62C5.45 22.25 3.75 20.55 3.75 17.38V6.62C3.75 3.45 5.45 1.75 8.6 1.75Z"/>
+    </clipPath>
+  </defs>
+  <g class="mna-paper mna-load">
+    <g class="mna-paper mna-replay">
+      <g clip-path="url(#mi_note_add_page)">
+        <path fill="#329BFF" d="M3 1H21V23H3Z"/>
+        <g class="mna-fold mna-load">
+          <g class="mna-fold mna-replay">
+            <path fill="#A3D2FF" d="M13.4 1V6.05C13.4 7.8 14.23 8.6 15.96 8.6H21V1Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="mna-cross mna-load" fill="#fff">
+        <g class="mna-cross mna-replay">
+          <g class="mna-bar mna-load">
+            <g class="mna-bar mna-replay">
+              <rect x="7.8" y="13.05" width="8.4" height="2.2" rx="1.1"/>
+            </g>
+          </g>
+          <g class="mna-stem mna-load">
+            <g class="mna-stem mna-replay">
+              <rect x="10.9" y="9.95" width="2.2" height="8.4" rx="1.1"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

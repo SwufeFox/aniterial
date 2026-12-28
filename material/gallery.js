@@ -208,5 +208,6 @@ const gallery = {
   "mi_picture_as_pdf": [2, "picture_as_pdf"],
   "mi_article": [2, "article"],
   "mi_note": [2, "note"],
-  "mi_text_snippet": [2, "text_snippet"]
+  "mi_text_snippet": [2, "text_snippet"],
+  "mi_note_add": [2, "note_add"]
 }
