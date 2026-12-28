@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mic" role="img" aria-label="Microphone">
+  <style>
+    svg.mic .capsule, svg.mic .level, svg.mic .stand {
+      transform-origin: 12px 8.5px;
+      animation: var(--motion) .8s cubic-bezier(.4,0,.25,1) 1;
+    }
+    svg.mic .capsule { --motion: micHead }
+    svg.mic .stand { --motion: micStand; transform-origin: 12px 23px }
+    svg.mic .level { --motion: micVoice; opacity: 0 }
+    svg.mic .left { --first: 1.5; --second: .64; --third: 1.12 }
+    svg.mic .center { --first: .74; --second: 1.13; --third: .58 }
+    svg.mic .right { --first: .5; --second: .96; --third: 1.55 }
+    svg.mic:hover .capsule { --motion: micHeadReplay }
+    svg.mic:hover .stand { --motion: micStandReplay }
+    svg.mic:hover .level { --motion: micVoiceReplay }
+    @keyframes micHead {
+      0%,100% { transform: none; opacity: 1 }
+      11% { transform: scale(1.09,.85); opacity: 1 }
+      24%,63% { transform: scale(.25,.18); opacity: 0 }
+      80% { transform: scale(.94,1.09); opacity: 1 }
+      90% { transform: scale(1.03,.97) }
+    }
+    @keyframes micHeadReplay {
+      0%,100% { transform: none; opacity: 1 }
+      11% { transform: scale(1.09,.85); opacity: 1 }
+      24%,63% { transform: scale(.25,.18); opacity: 0 }
+      80% { transform: scale(.94,1.09); opacity: 1 }
+      90% { transform: scale(1.03,.97) }
+    }
+    @keyframes micVoice {
+      0%,19%,71%,100% { transform: scaleY(.12); opacity: 0 }
+      32% { transform: scaleY(var(--first)); opacity: 1 }
+      46% { transform: scaleY(var(--second)); opacity: 1 }
+      59% { transform: scaleY(var(--third)); opacity: 1 }
+    }
+    @keyframes micVoiceReplay {
+      0%,19%,71%,100% { transform: scaleY(.12); opacity: 0 }
+      32% { transform: scaleY(var(--first)); opacity: 1 }
+      46% { transform: scaleY(var(--second)); opacity: 1 }
+      59% { transform: scaleY(var(--third)); opacity: 1 }
+    }
+    @keyframes micStand {
+      0%,11%,100% { transform: none }
+      24% { transform: scale(1.04,.88) }
+      48% { transform: scale(.96,1.06) }
+      71% { transform: scale(1.03,.94) }
+      86% { transform: scale(.99,1.025) }
+    }
+    @keyframes micStandReplay {
+      0%,11%,100% { transform: none }
+      24% { transform: scale(1.04,.88) }
+      48% { transform: scale(.96,1.06) }
+      71% { transform: scale(1.03,.94) }
+      86% { transform: scale(.99,1.025) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mic .stand, svg.mic .capsule, svg.mic .level { animation: none }
+    }
+  </style>
+  <g class="stand" fill="none" stroke="#0051E6" stroke-width="3" stroke-linecap="round">
+    <path d="M4 11C4 15.7 7.3 18.5 12 18.5S20 15.7 20 11M12 18.5V21.5"/>
+  </g>
+  <g class="capsule">
+    <rect x="7" y="1.25" width="10" height="14.5" rx="5" fill="#08A5FA"/>
+    <path d="M7 6.25H9.75M7 9.25H9.75" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g fill="#FF486B" opacity="1">
+    <rect class="level left" x="6.5" y="5.75" width="3" height="5.5" rx="1.5"/>
+    <rect class="level center" x="10.5" y="2.5" width="3" height="12" rx="1.5"/>
+    <rect class="level right" x="14.5" y="5.75" width="3" height="5.5" rx="1.5"/>
+  </g>
+</svg>
