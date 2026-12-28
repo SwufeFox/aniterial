@@ -1,45 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi-help" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Help">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="jelly-help" role="img" aria-label="Help">
   <style>
-    .mi-help .hook { transform-origin:12px 14.5px; animation:miHelpAsk 800ms ease-in-out }
-    .mi-help .dot { transform-origin:12px 17.9px; animation:miHelpDot 800ms ease-in-out }
-    svg.mi-help:hover .hook { animation-name:miHelpAskAgain }
-    svg.mi-help:hover .dot { animation-name:miHelpDotAgain }
-    @keyframes miHelpAsk {
+    .jelly-help .help-body { transform-origin:12px 12px; --motion:help-pop }
+    .jelly-help .help-hook { transform-origin:12px 13px; --motion:help-ask }
+    .jelly-help .help-dot { transform-origin:12px 17.4px; --motion:help-hop }
+    @media (prefers-reduced-motion:no-preference) {
+      .jelly-help .help-load, svg.jelly-help:hover .help-replay {
+        animation:var(--motion) .8s cubic-bezier(.4,0,.25,1) 1;
+      }
+    }
+    @keyframes help-pop {
       0%,100% { transform:none }
-      16% { transform:rotate(-8deg) scale(1.08,.84) }
-      42% { transform:translateY(-.35px) rotate(17deg) scale(.97,1.09) }
-      68% { transform:rotate(-5deg) scale(1.03,.97) }
-      85% { transform:rotate(2deg) }
+      15% { transform:translateY(1px) scale(1.09,.9) }
+      36% { transform:translateY(-.95px) scale(.95,1.07) }
+      58% { transform:translateY(.5px) scale(1.05,.95) }
+      77% { transform:translateY(-.2px) scale(.98,1.02) }
     }
-    @keyframes miHelpAskAgain {
+    @keyframes help-ask {
       0%,100% { transform:none }
-      16% { transform:rotate(-8deg) scale(1.08,.84) }
-      42% { transform:translateY(-.35px) rotate(17deg) scale(.97,1.09) }
-      68% { transform:rotate(-5deg) scale(1.03,.97) }
-      85% { transform:rotate(2deg) }
+      16% { transform:translateY(.35px) rotate(-10deg) scale(1,.93) }
+      39% { transform:translateY(-.7px) rotate(19deg) }
+      64% { transform:rotate(-8deg) }
+      82% { transform:rotate(3deg) }
     }
-    @keyframes miHelpDot {
-      0%,26%,100% { transform:none }
-      42% { transform:translateY(-.65px) scale(.9,1.08) }
-      63% { transform:translateY(.95px) scale(1.2,.78) }
-      81% { transform:translateY(-.22px) scale(.96,1.04) }
-    }
-    @keyframes miHelpDotAgain {
-      0%,26%,100% { transform:none }
-      42% { transform:translateY(-.65px) scale(.9,1.08) }
-      63% { transform:translateY(.95px) scale(1.2,.78) }
-      81% { transform:translateY(-.22px) scale(.96,1.04) }
-    }
-    @media (prefers-reduced-motion:reduce) {
-      .mi-help .hook,.mi-help .dot { animation:none !important }
+    @keyframes help-hop {
+      0%,22%,100% { transform:none }
+      36% { transform:translateY(.55px) scale(1.18,.78) }
+      51% { transform:translateY(-.85px) scale(.9,1.1) }
+      68% { transform:translateY(.36px) scale(1.11,.88) }
+      84% { transform:translateY(-.28px) }
     }
   </style>
-  <g fill="#001BC7">
-    <circle cx="12" cy="12" r="10"/>
-  </g>
-  <g fill="#08F3D1">
-    <path class="hook" fill="none" stroke="#08F3D1" stroke-width="2.25" stroke-linecap="round"
-      d="M8.9 8.15C9.28 6.84 10.45 6 11.95 6C13.65 6 15 7.27 15 8.92C15 11.35 12 11.6 12 14.5"/>
-    <circle class="dot" cx="12" cy="17.9" r="1.42"/>
+  <g class="help-body help-load">
+    <g class="help-body help-replay">
+      <circle cx="12" cy="12" r="10" fill="#967BFF"/>
+      <path d="M2.4 14.8A10 10 0 0 0 21.6 14.8C18.25 23.25 5.75 23.25 2.4 14.8Z" fill="#7538E6"/>
+      <g class="help-hook help-load">
+        <path class="help-hook help-replay" d="M8.62 8.43C9.05 7 10.39 6.05 12.06 6.05C14.1 6.05 15.42 7.33 15.42 8.91C15.42 11.39 12 11.13 12 13.38" fill="none" stroke="white" stroke-width="2.85" stroke-linecap="round"/>
+      </g>
+      <g class="help-dot help-load">
+        <circle class="help-dot help-replay" cx="12" cy="17.4" r="1.72" fill="white"/>
+      </g>
+    </g>
   </g>
 </svg>
