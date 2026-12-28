@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mail_outline" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    svg.mi_mail_outline .mail-body {
+      transform-origin: 12px 12px;
+      animation: mi_mail_outline_body 800ms ease-in-out;
+    }
+    svg.mi_mail_outline .mail-flap {
+      transform-origin: 12px 6.65px;
+      animation: mi_mail_outline_flap 800ms cubic-bezier(.42,0,.32,1);
+    }
+    svg.mi_mail_outline:hover .mail-body {
+      animation-name: mi_mail_outline_body, mi_mail_outline_body_replay;
+    }
+    svg.mi_mail_outline:hover .mail-flap {
+      animation-name: mi_mail_outline_flap, mi_mail_outline_flap_replay;
+    }
+    @keyframes mi_mail_outline_body {
+      0%,100% { transform: translateY(0) scale(1); }
+      11% { transform: translateY(.5px) scale(1.045,.915); }
+      25% { transform: translateY(1.45px) scale(.973,1.012); }
+      37% { transform: translateY(1.88px) scale(.982,.968); }
+      55% { transform: translateY(-.35px) scale(.99,1.04); }
+      64% { transform: translateY(.64px) scale(1.062,.89); }
+      75% { transform: translateY(-.26px) scale(.976,1.045); }
+      86% { transform: translateY(.09px) scale(1.012,.98); }
+    }
+    @keyframes mi_mail_outline_flap {
+      0%,100% { transform: scaleY(1); }
+      9% { transform: scaleY(1.09); }
+      33% { transform: scaleY(-.99); }
+      43% { transform: scaleY(-.87); }
+      60% { transform: scaleY(1.14); }
+      71% { transform: scaleY(.83); }
+      81% { transform: scaleY(1.052); }
+      90% { transform: scaleY(.983); }
+    }
+    @keyframes mi_mail_outline_body_replay {
+      0%,100% { transform: translateY(0) scale(1); }
+      11% { transform: translateY(.5px) scale(1.045,.915); }
+      25% { transform: translateY(1.45px) scale(.973,1.012); }
+      37% { transform: translateY(1.88px) scale(.982,.968); }
+      55% { transform: translateY(-.35px) scale(.99,1.04); }
+      64% { transform: translateY(.64px) scale(1.062,.89); }
+      75% { transform: translateY(-.26px) scale(.976,1.045); }
+      86% { transform: translateY(.09px) scale(1.012,.98); }
+    }
+    @keyframes mi_mail_outline_flap_replay {
+      0%,100% { transform: scaleY(1); }
+      9% { transform: scaleY(1.09); }
+      33% { transform: scaleY(-.99); }
+      43% { transform: scaleY(-.87); }
+      60% { transform: scaleY(1.14); }
+      71% { transform: scaleY(.83); }
+      81% { transform: scaleY(1.052); }
+      90% { transform: scaleY(.983); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mail_outline .mail-body, svg.mi_mail_outline .mail-flap { animation: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mail-body" stroke-width="2.3">
+    <g class="mail-flap" stroke="#009B74" stroke-linecap="round">
+      <path d="M3.6 6.65 9.95 11.65C11.36 12.76 12.64 12.76 14.05 11.65L20.4 6.65"/>
+    </g>
+    <rect x="2.95" y="5.15" width="18.1" height="13.7" rx="3" stroke="#22CA91"/>
+  </g>
+</svg>
