@@ -125,6 +125,7 @@ const gallery = {
   "mi_delete": [1, "delete"],
   "mi_directions_car": [7, "directions_car"],
   "mi_done": [1, "done"],
+  "mi_double_arrow": [1, "double_arrow"],
   "mi_emoji_events": [7, "emoji_events"],
   "mi_expand_less": [1, "expand_less"],
   "mi_face": [3, "face"],
