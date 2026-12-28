@@ -1,50 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-restaurant" role="img" aria-label="Restaurant">
+<svg xmlns="http://www.w3.org/2000/svg" class="restaurant" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Restaurant">
   <style>
-    .mi-restaurant .fork {
-      transform-origin: 8px 20px;
-      --ready: -6deg;
-      --tap: 6.3deg;
-      --bounce: -4deg;
-      --settle: 1.4deg;
-      animation: restaurantClink 800ms ease-in-out;
+    svg.restaurant .fork { transform-origin: 8px 22px }
+    svg.restaurant .knife { transform-origin: 17px 22px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.restaurant .fork > g, svg.restaurant:hover > .fork {
+        animation: restaurant-fork .8s ease-in-out;
+        transform-origin: 8px 22px;
+      }
+      svg.restaurant .knife > g, svg.restaurant:hover > .knife {
+        animation: restaurant-knife .8s ease-in-out;
+        transform-origin: 17px 22px;
+      }
     }
-    .mi-restaurant .knife {
-      transform-origin: 19px 20px;
-      --ready: 6deg;
-      --tap: -6.3deg;
-      --bounce: 5deg;
-      --settle: -2deg;
-      animation: restaurantClink 720ms ease-in-out 80ms;
+    @keyframes restaurant-fork {
+      0%, 84%, 100% { transform: none }
+      14% { transform: rotate(3deg) scale(1.1,.85) }
+      34% { transform: translateY(-.8px) rotate(-9deg) scale(.96,1.03) }
+      51% { transform: rotate(3deg) scale(1.06,.92) }
+      66% { transform: rotate(-2deg) scale(.99,1.025) }
     }
-    svg.mi-restaurant:hover .fork, svg.mi-restaurant:hover .knife {
-      animation-name: restaurantReplay;
-    }
-    @keyframes restaurantClink {
-      0%,100% { transform: none }
-      19% { transform: rotate(var(--ready)) scale(1.04,.94) }
-      44% { transform: rotate(var(--tap)) scale(1,1.02) }
-      63% { transform: rotate(var(--bounce)) scale(1.04,.96) }
-      82% { transform: rotate(var(--settle)) scale(.99,1.015) }
-    }
-    @keyframes restaurantReplay {
-      0%,100% { transform: none }
-      19% { transform: rotate(var(--ready)) scale(1.04,.94) }
-      44% { transform: rotate(var(--tap)) scale(1,1.02) }
-      63% { transform: rotate(var(--bounce)) scale(1.04,.96) }
-      82% { transform: rotate(var(--settle)) scale(.99,1.015) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-restaurant .fork, .mi-restaurant .knife { animation: none !important }
+    @keyframes restaurant-knife {
+      0%, 16%, 100% { transform: none }
+      30% { transform: rotate(-3deg) scale(1.1,.85) }
+      50% { transform: translateY(-.8px) rotate(9deg) scale(.96,1.03) }
+      67% { transform: rotate(-3deg) scale(1.06,.92) }
+      82% { transform: rotate(2deg) scale(.99,1.025) }
     }
   </style>
-  <g fill="#00CBAA">
-    <g class="fork">
-      <rect x="7" y="10" width="2" height="12" rx="1" fill="#3F48B5"/>
-      <path d="M3 3a1 1 0 0 1 2 0v5.5h2V3a1 1 0 0 1 2 0v5.5h2V3a1 1 0 0 1 2 0v5.5a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="fork">
+    <g>
+      <rect x="6.25" y="9" width="3.5" height="13" rx="1.75" fill="#ff5623"/>
+      <path fill="#ff8a00" d="M4 3a1 1 0 0 1 2 0v4.5a.5.5 0 0 0 1 0V3a1 1 0 0 1 2 0v4.5a.5.5 0 0 0 1 0V3a1 1 0 0 1 2 0v5a4 4 0 0 1-8 0Z"/>
     </g>
-    <g class="knife">
-      <rect x="18" y="11" width="2" height="11" rx="1" fill="#3F48B5"/>
-      <path d="M20 3V13.5h-3a2 2 0 0 1-2-2V6.4c0-2.05 2-3.92 3.8-4.37A1 1 0 0 1 20 3Z"/>
+  </g>
+  <g class="knife">
+    <g>
+      <rect x="15.25" y="10" width="3.5" height="12" rx="1.75" fill="#ff5623"/>
+      <path fill="#ff8a00" d="M14 11.75V10c0-3.24 1.6-6.16 4.19-7.76C19.02 1.72 20 2.18 20 3.2v8.55c0 .69-.56 1.25-1.25 1.25h-3.5C14.56 13 14 12.44 14 11.75Z"/>
     </g>
   </g>
 </svg>
