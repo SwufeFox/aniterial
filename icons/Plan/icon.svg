@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="plan" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Plan">
+  <style>
+    .plan .sheet { transform-origin: 12px 12px; --motion: plan-press }
+    .plan .tick { transform-origin: 7.5px var(--y); --motion: plan-check }
+    .plan .bar { transform-origin: 11.5px var(--y); --motion: plan-line }
+    .plan .sheet, .plan .tick, .plan .bar {
+      animation: var(--motion) var(--duration, .8s) ease-in-out var(--delay, 0s) backwards;
+    }
+    .plan .replay { animation: none }
+    svg.plan:hover .replay {
+      animation: var(--motion) var(--duration, .8s) ease-in-out var(--delay, 0s) backwards;
+    }
+    @keyframes plan-press {
+      0%, 48%, 100% { transform: scale(1) }
+      12% { transform: scale(1.04,.92) }
+      29% { transform: scale(.98,1.05) }
+      76% { transform: scale(1.025,.965) }
+      89% { transform: scale(.99,1.015) }
+    }
+    @keyframes plan-check {
+      0% { stroke-dashoffset: 6; transform: scale(.75,.55) }
+      55% { stroke-dashoffset: 0; transform: scale(1.13,1.16) }
+      78% { transform: scale(.96,.94) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes plan-line {
+      0%, 30%, 100% { transform: scaleX(1) }
+      49% { transform: scaleX(.74) }
+      72% { transform: scaleX(1.08) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.plan * { animation: none !important }
+    }
+  </style>
+  <g class="sheet">
+    <g class="sheet replay">
+      <rect x="2" y="2" width="20" height="20" rx="5.75" fill="#1aca94"/>
+      <path fill="#008267" d="M16.25 22A5.75 5.75 0 0 0 22 16.25Q21.8 17.6 20.4 17.6H19.3A1.85 1.85 0 0 0 17.45 19.45V20.6Q17.45 21.8 16.25 22Z"/>
+      <g fill="none" stroke="white" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" style="--duration:.4s">
+        <g style="--y:7px;--delay:.04s">
+          <g class="tick"><path class="tick replay" d="M6 7l1.2 1.2 2.1-2.4"/></g>
+          <g class="bar"><rect class="bar replay" stroke="none" fill="white" x="11.5" y="6.05" width="7.7" height="1.9" rx=".95"/></g>
+        </g>
+        <g style="--y:12px;--delay:.22s">
+          <g class="tick"><path class="tick replay" d="M6 12l1.2 1.2 2.1-2.4"/></g>
+          <g class="bar"><rect class="bar replay" stroke="none" fill="white" x="11.5" y="11.05" width="6.2" height="1.9" rx=".95"/></g>
+        </g>
+        <g style="--y:17px;--delay:.4s">
+          <g class="tick"><path class="tick replay" d="M6 17l1.2 1.2 2.1-2.4"/></g>
+          <g class="bar"><rect class="bar replay" stroke="none" fill="white" x="11.5" y="16.05" width="4.7" height="1.9" rx=".95"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
