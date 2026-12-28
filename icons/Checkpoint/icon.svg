@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="checkpoint" width="128" height="128" viewBox="0 0 24 24" fill="#BF1450" role="img" aria-label="Checkpoint">
+  <style>
+    #checkpoint .mast { transform-origin: 4.5px 21px }
+    #checkpoint .cloth { transform-origin: 5px 9px }
+    #checkpoint .foot { transform-origin: 5px 22px }
+    @media (prefers-reduced-motion: no-preference) {
+      #checkpoint .mast > .mast, svg#checkpoint:hover > .mast {
+        animation: checkpoint-plant .8s ease-in-out;
+      }
+      #checkpoint .cloth > .cloth, svg#checkpoint:hover .mast > .cloth {
+        animation: checkpoint-wave .8s ease-in-out;
+      }
+      #checkpoint .foot > .foot, svg#checkpoint:hover > .foot {
+        animation: checkpoint-impact .8s ease-in-out;
+      }
+    }
+    @keyframes checkpoint-plant {
+      0% { transform: translateY(-1.5px) rotate(-4deg) }
+      20% { transform: scale(1.05,.83) }
+      39% { transform: scale(.99,1.055) }
+      57% { transform: scaleY(.98) }
+      75%,100% { transform: none }
+    }
+    @keyframes checkpoint-wave {
+      0%,20% { transform: skewY(9deg) scaleX(.52) }
+      45% { transform: skewY(-6deg) scaleX(1.06) }
+      65% { transform: skewY(4deg) scaleX(.94) }
+      83% { transform: skewY(-2deg) scaleX(1.015) }
+      100% { transform: none }
+    }
+    @keyframes checkpoint-impact {
+      0%,12% { transform: none }
+      24% { transform: scale(1.21,.68) }
+      40% { transform: scale(.94,1.09) }
+      59%,100% { transform: none }
+    }
+  </style>
+  <g class="mast">
+    <g class="mast">
+      <g class="cloth">
+        <path class="cloth" fill="#FF496C" d="M5 3.5C11.5-1.1 14.4 8 20 4.15C21 3.47 22 4.16 22 5.35V13.2Q22 13.9 21.5 14.4C15.8 20 12 11 5 14.6Z"/>
+      </g>
+      <rect x="3" y="2.25" width="3" height="19.5" rx="1.5"/>
+    </g>
+  </g>
+  <g class="foot">
+    <rect class="foot" x="1.5" y="19.5" width="7" height="2.5" rx="1.25"/>
+  </g>
+</svg>
