@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="aniterial-cursor">
+  <title>Cursor</title>
+  <style>
+    #aniterial-cursor .pointer { transform-origin: 11px 11px }
+    #aniterial-cursor .rays { transform-origin: 5.4px 5.4px }
+    @keyframes cursor-press {
+      0%, 100% { transform: none }
+      18% { transform: translate(.9px,.9px) rotate(-4deg) }
+      36% { transform: translate(-.55px,-.55px) scale(.79,.72) }
+      57% { transform: translate(.55px,.55px) scale(1.04,1.08) }
+      76% { transform: translate(-.12px,-.12px) scale(.98) }
+    }
+    @keyframes cursor-flash {
+      0%, 36% { opacity: 0; transform: scale(.25) }
+      47% { opacity: 1; transform: scale(.78) }
+      58% { opacity: 1; transform: scale(1) }
+      82%, 100% { opacity: 0; transform: scale(1.12) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #aniterial-cursor .intro.pointer,
+      svg#aniterial-cursor:hover .replay.pointer { animation: cursor-press .8s ease-in-out }
+      #aniterial-cursor .intro.rays,
+      svg#aniterial-cursor:hover .replay.rays { animation: cursor-flash .8s ease-out }
+      svg#aniterial-cursor:hover .intro { animation: none }
+      svg#aniterial-cursor:hover .intro.rays { opacity: 1 }
+      svg#aniterial-cursor:hover .replay.rays { opacity: 0 }
+    }
+  </style>
+  <g class="replay pointer">
+    <g class="intro pointer" fill="#ff456b">
+      <path d="M2.65 4.85C2.08 2.8 4.02 1.42 5.84 2.36L20.4 10.32C22.06 11.23 21.8 13.3 20.04 13.75L14.95 15.05Q12.68 15.63 11.88 17.88L10.92 20.58C10.2 22.6 7.78 22.46 7.22 20.55Z"/>
+      <path fill="#d81050" d="M2.98 5.98L13.44 15.73Q12.35 16.55 11.88 17.88L10.92 20.58C10.2 22.6 7.78 22.46 7.22 20.55Z"/>
+    </g>
+  </g>
+  <g class="replay rays" fill="none" stroke="#ff456b" stroke-width="1.25" stroke-linecap="round">
+    <g class="intro rays" opacity="0">
+      <path d="M1.4 5.4h1.45M2.35 2.35l1.1 1.1M5.4 1.4v1.45"/>
+    </g>
+  </g>
+</svg>
