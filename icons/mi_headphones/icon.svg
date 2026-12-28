@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Headphones">
+  <style>
+    .mi-headphones { transform-origin:12px 14px; animation:mi-hp-flex 800ms ease-in-out }
+    .mi-headphones .pad { transform-origin:4px 14px; animation:mi-hp-pivot 800ms ease-in-out }
+    svg:hover .mi-headphones { animation-name:mi-hp-flex-again }
+    svg:hover .mi-headphones .pad { animation-name:mi-hp-pivot-again }
+    @keyframes mi-hp-flex {
+      0%,100% { transform:none }
+      26% { transform:translateY(-.7px) scale(1.1,.91) }
+      49% { transform:translateY(.45px) scale(.91,1.08) }
+      68% { transform:scale(1.04,.965) }
+      84% { transform:scale(.99,1.01) }
+    }
+    @keyframes mi-hp-flex-again {
+      0%,100% { transform:none }
+      26% { transform:translateY(-.7px) scale(1.1,.91) }
+      49% { transform:translateY(.45px) scale(.91,1.08) }
+      68% { transform:scale(1.04,.965) }
+      84% { transform:scale(.99,1.01) }
+    }
+    @keyframes mi-hp-pivot {
+      0%,10%,100% { transform:none }
+      34% { transform:rotate(12deg) }
+      57% { transform:rotate(-10deg) scale(.94,1.04) }
+      75% { transform:rotate(5deg) }
+      90% { transform:rotate(-1.5deg) }
+    }
+    @keyframes mi-hp-pivot-again {
+      0%,10%,100% { transform:none }
+      34% { transform:rotate(12deg) }
+      57% { transform:rotate(-10deg) scale(.94,1.04) }
+      75% { transform:rotate(5deg) }
+      90% { transform:rotate(-1.5deg) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi-headphones, .mi-headphones .pad { animation:none !important }
+    }
+  </style>
+  <g class="mi-headphones">
+    <g fill="none" stroke="#0848F8" stroke-width="2" stroke-linecap="round">
+      <path d="M4 14V12a8 8 0 0 1 16 0v2"/>
+    </g>
+    <g fill="#00DEB6">
+      <rect class="pad" x="3" y="13" width="6" height="8" rx="2"/>
+      <g transform="translate(24 0) scale(-1 1)">
+        <rect class="pad" x="3" y="13" width="6" height="8" rx="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
