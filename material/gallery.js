@@ -229,5 +229,6 @@ const gallery = {
   "mi_save": [2, "save"],
   "mi_save_alt": [2, "save_alt"],
   "mi_print": [2, "print"],
-  "mi_content_paste": [2, "content_paste", "paste"]
+  "mi_content_paste": [2, "content_paste", "paste"],
+  "mi_edit_note": [2, "edit_note"]
 }
