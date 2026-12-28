@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Aniterial</title>
+<style>
+body{margin:5vh auto;padding:0 4vw;max-width:1250px;color:#20213b;background:#f5f5fa;font:15px system-ui}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{letter-spacing:-2px;font-size:42px;margin:0}p{color:#60627a}input,button,article,select{font:inherit;border:0;border-radius:18px;background:white;color:inherit}input,select{padding:12px 16px;max-width:50vw}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:14px;margin:25px 0}
+article{text-align:center;padding:10px 0 14px}button{display:block;width:100%;cursor:pointer;font-weight:550;padding:15px 0}img{margin:0 auto 18px;display:block;object-fit:contain}
+article:hover{box-shadow:0 4px 20px #45428118}a{color:#696598;font-size:12px;text-decoration:none;margin:0 4px}a:hover{text-decoration:underline}
+</style>
+<header><h1>Aniterial</h1><div><input placeholder="搜索图标" aria-label="搜索图标"> <select aria-label="预览尺寸"><option>24</option><option>48</option><option selected>80</option><option>128</option></select></div></header>
+<p>点击图标重播动画 · <span></span></p><main></main>
+<script>
+const names='Activity Agent Approval Archive ArrowRight Assign Attach Bell Billing Board Bolt Bookmark Branch Calendar Camera Cart Check Checkpoint Chevron Close Cloud Code Coin Columns Connect Context Copy Cursor Database Diff Download Edit Enter Expand Export ExternalLink Eye File Filter Flame Folder Gem Gift Globe GraduationCap Group History Home Image Inbox Invite Key Knowledge Lightbulb Like Link Location Lock Mail Medal Memory Mention Mic Model Monitor Moon More Music PartyPopper Pause Pin Plan Play Plus Priority Prompt Queue Reasoning Reply Repost Restore Retry Rocket RunLog Search Send Settings Share Sidebar Smartphone Sort Sources Sparkles Sprout Star Status Stop Sun Table Tag'.split(' '),main=document.querySelector('main'),size=document.querySelector('select'),search=document.querySelector('input')
+function filter(){let n=0;for(let card of main.children){card.hidden=!card.dataset.name.toLowerCase().includes(search.value.trim().toLowerCase());if(!card.hidden)n++}document.querySelector('span').textContent=n+' 个图标'}
+for(const name of names){
+ const base='icons/'+name+'/',card=document.createElement('article')
+ card.dataset.name=name
+ card.innerHTML='<button><img alt="">'+name+'</button>'+[['SVG',base+'icon.svg'],['PNG',base+'icon.png'],['原图','refs/'+name+'/source.png'],['设计',base+'concept.png'],['分层',base+'parts.png']].map(([t,url])=>'<a target="_blank" href="'+url+'">'+t+'</a>').join('')
+ const image=card.querySelector('img')
+ image.width=image.height=+size.value
+ image.onerror=()=>{card.remove();filter()}
+ card.querySelector('button').onclick=()=>image.src=base+'icon.svg?v='+Date.now()
+ main.append(card);image.src=base+'icon.svg'
+}
+size.onchange=()=>document.querySelectorAll('img').forEach(i=>i.width=i.height=+size.value)
+search.oninput=filter;filter()
+</script></html>

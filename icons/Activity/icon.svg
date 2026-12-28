@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="activity" role="img" aria-label="Activity">
+  <style>
+    @keyframes activity-beat {
+      0%, 100% { transform: scaleY(1) }
+      15% { transform: scaleY(.48) }
+      32% { transform: scaleY(1.27) }
+      48% { transform: scaleY(.81) }
+      64% { transform: scaleY(1.09) }
+      81% { transform: scaleY(.97) }
+    }
+    @keyframes activity-signal {
+      0%, 36%, 100% { transform: scale(1) }
+      47% { transform: scale(.74, .85) }
+      61% { transform: scale(1.25, 1.44) }
+      75% { transform: scale(.92) }
+      88% { transform: scale(1.04) }
+    }
+    svg.activity .wave { transform-origin: 11px 12px }
+    svg.activity .signal { transform-origin: 21.25px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.activity .wave.start, svg.activity:hover .wave.replay {
+        animation: activity-beat .8s ease-in-out 1;
+      }
+      svg.activity .signal.start, svg.activity:hover .signal.replay {
+        animation: activity-signal .8s ease-in-out 1;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#1ACF98" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.5 12H6.5"/>
+    <g class="wave replay">
+      <g class="wave start">
+        <path d="M6.5 12 9.25 5 13.25 19 16 12"/>
+      </g>
+    </g>
+    <path d="M16 12H17.75"/>
+  </g>
+  <g class="signal replay">
+    <g class="signal start">
+      <circle cx="21.25" cy="12" r="1.65" fill="#009B71"/>
+    </g>
+  </g>
+</svg>
