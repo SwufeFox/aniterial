@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pause_circle_filled" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Pause">
+  <style>
+    svg.mi_pause_circle_filled .pcf-disc {
+      --pcf-motion: pcf-press;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_pause_circle_filled .pcf-inset {
+      --pcf-motion: pcf-swing;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_pause_circle_filled .pcf-left {
+      --pcf-motion: pcf-close-left;
+      transform-origin: 9.4px 12px;
+    }
+    svg.mi_pause_circle_filled .pcf-right {
+      --pcf-motion: pcf-close-right;
+      transform-origin: 14.6px 12px;
+    }
+    svg.mi_pause_circle_filled .pcf-replay {
+      transform-origin: inherit;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_pause_circle_filled .pcf-load,
+      svg.mi_pause_circle_filled:hover .pcf-replay {
+        animation: var(--pcf-motion) 800ms cubic-bezier(.37, 0, .23, 1) 1;
+      }
+    }
+    @keyframes pcf-press {
+      0%, 100% { transform: scale(1); }
+      19% { transform: scale(1.05, .92); }
+      44% { transform: scale(.925, 1.05); }
+      62% { transform: scale(1.035, .974); }
+      80% { transform: scale(.989, 1.012); }
+    }
+    @keyframes pcf-swing {
+      0%, 8%, 100% { transform: rotate(0deg); }
+      29% { transform: rotate(-22deg); }
+      54% { transform: rotate(15deg); }
+      73% { transform: rotate(-5deg); }
+      89% { transform: rotate(1.5deg); }
+    }
+    @keyframes pcf-close-left {
+      0%, 92%, 100% { transform: translate(0, 0) scale(1); }
+      16% { transform: translate(-1.95px, -.9px) scale(1.13, .61); }
+      37% { transform: translate(.78px, .25px) scale(.82, 1.14); }
+      51% { transform: translate(.53px, 0) scale(.93, 1.06); }
+      65% { transform: translate(-.4px, -.12px) scale(1.08, .92); }
+      79% { transform: translate(.12px, 0) scale(.975, 1.026); }
+    }
+    @keyframes pcf-close-right {
+      0%, 8%, 100% { transform: translate(0, 0) scale(1); }
+      26% { transform: translate(1.95px, .9px) scale(1.13, .61); }
+      47% { transform: translate(-.8px, -.25px) scale(.82, 1.14); }
+      59% { transform: translate(-.47px, 0) scale(.94, 1.05); }
+      72% { transform: translate(.4px, .12px) scale(1.08, .92); }
+      86% { transform: translate(-.12px, 0) scale(.975, 1.026); }
+    }
+  </style>
+  <g class="pcf-disc pcf-load">
+    <g class="pcf-replay">
+      <circle cx="12" cy="12" r="10.2" fill="#339CFF"/>
+      <g class="pcf-inset pcf-load">
+        <g class="pcf-replay">
+          <path fill="#0767F8" d="M20.55 7.95A9.45 9.45 0 0 1 7.05 20.05C14.6 22.12 22.55 14.8 20.55 7.95Z"/>
+        </g>
+      </g>
+      <g class="pcf-left pcf-load" fill="#FFF">
+        <g class="pcf-replay">
+          <rect x="7.9" y="7.3" width="3" height="9.4" rx="1.5"/>
+        </g>
+      </g>
+      <g class="pcf-right pcf-load" fill="#FFF">
+        <g class="pcf-replay">
+          <rect x="13.1" y="7.3" width="3" height="9.4" rx="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
