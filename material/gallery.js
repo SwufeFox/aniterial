@@ -264,5 +264,6 @@ const gallery = {
   "mi_more_vert": [1, "more_vert"],
   "mi_more": [1, "more"],
   "mi_drag_indicator": [1, "drag_indicator"],
-  "mi_apps": [1, "apps"]
+  "mi_apps": [1, "apps"],
+  "mi_apps_outage": [1, "apps_outage"]
 }
