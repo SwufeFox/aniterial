@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ani-more" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="More">
+  <style>
+    .ani-more .left { --hop: more-left; transform-origin: 4.5px 12px }
+    .ani-more .middle { --hop: more-middle; transform-origin: 12px 12px }
+    .ani-more .right { --hop: more-right; transform-origin: 19.5px 12px }
+    .ani-more circle { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .ani-more > g, svg.ani-more:hover circle {
+        animation: var(--hop) 0.8s ease-in-out 1;
+      }
+    }
+    @keyframes more-left {
+      0%, 70%, 100% { transform: none }
+      10% { transform: translateY(.6px) scale(1.13,.8); animation-timing-function: ease-out }
+      30% { transform: translateY(-3.6px) scale(.94,1.07); animation-timing-function: ease-in }
+      49% { transform: translateY(.48px) scale(1.12,.84) }
+      59% { transform: translateY(-.55px) scale(.97,1.04) }
+    }
+    @keyframes more-middle {
+      0%, 15%, 85%, 100% { transform: none }
+      25% { transform: translateY(.6px) scale(1.13,.8); animation-timing-function: ease-out }
+      45% { transform: translateY(-4.4px) scale(.93,1.08); animation-timing-function: ease-in }
+      64% { transform: translateY(.54px) scale(1.14,.82) }
+      74% { transform: translateY(-.7px) scale(.96,1.05) }
+    }
+    @keyframes more-right {
+      0%, 30%, 100% { transform: none }
+      40% { transform: translateY(.6px) scale(1.13,.8); animation-timing-function: ease-out }
+      60% { transform: translateY(-3.6px) scale(.94,1.07); animation-timing-function: ease-in }
+      79% { transform: translateY(.48px) scale(1.12,.84) }
+      89% { transform: translateY(-.55px) scale(.97,1.04) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="left"><circle cx="4.5" cy="12" r="3" fill="#42B4FF"/></g>
+  <g class="middle"><circle cx="12" cy="12" r="3" fill="#1595FA"/></g>
+  <g class="right"><circle cx="19.5" cy="12" r="3" fill="#42B4FF"/></g>
+</svg>
