@@ -317,5 +317,6 @@ const gallery = {
   "mi_new_releases": [6, "new_releases"],
   "mi_verified": [6, "verified"],
   "mi_security": [6, "security"],
-  "mi_shield": [6, "shield"]
+  "mi_shield": [6, "shield"],
+  "mi_gpp_good": [6, "gpp_good"]
 }
