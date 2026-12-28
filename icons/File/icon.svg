@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ani-file" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="File">
+  <style>
+    @keyframes file-sheet {
+      0%, 100% { transform: none }
+      15% { transform: scale(1.07,.88) }
+      36% { transform: translateY(-.45px) scale(.96,1.045) }
+      55% { transform: scale(1.025,.965) }
+      73% { transform: scale(.99,1.012) }
+    }
+    @keyframes file-turn {
+      0%, 100% { transform: none }
+      24% { transform: matrix(.55,.45,.45,.55,0,0) }
+      47% { transform: matrix(1.08,-.08,-.08,1.08,0,0) }
+      64% { transform: matrix(.97,.03,.03,.97,0,0) }
+      80% { transform: none }
+    }
+    @keyframes file-write {
+      0%, 100% { transform: none }
+      22%, 35% { transform: scaleX(.2) }
+      72% { transform: scaleX(1.08) }
+      87% { transform: scaleX(.98) }
+    }
+    .ani-file .sheet { transform-origin: 12px 22px; --motion: file-sheet }
+    .ani-file .turn { transform-origin: 16.75px 5.25px; --motion: file-turn }
+    .ani-file .line { transform-origin: 7px 12px; --motion: file-write; --span: .7s }
+    .ani-file .last { transform-origin: 7px 16px; --lag: .1s }
+    .ani-file .load, svg.ani-file:hover .replay {
+      animation: var(--motion) var(--span,.8s) ease-in-out var(--lag,0s) 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ani-file .load, svg.ani-file:hover .replay { animation: none }
+    }
+  </style>
+  <g class="sheet load">
+    <g class="sheet replay">
+      <path fill="#087FF9" d="M8 2h5.5a3.5 3.5 0 0 1 2.475 1.025l3 3A3.5 3.5 0 0 1 20 8.5V18a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4Z"/>
+      <g class="turn load">
+        <path class="turn replay" fill="#A3D7FF" d="M13.5 2a3.5 3.5 0 0 1 2.475 1.025l3 3A3.5 3.5 0 0 1 20 8.5h-4.1a2.4 2.4 0 0 1-2.4-2.4Z"/>
+      </g>
+      <g fill="white">
+        <g class="line load">
+          <rect class="line replay" x="7" y="11" width="10" height="2" rx="1"/>
+        </g>
+        <g class="line last load">
+          <rect class="line last replay" x="7" y="15" width="7.2" height="2" rx="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
