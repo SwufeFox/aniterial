@@ -275,5 +275,6 @@ const gallery = {
   "mi_view_week": [1, "view_week"],
   "mi_view_stream": [1, "view_stream"],
   "mi_dashboard": [1, "dashboard"],
-  "mi_dashboard_customize": [1, "dashboard_customize"]
+  "mi_dashboard_customize": [1, "dashboard_customize"],
+  "mi_space_dashboard": [1, "space_dashboard"]
 }
