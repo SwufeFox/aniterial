@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_arrow_upward" role="img" aria-label="Arrow upward">
+  <style>
+    svg.mi_arrow_upward .miau-head { transform-origin: 12px 1.8px; }
+    svg.mi_arrow_upward .miau-stem { transform-origin: 12px 6.4px; }
+    svg.mi_arrow_upward .miau-load.miau-head,
+    svg.mi_arrow_upward:hover .miau-replay.miau-head {
+      animation: miau-lift .8s cubic-bezier(.36,0,.28,1) both;
+    }
+    svg.mi_arrow_upward .miau-load.miau-stem,
+    svg.mi_arrow_upward:hover .miau-replay.miau-stem {
+      animation: miau-pull .8s cubic-bezier(.36,0,.28,1) both;
+    }
+    svg.mi_arrow_upward:hover .miau-load { animation-duration: 0s; }
+    @keyframes miau-lift {
+      0%, 100% { transform: translateY(0) scale(1); }
+      18% { transform: translateY(4.7px) scale(1.1,.78); }
+      35% { transform: translateY(-.95px) scale(.88,1.08); }
+      49% { transform: translateY(-.74px) scale(1.04,.91); }
+      66% { transform: translateY(1.42px) scale(1.055,.93); }
+      81% { transform: translateY(-.46px) scale(.974,1.03); }
+      92% { transform: translateY(.14px) scale(1.01,.99); }
+    }
+    @keyframes miau-pull {
+      0%, 100% { transform: translateY(0) scale(1); }
+      18% { transform: translateY(4.2px) scale(1.14,.76); }
+      35% { transform: translateY(.5px) scale(.93,.99); }
+      49% { transform: translateY(-1.1px) scale(1.04,.83); }
+      66% { transform: translateY(1.12px) scale(1.025,.943); }
+      72% { transform: translateY(.65px) scale(1.055,1); }
+      85% { transform: translateY(-.36px) scale(.97,.981); }
+      94% { transform: translateY(.1px) scale(1.006,1.009); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_arrow_upward g { animation: none !important; }
+    }
+  </style>
+  <g fill="none" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+    <g class="miau-load miau-stem">
+      <g class="miau-replay miau-stem">
+        <path stroke="#198FF8" d="M12 6.4V20.05"/>
+      </g>
+    </g>
+    <g class="miau-load miau-head">
+      <g class="miau-replay miau-head">
+        <path stroke="#3DA7FF" d="M4.6 11.35 12 3.95 19.4 11.35"/>
+      </g>
+    </g>
+  </g>
+</svg>
