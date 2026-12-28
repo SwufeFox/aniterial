@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="ani-tag">
+  <style>
+    .ani-tag .tag-body, .ani-tag .tag-ring { transform-origin: 7.5px 7.5px }
+    @keyframes tag-swing {
+      0%, 100% { transform: rotate(0deg) scale(1) }
+      14% { transform: rotate(-8deg) scale(1.03,.92) }
+      36% { transform: rotate(19deg) scale(.96,1.02) }
+      59% { transform: rotate(-9deg) scale(1.02,.98) }
+      78% { transform: rotate(4deg) }
+      91% { transform: rotate(-1deg) }
+    }
+    @keyframes tag-pulse {
+      0%, 25%, 100% { transform: scale(1) }
+      39% { transform: scale(.88) }
+      54% { transform: scale(1.16) }
+      70% { transform: scale(.96) }
+      85% { transform: scale(1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .ani-tag .tag-start.tag-body, svg.ani-tag:hover .tag-replay.tag-body {
+        animation: tag-swing .8s ease-in-out;
+      }
+      .ani-tag .tag-start.tag-ring, svg.ani-tag:hover .tag-replay.tag-ring {
+        animation: tag-pulse .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="tag-body tag-start">
+    <g class="tag-body tag-replay">
+      <path fill="#ff5c25" fill-rule="evenodd" d="M6.5 2H11Q12.8 2 14.1 3.3L21.1 10.3Q22 11.2 22 12.5T21.1 14.7L14.7 21.1Q13.8 22 12.5 22T10.3 21.1L3.3 14.1Q2 12.8 2 11V6.5A4.5 4.5 0 0 1 6.5 2Z
+        M5.1 7.5a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0-4.8 0Z"/>
+      <g class="tag-ring tag-start">
+        <circle class="tag-ring tag-replay" cx="7.5" cy="7.5" r="2.45" fill="none" stroke="#cf4800" stroke-width="1.1"/>
+      </g>
+    </g>
+  </g>
+</svg>
