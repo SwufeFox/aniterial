@@ -1,4 +1,11 @@
 #!/bin/sh
 export PATH="/opt/homebrew/bin:$PATH"
 uu-mkdir -p .work
-nohup python3 -u publish.py >>.work/deploy.log 2>&1 </dev/null &
+# Keep the publisher and the gallery from the same revision.
+rev=$(git rev-parse HEAD) || exit 1
+git show "$rev:publish.py" > ".work/publish-$rev.py" || exit 1
+python3 - "$rev" <<'PY'
+import subprocess,sys
+with open('.work/deploy.log','ab') as log:
+    subprocess.Popen([sys.executable,'-u','.work/publish-'+sys.argv[1]+'.py',sys.argv[1]],stdin=subprocess.DEVNULL,stdout=log,stderr=log,start_new_session=True)
+PY

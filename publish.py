@@ -8,6 +8,7 @@ fcntl.flock(lock,fcntl.LOCK_EX)
 def git(*args):
  return sp.check_output(['git',*args])
 rev=git('rev-parse','HEAD').decode().strip()
+if len(sys.argv)>1 and re.fullmatch('[0-9a-f]{40}',sys.argv[1]) and sys.argv[1]!=rev: sys.exit()
 state=base/'deployed'
 if state.exists() and state.read_text()==rev and '--force' not in sys.argv: sys.exit()
 print('Preparing',rev,flush=True)
