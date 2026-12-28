@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_check_circle_outline" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    svg.mi_check_circle_outline .halo,
+    svg.mi_check_circle_outline .sweep,
+    svg.mi_check_circle_outline .check {
+      transform-origin: 12px 12px;
+      animation-duration: 800ms;
+      animation-timing-function: cubic-bezier(.3,0,.3,1);
+    }
+    svg.mi_check_circle_outline .halo { animation-name: mi_check_circle_outline-pulse }
+    svg.mi_check_circle_outline .sweep { animation-name: mi_check_circle_outline-orbit }
+    svg.mi_check_circle_outline .check { animation-name: mi_check_circle_outline-confirm }
+    svg.mi_check_circle_outline:hover .halo { animation-name: mi_check_circle_outline-pulse-hover }
+    svg.mi_check_circle_outline:hover .sweep { animation-name: mi_check_circle_outline-orbit-hover }
+    svg.mi_check_circle_outline:hover .check { animation-name: mi_check_circle_outline-confirm-hover }
+
+    @keyframes mi_check_circle_outline-pulse {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.048,.874) }
+      32% { transform: scale(.944,1.07) }
+      48% { transform: scale(1.035,.968) }
+      62% { transform: scale(1.07,1.056) }
+      77% { transform: scale(.975,.952) }
+      89% { transform: scale(1.005,1.017) }
+    }
+    @keyframes mi_check_circle_outline-pulse-hover {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.048,.874) }
+      32% { transform: scale(.944,1.07) }
+      48% { transform: scale(1.035,.968) }
+      62% { transform: scale(1.07,1.056) }
+      77% { transform: scale(.975,.952) }
+      89% { transform: scale(1.005,1.017) }
+    }
+
+    @keyframes mi_check_circle_outline-orbit {
+      0% { opacity: 0; stroke-dasharray: 0 100; transform: rotate(0deg) }
+      9% { opacity: 1 }
+      30% { stroke-dasharray: 40 60 }
+      47% { opacity: 1 }
+      58%,100% { opacity: 0; stroke-dasharray: 0 100; transform: rotate(360deg) }
+    }
+    @keyframes mi_check_circle_outline-orbit-hover {
+      0% { opacity: 0; stroke-dasharray: 0 100; transform: rotate(0deg) }
+      9% { opacity: 1 }
+      30% { stroke-dasharray: 40 60 }
+      47% { opacity: 1 }
+      58%,100% { opacity: 0; stroke-dasharray: 0 100; transform: rotate(360deg) }
+    }
+
+    @keyframes mi_check_circle_outline-confirm {
+      0%,24% { opacity: 0; stroke-dashoffset: 100; transform: rotate(-12deg) scale(.65) }
+      29% { opacity: 1 }
+      40% { stroke-dashoffset: 66; transform: translateY(.5px) rotate(6deg) scale(.94,.79) }
+      59% { stroke-dashoffset: 0; transform: rotate(-5deg) scale(1.09,1.12) }
+      73% { transform: rotate(3deg) scale(.955,.9) }
+      87% { transform: rotate(-1deg) scale(1.02,1.04) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: rotate(0deg) scale(1) }
+    }
+    @keyframes mi_check_circle_outline-confirm-hover {
+      0%,24% { opacity: 0; stroke-dashoffset: 100; transform: rotate(-12deg) scale(.65) }
+      29% { opacity: 1 }
+      40% { stroke-dashoffset: 66; transform: translateY(.5px) rotate(6deg) scale(.94,.79) }
+      59% { stroke-dashoffset: 0; transform: rotate(-5deg) scale(1.09,1.12) }
+      73% { transform: rotate(3deg) scale(.955,.9) }
+      87% { transform: rotate(-1deg) scale(1.02,1.04) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: rotate(0deg) scale(1) }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_check_circle_outline .halo,
+      svg.mi_check_circle_outline .sweep,
+      svg.mi_check_circle_outline .check { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="halo" stroke-width="2.1">
+    <circle cx="12" cy="12" r="9.1" stroke="#22CA91"/>
+    <g class="sweep" stroke="#00A57D" opacity="0">
+      <path pathLength="100" d="M12 2.9a9.1 9.1 0 1 1 0 18.2a9.1 9.1 0 1 1 0-18.2Z"/>
+    </g>
+  </g>
+  <g class="check" stroke="#00A57D" stroke-width="2.65">
+    <path pathLength="100" stroke-dasharray="100 100" d="M7.75 12.05 10.65 14.95 16.25 9"/>
+  </g>
+</svg>
