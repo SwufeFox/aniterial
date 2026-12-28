@@ -285,5 +285,6 @@ const gallery = {
   "mi_table_rows": [2, "table_rows"],
   "mi_view_list": [2, "view_list"],
   "mi_table_view": [2, "table_view"],
-  "mi_table_chart": [2, "table_chart"]
+  "mi_table_chart": [2, "table_chart"],
+  "mi_list": [2, "list"]
 }
