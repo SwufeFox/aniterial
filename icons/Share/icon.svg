@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="share-plane" role="img" aria-label="Share">
+  <style>
+    .share-plane .launch { transform-origin: 12px 12px }
+    .share-plane .wing { transform-origin: 8px 14px }
+    @media (prefers-reduced-motion: no-preference) {
+      .share-plane .launch.auto, svg.share-plane:hover .launch.replay {
+        animation: share-flight .8s ease-in-out;
+      }
+      .share-plane .wing.auto, svg.share-plane:hover .wing.replay {
+        animation: share-fold .8s ease-in-out;
+      }
+    }
+    @keyframes share-flight {
+      0%, 100% { transform: none }
+      22% { transform: translate(-1.35px,1.25px) rotate(5deg) scale(.88,.95) }
+      51% { transform: translate(1.38px,-1.15px) rotate(-2deg) scale(1.025,.98) }
+      76% { transform: translate(-.24px,.2px) rotate(1deg) scale(.99) }
+    }
+    @keyframes share-fold {
+      0%, 17%, 100% { transform: none }
+      39% { transform: rotate(-39.806deg) scaleY(.64) rotate(39.806deg) }
+      65% { transform: rotate(-39.806deg) scaleY(1.09) rotate(39.806deg) }
+      83% { transform: rotate(-39.806deg) scaleY(.97) rotate(39.806deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="launch replay">
+    <g class="launch auto">
+      <path fill="#32A5FA" d="M8 14 Q6.7 13.77 3.8 12.62
+        C.88 11.46 1.02 9.02 3.92 7.82
+        Q11.1 4.82 19.38 2.66 Q20.84 2.28 21.5 2.75
+        L21.32 3.13 8.38 14.06Z"/>
+      <g class="wing replay">
+        <g class="wing auto">
+          <path fill="#086EF6" d="M8 14 21.5 2.75
+            Q22.4 3.39 21.88 5.12 L17.65 18.97
+            C16.77 21.92 14.67 22.4 12.82 20.27
+            L8.76 15.67 Q8.08 14.9 8 14Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
