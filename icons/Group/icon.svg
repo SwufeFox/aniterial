@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ani-group" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Group">
+  <style>
+    @keyframes ani-group-gather {
+      0%, 100% { transform: none }
+      28% { transform: translate(-1.6px,-1.6px) scale(.84,.84) }
+      54% { transform: translate(.54px,.54px) scale(1.08,.92) }
+      73% { transform: translate(-.28px,-.28px) scale(.96,1.04) }
+      88% { transform: translate(.08px,.08px) scale(1.01,.99) }
+    }
+    @keyframes ani-group-follow {
+      0%, 14%, 100% { transform: none }
+      42% { transform: translate(-1.6px,-1.6px) scale(.84,.84) }
+      67% { transform: translate(.54px,.54px) scale(1.08,.92) }
+      84% { transform: translate(-.24px,-.24px) scale(.96,1.04) }
+    }
+    svg.ani-group .tile, svg.ani-group .replay {
+      transform-origin: 6.5px 6.5px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.ani-group .tile, svg.ani-group:hover .replay {
+        animation: var(--group-motion) .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+    }
+  </style>
+  <g fill="#ff466a" style="--group-motion:ani-group-gather">
+    <g class="replay">
+      <rect class="tile" x="2" y="2" width="9" height="9" rx="3"/>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="replay">
+        <rect class="tile" x="2" y="2" width="9" height="9" rx="3"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#df0052" style="--group-motion:ani-group-follow">
+    <g transform="rotate(90 12 12)">
+      <g class="replay">
+        <rect class="tile" x="2" y="2" width="9" height="9" rx="3"/>
+      </g>
+    </g>
+    <g transform="rotate(270 12 12)">
+      <g class="replay">
+        <rect class="tile" x="2" y="2" width="9" height="9" rx="3"/>
+      </g>
+    </g>
+  </g>
+</svg>
