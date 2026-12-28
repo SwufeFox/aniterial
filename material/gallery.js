@@ -155,6 +155,7 @@ const gallery = {
   "mi_loop": [4, "loop"],
   "mi_map": [7, "map"],
   "mi_menu": [1, "menu"],
+  "mi_music_off": [4, "music_off"],
   "mi_pause_circle": [4, "pause_circle"],
   "mi_pause_circle_filled": [4, "pause_circle_filled"],
   "mi_pause_circle_outline": [4, "pause_circle_outline"],
