@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="ani-filter" role="img" aria-label="Filter">
+  <style>
+    .ani-filter .inlet { transform-origin: 12px 5.75px }
+    .ani-filter .sieve { transform-origin: 12px 12px }
+    .ani-filter .outlet { transform-origin: 12px 18.25px }
+    .ani-filter g > rect { transform-origin: inherit }
+    @keyframes filter-inlet {
+      0%, 73%, 100% { transform: none }
+      12% { transform: translateY(-.35px) scale(1.06,.88) }
+      31% { transform: translateY(1.15px) scale(.72,1.1) }
+      51% { transform: translateY(-.22px) scale(1.04,.94) }
+    }
+    @keyframes filter-sieve {
+      0%, 17%, 86%, 100% { transform: none }
+      29% { transform: scale(1.08,.87) }
+      46% { transform: translateY(1.1px) scale(.67,1.09) }
+      66% { transform: translateY(-.2px) scale(1.06,.94) }
+    }
+    @keyframes filter-outlet {
+      0%, 34%, 100% { transform: none }
+      46% { transform: scale(1.14,.84) }
+      62% { transform: translateY(1.4px) scale(.58,1.13) }
+      81% { transform: translateY(-.3px) scale(1.09,.92) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .ani-filter .inlet, svg.ani-filter:hover .inlet > rect {
+        animation: filter-inlet .8s ease-in-out;
+      }
+      .ani-filter .sieve, svg.ani-filter:hover .sieve > rect {
+        animation: filter-sieve .8s ease-in-out;
+      }
+      .ani-filter .outlet, svg.ani-filter:hover .outlet > rect {
+        animation: filter-outlet .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="inlet" fill="#16AAFA">
+    <rect x="2" y="3.875" width="20" height="3.75" rx="1.875"/>
+  </g>
+  <g class="sieve" fill="#16AAFA">
+    <rect x="5" y="10.125" width="14" height="3.75" rx="1.875"/>
+  </g>
+  <g class="outlet" fill="#0562E1">
+    <rect x="8" y="16.375" width="8" height="3.75" rx="1.875"/>
+  </g>
+</svg>
