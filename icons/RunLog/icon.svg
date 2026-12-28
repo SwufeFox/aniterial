@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="runlog" role="img" aria-label="Run log">
+  <style>
+    @keyframes runlog-step {
+      0%, 100% { transform: scale(1); }
+      20% { transform: scale(1.12,.73); }
+      46% { transform: scale(1.15,1.2); }
+      73% { transform: scale(.96,.94); }
+    }
+    @keyframes runlog-write {
+      0%, 100% { transform: scale(1); }
+      24% { transform: scale(.33,1.07); }
+      63% { transform: scale(1.08,.94); }
+      83% { transform: scale(.98,1.02); }
+    }
+    .runlog .entry { transform-origin: 9px var(--y); }
+    .runlog .node { transform-origin: 5px var(--y); }
+    @media (prefers-reduced-motion: no-preference) {
+      .runlog circle, svg.runlog:hover g.node {
+        animation: runlog-step .4s ease-in-out var(--start) 1;
+      }
+      .runlog rect.entry, svg.runlog:hover g.entry {
+        animation: runlog-write .44s ease-in-out calc(var(--start) + .08s) 1;
+      }
+    }
+  </style>
+  <path d="M5 5v14" stroke="#65B9FF" stroke-width="1.5" stroke-linecap="round"/>
+  <g fill="#007EFF">
+    <g style="--y:5px; --start:0s">
+      <g class="node"><circle class="node" cx="5" cy="5" r="2.65"/></g>
+      <g class="entry"><rect class="entry" x="9" y="3.25" width="12.5" height="3.5" rx="1.75"/></g>
+    </g>
+    <g style="--y:12px; --start:.14s">
+      <g class="node"><circle class="node" cx="5" cy="12" r="2.65"/></g>
+      <g class="entry"><rect class="entry" x="9" y="10.25" width="7.75" height="3.5" rx="1.75"/></g>
+    </g>
+    <g style="--y:19px; --start:.28s">
+      <g class="node"><circle class="node" cx="5" cy="19" r="2.65"/></g>
+      <g class="entry"><rect class="entry" x="9" y="17.25" width="11.5" height="3.5" rx="1.75"/></g>
+    </g>
+  </g>
+</svg>
