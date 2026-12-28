@@ -306,5 +306,6 @@ const gallery = {
   "mi_do_not_disturb_on": [6, "do_not_disturb_on"],
   "mi_do_not_disturb": [6, "do_not_disturb"],
   "mi_do_not_disturb_off": [6, "do_not_disturb_off"],
-  "mi_block": [6, "block"]
+  "mi_block": [6, "block"],
+  "mi_error": [6, "error"]
 }
