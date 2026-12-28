@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="medal" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Medal">
+  <style>
+    svg.medal .pendant { transform-origin: 12px 6px }
+    svg.medal .star { transform-origin: 12px 15px }
+    @keyframes medal-swing {
+      0%, 100% { transform: none }
+      17% { transform: rotate(-14deg) scale(1.05,.88) }
+      40% { transform: rotate(11deg) scale(.97,1.05) }
+      62% { transform: rotate(-6deg) scale(1.03,.97) }
+      81% { transform: rotate(2deg) }
+    }
+    @keyframes medal-spark {
+      0%, 26%, 100% { transform: none }
+      40% { transform: rotate(-15deg) scale(.68) }
+      58% { transform: rotate(9deg) scale(1.24) }
+      74% { transform: rotate(-4deg) scale(.92) }
+      88% { transform: scale(1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.medal .pendant.load, svg.medal:hover .pendant.replay {
+        animation: medal-swing .8s ease-in-out;
+      }
+      svg.medal .star.load, svg.medal:hover .star.replay {
+        animation: medal-spark .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="ribbons">
+    <path fill="#FF4662" d="M5.7 1.5H9a1.8 1.8 0 0 1 1.63 1.04L14.5 11 9 14.1 4.1 4.16A1.8 1.8 0 0 1 5.7 1.5Z"/>
+    <path fill="#339EFF" d="M18.3 1.5H15a1.8 1.8 0 0 0-1.63 1.04L9.5 11l5.5 3.1 4.9-9.94A1.8 1.8 0 0 0 18.3 1.5Z"/>
+  </g>
+  <g class="pendant load">
+    <g class="pendant replay">
+      <circle cx="12" cy="15" r="7.6" fill="#FFCB2D"/>
+      <circle cx="12" cy="15" r="5.7" fill="#FF8409"/>
+      <g class="star load">
+        <path class="star replay" fill="white" d="M11.2 11.45
+          C11.5 10.75 12.5 10.75 12.8 11.45
+          L13.45 12.98 15.2 13.13
+          C16.03 13.2 16.32 14.19 15.68 14.72
+          L14.34 15.83 14.8 17.55
+          C15.02 18.36 14.15 18.98 13.45 18.52
+          L12 17.58 10.55 18.52
+          C9.85 18.98 8.98 18.36 9.2 17.55
+          L9.66 15.83 8.32 14.72
+          C7.68 14.19 7.97 13.2 8.8 13.13
+          L10.55 12.98Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
