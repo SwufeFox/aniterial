@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ani-cart" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Shopping cart">
+  <style>
+    .ani-cart .parcel { transform-origin: 14px 10px; }
+    .ani-cart .basket { transform-origin: 13.5px 16.5px; }
+    .ani-cart .rear { transform-origin: 9px 22.5px; }
+    .ani-cart .front { transform-origin: 18px 22.5px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ani-cart .load, .ani-cart:hover .replay {
+        animation: var(--cart-motion) .8s ease-in-out 1;
+      }
+      .ani-cart .parcel { --cart-motion: cart-drop; }
+      .ani-cart .basket { --cart-motion: cart-catch; }
+      .ani-cart .rear { --cart-motion: cart-rear; }
+      .ani-cart .front { --cart-motion: cart-front; }
+    }
+    @keyframes cart-drop {
+      0%, 50%, 100% { transform: none; opacity: 0; }
+      1% { transform: translate(3px,-6px) rotate(18deg) scale(.2); opacity: 0; }
+      19% { transform: translate(1px,-7px) rotate(-9deg) scale(1.05); opacity: 1; animation-timing-function: ease-in; }
+      44% { transform: translateY(-.5px); opacity: 1; }
+    }
+    @keyframes cart-catch {
+      0%, 36%, 100% { transform: none; }
+      49% { transform: translateY(1.25px) scale(1.045,.87); }
+      66% { transform: translateY(-.55px) scale(.98,1.05); }
+      82% { transform: translateY(.2px) scale(1.01,.98); }
+    }
+    @keyframes cart-front {
+      0%, 44%, 90%, 100% { transform: none; }
+      54% { transform: scale(1.18,.77); }
+      69% { transform: translateY(-.4px) scale(.95,1.06); }
+    }
+    @keyframes cart-rear {
+      0%, 49%, 100% { transform: none; }
+      59% { transform: scale(1.16,.8); }
+      75% { transform: translateY(-.32px) scale(.96,1.05); }
+    }
+  </style>
+  <g fill="#009378">
+    <g class="parcel replay"><g class="parcel load">
+      <rect x="11.25" y="7.5" width="5.5" height="5" rx="1" fill="#ff622b"/>
+      <rect x="13.4" y="7.5" width="1.2" height="2.4" rx=".25" fill="white"/>
+    </g></g>
+    <g class="basket replay"><g class="basket load">
+      <path d="M4.15 6.5 3.9 5.3Q3.86 5.1 3.65 5.1H2.55a1.55 1.55 0 0 1 0-3.1H4q2.3 0 2.85 2.4l.5 2.1Z"/>
+      <path fill="#1dd29e" d="M4.05 6H20.6c1.46 0 2.29 1.22 1.91 2.57l-1.65 5.83Q20.27 16.5 18 16.5H8.6q-2.3 0-2.78-2.22Z"/>
+      <rect x="9.1" y="9.6" width="9.3" height="1.9" rx=".95" fill="white"/>
+    </g></g>
+    <g class="rear replay"><circle class="rear load" cx="9" cy="20.25" r="2.25"/></g>
+    <g class="front replay"><circle class="front load" cx="18" cy="20.25" r="2.25"/></g>
+  </g>
+</svg>
