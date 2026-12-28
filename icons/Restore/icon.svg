@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="restore" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Restore">
+  <style>
+    svg.restore .arrow { transform-origin: 8px 12px }
+    svg.restore .page { transform-origin: 14.5px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.restore .arrow.enter, svg.restore:hover .arrow.replay {
+        animation: restoreArrow .8s cubic-bezier(.32,0,.22,1) 1;
+      }
+      svg.restore .page.enter, svg.restore:hover .page.replay {
+        animation: restorePage .8s ease-in-out 1;
+      }
+    }
+    @keyframes restoreArrow {
+      0%, 100% { transform: none }
+      24% { transform: translateX(1.6px) scale(.81,.82) }
+      50% { transform: translateX(-.78px) scale(1.08,.94) }
+      66% { transform: translateX(.35px) scale(.95,1.04) }
+      82% { transform: translateX(-.12px) scale(1.02,.99) }
+    }
+    @keyframes restorePage {
+      0%, 22%, 100% { transform: none }
+      43% { transform: translateX(.55px) scale(.95,1.035) }
+      63% { transform: translateX(-.38px) scale(1.04,.965) }
+      81% { transform: translateX(.12px) scale(.99,1.01) }
+    }
+  </style>
+  <g class="page enter" fill="#007668">
+    <g class="page replay">
+      <path fill="#20D6A1" d="M6.5 7V5a3.5 3.5 0 0 1 3.5-3.5h6.5q.85 0 1.45.6l3.95 3.95q.6.6.6 1.45V19a3.5 3.5 0 0 1-3.5 3.5h-9A3.5 3.5 0 0 1 6.5 19v-2q.95-.2 1.45-1H13a4 4 0 0 0 0-8H7.95Q7.45 7.2 6.5 7Z"/>
+      <path class="fold" d="M16.5 1.5q.85 0 1.45.6l3.95 3.95q.6.6.6 1.45H18A1.5 1.5 0 0 1 16.5 6Z"/>
+    </g>
+  </g>
+  <g class="arrow enter">
+    <g class="arrow replay" fill="none" stroke="#007668" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5.6 9l-3 3 3 3M2.6 12H13.5"/>
+    </g>
+  </g>
+</svg>
