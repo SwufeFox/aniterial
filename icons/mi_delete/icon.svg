@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mi_delete" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Delete">
+  <style>
+    #mi_delete .lid { transform-origin:12px 5px; animation:mi_delete_close 800ms ease-in-out }
+    #mi_delete .bin { transform-origin:12px 21px; animation:mi_delete_bounce 800ms ease-in-out }
+    svg#mi_delete:hover .lid { animation-name:mi_delete_reclose }
+    svg#mi_delete:hover .bin { animation-name:mi_delete_rebound }
+    @keyframes mi_delete_close {
+      0%,100% { transform:none }
+      12% { transform:translateY(.65px) }
+      36% { transform:translate(-.6px,-1.55px) rotate(-14deg); animation-timing-function:ease-in }
+      51% { transform:translateY(1px) }
+      59% { transform:translateY(2.4px) }
+      73% { transform:translateY(-.95px) rotate(4deg) }
+      87% { transform:translateY(.35px) }
+    }
+    @keyframes mi_delete_reclose {
+      0%,100% { transform:none }
+      12% { transform:translateY(.65px) }
+      36% { transform:translate(-.6px,-1.55px) rotate(-14deg); animation-timing-function:ease-in }
+      51% { transform:translateY(1px) }
+      59% { transform:translateY(2.4px) }
+      73% { transform:translateY(-.95px) rotate(4deg) }
+      87% { transform:translateY(.35px) }
+    }
+    @keyframes mi_delete_bounce {
+      0%,51%,100% { transform:none }
+      59% { transform:scale(1.08,.9) }
+      73% { transform:scale(.97,1.045) }
+      87% { transform:scale(1.01,.985) }
+    }
+    @keyframes mi_delete_rebound {
+      0%,51%,100% { transform:none }
+      59% { transform:scale(1.08,.9) }
+      73% { transform:scale(.97,1.045) }
+      87% { transform:scale(1.01,.985) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      #mi_delete g { animation:none !important }
+    }
+  </style>
+  <g class="bin" fill="#7800DF">
+    <rect x="6" y="7" width="12" height="14" rx="2"/>
+  </g>
+  <g class="lid" fill="#ED0064">
+    <path d="M6 4H8.3Q8.48 4 8.6 3.87L9.08 3.39Q9.47 3 10 3H14Q14.53 3 14.92 3.39L15.4 3.87Q15.52 4 15.7 4H18A1 1 0 0 1 18 6H6A1 1 0 0 1 6 4Z"/>
+  </g>
+</svg>
