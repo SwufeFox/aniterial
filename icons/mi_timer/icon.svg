@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_timer" width="128" height="128" viewBox="0 0 24 24" fill="#ff602e">
+  <style>
+    .mi_timer .crown { transform-origin: 11.85px 2.7px; animation-name: mi_timer_press }
+    .mi_timer .side { transform-origin: 19.45px 5.95px; animation-name: mi_timer_click }
+    .mi_timer .face { animation-name: mi_timer_bounce }
+    .mi_timer .hand { animation-name: mi_timer_sweep }
+    .mi_timer .sector { animation-name: mi_timer_follow }
+    .mi_timer .pin { animation-name: mi_timer_pop }
+    .mi_timer .face, .mi_timer .face > g { transform-origin: 11.85px 13.55px }
+    .mi_timer g { animation-duration: .8s; animation-timing-function: ease-in-out }
+    svg.mi_timer:hover .crown { animation-name: mi_timer_press_again }
+    svg.mi_timer:hover .side { animation-name: mi_timer_click_again }
+    svg.mi_timer:hover .face { animation-name: mi_timer_bounce_again }
+    svg.mi_timer:hover .hand { animation-name: mi_timer_sweep_again }
+    svg.mi_timer:hover .sector { animation-name: mi_timer_follow_again }
+    svg.mi_timer:hover .pin { animation-name: mi_timer_pop_again }
+
+    @keyframes mi_timer_press {
+      0%, 56%, 100% { transform: none }
+      13% { transform: translateY(1.18px) scale(1.12,.71) }
+      27% { transform: translateY(-.54px) scale(.94,1.09) }
+      42% { transform: translateY(.18px) scale(1.03,.95) }
+    }
+    @keyframes mi_timer_click {
+      0%, 14%, 48%, 100% { transform: none }
+      30% { transform: translate(.38px,-.38px) rotate(8deg) }
+      74% { transform: translate(-.69px,.69px) scale(.86) }
+      86% { transform: translate(.35px,-.35px) rotate(-7deg) scale(1.09) }
+      94% { transform: translate(-.09px,.09px) rotate(2deg) }
+    }
+    @keyframes mi_timer_bounce {
+      0%, 7%, 56%, 100% { transform: none }
+      17% { transform: translateY(.45px) scale(1.07,.925) }
+      30% { transform: translateY(-.24px) scale(.95,1.045) }
+      43% { transform: translateY(.12px) scale(1.02,.976) }
+      76% { transform: translate(-.22px,.13px) scale(1.028,.971) }
+      88% { transform: translate(.08px,-.09px) scale(.985,1.017) }
+    }
+    @keyframes mi_timer_sweep {
+      0% { transform: rotate(0deg) }
+      15% { transform: rotate(-16deg); animation-timing-function: cubic-bezier(.44,.04,.36,.98) }
+      73% { transform: rotate(376deg) }
+      84% { transform: rotate(354deg) }
+      93% { transform: rotate(362deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_timer_follow {
+      0% { transform: rotate(0deg) }
+      21% { transform: rotate(-9deg); animation-timing-function: cubic-bezier(.44,.04,.36,.98) }
+      81% { transform: rotate(371deg) }
+      92% { transform: rotate(356deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_timer_pop {
+      0%, 12%, 44%, 68%, 100% { transform: none }
+      22% { transform: scale(1.19) }
+      78% { transform: scale(.81) }
+      88% { transform: scale(1.11) }
+    }
+
+    @keyframes mi_timer_press_again {
+      0%, 56%, 100% { transform: none }
+      13% { transform: translateY(1.18px) scale(1.12,.71) }
+      27% { transform: translateY(-.54px) scale(.94,1.09) }
+      42% { transform: translateY(.18px) scale(1.03,.95) }
+    }
+    @keyframes mi_timer_click_again {
+      0%, 14%, 48%, 100% { transform: none }
+      30% { transform: translate(.38px,-.38px) rotate(8deg) }
+      74% { transform: translate(-.69px,.69px) scale(.86) }
+      86% { transform: translate(.35px,-.35px) rotate(-7deg) scale(1.09) }
+      94% { transform: translate(-.09px,.09px) rotate(2deg) }
+    }
+    @keyframes mi_timer_bounce_again {
+      0%, 7%, 56%, 100% { transform: none }
+      17% { transform: translateY(.45px) scale(1.07,.925) }
+      30% { transform: translateY(-.24px) scale(.95,1.045) }
+      43% { transform: translateY(.12px) scale(1.02,.976) }
+      76% { transform: translate(-.22px,.13px) scale(1.028,.971) }
+      88% { transform: translate(.08px,-.09px) scale(.985,1.017) }
+    }
+    @keyframes mi_timer_sweep_again {
+      0% { transform: rotate(0deg) }
+      15% { transform: rotate(-16deg); animation-timing-function: cubic-bezier(.44,.04,.36,.98) }
+      73% { transform: rotate(376deg) }
+      84% { transform: rotate(354deg) }
+      93% { transform: rotate(362deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_timer_follow_again {
+      0% { transform: rotate(0deg) }
+      21% { transform: rotate(-9deg); animation-timing-function: cubic-bezier(.44,.04,.36,.98) }
+      81% { transform: rotate(371deg) }
+      92% { transform: rotate(356deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_timer_pop_again {
+      0%, 12%, 44%, 68%, 100% { transform: none }
+      22% { transform: scale(1.19) }
+      78% { transform: scale(.81) }
+      88% { transform: scale(1.11) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_timer g { animation: none !important }
+    }
+  </style>
+  <g class="crown">
+    <rect x="8.55" y="1.5" width="6.6" height="2.4" rx="1.2"/>
+  </g>
+  <g class="side">
+    <rect x="17.5" y="4.8" width="3.9" height="2.3" rx="1.15" transform="rotate(45 19.45 5.95)"/>
+  </g>
+  <g class="face">
+    <circle cx="11.85" cy="13.55" r="8.8"/>
+    <g class="sector">
+      <path fill="#ff993e" d="M11.85 13.55V4.75A8.8 8.8 0 0 1 19.47 9.15Z"/>
+    </g>
+    <g class="hand">
+      <rect x="10.88" y="7.2" width="1.94" height="7.32" rx=".97" fill="#fff"/>
+    </g>
+    <g class="pin">
+      <circle cx="11.85" cy="13.55" r="1.63" fill="#fff"/>
+    </g>
+  </g>
+</svg>
