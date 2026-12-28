@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_replay" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Replay">
+  <style>
+    svg.mi_replay .mi_replay-turn {
+      transform-origin: 12px 12px;
+      animation: mi_replay-spin .8s cubic-bezier(.44,0,.22,1) both;
+    }
+    svg.mi_replay .mi_replay-head {
+      transform-origin: 12px 5.15px;
+      animation: mi_replay-snap .8s ease-in-out both;
+    }
+    svg.mi_replay .mi_replay-glint {
+      transform-origin: 12px 12.9px;
+      animation: mi_replay-lag .8s ease-in-out both;
+    }
+    svg.mi_replay:hover .mi_replay-turn { animation-name: mi_replay-respin }
+    svg.mi_replay:hover .mi_replay-head { animation-name: mi_replay-resnap }
+    svg.mi_replay:hover .mi_replay-glint { animation-name: mi_replay-relag }
+    @keyframes mi_replay-spin {
+      0%   { transform: rotate(0deg) scale(1) }
+      15%  { transform: rotate(19deg) scale(1.035,.89) }
+      71%  { transform: rotate(-374deg) scale(.96,1.015) }
+      86%  { transform: rotate(-356deg) scale(1.02,.98) }
+      100% { transform: rotate(-360deg) scale(1) }
+    }
+    @keyframes mi_replay-respin {
+      0%   { transform: rotate(360deg) scale(1) }
+      15%  { transform: rotate(379deg) scale(1.035,.89) }
+      71%  { transform: rotate(-14deg) scale(.96,1.015) }
+      86%  { transform: rotate(4deg) scale(1.02,.98) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes mi_replay-snap {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(.8,1.08) }
+      39% { transform: scale(1.19,.83) }
+      67% { transform: scale(1.1,.94) }
+      76% { transform: scale(.82,1.09) }
+      89% { transform: scale(1.065,.95) }
+    }
+    @keyframes mi_replay-resnap {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(.8,1.08) }
+      39% { transform: scale(1.19,.83) }
+      67% { transform: scale(1.1,.94) }
+      76% { transform: scale(.82,1.09) }
+      89% { transform: scale(1.065,.95) }
+    }
+    @keyframes mi_replay-lag {
+      0%, 12%, 100% { transform: rotate(0deg) }
+      26% { transform: rotate(-18deg) }
+      51% { transform: rotate(51deg) }
+      78% { transform: rotate(-29deg) }
+      91% { transform: rotate(6deg) }
+    }
+    @keyframes mi_replay-relag {
+      0%, 12%, 100% { transform: rotate(0deg) }
+      26% { transform: rotate(-18deg) }
+      51% { transform: rotate(51deg) }
+      78% { transform: rotate(-29deg) }
+      91% { transform: rotate(6deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_replay g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_replay-turn">
+    <path d="M4.15 12.9A7.85 7.85 0 1 0 12 5.05" stroke="#FFC541" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <g class="mi_replay-glint">
+      <path d="M10.1 20.52A7.85 7.85 0 0 0 15.8 19.77" stroke="#FFE69A" stroke-width="1.55" stroke-linecap="round" fill="none"/>
+    </g>
+    <g class="mi_replay-head" fill="#FF9E00">
+      <path d="M7.63 4.2 12.04 1.63C12.88 1.14 13.94 1.74 13.94 2.71V7.59C13.94 8.56 12.88 9.16 12.04 8.67L7.63 6.1C6.91 5.68 6.91 4.62 7.63 4.2Z"/>
+    </g>
+  </g>
+</svg>
