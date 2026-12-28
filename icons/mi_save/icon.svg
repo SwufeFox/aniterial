@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_save" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_save .mi_save-disk { transform-origin: 12px 12px }
+    svg.mi_save .mi_save-shutter { transform-origin: 10.7px 1.75px }
+    svg.mi_save .mi_save-hub { transform-origin: 12px 15.4px }
+    @keyframes mi_save-insert {
+      0%, 100% { transform: translateY(0) scale(1) }
+      14% { transform: translateY(.65px) scale(1.045,.93) }
+      32% { transform: translateY(-.65px) scale(.95,1.03); animation-timing-function: cubic-bezier(.55,0,.84,.6) }
+      48% { transform: translateY(1.85px) scale(1.085,.88) }
+      62% { transform: translateY(-.32px) scale(.965,1.055) }
+      75% { transform: translateY(.4px) scale(1.02,.97) }
+      88% { transform: translateY(-.1px) scale(.995,1.01) }
+    }
+    @keyframes mi_save-slide {
+      0%, 10%, 100% { transform: translateX(0) scale(1) }
+      31%, 39% { transform: translateX(2.45px) scale(.63,1.06) }
+      50% { transform: translateX(-.2px) scale(1.02,.92) }
+      63% { transform: translateX(.7px) scale(.91,1.05) }
+      76% { transform: translateX(-.09px) scale(1.01,.98) }
+      87% { transform: translateX(.11px) scale(.99,1) }
+    }
+    @keyframes mi_save-click {
+      0%, 20%, 100% { transform: translateY(0) scale(1) }
+      34% { transform: translateY(.45px) scale(.94,1.06) }
+      46% { transform: translateY(-.45px) scale(.8) }
+      55% { transform: translateY(.95px) scale(1.17,.81) }
+      68% { transform: translateY(-.4px) scale(.96,1.15) }
+      80% { transform: translateY(.15px) scale(1.06,.96) }
+      91% { transform: translateY(-.06px) scale(.99,1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_save .mi_save-once,
+      svg.mi_save:hover .mi_save-replay {
+        animation: var(--mi-save-motion) .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+      svg.mi_save:hover .mi_save-once { transform: none !important }
+      svg.mi_save .mi_save-disk { --mi-save-motion: mi_save-insert }
+      svg.mi_save .mi_save-shutter { --mi-save-motion: mi_save-slide }
+      svg.mi_save .mi_save-hub { --mi-save-motion: mi_save-click }
+    }
+  </style>
+  <g class="mi_save-disk mi_save-once">
+    <g class="mi_save-disk mi_save-replay">
+      <path fill="#ffc645" d="M4.3 1.75H17.05Q18.05 1.75 18.76 2.46L21.54 5.24Q22.25 5.95 22.25 6.95V19.4C22.25 21.1 21.1 22.25 19.4 22.25H4.6C2.9 22.25 1.75 21.1 1.75 19.4V4.3C1.75 2.8 2.8 1.75 4.3 1.75Z"/>
+      <g class="mi_save-shutter mi_save-once">
+        <g class="mi_save-shutter mi_save-replay">
+          <path fill="#ff8700" d="M4.5 1.75H16.9V6.55C16.9 7.7 16.15 8.45 15 8.45H6.4C5.25 8.45 4.5 7.7 4.5 6.55Z"/>
+          <rect fill="#fff" x="5.65" y="3.65" width="10.1" height="2.9" rx="1.45"/>
+        </g>
+      </g>
+      <g class="mi_save-hub mi_save-once">
+        <g class="mi_save-hub mi_save-replay">
+          <circle fill="#ff8700" cx="12" cy="15.4" r="4.15"/>
+          <circle fill="#fff" cx="12" cy="15.4" r="3.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
