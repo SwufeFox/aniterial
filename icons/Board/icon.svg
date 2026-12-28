@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="board" width="128" height="128" viewBox="0 0 24 24" fill="#FFC226">
+  <style>
+    .board .left { transform-origin: 4.5px 3px; --motion: boardLeft }
+    .board .middle { transform-origin: 12px 3px; --motion: boardMiddle }
+    .board .right { transform-origin: 19.5px 3px; --motion: boardRight }
+    .board .task { transform-origin: 12px 21px; --motion: boardMove }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.board > g, svg.board:hover > g > g {
+        animation: var(--motion) 0.8s cubic-bezier(.35,0,.25,1) 1;
+      }
+    }
+    @keyframes boardRight {
+      0% { transform: none }
+      24% { transform: scale(1.05,.745) }
+      48% { transform: scale(1,.79) }
+      70% { transform: scale(.97,1.065) }
+      85% { transform: scale(1.01,.98) }
+      100% { transform: none }
+    }
+    @keyframes boardMiddle {
+      0%, 12% { transform: none }
+      32% { transform: scale(.96,1.16) }
+      54% { transform: scale(1.04,.86) }
+      76% { transform: scale(.98,1.055) }
+      100% { transform: none }
+    }
+    @keyframes boardMove {
+      0% { transform: translate(7.5px,0) scale(.2,0) }
+      24% { transform: translate(7.5px,0) scale(1.06,.89) }
+      44% { transform: translate(3.8px,-.8px) rotate(-6deg) }
+      60% { transform: translate(-.45px,-1px) scale(.94,1.08) }
+      72% { transform: scale(1.09,.8) }
+      85% { transform: scale(.96,1.07) }
+      100% { transform: none }
+    }
+    @keyframes boardLeft {
+      0%, 59% { transform: none }
+      74% { transform: scale(1.04,.93) }
+      88% { transform: scale(.99,1.025) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="left"><g class="left">
+    <rect x="1.5" y="3" width="6" height="18" rx="2.15"/>
+  </g></g>
+  <g class="middle"><g class="middle">
+    <rect x="9" y="3" width="6" height="12" rx="2.15"/>
+  </g></g>
+  <g class="right"><g class="right">
+    <rect x="16.5" y="3" width="6" height="15" rx="2.15"/>
+  </g></g>
+  <g class="task"><g class="task">
+    <rect x="9" y="16.5" width="6" height="4.5" rx="2" fill="#FF8900"/>
+  </g></g>
+</svg>
