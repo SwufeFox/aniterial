@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_text_snippet" role="img" aria-label="Text snippet">
+  <style>
+    svg.mi_text_snippet .mts-page { --mts-action: mts-page; transform-origin: 12px 12px }
+    svg.mi_text_snippet .mts-fold { --mts-action: mts-fold; transform-origin: 18.5px 5.5px }
+    svg.mi_text_snippet .mts-top { --mts-action: mts-top; transform-origin: 5.9px 7.9px }
+    svg.mi_text_snippet .mts-middle { --mts-action: mts-middle; transform-origin: 5.9px 12.5px }
+    svg.mi_text_snippet .mts-bottom { --mts-action: mts-bottom; transform-origin: 5.9px 17.1px }
+    svg.mi_text_snippet:not(:hover) .mts-load,
+    svg.mi_text_snippet:hover .mts-replay {
+      animation: var(--mts-action) .8s cubic-bezier(.32,0,.24,1) both;
+    }
+    @keyframes mts-page {
+      0%, 100% { transform: none }
+      14% { transform: translateY(1.3px) rotate(-3.5deg) scale(1.035,.82) }
+      31% { transform: translateY(-.3px) rotate(1.6deg) scale(.95,1.04) }
+      46% { transform: translateY(.35px) rotate(-1.2deg) scale(1.035,.955) }
+      63% { transform: translateY(-.12px) rotate(.6deg) scale(.985,1.016) }
+      79% { transform: translateY(.09px) scale(1.012,.988) }
+    }
+    @keyframes mts-fold {
+      0%, 100% { transform: none }
+      18% { transform: translate(-1.2px,1.1px) rotate(-6deg) }
+      34% { transform: translate(2.45px,-2.45px) rotate(6deg) }
+      50% { transform: translate(-.85px,.8px) rotate(-3deg) }
+      64% { transform: translate(.48px,-.48px) rotate(2deg) }
+      81% { transform: translate(-.19px,.19px) }
+    }
+    @keyframes mts-top {
+      0%, 57%, 100% { stroke-dashoffset: 0; transform: none }
+      15%, 20% { stroke-dashoffset: .998; transform: scale(.88,1.15) }
+      36% { stroke-dashoffset: 0; transform: scale(1.1,.9) }
+      46% { stroke-dashoffset: 0; transform: scale(.95,1.06) }
+    }
+    @keyframes mts-middle {
+      0%, 4%, 75%, 100% { stroke-dashoffset: 0; transform: none }
+      20%, 32% { stroke-dashoffset: .998; transform: scale(.88,1.15) }
+      53% { stroke-dashoffset: 0; transform: scale(1.08,.88) }
+      62% { stroke-dashoffset: 0; transform: scale(.955,1.07) }
+    }
+    @keyframes mts-bottom {
+      0%, 8%, 100% { stroke-dashoffset: 0; transform: none }
+      25%, 48% { stroke-dashoffset: .998; transform: scale(.88,1.15) }
+      69% { stroke-dashoffset: 0; transform: scale(1.13,.86) }
+      80% { stroke-dashoffset: 0; transform: scale(.94,1.08) }
+      91% { stroke-dashoffset: 0; transform: scale(1.025,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_text_snippet .mts-load, svg.mi_text_snippet .mts-replay { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_text_snippet_paper">
+      <path d="M6.2 1.75H14.5C15.89 1.75 16.8 2.14 17.8 3.14L20.86 6.2C21.86 7.2 22.25 8.11 22.25 9.5V17.8C22.25 20.62 20.62 22.25 17.8 22.25H6.2C3.38 22.25 1.75 20.62 1.75 17.8V6.2C1.75 3.38 3.38 1.75 6.2 1.75Z"/>
+    </clipPath>
+  </defs>
+  <g class="mts-page mts-load">
+    <g class="mts-page mts-replay">
+      <g clip-path="url(#mi_text_snippet_paper)">
+        <path fill="#329DFF" d="M1 1H23V23H1Z"/>
+        <g class="mts-fold mts-load">
+          <g class="mts-fold mts-replay">
+            <path fill="#A4D4FF" d="M14.5 0H24V8.6H17.6C15.61 8.6 14.5 7.49 14.5 5.5Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="1 2">
+        <g class="mts-top mts-load">
+          <g class="mts-top mts-replay"><path pathLength="1" d="M5.9 7.9H11.05"/></g>
+        </g>
+        <g class="mts-middle mts-load">
+          <g class="mts-middle mts-replay"><path pathLength="1" d="M5.9 12.5H18.1"/></g>
+        </g>
+        <g class="mts-bottom mts-load">
+          <g class="mts-bottom mts-replay"><path pathLength="1" d="M5.9 17.1H15.7"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
