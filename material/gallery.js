@@ -344,5 +344,6 @@ const gallery = {
   "mi_outgoing_mail": [3, "outgoing_mail"],
   "mi_attach_email": [3, "attach_email"],
   "mi_all_inbox": [3, "all_inbox"],
-  "mi_inbox": [3, "inbox"]
+  "mi_inbox": [3, "inbox"],
+  "mi_forward_to_inbox": [3, "forward_to_inbox"]
 }
