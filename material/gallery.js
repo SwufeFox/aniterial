@@ -291,5 +291,6 @@ const gallery = {
   "mi_task": [2, "task"],
   "mi_task_alt": [2, "task_alt"],
   "mi_add_task": [2, "add_task"],
-  "mi_playlist_add_check": [2, "playlist_add_check"]
+  "mi_playlist_add_check": [2, "playlist_add_check"],
+  "mi_rule": [2, "rule"]
 }
