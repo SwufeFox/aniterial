@@ -17,3 +17,7 @@ prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和
 ## Material Icons 全量任务
 
 依照 GOAL.md 和 WORK.md，由当前会话逐图派发独立子代理。material/redo.txt 列出待返工的官方名称及其 Jelly 示例。refs/目录/jelly.txt 记录已审核作品使用的示例。新版 refs 中 official.png 只用于核对含义，source.png 和 layers.png 来自彩色 Jelly 原图。旧的黑白字形生产队列已经停用。线上 version.json 的 materialNames 表示已覆盖官方名称数，icons 表示所有作品数。
+
+### 逐图验收
+
+子代理在 .work/redo/ 下使用与 WORK.md 相同的 refs/名称 和 icons/名称 结构。主代理在仓库根目录执行 uv run --with pillow --with playwright python review_art.py 图标目录名。检查 .work/inspect.png 的参考图、两轮设计稿、静态结果和 24px 缩略图，检查 .work/frames.png 中 11 个时刻的动作和边缘。未通过的作品退回原子代理修改。审核通过后按图标单独提交，保留对应 Jelly 示例名及真实分层 PNG。
