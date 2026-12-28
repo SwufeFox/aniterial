@@ -39,6 +39,11 @@ if catpaths:
   length=int(stream.readline().split()[-1])
   categories[path.split('/')[1]]=int(stream.read(length))
   stream.readline()
+# The checked-in preview preserves the original order of accepted artworks.
+index = git('show',rev+':material/gallery.js').decode().split('const gallery = ',1)[1]
+order = json.loads(index)
+present = set(names)
+names = [n for n in order if n in present] + sorted(present - order.keys())
 gallery = {n: [categories.get(n,0), *mapping.get(n,[])] for n in names}
 tag = '<script src="material/gallery.js"></script>'
 assert html.count(tag) == 1

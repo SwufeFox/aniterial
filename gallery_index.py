@@ -9,7 +9,10 @@ INDEX = Path('material/gallery.js')
 
 def rebuild(names):
     entries = {}
-    for name in sorted(names):
+    history = sp.check_output(['git','log','--reverse','--no-renames','--format=',
+                               '--diff-filter=A','--name-only','--','icons/*/icon.svg'])
+    order = dict.fromkeys(Path(f).parent.name for f in history.decode().splitlines() if f)
+    for name in [n for n in order if n in names] + sorted(names - order.keys()):
         if not re.fullmatch('[a-zA-Z0-9_-]+', name):
             raise ValueError(name)
         group = Path('refs') / name / 'category.txt'
