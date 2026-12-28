@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="camera" fill="#fff" role="img" aria-label="Camera">
+  <style>
+    @keyframes cameraPress {
+      0%, 100% { transform: scale(1) }
+      24% { transform: scale(1.045,.9) }
+      42% { transform: translateY(-.65px) scale(.965,1.055) }
+      66% { transform: scale(1.018,.975) }
+      82% { transform: scale(.994,1.008) }
+    }
+    @keyframes cameraShutter {
+      0%, 100% { transform: scale(1) }
+      18% { transform: scale(1.1) }
+      33%, 37% { transform: scale(.08) }
+      55% { transform: scale(1.13) }
+      76% { transform: scale(.96) }
+    }
+    @keyframes cameraFlash {
+      0%, 26%, 100% { transform: scale(1) }
+      34% { transform: scale(.6) }
+      44% { transform: scale(1.85) }
+      62% { transform: scale(.8) }
+      78% { transform: scale(1.08) }
+    }
+    svg.camera .body { transform-origin: 12px 21px; --motion: cameraPress }
+    svg.camera .glass { transform-origin: 12px 13.25px; --motion: cameraShutter }
+    svg.camera .lamp { transform-origin: 19px 8.75px; --motion: cameraFlash }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.camera .moving, svg.camera:hover .replay { animation: var(--motion) 0.8s ease-in-out 1 }
+    }
+  </style>
+  <g class="body moving">
+   <g class="body replay">
+    <path fill="#9674ff" d="M5 6h1l1.55-2.25Q8.08 3 9.1 3h5.8q1.02 0 1.55.75L18 6h1a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4Z"/>
+    <g class="lens">
+      <circle cx="12" cy="13.25" r="6"/>
+      <g class="glass moving">
+       <g class="glass replay">
+        <circle cx="12" cy="13.25" r="4" fill="#5100cf"/>
+        <circle cx="13.5" cy="11.75" r="1.05"/>
+       </g>
+      </g>
+    </g>
+    <g class="lamp moving">
+      <circle class="lamp replay" cx="19" cy="8.75" r="1"/>
+    </g>
+   </g>
+  </g>
+</svg>
