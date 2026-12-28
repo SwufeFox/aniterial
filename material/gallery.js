@@ -202,5 +202,6 @@ const gallery = {
   "mi_photo_library": [4, "photo_library", "collections"],
   "mi_landscape": [4, "landscape"],
   "mi_panorama": [4, "panorama"],
-  "mi_portrait": [4, "portrait"]
+  "mi_portrait": [4, "portrait"],
+  "mi_photo_album": [4, "photo_album"]
 }
