@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="calendar" role="img" aria-label="Calendar">
+  <style>
+    @keyframes calendarCheck {
+      0%,12% { stroke-dashoffset: 1; opacity: 0; transform: scale(.8) }
+      16% { opacity: 1 }
+      46% { stroke-dashoffset: 0; transform: scale(1.23) }
+      61% { transform: scale(.91) }
+      78% { transform: scale(1.04) }
+      100% { stroke-dashoffset: 0; opacity: 1; transform: scale(1) }
+    }
+    @keyframes calendarPress {
+      0%,38%,100% { transform: scale(1) }
+      51% { transform: scale(1.055,.91) }
+      67% { transform: scale(.975,1.034) }
+      83% { transform: scale(1.01,.986) }
+    }
+    @keyframes calendarRings {
+      0%,50%,100% { transform: scaleY(1) }
+      61% { transform: scaleY(.8) }
+      76% { transform: scaleY(1.09) }
+      89% { transform: scaleY(.96) }
+    }
+    .calendar .cal-body { transform-origin: 12px 19px; --motion: calendarPress }
+    .calendar .cal-tabs { transform-origin: 12px 7.5px; --motion: calendarRings }
+    .calendar .cal-tick { transform-origin: 16.5px 16.5px; --motion: calendarCheck }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.calendar .cal-load, svg.calendar:hover .cal-replay {
+        animation: var(--motion) .8s ease-in-out 1;
+      }
+    }
+  </style>
+  <g class="cal-body cal-load" fill="#ff600f">
+    <g class="cal-body cal-replay">
+      <rect x="1.75" y="4" width="20.5" height="18.5" rx="4.75"/>
+      <g class="cal-tabs cal-load">
+        <g class="cal-tabs cal-replay" fill="#c93900">
+          <rect x="5.75" y="1.25" width="3" height="6.25" rx="1.5"/>
+          <rect x="15.25" y="1.25" width="3" height="6.25" rx="1.5"/>
+          <rect x="6.5" y="4.25" width="1.5" height="2.65" rx=".75" fill="white"/>
+          <rect x="16" y="4.25" width="1.5" height="2.65" rx=".75" fill="white"/>
+        </g>
+      </g>
+      <rect x="4.25" y="9" width="15.5" height="11" rx="2.75" fill="white"/>
+      <g>
+        <circle cx="7.5" cy="12.5" r="1.2"/>
+        <circle cx="12" cy="12.5" r="1.2"/>
+        <circle cx="16.5" cy="12.5" r="1.2"/>
+        <circle cx="7.5" cy="16.5" r="1.2"/>
+        <circle cx="12" cy="16.5" r="1.2"/>
+      </g>
+      <g class="cal-tick cal-load" stroke-dasharray="1 1">
+        <path class="cal-tick cal-replay" d="M15.15 16.45l.9.9 1.8-1.85" pathLength="1"
+              fill="none" stroke="#ff600f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
