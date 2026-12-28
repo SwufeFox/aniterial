@@ -1,57 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi_language" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Language">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="jelly-language" role="img" aria-label="Language">
   <style>
-    .mi_language .world, .mi_language .longitude, .mi_language .latitude {
-      transform-origin:12px 12px;
-      animation:mi_language_bounce 800ms ease-in-out;
+    .jelly-language .turn {
+      transform-origin: 12px 12px;
+      animation: var(--motion) .8s cubic-bezier(.35,0,.3,1) both;
     }
-    .mi_language .longitude {animation-name:mi_language_turn}
-    .mi_language .latitude {animation-name:mi_language_follow}
-    svg.mi_language:hover .world {animation-name:mi_language_bounce_again}
-    svg.mi_language:hover .longitude {animation-name:mi_language_turn_again}
-    svg.mi_language:hover .latitude {animation-name:mi_language_follow_again}
-    @keyframes mi_language_bounce {
-      0%,100% {transform:none}
-      16% {transform:scale(1.07,.91)}
-      42% {transform:scale(.96,1.07)}
-      70% {transform:scale(1.025,.98)}
+    .jelly-language:hover .turn { animation-name:var(--again) }
+    .jelly-language .world { --motion:language-roll; --again:language-roll-hover }
+    .jelly-language .west { --motion:language-west; --again:language-west-hover }
+    .jelly-language .east { --motion:language-east; --again:language-east-hover }
+    .jelly-language .bands { --motion:language-bands; --again:language-bands-hover }
+    @keyframes language-roll {
+      0%,100% { transform:none }
+      14% { transform:translateY(.8px) rotate(-9deg) scale(1.08,.88) }
+      40% { transform:translateY(-.65px) rotate(13deg) scale(.94,1.07) }
+      66% { transform:translateY(.32px) rotate(-4deg) scale(1.04,.96) }
+      84% { transform:rotate(1deg) scale(.99,1.01) }
     }
-    @keyframes mi_language_bounce_again {
-      0%,100% {transform:none}
-      16% {transform:scale(1.07,.91)}
-      42% {transform:scale(.96,1.07)}
-      70% {transform:scale(1.025,.98)}
+    @keyframes language-roll-hover {
+      0%,100% { transform:none }
+      14% { transform:translateY(.8px) rotate(-9deg) scale(1.08,.88) }
+      40% { transform:translateY(-.65px) rotate(13deg) scale(.94,1.07) }
+      66% { transform:translateY(.32px) rotate(-4deg) scale(1.04,.96) }
+      84% { transform:rotate(1deg) scale(.99,1.01) }
     }
-    @keyframes mi_language_turn {
-      0%,100% {d:path("M12 4 C7.2 8 7.2 16 12 20 C16.8 16 16.8 8 12 4Z")}
-      16% {d:path("M12 4 C5.5 8 5.5 16 12 20 C15 16 15 8 12 4Z")}
-      48% {d:path("M12 4 C12.6 8 12.6 16 12 20 C21.2 16 21.2 8 12 4Z")}
-      76% {d:path("M12 4 C6.3 8 6.3 16 12 20 C16 16 16 8 12 4Z")}
+    @keyframes language-west {
+      0%,100% { transform:none }
+      15% { transform:scaleX(1.24) }
+      43% { transform:scaleX(.23) }
+      70% { transform:scaleX(1.28) }
+      87% { transform:scaleX(.94) }
     }
-    @keyframes mi_language_turn_again {
-      0%,100% {d:path("M12 4 C7.2 8 7.2 16 12 20 C16.8 16 16.8 8 12 4Z")}
-      16% {d:path("M12 4 C5.5 8 5.5 16 12 20 C15 16 15 8 12 4Z")}
-      48% {d:path("M12 4 C12.6 8 12.6 16 12 20 C21.2 16 21.2 8 12 4Z")}
-      76% {d:path("M12 4 C6.3 8 6.3 16 12 20 C16 16 16 8 12 4Z")}
+    @keyframes language-west-hover {
+      0%,100% { transform:none }
+      15% { transform:scaleX(1.24) }
+      43% { transform:scaleX(.23) }
+      70% { transform:scaleX(1.28) }
+      87% { transform:scaleX(.94) }
     }
-    @keyframes mi_language_follow {
-      0%,22%,100% {transform:none}
-      55% {transform:scale(1.04,.77)}
-      81% {transform:scale(.99,1.09)}
+    @keyframes language-east {
+      0%,100% { transform:none }
+      15% { transform:scaleX(.68) }
+      43% { transform:scaleX(1.77) }
+      70% { transform:scaleX(.66) }
+      87% { transform:scaleX(1.05) }
     }
-    @keyframes mi_language_follow_again {
-      0%,22%,100% {transform:none}
-      55% {transform:scale(1.04,.77)}
-      81% {transform:scale(.99,1.09)}
+    @keyframes language-east-hover {
+      0%,100% { transform:none }
+      15% { transform:scaleX(.68) }
+      43% { transform:scaleX(1.77) }
+      70% { transform:scaleX(.66) }
+      87% { transform:scaleX(1.05) }
     }
-    @media (prefers-reduced-motion:reduce) {
-      .mi_language .world, .mi_language .longitude, .mi_language .latitude {animation:none!important}
+    @keyframes language-bands {
+      0%,22%,100% { transform:none }
+      50% { transform:translateY(1px) scaleY(.78) }
+      76% { transform:translateY(-.42px) scaleY(1.1) }
+    }
+    @keyframes language-bands-hover {
+      0%,22%,100% { transform:none }
+      50% { transform:translateY(1px) scaleY(.78) }
+      76% { transform:translateY(-.42px) scaleY(1.1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .jelly-language .turn { animation:none !important }
     }
   </style>
-  <g class="world">
-    <circle cx="12" cy="12" r="9" stroke="#0645F5"/>
-    <g stroke="#00CCB6">
-      <path class="longitude" d="M12 4 C7.2 8 7.2 16 12 20 C16.8 16 16.8 8 12 4Z"/>
-      <path class="latitude" d="M4.8 9H19.2 M4.8 15H19.2"/>
+  <g class="turn world">
+    <circle cx="12" cy="12" r="10" fill="#42b8ff"/>
+    <path fill="#008efa" d="M21.6 9.2A10 10 0 0 1 12 22C18 19.6 21.65 15.15 21.6 9.2Z"/>
+    <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.55">
+      <g class="turn west"><path d="M12 2.28C6.05 6.46 6.05 17.54 12 21.72"/></g>
+      <g class="turn east"><path d="M12 2.28C17.95 6.46 17.95 17.54 12 21.72"/></g>
+      <g class="turn bands">
+        <path d="M3.15 9H20.85"/>
+        <path d="M3.15 15H20.85"/>
+      </g>
     </g>
   </g>
 </svg>
