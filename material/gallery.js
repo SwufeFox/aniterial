@@ -223,5 +223,6 @@ const gallery = {
   "mi_cloud_upload": [2, "cloud_upload"],
   "mi_cloud_download": [2, "cloud_download"],
   "mi_cloud_done": [2, "cloud_done"],
-  "mi_cloud_off": [2, "cloud_off"]
+  "mi_cloud_off": [2, "cloud_off"],
+  "mi_cloud_queue": [2, "cloud_queue"]
 }

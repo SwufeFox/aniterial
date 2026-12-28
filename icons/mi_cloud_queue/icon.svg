@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_cloud_queue">
+  <style>
+    svg.mi_cloud_queue .mq-float { --mq-motion: mq-cloud-lift; --mq-origin: 12px 18.08px; }
+    svg.mi_cloud_queue .mq-left { --mq-motion: mq-cloud-left; --mq-origin: 7px 18.08px; }
+    svg.mi_cloud_queue .mq-dome { --mq-motion: mq-cloud-dome; --mq-origin: 12px 10.55px; }
+    svg.mi_cloud_queue .mq-right { --mq-motion: mq-cloud-right; --mq-origin: 17.55px 18.08px; }
+    svg.mi_cloud_queue .mq-base { --mq-motion: mq-cloud-base; --mq-origin: 12.25px 18.08px; }
+    svg.mi_cloud_queue .mq-play, svg.mi_cloud_queue .mq-auto {
+      transform-box: view-box;
+      transform-origin: var(--mq-origin);
+    }
+    svg.mi_cloud_queue .mq-auto, svg.mi_cloud_queue:hover .mq-play {
+      animation: var(--mq-motion) .8s cubic-bezier(.33,0,.23,1) 1;
+    }
+    svg.mi_cloud_queue:hover .mq-auto { transform: none !important; }
+    @keyframes mq-cloud-lift {
+      0%, 100% { transform: translateY(0) scale(1); }
+      12% { transform: translateY(.3px) scale(1.044,.87); }
+      35% { transform: translateY(-.86px) scale(.965,1.065); }
+      56% { transform: translateY(-.44px) scale(.998,1.02); }
+      72% { transform: translateY(.18px) scale(1.025,.945); }
+      87% { transform: translateY(-.09px) scale(.994,1.014); }
+    }
+    @keyframes mq-cloud-left {
+      0%, 86%, 100% { transform: scale(1); }
+      11% { transform: scale(.89,.97); }
+      27% { transform: scale(1.19,1.075); }
+      45% { transform: scale(.925,.958); }
+      61% { transform: scale(1.06,1.02); }
+      74% { transform: scale(.983,.993); }
+    }
+    @keyframes mq-cloud-dome {
+      0%, 10%, 93%, 100% { transform: scale(1); }
+      23% { transform: scale(1.02,.83); }
+      41% { transform: scale(1.038,1.32); }
+      58% { transform: scale(.985,.9); }
+      74% { transform: scale(1.01,1.058); }
+      85% { transform: scale(1,.985); }
+    }
+    @keyframes mq-cloud-right {
+      0%, 25%, 100% { transform: scale(1); }
+      37% { transform: scale(.87,.96); }
+      54% { transform: scale(1.21,1.09); }
+      70% { transform: scale(.91,.955); }
+      83% { transform: scale(1.052,1.023); }
+      93% { transform: scale(.988,.996); }
+    }
+    @keyframes mq-cloud-base {
+      0%, 100% { transform: translateX(0) scaleX(1); }
+      17% { transform: translateX(0) scaleX(1.09); }
+      34% { transform: translateX(-1.35px) scaleX(.63); }
+      58% { transform: translateX(1.33px) scaleX(.69); }
+      74% { transform: translateX(.21px) scaleX(1.074); }
+      88% { transform: translateX(-.16px) scaleX(.946); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_cloud_queue .mq-auto, svg.mi_cloud_queue:hover .mq-play { animation: none; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mq-play mq-float" fill="none" stroke="#46B5FF" stroke-width="2.24" stroke-linecap="round">
+    <g class="mq-auto">
+      <path d="M7 18.08H17.55"/>
+      <g class="mq-play mq-left">
+        <g class="mq-auto">
+          <path d="M7.08 9.84C4.73 9.84 2.87 11.66 2.87 13.96S4.72 18.08 7 18.08"/>
+        </g>
+      </g>
+      <g class="mq-play mq-dome">
+        <g class="mq-auto">
+          <path d="M7.08 9.84C7.68 7.51 9.63 5.92 12.07 5.92C14.93 5.92 17.15 8.05 17.35 10.98"/>
+        </g>
+      </g>
+      <g class="mq-play mq-right">
+        <g class="mq-auto">
+          <path d="M17.35 10.98H17.55C19.55 10.98 21.13 12.56 21.13 14.53S19.55 18.08 17.55 18.08"/>
+        </g>
+      </g>
+      <g class="mq-play mq-base" stroke="#087AF3">
+        <g class="mq-auto">
+          <path d="M8 18.08H16.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
