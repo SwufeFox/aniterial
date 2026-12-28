@@ -313,5 +313,6 @@ const gallery = {
   "mi_report_problem": [6, "report_problem"],
   "mi_warning_amber": [6, "warning_amber"],
   "mi_priority_high": [6, "priority_high"],
-  "mi_info_outline": [6, "info_outline"]
+  "mi_info_outline": [6, "info_outline"],
+  "mi_new_releases": [6, "new_releases"]
 }
