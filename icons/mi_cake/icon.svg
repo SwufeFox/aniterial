@@ -1,47 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="mi_cake" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Birthday cake">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="jelly-cake" role="img" aria-label="Birthday cake">
   <style>
-    #mi_cake .cake { transform-origin:12px 21.2px; animation:miCakeRise 800ms ease-in-out }
-    #mi_cake .flame { transform-origin:12px 6.25px; animation:miCakeLight 800ms ease-in-out }
-    svg#mi_cake:hover .cake { animation-name:miCakeRiseAgain }
-    svg#mi_cake:hover .flame { animation-name:miCakeLightAgain }
-    @keyframes miCakeRise {
-      0%,78%,100% { transform:none }
-      18% { transform:scale(1.09,.84) }
-      36% { transform:scale(.95,1.09) }
-      53% { transform:scale(1.035,.95) }
-      66% { transform:scale(.99,1.015) }
+    .jelly-cake .sponge { transform-origin:12px 22px; animation:cake-bounce .8s ease-in-out }
+    .jelly-cake .wax { transform-origin:12px 11px; animation:cake-rise .8s ease-in-out }
+    .jelly-cake .flame { transform-origin:12px 6.25px; animation:cake-light .8s ease-in-out }
+    svg.jelly-cake:hover .sponge { animation-name:cake-rebound }
+    svg.jelly-cake:hover .wax { animation-name:cake-pop }
+    svg.jelly-cake:hover .flame { animation-name:cake-relight }
+    @keyframes cake-bounce {
+      0%,100% { transform:none }
+      16% { transform:scale(1.09,.83) }
+      36% { transform:scale(.95,1.1) }
+      55% { transform:scale(1.035,.95) }
+      74% { transform:scale(.99,1.015) }
     }
-    @keyframes miCakeRiseAgain {
-      0%,78%,100% { transform:none }
-      18% { transform:scale(1.09,.84) }
-      36% { transform:scale(.95,1.09) }
-      53% { transform:scale(1.035,.95) }
-      66% { transform:scale(.99,1.015) }
+    @keyframes cake-rebound {
+      0%,100% { transform:none }
+      16% { transform:scale(1.09,.83) }
+      36% { transform:scale(.95,1.1) }
+      55% { transform:scale(1.035,.95) }
+      74% { transform:scale(.99,1.015) }
     }
-    @keyframes miCakeLight {
-      0%,36% { transform:scale(0) }
-      55% { transform:rotate(-14deg) scale(.88,1.15) }
-      69% { transform:rotate(11deg) scale(1.12,.84) }
-      84% { transform:rotate(-6deg) scale(.94,1.06) }
+    @keyframes cake-rise {
+      0%,20% { transform:scaleY(0) }
+      45% { transform:scaleY(1.18) }
+      60% { transform:scaleY(.93) }
+      78%,100% { transform:none }
+    }
+    @keyframes cake-pop {
+      0%,20% { transform:scaleY(0) }
+      45% { transform:scaleY(1.18) }
+      60% { transform:scaleY(.93) }
+      78%,100% { transform:none }
+    }
+    @keyframes cake-light {
+      0%,43% { transform:scale(0) }
+      61% { transform:rotate(17deg) scale(1.12,1.22) }
+      75% { transform:rotate(-14deg) scale(.92,.9) }
+      87% { transform:rotate(6deg) scale(1,1.05) }
       100% { transform:none }
     }
-    @keyframes miCakeLightAgain {
-      0%,36% { transform:scale(0) }
-      55% { transform:rotate(-14deg) scale(.88,1.15) }
-      69% { transform:rotate(11deg) scale(1.12,.84) }
-      84% { transform:rotate(-6deg) scale(.94,1.06) }
+    @keyframes cake-relight {
+      0%,43% { transform:scale(0) }
+      61% { transform:rotate(17deg) scale(1.12,1.22) }
+      75% { transform:rotate(-14deg) scale(.92,.9) }
+      87% { transform:rotate(6deg) scale(1,1.05) }
       100% { transform:none }
     }
     @media (prefers-reduced-motion:reduce) {
-      #mi_cake .cake, #mi_cake .flame { animation:none !important }
+      svg.jelly-cake * { animation:none !important }
     }
   </style>
-  <g class="cake" fill="#720EAD">
-    <path d="M3.5 15.9 C4.8 16.88 6.55 16.75 7.75 15.5 L8.7 14.55 9.65 15.5 C10.95 16.87 13.05 16.87 14.35 15.5 L15.3 14.55 16.25 15.5 C17.45 16.75 19.2 16.88 20.5 15.9 V19.3 A1.9 1.9 0 0 1 18.6 21.2 H5.4 A1.9 1.9 0 0 1 3.5 19.3Z"/>
-    <g class="candle">
-      <path d="M11.05 9.25 V8.05 A.95 .95 0 0 1 12.95 8.05 V9.25Z"/>
-      <path class="flame" fill="#FF0063" d="M11.58 1.3 Q12 .62 12.42 1.3 L13.65 3.4 A1.9 1.9 0 1 1 10.35 3.4Z"/>
+  <g class="sponge" fill="#967AFF">
+    <rect x="3.7" y="12" width="16.6" height="10" rx="2"/>
+    <rect x="3.7" y="17.5" width="16.6" height="1.5" rx=".75" fill="#53338A"/>
+    <g class="wax">
+      <rect x="10.5" y="7" width="3" height="5" rx="1"/>
+      <path class="flame" fill="#FFC345" d="M11.74 1.75Q12 1.39 12.26 1.75L13.48 3.45C14.39 4.74 13.47 6.25 12 6.25S9.61 4.74 10.52 3.45Z"/>
     </g>
-    <path fill="#FF0063" d="M3.5 12 A3 3 0 0 1 6.5 9 H17.5 A3 3 0 0 1 20.5 12 V13.25 C20.5 14.96 18.45 15.85 17.22 14.62 L15.3 12.57 13.35 14.58 C12.6 15.38 11.4 15.38 10.65 14.58 L8.7 12.57 6.78 14.62 C5.55 15.85 3.5 14.96 3.5 13.25Z"/>
+    <path fill="#FF4565" d="M3 13.5A2.5 2.5 0 0 1 5.5 11H18.5A2.5 2.5 0 0 1 21 13.5C21 16.88 16.42 17.62 15 14.9C13.86 17.25 10.14 17.25 9 14.9C7.58 17.62 3 16.88 3 13.5Z"/>
   </g>
 </svg>
