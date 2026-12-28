@@ -8,6 +8,7 @@ def accept(name,category):
     original = catalog.read_bytes()
     assert original == sp.check_output(['git','show','HEAD:material/catalog.csv'])
     rows = {r['name']:r for r in csv.DictReader(original.decode().splitlines())}
+    assert name not in {line.split()[1] for line in Path('material/aliases.txt').read_text().splitlines()}
     assert not rows[name]['icon'] and category in '1234567' and len(category)==1
     key='mi_'+name
     stage=Path('.work/redo')
@@ -26,6 +27,13 @@ def accept(name,category):
     shutil.copytree(refs,sample)
     (sample/'category.txt').write_text(category+'\n')
     rows[name]['icon']=key
+    # Pairs checked against official glyphs and the names' meanings.
+    for line in Path('material/aliases.txt').read_text().splitlines():
+        canonical, alias = line.split()
+        if canonical == name:
+            assert not rows[alias]['icon']
+            assert list(rows[alias].values())[1:6] == list(rows[name].values())[1:6]
+            rows[alias].update(icon=key, alias_of=canonical)
     with catalog.open('w') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[name]),lineterminator='\n')
         w.writeheader()
