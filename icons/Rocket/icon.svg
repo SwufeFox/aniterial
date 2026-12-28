@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="Rocket" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Rocket">
+  <style>
+    svg.Rocket .vehicle { transform-origin: 12px 12px; animation: rocketFly .8s ease-in-out }
+    svg.Rocket .flame { transform-origin: 12px 20px; animation: rocketBurn .8s ease-in-out }
+    svg.Rocket .embers { opacity: 0; transform-origin: 12px 21px; animation: rocketDust .8s ease-out }
+    svg.Rocket:hover .vehicle { animation-name: rocketFlyAgain }
+    svg.Rocket:hover .flame { animation-name: rocketBurnAgain }
+    svg.Rocket:hover .embers { animation-name: rocketDustAgain }
+    @keyframes rocketFly {
+      0%,100% { transform: none }
+      20% { transform: translateY(1.45px) scale(1.1,.88) }
+      46% { transform: translateY(-1.55px) scale(.96,1.05) }
+      73% { transform: translateY(.38px) scale(1.03,.97) }
+    }
+    @keyframes rocketFlyAgain {
+      0%,100% { transform: none }
+      20% { transform: translateY(1.45px) scale(1.1,.88) }
+      46% { transform: translateY(-1.55px) scale(.96,1.05) }
+      73% { transform: translateY(.38px) scale(1.03,.97) }
+    }
+    @keyframes rocketBurn {
+      0%,100% { transform: none }
+      22% { transform: scale(.77,.46) }
+      43% { transform: scale(1.1,1.55) }
+      58% { transform: scale(.91,.8) }
+      71% { transform: scale(1,1.15) }
+      84% { transform: scale(.95,.91) }
+    }
+    @keyframes rocketBurnAgain {
+      0%,100% { transform: none }
+      22% { transform: scale(.77,.46) }
+      43% { transform: scale(1.1,1.55) }
+      58% { transform: scale(.91,.8) }
+      71% { transform: scale(1,1.15) }
+      84% { transform: scale(.95,.91) }
+    }
+    @keyframes rocketDust {
+      0%,32% { opacity: 0; transform: scale(.6) }
+      48% { opacity: 1 }
+      83%,100% { opacity: 0; transform: translateY(3.1px) scale(1.25) }
+    }
+    @keyframes rocketDustAgain {
+      0%,32% { opacity: 0; transform: scale(.6) }
+      48% { opacity: 1 }
+      83%,100% { opacity: 0; transform: translateY(3.1px) scale(1.25) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.Rocket .vehicle, svg.Rocket .flame, svg.Rocket .embers { animation: none !important }
+    }
+  </style>
+  <g transform="rotate(45 12 12)">
+    <g class="vehicle">
+      <g class="embers">
+        <circle cx="9.25" cy="21.5" r=".58" fill="#ff952b"/>
+        <circle cx="14.7" cy="21" r=".47" fill="#ffc439"/>
+      </g>
+      <path class="flame" fill="#ffc337" d="M11.2 20h1.6c.83 0 1.22 1.13 1.22 2 0 1.22-.83 2.7-1.66 3.6a.49.49 0 0 1-.72 0C10.81 24.7 9.98 23.22 9.98 22c0-.87.39-2 1.22-2Z"/>
+      <path fill="#905cff" d="M6.7 10.6Q4.4 12.7 4.4 15.4v3.8c0 1.27 1.44 1.85 2.36.99L8.95 18h6.1l2.19 2.19c.92.86 2.36.28 2.36-.99v-3.8q0-2.7-2.3-4.8Z"/>
+      <path fill="#05a4f9" d="M11.05-1.12Q12-1.84 12.95-1.12C17.84 2.6 19.52 10.13 17.44 16.13Q17.13 17 16.13 17.1Q12 17.5 7.87 17.1Q6.87 17 6.56 16.13C4.48 10.13 6.16 2.6 11.05-1.12Z"/>
+      <circle cx="12" cy="7.8" r="2.3" fill="none" stroke="white" stroke-width="1.4"/>
+    </g>
+  </g>
+</svg>
