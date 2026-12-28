@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="reasoning" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Reasoning">
+  <style>
+    .reasoning .cloud { transform-origin: 12px 16px }
+    .reasoning .pulse { transform-origin: var(--x) var(--y, 10px) }
+    @media (prefers-reduced-motion: no-preference) {
+      .reasoning .cloud { animation: reasoning-cloud .8s ease-in-out }
+      .reasoning .pulse { animation: reasoning-hop .48s ease-in-out var(--delay) }
+      svg.reasoning:hover .cloud { animation-name: reasoning-cloud-replay }
+      svg.reasoning:hover .pulse { animation-name: reasoning-hop-replay }
+    }
+    @keyframes reasoning-cloud {
+      0%, 100% { transform: none }
+      14% { transform: scale(1.045,.91) }
+      39% { transform: scale(.97,1.075) }
+      68% { transform: scale(1.015,.975) }
+    }
+    @keyframes reasoning-cloud-replay {
+      0%, 100% { transform: none }
+      14% { transform: scale(1.045,.91) }
+      39% { transform: scale(.97,1.075) }
+      68% { transform: scale(1.015,.975) }
+    }
+    @keyframes reasoning-hop {
+      0%, 100% { transform: none }
+      16% { transform: scale(1.12,.8) }
+      44% { transform: translateY(var(--lift)) scale(.96,1.12) }
+      73% { transform: translateY(.18px) scale(1.1,.88) }
+      89% { transform: scale(.98,1.03) }
+    }
+    @keyframes reasoning-hop-replay {
+      0%, 100% { transform: none }
+      16% { transform: scale(1.12,.8) }
+      44% { transform: translateY(var(--lift)) scale(.96,1.12) }
+      73% { transform: translateY(.18px) scale(1.1,.88) }
+      89% { transform: scale(.98,1.03) }
+    }
+  </style>
+  <g class="cloud">
+    <path fill="#7025EF" d="M6.5 16.5a5.5 5.5 0 0 1 0-11C7.4 3 9.45 1.75 12 1.75S16.6 3 17.5 5.5a5.5 5.5 0 0 1 0 11Z"/>
+    <g fill="white" style="--lift:-1.8px">
+      <circle class="pulse" cx="7" cy="10" r="1.5" style="--x:7px;--delay:0s"/>
+      <circle class="pulse" cx="12" cy="10" r="1.5" style="--x:12px;--delay:.1s"/>
+      <circle class="pulse" cx="17" cy="10" r="1.5" style="--x:17px;--delay:.2s"/>
+    </g>
+  </g>
+  <g fill="#A575FA" style="--lift:-.5px">
+    <circle class="pulse" cx="7" cy="19.5" r="1.95" style="--x:7px;--y:19.5px;--delay:.24s"/>
+    <circle class="pulse" cx="3.5" cy="21.75" r="1.15" style="--x:3.5px;--y:21.75px;--delay:.32s"/>
+  </g>
+</svg>
