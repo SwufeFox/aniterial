@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="mi-arrow-back" role="img" aria-label="Back">
+  <style>
+    #mi-arrow-back .flight {
+      transform-origin: 5px 12px;
+      animation: miBackFlight 800ms ease-in-out;
+    }
+    #mi-arrow-back .shaft {
+      transform-origin: 5px 12px;
+      animation: miBackFollow 800ms ease-in-out;
+    }
+    svg#mi-arrow-back:hover .flight { animation-name: miBackReplay }
+    svg#mi-arrow-back:hover .shaft { animation-name: miBackFollowReplay }
+    @keyframes miBackFlight {
+      0%,100% { transform: none }
+      18% { transform: translateX(1.3px) scale(.91,1.06) }
+      42% { transform: translateX(-3px) scale(1.06,.94) }
+      52% { transform: translateX(-2.8px) scale(.88,1.1) }
+      74% { transform: translateX(.5px) scale(1.03,.98) }
+      89% { transform: translateX(-.13px) }
+    }
+    @keyframes miBackReplay {
+      0%,100% { transform: none }
+      18% { transform: translateX(1.3px) scale(.91,1.06) }
+      42% { transform: translateX(-3px) scale(1.06,.94) }
+      52% { transform: translateX(-2.8px) scale(.88,1.1) }
+      74% { transform: translateX(.5px) scale(1.03,.98) }
+      89% { transform: translateX(-.13px) }
+    }
+    @keyframes miBackFollow {
+      0%,20%,100% { transform: none }
+      38% { transform: scaleX(1.14) }
+      58% { transform: scaleX(.88) }
+      80% { transform: scaleX(1.035) }
+    }
+    @keyframes miBackFollowReplay {
+      0%,20%,100% { transform: none }
+      38% { transform: scaleX(1.14) }
+      58% { transform: scaleX(.88) }
+      80% { transform: scaleX(1.035) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #mi-arrow-back g { animation: none !important }
+    }
+  </style>
+  <g class="flight">
+    <g class="shaft">
+      <rect x="4.75" y="10.9" width="15.5" height="2.2" rx="1.1" fill="#00DCC0"/>
+    </g>
+    <g fill="none" stroke="#064BFA" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M12 5 5 12l7 7"/>
+    </g>
+  </g>
+</svg>
