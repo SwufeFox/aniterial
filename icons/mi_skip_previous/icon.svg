@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_skip_previous" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Skip previous">
+  <style>
+    @keyframes mi_skip_previous_arrow {
+      0%, 100% { transform: translateX(0) scale(1); }
+      18% { transform: translateX(3px) scale(.86, 1.09); animation-timing-function: cubic-bezier(.5, 0, .85, .62); }
+      33% { transform: translateX(-2px) scale(1.12, .9); animation-timing-function: ease-out; }
+      43% { transform: translateX(-3.3px) scale(.81, 1.16); }
+      61% { transform: translateX(.55px) scale(1.05, .94); }
+      75% { transform: translateX(-.48px) scale(.97, 1.035); }
+      88% { transform: translateX(.13px) scale(1.008, .99); }
+    }
+    @keyframes mi_skip_previous_bar {
+      0%, 33%, 100% { transform: translateX(0) scale(1); }
+      33% { animation-timing-function: ease-out; }
+      43% { transform: translateX(-.95px) scale(.8, 1.13); }
+      57% { transform: translateX(.48px) scale(1.14, .9); }
+      71% { transform: translateX(-.23px) scale(.94, 1.05); }
+      85% { transform: translateX(.08px) scale(1.02, .985); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_skip_previous .arrow {
+        transform-origin: 7.5px 12px;
+        --motion: mi_skip_previous_arrow;
+      }
+      svg.mi_skip_previous .bar {
+        transform-origin: 3.75px 12px;
+        --motion: mi_skip_previous_bar;
+      }
+      svg.mi_skip_previous .intro,
+      svg.mi_skip_previous:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.35, 0, .35, 1) 1;
+      }
+      svg.mi_skip_previous:hover .intro { animation-duration: 0s; }
+    }
+  </style>
+  <g class="bar intro">
+    <g class="bar replay">
+      <rect x="2" y="3" width="3.5" height="18" rx="1.75" fill="#168AFB"/>
+    </g>
+  </g>
+  <g class="arrow intro">
+    <g class="arrow replay">
+      <path fill="#39A5FF" d="M7.5 12
+        C7.5 11.33 7.83 10.79 8.52 10.35
+        L18.85 3.76
+        C20.38 2.78 22 3.57 22 5.41
+        V18.59
+        C22 20.43 20.38 21.22 18.85 20.24
+        L8.52 13.65
+        C7.83 13.21 7.5 12.67 7.5 12Z"/>
+    </g>
+  </g>
+</svg>

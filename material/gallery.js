@@ -166,6 +166,7 @@ const gallery = {
   "mi_restaurant": [7, "restaurant"],
   "mi_send": [3, "send"],
   "mi_shopping_bag": [1, "shopping_bag"],
+  "mi_skip_previous": [4, "skip_previous"],
   "mi_subdirectory_arrow_left": [1, "subdirectory_arrow_left"],
   "mi_subdirectory_arrow_right": [1, "subdirectory_arrow_right"],
   "mi_sync": [1, "sync"],
