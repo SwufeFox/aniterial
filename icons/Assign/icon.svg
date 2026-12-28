@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="assign" role="img" aria-label="Assign">
+  <style>
+    .assign .shoulders { transform-origin: 9px 21px; --motion: assign-shoulders }
+    .assign .head { transform-origin: 9px 11.5px; --motion: assign-nod }
+    .assign .check { transform-origin: 17.6px 10.5px; --motion: assign-check }
+    .assign .ink { stroke-dasharray: 12 12; --motion: assign-write }
+    @media (prefers-reduced-motion: no-preference) {
+      .assign .load, svg.assign:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+    }
+    @keyframes assign-write {
+      0% { stroke-dashoffset: 12; opacity: 0 }
+      8% { opacity: 1 }
+      48%, 100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes assign-check {
+      0% { transform: scale(.8) }
+      19% { transform: scale(1.02,.82) }
+      49% { transform: scale(1.06,1.14) }
+      65% { transform: scale(.96,.94) }
+      81%, 100% { transform: scale(1) }
+    }
+    @keyframes assign-nod {
+      0%, 43% { transform: translateY(0) scale(1) }
+      61% { transform: translateY(.85px) scale(1.04,.91) }
+      79% { transform: translateY(-.28px) scale(.98,1.04) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes assign-shoulders {
+      0%, 51% { transform: scale(1) }
+      68% { transform: scale(1.04,.92) }
+      85% { transform: scale(.99,1.025) }
+      100% { transform: scale(1) }
+    }
+  </style>
+  <g fill="#0AA4F8">
+    <g class="shoulders load">
+      <path class="shoulders replay" d="M1.25 18.6C1.25 15.3 4.8 13 9 13s7.75 2.3 7.75 5.6c0 1.5-.95 2.4-2.45 2.4H3.7c-1.5 0-2.45-.9-2.45-2.4Z"/>
+    </g>
+    <g class="head load">
+      <circle class="head replay" cx="9" cy="7.25" r="4.25"/>
+    </g>
+  </g>
+  <g class="check load" fill="none" stroke="#075FEA" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <g class="check replay">
+      <g class="ink load">
+        <path class="ink replay" d="M15.5 8.3l2.1 2.2L22 5.3"/>
+      </g>
+    </g>
+  </g>
+</svg>
