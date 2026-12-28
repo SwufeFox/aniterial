@@ -363,5 +363,6 @@ const gallery = {
   "mi_comment": [3, "comment"],
   "mi_comments_disabled": [3, "comments_disabled"],
   "mi_add_comment": [3, "add_comment"],
-  "mi_insert_comment": [3, "insert_comment"]
+  "mi_insert_comment": [3, "insert_comment"],
+  "mi_mark_chat_read": [3, "mark_chat_read"]
 }
