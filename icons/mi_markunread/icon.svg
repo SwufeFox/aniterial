@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_markunread" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mark unread">
+  <style>
+    @keyframes mi_markunread_pop {
+      0%, 100% { transform: none }
+      14% { transform: translateY(1.12px) scale(1.085,.86) }
+      34% { transform: translateY(-2.24px) scale(.956,1.075) }
+      43% { transform: translateY(-2.4px) scale(.995,1.01) }
+      61% { transform: translateY(.98px) scale(1.09,.878) }
+      77% { transform: translateY(-.6px) scale(.976,1.041) }
+      90% { transform: translateY(.19px) scale(1.012,.977) }
+    }
+    @keyframes mi_markunread_pocket {
+      0%, 15%, 100% { transform: none }
+      37% { transform: scale(.976,1.09) }
+      54% { transform: scale(1,.99) }
+      65% { transform: scale(1.028,1.135) }
+      80% { transform: scale(.995,.952) }
+      91% { transform: scale(1,1.018) }
+    }
+    @keyframes mi_markunread_seal {
+      0%, 9%, 100% { transform: none }
+      16% { transform: scaleY(1.065) }
+      39% { transform: scaleY(.18) }
+      45% { transform: scaleY(.22); animation-timing-function: cubic-bezier(.45,0,.8,.6) }
+      59% { transform: scaleY(1.17) }
+      72% { transform: scaleY(.85) }
+      84% { transform: scaleY(1.058) }
+      93% { transform: scaleY(.984) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_markunread .mu-pop,
+      svg.mi_markunread:hover .mu-hop {
+        transform-origin: 12px 12px;
+        animation: mi_markunread_pop .8s cubic-bezier(.4,0,.38,1) 1;
+      }
+      svg.mi_markunread .mu-pocket,
+      svg.mi_markunread:hover .mu-tuck {
+        transform-origin: 12px 7.25px;
+        animation: mi_markunread_pocket .8s ease-in-out 1;
+      }
+      svg.mi_markunread .mu-seal,
+      svg.mi_markunread:hover .mu-fold {
+        transform-origin: 12px 7.25px;
+        animation: mi_markunread_seal .8s cubic-bezier(.35,0,.32,1) 1;
+      }
+      svg.mi_markunread:hover .mu-load { transform: none !important }
+    }
+  </style>
+  <g class="mu-pop mu-load">
+    <g class="mu-hop" fill="#22CA91">
+      <path d="M7.1 4H16.9C20.55 4 22.15 5.53 22.15 9V15C22.15 18.47 20.55 20 16.9 20H7.1C3.45 20 1.85 18.47 1.85 15V9C1.85 5.53 3.45 4 7.1 4Z"/>
+      <g class="mu-pocket mu-load">
+        <g class="mu-tuck">
+          <path fill="#039B71" d="M4.45 7.25H19.55C20.35 7.25 20.65 8.42 19.64 9.07L12.94 13.41Q12 14.02 11.06 13.41L4.36 9.07C3.35 8.42 3.65 7.25 4.45 7.25Z"/>
+        </g>
+      </g>
+      <g class="mu-seal mu-load">
+        <g class="mu-fold">
+          <path d="M4 6.25V7.25L11.23 11.91Q12 12.41 12.77 11.91L20 7.25V6.25Z"/>
+          <path fill="none" stroke="#FFF" stroke-width="1.65" stroke-linecap="round" d="M4 7.25L11.23 11.91Q12 12.41 12.77 11.91L20 7.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

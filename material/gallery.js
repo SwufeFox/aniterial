@@ -338,5 +338,6 @@ const gallery = {
   "mi_mail_lock": [3, "mail_lock"],
   "mi_mark_as_unread": [3, "mark_as_unread"],
   "mi_mark_email_read": [3, "mark_email_read"],
-  "mi_mark_email_unread": [3, "mark_email_unread"]
+  "mi_mark_email_unread": [3, "mark_email_unread"],
+  "mi_markunread": [3, "markunread"]
 }
