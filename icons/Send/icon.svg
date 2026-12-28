@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="send" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Send">
+  <style>
+    svg.send .disc { transform-origin:12px 12px; --motion:sendPress }
+    svg.send .arrow { transform-origin:12px 14px; --motion:sendLaunch }
+    svg.send .dash { transform-origin:12px 17.25px; --motion:sendEcho }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.send > g, svg.send:hover > g > g {
+        animation:var(--motion) .8s cubic-bezier(.35,0,.25,1) both;
+      }
+    }
+    @keyframes sendPress {
+      0%, 100% { transform:none }
+      20% { transform:translateY(.45px) scale(1.04,.93) }
+      42% { transform:scale(.97,1.045) }
+      66% { transform:scale(1.015,.985) }
+    }
+    @keyframes sendLaunch {
+      0%, 100% { transform:none }
+      20% { transform:translateY(.8px) scale(1.08,.83) }
+      43% { transform:translateY(-1.95px) scale(.91,1.09) }
+      67% { transform:translateY(.38px) scale(1.04,.95) }
+      84% { transform:translateY(-.16px) scale(.99,1.02) }
+    }
+    @keyframes sendEcho {
+      0%, 12%, 100% { transform:none }
+      30% { transform:translateY(.9px) scale(1.45,.72) }
+      54% { transform:translateY(-.9px) scale(.74,1.2) }
+      73% { transform:translateY(.42px) scale(1.15,.9) }
+      89% { transform:translateY(-.08px) scale(.96,1.04) }
+    }
+  </style>
+  <g class="disc">
+    <g class="disc"><circle cx="12" cy="12" r="10.5" fill="#2196F3"/></g>
+  </g>
+  <g class="arrow">
+    <g class="arrow" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.5 11.25 12 6.75 16.5 11.25" stroke-width="2.75"/>
+      <path d="M12 7v7.25" stroke-width="2.5"/>
+    </g>
+  </g>
+  <g class="dash">
+    <g class="dash"><rect x="10.25" y="16.5" width="3.5" height="1.5" rx=".75" fill="white"/></g>
+  </g>
+</svg>
