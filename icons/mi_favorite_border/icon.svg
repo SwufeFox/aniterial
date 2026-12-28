@@ -1,52 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi_favorite_border" width="128" height="128" viewBox="0 0 24 24">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="favorite-border">
   <style>
-    .mi_favorite_border .beat, .mi_favorite_border .echo {
+    .favorite-border .fb-beat {
       transform-origin: 12px 12px;
-      animation: mfb-beat 800ms ease-in-out 1;
+      animation: fb-beat .8s ease-in-out;
     }
-    .mi_favorite_border .echo { animation-name: mfb-echo }
-    svg.mi_favorite_border:hover .beat { animation-name: mfb-rebeat }
-    svg.mi_favorite_border:hover .echo { animation-name: mfb-reecho }
-    @keyframes mfb-beat {
-      0%,100% { transform: scale(1) }
-      14% { transform: scale(1.03,.86) }
-      31% { transform: scale(1.09,1.14) }
-      47% { transform: scale(.94,.94) }
-      63% { transform: scale(1.05,1.07) }
-      82% { transform: scale(.99,.98) }
+    .favorite-border .fb-rim {
+      transform-origin: 12px 10px;
+      animation: fb-rim .8s ease-in-out;
     }
-    @keyframes mfb-rebeat {
-      0%,100% { transform: scale(1) }
-      14% { transform: scale(1.03,.86) }
-      31% { transform: scale(1.09,1.14) }
-      47% { transform: scale(.94,.94) }
-      63% { transform: scale(1.05,1.07) }
-      82% { transform: scale(.99,.98) }
+    svg.favorite-border:hover .fb-beat { animation-name: fb-rebeat }
+    svg.favorite-border:hover .fb-rim { animation-name: fb-rerim }
+    @keyframes fb-beat {
+      0%,100% { transform: none }
+      12% { transform: translateY(.85px) scale(1.03,.81) }
+      29% { transform: translateY(-.65px) scale(1.12,1.17) }
+      45% { transform: translateY(.35px) scale(.94,.91) }
+      60% { transform: translateY(-.28px) scale(1.07,1.09) }
+      76% { transform: scale(1.01,.96) }
+      89% { transform: scale(.99,1.015) }
     }
-    @keyframes mfb-echo {
-      0%,21%,100% { transform: scaleX(1) }
-      29% { transform: scaleX(.94) }
-      41% { transform: scaleX(1.07) }
-      57% { transform: scaleX(.96) }
-      73% { transform: scaleX(1.04) }
+    @keyframes fb-rebeat {
+      0%,100% { transform: none }
+      12% { transform: translateY(.85px) scale(1.03,.81) }
+      29% { transform: translateY(-.65px) scale(1.12,1.17) }
+      45% { transform: translateY(.35px) scale(.94,.91) }
+      60% { transform: translateY(-.28px) scale(1.07,1.09) }
+      76% { transform: scale(1.01,.96) }
+      89% { transform: scale(.99,1.015) }
     }
-    @keyframes mfb-reecho {
-      0%,21%,100% { transform: scaleX(1) }
-      29% { transform: scaleX(.94) }
-      41% { transform: scaleX(1.07) }
-      57% { transform: scaleX(.96) }
-      73% { transform: scaleX(1.04) }
+    @keyframes fb-rim {
+      0%,10%,100% { transform: none }
+      21% { transform: scaleY(1.055) }
+      37% { transform: scaleY(.916) }
+      52% { transform: scaleY(1.06) }
+      67% { transform: scaleY(.95) }
+      82% { transform: scaleY(1.024) }
+    }
+    @keyframes fb-rerim {
+      0%,10%,100% { transform: none }
+      21% { transform: scaleY(1.055) }
+      37% { transform: scaleY(.916) }
+      52% { transform: scaleY(1.06) }
+      67% { transform: scaleY(.95) }
+      82% { transform: scaleY(1.024) }
     }
     @media (prefers-reduced-motion: reduce) {
-      .mi_favorite_border g { animation: none !important }
+      .favorite-border .fb-beat, .favorite-border .fb-rim { animation: none !important }
     }
   </style>
-  <g class="beat" fill="none" stroke-width="2.2" stroke-linecap="round">
-    <g class="echo" stroke="#8000F5">
-      <path d="M12.23 6.27 C13.17 4.76 14.62 3.87 16.36 3.87 C18.88 3.87 20.9 5.86 20.9 8.4 C20.9 12.05 17.25 15.49 12.16 20.06"/>
+  <g class="fb-beat">
+    <g class="fb-rim" fill="#d52e66">
+      <path d="M2.15 10 C3 14.3 9.5 21 12 21 S21 14.3 21.85 10
+               C20 13.7 13.6 18.7 12 18.7 S4 13.7 2.15 10Z"/>
     </g>
-    <g stroke="#E60063">
-      <path d="M11.77 6.27 C10.83 4.76 9.38 3.87 7.64 3.87 C5.12 3.87 3.1 5.86 3.1 8.4 C3.1 12.05 6.75 15.49 11.84 20.06"/>
+    <g fill="#fa3874" fill-rule="evenodd">
+      <path d="M12 5.15 C10.65 3.66 9.22 3 7.55 3
+               C4.35 3 2 5.6 2 8.65
+               C2 12.72 6.54 16.8 10.28 19.05
+               Q12 20.1 13.72 19.05
+               C17.46 16.8 22 12.72 22 8.65
+               C22 5.6 19.65 3 16.45 3
+               C14.78 3 13.35 3.66 12 5.15Z
+               M12 8.08 C10.85 8.08 10.03 5.32 7.55 5.32
+               C5.62 5.32 4.32 6.87 4.32 8.65
+               C4.32 11.55 8.45 15.1 11.52 17.07
+               Q12 17.39 12.48 17.07
+               C15.55 15.1 19.68 11.55 19.68 8.65
+               C19.68 6.87 18.38 5.32 16.45 5.32
+               C13.97 5.32 13.15 8.08 12 8.08Z"/>
     </g>
   </g>
 </svg>
