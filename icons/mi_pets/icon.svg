@@ -1,67 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi-pets" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Pets">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="jelly-pets" fill="#FA3977">
+  <title>Pets</title>
   <style>
-    .mi-pets .paw {
-      transform-origin: 12px 12px;
-      animation: pets-step 800ms ease-in-out 1;
+    #jelly-pets .pad { transform-origin:12px 20.8px; animation:pets-press .8s ease-in-out }
+    #jelly-pets .toe { animation:pets-hop .54s ease-in-out var(--lag) }
+    svg#jelly-pets:hover .pad { animation-name:pets-press-again }
+    svg#jelly-pets:hover .toe { animation-name:pets-hop-again }
+    @keyframes pets-press {
+      0%,100% { transform:none }
+      12% { transform:translateY(-.65px) scale(.9,.96) }
+      27% { transform:scale(1.13,.76) }
+      46% { transform:scale(.96,1.055) }
+      65% { transform:scale(1.035,.96) }
+      82% { transform:scale(.99,1.015) }
     }
-    .mi-pets .toes circle {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: pets-flex 800ms ease-in-out 1;
+    @keyframes pets-press-again {
+      0%,100% { transform:none }
+      12% { transform:translateY(-.65px) scale(.9,.96) }
+      27% { transform:scale(1.13,.76) }
+      46% { transform:scale(.96,1.055) }
+      65% { transform:scale(1.035,.96) }
+      82% { transform:scale(.99,1.015) }
     }
-    .mi-pets .inner { --spread: .22px }
-    .mi-pets .outer { --spread: .65px }
-    .mi-pets .left { --sign: -1 }
-    .mi-pets .right { --sign: 1 }
-    svg.mi-pets:hover .paw { animation-name: pets-step-again }
-    svg.mi-pets:hover .toes circle { animation-name: pets-flex-again }
-    @keyframes pets-step {
-      0%, 100% { transform: none }
-      24% { transform: translateY(-1.35px) rotate(-5deg) scale(.88,.95) }
-      43% { transform: translateY(1.35px) scale(1.1,.84) }
-      63% { transform: translateY(-.45px) scale(.97,1.05) }
-      81% { transform: translateY(.15px) scale(1.02,.98) }
+    @keyframes pets-hop {
+      0%,100% { transform:none }
+      21% { transform:translateY(.48px) scale(1.05,.78) }
+      46% { transform:translateY(-1.25px) scale(.91,1.12) }
+      69% { transform:translateY(.16px) scale(1.04,.94) }
+      86% { transform:translateY(-.12px) scale(.99,1.02) }
     }
-    @keyframes pets-step-again {
-      0%, 100% { transform: none }
-      24% { transform: translateY(-1.35px) rotate(-5deg) scale(.88,.95) }
-      43% { transform: translateY(1.35px) scale(1.1,.84) }
-      63% { transform: translateY(-.45px) scale(.97,1.05) }
-      81% { transform: translateY(.15px) scale(1.02,.98) }
+    @keyframes pets-hop-again {
+      0%,100% { transform:none }
+      21% { transform:translateY(.48px) scale(1.05,.78) }
+      46% { transform:translateY(-1.25px) scale(.91,1.12) }
+      69% { transform:translateY(.16px) scale(1.04,.94) }
+      86% { transform:translateY(-.12px) scale(.99,1.02) }
     }
-    @keyframes pets-flex {
-      0%, 20%, 100% { transform: none }
-      35% { transform: translateY(-.42px) scale(.85,1.07) }
-      51% { transform: translate(calc(var(--sign) * var(--spread)),.55px) scale(1.14,.82) }
-      71% { transform: translateY(-.38px) scale(.95,1.09) }
-      86% { transform: scale(1.03,.97) }
-    }
-    @keyframes pets-flex-again {
-      0%, 20%, 100% { transform: none }
-      35% { transform: translateY(-.42px) scale(.85,1.07) }
-      51% { transform: translate(calc(var(--sign) * var(--spread)),.55px) scale(1.14,.82) }
-      71% { transform: translateY(-.38px) scale(.95,1.09) }
-      86% { transform: scale(1.03,.97) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-pets .paw, .mi-pets .toes circle { animation: none !important }
+    @media (prefers-reduced-motion:reduce) {
+      #jelly-pets .pad, #jelly-pets .toe { animation:none !important }
     }
   </style>
-  <g class="paw">
-    <g class="pad" fill="#8400ef">
-      <path d="M12 9.15 C14.15 9.15 14.9 11 17.28 13.47
-        C18.6 14.84 19.52 15.9 19.52 17.3
-        C19.52 18.74 18.21 20.2 16.64 20
-        C13.02 19.52 10.98 19.52 7.36 20
-        C5.79 20.2 4.48 18.74 4.48 17.3
-        C4.48 15.9 5.4 14.84 6.72 13.47
-        C9.1 11 9.85 9.15 12 9.15Z"/>
-    </g>
-    <g class="toes" fill="#00d9bf">
-      <circle class="outer left" cx="5" cy="8.28" r="2.36"/>
-      <circle class="inner left" cx="9.18" cy="4.53" r="2.36"/>
-      <circle class="inner right" cx="14.82" cy="4.53" r="2.36"/>
-      <circle class="outer right" cx="19" cy="8.28" r="2.36"/>
-    </g>
+  <g class="pad">
+    <path d="M5.25 17.5C5.5 16.2 6.55 15.1 7.65 13.8C9 12.2 10.15 11 12 11S15 12.2 16.35 13.8C17.45 15.1 18.5 16.2 18.75 17.5C19.14 19.64 17.45 21.54 15.1 20.67Q12 19.55 8.9 20.67C6.55 21.54 4.86 19.64 5.25 17.5Z"/>
+    <path fill="#D52F66" d="M5.25 17.5C5.88 19.16 7.06 19.67 8.9 19.12Q12 18.16 15.1 19.12C16.94 19.67 18.12 19.16 18.75 17.5C19.14 19.64 17.45 21.54 15.1 20.67Q12 19.55 8.9 20.67C6.55 21.54 4.86 19.64 5.25 17.5Z"/>
+  </g>
+  <g class="toe" style="--lag:.08s;transform-origin:4.25px 11.5px">
+    <path d="M1.6 11.35C1.36 7.03 6.04 6.95 6.85 11.25C7.56 15.86 2.25 16 1.6 11.35Z"/>
+    <path fill="#D52F66" d="M1.6 11.35C2.78 13.91 5.92 13.99 6.85 11.25C7.56 15.86 2.25 16 1.6 11.35Z"/>
+  </g>
+  <g class="toe" style="--lag:.14s;transform-origin:8.85px 6.6px">
+    <path d="M6.15 6.6C5.97 1.86 11.35 1.66 11.53 6.6C11.69 11.29 6.51 11.48 6.15 6.6Z"/>
+    <path fill="#D52F66" d="M6.15 6.6C7.14 9.28 10.54 9.45 11.53 6.6C11.69 11.29 6.51 11.48 6.15 6.6Z"/>
+  </g>
+  <g class="toe" style="--lag:.20s;transform-origin:15.15px 6.6px">
+    <path d="M17.85 6.6C18.03 1.86 12.65 1.66 12.47 6.6C12.31 11.29 17.49 11.48 17.85 6.6Z"/>
+    <path fill="#D52F66" d="M17.85 6.6C16.86 9.28 13.46 9.45 12.47 6.6C12.31 11.29 17.49 11.48 17.85 6.6Z"/>
+  </g>
+  <g class="toe" style="--lag:.26s;transform-origin:19.75px 11.5px">
+    <path d="M22.4 11.35C22.64 7.03 17.96 6.95 17.15 11.25C16.44 15.86 21.75 16 22.4 11.35Z"/>
+    <path fill="#D52F66" d="M22.4 11.35C21.22 13.91 18.08 13.99 17.15 11.25C16.44 15.86 21.75 16 22.4 11.35Z"/>
   </g>
 </svg>
