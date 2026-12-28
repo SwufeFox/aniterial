@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_send_and_archive" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Send and archive">
+  <style>
+    @keyframes mi_send_and_archive_launch {
+      0%, 77%, 100% { transform: none }
+      16% { transform: translate(-.78px,.35px) rotate(1.6deg) scale(.82,1.09) }
+      33% { transform: translate(2.95px,-1.65px) rotate(-6deg) scale(.94,.81) }
+      47% { transform: translate(.48px,-.62px) rotate(-1deg) scale(1.02,.94) }
+      58% { transform: translate(-.36px,.2px) rotate(1deg) scale(.965,1.035) }
+      68% { transform: translate(.11px,-.08px) scale(1.01,.988) }
+    }
+    @keyframes mi_send_and_archive_drop {
+      0%, 26%, 100% { transform: none }
+      40% { transform: translateY(-1.06px) scale(1.08,.91) }
+      52% { transform: translateY(.14px) scale(.92,1.16) }
+      60% { transform: translateY(1.46px) scale(1.12,.8) }
+      74% { transform: translateY(-.45px) scale(.96,1.06) }
+      87% { transform: translateY(.18px) scale(1.03,.97) }
+    }
+    @keyframes mi_send_and_archive_bounce {
+      0%, 39%, 100% { transform: none }
+      51% { transform: translateY(-.23px) scale(.97,1.03) }
+      63% { transform: translateY(.84px) scale(1.11,.84) }
+      77% { transform: translateY(-.42px) scale(.95,1.06) }
+      89% { transform: translateY(.16px) scale(1.025,.975) }
+    }
+    svg.mi_send_and_archive .plane { transform-origin: 2px 10px }
+    svg.mi_send_and_archive .badge,
+    svg.mi_send_and_archive .arrow { transform-origin: 16.85px 16.9px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_send_and_archive .plane.start,
+      svg.mi_send_and_archive:hover .plane.replay {
+        animation: mi_send_and_archive_launch .8s cubic-bezier(.35,0,.32,1)
+      }
+      svg.mi_send_and_archive .badge.start,
+      svg.mi_send_and_archive:hover .badge.replay {
+        animation: mi_send_and_archive_bounce .8s ease-in-out
+      }
+      svg.mi_send_and_archive .arrow.start,
+      svg.mi_send_and_archive:hover .arrow.replay {
+        animation: mi_send_and_archive_drop .8s ease-in-out
+      }
+      svg.mi_send_and_archive:hover .start { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_send_and_archive_gutter">
+      <path clip-rule="evenodd" d="M0 0H24V24H0Z M10.25 16.9a6.6 6.6 0 1 0 13.2 0a6.6 6.6 0 1 0-13.2 0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g clip-path="url(#mi_send_and_archive_gutter)">
+    <g class="plane start">
+      <g class="plane replay">
+        <path fill="#339CFF" d="M1.75 3.65C1.75 2.33 3.06 1.5 4.27 1.99L20.61 8.6C21.9 9.12 21.9 10.88 20.61 11.4L4.27 18.01C3.06 18.5 1.75 17.67 1.75 16.35V12.84Q1.75 12.07 2.51 11.89L9.08 10.38C9.5 10.28 9.5 9.72 9.08 9.62L2.51 8.11Q1.75 7.93 1.75 7.16Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="badge start">
+    <g class="badge replay">
+      <circle cx="16.85" cy="16.9" r="5.4" fill="#107DF1"/>
+      <g class="arrow start">
+        <g class="arrow replay">
+          <path d="M16.85 14V19.63M14.42 17.2L16.85 19.63L19.28 17.2" fill="none" stroke="#FFF" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
