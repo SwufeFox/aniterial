@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-chat">
+  <style>
+    .mi-chat .bubble {
+      transform-origin: 12px 12px;
+      animation: mi-chat-pop 800ms ease-in-out;
+    }
+    .mi-chat .lines path {
+      stroke-dasharray: 12 12;
+      animation: mi-chat-write 400ms ease-in-out both;
+    }
+    .mi-chat .lines path:first-child { animation-delay: 120ms }
+    .mi-chat .lines path:nth-child(2) { animation-delay: 260ms }
+    .mi-chat .lines path:last-child { animation-delay: 400ms }
+    svg.mi-chat:hover .bubble { animation-name: mi-chat-reply }
+    svg.mi-chat:hover .lines path { animation-name: mi-chat-retype }
+    @keyframes mi-chat-pop {
+      0%, 100% { transform: none }
+      15% { transform: translateY(1px) scale(1.06,.82) }
+      37% { transform: translateY(-.55px) scale(.96,1.1) }
+      56% { transform: scale(1.04,.96) }
+      75% { transform: scale(.99,1.02) }
+    }
+    @keyframes mi-chat-reply {
+      0%, 100% { transform: none }
+      15% { transform: translateY(1px) scale(1.06,.82) }
+      37% { transform: translateY(-.55px) scale(.96,1.1) }
+      56% { transform: scale(1.04,.96) }
+      75% { transform: scale(.99,1.02) }
+    }
+    @keyframes mi-chat-write {
+      0% { opacity: 0; stroke-dashoffset: 12 }
+      15% { opacity: 1 }
+      100% { opacity: 1; stroke-dashoffset: 0 }
+    }
+    @keyframes mi-chat-retype {
+      0% { opacity: 0; stroke-dashoffset: 12 }
+      15% { opacity: 1 }
+      100% { opacity: 1; stroke-dashoffset: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-chat .bubble, .mi-chat .lines path { animation: none !important }
+    }
+  </style>
+  <g class="bubble">
+    <path fill="#003FF5" d="M4.3 2H19.7A2.3 2.3 0 0 1 22 4.3V15.7A2.3 2.3 0 0 1 19.7 18H6.35Q6.1 18 5.92 18.18L2.75 21.35C2.46 21.64 2 21.46 2 21.05V4.3A2.3 2.3 0 0 1 4.3 2Z"/>
+    <g class="lines" fill="none" stroke="#00F4D4" stroke-width="2.1" stroke-linecap="round">
+      <path d="M7 7H17"/>
+      <path d="M7 10H17"/>
+      <path d="M7 13H13"/>
+    </g>
+  </g>
+</svg>
