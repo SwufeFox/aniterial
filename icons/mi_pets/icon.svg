@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-pets" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Pets">
+  <style>
+    .mi-pets .paw {
+      transform-origin: 12px 12px;
+      animation: pets-step 800ms ease-in-out 1;
+    }
+    .mi-pets .toes circle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pets-flex 800ms ease-in-out 1;
+    }
+    .mi-pets .inner { --spread: .22px }
+    .mi-pets .outer { --spread: .65px }
+    .mi-pets .left { --sign: -1 }
+    .mi-pets .right { --sign: 1 }
+    svg.mi-pets:hover .paw { animation-name: pets-step-again }
+    svg.mi-pets:hover .toes circle { animation-name: pets-flex-again }
+    @keyframes pets-step {
+      0%, 100% { transform: none }
+      24% { transform: translateY(-1.35px) rotate(-5deg) scale(.88,.95) }
+      43% { transform: translateY(1.35px) scale(1.1,.84) }
+      63% { transform: translateY(-.45px) scale(.97,1.05) }
+      81% { transform: translateY(.15px) scale(1.02,.98) }
+    }
+    @keyframes pets-step-again {
+      0%, 100% { transform: none }
+      24% { transform: translateY(-1.35px) rotate(-5deg) scale(.88,.95) }
+      43% { transform: translateY(1.35px) scale(1.1,.84) }
+      63% { transform: translateY(-.45px) scale(.97,1.05) }
+      81% { transform: translateY(.15px) scale(1.02,.98) }
+    }
+    @keyframes pets-flex {
+      0%, 20%, 100% { transform: none }
+      35% { transform: translateY(-.42px) scale(.85,1.07) }
+      51% { transform: translate(calc(var(--sign) * var(--spread)),.55px) scale(1.14,.82) }
+      71% { transform: translateY(-.38px) scale(.95,1.09) }
+      86% { transform: scale(1.03,.97) }
+    }
+    @keyframes pets-flex-again {
+      0%, 20%, 100% { transform: none }
+      35% { transform: translateY(-.42px) scale(.85,1.07) }
+      51% { transform: translate(calc(var(--sign) * var(--spread)),.55px) scale(1.14,.82) }
+      71% { transform: translateY(-.38px) scale(.95,1.09) }
+      86% { transform: scale(1.03,.97) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-pets .paw, .mi-pets .toes circle { animation: none !important }
+    }
+  </style>
+  <g class="paw">
+    <g class="pad" fill="#8400ef">
+      <path d="M12 9.15 C14.15 9.15 14.9 11 17.28 13.47
+        C18.6 14.84 19.52 15.9 19.52 17.3
+        C19.52 18.74 18.21 20.2 16.64 20
+        C13.02 19.52 10.98 19.52 7.36 20
+        C5.79 20.2 4.48 18.74 4.48 17.3
+        C4.48 15.9 5.4 14.84 6.72 13.47
+        C9.1 11 9.85 9.15 12 9.15Z"/>
+    </g>
+    <g class="toes" fill="#00d9bf">
+      <circle class="outer left" cx="5" cy="8.28" r="2.36"/>
+      <circle class="inner left" cx="9.18" cy="4.53" r="2.36"/>
+      <circle class="inner right" cx="14.82" cy="4.53" r="2.36"/>
+      <circle class="outer right" cx="19" cy="8.28" r="2.36"/>
+    </g>
+  </g>
+</svg>
