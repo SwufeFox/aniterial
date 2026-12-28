@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_week" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    svg.mi_view_week .week-day,
+    svg.mi_view_week .week-face {
+      transform-box: view-box;
+      animation: mi-week-enter 800ms cubic-bezier(.36, 0, .28, 1) 1;
+    }
+    svg.mi_view_week:hover .week-day,
+    svg.mi_view_week:hover .week-face {
+      animation-name: mi-week-replay;
+    }
+    svg.mi_view_week .week-first {
+      transform-origin: 4.55px 12px;
+      --wind: translateY(.95px) scale(1.12, .82);
+      --first: translate(-.23px, -.5px) scale(1.28, 1.18);
+      --pass: translate(-.25px, .48px) scale(.98, .92);
+      --middle: translateX(-.18px) scale(.82, .95);
+      --give: scale(.96, 1.02);
+      --last: scale(.97, .97);
+      --land: scale(1.02, 1.015);
+      --echo: scale(.99, .99);
+      --ease: scale(1);
+    }
+    svg.mi_view_week .week-today {
+      transform-origin: 12px 12px;
+      --wind: translateX(.1px) scale(.96, .99);
+      --first: translateX(.3px) scale(.79, .89);
+      --pass: translateY(1px) scale(1.05, .78);
+      --middle: translateY(-.38px) scale(1.25, 1.19);
+      --give: translateY(.6px) scale(1.03, .89);
+      --last: translateX(-.3px) scale(.79, .89);
+      --land: scale(1.02, .96);
+      --echo: scale(1.05, 1.055);
+      --ease: scale(.98, .975);
+    }
+    svg.mi_view_week .week-third {
+      transform-origin: 19.45px 12px;
+      --wind: scale(1);
+      --first: scale(.97, .98);
+      --pass: scale(.95, .94);
+      --middle: translateX(.18px) scale(.82, .95);
+      --give: translate(.12px, .95px) scale(1.08, .81);
+      --last: translate(.23px, -.5px) scale(1.28, 1.18);
+      --land: translate(.13px, .7px) scale(.96, .86);
+      --echo: scale(1.05, 1.075);
+      --ease: scale(.99, .97);
+    }
+    svg.mi_view_week .week-face { transform-origin: 12px 3.25px; }
+    svg.mi_view_week .week-first .week-face {
+      --wind: scaleY(1);
+      --first: scaleY(.89);
+      --pass: scaleY(.94);
+      --middle: scaleY(1);
+      --give: scaleY(1);
+      --last: scaleY(1);
+      --land: scaleY(1);
+      --echo: scaleY(1);
+      --ease: scaleY(1);
+    }
+    svg.mi_view_week .week-today .week-face {
+      --wind: scaleY(1.04);
+      --first: scaleY(1.085);
+      --pass: scaleY(1.075);
+      --middle: scaleY(.96);
+      --give: scaleY(.99);
+      --last: scaleY(1.085);
+      --land: scaleY(1.075);
+      --echo: scaleY(.975);
+      --ease: scaleY(1.015);
+    }
+    svg.mi_view_week .week-third .week-face {
+      --wind: scaleY(1);
+      --first: scaleY(1);
+      --pass: scaleY(1);
+      --middle: scaleY(1);
+      --give: scaleY(1);
+      --last: scaleY(.89);
+      --land: scaleY(.94);
+      --echo: scaleY(1);
+      --ease: scaleY(1);
+    }
+    @keyframes mi-week-enter {
+      0%, 100% { transform: none }
+      8% { transform: var(--wind) }
+      20% { transform: var(--first) }
+      30% { transform: var(--pass) }
+      40% { transform: var(--middle) }
+      50% { transform: var(--give) }
+      60% { transform: var(--last) }
+      72% { transform: var(--land) }
+      81% { transform: var(--echo) }
+      91% { transform: var(--ease) }
+    }
+    @keyframes mi-week-replay {
+      0%, 100% { transform: none }
+      8% { transform: var(--wind) }
+      20% { transform: var(--first) }
+      30% { transform: var(--pass) }
+      40% { transform: var(--middle) }
+      50% { transform: var(--give) }
+      60% { transform: var(--last) }
+      72% { transform: var(--land) }
+      81% { transform: var(--echo) }
+      91% { transform: var(--ease) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_view_week .week-day,
+      svg.mi_view_week .week-face { animation: none !important; }
+    }
+  </style>
+  <g class="week-day week-first">
+    <rect x="1.96" y="15.15" width="5.18" height="5.5" rx="2.31" fill="#623DDC"/>
+    <g class="week-face">
+      <rect x="1.9" y="3.25" width="5.3" height="17.5" rx="2.37"/>
+    </g>
+  </g>
+  <g class="week-day week-today">
+    <rect x="8.65" y="15.15" width="6.7" height="5.6" rx="2.45" fill="#623DDC"/>
+    <g class="week-face">
+      <rect x="8.65" y="3.25" width="6.7" height="16.15" rx="2.45"/>
+    </g>
+  </g>
+  <g class="week-day week-third">
+    <rect x="16.86" y="15.15" width="5.18" height="5.5" rx="2.31" fill="#623DDC"/>
+    <g class="week-face">
+      <rect x="16.8" y="3.25" width="5.3" height="17.5" rx="2.37"/>
+    </g>
+  </g>
+</svg>
