@@ -132,6 +132,7 @@ const gallery = {
   "mi_expand_less": [1, "expand_less"],
   "mi_face": [3, "face"],
   "mi_fast_forward": [4, "fast_forward"],
+  "mi_fast_rewind": [4, "fast_rewind"],
   "mi_favorite_border": [1, "favorite_border", "favorite_outline"],
   "mi_first_page": [1, "first_page"],
   "mi_flight": [7, "flight"],
