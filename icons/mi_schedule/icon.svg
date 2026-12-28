@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_schedule" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Schedule">
+  <style>
+    svg.mi_schedule .rim { --mi-schedule-motion: mi_schedule_rim }
+    svg.mi_schedule .minute { --mi-schedule-motion: mi_schedule_minute }
+    svg.mi_schedule .hour { --mi-schedule-motion: mi_schedule_hour }
+    svg.mi_schedule .pin { --mi-schedule-motion: mi_schedule_pin }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_schedule .start,
+      svg.mi_schedule:hover .replay {
+        transform-box: view-box;
+        transform-origin: 12px 12px;
+        animation: var(--mi-schedule-motion) .8s cubic-bezier(.32,0,.22,1) both;
+      }
+    }
+
+    @keyframes mi_schedule_minute {
+      0%   { transform: rotate(-60deg) }
+      19%  { transform: rotate(-68deg); animation-timing-function: cubic-bezier(.58,0,.2,1) }
+      46%  { transform: rotate(10deg) }
+      61%  { transform: rotate(-4deg) }
+      76%  { transform: rotate(1.6deg) }
+      94%, 100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_schedule_hour {
+      0%, 18% { transform: rotate(-5deg) scale(1) }
+      36%  { transform: rotate(-9deg) scale(.95) }
+      56%  { transform: rotate(7deg) scale(1.08) }
+      72%  { transform: rotate(-2.5deg) scale(.98) }
+      85%  { transform: rotate(1deg) scale(1.01) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes mi_schedule_rim {
+      0%   { transform: scale(1) }
+      22%  { transform: scale(1.045,.94) }
+      46%  { transform: scale(.96,1.058) }
+      63%  { transform: scale(1.036,.97) }
+      81%  { transform: scale(.987,1.016) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_schedule_pin {
+      0%, 23% { transform: scale(1) }
+      41%  { transform: scale(.87) }
+      54%  { transform: scale(1.22) }
+      68%  { transform: scale(.94) }
+      82%  { transform: scale(1.04) }
+      100% { transform: scale(1) }
+    }
+  </style>
+  <g class="rim start">
+    <g class="replay">
+      <circle cx="12" cy="12" r="8.8" fill="none" stroke="#FF602D" stroke-width="2.45"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#C93F08" stroke-linecap="round" stroke-width="2.35">
+    <g class="hour start">
+      <g class="replay">
+        <path d="M12 12 15.55 14.05"/>
+      </g>
+    </g>
+    <g class="minute start">
+      <g class="replay">
+        <path d="M12 12V6.75"/>
+      </g>
+    </g>
+  </g>
+  <g class="pin start">
+    <g class="replay">
+      <circle cx="12" cy="12" r="1.65" fill="#FF602D"/>
+    </g>
+  </g>
+</svg>
