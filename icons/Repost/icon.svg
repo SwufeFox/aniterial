@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="repost" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Repost">
+  <style>
+    .repost .send, .repost .reply { transform-origin: 10px 6.5px }
+    @keyframes repost-send {
+      0%, 82%, 100% { transform: none }
+      15% { transform: translateX(-1px) scale(.89, 1.04) }
+      36% { transform: translate(1.15px, -.3px) scale(1.04, .91) }
+      54% { transform: translateX(-.35px) scale(.97, 1.02) }
+      68% { transform: translateX(.13px) }
+    }
+    @keyframes repost-reply {
+      0%, 18%, 100% { transform: none }
+      33% { transform: translateX(-1px) scale(.89, 1.04) }
+      54% { transform: translate(1.15px, -.3px) scale(1.04, .91) }
+      72% { transform: translateX(-.35px) scale(.97, 1.02) }
+      86% { transform: translateX(.13px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .repost g.send, svg.repost:hover path.send { animation: repost-send 0.8s ease-in-out }
+      .repost g.reply, svg.repost:hover path.reply { animation: repost-reply 0.8s ease-in-out }
+      svg.repost:hover g.send, svg.repost:hover g.reply { transform: none !important }
+    }
+  </style>
+  <g class="send" fill="#20DDA5">
+    <path class="send" d="M2 12v-1a7 7 0 0 1 7-7h5.2a1.82 1.82 0 0 1 2.52-2.61l4.18 3.32a1.67 1.67 0 0 1 0 2.58l-4.18 3.32A1.82 1.82 0 0 1 14.2 8H9a3 3 0 0 0-3 3v1a2 2 0 0 1-4 0Z"/>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="reply" fill="#00A485">
+      <path class="reply" d="M2 12v-1a7 7 0 0 1 7-7h5.2a1.82 1.82 0 0 1 2.52-2.61l4.18 3.32a1.67 1.67 0 0 1 0 2.58l-4.18 3.32A1.82 1.82 0 0 1 14.2 8H9a3 3 0 0 0-3 3v1a2 2 0 0 1-4 0Z"/>
+    </g>
+  </g>
+</svg>
