@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ani-key" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Key">
+  <style>
+    .ani-key .key-turn, .ani-key .key-replay { transform-origin: 0px 10px }
+    .ani-key .key-bow, .ani-key .key-follow { transform-origin: 0px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .ani-key .key-turn, svg.ani-key:hover .key-replay {
+        animation: ani-key-unlock .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+      .ani-key .key-bow, svg.ani-key:hover .key-follow {
+        animation: ani-key-click .8s ease-in-out 1;
+      }
+    }
+    @keyframes ani-key-unlock {
+      0%, 100% { transform: none }
+      15% { transform: translateY(-.55px) scale(1.04,.96) }
+      32% { transform: translateY(.85px) scale(1.08,.88) }
+      53% { transform: rotate(21deg) scale(.62,.94) }
+      73% { transform: rotate(-6deg) scale(1.04,.97) }
+      87% { transform: rotate(2deg) scale(.98,1) }
+    }
+    @keyframes ani-key-click {
+      0%, 32%, 100% { transform: none }
+      46% { transform: rotate(-8deg) scale(1.05,.94) }
+      63% { transform: rotate(7deg) scale(.9,1.03) }
+      81% { transform: rotate(-3deg) scale(1.03,.98) }
+    }
+  </style>
+  <g transform="translate(15.4 8.6) rotate(45)">
+    <g class="key-turn">
+      <g class="key-replay">
+        <path fill="#FF9800" d="M-1.85 4.1a1.85 1.85 0 0 1 3.7 0v5.1h.6a1.7 1.7 0 0 1 0 3.4h-.6v1.25h.6a1.7 1.7 0 0 1 0 3.4H0a1.85 1.85 0 0 1-1.85-1.85Z"/>
+        <g class="key-bow">
+          <g class="key-follow">
+            <path fill="#FFD400" fill-rule="evenodd" d="M-2-6.4h4A4.4 4.4 0 0 1 6.4-2v4A4.4 4.4 0 0 1 2 6.4h-4A4.4 4.4 0 0 1-6.4 2v-4A4.4 4.4 0 0 1-2-6.4ZM-1.8-3.1h3.6a1.35 1.35 0 0 1 0 2.7h-3.6a1.35 1.35 0 0 1 0-2.7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
