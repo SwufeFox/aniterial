@@ -140,6 +140,7 @@ const gallery = {
   "mi_gps_fixed": [6, "gps_fixed", "my_location"],
   "mi_group": [3, "group", "people"],
   "mi_headphones": [4, "headphones"],
+  "mi_hearing": [4, "hearing"],
   "mi_help": [1, "help"],
   "mi_info": [1, "info"],
   "mi_keyboard_arrow_down": [1, "keyboard_arrow_down"],
