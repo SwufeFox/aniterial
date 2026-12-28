@@ -215,5 +215,6 @@ const gallery = {
   "mi_folder_shared": [2, "folder_shared"],
   "mi_folder_special": [2, "folder_special"],
   "mi_folder_zip": [2, "folder_zip"],
-  "mi_folder_delete": [2, "folder_delete"]
+  "mi_folder_delete": [2, "folder_delete"],
+  "mi_drive_file_move": [2, "drive_file_move"]
 }

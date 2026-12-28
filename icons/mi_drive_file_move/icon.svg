@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_drive_file_move">
+  <style>
+    .mi_drive_file_move .dfm-folder { --dfm-action: dfm-land; --dfm-pivot: 12px 20.2px }
+    .mi_drive_file_move .dfm-file { --dfm-action: dfm-transfer; --dfm-pivot: 12px 10px }
+    .mi_drive_file_move .dfm-flap { --dfm-action: dfm-open; --dfm-pivot: 12px 20.2px }
+    .mi_drive_file_move .dfm-arrow { --dfm-action: dfm-send; --dfm-pivot: 12px 15.15px }
+    .mi_drive_file_move .dfm-load,
+    .mi_drive_file_move .dfm-replay {
+      transform-box: view-box;
+      transform-origin: var(--dfm-pivot);
+    }
+    .mi_drive_file_move .dfm-load,
+    svg.mi_drive_file_move:hover .dfm-replay {
+      animation: var(--dfm-action) .8s cubic-bezier(.32, 0, .25, 1) both;
+    }
+    svg.mi_drive_file_move:hover .dfm-load { transform: none !important }
+    @keyframes dfm-land {
+      0%, 100% { transform: scale(1) }
+      15% { transform: scale(1.04, .925) }
+      33% { transform: scale(.972, 1.035) }
+      53% { transform: scale(.99, 1.012) }
+      68% { transform: scale(1.045, .928) }
+      81% { transform: scale(.984, 1.025) }
+      92% { transform: scale(1.006, .99) }
+    }
+    @keyframes dfm-transfer {
+      0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1) }
+      14% { transform: translate(-.45px, .9px) rotate(-2deg) scale(.98, .95) }
+      30% { transform: translate(-2.5px, -3.2px) rotate(-8deg) scale(.76, .93);
+            animation-timing-function: cubic-bezier(.32, 0, .72, 1) }
+      43% { transform: translate(.3px, -5.05px) rotate(-3deg) scale(.79, .99);
+            animation-timing-function: cubic-bezier(.28, 0, .64, 1) }
+      55% { transform: translate(3.8px, -3.6px) rotate(7deg) scale(.71, .93);
+            animation-timing-function: cubic-bezier(.47, 0, .75, .6) }
+      67% { transform: translate(1.2px, .85px) rotate(2deg) scale(.86, .96) }
+      81% { transform: translate(-.28px, -.65px) rotate(-1.5deg) scale(.99, 1.02) }
+      93% { transform: translate(.08px, .16px) rotate(.4deg) scale(1) }
+    }
+    @keyframes dfm-open {
+      0%, 12%, 100% { transform: skewX(0deg) scaleY(1) }
+      34% { transform: skewX(1.8deg) scaleY(.89) }
+      54% { transform: skewX(-2.1deg) scaleY(.93) }
+      70% { transform: skewX(.8deg) scaleY(1.045) }
+      84% { transform: skewX(-.4deg) scaleY(.974) }
+      95% { transform: skewX(0deg) scaleY(1.006) }
+    }
+    @keyframes dfm-send {
+      0%, 100% { transform: translateX(0) scale(1) }
+      21% { transform: translateX(-2.3px) scale(.86, 1.1) }
+      40% { transform: translateX(1.25px) scale(1.28, .86) }
+      51% { transform: translateX(3.65px) scale(.96, 1.07) }
+      68% { transform: translateX(-.66px) scale(1.07, .94) }
+      82% { transform: translateX(.33px) scale(.97, 1.035) }
+      93% { transform: translateX(-.09px) scale(1.01, .99) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_drive_file_move .dfm-load,
+      svg.mi_drive_file_move:hover .dfm-replay { animation: none }
+    }
+  </style>
+  <g class="dfm-folder dfm-load">
+    <g class="dfm-replay">
+      <path fill="#F6A326" d="M2.05 6.85C2.05 4.94 3.23 3.8 5.1 3.8H8.33C9.44 3.8 10.07 4.09 10.85 4.87L11.9 5.92C12.18 6.2 12.46 6.3 12.9 6.3H18.83C20.73 6.3 21.95 7.53 21.95 9.42V15.75C21.95 18.04 20.69 19.38 18.41 19.38H5.59C3.31 19.38 2.05 18.04 2.05 15.75Z"/>
+      <g class="dfm-file dfm-load">
+        <g class="dfm-replay">
+          <rect x="3.85" y="7.55" width="16.3" height="10.25" rx="2.18" fill="#FFF8E9"/>
+          <path d="M7 10.48H15.3M7 12.94H11.6" fill="none" stroke="#FFC649" stroke-width="1.22" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="dfm-flap dfm-load">
+        <g class="dfm-replay">
+          <path fill="#FFC649" d="M4.48 9.35H19.52C21.37 9.35 22.35 10.38 22.25 12.2L21.96 16.8C21.82 19.01 20.57 20.2 18.28 20.2H5.72C3.43 20.2 2.18 19.01 2.04 16.8L1.75 12.2C1.65 10.38 2.63 9.35 4.48 9.35Z"/>
+          <rect x="4.2" y="9.98" width="15.6" height="1.08" rx=".54" fill="#FFE4A2"/>
+          <g class="dfm-arrow dfm-load">
+            <g class="dfm-replay">
+              <path fill="#FFF" d="M8.44 14H12.58V12.69C12.58 12.04 13.31 11.72 13.81 12.13L16.75 14.55C17.14 14.87 17.14 15.43 16.75 15.75L13.81 18.17C13.31 18.58 12.58 18.26 12.58 17.61V16.3H8.44A1.15 1.15 0 0 1 8.44 14Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
