@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="attach" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Attach">
+  <style>
+    .attach .wire, .attach .spring { transform-origin: 12px 12px }
+    .attach .hook, .attach .snap { transform-origin: 9.3px 17px }
+    @media (prefers-reduced-motion: no-preference) {
+      .attach .wire, svg.attach:hover .spring {
+        animation: attach-rebound 0.8s ease-in-out 1;
+      }
+      .attach .hook, svg.attach:hover .snap {
+        animation: attach-clamp 0.8s ease-in-out 1;
+      }
+    }
+    @keyframes attach-clamp {
+      0%, 100% { transform: none }
+      28% { transform: rotate(-10deg) scale(.91, .94) }
+      47% { transform: rotate(2.8deg) scale(1.03, 1.01) }
+      64% { transform: rotate(-1.6deg) }
+      81% { transform: rotate(.5deg) }
+    }
+    @keyframes attach-rebound {
+      0%, 12%, 100% { transform: none }
+      34% { transform: translateY(-.85px) rotate(-4deg) scale(.96, 1.03) }
+      53% { transform: translateY(.65px) rotate(3deg) scale(1.08, .89) }
+      71% { transform: translateY(-.2px) rotate(-1deg) scale(.98, 1.035) }
+      87% { transform: scale(1.01, .99) }
+    }
+  </style>
+  <g transform="rotate(40 12 12)" fill="none" stroke-width="2.4" stroke-linecap="round">
+    <g class="wire">
+      <g class="spring">
+        <path stroke="#20AEFA" d="M6 15V8a6 6 0 0 1 12 0v9a4.35 4.35 0 0 1-8.7 0"/>
+        <g class="hook">
+          <g class="snap">
+            <path stroke="#0075F9" d="M9.3 17V8a2.7 2.7 0 0 1 5.4 0v8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
