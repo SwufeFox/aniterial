@@ -286,5 +286,6 @@ const gallery = {
   "mi_view_list": [2, "view_list"],
   "mi_table_view": [2, "table_view"],
   "mi_table_chart": [2, "table_chart"],
-  "mi_list": [2, "list"]
+  "mi_list": [2, "list"],
+  "mi_list_alt": [2, "list_alt"]
 }

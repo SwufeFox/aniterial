@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_list_alt" viewBox="0 0 24 24" width="128" height="128" fill="#339CFF" role="img" aria-label="List">
+  <style>
+    svg.mi_list_alt .frame {
+      --motion: mi_list_alt_open;
+      --pivot: 12px 12px;
+      --duration: 800ms;
+      --wait: 0ms;
+    }
+    svg.mi_list_alt .bullet {
+      --motion: mi_list_alt_stamp;
+      --pivot: 6.5px var(--y);
+      --duration: 340ms;
+      --wait: var(--start);
+      fill: #0754DE;
+    }
+    svg.mi_list_alt .line {
+      --motion: mi_list_alt_write;
+      --pivot: 9.15px var(--y);
+      --duration: 380ms;
+      --wait: calc(var(--start) + 80ms);
+    }
+    svg.mi_list_alt .part,
+    svg.mi_list_alt:hover .part > g {
+      transform-box: view-box;
+      transform-origin: var(--pivot);
+      animation: var(--motion) var(--duration) cubic-bezier(.32,0,.25,1) var(--wait) both;
+    }
+    svg.mi_list_alt:hover .part {
+      animation-duration: 0s;
+      animation-delay: 0s;
+    }
+    @keyframes mi_list_alt_open {
+      0%   { transform: scale(.78,.46); }
+      9%   { transform: scale(1.055,.31); }
+      30%  { transform: scale(.96,1.09); }
+      44%  { transform: scale(1.023,.95); }
+      57%  { transform: scale(.99,1.02); }
+      70%  { transform: scale(1.004,.993); }
+      82%, 100% { transform: scale(1); }
+    }
+    @keyframes mi_list_alt_stamp {
+      0%   { transform: translateY(-.8px) rotate(-22deg) scale(0); }
+      36%  { transform: translateY(.13px) rotate(5deg) scale(1.19,.89); }
+      58%  { transform: translateY(-.08px) rotate(-3deg) scale(.92,1.1); }
+      79%  { transform: translateY(.03px) rotate(1deg) scale(1.035,.975); }
+      100% { transform: translateY(0) rotate(0deg) scale(1); }
+    }
+    @keyframes mi_list_alt_write {
+      0%   { transform: scale(0,.6); }
+      18%  { transform: scale(.24,1.08); }
+      48%  { transform: scale(1.08,.91); }
+      69%  { transform: scale(.955,1.06); }
+      85%  { transform: scale(1.018,.98); }
+      100% { transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_list_alt .part,
+      svg.mi_list_alt:hover .part > g { animation: none; }
+    }
+  </style>
+  <g class="part frame">
+    <g>
+      <path fill-rule="evenodd" d="M5.2 1.8H18.8C20.68 1.8 22.2 3.32 22.2 5.2V18.8C22.2 19.29 22.09 19.78 21.9 20.2C21.38 21.38 20.17 22.2 18.8 22.2H5.2C3.83 22.2 2.62 21.38 2.1 20.2C1.91 19.78 1.8 19.29 1.8 18.8V5.2C1.8 3.32 3.32 1.8 5.2 1.8ZM5.2 3.6C4.32 3.6 3.6 4.32 3.6 5.2V18.8C3.6 19.4 3.93 19.93 4.43 20.2C4.66 20.33 4.92 20.4 5.2 20.4H18.8C19.08 20.4 19.34 20.33 19.57 20.2C20.07 19.93 20.4 19.4 20.4 18.8V5.2C20.4 4.32 19.68 3.6 18.8 3.6Z"/>
+      <path fill="#0754DE" d="M2.1 20.2H4.43C4.66 20.33 4.92 20.4 5.2 20.4H18.8C19.08 20.4 19.34 20.33 19.57 20.2H21.9C21.38 21.38 20.17 22.2 18.8 22.2H5.2C3.83 22.2 2.62 21.38 2.1 20.2Z"/>
+    </g>
+  </g>
+  <g style="--y:7.6px; --start:180ms">
+    <g class="part bullet"><g><rect x="5.15" y="6.25" width="2.7" height="2.7" rx=".5"/></g></g>
+    <g class="part line"><g><rect x="9.15" y="6.35" width="9.7" height="2.5" rx="1.25"/></g></g>
+  </g>
+  <g style="--y:12px; --start:260ms">
+    <g class="part bullet"><g><rect x="5.15" y="10.65" width="2.7" height="2.7" rx=".5"/></g></g>
+    <g class="part line"><g><rect x="9.15" y="10.75" width="9.7" height="2.5" rx="1.25"/></g></g>
+  </g>
+  <g style="--y:16.4px; --start:340ms">
+    <g class="part bullet"><g><rect x="5.15" y="15.05" width="2.7" height="2.7" rx=".5"/></g></g>
+    <g class="part line"><g><rect x="9.15" y="15.15" width="9.7" height="2.5" rx="1.25"/></g></g>
+  </g>
+</svg>
