@@ -1,60 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="mi_done" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Done">
+<svg xmlns="http://www.w3.org/2000/svg" class="jelly-done" width="128" height="128" viewBox="0 0 24 24">
   <style>
-    #mi_done .mark {
-      transform-origin: 9.2px 14.5px;
-      animation: mi_done_pop 800ms ease-in-out;
+    .jelly-done .tick { transform-origin: 9.5px 17px; animation: doneBounce .8s ease-in-out }
+    .jelly-done .down { transform-origin: 4.5px 12px; animation: doneDown .8s ease-in-out }
+    .jelly-done .up { transform-origin: 9.5px 17px; animation: doneUp .8s ease-in-out }
+    svg.jelly-done:hover .tick { animation-name: doneBounce, doneBounce }
+    svg.jelly-done:hover .down { animation-name: doneDown, doneDown }
+    svg.jelly-done:hover .up { animation-name: doneUp, doneUp }
+    @keyframes doneBounce {
+      0%, 17%, 100% { transform: none }
+      29% { transform: translateY(.8px) scale(1.08,.79) }
+      54% { transform: translateY(-.5px) scale(.97,1.08) }
+      72% { transform: scale(1.03,.95) }
+      88% { transform: scale(.99,1.015) }
     }
-    #mi_done .arm {
-      stroke-dasharray: 20 20;
-      animation: mi_done_write 800ms linear;
+    @keyframes doneDown {
+      0% { transform: scale(.45); stroke-dashoffset: 8 }
+      25% { transform: scale(1.04); stroke-dashoffset: 0 }
+      34%,100% { transform: none; stroke-dashoffset: 0 }
     }
-    #mi_done .down { --start: 5.66; }
-    #mi_done .up { --start: 14.15; animation-name: mi_done_rise; }
-    svg#mi_done:hover .mark { animation-name: mi_done_pop_again; }
-    svg#mi_done:hover .down { animation-name: mi_done_write_again; }
-    svg#mi_done:hover .up { animation-name: mi_done_rise_again; }
-    @keyframes mi_done_write {
-      0% { stroke-dashoffset: var(--start); opacity: 0; }
-      6% { opacity: 1; }
-      25%,100% { stroke-dashoffset: 0; }
-    }
-    @keyframes mi_done_write_again {
-      0% { stroke-dashoffset: var(--start); opacity: 0; }
-      6% { opacity: 1; }
-      25%,100% { stroke-dashoffset: 0; }
-    }
-    @keyframes mi_done_rise {
-      0%,25% { stroke-dashoffset: var(--start); opacity: 0; }
-      30% { opacity: 1; }
-      63%,100% { stroke-dashoffset: 0; }
-    }
-    @keyframes mi_done_rise_again {
-      0%,25% { stroke-dashoffset: var(--start); opacity: 0; }
-      30% { opacity: 1; }
-      63%,100% { stroke-dashoffset: 0; }
-    }
-    @keyframes mi_done_pop {
-      0%,16%,100% { transform: scale(1); }
-      29% { transform: scale(1.08,.8); }
-      64% { transform: scale(1.06,1.12); }
-      81% { transform: scale(.98,.96); }
-    }
-    @keyframes mi_done_pop_again {
-      0%,16%,100% { transform: scale(1); }
-      29% { transform: scale(1.08,.8); }
-      64% { transform: scale(1.06,1.12); }
-      81% { transform: scale(.98,.96); }
+    @keyframes doneUp {
+      0%,24% { transform: scale(0); stroke-dashoffset: 16 }
+      35% { transform: scale(.85); stroke-dashoffset: 12 }
+      56% { transform: scale(1.095); stroke-dashoffset: 0 }
+      72% { transform: scale(.95) }
+      86% { transform: scale(1.02) }
+      100% { transform: none; stroke-dashoffset: 0 }
     }
     @media (prefers-reduced-motion: reduce) {
-      #mi_done .mark, #mi_done .arm { animation: none !important; }
+      svg.jelly-done .tick, svg.jelly-done .tick path { animation: none !important }
     }
   </style>
-  <g class="mark" fill="none" stroke-linecap="round" stroke-width="2.4">
-    <g class="arm down" stroke="#00BFB3">
-      <path d="M5.2 10.5 L9.2 14.5"/>
-    </g>
-    <g class="arm up" stroke="#1046A3">
-      <path d="M9.2 14.5 L19.2 4.5"/>
-    </g>
+  <g class="tick" fill="none" stroke-linecap="round" stroke-width="4.5">
+    <path class="down" d="M4.5 12 9.5 17" stroke="#00877C" stroke-dasharray="8 16"/>
+    <path class="up" d="M9.5 17 19.5 7" stroke="#16CD98" stroke-dasharray="16 32"/>
   </g>
 </svg>
