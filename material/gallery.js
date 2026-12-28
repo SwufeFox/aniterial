@@ -328,5 +328,6 @@ const gallery = {
   "mi_question_mark": [6, "question_mark"],
   "mi_shield_moon": [6, "shield_moon"],
   "mi_lock_open": [6, "lock_open"],
-  "mi_lock_clock": [6, "lock_clock"]
+  "mi_lock_clock": [6, "lock_clock"],
+  "mi_lock_reset": [6, "lock_reset"]
 }
