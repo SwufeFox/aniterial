@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mark_email_unread" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mark email unread">
+  <style>
+    svg.mi_mark_email_unread .meu-dot {
+      --meu-action: meu-arrive;
+      transform-origin: 19.15px 5.9px;
+    }
+    svg.mi_mark_email_unread .meu-envelope {
+      --meu-action: meu-bounce;
+      transform-origin: 11.65px 12.85px;
+    }
+    svg.mi_mark_email_unread .meu-fold {
+      --meu-action: meu-flex;
+      transform-origin: 11.65px 9px;
+    }
+    svg.mi_mark_email_unread .meu-load,
+    svg.mi_mark_email_unread:hover .meu-replay {
+      animation: var(--meu-action) .8s cubic-bezier(.33,0,.26,1) both;
+    }
+    svg.mi_mark_email_unread:hover .meu-load { transform: none !important; }
+    @keyframes meu-arrive {
+      0%   { transform: translate(.55px,-4.15px) scale(.18); animation-timing-function: ease-in; }
+      16%  { transform: translate(.42px,-3px) scale(.57,.65); animation-timing-function: ease-in; }
+      29%  { transform: translate(.06px,0) scale(.89,1.18); animation-timing-function: ease-out; }
+      37%  { transform: translate(-.18px,2.55px) scale(1.21,.76); }
+      54%  { transform: translate(.08px,-1.1px) scale(.93,1.12); }
+      68%  { transform: translate(-.03px,.62px) scale(1.08,.91); }
+      81%  { transform: translate(0,-.24px) scale(.97,1.04); }
+      92%  { transform: translate(0,.08px) scale(1.015,.985); }
+      100% { transform: none; }
+    }
+    @keyframes meu-bounce {
+      0%,28% { transform: none; }
+      44%    { transform: translateY(1.08px) rotate(4deg) scale(1.045,.85); }
+      59%    { transform: translateY(-.92px) rotate(-3deg) scale(.96,1.075); }
+      72%    { transform: translateY(.4px) rotate(1.7deg) scale(1.026,.95); }
+      85%    { transform: translateY(-.17px) rotate(-.65deg) scale(.99,1.02); }
+      100%   { transform: none; }
+    }
+    @keyframes meu-flex {
+      0%,33% { transform: none; }
+      49%    { transform: translateY(.62px) rotate(5deg) scale(.96,1.23); }
+      64%    { transform: translateY(-.47px) rotate(-3deg) scale(1.02,.79); }
+      77%    { transform: translateY(.23px) rotate(1.4deg) scale(.99,1.1); }
+      89%    { transform: translateY(-.09px) scale(1,.965); }
+      100%   { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mark_email_unread .meu-load,
+      svg.mi_mark_email_unread:hover .meu-replay { animation: none; }
+    }
+  </style>
+  <defs>
+    <mask id="mi_mark_email_unread_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24" mask-type="luminance">
+      <rect width="24" height="24" fill="white"/>
+      <g class="meu-dot meu-load">
+        <g class="meu-dot meu-replay">
+          <circle cx="19.15" cy="5.9" r="4.2" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_mark_email_unread_gap)">
+    <g class="meu-envelope meu-load">
+      <g class="meu-envelope meu-replay">
+        <path fill="#22CA91" d="M11.65 4.85C20.23 4.85 21.65 5.54 21.65 12.85S20.23 20.85 11.65 20.85 1.65 20.16 1.65 12.85 3.07 4.85 11.65 4.85Z"/>
+        <g class="meu-fold meu-load">
+          <g class="meu-fold meu-replay">
+            <path d="M5.05 9C8.17 11.68 9.97 12.89 11.65 12.89S15.13 11.68 18.25 9" fill="none" stroke="#FFF" stroke-width="1.9" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="meu-dot meu-load">
+    <g class="meu-dot meu-replay">
+      <circle cx="19.15" cy="5.9" r="3.15" fill="#009475"/>
+    </g>
+  </g>
+</svg>
