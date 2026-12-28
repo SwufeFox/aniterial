@@ -105,6 +105,7 @@ const gallery = {
   "alarm": [7, "alarm"],
   "mi_account_balance_wallet": [2, "account_balance_wallet"],
   "mi_account_circle": [3, "account_circle"],
+  "mi_add_a_photo": [4, "add_a_photo"],
   "mi_add_circle": [1, "add_circle"],
   "mi_arrow_back": [1, "arrow_back"],
   "mi_arrow_back_ios_new": [1, "arrow_back_ios_new"],
