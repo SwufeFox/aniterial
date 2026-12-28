@@ -239,5 +239,6 @@ const gallery = {
   "mi_delete_forever": [2, "delete_forever"],
   "mi_delete_sweep": [2, "delete_sweep"],
   "mi_restore_from_trash": [2, "restore_from_trash"],
-  "mi_restore": [1, "restore"]
+  "mi_restore": [1, "restore"],
+  "mi_history_toggle_off": [1, "history_toggle_off"]
 }

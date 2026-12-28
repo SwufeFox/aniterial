@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_history_toggle_off" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_history_toggle_off .dash {
+      transform-origin: 12px 2.65px;
+      stroke: #ffc443;
+      animation: miHistoryWave 250ms ease-in-out var(--phase);
+    }
+    .mi_history_toggle_off .minute,
+    .mi_history_toggle_off .hour {
+      transform-origin: 12px 12px;
+      animation: miHistoryTick 800ms cubic-bezier(.33,0,.2,1);
+    }
+    .mi_history_toggle_off .hour { animation-name: miHistoryFollow }
+    svg.mi_history_toggle_off:hover .dash { animation-name: miHistoryWave, miHistoryWaveReplay }
+    svg.mi_history_toggle_off:hover .minute { animation-name: miHistoryTick, miHistoryTickReplay }
+    svg.mi_history_toggle_off:hover .hour { animation-name: miHistoryFollow, miHistoryFollowReplay }
+
+    @keyframes miHistoryWave {
+      0%,100% { transform: none; stroke: #ffc443 }
+      18% { transform: translateY(.42px) scale(.9,1.05) }
+      44% { transform: translateY(-.8px) scale(1.1,1.16); stroke: #ff8400 }
+      76% { transform: translateY(.2px) scale(.98,.91); stroke: #ffc443 }
+    }
+    @keyframes miHistoryTick {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      13% { transform: rotate(-19deg) scale(1.12,.84) }
+      36% { transform: rotate(51deg) scale(.95,1.08) }
+      50% { transform: rotate(30deg) scale(1.04,.96) }
+      71% { transform: rotate(-9deg) scale(.96,1.05) }
+      85% { transform: rotate(4deg) scale(1.02,.98) }
+    }
+    @keyframes miHistoryFollow {
+      0%,12%,100% { transform: rotate(0deg) scale(1) }
+      27% { transform: rotate(-12deg) scale(.9) }
+      49% { transform: rotate(21deg) scale(1.07) }
+      78% { transform: rotate(-6deg) scale(.96) }
+      91% { transform: rotate(2deg) scale(1.02) }
+    }
+    @keyframes miHistoryWaveReplay {
+      0%,100% { transform: none; stroke: #ffc443 }
+      18% { transform: translateY(.42px) scale(.9,1.05) }
+      44% { transform: translateY(-.8px) scale(1.1,1.16); stroke: #ff8400 }
+      76% { transform: translateY(.2px) scale(.98,.91); stroke: #ffc443 }
+    }
+    @keyframes miHistoryTickReplay {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      13% { transform: rotate(-19deg) scale(1.12,.84) }
+      36% { transform: rotate(51deg) scale(.95,1.08) }
+      50% { transform: rotate(30deg) scale(1.04,.96) }
+      71% { transform: rotate(-9deg) scale(.96,1.05) }
+      85% { transform: rotate(4deg) scale(1.02,.98) }
+    }
+    @keyframes miHistoryFollowReplay {
+      0%,12%,100% { transform: rotate(0deg) scale(1) }
+      27% { transform: rotate(-12deg) scale(.9) }
+      49% { transform: rotate(21deg) scale(1.07) }
+      78% { transform: rotate(-6deg) scale(.96) }
+      91% { transform: rotate(2deg) scale(1.02) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_history_toggle_off .dash,
+      .mi_history_toggle_off .minute,
+      .mi_history_toggle_off .hour { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-width="2.08" stroke-linecap="round" stroke="#ffc443">
+    <g transform="rotate(15 12 12)"><g class="dash" style="--phase:0ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(45 12 12)"><g class="dash" style="--phase:50ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(75 12 12)"><g class="dash" style="--phase:100ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(105 12 12)"><g class="dash" style="--phase:150ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(135 12 12)"><g class="dash" style="--phase:200ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(165 12 12)"><g class="dash" style="--phase:250ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(195 12 12)"><g class="dash" style="--phase:300ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(225 12 12)"><g class="dash" style="--phase:350ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(255 12 12)"><g class="dash" style="--phase:400ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(285 12 12)"><g class="dash" style="--phase:450ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(315 12 12)"><g class="dash" style="--phase:500ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+    <g transform="rotate(345 12 12)"><g class="dash" style="--phase:550ms"><path d="M11.12 2.69Q12 2.61 12.88 2.69"/></g></g>
+  </g>
+  <g stroke="#ff8400" stroke-linecap="round" stroke-width="2.36">
+    <g class="hour"><path d="M12 12l3.25 3.25"/></g>
+    <g class="minute"><path d="M12 12V6.75"/></g>
+  </g>
+</svg>
