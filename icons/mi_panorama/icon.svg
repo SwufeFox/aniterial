@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_panorama" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_panorama .mp-frame,
+    svg.mi_panorama .mp-frame > g {
+      transform-origin: 12px 12px;
+    }
+    svg.mi_panorama .mp-rim,
+    svg.mi_panorama .mp-rim > g {
+      transform-origin: 12px 5.5px;
+    }
+    svg.mi_panorama .mp-landscape,
+    svg.mi_panorama .mp-landscape > g {
+      transform-origin: 12px 16.1px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_panorama .mp-frame > g,
+      svg.mi_panorama:hover .mp-frame {
+        animation: mi_panorama_frame .8s ease-in-out both;
+      }
+      svg.mi_panorama .mp-rim > g,
+      svg.mi_panorama:hover .mp-rim {
+        animation: mi_panorama_rim .8s ease-in-out both;
+      }
+      svg.mi_panorama .mp-landscape > g,
+      svg.mi_panorama:hover .mp-landscape {
+        animation: mi_panorama_pan .8s ease-in-out both;
+      }
+      svg.mi_panorama:hover .mp-frame > g,
+      svg.mi_panorama:hover .mp-rim > g,
+      svg.mi_panorama:hover .mp-landscape > g {
+        animation-delay: -.8s;
+      }
+    }
+    @keyframes mi_panorama_frame {
+      0%, 100% { transform: translateX(0) scale(1); }
+      17% { transform: translateX(-.62px) scale(.96,1.045); }
+      36% { transform: translateX(.25px) scale(1.048,.935); }
+      49% { transform: translateX(.88px) scale(.975,1.035); }
+      70% { transform: translateX(-.32px) scale(1.022,.978); }
+      85% { transform: translateX(.1px) scale(.992,1.008); }
+    }
+    @keyframes mi_panorama_rim {
+      0%, 100% { transform: scaleY(1); }
+      23% { transform: scaleY(.972); }
+      43% { transform: scaleY(1.036); }
+      61% { transform: scaleY(.98); }
+      81% { transform: scaleY(1.009); }
+    }
+    @keyframes mi_panorama_pan {
+      0%, 100% { transform: translateX(0) scale(1); }
+      22% { transform: translateX(1.65px) scale(.96,1.05); }
+      54% { transform: translateX(-2.18px) scale(1.035,.935); }
+      76% { transform: translateX(.62px) scale(.985,1.04); }
+      91% { transform: translateX(-.14px) scale(1.005,.99); }
+    }
+  </style>
+  <g class="mp-frame">
+    <g>
+      <g class="mp-rim">
+        <g>
+          <rect x="1.6" y="5.5" width="20.8" height="13.75" rx="3.85" fill="#0bae80"/>
+        </g>
+      </g>
+      <rect x="1.6" y="4.75" width="20.8" height="13.7" rx="3.85" fill="#20c997"/>
+    </g>
+  </g>
+  <g class="mp-landscape">
+    <g>
+      <path fill="#fff" d="M6.58 16.1C5.93 16.1 5.61 15.38 6.03 14.87L8.18 12.3C8.68 11.7 9.38 11.7 9.9 12.29L11.02 13.56Q11.28 13.86 11.54 13.54L13.6 10.96C14.1 10.32 14.9 10.31 15.41 10.98L18 14.9C18.37 15.44 18.05 16.1 17.42 16.1Z"/>
+    </g>
+  </g>
+</svg>
