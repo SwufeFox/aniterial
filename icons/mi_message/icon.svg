@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_message" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Message">
+  <style>
+    svg.mi_message g {
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.28,0,.26,1);
+    }
+    svg.mi_message .balloon { transform-origin: 12px 10.5px }
+    svg.mi_message .tail { transform-origin: 6.7px 16.8px }
+    svg.mi_message .balloon.start, svg.mi_message:hover .balloon.replay { animation-name: mi_message_puff }
+    svg.mi_message .tail.start, svg.mi_message:hover .tail.replay { animation-name: mi_message_flick }
+    svg.mi_message .first.start, svg.mi_message:hover .first.replay { animation-name: mi_message_first }
+    svg.mi_message .second.start, svg.mi_message:hover .second.replay { animation-name: mi_message_second }
+    svg.mi_message .third.start, svg.mi_message:hover .third.replay { animation-name: mi_message_third }
+
+    @keyframes mi_message_puff {
+      0%   { transform: translateY(1px) scale(.76,.78) }
+      11%  { transform: translateY(1.6px) scale(.86,.65) }
+      35%  { transform: translateY(-.22px) scale(.96,1.045) }
+      53%  { transform: translateY(.24px) scale(1.055,.946) }
+      69%  { transform: translateY(-.19px) scale(.986,1.036) }
+      84%  { transform: translateY(.06px) scale(1.013,.985) }
+      100% { transform: none }
+    }
+    @keyframes mi_message_flick {
+      0%, 46% { transform: rotate(-10deg) scale(.6,.44) }
+      56%     { transform: rotate(-14deg) scale(.73,.52) }
+      73%     { transform: rotate(8deg) scale(1.055,1.105) }
+      86%     { transform: rotate(-4deg) scale(.97,.935) }
+      94%     { transform: rotate(1deg) scale(1,1.02) }
+      100%    { transform: none }
+    }
+    @keyframes mi_message_first {
+      0%, 8%    { stroke-dashoffset: 12 }
+      27%       { stroke-dashoffset: .35 }
+      36%       { stroke-dashoffset: 1.25 }
+      44%, 100% { stroke-dashoffset: 1 }
+    }
+    @keyframes mi_message_second {
+      0%, 24%   { stroke-dashoffset: 12 }
+      43%       { stroke-dashoffset: .35 }
+      52%       { stroke-dashoffset: 1.25 }
+      60%, 100% { stroke-dashoffset: 1 }
+    }
+    @keyframes mi_message_third {
+      0%, 40%   { stroke-dashoffset: 12 }
+      59%       { stroke-dashoffset: .35 }
+      68%       { stroke-dashoffset: 1.25 }
+      76%, 100% { stroke-dashoffset: 1 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_message g { animation: none !important }
+    }
+  </style>
+  <g class="balloon start">
+    <g class="balloon replay">
+      <g class="tail start">
+        <g class="tail replay">
+          <path fill="#0876EA" d="M3.55 15.95C4.32 17.15 4.13 18.22 3.71 20.39C3.54 21.27 4.47 21.84 5.2 21.33L8.52 19.02C9.57 18.29 10.98 18.16 10.98 16.5V14.9L3.55 15.95Z"/>
+        </g>
+      </g>
+      <path fill="#48B5FF" d="M8.05 2.6H15.95C19.66 2.6 22 4.89 22 8.57V12.43C22 16.11 19.66 18.4 15.95 18.4H8.05C4.34 18.4 2 16.11 2 12.43V8.57C2 4.89 4.34 2.6 8.05 2.6Z"/>
+      <g fill="none" stroke="white" stroke-width="1.85" stroke-linecap="round" stroke-dasharray="11 15" stroke-dashoffset="1">
+        <g class="first start">
+          <g class="first replay"><path d="M7 7H17.65"/></g>
+        </g>
+        <g class="second start">
+          <g class="second replay"><path d="M7 10.5H17.65"/></g>
+        </g>
+        <g class="third start">
+          <g class="third replay"><path d="M7 14H17.65"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

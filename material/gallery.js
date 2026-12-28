@@ -354,5 +354,6 @@ const gallery = {
   "mi_send_time_extension": [3, "send_time_extension"],
   "mi_send_to_mobile": [3, "send_to_mobile"],
   "mi_chat_bubble": [3, "chat_bubble", "messenger"],
-  "mi_chat_bubble_outline": [3, "chat_bubble_outline", "messenger_outline"]
+  "mi_chat_bubble_outline": [3, "chat_bubble_outline", "messenger_outline"],
+  "mi_message": [3, "message"]
 }
