@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="database" role="img" aria-label="Database">
+  <style>
+    .database .cap { transform-origin: 12px 5.75px; --motion: db-write }
+    .database .middle { transform-origin: 12px 12px; --motion: db-transfer }
+    .database .base { transform-origin: 12px 22px; --motion: db-store }
+    @media (prefers-reduced-motion: no-preference) {
+      .database .load, svg.database:hover .replay {
+        animation: var(--motion) .8s ease-in-out 1;
+      }
+    }
+    @keyframes db-write {
+      0%, 100% { transform: none }
+      19% { transform: translateY(-1.25px) scale(.96,1.08) }
+      40% { transform: translateY(1.45px) scale(1.065,.81) }
+      64% { transform: translateY(-.65px) scale(.98,1.06) }
+      83% { transform: translateY(.19px) scale(1.01,.97) }
+    }
+    @keyframes db-transfer {
+      0%, 28%, 100% { transform: none }
+      49% { transform: translateY(1.05px) scale(1.05,.88) }
+      71% { transform: translateY(-.44px) scale(.98,1.05) }
+      89% { transform: translateY(.1px) }
+    }
+    @keyframes db-store {
+      0%, 42%, 100% { transform: none }
+      60% { transform: scale(1.075,.82) }
+      80% { transform: scale(.975,1.06) }
+      93% { transform: scale(1.008,.985) }
+    }
+  </style>
+  <g class="cap load">
+    <g class="cap replay">
+      <ellipse cx="12" cy="5.75" rx="9" ry="3.75" fill="#20A5FA"/>
+    </g>
+  </g>
+  <g fill="#066AF0">
+    <g class="middle load">
+      <g class="middle replay">
+        <path d="M3 9.55Q3 8.38 4 9.04C5.9 10.32 8.9 11 12 11S18.1 10.32 20 9.04Q21 8.38 21 9.55V12.25C21 14.32 16.97 16 12 16S3 14.32 3 12.25Z"/>
+      </g>
+    </g>
+    <g class="base load">
+      <g class="base replay">
+        <path d="M3 15.55Q3 14.38 4 15.04C5.9 16.32 8.9 17 12 17S18.1 16.32 20 15.04Q21 14.38 21 15.55V18.25C21 20.32 16.97 22 12 22S3 20.32 3 18.25Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
