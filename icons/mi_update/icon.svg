@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_update" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Update">
+  <style>
+    svg.mi_update g {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+      animation-duration: .8s;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: 1;
+    }
+    svg.mi_update .body { animation-name: mi_update_spring }
+    svg.mi_update .arrow { animation-name: mi_update_spin }
+    svg.mi_update .minute { animation-name: mi_update_minute }
+    svg.mi_update .hour { animation-name: mi_update_hour }
+    svg.mi_update:hover .body { animation-name: mi_update_spring_hover }
+    svg.mi_update:hover .arrow { animation-name: mi_update_spin_hover }
+    svg.mi_update:hover .minute { animation-name: mi_update_minute_hover }
+    svg.mi_update:hover .hour { animation-name: mi_update_hour_hover }
+
+    @keyframes mi_update_spring {
+      0%, 100% { transform: scale(1) }
+      13% { transform: scale(1.035,.91) }
+      30% { transform: scale(.95,1.025) }
+      53% { transform: scale(.96) }
+      69% { transform: scale(1.03,.965) }
+      82% { transform: scale(.985,1.02) }
+      92% { transform: scale(1.008,.994) }
+    }
+    @keyframes mi_update_spin {
+      0% { transform: rotate(0deg) }
+      13% { transform: rotate(-17deg); animation-timing-function: cubic-bezier(.45,0,.25,1) }
+      68% { transform: rotate(373deg) }
+      81% { transform: rotate(356deg) }
+      92% { transform: rotate(361deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_update_minute {
+      0%, 13% { transform: rotate(0deg) scaleY(1) }
+      23% { transform: rotate(-12deg) scaleY(.88); animation-timing-function: cubic-bezier(.44,0,.28,1) }
+      78% { transform: rotate(378deg) scaleY(1.04) }
+      90% { transform: rotate(355deg) scaleY(.975) }
+      100% { transform: rotate(360deg) scaleY(1) }
+    }
+    @keyframes mi_update_hour {
+      0%, 19% { transform: rotate(0deg) }
+      38% { transform: rotate(-28deg) }
+      82% { transform: rotate(9deg) }
+      93% { transform: rotate(-2deg) }
+      100% { transform: rotate(0deg) }
+    }
+
+    @keyframes mi_update_spring_hover {
+      0%, 100% { transform: scale(1) }
+      13% { transform: scale(1.035,.91) }
+      30% { transform: scale(.95,1.025) }
+      53% { transform: scale(.96) }
+      69% { transform: scale(1.03,.965) }
+      82% { transform: scale(.985,1.02) }
+      92% { transform: scale(1.008,.994) }
+    }
+    @keyframes mi_update_spin_hover {
+      0% { transform: rotate(0deg) }
+      13% { transform: rotate(-17deg); animation-timing-function: cubic-bezier(.45,0,.25,1) }
+      68% { transform: rotate(373deg) }
+      81% { transform: rotate(356deg) }
+      92% { transform: rotate(361deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_update_minute_hover {
+      0%, 13% { transform: rotate(0deg) scaleY(1) }
+      23% { transform: rotate(-12deg) scaleY(.88); animation-timing-function: cubic-bezier(.44,0,.28,1) }
+      78% { transform: rotate(378deg) scaleY(1.04) }
+      90% { transform: rotate(355deg) scaleY(.975) }
+      100% { transform: rotate(360deg) scaleY(1) }
+    }
+    @keyframes mi_update_hour_hover {
+      0%, 19% { transform: rotate(0deg) }
+      38% { transform: rotate(-28deg) }
+      82% { transform: rotate(9deg) }
+      93% { transform: rotate(-2deg) }
+      100% { transform: rotate(0deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_update g { animation: none !important }
+    }
+  </style>
+  <g class="body">
+    <g class="arrow">
+      <path d="M21 13 A9.06 9.06 0 1 1 19.2 6.5" fill="none" stroke="#FFC645" stroke-width="2.65" stroke-linecap="round"/>
+      <path d="M21.05 6.05 V9.12 Q21.05 9.98 20.19 9.98 H16.91
+               C16.14 9.98 15.77 9.05 16.32 8.51 L19.6 5.45
+               C20.15 4.91 21.05 5.28 21.05 6.05Z" fill="#FF8700"/>
+    </g>
+    <g class="minute" stroke="#FF8700" stroke-width="2.25" stroke-linecap="round">
+      <path d="M12 12 V7.55"/>
+    </g>
+    <g class="hour" stroke="#FF8700" stroke-width="2.25" stroke-linecap="round">
+      <path d="M12 12 L15.5 14.12"/>
+    </g>
+  </g>
+</svg>
