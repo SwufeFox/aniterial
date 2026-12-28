@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="smartphone" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Smartphone">
+  <style>
+    @keyframes smartphone-ring {
+      0%, 100% { transform: none }
+      10% { transform: translateY(.65px) scale(1.055,.94) }
+      21% { transform: translateX(-.5px) rotate(-11deg) scale(.97,1.015) }
+      32% { transform: translateX(.5px) rotate(10deg) }
+      43% { transform: translateX(-.4px) rotate(-8deg) }
+      54% { transform: translateX(.3px) rotate(6deg) }
+      65% { transform: rotate(-4deg) }
+      76% { transform: rotate(2deg) }
+      88% { transform: rotate(-.8deg) }
+    }
+    @keyframes smartphone-wake {
+      0%, 16%, 100% { transform: none }
+      32% { transform: scaleX(.7) }
+      53% { transform: translateY(-1.6px) scaleX(1.18) }
+      72% { transform: translateY(.3px) scaleX(.93) }
+      86% { transform: translateY(-.14px) scaleX(1.04) }
+    }
+    svg.smartphone .handset { transform-origin: 12px 12px }
+    svg.smartphone .gesture { transform-origin: 12px 19px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.smartphone .load.handset, svg.smartphone:hover .replay.handset {
+        animation: smartphone-ring .8s ease-in-out 1;
+      }
+      svg.smartphone .load.gesture, svg.smartphone:hover .replay.gesture {
+        animation: smartphone-wake .8s ease-in-out 1;
+      }
+    }
+  </style>
+  <g class="load handset">
+    <g class="replay handset">
+      <rect x="4.5" y="1" width="15" height="22" rx="4.5" fill="#9c7aff"/>
+      <rect x="7" y="3.5" width="10" height="17" rx="2.3" fill="#e7dcff"/>
+      <g fill="#582bef">
+        <rect x="10.25" y="4.5" width="3.5" height="1" rx=".5"/>
+        <g class="load gesture">
+          <rect class="replay gesture" x="9" y="18.5" width="6" height="1" rx=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
