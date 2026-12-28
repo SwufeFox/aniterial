@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_arrow_drop_up">
+  <style>
+    svg.mi_arrow_drop_up .rise, svg.mi_arrow_drop_up .rise-again {
+      transform-origin: 12px 14px;
+    }
+    svg.mi_arrow_drop_up .curl, svg.mi_arrow_drop_up .curl-again {
+      transform-origin: 22px 17.45px;
+    }
+    svg.mi_arrow_drop_up .rise, svg.mi_arrow_drop_up:hover .rise-again {
+      animation: mi_arrow_drop_up_rise 800ms cubic-bezier(.38,0,.22,1) 1;
+    }
+    svg.mi_arrow_drop_up .curl, svg.mi_arrow_drop_up:hover .curl-again {
+      animation: mi_arrow_drop_up_curl 800ms ease-in-out 1;
+    }
+    svg.mi_arrow_drop_up:hover .rise, svg.mi_arrow_drop_up:hover .curl {
+      transform: none !important;
+    }
+    @keyframes mi_arrow_drop_up_rise {
+      0%, 100% { transform: translateY(0) scale(1); }
+      16% { transform: translateY(1.1px) scale(1.075,.8); animation-timing-function: cubic-bezier(.45,0,.75,.55); }
+      30% { transform: translateY(-2.3px) scale(.9,1.18); animation-timing-function: cubic-bezier(.18,.65,.42,1); }
+      42% { transform: translateY(-3.9px) scale(.98,1.05); animation-timing-function: cubic-bezier(.42,0,.7,.36); }
+      60% { transform: translateY(.55px) scale(1.055,.88); }
+      75% { transform: translateY(-.85px) scale(.974,1.055); }
+      89% { transform: translateY(.14px) scale(1.012,.98); }
+    }
+    @keyframes mi_arrow_drop_up_curl {
+      0%, 7%, 100% { transform: scale(1); }
+      21% { transform: scale(.72,.6); }
+      39% { transform: scale(1.56,1.7); }
+      53% { transform: scale(1.12,1.08); }
+      65% { transform: scale(.78,.66); }
+      81% { transform: scale(1.18,1.24); }
+      93% { transform: scale(.965,.94); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_arrow_drop_up g { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <path id="mi_arrow_drop_up_face" d="M10.2 6.55C11.2 5.55 12.8 5.55 13.8 6.55L21.68 14.43C22.8 15.55 22 17.45 20.42 17.45H3.58C2 17.45 1.2 15.55 2.32 14.43Z"/>
+    <clipPath id="mi_arrow_drop_up_edge">
+      <use href="#mi_arrow_drop_up_face"/>
+    </clipPath>
+  </defs>
+  <g class="rise">
+    <g class="rise-again">
+      <use href="#mi_arrow_drop_up_face" fill="#339DFB"/>
+      <g clip-path="url(#mi_arrow_drop_up_edge)">
+        <g class="curl">
+          <g class="curl-again">
+            <path fill="#0075F9" d="M15.95 17.45C18.65 17.28 21.08 15.56 21.65 13.63L24 13V20H15.95Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
