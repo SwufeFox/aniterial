@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="location" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Location">
+  <style>
+    .location .pin, .location .wave { transform-origin: 12px 21.5px }
+    @keyframes location-drop {
+      0%, 100% { transform: translateY(0) scale(1) }
+      12% { transform: translateY(0) scale(1.06,.91) }
+      33% { transform: translateY(-3.5px) scale(.9,.88); animation-timing-function: ease-in }
+      50% { transform: translateY(0) scale(.94,1.07) }
+      58% { transform: translateY(0) scale(1.12,.82) }
+      74% { transform: translateY(-.65px) scale(.97,1.03) }
+      86% { transform: translateY(0) scale(1.025,.97) }
+    }
+    @keyframes location-ripple {
+      0%, 51% { transform: scale(.15); opacity: 0 }
+      61% { transform: scale(.58); opacity: .95 }
+      100% { transform: scale(1); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .location .pin.start, svg.location:hover .pin.replay {
+        animation: location-drop .8s ease-in-out;
+      }
+      .location .wave.start, svg.location:hover .wave.replay {
+        animation: location-ripple .8s ease-out;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#ff4067" stroke-width="1">
+    <ellipse class="wave start" cx="12" cy="21.5" rx="7" ry="1.7" opacity="0"/>
+    <ellipse class="wave replay" cx="12" cy="21.5" rx="7" ry="1.7" opacity="0"/>
+  </g>
+  <g class="pin replay">
+    <g class="pin start">
+      <path fill="#ff4067" d="M12 2C7.3 2 3.75 5.54 3.75 10C3.75 12.5 5.1 14.75 6.85 16.95Q8.45 18.97 10.35 20.83Q12 22.17 13.65 20.83Q15.55 18.97 17.15 16.95C18.9 14.75 20.25 12.5 20.25 10C20.25 5.54 16.7 2 12 2Z"/>
+      <path fill="#d71855" d="M6.85 16.95C9.5 14.6 14.5 14.6 17.15 16.95Q15.55 18.97 13.65 20.83Q12 22.17 10.35 20.83Q8.45 18.97 6.85 16.95Z"/>
+      <circle cx="12" cy="10" r="3.25" fill="white"/>
+    </g>
+  </g>
+</svg>
