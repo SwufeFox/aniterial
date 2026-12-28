@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_send_time_extension" width="128" height="128" viewBox="0 0 24 24">
+  <title>Send time extension</title>
+  <style>
+    svg.mi_send_time_extension .mste-piece,
+    svg.mi_send_time_extension .mste-tab,
+    svg.mi_send_time_extension .mste-plane {
+      transform-box: view-box;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.35,0,.25,1);
+      animation-iteration-count: 1;
+    }
+    svg.mi_send_time_extension .mste-piece {
+      transform-origin: 10.1px 12.65px;
+      animation-name: mste-recoil;
+    }
+    svg.mi_send_time_extension .mste-tab {
+      transform-origin: 10.1px 4.55px;
+      animation-name: mste-pop;
+    }
+    svg.mi_send_time_extension .mste-plane {
+      transform-origin: 17.5px 17.35px;
+      animation-name: mste-send;
+    }
+    svg.mi_send_time_extension:hover .mste-piece { animation-name: mste-recoil-hover }
+    svg.mi_send_time_extension:hover .mste-tab { animation-name: mste-pop-hover }
+    svg.mi_send_time_extension:hover .mste-plane { animation-name: mste-send-hover }
+
+    @keyframes mste-send {
+      0%, 100% { transform: none }
+      20% { transform: translate(-1.55px,.15px) rotate(4deg) scale(.8,1.05) }
+      35% { transform: translate(.55px,-.26px) rotate(-5deg) scale(1.115,.82) }
+      46% { transform: translate(1.82px,-.68px) rotate(-7deg) scale(.82,.86) }
+      65% { transform: translate(-.55px,.22px) rotate(3deg) scale(1.03,1.045) }
+      81% { transform: translate(.24px,-.08px) rotate(-1deg) scale(.98,.99) }
+    }
+    @keyframes mste-send-hover {
+      0%, 100% { transform: none }
+      20% { transform: translate(-1.55px,.15px) rotate(4deg) scale(.8,1.05) }
+      35% { transform: translate(.55px,-.26px) rotate(-5deg) scale(1.115,.82) }
+      46% { transform: translate(1.82px,-.68px) rotate(-7deg) scale(.82,.86) }
+      65% { transform: translate(-.55px,.22px) rotate(3deg) scale(1.03,1.045) }
+      81% { transform: translate(.24px,-.08px) rotate(-1deg) scale(.98,.99) }
+    }
+    @keyframes mste-recoil {
+      0%, 100% { transform: none }
+      18% { transform: translate(.18px,.17px) scale(1.035,.94) }
+      37% { transform: translate(-.64px,.04px) rotate(2.8deg) scale(.95,1.016) }
+      56% { transform: translate(.26px,.06px) rotate(-1.8deg) scale(1.02,.98) }
+      74% { transform: translate(-.1px,0) rotate(.7deg) scale(.99,1.006) }
+      91% { transform: translate(.04px,0) rotate(-.2deg) }
+    }
+    @keyframes mste-recoil-hover {
+      0%, 100% { transform: none }
+      18% { transform: translate(.18px,.17px) scale(1.035,.94) }
+      37% { transform: translate(-.64px,.04px) rotate(2.8deg) scale(.95,1.016) }
+      56% { transform: translate(.26px,.06px) rotate(-1.8deg) scale(1.02,.98) }
+      74% { transform: translate(-.1px,0) rotate(.7deg) scale(.99,1.006) }
+      91% { transform: translate(.04px,0) rotate(-.2deg) }
+    }
+    @keyframes mste-pop {
+      0%, 10%, 100% { transform: none }
+      28% { transform: skewX(-15deg) scale(1.16,.64) }
+      48% { transform: skewX(13deg) scale(.91,1.21) }
+      65% { transform: skewX(-6deg) scale(1.06,.89) }
+      82% { transform: skewX(3deg) scale(.97,1.055) }
+    }
+    @keyframes mste-pop-hover {
+      0%, 10%, 100% { transform: none }
+      28% { transform: skewX(-15deg) scale(1.16,.64) }
+      48% { transform: skewX(13deg) scale(.91,1.21) }
+      65% { transform: skewX(-6deg) scale(1.06,.89) }
+      82% { transform: skewX(3deg) scale(.97,1.055) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_send_time_extension g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mste-piece" fill="#339CFF">
+    <g class="mste-tab">
+      <path d="M6.98 4.55Q7.34 4.55 7.34 4.19C7.34 2.71 8.57 1.55 10.1 1.55S12.86 2.71 12.86 4.19Q12.86 4.55 13.22 4.55V5.55H6.98Z"/>
+    </g>
+    <path d="M4 4.55H16.2C17.53 4.55 18.6 5.62 18.6 6.95V12.82Q18.6 13.47 18.01 13.18L12.15 10.26C11.61 9.99 11.2 10.26 11.2 10.83V17.51Q11.2 18 10.72 18.07C9.35 18.26 8.63 19.22 8.54 20.61Q8.51 21.15 7.98 21.15H4C2.67 21.15 1.6 20.08 1.6 18.75V16.05Q1.6 15.55 2.09 15.51C3.59 15.39 4.62 14.38 4.62 12.86S3.59 10.33 2.09 10.21Q1.6 10.17 1.6 9.67V6.95C1.6 5.62 2.67 4.55 4 4.55Z"/>
+  </g>
+  <g class="mste-plane" fill="#1467E2">
+    <path d="M13.08 13.62C13.08 12.83 13.84 12.42 14.54 12.77L21.45 16.26C22.35 16.71 22.35 17.99 21.45 18.44L14.54 21.93C13.84 22.28 13.08 21.87 13.08 21.08V18.71Q13.08 18.25 13.54 18.15L17.04 17.46Q17.35 17.35 17.04 17.24L13.54 16.55Q13.08 16.45 13.08 15.99Z"/>
+  </g>
+</svg>
