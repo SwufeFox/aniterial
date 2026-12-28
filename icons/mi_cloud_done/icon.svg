@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cloud_done" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Cloud done">
+  <style>
+    svg.mi_cloud_done .cloud {
+      --mi-cloud-done-motion: mi-cloud-done-bounce;
+      transform-origin: 12px 14px;
+    }
+    svg.mi_cloud_done .base {
+      --mi-cloud-done-motion: mi-cloud-done-ripple;
+      transform-origin: 12px 14.1px;
+    }
+    svg.mi_cloud_done .tick {
+      --mi-cloud-done-motion: mi-cloud-done-pop;
+      transform-origin: 11.9px 12.5px;
+    }
+    svg.mi_cloud_done .short { --mi-cloud-done-motion: mi-cloud-done-down; }
+    svg.mi_cloud_done .long { --mi-cloud-done-motion: mi-cloud-done-up; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_cloud_done .once, svg.mi_cloud_done:hover .again {
+        animation: var(--mi-cloud-done-motion) .8s ease-in-out 1;
+      }
+    }
+    @keyframes mi-cloud-done-bounce {
+      0%, 100% { transform: none; }
+      14% { transform: translateY(-.45px) scale(.975, 1.035); }
+      30% { transform: translateY(.85px) scale(1.045, .88); }
+      52% { transform: translateY(-1.3px) scale(.945, 1.105); }
+      70% { transform: translateY(.38px) scale(1.032, .947); }
+      86% { transform: translateY(-.17px) scale(.988, 1.019); }
+    }
+    @keyframes mi-cloud-done-ripple {
+      0%, 100% { transform: none; }
+      19% { transform: scaleY(1.04); }
+      35% { transform: scaleY(.9); }
+      58% { transform: scaleY(1.1); }
+      76% { transform: scaleY(.948); }
+      91% { transform: scaleY(1.018); }
+    }
+    @keyframes mi-cloud-done-down {
+      0%, 9% { opacity: 0; stroke-dashoffset: 5; }
+      12% { opacity: 1; stroke-dashoffset: 4.85; }
+      27%, 100% { opacity: 1; stroke-dashoffset: 0; }
+    }
+    @keyframes mi-cloud-done-up {
+      0%, 26% { opacity: 0; stroke-dashoffset: 8; }
+      28% { opacity: 1; stroke-dashoffset: 7.9; }
+      49%, 100% { opacity: 1; stroke-dashoffset: 0; }
+    }
+    @keyframes mi-cloud-done-pop {
+      0%, 100% { transform: none; }
+      29% { transform: translateY(.25px) scale(.96, .89); }
+      51% { transform: translate(.22px, -.35px) rotate(-4deg) scale(1.15); }
+      66% { transform: translateY(.18px) rotate(2deg) scale(.935); }
+      80% { transform: rotate(-1deg) scale(1.038); }
+      94% { transform: scale(.992); }
+    }
+  </style>
+  <g class="cloud once">
+    <g class="cloud again">
+      <g class="base once">
+        <g class="base again">
+          <path fill="#098FFF" d="M1.78 14.1H22.22
+            C22.06 16.56 20.22 18.38 17.8 18.38
+            C16.73 18.38 16.32 18.04 15.65 18.04
+            C14.66 18.04 13.91 19.2 11.84 19.2
+            C9.73 19.2 9.15 18.03 8.05 18.03
+            C7.36 18.03 6.98 18.36 5.93 18.36
+            C3.68 18.36 1.94 16.58 1.78 14.1Z"/>
+        </g>
+      </g>
+      <path fill="#46B5FF" d="M1.75 13.69
+        C1.75 11.19 3.4 9.38 5.9 9.22
+        C6.47 6.6 8.81 4.8 11.78 4.8
+        C14.51 4.8 16.83 6.37 17.56 8.61
+        C20.32 8.61 22.25 10.94 22.25 13.69
+        C22.25 16.04 20.36 17.53 17.86 17.53
+        C16.79 17.53 16.31 17.17 15.65 17.17
+        C14.61 17.17 13.83 18.34 11.84 18.34
+        C9.78 18.34 9.1 17.16 8.05 17.16
+        C7.33 17.16 6.89 17.5 5.94 17.5
+        C3.68 17.5 1.75 15.97 1.75 13.69Z"/>
+      <g class="tick once" fill="none" stroke="#fff" stroke-width="1.95" stroke-linecap="round">
+        <g class="tick again">
+          <g class="short once" stroke-dasharray="5 6">
+            <g class="short again">
+              <path d="M8.55 12.32 10.82 14.59"/>
+            </g>
+          </g>
+          <g class="long once" stroke-dasharray="8 9">
+            <g class="long again">
+              <path d="M10.82 14.59 15.46 9.95"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
