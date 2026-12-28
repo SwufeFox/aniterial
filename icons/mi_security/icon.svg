@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_security" role="img" aria-label="Security">
+  <style>
+    svg.mi_security .crest { --lock: mi_security_brace; transform-origin: 12px 12px }
+    svg.mi_security .north-west { --lock: mi_security_nw }
+    svg.mi_security .south-east { --lock: mi_security_se }
+    svg.mi_security .north-east { --lock: mi_security_ne }
+    svg.mi_security .south-west { --lock: mi_security_sw }
+    svg.mi_security .plate { transform-origin: 12px 11.5px }
+    svg.mi_security .load, svg.mi_security:hover .replay {
+      animation: var(--lock) .8s cubic-bezier(.34, 0, .21, 1) 1;
+    }
+    @keyframes mi_security_brace {
+      0%, 100% { transform: none }
+      18% { transform: translateY(.75px) scale(1.065, .88) }
+      36% { transform: translateY(-.18px) scale(.94, 1.03) }
+      52% { transform: translateY(.4px) scale(1.095, .925) }
+      67% { transform: translateY(-.12px) scale(.973, 1.024) }
+      82% { transform: scale(1.017, .985) }
+    }
+    @keyframes mi_security_nw {
+      0%, 75%, 100% { transform: none }
+      21% { transform: translate(-2.45px, -2.6px) scale(.62, .64) }
+      40% { transform: translate(.28px, .24px) scale(1.04, 1.06) }
+      53% { transform: translate(-.32px, -.25px) scale(.955) }
+      64% { transform: scale(1.018) }
+    }
+    @keyframes mi_security_se {
+      0%, 5%, 81%, 100% { transform: none }
+      27% { transform: translate(2.38px, 2.88px) scale(.61, .65) }
+      47% { transform: translate(-.24px, -.3px) scale(1.045) }
+      60% { transform: translate(.24px, .33px) scale(.953) }
+      70% { transform: scale(1.024) }
+    }
+    @keyframes mi_security_ne {
+      0%, 8%, 76%, 100% { transform: none; fill: #22ca91 }
+      31% { transform: translate(2.17px, -2.38px) scale(.65, .67); fill: #03a77b }
+      51% { transform: translate(-.15px, .24px) scale(1.04); fill: #03a77b }
+      63% { transform: translate(.19px, -.22px) scale(.97); fill: #22ca91 }
+    }
+    @keyframes mi_security_sw {
+      0%, 12%, 91%, 100% { transform: none }
+      35% { transform: translate(-2.25px, 2.75px) scale(.62, .67) }
+      55% { transform: translate(.23px, -.15px) scale(1.06, 1.04) }
+      69% { transform: translate(-.22px, .31px) scale(.947, .96) }
+      80% { transform: scale(1.027, 1.012) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_security .load, svg.mi_security:hover .replay { animation: none }
+    }
+  </style>
+  <g class="crest replay">
+    <g class="crest load">
+      <path fill="#22ca91" d="M10.8 1.96Q12 1.54 13.2 1.96L18.47 3.88C19.8 4.36 20.5 5.42 20.5 6.93V10.72C20.5 15.39 17.46 19.94 13.05 22Q12 22.5 10.95 22C6.54 19.94 3.5 15.39 3.5 10.72V6.93C3.5 5.42 4.2 4.36 5.53 3.88Z"/>
+      <g class="plate north-east replay" fill="#22ca91">
+        <g class="plate north-east load">
+          <path d="M12 3.68Q12.32 3.68 12.67 3.81L17.58 5.61Q18.6 5.97 18.6 7.25V10.69Q18.6 11.11 18.56 11.5H12Z"/>
+        </g>
+      </g>
+      <g class="plate south-west replay" fill="#03a77b">
+        <g class="plate south-west load">
+          <path d="M5.44 11.5H12V20.25Q11.7 20.25 11.36 20.07C8.32 18.45 5.85 15.13 5.44 11.5Z"/>
+        </g>
+      </g>
+      <g class="plate north-west replay" fill="#fff">
+        <g class="plate north-west load">
+          <path d="M12 3.68V11.5H5.44Q5.4 11.11 5.4 10.69V7.25Q5.4 5.97 6.42 5.61L11.33 3.81Q11.68 3.68 12 3.68Z"/>
+        </g>
+      </g>
+      <g class="plate south-east replay" fill="#fff">
+        <g class="plate south-east load">
+          <path d="M12 11.5H18.56C18.15 15.13 15.68 18.45 12.64 20.07Q12.3 20.25 12 20.25Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
