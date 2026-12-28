@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_forward" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Forward">
+  <style>
+    svg.mi_forward .mi_forward_head {
+      transform-origin: 12px 12px;
+      animation: mi_forward_launch .8s cubic-bezier(.36,0,.38,1) both;
+    }
+    svg.mi_forward .mi_forward_shaft {
+      transform-origin: 1.8px 12px;
+      animation: mi_forward_follow .8s cubic-bezier(.36,0,.38,1) both;
+    }
+    svg.mi_forward:hover .mi_forward_head { animation-name: mi_forward_launch_hover }
+    svg.mi_forward:hover .mi_forward_shaft { animation-name: mi_forward_follow_hover }
+
+    @keyframes mi_forward_launch {
+      0%, 100% { transform: translateX(0) scale(1) }
+      20% { transform: translateX(-2.1px) scale(.91,1.11) }
+      40% { transform: translateX(.72px) scale(1.04,.89) }
+      54% { transform: translateX(1.85px) scale(.88,1.09) }
+      68% { transform: translateX(-.5px) scale(1.028,.97) }
+      84% { transform: translateX(.16px) scale(.99,1.012) }
+    }
+    @keyframes mi_forward_follow {
+      0%, 8%, 100% { transform: translateX(0) scale(1) }
+      20% { transform: translateX(-.8px) scale(.86,1.1) }
+      40% { transform: translateX(-.55px) scale(1.11,.87) }
+      54% { transform: translateX(3.55px) scale(.83,1.12) }
+      68% { transform: translateX(.1px) scale(.95,1.025) }
+      84% { transform: translateX(-.35px) scale(1.05,.97) }
+      93% { transform: translateX(.12px) scale(.985,1.01) }
+    }
+    @keyframes mi_forward_launch_hover {
+      0%, 100% { transform: translateX(0) scale(1) }
+      20% { transform: translateX(-2.1px) scale(.91,1.11) }
+      40% { transform: translateX(.72px) scale(1.04,.89) }
+      54% { transform: translateX(1.85px) scale(.88,1.09) }
+      68% { transform: translateX(-.5px) scale(1.028,.97) }
+      84% { transform: translateX(.16px) scale(.99,1.012) }
+    }
+    @keyframes mi_forward_follow_hover {
+      0%, 8%, 100% { transform: translateX(0) scale(1) }
+      20% { transform: translateX(-.8px) scale(.86,1.1) }
+      40% { transform: translateX(-.55px) scale(1.11,.87) }
+      54% { transform: translateX(3.55px) scale(.83,1.12) }
+      68% { transform: translateX(.1px) scale(.95,1.025) }
+      84% { transform: translateX(-.35px) scale(1.05,.97) }
+      93% { transform: translateX(.12px) scale(.985,1.01) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_forward .mi_forward_head,
+      svg.mi_forward .mi_forward_shaft { animation: none !important }
+    }
+  </style>
+  <g class="mi_forward_shaft" fill="#329EFF">
+    <path d="M4 7.15H13.2V16.85H4C2.78 16.85 1.8 15.87 1.8 14.65V9.35C1.8 8.13 2.78 7.15 4 7.15Z"/>
+  </g>
+  <g class="mi_forward_head" fill="#0786F9">
+    <path d="M12 5.25C12 3.8 13.69 3.06 14.77 4.03L21.64 10.66C22.42 11.41 22.42 12.59 21.64 13.34L14.77 19.97C13.69 20.94 12 20.2 12 18.75Z"/>
+  </g>
+</svg>
