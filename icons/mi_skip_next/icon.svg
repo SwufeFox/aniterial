@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_skip_next" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Skip next">
+  <style>
+    svg.mi_skip_next .play {
+      transform-origin: 16.5px 12px;
+    }
+    svg.mi_skip_next .stop {
+      transform-origin: 20.25px 12px;
+    }
+    @keyframes mi_skip_next_jump {
+      0%, 100% { transform: translateX(0) scale(1); }
+      16% { transform: translateX(-2.35px) scale(.915, 1.085); animation-timing-function: cubic-bezier(.42, 0, .82, .65); }
+      32% { transform: translateX(2px) scale(1.15, .90); }
+      40% { transform: translateX(3.1px) scale(.79, 1.14); }
+      47% { transform: translateX(2.15px) scale(.94, 1.035); }
+      59% { transform: translateX(-.95px) scale(1, .98); }
+      73% { transform: translateX(.55px) scale(.97, 1.035); }
+      86% { transform: translateX(-.19px) scale(1.018, .986); }
+    }
+    @keyframes mi_skip_next_impact {
+      0%, 32%, 100% { transform: translateX(0) scale(1); }
+      40% { transform: translateX(.93px) scale(.86, 1.17); }
+      49% { transform: translateX(1.08px) scale(1.1, .89); }
+      62% { transform: translateX(-.55px) scale(1.06, .965); }
+      76% { transform: translateX(.34px) scale(.95, 1.055); }
+      89% { transform: translateX(-.11px) scale(1.025, .99); }
+    }
+    svg.mi_skip_next > .play,
+    svg.mi_skip_next:hover > .play > .play {
+      animation: mi_skip_next_jump .8s cubic-bezier(.3, 0, .25, 1) both;
+    }
+    svg.mi_skip_next > .stop,
+    svg.mi_skip_next:hover > .stop > .stop {
+      animation: mi_skip_next_impact .8s cubic-bezier(.3, 0, .25, 1) both;
+    }
+    svg.mi_skip_next:hover > g {
+      transform: none !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_skip_next g { animation: none !important; }
+    }
+  </style>
+  <g class="play">
+    <g class="play">
+      <path fill="#39A5FF" d="M2 6.28C2 4.21 3.62 3.36 5.47 4.43L15.04 9.96C16.99 11.08 16.99 12.92 15.04 14.04L5.47 19.57C3.62 20.64 2 19.79 2 17.72Z"/>
+    </g>
+  </g>
+  <g class="stop">
+    <g class="stop">
+      <rect x="18.5" y="3" width="3.5" height="18" rx="1.75" fill="#168AFB"/>
+    </g>
+  </g>
+</svg>
