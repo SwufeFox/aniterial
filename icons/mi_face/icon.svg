@@ -1,59 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-face" fill="#001CB9">
+<svg xmlns="http://www.w3.org/2000/svg" class="jelly-face" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Smiling face">
   <style>
-    .mi-face .head, .mi-face .fringe, .mi-face .wink {
-      transform-origin: 12px 12px;
-      animation: mi-face-tilt 800ms ease-in-out 1;
+    .jelly-face .head { transform-origin:12px 12px; --motion:face-nod }
+    .jelly-face .hair { transform-origin:12px 11px; --motion:face-swing }
+    .jelly-face .eye { transform-origin:15px 13.65px; --motion:face-wink }
+    .jelly-face .mouth { transform-origin:12px 17.3px; --motion:face-grin }
+    .jelly-face .play, .jelly-face:hover .again {
+      animation:var(--motion) .8s cubic-bezier(.36,0,.32,1) both
     }
-    .mi-face .fringe { animation-name: mi-face-sway }
-    .mi-face .wink { transform-origin: 15px 13px; animation-name: mi-face-wink }
-    svg.mi-face:hover .head { animation-name: mi-face-tilt-again }
-    svg.mi-face:hover .fringe { animation-name: mi-face-sway-again }
-    svg.mi-face:hover .wink { animation-name: mi-face-wink-again }
-    @keyframes mi-face-tilt {
-      0%,100% { transform: none }
-      18% { transform: translateY(.65px) scale(1.06,.93) }
-      41% { transform: translateY(-.85px) rotate(-12deg) scale(.97,1.05) }
-      70% { transform: translateY(.22px) rotate(3deg) scale(1.02,.98) }
+    @keyframes face-nod {
+      0%,100% { transform:none }
+      16% { transform:translateY(.65px) rotate(4deg) scale(1.06,.9) }
+      38% { transform:translateY(-.72px) rotate(-13deg) scale(.96,1.045) }
+      57% { transform:translateY(-.3px) rotate(-9deg) }
+      77% { transform:translateY(.32px) rotate(2.5deg) scale(1.03,.96) }
+      90% { transform:rotate(-1deg) }
     }
-    @keyframes mi-face-tilt-again {
-      0%,100% { transform: none }
-      18% { transform: translateY(.65px) scale(1.06,.93) }
-      41% { transform: translateY(-.85px) rotate(-12deg) scale(.97,1.05) }
-      70% { transform: translateY(.22px) rotate(3deg) scale(1.02,.98) }
+    @keyframes face-swing {
+      0%,17%,100% { transform:none }
+      36% { transform:rotate(5deg) translateY(.22px) }
+      52% { transform:rotate(-4deg) translateY(-.32px) }
+      76% { transform:rotate(-2deg) translateY(.18px) }
+      90% { transform:rotate(1deg) }
     }
-    @keyframes mi-face-sway {
-      0%,22%,100% { transform: none }
-      43% { transform: rotate(6deg) }
-      76% { transform: rotate(-3deg) }
+    @keyframes face-wink {
+      0%,23%,100% { transform:none }
+      35%,56% { transform:rotate(-8deg) scale(1.63,.32) }
+      69% { transform:scale(.94,1.12) }
+      82% { transform:scale(1.03,.95) }
     }
-    @keyframes mi-face-sway-again {
-      0%,22%,100% { transform: none }
-      43% { transform: rotate(6deg) }
-      76% { transform: rotate(-3deg) }
+    @keyframes face-grin {
+      0%,24%,100% { transform:none }
+      48% { transform:scale(1.36,1.28) }
+      64% { transform:scale(1.22,1.13) }
+      82% { transform:scale(.94,.92) }
     }
-    @keyframes mi-face-wink {
-      0%,29%,78%,100% { transform: none }
-      41%,53% { transform: scale(1.27,.27) }
-      66% { transform: scale(.96,1.12) }
-    }
-    @keyframes mi-face-wink-again {
-      0%,29%,78%,100% { transform: none }
-      41%,53% { transform: scale(1.27,.27) }
-      66% { transform: scale(.96,1.12) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-face * { animation: none !important }
+    @media (prefers-reduced-motion:reduce) {
+      .jelly-face .play, .jelly-face:hover .again { animation:none }
     }
   </style>
-  <g class="head">
-    <circle cx="12" cy="12" r="10"/>
-    <circle cx="12" cy="12" r="8" fill="#10EFDA"/>
-    <g class="fringe">
-      <path d="M3 12.2A9 9 0 0 1 20.7 9.7Q20 9.65 19.3 9.8C15.9 10.45 12.25 9.17 10.12 6.68Q9.84 6.36 9.62 6.8C8.36 9.45 5.94 11.45 3 12.2Z"/>
-    </g>
-    <g class="eyes">
-      <circle cx="9" cy="13" r="1.32"/>
-      <circle class="wink" cx="15" cy="13" r="1.32"/>
+  <g class="head play" fill="#302055">
+    <g class="head again">
+      <g fill="#967BFF">
+        <ellipse cx="12" cy="12.8" rx="8.9" ry="9.2"/>
+        <circle cx="3.55" cy="14.3" r="1.7"/>
+        <circle cx="20.45" cy="14.3" r="1.7"/>
+      </g>
+      <g class="hair play">
+        <path class="hair again" d="M2.65 13.06C1.75 7.2 5.99 2 12 2s10.25 5.2 9.35 11.06Q21 12.8 20.55 12.8q-.25.86-.85 1.35-.07-1.28-.41-2.58C15.44 12.23 10.59 10.16 8 7.19q-.72 2.55-3.14 4.14-.45.3-.56 2.82-.61-.48-.85-1.35-.45 0-.8.26Z"/>
+      </g>
+      <rect x="8" y="12" width="2" height="3.3" rx="1"/>
+      <g class="eye play">
+        <rect class="eye again" x="14" y="12" width="2" height="3.3" rx="1"/>
+      </g>
+      <g class="mouth play">
+        <path class="mouth again" d="M9.8 17.05c.95 1.56 3.45 1.56 4.4 0" fill="none" stroke="#302055" stroke-width="1.25" stroke-linecap="round"/>
+      </g>
     </g>
   </g>
 </svg>
