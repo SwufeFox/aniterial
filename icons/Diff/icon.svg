@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="diff-icon" role="img" aria-label="Diff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.diff-icon .removed { --motion: diff-remove; transform-origin: 6.5px 12.5px }
+      svg.diff-icon .added { --motion: diff-add; transform-origin: 17.5px 11.5px }
+      svg.diff-icon .minus { --motion: diff-contract; transform-origin: 6.5px 12.5px }
+      svg.diff-icon .plus { --motion: diff-expand; transform-origin: 17.5px 11.5px }
+      svg.diff-icon .load, svg.diff-icon:hover .replay {
+        animation: var(--motion) 0.8s cubic-bezier(.33,0,.25,1) 1;
+      }
+    }
+    @keyframes diff-remove {
+      0%, 78%, 100% { transform: none }
+      14% { transform: translateY(-.65px) scale(.97,1.04) }
+      36% { transform: translateY(2px) scale(1.06,.76) }
+      55% { transform: translateY(-.4px) scale(.98,1.05) }
+    }
+    @keyframes diff-add {
+      0%, 20%, 94%, 100% { transform: none }
+      34% { transform: translateY(.8px) scale(1.05,.9) }
+      55% { transform: translateY(-1.6px) scale(.94,1.13) }
+      73% { transform: translateY(.4px) scale(1.03,.95) }
+    }
+    @keyframes diff-contract {
+      0%, 20%, 76%, 100% { transform: none }
+      40% { transform: scaleX(.36) }
+      59% { transform: scaleX(1.13) }
+    }
+    @keyframes diff-expand {
+      0%, 34%, 100% { transform: none }
+      48% { transform: scale(.64) rotate(-30deg) }
+      67% { transform: scale(1.16) rotate(8deg) }
+      83% { transform: scale(.96) rotate(-2deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="removed replay">
+    <g class="removed load">
+      <rect x="1.5" y="4.5" width="10" height="16" rx="3" fill="#ff405f"/>
+      <g class="minus replay">
+        <rect class="minus load" x="3.4" y="11.5" width="6.2" height="2" rx="1" fill="white"/>
+      </g>
+    </g>
+  </g>
+  <g class="added replay">
+    <g class="added load">
+      <rect x="12.5" y="3.5" width="10" height="16" rx="3" fill="#00c58a"/>
+      <g class="plus replay">
+        <path class="plus load" d="M15 11.5h5 M17.5 9v5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
