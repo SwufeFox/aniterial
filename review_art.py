@@ -21,17 +21,29 @@ def review(names):
         os.chdir(previous)
     times = (0, 100, 150, 230, 300, 390, 470, 590, 700, 820, 1200)
     film = Image.new('RGB', (len(times)*84, len(names)*84), 'white')
-    art = Image.new('RGB', (780, len(names)*144), 'white')
+    art = Image.new('RGB', (900, len(names)*144), 'white')
     with sync_playwright() as p:
         browser = p.chromium.launch(channel='chrome')
         page = browser.new_page(viewport={'width':168,'height':168})
         page.route('**/*', lambda route: route.continue_() if route.request.url.startswith('file:') else route.abort())
         for row, name in enumerate(names):
             folder = stage/'icons'/name
-            for i, file in enumerate([stage/'refs'/name/'source.png',folder/'concept.png',folder/'parts.png',folder/'icon.png',folder/'icon.png']):
-                im = Image.open(file).convert('RGBA')
-                im.thumbnail((24,24) if i==4 else (176,132), Image.Resampling.LANCZOS)
-                art.paste(im,(i*184+(184-im.width)//2 if i<4 else 744,144*row+(144-im.height)//2),im)
+            refs = stage/'refs'/name
+            cells = [(refs/'source.png', 84, 152, 132),
+                     (folder/'concept.png', 252, 158, 132),
+                     (folder/'parts.png', 441, 196, 132),
+                     (refs/'official.png', 613, 100, 100),
+                     (folder/'icon.png', 767, 150, 132),
+                     (folder/'icon.png', 876, 24, 24)]
+            for file,center,w,h in cells:
+                with Image.open(file) as original:
+                    if file.name == 'icon.png':
+                        assert original.size == (512,512) and 'A' in original.getbands(), name
+                        bounds = original.getbbox()
+                        assert bounds and min(bounds[:2])>0 and max(bounds[2:])<512, (name,bounds)
+                    im = original.convert('RGBA')
+                im.thumbnail((w,h), Image.Resampling.LANCZOS)
+                art.paste(im,(center-im.width//2,144*row+(144-im.height)//2),im)
             page.mouse.move(-20,-20)
             page.goto((folder/'icon.svg').as_uri())
             page.evaluate("""document.documentElement.setAttribute('width',168);
