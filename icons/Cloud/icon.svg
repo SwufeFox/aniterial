@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cloud-icon" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Winking cloud">
+  <style>
+    .cloud-icon .puff { transform-origin: 12px 15px }
+    .cloud-icon .wink { transform-origin: 9px 12.8px }
+    .cloud-icon .eye { transform-origin: 15px 12.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .cloud-icon .start, svg.cloud-icon:hover .replay {
+        animation: var(--motion) .8s ease-in-out 1;
+      }
+      .cloud-icon .puff { --motion: cloud-float }
+      .cloud-icon .wink { --motion: cloud-wink }
+      .cloud-icon .eye { --motion: cloud-blink }
+    }
+    @keyframes cloud-float {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.75px) scale(1.05,.87) }
+      43% { transform: translateY(-1.5px) rotate(-5deg) scale(.96,1.08) }
+      72% { transform: translateY(.35px) rotate(2deg) scale(1.03,.95) }
+      88% { transform: translateY(-.15px) scale(.99,1.02) }
+    }
+    @keyframes cloud-wink {
+      0%, 21%, 100% { transform: none }
+      38% { transform: translateY(.35px) scale(1.08,.75) }
+      59% { transform: translateY(-.38px) scale(.97,1.2) }
+      80% { transform: translateY(.12px) scale(1,.96) }
+    }
+    @keyframes cloud-blink {
+      0%, 39%, 82%, 100% { transform: none }
+      51%, 56% { transform: scale(1.25,.32) }
+      69% { transform: scale(.94,1.13) }
+    }
+  </style>
+  <g class="puff start">
+    <g class="puff replay">
+      <path fill="#48B9FC" d="M5.5 8.8C6.05 5.68 8.58 3.6 11.8 3.6C14.8 3.6 17.2 5.48 18 8.2C20.95 8.2 23 10.68 23 13.86C23 17.65 20.15 20.52 16.45 19.18C15.62 18.88 15.12 19.05 14.45 19.52C12.94 20.68 10.85 20.75 9.05 19.49C8.38 19.02 7.85 18.85 7.02 19.14C3.65 20.32 1 17.62 1 14.15C1 11.23 2.89 8.98 5.5 8.8Z"/>
+      <g class="wink start">
+        <path class="wink replay" d="M7.95 13.15Q9 11.35 10.05 13.15" fill="none" stroke="#0D2C50" stroke-width="1.45" stroke-linecap="round"/>
+      </g>
+      <g class="eye start">
+        <rect class="eye replay" x="13.83" y="11.05" width="2.34" height="3.5" rx="1.17" fill="#0D2C50"/>
+      </g>
+    </g>
+  </g>
+</svg>
