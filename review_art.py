@@ -32,7 +32,7 @@ def review(names):
                 im = Image.open(file).convert('RGBA')
                 im.thumbnail((24,24) if i==4 else (176,132), Image.Resampling.LANCZOS)
                 art.paste(im,(i*184+(184-im.width)//2 if i<4 else 744,144*row+(144-im.height)//2),im)
-            page.mouse.move(167,167)
+            page.mouse.move(-20,-20)
             page.goto((folder/'icon.svg').as_uri())
             page.evaluate("""document.documentElement.setAttribute('width',168);
                 document.documentElement.setAttribute('height',168);

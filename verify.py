@@ -18,8 +18,8 @@ def check(name):
   page=browser.new_page(viewport={'width':512,'height':512})
   page.route('**/*',lambda route:route.abort() if route.request.url.startswith(('http:', 'https:')) else route.continue_())
   page.set_content('<style>body{margin:0}svg{display:block;width:512px;height:512px}</style>'+re.sub(r'<[?]xml.*?[?]>','',svg.read_text()))
-  page.mouse.move(510,510)
-  page.evaluate("document.querySelector('svg').style.pointerEvents='none'")
+  page.mouse.move(-20,-20)
+  assert not page.locator('svg').evaluate('s=>s.matches(":hover")')
   page.evaluate("document.querySelector('svg').style.display='none';document.body.offsetWidth;document.querySelector('svg').style.display='block'")
   count=page.evaluate('document.getAnimations().map(a=>a.pause()).length')
   assert count>0, 'no autoplay'
@@ -28,10 +28,9 @@ def check(name):
    page.evaluate('t=>document.getAnimations().forEach(a=>a.currentTime=t)',t)
    frames.append(page.screenshot(omit_background=True))
   assert len(set(frames))>=3,'animation static'
-  page.evaluate("document.querySelector('svg').style.pointerEvents='auto'")
   page.mouse.move(256,256)
   assert page.evaluate('document.getAnimations().some(a=>a.currentTime<500)'), 'no hover replay'
-  page.mouse.move(510,510)
+  page.mouse.move(-20,-20)
   page.emulate_media(reduced_motion='reduce')
   assert not page.evaluate('document.getAnimations().some(a=>a.playState==="running"&&a.effect.getTiming().duration>1)'), 'reduced motion'
   page.screenshot(path=str(folder/'icon.png'),omit_background=True)
