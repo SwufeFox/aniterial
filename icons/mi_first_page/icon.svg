@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_first_page" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_first_page .first-page-stop > g,
+    svg.mi_first_page:hover .first-page-stop {
+      transform-origin: 3.7px 12px;
+      animation: miFirstPageStop .8s ease-in-out;
+    }
+    svg.mi_first_page .first-page-chevron > g,
+    svg.mi_first_page:hover .first-page-chevron {
+      transform-origin: 10.7px 12px;
+      animation: miFirstPageArrival .8s ease-in-out;
+    }
+    svg.mi_first_page:hover .first-page-stop > g,
+    svg.mi_first_page:hover .first-page-chevron > g {
+      transform: none !important;
+    }
+    @keyframes miFirstPageArrival {
+      0%, 100% { transform: translateX(0) scale(1) }
+      14% { transform: translateX(1.45px) scale(.87, 1.045); animation-timing-function: cubic-bezier(.48, 0, .83, .65) }
+      34% { transform: translateX(-5.3px) scale(1.12, .9); animation-timing-function: ease-out }
+      42% { transform: translateX(-6.32px) scale(.76, 1.115); animation-timing-function: cubic-bezier(.28, .04, .25, 1) }
+      63% { transform: translateX(.83px) scale(1.03, .95) }
+      78% { transform: translateX(-.56px) scale(.965, 1.025) }
+      90% { transform: translateX(.16px) scale(1.01, .992) }
+    }
+    @keyframes miFirstPageStop {
+      0%, 34% { transform: translateX(0) scale(1); animation-timing-function: ease-out }
+      42% { transform: translateX(-.8px) scale(.87, 1.075) }
+      47% { transform: translateX(-1px) scale(.91, 1.055) }
+      60% { transform: translateX(.58px) scale(1.15, .91) }
+      74% { transform: translateX(-.27px) scale(.94, 1.036) }
+      87% { transform: translateX(.1px) scale(1.025, .987) }
+      100% { transform: translateX(0) scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_first_page g { animation: none !important }
+    }
+  </style>
+  <g class="first-page-stop">
+    <g>
+      <rect x="2" y="1.8" width="3.4" height="20.4" rx="1.7" fill="#7048E8"/>
+    </g>
+  </g>
+  <g class="first-page-chevron">
+    <g>
+      <path d="M20.3 4.1 12.4 12 20.3 19.9" fill="none" stroke="#967CFD" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

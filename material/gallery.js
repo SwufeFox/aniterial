@@ -130,6 +130,7 @@ const gallery = {
   "mi_expand_less": [1, "expand_less"],
   "mi_face": [3, "face"],
   "mi_favorite_border": [1, "favorite_border", "favorite_outline"],
+  "mi_first_page": [1, "first_page"],
   "mi_flight": [7, "flight"],
   "mi_gps_fixed": [6, "gps_fixed", "my_location"],
   "mi_group": [3, "group", "people"],
