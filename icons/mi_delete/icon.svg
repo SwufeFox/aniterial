@@ -1,47 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="mi_delete" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Delete">
+<svg xmlns="http://www.w3.org/2000/svg" class="jelly-trash" width="128" height="128" viewBox="0 0 24 24" fill="#ff4668">
   <style>
-    #mi_delete .lid { transform-origin:12px 5px; animation:mi_delete_close 800ms ease-in-out }
-    #mi_delete .bin { transform-origin:12px 21px; animation:mi_delete_bounce 800ms ease-in-out }
-    svg#mi_delete:hover .lid { animation-name:mi_delete_reclose }
-    svg#mi_delete:hover .bin { animation-name:mi_delete_rebound }
-    @keyframes mi_delete_close {
-      0%,100% { transform:none }
-      12% { transform:translateY(.65px) }
-      36% { transform:translate(-.6px,-1.55px) rotate(-14deg); animation-timing-function:ease-in }
-      51% { transform:translateY(1px) }
-      59% { transform:translateY(2.4px) }
-      73% { transform:translateY(-.95px) rotate(4deg) }
-      87% { transform:translateY(.35px) }
+    .jelly-trash .jt-bin {transform-origin:12px 22px;--jt-act:jt-impact}
+    .jelly-trash .jt-cap {transform-origin:12px 5.5px;--jt-act:jt-lift}
+    .jelly-trash .jt-note {transform-origin:18px 4px;--jt-act:jt-toss}
+    .jelly-trash .jt-first, .jelly-trash:hover .jt-replay {
+      animation:var(--jt-act) .8s cubic-bezier(.34,0,.32,1) both
     }
-    @keyframes mi_delete_reclose {
-      0%,100% { transform:none }
-      12% { transform:translateY(.65px) }
-      36% { transform:translate(-.6px,-1.55px) rotate(-14deg); animation-timing-function:ease-in }
-      51% { transform:translateY(1px) }
-      59% { transform:translateY(2.4px) }
-      73% { transform:translateY(-.95px) rotate(4deg) }
-      87% { transform:translateY(.35px) }
+    .jelly-trash:hover .jt-first {animation:none}
+    .jelly-trash .jt-note.jt-replay, .jelly-trash:hover .jt-note.jt-first {opacity:1}
+    @keyframes jt-lift {
+      0%,100% {transform:none}
+      10% {transform:translateY(.8px) scale(1.05,.9)}
+      31% {transform:translate(-4px,-.6px) rotate(-21deg) scale(.73,.78)}
+      48% {transform:translate(-3.8px,-.5px) rotate(-16deg) scale(.75,.8)}
+      65% {transform:translateY(1.4px) scale(1.06,.87)}
+      76% {transform:translateY(-.65px) rotate(3deg) scale(.97,1.03)}
+      87% {transform:translateY(.24px) rotate(-1deg)}
     }
-    @keyframes mi_delete_bounce {
-      0%,51%,100% { transform:none }
-      59% { transform:scale(1.08,.9) }
-      73% { transform:scale(.97,1.045) }
-      87% { transform:scale(1.01,.985) }
+    @keyframes jt-toss {
+      0%,14% {opacity:0;transform:translate(3px,1px) rotate(55deg) scale(.1)}
+      29% {opacity:1;transform:translate(1.3px,-.2px) rotate(19deg) scale(1.08)}
+      39% {opacity:1;transform:translate(-.7px,1.1px) rotate(-9deg)}
+      56% {opacity:1;transform:translate(-5px,8px) rotate(-48deg) scale(.77)}
+      60%,100% {opacity:0;transform:translate(-6px,10px) rotate(-54deg) scale(.65)}
     }
-    @keyframes mi_delete_rebound {
-      0%,51%,100% { transform:none }
-      59% { transform:scale(1.08,.9) }
-      73% { transform:scale(.97,1.045) }
-      87% { transform:scale(1.01,.985) }
+    @keyframes jt-impact {
+      0%,100% {transform:none}
+      11% {transform:scale(1.04,.95)}
+      26% {transform:rotate(-3deg) scale(.98,1.03)}
+      47% {transform:rotate(2deg) scale(1,.99)}
+      58% {transform:scale(1.09,.87)}
+      64% {transform:scale(1.03,.965)}
+      69% {transform:scale(1.05,.92)}
+      79% {transform:scale(.96,1.045)}
+      89% {transform:scale(1.015,.985)}
     }
     @media (prefers-reduced-motion:reduce) {
-      #mi_delete g { animation:none !important }
+      .jelly-trash g {animation:none!important}
+      .jelly-trash .jt-note {opacity:0!important}
     }
   </style>
-  <g class="bin" fill="#7800DF">
-    <rect x="6" y="7" width="12" height="14" rx="2"/>
+  <g class="jt-note jt-replay" opacity="0">
+    <g class="jt-note jt-first" opacity="0">
+      <rect x="15.3" y="1.3" width="5.4" height="5.4" rx="1.15" fill="#ffc445"/>
+      <path d="M16.7 3.2h2.6M16.7 4.8h1.6" stroke="white" stroke-width=".78" stroke-linecap="round"/>
+    </g>
   </g>
-  <g class="lid" fill="#ED0064">
-    <path d="M6 4H8.3Q8.48 4 8.6 3.87L9.08 3.39Q9.47 3 10 3H14Q14.53 3 14.92 3.39L15.4 3.87Q15.52 4 15.7 4H18A1 1 0 0 1 18 6H6A1 1 0 0 1 6 4Z"/>
+  <g class="jt-bin jt-replay">
+    <g class="jt-bin jt-first">
+      <path fill="#dc1c54" d="M14 8.5h6.3q.32 0 .28.34l-1 9.52A4.08 4.08 0 0 1 15.5 22H14Z"/>
+      <path d="M3.7 8.5h15.55l-1.04 9.88C18 20.4 16.74 22 15.05 22H8.5a4.08 4.08 0 0 1-4.08-3.64l-1-9.52q-.04-.34.28-.34Z"/>
+      <path d="M9.5 12l.3 5.95M14.5 12l-.3 5.95" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="jt-cap jt-replay">
+    <g class="jt-cap jt-first">
+      <rect x="8" y="1.4" width="8" height="5" rx="2.5"/>
+      <rect x="2" y="3.85" width="20" height="3.5" rx="1.75"/>
+    </g>
   </g>
 </svg>
