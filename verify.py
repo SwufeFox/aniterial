@@ -2,8 +2,15 @@ from pathlib import Path
 import subprocess as sp, sys, re, xml.etree.ElementTree as ET
 from playwright.sync_api import sync_playwright
 
-def check(name):
- folder=Path('icons')/name
+def check(name, browser=None, base=Path('.')):
+ if browser is None:
+  with sync_playwright() as p:
+   instance=p.chromium.launch(channel="chrome",args=['--disable-background-networking'])
+   try:
+    return check(name,instance,base)
+   finally:
+    instance.close()
+ folder=base/'icons'/name
  svg=folder/'icon.svg'
  for filename in ('concept.png','parts.png'):
   path=folder/filename
@@ -14,9 +21,8 @@ def check(name):
  assert root.get('viewBox','').split()==['0','0','24','24'] and root.get('width')==root.get('height')=='128', 'SVG dimensions'
  assert all(n.tag.split('}')[-1] not in ('script','image','foreignObject') and not any(a.lower().startswith('on') or a.endswith('href') and not v.startswith('#') for a,v in n.attrib.items()) for n in root.iter())
  assert 'prefers-reduced-motion' in svg.read_text()
- with sync_playwright() as p:
-  browser=p.chromium.launch(channel="chrome",args=['--disable-background-networking'])
-  page=browser.new_page(viewport={'width':512,'height':512})
+ page=browser.new_page(viewport={'width':512,'height':512})
+ try:
   page.route('**/*',lambda route:route.abort() if route.request.url.startswith(('http:', 'https:')) else route.continue_())
   page.set_content('<style>body{margin:0}svg{display:block;width:512px;height:512px}</style>'+re.sub(r'<[?]xml.*?[?]>','',svg.read_text()))
   page.mouse.move(-20,-20)
@@ -37,7 +43,8 @@ def check(name):
   page.emulate_media(reduced_motion='reduce')
   assert not page.evaluate('document.getAnimations().some(a=>a.playState==="running"&&a.effect.getTiming().duration>1)'), 'reduced motion'
   page.screenshot(path=str(folder/'icon.png'),omit_background=True)
-  browser.close()
+ finally:
+  page.close()
  print(name,count,'animations verified',flush=True)
 if __name__=='__main__':
  for name in sys.argv[1:]:check(name)
