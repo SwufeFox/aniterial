@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_all_inbox" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="All inboxes">
+  <style>
+    svg.mi_all_inbox .mai-upper { transform-origin: 12px 15.15px }
+    svg.mi_all_inbox .mai-lower { transform-origin: 12px 22px }
+    svg.mi_all_inbox .mai-opening { transform-origin: 12px 9.95px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_all_inbox .mai-load,
+      svg.mi_all_inbox:hover .mai-replay {
+        animation-duration: 0.8s;
+        animation-timing-function: cubic-bezier(.33,0,.28,1);
+        animation-iteration-count: 1;
+      }
+      svg.mi_all_inbox .mai-load.mai-upper,
+      svg.mi_all_inbox:hover .mai-replay.mai-upper { animation-name: mai-stack-upper }
+      svg.mi_all_inbox .mai-load.mai-lower,
+      svg.mi_all_inbox:hover .mai-replay.mai-lower { animation-name: mai-catch-lower }
+      svg.mi_all_inbox .mai-load.mai-opening,
+      svg.mi_all_inbox:hover .mai-replay.mai-opening { animation-name: mai-flex-opening }
+      svg.mi_all_inbox:hover .mai-load { transform: none !important }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_all_inbox .mai-load, svg.mi_all_inbox .mai-replay { animation: none }
+    }
+    @keyframes mai-stack-upper {
+      0%, 100% { transform: none }
+      11% { transform: translateY(.46px) scale(1.035,.917) }
+      30% { transform: translateY(-1.22px) scale(.949,.997);
+            animation-timing-function: cubic-bezier(.56,0,.9,.52) }
+      44% { transform: translateY(.89px) scale(.974,1.043);
+            animation-timing-function: ease-out }
+      51% { transform: translateY(1.64px) scale(1.06,.854) }
+      66% { transform: translateY(-.64px) scale(.97,1.036) }
+      79% { transform: translateY(.29px) scale(1.019,.959) }
+      90% { transform: translateY(-.09px) scale(.994,1.01) }
+    }
+    @keyframes mai-catch-lower {
+      0%, 9%, 100% { transform: none }
+      20% { transform: translateY(.32px) scale(1.025,.89) }
+      35% { transform: translateY(.94px) scale(.96,1.043) }
+      44% { transform: translateY(.21px) scale(.978,1.06) }
+      55% { transform: translateY(.76px) scale(1.067,.789) }
+      70% { transform: translateY(-.33px) scale(.959,1.09) }
+      82% { transform: translateY(.11px) scale(1.02,.945) }
+      93% { transform: translateY(-.04px) scale(.993,1.014) }
+    }
+    @keyframes mai-flex-opening {
+      0%, 9%, 100% { transform: none }
+      16% { transform: translateY(.35px) scale(.969,.93) }
+      33% { transform: translateY(-.34px) scale(1.012,1.053) }
+      48% { transform: translateY(-.64px) scale(.982,.94) }
+      57% { transform: translateY(.67px) scale(1.036,.89) }
+      71% { transform: translateY(-.26px) scale(.992,1.045) }
+      85% { transform: translateY(.12px) scale(1.01,.974) }
+    }
+  </style>
+  <g class="mai-lower mai-replay">
+    <g class="mai-lower mai-load">
+      <path fill="#079B76" d="M2.64 16.8H8.22C8.76 16.8 9.14 17.1 9.36 17.62
+        C9.81 18.71 10.8 19.37 12 19.37C13.2 19.37 14.19 18.71 14.64 17.62
+        C14.86 17.1 15.24 16.8 15.78 16.8H21.36Q22.4 16.8 22.4 17.85V19.02
+        C22.4 20.8 21.2 22 19.42 22H4.58C2.8 22 1.6 20.8 1.6 19.02V17.85Q1.6 16.8 2.64 16.8Z"/>
+    </g>
+  </g>
+  <g class="mai-upper mai-replay">
+    <g class="mai-upper mai-load">
+      <path fill="#22CA91" d="M7.63 2H16.37C18.14 2 19.33 2.8 20.01 4.4
+        L22.04 9.13Q22.4 9.98 22.4 10.91V12.23C22.4 14 21.25 15.15 19.48 15.15
+        H4.52C2.75 15.15 1.6 14 1.6 12.23V10.91Q1.6 9.98 1.96 9.13
+        L3.99 4.4C4.67 2.8 5.86 2 7.63 2Z"/>
+      <g class="mai-opening mai-replay">
+        <g class="mai-opening mai-load">
+          <path fill="#FFF" d="M8.27 4.22H15.73C16.9 4.22 17.64 4.74 18.08 5.76
+            L19.87 9.95H15.91C15.3 9.95 14.9 10.24 14.69 10.85
+            C14.28 12 13.23 12.76 12 12.76C10.77 12.76 9.72 12 9.31 10.85
+            C9.1 10.24 8.7 9.95 8.09 9.95H4.13L5.92 5.76C6.36 4.74 7.1 4.22 8.27 4.22Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
