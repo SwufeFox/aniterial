@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-restaurant" role="img" aria-label="Restaurant">
+  <style>
+    .mi-restaurant .fork {
+      transform-origin: 8px 20px;
+      --ready: -6deg;
+      --tap: 6.3deg;
+      --bounce: -4deg;
+      --settle: 1.4deg;
+      animation: restaurantClink 800ms ease-in-out;
+    }
+    .mi-restaurant .knife {
+      transform-origin: 19px 20px;
+      --ready: 6deg;
+      --tap: -6.3deg;
+      --bounce: 5deg;
+      --settle: -2deg;
+      animation: restaurantClink 720ms ease-in-out 80ms;
+    }
+    svg.mi-restaurant:hover .fork, svg.mi-restaurant:hover .knife {
+      animation-name: restaurantReplay;
+    }
+    @keyframes restaurantClink {
+      0%,100% { transform: none }
+      19% { transform: rotate(var(--ready)) scale(1.04,.94) }
+      44% { transform: rotate(var(--tap)) scale(1,1.02) }
+      63% { transform: rotate(var(--bounce)) scale(1.04,.96) }
+      82% { transform: rotate(var(--settle)) scale(.99,1.015) }
+    }
+    @keyframes restaurantReplay {
+      0%,100% { transform: none }
+      19% { transform: rotate(var(--ready)) scale(1.04,.94) }
+      44% { transform: rotate(var(--tap)) scale(1,1.02) }
+      63% { transform: rotate(var(--bounce)) scale(1.04,.96) }
+      82% { transform: rotate(var(--settle)) scale(.99,1.015) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-restaurant .fork, .mi-restaurant .knife { animation: none !important }
+    }
+  </style>
+  <g fill="#00CBAA">
+    <g class="fork">
+      <rect x="7" y="10" width="2" height="12" rx="1" fill="#3F48B5"/>
+      <path d="M3 3a1 1 0 0 1 2 0v5.5h2V3a1 1 0 0 1 2 0v5.5h2V3a1 1 0 0 1 2 0v5.5a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+    </g>
+    <g class="knife">
+      <rect x="18" y="11" width="2" height="11" rx="1" fill="#3F48B5"/>
+      <path d="M20 3V13.5h-3a2 2 0 0 1-2-2V6.4c0-2.05 2-3.92 3.8-4.37A1 1 0 0 1 20 3Z"/>
+    </g>
+  </g>
+</svg>
