@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="like-icon" role="img" aria-label="Like">
+  <style>
+    @keyframes like-beat {
+      0%, 100% { transform: none }
+      15% { transform: translateY(1px) rotate(4deg) scale(1.03,.84) }
+      34% { transform: translateY(-.55px) rotate(-5deg) scale(1.09,1.14) }
+      52% { transform: translateY(.28px) rotate(2deg) scale(.96,.93) }
+      68% { transform: translateY(-.2px) rotate(-2deg) scale(1.055,1.065) }
+      85% { transform: scale(.99,.98) }
+    }
+    @keyframes like-ripple {
+      0%, 19%, 100% { transform: none }
+      36% { transform: scaleY(.72) }
+      55% { transform: scaleY(1.19) }
+      74% { transform: scaleY(.9) }
+      89% { transform: scaleY(1.03) }
+    }
+    .like-icon .heart { transform-origin: 12px 12px }
+    .like-icon .crescent { transform-origin: 13px 21px }
+    .like-icon .enter.heart, svg.like-icon:hover .replay.heart {
+      animation: like-beat .8s ease-in-out;
+    }
+    .like-icon .enter.crescent, svg.like-icon:hover .replay.crescent {
+      animation: like-ripple .8s ease-in-out;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .like-icon g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="like-silhouette">
+      <path d="M10.65 7.05C11.9 4.55 14.1 3 16.45 3
+        C19.8 3 22 5.65 22 9.1
+        C22 13.75 16.65 21 12.95 21
+        C9.55 21 2 15.35 2 9.95
+        C2 7.05 4.1 5.05 6.75 5.05
+        C8.3 5.05 9.65 5.8 10.65 7.05Z"/>
+    </clipPath>
+  </defs>
+  <g class="heart enter">
+    <g class="heart replay">
+      <g clip-path="url(#like-silhouette)">
+        <rect width="24" height="24" fill="#FA3879"/>
+        <g class="crescent enter">
+          <g class="crescent replay">
+            <path fill="#CD105F" d="M0 7C3 13.7 8.65 17.55 12.9 17.55
+              C17 17.55 21.2 12.25 24 5V24H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
