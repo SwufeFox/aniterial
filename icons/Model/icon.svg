@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="model" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Model">
+  <style>
+    .model .stack {transform-origin:12px 22px}
+    .model .lid {transform-origin:12px 7.5px}
+    .model .middle {transform-origin:12px 13px}
+    .model .spark {transform-origin:12px 7px}
+    @media (prefers-reduced-motion: no-preference) {
+      .model .load, svg.model:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.37,0,.23,1) 1;
+      }
+    }
+    @keyframes modelPress {
+      0%,100% {transform:none}
+      18% {transform:scale(1.065,.89)}
+      39% {transform:scale(.98,1.015)}
+      62% {transform:scale(1.025,.965)}
+      81% {transform:scale(.995,1.01)}
+    }
+    @keyframes modelLift {
+      0%,16%,100% {transform:none}
+      40% {transform:translateY(-1.25px)}
+      63% {transform:translateY(.42px)}
+      82% {transform:translateY(-.18px)}
+    }
+    @keyframes modelFollow {
+      0%,23%,100% {transform:none}
+      46% {transform:translateY(-.64px)}
+      68% {transform:translateY(.22px)}
+      86% {transform:translateY(-.08px)}
+    }
+    @keyframes modelGlint {
+      0%,24% {transform:rotate(0deg) scale(1)}
+      39% {transform:rotate(-12deg) scale(.58)}
+      62% {transform:rotate(99deg) scale(1.22)}
+      80% {transform:rotate(86deg) scale(.94)}
+      100% {transform:rotate(90deg) scale(1)}
+    }
+  </style>
+  <g class="stack load" style="--motion:modelPress">
+    <g class="stack replay" fill="#7650F8">
+      <path d="M4.9 14.5 10.4 17.6Q12 18.5 13.6 17.6L19.1 14.5 19.95 15Q22 16.35 19.95 17.7L13.45 21.4Q12 22.22 10.55 21.4L4.05 17.7Q2 16.35 4.05 15Z"/>
+      <g class="middle load" style="--motion:modelFollow">
+        <g class="middle replay">
+          <path d="M4.9 10.1 10.4 13.2Q12 14.1 13.6 13.2L19.1 10.1 19.95 10.6Q22 11.95 19.95 13.3L13.45 17Q12 17.82 10.55 17L4.05 13.3Q2 11.95 4.05 10.6Z"/>
+        </g>
+      </g>
+      <g class="lid load" style="--motion:modelLift">
+        <g class="lid replay">
+          <path fill="#9C7CFF" d="M10.55 2.5Q12 1.68 13.45 2.5L19.95 6.2Q22 7.55 19.95 8.9L13.45 12.6Q12 13.42 10.55 12.6L4.05 8.9Q2 7.55 4.05 6.2Z"/>
+          <g class="spark load" style="--motion:modelGlint">
+            <g class="spark replay">
+              <path fill="white" d="M11.55 4.5Q12 3.3 12.45 4.5Q12.98 6.02 14.5 6.55Q15.7 7 14.5 7.45Q12.98 7.98 12.45 9.5Q12 10.7 11.55 9.5Q11.02 7.98 9.5 7.45Q8.3 7 9.5 6.55Q11.02 6.02 11.55 4.5Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
