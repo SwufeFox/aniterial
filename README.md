@@ -21,3 +21,5 @@ prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和
 ### 逐图验收
 
 子代理在 .work/redo/ 下使用与 WORK.md 相同的 refs/名称 和 icons/名称 结构。主代理在仓库根目录执行 uv run --with pillow --with playwright python review_art.py 图标目录名。检查 .work/inspect.png 的参考图、两轮设计稿、静态结果和 24px 缩略图，检查 .work/frames.png 中 11 个时刻的动作和边缘。未通过的作品退回原子代理修改。审核通过后按图标单独提交，保留对应 Jelly 示例名及真实分层 PNG。
+
+新增时使用 uv run --with pillow python stage_material.py thumb_up=ThumbsUp 准备官方语义图与 Jelly 彩色参考图。新图标的暂存目录和成品目录都以 mi_ 开头。完成上述人工验收后，使用 python3 accept_material.py thumb_up=1 写入对应分类并单独提交。分类依次为界面操作、文件办公、沟通社交、影音设备、开发智能、状态安全、生活符号，编号 1 至 7。
