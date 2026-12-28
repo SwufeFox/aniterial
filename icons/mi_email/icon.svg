@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_email" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    svg.mi_email .envelope {
+      transform-origin: 12px 20px;
+      --mi-email-motion: mi-email-recoil;
+    }
+    svg.mi_email .lining {
+      transform-origin: 12px 4.4px;
+      --mi-email-motion: mi-email-pocket;
+    }
+    svg.mi_email .flap {
+      transform-origin: 12px 4.4px;
+      --mi-email-motion: mi-email-swing;
+    }
+    svg.mi_email .seam {
+      --mi-email-motion: mi-email-turn;
+    }
+    svg.mi_email .initial,
+    svg.mi_email:hover .replay {
+      animation: var(--mi-email-motion) 800ms cubic-bezier(.35,0,.28,1) 1;
+    }
+    svg.mi_email:hover .initial {
+      transform: none !important;
+      opacity: 1 !important;
+    }
+
+    @keyframes mi-email-recoil {
+      0%, 100% { transform: none }
+      11% { transform: translateY(.28px) scale(1.038,.915) }
+      22% { transform: translateY(-.4px) scale(.982,1.015) }
+      36% { transform: translateY(1.48px) scale(1.02,.845) }
+      47% { transform: translateY(1.15px) scale(1,.875) }
+      59% { transform: translateY(-.87px) scale(.97,1.055) }
+      69% { transform: translateY(.46px) scale(1.058,.879) }
+      80% { transform: translateY(-.23px) scale(.984,1.032) }
+      91% { transform: translateY(.08px) scale(1.006,.987) }
+    }
+    @keyframes mi-email-pocket {
+      0%, 14%, 100% { transform: none }
+      31% { transform: scaleY(.935) }
+      46% { transform: scaleY(1.085) }
+      59% { transform: scaleY(1.015) }
+      70% { transform: scaleY(1.084) }
+      82% { transform: scaleY(.97) }
+      92% { transform: scaleY(1.009) }
+    }
+    @keyframes mi-email-swing {
+      0%, 100% { transform: none }
+      12% { transform: scaleY(1.04); animation-timing-function: cubic-bezier(.46,0,.42,1) }
+      37% { transform: scaleY(-.83) }
+      46% { transform: scaleY(-.74); animation-timing-function: cubic-bezier(.53,.03,.42,1) }
+      66% { transform: scaleY(1.085) }
+      76% { transform: scaleY(.835) }
+      86% { transform: scaleY(1.036) }
+      94% { transform: scaleY(.989) }
+    }
+    @keyframes mi-email-turn {
+      0%, 20%, 61%, 100% { opacity: 1 }
+      25%, 55% { opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_email .initial, svg.mi_email:hover .replay { animation: none }
+    }
+  </style>
+  <g class="envelope initial">
+    <g class="envelope replay">
+      <rect x="2" y="4" width="20" height="16" rx="3.35"/>
+      <g class="lining initial">
+        <g class="lining replay">
+          <path fill="#04AC7D" d="M2 7.6C2 5.56 3.31 4.4 5.35 4.4H18.65C20.69 4.4 22 5.56 22 7.6Q22 8.12 21.4 8.52L13.46 13.69Q12 14.64 10.54 13.69L2.6 8.52Q2 8.12 2 7.6Z"/>
+        </g>
+      </g>
+      <g class="flap initial">
+        <g class="flap replay">
+          <path d="M5.35 4H18.65C20.29 4 21.45 4.86 21.86 6.25L12.8 12.08Q12 12.6 11.2 12.08L2.14 6.25C2.55 4.86 3.71 4 5.35 4Z"/>
+          <g class="seam initial">
+            <g class="seam replay">
+              <path d="M4 7.45L11.2 12.08Q12 12.6 12.8 12.08L20 7.45" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

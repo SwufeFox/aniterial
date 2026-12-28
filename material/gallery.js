@@ -332,5 +332,6 @@ const gallery = {
   "mi_lock_reset": [6, "lock_reset"],
   "mi_lock_person": [6, "lock_person"],
   "mi_vpn_key": [6, "vpn_key"],
-  "mi_vpn_key_off": [6, "vpn_key_off"]
+  "mi_vpn_key_off": [6, "vpn_key_off"],
+  "mi_email": [3, "email"]
 }
