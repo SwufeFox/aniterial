@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128" class="airplane-ticket">
+  <style>
+    .airplane-ticket .pass { transform-origin:12px 12px; animation:ticket-recoil 800ms ease-in-out }
+    .airplane-ticket .jet { transform-origin:13px 12px; animation:ticket-takeoff 800ms ease-in-out }
+    svg.airplane-ticket:hover .pass { animation-name:ticket-recoil-replay }
+    svg.airplane-ticket:hover .jet { animation-name:ticket-takeoff-replay }
+    @keyframes ticket-takeoff {
+      0%,100% { transform:none }
+      23% { transform:translate(-1.8px,1px) rotate(11deg) scale(.9,1.06) }
+      54% { transform:translate(1.95px,-1.85px) rotate(-13deg) scale(1.08,.97) }
+      80% { transform:translate(-.35px,.3px) rotate(3deg) }
+    }
+    @keyframes ticket-takeoff-replay {
+      0%,100% { transform:none }
+      23% { transform:translate(-1.8px,1px) rotate(11deg) scale(.9,1.06) }
+      54% { transform:translate(1.95px,-1.85px) rotate(-13deg) scale(1.08,.97) }
+      80% { transform:translate(-.35px,.3px) rotate(3deg) }
+    }
+    @keyframes ticket-recoil {
+      0%,28%,100% { transform:none }
+      49% { transform:translate(-.38px,.5px) rotate(4deg) scale(1.04,.92) }
+      69% { transform:translate(.1px,-.25px) rotate(-2deg) scale(.98,1.04) }
+      86% { transform:rotate(.6deg) scale(1.01,.99) }
+    }
+    @keyframes ticket-recoil-replay {
+      0%,28%,100% { transform:none }
+      49% { transform:translate(-.38px,.5px) rotate(4deg) scale(1.04,.92) }
+      69% { transform:translate(.1px,-.25px) rotate(-2deg) scale(.98,1.04) }
+      86% { transform:rotate(.6deg) scale(1.01,.99) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .airplane-ticket g { animation:none !important }
+    }
+  </style>
+  <g class="pass" fill="#05369D">
+    <path d="M4 4H20A2 2 0 0 1 22 6V18A2 2 0 0 1 20 20H4A2 2 0 0 1 2 18V14A2 2 0 0 0 2 10V6A2 2 0 0 1 4 4Z"/>
+  </g>
+  <g class="jet" fill="#00F3CB">
+    <path d="M7.55 13.4C7.24 12.84 7.9 12.29 8.39 12.66L9.45 13.48 11.86 12.84 9.91 9.6C9.4 8.74 10.47 7.94 11.16 8.58L14.8 12.04 17.21 11.4A1 1 0 0 1 17.73 13.33L9.35 15.55Q8.88 15.68 8.62 15.25Z"/>
+  </g>
+</svg>
