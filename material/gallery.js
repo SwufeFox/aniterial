@@ -220,5 +220,6 @@ const gallery = {
   "mi_file_download": [2, "file_download"],
   "mi_file_upload": [2, "file_upload"],
   "mi_file_copy": [2, "file_copy"],
-  "mi_cloud_upload": [2, "cloud_upload"]
+  "mi_cloud_upload": [2, "cloud_upload"],
+  "mi_cloud_download": [2, "cloud_download"]
 }

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_cloud_download" role="img" aria-label="Cloud download">
+  <style>
+    svg.mi_cloud_download .mcd-cloud { transform-origin: 12px 16px; }
+    svg.mi_cloud_download .mcd-rim { transform-origin: 12px 14px; }
+    svg.mi_cloud_download .mcd-arrow { transform-origin: 12px 12px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_cloud_download .mcd-cloud { --mcd-motion: mcd-catch; }
+      svg.mi_cloud_download .mcd-rim { --mcd-motion: mcd-ripple; }
+      svg.mi_cloud_download .mcd-arrow { --mcd-motion: mcd-drop; }
+      svg.mi_cloud_download .mcd-start,
+      svg.mi_cloud_download:hover .mcd-replay {
+        animation: var(--mcd-motion) .8s cubic-bezier(.38,0,.24,1) 1;
+      }
+      svg.mi_cloud_download:hover .mcd-start { animation-duration: 0s; }
+    }
+
+    @keyframes mcd-drop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      17% {
+        transform: translateY(-1.65px) scale(1.08,.89);
+        animation-timing-function: cubic-bezier(.55,0,.87,.55);
+      }
+      34% {
+        transform: translateY(.87px) scale(.88,1.17);
+        animation-timing-function: cubic-bezier(.12,.5,.35,1);
+      }
+      43% { transform: translateY(3.2px) scale(1.16,.76); }
+      61% { transform: translateY(-.97px) scale(.93,1.09); }
+      76% { transform: translateY(.58px) scale(1.05,.95); }
+      89% { transform: translateY(-.16px) scale(.99,1.02); }
+    }
+    @keyframes mcd-catch {
+      0%, 100% { transform: translateY(0) scale(1); }
+      22% { transform: translateY(-.52px) scale(.965,1.07); }
+      34% { transform: translateY(0) scale(.99,1.03); }
+      47% { transform: translateY(1.45px) scale(1.088,.82); }
+      65% { transform: translateY(-.6px) scale(.945,1.1); }
+      80% { transform: translateY(.25px) scale(1.026,.962); }
+      92% { transform: translateY(-.06px) scale(.994,1.012); }
+    }
+    @keyframes mcd-ripple {
+      0%, 30%, 100% { transform: scaleY(1); }
+      44% { transform: scaleY(.93); }
+      54% { transform: scaleY(1.16); }
+      69% { transform: scaleY(.9); }
+      84% { transform: scaleY(1.055); }
+    }
+  </style>
+  <g class="mcd-cloud mcd-start">
+    <g class="mcd-cloud mcd-replay">
+      <g class="mcd-rim mcd-start">
+        <g class="mcd-rim mcd-replay">
+          <path fill="#0087ED" d="M1.75 14C1.75 16.9 4.01 19.2 6.85 19.2H17.15C20.02 19.2 22.25 16.9 22.25 14L19 12H5Z"/>
+        </g>
+      </g>
+      <path fill="#46B5FF" d="M1.75 14C1.75 11.49 3.57 9.48 5.99 9.26C6.56 6.57 8.92 4.8 11.86 4.8C14.69 4.8 17.04 6.47 17.71 8.94C20.3 9.07 22.25 11.24 22.25 14C22.25 16.42 20.02 18.24 17.15 18.24H6.85C3.98 18.24 1.75 16.42 1.75 14Z"/>
+    </g>
+  </g>
+  <g class="mcd-arrow mcd-start">
+    <g class="mcd-arrow mcd-replay">
+      <path fill="#FFF" d="M11.26 7.82H12.74C13.29 7.82 13.71 8.24 13.71 8.79V11.76H15.57C16.24 11.76 16.56 12.55 16.09 13.02L12.55 16.55C12.24 16.85 11.76 16.85 11.45 16.55L7.91 13.02C7.44 12.55 7.76 11.76 8.43 11.76H10.29V8.79C10.29 8.24 10.71 7.82 11.26 7.82Z"/>
+    </g>
+  </g>
+</svg>
