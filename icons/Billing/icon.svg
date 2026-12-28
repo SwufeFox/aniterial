@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="billing" role="img" aria-label="Billing">
+  <style>
+    .billing .paper { transform-origin:11px 4.5px; --motion:billing-feed }
+    .billing .roll { transform-origin:12px 4.5px; --motion:billing-press }
+    .billing .edge { transform-origin:11px 17px; --motion:billing-flex }
+    .billing .line { transform-origin:6px 12px; --motion:billing-print }
+    .billing .second { --lag:80ms }
+    .billing .third { --lag:160ms }
+    @media (prefers-reduced-motion:no-preference) {
+      .billing .start, svg.billing:hover .replay {
+        animation:var(--motion) calc(800ms - var(--lag, 0ms)) ease-in-out var(--lag, 0ms) both;
+      }
+    }
+    @keyframes billing-feed {
+      0%,100% { transform:scaleY(1) }
+      20% { transform:scaleY(.52) }
+      58% { transform:scaleY(1.065) }
+      78% { transform:scaleY(.976) }
+    }
+    @keyframes billing-press {
+      0%,75%,100% { transform:scale(1) }
+      17% { transform:scale(1.04,.78) }
+      39% { transform:scale(.99,1.12) }
+      57% { transform:scale(1.01,.96) }
+    }
+    @keyframes billing-flex {
+      0%,28%,100% { transform:scaleY(1) }
+      48% { transform:scaleY(.78) }
+      68% { transform:scaleY(1.1) }
+      84% { transform:scaleY(.96) }
+    }
+    @keyframes billing-print {
+      0%,92%,100% { transform:scaleX(1) }
+      14%,32% { transform:scaleX(0) }
+      73% { transform:scaleX(1.055) }
+    }
+  </style>
+  <g class="paper replay" fill="#11d5a1">
+    <g class="paper start">
+      <path d="M3.5 4.5h15V18h-15z"/>
+      <g class="edge replay">
+        <path class="edge start" d="M3.5 17h15v3.8c0 .87-.92 1.34-1.62.82l-2.12-1.6q-.46-.35-.92 0l-2.2 1.76q-.64.5-1.28 0l-2.2-1.76q-.46-.35-.92 0l-2.12 1.6c-.7.52-1.62.05-1.62-.82Z"/>
+      </g>
+      <g fill="white">
+        <g class="line replay"><rect class="line start" x="6" y="7.5" width="10" height="2" rx="1"/></g>
+        <g class="line second replay"><rect class="line start" x="6" y="11" width="6" height="2" rx="1"/></g>
+        <g class="line third replay"><rect class="line start" x="6" y="14.5" width="10" height="2" rx="1"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="roll replay">
+    <path class="roll start" fill="#009c82" d="M3.5 4.5A2.5 2.5 0 0 1 6 2h12.5a2.25 2.25 0 0 1 0 4.5v-2A1.5 1.5 0 0 1 17 6H5a1.5 1.5 0 0 1-1.5-1.5Z"/>
+  </g>
+</svg>
