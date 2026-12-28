@@ -154,6 +154,7 @@ const gallery = {
   "mi_phone": [3, "phone"],
   "mi_public": [3, "public"],
   "mi_record_voice_over": [3, "record_voice_over"],
+  "mi_redo": [1, "redo"],
   "mi_remove_circle": [1, "remove_circle"],
   "mi_reply_all": [3, "reply_all"],
   "mi_restaurant": [7, "restaurant"],

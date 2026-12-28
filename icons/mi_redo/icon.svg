@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_redo" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Redo">
+  <style>
+    svg.mi_redo .redo-sweep { transform-origin: 11.4px 16px }
+    svg.mi_redo .redo-tail,
+    svg.mi_redo .redo-head { transform-origin: 18.8px 13.7px }
+
+    @keyframes mi_redo_sweep {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.35px, .35px) rotate(-17deg) scale(.9, 1.04) }
+      41% { transform: translate(-.3px, -.15px) rotate(16deg) scale(.94, 1) }
+      61% { transform: translate(0, .1px) rotate(-5deg) scale(.99, 1.02) }
+      78% { transform: rotate(2deg) }
+      90% { transform: rotate(-.6deg) }
+    }
+    @keyframes mi_redo_head {
+      0%, 100% { transform: none }
+      15% { transform: rotate(-9deg) scale(1.06, .83) }
+      35% { transform: rotate(3deg) scale(.9, 1.16) }
+      46% { transform: rotate(-2deg) scale(1.06, .88) }
+      60% { transform: scale(.96, 1.06) }
+      76% { transform: scale(1.02, .98) }
+      89% { transform: scale(.99, 1.01) }
+    }
+    @keyframes mi_redo_tail {
+      0%, 100% { transform: none }
+      14% { transform: rotate(8deg) scale(.97, .93) }
+      28% { transform: rotate(-4deg) scale(1, 1.08) }
+      40% { transform: rotate(-12deg) scale(.99, 1.1) }
+      53% { transform: rotate(6deg) scale(.91, .92) }
+      69% { transform: rotate(-4deg) scale(1.02, 1.04) }
+      83% { transform: rotate(1.8deg) scale(.99, .98) }
+      94% { transform: rotate(-.5deg) }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_redo .redo-start,
+      svg.mi_redo:hover .redo-replay {
+        animation: var(--mi-redo-part) .8s cubic-bezier(.42, 0, .32, 1) both;
+      }
+      svg.mi_redo .redo-sweep { --mi-redo-part: mi_redo_sweep }
+      svg.mi_redo .redo-tail { --mi-redo-part: mi_redo_tail }
+      svg.mi_redo .redo-head { --mi-redo-part: mi_redo_head }
+      svg.mi_redo:hover .redo-start { transform: none !important }
+    }
+  </style>
+  <g class="redo-sweep redo-start">
+    <g class="redo-sweep redo-replay">
+      <g class="redo-tail redo-start">
+        <g class="redo-tail redo-replay">
+          <path d="M3.25 15.75C3.85 10.86 7.5 7.8 11.6 7.8C15.35 7.8 18.12 10.06 19.15 14.1"
+                fill="none" stroke="#ff652b" stroke-width="3.4" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="redo-head redo-start">
+        <g class="redo-head redo-replay">
+          <path d="M22.4 10.15V16.4Q22.4 17.95 20.85 17.95H14.6C13.48 17.95 12.92 16.6 13.71 15.81L20.26 9.26C21.05 8.47 22.4 9.03 22.4 10.15Z"
+                fill="#f84912"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
