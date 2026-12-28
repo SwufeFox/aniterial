@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-public" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Public">
+  <style>
+    .mi-public .globe, .mi-public .seas {
+      transform-origin: 12px 12px;
+      animation: mi-public-bounce 800ms ease-in-out;
+    }
+    .mi-public .seas { animation-name: mi-public-turn }
+    svg.mi-public:hover .globe { animation-name: mi-public-bounce-again }
+    svg.mi-public:hover .seas { animation-name: mi-public-turn-again }
+    @keyframes mi-public-bounce {
+      0%,100% { transform: none }
+      16% { transform: translateY(.8px) scale(1.09,.91) }
+      40% { transform: translateY(-1px) scale(.96,1.06) }
+      72% { transform: translateY(.5px) scale(1.05,.95) }
+      87% { transform: translateY(-.18px) scale(.985,1.015) }
+    }
+    @keyframes mi-public-bounce-again {
+      0%,100% { transform: none }
+      16% { transform: translateY(.8px) scale(1.09,.91) }
+      40% { transform: translateY(-1px) scale(.96,1.06) }
+      72% { transform: translateY(.5px) scale(1.05,.95) }
+      87% { transform: translateY(-.18px) scale(.985,1.015) }
+    }
+    @keyframes mi-public-turn {
+      0%,10% { transform: rotate(0deg) }
+      22% { transform: rotate(-16deg) }
+      77% { transform: rotate(371deg) }
+      90% { transform: rotate(358deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi-public-turn-again {
+      0%,10% { transform: rotate(0deg) }
+      22% { transform: rotate(-16deg) }
+      77% { transform: rotate(371deg) }
+      90% { transform: rotate(358deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-public .globe, .mi-public .seas { animation: none !important }
+    }
+  </style>
+  <g class="globe">
+    <circle cx="12" cy="12" r="10" fill="#0039e6"/>
+    <g class="seas" fill="#00f0cc">
+      <path d="M14.55 4.9 Q14.55 4.25 15.16 4.65
+        A8 8 0 0 1 18 17.29 Q17.66 17.64 17.53 17.17
+        Q17.22 16 16 16 H15.55 Q14.9 16 14.9 15.35
+        V13.15 Q14.9 12 13.75 12 H8.75 Q7.85 12 7.85 11.1
+        V10.4 Q7.85 9.55 8.7 9.55 H9.95 Q10.85 9.55 10.85 8.65
+        V7.55 Q10.85 6.8 11.6 6.8 H13
+        C13.88 6.8 14.55 6.15 14.55 5.25Z"/>
+      <path d="M4.11 10.68 Q4.23 10.07 4.72 10.54
+        L8.83 14.65 Q9.05 14.87 9.05 15.2 V16.1
+        C9.05 17 9.72 17.62 10.53 17.67
+        Q11.12 17.71 11.12 18.27 V19.3 Q11.12 20 10.42 19.84
+        A8 8 0 0 1 4.11 10.68Z"/>
+    </g>
+  </g>
+</svg>
