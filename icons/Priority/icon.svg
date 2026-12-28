@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="priority" role="img" aria-label="Priority">
+  <style>
+    svg.priority .low { transform-origin: 4.75px 21.25px; --rise: priority-low }
+    svg.priority .medium { transform-origin: 12px 21.25px; --rise: priority-medium }
+    svg.priority .high { transform-origin: 19.25px 21.25px; --rise: priority-high }
+    svg.priority g { transform-box: view-box }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.priority > g, svg.priority:hover > g > g {
+        animation: var(--rise) 0.8s ease-in-out 1;
+      }
+    }
+    @keyframes priority-low {
+      0%, 60%, 100% { transform: scale(1) }
+      14% { transform: scale(1.1, .67) }
+      32% { transform: scale(.93, 1.23) }
+      46% { transform: scale(1.04, .94) }
+    }
+    @keyframes priority-medium {
+      0%, 14%, 78%, 100% { transform: scale(1) }
+      29% { transform: scale(1.1, .64) }
+      49% { transform: scale(.94, 1.15) }
+      64% { transform: scale(1.03, .95) }
+    }
+    @keyframes priority-high {
+      0%, 29%, 100% { transform: scale(1) }
+      44% { transform: scale(1.1, .62) }
+      65% { transform: scale(.94, 1.07) }
+      80% { transform: scale(1.04, .95) }
+      91% { transform: scale(.99, 1.015) }
+    }
+  </style>
+  <g class="low" fill="#ff682d">
+    <g class="low">
+      <path d="M2 16.5a2.75 2.75 0 0 1 5.5 0v3a1.75 1.75 0 0 1-1.75 1.75h-2A1.75 1.75 0 0 1 2 19.5Z"/>
+    </g>
+  </g>
+  <g class="medium" fill="#ff682d">
+    <g class="medium">
+      <path d="M9.25 11a2.75 2.75 0 0 1 5.5 0v8.5A1.75 1.75 0 0 1 13 21.25h-2a1.75 1.75 0 0 1-1.75-1.75Z"/>
+    </g>
+  </g>
+  <g class="high" fill="#fa4500">
+    <g class="high">
+      <path d="M16.5 5.5a2.75 2.75 0 0 1 5.5 0v14a1.75 1.75 0 0 1-1.75 1.75h-2a1.75 1.75 0 0 1-1.75-1.75Z"/>
+    </g>
+  </g>
+</svg>
