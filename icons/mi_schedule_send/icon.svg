@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_schedule_send" width="128" height="128" viewBox="0 0 24 24">
+  <title>Schedule send</title>
+  <style>
+    svg.mi_schedule_send .plane,
+    svg.mi_schedule_send .clock,
+    svg.mi_schedule_send .minute,
+    svg.mi_schedule_send .hour {
+      transform-box: view-box;
+      transform-origin: 16.95px 17.45px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.4,0,.25,1);
+    }
+    svg.mi_schedule_send .plane {
+      transform-origin: 11.85px 11.2px;
+      animation-name: mi_schedule_send_fly;
+    }
+    svg.mi_schedule_send .clock { animation-name: mi_schedule_send_pop }
+    svg.mi_schedule_send .minute { animation-name: mi_schedule_send_sweep }
+    svg.mi_schedule_send .hour { animation-name: mi_schedule_send_set }
+    svg.mi_schedule_send:hover .plane { animation-name: mi_schedule_send_fly_again }
+    svg.mi_schedule_send:hover .clock { animation-name: mi_schedule_send_pop_again }
+    svg.mi_schedule_send:hover .minute { animation-name: mi_schedule_send_sweep_again }
+    svg.mi_schedule_send:hover .hour { animation-name: mi_schedule_send_set_again }
+
+    @keyframes mi_schedule_send_sweep {
+      0% { transform: rotate(0deg) }
+      10% { transform: rotate(-22deg) }
+      45% { transform: rotate(371deg) }
+      54% { transform: rotate(357deg) }
+      62%,100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_schedule_send_set {
+      0% { transform: rotate(0deg) }
+      14% { transform: rotate(-31deg) }
+      48% { transform: rotate(6deg) }
+      60%,100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_schedule_send_fly {
+      0%,23%,100% { transform: none }
+      46% { transform: translate(-1.24px,.06px) scale(.92,1.055) }
+      61% { transform: translate(.9px,-.83px) rotate(-2deg) scale(1.035,.94) }
+      77% { transform: translate(-.35px,.12px) rotate(1.2deg) scale(.965,1.03) }
+      89% { transform: translate(.13px,-.08px) scale(1.012,.99) }
+    }
+    @keyframes mi_schedule_send_pop {
+      0%,100% { transform: none }
+      13% { transform: scale(1.045,.945) }
+      32% { transform: scale(1.055) }
+      47% { transform: translate(0,.31px) scale(1.03,.91) }
+      63% { transform: translate(.46px,.12px) scale(.94,1.065) }
+      79% { transform: translate(-.09px,.18px) scale(1.05,.965) }
+      91% { transform: translate(0,-.05px) scale(.99,1.015) }
+    }
+
+    @keyframes mi_schedule_send_sweep_again {
+      0% { transform: rotate(0deg) }
+      10% { transform: rotate(-22deg) }
+      45% { transform: rotate(371deg) }
+      54% { transform: rotate(357deg) }
+      62%,100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_schedule_send_set_again {
+      0% { transform: rotate(0deg) }
+      14% { transform: rotate(-31deg) }
+      48% { transform: rotate(6deg) }
+      60%,100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_schedule_send_fly_again {
+      0%,23%,100% { transform: none }
+      46% { transform: translate(-1.24px,.06px) scale(.92,1.055) }
+      61% { transform: translate(.9px,-.83px) rotate(-2deg) scale(1.035,.94) }
+      77% { transform: translate(-.35px,.12px) rotate(1.2deg) scale(.965,1.03) }
+      89% { transform: translate(.13px,-.08px) scale(1.012,.99) }
+    }
+    @keyframes mi_schedule_send_pop_again {
+      0%,100% { transform: none }
+      13% { transform: scale(1.045,.945) }
+      32% { transform: scale(1.055) }
+      47% { transform: translate(0,.31px) scale(1.03,.91) }
+      63% { transform: translate(.46px,.12px) scale(.94,1.065) }
+      79% { transform: translate(-.09px,.18px) scale(1.05,.965) }
+      91% { transform: translate(0,-.05px) scale(.99,1.015) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_schedule_send g { animation: none !important }
+    }
+  </style>
+  <g class="plane">
+    <path fill="#339CFF" d="M1.7 4.05C1.7 2.28 3.45 1.17 5.04 1.91L20.91 9.12C22.25 9.73 22.3 11.02 20.99 11.63L20.05 12.08A6.2 6.2 0 0 0 10.75 17.45L5.04 20.48C4.12 20.96 3.06 20.77 2.39 20.08C1.94 19.62 1.7 19 1.7 18.34V13.92Q1.7 12.99 2.65 12.85L11.37 11.43C11.85 11.35 11.85 10.69 11.37 10.61L2.65 9.24Q1.7 9.1 1.7 8.17Z"/>
+    <path fill="#087CE3" d="M2.39 20.08Q2.18 19.38 3.02 18.93L11.72 14.12A6.2 6.2 0 0 0 10.75 17.45L5.04 20.48C4.12 20.96 3.06 20.77 2.39 20.08Z"/>
+  </g>
+  <g class="clock">
+    <circle cx="16.95" cy="17.45" r="4.9" fill="#087CE3"/>
+    <g fill="none" stroke="#FFF" stroke-width="1.46" stroke-linecap="round">
+      <g class="hour"><path d="M16.95 17.45L18.77 19.27"/></g>
+      <g class="minute"><path d="M16.95 17.45V14.5"/></g>
+    </g>
+  </g>
+</svg>

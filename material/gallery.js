@@ -348,5 +348,6 @@ const gallery = {
   "mi_forward_to_inbox": [3, "forward_to_inbox"],
   "mi_outbox": [3, "outbox"],
   "mi_drafts": [3, "drafts"],
-  "mi_send_and_archive": [3, "send_and_archive"]
+  "mi_send_and_archive": [3, "send_and_archive"],
+  "mi_schedule_send": [3, "schedule_send"]
 }
