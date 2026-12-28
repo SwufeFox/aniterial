@@ -215,11 +215,21 @@ function render(){
  counters()
  window.scrollTo(0,0)
 }
+function updateLink(n){
+ if(location.protocol==='file:')return
+ const url=new URL(location.href)
+ if(q.value.trim())url.searchParams.set('q',q.value.trim())
+ else url.searchParams.delete('q')
+ if(n)url.searchParams.set('icon',official[n][0]||n)
+ else url.searchParams.delete('icon')
+ if(url.href!==location.href)history.replaceState(null,'',url)
+}
 function openDetail(n){
  el('officialName').textContent=(official[n]||[]).join(' · ');current=n;el('name').textContent=title(n)
  el('save').setAttribute('aria-pressed',saved.has(n))
  for(const ext of ['svg','png']){el(ext).href=src(n,ext);el(ext).download='aniterial-'+n+'.'+ext}
  detail.showModal()
+ updateLink(n)
  replay($('#stage img'),n)
 }
 el('stage').onclick=el('repeat').onclick=()=>replay($('#stage img'),current)
@@ -232,7 +242,7 @@ el('save').onclick=()=>{
  const tile=grid.children[shown.indexOf(current)]
  if(tile)tile.classList.toggle('saved',saved.has(current))
 }
-detail.onclose=()=>{if(onlySaved&&!saved.has(current))render()}
+detail.onclose=()=>{if(!detail.open)updateLink();if(onlySaved&&!saved.has(current))render()}
 function choose(i){group=i;onlySaved=false;document.body.classList.remove('open');render()}
 groups.forEach(([name,k],i)=>{
  const b=document.createElement('button')
@@ -241,7 +251,7 @@ groups.forEach(([name,k],i)=>{
  $('nav').append(b)
 })
 el('favorites').onclick=()=>{onlySaved=!onlySaved;group=0;render()}
-el('home').onclick=el('clear').onclick=()=>{q.value='';choose(0)}
+el('home').onclick=el('clear').onclick=()=>{q.value='';updateLink();choose(0)}
 function resize(){el('value').textContent=size.value+' px';grid.style.setProperty('--size',size.value+'px')}
 size.oninput=resize
 el('labels').onchange=()=>grid.classList.toggle('hideNames',!el('labels').checked)
@@ -249,10 +259,23 @@ el('reset').onclick=()=>{size.value=48;resize();el('motion').checked=el('labels'
 el('play').onclick=()=>grid.querySelectorAll('img').forEach((img,i)=>replay(img,shown[i]))
 el('options').onclick=()=>document.body.classList.add('open')
 el('veil').onclick=()=>document.body.classList.remove('open')
-q.oninput=sort.onchange=render
+let typing
+q.oninput=()=>{
+ render()
+ clearTimeout(typing)
+ typing=setTimeout(()=>updateLink(detail.open?current:null),250)
+}
+sort.onchange=render
 document.onkeydown=e=>{
  if(e.key==='Escape')document.body.classList.remove('open')
  if(e.key==='/'&&document.activeElement!==q&&!detail.open){e.preventDefault();q.focus()}
 }
+const params=new URLSearchParams(location.search)
+q.value=params.get('q')||''
 render()
+const requested=params.get('icon')
+if(requested){
+ const selected=names.find(n=>official[n].includes(requested))||names.find(n=>n===requested)
+ if(selected)openDetail(selected)
+}
 </script></html>
