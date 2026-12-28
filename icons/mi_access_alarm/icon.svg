@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_access_alarm" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Alarm clock">
+  <style>
+    svg.mi_access_alarm .ma-move { transform-origin: 12px 13.4px }
+    svg.mi_access_alarm .ma-replay { transform-origin: inherit }
+    svg.mi_access_alarm .ma-case { --ma-motion: mi_access_alarm_case }
+    svg.mi_access_alarm .ma-minute { --ma-motion: mi_access_alarm_minute }
+    svg.mi_access_alarm .ma-hour { --ma-motion: mi_access_alarm_hour }
+    svg.mi_access_alarm .ma-left {
+      --ma-motion: mi_access_alarm_left;
+      transform-origin: 5.15px 4.25px;
+    }
+    svg.mi_access_alarm .ma-right {
+      --ma-motion: mi_access_alarm_right;
+      transform-origin: 18.85px 4.25px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_access_alarm .ma-move,
+      svg.mi_access_alarm:hover .ma-replay {
+        animation: var(--ma-motion) .8s cubic-bezier(.35,0,.3,1) 1;
+      }
+    }
+    @keyframes mi_access_alarm_case {
+      0%, 100% { transform: none }
+      11% { transform: translateY(.58px) scale(1.075,.92) }
+      25% { transform: translateY(-.35px) scale(.96,1.055) }
+      40% { transform: scale(1.015,.985) }
+      48% { transform: none }
+      55% { transform: translate(-.3px,-.12px) rotate(-6deg) scale(.985,1.015) }
+      63% { transform: translate(.31px,-.14px) rotate(6deg) scale(.985,1.015) }
+      71% { transform: translate(-.2px,.16px) rotate(-3.8deg) scale(1.035,.97) }
+      80% { transform: rotate(2.4deg) scale(.985,1.018) }
+      89% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_access_alarm_minute {
+      0% { transform: rotate(0deg) }
+      11% { transform: rotate(-23deg) }
+      50% { transform: rotate(375deg) }
+      59% { transform: rotate(354deg) }
+      69%, 100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_access_alarm_hour {
+      0%, 6% { transform: rotate(0deg) }
+      21% { transform: rotate(-35deg) }
+      53% { transform: rotate(9deg) }
+      63% { transform: rotate(-4deg) }
+      73%, 100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_access_alarm_left {
+      0%, 46%, 91%, 100% { transform: none }
+      54% { transform: translate(.48px,.56px) rotate(-10deg) scale(.95,.93) }
+      62% { transform: translate(-.26px,-.46px) rotate(16deg) scale(1.04,1.03) }
+      70% { transform: translate(.16px,.25px) rotate(-8deg) }
+      79% { transform: translate(-.1px,-.13px) rotate(4deg) }
+    }
+    @keyframes mi_access_alarm_right {
+      0%, 54%, 100% { transform: none }
+      62% { transform: translate(-.48px,.56px) rotate(10deg) scale(.95,.93) }
+      70% { transform: translate(.26px,-.46px) rotate(-16deg) scale(1.04,1.03) }
+      78% { transform: translate(-.16px,.25px) rotate(8deg) }
+      87% { transform: translate(.1px,-.13px) rotate(-4deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g fill="none" stroke="#FF602D" stroke-linecap="round">
+    <g class="ma-move ma-case">
+      <g class="ma-replay">
+        <circle cx="12" cy="13.4" r="7.35" stroke-width="2.3"/>
+        <g class="ma-move ma-minute">
+          <g class="ma-replay">
+            <path d="M12 13.4V9.15" stroke-width="1.9"/>
+          </g>
+        </g>
+        <g class="ma-move ma-hour">
+          <g class="ma-replay">
+            <path d="M12 13.4l3.05 1.76" stroke="#E84906" stroke-width="1.95"/>
+          </g>
+        </g>
+        <circle cx="12" cy="13.4" r="1.28" fill="#E84906" stroke="none"/>
+      </g>
+    </g>
+    <g class="ma-move ma-left">
+      <g class="ma-replay">
+        <path d="M3.35 5.6l3.6-2.7" stroke-width="2.6"/>
+      </g>
+    </g>
+    <g class="ma-move ma-right">
+      <g class="ma-replay">
+        <path d="M17.05 2.9l3.6 2.7" stroke-width="2.6"/>
+      </g>
+    </g>
+  </g>
+</svg>
