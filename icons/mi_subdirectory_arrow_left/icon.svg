@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_subdirectory_arrow_left"
+     width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Subdirectory arrow left">
+  <style>
+    .mi_subdirectory_arrow_left .elbow,
+    .mi_subdirectory_arrow_left .tail { transform-origin: 20.5px 14.5px; }
+    .mi_subdirectory_arrow_left .tip { transform-origin: 3.5px 14.5px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_subdirectory_arrow_left .elbow { --return-left: mi-return-left-pull; }
+      .mi_subdirectory_arrow_left .tail { --return-left: mi-return-left-swing; }
+      .mi_subdirectory_arrow_left .tip { --return-left: mi-return-left-snap; }
+      .mi_subdirectory_arrow_left .play,
+      svg.mi_subdirectory_arrow_left:hover .replay {
+        animation: var(--return-left) 800ms cubic-bezier(.38,0,.29,1) 1;
+      }
+      svg.mi_subdirectory_arrow_left:hover .play { transform: none !important; }
+    }
+
+    @keyframes mi-return-left-pull {
+      0%, 100% { transform: scaleX(1); }
+      19% { transform: scaleX(.735); }
+      33%, 39% { transform: scaleX(1.041); }
+      53% { transform: scaleX(.888); }
+      68% { transform: scaleX(1.026); }
+      82% { transform: scaleX(.978); }
+      93% { transform: scaleX(1.004); }
+    }
+    @keyframes mi-return-left-swing {
+      0%, 100% { transform: skewX(0deg) scaleY(1); }
+      12% { transform: skewX(6deg) scaleY(1.055); }
+      29% { transform: skewX(-3.8deg) scaleY(.74); }
+      45% { transform: skewX(10deg) scaleY(1.065); }
+      61% { transform: skewX(-4deg) scaleY(.89); }
+      75% { transform: skewX(3.8deg) scaleY(1.036); }
+      88% { transform: skewX(-1.5deg) scaleY(.978); }
+    }
+    @keyframes mi-return-left-snap {
+      0%, 100% { transform: translateX(0) scale(1); }
+      19% { transform: translateX(4.5px) scale(.8,1.1); }
+      33% { transform: translateX(-.7px) scale(1.16,.8); }
+      39% { transform: translateX(-.7px) scale(.83,1.12); }
+      53% { transform: translateX(1.9px) scale(1.09,.9); }
+      68% { transform: translateX(-.44px) scale(.94,1.065); }
+      82% { transform: translateX(.37px) scale(1.035,.97); }
+      93% { transform: translateX(-.07px) scale(.99,1.012); }
+    }
+  </style>
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g class="elbow play">
+      <g class="elbow replay">
+        <g class="tail play">
+          <g class="tail replay">
+            <path stroke="#24D69F" d="M20.5 3.5v7a4 4 0 0 1-4 4H4.8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="tip play">
+      <g class="tip replay">
+        <path stroke="#00A873" d="M9.5 8.5l-6 6 6 6"/>
+      </g>
+    </g>
+  </g>
+</svg>

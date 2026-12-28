@@ -157,6 +157,7 @@ const gallery = {
   "mi_restaurant": [7, "restaurant"],
   "mi_send": [3, "send"],
   "mi_shopping_bag": [1, "shopping_bag"],
+  "mi_subdirectory_arrow_left": [1, "subdirectory_arrow_left"],
   "mi_thumb_down": [3, "thumb_down"],
   "mi_thumb_up": [3, "thumb_up"],
   "mi_timer": [1, "timer"],
