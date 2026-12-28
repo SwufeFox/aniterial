@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mark_as_unread" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mark as unread">
+  <style>
+    svg.mi_mark_as_unread .mau-rear {
+      transform-origin: 10.8px 11.4px;
+      animation: mau-lift 0.8s ease-in-out;
+    }
+    svg.mi_mark_as_unread .mau-front {
+      transform-origin: 13.3px 15px;
+      animation: mau-bounce 0.8s ease-in-out;
+    }
+    svg.mi_mark_as_unread .mau-fold {
+      transform-origin: 13.3px 11.6px;
+      animation: mau-seal 0.8s ease-in-out;
+    }
+    svg.mi_mark_as_unread:hover .mau-rear { animation-name: mau-lift, mau-lift-again; }
+    svg.mi_mark_as_unread:hover .mau-front { animation-name: mau-bounce, mau-bounce-again; }
+    svg.mi_mark_as_unread:hover .mau-fold { animation-name: mau-seal, mau-seal-again; }
+
+    @keyframes mau-lift {
+      0%, 100% { transform: none; }
+      17% { transform: translate(2.1px, 2.95px) scale(.82, .69); }
+      41% { transform: translate(-.44px, -.48px) rotate(-4deg) scale(.98, 1.05); }
+      58% { transform: translate(.22px, .29px) rotate(2deg) scale(1, .966); }
+      73% { transform: translate(-.11px, -.16px) rotate(-.8deg) scale(1, 1.013); }
+      87% { transform: translate(.03px, .06px) rotate(.3deg); }
+    }
+    @keyframes mau-lift-again {
+      0%, 100% { transform: none; }
+      17% { transform: translate(2.1px, 2.95px) scale(.82, .69); }
+      41% { transform: translate(-.44px, -.48px) rotate(-4deg) scale(.98, 1.05); }
+      58% { transform: translate(.22px, .29px) rotate(2deg) scale(1, .966); }
+      73% { transform: translate(-.11px, -.16px) rotate(-.8deg) scale(1, 1.013); }
+      87% { transform: translate(.03px, .06px) rotate(.3deg); }
+    }
+    @keyframes mau-bounce {
+      0%, 100% { transform: none; }
+      14% { transform: translate(-.72px, .29px) scale(1.06, .9); }
+      33% { transform: translate(.35px, -.19px) rotate(2deg) scale(.96, 1.055); }
+      51% { transform: translate(.23px, .43px) rotate(-1.4deg) scale(1.028, .945); }
+      68% { transform: translate(-.1px, -.13px) rotate(.65deg) scale(.99, 1.02); }
+      84% { transform: translate(.04px, .06px) scale(1.004, .994); }
+    }
+    @keyframes mau-bounce-again {
+      0%, 100% { transform: none; }
+      14% { transform: translate(-.72px, .29px) scale(1.06, .9); }
+      33% { transform: translate(.35px, -.19px) rotate(2deg) scale(.96, 1.055); }
+      51% { transform: translate(.23px, .43px) rotate(-1.4deg) scale(1.028, .945); }
+      68% { transform: translate(-.1px, -.13px) rotate(.65deg) scale(.99, 1.02); }
+      84% { transform: translate(.04px, .06px) scale(1.004, .994); }
+    }
+    @keyframes mau-seal {
+      0%, 9%, 100% { transform: none; }
+      22% { transform: translateY(.29px) scale(1.045, .51); }
+      43% { transform: translateY(.19px) scale(.965, 1.27); }
+      60% { transform: translateY(-.12px) scale(1.025, .89); }
+      77% { transform: scale(.995, 1.04); }
+      91% { transform: scale(1, .993); }
+    }
+    @keyframes mau-seal-again {
+      0%, 9%, 100% { transform: none; }
+      22% { transform: translateY(.29px) scale(1.045, .51); }
+      43% { transform: translateY(.19px) scale(.965, 1.27); }
+      60% { transform: translateY(-.12px) scale(1.025, .89); }
+      77% { transform: scale(.995, 1.04); }
+      91% { transform: scale(1, .993); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mark_as_unread g { animation: none !important; }
+    }
+  </style>
+  <g class="mau-rear">
+    <path fill="#027B60" d="M1.5 16.72V9.52C1.5 7.8 2 6.84 3.48 5.95L9.68 2.19Q10.8 1.51 11.92 2.19L18.11 5.95Q18.96 6.47 19.42 7.18C18.48 7.02 17.29 6.95 16.12 6.94L10.8 3.71L4.41 7.59C3.57 8.1 3.28 8.65 3.28 9.74V17.82Q3.28 18.44 2.7 18.31C1.99 18.15 1.5 17.57 1.5 16.72Z"/>
+  </g>
+  <g class="mau-front">
+    <path fill="#22CA91" d="M13.3 7.83C17.35 7.83 19.53 7.88 20.94 9.19C22.34 10.49 22.5 12.33 22.5 14.93C22.5 17.53 22.34 19.37 20.94 20.67C19.53 21.98 17.35 22.03 13.3 22.03C9.25 22.03 7.07 21.98 5.66 20.67C4.26 19.37 4.1 17.53 4.1 14.93C4.1 12.33 4.26 10.49 5.66 9.19C7.07 7.88 9.25 7.83 13.3 7.83Z"/>
+    <g class="mau-fold">
+      <path fill="none" stroke="#FFF" stroke-width="1.85" stroke-linecap="round" d="M7.4 11.6L11.74 14.77Q13.3 15.91 14.86 14.77L19.2 11.6"/>
+    </g>
+  </g>
+</svg>

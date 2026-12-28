@@ -335,5 +335,6 @@ const gallery = {
   "mi_vpn_key_off": [6, "vpn_key_off"],
   "mi_email": [3, "email"],
   "mi_mail_outline": [3, "mail_outline"],
-  "mi_mail_lock": [3, "mail_lock"]
+  "mi_mail_lock": [3, "mail_lock"],
+  "mi_mark_as_unread": [3, "mark_as_unread"]
 }
