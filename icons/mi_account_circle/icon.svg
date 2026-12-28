@@ -1,54 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi-account-circle" width="128" height="128" viewBox="0 0 24 24">
+<svg xmlns="http://www.w3.org/2000/svg" id="account-circle" width="128" height="128" viewBox="0 0 24 24">
   <style>
-    .mi-account-circle .head {
-      transform-origin: 12px 9.5px;
-      animation: accountCircleNod 800ms ease-in-out 1;
-    }
-    .mi-account-circle .shoulders {
-      transform-origin: 12px 20px;
-      animation: accountCircleBow 800ms ease-in-out 1;
-    }
-    svg.mi-account-circle:hover .head { animation-name: accountCircleNodAgain }
-    svg.mi-account-circle:hover .shoulders { animation-name: accountCircleBowAgain }
-    @keyframes accountCircleNod {
+    #account-circle .head { transform-origin: 12px 9px }
+    #account-circle .shoulders { transform-origin: 12px 22px }
+    @keyframes account-nod {
       0%,100% { transform: none }
-      16% { transform: translateY(-.55px) scale(.97,1.04) }
-      38% { transform: translateY(1.65px) scale(1.1,.82) }
-      62% { transform: translateY(-.85px) scale(.94,1.09) }
-      82% { transform: translateY(.25px) scale(1.03,.96) }
+      20% { transform: translateY(1.35px) scale(1.12,.81) }
+      45% { transform: translateY(-1.2px) scale(.94,1.09) }
+      67% { transform: translateY(.44px) scale(1.04,.95) }
+      85% { transform: translateY(-.13px) scale(.99,1.02) }
     }
-    @keyframes accountCircleNodAgain {
-      0%,100% { transform: none }
-      16% { transform: translateY(-.55px) scale(.97,1.04) }
-      38% { transform: translateY(1.65px) scale(1.1,.82) }
-      62% { transform: translateY(-.85px) scale(.94,1.09) }
-      82% { transform: translateY(.25px) scale(1.03,.96) }
+    @keyframes account-shrug {
+      0%,10%,100% { transform: none }
+      30% { transform: scale(1.07,.87) }
+      53% { transform: scale(.96,1.09) }
+      74% { transform: scale(1.02,.96) }
+      90% { transform: scale(.99,1.01) }
     }
-    @keyframes accountCircleBow {
-      0%,22%,100% { transform: none }
-      46% { transform: scale(1.04,.81) }
-      70% { transform: scale(.97,1.12) }
-      88% { transform: scale(1.01,.97) }
-    }
-    @keyframes accountCircleBowAgain {
-      0%,22%,100% { transform: none }
-      46% { transform: scale(1.04,.81) }
-      70% { transform: scale(.97,1.12) }
-      88% { transform: scale(1.01,.97) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-account-circle .head, .mi-account-circle .shoulders { animation: none !important }
+    @media (prefers-reduced-motion: no-preference) {
+      #account-circle .head.start, svg#account-circle:hover .head.replay {
+        animation: account-nod .8s ease-in-out
+      }
+      #account-circle .shoulders.start, svg#account-circle:hover .shoulders.replay {
+        animation: account-shrug .8s ease-in-out
+      }
+      svg#account-circle:hover .start { animation-duration: 0s }
     }
   </style>
-  <g fill="#071ED4">
-    <circle cx="12" cy="12" r="10"/>
-  </g>
-  <g fill="#00EFDB">
-    <g class="head">
-      <circle cx="12" cy="9.5" r="3.5"/>
+  <defs>
+    <clipPath id="account-disc"><circle cx="12" cy="12" r="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#account-disc)" fill="#3399ff">
+    <path fill="#cdeaff" d="M2 2h20v20H2z"/>
+    <g class="head replay">
+      <circle class="head start" cx="12" cy="9" r="4"/>
     </g>
-    <g class="shoulders">
-      <path d="M6.24 16.82 C9.64 14.26 14.36 14.26 17.76 16.82 Q18.2 17.16 17.82 17.56 A8.16 8.16 0 0 1 6.18 17.56 Q5.8 17.16 6.24 16.82Z"/>
+    <g class="shoulders replay">
+      <path class="shoulders start" d="M4.5 23v-3.5C4.5 16.1 8 14 12 14s7.5 2.1 7.5 5.5V23Z"/>
     </g>
   </g>
 </svg>
