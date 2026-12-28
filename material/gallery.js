@@ -152,6 +152,7 @@ const gallery = {
   "mi_keyboard_double_arrow_right": [1, "keyboard_double_arrow_right"],
   "mi_language": [3, "language"],
   "mi_last_page": [1, "last_page"],
+  "mi_library_music": [4, "library_music", "my_library_music"],
   "mi_local_florist": [7, "local_florist"],
   "mi_loop": [4, "loop"],
   "mi_map": [7, "map"],
