@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sync" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <title>Sync</title>
+  <style>
+    svg.mi_sync .mi-sync-turn { transform-origin: 12px 12px }
+    svg.mi_sync .mi-sync-tip { transform-origin: 10.95px 4.95px }
+    svg.mi_sync .mi-sync-turn.mi-sync-load,
+    svg.mi_sync:hover .mi-sync-turn.mi-sync-replay {
+      animation: mi-sync-exchange .8s ease-in-out;
+    }
+    svg.mi_sync .mi-sync-tip.mi-sync-load,
+    svg.mi_sync:hover .mi-sync-tip.mi-sync-replay {
+      animation: mi-sync-spring .8s ease-in-out;
+    }
+    svg.mi_sync .mi-sync-second .mi-sync-load,
+    svg.mi_sync:hover .mi-sync-second .mi-sync-replay {
+      animation-duration: .755s;
+      animation-delay: .045s;
+    }
+    @keyframes mi-sync-exchange {
+      0% { transform: rotate(0deg) scale(1) }
+      12% {
+        transform: rotate(7deg) scale(1.03,.92);
+        animation-timing-function: cubic-bezier(.44,0,.26,1);
+      }
+      72% { transform: rotate(-188deg) scale(.965,1.014) }
+      87% { transform: rotate(-177.5deg) scale(1.016,.975) }
+      100% { transform: rotate(-180deg) scale(1) }
+    }
+    @keyframes mi-sync-spring {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(.83,1.055) }
+      34% { transform: scale(1.15,.89) }
+      65% { transform: scale(1.06,.95) }
+      76% { transform: scale(.81,1.055) }
+      87% { transform: scale(1.09,.945) }
+      94% { transform: scale(.97,1.018) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_sync .mi-sync-load,
+      svg.mi_sync:hover .mi-sync-replay { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi-sync-turn mi-sync-load">
+      <g class="mi-sync-turn mi-sync-replay">
+        <path stroke="#26CE9B" stroke-width="3.52" d="M19.55 15.18C20.08 14.22 20.32 13.15 20.32 12C20.32 7.92 17.02 4.95 12.63 4.95H10.95"/>
+        <g class="mi-sync-tip mi-sync-load">
+          <g class="mi-sync-tip mi-sync-replay">
+            <path stroke="#08B67F" stroke-width="2.58" d="M11.38 2.76 8.8 4.95 11.38 7.14"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="mi-sync-second" transform="rotate(180 12 12)">
+      <g class="mi-sync-turn mi-sync-load">
+        <g class="mi-sync-turn mi-sync-replay">
+          <path stroke="#26CE9B" stroke-width="3.52" d="M19.55 15.18C20.08 14.22 20.32 13.15 20.32 12C20.32 7.92 17.02 4.95 12.63 4.95H10.95"/>
+          <g class="mi-sync-tip mi-sync-load">
+            <g class="mi-sync-tip mi-sync-replay">
+              <path stroke="#08B67F" stroke-width="2.58" d="M11.38 2.76 8.8 4.95 11.38 7.14"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
