@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gpp_bad" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_gpp_bad .shield {
+        transform-origin: 12px 12px;
+        animation: mi_gpp_bad_reject .8s ease-in-out;
+      }
+      svg.mi_gpp_bad .down,
+      svg.mi_gpp_bad .up {
+        transform-origin: 12px 11.45px;
+        animation: mi_gpp_bad_cross .8s ease-in-out;
+      }
+      svg.mi_gpp_bad .down {
+        --fold: translateY(-1.15px) rotate(-43deg) scale(.72);
+        --snap: translate(.4px, .25px) rotate(8deg) scale(1.14);
+        --trail: translateX(-.35px) rotate(-5deg) scale(.94);
+      }
+      svg.mi_gpp_bad .up {
+        --fold: translateY(1.15px) rotate(43deg) scale(.72);
+        --snap: translate(-.4px, -.25px) rotate(-8deg) scale(1.14);
+        --trail: translateX(.35px) rotate(5deg) scale(.94);
+        animation-delay: .055s;
+        animation-duration: .745s;
+      }
+      svg.mi_gpp_bad:hover .shield { animation-name: mi_gpp_bad_replay_reject; }
+      svg.mi_gpp_bad:hover .down,
+      svg.mi_gpp_bad:hover .up { animation-name: mi_gpp_bad_replay_cross; }
+    }
+    @keyframes mi_gpp_bad_reject {
+      0%, 100% { transform: none; }
+      15% { transform: translateY(.62px) scale(1.065, .88); }
+      29% { transform: translate(-1.28px, -.22px) rotate(-8deg) scale(.97, 1.045); }
+      43% { transform: translateX(1.2px) rotate(7deg) scale(1.02, .97); }
+      56% { transform: translateX(-.75px) rotate(-4deg) scale(.99, 1.025); }
+      69% { transform: translateX(.43px) rotate(2.5deg); }
+      83% { transform: translateX(-.15px) rotate(-.9deg); }
+    }
+    @keyframes mi_gpp_bad_replay_reject {
+      0%, 100% { transform: none; }
+      15% { transform: translateY(.62px) scale(1.065, .88); }
+      29% { transform: translate(-1.28px, -.22px) rotate(-8deg) scale(.97, 1.045); }
+      43% { transform: translateX(1.2px) rotate(7deg) scale(1.02, .97); }
+      56% { transform: translateX(-.75px) rotate(-4deg) scale(.99, 1.025); }
+      69% { transform: translateX(.43px) rotate(2.5deg); }
+      83% { transform: translateX(-.15px) rotate(-.9deg); }
+    }
+    @keyframes mi_gpp_bad_cross {
+      0%, 100% { transform: none; }
+      13% { transform: var(--fold); }
+      29% { transform: var(--snap); }
+      45% { transform: var(--trail); }
+      62% { transform: scale(1.075); }
+      79% { transform: scale(.978); }
+    }
+    @keyframes mi_gpp_bad_replay_cross {
+      0%, 100% { transform: none; }
+      13% { transform: var(--fold); }
+      29% { transform: var(--snap); }
+      45% { transform: var(--trail); }
+      62% { transform: scale(1.075); }
+      79% { transform: scale(.978); }
+    }
+  </style>
+  <g class="shield">
+    <path fill="#059F74" d="M4.15 14.7H19.85C18.4 18.36 14.64 22.25 12 22.25S5.6 18.36 4.15 14.7Z"/>
+    <path fill="#22CA91" d="M12 1.75C12.49 1.75 12.93 1.84 13.42 2.02L18.1 3.71C19.61 4.26 20.5 5.52 20.5 7.03V11.26C20.5 12.52 20.28 13.73 19.85 14.7C18.56 17.6 14.49 21.35 12 21.35S5.44 17.6 4.15 14.7C3.72 13.73 3.5 12.52 3.5 11.26V7.03C3.5 5.52 4.39 4.26 5.9 3.71L10.58 2.02C11.07 1.84 11.51 1.75 12 1.75Z"/>
+    <g fill="none" stroke="#fff" stroke-width="2.35" stroke-linecap="round">
+      <g class="down">
+        <path d="M9.1 8.55L14.9 14.35"/>
+      </g>
+      <g class="up">
+        <path d="M14.9 8.55L9.1 14.35"/>
+      </g>
+    </g>
+  </g>
+</svg>
