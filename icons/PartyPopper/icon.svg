@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="party-popper" width="128" height="128" viewBox="0 0 24 24" fill="#5210ad" role="img" aria-label="Party popper">
+  <style>
+    .party-popper .pp-cone { --motion: pp-kick; transform-origin: 0px 12px }
+    .party-popper .pp-ribbon { --motion: pp-unfurl; transform-origin: 12px 12px }
+    .party-popper .pp-top { --motion: pp-rise; transform-origin: 12px 12px }
+    .party-popper .pp-side { --motion: pp-fly; transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .party-popper .pp-load, svg.party-popper:hover .pp-replay {
+        animation: var(--motion) .8s ease-in-out 1;
+      }
+    }
+    @keyframes pp-kick {
+      0%, 84%, 100% { transform: none }
+      18% { transform: scale(1.09,.8) }
+      30% { transform: scale(.94,1.1) }
+      43% { transform: translateY(.8px) scale(1.04,.94) }
+      62% { transform: scale(.99,1.02) }
+    }
+    @keyframes pp-unfurl {
+      0%, 100% { transform: none }
+      21%, 28% { transform: rotate(-22deg) scale(0) }
+      52% { transform: rotate(3deg) scale(1.12) }
+      72% { transform: rotate(-4deg) scale(.94) }
+      87% { transform: rotate(1deg) scale(1.02) }
+    }
+    @keyframes pp-rise {
+      0%, 100% { transform: none }
+      20%, 32% { transform: scale(0) }
+      57% { transform: rotate(-9deg) scale(1.15) }
+      80% { transform: rotate(3deg) scale(.96) }
+    }
+    @keyframes pp-fly {
+      0%, 100% { transform: none }
+      22%, 36% { transform: scale(0) }
+      65% { transform: rotate(8deg) scale(1.14) }
+      84% { transform: rotate(-2deg) scale(.97) }
+    }
+  </style>
+  <g transform="translate(12 12) rotate(45)">
+    <g class="pp-cone pp-replay">
+      <g class="pp-cone pp-load">
+        <path fill="#9046fa" d="M-7.9 1.75Q-9.9-2.55 0-2.55T7.9 1.75L1.65 13Q0 15.7-1.65 13Z"/>
+        <ellipse rx="7.25" ry="2.55"/>
+        <path d="M-4.3 4.65Q0 6.85 4.3 4.65" fill="none" stroke="#5210ad" stroke-width="2.15" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g class="pp-ribbon pp-replay">
+    <g class="pp-ribbon pp-load">
+      <path d="M14.35 8.5C17 8.65 17.35 7.5 16.85 5.95S17.55 3.25 20.6 3.5" fill="none" stroke="#9046fa" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="pp-top pp-replay">
+    <circle class="pp-top pp-load" cx="11.4" cy="3.8" r="1.6"/>
+  </g>
+  <g class="pp-side pp-replay">
+    <circle class="pp-side pp-load" cx="20.1" cy="10.3" r="1.65"/>
+  </g>
+</svg>
