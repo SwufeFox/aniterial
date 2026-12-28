@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_playlist_add_check" width="128" height="128" viewBox="0 0 24 24" fill="none" role="img" aria-label="Added to playlist">
+  <style>
+    svg.mi_playlist_add_check .first  { --playlist-motion: playlistAddFirst;  --playlist-pivot: 3.25px 5.6px }
+    svg.mi_playlist_add_check .second { --playlist-motion: playlistAddSecond; --playlist-pivot: 3.25px 10.8px }
+    svg.mi_playlist_add_check .third  { --playlist-motion: playlistAddThird;  --playlist-pivot: 3.25px 16px }
+    svg.mi_playlist_add_check .tick   { --playlist-motion: playlistAddTick;   --playlist-pivot: 16.2px 18.6px }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_playlist_add_check .play,
+      svg.mi_playlist_add_check:hover .replay {
+        transform-box: view-box;
+        transform-origin: var(--playlist-pivot);
+        animation: var(--playlist-motion) .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+    }
+
+    @keyframes playlistAddFirst {
+      0%      { stroke-dashoffset: 11.9; transform: scale(.85,1.12) }
+      24%     { stroke-dashoffset: 0; transform: scale(1.075,.89) }
+      36%     { transform: scale(.96,1.05) }
+      46%     { transform: scale(1.015,.985) }
+      56%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes playlistAddSecond {
+      0%,10%  { stroke-dashoffset: 11.9; transform: scale(.85,1.12) }
+      34%     { stroke-dashoffset: 0; transform: scale(1.075,.89) }
+      46%     { transform: scale(.96,1.05) }
+      56%     { transform: scale(1.015,.985) }
+      66%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes playlistAddThird {
+      0%,20%  { stroke-dashoffset: 5.9; transform: scale(.85,1.12) }
+      41%     { stroke-dashoffset: 0; transform: scale(1.105,.87) }
+      52%     { transform: scale(.94,1.07) }
+      63%     { transform: scale(1.025,.98) }
+      73%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes playlistAddTick {
+      0%,37% {
+        opacity: 0;
+        stroke-dashoffset: 11;
+        transform: translate(1px,.5px) rotate(30deg) scale(.55,.7);
+      }
+      44% {
+        opacity: 1;
+        stroke-dashoffset: 10.8;
+        transform: translate(.5px,.2px) rotate(23deg) scale(.85,.93);
+      }
+      54% {
+        stroke-dashoffset: 7.4;
+        transform: translate(0,.55px) rotate(12deg) scale(1.06,.86);
+      }
+      70% {
+        stroke-dashoffset: 0;
+        transform: translate(0,-.2px) rotate(-7deg) scale(.97,1.08);
+      }
+      81% { transform: translate(0,.1px) rotate(3deg) scale(1.02,.95) }
+      91% { transform: translate(0,-.05px) rotate(-1.5deg) scale(.99,1.02) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: translate(0,0) rotate(0deg) scale(1) }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g stroke="#22CA91" stroke-width="3.1" stroke-linecap="round">
+    <g class="first play">
+      <g class="replay">
+        <path d="M3.25 5.6H14.75" stroke-dasharray="12 12"/>
+      </g>
+    </g>
+    <g class="second play">
+      <g class="replay">
+        <path d="M3.25 10.8H14.75" stroke-dasharray="12 12"/>
+      </g>
+    </g>
+    <g class="third play">
+      <g class="replay">
+        <path d="M3.25 16H9" stroke-dasharray="6 6"/>
+      </g>
+    </g>
+  </g>
+  <g class="tick play" stroke="#05775F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g class="replay">
+      <path d="M13.65 16.05 16.2 18.6 20.9 13.4" stroke-dasharray="11 11"/>
+    </g>
+  </g>
+</svg>
