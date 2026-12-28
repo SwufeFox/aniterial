@@ -16,6 +16,4 @@ prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和
 
 ## Material Icons 全量任务
 
-运行 ./run-material.sh 从 material/catalog.csv 继续。每轮最多 100 项，最多 3 个独立 Codex 子代理并行。每个子代理执行 MATERIAL.md 中的两轮生图和手绘流程，会消耗生图及 Codex 额度。通过检查后将作品和映射一起提交。首批图标用原有目录，新增目录以 mi_ 为前缀以避免大小写冲突。
-
-通过 uu-touch .work/pause 暂停新任务，已开始的任务仍会收尾。恢复时用 trash .work/pause 并重新运行脚本。遇到失败会停止派发，详见 .work/material.log 以及对应的 .work/mi_名称.log。线上 version.json 的 materialNames 表示已覆盖官方名称数，icons 表示所有作品数。
+依照 GOAL.md 和 WORK.md，由当前会话逐图派发独立子代理。material/redo.txt 列出待返工的官方名称及其 Jelly 示例。refs/目录/jelly.txt 记录已审核作品使用的示例。新版 refs 中 official.png 只用于核对含义，source.png 和 layers.png 来自彩色 Jelly 原图。旧的黑白字形生产队列已经停用。线上 version.json 的 materialNames 表示已覆盖官方名称数，icons 表示所有作品数。
