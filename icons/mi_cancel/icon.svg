@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cancel" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Cancel">
+  <style>
+    svg.mi_cancel g {
+      transform-box: view-box;
+      transform-origin: 12px 11.6px;
+    }
+    svg.mi_cancel .button { --motion: mi_cancel_reject; }
+    svg.mi_cancel .button, svg.mi_cancel .button > .replay { transform-origin: 12px 12px; }
+    svg.mi_cancel .face { --motion: mi_cancel_press; }
+    svg.mi_cancel .down { --motion: mi_cancel_down; }
+    svg.mi_cancel .up { --motion: mi_cancel_up; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_cancel .start, svg.mi_cancel:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.38,0,.3,1) 1;
+      }
+      svg.mi_cancel:hover .start { transform: none !important; }
+    }
+
+    @keyframes mi_cancel_reject {
+      0%, 100% { transform: none; }
+      14% { transform: translate(0,1.1px) scale(1.065,.87); }
+      28% { transform: translate(-1.25px,-.28px) scale(.95,1.05); }
+      42% { transform: translate(1.34px,.12px) scale(.966,1.015); }
+      55% { transform: translate(-1.01px,-.06px) scale(.99,1.012); }
+      67% { transform: translate(.64px,.1px) scale(1.025,.98); }
+      78% { transform: translate(-.34px,0) scale(.992,1.014); }
+      89% { transform: translate(.12px,0) scale(1.005,.995); }
+    }
+    @keyframes mi_cancel_press {
+      0%, 100% { transform: none; }
+      14% { transform: translateY(.75px); }
+      30% { transform: translateY(-.17px); }
+      45% { transform: translateY(.26px); }
+      60% { transform: translateY(-.14px); }
+      76% { transform: translateY(.08px); }
+    }
+    @keyframes mi_cancel_down {
+      0%, 100% { transform: none; }
+      14% { transform: rotate(-22deg) scale(.65); }
+      27% { transform: translateX(-.48px) rotate(-11deg) scale(1.14); }
+      43% { transform: translateX(.57px) rotate(10deg) scale(.96); }
+      55% { transform: translateX(-.4px) rotate(-8deg) scale(1.04); }
+      69% { transform: translateX(.25px) rotate(5deg) scale(.98); }
+      81% { transform: rotate(-2.5deg); }
+      91% { transform: rotate(1deg); }
+    }
+    @keyframes mi_cancel_up {
+      0%, 4%, 100% { transform: none; }
+      19% { transform: rotate(22deg) scale(.58); }
+      32% { transform: translateX(-.5px) rotate(-14deg) scale(1.16); }
+      46% { transform: translateX(.6px) rotate(12deg) scale(.95); }
+      59% { transform: translateX(-.43px) rotate(-8deg) scale(1.045); }
+      72% { transform: translateX(.2px) rotate(5deg) scale(.98); }
+      84% { transform: rotate(-3deg); }
+      93% { transform: rotate(1deg); }
+    }
+  </style>
+  <g class="button start">
+    <g class="replay">
+      <ellipse cx="12" cy="12.4" rx="10.1" ry="9.7" fill="#D91B4B"/>
+      <g class="face start">
+        <g class="replay">
+          <ellipse cx="12" cy="11.6" rx="10.1" ry="9.7" fill="#FF4769"/>
+          <g fill="none" stroke="#FFF" stroke-linecap="round" stroke-width="2.55">
+            <g class="down start">
+              <g class="replay">
+                <path d="M8.35 7.95 15.65 15.25"/>
+              </g>
+            </g>
+            <g class="up start">
+              <g class="replay">
+                <path d="M8.35 15.25 15.65 7.95"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
