@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_arrow_downward" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_arrow_downward .down-shaft {
+      transform-origin: 12px 19.75px;
+    }
+    svg.mi_arrow_downward .down-tip {
+      transform-origin: 12px 22.2px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_arrow_downward .down-shaft.down-load,
+      svg.mi_arrow_downward:hover .down-shaft.down-replay {
+        animation: mi_arrow_downward_follow .8s cubic-bezier(.35,0,.25,1) both;
+      }
+      svg.mi_arrow_downward .down-tip.down-load,
+      svg.mi_arrow_downward:hover .down-tip.down-replay {
+        animation: mi_arrow_downward_drop .8s cubic-bezier(.35,0,.25,1) both;
+      }
+      svg.mi_arrow_downward:hover .down-load {
+        transform: none !important;
+      }
+    }
+    @keyframes mi_arrow_downward_drop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      18% {
+        transform: translateY(-3.45px) scale(1.07,.9);
+        animation-timing-function: cubic-bezier(.55,0,.86,.48);
+      }
+      33% { transform: translateY(.92px) scale(.89,1.12); }
+      42% { transform: translateY(1px) scale(1.14,.7); }
+      59% { transform: translateY(-1.35px) scale(.94,1.085); }
+      74% { transform: translateY(.4px) scale(1.045,.94); }
+      87% { transform: translateY(-.18px) scale(.985,1.02); }
+    }
+    @keyframes mi_arrow_downward_follow {
+      0%, 6%, 100% { transform: translateY(0) scale(1); }
+      23% { transform: translateY(-3.2px) scale(1.08,.86); }
+      38% { transform: translateY(.7px) scale(.92,1.05); }
+      48% { transform: translateY(.95px) scale(1.16,.7); }
+      64% { transform: translateY(-.9px) scale(.96,1); }
+      79% { transform: translateY(.33px) scale(1.035,.952); }
+      91% { transform: translateY(-.1px) scale(.99,1.012); }
+    }
+  </style>
+  <g class="down-shaft down-replay">
+    <g class="down-shaft down-load">
+      <rect x="9.75" y="1.75" width="4.5" height="18" rx="2.25" fill="#46B2FF"/>
+    </g>
+  </g>
+  <g class="down-tip down-replay">
+    <g class="down-tip down-load">
+      <path d="M4.65 12.7 12 20.05 19.35 12.7" fill="none" stroke="#1994FC" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
