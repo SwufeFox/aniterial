@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hourglass_empty" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D" fill-rule="evenodd">
+  <title>Empty hourglass</title>
+  <style>
+    svg.mi_hourglass_empty .rock { --mi-he-motion: mi-he-rock; }
+    svg.mi_hourglass_empty .upper { --mi-he-motion: mi-he-upper; }
+    svg.mi_hourglass_empty .lower { --mi-he-motion: mi-he-lower; }
+    svg.mi_hourglass_empty .load, svg.mi_hourglass_empty .replay {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_hourglass_empty .load, svg.mi_hourglass_empty:hover .replay {
+        animation: var(--mi-he-motion) 800ms cubic-bezier(.38,0,.27,1) 1;
+      }
+      svg.mi_hourglass_empty:hover .load { transform: none !important; }
+    }
+    @keyframes mi-he-rock {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      14% { transform: rotate(-9deg) scale(1.035,.94); }
+      38% { transform: rotate(39deg) scale(.96,.92); }
+      62% { transform: rotate(-13deg) scale(1.03,.965); }
+      80% { transform: rotate(4deg) scale(.99,1.015); }
+      93% { transform: rotate(-1deg) scale(1.005,.995); }
+    }
+    @keyframes mi-he-upper {
+      0%, 7%, 100% { transform: rotate(0deg) scale(1); }
+      20% { transform: rotate(-8deg) scale(1.12,.84); }
+      33% { transform: rotate(-4deg) scale(.93,1.05); }
+      45% { transform: rotate(8deg) scale(1.035,.97); }
+      57% { transform: rotate(5deg) scale(.94,1.045); }
+      68% { transform: rotate(-5deg) scale(1.07,.925); }
+      85% { transform: rotate(2deg) scale(.98,1.025); }
+    }
+    @keyframes mi-he-lower {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      10% { transform: rotate(-4deg) scale(1.08,.9); }
+      31% { transform: rotate(5deg) scale(.97,1.045); }
+      49% { transform: rotate(-7deg) scale(1.07,.93); }
+      60% { transform: rotate(-2deg) scale(.95,1.04); }
+      76% { transform: rotate(3deg) scale(1.04,.96); }
+      89% { transform: rotate(-1deg) scale(.99,1.01); }
+    }
+  </style>
+  <g class="load rock">
+    <g class="replay">
+      <g class="load upper">
+        <g class="replay">
+          <path d="M7.8 1.9H16.2C17.87 1.9 19.05 3.08 19.05 4.75V6.05
+            C19.05 8.38 17.43 9.76 15.36 11.34
+            C14.98 11.63 14.9 11.78 14.9 12
+            C14.9 12.46 13.45 12.5 12 12.5
+            C10.55 12.5 9.1 12.46 9.1 12
+            C9.1 11.78 9.02 11.63 8.64 11.34
+            C6.57 9.76 4.95 8.38 4.95 6.05V4.75
+            C4.95 3.08 6.13 1.9 7.8 1.9Z
+            M8.53 4H15.47Q17 4 17 5.53V6.08
+            C17 7.58 15.76 8.55 12.74 10.94
+            Q12 11.54 11.26 10.94
+            C8.24 8.55 7 7.58 7 6.08V5.53Q7 4 8.53 4Z"/>
+        </g>
+      </g>
+      <g class="load lower">
+        <g class="replay">
+          <path d="M7.8 22.1H16.2C17.87 22.1 19.05 20.92 19.05 19.25V17.95
+            C19.05 15.62 17.43 14.24 15.36 12.66
+            C14.98 12.37 14.9 12.22 14.9 12
+            C14.9 11.54 13.45 11.5 12 11.5
+            C10.55 11.5 9.1 11.54 9.1 12
+            C9.1 12.22 9.02 12.37 8.64 12.66
+            C6.57 14.24 4.95 15.62 4.95 17.95V19.25
+            C4.95 20.92 6.13 22.1 7.8 22.1Z
+            M8.53 20H15.47Q17 20 17 18.47V17.92
+            C17 16.42 15.76 15.45 12.74 13.06
+            Q12 12.46 11.26 13.06
+            C8.24 15.45 7 16.42 7 17.92V18.47Q7 20 8.53 20Z"/>
+          <path fill="#F14C0C" d="M5.14 20.33Q6.03 21.43 7.8 21.43H16.2
+            Q17.97 21.43 18.86 20.33C18.46 21.44 17.48 22.1 16.2 22.1
+            H7.8C6.52 22.1 5.54 21.44 5.14 20.33Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

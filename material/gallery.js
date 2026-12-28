@@ -243,5 +243,6 @@ const gallery = {
   "mi_history_toggle_off": [1, "history_toggle_off"],
   "mi_watch_later": [1, "watch_later"],
   "mi_update": [1, "update"],
-  "mi_restore_page": [2, "restore_page"]
+  "mi_restore_page": [2, "restore_page"],
+  "mi_hourglass_empty": [1, "hourglass_empty"]
 }
