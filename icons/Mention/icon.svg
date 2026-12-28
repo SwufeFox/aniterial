@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mention" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mention">
+  <style>
+    #mention .sweep { transform-origin: 12px 12px }
+    #mention .letter { transform-origin: 11.6px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      #mention .intro.sweep, #mention:hover .again.sweep {
+        animation: mention-wrap .8s ease-in-out;
+      }
+      #mention .intro.letter, #mention:hover .again.letter {
+        animation: mention-pop .8s ease-in-out;
+      }
+    }
+    @keyframes mention-wrap {
+      0%, 100% { transform: rotate(0) scale(1) }
+      18% { transform: rotate(-12deg) scale(1.035,.91) }
+      55% { transform: rotate(8deg) scale(.98,1.045) }
+      78% { transform: rotate(-2deg) scale(1.01,.99) }
+    }
+    @keyframes mention-pop {
+      0%, 21%, 100% { transform: scale(1) }
+      39% { transform: scale(1.04,.79) }
+      62% { transform: scale(1.07,1.16) }
+      82% { transform: scale(.98,.95) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="2.8" stroke-linecap="round">
+    <g class="intro sweep">
+      <g class="again sweep" stroke="#f61056">
+        <path d="M16.1 20.09A9.07 9.07 0 1 1 21.07 12Q21.07 15.85 17.8 15.85"/>
+      </g>
+    </g>
+    <g class="intro letter">
+      <g class="again letter" stroke="#ff6479">
+        <circle cx="11.6" cy="12" r="3.85"/>
+        <path d="M15.7 8.15V13.6Q15.7 15.85 17.8 15.85"/>
+      </g>
+    </g>
+  </g>
+</svg>
