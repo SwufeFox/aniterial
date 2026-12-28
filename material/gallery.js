@@ -341,5 +341,6 @@ const gallery = {
   "mi_mark_email_unread": [3, "mark_email_unread"],
   "mi_markunread": [3, "markunread"],
   "mi_markunread_mailbox": [3, "markunread_mailbox"],
-  "mi_outgoing_mail": [3, "outgoing_mail"]
+  "mi_outgoing_mail": [3, "outgoing_mail"],
+  "mi_attach_email": [3, "attach_email"]
 }
