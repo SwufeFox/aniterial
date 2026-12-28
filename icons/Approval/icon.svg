@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="approval" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Approval">
+  <style>
+    #approval .shield { transform-origin: 12px 12px }
+    #approval .tick { transform-origin: 11px 15px }
+    #approval .glint { transform-origin: 20px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      #approval .load, svg#approval:hover .replay {
+        animation: var(--motion) .8s ease-in-out both;
+      }
+      #approval .shield { --motion: approval-press }
+      #approval .tick { --motion: approval-sign }
+      #approval .glint { --motion: approval-flash }
+    }
+    @keyframes approval-press {
+      0%, 76%, 100% { transform: scale(1) }
+      15% { transform: translateY(.65px) scale(1.07,.88) }
+      33% { transform: translateY(-.24px) scale(.96,1.07) }
+      48% { transform: scale(1.025,.98) }
+      61% { transform: scale(.99,1.012) }
+    }
+    @keyframes approval-sign {
+      0%, 16% { stroke-dashoffset: 16; opacity: 0; transform: scale(.86) }
+      20% { opacity: 1 }
+      34% { stroke-dashoffset: 11.75; transform: scale(.95) }
+      56% { stroke-dashoffset: 0; transform: scale(1.13) }
+      72% { transform: scale(.97) }
+      88%, 100% { stroke-dashoffset: 0; opacity: 1; transform: scale(1) }
+    }
+    @keyframes approval-flash {
+      0%, 49% { fill-opacity: 0; transform: rotate(-32deg) scale(0) }
+      67% { fill-opacity: 1; transform: rotate(0deg) scale(1.12) }
+      79% { fill-opacity: 1; transform: rotate(12deg) scale(.91) }
+      96% { fill-opacity: 0; transform: rotate(38deg) scale(0) }
+      100% { fill-opacity: 0; transform: none }
+    }
+  </style>
+  <g class="shield load">
+    <g class="shield replay">
+      <g fill="#19D6A1">
+        <path d="M12 1.5Q12.55 1.5 13.1 1.69L19 3.7Q21.25 4.47 21.25 7V11.5C21.25 17.15 14.84 22.5 12 22.5S2.75 17.15 2.75 11.5V7Q2.75 4.47 5 3.7L10.9 1.69Q11.45 1.5 12 1.5Z"/>
+        <path fill="#00AF83" d="M12 1.5Q12.55 1.5 13.1 1.69L19 3.7Q21.25 4.47 21.25 7V11.5C21.25 17.15 14.84 22.5 12 22.5Z"/>
+      </g>
+      <g class="tick load" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="16">
+        <g class="tick replay">
+          <path d="M8 12L11 15L16.5 9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="glint load" fill-opacity="0">
+    <path class="glint replay" fill="#FFCA43" d="M19.64 1.3Q20 .38 20.36 1.3Q20.98 3.02 22.7 3.64Q23.62 4 22.7 4.36Q20.98 4.98 20.36 6.7Q20 7.62 19.64 6.7Q19.02 4.98 17.3 4.36Q16.38 4 17.3 3.64Q19.02 3.02 19.64 1.3Z"/>
+  </g>
+</svg>
