@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_task">
+  <style>
+    svg.mi_task .task-page, svg.mi_task .task-page > g { transform-origin: 12px 12px }
+    svg.mi_task .task-fold, svg.mi_task .task-fold > g { transform-origin: 17.6px 4.4px }
+    svg.mi_task .task-check, svg.mi_task .task-check > g { transform-origin: 11px 15.9px }
+    svg.mi_task .task-page, svg.mi_task:hover .task-page > g {
+      animation: mi_task_page 0.8s cubic-bezier(.35,0,.2,1) both;
+    }
+    svg.mi_task .task-fold, svg.mi_task:hover .task-fold > g {
+      animation: mi_task_fold 0.8s cubic-bezier(.35,0,.22,1) both;
+    }
+    svg.mi_task .task-check, svg.mi_task:hover .task-check > g {
+      animation: mi_task_confirm 0.8s cubic-bezier(.3,0,.18,1) both;
+    }
+    svg.mi_task .task-ink, svg.mi_task:hover .task-ink > g {
+      animation: mi_task_write 0.8s linear both;
+    }
+    svg.mi_task:hover .task-page, svg.mi_task:hover .task-fold,
+    svg.mi_task:hover .task-check, svg.mi_task:hover .task-ink {
+      animation-duration: 0s;
+    }
+    @keyframes mi_task_page {
+      0%, 100% { transform: none }
+      12% { transform: translate(-.22px,-.2px) rotate(-2deg) scale(.98,1.012) }
+      29% { transform: translate(-.32px,.7px) rotate(-3.5deg) scale(1.075,.9) }
+      51% { transform: translate(.32px,-.36px) rotate(2.6deg) scale(.965,1.033) }
+      67% { transform: translate(-.08px,.25px) rotate(-1.4deg) scale(1.035,.956) }
+      83% { transform: translate(0,-.1px) rotate(.5deg) scale(.99,1.012) }
+    }
+    @keyframes mi_task_write {
+      0%, 7% { opacity: 0; stroke-dashoffset: 102 }
+      12% { opacity: 1; stroke-dashoffset: 98 }
+      26% { stroke-dashoffset: 67 }
+      30% { stroke-dashoffset: 64 }
+      46% { stroke-dashoffset: 6 }
+      51%, 100% { opacity: 1; stroke-dashoffset: 0 }
+    }
+    @keyframes mi_task_confirm {
+      0%, 100% { transform: none }
+      29% { transform: scale(1.05,.9) }
+      51% { transform: rotate(-4deg) scale(1.16,1.21) }
+      65% { transform: rotate(2deg) scale(.94,.91) }
+      79% { transform: rotate(-1deg) scale(1.035,1.04) }
+      93% { transform: scale(.994,.99) }
+    }
+    @keyframes mi_task_fold {
+      0%, 15%, 100% { transform: rotate(45deg) scaleY(1) rotate(-45deg) }
+      34% { transform: rotate(45deg) scaleY(1.12) rotate(-45deg) }
+      55% { transform: rotate(45deg) scaleY(.53) rotate(-45deg) }
+      71% { transform: rotate(45deg) scaleY(1.17) rotate(-45deg) }
+      85% { transform: rotate(45deg) scaleY(.93) rotate(-45deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_task g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_task_sheet">
+      <path d="M8.6 1.75H13.12C14.45 1.75 15.46 2.16 16.4 3.1L18.9 5.6C19.84 6.54 20.25 7.55 20.25 8.88V17.4C20.25 20.53 18.53 22.25 15.4 22.25H8.6C5.47 22.25 3.75 20.53 3.75 17.4V6.6C3.75 3.47 5.47 1.75 8.6 1.75Z"/>
+    </clipPath>
+  </defs>
+  <g class="task-page">
+    <g>
+      <g clip-path="url(#mi_task_sheet)">
+        <rect width="24" height="24" fill="#339CFF"/>
+        <g class="task-fold">
+          <g>
+            <path fill="#A1D2FF" d="M13.5 -2V5.8C13.5 7.59 14.41 8.5 16.2 8.5H26V-2Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="task-check">
+        <g>
+          <g class="task-ink">
+            <g>
+              <path d="M8.6 13.55 10.95 15.9 15.4 11.45" fill="none" stroke="#FFF" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100 110"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
