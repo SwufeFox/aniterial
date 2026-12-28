@@ -135,6 +135,7 @@ const gallery = {
   "mi_headphones": [4, "headphones"],
   "mi_help": [1, "help"],
   "mi_info": [1, "info"],
+  "mi_keyboard_arrow_down": [1, "keyboard_arrow_down"],
   "mi_keyboard_arrow_left": [1, "keyboard_arrow_left"],
   "mi_keyboard_arrow_right": [1, "keyboard_arrow_right"],
   "mi_keyboard_arrow_up": [1, "keyboard_arrow_up"],

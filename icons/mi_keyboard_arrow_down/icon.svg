@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_arrow_down" width="128" height="128" viewBox="0 0 24 24">
+  <title>Keyboard arrow down</title>
+  <style>
+    svg.mi_keyboard_arrow_down g {
+      transform-box: view-box;
+      transform-origin: 12px 16px;
+    }
+    svg.mi_keyboard_arrow_down .press { --motion: mi-kad-press; }
+    svg.mi_keyboard_arrow_down .left { --motion: mi-kad-left; }
+    svg.mi_keyboard_arrow_down .right { --motion: mi-kad-right; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_keyboard_arrow_down .start,
+      svg.mi_keyboard_arrow_down:hover .replay {
+        animation: var(--motion) 0.8s cubic-bezier(.36, 0, .28, 1) 1;
+      }
+      svg.mi_keyboard_arrow_down:hover .start {
+        animation-duration: 0s;
+      }
+    }
+    @keyframes mi-kad-press {
+      0%, 100% { transform: translateY(0) scale(1); }
+      15% {
+        transform: translateY(-1.55px) scale(1.02, .94);
+        animation-timing-function: cubic-bezier(.54, 0, .86, .52);
+      }
+      34% { transform: translateY(3.95px) scale(.94, 1.08); }
+      43% { transform: translateY(4.4px) scale(1.018, .8); }
+      62% { transform: translateY(-.98px) scale(.98, 1.05); }
+      77% { transform: translateY(.45px) scale(1.012, .965); }
+      89% { transform: translateY(-.13px) scale(.995, 1.01); }
+    }
+    @keyframes mi-kad-left {
+      0%, 100% { transform: rotate(0deg); }
+      14% { transform: rotate(-4deg); }
+      32% { transform: rotate(11deg); }
+      44% { transform: rotate(-5deg); }
+      61% { transform: rotate(4.5deg); }
+      76% { transform: rotate(-2.2deg); }
+      89% { transform: rotate(.7deg); }
+    }
+    @keyframes mi-kad-right {
+      0%, 4%, 100% { transform: rotate(0deg); }
+      18% { transform: rotate(4.5deg); }
+      36% { transform: rotate(-12deg); }
+      48% { transform: rotate(5.6deg); }
+      65% { transform: rotate(-5deg); }
+      80% { transform: rotate(2.4deg); }
+      92% { transform: rotate(-.8deg); }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="press start" fill="none" stroke-width="4.7" stroke-linecap="round">
+    <g class="press replay">
+      <g class="left start">
+        <g class="left replay">
+          <path stroke="#339DFF" d="M4 8 12 16"/>
+        </g>
+      </g>
+      <g class="right start">
+        <g class="right replay">
+          <path stroke="#0088FF" d="M12 16 20 8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
