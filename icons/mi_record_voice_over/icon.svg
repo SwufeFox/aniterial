@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_record_voice_over" fill="#ff4668">
+  <style>
+    svg.mi_record_voice_over .rvo-bust {
+      --rvo-action: rvo-breathe;
+      transform-origin: 9.25px 21px;
+    }
+    svg.mi_record_voice_over .rvo-head {
+      --rvo-action: rvo-speak;
+      transform-origin: 9.25px 8.2px;
+    }
+    svg.mi_record_voice_over .rvo-near {
+      --rvo-action: rvo-voice;
+      transform-origin: 16.55px 8.2px;
+    }
+    svg.mi_record_voice_over .rvo-far {
+      --rvo-action: rvo-echo;
+      transform-origin: 20px 8.2px;
+    }
+    svg.mi_record_voice_over .rvo-play,
+    svg.mi_record_voice_over:hover .rvo-replay {
+      transform-box: view-box;
+      animation: var(--rvo-action) .8s cubic-bezier(.35,0,.25,1) 1;
+    }
+    @keyframes rvo-breathe {
+      0%, 100% { transform: scale(1); }
+      12% { transform: scale(1.045,.88); }
+      28% { transform: scale(.965,1.065); }
+      44% { transform: scale(1.025,.93); }
+      60% { transform: scale(.977,1.042); }
+      76% { transform: scale(1.013,.972); }
+      89% { transform: scale(.995,1.01); }
+    }
+    @keyframes rvo-speak {
+      0%, 100% { transform: translate(0,0) scale(1); }
+      12% { transform: translate(-.32px,.58px) scale(1.07,.89); }
+      26% { transform: translate(.46px,-.74px) scale(.925,1.115); }
+      42% { transform: translate(-.14px,.37px) scale(1.05,.93); }
+      56% { transform: translate(.29px,-.42px) scale(.96,1.064); }
+      72% { transform: translate(-.07px,.16px) scale(1.017,.972); }
+      86% { transform: translate(.04px,-.07px) scale(.99,1.012); }
+    }
+    @keyframes rvo-voice {
+      0%, 100% { transform: translateX(0) scale(1); opacity: 1; }
+      13% { transform: translateX(-.94px) scale(.57,.35); opacity: .24; }
+      30% { transform: translateX(.39px) scale(1.07,1.21); opacity: 1; }
+      46% { transform: translateX(-.66px) scale(.72,.56); opacity: .55; }
+      61% { transform: translateX(.25px) scale(1.035,1.14); opacity: 1; }
+      76% { transform: translateX(-.11px) scale(.97,.92); }
+      89% { transform: translateX(.04px) scale(1.01,1.035); }
+    }
+    @keyframes rvo-echo {
+      0%, 7%, 100% { transform: translateX(0) scale(1); opacity: 1; }
+      22% { transform: translateX(-.87px) scale(.67,.48); opacity: .15; }
+      42% { transform: translateX(.29px) scale(1.055,1.095); opacity: 1; }
+      56% { transform: translateX(-.58px) scale(.82,.64); opacity: .5; }
+      72% { transform: translateX(.22px) scale(1.04,1.075); opacity: 1; }
+      86% { transform: translateX(-.1px) scale(.98,.95); }
+      94% { transform: translateX(.03px) scale(1.01,1.015); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_record_voice_over .rvo-play,
+      svg.mi_record_voice_over:hover .rvo-replay { animation: none; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="rvo-bust rvo-play">
+    <g class="rvo-bust rvo-replay">
+      <path fill="#df1553" d="M1.65 18.76H16.85V19.15C16.85 20.26 16.06 21 14.92 21H3.58C2.44 21 1.65 20.26 1.65 19.15Z"/>
+      <path d="M1.65 18.76C1.65 16.04 4.97 13.75 9.25 13.75S16.85 16.04 16.85 18.76C16.85 19.55 15.85 19.89 14.67 19.89H3.83C2.65 19.89 1.65 19.55 1.65 18.76Z"/>
+    </g>
+  </g>
+  <g class="rvo-head rvo-play">
+    <g class="rvo-head rvo-replay">
+      <circle cx="9.25" cy="8.2" r="4.16"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#ff4668" stroke-width="2.4" stroke-linecap="round">
+    <g class="rvo-near rvo-play">
+      <g class="rvo-near rvo-replay">
+        <path d="M16.12 6.04C17.28 7.26 17.28 9.14 16.12 10.36"/>
+      </g>
+    </g>
+    <g class="rvo-far rvo-play">
+      <g class="rvo-far rvo-replay">
+        <path d="M19.05 3.36C21.96 6.12 21.96 10.28 19.05 13.04"/>
+      </g>
+    </g>
+  </g>
+</svg>
