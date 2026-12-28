@@ -235,5 +235,6 @@ const gallery = {
   "mi_archive": [2, "archive"],
   "mi_draw": [2, "draw"],
   "mi_unarchive": [2, "unarchive"],
-  "mi_delete_outline": [2, "delete_outline"]
+  "mi_delete_outline": [2, "delete_outline"],
+  "mi_delete_forever": [2, "delete_forever"]
 }

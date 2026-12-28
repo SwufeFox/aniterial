@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_delete_forever" viewBox="0 0 24 24" width="128" height="128" fill="#FF4269">
+  <style>
+    svg.mi_delete_forever .df-bin { transform-origin: 12px 22.25px; --df-motion: df-crush; }
+    svg.mi_delete_forever .df-lid { transform-origin: 12px 5.25px; --df-motion: df-slam; }
+    svg.mi_delete_forever .df-grip { transform-origin: 12px 3.85px; --df-motion: df-grip; }
+    svg.mi_delete_forever .df-cross { transform-origin: 12px 14.5px; --df-motion: df-stamp; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_delete_forever .df-once,
+      svg.mi_delete_forever:hover .df-replay {
+        animation: var(--df-motion) .8s cubic-bezier(.35,0,.2,1) both;
+      }
+      svg.mi_delete_forever:hover .df-once { transform: none !important; }
+    }
+
+    @keyframes df-slam {
+      0%, 100% { transform: translate(0,0) rotate(0deg); }
+      11% { transform: translate(0,.9px) rotate(1.5deg); }
+      32% { transform: translate(-.8px,-.46px) rotate(-14deg); animation-timing-function: cubic-bezier(.65,0,.91,.56); }
+      46% { transform: translate(0,1.4px) rotate(0deg); }
+      52% { transform: translate(0,3.35px) scale(1.065,.92); }
+      65% { transform: translate(.32px,-.62px) rotate(5deg); }
+      77% { transform: translate(-.14px,.85px) rotate(-2.5deg); }
+      88% { transform: translate(0,-.2px) rotate(.8deg); }
+    }
+    @keyframes df-crush {
+      0%, 100% { transform: scale(1); }
+      12% { transform: scale(1.04,.95); }
+      30% { transform: scale(1.06,.91); }
+      46% { transform: scale(1.015,.98); }
+      52% { transform: scale(1.13,.85); }
+      65% { transform: scale(.95,1.055); }
+      77% { transform: scale(1.035,.964); }
+      89% { transform: scale(.994,1.009); }
+    }
+    @keyframes df-stamp {
+      0%, 12%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+      34% { transform: translateY(-.62px) rotate(-10deg) scale(.76); }
+      48% { transform: translateY(.05px) rotate(-4deg) scale(.6); }
+      56% { transform: translateY(.88px) rotate(0deg) scale(1.21,1.06); }
+      70% { transform: translateY(-.42px) rotate(4deg) scale(.91,1.08); }
+      83% { transform: translateY(.19px) rotate(-2deg) scale(1.055,.97); }
+      93% { transform: translateY(-.05px) rotate(.5deg) scale(.99,1.01); }
+    }
+    @keyframes df-grip {
+      0%, 35%, 100% { transform: scale(1); }
+      48% { transform: scale(.96,1.16); }
+      55% { transform: scale(1.18,.5); }
+      69% { transform: scale(.97,1.08); }
+      79% { transform: scale(1.05,.87); }
+      90% { transform: scale(.99,1.035); }
+    }
+  </style>
+  <g class="df-bin df-replay">
+    <g class="df-bin df-once">
+      <path fill="#DE1451" d="M5.91 18.9H18.09L18.04 19.35C17.84 21.16 16.57 22.25 14.67 22.25H9.33C7.43 22.25 6.16 21.16 5.96 19.35Z"/>
+      <path d="M5.33 7.85H18.67Q19.27 7.85 19.2 8.47L18.08 19.02C17.91 20.52 16.43 21.23 14.84 21.23H9.16C7.57 21.23 6.09 20.52 5.92 19.02L4.8 8.47Q4.73 7.85 5.33 7.85Z"/>
+      <g class="df-cross df-replay">
+        <g class="df-cross df-once">
+          <path d="M9.47 11.97L14.53 17.03M14.53 11.97L9.47 17.03" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="df-lid df-replay">
+    <g class="df-lid df-once">
+      <g class="df-grip df-replay">
+        <g class="df-grip df-once">
+          <path fill="#DE1451" d="M8.65 4.3V3.95C8.65 2.66 9.54 1.75 10.85 1.75H13.15C14.46 1.75 15.35 2.66 15.35 3.95V4.3Z"/>
+        </g>
+      </g>
+      <rect x="3.7" y="3.75" width="16.6" height="3" rx="1.5"/>
+    </g>
+  </g>
+</svg>
