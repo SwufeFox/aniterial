@@ -1,49 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi-add-circle" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Add">
+<svg xmlns="http://www.w3.org/2000/svg" id="add_circle" width="128" height="128" viewBox="0 0 24 24">
   <style>
-    .mi-add-circle .disc, .mi-add-circle .stem {
-      transform-origin: 12px 12px;
-      animation: miAddPress 800ms ease-in-out;
+    #add_circle .badge, #add_circle .face, #add_circle .bar, #add_circle .stem {
+      transform-origin: 12px 11.4px;
+      animation: .8s cubic-bezier(.34,0,.32,1) 1;
     }
-    .mi-add-circle .stem { animation-name: miAddGrow }
-    svg.mi-add-circle:hover .disc { animation-name: miAddPressAgain }
-    svg.mi-add-circle:hover .stem { animation-name: miAddGrowAgain }
-    @keyframes miAddPress {
-      0%, 100% { transform: scale(1) }
-      20% { transform: scale(1.05,.84) }
-      43% { transform: scale(.96,1.1) }
-      65% { transform: scale(1.04,.96) }
-      82% { transform: scale(.99,1.015) }
+    #add_circle .badge { transform-origin:12px 12px; animation-name:acBounce }
+    #add_circle .face { animation-name:acPress }
+    #add_circle .bar { animation-name:acSpan }
+    #add_circle .stem { animation-name:acAdd }
+    svg#add_circle:hover .badge { animation-name:acBounceAgain }
+    svg#add_circle:hover .face { animation-name:acPressAgain }
+    svg#add_circle:hover .bar { animation-name:acSpanAgain }
+    svg#add_circle:hover .stem { animation-name:acAddAgain }
+    @keyframes acBounce {
+      0%,100% { transform:none }
+      19% { transform:translateY(.8px) scale(1.07,.84) }
+      41% { transform:translateY(-.38px) scale(.95,1.07) }
+      62% { transform:scale(1.035,.95) }
+      80% { transform:scale(.99,1.02) }
     }
-    @keyframes miAddPressAgain {
-      0%, 100% { transform: scale(1) }
-      20% { transform: scale(1.05,.84) }
-      43% { transform: scale(.96,1.1) }
-      65% { transform: scale(1.04,.96) }
-      82% { transform: scale(.99,1.015) }
+    @keyframes acPress {
+      0%,100% { transform:none }
+      19% { transform:translateY(1.1px) }
+      43% { transform:translateY(-.25px) }
+      65% { transform:translateY(.32px) }
     }
-    @keyframes miAddGrow {
-      0%, 100% { transform: scaleY(1) }
-      24%, 32% { transform: scaleY(.18) }
-      56% { transform: scaleY(1.25) }
-      74% { transform: scaleY(.91) }
-      88% { transform: scaleY(1.03) }
+    @keyframes acSpan {
+      0%,100% { transform:none }
+      16% { transform:scale(.56,1.18) }
+      35% { transform:scale(1.22,.85) }
+      54% { transform:scale(.91,1.07) }
+      72% { transform:scale(1.04,.98) }
     }
-    @keyframes miAddGrowAgain {
-      0%, 100% { transform: scaleY(1) }
-      24%, 32% { transform: scaleY(.18) }
-      56% { transform: scaleY(1.25) }
-      74% { transform: scaleY(.91) }
-      88% { transform: scaleY(1.03) }
+    @keyframes acAdd {
+      0%,100% { transform:none }
+      20%,29% { transform:scale(1.15,.19) }
+      51% { transform:scale(.84,1.26) }
+      69% { transform:scale(1.08,.88) }
+      85% { transform:scale(.98,1.05) }
+    }
+    @keyframes acBounceAgain {
+      0%,100% { transform:none }
+      19% { transform:translateY(.8px) scale(1.07,.84) }
+      41% { transform:translateY(-.38px) scale(.95,1.07) }
+      62% { transform:scale(1.035,.95) }
+      80% { transform:scale(.99,1.02) }
+    }
+    @keyframes acPressAgain {
+      0%,100% { transform:none }
+      19% { transform:translateY(1.1px) }
+      43% { transform:translateY(-.25px) }
+      65% { transform:translateY(.32px) }
+    }
+    @keyframes acSpanAgain {
+      0%,100% { transform:none }
+      16% { transform:scale(.56,1.18) }
+      35% { transform:scale(1.22,.85) }
+      54% { transform:scale(.91,1.07) }
+      72% { transform:scale(1.04,.98) }
+    }
+    @keyframes acAddAgain {
+      0%,100% { transform:none }
+      20%,29% { transform:scale(1.15,.19) }
+      51% { transform:scale(.84,1.26) }
+      69% { transform:scale(1.08,.88) }
+      85% { transform:scale(.98,1.05) }
     }
     @media (prefers-reduced-motion: reduce) {
-      .mi-add-circle .disc, .mi-add-circle .stem { animation: none !important }
+      #add_circle * { animation:none !important }
     }
   </style>
-  <g class="disc">
-    <circle cx="12" cy="12" r="10" fill="#8016e8"/>
-    <g fill="#08f5c8">
-      <rect x="7" y="11" width="10" height="2" rx="1"/>
-      <rect class="stem" x="11" y="7" width="2" height="10" rx="1"/>
+  <g class="badge">
+    <circle cx="12" cy="12.6" r="9.7" fill="#F57900"/>
+    <g class="face">
+      <circle cx="12" cy="11.4" r="9.7" fill="#FFC648"/>
+      <g fill="#FFF">
+        <rect class="bar" x="5.2" y="9.8" width="13.6" height="3.2" rx="1.6"/>
+        <rect class="stem" x="10.4" y="4.6" width="3.2" height="13.6" rx="1.6"/>
+      </g>
     </g>
   </g>
 </svg>
