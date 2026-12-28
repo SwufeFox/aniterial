@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_sms" role="img" aria-label="SMS">
+  <style>
+    svg.mi_sms .sms-bubble { transform-origin: 12px 12px; --sms-action: mi_sms_bounce }
+    svg.mi_sms .sms-left   { transform-origin: 7.6px 10.5px; --sms-action: mi_sms_first }
+    svg.mi_sms .sms-middle { transform-origin: 12px 10.5px; --sms-action: mi_sms_second }
+    svg.mi_sms .sms-right  { transform-origin: 16.4px 10.5px; --sms-action: mi_sms_third }
+    svg.mi_sms .sms-load,
+    svg.mi_sms .sms-replay { transform-box: view-box }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_sms .sms-load,
+      svg.mi_sms:hover .sms-replay {
+        animation: var(--sms-action) 0.8s cubic-bezier(.38,0,.28,1) 1;
+      }
+      svg.mi_sms:hover .sms-load { transform: none !important }
+    }
+    @keyframes mi_sms_bounce {
+      0%, 100% { transform: translateY(0) scale(1) }
+      12% { transform: translateY(.62px) scale(1.055,.92) }
+      30% { transform: translateY(-.93px) scale(.966,1.057) }
+      47% { transform: translateY(-.36px) scale(1.015,.984) }
+      60% { transform: translateY(-.59px) scale(.988,1.023) }
+      76% { transform: translateY(.32px) scale(1.029,.96) }
+      89% { transform: translateY(-.14px) scale(.993,1.013) }
+    }
+    @keyframes mi_sms_first {
+      0%, 5%, 59%, 100% { transform: translateY(0) scale(1) }
+      12% { transform: translateY(.52px) scale(1.08,.85) }
+      25% { transform: translateY(-2.28px) scale(1.07,1.16) }
+      40% { transform: translateY(.63px) scale(1.12,.87) }
+      50% { transform: translateY(-.31px) scale(.98,1.05) }
+    }
+    @keyframes mi_sms_second {
+      0%, 21%, 75%, 100% { transform: translateY(0) scale(1) }
+      28% { transform: translateY(.52px) scale(1.08,.85) }
+      41% { transform: translateY(-2.45px) scale(1.07,1.16) }
+      56% { transform: translateY(.63px) scale(1.12,.87) }
+      66% { transform: translateY(-.31px) scale(.98,1.05) }
+    }
+    @keyframes mi_sms_third {
+      0%, 37%, 91%, 100% { transform: translateY(0) scale(1) }
+      44% { transform: translateY(.52px) scale(1.08,.85) }
+      57% { transform: translateY(-2.28px) scale(1.07,1.16) }
+      72% { transform: translateY(.63px) scale(1.12,.87) }
+      82% { transform: translateY(-.31px) scale(.98,1.05) }
+    }
+  </style>
+  <g class="sms-bubble sms-load">
+    <g class="sms-bubble sms-replay">
+      <g>
+        <path fill="#48B5FF" d="M12 2.4
+          C18.85 2.4 22.25 5.16 22.25 10.55
+          C22.25 11.83 22.12 12.93 21.84 13.91
+          C20.78 17.55 17.88 18.82 13.72 18.82
+          C9.65 18.82 8.88 19.56 5.61 21.5
+          C5.03 21.84 4.52 21.52 4.68 20.86
+          L5.2 18.87
+          C5.41 18.1 5.21 17.77 4.62 17.33
+          C2.54 15.78 1.75 13.62 1.75 10.55
+          C1.75 5.16 5.15 2.4 12 2.4Z"/>
+        <path fill="#168FF6" d="M21.84 13.91
+          C20.78 17.55 17.88 18.82 13.72 18.82
+          C9.65 18.82 8.88 19.56 5.61 21.5
+          C5.03 21.84 4.52 21.52 4.68 20.86
+          C4.72 21.15 5.02 21.16 5.42 20.89
+          C8.27 18.94 9.76 17.91 13.58 17.86
+          C17.69 17.81 20.41 16.81 21.84 13.91Z"/>
+      </g>
+      <g fill="#FFF">
+        <g class="sms-left sms-load">
+          <g class="sms-left sms-replay"><circle cx="7.6" cy="10.5" r="1.4"/></g>
+        </g>
+        <g class="sms-middle sms-load">
+          <g class="sms-middle sms-replay"><circle cx="12" cy="10.5" r="1.4"/></g>
+        </g>
+        <g class="sms-right sms-load">
+          <g class="sms-right sms-replay"><circle cx="16.4" cy="10.5" r="1.4"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
