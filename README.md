@@ -7,3 +7,9 @@
 refs 中的原图与拆层渲染来自 madeofjelly，授权见 refs/LICENSE。编号 PNG 对应顶层组内的绘制顺序，单层预览会显示原先透明度为零的元素。queue.txt 按文件名排列，列出首批 100 项。
 
 prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和 ImageMagick。用 uv run --with playwright python verify.py Activity 可在本机 Chrome 检查单个动画并刷新静态图。batch.py 启动独立 Codex 任务并逐项提交，会使用生图额度。已提交的项目自动跳过。
+
+## 发布
+
+本机仓库通过 git config --local core.hooksPath .githooks 启用提交后发布。安装并登录 Cloudflare cf CLI 后，每次本地提交在后台运行 publish.py，以当前已提交版本构建公开预览页。并发任务按锁串行，积压时直接发布最新提交。线上只提供图库、最终 SVG 和 PNG、版本信息和许可。访问 https://aniterial.kfcv50.today/version.json 可核对 commit 和图标数。
+
+日志见 .work/deploy.log。发布失败自动重试两次，也可以运行 python3 publish.py --force 补发。新克隆的仓库需单独配置本地 Git 钩子和 cf 登录。

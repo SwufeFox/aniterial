@@ -1,0 +1,4 @@
+#!/bin/sh
+export PATH="/opt/homebrew/bin:$PATH"
+uu-mkdir -p .work
+nohup python3 -u publish.py >>.work/deploy.log 2>&1 </dev/null &
