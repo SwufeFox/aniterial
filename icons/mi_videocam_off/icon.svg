@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_videocam_off" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Video camera off">
+  <style>
+    svg.mi_videocam_off .mvo-camera { transform-origin: 12px 12px; --mvo-action: mvo-kick; }
+    svg.mi_videocam_off .mvo-lens { transform-origin: 16px 12px; --mvo-action: mvo-retract; }
+    svg.mi_videocam_off .mvo-light { transform-origin: 13.8px 7.95px; --mvo-action: mvo-blink; }
+    svg.mi_videocam_off .mvo-slash { transform-origin: 3.5px 4px; --mvo-action: mvo-strike; }
+    svg.mi_videocam_off .mvo-play, svg.mi_videocam_off:hover .mvo-again {
+      transform-box: view-box;
+      animation: var(--mvo-action) .8s cubic-bezier(.35,0,.25,1) 1;
+    }
+    svg.mi_videocam_off:hover .mvo-play { animation-duration: 0s; }
+    @keyframes mvo-strike {
+      0%, 100% { transform: scale(1); }
+      17%, 23% { transform: scale(.04); }
+      46% { transform: scale(1.075); }
+      61% { transform: scale(.955); }
+      77% { transform: scale(1.019); }
+      90% { transform: scale(.995); }
+    }
+    @keyframes mvo-kick {
+      0%, 100% { transform: none; }
+      23% { transform: translate(-.16px,-.36px) rotate(-4deg) scale(.965,1.065); }
+      36% { transform: translate(0,-.18px) rotate(-2deg) scale(.98,1.025); }
+      47% { transform: translate(.22px,.9px) rotate(3deg) scale(1.055,.841); }
+      64% { transform: translate(-.11px,-.41px) rotate(-1.8deg) scale(.968,1.077); }
+      80% { transform: translate(0,.18px) rotate(.65deg) scale(1.012,.97); }
+      92% { transform: scale(.995,1.009); }
+    }
+    @keyframes mvo-retract {
+      0%, 100% { transform: none; }
+      26% { transform: scale(1.09,1.11); }
+      39% { transform: scale(1,1.03); }
+      51% { transform: scale(.31,.65); }
+      69% { transform: scale(1.105,1.08); }
+      83% { transform: scale(.95,.96); }
+      94% { transform: scale(1.015,1.01); }
+    }
+    @keyframes mvo-blink {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.36); }
+      42% { transform: scale(1.12,.87); }
+      51%, 60% { transform: scale(1.04,.09); }
+      73% { transform: scale(.93,1.21); }
+      87% { transform: scale(1.04,.95); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_videocam_off .mvo-play, svg.mi_videocam_off:hover .mvo-again { animation: none; }
+    }
+  </style>
+  <defs>
+    <mask id="mi_videocam_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="mvo-slash mvo-play">
+        <g class="mvo-slash mvo-again">
+          <path d="M3.5 4 19.5 20" stroke="#000" stroke-width="4.25" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_videocam_off_gap)">
+    <g class="mvo-camera mvo-play">
+      <g class="mvo-camera mvo-again">
+        <g class="mvo-lens mvo-play">
+          <g class="mvo-lens mvo-again">
+            <path fill="#6836ED" d="M15.05 10.35 19.79 6.87C20.98 6.01 22.13 6.67 22.18 8.13Q22.22 12 22.18 15.87C22.13 17.33 20.98 17.99 19.79 17.13L15.05 13.65Z"/>
+          </g>
+        </g>
+        <path fill="#977AFF" d="M6.01 5.25H12.57C15.38 5.25 16.7 6.55 16.7 9.34V14.66C16.7 17.45 15.38 18.75 12.57 18.75H6.01C3.11 18.75 1.8 17.39 1.8 14.49V9.51C1.8 6.61 3.11 5.25 6.01 5.25Z"/>
+        <g class="mvo-light mvo-play">
+          <g class="mvo-light mvo-again">
+            <circle cx="13.8" cy="7.95" r=".84" fill="#fff"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mvo-slash mvo-play">
+    <g class="mvo-slash mvo-again">
+      <path d="M3.5 4 19.5 20" stroke="#6836ED" stroke-width="2.34" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

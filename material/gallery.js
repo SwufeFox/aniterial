@@ -191,6 +191,7 @@ const gallery = {
   "mi_upload": [2, "upload"],
   "mi_video_collection": [4, "video_collection", "video_library"],
   "mi_videocam": [4, "videocam"],
+  "mi_videocam_off": [4, "videocam_off"],
   "mi_volume_down": [4, "volume_down"],
   "mi_volume_mute": [4, "volume_mute"],
   "mi_volume_off": [4, "volume_off"],
