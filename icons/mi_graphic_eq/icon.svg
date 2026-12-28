@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_graphic_eq" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Graphic equalizer">
+  <style>
+    svg.mi_graphic_eq .geq-band { fill: #ff4269 }
+    svg.mi_graphic_eq .geq-band path { fill: #df1153 }
+    svg.mi_graphic_eq .geq-pulse {
+      transform-box: view-box;
+      transform-origin: var(--geq-x) 12px;
+      animation: var(--geq-beat) 800ms cubic-bezier(.4,0,.23,1) 1;
+    }
+    svg.mi_graphic_eq .geq-bass   { --geq-x: 3px;    --geq-beat: geq-bass }
+    svg.mi_graphic_eq .geq-low    { --geq-x: 7.5px;  --geq-beat: geq-low }
+    svg.mi_graphic_eq .geq-mid    { --geq-x: 12px;   --geq-beat: geq-mid }
+    svg.mi_graphic_eq .geq-high   { --geq-x: 16.5px; --geq-beat: geq-high }
+    svg.mi_graphic_eq .geq-treble { --geq-x: 21px;   --geq-beat: geq-treble }
+    svg.mi_graphic_eq:hover .geq-bass   { --geq-beat: geq-treble }
+    svg.mi_graphic_eq:hover .geq-low    { --geq-beat: geq-high }
+    svg.mi_graphic_eq:hover .geq-mid    { --geq-beat: geq-reprise }
+    svg.mi_graphic_eq:hover .geq-high   { --geq-beat: geq-low }
+    svg.mi_graphic_eq:hover .geq-treble { --geq-beat: geq-bass }
+
+    @keyframes geq-bass {
+      0%,100% { height: 5.5px; transform: translateY(0) scaleX(1) }
+      7%      { height: 4px;   transform: translateY(.75px) scaleX(1.08) }
+      20%     { height: 17px;  transform: translateY(-5.75px) scaleX(.94) }
+      38%     { height: 6px;   transform: translateY(-.25px) scaleX(1.04) }
+      53%     { height: 12px;  transform: translateY(-3.25px) scaleX(.96) }
+      71%     { height: 4.5px; transform: translateY(.5px) scaleX(1.06) }
+      84%     { height: 7px;   transform: translateY(-.75px) scaleX(.98) }
+      93%     { height: 5px;   transform: translateY(.25px) scaleX(1.02) }
+    }
+    @keyframes geq-low {
+      0%,100% { height: 13px; transform: translateY(0) scaleX(1) }
+      13%     { height: 6px;  transform: translateY(3.5px) scaleX(1.07) }
+      28%     { height: 20px; transform: translateY(-3.5px) scaleX(.94) }
+      46%     { height: 8px;  transform: translateY(2.5px) scaleX(1.06) }
+      61%     { height: 17px; transform: translateY(-2px) scaleX(.97) }
+      76%     { height: 11px; transform: translateY(1px) scaleX(1.04) }
+      89%     { height: 14px; transform: translateY(-.5px) scaleX(.99) }
+    }
+    @keyframes geq-mid {
+      0%,100% { height: 20px;   transform: translateY(0) scaleX(1) }
+      8%      { height: 22px;   transform: translateY(-1px) scaleX(.96) }
+      23%     { height: 8px;    transform: translateY(6px) scaleX(1.08) }
+      40%     { height: 22.2px; transform: translateY(-1.1px) scaleX(.95) }
+      56%     { height: 11px;   transform: translateY(4.5px) scaleX(1.06) }
+      74%     { height: 21.5px; transform: translateY(-.75px) scaleX(.97) }
+      87%     { height: 19px;   transform: translateY(.5px) scaleX(1.02) }
+    }
+    @keyframes geq-high {
+      0%,100% { height: 13px;   transform: translateY(0) scaleX(1) }
+      15%     { height: 20.5px; transform: translateY(-3.75px) scaleX(.94) }
+      33%     { height: 6px;    transform: translateY(3.5px) scaleX(1.07) }
+      48%     { height: 19px;   transform: translateY(-3px) scaleX(.95) }
+      66%     { height: 8px;    transform: translateY(2.5px) scaleX(1.05) }
+      81%     { height: 15.5px; transform: translateY(-1.25px) scaleX(.97) }
+      92%     { height: 12px;   transform: translateY(.5px) scaleX(1.01) }
+    }
+    @keyframes geq-treble {
+      0%,6%,100% { height: 5.5px; transform: translateY(0) scaleX(1) }
+      17%        { height: 4px;   transform: translateY(.75px) scaleX(1.08) }
+      32%        { height: 15px;  transform: translateY(-4.75px) scaleX(.95) }
+      48%        { height: 5px;   transform: translateY(.25px) scaleX(1.05) }
+      65%        { height: 14px;  transform: translateY(-4.25px) scaleX(.94) }
+      81%        { height: 4px;   transform: translateY(.75px) scaleX(1.07) }
+      91%        { height: 6.5px; transform: translateY(-.5px) scaleX(.98) }
+    }
+    @keyframes geq-reprise {
+      0%,100% { height: 20px;   transform: translateY(0) scaleX(1) }
+      14%     { height: 9px;    transform: translateY(5.5px) scaleX(1.07) }
+      30%     { height: 22px;   transform: translateY(-1px) scaleX(.95) }
+      45%     { height: 7px;    transform: translateY(6.5px) scaleX(1.08) }
+      63%     { height: 21.5px; transform: translateY(-.75px) scaleX(.96) }
+      77%     { height: 16px;   transform: translateY(2px) scaleX(1.04) }
+      89%     { height: 21px;   transform: translateY(-.5px) scaleX(.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_graphic_eq .geq-pulse { animation: none }
+    }
+  </style>
+  <!-- Each lower cap mirrors its bar's top edge about the midline. -->
+  <g class="geq-band geq-bass">
+    <rect class="geq-pulse" x="1.5" y="9.25" width="3" height="5.5" rx="1.5"/>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="geq-pulse">
+        <path d="M1.5 10.75 Q3 12.1 4.5 10.75 A1.5 1.5 0 0 0 1.5 10.75Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="geq-band geq-low">
+    <rect class="geq-pulse" x="6" y="5.5" width="3" height="13" rx="1.5"/>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="geq-pulse">
+        <path d="M6 8.3 Q7.5 9.6 9 8.3 V7 A1.5 1.5 0 0 0 6 7Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="geq-band geq-mid">
+    <rect class="geq-pulse" x="10.5" y="2" width="3" height="20" rx="1.5"/>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="geq-pulse">
+        <path d="M10.5 5.65 Q12 7 13.5 5.65 V3.5 A1.5 1.5 0 0 0 10.5 3.5Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="geq-band geq-high">
+    <rect class="geq-pulse" x="15" y="5.5" width="3" height="13" rx="1.5"/>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="geq-pulse">
+        <path d="M15 8.3 Q16.5 9.6 18 8.3 V7 A1.5 1.5 0 0 0 15 7Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="geq-band geq-treble">
+    <rect class="geq-pulse" x="19.5" y="9.25" width="3" height="5.5" rx="1.5"/>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="geq-pulse">
+        <path d="M19.5 10.75 Q21 12.1 22.5 10.75 A1.5 1.5 0 0 0 19.5 10.75Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -139,6 +139,7 @@ const gallery = {
   "mi_flight": [7, "flight"],
   "mi_forward": [3, "forward"],
   "mi_gps_fixed": [6, "gps_fixed", "my_location"],
+  "mi_graphic_eq": [4, "graphic_eq", "multitrack_audio"],
   "mi_group": [3, "group", "people"],
   "mi_headphones": [4, "headphones"],
   "mi_hearing": [4, "hearing"],
