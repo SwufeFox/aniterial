@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-account-circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi-account-circle .head {
+      transform-origin: 12px 9.5px;
+      animation: accountCircleNod 800ms ease-in-out 1;
+    }
+    .mi-account-circle .shoulders {
+      transform-origin: 12px 20px;
+      animation: accountCircleBow 800ms ease-in-out 1;
+    }
+    svg.mi-account-circle:hover .head { animation-name: accountCircleNodAgain }
+    svg.mi-account-circle:hover .shoulders { animation-name: accountCircleBowAgain }
+    @keyframes accountCircleNod {
+      0%,100% { transform: none }
+      16% { transform: translateY(-.55px) scale(.97,1.04) }
+      38% { transform: translateY(1.65px) scale(1.1,.82) }
+      62% { transform: translateY(-.85px) scale(.94,1.09) }
+      82% { transform: translateY(.25px) scale(1.03,.96) }
+    }
+    @keyframes accountCircleNodAgain {
+      0%,100% { transform: none }
+      16% { transform: translateY(-.55px) scale(.97,1.04) }
+      38% { transform: translateY(1.65px) scale(1.1,.82) }
+      62% { transform: translateY(-.85px) scale(.94,1.09) }
+      82% { transform: translateY(.25px) scale(1.03,.96) }
+    }
+    @keyframes accountCircleBow {
+      0%,22%,100% { transform: none }
+      46% { transform: scale(1.04,.81) }
+      70% { transform: scale(.97,1.12) }
+      88% { transform: scale(1.01,.97) }
+    }
+    @keyframes accountCircleBowAgain {
+      0%,22%,100% { transform: none }
+      46% { transform: scale(1.04,.81) }
+      70% { transform: scale(.97,1.12) }
+      88% { transform: scale(1.01,.97) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-account-circle .head, .mi-account-circle .shoulders { animation: none !important }
+    }
+  </style>
+  <g fill="#071ED4">
+    <circle cx="12" cy="12" r="10"/>
+  </g>
+  <g fill="#00EFDB">
+    <g class="head">
+      <circle cx="12" cy="9.5" r="3.5"/>
+    </g>
+    <g class="shoulders">
+      <path d="M6.24 16.82 C9.64 14.26 14.36 14.26 17.76 16.82 Q18.2 17.16 17.82 17.56 A8.16 8.16 0 0 1 6.18 17.56 Q5.8 17.16 6.24 16.82Z"/>
+    </g>
+  </g>
+</svg>
