@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sprout" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.sprout .shoot { transform-origin: 12px 20.5px; --motion: sprout-grow }
+    svg.sprout .right { transform-origin: 12px 12px; --motion: sprout-open; --fold: -26deg; --swing: 6deg; --return: -2deg }
+    svg.sprout .left { transform-origin: 11.5px 14px; --motion: sprout-open; --fold: 31deg; --swing: -7deg; --return: 3deg; --time: .72s; --lag: .08s }
+    svg.sprout .base { transform-origin: 12px 22.5px; --motion: sprout-press }
+    svg.sprout .start, svg.sprout:hover .replay {
+      animation: var(--motion) var(--time, .8s) ease-in-out var(--lag, 0s) 1;
+    }
+    @keyframes sprout-grow {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(1.06,.65) }
+      46% { transform: scale(.95,1.08) }
+      73% { transform: scale(1.01,.97) }
+    }
+    @keyframes sprout-open {
+      0%, 100% { transform: rotate(0deg) scale(1) }
+      24% { transform: rotate(var(--fold)) scale(.52) }
+      62% { transform: rotate(var(--swing)) scale(1.025) }
+      82% { transform: rotate(var(--return)) scale(.98) }
+    }
+    @keyframes sprout-press {
+      0%, 68%, 100% { transform: scale(1) }
+      17% { transform: scale(1.16,.75) }
+      39% { transform: scale(.94,1.08) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.sprout .start, svg.sprout:hover .replay { animation: none }
+    }
+  </style>
+  <g class="shoot start" fill="#00AF7D">
+    <g class="shoot replay">
+      <rect x="10.4" y="9.8" width="3.2" height="12" rx="1.6"/>
+      <g class="right start">
+        <path class="right replay" d="M11.4 12V10.8C11.4 5.35 14.95 2 20.65 2Q22.8 2 22.8 4.1C22.8 9.25 18.94 12.5 13.45 12.5H11.9Q11.4 12.5 11.4 12Z"/>
+      </g>
+      <g class="left start" fill="#26DCA8">
+        <path class="left replay" d="M12 13.75Q12 14.4 11.35 14.4H9.9C4.65 14.4 1.2 11.38 1.2 6.85Q1.2 5 3.2 5C8.8 5 12 7.94 12 13.1Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="base start">
+    <rect class="base replay" x="6.75" y="19.3" width="10.5" height="3.2" rx="1.6" fill="#26DCA8"/>
+  </g>
+</svg>
