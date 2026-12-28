@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-add-circle" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Add">
+  <style>
+    .mi-add-circle .disc, .mi-add-circle .stem {
+      transform-origin: 12px 12px;
+      animation: miAddPress 800ms ease-in-out;
+    }
+    .mi-add-circle .stem { animation-name: miAddGrow }
+    svg.mi-add-circle:hover .disc { animation-name: miAddPressAgain }
+    svg.mi-add-circle:hover .stem { animation-name: miAddGrowAgain }
+    @keyframes miAddPress {
+      0%, 100% { transform: scale(1) }
+      20% { transform: scale(1.05,.84) }
+      43% { transform: scale(.96,1.1) }
+      65% { transform: scale(1.04,.96) }
+      82% { transform: scale(.99,1.015) }
+    }
+    @keyframes miAddPressAgain {
+      0%, 100% { transform: scale(1) }
+      20% { transform: scale(1.05,.84) }
+      43% { transform: scale(.96,1.1) }
+      65% { transform: scale(1.04,.96) }
+      82% { transform: scale(.99,1.015) }
+    }
+    @keyframes miAddGrow {
+      0%, 100% { transform: scaleY(1) }
+      24%, 32% { transform: scaleY(.18) }
+      56% { transform: scaleY(1.25) }
+      74% { transform: scaleY(.91) }
+      88% { transform: scaleY(1.03) }
+    }
+    @keyframes miAddGrowAgain {
+      0%, 100% { transform: scaleY(1) }
+      24%, 32% { transform: scaleY(.18) }
+      56% { transform: scaleY(1.25) }
+      74% { transform: scaleY(.91) }
+      88% { transform: scaleY(1.03) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-add-circle .disc, .mi-add-circle .stem { animation: none !important }
+    }
+  </style>
+  <g class="disc">
+    <circle cx="12" cy="12" r="10" fill="#8016e8"/>
+    <g fill="#08f5c8">
+      <rect x="7" y="11" width="10" height="2" rx="1"/>
+      <rect class="stem" x="11" y="7" width="2" height="10" rx="1"/>
+    </g>
+  </g>
+</svg>
