@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_question_mark" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Question mark">
+  <style>
+    svg.mi_question_mark .qm-hook { transform-origin: 12px 14.65px }
+    svg.mi_question_mark .qm-dot { transform-origin: 12px 20.1px }
+    svg.mi_question_mark .qm-start.qm-hook,
+    svg.mi_question_mark:hover .qm-replay.qm-hook {
+      animation: mi_question_mark_tilt .8s cubic-bezier(.36,0,.25,1) 1;
+    }
+    svg.mi_question_mark .qm-start.qm-dot,
+    svg.mi_question_mark:hover .qm-replay.qm-dot {
+      animation: mi_question_mark_hop .8s ease-in-out 1;
+    }
+    @keyframes mi_question_mark_tilt {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.25px) rotate(-10deg) scale(1.08,.88) }
+      37% { transform: translateY(-.38px) rotate(18deg) scale(.97,1.015) }
+      47% { transform: translateY(-.46px) rotate(16deg) scale(.99,1.01) }
+      64% { transform: translateY(.21px) rotate(-8deg) scale(1.04,.95) }
+      79% { transform: translateY(-.16px) rotate(3.8deg) scale(.985,1.02) }
+      91% { transform: rotate(-1.2deg) scale(1.01,.99) }
+    }
+    @keyframes mi_question_mark_hop {
+      0%, 10%, 100% { transform: none }
+      24% { transform: translate(-.18px,.6px) scale(1.22,.75) }
+      35% { transform: translate(.04px,-.1px) scale(.88,1.13) }
+      48% { transform: translate(.45px,-.94px) scale(1.05,.93) }
+      60% { transform: translate(.12px,-.04px) scale(.94,1.07) }
+      66% { transform: translate(-.08px,.43px) scale(1.17,.81) }
+      80% { transform: translate(-.18px,-.4px) scale(.97,1.04) }
+      91% { transform: translateY(.12px) scale(1.05,.95) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_question_mark .qm-start,
+      svg.mi_question_mark:hover .qm-replay { animation: none !important }
+    }
+  </style>
+  <g class="qm-hook qm-replay">
+    <g class="qm-hook qm-start">
+      <path fill="none" stroke="#977AFF" stroke-width="3.4" stroke-linecap="round"
+        d="M7.27 6.95
+           C7.75 4.82 9.63 3.6 12.02 3.6
+           C14.91 3.6 16.88 5.34 16.88 7.69
+           C16.88 9.62 15.7 10.76 13.88 11.75
+           C12.57 12.46 12 13.14 12 14.19
+           V14.65"/>
+    </g>
+  </g>
+  <g class="qm-dot qm-replay">
+    <g class="qm-dot qm-start">
+      <circle fill="#6848DF" cx="12" cy="20.1" r="2.1"/>
+    </g>
+  </g>
+</svg>
