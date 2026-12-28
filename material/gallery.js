@@ -115,6 +115,7 @@ const gallery = {
   "mi_arrow_left": [1, "arrow_left"],
   "mi_arrow_right": [1, "arrow_right"],
   "mi_arrow_upward": [1, "arrow_upward"],
+  "mi_autorenew": [1, "autorenew"],
   "mi_beach_access": [7, "beach_access"],
   "mi_build": [1, "build"],
   "mi_cached": [1, "cached"],
