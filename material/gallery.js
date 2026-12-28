@@ -242,5 +242,6 @@ const gallery = {
   "mi_restore": [1, "restore"],
   "mi_history_toggle_off": [1, "history_toggle_off"],
   "mi_watch_later": [1, "watch_later"],
-  "mi_update": [1, "update"]
+  "mi_update": [1, "update"],
+  "mi_restore_page": [2, "restore_page"]
 }
