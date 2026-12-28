@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Map">
+  <style>
+    .mi-map-paper { transform-origin:12px 12px; animation:mi-map-lift 800ms ease-in-out both }
+    .mi-map-wing { transform-origin:9px 12px; animation:mi-map-open 680ms ease-in-out both }
+    .mi-map-east { transform-origin:15px 12px; animation-delay:120ms }
+    svg:hover .mi-map-paper { animation-name:mi-map-lift-again }
+    svg:hover .mi-map-wing { animation-name:mi-map-open-again }
+    @keyframes mi-map-lift {
+      0%,100% { transform:none }
+      23% { transform:translateY(.8px) scale(.92,.88) }
+      54% { transform:translateY(-.55px) scale(1.02,1.05) }
+      78% { transform:translateY(.2px) scale(1,.98) }
+    }
+    @keyframes mi-map-lift-again {
+      0%,100% { transform:none }
+      23% { transform:translateY(.8px) scale(.92,.88) }
+      54% { transform:translateY(-.55px) scale(1.02,1.05) }
+      78% { transform:translateY(.2px) scale(1,.98) }
+    }
+    @keyframes mi-map-open {
+      0%,100% { transform:none }
+      32% { transform:scaleX(.18) }
+      66% { transform:scaleX(1.13) }
+      85% { transform:scaleX(.96) }
+    }
+    @keyframes mi-map-open-again {
+      0%,100% { transform:none }
+      32% { transform:scaleX(.18) }
+      66% { transform:scaleX(1.13) }
+      85% { transform:scaleX(.96) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg .mi-map-paper, svg .mi-map-wing { animation:none !important }
+    }
+  </style>
+  <g class="mi-map-paper" fill="#00c7b4">
+    <g class="mi-map-wing">
+      <path d="M9.25 3.04Q8.83 2.97 8.35 3.13L4.4 4.48Q3 4.96 3 6.5V18.3C3 19.86 4.42 20.8 5.85 20.22L8.65 19.08Q8.95 18.96 9.25 19.05Z"/>
+    </g>
+    <g class="mi-map-wing mi-map-east">
+      <path d="M14.75 4.95Q15.05 5.04 15.35 4.92L18.15 3.78C19.58 3.2 21 4.14 21 5.7V17.5Q21 19.04 19.6 19.52L15.65 20.87Q15.17 21.03 14.75 20.96Z"/>
+    </g>
+    <g>
+      <path d="M9 3.02Q9.34 3.02 9.7 3.15L14.7 4.94Q14.86 5 15 5V20.98Q14.66 20.98 14.3 20.85L9.3 19.06Q9.14 19 9 19Z"/>
+      <path fill="#0747b5" d="M9 4.85 15 7v12.15L9 17Z"/>
+    </g>
+  </g>
+</svg>
