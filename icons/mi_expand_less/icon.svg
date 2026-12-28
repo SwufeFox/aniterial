@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_expand_less" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Expand less">
+  <style>
+    svg.mi_expand_less .lift,
+    svg.mi_expand_less .arm,
+    svg.mi_expand_less .joint {
+      transform-origin: 12px 8px;
+      animation: 800ms cubic-bezier(.38,0,.3,1) both;
+    }
+    svg.mi_expand_less .lift {
+      transform-origin: 12px 12px;
+      animation-name: mi_expand_less_lift;
+    }
+    svg.mi_expand_less .arm {
+      --fold: -12deg;
+      --open: 5deg;
+      --flex: -3deg;
+      --settle: 1deg;
+      animation-name: mi_expand_less_fold;
+    }
+    svg.mi_expand_less .right {
+      --fold: 12deg;
+      --open: -5deg;
+      --flex: 3deg;
+      --settle: -1deg;
+    }
+    svg.mi_expand_less .joint { animation-name: mi_expand_less_joint }
+    svg.mi_expand_less:hover .lift { animation-name: mi_expand_less_lift_again }
+    svg.mi_expand_less:hover .arm { animation-name: mi_expand_less_fold_again }
+    svg.mi_expand_less:hover .joint { animation-name: mi_expand_less_joint_again }
+    @keyframes mi_expand_less_lift {
+      0%,100% { transform: translateY(0) scale(1) }
+      14% { transform: translateY(1.45px) scale(1.03,.78) }
+      36% { transform: translateY(-3.65px) scale(.94,1.12) }
+      55% { transform: translateY(.65px) scale(1.015,.92) }
+      72% { transform: translateY(-.5px) scale(.99,1.035) }
+      87% { transform: translateY(.12px) scale(1,.99) }
+    }
+    @keyframes mi_expand_less_lift_again {
+      0%,100% { transform: translateY(0) scale(1) }
+      14% { transform: translateY(1.45px) scale(1.03,.78) }
+      36% { transform: translateY(-3.65px) scale(.94,1.12) }
+      55% { transform: translateY(.65px) scale(1.015,.92) }
+      72% { transform: translateY(-.5px) scale(.99,1.035) }
+      87% { transform: translateY(.12px) scale(1,.99) }
+    }
+    @keyframes mi_expand_less_fold {
+      0%,12%,100% { transform: rotate(0deg) }
+      31% { transform: rotate(var(--fold)) }
+      48% { transform: rotate(var(--open)) }
+      65% { transform: rotate(var(--flex)) }
+      81% { transform: rotate(var(--settle)) }
+    }
+    @keyframes mi_expand_less_fold_again {
+      0%,12%,100% { transform: rotate(0deg) }
+      31% { transform: rotate(var(--fold)) }
+      48% { transform: rotate(var(--open)) }
+      65% { transform: rotate(var(--flex)) }
+      81% { transform: rotate(var(--settle)) }
+    }
+    @keyframes mi_expand_less_joint {
+      0%,15%,100% { transform: scale(1) }
+      35% { transform: scale(.95,1.18) }
+      52% { transform: scale(1.02,.9) }
+      69% { transform: scale(.99,1.06) }
+      85% { transform: scale(1,.98) }
+    }
+    @keyframes mi_expand_less_joint_again {
+      0%,15%,100% { transform: scale(1) }
+      35% { transform: scale(.95,1.18) }
+      52% { transform: scale(1.02,.9) }
+      69% { transform: scale(.99,1.06) }
+      85% { transform: scale(1,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_expand_less g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="lift">
+    <g fill="none" stroke="#339EFC" stroke-width="4.5" stroke-linecap="round">
+      <g class="arm"><path d="M4 16 12 8"/></g>
+      <g class="arm right"><path d="M12 8 20 16"/></g>
+    </g>
+    <g class="joint" fill="#0C88F5">
+      <path d="M10.41 9.59A2.25 2.25 0 1 1 13.59 9.59L12 11.18Z"/>
+    </g>
+  </g>
+</svg>
