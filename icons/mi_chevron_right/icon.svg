@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_chevron_right" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Chevron right">
+  <style>
+    svg.mi_chevron_right .mcr-step,
+    svg.mi_chevron_right .mcr-top,
+    svg.mi_chevron_right .mcr-bottom,
+    svg.mi_chevron_right .mcr-fold {
+      animation-duration: 800ms;
+      animation-timing-function: cubic-bezier(.35,0,.25,1);
+    }
+    svg.mi_chevron_right .mcr-step {
+      transform-origin: 12px 12px;
+      animation-name: mcr-advance;
+    }
+    svg.mi_chevron_right .mcr-top { animation-name: mcr-reach; }
+    svg.mi_chevron_right .mcr-bottom { animation-name: mcr-follow; }
+    svg.mi_chevron_right .mcr-fold {
+      transform-origin: 12.82px 12px;
+      animation-name: mcr-tuck;
+    }
+    svg.mi_chevron_right:hover .mcr-step { animation-name: mcr-advance, mcr-advance-hover; }
+    svg.mi_chevron_right:hover .mcr-top { animation-name: mcr-reach, mcr-reach-hover; }
+    svg.mi_chevron_right:hover .mcr-bottom { animation-name: mcr-follow, mcr-follow-hover; }
+    svg.mi_chevron_right:hover .mcr-fold { animation-name: mcr-tuck, mcr-tuck-hover; }
+
+    @keyframes mcr-advance {
+      0%,100% { transform: translateX(0) scale(1); }
+      16% { transform: translateX(-1.8px) scale(.82,1.04); }
+      37% { transform: translateX(2.48px) scale(1.13,.84); }
+      50% { transform: translateX(1.63px) scale(.89,1.04); }
+      65% { transform: translateX(-.76px) scale(1.045,.96); }
+      79% { transform: translateX(.29px) scale(.98,1.017); }
+      91% { transform: translateX(-.08px) scale(1.006,.995); }
+    }
+    @keyframes mcr-reach {
+      0%,100% { stroke-dasharray: 11.314 24; }
+      14% { stroke-dasharray: 10.72 24; }
+      33% { stroke-dasharray: 12.36 24; }
+      47% { stroke-dasharray: 10.36 24; }
+      61% { stroke-dasharray: 11.76 24; }
+      77% { stroke-dasharray: 11.15 24; }
+      89% { stroke-dasharray: 11.37 24; }
+    }
+    @keyframes mcr-follow {
+      0%,100% { stroke-dasharray: 11.314 24; }
+      21% { stroke-dasharray: 10.59 24; }
+      40% { stroke-dasharray: 12.4 24; }
+      54% { stroke-dasharray: 10.29 24; }
+      68% { stroke-dasharray: 11.72 24; }
+      83% { stroke-dasharray: 11.17 24; }
+      94% { stroke-dasharray: 11.36 24; }
+    }
+    @keyframes mcr-tuck {
+      0%,100% { transform: scale(1); }
+      20% { transform: scale(.7); }
+      41% { transform: scale(1.32); }
+      56% { transform: scale(.8); }
+      71% { transform: scale(1.1); }
+      86% { transform: scale(.96); }
+    }
+
+    @keyframes mcr-advance-hover {
+      0%,100% { transform: translateX(0) scale(1); }
+      16% { transform: translateX(-1.8px) scale(.82,1.04); }
+      37% { transform: translateX(2.48px) scale(1.13,.84); }
+      50% { transform: translateX(1.63px) scale(.89,1.04); }
+      65% { transform: translateX(-.76px) scale(1.045,.96); }
+      79% { transform: translateX(.29px) scale(.98,1.017); }
+      91% { transform: translateX(-.08px) scale(1.006,.995); }
+    }
+    @keyframes mcr-reach-hover {
+      0%,100% { stroke-dasharray: 11.314 24; }
+      14% { stroke-dasharray: 10.72 24; }
+      33% { stroke-dasharray: 12.36 24; }
+      47% { stroke-dasharray: 10.36 24; }
+      61% { stroke-dasharray: 11.76 24; }
+      77% { stroke-dasharray: 11.15 24; }
+      89% { stroke-dasharray: 11.37 24; }
+    }
+    @keyframes mcr-follow-hover {
+      0%,100% { stroke-dasharray: 11.314 24; }
+      21% { stroke-dasharray: 10.59 24; }
+      40% { stroke-dasharray: 12.4 24; }
+      54% { stroke-dasharray: 10.29 24; }
+      68% { stroke-dasharray: 11.72 24; }
+      83% { stroke-dasharray: 11.17 24; }
+      94% { stroke-dasharray: 11.36 24; }
+    }
+    @keyframes mcr-tuck-hover {
+      0%,100% { transform: scale(1); }
+      20% { transform: scale(.7); }
+      41% { transform: scale(1.32); }
+      56% { transform: scale(.8); }
+      71% { transform: scale(1.1); }
+      86% { transform: scale(.96); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_chevron_right g { animation: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mcr-step">
+    <g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="11.314 24">
+      <g class="mcr-bottom" stroke="#088BFA">
+        <path d="M16 12 6 22"/>
+      </g>
+      <g class="mcr-top" stroke="#329FFC">
+        <path d="M16 12 6 2"/>
+      </g>
+    </g>
+    <g class="mcr-fold" fill="#087FEA">
+      <path d="M10.06 9.24 12.2 11.38Q12.82 12 12.2 12.62L9.18 15.64 13.08 13.03C14.04 12.39 13.91 11.58 12.99 11.02Z"/>
+    </g>
+  </g>
+</svg>

@@ -120,6 +120,7 @@ const gallery = {
   "mi_cake": [3, "cake"],
   "mi_chat": [3, "chat"],
   "mi_chevron_left": [1, "chevron_left"],
+  "mi_chevron_right": [1, "chevron_right"],
   "mi_coffee": [7, "coffee"],
   "mi_delete": [1, "delete"],
   "mi_directions_car": [7, "directions_car"],
