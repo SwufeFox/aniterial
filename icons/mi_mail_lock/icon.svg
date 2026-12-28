@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="128" height="128" viewBox="0 0 24 24" class="mi_mail_lock" role="img">
+  <title>Locked mail</title>
+  <style>
+    svg.mi_mail_lock .mlk-paper, svg.mi_mail_lock .mlk-paper > g { transform-origin: 11.2px 11.5px }
+    svg.mi_mail_lock .mlk-flap, svg.mi_mail_lock .mlk-flap > g { transform-origin: 11.2px 7.85px }
+    svg.mi_mail_lock .mlk-lock, svg.mi_mail_lock .mlk-lock > g { transform-origin: 18.7px 17.75px }
+    svg.mi_mail_lock .mlk-arch, svg.mi_mail_lock .mlk-arch > g { transform-origin: 20.45px 15.1px }
+
+    svg.mi_mail_lock .mlk-paper, svg.mi_mail_lock:hover .mlk-paper > g {
+      animation: mlk-paper 800ms cubic-bezier(.36,0,.23,1) both
+    }
+    svg.mi_mail_lock .mlk-flap, svg.mi_mail_lock:hover .mlk-flap > g {
+      animation: mlk-flap 800ms cubic-bezier(.38,0,.22,1) both
+    }
+    svg.mi_mail_lock .mlk-lock, svg.mi_mail_lock:hover .mlk-lock > g {
+      animation: mlk-lock 800ms cubic-bezier(.32,0,.22,1) both
+    }
+    svg.mi_mail_lock .mlk-arch, svg.mi_mail_lock:hover .mlk-arch > g {
+      animation: mlk-arch 800ms cubic-bezier(.29,0,.24,1) both
+    }
+    @keyframes mlk-paper {
+      0%, 100% { transform: none }
+      20% { transform: translateY(.38px) scale(1.025,.935) }
+      36% { transform: translateY(-.66px) scale(.965,1.05) }
+      51% { transform: translateY(.42px) scale(1.035,.93) }
+      68% { transform: translateY(-.18px) scale(.99,1.024) }
+      83% { transform: translateY(.06px) scale(1.005,.992) }
+    }
+    @keyframes mlk-flap {
+      0%, 100% { transform: none }
+      24% { transform: translateY(-.65px) scale(1.025,.42) }
+      32% { transform: translateY(-.55px) scale(1.02,.46) }
+      47% { transform: translateY(.28px) scale(.98,1.17) }
+      61% { transform: translateY(-.12px) scale(1.01,.93) }
+      76% { transform: scale(1,1.025) }
+    }
+    @keyframes mlk-arch {
+      0%, 7%, 100% { transform: none }
+      28% { transform: translateY(-1.92px) rotate(9deg) }
+      41% { transform: translateY(-1.78px) rotate(0deg) }
+      52% { transform: translateY(.35px) scaleY(.9) }
+      64% { transform: translateY(-.12px) scaleY(1.045) }
+      79% { transform: translateY(.05px) }
+    }
+    @keyframes mlk-lock {
+      0%, 11%, 100% { transform: none }
+      31% { transform: translateY(.32px) scale(1.025,.96) }
+      46% { transform: translateY(-.3px) scale(.97,1.05) }
+      56% { transform: translateY(.48px) scale(1.085,.855) }
+      71% { transform: translateY(-.32px) scale(.955,1.075) }
+      86% { transform: translateY(.11px) scale(1.02,.97) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mail_lock g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <path id="mlk-bow" d="M16.95 15.15v-.88a1.75 1.75 0 0 1 3.5 0v3.1"/>
+    <rect id="mlk-case" x="14.9" y="15" width="7.6" height="5.4" rx="1.65"/>
+    <mask id="mlk-clear" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mlk-lock" fill="black" stroke="black" stroke-linecap="round">
+        <g>
+          <g class="mlk-arch">
+            <g><use xlink:href="#mlk-bow" stroke-width="3.2"/></g>
+          </g>
+          <use xlink:href="#mlk-case" stroke-width="1.9"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mlk-clear)">
+    <g class="mlk-paper">
+      <g>
+        <path fill="#22CA91" d="M11.2 3.65C19.7 3.65 20.9 4.35 20.9 11.5S19.7 19.35 11.2 19.35 1.5 18.65 1.5 11.5 2.7 3.65 11.2 3.65Z"/>
+        <g class="mlk-flap">
+          <g>
+            <path d="M5.05 7.85C7.52 10.08 9.52 11.55 11.2 11.55S14.88 10.08 17.35 7.85"
+                  fill="none" stroke="#FFF" stroke-width="1.9" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mlk-lock" fill="#007B96">
+    <g>
+      <g class="mlk-arch">
+        <g><use xlink:href="#mlk-bow" fill="none" stroke="#007B96" stroke-width="1.3" stroke-linecap="round"/></g>
+      </g>
+      <use xlink:href="#mlk-case"/>
+    </g>
+  </g>
+</svg>
