@@ -1,55 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi-shopping-bag" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Shopping bag">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="shopping-bag" role="img" aria-label="Shopping bag">
   <style>
-    .mi-shopping-bag .bag-lift {
-      transform-origin: 12px 22px;
-      animation: miBagLift 800ms ease-in-out 1;
-    }
-    .mi-shopping-bag .bag-grip {
-      transform-origin: 12px 10px;
-      animation: miBagFlex 800ms ease-in-out 1;
-    }
-    svg.mi-shopping-bag:hover .bag-lift { animation-name: miBagLiftReplay }
-    svg.mi-shopping-bag:hover .bag-grip { animation-name: miBagFlexReplay }
-    @keyframes miBagLift {
+    @keyframes shopping-bag-lift {
       0%,100% { transform: none }
-      15% { transform: scale(1.06,.92) }
-      39% { transform: translateY(-1.5px) rotate(6deg) scale(.98,1) }
-      62% { transform: rotate(-2deg) scale(1.08,.89) }
-      79% { transform: scale(.98,1.035) }
-      91% { transform: scale(1.01,.99) }
+      15% { transform: scale(1.06,.91) }
+      38% { transform: translateY(-1.45px) rotate(-4deg) scale(.97,1.01) }
+      57% { transform: scale(1.09,.88) }
+      73% { transform: translateY(-.3px) rotate(1deg) scale(.98,1.025) }
+      87% { transform: scale(1.015,.985) }
     }
-    @keyframes miBagLiftReplay {
-      0%,100% { transform: none }
-      15% { transform: scale(1.06,.92) }
-      39% { transform: translateY(-1.5px) rotate(6deg) scale(.98,1) }
-      62% { transform: rotate(-2deg) scale(1.08,.89) }
-      79% { transform: scale(.98,1.035) }
-      91% { transform: scale(1.01,.99) }
+    @keyframes shopping-bag-flex {
+      0%,10%,100% { transform: none }
+      22% { transform: skewX(-8deg) scaleY(.78) }
+      40% { transform: skewX(-4deg) scaleY(.94) }
+      51% { transform: skewX(6deg) scaleY(1.1) }
+      65% { transform: skewX(4deg) scaleY(.74) }
+      80% { transform: skewX(-3deg) scaleY(1.07) }
+      92% { transform: scaleY(.97) }
     }
-    @keyframes miBagFlex {
-      0%,12%,100% { transform: none }
-      23% { transform: scaleY(.85) }
-      44% { transform: skewX(7deg) scaleY(.98) }
-      55% { transform: scaleY(1.08) }
-      68% { transform: skewX(-4deg) scaleY(.81) }
-      84% { transform: scaleY(1.06) }
-    }
-    @keyframes miBagFlexReplay {
-      0%,12%,100% { transform: none }
-      23% { transform: scaleY(.85) }
-      44% { transform: skewX(7deg) scaleY(.98) }
-      55% { transform: scaleY(1.08) }
-      68% { transform: skewX(-4deg) scaleY(.81) }
-      84% { transform: scaleY(1.06) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-shopping-bag g { animation: none !important }
+    .shopping-bag .bag-body { transform-origin: 12px 22px }
+    .shopping-bag .bag-handle { transform-origin: 12px 10.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .shopping-bag .bag-body.start, svg.shopping-bag:hover .bag-body.replay {
+        animation: shopping-bag-lift .8s ease-in-out;
+      }
+      .shopping-bag .bag-handle.start, svg.shopping-bag:hover .bag-handle.replay {
+        animation: shopping-bag-flex .8s ease-in-out;
+      }
     }
   </style>
-  <g class="bag-lift">
-    <rect x="4" y="6" width="16" height="16" rx="2.2" fill="#00D6B6"/>
-    <g class="bag-grip">
-      <path d="M9 10V6a3 3 0 0 1 6 0v4" fill="none" stroke="#0928C9" stroke-width="2" stroke-linecap="round"/>
+  <g class="bag-body start">
+    <g class="bag-body replay">
+      <rect x="4.4" y="6.4" width="15.2" height="10" rx="2" fill="#20C997"/>
+      <path fill="#967BFF" d="M5.6 8.4h12.8c1.1 0 2 .8 2.16 1.89l1.29 8.55C22.12 20.6 20.93 22 19.1 22H4.9c-1.83 0-3.02-1.4-2.75-3.16l1.29-8.55A2.18 2.18 0 0 1 5.6 8.4Z"/>
+      <g fill="white">
+        <circle cx="8" cy="11.1" r="1.4"/>
+        <circle cx="16" cy="11.1" r="1.4"/>
+      </g>
+      <g class="bag-handle start">
+        <g class="bag-handle replay">
+          <path d="M8 10.5V6.8a4 4 0 0 1 8 0v3.7" fill="none" stroke="#7049EE" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
     </g>
   </g>
 </svg>
