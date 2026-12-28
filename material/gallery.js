@@ -351,5 +351,6 @@ const gallery = {
   "mi_send_and_archive": [3, "send_and_archive"],
   "mi_schedule_send": [3, "schedule_send"],
   "mi_cancel_schedule_send": [3, "cancel_schedule_send"],
-  "mi_send_time_extension": [3, "send_time_extension"]
+  "mi_send_time_extension": [3, "send_time_extension"],
+  "mi_send_to_mobile": [3, "send_to_mobile"]
 }
