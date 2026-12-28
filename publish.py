@@ -22,7 +22,6 @@ names=sorted(p.split('/')[1] for p in files if re.fullmatch(r'icons/[A-Za-z0-9_-
 assert names
 html=git('show',rev+':index.html').decode()
 html=re.sub(r"const names='[^']*'", "const names='"+' '.join(names)+"'",html)
-html=re.sub(r",\['原图'.*?\]\]\.map", "].map",html)
 assert 'concept.png' not in html
 (assets/'index.html').write_text(html)
 (assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names)}))
