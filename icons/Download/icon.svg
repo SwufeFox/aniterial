@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="aniterial-download" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Download">
+  <style>
+    .aniterial-download .arrow { transform-origin: 12px 16px }
+    .aniterial-download .tray { transform-origin: 12px 22px }
+    .aniterial-download .check { transform-origin: 12px 10px }
+    @media (prefers-reduced-motion: no-preference) {
+      .aniterial-download .arrow { animation: download-drop .8s ease-in-out }
+      .aniterial-download .tray { animation: download-catch .8s ease-in-out }
+      .aniterial-download .check { animation: download-done .8s ease-out }
+      svg.aniterial-download:hover .arrow { animation-name: download-drop-again }
+      svg.aniterial-download:hover .tray { animation-name: download-catch-again }
+      svg.aniterial-download:hover .check { animation-name: download-done-again }
+    }
+    @keyframes download-drop {
+      0%,100% { transform: none; opacity: 1 }
+      14% { transform: translateY(-1px) scale(1.04,.96) }
+      30% { transform: translateY(2px) scale(.94,1.08); opacity: 1 }
+      39%,70% { transform: translateY(3px) scale(.64,.15); opacity: 0 }
+      78% { transform: translateY(-2px) scale(.76); opacity: 0 }
+      91% { transform: translateY(.35px) scale(1.04,1.03); opacity: 1 }
+    }
+    @keyframes download-catch {
+      0%,29%,100% { transform: none }
+      39% { transform: scale(1.07,.78) }
+      53% { transform: scale(.97,1.08) }
+      68% { transform: scale(1.01,.98) }
+      80% { transform: none }
+    }
+    @keyframes download-done {
+      0%,36%,80%,100% { opacity: 0; transform: translateY(4px) scale(.35) }
+      52% { opacity: 1; transform: scale(1.12) }
+      61%,69% { opacity: 1; transform: none }
+    }
+    @keyframes download-drop-again {
+      0%,100% { transform: none; opacity: 1 }
+      14% { transform: translateY(-1px) scale(1.04,.96) }
+      30% { transform: translateY(2px) scale(.94,1.08); opacity: 1 }
+      39%,70% { transform: translateY(3px) scale(.64,.15); opacity: 0 }
+      78% { transform: translateY(-2px) scale(.76); opacity: 0 }
+      91% { transform: translateY(.35px) scale(1.04,1.03); opacity: 1 }
+    }
+    @keyframes download-catch-again {
+      0%,29%,100% { transform: none }
+      39% { transform: scale(1.07,.78) }
+      53% { transform: scale(.97,1.08) }
+      68% { transform: scale(1.01,.98) }
+      80% { transform: none }
+    }
+    @keyframes download-done-again {
+      0%,36%,80%,100% { opacity: 0; transform: translateY(4px) scale(.35) }
+      52% { opacity: 1; transform: scale(1.12) }
+      61%,69% { opacity: 1; transform: none }
+    }
+  </style>
+  <g fill="#16B5FA">
+    <g class="arrow">
+      <path d="M10 4a2 2 0 0 1 4 0v5.45l.9-.9a2 2 0 0 1 2.83 2.83l-3.61 3.61a3 3 0 0 1-4.24 0l-3.61-3.61A2 2 0 0 1 9.1 8.55l.9.9Z"/>
+    </g>
+    <g class="check" opacity="0">
+      <path d="m7.6 9.6 3 3 5.8-5.8" fill="none" stroke="#16B5FA" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g class="tray" fill="#075AF9">
+    <path d="M2 15a2 2 0 0 1 4 0v1.75Q6 18 7.25 18h9.5Q18 18 18 16.75V15a2 2 0 0 1 4 0v3a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z"/>
+  </g>
+</svg>
