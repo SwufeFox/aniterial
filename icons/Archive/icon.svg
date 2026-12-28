@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="archive-icon" role="img" aria-label="Archive">
+  <style>
+    .archive-icon .bin { transform-origin: 12px 22px; --motion: archive-bin }
+    .archive-icon .grip { transform-origin: 12px 14px; --motion: archive-grip }
+    .archive-icon .lid { transform-origin: 12px 5px; --motion: archive-lid }
+    .archive-icon .start, svg.archive-icon:hover .replay {
+      animation: var(--motion) 0.8s ease-in-out 1;
+    }
+    @keyframes archive-lid {
+      0%, 100% { transform: none }
+      12% { transform: translateY(.65px) }
+      35% { transform: translateY(-1.45px) rotate(-5deg) }
+      53% { transform: translateY(1.5px) }
+      59% { transform: translateY(2.7px) scale(1.04,.96) }
+      73% { transform: translateY(-.55px) rotate(1deg) }
+      86% { transform: translateY(.2px) }
+    }
+    @keyframes archive-bin {
+      0%, 53%, 100% { transform: none }
+      59% { transform: scale(1.055,.90) }
+      73% { transform: scale(.98,1.035) }
+      86% { transform: scale(1.01,.99) }
+    }
+    @keyframes archive-grip {
+      0%, 59%, 100% { transform: none }
+      67% { transform: translateY(1px) scale(1.1,.78) }
+      80% { transform: translateY(-.45px) scale(.94,1.12) }
+      91% { transform: translateY(.14px) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .archive-icon .start, svg.archive-icon:hover .replay { animation: none }
+    }
+  </style>
+  <g class="bin start">
+    <g class="bin replay">
+      <path fill="#FFC527" d="M3 9h18v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+      <g class="grip start">
+        <rect class="grip replay" x="8.25" y="12.8" width="7.5" height="2.4" rx="1.2" fill="white"/>
+      </g>
+    </g>
+  </g>
+  <g class="lid start">
+    <rect class="lid replay" x="1.5" y="2.5" width="21" height="5" rx="2.4" fill="#FFA300"/>
+  </g>
+</svg>
