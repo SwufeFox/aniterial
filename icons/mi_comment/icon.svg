@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_comment" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    @keyframes mi_comment_send {
+      0%   { transform: translateY(1.1px) scale(.87,.8) }
+      16%  { transform: translateY(-.24px) scale(1.035,1.04) }
+      29%  { transform: translateY(.1px) scale(.992,.98) }
+      43%  { transform: none }
+      55%  { transform: translateY(.82px) scale(1.06,.89) }
+      68%  { transform: translateY(-1.06px) scale(.95,1.075) }
+      81%  { transform: translateY(.32px) scale(1.036,.958) }
+      92%  { transform: translateY(-.11px) scale(.99,1.014) }
+      100% { transform: none }
+    }
+    @keyframes mi_comment_fold {
+      0%   { transform: rotate(-9deg) scale(.9,.56) }
+      23%  { transform: rotate(3deg) scale(1,1.07) }
+      37%  { transform: none }
+      57%  { transform: rotate(-10deg) scale(1,.59) }
+      70%  { transform: rotate(6deg) scale(1,1.18) }
+      81%  { transform: rotate(-5deg) scale(1,.82) }
+      91%  { transform: rotate(2deg) scale(1,1.075) }
+      100% { transform: none }
+    }
+    @keyframes mi_comment_write {
+      0%   { opacity: 0; stroke-dashoffset: 12; transform: scaleY(.6) }
+      12%  { opacity: 1 }
+      67%  { stroke-dashoffset: 0; transform: scale(1.05,.93) }
+      85%  { transform: scale(.98,1.06) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_comment .send { --mc-action: mi_comment_send; --mc-origin: 12px 10.5px }
+      svg.mi_comment .fold { --mc-action: mi_comment_fold; --mc-origin: 17px 17.9px }
+      svg.mi_comment .ink { --mc-action: mi_comment_write; --mc-duration: .3s }
+      svg.mi_comment .first { --mc-origin: 6.7px 7px; --mc-wait: .05s }
+      svg.mi_comment .second { --mc-origin: 6.7px 10.5px; --mc-wait: .16s }
+      svg.mi_comment .third { --mc-origin: 6.7px 14px; --mc-wait: .27s }
+      svg.mi_comment .play, svg.mi_comment:hover .replay {
+        transform-origin: var(--mc-origin);
+        animation: var(--mc-action) var(--mc-duration,.8s) cubic-bezier(.29,.05,.35,1) var(--mc-wait,0s) both;
+      }
+      svg.mi_comment:hover .play {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <g class="send play">
+    <g class="replay">
+      <g class="fold play">
+        <g class="replay">
+          <path fill="#0751D5" d="M12.35 16h7v5.74c-.25 0-.43-.09-.68-.25l-3.49-2.32C14.1 18.45 12.7 18.64 12.35 16Z"/>
+          <path d="M15.05 16.05h5.77c-.6.78-.77 1.28-.83 2.24l-.15 2.84c-.02.4-.2.61-.49.61-.16 0-.25-.11-.41-.37l-1.06-1.68c-.51-.81-1.13-1.19-2.02-1.19h-.81Z"/>
+        </g>
+      </g>
+      <path d="M8.05 2.5h7.9c4.04 0 6.25 2.19 6.25 6.13v3.74c0 3.94-2.21 6.13-6.25 6.13h-7.9c-4.04 0-6.25-2.19-6.25-6.13V8.63C1.8 4.69 4.01 2.5 8.05 2.5Z"/>
+      <g class="ink" fill="none" stroke="#FFF" stroke-width="1.82" stroke-linecap="round" stroke-dasharray="12 16">
+        <g class="first play"><g class="replay"><path d="M6.7 7h10.6"/></g></g>
+        <g class="second play"><g class="replay"><path d="M6.7 10.5h10.6"/></g></g>
+        <g class="third play"><g class="replay"><path d="M6.7 14h10.6"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>
