@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_alarm" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke="#FF602D" stroke-width="2.3" stroke-linecap="round">
+  <title>Add alarm</title>
+  <style>
+    .mi_add_alarm .dial {
+      --motion: mi_add_alarm_dial;
+      transform-origin: 12px 13.4px;
+    }
+    .mi_add_alarm .plus {
+      --motion: mi_add_alarm_plus;
+      transform-origin: 12px 13.4px;
+    }
+    .mi_add_alarm .bell-left {
+      --motion: mi_add_alarm_left;
+      transform-origin: 5.05px 4.25px;
+    }
+    .mi_add_alarm .bell-right {
+      --motion: mi_add_alarm_right;
+      transform-origin: 18.95px 4.25px;
+    }
+    svg.mi_add_alarm .play,
+    svg.mi_add_alarm:hover .replay {
+      animation: var(--motion) .8s cubic-bezier(.32,0,.24,1) 1;
+    }
+    svg.mi_add_alarm:hover .play { animation-duration: 0s }
+    @keyframes mi_add_alarm_plus {
+      0%   { transform: translateY(0) rotate(-90deg) scale(1) }
+      15%  { transform: translateY(1.45px) rotate(-104deg) scale(.54,.78) }
+      38%  { transform: translateY(-.92px) rotate(11deg) scale(1.09,1.16) }
+      54%  { transform: translateY(.52px) rotate(-7deg) scale(1.09,.88) }
+      71%  { transform: translateY(-.22px) rotate(3deg) scale(.98,1.06) }
+      85%  { transform: translateY(.08px) rotate(-1deg) scale(1.02,.98) }
+      100% { transform: translateY(0) rotate(0deg) scale(1) }
+    }
+    @keyframes mi_add_alarm_dial {
+      0%, 4%, 100% { transform: none }
+      18% { transform: translateY(.59px) scale(1.068,.93) }
+      36% { transform: translateY(-.43px) scale(.962,1.065) }
+      56% { transform: translateY(.32px) scale(1.042,.962) }
+      73% { transform: translateY(-.12px) scale(.986,1.023) }
+      88% { transform: translateY(.06px) scale(1.008,.993) }
+    }
+    @keyframes mi_add_alarm_left {
+      0%, 15%, 95%, 100% { transform: none }
+      25% { transform: translate(.19px,.58px) rotate(-8deg) }
+      39% { transform: translate(-.47px,-.94px) rotate(19deg) scale(1.04) }
+      51% { transform: translate(.16px,.23px) rotate(-15deg) }
+      62% { transform: translate(-.26px,-.43px) rotate(10deg) }
+      73% { transform: translateY(.16px) rotate(-6deg) }
+      84% { transform: translateY(-.12px) rotate(3deg) }
+    }
+    @keyframes mi_add_alarm_right {
+      0%, 21%, 100% { transform: none }
+      31% { transform: translate(-.16px,.44px) rotate(8deg) }
+      45% { transform: translate(.45px,-.9px) rotate(-20deg) scale(1.045) }
+      57% { transform: translate(-.18px,.28px) rotate(14deg) }
+      68% { transform: translate(.23px,-.45px) rotate(-10deg) }
+      79% { transform: translateY(.15px) rotate(6deg) }
+      90% { transform: translateY(-.1px) rotate(-3deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_add_alarm .play,
+      svg.mi_add_alarm:hover .replay { animation: none }
+    }
+  </style>
+  <g class="dial play">
+    <g class="dial replay">
+      <circle cx="12" cy="13.4" r="7.35"/>
+    </g>
+  </g>
+  <g class="plus play" stroke="#ED4B12" stroke-width="2.4">
+    <g class="plus replay">
+      <path d="M9 13.4h6M12 10.4v6"/>
+    </g>
+  </g>
+  <g class="bell-left play" stroke-width="2.45">
+    <g class="bell-left replay">
+      <path d="M3.3 5.55 6.8 2.95"/>
+    </g>
+  </g>
+  <g class="bell-right play" stroke-width="2.45">
+    <g class="bell-right replay">
+      <path d="M17.2 2.95 20.7 5.55"/>
+    </g>
+  </g>
+</svg>
