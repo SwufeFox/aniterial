@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_table_chart" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    svg.mi_table_chart .tc-header { transform-origin: 12px 8.15px; }
+    svg.mi_table_chart .tc-left { transform-origin: 4.75px 9.2px; }
+    svg.mi_table_chart .tc-center { transform-origin: 12px 9.2px; }
+    svg.mi_table_chart .tc-right { transform-origin: 19.25px 9.2px; }
+
+    @keyframes mi_table_chart_drop {
+      0% { transform: translateY(-1.55px) scale(.88,.78); animation-timing-function: ease-in; }
+      19% { transform: translateY(.48px) scale(1.035,.77); }
+      34% { transform: translateY(-.38px) scale(.973,1.09); }
+      48% { transform: translateY(.16px) scale(1.015,.955); }
+      62% { transform: translateY(-.06px) scale(.995,1.02); }
+      78%, 100% { transform: translateY(0) scale(1,1); }
+    }
+    @keyframes mi_table_chart_extend {
+      0% { transform: translateY(.35px) scale(1.025,.45); }
+      12% { transform: translateY(.52px) scale(1.085,.36); }
+      43% { transform: translateY(0) scale(.94,1.085); }
+      63% { transform: translateY(.06px) scale(1.035,.943); }
+      81% { transform: translateY(0) scale(.987,1.022); }
+      100% { transform: translateY(0) scale(1,1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_table_chart .tc-header > g,
+      svg.mi_table_chart:hover > .tc-header {
+        animation: mi_table_chart_drop .8s ease-in-out both;
+      }
+      svg.mi_table_chart .tc-col > g,
+      svg.mi_table_chart:hover > .tc-col {
+        animation: mi_table_chart_extend .52s cubic-bezier(.37,0,.24,1) var(--tc-lag) both;
+      }
+    }
+  </style>
+  <g class="tc-header" fill="#0985F8">
+    <g class="tc-header">
+      <path d="M1.65 8.15V6.85C1.65 4.56 3.21 3 5.5 3H18.5C20.79 3 22.35 4.56 22.35 6.85V8.15Z"/>
+    </g>
+  </g>
+  <g class="tc-col tc-left" style="--tc-lag:.1s">
+    <g class="tc-left">
+      <path d="M1.65 9.2H7.85V20.7Q7.85 21 7.55 21H5.5C3.21 21 1.65 19.44 1.65 17.15Z"/>
+    </g>
+  </g>
+  <g class="tc-col tc-center" style="--tc-lag:.19s">
+    <g class="tc-center">
+      <path d="M8.9 9.2H15.1V20.7Q15.1 21 14.8 21H9.2Q8.9 21 8.9 20.7Z"/>
+    </g>
+  </g>
+  <g class="tc-col tc-right" style="--tc-lag:.28s">
+    <g class="tc-right">
+      <path d="M16.15 9.2H22.35V17.15C22.35 19.44 20.79 21 18.5 21H16.45Q16.15 21 16.15 20.7Z"/>
+    </g>
+  </g>
+</svg>
