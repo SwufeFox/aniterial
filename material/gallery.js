@@ -281,5 +281,6 @@ const gallery = {
   "mi_view_compact": [1, "view_compact"],
   "mi_view_timeline": [1, "view_timeline"],
   "mi_view_comfortable": [1, "view_comfortable", "view_comfy"],
-  "mi_view_headline": [1, "view_headline"]
+  "mi_view_headline": [1, "view_headline"],
+  "mi_table_rows": [2, "table_rows"]
 }

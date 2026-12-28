@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_table_rows" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    svg.mi_table_rows .first { --wave: mi_table_rows_up; --axis: 5.5px }
+    svg.mi_table_rows .middle { --wave: mi_table_rows_push; --axis: 12px }
+    svg.mi_table_rows .last { --wave: mi_table_rows_down; --axis: 18.5px }
+    svg.mi_table_rows .row, svg.mi_table_rows .row > g {
+      transform-box: view-box;
+      transform-origin: 12px var(--axis);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_table_rows .row, svg.mi_table_rows:hover .row > g {
+        animation: var(--wave) 0.8s cubic-bezier(.38,0,.23,1) 1;
+      }
+      svg.mi_table_rows:hover .row { transform: none !important }
+    }
+    @keyframes mi_table_rows_push {
+      0%, 100% { transform: scale(1) }
+      13% { transform: scale(1.11,.63) }
+      31% { transform: scale(.82,1.52) }
+      50% { transform: scale(1.07,.81) }
+      66% { transform: scale(.963,1.1) }
+      82% { transform: scale(1.014,.965) }
+    }
+    @keyframes mi_table_rows_up {
+      0%, 5%, 96%, 100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(.62px) scale(.965,1.07) }
+      36% { transform: translateY(-2.36px) scale(1.075,.78) }
+      56% { transform: translateY(.58px) scale(.94,1.12) }
+      72% { transform: translateY(-.33px) scale(1.026,.94) }
+      85% { transform: translateY(.12px) scale(.991,1.02) }
+    }
+    @keyframes mi_table_rows_down {
+      0%, 10%, 100% { transform: translateY(0) scale(1) }
+      21% { transform: translateY(-.46px) scale(.965,1.07) }
+      43% { transform: translateY(2.36px) scale(1.075,.78) }
+      62% { transform: translateY(-.54px) scale(.94,1.12) }
+      78% { transform: translateY(.33px) scale(1.026,.94) }
+      90% { transform: translateY(-.12px) scale(.991,1.02) }
+    }
+  </style>
+  <g class="row first">
+    <g>
+      <rect x="2" y="3.8" width="20" height="4" rx="2" fill="#098EFF"/>
+      <rect x="2" y="3.2" width="20" height="4" rx="2"/>
+    </g>
+  </g>
+  <g class="row middle">
+    <g>
+      <rect x="2" y="10.3" width="20" height="4" rx="2" fill="#098EFF"/>
+      <rect x="2" y="9.7" width="20" height="4" rx="2"/>
+    </g>
+  </g>
+  <g class="row last">
+    <g>
+      <rect x="2" y="16.8" width="20" height="4" rx="2" fill="#098EFF"/>
+      <rect x="2" y="16.2" width="20" height="4" rx="2"/>
+    </g>
+  </g>
+</svg>
