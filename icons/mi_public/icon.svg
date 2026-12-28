@@ -1,59 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mi-public" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Public">
+<svg xmlns="http://www.w3.org/2000/svg" id="public-globe" width="128" height="128" viewBox="0 0 24 24">
   <style>
-    .mi-public .globe, .mi-public .seas {
-      transform-origin: 12px 12px;
-      animation: mi-public-bounce 800ms ease-in-out;
+    #public-globe .sphere, #public-globe .land, #public-globe .depth {
+      transform-origin:12px 12px;
+      animation-duration:.8s;
+      animation-timing-function:ease-in-out;
     }
-    .mi-public .seas { animation-name: mi-public-turn }
-    svg.mi-public:hover .globe { animation-name: mi-public-bounce-again }
-    svg.mi-public:hover .seas { animation-name: mi-public-turn-again }
-    @keyframes mi-public-bounce {
-      0%,100% { transform: none }
-      16% { transform: translateY(.8px) scale(1.09,.91) }
-      40% { transform: translateY(-1px) scale(.96,1.06) }
-      72% { transform: translateY(.5px) scale(1.05,.95) }
-      87% { transform: translateY(-.18px) scale(.985,1.015) }
+    #public-globe .sphere {animation-name:public-bounce}
+    #public-globe .land {animation-name:public-turn}
+    #public-globe .depth {animation-name:public-wave}
+    #public-globe:hover .sphere {animation-name:public-rebound}
+    #public-globe:hover .land {animation-name:public-spin}
+    #public-globe:hover .depth {animation-name:public-ripple}
+    @keyframes public-bounce {
+      0%,100% {transform:none}
+      14% {transform:scale(1.06,.92)}
+      42% {transform:scale(.96,1.045)}
+      74% {transform:scale(1.035,.97)}
     }
-    @keyframes mi-public-bounce-again {
-      0%,100% { transform: none }
-      16% { transform: translateY(.8px) scale(1.09,.91) }
-      40% { transform: translateY(-1px) scale(.96,1.06) }
-      72% { transform: translateY(.5px) scale(1.05,.95) }
-      87% { transform: translateY(-.18px) scale(.985,1.015) }
+    @keyframes public-rebound {
+      0%,100% {transform:none}
+      14% {transform:scale(1.06,.92)}
+      42% {transform:scale(.96,1.045)}
+      74% {transform:scale(1.035,.97)}
     }
-    @keyframes mi-public-turn {
-      0%,10% { transform: rotate(0deg) }
-      22% { transform: rotate(-16deg) }
-      77% { transform: rotate(371deg) }
-      90% { transform: rotate(358deg) }
-      100% { transform: rotate(360deg) }
+    @keyframes public-turn {
+      0% {transform:translateX(-24px)}
+      12% {transform:translateX(-24.7px)}
+      75% {transform:translateX(.85px)}
+      90% {transform:translateX(-.13px)}
+      100% {transform:none}
     }
-    @keyframes mi-public-turn-again {
-      0%,10% { transform: rotate(0deg) }
-      22% { transform: rotate(-16deg) }
-      77% { transform: rotate(371deg) }
-      90% { transform: rotate(358deg) }
-      100% { transform: rotate(360deg) }
+    @keyframes public-spin {
+      0% {transform:translateX(-24px)}
+      12% {transform:translateX(-24.7px)}
+      75% {transform:translateX(.85px)}
+      90% {transform:translateX(-.13px)}
+      100% {transform:none}
     }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-public .globe, .mi-public .seas { animation: none !important }
+    @keyframes public-wave {
+      0%,22%,100% {transform:none}
+      55% {transform:rotate(-18deg)}
+      84% {transform:rotate(6deg)}
+    }
+    @keyframes public-ripple {
+      0%,22%,100% {transform:none}
+      55% {transform:rotate(-18deg)}
+      84% {transform:rotate(6deg)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      #public-globe g {animation:none!important}
     }
   </style>
-  <g class="globe">
-    <circle cx="12" cy="12" r="10" fill="#0039e6"/>
-    <g class="seas" fill="#00f0cc">
-      <path d="M14.55 4.9 Q14.55 4.25 15.16 4.65
-        A8 8 0 0 1 18 17.29 Q17.66 17.64 17.53 17.17
-        Q17.22 16 16 16 H15.55 Q14.9 16 14.9 15.35
-        V13.15 Q14.9 12 13.75 12 H8.75 Q7.85 12 7.85 11.1
-        V10.4 Q7.85 9.55 8.7 9.55 H9.95 Q10.85 9.55 10.85 8.65
-        V7.55 Q10.85 6.8 11.6 6.8 H13
-        C13.88 6.8 14.55 6.15 14.55 5.25Z"/>
-      <path d="M4.11 10.68 Q4.23 10.07 4.72 10.54
-        L8.83 14.65 Q9.05 14.87 9.05 15.2 V16.1
-        C9.05 17 9.72 17.62 10.53 17.67
-        Q11.12 17.71 11.12 18.27 V19.3 Q11.12 20 10.42 19.84
-        A8 8 0 0 1 4.11 10.68Z"/>
+  <defs>
+    <clipPath id="public-ocean"><circle cx="12" cy="12" r="10.5"/></clipPath>
+    <g id="public-map" fill="white">
+      <path id="public-americas" d="M3 8 Q4.7 5 6.1 5.5 L7 5.8 Q8.3 6.4 7.4 7.3 L7 7.7 Q6.5 8.4 7.4 8.6 L8.6 8 Q9.6 7.6 10 8.5 Q10.4 9.4 9.3 9.8 L8 10.3 Q7.2 10.6 6.9 11.5 Q5.1 10.5 5 11.6 Q5 12.5 6.9 12.4 Q8.1 12 9 12.8 L10.6 13.6 Q11.8 14.2 10.9 15.6 L9 18 Q8.4 18.7 8.6 19.7 Q8.6 20.6 7.8 20 Q6.6 19 6.8 16.8 Q6.9 16.2 6.2 15.8 Q5.1 15.1 5.6 13.9 Q5.9 13.4 5.1 13 Q1.6 11.6 3 8Z"/>
+      <path id="public-greenland" d="M9.3 4.4 Q10 3.6 11.8 3.7 C13.3 3.7 13.2 5 12.1 5.7 L11 6.6 Q10.1 7.2 9.9 6.1 C9.8 5.4 8.6 5.2 9.3 4.4Z"/>
+      <path id="public-eurasia" d="M14 8.6 Q14.3 7.7 15.3 7.6 Q16.6 7.5 16.6 6.9 Q16.6 6.6 16 6.7 C14.8 6.9 15.6 5.1 17 5.2 Q19.7 5.4 21 9 Q22 11.8 20.1 11.3 Q20.3 12.8 19.4 12.4 L18.2 10.8 Q17.6 10 18.2 9.6 Q18.6 8.9 17.7 9.2 Q16.5 9.8 16 9.1 Q15.6 8.7 14.7 9.2 Q13.5 9.8 14 8.6Z"/>
+      <path id="public-africa" d="M13.1 10.6 Q14.1 9.7 15.3 10.1 L16.6 10.6 Q17.2 10.7 17.6 11.8 Q17.9 12.7 18.9 13 Q19.7 13.4 18.8 14.4 L18 15.3 Q17.8 17.2 16.7 18.3 Q15.5 19.4 15.1 17.4 L14.8 14.8 Q14.7 13.9 13.6 14 Q12.2 14.1 12.2 12.7 Q12.2 11.6 13.1 10.6Z"/>
+    </g>
+  </defs>
+  <g class="sphere" clip-path="url(#public-ocean)">
+    <circle cx="12" cy="12" r="10.5" fill="#25acff"/>
+    <g class="land">
+      <use href="#public-map"/>
+      <use href="#public-map" x="24"/>
+    </g>
+    <g class="depth" fill="#0782ea">
+      <path d="M2 16 Q12 26.6 22 16 V24 H2Z"/>
     </g>
   </g>
 </svg>
