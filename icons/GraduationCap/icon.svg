@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="graduation-cap" role="img" aria-label="Graduation cap">
+  <style>
+    .graduation-cap .gc-hat { transform-origin: 12px 20.5px }
+    .graduation-cap .gc-tassel { transform-origin: 19.75px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .graduation-cap .gc-hat.gc-load,
+      svg.graduation-cap:hover .gc-hat.gc-replay { animation: gc-toss .8s ease-in-out }
+      .graduation-cap .gc-tassel.gc-load,
+      svg.graduation-cap:hover .gc-tassel.gc-replay { animation: gc-swing .8s ease-in-out }
+    }
+    @keyframes gc-toss {
+      0%, 85%, 100% { transform: none }
+      15% { transform: scale(1.055,.89) }
+      40% { transform: translate(1.15px,-2.55px) rotate(-9deg) }
+      61% { transform: rotate(2deg) scale(1.04,.93) }
+      73% { transform: translateY(-.45px) rotate(-1deg) }
+    }
+    @keyframes gc-swing {
+      0%, 15%, 100% { transform: none }
+      32% { transform: rotate(14deg) }
+      52% { transform: rotate(-10deg) }
+      68% { transform: rotate(13deg) }
+      81% { transform: rotate(-7deg) }
+      92% { transform: rotate(3deg) }
+    }
+  </style>
+  <g class="gc-hat gc-load">
+    <g class="gc-hat gc-replay">
+      <path fill="#59319D" d="M5 10h12.8v6.6c0 2.35-2.87 4-6.4 4S5 18.95 5 16.6Z"/>
+      <path fill="#9D6BFA" d="M10.45 3.87a3.2 3.2 0 0 1 3.1 0l7.8 4.41c1.15.65 1.15 1.99 0 2.64l-7.8 4.41a3.2 3.2 0 0 1-3.1 0l-7.8-4.41c-1.15-.65-1.15-1.99 0-2.64Z"/>
+      <g fill="#FFC107" stroke="#FFC107" stroke-width="1.5" stroke-linecap="round">
+        <circle cx="12" cy="9.2" r="1.5" stroke="none"/>
+        <path d="M12 9.2 19.75 12"/>
+        <g class="gc-tassel gc-load">
+          <g class="gc-tassel gc-replay">
+            <path d="M19.75 12v5"/>
+            <path stroke="none" d="M18.48 16.78a1.35 1.35 0 0 1 2.54 0l.93 2.45c.37 1.02-1.11 1.46-1.46.49-.16.83-1.32.83-1.48 0-.35.97-1.83.53-1.46-.49Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
