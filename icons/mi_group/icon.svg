@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-group" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Group">
+  <style>
+    .mi-group .arrival, .mi-group .replay {
+      transform-box: view-box;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.36,0,.23,1);
+    }
+    .mi-group .near-body { transform-origin: 8.6px 20.2px; animation-name: mi-group-lead; }
+    .mi-group .near-head { transform-origin: 8.6px 7.5px; animation-name: mi-group-nod; }
+    .mi-group .far-body { transform-origin: 16.85px 17.95px; animation-name: mi-group-join; }
+    .mi-group .far-head { transform-origin: 16.85px 7.45px; animation-name: mi-group-reply; }
+    .mi-group .replay { transform-origin: inherit; }
+    svg.mi-group:hover .arrival { animation-duration: 0s; }
+    svg.mi-group:hover .replay { animation-name: inherit; }
+
+    @keyframes mi-group-lead {
+      0%, 100% { transform: none; }
+      14% { transform: translate(-.36px,.1px) scale(1.055,.86); }
+      36% { transform: translate(.7px,-.5px) scale(.94,1.075); }
+      54% { transform: translate(.43px,.08px) scale(1.055,.91); }
+      70% { transform: translate(-.16px,0) scale(.98,1.035); }
+      85% { transform: translate(.06px,0) scale(1.008,.987); }
+    }
+    @keyframes mi-group-nod {
+      0%, 100% { transform: none; }
+      16% { transform: translate(-.62px,1.27px) scale(1.085,.885); }
+      38% { transform: translate(.53px,-1.65px) scale(.93,1.1); }
+      57% { transform: translate(.18px,.93px) scale(1.07,.91); }
+      73% { transform: translate(-.33px,-.55px) scale(.97,1.035); }
+      87% { transform: translate(.08px,.16px) scale(1.012,.985); }
+    }
+    @keyframes mi-group-join {
+      0%, 14%, 100% { transform: none; }
+      29% { transform: translate(.38px,.1px) scale(1.055,.84); }
+      49% { transform: translate(-.72px,-.66px) scale(.935,1.09); }
+      67% { transform: translate(-.35px,.12px) scale(1.065,.9); }
+      81% { transform: translate(.18px,0) scale(.98,1.04); }
+      92% { transform: translate(-.04px,0) scale(1.01,.986); }
+    }
+    @keyframes mi-group-reply {
+      0%, 16%, 100% { transform: none; }
+      31% { transform: translate(.84px,1.14px) scale(1.1,.865); }
+      51% { transform: translate(-.52px,-1.93px) scale(.92,1.115); }
+      69% { transform: translate(-.33px,.87px) scale(1.07,.91); }
+      83% { transform: translate(.33px,-.57px) scale(.96,1.05); }
+      93% { transform: translate(-.08px,.14px) scale(1.016,.98); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-group .arrival, .mi-group .replay { animation: none !important; }
+    }
+  </style>
+  <g fill="#008FFF">
+    <g class="arrival far-body">
+      <path class="replay" d="M11.25 15.95C11.25 13.31 13.9 11.6 16.85 11.6S22.45 13.31 22.45 15.95C22.45 17.2 21.76 17.95 20.46 17.95H13.24C11.94 17.95 11.25 17.2 11.25 15.95Z"/>
+    </g>
+    <g class="arrival far-head">
+      <circle class="replay" cx="16.85" cy="7.45" r="3.12"/>
+    </g>
+  </g>
+  <g fill="#4BB5FF">
+    <g class="arrival near-body">
+      <path class="replay" d="M1.55 17.75C1.55 14.52 4.82 12.45 8.6 12.45S15.65 14.52 15.65 17.75C15.65 19.32 14.76 20.2 13.2 20.2H4C2.44 20.2 1.55 19.32 1.55 17.75Z"/>
+    </g>
+    <g class="arrival near-head">
+      <circle class="replay" cx="8.6" cy="7.5" r="3.85"/>
+    </g>
+  </g>
+</svg>
