@@ -149,6 +149,7 @@ const gallery = {
   "mi_language": [3, "language"],
   "mi_last_page": [1, "last_page"],
   "mi_local_florist": [7, "local_florist"],
+  "mi_loop": [4, "loop"],
   "mi_map": [7, "map"],
   "mi_menu": [1, "menu"],
   "mi_person": [3, "person"],
