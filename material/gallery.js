@@ -260,5 +260,6 @@ const gallery = {
   "mi_alarm_off": [1, "alarm_off"],
   "mi_snooze": [1, "snooze"],
   "mi_timer_off": [1, "timer_off"],
-  "mi_timelapse": [1, "timelapse"]
+  "mi_timelapse": [1, "timelapse"],
+  "mi_more_vert": [1, "more_vert"]
 }
