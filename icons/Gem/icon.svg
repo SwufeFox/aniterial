@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gem" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Gem">
+  <style>
+    @keyframes gem-bounce {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.8px) scale(1.06,.87) }
+      40% { transform: translateY(-1.15px) rotate(-6deg) scale(.94,1.1) }
+      63% { transform: translateY(.55px) rotate(3deg) scale(1.04,.93) }
+      80% { transform: translateY(-.25px) rotate(-1deg) scale(.99,1.03) }
+    }
+    @keyframes gem-flash {
+      0%, 20%, 100% { transform: none; fill: #96efff }
+      35% { transform: scaleX(.74); fill: #6de2ff }
+      54% { transform: scaleX(1.18); fill: #ecffff }
+      76% { transform: scaleX(.96); fill: #8deaff }
+    }
+    @keyframes gem-spark {
+      0%, 30%, 100% { transform: none; opacity: 1 }
+      45% { transform: translate(-.7px,.7px) scale(.15); opacity: 0 }
+      64% { transform: translate(.6px,-.6px) scale(1.22); opacity: 1 }
+      82% { transform: scale(.88) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.gem .body { transform-origin: 12px 12px; --motion: gem-bounce }
+      svg.gem .facet { transform-origin: 12px 10px; --motion: gem-flash }
+      svg.gem .glint { transform-origin: 6px 6.5px; --motion: gem-spark }
+      svg.gem .load, svg.gem:hover .replay {
+        animation: var(--motion) .8s ease-in-out 1;
+      }
+    }
+  </style>
+  <g class="body load">
+    <g class="body replay">
+      <path fill="#098ff5" d="M1 10Q1 9 1.65 8.2L4.95 4.1Q5.85 3 7.35 3H16.65Q18.15 3 19.05 4.1L22.35 8.2Q23 9 23 10Q23 10.85 22.35 11.65L13.65 21.8Q12 23.7 10.35 21.8L1.65 11.65Q1 10.85 1 10Z"/>
+      <path fill="#18a6ff" d="M1 10Q1 9 1.65 8.2L4.95 4.1Q5.85 3 7.35 3H16.65Q18.15 3 19.05 4.1L22.35 8.2Q23 9 23 10Z"/>
+      <g class="facet load" fill="#96efff">
+        <path class="facet replay" d="M12 3 17.1 10 12 21 6.9 10Z"/>
+      </g>
+      <g class="glint load">
+        <path class="glint replay" d="M5.1 7.5 6.9 5.5" stroke="white" stroke-width="1.45" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
