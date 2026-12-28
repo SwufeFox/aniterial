@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-local-florist">
+  <style>
+    .mi-local-florist .bloom {
+      transform-origin:12px 8px;
+      animation:florist-bloom 800ms ease-in-out;
+    }
+    .mi-local-florist .leaf {
+      transform-origin:12px 21.2px;
+      animation:florist-open 680ms ease-in-out 120ms;
+    }
+    svg.mi-local-florist:hover .bloom {animation-name:florist-bloom-again}
+    svg.mi-local-florist:hover .leaf {animation-name:florist-open-again}
+    @keyframes florist-bloom {
+      0%,100% {transform:none}
+      22% {transform:translateY(1.6px) rotate(-14deg) scale(.82,.68)}
+      53% {transform:translateY(-.36px) rotate(8deg) scale(1.08,1.1)}
+      76% {transform:translateY(.18px) rotate(-3deg) scale(.98,.96)}
+    }
+    @keyframes florist-bloom-again {
+      0%,100% {transform:none}
+      22% {transform:translateY(1.6px) rotate(-14deg) scale(.82,.68)}
+      53% {transform:translateY(-.36px) rotate(8deg) scale(1.08,1.1)}
+      76% {transform:translateY(.18px) rotate(-3deg) scale(.98,.96)}
+    }
+    @keyframes florist-open {
+      0%,100% {transform:none}
+      20% {transform:rotate(6deg) scale(.88)}
+      50% {transform:rotate(-12deg) scale(1.05)}
+      78% {transform:rotate(2deg)}
+    }
+    @keyframes florist-open-again {
+      0%,100% {transform:none}
+      20% {transform:rotate(6deg) scale(.88)}
+      50% {transform:rotate(-12deg) scale(1.05)}
+      78% {transform:rotate(2deg)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi-local-florist g {animation:none!important}
+    }
+  </style>
+  <g fill="#009980">
+    <g class="leaf">
+      <path d="M12 21.2C7.7 21.2 4.13 17.94 3.61 13.89C3.52 13.2 4 12.7 4.7 12.8C8.83 13.37 12 16.95 12 21.2Z"/>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="leaf">
+        <path d="M12 21.2C7.7 21.2 4.13 17.94 3.61 13.89C3.52 13.2 4 12.7 4.7 12.8C8.83 13.37 12 16.95 12 21.2Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="bloom" fill="#DF0062">
+    <path fill-rule="evenodd" d="M9.66 3.95
+      C9.46 .56 14.54 .56 14.34 3.95
+      C17.18 2.08 19.72 6.48 16.68 8
+      C19.72 9.52 17.18 13.92 14.34 12.05
+      C14.54 15.44 9.46 15.44 9.66 12.05
+      C6.82 13.92 4.28 9.52 7.32 8
+      C4.28 6.48 6.82 2.08 9.66 3.95Z
+      M14.35 8A2.35 2.35 0 1 0 9.65 8A2.35 2.35 0 1 0 14.35 8Z"/>
+  </g>
+</svg>
