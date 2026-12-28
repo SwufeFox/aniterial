@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_unarchive">
+  <style>
+    svg.mi_unarchive .bin { --motion: mi_unarchive_bin; transform-origin: 12px 22px; }
+    svg.mi_unarchive .inside { --motion: mi_unarchive_inside; transform-origin: 12px 8.5px; }
+    svg.mi_unarchive .lid { --motion: mi_unarchive_lid; transform-origin: 12px 4.55px; }
+    svg.mi_unarchive .inset { --motion: mi_unarchive_inset; transform-origin: 12px 3.9px; }
+    svg.mi_unarchive .arrow { --motion: mi_unarchive_arrow; transform-origin: 12px 14.5px; }
+    svg.mi_unarchive:not(:hover) .load,
+    svg.mi_unarchive:hover .replay {
+      animation: var(--motion) .8s cubic-bezier(.35, 0, .28, 1) 1;
+    }
+    @keyframes mi_unarchive_bin {
+      0%, 100% { transform: scale(1); }
+      16% { transform: scale(1.065, .895); }
+      32% { transform: scale(.975, 1.035); }
+      48% { transform: scale(1.04, .91); }
+      66% { transform: scale(.99, 1.025); }
+      78% { transform: scale(1.03, .956); }
+      90% { transform: scale(.99, 1.012); }
+    }
+    @keyframes mi_unarchive_inside {
+      0%, 18% { transform: translateY(0); }
+      37% { transform: translateY(-3.28px); }
+      49% { transform: translateY(-3.65px); }
+      57% { transform: translateY(-3.42px); }
+      76%, 100% { transform: translateY(0); }
+    }
+    @keyframes mi_unarchive_lid {
+      0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+      16% { transform: translateY(1.5px) rotate(0deg) scale(1.052, .91); }
+      36% { transform: translateY(-1.62px) rotate(-4deg) scale(.974, .56); }
+      50% { transform: translateY(-1.67px) rotate(2.6deg) scale(.985, .61); }
+      61% { transform: translateY(-1.33px) rotate(-1.4deg) scale(.997, .71); }
+      76% { transform: translateY(.96px) rotate(.5deg) scale(1.045, .91); }
+      86% { transform: translateY(-.43px) rotate(-.6deg) scale(.99, 1.035); }
+      94% { transform: translateY(.12px) rotate(0deg) scale(1.008, .99); }
+    }
+    @keyframes mi_unarchive_inset {
+      0%, 20%, 100% { transform: scale(1); }
+      41% { transform: scale(1.13, 1.65); }
+      63% { transform: scale(1.04, 1.3); }
+      80% { transform: scale(.9, .85); }
+      93% { transform: scale(1.025, 1.05); }
+    }
+    @keyframes mi_unarchive_arrow {
+      0%, 100% { transform: translateY(0) scale(1); }
+      20% { transform: translateY(1.72px) scale(1.14, .79); }
+      37% { transform: translateY(-2.96px) scale(.885, 1.21); }
+      49% { transform: translateY(-4.46px) scale(1.06, .97); }
+      56% { transform: translateY(-4.03px) scale(1, 1.035); }
+      72% { transform: translateY(.88px) scale(.95, 1.09); }
+      78% { transform: translateY(1.09px) scale(1.12, .825); }
+      89% { transform: translateY(-.42px) scale(.965, 1.06); }
+      96% { transform: translateY(.09px) scale(1.02, .978); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_unarchive .load, svg.mi_unarchive .replay { animation: none !important; }
+    }
+  </style>
+  <g class="inside load">
+    <g class="inside replay">
+      <rect x="3.5" y="8.5" width="17" height="6.5" rx="1.25" fill="#F6A326"/>
+    </g>
+  </g>
+  <g class="bin load">
+    <g class="bin replay">
+      <path fill="#FFC649" d="M2.8 7.85H21.2V17.65C21.2 20.43 19.63 22 16.85 22H7.15C4.37 22 2.8 20.43 2.8 17.65Z"/>
+    </g>
+  </g>
+  <g class="lid load">
+    <g class="lid replay">
+      <path fill="#F6A326" d="M5.34 2H18.66Q19.75 2 20.42 2.8L21.87 4.53Q22.27 5 22.27 5.65C22.27 6.53 21.72 7.05 20.88 7.05H3.12C2.28 7.05 1.73 6.53 1.73 5.65Q1.73 5 2.13 4.53L3.58 2.8Q4.25 2 5.34 2Z"/>
+      <g class="inset load">
+        <g class="inset replay">
+          <rect x="6" y="3.4" width="12" height="1" rx=".5" fill="#FFF19B"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="arrow load">
+    <g class="arrow replay">
+      <path fill="#FFF" d="M11.31 10.16Q12 9.46 12.69 10.16L16.43 14.03C16.96 14.58 16.61 15.35 15.87 15.35H13.55V17.74Q13.55 19.28 12 19.28Q10.45 19.28 10.45 17.74V15.35H8.13C7.39 15.35 7.04 14.58 7.57 14.03Z"/>
+    </g>
+  </g>
+</svg>
