@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_play_circle_fill" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Play">
+  <style>
+    svg.mi_play_circle_fill g {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_play_circle_fill .pcf-glyph {
+      transform-origin: 12.25px 12px;
+    }
+    @keyframes mi_play_circle_fill_press {
+      0%, 100% { transform: translateY(0) scale(1); }
+      17% { transform: translateY(.96px) scale(1.065, .82); }
+      34% { transform: translateY(-.35px) scale(.935, 1.06); }
+      50% { transform: translateY(.26px) scale(1.046, .955); }
+      65% { transform: translateY(-.13px) scale(.978, 1.022); }
+      82% { transform: translateY(.05px) scale(1.008, .99); }
+    }
+    @keyframes mi_play_circle_fill_play {
+      0%, 6%, 100% { transform: translateX(0) scale(1); }
+      23% { transform: translateX(-1.08px) scale(.78, 1.07); }
+      41% { transform: translateX(1.6px) scale(1.13, .85); }
+      55% { transform: translateX(-.64px) scale(.91, 1.064); }
+      70% { transform: translateX(.31px) scale(1.042, .97); }
+      85% { transform: translateX(-.11px) scale(.984, 1.012); }
+    }
+    @keyframes mi_play_circle_fill_sweep {
+      0%, 12%, 100% { transform: rotate(0); }
+      30% { transform: rotate(17deg); }
+      50% { transform: rotate(-28deg); }
+      67% { transform: rotate(9deg); }
+      84% { transform: rotate(-3deg); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_play_circle_fill .pcf-load,
+      svg.mi_play_circle_fill:hover .pcf-replay {
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.32, 0, .38, 1);
+      }
+      svg.mi_play_circle_fill .pcf-disc { animation-name: mi_play_circle_fill_press; }
+      svg.mi_play_circle_fill .pcf-glyph { animation-name: mi_play_circle_fill_play; }
+      svg.mi_play_circle_fill .pcf-accent { animation-name: mi_play_circle_fill_sweep; }
+      svg.mi_play_circle_fill:hover .pcf-load { animation-duration: 0s; }
+      svg.mi_play_circle_fill:not(:hover) .pcf-replay { animation-name: none; }
+    }
+  </style>
+  <g class="pcf-disc pcf-load">
+    <g class="pcf-disc pcf-replay">
+      <circle cx="12" cy="12" r="10.2" fill="#339CFF"/>
+      <g class="pcf-accent pcf-load">
+        <g class="pcf-accent pcf-replay">
+          <path fill="#176FEA" d="M21.3 10.15A9.5 9.5 0 0 1 8.7 20.9C15.16 21.61 21.6 16.1 21.3 10.15Z"/>
+        </g>
+      </g>
+      <g class="pcf-glyph pcf-load">
+        <g class="pcf-glyph pcf-replay">
+          <path fill="#FFF" d="M8.46 8.12C8.46 6.78 9.3 6.37 10.53 7.08L16.55 10.56C18.19 11.51 18.19 12.49 16.55 13.44L10.53 16.92C9.3 17.63 8.46 17.22 8.46 15.88Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
