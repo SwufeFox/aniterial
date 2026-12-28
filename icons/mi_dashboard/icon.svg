@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_dashboard" fill="#FFC544" role="img" aria-label="Dashboard">
+  <style>
+    .mi_dashboard .tall {
+      --wind: scale(.975, 1.05);
+      --squish: scale(1.065, .54);
+      --swap: scale(1, .6);
+      --snap: scale(.965, 1.09);
+      --bounce: scale(1.025, .965);
+    }
+    .mi_dashboard .short {
+      --wind: scale(1.035, .91);
+      --squish: scale(.96, 1.74);
+      --swap: scale(1, 1.667);
+      --snap: scale(1.07, .855);
+      --bounce: scale(.98, 1.055);
+    }
+    .mi_dashboard .left { --motion: mi_dashboard_left; }
+    .mi_dashboard .right { --motion: mi_dashboard_right; }
+    .mi_dashboard .play, .mi_dashboard .replay {
+      transform-box: view-box;
+      transform-origin: var(--anchor);
+    }
+    .mi_dashboard .play, svg.mi_dashboard:hover .replay {
+      animation: var(--motion) .8s cubic-bezier(.36, 0, .24, 1) both;
+    }
+    svg.mi_dashboard:hover .play { animation-delay: -.8s; }
+    @keyframes mi_dashboard_left {
+      0%, 94%, 100% { transform: scale(1); }
+      9%  { transform: var(--wind); }
+      33% { transform: var(--squish); }
+      47% { transform: var(--swap); }
+      67% { transform: var(--snap); }
+      81% { transform: var(--bounce); }
+    }
+    @keyframes mi_dashboard_right {
+      0%, 6%, 100% { transform: scale(1); }
+      15% { transform: var(--wind); }
+      39% { transform: var(--squish); }
+      53% { transform: var(--swap); }
+      73% { transform: var(--snap); }
+      87% { transform: var(--bounce); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_dashboard .play, svg.mi_dashboard:hover .replay { animation: none; }
+    }
+  </style>
+  <g class="left">
+    <g class="tall replay" style="--anchor: 6.5px 2px">
+      <g class="play">
+        <rect x="2" y="2" width="9" height="11.25" rx="2.4"/>
+        <path fill="#FF9D00" d="M2 10.85c0 .91 1.2 1.58 2.65 1.58h3.7c1.45 0 2.65-.67 2.65-1.58a2.4 2.4 0 0 1-2.4 2.4H4.4a2.4 2.4 0 0 1-2.4-2.4Z"/>
+      </g>
+    </g>
+    <g class="short replay" style="--anchor: 6.5px 22px">
+      <g class="play">
+        <rect x="2" y="15.25" width="9" height="6.75" rx="2.4"/>
+        <path fill="#FF9D00" d="M2 19.6c0 .91 1.2 1.58 2.65 1.58h3.7c1.45 0 2.65-.67 2.65-1.58A2.4 2.4 0 0 1 8.6 22H4.4A2.4 2.4 0 0 1 2 19.6Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="right">
+    <g class="short replay" style="--anchor: 17.5px 2px">
+      <g class="play">
+        <rect x="13" y="2" width="9" height="6.75" rx="2.4"/>
+        <path fill="#FF9D00" d="M13 6.35c0 .91 1.2 1.58 2.65 1.58h3.7c1.45 0 2.65-.67 2.65-1.58a2.4 2.4 0 0 1-2.4 2.4h-4.2a2.4 2.4 0 0 1-2.4-2.4Z"/>
+      </g>
+    </g>
+    <g class="tall replay" style="--anchor: 17.5px 22px">
+      <g class="play">
+        <rect x="13" y="10.75" width="9" height="11.25" rx="2.4"/>
+        <path fill="#FF9D00" d="M13 19.6c0 .91 1.2 1.58 2.65 1.58h3.7c1.45 0 2.65-.67 2.65-1.58A2.4 2.4 0 0 1 19.6 22h-4.2A2.4 2.4 0 0 1 13 19.6Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
