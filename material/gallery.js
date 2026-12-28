@@ -325,5 +325,6 @@ const gallery = {
   "mi_policy": [6, "policy"],
   "mi_admin_panel_settings": [6, "admin_panel_settings"],
   "mi_help_outline": [6, "help_outline"],
-  "mi_question_mark": [6, "question_mark"]
+  "mi_question_mark": [6, "question_mark"],
+  "mi_shield_moon": [6, "shield_moon"]
 }
