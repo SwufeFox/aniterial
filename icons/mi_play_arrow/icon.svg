@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_play_arrow" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Play">
+  <style>
+    svg.mi_play_arrow .play-body,
+    svg.mi_play_arrow .play-fold {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+      animation: mi-play-launch 800ms cubic-bezier(.36,0,.28,1) both;
+    }
+    svg.mi_play_arrow .play-fold {
+      transform-origin: 12px 15px;
+      animation-name: mi-play-sweep;
+    }
+    svg.mi_play_arrow:hover .play-body { animation-name: mi-play-launch-again }
+    svg.mi_play_arrow:hover .play-fold { animation-name: mi-play-sweep-again }
+    @keyframes mi-play-launch {
+      0%, 100% { transform: translateX(0) scale(1) }
+      21% { transform: translateX(-2.7px) scale(.8,1.06) }
+      39% { transform: translateX(.22px) scale(1.065,.86) }
+      48% { transform: translateX(1.62px) scale(.92,.98) }
+      65% { transform: translateX(-.55px) scale(.98,1.035) }
+      82% { transform: translateX(.18px) scale(1.012,.99) }
+    }
+    @keyframes mi-play-launch-again {
+      0%, 100% { transform: translateX(0) scale(1) }
+      21% { transform: translateX(-2.7px) scale(.8,1.06) }
+      39% { transform: translateX(.22px) scale(1.065,.86) }
+      48% { transform: translateX(1.62px) scale(.92,.98) }
+      65% { transform: translateX(-.55px) scale(.98,1.035) }
+      82% { transform: translateX(.18px) scale(1.012,.99) }
+    }
+    @keyframes mi-play-sweep {
+      0%, 8%, 100% { transform: translate(0,0) rotate(0deg) }
+      29% { transform: translate(-1.6px,-.9px) rotate(9deg) }
+      54% { transform: translate(1.9px,-.3px) rotate(-8deg) }
+      72% { transform: translate(-.72px,-.16px) rotate(3deg) }
+      88% { transform: translate(.22px,.08px) rotate(-1deg) }
+    }
+    @keyframes mi-play-sweep-again {
+      0%, 8%, 100% { transform: translate(0,0) rotate(0deg) }
+      29% { transform: translate(-1.6px,-.9px) rotate(9deg) }
+      54% { transform: translate(1.9px,-.3px) rotate(-8deg) }
+      72% { transform: translate(-.72px,-.16px) rotate(3deg) }
+      88% { transform: translate(.22px,.08px) rotate(-1deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_play_arrow .play-body, svg.mi_play_arrow .play-fold { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi-play-arrow-contour">
+      <path d="M3.7 4.68C3.7 2.14 5.68 1.11 7.84 2.36L20.04 9.37C22.91 11.02 22.91 12.98 20.04 14.63L7.84 21.64C5.68 22.89 3.7 21.86 3.7 19.32Z"/>
+    </clipPath>
+  </defs>
+  <g class="play-body">
+    <g clip-path="url(#mi-play-arrow-contour)">
+      <rect width="24" height="24" fill="#349CFF"/>
+      <g class="play-fold" fill="#087EDF">
+        <path d="M-4 34C.3 27 2 23.9 4.1 20.9C9.6 13.05 19.6 15.1 21.65 10.45C22.53 8.45 23 4 23 0H32V34Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
