@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="queue" role="img" aria-label="Queue">
+  <style>
+    .queue .back { transform-origin:12px 4px; --motion:queueBack }
+    .queue .next { transform-origin:12px 8px; --motion:queueNext }
+    .queue .front { transform-origin:12px 16px; --motion:queueFront }
+    .queue .dots { transform-origin:12px 16px; --motion:queueDots }
+    .queue .tick { transform-origin:12px 16px; --motion:queueTick }
+    @media (prefers-reduced-motion: no-preference) {
+      .queue .part { animation:var(--motion) 0.8s ease-in-out }
+      svg.queue:hover .back { --motion:queueBackReplay }
+      svg.queue:hover .next { --motion:queueNextReplay }
+      svg.queue:hover .front { --motion:queueFrontReplay }
+      svg.queue:hover .dots { --motion:queueDotsReplay }
+      svg.queue:hover .tick { --motion:queueTickReplay }
+    }
+    @keyframes queueFront {
+      0%,100% { transform:none; fill:#0087fa }
+      18% { transform:translateY(.8px) scale(1.05,.86); fill:#0087fa }
+      37% { transform:scale(.97,1.06); fill:#0bc88d }
+      48%,65% { transform:none; fill:#0bc88d }
+      79% { transform:scale(1.03,.94); fill:#0087fa }
+    }
+    @keyframes queueDots {
+      0%,10%,100% { transform:none; opacity:1 }
+      29%,68% { transform:scale(.12,.5); opacity:0 }
+      86% { transform:scale(1.12,1.05); opacity:1 }
+    }
+    @keyframes queueTick {
+      0%,27%,76%,100% { transform:scale(.25); opacity:0 }
+      43% { transform:scale(1.14); opacity:1 }
+      53%,64% { transform:none; opacity:1 }
+    }
+    @keyframes queueNext {
+      0%,34%,85%,100% { transform:none }
+      51% { transform:translateY(-1px) scale(.9,1.08) }
+      70% { transform:translateY(.38px) scale(1.05,.93) }
+    }
+    @keyframes queueBack {
+      0%,43%,100% { transform:none }
+      62% { transform:translateY(-1.5px) scale(.86,1.1) }
+      82% { transform:translateY(.36px) scale(1.06,.92) }
+    }
+    @keyframes queueFrontReplay {
+      0%,100% { transform:none; fill:#0087fa }
+      18% { transform:translateY(.8px) scale(1.05,.86); fill:#0087fa }
+      37% { transform:scale(.97,1.06); fill:#0bc88d }
+      48%,65% { transform:none; fill:#0bc88d }
+      79% { transform:scale(1.03,.94); fill:#0087fa }
+    }
+    @keyframes queueDotsReplay {
+      0%,10%,100% { transform:none; opacity:1 }
+      29%,68% { transform:scale(.12,.5); opacity:0 }
+      86% { transform:scale(1.12,1.05); opacity:1 }
+    }
+    @keyframes queueTickReplay {
+      0%,27%,76%,100% { transform:scale(.25); opacity:0 }
+      43% { transform:scale(1.14); opacity:1 }
+      53%,64% { transform:none; opacity:1 }
+    }
+    @keyframes queueNextReplay {
+      0%,34%,85%,100% { transform:none }
+      51% { transform:translateY(-1px) scale(.9,1.08) }
+      70% { transform:translateY(.38px) scale(1.05,.93) }
+    }
+    @keyframes queueBackReplay {
+      0%,43%,100% { transform:none }
+      62% { transform:translateY(-1.5px) scale(.86,1.1) }
+      82% { transform:translateY(.36px) scale(1.06,.92) }
+    }
+  </style>
+  <g fill="#59bfff">
+    <rect class="part back" x="6" y="2.6" width="12" height="2.8" rx="1.4"/>
+    <rect class="part next" x="3.5" y="6.6" width="17" height="2.8" rx="1.4"/>
+  </g>
+  <g class="part front" fill="#0087fa">
+    <rect x="1.5" y="10.5" width="21" height="11" rx="3.6"/>
+    <g class="part dots" fill="white">
+      <circle cx="8" cy="16" r="1.25"/>
+      <circle cx="12" cy="16" r="1.25"/>
+      <circle cx="16" cy="16" r="1.25"/>
+    </g>
+    <path class="part tick" opacity="0" d="M8.4 15.8 10.9 18.3 15.6 13.6" fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
