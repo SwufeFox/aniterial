@@ -357,5 +357,6 @@ const gallery = {
   "mi_chat_bubble_outline": [3, "chat_bubble_outline", "messenger_outline"],
   "mi_message": [3, "message"],
   "mi_sms": [3, "sms"],
-  "mi_sms_failed": [3, "sms_failed"]
+  "mi_sms_failed": [3, "sms_failed"],
+  "mi_textsms": [3, "textsms"]
 }
