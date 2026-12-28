@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_last_page" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <title>Last page</title>
+  <style>
+    svg.mi_last_page .mlp-chevron { transform-origin: 13.3px 12px; }
+    svg.mi_last_page .mlp-stop { transform-origin: 20.3px 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_last_page:hover .mlp-enter { transform: none !important; }
+      svg.mi_last_page .mlp-enter.mlp-chevron,
+      svg.mi_last_page:hover .mlp-repeat.mlp-chevron {
+        animation: mlp-skip 800ms cubic-bezier(.32,0,.32,1) both;
+      }
+      svg.mi_last_page .mlp-enter.mlp-stop,
+      svg.mi_last_page:hover .mlp-repeat.mlp-stop {
+        animation: mlp-impact 800ms cubic-bezier(.32,0,.32,1) both;
+      }
+    }
+    @keyframes mlp-skip {
+      0%, 100% { transform: translateX(0) scale(1); }
+      16% {
+        transform: translateX(-1.45px) scale(.9,1.05);
+        animation-timing-function: cubic-bezier(.46,0,.78,.62);
+      }
+      34% {
+        transform: translateX(5.3px) scale(1.14,.88);
+        animation-timing-function: cubic-bezier(.14,.6,.37,1);
+      }
+      42% { transform: translateX(6.32px) scale(.79,1.13); }
+      60% { transform: translateX(-.62px) scale(1.055,.961); }
+      73% { transform: translateX(.33px) scale(.968,1.024); }
+      86% { transform: translateX(-.095px) scale(1.008,.993); }
+    }
+    @keyframes mlp-impact {
+      0%, 34%, 100% { transform: translateX(0) skewX(0deg) scale(1); }
+      42% { transform: translateX(.8px) skewX(-1deg) scale(.87,1.097); }
+      49% { transform: translateX(1.05px) skewX(-1.6deg) scale(1.03,.91); }
+      63% { transform: translateX(-.45px) skewX(1.2deg) scale(.95,1.045); }
+      76% { transform: translateX(.17px) skewX(-.6deg) scale(1.032,.981); }
+      89% { transform: translateX(-.055px) skewX(.15deg) scale(.99,1.009); }
+    }
+  </style>
+  <g class="mlp-enter mlp-chevron">
+    <g class="mlp-repeat mlp-chevron">
+      <path stroke="#997CFF" d="M3.7 4.1 11.6 12 3.7 19.9"/>
+    </g>
+  </g>
+  <g class="mlp-enter mlp-stop">
+    <g class="mlp-repeat mlp-stop">
+      <path stroke="#7136E9" d="M20.3 3.5V20.5"/>
+    </g>
+  </g>
+</svg>
