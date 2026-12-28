@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mi_done" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Done">
+  <style>
+    #mi_done .mark {
+      transform-origin: 9.2px 14.5px;
+      animation: mi_done_pop 800ms ease-in-out;
+    }
+    #mi_done .arm {
+      stroke-dasharray: 20 20;
+      animation: mi_done_write 800ms linear;
+    }
+    #mi_done .down { --start: 5.66; }
+    #mi_done .up { --start: 14.15; animation-name: mi_done_rise; }
+    svg#mi_done:hover .mark { animation-name: mi_done_pop_again; }
+    svg#mi_done:hover .down { animation-name: mi_done_write_again; }
+    svg#mi_done:hover .up { animation-name: mi_done_rise_again; }
+    @keyframes mi_done_write {
+      0% { stroke-dashoffset: var(--start); opacity: 0; }
+      6% { opacity: 1; }
+      25%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_done_write_again {
+      0% { stroke-dashoffset: var(--start); opacity: 0; }
+      6% { opacity: 1; }
+      25%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_done_rise {
+      0%,25% { stroke-dashoffset: var(--start); opacity: 0; }
+      30% { opacity: 1; }
+      63%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_done_rise_again {
+      0%,25% { stroke-dashoffset: var(--start); opacity: 0; }
+      30% { opacity: 1; }
+      63%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_done_pop {
+      0%,16%,100% { transform: scale(1); }
+      29% { transform: scale(1.08,.8); }
+      64% { transform: scale(1.06,1.12); }
+      81% { transform: scale(.98,.96); }
+    }
+    @keyframes mi_done_pop_again {
+      0%,16%,100% { transform: scale(1); }
+      29% { transform: scale(1.08,.8); }
+      64% { transform: scale(1.06,1.12); }
+      81% { transform: scale(.98,.96); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #mi_done .mark, #mi_done .arm { animation: none !important; }
+    }
+  </style>
+  <g class="mark" fill="none" stroke-linecap="round" stroke-width="2.4">
+    <g class="arm down" stroke="#00BFB3">
+      <path d="M5.2 10.5 L9.2 14.5"/>
+    </g>
+    <g class="arm up" stroke="#1046A3">
+      <path d="M9.2 14.5 L19.2 4.5"/>
+    </g>
+  </g>
+</svg>
