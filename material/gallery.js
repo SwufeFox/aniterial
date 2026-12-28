@@ -258,5 +258,6 @@ const gallery = {
   "mi_add_alarm": [1, "add_alarm"],
   "mi_alarm_on": [1, "alarm_on"],
   "mi_alarm_off": [1, "alarm_off"],
-  "mi_snooze": [1, "snooze"]
+  "mi_snooze": [1, "snooze"],
+  "mi_timer_off": [1, "timer_off"]
 }
