@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_clear" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    svg.mi_clear .mi-clear-arm {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+      transform: rotate(45deg);
+      animation: mi-clear-close 730ms cubic-bezier(.4,0,.22,1) both;
+    }
+    svg.mi_clear .mi-clear-follow { animation-delay: 70ms }
+    svg.mi_clear:hover .mi-clear-arm { animation-name: mi-clear-replay }
+    @keyframes mi-clear-close {
+      0%, 100% { transform: translateY(0) rotate(45deg) scale(1) }
+      10% { transform: translateY(.1px) rotate(49deg) scale(.97,1.05) }
+      33% { transform: translateY(-3.7px) rotate(-2deg) scale(.76,1.05) }
+      40% { transform: translateY(-3.45px) rotate(0deg) scale(.8,.97) }
+      61% { transform: translateY(.14px) rotate(52deg) scale(1,.96) }
+      76% { transform: translateY(-.1px) rotate(42deg) scale(.97,1.05) }
+      89% { transform: translateY(0) rotate(46deg) scale(1.015,.99) }
+    }
+    @keyframes mi-clear-replay {
+      0%, 100% { transform: translateY(0) rotate(45deg) scale(1) }
+      10% { transform: translateY(.1px) rotate(49deg) scale(.97,1.05) }
+      33% { transform: translateY(-3.7px) rotate(-2deg) scale(.76,1.05) }
+      40% { transform: translateY(-3.45px) rotate(0deg) scale(.8,.97) }
+      61% { transform: translateY(.14px) rotate(52deg) scale(1,.96) }
+      76% { transform: translateY(-.1px) rotate(42deg) scale(.97,1.05) }
+      89% { transform: translateY(0) rotate(46deg) scale(1.015,.99) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_clear .mi-clear-arm, svg.mi_clear:hover .mi-clear-arm { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi-clear-overlap" clipPathUnits="userSpaceOnUse">
+      <rect class="mi-clear-arm" x="-1.4" y="9.5" width="26.8" height="5" rx="2.5" transform="rotate(45 12 12)"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="22" height="22" fill="none" pointer-events="all"/>
+  <g class="mi-clear-arm" transform="rotate(45 12 12)">
+    <rect x="-1.4" y="9.5" width="26.8" height="5" rx="2.5"/>
+  </g>
+  <g transform="translate(0 24) scale(1 -1)">
+    <g class="mi-clear-arm mi-clear-follow" transform="rotate(45 12 12)">
+      <rect x="-1.4" y="9.5" width="26.8" height="5" rx="2.5"/>
+    </g>
+  </g>
+  <g clip-path="url(#mi-clear-overlap)" fill="#E92B53">
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="mi-clear-arm mi-clear-follow" transform="rotate(45 12 12)">
+        <rect x="-1.4" y="9.5" width="26.8" height="5" rx="2.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
