@@ -362,5 +362,6 @@ const gallery = {
   "mi_forum": [3, "forum", "question_answer"],
   "mi_comment": [3, "comment"],
   "mi_comments_disabled": [3, "comments_disabled"],
-  "mi_add_comment": [3, "add_comment"]
+  "mi_add_comment": [3, "add_comment"],
+  "mi_insert_comment": [3, "insert_comment"]
 }

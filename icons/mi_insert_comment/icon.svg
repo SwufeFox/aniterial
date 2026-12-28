@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_insert_comment" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Insert comment">
+  <style>
+    svg.mi_insert_comment .bubble { --motion: mi_insert_comment_bubble; transform-origin: 12px 10.4px }
+    svg.mi_insert_comment .tail { --motion: mi_insert_comment_tail; transform-origin: 17px 15px }
+    svg.mi_insert_comment .first { --motion: mi_insert_comment_first; transform-origin: 12px 7px }
+    svg.mi_insert_comment .insert { --motion: mi_insert_comment_insert; transform-origin: 7px 10.4px }
+    svg.mi_insert_comment .last { --motion: mi_insert_comment_last; transform-origin: 12px 13.8px }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_insert_comment .start,
+      svg.mi_insert_comment:hover .replay {
+        transform-box: view-box;
+        animation: var(--motion) .8s cubic-bezier(.34,0,.24,1) 1;
+      }
+      svg.mi_insert_comment:hover .start { animation-duration: 0s }
+    }
+
+    @keyframes mi_insert_comment_bubble {
+      0%, 100% { transform: none }
+      24% { transform: translateY(.62px) scale(1.055,.84) }
+      48% { transform: translateY(-.42px) scale(.955,1.09) }
+      66% { transform: translate(.29px,.15px) scale(1.035,.955) }
+      82% { transform: translateX(-.1px) scale(.99,1.018) }
+    }
+    @keyframes mi_insert_comment_tail {
+      0%, 10%, 100% { transform: none }
+      32% { transform: skewX(-10deg) scaleY(.84) }
+      56% { transform: skewX(7deg) scaleY(1.08) }
+      74% { transform: skewX(-5deg) scaleY(.95) }
+      88% { transform: skewX(2deg) scaleY(1.02) }
+    }
+    @keyframes mi_insert_comment_first {
+      0%, 7%, 100% { transform: none }
+      24% { transform: translateY(1.53px) scaleX(.93) }
+      43% { transform: translateY(-.55px) scaleX(1.04) }
+      61% { transform: translateY(.22px) }
+      78% { transform: translateY(-.08px) }
+    }
+    @keyframes mi_insert_comment_last {
+      0%, 10%, 100% { transform: none }
+      27% { transform: translateY(-1.53px) scaleX(.93) }
+      50% { transform: translateY(.6px) scaleX(1.04) }
+      68% { transform: translateY(-.24px) }
+      84% { transform: translateY(.08px) }
+    }
+    @keyframes mi_insert_comment_insert {
+      0%, 100% { transform: none; stroke-dashoffset: 0; opacity: 1 }
+      16%, 29% { transform: translateX(-2.6px); stroke-dashoffset: 10.3; opacity: 0 }
+      37% { transform: translateX(-2.3px); stroke-dashoffset: 9.75; opacity: 1 }
+      60% { transform: translateX(1.12px); stroke-dashoffset: 0; opacity: 1 }
+      74% { transform: translateX(-.44px); stroke-dashoffset: 0; opacity: 1 }
+      87% { transform: translateX(.13px); stroke-dashoffset: 0; opacity: 1 }
+    }
+  </style>
+
+  <g class="bubble start">
+    <g class="bubble replay">
+      <g class="tail start">
+        <g class="tail replay">
+          <path fill="#278BF4" d="M4.25 13.8C4.25 17.66 6.6 18.9 11.85 18.9C12.92 18.9 13.64 18.82 14.37 18.82C16.13 18.82 17.25 21.75 18.96 21.75C20.2 21.75 19.97 19.96 20.26 18.64C20.69 16.66 22.04 15.61 22.04 11.58L13 9Z"/>
+        </g>
+      </g>
+      <path fill="#48B5FF" d="M12 2.25C4.9 2.25 1.75 4.35 1.75 10.42C1.75 15.18 3.66 18.08 8.06 18.08C11.53 18.08 12.66 17.07 16.33 16.57C20.57 15.99 22.25 14.69 22.25 10.42C22.25 4.35 19.1 2.25 12 2.25Z"/>
+      <g fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round">
+        <g class="first start">
+          <g class="first replay">
+            <path d="M6.95 7H17.05"/>
+          </g>
+        </g>
+        <g class="insert start">
+          <g class="insert replay">
+            <path stroke-dasharray="10.2 13" d="M6.95 10.4H17.05"/>
+          </g>
+        </g>
+        <g class="last start">
+          <g class="last replay">
+            <path d="M6.95 13.8H17.05"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
