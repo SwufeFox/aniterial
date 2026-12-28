@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_favorite_border" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_favorite_border .beat, .mi_favorite_border .echo {
+      transform-origin: 12px 12px;
+      animation: mfb-beat 800ms ease-in-out 1;
+    }
+    .mi_favorite_border .echo { animation-name: mfb-echo }
+    svg.mi_favorite_border:hover .beat { animation-name: mfb-rebeat }
+    svg.mi_favorite_border:hover .echo { animation-name: mfb-reecho }
+    @keyframes mfb-beat {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.03,.86) }
+      31% { transform: scale(1.09,1.14) }
+      47% { transform: scale(.94,.94) }
+      63% { transform: scale(1.05,1.07) }
+      82% { transform: scale(.99,.98) }
+    }
+    @keyframes mfb-rebeat {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.03,.86) }
+      31% { transform: scale(1.09,1.14) }
+      47% { transform: scale(.94,.94) }
+      63% { transform: scale(1.05,1.07) }
+      82% { transform: scale(.99,.98) }
+    }
+    @keyframes mfb-echo {
+      0%,21%,100% { transform: scaleX(1) }
+      29% { transform: scaleX(.94) }
+      41% { transform: scaleX(1.07) }
+      57% { transform: scaleX(.96) }
+      73% { transform: scaleX(1.04) }
+    }
+    @keyframes mfb-reecho {
+      0%,21%,100% { transform: scaleX(1) }
+      29% { transform: scaleX(.94) }
+      41% { transform: scaleX(1.07) }
+      57% { transform: scaleX(.96) }
+      73% { transform: scaleX(1.04) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_favorite_border g { animation: none !important }
+    }
+  </style>
+  <g class="beat" fill="none" stroke-width="2.2" stroke-linecap="round">
+    <g class="echo" stroke="#8000F5">
+      <path d="M12.23 6.27 C13.17 4.76 14.62 3.87 16.36 3.87 C18.88 3.87 20.9 5.86 20.9 8.4 C20.9 12.05 17.25 15.49 12.16 20.06"/>
+    </g>
+    <g stroke="#E60063">
+      <path d="M11.77 6.27 C10.83 4.76 9.38 3.87 7.64 3.87 C5.12 3.87 3.1 5.86 3.1 8.4 C3.1 12.05 6.75 15.49 11.84 20.06"/>
+    </g>
+  </g>
+</svg>
