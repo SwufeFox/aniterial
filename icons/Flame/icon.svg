@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="flame" role="img" aria-label="Flame">
+  <style>
+    svg.flame .plume { transform-origin: 12px 22px }
+    svg.flame .core { transform-origin: 12px 21px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.flame g.plume, svg.flame:hover path.plume {
+        animation: flame-rise .8s ease-in-out both;
+      }
+      svg.flame g.core, svg.flame:hover path.core {
+        animation: flame-glow .8s ease-in-out both;
+      }
+    }
+    @keyframes flame-rise {
+      0%, 100% { transform: none }
+      16% { transform: skewX(4deg) scale(1.09,.84) }
+      36% { transform: skewX(-6deg) scale(.91,1.075) }
+      54% { transform: skewX(4deg) scale(1.04,.95) }
+      71% { transform: skewX(-3deg) scale(.97,1.035) }
+      87% { transform: skewX(1deg) scale(1.01,.99) }
+    }
+    @keyframes flame-glow {
+      0%, 10%, 100% { transform: none }
+      26% { transform: skewX(6deg) scale(1.06,.73) }
+      46% { transform: skewX(-7deg) scale(.88,1.2) }
+      65% { transform: skewX(5deg) scale(1.05,.91) }
+      82% { transform: skewX(-2deg) scale(.98,1.06) }
+    }
+  </style>
+  <g class="plume">
+    <path class="plume" fill="#FF561B" d="M12 22.25
+      C7 22.25 3.25 18.75 3.25 14.5
+      C3.25 9.25 9 9.1 9 3.75
+      C9 1.84 10.42 1.16 11.72 2.43
+      C13.84 4.5 15.1 6.94 15.26 9.37
+      Q15.32 10.12 15.79 9.46
+      Q16.1 9.02 16.24 8.14
+      C16.39 7.21 17.19 7.02 17.86 7.73
+      C19.68 9.66 20.75 12.14 20.75 14.5
+      C20.75 18.75 17 22.25 12 22.25Z"/>
+  </g>
+  <g class="core">
+    <path class="core" fill="#FFD439" d="M12 21
+      C9.58 21 7.75 19.15 7.75 16.83
+      C7.75 14.57 10.36 13.25 11.73 11.18
+      Q12.25 10.39 12.98 11.07
+      C15.07 13.02 16.25 14.8 16.25 16.83
+      C16.25 19.15 14.42 21 12 21Z"/>
+  </g>
+</svg>
