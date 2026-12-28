@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_alarm_add" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF602D" stroke-width="2.3" stroke-linecap="round" role="img" aria-label="Add alarm">
+  <style>
+    svg.mi_alarm_add .rim { --add-motion: mi_alarm_add_rim; }
+    svg.mi_alarm_add .crossbar { --add-motion: mi_alarm_add_crossbar; }
+    svg.mi_alarm_add .stem { --add-motion: mi_alarm_add_stem; }
+    svg.mi_alarm_add .left { --add-motion: mi_alarm_add_left; }
+    svg.mi_alarm_add .right { --add-motion: mi_alarm_add_right; }
+    svg.mi_alarm_add .play, svg.mi_alarm_add .replay {
+      transform-box: view-box;
+      transform-origin: 12px 13.4px;
+    }
+    svg.mi_alarm_add .left, svg.mi_alarm_add .left > .replay { transform-origin: 5.65px 4px; }
+    svg.mi_alarm_add .right, svg.mi_alarm_add .right > .replay { transform-origin: 18.35px 4px; }
+    svg.mi_alarm_add .play, svg.mi_alarm_add:hover .replay {
+      animation: var(--add-motion) 0.8s cubic-bezier(.34,0,.25,1) 1;
+    }
+    @keyframes mi_alarm_add_crossbar {
+      0%, 70%, 100% { transform: none; }
+      14% { transform: translateY(2.25px) scale(.74,1.12); }
+      29% { transform: translateY(-.24px) scale(1.16,.86); }
+      39% { transform: translateY(.18px) scale(.93,1.08); }
+      54% { transform: scale(1.035,.97); }
+    }
+    @keyframes mi_alarm_add_stem {
+      0%, 74%, 100% { transform: none; }
+      17% { transform: translateY(-2.9px) scale(1.12,.43); }
+      33% { transform: translateY(.28px) scale(.88,1.15); }
+      45% { transform: translateY(-.12px) scale(1.08,.91); }
+      59% { transform: scale(.96,1.04); }
+    }
+    @keyframes mi_alarm_add_rim {
+      0%, 11%, 84%, 100% { transform: none; }
+      23% { transform: scale(.96,1.035); }
+      35% { transform: translateY(.44px) scale(1.085,.92); }
+      49% { transform: translateY(-.28px) scale(.95,1.055); }
+      61% { transform: translateY(.12px) scale(1.03,.97); }
+      72% { transform: scale(.99,1.013); }
+    }
+    @keyframes mi_alarm_add_left {
+      0%, 30%, 96%, 100% { transform: none; }
+      38% { transform: translate(.22px,.32px) rotate(-10deg); }
+      48% { transform: translate(-.8px,-.54px) rotate(23deg); }
+      58% { transform: translate(.18px,.12px) rotate(-14deg); }
+      69% { transform: translate(-.32px,-.17px) rotate(10deg); }
+      79% { transform: rotate(-5deg); }
+      88% { transform: rotate(2deg); }
+    }
+    @keyframes mi_alarm_add_right {
+      0%, 34%, 100% { transform: none; }
+      42% { transform: translate(-.22px,.32px) rotate(10deg); }
+      52% { transform: translate(.8px,-.54px) rotate(-23deg); }
+      62% { transform: translate(-.18px,.12px) rotate(14deg); }
+      73% { transform: translate(.32px,-.17px) rotate(-10deg); }
+      83% { transform: rotate(5deg); }
+      92% { transform: rotate(-2deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_alarm_add .play, svg.mi_alarm_add:hover .replay { animation: none; }
+    }
+  </style>
+  <g class="rim play">
+    <g class="replay"><circle cx="12" cy="13.4" r="7.35"/></g>
+  </g>
+  <g stroke="#F66A00" stroke-width="2.5">
+    <g class="crossbar play">
+      <g class="replay"><path d="M8.7 13.4h6.6"/></g>
+    </g>
+    <g class="stem play">
+      <g class="replay"><path d="M12 10.1v6.6"/></g>
+    </g>
+  </g>
+  <g stroke-width="2.45">
+    <g class="left play">
+      <g class="replay"><path d="M4.1 5.25 7.2 2.75"/></g>
+    </g>
+    <g class="right play">
+      <g class="replay"><path d="M16.8 2.75 19.9 5.25"/></g>
+    </g>
+  </g>
+</svg>
