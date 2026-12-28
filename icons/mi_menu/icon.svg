@@ -1,36 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="mi_menu" role="img" aria-label="Menu">
+<svg xmlns="http://www.w3.org/2000/svg" class="jelly-menu" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Menu">
   <style>
-    #mi_menu .row {
-      transform-box: fill-box;
-      transform-origin: left center;
-      animation: mi_menu_open 640ms cubic-bezier(.35,0,.25,1) var(--lag) 1;
+    .jelly-menu .top { --move: menu-top; transform-origin: 4px 6px }
+    .jelly-menu .middle { --move: menu-middle; transform-origin: 4px 12px }
+    .jelly-menu .bottom { --move: menu-bottom; transform-origin: 4px 18px }
+    @media (prefers-reduced-motion: no-preference) {
+      .jelly-menu .load, svg.jelly-menu:hover .replay {
+        animation: var(--move) .8s cubic-bezier(.39,0,.22,1) 1;
+      }
     }
-    svg#mi_menu:hover .row { animation-name: mi_menu_replay }
-    @keyframes mi_menu_open {
-      0%,100% { transform: scale(1) }
-      29% { transform: scale(.18,1.24) }
-      63% { transform: scale(1.09,.88) }
-      82% { transform: scale(.97,1.05) }
+    @keyframes menu-top {
+      0%, 76%, 100% { transform: scale(1) }
+      19% { transform: scale(.33,1.16) }
+      43% { transform: scale(1.08,.86) }
+      58% { transform: scale(.96,1.05) }
     }
-    @keyframes mi_menu_replay {
-      0%,100% { transform: scale(1) }
-      29% { transform: scale(.18,1.24) }
-      63% { transform: scale(1.09,.88) }
-      82% { transform: scale(.97,1.05) }
+    @keyframes menu-middle {
+      0%, 10%, 87%, 100% { transform: scale(1) }
+      29% { transform: scale(.33,1.16) }
+      53% { transform: scale(1.08,.86) }
+      68% { transform: scale(.96,1.05) }
     }
-    @media (prefers-reduced-motion: reduce) {
-      #mi_menu .row { animation: none !important }
+    @keyframes menu-bottom {
+      0%, 20%, 100% { transform: scale(1) }
+      39% { transform: scale(.33,1.16) }
+      63% { transform: scale(1.08,.86) }
+      78% { transform: scale(.96,1.05) }
     }
   </style>
-  <g fill="#7900f5">
-    <g class="row" style="--lag:0ms">
-      <rect x="3" y="5.9" width="18" height="2.2" rx="1.1"/>
-    </g>
-    <g class="row" style="--lag:80ms" fill="#00cbb2">
-      <rect x="3" y="10.9" width="18" height="2.2" rx="1.1"/>
-    </g>
-    <g class="row" style="--lag:160ms">
-      <rect x="3" y="15.9" width="18" height="2.2" rx="1.1"/>
-    </g>
+  <g fill="#ffc744">
+    <g class="load top"><g class="replay top">
+      <rect x="2.5" y="4.5" width="19" height="3.5" rx="1.75" fill="#d58900"/>
+      <rect x="2.5" y="4" width="19" height="3.5" rx="1.75"/>
+    </g></g>
+    <g class="load middle"><g class="replay middle">
+      <rect x="2.5" y="10.5" width="19" height="3.5" rx="1.75" fill="#d58900"/>
+      <rect x="2.5" y="10" width="19" height="3.5" rx="1.75"/>
+    </g></g>
+    <g class="load bottom"><g class="replay bottom">
+      <rect x="2.5" y="16.5" width="19" height="3.5" rx="1.75" fill="#d58900"/>
+      <rect x="2.5" y="16" width="19" height="3.5" rx="1.75"/>
+    </g></g>
   </g>
 </svg>
