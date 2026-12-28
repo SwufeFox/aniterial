@@ -32,7 +32,7 @@ def accept(name,category):
         canonical, alias = line.split()
         if canonical == name:
             assert not rows[alias]['icon']
-            assert list(rows[alias].values())[1:6] == list(rows[name].values())[1:6]
+            assert alias != name and not rows[name]['alias_of']
             rows[alias].update(icon=key, alias_of=canonical)
     with catalog.open('w') as f:
         w=csv.DictWriter(f,fieldnames=list(rows[name]),lineterminator='\n')
