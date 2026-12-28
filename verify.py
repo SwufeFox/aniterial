@@ -28,6 +28,10 @@ def check(name):
    page.evaluate('t=>document.getAnimations().forEach(a=>a.currentTime=t)',t)
    frames.append(page.screenshot(omit_background=True))
   assert len(set(frames))>=3,'animation static'
+  page.evaluate("document.querySelector('svg').style.pointerEvents='auto'")
+  page.mouse.move(256,256)
+  assert page.evaluate('document.getAnimations().some(a=>a.currentTime<500)'), 'no hover replay'
+  page.mouse.move(510,510)
   page.emulate_media(reduced_motion='reduce')
   assert not page.evaluate('document.getAnimations().some(a=>a.playState==="running"&&a.effect.getTiming().duration>1)'), 'reduced motion'
   page.screenshot(path=str(folder/'icon.png'),omit_background=True)
