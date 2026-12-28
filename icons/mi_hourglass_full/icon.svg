@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hourglass_full" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Full hourglass">
+  <style>
+    svg.mi_hourglass_full .turn { transform-origin: 12px 12px }
+    svg.mi_hourglass_full .sand { transform-origin: 12px 20px }
+    svg.mi_hourglass_full .turn.start,
+    svg.mi_hourglass_full:hover .turn.replay {
+      animation: mi_hourglass_full_turn .8s ease-in-out;
+    }
+    svg.mi_hourglass_full .sand.start,
+    svg.mi_hourglass_full:hover .sand.replay {
+      animation: mi_hourglass_full_pour .8s ease-in-out;
+    }
+    svg.mi_hourglass_full:hover .start { animation-duration: 0s }
+
+    @keyframes mi_hourglass_full_turn {
+      0%   { transform: translateY(0) rotate(0deg) scale(1) }
+      13%  { transform: translateY(.72px) rotate(-11deg) scale(1.07,.875);
+             animation-timing-function: cubic-bezier(.4,0,.78,.45) }
+      23%  { transform: translateY(-.1px) rotate(4deg) scale(.92,.93);
+             animation-timing-function: cubic-bezier(.36,.17,.68,.6) }
+      42%  { transform: translateY(-.35px) rotate(87deg) scale(.86,.89);
+             animation-timing-function: cubic-bezier(.33,.4,.65,.78) }
+      59%  { transform: translateY(-.06px) rotate(166deg) scale(.92);
+             animation-timing-function: cubic-bezier(.24,.54,.56,1) }
+      68%  { transform: translateY(.76px) rotate(189deg) scale(1.09,.88) }
+      78%  { transform: translateY(-.18px) rotate(176deg) scale(.96,1.045) }
+      90%  { transform: translateY(.1px) rotate(181.6deg) scale(1.015,.985) }
+      100% { transform: translateY(0) rotate(180deg) scale(1) }
+    }
+    @keyframes mi_hourglass_full_pour {
+      0%, 11% { transform: translate(0,0) rotate(0deg) scale(1) }
+      19%  { transform: translate(-.22px,-.13px) rotate(-2deg) scale(.93,.87) }
+      32%  { transform: translate(.4px,-.36px) rotate(4deg) scale(.91,.96) }
+      45%  { transform: translate(.81px,-1.14px) rotate(8deg) scale(.8,1.14);
+             animation-timing-function: cubic-bezier(.4,.08,.7,.45) }
+      57%  { transform: translate(.59px,-3.48px) rotate(23deg) scale(.52,1.53);
+             animation-timing-function: linear }
+      66%  { transform: translate(0,-8px) rotate(90deg) scale(.52,1.06);
+             animation-timing-function: linear }
+      74%  { transform: translate(-.38px,-13.84px) rotate(163deg) scale(.49,1.42);
+             animation-timing-function: cubic-bezier(.25,.5,.55,1) }
+      80%  { transform: translate(0,-16.29px) rotate(183deg) scale(.98,.73) }
+      89%  { transform: translate(0,-15.68px) rotate(177deg) scale(.94,1.12) }
+      95%  { transform: translate(0,-16.08px) rotate(181deg) scale(1,.95) }
+      100% { transform: translate(0,-16px) rotate(180deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_hourglass_full .turn,
+      svg.mi_hourglass_full .sand { animation: none !important }
+    }
+  </style>
+  <g class="turn start">
+    <g class="turn replay" fill="#FF602D">
+      <g class="upper">
+        <path d="M7.65 2h8.7C17.82 2 19 3.18 19 4.65v.83c0 1.97-.77 2.99-2.21 4.15l-2.21 1.77c-.3.24-.42.44-.42.77v.12H9.84v-.12c0-.33-.12-.53-.42-.77L7.21 9.63C5.77 8.47 5 7.45 5 5.48v-.83C5 3.18 6.18 2 7.65 2Z"/>
+      </g>
+      <g class="lower" transform="rotate(180 12 12)">
+        <path d="M7.65 2h8.7C17.82 2 19 3.18 19 4.65v.83c0 1.97-.77 2.99-2.21 4.15l-2.21 1.77c-.3.24-.42.44-.42.77v.12H9.84v-.12c0-.33-.12-.53-.42-.77L7.21 9.63C5.77 8.47 5 7.45 5 5.48v-.83C5 3.18 6.18 2 7.65 2Z"/>
+      </g>
+      <g class="sand start">
+        <g class="sand replay">
+          <path fill="#E84A0C" d="M5.82 19.49c-.12-.6.42-.9.94-.64 3.07 1.56 7.41 1.56 10.48 0 .52-.26 1.06.04.94.64-.25 1.15-1.08 1.89-2.44 1.89H8.26c-1.36 0-2.19-.74-2.44-1.89Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

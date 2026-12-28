@@ -244,5 +244,6 @@ const gallery = {
   "mi_watch_later": [1, "watch_later"],
   "mi_update": [1, "update"],
   "mi_restore_page": [2, "restore_page"],
-  "mi_hourglass_empty": [1, "hourglass_empty"]
+  "mi_hourglass_empty": [1, "hourglass_empty"],
+  "mi_hourglass_full": [1, "hourglass_full"]
 }
