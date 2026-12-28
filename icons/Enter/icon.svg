@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="ani-enter" role="img" aria-label="Enter">
+  <style>
+    .ani-enter .enter-head { transform-origin: 4px 14.5px; }
+    .ani-enter .enter-shaft { transform-origin: 6px 14.5px; }
+    .ani-enter .enter-head, .ani-enter .enter-shaft {
+      transform-box: view-box;
+      animation: enter-load 0.8s cubic-bezier(.35,0,.25,1) 1;
+    }
+    svg.ani-enter:hover .enter-head, svg.ani-enter:hover .enter-shaft {
+      animation-name: enter-replay;
+    }
+    .ani-enter .enter-head {
+      --pull: translateX(1.8px) scale(.86,1.06);
+      --rush: translateX(-1.35px) scale(1.12,.9);
+      --hit: translateX(-1.1px) scale(.86,1.08);
+      --bounce: translateX(.48px) scale(1.04,.96);
+      --rest: translateX(-.12px);
+    }
+    .ani-enter .enter-shaft {
+      --pull: scale(.96,.8);
+      --rush: scale(1,.88);
+      --hit: translateX(-1px) scale(1,1.06);
+      --bounce: translateX(-.65px) scale(.97,1.1);
+      --rest: translateX(.23px) scale(1,.96);
+    }
+    @keyframes enter-load {
+      0%,100% { transform: none }
+      22% { transform: var(--pull) }
+      40% { transform: var(--rush) }
+      48% { transform: var(--hit) }
+      63% { transform: var(--bounce) }
+      81% { transform: var(--rest) }
+    }
+    @keyframes enter-replay {
+      0%,100% { transform: none }
+      22% { transform: var(--pull) }
+      40% { transform: var(--rush) }
+      48% { transform: var(--hit) }
+      63% { transform: var(--bounce) }
+      81% { transform: var(--rest) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.ani-enter .enter-head, svg.ani-enter .enter-shaft { animation: none !important }
+    }
+  </style>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="enter-shaft" stroke="#20D69F">
+      <path d="M20.5 4.5v6a4 4 0 0 1-4 4H5.5"/>
+    </g>
+    <g class="enter-head" stroke="#008B59">
+      <path d="M9.5 9 4 14.5 9.5 20"/>
+    </g>
+  </g>
+</svg>
