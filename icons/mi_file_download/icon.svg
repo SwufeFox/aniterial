@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_file_download" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Download file">
+  <style>
+    @keyframes mi_file_download_drop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      16% {
+        transform: translateY(-1.95px) scale(1.045, .935);
+        animation-timing-function: cubic-bezier(.52, 0, .83, .56);
+      }
+      34% {
+        transform: translateY(2.28px) scale(.95, 1.07);
+        animation-timing-function: cubic-bezier(.2, .65, .4, 1);
+      }
+      43% {
+        transform: translateY(4.4px) scale(1.15, .8);
+        animation-timing-function: cubic-bezier(.28, 0, .22, 1);
+      }
+      61% { transform: translateY(-1.5px) scale(.96, .98); }
+      75% { transform: translateY(.6px) scale(1.03, .966); }
+      88% { transform: translateY(-.2px) scale(.99, 1.01); }
+    }
+    @keyframes mi_file_download_point {
+      0%, 34%, 100% { transform: scaleY(1); }
+      16% { transform: scaleY(.9); }
+      43% { transform: scaleY(.78); }
+      56% { transform: scaleY(1.13); }
+      69% { transform: scaleY(.942); }
+      82% { transform: scaleY(1.035); }
+      93% { transform: scaleY(.992); }
+    }
+    @keyframes mi_file_download_land {
+      0%, 34%, 100% { transform: translateY(0) scale(1); }
+      45% { transform: translateY(1.07px) scale(1.19, .7); }
+      63% { transform: translateY(-.82px) scale(.91, 1.16); }
+      78% { transform: translateY(.34px) scale(1.055, .91); }
+      91% { transform: translateY(-.09px) scale(.985, 1.03); }
+    }
+    svg.mi_file_download .fd-arrow { transform-origin: 12px 17.65px; }
+    svg.mi_file_download .fd-point { transform-origin: 12px 13.19px; }
+    svg.mi_file_download .fd-line { transform-origin: 12px 20.95px; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_file_download .fd-arrow.fd-start,
+      svg.mi_file_download:hover .fd-arrow.fd-replay {
+        animation: mi_file_download_drop .8s ease-in-out;
+      }
+      svg.mi_file_download .fd-point.fd-start,
+      svg.mi_file_download:hover .fd-point.fd-replay {
+        animation: mi_file_download_point .8s ease-in-out;
+      }
+      svg.mi_file_download .fd-line.fd-start,
+      svg.mi_file_download:hover .fd-line.fd-replay {
+        animation: mi_file_download_land .8s ease-in-out;
+      }
+      svg.mi_file_download:hover .fd-start { transform: none !important; }
+    }
+  </style>
+  <g class="fd-arrow fd-start">
+    <g class="fd-arrow fd-replay">
+      <path fill="#43B7FF" d="M10.35 2h3.3c1.01 0 1.8.79 1.8 1.8V9h2.1c1.43 0 2.15 1.73 1.15 2.74l-1.95 1.95h-9.5L5.3 11.74C4.3 10.73 5.02 9 6.45 9h2.1V3.8c0-1.01.79-1.8 1.8-1.8Z"/>
+      <g class="fd-point fd-start">
+        <g class="fd-point fd-replay">
+          <path fill="#009CF2" d="M6.75 13.19Q12 13.64 17.25 13.19l-3.9 3.9c-.75.75-1.95.75-2.7 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="fd-line fd-start">
+    <g class="fd-line fd-replay">
+      <rect fill="#009CF2" x="4.5" y="19.9" width="15" height="2.1" rx="1.05"/>
+    </g>
+  </g>
+</svg>
