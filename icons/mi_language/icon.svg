@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_language" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Language">
+  <style>
+    .mi_language .world, .mi_language .longitude, .mi_language .latitude {
+      transform-origin:12px 12px;
+      animation:mi_language_bounce 800ms ease-in-out;
+    }
+    .mi_language .longitude {animation-name:mi_language_turn}
+    .mi_language .latitude {animation-name:mi_language_follow}
+    svg.mi_language:hover .world {animation-name:mi_language_bounce_again}
+    svg.mi_language:hover .longitude {animation-name:mi_language_turn_again}
+    svg.mi_language:hover .latitude {animation-name:mi_language_follow_again}
+    @keyframes mi_language_bounce {
+      0%,100% {transform:none}
+      16% {transform:scale(1.07,.91)}
+      42% {transform:scale(.96,1.07)}
+      70% {transform:scale(1.025,.98)}
+    }
+    @keyframes mi_language_bounce_again {
+      0%,100% {transform:none}
+      16% {transform:scale(1.07,.91)}
+      42% {transform:scale(.96,1.07)}
+      70% {transform:scale(1.025,.98)}
+    }
+    @keyframes mi_language_turn {
+      0%,100% {d:path("M12 4 C7.2 8 7.2 16 12 20 C16.8 16 16.8 8 12 4Z")}
+      16% {d:path("M12 4 C5.5 8 5.5 16 12 20 C15 16 15 8 12 4Z")}
+      48% {d:path("M12 4 C12.6 8 12.6 16 12 20 C21.2 16 21.2 8 12 4Z")}
+      76% {d:path("M12 4 C6.3 8 6.3 16 12 20 C16 16 16 8 12 4Z")}
+    }
+    @keyframes mi_language_turn_again {
+      0%,100% {d:path("M12 4 C7.2 8 7.2 16 12 20 C16.8 16 16.8 8 12 4Z")}
+      16% {d:path("M12 4 C5.5 8 5.5 16 12 20 C15 16 15 8 12 4Z")}
+      48% {d:path("M12 4 C12.6 8 12.6 16 12 20 C21.2 16 21.2 8 12 4Z")}
+      76% {d:path("M12 4 C6.3 8 6.3 16 12 20 C16 16 16 8 12 4Z")}
+    }
+    @keyframes mi_language_follow {
+      0%,22%,100% {transform:none}
+      55% {transform:scale(1.04,.77)}
+      81% {transform:scale(.99,1.09)}
+    }
+    @keyframes mi_language_follow_again {
+      0%,22%,100% {transform:none}
+      55% {transform:scale(1.04,.77)}
+      81% {transform:scale(.99,1.09)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_language .world, .mi_language .longitude, .mi_language .latitude {animation:none!important}
+    }
+  </style>
+  <g class="world">
+    <circle cx="12" cy="12" r="9" stroke="#0645F5"/>
+    <g stroke="#00CCB6">
+      <path class="longitude" d="M12 4 C7.2 8 7.2 16 12 20 C16.8 16 16.8 8 12 4Z"/>
+      <path class="latitude" d="M4.8 9H19.2 M4.8 15H19.2"/>
+    </g>
+  </g>
+</svg>
