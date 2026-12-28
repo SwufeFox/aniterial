@@ -45,6 +45,7 @@ input[type=range]{width:100%;margin:13px 0 0;accent-color:var(--blue);cursor:poi
 .toggle input:before{content:'';display:block;background:var(--bg);width:16px;height:16px;border-radius:50%}
 .toggle input:checked{background:var(--blue)}
 .toggle input:checked:before{margin-left:16px}
+.batch{margin:8px 10px 0;gap:6px}.batch select{background:var(--wash);border-radius:10px;padding:8px 9px;max-width:150px;font-variant-numeric:tabular-nums}
 hr{border:0;border-top:1px solid var(--line);margin:20px 10px}
 nav button{justify-content:flex-start;width:100%;padding:12px 15px;margin:2px 0;gap:15px}
 nav small{margin-left:auto;font-size:12px;color:var(--muted)}
@@ -87,7 +88,7 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <button id="options" class="round" aria-label="筛选和显示设置" data-i="tune"></button>
 <button class="brand" id="home" aria-label="Aniterial 首页"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="7" fill="#4285ff"/><path d="M19 10a7 7 0 1 1 14 0v7H19Z" fill="#ff6758"/><path d="M3 26a7 7 0 0 1 7-7h7v14h-7a7 7 0 0 1-7-7" fill="#ffbc12"/><rect x="19" y="19" width="14" height="14" rx="4" fill="#06bd8c"/></svg>Aniterial</button>
 <div class="search"><span data-i="search"></span><input id="q" type="search" placeholder="搜索图标" aria-label="搜索图标" autocomplete="off"><kbd>/</kbd>
-<label class="sort"><span>排序</span><select id="sort" aria-label="排序"><option value="az">名称 A–Z</option><option value="za">名称 Z–A</option><option value="category">按分类</option></select></label></div>
+<label class="sort"><span>排序</span><select id="sort" aria-label="排序"><option value="az">名称 A–Z</option><option value="za">名称 Z–A</option><option value="category">按分类</option><option value="recent">最近添加</option></select></label></div>
 <div class="tools"><button id="favorites" class="round" data-i="heart" title="我的收藏" aria-label="我的收藏"></button><button id="theme" class="round" title="切换主题" aria-label="切换主题"></button></div>
 </header>
 <div id="veil"></div>
@@ -96,6 +97,7 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <div class="range"><label for="size">图标尺寸 <output id="value">48 px</output></label><input type="range" min="24" max="96" step="4" value="48" id="size"><div class="ends"><span>24 px</span><span>96 px</span></div></div>
 <label class="toggle">悬停播放<input type="checkbox" id="motion" checked></label>
 <label class="toggle">显示名称<input type="checkbox" id="labels" checked></label>
+<label class="batch">收录批次<select id="batch"><option value="0">全部批次</option></select></label>
 <hr><div class="row"><h2 data-i="folder">分类</h2></div><nav aria-label="图标分类"></nav>
 </aside>
 <main>
@@ -144,6 +146,10 @@ const official=Object.fromEntries(names.map(n=>[n,gallery[n].slice(1)]))
 const meta={}
 groups.forEach((g,i)=>g[2].split(' ').filter(Boolean).forEach(word=>meta[word.match(/^[A-Za-z]+/)[0]]={group:i,word}))
 const grid=el('grid'),q=el('q'),detail=el('detail'),size=el('size'),sort=el('sort')
+const batch=el('batch'), batchSize=100
+for(let i=0;i<names.length;i+=batchSize){
+ batch.add(new Option((i+1)+'–'+Math.min(i+batchSize,names.length),String(1+i/batchSize)))
+}
 const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'})
 const normalize=s=>s.toLowerCase().replace(/[ _-]/g,'')
 const keywords={
@@ -183,8 +189,9 @@ const keywords={
  "help_outline":"帮助问号描边","question_mark":"问号问题","shield_moon":"夜间防护盾牌","lock_open":"解锁打开锁","lock_clock":"定时锁",
  "lock_reset":"重置锁","lock_person":"用户锁","vpn_key":"VPN钥匙","vpn_key_off":"禁用钥匙"
 }
-for(const n of names){
+for(const [i,n] of names.entries()){
  if(!meta[n])meta[n]={group:gallery[n][0]||7,word:''}
+ meta[n].position=i
  const keys=official[n]||[]
  meta[n].terms=[n.replace(/^mi_/,''),meta[n].word,...keys,...keys.map(k=>keywords[k])].filter(Boolean).map(normalize)
  meta[n].exact=keys.map(normalize)
@@ -213,21 +220,26 @@ async function replay(img,n){
   img.src=url
  }catch{cache.delete(n);img.src=src(n)}
 }
+function inBatch(n){
+ return batch.value==='0'||Math.floor(meta[n].position/batchSize)+1===Number(batch.value)
+}
 function counters(){
+ const scope=available.filter(inBatch)
  el('count').textContent=shown.length
  el('empty').hidden=shown.length>0
  el('play').disabled=!shown.length
  $('#empty p').textContent=onlySaved&&!saved.size?'点击图标详情里的爱心即可收藏':'没有找到匹配的图标'
- document.querySelectorAll('nav small').forEach((v,i)=>v.textContent=i?available.filter(n=>meta[n]?.group===i).length:available.length)
+ document.querySelectorAll('nav small').forEach((v,i)=>v.textContent=i?scope.filter(n=>meta[n]?.group===i).length:scope.length)
 }
 function render(){
  const key=normalize(q.value.trim())
- shown=available.filter(n=>(!onlySaved||saved.has(n))&&(!group||meta[n]?.group===group)&&meta[n].terms.some(t=>t.includes(key)))
+ shown=available.filter(n=>inBatch(n)&&(!onlySaved||saved.has(n))&&(!group||meta[n]?.group===group)&&meta[n].terms.some(t=>t.includes(key)))
  shown.sort((a,b)=>collator.compare(title(a),title(b)))
+ if(sort.value==='recent')shown.sort((a,b)=>meta[b].position-meta[a].position)
  if(sort.value==='za')shown.reverse()
  if(sort.value==='category')shown.sort((a,b)=>(meta[a]?.group||0)-(meta[b]?.group||0))
  if(key)shown.sort((a,b)=>Number(meta[b].exact.includes(key))-Number(meta[a].exact.includes(key)))
- el('heading').textContent=onlySaved?'我的收藏':groups[group][0]
+ el('heading').textContent=onlySaved?'我的收藏':(!group&&batch.value!=='0'?'第 '+batch.value+' 批':groups[group][0])
  el('favorites').classList.toggle('active',onlySaved)
  el('favorites').setAttribute('aria-pressed',onlySaved)
  document.querySelectorAll('nav button').forEach((b,i)=>{b.classList.toggle('active',i===group&&!onlySaved);b.setAttribute('aria-pressed',i===group&&!onlySaved)})
@@ -252,6 +264,10 @@ function updateLink(n){
  const url=new URL(location.href)
  if(q.value.trim())url.searchParams.set('q',q.value.trim())
  else url.searchParams.delete('q')
+ if(batch.value!=='0')url.searchParams.set('batch',batch.value)
+ else url.searchParams.delete('batch')
+ if(sort.value!=='az')url.searchParams.set('sort',sort.value)
+ else url.searchParams.delete('sort')
  if(n)url.searchParams.set('icon',official[n][0]||n)
  else url.searchParams.delete('icon')
  if(url.href!==location.href)history.replaceState(null,'',url)
@@ -283,7 +299,7 @@ groups.forEach(([name,k],i)=>{
  $('nav').append(b)
 })
 el('favorites').onclick=()=>{onlySaved=!onlySaved;group=0;render()}
-el('home').onclick=el('clear').onclick=()=>{q.value='';updateLink();choose(0)}
+el('home').onclick=el('clear').onclick=()=>{q.value='';batch.value='0';updateLink();choose(0)}
 function resize(){el('value').textContent=size.value+' px';grid.style.setProperty('--size',size.value+'px')}
 size.oninput=resize
 el('labels').onchange=()=>grid.classList.toggle('hideNames',!el('labels').checked)
@@ -297,12 +313,17 @@ q.oninput=()=>{
  clearTimeout(typing)
  typing=setTimeout(()=>updateLink(detail.open?current:null),250)
 }
-sort.onchange=render
+sort.onchange=()=>{updateLink();render()}
+batch.onchange=()=>{updateLink();choose(0)}
 document.onkeydown=e=>{
  if(e.key==='Escape')document.body.classList.remove('open')
  if(e.key==='/'&&document.activeElement!==q&&!detail.open){e.preventDefault();q.focus()}
 }
 const params=new URLSearchParams(location.search)
+for(const field of [sort,batch]){
+ const value=params.get(field.id)
+ if([...field.options].some(o=>o.value===value))field.value=value
+}
 q.value=params.get('q')||''
 render()
 const requested=params.get('icon')
