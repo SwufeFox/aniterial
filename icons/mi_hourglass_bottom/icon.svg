@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hourglass_bottom" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    svg.mi_hourglass_bottom {
+      --mhb-body: mhb-impact;
+      --mhb-base: mhb-settle;
+      --mhb-drop: mhb-fall;
+    }
+    svg.mi_hourglass_bottom:hover {
+      --mhb-body: mhb-impact-again;
+      --mhb-base: mhb-settle-again;
+      --mhb-drop: mhb-fall-again;
+    }
+    svg.mi_hourglass_bottom .mhb-body,
+    svg.mi_hourglass_bottom .mhb-base {
+      transform-origin: 12px 22px;
+      animation: var(--mhb-body) .8s ease-in-out;
+    }
+    svg.mi_hourglass_bottom .mhb-base { animation-name: var(--mhb-base) }
+    svg.mi_hourglass_bottom .mhb-grain {
+      opacity: 0;
+      transform-origin: 12px 12px;
+      animation: var(--mhb-drop) .8s linear;
+    }
+    svg.mi_hourglass_bottom .mhb-first {
+      --mhb-x: -1.9px;
+      --mhb-y: -5.2px;
+      --mhb-land: 1.65px;
+    }
+    svg.mi_hourglass_bottom .mhb-second {
+      --mhb-x: 2px;
+      --mhb-y: -5.7px;
+      --mhb-land: -1.5px;
+      animation-delay: .17s;
+      animation-duration: .63s;
+    }
+    svg.mi_hourglass_bottom .mhb-last {
+      --mhb-x: -.7px;
+      --mhb-y: -6.2px;
+      --mhb-land: .35px;
+      animation-delay: .34s;
+      animation-duration: .46s;
+    }
+    @keyframes mhb-fall {
+      0%, 100% { opacity: 0 }
+      1% { opacity: 0; transform: translate(var(--mhb-x),var(--mhb-y)) scale(.3) }
+      8% { opacity: 1; transform: translate(var(--mhb-x),var(--mhb-y)) scale(1.09,.92) }
+      15% { transform: translate(calc(var(--mhb-x) * .68),-3.7px) scale(.95,1.04) }
+      26% { transform: translateY(-.4px) scale(.72,1.28) }
+      33% { transform: translateY(2px) scale(.7,1.5) }
+      46% { opacity: 1; transform: translate(var(--mhb-land),8.7px) scale(1.2,.8) }
+      51%, 100% { opacity: 0; transform: translate(var(--mhb-land),9px) scale(1.5,.3) }
+    }
+    @keyframes mhb-fall-again {
+      0%, 100% { opacity: 0 }
+      1% { opacity: 0; transform: translate(var(--mhb-x),var(--mhb-y)) scale(.3) }
+      8% { opacity: 1; transform: translate(var(--mhb-x),var(--mhb-y)) scale(1.09,.92) }
+      15% { transform: translate(calc(var(--mhb-x) * .68),-3.7px) scale(.95,1.04) }
+      26% { transform: translateY(-.4px) scale(.72,1.28) }
+      33% { transform: translateY(2px) scale(.7,1.5) }
+      46% { opacity: 1; transform: translate(var(--mhb-land),8.7px) scale(1.2,.8) }
+      51%, 100% { opacity: 0; transform: translate(var(--mhb-land),9px) scale(1.5,.3) }
+    }
+    @keyframes mhb-impact {
+      0%, 100% { transform: none }
+      12% { transform: scale(1.052,.936) }
+      29% { transform: scale(.965,1.05) }
+      48% { transform: scale(1.045,.95) }
+      58% { transform: scale(.993,1.015) }
+      72% { transform: scale(1.087,.908) }
+      86% { transform: scale(.979,1.027) }
+      95% { transform: scale(1.009,.992) }
+    }
+    @keyframes mhb-impact-again {
+      0%, 100% { transform: none }
+      12% { transform: scale(1.052,.936) }
+      29% { transform: scale(.965,1.05) }
+      48% { transform: scale(1.045,.95) }
+      58% { transform: scale(.993,1.015) }
+      72% { transform: scale(1.087,.908) }
+      86% { transform: scale(.979,1.027) }
+      95% { transform: scale(1.009,.992) }
+    }
+    @keyframes mhb-settle {
+      0%, 38%, 100% { transform: none }
+      47% { transform: scaleY(.76) }
+      56% { transform: scaleY(1.32) }
+      64% { transform: scaleY(.93) }
+      73% { transform: scaleY(.65) }
+      84% { transform: scaleY(1.48) }
+      94% { transform: scaleY(.92) }
+    }
+    @keyframes mhb-settle-again {
+      0%, 38%, 100% { transform: none }
+      47% { transform: scaleY(.76) }
+      56% { transform: scaleY(1.32) }
+      64% { transform: scaleY(.93) }
+      73% { transform: scaleY(.65) }
+      84% { transform: scaleY(1.48) }
+      94% { transform: scaleY(.92) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_hourglass_bottom .mhb-body,
+      svg.mi_hourglass_bottom .mhb-base,
+      svg.mi_hourglass_bottom .mhb-grain { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mhb-foot">
+      <path d="M5 18.6H19V19C19 20.9 17.9 22 16 22H8C6.1 22 5 20.9 5 19Z"/>
+    </clipPath>
+  </defs>
+  <g class="mhb-body">
+    <path fill-rule="evenodd" d="
+      M8 2H16C17.9 2 19 3.1 19 5
+      C19 8.2 16.96 9.59 15.3 11
+      Q14.12 12 15.3 13
+      C16.96 14.41 19 15.8 19 19
+      C19 20.9 17.9 22 16 22H8C6.1 22 5 20.9 5 19
+      C5 15.8 7.04 14.41 8.7 13
+      Q9.88 12 8.7 11
+      C7.04 9.59 5 8.2 5 5C5 3.1 6.1 2 8 2Z
+      M8.45 4C7.44 4 7 4.4 7 5.3
+      C7 7.49 9.07 8.85 11.23 11.03
+      Q12 11.81 12.77 11.03
+      C14.93 8.85 17 7.49 17 5.3
+      C17 4.4 16.56 4 15.55 4Z"/>
+    <g fill="#ED480C">
+      <g class="mhb-grain mhb-first"><circle cx="12" cy="12" r=".77"/></g>
+      <g class="mhb-grain mhb-second"><circle cx="12" cy="12" r=".65"/></g>
+      <g class="mhb-grain mhb-last"><circle cx="12" cy="12" r=".89"/></g>
+      <g clip-path="url(#mhb-foot)">
+        <g class="mhb-base">
+          <path d="M4 22C6 19.19 18 19.19 20 22V23H4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
