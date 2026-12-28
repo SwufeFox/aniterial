@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_do_not_disturb_off">
+  <style>
+    .mi_do_not_disturb_off .button,
+    .mi_do_not_disturb_off .minus {
+      transform-origin: 12px 12px;
+    }
+    .mi_do_not_disturb_off .slash {
+      transform-origin: 4.25px 4.25px;
+      stroke-dasharray: 23 30;
+    }
+    .mi_do_not_disturb_off .button.play,
+    .mi_do_not_disturb_off:hover .button.replay {
+      animation: mi_dnd_off_pulse .8s ease-in-out;
+    }
+    .mi_do_not_disturb_off .minus.play,
+    .mi_do_not_disturb_off:hover .minus.replay {
+      animation: mi_dnd_off_quiet .8s ease-in-out;
+    }
+    .mi_do_not_disturb_off .slash.play,
+    .mi_do_not_disturb_off:hover .slash.replay {
+      animation: mi_dnd_off_strike .8s cubic-bezier(.38,0,.23,1);
+    }
+    .mi_do_not_disturb_off:hover .play {
+      transform: none !important;
+      stroke-dashoffset: 0 !important;
+    }
+    @keyframes mi_dnd_off_pulse {
+      0%, 100% { transform: scale(1); }
+      12% { transform: scale(.91,.87); }
+      28% { transform: scale(1.07,1.09); }
+      44% { transform: translate(.28px,.36px) scale(.96,.88); }
+      61% { transform: translate(.12px,.16px) scale(1.035,1.05); }
+      78% { transform: scale(.99,.98); }
+    }
+    @keyframes mi_dnd_off_quiet {
+      0%, 100% { transform: scale(1); }
+      16% { transform: scale(.76,1.28); }
+      32% { transform: scale(1.17,.93); }
+      47% { transform: translate(.36px,.48px) scale(.72,.64); }
+      65% { transform: translate(-.08px,-.12px) scale(1.065,1.12); }
+      82% { transform: scale(.98,.97); }
+    }
+    @keyframes mi_dnd_off_strike {
+      0%, 19% { stroke-dashoffset: 24; transform: scale(.95); }
+      55% { stroke-dashoffset: 0; transform: scale(1.08); }
+      70% { stroke-dashoffset: 0; transform: scale(.97); }
+      85% { stroke-dashoffset: 0; transform: scale(1.012); }
+      100% { stroke-dashoffset: 0; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_do_not_disturb_off .play,
+      .mi_do_not_disturb_off .replay { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <mask id="mi_dnd_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="slash play">
+        <g class="slash replay">
+          <path d="M4.25 4.25 19.75 19.75" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g mask="url(#mi_dnd_off_gap)">
+    <g class="button play">
+      <g class="button replay">
+        <circle cx="12" cy="12" r="10.25" fill="#FF4769"/>
+        <g class="minus play">
+          <g class="minus replay">
+            <rect x="5.4" y="10.4" width="13.2" height="3.2" rx="1.6" fill="#fff"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="slash play">
+    <g class="slash replay">
+      <path d="M4.25 4.25 19.75 19.75" stroke="#DC0E4D" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
