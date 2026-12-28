@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi-send" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Send">
+  <style>
+    svg.mi-send .send-plane,
+    svg.mi-send .send-wing {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+    }
+    svg.mi-send .send-plane {
+      animation: mi-send-launch .8s cubic-bezier(.38,0,.32,1);
+    }
+    svg.mi-send .send-wing {
+      animation: mi-send-fold .76s ease-in-out;
+    }
+    svg.mi-send .send-lower {
+      animation-duration: .72s;
+      animation-delay: .08s;
+    }
+    svg.mi-send:hover .send-plane {
+      animation-name: mi-send-launch, mi-send-relaunch;
+    }
+    svg.mi-send:hover .send-wing {
+      animation-name: mi-send-fold, mi-send-refold;
+    }
+    @keyframes mi-send-launch {
+      0%, 100% { transform: none; }
+      19% { transform: translate(-2.2px, .23px) rotate(-4deg) scale(.83, 1.06); animation-timing-function: cubic-bezier(.34,.08,.15,1); }
+      53% { transform: translate(6.25px, -3.1px) rotate(-13deg) scale(.5, .48); }
+      78% { transform: translate(-.26px, .38px) rotate(3deg) scale(1.045, 1.025); }
+      90% { transform: translate(.16px, -.12px) rotate(-1deg) scale(.985, .97); }
+    }
+    @keyframes mi-send-relaunch {
+      0%, 100% { transform: none; }
+      19% { transform: translate(-2.2px, .23px) rotate(-4deg) scale(.83, 1.06); animation-timing-function: cubic-bezier(.34,.08,.15,1); }
+      53% { transform: translate(6.25px, -3.1px) rotate(-13deg) scale(.5, .48); }
+      78% { transform: translate(-.26px, .38px) rotate(3deg) scale(1.045, 1.025); }
+      90% { transform: translate(.16px, -.12px) rotate(-1deg) scale(.985, .97); }
+    }
+    @keyframes mi-send-fold {
+      0%, 100% { transform: scaleY(1); }
+      20% { transform: scaleY(1.09); }
+      48% { transform: scaleY(.59); }
+      79% { transform: scaleY(1.13); }
+      91% { transform: scaleY(.97); }
+    }
+    @keyframes mi-send-refold {
+      0%, 100% { transform: scaleY(1); }
+      20% { transform: scaleY(1.09); }
+      48% { transform: scaleY(.59); }
+      79% { transform: scaleY(1.13); }
+      91% { transform: scaleY(.97); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi-send .send-plane, svg.mi-send .send-wing { animation: none !important; }
+    }
+  </style>
+  <g class="send-plane">
+    <g class="send-wing send-lower" fill="#0875F7">
+      <path d="M21.97 11.75C22.09 12.42 21.74 13.06 21.11 13.33L5.31 20.1A2.38 2.38 0 0 1 2.24 16.83L3.56 14.25Q3.76 13.86 4.2 13.8L17.65 12L18.1 11.75Z"/>
+    </g>
+    <g class="send-wing send-upper" fill="#349BFF">
+      <path d="M22 12C22 11.42 21.65 10.9 21.11 10.67L5.31 3.9A2.38 2.38 0 0 0 2.24 7.17L3.56 9.75Q3.76 10.14 4.2 10.2L17.65 12Z"/>
+    </g>
+  </g>
+</svg>
