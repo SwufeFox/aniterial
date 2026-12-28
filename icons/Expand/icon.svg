@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="aniterial-expand" role="img" aria-label="Expand">
+  <style>
+    .aniterial-expand .outward,
+    .aniterial-expand .replay {
+      transform-box: view-box;
+      transform-origin: 17px 7px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .aniterial-expand .outward,
+      svg.aniterial-expand:hover .replay {
+        animation: expand-outward .8s cubic-bezier(.32,0,.22,1) 1;
+      }
+      svg.aniterial-expand:hover .outward { animation-duration: 0s; }
+      .aniterial-expand .follow .outward,
+      svg.aniterial-expand:hover .follow .replay {
+        animation-name: expand-follow;
+      }
+    }
+    @keyframes expand-outward {
+      0%, 100% { transform: none; }
+      19% { transform: translate(-.8px,.8px) rotate(-45deg) scale(.79,1.06) rotate(45deg); }
+      46% { transform: translate(1.15px,-1.15px) rotate(-45deg) scale(1.11,.94) rotate(45deg); }
+      68% { transform: translate(-.25px,.25px) scale(.97); }
+      83% { transform: translate(.09px,-.09px); }
+    }
+    @keyframes expand-follow {
+      0%, 10%, 100% { transform: none; }
+      29% { transform: translate(-.8px,.8px) rotate(-45deg) scale(.79,1.06) rotate(45deg); }
+      56% { transform: translate(1.15px,-1.15px) rotate(-45deg) scale(1.11,.94) rotate(45deg); }
+      76% { transform: translate(-.25px,.25px) scale(.97); }
+      90% { transform: translate(.09px,-.09px); }
+    }
+  </style>
+  <g fill="none" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <g class="replay" stroke="#7000ff">
+      <path class="outward" d="M14.3 3.8H20.2V9.7M20.2 3.8L14 10"/>
+    </g>
+    <g class="follow" transform="rotate(180 12 12)" stroke="#c480fa">
+      <g class="replay">
+        <path class="outward" d="M14.3 3.8H20.2V9.7M20.2 3.8L14 10"/>
+      </g>
+    </g>
+  </g>
+</svg>
