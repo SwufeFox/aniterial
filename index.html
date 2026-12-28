@@ -248,6 +248,20 @@ const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 const previewSrc=n=>src(n,reduced.matches?'png':'svg')
 const cache=new Map()
+// A new gallery revision can reach an edge before its new images are available.
+const retryDelays=[500,1500,3000,6000,12000,24000,40000,60000]
+function retryPreview(img){
+ const previous=img.getAttribute('src')
+ if(location.protocol==='file:'||!previous?.startsWith('icons/'))return
+ const [path,attempt='0']=previous.split('?retry=')
+ const delay=retryDelays[Number(attempt)]
+ if(delay===undefined)return
+ setTimeout(()=>{
+  if(!img.isConnected||img.getAttribute('src')!==previous||img.closest('dialog:not([open])'))return
+  img.src=path+'?retry='+(Number(attempt)+1)
+ },delay)
+}
+$('#stage img').onerror=e=>retryPreview(e.currentTarget)
 async function replay(img,n){
  if(reduced.matches){
   delete img.dataset.replay
@@ -263,7 +277,10 @@ async function replay(img,n){
   const url=URL.createObjectURL(blob)
   img.addEventListener('load',()=>URL.revokeObjectURL(url),{once:true})
   img.src=url
- }catch{cache.delete(n);img.src=src(n)}
+ }catch{
+  cache.delete(n)
+  if(img.dataset.replay===n)img.src=previewSrc(n)
+ }
 }
 function inBatch(n){
  return batch.value==='0'||Math.floor(meta[n].position/batchSize)+1===Number(batch.value)
@@ -295,7 +312,13 @@ function render(){
   b.setAttribute('aria-label',title(n))
   b.innerHTML='<img alt="" loading="lazy"><span>'+title(n)+'</span>'
   const img=b.firstChild
-  img.onerror=()=>{if(location.protocol==='file:'){available=available.filter(x=>x!==n);shown=shown.filter(x=>x!==n);b.remove();counters()}}
+  img.onerror=()=>{
+   if(location.protocol!=='file:')return retryPreview(img)
+   available=available.filter(x=>x!==n)
+   shown=shown.filter(x=>x!==n)
+   b.remove()
+   counters()
+  }
   img.src=previewSrc(n)
   b.onpointerenter=e=>{if(e.pointerType==='mouse'&&!reduced.matches&&el('motion').checked)replay(img,n)}
   b.onclick=()=>openDetail(n)
