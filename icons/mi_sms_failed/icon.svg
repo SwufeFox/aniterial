@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_sms_failed">
+  <style>
+    svg.mi_sms_failed .sms-balloon { transform-origin: 12px 11px }
+    svg.mi_sms_failed .sms-stem { transform-origin: 12px 11.7px }
+    svg.mi_sms_failed .sms-dot { transform-origin: 12px 14.5px }
+    svg.mi_sms_failed .sms-once,
+    svg.mi_sms_failed:hover .sms-again {
+      transform-box: view-box;
+      animation: var(--sms-failed-action) .8s cubic-bezier(.35,0,.46,1) 1;
+    }
+    svg.mi_sms_failed .sms-balloon { --sms-failed-action: sms-failed-recoil }
+    svg.mi_sms_failed .sms-stem { --sms-failed-action: sms-failed-wobble }
+    svg.mi_sms_failed .sms-dot { --sms-failed-action: sms-failed-bounce }
+
+    @keyframes sms-failed-recoil {
+      0%, 100% { transform: none }
+      10% { transform: translate(-.32px,.44px) rotate(-1deg) scale(1.012,.91) }
+      21% { transform: translate(1.32px,-.38px) rotate(-2.5deg) scale(.91,1.012) }
+      31% { transform: translate(-1.45px,-.23px) rotate(3.5deg) scale(.895,1.028) }
+      41% { transform: translate(1.1px,.04px) rotate(-2.4deg) scale(.93,.97) }
+      51% { transform: translate(-.82px,-.15px) rotate(1.7deg) scale(.965,1.017) }
+      61% { transform: translate(.47px,.26px) rotate(-1.1deg) scale(.99,.957) }
+      72% { transform: translate(-.19px,-.1px) rotate(.54deg) scale(1.012,1.02) }
+      84% { transform: translate(.08px,.05px) rotate(-.23deg) scale(1,.989) }
+    }
+    @keyframes sms-failed-wobble {
+      0%, 6%, 100% { transform: none }
+      15% { transform: translateY(.26px) rotate(3deg) scale(1.12,.82) }
+      25% { transform: translate(-.28px,-.32px) rotate(-7deg) scale(.93,1.13) }
+      35% { transform: translate(.32px,-.14px) rotate(8deg) scale(1.04,.98) }
+      45% { transform: translate(-.19px,-.21px) rotate(-6deg) scale(.96,1.06) }
+      55% { transform: translate(.12px,.1px) rotate(3.5deg) scale(1.06,.92) }
+      67% { transform: translateY(-.17px) rotate(-1.8deg) scale(.97,1.045) }
+      80% { transform: translateY(.05px) rotate(.6deg) scale(1.015,.986) }
+    }
+    @keyframes sms-failed-bounce {
+      0%, 11%, 100% { transform: none }
+      21% { transform: translate(-.32px,.62px) scale(1.17,.78) }
+      33% { transform: translate(.42px,-.38px) scale(.95,1.08) }
+      43% { transform: translate(-.34px,.6px) scale(1.11,.85) }
+      55% { transform: translate(.24px,-.24px) scale(.96,1.04) }
+      66% { transform: translate(-.1px,.39px) scale(1.09,.91) }
+      79% { transform: translate(.04px,-.18px) scale(.98,1.02) }
+      90% { transform: translateY(.07px) scale(1.02,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_sms_failed .sms-once,
+      svg.mi_sms_failed:hover .sms-again { animation: none }
+    }
+  </style>
+  <g class="sms-balloon sms-once">
+    <g class="sms-balloon sms-again">
+      <path fill="#075ABC" d="M6.38 21.48C9.08 19.65 11.65 18.52 15 18.52L13 16.3H6Z"/>
+      <path fill="#48B5FF" d="M12 2.15C15.54 2.15 18.16 2.43 20.07 4.42C21.72 6.14 22.2 8.09 22.2 10.47C22.2 13.14 21.74 15 20.07 16.56C18.62 17.92 16.87 18.52 15 18.52C11.92 18.52 10.05 17.88 8.07 19.9L6.51 21.4C5.75 22.16 4.45 21.53 4.71 20.46L5.13 18.75C5.26 18.22 5.1 17.83 4.65 17.53C2.45 16.06 1.8 13.75 1.8 10.47C1.8 7.93 2.31 6 3.93 4.42C5.88 2.5 8.35 2.15 12 2.15Z"/>
+      <g fill="#fff">
+        <g class="sms-stem sms-once">
+          <g class="sms-stem sms-again">
+            <path d="M12 5A1.45 1.45 0 0 1 13.45 6.45V10.25A1.45 1.45 0 0 1 10.55 10.25V6.45A1.45 1.45 0 0 1 12 5Z"/>
+          </g>
+        </g>
+        <g class="sms-dot sms-once">
+          <g class="sms-dot sms-again">
+            <circle cx="12" cy="14.5" r="1.48"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
