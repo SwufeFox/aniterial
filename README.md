@@ -24,6 +24,8 @@ material/plan.csv 列出追加制作的 2,107 个独立图标，按名称记录 
 
 续做时先读取 material/catalog.csv，跳过已有作品的名称。首批和返工作品已对应 105 个主名称，另有 64 个同图同义的别名对照见 material/aliases.txt。验收主名称时一并关联别名。每次只把一个名称、对应的彩色参考、分层图与语义图交给一个全新上下文的子代理。
 
+运行 `uv run --with pillow python audit_material.py` 可只读核对已提交作品的资源、两轮生成稿是否重复、示例和图层来源、别名、分类及本地预览索引。输出分别统计作品数、已覆盖名称、已关联别名、剩余名称与仍需独立制作的作品数。
+
 ### 逐图验收
 
 子代理在 .work/redo/ 下使用与 WORK.md 相同的 refs/名称 和 icons/名称 结构。主代理在仓库根目录执行 uv run --with pillow --with playwright python review_art.py 图标目录名。检查 .work/inspect.png 的彩色参考图、两轮设计稿、官方语义图、静态结果和 24px 缩略图，检查 .work/frames.png 中 11 个时刻的动作和边缘。未通过的作品退回原子代理修改。审核通过后按图标单独提交，保留对应 Jelly 示例名及真实分层 PNG。
