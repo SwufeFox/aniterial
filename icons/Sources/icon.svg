@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sources" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Sources">
+  <style>
+    svg.sources .rear { --motion: sources-rear; transform-origin: 10px 11px }
+    svg.sources .front { --motion: sources-front; transform-origin: 13.5px 13.5px }
+    svg.sources .first { --motion: sources-quote; transform-origin: 10.75px 14px }
+    svg.sources .second { --motion: sources-quote; transform-origin: 16.5px 14px; --lag: .08s }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.sources .load, svg.sources:hover .replay {
+        animation: var(--motion) calc(.8s - var(--lag, 0s)) ease-in-out var(--lag, 0s) 1;
+      }
+    }
+    @keyframes sources-rear {
+      0%, 85%, 100% { transform: none }
+      16% { transform: translate(1px,1px) scale(1.03,.92) }
+      42% { transform: translate(-.9px,-.9px) rotate(-7deg) }
+      65% { transform: translate(.25px,.25px) rotate(2deg) }
+    }
+    @keyframes sources-front {
+      0%, 90%, 100% { transform: none }
+      16% { transform: translate(-1px,-.4px) scale(1.05,.9) }
+      43% { transform: translate(.85px,.65px) rotate(6deg) scale(.97,1.04) }
+      68% { transform: translate(-.3px,-.3px) rotate(-2deg) }
+    }
+    @keyframes sources-quote {
+      0%, 27%, 100% { transform: none }
+      40% { transform: translateY(.6px) scale(1.1,.8) }
+      61% { transform: translateY(-1.65px) scale(.95,1.14) }
+      79% { transform: translateY(.4px) scale(1.06,.92) }
+      91% { transform: translateY(-.15px) }
+    }
+  </style>
+  <g class="rear replay">
+    <rect class="rear load" x="2" y="2" width="16" height="17.5" rx="4.25" fill="#0059ed"/>
+  </g>
+  <g class="front replay">
+    <g class="front load">
+      <rect x="5.25" y="5.25" width="16.75" height="16.75" rx="4.25" fill="#009cff"/>
+      <g fill="#fff">
+        <g class="first replay">
+          <path class="first load" d="M12.9 12.4a2.1 2.1 0 1 0-2.45 2.07q-.52.72-1.4 1.22a.97.97 0 0 0 .96 1.69Q12.9 15.75 12.9 12.4Z"/>
+        </g>
+        <g class="second replay">
+          <path class="second load" d="M18.65 12.4a2.1 2.1 0 1 0-2.45 2.07q-.52.72-1.4 1.22a.97.97 0 0 0 .96 1.69Q18.65 15.75 18.65 12.4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
