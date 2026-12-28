@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="aniterial-globe" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Globe">
+  <style>
+    #aniterial-globe g { transform-origin: 12px 12px }
+    #aniterial-globe .zone {
+      --west: path("M12 2.6 C3 7 3 17 12 21.4 C15 17 15 7 12 2.6 Z");
+      --east: path("M12 2.6 C13 7 13 17 12 21.4 C23 17 23 7 12 2.6 Z");
+      --return: path("M12 2.6 C4.8 7 4.8 17 12 21.4 C16.8 17 16.8 7 12 2.6 Z");
+    }
+    @keyframes globeSweep {
+      16% { d: var(--west) }
+      48% { d: var(--east) }
+      74% { d: var(--return) }
+    }
+    @keyframes globeSweepAgain {
+      16% { d: var(--west) }
+      48% { d: var(--east) }
+      74% { d: var(--return) }
+    }
+    @keyframes globeBounce {
+      16% { transform: scale(1.06,.91) rotate(-7deg) }
+      47% { transform: scale(.96,1.05) rotate(12deg) }
+      74% { transform: scale(1.025,.98) rotate(-3deg) }
+      100% { transform: none }
+    }
+    @keyframes globeTilt {
+      0%, 22% { transform: none }
+      48% { transform: rotate(-9deg) }
+      72% { transform: rotate(6deg) }
+      88% { transform: rotate(-1.5deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #aniterial-globe .body, #aniterial-globe:hover .replay { animation: globeBounce .8s ease-in-out }
+      #aniterial-globe .zone { animation: globeSweep .8s ease-in-out }
+      #aniterial-globe:hover .zone { animation-name: globeSweepAgain }
+      #aniterial-globe .belt, #aniterial-globe:hover .belt-replay { animation: globeTilt .8s ease-in-out }
+    }
+  </style>
+  <g class="replay">
+    <g class="body">
+      <circle cx="12" cy="12" r="10" fill="#007aff"/>
+      <path class="zone" fill="#36baff" stroke="white" stroke-width="1.6" stroke-linejoin="round"
+            d="M12 2.6 C6 7 6 17 12 21.4 C18 17 18 7 12 2.6 Z"/>
+      <g class="belt-replay">
+        <g class="belt">
+          <path d="M2.9 12H21.1" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
