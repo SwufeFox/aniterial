@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-build">
+  <style>
+    .mi-build .turn, .mi-build .jaw, .mi-build .grip, .mi-build .eye {
+      transform-origin: 8px 8px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.37,0,.28,1);
+    }
+    .mi-build .turn { animation-name: mi-build-turn }
+    .mi-build .jaw { animation-name: mi-build-jaw }
+    .mi-build .grip { animation-name: mi-build-grip }
+    .mi-build .eye { transform-origin: 23px 8px; animation-name: mi-build-eye }
+    svg.mi-build:hover .turn { animation-name: mi-build-turn, mi-build-return }
+    svg.mi-build:hover .jaw { animation-name: mi-build-jaw, mi-build-regrip }
+    svg.mi-build:hover .grip { animation-name: mi-build-grip, mi-build-pull }
+    svg.mi-build:hover .eye { animation-name: mi-build-eye, mi-build-follow }
+    @keyframes mi-build-turn {
+      0%,100% { transform: rotate(0deg) }
+      23% { transform: rotate(-24deg) }
+      48% { transform: rotate(23deg) }
+      69% { transform: rotate(-7deg) }
+      83% { transform: rotate(3deg) }
+      93% { transform: rotate(-.8deg) }
+    }
+    @keyframes mi-build-return {
+      0%,100% { transform: rotate(0deg) }
+      23% { transform: rotate(-24deg) }
+      48% { transform: rotate(23deg) }
+      69% { transform: rotate(-7deg) }
+      83% { transform: rotate(3deg) }
+      93% { transform: rotate(-.8deg) }
+    }
+    @keyframes mi-build-grip {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      23% { transform: rotate(-2deg) scale(.8,1.05) }
+      29% { transform: rotate(-4deg) scale(.82,1.04) }
+      33% { transform: rotate(-3deg) scale(.905,.98) }
+      39% { transform: rotate(-1deg) scale(.815,1.04) }
+      48% { transform: rotate(1deg) scale(.78,1.08) }
+      53% { transform: rotate(4deg) scale(.8,1.05) }
+      69% { transform: rotate(-2deg) scale(.94,1.03) }
+      83% { transform: rotate(1deg) scale(.97,1.01) }
+      93% { transform: rotate(-.4deg) scale(1) }
+    }
+    @keyframes mi-build-pull {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      23% { transform: rotate(-2deg) scale(.8,1.05) }
+      29% { transform: rotate(-4deg) scale(.82,1.04) }
+      33% { transform: rotate(-3deg) scale(.905,.98) }
+      39% { transform: rotate(-1deg) scale(.815,1.04) }
+      48% { transform: rotate(1deg) scale(.78,1.08) }
+      53% { transform: rotate(4deg) scale(.8,1.05) }
+      69% { transform: rotate(-2deg) scale(.94,1.03) }
+      83% { transform: rotate(1deg) scale(.97,1.01) }
+      93% { transform: rotate(-.4deg) scale(1) }
+    }
+    @keyframes mi-build-jaw {
+      0%,100% { transform: scale(1) }
+      17% { transform: scale(1.045,.94) }
+      33% { transform: scale(.96,1.04) }
+      47% { transform: scale(1.07,.89) }
+      58% { transform: scale(.95,1.06) }
+      75% { transform: scale(1.02,.97) }
+      88% { transform: scale(.99,1.01) }
+    }
+    @keyframes mi-build-regrip {
+      0%,100% { transform: scale(1) }
+      17% { transform: scale(1.045,.94) }
+      33% { transform: scale(.96,1.04) }
+      47% { transform: scale(1.07,.89) }
+      58% { transform: scale(.95,1.06) }
+      75% { transform: scale(1.02,.97) }
+      88% { transform: scale(.99,1.01) }
+    }
+    @keyframes mi-build-eye {
+      0%,11%,100% { transform: translateY(0) scale(1) }
+      27% { transform: translateY(-.42px) scale(1.15,.85) }
+      38% { transform: translateY(.2px) scale(.95,1.14) }
+      54% { transform: translateY(.59px) scale(1.23,.76) }
+      65% { transform: translateY(-.31px) scale(.96,1.13) }
+      77% { transform: translateY(.2px) scale(1.08,.92) }
+      90% { transform: translateY(-.08px) scale(.98,1.04) }
+    }
+    @keyframes mi-build-follow {
+      0%,11%,100% { transform: translateY(0) scale(1) }
+      27% { transform: translateY(-.42px) scale(1.15,.85) }
+      38% { transform: translateY(.2px) scale(.95,1.14) }
+      54% { transform: translateY(.59px) scale(1.23,.76) }
+      65% { transform: translateY(-.31px) scale(.96,1.13) }
+      77% { transform: translateY(.2px) scale(1.08,.92) }
+      90% { transform: translateY(-.08px) scale(.98,1.04) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi-build .turn, svg.mi-build .jaw, svg.mi-build .grip, svg.mi-build .eye {
+        animation: none !important;
+      }
+    }
+  </style>
+  <g transform="rotate(45 8 8)" fill="#ff612b">
+    <g class="turn">
+      <g class="grip">
+        <path fill="#f6450b" d="M11 10.25 25.9 7.2C27.57 9.55 25.52 12.22 22.95 12.08L11 11.25Z"/>
+        <path d="M10.8 4.65H23a3.35 3.35 0 0 1 0 6.7H10.8Z"/>
+        <circle class="eye" cx="23" cy="8" r="1.42" fill="white"/>
+      </g>
+      <path class="jaw" d="M2.76 4.41a6.35 6.35 0 1 1 0 7.18
+        C2.33 10.95 2.76 10.18 3.54 10.18H7.32
+        Q8.18 10.18 8.18 9.32V6.68Q8.18 5.82 7.32 5.82H3.54
+        C2.76 5.82 2.33 5.05 2.76 4.41Z"/>
+    </g>
+  </g>
+</svg>
