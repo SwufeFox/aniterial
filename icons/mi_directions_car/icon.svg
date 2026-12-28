@@ -1,58 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="mi_directions_car" role="img" aria-label="Car">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="directions_car" role="img" aria-label="Car">
   <style>
-    #mi_directions_car .vehicle {
-      transform-origin: 12px 12px;
-      animation: miCarApproach 800ms ease-in-out;
+    #directions_car .approach {transform-origin:12px 12px;--motion:dc-approach}
+    #directions_car .springs {transform-origin:12px 18px;--motion:dc-brake}
+    #directions_car .gleam {transform-origin:14px 7px;--motion:dc-gleam}
+    #directions_car .lamps {transform-origin:12px 13px;--motion:dc-flash}
+    @media (prefers-reduced-motion:no-preference) {
+      #directions_car .auto,#directions_car:hover .again {animation:var(--motion) .8s cubic-bezier(.34,0,.28,1) 1}
+      #directions_car:hover .auto {transform:none!important;opacity:1!important}
     }
-    #mi_directions_car .lights circle {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: miCarFlash 800ms ease-in-out;
+    @keyframes dc-approach {
+      0% {transform:translate(-1.6px,-1.5px) rotate(-6deg) scale(.52);animation-timing-function:cubic-bezier(.48,.03,.67,1)}
+      42% {transform:translate(.18px,.12px) rotate(1deg) scale(1.065)}
+      63% {transform:scale(.985)}
+      83%,100% {transform:none}
     }
-    svg#mi_directions_car:hover .vehicle { animation-name: miCarReturn }
-    svg#mi_directions_car:hover .lights circle { animation-name: miCarRelight }
-    @keyframes miCarApproach {
-      0% { transform: translateY(-1.5px) scale(.68) }
-      39% { transform: translateY(.45px) scale(1.065) }
-      51% { transform: translateY(1px) scale(1.09,.91) }
-      68% { transform: translateY(-.32px) scale(.985,1.04) }
-      83% { transform: translateY(.12px) scale(1.01,.985) }
-      100% { transform: none }
+    @keyframes dc-brake {
+      0%,30% {transform:none}
+      48% {transform:translateY(1.15px) scale(1.04,.84)}
+      65% {transform:translateY(-.53px) scale(.97,1.075)}
+      80% {transform:translateY(.2px) scale(1.01,.97)}
+      94%,100% {transform:none}
     }
-    @keyframes miCarReturn {
-      0% { transform: translateY(-1.5px) scale(.68) }
-      39% { transform: translateY(.45px) scale(1.065) }
-      51% { transform: translateY(1px) scale(1.09,.91) }
-      68% { transform: translateY(-.32px) scale(.985,1.04) }
-      83% { transform: translateY(.12px) scale(1.01,.985) }
-      100% { transform: none }
+    @keyframes dc-gleam {
+      0%,23% {transform:translateX(-6px);opacity:0}
+      40% {opacity:1}
+      64% {transform:translateX(.9px)}
+      86%,100% {transform:none;opacity:1}
     }
-    @keyframes miCarFlash {
-      0%,48%,100% { transform: none; fill: white }
-      58% { transform: scale(.86); fill: #83eaff }
-      72% { transform: scale(1.32); fill: white }
-      89% { transform: scale(.96) }
-    }
-    @keyframes miCarRelight {
-      0%,48%,100% { transform: none; fill: white }
-      58% { transform: scale(.86); fill: #83eaff }
-      72% { transform: scale(1.32); fill: white }
-      89% { transform: scale(.96) }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      #mi_directions_car .vehicle, #mi_directions_car .lights circle { animation: none !important }
+    @keyframes dc-flash {
+      0%,50% {transform:none}
+      59% {transform:scaleY(.28)}
+      70% {transform:scaleY(1.3)}
+      85%,100% {transform:none}
     }
   </style>
-  <g class="vehicle">
-    <g fill="#0033a4">
-      <path d="M3 15.5h3.2v2.9a1.6 1.6 0 0 1-3.2 0Z"/>
-      <path d="M17.8 15.5H21v2.9a1.6 1.6 0 0 1-3.2 0Z"/>
+  <g class="approach again"><g class="approach auto">
+    <g fill="#006958">
+      <rect x="3.6" y="15" width="3.9" height="6" rx="1.35"/>
+      <rect x="16.5" y="15" width="3.9" height="6" rx="1.35"/>
     </g>
-    <path fill="#0051ee" d="M3 17.35V11.4Q3 10.8 3.22 10.16L5.06 5.22Q5.52 4 6.9 4H17.1Q18.48 4 18.94 5.22L20.78 10.16Q21 10.8 21 11.4V17.35Q21 17.85 20.5 17.85H3.5Q3 17.85 3 17.35Z"/>
-    <path fill="#00ebce" d="M5.55 10Q5.04 10 5.22 9.5L6.43 6.2Q6.7 5.5 7.4 5.5H16.6Q17.3 5.5 17.57 6.2L18.78 9.5Q18.96 10 18.45 10Z"/>
-    <g class="lights" fill="white">
-      <circle cx="6.55" cy="13.4" r="1.5"/>
-      <circle cx="17.45" cy="13.4" r="1.5"/>
-    </g>
-  </g>
+    <g class="springs again"><g class="springs auto" fill="#20C997">
+      <g>
+        <rect x="1.8" y="7.8" width="3.3" height="2" rx="1"/>
+        <rect x="18.9" y="7.8" width="3.3" height="2" rx="1"/>
+      </g>
+      <path d="M3.8 10.25 5.64 5A3 3 0 0 1 8.47 3h7.06a3 3 0 0 1 2.83 2l1.84 5.25q1.55.94 1.55 3v3.85H2.25v-3.85q0-2.06 1.55-3Z"/>
+      <path fill="white" d="M8.6 4.8h6.8q1.02 0 1.38 1.02l1.1 3.1q.37 1.08-.81 1.08H6.93q-1.18 0-.81-1.08l1.1-3.1Q7.58 4.8 8.6 4.8Z"/>
+      <g class="gleam again"><path class="gleam auto" d="m13.35 8.38 1.86-2.1" stroke="#A6F5D7" stroke-width="1" stroke-linecap="round"/></g>
+      <g class="lamps again"><g class="lamps auto" fill="white">
+        <circle cx="5.8" cy="13" r="1.43"/>
+        <circle cx="18.2" cy="13" r="1.43"/>
+      </g></g>
+      <rect x="8.8" y="12.8" width="6.4" height="1.3" rx=".65" fill="white"/>
+      <rect x="1.8" y="15.65" width="20.4" height="2.55" rx="1.275" fill="#007D68"/>
+    </g></g>
+  </g></g>
 </svg>
