@@ -174,6 +174,7 @@ const gallery = {
   "mi_shopping_bag": [1, "shopping_bag"],
   "mi_skip_next": [4, "skip_next"],
   "mi_skip_previous": [4, "skip_previous"],
+  "mi_stop": [4, "stop"],
   "mi_subdirectory_arrow_left": [1, "subdirectory_arrow_left"],
   "mi_subdirectory_arrow_right": [1, "subdirectory_arrow_right"],
   "mi_sync": [1, "sync"],
