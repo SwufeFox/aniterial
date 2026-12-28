@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_do_not_disturb_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_do_not_disturb_on g {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_do_not_disturb_on .face {
+      transform-origin: 12px 1.8px;
+    }
+    @keyframes mi_do_not_disturb_on_disc {
+      0%, 100% { transform: translateY(0) scale(1); }
+      17% { transform: translateY(-.2px) scale(.954, 1.032); }
+      43% { transform: translateY(.54px) scale(1.054, .92); }
+      64% { transform: translateY(-.15px) scale(.979, 1.022); }
+      82% { transform: translateY(.05px) scale(1.008, .992); }
+    }
+    @keyframes mi_do_not_disturb_on_face {
+      0%, 100% { transform: scaleY(1); }
+      24% { transform: scaleY(.972); }
+      50% { transform: scaleY(1.029); }
+      71% { transform: scaleY(.991); }
+      88% { transform: scaleY(1.003); }
+    }
+    @keyframes mi_do_not_disturb_on_quiet {
+      0%, 100% { stroke-dashoffset: 1.5; transform: scaleY(1); }
+      19% { stroke-dashoffset: 4.75; transform: scaleY(1.08); }
+      45% { stroke-dashoffset: .62; transform: scaleY(.96); }
+      65% { stroke-dashoffset: 1.78; transform: scaleY(1.025); }
+      82% { stroke-dashoffset: 1.42; transform: scaleY(.99); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_do_not_disturb_on .play,
+      svg.mi_do_not_disturb_on:hover .replay {
+        animation: var(--mi-dnd-on-action) .8s cubic-bezier(.37, 0, .25, 1) both;
+      }
+    }
+  </style>
+  <g class="play" style="--mi-dnd-on-action: mi_do_not_disturb_on_disc">
+    <g class="replay">
+      <circle cx="12" cy="12" r="10.2" fill="#D20C49"/>
+      <g class="play face" style="--mi-dnd-on-action: mi_do_not_disturb_on_face">
+        <g class="replay face">
+          <ellipse cx="12" cy="11.6" rx="10.2" ry="9.8" fill="#FF4769"/>
+          <g class="play" style="--mi-dnd-on-action: mi_do_not_disturb_on_quiet" stroke-dashoffset="1.5">
+            <g class="replay">
+              <path d="M12 12H6.5 M12 12H17.5" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="5.5 12"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

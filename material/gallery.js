@@ -302,5 +302,6 @@ const gallery = {
   "mi_clear": [1, "clear"],
   "mi_highlight_off": [1, "highlight_off", "highlight_remove"],
   "mi_disabled_by_default": [1, "disabled_by_default"],
-  "mi_remove": [1, "remove"]
+  "mi_remove": [1, "remove"],
+  "mi_do_not_disturb_on": [6, "do_not_disturb_on"]
 }
