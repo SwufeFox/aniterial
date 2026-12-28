@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mi_gps_fixed" width="128" height="128" viewBox="0 0 24 24" role="img" aria-labelledby="mi_gps_fixed_title">
+  <title id="mi_gps_fixed_title">GPS fixed</title>
+  <style>
+    #mi_gps_fixed .rim { --motion: mi_gps_fixed_rim; }
+    #mi_gps_fixed .sight { --motion: mi_gps_fixed_sight; }
+    #mi_gps_fixed .across { --motion: mi_gps_fixed_across; }
+    #mi_gps_fixed .along { --motion: mi_gps_fixed_along; }
+    #mi_gps_fixed .position { --motion: mi_gps_fixed_position; }
+    #mi_gps_fixed .enter,
+    #mi_gps_fixed:hover .replay {
+      transform-origin: 12px 12px;
+      animation: var(--motion) .8s cubic-bezier(.35,0,.25,1) 1;
+    }
+    #mi_gps_fixed:hover .enter { transform: none !important; }
+
+    @keyframes mi_gps_fixed_position {
+      0%, 100% { transform: translate(0,0) scale(1); }
+      15% { transform: translate(-1.95px,.75px) scale(.62,.78); }
+      31% { transform: translate(.95px,-2.1px) scale(.8,.6); }
+      43% { transform: translate(1.8px,-.15px) scale(.64,.8); }
+      55% { transform: translate(-.25px,.1px) scale(1.24,1.04); }
+      66% { transform: translate(.08px,0) scale(.88,.98); }
+      78% { transform: translate(0,0) scale(1.06,1.04); }
+      89% { transform: translate(0,0) scale(.985); }
+    }
+    @keyframes mi_gps_fixed_sight {
+      0%, 100% { transform: rotate(0); }
+      16% { transform: rotate(-17deg); }
+      37% { transform: rotate(23deg); }
+      55% { transform: rotate(-5deg); }
+      68% { transform: rotate(2deg); }
+      82% { transform: rotate(-.65deg); }
+    }
+    @keyframes mi_gps_fixed_across {
+      0%, 100% { transform: scale(1); }
+      18% { transform: scale(1.04,.92); }
+      35% { transform: scale(1.03,.99); }
+      49% { transform: scale(.81,1.17); }
+      62% { transform: scale(1.045,.92); }
+      74% { transform: scale(.96,1.045); }
+      87% { transform: scale(1.01,.99); }
+    }
+    @keyframes mi_gps_fixed_along {
+      0%, 100% { transform: scale(1); }
+      22% { transform: scale(1.05,.96); }
+      40% { transform: scale(.94,1.04); }
+      55% { transform: scale(1.15,.82); }
+      68% { transform: scale(.91,1.045); }
+      80% { transform: scale(1.045,.965); }
+      92% { transform: scale(.99,1.01); }
+    }
+    @keyframes mi_gps_fixed_rim {
+      0%, 100% { transform: scale(1); }
+      19% { transform: scale(1.035,.96); }
+      37% { transform: scale(.97,1.045); }
+      50% { transform: scale(.9,.97); }
+      56% { transform: scale(.97,.89); }
+      66% { transform: scale(1.07,1.04); }
+      77% { transform: scale(.96,.99); }
+      89% { transform: scale(1.015,1.02); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #mi_gps_fixed .enter, #mi_gps_fixed:hover .replay { animation: none; }
+    }
+  </style>
+
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="rim replay">
+    <circle class="enter" cx="12" cy="12" r="7.15" fill="none" stroke="#ff4869" stroke-width="2.4"/>
+  </g>
+  <g class="sight replay" fill="#302056">
+    <g class="enter">
+      <g class="across replay">
+        <g class="enter">
+          <rect x="1.5" y="10.75" width="4" height="2.5" rx="1.25"/>
+          <rect x="18.5" y="10.75" width="4" height="2.5" rx="1.25"/>
+        </g>
+      </g>
+      <g class="along replay">
+        <g class="enter">
+          <rect x="10.75" y="1.5" width="2.5" height="4" rx="1.25"/>
+          <rect x="10.75" y="18.5" width="2.5" height="4" rx="1.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="position replay">
+    <circle class="enter" cx="12" cy="12" r="3.4" fill="#ff4869"/>
+  </g>
+</svg>
