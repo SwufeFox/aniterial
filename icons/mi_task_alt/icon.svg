@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_task_alt" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    svg.mi_task_alt .ring { transform-origin: 12px 12px }
+    svg.mi_task_alt .check { transform-origin: 10.9px 14.95px }
+
+    @keyframes mi_task_alt_ring {
+      0%, 8% { transform: none }
+      21% { transform: rotate(-8deg) scale(.94, 1.025) }
+      34% { transform: translateY(.6px) rotate(-3deg) scale(1.055, .875) }
+      56% { transform: translateY(-.3px) rotate(3deg) scale(.985, 1.058) }
+      71% { transform: translateY(.12px) rotate(-1.6deg) scale(1.03, .968) }
+      87% { transform: rotate(.7deg) scale(.993, 1.012) }
+      100% { transform: none }
+    }
+    @keyframes mi_task_alt_check {
+      0%, 6% { transform: translateY(-.65px) rotate(6deg) scale(.8) }
+      26% { transform: translateY(.75px) rotate(3deg) scale(1.05, .83) }
+      50% { transform: translateY(-.18px) scale(1.073, 1.085) }
+      65% { transform: rotate(.9deg) scale(.964, .954) }
+      81% { transform: scale(1.012, 1.016) }
+      95%, 100% { transform: none }
+    }
+    @keyframes mi_task_alt_ink {
+      0%, 5% { stroke-dashoffset: 105 }
+      26% { stroke-dashoffset: 75 }
+      51%, 100% { stroke-dashoffset: 0 }
+    }
+
+    svg.mi_task_alt .ring.play,
+    svg.mi_task_alt:hover .ring.replay {
+      animation: mi_task_alt_ring .8s cubic-bezier(.35, 0, .25, 1) both;
+    }
+    svg.mi_task_alt .check.play,
+    svg.mi_task_alt:hover .check.replay {
+      animation: mi_task_alt_check .8s cubic-bezier(.35, 0, .25, 1) both,
+                 mi_task_alt_ink .8s cubic-bezier(.32, .08, .36, 1) both;
+    }
+    svg.mi_task_alt:hover .play { animation-delay: -.8s }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_task_alt g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="ring play">
+    <g class="ring replay">
+      <path d="M15.65 3.77A9 9 0 1 0 20.82 10.21" stroke="#22CA91" stroke-width="2.5"/>
+    </g>
+  </g>
+  <g class="check play">
+    <g class="check replay">
+      <path d="M7.6 11.65 10.9 14.95 20.5 5.35" pathLength="100" stroke-dasharray="101 110" stroke="#008D78" stroke-width="2.85"/>
+    </g>
+  </g>
+</svg>

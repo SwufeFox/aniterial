@@ -288,5 +288,6 @@ const gallery = {
   "mi_table_chart": [2, "table_chart"],
   "mi_list": [2, "list"],
   "mi_list_alt": [2, "list_alt"],
-  "mi_task": [2, "task"]
+  "mi_task": [2, "task"],
+  "mi_task_alt": [2, "task_alt"]
 }
