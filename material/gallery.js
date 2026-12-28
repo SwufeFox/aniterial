@@ -293,5 +293,6 @@ const gallery = {
   "mi_add_task": [2, "add_task"],
   "mi_playlist_add_check": [2, "playlist_add_check"],
   "mi_rule": [2, "rule"],
-  "mi_fact_check": [2, "fact_check"]
+  "mi_fact_check": [2, "fact_check"],
+  "mi_check_box": [1, "check_box"]
 }
