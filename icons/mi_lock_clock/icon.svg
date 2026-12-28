@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_lock_clock" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_lock_clock .lc-shackle { transform-origin: 5.65px 9.1px }
+    svg.mi_lock_clock :is(.lc-case,.lc-face,.lc-minute,.lc-hour) { transform-origin: 17.1px 17.15px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_lock_clock .lc-load, svg.mi_lock_clock:hover .lc-replay {
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.33,0,.27,1);
+      }
+      svg.mi_lock_clock:hover .lc-load { transform: none !important }
+      svg.mi_lock_clock .lc-load.lc-shackle, svg.mi_lock_clock:hover .lc-replay.lc-shackle { animation-name: mi_lock_clock_close }
+      svg.mi_lock_clock .lc-load.lc-case, svg.mi_lock_clock:hover .lc-replay.lc-case { animation-name: mi_lock_clock_impact }
+      svg.mi_lock_clock .lc-load.lc-face, svg.mi_lock_clock:hover .lc-replay.lc-face { animation-name: mi_lock_clock_bounce }
+      svg.mi_lock_clock .lc-load.lc-minute, svg.mi_lock_clock:hover .lc-replay.lc-minute { animation-name: mi_lock_clock_tick }
+      svg.mi_lock_clock .lc-load.lc-hour, svg.mi_lock_clock:hover .lc-replay.lc-hour { animation-name: mi_lock_clock_turn }
+    }
+    @keyframes mi_lock_clock_tick {
+      0% { transform: rotate(0deg) }
+      5% { transform: rotate(-14deg) }
+      11%,15% { transform: rotate(90deg) }
+      21%,25% { transform: rotate(180deg) }
+      31%,35% { transform: rotate(270deg) }
+      42% { transform: rotate(371deg) }
+      49% { transform: rotate(357deg) }
+      55%,100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_lock_clock_turn {
+      0%,5% { transform: rotate(-30deg) }
+      15% { transform: rotate(-23deg) }
+      25% { transform: rotate(-16deg) }
+      35% { transform: rotate(-8deg) }
+      45% { transform: rotate(4deg) }
+      53%,100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_lock_clock_close {
+      0%,100% { transform: none }
+      6% { transform: translateY(.36px) }
+      19% { transform: rotate(-15deg) scale(1,.91) }
+      32% { transform: rotate(-13deg) scale(1,.93) }
+      43% {
+        transform: rotate(-16deg) scale(1,.91);
+        animation-timing-function: cubic-bezier(.6,0,.9,.45);
+      }
+      54% { transform: translateY(.65px) rotate(0deg) }
+      59% { transform: translateY(1.26px) scale(1.035,.92) }
+      71% { transform: translateY(-.35px) scale(.98,1.03) }
+      82% { transform: translateY(.3px) scale(1.01,.985) }
+      92% { transform: translateY(-.1px) }
+    }
+    @keyframes mi_lock_clock_impact {
+      0%,100% { transform: none }
+      8% { transform: scale(1.02,.96) }
+      22% { transform: scale(1.015,.935) }
+      42% { transform: scale(1.01,.95) }
+      53% { transform: scale(.995,1.015) }
+      59% { transform: scale(1.06,.865) }
+      70% { transform: scale(.961,1.073) }
+      81% { transform: scale(1.021,.966) }
+      91% { transform: scale(.993,1.012) }
+    }
+    @keyframes mi_lock_clock_bounce {
+      0%,100% { transform: none }
+      9% { transform: scale(.94) }
+      22% { transform: translate(.17px,.2px) scale(1.055) }
+      38% { transform: scale(.98) }
+      47% { transform: translate(.16px,.12px) scale(1.04) }
+      56% { transform: scale(.95) }
+      63% { transform: translate(.21px,.43px) rotate(9deg) scale(1.06,.89) }
+      74% { transform: translateY(-.24px) rotate(-6deg) scale(.94,1.095) }
+      85% { transform: translateY(.13px) rotate(3deg) scale(1.035,.966) }
+      94% { transform: rotate(-1deg) scale(.99,1.01) }
+    }
+  </style>
+  <g fill="#339CFF">
+    <g class="lc-shackle lc-load">
+      <g class="lc-shackle lc-replay">
+        <path d="M5.65 11.65V8.1C5.65 5.08 7.71 3.15 10.7 3.15S15.75 5.08 15.75 8.1V9.35" fill="none" stroke="#339CFF" stroke-width="3.1" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g class="lc-case lc-load">
+      <g class="lc-case lc-replay">
+        <path d="M1.8 15.1C1.8 9.36 3.66 8.45 10.7 8.45C16.08 8.45 18.43 8.86 19.23 11.01Q19.4 11.49 18.93 11.34A6.1 6.1 0 0 0 12.45 21.1Q12.79 21.5 12.25 21.45C9.48 21.12 8.13 21.81 6.3 21.81C2.9 21.81 1.8 19.42 1.8 15.1Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="lc-face lc-load">
+    <g class="lc-face lc-replay">
+      <circle cx="17.1" cy="17.15" r="5.2" fill="#075FEE"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.35" stroke-linecap="round">
+        <g class="lc-hour lc-load">
+          <g class="lc-hour lc-replay">
+            <path d="M17.1 17.15 19.06 19.11"/>
+          </g>
+        </g>
+        <g class="lc-minute lc-load">
+          <g class="lc-minute lc-replay">
+            <path d="M17.1 17.15V14.03"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
