@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="sort-icon" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Sort descending">
+  <style>
+    @keyframes sort-drop {
+      0%, 100% { transform: none }
+      20% { transform: translateY(-1.6px) scale(1.04,.94) }
+      43% { transform: translateY(1.65px) scale(.96,1.05) }
+      51% { transform: translateY(1.65px) scale(1.1,.84) }
+      72% { transform: translateY(-.55px) scale(.98,1.03) }
+      87% { transform: translateY(.18px) scale(1.01,.98) }
+    }
+    @keyframes sort-length {
+      0%, 100% { transform: none }
+      31% { transform: scale(var(--start),1.04) }
+      73% { transform: scale(var(--bounce),.96) }
+    }
+    .sort-icon .sort-arrow { transform-origin: 18px 21px; --motion: sort-drop .8s ease-in-out }
+    .sort-icon .sort-top { transform-origin: 1.5px 5.5px; --start: .48; --bounce: 1.08; --motion: sort-length .6s ease-in-out .06s }
+    .sort-icon .sort-mid { transform-origin: 1.5px 12px; --start: .85; --bounce: 1.06; --motion: sort-length .6s ease-in-out .13s }
+    .sort-icon .sort-low { transform-origin: 1.5px 18.5px; --start: 2.1; --bounce: .88; --motion: sort-length .6s ease-in-out .2s }
+    @media (prefers-reduced-motion: no-preference) {
+      .sort-icon .sort-piece > g { transform-origin: inherit }
+      .sort-icon .sort-piece > g, svg.sort-icon:hover .sort-piece { animation: var(--motion) }
+    }
+  </style>
+  <g fill="#AB85FF">
+    <g class="sort-piece sort-top"><g><rect x="1.5" y="3.8" width="12" height="3.4" rx="1.7"/></g></g>
+    <g class="sort-piece sort-mid"><g><rect x="1.5" y="10.3" width="8.6" height="3.4" rx="1.7"/></g></g>
+    <g class="sort-piece sort-low"><g><rect x="1.5" y="16.8" width="5.2" height="3.4" rx="1.7"/></g></g>
+  </g>
+  <g class="sort-piece sort-arrow">
+    <g><path d="M18 4.6V19.4 M14.5 15.9 18 19.4 21.5 15.9" fill="none" stroke="#792FF0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
