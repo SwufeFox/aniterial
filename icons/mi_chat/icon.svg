@@ -1,52 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-chat">
+<svg xmlns="http://www.w3.org/2000/svg" class="chat" width="128" height="128" viewBox="0 0 24 24">
   <style>
-    .mi-chat .bubble {
-      transform-origin: 12px 12px;
-      animation: mi-chat-pop 800ms ease-in-out;
+    .chat .bubble { transform-origin:12px 18px; animation:chatPop .8s ease-in-out }
+    .chat .first { transform-origin:5.5px 9px; animation:chatWrite .8s ease-in-out }
+    .chat .second { transform-origin:5.5px 13.25px; animation:chatFinish .8s ease-in-out }
+    .chat .period { transform-origin:14.75px 13.25px; animation:chatDot .8s ease-in-out }
+    svg.chat:hover .bubble { animation-name:chatPopAgain }
+    svg.chat:hover .first { animation-name:chatWriteAgain }
+    svg.chat:hover .second { animation-name:chatFinishAgain }
+    svg.chat:hover .period { animation-name:chatDotAgain }
+    @keyframes chatPop {
+      0%,100% { transform:none }
+      14% { transform:scale(1.07,.8) rotate(-3deg) }
+      35% { transform:translateY(-.45px) scale(.94,1.09) rotate(2deg) }
+      53% { transform:scale(1.04,.95) rotate(-1deg) }
+      72% { transform:scale(.985,1.025) }
     }
-    .mi-chat .lines path {
-      stroke-dasharray: 12 12;
-      animation: mi-chat-write 400ms ease-in-out both;
+    @keyframes chatWrite {
+      0%,58%,100% { transform:none }
+      15% { transform:scaleX(.18) }
+      43% { transform:scaleX(1.06) }
     }
-    .mi-chat .lines path:first-child { animation-delay: 120ms }
-    .mi-chat .lines path:nth-child(2) { animation-delay: 260ms }
-    .mi-chat .lines path:last-child { animation-delay: 400ms }
-    svg.mi-chat:hover .bubble { animation-name: mi-chat-reply }
-    svg.mi-chat:hover .lines path { animation-name: mi-chat-retype }
-    @keyframes mi-chat-pop {
-      0%, 100% { transform: none }
-      15% { transform: translateY(1px) scale(1.06,.82) }
-      37% { transform: translateY(-.55px) scale(.96,1.1) }
-      56% { transform: scale(1.04,.96) }
-      75% { transform: scale(.99,1.02) }
+    @keyframes chatFinish {
+      0%,73%,100% { transform:none }
+      15%,32% { transform:scaleX(.32) }
+      61% { transform:scaleX(1.08) }
     }
-    @keyframes mi-chat-reply {
-      0%, 100% { transform: none }
-      15% { transform: translateY(1px) scale(1.06,.82) }
-      37% { transform: translateY(-.55px) scale(.96,1.1) }
-      56% { transform: scale(1.04,.96) }
-      75% { transform: scale(.99,1.02) }
+    @keyframes chatDot {
+      0%,100% { transform:none }
+      15%,53% { transform:scale(0) }
+      68% { transform:translateY(-1.15px) scale(1.16) }
+      79% { transform:translateY(.2px) scale(1.16,.8) }
+      89% { transform:translateY(-.28px) scale(.95,1.06) }
     }
-    @keyframes mi-chat-write {
-      0% { opacity: 0; stroke-dashoffset: 12 }
-      15% { opacity: 1 }
-      100% { opacity: 1; stroke-dashoffset: 0 }
+    @keyframes chatPopAgain {
+      0%,100% { transform:none }
+      14% { transform:scale(1.07,.8) rotate(-3deg) }
+      35% { transform:translateY(-.45px) scale(.94,1.09) rotate(2deg) }
+      53% { transform:scale(1.04,.95) rotate(-1deg) }
+      72% { transform:scale(.985,1.025) }
     }
-    @keyframes mi-chat-retype {
-      0% { opacity: 0; stroke-dashoffset: 12 }
-      15% { opacity: 1 }
-      100% { opacity: 1; stroke-dashoffset: 0 }
+    @keyframes chatWriteAgain {
+      0%,58%,100% { transform:none }
+      15% { transform:scaleX(.18) }
+      43% { transform:scaleX(1.06) }
     }
-    @media (prefers-reduced-motion: reduce) {
-      .mi-chat .bubble, .mi-chat .lines path { animation: none !important }
+    @keyframes chatFinishAgain {
+      0%,73%,100% { transform:none }
+      15%,32% { transform:scaleX(.32) }
+      61% { transform:scaleX(1.08) }
+    }
+    @keyframes chatDotAgain {
+      0%,100% { transform:none }
+      15%,53% { transform:scale(0) }
+      68% { transform:translateY(-1.15px) scale(1.16) }
+      79% { transform:translateY(.2px) scale(1.16,.8) }
+      89% { transform:translateY(-.28px) scale(.95,1.06) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .chat .bubble,.chat .first,.chat .second,.chat .period { animation:none !important }
     }
   </style>
   <g class="bubble">
-    <path fill="#003FF5" d="M4.3 2H19.7A2.3 2.3 0 0 1 22 4.3V15.7A2.3 2.3 0 0 1 19.7 18H6.35Q6.1 18 5.92 18.18L2.75 21.35C2.46 21.64 2 21.46 2 21.05V4.3A2.3 2.3 0 0 1 4.3 2Z"/>
-    <g class="lines" fill="none" stroke="#00F4D4" stroke-width="2.1" stroke-linecap="round">
-      <path d="M7 7H17"/>
-      <path d="M7 10H17"/>
-      <path d="M7 13H13"/>
+    <path fill="#48b5fc" d="M9 2.5h6c4.8 0 7.5 3.1 7.5 7.5v1.5c0 4.8-3 7.5-7.5 7.5h-3.2c-2.2 0-3.1 2.6-5.05 2.6-.91 0-1.35-.68-1.35-1.55 0-1.02-.15-1.53-.95-2.11C2.4 16.46 1.5 14.4 1.5 11.5V10C1.5 5.6 4.2 2.5 9 2.5Z"/>
+    <g fill="#092442">
+      <rect class="first" x="5.5" y="7.875" width="13" height="2.25" rx="1.125"/>
+      <rect class="second" x="5.5" y="12.125" width="7" height="2.25" rx="1.125"/>
+      <circle class="period" cx="14.75" cy="13.25" r="1"/>
     </g>
   </g>
 </svg>
