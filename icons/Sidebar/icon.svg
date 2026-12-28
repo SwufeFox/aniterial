@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" id="Sidebar" role="img" aria-label="Sidebar">
+  <style>
+    #Sidebar .drawer { transform-origin: 3.5px 12px; --motion: sidebarDrawer }
+    #Sidebar .page { transform-origin: 20.5px 12px; --motion: sidebarPage }
+    #Sidebar .window { transform-origin: 12px 12px; --motion: sidebarWindow }
+    #Sidebar .load, svg#Sidebar:hover .replay {
+      animation: var(--motion) 0.8s ease-in-out 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #Sidebar .load, svg#Sidebar:hover .replay { animation: none }
+    }
+    @keyframes sidebarDrawer {
+      0%, 100% { transform: scale(1) }
+      27%, 36% { transform: scale(.19,.91) }
+      65% { transform: scale(1.15,1.025) }
+      82% { transform: scale(.95,.99) }
+    }
+    @keyframes sidebarPage {
+      0%, 6%, 100% { transform: scaleX(1) }
+      33%, 36% { transform: scaleX(1.30) }
+      64% { transform: scaleX(.94) }
+      85% { transform: scaleX(1.02) }
+    }
+    @keyframes sidebarWindow {
+      0%, 28%, 100% { transform: scale(1) }
+      38% { transform: scale(.96,1.025) }
+      68% { transform: scale(1.035,.97) }
+      86% { transform: scale(.99,1.01) }
+    }
+  </style>
+  <g class="window replay">
+    <g class="window load">
+      <rect x="1" y="2.75" width="22" height="18.5" rx="5" fill="#936BFA"/>
+      <g class="drawer replay">
+        <rect class="drawer load" x="3.5" y="5.5" width="4.5" height="13" rx="2" fill="#DCC6FF"/>
+      </g>
+      <g class="page replay">
+        <rect class="page load" x="9" y="5.5" width="11.5" height="13" rx="2" fill="#FFF"/>
+      </g>
+    </g>
+  </g>
+</svg>
