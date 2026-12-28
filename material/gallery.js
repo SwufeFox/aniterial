@@ -167,6 +167,7 @@ const gallery = {
   "mi_person": [3, "person"],
   "mi_pets": [7, "pets"],
   "mi_phone": [3, "phone"],
+  "mi_photo_library": [4, "photo_library", "collections"],
   "mi_play_arrow": [4, "play_arrow"],
   "mi_play_circle_fill": [4, "play_circle_fill", "play_circle_filled"],
   "mi_play_circle_outline": [4, "play_circle_outline"],
