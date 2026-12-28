@@ -104,7 +104,7 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <div id="empty" hidden><p></p><button id="clear" class="blue">查看全部图标</button></div>
 </main>
 <dialog id="detail" aria-labelledby="name"><div class="row"><h2 id="name"></h2><button class="round" id="save" data-i="heart" aria-label="收藏"></button><button class="round" id="close" data-i="close" aria-label="关闭"></button></div>
-<button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="reset">重播动画</button>
+<p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="reset">重播动画</button>
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
 </dialog>
 <script>
@@ -139,15 +139,20 @@ const groups=[
  ['开发与智能','code','Agent机器人智能体 Branch分支 Checkpoint检查点 Cloud云 Code代码 Connect连接 Context上下文 Database数据库 Diff差异对比 Memory记忆 Model模型 Prompt提示词 Queue队列 Reasoning推理 RunLog运行日志 Sources来源'],
  ['状态与安全','box','Activity活动心跳波形 Approval批准盾牌 History历史 Key钥匙 Lock锁 Status状态'],
  ['生活与符号','star','Bolt闪电 Cart购物车 Coin硬币 Flame火焰 Gem宝石 Gift礼物 Globe地球网络 GraduationCap毕业帽 Lightbulb灯泡灵感 Location位置定位 Medal奖牌 Moon月亮夜晚 PartyPopper庆祝彩带 Pin图钉 Rocket火箭 Sprout幼苗发芽 Sparkles闪光 Star星星收藏 Sun太阳']]
+const official={}, categories={}
 const meta={}
 groups.forEach((g,i)=>g[2].split(' ').filter(Boolean).forEach(word=>meta[word.match(/^[A-Za-z]+/)[0]]={group:i,word}))
 const grid=el('grid'),q=el('q'),detail=el('detail'),size=el('size'),sort=el('sort')
+for(const n of names){
+ if(!meta[n])meta[n]={group:categories[n]||7,word:''}
+ meta[n].word+=' '+(official[n]||[]).join(' ')
+}
 let group=0,onlySaved=false,current='',available=names.slice(),shown=[],saved=new Set()
 try{saved=new Set(JSON.parse(localStorage.saved||'[]'));document.documentElement.classList.toggle('dark',localStorage.theme==='dark')}catch{}
 const setTheme=()=>el('theme').innerHTML=icon(document.documentElement.classList.contains('dark')?'sun':'moon')
 setTheme()
 el('theme').onclick=()=>{document.documentElement.classList.toggle('dark');setTheme();try{localStorage.theme=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
-const title=n=>n.replace(/([a-z])([A-Z])/g,'$1 $2')
+const title=n=>n.replace(/^mi_/,'').replace(/_/g,' ').replace(/\b[a-z]/g,s=>s.toUpperCase()).replace(/([a-z])([A-Z])/g,'$1 $2')
 const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
 const cache=new Map()
 async function replay(img,n){
@@ -171,7 +176,7 @@ function counters(){
 }
 function render(){
  const key=q.value.trim().toLowerCase().replace(/[ _-]/g,'')
- shown=available.filter(n=>(!onlySaved||saved.has(n))&&(!group||meta[n]?.group===group)&&(n+(meta[n]?.word||'')).toLowerCase().includes(key))
+ shown=available.filter(n=>(!onlySaved||saved.has(n))&&(!group||meta[n]?.group===group)&&(n+(meta[n]?.word||'')).toLowerCase().replace(/[ _-]/g,'').includes(key))
  if(sort.value==='za')shown.reverse()
  if(sort.value==='category')shown.sort((a,b)=>(meta[a]?.group||0)-(meta[b]?.group||0))
  el('heading').textContent=onlySaved?'我的收藏':groups[group][0]
@@ -195,7 +200,7 @@ function render(){
  window.scrollTo(0,0)
 }
 function openDetail(n){
- current=n;el('name').textContent=title(n)
+ el('officialName').textContent=(official[n]||[]).join(' · ');current=n;el('name').textContent=title(n)
  el('save').setAttribute('aria-pressed',saved.has(n))
  for(const ext of ['svg','png']){el(ext).href=src(n,ext);el(ext).download='aniterial-'+n+'.'+ext}
  detail.showModal()

@@ -1,6 +1,6 @@
 """Publish committed gallery assets with cf CLI, serialized across local commits."""
 from pathlib import Path
-import fcntl, json, re, subprocess as sp, time, sys
+import csv, fcntl, json, re, subprocess as sp, time, sys
 base=Path('.work/publish')
 base.mkdir(parents=True,exist_ok=True)
 lock=(base/'deploy.lock').open('w')
@@ -23,10 +23,27 @@ names=sorted(p.split('/')[1] for p in files if re.fullmatch(r'icons/[A-Za-z0-9_-
 assert names
 html=git('show',rev+':index.html').decode()
 html=re.sub(r"const names='[^']*'", "const names='"+' '.join(names)+"'",html)
+mapping={}
+for row in csv.DictReader(git('show',rev+':material/catalog.csv').decode().splitlines()):
+ icon=row['icon']
+ if icon:
+  assert icon in names
+  mapping.setdefault(icon,[]).append(row['name'])
+categories={}
+catpaths=[p for p in git('ls-tree','-r','--name-only',rev,'refs').decode().splitlines() if p.endswith('/category.txt')]
+if catpaths:
+ data=sp.check_output(['git','cat-file','--batch'],input=''.join(rev+':'+p+'\n' for p in catpaths).encode())
+ import io
+ stream=io.BytesIO(data)
+ for path in catpaths:
+  length=int(stream.readline().split()[-1])
+  categories[path.split('/')[1]]=int(stream.read(length))
+  stream.readline()
+html=html.replace('const official={}, categories={}', 'const official='+json.dumps(mapping)+', categories='+json.dumps(categories))
 assert 'concept.png' not in html
 (assets/'index.html').write_text(html)
-(assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names)}))
-(assets/'LICENSE.txt').write_bytes(git('show',rev+':refs/LICENSE'))
+(assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names),'materialNames':sum(map(len,mapping.values()))}))
+(assets/'LICENSE.txt').write_bytes(git('show',rev+':refs/LICENSE')+b'\nMaterial Icons by Google, modified for Aniterial\n'+git('show',rev+':material/LICENSE'))
 paths={f'icons/{name}/icon.{ext}' for name in names for ext in ['svg','png']}
 for p in assets.rglob('*'):
  if p.is_file() and str(p.relative_to(assets)) not in paths|{'index.html','version.json','LICENSE.txt'}:
