@@ -204,5 +204,6 @@ const gallery = {
   "mi_panorama": [4, "panorama"],
   "mi_portrait": [4, "portrait"],
   "mi_photo_album": [4, "photo_album"],
-  "mi_description": [2, "description"]
+  "mi_description": [2, "description"],
+  "mi_picture_as_pdf": [2, "picture_as_pdf"]
 }
