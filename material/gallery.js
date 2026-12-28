@@ -360,5 +360,6 @@ const gallery = {
   "mi_sms_failed": [3, "sms_failed"],
   "mi_textsms": [3, "textsms"],
   "mi_forum": [3, "forum", "question_answer"],
-  "mi_comment": [3, "comment"]
+  "mi_comment": [3, "comment"],
+  "mi_comments_disabled": [3, "comments_disabled"]
 }

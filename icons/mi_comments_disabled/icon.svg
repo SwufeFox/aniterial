@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_comments_disabled" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_comments_disabled .bubble { --mcd-action:mcd-bubble; --mcd-pivot:12px 12px }
+    .mi_comments_disabled .first  { --mcd-action:mcd-first; --mcd-pivot:5.5px 7.2px }
+    .mi_comments_disabled .second { --mcd-action:mcd-second; --mcd-pivot:5.5px 10.6px }
+    .mi_comments_disabled .third  { --mcd-action:mcd-third; --mcd-pivot:5.5px 14px }
+    .mi_comments_disabled .slash  { --mcd-action:mcd-slash; --mcd-pivot:12px 12px; stroke-dasharray:28 28 }
+    .mi_comments_disabled .play, .mi_comments_disabled .replay {
+      transform-origin:var(--mcd-pivot);
+      transform-box:view-box;
+    }
+    .mi_comments_disabled .play, .mi_comments_disabled:hover .replay {
+      animation:var(--mcd-action) 0.8s cubic-bezier(.32,0,.26,1) both;
+    }
+    .mi_comments_disabled:hover .play {
+      transform:none !important;
+      stroke-dashoffset:inherit !important;
+    }
+    @keyframes mcd-bubble {
+      0%,100% { transform:none }
+      12% { transform:translateY(.5px) scale(1.052,.89) }
+      28% { transform:translateY(-.55px) scale(.955,1.072) }
+      42% { transform:translate(-.19px,-.18px) scale(1.012,.99) }
+      57% { transform:translate(.4px,.69px) scale(.92,.88) rotate(3deg) }
+      72% { transform:translate(-.14px,-.3px) scale(1.047,1.038) rotate(-1.6deg) }
+      86% { transform:translateY(.12px) scale(.99,.98) rotate(.5deg) }
+    }
+    @keyframes mcd-first {
+      0% { transform:scaleX(.57) }
+      20% { transform:scaleX(1.065) }
+      33% { transform:scaleX(1) }
+      40% { transform:translate(.8px,.25px) scale(.82,1.16) }
+      55% { transform:translateX(-.2px) scale(1.04,.96) }
+      71%,100% { transform:none }
+    }
+    @keyframes mcd-second {
+      0%,5% { transform:scaleX(.33) }
+      27% { transform:scaleX(1.05) }
+      39% { transform:scaleX(1) }
+      46% { transform:translate(1px,.25px) scale(.78,1.18) }
+      62% { transform:translateX(-.3px) scale(1.055,.95) }
+      78%,100% { transform:none }
+    }
+    @keyframes mcd-third {
+      0%,11% { transform:scaleX(.16) }
+      35% { transform:scaleX(1.055) }
+      45% { transform:scaleX(1) }
+      52% { transform:translate(1.2px,.3px) scale(.74,1.2) }
+      69% { transform:translateX(-.32px) scale(1.05,.93) }
+      83% { transform:scaleX(.985) }
+      100% { transform:none }
+    }
+    @keyframes mcd-slash {
+      0%,22% { stroke-dashoffset:28; transform:none }
+      26% { stroke-dashoffset:26; transform:none; animation-timing-function:linear }
+      56% { stroke-dashoffset:0; transform:translate(.32px,.32px) scale(1.038) }
+      69% { stroke-dashoffset:0; transform:translate(-.18px,-.18px) scale(.967) }
+      82% { stroke-dashoffset:0; transform:scale(1.014) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_comments_disabled .play, .mi_comments_disabled:hover .replay { animation:none }
+    }
+  </style>
+  <defs>
+    <mask id="mcd-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="slash replay">
+        <g class="play">
+          <path d="M2.75 2.75L21.1 21.1" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mcd-cutout)">
+    <g class="bubble replay">
+      <g class="play">
+        <path fill="#48B5FF" d="M12 2.1C19.02 2.1 22.4 4.92 22.4 10.82C22.4 14.62 21.08 17.04 18.66 18.35C17.97 18.72 17.95 19.44 17.84 20.39C17.69 21.79 17.12 22.42 16.07 22.07C14.46 21.54 13.33 19.69 11.84 19.55C11.12 19.48 10.43 19.53 9.71 19.51C4.24 19.38 1.6 16.29 1.6 10.82C1.6 4.91 4.96 2.1 12 2.1Z"/>
+        <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
+          <g class="first replay">
+            <g class="play"><path d="M6.4 7.2H17.6"/></g>
+          </g>
+          <g class="second replay">
+            <g class="play"><path d="M6.4 10.6H17.6"/></g>
+          </g>
+          <g class="third replay">
+            <g class="play"><path d="M6.4 14H17.6"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="slash replay">
+    <g class="play">
+      <path d="M2.75 2.75L21.1 21.1" stroke="#0868F6" stroke-width="2.18" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
