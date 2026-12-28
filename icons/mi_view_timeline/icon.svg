@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_view_timeline" role="img" aria-label="View timeline">
+  <style>
+    svg.mi_view_timeline .vt-board { --vt-motion: vt-board; transform-origin: 12px 12px }
+    svg.mi_view_timeline .vt-face { --vt-motion: vt-face; transform-origin: 12px 11.5px }
+    svg.mi_view_timeline .vt-first { --vt-motion: vt-first; transform-origin: 8.25px 15.65px }
+    svg.mi_view_timeline .vt-next { --vt-motion: vt-next; transform-origin: 12px 11.45px }
+    svg.mi_view_timeline .vt-last { --vt-motion: vt-last; transform-origin: 15.75px 7.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_view_timeline .vt-load,
+      svg.mi_view_timeline:hover .vt-replay {
+        animation: var(--vt-motion) .8s cubic-bezier(.35,0,.25,1) both;
+      }
+    }
+    @keyframes vt-board {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.32px) scale(1.045,.937) }
+      32% { transform: translateY(-.29px) scale(.968,1.032) }
+      52% { transform: scale(1.026,.977) }
+      72% { transform: scale(.99,1.013) }
+      87% { transform: scale(1.005,.995) }
+    }
+    @keyframes vt-face {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.52px) }
+      36% { transform: translateY(-.36px) }
+      57% { transform: translateY(.23px) }
+      74% { transform: translateY(-.11px) }
+      90% { transform: translateY(.05px) }
+    }
+    @keyframes vt-first {
+      0%, 63%, 100% { transform: none }
+      12% { transform: translateX(-2px) scale(.63,1.12) }
+      26% { transform: translateX(1px) scale(1.32,.88) }
+      33% { transform: translateX(2.55px) scale(.92,1.09) }
+      48% { transform: translateX(-.48px) scale(1.06,.96) }
+      56% { transform: translateX(.15px) }
+    }
+    @keyframes vt-next {
+      0%, 12%, 81%, 100% { transform: none }
+      26% { transform: translateX(-3.75px) scale(.63,1.12) }
+      41% { transform: translateX(.25px) scale(1.38,.88) }
+      49% { transform: translateX(2.2px) scale(.91,1.1) }
+      63% { transform: translateX(-.55px) scale(1.08,.96) }
+      73% { transform: translateX(.17px) }
+    }
+    @keyframes vt-last {
+      0%, 27%, 100% { transform: none }
+      42% { transform: translateX(-5.1px) scale(.63,1.12) }
+      58% { transform: translateX(-.8px) scale(1.42,.86) }
+      67% { transform: translateX(1.55px) scale(.91,1.1) }
+      80% { transform: translateX(-.55px) scale(1.08,.96) }
+      91% { transform: translateX(.16px) }
+    }
+  </style>
+  <g class="vt-board vt-load">
+    <g class="vt-board vt-replay">
+      <rect x="2.25" y="3.4" width="19.5" height="18.35" rx="4" fill="#FF9500"/>
+      <g class="vt-face vt-load">
+        <g class="vt-face vt-replay" fill="#fff">
+          <rect x="2.25" y="2.25" width="19.5" height="18.35" rx="4" fill="#FFC544"/>
+          <g class="vt-first vt-replay">
+            <rect class="vt-first vt-load" x="5" y="14.45" width="6.5" height="2.4" rx="1.2"/>
+          </g>
+          <g class="vt-next vt-replay">
+            <rect class="vt-next vt-load" x="8.75" y="10.25" width="6.5" height="2.4" rx="1.2"/>
+          </g>
+          <g class="vt-last vt-replay">
+            <rect class="vt-last vt-load" x="12.5" y="6.05" width="6.5" height="2.4" rx="1.2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
