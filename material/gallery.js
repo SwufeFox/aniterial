@@ -252,5 +252,6 @@ const gallery = {
   "mi_schedule": [1, "schedule"],
   "mi_access_time": [1, "access_time"],
   "mi_access_time_filled": [1, "access_time_filled"],
-  "mi_access_alarm": [1, "access_alarm"]
+  "mi_access_alarm": [1, "access_alarm"],
+  "mi_access_alarms": [1, "access_alarms"]
 }
