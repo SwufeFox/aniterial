@@ -210,5 +210,6 @@ const gallery = {
   "mi_note": [2, "note"],
   "mi_text_snippet": [2, "text_snippet"],
   "mi_note_add": [2, "note_add"],
-  "mi_create_new_folder": [2, "create_new_folder"]
+  "mi_create_new_folder": [2, "create_new_folder"],
+  "mi_folder_open": [2, "folder_open"]
 }

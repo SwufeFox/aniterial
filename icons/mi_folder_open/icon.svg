@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_folder_open" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Open folder">
+  <style>
+    svg.mi_folder_open .mifo-back { transform-origin: 12px 19.8px }
+    svg.mi_folder_open .mifo-cover { transform-origin: 12px 20.2px }
+    svg.mi_folder_open .mifo-shine { transform-origin: 12px 19px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_folder_open .mifo-load,
+      svg.mi_folder_open:hover .mifo-replay {
+        animation: var(--mifo-action) 800ms cubic-bezier(.35,0,.28,1) 1;
+      }
+      svg.mi_folder_open .mifo-back { --mifo-action: mifo-unfold }
+      svg.mi_folder_open .mifo-cover { --mifo-action: mifo-open }
+      svg.mi_folder_open .mifo-shine { --mifo-action: mifo-glint }
+    }
+    @keyframes mifo-unfold {
+      0%, 100% { transform: skewX(0deg) scale(1) }
+      15% { transform: skewX(-1deg) scale(1.025,.91) }
+      42% { transform: skewX(2deg) scale(.974,1.084) }
+      65% { transform: skewX(-.7deg) scale(1.01,.97) }
+      83% { transform: skewX(.2deg) scale(.996,1.016) }
+    }
+    @keyframes mifo-open {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(.988,1.045) }
+      37% { transform: scale(1.05,.605) }
+      50% { transform: scale(1.04,.68) }
+      71% { transform: scale(.99,1.064) }
+      86% { transform: scale(1.009,.967) }
+    }
+    @keyframes mifo-glint {
+      0%, 12%, 100% { transform: scaleX(1) }
+      31% { transform: scaleX(.57) }
+      52% { transform: scaleX(1.11) }
+      76% { transform: scaleX(.89) }
+      90% { transform: scaleX(1.035) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mifo-back mifo-load">
+    <g class="mifo-back mifo-replay">
+      <path fill="#F6A326" fill-rule="evenodd" d="
+        M2.05 6.85 Q2.05 3.8 5.15 3.8 H8.56
+        C9.56 3.8 10.14 4.07 10.83 4.76 L11.6 5.53
+        Q12.03 5.96 12.75 5.96 H18.86
+        C20.92 5.96 21.95 7.11 21.95 9.1 V16.68
+        Q21.95 19.8 18.83 19.8 H5.17 Q2.05 19.8 2.05 16.68 Z
+        M3.38 9.98 Q3.38 8.01 5.44 8.01 H18.56
+        Q20.62 8.01 20.62 9.98 V16.56 Q20.62 18.56 18.56 18.56
+        H5.44 Q3.38 18.56 3.38 16.56 Z"/>
+    </g>
+  </g>
+  <g class="mifo-cover mifo-load">
+    <g class="mifo-cover mifo-replay">
+      <path fill="#FFC649" fill-rule="evenodd" d="
+        M1.75 10.42 C1.75 8.36 2.98 7.15 5.05 7.15 H18.95
+        C21.02 7.15 22.25 8.36 22.25 10.42 L22.04 16.85
+        C21.97 19.04 20.83 20.2 18.54 20.2 H5.46
+        C3.17 20.2 2.03 19.04 1.96 16.85 Z
+        M3.87 10.56 Q3.87 8.76 5.7 8.76 H18.3
+        Q20.13 8.76 20.13 10.56 L20 16.02
+        Q19.96 17.83 18.11 17.83 H5.89 Q4.04 17.83 4 16.02 Z"/>
+      <g class="mifo-shine mifo-load">
+        <g class="mifo-shine mifo-replay">
+          <rect x="4.84" y="18.5" width="14.32" height="1" rx=".5" fill="#FFE49D"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
