@@ -1,5 +1,6 @@
 """After visual review, commit an individual new icon. Never generate geometry here."""
 from pathlib import Path
+import gallery_index
 import csv,shutil,subprocess as sp,sys
 from xml.etree import ElementTree as ET
 
@@ -7,6 +8,7 @@ def accept(name,category):
     catalog = Path('material/catalog.csv')
     original = catalog.read_bytes()
     assert original == sp.check_output(['git','show','HEAD:material/catalog.csv'])
+    assert gallery_index.INDEX.read_bytes() == sp.check_output(['git','show','HEAD:'+str(gallery_index.INDEX)])
     rows = {r['name']:r for r in csv.DictReader(original.decode().splitlines())}
     assert name not in {line.split()[1] for line in Path('material/aliases.txt').read_text().splitlines()}
     assert not rows[name]['icon'] and category in '1234567' and len(category)==1
@@ -38,7 +40,8 @@ def accept(name,category):
         w=csv.DictWriter(f,fieldnames=list(rows[name]),lineterminator='\n')
         w.writeheader()
         w.writerows(rows.values())
-    paths=[catalog,output,sample]
+    gallery_index.rebuild(gallery_index.accepted_names() | {key})
+    paths=[catalog,output,sample,gallery_index.INDEX]
     sp.run(['git','add','--',*paths],check=True)
     sp.run(['git','commit','-qm','Add animated Material '+name+' with Jelly reference artwork','--',*paths],check=True)
 if __name__=='__main__':

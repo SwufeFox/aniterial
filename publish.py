@@ -22,9 +22,9 @@ files=set(git('ls-tree','-r','--name-only',rev,'icons').decode().splitlines())
 names=sorted(p.split('/')[1] for p in files if re.fullmatch(r'icons/[A-Za-z0-9_-]+/icon.svg',p) and p[:-3]+'png' in files)
 assert names
 html=git('show',rev+':index.html').decode()
-html=re.sub(r"const names='[^']*'", "const names='"+' '.join(names)+"'",html)
 mapping={}
-for row in csv.DictReader(git('show',rev+':material/catalog.csv').decode().splitlines()):
+rows=csv.DictReader(git('show',rev+':material/catalog.csv').decode().splitlines())
+for row in sorted(rows,key=lambda r:bool(r['alias_of'])):
  icon=row['icon']
  if icon:
   assert icon in names
@@ -39,7 +39,10 @@ if catpaths:
   length=int(stream.readline().split()[-1])
   categories[path.split('/')[1]]=int(stream.read(length))
   stream.readline()
-html=html.replace('const official={}, categories={}', 'const official='+json.dumps(mapping)+', categories='+json.dumps(categories))
+gallery = {n: [categories.get(n,0), *mapping.get(n,[])] for n in names}
+tag = '<script src="material/gallery.js"></script>'
+assert html.count(tag) == 1
+html = html.replace(tag, '<script>const gallery = '+json.dumps(gallery).replace('<',r'\u003c')+'</script>')
 assert 'concept.png' not in html
 (assets/'index.html').write_text(html)
 (assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names),'materialNames':sum(map(len,mapping.values()))}))

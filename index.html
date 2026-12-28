@@ -107,8 +107,9 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="reset">重播动画</button>
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
 </dialog>
+<script src="material/gallery.js"></script>
 <script>
-const names='Activity Agent Approval Archive ArrowRight Assign Attach Bell Billing Board Bolt Bookmark Branch Calendar Camera Cart Check Checkpoint Chevron Close Cloud Code Coin Columns Connect Context Copy Cursor Database Diff Download Edit Enter Expand Export ExternalLink Eye File Filter Flame Folder Gem Gift Globe GraduationCap Group History Home Image Inbox Invite Key Knowledge Lightbulb Like Link Location Lock Mail Medal Memory Mention Mic Model Monitor Moon More Music PartyPopper Pause Pin Plan Play Plus Priority Prompt Queue Reasoning Reply Repost Restore Retry Rocket RunLog Search Send Settings Share Sidebar Smartphone Sort Sources Sparkles Sprout Star Status Stop Sun Table Tag'.split(' ')
+const names=Object.keys(gallery)
 const $=s=>document.querySelector(s), el=id=>$('#'+id)
 const paths={
  search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',
@@ -132,24 +133,26 @@ const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'
 document.querySelectorAll('[data-i]').forEach(n=>n.insertAdjacentHTML('afterbegin',icon(n.dataset.i)))
 const groups=[
  ['全部图标','grid',''],
- ['界面与操作','action','ArrowRight右箭头 Check勾选确认 Chevron箭头 Close关闭 More更多 Cursor光标指针 Enter回车 Expand展开 ExternalLink外链 Filter筛选 Home首页 Link链接 Plus加号添加 Reply回复 Repost转发 Restore还原 Retry重试 Search搜索查找 Settings设置 Sidebar侧栏 Sort排序 Stop停止'],
+ ['界面与操作','action','ArrowRight右箭头 Check勾选确认 Chevron箭头 Close关闭 More更多 Cursor光标指针 Enter回车 Expand展开 ExternalLink外链 Filter筛选 Group网格视图 Home首页 Link链接 Plus加号添加 Reply回复 Repost转发 Restore还原 Retry重试 Search搜索查找 Settings设置 Sidebar侧栏 Sort排序 Stop停止'],
  ['文件与办公','file','Archive归档 Attach附件回形针 Billing账单 Board看板 Bookmark书签 Calendar日历 Columns分栏 Copy复制 Download下载 Edit编辑铅笔 Export导出 File文件 Folder文件夹 Inbox收件箱 Knowledge知识书本 Plan计划 Priority优先级 Table表格 Tag标签'],
- ['沟通与社交','people','Assign指派分配 Bell铃铛通知 Group群组用户 Invite邀请 Like喜欢爱心 Mail邮件信封 Mention提及 Send发送飞机 Share分享'],
+ ['沟通与社交','people','Assign指派分配 Bell铃铛通知 Invite邀请 Like喜欢爱心 Mail邮件信封 Mention提及 Send发送飞机 Share分享'],
  ['影音与设备','media','Camera相机拍照 Eye眼睛查看 Image图片照片 Mic麦克风 Monitor显示器电脑 Music音乐音符 Pause暂停 Play播放 Smartphone手机'],
  ['开发与智能','code','Agent机器人智能体 Branch分支 Checkpoint检查点 Cloud云 Code代码 Connect连接 Context上下文 Database数据库 Diff差异对比 Memory记忆 Model模型 Prompt提示词 Queue队列 Reasoning推理 RunLog运行日志 Sources来源'],
  ['状态与安全','box','Activity活动心跳波形 Approval批准盾牌 History历史 Key钥匙 Lock锁 Status状态'],
  ['生活与符号','star','Bolt闪电 Cart购物车 Coin硬币 Flame火焰 Gem宝石 Gift礼物 Globe地球网络 GraduationCap毕业帽 Lightbulb灯泡灵感 Location位置定位 Medal奖牌 Moon月亮夜晚 PartyPopper庆祝彩带 Pin图钉 Rocket火箭 Sprout幼苗发芽 Sparkles闪光 Star星星收藏 Sun太阳']]
-const official={}, categories={}
+const official=Object.fromEntries(names.map(n=>[n,gallery[n].slice(1)]))
 const meta={}
 groups.forEach((g,i)=>g[2].split(' ').filter(Boolean).forEach(word=>meta[word.match(/^[A-Za-z]+/)[0]]={group:i,word}))
 const grid=el('grid'),q=el('q'),detail=el('detail'),size=el('size'),sort=el('sort')
 const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'})
 const normalize=s=>s.toLowerCase().replace(/[ _-]/g,'')
 const keywords={
- accessibility_new:'无障碍伸展',account_circle:'用户头像账户',add_circle:'添加加号',airplane_ticket:'机票航班',alarm:'闹钟',arrow_back:'返回左箭头',beach_access:'沙滩伞海滩',cake:'生日蛋糕',chat:'聊天消息',coffee:'咖啡杯',delete:'删除垃圾桶',directions_car:'汽车交通',done:'完成对勾',face:'人脸笑脸',favorite_border:'爱心收藏',flight:'飞机航班',headphones:'耳机',help:'帮助问号',info:'信息提示',language:'语言地球',local_florist:'鲜花花店',map:'地图',menu:'菜单',person:'人物用户',pets:'宠物爪印',phone:'电话',public:'地球全球',remove_circle:'减号移除',restaurant:'餐厅刀叉',shopping_bag:'购物袋',thumb_up:'点赞',thumb_down:'点踩',upload:'上传',warning:'警告注意',arrow_forward_ios:'向右箭头',send:'发送纸飞机',timer:'计时器秒表',build:'扳手工具',emoji_events:'奖杯',undo:'撤销',group:'用户群组',volume_up:'音量扬声器',account_balance_wallet:'钱包',gps_fixed:'定位目标',record_voice_over:'语音朗读'
+ accessibility_new:'无障碍伸展',account_circle:'用户头像账户',add_circle:'添加加号',airplane_ticket:'机票航班',alarm:'闹钟',arrow_back:'返回左箭头',beach_access:'沙滩伞海滩',cake:'生日蛋糕',chat:'聊天消息',coffee:'咖啡杯',delete:'删除垃圾桶',directions_car:'汽车交通',done:'完成对勾',face:'人脸笑脸',favorite_border:'爱心收藏',flight:'飞机航班',headphones:'耳机',help:'帮助问号',info:'信息提示',language:'语言地球',local_florist:'鲜花花店',map:'地图',menu:'菜单',person:'人物用户',pets:'宠物爪印',phone:'电话',public:'地球全球',remove_circle:'减号移除',restaurant:'餐厅刀叉',shopping_bag:'购物袋',thumb_up:'点赞',thumb_down:'点踩',upload:'上传',warning:'警告注意',arrow_forward_ios:'向右箭头',send:'发送纸飞机',timer:'计时器秒表',build:'扳手工具',emoji_events:'奖杯',undo:'撤销',group:'用户群组',volume_up:'音量扬声器',account_balance_wallet:'钱包',gps_fixed:'定位目标',record_voice_over:'语音朗读',
+ arrow_forward:'前进向右箭头',expand_more:'展开向下箭头',arrow_back_ios_new:'返回左箭头',arrow_downward:'向下箭头',arrow_upward:'向上箭头',arrow_drop_down:'下拉向下三角箭头',arrow_drop_up:'上拉向上三角箭头',arrow_left:'向左三角箭头',arrow_right:'向右三角箭头',chevron_left:'左箭头上一个',chevron_right:'右箭头下一个',expand_less:'向上箭头收起折叠',
+ keyboard_arrow_left:'键盘向左箭头',keyboard_arrow_right:'键盘向右箭头',keyboard_arrow_up:'键盘向上箭头',keyboard_arrow_down:'键盘向下箭头',keyboard_double_arrow_right:'键盘向右双箭头',keyboard_double_arrow_left:'键盘向左双箭头',double_arrow:'双箭头',first_page:'第一页首页',last_page:'最后一页末页',subdirectory_arrow_left:'子目录左箭头',subdirectory_arrow_right:'子目录右箭头',reply_all:'回复全部',forward:'转发',redo:'重做',cached:'缓存刷新',sync:'同步',autorenew:'自动更新续费',loop:'循环播放',replay:'重新播放重播'
 }
 for(const n of names){
- if(!meta[n])meta[n]={group:categories[n]||7,word:''}
+ if(!meta[n])meta[n]={group:gallery[n][0]||7,word:''}
  const keys=official[n]||[]
  meta[n].terms=[n.replace(/^mi_/,''),meta[n].word,...keys,...keys.map(k=>keywords[k])].filter(Boolean).map(normalize)
  meta[n].exact=keys.map(normalize)
@@ -159,7 +162,11 @@ try{saved=new Set(JSON.parse(localStorage.saved||'[]'));document.documentElement
 const setTheme=()=>el('theme').innerHTML=icon(document.documentElement.classList.contains('dark')?'sun':'moon')
 setTheme()
 el('theme').onclick=()=>{document.documentElement.classList.toggle('dark');setTheme();try{localStorage.theme=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
-const title=n=>n.replace(/^mi_/,'').replace(/_/g,' ').replace(/\b[a-z]/g,s=>s.toUpperCase()).replace(/([a-z])([A-Z])/g,'$1 $2')
+const officialKeys=new Set(Object.values(official).flat().map(normalize))
+const title=n=>{
+ const label=(official[n][0]||n).replace(/^mi_/,'').replace(/_/g,' ').replace(/\b[a-z]/g,s=>s.toUpperCase()).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/\bIos\b/g,'iOS').replace(/\bPdf\b/g,'PDF')
+ return !official[n].length&&officialKeys.has(normalize(n))?label+' · Jelly':label
+}
 const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
 const cache=new Map()
 async function replay(img,n){
@@ -247,6 +254,5 @@ document.onkeydown=e=>{
  if(e.key==='Escape')document.body.classList.remove('open')
  if(e.key==='/'&&document.activeElement!==q&&!detail.open){e.preventDefault();q.focus()}
 }
-if(location.protocol==='file:')Promise.all(names.map(n=>new Promise(resolve=>{const i=new Image;i.onload=()=>resolve(n);i.onerror=()=>resolve(null);i.src=src(n,'png')}))).then(list=>{available=list.filter(Boolean);render()})
-else render()
+render()
 </script></html>
