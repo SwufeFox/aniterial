@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mi_arrow_forward_ios" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Forward">
+  <style>
+    #mi_arrow_forward_ios g {
+      transform-box: view-box;
+      transform-origin: 15.5px 12px;
+    }
+    #mi_arrow_forward_ios .advance { --motion: mi_forward_ios_advance; }
+    #mi_arrow_forward_ios .upper { --motion: mi_forward_ios_upper; }
+    #mi_arrow_forward_ios .lower { --motion: mi_forward_ios_lower; }
+
+    #mi_arrow_forward_ios .play,
+    svg:hover#mi_arrow_forward_ios .replay {
+      animation: var(--motion) 0.8s cubic-bezier(.36, 0, .22, 1) 1;
+    }
+    svg:hover#mi_arrow_forward_ios .play { animation-duration: 0s; }
+
+    @keyframes mi_forward_ios_advance {
+      0%, 100% { transform: translateX(0) scale(1); }
+      19% { transform: translateX(-2.2px) scale(.84, 1.055); animation-timing-function: cubic-bezier(.52, 0, .17, 1); }
+      45% { transform: translateX(4.2px) scale(1.17, .84); }
+      65% { transform: translateX(-.85px) scale(.94, 1.04); }
+      82% { transform: translateX(.35px) scale(1.025, .99); }
+    }
+    @keyframes mi_forward_ios_upper {
+      0%, 100% { transform: rotate(0deg); }
+      19% { transform: rotate(7deg); }
+      40% { transform: rotate(-11deg); }
+      61% { transform: rotate(4deg); }
+      80% { transform: rotate(-1.6deg); }
+    }
+    @keyframes mi_forward_ios_lower {
+      0%, 7%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-6deg); }
+      47% { transform: rotate(12deg); }
+      69% { transform: rotate(-4.5deg); }
+      86% { transform: rotate(1.4deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #mi_arrow_forward_ios g { animation: none !important; }
+    }
+  </style>
+  <g class="advance play" fill="none" stroke-width="4" stroke-linecap="round">
+    <g class="replay">
+      <g class="lower play">
+        <g class="replay">
+          <path stroke="#0865F5" d="M8.5 19 15.5 12"/>
+        </g>
+      </g>
+      <g class="upper play">
+        <g class="replay">
+          <path stroke="#2EA4FC" d="M8.5 5 15.5 12"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
