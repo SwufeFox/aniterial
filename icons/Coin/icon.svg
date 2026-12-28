@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="coin" role="img" aria-label="Coin">
+  <style>
+    svg.coin g { transform-origin: 12px 12px; transform-box: view-box; }
+    @keyframes coin-flip {
+      0%, 100% { transform: translateY(0) scale(1); }
+      12% { transform: translateY(1px) scale(1.07,.9); }
+      30% { transform: translateY(-1px) scale(.14,1.04); }
+      44% { transform: translateY(-1.8px) scale(.97,1); }
+      58% { transform: translateY(-1px) scale(.14,1.04); }
+      73% { transform: translateY(1.3px) scale(1.1,.87); }
+      86% { transform: translateY(-.45px) scale(.96,1.04); }
+    }
+    @keyframes coin-glint {
+      0%, 56% { transform: rotate(0) scale(1); }
+      70% { transform: rotate(-18deg) scale(.68); }
+      84% { transform: rotate(9deg) scale(1.23); }
+      94% { transform: rotate(-3deg) scale(.95); }
+      100% { transform: rotate(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.coin .flip, svg.coin:hover .flip-replay { animation: coin-flip .8s ease-in-out; }
+      svg.coin .glint, svg.coin:hover .glint-replay { animation: coin-glint .8s ease-in-out; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="flip-replay">
+    <g class="flip">
+      <circle cx="12" cy="12" r="10" fill="#ffca08"/>
+      <circle cx="12" cy="12" r="7.75" fill="#fa6500"/>
+      <g class="glint-replay">
+        <g class="glint">
+          <path fill="#ffea48" d="M11.3 7.6
+            C11.45 6.75 12.55 6.75 12.7 7.6
+            C13.1 10.1 13.9 10.9 16.4 11.3
+            C17.25 11.45 17.25 12.55 16.4 12.7
+            C13.9 13.1 13.1 13.9 12.7 16.4
+            C12.55 17.25 11.45 17.25 11.3 16.4
+            C10.9 13.9 10.1 13.1 7.6 12.7
+            C6.75 12.55 6.75 11.45 7.6 11.3
+            C10.1 10.9 10.9 10.1 11.3 7.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
