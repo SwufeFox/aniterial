@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hourglass_top" viewBox="0 0 24 24" width="128" height="128" fill="#FF602D">
+  <style>
+    .mi_hourglass_top .ht-turn { transform-origin: 12px 12px }
+    .mi_hourglass_top .ht-drain { transform-origin: 12px 12px; opacity: 0 }
+    .mi_hourglass_top .ht-flow { transform-origin: 12px 12px; opacity: 0 }
+    .mi_hourglass_top .ht-fill { transform-origin: 12px 4px }
+    .mi_hourglass_top .ht-rim { opacity: 0 }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_hourglass_top .ht-turn { animation: htTurn 800ms cubic-bezier(.37,0,.25,1) both }
+      .mi_hourglass_top .ht-drain { animation: htDrain 800ms ease-in-out both }
+      .mi_hourglass_top .ht-flow { animation: htFlow 800ms ease-in-out both }
+      .mi_hourglass_top .ht-fill { animation: htFill 800ms ease-in-out both }
+      .mi_hourglass_top .ht-rim { animation: htShade 800ms ease reverse both }
+      .mi_hourglass_top .ht-base { animation: htShade 800ms ease both }
+      svg.mi_hourglass_top:hover .ht-turn { animation-name: htReset }
+      svg.mi_hourglass_top:hover .ht-drain { animation-name: htEmpty }
+      svg.mi_hourglass_top:hover .ht-flow { animation-name: htPour }
+      svg.mi_hourglass_top:hover .ht-fill { animation-name: htSettle }
+      svg.mi_hourglass_top:hover .ht-rim,
+      svg.mi_hourglass_top:hover .ht-base { animation-name: htTint }
+    }
+
+    @keyframes htTurn {
+      0%   { transform: rotate(-180deg) scale(1) }
+      19%  { transform: rotate(-187deg) scale(1.09,.89) }
+      31%  { transform: rotate(-192deg) scale(.96,1.01); animation-timing-function: cubic-bezier(.48,0,.26,1) }
+      67%  { transform: rotate(9deg) scale(.94,.91) }
+      78%  { transform: rotate(-4deg) scale(1.05,.94) }
+      89%  { transform: rotate(1.5deg) scale(.98,1.035) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes htReset {
+      0%   { transform: rotate(-180deg) scale(1) }
+      19%  { transform: rotate(-187deg) scale(1.09,.89) }
+      31%  { transform: rotate(-192deg) scale(.96,1.01); animation-timing-function: cubic-bezier(.48,0,.26,1) }
+      67%  { transform: rotate(9deg) scale(.94,.91) }
+      78%  { transform: rotate(-4deg) scale(1.05,.94) }
+      89%  { transform: rotate(1.5deg) scale(.98,1.035) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes htDrain {
+      0%,5% { opacity: 1; transform: scale(1) }
+      28% { opacity: 1; transform: scale(.06) }
+      29%,100% { opacity: 0; transform: scale(0) }
+    }
+    @keyframes htEmpty {
+      0%,5% { opacity: 1; transform: scale(1) }
+      28% { opacity: 1; transform: scale(.06) }
+      29%,100% { opacity: 0; transform: scale(0) }
+    }
+    @keyframes htFlow {
+      0%,6% { opacity: 0; transform: translateY(0) scaleY(.01) }
+      7% { opacity: 1 }
+      17%,23% { transform: translateY(0) scaleY(1) }
+      31% { opacity: 1; transform: translateY(-5px) scaleY(.12) }
+      32%,100% { opacity: 0; transform: translateY(-5px) scaleY(0) }
+    }
+    @keyframes htPour {
+      0%,6% { opacity: 0; transform: translateY(0) scaleY(.01) }
+      7% { opacity: 1 }
+      17%,23% { transform: translateY(0) scaleY(1) }
+      31% { opacity: 1; transform: translateY(-5px) scaleY(.12) }
+      32%,100% { opacity: 0; transform: translateY(-5px) scaleY(0) }
+    }
+    @keyframes htFill {
+      0%,15% { transform: translateY(0) scaleY(0) }
+      38% { transform: translateY(0) scaleY(.97) }
+      52% { transform: translateY(0) scaleY(.79) }
+      71% { transform: translateY(1.85px) scaleY(.81) }
+      82% { transform: translateY(-.35px) scaleY(1.05) }
+      91% { transform: translateY(.71px) scaleY(.94) }
+      100% { transform: translateY(0) scaleY(1) }
+    }
+    @keyframes htSettle {
+      0%,15% { transform: translateY(0) scaleY(0) }
+      38% { transform: translateY(0) scaleY(.97) }
+      52% { transform: translateY(0) scaleY(.79) }
+      71% { transform: translateY(1.85px) scaleY(.81) }
+      82% { transform: translateY(-.35px) scaleY(1.05) }
+      91% { transform: translateY(.71px) scaleY(.94) }
+      100% { transform: translateY(0) scaleY(1) }
+    }
+    @keyframes htShade {
+      0%,44% { opacity: 0 }
+      56%,100% { opacity: 1 }
+    }
+    @keyframes htTint {
+      0%,44% { opacity: 0 }
+      56%,100% { opacity: 1 }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_hourglass_top_sand">
+      <path d="M8 3.55H16Q17.55 3.55 17.55 5.2Q17.55 6.65 16.45 7.65L12.9 11.05Q12 11.95 11.1 11.05L7.55 7.65Q6.45 6.65 6.45 5.2Q6.45 3.55 8 3.55Z"/>
+    </clipPath>
+  </defs>
+  <g class="ht-turn">
+    <path fill-rule="evenodd" d="
+      M7.8 2H16.2C17.32 2 18.22 2.53 18.68 3.38Q19 4 19 4.8V5.3
+      C19 6.6 18.55 7.47 17.6 8.35L14.55 11.2Q13.7 12 14.55 12.8L17.6 15.65
+      C18.55 16.53 19 17.4 19 18.7V19.2Q19 20 18.68 20.62C18.22 21.47 17.32 22 16.2 22
+      H7.8C6.68 22 5.78 21.47 5.32 20.62Q5 20 5 19.2V18.7
+      C5 17.4 5.45 16.53 6.4 15.65L9.45 12.8Q10.3 12 9.45 11.2L6.4 8.35
+      C5.45 7.47 5 6.6 5 5.3V4.8Q5 4 5.32 3.38C5.78 2.53 6.68 2 7.8 2Z
+      M8.1 4.35H15.9Q16.95 4.35 16.95 5.3Q16.95 6.22 16.08 7.04L12.68 10.34
+      Q12 11.02 11.32 10.34L7.92 7.04Q7.05 6.22 7.05 5.3Q7.05 4.35 8.1 4.35Z
+      M8.1 19.65H15.9Q16.95 19.65 16.95 18.7Q16.95 17.78 16.08 16.96L12.68 13.66
+      Q12 12.98 11.32 13.66L7.92 16.96Q7.05 17.78 7.05 18.7Q7.05 19.65 8.1 19.65Z"/>
+    <g class="ht-drain">
+      <path d="M8 20.45H16Q17.55 20.45 17.55 18.8Q17.55 17.35 16.45 16.35L12.9 12.95Q12 12.05 11.1 12.95L7.55 16.35Q6.45 17.35 6.45 18.8Q6.45 20.45 8 20.45Z"/>
+    </g>
+    <g class="ht-flow">
+      <rect x="11.38" y="4.1" width="1.24" height="8.3" rx=".62"/>
+    </g>
+    <g clip-path="url(#mi_hourglass_top_sand)">
+      <g class="ht-fill">
+        <path d="M6 3.8H18V12H6Z"/>
+      </g>
+    </g>
+    <g fill="#E84C1B">
+      <g class="ht-rim">
+        <path d="M5.32 3.38C5.78 2.53 6.68 2 7.8 2H16.2C17.32 2 18.22 2.53 18.68 3.38Z"/>
+      </g>
+      <g class="ht-base">
+        <path d="M5.32 20.62H18.68C18.22 21.47 17.32 22 16.2 22H7.8C6.68 22 5.78 21.47 5.32 20.62Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
