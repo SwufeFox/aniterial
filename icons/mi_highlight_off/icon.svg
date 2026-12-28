@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_highlight_off" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    svg.mi_highlight_off g {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+      animation-duration: 800ms;
+      animation-timing-function: cubic-bezier(.34, 0, .23, 1);
+    }
+    svg.mi_highlight_off .rim,
+    svg.mi_highlight_off:hover .rim-replay { animation-name: mi_highlight_off_rim; }
+    svg.mi_highlight_off .lead,
+    svg.mi_highlight_off:hover .lead-replay { animation-name: mi_highlight_off_lead; }
+    svg.mi_highlight_off .follow,
+    svg.mi_highlight_off:hover .follow-replay { animation-name: mi_highlight_off_follow; }
+
+    svg.mi_highlight_off:hover .entry { transform: none !important; }
+
+    @keyframes mi_highlight_off_lead {
+      0%   { transform: rotate(-180deg) scale(1); }
+      15%  { transform: rotate(-201deg) scale(1.12, .94); animation-timing-function: ease-in; }
+      36%  { transform: rotate(-88deg) scale(.12, .21); animation-timing-function: cubic-bezier(.12, .63, .27, 1); }
+      54%  { transform: rotate(13deg) scale(1.16, 1.1); }
+      69%  { transform: rotate(-6deg) scale(.94, .97); }
+      84%  { transform: rotate(2deg) scale(1.025); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    @keyframes mi_highlight_off_follow {
+      0%, 4% { transform: rotate(-180deg) scale(1); }
+      19%  { transform: rotate(-192deg) scale(1.06, .95); animation-timing-function: ease-in; }
+      40%  { transform: rotate(-102deg) scale(.24, .13); animation-timing-function: cubic-bezier(.12, .63, .27, 1); }
+      59%  { transform: rotate(9deg) scale(1.09, 1.16); }
+      73%  { transform: rotate(-4deg) scale(.97, .92); }
+      87%  { transform: rotate(1deg) scale(1.02); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    @keyframes mi_highlight_off_rim {
+      0%, 9% { transform: rotate(0deg) scale(1); }
+      24%  { transform: rotate(-14deg) scale(1.05, .93); }
+      43%  { transform: rotate(18deg) scale(.84, .95); }
+      61%  { transform: rotate(27deg) scale(1.085, 1.025); }
+      74%  { transform: rotate(-10deg) scale(.956, 1.04); }
+      87%  { transform: rotate(5deg) scale(1.02, .985); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_highlight_off g { animation: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="rim-replay">
+    <g class="entry rim">
+      <circle cx="12" cy="12" r="9.05" stroke="#FF4769" stroke-width="2.4"/>
+    </g>
+  </g>
+  <g stroke="#BB234F" stroke-width="2.65" stroke-linecap="round">
+    <g class="lead-replay">
+      <g class="entry lead">
+        <path d="M8.75 8.75 15.25 15.25"/>
+      </g>
+    </g>
+    <g class="follow-replay">
+      <g class="entry follow">
+        <path d="M8.75 15.25 15.25 8.75"/>
+      </g>
+    </g>
+  </g>
+</svg>

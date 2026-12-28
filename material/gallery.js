@@ -299,5 +299,6 @@ const gallery = {
   "mi_remove_circle_outline": [1, "remove_circle_outline"],
   "mi_cancel": [1, "cancel"],
   "mi_check_box_outline_blank": [1, "check_box_outline_blank"],
-  "mi_clear": [1, "clear"]
+  "mi_clear": [1, "clear"],
+  "mi_highlight_off": [1, "highlight_off", "highlight_remove"]
 }
