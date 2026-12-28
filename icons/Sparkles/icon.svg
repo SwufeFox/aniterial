@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="sparkles" role="img" aria-label="Sparkles">
+  <style>
+    .sparkles .sun { --motion: sparkles-flash; transform-origin: 10px 13.5px }
+    .sparkles .star { --motion: sparkles-glint; transform-origin: 18.5px 5.5px }
+    .sparkles .dot { --motion: sparkles-pop; transform-origin: 19.5px 18.5px }
+    .sparkles > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .sparkles > g, svg.sparkles:hover > g > g {
+        animation: var(--motion) 0.8s ease-in-out;
+      }
+    }
+    @keyframes sparkles-flash {
+      0%, 80%, 100% { transform: none }
+      16% { transform: rotate(-16deg) scale(.74,.54) }
+      38% { transform: rotate(8deg) scale(1.08,1.13) }
+      57% { transform: rotate(-3deg) scale(.95,.92) }
+    }
+    @keyframes sparkles-glint {
+      0%, 21%, 92%, 100% { transform: none }
+      38% { transform: rotate(30deg) scale(.28) }
+      57% { transform: rotate(-10deg) scale(1.23) }
+      74% { transform: rotate(4deg) scale(.9) }
+    }
+    @keyframes sparkles-pop {
+      0%, 42%, 100% { transform: none }
+      55% { transform: scale(.52,.33) }
+      72% { transform: translateY(-.65px) scale(1.18,1.32) }
+      86% { transform: scale(1.05,.91) }
+    }
+  </style>
+  <g class="sun" fill="#FFC400">
+    <g>
+      <path d="M10 5
+        C12.9 5 10.6 10.7 16.6 11.8
+        C19.1 12.25 19.1 14.75 16.6 15.2
+        C10.6 16.3 12.9 22 10 22
+        C7.1 22 9.4 16.3 3.4 15.2
+        C.9 14.75 .9 12.25 3.4 11.8
+        C9.4 10.7 7.1 5 10 5Z"/>
+    </g>
+  </g>
+  <g class="star" fill="#FF9100">
+    <g>
+      <path d="M18.5 1.5
+        C19.98 1.5 18.72 4.06 21.6 4.6
+        C22.8 4.82 22.8 6.18 21.6 6.4
+        C18.72 6.94 19.98 9.5 18.5 9.5
+        C17.02 9.5 18.28 6.94 15.4 6.4
+        C14.2 6.18 14.2 4.82 15.4 4.6
+        C18.28 4.06 17.02 1.5 18.5 1.5Z"/>
+    </g>
+  </g>
+  <g class="dot" fill="#FF9100">
+    <g><circle cx="19.5" cy="18.5" r="2.1"/></g>
+  </g>
+</svg>
