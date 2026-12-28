@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Person">
+  <style>
+    .mi-person-head {
+      transform-origin: 12px 8px;
+      animation: mi-person-nod 800ms ease-in-out;
+    }
+    .mi-person-shoulders {
+      transform-origin: 12px 20px;
+      animation: mi-person-bow 800ms ease-in-out;
+    }
+    svg:hover .mi-person-head { animation-name: mi-person-nod-again }
+    svg:hover .mi-person-shoulders { animation-name: mi-person-bow-again }
+    @keyframes mi-person-nod {
+      0%,100% { transform: none }
+      15% { transform: translateY(-.45px) scale(.98,1.03) }
+      36% { transform: translateY(1.85px) scale(1.09,.87) }
+      61% { transform: translateY(-.8px) scale(.96,1.06) }
+      81% { transform: translateY(.25px) scale(1.02,.98) }
+    }
+    @keyframes mi-person-nod-again {
+      0%,100% { transform: none }
+      15% { transform: translateY(-.45px) scale(.98,1.03) }
+      36% { transform: translateY(1.85px) scale(1.09,.87) }
+      61% { transform: translateY(-.8px) scale(.96,1.06) }
+      81% { transform: translateY(.25px) scale(1.02,.98) }
+    }
+    @keyframes mi-person-bow {
+      0%,18%,100% { transform: none }
+      46% { transform: scale(1.06,.84) }
+      70% { transform: scale(.97,1.09) }
+      88% { transform: scale(1.01,.98) }
+    }
+    @keyframes mi-person-bow-again {
+      0%,18%,100% { transform: none }
+      46% { transform: scale(1.06,.84) }
+      70% { transform: scale(.97,1.09) }
+      88% { transform: scale(1.01,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi-person-head, .mi-person-shoulders { animation: none !important }
+    }
+  </style>
+  <g class="mi-person-head" fill="#00DCA8">
+    <circle cx="12" cy="8" r="4"/>
+  </g>
+  <g class="mi-person-shoulders" fill="#004DBF">
+    <path d="M12 14C15.3 14 20 15.55 20 18V19A1 1 0 0 1 19 20H5A1 1 0 0 1 4 19V18C4 15.55 8.7 14 12 14Z"/>
+  </g>
+</svg>
