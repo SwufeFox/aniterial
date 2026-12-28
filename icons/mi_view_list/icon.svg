@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_list" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_view_list .tile {
+      transform-origin: 4.1px var(--list-y);
+      fill: #005CE4;
+    }
+    svg.mi_view_list .bar {
+      transform-origin: 7.7px var(--list-y);
+      fill: #48B5FF;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_view_list .tile {
+        animation: mi_view_list_dock 590ms cubic-bezier(.32,0,.32,1) var(--list-delay) both;
+      }
+      svg.mi_view_list .bar {
+        animation: mi_view_list_unfold 590ms cubic-bezier(.32,0,.32,1) var(--list-delay) both;
+      }
+      svg.mi_view_list:hover .tile { animation-name: mi_view_list_tap; }
+      svg.mi_view_list:hover .bar { animation-name: mi_view_list_extend; }
+    }
+    @keyframes mi_view_list_dock {
+      0%   { transform: translateX(7.9px) rotate(0deg) scale(.88); }
+      11%  { transform: translateX(8.4px) rotate(5deg) scale(.84,1.08); }
+      23%  { transform: translateX(3.4px) rotate(-6deg) scale(1.23,.8); }
+      34%  { transform: translateX(-.38px) rotate(-3deg) scale(.86,1.13); }
+      48%  { transform: translateX(.23px) rotate(2deg) scale(1.1,.92); }
+      64%  { transform: translateX(-.12px) rotate(-1deg) scale(.96,1.05); }
+      80%  { transform: translateX(.05px) rotate(0deg) scale(1.02,.98); }
+      100% { transform: none; }
+    }
+    @keyframes mi_view_list_unfold {
+      0%, 11% { transform: translateX(3.8px) scale(.1,.3); }
+      23%  { transform: translateX(.65px) scale(.24,.65); }
+      34%  { transform: translateX(-.46px) scale(.36,1.06); }
+      57%  { transform: translateX(0) scale(1.055,.87); }
+      72%  { transform: translateX(0) scale(.935,1.07); }
+      86%  { transform: translateX(0) scale(1.021,.976); }
+      100% { transform: none; }
+    }
+    @keyframes mi_view_list_tap {
+      0%   { transform: translateX(7.9px) rotate(0deg) scale(.88); }
+      11%  { transform: translateX(8.4px) rotate(5deg) scale(.84,1.08); }
+      23%  { transform: translateX(3.4px) rotate(-6deg) scale(1.23,.8); }
+      34%  { transform: translateX(-.38px) rotate(-3deg) scale(.86,1.13); }
+      48%  { transform: translateX(.23px) rotate(2deg) scale(1.1,.92); }
+      64%  { transform: translateX(-.12px) rotate(-1deg) scale(.96,1.05); }
+      80%  { transform: translateX(.05px) rotate(0deg) scale(1.02,.98); }
+      100% { transform: none; }
+    }
+    @keyframes mi_view_list_extend {
+      0%, 11% { transform: translateX(3.8px) scale(.1,.3); }
+      23%  { transform: translateX(.65px) scale(.24,.65); }
+      34%  { transform: translateX(-.46px) scale(.36,1.06); }
+      57%  { transform: translateX(0) scale(1.055,.87); }
+      72%  { transform: translateX(0) scale(.935,1.07); }
+      86%  { transform: translateX(0) scale(1.021,.976); }
+      100% { transform: none; }
+    }
+  </style>
+  <g style="--list-y:6px;--list-delay:0ms">
+    <g class="bar"><rect x="7.7" y="3.6" width="14.6" height="4.8" rx="1.4"/></g>
+    <g class="tile"><rect x="1.7" y="3.6" width="4.8" height="4.8" rx="1.4"/></g>
+  </g>
+  <g style="--list-y:12px;--list-delay:105ms">
+    <g class="bar"><rect x="7.7" y="9.6" width="14.6" height="4.8" rx="1.4"/></g>
+    <g class="tile"><rect x="1.7" y="9.6" width="4.8" height="4.8" rx="1.4"/></g>
+  </g>
+  <g style="--list-y:18px;--list-delay:210ms">
+    <g class="bar"><rect x="7.7" y="15.6" width="14.6" height="4.8" rx="1.4"/></g>
+    <g class="tile"><rect x="1.7" y="15.6" width="4.8" height="4.8" rx="1.4"/></g>
+  </g>
+</svg>
