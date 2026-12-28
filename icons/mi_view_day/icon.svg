@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_day" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    svg.mi_view_day .vd-before { --vd-motion: vd-before; --vd-pivot: 12px 4.5px }
+    svg.mi_view_day .vd-day { --vd-motion: vd-open; --vd-pivot: 12px 12px }
+    svg.mi_view_day .vd-surface { --vd-motion: vd-press; --vd-pivot: 12px 11.5px }
+    svg.mi_view_day .vd-after { --vd-motion: vd-after; --vd-pivot: 12px 19.5px }
+    svg.mi_view_day .vd-start,
+    svg.mi_view_day:hover .vd-replay {
+      transform-box: view-box;
+      transform-origin: var(--vd-pivot);
+      animation: var(--vd-motion) .8s cubic-bezier(.35,0,.25,1) 1;
+    }
+    svg.mi_view_day:hover .vd-start { transform: none !important }
+    @keyframes vd-open {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(1.085,.57) }
+      40% { transform: scale(.93,1.47) }
+      57% { transform: scale(1.04,.85) }
+      72% { transform: scale(.982,1.075) }
+      86% { transform: scale(1.007,.977) }
+    }
+    @keyframes vd-press {
+      0%, 100% { transform: translateY(0) }
+      15% { transform: translateY(.68px) }
+      35% { transform: translateY(-.34px) }
+      55% { transform: translateY(.36px) }
+      71% { transform: translateY(-.14px) }
+      85% { transform: translateY(.05px) }
+    }
+    @keyframes vd-before {
+      0%, 100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(1.38px) scale(.96,1.1) }
+      38% { transform: translateY(-2.56px) scale(1.06,.7) }
+      56% { transform: translateY(.68px) scale(.965,1.13) }
+      72% { transform: translateY(-.32px) scale(1.018,.94) }
+      86% { transform: translateY(.11px) scale(.995,1.025) }
+    }
+    @keyframes vd-after {
+      0%, 4%, 100% { transform: translateY(0) scale(1) }
+      18% { transform: translateY(-1.35px) scale(.96,1.1) }
+      42% { transform: translateY(2.6px) scale(1.06,.7) }
+      61% { transform: translateY(-.7px) scale(.96,1.14) }
+      76% { transform: translateY(.36px) scale(1.02,.92) }
+      90% { transform: translateY(-.09px) scale(.996,1.02) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_view_day .vd-start, svg.mi_view_day:hover .vd-replay { animation: none }
+    }
+  </style>
+  <g class="vd-before vd-replay">
+    <g class="vd-start">
+      <rect x="2" y="3" width="20" height="3" rx="1.5"/>
+    </g>
+  </g>
+  <g class="vd-day vd-replay">
+    <g class="vd-start">
+      <path fill="#5915DF" d="M2 12H22V14A2.5 2.5 0 0 1 19.5 16.5H4.5A2.5 2.5 0 0 1 2 14Z"/>
+      <g class="vd-surface vd-replay">
+        <g class="vd-start">
+          <rect x="2" y="7.5" width="20" height="8.1" rx="2.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="vd-after vd-replay">
+    <g class="vd-start">
+      <rect x="2" y="18" width="20" height="3" rx="1.5"/>
+    </g>
+  </g>
+</svg>

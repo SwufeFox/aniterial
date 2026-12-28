@@ -270,5 +270,6 @@ const gallery = {
   "mi_view_module": [1, "view_module"],
   "mi_view_agenda": [1, "view_agenda"],
   "mi_view_array": [1, "view_array"],
-  "mi_view_carousel": [1, "view_carousel"]
+  "mi_view_carousel": [1, "view_carousel"],
+  "mi_view_day": [1, "view_day"]
 }
