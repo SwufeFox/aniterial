@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi-thumb-up" role="img" aria-label="Thumb up">
+  <style>
+    .mi-thumb-up .palm {transform-origin:9px 15px; animation:miLike .8s ease-in-out}
+    .mi-thumb-up .cuff {transform-origin:4px 15px; animation:miSleeve .8s ease-in-out}
+    .mi-thumb-up .flash {transform-origin:19.8px 3.7px; opacity:0; animation:miGleam .8s ease-in-out}
+    svg.mi-thumb-up:hover .palm {animation-name:miLikeAgain}
+    svg.mi-thumb-up:hover .cuff {animation-name:miSleeveAgain}
+    svg.mi-thumb-up:hover .flash {animation-name:miGleamAgain}
+    @keyframes miLike {
+      0%,100% {transform:none}
+      19% {transform:translateY(.9px) rotate(7deg) scale(1.03,.83)}
+      41% {transform:translateY(-.65px) rotate(-10deg) scale(.97,1.03)}
+      62% {transform:translateY(.35px) rotate(4deg) scale(1.015,.96)}
+      81% {transform:rotate(-1.5deg)}
+    }
+    @keyframes miLikeAgain {
+      0%,100% {transform:none}
+      19% {transform:translateY(.9px) rotate(7deg) scale(1.03,.83)}
+      41% {transform:translateY(-.65px) rotate(-10deg) scale(.97,1.03)}
+      62% {transform:translateY(.35px) rotate(4deg) scale(1.015,.96)}
+      81% {transform:rotate(-1.5deg)}
+    }
+    @keyframes miSleeve {
+      0%,8%,100% {transform:none}
+      27% {transform:translateY(.9px) rotate(5deg) scaleY(.85)}
+      50% {transform:translateY(-.8px) rotate(-9deg) scaleY(1.08)}
+      72% {transform:translateY(.3px) rotate(3deg)}
+    }
+    @keyframes miSleeveAgain {
+      0%,8%,100% {transform:none}
+      27% {transform:translateY(.9px) rotate(5deg) scaleY(.85)}
+      50% {transform:translateY(-.8px) rotate(-9deg) scaleY(1.08)}
+      72% {transform:translateY(.3px) rotate(3deg)}
+    }
+    @keyframes miGleam {
+      0%,32% {opacity:0;transform:translate(-2px,1px) rotate(-50deg) scale(0)}
+      51% {opacity:1;transform:rotate(4deg) scale(1.18)}
+      66% {opacity:1;transform:translateY(-.45px) rotate(22deg) scale(.82)}
+      88%,100% {opacity:0;transform:translateY(-1px) rotate(70deg) scale(0)}
+    }
+    @keyframes miGleamAgain {
+      0%,32% {opacity:0;transform:translate(-2px,1px) rotate(-50deg) scale(0)}
+      51% {opacity:1;transform:rotate(4deg) scale(1.18)}
+      66% {opacity:1;transform:translateY(-.45px) rotate(22deg) scale(.82)}
+      88%,100% {opacity:0;transform:translateY(-1px) rotate(70deg) scale(0)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi-thumb-up g {animation:none!important}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="cuff">
+    <rect x="1.8" y="9" width="4.3" height="13" rx="2.15" fill="#0051D9"/>
+  </g>
+  <g class="palm" fill="#23A4FB">
+    <path d="M7.5 10.3Q7.5 9.6 8.1 9.15C10.4 7.36 11.67 5.24 11.9 3.17C12 2.23 12.57 1.85 13.52 1.85C15.12 1.85 16.25 3.47 16.1 5.47Q16.04 6.33 15.44 8.3H19.3C21.6 8.3 22.96 10.01 22.29 12.36L20.38 19.11Q19.57 22 16.5 22H8.58Q7.5 22 7.5 20.92Z"/>
+  </g>
+  <g class="flash" fill="#FFC33E">
+    <path d="M19.45 1.55Q19.8 .76 20.15 1.55Q20.56 2.94 21.95 3.35Q22.74 3.7 21.95 4.05Q20.56 4.46 20.15 5.85Q19.8 6.64 19.45 5.85Q19.04 4.46 17.65 4.05Q16.86 3.7 17.65 3.35Q19.04 2.94 19.45 1.55Z"/>
+  </g>
+</svg>
