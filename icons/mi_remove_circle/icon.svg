@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mi_remove_circle" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Remove">
+  <style>
+    #mi_remove_circle > g {
+      transform-origin: 12px 12px;
+      animation: removeCirclePress 800ms ease-in-out 1;
+    }
+    #mi_remove_circle .minus { animation-name: removeCircleRetract }
+    svg#mi_remove_circle:hover .disk { animation-name: removeCirclePressAgain }
+    svg#mi_remove_circle:hover .minus { animation-name: removeCircleRetractAgain }
+    @keyframes removeCircleRetract {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.12,.92) }
+      36% { transform: scale(.22,1.1) }
+      63% { transform: scale(1.14,.95) }
+      81% { transform: scale(.96,1.03) }
+    }
+    @keyframes removeCircleRetractAgain {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.12,.92) }
+      36% { transform: scale(.22,1.1) }
+      63% { transform: scale(1.14,.95) }
+      81% { transform: scale(.96,1.03) }
+    }
+    @keyframes removeCirclePress {
+      0%,18%,100% { transform: scale(1) }
+      43% { transform: scale(.82,.94) }
+      69% { transform: scale(1.07,.97) }
+      85% { transform: scale(.98,1.02) }
+    }
+    @keyframes removeCirclePressAgain {
+      0%,18%,100% { transform: scale(1) }
+      43% { transform: scale(.82,.94) }
+      69% { transform: scale(1.07,.97) }
+      85% { transform: scale(.98,1.02) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #mi_remove_circle > g { animation: none !important }
+    }
+  </style>
+  <g class="disk"><circle cx="12" cy="12" r="10" fill="#7000fa"/></g>
+  <g class="minus"><rect x="7" y="11" width="10" height="2" rx="1" fill="#00f5cb"/></g>
+</svg>
