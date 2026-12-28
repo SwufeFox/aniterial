@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cloud_circle" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Cloud circle">
+  <style>
+    svg.mi_cloud_circle g {
+      transform-origin: 12px 12px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.36,0,.28,1);
+    }
+    svg.mi_cloud_circle .blink { transform-origin: 14.1px 12.55px }
+    svg.mi_cloud_circle .sky.intro,
+    svg.mi_cloud_circle:hover .sky.replay { animation-name: mi_cloud_circle_bounce }
+    svg.mi_cloud_circle .puff.intro,
+    svg.mi_cloud_circle:hover .puff.replay { animation-name: mi_cloud_circle_lift }
+    svg.mi_cloud_circle .face.intro,
+    svg.mi_cloud_circle:hover .face.replay { animation-name: mi_cloud_circle_sway }
+    svg.mi_cloud_circle .blink.intro,
+    svg.mi_cloud_circle:hover .blink.replay { animation-name: mi_cloud_circle_blink }
+    svg.mi_cloud_circle:hover .intro { animation-duration: 0s }
+
+    @keyframes mi_cloud_circle_bounce {
+      0%, 6%, 100% { transform: none }
+      21% { transform: translateY(.55px) scale(1.055,.925) }
+      42% { transform: translateY(-.46px) scale(.965,1.045) }
+      61% { transform: translateY(-.12px) scale(1.01,.995) }
+      74% { transform: translateY(.31px) scale(1.032,.96) }
+      87% { transform: translateY(-.12px) scale(.99,1.012) }
+    }
+    @keyframes mi_cloud_circle_lift {
+      0%, 100% { transform: none }
+      15% { transform: translate(-.28px,1.1px) rotate(-4deg) scale(1.07,.82) }
+      33% { transform: translate(.15px,-1.6px) rotate(3deg) scale(.92,1.1) }
+      44% { transform: translate(.55px,-2.12px) rotate(5deg) scale(.985,1.01) }
+      68% { transform: translate(.12px,.73px) rotate(-2deg) scale(1.05,.91) }
+      82% { transform: translate(-.14px,-.33px) rotate(-1deg) scale(.98,1.035) }
+      93% { transform: translateY(.08px) scale(1.006,.99) }
+    }
+    @keyframes mi_cloud_circle_sway {
+      0%, 100% { transform: none }
+      16% { transform: translate(-.28px,.45px) }
+      28% { transform: translate(-.1px,.69px) }
+      46% { transform: translate(.48px,-.56px) }
+      61% { transform: translate(.25px,-.26px) }
+      73% { transform: translate(-.12px,.49px) }
+      88% { transform: translateY(-.15px) }
+    }
+    @keyframes mi_cloud_circle_blink {
+      0%, 50%, 80%, 100% { transform: none }
+      60%, 64% { transform: scale(1.3,.23) }
+      74% { transform: scale(.93,1.12) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_cloud_circle g { animation: none !important }
+    }
+  </style>
+  <g class="sky intro">
+    <g class="sky replay">
+      <circle cx="12" cy="12" r="10.25" fill="#48b5ff"/>
+    </g>
+  </g>
+  <g class="puff intro">
+    <g class="puff replay">
+      <path fill="#fff" d="M7.62 9.43
+        C8.06 7.26 9.78 5.95 11.95 5.95
+        C14.36 5.95 16.16 7.7 16.37 10.02
+        C18.37 9.98 19.82 11.51 19.82 13.46
+        C19.82 15.46 18.34 16.99 16.36 16.99
+        C15.33 16.99 14.87 16.6 14.04 16.96
+        C12.76 17.54 11.19 17.54 9.94 16.96
+        C9.12 16.58 8.61 16.95 7.77 16.95
+        C5.65 16.95 4.18 15.33 4.18 13.24
+        C4.18 11.22 5.68 9.54 7.62 9.43Z"/>
+      <g class="face intro">
+        <g class="face replay">
+          <path d="M9.09 12.8 Q9.9 11.31 10.71 12.8" stroke="#261636" stroke-width="1.08" stroke-linecap="round" fill="none"/>
+          <g class="blink intro">
+            <g class="blink replay">
+              <rect x="13.24" y="11.24" width="1.72" height="2.62" rx=".86" fill="#0b2642"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
