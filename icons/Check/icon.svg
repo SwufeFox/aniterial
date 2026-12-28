@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="check-icon" role="img" aria-label="Check">
+  <style>
+    .check-icon .check-badge { transform-origin: 12px 12px }
+    .check-icon .check-rim { transform-origin: 12px 22.5px }
+    .check-icon .check-tick { transform-origin: 10.5px 15.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .check-icon .check-badge { animation: check-pop .8s ease-in-out }
+      .check-icon .check-rim { animation: check-wave .8s ease-in-out }
+      .check-icon .check-tick { animation: check-write .8s linear }
+      svg.check-icon:hover .check-badge { animation-name: check-pop-again }
+      svg.check-icon:hover .check-rim { animation-name: check-wave-again }
+      svg.check-icon:hover .check-tick { animation-name: check-write-again }
+    }
+    @keyframes check-pop {
+      0%, 80%, 100% { transform: scale(1) }
+      16% { transform: scale(1.04,.86) }
+      36% { transform: scale(.96,1.07) }
+      58% { transform: scale(1.02,.98) }
+    }
+    @keyframes check-pop-again {
+      0%, 80%, 100% { transform: scale(1) }
+      16% { transform: scale(1.04,.86) }
+      36% { transform: scale(.96,1.07) }
+      58% { transform: scale(1.02,.98) }
+    }
+    @keyframes check-write {
+      0%, 12% { opacity: 0; stroke-dashoffset: 100 }
+      18% { opacity: 1; stroke-dashoffset: 95 }
+      32% { stroke-dashoffset: 65; transform: scale(1) }
+      54% { stroke-dashoffset: 0; transform: scale(1.13) }
+      68% { transform: scale(.97) }
+      83%, 100% { transform: scale(1); stroke-dashoffset: 0 }
+    }
+    @keyframes check-write-again {
+      0%, 12% { opacity: 0; stroke-dashoffset: 100 }
+      18% { opacity: 1; stroke-dashoffset: 95 }
+      32% { stroke-dashoffset: 65; transform: scale(1) }
+      54% { stroke-dashoffset: 0; transform: scale(1.13) }
+      68% { transform: scale(.97) }
+      83%, 100% { transform: scale(1); stroke-dashoffset: 0 }
+    }
+    @keyframes check-wave {
+      0%, 43%, 100% { transform: scaleY(1) }
+      58% { transform: scaleY(.66) }
+      73% { transform: scaleY(1.23) }
+      87% { transform: scaleY(.94) }
+    }
+    @keyframes check-wave-again {
+      0%, 43%, 100% { transform: scaleY(1) }
+      58% { transform: scaleY(.66) }
+      73% { transform: scaleY(1.23) }
+      87% { transform: scaleY(.94) }
+    }
+  </style>
+  <defs>
+    <clipPath id="check-disc"><circle cx="12" cy="12" r="10.5"/></clipPath>
+  </defs>
+  <g class="check-badge">
+    <circle cx="12" cy="12" r="10.5" fill="#19d49b"/>
+    <g clip-path="url(#check-disc)">
+      <path class="check-rim" fill="#00a57e" d="M0 12.8 Q12 26.6 24 12.8 V24 H0Z"/>
+    </g>
+    <path class="check-tick" d="M7.2 12 10.5 15.5 17 8.5" pathLength="100"
+          fill="none" stroke="white" stroke-width="3" stroke-linecap="round"
+          stroke-linejoin="round" stroke-dasharray="100 100"/>
+  </g>
+</svg>
