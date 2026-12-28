@@ -268,5 +268,6 @@ const gallery = {
   "mi_apps_outage": [1, "apps_outage"],
   "mi_drag_handle": [1, "drag_handle"],
   "mi_view_module": [1, "view_module"],
-  "mi_view_agenda": [1, "view_agenda"]
+  "mi_view_agenda": [1, "view_agenda"],
+  "mi_view_array": [1, "view_array"]
 }

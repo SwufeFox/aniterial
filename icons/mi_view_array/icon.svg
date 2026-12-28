@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_array" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <title>View array</title>
+  <style>
+    svg.mi_view_array .va-main { transform-origin: 12px 12px; --va-motion: va-expand; --va-hover: va-expand-again }
+    svg.mi_view_array .va-face { transform-origin: 12px 4px; --va-motion: va-bob; --va-hover: va-bob-again }
+    svg.mi_view_array .va-left {
+      transform-origin: 1.75px 12px;
+      --va-push: -.6px; --va-rise: -.85px; --va-kick: .38px;
+      --va-motion: va-sides; --va-hover: va-sides-again
+    }
+    svg.mi_view_array .va-right {
+      transform-origin: 22.25px 12px;
+      --va-push: .6px; --va-rise: .85px; --va-kick: -.38px;
+      --va-motion: va-sides; --va-hover: va-sides-again
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_view_array g {
+        transform-box: view-box;
+        animation: var(--va-motion) .8s cubic-bezier(.33,0,.28,1) 1
+      }
+      svg.mi_view_array:hover g { animation-name: var(--va-motion), var(--va-hover) }
+    }
+    @keyframes va-expand {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(.84,1.07) }
+      38% { transform: scale(1.39,.88) }
+      61% { transform: scale(.89,1.06) }
+      78% { transform: scale(1.045,.98) }
+      90% { transform: scale(.99,1.006) }
+    }
+    @keyframes va-expand-again {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(.84,1.07) }
+      38% { transform: scale(1.39,.88) }
+      61% { transform: scale(.89,1.06) }
+      78% { transform: scale(1.045,.98) }
+      90% { transform: scale(.99,1.006) }
+    }
+    @keyframes va-sides {
+      0%,100% { transform: translate(0,0) scale(1) }
+      14% { transform: translate(0,0) scale(1.2,.9) }
+      38% { transform: translate(var(--va-push),0) scale(.64,1.13) }
+      46% { transform: translate(var(--va-push),var(--va-rise)) scale(.65,1.08) }
+      64% { transform: translate(0,var(--va-kick)) scale(1.13,.93) }
+      80% { transform: translate(0,-.12px) scale(.94,1.035) }
+      92% { transform: translate(0,.04px) scale(1.02,.995) }
+    }
+    @keyframes va-sides-again {
+      0%,100% { transform: translate(0,0) scale(1) }
+      14% { transform: translate(0,0) scale(1.2,.9) }
+      38% { transform: translate(var(--va-push),0) scale(.64,1.13) }
+      46% { transform: translate(var(--va-push),var(--va-rise)) scale(.65,1.08) }
+      64% { transform: translate(0,var(--va-kick)) scale(1.13,.93) }
+      80% { transform: translate(0,-.12px) scale(.94,1.035) }
+      92% { transform: translate(0,.04px) scale(1.02,.995) }
+    }
+    @keyframes va-bob {
+      0%,9%,100% { transform: scaleY(1) }
+      22% { transform: scaleY(.95) }
+      45% { transform: scaleY(1.035) }
+      67% { transform: scaleY(.932) }
+      84% { transform: scaleY(1.018) }
+    }
+    @keyframes va-bob-again {
+      0%,9%,100% { transform: scaleY(1) }
+      22% { transform: scaleY(.95) }
+      45% { transform: scaleY(1.035) }
+      67% { transform: scaleY(.932) }
+      84% { transform: scaleY(1.018) }
+    }
+  </style>
+  <g class="va-left">
+    <rect x="1.75" y="4" width="3.5" height="16" rx="1.75"/>
+  </g>
+  <g class="va-main">
+    <path fill="#6945DE" d="M6.75 14.5h10.5v3.1c0 1.4-1 2.4-2.4 2.4h-5.7c-1.4 0-2.4-1-2.4-2.4Z"/>
+    <g class="va-face">
+      <path d="M9.15 4h5.7c1.4 0 2.4 1 2.4 2.4v10.65c0 .68-2.32 1.2-5.25 1.2s-5.25-.52-5.25-1.2V6.4c0-1.4 1-2.4 2.4-2.4Z"/>
+    </g>
+  </g>
+  <g class="va-right">
+    <rect x="18.75" y="4" width="3.5" height="16" rx="1.75"/>
+  </g>
+</svg>
