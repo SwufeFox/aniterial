@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_arrow_right" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Keyboard arrow right">
+  <style>
+    .mi_keyboard_arrow_right .kar-step {
+      transform-origin: 12px 12px;
+      animation: kar-step 800ms ease-in-out;
+    }
+    .mi_keyboard_arrow_right .kar-top {
+      --kar-open: 4deg;
+      --kar-close: -12deg;
+      --kar-kick: 3deg;
+      --kar-return: -4deg;
+      --kar-settle: 1.5deg;
+      transform-origin: 16.1px 12px;
+      animation: kar-pivot 800ms ease-in-out;
+    }
+    .mi_keyboard_arrow_right .kar-bottom {
+      --kar-open: -3deg;
+      --kar-close: 14deg;
+      --kar-kick: -4deg;
+      --kar-return: 4.5deg;
+      --kar-settle: -1deg;
+      transform-origin: 16.1px 12px;
+      animation: kar-pivot 743ms ease-in-out 57ms;
+    }
+    svg.mi_keyboard_arrow_right:hover .kar-step {
+      animation-name: kar-step, kar-step-again;
+    }
+    svg.mi_keyboard_arrow_right:hover .kar-top,
+    svg.mi_keyboard_arrow_right:hover .kar-bottom {
+      animation-name: kar-pivot, kar-pivot-again;
+    }
+    @keyframes kar-step {
+      0%, 100% { transform: translateX(0) scale(1); }
+      17% { transform: translateX(-1.5px) scale(.83,1.03); }
+      40% { transform: translateX(3.45px) scale(1.105,.925); }
+      51% { transform: translateX(2.1px) scale(.88,1.035); }
+      68% { transform: translateX(-.61px) scale(1.05,.97); }
+      84% { transform: translateX(.2px) scale(.98,1.01); }
+    }
+    @keyframes kar-step-again {
+      0%, 100% { transform: translateX(0) scale(1); }
+      17% { transform: translateX(-1.5px) scale(.83,1.03); }
+      40% { transform: translateX(3.45px) scale(1.105,.925); }
+      51% { transform: translateX(2.1px) scale(.88,1.035); }
+      68% { transform: translateX(-.61px) scale(1.05,.97); }
+      84% { transform: translateX(.2px) scale(.98,1.01); }
+    }
+    @keyframes kar-pivot {
+      0%, 100% { transform: rotate(0deg); }
+      16% { transform: rotate(var(--kar-open)); }
+      37% { transform: rotate(var(--kar-close)); }
+      55% { transform: rotate(var(--kar-kick)); }
+      70% { transform: rotate(var(--kar-return)); }
+      86% { transform: rotate(var(--kar-settle)); }
+    }
+    @keyframes kar-pivot-again {
+      0%, 100% { transform: rotate(0deg); }
+      16% { transform: rotate(var(--kar-open)); }
+      37% { transform: rotate(var(--kar-close)); }
+      55% { transform: rotate(var(--kar-kick)); }
+      70% { transform: rotate(var(--kar-return)); }
+      86% { transform: rotate(var(--kar-settle)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_keyboard_arrow_right g { animation: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="kar-step" fill="none" stroke-width="4.6" stroke-linecap="round">
+    <g class="kar-bottom">
+      <path d="M8.1 20 16.1 12" stroke="#1088fa"/>
+    </g>
+    <g class="kar-top">
+      <path d="M8.1 4 16.1 12" stroke="#36a4fc"/>
+    </g>
+  </g>
+</svg>

@@ -135,6 +135,7 @@ const gallery = {
   "mi_help": [1, "help"],
   "mi_info": [1, "info"],
   "mi_keyboard_arrow_left": [1, "keyboard_arrow_left"],
+  "mi_keyboard_arrow_right": [1, "keyboard_arrow_right"],
   "mi_language": [3, "language"],
   "mi_local_florist": [7, "local_florist"],
   "mi_map": [7, "map"],
