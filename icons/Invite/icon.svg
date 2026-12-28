@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="invite" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Invite">
+  <style>
+    .invite .plus { transform-origin: 18.25px 8.5px; --motion: invite-add }
+    .invite .head { transform-origin: 9px 7.5px; --motion: invite-hop }
+    .invite .shoulders { transform-origin: 9px 21px; --motion: invite-lift }
+    .invite .play, svg.invite:hover .replay {
+      animation: var(--motion) 0.8s cubic-bezier(.33,0,.22,1) 1;
+    }
+    @keyframes invite-add {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.6px) rotate(-12deg) scale(.78,.58) }
+      39% { transform: translateY(-.55px) rotate(7deg) scale(1.09,1.19) }
+      59% { transform: translateY(.12px) rotate(-3deg) scale(.96,.93) }
+      77% { transform: scale(1.025) }
+    }
+    @keyframes invite-hop {
+      0%, 23%, 100% { transform: none }
+      36% { transform: translateY(.57px) scale(1.04,.93) }
+      55% { transform: translateY(-1.32px) scale(.96,1.06) }
+      74% { transform: translateY(.26px) scale(1.03,.96) }
+      88% { transform: translateY(-.12px) }
+    }
+    @keyframes invite-lift {
+      0%, 21%, 100% { transform: none }
+      35% { transform: scale(1.055,.9) }
+      52% { transform: scale(.97,1.095) }
+      73% { transform: scale(1.025,.96) }
+      88% { transform: scale(.99,1.015) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .invite .play, svg.invite:hover .replay { animation: none }
+    }
+  </style>
+  <g fill="#13C995">
+    <g class="head replay">
+      <circle class="head play" cx="9" cy="7.5" r="4.25"/>
+    </g>
+    <g class="shoulders replay">
+      <path class="shoulders play" d="M1.5 18.8C1.5 15.2 4.7 13 9 13s7.5 2.2 7.5 5.8a2.2 2.2 0 0 1-2.2 2.2H3.7a2.2 2.2 0 0 1-2.2-2.2Z"/>
+    </g>
+  </g>
+  <g class="plus replay">
+    <path class="plus play" d="M15.25 8.5h6m-3-3v6" stroke="#36EDAE" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+</svg>
