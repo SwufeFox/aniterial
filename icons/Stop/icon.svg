@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ani-stop" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Stop">
+  <style>
+    svg.ani-stop .press { transform-origin: 12px 22.25px }
+    svg.ani-stop .mark { transform-origin: 12px 11.75px }
+    @keyframes stop-press {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(.985, 1.025) }
+      28% { transform: scale(1.075, .84) }
+      50% { transform: scale(.975, 1.05) }
+      69% { transform: scale(1.015, .98) }
+      85% { transform: scale(.995, 1.006) }
+    }
+    @keyframes stop-mark {
+      0%, 18%, 100% { transform: scale(1) }
+      35% { transform: scale(.79, .74) }
+      58% { transform: scale(1.12) }
+      77% { transform: scale(.965) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.ani-stop .press.load, svg.ani-stop:hover .press.replay {
+        animation: stop-press .8s ease-in-out;
+      }
+      svg.ani-stop .mark.load, svg.ani-stop:hover .mark.replay {
+        animation: stop-mark .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="press load">
+    <g class="press replay">
+      <circle cx="12" cy="12.25" r="10" fill="#c70055"/>
+      <circle cx="12" cy="11.75" r="10" fill="#ff4268"/>
+      <g class="mark load">
+        <g class="mark replay">
+          <rect x="7.5" y="7.25" width="9" height="9" rx="2.55" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
