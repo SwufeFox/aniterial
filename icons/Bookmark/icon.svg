@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="bookmark" role="img" aria-label="Bookmark">
+  <style>
+    svg.bookmark .ribbon { transform-origin: 12px 12px }
+    svg.bookmark .star { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.bookmark .ribbon.load, svg.bookmark:hover .ribbon.replay {
+        animation: bookmark-drop 0.8s ease-in-out;
+      }
+      svg.bookmark .star.load, svg.bookmark:hover .star.replay {
+        animation: bookmark-pop 0.8s ease-in-out;
+      }
+    }
+    @keyframes bookmark-drop {
+      0%, 100% { transform: none }
+      18% { transform: translateY(-1.5px) scale(1.03,.95) }
+      34% { transform: translateY(.6px) scale(.94,1.08) }
+      44% { transform: translateY(1.6px) scale(1.09,.86) }
+      62% { transform: translateY(-.5px) scale(.97,1.04) }
+      79% { transform: translateY(.18px) scale(1.01,.98) }
+    }
+    @keyframes bookmark-pop {
+      0%, 18%, 100% { transform: none }
+      42% { transform: translateY(.65px) rotate(-16deg) scale(.64) }
+      64% { transform: translateY(-.55px) rotate(8deg) scale(1.22) }
+      82% { transform: rotate(-3deg) scale(.94) }
+    }
+  </style>
+  <g class="ribbon load">
+    <g class="ribbon replay">
+      <path fill="#FFB900" d="M8.5 2h7C19 2 21 4 21 7.5v11.1c0 3-2.05 4.28-4.44 2.72l-3.49-2.27q-1.07-.7-2.14 0l-3.49 2.27C5.05 22.88 3 21.6 3 18.6V7.5C3 4 5 2 8.5 2Z"/>
+      <g class="star load">
+        <g class="star replay">
+          <path fill="#FFF0BC" d="M12 6.7c.65 0 1.03.55 1.34 1.3l.43 1.05q.2.49.8.51l1.26.05c1.65.07 2.08 1.34.91 2.43l-1.15 1.07q-.43.4-.27.98l.38 1.4c.37 1.49-.69 2.22-2.02 1.51l-1.16-.62q-.52-.28-1.04 0l-1.16.62c-1.33.71-2.39-.02-2.02-1.51l.38-1.4q.16-.58-.27-.98l-1.15-1.07c-1.17-1.09-.74-2.36.91-2.43l1.26-.05q.6-.02.8-.51L10.66 8c.31-.75.69-1.3 1.34-1.3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
