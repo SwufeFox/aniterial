@@ -255,5 +255,6 @@ const gallery = {
   "mi_access_alarm": [1, "access_alarm"],
   "mi_access_alarms": [1, "access_alarms"],
   "mi_alarm_add": [1, "alarm_add"],
-  "mi_add_alarm": [1, "add_alarm"]
+  "mi_add_alarm": [1, "add_alarm"],
+  "mi_alarm_on": [1, "alarm_on"]
 }
