@@ -263,5 +263,6 @@ const gallery = {
   "mi_timelapse": [1, "timelapse"],
   "mi_more_vert": [1, "more_vert"],
   "mi_more": [1, "more"],
-  "mi_drag_indicator": [1, "drag_indicator"]
+  "mi_drag_indicator": [1, "drag_indicator"],
+  "mi_apps": [1, "apps"]
 }
