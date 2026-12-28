@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mail" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mail">
+  <style>
+    #mail .envelope { transform-origin: 12px 20px }
+    #mail .flap { transform-origin: 12px 7.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      #mail .load.envelope, svg#mail:hover .replay.envelope {
+        animation: mail-bounce .8s ease-in-out;
+      }
+      #mail .load.flap, svg#mail:hover .replay.flap {
+        animation: mail-open .8s ease-in-out;
+      }
+    }
+    @keyframes mail-open {
+      0%, 100% { transform: scaleY(1) }
+      10% { transform: scaleY(1.06) }
+      38% { transform: scaleY(-.72) }
+      50% { transform: scaleY(-.61) }
+      72% { transform: scaleY(1.09) }
+      85% { transform: scaleY(.95) }
+    }
+    @keyframes mail-bounce {
+      0%, 100% { transform: translateY(0) scale(1) }
+      17% { transform: scale(1.05,.91) }
+      43% { transform: translateY(-1px) scale(.97,1.04) }
+      76% { transform: scale(1.04,.93) }
+      89% { transform: scale(.99,1.02) }
+    }
+  </style>
+  <g class="load envelope">
+    <g class="replay envelope">
+      <path fill="#00B77F" d="M1.9 7.7 Q2.15 8.18 2.8 8.64 L10.67 14.33 Q12 15.29 13.33 14.33 L21.2 8.64 Q21.85 8.18 22.1 7.7 Q22.5 8.8 22.5 10 V15 C22.5 18.12 20.62 20 17.5 20 H6.5 C3.38 20 1.5 18.12 1.5 15 V10 Q1.5 8.8 1.9 7.7Z"/>
+      <g class="load flap">
+        <g class="replay flap">
+          <path fill="#4DEDBB" d="M6.5 4 H17.5 Q20.13 4 21.35 5.78 Q22 6.8 21 7.53 L13 13.3 Q12 14.02 11 13.3 L3 7.53 Q2 6.8 2.65 5.78 Q3.87 4 6.5 4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
