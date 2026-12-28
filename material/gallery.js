@@ -159,6 +159,7 @@ const gallery = {
   "mi_phone": [3, "phone"],
   "mi_play_arrow": [4, "play_arrow"],
   "mi_play_circle_fill": [4, "play_circle_fill", "play_circle_filled"],
+  "mi_play_circle_outline": [4, "play_circle_outline"],
   "mi_public": [3, "public"],
   "mi_record_voice_over": [3, "record_voice_over"],
   "mi_redo": [1, "redo"],

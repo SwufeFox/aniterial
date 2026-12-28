@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_play_circle_outline" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_play_circle_outline .pco-ring,
+    svg.mi_play_circle_outline .pco-glyph {
+      transform-box: view-box;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_play_circle_outline .pco-glyph {
+      transform-origin: 12.45px 12px;
+    }
+    svg.mi_play_circle_outline > .pco-ring,
+    svg.mi_play_circle_outline:hover .pco-ring > .pco-ring {
+      animation: mi-pco-pulse 0.8s cubic-bezier(.33,0,.32,1) 1;
+    }
+    svg.mi_play_circle_outline > .pco-glyph,
+    svg.mi_play_circle_outline:hover .pco-glyph > .pco-glyph {
+      animation: mi-pco-play 0.8s cubic-bezier(.38,0,.26,1) 1;
+    }
+    svg.mi_play_circle_outline:hover > .pco-ring,
+    svg.mi_play_circle_outline:hover > .pco-glyph {
+      transform: none !important;
+    }
+    @keyframes mi-pco-play {
+      0%, 100% { transform: translateX(0) scale(1); }
+      17% { transform: translateX(-1.06px) scale(.74,.95); }
+      34% { transform: translateX(1.55px) scale(1.19,.89); }
+      42% { transform: translateX(1.87px) scale(.94,1.08); }
+      56% { transform: translateX(-.6px) scale(.93,1.02); }
+      70% { transform: translateX(.29px) scale(1.04,.98); }
+      84% { transform: translateX(-.1px) scale(.985,1.01); }
+    }
+    @keyframes mi-pco-pulse {
+      0%, 5%, 100% { transform: translateX(0) scale(1); }
+      21% { transform: translateX(-.24px) scale(.92,.87); }
+      42% { transform: translateX(.32px) scale(1.075,.955); }
+      58% { transform: translateX(-.15px) scale(.956,1.054); }
+      73% { transform: translateX(.08px) scale(1.032,.981); }
+      87% { transform: translateX(-.03px) scale(.99,1.009); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_play_circle_outline .pco-ring,
+      svg.mi_play_circle_outline .pco-glyph {
+        animation: none !important;
+      }
+    }
+  </style>
+  <g class="pco-ring">
+    <g class="pco-ring">
+      <circle cx="12" cy="12" r="8.85" fill="none" stroke="#339CFF" stroke-width="2.7"/>
+    </g>
+  </g>
+  <g class="pco-glyph">
+    <g class="pco-glyph">
+      <path fill="#0668F5" d="M9 9.02C9 7.86 9.88 7.45 10.88 8.02L15.78 10.87C16.84 11.49 16.84 12.51 15.78 13.13L10.88 15.98C9.88 16.55 9 16.14 9 14.98Z"/>
+    </g>
+  </g>
+</svg>
