@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_disabled_by_default" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_disabled_by_default .dbd-button {
+      --dbd-motion: dbd-press;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_disabled_by_default .dbd-face {
+      --dbd-motion: dbd-travel;
+      transform-origin: 12px 21px;
+    }
+    svg.mi_disabled_by_default .dbd-down {
+      --dbd-motion: dbd-first;
+      transform-origin: 12px 11.75px;
+    }
+    svg.mi_disabled_by_default .dbd-up {
+      --dbd-motion: dbd-second;
+      transform-origin: 12px 11.75px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_disabled_by_default .dbd-load,
+      svg.mi_disabled_by_default:hover .dbd-replay {
+        animation: var(--dbd-motion) .8s cubic-bezier(.36, 0, .23, 1) 1;
+      }
+    }
+    @keyframes dbd-press {
+      0%, 100% { transform: none }
+      18% { transform: translateY(-.1px) scale(.99, 1.018) }
+      41% { transform: translateY(.6px) scale(.93, .84) }
+      58% { transform: translateY(-.1px) scale(1.045, 1.038) }
+      74% { transform: translateY(.08px) scale(1.01, .979) }
+      87% { transform: scale(.997, 1.005) }
+    }
+    @keyframes dbd-travel {
+      0%, 100% { transform: none }
+      21% { transform: translateY(-.13px) }
+      39% { transform: translateY(.66px) scaleY(.968) }
+      56% { transform: translateY(-.23px) }
+      72% { transform: translateY(.13px) }
+      86% { transform: translateY(-.04px) }
+    }
+    @keyframes dbd-first {
+      0% { transform: translateY(-2.25px) rotate(-45deg) scale(.75) }
+      10% { transform: translateY(-2.52px) rotate(-48deg) scale(.72) }
+      32% { transform: translateY(.16px) rotate(6deg) scale(1.04) }
+      44% { transform: translateY(.02px) rotate(-2.8deg) scale(.95) }
+      61% { transform: rotate(1.8deg) scale(1.03) }
+      78% { transform: rotate(-.65deg) scale(.989) }
+      100% { transform: none }
+    }
+    @keyframes dbd-second {
+      0%, 10% { transform: translateY(2.25px) rotate(45deg) scale(.75) }
+      18% { transform: translateY(2.48px) rotate(48deg) scale(.72) }
+      40% { transform: translateY(-.12px) rotate(-7.5deg) scale(1.055) }
+      51% { transform: translateY(.08px) rotate(3.6deg) scale(.96) }
+      66% { transform: rotate(-2deg) scale(1.027) }
+      82% { transform: rotate(.7deg) scale(.993) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="dbd-button dbd-load">
+    <g class="dbd-button dbd-replay">
+      <path fill="#EB2455" d="M2.25 16H21.75V18.45A3.3 3.3 0 0 1 18.45 21.75H5.55A3.3 3.3 0 0 1 2.25 18.45Z"/>
+      <g class="dbd-face dbd-load">
+        <g class="dbd-face dbd-replay">
+          <rect x="2.25" y="2.25" width="19.5" height="18.75" rx="3.3" fill="#FF4769"/>
+          <g fill="none" stroke="white" stroke-width="2.8" stroke-linecap="round">
+            <g class="dbd-down dbd-load">
+              <g class="dbd-down dbd-replay">
+                <path d="M7.9 7.65 16.1 15.85"/>
+              </g>
+            </g>
+            <g class="dbd-up dbd-load">
+              <g class="dbd-up dbd-replay">
+                <path d="M7.9 15.85 16.1 7.65"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
