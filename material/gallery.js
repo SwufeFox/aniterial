@@ -121,6 +121,7 @@ const gallery = {
   "mi_build": [1, "build"],
   "mi_cached": [1, "cached"],
   "mi_cake": [3, "cake"],
+  "mi_camera": [4, "camera"],
   "mi_chat": [3, "chat"],
   "mi_chevron_left": [1, "chevron_left"],
   "mi_chevron_right": [1, "chevron_right"],
