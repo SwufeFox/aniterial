@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_file_copy" role="img" aria-label="File copy">
+  <style>
+    svg.mi_file_copy .original {
+      --motion: mi_file_copy_original;
+      transform-origin: 9.8px 10.1px;
+    }
+    svg.mi_file_copy .duplicate {
+      --motion: mi_file_copy_duplicate;
+      transform-origin: 14.1px 13.9px;
+    }
+    svg.mi_file_copy .corner {
+      --motion: mi_file_copy_corner;
+      transform-origin: 18.95px 8.6px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_file_copy .enter,
+      svg.mi_file_copy:hover .repeat {
+        transform-box: view-box;
+        animation: var(--motion) 800ms cubic-bezier(.32, 0, .24, 1) 1;
+      }
+      svg.mi_file_copy:hover .enter {
+        transform: none !important;
+      }
+    }
+    @keyframes mi_file_copy_original {
+      0%, 90%, 100% { transform: none }
+      19% { transform: translate(1.6px, 1.8px) rotate(2deg) scale(1.08, .87) }
+      42% { transform: translate(-.55px, -.4px) rotate(-5deg) scale(.95, 1.02) }
+      61% { transform: translate(.28px, .26px) rotate(1.7deg) scale(1.035, .964) }
+      76% { transform: translate(-.1px, -.12px) rotate(-.6deg) scale(.99, 1.012) }
+    }
+    @keyframes mi_file_copy_duplicate {
+      0%, 6%, 100% { transform: none }
+      25% { transform: translate(-2.45px, -1.95px) rotate(2deg) scale(1.055, .89) }
+      39% { transform: translate(-.88px, -.95px) rotate(3.4deg) scale(.93, 1.065) }
+      53% { transform: translate(.48px, .52px) rotate(5deg) scale(1.012, .955) }
+      70% { transform: translate(-.38px, -.35px) rotate(-2.2deg) scale(.973, 1.035) }
+      85% { transform: translate(.14px, .1px) rotate(.8deg) scale(1.014, .99) }
+    }
+    @keyframes mi_file_copy_corner {
+      0%, 15%, 100% { transform: rotate(45deg) scaleY(1) rotate(-45deg) }
+      36% { transform: rotate(45deg) scaleY(.11) rotate(-45deg) }
+      62% { transform: rotate(45deg) scaleY(1.18) rotate(-45deg) }
+      78% { transform: rotate(45deg) scaleY(.88) rotate(-45deg) }
+      91% { transform: rotate(45deg) scaleY(1.035) rotate(-45deg) }
+    }
+  </style>
+  <g class="original enter">
+    <g class="original repeat">
+      <rect x="1.9" y="1.65" width="15.8" height="16.9" rx="4.5" fill="#805AF2"/>
+    </g>
+  </g>
+  <g class="duplicate enter">
+    <g class="duplicate repeat">
+      <path fill="#A18BFF" d="M10.4 5.45H15.8C16.42 5.45 16.97 5.7 17.41 6.14L21.41 10.14C21.85 10.58 22.1 11.13 22.1 11.75V18.1C22.1 20.7 20.45 22.35 17.85 22.35H10.4C7.8 22.35 6.15 20.7 6.15 18.1V9.7C6.15 7.1 7.8 5.45 10.4 5.45Z"/>
+      <g class="corner enter">
+        <g class="corner repeat">
+          <path fill="#E6DDFF" d="M15.8 5.45C16.42 5.45 16.97 5.7 17.41 6.14L21.41 10.14C21.85 10.58 22.1 11.13 22.1 11.75H17.65C16.48 11.75 15.8 11.07 15.8 9.9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

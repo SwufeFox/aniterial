@@ -218,5 +218,6 @@ const gallery = {
   "mi_folder_delete": [2, "folder_delete"],
   "mi_drive_file_move": [2, "drive_file_move"],
   "mi_file_download": [2, "file_download"],
-  "mi_file_upload": [2, "file_upload"]
+  "mi_file_upload": [2, "file_upload"],
+  "mi_file_copy": [2, "file_copy"]
 }
