@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_numbers" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_numbers_left {
+      transform-origin: 8.4px 12px;
+      --pull: translate(-1.45px,2.15px) scale(1.08,.84);
+      --snap: translate(.32px,-.46px) scale(.96,1.03);
+      --echo: translate(-.14px,.19px) scale(1.02,.98);
+    }
+    .mi_numbers_right {
+      transform-origin: 15.6px 12px;
+      --pull: translate(1.45px,-2.15px) scale(1.08,.84);
+      --snap: translate(-.32px,.46px) scale(.96,1.03);
+      --echo: translate(.14px,-.19px) scale(1.02,.98);
+      --lag: 35ms;
+    }
+    .mi_numbers_top {
+      transform-origin: 12.875px 8.5px;
+      --pull: translate(-2.45px,-.7px) scale(.97,1.1);
+      --snap: translate(.55px,.23px) scale(1.025,.95);
+      --echo: translate(-.24px,-.08px) scale(.985,1.02);
+      --lag: 75ms;
+    }
+    .mi_numbers_bottom {
+      transform-origin: 11.125px 15.5px;
+      --pull: translate(2.45px,.7px) scale(.97,1.1);
+      --snap: translate(-.55px,-.23px) scale(1.025,.95);
+      --echo: translate(.24px,.08px) scale(.985,1.02);
+      --lag: 110ms;
+    }
+    .mi_numbers_joints {
+      --pull: scale(0);
+      --snap: scale(1.06);
+      --echo: scale(.92);
+      --lag: 45ms;
+    }
+    @keyframes mi_numbers_lock {
+      0%,100% { transform: none }
+      26% { transform: var(--pull) }
+      52% { transform: var(--snap) }
+      72% { transform: var(--echo) }
+    }
+    @keyframes mi_numbers_relock {
+      0%,100% { transform: none }
+      26% { transform: var(--pull) }
+      52% { transform: var(--snap) }
+      72% { transform: var(--echo) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_numbers_part {
+        animation: mi_numbers_lock calc(800ms - var(--lag,0ms)) cubic-bezier(.42,0,.26,1) var(--lag,0ms);
+      }
+      svg.mi_numbers:hover .mi_numbers_part { animation-name: mi_numbers_relock }
+    }
+  </style>
+  <g fill="none" stroke="#FFC544" stroke-linecap="round" stroke-width="3.4">
+    <g class="mi_numbers_part mi_numbers_left"><path d="M10.525 3.5 6.275 20.5"/></g>
+    <g class="mi_numbers_part mi_numbers_right"><path d="M17.725 3.5 13.475 20.5"/></g>
+    <g class="mi_numbers_part mi_numbers_top"><path d="M5.25 8.5H20.5"/></g>
+    <g class="mi_numbers_part mi_numbers_bottom"><path d="M3.5 15.5H18.75"/></g>
+  </g>
+  <g class="mi_numbers_joints" fill="#FF982C">
+    <path class="mi_numbers_part" style="transform-origin:9.275px 8.5px" d="M7.95 6.8h3.5l-.85 3.4H7.1Z"/>
+    <path class="mi_numbers_part" style="transform-origin:16.475px 8.5px" d="M15.15 6.8h3.5l-.85 3.4h-3.5Z"/>
+    <path class="mi_numbers_part" style="transform-origin:7.525px 15.5px" d="M6.2 13.8h3.5l-.85 3.4h-3.5Z"/>
+    <path class="mi_numbers_part" style="transform-origin:14.725px 15.5px" d="M13.4 13.8h3.5l-.85 3.4h-3.5Z"/>
+  </g>
+</svg>
