@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_alt_1_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_signal_cellular_alt_1_bar .level,
+    .mi_signal_cellular_alt_1_bar .replay { transform-origin: 6px 21px }
+    .mi_signal_cellular_alt_1_bar .pulse,
+    .mi_signal_cellular_alt_1_bar .echo { transform-origin: 6px 15.4px; opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_signal_cellular_alt_1_bar .level,
+      svg.mi_signal_cellular_alt_1_bar:hover .replay {
+        animation: mi_signal_cellular_alt_1_bar_rise .8s ease-in-out;
+      }
+      .mi_signal_cellular_alt_1_bar .pulse,
+      svg.mi_signal_cellular_alt_1_bar:hover .echo {
+        animation: mi_signal_cellular_alt_1_bar_pulse .8s ease-in-out;
+      }
+    }
+    @keyframes mi_signal_cellular_alt_1_bar_rise {
+      0%, 100% { transform: scale(1) }
+      14% { transform: scale(1.14,.44) }
+      37% { transform: scale(.89,1.29) }
+      54% { transform: scale(1.075,.86) }
+      70% { transform: scale(.97,1.065) }
+      85% { transform: scale(1.01,.98) }
+    }
+    @keyframes mi_signal_cellular_alt_1_bar_pulse {
+      0%, 19% { opacity: 0; transform: translateY(4.55px) scale(.68,.48) }
+      36% { opacity: 1; transform: translateY(3.1px) scale(1.18,.8) }
+      65% { opacity: 1; transform: translateY(.04px) scale(1) }
+      78% { opacity: .6; transform: translateY(.26px) scale(.9,.76) }
+      92%, 100% { opacity: 0; transform: translateY(-.18px) scale(.48,.4) }
+    }
+  </style>
+  <defs>
+    <path id="mi_signal_cellular_alt_1_bar_crest" fill="#FFA063" d="M4.8 15.49C5.32 14.57 6.68 14.57 7.2 15.49Q7.29 15.65 7.12 15.74Q6 16.27 4.88 15.74Q4.71 15.65 4.8 15.49Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="level">
+    <g class="replay">
+      <rect x="4.2" y="14.5" width="3.6" height="6.5" rx="1.8" fill="#FF602D"/>
+      <g class="pulse"><use href="#mi_signal_cellular_alt_1_bar_crest"/></g>
+      <g class="echo"><use href="#mi_signal_cellular_alt_1_bar_crest"/></g>
+    </g>
+  </g>
+</svg>
