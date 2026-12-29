@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_comfy_alt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_view_comfy_alt_rebound {
+      0%,100% { transform: none }
+      19% { transform: translateY(.42px) scale(1.024,.913) }
+      43% { transform: translateY(-.36px) scale(1.044,1.057) }
+      64% { transform: translateY(.13px) scale(.987,.978) }
+      82% { transform: scale(1.006,1.009) }
+    }
+    @keyframes mi_view_comfy_alt_spread {
+      0%,100% { transform: none }
+      22% { transform: translate(var(--dx),var(--dy)) scale(.8) }
+      49% { transform: translate(calc(var(--dx) * -.78),calc(var(--dy) * -.61)) scale(1.08) }
+      70% { transform: translate(calc(var(--dx) * .18),calc(var(--dy) * .18)) scale(.96) }
+      86% { transform: translate(calc(var(--dx) * -.06),calc(var(--dy) * -.06)) scale(1.018) }
+    }
+    .mi_view_comfy_alt_panel,
+    svg.mi_view_comfy_alt:hover .mi_view_comfy_alt_panel > g {
+      transform-origin: 12px 12px;
+      animation: mi_view_comfy_alt_rebound .8s ease-in-out;
+    }
+    .mi_view_comfy_alt_cell,
+    svg.mi_view_comfy_alt:hover .mi_view_comfy_alt_cell > g {
+      transform-origin: var(--center);
+      animation: mi_view_comfy_alt_spread calc(.8s - var(--lag)) ease-in-out var(--lag);
+    }
+    svg.mi_view_comfy_alt:hover .mi_view_comfy_alt_panel,
+    svg.mi_view_comfy_alt:hover .mi_view_comfy_alt_cell { animation-duration: 0s }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_view_comfy_alt g { animation: none !important }
+    }
+  </style>
+  <g class="mi_view_comfy_alt_panel">
+    <g>
+      <path fill="#FF8700" d="M1.7 17.25H22.3V18A2.3 2.3 0 0 1 20 20.3H4A2.3 2.3 0 0 1 1.7 18Z"/>
+      <rect x="1.7" y="3.7" width="20.6" height="15.9" rx="2.3" fill="#FFC544"/>
+      <g fill="#FFF">
+        <g class="mi_view_comfy_alt_cell" style="--center:8.9px 8.8px;--dx:1.15px;--dy:1.15px;--lag:0ms">
+          <g><rect x="6.9" y="6.8" width="4" height="4" rx=".78"/></g>
+        </g>
+        <g class="mi_view_comfy_alt_cell" style="--center:15.1px 8.8px;--dx:-1.15px;--dy:1.15px;--lag:40ms">
+          <g><rect x="13.1" y="6.8" width="4" height="4" rx=".78"/></g>
+        </g>
+        <g class="mi_view_comfy_alt_cell" style="--center:8.9px 15px;--dx:1.15px;--dy:-1.15px;--lag:40ms">
+          <g><rect x="6.9" y="13" width="4" height="4" rx=".78"/></g>
+        </g>
+        <g class="mi_view_comfy_alt_cell" style="--center:15.1px 15px;--dx:-1.15px;--dy:-1.15px;--lag:80ms">
+          <g><rect x="13.1" y="13" width="4" height="4" rx=".78"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
