@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_router" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    @keyframes mi_router_boot {
+      0%,73%,100% { transform:scale(1) }
+      15% { transform:scale(1.05,.81) }
+      32% { transform:scale(.953,1.105) }
+      47% { transform:scale(1.023,.955) }
+      60% { transform:scale(.992,1.018) }
+    }
+    @keyframes mi_router_mast {
+      0%,71%,100% { transform:rotate(0deg) scaleY(1) }
+      19% { transform:rotate(8deg) scaleY(.78) }
+      36% { transform:rotate(-6deg) scaleY(1.085) }
+      48% { transform:rotate(3deg) scaleY(.96) }
+      59% { transform:rotate(-1deg) scaleY(1.02) }
+    }
+    @keyframes mi_router_led {
+      0% { opacity:.29; transform:scale(.75) }
+      43% { opacity:1; transform:scale(1.27) }
+      73% { transform:scale(.92) }
+      100% { opacity:1; transform:scale(1) }
+    }
+    @keyframes mi_router_far {
+      0% { opacity:1; transform:scale(1) }
+      14% { opacity:0; transform:scale(1.06) }
+      40% { opacity:0; transform:scale(.18) }
+      63% { opacity:1 }
+      78% { transform:scale(1.072) }
+      90% { transform:scale(.973) }
+      100% { opacity:1; transform:scale(1) }
+    }
+    @keyframes mi_router_near {
+      0% { opacity:1; transform:scale(1) }
+      12% { opacity:0; transform:scale(1.12) }
+      56% { opacity:0; transform:scale(.25) }
+      78% { opacity:1; transform:scale(1.1) }
+      88% { transform:scale(.96) }
+      100% { opacity:1; transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_router .start, svg.mi_router:hover .replay {
+        transform-origin:var(--mi_router_pivot);
+        animation:var(--mi_router_motion) ease-in-out backwards;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="start" style="--mi_router_pivot:12px 21px;--mi_router_motion:mi_router_boot .8s">
+    <g class="replay">
+      <g class="start" style="--mi_router_pivot:16.5px 12.5px;--mi_router_motion:mi_router_mast .8s">
+        <g class="replay">
+          <rect x="15.35" y="8.6" width="2.3" height="5.9" rx="1.15" fill="#0961E8"/>
+        </g>
+      </g>
+      <path fill="#0961E8" d="M1.75 16.3h20.5v1.8a2.9 2.9 0 0 1-2.9 2.9H4.65a2.9 2.9 0 0 1-2.9-2.9Z"/>
+      <rect x="1.75" y="12.5" width="20.5" height="7" rx="2.85"/>
+      <g fill="#FFF">
+        <g class="start" style="--mi_router_pivot:5.5px 16px;--mi_router_motion:mi_router_led .33s .09s">
+          <g class="replay"><rect x="4.3" y="14.8" width="2.4" height="2.4" rx=".7"/></g>
+        </g>
+        <g class="start" style="--mi_router_pivot:9.25px 16px;--mi_router_motion:mi_router_led .33s .18s">
+          <g class="replay"><rect x="8.05" y="14.8" width="2.4" height="2.4" rx=".7"/></g>
+        </g>
+        <g class="start" style="--mi_router_pivot:13px 16px;--mi_router_motion:mi_router_led .33s .27s">
+          <g class="replay"><rect x="11.8" y="14.8" width="2.4" height="2.4" rx=".7"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g stroke="#339CFF" fill="none" stroke-width="1.85" stroke-linecap="round" style="--mi_router_pivot:16.5px 8.6px">
+    <g class="start" style="--mi_router_motion:mi_router_far .8s">
+      <g class="replay"><path d="M11.75 4.8a6.95 6.95 0 0 1 9.5 0"/></g>
+    </g>
+    <g class="start" style="--mi_router_motion:mi_router_near .8s">
+      <g class="replay"><path d="M13.9 7a3.82 3.82 0 0 1 5.2 0"/></g>
+    </g>
+  </g>
+</svg>
