@@ -373,5 +373,6 @@ const gallery = {
   "mi_voice_over_off": [3, "voice_over_off"],
   "mi_voicemail": [3, "voicemail"],
   "mi_ring_volume": [3, "ring_volume"],
-  "mi_speaker_notes": [3, "speaker_notes"]
+  "mi_speaker_notes": [3, "speaker_notes"],
+  "mi_speaker_notes_off": [3, "speaker_notes_off"]
 }
