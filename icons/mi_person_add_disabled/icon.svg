@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_person_add_disabled" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91" stroke-linecap="round">
+  <style>
+    svg.mi_person_add_disabled .add { --move:mi_person_add_disabled_add; --pivot:5.25px 12.15px }
+    svg.mi_person_add_disabled .head { --move:mi_person_add_disabled_duck; --pivot:15px 7.25px }
+    svg.mi_person_add_disabled .body { --move:mi_person_add_disabled_shrug; --pivot:14.9px 20.75px }
+    svg.mi_person_add_disabled .bar { --move:mi_person_add_disabled_cancel; --pivot:3.15px 2.85px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_person_add_disabled .part,
+      svg.mi_person_add_disabled:hover .part > g {
+        transform-origin:var(--pivot);
+        animation:var(--move) .8s cubic-bezier(.35,0,.23,1) both;
+      }
+      svg.mi_person_add_disabled:hover .part { transform:none !important }
+    }
+    @keyframes mi_person_add_disabled_add {
+      0% { transform:scale(.68) rotate(-22deg) }
+      21% { transform:translate(.35px,-.55px) scale(1.12) rotate(6deg) }
+      43% { transform:translate(-.55px,.65px) scale(.78,.86) rotate(-17deg) }
+      64% { transform:translate(.1px,-.2px) scale(1.045) rotate(4deg) }
+      82% { transform:scale(.98) rotate(-1.5deg) }
+      100% { transform:none }
+    }
+    @keyframes mi_person_add_disabled_cancel {
+      0%,17% { transform:scale(0) }
+      53% { transform:scale(1.036) }
+      67% { transform:scale(.969) }
+      82% { transform:scale(1.009) }
+      100% { transform:none }
+    }
+    @keyframes mi_person_add_disabled_duck {
+      0% { transform:none }
+      22% { transform:translateY(-.55px) scale(.96,1.07) }
+      46% { transform:translate(.8px,1.75px) scale(1.12,.78) }
+      68% { transform:translate(-.15px,-.46px) scale(.94,1.075) }
+      84% { transform:translateY(.23px) scale(1.03,.97) }
+      100% { transform:none }
+    }
+    @keyframes mi_person_add_disabled_shrug {
+      0%,29% { transform:none }
+      53% { transform:translateX(.18px) scale(1.08,.76) }
+      73% { transform:scale(.96,1.07) }
+      88% { transform:scale(1.015,.97) }
+      100% { transform:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_person_add_disabled_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="part bar"><g><path d="M3.15 2.85 21.2 20.9" stroke="black" stroke-width="3.8"/></g></g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_person_add_disabled_gap)">
+    <g class="part add"><g>
+      <path d="M2.65 12.15h5.2M5.25 9.55v5.2" stroke="#22CA91" stroke-width="2.45"/>
+    </g></g>
+    <g class="part head"><g>
+      <circle cx="15" cy="7.25" r="4.45"/>
+    </g></g>
+    <g class="part body"><g>
+      <path d="M7.35 18c0-3.16 3.6-5.2 7.55-5.2s7.55 2.04 7.55 5.2c0 1.93-.93 2.75-2.8 2.75h-9.5c-1.87 0-2.8-.82-2.8-2.75Z"/>
+      <path fill="#008F70" d="M7.35 18c2.34 2.22 12.76 2.22 15.1 0 0 1.93-.93 2.75-2.8 2.75h-9.5c-1.87 0-2.8-.82-2.8-2.75Z"/>
+    </g></g>
+  </g>
+  <g class="part bar"><g>
+    <path d="M3.15 2.85 21.2 20.9" stroke="#008F70" stroke-width="2.25"/>
+  </g></g>
+</svg>
