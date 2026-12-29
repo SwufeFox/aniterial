@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_1x_mobiledata" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_1x_mobiledata_spring {
+      0% { transform: translateY(1px) scale(.98,.7) }
+      10% { transform: scale(1.14,.56) }
+      28% { transform: translateY(-.7px) scale(.92,1.11) }
+      43% { transform: scale(1.08,.88) }
+      56% { transform: scale(.97,1.05) }
+      71%,100% { transform: none }
+    }
+    @keyframes mi_1x_mobiledata_down {
+      0%,17% { stroke-dashoffset: 12; opacity: 0 }
+      23% { opacity: 1 }
+      47%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_1x_mobiledata_up {
+      0%,40% { stroke-dashoffset: 12; opacity: 0 }
+      46% { opacity: 1 }
+      68%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_1x_mobiledata_bounce {
+      0%,53% { transform: none }
+      68% { transform: scale(1.11,.9) }
+      82% { transform: scale(.96,1.06) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_1x_mobiledata .one, svg.mi_1x_mobiledata:hover .one > path {
+        transform-origin: 7.9px 15px;
+        animation: mi_1x_mobiledata_spring .8s ease-in-out;
+      }
+      svg.mi_1x_mobiledata .cross, svg.mi_1x_mobiledata:hover .cross > g {
+        transform-origin: 15.85px 10px;
+        animation: mi_1x_mobiledata_bounce .8s ease-in-out;
+      }
+      svg.mi_1x_mobiledata .down, svg.mi_1x_mobiledata:hover .down > path {
+        animation: mi_1x_mobiledata_down .8s ease-in-out;
+      }
+      svg.mi_1x_mobiledata .up, svg.mi_1x_mobiledata:hover .up > path {
+        animation: mi_1x_mobiledata_up .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g class="one" stroke="#FF602D">
+      <path d="M4.65 6.15H7.9V13.85"/>
+    </g>
+    <g class="cross" stroke="#E4420D" stroke-dasharray="12 16">
+      <g>
+        <g class="down"><path d="M12.65 6.15 19.35 13.85"/></g>
+        <g class="up"><path d="M19.05 6.15 12.35 13.85"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
