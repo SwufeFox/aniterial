@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wifi_lock" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_wifi_lock .signal { transform-origin: 12px 20.6px; --move: mi_wifi_lock_fan }
+    svg.mi_wifi_lock .padlock { transform-origin: 18.55px 18px; --move: mi_wifi_lock_rise }
+    svg.mi_wifi_lock .shackle { transform-origin: 16.8px 15.45px; --move: mi_wifi_lock_snap }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wifi_lock .intro, svg.mi_wifi_lock:hover .replay {
+        animation: var(--move) .8s cubic-bezier(.32,0,.25,1) both;
+      }
+    }
+    @keyframes mi_wifi_lock_fan {
+      0% { transform: rotate(-6deg) scale(.32,.46) }
+      14% { transform: rotate(-2deg) scale(.57,.93) }
+      29% { transform: scale(1.034,1.07) }
+      42% { transform: scale(.965,.972) }
+      54% { transform: scale(1.01,1.015) }
+      65%,100% { transform: none }
+      73% { transform: scale(.979,.967) }
+      85% { transform: scale(1.008,1.012) }
+    }
+    @keyframes mi_wifi_lock_rise {
+      0%,18% { opacity: 0; transform: translateY(2.55px) scale(.54,.49) }
+      37% { opacity: 1; transform: translateY(1.28px) scale(.85,.86) }
+      49% { transform: translateY(.42px) scale(1,.95) }
+      59% { transform: translateY(.65px) scale(.98,.97) }
+      66%,100% { transform: none }
+      72% { transform: translateY(.42px) scale(1.08,.87) }
+      81% { transform: translateY(-.18px) scale(.96,1.055) }
+      90% { transform: translateY(.07px) scale(1.018,.98) }
+    }
+    @keyframes mi_wifi_lock_snap {
+      0%,42% { transform: translateY(-.85px) rotate(-10deg) }
+      57% { transform: translateY(-1.12px) rotate(-14deg); animation-timing-function: ease-in }
+      68% { transform: translateY(.4px) }
+      76% { transform: translateY(-.16px) }
+      85% { transform: translateY(.07px) }
+      95%,100% { transform: none }
+    }
+  </style>
+  <g class="signal intro" fill="#FF4769">
+    <g class="signal replay">
+      <path d="M1.98 7.26C4.69 4.66 8.17 3.25 12 3.25S19.31 4.66 22.02 7.26C22.64 7.85 22.66 8.79 22.06 9.39L20.88 10.57Q20.58 10.87 20.17 10.72C19.63 10.51 19.1 10.4 18.55 10.4C15.66 10.4 13.6 12.61 13.6 15.47V19.03C13.6 20.45 11.91 21.16 10.9 20.15L1.94 9.39C1.34 8.79 1.36 7.85 1.98 7.26Z"/>
+    </g>
+  </g>
+  <g class="padlock intro" fill="#DC164A">
+    <g class="padlock replay">
+      <g class="shackle intro">
+        <g class="shackle replay">
+          <path d="M16.8 17.6V14.45a1.75 1.75 0 0 1 3.5 0v.82" fill="none" stroke="#DC164A" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+      </g>
+      <rect x="15.1" y="15.45" width="6.9" height="5.2" rx="1.42"/>
+    </g>
+  </g>
+</svg>
