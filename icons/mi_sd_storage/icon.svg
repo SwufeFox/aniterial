@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_sd_storage" role="img" aria-label="SD storage">
+  <style>
+    svg.mi_sd_storage {
+      --seat: mi_sd_storage_seat;
+      --rim: mi_sd_storage_rim;
+      --read: mi_sd_storage_read;
+    }
+    svg.mi_sd_storage:hover {
+      --seat: mi_sd_storage_reseat;
+      --rim: mi_sd_storage_rerim;
+      --read: mi_sd_storage_reread;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_sd_storage .card {
+        transform-origin: 12px 12px;
+        animation: var(--seat) .8s ease-in-out;
+      }
+      svg.mi_sd_storage .lip {
+        transform-origin: 12px 19px;
+        animation: var(--rim) .8s ease-in-out;
+      }
+      svg.mi_sd_storage .pin {
+        transform-origin: var(--x) 6px;
+        animation: var(--read) .64s ease-in-out var(--lag);
+      }
+    }
+    @keyframes mi_sd_storage_seat {
+      0%, 100% { transform: none }
+      16% { transform: translateY(1.9px) scale(1.04,.92) }
+      30% { transform: translateY(-.45px) scale(.95,1.07) }
+      39% { transform: translateY(-2.25px) scale(1.08,.89) }
+      56% { transform: translateY(.52px) scale(.97,1.03) }
+      71% { transform: translateY(-.32px) scale(1.02,.98) }
+      86% { transform: translateY(.12px) scale(.995,1.005) }
+    }
+    @keyframes mi_sd_storage_reseat {
+      0%, 100% { transform: none }
+      16% { transform: translateY(1.9px) scale(1.04,.92) }
+      30% { transform: translateY(-.45px) scale(.95,1.07) }
+      39% { transform: translateY(-2.25px) scale(1.08,.89) }
+      56% { transform: translateY(.52px) scale(.97,1.03) }
+      71% { transform: translateY(-.32px) scale(1.02,.98) }
+      86% { transform: translateY(.12px) scale(.995,1.005) }
+    }
+    @keyframes mi_sd_storage_rim {
+      0%, 100% { transform: none }
+      16%, 43% { transform: scaleY(.82) }
+      31%, 58% { transform: scaleY(1.13) }
+      74% { transform: scaleY(.96) }
+    }
+    @keyframes mi_sd_storage_rerim {
+      0%, 100% { transform: none }
+      16%, 43% { transform: scaleY(.82) }
+      31%, 58% { transform: scaleY(1.13) }
+      74% { transform: scaleY(.96) }
+    }
+    @keyframes mi_sd_storage_read {
+      0%, 36%, 100% { transform: none }
+      47% { transform: translateY(-.48px) scale(1.12,.62) }
+      61% { transform: translateY(1.16px) scale(.94,1.65) }
+      76% { transform: translateY(-.42px) scale(1.05,.86) }
+      89% { transform: translateY(.18px) scaleY(1.07) }
+    }
+    @keyframes mi_sd_storage_reread {
+      0%, 36%, 100% { transform: none }
+      47% { transform: translateY(-.48px) scale(1.12,.62) }
+      61% { transform: translateY(1.16px) scale(.94,1.65) }
+      76% { transform: translateY(-.42px) scale(1.05,.86) }
+      89% { transform: translateY(.18px) scaleY(1.07) }
+    }
+  </style>
+  <g class="card">
+    <g class="lip" fill="#7134EB">
+      <path d="M4 18h16v1.7a2.3 2.3 0 0 1-2.3 2.3H6.3A2.3 2.3 0 0 1 4 19.7Z"/>
+    </g>
+    <path fill="#977AFF" d="M10.85 2h6.85A2.3 2.3 0 0 1 20 4.3V19c0 1.1-.9 1.9-2 1.9H6c-1.1 0-2-.8-2-1.9V8.85c0-.64.25-1.25.7-1.7L9.15 2.7c.45-.45 1.06-.7 1.7-.7Z"/>
+    <g fill="#FFF">
+      <g class="pin" style="--x:11px;--lag:0s"><rect x="10" y="4" width="2" height="4" rx="1"/></g>
+      <g class="pin" style="--x:14px;--lag:.08s"><rect x="13" y="4" width="2" height="4" rx="1"/></g>
+      <g class="pin" style="--x:17px;--lag:.16s"><rect x="16" y="4" width="2" height="4" rx="1"/></g>
+    </g>
+  </g>
+</svg>
