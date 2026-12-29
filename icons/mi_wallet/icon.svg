@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wallet" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_wallet_flex {
+      0%,100% { transform:scale(1) }
+      15% { transform:scale(1.045,.93) }
+      34% { transform:scale(.978,1.028) }
+      53% { transform:scale(1.01,.986) }
+      68% { transform:scale(1.04,.935) }
+      83% { transform:scale(.986,1.02) }
+      93% { transform:scale(1.005,.993) }
+    }
+    @keyframes mi_wallet_slide {
+      0%,100% { transform:translate(0,0) rotate(0deg) }
+      13% { transform:translate(0,.65px) rotate(2deg) }
+      40% { transform:translate(-.3px,-5.1px) rotate(-6deg) }
+      49% { transform:translate(-.12px,-4.8px) rotate(-3deg) }
+      67% { transform:translate(.08px,.8px) rotate(2deg) }
+      81% { transform:translate(0,-.45px) rotate(-1deg) }
+      92% { transform:translate(0,.12px) rotate(.3deg) }
+    }
+    @keyframes mi_wallet_stretch {
+      0%,100% { transform:scaleY(1) }
+      18% { transform:scaleY(.92) }
+      32% { transform:scaleY(1.14) }
+      50% { transform:scaleY(.94) }
+      61% { transform:scaleY(1.04) }
+      73% { transform:scaleY(.86) }
+      86% { transform:scaleY(1.06) }
+      95% { transform:scaleY(.987) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_wallet_shell { --mi_wallet_motion:mi_wallet_flex; transform-origin:12px 20.4px }
+      .mi_wallet_card { --mi_wallet_motion:mi_wallet_slide; transform-origin:12px 12px }
+      .mi_wallet_sleeve { --mi_wallet_motion:mi_wallet_stretch; transform-origin:12px 20.4px }
+      .mi_wallet_start { transform-origin:inherit }
+      .mi_wallet_start, svg.mi_wallet:hover .mi_wallet_part {
+        animation:var(--mi_wallet_motion) .8s cubic-bezier(.37,0,.24,1) 1;
+      }
+      svg.mi_wallet:hover .mi_wallet_start { transform:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_wallet_inside">
+      <rect x="2.1" y="0" width="19.8" height="16"/>
+    </clipPath>
+  </defs>
+  <g class="mi_wallet_part mi_wallet_shell">
+    <g class="mi_wallet_start">
+      <path fill="#734EE8" d="M1.7 15V8.25C1.7 5.38 3.48 3.6 6.35 3.6h11.3c2.87 0 4.65 1.78 4.65 4.65V15Z"/>
+      <rect fill="#fff" x="4.6" y="5.22" width="14.8" height="1.42" rx=".71"/>
+      <g clip-path="url(#mi_wallet_inside)">
+        <g class="mi_wallet_part mi_wallet_card">
+          <g class="mi_wallet_start">
+            <rect fill="#22CA91" x="3.45" y="8.25" width="17.1" height="12.5" rx="2.25" transform="rotate(-5 12 12)"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_wallet_part mi_wallet_sleeve">
+        <g class="mi_wallet_start">
+          <path fill="#977AFF" d="M1.7 10.22 14.85 13.1c.88.19 1.54.06 2.19-.42l5.26-3.83v6.9c0 2.87-1.78 4.65-4.65 4.65H6.35c-2.87 0-4.65-1.78-4.65-4.65Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
