@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pie_chart_outlined" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF4769" stroke-width="2.15" stroke-linecap="butt">
+  <style>
+    @keyframes mi_pie_chart_outlined_squash {
+      0%,100% { transform:scale(1) }
+      14% { transform:scale(1.046,.86) }
+      32% { transform:scale(.92,1.047) }
+      51% { transform:scale(1.031,.974) }
+      66% { transform:scale(.975,1.036) }
+      78% { transform:scale(1.025,.967) }
+      90% { transform:scale(.992,1.009) }
+    }
+    @keyframes mi_pie_chart_outlined_spin {
+      0% { transform:rotate(-360deg) }
+      14% { transform:rotate(-379deg); animation-timing-function:cubic-bezier(.42,0,.19,1) }
+      66% { transform:rotate(14deg) }
+      79% { transform:rotate(-5deg) }
+      90% { transform:rotate(1.5deg) }
+      100% { transform:rotate(0) }
+    }
+    @keyframes mi_pie_chart_outlined_slice {
+      0%,8%,100% { transform:rotate(0) }
+      18% { transform:rotate(12deg) }
+      36% { transform:rotate(-42deg) }
+      57% { transform:rotate(-15deg) }
+      71% { transform:rotate(24deg) }
+      84% { transform:rotate(-9deg) }
+      94% { transform:rotate(2deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_pie_chart_outlined g {
+        transform-origin:12px 12px;
+        animation-duration:.8s;
+        animation-timing-function:ease-in-out;
+      }
+      .mi_pie_chart_outlined_body > g, svg.mi_pie_chart_outlined:hover .mi_pie_chart_outlined_body {
+        animation-name:mi_pie_chart_outlined_squash;
+      }
+      .mi_pie_chart_outlined_partition > g, svg.mi_pie_chart_outlined:hover .mi_pie_chart_outlined_partition {
+        animation-name:mi_pie_chart_outlined_spin;
+      }
+      .mi_pie_chart_outlined_radius > g, svg.mi_pie_chart_outlined:hover .mi_pie_chart_outlined_radius {
+        animation-name:mi_pie_chart_outlined_slice;
+      }
+    }
+  </style>
+  <g class="mi_pie_chart_outlined_body">
+    <g>
+      <g class="mi_pie_chart_outlined_partition">
+        <g>
+          <g class="mi_pie_chart_outlined_radius">
+            <g><path d="M12 12H21.2" stroke="#E52450"/></g>
+          </g>
+          <path d="M12 2.8V21.2"/>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="9.225"/>
+    </g>
+  </g>
+</svg>
