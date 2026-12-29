@@ -442,5 +442,6 @@ const gallery = {
   "mi_person_2": [3, "person_2"],
   "mi_person_3": [3, "person_3"],
   "mi_person_4": [3, "person_4"],
-  "mi_person_search": [3, "person_search"]
+  "mi_person_search": [3, "person_search"],
+  "mi_person_off": [3, "person_off"]
 }

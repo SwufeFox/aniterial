@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_person_off" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_person_off .head {
+      --mi_person_off_action: mi_person_off_duck;
+      transform-origin: 12px 6.65px;
+    }
+    svg.mi_person_off .body {
+      --mi_person_off_action: mi_person_off_compress;
+      transform-origin: 12px 22.2px;
+    }
+    svg.mi_person_off .bar {
+      --mi_person_off_action: mi_person_off_sweep;
+      stroke-dasharray: 30 40;
+      stroke-dashoffset: 5.5;
+      stroke-linecap: round;
+    }
+    svg.mi_person_off .again { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_person_off .play, svg.mi_person_off:hover .again {
+        animation: var(--mi_person_off_action) .8s cubic-bezier(.38,0,.24,1);
+      }
+      svg.mi_person_off:hover .play { animation-duration: 0s }
+    }
+    @keyframes mi_person_off_sweep {
+      0%, 100% { stroke-dashoffset: 5.5 }
+      20% { stroke-dashoffset: 29.8 }
+      51% { stroke-dashoffset: 4.45 }
+      66% { stroke-dashoffset: 6.4 }
+      81% { stroke-dashoffset: 5.23 }
+    }
+    @keyframes mi_person_off_duck {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.26px,-.3px) scale(.97,1.05) }
+      40% { transform: translate(1.65px,2.85px) scale(1.08,.8) }
+      63% { transform: translate(-.25px,-.46px) scale(.94,1.07) }
+      81% { transform: translate(.12px,.4px) scale(1.025,.96) }
+    }
+    @keyframes mi_person_off_compress {
+      0%, 23%, 100% { transform: none }
+      46% { transform: scale(1.1,.75) }
+      68% { transform: scale(.95,1.09) }
+      85% { transform: scale(1.02,.97) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_person_off_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="bar play" stroke="black" stroke-width="4.35">
+        <g class="again"><path d="M3.35 3.65 21.75 22.05"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_person_off_clearance)" fill="#977AFF">
+    <g class="head play">
+      <g class="again"><circle cx="12" cy="6.65" r="5.05"/></g>
+    </g>
+    <g class="body play">
+      <g class="again">
+        <path d="M12 13.1C17.15 13.1 21.5 15.54 21.5 19.14Q21.5 22.2 18.12 22.2H5.88Q2.5 22.2 2.5 19.14C2.5 15.54 6.85 13.1 12 13.1Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="bar play" stroke="#6109CB" stroke-width="2.6">
+    <g class="again"><path d="M3.35 3.65 21.75 22.05"/></g>
+  </g>
+</svg>
