@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_lightbulb_outline">
+  <style>
+    .mi_lightbulb_outline_glass, .mi_lightbulb_outline_glassReplay { transform-origin: 12px 12px }
+    .mi_lightbulb_outline_cap, .mi_lightbulb_outline_capReplay { transform-origin: 12px 21px }
+    .mi_lightbulb_outline_light, .mi_lightbulb_outline_lightReplay { opacity: 0 }
+    @keyframes mi_lightbulb_outline_wake {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(1.08,.84) }
+      42% { transform: scale(1.12,1.04) }
+      61% { transform: scale(.96,.97) }
+      78% { transform: scale(1.025,1.018) }
+    }
+    @keyframes mi_lightbulb_outline_trace {
+      0%, 9% { stroke-dashoffset: 0; opacity: 0 }
+      22% { opacity: .95 }
+      56% { opacity: .95 }
+      73%, 100% { stroke-dashoffset: -90; opacity: 0 }
+    }
+    @keyframes mi_lightbulb_outline_follow {
+      0%, 15%, 100% { transform: translateY(0) scale(1) }
+      31% { transform: translateY(.57px) scale(1.13,.78) }
+      49% { transform: translateY(-.24px) scale(.92,1.12) }
+      67% { transform: translateY(.35px) scale(1.06,.91) }
+      84% { transform: translateY(-.1px) scale(.98,1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_lightbulb_outline_glass, svg.mi_lightbulb_outline:hover .mi_lightbulb_outline_glassReplay {
+        animation: mi_lightbulb_outline_wake .8s ease-in-out;
+      }
+      .mi_lightbulb_outline_light, svg.mi_lightbulb_outline:hover .mi_lightbulb_outline_lightReplay {
+        animation: mi_lightbulb_outline_trace .8s linear;
+      }
+      .mi_lightbulb_outline_cap, svg.mi_lightbulb_outline:hover .mi_lightbulb_outline_capReplay {
+        animation: mi_lightbulb_outline_follow .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_lightbulb_outline_glassReplay">
+    <g class="mi_lightbulb_outline_glass" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#FFC544" stroke-width="2.25">
+        <path id="mi_lightbulb_outline_globe" pathLength="100" d="M12 16.85H10Q9 16.85 9 15.85V15.2C9 14.35 8.55 13.93 7.91 13.36C6.63 12.22 5.9 10.59 5.9 8.78C5.9 5.41 8.63 2.68 12 2.68C15.37 2.68 18.1 5.41 18.1 8.78C18.1 10.59 17.37 12.22 16.09 13.36C15.45 13.93 15 14.35 15 15.2V15.85Q15 16.85 14 16.85Z"/>
+      </g>
+      <g stroke="#fff" stroke-width=".85" stroke-dasharray="10 100">
+        <use href="#mi_lightbulb_outline_globe" class="mi_lightbulb_outline_light"/>
+        <use href="#mi_lightbulb_outline_globe" class="mi_lightbulb_outline_lightReplay"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_lightbulb_outline_capReplay">
+    <g class="mi_lightbulb_outline_cap">
+      <path fill="#977AFF" d="M8.95 20H15.05V20.65C15.05 21.65 14.25 22.45 13.25 22.45H10.75C9.75 22.45 8.95 21.65 8.95 20.65Z"/>
+      <rect fill="#302058" x="8.65" y="19.4" width="6.7" height="1.2" rx=".6"/>
+    </g>
+  </g>
+</svg>

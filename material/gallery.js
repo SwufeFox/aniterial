@@ -1643,5 +1643,6 @@ const gallery = {
   "mi_sensor_occupied": [7, "sensor_occupied"],
   "mi_key_off": [6, "key_off"],
   "mi_light": [7, "light"],
-  "mi_lightbulb_circle": [7, "lightbulb_circle"]
+  "mi_lightbulb_circle": [7, "lightbulb_circle"],
+  "mi_lightbulb_outline": [7, "lightbulb_outline"]
 }
