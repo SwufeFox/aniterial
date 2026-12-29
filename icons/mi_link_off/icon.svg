@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_link_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_link_off .left {
+      --motion:mi_link_off_release; --pivot:7px 12px;
+      --tug:.68px; --kick:-1.05px; --rise:.62px; --twist:-8deg; --bounce:.28px; --tilt:3deg; --echo:-1deg;
+    }
+    .mi_link_off .right {
+      --motion:mi_link_off_release; --pivot:17px 12px;
+      --tug:-.68px; --kick:1.05px; --rise:-.62px; --twist:8deg; --bounce:-.28px; --tilt:-3deg; --echo:1deg;
+    }
+    .mi_link_off .bridge { --motion:mi_link_off_split; --pivot:12px 12px }
+    .mi_link_off .slash { --motion:mi_link_off_strike; --pivot:3.6px 3.6px }
+    .mi_link_off .play, svg.mi_link_off:hover .play > g {
+      transform-origin:var(--pivot);
+      animation:var(--motion) .8s cubic-bezier(.34,0,.24,1);
+    }
+    svg.mi_link_off:hover .play { transform:none!important }
+    .mi_link_off .cut { animation:mi_link_off_cut .8s ease-in-out }
+    svg.mi_link_off:hover .cut { animation-name:mi_link_off_recut }
+    @keyframes mi_link_off_cut {
+      0%,16% { transform:translateX(var(--open)) }
+      38%,100% { transform:none }
+    }
+    @keyframes mi_link_off_recut {
+      0%,16% { transform:translateX(var(--open)) }
+      38%,100% { transform:none }
+    }
+    @keyframes mi_link_off_release {
+      0%,100% { transform:none }
+      22% { transform:translateX(var(--tug)) scale(.96,1.06) }
+      42% { transform:translate(var(--kick),var(--rise)) rotate(var(--twist)) scale(.89,1.09) }
+      61% { transform:translateX(var(--bounce)) rotate(var(--tilt)) scale(1.035,.95) }
+      80% { transform:rotate(var(--echo)) scale(.986,1.02) }
+    }
+    @keyframes mi_link_off_split {
+      0%,29%,100% { transform:none }
+      48% { transform:translateX(var(--kick)) scale(.92,1.14) }
+      68% { transform:translateX(var(--bounce)) scale(1.04,.92) }
+      85% { transform:scale(.99,1.04) }
+    }
+    @keyframes mi_link_off_strike {
+      0% { transform:scale(0) }
+      14% { transform:scale(.13) }
+      39% { transform:scale(1.055) }
+      57% { transform:scale(.956) }
+      76% { transform:scale(1.015) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_link_off .play, svg.mi_link_off .play > g, svg.mi_link_off .cut { animation:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_link_off_left">
+      <path class="cut" style="--open:5px" d="M-8 0H.15L24.15 24H-8Z"/>
+    </clipPath>
+    <clipPath id="mi_link_off_right">
+      <path class="cut" style="--open:-8.5px" d="M3.15 0H34V24H27.15Z"/>
+    </clipPath>
+  </defs>
+  <g fill="#48B5FF">
+    <g class="play left"><g>
+      <g clip-path="url(#mi_link_off_left)">
+        <path d="M9.8 7.9H7a4.1 4.1 0 0 0 0 8.2h2.8" fill="none" stroke="#48B5FF" stroke-width="2.7" stroke-linecap="round"/>
+        <g class="play bridge"><g>
+          <path d="M13.65 10.75H8a1.25 1.25 0 0 0 0 2.5h5.65Z"/>
+        </g></g>
+      </g>
+    </g></g>
+    <g class="play right"><g>
+      <g clip-path="url(#mi_link_off_right)">
+        <path d="M14.2 7.9H17a4.1 4.1 0 0 1 0 8.2h-2.8" fill="none" stroke="#48B5FF" stroke-width="2.7" stroke-linecap="round"/>
+        <g class="play bridge"><g>
+          <path d="M10.35 10.75H16a1.25 1.25 0 0 1 0 2.5h-5.65Z"/>
+        </g></g>
+      </g>
+    </g></g>
+  </g>
+  <g class="play slash"><g>
+    <path d="M3.6 3.6 20.4 20.4" fill="none" stroke="#0878ED" stroke-width="2.45" stroke-linecap="round"/>
+  </g></g>
+</svg>
