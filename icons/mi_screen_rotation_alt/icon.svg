@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_screen_rotation_alt" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#977AFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_screen_rotation_alt_turn {
+      0% { transform:rotate(90deg) }
+      15% { transform:rotate(96deg) scale(1.01,.92); animation-timing-function:cubic-bezier(.42,0,.7,.46) }
+      35% { transform:rotate(53deg) scale(.89,.94); animation-timing-function:cubic-bezier(.3,.55,.56,1) }
+      60% { transform:rotate(-6deg) scale(1.01,1.04) }
+      78% { transform:rotate(2deg) scale(.99,.98) }
+      100% { transform:rotate(0deg) scale(1) }
+    }
+    @keyframes mi_screen_rotation_alt_tip {
+      0%,100% { transform:scale(1) }
+      20% { transform:scale(1.04,.89) }
+      43% { transform:scale(.91,.95) }
+      67% { transform:scale(1.12,1.08) }
+      83% { transform:scale(.96,.97) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_screen_rotation_alt .lower { --mi-screen-alt-time:768ms; --mi-screen-alt-delay:32ms }
+      svg.mi_screen_rotation_alt .turn, svg.mi_screen_rotation_alt:hover .replay {
+        transform-origin:12px 12px;
+        animation:mi_screen_rotation_alt_turn var(--mi-screen-alt-time,800ms) ease-in-out var(--mi-screen-alt-delay,0ms) both;
+      }
+      svg.mi_screen_rotation_alt .tip, svg.mi_screen_rotation_alt:hover .pop {
+        transform-origin:3.15px 9.95px;
+        animation:mi_screen_rotation_alt_tip var(--mi-screen-alt-time,800ms) ease-in-out var(--mi-screen-alt-delay,0ms) both;
+      }
+    }
+  </style>
+  <g class="turn">
+    <g class="replay">
+      <path d="M18.15 9.95 11.7 3.5Q10.65 2.45 9.6 3.5L3.75 9.35"/>
+      <g class="tip">
+        <g class="pop">
+          <path stroke="#6E38E6" stroke-width="2.4" d="M3.15 6.35V9.95H6.75"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="lower" transform="rotate(180 12 12)">
+    <g class="turn">
+      <g class="replay">
+        <path d="M18.15 9.95 11.7 3.5Q10.65 2.45 9.6 3.5L3.75 9.35"/>
+        <g class="tip">
+          <g class="pop">
+            <path stroke="#6E38E6" stroke-width="2.4" d="M3.15 6.35V9.95H6.75"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
