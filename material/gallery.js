@@ -1826,5 +1826,6 @@ const gallery = {
   "mi_crisis_alert": [6, "crisis_alert"],
   "mi_dangerous": [6, "dangerous"],
   "mi_report_gmailerrorred": [6, "report_gmailerrorred"],
-  "mi_report_off": [6, "report_off"]
+  "mi_report_off": [6, "report_off"],
+  "mi_running_with_errors": [6, "running_with_errors"]
 }
