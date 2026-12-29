@@ -1777,5 +1777,6 @@ const gallery = {
   "mi_waves": [7, "waves"],
   "mi_flood": [7, "flood"],
   "mi_thermostat": [7, "thermostat"],
-  "mi_thermostat_auto": [7, "thermostat_auto"]
+  "mi_thermostat_auto": [7, "thermostat_auto"],
+  "mi_device_thermostat": [7, "device_thermostat"]
 }
