@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_style" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    .mi_style .mi_style_fan {
+      transform-origin:12px 13px;
+      --mi_style_a:scale(1.05,.91);
+      --mi_style_b:scale(.976,1.04);
+      --mi_style_c:scale(1.01,.98);
+      --mi_style_d:scale(.995,1.008);
+    }
+    .mi_style .mi_style_front {
+      --mi_style_a:rotate(16deg);
+      --mi_style_b:rotate(-6deg);
+      --mi_style_c:rotate(2.5deg);
+      --mi_style_d:rotate(-.8deg);
+    }
+    .mi_style .mi_style_mid {
+      --mi_style_a:rotate(1deg);
+      --mi_style_b:rotate(-4deg);
+      --mi_style_c:rotate(2deg);
+      --mi_style_d:rotate(-.6deg);
+    }
+    .mi_style .mi_style_back {
+      --mi_style_a:rotate(-15deg);
+      --mi_style_b:rotate(4deg);
+      --mi_style_c:rotate(-2deg);
+      --mi_style_d:rotate(.7deg);
+    }
+    .mi_style .mi_style_card {transform-origin:8.45px 7.2px}
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_style .mi_style_fan,.mi_style .mi_style_card {animation:mi_style_turn .8s ease-in-out}
+      .mi_style .mi_style_mid {animation-delay:.04s;animation-duration:.76s}
+      .mi_style .mi_style_back {animation-delay:.1s;animation-duration:.7s}
+      svg.mi_style:hover .mi_style_fan,svg.mi_style:hover .mi_style_card {animation-name:mi_style_replay}
+    }
+    @keyframes mi_style_turn {
+      0%,100% {transform:none}
+      21% {transform:var(--mi_style_a)}
+      46% {transform:var(--mi_style_b)}
+      68% {transform:var(--mi_style_c)}
+      85% {transform:var(--mi_style_d)}
+    }
+    @keyframes mi_style_replay {
+      0%,100% {transform:none}
+      21% {transform:var(--mi_style_a)}
+      46% {transform:var(--mi_style_b)}
+      68% {transform:var(--mi_style_c)}
+      85% {transform:var(--mi_style_d)}
+    }
+  </style>
+  <defs>
+    <mask id="mi_style_frontSpace" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_style_card mi_style_front">
+        <rect x="4.93" y="3.68" width="14.09" height="19.64" rx="3.52" transform="rotate(-22 8.45 7.2)" fill="black"/>
+      </g>
+    </mask>
+    <mask id="mi_style_midSpace" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_style_card mi_style_mid">
+        <rect x="4.93" y="3.68" width="14.09" height="19.64" rx="3.52" fill="black"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_style_fan">
+    <g mask="url(#mi_style_frontSpace)">
+      <g mask="url(#mi_style_midSpace)">
+        <g class="mi_style_card mi_style_back">
+          <rect x="6.15" y="4.9" width="5.1" height="17.1" rx="2.3" transform="rotate(20 8.45 7.2)"/>
+        </g>
+      </g>
+      <g class="mi_style_card mi_style_mid">
+        <rect x="6.15" y="4.9" width="6.85" height="16.5" rx="2.3" fill="#08A875"/>
+      </g>
+    </g>
+    <g class="mi_style_card mi_style_front">
+      <path transform="rotate(-22 8.45 7.2)" fill-rule="evenodd" d="M8.45 4.9H15.5a2.3 2.3 0 0 1 2.3 2.3v12.6a2.3 2.3 0 0 1-2.3 2.3H8.45a2.3 2.3 0 0 1-2.3-2.3V7.2a2.3 2.3 0 0 1 2.3-2.3ZM7.45 7.2a1 1 0 1 0 2 0 1 1 0 1 0-2 0Z"/>
+    </g>
+  </g>
+</svg>

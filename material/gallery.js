@@ -1340,5 +1340,6 @@ const gallery = {
   "mi_grain": [4, "grain"],
   "mi_dehaze": [4, "dehaze"],
   "mi_gradient": [4, "gradient"],
-  "mi_texture": [4, "texture"]
+  "mi_texture": [4, "texture"],
+  "mi_style": [4, "style"]
 }
