@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_drive_file_move_outline" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    svg.mi_drive_file_move_outline .folder {
+      --motion: mi_drive_file_move_outline_flex;
+      --pivot: 12px 13.1px;
+    }
+    svg.mi_drive_file_move_outline .rim {
+      --motion: mi_drive_file_move_outline_trace;
+    }
+    svg.mi_drive_file_move_outline .glint {
+      --motion: mi_drive_file_move_outline_glint;
+      --pivot: 4.9px 7.4px;
+    }
+    svg.mi_drive_file_move_outline .arrow {
+      --motion: mi_drive_file_move_outline_move;
+      --pivot: 12px 13.2px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_drive_file_move_outline .play,
+      svg.mi_drive_file_move_outline:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_drive_file_move_outline_flex {
+      0% { transform: scale(.93,.82); }
+      31% { transform: scale(1.015,1.035); }
+      43% { transform: scale(.976,1.015); }
+      60% { transform: scale(1.04,.956); }
+      74% { transform: scale(.985,1.022); }
+      88% { transform: scale(1.006,.994); }
+      100% { transform: scale(1); }
+    }
+    @keyframes mi_drive_file_move_outline_trace {
+      0% { stroke-dashoffset: 102; }
+      46%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_drive_file_move_outline_glint {
+      0%,20% { transform: scaleX(0); }
+      43% { transform: scaleX(1.12); }
+      57% { transform: scaleX(.93); }
+      75%,100% { transform: scaleX(1); }
+    }
+    @keyframes mi_drive_file_move_outline_move {
+      0%,22% { transform: translateX(-3.3px) scale(0); }
+      40% { transform: translateX(-1.65px) scale(.76,1.06); }
+      55% { transform: translateX(1.53px) scale(1.1,.86); }
+      68% { transform: translateX(-.42px) scale(.92,1.055); }
+      81% { transform: translateX(.17px) scale(1.025,.98); }
+      91% { transform: translateX(-.05px) scale(.99,1.01); }
+      100% { transform: translateX(0) scale(1); }
+    }
+  </style>
+  <g class="folder play">
+    <g class="replay">
+      <path fill="#FFC544" d="M1.8 10.45V7.6C1.8 5.22 3.21 3.8 5.6 3.8H8.12C9.44 3.8 10.14 4.17 11.02 5.09L11.59 5.69Q12.11 6.2 12.93 6.2V7.53H10.99L9.54 6.07Q8.99 5.5 8.04 5.5H5.61C4.23 5.5 3.55 6.19 3.55 7.64V10.45Z"/>
+      <g class="rim play">
+        <g class="replay">
+          <path stroke="#FFC544" stroke-width="2.4" stroke-linecap="round" pathLength="100" stroke-dasharray="102 110" d="M3 10.45C3 8.45 4.05 7.4 6.05 7.4H17.95C19.95 7.4 21 8.45 21 10.45V15.95C21 17.95 19.95 19 17.95 19H6.05C4.05 19 3 17.95 3 15.95Z"/>
+        </g>
+      </g>
+      <g class="glint play">
+        <g class="replay">
+          <path stroke="#FFE29F" stroke-width=".92" stroke-linecap="round" d="M4.9 7.4H10.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="arrow play">
+    <g class="replay">
+      <path stroke="#E58A09" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" d="M8.1 13.2H15.9M13.45 10.75L15.9 13.2L13.45 15.65"/>
+    </g>
+  </g>
+</svg>
