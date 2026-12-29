@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_living">
+  <style>
+    .mi_living .mi_living_tile { --mi_living_motion:mi_living_give; transform-origin:12px 22.5px }
+    .mi_living .mi_living_back { --mi_living_motion:mi_living_sink; transform-origin:12px 10px }
+    .mi_living .mi_living_seat { --mi_living_motion:mi_living_press; transform-origin:12px 13.8px }
+    .mi_living .mi_living_arm { --mi_living_motion:mi_living_roll; transform-origin:7px 13.8px }
+    .mi_living .mi_living_load, .mi_living:hover .mi_living_replay {
+      animation:var(--mi_living_motion) .8s cubic-bezier(.36,0,.29,1)
+    }
+    @keyframes mi_living_give {
+      0%,12%,100% { transform:none }
+      36% { transform:scale(1.029,.956) }
+      58% { transform:scale(.991,1.018) }
+      76% { transform:scale(1.005,.993) }
+    }
+    @keyframes mi_living_sink {
+      0%,100% { transform:none }
+      11% { transform:translateY(-.15px) scale(.98,1.06) }
+      31% { transform:translateY(.96px) scale(1.055,.76) }
+      54% { transform:translateY(-.33px) scale(.975,1.13) }
+      71% { transform:translateY(.18px) scale(1.016,.944) }
+      86% { transform:scale(.996,1.019) }
+    }
+    @keyframes mi_living_press {
+      0%,7%,100% { transform:none }
+      28% { transform:translateY(.89px) scaleY(.94) }
+      50% { transform:translateY(-.39px) scaleY(1.04) }
+      69% { transform:translateY(.17px) }
+      84% { transform:translateY(-.05px) }
+    }
+    @keyframes mi_living_roll {
+      0%,15%,100% { transform:none }
+      38% { transform:skewX(10deg) scaleY(.84) }
+      59% { transform:skewX(-5deg) scaleY(1.095) }
+      77% { transform:skewX(2deg) scaleY(.96) }
+      91% { transform:skewX(-.6deg) scaleY(1.012) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_living .mi_living_load, .mi_living:hover .mi_living_replay { animation:none }
+    }
+  </style>
+  <g class="mi_living_tile mi_living_load">
+    <g class="mi_living_tile mi_living_replay">
+      <path fill="#F59A17" d="M1.5 12H22.5V17.9A4.6 4.6 0 0 1 17.9 22.5H6.1A4.6 4.6 0 0 1 1.5 17.9Z"/>
+      <rect x="1.5" y="1.5" width="21" height="19.8" rx="4.6" fill="#FFC544"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <g class="mi_living_back mi_living_load">
+          <g class="mi_living_back mi_living_replay">
+            <path d="M6.55 11.65V8.65C6.55 6.6 7.83 5.4 9.85 5.4H14.15C16.17 5.4 17.45 6.6 17.45 8.65V11.65"/>
+          </g>
+        </g>
+        <path d="M5 13.35V15.35Q5 17.6 7.25 17.6H16.75Q19 17.6 19 15.35V13.35"/>
+        <g class="mi_living_seat mi_living_load">
+          <g class="mi_living_seat mi_living_replay">
+            <g class="mi_living_arm mi_living_load">
+              <g class="mi_living_arm mi_living_replay">
+                <path fill="#FFC544" d="M5 13.8V12.05C5 10.83 5.8 9.95 7 9.95S9 10.83 9 12.05V13.8"/>
+              </g>
+            </g>
+            <g transform="translate(24 0) scale(-1 1)">
+              <g class="mi_living_arm mi_living_load">
+                <g class="mi_living_arm mi_living_replay">
+                  <path fill="#FFC544" d="M5 13.8V12.05C5 10.83 5.8 9.95 7 9.95S9 10.83 9 12.05V13.8"/>
+                </g>
+              </g>
+            </g>
+            <path d="M9 13.8H15"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
