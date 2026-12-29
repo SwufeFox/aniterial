@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_wb_auto" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Automatic white balance">
+  <style>
+    .mi_wb_auto_disc { --mi_wb_auto_motion: mi_wb_auto_balance; transform-origin: 7.85px 12px }
+    .mi_wb_auto_a { --mi_wb_auto_motion: mi_wb_auto_adjust; transform-origin: 7.75px 12px }
+    .mi_wb_auto_w { --mi_wb_auto_motion: mi_wb_auto_follow; transform-origin: 17.45px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_wb_auto_play, svg.mi_wb_auto:hover .mi_wb_auto_replay {
+        animation: var(--mi_wb_auto_motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_wb_auto:hover .mi_wb_auto_play { animation-duration: 0s }
+    }
+    @keyframes mi_wb_auto_balance {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.83px) scale(1.07,.87) }
+      37% { transform: translateY(-1.85px) scale(.93,1.12) }
+      58% { transform: translateY(.72px) scale(1.06,.91) }
+      76% { transform: translateY(-.36px) scale(.98,1.035) }
+      90% { transform: translateY(.1px) scale(1.01,.99) }
+    }
+    @keyframes mi_wb_auto_adjust {
+      0%, 6%, 100% { transform: none }
+      21% { transform: translateY(.3px) rotate(-12deg) scale(.87,.82) }
+      43% { transform: translateY(-.28px) rotate(8deg) scale(1.04,1.08) }
+      64% { transform: translateY(.16px) rotate(-5deg) scale(1.02,.94) }
+      82% { transform: rotate(2deg) scale(.99,1.02) }
+    }
+    @keyframes mi_wb_auto_follow {
+      0%, 10%, 100% { transform: none }
+      24% { transform: translateY(-.7px) rotate(-6deg) scale(.96,1.08) }
+      43% { transform: translateY(1.48px) rotate(5deg) scale(1.07,.83) }
+      63% { transform: translateY(-1.08px) rotate(-6deg) scale(.95,1.1) }
+      79% { transform: translateY(.42px) rotate(3deg) scale(1.03,.95) }
+      91% { transform: translateY(-.16px) rotate(-1deg) scale(.99,1.02) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_wb_auto_face" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="mi_wb_auto_disc mi_wb_auto_play">
+        <g class="mi_wb_auto_disc mi_wb_auto_replay">
+          <circle cx="7.85" cy="12" r="6.35" fill="#fff"/>
+          <g class="mi_wb_auto_a mi_wb_auto_play">
+            <path class="mi_wb_auto_a mi_wb_auto_replay" fill="#000" fill-rule="evenodd" d="
+              M6.46 8.82 C6.91 7.59 8.59 7.59 9.04 8.82
+              L11.29 14.65 C11.73 15.84 9.96 16.47 9.53 15.3
+              L9.12 14.15 H6.38 L5.97 15.3
+              C5.54 16.47 3.77 15.84 4.21 14.65 Z
+              M7.75 10.03 L6.88 12.59 H8.62 Z"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+    <path id="mi_wb_auto_strokes" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"
+      d="M13.45 8.95 15.47 15 17.45 8.95 19.43 15 21.45 8.95"/>
+  </defs>
+  <g class="mi_wb_auto_w mi_wb_auto_play">
+    <use class="mi_wb_auto_w mi_wb_auto_replay" xlink:href="#mi_wb_auto_strokes" stroke="#977AFF"/>
+  </g>
+  <g mask="url(#mi_wb_auto_face)">
+    <rect width="24" height="24" fill="#FFC544"/>
+    <g class="mi_wb_auto_w mi_wb_auto_play">
+      <use class="mi_wb_auto_w mi_wb_auto_replay" xlink:href="#mi_wb_auto_strokes" stroke="#302056"/>
+    </g>
+  </g>
+</svg>

@@ -1314,5 +1314,6 @@ const gallery = {
   "mi_hdr_weak": [4, "hdr_weak"],
   "mi_iso": [4, "iso"],
   "mi_raw_off": [4, "raw_off"],
-  "mi_raw_on": [4, "raw_on"]
+  "mi_raw_on": [4, "raw_on"],
+  "mi_wb_auto": [4, "wb_auto"]
 }
