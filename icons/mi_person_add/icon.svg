@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_person_add" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    svg.mi_person_add .add { --motion: mi_person_add_pop; --pivot: 5.5px 9.45px }
+    svg.mi_person_add .shoulders { --motion: mi_person_add_bounce; --pivot: 14.9px 20.55px }
+    svg.mi_person_add .head { --motion: mi_person_add_nod; --pivot: 14.9px 7.45px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_person_add > g, svg.mi_person_add:hover > g > g {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_person_add_pop {
+      0% { transform: translateY(1px) rotate(-28deg) scale(.14) }
+      24% { transform: translateY(-.28px) rotate(6deg) scale(1.09,1.19) }
+      39% { transform: translateY(.12px) rotate(-3deg) scale(.98,.87) }
+      55% { transform: rotate(1.5deg) scale(1.035,1.06) }
+      71% { transform: scale(.985,.97) }
+      86%,100% { transform: none }
+    }
+    @keyframes mi_person_add_bounce {
+      0%,7% { transform: none }
+      19% { transform: scale(1.05,.86) }
+      35% { transform: translateY(-.72px) scale(.96,1.04) }
+      55% { transform: scale(1.045,.91) }
+      71% { transform: translateY(-.14px) scale(.99,1.018) }
+      85% { transform: scale(1.008,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_person_add_nod {
+      0%,10% { transform: none }
+      21% { transform: translateY(.72px) scale(1.055,.92) }
+      41% { transform: translateY(-1.08px) scale(.96,1.055) }
+      62% { transform: translate(-.48px,.84px) scale(1.045,.92) }
+      78% { transform: translate(.08px,-.27px) scale(.99,1.025) }
+      90% { transform: translateY(.075px) scale(1.006,.992) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="shoulders">
+    <g>
+      <path d="M14.9 12.95c4.17 0 7.6 2.5 7.6 5.4 0 1.34-1.01 2.2-2.47 2.2H9.77c-1.46 0-2.47-.86-2.47-2.2 0-2.9 3.43-5.4 7.6-5.4Z"/>
+    </g>
+  </g>
+  <g class="head">
+    <g><circle cx="14.9" cy="7.45" r="4"/></g>
+  </g>
+  <g class="add">
+    <g>
+      <path d="M2.75 9.45h5.5M5.5 6.7v5.5" fill="none" stroke="#009B70" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

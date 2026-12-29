@@ -50,7 +50,7 @@ const gallery = {
   "Home": [0, "home"],
   "Image": [0, "image", "photo"],
   "Inbox": [0, "move_to_inbox"],
-  "Invite": [0, "person_add"],
+  "Invite": [0, "person_add_alt"],
   "Key": [0, "key"],
   "Lightbulb": [0, "lightbulb"],
   "Knowledge": [0, "menu_book"],
@@ -443,5 +443,6 @@ const gallery = {
   "mi_person_3": [3, "person_3"],
   "mi_person_4": [3, "person_4"],
   "mi_person_search": [3, "person_search"],
-  "mi_person_off": [3, "person_off"]
+  "mi_person_off": [3, "person_off"],
+  "mi_person_add": [3, "person_add"]
 }
