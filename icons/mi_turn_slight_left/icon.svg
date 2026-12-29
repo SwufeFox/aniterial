@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_turn_slight_left" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_turn_slight_left .route {
+      transform-origin: 16.3px 20.2px;
+      --motion: mi_turn_slight_left_draw;
+    }
+    .mi_turn_slight_left .tip {
+      transform-origin: 7.7px 3.7px;
+      --motion: mi_turn_slight_left_veer;
+    }
+    .mi_turn_slight_left .load,
+    svg.mi_turn_slight_left:hover .replay {
+      animation: var(--motion) .8s linear;
+    }
+    svg.mi_turn_slight_left:hover .load {
+      transform: none !important;
+      stroke-dashoffset: 0 !important;
+    }
+    @keyframes mi_turn_slight_left_draw {
+      0%   { stroke-dashoffset: 94; transform: scale(1.15,.86) }
+      12%  { stroke-dashoffset: 81; transform: scale(.97,1.03) }
+      26%  { stroke-dashoffset: 64; transform: scale(1) }
+      35%  { stroke-dashoffset: 47 }
+      55%  { stroke-dashoffset: 5 }
+      62%  { stroke-dashoffset: 0 }
+      67%  { transform: scale(1.045,1.022) }
+      81%  { transform: scale(.98,.987) }
+      93%  { transform: scale(1.006,1.004) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_turn_slight_left_veer {
+      0%   { transform: translate(8.6px,14.2px) rotate(45deg) scale(.36) }
+      12%  { transform: translate(8.6px,12px) rotate(45deg) scale(.77) }
+      26%  { transform: translate(8.6px,9.2px) rotate(25deg) scale(.95,.86) }
+      35%  { transform: translate(6.7px,6.7px) rotate(-4deg) scale(.93,1.02) }
+      55%  { transform: translate(.35px,.35px) rotate(0deg) scale(1) }
+      62%  { transform: translate(-.6px,-.6px) rotate(-2deg) scale(1.06,1.03) }
+      77%  { transform: translate(.25px,.25px) rotate(2deg) scale(.96,.94) }
+      90%  { transform: translate(-.08px,-.08px) rotate(-.6deg) scale(1.02) }
+      100% { transform: translate(0,0) rotate(0deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_turn_slight_left .load,
+      svg.mi_turn_slight_left:hover .replay { animation: none }
+    }
+  </style>
+  <g class="route load" stroke="#22CA91" stroke-width="3.4">
+    <path class="route replay" pathLength="100" stroke-dasharray="102 110" d="M16.3 20.2V13.72Q16.3 12.3 15.3 11.3L8.4 4.4"/>
+  </g>
+  <g class="tip load" stroke="#08B67F" stroke-width="3.5">
+    <path class="tip replay" d="M7.7 9.4V3.7H13.4"/>
+  </g>
+</svg>
