@@ -1129,5 +1129,6 @@ const gallery = {
   "mi_switch_access_shortcut_add": [1, "switch_access_shortcut_add"],
   "mi_app_shortcut": [1, "app_shortcut"],
   "mi_pan_tool_alt": [1, "pan_tool_alt"],
-  "mi_back_hand": [1, "back_hand"]
+  "mi_back_hand": [1, "back_hand"],
+  "mi_backspace": [1, "backspace"]
 }
