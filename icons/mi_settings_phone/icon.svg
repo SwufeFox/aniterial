@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_settings_phone" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_settings_phone_ring {
+      0%,100% { transform: none }
+      12% { transform: translateY(.38px) rotate(4deg) scale(1.025,.94) }
+      30% { transform: translate(.28px,-.55px) rotate(-11deg) scale(.965,1.035) }
+      48% { transform: translateY(.1px) rotate(6deg) scale(1.025,.975) }
+      64% { transform: translateY(-.2px) rotate(-4deg) scale(.987,1.01) }
+      80% { transform: rotate(1.7deg) }
+      92% { transform: rotate(-.55deg) }
+    }
+    @keyframes mi_settings_phone_bounce {
+      0%,100% { transform: none }
+      12% { transform: translateY(.34px) scale(1.15,.78) }
+      24% { transform: translateY(-1.35px) scale(.87,1.22) }
+      40% { transform: translateY(-3.25px) scale(1.04,.99) }
+      56% { transform: translateY(-1.1px) scale(.91,1.13) }
+      65% { transform: translateY(.31px) scale(1.17,.77) }
+      81% { transform: translateY(-.68px) scale(.96,1.07) }
+      92% { transform: translateY(.1px) scale(1.05,.93) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_settings_phone .receiver,
+      svg.mi_settings_phone:hover .receiver > g {
+        transform-origin: 12px 12px;
+        animation: mi_settings_phone_ring .8s ease-in-out;
+      }
+      svg.mi_settings_phone .dot,
+      svg.mi_settings_phone:hover .dot > g {
+        transform-origin: var(--x) 8px;
+        animation: mi_settings_phone_bounce .55s ease-in-out var(--lag);
+      }
+      svg.mi_settings_phone:hover .receiver,
+      svg.mi_settings_phone:hover .dot { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="receiver" fill="#339CFF">
+    <g>
+      <path d="M1.75 6.65
+        C1.75 4.42 2.88 3.14 4.9 2.35
+        L6.05 1.9
+        C7.55 1.32 9.06 1.99 9.43 3.54
+        L10.1 6.48
+        C10.39 7.76 9.86 8.75 8.69 9.31
+        L7.86 9.71
+        C7.28 9.99 7.17 10.39 7.47 10.99
+        C8.74 13.51 10.49 15.26 13.01 16.53
+        C13.61 16.83 14.01 16.72 14.29 16.14
+        L14.69 15.31
+        C15.25 14.14 16.24 13.61 17.52 13.9
+        L20.46 14.57
+        C22.01 14.94 22.68 16.45 22.1 17.95
+        L21.65 19.1
+        C20.86 21.12 19.58 22.25 17.35 22.25
+        C10.29 22.25 1.75 13.71 1.75 6.65Z"/>
+    </g>
+  </g>
+  <g fill="#075DFF">
+    <g class="dot" style="--x:12.9px;--lag:70ms">
+      <g><circle cx="12.9" cy="8" r="1.34"/></g>
+    </g>
+    <g class="dot" style="--x:16.9px;--lag:160ms">
+      <g><circle cx="16.9" cy="8" r="1.34"/></g>
+    </g>
+    <g class="dot" style="--x:20.9px;--lag:250ms">
+      <g><circle cx="20.9" cy="8" r="1.34"/></g>
+    </g>
+  </g>
+</svg>
