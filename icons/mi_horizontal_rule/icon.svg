@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_horizontal_rule" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_horizontal_rule_extend {
+      0%   { transform: scale(.31,1.12) }
+      11%  { transform: scale(.25,1.3) }
+      44%  { transform: scale(1.05,.89) }
+      62%  { transform: scale(.963,1.09) }
+      79%  { transform: scale(1.012,.97) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_horizontal_rule_follow {
+      0%,28% { transform: translateX(-2.5px) }
+      44%    { transform: translateX(-1.4px) }
+      56%    { transform: translateX(1.06px) }
+      71%    { transform: translateX(-.46px) }
+      86%    { transform: translateX(.15px) }
+      100%   { transform: translateX(0) }
+    }
+    @keyframes mi_horizontal_rule_flex {
+      0%,11% { d: path("M3.35 12 C8 12 13 12 17.95 12") }
+      29%    { d: path("M3.35 12 C8 8.4 13 12 17.95 12") }
+      50%    { d: path("M3.35 12 C8 14.6 13 12 17.95 12") }
+      66%    { d: path("M3.35 12 C8 10.8 13 12 17.95 12") }
+      82%    { d: path("M3.35 12 C8 12.45 13 12 17.95 12") }
+      100%   { d: path("M3.35 12 C8 12 13 12 17.95 12") }
+    }
+    .mi_horizontal_rule_again { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_horizontal_rule_bar {
+        animation: mi_horizontal_rule_extend .8s ease-in-out;
+        transform-origin: 2px 12px;
+      }
+      .mi_horizontal_rule_intro > .mi_horizontal_rule_tip,
+      svg.mi_horizontal_rule:hover .mi_horizontal_rule_again > .mi_horizontal_rule_tip {
+        animation: mi_horizontal_rule_follow .8s ease-in-out;
+        transform-origin: 16px 12px;
+      }
+      .mi_horizontal_rule_intro > .mi_horizontal_rule_body,
+      svg.mi_horizontal_rule:hover .mi_horizontal_rule_again > .mi_horizontal_rule_body {
+        animation: mi_horizontal_rule_flex .8s ease-in-out;
+      }
+      svg.mi_horizontal_rule:hover .mi_horizontal_rule_intro { visibility: hidden }
+      svg.mi_horizontal_rule:hover .mi_horizontal_rule_again { display: inline }
+    }
+  </style>
+  <g fill="none" stroke-width="2.7" stroke-linecap="round">
+    <g class="mi_horizontal_rule_bar mi_horizontal_rule_intro">
+      <path class="mi_horizontal_rule_tip" stroke="#6945DE" d="M16.2 12H20.65"/>
+      <path class="mi_horizontal_rule_body" stroke="#977AFF" d="M3.35 12C8 12 13 12 17.95 12"/>
+    </g>
+    <g class="mi_horizontal_rule_bar mi_horizontal_rule_again">
+      <path class="mi_horizontal_rule_tip" stroke="#6945DE" d="M16.2 12H20.65"/>
+      <path class="mi_horizontal_rule_body" stroke="#977AFF" d="M3.35 12C8 12 13 12 17.95 12"/>
+    </g>
+  </g>
+</svg>
