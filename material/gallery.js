@@ -838,5 +838,6 @@ const gallery = {
   "mi_rss_feed": [4, "rss_feed"],
   "mi_sensors": [4, "sensors"],
   "mi_sensors_off": [4, "sensors_off"],
-  "mi_stream": [4, "stream"]
+  "mi_stream": [4, "stream"],
+  "mi_satellite_alt": [4, "satellite_alt"]
 }
