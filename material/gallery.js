@@ -1848,5 +1848,6 @@ const gallery = {
   "mi_no_stroller": [6, "no_stroller"],
   "mi_no_transfer": [6, "no_transfer"],
   "mi_not_interested": [6, "not_interested"],
-  "mi_not_started": [6, "not_started"]
+  "mi_not_started": [6, "not_started"],
+  "mi_vape_free": [6, "vape_free"]
 }
