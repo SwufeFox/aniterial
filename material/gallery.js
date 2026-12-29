@@ -531,5 +531,6 @@ const gallery = {
   "mi_code_off": [5, "code_off"],
   "mi_data_array": [5, "data_array"],
   "mi_data_object": [5, "data_object"],
-  "mi_integration_instructions": [5, "integration_instructions"]
+  "mi_integration_instructions": [5, "integration_instructions"],
+  "mi_settings_ethernet": [5, "settings_ethernet"]
 }
