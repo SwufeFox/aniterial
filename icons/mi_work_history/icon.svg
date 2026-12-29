@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_work_history" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_work_history_case { --mi_work_history_motion:mi_work_history_lift; transform-origin:11.5px 21px }
+    .mi_work_history_handle { --mi_work_history_motion:mi_work_history_pull; transform-origin:11.5px 6px }
+    .mi_work_history_dial { --mi_work_history_motion:mi_work_history_pop; transform-origin:17.5px 17.5px }
+    .mi_work_history_minute { --mi_work_history_motion:mi_work_history_tick; transform-origin:17.5px 17.5px }
+    .mi_work_history_hour { --mi_work_history_motion:mi_work_history_turn; transform-origin:17.5px 17.5px }
+    .mi_work_history_part > g { transform-origin:inherit }
+    .mi_work_history_part, svg.mi_work_history:hover .mi_work_history_part > g {
+      animation:var(--mi_work_history_motion) .8s cubic-bezier(.32,0,.22,1)
+    }
+    svg.mi_work_history:hover .mi_work_history_part { transform:none !important }
+    @keyframes mi_work_history_lift {
+      0% { transform:scale(.97,.95) }
+      12% { transform:scale(1.035,.9) }
+      31% { transform:translateY(-1.4px) scale(.975,.98) }
+      49% { transform:translateY(.2px) scale(1.05,.9) }
+      65% { transform:translateY(-.25px) scale(.985,1.015) }
+      77% { transform:scale(1.01,.985) }
+      90%,100% { transform:none }
+    }
+    @keyframes mi_work_history_pull {
+      0% { transform:scale(1.06,.46) }
+      17% { transform:scale(.95,1.22) }
+      30% { transform:scale(1,.94) }
+      41% { transform:scaleY(1.05) }
+      53% { transform:scale(1.06,.78) }
+      68% { transform:scale(.985,1.065) }
+      84%,100% { transform:none }
+    }
+    @keyframes mi_work_history_pop {
+      0%,15% { transform:scale(.68) }
+      38% { transform:translateY(-.55px) scale(1.08) }
+      54% { transform:translateY(.34px) scale(1.04,.91) }
+      69% { transform:translateY(-.2px) scale(.985,1.055) }
+      83% { transform:scale(1.015,.98) }
+      96%,100% { transform:none }
+    }
+    @keyframes mi_work_history_tick {
+      0%,18% { transform:rotate(-150deg) }
+      40%,46% { transform:rotate(-60deg) }
+      61%,67% { transform:rotate(-30deg) }
+      81% { transform:rotate(9deg) }
+      91% { transform:rotate(-3deg) }
+      100% { transform:none }
+    }
+    @keyframes mi_work_history_turn {
+      0%,24% { transform:rotate(-60deg) }
+      51%,56% { transform:rotate(-30deg) }
+      75% { transform:rotate(6deg) }
+      89%,100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_work_history_part, svg.mi_work_history:hover .mi_work_history_part > g { animation:none }
+    }
+  </style>
+  <g class="mi_work_history_part mi_work_history_case">
+    <g>
+      <g class="mi_work_history_part mi_work_history_handle">
+        <g>
+          <path fill="#734EE8" d="M7.4 7V4.4A2.4 2.4 0 0 1 9.8 2h3.4a2.4 2.4 0 0 1 2.4 2.4V7h-2.1V4.55a.55.55 0 0 0-.55-.55h-2.9a.55.55 0 0 0-.55.55V7Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M4.45 6h14.1a2.7 2.7 0 0 1 2.7 2.7v2.9q0 .49-.44.27a6.53 6.53 0 0 0-9.06 8.72q.21.41-.24.41H4.45a2.7 2.7 0 0 1-2.7-2.7V8.7A2.7 2.7 0 0 1 4.45 6Z"/>
+    </g>
+  </g>
+  <g class="mi_work_history_part mi_work_history_dial">
+    <g fill="none" stroke="#fff" stroke-width="1.45" stroke-linecap="round">
+      <circle cx="17.5" cy="17.5" r="5" fill="#22CA91" stroke="none"/>
+      <g class="mi_work_history_part mi_work_history_minute">
+        <g><path d="M17.5 17.5v-2.76"/></g>
+      </g>
+      <g class="mi_work_history_part mi_work_history_hour">
+        <g><path d="M17.5 17.5l1.76 1.76"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
