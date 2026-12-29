@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_connecting_airports" fill="#0875EB">
+  <style>
+    @keyframes mi_connecting_airports_exchange {
+      0%   { transform:translate(0,0) rotate(0deg) scale(1); animation-timing-function:ease-out }
+      10%  { transform:translate(-.45px,.04px) rotate(-3deg) scale(.92,1.04); animation-timing-function:ease-in }
+      22%  { transform:translate(1.05px,-.54px) rotate(-10deg) scale(1.05,.96) }
+      33%  { transform:translate(4px,-1.15px) rotate(0deg) scale(1.06,.92) }
+      43%  { transform:translate(7.1px,-.6px) rotate(23deg) scale(.98,.91) }
+      53%  { transform:translate(9.27px,1.35px) rotate(54deg) scale(.94,.9) }
+      63%  { transform:translate(10px,4.25px) rotate(84deg) scale(.96,.91) }
+      72%  { transform:translate(9.82px,6.85px) rotate(110deg) scale(.95,.9) }
+      80%  { transform:translate(9px,8.7px) rotate(144deg) scale(.91,.93); animation-timing-function:ease-out }
+      88%  { transform:translate(7.55px,9.58px) rotate(185deg) scale(1.03,.96); animation-timing-function:ease-in-out }
+      95%  { transform:translate(8.09px,9.46px) rotate(179deg) scale(.99,1.01); animation-timing-function:ease-out }
+      100% { transform:translate(8px,9.5px) rotate(180deg) scale(1) }
+    }
+    @keyframes mi_connecting_airports_bank {
+      0%,100% { transform:none }
+      13% { transform:translateX(.2px) scale(1,1.04) }
+      32% { transform:translateX(-.45px) scale(.94,.84) }
+      53% { transform:rotate(-7deg) scale(.97,.89) }
+      73% { transform:rotate(-9deg) scale(.95,.84) }
+      91% { transform:rotate(3deg) scale(1,1.05) }
+    }
+    @keyframes mi_connecting_airports_rudder {
+      0%,12%,100% { transform:none }
+      28% { transform:rotate(9deg) scale(1.09,.9) }
+      56% { transform:rotate(-15deg) scale(.94,1.03) }
+      81% { transform:rotate(-11deg) }
+      94% { transform:rotate(7deg) scale(1.04,.96) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_connecting_airports .mi_connecting_airports_jet,
+      svg.mi_connecting_airports:hover .mi_connecting_airports_jet > g {
+        transform-origin:8px 7.25px;
+        animation:mi_connecting_airports_exchange .8s linear;
+      }
+      svg.mi_connecting_airports .mi_connecting_airports_wings,
+      svg.mi_connecting_airports:hover .mi_connecting_airports_wings > g {
+        transform-origin:8.8px 7.25px;
+        animation:mi_connecting_airports_bank .8s ease-in-out;
+      }
+      svg.mi_connecting_airports .mi_connecting_airports_tail,
+      svg.mi_connecting_airports:hover .mi_connecting_airports_tail > g {
+        transform-origin:4.2px 7.25px;
+        animation:mi_connecting_airports_rudder .8s ease-in-out;
+      }
+      svg.mi_connecting_airports:hover :is(.mi_connecting_airports_jet,.mi_connecting_airports_wings,.mi_connecting_airports_tail) {
+        transform:none !important;
+      }
+    }
+  </style>
+  <g class="mi_connecting_airports_jet">
+    <g>
+      <g class="mi_connecting_airports_wings">
+        <g>
+          <path d="M7.6 7.25 5.5 2.94C4.96 1.8 6.49 1 7.34 1.95L11.46 7.25Z"/>
+          <path d="M7.6 7.25 5.5 11.56C4.96 12.7 6.49 13.5 7.34 12.55L11.46 7.25Z"/>
+        </g>
+      </g>
+      <g class="mi_connecting_airports_tail">
+        <g>
+          <path d="M2.87 4.93C2.14 4.36 1.24 5.22 1.73 6L2.53 7.25 1.73 8.5C1.24 9.28 2.14 10.14 2.87 9.57L5.01 7.91Q5.7 7.25 5.01 6.59Z"/>
+        </g>
+      </g>
+      <rect x="3.14" y="6.05" width="11.16" height="2.4" rx="1.2" fill="#339CFF"/>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="mi_connecting_airports_jet">
+      <g>
+        <g class="mi_connecting_airports_wings">
+          <g>
+            <path d="M7.6 7.25 5.5 2.94C4.96 1.8 6.49 1 7.34 1.95L11.46 7.25Z"/>
+            <path d="M7.6 7.25 5.5 11.56C4.96 12.7 6.49 13.5 7.34 12.55L11.46 7.25Z"/>
+          </g>
+        </g>
+        <g class="mi_connecting_airports_tail">
+          <g>
+            <path d="M2.87 4.93C2.14 4.36 1.24 5.22 1.73 6L2.53 7.25 1.73 8.5C1.24 9.28 2.14 10.14 2.87 9.57L5.01 7.91Q5.7 7.25 5.01 6.59Z"/>
+          </g>
+        </g>
+        <rect x="3.14" y="6.05" width="11.16" height="2.4" rx="1.2" fill="#339CFF"/>
+      </g>
+    </g>
+  </g>
+</svg>
