@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_do_disturb_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_do_disturb_off_face, .mi_do_disturb_off_minus {
+        transform-origin: 12px 12px;
+        animation: mi_do_disturb_off_press .8s ease-in-out;
+      }
+      .mi_do_disturb_off_minus { animation-name: mi_do_disturb_off_pulse }
+      .mi_do_disturb_off_cut { animation: mi_do_disturb_off_strike .8s cubic-bezier(.45,0,.2,1) }
+      svg.mi_do_disturb_off:hover .mi_do_disturb_off_face { animation-name: mi_do_disturb_off_repress }
+      svg.mi_do_disturb_off:hover .mi_do_disturb_off_minus { animation-name: mi_do_disturb_off_repulse }
+      svg.mi_do_disturb_off:hover .mi_do_disturb_off_cut { animation-name: mi_do_disturb_off_restrike }
+    }
+    @keyframes mi_do_disturb_off_press {
+      0%, 36%, 100% { transform: none }
+      14% { transform: scale(1.055,.93) }
+      25% { transform: scale(.975,1.035) }
+      57% { transform: translate(.45px,.5px) scale(1.035,.9) }
+      73% { transform: translate(-.15px,-.2px) scale(.966,1.048) }
+      87% { transform: scale(1.015,.986) }
+    }
+    @keyframes mi_do_disturb_off_repress {
+      0%, 36%, 100% { transform: none }
+      14% { transform: scale(1.055,.93) }
+      25% { transform: scale(.975,1.035) }
+      57% { transform: translate(.45px,.5px) scale(1.035,.9) }
+      73% { transform: translate(-.15px,-.2px) scale(.966,1.048) }
+      87% { transform: scale(1.015,.986) }
+    }
+    @keyframes mi_do_disturb_off_pulse {
+      0% { transform: scale(.65,1.16) }
+      17% { transform: scale(1.23,.88) }
+      30% { transform: scale(.95,1.1) }
+      40%, 88%, 100% { transform: none }
+      56% { transform: scale(1.12,.85) }
+      72% { transform: scale(.97,1.06) }
+    }
+    @keyframes mi_do_disturb_off_repulse {
+      0% { transform: scale(.65,1.16) }
+      17% { transform: scale(1.23,.88) }
+      30% { transform: scale(.95,1.1) }
+      40%, 88%, 100% { transform: none }
+      56% { transform: scale(1.12,.85) }
+      72% { transform: scale(.97,1.06) }
+    }
+    @keyframes mi_do_disturb_off_strike {
+      0%, 26% { opacity: 0; stroke-dashoffset: 26 }
+      31% { opacity: 1; stroke-dashoffset: 25.6 }
+      61%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_do_disturb_off_restrike {
+      0%, 26% { opacity: 0; stroke-dashoffset: 26 }
+      31% { opacity: 1; stroke-dashoffset: 25.6 }
+      61%, 100% { stroke-dashoffset: 0 }
+    }
+  </style>
+  <defs>
+    <mask id="mi_do_disturb_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_do_disturb_off_cut" d="M3.6 3.6 20.4 20.4" stroke="black" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="26 36"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_do_disturb_off_gap)">
+    <g class="mi_do_disturb_off_face">
+      <circle cx="12" cy="12" r="10.25" fill="#FF4769"/>
+      <path fill="#DE2859" d="M1.75 12a10.25 10.25 0 0 0 20.5 0a10.25 9.45 0 0 1-20.5 0Z"/>
+      <g class="mi_do_disturb_off_minus">
+        <path d="M7.3 12h9.4" stroke="white" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <path class="mi_do_disturb_off_cut" d="M3.6 3.6 20.4 20.4" stroke="#DE2859" stroke-width="2.45" stroke-linecap="round" stroke-dasharray="26 36"/>
+</svg>
