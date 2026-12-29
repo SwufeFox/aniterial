@@ -1021,5 +1021,6 @@ const gallery = {
   "mi_format_list_bulleted_add": [2, "format_list_bulleted_add"],
   "mi_format_list_numbered": [2, "format_list_numbered"],
   "mi_format_list_numbered_rtl": [2, "format_list_numbered_rtl"],
-  "mi_format_align_center": [2, "format_align_center"]
+  "mi_format_align_center": [2, "format_align_center"],
+  "mi_format_align_justify": [2, "format_align_justify"]
 }
