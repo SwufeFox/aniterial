@@ -472,5 +472,6 @@ const gallery = {
   "mi_diversity_3": [3, "diversity_3"],
   "mi_accessibility": [3, "accessibility"],
   "mi_settings_accessibility": [3, "settings_accessibility"],
-  "mi_family_restroom": [3, "family_restroom"]
+  "mi_family_restroom": [3, "family_restroom"],
+  "mi_boy": [3, "boy"]
 }

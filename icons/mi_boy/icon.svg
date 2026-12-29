@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_boy" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_boy .hop { --mi_boy-motion: mi_boy-hop; transform-origin: 12px 20px }
+    svg.mi_boy .legs { --mi_boy-motion: mi_boy-tuck; transform-origin: 12px 15.25px }
+    svg.mi_boy .head { --mi_boy-motion: mi_boy-bob; transform-origin: 12px 6px }
+    svg.mi_boy .start, svg.mi_boy:hover .replay { animation: var(--mi_boy-motion) .8s ease-in-out }
+    svg.mi_boy:hover .start { transform: none !important }
+    @keyframes mi_boy-hop {
+      0%, 100% { transform: none }
+      18% { transform: scale(1.1,.89); animation-timing-function: ease-in }
+      29% { transform: translateY(-.7px) scale(.94,1.08); animation-timing-function: ease-out }
+      45% { transform: translateY(-2.35px) rotate(-2deg) scale(1.02,.99); animation-timing-function: ease-in }
+      62% { transform: scale(.97,1.04); animation-timing-function: ease-out }
+      70% { transform: scale(1.09,.9) }
+      83% { transform: scale(.98,1.035) }
+      93% { transform: scale(1.01,.99) }
+    }
+    @keyframes mi_boy-tuck {
+      0%, 30%, 62%, 100% { transform: none }
+      46% { transform: rotate(7deg) scale(1.05,.8) }
+      55% { transform: rotate(-2deg) scale(1.01,.95) }
+      71% { transform: scale(1.08,1) }
+      85% { transform: scale(.98,1) }
+    }
+    @keyframes mi_boy-bob {
+      0%, 12%, 100% { transform: none }
+      23% { transform: translateY(.42px) scale(1.08,.94) }
+      35% { transform: translateY(.15px) scale(.96,1.04) }
+      52% { transform: translateY(-.58px) scale(.98,1.03) }
+      64% { transform: translateY(-.26px) }
+      74% { transform: translateY(.48px) scale(1.09,.92) }
+      86% { transform: translateY(-.32px) scale(.97,1.04) }
+      94% { transform: translateY(.1px) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_boy .start, svg.mi_boy:hover .replay { animation: none }
+    }
+  </style>
+  <g class="hop start">
+    <g class="hop replay">
+      <g class="legs start">
+        <g class="legs replay">
+          <path fill="#1076F8" d="M9.9 13.8h4.2v5c0 .67-.53 1.2-1.2 1.2h-1.8c-.67 0-1.2-.53-1.2-1.2z"/>
+        </g>
+      </g>
+      <path d="M8.8 10.9c0-1.33 1.12-2.39 2.4-2.14q.8.16 1.6 0c1.28-.25 2.4.81 2.4 2.14v3.1c0 .69-.56 1.25-1.25 1.25h-3.9c-.69 0-1.25-.56-1.25-1.25z"/>
+      <g class="head start">
+        <g class="head replay">
+          <circle cx="12" cy="6" r="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
