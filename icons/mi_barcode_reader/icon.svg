@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_barcode_reader" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_barcode_reader .reader { --motion:mi_barcode_reader_recoil; transform-origin:7px 13px }
+    .mi_barcode_reader .trigger { --motion:mi_barcode_reader_press; transform-origin:10px 11px }
+    .mi_barcode_reader .head { --motion:mi_barcode_reader_flex; transform-origin:7px 10px }
+    .mi_barcode_reader .ray { --motion:mi_barcode_reader_flash; transform-origin:0 0; --duration:.64s }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_barcode_reader .enter, svg.mi_barcode_reader:hover .replay {
+        animation:var(--motion) var(--duration,.8s) ease-in-out var(--delay,0s) both
+      }
+      svg.mi_barcode_reader:hover .enter { transform:none!important; opacity:1!important }
+    }
+    @keyframes mi_barcode_reader_recoil {
+      0%,100% { transform:none }
+      16% { transform:translate(.15px,.2px) rotate(3deg) scale(1.02,.94) }
+      32% { transform:translate(-.46px,-.12px) rotate(-5deg) scale(.96,1.04) }
+      53% { transform:translate(.13px,0) rotate(2.6deg) scale(1.02,.98) }
+      71% { transform:rotate(-1.25deg) }
+      86% { transform:rotate(.45deg) }
+    }
+    @keyframes mi_barcode_reader_press {
+      0%,100% { transform:none }
+      15%,38% { transform:translateX(-.86px) rotate(13deg) scale(.84,.95) }
+      57% { transform:translateX(.15px) rotate(-5deg) scale(1.04,1) }
+      74% { transform:rotate(2deg) }
+    }
+    @keyframes mi_barcode_reader_flex {
+      0%,100% { transform:none }
+      19% { transform:scale(1.025,.93) }
+      34% { transform:scale(.94,1.075) }
+      51% { transform:scale(1.035,.97) }
+      69% { transform:scale(.99,1.02) }
+      83% { transform:scale(1.005,.995) }
+    }
+    @keyframes mi_barcode_reader_flash {
+      0%,100% { transform:none; opacity:1 }
+      20% { transform:translateX(-.8px) scale(.14,.52); opacity:.08 }
+      44% { transform:translateX(.29px) scale(1.14,1.12); opacity:1 }
+      62% { transform:translateX(.95px) scale(.54,.7); opacity:.3 }
+      81% { transform:translateX(-.12px) scale(1.07,1.05); opacity:1 }
+    }
+  </style>
+  <g class="reader enter">
+    <g class="reader replay">
+      <g class="trigger enter">
+        <g class="trigger replay">
+          <path fill="#D4074A" d="M9.4 10.2h2.85v2.55a2.35 2.35 0 0 1-2.35 2.35H8.1Z"/>
+        </g>
+      </g>
+      <g class="grip">
+        <path d="M4.98 9.4h6.17L7.87 20a3.03 3.03 0 0 1-5.82-1.7L4.4 11a4 4 0 0 0 .17-1.6Z"/>
+        <path fill="#ED2257" d="M4.57 9.4h6.58l-.82 2.65c-2.79.18-5.18.97-6.88 1.9L4.4 11a4 4 0 0 0 .17-1.6Z"/>
+      </g>
+      <g class="head enter">
+        <g class="head replay">
+          <path d="M5.85 3.1h9.35c1.52 0 2.39 1.41 1.73 2.79l-2.04 4.24a2.05 2.05 0 0 1-1.85 1.17H5.85a4.1 4.1 0 1 1 0-8.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g stroke="#FF4769" stroke-width="1.86" stroke-linecap="round">
+    <g transform="translate(19.25 4.45) rotate(-34)">
+      <g class="ray enter"><g class="ray replay"><path d="M0 0h2.55"/></g></g>
+    </g>
+    <g transform="translate(18.65 7.2)" style="--delay:.08s">
+      <g class="ray enter"><g class="ray replay"><path d="M0 0h2.8"/></g></g>
+    </g>
+    <g transform="translate(18.1 9.95) rotate(32)" style="--delay:.16s">
+      <g class="ray enter"><g class="ray replay"><path d="M0 0h2.72"/></g></g>
+    </g>
+  </g>
+</svg>
