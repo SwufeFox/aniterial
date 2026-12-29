@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_bad" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_signal_wifi_bad .signal, .mi_signal_wifi_bad .signal > g {
+      transform-origin: 12px 19.8px;
+      --motion: mi_signal_wifi_bad_buckle;
+    }
+    .mi_signal_wifi_bad .fall, .mi_signal_wifi_bad .fall > g {
+      transform-origin: 17.45px 16.6px;
+      --motion: mi_signal_wifi_bad_fall;
+    }
+    .mi_signal_wifi_bad .cross, .mi_signal_wifi_bad .cross > g {
+      transform-origin: 17.45px 16.6px;
+      --motion: mi_signal_wifi_bad_cross;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_signal_wifi_bad .part > g, svg.mi_signal_wifi_bad:hover .part {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.22,1);
+      }
+    }
+    @keyframes mi_signal_wifi_bad_buckle {
+      0%, 100% { transform: none }
+      17% { transform: rotate(1deg) scale(1.024,.76) }
+      37% { transform: rotate(-3deg) scale(.925,1.084) }
+      56% { transform: rotate(.8deg) scale(1.018,.952) }
+      74% { transform: rotate(-.45deg) scale(.991,1.019) }
+      88% { transform: scale(1.004,.993) }
+    }
+    @keyframes mi_signal_wifi_bad_fall {
+      0%, 17% { opacity: 0; transform: translateX(-3px) scale(.06,.55) }
+      25% { opacity: 1; transform: translateX(-2.5px) scale(.26,1.08) }
+      42% { transform: translateX(.42px) scale(1.14,.94) }
+      54% { transform: translateX(-.14px) scale(.92,1.1) }
+      69% { transform: scale(1.038,.98) }
+      82%, 100% { transform: none }
+    }
+    @keyframes mi_signal_wifi_bad_cross {
+      0%, 34% { opacity: 0; transform: translateX(-3px) scale(.06,.55) }
+      42% { opacity: 1; transform: translateX(-2.5px) scale(.26,1.08) }
+      59% { transform: translateX(.4px) scale(1.13,.94) }
+      72% { transform: translateX(-.16px) scale(.91,1.11) }
+      86% { transform: scale(1.036,.98) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="part signal">
+    <g>
+      <path fill="#FF4769" d="M1.95 7.48C4.71 5.05 8.24 3.77 12 3.77S19.29 5.05 22.05 7.48C22.63 7.99 22.66 8.83 22.12 9.37L20.53 10.96Q20.13 11.36 19.56 11.36H14.66C13.36 11.36 12.32 12.4 12.32 13.7V19.03C12.32 20.04 11.12 20.51 10.44 19.76L1.88 9.37C1.36 8.8 1.37 7.99 1.95 7.48Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#DC164A" stroke-width="2.32" stroke-linecap="round">
+    <g transform="rotate(45 17.45 16.6)">
+      <g class="part fall">
+        <g><path d="M14.25 16.6h6.4"/></g>
+      </g>
+    </g>
+    <g transform="rotate(135 17.45 16.6)">
+      <g class="part cross">
+        <g><path d="M14.25 16.6h6.4"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
