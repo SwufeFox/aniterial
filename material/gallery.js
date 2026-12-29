@@ -603,5 +603,6 @@ const gallery = {
   "mi_devices_fold": [4, "devices_fold"],
   "mi_tablet": [4, "tablet"],
   "mi_tablet_android": [4, "tablet_android"],
-  "mi_tablet_mac": [4, "tablet_mac"]
+  "mi_tablet_mac": [4, "tablet_mac"],
+  "mi_phonelink": [4, "phonelink"]
 }
