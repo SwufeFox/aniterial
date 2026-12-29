@@ -718,5 +718,6 @@ const gallery = {
   "mi_bluetooth_searching": [4, "bluetooth_searching"],
   "mi_media_bluetooth_off": [4, "media_bluetooth_off"],
   "mi_media_bluetooth_on": [4, "media_bluetooth_on"],
-  "mi_settings_bluetooth": [4, "settings_bluetooth"]
+  "mi_settings_bluetooth": [4, "settings_bluetooth"],
+  "mi_enhanced_encryption": [6, "enhanced_encryption"]
 }

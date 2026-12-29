@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_enhanced_encryption">
+  <style>
+    .mi_enhanced_encryption .mee-bow { --motion: mi_enhanced_encryption_click; --pivot: 12px 8.1px }
+    .mi_enhanced_encryption .mee-body { --motion: mi_enhanced_encryption_bounce; --pivot: 12px 22.45px }
+    .mi_enhanced_encryption .mee-plus { --motion: mi_enhanced_encryption_twist; --pivot: 12px 15.25px }
+    .mi_enhanced_encryption .mee-part,
+    svg.mi_enhanced_encryption:hover .mee-part > g {
+      transform-origin: var(--pivot);
+      animation: var(--motion) .8s cubic-bezier(.32,0,.28,1);
+    }
+    svg.mi_enhanced_encryption:hover .mee-part { transform: none !important }
+    @keyframes mi_enhanced_encryption_click {
+      0%,100% { transform: none }
+      21% { transform: translateY(-.6px) rotate(-16deg); animation-timing-function: ease-in }
+      36% { transform: translateY(2.35px) rotate(1deg) }
+      53% { transform: translateY(-.65px) rotate(-1deg) }
+      67% { transform: translateY(.33px) }
+      82% { transform: translateY(-.1px) }
+    }
+    @keyframes mi_enhanced_encryption_bounce {
+      0%,100% { transform: none }
+      20% { transform: translateY(.45px) scale(1.04,.91) }
+      31% { transform: scale(.98,1.02) }
+      40% { transform: translateY(.15px) scale(1.105,.84) }
+      55% { transform: scale(.94,1.075) }
+      70% { transform: scale(1.035,.96) }
+      84% { transform: scale(.988,1.014) }
+    }
+    @keyframes mi_enhanced_encryption_twist {
+      0%,100% { transform: none }
+      25% { transform: rotate(-12deg) scale(.96) }
+      41% { transform: rotate(-35deg) scale(.64) }
+      59% { transform: rotate(13deg) scale(1.18) }
+      74% { transform: rotate(-6deg) scale(.92) }
+      87% { transform: rotate(2deg) scale(1.035) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_enhanced_encryption .mee-part, svg.mi_enhanced_encryption:hover .mee-part > g { animation: none }
+    }
+  </style>
+  <g class="mee-part mee-bow">
+    <g>
+      <path d="M7.05 11V8.1a4.95 4.95 0 0 1 9.9 0v1.1" fill="none" stroke="#1064DE" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mee-part mee-body">
+    <g>
+      <path fill="#339CFF" d="M12 8.6C18.85 8.6 21.15 9.25 21.15 15.45C21.15 20.2 19.65 22.45 16.65 22.45C15.15 22.45 13.9 21.86 12 21.86S8.85 22.45 7.35 22.45C4.35 22.45 2.85 20.2 2.85 15.45C2.85 9.25 5.15 8.6 12 8.6Z"/>
+      <g class="mee-part mee-plus">
+        <g>
+          <path d="M9 15.25H15M12 12.25V18.25" fill="none" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
