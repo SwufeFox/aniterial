@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_extension_off" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    @keyframes mi_extension_off_tabs {
+      0%,15% { transform:translate(-1.3px,1.3px) }
+      39% { transform:translate(1.04px,-1.08px) rotate(4deg) scale(.99,.86) }
+      60% { transform:translate(-.22px,.22px) rotate(-1.4deg) scale(.97,1.045) }
+      79% { transform:translate(.13px,-.13px) rotate(.6deg) scale(1.01,.98) }
+      100% { transform:none }
+    }
+    @keyframes mi_extension_off_sockets {
+      0%,21% { transform:translate(1.3px,-1.3px) }
+      47% { transform:translate(-1.27px,1.28px) rotate(-5deg) scale(.9,1.04) }
+      67% { transform:translate(.22px,-.22px) rotate(1.5deg) scale(1.04,.97) }
+      85% { transform:translate(-.12px,.12px) rotate(-.6deg) scale(.98,1.01) }
+      100% { transform:none }
+    }
+    @keyframes mi_extension_off_strike {
+      0%,7% { stroke-dashoffset:27; transform:scale(.87) }
+      42% { stroke-dashoffset:0; transform:translate(.48px,.48px) }
+      58% { transform:translate(-.26px,-.26px) }
+      75% { transform:translate(.09px,.09px) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_extension_off .tabs { --motion:mi_extension_off_tabs; --pivot:15px 9px }
+      svg.mi_extension_off .sockets { --motion:mi_extension_off_sockets; --pivot:9px 15px }
+      svg.mi_extension_off .strike { --motion:mi_extension_off_strike; --pivot:2.65px 4.15px; stroke-dasharray:27 }
+      svg.mi_extension_off > g, svg.mi_extension_off:hover > g > path {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s cubic-bezier(.4,0,.25,1);
+      }
+      svg.mi_extension_off:hover > g { animation-delay:-.8s }
+    }
+  </style>
+  <g class="tabs">
+    <path d="M7.21 4.65H8.18Q8.65 4.65 8.65 4.18V4.1a2.6 2.6 0 0 1 5.2 0V4.18Q13.85 4.65 14.32 4.65H16.95a2.4 2.4 0 0 1 2.4 2.4V9.68Q19.35 10.15 19.82 10.15H19.9a2.6 2.6 0 0 1 0 5.2H19.82Q19.35 15.35 19.35 15.82V16.79C19.35 17.23 18.85 17.45 18.54 17.14L6.86 5.46C6.55 5.15 6.77 4.65 7.21 4.65Z"/>
+  </g>
+  <g class="sockets">
+    <path d="M3.15 8.71C3.15 8.27 3.65 8.05 3.96 8.36L15.64 20.04C15.95 20.35 15.73 20.85 15.29 20.85H14.35C14.05 20.85 13.88 20.68 13.85 20.38C13.73 18.95 12.68 18.02 11.25 18.02S8.77 18.95 8.65 20.38C8.62 20.68 8.45 20.85 8.15 20.85H5.55a2.4 2.4 0 0 1-2.4-2.4V15.85C3.15 15.55 3.32 15.38 3.62 15.35C5.05 15.23 5.98 14.18 5.98 12.75S5.05 10.27 3.62 10.15C3.32 10.12 3.15 9.95 3.15 9.65Z"/>
+  </g>
+  <g class="strike" fill="none" stroke="#5F36E9" stroke-width="2.3" stroke-linecap="round">
+    <path d="M2.65 4.15 19.85 21.35"/>
+  </g>
+</svg>

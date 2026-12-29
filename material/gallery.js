@@ -553,5 +553,6 @@ const gallery = {
   "mi_link_off": [5, "link_off"],
   "mi_dataset_linked": [5, "dataset_linked"],
   "mi_dataset": [5, "dataset"],
-  "mi_extension": [5, "extension"]
+  "mi_extension": [5, "extension"],
+  "mi_extension_off": [5, "extension_off"]
 }
