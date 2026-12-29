@@ -1025,5 +1025,6 @@ const gallery = {
   "mi_format_align_justify": [2, "format_align_justify"],
   "mi_format_align_left": [2, "format_align_left"],
   "mi_format_align_right": [2, "format_align_right"],
-  "mi_format_indent_decrease": [2, "format_indent_decrease"]
+  "mi_format_indent_decrease": [2, "format_indent_decrease"],
+  "mi_format_indent_increase": [2, "format_indent_increase"]
 }
