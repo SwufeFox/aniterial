@@ -625,5 +625,6 @@ const gallery = {
   "mi_dock": [4, "dock"],
   "mi_ad_units": [4, "ad_units"],
   "mi_security_update": [6, "security_update", "system_security_update"],
-  "mi_security_update_good": [6, "security_update_good", "system_security_update_good"]
+  "mi_security_update_good": [6, "security_update_good", "system_security_update_good"],
+  "mi_security_update_warning": [6, "security_update_warning", "system_security_update_warning"]
 }
