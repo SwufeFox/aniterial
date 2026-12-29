@@ -1355,5 +1355,6 @@ const gallery = {
   "mi_brush": [4, "brush"],
   "mi_imagesearch_roller": [4, "imagesearch_roller"],
   "mi_opacity": [4, "opacity"],
-  "mi_highlight": [4, "highlight"]
+  "mi_highlight": [4, "highlight"],
+  "mi_highlight_alt": [4, "highlight_alt"]
 }
