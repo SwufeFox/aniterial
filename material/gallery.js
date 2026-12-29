@@ -1087,5 +1087,6 @@ const gallery = {
   "mi_border_outer": [2, "border_outer"],
   "mi_border_right": [2, "border_right"],
   "mi_border_style": [2, "border_style"],
-  "mi_border_top": [2, "border_top"]
+  "mi_border_top": [2, "border_top"],
+  "mi_border_vertical": [2, "border_vertical"]
 }
