@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swipe_up" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_swipe_up_hand {
+      0%,100% { transform:none }
+      18% { transform:translate(.24px,1.88px) rotate(3deg) scale(1.04,.83) }
+      48% { transform:translate(.08px,-1.55px) rotate(1deg) scale(.96,1.05) }
+      67% { transform:translate(0,.46px) rotate(-1deg) scale(1.025,.965) }
+      83% { transform:translate(0,-.16px) scale(.99,1.014) }
+    }
+    @keyframes mi_swipe_up_draw {
+      0%,14% { stroke-dashoffset:1.1; opacity:0 }
+      20% { stroke-dashoffset:1; opacity:1; animation-timing-function:ease-in }
+      36% { stroke-dashoffset:.57; animation-timing-function:ease-out }
+      53%,100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes mi_swipe_up_tip {
+      0%,15% { transform:translate(1.2px,9.7px) scale(.48,.25); opacity:0 }
+      20% { transform:translate(.72px,8.9px) scale(.72,.6); opacity:1; animation-timing-function:ease-in }
+      36% { transform:translate(-.5px,4.85px) scale(.88,1.12); animation-timing-function:ease-out }
+      53% { transform:scale(.95,1.09) }
+      61% { transform:translateY(-.62px) scale(.94,1.17) }
+      75% { transform:translateY(.29px) scale(1.08,.88) }
+      88% { transform:translateY(-.11px) scale(.98,1.04) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_swipe_up:hover :is(.hand,.tip,.shaft) {
+        transform:none !important;
+        opacity:1 !important;
+        stroke-dashoffset:0 !important;
+      }
+      svg.mi_swipe_up .hand, svg.mi_swipe_up:hover .hand-replay {
+        transform-origin:15.8px 16px;
+        animation:mi_swipe_up_hand .8s cubic-bezier(.32,0,.22,1);
+      }
+      svg.mi_swipe_up .shaft, svg.mi_swipe_up:hover .shaft-replay {
+        animation:mi_swipe_up_draw .8s cubic-bezier(.35,0,.55,1);
+      }
+      svg.mi_swipe_up .tip, svg.mi_swipe_up:hover .tip-replay {
+        transform-origin:4.55px 2.45px;
+        animation:mi_swipe_up_tip .8s ease-in-out;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#DA1548" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g class="shaft">
+      <g class="shaft-replay">
+        <path d="M5.94 12.35C3.98 9.57 3.41 6.08 4.55 2.45" pathLength="1" stroke-dasharray="1.1 1.1"/>
+      </g>
+    </g>
+    <g class="tip">
+      <g class="tip-replay">
+        <path d="M2.25 4.77 4.55 2.45 6.77 4.7"/>
+      </g>
+    </g>
+  </g>
+  <g class="hand" fill="#FF4769">
+    <g class="hand-replay">
+      <path d="M8.79 5.36
+        C8.49 4.51 8.93 3.62 9.75 3.33
+        C10.58 3.03 11.46 3.45 11.77 4.29
+        L13.77 9.84
+        C13.96 9.02 14.5 8.59 15.19 8.59
+        C16.02 8.59 16.62 9.11 16.76 9.96
+        L16.84 10.49
+        C17.1 9.94 17.6 9.64 18.19 9.64
+        C18.99 9.64 19.54 10.15 19.69 10.97
+        L19.78 11.6
+        C20.05 11.17 20.47 10.98 20.94 10.98
+        C21.72 10.98 22.19 11.54 22.28 12.31
+        L22.56 15.28
+        C22.9 18.91 20.17 21.67 16.45 21.67
+        C14.55 21.67 13.09 21.05 11.7 19.99
+        L7.79 17.14
+        C7.14 16.65 7.03 15.95 7.43 15.36
+        C8.16 14.3 9.62 14.66 10.72 15.02
+        L11.81 15.39
+        C12.11 15.49 12.28 15.31 12.16 14.95Z"/>
+    </g>
+  </g>
+</svg>
