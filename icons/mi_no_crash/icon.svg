@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_crash" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_no_crash_car { --mi_no_crash_motion:mi_no_crash_arrive; transform-origin:12px 22.5px }
+    .mi_no_crash_shell { --mi_no_crash_motion:mi_no_crash_brake; transform-origin:12px 20.3px }
+    .mi_no_crash_left { --mi_no_crash_motion:mi_no_crash_flash; transform-origin:7px 17.1px }
+    .mi_no_crash_right { --mi_no_crash_motion:mi_no_crash_flash; transform-origin:17px 17.1px }
+    .mi_no_crash_tick { --mi_no_crash_motion:mi_no_crash_confirm; transform-origin:12px 4.3px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_no_crash_load, svg.mi_no_crash:hover .mi_no_crash_replay {
+        animation:var(--mi_no_crash_motion) .8s cubic-bezier(.34,0,.24,1)
+      }
+      svg.mi_no_crash:hover .mi_no_crash_load { animation-duration:0s }
+    }
+    @keyframes mi_no_crash_arrive {
+      0% { transform:translateY(-1.6px) scale(.8) }
+      28% { transform:scale(1.044,1) }
+      48% { transform:scale(.986,1) }
+      69%,100% { transform:scale(1) }
+    }
+    @keyframes mi_no_crash_brake {
+      0%,12% { transform:translateY(-.24px) scale(1,1.025) }
+      30% { transform:translateY(1px) scale(1.04,.85) }
+      47% { transform:translateY(-.3px) scale(.985,1.043) }
+      63% { transform:translateY(.21px) scale(1.012,.973) }
+      79%,100% { transform:translateY(0) scale(1) }
+    }
+    @keyframes mi_no_crash_flash {
+      0%,12% { transform:scale(.82) }
+      25% { transform:scale(1.02,.49) }
+      39% { transform:scale(1.25) }
+      55% { transform:scale(.91) }
+      70%,100% { transform:scale(1) }
+    }
+    @keyframes mi_no_crash_confirm {
+      0%,36% { opacity:0; stroke-dashoffset:12; transform:scale(.81) }
+      40% { opacity:1; stroke-dashoffset:11 }
+      52% { stroke-dashoffset:9.35 }
+      73% { stroke-dashoffset:0; transform:translateY(-.16px) scale(1.1) }
+      86% { transform:translateY(.08px) scale(.95) }
+      100% { opacity:1; stroke-dashoffset:0; transform:translateY(0) scale(1) }
+    }
+  </style>
+  <g class="mi_no_crash_car mi_no_crash_replay">
+    <g class="mi_no_crash_car mi_no_crash_load">
+      <g fill="#DE2859">
+        <path d="M5.25 18.4h3.6v2.7c0 .8-.6 1.4-1.4 1.4h-.8c-.8 0-1.4-.6-1.4-1.4Z"/>
+        <path d="M15.15 18.4h3.6v2.7c0 .8-.6 1.4-1.4 1.4h-.8c-.8 0-1.4-.6-1.4-1.4Z"/>
+      </g>
+      <g class="mi_no_crash_shell mi_no_crash_replay" fill="white">
+        <g class="mi_no_crash_shell mi_no_crash_load">
+          <path fill="#FF4769" d="M8.88 8.75h6.24c1.33 0 2.18.62 2.64 1.86L19 13.92a3.35 3.35 0 0 1 1.75 2.99c0 1.98-1.35 3.39-3.31 3.39H6.56c-1.96 0-3.31-1.41-3.31-3.39A3.35 3.35 0 0 1 5 13.92l1.24-3.31c.46-1.24 1.31-1.86 2.64-1.86Z"/>
+          <path d="M9 10.33h6c.6 0 .95.29 1.16.84l.73 1.95c.19.51-.08.91-.63.91H7.74c-.55 0-.82-.4-.63-.91l.73-1.95c.21-.55.56-.84 1.16-.84Z"/>
+          <g class="mi_no_crash_left mi_no_crash_replay">
+            <circle class="mi_no_crash_left mi_no_crash_load" cx="7" cy="17.1" r="1.43"/>
+          </g>
+          <g class="mi_no_crash_right mi_no_crash_replay">
+            <circle class="mi_no_crash_right mi_no_crash_load" cx="17" cy="17.1" r="1.43"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_no_crash_tick mi_no_crash_replay" fill="none" stroke="#DE2859" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 15">
+    <path class="mi_no_crash_tick mi_no_crash_load" d="M9.1 4.2 11 6l3.9-3.45"/>
+  </g>
+</svg>
