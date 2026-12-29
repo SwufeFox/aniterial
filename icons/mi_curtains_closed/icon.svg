@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_curtains_closed" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_curtains_closed_draw, .mi_curtains_closed_redraw,
+    .mi_curtains_closed_hem, .mi_curtains_closed_rehem { transform-origin: 3.5px 2px }
+    .mi_curtains_closed_sill, .mi_curtains_closed_resill { transform-origin: 12px 20.75px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_curtains_closed_draw, svg.mi_curtains_closed:hover .mi_curtains_closed_redraw {
+        animation: mi_curtains_closed_pull .8s cubic-bezier(.4,0,.22,1)
+      }
+      .mi_curtains_closed_hem, svg.mi_curtains_closed:hover .mi_curtains_closed_rehem {
+        animation: mi_curtains_closed_sway .8s ease-in-out
+      }
+      .mi_curtains_closed_sill, svg.mi_curtains_closed:hover .mi_curtains_closed_resill {
+        animation: mi_curtains_closed_settle .8s ease-in-out
+      }
+    }
+    @keyframes mi_curtains_closed_pull {
+      0% { transform: scale(.52,1) }
+      12% { transform: scale(.46,1.012) }
+      46% { transform: scale(1.055,.982) }
+      65% { transform: scale(.968,1.011) }
+      82% { transform: scale(1.012,.997) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_curtains_closed_sway {
+      0% { transform: skewX(0deg) }
+      15% { transform: skewX(1.8deg) }
+      39% { transform: skewX(-3deg) }
+      60% { transform: skewX(2.15deg) }
+      76% { transform: skewX(-1deg) }
+      89% { transform: skewX(.35deg) }
+      100% { transform: skewX(0deg) }
+    }
+    @keyframes mi_curtains_closed_settle {
+      0%, 47% { transform: scale(1) }
+      60% { transform: scale(1.035,.84) }
+      75% { transform: scale(.985,1.08) }
+      89% { transform: scale(1.006,.97) }
+      100% { transform: scale(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g fill="#977AFF">
+    <g class="mi_curtains_closed_draw">
+      <g class="mi_curtains_closed_redraw">
+        <g class="mi_curtains_closed_hem">
+          <g class="mi_curtains_closed_rehem">
+            <path d="M3.5 20.55V4.5A2.5 2.5 0 0 1 6 2H12.45V4.2H11V20.55Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="mi_curtains_closed_draw">
+        <g class="mi_curtains_closed_redraw">
+          <g class="mi_curtains_closed_hem">
+            <g class="mi_curtains_closed_rehem">
+              <path d="M3.5 20.55V4.5A2.5 2.5 0 0 1 6 2H12.45V4.2H11V20.55Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_curtains_closed_sill">
+    <g class="mi_curtains_closed_resill">
+      <rect x="1.5" y="19.5" width="21" height="2.5" rx="1.25" fill="#7045E8"/>
+    </g>
+  </g>
+</svg>
