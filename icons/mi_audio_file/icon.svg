@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_audio_file">
+  <style>
+    svg.mi_audio_file .paper { --beat:mi_audio_file_paper; transform-origin:12px 12px }
+    svg.mi_audio_file .fold { --beat:mi_audio_file_fold; transform-origin:16.9px 5px }
+    svg.mi_audio_file .note { --beat:mi_audio_file_note; transform-origin:11.2px 14.8px }
+    svg.mi_audio_file .start, svg.mi_audio_file:hover .replay {
+      animation:var(--beat) .8s cubic-bezier(.35,0,.25,1)
+    }
+    @keyframes mi_audio_file_note {
+      0%,100% { transform:none }
+      12% { transform:translate(.2px,.72px) rotate(7deg) scale(1.14,.84); animation-timing-function:ease-out }
+      24% { transform:translate(-.9px,-1.52px) rotate(-10deg) scale(.92,1.09) }
+      35% { transform:translate(-1.5px,-2.95px) rotate(-19deg) scale(1.02,.99); animation-timing-function:ease-in }
+      51% { transform:translate(.18px,.85px) rotate(6deg) scale(1.16,.82); animation-timing-function:ease-out }
+      66% { transform:translate(.42px,-.95px) rotate(11deg) scale(.96,1.04); animation-timing-function:ease-in }
+      79% { transform:translateY(.32px) rotate(-4deg) scale(1.06,.94) }
+      90% { transform:translateY(-.16px) rotate(2deg) scale(.99,1.02) }
+    }
+    @keyframes mi_audio_file_paper {
+      0%,100% { transform:none }
+      15% { transform:translateY(.46px) scale(1.042,.955) }
+      30% { transform:translateY(-.08px) scale(.97,1.03) }
+      46% { transform:none }
+      55% { transform:translateY(.61px) scale(1.06,.94) }
+      69% { transform:translateY(-.05px) scale(.98,1.02) }
+      83% { transform:translateY(.19px) scale(1.018,.98) }
+    }
+    @keyframes mi_audio_file_fold {
+      0%,14%,100% { transform:rotate(45deg) scaleY(1) rotate(-45deg) }
+      32% { transform:rotate(45deg) scaleY(.53) rotate(-45deg) }
+      52% { transform:rotate(45deg) scaleY(1.05) rotate(-45deg) }
+      65% { transform:rotate(45deg) scaleY(.77) rotate(-45deg) }
+      82% { transform:rotate(45deg) scaleY(1.035) rotate(-45deg) }
+      91% { transform:rotate(45deg) scaleY(.95) rotate(-45deg) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_audio_file .start, svg.mi_audio_file:hover .replay { animation:none }
+    }
+  </style>
+  <g class="paper start">
+    <g class="paper replay">
+      <path fill="#339CFF" d="M7.1 1.5H13.4C14.48 1.5 15.31 1.89 16.04 2.62L19.28 5.86C20.01 6.59 20.4 7.42 20.4 8.5V19C20.4 21.28 19.18 22.5 16.9 22.5H7.1C4.82 22.5 3.6 21.28 3.6 19V5C3.6 2.72 4.82 1.5 7.1 1.5Z"/>
+      <g class="fold start">
+        <g class="fold replay">
+          <path fill="#A3D2FF" d="M13.4 1.5C14.48 1.5 15.31 1.89 16.04 2.62L19.28 5.86C20.01 6.59 20.4 7.42 20.4 8.5H16C14.24 8.5 13.4 7.66 13.4 5.9Z"/>
+        </g>
+      </g>
+      <g class="note start">
+        <g class="note replay">
+          <path fill="#FFF" d="M13 16.8A2.5 2.5 0 1 1 11 14.35V11.25Q11 10.1 12.15 10.1H15.2A1.1 1.1 0 0 1 15.2 12.3H13Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
