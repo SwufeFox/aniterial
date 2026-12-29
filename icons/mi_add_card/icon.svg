@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_card" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_add_card .mi_add_card_slide,
+      svg.mi_add_card:hover .mi_add_card_reslide {
+        transform-origin: 11px 11px;
+        animation: mi_add_card_swipe .8s cubic-bezier(.35,0,.22,1);
+      }
+      svg.mi_add_card .mi_add_card_pop,
+      svg.mi_add_card:hover .mi_add_card_repop {
+        transform-origin: 18.75px 17.25px;
+        animation: mi_add_card_add .8s cubic-bezier(.34,0,.2,1);
+      }
+      svg.mi_add_card:hover .mi_add_card_slide,
+      svg.mi_add_card:hover .mi_add_card_pop { animation-duration: 0s }
+    }
+    @keyframes mi_add_card_swipe {
+      0%, 85%, 100% { transform: none }
+      18% { transform: translate(-1.35px,-1px) rotate(-5deg) scale(.86,.96) }
+      40% { transform: translate(1.15px,.25px) rotate(2deg) scale(1.015,.92) }
+      57% { transform: translate(-.35px,-.25px) rotate(-1.5deg) scale(.98,1.035) }
+      72% { transform: translate(.15px,0) scale(1.01,.99) }
+    }
+    @keyframes mi_add_card_add {
+      0%, 10%, 100% { transform: none }
+      34% { transform: translate(.45px,.5px) rotate(-28deg) scale(.43,.34) }
+      56% { transform: translate(-.15px,.15px) rotate(7deg) scale(1.13,1.22) }
+      71% { transform: rotate(-4deg) scale(.94,.87) }
+      86% { transform: rotate(1deg) scale(1.01,1.055) }
+    }
+  </style>
+  <g class="mi_add_card_reslide">
+    <g class="mi_add_card_slide">
+      <path fill="#FFF" d="M2.75 9h16v2a6.25 6.25 0 0 0-6.25 6.25V18H5a2.25 2.25 0 0 1-2.25-2.25Z"/>
+      <path fill="#977AFF" d="M1.5 7A3.5 3.5 0 0 1 5 3.5h12.25A3.5 3.5 0 0 1 20.75 7v2H3.75v6.5c0 .69.56 1.25 1.25 1.25h7.125a1.125 1.125 0 0 1 0 2.25H5a3.5 3.5 0 0 1-3.5-3.5Z"/>
+      <path fill="#FFF" d="M3.75 7a1.25 1.25 0 0 1 1.25-1.25h12.25A1.25 1.25 0 0 1 18.5 7v1.5H3.75Z"/>
+      <path fill="#734EE8" d="M1.5 7.5h19.25v2.75c0 .41-.34.75-.75.75H1.5Z"/>
+    </g>
+  </g>
+  <g class="mi_add_card_repop">
+    <g class="mi_add_card_pop" stroke="#22CA91" stroke-width="2.4" stroke-linecap="round">
+      <path d="M16.2 17.25h5.1m-2.55-2.55v5.1"/>
+    </g>
+  </g>
+</svg>
