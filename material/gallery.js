@@ -1805,5 +1805,6 @@ const gallery = {
   "mi_masks": [6, "masks"],
   "mi_clean_hands": [6, "clean_hands"],
   "mi_baby_changing_station": [6, "baby_changing_station"],
-  "mi_sign_language": [6, "sign_language"]
+  "mi_sign_language": [6, "sign_language"],
+  "mi_6_ft_apart": [6, "6_ft_apart"]
 }
