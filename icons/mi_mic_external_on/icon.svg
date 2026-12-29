@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mic_external_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_mic_external_on .grip {
+      transform-origin: 6.5px 16.9px;
+      --move: mi_mic_external_on_rock;
+    }
+    svg.mi_mic_external_on .grille {
+      transform-origin: 6.5px 8px;
+      --move: mi_mic_external_on_voice;
+    }
+    svg.mi_mic_external_on .cord {
+      --dip: path("M6.5 16.9 C6.55 20.25 8.15 22 10.3 22 C12.58 22 14.2 20.25 14.2 17.8 C14.2 14.2 13.5 10.3 13.5 6.8 C13.5 4.87 15.07 3.3 17 3.3 C18.93 3.3 20.5 4.87 20.5 6.8 C20.5 11.6 20.5 16.4 20.5 21.2");
+      --lift: path("M6.5 16.9 C6.5 19.2 7.85 20.35 9.65 20.35 C11.6 20.35 12.85 19.1 12.85 17 C12.85 13.5 14.3 10.8 14.3 7.6 C14.3 5.65 15.6 4.2 17.6 4.2 C19.55 4.2 20.9 5.65 20.9 7.6 C20.9 11.6 20.5 16.4 20.5 21.2");
+      --crest: path("M6.5 16.9 C6.5 19.8 7.95 21.55 10.1 21.55 C12.2 21.55 13.75 19.95 13.75 17.9 C13.75 13.7 13.05 9.6 13.05 6.25 C13.05 4.1 14.65 2.35 16.7 2.35 C18.85 2.35 20.55 4 20.55 6.25 C20.55 11 21.75 15.75 21.75 20.55");
+      --swing: path("M6.5 16.9 C6.5 19.6 7.95 21.1 10 21.1 C11.95 21.1 13.45 19.6 13.45 17.6 C13.45 13.8 13.8 10.65 13.8 7.15 C13.8 5.2 15.3 3.75 17.2 3.75 C19.15 3.75 20.7 5.2 20.7 7.15 C20.7 11.95 19.35 16.8 19.35 21.85");
+      --echo: path("M6.5 16.9 C6.5 19.65 8 21.2 10 21.2 C11.95 21.2 13.5 19.65 13.5 17.7 C13.5 13.8 13.4 10.4 13.4 6.7 C13.4 4.75 15 3.15 16.95 3.15 C18.9 3.15 20.45 4.75 20.45 6.7 C20.45 11.4 20.95 16.2 20.95 20.95");
+      animation: mi_mic_external_on_wave .8s ease-in-out;
+    }
+    svg.mi_mic_external_on .start,
+    svg.mi_mic_external_on:hover .replay { animation: var(--move) .8s ease-in-out }
+    svg.mi_mic_external_on:hover .cord { animation-name: mi_mic_external_on_wave_replay }
+    @keyframes mi_mic_external_on_rock {
+      0%, 100% { transform: none }
+      13% { transform: rotate(-5deg) scale(1.04,.93) }
+      29% { transform: rotate(6deg) scale(.98,1.03) }
+      45% { transform: rotate(-4.5deg) scale(1.025,.97) }
+      61% { transform: rotate(2.8deg) scale(.99,1.015) }
+      77% { transform: rotate(-1.2deg) }
+      90% { transform: rotate(.4deg) }
+    }
+    @keyframes mi_mic_external_on_voice {
+      0%, 100% { transform: none }
+      10% { transform: rotate(-3deg) scale(1.07,.87) }
+      24% { transform: rotate(4deg) scale(.95,1.06) }
+      39% { transform: rotate(-3.5deg) scale(1.08,.9) }
+      53% { transform: rotate(2deg) scale(.97,1.055) }
+      66% { transform: scale(1.025,.96) }
+      80% { transform: scale(.99,1.02) }
+    }
+    @keyframes mi_mic_external_on_wave {
+      22% { d: var(--dip) }
+      38% { d: var(--lift) }
+      54% { d: var(--crest) }
+      70% { d: var(--swing) }
+      85% { d: var(--echo) }
+    }
+    @keyframes mi_mic_external_on_wave_replay {
+      22% { d: var(--dip) }
+      38% { d: var(--lift) }
+      54% { d: var(--crest) }
+      70% { d: var(--swing) }
+      85% { d: var(--echo) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mic_external_on * { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <path class="cord" fill="none" stroke="#0963EF" stroke-width="2.1" stroke-linecap="round"
+        d="M6.5 16.9 C6.5 19.65 8 21.2 10 21.2 C11.95 21.2 13.5 19.65 13.5 17.7 C13.5 13.8 13.5 10.4 13.5 6.8 C13.5 4.87 15.07 3.3 17 3.3 C18.93 3.3 20.5 4.87 20.5 6.8 C20.5 11.6 20.5 16.4 20.5 21.2"/>
+  <g class="grip start" fill="#48B5FF">
+    <g class="grip replay">
+      <path d="M4.72 9H8.28C9.12 9 9.65 9.72 9.49 10.55L8.43 16.27C8.24 17.33 7.57 17.98 6.5 17.98S4.76 17.33 4.57 16.27L3.51 10.55C3.35 9.72 3.88 9 4.72 9Z"/>
+      <g class="grille start">
+        <g class="grille replay">
+          <path d="M3.57 8A3.85 3.85 0 0 1 2.87 6.8H5.05A.52.52 0 0 0 5.05 5.76H2.66A3.85 3.85 0 0 1 2.7 4.9H5.05A.52.52 0 0 0 5.05 3.86H3.02A3.85 3.85 0 1 1 9.43 8Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
