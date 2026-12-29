@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_ice_skating" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_ice_skating_glide { --mi_ice_skating_action: mi_ice_skating_slide }
+    .mi_ice_skating_edge { --mi_ice_skating_action: mi_ice_skating_rock; transform-origin: 17px 21.9px }
+    .mi_ice_skating_boot { --mi_ice_skating_action: mi_ice_skating_flex; transform-origin: 16px 17.55px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_ice_skating_start, svg.mi_ice_skating:hover .mi_ice_skating_replay {
+        animation: var(--mi_ice_skating_action) .8s cubic-bezier(.38,0,.25,1);
+      }
+      svg.mi_ice_skating:hover .mi_ice_skating_start { transform: none !important }
+    }
+    @keyframes mi_ice_skating_slide {
+      0%,100% { transform: translateX(0) }
+      21% { transform: translateX(-1.65px) }
+      68% { transform: translateX(1.1px) }
+      89% { transform: translateX(-.12px) }
+    }
+    @keyframes mi_ice_skating_rock {
+      0%,100% { transform: translateY(0) rotate(0) scaleX(1) }
+      23% { transform: translateY(.08px) rotate(7.5deg) scaleX(.94) }
+      54% { transform: translateY(-1px) rotate(-3.8deg) scaleX(.985) }
+      77% { transform: translateY(0) rotate(1.3deg) scaleX(1) }
+      91% { transform: translateY(-.12px) rotate(-.4deg) scaleX(1) }
+    }
+    @keyframes mi_ice_skating_flex {
+      0%,100% { transform: skewX(0) skewY(0) scaleY(1) }
+      17% { transform: skewX(-5deg) skewY(1.6deg) scaleY(.885) }
+      31% { transform: skewX(-2deg) skewY(5deg) scaleY(.945) }
+      51% { transform: skewX(2.5deg) skewY(-1.4deg) scaleY(1.022) }
+      71% { transform: skewX(-3deg) skewY(.4deg) scaleY(.935) }
+      86% { transform: skewX(.9deg) skewY(0) scaleY(1.014) }
+    }
+  </style>
+  <g class="mi_ice_skating_glide mi_ice_skating_start">
+    <g class="mi_ice_skating_glide mi_ice_skating_replay">
+      <g class="mi_ice_skating_edge mi_ice_skating_start">
+        <g class="mi_ice_skating_edge mi_ice_skating_replay" fill="#7045E8">
+          <path d="M4.85 15.65H6.9V20.8H4.85ZM14.85 16.9H16.9V20.8H14.85Z"/>
+          <path d="M2.85 20.95H17.25C19.18 20.95 20.58 19.94 21.15 18.12" fill="none" stroke="#7045E8" stroke-width="1.95" stroke-linecap="round"/>
+          <g class="mi_ice_skating_boot mi_ice_skating_start">
+            <g class="mi_ice_skating_boot mi_ice_skating_replay">
+              <path fill="#977AFF" d="M3.2 4.5C3.2 3.08 4.21 2.1 5.65 2.1H9.58C11.01 2.1 12 3.1 12 4.5V5.35H9.62A.65.65 0 0 0 9.62 6.65H12Q12 7.25 12.14 7.9H9.62A.65.65 0 0 0 9.62 9.2H12.61C13.5 10.65 15.18 11.09 16.74 11.46C18.6 11.9 19.6 13.2 19.6 14.94C19.6 16.5 18.48 17.55 16.85 17.55H6.8L3.18 16.2L2.65 14.65C2.65 12.87 3.2 12.11 3.2 10.44Z"/>
+              <path d="M2.65 14.65H5.9C7.34 14.65 8.2 15.56 8.2 16.93V17.55H4.9C3.25 17.55 2.65 16.57 2.65 14.65Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
