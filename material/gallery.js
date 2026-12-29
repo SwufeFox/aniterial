@@ -661,5 +661,6 @@ const gallery = {
   "mi_keyboard_option_key": [1, "keyboard_option_key"],
   "mi_mouse": [4, "mouse"],
   "mi_touch_app": [4, "touch_app"],
-  "mi_gamepad": [4, "gamepad"]
+  "mi_gamepad": [4, "gamepad"],
+  "mi_games": [4, "games"]
 }

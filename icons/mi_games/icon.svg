@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_games" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_games .key, svg.mi_games .cap {
+      transform-origin: 12px 6px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.32,0,.25,1);
+    }
+    svg.mi_games .key {
+      --press: translateY(1.14px) scale(1.07,.77);
+      --lift: translateY(-.24px) scale(.95,1.09);
+      --rock: translateY(.22px) scale(1.025,.965);
+    }
+    svg.mi_games .cap {
+      --press: translateY(.52px);
+      --lift: translateY(-.16px);
+      --rock: translateY(.08px);
+      fill: #22CA91;
+    }
+    svg.mi_games .vertical, svg.mi_games:hover .horizontal { animation-name: mi_games-double }
+    svg.mi_games .horizontal, svg.mi_games:hover .vertical { animation-name: mi_games-single }
+    @keyframes mi_games-double {
+      0%, 33%, 55%, 100% { transform: none }
+      12%, 69% { transform: var(--press) }
+      21%, 80% { transform: var(--lift) }
+      28%, 90% { transform: var(--rock) }
+    }
+    @keyframes mi_games-single {
+      0%, 25%, 72%, 100% { transform: none }
+      39% { transform: var(--press) }
+      50% { transform: var(--lift) }
+      60% { transform: var(--rock) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_games .key, svg.mi_games .cap { animation: none !important }
+    }
+  </style>
+  <defs>
+    <path id="mi_games-base" fill="#00935F" d="M8.35 4.5h7.3v1.62q0 .78-.55 1.33l-2.46 2.58q-.64.67-1.28 0L8.9 7.45q-.55-.55-.55-1.33Z"/>
+    <path id="mi_games-face" d="M9.95 1.65h4.1a1.6 1.6 0 0 1 1.6 1.6v2.54q0 .66-.51 1.07l-2.55 2.07q-.59.48-1.18 0L8.86 6.86q-.51-.41-.51-1.07V3.25a1.6 1.6 0 0 1 1.6-1.6Z"/>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="key vertical">
+    <use href="#mi_games-base"/>
+    <use class="cap vertical" href="#mi_games-face"/>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="key vertical">
+      <use href="#mi_games-base"/>
+      <use class="cap vertical" href="#mi_games-face"/>
+    </g>
+  </g>
+  <g transform="rotate(90 12 12)">
+    <g class="key horizontal">
+      <use href="#mi_games-base"/>
+      <use class="cap horizontal" href="#mi_games-face"/>
+    </g>
+  </g>
+  <g transform="rotate(270 12 12)">
+    <g class="key horizontal">
+      <use href="#mi_games-base"/>
+      <use class="cap horizontal" href="#mi_games-face"/>
+    </g>
+  </g>
+</svg>
