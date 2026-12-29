@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_edit_location_alt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_edit_location_alt_pin, .mi_edit_location_alt_pin > g { transform-origin: 12px 22px }
+    .mi_edit_location_alt_pencil, .mi_edit_location_alt_pencil > g { transform-origin: 10.8px 12px }
+    .mi_edit_location_alt_cap, .mi_edit_location_alt_cap > g { transform-origin: 19.8px 2.9px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_edit_location_alt_pin, svg.mi_edit_location_alt:hover .mi_edit_location_alt_pin > g {
+        animation: mi_edit_location_alt_press .8s ease-in-out;
+      }
+      .mi_edit_location_alt_pencil, svg.mi_edit_location_alt:hover .mi_edit_location_alt_pencil > g {
+        animation: mi_edit_location_alt_write .8s cubic-bezier(.4,0,.28,1);
+      }
+      .mi_edit_location_alt_cap, svg.mi_edit_location_alt:hover .mi_edit_location_alt_cap > g {
+        animation: mi_edit_location_alt_flick .8s ease-in-out;
+      }
+      svg.mi_edit_location_alt:hover .mi_edit_location_alt_pin,
+      svg.mi_edit_location_alt:hover .mi_edit_location_alt_pencil,
+      svg.mi_edit_location_alt:hover .mi_edit_location_alt_cap { animation-duration: 0s }
+    }
+    @keyframes mi_edit_location_alt_press {
+      0%, 15%, 100% { transform: none }
+      39% { transform: translate(-.35px,.3px) rotate(-3deg) scale(1.08,.91) }
+      53% { transform: translate(0,.2px) rotate(-.8deg) scale(1.1,.88) }
+      70% { transform: rotate(2deg) scale(.955,1.045) }
+      85% { transform: rotate(-.6deg) scale(1.02,.98) }
+    }
+    @keyframes mi_edit_location_alt_write {
+      0%, 100% { transform: none }
+      16% { transform: translate(1.15px,-1.3px) rotate(7deg) scale(.89) }
+      39% { transform: translate(-2px,1.45px) rotate(-8deg) }
+      54% { transform: translate(-.55px,2px) rotate(2deg) }
+      72% { transform: translate(1px,-.72px) rotate(5deg) scale(.97) }
+      87% { transform: translate(-.16px,.28px) rotate(-1.5deg) }
+    }
+    @keyframes mi_edit_location_alt_flick {
+      0%, 14%, 100% { transform: none }
+      31% { transform: translate(.3px,-.3px) rotate(6deg) }
+      49% { transform: translate(-.15px,.15px) rotate(-4deg) }
+      77% { transform: translate(.22px,-.22px) rotate(3deg) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_edit_location_alt_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_edit_location_alt_pencil">
+        <g>
+          <path fill="black" stroke="black" stroke-width="2.55" stroke-linejoin="round"
+            d="M22-1.7 24.5.8 13.95 11.35Q13.74 11.56 13.42 11.65L11.26 12.25Q10.3 12.5 10.55 11.54L11.15 9.38Q11.24 9.06 11.45 8.85Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_edit_location_alt_cut)">
+    <g class="mi_edit_location_alt_pin">
+      <g>
+        <path fill="#D71855" d="M8 18.8H16C14.88 20.02 13.96 20.91 12.94 21.68Q12 22.42 11.06 21.68C10.04 20.91 9.12 20.02 8 18.8Z"/>
+        <path fill="#FF4769" d="M12 2C7.55 2 4 5.5 4 9.98C4 13.17 5.76 16.36 8 18.8C9.36 20.12 10.65 20.9 12 20.9S14.64 20.12 16 18.8C18.24 16.36 20 13.17 20 9.98C20 5.5 16.45 2 12 2Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_edit_location_alt_pencil" fill="#D71855">
+    <g>
+      <path d="M17.4 2.9 19.9 5.4 13.95 11.35Q13.74 11.56 13.42 11.65L11.26 12.25Q10.3 12.5 10.55 11.54L11.15 9.38Q11.24 9.06 11.45 8.85Z"/>
+      <g class="mi_edit_location_alt_cap">
+        <g>
+          <path d="M18.12 2.18 18.66 1.64C19.16 1.14 19.96 1.14 20.46 1.64L21.16 2.34C21.66 2.84 21.66 3.64 21.16 4.14L20.62 4.68Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
