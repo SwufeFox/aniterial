@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_stream" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    svg.mi_stream .ray {
+      transform-origin: 12px 5.55px;
+      --gather: translateY(1.85px) scale(1.1,.7);
+      --burst: translateY(-1.6px) scale(.9,1.26);
+      --bounce: translateY(.48px) scale(1.06,.88);
+      --echo: translateY(-.18px) scale(.98,1.04);
+    }
+    svg.mi_stream .dot {
+      transform-origin: 12px 4px;
+      --gather: translateY(1.3px) scale(1.14,.8);
+      --burst: translateY(-.9px) scale(.9,1.1);
+      --bounce: translateY(.56px) scale(1.12,.89);
+      --echo: translateY(-.22px) scale(.96,1.05);
+    }
+    svg.mi_stream .ray, svg.mi_stream .dot {
+      animation: mi_stream_pulse calc(800ms - var(--lag)) cubic-bezier(.35,0,.22,1) var(--lag);
+    }
+    svg.mi_stream:hover .ray, svg.mi_stream:hover .dot { animation-name: mi_stream_replay }
+    @keyframes mi_stream_pulse {
+      0%,100% { transform: none }
+      19% { transform: var(--gather) }
+      40% { transform: var(--burst) }
+      62% { transform: var(--bounce) }
+      81% { transform: var(--echo) }
+    }
+    @keyframes mi_stream_replay {
+      0%,100% { transform: none }
+      19% { transform: var(--gather) }
+      40% { transform: var(--burst) }
+      62% { transform: var(--bounce) }
+      81% { transform: var(--echo) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_stream .ray, svg.mi_stream .dot { animation: none !important }
+    }
+  </style>
+  <defs>
+    <g id="mi_stream_ray">
+      <rect x="10.6" y="2.05" width="2.8" height="7" rx="1.4"/>
+      <path fill="#D61D50" d="M10.6 3.94v-.49a1.4 1.4 0 0 1 2.8 0v.49C13.08 2.55 10.92 2.55 10.6 3.94Z"/>
+    </g>
+    <g id="mi_stream_dot">
+      <circle cx="12" cy="4" r="2.15"/>
+      <path fill="#D61D50" d="M9.85 4a2.15 2.15 0 0 1 4.3 0C13.5 2.26 10.5 2.26 9.85 4Z"/>
+    </g>
+  </defs>
+  <g style="--lag:0ms">
+    <g transform="rotate(-45 12 12)"><g class="ray"><use href="#mi_stream_ray"/></g></g>
+    <g transform="rotate(135 12 12)"><g class="ray"><use href="#mi_stream_ray"/></g></g>
+  </g>
+  <g style="--lag:80ms">
+    <g transform="rotate(45 12 12)"><g class="ray"><use href="#mi_stream_ray"/></g></g>
+    <g transform="rotate(225 12 12)"><g class="ray"><use href="#mi_stream_ray"/></g></g>
+  </g>
+  <g style="--lag:150ms">
+    <g class="dot"><use href="#mi_stream_dot"/></g>
+    <g transform="rotate(180 12 12)"><g class="dot"><use href="#mi_stream_dot"/></g></g>
+  </g>
+  <g style="--lag:230ms">
+    <g transform="rotate(90 12 12)"><g class="dot"><use href="#mi_stream_dot"/></g></g>
+    <g transform="rotate(270 12 12)"><g class="dot"><use href="#mi_stream_dot"/></g></g>
+  </g>
+</svg>
