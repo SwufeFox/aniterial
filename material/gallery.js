@@ -1013,5 +1013,6 @@ const gallery = {
   "mi_more_time": [1, "more_time"],
   "mi_av_timer": [1, "av_timer"],
   "mi_timer_10": [1, "timer_10"],
-  "mi_timer_10_select": [1, "timer_10_select"]
+  "mi_timer_10_select": [1, "timer_10_select"],
+  "mi_timer_3": [1, "timer_3"]
 }
