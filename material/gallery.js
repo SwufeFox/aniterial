@@ -819,5 +819,6 @@ const gallery = {
   "mi_3g_mobiledata": [4, "3g_mobiledata"],
   "mi_4g_mobiledata": [4, "4g_mobiledata"],
   "mi_4g_plus_mobiledata": [4, "4g_plus_mobiledata"],
-  "mi_5g": [4, "5g"]
+  "mi_5g": [4, "5g"],
+  "mi_e_mobiledata": [4, "e_mobiledata"]
 }
