@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_toll" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    @keyframes mi_toll_flip {
+      0%,100% { transform: none }
+      12% { transform: translate(.2px,.8px) scale(1.05,.9); animation-timing-function: ease-in }
+      27% { transform: translate(-.65px,-1.65px) rotate(7deg) scale(.73,1.04); animation-timing-function: linear }
+      39% { transform: translate(-1.4px,-2.95px) rotate(13deg) scale(.45,1); animation-timing-function: linear }
+      51% { transform: translate(-.7px,-1.5px) rotate(-6deg) scale(.67,1.02); animation-timing-function: ease-out }
+      61% { transform: translate(-.5px,.9px) scale(1.05,.88) }
+      76% { transform: translate(.48px,-.72px) rotate(3deg) scale(.95,1.04) }
+      89% { transform: translate(.06px,.23px) scale(1.02,.97) }
+    }
+    @keyframes mi_toll_recoil {
+      0%,20%,100% { transform: none }
+      40% { transform: translate(.85px,-.48px) rotate(-8deg) scale(.91,.95) }
+      54% { transform: translate(-.18px,.28px) rotate(1deg) }
+      67% { transform: translate(-.72px,.13px) rotate(5deg) scale(.88,1.075) }
+      82% { transform: translate(.28px,-.18px) rotate(-2deg) scale(1.035,.96) }
+      93% { transform: translateX(-.09px) scale(.99,1.01) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_toll_coin, svg.mi_toll:hover .mi_toll_toss {
+        transform-origin: 14.8px 12px;
+        animation: mi_toll_flip .8s ease-in-out;
+      }
+      .mi_toll_rim, svg.mi_toll:hover .mi_toll_catch {
+        transform-origin: 4.5px 12px;
+        animation: mi_toll_recoil .8s ease-in-out;
+      }
+      svg.mi_toll:hover .mi_toll_coin, svg.mi_toll:hover .mi_toll_rim { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_toll_catch">
+    <g class="mi_toll_rim">
+      <path d="M6.45 6.1C4.14 7.18 2.7 9.49 2.7 12S4.14 16.82 6.45 17.9" stroke="#007D68" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_toll_toss">
+    <g class="mi_toll_coin">
+      <circle cx="14.8" cy="12" r="6.4" stroke="#22CA91" stroke-width="2.6"/>
+    </g>
+  </g>
+</svg>

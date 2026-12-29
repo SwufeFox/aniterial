@@ -1457,5 +1457,6 @@ const gallery = {
   "mi_directions_boat_filled": [7, "directions_boat_filled"],
   "mi_sailing": [7, "sailing"],
   "mi_houseboat": [7, "houseboat"],
-  "mi_traffic": [7, "traffic"]
+  "mi_traffic": [7, "traffic"],
+  "mi_toll": [7, "toll"]
 }
