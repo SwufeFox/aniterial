@@ -1080,5 +1080,6 @@ const gallery = {
   "mi_border_all": [2, "border_all"],
   "mi_border_bottom": [2, "border_bottom"],
   "mi_border_clear": [2, "border_clear"],
-  "mi_border_color": [2, "border_color"]
+  "mi_border_color": [2, "border_color"],
+  "mi_border_horizontal": [2, "border_horizontal"]
 }
