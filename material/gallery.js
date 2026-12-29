@@ -716,5 +716,6 @@ const gallery = {
   "mi_bluetooth_disabled": [4, "bluetooth_disabled"],
   "mi_bluetooth_drive": [4, "bluetooth_drive"],
   "mi_bluetooth_searching": [4, "bluetooth_searching"],
-  "mi_media_bluetooth_off": [4, "media_bluetooth_off"]
+  "mi_media_bluetooth_off": [4, "media_bluetooth_off"],
+  "mi_media_bluetooth_on": [4, "media_bluetooth_on"]
 }

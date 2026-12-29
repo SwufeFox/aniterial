@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_media_bluetooth_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_media_bluetooth_on_beat {
+      0%, 84%, 100% { transform: none }
+      12% { transform: rotate(-4deg) scale(1.09,.90) }
+      29% { transform: translateY(-2.15px) rotate(4deg) scale(.97,.95) }
+      43% { transform: rotate(-3deg) scale(1.07,.925) }
+      58% { transform: translateY(-.8px) rotate(1.6deg) scale(.98,1.008) }
+      70% { transform: rotate(-1deg) scale(1.02,.98) }
+    }
+    @keyframes mi_media_bluetooth_on_flag {
+      0%, 10%, 90%, 100% { transform: none }
+      24% { transform: skewX(4deg) }
+      39% { transform: skewX(-3deg) }
+      54% { transform: skewX(2deg) }
+      68% { transform: skewX(-1deg) }
+    }
+    @keyframes mi_media_bluetooth_on_echo {
+      0%, 25%, 100% { transform: none }
+      38% { transform: translateY(.65px) rotate(-5deg) scale(.95,.87) }
+      56% { transform: translate(.2px,-.68px) rotate(5deg) scale(1.11,1.09) }
+      72% { transform: translateY(.48px) rotate(-3deg) scale(1.04,.93) }
+      85% { transform: translateY(-.2px) rotate(1deg) scale(1,1.035) }
+    }
+    svg.mi_media_bluetooth_on .beat { --motion: mi_media_bluetooth_on_beat; transform-origin: 6.65px 22.2px }
+    svg.mi_media_bluetooth_on .flag { --motion: mi_media_bluetooth_on_flag; transform-origin: 11.5px 17.35px }
+    svg.mi_media_bluetooth_on .echo { --motion: mi_media_bluetooth_on_echo; transform-origin: 17.65px 15.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_media_bluetooth_on .play,
+      svg.mi_media_bluetooth_on:hover .replay { animation: var(--motion) .8s cubic-bezier(.4,0,.3,1) }
+      svg.mi_media_bluetooth_on:hover .play { transform: none !important }
+    }
+  </style>
+  <g class="beat play" fill="#339CFF">
+    <g class="beat replay">
+      <circle cx="6.65" cy="17.35" r="4.85"/>
+      <g class="flag play">
+        <g class="flag replay">
+          <path d="M8.75 17.35V4a2.05 2.05 0 0 1 2.05-2.05h5.7a2.15 2.15 0 0 1 0 4.3h-5v11.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="echo play" fill="#1166EA">
+    <g class="echo replay">
+      <path fill-rule="evenodd" d="M16.8 9.32c0-.79.91-1.19 1.51-.7l3.5 2.96c.65.55.65 1.45 0 2l-1.94 1.62 1.94 1.62c.65.55.65 1.45 0 2l-3.5 2.96c-.6.49-1.51.09-1.51-.7v-3.75l-2.33 1.99a.88.88 0 0 1-1.14-1.34l3.22-2.78-3.22-2.78a.88.88 0 0 1 1.14-1.34l2.33 1.99ZM18.48 10.96v3.24l1.91-1.62ZM18.48 16.2v3.24l1.91-1.62Z"/>
+    </g>
+  </g>
+</svg>
