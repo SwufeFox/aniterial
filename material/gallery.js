@@ -1634,5 +1634,6 @@ const gallery = {
   "mi_shelves": [7, "shelves"],
   "mi_stairs": [7, "stairs"],
   "mi_doorbell": [7, "doorbell"],
-  "mi_home_max": [7, "home_max"]
+  "mi_home_max": [7, "home_max"],
+  "mi_home_mini": [7, "home_mini"]
 }
