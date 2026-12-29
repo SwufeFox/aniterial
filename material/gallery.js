@@ -1132,5 +1132,6 @@ const gallery = {
   "mi_back_hand": [1, "back_hand"],
   "mi_backspace": [1, "backspace"],
   "mi_space_bar": [1, "space_bar"],
-  "mi_play_disabled": [4, "play_disabled"]
+  "mi_play_disabled": [4, "play_disabled"],
+  "mi_play_for_work": [4, "play_for_work"]
 }
