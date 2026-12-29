@@ -907,5 +907,6 @@ const gallery = {
   "mi_swipe_left_alt": [1, "swipe_left_alt"],
   "mi_swipe_right": [1, "swipe_right"],
   "mi_swipe_right_alt": [1, "swipe_right_alt"],
-  "mi_swipe_up": [1, "swipe_up"]
+  "mi_swipe_up": [1, "swipe_up"],
+  "mi_swipe_up_alt": [1, "swipe_up_alt"]
 }
