@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_emoji_flags" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_emoji_flags_mast,.mi_emoji_flags_replay {transform-origin:4.25px 21.3px}
+    .mi_emoji_flags_ball,.mi_emoji_flags_bounce {transform-origin:4.25px 5.7px}
+    .mi_emoji_flags_cloth {
+      --tuck:path("M4.25 7.9 C6.6 6.1 8.9 6.3 10.6 7.4 L12 9.65 C14.1 11.2 16.6 12.2 18.5 11.5 L18.8 18.9 C16.7 19.9 14.2 18.9 12 17.35 L10.6 15.1 C8.9 14 6.6 14.3 4.25 16.1");
+      --gust:path("M4.25 7.9 C7.4 9.3 10 9.4 12.4 8.35 L14.1 10.35 C16.9 9.55 18.5 7.1 21.65 7.85 L21.4 16.4 C18.5 15.5 16.7 18 14 18.7 L12.3 16.7 C9.7 17.7 7.3 17.5 4.25 16.1");
+      --curl:path("M4.25 7.9 C7.2 7.1 9.6 7 11.6 7.55 L13 9.65 C15.1 10.4 17.5 12 19.65 11.3 L19.95 19.3 C17.7 20 15.1 18.4 13 17.65 L11.6 15.55 C9.6 15 7.2 15.3 4.25 16.1");
+      --lift:path("M4.25 7.9 C7 8.4 9.8 8.25 12.15 8 L13.6 10.1 C16 9.9 18.5 9 21.15 9.4 L21.05 17.6 C18.5 17.2 16 18.1 13.6 18.3 L12.15 16.2 C9.8 16.45 7 16.6 4.25 16.1");
+      --eddy:path("M4.25 7.9 C7 7.75 9.7 7.8 11.95 7.85 L13.4 9.95 C16 10.05 18.5 10.35 20.65 10.2 L20.7 18.4 C18.5 18.55 16 18.25 13.4 18.15 L11.95 16.05 C9.7 16 7 15.95 4.25 16.1");
+    }
+    @keyframes mi_emoji_flags_wave {
+      15%{d:var(--tuck)} 34%{d:var(--gust)} 54%{d:var(--curl)} 72%{d:var(--lift)} 87%{d:var(--eddy)}
+    }
+    @keyframes mi_emoji_flags_ripple {
+      15%{d:var(--tuck)} 34%{d:var(--gust)} 54%{d:var(--curl)} 72%{d:var(--lift)} 87%{d:var(--eddy)}
+    }
+    @keyframes mi_emoji_flags_lean {
+      15%{transform:skewX(2deg)} 34%{transform:skewX(-1.35deg)}
+      54%{transform:skewX(.8deg)} 72%{transform:skewX(-.4deg)} 87%{transform:skewX(.15deg)}
+    }
+    @keyframes mi_emoji_flags_spring {
+      0%,8%,100%{transform:none}
+      22%{transform:translateX(-.24px) scale(1.18,.8)}
+      42%{transform:translateX(.32px) scale(.91,1.14)}
+      62%{transform:translateX(-.18px) scale(1.09,.92)}
+      79%{transform:translateX(.08px) scale(.97,1.04)}
+      91%{transform:scale(1.02,.99)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_emoji_flags_mast,svg.mi_emoji_flags:hover .mi_emoji_flags_replay {animation:mi_emoji_flags_lean .8s ease-in-out}
+      .mi_emoji_flags_ball,svg.mi_emoji_flags:hover .mi_emoji_flags_bounce {animation:mi_emoji_flags_spring .8s ease-in-out}
+      svg.mi_emoji_flags:hover .mi_emoji_flags_mast,svg.mi_emoji_flags:hover .mi_emoji_flags_ball {animation:none}
+      .mi_emoji_flags_cloth {animation:mi_emoji_flags_wave .8s ease-in-out}
+      svg.mi_emoji_flags:hover .mi_emoji_flags_cloth {animation-name:mi_emoji_flags_ripple}
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_emoji_flags_mast" fill="#D71855">
+    <g class="mi_emoji_flags_replay">
+      <path class="mi_emoji_flags_cloth" fill="none" stroke="#FF4769" stroke-width="2.45" stroke-linejoin="round"
+        d="M4.25 7.9 C7 7.9 9.75 7.9 12 7.9 L13.45 10 C16 10 18.5 10 20.8 10 L20.8 18.2 C18.5 18.2 16 18.2 13.45 18.2 L12 16.1 C9.75 16.1 7 16.1 4.25 16.1"/>
+      <rect x="3.05" y="3.75" width="2.4" height="18.75" rx="1.2"/>
+      <g class="mi_emoji_flags_ball">
+        <g class="mi_emoji_flags_bounce"><circle cx="4.25" cy="3.75" r="2.25"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
