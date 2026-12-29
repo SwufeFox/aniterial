@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_brightness_5" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_brightness_5 g { transform-origin: 12px 12px }
+    @keyframes mi_brightness_5_turn {
+      0%, 100% { transform: rotate(0) scale(1) }
+      21% { transform: rotate(-9deg) scale(.98,.88) }
+      47% { transform: rotate(8deg) scale(1.02,1.04) }
+      67% { transform: rotate(-3deg) scale(1,.975) }
+      84% { transform: rotate(1deg) scale(1.005,1.01) }
+    }
+    @keyframes mi_brightness_5_open {
+      0%, 100% { transform: scale(1) }
+      24% { transform: scale(.48) }
+      52% { transform: scale(1.09) }
+      70% { transform: scale(.95) }
+      86% { transform: scale(1.018) }
+    }
+    @keyframes mi_brightness_5_glide {
+      0%, 9%, 100% { transform: rotate(0) }
+      32% { transform: rotate(68deg) }
+      60% { transform: rotate(-32deg) }
+      80% { transform: rotate(9deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_brightness_5_shell, svg.mi_brightness_5:hover .mi_brightness_5_shellReplay {
+        animation: mi_brightness_5_turn .8s ease-in-out
+      }
+      .mi_brightness_5_iris, svg.mi_brightness_5:hover .mi_brightness_5_irisReplay {
+        animation: mi_brightness_5_open .8s cubic-bezier(.38,0,.22,1)
+      }
+      .mi_brightness_5_lip, svg.mi_brightness_5:hover .mi_brightness_5_lipReplay {
+        animation: mi_brightness_5_glide .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_brightness_5_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_brightness_5_iris"><g class="mi_brightness_5_irisReplay">
+        <circle cx="12" cy="12" r="5.95" fill="black"/>
+      </g></g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_brightness_5_shell"><g class="mi_brightness_5_shellReplay">
+    <g mask="url(#mi_brightness_5_cut)">
+      <path fill="#FFC544" d="M11.4 1.85a.85.85 0 0 1 1.2 0l2.55 2.55h3.6a.85.85 0 0 1 .85.85v3.6l2.55 2.55a.85.85 0 0 1 0 1.2l-2.55 2.55v3.6a.85.85 0 0 1-.85.85h-3.6l-2.55 2.55a.85.85 0 0 1-1.2 0L8.85 19.6h-3.6a.85.85 0 0 1-.85-.85v-3.6L1.85 12.6a.85.85 0 0 1 0-1.2L4.4 8.85v-3.6a.85.85 0 0 1 .85-.85h3.6Z"/>
+      <g class="mi_brightness_5_iris"><g class="mi_brightness_5_irisReplay">
+        <g class="mi_brightness_5_lip"><g class="mi_brightness_5_lipReplay">
+          <circle cx="12" cy="13.1" r="5.64" fill="#E1AB44"/>
+        </g></g>
+      </g></g>
+    </g>
+  </g></g>
+</svg>

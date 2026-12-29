@@ -1287,5 +1287,6 @@ const gallery = {
   "mi_brightness_1": [4, "brightness_1"],
   "mi_brightness_2": [4, "brightness_2"],
   "mi_brightness_3": [4, "brightness_3"],
-  "mi_brightness_4": [4, "brightness_4"]
+  "mi_brightness_4": [4, "brightness_4"],
+  "mi_brightness_5": [4, "brightness_5"]
 }
