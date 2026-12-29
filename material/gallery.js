@@ -1003,5 +1003,6 @@ const gallery = {
   "mi_date_range": [2, "date_range"],
   "mi_event": [2, "event"],
   "mi_event_available": [2, "event_available"],
-  "mi_event_busy": [2, "event_busy"]
+  "mi_event_busy": [2, "event_busy"],
+  "mi_event_note": [2, "event_note"]
 }

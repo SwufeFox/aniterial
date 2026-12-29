@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_event_note" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_event_note_body { --note-motion:mi_event_note_spring; --note-pivot:12px 12px }
+    .mi_event_note_left { --note-motion:mi_event_note_tug; --note-pivot:7px 6.4px }
+    .mi_event_note_right { --note-motion:mi_event_note_lag; --note-pivot:17px 6.4px }
+    .mi_event_note_page { --note-motion:mi_event_note_unfold; --note-pivot:12px 9px }
+    .mi_event_note_long { --note-motion:mi_event_note_first; --note-pivot:6.3px 12.3px }
+    .mi_event_note_short { --note-motion:mi_event_note_second; --note-pivot:6.3px 16.3px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_event_note .mi_event_note_once, svg.mi_event_note:hover .mi_event_note_again {
+        transform-origin:var(--note-pivot);
+        animation:var(--note-motion) .8s cubic-bezier(.34,0,.26,1)
+      }
+      svg.mi_event_note:hover .mi_event_note_once { animation-duration:0s }
+    }
+    @keyframes mi_event_note_spring {
+      0%,100% { transform:none }
+      12% { transform:translateY(.8px) scale(1.075,.85) }
+      31% { transform:translateY(.2px) scale(.955,1.055) }
+      47% { transform:translateY(.32px) scale(1.028,.96) }
+      65% { transform:scale(.988,1.02) }
+      81% { transform:scale(1.009,.988) }
+    }
+    @keyframes mi_event_note_tug {
+      0%,9%,85%,100% { transform:none }
+      23% { transform:rotate(-10deg) scale(1.09,.78) }
+      42% { transform:rotate(5deg) scale(.95,1.12) }
+      57% { transform:rotate(-3deg) scale(1.03,.94) }
+      72% { transform:rotate(1deg) scale(1,1.03) }
+    }
+    @keyframes mi_event_note_lag {
+      0%,13%,94%,100% { transform:none }
+      28% { transform:rotate(11deg) scale(1.09,.77) }
+      49% { transform:rotate(-5deg) scale(.95,1.13) }
+      66% { transform:rotate(3deg) scale(1.04,.93) }
+      80% { transform:rotate(-1deg) scale(1,1.035) }
+    }
+    @keyframes mi_event_note_unfold {
+      0% { transform:scaleY(.44) }
+      11% { transform:scale(1.025,.18) }
+      36% { transform:scale(.98,1.08) }
+      49% { transform:scale(1.01,.96) }
+      61% { transform:scaleY(1.015) }
+      74%,100% { transform:none }
+    }
+    @keyframes mi_event_note_first {
+      0%,29% { stroke-dashoffset:11 }
+      57% { stroke-dashoffset:0; transform:scale(1.055,.94) }
+      67% { transform:scale(.982,1.04) }
+      76%,100% { stroke-dashoffset:0; transform:none }
+    }
+    @keyframes mi_event_note_second {
+      0%,56% { stroke-dashoffset:11 }
+      79% { stroke-dashoffset:0; transform:scale(1.09,.93) }
+      89% { transform:scale(.975,1.05) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+  </style>
+  <g class="mi_event_note_body mi_event_note_once" fill="#FF602D">
+    <g class="mi_event_note_again">
+      <rect x="2" y="3.8" width="20" height="18.2" rx="4.4"/>
+      <g class="mi_event_note_left mi_event_note_once">
+        <g class="mi_event_note_again">
+          <rect x="5.5" y="1.5" width="3" height="5.4" rx="1.5" fill="#C73C00"/>
+          <rect x="6.38" y="3.55" width="1.24" height="2.35" rx=".62" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="mi_event_note_right mi_event_note_once">
+        <g class="mi_event_note_again">
+          <rect x="15.5" y="1.5" width="3" height="5.4" rx="1.5" fill="#C73C00"/>
+          <rect x="16.38" y="3.55" width="1.24" height="2.35" rx=".62" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="mi_event_note_page mi_event_note_once">
+        <g class="mi_event_note_again">
+          <path fill="#FFF" d="M4.3 9h15.4v8.35a2.35 2.35 0 0 1-2.35 2.35H6.65a2.35 2.35 0 0 1-2.35-2.35Z"/>
+          <g fill="none" stroke="#FF602D" stroke-linecap="round" stroke-width="2.2" stroke-dasharray="10 16">
+            <g class="mi_event_note_long mi_event_note_once">
+              <g class="mi_event_note_again"><path d="M7.4 12.3h9.2"/></g>
+            </g>
+            <g class="mi_event_note_short mi_event_note_once">
+              <g class="mi_event_note_again"><path d="M7.4 16.3h5.8"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
