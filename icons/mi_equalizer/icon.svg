@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_equalizer" role="img" aria-label="Equalizer">
+  <style>
+    .mi_equalizer_left { --beat:mi_equalizer_bass; --pivot:5.1px }
+    .mi_equalizer_center { --beat:mi_equalizer_mid; --pivot:12px }
+    .mi_equalizer_right { --beat:mi_equalizer_high; --pivot:18.9px }
+    .mi_equalizer > g, .mi_equalizer .mi_equalizer_replay {
+      transform-origin:var(--pivot) 21.5px;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_equalizer > g, svg.mi_equalizer:hover .mi_equalizer_replay {
+        animation:var(--beat) .8s cubic-bezier(.38,0,.23,1) 1;
+      }
+    }
+    @keyframes mi_equalizer_bass {
+      0%,100% { stroke-dasharray:4.6 32; transform:scale(1) }
+      9%  { stroke-dasharray:3.1 32; transform:scale(1.09,.91) }
+      25% { stroke-dasharray:14.8 32; transform:scale(.94,1.01) }
+      42% { stroke-dasharray:2.8 32; transform:scale(1.1,.92) }
+      60% { stroke-dasharray:10 32; transform:scale(.97,1.01) }
+      76% { stroke-dasharray:3.4 32; transform:scale(1.05,.96) }
+      88% { stroke-dasharray:5.1 32; transform:scale(.99,1) }
+    }
+    @keyframes mi_equalizer_mid {
+      0%,100% { stroke-dasharray:14.1 32; transform:scale(1) }
+      19% { stroke-dasharray:4.1 32; transform:scale(1.09,.93) }
+      36% { stroke-dasharray:15.2 32; transform:scale(.95,1.01) }
+      54% { stroke-dasharray:6.4 32; transform:scale(1.07,.95) }
+      72% { stroke-dasharray:14.9 32; transform:scale(.97,1.01) }
+      86% { stroke-dasharray:13.3 32; transform:scale(1.025,.99) }
+    }
+    @keyframes mi_equalizer_high {
+      0%,6%,100% { stroke-dasharray:8.1 32; transform:scale(1) }
+      16% { stroke-dasharray:11.8 32; transform:scale(.97,1.01) }
+      32% { stroke-dasharray:2.5 32; transform:scale(1.1,.9) }
+      49% { stroke-dasharray:15 32; transform:scale(.94,1.01) }
+      65% { stroke-dasharray:4.5 32; transform:scale(1.07,.94) }
+      81% { stroke-dasharray:9.9 32; transform:scale(.98,1) }
+      92% { stroke-dasharray:7.5 32; transform:scale(1.02,.99) }
+    }
+  </style>
+  <g class="mi_equalizer_left" stroke-dasharray="4.6 32">
+    <g class="mi_equalizer_replay">
+      <path d="M5.1 19.05V3.55" stroke="#FF4769" stroke-width="4.9" stroke-linecap="round"/>
+      <path d="M2.65 19.05a2.45 2.45 0 0 0 4.9 0c-.8 1.75-4.1 1.75-4.9 0Z" fill="#E52450"/>
+    </g>
+  </g>
+  <g class="mi_equalizer_center" stroke-dasharray="14.1 32">
+    <g class="mi_equalizer_replay">
+      <path d="M12 19.05V3.55" stroke="#FF4769" stroke-width="4.9" stroke-linecap="round"/>
+      <path d="M9.55 19.05a2.45 2.45 0 0 0 4.9 0c-.8 1.75-4.1 1.75-4.9 0Z" fill="#E52450"/>
+    </g>
+  </g>
+  <g class="mi_equalizer_right" stroke-dasharray="8.1 32">
+    <g class="mi_equalizer_replay">
+      <path d="M18.9 19.05V3.55" stroke="#FF4769" stroke-width="4.9" stroke-linecap="round"/>
+      <path d="M16.45 19.05a2.45 2.45 0 0 0 4.9 0c-.8 1.75-4.1 1.75-4.9 0Z" fill="#E52450"/>
+    </g>
+  </g>
+</svg>
