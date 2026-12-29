@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_crop_3_2" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_crop_3_2_frame, .mi_crop_3_2_resize { transform-origin: 12px 12px }
+    .mi_crop_3_2_edge, .mi_crop_3_2_slide { transform-origin: 12px 17.7px }
+
+    @keyframes mi_crop_3_2_snap {
+      0%, 100% { transform: scale(1) }
+      24% { transform: scale(.78, 1.17) }
+      47% { transform: scale(1.055, .855) }
+      65% { transform: scale(.955, 1.064) }
+      82% { transform: scale(1.014, .982) }
+    }
+    @keyframes mi_crop_3_2_follow {
+      0%, 12%, 100% { transform: translateX(0) scaleX(1) }
+      35% { transform: translateX(-1.7px) scaleX(.54) }
+      59% { transform: translateX(.6px) scaleX(.92) }
+      76% { transform: translateX(-.36px) scaleX(.84) }
+      91% { transform: translateX(.1px) scaleX(.985) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_crop_3_2_frame, svg.mi_crop_3_2:hover .mi_crop_3_2_resize {
+        animation: mi_crop_3_2_snap .8s cubic-bezier(.36, 0, .24, 1);
+      }
+      .mi_crop_3_2_edge, svg.mi_crop_3_2:hover .mi_crop_3_2_slide {
+        animation: mi_crop_3_2_follow .8s cubic-bezier(.36, 0, .24, 1);
+      }
+    }
+  </style>
+  <g class="mi_crop_3_2_frame">
+    <g class="mi_crop_3_2_resize">
+      <rect x="2.9" y="6.3" width="18.2" height="11.4" rx="1.2" stroke="#977AFF" stroke-width="2.2" pointer-events="all"/>
+      <g class="mi_crop_3_2_edge">
+        <g class="mi_crop_3_2_slide">
+          <path d="M4.1 17.7H19.9" stroke="#6938F5" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

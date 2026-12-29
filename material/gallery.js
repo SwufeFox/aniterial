@@ -1250,5 +1250,6 @@ const gallery = {
   "mi_visibility_off": [4, "visibility_off"],
   "mi_preview": [4, "preview"],
   "mi_crop": [4, "crop"],
-  "mi_crop_16_9": [4, "crop_16_9"]
+  "mi_crop_16_9": [4, "crop_16_9"],
+  "mi_crop_3_2": [4, "crop_3_2"]
 }
