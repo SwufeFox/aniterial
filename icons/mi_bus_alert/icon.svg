@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bus_alert" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_bus_alert_brake {
+      0%,100% { transform: none }
+      18% { transform: translateY(.72px) scale(1.052,.875) }
+      36% { transform: translateY(-.22px) scale(.975,1.038) }
+      53% { transform: translateY(.28px) scale(1.018,.964) }
+      72% { transform: translateY(-.07px) scale(.994,1.011) }
+    }
+    @keyframes mi_bus_alert_suspend {
+      0%,100% { transform: none }
+      21% { transform: scale(1.036,.8) }
+      39% { transform: scale(.982,1.09) }
+      56% { transform: scale(1.011,.947) }
+      74% { transform: scale(.996,1.016) }
+    }
+    @keyframes mi_bus_alert_blink {
+      0%,9%,70%,100% { transform: none }
+      19%,45% { transform: scale(.88) }
+      29% { transform: scale(1.32) }
+      55% { transform: scale(1.22) }
+    }
+    @keyframes mi_bus_alert_warn {
+      0%,14%,100% { transform: none }
+      25% { transform: translateY(.48px) rotate(-9deg) scale(.81,.75) }
+      41% { transform: rotate(10deg) scale(1.075) }
+      54% { transform: rotate(-7deg) scale(.925) }
+      67% { transform: rotate(4deg) scale(1.04) }
+      81% { transform: rotate(-1.5deg) scale(.987) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_bus_alert_bus, svg.mi_bus_alert:hover .mi_bus_alert_bus > g {
+        transform-origin: 10.1px 20.5px;
+        animation: mi_bus_alert_brake .8s ease-in-out;
+      }
+      .mi_bus_alert_wheels, svg.mi_bus_alert:hover .mi_bus_alert_wheels > g {
+        transform-origin: 10.1px 22.5px;
+        animation: mi_bus_alert_suspend .8s ease-in-out;
+      }
+      .mi_bus_alert_light, svg.mi_bus_alert:hover .mi_bus_alert_light > g {
+        transform-origin: var(--mi_bus_alert_x) 16.6px;
+        animation: mi_bus_alert_blink .8s ease-in-out;
+      }
+      .mi_bus_alert_badge, svg.mi_bus_alert:hover .mi_bus_alert_badge > g {
+        transform-origin: 17.9px 6.1px;
+        animation: mi_bus_alert_warn .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_bus_alert_clearance">
+      <path clip-rule="evenodd" d="M0 0H24V24H0ZM11.9 6.1a6 6 0 1 0 12 0 6 6 0 1 0-12 0Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_bus_alert_wheels" fill="#007D68">
+    <g>
+      <rect x="3.3" y="18.1" width="3.3" height="4.4" rx="1.65"/>
+      <rect x="13.6" y="18.1" width="3.3" height="4.4" rx="1.65"/>
+    </g>
+  </g>
+  <g clip-path="url(#mi_bus_alert_clearance)" fill="#fff">
+    <g class="mi_bus_alert_bus">
+      <g>
+        <path fill="#22CA91" d="M1.8 8.6C1.8 4.46 4.9 2.6 10.1 2.6S18.4 4.46 18.4 8.6V17.35C18.4 19.15 17.05 20.5 15.25 20.5H4.95C3.15 20.5 1.8 19.15 1.8 17.35Z"/>
+        <rect x="3.6" y="7" width="13" height="5.85" rx="2.05"/>
+        <g class="mi_bus_alert_light" style="--mi_bus_alert_x:5.9px">
+          <g><circle cx="5.9" cy="16.6" r="1.5"/></g>
+        </g>
+        <g class="mi_bus_alert_light" style="--mi_bus_alert_x:14.3px">
+          <g><circle cx="14.3" cy="16.6" r="1.5"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_bus_alert_badge">
+    <g fill="#fff">
+      <circle cx="17.9" cy="6.1" r="4.6" fill="#007D68"/>
+      <path d="M17.04 3.66C17.02 3.12 17.38 2.8 17.9 2.8S18.78 3.12 18.76 3.66L18.64 6.28C18.62 6.74 18.34 7.01 17.9 7.01S17.18 6.74 17.16 6.28ZM18.77 8.55A.87.87 0 1 1 17.03 8.55A.87.87 0 1 1 18.77 8.55Z"/>
+    </g>
+  </g>
+</svg>
