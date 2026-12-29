@@ -506,5 +506,6 @@ const gallery = {
   "mi_male": [3, "male"],
   "mi_female": [3, "female"],
   "mi_transgender": [3, "transgender"],
-  "mi_emoji_people": [3, "emoji_people"]
+  "mi_emoji_people": [3, "emoji_people"],
+  "mi_thumb_up_alt": [3, "thumb_up_alt"]
 }
