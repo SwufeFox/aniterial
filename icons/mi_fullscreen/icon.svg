@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fullscreen" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_fullscreen_expand {
+      0%, 100% { transform: translate(0,0) scale(1) }
+      21% { transform: translate(1.85px,1.9px) scale(.86,.81) }
+      38% { transform: translate(-1.48px,-1.32px) scale(1.1,1.14) }
+      46% { transform: translate(-1.68px,-1.76px) scale(.94,.9) }
+      63% { transform: translate(.54px,.46px) scale(1.04,1.07) }
+      79% { transform: translate(-.24px,-.22px) scale(.98,.96) }
+      91% { transform: translate(.08px,.05px) scale(1.01,1.015) }
+    }
+    svg.mi_fullscreen .late { --mi_fullscreen_time: 728ms; --mi_fullscreen_lag: 72ms }
+    svg.mi_fullscreen .intro, svg.mi_fullscreen .replay {
+      transform-origin: 6.3px 6.3px;
+      transform-box: view-box;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_fullscreen .intro, svg.mi_fullscreen:hover .replay {
+        animation: mi_fullscreen_expand var(--mi_fullscreen_time,800ms) cubic-bezier(.33,0,.27,1) var(--mi_fullscreen_lag,0ms);
+      }
+      svg.mi_fullscreen:hover .intro { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="#977AFF">
+    <g class="intro"><g class="replay">
+      <path d="M5.3 2.75H8.45a1.4 1.4 0 0 1 0 2.8H5.55v2.9a1.4 1.4 0 0 1-2.8 0V5.3A2.55 2.55 0 0 1 5.3 2.75Z"/>
+    </g></g>
+    <g transform="rotate(90 12 12)" class="late">
+      <g class="intro"><g class="replay">
+        <path d="M5.3 2.75H8.45a1.4 1.4 0 0 1 0 2.8H5.55v2.9a1.4 1.4 0 0 1-2.8 0V5.3A2.55 2.55 0 0 1 5.3 2.75Z"/>
+      </g></g>
+    </g>
+  </g>
+  <g fill="#7134EB">
+    <g transform="rotate(180 12 12)">
+      <g class="intro"><g class="replay">
+        <path d="M5.3 2.75H8.45a1.4 1.4 0 0 1 0 2.8H5.55v2.9a1.4 1.4 0 0 1-2.8 0V5.3A2.55 2.55 0 0 1 5.3 2.75Z"/>
+      </g></g>
+    </g>
+    <g transform="rotate(270 12 12)" class="late">
+      <g class="intro"><g class="replay">
+        <path d="M5.3 2.75H8.45a1.4 1.4 0 0 1 0 2.8H5.55v2.9a1.4 1.4 0 0 1-2.8 0V5.3A2.55 2.55 0 0 1 5.3 2.75Z"/>
+      </g></g>
+    </g>
+  </g>
+</svg>
