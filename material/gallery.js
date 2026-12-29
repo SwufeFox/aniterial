@@ -1666,5 +1666,6 @@ const gallery = {
   "mi_iron": [7, "iron"],
   "mi_fireplace": [7, "fireplace"],
   "mi_spa": [7, "spa"],
-  "mi_recycling": [7, "recycling"]
+  "mi_recycling": [7, "recycling"],
+  "mi_wash": [7, "wash"]
 }

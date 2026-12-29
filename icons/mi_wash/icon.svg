@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wash" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_wash_small { --mi_wash_move: mi_wash_drip; transform-origin: 13.1px 9.15px }
+    .mi_wash_large { --mi_wash_move: mi_wash_drop; transform-origin: 18.65px 8.1px }
+    .mi_wash_hand { --mi_wash_move: mi_wash_catch; transform-origin: 4px 16px }
+    .mi_wash_once, svg.mi_wash:hover .mi_wash_replay {
+      animation: var(--mi_wash_move) .8s ease-in-out
+    }
+    svg.mi_wash:hover .mi_wash_once { animation-duration: 0s }
+    @keyframes mi_wash_drip {
+      0%, 86%, 100% { transform: none }
+      10% { transform: translateY(-1.4px) scale(1.06,.95); animation-timing-function: ease-in }
+      23% { transform: translateY(1.4px) scale(.83,1.2) }
+      30% { transform: translateY(2.05px) scale(1.36,.38) }
+      37% { transform: translateY(1.98px) scale(0) }
+      42% { transform: translateY(-4px) scale(0) }
+      62% { transform: translateY(.25px) scale(.96,1.09) }
+      74% { transform: translateY(-.17px) scale(1.04,.95) }
+    }
+    @keyframes mi_wash_drop {
+      0%, 14%, 100% { transform: none }
+      25% { transform: translateY(-.55px) scale(1.05,.94); animation-timing-function: ease-in }
+      44% { transform: translateY(2.35px) scale(.82,1.21) }
+      52% { transform: translateY(4.2px) scale(1.32,.34) }
+      59% { transform: translateY(3.7px) scale(0) }
+      63% { transform: translateY(-5px) scale(0) }
+      81% { transform: translateY(.5px) scale(.94,1.12) }
+      91% { transform: translateY(-.15px) scale(1.04,.96) }
+    }
+    @keyframes mi_wash_catch {
+      0%, 22%, 100% { transform: none }
+      31% { transform: rotate(2.3deg) scale(1.01,.96) }
+      41% { transform: rotate(-.8deg) scale(.995,1.02) }
+      54% { transform: rotate(4deg) scale(1.015,.93) }
+      70% { transform: rotate(-2.2deg) scale(.99,1.035) }
+      84% { transform: rotate(.75deg) scale(1,.985) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_wash_once, svg.mi_wash:hover .mi_wash_replay { animation: none }
+    }
+  </style>
+  <g class="mi_wash_hand mi_wash_replay" fill="#FF4769">
+    <g class="mi_wash_hand mi_wash_once">
+      <path d="M1.6 14.35C1.6 12.85 2.16 11.69 3.25 10.58L8 5.7
+        A1.53 1.53 0 0 1 10.37 7.61L9.12 9.53Q8.55 10.4 9.65 10.4
+        H19.35A1.125 1.125 0 0 1 19.35 12.65H12.05A.5.5 0 0 0 12.05 13.65
+        H21.275A1.125 1.125 0 0 1 21.275 15.9H12.05A.5.5 0 0 0 12.05 16.9
+        H20.225A1.125 1.125 0 0 1 20.225 19.15H12.05A.5.5 0 0 0 12.05 20.15
+        H17.98A1.125 1.125 0 0 1 17.98 22.4H5.15C3.1 22.4 1.6 20.82 1.6 18.8Z"/>
+    </g>
+  </g>
+  <g fill="#DE2859">
+    <g class="mi_wash_small mi_wash_replay">
+      <g class="mi_wash_small mi_wash_once">
+        <path d="M12.76 5.45Q13.1 5 13.44 5.45C13.92 6.07 14.55 7.03 14.55 7.7A1.45 1.45 0 0 1 11.65 7.7C11.65 7.03 12.28 6.07 12.76 5.45Z"/>
+      </g>
+    </g>
+    <g class="mi_wash_large mi_wash_replay">
+      <g class="mi_wash_large mi_wash_once">
+        <path d="M18.12 1.84Q18.65 1.13 19.18 1.84C20.15 3.15 21.2 4.57 21.2 5.55A2.55 2.55 0 0 1 16.1 5.55C16.1 4.57 17.15 3.15 18.12 1.84Z"/>
+        <path d="M20.03 5.52Q19.97 6.47 19.07 6.81" fill="none" stroke="#FFF" stroke-linecap="round" stroke-width=".85"/>
+      </g>
+    </g>
+  </g>
+</svg>
