@@ -1855,5 +1855,6 @@ const gallery = {
   "mi_phishing": [6, "phishing"],
   "mi_https": [6, "https"],
   "mi_charging_station": [6, "charging_station"],
-  "mi_login": [6, "login"]
+  "mi_login": [6, "login"],
+  "mi_logout": [6, "logout"]
 }
