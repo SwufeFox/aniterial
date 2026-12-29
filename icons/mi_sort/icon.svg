@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sort" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_sort g, svg.mi_sort path { transform-origin: var(--mi_sort-origin) }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_sort g, svg.mi_sort:hover path { animation: var(--mi_sort-move) .8s ease-in-out }
+      svg.mi_sort:hover g { animation: none }
+    }
+    @keyframes mi_sort-rise {
+      0%, 4% { transform: translateY(12px); stroke-dashoffset: 0 }
+      12% { transform: translate(.4px,12.8px) scaleY(.84); stroke-dashoffset: 1.4 }
+      26% { transform: translate(9.5px,10.8px) scaleY(1.08); stroke-dashoffset: 10.5 }
+      47% { transform: translate(9.5px,-1px) scaleY(.88); stroke-dashoffset: 10.5 }
+      56% { transform: translate(9.5px,.12px) scaleY(1.05); stroke-dashoffset: 10.5 }
+      70% { transform: translate(-.78px,0) scaleY(.88); stroke-dashoffset: 0 }
+      80% { transform: translateX(.34px) scaleY(1.06) }
+      90% { transform: translateX(-.1px) scaleY(.98) }
+      100% { transform: none; stroke-dashoffset: 0 }
+    }
+    @keyframes mi_sort-yield {
+      0%, 8% { transform: none; stroke-dashoffset: 0 }
+      24%, 42% { transform: translateX(-.65px) scaleY(1.08); stroke-dashoffset: 6.75 }
+      55% { transform: translateX(7.4px) scaleY(.93); stroke-dashoffset: 0 }
+      68% { transform: translateX(7.2px) scaleY(1.06) }
+      82% { transform: translateX(-.72px) scaleY(.88) }
+      92% { transform: translateX(.26px) scaleY(1.04) }
+      100% { transform: none; stroke-dashoffset: 0 }
+    }
+    @keyframes mi_sort-drop {
+      0%, 35% { transform: translateY(-12px) }
+      46% { transform: translate(-.3px,-12.8px) scale(1.08,.86) }
+      54% { transform: translate(-.65px,-10.8px) scale(.91,1.08) }
+      65% { transform: translate(-.65px,-2px) scale(.92,1.13) }
+      73% { transform: translateY(1.2px) scale(1.16,.8) }
+      84% { transform: translateY(-.48px) scale(.94,1.09) }
+      93% { transform: translateY(.14px) scale(1.03,.97) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g style="--mi_sort-move:mi_sort-rise;--mi_sort-origin:12px 6px" stroke-dasharray="18 24">
+    <path d="M3.5 6H20.5" stroke="#977AFF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g style="--mi_sort-move:mi_sort-yield;--mi_sort-origin:8.625px 12px" stroke-dasharray="11.25 24">
+    <path d="M3.5 12H13.75" stroke="#977AFF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g style="--mi_sort-move:mi_sort-drop;--mi_sort-origin:1.75px 18px">
+    <path d="M3.5 18H7" stroke="#977AFF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

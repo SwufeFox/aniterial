@@ -920,5 +920,6 @@ const gallery = {
   "mi_rotate_90_degrees_cw": [1, "rotate_90_degrees_cw"],
   "mi_rotate_left": [1, "rotate_left"],
   "mi_rotate_right": [1, "rotate_right"],
-  "mi_360": [1, "360"]
+  "mi_360": [1, "360"],
+  "mi_sort": [1, "sort"]
 }
