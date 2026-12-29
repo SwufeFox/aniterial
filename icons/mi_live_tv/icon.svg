@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_live_tv" width="128" height="128" viewBox="0 0 24 24" fill="#0755E8">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_live_tv .part, svg.mi_live_tv:hover .part > g {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.32,0,.28,1);
+      }
+      svg.mi_live_tv:hover .part { animation-duration: 0s }
+    }
+    @keyframes mi_live_tv_case {
+      0%,100% { transform: none }
+      15% { transform: translateY(.45px) scale(1.055,.9) }
+      32% { transform: scale(.965,1.045) }
+      49% { transform: scale(1.018,.98) }
+      66% { transform: scale(.99,1.02) }
+      83% { transform: scale(1.006,.993) }
+    }
+    @keyframes mi_live_tv_left {
+      0%,72%,100% { transform: none }
+      14% { transform: rotate(24deg) scale(.9) }
+      30% { transform: rotate(-23deg) }
+      44% { transform: rotate(9deg) }
+      58% { transform: rotate(-5deg) }
+    }
+    @keyframes mi_live_tv_right {
+      0%,5%,78%,100% { transform: none }
+      19% { transform: rotate(-21deg) scale(.9) }
+      35% { transform: rotate(19deg) }
+      49% { transform: rotate(-10deg) }
+      63% { transform: rotate(4deg) }
+    }
+    @keyframes mi_live_tv_screen {
+      0%,7%,75%,100% { transform: none }
+      23%,28% { transform: scale(.84,.095) }
+      45% { transform: scale(1.025,1.085) }
+      59% { transform: scale(.99,.965) }
+    }
+    @keyframes mi_live_tv_play {
+      0%,100% { transform: none }
+      15%,43% { transform: scale(0) }
+      64% { transform: translateX(.32px) scale(1.19,1.14) }
+      78% { transform: translateX(-.12px) scale(.91,.96) }
+      90% { transform: scale(1.035,1.02) }
+    }
+  </style>
+  <g class="part" style="--motion:mi_live_tv_case;--pivot:12px 14px">
+    <g>
+      <g fill="#339CFF" stroke-width="1.28" stroke-linecap="round" style="--pivot:12px 6.45px">
+        <g class="part" style="--motion:mi_live_tv_left">
+          <g>
+            <path d="M12 6.45 7.8 2.25" stroke="#339CFF"/>
+            <circle cx="7.8" cy="2.25" r=".925"/>
+          </g>
+        </g>
+        <g class="part" style="--motion:mi_live_tv_right">
+          <g>
+            <path d="M12 6.45 16.2 2.25" stroke="#339CFF"/>
+            <circle cx="16.2" cy="2.25" r=".925"/>
+          </g>
+        </g>
+        <circle cx="12" cy="6.45" r="1.25"/>
+      </g>
+      <rect x="1.5" y="6.15" width="21" height="15.7" rx="4.2" fill="#339CFF"/>
+      <g class="part" style="--motion:mi_live_tv_screen">
+        <g><rect x="3.9" y="8.55" width="16.2" height="10.9" rx="2.4" fill="#FFF"/></g>
+      </g>
+      <g class="part" style="--motion:mi_live_tv_play">
+        <g>
+          <path d="M9.15 11.55C9.15 10.78 9.98 10.3 10.65 10.68L15.12 13.13C15.82 13.52 15.82 14.48 15.12 14.87L10.65 17.32C9.98 17.7 9.15 17.22 9.15 16.45Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
