@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_payments" role="img" aria-label="Payments">
+  <style>
+    .mi_payments_rear { transform-origin: 13.75px 14px; --mi_payments_move: mi_payments_fan }
+    .mi_payments_note { transform-origin: 10.25px 10px; --mi_payments_move: mi_payments_count }
+    .mi_payments_dot { transform-origin: 10.25px 10px; --mi_payments_move: mi_payments_flip }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_payments .mi_payments_play, svg.mi_payments:hover .mi_payments_again {
+        animation: var(--mi_payments_move) .8s cubic-bezier(.36,0,.24,1) both;
+      }
+      svg.mi_payments:hover .mi_payments_play { animation-duration: 0s }
+    }
+    @keyframes mi_payments_count {
+      0%, 100% { transform: none }
+      15% { transform: translate(1.25px,1.15px) rotate(4deg) scale(1.02,.9) }
+      41% { transform: translate(.12px,-1.55px) rotate(-16deg) scale(.96,1.02) }
+      65% { transform: translate(.35px,.48px) rotate(3.5deg) scale(1.02,.94) }
+      82% { transform: translate(0,-.2px) rotate(-1.5deg) scale(.99,1.025) }
+    }
+    @keyframes mi_payments_fan {
+      0%, 100% { transform: none }
+      23% { transform: translate(-1.8px,-1.65px) rotate(-4deg) scale(.94,.93) }
+      51% { transform: translate(-.45px,1.1px) rotate(12deg) scale(.96,1.03) }
+      73% { transform: translate(-.25px,-.45px) rotate(-3deg) scale(1,.97) }
+      88% { transform: translate(.1px,.18px) rotate(1deg) }
+    }
+    @keyframes mi_payments_flip {
+      0%, 22%, 100% { transform: none }
+      34% { transform: translate(.32px,.32px) scale(1.12,.9) }
+      49% { transform: translate(0,-.55px) scale(.1,1.14) }
+      64% { transform: translate(-.15px,.15px) scale(1.23,1.02) }
+      77% { transform: scale(.9,1.07) }
+      90% { transform: scale(1.04,.98) }
+    }
+  </style>
+  <g class="mi_payments_rear mi_payments_play">
+    <g class="mi_payments_rear mi_payments_again">
+      <path d="M5.5 18.75H19a2.4 2.4 0 0 0 2.4-2.4V8.25" fill="none" stroke="#22CA91" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_payments_note mi_payments_play">
+    <g class="mi_payments_note mi_payments_again">
+      <rect x="1.5" y="4.25" width="17.5" height="11.5" rx="2.9" fill="#977AFF"/>
+      <g class="mi_payments_dot mi_payments_play">
+        <circle class="mi_payments_dot mi_payments_again" cx="10.25" cy="10" r="2.95" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
