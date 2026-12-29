@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mark_unread_chat_alt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_mark_unread_chat_alt .bubble {
+      --unread-motion: mi-mark-unread-chat-alt-spring;
+      transform-origin: 12px 12px;
+    }
+    svg.mi_mark_unread_chat_alt .first {
+      --unread-motion: mi-mark-unread-chat-alt-first;
+      transform-origin: 4.65px 8.55px;
+    }
+    svg.mi_mark_unread_chat_alt .second {
+      --unread-motion: mi-mark-unread-chat-alt-second;
+      transform-origin: 4.65px 11.65px;
+    }
+    svg.mi_mark_unread_chat_alt .third {
+      --unread-motion: mi-mark-unread-chat-alt-third;
+      transform-origin: 4.65px 14.75px;
+    }
+    svg.mi_mark_unread_chat_alt .badge {
+      --unread-motion: mi-mark-unread-chat-alt-bounce;
+      transform-origin: 19.35px 4.75px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_mark_unread_chat_alt .load,
+      svg.mi_mark_unread_chat_alt:hover .replay {
+        transform-box: view-box;
+        animation: var(--unread-motion) .8s cubic-bezier(.3, 0, .25, 1) both;
+      }
+    }
+    @keyframes mi-mark-unread-chat-alt-spring {
+      0% { transform: translateY(1.4px) scale(.84, .69); }
+      20% { transform: translateY(-.48px) scale(.98, 1.064); }
+      36% { transform: translateY(.34px) scale(1.032, .946); }
+      50% { transform: translateY(-.16px) scale(.985, 1.023); }
+      67% { transform: translateY(.14px) scale(1.011, .98); }
+      82% { transform: translateY(-.06px) scale(.997, 1.006); }
+      100% { transform: none; }
+    }
+    @keyframes mi-mark-unread-chat-alt-first {
+      0%, 9% { transform: scale(0, .55); }
+      28% { transform: scale(.98, 1.14); }
+      38% { transform: scale(.94, .95); }
+      49%, 100% { transform: none; }
+    }
+    @keyframes mi-mark-unread-chat-alt-second {
+      0%, 19% { transform: scale(0, .55); }
+      39% { transform: scale(1.075, 1.09); }
+      49% { transform: scale(.965, .96); }
+      60%, 100% { transform: none; }
+    }
+    @keyframes mi-mark-unread-chat-alt-third {
+      0%, 29% { transform: scale(0, .55); }
+      49% { transform: scale(1.1, 1.12); }
+      59% { transform: scale(.95, .96); }
+      70%, 100% { transform: none; }
+    }
+    @keyframes mi-mark-unread-chat-alt-bounce {
+      0%, 39% { transform: translateY(1.4px) scale(0); }
+      56% { transform: translateY(-.27px) scale(1.065, 1.068); }
+      67% { transform: translateY(.51px) scale(1.08, .84); }
+      79% { transform: translateY(-.24px) scale(.93, 1.06); }
+      89% { transform: translateY(.12px) scale(1.035, .97); }
+      100% { transform: none; }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="bubble replay">
+    <g class="bubble load">
+      <path fill="#48B5FF" d="M7.2 2.8H15.14C15.48 2.8 15.57 2.96 15.45 3.25A4.18 4.18 0 0 0 21.93 8.04C22.16 7.86 22.31 7.98 22.34 8.29C22.4 9 22.4 9.62 22.4 10.45V12.87C22.4 16.82 20.21 18.98 16.47 18.98H11.96C10.52 18.98 9.89 19.36 8.78 20.36L7.42 21.59C6.87 22.08 6.5 22.24 6.03 22.24C5.14 22.24 4.81 21.62 4.77 20.71L4.72 19.69C4.69 19.05 4.53 18.69 4 18.35C2.37 17.3 1.6 15.59 1.6 12.94V8.81C1.6 4.92 3.61 2.8 7.2 2.8Z"/>
+      <g fill="#fff">
+        <g class="first replay">
+          <g class="first load"><rect x="4.65" y="7.65" width="10.55" height="1.8" rx=".9"/></g>
+        </g>
+        <g class="second replay">
+          <g class="second load"><rect x="4.65" y="10.75" width="12" height="1.8" rx=".9"/></g>
+        </g>
+        <g class="third replay">
+          <g class="third load"><rect x="4.65" y="13.85" width="8" height="1.8" rx=".9"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="badge replay">
+    <g class="badge load"><circle cx="19.35" cy="4.75" r="3.05" fill="#063BCC"/></g>
+  </g>
+</svg>
