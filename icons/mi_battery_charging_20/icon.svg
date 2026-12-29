@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_charging_20" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_battery_charging_20 .cell { --motion:mi_battery_charging_20_cell; transform-origin:12px 12px }
+    .mi_battery_charging_20 .level { --motion:mi_battery_charging_20_level; transform-origin:12px 18px }
+    .mi_battery_charging_20 .bolt { --motion:mi_battery_charging_20_bolt; transform-origin:12px 13px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_battery_charging_20 .play, svg.mi_battery_charging_20:hover .again {
+        animation:var(--motion) .8s cubic-bezier(.35,0,.24,1) both
+      }
+      svg.mi_battery_charging_20:hover .play { animation-duration:0s }
+    }
+    @keyframes mi_battery_charging_20_cell {
+      0%,21%,100% { transform:none }
+      32% { transform:translateY(.51px) scale(1.105,.895) }
+      49% { transform:translateY(-.28px) scale(.945,1.055) }
+      67% { transform:translateY(.13px) scale(1.028,.978) }
+      83% { transform:scale(.992,1.008) }
+    }
+    @keyframes mi_battery_charging_20_bolt {
+      0%,100% { transform:none }
+      16% { transform:translate(.79px,-2.15px) rotate(8deg) scale(.81,.68); animation-timing-function:cubic-bezier(.62,0,.89,.5) }
+      28% { transform:translate(-.38px,.92px) scale(.94,1.13) }
+      36% { transform:translate(-.18px,1px) scale(1.14,.87) }
+      53% { transform:translate(.15px,-.38px) scale(.98,1.045) }
+      72% { transform:translateY(.14px) scale(1.015,.98) }
+    }
+    @keyframes mi_battery_charging_20_level {
+      0%,24%,100% { transform:none }
+      34% { transform:translateY(1.22px) skewY(-8deg) }
+      50% { transform:translateY(-2.08px) skewY(10deg) }
+      66% { transform:translateY(.68px) skewY(-5deg) }
+      81% { transform:translateY(-.26px) skewY(2deg) }
+      92% { transform:translateY(.07px) skewY(-.65deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_charging_20_shell">
+      <rect x="6.5" y="4" width="11" height="18" rx="2.1"/>
+    </clipPath>
+  </defs>
+  <g class="cell play">
+    <g class="cell again" fill="#FFDA86">
+      <path d="M10 5V2.95Q10 2 10.95 2h2.1Q14 2 14 2.95V5Z"/>
+      <g clip-path="url(#mi_battery_charging_20_shell)">
+        <path d="M6 3h12v20H6Z"/>
+        <g class="level play">
+          <g class="level again">
+            <path fill="#FF9D14" d="M5 18h14v9H5Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="bolt play">
+        <g class="bolt again">
+          <path fill="#FFF" stroke="#C57200" stroke-width=".68" stroke-linejoin="round"
+            d="M13.91 7.86C14.08 6.91 13.22 6.66 12.69 7.46L8.94 13.12C8.46 13.86 8.77 14.43 9.59 14.43H10.85L10.06 18.29C9.88 19.24 10.75 19.48 11.3 18.66L15.06 12.96C15.55 12.23 15.21 11.66 14.41 11.66H13.15Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
