@@ -1035,5 +1035,6 @@ const gallery = {
   "mi_wrap_text": [2, "wrap_text"],
   "mi_format_bold": [2, "format_bold"],
   "mi_format_clear": [2, "format_clear"],
-  "mi_format_color_fill": [2, "format_color_fill"]
+  "mi_format_color_fill": [2, "format_color_fill"],
+  "mi_format_color_reset": [2, "format_color_reset"]
 }
