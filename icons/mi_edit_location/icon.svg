@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_edit_location" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_edit_location_pin{transform-origin:12px 22px;animation:mi_edit_location_bounce .8s ease-in-out}
+    .mi_edit_location_pen{transform-origin:8.36px 13.34px;animation:mi_edit_location_write .8s ease-in-out}
+    .mi_edit_location_cap{transform-origin:14px 7.76px;animation:mi_edit_location_flick .8s ease-in-out}
+    .mi_edit_location_ink{animation:mi_edit_location_draw .8s ease-in-out}
+    svg.mi_edit_location:not(:hover) .mi_edit_location_replay{animation:none}
+    svg.mi_edit_location:hover .mi_edit_location_once{transform:none!important;stroke-dashoffset:105!important}
+    @keyframes mi_edit_location_bounce{
+      0%,100%{transform:none}
+      14%{transform:rotate(-3deg) scale(1.09,.9)}
+      30%{transform:rotate(2deg) scale(.96,1.045)}
+      50%{transform:rotate(-1.5deg) scale(1.04,.96)}
+      66%{transform:rotate(3deg) scale(.97,1.035)}
+      82%{transform:rotate(-1deg) scale(1.025,.98)}
+    }
+    @keyframes mi_edit_location_write{
+      0%,100%{transform:none}
+      16%{transform:translate(-.96px,-.79px) rotate(10deg) scale(.88)}
+      32%{transform:translate(.84px,1.16px) rotate(4deg) scale(.93)}
+      48%{transform:translate(2.84px,-.49px) rotate(-11deg) scale(.8)}
+      59%{transform:translate(4.26px,.19px) rotate(-10deg) scale(.8)}
+      72%{transform:translate(2px,-1.75px) rotate(2deg) scale(.87)}
+      86%{transform:translate(-.34px,.28px) rotate(-3deg) scale(1.035)}
+    }
+    @keyframes mi_edit_location_flick{
+      0%,19%,100%{transform:none}
+      36%{transform:translate(.33px,-.33px) rotate(5deg)}
+      54%{transform:translate(-.1px,.1px)}
+      73%{transform:translate(.37px,-.37px) rotate(-7deg)}
+      90%{transform:translate(-.12px,.12px)}
+    }
+    @keyframes mi_edit_location_draw{
+      0%,16%{stroke-dashoffset:105}
+      32%{stroke-dashoffset:61}
+      48%{stroke-dashoffset:23}
+      59%{stroke-dashoffset:0}
+      82%,100%{stroke-dashoffset:-105}
+    }
+    @media (prefers-reduced-motion:reduce){
+      svg.mi_edit_location *{animation:none!important}
+    }
+  </style>
+  <g class="mi_edit_location_pin mi_edit_location_once">
+    <g class="mi_edit_location_pin mi_edit_location_replay">
+      <path fill="#D71855" d="M6.58 16.53C8.12 18.62 9.9 20.57 11.12 21.72Q12 22.52 12.88 21.72C14.1 20.57 15.88 18.62 17.42 16.53Q12 17.7 6.58 16.53Z"/>
+      <path fill="#FF4769" d="M12 1.9C16.48 1.9 20 5.37 20 9.76C20 12.08 18.95 14.46 17.42 16.53C15.77 18.37 13.58 20.33 12 20.33S8.23 18.37 6.58 16.53C5.05 14.46 4 12.08 4 9.76C4 5.37 7.52 1.9 12 1.9Z"/>
+      <g class="mi_edit_location_ink mi_edit_location_once" stroke-dashoffset="105">
+        <g class="mi_edit_location_ink mi_edit_location_replay">
+          <path d="M7.4 12.55 9.2 14.5 11.2 12.85 12.62 13.53" pathLength="100" fill="none" stroke="#fff" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100 110"/>
+        </g>
+      </g>
+      <g class="mi_edit_location_pen mi_edit_location_once" fill="#fff">
+        <g class="mi_edit_location_pen mi_edit_location_replay">
+          <path d="M12.25 7.5 14.25 9.5 10.93 12.82Q10.67 13.08 10.24 13.18L8.78 13.53Q8.05 13.7 8.22 12.97L8.57 11.51Q8.67 11.08 8.93 10.82Z"/>
+          <g class="mi_edit_location_cap mi_edit_location_once">
+            <g class="mi_edit_location_cap mi_edit_location_replay">
+              <path d="M13 6.75 13.53 6.22A1.06 1.06 0 0 1 15.03 6.22L15.53 6.72A1.06 1.06 0 0 1 15.53 8.22L15 8.75Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
