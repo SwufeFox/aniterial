@@ -504,5 +504,6 @@ const gallery = {
   "mi_psychology": [3, "psychology"],
   "mi_psychology_alt": [3, "psychology_alt"],
   "mi_male": [3, "male"],
-  "mi_female": [3, "female"]
+  "mi_female": [3, "female"],
+  "mi_transgender": [3, "transgender"]
 }
