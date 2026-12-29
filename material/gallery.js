@@ -1395,5 +1395,6 @@ const gallery = {
   "mi_flight_takeoff": [7, "flight_takeoff"],
   "mi_flight_land": [7, "flight_land"],
   "mi_local_airport": [7, "local_airport"],
-  "mi_connecting_airports": [7, "connecting_airports"]
+  "mi_connecting_airports": [7, "connecting_airports"],
+  "mi_airlines": [7, "airlines"]
 }

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_airlines" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_airlines_sweep {
+      0%,100% { transform: none }
+      16% { transform: skewX(12deg) scale(1.04,.81) }
+      39% { transform: skewX(-4deg) scale(.94,1.1) }
+      59% { transform: skewX(3deg) scale(1.02,.957) }
+      78% { transform: skewX(-1deg) scale(.99,1.016) }
+    }
+    @keyframes mi_airlines_stream {
+      0%,12%,100% { transform: none }
+      29% { transform: translateX(1.5px) scaleY(.54) }
+      52% { transform: translateX(-.7px) scaleY(1.19) }
+      70% { transform: translateX(.25px) scaleY(.93) }
+      86% { transform: scaleY(1.025) }
+    }
+    @keyframes mi_airlines_echo {
+      0%,17%,100% { transform: none }
+      33% { transform: translate(-1.2px,1.9px) scale(.86,.65) }
+      53% { transform: translate(.48px,-.72px) scale(1.1,1.2) }
+      71% { transform: translate(-.16px,.35px) scale(1.01,.9) }
+      86% { transform: translate(.06px,-.13px) scale(1.02,1.04) }
+    }
+    .mi_airlines_fin { transform-origin: 11px 20.75px }
+    .mi_airlines_panel { transform-origin: 2px 20.75px }
+    .mi_airlines_roundel { transform-origin: 15.4px 10.65px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_airlines_fin > .mi_airlines_fin, svg.mi_airlines:hover .mi_airlines_fly {
+        animation: mi_airlines_sweep .8s ease-in-out
+      }
+      .mi_airlines_panel > .mi_airlines_panel, svg.mi_airlines:hover .mi_airlines_wave {
+        animation: mi_airlines_stream .8s ease-in-out
+      }
+      .mi_airlines_roundel > .mi_airlines_roundel, svg.mi_airlines:hover .mi_airlines_pop {
+        animation: mi_airlines_echo .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_airlines_profile" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="white" d="M1.62 19.72 11.9 4.68A3.3 3.3 0 0 1 14.62 3.25h5.76c1.32 0 2.27 1.13 2.03 2.43l-2.67 14.18c-.1.53-.54.89-1.08.89H2.17c-.56 0-.87-.58-.55-1.03Z"/>
+      <g class="mi_airlines_roundel mi_airlines_pop">
+        <g class="mi_airlines_roundel">
+          <circle cx="15.4" cy="10.65" r="2.68" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_airlines_fin mi_airlines_fly">
+    <g class="mi_airlines_fin" mask="url(#mi_airlines_profile)">
+      <path fill="#339CFF" d="M0 0H24V24H0Z"/>
+      <g class="mi_airlines_panel mi_airlines_wave">
+        <g class="mi_airlines_panel">
+          <path fill="#0875EB" d="M-2 20.55C9 19.43 18.1 17.14 25 7.25V25H-2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
