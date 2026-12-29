@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_egg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_egg_shell { transform-origin: 12px 22.35px }
+    .mi_egg_gleam { transform-origin: 11.5px 13.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_egg_start.mi_egg_shell, svg.mi_egg:hover .mi_egg_replay.mi_egg_shell {
+        animation: mi_egg_rock .8s ease-in-out;
+      }
+      .mi_egg_start.mi_egg_gleam, svg.mi_egg:hover .mi_egg_replay.mi_egg_gleam {
+        animation: mi_egg_glide .8s ease-in-out;
+      }
+      svg.mi_egg:hover .mi_egg_start { animation-duration: 0s }
+    }
+    @keyframes mi_egg_rock {
+      0%, 100% { transform: none }
+      10% { transform: rotate(3deg) scale(1.055,.93) }
+      29% { transform: translateY(-.28px) rotate(-15deg) scale(.98,1.025) }
+      48% { transform: translateY(-.16px) rotate(11deg) scale(1.015,.98) }
+      65% { transform: rotate(-6deg) scale(.99,1.015) }
+      80% { transform: rotate(2.7deg) scale(1.012,.985) }
+      92% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_egg_glide {
+      0%, 10%, 100% { transform: none }
+      17% { transform: rotate(-5deg) }
+      35% { transform: rotate(17deg) scale(.94) }
+      55% { transform: rotate(-13deg) }
+      72% { transform: rotate(7deg) scale(.98) }
+      87% { transform: rotate(-3deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_egg_contour">
+      <path d="M12 1.65C8.1 1.65 4 9 4 14.4C4 18.85 7.55 22.35 12 22.35S20 18.85 20 14.4C20 9 15.9 1.65 12 1.65Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_egg_shell mi_egg_start">
+    <g class="mi_egg_shell mi_egg_replay">
+      <g clip-path="url(#mi_egg_contour)">
+        <path fill="#06AC79" d="M0 0H24V24H0Z"/>
+        <path fill="#22CA91" d="M0 0H12.9C16.15 4 17.85 8.05 17.85 11.85C17.85 16.9 14.35 20.42 10.05 20.42C6.25 20.42 3.6 18.42 0 14Z"/>
+        <g class="mi_egg_gleam mi_egg_start">
+          <g class="mi_egg_gleam mi_egg_replay">
+            <path fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" d="M6.75 13.25C6.75 16.3 8.84 18.2 11.85 18"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
