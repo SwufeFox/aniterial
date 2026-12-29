@@ -1800,5 +1800,6 @@ const gallery = {
   "mi_safety_check": [6, "safety_check"],
   "mi_safety_divider": [6, "safety_divider"],
   "mi_add_moderator": [6, "add_moderator"],
-  "mi_remove_moderator": [6, "remove_moderator"]
+  "mi_remove_moderator": [6, "remove_moderator"],
+  "mi_blind": [6, "blind"]
 }
