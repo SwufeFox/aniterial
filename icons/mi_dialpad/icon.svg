@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_dialpad" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @keyframes mi_dialpad_press {
+      0%,100% { transform: translateY(0) scale(1); fill: #FF4769 }
+      21%,31% { transform: translateY(.66px) scale(.82,.56); fill: #CF0040 }
+      54% { transform: translateY(-.18px) scale(1.04,1.11); fill: #FF4769 }
+      73% { transform: translateY(.08px) scale(1.045,.935) }
+      88% { transform: translateY(-.025px) scale(.99,1.025) }
+    }
+    @keyframes mi_dialpad_echo {
+      0%,100% { transform: translateY(0) scale(1) }
+      27% { transform: translateY(.19px) scale(1.055,.88) }
+      60% { transform: translateY(-.12px) scale(.97,1.065) }
+      81% { transform: translateY(.035px) scale(1.015,.98) }
+    }
+    svg.mi_dialpad .echo { --beat: mi_dialpad_echo; --span: 200ms }
+    svg.mi_dialpad .key, svg.mi_dialpad:hover .key use {
+      transform-origin: 0 0;
+      animation: var(--beat,mi_dialpad_press) var(--span,280ms) ease-in-out var(--tap);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_dialpad .key, svg.mi_dialpad:hover .key use { animation: none }
+    }
+  </style>
+  <defs>
+    <g id="mi_dialpad_button">
+      <circle r="2.1"/>
+      <path fill="#D00640" d="M-2.016 .588 Q0 2.36 2.016 .588 A2.1 2.1 0 0 1-2.016 .588Z"/>
+    </g>
+  </defs>
+  <g transform="translate(6.4 3.6)" style="--tap:0ms"><g class="key"><use xlink:href="#mi_dialpad_button"/></g></g>
+  <g transform="translate(12 3.6)" style="--tap:56ms"><g class="key echo"><use xlink:href="#mi_dialpad_button"/></g></g>
+  <g transform="translate(17.6 3.6)" style="--tap:260ms"><g class="key"><use xlink:href="#mi_dialpad_button"/></g></g>
+
+  <g transform="translate(6.4 9.2)" style="--tap:184ms"><g class="key echo"><use xlink:href="#mi_dialpad_button"/></g></g>
+  <g transform="translate(12 9.2)" style="--tap:130ms"><g class="key"><use xlink:href="#mi_dialpad_button"/></g></g>
+  <g transform="translate(17.6 9.2)" style="--tap:320ms"><g class="key echo"><use xlink:href="#mi_dialpad_button"/></g></g>
+
+  <g transform="translate(6.4 14.8)" style="--tap:600ms"><g class="key echo"><use xlink:href="#mi_dialpad_button"/></g></g>
+  <g transform="translate(12 14.8)" style="--tap:444ms"><g class="key echo"><use xlink:href="#mi_dialpad_button"/></g></g>
+  <g transform="translate(17.6 14.8)" style="--tap:390ms"><g class="key"><use xlink:href="#mi_dialpad_button"/></g></g>
+
+  <g transform="translate(12 20.4)" style="--tap:520ms"><g class="key"><use xlink:href="#mi_dialpad_button"/></g></g>
+</svg>
