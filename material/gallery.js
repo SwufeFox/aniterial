@@ -957,5 +957,6 @@ const gallery = {
   "mi_backup_table": [2, "backup_table"],
   "mi_attachment": [2, "attachment"],
   "mi_book": [2, "book"],
-  "mi_local_library": [2, "local_library"]
+  "mi_local_library": [2, "local_library"],
+  "mi_library_add": [2, "library_add", "my_library_add"]
 }

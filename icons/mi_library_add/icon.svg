@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_library_add" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_library_add_stack {
+      0%,24%,100% { transform:none }
+      41% { transform:translate(-.52px,.52px) scale(.97) }
+      60% { transform:translate(.14px,-.14px) scale(1.02) }
+      78% { transform:translate(-.06px,.06px) scale(.995) }
+    }
+    @keyframes mi_library_add_slide {
+      0% { transform:translate(2.5px,-2.5px) rotate(9deg) scale(.61) }
+      34% { transform:translate(-.56px,.8px) rotate(-2deg) scale(1.045,.94) }
+      52% { transform:translate(.19px,-.18px) rotate(.9deg) scale(.98,1.025) }
+      70% { transform:translate(-.08px,.09px) rotate(-.3deg) scale(1.01,.99) }
+      88%,100% { transform:none }
+    }
+    @keyframes mi_library_add_pop {
+      0%,26% { transform:rotate(-22deg) scale(0) }
+      54% { transform:rotate(7deg) scale(1.18,1.23) }
+      70% { transform:rotate(-3deg) scale(.96,.89) }
+      86% { transform:rotate(1deg) scale(1.025,1.045) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_library_add_rim > g, svg.mi_library_add:hover .mi_library_add_rim {
+        transform-origin:10.05px 13.95px;
+        animation:mi_library_add_stack .8s ease-in-out;
+      }
+      .mi_library_add_card > g, svg.mi_library_add:hover .mi_library_add_card {
+        transform-origin:13.95px 10.05px;
+        animation:mi_library_add_slide .8s cubic-bezier(.32,.04,.25,1);
+      }
+      .mi_library_add_plus > g, svg.mi_library_add:hover .mi_library_add_plus {
+        transform-origin:13.95px 10.05px;
+        animation:mi_library_add_pop .8s cubic-bezier(.3,.08,.26,1);
+      }
+    }
+  </style>
+  <g class="mi_library_add_rim">
+    <g>
+      <path d="M2.9 6.8V18.9A2.2 2.2 0 0 0 5.1 21.1H17.2" fill="none" stroke="#087BEB" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_library_add_card">
+    <g>
+      <rect x="5.6" y="1.7" width="16.7" height="16.7" rx="2.8" fill="#339CFF"/>
+      <g class="mi_library_add_plus">
+        <g>
+          <path d="M10 10.05H17.9M13.95 6.1V14" fill="none" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
