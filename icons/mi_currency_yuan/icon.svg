@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_currency_yuan" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF982C" stroke-width="2.4" stroke-linecap="round">
+  <style>
+    @keyframes mi_currency_yuan_bounce {
+      0% { transform: scale(1.02,.96) }
+      17% { transform: scale(1.065,.87) }
+      38% { transform: scale(.96,1.035) }
+      56% { transform: scale(1.022,.97) }
+      74% { transform: scale(.99,1.012) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_currency_yuan_close {
+      0% { transform: rotate(calc(-10deg * var(--mi_currency_yuan_side))) }
+      14% { transform: rotate(calc(-15deg * var(--mi_currency_yuan_side))) }
+      34% { transform: rotate(calc(8deg * var(--mi_currency_yuan_side))) }
+      53% { transform: rotate(calc(-4deg * var(--mi_currency_yuan_side))) }
+      70% { transform: rotate(calc(1.5deg * var(--mi_currency_yuan_side))) }
+      88%, 100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_currency_yuan_sweep {
+      0%, 22% { transform: translateX(-3.3px) scaleX(.58) }
+      47% { transform: translateX(1.05px) scaleX(1.12) }
+      64% { transform: translateX(-.45px) scaleX(.94) }
+      81% { transform: translateX(.14px) scaleX(1.025) }
+      100% { transform: translateX(0) scaleX(1) }
+    }
+    .mi_currency_yuan_body { --mi_currency_yuan_motion: mi_currency_yuan_bounce }
+    .mi_currency_yuan_left { --mi_currency_yuan_side: 1; --mi_currency_yuan_motion: mi_currency_yuan_close }
+    .mi_currency_yuan_right { --mi_currency_yuan_side: -1; --mi_currency_yuan_motion: mi_currency_yuan_close }
+    .mi_currency_yuan_bar { --mi_currency_yuan_motion: mi_currency_yuan_sweep }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_currency_yuan .mi_currency_yuan_load,
+      svg.mi_currency_yuan:hover .mi_currency_yuan_load > g {
+        transform-origin: 12px 13px;
+        animation: var(--mi_currency_yuan_motion) .8s cubic-bezier(.35,0,.3,1);
+      }
+      svg.mi_currency_yuan:hover .mi_currency_yuan_load { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_currency_yuan_load mi_currency_yuan_body">
+    <g>
+      <path d="M12 13V20.8"/>
+      <g class="mi_currency_yuan_load mi_currency_yuan_left">
+        <g><path d="M6 3.2 12 13"/></g>
+      </g>
+      <g class="mi_currency_yuan_load mi_currency_yuan_right">
+        <g><path d="M18 3.2 12 13"/></g>
+      </g>
+      <g class="mi_currency_yuan_load mi_currency_yuan_bar">
+        <g><path d="M6.3 13H17.7" stroke="#FFC544"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
