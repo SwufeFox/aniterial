@@ -1270,5 +1270,6 @@ const gallery = {
   "mi_filter_2": [4, "filter_2"],
   "mi_filter_3": [4, "filter_3"],
   "mi_filter_4": [4, "filter_4"],
-  "mi_filter_5": [4, "filter_5"]
+  "mi_filter_5": [4, "filter_5"],
+  "mi_filter_6": [4, "filter_6"]
 }
