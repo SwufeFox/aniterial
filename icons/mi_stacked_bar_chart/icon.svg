@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_stacked_bar_chart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_stacked_bar_chart_grow {
+      0%   { transform:scale(1.09,.32) }
+      35%  { transform:scale(.96,1.035) }
+      51%  { transform:scale(1.035,.958) }
+      64%  { transform:scale(1,1) }
+      70%  { transform:scale(1.05,.956) }
+      84%  { transform:scale(.985,1.016) }
+      100% { transform:none }
+    }
+    @keyframes mi_stacked_bar_chart_hop {
+      0%   { transform:translateY(var(--start)) scale(1.09,.76) }
+      35%  { transform:translateY(-.45px) scale(.95,1.07) }
+      51%  { transform:translateY(var(--lift)) scale(1.02,.99) }
+      64%  { transform:translateY(.3px) }
+      70%  { transform:translateY(.76px) scale(1.12,.75) }
+      85%  { transform:translateY(-.4px) scale(.95,1.055) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_stacked_bar_chart_base { --motion:mi_stacked_bar_chart_grow; --pivot:22px }
+      .mi_stacked_bar_chart_cap { --motion:mi_stacked_bar_chart_hop }
+      svg.mi_stacked_bar_chart:hover .mi_stacked_bar_chart_stack path { transform:none !important }
+      .mi_stacked_bar_chart_stack path,
+      svg.mi_stacked_bar_chart:hover .mi_stacked_bar_chart_stack > g {
+        transform-origin:var(--axis) var(--pivot);
+        animation:var(--motion) .64s cubic-bezier(.33,0,.27,1) var(--delay) both;
+      }
+    }
+  </style>
+  <g class="mi_stacked_bar_chart_stack" style="--axis:4.75px;--delay:0s;--start:9.5px;--lift:-1.15px">
+    <g class="mi_stacked_bar_chart_base" fill="#DE410C">
+      <path d="M2 8H7.5V19.25a2.75 2.75 0 0 1-5.5 0Z"/>
+    </g>
+    <g class="mi_stacked_bar_chart_cap" style="--pivot:7px" fill="#FF602D">
+      <path d="M2 7V4.75a2.75 2.75 0 0 1 5.5 0V7Z"/>
+    </g>
+  </g>
+  <g class="mi_stacked_bar_chart_stack" style="--axis:12px;--delay:.08s;--start:6.8px;--lift:-2.1px">
+    <g class="mi_stacked_bar_chart_base" fill="#DE410C">
+      <path d="M9.25 12H14.75V19.25a2.75 2.75 0 0 1-5.5 0Z"/>
+    </g>
+    <g class="mi_stacked_bar_chart_cap" style="--pivot:11px" fill="#FF602D">
+      <path d="M9.25 11V8.75a2.75 2.75 0 0 1 5.5 0V11Z"/>
+    </g>
+  </g>
+  <g class="mi_stacked_bar_chart_stack" style="--axis:19.25px;--delay:.16s;--start:4.1px;--lift:-2.65px">
+    <g class="mi_stacked_bar_chart_base" fill="#DE410C">
+      <path d="M16.5 16H22V19.25a2.75 2.75 0 0 1-5.5 0Z"/>
+    </g>
+    <g class="mi_stacked_bar_chart_cap" style="--pivot:15px" fill="#FF602D">
+      <path d="M16.5 15V12.75a2.75 2.75 0 0 1 5.5 0V15Z"/>
+    </g>
+  </g>
+</svg>

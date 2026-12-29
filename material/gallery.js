@@ -1099,5 +1099,6 @@ const gallery = {
   "mi_bar_chart": [2, "bar_chart"],
   "mi_analytics": [2, "analytics"],
   "mi_insert_chart": [2, "insert_chart"],
-  "mi_insert_chart_outlined": [2, "insert_chart_outlined"]
+  "mi_insert_chart_outlined": [2, "insert_chart_outlined"],
+  "mi_stacked_bar_chart": [2, "stacked_bar_chart"]
 }
