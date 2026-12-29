@@ -981,5 +981,6 @@ const gallery = {
   "mi_loyalty": [2, "loyalty"],
   "mi_sticky_note_2": [2, "sticky_note_2"],
   "mi_view_kanban": [2, "view_kanban"],
-  "mi_view_sidebar": [2, "view_sidebar"]
+  "mi_view_sidebar": [2, "view_sidebar"],
+  "mi_label_off": [2, "label_off"]
 }
