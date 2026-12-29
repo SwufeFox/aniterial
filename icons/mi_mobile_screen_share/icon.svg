@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mobile_screen_share" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mobile screen share">
+  <style>
+    svg.mi_mobile_screen_share .phone { transform-origin: 12px 12px }
+    svg.mi_mobile_screen_share .home { transform-origin: 12px 20.85px }
+    svg.mi_mobile_screen_share .share { transform-origin: 12px 11.4px }
+
+    @keyframes mi_mobile_screen_share_phone {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.2px,.5px) rotate(-3deg) scale(1.06,.93) }
+      34% { transform: translate(.42px,-.14px) rotate(4deg) scale(.97,1.025) }
+      47% { transform: translate(-.85px,0) rotate(-6deg) scale(.985,1.015) }
+      65% { transform: translate(.28px,.14px) rotate(2.2deg) scale(1.025,.975) }
+      82% { transform: translate(-.1px,0) rotate(-.9deg) scale(.99,1.01) }
+    }
+    @keyframes mi_mobile_screen_share_arrow {
+      0%, 100% { transform: none }
+      21% { transform: translate(-.9px,1.15px) rotate(9deg) scale(.78,1.04) }
+      39% { transform: translate(3.35px,-.95px) rotate(-8deg) scale(1.24,.85) }
+      49% { transform: translate(5.1px,-1.65px) rotate(-3deg) scale(1.08,1.02) }
+      69% { transform: translate(-.46px,.28px) rotate(4deg) scale(.91,1.07) }
+      84% { transform: translate(.29px,-.13px) rotate(-1.6deg) scale(1.035,.97) }
+    }
+    @keyframes mi_mobile_screen_share_home {
+      0%, 23%, 100% { transform: none }
+      37% { transform: translateX(-.4px) scale(.75,1.22) }
+      54% { transform: translateX(.68px) scale(1.25,.82) }
+      71% { transform: translateX(-.23px) scale(.88,1.1) }
+      87% { transform: translateX(.07px) scale(1.04,.97) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_mobile_screen_share .phone.start,
+      svg.mi_mobile_screen_share:hover .phone.replay {
+        animation: mi_mobile_screen_share_phone .8s ease-in-out 1;
+      }
+      svg.mi_mobile_screen_share .share.start,
+      svg.mi_mobile_screen_share:hover .share.replay {
+        animation: mi_mobile_screen_share_arrow .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+      svg.mi_mobile_screen_share .home.start,
+      svg.mi_mobile_screen_share:hover .home.replay {
+        animation: mi_mobile_screen_share_home .8s ease-in-out 1;
+      }
+      svg.mi_mobile_screen_share:hover .start { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="phone start">
+    <g class="phone replay">
+      <path fill="#339CFF" fill-rule="evenodd" d="
+        M8 1.7H16C17.78 1.7 18.75 2.72 18.75 4.5V19.5
+        C18.75 21.28 17.78 22.3 16 22.3H8
+        C6.22 22.3 5.25 21.28 5.25 19.5V4.5
+        C5.25 2.72 6.22 1.7 8 1.7Z
+        M8.1 4.2H15.9Q17.15 4.2 17.15 5.45V18.15
+        Q17.15 19.4 15.9 19.4H8.1Q6.85 19.4 6.85 18.15
+        V5.45Q6.85 4.2 8.1 4.2Z"/>
+      <g class="home start">
+        <g class="home replay">
+          <rect x="9.5" y="20.35" width="5" height="1" rx=".5" fill="#0646E9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="share start">
+    <g class="share replay">
+      <path fill="#0646E9" d="
+        M7.65 15.18C7.85 12.26 9.67 10.2 12.6 10.15V8.68
+        C12.6 8.1 13.22 7.81 13.67 8.19L16.17 10.7
+        Q16.86 11.35 16.17 12L13.67 14.34
+        C13.2 14.77 12.6 14.43 12.6 13.88V12.53
+        C10.65 12.52 9.08 13.58 8.24 15.34
+        C8.09 15.67 7.62 15.57 7.65 15.18Z"/>
+    </g>
+  </g>
+</svg>
