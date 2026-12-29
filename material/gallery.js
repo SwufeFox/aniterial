@@ -674,5 +674,6 @@ const gallery = {
   "mi_earbuds_battery": [4, "earbuds_battery"],
   "mi_headphones_battery": [4, "headphones_battery"],
   "mi_headset": [4, "headset"],
-  "mi_headset_mic": [4, "headset_mic"]
+  "mi_headset_mic": [4, "headset_mic"],
+  "mi_headset_off": [4, "headset_off"]
 }
