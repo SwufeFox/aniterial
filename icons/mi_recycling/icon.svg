@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_recycling">
+  <style>
+    @keyframes mi_recycling_turn {
+      0%,100% { transform: rotate(0) scale(1) }
+      15% { transform: rotate(-6deg) scale(.99,.91) }
+      54% { transform: rotate(11deg) scale(.965,1.005) }
+      80% { transform: rotate(-2deg) scale(1.015,.98) }
+      92% { transform: rotate(.7deg) scale(.996,1.006) }
+    }
+    @keyframes mi_recycling_fold {
+      0%,100% { transform: scale(1) }
+      22% { transform: skewX(9deg) scale(.96,.63) }
+      48% { transform: skewX(-3deg) scale(1.025,1.06) }
+      73% { transform: skewX(1deg) scale(.99,.965) }
+    }
+    @keyframes mi_recycling_send {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(1.01,.98) }
+      36% { transform: scale(.82,1.065) }
+      61% { transform: scale(1.045,.93) }
+      83% { transform: scale(.974,1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_recycling .mi_recycling_loop,
+      svg.mi_recycling:hover .mi_recycling_loop > g {
+        transform-origin: 12px 13.25px;
+        animation: mi_recycling_turn .8s ease-in-out;
+      }
+      svg.mi_recycling .mi_recycling_flap,
+      svg.mi_recycling:hover .mi_recycling_flap > path {
+        transform-origin: 19.5px 15.7px;
+        animation: mi_recycling_fold .44s ease-in-out var(--mi_recycling_delay,0s);
+      }
+      svg.mi_recycling .mi_recycling_front,
+      svg.mi_recycling:hover .mi_recycling_front > path {
+        transform-origin: 19.5px 16.65px;
+        animation: mi_recycling_send .44s ease-in-out var(--mi_recycling_delay,0s);
+      }
+      svg.mi_recycling:hover .mi_recycling_loop,
+      svg.mi_recycling:hover .mi_recycling_flap,
+      svg.mi_recycling:hover .mi_recycling_front { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_recycling_loop">
+    <g>
+      <g transform="rotate(-120 12 13.25)">
+        <g class="mi_recycling_flap" fill="#06AC79">
+          <path d="M17.1 13.32Q16.72 12.65 17.39 12.26L19.51 11.04Q20.18 10.65 20.57 11.33L21.84 13.53C22.55 14.76 21.68 15.15 20.25 15.15H18.15Z"/>
+        </g>
+        <g class="mi_recycling_front" fill="#22CA91">
+          <path d="M11.48 18.12L14.12 15.44C14.56 14.99 15.22 15.26 15.22 15.9V16.65H19.93Q21.22 16.65 21.85 16.31L20.19 19.17Q19.3 20.7 17.55 20.7H15.22V21.45C15.22 22.09 14.56 22.36 14.12 21.91L11.48 19.23Q10.92 18.675 11.48 18.12Z"/>
+        </g>
+      </g>
+      <g style="--mi_recycling_delay:.18s">
+        <g class="mi_recycling_flap" fill="#06AC79">
+          <path d="M17.1 13.32Q16.72 12.65 17.39 12.26L19.51 11.04Q20.18 10.65 20.57 11.33L21.84 13.53C22.55 14.76 21.68 15.15 20.25 15.15H18.15Z"/>
+        </g>
+        <g class="mi_recycling_front" fill="#22CA91">
+          <path d="M11.48 18.12L14.12 15.44C14.56 14.99 15.22 15.26 15.22 15.9V16.65H19.93Q21.22 16.65 21.85 16.31L20.19 19.17Q19.3 20.7 17.55 20.7H15.22V21.45C15.22 22.09 14.56 22.36 14.12 21.91L11.48 19.23Q10.92 18.675 11.48 18.12Z"/>
+        </g>
+      </g>
+      <g transform="rotate(120 12 13.25)" style="--mi_recycling_delay:.36s">
+        <g class="mi_recycling_flap" fill="#06AC79">
+          <path d="M17.1 13.32Q16.72 12.65 17.39 12.26L19.51 11.04Q20.18 10.65 20.57 11.33L21.84 13.53C22.55 14.76 21.68 15.15 20.25 15.15H18.15Z"/>
+        </g>
+        <g class="mi_recycling_front" fill="#22CA91">
+          <path d="M11.48 18.12L14.12 15.44C14.56 14.99 15.22 15.26 15.22 15.9V16.65H19.93Q21.22 16.65 21.85 16.31L20.19 19.17Q19.3 20.7 17.55 20.7H15.22V21.45C15.22 22.09 14.56 22.36 14.12 21.91L11.48 19.23Q10.92 18.675 11.48 18.12Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
