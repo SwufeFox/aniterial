@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_network_ping" width="128" height="128" viewBox="0 0 24 24" fill="#087BEE">
+  <style>
+    svg.mi_network_ping .ping-in { --ping-motion: mi_network_ping_in }
+    svg.mi_network_ping .ping-out { --ping-motion: mi_network_ping_out }
+    svg.mi_network_ping .ping-pad { --ping-motion: mi_network_ping_pad }
+    svg.mi_network_ping .ping-ball { --ping-motion: mi_network_ping_ball }
+    svg.mi_network_ping .ping-pad, svg.mi_network_ping .ping-pad > g { transform-origin: 11.6px 20px }
+    svg.mi_network_ping .ping-ball, svg.mi_network_ping .ping-ball > g { transform-origin: 19.25px 7.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_network_ping .ping-run, svg.mi_network_ping:hover .ping-run > g {
+        animation: var(--ping-motion) .8s ease-out both;
+      }
+      svg.mi_network_ping:hover .ping-run {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+    @keyframes mi_network_ping_in {
+      0% { stroke-dashoffset: 104; animation-timing-function: cubic-bezier(.42,0,.8,.53) }
+      41%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_network_ping_out {
+      0%, 42% { stroke-dashoffset: 104 }
+      78%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_network_ping_pad {
+      0%, 33% { transform: none }
+      42% { transform: translateY(.4px) scale(1.16,.72) }
+      52% { transform: translateY(-.32px) scale(.92,1.14) }
+      64% { transform: translateY(.13px) scale(1.04,.94) }
+      78%, 100% { transform: none }
+    }
+    @keyframes mi_network_ping_ball {
+      0% { transform: translate(-15.6px,-.4px) rotate(-40deg) scale(.87); animation-timing-function: cubic-bezier(.41,.02,.77,.55) }
+      33% { transform: translate(-9.15px,6.25px) rotate(-40deg) scale(.88,1.18); animation-timing-function: linear }
+      41% { transform: translate(-7.65px,9px) rotate(0deg) scale(1.33,.59); animation-timing-function: ease-in }
+      49% { transform: translate(-6.55px,5.72px) rotate(39deg) scale(.84,1.2) }
+      77% { transform: translate(.56px,-.84px) rotate(39deg) scale(.96,1.05) }
+      89% { transform: translate(-.2px,.27px) rotate(0deg) scale(1.06,.94) }
+      100% { transform: none }
+    }
+  </style>
+  <g fill="none" stroke="#339CFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="102 110">
+    <g class="ping-run ping-in"><g><path pathLength="100" d="M3 7.2 11.6 17.45"/></g></g>
+    <g class="ping-run ping-out"><g><path pathLength="100" d="M11.6 17.45 19.25 7.8"/></g></g>
+  </g>
+  <g class="ping-run ping-pad"><g><rect x="5" y="17.4" width="13.2" height="2.6" rx="1.3"/></g></g>
+  <g class="ping-run ping-ball"><g><circle cx="19.25" cy="7.8" r="3.1"/></g></g>
+</svg>

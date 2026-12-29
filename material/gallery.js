@@ -828,5 +828,6 @@ const gallery = {
   "mi_lte_plus_mobiledata": [4, "lte_plus_mobiledata"],
   "mi_mobiledata_off": [4, "mobiledata_off"],
   "mi_r_mobiledata": [4, "r_mobiledata"],
-  "mi_network_check": [4, "network_check"]
+  "mi_network_check": [4, "network_check"],
+  "mi_network_ping": [4, "network_ping"]
 }
