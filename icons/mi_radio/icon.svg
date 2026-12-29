@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_radio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_radio_bounce {
+      0%,60%,100% { transform: none }
+      13% { transform: scale(1.046,.91) }
+      24% { transform: translateY(-.4px) scale(.97,1.038) }
+      37% { transform: scale(1.021,.963) }
+      49% { transform: scale(.99,1.014) }
+      70% { transform: scale(1.017,.974) }
+      83% { transform: scale(.991,1.012) }
+    }
+    @keyframes mi_radio_unfold {
+      0%,62%,100% { transform: rotate(0) }
+      13% { transform: rotate(23deg) }
+      24% { transform: rotate(13deg) }
+      37% { transform: rotate(-2.4deg) }
+      49% { transform: rotate(2.7deg) }
+    }
+    @keyframes mi_radio_tune {
+      0%,14%,69%,100% { transform: translateX(0) }
+      32% { transform: translateX(-10.4px) }
+      53% { transform: translateX(.5px) }
+      61% { transform: translateX(-.8px) }
+    }
+    @keyframes mi_radio_pulse {
+      0%,50%,100% { transform: scale(1) }
+      57% { transform: scale(.81) }
+      67% { transform: scale(1.23) }
+      76% { transform: scale(.92) }
+      86% { transform: scale(1.1) }
+    }
+    .mi_radio .mi_radio_case { --mi_radio_move: mi_radio_bounce; transform-origin: 12px 22px }
+    .mi_radio .mi_radio_antenna { --mi_radio_move: mi_radio_unfold; transform-origin: 4.05px 6.95px }
+    .mi_radio .mi_radio_tick { --mi_radio_move: mi_radio_tune; transform-origin: 17px 11.5px }
+    .mi_radio .mi_radio_speaker { --mi_radio_move: mi_radio_pulse; transform-origin: 7.3px 16.75px }
+    .mi_radio .mi_radio_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_radio .mi_radio_start, svg.mi_radio:hover .mi_radio_replay {
+        animation: var(--mi_radio_move) .8s ease-in-out;
+      }
+      svg.mi_radio:hover .mi_radio_start { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_radio_case mi_radio_start">
+    <g class="mi_radio_replay">
+      <g class="mi_radio_antenna mi_radio_start">
+        <g class="mi_radio_replay">
+          <path d="M4.05 6.95 15 2.05" stroke="#E52450" stroke-width="1.9" stroke-linecap="round"/>
+        </g>
+      </g>
+      <rect x="1.7" y="5.7" width="20.6" height="16.3" rx="3.5" fill="#FF4769"/>
+      <rect x="3.8" y="7.85" width="16.4" height="3.65" rx="1.825" fill="#fff"/>
+      <g class="mi_radio_tick mi_radio_start">
+        <g class="mi_radio_replay">
+          <path fill="#E52450" d="M16.15 11.5V10a.85.85 0 0 1 1.7 0v1.5Z"/>
+        </g>
+      </g>
+      <g class="mi_radio_speaker mi_radio_start">
+        <g class="mi_radio_replay">
+          <circle cx="7.3" cy="16.75" r="3.3" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
