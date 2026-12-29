@@ -1342,5 +1342,6 @@ const gallery = {
   "mi_gradient": [4, "gradient"],
   "mi_texture": [4, "texture"],
   "mi_style": [4, "style"],
-  "mi_tonality": [4, "tonality"]
+  "mi_tonality": [4, "tonality"],
+  "mi_vignette": [4, "vignette"]
 }

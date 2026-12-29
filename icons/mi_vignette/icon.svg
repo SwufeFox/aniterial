@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_vignette" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_vignette_open {
+      0% { transform: scale(.23,.18) }
+      13% { transform: scale(.38,.09) }
+      39% { transform: scale(1.12,1.14) }
+      59% { transform: scale(.94,.9) }
+      78% { transform: scale(1.025,1.035) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_vignette_shell {
+      0%,100% { transform: scale(1) }
+      16% { transform: scale(1.044,.84) }
+      34% { transform: scale(.95,1.093) }
+      49% { transform: scale(1.052,.97) }
+      67% { transform: scale(.98,1.024) }
+      84% { transform: scale(1.008,.991) }
+    }
+    @keyframes mi_vignette_lip {
+      0%,31% { transform: scaleY(.8) }
+      52% { transform: scaleY(1.16) }
+      69% { transform: scaleY(.93) }
+      85% { transform: scaleY(1.04) }
+      100% { transform: scaleY(1) }
+    }
+    .mi_vignette_frame { --mi_vignette_motion: mi_vignette_shell }
+    .mi_vignette_iris { --mi_vignette_motion: mi_vignette_open }
+    .mi_vignette_rim { --mi_vignette_motion: mi_vignette_lip }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_vignette_load, svg.mi_vignette:hover .mi_vignette_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_vignette_motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_vignette_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_vignette_iris mi_vignette_load">
+        <g class="mi_vignette_replay">
+          <ellipse cx="12" cy="12" rx="7.55" ry="5.55" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_vignette_frame mi_vignette_load">
+    <g class="mi_vignette_replay">
+      <g mask="url(#mi_vignette_cut)">
+        <rect x="1.75" y="3.6" width="20.5" height="16.8" rx="3.85" fill="#22CA91"/>
+        <g class="mi_vignette_iris mi_vignette_load">
+          <g class="mi_vignette_replay">
+            <g class="mi_vignette_rim mi_vignette_load">
+              <g class="mi_vignette_replay">
+                <path d="M4.45 12A7.55 6.58 0 0 1 19.55 12Z" fill="#08A875"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
