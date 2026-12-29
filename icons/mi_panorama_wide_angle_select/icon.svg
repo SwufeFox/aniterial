@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_panorama_wide_angle_select">
+  <style>
+    @keyframes mi_panorama_wide_angle_select_widen {
+      0%,100% { transform:scale(1) }
+      16% { transform:scale(.68,1.08) }
+      40% { transform:scale(1.05,.81) }
+      56% { transform:scale(.95,1.06) }
+      72% { transform:scale(1.024,.975) }
+      86% { transform:scale(.994,1.008) }
+    }
+    @keyframes mi_panorama_wide_angle_select_flex {
+      0%,12%,100% { transform:none }
+      26% { transform:translateY(.56px) scaleX(1.06) }
+      49% { transform:translateY(-.94px) scaleX(.93) }
+      65% { transform:translateY(.45px) scaleX(1.045) }
+      80% { transform:translateY(-.2px) scaleX(.984) }
+      92% { transform:translateY(.07px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_panorama_wide_angle_select_lens,
+      svg.mi_panorama_wide_angle_select:hover .mi_panorama_wide_angle_select_replay {
+        transform-origin:12px 12px;
+        animation:mi_panorama_wide_angle_select_widen .8s cubic-bezier(.32,0,.22,1);
+      }
+      .mi_panorama_wide_angle_select_lip,
+      svg.mi_panorama_wide_angle_select:hover .mi_panorama_wide_angle_select_rim {
+        transform-origin:12px 20.55px;
+        animation:mi_panorama_wide_angle_select_flex .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_panorama_wide_angle_select_frame">
+      <path d="M12 3.45
+        C14.75 3.45 17.49 3.77 20.17 4.36
+        Q21.1 4.56 21.37 5.47
+        C22.02 7.6 22.35 9.79 22.35 12
+        S22.02 16.4 21.37 18.53
+        Q21.1 19.44 20.17 19.64
+        C17.49 20.23 14.75 20.55 12 20.55
+        S6.51 20.23 3.83 19.64
+        Q2.9 19.44 2.63 18.53
+        C1.98 16.4 1.65 14.21 1.65 12
+        S1.98 7.6 2.63 5.47
+        Q2.9 4.56 3.83 4.36
+        C6.51 3.77 9.25 3.45 12 3.45Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_panorama_wide_angle_select_replay">
+    <g class="mi_panorama_wide_angle_select_lens">
+      <g clip-path="url(#mi_panorama_wide_angle_select_frame)">
+        <rect width="24" height="24" fill="#22CA91"/>
+        <g class="mi_panorama_wide_angle_select_rim">
+          <g class="mi_panorama_wide_angle_select_lip">
+            <path fill="#08A875" d="M0 14 Q1.75 18.25 3.92 18.72
+              C6.57 19.3 9.27 19.63 12 19.63
+              S17.43 19.3 20.08 18.72
+              Q22.25 18.25 24 14 V24 H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
