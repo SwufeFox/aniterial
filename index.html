@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aniterial · 动画图标库</title>
+<link rel="icon" href="icons/Group/icon.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box}
 :root{--bg:#fff;--ink:#1d2025;--muted:#515966;--panel:#f6f8fc;--wash:#edf2fa;--line:#dce1e8;--blue:#075acb;--selected:#d6e7ff;--on:#073875;--size:48px;--side:282px;color-scheme:light}
@@ -14,11 +15,12 @@ button,a{justify-content:center;border-radius:30px;padding:10px 15px;white-space
 button:hover,a:hover{background:var(--wash)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 [hidden]{display:none!important}
-svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.ui-icon{display:block;width:22px;height:22px;flex:none;pointer-events:none}
+.round .ui-icon{width:24px;height:24px}
 header{position:sticky;top:0;background:var(--bg);z-index:3;height:94px;padding:0 30px;gap:24px}
 .brand{font-size:26px;font-weight:600;letter-spacing:-1.2px;width:calc(var(--side) - 8px);padding:0;justify-content:flex-start}
 .brand:hover{background:transparent}
-.brand svg{width:37px;height:37px;stroke:none}
+.brand svg{width:37px;height:37px;flex:none}
 .search{background:var(--panel);border-radius:40px;padding:0 20px;height:60px;flex:1;max-width:960px;gap:14px}
 .search:focus-within{box-shadow:inset 0 0 0 2px var(--blue)}
 .search input{flex:1;width:0;outline:0;font-size:16px;cursor:text}
@@ -38,7 +40,7 @@ h2{font-size:17px;display:flex;align-items:center;gap:10px;font-weight:550}
 button:disabled,input:disabled{cursor:default}
 #play:disabled,.toggle:has(input:disabled){opacity:.58}
 #repeat:disabled{color:var(--muted)}
-#repeat:disabled svg{display:none}
+#repeat:disabled .ui-icon{display:none}
 #reset{font-size:13px;padding:8px}
 .range{padding:0 10px}
 output{background:var(--wash);padding:4px 12px;border-radius:9px;font-variant-numeric:tabular-nums}
@@ -67,7 +69,7 @@ h1{font-size:23px;font-weight:550;display:flex;align-items:center;gap:12px}
 .tile img{width:var(--size);height:var(--size)}
 .tile span{overflow-wrap:anywhere;max-width:100%;font-size:13px;font-weight:450;color:var(--muted);line-height:18px}
 .tile:hover,.tile:focus-visible{background:var(--panel)}
-.tile.saved:after{content:'♥';position:absolute;right:10px;top:6px;color:var(--blue);font-size:12px}
+.tile.saved:after{content:'';position:absolute;right:10px;top:8px;width:15px;height:15px;background:url(icons/Like/icon.png) center/contain no-repeat}
 .hideNames span{display:none}
 .hideNames .tile{justify-content:center;min-height:calc(var(--size) + 50px)}
 #empty{text-align:center;margin:12vh 0;color:var(--muted)}
@@ -83,8 +85,8 @@ body:has(dialog[open]){overflow:hidden}
 .download{display:flex;gap:10px}
 .download a{flex:1;padding:14px 5px;background:var(--selected);color:var(--on)}
 .download a:first-child{background:var(--blue);color:var(--bg)}
+.download a:first-child .ui-icon{width:26px;height:26px;padding:3px;border-radius:50%;background:var(--bg)}
 #options,#dismissFilters{display:none}
-#save[aria-pressed=true] svg,#favorites.active svg{fill:currentColor}
 @media(max-width:960px){
 header{padding:0 18px;gap:14px;height:80px}.brand{width:auto;font-size:22px}main{margin:0;padding:8px 20px 48px}.search{height:52px}.tools{gap:0}kbd{display:none}
 aside{display:none}
@@ -122,32 +124,42 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <div id="empty" hidden><p></p><button id="clear" class="blue">查看全部图标</button></div>
 </main>
 <dialog id="detail" aria-labelledby="name"><div class="row"><h2 id="name"></h2><button class="round" id="save" data-i="heart" aria-label="收藏"></button><button class="round" id="close" data-i="close" aria-label="关闭"></button></div>
-<p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="reset">重播动画</button>
+<p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="replay">重播动画</button>
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
 </dialog>
 <script src="material/gallery.js"></script>
 <script>
 const names=Object.keys(gallery)
 const $=s=>document.querySelector(s), el=id=>$('#'+id)
-const paths={
- search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',
- heart:'M12 21 3.6 12.4C-2 6.4 6.1-.8 12 5.7 17.9-.8 26 6.4 20.4 12.4Z',
- moon:'M21 14A9.5 9.5 0 0 1 10 3 9.5 9.5 0 1 0 21 14Z',
- sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
- tune:'M3 6h5m4 0h9M3 12h11m4 0h3M3 18h3m4 0h11M9 4v4m7 2v4m-8 2v4',
- reset:'M3 5v6h6M3 11A9 9 0 1 1 5 18',
- folder:'M2 7a2 2 0 0 1 2-2h6l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z',
- grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
- play:'M7 4 20 12 7 20Z',close:'M5 5l14 14M5 19 19 5',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
- action:'M7 4l13 9-6 1 3 6-3 1-3-6-4 4Z',
- file:'M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5',
- people:'M15 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2c0-6 16-6 16 0v2z',
- media:'M3 4h18v16H3zM3 17l5-5 4 4 4-5 5 6M9 8h.1',
- code:'M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18',
- box:'M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10',
- star:'M12 2l3 7 7 .6-5.4 5 1.5 7-6.1-3.8-6.1 3.8 1.5-7-5.4-5L9 9z'
+const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const previewSrc=n=>src(n,reduced.matches?'png':'svg')
+const uiIcons={
+ search:'Search',
+ heart:'mi_favorite_border',
+ heartFilled:'Like',
+ moon:'Moon',
+ sun:'Sun',
+ tune:'Settings',
+ reset:'Retry',
+ replay:'mi_replay',
+ folder:'Folder',
+ grid:'Group',
+ play:'mi_play_arrow',
+ close:'Close',
+ download:'Download',
+ action:'Cursor',
+ file:'File',
+ people:'mi_person',
+ media:'Image',
+ code:'Code',
+ box:'Approval',
+ star:'Star'
 }
-const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
+const icon=k=>{
+ const n=uiIcons[k]
+ return '<img class="ui-icon" src="'+previewSrc(n)+'" data-ui="'+n+'" alt="" aria-hidden="true">'
+}
 document.querySelectorAll('[data-i]').forEach(n=>n.insertAdjacentHTML('afterbegin',icon(n.dataset.i)))
 const groups=[
  ['全部图标','grid',''],
@@ -619,13 +631,7 @@ for(const [i,n] of names.entries()){
 }
 let group=0,onlySaved=false,current='',available=names.slice(),shown=[],saved=new Set()
 try{saved=new Set(JSON.parse(localStorage.saved||'[]'));document.documentElement.classList.toggle('dark',localStorage.theme==='dark')}catch{}
-const setTheme=()=>el('theme').innerHTML=icon(document.documentElement.classList.contains('dark')?'sun':'moon')
-setTheme()
-el('theme').onclick=()=>{document.documentElement.classList.toggle('dark');setTheme();try{localStorage.theme=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
 const title=n=>meta[n].label
-const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
-const reduced=matchMedia('(prefers-reduced-motion: reduce)')
-const previewSrc=n=>src(n,reduced.matches?'png':'svg')
 const cache=new Map()
 const recentFiles={}
 // A new gallery revision can reach an edge before its new images are available.
@@ -663,6 +669,33 @@ async function replay(img,n){
   if(img.dataset.replay===n)img.src=previewSrc(n)
  }
 }
+function setUiIcon(host,k,animate=false){
+ const n=uiIcons[k]
+ let img=host.querySelector(':scope > .ui-icon')
+ if(!img){
+  host.insertAdjacentHTML('afterbegin',icon(k))
+  img=host.querySelector(':scope > .ui-icon')
+ }
+ const changed=img.dataset.ui!==n
+ img.dataset.ui=n
+ if(animate&&!reduced.matches)replay(img,n)
+ else if(changed)img.src=previewSrc(n)
+}
+function replayUi(node){
+ if(reduced.matches||node.disabled)return
+ const img=node.querySelector('.ui-icon')
+ if(img)replay(img,img.dataset.ui)
+}
+function bindUiHover(node){
+ node.addEventListener('pointerenter',e=>{
+  if(e.pointerType==='mouse'&&!reduced.matches&&el('motion').checked)replayUi(node)
+ })
+}
+const setTheme=(animate=false)=>setUiIcon(el('theme'),document.documentElement.classList.contains('dark')?'sun':'moon',animate)
+setTheme()
+el('theme').onclick=()=>{document.documentElement.classList.toggle('dark');setTheme(true);try{localStorage.theme=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
+document.querySelectorAll('button[data-i],a[data-i],#theme,.search').forEach(bindUiHover)
+q.addEventListener('focus',()=>replayUi($('.search')))
 function inBatch(n){
  return batch.value==='0'||Math.floor(meta[n].position/batchSize)+1===Number(batch.value)
 }
@@ -696,6 +729,7 @@ function render(){
  el('heading').textContent=onlySaved?'我的收藏':(!group&&batch.value!=='0'?'第 '+batch.value+' 批':groups[group][0])
  el('favorites').classList.toggle('active',onlySaved)
  el('favorites').setAttribute('aria-pressed',onlySaved)
+ setUiIcon(el('favorites'),onlySaved?'heartFilled':'heart')
  document.querySelectorAll('nav button').forEach((b,i)=>{b.classList.toggle('active',i===group&&!onlySaved);b.setAttribute('aria-pressed',i===group&&!onlySaved)})
  grid.replaceChildren()
  for(const n of shown){
@@ -747,6 +781,7 @@ for(const ext of ['svg','png'])el(ext).addEventListener('click',event=>{
 function openDetail(n){
  el('officialName').textContent=(official[n]||[]).join(' · ');current=n;el('name').textContent=title(n)
  el('save').setAttribute('aria-pressed',saved.has(n))
+ setUiIcon(el('save'),saved.has(n)?'heartFilled':'heart')
  for(const ext of ['svg','png']){
   const link=el(ext)
   link.href=src(n,ext)
@@ -762,33 +797,38 @@ function openDetail(n){
  updateLink(n)
  replay($('#stage img'),n)
 }
-el('stage').onclick=el('repeat').onclick=()=>replay($('#stage img'),current)
+el('stage').onclick=()=>replay($('#stage img'),current)
+el('repeat').onclick=()=>{replay($('#stage img'),current);replayUi(el('repeat'))}
 el('close').onclick=()=>detail.close()
 detail.onclick=e=>{const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)if(e.target===detail)detail.close()}
 el('save').onclick=()=>{
  if(saved.has(current))saved.delete(current);else saved.add(current)
  try{localStorage.saved=JSON.stringify([...saved])}catch{}
- el('save').setAttribute('aria-pressed',saved.has(current))
+ const isSaved=saved.has(current)
+ el('save').setAttribute('aria-pressed',isSaved)
+ setUiIcon(el('save'),isSaved?'heartFilled':'heart',true)
  const tile=grid.children[shown.indexOf(current)]
- if(tile)tile.classList.toggle('saved',saved.has(current))
+ if(tile)tile.classList.toggle('saved',isSaved)
 }
 detail.onclose=()=>{if(!detail.open)updateLink();if(onlySaved&&!saved.has(current))render()}
 function choose(i){group=i;onlySaved=false;drawer.close();render()}
 groups.forEach(([name,k],i)=>{
  const b=document.createElement('button')
  b.innerHTML=icon(k)+name+'<small></small>'
- b.onclick=()=>choose(i)
+ bindUiHover(b)
+ b.onclick=()=>{choose(i);replayUi(b)}
  $('nav').append(b)
 })
-el('favorites').onclick=()=>{onlySaved=!onlySaved;group=0;render()}
+el('favorites').onclick=()=>{onlySaved=!onlySaved;group=0;render();setUiIcon(el('favorites'),onlySaved?'heartFilled':'heart',true)}
 el('home').onclick=el('clear').onclick=()=>{q.value='';batch.value='0';updateLink();choose(0)}
 function resize(){el('value').textContent=size.value+' px';grid.style.setProperty('--size',size.value+'px')}
 size.oninput=resize
 el('labels').onchange=()=>grid.classList.toggle('hideNames',!el('labels').checked)
-el('reset').onclick=()=>{size.value=48;resize();el('motion').checked=el('labels').checked=true;el('labels').onchange();sort.value='az';el('home').click()}
+el('reset').onclick=()=>{size.value=48;resize();el('motion').checked=el('labels').checked=true;el('labels').onchange();sort.value='az';el('home').click();replayUi(el('reset'))}
 el('play').onclick=()=>{
  stopPlaybackQueue()
  if(reduced.matches)return
+ replayUi(el('play'))
  const images=grid.querySelectorAll('img')
  if(!window.IntersectionObserver)return images.forEach((img,i)=>replay(img,shown[i]))
  // Play each result once, when it enters view, so later rows don't finish offscreen.
@@ -855,6 +895,11 @@ function respectMotionPreference(){
   button.title=reduced.matches?'已按系统设置减少动态效果':''
  }
  el('repeat').lastChild.textContent=reduced.matches?'已按系统设置显示静态图':'重播动画'
+ document.querySelectorAll('.ui-icon').forEach(img=>{
+  delete img.dataset.replay
+  const next=previewSrc(img.dataset.ui)
+  if(img.getAttribute('src')!==next)img.src=next
+ })
  grid.querySelectorAll('img').forEach((img,i)=>{
   delete img.dataset.replay
   img.src=previewSrc(shown[i])
