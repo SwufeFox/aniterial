@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_library" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_local_library_head { --mi_local_library_action: mi_local_library_read; --mi_local_library_pivot: 12px 5.6px }
+    .mi_local_library_left { --mi_local_library_action: mi_local_library_unfoldLeft }
+    .mi_local_library_right { --mi_local_library_action: mi_local_library_unfoldRight }
+    svg.mi_local_library g { transform-origin: var(--mi_local_library_pivot, 12px 17px) }
+    svg.mi_local_library > g, svg.mi_local_library:hover > g > g {
+      animation: var(--mi_local_library_action) .8s cubic-bezier(.35,0,.24,1);
+    }
+    @keyframes mi_local_library_unfoldLeft {
+      0%,100% { transform: none }
+      13% { transform: skewY(13deg) scale(.52,1.04) }
+      36% { transform: skewY(-5deg) scale(1.05,.95) }
+      55% { transform: skewY(3deg) scale(.93,1.03) }
+      76% { transform: skewY(-1.5deg) scale(1.02,.99) }
+    }
+    @keyframes mi_local_library_unfoldRight {
+      0%,100% { transform: none }
+      17% { transform: skewY(-15deg) scale(.45,1.04) }
+      43% { transform: skewY(5deg) scale(1.05,.95) }
+      63% { transform: skewY(-3deg) scale(.92,1.03) }
+      82% { transform: skewY(1deg) scale(1.02,.99) }
+    }
+    @keyframes mi_local_library_read {
+      0%,100% { transform: none }
+      16% { transform: translate(0,2.8px) scale(1.1,.86) }
+      39% { transform: translate(-1.15px,-.35px) scale(.94,1.06) }
+      49% { transform: translate(-.7px,.08px) scale(1.02,.98) }
+      68% { transform: translate(1.25px,2.35px) scale(1.08,.89) }
+      84% { transform: translate(-.12px,-.22px) scale(.97,1.03) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_local_library g { animation: none !important }
+    }
+  </style>
+  <g class="mi_local_library_head">
+    <g><circle cx="12" cy="5.6" r="3.75" fill="#0755E5"/></g>
+  </g>
+  <g class="mi_local_library_left">
+    <g>
+      <path fill="#339CFF" d="M12 12.4C10.05 10.1 6.76 8.74 3.92 8.65C2.58 8.61 1.75 9.48 1.75 10.76V18C1.75 19.24 2.55 20.02 3.76 20.05C6.64 20.12 9.22 20.77 11.28 22.23Q11.65 22.5 12 22.5L12.42 22.32V12.84Z"/>
+    </g>
+  </g>
+  <g class="mi_local_library_right">
+    <g>
+      <path fill="#1485FF" d="M12 12.4C13.95 10.1 17.24 8.74 20.08 8.65C21.42 8.61 22.25 9.48 22.25 10.76V18C22.25 19.24 21.45 20.02 20.24 20.05C17.36 20.12 14.78 20.77 12.72 22.23Q12.35 22.5 12 22.5Z"/>
+    </g>
+  </g>
+</svg>

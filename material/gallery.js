@@ -956,5 +956,6 @@ const gallery = {
   "mi_content_paste_search": [2, "content_paste_search"],
   "mi_backup_table": [2, "backup_table"],
   "mi_attachment": [2, "attachment"],
-  "mi_book": [2, "book"]
+  "mi_book": [2, "book"],
+  "mi_local_library": [2, "local_library"]
 }
