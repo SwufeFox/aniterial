@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wb_shade" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_wb_shade_house {
+      0%,82%,100% { transform:scale(1) }
+      16% { transform:scale(1.055,.84) }
+      34% { transform:scale(.955,1.035) }
+      50% { transform:scale(1.025,.948) }
+      65% { transform:scale(.992,1.012) }
+    }
+    @keyframes mi_wb_shade_roof {
+      0%,7%,93%,100% { transform:translateY(0) }
+      23% { transform:translateY(.72px) }
+      39% { transform:translateY(-.22px) }
+      58% { transform:translateY(.32px) }
+      74% { transform:translateY(-.09px) }
+    }
+    @keyframes mi_wb_shade_cast {
+      0%,5%,100% { transform:scale(1) }
+      24% { transform:scale(.5,1.18) }
+      48% { transform:scale(1.055,.78) }
+      68% { transform:scale(.92,1.085) }
+      84% { transform:scale(1.018,.976) }
+    }
+    @keyframes mi_wb_shade_patch {
+      0%,100% { transform:scale(1) }
+      20% { transform:scale(.36,.7) }
+      33% { transform:scale(.44,.58) }
+      56% { transform:scale(1.08,.9) }
+      75% { transform:scale(.91,1.05) }
+    }
+    .mi_wb_shade_home { --motion:mi_wb_shade_house; --pivot:8.2px 21.5px }
+    .mi_wb_shade_eaves { --motion:mi_wb_shade_roof; --pivot:8.2px 8px }
+    .mi_wb_shade_bar { --motion:mi_wb_shade_cast; --pivot:14.6px 21.5px }
+    .mi_wb_shade_wedge { --motion:mi_wb_shade_patch; --pivot:14.6px 21.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_wb_shade .mi_wb_shade_part, svg.mi_wb_shade:hover .mi_wb_shade_part > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s cubic-bezier(.34,0,.32,1);
+      }
+    }
+  </style>
+  <g class="mi_wb_shade_home mi_wb_shade_part" fill="#FFC544">
+    <g>
+      <path fill-rule="evenodd" d="M3.5 10.1Q3.5 9.46 4 9L7.36 5.95Q8.2 5.2 9.04 5.95L12.4 9Q12.9 9.46 12.9 10.1V19.7Q12.9 21.5 11.1 21.5H5.3Q3.5 21.5 3.5 19.7ZM7 9.35V12.7A1.2 1.2 0 0 0 9.4 12.7V9.35A1.2 1.2 0 0 0 7 9.35Z"/>
+      <g class="mi_wb_shade_eaves mi_wb_shade_part">
+        <g>
+          <path fill="#302052" d="M2.68 8.24L6.22 7.02 4.05 9.81C3.29 10.79 1.76 9.36 2.68 8.24ZM13.72 8.24L10.18 7.02 12.35 9.81C13.11 10.79 14.64 9.36 13.72 8.24Z"/>
+          <path d="M7.31 2.86Q8.2 2.05 9.09 2.86L14.46 7.94C15.42 8.85 14.32 10.09 13.27 9.49L8.85 6.99Q8.2 6.62 7.55 6.99L3.13 9.49C2.08 10.09 .98 8.85 1.94 7.94Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_wb_shade_bar mi_wb_shade_part">
+    <g>
+      <path d="M15.9 15L21.1 20.2" stroke="#977AFF" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_wb_shade_wedge mi_wb_shade_part">
+    <g>
+      <path fill="#977AFF" d="M14.6 17.97Q14.6 17.12 15.22 17.74L18.36 20.88Q18.98 21.5 18.13 21.5H15.63Q14.6 21.5 14.6 20.47Z"/>
+    </g>
+  </g>
+</svg>
