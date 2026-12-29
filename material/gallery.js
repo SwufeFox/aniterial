@@ -1353,5 +1353,6 @@ const gallery = {
   "mi_invert_colors": [4, "invert_colors", "invert_colors_on"],
   "mi_invert_colors_off": [4, "invert_colors_off"],
   "mi_brush": [4, "brush"],
-  "mi_imagesearch_roller": [4, "imagesearch_roller"]
+  "mi_imagesearch_roller": [4, "imagesearch_roller"],
+  "mi_opacity": [4, "opacity"]
 }
