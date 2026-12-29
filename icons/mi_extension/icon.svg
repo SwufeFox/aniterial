@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_extension" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_extension .piece {
+      transform-origin: 12px 12px;
+      --a: translate(-1.05px,-.45px) rotate(-3deg) scale(.95,.95);
+      --b: translate(.28px,-.2px) scale(1.01,.94);
+      --c: translate(1.3px,.3px) scale(.92,1.035);
+      --d: translate(-.25px,.1px) scale(.99,.98);
+      --e: translateX(.14px) scale(1.005,.995);
+    }
+    svg.mi_extension .base {
+      transform-origin: 12px 13px;
+      --a: translate(.42px,.32px);
+      --b: translate(-.68px,.24px);
+      --c: translate(-.36px,-.38px);
+      --d: translate(.29px,.36px);
+      --e: translate(-.1px,-.09px);
+    }
+    svg.mi_extension .east {
+      transform-origin: 18.6px 13.35px;
+      --a: scale(.58,1.08);
+      --b: scale(1.075,.92);
+      --c: scale(.69,1.14);
+      --d: scale(1.105,.96);
+      --e: scale(.965,1.015);
+    }
+    svg.mi_extension .north {
+      transform-origin: 10.3px 5.55px;
+      --a: scale(1.06,.85);
+      --b: scale(.97,1.035);
+      --c: scale(1.1,.76);
+      --d: scale(.93,1.15);
+      --e: scale(1.025,.955);
+    }
+    @keyframes mi_extension_fit {
+      0%,100% {transform:none}
+      22% {transform:var(--a)}
+      37% {transform:var(--b)}
+      47% {transform:var(--c)}
+      64% {transform:var(--d)}
+      80% {transform:var(--e)}
+    }
+    @keyframes mi_extension_refit {
+      0%,100% {transform:none}
+      22% {transform:var(--a)}
+      37% {transform:var(--b)}
+      47% {transform:var(--c)}
+      64% {transform:var(--d)}
+      80% {transform:var(--e)}
+    }
+    svg.mi_extension g[class] {animation:mi_extension_fit .8s ease-in-out}
+    svg.mi_extension:hover g[class] {animation-name:mi_extension_refit}
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_extension g[class],svg.mi_extension:hover g[class] {animation:none}
+    }
+  </style>
+  <defs>
+    <path id="mi_extension_body" d="M4.4 5.55H16.2C17.65 5.55 18.6 6.5 18.6 7.95V18.75C18.6 20.2 17.65 21.15 16.2 21.15H13.9C13.37 21.15 13.1 20.85 13.1 20.32V20.1C13.1 18.55 11.85 17.3 10.3 17.3S7.5 18.55 7.5 20.1V20.32C7.5 20.85 7.23 21.15 6.7 21.15H4.4C2.95 21.15 2 20.2 2 18.75V16.95C2 16.42 2.3 16.15 2.83 16.15H3.05C4.6 16.15 5.85 14.9 5.85 13.35S4.6 10.55 3.05 10.55H2.83C2.3 10.55 2 10.28 2 9.75V7.95C2 6.5 2.95 5.55 4.4 5.55Z"/>
+    <path id="mi_extension_top" d="M6.85 6.55V5.55C7.4 5.55 7.56 5.2 7.52 4.76C7.28 2.97 8.58 1.55 10.3 1.55S13.32 2.97 13.08 4.76C13.04 5.2 13.2 5.55 13.75 5.55V6.55Z"/>
+    <path id="mi_extension_right" d="M17.6 9.95H18.6C18.6 10.5 18.95 10.66 19.39 10.62C21.17 10.38 22.55 11.65 22.55 13.35S21.17 16.32 19.39 16.08C18.95 16.04 18.6 16.2 18.6 16.75H17.6Z"/>
+  </defs>
+  <g class="piece">
+    <g class="base" fill="#C7B6FF">
+      <g transform="translate(0 1.05)">
+        <use href="#mi_extension_body"/>
+        <g class="north"><use href="#mi_extension_top"/></g>
+        <g class="east"><use href="#mi_extension_right"/></g>
+      </g>
+    </g>
+    <g fill="#977AFF">
+      <use href="#mi_extension_body"/>
+      <g class="north"><use href="#mi_extension_top"/></g>
+      <g class="east"><use href="#mi_extension_right"/></g>
+    </g>
+  </g>
+</svg>
