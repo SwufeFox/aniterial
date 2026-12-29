@@ -523,5 +523,6 @@ const gallery = {
   "mi_stars": [3, "stars"],
   "mi_reviews": [3, "reviews"],
   "mi_rate_review": [3, "rate_review"],
-  "mi_bookmark_add": [2, "bookmark_add"]
+  "mi_bookmark_add": [2, "bookmark_add"],
+  "mi_bookmark_added": [2, "bookmark_added"]
 }

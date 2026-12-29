@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bookmark_added" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_bookmark_added .tag { --motion: mi_bookmark_added_bounce; transform-origin: 10.7px 12px }
+    .mi_bookmark_added .glint { --motion: mi_bookmark_added_shine; transform-origin: 6.3px 5.6px }
+    .mi_bookmark_added .check { --motion: mi_bookmark_added_tick; transform-origin: 17.6px 5.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_bookmark_added .play, svg.mi_bookmark_added:hover .replay {
+        animation: var(--motion) 800ms ease-in-out;
+      }
+    }
+    @keyframes mi_bookmark_added_tick {
+      0% { opacity: 0; stroke-dashoffset: 105; transform: scale(.86) }
+      6% { opacity: 1; stroke-dashoffset: 102 }
+      20%, 24% { stroke-dashoffset: 73; transform: scale(.95) }
+      43% { stroke-dashoffset: 0; transform: scale(1.12) }
+      55% { transform: translateY(.28px) scale(.96) }
+      69% { transform: translateY(-.32px) scale(1.025) }
+      82% { transform: translateY(.1px) scale(.99) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_bookmark_added_bounce {
+      0%, 37% { transform: none }
+      49% { transform: translateY(.86px) scale(1.055,.92) }
+      64% { transform: translateY(-.59px) scale(.97,1.035) }
+      78% { transform: translateY(.35px) scale(1.022,.98) }
+      90% { transform: translateY(-.12px) scale(.995,1.007) }
+      100% { transform: none }
+    }
+    @keyframes mi_bookmark_added_shine {
+      0%, 43% { transform: none }
+      55% { transform: translate(-.25px,.54px) scale(.9,1.1) }
+      71% { transform: translate(.42px,-.23px) scale(1.13,.92) }
+      85% { transform: translate(-.1px,.15px) scale(.96,1.04) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="tag play">
+    <g class="tag replay">
+      <path fill="#FFC544" d="M2.4 8.65C2.4 3.24 4.07 1.72 10.37 1.72Q11.8 1.72 12.92 1.87C13.25 1.91 13.35 2.1 13.17 2.39A5.16 5.16 0 0 0 18.53 10.05Q19 9.96 19 10.46V17.54C19 20.76 18.37 22.35 16.63 22.35C14.81 22.35 12.05 19.04 10.7 19.04C9.35 19.04 6.59 22.35 4.77 22.35C3.03 22.35 2.4 20.76 2.4 17.54Z"/>
+      <g class="glint play">
+        <g class="glint replay">
+          <path d="M4.93 7.14Q5.27 4.61 7.94 4.21" fill="none" stroke="#FFE3A6" stroke-width="1.42" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="check play">
+    <g class="check replay">
+      <path d="M14.92 5.06L16.88 7.02L21.08 2.74" pathLength="100" fill="none" stroke="#D96504" stroke-width="2.42" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="105 110"/>
+    </g>
+  </g>
+</svg>
