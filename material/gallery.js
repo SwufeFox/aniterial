@@ -1297,5 +1297,6 @@ const gallery = {
   "mi_brightness_medium": [4, "brightness_medium"],
   "mi_contrast": [4, "contrast"],
   "mi_exposure": [4, "exposure"],
-  "mi_exposure_minus_1": [4, "exposure_minus_1", "exposure_neg_1"]
+  "mi_exposure_minus_1": [4, "exposure_minus_1", "exposure_neg_1"],
+  "mi_exposure_minus_2": [4, "exposure_minus_2", "exposure_neg_2"]
 }
