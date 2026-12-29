@@ -748,5 +748,6 @@ const gallery = {
   "mi_battery_full": [4, "battery_full"],
   "mi_battery_charging_full": [4, "battery_charging_full"],
   "mi_battery_saver": [4, "battery_saver"],
-  "mi_battery_std": [4, "battery_std"]
+  "mi_battery_std": [4, "battery_std"],
+  "mi_battery_unknown": [4, "battery_unknown"]
 }
