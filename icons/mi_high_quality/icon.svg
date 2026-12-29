@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_high_quality" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_high_quality_panel { --mi_high_quality_action:mi_high_quality_press; transform-origin:12px 12px }
+    .mi_high_quality_h { --mi_high_quality_action:mi_high_quality_focus_h; transform-origin:8.2px 11.3px }
+    .mi_high_quality_q { --mi_high_quality_action:mi_high_quality_focus_q; transform-origin:15.7px 11.3px }
+    .mi_high_quality_load, svg.mi_high_quality:hover .mi_high_quality_replay {
+      animation:var(--mi_high_quality_action) .8s cubic-bezier(.35,0,.25,1) both
+    }
+    @keyframes mi_high_quality_press {
+      0%,100% { transform:none }
+      15% { transform:translateY(.7px) scale(1.048,.86) }
+      34% { transform:translateY(-.55px) scale(.956,1.075) }
+      50% { transform:translateY(.24px) scale(1.029,.963) }
+      67% { transform:translateY(-.12px) scale(.989,1.019) }
+      83% { transform:scale(1.005,.994) }
+    }
+    @keyframes mi_high_quality_focus_h {
+      0%,68%,100% { transform:none; opacity:1; filter:none }
+      15% { transform:translateX(-.85px) scale(.61); opacity:.5; filter:blur(.52px) }
+      32% { transform:translateX(.18px) scale(1.14,1.18); opacity:1; filter:none }
+      45% { transform:scale(.94,.91) }
+      57% { transform:scale(1.025,1.04) }
+    }
+    @keyframes mi_high_quality_focus_q {
+      0%,100% { transform:none; opacity:1; filter:none }
+      24% { transform:translateX(.9px) scale(.59); opacity:.48; filter:blur(.58px) }
+      43% { transform:translateX(-.15px) scale(1.13,1.18); opacity:1; filter:none }
+      57% { transform:scale(.94,.9) }
+      71% { transform:scale(1.025,1.045) }
+      85% { transform:scale(.99,.985) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_high_quality_load, svg.mi_high_quality:hover .mi_high_quality_replay { animation:none }
+    }
+  </style>
+  <g class="mi_high_quality_panel mi_high_quality_load">
+    <g class="mi_high_quality_panel mi_high_quality_replay">
+      <path fill="#0985F8" d="M1.9 16.9h20.2v1.75a2.3 2.3 0 0 1-2.3 2.3H4.2a2.3 2.3 0 0 1-2.3-2.3Z"/>
+      <rect x="1.9" y="3.05" width="20.2" height="16.9" rx="2.3" fill="#48B5FF"/>
+      <g class="mi_high_quality_h mi_high_quality_load">
+        <g class="mi_high_quality_h mi_high_quality_replay">
+          <path d="M6.2 8.95v4.7M6.2 11.3h4M10.2 8.95v4.7" fill="none" stroke="#FFF" stroke-width="1.75" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="mi_high_quality_q mi_high_quality_load">
+        <g class="mi_high_quality_q mi_high_quality_replay">
+          <path fill="#FFF" fill-rule="evenodd" d="M14.25 8.075h2.9c.9 0 1.45.55 1.45 1.45v3.55c0 .9-.55 1.45-1.45 1.45h-.6v.7a.85.85 0 0 1-1.7 0v-.7h-.6c-.9 0-1.45-.55-1.45-1.45v-3.55c0-.9.55-1.45 1.45-1.45Zm.6 1.7a.35.35 0 0 0-.35.35v2.35c0 .2.15.35.35.35h1.7a.35.35 0 0 0 .35-.35v-2.35a.35.35 0 0 0-.35-.35Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

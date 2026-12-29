@@ -1183,5 +1183,6 @@ const gallery = {
   "mi_closed_caption_off": [4, "closed_caption_off"],
   "mi_subtitles": [4, "subtitles"],
   "mi_subtitles_off": [4, "subtitles_off"],
-  "mi_explicit": [4, "explicit"]
+  "mi_explicit": [4, "explicit"],
+  "mi_high_quality": [4, "high_quality"]
 }
