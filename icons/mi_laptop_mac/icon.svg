@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_laptop_mac" fill="#339CFF">
+  <style>
+    .mi_laptop_mac .lid { transform-origin:12px 17.5px; --motion:mi_laptop_mac_open }
+    .mi_laptop_mac .deck { transform-origin:12px 18.25px; --motion:mi_laptop_mac_press }
+    .mi_laptop_mac .shine { transform-origin:12px 11px; --motion:mi_laptop_mac_glint }
+    .mi_laptop_mac .notch { transform-origin:12px 18.25px; --motion:mi_laptop_mac_pulse }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_laptop_mac .play, svg.mi_laptop_mac:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.32,0,.2,1) both
+      }
+    }
+    @keyframes mi_laptop_mac_open {
+      0% { transform:scale(1.01,.22) }
+      9% { transform:scale(1.045,.12) }
+      44% { transform:scale(.98,1.082) }
+      60% { transform:scale(1.012,.963) }
+      76% { transform:scale(.997,1.013) }
+      94%,100% { transform:scale(1) }
+    }
+    @keyframes mi_laptop_mac_press {
+      0%,85%,100% { transform:scale(1) }
+      12% { transform:scale(1.05,.78) }
+      34% { transform:scale(.968,1.18) }
+      50% { transform:scale(1.028,.89) }
+      69% { transform:scale(.992,1.04) }
+    }
+    @keyframes mi_laptop_mac_glint {
+      0%,29% { transform:translateX(0); animation-timing-function:cubic-bezier(.38,.07,.45,.95) }
+      83% { transform:translateX(26px); animation-timing-function:step-end }
+      100% { transform:translateX(0) }
+    }
+    @keyframes mi_laptop_mac_pulse {
+      0%,48%,100% { transform:scale(1) }
+      58% { transform:scale(.64) }
+      71% { transform:scale(1.32) }
+      84% { transform:scale(.91) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_laptop_mac_glass">
+      <rect x="4.95" y="6.45" width="14.1" height="9.35" rx="1.35"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="lid replay">
+    <g class="lid play">
+      <rect x="3" y="4.5" width="18" height="13.45" rx="2.95"/>
+      <rect x="4.95" y="6.45" width="14.1" height="9.35" rx="1.35" fill="#fff"/>
+      <g clip-path="url(#mi_laptop_mac_glass)">
+        <g class="shine replay">
+          <g class="shine play" opacity=".23">
+            <path d="M-1 6h2.9l-4.2 10.25h-2.9zM3 6h1l-4.2 10.25h-1z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="deck replay">
+    <g class="deck play">
+      <path d="M2.1 17.15h19.8c.37 0 .65.32.59.69-.15.96-.97 1.66-2.01 1.66H3.52c-1.04 0-1.86-.7-2.01-1.66a.6.6 0 0 1 .59-.69Z"/>
+      <g class="notch replay">
+        <g class="notch play">
+          <circle cx="12" cy="18.25" r=".78" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
