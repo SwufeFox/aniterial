@@ -1654,5 +1654,6 @@ const gallery = {
   "mi_electrical_services": [7, "electrical_services"],
   "mi_gas_meter": [7, "gas_meter"],
   "mi_outlet": [7, "outlet"],
-  "mi_carpenter": [7, "carpenter"]
+  "mi_carpenter": [7, "carpenter"],
+  "mi_construction": [7, "construction"]
 }
