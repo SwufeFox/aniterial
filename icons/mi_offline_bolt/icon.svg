@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_offline_bolt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_offline_bolt .disk { --motion: mi_offline_bolt_disk; transform-origin: 12px 12px }
+    .mi_offline_bolt .rim { --motion: mi_offline_bolt_rim; transform-origin: 12px 12px }
+    .mi_offline_bolt .charge { --motion: mi_offline_bolt_charge; transform-origin: 14px 5.4px }
+    .mi_offline_bolt .strike { --motion: mi_offline_bolt_strike; transform-origin: 13px 10.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_offline_bolt .start, svg.mi_offline_bolt:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.26,1);
+      }
+    }
+    @keyframes mi_offline_bolt_disk {
+      0%, 100% { transform: scale(1) }
+      15% { transform: scale(1.05,.8) }
+      30% { transform: scale(.91,1.05) }
+      42% { transform: scale(1.05,.87) }
+      57% { transform: scale(.96,1.04) }
+      73% { transform: scale(1.02,.98) }
+      87% { transform: scale(.994,1.007) }
+    }
+    @keyframes mi_offline_bolt_charge {
+      0%, 44%, 100% { transform: scale(1); opacity: 1 }
+      14% { transform: scale(.26); opacity: .18 }
+      26% { transform: scale(1.07,1.05); opacity: 1 }
+      34% { transform: scale(.97,.96) }
+    }
+    @keyframes mi_offline_bolt_strike {
+      0%, 72%, 100% { transform: scale(1); opacity: 1 }
+      12%, 24% { transform: scale(.12,.05); opacity: 0 }
+      30% { transform: scale(.93,.42); opacity: 1 }
+      39% { transform: scale(1.03,1.08) }
+      48% { transform: scale(1.02,.91) }
+      59% { transform: scale(.98,1.035) }
+    }
+    @keyframes mi_offline_bolt_rim {
+      0%, 100% { transform: rotate(0) }
+      25% { transform: rotate(-81deg) }
+      51% { transform: rotate(13deg) }
+      68% { transform: rotate(-6deg) }
+      84% { transform: rotate(2deg) }
+    }
+  </style>
+  <g class="disk start">
+    <g class="disk replay">
+      <circle cx="12" cy="12" r="10.25" fill="#FFC544"/>
+      <g class="rim start">
+        <g class="rim replay">
+          <path fill="#FF900D" d="M21.04 11.22C21.11 10.78 21.44 10.8 21.48 11.3A9.5 9.5 0 0 1 11.3 21.48C10.8 21.44 10.78 21.11 11.22 21.04C16.36 20.09 20.09 16.36 21.04 11.22Z"/>
+        </g>
+      </g>
+      <g fill="#fff">
+        <g class="charge start">
+          <g class="charge replay">
+            <path d="M13.03 4.95C13.69 4.11 15.01 4.67 14.75 5.71L12.69 13.9H7.79C6.87 13.9 6.42 12.91 7 12.2Z"/>
+          </g>
+        </g>
+        <g class="strike start">
+          <g class="strike replay">
+            <path d="M10.97 19.05C10.31 19.89 8.99 19.33 9.25 18.29L11.31 10.1H16.21C17.13 10.1 17.58 11.09 17 11.8Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
