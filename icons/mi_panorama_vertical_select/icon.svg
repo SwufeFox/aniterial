@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_panorama_vertical_select" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_panorama_vertical_select_unfold {
+      0%   { transform: scale(.89,.42) }
+      12%  { transform: scale(1.09,.29) }
+      44%  { transform: scale(.92,1.055) }
+      60%  { transform: scale(1.055,.915) }
+      76%  { transform: scale(.98,1.029) }
+      89%  { transform: scale(1.008,.99) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_panorama_vertical_select_snap {
+      0%,28% { transform: translateX(-.8px) scaleY(.84) }
+      52%    { transform: translateX(.86px) scaleY(.96) }
+      68%    { transform: translateX(-.38px) scaleY(1) }
+      83%    { transform: translateX(.16px) scaleY(1) }
+      100%   { transform: translateX(0) scaleY(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_panorama_vertical_select_sheet,
+      svg.mi_panorama_vertical_select:hover .mi_panorama_vertical_select_sheet_replay {
+        transform-origin: 12px 12px;
+        animation: mi_panorama_vertical_select_unfold .8s cubic-bezier(.36,0,.24,1) both;
+      }
+      .mi_panorama_vertical_select_lip,
+      svg.mi_panorama_vertical_select:hover .mi_panorama_vertical_select_lip_replay {
+        transform-origin: 12px 12px;
+        animation: mi_panorama_vertical_select_snap .8s ease-in-out both;
+      }
+    }
+  </style>
+  <g class="mi_panorama_vertical_select_sheet">
+    <g class="mi_panorama_vertical_select_sheet_replay">
+      <g class="mi_panorama_vertical_select_lip">
+        <g class="mi_panorama_vertical_select_lip_replay">
+          <path fill="#08A875" d="M17.9 1.8H19.1A1.3 1.3 0 0 1 20.26 3.69C18.97 6.23 18.3 9.05 18.3 12S18.97 17.77 20.26 20.31A1.3 1.3 0 0 1 19.1 22.2H17.9L15.2 20.9V3.1Z"/>
+        </g>
+      </g>
+      <path fill="#22CA91" d="M4.9 1.8H18.3A1.3 1.3 0 0 1 19.46 3.69C18.17 6.23 17.5 9.05 17.5 12S18.17 17.77 19.46 20.31A1.3 1.3 0 0 1 18.3 22.2H4.9A1.3 1.3 0 0 1 3.74 20.31C5.03 17.77 5.7 14.95 5.7 12S5.03 6.23 3.74 3.69A1.3 1.3 0 0 1 4.9 1.8Z"/>
+    </g>
+  </g>
+</svg>
