@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_airplanemode_active" width="128" height="128" viewBox="0 0 24 24" fill="#087FF4">
+  <style>
+    svg.mi_airplanemode_active .fuselage {
+      --motion: mi_airplanemode_active_launch;
+      --pivot: 12px 12px;
+    }
+    svg.mi_airplanemode_active .wing {
+      --motion: mi_airplanemode_active_flex;
+      --pivot: 10.65px 9.6px;
+    }
+    svg.mi_airplanemode_active .fin {
+      --motion: mi_airplanemode_active_follow;
+      --pivot: 10.65px 19.4px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_airplanemode_active .play, svg.mi_airplanemode_active:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.37,0,.26,1);
+      }
+    }
+    @keyframes mi_airplanemode_active_launch {
+      0%, 100% { transform: none }
+      22% { transform: translateY(1.9px) rotate(4deg) scale(1.03,.82) }
+      46% { transform: translateY(-.43px) rotate(-2deg) scale(.96,1.035) }
+      66% { transform: translateY(.38px) rotate(1deg) scale(1.02,.96) }
+      83% { transform: translateY(-.15px) rotate(-.4deg) scale(.994,1.01) }
+    }
+    @keyframes mi_airplanemode_active_flex {
+      0%, 100% { transform: none }
+      26% { transform: rotate(7deg) }
+      50% { transform: rotate(-16deg) }
+      70% { transform: rotate(5deg) }
+      86% { transform: rotate(-2deg) }
+    }
+    @keyframes mi_airplanemode_active_follow {
+      0%, 9%, 100% { transform: none }
+      32% { transform: translateY(-.32px) rotate(10deg) }
+      55% { transform: translateY(.32px) rotate(-9deg) }
+      74% { transform: translateY(-.13px) rotate(4deg) }
+      89% { transform: rotate(-1.6deg) }
+    }
+  </style>
+  <g class="fuselage play">
+    <g class="replay">
+      <g class="wing play">
+        <g class="replay">
+          <path d="M11.85 5.95 2.72 12.6C2.22 12.97 2 13.45 2 14.03 2 15.15 3.13 15.86 4.15 15.38L11.85 11.77Z"/>
+        </g>
+      </g>
+      <g class="fin play">
+        <g class="replay">
+          <path d="M11.85 17.3 7.67 20.45C7.1 20.88 7 21.58 7.38 22.08 7.7 22.51 8.21 22.61 8.73 22.38L11.85 21Z"/>
+        </g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="wing play">
+          <g class="replay">
+            <path d="M11.85 5.95 2.72 12.6C2.22 12.97 2 13.45 2 14.03 2 15.15 3.13 15.86 4.15 15.38L11.85 11.77Z"/>
+          </g>
+        </g>
+        <g class="fin play">
+          <g class="replay">
+            <path d="M11.85 17.3 7.67 20.45C7.1 20.88 7 21.58 7.38 22.08 7.7 22.51 8.21 22.61 8.73 22.38L11.85 21Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#339CFF" d="M12 1.5C13 1.5 13.75 2.4 13.75 3.46V20.12C13.75 21.59 13.13 22.5 12 22.5S10.25 21.59 10.25 20.12V3.46C10.25 2.4 11 1.5 12 1.5Z"/>
+    </g>
+  </g>
+</svg>
