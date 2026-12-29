@@ -639,5 +639,6 @@ const gallery = {
   "mi_cast": [4, "cast"],
   "mi_cast_connected": [4, "cast_connected"],
   "mi_cast_for_education": [4, "cast_for_education"],
-  "mi_fullscreen": [1, "fullscreen"]
+  "mi_fullscreen": [1, "fullscreen"],
+  "mi_fullscreen_exit": [1, "fullscreen_exit"]
 }

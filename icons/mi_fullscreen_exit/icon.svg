@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fullscreen_exit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_fullscreen_exit_upper {
+      0%   { transform: translate(-1.55px,-1.55px) scale(.96); }
+      12%  { transform: translate(-1.85px,-1.8px) scale(1,.98); }
+      35%  { transform: translate(1.08px,1.17px) scale(.87,.78); }
+      54%  { transform: translate(-.53px,-.46px) scale(1.04,1.09); }
+      71%  { transform: translate(.19px,.16px) scale(.98,.95); }
+      86%  { transform: translate(-.06px,-.05px) scale(1,1.015); }
+      100% { transform: none; }
+    }
+    @keyframes mi_fullscreen_exit_lower {
+      0%   { transform: translate(-1.55px,-1.55px) scale(.96); }
+      19%  { transform: translate(-1.8px,-1.85px) scale(.98,1); }
+      43%  { transform: translate(1.17px,1.09px) scale(.79,.86); }
+      61%  { transform: translate(-.48px,-.53px) scale(1.08,1.04); }
+      77%  { transform: translate(.16px,.2px) scale(.95,.98); }
+      91%  { transform: translate(-.05px,-.06px) scale(1.015,1); }
+      100% { transform: none; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_fullscreen_exit .corner,
+      svg.mi_fullscreen_exit:hover .corner path {
+        transform-origin: 8.7px 8.7px;
+        animation: var(--mi_fullscreen_exit_motion) .8s cubic-bezier(.4,0,.28,1);
+      }
+      svg.mi_fullscreen_exit:hover .corner { transform: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <g stroke="#977AFF" style="--mi_fullscreen_exit_motion: mi_fullscreen_exit_upper">
+      <g class="corner"><path d="M4.4 8.7H8.7V4.4"/></g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="corner"><path d="M4.4 8.7H8.7V4.4"/></g>
+      </g>
+    </g>
+    <g stroke="#7134EB" style="--mi_fullscreen_exit_motion: mi_fullscreen_exit_lower" transform="translate(0 24) scale(1 -1)">
+      <g class="corner"><path d="M4.4 8.7H8.7V4.4"/></g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="corner"><path d="M4.4 8.7H8.7V4.4"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
