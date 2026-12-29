@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_playlist_remove" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    .mi_playlist_remove_part { animation: var(--mi_playlist_remove_motion) .8s cubic-bezier(.4,0,.25,1) }
+    .mi_playlist_remove_part > g { transform-origin: inherit }
+    svg.mi_playlist_remove:hover .mi_playlist_remove_part > g { animation: inherit }
+    @keyframes mi_playlist_remove_top {
+      0%,42%,100% { transform: none }
+      58% { transform: translateY(-.42px) scale(.92,1.08) }
+      78% { transform: scale(1.04,.96) }
+      91% { transform: scale(.99,1.01) }
+    }
+    @keyframes mi_playlist_remove_middle {
+      0%,32%,94%,100% { transform: none }
+      49% { transform: translateY(-.48px) scale(.86,1.12) }
+      69% { transform: translateY(.18px) scale(1.06,.94) }
+      83% { transform: scale(.98,1.02) }
+    }
+    @keyframes mi_playlist_remove_pull {
+      0%,10%,100% { stroke-dasharray: 6.55px 16px; transform: none }
+      23% { stroke-dasharray: 7.45px 16px; transform: scaleY(.92) }
+      44%,51% { stroke-dasharray: 1.1px 16px; transform: scaleY(1.18) }
+      72% { stroke-dasharray: 7.6px 16px; transform: scaleY(.9) }
+      86% { stroke-dasharray: 6.2px 16px; transform: scaleY(1.05) }
+    }
+    @keyframes mi_playlist_remove_slash {
+      0%,29%,100% { stroke-dasharray: 9px 18px }
+      12% { stroke-dasharray: 2.2px 18px }
+    }
+    @keyframes mi_playlist_remove_backslash {
+      0%,16%,44%,100% { stroke-dasharray: 9px 18px }
+      29% { stroke-dasharray: 2.2px 18px }
+    }
+    @keyframes mi_playlist_remove_stamp {
+      0%,100% { transform: none }
+      15% { transform: rotate(-8deg) scale(.86,.93) }
+      44% { transform: rotate(4deg) scale(1.12,1.1) }
+      60% { transform: rotate(-3deg) scale(.94,1.03) }
+      77% { transform: rotate(1.5deg) scale(1.04,.98) }
+      90% { transform: scale(.99,1.01) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_playlist_remove_part, .mi_playlist_remove_part > g { animation: none !important }
+    }
+  </style>
+  <g stroke="#48B5FF" stroke-width="2.3">
+    <g class="mi_playlist_remove_part" style="--mi_playlist_remove_motion:mi_playlist_remove_top;transform-origin:2.8px 5.5px">
+      <g><path d="M2.8 5.5H13.8"/></g>
+    </g>
+    <g class="mi_playlist_remove_part" style="--mi_playlist_remove_motion:mi_playlist_remove_middle;transform-origin:2.8px 9.95px">
+      <g><path d="M2.8 9.95H13.8"/></g>
+    </g>
+    <g class="mi_playlist_remove_part" stroke-dasharray="6.55 16" style="--mi_playlist_remove_motion:mi_playlist_remove_pull;transform-origin:2.8px 14.4px">
+      <g><path d="M2.8 14.4H11"/></g>
+    </g>
+  </g>
+  <g class="mi_playlist_remove_part" stroke="#0985F8" stroke-width="2.5" style="--mi_playlist_remove_motion:mi_playlist_remove_stamp;transform-origin:17.35px 17.4px">
+    <g>
+      <g class="mi_playlist_remove_part" style="--mi_playlist_remove_motion:mi_playlist_remove_slash">
+        <g><path d="M14.3 14.35L20.4 20.45"/></g>
+      </g>
+      <g class="mi_playlist_remove_part" style="--mi_playlist_remove_motion:mi_playlist_remove_backslash">
+        <g><path d="M20.4 14.35L14.3 20.45"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
