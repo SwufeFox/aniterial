@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_border_right" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_border_right_write {
+      0%   { stroke-dashoffset: 19.96; transform: scale(1.14,.95) }
+      12%  { stroke-dashoffset: 18.3; transform: scale(.92,1) }
+      45%  { stroke-dashoffset: 0; transform: scale(.91,1.048) }
+      59%  { transform: scale(1.13,.959) }
+      74%  { transform: scale(.96,1.019) }
+      88%  { transform: scale(1.015,.994) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_border_right_ripple {
+      0%,100% { transform: translateX(0) scale(1) }
+      25% { transform: translateX(-.56px) scale(.86,1.05) }
+      53% { transform: translateX(.32px) scale(1.15,.91) }
+      78% { transform: translateX(-.12px) scale(.96,1.021) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_border_right .mi_border_right_edge,
+      svg.mi_border_right:hover .mi_border_right_edge > g {
+        transform-origin: 21px 12px;
+        animation: mi_border_right_write 800ms ease-in-out;
+      }
+      svg.mi_border_right .mi_border_right_column,
+      svg.mi_border_right:hover .mi_border_right_column > g {
+        transform-origin: var(--mi_border_right_x) 12px;
+        animation: mi_border_right_ripple 380ms ease-in-out var(--mi_border_right_lag);
+      }
+    }
+  </style>
+  <defs>
+    <rect id="mi_border_right_dot" x="-1.075" y="-1.075" width="2.15" height="2.15" rx=".55"/>
+  </defs>
+  <g fill="#48B5FF">
+    <g class="mi_border_right_column" style="--mi_border_right_x:3px;--mi_border_right_lag:420ms">
+      <g>
+        <use href="#mi_border_right_dot" x="3" y="3"/>
+        <use href="#mi_border_right_dot" x="3" y="7.5"/>
+        <use href="#mi_border_right_dot" x="3" y="12"/>
+        <use href="#mi_border_right_dot" x="3" y="16.5"/>
+        <use href="#mi_border_right_dot" x="3" y="21"/>
+      </g>
+    </g>
+    <g class="mi_border_right_column" style="--mi_border_right_x:7.5px;--mi_border_right_lag:350ms">
+      <g>
+        <use href="#mi_border_right_dot" x="7.5" y="3"/>
+        <use href="#mi_border_right_dot" x="7.5" y="12"/>
+        <use href="#mi_border_right_dot" x="7.5" y="21"/>
+      </g>
+    </g>
+    <g class="mi_border_right_column" style="--mi_border_right_x:12px;--mi_border_right_lag:280ms">
+      <g>
+        <use href="#mi_border_right_dot" x="12" y="3"/>
+        <use href="#mi_border_right_dot" x="12" y="7.5"/>
+        <use href="#mi_border_right_dot" x="12" y="12"/>
+        <use href="#mi_border_right_dot" x="12" y="16.5"/>
+        <use href="#mi_border_right_dot" x="12" y="21"/>
+      </g>
+    </g>
+    <g class="mi_border_right_column" style="--mi_border_right_x:16.5px;--mi_border_right_lag:210ms">
+      <g>
+        <use href="#mi_border_right_dot" x="16.5" y="3"/>
+        <use href="#mi_border_right_dot" x="16.5" y="12"/>
+        <use href="#mi_border_right_dot" x="16.5" y="21"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_border_right_edge" fill="none" stroke="#0985F8" stroke-width="2.4" stroke-linecap="round">
+    <g>
+      <path d="M21 3V21" stroke-dasharray="20 20"/>
+    </g>
+  </g>
+</svg>
