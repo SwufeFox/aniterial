@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_qr_code_scanner" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    svg.mi_qr_code_scanner .enter,
+    svg.mi_qr_code_scanner:hover .replay {
+      transform-origin:var(--qr-origin,12px 12px);
+      animation:var(--qr-motion) .8s cubic-bezier(.38,0,.26,1);
+    }
+    @keyframes mi_qr_code_scanner_focus {
+      0%,100% { transform:scale(1) }
+      11% { transform:scale(1.044,1.038) }
+      23% { transform:scale(.946,.954) }
+      32% { transform:scale(1.012) }
+      44%,67% { transform:scale(.985) }
+      78% { transform:scale(1.03,.962) }
+      89% { transform:scale(.99,1.018) }
+    }
+    @keyframes mi_qr_code_scanner_sweep {
+      0%,11% { transform:translateY(-7.8px) scaleX(0); opacity:0 }
+      21% { transform:translateY(-7.35px) scaleX(1); opacity:1; animation-timing-function:linear }
+      71% { transform:translateY(7.35px) scaleX(1); opacity:1 }
+      81%,100% { transform:translateY(7.8px) scaleX(0); opacity:0 }
+    }
+    @keyframes mi_qr_code_scanner_top {
+      0%,58%,100% { transform:scale(1); opacity:1 }
+      19% { transform:scale(.91); opacity:.52 }
+      32% { transform:scale(1.03,.82); opacity:.7 }
+      41% { transform:scale(.98,1.075); opacity:1 }
+      49% { transform:scale(1.02,.97) }
+    }
+    @keyframes mi_qr_code_scanner_bottom {
+      0%,83%,100% { transform:scale(1); opacity:1 }
+      22%,48% { transform:scale(.91); opacity:.52 }
+      59% { transform:scale(1.03,.82); opacity:.7 }
+      68% { transform:scale(.98,1.075); opacity:1 }
+      76% { transform:scale(1.02,.97) }
+    }
+    @keyframes mi_qr_code_scanner_bits {
+      0%,100% { transform:scale(1); opacity:1 }
+      27%,53% { transform:scale(.66,.46); opacity:.15 }
+      65% { transform:scale(1.06,1.08); opacity:1 }
+      73% { transform:scale(.96,.94) }
+      81% { transform:scale(1) }
+    }
+    @keyframes mi_qr_code_scanner_last {
+      0%,100% { transform:scale(1); opacity:1 }
+      29%,63% { transform:scale(.66,.46); opacity:.15 }
+      76% { transform:scale(1.08,1.12); opacity:1 }
+      86% { transform:scale(.96,.92) }
+      94% { transform:scale(1.02,1.03) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_qr_code_scanner .enter, svg.mi_qr_code_scanner:hover .replay { animation:none }
+    }
+  </style>
+  <defs>
+    <g id="mi_qr_code_scanner_ring">
+      <path fill-rule="evenodd" d="M6.85 5h2.55c1.15 0 1.85.7 1.85 1.85V9.4c0 1.15-.7 1.85-1.85 1.85H6.85C5.7 11.25 5 10.55 5 9.4V6.85C5 5.7 5.7 5 6.85 5Zm.5 1.6c-.5 0-.75.25-.75.75V8.9c0 .5.25.75.75.75H8.9c.5 0 .75-.25.75-.75V7.35c0-.5-.25-.75-.75-.75Z"/>
+      <path fill="#D31C4D" d="M5.17 10.25h5.91c-.26.64-.85 1-1.68 1H6.85c-.83 0-1.42-.36-1.68-1Z"/>
+    </g>
+    <path id="mi_qr_code_scanner_line" d="M4.85 12h14.3" stroke="#D31C4D" stroke-width="1.22" stroke-linecap="round"/>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="enter" style="--qr-motion:mi_qr_code_scanner_focus">
+    <g class="replay" fill="none" stroke="#FF4769" stroke-width="2.2" stroke-linecap="round">
+      <path d="M7.65 2.65H4.6c-1.25 0-1.95.7-1.95 1.95v3.05"/>
+      <path d="M16.35 2.65h3.05c1.25 0 1.95.7 1.95 1.95v3.05"/>
+      <path d="M2.65 16.35v3.05c0 1.25.7 1.95 1.95 1.95h3.05"/>
+      <path d="M21.35 16.35v3.05c0 1.25-.7 1.95-1.95 1.95h-3.05"/>
+    </g>
+  </g>
+  <g class="enter" style="--qr-motion:mi_qr_code_scanner_top;--qr-origin:12px 8.125px">
+    <g class="replay">
+      <use href="#mi_qr_code_scanner_ring"/>
+      <use href="#mi_qr_code_scanner_ring" x="7.75"/>
+    </g>
+  </g>
+  <g class="enter" style="--qr-motion:mi_qr_code_scanner_bottom;--qr-origin:8.125px 15.875px">
+    <g class="replay"><use href="#mi_qr_code_scanner_ring" y="7.75"/></g>
+  </g>
+  <g class="enter" style="--qr-motion:mi_qr_code_scanner_bits;--qr-origin:15.875px 14.3px">
+    <g class="replay">
+      <rect x="12.75" y="12.75" width="1.54" height="1.54" rx=".36"/>
+      <rect x="15.89" y="12.75" width="1.54" height="1.54" rx=".36"/>
+      <rect x="14.32" y="14.32" width="1.54" height="1.54" rx=".36" fill="#D31C4D"/>
+      <rect x="17.46" y="14.32" width="1.54" height="1.54" rx=".36" fill="#D31C4D"/>
+    </g>
+  </g>
+  <g class="enter" style="--qr-motion:mi_qr_code_scanner_last;--qr-origin:15.875px 17.45px">
+    <g class="replay">
+      <rect x="12.75" y="15.89" width="1.54" height="1.54" rx=".36"/>
+      <rect x="15.89" y="15.89" width="1.54" height="1.54" rx=".36"/>
+      <rect x="14.32" y="17.46" width="1.54" height="1.54" rx=".36" fill="#D31C4D"/>
+      <rect x="17.46" y="17.46" width="1.54" height="1.54" rx=".36" fill="#D31C4D"/>
+    </g>
+  </g>
+  <g style="--qr-motion:mi_qr_code_scanner_sweep">
+    <g class="enter" opacity="0"><use href="#mi_qr_code_scanner_line"/></g>
+    <g class="replay" opacity="0"><use href="#mi_qr_code_scanner_line"/></g>
+  </g>
+</svg>

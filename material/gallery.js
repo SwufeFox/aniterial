@@ -688,5 +688,6 @@ const gallery = {
   "mi_document_scanner": [2, "document_scanner"],
   "mi_adf_scanner": [2, "adf_scanner"],
   "mi_qr_code": [5, "qr_code"],
-  "mi_qr_code_2": [5, "qr_code_2"]
+  "mi_qr_code_2": [5, "qr_code_2"],
+  "mi_qr_code_scanner": [5, "qr_code_scanner"]
 }
