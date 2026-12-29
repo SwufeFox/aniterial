@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swipe_left" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Swipe left">
+  <style>
+    @keyframes mi_swipe_left_hand {
+      0%,100% { transform: none }
+      19% { transform: translate(2px,.18px) rotate(7deg) scale(1.035,.925) }
+      49% { transform: translate(-2.8px,.08px) rotate(-9deg) scale(1.035,.965) }
+      66% { transform: translate(-1.35px,-.08px) rotate(-3deg) scale(.965,1.025) }
+      82% { transform: translate(.42px,.06px) rotate(1.8deg) scale(1.015,.982) }
+    }
+    @keyframes mi_swipe_left_arrow {
+      0%,100% { transform: none }
+      14% { transform: translate(1.08px,.12px) scale(.8,.93) }
+      42% { transform: translate(-.56px,-.1px) scale(1,1.06) }
+      62% { transform: translate(.23px,.05px) scale(.97,.98) }
+      80% { transform: translate(-.1px,0) }
+    }
+    @keyframes mi_swipe_left_tip {
+      0%,15%,100% { transform: none }
+      30% { transform: scale(.91,.93) }
+      50% { transform: scale(1.1,1.13) }
+      68% { transform: scale(.96,.94) }
+      84% { transform: scale(1.025) }
+    }
+    svg.mi_swipe_left .hand { --motion: mi_swipe_left_hand; transform-origin: 12px 16px }
+    svg.mi_swipe_left .arrow { --motion: mi_swipe_left_arrow; transform-origin: 12px 2.35px }
+    svg.mi_swipe_left .tip { --motion: mi_swipe_left_tip; transform-origin: 3.55px 5.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_swipe_left .load, svg.mi_swipe_left:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.24,1) 1;
+      }
+      svg.mi_swipe_left:hover .load { transform: none !important }
+    }
+  </style>
+  <g class="arrow load" fill="#DA1548">
+    <g class="arrow replay">
+      <path d="M21.55 6.1C19.74 3.7 16.28 2.35 12.35 2.35C8.95 2.35 5.91 3.5 3.54 5.45" fill="none" stroke="#DA1548" stroke-width="1.7" stroke-linecap="round"/>
+      <g class="tip load">
+        <g class="tip replay">
+          <path d="M1.56 6.58L2.05 3.45C2.12 2.98 2.5 2.82 2.9 3.11L5.58 5.12C6.01 5.44 5.96 5.84 5.47 6.03L2.36 7.24C1.79 7.46 1.47 7.16 1.56 6.58Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="hand load" fill="#FF4769">
+    <g class="hand replay">
+      <path d="M9.85 6.65A1.65 1.65 0 0 1 13.15 6.65V11.02C14.14 10.09 15.79 10.78 15.79 12.2C16.77 11.45 18.21 12.13 18.17 13.49C19.21 13.03 20.28 13.82 20.17 15.02L19.79 18.72C19.59 20.78 18.48 22.5 16.27 22.5H11.48C10.18 22.5 9.24 22.04 8.46 21.08L5.16 17.04C4.55 16.28 4.74 15.23 5.44 14.7C6.11 14.18 6.87 14.31 7.54 14.79L9.42 16.12Q9.85 16.42 9.85 15.88Z"/>
+    </g>
+  </g>
+</svg>

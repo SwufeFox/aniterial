@@ -902,5 +902,6 @@ const gallery = {
   "mi_zoom_out": [1, "zoom_out"],
   "mi_swipe": [1, "swipe"],
   "mi_swipe_down": [1, "swipe_down"],
-  "mi_swipe_down_alt": [1, "swipe_down_alt"]
+  "mi_swipe_down_alt": [1, "swipe_down_alt"],
+  "mi_swipe_left": [1, "swipe_left"]
 }
