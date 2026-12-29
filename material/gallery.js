@@ -986,5 +986,6 @@ const gallery = {
   "mi_view_comfy_alt": [2, "view_comfy_alt"],
   "mi_view_compact_alt": [2, "view_compact_alt"],
   "mi_view_cozy": [2, "view_cozy"],
-  "mi_workspaces": [5, "workspaces"]
+  "mi_workspaces": [5, "workspaces"],
+  "mi_workspaces_filled": [5, "workspaces_filled"]
 }
