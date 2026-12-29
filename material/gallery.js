@@ -421,5 +421,6 @@ const gallery = {
   "mi_phone_bluetooth_speaker": [3, "phone_bluetooth_speaker"],
   "mi_settings_phone": [3, "settings_phone"],
   "mi_wifi_calling": [3, "wifi_calling"],
-  "mi_wifi_calling_1": [3, "wifi_calling_1"]
+  "mi_wifi_calling_1": [3, "wifi_calling_1"],
+  "mi_wifi_calling_2": [3, "wifi_calling_2"]
 }
