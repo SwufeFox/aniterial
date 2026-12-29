@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_command" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_keyboard_command .key, svg.mi_keyboard_command:hover .press {
+      transform-origin:12px 12px;
+      animation:mi_keyboard_command_press .8s ease-in-out both;
+    }
+    .mi_keyboard_command .curl, svg.mi_keyboard_command:hover .curl > path {
+      transform-origin:8.5px 8.5px;
+      animation:mi_keyboard_command_write 416ms linear var(--lag,0ms) both;
+    }
+    .mi_keyboard_command .fold, svg.mi_keyboard_command:hover .fold > path {
+      transform-origin:12px var(--line);
+      animation:mi_keyboard_command_fold .8s ease-out both;
+    }
+    @keyframes mi_keyboard_command_write {
+      0% {stroke-dashoffset:105;opacity:0}
+      2% {opacity:1}
+      31% {stroke-dashoffset:0;transform:scaleY(1);animation-timing-function:ease-out}
+      46% {transform:scaleY(1.065);animation-timing-function:ease-in-out}
+      68% {transform:scaleY(.947);animation-timing-function:ease-in-out}
+      85% {transform:scaleY(1.014)}
+      100% {stroke-dashoffset:0;transform:scaleY(1)}
+    }
+    @keyframes mi_keyboard_command_press {
+      0% {transform:scale(.84,.88)}
+      43% {transform:scale(1)}
+      65% {transform:scale(1.036,.903)}
+      78% {transform:scale(.974,1.037)}
+      90% {transform:scale(1.009,.985)}
+      100% {transform:scale(1)}
+    }
+    @keyframes mi_keyboard_command_fold {
+      0%,64% {transform:scaleY(0)}
+      75% {transform:scaleY(1.38)}
+      86% {transform:scaleY(.86)}
+      100% {transform:scaleY(1)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_keyboard_command * {animation:none !important}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="key">
+    <g class="press">
+      <g fill="none" stroke="#22CA91" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="102 115">
+        <g class="curl">
+          <path pathLength="100" d="M8.5 8.5V5.75A2.75 2.75 0 1 0 5.75 8.5H15.5"/>
+        </g>
+        <g transform="rotate(90 12 12)" style="--lag:128ms">
+          <g class="curl">
+            <path pathLength="100" d="M8.5 8.5V5.75A2.75 2.75 0 1 0 5.75 8.5H15.5"/>
+          </g>
+        </g>
+        <g transform="rotate(180 12 12)" style="--lag:256ms">
+          <g class="curl">
+            <path pathLength="100" d="M8.5 8.5V5.75A2.75 2.75 0 1 0 5.75 8.5H15.5"/>
+          </g>
+        </g>
+        <g transform="rotate(270 12 12)" style="--lag:384ms">
+          <g class="curl">
+            <path pathLength="100" d="M8.5 8.5V5.75A2.75 2.75 0 1 0 5.75 8.5H15.5"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#10AE7B">
+        <g class="fold" style="--line:9.75px">
+          <path d="M7.25 9.75h2.5v.85h-2.5zM14.25 9.75h2.5v.85h-2.5z"/>
+        </g>
+        <g class="fold" style="--line:16.75px">
+          <path d="M7.25 16.75h2.5v.85h-2.5zM14.25 16.75h2.5v.85h-2.5z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
