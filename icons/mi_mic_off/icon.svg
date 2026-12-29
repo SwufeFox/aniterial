@@ -1,0 +1,63 @@
+<svg class="mi_mic_off" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_mic_off_sweep {
+      0%,8% { transform:scale(0) }
+      47% { transform:scale(1.055) }
+      63% { transform:scale(.975) }
+      79% { transform:scale(1.01) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_mic_off_hush {
+      0%,100% { transform:none }
+      14% { transform:scale(.95,1.035) }
+      34% { transform:translateY(.72px) scale(1.105,.8) }
+      53% { transform:scale(.96,1.035) }
+      70% { transform:translateY(.15px) scale(1.025,.96) }
+      86% { transform:scale(.99,1.012) }
+    }
+    @keyframes mi_mic_off_spring {
+      0%,23%,100% { transform:none }
+      46% { transform:rotate(2deg) scale(1.065,.86) }
+      64% { transform:rotate(-2deg) scale(.96,1.06) }
+      80% { transform:rotate(.8deg) scale(1.02,.975) }
+      92% { transform:scale(.995,1.008) }
+    }
+    svg.mi_mic_off .sweep { transform-origin:3.8px 3.25px; --move:mi_mic_off_sweep }
+    svg.mi_mic_off .head { transform-origin:12px 15px; --move:mi_mic_off_hush }
+    svg.mi_mic_off .cradle { transform-origin:12px 21px; --move:mi_mic_off_spring }
+    svg.mi_mic_off .again { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_mic_off .sweep, svg.mi_mic_off .head, svg.mi_mic_off .cradle,
+      svg.mi_mic_off:hover .again { animation:var(--move) .8s cubic-bezier(.4,0,.3,1) both }
+    }
+  </style>
+  <defs>
+    <mask id="mi_mic_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="sweep">
+        <g class="again">
+          <path d="M3.8 3.25 20.2 19.65" stroke="black" stroke-width="4.25" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_mic_off_gap)">
+    <g class="cradle">
+      <g class="again">
+        <path d="M4.25 10.65C4.25 15.1 7.12 17.75 12 17.75S19.75 15.1 19.75 10.65M12 17.75V21.1"
+              fill="none" stroke="#078CFF" stroke-width="2.8" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g class="head">
+      <g class="again">
+        <rect x="7.25" y="1.6" width="9.5" height="13.45" rx="4.75" fill="#48B5FF"/>
+      </g>
+    </g>
+  </g>
+  <g class="sweep">
+    <g class="again">
+      <path d="M3.8 3.25 20.2 19.65" stroke="#006CF4" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
