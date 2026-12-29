@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_spa" width="128" height="128" viewBox="0 0 24 24" fill="#06AC79">
+  <style>
+    @keyframes mi_spa_rise {
+      0%   { transform: scale(.56,.54) }
+      10%  { transform: scale(.65,.47) }
+      53%  { transform: scale(.91,1.038) }
+      72%  { transform: scale(1.05,.965) }
+      88%  { transform: scale(.985,1.009) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_spa_openRight {
+      0%   { transform: rotate(-19deg) scale(.68,.64) }
+      15%  { transform: rotate(-23deg) scale(.72,.57) }
+      60%  { transform: rotate(2.4deg) scale(1,.97) }
+      80%  { transform: rotate(-1.8deg) scale(.985,1.02) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes mi_spa_openLeft {
+      0%   { transform: rotate(19deg) scale(.68,.64) }
+      21%  { transform: rotate(23deg) scale(.72,.57) }
+      66%  { transform: rotate(-2.4deg) scale(1,.97) }
+      84%  { transform: rotate(1.8deg) scale(.985,1.02) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    .mi_spa_bud { --mi_spa_motion: mi_spa_rise }
+    .mi_spa_right { --mi_spa_motion: mi_spa_openRight }
+    .mi_spa_left { --mi_spa_motion: mi_spa_openLeft }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_spa > g, svg.mi_spa:hover > g > path {
+        transform-origin: 12px 21.8px;
+        animation: var(--mi_spa_motion) .8s cubic-bezier(.38,0,.24,1);
+      }
+    }
+  </style>
+  <g class="mi_spa_bud">
+    <path d="M11.06 2.65Q12 1.7 12.94 2.65C14.45 4.17 15.2 6.08 15.2 7.65C15.2 9.5 13.98 11.23 12.48 12.58Q12 13.02 11.52 12.58C10.02 11.23 8.8 9.5 8.8 7.65C8.8 6.08 9.55 4.17 11.06 2.65Z"/>
+  </g>
+  <g class="mi_spa_right">
+    <path d="M12 21.8C18.18 20.97 21.98 16.83 22.45 11.38C22.58 9.83 21.78 9.02 20.24 9.18C16.38 9.58 13.67 12.37 12 15.65C10.8 18 10.79 20.55 12 21.8Z"/>
+  </g>
+  <g class="mi_spa_left" fill="#22CA91">
+    <path d="M12 21.8C5.82 20.97 2.02 16.83 1.55 11.38C1.42 9.83 2.22 9.02 3.76 9.18C7.62 9.58 10.33 12.37 12 15.65C13.2 18 13.21 20.55 12 21.8Z"/>
+  </g>
+</svg>
