@@ -398,5 +398,6 @@ const gallery = {
   "mi_call": [3, "call"],
   "mi_call_end": [3, "call_end"],
   "mi_call_made": [3, "call_made"],
-  "mi_call_merge": [3, "call_merge"]
+  "mi_call_merge": [3, "call_merge"],
+  "mi_call_missed": [3, "call_missed"]
 }

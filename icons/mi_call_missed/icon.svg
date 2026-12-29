@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_call_missed" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_call_missed .dip, .mi_call_missed:hover .dip-replay {
+      transform-origin: 12px 16.4px;
+      animation: mi_call_missed_dip .8s ease-in-out;
+    }
+    .mi_call_missed .shaft, .mi_call_missed:hover .shaft-replay {
+      animation: mi_call_missed_shaft .8s cubic-bezier(.4,0,.25,1);
+    }
+    .mi_call_missed .tip, .mi_call_missed:hover .tip-replay {
+      transform-origin: 3.45px 8.05px;
+      animation: mi_call_missed_tip .8s cubic-bezier(.4,0,.25,1);
+    }
+    .mi_call_missed .spring, .mi_call_missed:hover .spring-replay {
+      transform-origin: 3.45px 8.05px;
+      animation: mi_call_missed_spring .8s ease-in-out;
+    }
+    @keyframes mi_call_missed_dip {
+      0%,100% {transform:none}
+      12% {transform:translate(.55px,-.55px) scale(.97,1.05)}
+      36% {transform:translateY(1.85px) scale(1.035,.8)}
+      58% {transform:translate(-.25px,-.7px) scale(.97,1.1)}
+      78% {transform:translateY(.32px) scale(1.015,.96)}
+    }
+    @keyframes mi_call_missed_shaft {
+      0%,8%,55%,85%,100% {stroke-dashoffset:0}
+      33% {stroke-dashoffset:8.5}
+      72% {stroke-dashoffset:1.3}
+    }
+    @keyframes mi_call_missed_tip {
+      0%,8%,100% {transform:none}
+      33% {transform:translate(6px,6px)}
+      55% {transform:translate(-.85px,-.85px)}
+      72% {transform:translate(.92px,.92px)}
+      85% {transform:translate(-.2px,-.2px)}
+    }
+    @keyframes mi_call_missed_spring {
+      0%,10%,100% {transform:none}
+      38% {transform:rotate(6deg) scale(.8,.72)}
+      61% {transform:rotate(-4deg) scale(1.08,1.12)}
+      79% {transform:rotate(2deg) scale(.97,.95)}
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_call_missed g {animation:none !important}
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="dip">
+    <g class="dip-replay">
+      <g class="shaft">
+        <g class="shaft-replay">
+          <path stroke="#339CFF" pathLength="23" stroke-dasharray="23 27" d="M20.65 7.95 12.8 15.8Q12 16.6 11.2 15.8L4.1 8.7"/>
+        </g>
+      </g>
+      <g class="tip">
+        <g class="tip-replay">
+          <g class="spring">
+            <g class="spring-replay">
+              <path stroke="#0739F5" d="M3.45 14.05V8.05H9.45"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
