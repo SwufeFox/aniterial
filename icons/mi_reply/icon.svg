@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_reply">
+  <style>
+    @keyframes mi_reply_swoop {
+      0%, 100% { transform: none }
+      18% { transform: translate(2.45px, .9px) rotate(-8deg) scale(.82, 1.03) }
+      42% { transform: translate(-.52px, -.38px) rotate(2deg) scale(1.025, .93) }
+      54% { transform: translate(-.82px, .08px) rotate(0deg) scale(.93, 1.055) }
+      73% { transform: translate(.17px, -.06px) rotate(-.7deg) scale(1.012, .987) }
+    }
+    @keyframes mi_reply_follow {
+      0%, 100% { transform: none }
+      23% { transform: rotate(14deg) scale(.86, .96) }
+      39% { transform: rotate(9deg) scale(1.015, 1.04) }
+      58% { transform: rotate(-8deg) scale(.91, .93) }
+      76% { transform: rotate(3deg) scale(1, 1.025) }
+      89% { transform: rotate(-.8deg) scale(.995, .998) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_reply_play, svg.mi_reply:hover .mi_reply_replay {
+        transform-origin: 10.6px 10.85px;
+        animation: mi_reply_swoop .8s ease-in-out;
+      }
+      .mi_reply_tail, svg.mi_reply:hover .mi_reply_tip {
+        transform-origin: 10.6px 10.85px;
+        animation: mi_reply_follow .8s ease-in-out;
+      }
+      svg.mi_reply:hover .mi_reply_play, svg.mi_reply:hover .mi_reply_tail {
+        animation-duration: 0s;
+      }
+    }
+  </style>
+  <g class="mi_reply_play">
+    <g class="mi_reply_replay">
+      <g class="mi_reply_tail">
+        <g class="mi_reply_tip">
+          <path fill="#0876EA" d="M8.9 7.65C16.84 7.35 22.3 11.58 22.3 18.62C22.3 19.55 22.05 20.05 21.53 20.05C21.11 20.05 20.85 19.67 20.54 19.11C18.48 15.36 14.38 13.53 8.9 13.98Z"/>
+        </g>
+      </g>
+      <path fill="#48B5FF" d="M2.5 9.18L7.76 4.55C9.02 3.44 10.6 4.06 10.6 5.71V15.99C10.6 17.64 9.02 18.26 7.76 17.15L2.5 12.52C1.43 11.58 1.43 10.12 2.5 9.18Z"/>
+    </g>
+  </g>
+</svg>
