@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_window" fill="#977AFF">
+  <style>
+    @keyframes mi_window_open {
+      0%,100% { transform:scale(1) }
+      12% { transform:scale(1.017,.965) }
+      34% { transform:scale(.69,.79) }
+      45% { transform:scale(.77,.71) }
+      68% { transform:scale(1.022,1.012) }
+      81% { transform:scale(.956,.974) }
+      92% { transform:scale(1.004,1.008) }
+    }
+    @keyframes mi_window_reflect {
+      0%,13%,100% { transform:translate(0,0) }
+      39% { transform:translate(1.85px,1.85px) }
+      57% { transform:translate(-1.1px,-1.1px) }
+      76% { transform:translate(.45px,.45px) }
+      90% { transform:translate(-.12px,-.12px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_window .mi_window_pane {
+        transform-origin:var(--mi_window_origin);
+        --mi_window_action:mi_window_open;
+      }
+      svg.mi_window .mi_window_glass {
+        transform-origin:4.5px 4.5px;
+        --mi_window_action:mi_window_reflect;
+        fill:#7045E8;
+      }
+      svg.mi_window .mi_window_load,
+      svg.mi_window:hover .mi_window_replay {
+        animation:var(--mi_window_action) calc(800ms - var(--mi_window_delay)) ease-in-out var(--mi_window_delay);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_window_nw"><path d="M0 2.6A2.6 2.6 0 0 1 2.6 0H9V9H0Z"/></clipPath>
+    <clipPath id="mi_window_ne"><path d="M0 0H6.4A2.6 2.6 0 0 1 9 2.6V9H0Z"/></clipPath>
+    <clipPath id="mi_window_sw"><path d="M0 0H9V9H2.6A2.6 2.6 0 0 1 0 6.4Z"/></clipPath>
+    <clipPath id="mi_window_se"><path d="M0 0H9V6.4A2.6 2.6 0 0 1 6.4 9H0Z"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(2 2)" style="--mi_window_origin:-2px -2px;--mi_window_delay:0ms">
+    <g class="mi_window_pane mi_window_load">
+      <g class="mi_window_pane mi_window_replay" clip-path="url(#mi_window_nw)">
+        <path d="M-1-1H10V10H-1Z"/>
+        <g class="mi_window_glass mi_window_load" fill="#7045E8">
+          <g class="mi_window_glass mi_window_replay"><path d="M-5 15 15-5V15Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(13 2)" style="--mi_window_origin:11px -2px;--mi_window_delay:75ms">
+    <g class="mi_window_pane mi_window_load">
+      <g class="mi_window_pane mi_window_replay" clip-path="url(#mi_window_ne)">
+        <path d="M-1-1H10V10H-1Z"/>
+        <g class="mi_window_glass mi_window_load" fill="#7045E8">
+          <g class="mi_window_glass mi_window_replay"><path d="M-5 15 15-5V15Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(2 13)" style="--mi_window_origin:-2px 11px;--mi_window_delay:105ms">
+    <g class="mi_window_pane mi_window_load">
+      <g class="mi_window_pane mi_window_replay" clip-path="url(#mi_window_sw)">
+        <path d="M-1-1H10V10H-1Z"/>
+        <g class="mi_window_glass mi_window_load" fill="#7045E8">
+          <g class="mi_window_glass mi_window_replay"><path d="M-5 15 15-5V15Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(13 13)" style="--mi_window_origin:11px 11px;--mi_window_delay:30ms">
+    <g class="mi_window_pane mi_window_load">
+      <g class="mi_window_pane mi_window_replay" clip-path="url(#mi_window_se)">
+        <path d="M-1-1H10V10H-1Z"/>
+        <g class="mi_window_glass mi_window_load" fill="#7045E8">
+          <g class="mi_window_glass mi_window_replay"><path d="M-5 15 15-5V15Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
