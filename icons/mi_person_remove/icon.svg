@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_person_remove" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91" role="img" aria-label="Remove person">
+  <style>
+    svg.mi_person_remove .head { --action:mi_person_remove_dip; --pivot:9.15px 7.25px }
+    svg.mi_person_remove .shoulders { --action:mi_person_remove_spring; --pivot:9.15px 21.25px }
+    svg.mi_person_remove .minus { --action:mi_person_remove_close; --pivot:16.15px 9px }
+    svg.mi_person_remove > g, svg.mi_person_remove:hover > g > g {
+      transform-origin:var(--pivot);
+      animation:var(--action) .8s ease-in-out;
+    }
+    svg.mi_person_remove:hover > g { transform:none !important; stroke-dasharray:none !important }
+    @keyframes mi_person_remove_close {
+      0%,100% { transform:none; stroke-dasharray:5.2 10 }
+      11% { transform:translateX(.5px) scaleY(.91); stroke-dasharray:5.2 10 }
+      32% { transform:translateX(-.7px) scaleY(1.1); stroke-dasharray:.6 10 }
+      53% { transform:translateX(.45px) scaleY(.9); stroke-dasharray:5.2 10 }
+      69% { transform:translateX(-.15px) scaleY(1.05); stroke-dasharray:4.6 10 }
+      85% { transform:translateX(.08px); stroke-dasharray:5.2 10 }
+    }
+    @keyframes mi_person_remove_spring {
+      0%,17%,100% { transform:none }
+      38% { transform:translateX(-.28px) scale(1.07,.78) }
+      59% { transform:scale(.95,1.07) }
+      77% { transform:scale(1.02,.96) }
+      90% { transform:scale(.99,1.015) }
+    }
+    @keyframes mi_person_remove_dip {
+      0%,20%,100% { transform:none }
+      42% { transform:translate(-.56px,2.15px) scale(1.09,.82) }
+      64% { transform:translate(.12px,-1px) scale(.93,1.11) }
+      81% { transform:translateY(.38px) scale(1.04,.94) }
+      93% { transform:translateY(-.09px) scale(.99,1.01) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_person_remove g { animation:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="head">
+    <g><circle cx="9.15" cy="7.25" r="4.55"/></g>
+  </g>
+  <g class="shoulders">
+    <g>
+      <path d="M1.55 18.65C1.55 15.25 5.35 12.9 9.15 12.9S16.75 15.25 16.75 18.65C16.75 20.3 15.9 21.25 14.2 21.25H4.1C2.4 21.25 1.55 20.3 1.55 18.65Z"/>
+    </g>
+  </g>
+  <g class="minus" stroke="#008253" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <g><path d="M16.15 9h5.2"/></g>
+  </g>
+</svg>
