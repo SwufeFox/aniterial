@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pie_chart" viewBox="0 0 24 24" width="128" height="128" fill="#FF4769">
+  <style>
+    .mi_pie_chart_half { --slice: mi_pie_chart_half; --pivot: 6.35px 12px }
+    .mi_pie_chart_top { --slice: mi_pie_chart_top; --pivot: 17.5px 6.5px }
+    .mi_pie_chart_bottom { --slice: mi_pie_chart_bottom; --pivot: 17.5px 17.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_pie_chart > g, svg.mi_pie_chart:hover > g > path {
+        transform-origin: var(--pivot);
+        animation: var(--slice) .8s cubic-bezier(.38,0,.24,1);
+      }
+      svg.mi_pie_chart:hover > g { animation-duration: 0s }
+    }
+    @keyframes mi_pie_chart_half {
+      0%, 91%, 100% { transform: none }
+      11% { transform: translateX(.34px) scale(1.045,.93) }
+      33% { transform: translateX(-1.65px) scale(.84,1.05) }
+      51% { transform: translateX(.46px) scale(1.08,.96) }
+      66% { transform: translateX(-.34px) scale(.96,1.025) }
+      79% { transform: translateX(.12px) scale(1.02,.99) }
+    }
+    @keyframes mi_pie_chart_top {
+      0%, 100% { transform: none }
+      9% { transform: translate(-.28px,.32px) scale(1.06,.94) }
+      27% { transform: translate(1.48px,-1.47px) rotate(-5deg) scale(.82,.85) }
+      39% { transform: translate(1px,-1.15px) rotate(3deg) scale(.94) }
+      59% { transform: translate(-.46px,.42px) rotate(2deg) scale(1.08,1.04) }
+      73% { transform: translate(.42px,-.37px) rotate(-2deg) scale(.96) }
+      87% { transform: translate(-.12px,.14px) scale(1.02) }
+    }
+    @keyframes mi_pie_chart_bottom {
+      0%, 9%, 100% { transform: none }
+      21% { transform: translate(-.26px,-.32px) scale(.94,1.05) }
+      42% { transform: translate(1.4px,1.52px) rotate(5deg) scale(.86,.81) }
+      51% { transform: translate(.96px,1.06px) rotate(-3deg) scale(.96,.93) }
+      68% { transform: translate(-.44px,-.5px) rotate(-2deg) scale(1.04,1.09) }
+      81% { transform: translate(.32px,.4px) rotate(1deg) scale(.96) }
+      92% { transform: translate(-.09px,-.13px) scale(1.02) }
+    }
+  </style>
+  <g class="mi_pie_chart_half">
+    <path d="M11 2.91A1 1 0 0 0 9.78 1.94A10.3 10.3 0 0 0 9.78 22.06A1 1 0 0 0 11 21.09Z"/>
+  </g>
+  <g class="mi_pie_chart_top" fill="#E52450">
+    <path d="M13 2.91A1 1 0 0 1 14.22 1.94A10.3 10.3 0 0 1 22.06 9.78A1 1 0 0 1 21.09 11H14A1 1 0 0 1 13 10Z"/>
+  </g>
+  <g class="mi_pie_chart_bottom">
+    <path d="M13 21.09A1 1 0 0 0 14.22 22.06A10.3 10.3 0 0 0 22.06 14.22A1 1 0 0 0 21.09 13H14A1 1 0 0 0 13 14Z"/>
+  </g>
+</svg>

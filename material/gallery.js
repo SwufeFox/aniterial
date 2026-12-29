@@ -1112,5 +1112,6 @@ const gallery = {
   "mi_stacked_line_chart": [2, "stacked_line_chart"],
   "mi_timeline": [2, "timeline"],
   "mi_line_axis": [2, "line_axis"],
-  "mi_bubble_chart": [2, "bubble_chart"]
+  "mi_bubble_chart": [2, "bubble_chart"],
+  "mi_pie_chart": [2, "pie_chart"]
 }
