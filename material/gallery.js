@@ -1546,5 +1546,6 @@ const gallery = {
   "mi_food_bank": [7, "food_bank"],
   "mi_blender": [7, "blender"],
   "mi_coffee_maker": [7, "coffee_maker"],
-  "mi_outdoor_grill": [7, "outdoor_grill"]
+  "mi_outdoor_grill": [7, "outdoor_grill"],
+  "mi_kitchen": [7, "kitchen"]
 }
