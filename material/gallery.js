@@ -616,5 +616,6 @@ const gallery = {
   "mi_install_mobile": [4, "install_mobile"],
   "mi_screen_rotation": [4, "screen_rotation"],
   "mi_screen_rotation_alt": [4, "screen_rotation_alt"],
-  "mi_vibration": [4, "vibration"]
+  "mi_vibration": [4, "vibration"],
+  "mi_add_to_home_screen": [4, "add_to_home_screen"]
 }
