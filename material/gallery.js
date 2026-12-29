@@ -619,5 +619,6 @@ const gallery = {
   "mi_vibration": [4, "vibration"],
   "mi_add_to_home_screen": [4, "add_to_home_screen"],
   "mi_screenshot": [4, "screenshot"],
-  "mi_screen_lock_landscape": [4, "screen_lock_landscape"]
+  "mi_screen_lock_landscape": [4, "screen_lock_landscape"],
+  "mi_screen_lock_portrait": [4, "screen_lock_portrait"]
 }
