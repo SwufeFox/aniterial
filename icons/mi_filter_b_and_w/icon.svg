@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_filter_b_and_w" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    .mi_filter_b_and_w_frame {
+      --mi_filter_b_and_w_motion: mi_filter_b_and_w_press;
+      transform-origin: 12px 12px;
+    }
+    .mi_filter_b_and_w_peak {
+      --mi_filter_b_and_w_motion: mi_filter_b_and_w_rise;
+      transform-origin: 12px 20px;
+    }
+    .mi_filter_b_and_w_slider {
+      --mi_filter_b_and_w_motion: mi_filter_b_and_w_wipe;
+      --mi_filter_b_and_w_dir: 1;
+      transform-origin: 12px 12px;
+    }
+    .mi_filter_b_and_w_fixed { --mi_filter_b_and_w_dir: -1 }
+    @keyframes mi_filter_b_and_w_press {
+      0%, 100% { transform: scale(1) }
+      15% { transform: scale(1.04,.92) }
+      38% { transform: scale(.967,1.046) }
+      58% { transform: scale(1.022,.979) }
+      78% { transform: scale(.995,1.007) }
+    }
+    @keyframes mi_filter_b_and_w_wipe {
+      0%, 9% { transform: translateX(calc(-8.3px * var(--mi_filter_b_and_w_dir))) }
+      49% { transform: translateX(calc(1.4px * var(--mi_filter_b_and_w_dir))) }
+      68% { transform: translateX(calc(-.48px * var(--mi_filter_b_and_w_dir))) }
+      84% { transform: translateX(calc(.13px * var(--mi_filter_b_and_w_dir))) }
+      100% { transform: translateX(0) }
+    }
+    @keyframes mi_filter_b_and_w_rise {
+      0% { transform: scaleY(.93) }
+      23% { transform: scaleY(.73) }
+      56% { transform: scaleY(1.16) }
+      73% { transform: scaleY(.94) }
+      88% { transform: scaleY(1.018) }
+      100% { transform: scaleY(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_filter_b_and_w .mi_filter_b_and_w_load,
+      svg.mi_filter_b_and_w:hover .mi_filter_b_and_w_replay {
+        animation: var(--mi_filter_b_and_w_motion) .8s cubic-bezier(.4,0,.3,1);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_filter_b_and_w_window"><rect x="3" y="3" width="18" height="18" rx="4"/></clipPath>
+    <clipPath id="mi_filter_b_and_w_left"><path d="M-6-16H12V24H-6Z"/></clipPath>
+    <clipPath id="mi_filter_b_and_w_right"><path d="M12-16H40V24H12Z"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_filter_b_and_w_frame mi_filter_b_and_w_load">
+    <g class="mi_filter_b_and_w_frame mi_filter_b_and_w_replay">
+      <g clip-path="url(#mi_filter_b_and_w_window)">
+        <g class="mi_filter_b_and_w_peak mi_filter_b_and_w_load">
+          <g class="mi_filter_b_and_w_peak mi_filter_b_and_w_replay">
+            <g class="mi_filter_b_and_w_slider mi_filter_b_and_w_load">
+              <g class="mi_filter_b_and_w_slider mi_filter_b_and_w_replay">
+                <g clip-path="url(#mi_filter_b_and_w_left)">
+                  <g class="mi_filter_b_and_w_fixed mi_filter_b_and_w_load">
+                    <g class="mi_filter_b_and_w_fixed mi_filter_b_and_w_replay">
+                      <path d="M2-16V21.9L10.72 11.62C11.08 11.19 11.5 10.95 12 10.95S12.92 11.19 13.28 11.62L22 21.9V-16Z"/>
+                    </g>
+                  </g>
+                </g>
+                <g clip-path="url(#mi_filter_b_and_w_right)" fill="#08A875">
+                  <g class="mi_filter_b_and_w_fixed mi_filter_b_and_w_load">
+                    <g class="mi_filter_b_and_w_fixed mi_filter_b_and_w_replay">
+                      <path d="M2 21.9L10.72 11.62C11.08 11.19 11.5 10.95 12 10.95S12.92 11.19 13.28 11.62L22 21.9V24H2Z"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <rect x="2.8" y="2.8" width="18.4" height="18.4" rx="4.2" fill="none" stroke="#22CA91" stroke-width="2.1"/>
+    </g>
+  </g>
+</svg>
