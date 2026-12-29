@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_360" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_360 .orbit { transform-origin: 12px 11.1px }
+    .mi_360 .pointer { transform-origin: 0 0 }
+    .mi_360 .traveler {
+      offset-path: path("M0 0 A9.2 4.8 0 0 0 0 -9.6 A9.2 4.8 0 0 0 0 0 Z");
+      offset-anchor: 0 0;
+      offset-rotate: auto;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_360 .trail, .mi_360 .traveler { animation: mi_360_turn .8s ease-in-out }
+      svg.mi_360:hover .trail, svg.mi_360:hover .traveler { animation-name: mi_360_return }
+      .mi_360 .orbit, svg.mi_360:hover .orbit > g {
+        transform-origin: 12px 11.1px;
+        animation: mi_360_tilt .8s ease-in-out;
+      }
+      .mi_360 .pointer, svg.mi_360:hover .pointer > g {
+        transform-origin: 0 0;
+        animation: mi_360_bounce .8s ease-in-out;
+      }
+    }
+    @keyframes mi_360_turn {
+      0% { offset-distance: 0%; stroke-dashoffset: -13 }
+      11% { offset-distance: -2%; stroke-dashoffset: -11 }
+      76% { offset-distance: 102%; stroke-dashoffset: -115 }
+      89% { offset-distance: 99.4%; stroke-dashoffset: -112.4 }
+      100% { offset-distance: 100%; stroke-dashoffset: -113 }
+    }
+    @keyframes mi_360_return {
+      0% { offset-distance: 0%; stroke-dashoffset: -13 }
+      11% { offset-distance: -2%; stroke-dashoffset: -11 }
+      76% { offset-distance: 102%; stroke-dashoffset: -115 }
+      89% { offset-distance: 99.4%; stroke-dashoffset: -112.4 }
+      100% { offset-distance: 100%; stroke-dashoffset: -113 }
+    }
+    @keyframes mi_360_tilt {
+      0%, 100% { transform: scale(1) }
+      11% { transform: scale(1.025,.84) }
+      28%, 56% { transform: scale(.94,1.1) }
+      72% { transform: scale(1.03,.92) }
+      86% { transform: scale(.99,1.04) }
+    }
+    @keyframes mi_360_bounce {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(.83,1.09) }
+      26%, 60% { transform: scale(.86,.65) }
+      75% { transform: scale(1.19,.87) }
+      85% { transform: scale(.9,1.13) }
+      94% { transform: scale(1.04,.97) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="orbit">
+    <g>
+      <path class="trail" d="M12 15.9 A9.2 4.8 0 0 0 12 6.3 A9.2 4.8 0 0 0 12 15.9 Z"
+            pathLength="100" stroke-dasharray="87 13" stroke-dashoffset="-13"
+            fill="none" stroke="#22CA91" stroke-width="2.6" stroke-linecap="round"/>
+      <g transform="translate(12 15.9)">
+        <g class="traveler">
+          <g class="pointer">
+            <g>
+              <path fill="#08B67F" d="M-1.75-2.3 C-1.75-3.01-1.01-3.38-.43-2.94 L2.55-.67 Q3.31 0 2.55.67 L-.43 2.94 C-1.01 3.38-1.75 3.01-1.75 2.3 Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
