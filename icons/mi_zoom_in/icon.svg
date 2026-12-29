@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_zoom_in" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_zoom_in g { transform-origin: 10px 10px }
+    svg.mi_zoom_in .grip, svg.mi_zoom_in .grip > g { transform-origin: 15px 15px }
+    svg.mi_zoom_in .grip { --mi_zoom_in_move: mi_zoom_in_grip }
+    svg.mi_zoom_in .lens { --mi_zoom_in_move: mi_zoom_in_lens }
+    svg.mi_zoom_in .gleam { --mi_zoom_in_move: mi_zoom_in_gleam }
+    svg.mi_zoom_in .plus { --mi_zoom_in_move: mi_zoom_in_plus }
+    svg.mi_zoom_in .across { --mi_zoom_in_move: mi_zoom_in_across }
+    svg.mi_zoom_in .down { --mi_zoom_in_move: mi_zoom_in_down }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_zoom_in .play, svg.mi_zoom_in:hover .replay {
+        animation: var(--mi_zoom_in_move) .8s cubic-bezier(.34,0,.26,1);
+      }
+      svg.mi_zoom_in:hover .play { animation-duration: 0s }
+    }
+    @keyframes mi_zoom_in_grip {
+      0% { transform: rotate(-12deg) scale(.84) }
+      20% { transform: rotate(-19deg) scale(.88) }
+      49% { transform: rotate(10deg) scale(.95) }
+      69% { transform: rotate(-4deg) scale(1.015) }
+      85% { transform: rotate(1.2deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_zoom_in_lens {
+      0% { transform: translate(1.1px,1.1px) scale(.8) }
+      15% { transform: translate(1.5px,1.7px) scale(.9,.74) }
+      41% { transform: translate(.15px,.15px) scale(1.07,1.1) }
+      61% { transform: translate(.35px,.35px) scale(1,.94) }
+      79% { transform: scale(1.015,1.025) }
+      100% { transform: none }
+    }
+    @keyframes mi_zoom_in_across {
+      0%,10% { stroke-dashoffset: 3.5 }
+      34%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_zoom_in_down {
+      0%,19% { stroke-dashoffset: 3.5 }
+      43%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_zoom_in_plus {
+      0%,15% { transform: scale(.5) }
+      33% { transform: scale(.91,.8) }
+      52% { transform: scale(1.21,1.25) }
+      69% { transform: scale(.91,.87) }
+      84% { transform: scale(1.055) }
+      100% { transform: none }
+    }
+    @keyframes mi_zoom_in_gleam {
+      0%,22% { transform: rotate(-26deg); opacity: 0 }
+      46% { transform: rotate(3deg); opacity: 1 }
+      64% { transform: rotate(10deg) }
+      82% { transform: rotate(-3deg) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="grip play">
+    <g class="replay">
+      <path d="M14.7 14.7 20.1 20.1" stroke="#977AFF" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="lens play">
+    <g class="replay">
+      <circle cx="10" cy="10" r="8.5" fill="#977AFF"/>
+      <circle cx="10" cy="10" r="5.5" fill="#C9BAFF"/>
+      <g class="gleam play">
+        <g class="replay">
+          <path d="M6.2 8A4.3 4.3 0 0 1 8.15 6.12" fill="none" stroke="#FFF" stroke-width="1.05" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="plus play" fill="none" stroke="#572AD6" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4">
+        <g class="replay">
+          <g class="across play">
+            <g class="replay"><path d="M10 10H7.3M10 10h2.7"/></g>
+          </g>
+          <g class="down play">
+            <g class="replay"><path d="M10 10V7.3M10 10v2.7"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
