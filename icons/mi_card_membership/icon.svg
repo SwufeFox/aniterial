@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_card_membership" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_card_membership_arrive {
+      0% { transform: translate(-1.5px,4.4px) rotate(-11deg) scale(.71,.77) }
+      29% { transform: translate(.1px,-.38px) rotate(2deg) scale(.97,1.035) }
+      44% { transform: translateY(.52px) scale(1.048,.92) }
+      61% { transform: translateY(-.23px) scale(.988,1.02) }
+      80%,100% { transform: none }
+    }
+    @keyframes mi_card_membership_present {
+      0%,81%,100% { transform: none }
+      19% { transform: translate(.85px,2.45px) rotate(7deg) scale(.84,.82) }
+      37% { transform: translateY(-.31px) rotate(-2deg) scale(.97,1.035) }
+      50% { transform: translateY(.45px) scale(1.046,.93) }
+      64% { transform: translateY(-.2px) scale(.99,1.018) }
+    }
+    @keyframes mi_card_membership_unfold {
+      0%,34% { transform: skewX(-20deg) scale(.82,.06) }
+      51% { transform: skewX(-15deg) scale(1.08,.58) }
+      66% { transform: skewX(7deg) scale(.94,1.19) }
+      78% { transform: skewX(-4deg) scale(1.04,.91) }
+      90% { transform: skewX(2deg) scale(.99,1.035) }
+      100% { transform: none }
+    }
+    @keyframes mi_card_membership_refold {
+      0%,100% { transform: none }
+      18%,39% { transform: skewX(18deg) scale(.82,.06) }
+      55% { transform: skewX(12deg) scale(1.08,.61) }
+      68% { transform: skewX(-7deg) scale(.94,1.19) }
+      80% { transform: skewX(4deg) scale(1.04,.91) }
+      91% { transform: skewX(-2deg) scale(.99,1.035) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_card_membership_card {
+        transform-origin: 12px 9.5px;
+        animation: mi_card_membership_arrive .8s ease-in-out;
+      }
+      .mi_card_membership_ribbon {
+        transform-origin: 12px 16.65px;
+        animation: mi_card_membership_unfold .8s ease-in-out;
+      }
+      svg.mi_card_membership:hover .mi_card_membership_card { animation-name: mi_card_membership_present }
+      svg.mi_card_membership:hover .mi_card_membership_ribbon { animation-name: mi_card_membership_refold }
+    }
+  </style>
+  <g class="mi_card_membership_card">
+    <g class="mi_card_membership_ribbon" fill="#22CA91">
+      <path d="M7.8 16h8.4v5.16c0 .68-.76 1.08-1.32.7L12 19.89l-2.88 1.97c-.56.38-1.32-.02-1.32-.7Z"/>
+    </g>
+    <rect x="2" y="2" width="20" height="15" rx="3.2" fill="#977AFF"/>
+    <g fill="#FFF">
+      <rect x="3.85" y="3.8" width="16.3" height="5.65" rx="1.42"/>
+      <path d="M3.85 12.25h16.3v1.5c0 .79-.64 1.43-1.43 1.43H5.28c-.79 0-1.43-.64-1.43-1.43Z"/>
+    </g>
+    <path fill="#734EE8" d="M2 10h20v2.75H2Z"/>
+  </g>
+</svg>
