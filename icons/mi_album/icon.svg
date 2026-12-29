@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_album" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_album_disc { --mi_album_motion: mi_album_spin }
+    .mi_album_label { --mi_album_motion: mi_album_bounce }
+    .mi_album_pin { --mi_album_motion: mi_album_pop }
+    svg.mi_album .mi_album_play, svg.mi_album:hover .mi_album_replay {
+      transform-origin: 12px 12px;
+      animation: var(--mi_album_motion) .8s ease-in-out both;
+    }
+    svg.mi_album:hover .mi_album_play { animation-duration: 0s }
+    @keyframes mi_album_spin {
+      0% { transform: scale(.85,.88) rotate(-360deg) }
+      11% { transform: scale(.96,.78) rotate(-376deg); animation-timing-function: ease-in }
+      29% { transform: scale(1.01,1.065) rotate(-310deg); animation-timing-function: linear }
+      51% { transform: scale(.98) rotate(-171deg); animation-timing-function: ease-out }
+      80% { transform: scale(1.025) rotate(10deg) }
+      92% { transform: scale(.99) rotate(-2deg) }
+      100% { transform: scale(1) rotate(0deg) }
+    }
+    @keyframes mi_album_bounce {
+      0%, 10% { transform: scale(.44,.35) }
+      32% { transform: scale(1.08,1.21) }
+      48% { transform: scale(.96,.88) }
+      65% { transform: scale(1.055) }
+      83% { transform: scale(.98,1.01) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_album_pop {
+      0%, 27% { transform: scale(0) }
+      46% { transform: scale(1.55) }
+      60% { transform: scale(.76,.86) }
+      76% { transform: scale(1.14) }
+      89% { transform: scale(.95) }
+      100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_album .mi_album_play, svg.mi_album:hover .mi_album_replay { animation: none }
+    }
+  </style>
+  <g class="mi_album_disc mi_album_replay">
+    <g class="mi_album_play">
+      <circle cx="12" cy="12" r="10.4"/>
+      <path d="M4.65 9.2A7.86 7.86 0 0 1 10.1 4.37" stroke="#E52450" stroke-width="1.12" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <g class="mi_album_label mi_album_replay">
+    <g class="mi_album_play">
+      <circle cx="12" cy="12" r="4.6" fill="#fff"/>
+    </g>
+  </g>
+  <g class="mi_album_pin mi_album_replay">
+    <g class="mi_album_play">
+      <circle cx="12" cy="12" r="1"/>
+    </g>
+  </g>
+</svg>
