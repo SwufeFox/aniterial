@@ -1763,5 +1763,6 @@ const gallery = {
   "mi_agriculture": [7, "agriculture"],
   "mi_compost": [7, "compost"],
   "mi_eco": [7, "eco"],
-  "mi_energy_savings_leaf": [7, "energy_savings_leaf"]
+  "mi_energy_savings_leaf": [7, "energy_savings_leaf"],
+  "mi_emoji_nature": [7, "emoji_nature"]
 }
