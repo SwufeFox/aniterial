@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_flag_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_flag_circle_spring {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.8px) scale(1.05,.86) }
+      32% { transform: translateY(-.1px) scale(.94,1.04) }
+      51% { transform: translateY(.24px) scale(1.03,.96) }
+      71% { transform: scale(.99,1.014) }
+      86% { transform: scale(1.004,.996) }
+    }
+    @keyframes mi_flag_circle_raise {
+      0%, 100% { transform: none }
+      17% { transform: rotate(-6deg) scaleY(.76) }
+      36% { transform: rotate(5deg) scaleY(1.07) }
+      56% { transform: rotate(-3deg) scaleY(.98) }
+      75% { transform: rotate(1deg) scaleY(1.01) }
+    }
+    @keyframes mi_flag_circle_unfold {
+      0%, 100% { transform: none }
+      20% { transform: skewY(15deg) scaleX(.3) }
+      42% { transform: skewY(-9deg) scaleX(1.08) }
+      60% { transform: skewY(6deg) scaleX(.94) }
+      78% { transform: skewY(-3deg) scaleX(1.02) }
+    }
+    @keyframes mi_flag_circle_flutter {
+      0%, 100% { transform: none }
+      25% { transform: skewY(22deg) scaleX(.14) }
+      38% { transform: skewY(15deg) scaleX(.54) }
+      50% { transform: skewY(-18deg) scaleX(1.1) }
+      66% { transform: skewY(10deg) scaleX(.94) }
+      82% { transform: skewY(-5deg) scaleX(1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_flag_circle .mi_flag_circle_disk, svg.mi_flag_circle:hover .mi_flag_circle_diskReplay {
+        transform-origin: 12px 12px;
+        animation: mi_flag_circle_spring .8s ease-in-out;
+      }
+      svg.mi_flag_circle .mi_flag_circle_pole, svg.mi_flag_circle:hover .mi_flag_circle_poleReplay {
+        transform-origin: 8.5px 17px;
+        animation: mi_flag_circle_raise .8s ease-in-out;
+      }
+      svg.mi_flag_circle .mi_flag_circle_cloth, svg.mi_flag_circle:hover .mi_flag_circle_clothReplay {
+        transform-origin: 8.5px 10px;
+        animation: mi_flag_circle_unfold .8s ease-in-out;
+      }
+      svg.mi_flag_circle .mi_flag_circle_fly, svg.mi_flag_circle:hover .mi_flag_circle_flyReplay {
+        transform-origin: 13.25px 11px;
+        animation: mi_flag_circle_flutter .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_flag_circle_diskReplay">
+    <g class="mi_flag_circle_disk">
+      <path fill="#D71855" d="M1.7 12a10.3 10.3 0 0 0 20.6 0Z"/>
+      <path fill="#FF4769" d="M1.7 12a10.3 10.3 0 0 1 20.6 0A10.3 9.2 0 0 1 1.7 12Z"/>
+      <g class="mi_flag_circle_poleReplay" fill="#fff">
+        <g class="mi_flag_circle_pole">
+          <rect x="7.6" y="6.4" width="1.8" height="11.4" rx=".9"/>
+          <g class="mi_flag_circle_clothReplay">
+            <g class="mi_flag_circle_cloth">
+              <path d="M8.5 6.65h3.1q.66 0 1 .58l.55.94q.2.33.62.33v5.8h-.61q-.65 0-1-.58l-.52-.91q-.21-.36-.65-.36H8.5Z"/>
+              <g class="mi_flag_circle_flyReplay">
+                <g class="mi_flag_circle_fly">
+                  <path d="M13.25 8.5h3.15q1.1 0 1.1 1.1v3.6q0 1.1-1.1 1.1h-3.15Z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
