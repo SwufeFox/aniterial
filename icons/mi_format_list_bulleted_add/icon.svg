@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_format_list_bulleted_add" fill="#339CFF">
+  <style>
+    @keyframes mi_format_list_bulleted_add_dot {
+      0% { transform: translateY(.8px) scale(0) }
+      43% { transform: translateY(-.16px) scale(.93,1.2) }
+      68% { transform: scale(1.12,.88) }
+      86% { transform: scale(.97,1.04) }
+      100% { transform: none }
+    }
+    @keyframes mi_format_list_bulleted_add_fill {
+      0% { transform: scale(0,.6) }
+      25% { transform: scale(.32,1.13) }
+      60% { transform: scale(1.07,.93) }
+      82% { transform: scale(.97,1.04) }
+      100% { transform: none }
+    }
+    @keyframes mi_format_list_bulleted_add_badge {
+      0%,51% { transform: translateY(1.5px) scale(0) }
+      63% { transform: translateY(-.4px) scale(.86,1.05) }
+      71% { transform: scale(1.12,.97) }
+      81% { transform: scale(.96,1.06) }
+      90% { transform: scale(1.02,.98) }
+      100% { transform: none }
+    }
+    @keyframes mi_format_list_bulleted_add_plus {
+      0%,61% { transform: rotate(-38deg) scale(0) }
+      77% { transform: rotate(8deg) scale(1.17) }
+      88% { transform: rotate(-3deg) scale(.93) }
+      95% { transform: rotate(1deg) scale(1.025) }
+      100% { transform: none }
+    }
+    .mi_format_list_bulleted_add_part > *,
+    svg.mi_format_list_bulleted_add:hover .mi_format_list_bulleted_add_part {
+      transform-origin: var(--mlba-origin);
+      animation: var(--mlba-motion) ease-in-out both;
+    }
+    .mi_format_list_bulleted_add_dot {
+      --mlba-origin: 3.4px var(--mlba-y);
+      --mlba-motion: mi_format_list_bulleted_add_dot .22s var(--mlba-start);
+    }
+    .mi_format_list_bulleted_add_line {
+      --mlba-origin: 6.75px var(--mlba-y);
+      --mlba-motion: mi_format_list_bulleted_add_fill .26s calc(var(--mlba-start) + .045s);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_format_list_bulleted_add .mi_format_list_bulleted_add_part,
+      svg.mi_format_list_bulleted_add .mi_format_list_bulleted_add_part > * { animation: none !important }
+    }
+  </style>
+  <g style="--mlba-y:4.5px;--mlba-start:0s">
+    <g class="mi_format_list_bulleted_add_part mi_format_list_bulleted_add_dot">
+      <circle cx="3.4" cy="4.5" r="1.9"/>
+    </g>
+    <g class="mi_format_list_bulleted_add_part mi_format_list_bulleted_add_line">
+      <rect x="6.75" y="3" width="14.75" height="3" rx="1.5"/>
+    </g>
+  </g>
+  <g style="--mlba-y:10.75px;--mlba-start:.115s">
+    <g class="mi_format_list_bulleted_add_part mi_format_list_bulleted_add_dot">
+      <circle cx="3.4" cy="10.75" r="1.9"/>
+    </g>
+    <g class="mi_format_list_bulleted_add_part mi_format_list_bulleted_add_line">
+      <rect x="6.75" y="9.25" width="8.5" height="3" rx="1.5"/>
+    </g>
+  </g>
+  <g style="--mlba-y:17px;--mlba-start:.23s">
+    <g class="mi_format_list_bulleted_add_part mi_format_list_bulleted_add_dot">
+      <circle cx="3.4" cy="17" r="1.9"/>
+    </g>
+    <g class="mi_format_list_bulleted_add_part mi_format_list_bulleted_add_line">
+      <rect x="6.75" y="15.5" width="5" height="3" rx="1.5"/>
+    </g>
+  </g>
+  <g style="--mlba-origin:17.75px 17.25px">
+    <g class="mi_format_list_bulleted_add_part" style="--mlba-motion:mi_format_list_bulleted_add_badge .8s">
+      <circle cx="17.75" cy="17.25" r="4.75" fill="#007EFF"/>
+    </g>
+    <g class="mi_format_list_bulleted_add_part" style="--mlba-motion:mi_format_list_bulleted_add_plus .8s">
+      <path d="M15.5 17.25H20M17.75 15V19.5" stroke="white" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>
