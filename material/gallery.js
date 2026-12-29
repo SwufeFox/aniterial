@@ -1818,5 +1818,6 @@ const gallery = {
   "mi_vaccines": [6, "vaccines"],
   "mi_sanitizer": [6, "sanitizer"],
   "mi_soap": [6, "soap"],
-  "mi_bloodtype": [6, "bloodtype"]
+  "mi_bloodtype": [6, "bloodtype"],
+  "mi_science": [6, "science"]
 }

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_science" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_science_flask > g, svg.mi_science:hover .mi_science_flask {
+        transform-origin: 12px 12px;
+        animation: mi_science_swirl .8s ease-in-out;
+      }
+      .mi_science_liquid > g, svg.mi_science:hover .mi_science_liquid {
+        transform-origin: 12px 16.5px;
+        animation: mi_science_slosh .8s ease-in-out;
+      }
+      .mi_science_large > g, svg.mi_science:hover .mi_science_large {
+        transform-origin: 13.4px 13.65px;
+        animation: mi_science_drift .8s ease-in-out;
+      }
+      .mi_science_small > g, svg.mi_science:hover .mi_science_small {
+        transform-origin: 10.45px 11.55px;
+        animation: mi_science_rise .8s ease-in-out;
+      }
+    }
+    @keyframes mi_science_swirl {
+      0%, 100% { transform: none }
+      12% { transform: translate(0,.34px) scale(1.04,.95) }
+      30% { transform: translate(-.65px,-.18px) rotate(-8deg) scale(.99,.98) }
+      51% { transform: translate(.6px,-.14px) rotate(7deg) scale(.99,.99) }
+      70% { transform: translate(-.25px,.12px) rotate(-3.2deg) scale(1.015,.98) }
+      85% { transform: rotate(1.2deg) scale(.994,1.012) }
+    }
+    @keyframes mi_science_slosh {
+      0%, 12%, 100% { transform: none }
+      22% { transform: translateX(1px) rotate(-4deg) }
+      39% { transform: translateX(-2.2px) rotate(17deg) }
+      60% { transform: translateX(2.3px) rotate(-14deg) }
+      77% { transform: translateX(-1.2px) rotate(7deg) }
+      91% { transform: translateX(.45px) rotate(-2deg) }
+    }
+    @keyframes mi_science_drift {
+      0%, 100% { transform: none }
+      17% { transform: translate(.15px,.65px) scale(1.08,.9) }
+      37% { transform: translate(-1.2px,-.6px) scale(.95,1.04) }
+      58% { transform: translate(.45px,-1.55px) scale(1.08) }
+      79% { transform: translate(-.35px,.35px) scale(.96) }
+    }
+    @keyframes mi_science_rise {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.3px) }
+      39% { transform: translate(1.5px,-3.65px) scale(1.08) }
+      50% { transform: translate(1.15px,-5.55px) scale(0) }
+      54% { transform: translate(-.9px,5.5px) scale(0) }
+      72% { transform: translate(-.65px,2.45px) scale(1.12) }
+      90% { transform: translate(.12px,-.3px) scale(.97) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_science_glass">
+      <path d="M8.9 3.1h6.2v5.45c0 .5.11.85.4 1.25l6.05 8.34c1.21 1.67.06 4.01-2.06 4.01H4.51c-2.12 0-3.27-2.34-2.06-4.01L8.5 9.8c.29-.4.4-.75.4-1.25Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_science_flask" fill="#734EE8">
+    <g>
+      <g clip-path="url(#mi_science_glass)">
+        <rect width="24" height="24" fill="#977AFF"/>
+        <g class="mi_science_liquid">
+          <g>
+            <path d="M-9 16.4C-4 18 .5 15 5 16.35S10.6 17.2 13 16.3S17.4 15.25 20.5 16.25S28 17.7 33 16V33H-9Z"/>
+          </g>
+        </g>
+        <g class="mi_science_large" fill="white">
+          <g><circle cx="13.4" cy="13.65" r="1.26"/></g>
+        </g>
+        <g class="mi_science_small" fill="white">
+          <g><circle cx="10.45" cy="11.55" r=".82"/></g>
+        </g>
+      </g>
+      <rect x="7" y="1.85" width="10" height="2.7" rx="1.35"/>
+    </g>
+  </g>
+</svg>
