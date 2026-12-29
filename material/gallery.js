@@ -826,5 +826,6 @@ const gallery = {
   "mi_h_plus_mobiledata": [4, "h_plus_mobiledata"],
   "mi_lte_mobiledata": [4, "lte_mobiledata"],
   "mi_lte_plus_mobiledata": [4, "lte_plus_mobiledata"],
-  "mi_mobiledata_off": [4, "mobiledata_off"]
+  "mi_mobiledata_off": [4, "mobiledata_off"],
+  "mi_r_mobiledata": [4, "r_mobiledata"]
 }
