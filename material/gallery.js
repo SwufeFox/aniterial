@@ -567,5 +567,6 @@ const gallery = {
   "mi_settings_applications": [5, "settings_applications"],
   "mi_app_settings_alt": [5, "app_settings_alt"],
   "mi_settings_suggest": [5, "settings_suggest"],
-  "mi_settings_backup_restore": [5, "settings_backup_restore"]
+  "mi_settings_backup_restore": [5, "settings_backup_restore"],
+  "mi_perm_data_setting": [5, "perm_data_setting"]
 }
