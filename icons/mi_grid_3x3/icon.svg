@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grid_3x3" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.45" stroke-linecap="round">
+  <style>
+    @keyframes mi_grid_3x3_weave {
+      0%, 100% { transform: none }
+      23% { transform: translate(-5.1px, 1px) rotate(-5deg) scale(.46, 1.18) }
+      51% { transform: translate(.28px, -.76px) rotate(3deg) scale(1.035, .92) }
+      70% { transform: translate(-.8px, .34px) rotate(-1.6deg) scale(.92, 1.06) }
+      86% { transform: translate(.13px, -.13px) rotate(.6deg) scale(1.015, .98) }
+    }
+    .mi_grid_3x3_bar, .mi_grid_3x3_bar > g { transform-origin: 12px 8.15px }
+    .mi_grid_3x3_bar, svg.mi_grid_3x3:hover .mi_grid_3x3_bar > g {
+      animation: mi_grid_3x3_weave calc(.8s - var(--mi_grid_3x3_lag)) ease-in-out var(--mi_grid_3x3_lag);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_grid_3x3_bar, svg.mi_grid_3x3:hover .mi_grid_3x3_bar > g { animation: none }
+    }
+  </style>
+  <g stroke="#48B5FF">
+    <g transform="rotate(-90 12 12)">
+      <g class="mi_grid_3x3_bar" style="--mi_grid_3x3_lag:0s">
+        <g><path d="M3.225 8.15H20.775"/></g>
+      </g>
+    </g>
+    <g transform="rotate(90 12 12)">
+      <g class="mi_grid_3x3_bar" style="--mi_grid_3x3_lag:.04s">
+        <g><path d="M3.225 8.15H20.775"/></g>
+      </g>
+    </g>
+  </g>
+  <g stroke="#0985F8">
+    <g class="mi_grid_3x3_bar" style="--mi_grid_3x3_lag:.11s">
+      <g><path d="M3.225 8.15H20.775"/></g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="mi_grid_3x3_bar" style="--mi_grid_3x3_lag:.16s">
+        <g><path d="M3.225 8.15H20.775"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
