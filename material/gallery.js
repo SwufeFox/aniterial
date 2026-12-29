@@ -1765,5 +1765,6 @@ const gallery = {
   "mi_eco": [7, "eco"],
   "mi_energy_savings_leaf": [7, "energy_savings_leaf"],
   "mi_emoji_nature": [7, "emoji_nature"],
-  "mi_forest": [7, "forest"]
+  "mi_forest": [7, "forest"],
+  "mi_volcano": [7, "volcano"]
 }
