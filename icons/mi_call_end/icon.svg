@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_call_end" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_call_end .handset { transform-origin: 12px 16.2px }
+    .mi_call_end .pad { transform-origin: 5.1px 14.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_call_end .handset.play, svg.mi_call_end:hover .handset.replay {
+        animation: mi_call_end_drop .8s ease-in-out
+      }
+      .mi_call_end .pad.play, svg.mi_call_end:hover .pad.replay {
+        animation: mi_call_end_wiggle .8s ease-in-out
+      }
+      .mi_call_end .right .pad.play, svg.mi_call_end:hover .right .pad.replay {
+        animation-duration: .76s;
+        animation-delay: .04s
+      }
+    }
+    @keyframes mi_call_end_drop {
+      0%, 78%, 100% { transform: none }
+      15% { transform: translateY(-3.15px) rotate(-4deg) scale(.98,1.015); animation-timing-function: ease-in }
+      34% { transform: scale(.985,1.07); animation-timing-function: ease-out }
+      41% { transform: scale(1.04,.72) }
+      56% { transform: translateY(-.92px) rotate(1.5deg) scale(.98,1.055) }
+      68% { transform: scale(1.015,.93) }
+    }
+    @keyframes mi_call_end_wiggle {
+      0%, 15%, 100% { transform: none }
+      31% { transform: rotate(-5deg) }
+      40% { transform: translateY(-.14px) rotate(12deg) scale(1.035,.79) }
+      53% { transform: translateY(.16px) rotate(-8deg) scale(.98,1.09) }
+      66% { transform: rotate(7deg) scale(1,.94) }
+      78% { transform: rotate(-5deg) }
+      89% { transform: rotate(2.5deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="handset play">
+    <g class="handset replay">
+      <path fill="#339CFF" d="M12 7.7C17.15 7.7 22.4 9.96 22.4 12.73C22.4 13.39 22.19 14.04 21.87 14.77Q21.5 15.44 20.52 15.13L16.84 14.12Q15.8 13.84 15.8 13.14V12.12C15.8 10.92 13.75 10.38 12 10.38S8.2 10.92 8.2 12.12V13.14Q8.2 13.84 7.16 14.12L3.48 15.13Q2.5 15.44 2.13 14.77C1.81 14.04 1.6 13.39 1.6 12.73C1.6 9.96 6.85 7.7 12 7.7Z"/>
+      <g fill="#0960EF">
+        <g class="pad play">
+          <g class="pad replay">
+            <path d="M2.13 14.77Q1.79 13.99 2.8 13.71L7.07 12.52Q8.2 12.21 8.2 13.14C8.2 14.13 7.76 14.78 6.88 15.11L4.37 16.07C3.35 16.46 2.59 15.82 2.13 14.77Z"/>
+          </g>
+        </g>
+        <g class="right" transform="translate(24 0) scale(-1 1)">
+          <g class="pad play">
+            <g class="pad replay">
+              <path d="M2.13 14.77Q1.79 13.99 2.8 13.71L7.07 12.52Q8.2 12.21 8.2 13.14C8.2 14.13 7.76 14.78 6.88 15.11L4.37 16.07C3.35 16.46 2.59 15.82 2.13 14.77Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
