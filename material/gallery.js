@@ -1489,5 +1489,6 @@ const gallery = {
   "mi_cabin": [7, "cabin"],
   "mi_location_city": [7, "location_city"],
   "mi_business": [7, "business"],
-  "mi_store_mall_directory": [7, "store_mall_directory"]
+  "mi_store_mall_directory": [7, "store_mall_directory"],
+  "mi_account_balance": [7, "account_balance"]
 }
