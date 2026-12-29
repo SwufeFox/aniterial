@@ -1399,5 +1399,6 @@ const gallery = {
   "mi_airlines": [7, "airlines"],
   "mi_airline_stops": [7, "airline_stops"],
   "mi_navigate_before": [7, "navigate_before"],
-  "mi_navigate_next": [7, "navigate_next"]
+  "mi_navigate_next": [7, "navigate_next"],
+  "mi_alt_route": [7, "alt_route"]
 }

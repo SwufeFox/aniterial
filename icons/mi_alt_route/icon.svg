@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_alt_route" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_alt_route .mi_alt_route_move,
+      svg.mi_alt_route:hover .mi_alt_route_move > g {
+        transform-origin: var(--pivot);
+        animation: var(--move) .8s ease-in-out;
+      }
+      svg.mi_alt_route:hover .mi_alt_route_move { transform: none !important }
+    }
+    @keyframes mi_alt_route_fork {
+      0%,100% { transform: none }
+      15% { transform: scale(.84,.88) }
+      35% { transform: scale(1.04,1.015) }
+      58% { transform: scale(.9,.93) }
+      80% { transform: scale(1.015,1.008) }
+    }
+    @keyframes mi_alt_route_dash {
+      0%,12%,70%,100% { transform: none }
+      23% { transform: translate(.35px,.32px) scale(.76) }
+      34% { transform: translate(-.16px,-.18px) scale(1.1) }
+      49% { transform: scale(.92) }
+    }
+    @keyframes mi_alt_route_left {
+      0%,9%,90%,100% { transform: none }
+      24% { transform: translateY(.45px) scale(1.12,.75) }
+      40% { transform: translateY(-.1px) rotate(-5deg) scale(.94,1.07) }
+      56% { transform: rotate(3deg) scale(1.05,.92) }
+      73% { transform: rotate(-1deg) scale(.98,1.03) }
+    }
+    @keyframes mi_alt_route_turn {
+      0%,100% { transform: none }
+      18% { transform: scale(.83,.89) }
+      35% { transform: scale(.76,.82) }
+      59% { transform: scale(1.07,1.02) }
+      75% { transform: scale(.965,.97) }
+      89% { transform: scale(1.012,1.01) }
+    }
+    @keyframes mi_alt_route_right {
+      0%,24%,100% { transform: none }
+      42% { transform: translateY(.45px) rotate(-5deg) scale(1.15,.72) }
+      63% { transform: translateY(-.12px) rotate(4deg) scale(.92,1.07) }
+      78% { transform: rotate(-2deg) scale(1.06,.92) }
+      90% { transform: scale(.98,1.03) }
+    }
+  </style>
+  <g class="mi_alt_route_move" style="--move:mi_alt_route_fork;--pivot:12px 17.55px">
+    <g fill="#D71855">
+      <path d="M10.93 17.2C10.83 15.77 9.46 15.52 8.04 14.4Q7.7 14.13 8.02 13.8L9.3 12.63Q9.56 12.4 9.88 12.61C11.14 13.4 12.5 14.1 12.8 15.64V17.2Z"/>
+      <g class="mi_alt_route_move" style="--move:mi_alt_route_dash;--pivot:6.86px 11.7px">
+        <g>
+          <path d="M5.16 10.97Q5.04 10.53 5.48 10.44L7.18 10.1Q7.6 10.02 7.73 10.4Q7.95 11.01 8.42 11.5Q8.71 11.79 8.4 12.05L7.12 13.18Q6.83 13.44 6.54 13.15Q5.62 12.22 5.16 10.97Z"/>
+        </g>
+      </g>
+      <path d="M4.65 6.7H7.35V8.7Q7.36 9.07 7.01 9.14L5.24 9.47Q4.8 9.56 4.73 9.11Q4.65 8.55 4.65 8Z"/>
+      <g class="mi_alt_route_move" style="--move:mi_alt_route_left;--pivot:6px 7.8px">
+        <g>
+          <path fill="#FF4769" d="M5.14 2.24Q6 1.1 6.86 2.24L9.82 6.18C10.32 6.86 9.85 7.8 9.01 7.8H2.99C2.15 7.8 1.68 6.86 2.18 6.18Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_alt_route_move" style="--move:mi_alt_route_turn;--pivot:12px 17.55px">
+    <g>
+      <path d="M12 20.9V17.55C12 12.55 18 14.65 18 9V7.95" fill="none" stroke="#FF4769" stroke-width="2.7" stroke-linecap="round"/>
+      <g class="mi_alt_route_move" style="--move:mi_alt_route_right;--pivot:18px 7.8px">
+        <g>
+          <path d="M17.14 2.24Q18 1.1 18.86 2.24L21.82 6.18C22.32 6.86 21.85 7.8 21.01 7.8H14.99C14.15 7.8 13.68 6.86 14.18 6.18Z"/>
+          <path fill="#D71855" d="M16.05 7.8Q18 6.39 19.95 7.8Q19.35 8 19.35 8.85Q18 7.96 16.65 8.85Q16.65 8 16.05 7.8Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
