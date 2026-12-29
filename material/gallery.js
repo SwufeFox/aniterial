@@ -1146,5 +1146,6 @@ const gallery = {
   "mi_forward_5": [4, "forward_5"],
   "mi_forward_10": [4, "forward_10"],
   "mi_forward_30": [4, "forward_30"],
-  "mi_replay_5": [4, "replay_5"]
+  "mi_replay_5": [4, "replay_5"],
+  "mi_replay_10": [4, "replay_10"]
 }
