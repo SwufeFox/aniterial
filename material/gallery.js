@@ -1228,5 +1228,6 @@ const gallery = {
   "mi_assistant_photo": [4, "assistant_photo"],
   "mi_broken_image": [4, "broken_image"],
   "mi_hide_image": [4, "hide_image"],
-  "mi_image_aspect_ratio": [4, "image_aspect_ratio"]
+  "mi_image_aspect_ratio": [4, "image_aspect_ratio"],
+  "mi_image_not_supported": [4, "image_not_supported"]
 }
