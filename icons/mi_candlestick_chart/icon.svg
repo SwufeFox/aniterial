@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_candlestick_chart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_candlestick_chart > g { transform-origin: 6.75px 12px }
+    .mi_candlestick_chart > g.mi_candlestick_chart_right { transform-origin: 17.25px 12px }
+    .mi_candlestick_chart > g > rect { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_candlestick_chart > g > rect,
+      svg.mi_candlestick_chart:hover > g {
+        animation: var(--mi_candlestick_chart_motion) .8s cubic-bezier(.36,0,.24,1) both;
+      }
+      svg.mi_candlestick_chart:hover > g > rect { transform: none !important }
+    }
+    @keyframes mi_candlestick_chart_bid {
+      0%,100% { transform: none }
+      10% { transform: translateY(.65px) scale(1.04,.94) }
+      31% { transform: translateY(-3.1px) scale(1.04,.72) }
+      42% { transform: translateY(-2.8px) scale(1.1,.61) }
+      62% { transform: translateY(1.3px) scale(.94,1.06) }
+      78% { transform: translateY(-.48px) scale(1.03,.96) }
+      90% { transform: translateY(.17px) scale(.99,1.015) }
+    }
+    @keyframes mi_candlestick_chart_ask {
+      0%,5%,100% { transform: none }
+      16% { transform: translateY(-.85px) scale(1.07,.88) }
+      37% { transform: translateY(3.35px) scale(.91,1.29) }
+      47% { transform: translateY(3.05px) scale(.98,1.14) }
+      66% { transform: translateY(-2.1px) scale(.95,1.17) }
+      81% { transform: translateY(.64px) scale(1.06,.91) }
+      92% { transform: translateY(-.2px) scale(.98,1.035) }
+    }
+    @keyframes mi_candlestick_chart_high {
+      0%,10%,100% { transform: none }
+      36% { transform: translateY(-1.9px) scaleY(.9) }
+      49% { transform: translateY(-1.3px) scaleY(.97) }
+      69% { transform: translateY(.85px) scaleY(1.015) }
+      85% { transform: translateY(-.35px) scaleY(.975) }
+    }
+    @keyframes mi_candlestick_chart_low {
+      0%,15%,100% { transform: none }
+      42% { transform: translateY(2.1px) scaleY(.89) }
+      54% { transform: translateY(1.15px) scaleY(.98) }
+      72% { transform: translateY(-1.15px) scaleY(.99) }
+      88% { transform: translateY(.3px) scaleY(1.025) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g fill="#DE410C" style="--mi_candlestick_chart_motion:mi_candlestick_chart_high">
+    <rect x="5.4" y="1.8" width="2.7" height="20.4" rx="1.35"/>
+  </g>
+  <g class="mi_candlestick_chart_right" fill="#DE410C" style="--mi_candlestick_chart_motion:mi_candlestick_chart_low">
+    <rect x="15.9" y="1.8" width="2.7" height="20.4" rx="1.35"/>
+  </g>
+  <g fill="#FF602D" style="--mi_candlestick_chart_motion:mi_candlestick_chart_bid">
+    <rect x="3" y="5" width="7.5" height="14" rx="2.2"/>
+  </g>
+  <g class="mi_candlestick_chart_right" fill="#FF602D" style="--mi_candlestick_chart_motion:mi_candlestick_chart_ask">
+    <rect x="13.5" y="7.8" width="7.5" height="8.4" rx="2.2"/>
+  </g>
+</svg>
