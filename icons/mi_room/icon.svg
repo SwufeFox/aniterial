@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_room" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_room .mi_room_pin { transform-origin:12px 22px; animation:mi_room_seek .8s ease-in-out }
+    .mi_room .mi_room_rim { transform-origin:12px 10px; animation:mi_room_wave .8s ease-in-out }
+    .mi_room .mi_room_core { transform-origin:12px 10px; animation:mi_room_focus .8s ease-in-out }
+    svg.mi_room:hover .mi_room_pin { animation-name:mi_room_seek,mi_room_seek }
+    svg.mi_room:hover .mi_room_rim { animation-name:mi_room_wave,mi_room_wave }
+    svg.mi_room:hover .mi_room_core { animation-name:mi_room_focus,mi_room_focus }
+    @keyframes mi_room_seek {
+      0%,100% { transform:rotate(0) scale(1) }
+      16% { transform:rotate(-11deg) scale(1.05,.925) }
+      36% { transform:rotate(12deg) scale(.955,1.045) }
+      51% { transform:rotate(0) scale(1.13,.865) }
+      65% { transform:rotate(-3.7deg) scale(.965,1.05) }
+      80% { transform:rotate(1.45deg) scale(1.025,.975) }
+      91% { transform:rotate(-.4deg) scale(.995,1.007) }
+    }
+    @keyframes mi_room_wave {
+      0%,100% { transform:translateX(0) scale(1) }
+      15% { transform:translateX(.55px) scale(.93) }
+      34% { transform:translateX(-.75px) scale(1.09) }
+      50% { transform:translateX(0) scale(.77) }
+      69% { transform:scale(1.78); opacity:.85 }
+      85% { transform:scale(.93) }
+      93% { transform:scale(1.035) }
+    }
+    @keyframes mi_room_focus {
+      0%,100% { transform:translateX(0) scale(1) }
+      15% { transform:translateX(.55px) scale(.92) }
+      34% { transform:translateX(-.75px) scale(1.1) }
+      50% { transform:translateX(0) scale(.74) }
+      60% { transform:scale(1.2) }
+      75% { transform:scale(.88) }
+      89% { transform:scale(1.035) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_room .mi_room_pin,svg.mi_room .mi_room_rim,svg.mi_room .mi_room_core { animation:none !important }
+    }
+  </style>
+  <g class="mi_room_pin">
+    <path fill="#FF4769" d="M12 2a8 8 0 0 1 8 8c0 3.72-3.95 8.7-6.91 11.53-.34.32-.68.47-1.09.47s-.75-.15-1.09-.47C7.95 18.7 4 13.72 4 10a8 8 0 0 1 8-8Z"/>
+    <g class="mi_room_rim" fill="none" stroke="#D71855" stroke-width=".88">
+      <circle cx="12" cy="10" r="2.98"/>
+    </g>
+    <g class="mi_room_core" fill="#fff">
+      <circle cx="12" cy="10" r="2.75"/>
+    </g>
+  </g>
+</svg>
