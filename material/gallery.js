@@ -1064,5 +1064,6 @@ const gallery = {
   "mi_superscript": [2, "superscript"],
   "mi_insert_page_break": [2, "insert_page_break"],
   "mi_insert_emoticon": [2, "insert_emoticon"],
-  "mi_align_horizontal_center": [2, "align_horizontal_center"]
+  "mi_align_horizontal_center": [2, "align_horizontal_center"],
+  "mi_align_horizontal_left": [2, "align_horizontal_left"]
 }
