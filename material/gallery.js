@@ -815,5 +815,6 @@ const gallery = {
   "mi_signal_wifi_statusbar_connected_no_internet_4": [4, "signal_wifi_statusbar_connected_no_internet_4"],
   "mi_signal_wifi_statusbar_not_connected": [4, "signal_wifi_statusbar_not_connected"],
   "mi_signal_wifi_statusbar_null": [4, "signal_wifi_statusbar_null"],
-  "mi_1x_mobiledata": [4, "1x_mobiledata"]
+  "mi_1x_mobiledata": [4, "1x_mobiledata"],
+  "mi_3g_mobiledata": [4, "3g_mobiledata"]
 }
