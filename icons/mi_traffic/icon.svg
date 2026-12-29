@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_traffic" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_traffic_bounce {
+      0%,100% { transform:none }
+      12% { transform:translateY(.55px) scale(1.055,.93) }
+      28% { transform:translateY(-.49px) scale(.97,1.045) }
+      48% { transform:translateY(.08px) scale(1.01,.99) }
+      69% { transform:translateY(.4px) scale(1.035,.957) }
+      85% { transform:translateY(-.18px) scale(.984,1.019) }
+    }
+    @keyframes mi_traffic_stop {
+      0%,41%,100% { transform:none; fill:#fff }
+      15% { transform:scale(1.15); fill:#ff5158 }
+      25% { transform:scale(1.08); fill:#ff5158 }
+      35% { transform:scale(.94); fill:#fff }
+    }
+    @keyframes mi_traffic_wait {
+      0%,23%,64%,100% { transform:none; fill:#fff }
+      38% { transform:scale(1.15); fill:#ffb31a }
+      48% { transform:scale(1.08); fill:#ffb31a }
+      58% { transform:scale(.94); fill:#fff }
+    }
+    @keyframes mi_traffic_go {
+      0%,46%,100% { transform:none; fill:#fff }
+      62% { transform:scale(1.16); fill:#00863b }
+      76% { transform:scale(1.09); fill:#00863b }
+      90% { transform:scale(.93); fill:#fff }
+    }
+    @keyframes mi_traffic_top {
+      0%,8%,42%,100% { transform:none }
+      19% { transform:translateY(-.32px) scale(1.09,.96) }
+      32% { transform:translateY(.1px) scale(.97,1.02) }
+    }
+    @keyframes mi_traffic_middle {
+      0%,31%,65%,100% { transform:none }
+      42% { transform:translateY(-.32px) scale(1.09,.96) }
+      55% { transform:translateY(.1px) scale(.97,1.02) }
+    }
+    @keyframes mi_traffic_bottom {
+      0%,54%,93%,100% { transform:none }
+      66% { transform:translateY(-.32px) scale(1.09,.96) }
+      80% { transform:translateY(.1px) scale(.97,1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_traffic_run, svg.mi_traffic:hover .mi_traffic_replay {
+        transform-origin:12px var(--mi_traffic_y,12px);
+        animation:var(--mi_traffic_motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_bounce">
+    <g class="mi_traffic_replay">
+      <g fill="#007D68">
+        <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_top;--mi_traffic_y:6.3px">
+          <g class="mi_traffic_replay">
+            <path d="M8 4.1H3.72C3.1 4.1 2.79 4.71 3.06 5.24C3.91 6.91 4.8 8.45 8 8.45Z M16 4.1H20.28C20.9 4.1 21.21 4.71 20.94 5.24C20.09 6.91 19.2 8.45 16 8.45Z"/>
+          </g>
+        </g>
+        <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_middle">
+          <g class="mi_traffic_replay">
+            <path d="M8 9.8H3.72C3.1 9.8 2.79 10.41 3.06 10.94C3.91 12.61 4.8 14.15 8 14.15Z M16 9.8H20.28C20.9 9.8 21.21 10.41 20.94 10.94C20.09 12.61 19.2 14.15 16 14.15Z"/>
+          </g>
+        </g>
+        <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_bottom;--mi_traffic_y:17.7px">
+          <g class="mi_traffic_replay">
+            <path d="M8 15.5H3.72C3.1 15.5 2.79 16.11 3.06 16.64C3.91 18.31 4.8 19.85 8 19.85Z M16 15.5H20.28C20.9 15.5 21.21 16.11 20.94 16.64C20.09 18.31 19.2 19.85 16 19.85Z"/>
+          </g>
+        </g>
+      </g>
+      <rect x="6.5" y="1.75" width="11" height="20.5" rx="2.6" fill="#22CA91"/>
+      <g fill="#fff" stroke="#fff" stroke-width=".34">
+        <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_stop;--mi_traffic_y:6.3px">
+          <g class="mi_traffic_replay"><circle cx="12" cy="6.3" r="2.05"/></g>
+        </g>
+        <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_wait">
+          <g class="mi_traffic_replay"><circle cx="12" cy="12" r="2.05"/></g>
+        </g>
+        <g class="mi_traffic_run" style="--mi_traffic_motion:mi_traffic_go;--mi_traffic_y:17.7px">
+          <g class="mi_traffic_replay"><circle cx="12" cy="17.7" r="2.05"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
