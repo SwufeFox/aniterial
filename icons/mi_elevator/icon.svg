@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_elevator" width="128" height="128" viewBox="0 0 24 24">
+  <title>Elevator</title>
+  <style>
+    @keyframes mi_elevator_ride {
+      0%,100% { transform:none }
+      19% { transform:translateY(1.65px) scale(1.055,.925) }
+      47% { transform:translateY(-1px) scale(.975,1.006) }
+      66% { transform:translateY(.4px) scale(1.025,.965) }
+      82% { transform:translateY(-.15px) scale(.993,1.01) }
+    }
+    @keyframes mi_elevator_passenger {
+      0%,12%,100% { transform:none }
+      32% { transform:translateY(.42px) scale(1.055,.936) }
+      56% { transform:translateY(-.65px) scale(.975,1.025) }
+      74% { transform:translateY(.12px) scale(1.03,.967) }
+      88% { transform:translateY(-.08px) scale(.995,1.008) }
+    }
+    @keyframes mi_elevator_nod {
+      0%,18%,100% { transform:none }
+      38% { transform:translateY(.24px) scale(1.04,.96) }
+      61% { transform:translateY(-.26px) }
+      80% { transform:translateY(.13px) }
+    }
+    @keyframes mi_elevator_up {
+      0%,100% { transform:none }
+      10% { transform:translateY(.29px) scale(1.05,.88) }
+      30% { transform:translateY(-1.55px) scale(1.1,1.15) }
+      48% { transform:translateY(-.45px) }
+      64% { transform:translateY(-.98px) scale(1.06) }
+      83% { transform:translateY(.12px) scale(1,.95) }
+    }
+    @keyframes mi_elevator_down {
+      0%,12%,100% { transform:none; opacity:1 }
+      32%,53% { transform:translateY(.48px) scale(.83); opacity:.46 }
+      73% { transform:translateY(.73px) scale(1.09); opacity:1 }
+      88% { transform:translateY(-.18px) scale(.97) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_elevator .mi_elevator_part > g,
+      svg.mi_elevator:hover .mi_elevator_part {
+        transform-origin:var(--mi_elevator_origin);
+        animation:var(--mi_elevator_action) .8s cubic-bezier(.4,0,.25,1);
+      }
+      svg.mi_elevator:hover .mi_elevator_part > g { animation-duration:0s }
+    }
+  </style>
+  <g class="mi_elevator_part" style="--mi_elevator_action:mi_elevator_ride;--mi_elevator_origin:12px 12px">
+    <g fill="#fff">
+      <rect x="2.15" y="10" width="19.7" height="12.25" rx="4.5" fill="#7045E8"/>
+      <rect x="2" y="1.75" width="20" height="19.5" rx="4.5" fill="#977AFF"/>
+      <g class="mi_elevator_part" style="--mi_elevator_action:mi_elevator_passenger;--mi_elevator_origin:8.15px 19.15px">
+        <g>
+          <g class="mi_elevator_part" style="--mi_elevator_action:mi_elevator_nod;--mi_elevator_origin:8.15px 5.85px">
+            <g>
+              <circle cx="8.15" cy="5.85" r="1.9"/>
+            </g>
+          </g>
+          <path d="M7.34 8.75h1.62c1.29 0 2.24.96 2.36 2.28l.2 2.08c.06.63-.28 1.04-.81 1.04-.45 0-.75-.29-.81-.86l-.03-.27-.19 4.66c-.04.94-.6 1.47-1.53 1.47s-1.49-.53-1.53-1.47l-.19-4.66-.03.27c-.06.57-.36.86-.81.86-.53 0-.87-.41-.81-1.04l.2-2.08c.12-1.32 1.07-2.28 2.36-2.28Z"/>
+        </g>
+      </g>
+      <g class="mi_elevator_part" style="--mi_elevator_action:mi_elevator_up;--mi_elevator_origin:16.2px 8.3px">
+        <g>
+          <path d="M15.56 6.36c.29-.48.99-.48 1.28 0l2.01 3.16a.72.72 0 0 1-.61 1.1h-4.08a.72.72 0 0 1-.61-1.1Z"/>
+        </g>
+      </g>
+      <g class="mi_elevator_part" style="--mi_elevator_action:mi_elevator_down;--mi_elevator_origin:16.2px 14.7px">
+        <g>
+          <path d="M15.56 16.64c.29.48.99.48 1.28 0l2.01-3.16a.72.72 0 0 0-.61-1.1h-4.08a.72.72 0 0 0-.61 1.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
