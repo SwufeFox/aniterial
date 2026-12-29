@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_control_key" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_keyboard_control_key .key, .mi_keyboard_control_key:hover .tap {
+      transform-origin: 12px 8px;
+      animation: mi_keyboard_control_key-press .8s cubic-bezier(.36,0,.28,1);
+    }
+    .mi_keyboard_control_key .arm, .mi_keyboard_control_key:hover .flex {
+      transform-origin: 12px 8px;
+      animation: mi_keyboard_control_key-bend .8s cubic-bezier(.35,0,.26,1);
+    }
+    @keyframes mi_keyboard_control_key-press {
+      0%, 100% { transform: translateY(0) scaleY(1) }
+      22%, 28% { transform: translateY(4.5px) scaleY(.7) }
+      48% { transform: translateY(-2.25px) scaleY(1.1) }
+      68% { transform: translateY(.95px) scaleY(.94) }
+      84% { transform: translateY(-.33px) scaleY(1.02) }
+    }
+    @keyframes mi_keyboard_control_key-bend {
+      0%, 100% { transform: rotate(0deg) }
+      27% { transform: rotate(4deg) }
+      42% { transform: rotate(-9deg) }
+      57% { transform: rotate(3.8deg) }
+      72% { transform: rotate(-2.4deg) }
+      88% { transform: rotate(.85deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_keyboard_control_key g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="key" fill="none" stroke="#22CA91" stroke-width="4.1" stroke-linecap="round">
+    <g class="tap">
+      <g class="arm"><g class="flex"><path d="M12 8 3.9 16.1"/></g></g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="arm"><g class="flex"><path d="M12 8 3.9 16.1"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>
