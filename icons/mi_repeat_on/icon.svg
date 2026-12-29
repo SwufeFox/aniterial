@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_repeat_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_repeat_on_press {
+      0%,100% { transform:scale(1) }
+      14% { transform:scale(1.04,.91) }
+      39% { transform:scale(.95,1.04) }
+      68% { transform:scale(1.04,.96) }
+      84% { transform:scale(.985,1.015) }
+    }
+    @keyframes mi_repeat_on_cycle {
+      0% { transform:rotate(0deg) scale(1) }
+      14% { transform:rotate(-8deg) scale(.91) }
+      69% { transform:rotate(188deg) scale(1) }
+      84% { transform:rotate(178deg) scale(1) }
+      100% { transform:rotate(180deg) scale(1) }
+    }
+    @keyframes mi_repeat_on_out {
+      0%,100% { transform:translateX(0) }
+      14% { transform:translateX(-.5px) }
+      33% { transform:translateX(.8px) }
+      58% { transform:translateX(-.3px) }
+      70% { transform:translateX(.6px) }
+      84% { transform:translateX(-.12px) }
+    }
+    @keyframes mi_repeat_on_back {
+      0%,8%,100% { transform:translateX(0) }
+      21% { transform:translateX(.5px) }
+      40% { transform:translateX(-.8px) }
+      65% { transform:translateX(.3px) }
+      77% { transform:translateX(-.6px) }
+      91% { transform:translateX(.12px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_repeat_on g { transform-origin:12px 12px }
+      svg.mi_repeat_on .press, svg.mi_repeat_on:hover .press > g { animation:mi_repeat_on_press .8s ease-in-out }
+      svg.mi_repeat_on .cycle, svg.mi_repeat_on:hover .cycle > g { animation:mi_repeat_on_cycle .8s cubic-bezier(.4,0,.25,1) }
+      svg.mi_repeat_on .out, svg.mi_repeat_on:hover .out > g { animation:mi_repeat_on_out .8s ease-in-out }
+      svg.mi_repeat_on .back, svg.mi_repeat_on:hover .back > g { animation:mi_repeat_on_back .8s ease-in-out }
+    }
+  </style>
+  <g class="press"><g>
+    <rect x="1.5" y="1.5" width="21" height="21" rx="3" fill="#22CA91"/>
+  </g></g>
+  <g class="cycle" fill="#fff"><g>
+    <g class="out"><g>
+      <path d="M4.1 11.5V9.8C4.1 7.5 5.45 6.2 7.75 6.2H15.25C14.49 5.14 15.65 3.86 16.7 4.62L19.26 6.48C19.76 6.85 19.76 7.55 19.26 7.92L16.7 9.78C15.65 10.54 14.49 9.26 15.25 8.2H7.75C6.66 8.2 6.1 8.76 6.1 9.8V11.5A1 1 0 0 1 4.1 11.5Z"/>
+    </g></g>
+    <g class="back"><g>
+      <path d="M19.9 12.5V14.2C19.9 16.5 18.55 17.8 16.25 17.8H8.75C9.51 18.86 8.35 20.14 7.3 19.38L4.74 17.52C4.24 17.15 4.24 16.45 4.74 16.08L7.3 14.22C8.35 13.46 9.51 14.74 8.75 15.8H16.25C17.34 15.8 17.9 15.24 17.9 14.2V12.5A1 1 0 0 1 19.9 12.5Z"/>
+    </g></g>
+  </g></g>
+</svg>
