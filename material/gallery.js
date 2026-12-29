@@ -564,5 +564,6 @@ const gallery = {
   "mi_data_thresholding": [5, "data_thresholding"],
   "mi_cloud_sync": [5, "cloud_sync"],
   "mi_source": [5, "source"],
-  "mi_settings_applications": [5, "settings_applications"]
+  "mi_settings_applications": [5, "settings_applications"],
+  "mi_app_settings_alt": [5, "app_settings_alt"]
 }
