@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_spellcheck" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_spellcheck_letter {
+      0%   { transform: translateY(-.65px) rotate(-5deg) scale(.85,.89) }
+      10%  { transform: scale(1.11,.82) }
+      22%  { transform: scale(.95,1.065) }
+      33%, 66%, 100% { transform: none }
+      75%  { transform: translateY(.25px) rotate(-2deg) scale(1.035,.95) }
+      87%  { transform: scale(.985,1.025) }
+    }
+    @keyframes mi_spellcheck_draw {
+      0%, 33% { stroke-dashoffset: 20; opacity: 0; transform: none }
+      37% { stroke-dashoffset: 18; opacity: 1 }
+      49% { stroke-dashoffset: 13; transform: translateY(.2px) scale(1.04,.92) }
+      72% { stroke-dashoffset: 0; transform: translateY(-.16px) scale(1.065,1.09) }
+      85% { transform: scale(.97,.955) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_spellcheck_a > g, svg.mi_spellcheck:hover .mi_spellcheck_a {
+        transform-origin: 8px 14.5px;
+        animation: mi_spellcheck_letter .8s ease-in-out;
+      }
+      .mi_spellcheck_tick > g, svg.mi_spellcheck:hover .mi_spellcheck_tick {
+        transform-origin: 12.55px 20.65px;
+        animation: mi_spellcheck_draw .8s cubic-bezier(.25,.15,.36,1);
+      }
+    }
+  </style>
+  <g class="mi_spellcheck_a">
+    <g>
+      <path fill="#FFC544" fill-rule="evenodd" d="
+        M8 1.7
+        C9.06 1.7 9.92 2.25 10.37 3.33
+        L14.2 12.32
+        A1.6 1.6 0 0 1 11.24 13.53
+        L10.62 11.94H5.38L4.76 13.53
+        A1.6 1.6 0 0 1 1.8 12.32
+        L5.63 3.33
+        C6.08 2.25 6.94 1.7 8 1.7Z
+        M7.76 5.53Q8 4.98 8.24 5.53L10 9.35H6Z"/>
+    </g>
+  </g>
+  <g class="mi_spellcheck_tick">
+    <g>
+      <path d="M9 17.1L12.55 20.65 20.8 12.1" fill="none" stroke="#FF982C"
+            stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 22"/>
+    </g>
+  </g>
+</svg>
