@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wb_cloudy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_wb_cloudy_float {transform-origin:12px 17px; --mi_wb_cloudy_move:mi_wb_cloudy_drift}
+    .mi_wb_cloudy_left {transform-origin:1.6px 14px; --mi_wb_cloudy_move:mi_wb_cloudy_roll}
+    .mi_wb_cloudy_dome {transform-origin:11.7px 14px; --mi_wb_cloudy_move:mi_wb_cloudy_rise}
+    .mi_wb_cloudy_right {transform-origin:22.4px 14.6px; --mi_wb_cloudy_move:mi_wb_cloudy_billow}
+    .mi_wb_cloudy_tier {transform-origin:12px 19px; --mi_wb_cloudy_move:mi_wb_cloudy_ripple}
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_wb_cloudy_start, svg.mi_wb_cloudy:hover .mi_wb_cloudy_replay {
+        animation:var(--mi_wb_cloudy_move) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_wb_cloudy_drift {
+      0%,100% {transform:none}
+      14% {transform:translateY(.55px) scale(1.035,.91)}
+      41% {transform:translateY(-.9px) scale(.98,1.02)}
+      68% {transform:translateY(.35px) scale(1.015,.965)}
+      86% {transform:translateY(-.12px) scale(.995,1.01)}
+    }
+    @keyframes mi_wb_cloudy_roll {
+      0%,100% {transform:none}
+      10% {transform:scaleY(.86)}
+      29% {transform:scaleY(1.37)}
+      54% {transform:scaleY(.91)}
+      73% {transform:scaleY(1.08)}
+    }
+    @keyframes mi_wb_cloudy_rise {
+      0%,100% {transform:none}
+      17% {transform:scale(1.04,.85)}
+      39% {transform:scale(1.035,1.1)}
+      63% {transform:scale(.99,.95)}
+      81% {transform:scale(1.01,1.035)}
+    }
+    @keyframes mi_wb_cloudy_billow {
+      0%,12%,100% {transform:none}
+      29% {transform:scaleY(.8)}
+      51% {transform:scaleY(1.47)}
+      74% {transform:scaleY(.89)}
+      88% {transform:scaleY(1.08)}
+    }
+    @keyframes mi_wb_cloudy_ripple {
+      0%,10%,100% {transform:none}
+      32% {transform:translateX(-1.1px) scaleY(.78)}
+      57% {transform:translateX(1.35px) scaleY(1.25)}
+      79% {transform:translateX(-.45px) scaleY(.92)}
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_wb_cloudy_base">
+      <path d="M0 0H24V14.6H22.4C22.4 17.03 20.43 19 18 19H6.6C3.84 19 1.6 16.76 1.6 14H0Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_wb_cloudy_float mi_wb_cloudy_start" fill="#FFC544">
+    <g class="mi_wb_cloudy_float mi_wb_cloudy_replay">
+      <g clip-path="url(#mi_wb_cloudy_base)">
+        <g class="mi_wb_cloudy_left mi_wb_cloudy_start">
+          <g class="mi_wb_cloudy_left mi_wb_cloudy_replay">
+            <path d="M1.6 14C1.6 11.12 3.85 8.85 6.65 8.85C9.45 8.85 11.7 11.12 11.7 14V23H1.6Z"/>
+          </g>
+        </g>
+        <g class="mi_wb_cloudy_dome mi_wb_cloudy_start">
+          <g class="mi_wb_cloudy_dome mi_wb_cloudy_replay">
+            <path d="M5.45 11.35C5.45 7.84 8.2 5 11.7 5C15.28 5 18.05 7.84 18.05 11.35V23H5.45Z"/>
+          </g>
+        </g>
+        <g class="mi_wb_cloudy_right mi_wb_cloudy_start">
+          <g class="mi_wb_cloudy_right mi_wb_cloudy_replay">
+            <path d="M13.6 14.6C13.6 12.12 15.57 10.15 18 10.15C20.43 10.15 22.4 12.12 22.4 14.6V23H13.6Z"/>
+          </g>
+        </g>
+        <g class="mi_wb_cloudy_tier mi_wb_cloudy_start">
+          <g class="mi_wb_cloudy_tier mi_wb_cloudy_replay">
+            <path fill="#EAA10E" d="M-2 18.2C.9 18.2 2.3 16.25 5.55 16.25C8.25 16.25 10 17.5 12.6 17.5C15.25 17.5 16.8 16.35 19.35 16.35C22.1 16.35 23.4 18.2 26 18.2V24H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
