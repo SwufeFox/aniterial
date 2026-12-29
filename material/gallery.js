@@ -659,5 +659,6 @@ const gallery = {
   "mi_keyboard_hide": [1, "keyboard_hide"],
   "mi_keyboard_option": [1, "keyboard_option"],
   "mi_keyboard_option_key": [1, "keyboard_option_key"],
-  "mi_mouse": [4, "mouse"]
+  "mi_mouse": [4, "mouse"],
+  "mi_touch_app": [4, "touch_app"]
 }
