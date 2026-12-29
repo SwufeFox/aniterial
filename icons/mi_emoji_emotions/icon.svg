@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_emoji_emotions">
+  <style>
+    svg.mi_emoji_emotions .head { --motion: mi_emoji_emotions_bounce; transform-origin: 12px 12px }
+    svg.mi_emoji_emotions .eyes { --motion: mi_emoji_emotions_blink; transform-origin: 12px 9.55px }
+    svg.mi_emoji_emotions .mouth { --motion: mi_emoji_emotions_laugh; transform-origin: 12px 13.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_emoji_emotions .play, svg.mi_emoji_emotions:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.33,0,.3,1) both;
+      }
+      svg.mi_emoji_emotions:hover .play { transform: none !important }
+    }
+    @keyframes mi_emoji_emotions_bounce {
+      0%,100% { transform: none }
+      13% { transform: translateY(1.35px) scale(1.085,.87) rotate(3deg) }
+      24% { transform: translateY(-.35px) scale(.95,1.055) rotate(-5deg) }
+      35% { transform: translateY(-1px) scale(1.01,.98) rotate(-8deg) }
+      51% { transform: translateY(1.45px) scale(1.09,.86) rotate(2deg) }
+      68% { transform: translateY(-.62px) scale(.975,1.03) rotate(5deg) }
+      81% { transform: translateY(.45px) scale(1.035,.96) rotate(-2deg) }
+      92% { transform: translateY(-.14px) scale(.99,1.01) rotate(.6deg) }
+    }
+    @keyframes mi_emoji_emotions_blink {
+      0%,13%,44%,76%,100% { transform: none }
+      22%,27%,53%,58% { transform: translateY(.34px) scaleY(.18) }
+      36%,67% { transform: translateY(-.24px) scaleY(1.09) }
+    }
+    @keyframes mi_emoji_emotions_laugh {
+      0%,100% { transform: none }
+      15% { transform: translateY(.5px) scale(.93,.62) }
+      32% { transform: translateY(-.82px) scale(1.17,1.31) }
+      48% { transform: translateY(.2px) scale(1.03,.7) }
+      62% { transform: translateY(-.48px) scale(1.14,1.23) }
+      82% { transform: translateY(.25px) scale(.97,.89) }
+      92% { transform: translateY(-.08px) scale(1.02,1.04) }
+    }
+  </style>
+  <g class="head play">
+    <g class="head replay">
+      <path fill="#302155" d="M1.75 12a10.25 10.25 0 0 0 20.5 0Z"/>
+      <path fill="#977AFF" d="M1.75 12a10.25 10.25 0 0 1 20.5 0C22.25 17.4 17.46 21.4 12 21.4S1.75 17.4 1.75 12Z"/>
+      <g fill="#fff" class="eyes play">
+        <g class="eyes replay">
+          <circle cx="8.35" cy="9.55" r="1.65"/>
+          <circle cx="15.65" cy="9.55" r="1.65"/>
+        </g>
+      </g>
+      <g class="mouth play">
+        <g class="mouth replay">
+          <path fill="#fff" d="M7.45 13.6h9.1c.36 0 .59.28.53.63C16.65 16.66 14.48 18.4 12 18.4s-4.65-1.74-5.08-4.17c-.06-.35.17-.63.53-.63Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
