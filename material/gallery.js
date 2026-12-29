@@ -631,5 +631,6 @@ const gallery = {
   "mi_live_tv": [4, "live_tv"],
   "mi_tv_off": [4, "tv_off"],
   "mi_reset_tv": [4, "reset_tv"],
-  "mi_connected_tv": [4, "connected_tv"]
+  "mi_connected_tv": [4, "connected_tv"],
+  "mi_smart_display": [4, "smart_display"]
 }

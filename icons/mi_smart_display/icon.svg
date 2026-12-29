@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_smart_display">
+  <style>
+    svg.mi_smart_display .display { transform-origin: 12px 12px }
+    svg.mi_smart_display .play { transform-origin: 9.1px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_smart_display .display.start,
+      svg.mi_smart_display:hover .display.replay {
+        animation: mi_smart_display_power .8s cubic-bezier(.32,0,.22,1);
+      }
+      svg.mi_smart_display .play.start,
+      svg.mi_smart_display:hover .play.replay {
+        animation: mi_smart_display_fold .8s cubic-bezier(.34,0,.2,1);
+      }
+    }
+    @keyframes mi_smart_display_power {
+      0%   { transform: scale(.36,.09) }
+      14%  { transform: scale(1.04,.14) }
+      36%  { transform: scale(.95,1.12) }
+      53%  { transform: scale(1.04,.94) }
+      70%  { transform: scale(.985,1.025) }
+      85%  { transform: scale(1.006,.993) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_smart_display_fold {
+      0%, 23% { opacity: 0; transform: translateX(.7px) scale(.03,.36) }
+      34%  { opacity: 1; transform: translateX(.1px) scale(.18,1.08) }
+      52%  { transform: translateX(-.3px) scale(1.13,.92) }
+      64%  { transform: translateX(.88px) scale(.96,1.05) }
+      80%  { transform: translateX(-.18px) scale(1.025,.98) }
+      91%  { transform: translateX(.06px) scale(.99,1.01) }
+      100% { transform: translateX(0) scale(1) }
+    }
+  </style>
+  <g class="display start">
+    <g class="display replay">
+      <rect x="1.75" y="4.125" width="20.5" height="15.75" rx="3.65" fill="#339CFF"/>
+      <g class="play start">
+        <g class="play replay">
+          <path fill="#FFF" d="M9.1 9.14C9.1 8.23 10.08 7.66 10.87 8.12L15.81 10.98C16.6 11.44 16.6 12.56 15.81 13.02L10.87 15.88C10.08 16.34 9.1 15.77 9.1 14.86Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
