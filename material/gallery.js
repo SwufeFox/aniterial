@@ -771,5 +771,6 @@ const gallery = {
   "mi_wifi": [4, "wifi"],
   "mi_wifi_1_bar": [4, "wifi_1_bar"],
   "mi_wifi_2_bar": [4, "wifi_2_bar"],
-  "mi_wifi_channel": [4, "wifi_channel"]
+  "mi_wifi_channel": [4, "wifi_channel"],
+  "mi_wifi_find": [4, "wifi_find"]
 }
