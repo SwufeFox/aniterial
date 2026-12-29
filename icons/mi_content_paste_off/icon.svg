@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_content_paste_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_content_paste_off .board {
+      --motion: mi_content_paste_off_board;
+      transform-origin: 12px 13.5px;
+    }
+    .mi_content_paste_off .clamp {
+      --motion: mi_content_paste_off_clamp;
+      transform-origin: 12px 5px;
+    }
+    .mi_content_paste_off .slash {
+      --motion: mi_content_paste_off_slash;
+      transform-origin: 12px 12.5px;
+      stroke-linecap: round;
+      stroke-dasharray: 28 34;
+    }
+    .mi_content_paste_off .replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_content_paste_off .start,
+      svg.mi_content_paste_off:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.24,1) both;
+      }
+      svg.mi_content_paste_off:hover .start { animation-delay: -.8s }
+    }
+    @keyframes mi_content_paste_off_board {
+      0%,100% { transform: none }
+      13% { transform: translateY(.25px) scale(1.055,.93) }
+      29% { transform: translateY(-.4px) scale(.958,1.05) }
+      53% { transform: translate(.45px,.6px) scale(1.05,.94) }
+      69% { transform: translate(-.16px,-.25px) scale(.976,1.034) }
+      84% { transform: translateY(.1px) scale(1.012,.985) }
+    }
+    @keyframes mi_content_paste_off_clamp {
+      0%,100% { transform: none }
+      15% { transform: translateY(-.65px) rotate(-4deg) scale(.95,1.04) }
+      29% { transform: translateY(.53px) scale(1.1,.77) }
+      41% { transform: translateY(-.49px) rotate(3deg) scale(.95,1.09) }
+      57% { transform: translate(.36px,1.08px) rotate(-3deg) scale(1.1,.8) }
+      73% { transform: translateY(-.42px) rotate(1.5deg) scale(.97,1.06) }
+      87% { transform: translateY(.15px) scale(1.02,.965) }
+    }
+    @keyframes mi_content_paste_off_slash {
+      0%,16% { stroke-dashoffset: 30; transform: translate(-.35px,-.35px) }
+      53% { stroke-dashoffset: 0; transform: translate(.43px,.43px) }
+      71% { transform: translate(-.21px,-.21px) }
+      86% { transform: translate(.07px,.07px) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_content_paste_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="start slash" stroke="black" stroke-width="4.05">
+        <g class="replay">
+          <path d="M2.8 3.35 21.05 21.6"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_content_paste_off_gap)">
+    <g class="start board">
+      <g class="replay">
+        <rect x="3.5" y="4.55" width="17" height="17.85" rx="3.6" fill="#977BFC"/>
+        <rect x="5.6" y="6.65" width="12.8" height="13.65" rx="1.72" fill="white"/>
+      </g>
+    </g>
+    <g class="start clamp">
+      <g class="replay">
+        <path fill="#7025ED" d="M9.42 3.75C9.74 2.42 10.67 1.6 12 1.6S14.26 2.42 14.58 3.75H15.3C16.44 3.75 17.15 4.49 17.15 5.6V5.95C17.15 7.04 16.44 7.75 15.3 7.75H8.7C7.56 7.75 6.85 7.04 6.85 5.95V5.6C6.85 4.49 7.56 3.75 8.7 3.75Z"/>
+        <circle cx="12" cy="3.95" r="1" fill="white"/>
+      </g>
+    </g>
+  </g>
+  <g class="start slash" stroke="#7025ED" stroke-width="2.32">
+    <g class="replay">
+      <path d="M2.8 3.35 21.05 21.6"/>
+    </g>
+  </g>
+</svg>
