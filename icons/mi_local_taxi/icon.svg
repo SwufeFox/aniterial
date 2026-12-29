@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_taxi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_local_taxi_car, .mi_local_taxi_car > g { transform-origin: 12px 12px }
+    .mi_local_taxi_cab, .mi_local_taxi_cab > g { transform-origin: 12px 19.5px }
+    .mi_local_taxi_light, .mi_local_taxi_light > g { transform-origin: 12px 4.6px }
+    .mi_local_taxi_lamps, .mi_local_taxi_lamps > g { transform-origin: 12px 15.55px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_local_taxi_car > g, svg.mi_local_taxi:hover .mi_local_taxi_car {
+        animation: mi_local_taxi_arrive .8s ease-in-out;
+      }
+      .mi_local_taxi_cab > g, svg.mi_local_taxi:hover .mi_local_taxi_cab {
+        animation: mi_local_taxi_brake .8s ease-in-out;
+      }
+      .mi_local_taxi_light > g, svg.mi_local_taxi:hover .mi_local_taxi_light {
+        animation: mi_local_taxi_spring .8s ease-in-out;
+      }
+      .mi_local_taxi_lamps > g, svg.mi_local_taxi:hover .mi_local_taxi_lamps {
+        animation: mi_local_taxi_flash .8s ease-in-out;
+      }
+    }
+    @keyframes mi_local_taxi_arrive {
+      0% { transform: translate(-4px,-2.8px) rotate(-5deg) scale(.59); animation-timing-function: cubic-bezier(.35,.06,.45,1) }
+      43% { transform: translate(.23px,.36px) rotate(1.2deg) scale(1.018) }
+      66% { transform: translate(-.08px,0) rotate(-.45deg) }
+      84%,100% { transform: none }
+    }
+    @keyframes mi_local_taxi_brake {
+      0%,100% { transform: none }
+      13% { transform: translateY(.38px) scale(1.01,.96) }
+      27% { transform: translateY(-.23px) scale(.99,1.025) }
+      45% { transform: translateY(.8px) scale(1.037,.89) }
+      60% { transform: translateY(-.16px) scale(.986,1.017) }
+      74% { transform: translateY(.18px) scale(1.009,.982) }
+      89% { transform: translateY(-.04px) scale(.997,1.004) }
+    }
+    @keyframes mi_local_taxi_spring {
+      0%,39%,100% { transform: none }
+      52% { transform: scale(1.12,.54) }
+      67% { transform: scale(.9,1.39) }
+      79% { transform: scale(1.05,.84) }
+      90% { transform: scale(.98,1.06) }
+    }
+    @keyframes mi_local_taxi_flash {
+      0%,39%,79%,100% { transform: none }
+      47% { transform: scaleY(.58) }
+      59% { transform: scaleY(1.17) }
+    }
+  </style>
+  <g class="mi_local_taxi_car" fill="#007D68">
+    <g>
+      <path d="M3.9 17h3.8v3.2c0 1.13-.74 1.85-1.87 1.85h-.06c-1.13 0-1.87-.72-1.87-1.85Zm12.4 0h3.8v3.2c0 1.13-.74 1.85-1.87 1.85h-.06c-1.13 0-1.87-.72-1.87-1.85Z"/>
+      <g class="mi_local_taxi_cab">
+        <g>
+          <g class="mi_local_taxi_light">
+            <g>
+              <path d="M8.55 5.7l.1-2.08C8.7 2.57 9.31 2 10.36 2h3.28c1.05 0 1.66.57 1.71 1.62l.1 2.08Z"/>
+            </g>
+          </g>
+          <path fill="#22CA91" d="M7.84 4.6h8.32c1.44 0 2.39.66 2.89 2.02l1.65 4.47c.14.38.29.69.54 1.03.7.96.96 1.94.96 3.22v1.08c0 1.99-1.13 3.13-3.09 3.13H4.89c-1.96 0-3.09-1.14-3.09-3.13v-1.08c0-1.28.26-2.26.96-3.22.25-.34.4-.65.54-1.03l1.65-4.47C5.45 5.26 6.4 4.6 7.84 4.6Z"/>
+          <path fill="#FFF" d="M8.23 6.35h7.54c.83 0 1.31.35 1.6 1.13l1.12 3.08c.23.64-.08 1.09-.77 1.09H6.28c-.69 0-1-.45-.77-1.09l1.12-3.08c.29-.78.77-1.13 1.6-1.13Z"/>
+          <g class="mi_local_taxi_lamps" fill="#FFF">
+            <g>
+              <circle cx="6.05" cy="15.55" r="1.72"/>
+              <circle cx="17.95" cy="15.55" r="1.72"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
