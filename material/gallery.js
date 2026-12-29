@@ -653,5 +653,6 @@ const gallery = {
   "mi_keyboard_double_arrow_down": [1, "keyboard_double_arrow_down"],
   "mi_keyboard_double_arrow_up": [1, "keyboard_double_arrow_up"],
   "mi_keyboard_capslock": [1, "keyboard_capslock"],
-  "mi_keyboard_command": [1, "keyboard_command"]
+  "mi_keyboard_command": [1, "keyboard_command"],
+  "mi_keyboard_command_key": [1, "keyboard_command_key"]
 }

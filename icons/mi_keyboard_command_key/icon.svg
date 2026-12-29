@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_command_key" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_keyboard_command_key .key {
+        transform-origin: 12px 12px;
+        animation: mi_keyboard_command_key-press .8s ease-in-out;
+      }
+      .mi_keyboard_command_key .loop {
+        transform-origin: 8.7px 8.7px;
+        animation: mi_keyboard_command_key-lead .8s ease-in-out;
+      }
+      .mi_keyboard_command_key .echo { animation-name: mi_keyboard_command_key-follow }
+      svg.mi_keyboard_command_key:hover .key { animation-name: mi_keyboard_command_key-tap }
+      svg.mi_keyboard_command_key:hover .loop { animation-name: mi_keyboard_command_key-follow }
+      svg.mi_keyboard_command_key:hover .echo { animation-name: mi_keyboard_command_key-lead }
+    }
+    @keyframes mi_keyboard_command_key-press {
+      0%, 100% { transform: none }
+      26% { transform: translateY(.82px) scale(.935,.81) }
+      47% { transform: translateY(-.1px) scale(1.01,1.033) }
+      65% { transform: translateY(.15px) scale(1.012,.966) }
+      82% { transform: translateY(-.04px) scale(.998,1.01) }
+    }
+    @keyframes mi_keyboard_command_key-tap {
+      0%, 100% { transform: none }
+      26% { transform: translateY(.82px) scale(.935,.81) }
+      47% { transform: translateY(-.1px) scale(1.01,1.033) }
+      65% { transform: translateY(.15px) scale(1.012,.966) }
+      82% { transform: translateY(-.04px) scale(.998,1.01) }
+    }
+    @keyframes mi_keyboard_command_key-lead {
+      0%, 100% { transform: none; stroke-width: 2.6 }
+      21% { transform: scale(.8); stroke-width: 3.25 }
+      42% { transform: scale(1.08); stroke-width: 2.41 }
+      61% { transform: scale(.955); stroke-width: 2.72 }
+      78% { transform: scale(1.015); stroke-width: 2.56 }
+    }
+    @keyframes mi_keyboard_command_key-follow {
+      0%, 11%, 100% { transform: none; stroke-width: 2.6 }
+      33% { transform: scale(.8); stroke-width: 3.25 }
+      54% { transform: scale(1.08); stroke-width: 2.41 }
+      72% { transform: scale(.955); stroke-width: 2.72 }
+      87% { transform: scale(1.015); stroke-width: 2.56 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="key" fill="none" stroke="#22CA91" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M8.7 8.7H15.3V15.3H8.7Z"/>
+    <g class="loop">
+      <path d="M8.7 8.7H5.8A2.9 2.9 0 1 1 8.7 5.8Z"/>
+    </g>
+    <g transform="rotate(90 12 12)">
+      <g class="loop echo">
+        <path d="M8.7 8.7H5.8A2.9 2.9 0 1 1 8.7 5.8Z"/>
+      </g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="loop">
+        <path d="M8.7 8.7H5.8A2.9 2.9 0 1 1 8.7 5.8Z"/>
+      </g>
+    </g>
+    <g transform="rotate(270 12 12)">
+      <g class="loop echo">
+        <path d="M8.7 8.7H5.8A2.9 2.9 0 1 1 8.7 5.8Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
