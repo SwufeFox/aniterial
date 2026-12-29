@@ -914,5 +914,6 @@ const gallery = {
   "mi_repeat_on": [4, "repeat_on"],
   "mi_repeat_one": [4, "repeat_one"],
   "mi_repeat_one_on": [4, "repeat_one_on"],
-  "mi_shuffle": [4, "shuffle"]
+  "mi_shuffle": [4, "shuffle"],
+  "mi_shuffle_on": [4, "shuffle_on"]
 }

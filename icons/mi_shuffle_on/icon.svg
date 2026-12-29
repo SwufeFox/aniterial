@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_shuffle_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_shuffle_on .tile { --motion:mi_shuffle_on_press; transform-origin:12px 12px }
+    .mi_shuffle_on .rise { --motion:mi_shuffle_on_rise; transform-origin:11.45px 12px }
+    .mi_shuffle_on .fall { --motion:mi_shuffle_on_fall; transform-origin:11.45px 12px }
+    .mi_shuffle_on .upper { --motion:mi_shuffle_on_upper; transform-origin:16.6px 6.85px }
+    .mi_shuffle_on .lower { --motion:mi_shuffle_on_lower; transform-origin:16.6px 17.15px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_shuffle_on .start, svg.mi_shuffle_on:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.37,0,.22,1)
+      }
+    }
+    @keyframes mi_shuffle_on_press {
+      0%,100% { transform:scale(1) }
+      18% { transform:scale(1.035,.89) }
+      42% { transform:scale(.94,1.038) }
+      62% { transform:scale(1.028,.956) }
+      81% { transform:scale(.99,1.012) }
+    }
+    @keyframes mi_shuffle_on_rise {
+      0%,100% { transform:translate(0,0) rotate(0) scale(1) }
+      20% { transform:translate(-.45px,3.5px) rotate(45deg) scale(.79) }
+      46% { transform:translate(.35px,-.45px) rotate(-4deg) scale(1.015) }
+      65% { transform:translate(-.16px,.18px) rotate(2deg) scale(.975) }
+      81% { transform:translate(.08px,-.06px) rotate(-.6deg) scale(1.006) }
+    }
+    @keyframes mi_shuffle_on_fall {
+      0%,6%,100% { transform:translate(0,0) rotate(0) scale(1) }
+      26% { transform:translate(-.45px,-3.5px) rotate(-45deg) scale(.79) }
+      56% { transform:translate(.35px,.45px) rotate(4deg) scale(1.015) }
+      74% { transform:translate(-.16px,-.18px) rotate(-2deg) scale(.975) }
+      88% { transform:translate(.08px,.06px) rotate(.6deg) scale(1.006) }
+    }
+    @keyframes mi_shuffle_on_upper {
+      0%,100% { transform:scale(1) }
+      28% { transform:scale(.77) }
+      52% { transform:scale(1.22) }
+      68% { transform:scale(.92) }
+      84% { transform:scale(1.035) }
+    }
+    @keyframes mi_shuffle_on_lower {
+      0%,8%,100% { transform:scale(1) }
+      35% { transform:scale(.77) }
+      62% { transform:scale(1.22) }
+      78% { transform:scale(.92) }
+      90% { transform:scale(1.035) }
+    }
+  </style>
+  <g class="tile start">
+    <g class="tile replay">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="3.25" fill="#22CA91"/>
+      <g fill="#fff" stroke-linecap="round">
+        <g class="fall start">
+          <g class="fall replay">
+            <path d="M5.4 5.95 17.45 18" stroke="#fff" stroke-width="2.4"/>
+            <g class="lower start">
+              <g class="lower replay">
+                <path d="M14.98 19.95H18.43Q19.4 19.95 19.4 18.98V15.53C19.4 14.78 18.58 14.44 18.03 14.99L14.44 18.58C13.89 19.13 14.23 19.95 14.98 19.95Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="rise start">
+          <g class="rise replay">
+            <path d="M5.4 18.05 17.45 6" stroke="#22CA91" stroke-width="5.5"/>
+            <path d="M5.4 18.05 17.45 6" stroke="#fff" stroke-width="2.4"/>
+            <g class="upper start">
+              <g class="upper replay">
+                <path d="M14.98 4.05H18.43Q19.4 4.05 19.4 5.02V8.47C19.4 9.22 18.58 9.56 18.03 9.01L14.44 5.42C13.89 4.87 14.23 4.05 14.98 4.05Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
