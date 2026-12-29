@@ -1788,5 +1788,6 @@ const gallery = {
   "mi_goat": [7, "goat"],
   "mi_pest_control": [7, "pest_control"],
   "mi_pest_control_rodent": [7, "pest_control_rodent"],
-  "mi_cruelty_free": [7, "cruelty_free"]
+  "mi_cruelty_free": [7, "cruelty_free"],
+  "mi_fluorescent": [7, "fluorescent", "flourescent"]
 }

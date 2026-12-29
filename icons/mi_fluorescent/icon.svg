@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fluorescent" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_fluorescent_tube, svg.mi_fluorescent:hover .mi_fluorescent_tube > g {
+        transform-origin: 12px 12px;
+        animation: mi_fluorescent_light 800ms ease-in-out;
+      }
+      .mi_fluorescent_glint, svg.mi_fluorescent:hover .mi_fluorescent_glint > g {
+        transform-origin: 5.65px 10.45px;
+        animation: mi_fluorescent_shine 800ms ease-in-out;
+      }
+      .mi_fluorescent_rays, svg.mi_fluorescent:hover .mi_fluorescent_rays > g {
+        transform-origin: 12px 12px;
+        animation: mi_fluorescent_beam calc(800ms - var(--rise)) ease-in-out var(--rise) backwards;
+      }
+    }
+    @keyframes mi_fluorescent_light {
+      0% { transform: scale(.91,.86); fill: #FF982C }
+      14% { transform: scale(1.02,.72); fill: #FFAA31 }
+      33% { transform: scale(1.065,1.16); fill: #FFC544 }
+      51% { transform: scale(.98,.92) }
+      69% { transform: scale(1.01,1.04) }
+      89%,100% { transform: scale(1) }
+    }
+    @keyframes mi_fluorescent_shine {
+      0%,14% { opacity: 0; transform: scale(.1,.6) }
+      37% { opacity: 1; transform: scale(1.85,1.1) }
+      61% { transform: scale(.84,.96) }
+      78% { transform: scale(1.08,1) }
+      100% { opacity: 1; transform: scale(1) }
+    }
+    @keyframes mi_fluorescent_beam {
+      0% { opacity: 0; transform: scale(.44) }
+      24% { opacity: 1 }
+      41% { transform: scale(1.12,1.05) }
+      62% { transform: scale(.94,.92) }
+      81% { transform: scale(1.025,1.018) }
+      100% { opacity: 1; transform: scale(1) }
+    }
+  </style>
+  <g fill="none" stroke="#FF982C" stroke-width="2" stroke-linecap="round">
+    <g class="mi_fluorescent_rays" style="--rise:140ms">
+      <g><path d="M12 2.7v1.9 M12 19.4v1.9"/></g>
+    </g>
+    <g class="mi_fluorescent_rays" style="--rise:205ms">
+      <g><path d="M5.15 4.2l1.35 1.35 M5.15 19.8l1.35-1.35"/></g>
+    </g>
+    <g class="mi_fluorescent_rays" style="--rise:270ms">
+      <g><path d="M18.85 4.2L17.5 5.55 M18.85 19.8L17.5 18.45"/></g>
+    </g>
+  </g>
+  <g class="mi_fluorescent_tube" fill="#FFC544">
+    <g>
+      <rect x="2.75" y="9.75" width="18.5" height="5.6" rx="2.45" fill="#FF982C"/>
+      <rect x="2.75" y="8.65" width="18.5" height="5.6" rx="2.45"/>
+      <g class="mi_fluorescent_glint" fill="#FFF">
+        <g><rect x="5" y="9.8" width="4.55" height="1.3" rx=".65"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
