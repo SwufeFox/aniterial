@@ -964,5 +964,6 @@ const gallery = {
   "mi_collections_bookmark": [2, "collections_bookmark"],
   "mi_bookmark": [2, "bookmark"],
   "mi_book_online": [2, "book_online"],
-  "mi_edit_document": [2, "edit_document"]
+  "mi_edit_document": [2, "edit_document"],
+  "mi_edit_attributes": [2, "edit_attributes"]
 }
