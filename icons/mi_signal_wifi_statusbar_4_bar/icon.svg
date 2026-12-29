@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_statusbar_4_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_signal_wifi_statusbar_4_bar .wave { opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_signal_wifi_statusbar_4_bar .fan {
+        transform-origin:12px 20px;
+        animation:mi_signal_wifi_statusbar_4_bar_spring .8s ease-in-out;
+      }
+      svg.mi_signal_wifi_statusbar_4_bar:hover .fan {
+        animation-name:mi_signal_wifi_statusbar_4_bar_rebound;
+      }
+      svg.mi_signal_wifi_statusbar_4_bar .wave {
+        transform-origin:12px 20px;
+        animation:mi_signal_wifi_statusbar_4_bar_pulse .38s ease-in-out var(--lag);
+      }
+      svg.mi_signal_wifi_statusbar_4_bar:hover .wave {
+        animation-name:mi_signal_wifi_statusbar_4_bar_repeat;
+      }
+    }
+    @keyframes mi_signal_wifi_statusbar_4_bar_spring {
+      0%,100% { transform:none }
+      13% { transform:scale(1.045,.83) }
+      30% { transform:scale(.92,1.06) }
+      44% { transform:scale(1.03,.96) }
+      65% { transform:translateY(-.6px) scale(.97,1.1) }
+      80% { transform:scale(1.04,.94) }
+      92% { transform:scale(.99,1.02) }
+    }
+    @keyframes mi_signal_wifi_statusbar_4_bar_rebound {
+      0%,100% { transform:none }
+      13% { transform:scale(1.045,.83) }
+      30% { transform:scale(.92,1.06) }
+      44% { transform:scale(1.03,.96) }
+      65% { transform:translateY(-.6px) scale(.97,1.1) }
+      80% { transform:scale(1.04,.94) }
+      92% { transform:scale(.99,1.02) }
+    }
+    @keyframes mi_signal_wifi_statusbar_4_bar_pulse {
+      0% { transform:scale(.52,.65); opacity:0 }
+      40% { transform:scale(.96,1); opacity:1 }
+      62% { transform:scale(1.04,1.06); opacity:.94 }
+      100% { transform:scale(1.06,1.15); opacity:0 }
+    }
+    @keyframes mi_signal_wifi_statusbar_4_bar_repeat {
+      0% { transform:scale(.52,.65); opacity:0 }
+      40% { transform:scale(.96,1); opacity:1 }
+      62% { transform:scale(1.04,1.06); opacity:.94 }
+      100% { transform:scale(1.06,1.15); opacity:0 }
+    }
+  </style>
+  <g class="fan">
+      <path fill="#FF4769" d="M12 4C15.94 4 19.46 5.36 22.12 7.68C22.94 8.4 22.98 9.69 22.2 10.45L13.36 19.44C12.62 20.2 11.38 20.2 10.64 19.44L1.8 10.45C1.02 9.69 1.06 8.4 1.88 7.68C4.54 5.36 8.06 4 12 4Z"/>
+      <g class="wave" style="--lag:0s" fill="#DC164A">
+        <path d="M9.99 16.5Q12 15.19 14.01 16.5C14.46 16.79 14.49 17.32 14.12 17.69L13.07 18.76C12.48 19.36 11.52 19.36 10.93 18.76L9.88 17.69C9.51 17.32 9.54 16.79 9.99 16.5Z"/>
+      </g>
+      <g fill="none" stroke="#DC164A" stroke-linecap="round">
+        <g class="wave" style="--lag:.14s">
+          <path stroke-width="2.4" d="M8.63 14.1Q12 12 15.37 14.1"/>
+        </g>
+        <g class="wave" style="--lag:.28s">
+          <path stroke-width="2.65" d="M6 11.6Q12 7.1 18 11.6"/>
+        </g>
+        <g class="wave" style="--lag:.42s">
+          <path stroke-width="2.95" d="M3.32 8.94Q12 2.34 20.68 8.94"/>
+        </g>
+      </g>
+  </g>
+</svg>
