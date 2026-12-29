@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sd_card_alert" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_sd_card_alert .card { transform-origin:12px 12px; --motion:mi_sd_card_alert_shake }
+    .mi_sd_card_alert .stem { transform-origin:12px 13.5px; --motion:mi_sd_card_alert_jump }
+    .mi_sd_card_alert .dot { transform-origin:12px 16.45px; --motion:mi_sd_card_alert_skip }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_sd_card_alert .intro, svg.mi_sd_card_alert:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.37,0,.28,1)
+      }
+      svg.mi_sd_card_alert:hover .intro { transform:none !important }
+    }
+    @keyframes mi_sd_card_alert_shake {
+      0%,100% { transform:none }
+      13% { transform:translateY(.72px) scale(1.06,.92) }
+      25% { transform:translate(-1px,-.35px) rotate(-5deg) scale(.97,1.02) }
+      37% { transform:translateX(.95px) rotate(5deg) }
+      49% { transform:translateX(-.68px) rotate(-3.5deg) }
+      60% { transform:translate(.34px,.5px) rotate(1.8deg) scale(1.04,.95) }
+      75% { transform:translate(-.1px,-.2px) rotate(-.6deg) scale(.99,1.02) }
+      88% { transform:translateY(.1px) scale(1.01,.99) }
+    }
+    @keyframes mi_sd_card_alert_jump {
+      0%,100% { transform:none }
+      13% { transform:translateY(.68px) scale(1.16,.73) }
+      29% { transform:translateY(-1.7px) scale(.9,1.1) }
+      43% { transform:translateY(-1.25px) scale(1.02,.98) }
+      58% { transform:translateY(.64px) scale(1.13,.8) }
+      73% { transform:translateY(-.74px) scale(.95,1.07) }
+      86% { transform:translateY(.22px) scale(1.03,.96) }
+    }
+    @keyframes mi_sd_card_alert_skip {
+      0%,100% { transform:none }
+      17% { transform:translateY(.7px) scale(1.2,.76) }
+      39% { transform:translateY(-1.2px) scale(.93,1.09) }
+      63% { transform:translateY(.95px) scale(1.22,.73) }
+      79% { transform:translateY(-.45px) scale(.95,1.07) }
+      92% { transform:translateY(.12px) scale(1.05,.94) }
+    }
+  </style>
+  <g class="card intro">
+    <g class="card replay">
+      <path fill="#7134EB" d="M4 18.5H20V19.3C20 21 18.92 22 17.3 22H6.7C5.08 22 4 21 4 19.3Z"/>
+      <path fill="#977AFF" d="M10.75 2H17.5A2.5 2.5 0 0 1 20 4.5V18.45A2.5 2.5 0 0 1 17.5 20.95H6.5A2.5 2.5 0 0 1 4 18.45V8.75Q4 7.75 4.71 7.04L9.04 2.71Q9.75 2 10.75 2Z"/>
+      <g class="stem intro" fill="#fff">
+        <g class="stem replay">
+          <rect x="10.6" y="5.7" width="2.8" height="7.8" rx="1.4"/>
+        </g>
+      </g>
+      <g class="dot intro" fill="#fff">
+        <g class="dot replay">
+          <rect x="10.65" y="15.1" width="2.7" height="2.7" rx=".42"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
