@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 24 24" class="mi_sports_basketball">
+  <style>
+    @keyframes mi_sports_basketball_dribble {
+      0%, 100% { transform: translateY(0) scale(1) }
+      10% { transform: translateY(-1.55px) scale(.96,.92); animation-timing-function: ease-in }
+      21% { transform: translateY(.9px) scale(.88,1) }
+      27% { transform: translateY(3.55px) scale(1.09,.74) }
+      35% { transform: translateY(.1px) scale(.89,1.065); animation-timing-function: ease-out }
+      51% { transform: translateY(-2.85px) scale(.84,.815); animation-timing-function: ease-in }
+      64% { transform: translateY(.8px) scale(.93,1.005) }
+      69% { transform: translateY(2.08px) scale(1.054,.885) }
+      77% { transform: translateY(-.48px) scale(.97,1.025) }
+      86% { transform: translateY(.18px) scale(1.015,.983) }
+      93% { transform: translateY(0) scale(1) }
+    }
+    @keyframes mi_sports_basketball_spin {
+      0% { transform: rotate(0) }
+      10% { transform: rotate(-10deg); animation-timing-function: ease-in }
+      29% { transform: rotate(48deg); animation-timing-function: ease-out }
+      76% { transform: rotate(192deg) }
+      90% { transform: rotate(177deg) }
+      100% { transform: rotate(180deg) }
+    }
+    @keyframes mi_sports_basketball_follow {
+      0%, 100% { transform: rotate(0) }
+      11% { transform: rotate(2deg) }
+      32% { transform: rotate(-3.5deg) }
+      52% { transform: rotate(-2deg) }
+      79% { transform: rotate(2.5deg) }
+      92% { transform: rotate(-1deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sports_basketball g { transform-origin: 12px 12px }
+      .mi_sports_basketball_drop, svg.mi_sports_basketball:hover .mi_sports_basketball_rebound {
+        animation: mi_sports_basketball_dribble .8s linear
+      }
+      .mi_sports_basketball_turn, svg.mi_sports_basketball:hover .mi_sports_basketball_roll {
+        animation: mi_sports_basketball_spin .8s ease-in-out
+      }
+      .mi_sports_basketball_sides, svg.mi_sports_basketball:hover .mi_sports_basketball_edges {
+        animation: mi_sports_basketball_follow .8s ease-in-out
+      }
+      svg.mi_sports_basketball:hover .mi_sports_basketball_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="mi_sports_basketball_inner" d="M10.66 1.79Q11.15 1.73 11.15 2.23V10.68Q11.15 11.15 10.68 11.15H9.06Q8.65 11.15 8.58 10.73C8.19 8.21 6.88 6.16 5.06 4.96Q4.64 4.66 5.03 4.36A10.3 10.3 0 0 1 10.66 1.79Z"/>
+    <path id="mi_sports_basketball_outer" d="M1.79 10.66Q1.73 11.15 2.23 11.15H6.43Q6.94 11.15 6.85 10.65C6.52 8.9 5.54 7.36 4.03 6.37Q3.65 6.12 3.4 6.5A10.3 10.3 0 0 0 1.79 10.66Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_sports_basketball_rebound">
+    <g class="mi_sports_basketball_drop mi_sports_basketball_auto">
+      <g class="mi_sports_basketball_roll">
+        <g class="mi_sports_basketball_turn mi_sports_basketball_auto" fill="#FFC544">
+          <use xlink:href="#mi_sports_basketball_inner"/>
+          <use xlink:href="#mi_sports_basketball_inner" transform="translate(24 0) scale(-1 1)"/>
+          <use xlink:href="#mi_sports_basketball_inner" transform="translate(0 24) scale(1 -1)"/>
+          <use xlink:href="#mi_sports_basketball_inner" transform="rotate(180 12 12)"/>
+          <g class="mi_sports_basketball_edges">
+            <g class="mi_sports_basketball_sides mi_sports_basketball_auto" fill="#FF982C">
+              <use xlink:href="#mi_sports_basketball_outer"/>
+              <use xlink:href="#mi_sports_basketball_outer" transform="translate(24 0) scale(-1 1)"/>
+              <use xlink:href="#mi_sports_basketball_outer" transform="translate(0 24) scale(1 -1)"/>
+              <use xlink:href="#mi_sports_basketball_outer" transform="rotate(180 12 12)"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
