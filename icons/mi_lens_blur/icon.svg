@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_lens_blur" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_lens_blur_core { --time: 520ms; --lag: 0ms; --spread: 1.16; --size: 1.02 }
+    .mi_lens_blur_middle { --time: 560ms; --lag: 120ms; --spread: 1.1; --size: 1.32 }
+    .mi_lens_blur_outer { --time: 560ms; --lag: 240ms; --spread: 1.07; --size: 1.72 }
+    .mi_lens_blur > g {
+      transform-origin: 12px 12px;
+      --peak: var(--spread);
+      --squash: scale(.96,.9);
+    }
+    .mi_lens_blur circle {
+      transform-box: fill-box;
+      transform-origin: center;
+      --peak: var(--size);
+      --squash: scale(.84,.68);
+    }
+    @keyframes mi_lens_blur_focus {
+      0%,100% { transform: scale(1) }
+      15% { transform: var(--squash) }
+      39% { transform: scale(var(--peak)); fill: #6938F5 }
+      66% { transform: scale(.94,.97) }
+      83% { transform: scale(1.025,1.015) }
+    }
+    @keyframes mi_lens_blur_replay {
+      0%,100% { transform: scale(1) }
+      15% { transform: var(--squash) }
+      39% { transform: scale(var(--peak)); fill: #6938F5 }
+      66% { transform: scale(.94,.97) }
+      83% { transform: scale(1.025,1.015) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_lens_blur > g, svg.mi_lens_blur circle {
+        animation: mi_lens_blur_focus var(--time) ease-in-out var(--lag);
+      }
+      svg.mi_lens_blur:hover > g, svg.mi_lens_blur:hover circle {
+        animation-name: mi_lens_blur_replay;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_lens_blur_core" fill="#6938F5">
+    <circle cx="10" cy="10" r="1.55"/>
+    <circle cx="14" cy="10" r="1.55"/>
+    <circle cx="10" cy="14" r="1.55"/>
+    <circle cx="14" cy="14" r="1.55"/>
+  </g>
+  <g class="mi_lens_blur_middle" fill="#977AFF">
+    <circle cx="6" cy="6" r="1.05"/>
+    <circle cx="10" cy="6" r="1.05"/>
+    <circle cx="14" cy="6" r="1.05"/>
+    <circle cx="18" cy="6" r="1.05"/>
+    <circle cx="6" cy="10" r="1.05"/>
+    <circle cx="18" cy="10" r="1.05"/>
+    <circle cx="6" cy="14" r="1.05"/>
+    <circle cx="18" cy="14" r="1.05"/>
+    <circle cx="6" cy="18" r="1.05"/>
+    <circle cx="10" cy="18" r="1.05"/>
+    <circle cx="14" cy="18" r="1.05"/>
+    <circle cx="18" cy="18" r="1.05"/>
+  </g>
+  <g class="mi_lens_blur_outer" fill="#977AFF">
+    <circle cx="10" cy="2.5" r=".62"/>
+    <circle cx="14" cy="2.5" r=".62"/>
+    <circle cx="2.5" cy="10" r=".62"/>
+    <circle cx="21.5" cy="10" r=".62"/>
+    <circle cx="2.5" cy="14" r=".62"/>
+    <circle cx="21.5" cy="14" r=".62"/>
+    <circle cx="10" cy="21.5" r=".62"/>
+    <circle cx="14" cy="21.5" r=".62"/>
+  </g>
+</svg>
