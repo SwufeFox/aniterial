@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_battery_charging_90">
+  <style>
+    .mi_battery_charging_90 .cell { --motion: mi_battery_charging_90_cell; transform-origin: 12px 22px }
+    .mi_battery_charging_90 .level { --motion: mi_battery_charging_90_level; transform-origin: 12px 3px }
+    .mi_battery_charging_90 .bolt { --motion: mi_battery_charging_90_bolt; transform-origin: 12px 13px }
+    .mi_battery_charging_90 .cap { --motion: mi_battery_charging_90_cap; transform-origin: 12px 4px }
+    .mi_battery_charging_90 .replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_battery_charging_90 .start, svg.mi_battery_charging_90:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.34,0,.22,1)
+      }
+      svg.mi_battery_charging_90:hover .start { transform: none !important }
+    }
+    @keyframes mi_battery_charging_90_cell {
+      0%,100% { transform: none }
+      13% { transform: scale(1.09,.92) }
+      36% { transform: scale(.946,1.043) }
+      52% { transform: scale(1.05,.966) }
+      70% { transform: scale(.979,1.012) }
+      85% { transform: scale(1.008,.996) }
+    }
+    @keyframes mi_battery_charging_90_level {
+      0% { transform: translate(3px,11px) }
+      13% { transform: translate(1px,13px) rotate(5deg) }
+      49% { transform: translate(-3px,0) rotate(-4deg) }
+      60% { transform: translate(-1px,2px) }
+      76%,100% { transform: none }
+    }
+    @keyframes mi_battery_charging_90_bolt {
+      0%,100% { transform: none }
+      11% { transform: translateY(.65px) scale(.82,.79) }
+      30% { transform: translateY(-.52px) scale(1.16,1.14) rotate(4deg) }
+      44% { transform: scale(.92,.9) rotate(-3deg) }
+      60% { transform: translateY(-.23px) scale(1.09,1.08) }
+      77% { transform: scale(.975) }
+    }
+    @keyframes mi_battery_charging_90_cap {
+      0%,36%,100% { transform: none }
+      47% { transform: scale(1.16,.7) }
+      60% { transform: translateY(-.95px) scale(.95,1.05) }
+      74% { transform: scale(1.12,.83) }
+      86% { transform: translateY(-.24px) scale(.97,1.04) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_charging_90_body">
+      <rect x="6.5" y="4" width="11" height="18" rx="2"/>
+    </clipPath>
+  </defs>
+  <g class="cell start">
+    <g class="replay">
+      <g class="cap start">
+        <g class="replay">
+          <path fill="#FFDA86" d="M10 4.25V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.25Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_battery_charging_90_body)">
+        <rect x="5" y="3" width="14" height="20" fill="#FF9D14"/>
+        <g class="level start">
+          <g class="replay">
+            <path fill="#FFDA86" d="M-3-15H27V2.5Q24 3.7 21 2.5T15 2.5T9 2.5T3 2.5T-3 2.5Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="bolt start">
+        <g class="replay">
+          <path d="M13.01 7.42C13.56 6.65 14.43 6.99 14.18 8L13.23 11.56H14.45C15.27 11.56 15.49 12.22 15.04 12.88L10.99 18.58C10.44 19.35 9.57 19.01 9.82 18L10.77 14.44H9.55C8.73 14.44 8.51 13.78 8.96 13.12Z" fill="#FFF" stroke="#C57200" stroke-width=".62" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
