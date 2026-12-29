@@ -921,5 +921,6 @@ const gallery = {
   "mi_rotate_left": [1, "rotate_left"],
   "mi_rotate_right": [1, "rotate_right"],
   "mi_360": [1, "360"],
-  "mi_sort": [1, "sort"]
+  "mi_sort": [1, "sort"],
+  "mi_sort_by_alpha": [1, "sort_by_alpha"]
 }
