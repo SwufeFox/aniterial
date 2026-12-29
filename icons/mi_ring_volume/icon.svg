@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_ring_volume" fill="#FF4769" role="img" aria-label="Ring volume">
+  <style>
+    svg.mi_ring_volume .rv-load,
+    svg.mi_ring_volume .rv-replay {
+      transform-box: view-box;
+      transform-origin: var(--rv-pivot, 0px 0px);
+    }
+    svg.mi_ring_volume .rv-load,
+    svg.mi_ring_volume:hover .rv-replay {
+      animation: var(--rv-motion) .8s cubic-bezier(.38,0,.52,1) var(--rv-offset, 0s) 1;
+    }
+    svg.mi_ring_volume:hover .rv-load { transform: none !important }
+    svg.mi_ring_volume .rv-rays { --rv-motion: mi_ring_volume-pulse }
+    svg.mi_ring_volume .rv-phone {
+      --rv-motion: mi_ring_volume-rattle;
+      --rv-pivot: 12px 15.75px;
+    }
+    svg.mi_ring_volume .rv-pad {
+      --rv-motion: mi_ring_volume-flex;
+      --rv-pivot: 5.3px 14.75px;
+    }
+    @keyframes mi_ring_volume-rattle {
+      0%,100% { transform: none }
+      7%  { transform: translateY(.42px) scale(1.04,.89) }
+      15% { transform: translateY(-.83px) rotate(-8deg) scale(.96,1.07) }
+      23% { transform: translateY(-.59px) rotate(7deg) scale(1,.98) }
+      31% { transform: translateY(-.46px) rotate(-5.6deg) scale(.98,1.04) }
+      39% { transform: translateY(-.17px) rotate(3.6deg) }
+      46% { transform: translateY(.35px) scale(1.035,.91) }
+      54% { transform: translateY(-.73px) rotate(6.8deg) scale(.97,1.06) }
+      62% { transform: translateY(-.47px) rotate(-5.6deg) scale(1,.99) }
+      70% { transform: translateY(-.29px) rotate(4deg) scale(.99,1.03) }
+      78% { transform: translateY(.12px) rotate(-2.3deg) scale(1.014,.97) }
+      86% { transform: translateY(-.09px) rotate(1.1deg) }
+      93% { transform: rotate(-.5deg) }
+    }
+    @keyframes mi_ring_volume-flex {
+      0%,9%,100% { transform: none }
+      16% { transform: rotate(-3deg) scale(1.04,.93) }
+      24% { transform: rotate(4deg) scale(.965,1.07) }
+      32% { transform: rotate(-2.5deg) scale(1.025,.95) }
+      40% { transform: rotate(2deg) scale(.98,1.04) }
+      49% { transform: scale(1.03,.93) }
+      57% { transform: rotate(3deg) scale(.97,1.06) }
+      66% { transform: rotate(-3deg) scale(1.02,.95) }
+      75% { transform: rotate(2deg) scale(.98,1.035) }
+      84% { transform: rotate(-1deg) scale(1.012,.98) }
+      92% { transform: scale(.996,1.01) }
+    }
+    @keyframes mi_ring_volume-pulse {
+      0%,12%,100% { transform: none }
+      20% { transform: scale(.76,.43) }
+      30% { transform: translateY(-.95px) scale(1.04,1.2) }
+      40% { transform: translateY(-.06px) scale(1.08,.86) }
+      48% { transform: translateY(-.26px) scale(.98,1.05) }
+      57% { transform: scale(.8,.5) }
+      67% { transform: translateY(-.81px) scale(1.06,1.18) }
+      77% { transform: scale(1.04,.88) }
+      86% { transform: translateY(-.15px) scale(.99,1.06) }
+      94% { transform: scale(1.01,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_ring_volume .rv-load,
+      svg.mi_ring_volume:hover .rv-replay { animation: none }
+    }
+  </style>
+  <g class="rv-rays" fill="none" stroke="#FF4769" stroke-width="2.25" stroke-linecap="round">
+    <g transform="translate(7.36 7.84) rotate(-41)" style="--rv-offset:-.096s">
+      <g class="rv-load"><g class="rv-replay"><path d="M0 0V-3.1"/></g></g>
+    </g>
+    <g transform="translate(12 7.04)" style="--rv-offset:-.048s">
+      <g class="rv-load"><g class="rv-replay"><path d="M0 0V-3.1"/></g></g>
+    </g>
+    <g transform="translate(16.64 7.84) rotate(41)">
+      <g class="rv-load"><g class="rv-replay"><path d="M0 0V-3.1"/></g></g>
+    </g>
+  </g>
+  <g class="rv-phone">
+    <g class="rv-load">
+      <g class="rv-replay">
+        <path d="M3.45 15.55C3.45 12.4 7.3 10.46 12 10.46S20.55 12.4 20.55 15.55C20.55 17.54 16.82 17.69 16.4 15.76C16.08 14.32 14.52 13.58 12 13.58S7.92 14.32 7.6 15.76C7.18 17.69 3.45 17.54 3.45 15.55Z"/>
+        <g class="rv-pad" style="--rv-offset:-.056s">
+          <g class="rv-load">
+            <g class="rv-replay">
+              <path d="M2.55 20.12C1.92 19.45 1.58 18.65 1.58 17.68C1.58 15.86 3.03 14.11 4.93 13.93C6.59 13.77 8.5 15.75 8.5 17.63C8.5 18.64 7.7 19.15 6.16 19.77C4.42 20.47 3.31 20.86 2.55 20.12Z"/>
+              <path fill="#CE2052" d="M2.55 20.12C2.07 19.56 3.05 18.8 5.01 18.06C6.91 17.34 8.5 16.96 8.5 17.63C8.5 18.8 7.7 19.36 6.31 19.94C4.44 20.75 3.31 20.93 2.55 20.12Z"/>
+            </g>
+          </g>
+        </g>
+        <g class="rv-pad" transform="translate(24 0) scale(-1 1)">
+          <g class="rv-load">
+            <g class="rv-replay">
+              <path d="M2.55 20.12C1.92 19.45 1.58 18.65 1.58 17.68C1.58 15.86 3.03 14.11 4.93 13.93C6.59 13.77 8.5 15.75 8.5 17.63C8.5 18.64 7.7 19.15 6.16 19.77C4.42 20.47 3.31 20.86 2.55 20.12Z"/>
+              <path fill="#CE2052" d="M2.55 20.12C2.07 19.56 3.05 18.8 5.01 18.06C6.91 17.34 8.5 16.96 8.5 17.63C8.5 18.8 7.7 19.36 6.31 19.94C4.44 20.75 3.31 20.93 2.55 20.12Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

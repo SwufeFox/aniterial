@@ -371,5 +371,6 @@ const gallery = {
   "mi_voice_chat": [3, "voice_chat"],
   "mi_mark_unread_chat_alt": [3, "mark_unread_chat_alt"],
   "mi_voice_over_off": [3, "voice_over_off"],
-  "mi_voicemail": [3, "voicemail"]
+  "mi_voicemail": [3, "voicemail"],
+  "mi_ring_volume": [3, "ring_volume"]
 }
