@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_password" fill="none" stroke="#339CFF" stroke-width="1.65" stroke-linecap="round">
+  <style>
+    .mi_password_key, .mi_password_key > g {
+      transform-origin: var(--mi_password_x) 9.5px;
+    }
+    .mi_password_key > g, svg.mi_password:hover .mi_password_key {
+      animation: mi_password_type 340ms ease-in-out var(--mi_password_delay) backwards;
+    }
+    .mi_password_rule, .mi_password_rule > g {
+      transform-origin: 3px 16.5px;
+    }
+    .mi_password_rule > g, svg.mi_password:hover .mi_password_rule {
+      animation: mi_password_draw 800ms ease-in-out;
+    }
+    @keyframes mi_password_type {
+      0% { transform: translateY(1.6px) rotate(-16deg) scale(var(--mi_password_start,0)); }
+      30% { transform: translateY(-.55px) rotate(5deg) scale(1.04,1.19); }
+      53% { transform: translateY(.25px) rotate(-2deg) scale(1.1,.86); }
+      76% { transform: translateY(-.1px) rotate(1deg) scale(.97,1.045); }
+      100% { transform: none; }
+    }
+    @keyframes mi_password_draw {
+      0%, 50% { stroke-dasharray: 19 22; stroke-dashoffset: 20; transform: scale(1,.65); }
+      83% { stroke-dasharray: 19 22; stroke-dashoffset: 0; transform: scale(1.04,.91); }
+      92% { stroke-dasharray: 19 22; stroke-dashoffset: 0; transform: scale(.985,1.09); }
+      100% { stroke-dasharray: 19 22; stroke-dashoffset: 0; transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_password g { animation: none !important; }
+    }
+  </style>
+  <g class="mi_password_key" style="--mi_password_x:4.7px;--mi_password_delay:0ms;--mi_password_start:.38">
+    <g>
+      <path stroke="#157BE7" d="M3.575 7.55 5.825 11.45"/>
+      <path d="M3.575 11.45 5.825 7.55 M2.45 9.5h4.5"/>
+    </g>
+  </g>
+  <g class="mi_password_key" style="--mi_password_x:12px;--mi_password_delay:135ms">
+    <g>
+      <path stroke="#157BE7" d="M10.875 7.55 13.125 11.45"/>
+      <path d="M10.875 11.45 13.125 7.55 M9.75 9.5h4.5"/>
+    </g>
+  </g>
+  <g class="mi_password_key" style="--mi_password_x:19.3px;--mi_password_delay:270ms">
+    <g>
+      <path stroke="#157BE7" d="M18.175 7.55 20.425 11.45"/>
+      <path d="M18.175 11.45 20.425 7.55 M17.05 9.5h4.5"/>
+    </g>
+  </g>
+  <g class="mi_password_rule" stroke="#157BE7" stroke-width="2.1">
+    <g>
+      <path d="M3 16.5H21"/>
+    </g>
+  </g>
+</svg>
