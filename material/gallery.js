@@ -1159,5 +1159,6 @@ const gallery = {
   "mi_spatial_audio_off": [4, "spatial_audio_off"],
   "mi_noise_control_off": [4, "noise_control_off"],
   "mi_equalizer": [4, "equalizer"],
-  "mi_queue": [4, "queue"]
+  "mi_queue": [4, "queue"],
+  "mi_add_to_queue": [4, "add_to_queue"]
 }
