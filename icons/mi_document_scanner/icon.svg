@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_document_scanner" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_document_scanner .part > g,
+    svg.mi_document_scanner:hover .part {
+      transform-origin: 12px 12px;
+      animation: var(--scan-motion) .8s ease-in-out both;
+    }
+    svg.mi_document_scanner:hover .part > g {
+      animation-duration: 0s;
+      animation-fill-mode: none;
+    }
+    svg.mi_document_scanner:hover .beam > g { opacity: 1 }
+    @keyframes mi_document_scanner_focus {
+      0%,100% { transform: scale(1) }
+      9% { transform: scale(1.065) }
+      19% { transform: scale(.922) }
+      28% { transform: scale(.974) }
+      37%,65% { transform: scale(.96) }
+      77% { transform: scale(1.057) }
+      89% { transform: scale(.984) }
+    }
+    @keyframes mi_document_scanner_paper {
+      0%,100% { transform: none }
+      10% { transform: scale(.96,1.03) }
+      21% { transform: scale(.965,.91) }
+      31%,66% { transform: scale(.97) }
+      73% { transform: translateY(.36px) scale(1.035,.89) }
+      83% { transform: translateY(-.24px) scale(.96,1.055) }
+      93% { transform: scale(1.014,.984) }
+    }
+    @keyframes mi_document_scanner_sweep {
+      0%,13% { opacity: 0; transform: translateY(-6px) scaleX(.12) }
+      22% { opacity: 1; transform: translateY(-6px); animation-timing-function: linear }
+      68% { opacity: 1; transform: translateY(6px) }
+      76%,100% { opacity: 0; transform: translateY(6.3px) scaleX(.12) }
+    }
+    @keyframes mi_document_scanner_first {
+      0%,33% { transform: scaleX(0) }
+      44% { transform: scaleX(1.15) }
+      52% { transform: scaleX(.96) }
+      60%,100% { transform: scaleX(1) }
+    }
+    @keyframes mi_document_scanner_second {
+      0%,45% { transform: scaleX(0) }
+      56% { transform: scaleX(1.15) }
+      64% { transform: scaleX(.96) }
+      72%,100% { transform: scaleX(1) }
+    }
+    @keyframes mi_document_scanner_third {
+      0%,57% { transform: scaleX(0) }
+      68% { transform: scaleX(1.15) }
+      76% { transform: scaleX(.96) }
+      84%,100% { transform: scaleX(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_document_scanner .part > g,
+      svg.mi_document_scanner:hover .part { animation: none }
+      svg.mi_document_scanner .beam { display: none }
+    }
+  </style>
+  <g class="part" style="--scan-motion:mi_document_scanner_focus">
+    <g fill="none" stroke="#075BE6" stroke-width="1.9" stroke-linecap="round">
+      <path d="M6.2 2.45H4.3Q3.2 2.45 3.2 3.55V5.45"/>
+      <path d="M17.8 2.45H19.7Q20.8 2.45 20.8 3.55V5.45"/>
+      <path d="M6.2 21.55H4.3Q3.2 21.55 3.2 20.45V18.55"/>
+      <path d="M17.8 21.55H19.7Q20.8 21.55 20.8 20.45V18.55"/>
+    </g>
+  </g>
+  <g class="part" style="--scan-motion:mi_document_scanner_paper">
+    <g fill="#fff">
+      <rect x="5.25" y="4.25" width="13.5" height="15.5" rx="3.15" fill="#339CFF"/>
+      <g class="part" style="--scan-motion:mi_document_scanner_first">
+        <g><rect x="8.8" y="8.1" width="6.4" height="1.8" rx=".9"/></g>
+      </g>
+      <g class="part" style="--scan-motion:mi_document_scanner_second">
+        <g><rect x="8.8" y="11.1" width="6.4" height="1.8" rx=".9"/></g>
+      </g>
+      <g class="part" style="--scan-motion:mi_document_scanner_third">
+        <g><rect x="8.8" y="14.1" width="6.4" height="1.8" rx=".9"/></g>
+      </g>
+      <g class="part beam" style="--scan-motion:mi_document_scanner_sweep">
+        <g opacity="0"><rect x="3.8" y="11.36" width="16.4" height="1.28" rx=".64" fill="#B0E3FF"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -684,5 +684,6 @@ const gallery = {
   "mi_linked_camera": [4, "linked_camera"],
   "mi_print_disabled": [2, "print_disabled"],
   "mi_local_print_shop": [2, "local_print_shop", "local_printshop"],
-  "mi_scanner": [2, "scanner"]
+  "mi_scanner": [2, "scanner"],
+  "mi_document_scanner": [2, "document_scanner"]
 }
