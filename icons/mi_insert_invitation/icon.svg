@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_insert_invitation" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <title>Insert invitation</title>
+  <style>
+    .mi_insert_invitation_calendar { --mi_insert_invitation_action:mi_insert_invitation_press; transform-origin:12px 13px }
+    .mi_insert_invitation_left { --mi_insert_invitation_action:mi_insert_invitation_leftRing; transform-origin:7px 5.5px }
+    .mi_insert_invitation_right { --mi_insert_invitation_action:mi_insert_invitation_rightRing; transform-origin:17px 5.5px }
+    .mi_insert_invitation_note { --mi_insert_invitation_action:mi_insert_invitation_deliver; transform-origin:15.5px 15.7px }
+    .mi_insert_invitation_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_insert_invitation_play, svg.mi_insert_invitation:hover .mi_insert_invitation_replay {
+        animation:var(--mi_insert_invitation_action) .8s cubic-bezier(.33,0,.25,1)
+      }
+      svg.mi_insert_invitation:hover .mi_insert_invitation_play { animation-delay:-.8s }
+      .mi_insert_invitation_fold { animation:mi_insert_invitation_seal .8s ease-in }
+      svg.mi_insert_invitation:hover .mi_insert_invitation_fold { animation-name:mi_insert_invitation_reseal }
+    }
+    @keyframes mi_insert_invitation_deliver {
+      0% { transform:translate(-11px,.3px) rotate(-16deg) scale(1.13,.81) }
+      23% { transform:translate(-6.4px,-2.2px) rotate(-10deg) scale(1.43,.96) }
+      38% { transform:translate(-.8px,-3px) rotate(9deg) scale(1.28,.93); animation-timing-function:ease-in }
+      49% { transform:translate(.1px,-.23px) rotate(2deg) scale(.94,1.13) }
+      54% { transform:translate(.16px,.7px) scale(1.26,.71) }
+      66% { transform:translate(0,-.52px) scale(.93,1.14) }
+      78% { transform:translate(0,.15px) scale(1.06,.94) }
+      89% { transform:translate(0,-.06px) scale(.99,1.025) }
+      100% { transform:none }
+    }
+    @keyframes mi_insert_invitation_seal {
+      0%,38% { opacity:1 }
+      49%,100% { opacity:0 }
+    }
+    @keyframes mi_insert_invitation_reseal {
+      0%,38% { opacity:1 }
+      49%,100% { opacity:0 }
+    }
+    @keyframes mi_insert_invitation_press {
+      0%,100% { transform:none }
+      24% { transform:rotate(-1.7deg) scale(1.015,.983) }
+      47% { transform:translate(0,-.12px) scale(.98,1.018) }
+      56% { transform:translate(0,.39px) rotate(1.7deg) scale(1.055,.912) }
+      70% { transform:rotate(-.72deg) scale(.98,1.026) }
+      84% { transform:rotate(.32deg) scale(1.012,.99) }
+    }
+    @keyframes mi_insert_invitation_rightRing {
+      0%,48%,100% { transform:none }
+      59% { transform:translate(0,.74px) rotate(11deg) scale(1.06,.84) }
+      73% { transform:translate(0,-.16px) rotate(-7deg) scale(.98,1.07) }
+      86% { transform:rotate(3deg) scale(1,.96) }
+    }
+    @keyframes mi_insert_invitation_leftRing {
+      0%,53%,100% { transform:none }
+      64% { transform:translate(0,.55px) rotate(-9deg) scale(1.04,.89) }
+      79% { transform:translate(0,-.12px) rotate(5deg) scale(.98,1.055) }
+      90% { transform:rotate(-2deg) scale(1,.98) }
+    }
+  </style>
+  <g class="mi_insert_invitation_play mi_insert_invitation_calendar">
+    <g class="mi_insert_invitation_replay">
+      <rect x="2" y="3.8" width="20" height="18.2" rx="4.4"/>
+      <path fill="#fff" d="M5.35 9h13.3q1.05 0 1.05 1.05v7.45a2.2 2.2 0 0 1-2.2 2.2h-11a2.2 2.2 0 0 1-2.2-2.2v-7.45Q4.3 9 5.35 9Z"/>
+      <g class="mi_insert_invitation_play mi_insert_invitation_left">
+        <g class="mi_insert_invitation_replay">
+          <rect fill="#C73C00" x="5.5" y="1.5" width="3" height="5.4" rx="1.5"/>
+          <rect fill="white" x="6.4" y="3.9" width="1.2" height="2.3" rx=".6"/>
+        </g>
+      </g>
+      <g class="mi_insert_invitation_play mi_insert_invitation_right">
+        <g class="mi_insert_invitation_replay">
+          <rect fill="#C73C00" x="15.5" y="1.5" width="3" height="5.4" rx="1.5"/>
+          <rect fill="white" x="16.4" y="3.9" width="1.2" height="2.3" rx=".6"/>
+        </g>
+      </g>
+      <g class="mi_insert_invitation_play mi_insert_invitation_note">
+        <g class="mi_insert_invitation_replay">
+          <path fill="#C73C00" d="M13.1 15.8h4.8v1.1a1.2 1.2 0 0 1-1.2 1.2h-2.4a1.2 1.2 0 0 1-1.2-1.2Z"/>
+          <rect x="13.1" y="13.3" width="4.8" height="4.25" rx="1.2"/>
+          <path class="mi_insert_invitation_fold" opacity="0" fill="none" stroke="#fff" stroke-width=".66" stroke-linecap="round" d="m13.72 14.46 1.44 1.27q.34.3.68 0l1.44-1.27"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
