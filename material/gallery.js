@@ -842,5 +842,6 @@ const gallery = {
   "mi_satellite_alt": [4, "satellite_alt"],
   "mi_online_prediction": [4, "online_prediction"],
   "mi_radar": [4, "radar"],
-  "mi_airplanemode_active": [4, "airplanemode_active", "airplanemode_on"]
+  "mi_airplanemode_active": [4, "airplanemode_active", "airplanemode_on"],
+  "mi_airplanemode_inactive": [4, "airplanemode_inactive", "airplanemode_off"]
 }
