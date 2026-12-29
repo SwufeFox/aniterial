@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_storage" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    .mi_storage .bay, .mi_storage .slide { transform-origin: 12px 0px }
+    .mi_storage .light, .mi_storage .flash { transform-origin: 5px 0px }
+    .mi_storage .top { --drive: mi_storage_top; --led: mi_storage_topLight }
+    .mi_storage .middle { --drive: mi_storage_middle; --led: mi_storage_middleLight }
+    .mi_storage .bottom { --drive: mi_storage_bottom; --led: mi_storage_bottomLight }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_storage .bay, svg.mi_storage:hover .slide { animation: var(--drive) .8s cubic-bezier(.3,0,.25,1) }
+      .mi_storage .light, svg.mi_storage:hover .flash { animation: var(--led) .8s ease-in-out }
+    }
+    @keyframes mi_storage_top {
+      0% { transform: translateX(3.5px) scale(.7,.92) }
+      24% { transform: translateX(-.3px) scale(1.025,.9) }
+      35% { transform: translateX(.36px) scale(.96,1.1) }
+      46% { transform: translateX(-.12px) scale(1.01,.98) }
+      56%,100% { transform: none }
+    }
+    @keyframes mi_storage_middle {
+      0%,16% { transform: translateX(3.5px) scale(.7,.92) }
+      40% { transform: translateX(-.3px) scale(1.025,.9) }
+      51% { transform: translateX(.36px) scale(.96,1.1) }
+      62% { transform: translateX(-.12px) scale(1.01,.98) }
+      72%,100% { transform: none }
+    }
+    @keyframes mi_storage_bottom {
+      0%,32% { transform: translateX(3.5px) scale(.7,.92) }
+      56% { transform: translateX(-.3px) scale(1.025,.9) }
+      67% { transform: translateX(.36px) scale(.96,1.1) }
+      78% { transform: translateX(-.12px) scale(1.01,.98) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_storage_topLight {
+      0%,22% { opacity: .32; transform: translateX(1px) scale(.55) }
+      36% { opacity: 1; transform: translateX(-.2px) scale(1.25) }
+      48% { transform: scale(.88) }
+      58% { transform: scale(1.05) }
+      68%,100% { opacity: 1; transform: none }
+    }
+    @keyframes mi_storage_middleLight {
+      0%,38% { opacity: .32; transform: translateX(1px) scale(.55) }
+      52% { opacity: 1; transform: translateX(-.2px) scale(1.25) }
+      64% { transform: scale(.88) }
+      74% { transform: scale(1.05) }
+      84%,100% { opacity: 1; transform: none }
+    }
+    @keyframes mi_storage_bottomLight {
+      0%,54% { opacity: .32; transform: translateX(1px) scale(.55) }
+      68% { opacity: 1; transform: translateX(-.2px) scale(1.25) }
+      80% { transform: scale(.88) }
+      90% { transform: scale(1.05) }
+      100% { opacity: 1; transform: none }
+    }
+  </style>
+  <g class="top" transform="translate(0 5.5)">
+    <g class="bay"><g class="slide">
+      <path d="M17.5-2.35H4.1a2.35 2.35 0 0 0 0 4.7h13.4Z"/>
+      <path fill="#087BEB" d="M17-2.35h2.9a2.35 2.35 0 0 1 0 4.7H17Z"/>
+      <g class="light"><rect class="flash" x="4" y="-1" width="2" height="2" rx=".2" fill="#FFF"/></g>
+    </g></g>
+  </g>
+  <g class="middle" transform="translate(0 12)">
+    <g class="bay"><g class="slide">
+      <path d="M17.5-2.35H4.1a2.35 2.35 0 0 0 0 4.7h13.4Z"/>
+      <path fill="#087BEB" d="M17-2.35h2.9a2.35 2.35 0 0 1 0 4.7H17Z"/>
+      <g class="light"><rect class="flash" x="4" y="-1" width="2" height="2" rx=".2" fill="#FFF"/></g>
+    </g></g>
+  </g>
+  <g class="bottom" transform="translate(0 18.5)">
+    <g class="bay"><g class="slide">
+      <path d="M17.5-2.35H4.1a2.35 2.35 0 0 0 0 4.7h13.4Z"/>
+      <path fill="#087BEB" d="M17-2.35h2.9a2.35 2.35 0 0 1 0 4.7H17Z"/>
+      <g class="light"><rect class="flash" x="4" y="-1" width="2" height="2" rx=".2" fill="#FFF"/></g>
+    </g></g>
+  </g>
+</svg>
