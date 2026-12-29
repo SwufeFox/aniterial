@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_person_outline" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_person_outline_nod {
+      0%   { transform: translateY(2.4px) scale(.76,.62) }
+      13%  { transform: translateY(2.6px) scale(.93,.59) }
+      37%  { transform: translateY(-.34px) rotate(-6deg) scale(.96,1.018) }
+      57%  { transform: translate(.18px,1.24px) rotate(9deg) scale(1.075,.85) }
+      74%  { transform: translateY(-.19px) rotate(-3deg) scale(.98,1.032) }
+      88%  { transform: translateY(.15px) scale(1.012,.98) }
+      100% { transform: none }
+    }
+    @keyframes mi_person_outline_shoulders {
+      0%   { transform: scale(.66,.72); stroke-dasharray: 8 92; stroke-dashoffset: 4 }
+      40%  { transform: scale(1.035,1.045) }
+      48%,100% { stroke-dasharray: 100 0; stroke-dashoffset: 50 }
+      63%  { transform: scale(1.02,.92) }
+      80%  { transform: scale(.99,1.025) }
+      100% { transform: none }
+    }
+    @keyframes mi_person_outline_accent {
+      0%,32% { opacity: 0 }
+      53%,100% { opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_person_outline .head, svg.mi_person_outline:hover .head-replay {
+        transform-origin: 12px 6.55px;
+        animation: mi_person_outline_nod .8s ease-in-out;
+      }
+      svg.mi_person_outline .shoulders, svg.mi_person_outline:hover .shoulders-replay {
+        transform-origin: 12px 21.3px;
+        animation: mi_person_outline_shoulders .8s ease-in-out;
+      }
+      svg.mi_person_outline .accent, svg.mi_person_outline:hover .accent-replay {
+        animation: mi_person_outline_accent .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="shoulders-replay">
+    <g class="shoulders">
+      <path pathLength="100" stroke="#977AFF" stroke-width="2.25" stroke-linecap="round"
+            d="M12 13.9C16.8 13.9 20.9 16.5 20.9 19.3Q20.9 21.3 18.85 21.3H5.15Q3.1 21.3 3.1 19.3C3.1 16.5 7.2 13.9 12 13.9Z"/>
+      <g class="accent-replay">
+        <path class="accent" fill="#784BEA" d="M21.5 17.12C21.82 17.81 22.025 18.52 22.025 19.3Q22.025 22.425 18.85 22.425H14.1C18.6 21.91 21.78 21.17 21.5 17.12Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="head-replay">
+    <g class="head">
+      <circle cx="12" cy="6.55" r="3.8" stroke="#977AFF" stroke-width="2.3"/>
+      <path fill="#784BEA" d="M16.95 6.55A4.95 4.95 0 0 1 10.2 11.16C13.21 11.06 16.04 9.44 16.95 6.55Z"/>
+    </g>
+  </g>
+</svg>
