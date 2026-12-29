@@ -415,5 +415,6 @@ const gallery = {
   "mi_phone_in_talk": [3, "phone_in_talk"],
   "mi_phone_locked": [3, "phone_locked"],
   "mi_phone_missed": [3, "phone_missed"],
-  "mi_phone_paused": [3, "phone_paused"]
+  "mi_phone_paused": [3, "phone_paused"],
+  "mi_perm_phone_msg": [3, "perm_phone_msg"]
 }
