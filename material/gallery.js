@@ -997,5 +997,6 @@ const gallery = {
   "mi_next_week": [2, "next_week"],
   "mi_calendar_today": [2, "calendar_today"],
   "mi_calendar_view_day": [2, "calendar_view_day"],
-  "mi_calendar_view_month": [2, "calendar_view_month"]
+  "mi_calendar_view_month": [2, "calendar_view_month"],
+  "mi_calendar_view_week": [2, "calendar_view_week"]
 }
