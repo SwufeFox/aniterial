@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_video_call" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_video_call .vc-camera { transform-origin: 10px 12px; }
+    svg.mi_video_call .vc-lens { transform-origin: 16.6px 12px; }
+    svg.mi_video_call .vc-plus { transform-origin: 9.5px 12px; }
+
+    @keyframes mi_video_call_lean {
+      0%, 100% { transform: none; }
+      18% { transform: translate(-.45px,.8px) rotate(-6deg) scale(.96,.84); }
+      42% { transform: translate(.28px,-.66px) rotate(6deg) scale(.96,1.075); }
+      62% { transform: translate(-.11px,.22px) rotate(-2.6deg) scale(1.025,.96); }
+      82% { transform: translate(.06px,-.08px) rotate(.85deg) scale(.993,1.012); }
+    }
+    @keyframes mi_video_call_extend {
+      0%, 100% { transform: none; }
+      22% { transform: scale(.32,.75); }
+      43% { transform: scale(1.16,.94); }
+      61% { transform: scale(.89,1.08); }
+      78% { transform: scale(1.045,.976); }
+      90% { transform: scale(.99,1.007); }
+    }
+    @keyframes mi_video_call_add {
+      0%, 100% { transform: none; }
+      12% { transform: translateY(.2px) rotate(-8deg) scale(.88,.82); }
+      28% { transform: translateY(.53px) rotate(-28deg) scale(.22); }
+      49% { transform: translateY(-.36px) rotate(9deg) scale(1.14,1.23); }
+      65% { transform: translateY(.15px) rotate(-4deg) scale(.97,.87); }
+      81% { transform: translateY(-.05px) rotate(1.5deg) scale(1.02,1.05); }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_video_call .vc-start,
+      svg.mi_video_call:hover .vc-replay {
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.38,0,.23,1);
+      }
+      svg.mi_video_call .vc-camera.vc-start,
+      svg.mi_video_call:hover .vc-camera.vc-replay { animation-name: mi_video_call_lean; }
+      svg.mi_video_call .vc-lens.vc-start,
+      svg.mi_video_call:hover .vc-lens.vc-replay { animation-name: mi_video_call_extend; }
+      svg.mi_video_call .vc-plus.vc-start,
+      svg.mi_video_call:hover .vc-plus.vc-replay { animation-name: mi_video_call_add; }
+      svg.mi_video_call:hover .vc-start { transform: none !important; }
+    }
+  </style>
+  <g class="vc-camera vc-start">
+    <g class="vc-camera vc-replay">
+      <g class="vc-lens vc-start">
+        <g class="vc-lens vc-replay">
+          <path fill="#6749D9" d="M15.6 10.38 19.85 7.3C20.8 6.61 22 7.14 22 8.36V15.64C22 16.86 20.8 17.39 19.85 16.7L15.6 13.62Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M9.5 5.65C10.85 5.65 12.04 5.65 13.11 5.7C15.61 5.82 16.85 7.07 16.96 9.44C17.01 10.88 17.01 13.12 16.96 14.56C16.85 16.93 15.61 18.18 13.11 18.3C11.13 18.37 7.87 18.37 5.89 18.3C3.39 18.18 2.15 16.93 2.04 14.56C1.99 13.12 1.99 10.88 2.04 9.44C2.15 7.07 3.39 5.82 5.89 5.7C6.96 5.65 8.15 5.65 9.5 5.65Z"/>
+      <g class="vc-plus vc-start">
+        <g class="vc-plus vc-replay">
+          <path fill="white" d="M8.25 9.25a1.25 1.25 0 0 1 2.5 0v1.5h1.5a1.25 1.25 0 0 1 0 2.5h-1.5v1.5a1.25 1.25 0 0 1-2.5 0v-1.5h-1.5a1.25 1.25 0 0 1 0-2.5h1.5Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

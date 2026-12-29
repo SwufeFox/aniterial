@@ -375,5 +375,6 @@ const gallery = {
   "mi_ring_volume": [3, "ring_volume"],
   "mi_speaker_notes": [3, "speaker_notes"],
   "mi_speaker_notes_off": [3, "speaker_notes_off"],
-  "mi_video_chat": [3, "video_chat"]
+  "mi_video_chat": [3, "video_chat"],
+  "mi_video_call": [3, "video_call"]
 }
