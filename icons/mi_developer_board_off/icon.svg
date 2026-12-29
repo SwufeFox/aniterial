@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_developer_board_off" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_developer_board_off .board { --motion:mi_developer_board_off_board; --pivot:11.2px 12px }
+    svg.mi_developer_board_off .pin { --motion:mi_developer_board_off_pin; --time:.64s; --pivot:19.2px 12px }
+    svg.mi_developer_board_off .module { --motion:mi_developer_board_off_module; --time:.54s }
+    svg.mi_developer_board_off .sweep { --motion:mi_developer_board_off_sweep; --pivot:2.45px 2.85px; stroke-dasharray:28 32 }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_developer_board_off .run, svg.mi_developer_board_off:hover .run > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) var(--time,.8s) cubic-bezier(.34,0,.25,1) var(--lag,0s) both
+      }
+      svg.mi_developer_board_off:hover .run { animation-duration:0s; animation-delay:0s }
+    }
+    @keyframes mi_developer_board_off_board {
+      0%,100% { transform:none }
+      12% { transform:scale(.954,1.055) }
+      31% { transform:scale(1.032,.965) }
+      52% { transform:scale(.99,1.015) }
+      66% { transform:translate(.22px,.48px) scale(1.018,.943) }
+      81% { transform:translate(0,-.19px) scale(.985,1.023) }
+    }
+    @keyframes mi_developer_board_off_module {
+      0%,15% { transform:none; fill:#0766ED; opacity:1 }
+      33% { transform:scale(1.1,.18); fill:#339CFF; opacity:.14 }
+      55% { transform:scale(.9,1.12); opacity:.78 }
+      74% { transform:scale(1.035,.93) }
+      100% { transform:none; fill:#339CFF; opacity:1 }
+    }
+    @keyframes mi_developer_board_off_pin {
+      0%,32%,100% { transform:none }
+      52% { transform:scaleX(.22) }
+      73% { transform:scaleX(1.12) }
+      87% { transform:scaleX(.94) }
+    }
+    @keyframes mi_developer_board_off_sweep {
+      0%,8% { stroke-dashoffset:29; opacity:0 }
+      13% { stroke-dashoffset:27.9; opacity:1; animation-timing-function:cubic-bezier(.35,.05,.54,1) }
+      63% { stroke-dashoffset:0; transform:scale(1.035) }
+      78% { transform:scale(.978) }
+      90% { transform:scale(1.008) }
+      100% { stroke-dashoffset:0; transform:none; opacity:1 }
+    }
+  </style>
+  <defs>
+    <mask id="mi_developer_board_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="run sweep"><g>
+        <path d="M2.45 2.85 20.75 21.15" stroke="black" stroke-width="4.05" stroke-linecap="round"/>
+      </g></g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g mask="url(#mi_developer_board_off_gap)">
+    <g class="run board"><g>
+      <g fill="none" stroke="#339CFF" stroke-width="2.1" stroke-linecap="round">
+        <rect x="3.2" y="4" width="16" height="16" rx="2.85"/>
+        <g class="run pin" style="--lag:.02s"><g><path d="M19.2 8h2.3"/></g></g>
+        <g class="run pin" style="--lag:.09s"><g><path d="M19.2 12h2.3"/></g></g>
+        <g class="run pin" style="--lag:.16s"><g><path d="M19.2 16h2.3"/></g></g>
+      </g>
+      <g class="run module" style="--pivot:8.3px 9.1px;--lag:.05s"><g>
+        <rect x="5.5" y="6.3" width="5.6" height="5.6" rx="1.1"/>
+      </g></g>
+      <g class="run module" style="--pivot:14.6px 8.25px;--lag:.13s"><g>
+        <rect x="12.3" y="6.3" width="4.6" height="3.9" rx="1.1"/>
+      </g></g>
+      <g class="run module" style="--pivot:8.3px 15.4px;--lag:.16s"><g>
+        <rect x="5.5" y="13.1" width="5.6" height="4.6" rx="1.1"/>
+      </g></g>
+      <g class="run module" style="--pivot:14.6px 14.55px;--lag:.23s"><g>
+        <rect x="12.3" y="11.4" width="4.6" height="6.3" rx="1.1"/>
+      </g></g>
+    </g></g>
+  </g>
+  <g class="run sweep"><g>
+    <path d="M2.45 2.85 20.75 21.15" stroke="#0766ED" stroke-width="2.3" stroke-linecap="round"/>
+  </g></g>
+</svg>
