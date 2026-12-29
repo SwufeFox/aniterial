@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_checklist" role="img" aria-label="Checklist">
+  <style>
+    svg.mi_checklist { pointer-events:bounding-box }
+    .mi_checklist .first { --start:-.24s }
+    .mi_checklist .second { --start:0s }
+    .mi_checklist .tick { transform-origin:4.9px 9.8px; --run:mi_checklist_mark }
+    .mi_checklist .fold { --run:mi_checklist_fold }
+    .mi_checklist .line { transform-origin:13.3px 7.85px; --run:mi_checklist_extend }
+    .mi_checklist .tick,.mi_checklist .fold,.mi_checklist .line {
+      animation:var(--run) .8s ease-in-out var(--start) both;
+    }
+    svg.mi_checklist:hover .tick { --run:mi_checklist_remark }
+    svg.mi_checklist:hover .fold { --run:mi_checklist_refold }
+    svg.mi_checklist:hover .line { --run:mi_checklist_reextend }
+    @keyframes mi_checklist_mark {
+      0%,30% { stroke-dashoffset:1; transform:scale(.94) }
+      42% { stroke-dashoffset:.66; transform:scale(1.08,.82) }
+      58% { stroke-dashoffset:0; transform:rotate(-4deg) scale(.98,1.15) }
+      69% { transform:rotate(2deg) scale(1.045,.92) }
+      80% { transform:scale(.99,1.035) }
+      90%,100% { stroke-dashoffset:0; transform:none }
+    }
+    @keyframes mi_checklist_remark {
+      0%,30% { stroke-dashoffset:1; transform:scale(.94) }
+      42% { stroke-dashoffset:.66; transform:scale(1.08,.82) }
+      58% { stroke-dashoffset:0; transform:rotate(-4deg) scale(.98,1.15) }
+      69% { transform:rotate(2deg) scale(1.045,.92) }
+      80% { transform:scale(.99,1.035) }
+      90%,100% { stroke-dashoffset:0; transform:none }
+    }
+    @keyframes mi_checklist_fold {
+      0%,42% { opacity:0 }
+      55%,100% { opacity:1 }
+    }
+    @keyframes mi_checklist_refold {
+      0%,42% { opacity:0 }
+      55%,100% { opacity:1 }
+    }
+    @keyframes mi_checklist_extend {
+      0%,43% { transform:scale(.32,.86) }
+      50% { transform:scale(.22,1.12) }
+      69% { transform:scale(1.08,.87) }
+      81% { transform:scale(.955,1.08) }
+      91% { transform:scale(1.02,.97) }
+      100% { transform:none }
+    }
+    @keyframes mi_checklist_reextend {
+      0%,43% { transform:scale(.32,.86) }
+      50% { transform:scale(.22,1.12) }
+      69% { transform:scale(1.08,.87) }
+      81% { transform:scale(.955,1.08) }
+      91% { transform:scale(1.02,.97) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_checklist .tick,.mi_checklist .fold,.mi_checklist .line { animation:none }
+    }
+  </style>
+  <g fill="#07855F" stroke-linecap="round" stroke-linejoin="round">
+    <g class="first">
+      <g class="tick">
+        <path d="M2.9 7.8 4.9 9.8 8.85 5.55" pathLength="1" stroke-dasharray="1.02 2" stroke="#22CA91" stroke-width="2.6" fill="none"/>
+        <path class="fold" d="M1.98 8.72Q3.06 7.72 4.2 8.9L5.85 10.69A1.3 1.3 0 0 1 3.98 10.72Z"/>
+      </g>
+      <g class="line"><path d="M13.3 7.85H20.9" stroke="#07855F" stroke-width="3"/></g>
+    </g>
+    <g class="second" transform="translate(0 8.65)">
+      <g class="tick">
+        <path d="M2.9 7.8 4.9 9.8 8.85 5.55" pathLength="1" stroke-dasharray="1.02 2" stroke="#22CA91" stroke-width="2.6" fill="none"/>
+        <path class="fold" d="M1.98 8.72Q3.06 7.72 4.2 8.9L5.85 10.69A1.3 1.3 0 0 1 3.98 10.72Z"/>
+      </g>
+      <g class="line"><path d="M13.3 7.85H20.9" stroke="#07855F" stroke-width="3"/></g>
+    </g>
+  </g>
+</svg>

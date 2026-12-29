@@ -71,7 +71,7 @@ const gallery = {
   "PartyPopper": [0, "celebration"],
   "Pause": [0],
   "Pin": [0, "push_pin"],
-  "Plan": [0, "checklist"],
+  "Plan": [0],
   "Play": [0, "play_circle"],
   "Plus": [0, "add"],
   "Priority": [0, "signal_cellular_alt"],
@@ -447,5 +447,6 @@ const gallery = {
   "mi_person_add": [3, "person_add"],
   "mi_remember_me": [3, "remember_me"],
   "mi_pause": [4, "pause"],
-  "mi_music_note": [4, "music_note"]
+  "mi_music_note": [4, "music_note"],
+  "mi_checklist": [2, "checklist"]
 }
