@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_remember_me" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_remember_me_nod {
+      0%,100% { transform: none }
+      12% { transform: translateY(.45px) scale(1.045,.94) }
+      31% { transform: translateY(-.17px) scale(.98,1.02) }
+      49% { transform: rotate(-1.5deg) }
+      65% { transform: translateY(.98px) rotate(2.8deg) scale(1.06,.87) }
+      81% { transform: translateY(-.14px) rotate(-.8deg) scale(.98,1.015) }
+      92% { transform: translateY(.09px) scale(1.01,.99) }
+    }
+    @keyframes mi_remember_me_wake {
+      0%,5% { opacity: .83 }
+      29%,100% { opacity: 0 }
+    }
+    @keyframes mi_remember_me_lift {
+      0%,13% { transform: translateY(13px) scale(.72,.72) }
+      39% { transform: translateY(-.63px) scale(.93,1.09) }
+      53% { transform: translateY(.23px) scale(1.05,.94) }
+      61% { transform: translateY(-.16px) }
+      71% { transform: translateY(.58px) scale(1.07,.9) }
+      86% { transform: translateY(-.21px) scale(.98,1.03) }
+      100% { transform: none }
+    }
+    @keyframes mi_remember_me_shoulders {
+      0%,27% { transform: scale(.66,0) }
+      48% { transform: scale(1,1.1) }
+      60% { transform: scale(.98,.97) }
+      73% { transform: scale(1,.87) }
+      88% { transform: scale(1,1.045) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_remember_me .phone { --motion: mi_remember_me_nod; transform-origin: 12px 12px }
+      .mi_remember_me .screen { --motion: mi_remember_me_wake }
+      .mi_remember_me .head { --motion: mi_remember_me_lift; transform-origin: 12px 9.8px }
+      .mi_remember_me .body { --motion: mi_remember_me_shoulders; transform-origin: 12px 19px }
+      .mi_remember_me .play, svg.mi_remember_me:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.33,0,.23,1) both;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_remember_me_display">
+      <rect x="6.6" y="5" width="10.8" height="14" rx=".9"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="phone play">
+    <g class="phone replay">
+      <path fill="#977AFF" fill-rule="evenodd" d="M7.6 1.5h8.8A2.6 2.6 0 0 1 19 4.1v15.8a2.6 2.6 0 0 1-2.6 2.6H7.6A2.6 2.6 0 0 1 5 19.9V4.1a2.6 2.6 0 0 1 2.6-2.6ZM7.5 5a.9.9 0 0 0-.9.9v12.2a.9.9 0 0 0 .9.9h9a.9.9 0 0 0 .9-.9V5.9a.9.9 0 0 0-.9-.9Z"/>
+      <g clip-path="url(#mi_remember_me_display)" fill="#6825E8">
+        <rect class="screen play" x="6" y="4" width="12" height="16" opacity="0"/>
+        <rect class="screen replay" x="6" y="4" width="12" height="16" opacity="0"/>
+        <g class="head play">
+          <g class="head replay">
+            <circle cx="12" cy="9.8" r="3.1"/>
+          </g>
+        </g>
+        <g class="body play">
+          <g class="body replay">
+            <path d="M6.6 18.1c0-2.52 2.48-4.1 5.4-4.1s5.4 1.58 5.4 4.1V20H6.6Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
