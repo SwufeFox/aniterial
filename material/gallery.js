@@ -1072,5 +1072,6 @@ const gallery = {
   "mi_align_vertical_top": [2, "align_vertical_top"],
   "mi_vertical_align_bottom": [2, "vertical_align_bottom"],
   "mi_vertical_align_center": [2, "vertical_align_center"],
-  "mi_vertical_align_top": [2, "vertical_align_top"]
+  "mi_vertical_align_top": [2, "vertical_align_top"],
+  "mi_line_style": [2, "line_style"]
 }
