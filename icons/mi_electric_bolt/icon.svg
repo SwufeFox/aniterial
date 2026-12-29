@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_electric_bolt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_electric_bolt_body { --mi_electric_bolt_motion: mi_electric_bolt_strike; transform-origin: 12px 12px }
+    .mi_electric_bolt_fold { --mi_electric_bolt_motion: mi_electric_bolt_surge; transform-origin: 19.8px 12.6px }
+    .mi_electric_bolt_current { --mi_electric_bolt_motion: mi_electric_bolt_flow; stroke-dasharray: 9 46; stroke-dashoffset: 11; opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_electric_bolt .mi_electric_bolt_part { animation: var(--mi_electric_bolt_motion) .8s cubic-bezier(.32,.04,.32,1) }
+      svg.mi_electric_bolt:hover .mi_electric_bolt_part { animation-name: var(--mi_electric_bolt_motion), var(--mi_electric_bolt_motion) }
+      svg.mi_electric_bolt .mi_electric_bolt_current { animation-timing-function: linear }
+    }
+    @keyframes mi_electric_bolt_strike {
+      0%, 56%, 100% { transform: none }
+      15% { transform: translate(1.15px,-1.75px) rotate(5deg) scale(.89,.77); animation-timing-function: cubic-bezier(.56,0,.86,.45) }
+      27% { transform: translate(-.58px,.53px) scale(.96,1.035) }
+      35% { transform: translate(-.3px,1.03px) rotate(-3deg) scale(1.12,.9) }
+      46% { transform: translate(.12px,-.24px) rotate(1deg) scale(.98,1.018) }
+      66% { transform: translate(.36px,-.54px) rotate(3deg) scale(.965,.99) }
+      78% { transform: translate(-.14px,.21px) rotate(-1.2deg) scale(1.015,.99) }
+      88% { transform: translate(.04px,-.065px) rotate(.4deg) }
+    }
+    @keyframes mi_electric_bolt_surge {
+      0%, 100% { transform: none }
+      21% { transform: rotate(-8deg) }
+      37% { transform: rotate(4deg) }
+      53% { transform: rotate(-2deg) }
+      65% { transform: rotate(5deg) }
+      77% { transform: rotate(-2deg) }
+      86% { transform: rotate(.8deg) }
+    }
+    @keyframes mi_electric_bolt_flow {
+      0%, 22% { stroke-dashoffset: 11; opacity: 0 }
+      26% { stroke-dashoffset: 7; opacity: 1 }
+      58% { stroke-dashoffset: -24; opacity: 1 }
+      68%, 100% { stroke-dashoffset: -34; opacity: 0 }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_electric_bolt_outline">
+      <path d="M14.93 1.88C15.84 1.06 17.03 2.08 16.32 3.1L11.1 10.14Q10.9 10.44 11.29 10.48L19.37 11.22C20.51 11.33 20.8 12.52 19.92 13.3L9.07 22.12C8.16 22.94 6.97 21.92 7.68 20.9L12.9 13.86Q13.1 13.56 12.71 13.52L4.63 12.78C3.49 12.67 3.2 11.48 4.08 10.7Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_electric_bolt_part mi_electric_bolt_body">
+    <g clip-path="url(#mi_electric_bolt_outline)">
+      <path fill="#FFC544" d="M0 0H24V24H0Z"/>
+      <g class="mi_electric_bolt_part mi_electric_bolt_fold">
+        <path fill="#F49A19" d="M5 24C8.3 18.5 14.18 15.7 20.8 12.81L23 22 11 26Z"/>
+      </g>
+      <g class="mi_electric_bolt_part mi_electric_bolt_current">
+        <path d="M15.55 2.62 6.68 11.54 17.32 12.46 8.45 21.38" fill="none" stroke="#FFF" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

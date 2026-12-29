@@ -1648,5 +1648,6 @@ const gallery = {
   "mi_nightlight": [7, "nightlight"],
   "mi_nightlight_round": [7, "nightlight_round"],
   "mi_bedtime": [7, "bedtime"],
-  "mi_bedtime_off": [7, "bedtime_off"]
+  "mi_bedtime_off": [7, "bedtime_off"],
+  "mi_electric_bolt": [7, "electric_bolt"]
 }
