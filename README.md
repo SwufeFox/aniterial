@@ -49,7 +49,7 @@ Each folder includes the finished `icon.svg` and `icon.png` alongside two AI-gen
 
 [Open an issue](https://github.com/mizorewww/aniterial/issues/new) to request an icon or report a problem. For animation bugs, include the icon name, browser, and a short recording if possible.
 
-To preview a change, run the following command from the repository root and open [the local gallery](http://localhost:8000/).
+To preview a change, run the following command from the repository root and open [the local gallery](http://localhost:8000/). Use this server to test downloads. Opening `index.html` directly in Chrome displays each file in a new tab.
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1

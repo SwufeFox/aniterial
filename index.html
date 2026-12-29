@@ -747,7 +747,17 @@ for(const ext of ['svg','png'])el(ext).addEventListener('click',event=>{
 function openDetail(n){
  el('officialName').textContent=(official[n]||[]).join(' · ');current=n;el('name').textContent=title(n)
  el('save').setAttribute('aria-pressed',saved.has(n))
- for(const ext of ['svg','png']){el(ext).href=src(n,ext);el(ext).download='aniterial-'+n+'.'+ext}
+ for(const ext of ['svg','png']){
+  const link=el(ext)
+  link.href=src(n,ext)
+  if(location.protocol==='file:'){
+   // Local files can have opaque origins, so Chrome ignores the download attribute.
+   link.target='_blank'
+   link.rel='noopener'
+   link.lastChild.textContent='打开 '+ext.toUpperCase()
+   link.title='在新标签页中打开，可通过浏览器另存为'
+  }else link.download='aniterial-'+n+'.'+ext
+ }
  detail.showModal()
  updateLink(n)
  replay($('#stage img'),n)
