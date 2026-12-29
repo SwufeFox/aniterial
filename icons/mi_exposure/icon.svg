@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_exposure" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_exposure_press {
+      0%,100% {transform:none}
+      18% {transform:translateY(.55px) scale(1.045,.9)}
+      43% {transform:translateY(-.45px) scale(.955,1.07)}
+      64% {transform:translateY(.18px) scale(1.025,.968)}
+      81% {transform:scale(.99,1.014)}
+    }
+    @keyframes mi_exposure_light {
+      0%,100% {transform:none}
+      24% {transform:translate(1.55px,1.55px)}
+      52% {transform:translate(-1.7px,-1.7px)}
+      74% {transform:translate(.45px,.45px)}
+      89% {transform:translate(-.12px,-.12px)}
+    }
+    @keyframes mi_exposure_minus {
+      0%,100% {transform:none}
+      19% {transform:translate(.6px,1px) scale(1.28,.87)}
+      46% {transform:translate(-.75px,-.85px) scale(.7,1.12)}
+      67% {transform:translate(.18px,.2px) scale(1.1,.94)}
+      83% {transform:scale(.97,1.03)}
+    }
+    @keyframes mi_exposure_plus {
+      0%,10%,100% {transform:none}
+      30% {transform:translate(.63px,.62px) rotate(-12deg) scale(.64)}
+      56% {transform:translate(-.83px,-.92px) rotate(9deg) scale(1.19)}
+      74% {transform:translate(.12px,.12px) rotate(-4deg) scale(.89)}
+      89% {transform:rotate(1.4deg) scale(1.04)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_exposure .mi_exposure_load, svg.mi_exposure:hover .mi_exposure_replay {
+        transform-origin:var(--mi_exposure_origin);
+        animation:var(--mi_exposure_motion) .8s cubic-bezier(.36,0,.25,1)
+      }
+      svg.mi_exposure:hover .mi_exposure_load {animation-duration:0s}
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_exposure_edge">
+      <rect x="2.6" y="2.6" width="18.8" height="18.8" rx="2.15"/>
+    </clipPath>
+    <mask id="mi_exposure_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_exposure_replay" style="--mi_exposure_motion:mi_exposure_minus;--mi_exposure_origin:8px 8px">
+        <g class="mi_exposure_load">
+          <path d="M6.125 8h3.75" stroke="black" stroke-width="1.65" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_exposure_replay" style="--mi_exposure_motion:mi_exposure_press;--mi_exposure_origin:12px 12px">
+    <g class="mi_exposure_load">
+      <g clip-path="url(#mi_exposure_edge)" mask="url(#mi_exposure_cut)">
+        <path fill="#E1AB44" fill-rule="evenodd" d="M0 0H24V24H0Z M5.15 4.6H18.85Q19.4 4.6 19.4 5.15V18.85Q19.4 19.4 18.85 19.4H5.15Q4.6 19.4 4.6 18.85V5.15Q4.6 4.6 5.15 4.6Z"/>
+        <g class="mi_exposure_replay" style="--mi_exposure_motion:mi_exposure_light;--mi_exposure_origin:12px 12px">
+          <g class="mi_exposure_load">
+            <path fill="#FFC544" d="M-6-6H30L-6 30Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_exposure_replay" style="--mi_exposure_motion:mi_exposure_plus;--mi_exposure_origin:16px 16px">
+        <g class="mi_exposure_load">
+          <path d="M14.125 16h3.75M16 14.125v3.75" stroke="#E1AB44" stroke-width="1.65" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
