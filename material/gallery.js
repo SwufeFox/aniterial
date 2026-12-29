@@ -67,7 +67,7 @@ const gallery = {
   "Model": [0, "layers"],
   "Moon": [0, "dark_mode"],
   "More": [0, "more_horiz", "keyboard_control"],
-  "Music": [0, "music_note"],
+  "Music": [0],
   "PartyPopper": [0, "celebration"],
   "Pause": [0],
   "Pin": [0, "push_pin"],
@@ -446,5 +446,6 @@ const gallery = {
   "mi_person_off": [3, "person_off"],
   "mi_person_add": [3, "person_add"],
   "mi_remember_me": [3, "remember_me"],
-  "mi_pause": [4, "pause"]
+  "mi_pause": [4, "pause"],
+  "mi_music_note": [4, "music_note"]
 }
