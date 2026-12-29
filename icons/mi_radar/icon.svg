@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_radar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_radar .play, svg.mi_radar:hover .again {
+        transform-origin: 12px 12px;
+        animation: var(--mi_radar_action) .8s ease-in-out;
+      }
+      @keyframes mi_radar_ping {
+        0%, 65%, 100% { transform: scale(1) }
+        10% { transform: scale(1.12,.77) }
+        24% { transform: scale(1.22) }
+        42% { transform: scale(.92,1.02) }
+      }
+      @keyframes mi_radar_near {
+        0%, 13%, 77%, 100% { transform: scale(1) }
+        25% { transform: scale(.92,.87) }
+        44% { transform: scale(1.14) }
+        62% { transform: scale(.96) }
+      }
+      @keyframes mi_radar_far {
+        0%, 35%, 100% { transform: scale(1) }
+        47% { transform: scale(.94,.96) }
+        63% { transform: scale(1.05) }
+        79% { transform: scale(.972) }
+        91% { transform: scale(1.01) }
+      }
+      @keyframes mi_radar_scan {
+        0% { transform: rotate(0deg) }
+        10% { transform: rotate(-14deg); animation-timing-function: cubic-bezier(.34,0,.36,1) }
+        79% { transform: rotate(372deg) }
+        91% { transform: rotate(356deg) }
+        100% { transform: rotate(360deg) }
+      }
+      @keyframes mi_radar_trail {
+        0%, 10%, 78%, 100% { opacity: 0 }
+        28%, 55% { opacity: .29 }
+      }
+    }
+  </style>
+  <g fill="none" stroke="#FF4769" stroke-width="2.2">
+    <g class="play" style="--mi_radar_action:mi_radar_far">
+      <circle class="again" cx="12" cy="12" r="9.15"/>
+    </g>
+    <g class="play" style="--mi_radar_action:mi_radar_near">
+      <circle class="again" cx="12" cy="12" r="5.45"/>
+    </g>
+  </g>
+  <g class="play" style="--mi_radar_action:mi_radar_ping">
+    <circle class="again" cx="12" cy="12" r="2.65" fill="#FF4769"/>
+  </g>
+  <g class="play" style="--mi_radar_action:mi_radar_scan">
+    <g class="again">
+      <g style="--mi_radar_action:mi_radar_trail" fill="#997DFF">
+        <path class="play" opacity="0" d="M12 12 20.8 9.5A9.15 9.15 0 0 1 18.45 18.45Z"/>
+        <path class="again" opacity="0" d="M12 12 20.8 9.5A9.15 9.15 0 0 1 18.45 18.45Z"/>
+      </g>
+      <path d="M12 12 18.4 18.4" stroke="#302155" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="18.45" cy="18.45" r="1.24" fill="#997DFF"/>
+    </g>
+  </g>
+</svg>
