@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_child_care" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_child_care .head { --move:mi_child_care_giggle; --pivot:12px 12px }
+    .mi_child_care .ears { --move:mi_child_care_wiggle; --pivot:12px 12px }
+    .mi_child_care .eyes { --move:mi_child_care_blink; --pivot:12px 10.65px }
+    .mi_child_care .smile { --move:mi_child_care_laugh; --pivot:12px 13.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_child_care .play, svg.mi_child_care:hover .replay {
+        transform-box:view-box;
+        transform-origin:var(--pivot);
+        animation:var(--move) .8s ease-in-out;
+      }
+      svg.mi_child_care:hover .play { animation-duration:0s }
+    }
+    @keyframes mi_child_care_giggle {
+      0%,100% { transform:none }
+      13% { transform:translateY(.55px) scale(1.045,.924) }
+      30% { transform:translateY(-.96px) rotate(-4deg) scale(.96,1.07) }
+      46% { transform:translateY(.39px) rotate(-1deg) scale(1.04,.94) }
+      62% { transform:translateY(-.59px) rotate(3deg) scale(.975,1.04) }
+      79% { transform:translateY(.22px) scale(1.018,.972) }
+      90% { transform:translateY(-.1px) scale(.995,1.009) }
+    }
+    @keyframes mi_child_care_wiggle {
+      0%,8%,100% { transform:none }
+      21% { transform:translateY(-.54px) scale(.98,1.08) }
+      36% { transform:translateY(.65px) scale(1.033,.91) }
+      52% { transform:translateY(-.48px) scale(.982,1.07) }
+      68% { transform:translateY(.37px) scale(1.02,.955) }
+      84% { transform:translateY(-.2px) scale(.995,1.02) }
+    }
+    @keyframes mi_child_care_blink {
+      0%,17%,56%,100% { transform:none }
+      29%,36% { transform:translateY(.18px) scaleY(.16) }
+      47% { transform:scaleY(1.13) }
+      65% { transform:scaleY(.83) }
+      77% { transform:scaleY(1.04) }
+    }
+    @keyframes mi_child_care_laugh {
+      0%,100% { transform:none }
+      13% { transform:scale(.91,.68) }
+      31% { transform:translateY(-.36px) scale(1.1,1.34) }
+      47% { transform:scale(.97,.76) }
+      63% { transform:translateY(-.21px) scale(1.06,1.22) }
+      80% { transform:scale(1.02,.92) }
+      91% { transform:scale(1,1.04) }
+    }
+  </style>
+  <g class="head play" fill="#977AFF">
+    <g class="replay">
+      <circle cx="12" cy="12" r="8.7"/>
+      <g class="ears play">
+        <g class="replay">
+          <circle cx="4.85" cy="12.1" r="3.25"/>
+          <circle cx="19.15" cy="12.1" r="3.25"/>
+          <circle cx="4.85" cy="12.1" r="1.6" fill="#FBF9FF"/>
+          <circle cx="19.15" cy="12.1" r="1.6" fill="#FBF9FF"/>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="6.9" fill="#FBF9FF"/>
+      <g class="eyes play" fill="#302058">
+        <g class="replay">
+          <circle cx="9" cy="10.65" r="1.19"/>
+          <circle cx="15" cy="10.65" r="1.19"/>
+        </g>
+      </g>
+      <g class="smile play" fill="#302058">
+        <g class="replay">
+          <path d="M8.96 13.5h6.08c.4 0 .66.35.54.74C15.07 15.9 13.69 17 12 17s-3.07-1.1-3.58-2.76c-.12-.39.14-.74.54-.74Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
