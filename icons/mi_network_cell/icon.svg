@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_network_cell" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_network_cell .cell {
+      transform-origin: 12px 22.25px;
+      animation: mi_network_cell_rise .8s ease-in-out;
+    }
+    svg.mi_network_cell .level {
+      transform-origin: 4.5px 20.5px;
+      animation: mi_network_cell_fill .8s ease-in-out;
+    }
+    svg.mi_network_cell .base {
+      transform-origin: 3.17px 22.25px;
+      animation: mi_network_cell_follow .8s ease-in-out;
+    }
+    svg.mi_network_cell:hover .cell { animation-name: mi_network_cell_bounce }
+    svg.mi_network_cell:hover .level { animation-name: mi_network_cell_refill }
+    svg.mi_network_cell:hover .base { animation-name: mi_network_cell_sweep }
+    @keyframes mi_network_cell_rise {
+      0% { transform: scale(.86,.65) }
+      16% { transform: scale(1.045,.78) }
+      42% { transform: scale(.974,1.04) }
+      62% { transform: scale(1.03,.94) }
+      80% { transform: scale(.99,1.018) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_network_cell_fill {
+      0%,11% { transform: scale(.19) }
+      58% { transform: scale(1.105) }
+      74% { transform: scale(.952) }
+      89% { transform: scale(1.014) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_network_cell_follow {
+      0%,23% { transform: scaleX(.08) }
+      68% { transform: scaleX(1) }
+      82% { transform: scaleX(.965) }
+      100% { transform: scaleX(1) }
+    }
+    @keyframes mi_network_cell_bounce {
+      0%,100% { transform: scale(1) }
+      15% { transform: scale(1.055,.79) }
+      41% { transform: scale(.96,1.042) }
+      63% { transform: scale(1.025,.935) }
+      83% { transform: scale(.988,1.02) }
+    }
+    @keyframes mi_network_cell_refill {
+      0%,100% { transform: scale(1) }
+      19% { transform: scale(.2) }
+      59% { transform: scale(1.115) }
+      75% { transform: scale(.95) }
+      90% { transform: scale(1.015) }
+    }
+    @keyframes mi_network_cell_sweep {
+      0%,70%,100% { transform: scaleX(1) }
+      28% { transform: scaleX(.1) }
+      84% { transform: scaleX(.955) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_network_cell g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="cell" fill="#FF602D">
+    <path fill-rule="evenodd" d="M3.17 22.25H20.45A1.8 1.8 0 0 0 22.25 20.45V3.17A1.42 1.42 0 0 0 19.826 2.166L2.166 19.826A1.42 1.42 0 0 0 3.17 22.25Z
+      M6.05 19.75 19.38 6.42Q20 5.8 20 6.68V19.15Q20 19.75 19.4 19.75Z"/>
+    <g class="level">
+      <path d="M4.5 20.5 16.6 8.4V20.5Z"/>
+    </g>
+    <g class="base" fill="#E84F19">
+      <path d="M1.8 20.45H22.25A1.8 1.8 0 0 1 20.45 22.25H3.17A1.42 1.42 0 0 1 1.8 20.45Z"/>
+    </g>
+  </g>
+</svg>
