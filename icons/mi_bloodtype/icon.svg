@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bloodtype" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_bloodtype_drop > g, svg.mi_bloodtype:hover .mi_bloodtype_drop {
+        transform-origin: 12px 22.4px;
+        animation: mi_bloodtype_fall .8s ease-in-out;
+      }
+      .mi_bloodtype_plus > g, svg.mi_bloodtype:hover .mi_bloodtype_plus {
+        transform-origin: 12px 11px;
+        animation: mi_bloodtype_lift .8s ease-in-out;
+      }
+      .mi_bloodtype_minus > g, svg.mi_bloodtype:hover .mi_bloodtype_minus {
+        transform-origin: 12px 16.8px;
+        animation: mi_bloodtype_press .8s ease-in-out;
+      }
+      svg.mi_bloodtype:hover .mi_bloodtype_load { animation-duration: 0s }
+    }
+    @keyframes mi_bloodtype_fall {
+      0%  { transform: translateY(-5.5px) scale(.75,.76); animation-timing-function: ease-in }
+      23% { transform: translateY(.2px) scale(.9,1.035); animation-timing-function: ease-out }
+      34% { transform: scale(1.145,.805) }
+      51% { transform: translateY(-.4px) scale(.955,1.015) }
+      65% { transform: scale(1.04,.95) }
+      80% { transform: scale(.986,1.014) }
+      94%,100% { transform: none }
+    }
+    @keyframes mi_bloodtype_press {
+      0%,23% { transform: none }
+      33% { transform: translateY(.65px) scale(1.2,.76) }
+      47% { transform: translateY(-.46px) scale(.9,1.15) }
+      61% { transform: translateY(.32px) scale(1.06,.91) }
+      75% { transform: translateY(-.12px) scale(.97,1.04) }
+      89%,100% { transform: none }
+    }
+    @keyframes mi_bloodtype_lift {
+      0%,30% { transform: none }
+      41% { transform: translateY(.45px) scale(.96,.81) }
+      56% { transform: translateY(-1.05px) scale(1.13,1.15) }
+      71% { transform: translateY(.18px) scale(.97,.935) }
+      85% { transform: translateY(-.12px) scale(1.025) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_bloodtype_drop">
+    <g class="mi_bloodtype_load">
+      <path fill="#06AC79" d="M3.55 13.8C3.55 18.8 7.08 22.4 12 22.4S20.45 18.8 20.45 13.8Q12 10.7 3.55 13.8Z"/>
+      <path fill="#22CA91" d="M11.2 1.95Q12 1.22 12.8 1.95C16.63 5.45 20.45 9.72 20.45 13.8C20.45 17.56 16.64 20.88 12 20.88S3.55 17.56 3.55 13.8C3.55 9.72 7.37 5.45 11.2 1.95Z"/>
+      <g fill="none" stroke="#FFF" stroke-width="2.2" stroke-linecap="round">
+        <g class="mi_bloodtype_plus">
+          <g class="mi_bloodtype_load">
+            <path d="M9.8 11h4.4M12 8.8v4.4"/>
+          </g>
+        </g>
+        <g class="mi_bloodtype_minus">
+          <g class="mi_bloodtype_load">
+            <path d="M9.8 16.8h4.4"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
