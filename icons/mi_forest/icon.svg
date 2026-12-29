@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_forest" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_forest_wind {
+      0%, 100% { transform: none }
+      14% { transform: skewX(3deg) scale(1.032,.946) }
+      36% { transform: skewX(-9.5deg) scale(.98,1.04) }
+      59% { transform: skewX(4.4deg) scale(1.016,.978) }
+      77% { transform: skewX(-1.85deg) scale(.994,1.01) }
+      91% { transform: skewX(.55deg) scale(1.002,.997) }
+    }
+    .mi_forest_rear { --mi_forest_time: 734ms; --mi_forest_lag: 66ms }
+    .mi_forest_sway, .mi_forest_replay { transform-origin: 9.15px 16.95px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_forest_sway, svg.mi_forest:hover .mi_forest_replay {
+        animation: mi_forest_wind var(--mi_forest_time,800ms) ease-in-out var(--mi_forest_lag,0ms);
+      }
+    }
+  </style>
+  <defs>
+    <path id="mi_forest_crown" d="M8.36 2.94C8.74 2.38 9.56 2.38 9.94 2.94L14.68 9.74C15.15 10.4 14.73 11.3 13.97 11.3L16.62 15.42C17.06 16.1 16.61 16.95 15.78 16.95H2.52C1.69 16.95 1.24 16.1 1.68 15.42L4.33 11.3C3.57 11.3 3.15 10.4 3.62 9.74Z"/>
+    <path id="mi_forest_stump" d="M7.25 16.3H11.05V18.85A1.9 1.9 0 0 1 7.25 18.85Z"/>
+    <mask id="mi_forest_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_forest_sway">
+        <g class="mi_forest_replay">
+          <use href="#mi_forest_crown" fill="black" stroke="black" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_forest_gap)" fill="#06AC79">
+    <g class="mi_forest_rear" transform="translate(5.7 0)">
+      <use href="#mi_forest_stump"/>
+      <g class="mi_forest_sway">
+        <g class="mi_forest_replay">
+          <use href="#mi_forest_crown"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <use href="#mi_forest_stump" fill="#06AC79"/>
+  <g class="mi_forest_sway">
+    <g class="mi_forest_replay">
+      <use href="#mi_forest_crown" fill="#22CA91"/>
+    </g>
+  </g>
+</svg>
