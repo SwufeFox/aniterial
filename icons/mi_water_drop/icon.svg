@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_water_drop" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_water_drop_fall {
+      0%, 100% { transform: none }
+      15% { transform: translateY(-4.7px) scale(1.055,.81); animation-timing-function: ease-in }
+      34% { transform: translateY(.75px) scale(.89,1.075); animation-timing-function: ease-out }
+      46% { transform: translateY(.75px) scale(1.31,.69) }
+      60% { transform: translateY(.12px) scale(.94,1.045) }
+      69% { transform: translateY(-1.35px) scale(1.01,.97); animation-timing-function: ease-in }
+      79% { transform: translateY(.2px) scale(1.08,.915) }
+      90% { transform: scale(.985,1.018) }
+    }
+    @keyframes mi_water_drop_sheen {
+      0%, 100% { transform: none }
+      18% { transform: rotate(-9deg) scale(.96) }
+      37% { transform: rotate(14deg) scale(.91) }
+      51% { transform: rotate(-12deg) scale(1.04) }
+      66% { transform: rotate(6deg) scale(.96) }
+      83% { transform: rotate(-4deg) }
+    }
+    @keyframes mi_water_drop_rim {
+      0%, 100% { transform: none }
+      23% { transform: rotate(6deg) scale(.96) }
+      39% { transform: rotate(-7deg) }
+      54% { transform: rotate(10deg) scale(.94) }
+      72% { transform: rotate(-4deg) }
+      86% { transform: rotate(3deg) scale(.98) }
+    }
+    .mi_water_drop_body { transform-origin: 12px 22.25px }
+    .mi_water_drop_shine, .mi_water_drop_accent { transform-origin: 12px 14px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_water_drop_enter.mi_water_drop_body,
+      svg.mi_water_drop:hover .mi_water_drop_play.mi_water_drop_body {
+        animation: mi_water_drop_fall .8s ease-in-out
+      }
+      .mi_water_drop_enter.mi_water_drop_shine,
+      svg.mi_water_drop:hover .mi_water_drop_play.mi_water_drop_shine {
+        animation: mi_water_drop_sheen .8s ease-in-out
+      }
+      .mi_water_drop_enter.mi_water_drop_accent,
+      svg.mi_water_drop:hover .mi_water_drop_play.mi_water_drop_accent {
+        animation: mi_water_drop_rim .8s ease-in-out
+      }
+      svg.mi_water_drop:hover .mi_water_drop_enter { transform: none !important }
+    }
+  </style>
+  <g class="mi_water_drop_body mi_water_drop_play">
+    <g class="mi_water_drop_body mi_water_drop_enter">
+      <path fill="#FF4769" d="M12 1.75C12.56 1.75 12.98 2.1 13.4 2.65C15.67 5.64 20.2 9.67 20.2 14.05C20.2 18.66 16.6 22.25 12 22.25C7.4 22.25 3.8 18.66 3.8 14.05C3.8 9.67 8.33 5.64 10.6 2.65C11.02 2.1 11.44 1.75 12 1.75Z"/>
+      <g class="mi_water_drop_accent mi_water_drop_play">
+        <g class="mi_water_drop_accent mi_water_drop_enter">
+          <path fill="#DE2859" d="M19.12 11.9C20.62 17.26 15.87 22.65 10.45 21.27C14.95 21.07 19.25 16.79 19.12 11.9Z"/>
+        </g>
+      </g>
+      <g class="mi_water_drop_shine mi_water_drop_play">
+        <g class="mi_water_drop_shine mi_water_drop_enter">
+          <path fill="none" stroke="white" stroke-width="1.85" stroke-linecap="round" d="M6.88 14.76C7.13 17.02 8.76 18.75 11.05 19.08"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
