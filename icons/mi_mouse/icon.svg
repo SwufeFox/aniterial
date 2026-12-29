@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mouse" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_mouse .shell { transform-origin: 12px 12px; --mi_mouse-motion: mi_mouse-scoot }
+    .mi_mouse .left { transform-origin: 8px 9.15px; --mi_mouse-motion: mi_mouse-left }
+    .mi_mouse .right { transform-origin: 16px 9.15px; --mi_mouse-motion: mi_mouse-right }
+    .mi_mouse .palm { transform-origin: 12px 11px; --mi_mouse-motion: mi_mouse-palm }
+    .mi_mouse .load, svg.mi_mouse:hover .replay {
+      animation: var(--mi_mouse-motion) .8s cubic-bezier(.38,0,.24,1);
+    }
+    svg.mi_mouse:hover .load { animation-duration: 0s }
+    @keyframes mi_mouse-scoot {
+      0%, 100% { transform: none }
+      7% { transform: translate(.48px,.25px) rotate(2deg) scale(1.035,.96) }
+      21% { transform: translate(-2.35px,-.26px) rotate(-8deg) scale(.975,1.025) }
+      33% { transform: translate(-1.55px,.25px) rotate(-3deg) scale(1.05,.94) }
+      43% { transform: translate(-.85px,-.08px) rotate(2deg) }
+      52% { transform: translate(2.25px,-.23px) rotate(8deg) scale(.98,1.02) }
+      63% { transform: translate(1.58px,.25px) rotate(3deg) scale(1.05,.94) }
+      72% { transform: translate(.9px,-.08px) rotate(-1deg) }
+      83% { transform: translate(-.52px,.08px) rotate(-2.5deg) scale(1.025,.98) }
+      92% { transform: translate(.18px,0) rotate(1deg) }
+    }
+    @keyframes mi_mouse-left {
+      0%, 100% { transform: none; fill: #E72051 }
+      16%, 23%, 49%, 78% { transform: none; fill: #FF4769 }
+      29%, 33% { transform: translate(.15px,.46px) scale(.91,.75); fill: #D70843 }
+      41% { transform: scale(1.025,1.065); fill: #FF4769 }
+    }
+    @keyframes mi_mouse-right {
+      0%, 53%, 79%, 100% { transform: none; fill: #FF4769 }
+      59%, 63% { transform: translate(-.15px,.46px) scale(.91,.75); fill: #D70843 }
+      71% { transform: scale(1.025,1.065); fill: #FF4769 }
+    }
+    @keyframes mi_mouse-palm {
+      0%, 26%, 51%, 56%, 81%, 100% { transform: none }
+      36%, 66% { transform: scale(1.05,.955) }
+      44%, 74% { transform: scale(.98,1.03) }
+      88% { transform: scale(1.018,.985) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_mouse .load, svg.mi_mouse:hover .replay { animation: none }
+    }
+  </style>
+  <g class="shell load">
+    <g class="shell replay">
+      <g class="left load" fill="#E72051">
+        <g class="left replay">
+          <path d="M4.8 8.43C4.8 5.07 7.25 2.22 10.39 1.72C10.87 1.64 11.25 1.97 11.25 2.46V8.4Q11.25 9.15 10.5 9.15H5.55Q4.8 9.15 4.8 8.43Z"/>
+        </g>
+      </g>
+      <g class="right load">
+        <g class="right replay">
+          <path d="M19.2 8.43C19.2 5.07 16.75 2.22 13.61 1.72C13.13 1.64 12.75 1.97 12.75 2.46V8.4Q12.75 9.15 13.5 9.15H18.45Q19.2 9.15 19.2 8.43Z"/>
+        </g>
+      </g>
+      <g class="palm load">
+        <g class="palm replay">
+          <path d="M5.6 10.65H18.4Q19.2 10.65 19.2 11.45V15.1A7.2 7.2 0 0 1 4.8 15.1V11.45Q4.8 10.65 5.6 10.65Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
