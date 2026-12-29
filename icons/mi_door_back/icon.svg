@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_door_back">
+  <style>
+    @keyframes mi_door_back_swing {
+      0%, 100% { transform: perspective(70px) rotateY(0deg) scaleX(1) }
+      14% { transform: perspective(70px) rotateY(2deg) scaleX(1.016) }
+      42% { transform: perspective(70px) rotateY(-36deg) scaleX(1) }
+      53% { transform: perspective(70px) rotateY(-33deg) scaleX(1) }
+      73% { transform: perspective(70px) rotateY(3deg) scaleX(1.034) }
+      85% { transform: perspective(70px) rotateY(-8deg) scaleX(.988) }
+    }
+    @keyframes mi_door_back_press {
+      0%, 100% { transform: translateY(0) scale(1) }
+      13% { transform: translateY(.48px) scale(1.14,.78) }
+      27% { transform: translateY(-.14px) scale(.98,1.11) }
+      46%, 58% { transform: translateY(0) scale(1.16,1) }
+      76% { transform: translateY(.22px) scale(.88,1.08) }
+      87% { transform: translateY(-.09px) scale(1.1,.96) }
+    }
+    .mi_door_back_leaf {
+      transform-origin: 20px 19.8px;
+      --mi_door_back_motion: mi_door_back_swing;
+    }
+    .mi_door_back_knob {
+      transform-origin: 9.7px 12px;
+      --mi_door_back_motion: mi_door_back_press;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_door_back .mi_door_back_load,
+      svg.mi_door_back:hover .mi_door_back_replay {
+        animation: var(--mi_door_back_motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+  </style>
+  <g class="mi_door_back_leaf mi_door_back_load">
+    <g class="mi_door_back_leaf mi_door_back_replay">
+      <path fill="#977AFF" d="M4 21V4.55A2.8 2.8 0 0 1 6.8 1.75H17.2A2.8 2.8 0 0 1 20 4.55V21Z"/>
+      <g class="mi_door_back_knob mi_door_back_load">
+        <g class="mi_door_back_knob mi_door_back_replay">
+          <circle cx="9.7" cy="12" r="1.23" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="1.75" y="19.8" width="20.5" height="2.45" rx="1.225" fill="#7045E8"/>
+</svg>
