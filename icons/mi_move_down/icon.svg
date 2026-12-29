@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_move_down" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    @keyframes mi_move_down_arc {
+      0%, 5% { stroke-dashoffset: 99 }
+      50%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_move_down_tip {
+      0%, 5% { transform: translate(-.45px,-11.875px) rotate(180deg) scale(0) }
+      9% { transform: translate(-2px,-11.875px) rotate(180deg) scale(.46) }
+      18% { transform: translate(-6px,-10.3px) rotate(135deg) scale(.56) }
+      28% { transform: translate(-7.8px,-5.95px) rotate(90deg) scale(.51) }
+      38% { transform: translate(-6px,-1.6px) rotate(45deg) scale(.7) }
+      47% { transform: translateX(-2px) scale(.84) }
+      55% { transform: translateX(.58px) scale(1.08,.92) }
+      68% { transform: translateX(-.29px) scale(.93,1.05) }
+      82% { transform: translateX(.09px) scale(1.02,.98) }
+      100% { transform: none }
+    }
+    @keyframes mi_move_down_release {
+      0%, 45%, 100% { transform: none }
+      13% { transform: translateY(-.34px) scale(1.07,.88) }
+      26% { transform: translateY(.32px) scale(.94,1.09) }
+      36% { transform: translateY(-.1px) scale(1.02,.97) }
+    }
+    @keyframes mi_move_down_fill {
+      0%, 17% { transform: translateY(-9.75px) }
+      30% { transform: translateY(-8.75px) scale(.72,1.16) }
+      43% { transform: translateY(-4.8px) scale(.59,1.52) }
+      56% { transform: translateY(.26px) scale(.86,1.08) }
+      62%, 100% { transform: none }
+    }
+    @keyframes mi_move_down_land {
+      0%, 54%, 100% { transform: none }
+      64% { transform: translateY(.67px) scale(1.1,.83) }
+      77% { transform: translateY(-.37px) scale(.95,1.1) }
+      89% { transform: translateY(.12px) scale(1.024,.966) }
+    }
+    svg.mi_move_down .arc { --move: mi_move_down_arc }
+    svg.mi_move_down .tip { --move: mi_move_down_tip; transform-origin: 10.45px 16.875px }
+    svg.mi_move_down .source { --move: mi_move_down_release; transform-origin: 17.75px 7.125px }
+    svg.mi_move_down .drop { --move: mi_move_down_fill; transform-origin: 17.75px 16.875px }
+    svg.mi_move_down .target { --move: mi_move_down_land; transform-origin: 17.75px 16.875px }
+    svg.mi_move_down .run > * { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_move_down .run,
+      svg.mi_move_down:hover .run > * { animation: var(--move) .8s ease-in-out }
+      svg.mi_move_down .run.arc,
+      svg.mi_move_down .run.tip,
+      svg.mi_move_down:hover .run.arc > *,
+      svg.mi_move_down:hover .run.tip > * { animation-timing-function: linear }
+      svg.mi_move_down:hover .run { animation-name: none }
+    }
+  </style>
+  <g fill="none" stroke="#22CA91" stroke-linecap="round" stroke-linejoin="round">
+    <g class="run arc" stroke-width="2.3" stroke-dasharray="105 110">
+      <path pathLength="100" d="M10 5H8.6C5.21 5 2.65 7.34 2.65 10.94S5.21 16.875 8.6 16.875H9.85"/>
+    </g>
+    <g class="run tip" stroke="#08B67F" stroke-width="2.35">
+      <path d="M7.78 14.4 10.45 16.875 7.78 19.35"/>
+    </g>
+  </g>
+  <g class="run source">
+    <rect x="14" y="4.5" width="7.5" height="5.25" rx="1.25" fill="none" stroke="#22CA91" stroke-width="2"/>
+  </g>
+  <g class="run target">
+    <g>
+      <rect x="14" y="14.25" width="7.5" height="5.25" rx="1.25" fill="none" stroke="#22CA91" stroke-width="2"/>
+      <g class="run drop">
+        <rect x="14.45" y="14.63" width="6.6" height="4.49" rx=".86"/>
+      </g>
+    </g>
+  </g>
+</svg>
