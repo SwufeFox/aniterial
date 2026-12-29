@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_10k" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_10k .mi_10k_part,
+    svg.mi_10k:hover .mi_10k_part > g {
+      transform-origin:var(--mi_10k_pivot);
+      animation:var(--mi_10k_motion) 800ms cubic-bezier(.35,0,.25,1);
+    }
+    svg.mi_10k:hover .mi_10k_part { animation-duration:0s }
+    @keyframes mi_10k_badge {
+      0%,100% { transform:none }
+      14% { transform:translateY(.58px) scale(1.055,.91) }
+      32% { transform:translateY(-.44px) scale(.968,1.062) }
+      51% { transform:translateY(.22px) scale(1.022,.968) }
+      72% { transform:translateY(-.09px) scale(.992,1.013) }
+    }
+    @keyframes mi_10k_one {
+      0%,81%,100% { transform:none }
+      15% { transform:scale(1.08,.74) }
+      31% { transform:translateY(-.55px) scale(.95,1.23) }
+      47% { transform:scale(1.04,.9) }
+      62% { transform:scale(.98,1.046) }
+    }
+    @keyframes mi_10k_zero {
+      0%,12%,91%,100% { transform:none }
+      26% { transform:translateY(.78px) scale(.84,.77) }
+      43% { transform:translateY(-1px) scale(1.065,1.21) }
+      58% { transform:translateY(.43px) scale(1.055,.9) }
+      74% { transform:translateY(-.15px) scale(.98,1.055) }
+    }
+    @keyframes mi_10k_k {
+      0%,25%,100% { transform:none }
+      39% { transform:translateY(.53px) scale(.84,.86) }
+      55% { transform:translateY(-.76px) scale(1.13,1.16) }
+      71% { transform:translateY(.26px) scale(.95,.94) }
+      86% { transform:translateY(-.08px) scale(1.024,1.025) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_10k .mi_10k_part, svg.mi_10k:hover .mi_10k_part > g { animation:none }
+    }
+  </style>
+  <g class="mi_10k_part" style="--mi_10k_motion:mi_10k_badge;--mi_10k_pivot:12px 12px">
+    <g>
+      <path fill="#157BE7" d="M2 18h20v1a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3Z"/>
+      <rect fill="#339CFF" x="2" y="2" width="20" height="19.15" rx="3"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round">
+        <g class="mi_10k_part" style="--mi_10k_motion:mi_10k_one;--mi_10k_pivot:7.27px 15.59px">
+          <g><path d="M4.85 9.56 6.48 8.8v6"/></g>
+        </g>
+        <g class="mi_10k_part" style="--mi_10k_motion:mi_10k_zero;--mi_10k_pivot:11.1px 11.8px">
+          <g><path d="M10.39 8.8h1.41c.7 0 1.06.36 1.06 1.06v3.88c0 .7-.36 1.06-1.06 1.06h-1.41c-.7 0-1.06-.36-1.06-1.06V9.86c0-.7.36-1.06 1.06-1.06Z"/></g>
+        </g>
+        <g class="mi_10k_part" style="--mi_10k_motion:mi_10k_k;--mi_10k_pivot:14.92px 11.8px">
+          <g><path d="M15.71 8.8v6m3.4-6-3 2.88 3.08 3.12"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
