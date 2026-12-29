@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_no_luggage" fill="#734EE8">
+  <style>
+    .mi_no_luggage_roll { --mi_no_luggage_action: mi_no_luggage_brake; transform-origin: 12px 21.6px }
+    .mi_no_luggage_grip { --mi_no_luggage_action: mi_no_luggage_recoil; transform-origin: 12px 5.3px }
+    .mi_no_luggage_stripe { --mi_no_luggage_action: mi_no_luggage_draw; stroke-dasharray: 26 32 }
+    .mi_no_luggage_again { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_no_luggage .mi_no_luggage_once,
+      svg.mi_no_luggage:hover .mi_no_luggage_again {
+        animation: var(--mi_no_luggage_action) .8s cubic-bezier(.32,0,.25,1)
+      }
+      svg.mi_no_luggage:hover .mi_no_luggage_once { transform: none !important }
+    }
+    @keyframes mi_no_luggage_brake {
+      0%   { transform: translateX(-3px) rotate(-3.5deg) scale(.98,1) }
+      28%  { transform: translateX(.55px) rotate(5deg) scale(1.055,.927) }
+      47%  { transform: translateX(-.16px) rotate(-1.7deg) scale(.985,1.018) }
+      62%  { transform: none }
+      73%  { transform: translateX(.12px) rotate(1deg) scale(1.025,.962) }
+      86%  { transform: scale(.994,1.009) }
+      100% { transform: none }
+    }
+    @keyframes mi_no_luggage_recoil {
+      0%   { transform: scaleY(.84) }
+      22%  { transform: scaleY(1.035) }
+      35%  { transform: scaleY(.61) }
+      52%  { transform: scaleY(1.065) }
+      66%  { transform: none }
+      78%  { transform: scaleY(.83) }
+      91%  { transform: scaleY(1.03) }
+      100% { transform: none }
+    }
+    @keyframes mi_no_luggage_draw {
+      0%,32% { stroke-dashoffset: 27 }
+      78%,100% { stroke-dashoffset: 0 }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_luggage_cut" x="0" y="0" width="24" height="24" maskUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_no_luggage_stripe mi_no_luggage_once">
+        <g class="mi_no_luggage_again">
+          <path d="M3.45 4.2 20.55 21.3" stroke="black" stroke-width="3.55" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_no_luggage_cut)">
+    <g class="mi_no_luggage_roll mi_no_luggage_once">
+      <g class="mi_no_luggage_again">
+        <rect x="7" y="20.85" width="2.65" height="1.65" rx=".825"/>
+        <rect x="14.35" y="20.85" width="2.65" height="1.65" rx=".825"/>
+        <g class="mi_no_luggage_grip mi_no_luggage_once">
+          <g class="mi_no_luggage_again">
+            <path d="M9.3 5.85V3.7Q9.3 2.4 10.6 2.4H13.4Q14.7 2.4 14.7 3.7V5.85" fill="none" stroke="#734EE8" stroke-width="1.8"/>
+          </g>
+        </g>
+        <rect x="5.2" y="5.3" width="13.6" height="15.15" rx="3.1" fill="#977AFF"/>
+        <path d="M8.6 8.45V17.15M12 8.45V17.15M15.4 8.45V17.15" stroke="#FFF" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_no_luggage_stripe mi_no_luggage_once">
+    <g class="mi_no_luggage_again">
+      <path d="M3.45 4.2 20.55 21.3" stroke="#734EE8" stroke-width="2.15" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
