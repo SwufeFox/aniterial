@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_web_asset" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_web_asset_snap {
+      0%   { transform: translate(-6.6px,2.6px) scale(.27,.92) }
+      24%  { transform: translateY(.5px) scale(1.045,.88) }
+      41%  { transform: translateY(-.32px) scale(.965,1.045) }
+      58%  { transform: translateY(.18px) scale(1.019,.974) }
+      76%  { transform: translateY(-.08px) scale(.994,1.012) }
+      94%,100% { transform: none }
+    }
+    @keyframes mi_web_asset_unfurl {
+      0%,18% { transform: translateY(-1.1px) scaleY(.07) }
+      56%    { transform: translateY(0) scaleY(1.09) }
+      73%    { transform: scaleY(.954) }
+      88%    { transform: scaleY(1.014) }
+      100%   { transform: none }
+    }
+    @keyframes mi_web_asset_rim {
+      0%,35% { opacity: 0; transform: scaleX(.35) }
+      64%    { opacity: 1; transform: scaleX(1.012) }
+      81%    { transform: scaleX(.975) }
+      100%   { transform: none }
+    }
+    svg.mi_web_asset .snap, svg.mi_web_asset .unfurl { transform-origin: 12px 8.5px }
+    svg.mi_web_asset .rim { transform-origin: 12px 20px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_web_asset .snap { --motion: mi_web_asset_snap }
+      svg.mi_web_asset .unfurl { --motion: mi_web_asset_unfurl }
+      svg.mi_web_asset .rim { --motion: mi_web_asset_rim }
+      svg.mi_web_asset .enter, svg.mi_web_asset:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.25,1) both;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="snap enter" fill="#339CFF">
+    <g class="snap replay">
+      <g class="unfurl enter">
+        <g class="unfurl replay">
+          <path d="M1.75 8H5v.5q-1 0-1 1v7.1c0 1.18.72 1.9 1.9 1.9h12.2c1.18 0 1.9-.72 1.9-1.9V9.5q0-1-1-1V8h3.25v8.75c0 2.52-1.48 4-4 4H5.75c-2.52 0-4-1.48-4-4Z"/>
+          <g class="rim enter">
+            <g class="rim replay">
+              <path fill="#1187EE" d="M1.98 18.27c.62 1.08 1.93 1.68 3.77 1.68h12.5c1.84 0 3.15-.6 3.77-1.68-.5 1.58-1.82 2.48-3.77 2.48H5.75c-1.95 0-3.27-.9-3.77-2.48Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path d="M1.75 8.5V7.25c0-2.52 1.48-4 4-4h12.5c2.52 0 4 1.48 4 4V8.5Z"/>
+      <path fill="#62BDFF" d="M1.82 6.42c.29-2.01 1.71-3.17 3.93-3.17h12.5c2.22 0 3.64 1.16 3.93 3.17-.64-1.49-2.02-2.29-3.93-2.29H5.75c-1.91 0-3.29.8-3.93 2.29Z"/>
+    </g>
+  </g>
+</svg>
