@@ -1432,5 +1432,6 @@ const gallery = {
   "mi_directions_bus_filled": [7, "directions_bus_filled"],
   "mi_emoji_transportation": [7, "emoji_transportation"],
   "mi_fire_truck": [7, "fire_truck"],
-  "mi_tire_repair": [7, "tire_repair"]
+  "mi_tire_repair": [7, "tire_repair"],
+  "mi_directions_railway": [7, "directions_railway", "directions_train"]
 }

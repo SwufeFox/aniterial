@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_directions_railway">
+  <style>
+    .mi_directions_railway_train {
+      --mi_directions_railway_motion: mi_directions_railway_arrive;
+      transform-origin: 12px 12px;
+    }
+    .mi_directions_railway_track {
+      --mi_directions_railway_motion: mi_directions_railway_brake;
+      transform-origin: 12px 20px;
+    }
+    .mi_directions_railway_cab {
+      --mi_directions_railway_motion: mi_directions_railway_spring;
+      transform-origin: 12px 20.25px;
+    }
+    .mi_directions_railway_glass {
+      --mi_directions_railway_motion: mi_directions_railway_dip;
+      transform-origin: 12px 8.5px;
+    }
+    .mi_directions_railway_lamp {
+      --mi_directions_railway_motion: mi_directions_railway_flash;
+      transform-origin: 12px 15.75px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_directions_railway .mi_directions_railway_part {
+        animation: var(--mi_directions_railway_motion) 0.8s ease-in-out;
+      }
+      svg.mi_directions_railway:hover .mi_directions_railway_part {
+        animation-name: var(--mi_directions_railway_motion), var(--mi_directions_railway_motion);
+      }
+    }
+    @keyframes mi_directions_railway_arrive {
+      0% { transform: translateY(-1.4px) scale(.56); animation-timing-function: cubic-bezier(.48,.03,.56,1); }
+      42% { transform: translateY(.36px) scale(1.045); }
+      64% { transform: scale(.989); }
+      81% { transform: scale(1.006); }
+      100% { transform: none; }
+    }
+    @keyframes mi_directions_railway_brake {
+      0% { transform: scale(.85,1.25); }
+      36% { transform: scale(1.08,1.04); }
+      52% { transform: translateY(.25px) scale(1.2,.76); }
+      68% { transform: scale(.95,1.09); }
+      83% { transform: scale(1.025,.96); }
+      100% { transform: none; }
+    }
+    @keyframes mi_directions_railway_spring {
+      0%,34% { transform: none; }
+      48% { transform: translateY(.52px) scale(1.085,.876); }
+      64% { transform: translateY(-.25px) scale(.975,1.043); }
+      78% { transform: translateY(.12px) scale(1.016,.98); }
+      90% { transform: scale(.995,1.006); }
+      100% { transform: none; }
+    }
+    @keyframes mi_directions_railway_dip {
+      0%,39% { transform: none; }
+      53% { transform: translateY(.48px) scale(1,.92); }
+      69% { transform: translateY(-.23px) scale(1,1.045); }
+      84% { transform: translateY(.09px); }
+      100% { transform: none; }
+    }
+    @keyframes mi_directions_railway_flash {
+      0%,14% { transform: scale(.65); opacity: .5; }
+      36% { transform: scale(1.38); opacity: 1; }
+      54% { transform: scale(.84,1.02); }
+      70% { transform: scale(1.12); }
+      85% { transform: scale(.96); }
+      100% { transform: none; opacity: 1; }
+    }
+  </style>
+  <g class="mi_directions_railway_part mi_directions_railway_train">
+    <g class="mi_directions_railway_part mi_directions_railway_track">
+      <path fill="#007D68" d="M8.2 18.8h7.6l2.34 2.52c.34.37.08.93-.41.93H6.27c-.49 0-.75-.56-.41-.93Z"/>
+    </g>
+    <g class="mi_directions_railway_part mi_directions_railway_cab" fill="white">
+      <path fill="#22CA91" d="M12 1.75c4.66 0 8 1.28 8 4.35v10.4a3.75 3.75 0 0 1-3.75 3.75h-8.5A3.75 3.75 0 0 1 4 16.5V6.1c0-3.07 3.34-4.35 8-4.35Z"/>
+      <g class="mi_directions_railway_part mi_directions_railway_glass">
+        <rect x="6" y="6" width="12" height="5" rx="1.35"/>
+      </g>
+      <g class="mi_directions_railway_part mi_directions_railway_lamp">
+        <circle cx="12" cy="15.75" r="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
