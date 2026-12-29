@@ -1935,5 +1935,6 @@ const gallery = {
   "mi_announcement": [3, "announcement"],
   "mi_mms": [3, "mms"],
   "mi_campaign": [3, "campaign"],
-  "mi_feedback": [3, "feedback"]
+  "mi_feedback": [3, "feedback"],
+  "mi_live_help": [3, "live_help"]
 }
