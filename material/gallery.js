@@ -836,5 +836,6 @@ const gallery = {
   "mi_broadcast_on_home": [4, "broadcast_on_home"],
   "mi_broadcast_on_personal": [4, "broadcast_on_personal"],
   "mi_rss_feed": [4, "rss_feed"],
-  "mi_sensors": [4, "sensors"]
+  "mi_sensors": [4, "sensors"],
+  "mi_sensors_off": [4, "sensors_off"]
 }
