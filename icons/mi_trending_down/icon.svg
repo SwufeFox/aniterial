@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_trending_down" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_trending_down_plot {
+      0% { stroke-dashoffset: 86; animation-timing-function: ease-in }
+      25%,31% { stroke-dashoffset: 61 }
+      45%,50% { stroke-dashoffset: 36; animation-timing-function: ease-in }
+      67% { stroke-dashoffset: 0 }
+      79% { stroke-dashoffset: 4 }
+      92%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_trending_down_dive {
+      0% { transform: translate(-14.2px,-6px) scale(.8); animation-timing-function: ease-in }
+      25% { transform: translate(-10.1px,-1.9px) rotate(-12deg) scale(1.04,.86) }
+      31% { transform: translate(-10.1px,-1.9px) rotate(-86deg) scale(.9) }
+      45% { transform: translate(-6px,-6px) rotate(-77deg) scale(.93) }
+      50% { transform: translate(-6px,-6px) rotate(-4deg) scale(.95); animation-timing-function: ease-in }
+      67% { transform: translate(.42px,1.03px) scale(1.06,.83) }
+      80% { transform: translate(-.68px,-.82px) rotate(-4deg) scale(.96,1.08) }
+      91% { transform: translate(.12px,.23px) scale(1.02,.97) }
+      100% { transform: none }
+    }
+    .mi_trending_down .head, .mi_trending_down .head > g { transform-origin: 19.6px 15.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_trending_down .line, svg.mi_trending_down:hover .line > g { animation: mi_trending_down_plot .8s ease-in-out }
+      .mi_trending_down .head, svg.mi_trending_down:hover .head > g { animation: mi_trending_down_dive .8s ease-in-out }
+      svg.mi_trending_down:hover .head { transform: none !important }
+    }
+  </style>
+  <g class="line" fill="none" stroke="#339CFF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 102">
+    <g>
+      <path pathLength="100" d="M3.1 7.1 9.5 13.5 13.6 9.4 19.6 15.4"/>
+    </g>
+  </g>
+  <g class="head" fill="#0085FF">
+    <g>
+      <path d="M21.15 13.15a.76.76 0 0 1 1.3.54v3.71a.85.85 0 0 1-.85.85h-3.71a.76.76 0 0 1-.54-1.3Z"/>
+    </g>
+  </g>
+</svg>
