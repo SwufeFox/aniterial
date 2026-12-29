@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_imagesearch_roller" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_imagesearch_roller_sweep {
+      transform-origin:13.5px 5.25px;
+      --prep:translate(-.2px,-.55px) rotate(2deg);
+      --press:translate(.35px,3.6px) rotate(-4deg);
+      --lift:translate(-.32px,-.75px) rotate(-1.2deg);
+      --bounce:translate(.08px,.55px) rotate(.7deg);
+    }
+    .mi_imagesearch_roller_arm {
+      transform-origin:13.5px 5.25px;
+      --prep:scaleY(1.025);
+      --press:scaleY(.76);
+      --lift:scaleY(1.06);
+      --bounce:scaleY(.96);
+    }
+    .mi_imagesearch_roller_grip {
+      transform-origin:13.5px 14px;
+      --prep:rotate(9deg);
+      --press:rotate(-12deg) scale(1.04,.97);
+      --lift:rotate(6deg);
+      --bounce:rotate(-2.5deg);
+    }
+    .mi_imagesearch_roller_roll {
+      transform-origin:13.5px 5.25px;
+      --prep:scale(.98,1.045);
+      --press:scale(1.05,.83);
+      --lift:scale(.98,1.025);
+      --bounce:scale(1.015,.965);
+    }
+    .mi_imagesearch_roller_surface {
+      transform-origin:13.5px 1.8px;
+      --prep:scaleY(.94);
+      --press:translateY(1.25px);
+      --lift:scaleY(.88);
+      --bounce:translateY(.28px);
+    }
+    @keyframes mi_imagesearch_roller_stroke {
+      13% {transform:var(--prep)}
+      39% {transform:var(--press)}
+      64% {transform:var(--lift)}
+      81% {transform:var(--bounce)}
+    }
+    @keyframes mi_imagesearch_roller_replay {
+      13% {transform:var(--prep)}
+      39% {transform:var(--press)}
+      64% {transform:var(--lift)}
+      81% {transform:var(--bounce)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_imagesearch_roller .mi_imagesearch_roller_move {
+        animation:mi_imagesearch_roller_stroke .8s ease-in-out;
+      }
+      svg.mi_imagesearch_roller .mi_imagesearch_roller_grip {
+        animation-duration:.72s;
+        animation-delay:.08s;
+      }
+      svg.mi_imagesearch_roller:hover .mi_imagesearch_roller_move {
+        animation-name:mi_imagesearch_roller_stroke,mi_imagesearch_roller_replay;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mi_imagesearch_roller_move mi_imagesearch_roller_sweep" fill="#E1AB44">
+    <g class="mi_imagesearch_roller_move mi_imagesearch_roller_arm">
+      <path d="M6 5.25H4.1Q2.6 5.25 2.6 6.75V9.5Q2.6 11.25 4.35 11.25H12Q13.5 11.25 13.5 12.75V15" fill="none" stroke="#E1AB44" stroke-width="1.8" stroke-linecap="round"/>
+      <g class="mi_imagesearch_roller_move mi_imagesearch_roller_grip">
+        <rect x="10.75" y="13.9" width="5.5" height="8.35" rx="2.4"/>
+        <rect x="10.75" y="13.9" width="5.5" height="7.05" rx="2.4" fill="#FFC544"/>
+      </g>
+    </g>
+    <g class="mi_imagesearch_roller_move mi_imagesearch_roller_roll">
+      <rect x="4.8" y="1.8" width="17.4" height="6.9" rx="2.3"/>
+      <g class="mi_imagesearch_roller_move mi_imagesearch_roller_surface">
+        <rect x="4.8" y="1.8" width="17.4" height="5.65" rx="2.3" fill="#FFC544"/>
+      </g>
+    </g>
+  </g>
+</svg>
