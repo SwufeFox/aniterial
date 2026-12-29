@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_credit_card" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_credit_card_swipe {
+      0%,100% { transform: none }
+      20% {
+        transform: translate(-2.55px,.55px) rotate(-6deg) skewX(-1deg) scale(.81,1.045);
+        animation-timing-function: cubic-bezier(.5,0,.77,.42)
+      }
+      33% {
+        transform: translate(0,-.2px) rotate(-1deg) skewX(-7deg) scale(1.03,.9);
+        animation-timing-function: cubic-bezier(.23,.58,.5,1)
+      }
+      46% { transform: translate(2.65px,-.7px) rotate(5.5deg) skewX(1deg) scale(.8,1.035) }
+      63% { transform: translate(-.55px,.18px) rotate(-2.6deg) skewX(1deg) scale(1.035,.96) }
+      80% { transform: translate(.2px,-.06px) rotate(.9deg) scale(.988,1.015) }
+    }
+    @keyframes mi_credit_card_drag {
+      0%,8%,100% { transform: none }
+      24% { transform: translate(1.55px,.25px) scale(.845,.92) }
+      39% { transform: translate(-3.6px,.7px) scale(.64,.76) }
+      54% { transform: translate(1.9px,.48px) scale(.81,1.23) }
+      70% { transform: translate(-.75px,-.28px) scale(.925,.93) }
+      85% { transform: translate(.26px,.12px) scale(.974,1.035) }
+    }
+    .mi_credit_card_body, svg.mi_credit_card:hover .mi_credit_card_replay {
+      transform-origin: 12px 12px;
+      animation: mi_credit_card_swipe .8s ease-in-out
+    }
+    .mi_credit_card_stripe, svg.mi_credit_card:hover .mi_credit_card_reread {
+      transform-origin: 12px 10px;
+      animation: mi_credit_card_drag .8s ease-in-out
+    }
+    svg.mi_credit_card:hover .mi_credit_card_body,
+    svg.mi_credit_card:hover .mi_credit_card_stripe { transform: none !important }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_credit_card g { animation: none !important }
+    }
+  </style>
+  <g class="mi_credit_card_replay">
+    <g class="mi_credit_card_body">
+      <rect x="2" y="4" width="20" height="16" rx="2.8" fill="#977AFF"/>
+      <g fill="#fff">
+        <rect x="4" y="6" width="16" height="2.25" rx="1"/>
+        <rect x="4" y="11.6" width="16" height="6.4" rx="1.2"/>
+      </g>
+      <g class="mi_credit_card_reread">
+        <g class="mi_credit_card_stripe">
+          <rect x="2" y="8" width="20" height="4" fill="#734EE8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
