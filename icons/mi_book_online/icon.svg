@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_book_online" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_book_online_phone {
+      0%,100% { transform:none }
+      12% { transform:translateY(.3px) scale(1.06,.94) }
+      31% { transform:translateY(-.14px) scale(.97,1.025) }
+      49% { transform:translateY(.2px) scale(1.03,.97) }
+      70% { transform:translateY(-.08px) scale(.99,1.01) }
+    }
+    @keyframes mi_book_online_issue {
+      0% { transform:translateY(5px) scale(.48,.24) }
+      13% { transform:translateY(5.55px) scale(.68,.13) }
+      36% { transform:translateY(-.85px) rotate(-4deg) scale(.93,1.13) }
+      51% { transform:translateY(.55px) rotate(2deg) scale(1.07,.88) }
+      65% { transform:translateY(-.28px) scale(.97,1.05) }
+      81% { transform:translateY(.1px) scale(1.02,.98) }
+      100% { transform:none }
+    }
+    @keyframes mi_book_online_punch {
+      0% { transform:scale(0) }
+      25% { transform:scale(1.42) }
+      46% { transform:scale(.78) }
+      68% { transform:scale(1.1) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_book_online_play, svg.mi_book_online:hover .mi_book_online_replay {
+        transform-origin:12px var(--mi_book_online_y,12px);
+        animation:var(--mi_book_online_action) calc(.8s - var(--mi_book_online_lag,0s)) ease-in-out var(--mi_book_online_lag,0s) both;
+      }
+    }
+  </style>
+  <g class="mi_book_online_replay" style="--mi_book_online_action:mi_book_online_phone">
+    <g class="mi_book_online_play" fill="#fff">
+      <rect x="5" y="1.5" width="14" height="21" rx="2.9" fill="#339CFF"/>
+      <rect x="6.4" y="4.7" width="11.2" height="14.6" rx="1.35"/>
+      <g fill="#075CCB">
+        <rect x="10.4" y="2.55" width="3.2" height="1.1" rx=".55"/>
+        <rect x="9.5" y="20.35" width="5" height="1.1" rx=".55"/>
+      </g>
+      <g class="mi_book_online_replay" style="--mi_book_online_action:mi_book_online_issue">
+        <g class="mi_book_online_play">
+          <path fill="#087BEB" d="M8.85 7h6.3a1.35 1.35 0 0 1 1.35 1.35v2.15a1.5 1.5 0 0 0 0 3v2.15A1.35 1.35 0 0 1 15.15 17h-6.3a1.35 1.35 0 0 1-1.35-1.35V13.5a1.5 1.5 0 0 0 0-3V8.35A1.35 1.35 0 0 1 8.85 7Z"/>
+          <g style="--mi_book_online_action:mi_book_online_punch">
+            <g class="mi_book_online_replay" style="--mi_book_online_lag:.32s;--mi_book_online_y:9.2px">
+              <g class="mi_book_online_play"><circle cx="12" cy="9.2" r=".89"/></g>
+            </g>
+            <g class="mi_book_online_replay" style="--mi_book_online_lag:.416s">
+              <g class="mi_book_online_play"><circle cx="12" cy="12" r=".89"/></g>
+            </g>
+            <g class="mi_book_online_replay" style="--mi_book_online_lag:.512s;--mi_book_online_y:14.8px">
+              <g class="mi_book_online_play"><circle cx="12" cy="14.8" r=".89"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
