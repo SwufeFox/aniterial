@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bookmark" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_bookmark_ribbon, .mi_bookmark_ribbon > g { transform-origin: 12px 2px }
+    .mi_bookmark_tail, .mi_bookmark_tail > g { transform-origin: 12px 8.25px }
+    .mi_bookmark_glint, .mi_bookmark_glint > g { transform-origin: 7px 4.7px }
+
+    @keyframes mi_bookmark_drop {
+      0%, 100% { transform: none }
+      19% { transform: translateY(.45px) scale(1.09,.91) }
+      43% { transform: translateY(-.25px) scale(.94,1.035) }
+      63% { transform: translateY(.15px) scale(1.035,.97) }
+      81% { transform: scale(.987,1.012) }
+    }
+    @keyframes mi_bookmark_unfold {
+      0%, 100% { transform: none }
+      22% { transform: skewX(-10deg) scaleY(.48) }
+      48% { transform: skewX(5deg) scaleY(1.05) }
+      67% { transform: skewX(-3deg) scaleY(.91) }
+      84% { transform: skewX(1.25deg) scaleY(1.03) }
+    }
+    @keyframes mi_bookmark_shine {
+      0%, 10%, 100% { transform: none }
+      33% { transform: translate(.7px,.9px) rotate(-19deg) scale(.35) }
+      56% { transform: translate(.3px,.2px) rotate(7deg) scale(1.26) }
+      73% { transform: translateY(.25px) rotate(-4deg) scale(.88) }
+      89% { transform: scale(1.05) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_bookmark_ribbon > g, svg.mi_bookmark:hover .mi_bookmark_ribbon {
+        animation: mi_bookmark_drop .8s ease-in-out
+      }
+      .mi_bookmark_tail > g, svg.mi_bookmark:hover .mi_bookmark_tail {
+        animation: mi_bookmark_unfold .8s cubic-bezier(.4,0,.3,1)
+      }
+      .mi_bookmark_glint > g, svg.mi_bookmark:hover .mi_bookmark_glint {
+        animation: mi_bookmark_shine .8s ease-in-out
+      }
+      svg.mi_bookmark:hover .mi_bookmark_start { transform: none !important }
+    }
+  </style>
+  <g class="mi_bookmark_ribbon" fill="#FFC544">
+    <g class="mi_bookmark_start">
+      <g class="mi_bookmark_tail">
+        <g class="mi_bookmark_start">
+          <path d="M4.25 8H19.75V20.1C19.75 21.88 18.48 22.62 17.04 21.61L12.71 18.57Q12 18.07 11.29 18.57L6.96 21.61C5.52 22.62 4.25 21.88 4.25 20.1Z"/>
+        </g>
+      </g>
+      <path d="M4.25 8.35V5.65C4.25 3.19 5.44 2 7.9 2H16.1C18.56 2 19.75 3.19 19.75 5.65V8.35Z"/>
+      <g class="mi_bookmark_glint" fill="#FFE19D">
+        <g class="mi_bookmark_start">
+          <path d="M5.21 6.04C5.21 4.15 6.59 2.87 8.42 2.87C9.59 2.87 9.71 4.07 8.62 4.35C7.56 4.62 7 5.16 6.65 6.21C6.3 7.23 5.21 7.09 5.21 6.04Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
