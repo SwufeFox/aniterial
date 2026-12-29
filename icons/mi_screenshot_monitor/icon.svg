@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_screenshot_monitor" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    .mi_screenshot_monitor .foot { --motion:mi_screenshot_monitor_foot; transform-origin:12px 21.75px }
+    .mi_screenshot_monitor .body { --motion:mi_screenshot_monitor_body; transform-origin:12px 18.5px }
+    .mi_screenshot_monitor .glass { --motion:mi_screenshot_monitor_flash; transform-origin:12px 10.5px }
+    .mi_screenshot_monitor .corner { --motion:mi_screenshot_monitor_focus; transform-origin:7.6px 8.6px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_screenshot_monitor .start, svg.mi_screenshot_monitor:hover .again {
+        animation:var(--motion) .8s ease-in-out
+      }
+    }
+    @keyframes mi_screenshot_monitor_focus {
+      0%,100% { transform:none; opacity:1 }
+      26%,31% { transform:translate(2.25px,1.4px) scale(.94); opacity:1 }
+      37% { transform:translate(2px,1.25px) scale(.98); opacity:.06 }
+      55% { transform:translate(-.36px,-.22px) scale(1.04); opacity:1 }
+      70% { transform:translate(.3px,.2px) }
+      84% { transform:translate(-.1px,-.06px) }
+    }
+    @keyframes mi_screenshot_monitor_flash {
+      0%,22%,37%,100% { opacity:1 }
+      30% { opacity:.38 }
+    }
+    @keyframes mi_screenshot_monitor_body {
+      0%,8%,100% { transform:none }
+      29% { transform:scale(1.04,.92) }
+      45% { transform:scale(.963,1.047) }
+      63% { transform:scale(1.02,.97) }
+      79% { transform:scale(.993,1.01) }
+    }
+    @keyframes mi_screenshot_monitor_foot {
+      0%,16%,100% { transform:none }
+      34% { transform:scale(1.14,.85) }
+      52% { transform:scale(.93,1.12) }
+      70% { transform:scale(1.045,.95) }
+      86% { transform:scale(.98,1.02) }
+    }
+  </style>
+  <g class="foot start">
+    <g class="foot again">
+      <path d="M10.4 19.5V17a1.6 1.6 0 0 1 3.2 0v2.5h1.775a1.125 1.125 0 0 1 0 2.25h-6.75a1.125 1.125 0 0 1 0-2.25Z"/>
+      <path fill="#0758EB" d="M7.5 20.625h9a1.125 1.125 0 0 1-1.125 1.125h-6.75A1.125 1.125 0 0 1 7.5 20.625Z"/>
+    </g>
+  </g>
+  <g class="body start">
+    <g class="body again">
+      <rect x="1.5" y="2.5" width="21" height="16" rx="4.8"/>
+      <g class="glass start">
+        <g class="glass again">
+          <rect x="4" y="5" width="16" height="11" rx="2.45" fill="white"/>
+          <g fill="none" stroke="#0758EB" stroke-width="1.8" stroke-linecap="round">
+            <g class="corner start">
+              <g class="corner again">
+                <path d="M6.1 10.1v-2q0-1 1-1h2"/>
+              </g>
+            </g>
+            <g transform="rotate(180 12 10.5)">
+              <g class="corner start">
+                <g class="corner again">
+                  <path d="M6.1 10.1v-2q0-1 1-1h2"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
