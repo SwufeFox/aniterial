@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_2k" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_2k_shell { --mi_2k_motion: mi_2k_press; transform-origin: 12px 12px }
+      .mi_2k_digit { --mi_2k_motion: mi_2k_extend; transform-origin: 8.5px 14.9px }
+      .mi_2k_letter { --mi_2k_motion: mi_2k_spring; transform-origin: 13.75px 14.9px }
+      .mi_2k_leg { --mi_2k_motion: mi_2k_kick; transform-origin: 14.65px 11.75px }
+      svg.mi_2k .mi_2k_start, svg.mi_2k:hover .mi_2k_again {
+        animation: var(--mi_2k_motion) .8s cubic-bezier(.38,0,.26,1);
+      }
+    }
+    @keyframes mi_2k_press {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.54px) scale(1.044,.919) }
+      37% { transform: translateY(-.24px) scale(.957,1.039) }
+      55% { transform: translateY(.22px) scale(1.025,.969) }
+      74% { transform: translateY(-.09px) scale(.989,1.012) }
+    }
+    @keyframes mi_2k_extend {
+      0%, 100% { transform: none; stroke-dashoffset: 0 }
+      16% { transform: scale(1.035,.76); stroke-dashoffset: 23 }
+      38% { transform: scale(.97,1.26); stroke-dashoffset: 4 }
+      47% { stroke-dashoffset: 0 }
+      57% { transform: scale(1.045,.925) }
+      74% { transform: scale(.99,1.045) }
+      88% { transform: scale(1.005,.99) }
+    }
+    @keyframes mi_2k_spring {
+      0%, 28%, 100% { transform: none }
+      41% { transform: scale(1.03,.85) }
+      59% { transform: translateY(-.29px) scale(.98,1.14) }
+      76% { transform: scale(1.02,.943) }
+      90% { transform: scale(.99,1.021) }
+    }
+    @keyframes mi_2k_kick {
+      0%, 37%, 100% { transform: none }
+      47% { transform: rotate(12deg) }
+      62% { transform: rotate(-21deg) scale(1.13,1) }
+      78% { transform: rotate(7deg) }
+      90% { transform: rotate(-3deg) }
+    }
+  </style>
+  <g class="mi_2k_shell mi_2k_start">
+    <g class="mi_2k_shell mi_2k_again">
+      <path fill="#157BE7" d="M2 17H22V19A3 3 0 0 1 19 22H5A3 3 0 0 1 2 19Z"/>
+      <rect x="2" y="2" width="20" height="19.15" rx="3" fill="#339CFF"/>
+      <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <g class="mi_2k_digit mi_2k_start" stroke-dasharray="102">
+          <g class="mi_2k_digit mi_2k_again">
+            <path pathLength="100" d="M6.75 9.05H9.89Q10.25 9.05 10.25 9.41V11.62Q10.25 11.98 9.89 11.98H7.11Q6.75 11.98 6.75 12.34V14.54Q6.75 14.9 7.11 14.9H10.25"/>
+          </g>
+        </g>
+        <g class="mi_2k_letter mi_2k_start">
+          <g class="mi_2k_letter mi_2k_again">
+            <path d="M13.75 9.05V14.9M13.75 11.75H14.65L17.19 9.05"/>
+            <g class="mi_2k_leg mi_2k_start">
+              <g class="mi_2k_leg mi_2k_again">
+                <path d="M14.65 11.75L17.25 14.9"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
