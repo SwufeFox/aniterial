@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_panorama_fish_eye" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_panorama_fish_eye_focus {
+      0%,100% { transform:scale(1); stroke-width:2.45 }
+      19% { transform:scale(.78,.65); stroke-width:4 }
+      42% { transform:scale(1.055,1.11); stroke-width:2.25 }
+      61% { transform:scale(1,.92); stroke-width:2.8 }
+      78% { transform:scale(.99,1.035); stroke-width:2.4 }
+    }
+    @keyframes mi_panorama_fish_eye_sweep {
+      0%,9% { transform:rotate(0deg) }
+      19% { transform:rotate(-14deg) }
+      73% { transform:rotate(370deg) }
+      87% { transform:rotate(357deg) }
+      100% { transform:rotate(360deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_panorama_fish_eye g { transform-origin:12px 12px }
+      .mi_panorama_fish_eye_focus, svg.mi_panorama_fish_eye:hover .mi_panorama_fish_eye_refocus {
+        animation:mi_panorama_fish_eye_focus .8s ease-in-out;
+      }
+      .mi_panorama_fish_eye_sweep, svg.mi_panorama_fish_eye:hover .mi_panorama_fish_eye_resweep {
+        animation:mi_panorama_fish_eye_sweep .8s ease-in-out;
+      }
+      svg.mi_panorama_fish_eye:hover .mi_panorama_fish_eye_focus {
+        transform:none !important;
+        stroke-width:inherit !important;
+      }
+      svg.mi_panorama_fish_eye:hover .mi_panorama_fish_eye_sweep { transform:none !important }
+    }
+  </style>
+  <g class="mi_panorama_fish_eye_refocus" stroke-width="2.45">
+    <g class="mi_panorama_fish_eye_focus">
+      <circle cx="12" cy="12" r="9" stroke="#22CA91"/>
+      <g class="mi_panorama_fish_eye_resweep">
+        <g class="mi_panorama_fish_eye_sweep">
+          <path d="M4.8 16.8A8.65 8.65 0 0 0 19.2 16.8" stroke="#08A875" stroke-width="1.65" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
