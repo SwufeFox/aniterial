@@ -1559,5 +1559,6 @@ const gallery = {
   "mi_local_dining": [7, "local_dining", "local_restaurant", "restaurant_menu"],
   "mi_local_pizza": [7, "local_pizza"],
   "mi_lunch_dining": [7, "lunch_dining"],
-  "mi_ramen_dining": [7, "ramen_dining"]
+  "mi_ramen_dining": [7, "ramen_dining"],
+  "mi_rice_bowl": [7, "rice_bowl"]
 }
