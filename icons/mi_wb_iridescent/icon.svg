@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wb_iridescent" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_wb_iridescent_ignite {
+      0% { transform: scale(.92,.9); opacity: .46 }
+      11% { transform: scale(1.02,1.04); opacity: .9 }
+      20% { transform: scale(1.075,.71); opacity: .54 }
+      34% { transform: scale(.96,1.16); opacity: 1 }
+      48% { transform: scale(1.035,.94) }
+      64% { transform: scale(.99,1.025) }
+      81%,100% { transform: scale(1) }
+    }
+    @keyframes mi_wb_iridescent_rim {
+      0%,21% { transform: translateY(-.45px) scaleX(.93) }
+      39% { transform: translateY(.27px) scaleX(1.015) }
+      56% { transform: translateY(-.2px) scaleX(.98) }
+      75%,100% { transform: translateY(0) scaleX(1) }
+    }
+    @keyframes mi_wb_iridescent_shine {
+      0% { transform: translateY(1.1px) scale(.38,.06); opacity: 0 }
+      17% { transform: translateY(.44px) scale(.93,.48); opacity: 1 }
+      39% { transform: scale(.96,1.1) }
+      58% { transform: translateY(.25px) scale(1.08,.86) }
+      77% { transform: scale(.98,1.035) }
+      100% { transform: scale(1); opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_wb_iridescent_lamp, svg.mi_wb_iridescent:hover .mi_wb_iridescent_lamp > g {
+        transform-origin: 12px 12px;
+        animation: mi_wb_iridescent_ignite .8s ease-in-out both;
+      }
+      .mi_wb_iridescent_base, svg.mi_wb_iridescent:hover .mi_wb_iridescent_base > rect {
+        transform-origin: 12px 14px;
+        animation: mi_wb_iridescent_rim .8s ease-in-out both;
+      }
+      .mi_wb_iridescent_ray, svg.mi_wb_iridescent:hover .mi_wb_iridescent_ray > path {
+        transform-origin: 0 0;
+        animation: mi_wb_iridescent_shine calc(800ms - var(--lag)) ease-in-out var(--lag) both;
+      }
+    }
+  </style>
+  <g class="mi_wb_iridescent_lamp">
+    <g>
+      <g class="mi_wb_iridescent_base" fill="#977AFF">
+        <rect x="3.1" y="12.3" width="17.8" height="3.05" rx="1.525"/>
+      </g>
+      <rect x="2.75" y="8.65" width="18.5" height="5.85" rx="1.55"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#FFC544" stroke-width="2.2" stroke-linecap="round">
+    <g transform="translate(5.7 6.15) rotate(-43)">
+      <g class="mi_wb_iridescent_ray" style="--lag:220ms"><path d="M0 0V-2.25"/></g>
+    </g>
+    <g transform="translate(12 5.85)">
+      <g class="mi_wb_iridescent_ray" style="--lag:150ms"><path d="M0 0V-3.1"/></g>
+    </g>
+    <g transform="translate(18.3 6.15) rotate(43)">
+      <g class="mi_wb_iridescent_ray" style="--lag:265ms"><path d="M0 0V-2.25"/></g>
+    </g>
+    <g transform="translate(5.7 17.85) rotate(-137)">
+      <g class="mi_wb_iridescent_ray" style="--lag:250ms"><path d="M0 0V-2.25"/></g>
+    </g>
+    <g transform="translate(12 18.15) rotate(180)">
+      <g class="mi_wb_iridescent_ray" style="--lag:185ms"><path d="M0 0V-3.1"/></g>
+    </g>
+    <g transform="translate(18.3 17.85) rotate(137)">
+      <g class="mi_wb_iridescent_ray" style="--lag:295ms"><path d="M0 0V-2.25"/></g>
+    </g>
+  </g>
+</svg>
