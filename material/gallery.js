@@ -783,5 +783,6 @@ const gallery = {
   "mi_wifi_tethering_off": [4, "wifi_tethering_off"],
   "mi_portable_wifi_off": [4, "portable_wifi_off"],
   "mi_perm_scan_wifi": [4, "perm_scan_wifi"],
-  "mi_cell_wifi": [4, "cell_wifi"]
+  "mi_cell_wifi": [4, "cell_wifi"],
+  "mi_network_wifi": [4, "network_wifi"]
 }
