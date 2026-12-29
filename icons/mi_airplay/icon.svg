@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_airplay" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_airplay_send {
+      0%, 100% { transform: none }
+      15% { transform: translateY(1.2px) scale(1.13,.73) }
+      29% { transform: translateY(-2.5px) scale(.76,1.19) }
+      41% { transform: translateY(-5.2px) scale(.82,1.05) }
+      55% { transform: translateY(-2.1px) scale(.79,1.12) }
+      68% { transform: translateY(.48px) scale(1.08,.88) }
+      81% { transform: translateY(-.48px) scale(.96,1.05) }
+      92% { transform: translateY(.1px) scale(1.02,.98) }
+    }
+    @keyframes mi_airplay_receive {
+      0%, 14%, 100% { transform: none }
+      29% { transform: translateY(.46px) scale(1.035,.94) }
+      46% { transform: translateY(-1.22px) scale(1.05,1.09) }
+      61% { transform: translateY(.4px) scale(.98,.94) }
+      76% { transform: translateY(-.26px) scale(1.018,1.035) }
+      90% { transform: translateY(.08px) scale(.995,.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_airplay .frame, svg.mi_airplay:hover .frame path {
+        transform-origin: 12px 10px;
+        animation: mi_airplay_receive .8s ease-in-out;
+      }
+      svg.mi_airplay .sender, svg.mi_airplay:hover .sender path {
+        transform-origin: 12px 21px;
+        animation: mi_airplay_send .8s ease-in-out;
+      }
+      svg.mi_airplay:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="frame">
+    <path d="M6.65 16.55H5.6C3.8 16.55 2.75 15.5 2.75 13.7V7C2.75 5.2 3.8 4.15 5.6 4.15H18.4C20.2 4.15 21.25 5.2 21.25 7V13.7C21.25 15.5 20.2 16.55 18.4 16.55H17.35" fill="none" stroke="#339CFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g class="sender">
+    <path d="M11.06 14.47C11.51 13.83 12.49 13.83 12.94 14.47L16.05 19.27C16.54 20.03 16.02 21 15.11 21H8.89C7.98 21 7.46 20.03 7.95 19.27Z" fill="#0851ED"/>
+  </g>
+</svg>

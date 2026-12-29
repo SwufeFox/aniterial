@@ -634,5 +634,6 @@ const gallery = {
   "mi_connected_tv": [4, "connected_tv"],
   "mi_smart_display": [4, "smart_display"],
   "mi_smart_screen": [4, "smart_screen"],
-  "mi_smart_button": [4, "smart_button"]
+  "mi_smart_button": [4, "smart_button"],
+  "mi_airplay": [4, "airplay"]
 }
