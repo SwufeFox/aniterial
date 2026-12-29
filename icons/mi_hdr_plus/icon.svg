@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_hdr_plus">
+  <style>
+    @keyframes mi_hdr_plus_expose {
+      0% { transform:scale(.8,.64); fill:#E1AB44 }
+      16% { transform:scale(1.045,.85) }
+      34% { transform:scale(.975,1.05); fill:#FFC544 }
+      52% { transform:scale(1.02,.98) }
+      74%,100% { transform:none; fill:#FFC544 }
+    }
+    @keyframes mi_hdr_plus_upper {
+      0%,9% { transform:translateX(-1px) scale(.72,0) }
+      36% { transform:translateX(.24px) scale(.98,1.065) }
+      51% { transform:translateX(-.08px) scale(1.01,.97) }
+      68%,100% { transform:none }
+    }
+    @keyframes mi_hdr_plus_lower {
+      0%,23% { transform:translateX(1.3px) scale(.7,0) }
+      49% { transform:translateX(-.18px) scale(.98,1.04) }
+      63% { transform:translateX(.08px) scale(1.02,.96) }
+      81%,100% { transform:none }
+    }
+    @keyframes mi_hdr_plus_boost {
+      0%,40% { transform:rotate(-90deg) scale(0) }
+      65% { transform:rotate(10deg) scale(1.18) }
+      78% { transform:rotate(-5deg) scale(.92) }
+      90% { transform:rotate(2deg) scale(1.035) }
+      100% { transform:none }
+    }
+    .mi_hdr_plus_disk, svg.mi_hdr_plus:hover .mi_hdr_plus_disk > g {
+      transform-origin:12px 12px; animation:mi_hdr_plus_expose .8s ease-in-out
+    }
+    .mi_hdr_plus_hd, svg.mi_hdr_plus:hover .mi_hdr_plus_hd > g {
+      transform-origin:12px 11.45px; animation:mi_hdr_plus_upper .8s ease-in-out
+    }
+    .mi_hdr_plus_rplus, svg.mi_hdr_plus:hover .mi_hdr_plus_rplus > g {
+      transform-origin:12px 12.55px; animation:mi_hdr_plus_lower .8s ease-in-out
+    }
+    .mi_hdr_plus_sign, svg.mi_hdr_plus:hover .mi_hdr_plus_sign > g {
+      transform-origin:15.1px 15.4px; animation:mi_hdr_plus_boost .8s ease-in-out
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_hdr_plus g { animation:none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_hdr_plus_cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_hdr_plus_hd" fill="none" stroke="black" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <g>
+          <path d="M7.15 6.55v4.1m3.45-4.1v4.1M7.15 8.6h3.45"/>
+          <path d="M13.35 6.55h1.47c1.32 0 2.08.83 2.08 2.05s-.76 2.05-2.08 2.05h-1.47z"/>
+        </g>
+      </g>
+      <g class="mi_hdr_plus_rplus" fill="black">
+        <g>
+          <path fill-rule="evenodd" d="M6.35 17.45v-4.03c0-.5.36-.87.87-.87h2.1c1.3 0 2.16.79 2.16 2 0 .78-.4 1.42-1.03 1.73l.64.71a.78.78 0 0 1-1.2 1l-1.22-1.42h-.72v.88a.8.8 0 0 1-1.6 0ZM7.95 13.9v1.32h1.27c.46 0 .71-.25.71-.66 0-.42-.25-.66-.71-.66Z"/>
+          <g class="mi_hdr_plus_sign">
+            <g>
+              <path d="M13.55 15.4h3.1m-1.55-1.55v3.1" fill="none" stroke="black" stroke-width="1.58" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_hdr_plus_disk" fill="#FFC544">
+    <g>
+      <circle cx="12" cy="12" r="9.8" mask="url(#mi_hdr_plus_cutouts)"/>
+    </g>
+  </g>
+</svg>
