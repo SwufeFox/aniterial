@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_payment" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_payment_tap {
+      0%, 100% { transform: none }
+      20% { transform: translateY(-1.45px) rotate(-10deg) scale(.99, 1.02); animation-timing-function: ease-in }
+      37% { transform: translateY(2.15px) rotate(4deg) scale(.985, 1) }
+      45% { transform: translateY(3.2px) rotate(1deg) scale(1.06, .85) }
+      65% { transform: translateY(-.7px) rotate(-3.5deg) scale(.98, 1.055) }
+      82% { transform: translateY(.22px) rotate(.9deg) scale(1.01, .98) }
+    }
+    @keyframes mi_payment_stripe {
+      0%, 8%, 100% { transform: none }
+      23% { transform: translateY(.55px) scaleY(.94) }
+      38% { transform: translateY(-.5px) scaleY(1.05) }
+      51% { transform: translateY(1.4px) scaleY(.74) }
+      69% { transform: translateY(-.36px) scaleY(1.12) }
+      86% { transform: translateY(.18px) scaleY(.96) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_payment_body, svg.mi_payment:hover .mi_payment_replay {
+        transform-origin: 12px 12px;
+        animation: mi_payment_tap .8s cubic-bezier(.3, 0, .28, 1);
+      }
+      .mi_payment_band, svg.mi_payment:hover .mi_payment_response {
+        transform-origin: 12px 10px;
+        animation: mi_payment_stripe .8s ease-in-out;
+      }
+      svg.mi_payment:hover .mi_payment_body,
+      svg.mi_payment:hover .mi_payment_band { transform: none !important }
+    }
+  </style>
+  <g class="mi_payment_body">
+    <g class="mi_payment_replay">
+      <rect x="2" y="4" width="20" height="16" rx="3.3" fill="#977AFF"/>
+      <rect x="4" y="6" width="16" height="12" rx="1.35" fill="#FFF"/>
+      <g class="mi_payment_band">
+        <g class="mi_payment_response">
+          <path d="M4 8H20V12H4Z" fill="#734EE8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

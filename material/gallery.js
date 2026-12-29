@@ -1501,5 +1501,6 @@ const gallery = {
   "mi_credit_card_off": [7, "credit_card_off"],
   "mi_credit_score": [7, "credit_score"],
   "mi_add_card": [7, "add_card"],
-  "mi_card_membership": [7, "card_membership", "wallet_membership"]
+  "mi_card_membership": [7, "card_membership", "wallet_membership"],
+  "mi_payment": [7, "payment"]
 }
