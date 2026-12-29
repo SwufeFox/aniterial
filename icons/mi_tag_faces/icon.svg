@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_tag_faces" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_tag_faces .bounce { --motion:mi_tag_faces_bounce; transform-origin:12px 12px }
+    svg.mi_tag_faces .bright { --motion:mi_tag_faces_bright; transform-origin:8.4px 9.4px }
+    svg.mi_tag_faces .blink { --motion:mi_tag_faces_blink; transform-origin:15.6px 9.4px }
+    svg.mi_tag_faces .wink { --motion:mi_tag_faces_wink; transform-origin:15.6px 9.6px }
+    svg.mi_tag_faces .grin { --motion:mi_tag_faces_grin; transform-origin:12px 13.6px }
+    svg.mi_tag_faces .play, svg.mi_tag_faces:hover .replay {
+      animation:var(--motion) .8s cubic-bezier(.36,0,.24,1)
+    }
+    svg.mi_tag_faces:hover .play { animation-duration:0s }
+    @keyframes mi_tag_faces_bounce {
+      0%,100% { transform:none }
+      14% { transform:translateY(.85px) rotate(-6deg) scale(1.075,.88) }
+      32% { transform:translateY(-.55px) rotate(9deg) scale(.94,1.045) }
+      45% { transform:translateY(-1px) rotate(15deg) scale(1.01,.985) }
+      65% { transform:translateY(.62px) rotate(-4deg) scale(1.052,.93) }
+      81% { transform:translateY(-.24px) rotate(2deg) scale(.985,1.018) }
+    }
+    @keyframes mi_tag_faces_bright {
+      0%,100% { transform:none }
+      16% { transform:translateY(.35px) scale(1.04,.7) }
+      35% { transform:translateY(-.42px) scale(1.1,1.17) }
+      56% { transform:translateY(-.17px) scale(1.08) }
+      70% { transform:translateY(.18px) scale(1.03,.88) }
+      84% { transform:scale(1,1.05) }
+    }
+    @keyframes mi_tag_faces_blink {
+      0%,100% { transform:none }
+      17% { transform:translateY(.3px) scale(1.04,.7) }
+      24% { transform:scale(1,1.08) }
+      34%,56% { transform:translateY(.25px) scale(1.3,0) }
+      68% { transform:translateY(-.2px) scale(.94,1.2) }
+      82% { transform:scale(1.04,.95) }
+    }
+    @keyframes mi_tag_faces_wink {
+      0%,26%,64%,100% { opacity:0; transform:scale(.8,.1) }
+      32%,57% { opacity:1; transform:scale(1) }
+      41% { opacity:1; transform:translateY(-.15px) scale(1.08,1.2) }
+    }
+    @keyframes mi_tag_faces_grin {
+      0%,100% { transform:none }
+      18% { transform:translateY(.46px) scale(.86,.64) }
+      39% { transform:translateY(-.5px) rotate(-3deg) scale(1.19,1.24) }
+      54% { transform:translateY(-.28px) rotate(-2deg) scale(1.14,1.08) }
+      71% { transform:translateY(.26px) scale(1.03,.85) }
+      86% { transform:translateY(-.1px) scale(.98,1.06) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_tag_faces .play, svg.mi_tag_faces:hover .replay { animation:none }
+    }
+  </style>
+  <g class="bounce play" fill="#fff">
+    <g class="bounce replay">
+      <circle cx="12" cy="12" r="10.25" fill="#977AFF"/>
+      <path fill="#7E50E9" d="M1.75 12a10.25 10.25 0 0 0 20.5 0c-.43 5.37-4.95 9.52-10.25 9.52S2.18 17.37 1.75 12Z"/>
+      <g class="bright play">
+        <g class="bright replay"><circle cx="8.4" cy="9.4" r="1.52"/></g>
+      </g>
+      <g class="blink play">
+        <g class="blink replay"><circle cx="15.6" cy="9.4" r="1.52"/></g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.25" stroke-linecap="round">
+        <g class="wink play" opacity="0"><path d="M14.05 10Q15.6 8.37 17.15 10"/></g>
+        <g class="wink replay" opacity="0"><path d="M14.05 10Q15.6 8.37 17.15 10"/></g>
+      </g>
+      <g class="grin play">
+        <g class="grin replay">
+          <path d="M7.32 13.5h9.36c.5 0 .8.41.63.88A5.66 5.66 0 0 1 12 18.13a5.66 5.66 0 0 1-5.31-3.75c-.17-.47.13-.88.63-.88Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
