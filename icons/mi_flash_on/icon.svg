@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_flash_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_flash_on_charge, .mi_flash_on_charge g { transform-origin: 12px 13px }
+    .mi_flash_on_strike, .mi_flash_on_strike g { transform-origin: 13px 12px }
+    .mi_flash_on_charge, svg.mi_flash_on:hover .mi_flash_on_charge g {
+      animation: mi_flash_on_charge .8s cubic-bezier(.24,.7,.36,1)
+    }
+    .mi_flash_on_strike, svg.mi_flash_on:hover .mi_flash_on_strike g {
+      animation: mi_flash_on_strike .8s cubic-bezier(.22,.74,.28,1)
+    }
+    @keyframes mi_flash_on_charge {
+      0%,100% { transform: none; fill: #FFC544 }
+      16% { transform: scale(1.15,.76); fill: #E1AB44 }
+      26% { transform: scale(.96,1.09); fill: #FFDF78 }
+      40% { transform: scale(1.07,.93); fill: #FFC544 }
+      56% { transform: scale(.98,1.04) }
+      74% { transform: scale(1.01,.985) }
+    }
+    @keyframes mi_flash_on_strike {
+      0%,12%,100% { transform: none; fill: #E1AB44 }
+      27% { transform: skewX(-12deg) scale(.92,.57) }
+      38% { transform: skewX(-8deg) scale(.94,1.11); fill: #FFC544 }
+      54% { transform: skewX(5deg) scale(1.05,.85); fill: #E1AB44 }
+      69% { transform: skewX(-3deg) scale(.98,1.055) }
+      85% { transform: skewX(1deg) scale(1.01,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_flash_on g { animation: none !important }
+    }
+  </style>
+  <g class="mi_flash_on_strike" fill="#E1AB44">
+    <g>
+      <path d="M10.35 11.35H15.95L16.61 12.08 11.72 21.56C11.29 22.4 10.35 22.26 10.35 21.32Z"/>
+    </g>
+  </g>
+  <g class="mi_flash_on_charge" fill="#FFC544">
+    <g>
+      <path d="M8.66 1.9H14.7C15.78 1.9 16.31 2.64 15.92 3.66L13.35 10.25H15.54C16.57 10.25 17.1 11.13 16.61 12.08L10.35 13.86H8.66C7.67 13.86 7.17 13.35 7.17 12.39V3.39C7.17 2.41 7.68 1.9 8.66 1.9Z"/>
+    </g>
+  </g>
+</svg>

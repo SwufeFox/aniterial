@@ -1324,5 +1324,6 @@ const gallery = {
   "mi_wb_twighlight": [4, "wb_twighlight"],
   "mi_wb_twilight": [4, "wb_twilight"],
   "mi_flash_auto": [4, "flash_auto"],
-  "mi_flash_off": [4, "flash_off"]
+  "mi_flash_off": [4, "flash_off"],
+  "mi_flash_on": [4, "flash_on"]
 }
