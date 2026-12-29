@@ -740,5 +740,6 @@ const gallery = {
   "mi_battery_90": [4, "battery_90"],
   "mi_battery_alert": [4, "battery_alert"],
   "mi_battery_charging_20": [4, "battery_charging_20"],
-  "mi_battery_charging_30": [4, "battery_charging_30"]
+  "mi_battery_charging_30": [4, "battery_charging_30"],
+  "mi_battery_charging_50": [4, "battery_charging_50"]
 }
