@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_capslock" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_keyboard_capslock_lift {
+      0%,100% { transform: none }
+      19% { transform: translateY(3.95px) scale(1.1,.72); animation-timing-function: cubic-bezier(.32,0,.53,1) }
+      34% { transform: translateY(.55px) scale(.91,1.14) }
+      46% { transform: translateY(-1.42px) scale(.97,.995) }
+      62% { transform: translateY(1.48px) scale(1.05,.92) }
+      76% { transform: translateY(-.52px) scale(.98,1.02) }
+      89% { transform: translateY(.18px) scale(1.01,.99) }
+    }
+    @keyframes mi_keyboard_capslock_spring {
+      0%,5%,100% { transform: none }
+      19% { transform: translateY(.85px) scale(1.095,.68); animation-timing-function: cubic-bezier(.32,0,.53,1) }
+      34% { transform: translateY(-.55px) scale(.89,1.22) }
+      49% { transform: translateY(.32px) scale(1.04,.91) }
+      59% { transform: translateY(-.1px) scale(.98,1.04) }
+      67% { transform: translateY(.28px) scale(1.05,.84) }
+      81% { transform: translateY(-.14px) scale(.97,1.06) }
+      93% { transform: scale(1.01,.98) }
+    }
+    svg.mi_keyboard_capslock .cap { transform-origin: 12px 14.9px }
+    svg.mi_keyboard_capslock .bar { transform-origin: 12px 22px }
+    svg.mi_keyboard_capslock > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_keyboard_capslock .cap, svg.mi_keyboard_capslock:hover .cap > g {
+        animation: mi_keyboard_capslock_lift .8s ease-in-out;
+      }
+      svg.mi_keyboard_capslock .bar, svg.mi_keyboard_capslock:hover .bar > g {
+        animation: mi_keyboard_capslock_spring .8s ease-in-out;
+      }
+      svg.mi_keyboard_capslock:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="cap">
+    <g>
+      <path d="M4.45 12.7 12 4.55 19.55 12.7" fill="none" stroke="#22CA91" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="bar">
+    <g>
+      <rect x="1.8" y="17.8" width="20.4" height="4.2" rx="2.1" fill="#10A875"/>
+    </g>
+  </g>
+</svg>
