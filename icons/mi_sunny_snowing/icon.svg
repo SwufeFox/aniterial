@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sunny_snowing" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_sunny_snowing_rise {
+      0%,100% { transform: none }
+      14% { transform: translateY(.18px) scale(1.045,.87) }
+      38% { transform: translateY(-.8px) scale(.95,1.036) }
+      64% { transform: translateY(.14px) scale(1.024,.96) }
+      82% { transform: translateY(-.1px) scale(.99,1.012) }
+    }
+    @keyframes mi_sunny_snowing_shine {
+      0%,100% { transform: none }
+      15% { transform: translateY(.25px) scale(.985,.95) }
+      41% { transform: translateY(-.39px) scale(1.039,1.017) }
+      66% { transform: translateY(.13px) scale(.986) }
+      84% { transform: translateY(-.04px) scale(1.008) }
+    }
+    @keyframes mi_sunny_snowing_drift {
+      0%,100% { transform: none }
+      25% { transform: translate(var(--wind),var(--lift)) scale(.84) }
+      62% { transform: translate(calc(-1 * var(--wind)),-.52px) scale(1.03) }
+      83% { transform: translate(calc(-.36 * var(--wind)),.2px) scale(1.05,.94) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sunny_snowing_sun, svg.mi_sunny_snowing:hover .mi_sunny_snowing_sun > g {
+        transform-origin: 12px 13.5px;
+        animation: mi_sunny_snowing_rise 800ms ease-in-out;
+      }
+      .mi_sunny_snowing_rays, svg.mi_sunny_snowing:hover .mi_sunny_snowing_rays > g {
+        transform-origin: 12px 11.8px;
+        animation: mi_sunny_snowing_shine 800ms ease-in-out;
+      }
+      .mi_sunny_snowing_dot, svg.mi_sunny_snowing:hover .mi_sunny_snowing_dot > g {
+        transform-origin: var(--at);
+        animation: mi_sunny_snowing_drift calc(800ms - var(--lag)) ease-in-out var(--lag);
+      }
+    }
+  </style>
+  <g class="mi_sunny_snowing_rays">
+    <g fill="none" stroke="#FFC544" stroke-width="2.2" stroke-linecap="round">
+      <path d="M2.6 11.8h1.45M5.2 4.7l1.12 1.12M12 2.95v1.5M18.8 4.7l-1.12 1.12M21.4 11.8h-1.45"/>
+    </g>
+  </g>
+  <g class="mi_sunny_snowing_sun">
+    <g>
+      <path d="M6.1 12.5A5.9 5.9 0 0 1 17.9 12.5Q17.9 12.9 17.72 13.14H6.28Q6.1 12.9 6.1 12.5Z"/>
+      <path fill="#FF982C" d="M6.22 13.04C7.32 11.1 9.56 10.13 12 10.13S16.68 11.1 17.78 13.04Q17.54 13.5 16.94 13.5H7.06Q6.46 13.5 6.22 13.04Z"/>
+    </g>
+  </g>
+  <g style="--lift:-1.48px">
+    <g class="mi_sunny_snowing_dot" style="--at:6.5px 17px;--wind:-.63px;--lag:78ms">
+      <g><circle cx="6.5" cy="17" r="1.32"/></g>
+    </g>
+    <g class="mi_sunny_snowing_dot" style="--at:12px 17px;--wind:.55px;--lag:130ms">
+      <g><circle cx="12" cy="17" r="1.32"/></g>
+    </g>
+    <g class="mi_sunny_snowing_dot" style="--at:17.5px 17px;--wind:-.48px;--lag:36ms">
+      <g><circle cx="17.5" cy="17" r="1.32"/></g>
+    </g>
+  </g>
+  <g style="--lift:-1.95px">
+    <g class="mi_sunny_snowing_dot" style="--at:9.25px 21px;--wind:.64px;--lag:0ms">
+      <g><circle cx="9.25" cy="21" r="1.32"/></g>
+    </g>
+    <g class="mi_sunny_snowing_dot" style="--at:14.75px 21px;--wind:-.68px;--lag:170ms">
+      <g><circle cx="14.75" cy="21" r="1.32"/></g>
+    </g>
+  </g>
+</svg>
