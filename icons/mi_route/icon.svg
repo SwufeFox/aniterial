@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_route" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @keyframes mi_route_draw {
+      0%,9% { stroke-dashoffset: 101; animation-timing-function: cubic-bezier(.32,.05,.68,.94) }
+      70%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_route_depart {
+      0% { transform: scale(.76) }
+      9% { transform: translateY(.38px) scale(1.14,.81) }
+      18% { transform: translateY(-.1px) scale(.92,1.1) }
+      27% { transform: scale(1.04,.97) }
+      36%,100% { transform: none }
+    }
+    @keyframes mi_route_arrive {
+      0%,60% { transform: scale(.54) }
+      66% { transform: scale(.65,.83) }
+      74% { transform: translateY(.47px) scale(1.18,.88) }
+      83% { transform: translateY(-.28px) scale(.94,1.11) }
+      92% { transform: translateY(.09px) scale(1.04,.97) }
+      100% { transform: none }
+    }
+    .mi_route_track { --mi_route_action: mi_route_draw }
+    .mi_route_origin { --mi_route_action: mi_route_depart; --mi_route_pivot: 5.1px 5.1px }
+    .mi_route_target { --mi_route_action: mi_route_arrive; --mi_route_pivot: 18.9px 18.9px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_route_load, svg.mi_route:hover .mi_route_replay {
+        transform-origin: var(--mi_route_pivot, 12px 12px);
+        animation: var(--mi_route_action) .8s ease-in-out both;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_route_track mi_route_load">
+    <g class="mi_route_replay">
+      <path d="M5.1 5.1V17.55a3.45 3.45 0 0 0 6.9 0V6.45a3.45 3.45 0 0 1 6.9 0V18.9"
+            fill="none" stroke="#FF4769" stroke-width="2.7" stroke-linecap="round"
+            pathLength="100" stroke-dasharray="101 103"/>
+    </g>
+  </g>
+  <g class="mi_route_origin mi_route_load">
+    <g class="mi_route_replay">
+      <circle cx="5.1" cy="5.45" r="3.15" fill="#D71855"/>
+      <circle cx="5.1" cy="4.8" r="3.15"/>
+    </g>
+  </g>
+  <g class="mi_route_target mi_route_load">
+    <g class="mi_route_replay">
+      <circle cx="18.9" cy="19.2" r="3.15" fill="#D71855"/>
+      <circle cx="18.9" cy="18.55" r="3.15"/>
+    </g>
+  </g>
+</svg>
