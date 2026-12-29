@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sports_esports" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_sports_esports_rock {
+      0%,100% { transform:none }
+      17% { transform:translateY(.42px) rotate(-7deg) scale(1.012,.93) }
+      30% { transform:translateY(-.44px) rotate(1deg) scale(.98,1.045) }
+      42% { transform:translateY(.34px) rotate(6.5deg) scale(1.01,.955) }
+      49% { transform:translateY(-.17px) rotate(3deg) }
+      57% { transform:translateY(.38px) rotate(7deg) scale(1.01,.94) }
+      72% { transform:translateY(-.35px) rotate(-3.3deg) scale(.99,1.03) }
+      86% { transform:translateY(.1px) rotate(1.3deg) }
+    }
+    @keyframes mi_sports_esports_steer {
+      0%,51%,100% { transform:none }
+      13% { transform:translate(-.52px,.3px) scale(.72,.88) }
+      26% { transform:translate(.29px,-.16px) scale(1.11,1.05) }
+      38% { transform:translateX(-.12px) scale(.94,.98) }
+    }
+    @keyframes mi_sports_esports_tap {
+      0%,27%,65%,100% { transform:none }
+      37% { transform:translateY(.46px) scale(.76,.55) }
+      48% { transform:translateY(-.15px) scale(1.12,1.18) }
+      57% { transform:scale(.96,.91) }
+    }
+    @keyframes mi_sports_esports_fire {
+      0%,42%,86%,100% { transform:none }
+      53% { transform:translateY(.5px) scale(.77,.56) }
+      65% { transform:translateY(-.22px) scale(1.16,1.2) }
+      76% { transform:scale(.94,.9) }
+    }
+    .mi_sports_esports_shell { --move:mi_sports_esports_rock; --pivot:12px 12px }
+    .mi_sports_esports_pad { --move:mi_sports_esports_steer; --pivot:7.65px 10.05px }
+    .mi_sports_esports_upper { --move:mi_sports_esports_tap; --pivot:15.3px 8.55px }
+    .mi_sports_esports_lower { --move:mi_sports_esports_fire; --pivot:17.85px 11.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_sports_esports_load, svg.mi_sports_esports:hover .mi_sports_esports_replay {
+        transform-box:view-box;
+        transform-origin:var(--pivot);
+        animation:var(--move) .8s cubic-bezier(.35,0,.32,1);
+      }
+    }
+  </style>
+  <g class="mi_sports_esports_shell mi_sports_esports_load">
+    <g class="mi_sports_esports_replay" fill="#FFF">
+      <path fill="#FF982C" d="M6.8 6.6H17.2C19.65 6.6 20.93 8.02 21.38 10.32L22.17 14.73C22.62 17.21 21.04 18.95 19.02 18.95C17.74 18.95 16.91 18.28 16.18 17.31L15.28 16.1Q14.87 15.55 14.16 15.55H9.84Q9.13 15.55 8.72 16.1L7.82 17.31C7.09 18.28 6.26 18.95 4.98 18.95C2.96 18.95 1.38 17.21 1.83 14.73L2.62 10.32C3.07 8.02 4.35 6.6 6.8 6.6Z"/>
+      <path fill="#FFC544" d="M6.8 5.05H17.2C19.5 5.05 20.85 6.48 21.27 8.67L22 12.62C22.46 15.09 20.98 16.92 18.83 16.92C17.53 16.92 16.72 16.33 16.04 15.42L15.6 14.83Q15.04 14.08 14.07 14.08H9.93Q8.96 14.08 8.4 14.83L7.96 15.42C7.28 16.33 6.47 16.92 5.17 16.92C3.02 16.92 1.54 15.09 2 12.62L2.73 8.67C3.15 6.48 4.5 5.05 6.8 5.05Z"/>
+      <g class="mi_sports_esports_pad mi_sports_esports_load">
+        <g class="mi_sports_esports_replay">
+          <path d="M5.8 10.05H9.5M7.65 8.2V11.9" stroke="#FFF" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="mi_sports_esports_upper mi_sports_esports_load">
+        <g class="mi_sports_esports_replay"><circle cx="15.3" cy="8.55" r="1.28"/></g>
+      </g>
+      <g class="mi_sports_esports_lower mi_sports_esports_load">
+        <g class="mi_sports_esports_replay"><circle cx="17.85" cy="11.5" r="1.28"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
