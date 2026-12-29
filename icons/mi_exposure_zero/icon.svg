@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_exposure_zero" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_exposure_zero_center {
+      0%,100% { transform:none }
+      19% { transform:translate(-2.15px,-.4px) rotate(-22deg) scale(.95,1.04) }
+      43% { transform:translate(1.35px,.8px) rotate(10deg) scale(1.16,.88) }
+      62% { transform:translate(-.48px,-.48px) rotate(-4deg) scale(.94,1.07) }
+      79% { transform:translate(.14px,.17px) rotate(1deg) scale(1.025,.975) }
+    }
+    @keyframes mi_exposure_zero_follow {
+      0%,14%,100% { stroke-dashoffset:-29 }
+      33% { stroke-dashoffset:-5 }
+      57% { stroke-dashoffset:-38 }
+      74% { stroke-dashoffset:-25 }
+      89% { stroke-dashoffset:-30 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_exposure_zero_body, svg.mi_exposure_zero:hover .mi_exposure_zero_replay {
+        transform-origin:12px 12px;
+        animation:mi_exposure_zero_center .8s cubic-bezier(.36,0,.3,1);
+      }
+      .mi_exposure_zero_rim, svg.mi_exposure_zero:hover .mi_exposure_zero_echo {
+        animation:mi_exposure_zero_follow .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_exposure_zero_replay">
+    <g class="mi_exposure_zero_body">
+      <path stroke="#FFC544" stroke-width="2.25" d="M12 6.025C14.58 6.025 15.625 7.84 15.625 10.25V13.75C15.625 16.16 14.58 17.975 12 17.975S8.375 16.16 8.375 13.75V10.25C8.375 7.84 9.42 6.025 12 6.025Z"/>
+      <g class="mi_exposure_zero_echo" stroke-dashoffset="-29">
+        <g class="mi_exposure_zero_rim">
+          <path stroke="#E1AB44" stroke-width="1.4" stroke-linecap="round" pathLength="100" stroke-dasharray="21 79" d="M12 5.6C14.91 5.6 16.05 7.66 16.05 10.25V13.75C16.05 16.34 14.91 18.4 12 18.4S7.95 16.34 7.95 13.75V10.25C7.95 7.66 9.09 5.6 12 5.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
