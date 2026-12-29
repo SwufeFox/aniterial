@@ -1616,5 +1616,6 @@ const gallery = {
   "mi_bedroom_baby": [7, "bedroom_baby"],
   "mi_bedroom_child": [7, "bedroom_child"],
   "mi_bedroom_parent": [7, "bedroom_parent"],
-  "mi_chair": [7, "chair"]
+  "mi_chair": [7, "chair"],
+  "mi_chair_alt": [7, "chair_alt"]
 }

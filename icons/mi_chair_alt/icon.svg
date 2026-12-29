@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_chair_alt">
+  <style>
+    .mi_chair_alt_base {
+      transform-origin: 12px 22.25px;
+      animation: mi_chair_alt_rock 800ms cubic-bezier(.4,0,.4,1);
+    }
+    .mi_chair_alt_back {
+      transform-origin: 12px 12.6px;
+      animation: mi_chair_alt_sway 800ms cubic-bezier(.4,0,.4,1);
+    }
+    svg.mi_chair_alt:hover .mi_chair_alt_base { animation-name: mi_chair_alt_tip }
+    svg.mi_chair_alt:hover .mi_chair_alt_back { animation-name: mi_chair_alt_wobble }
+    @keyframes mi_chair_alt_rock {
+      0%, 100% { transform: none }
+      13% { transform: translateY(-.16px) rotate(1.5deg) scale(1.04,.92) }
+      32% { transform: translateY(-.77px) rotate(-7deg) scale(.99,.94) }
+      46% { transform: scale(1.045,.91) }
+      60% { transform: translateY(-.49px) rotate(4.4deg) scale(1,.97) }
+      73% { transform: scale(1.02,.96) }
+      84% { transform: translateY(-.14px) rotate(-1.3deg) }
+    }
+    @keyframes mi_chair_alt_sway {
+      0%, 10%, 100% { transform: none }
+      24% { transform: rotate(4.5deg) }
+      40% { transform: rotate(-4.3deg) }
+      51% { transform: rotate(-2deg) }
+      67% { transform: rotate(3.4deg) }
+      80% { transform: rotate(-1.7deg) }
+      91% { transform: rotate(.7deg) }
+    }
+    @keyframes mi_chair_alt_tip {
+      0%, 100% { transform: none }
+      13% { transform: translateY(-.16px) rotate(-1.5deg) scale(1.04,.92) }
+      32% { transform: translateY(-.77px) rotate(7deg) scale(.99,.94) }
+      46% { transform: scale(1.045,.91) }
+      60% { transform: translateY(-.49px) rotate(-4.4deg) scale(1,.97) }
+      73% { transform: scale(1.02,.96) }
+      84% { transform: translateY(-.14px) rotate(1.3deg) }
+    }
+    @keyframes mi_chair_alt_wobble {
+      0%, 10%, 100% { transform: none }
+      24% { transform: rotate(-4.5deg) }
+      40% { transform: rotate(4.3deg) }
+      51% { transform: rotate(2deg) }
+      67% { transform: rotate(-3.4deg) }
+      80% { transform: rotate(1.7deg) }
+      91% { transform: rotate(-.7deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_chair_alt .mi_chair_alt_base, svg.mi_chair_alt .mi_chair_alt_back { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_chair_alt_base" fill="#F59A17">
+    <rect x="4.5" y="16.6" width="2.3" height="5.65" rx="1.15"/>
+    <rect x="17.2" y="16.6" width="2.3" height="5.65" rx="1.15"/>
+    <g class="mi_chair_alt_back">
+      <rect x="7.45" y="7.6" width="2.2" height="5.95" rx="1.1"/>
+      <rect x="14.35" y="7.6" width="2.2" height="5.95" rx="1.1"/>
+      <path fill="#FFC544" fill-rule="evenodd" d="M6.8 1.75H17.2Q20 1.75 20 4.55V6.55Q20 9.35 17.2 9.35H6.8Q4 9.35 4 6.55V4.55Q4 1.75 6.8 1.75Z
+        M7.3 3.9Q6.25 3.9 6.25 4.95V6.15Q6.25 7.2 7.3 7.2H16.7Q17.75 7.2 17.75 6.15V4.95Q17.75 3.9 16.7 3.9Z"/>
+    </g>
+    <path fill="#FFC544" fill-rule="evenodd" d="M6.65 11.9H17.35Q20 11.9 20 14.55V15.75Q20 18.4 17.35 18.4H6.65Q4 18.4 4 15.75V14.55Q4 11.9 6.65 11.9Z
+      M7.35 14Q6.25 14 6.25 15.15T7.35 16.3H16.65Q17.75 16.3 17.75 15.15T16.65 14Z"/>
+  </g>
+</svg>
