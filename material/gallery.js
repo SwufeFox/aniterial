@@ -1472,5 +1472,6 @@ const gallery = {
   "mi_follow_the_signs": [7, "follow_the_signs"],
   "mi_wheelchair_pickup": [7, "wheelchair_pickup"],
   "mi_luggage": [7, "luggage"],
-  "mi_no_luggage": [7, "no_luggage"]
+  "mi_no_luggage": [7, "no_luggage"],
+  "mi_card_travel": [7, "card_travel", "wallet_travel"]
 }
