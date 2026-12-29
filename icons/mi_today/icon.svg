@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_today" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_today_body { --mi_today_action: mi_today_press; transform-origin: 12px 12px }
+    .mi_today_page { --mi_today_action: mi_today_flip; transform-origin: 12px 9px }
+    .mi_today_date { --mi_today_action: mi_today_stamp; transform-origin: 8.5px 13px }
+    .mi_today_left { --mi_today_action: mi_today_ring; transform-origin: 7px 6px }
+    .mi_today_right { --mi_today_action: mi_today_ring; transform-origin: 17px 6px }
+    .mi_today_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_today .mi_today_part, svg.mi_today:hover .mi_today_part > g {
+        animation: var(--mi_today_action) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_today .mi_today_right, svg.mi_today:hover .mi_today_right > g {
+        animation-delay: .04s;
+        animation-duration: .76s;
+      }
+    }
+    @keyframes mi_today_press {
+      0%, 100% { transform: none }
+      11% { transform: translateY(.48px) rotate(1.6deg) scale(1.034,.943) }
+      31% { transform: rotate(-1.4deg) scale(.973,1.025) }
+      49% { transform: translateY(.2px) scale(1.018,.984) }
+      57% { transform: none }
+      65% { transform: translateY(.6px) rotate(-1.6deg) scale(1.048,.94) }
+      78% { transform: rotate(.7deg) scale(.984,1.02) }
+      89% { transform: scale(1.006,.995) }
+    }
+    @keyframes mi_today_flip {
+      0%, 70%, 100% { transform: none }
+      10% { transform: skewX(-2deg) scale(1,1.04) }
+      29% { transform: skewX(6deg) scale(1.09,.05) }
+      34% { transform: skewX(3deg) scale(1.06,-.13) }
+      49% { transform: skewX(-1.5deg) scale(.986,1.074) }
+      57% { transform: skewX(.6deg) scale(1.012,.964) }
+    }
+    @keyframes mi_today_stamp {
+      0%, 24%, 96%, 100% { transform: none; opacity: 1 }
+      29% { transform: none; opacity: 0 }
+      47% { transform: translate(1.5px,-.4px) rotate(-16deg) scale(1.65); opacity: 0 }
+      55% { transform: translate(.7px,-.2px) rotate(-9deg) scale(1.34); opacity: 1 }
+      64% { transform: translateY(.42px) rotate(2deg) scale(1.23,.74) }
+      74% { transform: translateY(-.24px) rotate(-1deg) scale(.91,1.13) }
+      85% { transform: scale(1.05,.96) }
+    }
+    @keyframes mi_today_ring {
+      0%, 12%, 48%, 100% { transform: none }
+      25% { transform: translateY(.36px) scale(1.13,.8) }
+      37% { transform: scale(.94,1.09) }
+      65% { transform: translateY(.43px) scale(1.1,.86) }
+      78% { transform: scale(.96,1.1) }
+      90% { transform: scale(1.02,.965) }
+    }
+  </style>
+  <g class="mi_today_part mi_today_body" fill="#FF602D">
+    <g>
+      <rect x="2" y="3.8" width="20" height="18.2" rx="4.4"/>
+      <g class="mi_today_part mi_today_page">
+        <g>
+          <path fill="#FFF" d="M4.3 9h15.4v8.3a2.4 2.4 0 0 1-2.4 2.4H6.7a2.4 2.4 0 0 1-2.4-2.4Z"/>
+          <g class="mi_today_part mi_today_date">
+            <g>
+              <rect x="6.1" y="10.6" width="4.8" height="4.8" rx="1.25"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="mi_today_part mi_today_left">
+        <g>
+          <rect x="5.5" y="1.5" width="3" height="5.4" rx="1.5" fill="#C73C00"/>
+          <rect x="6.4" y="3.45" width="1.2" height="2.3" rx=".6" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="mi_today_part mi_today_right">
+        <g>
+          <rect x="15.5" y="1.5" width="3" height="5.4" rx="1.5" fill="#C73C00"/>
+          <rect x="16.4" y="3.45" width="1.2" height="2.3" rx=".6" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

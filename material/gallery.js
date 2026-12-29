@@ -1006,5 +1006,6 @@ const gallery = {
   "mi_event_busy": [2, "event_busy"],
   "mi_event_note": [2, "event_note"],
   "mi_event_repeat": [2, "event_repeat"],
-  "mi_insert_invitation": [2, "insert_invitation"]
+  "mi_insert_invitation": [2, "insert_invitation"],
+  "mi_today": [2, "today"]
 }
