@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_campaign" viewBox="0 0 24 24" width="128" height="128" fill="#0876EA">
+  <style>
+    .mi_campaign_horn { --mi_campaign_motion:mi_campaign_call; --mi_campaign_pivot:5.5px 11.2px }
+    .mi_campaign_grip { --mi_campaign_motion:mi_campaign_swing; --mi_campaign_pivot:5.4px 13.8px }
+    .mi_campaign_sound { --mi_campaign_motion:mi_campaign_burst; --mi_campaign_pivot:18px 11.2px }
+    .mi_campaign_center { --mi_campaign_motion:mi_campaign_pulse }
+    svg.mi_campaign .mi_campaign_load, svg.mi_campaign:hover .mi_campaign_replay {
+      transform-origin:var(--mi_campaign_pivot);
+      animation:var(--mi_campaign_motion) .8s cubic-bezier(.35,0,.22,1);
+    }
+    @keyframes mi_campaign_call {
+      0%,100% { transform:none }
+      15% { transform:scale(.89,1.06) }
+      29% { transform:scale(1.026,.965) }
+      43% { transform:translateX(-.68px) rotate(-4deg) scale(.9,1.09) }
+      61% { transform:rotate(1.6deg) scale(1.02,.97) }
+      79% { transform:rotate(-.7deg) scale(.99,1.012) }
+    }
+    @keyframes mi_campaign_swing {
+      0%,22%,100% { transform:none }
+      35% { transform:rotate(5deg) }
+      50% { transform:rotate(-11deg) }
+      68% { transform:rotate(4.5deg) }
+      84% { transform:rotate(-1.5deg) }
+    }
+    @keyframes mi_campaign_pulse {
+      0%,100% { transform:none }
+      14% { transform:scale(.2,.47); opacity:.2 }
+      31% { transform:scale(1.1,1.22); opacity:1 }
+      52% { transform:scale(.86,.94) }
+      72% { transform:scale(1.035,1.04) }
+    }
+    @keyframes mi_campaign_burst {
+      0%,100% { transform:none }
+      18% { transform:scale(.28); opacity:.2 }
+      37% { transform:scale(1.24); opacity:1 }
+      57% { transform:scale(.89) }
+      76% { transform:scale(1.04) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_campaign g { animation:none !important }
+    }
+  </style>
+  <g class="mi_campaign_horn mi_campaign_load">
+    <g class="mi_campaign_replay">
+      <g class="mi_campaign_grip mi_campaign_load">
+        <g class="mi_campaign_replay">
+          <path d="M3.52 12.5h3.1l1.04 5.98a1.53 1.53 0 0 1-3.02.52Z"/>
+        </g>
+      </g>
+      <path fill="#48B5FF" d="M4.85 7.85h1c1.91 0 4.15-1.6 5.47-3.29 .82-1.05 2.43-.47 2.43.87v11.54c0 1.34-1.61 1.92-2.43.87-1.32-1.69-3.56-3.29-5.47-3.29h-1a3.35 3.35 0 0 1 0-6.7Z"/>
+      <path d="M15.25 8.81a2.43 2.43 0 0 1 0 4.78Z"/>
+    </g>
+  </g>
+  <g class="mi_campaign_sound" fill="none" stroke="#0876EA" stroke-width="2.08" stroke-linecap="round">
+    <g class="mi_campaign_center mi_campaign_load">
+      <g class="mi_campaign_replay">
+        <path d="M19.83 11.2h1.59"/>
+      </g>
+    </g>
+    <g class="mi_campaign_load">
+      <g class="mi_campaign_replay">
+        <path d="M18.35 6.62l1.8-1.55M18.35 15.78l1.8 1.55"/>
+      </g>
+    </g>
+  </g>
+</svg>

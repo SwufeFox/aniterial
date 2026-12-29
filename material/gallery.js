@@ -1933,5 +1933,6 @@ const gallery = {
   "mi_quickreply": [3, "quickreply"],
   "mi_reply": [3, "reply"],
   "mi_announcement": [3, "announcement"],
-  "mi_mms": [3, "mms"]
+  "mi_mms": [3, "mms"],
+  "mi_campaign": [3, "campaign"]
 }
