@@ -1092,5 +1092,6 @@ const gallery = {
   "mi_grid_3x3": [2, "grid_3x3"],
   "mi_grid_4x4": [2, "grid_4x4"],
   "mi_grid_goldenratio": [2, "grid_goldenratio"],
-  "mi_grid_off": [2, "grid_off"]
+  "mi_grid_off": [2, "grid_off"],
+  "mi_grid_on": [2, "grid_on"]
 }
