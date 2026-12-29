@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dock" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_dock .phone { transform-origin: 12px 18.6px; --mi_dock_motion: mi_dock_land }
+    svg.mi_dock .screen { transform-origin: 12px 10.1px; --mi_dock_motion: mi_dock_follow }
+    svg.mi_dock .pad { transform-origin: 12px 22.45px; --mi_dock_motion: mi_dock_cushion }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_dock .play, svg.mi_dock:hover .replay {
+        animation: var(--mi_dock_motion) .8s cubic-bezier(.35,0,.28,1) 1;
+      }
+    }
+    @keyframes mi_dock_land {
+      0%, 100% { transform: none }
+      17% { transform: translateY(-.92px) rotate(-3deg) scale(.98,.96); animation-timing-function: cubic-bezier(.55,0,.8,.47) }
+      35% { transform: translateY(1.6px) rotate(0deg) scale(.966,1.045); animation-timing-function: ease-out }
+      44% { transform: translateY(2.35px) scale(1.105,.87) }
+      61% { transform: translateY(-.4px) rotate(1deg) scale(.99,1) }
+      74% { transform: translateY(.52px) scale(1.028,.97) }
+      88% { transform: translateY(-.14px) scale(.99,1.006) }
+    }
+    @keyframes mi_dock_follow {
+      0%, 17%, 100% { transform: none }
+      35% { transform: translateY(-.36px) scale(1,1.04) }
+      48% { transform: translateY(.64px) scale(1.03,.94) }
+      64% { transform: translateY(-.28px) scale(.98,1.02) }
+      79% { transform: translateY(.11px) }
+    }
+    @keyframes mi_dock_cushion {
+      0%, 35%, 100% { transform: none }
+      44% { transform: scale(1.22,.67) }
+      57% { transform: scale(.9,1.21) }
+      73% { transform: scale(1.09,.86) }
+      85% { transform: scale(.97,1.05) }
+      94% { transform: scale(1.01,.98) }
+    }
+  </style>
+  <g class="pad replay">
+    <g class="pad play">
+      <rect x="7.8" y="20.2" width="8.4" height="2.25" rx="1.125" fill="#6746F5"/>
+    </g>
+  </g>
+  <g class="phone replay">
+    <g class="phone play">
+      <rect x="6" y="1.6" width="12" height="17" rx="3.35" fill="#977AFF"/>
+      <g class="screen replay">
+        <g class="screen play">
+          <rect x="8" y="4.85" width="8" height="10.5" rx="1.7" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
