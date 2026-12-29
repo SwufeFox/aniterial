@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_statusbar_3_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_signal_wifi_statusbar_3_bar_level {
+      0%,100% { transform:scale(1) }
+      11% { transform:scale(.55,.38) }
+      24% { transform:scale(.7,.72) }
+      32% { transform:scale(.66,.6) }
+      46% { transform:scale(.94,.98) }
+      55% { transform:scale(.87,.8) }
+      69% { transform:scale(1.17,1.21) }
+      80% { transform:scale(.96,.93) }
+      90% { transform:scale(1.02,1.035) }
+    }
+    @keyframes mi_signal_wifi_statusbar_3_bar_flex {
+      0%,100% { transform:scale(1) }
+      13% { transform:scale(1.024,.9) }
+      30% { transform:scale(.968,1.042) }
+      39% { transform:scale(1.018,.95) }
+      52% { transform:scale(.975,1.056) }
+      61% { transform:scale(1.02,.935) }
+      75% { transform:scale(.957,1.084) }
+      86% { transform:scale(1.015,.973) }
+      95% { transform:scale(.994,1.009) }
+    }
+    svg.mi_signal_wifi_statusbar_3_bar g { transform-origin:12px 20px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_signal_wifi_statusbar_3_bar .fan,
+      svg.mi_signal_wifi_statusbar_3_bar:hover .fan-repeat {
+        animation:mi_signal_wifi_statusbar_3_bar_flex .8s ease-in-out
+      }
+      svg.mi_signal_wifi_statusbar_3_bar .signal,
+      svg.mi_signal_wifi_statusbar_3_bar:hover .signal-repeat {
+        animation:mi_signal_wifi_statusbar_3_bar_level .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_wifi_statusbar_3_bar_sector">
+      <path d="M12 4C8.05 4 4.46 5.39 1.72 7.71C1.13 8.21 1.09 9.09 1.63 9.65L11.02 19.58C11.55 20.14 12.45 20.14 12.98 19.58L22.37 9.65C22.91 9.09 22.87 8.21 22.28 7.71C19.54 5.39 15.95 4 12 4Z"/>
+    </clipPath>
+  </defs>
+  <g class="fan">
+    <g class="fan-repeat" clip-path="url(#mi_signal_wifi_statusbar_3_bar_sector)">
+      <rect x="1" y="3" width="22" height="18" fill="#FFADC0"/>
+      <g class="signal">
+        <g class="signal-repeat">
+          <path fill="#FF4769" d="M1 14C3.56 10.2 7.51 8 12 8S20.44 10.2 23 14V21H1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
