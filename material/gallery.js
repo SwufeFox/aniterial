@@ -408,5 +408,6 @@ const gallery = {
   "mi_add_ic_call": [3, "add_ic_call"],
   "mi_local_phone": [3, "local_phone"],
   "mi_dialer_sip": [3, "dialer_sip"],
-  "mi_phone_callback": [3, "phone_callback"]
+  "mi_phone_callback": [3, "phone_callback"],
+  "mi_phone_disabled": [3, "phone_disabled"]
 }
