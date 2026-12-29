@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_next_week" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_next_week_jump {
+      0%,100% { transform:none }
+      18% { transform:translate(-.9px,.9px) scale(1.01,.88) }
+      40% { transform:translate(1.35px,-.9px) scale(.95,1.01) }
+      56% { transform:translate(.52px,.55px) scale(1.04,.93) }
+      73% { transform:translate(-.26px,-.25px) scale(.985,1.02) }
+      87% { transform:translate(.09px,.08px) scale(1.006,.99) }
+    }
+    @keyframes mi_next_week_bounce {
+      0%,8%,100% { transform:none }
+      24% { transform:skewX(-6deg) scale(1.06,.71) }
+      38% { transform:skewX(12deg) scale(.97,.9) }
+      54% { transform:skewX(-7deg) scale(.94,1.24) }
+      69% { transform:skewX(3deg) scale(1.04,.85) }
+      84% { transform:skewX(-1deg) scale(.98,1.08) }
+    }
+    @keyframes mi_next_week_advance {
+      0%,100% { transform:none }
+      17% { transform:translateX(-2.1px) scale(.8,1.06) }
+      36% { transform:translateX(3.75px) scale(1.2,.94) }
+      45% { transform:translateX(3.95px) scale(.9,1.1) }
+      66% { transform:translateX(-.8px) scale(1.07,.97) }
+      82% { transform:translateX(.32px) scale(.96,1.02) }
+    }
+    .mi_next_week_case, .mi_next_week_case > g,
+    .mi_next_week_arrow, .mi_next_week_arrow > g { transform-origin:12px 14px }
+    .mi_next_week_handle, .mi_next_week_handle > g { transform-origin:12px 6px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_next_week_case, svg.mi_next_week:hover .mi_next_week_case > g {
+        animation:mi_next_week_jump 0.8s ease-in-out
+      }
+      .mi_next_week_handle, svg.mi_next_week:hover .mi_next_week_handle > g {
+        animation:mi_next_week_bounce 0.8s ease-in-out
+      }
+      .mi_next_week_arrow, svg.mi_next_week:hover .mi_next_week_arrow > g {
+        animation:mi_next_week_advance 0.8s ease-in-out
+      }
+      svg.mi_next_week:hover .mi_next_week_load { animation-duration:0s }
+    }
+  </style>
+  <g class="mi_next_week_case mi_next_week_load">
+    <g>
+      <g class="mi_next_week_handle mi_next_week_load">
+        <g>
+          <path fill="#734EE8" d="M8 7V4.25A2.25 2.25 0 0 1 10.25 2h3.5A2.25 2.25 0 0 1 16 4.25V7h-2V4.6A.6 .6 0 0 0 13.4 4h-2.8A.6 .6 0 0 0 10 4.6V7Z"/>
+        </g>
+      </g>
+      <rect x="1.7" y="6" width="20.6" height="16" rx="2.6" fill="#977AFF"/>
+      <g class="mi_next_week_arrow mi_next_week_load">
+        <g>
+          <path d="M10.8 10.8 14 14l-3.2 3.2" fill="none" stroke="#FFF" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

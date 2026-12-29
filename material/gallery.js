@@ -993,5 +993,6 @@ const gallery = {
   "mi_workspace_premium": [2, "workspace_premium"],
   "mi_work_outline": [2, "work_outline"],
   "mi_work_history": [2, "work_history"],
-  "mi_business_center": [2, "business_center"]
+  "mi_business_center": [2, "business_center"],
+  "mi_next_week": [2, "next_week"]
 }
