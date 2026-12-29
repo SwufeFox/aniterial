@@ -756,5 +756,6 @@ const gallery = {
   "mi_signal_cellular_3_bar": [4, "signal_cellular_3_bar"],
   "mi_signal_cellular_4_bar": [4, "signal_cellular_4_bar"],
   "mi_signal_cellular_alt_1_bar": [4, "signal_cellular_alt_1_bar"],
-  "mi_signal_cellular_alt_2_bar": [4, "signal_cellular_alt_2_bar"]
+  "mi_signal_cellular_alt_2_bar": [4, "signal_cellular_alt_2_bar"],
+  "mi_signal_cellular_connected_no_internet_0_bar": [4, "signal_cellular_connected_no_internet_0_bar"]
 }
