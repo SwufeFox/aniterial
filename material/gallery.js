@@ -1583,5 +1583,6 @@ const gallery = {
   "mi_apartment": [7, "apartment"],
   "mi_architecture": [7, "architecture"],
   "mi_church": [7, "church"],
-  "mi_cottage": [7, "cottage"]
+  "mi_cottage": [7, "cottage"],
+  "mi_factory": [7, "factory"]
 }
