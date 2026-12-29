@@ -750,5 +750,6 @@ const gallery = {
   "mi_battery_saver": [4, "battery_saver"],
   "mi_battery_std": [4, "battery_std"],
   "mi_battery_unknown": [4, "battery_unknown"],
-  "mi_signal_cellular_0_bar": [4, "signal_cellular_0_bar"]
+  "mi_signal_cellular_0_bar": [4, "signal_cellular_0_bar"],
+  "mi_signal_cellular_1_bar": [4, "signal_cellular_1_bar"]
 }

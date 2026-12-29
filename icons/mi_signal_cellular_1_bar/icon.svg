@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_1_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_signal_cellular_1_bar_gather {
+      0% { transform: skewX(7deg) scaleX(.12) }
+      15% { transform: skewX(9deg) scaleX(.32) }
+      42% { transform: skewX(-3deg) scaleX(1.09) }
+      62% { transform: skewX(2deg) scaleX(.96) }
+      79% { transform: skewX(-.6deg) scaleX(1.014) }
+      100% { transform: skewX(0deg) scaleX(1) }
+    }
+    @keyframes mi_signal_cellular_1_bar_spring {
+      0%, 12% { transform: scale(1) }
+      27% { transform: scale(1.045,.88) }
+      51% { transform: scale(.968,1.029) }
+      69% { transform: scale(1.013,.966) }
+      86% { transform: scale(.995,1.011) }
+      100% { transform: scale(1) }
+    }
+    svg.mi_signal_cellular_1_bar .wedge { transform-origin: 12px 22px }
+    svg.mi_signal_cellular_1_bar .level { transform-origin: 2px 22px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signal_cellular_1_bar .wedge.start,
+      svg.mi_signal_cellular_1_bar:hover .wedge.replay {
+        animation: mi_signal_cellular_1_bar_spring .8s ease-in-out both
+      }
+      svg.mi_signal_cellular_1_bar .level.start,
+      svg.mi_signal_cellular_1_bar:hover .level.replay {
+        animation: mi_signal_cellular_1_bar_gather .8s cubic-bezier(.3,0,.32,1) both
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_cellular_1_bar_shape">
+      <path d="M2.4 19.62 19.62 2.4C20.5 1.52 22 2.15 22 3.39V20.4Q22 22 20.4 22H3.39C2.15 22 1.52 20.5 2.4 19.62Z"/>
+    </clipPath>
+  </defs>
+  <g class="wedge start">
+    <g class="wedge replay">
+      <g clip-path="url(#mi_signal_cellular_1_bar_shape)">
+        <path fill="#FFB69C" d="M0 0H24V24H0Z"/>
+        <g class="level start">
+          <g class="level replay">
+            <path fill="#FF602D" d="M-4 0H12V24H-4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
