@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_severe_cold" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_severe_cold_ice, .mi_severe_cold_ice > g {
+      transform-origin: 11px 13px;
+      --mi_severe_cold_action: mi_severe_cold_spin;
+    }
+    .mi_severe_cold_bar, .mi_severe_cold_bar > g {
+      transform-origin: 20.6px 7px;
+      --mi_severe_cold_action: mi_severe_cold_snap;
+    }
+    .mi_severe_cold_dot, .mi_severe_cold_dot > g {
+      transform-origin: 20.6px 9.45px;
+      --mi_severe_cold_action: mi_severe_cold_bounce;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_severe_cold > g, svg.mi_severe_cold:hover > g > g {
+        animation: var(--mi_severe_cold_action) .8s cubic-bezier(.28,.04,.24,1);
+      }
+    }
+    @keyframes mi_severe_cold_spin {
+      0%   { transform: rotate(-143deg) scale(.65,.72); animation-timing-function: cubic-bezier(.3,.1,.2,1) }
+      49%  { transform: rotate(9deg) scale(1.04,1.01) }
+      65%  { transform: rotate(-5deg) scale(.96,1.025) }
+      82%  { transform: rotate(1.6deg) scale(1.01,.99) }
+      100% { transform: rotate(0) scale(1) }
+    }
+    @keyframes mi_severe_cold_snap {
+      0%, 24% { transform: scale(.5,.16); opacity: 0 }
+      34%  { transform: scale(1.17,.39); opacity: 1 }
+      51%  { transform: scale(.95,1.085) }
+      65%  { transform: scale(1.11,.86) }
+      80%  { transform: scale(.985,1.04) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_severe_cold_bounce {
+      0%, 40% { transform: translateY(-.85px) scale(.2); opacity: 0 }
+      58%  { transform: translateY(.32px) scale(1.17,.83); opacity: 1 }
+      73%  { transform: translateY(-.29px) scale(.93,1.09) }
+      87%  { transform: translateY(.07px) scale(1.04,.96) }
+      100% { transform: translateY(0) scale(1) }
+    }
+  </style>
+  <g class="mi_severe_cold_ice" fill="none" stroke="#48B5FF" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path stroke-width="2.4" d="M3 13H19M11 5V21"/>
+      <path stroke-width="2.1" d="M7.4 6.35 11 9.95 14.6 6.35M4.35 9.4 7.95 13 4.35 16.6M7.4 19.65 11 16.05 14.6 19.65M14.05 13 17.65 16.6"/>
+    </g>
+  </g>
+  <g class="mi_severe_cold_bar" fill="#167CE8">
+    <g>
+      <rect x="19.2" y="1.7" width="2.8" height="5.3" rx="1.4"/>
+    </g>
+  </g>
+  <g class="mi_severe_cold_dot" fill="#167CE8">
+    <g>
+      <circle cx="20.6" cy="9.45" r="1.33"/>
+    </g>
+  </g>
+</svg>
