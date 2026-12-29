@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_online_prediction" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_online_prediction .part,
+      svg.mi_online_prediction:hover .part > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s cubic-bezier(.35,0,.27,1);
+      }
+    }
+    @keyframes mi_online_prediction_ignite {
+      0%,100% { transform:scale(1); fill:#FF4769 }
+      14% { transform:scale(1.07,.8); fill:#D01856 }
+      31% { transform:translateY(-.45px) scale(.96,1.15); fill:#FF8394 }
+      47% { transform:scale(1.06,.94); fill:#FF4769 }
+      63% { transform:scale(.99,1.035) }
+      80% { transform:scale(1.01,.99) }
+    }
+    @keyframes mi_online_prediction_contact {
+      0%,9%,100% { transform:scale(1) }
+      21% { transform:translateY(.4px) scale(1.16,.75) }
+      35% { transform:translateY(-.32px) scale(.86,1.15) }
+      51% { transform:translateY(.18px) scale(1.08,.94) }
+      70% { transform:scale(.97,1.04) }
+    }
+    @keyframes mi_online_prediction_near {
+      0%,100% { transform:scale(1); opacity:1 }
+      16%,24% { transform:scale(.8,.38); opacity:0 }
+      47% { transform:scale(1.075,1.14); opacity:1 }
+      63% { transform:scale(.97,.93) }
+      78% { transform:scale(1.015,1.035) }
+    }
+    @keyframes mi_online_prediction_far {
+      0%,100% { transform:scale(1); opacity:1 }
+      21%,39% { transform:scale(.84,.45); opacity:0 }
+      65% { transform:scale(1.035,1.11); opacity:1 }
+      82% { transform:scale(.975,.95) }
+    }
+  </style>
+  <g class="part" style="--pivot:12px 16.3px;--motion:mi_online_prediction_ignite">
+    <g>
+      <path fill="#D01856" d="M9.87 14.45Q12 13.65 14.13 14.45C13.85 15.1 14.13 16.3 13.13 16.3H10.87C9.87 16.3 10.15 15.1 9.87 14.45Z"/>
+      <path d="M9.87 14.45C9.42 13.4 8 12.58 8 10.42A4 4 0 0 1 16 10.42C16 12.58 14.58 13.4 14.13 14.45Q12 15.22 9.87 14.45Z"/>
+    </g>
+  </g>
+  <g class="part" style="--pivot:12px 18.25px;--motion:mi_online_prediction_contact">
+    <g>
+      <rect x="9.9" y="17.35" width="4.2" height="1.8" rx=".9" fill="#D01856"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#FF4769" stroke-width="1.8" stroke-linecap="round" style="--pivot:12px 11.5px">
+    <g class="part" style="--motion:mi_online_prediction_near">
+      <g>
+        <path d="M6.85 7.6C5.05 9.77 5.05 13.23 6.85 15.4"/>
+        <path d="M17.15 7.6C18.95 9.77 18.95 13.23 17.15 15.4"/>
+      </g>
+    </g>
+    <g class="part" style="--motion:mi_online_prediction_far">
+      <g>
+        <path d="M4.8 5.4C1.6 8.85 1.6 14.15 4.8 17.6"/>
+        <path d="M19.2 5.4C22.4 8.85 22.4 14.15 19.2 17.6"/>
+      </g>
+    </g>
+  </g>
+</svg>
