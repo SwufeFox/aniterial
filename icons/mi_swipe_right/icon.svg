@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_swipe_right">
+  <style>
+    svg.mi_swipe_right .palm { transform-origin: 12px 18px; --motion: mi_swipe_right_hand }
+    svg.mi_swipe_right .arc { transform-origin: 2.4px 2.35px; --motion: mi_swipe_right_sweep }
+    svg.mi_swipe_right .tip { transform-origin: 19.8px 5.25px; --motion: mi_swipe_right_tip }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_swipe_right .start, svg.mi_swipe_right:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.38,0,.25,1);
+      }
+      svg.mi_swipe_right:hover .start { animation-duration: 1ms }
+    }
+    @keyframes mi_swipe_right_hand {
+      0%,100% { transform: none }
+      21% { transform: translate(-2.25px,.1px) rotate(-7deg) scale(.97,.91) }
+      48% { transform: translate(1.75px,-.22px) rotate(7deg) scale(1.02,.96) }
+      66% { transform: translate(.32px,0) rotate(2deg) scale(.97,1.025) }
+      81% { transform: translate(-.34px,.08px) rotate(-1.5deg) scale(1.01,.98) }
+    }
+    @keyframes mi_swipe_right_sweep {
+      0%,100% { transform: none }
+      25% { transform: translateY(-.24px) scale(.58,.61) }
+      55% { transform: scale(1.035,1.06) }
+      73% { transform: scale(.96,.95) }
+      88% { transform: scale(1.006,1.01) }
+    }
+    @keyframes mi_swipe_right_tip {
+      0%,100% { transform: none }
+      25% { transform: rotate(-15deg) scale(1.15) }
+      43% { transform: rotate(-8deg) scale(.92) }
+      61% { transform: rotate(7deg) scale(1.14) }
+      80% { transform: rotate(-3deg) scale(.97) }
+    }
+  </style>
+  <g class="arc replay" fill="#DA1548">
+    <g class="arc start">
+      <path d="M2.4 6.65C4.6 3.87 8.16 2.35 11.7 2.35C15.1 2.35 17.74 3.47 20.06 5.45" fill="none" stroke="#DA1548" stroke-width="1.7" stroke-linecap="round"/>
+      <g class="tip replay">
+        <path class="tip start" d="M17.82 6.03L19.96 3.27C20.28 2.86 20.77 2.9 20.97 3.4L22.27 6.44C22.51 7.01 22.23 7.39 21.62 7.34L18.22 7.05C17.63 7 17.45 6.51 17.82 6.03Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="palm replay" fill="#FF4769">
+    <path class="palm start" d="M9.7 6.8A1.8 1.8 0 0 1 13.3 6.8V11.37C14.47 10.56 16.02 11.24 16.15 12.62C17.28 11.97 18.56 12.66 18.7 13.91C19.91 13.54 20.94 14.46 20.8 15.94L20.27 20.03C20.07 21.62 19.17 22.5 17.51 22.5H11.78C10.53 22.5 9.78 22.09 8.98 21.19L4.71 16.34C3.52 15 5.01 13.02 6.68 13.85L9.18 15.1Q9.7 15.36 9.7 14.8Z"/>
+  </g>
+</svg>
