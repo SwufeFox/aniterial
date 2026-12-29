@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_3_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_signal_wifi_3_bar_rise {
+      0%   { transform: scale(.12) }
+      19%  { transform: scale(.42) }
+      28%  { transform: scale(.34) }
+      43%  { transform: scale(.75) }
+      52%  { transform: scale(.67) }
+      68%  { transform: scale(1.1) }
+      79%  { transform: scale(.96) }
+      89%  { transform: scale(1.015) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_signal_wifi_3_bar_sway {
+      0%, 100% { transform: rotate(0deg) scale(1) }
+      9%  { transform: rotate(1deg) scale(1.02,.93) }
+      24% { transform: rotate(-3.3deg) scale(.97,1.04) }
+      33% { transform: rotate(-.6deg) scale(1.02,.96) }
+      48% { transform: rotate(3deg) scale(.975,1.05) }
+      57% { transform: rotate(.5deg) scale(1.02,.94) }
+      73% { transform: rotate(-2.6deg) scale(.97,1.085) }
+      84% { transform: rotate(1.4deg) scale(1.015,.97) }
+      93% { transform: rotate(-.5deg) scale(.995,1.01) }
+    }
+    svg.mi_signal_wifi_3_bar .fan,
+    svg.mi_signal_wifi_3_bar:hover .fan-replay {
+      transform-origin: 12px 14px;
+      animation: mi_signal_wifi_3_bar_sway .8s ease-in-out;
+    }
+    svg.mi_signal_wifi_3_bar .signal,
+    svg.mi_signal_wifi_3_bar:hover .signal-replay {
+      transform-origin: 12px 21.65px;
+      animation: mi_signal_wifi_3_bar_rise .8s cubic-bezier(.26,.08,.3,1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_signal_wifi_3_bar g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_wifi_3_bar_outline">
+      <path d="M12 3.5C8.28 3.5 4.88 4.67 2.05 6.75C1.41 7.22 1.31 8.04 1.8 8.67L10.93 20.44C11.47 21.14 12.53 21.14 13.07 20.44L22.2 8.67C22.69 8.04 22.59 7.22 21.95 6.75C19.12 4.67 15.72 3.5 12 3.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="fan">
+    <g class="fan-replay">
+      <g clip-path="url(#mi_signal_wifi_3_bar_outline)">
+        <path fill="#FFADC0" d="M1 3H23V22H1Z"/>
+        <g class="signal">
+          <g class="signal-replay">
+            <path fill="#FF4769" d="M1 13.44C3.78 9.97 7.73 8 12 8S20.22 9.97 23 13.44V22H1Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
