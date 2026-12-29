@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_settings_input_component" width="128" height="128" viewBox="0 0 24 24" fill="#FFBF2F">
+  <style>
+    svg.mi_settings_input_component .upper {
+      --pull: -.56px;
+      --meet: 1.1px;
+      --bounce: -.58px;
+      --echo: .21px;
+      --base: 6px;
+      transform-origin: 12px 11.6px;
+    }
+    svg.mi_settings_input_component .lower {
+      --pull: .46px;
+      --meet: -1.1px;
+      --bounce: .54px;
+      --echo: -.19px;
+      --base: 18.5px;
+      transform-origin: 12px 13.5px;
+    }
+    svg.mi_settings_input_component .stem {
+      fill: #FF9000;
+      transform-origin: 12px var(--base);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_settings_input_component .upper,
+      svg.mi_settings_input_component .lower {
+        animation: mi_settings_input_component_tap .56s ease-in-out var(--lag) both;
+      }
+      svg.mi_settings_input_component .stem {
+        animation: mi_settings_input_component_tip .56s ease-in-out var(--lag) both;
+      }
+      svg.mi_settings_input_component:hover .upper,
+      svg.mi_settings_input_component:hover .lower {
+        animation-name: mi_settings_input_component_snap;
+      }
+      svg.mi_settings_input_component:hover .stem {
+        animation-name: mi_settings_input_component_flex;
+      }
+    }
+    @keyframes mi_settings_input_component_tap {
+      0%, 100% { transform: none }
+      13% { transform: translateY(var(--pull)) scale(1.04,.97) }
+      29% { transform: translateY(var(--meet)) scale(.96,1.05) }
+      39% { transform: translateY(var(--meet)) scale(1.12,.86) }
+      52% { transform: translateY(var(--meet)) scale(.99,1.01) }
+      71% { transform: translateY(var(--bounce)) scale(.975,1.012) }
+      86% { transform: translateY(var(--echo)) scale(1.025,.98) }
+    }
+    @keyframes mi_settings_input_component_snap {
+      0%, 100% { transform: none }
+      12% { transform: translateY(var(--pull)) scale(1.035,.97) }
+      27% { transform: translateY(var(--meet)) scale(.97,1.055) }
+      38% { transform: translateY(var(--meet)) scale(1.13,.85) }
+      51% { transform: translateY(var(--meet)) scale(.99,1.01) }
+      70% { transform: translateY(var(--bounce)) scale(.97,1.015) }
+      85% { transform: translateY(var(--echo)) scale(1.02,.98) }
+    }
+    @keyframes mi_settings_input_component_tip {
+      0%, 100% { transform: none }
+      28% { transform: scaleY(1.1) }
+      45% { transform: scaleY(.8) }
+      60% { transform: scaleY(1.06) }
+      76% { transform: scaleY(.94) }
+      90% { transform: scaleY(1.035) }
+    }
+    @keyframes mi_settings_input_component_flex {
+      0%, 100% { transform: none }
+      27% { transform: scaleY(1.09) }
+      44% { transform: scaleY(.78) }
+      59% { transform: scaleY(1.055) }
+      75% { transform: scaleY(.94) }
+      89% { transform: scaleY(1.035) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g transform="translate(-7.5 0)" style="--lag:0s">
+    <g class="upper">
+      <g class="stem"><path d="M10.95 7V2.75a1.05 1.05 0 0 1 2.1 0V7Z"/></g>
+      <path d="M9.2 11.3V7.65Q9.2 6 10.85 6h2.3q1.65 0 1.65 1.65v3.65q0 .3-.3.3h-5q-.3 0-.3-.3Z"/>
+    </g>
+    <g class="lower">
+      <g class="stem"><path d="M11.05 17.5h1.9v3.85a.95.95 0 0 1-1.9 0Z"/></g>
+      <path d="M9.2 13.5h5.6v2.2a2.8 2.8 0 0 1-5.6 0Z"/>
+    </g>
+  </g>
+  <g style="--lag:.12s">
+    <g class="upper">
+      <g class="stem"><path d="M10.95 7V2.75a1.05 1.05 0 0 1 2.1 0V7Z"/></g>
+      <path d="M9.2 11.3V7.65Q9.2 6 10.85 6h2.3q1.65 0 1.65 1.65v3.65q0 .3-.3.3h-5q-.3 0-.3-.3Z"/>
+    </g>
+    <g class="lower">
+      <g class="stem"><path d="M11.05 17.5h1.9v3.85a.95.95 0 0 1-1.9 0Z"/></g>
+      <path d="M9.2 13.5h5.6v2.2a2.8 2.8 0 0 1-5.6 0Z"/>
+    </g>
+  </g>
+  <g transform="translate(7.5 0)" style="--lag:.24s">
+    <g class="upper">
+      <g class="stem"><path d="M10.95 7V2.75a1.05 1.05 0 0 1 2.1 0V7Z"/></g>
+      <path d="M9.2 11.3V7.65Q9.2 6 10.85 6h2.3q1.65 0 1.65 1.65v3.65q0 .3-.3.3h-5q-.3 0-.3-.3Z"/>
+    </g>
+    <g class="lower">
+      <g class="stem"><path d="M11.05 17.5h1.9v3.85a.95.95 0 0 1-1.9 0Z"/></g>
+      <path d="M9.2 13.5h5.6v2.2a2.8 2.8 0 0 1-5.6 0Z"/>
+    </g>
+  </g>
+</svg>
