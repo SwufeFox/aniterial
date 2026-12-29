@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_healing" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_healing_lay {
+      0% { transform: translateX(-4.7px) rotate(8deg) scale(.44,.86) }
+      27% { transform: scale(1.05,.91) }
+      40% { transform: scale(.977,1.04) }
+      51% { transform: scale(1.01,.99) }
+      62%,100% { transform: none }
+    }
+    @keyframes mi_healing_cross {
+      0%,21% { opacity: 0; transform: translateX(4.7px) rotate(-8deg) scale(.44,.86) }
+      32% { opacity: 1 }
+      51% { transform: scale(1.05,.91) }
+      64% { transform: scale(.975,1.04) }
+      76% { transform: scale(1.01,.99) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_healing_spots {
+      0%,43% { opacity: 0; transform: scale(.58) }
+      60% { opacity: 1; transform: scale(1.18) }
+      74% { transform: scale(.93) }
+      87% { transform: scale(1.03) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_healing_back { --mi_healing_motion: mi_healing_lay }
+      .mi_healing_front { --mi_healing_motion: mi_healing_cross }
+      .mi_healing_holes { --mi_healing_motion: mi_healing_spots }
+      .mi_healing_play, svg.mi_healing:hover .mi_healing_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_healing_motion) .8s cubic-bezier(.3,0,.25,1);
+      }
+    }
+  </style>
+  <g transform="rotate(45 12 12)" class="mi_healing_back">
+    <g class="mi_healing_play">
+      <g class="mi_healing_replay">
+        <rect x="-.6" y="7.95" width="25.2" height="8.1" rx="3.3" fill="#FF982C"/>
+        <rect x="1.6" y="10.05" width="3.9" height="3.9" rx="1.05"/>
+        <rect x="18.5" y="10.05" width="3.9" height="3.9" rx="1.05"/>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(-45 12 12)" class="mi_healing_front">
+    <g class="mi_healing_play">
+      <g class="mi_healing_replay">
+        <rect x="-.6" y="7.95" width="25.2" height="8.1" rx="3.3"/>
+        <g class="mi_healing_holes" fill="#fff">
+          <g class="mi_healing_play">
+            <g class="mi_healing_replay">
+              <circle cx="10.4" cy="10.4" r="1"/>
+              <circle cx="13.6" cy="10.4" r="1"/>
+              <circle cx="13.6" cy="13.6" r="1"/>
+              <circle cx="10.4" cy="13.6" r="1"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

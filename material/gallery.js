@@ -1813,5 +1813,6 @@ const gallery = {
   "mi_medical_information": [6, "medical_information"],
   "mi_medical_services": [6, "medical_services"],
   "mi_medication": [6, "medication"],
-  "mi_medication_liquid": [6, "medication_liquid"]
+  "mi_medication_liquid": [6, "medication_liquid"],
+  "mi_healing": [6, "healing"]
 }
