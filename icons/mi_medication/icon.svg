@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_medication">
+  <style>
+    @keyframes mi_medication_squeeze {
+      0%, 100% { transform: none }
+      17% { transform: scale(1.08,.89) }
+      32% { transform: scale(.96,1.035) }
+      46% { transform: scale(1.025,.97) }
+      56% { transform: scale(.99,1.01) }
+      64% { transform: scale(1.045,.945) }
+      77% { transform: scale(.985,1.017) }
+      89% { transform: scale(1.006,.994) }
+    }
+    @keyframes mi_medication_hop {
+      0%, 100% { transform: none }
+      17% { transform: translateY(2.1px) scale(1.04,.88); animation-timing-function: ease-out }
+      38% { transform: translateY(-.99px) rotate(-3deg); animation-timing-function: ease-in }
+      57% { transform: translateY(.23px) rotate(1.3deg) }
+      64% { transform: translateY(1.55px) scale(1.055,.83) }
+      76% { transform: translateY(-.5px) rotate(-1deg) scale(.985,1.04) }
+      87% { transform: translateY(.2px) scale(1.01,.98) }
+    }
+    @keyframes mi_medication_pulse {
+      0%, 11%, 100% { transform: none }
+      23% { transform: translateY(.45px) scale(1.05,.9) }
+      39% { transform: translateY(-.48px) scale(.98,1.12) }
+      54% { transform: translateY(.1px) scale(1.02,.98) }
+      69% { transform: translateY(.38px) scale(1.065,.88) }
+      82% { transform: translateY(-.19px) scale(1.03,1.075) }
+      92% { transform: scale(.99,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_medication_body, svg.mi_medication:hover .mi_medication_body > g {
+        transform-origin: 12px 22.5px;
+        animation: mi_medication_squeeze .8s ease-in-out;
+      }
+      .mi_medication_cap, svg.mi_medication:hover .mi_medication_cap > g {
+        transform-origin: 12px 3.4px;
+        animation: mi_medication_hop .8s ease-in-out;
+      }
+      .mi_medication_cross, svg.mi_medication:hover .mi_medication_cross > g {
+        transform-origin: 12px 14.25px;
+        animation: mi_medication_pulse .8s ease-in-out;
+      }
+      svg.mi_medication:hover .mi_medication_load { transform: none !important }
+    }
+  </style>
+  <g class="mi_medication_cap mi_medication_load">
+    <g>
+      <rect x="5.5" y="2" width="13" height="2.8" rx="1.4" fill="#FF982C"/>
+    </g>
+  </g>
+  <g class="mi_medication_body mi_medication_load">
+    <g>
+      <rect x="4.5" y="6" width="15" height="16.5" rx="3.1" fill="#FFC544"/>
+      <g class="mi_medication_cross mi_medication_load">
+        <g fill="#FFF">
+          <rect x="7.25" y="12.65" width="9.5" height="3.2" rx="1.6"/>
+          <rect x="10.4" y="9.5" width="3.2" height="9.5" rx="1.6"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
