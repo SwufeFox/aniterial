@@ -1728,5 +1728,6 @@ const gallery = {
   "mi_golf_course": [7, "golf_course"],
   "mi_score": [7, "score"],
   "mi_scoreboard": [7, "scoreboard"],
-  "mi_fitness_center": [7, "fitness_center"]
+  "mi_fitness_center": [7, "fitness_center"],
+  "mi_snowmobile": [7, "snowmobile"]
 }
