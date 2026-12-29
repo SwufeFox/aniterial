@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_6_bar" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Battery six sevenths full">
+  <style>
+    @keyframes mi_battery_6_bar_body {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.75px) scale(1.085,.92) }
+      42% { transform: scale(.956,1.024) }
+      61% { transform: translateY(.34px) scale(1.04,.965) }
+      79% { transform: scale(.986,1.012) }
+    }
+    @keyframes mi_battery_6_bar_charge {
+      0%, 100% { transform: none }
+      16% { transform: scaleY(.75) }
+      40% { transform: scaleY(1.135) }
+      60% { transform: scaleY(.93) }
+      78% { transform: scaleY(1.032) }
+      91% { transform: scaleY(.99) }
+    }
+    @keyframes mi_battery_6_bar_cap {
+      0%, 12%, 100% { transform: none }
+      26% { transform: scale(1.12,.68) }
+      51% { transform: scale(.92,1.18) }
+      68% { transform: scale(1.09,.8) }
+      85% { transform: scale(.966,1.07) }
+    }
+    .mi_battery_6_bar .body { transform-origin: 12px 12px }
+    .mi_battery_6_bar .charge { transform-origin: 12px 20px }
+    .mi_battery_6_bar .cap { transform-origin: 12px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_battery_6_bar .body.start, svg.mi_battery_6_bar:hover .body.replay {
+        animation: mi_battery_6_bar_body .8s ease-in-out
+      }
+      .mi_battery_6_bar .charge.start, svg.mi_battery_6_bar:hover .charge.replay {
+        animation: mi_battery_6_bar_charge .8s cubic-bezier(.34,0,.28,1)
+      }
+      .mi_battery_6_bar .cap.start, svg.mi_battery_6_bar:hover .cap.replay {
+        animation: mi_battery_6_bar_cap .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="body start" fill="#FF950F">
+    <g class="body replay">
+      <g class="cap start">
+        <g class="cap replay">
+          <path d="M10 4.5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.5Z"/>
+        </g>
+      </g>
+      <g class="charge start">
+        <g class="charge replay">
+          <path d="M8 8h8v12.5H8Z"/>
+        </g>
+      </g>
+      <path fill="#FFC544" fill-rule="evenodd" d="M9 4h6a2.5 2.5 0 0 1 2.5 2.5v13A2.5 2.5 0 0 1 15 22H9a2.5 2.5 0 0 1-2.5-2.5v-13A2.5 2.5 0 0 1 9 4ZM9.25 6h5.5q.75 0 .75.75v12.5q0 .75-.75.75h-5.5q-.75 0-.75-.75V6.75Q8.5 6 9.25 6Z"/>
+    </g>
+  </g>
+</svg>
