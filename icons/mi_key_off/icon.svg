@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_key_off">
+  <style>
+    .mi_key_off .mi_key_off_turn {
+      transform-origin: 19px 12px;
+      animation: mi_key_off_turn .8s ease-in-out;
+    }
+    .mi_key_off .mi_key_off_bow {
+      transform-origin: 10px 12px;
+      animation: mi_key_off_bow .8s ease-in-out;
+    }
+    .mi_key_off .mi_key_off_draw {
+      stroke-dasharray: 32 64;
+      stroke-dashoffset: 8;
+      animation: mi_key_off_draw .8s ease-in-out;
+    }
+    svg.mi_key_off:hover .mi_key_off_turn { animation-name: mi_key_off_retry }
+    svg.mi_key_off:hover .mi_key_off_bow { animation-name: mi_key_off_flex }
+    svg.mi_key_off:hover .mi_key_off_draw { animation-name: mi_key_off_redraw }
+    @keyframes mi_key_off_turn {
+      0%,100% { transform: none }
+      12% { transform: rotate(-5deg) }
+      31% { transform: rotate(14deg) scale(.97,.82) }
+      48% { transform: rotate(-6deg) scale(1.02,1.07) }
+      63% { transform: rotate(3deg) scale(.99,.96) }
+      80% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_key_off_retry {
+      0%,100% { transform: none }
+      12% { transform: rotate(-5deg) }
+      31% { transform: rotate(14deg) scale(.97,.82) }
+      48% { transform: rotate(-6deg) scale(1.02,1.07) }
+      63% { transform: rotate(3deg) scale(.99,.96) }
+      80% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_key_off_bow {
+      0%,15%,100% { transform: none }
+      36% { transform: scale(1.04,.84) }
+      53% { transform: scale(.94,1.13) }
+      70% { transform: scale(1.025,.94) }
+      87% { transform: scale(.99,1.025) }
+    }
+    @keyframes mi_key_off_flex {
+      0%,15%,100% { transform: none }
+      36% { transform: scale(1.04,.84) }
+      53% { transform: scale(.94,1.13) }
+      70% { transform: scale(1.025,.94) }
+      87% { transform: scale(.99,1.025) }
+    }
+    @keyframes mi_key_off_draw {
+      0%,31% { stroke-dashoffset: 33 }
+      72% { stroke-dashoffset: 7.2 }
+      86% { stroke-dashoffset: 8.45 }
+      100% { stroke-dashoffset: 8 }
+    }
+    @keyframes mi_key_off_redraw {
+      0%,31% { stroke-dashoffset: 33 }
+      72% { stroke-dashoffset: 7.2 }
+      86% { stroke-dashoffset: 8.45 }
+      100% { stroke-dashoffset: 8 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_key_off .mi_key_off_turn, .mi_key_off .mi_key_off_bow, .mi_key_off .mi_key_off_draw { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_key_off_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_key_off_draw" d="M3.6 3.5 21.2 21.1" stroke="black" stroke-width="4.8" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g fill="#FFC544" mask="url(#mi_key_off_clearance)">
+    <g class="mi_key_off_turn">
+      <path d="M10 9.15H20Q20.7 9.15 21.15 9.6L22.2 10.65Q22.95 11.4 22.2 12.15L20.27 14.08C19.67 14.68 18.8 14.29 18.8 13.5V12.4H17.75V12.96C17.75 14.38 15.65 14.38 15.65 12.96V12.4H10Z"/>
+      <g class="mi_key_off_bow">
+        <path fill-rule="evenodd" d="M12.75 12.25a5.65 5.65 0 1 1-11.3 0 5.65 5.65 0 1 1 11.3 0ZM8.05 13.55a2.3 2.3 0 1 1-4.6 0 2.3 2.3 0 1 1 4.6 0Z"/>
+      </g>
+    </g>
+  </g>
+  <path class="mi_key_off_draw" d="M3.6 3.5 21.2 21.1" stroke="#FF851F" stroke-width="2.25" stroke-linecap="round"/>
+</svg>
