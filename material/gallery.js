@@ -1576,5 +1576,6 @@ const gallery = {
   "mi_icecream": [7, "icecream"],
   "mi_no_drinks": [7, "no_drinks"],
   "mi_no_food": [7, "no_food"],
-  "mi_no_meals": [7, "no_meals"]
+  "mi_no_meals": [7, "no_meals"],
+  "mi_no_meals_ouline": [7, "no_meals_ouline"]
 }
