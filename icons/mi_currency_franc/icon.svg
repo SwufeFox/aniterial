@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_currency_franc" width="128" height="128" viewBox="0 0 24 24" fill="#FF982C">
+  <style>
+    .mi_currency_franc_body { --mi_currency_franc_move: mi_currency_franc_lift; --mi_currency_franc_pin: 8px 12px }
+    .mi_currency_franc_top { --mi_currency_franc_move: mi_currency_franc_reach; --mi_currency_franc_pin: 9.6px 3px }
+    .mi_currency_franc_middle { --mi_currency_franc_move: mi_currency_franc_extend; --mi_currency_franc_pin: 8px 11.6px }
+    .mi_currency_franc_bar { --mi_currency_franc_move: mi_currency_franc_snap; --mi_currency_franc_pin: 8px 17.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_currency_franc .mi_currency_franc_play,
+      svg.mi_currency_franc:hover .mi_currency_franc_replay {
+        transform-origin: var(--mi_currency_franc_pin);
+        animation: var(--mi_currency_franc_move) .8s cubic-bezier(.37,0,.2,1) both;
+      }
+    }
+    @keyframes mi_currency_franc_lift {
+      0% { transform: scale(1.01,.96) }
+      13% { transform: scale(1.05,.84) }
+      34% { transform: scale(.98,1.045) }
+      53% { transform: scale(1.02,.975) }
+      70% { transform: scale(.995,1.01) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_currency_franc_reach {
+      0% { transform: scaleX(.7) }
+      10% { transform: scaleX(.56) }
+      33% { transform: scaleX(1.105) }
+      51% { transform: scaleX(.96) }
+      65% { transform: scaleX(1.014) }
+      79%,100% { transform: none }
+    }
+    @keyframes mi_currency_franc_extend {
+      0%,10% { transform: scaleX(.67) }
+      22% { transform: scaleX(.5) }
+      45% { transform: scaleX(1.12) }
+      61% { transform: scaleX(.954) }
+      75% { transform: scaleX(1.016) }
+      90%,100% { transform: none }
+    }
+    @keyframes mi_currency_franc_snap {
+      0%,19% { transform: scaleX(.84) }
+      36% { transform: translateY(.48px) rotate(10deg) scale(.7,1.08) }
+      56% { transform: translateY(-.62px) rotate(-8deg) scale(1.22,.9) }
+      72% { transform: translateY(.21px) rotate(4deg) scale(.92,1.04) }
+      86% { transform: translateY(-.08px) rotate(-1.5deg) scale(1.035,.98) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_currency_franc_body mi_currency_franc_play">
+    <g class="mi_currency_franc_replay">
+      <path d="M6.8 21V4.1A2.3 2.3 0 0 1 9.1 1.8H10.4V4.2H9.5Q9.2 4.2 9.2 4.5V21A1.2 1.2 0 0 1 6.8 21Z"/>
+      <g class="mi_currency_franc_top mi_currency_franc_play">
+        <g class="mi_currency_franc_replay">
+          <path d="M9.6 1.8H18.4A1.2 1.2 0 0 1 18.4 4.2H9.6Z"/>
+        </g>
+      </g>
+      <g class="mi_currency_franc_middle mi_currency_franc_play">
+        <g class="mi_currency_franc_replay">
+          <path d="M8 10.4H17.2A1.2 1.2 0 0 1 17.2 12.8H8Z"/>
+        </g>
+      </g>
+      <g class="mi_currency_franc_bar mi_currency_franc_play">
+        <g class="mi_currency_franc_replay">
+          <path fill="#FFC544" d="M5.6 16.1H12.4A1.2 1.2 0 0 1 12.4 18.5H5.6A1.2 1.2 0 0 1 5.6 16.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
