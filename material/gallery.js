@@ -429,5 +429,6 @@ const gallery = {
   "mi_contact_emergency": [3, "contact_emergency"],
   "mi_contact_mail": [3, "contact_mail", "quick_contacts_mail"],
   "mi_contact_page": [3, "contact_page"],
-  "mi_contact_phone": [3, "contact_phone", "quick_contacts_dialer"]
+  "mi_contact_phone": [3, "contact_phone", "quick_contacts_dialer"],
+  "mi_contact_support": [3, "contact_support"]
 }
