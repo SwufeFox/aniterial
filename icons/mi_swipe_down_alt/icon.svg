@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swipe_down_alt" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_swipe_down_alt .touch { --motion: mi_swipe_down_alt_swipe; --pivot: 12px 7.2px }
+    svg.mi_swipe_down_alt .arrow { --motion: mi_swipe_down_alt_follow; --pivot: 12px 21px }
+    svg.mi_swipe_down_alt .tip { --motion: mi_swipe_down_alt_flex; --pivot: 12px 21px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_swipe_down_alt .load,
+      svg.mi_swipe_down_alt:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.38,0,.24,1);
+      }
+      svg.mi_swipe_down_alt:hover .load { animation-duration: 0s }
+    }
+    @keyframes mi_swipe_down_alt_swipe {
+      0%, 100% { transform: none }
+      15% { transform: translateY(-1.05px) scale(1.09,.87); animation-timing-function: ease-in }
+      32% { transform: translateY(1.85px) scale(.9,1.12); animation-timing-function: ease-out }
+      44% { transform: translateY(4.35px) scale(1.13,.81) }
+      67% { transform: translateY(-.38px) scale(.95,1.07) }
+      83% { transform: translateY(.26px) scale(1.03,.97) }
+    }
+    @keyframes mi_swipe_down_alt_follow {
+      0%, 100% { transform: none }
+      21% { transform: translateY(-1.95px) }
+      52% { transform: translateY(.84px) }
+      72% { transform: translateY(-.32px) }
+      88% { transform: translateY(.11px) }
+    }
+    @keyframes mi_swipe_down_alt_flex {
+      0%, 100% { transform: none }
+      23% { transform: scale(1.07,.84) }
+      39% { transform: scale(.92,1.08) }
+      55% { transform: scale(1.14,.83) }
+      75% { transform: scale(.95,1.07) }
+      90% { transform: scale(1.02,.98) }
+    }
+  </style>
+  <g class="arrow load" fill="none" stroke="#DA1548" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <g class="replay">
+      <path d="M12 9.8V20.4"/>
+      <g class="tip load">
+        <g class="replay">
+          <path d="M8.85 17.85 12 21 15.15 17.85"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="touch load">
+    <g class="replay">
+      <circle cx="12" cy="7.2" r="5.55" fill="#FF4769"/>
+    </g>
+  </g>
+</svg>
