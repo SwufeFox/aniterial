@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_border_style" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_border_style_ink {
+      transform-origin: 3px 3px;
+      stroke-dasharray: 37 37;
+      animation: mi_border_style_sweep .8s ease-out both;
+    }
+    .mi_border_style_dots rect {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mi_border_style_stamp .25s ease-out var(--mi_border_style_delay) both;
+    }
+    svg.mi_border_style:hover .mi_border_style_ink { animation-name: mi_border_style_resweep }
+    svg.mi_border_style:hover .mi_border_style_dots rect { animation-name: mi_border_style_restamp }
+    @keyframes mi_border_style_sweep {
+      0% { stroke-dashoffset: 32; transform: scale(1.04,.96) }
+      16% { stroke-dashoffset: 19; transform: scale(.96,1.04) }
+      35% { stroke-dashoffset: 0; transform: scale(1.045,.98) }
+      46% { transform: scale(.98,1.012) }
+      60%,100% { transform: scale(1) }
+    }
+    @keyframes mi_border_style_resweep {
+      0% { stroke-dashoffset: 32; transform: scale(1.04,.96) }
+      16% { stroke-dashoffset: 19; transform: scale(.96,1.04) }
+      35% { stroke-dashoffset: 0; transform: scale(1.045,.98) }
+      46% { transform: scale(.98,1.012) }
+      60%,100% { transform: scale(1) }
+    }
+    @keyframes mi_border_style_stamp {
+      0% { transform: scale(0) }
+      32% { transform: scale(1.32,1.08) }
+      56% { transform: scale(.89,1.13) }
+      78% { transform: scale(1.05,.96) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_border_style_restamp {
+      0% { transform: scale(0) }
+      32% { transform: scale(1.32,1.08) }
+      56% { transform: scale(.89,1.13) }
+      78% { transform: scale(1.05,.96) }
+      100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_border_style_ink, .mi_border_style_dots rect { animation: none !important }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="mi_border_style_ink" fill="none" stroke="#0985F8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 21V5A2 2 0 0 1 5 3H21"/>
+  </g>
+  <g class="mi_border_style_dots" fill="#48B5FF">
+    <rect x="19.925" y="6.425" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:250ms"/>
+    <rect x="19.925" y="10.925" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:300ms"/>
+    <rect x="19.925" y="15.425" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:350ms"/>
+    <rect x="19.925" y="19.925" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:400ms"/>
+    <rect x="15.425" y="19.925" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:450ms"/>
+    <rect x="10.925" y="19.925" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:500ms"/>
+    <rect x="6.425" y="19.925" width="2.15" height="2.15" rx=".55" style="--mi_border_style_delay:550ms"/>
+  </g>
+</svg>
