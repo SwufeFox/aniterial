@@ -1172,5 +1172,6 @@ const gallery = {
   "mi_dvr": [4, "dvr"],
   "mi_fiber_dvr": [4, "fiber_dvr"],
   "mi_picture_in_picture": [4, "picture_in_picture"],
-  "mi_picture_in_picture_alt": [4, "picture_in_picture_alt"]
+  "mi_picture_in_picture_alt": [4, "picture_in_picture_alt"],
+  "mi_cancel_presentation": [4, "cancel_presentation"]
 }
