@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_autofps_select" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    @keyframes mi_autofps_select_scan {
+      0%,100% {transform:none;fill:#977AFF}
+      17% {transform:translateY(.3px) scale(1.08,.82)}
+      42% {transform:translateY(-.5px) scale(.96,1.17);fill:#734EE8}
+      70% {transform:translateY(.17px) scale(1.05,.9);fill:#977AFF}
+      86% {transform:scale(.99,1.035)}
+    }
+    @keyframes mi_autofps_select_lock {
+      0%,100% {transform:none;fill:#734EE8}
+      17%,34% {transform:scale(.8,.85);fill:#977AFF}
+      48% {transform:translateY(-.86px) scale(.96,1.08);fill:#734EE8}
+      60% {transform:translateY(.49px) scale(1.14,.81)}
+      71% {transform:translateY(-.24px) scale(.96,1.09)}
+      81% {transform:translateY(.08px) scale(1.025,.97)}
+      90% {transform:none}
+    }
+    @keyframes mi_autofps_select_badge {
+      0%,49%,100% {transform:none}
+      59% {transform:translateY(.26px) scale(1.055,.93)}
+      70% {transform:translateY(-.4px) scale(.975,1.04)}
+      83% {transform:translateY(.1px) scale(1.025,.975)}
+      92% {transform:translateY(-.05px) scale(.995,1.008)}
+    }
+    @keyframes mi_autofps_select_confirm {
+      0%,55%,100% {transform:none}
+      63% {transform:translateY(.23px) scale(1.03,.91)}
+      74% {transform:translateY(-.46px) scale(1.025,1.09)}
+      86% {transform:translateY(.16px) scale(1.05,.945)}
+      94% {transform:translateY(-.05px) scale(.99,1.02)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_autofps_select .mi_autofps_select_part,
+      svg.mi_autofps_select:hover .mi_autofps_select_part > g {
+        transform-origin:var(--mi_autofps_select_pivot);
+        animation:var(--mi_autofps_select_action) cubic-bezier(.35,0,.28,1);
+      }
+    }
+  </style>
+  <g class="mi_autofps_select_part" style="--mi_autofps_select_pivot:12px 7.8px;--mi_autofps_select_action:mi_autofps_select_badge 800ms">
+    <g>
+      <circle cx="12" cy="7.8" r="5.8"/>
+      <g class="mi_autofps_select_part" style="--mi_autofps_select_pivot:12px 7.8px;--mi_autofps_select_action:mi_autofps_select_confirm 800ms">
+        <g>
+          <path fill="white" fill-rule="evenodd" d="M10.97 4.58C11.35 3.7 12.65 3.7 13.03 4.58L15.39 9.98A.78.78 0 0 1 13.96 10.61L13.48 9.49H10.52L10.04 10.61A.78.78 0 0 1 8.61 9.98ZM12 5.94L11.07 8.14H12.93Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_autofps_select_part" style="--mi_autofps_select_pivot:4px 18.8px;--mi_autofps_select_action:mi_autofps_select_scan 320ms">
+    <g><rect x="3" y="16.2" width="2" height="5.2" rx="1"/></g>
+  </g>
+  <g class="mi_autofps_select_part" style="--mi_autofps_select_pivot:8px 18.8px;--mi_autofps_select_action:mi_autofps_select_scan 320ms 90ms">
+    <g><rect x="7" y="16.2" width="2" height="5.2" rx="1"/></g>
+  </g>
+  <g class="mi_autofps_select_part" style="--mi_autofps_select_pivot:12px 18.8px;--mi_autofps_select_action:mi_autofps_select_scan 320ms 180ms">
+    <g><rect x="11" y="16.2" width="2" height="5.2" rx="1"/></g>
+  </g>
+  <g class="mi_autofps_select_part" fill="#734EE8" style="--mi_autofps_select_pivot:18px 18.8px;--mi_autofps_select_action:mi_autofps_select_lock 800ms">
+    <g><rect x="15" y="16.2" width="6" height="5.2" rx="1.35"/></g>
+  </g>
+</svg>
