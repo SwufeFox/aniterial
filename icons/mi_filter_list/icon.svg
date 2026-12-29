@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_filter_list" viewBox="0 0 24 24" width="128" height="128" fill="#339CFF">
+  <style>
+    .mi_filter_list_top { transform-origin:12px 6.3px; --mi_filter_list_motion:mi_filter_list_gather }
+    .mi_filter_list_middle { transform-origin:12px 12px; --mi_filter_list_motion:mi_filter_list_narrow }
+    .mi_filter_list_bottom { transform-origin:12px 17.7px; --mi_filter_list_motion:mi_filter_list_drop }
+    svg.mi_filter_list rect { transform-origin:inherit }
+    svg.mi_filter_list g, svg.mi_filter_list:hover rect {
+      animation:var(--mi_filter_list_motion) .8s cubic-bezier(.36,0,.24,1);
+    }
+    svg.mi_filter_list:hover g { animation-duration:0s }
+    @keyframes mi_filter_list_gather {
+      0%,72%,100% { transform:none }
+      10% { transform:translateY(-.28px) scale(1.04,.94) }
+      27% { transform:translateY(.82px) scale(.66,1.14) }
+      46% { transform:translateY(-.35px) scale(1.055,.93) }
+      59% { transform:translateY(.11px) scale(.975,1.03) }
+    }
+    @keyframes mi_filter_list_narrow {
+      0%,13%,85%,100% { transform:none }
+      23% { transform:translateY(-.23px) scale(1.045,.94) }
+      40% { transform:translateY(.9px) scale(.53,1.17) }
+      58% { transform:translateY(-.39px) scale(1.09,.91) }
+      72% { transform:translateY(.14px) scale(.96,1.04) }
+    }
+    @keyframes mi_filter_list_drop {
+      0%,31%,100% { transform:none }
+      43% { transform:translateY(-.54px) scale(1.16,.82) }
+      56% { transform:translateY(1.84px) scale(.82,1.24) }
+      63% { transform:translateY(2.2px) scale(1.22,.8) }
+      77% { transform:translateY(-.65px) scale(.95,1.1) }
+      89% { transform:translateY(.2px) scale(1.05,.96) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_filter_list g, svg.mi_filter_list:hover rect { animation:none }
+    }
+  </style>
+  <g class="mi_filter_list_top">
+    <rect x="2" y="4.925" width="20" height="2.75" rx="1.375"/>
+  </g>
+  <g class="mi_filter_list_middle">
+    <rect x="5.25" y="10.625" width="13.5" height="2.75" rx="1.375"/>
+  </g>
+  <g class="mi_filter_list_bottom" fill="#086FF0">
+    <rect x="9.6" y="16.325" width="4.8" height="2.75" rx="1.375"/>
+  </g>
+</svg>
