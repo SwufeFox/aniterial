@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_usb" viewBox="0 0 24 24" width="128" height="128" fill="#FFBF2F">
+  <style>
+    .mi_usb .signal {
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-dasharray: 2.2 24;
+      stroke-dashoffset: 3;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_usb > g, svg.mi_usb:hover > g > g {
+        transform-origin: var(--mi_usb_pivot, 12px 12px);
+        animation: var(--mi_usb_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_usb_send {
+      0%, 46%, 100% { transform: none }
+      10% { transform: translateY(.38px) scale(1.24,.78) }
+      21% { transform: translateY(-.55px) scale(.9,1.15) }
+      33% { transform: translateY(.12px) scale(1.06,.94) }
+    }
+    @keyframes mi_usb_up {
+      0%, 9% { stroke-dashoffset: 3 }
+      49%, 100% { stroke-dashoffset: -16 }
+    }
+    @keyframes mi_usb_left {
+      0%, 20% { stroke-dashoffset: 3 }
+      51%, 100% { stroke-dashoffset: -11 }
+    }
+    @keyframes mi_usb_right {
+      0%, 27% { stroke-dashoffset: 3 }
+      58%, 100% { stroke-dashoffset: -11 }
+    }
+    @keyframes mi_usb_arrow {
+      0%, 31%, 94%, 100% { transform: none }
+      42% { transform: translateY(.85px) scale(1.16,.77) }
+      55% { transform: translateY(-.22px) scale(.91,1.08) }
+      69% { transform: translateY(.4px) scale(1.08,.93) }
+      82% { transform: translateY(-.13px) scale(.98,1.03) }
+    }
+    @keyframes mi_usb_round {
+      0%, 34%, 91%, 100% { transform: none }
+      44% { transform: translateY(.8px) scale(1.2,.74) }
+      57% { transform: translateY(-1.15px) scale(.94,1.23) }
+      71% { transform: translateY(.34px) scale(1.09,.92) }
+      82% { transform: translateY(-.14px) scale(.98,1.04) }
+    }
+    @keyframes mi_usb_square {
+      0%, 41%, 100% { transform: none }
+      51% { transform: translateY(.8px) rotate(-5deg) scale(1.18,.76) }
+      64% { transform: translateY(-1.1px) rotate(9deg) scale(.95,1.19) }
+      78% { transform: translateY(.3px) rotate(-4deg) scale(1.07,.92) }
+      90% { transform: translateY(-.11px) rotate(1deg) scale(.98,1.03) }
+    }
+  </style>
+  <path d="M6 9.45V12.2A2.5 2.5 0 0 0 8.5 14.7H15.5A2.5 2.5 0 0 0 18 12.2V9.45" fill="none" stroke="#FF9000" stroke-width="2.1"/>
+  <g class="signal" stroke="#FFBF2F" style="--mi_usb_motion:mi_usb_left">
+    <g><path d="M12 14.7H8.5A2.5 2.5 0 0 1 6 12.2V9.45"/></g>
+  </g>
+  <g class="signal" stroke="#FFBF2F" style="--mi_usb_motion:mi_usb_right">
+    <g><path d="M12 14.7H15.5A2.5 2.5 0 0 0 18 12.2V9.45"/></g>
+  </g>
+  <path d="M12 20.15V4.9" fill="none" stroke="#FFBF2F" stroke-width="2.1"/>
+  <g class="signal" stroke="#FF9000" style="--mi_usb_motion:mi_usb_up">
+    <g><path d="M12 20.15V4.9"/></g>
+  </g>
+  <g style="--mi_usb_motion:mi_usb_send;--mi_usb_pivot:12px 20.15px">
+    <g><circle cx="12" cy="20.15" r="2.32"/></g>
+  </g>
+  <g style="--mi_usb_motion:mi_usb_round;--mi_usb_pivot:6px 9.45px">
+    <g><circle cx="6" cy="9.45" r="2.3"/></g>
+  </g>
+  <g style="--mi_usb_motion:mi_usb_square;--mi_usb_pivot:18px 9.45px">
+    <g><rect x="15.75" y="7.2" width="4.5" height="4.5" rx="1.05"/></g>
+  </g>
+  <g style="--mi_usb_motion:mi_usb_arrow;--mi_usb_pivot:12px 4.1px">
+    <g><path d="M11.25 1.92Q12 1.08 12.75 1.92L15.07 5.28C15.49 5.89 15.13 6.6 14.38 6.6H9.62C8.87 6.6 8.51 5.89 8.93 5.28Z"/></g>
+  </g>
+</svg>

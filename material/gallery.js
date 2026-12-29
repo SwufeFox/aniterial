@@ -701,5 +701,6 @@ const gallery = {
   "mi_power_input": [4, "power_input"],
   "mi_power_off": [4, "power_off"],
   "mi_power_settings_new": [4, "power_settings_new"],
-  "mi_settings_power": [4, "settings_power"]
+  "mi_settings_power": [4, "settings_power"],
+  "mi_usb": [4, "usb"]
 }
