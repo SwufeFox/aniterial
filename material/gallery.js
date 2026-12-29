@@ -1156,5 +1156,6 @@ const gallery = {
   "mi_surround_sound": [4, "surround_sound"],
   "mi_volume_down_alt": [4, "volume_down_alt"],
   "mi_spatial_audio": [4, "spatial_audio"],
-  "mi_spatial_audio_off": [4, "spatial_audio_off"]
+  "mi_spatial_audio_off": [4, "spatial_audio_off"],
+  "mi_noise_control_off": [4, "noise_control_off"]
 }
