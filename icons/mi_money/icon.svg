@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_money" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_money_flutter {
+      0%   { transform:translateY(1.4px) skewY(-5deg) scale(.89,.78) }
+      22%  { transform:translateY(-1.1px) skewY(3deg) scale(1.035,1.04) }
+      40%  { transform:translateY(.45px) skewY(-2deg) scale(.98,.93) }
+      60%  { transform:translateY(-.3px) skewY(1deg) scale(1.012,1.035) }
+      79%  { transform:translateY(.12px) scale(.995,.986) }
+      100% { transform:none }
+    }
+    @keyframes mi_money_bow {
+      0%,100% { d:var(--mi_money_flat) }
+      21% { d:var(--mi_money_lift) }
+      43% { d:var(--mi_money_drop) }
+      70% { d:var(--mi_money_flat) }
+    }
+    @keyframes mi_money_rebow {
+      0%,100% { d:var(--mi_money_flat) }
+      21% { d:var(--mi_money_lift) }
+      43% { d:var(--mi_money_drop) }
+      70% { d:var(--mi_money_flat) }
+    }
+    @keyframes mi_money_stamp {
+      0%   { transform:translateY(-.7px) scaleY(.56); opacity:.3 }
+      27%  { transform:translateY(.32px) scaleY(1.14); opacity:1 }
+      45%  { transform:translateY(.52px) scaleY(.81) }
+      67%  { transform:translateY(-.16px) scaleY(1.07) }
+      84%  { transform:scaleY(.975) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_money {
+        --mi_money_flat:path("M4.8 6Q12 6 19.2 6Q20.6 6 20.6 7.4V16.6Q20.6 18 19.2 18Q12 18 4.8 18Q3.4 18 3.4 16.6V7.4Q3.4 6 4.8 6Z");
+        --mi_money_lift:path("M4.8 6.5Q12 4 19.2 6.5Q20.6 7 20.6 8.4V17.6Q20.6 19 19.2 18.5Q12 16 4.8 18.5Q3.4 19 3.4 17.6V8.4Q3.4 7 4.8 6.5Z");
+        --mi_money_drop:path("M4.8 5.7Q12 7 19.2 5.7Q20.6 5.45 20.6 6.85V16.05Q20.6 17.45 19.2 17.7Q12 19 4.8 17.7Q3.4 17.45 3.4 16.05V6.85Q3.4 5.45 4.8 5.7Z")
+      }
+      .mi_money_bill, svg.mi_money:hover .mi_money_replay {
+        transform-origin:12px 12px;
+        animation:mi_money_flutter .8s ease-in-out
+      }
+      .mi_money_note { animation:mi_money_bow .8s ease-in-out }
+      svg.mi_money:hover .mi_money_note { animation-name:mi_money_rebow }
+      .mi_money_ink > g, svg.mi_money:hover .mi_money_ink > g > g {
+        transform-origin:12px 12px;
+        animation:mi_money_stamp .48s cubic-bezier(.28,.02,.28,1) var(--mi_money_when) backwards
+      }
+    }
+  </style>
+  <g class="mi_money_replay">
+    <g class="mi_money_bill">
+      <path class="mi_money_note" fill="#FFF0A0" stroke="#FFC544" stroke-width="3.8" d="M4.8 6Q12 6 19.2 6Q20.6 6 20.6 7.4V16.6Q20.6 18 19.2 18Q12 18 4.8 18Q3.4 18 3.4 16.6V7.4Q3.4 6 4.8 6Z"/>
+      <path class="mi_money_note" fill="#FFF" stroke="#FFF0A0" stroke-width="1.2" d="M4.8 6Q12 6 19.2 6Q20.6 6 20.6 7.4V16.6Q20.6 18 19.2 18Q12 18 4.8 18Q3.4 18 3.4 16.6V7.4Q3.4 6 4.8 6Z"/>
+      <g class="mi_money_ink" fill="#FF982C" fill-rule="evenodd">
+        <g style="--mi_money_when:.08s">
+          <g><path d="M5 9a1 1 0 0 1 2 0v6a1 1 0 0 1-2 0Z"/></g>
+        </g>
+        <g style="--mi_money_when:.2s">
+          <g><path d="M10 8h1c1.2 0 2 .8 2 2v4c0 1.2-.8 2-2 2h-1c-1.2 0-2-.8-2-2v-4c0-1.2.8-2 2-2Zm.3 1.6h.4q.8 0 .8.8v3.2q0 .8-.8.8h-.4q-.8 0-.8-.8v-3.2q0-.8.8-.8Z"/></g>
+        </g>
+        <g style="--mi_money_when:.32s">
+          <g><path d="M16 8h1c1.2 0 2 .8 2 2v4c0 1.2-.8 2-2 2h-1c-1.2 0-2-.8-2-2v-4c0-1.2.8-2 2-2Zm.3 1.6h.4q.8 0 .8.8v3.2q0 .8-.8.8h-.4q-.8 0-.8-.8v-3.2q0-.8.8-.8Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
