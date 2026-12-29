@@ -1526,5 +1526,6 @@ const gallery = {
   "mi_currency_rupee": [7, "currency_rupee"],
   "mi_currency_yen": [7, "currency_yen"],
   "mi_currency_yuan": [7, "currency_yuan"],
-  "mi_euro": [7, "euro"]
+  "mi_euro": [7, "euro"],
+  "mi_euro_symbol": [7, "euro_symbol"]
 }
