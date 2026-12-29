@@ -369,5 +369,6 @@ const gallery = {
   "mi_mark_chat_unread": [3, "mark_chat_unread"],
   "mi_comment_bank": [3, "comment_bank"],
   "mi_voice_chat": [3, "voice_chat"],
-  "mi_mark_unread_chat_alt": [3, "mark_unread_chat_alt"]
+  "mi_mark_unread_chat_alt": [3, "mark_unread_chat_alt"],
+  "mi_voice_over_off": [3, "voice_over_off"]
 }
