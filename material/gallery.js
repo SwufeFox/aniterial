@@ -529,5 +529,6 @@ const gallery = {
   "mi_bookmark_remove": [2, "bookmark_remove"],
   "mi_bookmarks": [2, "bookmarks"],
   "mi_code_off": [5, "code_off"],
-  "mi_data_array": [5, "data_array"]
+  "mi_data_array": [5, "data_array"],
+  "mi_data_object": [5, "data_object"]
 }
