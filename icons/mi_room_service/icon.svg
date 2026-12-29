@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_room_service" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_room_service_lift {
+      0%, 100% { transform: none }
+      13% { transform: scale(1.045,.92); animation-timing-function: cubic-bezier(.25,.6,.28,1) }
+      41% { transform: translate(-1px,-3px) rotate(-8deg) scale(1.01,.99) }
+      57% { transform: translate(-.85px,-2.85px) rotate(-6deg); animation-timing-function: ease-in }
+      74% { transform: scale(1.055,.91) }
+      85% { transform: translate(.14px,-.48px) rotate(1.2deg) scale(.985,1.025) }
+      94% { transform: scale(1.01,.99) }
+    }
+    @keyframes mi_room_service_slide {
+      0%, 18%, 100% { transform: none }
+      47% { transform: translate(1.65px,.26px) scale(.935,1.035) }
+      67% { transform: translateX(-.62px) }
+      77% { transform: translate(.22px,.3px) scale(1.025,.9) }
+      89% { transform: translate(-.1px,0) }
+    }
+    @keyframes mi_room_service_glint {
+      0%, 13%, 100% { transform: none }
+      49% { transform: rotate(16deg) }
+      76% { transform: rotate(-4deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_room_service_lid, .mi_room_service_lid > g,
+      .mi_room_service_shine, .mi_room_service_shine > g { transform-origin: 12px 16px }
+      .mi_room_service_tray, .mi_room_service_tray > g { transform-origin: 12px 18.6px }
+      .mi_room_service_lid, svg.mi_room_service:hover .mi_room_service_lid > g { animation: mi_room_service_lift .8s ease-in-out }
+      .mi_room_service_shine, svg.mi_room_service:hover .mi_room_service_shine > g { animation: mi_room_service_glint .8s ease-in-out }
+      .mi_room_service_tray, svg.mi_room_service:hover .mi_room_service_tray > g { animation: mi_room_service_slide .8s ease-in-out }
+      svg.mi_room_service:hover .mi_room_service_start { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_room_service_lid mi_room_service_start" fill="#FF602D">
+    <g>
+      <circle cx="12" cy="5.95" r="1.95"/>
+      <path d="M3.7 16a.85.85 0 0 1-.85-.93C3.35 10.44 7.16 6.95 12 6.95s8.65 3.49 9.15 8.12a.85.85 0 0 1-.85.93Z"/>
+      <g class="mi_room_service_shine mi_room_service_start">
+        <g>
+          <path d="M6.05 12.4A7 7 0 0 1 9.25 9.57" fill="none" stroke="#FFF" stroke-width="1.45" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_room_service_tray mi_room_service_start">
+    <g>
+      <rect x="1.75" y="17.4" width="20.5" height="2.4" rx="1.2" fill="#FF982C"/>
+    </g>
+  </g>
+</svg>
