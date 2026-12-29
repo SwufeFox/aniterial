@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_power_off" width="128" height="128" viewBox="0 0 24 24" fill="#FF9000">
+  <style>
+    @keyframes mi_power_off-unplug {
+      0%, 100% { transform: none }
+      15% { transform: translate(-.15px,-.52px) rotate(-3deg) scale(1.04,.96) }
+      38% { transform: translate(.62px,1.8px) rotate(9deg) scale(1.1,.87) }
+      59% { transform: translate(-.25px,-.1px) rotate(-4deg) scale(.97,1.02) }
+      78% { transform: translate(.1px,.32px) rotate(1.5deg) scale(1.02,.98) }
+    }
+    @keyframes mi_power_off-prongs {
+      0%, 20%, 100% { transform: none }
+      35% { transform: rotate(8deg) scaleY(.66) }
+      48% { transform: rotate(-11deg) scaleY(1.12) }
+      64% { transform: rotate(5deg) scaleY(.92) }
+      80% { transform: rotate(-2deg) scaleY(1.035) }
+    }
+    @keyframes mi_power_off-cord {
+      0%, 10%, 100% { transform: none }
+      24% { transform: rotate(-9deg) scaleY(1.1) }
+      44% { transform: rotate(17deg) scaleY(.72) }
+      65% { transform: rotate(-8deg) scaleY(1.08) }
+      83% { transform: rotate(3deg) scaleY(.96) }
+    }
+    @keyframes mi_power_off-strike {
+      0%, 12% { stroke-dashoffset: 28; transform: scale(.94) }
+      49% { stroke-dashoffset: 0; transform: scale(1.055) }
+      67% { stroke-dashoffset: 0; transform: scale(.974) }
+      84% { stroke-dashoffset: 0; transform: scale(1.01) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    .mi_power_off .plug { --mi_power_off-action: mi_power_off-unplug }
+    .mi_power_off .pins { --mi_power_off-action: mi_power_off-prongs; --mi_power_off-pivot: 12px 6.7px }
+    .mi_power_off .cord { --mi_power_off-action: mi_power_off-cord; --mi_power_off-pivot: 12px 18.7px }
+    .mi_power_off .strike { --mi_power_off-action: mi_power_off-strike; stroke-dasharray: 30 30; stroke-linecap: round }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_power_off .play, svg.mi_power_off:hover .replay {
+        animation: var(--mi_power_off-action) .8s ease-in-out;
+        transform-origin: var(--mi_power_off-pivot,12px 12px);
+      }
+      svg.mi_power_off:hover .play { animation-duration: 0s }
+    }
+  </style>
+  <defs>
+    <mask id="mi_power_off-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="strike play" stroke="black" stroke-width="4.25">
+        <g class="replay"><path d="M3.55 3.75 20.45 20.65"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_power_off-gap)">
+    <g class="plug play">
+      <g class="replay">
+        <g class="pins play">
+          <g class="replay">
+            <rect x="7.45" y="1.75" width="2.75" height="7.45" rx="1.375"/>
+            <rect x="13.8" y="1.75" width="2.75" height="7.45" rx="1.375"/>
+          </g>
+        </g>
+        <g class="cord play">
+          <g class="replay"><rect x="10.05" y="16.75" width="3.9" height="5.5" rx="1.65"/></g>
+        </g>
+        <path fill="#FFBF2F" d="M7.8 6.7H16.2Q18.95 6.7 18.95 9.45V12.6C18.95 14.55 18.3 15.54 16.98 16.84L15.83 17.96Q14.9 18.9 13.44 18.9H10.56Q9.1 18.9 8.17 17.96L7.02 16.84C5.7 15.54 5.05 14.55 5.05 12.6V9.45Q5.05 6.7 7.8 6.7Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="strike play" stroke="#FF9000" stroke-width="2.45">
+    <g class="replay"><path d="M3.55 3.75 20.45 20.65"/></g>
+  </g>
+</svg>
