@@ -1401,5 +1401,6 @@ const gallery = {
   "mi_navigate_before": [7, "navigate_before"],
   "mi_navigate_next": [7, "navigate_next"],
   "mi_alt_route": [7, "alt_route"],
-  "mi_route": [7, "route"]
+  "mi_route": [7, "route"],
+  "mi_multiple_stop": [7, "multiple_stop"]
 }
