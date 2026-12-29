@@ -1534,5 +1534,6 @@ const gallery = {
   "mi_money_off_csred": [7, "money_off_csred"],
   "mi_paid": [7, "paid"],
   "mi_price_change": [7, "price_change"],
-  "mi_price_check": [7, "price_check"]
+  "mi_price_check": [7, "price_check"],
+  "mi_savings": [7, "savings"]
 }
