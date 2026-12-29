@@ -1435,5 +1435,6 @@ const gallery = {
   "mi_tire_repair": [7, "tire_repair"],
   "mi_directions_railway": [7, "directions_railway", "directions_train"],
   "mi_directions_railway_filled": [7, "directions_railway_filled"],
-  "mi_directions_subway": [7, "directions_subway"]
+  "mi_directions_subway": [7, "directions_subway"],
+  "mi_directions_subway_filled": [7, "directions_subway_filled"]
 }
