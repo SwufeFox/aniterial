@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_electric_car">
+  <style>
+    @keyframes mi_electric_car_charge {
+      0%,100% { transform:translateX(0) scale(1); fill:#007D68 }
+      15% { transform:translateX(-1.25px) scale(.68,.78); fill:#007D68 }
+      30% { transform:translate(.68px,-.28px) scale(1.24,1.18); fill:#22CA91 }
+      46% { transform:translateX(-.25px) scale(.91,.86); fill:#007D68 }
+      64% { transform:translateX(.12px) scale(1.07,1.06) }
+      82% { transform:scale(.98) }
+    }
+    @keyframes mi_electric_car_lift {
+      0%,10%,100% { transform:translateY(0) scale(1) }
+      25% { transform:translateY(.55px) scale(1.045,.9) }
+      43% { transform:translateY(-.54px) scale(.965,1.01) }
+      63% { transform:translateY(.26px) scale(1.021,.96) }
+      81% { transform:translateY(-.1px) scale(.992,1.006) }
+    }
+    @keyframes mi_electric_car_suspension {
+      0%,19%,100% { transform:translateY(0) scaleY(1) }
+      31% { transform:scaleY(.84) }
+      50% { transform:translateY(-.58px) scaleY(1.05) }
+      69% { transform:scaleY(.9) }
+      86% { transform:translateY(-.12px) scaleY(1.02) }
+    }
+    @keyframes mi_electric_car_flash {
+      0%,13%,100% { transform:scale(1); fill:white }
+      27% { transform:scale(.84,.48); fill:#007D68 }
+      40% { transform:scale(1.35); fill:white }
+      55% { transform:scale(.89) }
+      71% { transform:scale(1.09) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_electric_car_bolt { --mi_electric_car_motion:mi_electric_car_charge; transform-origin:12px 20px }
+      .mi_electric_car_cabin { --mi_electric_car_motion:mi_electric_car_lift; transform-origin:12px 14.5px }
+      .mi_electric_car_tires { --mi_electric_car_motion:mi_electric_car_suspension; transform-origin:12px 16.8px }
+      .mi_electric_car_lamp { --mi_electric_car_motion:mi_electric_car_flash }
+      .mi_electric_car_part, svg.mi_electric_car:hover .mi_electric_car_part > g {
+        animation:var(--mi_electric_car_motion) .8s cubic-bezier(.36,0,.25,1);
+      }
+      .mi_electric_car_part > g { transform-origin:inherit }
+    }
+  </style>
+  <g class="mi_electric_car_part mi_electric_car_tires" fill="#007D68">
+    <g>
+      <rect x="4.1" y="12" width="4.1" height="4.8" rx="1.85"/>
+      <rect x="15.8" y="12" width="4.1" height="4.8" rx="1.85"/>
+    </g>
+  </g>
+  <g class="mi_electric_car_part mi_electric_car_cabin">
+    <g>
+      <path fill="#22CA91" d="M8.8 2h6.4c1.66 0 2.72.72 3.32 2.22l1.38 3.45c1.22.85 1.8 2 1.8 3.44v.42c0 1.78-1.28 2.97-3.06 2.97H5.36c-1.78 0-3.06-1.19-3.06-2.97v-.42c0-1.44.58-2.59 1.8-3.44l1.38-3.45C6.08 2.72 7.14 2 8.8 2Z"/>
+      <path fill="white" d="M9 3.7h6c.99 0 1.57.39 1.91 1.26l.77 1.96c.23.58-.07.98-.73.98h-9.9c-.66 0-.96-.4-.73-.98l.77-1.96C7.43 4.09 8.01 3.7 9 3.7Z"/>
+      <g class="mi_electric_car_part mi_electric_car_lamp" fill="white" style="transform-origin:6.55px 11.15px">
+        <g><circle cx="6.55" cy="11.15" r="1.55"/></g>
+      </g>
+      <g class="mi_electric_car_part mi_electric_car_lamp" fill="white" style="transform-origin:17.45px 11.15px">
+        <g><circle cx="17.45" cy="11.15" r="1.55"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_electric_car_part mi_electric_car_bolt" fill="#007D68">
+    <g>
+      <path d="M6.24 19.35h4.52v-1.4c0-.35.25-.5.58-.36l6.6 2.47c.42.16.29.59-.18.59h-4.52v1.4c0 .35-.25.5-.58.36l-6.6-2.47c-.42-.16-.29-.59.18-.59Z"/>
+    </g>
+  </g>
+</svg>
