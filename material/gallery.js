@@ -1541,5 +1541,6 @@ const gallery = {
   "mi_receipt": [7, "receipt"],
   "mi_balance": [7, "balance"],
   "mi_table_bar": [7, "table_bar"],
-  "mi_table_restaurant": [7, "table_restaurant"]
+  "mi_table_restaurant": [7, "table_restaurant"],
+  "mi_dining": [7, "dining"]
 }
