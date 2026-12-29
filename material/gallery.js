@@ -1203,5 +1203,6 @@ const gallery = {
   "mi_camera_rear": [4, "camera_rear"],
   "mi_camera_roll": [4, "camera_roll"],
   "mi_cameraswitch": [4, "cameraswitch"],
-  "mi_switch_camera": [4, "switch_camera"]
+  "mi_switch_camera": [4, "switch_camera"],
+  "mi_switch_video": [4, "switch_video"]
 }

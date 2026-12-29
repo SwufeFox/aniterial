@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_switch_video">
+  <style>
+    .mi_switch_video_lens {
+      --mi_switch_video_move: mi_switch_video_nudge;
+      transform-origin: 16px 12px;
+    }
+    .mi_switch_video_body {
+      --mi_switch_video_move: mi_switch_video_spring;
+      transform-origin: 9.4px 12px;
+    }
+    .mi_switch_video_arrow {
+      --mi_switch_video_move: mi_switch_video_switch;
+      transform-origin: 9.4px 12px;
+    }
+    svg.mi_switch_video > g > path { transform-origin: inherit }
+    svg.mi_switch_video > g, svg.mi_switch_video:hover > g > path {
+      animation: var(--mi_switch_video_move) .8s cubic-bezier(.38,0,.24,1);
+    }
+    svg.mi_switch_video:hover > g { animation-duration: 0s }
+    @keyframes mi_switch_video_switch {
+      0%,100% { transform: none }
+      14% { transform: translateX(-1.65px) scale(.85,1.11) }
+      25% { transform: scale(1.12,.88) }
+      37% { transform: translateX(1.95px) scale(.81,1.15) }
+      49% { transform: scale(1.1,.91) }
+      61% { transform: translateX(-1.8px) scale(.84,1.1) }
+      78% { transform: translateX(.51px) scale(1.04,.96) }
+      90% { transform: translateX(-.15px) scale(.99,1.01) }
+    }
+    @keyframes mi_switch_video_spring {
+      0%,100% { transform: none }
+      17% { transform: translateX(-.4px) scale(.94,1.05) }
+      29% { transform: scale(1.065,.93) }
+      41% { transform: translateX(.57px) scale(.94,1.06) }
+      54% { transform: scale(1.07,.94) }
+      65% { transform: translateX(-.47px) scale(.95,1.04) }
+      82% { transform: translateX(.16px) scale(1.025,.98) }
+    }
+    @keyframes mi_switch_video_nudge {
+      0%,9%,100% { transform: none }
+      23% { transform: scale(.87,1.07) }
+      46% { transform: scale(1.14,.92) }
+      70% { transform: scale(.86,1.08) }
+      86% { transform: scale(1.045,.975) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_switch_video > g, svg.mi_switch_video:hover > g > path { animation: none }
+    }
+  </style>
+  <g class="mi_switch_video_lens">
+    <path fill="#6938F5" d="M14 10.4Q14 9.85 14.53 9.55L20 6.44C21.14 5.79 22.3 6.45 22.3 7.85V16.15C22.3 17.55 21.14 18.21 20 17.56L14.53 14.45Q14 14.15 14 13.6Z"/>
+  </g>
+  <g class="mi_switch_video_body">
+    <path fill="#977AFF" d="M9.4 4.6C11.73 4.6 13.2 4.6 14.36 5.04C16.74 5.94 17 8 17 12S16.74 18.06 14.36 18.96C13.2 19.4 11.73 19.4 9.4 19.4S5.6 19.4 4.44 18.96C2.06 18.06 1.8 16 1.8 12S2.06 5.94 4.44 5.04C5.6 4.6 7.07 4.6 9.4 4.6Z"/>
+  </g>
+  <g class="mi_switch_video_arrow">
+    <path fill="#FFF" d="M4.02 11.44L6.45 9.14C6.87 8.74 7.46 8.98 7.46 9.56V11H11.34V9.56C11.34 8.98 11.93 8.74 12.35 9.14L14.78 11.44Q15.36 12 14.78 12.56L12.35 14.86C11.93 15.26 11.34 15.02 11.34 14.44V13H7.46V14.44C7.46 15.02 6.87 15.26 6.45 14.86L4.02 12.56Q3.44 12 4.02 11.44Z"/>
+  </g>
+</svg>
