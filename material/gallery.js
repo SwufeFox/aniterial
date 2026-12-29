@@ -1821,5 +1821,6 @@ const gallery = {
   "mi_bloodtype": [6, "bloodtype"],
   "mi_science": [6, "science"],
   "mi_biotech": [6, "biotech"],
-  "mi_coronavirus": [6, "coronavirus"]
+  "mi_coronavirus": [6, "coronavirus"],
+  "mi_emergency": [6, "emergency"]
 }

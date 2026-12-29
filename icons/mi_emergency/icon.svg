@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_emergency" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_emergency_pulse {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      18% { transform: rotate(var(--mi_emergency_tuck)) scale(1.1,.68); }
+      41% { transform: rotate(var(--mi_emergency_kick)) scale(.94,1.045); }
+      60% { transform: rotate(-1deg) scale(1.03,.94); }
+      78% { transform: rotate(.4deg) scale(.99,1.016); }
+    }
+    .mi_emergency .mi_emergency_stem {
+      --mi_emergency_tuck: -5deg;
+      --mi_emergency_kick: 1.6deg;
+      --mi_emergency_time: 800ms;
+      --mi_emergency_delay: 0ms;
+    }
+    .mi_emergency .mi_emergency_left, .mi_emergency .mi_emergency_right {
+      --mi_emergency_tuck: -12deg;
+      --mi_emergency_kick: 3deg;
+      --mi_emergency_time: 740ms;
+      --mi_emergency_delay: 60ms;
+    }
+    .mi_emergency .mi_emergency_right {
+      --mi_emergency_time: 680ms;
+      --mi_emergency_delay: 120ms;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_emergency .mi_emergency_load, svg.mi_emergency:hover .mi_emergency_replay {
+        transform-origin: 12px 12px;
+        animation: mi_emergency_pulse var(--mi_emergency_time) ease-in-out var(--mi_emergency_delay);
+      }
+    }
+  </style>
+  <g class="mi_emergency_left" transform="rotate(60 12 12)">
+    <g class="mi_emergency_load">
+      <g class="mi_emergency_replay">
+        <rect x="9.6" y="1.7" width="4.8" height="20.6" rx="1.4"/>
+        <path fill="#FF982C" d="M11 22.3C12.45 21.85 13.8 20.5 14.4 18.85V20.9A1.4 1.4 0 0 1 13 22.3Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_emergency_right" transform="translate(24 0) scale(-1 1) rotate(60 12 12)">
+    <g class="mi_emergency_load">
+      <g class="mi_emergency_replay">
+        <rect x="9.6" y="1.7" width="4.8" height="20.6" rx="1.4"/>
+        <path fill="#FF982C" d="M11 22.3C12.45 21.85 13.8 20.5 14.4 18.85V20.9A1.4 1.4 0 0 1 13 22.3Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_emergency_stem">
+    <g class="mi_emergency_load">
+      <g class="mi_emergency_replay">
+        <rect x="9.6" y="1.7" width="4.8" height="20.6" rx="1.4"/>
+      </g>
+    </g>
+  </g>
+</svg>
