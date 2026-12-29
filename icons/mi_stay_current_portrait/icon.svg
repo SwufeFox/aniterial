@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_stay_current_portrait">
+  <style>
+    .mi_stay_current_portrait g { transform-origin: 12px 12px }
+    .mi_stay_current_portrait g.mi_stay_current_portrait_lip { transform-origin: 12px 19.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_stay_current_portrait_body,
+      svg.mi_stay_current_portrait:hover .mi_stay_current_portrait_swing {
+        animation: mi_stay_current_portrait_lock .8s cubic-bezier(.35,0,.25,1)
+      }
+      .mi_stay_current_portrait_display,
+      svg.mi_stay_current_portrait:hover .mi_stay_current_portrait_follow {
+        animation: mi_stay_current_portrait_lag .8s ease-in-out
+      }
+      .mi_stay_current_portrait_edge,
+      svg.mi_stay_current_portrait:hover .mi_stay_current_portrait_bounce {
+        animation: mi_stay_current_portrait_press .8s ease-in-out
+      }
+    }
+    @keyframes mi_stay_current_portrait_lock {
+      0%, 84%, 100% { transform: none }
+      27% { transform: rotate(-23deg) scale(.96,.89) }
+      49% { transform: rotate(5.5deg) scale(1.085,.91) }
+      64% { transform: rotate(-1.85deg) scale(.975,1.01) }
+      76% { transform: rotate(.65deg) scale(1.01,.994) }
+    }
+    @keyframes mi_stay_current_portrait_lag {
+      0%, 30%, 100% { transform: none }
+      15% { transform: rotate(4.8deg) }
+      43% { transform: rotate(-6deg) }
+      54% { transform: translateY(.32px) rotate(-1.5deg) scale(1,.955) }
+      68% { transform: translateY(-.14px) rotate(2.6deg) }
+      82% { transform: rotate(-1.1deg) }
+      93% { transform: rotate(.35deg) }
+    }
+    @keyframes mi_stay_current_portrait_press {
+      0%, 85%, 100% { transform: none }
+      31% { transform: scaleY(1.1) }
+      52% { transform: scaleY(.89) }
+      65% { transform: scaleY(1.03) }
+      76% { transform: scaleY(.975) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_stay_current_portrait_face">
+      <rect x="5.2" y="1.4" width="13.6" height="20.42" rx="2.6"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mi_stay_current_portrait_body">
+    <g class="mi_stay_current_portrait_swing">
+      <g class="mi_stay_current_portrait_lip mi_stay_current_portrait_edge">
+        <g class="mi_stay_current_portrait_lip mi_stay_current_portrait_bounce">
+          <path fill="#6938F5" d="M5.2 19.1L6.5 20.1H17.5L18.8 19.1V20A2.6 2.6 0 0 1 16.2 22.6H7.8A2.6 2.6 0 0 1 5.2 20Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_stay_current_portrait_face)">
+        <g class="mi_stay_current_portrait_display">
+          <g class="mi_stay_current_portrait_follow">
+            <path fill="#977AFF" fill-rule="evenodd" d="M-6-6H30V30H-6Z M8.25 5.2H15.75A1.05 1.05 0 0 1 16.8 6.25V17.75A1.05 1.05 0 0 1 15.75 18.8H8.25A1.05 1.05 0 0 1 7.2 17.75V6.25A1.05 1.05 0 0 1 8.25 5.2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
