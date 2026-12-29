@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_app_blocking" role="img" aria-label="App blocking">
+  <style>
+    .mi_app_blocking_phone { transform-origin:10px 12px; --mi_app_blocking_move:mi_app_blocking_buzz }
+    .mi_app_blocking_home { transform-origin:10px 20.7px; --mi_app_blocking_move:mi_app_blocking_pulse }
+    .mi_app_blocking_badge { transform-origin:16.45px 12px; --mi_app_blocking_move:mi_app_blocking_stop }
+    .mi_app_blocking_bar { transform-origin:16.45px 12px; --mi_app_blocking_move:mi_app_blocking_strike }
+    .mi_app_blocking_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_app_blocking_part > g, svg.mi_app_blocking:hover .mi_app_blocking_part {
+        animation:var(--mi_app_blocking_move) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_app_blocking_buzz {
+      0%,93%,100% { transform:none }
+      10% { transform:translateX(-.18px) rotate(-7deg) scale(1.035,.955) }
+      20% { transform:translateX(.21px) rotate(6.5deg) scale(.97,.99) }
+      30% { transform:translateX(-.15px) rotate(-5deg) scale(1.01,.98) }
+      40% { transform:translateX(.25px) rotate(4deg) }
+      49% { transform:translateX(-.55px) rotate(-2deg) scale(.92,1.026) }
+      63% { transform:translateX(.14px) rotate(1.6deg) scale(1.045,.97) }
+      78% { transform:rotate(-.6deg) scale(.99,1.008) }
+    }
+    @keyframes mi_app_blocking_pulse {
+      0%,8%,100% { transform:none }
+      21% { transform:translateX(-.44px) scale(.65,1.18) }
+      34% { transform:translateX(.35px) scale(1.16,.92) }
+      45% { transform:translateX(-.25px) scale(.9,1.05) }
+      55% { transform:translateX(.42px) scale(.68,1.23) }
+      70% { transform:translateX(-.15px) scale(1.13,.92) }
+      84% { transform:scale(.96,1.03) }
+    }
+    @keyframes mi_app_blocking_stop {
+      0%,100% { transform:none }
+      28% { transform:translateX(.65px) rotate(-14deg) scale(.78,.72) }
+      36% { transform:translateX(.53px) rotate(-11deg) scale(.8,.87) }
+      49% { transform:translateX(-.7px) rotate(7deg) scale(1.18,1.12) }
+      63% { transform:translateX(.2px) rotate(-4deg) scale(.93,1.02) }
+      76% { transform:translateX(-.08px) rotate(2deg) scale(1.045,.98) }
+      89% { transform:rotate(-.6deg) scale(.986,1.008) }
+    }
+    @keyframes mi_app_blocking_strike {
+      0%,8%,100% { transform:none }
+      26%,32% { transform:translate(-2.6px,2.6px) scale(.02) }
+      49% { transform:rotate(-10deg) scale(1.08) }
+      63% { transform:rotate(5deg) scale(.98) }
+      78% { transform:rotate(-2deg) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_app_blocking_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="mi_app_blocking_part mi_app_blocking_badge">
+        <g><circle cx="16.45" cy="12" r="6.2" fill="#000"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_app_blocking_clearance)">
+    <g class="mi_app_blocking_part mi_app_blocking_phone">
+      <g>
+        <rect x="3.1" y="1.6" width="13.8" height="20.8" rx="3.45" fill="#977AFF"/>
+        <path fill="#fff" d="M6.85 4.15H8.05C8.05 5.03 8.54 5.55 9.39 5.55H10.61C11.46 5.55 11.95 5.03 11.95 4.15H13.15C14.32 4.15 15 4.89 15 6V17.15C15 18.32 14.29 19.05 13.15 19.05H6.85C5.71 19.05 5 18.32 5 17.15V6C5 4.89 5.68 4.15 6.85 4.15Z"/>
+        <g class="mi_app_blocking_part mi_app_blocking_home">
+          <g><rect x="8.05" y="20.1" width="3.9" height="1.2" rx=".6" fill="#fff"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_app_blocking_part mi_app_blocking_badge">
+    <g stroke="#7034EA" stroke-width="1.75">
+      <circle cx="16.45" cy="12" r="3.9" fill="#fff"/>
+      <g class="mi_app_blocking_part mi_app_blocking_bar">
+        <g><path d="M13.8 14.65 19.1 9.35" stroke-width="1.65"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
