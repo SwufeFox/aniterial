@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_crop_din" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_crop_din_open {
+      0%   { transform: scale(.69,1.01) }
+      13%  { transform: scale(.62,1.065) }
+      40%  { transform: scale(1.11,.88) }
+      60%  { transform: scale(.957,1.049) }
+      77%  { transform: scale(1.018,.982) }
+      91%  { transform: scale(.995,1.005) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_crop_din_follow {
+      0%,23% { transform: scale(.42,.92) }
+      38%    { transform: scale(.57,1) }
+      54%    { transform: scale(1.04,.74) }
+      70%    { transform: scale(.887,1) }
+      84%    { transform: scale(1.018,.89) }
+      100%   { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_crop_din_frame, .mi_crop_din_replay { transform-origin: 12px 12px }
+      .mi_crop_din_edge, .mi_crop_din_edge_replay { transform-origin: 12px 20.75px }
+      .mi_crop_din_frame, svg.mi_crop_din:hover .mi_crop_din_replay {
+        animation: mi_crop_din_open .8s cubic-bezier(.38,0,.24,1)
+      }
+      .mi_crop_din_edge, svg.mi_crop_din:hover .mi_crop_din_edge_replay {
+        animation: mi_crop_din_follow .8s cubic-bezier(.38,0,.24,1)
+      }
+      svg.mi_crop_din:hover .mi_crop_din_frame, svg.mi_crop_din:hover .mi_crop_din_edge {
+        transform: none !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mi_crop_din_replay">
+    <g class="mi_crop_din_frame">
+      <path fill="#977AFF" fill-rule="evenodd" d="
+        M4.45 2.15H19.55A2.3 2.3 0 0 1 21.85 4.45V19.55A2.3 2.3 0 0 1 19.55 21.85H4.45A2.3 2.3 0 0 1 2.15 19.55V4.45A2.3 2.3 0 0 1 4.45 2.15Z
+        M5.35 4.35H18.65A1 1 0 0 1 19.65 5.35V18.65A1 1 0 0 1 18.65 19.65H5.35A1 1 0 0 1 4.35 18.65V5.35A1 1 0 0 1 5.35 4.35Z"/>
+      <g class="mi_crop_din_edge_replay">
+        <g class="mi_crop_din_edge">
+          <rect x="3.35" y="19.65" width="17.3" height="2.2" rx="1.1" fill="#6938F5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
