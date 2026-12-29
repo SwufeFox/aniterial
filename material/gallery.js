@@ -1142,5 +1142,6 @@ const gallery = {
   "mi_subscriptions": [4, "subscriptions"],
   "mi_featured_video": [4, "featured_video"],
   "mi_local_play": [4, "local_play"],
-  "mi_tap_and_play": [4, "tap_and_play"]
+  "mi_tap_and_play": [4, "tap_and_play"],
+  "mi_forward_5": [4, "forward_5"]
 }
