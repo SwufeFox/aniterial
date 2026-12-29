@@ -848,5 +848,6 @@ const gallery = {
   "mi_sync_disabled": [1, "sync_disabled"],
   "mi_sync_lock": [1, "sync_lock"],
   "mi_sync_problem": [1, "sync_problem"],
-  "mi_update_disabled": [1, "update_disabled"]
+  "mi_update_disabled": [1, "update_disabled"],
+  "mi_tips_and_updates": [1, "tips_and_updates"]
 }
