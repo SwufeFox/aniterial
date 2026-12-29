@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_group_add" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_group_add .front { --motion: mi_group_add_welcome; --pivot: 7.7px 19.4px }
+    .mi_group_add .body { --motion: mi_group_add_join; --pivot: 12.6px 19.4px }
+    .mi_group_add .head { --motion: mi_group_add_peek; --pivot: 12.6px 8.75px }
+    .mi_group_add .plus { --motion: mi_group_add_pop; --pivot: 19.65px 8.65px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_group_add .part > g, .mi_group_add:hover .part {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.32,0,.26,1);
+      }
+      .mi_group_add:hover .part > g { animation-duration: 0s }
+    }
+    @keyframes mi_group_add_welcome {
+      0%, 100% { transform: none }
+      15% { transform: translateX(.24px) scale(1.05,.93) }
+      39% { transform: translateX(-.48px) scale(.96,1.045) }
+      59% { transform: translateX(-.16px) scale(1.035,.965) }
+      79% { transform: scale(.99,1.012) }
+    }
+    @keyframes mi_group_add_join {
+      0%, 10% { transform: translateX(-4.9px) scale(.8,.6) }
+      42% { transform: translateX(.48px) scale(.97,1.1) }
+      58% { transform: translateX(-.25px) scale(1.06,.91) }
+      76% { transform: translateX(.09px) scale(.99,1.035) }
+      100% { transform: none }
+    }
+    @keyframes mi_group_add_peek {
+      0%, 14% { transform: translate(-4.9px,.6px) scale(.83,.75) }
+      44% { transform: translate(.28px,-1.12px) scale(.94,1.1) }
+      62% { transform: translate(-.19px,.62px) scale(1.08,.92) }
+      80% { transform: translate(.06px,-.24px) scale(.99,1.03) }
+      100% { transform: none }
+    }
+    @keyframes mi_group_add_pop {
+      0% { transform: rotate(-45deg) scale(.22) }
+      28% { transform: rotate(9deg) scale(1.2) }
+      47% { transform: rotate(-6deg) scale(.87) }
+      67% { transform: rotate(3deg) scale(1.07) }
+      84% { transform: rotate(-1deg) scale(.98) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <g id="mi_group_add_portrait">
+      <circle cx="7.7" cy="8.25" r="3.65"/>
+      <path d="M1.5 17.38C1.5 14.64 4.35 12.75 7.7 12.75S13.9 14.64 13.9 17.38Q13.9 19.4 11.86 19.4H3.54Q1.5 19.4 1.5 17.38Z"/>
+    </g>
+    <mask id="mi_group_add_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="part front"><g>
+        <use xlink:href="#mi_group_add_portrait" fill="black" stroke="black" stroke-width="1.28"/>
+      </g></g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_group_add_gap)" fill="#73F4BC">
+    <g class="part body"><g>
+      <path d="M7 17.47C7 14.82 9.49 12.75 12.6 12.75S18.2 14.82 18.2 17.47Q18.2 19.4 16.18 19.4H9.02Q7 19.4 7 17.47Z"/>
+    </g></g>
+    <g class="part head"><g>
+      <circle cx="12.6" cy="8.75" r="3.1"/>
+    </g></g>
+  </g>
+  <g class="part front"><g>
+    <use xlink:href="#mi_group_add_portrait" fill="#22CA91"/>
+  </g></g>
+  <g class="part plus"><g>
+    <path d="M17.75 8.65H21.55M19.65 6.75V10.55" fill="none" stroke="#008F50" stroke-width="1.95" stroke-linecap="round"/>
+  </g></g>
+</svg>
