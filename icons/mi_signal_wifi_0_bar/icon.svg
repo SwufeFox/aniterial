@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_0_bar" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_signal_wifi_0_bar .rim,
+    .mi_signal_wifi_0_bar .flex {
+      transform-origin: 12px 17.4px;
+    }
+    .mi_signal_wifi_0_bar .rim,
+    svg.mi_signal_wifi_0_bar:hover .flex {
+      animation: mi_signal_wifi_0_bar_flex .8s ease-in-out;
+    }
+    .mi_signal_wifi_0_bar .scan,
+    svg.mi_signal_wifi_0_bar:hover .tracer {
+      animation: mi_signal_wifi_0_bar_scan .8s linear;
+    }
+    @keyframes mi_signal_wifi_0_bar_flex {
+      0%, 100% { transform: none }
+      13% { transform: scale(1.05,.88) }
+      33% { transform: scale(.955,1.09) }
+      52% { transform: scale(1.027,.958) }
+      70% { transform: scale(.987,1.025) }
+      86% { transform: scale(1.006,.99) }
+    }
+    @keyframes mi_signal_wifi_0_bar_scan {
+      0%, 8% { stroke-dashoffset: 0; stroke-dasharray: 0 100; stroke-opacity: 0 }
+      18% { stroke-dashoffset: -4; stroke-dasharray: 9 91; stroke-opacity: 1 }
+      40% { stroke-dashoffset: -32; stroke-dasharray: 15 85 }
+      75% { stroke-dashoffset: -82; stroke-dasharray: 11 89; stroke-opacity: 1 }
+      94%, 100% { stroke-dashoffset: -100; stroke-dasharray: 0 100; stroke-opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_signal_wifi_0_bar * { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="rim" stroke-linecap="round" stroke-linejoin="round">
+    <g class="flex">
+      <path stroke="#FF4769" stroke-width="2.3"
+        d="M3.06 7.9 C8.11 3.15 15.89 3.15 20.94 7.9 Q21.8 8.7 20.97 9.54 L12.98 17.93 Q12 18.96 11.02 17.93 L3.03 9.54 Q2.2 8.7 3.06 7.9Z"/>
+      <g class="scan" stroke-opacity="0" stroke-dasharray="0 100">
+        <path class="tracer" pathLength="100" stroke="#DC164A" stroke-width="1.78"
+          d="M3.06 7.9 C8.11 3.15 15.89 3.15 20.94 7.9 Q21.8 8.7 20.97 9.54 L12.98 17.93 Q12 18.96 11.02 17.93 L3.03 9.54 Q2.2 8.7 3.06 7.9Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
