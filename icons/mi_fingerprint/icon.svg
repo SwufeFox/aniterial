@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fingerprint" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#339CFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_fingerprint { --ridge: mi_fingerprint_draw }
+      svg.mi_fingerprint:hover { --ridge: mi_fingerprint_redraw }
+      svg.mi_fingerprint path {
+        stroke-dasharray: 102 114;
+        animation: var(--ridge) var(--time) cubic-bezier(.32,0,.22,1) var(--wait) backwards;
+      }
+      svg.mi_fingerprint .press, svg.mi_fingerprint:hover .press-hover {
+        transform-origin: 12px 12px;
+        animation: mi_fingerprint_press .72s ease-in-out;
+      }
+      svg.mi_fingerprint .tail, svg.mi_fingerprint:hover .tail-hover {
+        transform-origin: 12px 14.25px;
+        animation: mi_fingerprint_flex .8s ease-in-out;
+      }
+      @keyframes mi_fingerprint_draw { from { stroke-dashoffset: 108 } to { stroke-dashoffset: 0 } }
+      @keyframes mi_fingerprint_redraw { from { stroke-dashoffset: 108 } to { stroke-dashoffset: 0 } }
+      @keyframes mi_fingerprint_press {
+        0% { transform: translateY(-.35px) scale(.94,1.02) }
+        35% { transform: scale(1) }
+        59% { transform: translateY(.42px) scale(1.055,.925) }
+        76% { transform: translateY(-.12px) scale(.978,1.034) }
+        90% { transform: scale(1.009,.986) }
+        100% { transform: none }
+      }
+      @keyframes mi_fingerprint_flex {
+        42% { transform: scale(.88) }
+        66% { transform: scale(1.065,.944) rotate(-2deg) }
+        83% { transform: scale(.984,1.038) rotate(1deg) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <g class="press">
+    <g class="press-hover">
+      <g>
+        <path pathLength="100" style="--time:190ms;--wait:0ms"
+          d="M6.15 3.83C9.72 1.76 14.28 1.76 17.85 3.83"/>
+        <path pathLength="100" style="--time:240ms;--wait:55ms"
+          d="M21.45 9.15C19.34 6.3 15.92 4.68 12 4.68S4.66 6.3 2.55 9.15"/>
+      </g>
+      <g>
+        <path pathLength="100" style="--time:415ms;--wait:110ms"
+          d="M4.88 17.95C4.32 16.66 4.08 15.38 4.08 14.25C4.08 10.16 7.54 7.05 12 7.05S19.92 10.16 19.92 14.25C19.92 15.63 18.76 16.72 17.28 16.72S14.64 15.63 14.64 14.25C14.64 12.9 13.49 11.85 12 11.85S9.36 12.9 9.36 14.25C9.36 17.86 11.79 20.79 14.98 21.66"/>
+        <path pathLength="100" style="--time:325ms;--wait:195ms"
+          d="M17.28 14.25C17.28 11.55 14.99 9.45 12 9.45S6.72 11.55 6.72 14.25C6.72 16.95 7.78 19.53 9.72 21.48"/>
+      </g>
+      <g class="tail" stroke="#1166EA">
+        <g class="tail-hover">
+          <path pathLength="100" style="--time:230ms;--wait:330ms"
+            d="M12 14.25C12 17.45 14.74 19.76 18.49 19.04"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
