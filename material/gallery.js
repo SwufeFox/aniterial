@@ -1378,5 +1378,6 @@ const gallery = {
   "mi_mode_of_travel": [7, "mode_of_travel"],
   "mi_gps_not_fixed": [7, "gps_not_fixed", "location_searching"],
   "mi_gps_off": [7, "gps_off", "location_disabled"],
-  "mi_trip_origin": [7, "trip_origin"]
+  "mi_trip_origin": [7, "trip_origin"],
+  "mi_compass_calibration": [7, "compass_calibration"]
 }
