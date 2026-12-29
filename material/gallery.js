@@ -1672,5 +1672,6 @@ const gallery = {
   "mi_water_drop": [7, "water_drop"],
   "mi_water_damage": [7, "water_damage"],
   "mi_pool": [7, "pool"],
-  "mi_elevator": [7, "elevator"]
+  "mi_elevator": [7, "elevator"],
+  "mi_reduce_capacity": [7, "reduce_capacity"]
 }

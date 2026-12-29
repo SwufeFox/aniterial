@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_reduce_capacity" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_reduce_capacity_move > g { transform-origin: inherit }
+    .mi_reduce_capacity_top {
+      transform-origin: 0 8.95px;
+      --motion: mi_reduce_capacity_gather;
+    }
+    .mi_reduce_capacity_arrow {
+      transform-origin: 12px 12.9px;
+      --motion: mi_reduce_capacity_drop;
+    }
+    .mi_reduce_capacity_pair {
+      transform-origin: 0 22.5px;
+      --motion: mi_reduce_capacity_spread;
+    }
+    .mi_reduce_capacity_head {
+      transform-origin: 0 17.55px;
+      --motion: mi_reduce_capacity_nod;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_reduce_capacity .mi_reduce_capacity_move,
+      svg.mi_reduce_capacity:hover .mi_reduce_capacity_move > g {
+        animation: var(--motion) 800ms cubic-bezier(.38,0,.24,1);
+      }
+      svg.mi_reduce_capacity:hover .mi_reduce_capacity_move { transform: none !important }
+    }
+    @keyframes mi_reduce_capacity_gather {
+      0%, 62%, 100% { transform: none }
+      11% { transform: translateX(calc(-.35 * var(--in))) scale(1.02,.91) }
+      25% { transform: translateX(var(--in)) scale(.9,1.08) }
+      40% { transform: translateX(calc(-.22 * var(--in))) scale(1.04,.96) }
+      52% { transform: scale(.99,1.02) }
+    }
+    @keyframes mi_reduce_capacity_drop {
+      0%, 11%, 93%, 100% { transform: none }
+      25% { transform: translateY(-.55px) scale(1.08,.79) }
+      45% { transform: translateY(1.62px) scale(.84,1.22) }
+      53% { transform: translateY(1.47px) scale(1.05,.86) }
+      69% { transform: translateY(-.23px) scale(.96,1.04) }
+      81% { transform: translateY(.13px) scale(1.02,.98) }
+    }
+    @keyframes mi_reduce_capacity_spread {
+      0%, 25% { transform: translateX(var(--in)) scale(.9,.92) }
+      44% { transform: translateX(var(--in)) scale(.96,.8) }
+      65% { transform: translateX(calc(-.7 * var(--in))) scale(.98,1.065) }
+      81% { transform: translateX(calc(.18 * var(--in))) scale(1.03,.965) }
+      100% { transform: none }
+    }
+    @keyframes mi_reduce_capacity_nod {
+      0%, 37%, 100% { transform: none }
+      50% { transform: translateY(.26px) scale(1.05,.89) }
+      69% { transform: translateY(-.33px) scale(.96,1.04) }
+      86% { transform: translateY(.1px) scale(1.02,.97) }
+    }
+  </style>
+  <defs>
+    <g id="mi_reduce_capacity_small">
+      <circle cy="3.25" r="1.8"/>
+      <path d="M-3.13 7.9C-3.13 6.6-1.7 5.93 0 5.93S3.13 6.6 3.13 7.9Q3.13 8.95 1.86 8.95H-1.86Q-3.13 8.95-3.13 7.9Z"/>
+      <path fill="#7045E8" d="M-3.13 7.83C-2.94 8.16-2.48 8.24-1.82 8.24H1.82C2.48 8.24 2.94 8.16 3.13 7.83Q3.2 8.95 1.86 8.95H-1.86Q-3.2 8.95-3.13 7.83Z"/>
+    </g>
+    <g id="mi_reduce_capacity_shoulders">
+      <path d="M-4.5 21.1C-4.5 19.45-2.55 18.5 0 18.5S4.5 19.45 4.5 21.1Q4.5 22.5 2.65 22.5H-2.65Q-4.5 22.5-4.5 21.1Z"/>
+      <path fill="#7045E8" d="M-4.5 21C-4.18 21.5-3.5 21.61-2.57 21.61H2.57C3.5 21.61 4.18 21.5 4.5 21Q4.57 22.5 2.65 22.5H-2.65Q-4.57 22.5-4.5 21Z"/>
+    </g>
+  </defs>
+  <g transform="translate(4.7 0)">
+    <g class="mi_reduce_capacity_move mi_reduce_capacity_top" style="--in:.76px">
+      <g><use xlink:href="#mi_reduce_capacity_small"/></g>
+    </g>
+  </g>
+  <g transform="translate(12 0)">
+    <g class="mi_reduce_capacity_move mi_reduce_capacity_top" style="--in:0px">
+      <g><use xlink:href="#mi_reduce_capacity_small"/></g>
+    </g>
+  </g>
+  <g transform="translate(19.3 0)">
+    <g class="mi_reduce_capacity_move mi_reduce_capacity_top" style="--in:-.76px">
+      <g><use xlink:href="#mi_reduce_capacity_small"/></g>
+    </g>
+  </g>
+  <g class="mi_reduce_capacity_move mi_reduce_capacity_arrow" fill="#7045E8">
+    <g><path d="M11 12.13V11a1 1 0 0 1 2 0v1.13h1.03c.72 0 1.07.86.57 1.38l-2.03 2.09a.8.8 0 0 1-1.14 0L9.4 13.51c-.5-.52-.15-1.38.57-1.38Z"/></g>
+  </g>
+  <g transform="translate(6 0)">
+    <g class="mi_reduce_capacity_move mi_reduce_capacity_pair" style="--in:.78px">
+      <g>
+        <g class="mi_reduce_capacity_move mi_reduce_capacity_head">
+          <g><circle cy="15.3" r="2.25"/></g>
+        </g>
+        <use xlink:href="#mi_reduce_capacity_shoulders"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(18 0)">
+    <g class="mi_reduce_capacity_move mi_reduce_capacity_pair" style="--in:-.78px">
+      <g>
+        <g class="mi_reduce_capacity_move mi_reduce_capacity_head">
+          <g><circle cy="15.3" r="2.25"/></g>
+        </g>
+        <use xlink:href="#mi_reduce_capacity_shoulders"/>
+      </g>
+    </g>
+  </g>
+</svg>
