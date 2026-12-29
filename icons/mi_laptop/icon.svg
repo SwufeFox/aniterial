@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_laptop" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_laptop .lid, .mi_laptop .lid > g,
+    .mi_laptop .base, .mi_laptop .base > g { transform-origin: 12px 17px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_laptop .lid > g, svg.mi_laptop:hover .lid {
+        animation: mi_laptop_open .8s cubic-bezier(.32,0,.22,1) both;
+      }
+      .mi_laptop .base > g, svg.mi_laptop:hover .base {
+        animation: mi_laptop_recoil .8s ease-in-out both;
+      }
+      .mi_laptop .pane > g, svg.mi_laptop:hover .pane {
+        animation: mi_laptop_wake .8s ease-out both;
+      }
+    }
+    @keyframes mi_laptop_open {
+      0%   { transform: perspective(60px) rotateX(-65deg) scale(1.01,.25) }
+      38%  { transform: perspective(60px) rotateX(9deg) scale(.97,1.13) }
+      58%  { transform: perspective(60px) rotateX(-6deg) scale(1.025,.93) }
+      76%  { transform: perspective(60px) rotateX(2deg) scale(.99,1.035) }
+      89%  { transform: perspective(60px) rotateX(-1deg) scale(1.004,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_laptop_recoil {
+      0%, 16% { transform: none }
+      30%  { transform: scale(.96,1.19) }
+      49%  { transform: translateY(.27px) scale(1.035,.76) }
+      67%  { transform: translateY(-.14px) scale(.98,1.13) }
+      83%  { transform: translateY(.06px) scale(1.01,.94) }
+      100% { transform: none }
+    }
+    @keyframes mi_laptop_wake {
+      0%, 10% { opacity: 0 }
+      45%, 100% { opacity: 1 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="lid">
+    <g>
+      <rect x="3.2" y="5" width="17.6" height="12.6" rx="2.85" fill="#339CFF"/>
+      <g class="pane">
+        <g><rect x="5.2" y="7" width="13.6" height="8.2" rx="1.35" fill="#FFFFFF"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="base">
+    <g><rect x="1.5" y="17" width="21" height="2.1" rx="1.05" fill="#126BEA"/></g>
+  </g>
+</svg>
