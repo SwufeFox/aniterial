@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_book" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_book_body { transform-origin: 12px 12px }
+    .mi_book_cover { transform-origin: 5.9px 12px }
+    .mi_book_ribbon { transform-origin: 9.5px 3.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_book > .mi_book_body, svg.mi_book:hover .mi_book_body > .mi_book_body {
+        animation: mi_book_land .8s cubic-bezier(.3,0,.25,1) both
+      }
+      .mi_book_body > .mi_book_cover, svg.mi_book:hover .mi_book_cover > .mi_book_cover {
+        animation: mi_book_close .8s cubic-bezier(.25,.05,.2,1) both
+      }
+      .mi_book_cover > .mi_book_ribbon, svg.mi_book:hover .mi_book_ribbon > .mi_book_ribbon {
+        animation: mi_book_drop .8s ease-in-out both
+      }
+    }
+    @keyframes mi_book_land {
+      0% { transform: translate(1.7px,1.5px) rotate(9deg) scale(.78,.68) }
+      25% { transform: translateY(-.18px) rotate(-1.3deg) scale(.95,1.014) }
+      39% { transform: translateY(.86px) rotate(.9deg) scale(1.069,.916) }
+      56% { transform: translateY(-.08px) rotate(-.5deg) scale(.978,1.024) }
+      71% { transform: translateY(.14px) scale(1.012,.986) }
+      87%,100% { transform: none }
+    }
+    @keyframes mi_book_close {
+      0% { transform: scaleX(.43) }
+      30% { transform: scaleX(1.056) }
+      46% { transform: scaleX(.964) }
+      62% { transform: scaleX(1.012) }
+      78%,100% { transform: none }
+    }
+    @keyframes mi_book_drop {
+      0%,23% { transform: translateY(-1px) skewX(14deg) scale(1.08,0) }
+      49% { transform: translateY(.16px) skewX(4deg) scale(.93,1.17) }
+      63% { transform: translateY(0) skewX(-6deg) scale(1.04,.84) }
+      78% { transform: skewX(3deg) scale(.985,1.057) }
+      90% { transform: skewX(-1deg) scale(1.01,.985) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_book_body">
+    <g class="mi_book_body">
+      <path fill="#0964D9" d="M6.4 1.75h-.5a2.15 2.15 0 0 0-2.15 2.15v16.2a2.15 2.15 0 0 0 2.15 2.15h.5Z"/>
+      <g class="mi_book_cover">
+        <g class="mi_book_cover">
+          <path fill="#339CFF" d="M5.9 1.75H18a2.25 2.25 0 0 1 2.25 2.25v16A2.25 2.25 0 0 1 18 22.25H5.9Z"/>
+          <g class="mi_book_ribbon">
+            <g class="mi_book_ribbon">
+              <path fill="#FFF" d="M7.45 3.3h4.1q.45 0 .45.45v8q0 .58-.5.25l-1.75-1.33q-.25-.19-.5 0L7.5 12q-.5.33-.5-.25v-8q0-.45.45-.45Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
