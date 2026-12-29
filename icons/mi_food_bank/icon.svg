@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_food_bank" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Food bank">
+  <style>
+    .mi_food_bank_house {
+      transform-origin: 12px 22.25px;
+      --mi_food_bank_move: mi_food_bank_raise;
+    }
+    .mi_food_bank_fork {
+      transform-origin: 9.5px 13.7px;
+      --mi_food_bank_move: mi_food_bank_set_fork;
+    }
+    .mi_food_bank_knife {
+      transform-origin: 15.5px 13.7px;
+      --mi_food_bank_move: mi_food_bank_set_knife;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_food_bank_start, svg.mi_food_bank:hover .mi_food_bank_replay {
+        animation: var(--mi_food_bank_move) .8s cubic-bezier(.32,0,.24,1) both;
+      }
+    }
+    @keyframes mi_food_bank_raise {
+      0%   { transform: scale(.76,.49) }
+      7%   { transform: scale(.91,.43) }
+      24%  { transform: scale(.95,1.026) }
+      35%  { transform: scale(1.043,.912) }
+      45%  { transform: scale(.99,1.016) }
+      56%,100% { transform: none }
+    }
+    @keyframes mi_food_bank_set_fork {
+      0%,25% { transform: translate(-.7px,-2.6px) rotate(-18deg) scale(.42); opacity: 0 }
+      43% { transform: translateY(-.95px) rotate(-6deg) scale(.94,1.03); opacity: 1 }
+      53% { transform: translateY(.53px) rotate(3deg) scale(1.06,.92) }
+      65% { transform: translateY(-.26px) rotate(-2deg) scale(.98,1.03) }
+      78%,100% { transform: none }
+    }
+    @keyframes mi_food_bank_set_knife {
+      0%,43% { transform: translate(.75px,-2.6px) rotate(19deg) scale(.42); opacity: 0 }
+      61% { transform: translateY(-.9px) rotate(6deg) scale(.95,1.03); opacity: 1 }
+      72% { transform: translateY(.54px) rotate(-4deg) scale(1.06,.92) }
+      85% { transform: translateY(-.23px) rotate(2deg) scale(.98,1.03) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_food_bank_house mi_food_bank_start">
+    <g class="mi_food_bank_house mi_food_bank_replay">
+      <path fill="#007D68" d="M3.25 18.6h17.5v.8a2.85 2.85 0 0 1-2.85 2.85H6.1a2.85 2.85 0 0 1-2.85-2.85Z"/>
+      <path fill="#22CA91" d="M10.38 2.32a2.62 2.62 0 0 1 3.24 0l8.2 6.46c1.13.89.41 2.65-1.02 2.42v7.33c0 1.63-.98 2.57-2.69 2.57H5.89c-1.71 0-2.69-.94-2.69-2.57V11.2C1.77 11.43 1.05 9.67 2.18 8.78Z"/>
+      <g class="mi_food_bank_fork mi_food_bank_start" fill="#FFF">
+        <g class="mi_food_bank_fork mi_food_bank_replay">
+          <path d="M6.85 8.65a.65.65 0 0 1 1.3 0v2.8a.35.35 0 0 0 .7 0v-2.8a.65.65 0 0 1 1.3 0v2.8a.35.35 0 0 0 .7 0v-2.8a.65.65 0 0 1 1.3 0v3.04c0 1.29-.78 2.29-1.85 2.62v4.04a.8.8 0 0 1-1.6 0v-4.04c-1.07-.33-1.85-1.33-1.85-2.62Z"/>
+        </g>
+      </g>
+      <g class="mi_food_bank_knife mi_food_bank_start" fill="#FFF">
+        <g class="mi_food_bank_knife mi_food_bank_replay">
+          <path d="M17.15 8.69c0-.52-.44-.83-.92-.64-1.56.62-2.61 2.57-2.61 4.8 0 1.03.43 1.67 1.4 1.67h.53v3.83a.8.8 0 0 0 1.6 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
