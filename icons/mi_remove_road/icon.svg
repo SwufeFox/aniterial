@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_remove_road" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    .mi_remove_road_edge { --mi_remove_road_motion: mi_remove_road_retract; transform-origin: 19px 2.25px }
+    .mi_remove_road_lanes { --mi_remove_road_motion: mi_remove_road_brake; transform-origin: 12px 12px }
+    .mi_remove_road_mark { --mi_remove_road_motion: mi_remove_road_snap; transform-origin: 18.5px 18.25px }
+    .mi_remove_road_repeat { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_remove_road_start, svg.mi_remove_road:hover .mi_remove_road_repeat {
+        animation: var(--mi_remove_road_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_remove_road_brake {
+      0% { stroke-dashoffset: -3.45; animation-timing-function: ease-in }
+      45% { stroke-dashoffset: -11.25; transform: translateX(0) }
+      53% { stroke-dashoffset: -10.45; transform: translateX(-.64px) }
+      62% { stroke-dashoffset: -10.72; transform: translateX(.28px) }
+      73% { stroke-dashoffset: -10.65; transform: translateX(-.1px) }
+      84%, 100% { stroke-dashoffset: -10.65; transform: translateX(0) }
+    }
+    @keyframes mi_remove_road_retract {
+      0%, 10%, 92%, 100% { transform: scale(1) }
+      34% { transform: scale(.96, 1.15) }
+      49% { transform: scale(1.12, .78) }
+      65% { transform: scale(.97, 1.06) }
+      79% { transform: scale(1.02, .98) }
+    }
+    @keyframes mi_remove_road_snap {
+      0%, 9%, 100% { transform: rotate(0) scale(1) }
+      31% { transform: rotate(-21deg) scale(.52, .46) }
+      46% { transform: rotate(3deg) scale(1.08, 1.06) }
+      57% { transform: rotate(-5deg) scale(1.04, .83) }
+      71% { transform: rotate(3deg) scale(.94, 1.08) }
+      85% { transform: rotate(-1deg) scale(1.025, .98) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_remove_road_window">
+      <rect x="8" y="1.4" width="7" height="21.1"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#FF4769" stroke-width="2.3" stroke-linecap="round">
+    <path d="M5 3.4V20.35"/>
+    <g class="mi_remove_road_edge mi_remove_road_start">
+      <g class="mi_remove_road_repeat">
+        <path d="M19 3.4V11.15"/>
+      </g>
+    </g>
+    <g clip-path="url(#mi_remove_road_window)" stroke-width="2.2" stroke-dasharray="2.4 4.8" stroke-dashoffset="-3.45">
+      <g class="mi_remove_road_lanes mi_remove_road_start">
+        <g class="mi_remove_road_repeat">
+          <path d="M12 0V24"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_remove_road_mark mi_remove_road_start">
+    <g class="mi_remove_road_repeat">
+      <path d="M15.85 15.6L21.15 20.9M21.15 15.6L15.85 20.9" stroke="#D71855" stroke-width="2.45" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
