@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_local_cafe">
+  <style>
+    .mi_local_cafe_cup, .mi_local_cafe_lift { transform-origin: 11px 17px }
+    .mi_local_cafe_saucer, .mi_local_cafe_rock { transform-origin: 11px 20px }
+    .mi_local_cafe_cup, svg.mi_local_cafe:hover .mi_local_cafe_lift {
+      animation: mi_local_cafe_sip 800ms ease-in-out
+    }
+    .mi_local_cafe_saucer, svg.mi_local_cafe:hover .mi_local_cafe_rock {
+      animation: mi_local_cafe_tilt 800ms ease-in-out
+    }
+    svg.mi_local_cafe:hover .mi_local_cafe_cup,
+    svg.mi_local_cafe:hover .mi_local_cafe_saucer { transform: none !important }
+    @keyframes mi_local_cafe_sip {
+      0%, 96%, 100% { transform: none }
+      13% { transform: translateY(.25px) rotate(1deg) scale(1.04,.91) }
+      30% { transform: translate(.2px,-2.05px) rotate(-1deg) scale(.97,1.01) }
+      46% { transform: translate(.1px,-3.1px) rotate(-12deg) scale(.91,.835) }
+      55% { transform: translate(.15px,-2.4px) rotate(-6deg) scale(.955,.92); animation-timing-function: ease-in }
+      66% { transform: translateY(.55px) rotate(1.5deg) scale(1.055,.87); animation-timing-function: ease-out }
+      76% { transform: translateY(-.75px) rotate(-2deg) scale(.98,1.035) }
+      86% { transform: translateY(.12px) rotate(.5deg) scale(1.01,.975) }
+    }
+    @keyframes mi_local_cafe_tilt {
+      0%, 14%, 56%, 100% { transform: none }
+      27% { transform: translateY(.18px) rotate(-2.5deg) }
+      43% { transform: rotate(.9deg) }
+      70% { transform: translateY(.45px) rotate(5.5deg) scale(1.035,.91) }
+      80% { transform: translateY(-.15px) rotate(-3deg) }
+      90% { transform: rotate(1.1deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_local_cafe g { animation: none !important }
+    }
+  </style>
+  <g class="mi_local_cafe_lift">
+    <g class="mi_local_cafe_cup">
+      <path fill="#DD2858" fill-rule="evenodd" d="M16 3.5h4.2c1.22 0 2.1.9 2.1 2.1v2.8c0 1.2-.88 2.1-2.1 2.1H16Z M17.45 5.4h2.55q.4 0 .4.4v2.4q0 .4-.4.4h-2.55Z"/>
+      <path fill="#FF4769" d="M5.7 3.5H16c1.1 0 1.8.7 1.8 1.8v7.15c0 2.65-1.9 4.55-4.55 4.55H8.3c-2.65 0-4.55-1.9-4.55-4.55v-7c0-1.15.8-1.95 1.95-1.95Z"/>
+    </g>
+  </g>
+  <g class="mi_local_cafe_rock">
+    <g class="mi_local_cafe_saucer">
+      <rect x="1.5" y="19" width="18.55" height="2" rx="1" fill="#DD2858"/>
+    </g>
+  </g>
+</svg>

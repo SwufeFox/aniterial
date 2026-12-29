@@ -1678,5 +1678,6 @@ const gallery = {
   "mi_streetview": [7, "streetview"],
   "mi_local_parking": [7, "local_parking"],
   "mi_local_mall": [7, "local_mall"],
-  "mi_local_offer": [7, "local_offer"]
+  "mi_local_offer": [7, "local_offer"],
+  "mi_local_cafe": [7, "local_cafe"]
 }
