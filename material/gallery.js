@@ -1226,5 +1226,6 @@ const gallery = {
   "mi_add_photo_alternate": [4, "add_photo_alternate"],
   "mi_add_to_photos": [4, "add_to_photos"],
   "mi_assistant_photo": [4, "assistant_photo"],
-  "mi_broken_image": [4, "broken_image"]
+  "mi_broken_image": [4, "broken_image"],
+  "mi_hide_image": [4, "hide_image"]
 }

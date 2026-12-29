@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_hide_image">
+  <style>
+    .mi_hide_image_card { transform-origin:12px 12px; animation:mi_hide_image_press .8s ease-in-out }
+    .mi_hide_image_peaks { transform-origin:9.8px 18.3px; animation:mi_hide_image_hide .8s ease-in-out }
+    .mi_hide_image_line { stroke-dasharray:28 30; animation:mi_hide_image_draw .8s cubic-bezier(.46,0,.23,1) }
+    svg.mi_hide_image:hover .mi_hide_image_card { animation-name:mi_hide_image_press_again }
+    svg.mi_hide_image:hover .mi_hide_image_peaks { animation-name:mi_hide_image_hide_again }
+    svg.mi_hide_image:hover .mi_hide_image_line { animation-name:mi_hide_image_draw_again }
+    @keyframes mi_hide_image_press {
+      0%,100% { transform:none }
+      15% { transform:translateY(-.28px) scale(.965,1.04) }
+      53% { transform:translateY(.48px) scale(1.045,.91) }
+      72% { transform:translateY(-.14px) scale(.98,1.035) }
+      87% { transform:scale(1.008,.988) }
+    }
+    @keyframes mi_hide_image_hide {
+      0%,22% { transform:translate(2.2px,-.6px) scale(1.46,1.36) }
+      58% { transform:translate(-.55px,.48px) scale(.96,.72) }
+      77% { transform:translate(.08px,-.14px) scale(1,1.065) }
+      91% { transform:scale(1,.98) }
+      100% { transform:none }
+    }
+    @keyframes mi_hide_image_draw {
+      0%,12% { stroke-dashoffset:28; opacity:0 }
+      15% { opacity:1 }
+      57%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes mi_hide_image_press_again {
+      0%,100% { transform:none }
+      15% { transform:translateY(-.28px) scale(.965,1.04) }
+      53% { transform:translateY(.48px) scale(1.045,.91) }
+      72% { transform:translateY(-.14px) scale(.98,1.035) }
+      87% { transform:scale(1.008,.988) }
+    }
+    @keyframes mi_hide_image_hide_again {
+      0%,22% { transform:translate(2.2px,-.6px) scale(1.46,1.36) }
+      58% { transform:translate(-.55px,.48px) scale(.96,.72) }
+      77% { transform:translate(.08px,-.14px) scale(1,1.065) }
+      91% { transform:scale(1,.98) }
+      100% { transform:none }
+    }
+    @keyframes mi_hide_image_draw_again {
+      0%,12% { stroke-dashoffset:28; opacity:0 }
+      15% { opacity:1 }
+      57%,100% { stroke-dashoffset:0 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_hide_image .mi_hide_image_card, svg.mi_hide_image .mi_hide_image_peaks, svg.mi_hide_image .mi_hide_image_line { animation:none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_hide_image_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_hide_image_line">
+        <path d="M3.4 1.9 22.1 20.6" stroke="black" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_hide_image_card">
+    <g mask="url(#mi_hide_image_clearance)">
+      <rect x="2.6" y="2.6" width="18.8" height="18.8" rx="2.4" fill="#22CA91"/>
+      <g class="mi_hide_image_peaks" fill="white">
+        <path d="M5.32 16.84 7.7 13.2Q8.43 12.16 9.22 13.18L11.03 15.76 11.59 15.11Q12.16 14.44 12.8 15.18L14.25 16.83C14.84 17.52 14.45 18.3 13.54 18.3H6.2C5.29 18.3 4.82 17.55 5.32 16.84Z"/>
+      </g>
+    </g>
+    <g class="mi_hide_image_line">
+      <path d="M2.65 2.65 21.35 21.35" stroke="#08A875" stroke-width="2.15" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
