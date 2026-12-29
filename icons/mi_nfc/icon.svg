@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_nfc" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_nfc_charge {
+      0%, 62%, 100% { transform: scale(1) }
+      10% { transform: scale(1.32,.78) }
+      21% { transform: scale(.83,1.3) }
+      34% { transform: scale(1.1,.92) }
+      47% { transform: scale(.96,1.04) }
+    }
+    @keyframes mi_nfc_coil {
+      0%, 8%, 76%, 100% { transform: scale(1) }
+      20% { transform: scale(.87,.83) }
+      36% { transform: scale(1.08,1.05) }
+      49% { transform: scale(.96,1.03) }
+      61% { transform: scale(1.02,.98) }
+    }
+    @keyframes mi_nfc_rim {
+      0%, 42%, 100% { transform: scale(1) }
+      53% { transform: scale(.97,.92) }
+      66% { transform: scale(1.042,1.05) }
+      79% { transform: scale(1.016,.968) }
+      90% { transform: scale(.994,1.014) }
+    }
+    @keyframes mi_nfc_signal {
+      0%, 11% { stroke-dashoffset: 21; stroke-opacity: 0 }
+      15% { stroke-opacity: 1 }
+      44% { stroke-opacity: 1 }
+      51%, 100% { stroke-dashoffset: -101; stroke-opacity: 0 }
+    }
+    @keyframes mi_nfc_echo {
+      0%, 43% { stroke-dashoffset: 21; stroke-opacity: 0 }
+      49%, 86% { stroke-opacity: 1 }
+      100% { stroke-dashoffset: -101; stroke-opacity: 0 }
+    }
+    svg.mi_nfc .node { --mi_nfc_move: mi_nfc_charge .72s ease-in-out }
+    svg.mi_nfc .coil { --mi_nfc_move: mi_nfc_coil .72s ease-in-out }
+    svg.mi_nfc .rim { --mi_nfc_move: mi_nfc_rim .72s ease-in-out }
+    svg.mi_nfc .signal { --mi_nfc_move: mi_nfc_signal .8s linear }
+    svg.mi_nfc .echo { --mi_nfc_move: mi_nfc_echo .8s linear }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_nfc .play > g, svg.mi_nfc:hover .play {
+        transform-origin: 12px 12px;
+        animation: var(--mi_nfc_move);
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#339CFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g class="rim play">
+      <g>
+        <path id="mi_nfc_rim" pathLength="100" d="M8.7 2.8H18a3.2 3.2 0 0 1 3.2 3.2V18a3.2 3.2 0 0 1-3.2 3.2H6A3.2 3.2 0 0 1 2.8 18V6A3.2 3.2 0 0 1 6 2.8Z"/>
+        <g class="echo play" stroke="#095DFA" stroke-opacity="0" stroke-dasharray="20 110">
+          <g><use href="#mi_nfc_rim"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="coil play">
+      <g>
+        <path id="mi_nfc_coil" pathLength="100" d="M12 12V8.25Q12 6.7 13.55 6.7H15.2A2.1 2.1 0 0 1 17.3 8.8V15.2A2.1 2.1 0 0 1 15.2 17.3H8.8A2.1 2.1 0 0 1 6.7 15.2V8.65A1.95 1.95 0 0 1 8.65 6.7H8.85"/>
+        <g class="signal play" stroke="#095DFA" stroke-opacity="0" stroke-dasharray="20 110">
+          <g><use href="#mi_nfc_coil"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="node play" fill="#095DFA">
+    <g><circle cx="12" cy="12" r="2.2"/></g>
+  </g>
+</svg>

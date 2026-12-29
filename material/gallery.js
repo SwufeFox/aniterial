@@ -831,5 +831,6 @@ const gallery = {
   "mi_network_check": [4, "network_check"],
   "mi_network_ping": [4, "network_ping"],
   "mi_router": [4, "router"],
-  "mi_lan": [4, "lan"]
+  "mi_lan": [4, "lan"],
+  "mi_nfc": [4, "nfc"]
 }
