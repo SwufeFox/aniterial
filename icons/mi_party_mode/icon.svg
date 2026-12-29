@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_party_mode" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_party_mode g { transform-origin: 12px 13px }
+    .mi_party_mode_body, svg.mi_party_mode:hover .mi_party_mode_body > g {
+      animation: mi_party_mode_recoil .8s ease-in-out
+    }
+    .mi_party_mode_iris, svg.mi_party_mode:hover .mi_party_mode_iris > g {
+      animation: mi_party_mode_shutter .8s ease-in-out
+    }
+    .mi_party_mode_rim, svg.mi_party_mode:hover .mi_party_mode_rim > g {
+      animation: mi_party_mode_glint .8s ease-in-out
+    }
+    @keyframes mi_party_mode_recoil {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.36px) rotate(-1.8deg) scale(1.028,.94) }
+      32% { transform: translateY(.12px) rotate(-.8deg) scale(1.015,.98) }
+      41% { transform: translateY(-.49px) rotate(1.9deg) scale(.97,1.045) }
+      59% { transform: translateY(.25px) rotate(-1.1deg) scale(1.025,.957) }
+      76% { transform: translateY(-.09px) rotate(.45deg) scale(.99,1.016) }
+    }
+    @keyframes mi_party_mode_shutter {
+      0% { transform: rotate(0deg) scaleY(1) }
+      16% { transform: rotate(-18deg) scaleY(1.09) }
+      35% { transform: rotate(81deg) scaleY(0) }
+      40% { transform: rotate(106deg) scaleY(0) }
+      62% { transform: rotate(193deg) scaleY(1.12) }
+      78% { transform: rotate(175deg) scaleY(.96) }
+      96%, 100% { transform: rotate(180deg) scaleY(1) }
+    }
+    @keyframes mi_party_mode_glint {
+      0%, 9%, 100% { transform: none }
+      25% { transform: rotate(14deg) }
+      49% { transform: rotate(-62deg) }
+      70% { transform: rotate(13deg) }
+      86% { transform: rotate(-4deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_party_mode g { animation: none !important }
+    }
+  </style>
+  <g class="mi_party_mode_body">
+    <g>
+      <path fill="#977AFF" d="M1.8 7.75A2.75 2.75 0 0 1 4.55 5H7.1L8.24 3.68Q8.83 3 9.78 3H14.22Q15.17 3 15.76 3.68L16.9 5H19.45A2.75 2.75 0 0 1 22.2 7.75V18.25A2.75 2.75 0 0 1 19.45 21H4.55A2.75 2.75 0 0 1 1.8 18.25Z"/>
+      <circle fill="#54328D" cx="12" cy="13" r="6.35"/>
+      <circle fill="#FFF" cx="12" cy="13" r="5"/>
+      <g class="mi_party_mode_iris">
+        <g>
+          <path fill="#54328D" d="M6.4 14H9.17A3 3 0 0 1 12 10H17.1L17.6 12H14.83A3 3 0 0 1 12 16H6.9Z"/>
+        </g>
+      </g>
+      <g class="mi_party_mode_rim">
+        <g>
+          <path fill="none" stroke="#FFC544" stroke-width="1.05" stroke-linecap="round" d="M12.5 6.67A6.35 6.35 0 0 1 18.26 11.93"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
