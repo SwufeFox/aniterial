@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_arrow_outward" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_arrow_outward_push {
+      0%,100% { transform: translate(0,0) }
+      18% { transform: translate(-1.8px,1.8px) }
+      44% { transform: translate(2.95px,-2.95px) }
+      67% { transform: translate(-.72px,.72px) }
+      84% { transform: translate(.26px,-.26px) }
+    }
+    @keyframes mi_arrow_outward_follow {
+      0%,100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+      19% { transform: rotate(-45deg) scale(.89,1.12) rotate(45deg) }
+      42% { transform: rotate(-45deg) scale(1.28,.9) rotate(45deg) }
+      59% { transform: rotate(-45deg) scale(.88,1.07) rotate(45deg) }
+      77% { transform: rotate(-45deg) scale(1.055,.98) rotate(45deg) }
+      91% { transform: rotate(-45deg) scale(.986,1.01) rotate(45deg) }
+    }
+    @keyframes mi_arrow_outward_flex {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(.88) }
+      49% { transform: scale(1.055) }
+      70% { transform: scale(.97) }
+      86% { transform: scale(1.012) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_arrow_outward g { transform-origin: 18.25px 5.75px }
+      svg.mi_arrow_outward .push { --motion: mi_arrow_outward_push }
+      svg.mi_arrow_outward .shaft { --motion: mi_arrow_outward_follow }
+      svg.mi_arrow_outward .head { --motion: mi_arrow_outward_flex }
+      svg.mi_arrow_outward .play, svg.mi_arrow_outward:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.35,1) both;
+      }
+      svg.mi_arrow_outward:hover .play { transform: none !important }
+    }
+  </style>
+  <g class="push replay">
+    <g class="play">
+      <g class="shaft replay">
+        <g class="play">
+          <path stroke="#339CFF" stroke-width="3.5" d="M5.75 18.25 17.6 6.4"/>
+        </g>
+      </g>
+      <g class="head replay">
+        <g class="play">
+          <path stroke="#0085FF" stroke-width="3.5" d="M6.8 5.75H18.25V17.2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
