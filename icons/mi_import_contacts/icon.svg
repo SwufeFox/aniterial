@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_import_contacts" viewBox="0 0 24 24" width="128" height="128" fill="#339CFF">
+  <style>
+    .mi_import_contacts .book { --motion: mi_import_contacts_book }
+    .mi_import_contacts .left { --motion: mi_import_contacts_left }
+    .mi_import_contacts .right { --motion: mi_import_contacts_right }
+    .mi_import_contacts .sheet { --motion: mi_import_contacts_turn; opacity: 0 }
+    .mi_import_contacts .play, svg.mi_import_contacts:hover .again {
+      transform-origin: 12px 13px;
+      animation: var(--motion) .8s ease-in-out;
+    }
+    @keyframes mi_import_contacts_book {
+      0%, 100% { transform: none }
+      13% { transform: translateY(.55px) scale(1.025,.94) }
+      36% { transform: translateY(-.35px) scale(.975,1.03) }
+      62% { transform: translateY(.6px) scale(1.04,.93) }
+      79% { transform: translateY(-.18px) scale(.985,1.025) }
+      91% { transform: scale(1.008,.99) }
+    }
+    @keyframes mi_import_contacts_right {
+      0%, 100% { transform: none }
+      19% { transform: scaleX(.88) skewY(-10deg) }
+      42% { transform: scaleX(1.035) skewY(4deg) }
+      57% { transform: scaleX(.97) skewY(-2deg) }
+      70% { transform: skewY(4deg) }
+      86% { transform: skewY(-1.5deg) }
+    }
+    @keyframes mi_import_contacts_left {
+      0%, 21%, 100% { transform: none }
+      48% { transform: scaleX(.91) skewY(7deg) }
+      63% { transform: scaleX(1.026) skewY(-6deg) }
+      78% { transform: scaleX(.97) skewY(3deg) }
+      91% { transform: skewY(-1deg) }
+    }
+    @keyframes mi_import_contacts_turn {
+      0%, 5% { opacity: 0; transform: none }
+      19% { opacity: 1; transform: scaleX(.88) skewY(-10deg); animation-timing-function: ease-in }
+      38% { transform: scaleX(0) skewY(-17deg); animation-timing-function: ease-out }
+      57% { opacity: 1; transform: scaleX(-.97) skewY(1deg) }
+      65% { opacity: .6; transform: scaleX(-1.03) skewY(6deg) }
+      77%, 100% { opacity: 0; transform: scaleX(-.96) skewY(-3deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_import_contacts .play, svg.mi_import_contacts:hover .again { animation: none }
+    }
+  </style>
+  <defs>
+    <path id="mi_import_contacts_leaf" d="M12 6.65C14.33 4.99 17.21 4.32 20.06 4.38Q21.1 4.42 21.1 5.55V16.03Q21.1 17.12 20 17.13C16.87 17.13 14.2 18.01 12 19.55Z"/>
+  </defs>
+  <g class="book play">
+    <g class="again">
+      <g class="left play">
+        <g class="again">
+          <path d="M12 6.15C9.96 4.35 6.96 3.35 3.95 3.35A2.35 2.35 0 0 0 1.6 5.7V15.95C1.6 17.27 2.45 18.1 3.77 18.1C6.82 18.1 9.13 18.78 11.48 20.45Q11.73 20.64 12 20.64Z"/>
+        </g>
+      </g>
+      <g class="right play">
+        <g class="again">
+          <path fill-rule="evenodd" d="M12 6.15C14.04 4.35 17.04 3.35 20.05 3.35A2.35 2.35 0 0 1 22.4 5.7V15.95C22.4 17.27 21.55 18.1 20.23 18.1C17.18 18.1 14.87 18.78 12.52 20.45Q12.27 20.64 12 20.64ZM13.12 7.4Q13.12 7 13.46 6.79C15.25 5.61 17.74 5 19.86 5.05Q20.68 5.07 20.68 5.98V15.5Q20.68 16.37 19.82 16.39C17.39 16.4 15.3 16.93 13.58 17.84Q13.12 18.07 13.12 17.57Z"/>
+        </g>
+      </g>
+      <g fill="#5FC5FF">
+        <use href="#mi_import_contacts_leaf" class="sheet play"/>
+        <use href="#mi_import_contacts_leaf" class="sheet again"/>
+      </g>
+      <path fill="#0B4AD9" d="M11.46 5.71Q11.75 5.92 12 6.15L12.54 5.71V20.43Q12 20.88 11.46 20.43Z"/>
+    </g>
+  </g>
+</svg>
