@@ -1260,5 +1260,6 @@ const gallery = {
   "mi_crop_original": [4, "crop_original"],
   "mi_crop_portrait": [4, "crop_portrait"],
   "mi_crop_rotate": [4, "crop_rotate"],
-  "mi_crop_square": [4, "crop_square"]
+  "mi_crop_square": [4, "crop_square"],
+  "mi_transform": [4, "transform"]
 }
