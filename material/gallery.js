@@ -513,5 +513,6 @@ const gallery = {
   "mi_thumb_down_off_alt": [3, "thumb_down_off_alt"],
   "mi_thumbs_up_down": [3, "thumbs_up_down"],
   "mi_heart_broken": [3, "heart_broken"],
-  "mi_volunteer_activism": [3, "volunteer_activism"]
+  "mi_volunteer_activism": [3, "volunteer_activism"],
+  "mi_star_border": [3, "star_border"]
 }

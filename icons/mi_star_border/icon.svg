@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_star_border" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_star_border .rim { transform-origin: 12px 12px }
+    svg.mi_star_border .glint { transform-origin: 12px 12px; opacity: 0 }
+    svg.mi_star_border .replay { visibility: hidden }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_star_border:hover .first { visibility: hidden }
+      svg.mi_star_border:hover .replay { visibility: visible }
+      svg.mi_star_border .first .rim, svg.mi_star_border:hover .replay .rim {
+        animation: mi_star_border_trace .8s linear, mi_star_border_spring .8s ease-in-out;
+      }
+      svg.mi_star_border .first .glint, svg.mi_star_border:hover .replay .glint {
+        animation: mi_star_border_twinkle .8s ease-in-out;
+      }
+    }
+    @keyframes mi_star_border_trace {
+      0% { stroke-dasharray: 105 105; stroke-dashoffset: 102 }
+      51%, 100% { stroke-dasharray: 105 105; stroke-dashoffset: 0 }
+    }
+    @keyframes mi_star_border_spring {
+      0% { transform: rotate(-9deg) scale(.82) }
+      43% { transform: rotate(-3deg) scale(.96) }
+      52% { transform: translateY(.65px) scale(1.06,.87) }
+      65% { transform: translateY(-.32px) rotate(3deg) scale(.96,1.076) }
+      79% { transform: rotate(-1.5deg) scale(1.035,.969) }
+      91% { transform: scale(.99,1.012) }
+      100% { transform: none }
+    }
+    @keyframes mi_star_border_twinkle {
+      0%, 50% { opacity: 0; transform: rotate(-38deg) scale(0) }
+      65% { opacity: 1; transform: rotate(0deg) scale(1.12) }
+      74% { opacity: 1; transform: rotate(8deg) scale(.88) }
+      93%, 100% { opacity: 0; transform: rotate(48deg) scale(0) }
+    }
+  </style>
+  <defs>
+    <path id="mi_star_border_loop" pathLength="100" d="
+      M12 3.1
+      C13.15 3.1 13.49 4.69 14.69 7.32
+      Q15.01 8.02 15.86 8.1
+      L19.58 8.46
+      C21.54 8.65 21.7 9.94 20.18 11.29
+      L17.44 13.72
+      Q16.79 14.3 17.02 15.13
+      L17.99 18.99
+      C18.45 20.85 17.52 21.49 15.91 20.59
+      L12.82 18.86
+      Q12 18.4 11.18 18.86
+      L8.09 20.59
+      C6.48 21.49 5.55 20.85 6.01 18.99
+      L6.98 15.13
+      Q7.21 14.3 6.56 13.72
+      L3.82 11.29
+      C2.3 9.94 2.46 8.65 4.42 8.46
+      L8.14 8.1
+      Q8.99 8.02 9.31 7.32
+      C10.51 4.69 10.85 3.1 12 3.1Z"/>
+    <clipPath id="mi_star_border_swoop">
+      <path d="M5 14.55C5.12 17.9 5.4 20.14 6.98 20.14C8.55 20.14 10.32 18.54 11.86 18.54C13.62 18.54 15.4 20.38 17.15 20.38C18.66 20.38 18.97 17.48 19 14.55H24V24H0V14.55Z"/>
+    </clipPath>
+    <g id="mi_star_border_star" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#mi_star_border_loop" stroke="#FFC544"/>
+      <use href="#mi_star_border_loop" stroke="#E1AB44" clip-path="url(#mi_star_border_swoop)"/>
+    </g>
+    <path id="mi_star_border_flash" fill="#FFC544" d="M12 8.65Q12.48 11.52 15.35 12Q12.48 12.48 12 15.35Q11.52 12.48 8.65 12Q11.52 11.52 12 8.65Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="first">
+    <use class="rim" href="#mi_star_border_star"/>
+    <use class="glint" href="#mi_star_border_flash"/>
+  </g>
+  <g class="replay">
+    <use class="rim" href="#mi_star_border_star"/>
+    <use class="glint" href="#mi_star_border_flash"/>
+  </g>
+</svg>
