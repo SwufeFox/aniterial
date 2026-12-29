@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_attractions" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    @keyframes mi_attractions_turn {
+      0% { transform: rotate(var(--start)) }
+      11% { transform: rotate(var(--draw)) }
+      69% { transform: rotate(var(--coast)) }
+      85% { transform: rotate(var(--rock)) }
+      100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_attractions_turnAgain {
+      0% { transform: rotate(var(--start)) }
+      11% { transform: rotate(var(--draw)) }
+      69% { transform: rotate(var(--coast)) }
+      85% { transform: rotate(var(--rock)) }
+      100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_attractions_hub {
+      15% { transform: scale(1.09,.89) }
+      38% { transform: scale(.96,1.06) }
+      60% { transform: scale(1) }
+      73% { transform: scale(1.11,.95) }
+      88% { transform: scale(.97,1.03) }
+    }
+    @keyframes mi_attractions_hubAgain {
+      15% { transform: scale(1.09,.89) }
+      38% { transform: scale(.96,1.06) }
+      60% { transform: scale(1) }
+      73% { transform: scale(1.11,.95) }
+      88% { transform: scale(.97,1.03) }
+    }
+    .mi_attractions_wheel {
+      --start: -60deg; --draw: -63deg; --coast: 3deg; --rock: -.6deg;
+      transform-origin: 12px 12px;
+    }
+    .mi_attractions_car {
+      --start: 60deg; --draw: 66deg; --coast: -13deg; --rock: 5deg;
+      transform-origin: 0 0;
+    }
+    .mi_attractions_car.mi_attractions_lower {
+      --draw: 60deg; --coast: 7deg; --rock: -4deg;
+    }
+    .mi_attractions_axle { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_attractions { --turn: mi_attractions_turn; --hub: mi_attractions_hub }
+      svg.mi_attractions:hover { --turn: mi_attractions_turnAgain; --hub: mi_attractions_hubAgain }
+      .mi_attractions_wheel, .mi_attractions_car { animation: var(--turn) .8s cubic-bezier(.42,0,.31,1) }
+      .mi_attractions_axle { animation: var(--hub) .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <g id="mi_attractions_cabin">
+      <circle r="2.24"/>
+      <path d="M-.54-.75H.54" stroke="#FFF" stroke-width=".95" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g class="mi_attractions_wheel">
+    <circle cx="12" cy="12" r="8.08" fill="none" stroke="#977AFF" stroke-width="1.42"/>
+    <g transform="translate(12 3.92)"><use class="mi_attractions_car" href="#mi_attractions_cabin"/></g>
+    <g transform="translate(19 7.96)"><use class="mi_attractions_car" href="#mi_attractions_cabin"/></g>
+    <g transform="translate(19 16.04)"><use class="mi_attractions_car mi_attractions_lower" href="#mi_attractions_cabin"/></g>
+    <g transform="translate(12 20.08)"><use class="mi_attractions_car mi_attractions_lower" href="#mi_attractions_cabin"/></g>
+    <g transform="translate(5 16.04)"><use class="mi_attractions_car mi_attractions_lower" href="#mi_attractions_cabin"/></g>
+    <g transform="translate(5 7.96)"><use class="mi_attractions_car" href="#mi_attractions_cabin"/></g>
+  </g>
+  <path d="M7.26 21.34 12 12l4.74 9.34" fill="none" stroke="#54328D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="mi_attractions_axle">
+    <circle cx="12" cy="12" r="3.26"/>
+    <circle cx="12" cy="12" r="1.27" fill="#FFC544"/>
+  </g>
+</svg>

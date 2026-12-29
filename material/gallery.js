@@ -1739,5 +1739,6 @@ const gallery = {
   "mi_museum": [7, "museum"],
   "mi_night_shelter": [7, "night_shelter"],
   "mi_festival": [7, "festival"],
-  "mi_party_mode": [7, "party_mode"]
+  "mi_party_mode": [7, "party_mode"],
+  "mi_attractions": [7, "attractions"]
 }
