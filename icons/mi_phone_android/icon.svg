@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_phone_android" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_phone_android .phone { --motion:mi_phone_android_spring; transform-origin:12px 12px }
+    svg.mi_phone_android .face { --motion:mi_phone_android_press; transform-origin:12px 21.5px }
+    svg.mi_phone_android .screen { --motion:mi_phone_android_wake; transform-origin:11.85px 17.75px }
+    svg.mi_phone_android .home { --motion:mi_phone_android_tap; transform-origin:11.85px 19.65px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_phone_android .intro, svg.mi_phone_android:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.33,0,.23,1) both
+      }
+    }
+    @keyframes mi_phone_android_tap {
+      0%,76%,100% { transform:none }
+      13% { transform:translateY(.28px) scale(.61,.7) }
+      27% { transform:translateY(-.42px) scale(1.38,1.12) }
+      42% { transform:translateY(.15px) scale(.91,.97) }
+      59% { transform:scale(1.06,1) }
+    }
+    @keyframes mi_phone_android_wake {
+      0%,85%,100% { transform:none; opacity:1 }
+      15% { transform:scale(.46,.09); opacity:.22 }
+      25% { transform:scale(.93,.27); opacity:1 }
+      46% { transform:scale(1.02,1.05) }
+      60% { transform:scale(.99,.973) }
+      73% { transform:scale(1,1.012) }
+    }
+    @keyframes mi_phone_android_press {
+      0%,100% { transform:none }
+      17% { transform:translateY(.38px) }
+      39% { transform:translateY(.02px) }
+      61% { transform:translateY(.22px) }
+      79% { transform:translateY(.04px) }
+    }
+    @keyframes mi_phone_android_spring {
+      0%,8%,100% { transform:none }
+      23% { transform:translateY(.78px) scale(1.072,.925) }
+      43% { transform:translateY(-.16px) scale(.963,1.024) }
+      63% { transform:translateY(.34px) scale(1.032,.968) }
+      81% { transform:translateY(-.06px) scale(.99,1.01) }
+    }
+  </style>
+  <g class="phone intro">
+    <g class="phone replay">
+      <rect x="5.65" y="2.4" width="13" height="20.1" rx="3.1" fill="#7034EA"/>
+      <g class="face intro">
+        <g class="face replay">
+          <rect x="5.35" y="1.5" width="13" height="20" rx="3.1" fill="#977AFF"/>
+          <g class="screen intro">
+            <rect class="screen replay" x="6.9" y="3.5" width="9.9" height="14.25" rx="1.2" fill="#FFFFFF"/>
+          </g>
+          <g class="home intro">
+            <rect class="home replay" x="9.95" y="19.1" width="3.8" height="1.1" rx=".55" fill="#FFFFFF"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
