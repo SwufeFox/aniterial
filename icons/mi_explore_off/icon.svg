@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_explore_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_explore_off_case { --mi_explore_off_motion: mi_explore_off_press }
+    .mi_explore_off_needle { --mi_explore_off_motion: mi_explore_off_swing }
+    .mi_explore_off_bar { --mi_explore_off_motion: mi_explore_off_bounce }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_explore_off .mi_explore_off_once,
+      svg.mi_explore_off:hover .mi_explore_off_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_explore_off_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_explore_off_swing {
+      0%, 100% { transform: rotate(0) }
+      15% { transform: rotate(-23deg) }
+      36% { transform: rotate(58deg) scale(1.1,.93) }
+      55% { transform: rotate(-18deg) scale(.96,1.04) }
+      71% { transform: rotate(8deg) }
+      86% { transform: rotate(-3deg) }
+    }
+    @keyframes mi_explore_off_press {
+      0%, 27%, 100% { transform: scale(1) }
+      40% { transform: scale(1.05,.91) }
+      56% { transform: scale(.96,1.045) }
+      73% { transform: scale(1.018,.981) }
+      89% { transform: scale(.995,1.006) }
+    }
+    @keyframes mi_explore_off_bounce {
+      0%, 21%, 100% { transform: scale(1) }
+      35% { transform: scale(.88,1.12) }
+      44% { transform: scale(1.1,.88) }
+      60% { transform: scale(.953,1.065) }
+      76% { transform: scale(1.025,.97) }
+      90% { transform: scale(.994,1.008) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_explore_off_gap">
+      <path d="M0 0H24V9.85H0ZM0 14.15H24V24H0Z"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(45 12 12)">
+    <g clip-path="url(#mi_explore_off_gap)">
+      <g class="mi_explore_off_case mi_explore_off_once">
+        <g class="mi_explore_off_replay">
+          <circle cx="12" cy="12" r="10.25" fill="#FF4769"/>
+        </g>
+      </g>
+      <g class="mi_explore_off_needle mi_explore_off_once">
+        <g class="mi_explore_off_replay">
+          <path fill="#FFF" d="M11.67 3.72Q12 2.95 12.33 3.72L15.45 11.1Q15.82 12 15.45 12.9L12.33 20.28Q12 21.05 11.67 20.28L8.55 12.9Q8.18 12 8.55 11.1Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="mi_explore_off_bar mi_explore_off_once">
+      <g class="mi_explore_off_replay">
+        <path d="M1.4 12H22.6" stroke="#906EF5" stroke-width="2.35" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
