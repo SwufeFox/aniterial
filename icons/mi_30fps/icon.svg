@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_30fps" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_30fps_digit {
+      stroke-dashoffset: -3.5px;
+      animation: mi_30fps_advance 800ms cubic-bezier(.36,0,.32,1);
+    }
+    .mi_30fps_three { transform-origin: 10.85px 12px }
+    .mi_30fps_zero {
+      transform-origin: 12.5px 12px;
+      animation-duration: 696ms;
+      animation-delay: 104ms;
+    }
+    .mi_30fps_tick {
+      fill: none;
+      stroke: #734EE8;
+      stroke-width: 1.18;
+      stroke-linecap: round;
+      stroke-dasharray: 3.4 16;
+    }
+    svg.mi_30fps:hover .mi_30fps_digit { animation-name: mi_30fps_replay }
+    @keyframes mi_30fps_advance {
+      0%,100% { transform: none; stroke-dashoffset: -3.5px }
+      12% { transform: translateY(.95px) scale(1.07,.86); stroke-dashoffset: -2.1px }
+      31% { transform: translateY(-2.3px) scale(.96,1.105); stroke-dashoffset: -5.95px }
+      47% { transform: translateY(.81px) scale(1.08,.88); stroke-dashoffset: -4.25px }
+      63% { transform: translateY(-.85px) scale(.98,1.055); stroke-dashoffset: -2.8px }
+      77% { transform: translateY(.32px) scale(1.025,.956); stroke-dashoffset: -3.85px }
+      89% { transform: translateY(-.12px) scale(.995,1.01); stroke-dashoffset: -3.45px }
+    }
+    @keyframes mi_30fps_replay {
+      0%,100% { transform: none; stroke-dashoffset: -3.5px }
+      12% { transform: translateY(.95px) scale(1.07,.86); stroke-dashoffset: -2.1px }
+      31% { transform: translateY(-2.3px) scale(.96,1.105); stroke-dashoffset: -5.95px }
+      47% { transform: translateY(.81px) scale(1.08,.88); stroke-dashoffset: -4.25px }
+      63% { transform: translateY(-.85px) scale(.98,1.055); stroke-dashoffset: -2.8px }
+      77% { transform: translateY(.32px) scale(1.025,.956); stroke-dashoffset: -3.85px }
+      89% { transform: translateY(-.12px) scale(.995,1.01); stroke-dashoffset: -3.45px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_30fps .mi_30fps_digit { animation: none !important }
+    }
+  </style>
+  <g class="mi_30fps_digit mi_30fps_three">
+    <path d="M3.2 5H6.77C9.3 5 10.85 6.57 10.85 9.05C10.85 10.36 10.36 11.41 9.34 12C10.36 12.59 10.85 13.64 10.85 14.95C10.85 17.43 9.3 19 6.77 19H3.2A1.45 1.45 0 0 1 3.2 16.1H6.62C7.53 16.1 7.95 15.64 7.95 14.77C7.95 13.91 7.53 13.43 6.62 13.43H4.14A1.43 1.43 0 0 1 4.14 10.57H6.62C7.53 10.57 7.95 10.09 7.95 9.23C7.95 8.36 7.53 7.9 6.62 7.9H3.2A1.45 1.45 0 0 1 3.2 5Z"/>
+    <path class="mi_30fps_tick" d="M3.2 6.45H6.72C8.45 6.45 9.4 7.4 9.4 9.15C9.4 10.88 8.42 12 6.64 12"/>
+  </g>
+  <g class="mi_30fps_digit mi_30fps_zero">
+    <path fill-rule="evenodd" d="M16.45 5H18.3C20.84 5 22.25 6.43 22.25 8.95V15.05C22.25 17.57 20.84 19 18.3 19H16.45C13.91 19 12.5 17.57 12.5 15.05V8.95C12.5 6.43 13.91 5 16.45 5ZM16.68 7.9C15.8 7.9 15.4 8.32 15.4 9.18V14.82C15.4 15.68 15.8 16.1 16.68 16.1H18.07C18.95 16.1 19.35 15.68 19.35 14.82V9.18C19.35 8.32 18.95 7.9 18.07 7.9Z"/>
+    <path class="mi_30fps_tick" d="M14.6 6.45H18.15C19.93 6.45 20.8 7.35 20.8 9.07V14.93"/>
+  </g>
+</svg>
