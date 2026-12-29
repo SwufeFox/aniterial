@@ -1679,5 +1679,6 @@ const gallery = {
   "mi_local_parking": [7, "local_parking"],
   "mi_local_mall": [7, "local_mall"],
   "mi_local_offer": [7, "local_offer"],
-  "mi_local_cafe": [7, "local_cafe"]
+  "mi_local_cafe": [7, "local_cafe"],
+  "mi_leave_bags_at_home": [7, "leave_bags_at_home"]
 }
