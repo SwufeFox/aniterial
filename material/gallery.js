@@ -477,5 +477,6 @@ const gallery = {
   "mi_girl": [3, "girl"],
   "mi_man": [3, "man"],
   "mi_man_2": [3, "man_2"],
-  "mi_man_3": [3, "man_3"]
+  "mi_man_3": [3, "man_3"],
+  "mi_man_4": [3, "man_4"]
 }
