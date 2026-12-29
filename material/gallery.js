@@ -1384,5 +1384,6 @@ const gallery = {
   "mi_explore_off": [7, "explore_off"],
   "mi_travel_explore": [7, "travel_explore"],
   "mi_explore": [7, "explore"],
-  "mi_public_off": [7, "public_off"]
+  "mi_public_off": [7, "public_off"],
+  "mi_south_america": [7, "south_america"]
 }
