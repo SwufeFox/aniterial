@@ -468,5 +468,6 @@ const gallery = {
   "mi_connect_without_contact": [3, "connect_without_contact"],
   "mi_social_distance": [3, "social_distance"],
   "mi_diversity_1": [3, "diversity_1"],
-  "mi_diversity_2": [3, "diversity_2"]
+  "mi_diversity_2": [3, "diversity_2"],
+  "mi_diversity_3": [3, "diversity_3"]
 }
