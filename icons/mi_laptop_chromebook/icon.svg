@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_laptop_chromebook" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_laptop_chromebook .lid {
+      --motion: mi_laptop_chromebook_open;
+      transform-origin: 12px 17.5px;
+    }
+    svg.mi_laptop_chromebook .display {
+      --motion: mi_laptop_chromebook_wake;
+      transform-origin: 12px 10.3px;
+    }
+    svg.mi_laptop_chromebook .light {
+      --motion: mi_laptop_chromebook_light;
+      transform-origin: 12px 15.75px;
+    }
+    svg.mi_laptop_chromebook .base {
+      --motion: mi_laptop_chromebook_press;
+      transform-origin: 12px 17.5px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_laptop_chromebook .once, svg.mi_laptop_chromebook:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_laptop_chromebook_open {
+      0%, 100% { transform: scale(1); }
+      23% { transform: scale(1.045,.26); }
+      53% { transform: scale(.985,1.095); }
+      70% { transform: scale(1.01,.955); }
+      86% { transform: scale(.997,1.014); }
+    }
+    @keyframes mi_laptop_chromebook_wake {
+      0%, 64%, 100% { opacity: 1; transform: scale(1); }
+      21%, 30% { opacity: .24; transform: scale(.96,.7); }
+      54% { opacity: 1; transform: scale(1.008,1.035); }
+    }
+    @keyframes mi_laptop_chromebook_light {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      17%, 45% { opacity: 0; transform: scale(.23,.72); }
+      61% { opacity: 1; transform: scale(.33,1.14); }
+      75% { transform: scale(1.24,.95); }
+      88% { transform: scale(.91,1.05); }
+    }
+    @keyframes mi_laptop_chromebook_press {
+      0%, 89%, 100% { transform: scale(1); }
+      25% { transform: scale(1.04,.8); }
+      48% { transform: scale(.965,1.12); }
+      66% { transform: scale(1.018,.955); }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="lid once">
+    <g class="lid replay">
+      <rect x="2.9" y="4.3" width="18.2" height="14.3" rx="3.2"/>
+      <g class="display once">
+        <g class="display replay">
+          <rect x="4.7" y="6.1" width="14.6" height="8.4" rx="1.85" fill="#FFFFFF"/>
+        </g>
+      </g>
+      <g class="light once">
+        <g class="light replay">
+          <rect x="10.25" y="15.25" width="3.5" height="1" rx=".5" fill="#FFFFFF"/>
+        </g>
+      </g>
+      <path d="M3.36 17H20.64Q20.38 17.5 19.95 17.88H4.05Q3.62 17.5 3.36 17Z" fill="#147FE4"/>
+    </g>
+  </g>
+  <g class="base once">
+    <g class="base replay">
+      <rect x="1.5" y="17.5" width="21" height="2.2" rx="1.1"/>
+    </g>
+  </g>
+</svg>
