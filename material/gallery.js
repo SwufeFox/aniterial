@@ -1044,5 +1044,6 @@ const gallery = {
   "mi_format_shapes": [2, "format_shapes"],
   "mi_format_size": [2, "format_size"],
   "mi_format_strikethrough": [2, "format_strikethrough"],
-  "mi_format_textdirection_l_to_r": [2, "format_textdirection_l_to_r"]
+  "mi_format_textdirection_l_to_r": [2, "format_textdirection_l_to_r"],
+  "mi_format_textdirection_r_to_l": [2, "format_textdirection_r_to_l"]
 }
