@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_brightness_auto" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_brightness_auto_adjust {
+      0%,100% { transform: none }
+      18% { transform: rotate(-8deg) scale(.98,.87) }
+      41% { transform: rotate(6deg) scale(1.015,1.036) }
+      61% { transform: rotate(-2deg) scale(1.03,.966) }
+      79% { transform: rotate(1deg) scale(.99,1.012) }
+    }
+    @keyframes mi_brightness_auto_level {
+      0%,100% { transform: none }
+      26% { transform: translateY(-7.2px) rotate(-7deg) }
+      51% { transform: translateY(1.75px) rotate(5deg) }
+      71% { transform: translateY(-.8px) rotate(-2deg) }
+      88% { transform: translateY(.24px) }
+    }
+    @keyframes mi_brightness_auto_letter {
+      0%,12%,100% { transform: none }
+      30% { transform: translateY(.7px) scale(.89,.78) }
+      53% { transform: translateY(-.6px) scale(1.07,1.12) }
+      72% { transform: translateY(.26px) scale(1.025,.93) }
+      87% { transform: translateY(-.12px) scale(.985,1.025) }
+    }
+    .mi_brightness_auto g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_brightness_auto_sun, svg.mi_brightness_auto:hover .mi_brightness_auto_sunHover {
+        animation: mi_brightness_auto_adjust .8s ease-in-out
+      }
+      .mi_brightness_auto_wave, svg.mi_brightness_auto:hover .mi_brightness_auto_waveHover {
+        animation: mi_brightness_auto_level .8s ease-in-out
+      }
+      .mi_brightness_auto_a, svg.mi_brightness_auto:hover .mi_brightness_auto_aHover {
+        animation: mi_brightness_auto_letter .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_brightness_auto_outline">
+      <path d="M10.73 2.13a1.8 1.8 0 0 1 2.54 0l1.99 1.99h2.82a1.8 1.8 0 0 1 1.8 1.8v2.82l1.99 1.99a1.8 1.8 0 0 1 0 2.54l-1.99 1.99v2.82a1.8 1.8 0 0 1-1.8 1.8h-2.82l-1.99 1.99a1.8 1.8 0 0 1-2.54 0l-1.99-1.99H5.92a1.8 1.8 0 0 1-1.8-1.8v-2.82l-1.99-1.99a1.8 1.8 0 0 1 0-2.54l1.99-1.99V5.92a1.8 1.8 0 0 1 1.8-1.8h2.82Z"/>
+    </clipPath>
+    <mask id="mi_brightness_auto_cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="#fff" d="M0 0h24v24H0Z"/>
+      <g class="mi_brightness_auto_aHover">
+        <g class="mi_brightness_auto_a">
+          <path fill="#000" fill-rule="evenodd" d="M10.43 7.96C10.71 7.22 11.28 6.82 12 6.82S13.29 7.22 13.57 7.96L16.3 15.21A1 1 0 0 1 14.42 15.9L13.97 14.6H10.03L9.58 15.9A1 1 0 0 1 7.7 15.21ZM11.84 9.42Q12 8.98 12.16 9.42L13.41 12.91H10.59Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_brightness_auto_cutout)">
+    <g class="mi_brightness_auto_sunHover">
+      <g class="mi_brightness_auto_sun" clip-path="url(#mi_brightness_auto_outline)">
+        <path fill="#FFC544" d="M0 0h24v24H0Z"/>
+        <g class="mi_brightness_auto_waveHover">
+          <g class="mi_brightness_auto_wave">
+            <path fill="#E1AB44" d="M-4 18.2H4C6.1 19.9 7.25 17.13 9.65 18.13Q12 19.12 14.35 18.13C16.75 17.13 17.9 19.9 20 18.2H28V30H-4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
