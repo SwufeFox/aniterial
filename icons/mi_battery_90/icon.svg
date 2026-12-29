@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_90" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_battery_90_squeeze {
+      0%, 100% { transform: none }
+      11% { transform: scale(1.08,.91) }
+      32% { transform: scale(.97,1.035) }
+      51% { transform: scale(1.11,.9) }
+      62% { transform: scale(.93,1.05) }
+      74% { transform: scale(1.04,.957) }
+      86% { transform: scale(.987,1.014) }
+    }
+    @keyframes mi_battery_90_charge {
+      0% { transform: translate(-2px,15.8px) rotate(6deg) }
+      10% { transform: translate(1px,16.7px) rotate(-7deg) }
+      26% { transform: translate(5px,11.7px) rotate(9deg) }
+      42% { transform: translate(-3px,5px) rotate(-7deg) }
+      56% { transform: translate(-6px,0) rotate(4deg) }
+      68% { transform: translate(1px,2.35px) rotate(-3deg) }
+      83%, 100% { transform: none }
+    }
+    @keyframes mi_battery_90_pop {
+      0%, 41%, 100% { transform: none }
+      53% { transform: scale(1.13,.63) }
+      65% { transform: translateY(-.48px) scale(.91,1.14) }
+      77% { transform: scale(1.06,.84) }
+      88% { transform: scale(.98,1.05) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_90 .cell { transform-origin: 12px 13px; --action: mi_battery_90_squeeze }
+      svg.mi_battery_90 .level { transform-origin: 12px 2px; --action: mi_battery_90_charge; --ease: linear }
+      svg.mi_battery_90 .terminal { transform-origin: 12px 4px; --action: mi_battery_90_pop }
+      svg.mi_battery_90 .start, svg.mi_battery_90:hover .replay {
+        animation: var(--action) .8s var(--ease,ease-in-out);
+      }
+      svg.mi_battery_90:hover .start { animation-duration: 0s }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_90_body">
+      <rect x="6.5" y="4" width="11" height="18" rx="2"/>
+    </clipPath>
+  </defs>
+  <g class="cell start">
+    <g class="cell replay" fill="#FFDA86">
+      <g class="terminal start">
+        <g class="terminal replay">
+          <path d="M10 5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_battery_90_body)">
+        <rect x="5" y="3" width="14" height="20"/>
+        <g class="level start">
+          <g class="level replay" fill="#FF9D14">
+            <path d="M-6 2Q-3 .4 0 2T6 2T12 2T18 2T24 2T30 2V28H-6Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
