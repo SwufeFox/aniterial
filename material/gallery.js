@@ -971,5 +971,6 @@ const gallery = {
   "mi_edit_off": [2, "edit_off"],
   "mi_mode_edit_outline": [2, "mode_edit_outline"],
   "mi_drive_file_rename_outline": [2, "drive_file_rename_outline"],
-  "mi_rebase_edit": [2, "rebase_edit"]
+  "mi_rebase_edit": [2, "rebase_edit"],
+  "mi_history_edu": [2, "history_edu"]
 }
