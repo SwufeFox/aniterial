@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_share" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_share .share-send { --share-motion: mi-share-send; transform-origin: 6px 12px }
+    svg.mi_share .share-rise { --share-motion: mi-share-rise; transform-origin: 18px 5px }
+    svg.mi_share .share-fall { --share-motion: mi-share-fall; transform-origin: 18px 19px }
+    svg.mi_share .share-up { --share-motion: mi-share-up }
+    svg.mi_share .share-down { --share-motion: mi-share-down }
+    svg.mi_share .share-part > g { transform-origin: inherit }
+    svg.mi_share .share-part > g,
+    svg.mi_share:hover .share-part {
+      animation: var(--share-motion) 800ms cubic-bezier(.35,0,.25,1);
+    }
+    @keyframes mi-share-send {
+      0%, 76%, 100% { transform: none }
+      11% { transform: translateX(-.95px) scale(.8,1.18) }
+      22% { transform: translateX(.75px) scale(1.23,.88) }
+      33% { transform: translateX(-.38px) scale(.91,1.1) }
+      43% { transform: translateX(.41px) scale(1.12,.94) }
+      55% { transform: translateX(-.15px) scale(.96,1.04) }
+      66% { transform: translateX(.06px) scale(1.02,.99) }
+    }
+    @keyframes mi-share-up {
+      0%, 15% { stroke-dashoffset: 3 }
+      45%, 100% { stroke-dashoffset: -15.5 }
+    }
+    @keyframes mi-share-down {
+      0%, 33% { stroke-dashoffset: 3 }
+      63%, 100% { stroke-dashoffset: -15.5 }
+    }
+    @keyframes mi-share-rise {
+      0%, 27%, 82%, 100% { transform: none }
+      36% { transform: translate(-.58px,.34px) scale(.78,.9) }
+      46% { transform: translate(.5px,-.15px) scale(1.14,1.11) }
+      56% { transform: translate(-.29px,.2px) scale(.91,1.02) }
+      66% { transform: translate(.14px,-.08px) scale(1.06,1.03) }
+      75% { transform: translate(-.05px,.03px) scale(.98,1) }
+    }
+    @keyframes mi-share-fall {
+      0%, 45%, 100% { transform: none }
+      54% { transform: translate(-.58px,-.34px) scale(.78,.9) }
+      64% { transform: translate(.5px,.15px) scale(1.14,1.11) }
+      74% { transform: translate(-.29px,-.2px) scale(.91,1.02) }
+      84% { transform: translate(.14px,.08px) scale(1.06,1.03) }
+      93% { transform: translate(-.05px,-.03px) scale(.98,1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_share .share-part > g,
+      svg.mi_share:hover .share-part { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M18 5 6 12 18 19" stroke="#0665F7" stroke-width="2" stroke-linejoin="round"/>
+    <g stroke="#339CFF" stroke-width="2.65" stroke-dasharray="3 24" stroke-dashoffset="3">
+      <g class="share-part share-up"><g><path d="M6 12 18 5"/></g></g>
+      <g class="share-part share-down"><g><path d="M6 12 18 19"/></g></g>
+    </g>
+  </g>
+  <g fill="#339CFF">
+    <g class="share-part share-send"><g><circle cx="6" cy="12" r="3.25"/></g></g>
+    <g class="share-part share-rise"><g><circle cx="18" cy="5" r="3.25"/></g></g>
+    <g class="share-part share-fall"><g><circle cx="18" cy="19" r="3.25"/></g></g>
+  </g>
+</svg>
