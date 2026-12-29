@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_foggy" fill="#167CE8">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_foggy_cloud, svg.mi_foggy:hover .mi_foggy_cloud > g {
+        transform-origin: 12px 11.5px;
+        animation: mi_foggy_gather .8s ease-in-out;
+      }
+      .mi_foggy_high { --mi_foggy_wind: 1px; --mi_foggy_lag: 0s; --mi_foggy_end: 16.1px 17.2px }
+      .mi_foggy_low { --mi_foggy_wind: -1px; --mi_foggy_lag: .12s; --mi_foggy_end: 8.9px 20.7px }
+      .mi_foggy_row, svg.mi_foggy:hover .mi_foggy_row > g {
+        animation: mi_foggy_drift calc(.8s - var(--mi_foggy_lag)) ease-in-out var(--mi_foggy_lag) backwards;
+      }
+      .mi_foggy_wisp, svg.mi_foggy:hover .mi_foggy_wisp > g {
+        transform-origin: var(--mi_foggy_end);
+        animation: mi_foggy_spread calc(.8s - var(--mi_foggy_lag)) ease-in-out var(--mi_foggy_lag) backwards;
+      }
+      @keyframes mi_foggy_gather {
+        0% { transform: translateY(.35px) scale(.87,.9) }
+        21% { transform: translateY(.22px) scale(1.035,.87) }
+        43% { transform: translateY(-.08px) scale(.975,1.05) }
+        64% { transform: scale(1.016,.974) }
+        83% { transform: scale(.996,1.007) }
+        100% { transform: none }
+      }
+      @keyframes mi_foggy_drift {
+        0%, 13% { transform: translateX(calc(-2.2 * var(--mi_foggy_wind))) }
+        56% { transform: translateX(calc(1.65 * var(--mi_foggy_wind))) }
+        81% { transform: translateX(calc(-.32 * var(--mi_foggy_wind))) }
+        100% { transform: none }
+      }
+      @keyframes mi_foggy_spread {
+        0%, 20% { transform: scale(.53,.78) }
+        43% { transform: scale(.84,1.08) }
+        66% { transform: scale(1.09,.94) }
+        87% { transform: scale(.982,1.01) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <g class="mi_foggy_cloud" fill="#48B5FF">
+    <g>
+      <path d="M6.08 6.28C6.71 3.58 8.98 1.9 11.85 1.9C14.83 1.9 17.05 3.85 17.63 6.03C20.47 6.03 22.5 7.86 22.5 10.33C22.5 12.76 20.55 14.4 17.99 14.4C16.98 14.4 16.51 14.04 15.84 14.04C14.69 14.04 14.01 14.9 11.95 14.9C9.97 14.9 9.1 14.04 8.08 14.04C7.45 14.04 6.9 14.4 5.94 14.4C3.27 14.4 1.5 12.74 1.5 10.41C1.5 8.16 3.38 6.44 6.08 6.28Z"/>
+    </g>
+  </g>
+  <g class="mi_foggy_row mi_foggy_high">
+    <g>
+      <g class="mi_foggy_wisp">
+        <g><rect x="4.4" y="16.1" width="11.7" height="2.2" rx="1.1"/></g>
+      </g>
+      <circle cx="18.5" cy="17.2" r="1.1"/>
+    </g>
+  </g>
+  <g class="mi_foggy_row mi_foggy_low">
+    <g>
+      <circle cx="6.5" cy="20.7" r="1.1"/>
+      <g class="mi_foggy_wisp">
+        <g><rect x="8.9" y="19.6" width="9.7" height="2.2" rx="1.1"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
