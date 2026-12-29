@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_chart" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF602D" stroke-linecap="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_add_chart_frame {transform-origin:12px 19px;animation:mi_add_chart_recoil .8s ease-in-out}
+      .mi_add_chart_plus {transform-origin:18.5px 5.55px;animation:mi_add_chart_press .8s ease-in-out}
+      .mi_add_chart_bar {animation:mi_add_chart_rise .64s ease-in-out}
+      .mi_add_chart_left {transform-origin:7.6px 17.6px}
+      .mi_add_chart_center {transform-origin:12px 17.6px;animation-delay:.08s}
+      .mi_add_chart_right {transform-origin:16.4px 17.6px;animation-delay:.16s}
+      svg.mi_add_chart:hover .mi_add_chart_frame {animation-name:mi_add_chart_recoil,mi_add_chart_recoil_again}
+      svg.mi_add_chart:hover .mi_add_chart_plus {animation-name:mi_add_chart_press,mi_add_chart_press_again}
+      svg.mi_add_chart:hover .mi_add_chart_bar {animation-name:mi_add_chart_rise,mi_add_chart_rise_again}
+    }
+    @keyframes mi_add_chart_recoil {
+      0%,6%,100% {transform:none}
+      20% {transform:scale(1.04,.954)}
+      39% {transform:scale(.978,1.033)}
+      58% {transform:scale(1.016,.981)}
+      76% {transform:scale(.994,1.009)}
+    }
+    @keyframes mi_add_chart_recoil_again {
+      0%,6%,100% {transform:none}
+      20% {transform:scale(1.04,.954)}
+      39% {transform:scale(.978,1.033)}
+      58% {transform:scale(1.016,.981)}
+      76% {transform:scale(.994,1.009)}
+    }
+    @keyframes mi_add_chart_press {
+      0%,84%,100% {transform:none}
+      14% {transform:translateY(.48px) rotate(-13deg) scale(.84,.7)}
+      33% {transform:translateY(-.36px) rotate(8deg) scale(1.13,1.2)}
+      50% {transform:rotate(-4deg) scale(1,.91)}
+      66% {transform:rotate(2deg) scale(1.04)}
+    }
+    @keyframes mi_add_chart_press_again {
+      0%,84%,100% {transform:none}
+      14% {transform:translateY(.48px) rotate(-13deg) scale(.84,.7)}
+      33% {transform:translateY(-.36px) rotate(8deg) scale(1.13,1.2)}
+      50% {transform:rotate(-4deg) scale(1,.91)}
+      66% {transform:rotate(2deg) scale(1.04)}
+    }
+    @keyframes mi_add_chart_rise {
+      0%,100% {stroke-dashoffset:0;transform:none}
+      24% {stroke-dashoffset:99;transform:scale(1.12,.82)}
+      52% {stroke-dashoffset:0;transform:scale(.94,1.13)}
+      71% {transform:scale(1.06,.935)}
+      87% {transform:scale(.98,1.025)}
+    }
+    @keyframes mi_add_chart_rise_again {
+      0%,100% {stroke-dashoffset:0;transform:none}
+      24% {stroke-dashoffset:99;transform:scale(1.12,.82)}
+      52% {stroke-dashoffset:0;transform:scale(.94,1.13)}
+      71% {transform:scale(1.06,.935)}
+      87% {transform:scale(.98,1.025)}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" stroke="none"/>
+  <g class="mi_add_chart_frame" stroke-width="2.25">
+    <path d="M12.875 3.125H6.25a3.125 3.125 0 0 0-3.125 3.125v11.5a3.125 3.125 0 0 0 3.125 3.125h11.5a3.125 3.125 0 0 0 3.125-3.125v-6.625"/>
+  </g>
+  <g stroke-width="2.8" stroke-dasharray="102 120">
+    <g class="mi_add_chart_bar mi_add_chart_left">
+      <path pathLength="100" d="M7.6 16.2V11.55"/>
+    </g>
+    <g class="mi_add_chart_bar mi_add_chart_center">
+      <path pathLength="100" d="M12 16.2V8.4"/>
+    </g>
+    <g class="mi_add_chart_bar mi_add_chart_right">
+      <path pathLength="100" d="M16.4 16.2V14.25"/>
+    </g>
+  </g>
+  <g class="mi_add_chart_plus" stroke="#DE410C" stroke-width="2.2">
+    <path d="M16.3 5.55h4.4M18.5 3.35v4.4"/>
+  </g>
+</svg>
