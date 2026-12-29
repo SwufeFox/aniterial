@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_devices_fold" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_devices_fold .play, svg.mi_devices_fold:hover .play > g {
+      animation:var(--motion) .8s cubic-bezier(.42,0,.3,1);
+      transform-origin:var(--pivot);
+    }
+    svg.mi_devices_fold:hover .play { transform:none!important; opacity:1!important }
+    @keyframes mi_devices_fold_press {
+      0%,100% { transform:none }
+      13% { transform:scale(1.025,.954) }
+      36% { transform:scale(.974,1.026) }
+      62% { transform:scale(1.038,.955) }
+      79% { transform:scale(.989,1.014) }
+    }
+    @keyframes mi_devices_fold_turn {
+      0%,100% { transform:scaleX(1) skewY(0) }
+      9% { transform:scaleX(1.1) skewY(4deg) }
+      37% { transform:scaleX(-1.34) skewY(21deg) }
+      66% { transform:scaleX(1.27) skewY(9deg) }
+      81% { transform:scaleX(.843) skewY(-3deg) }
+      92% { transform:scaleX(1.044) skewY(1deg) }
+    }
+    @keyframes mi_devices_fold_trail {
+      0%,100% { opacity:1; transform:none }
+      30%,39% { opacity:0; transform:translateX(1.2px) scale(.55,.88) }
+      59% { opacity:1; transform:translateX(-.4px) scale(1.12,1.02) }
+      78% { transform:translateX(.18px) scale(.94,.99) }
+    }
+    @keyframes mi_devices_fold_corners {
+      0%,100% { opacity:1; transform:none }
+      24%,48% { opacity:0; transform:translateX(1.3px) scale(.5,.84) }
+      69% { opacity:1; transform:translateX(-.45px) scale(1.14,1.03) }
+      87% { transform:translateX(.14px) scale(.96,.99) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_devices_fold .play, svg.mi_devices_fold:hover .play > g { animation:none }
+    }
+  </style>
+  <g class="play" style="--motion:mi_devices_fold_trail;--pivot:3px 12.875px">
+    <g>
+      <rect x="1.75" y="3.5" width="2.5" height="2.5" rx=".85"/>
+      <rect x="1.75" y="7.56" width="2.5" height="2.5" rx=".85"/>
+      <rect x="1.75" y="11.625" width="2.5" height="2.5" rx=".85"/>
+      <rect x="1.75" y="15.69" width="2.5" height="2.5" rx=".85"/>
+      <rect x="1.75" y="19.75" width="2.5" height="2.5" rx=".85"/>
+    </g>
+  </g>
+  <g class="play" style="--motion:mi_devices_fold_corners;--pivot:7.125px 12.875px">
+    <g>
+      <rect x="5.875" y="3.5" width="2.5" height="2.5" rx=".85"/>
+      <rect x="5.875" y="19.75" width="2.5" height="2.5" rx=".85"/>
+    </g>
+  </g>
+  <g class="play" style="--motion:mi_devices_fold_press;--pivot:11px 12.875px">
+    <g>
+      <rect x="10.15" y="3.5" width="12.1" height="18.75" rx="3.15"/>
+      <rect x="12" y="5.6" width="8.15" height="14.55" rx="1.5" fill="#FFF"/>
+      <path fill="#5E38D8" d="M10 6.7C10 4.95 11.14 3.5 13.3 3.5Q12 4.28 12 6.5V19.25Q12 21.47 13.3 22.25C11.14 22.25 10 20.8 10 19.05Z"/>
+      <g class="play" style="--motion:mi_devices_fold_turn;--pivot:11px 12.875px">
+        <g>
+          <path fill="#784DEE" d="M11 6.02Q11 4 12.65 3.2L15.3 1.94C16.6 1.32 17.75 2.09 17.75 3.56V16.84Q17.75 18.59 16.12 19.37L13.2 20.76C11.88 21.39 11 20.73 11 19.28Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
