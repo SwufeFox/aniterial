@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_church" viewBox="0 0 24 24" width="128" height="128" fill="#0875EB">
+  <style>
+    @keyframes mi_church_build {
+      0% { transform:scale(.79,.36) }
+      10% { transform:scale(.94,.3) }
+      32% { transform:scale(1.04,1.07) }
+      46% { transform:scale(.99,.95) }
+      60%,100% { transform:scale(1) }
+    }
+    @keyframes mi_church_raise {
+      0% { transform:scale(.94,.57) }
+      14% { transform:scale(1.08,.5) }
+      43% { transform:scale(.96,1.08) }
+      59% { transform:scale(1.03,.96) }
+      73% { transform:scale(.99,1.012) }
+      86%,100% { transform:scale(1) }
+    }
+    @keyframes mi_church_spring {
+      0%,36% { transform:scale(.82,.18) }
+      45% { transform:scale(1.12,.32) }
+      60% { transform:scale(.94,1.13) }
+      73% { transform:scale(1.06,.91) }
+      86% { transform:scale(.98,1.035) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_church_light {
+      0%,52% { fill:#0875EB; transform:scale(.72) }
+      71% { fill:white; transform:scale(1.26) }
+      84% { transform:scale(.92) }
+      100% { fill:white; transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_church_wings, svg.mi_church:hover .mi_church_wings > g {
+        transform-origin:12px 22.5px;
+        animation:mi_church_build .8s ease-in-out;
+      }
+      .mi_church_nave, svg.mi_church:hover .mi_church_nave > g {
+        transform-origin:12px 22.5px;
+        animation:mi_church_raise .8s ease-in-out;
+      }
+      .mi_church_cross, svg.mi_church:hover .mi_church_cross > g {
+        transform-origin:12px 6.75px;
+        animation:mi_church_spring .8s ease-in-out;
+      }
+      .mi_church_window, svg.mi_church:hover .mi_church_window > g {
+        transform-origin:12px 12.5px;
+        animation:mi_church_light .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_church_wings">
+    <g>
+      <path d="M7.5 12 3.38 13.84C2.45 14.26 2 14.93 2 16v4.2c0 1.47.83 2.3 2.3 2.3h3.2Z"/>
+      <path d="M16.5 12 20.62 13.84C21.55 14.26 22 14.93 22 16v4.2c0 1.47-.83 2.3-2.3 2.3h-3.2Z"/>
+    </g>
+  </g>
+  <g class="mi_church_nave">
+    <g>
+      <g class="mi_church_cross">
+        <g>
+          <path d="M12 2.5v5.6M10 4.5h4" fill="none" stroke="#0875EB" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+      <path fill="#339CFF" d="M6 22.5V10.8c0-1 .46-1.66 1.36-2.11L11 6.87q1-.5 2 0l3.64 1.82C17.54 9.14 18 9.8 18 10.8v11.7Z"/>
+      <path fill="white" d="M10 22.5v-3a2 2 0 0 1 4 0v3Z"/>
+      <g class="mi_church_window" fill="white">
+        <g>
+          <circle cx="12" cy="12.5" r="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
