@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_library_books" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_library_books_land {
+      0%   { transform: translate(1px,-2.35px) rotate(6deg) scale(.72); animation-timing-function: ease-in }
+      23%  { transform: translate(-.25px,1.25px) rotate(-1deg) scale(1.055,.91) }
+      39%  { transform: translateY(-.25px) scale(.98,1.025) }
+      53%  { transform: translateY(.25px) scale(1.018,.98) }
+      65%  { transform: none }
+      81%  { transform: translateY(-.26px) scale(1.02) }
+      91%  { transform: translateY(.12px) scale(.992) }
+      100% { transform: none }
+    }
+    @keyframes mi_library_books_catch {
+      0%   { transform: translate(-.32px,.22px) scale(.82,.8) }
+      19%  { transform: scale(.97,1.03) }
+      28%  { transform: translate(-.28px,.45px) scale(1.04,.91) }
+      43%  { transform: translate(.12px,-.23px) scale(.98,1.04) }
+      58%  { transform: translateY(.14px) scale(1.02,.98) }
+      72%  { transform: none }
+      87%  { transform: translate(-.2px,.22px) }
+      100% { transform: none }
+    }
+    @keyframes mi_library_books_write {
+      0%   { transform: scaleX(0) }
+      58%  { transform: scaleX(1.08) }
+      81%  { transform: scaleX(.965) }
+      100% { transform: none }
+    }
+    .mi_library_books_back {
+      transform-origin: 2.9px 21.1px;
+      --mi_library_books_move: mi_library_books_catch .8s ease-in-out;
+    }
+    .mi_library_books_card {
+      transform-origin: 13.95px 10.05px;
+      --mi_library_books_move: mi_library_books_land .8s ease-in-out;
+    }
+    .mi_library_books_line {
+      transform-origin: 8.35px 10px;
+      --mi_library_books_move: mi_library_books_write .34s ease-in-out var(--mi_library_books_wait) backwards;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_library_books .mi_library_books_start,
+      svg.mi_library_books:hover .mi_library_books_replay {
+        animation: var(--mi_library_books_move);
+      }
+    }
+  </style>
+  <g class="mi_library_books_back mi_library_books_start">
+    <path class="mi_library_books_back mi_library_books_replay" d="M2.9 6.7V18.3c0 1.55 1.25 2.8 2.8 2.8h11.6" fill="none" stroke="#087BEB" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g class="mi_library_books_card mi_library_books_start">
+    <g class="mi_library_books_card mi_library_books_replay">
+      <rect x="5.6" y="1.7" width="16.7" height="16.7" rx="2.8" fill="#339CFF"/>
+      <g fill="#FFF">
+        <g class="mi_library_books_line mi_library_books_start" style="--mi_library_books_wait:.2s">
+          <rect class="mi_library_books_line mi_library_books_replay" x="8.35" y="5" width="11.2" height="2.1" rx="1.05"/>
+        </g>
+        <g class="mi_library_books_line mi_library_books_start" style="--mi_library_books_wait:.33s">
+          <rect class="mi_library_books_line mi_library_books_replay" x="8.35" y="9" width="11.2" height="2.1" rx="1.05"/>
+        </g>
+        <g class="mi_library_books_line mi_library_books_start" style="--mi_library_books_wait:.46s">
+          <rect class="mi_library_books_line mi_library_books_replay" x="8.35" y="13" width="6.9" height="2.1" rx="1.05"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
