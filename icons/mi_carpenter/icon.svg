@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_carpenter">
+  <style>
+    @keyframes mi_carpenter_saw {
+      0%,100% { transform: translateX(0) scale(1); }
+      12% { transform: translateX(1.32px) scale(1.018,.985); }
+      30% { transform: translateX(-1.82px) scale(.974,1.024); }
+      47% { transform: translateX(1.38px) scale(1.018,.985); }
+      64% { transform: translateX(-1.72px) scale(.978,1.02); }
+      79% { transform: translateX(.8px) scale(1.012,.99); }
+      90% { transform: translateX(-.24px) scale(.996,1.005); }
+    }
+    @keyframes mi_carpenter_bend {
+      0%,100% { transform: skewY(0deg) scaleX(1); }
+      8%,43% { transform: skewY(1.6deg) scaleX(.958); }
+      17%,52% { transform: skewY(.45deg) scaleX(1.012); }
+      24%,58% { transform: skewY(-2.6deg) scaleX(.981); }
+      35%,69% { transform: skewY(-.5deg) scaleX(1.005); }
+      76% { transform: skewY(1.15deg) scaleX(.98); }
+      84% { transform: skewY(-.65deg) scaleX(1.01); }
+      93% { transform: skewY(.28deg) scaleX(.997); }
+    }
+    .mi_carpenter_stroke, svg.mi_carpenter:hover .mi_carpenter_resaw {
+      transform-origin: 0 0;
+      animation: mi_carpenter_saw .8s ease-in-out;
+    }
+    .mi_carpenter_blade, svg.mi_carpenter:hover .mi_carpenter_rebend {
+      transform-origin: -2px 0;
+      animation: mi_carpenter_bend .8s ease-in-out;
+    }
+    svg.mi_carpenter:hover .mi_carpenter_stroke, svg.mi_carpenter:hover .mi_carpenter_blade {
+      animation-duration: 0s;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_carpenter g { animation: none !important; }
+    }
+  </style>
+  <g transform="translate(15.75 16.7) rotate(45)">
+    <g class="mi_carpenter_stroke">
+      <g class="mi_carpenter_resaw">
+        <g class="mi_carpenter_blade">
+          <g class="mi_carpenter_rebend">
+            <path fill="#FF602D" d="M-17.15-3.1Q-17.15-4.35-15.9-4.45L-.85-5.55V4.4L-16.08 1.96Q-17.15 1.79-17.15.68Z"/>
+          </g>
+        </g>
+        <g fill="#DB3C19">
+          <rect x="-3.25" y="-5.85" width="6.5" height="11.7" rx="2.05"/>
+          <rect x="-1.19" y="-3.69" width="2.38" height="7.38" rx=".64" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
