@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_lock_outline" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_lock_outline_arch { transform-origin: 12px 9.4px; --mi_lock_outline_motion: mi_lock_outline_click }
+    .mi_lock_outline_frame { transform-origin: 12px 22.275px; --mi_lock_outline_motion: mi_lock_outline_squash }
+    .mi_lock_outline_dot { transform-origin: 12px 15.45px; --mi_lock_outline_motion: mi_lock_outline_spring }
+    .mi_lock_outline_entry { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_lock_outline .mi_lock_outline_entry,
+      svg.mi_lock_outline:hover > g {
+        animation: var(--mi_lock_outline_motion) .8s cubic-bezier(.35,0,.3,1);
+      }
+      svg.mi_lock_outline:hover .mi_lock_outline_entry { transform: none !important }
+    }
+    @keyframes mi_lock_outline_click {
+      0%, 100% { transform: none }
+      20% { transform: translateY(-2px) scale(1.035,.84); animation-timing-function: cubic-bezier(.6,0,.9,.55) }
+      35% { transform: translateY(.07px) scale(.97,1.04) }
+      42% { transform: translateY(2.4px) scale(1.06,.82) }
+      56% { transform: translateY(-.87px) scale(.99,.99) }
+      69% { transform: translateY(.5px) scale(1.012,.96) }
+      82% { transform: translateY(-.13px) scale(.995,1.011) }
+    }
+    @keyframes mi_lock_outline_squash {
+      0%, 100% { transform: none }
+      20% { transform: translateY(.2px) scale(1.05,.94) }
+      35% { transform: translateY(.24px) scale(.989,1.01) }
+      42% { transform: translateY(.35px) scale(1.09,.86) }
+      56% { transform: translateY(-.43px) scale(.965,1.045) }
+      69% { transform: translateY(.11px) scale(1.025,.975) }
+      82% { transform: translateY(-.04px) scale(.994,1.007) }
+    }
+    @keyframes mi_lock_outline_spring {
+      0%, 100% { transform: none }
+      23% { transform: translateY(.53px) scale(1.04,.96) }
+      35% { transform: translateY(-.2px) scale(.94,1.08) }
+      46% { transform: translateY(2px) scale(1.19,.79) }
+      60% { transform: translateY(-1.7px) scale(.89,1.14) }
+      73% { transform: translateY(.73px) scale(1.07,.95) }
+      87% { transform: translateY(-.22px) scale(.98,1.025) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_lock_outline_arch">
+    <g class="mi_lock_outline_entry" fill="#0D61DF">
+      <path d="M7.55 8.7V7.2a4.45 4.45 0 0 1 8.9 0v1.5" stroke="#339CFF" stroke-width="2.2" fill="none"/>
+      <rect x="6.45" y="7.9" width="2.2" height="1.5" rx=".65"/>
+      <rect x="15.35" y="7.9" width="2.2" height="1.5" rx=".65"/>
+    </g>
+  </g>
+  <g class="mi_lock_outline_frame">
+    <g class="mi_lock_outline_entry">
+      <rect x="4.8" y="9.7" width="14.4" height="11.5" rx="2.25" fill="none" stroke="#339CFF" stroke-width="2.15"/>
+    </g>
+  </g>
+  <g class="mi_lock_outline_dot">
+    <g class="mi_lock_outline_entry">
+      <circle cx="12" cy="15.45" r="2.03" fill="#0D61DF"/>
+    </g>
+  </g>
+</svg>
