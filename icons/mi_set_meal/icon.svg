@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_set_meal" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_set_meal_serve {
+      0% {transform:translate(-1.45px,-.8px) rotate(-3deg) scale(.84,.83)}
+      27% {transform:translate(.15px,.32px) scale(1.035,.925)}
+      44% {transform:translateY(-.13px) scale(.988,1.035)}
+      59% {transform:scale(1.005,.99)}
+      73%,100% {transform:none}
+    }
+    @keyframes mi_set_meal_fish {
+      0% {transform:translate(1.2px,-.7px) rotate(5deg) scale(.68,.77)}
+      22% {transform:translate(.52px,-.72px) rotate(3deg) scale(.91,1.04)}
+      37% {transform:translate(-.4px,.34px) rotate(-2deg) scale(1.045,.84)}
+      51% {transform:translate(.2px,-.22px) rotate(2deg) scale(.97,1.055)}
+      66% {transform:translateX(-.17px) rotate(-1deg) scale(1.01,.98)}
+      82%,100% {transform:none}
+    }
+    @keyframes mi_set_meal_flick {
+      0%,19% {transform:rotate(12deg)}
+      34% {transform:rotate(-23deg) scale(.94,1)}
+      48% {transform:rotate(15deg)}
+      61% {transform:rotate(-26deg) scale(.95,1.03)}
+      72% {transform:rotate(10deg)}
+      83% {transform:rotate(-4deg)}
+      95%,100% {transform:none}
+    }
+    @keyframes mi_set_meal_upper {
+      0%,23% {transform:translate(-2.8px,-.05px) rotate(3deg) scaleX(.76)}
+      51% {transform:translate(.39px,.25px) rotate(-.7deg) scale(1.02,.9)}
+      65% {transform:translate(-.13px,-.15px) rotate(.6deg)}
+      79%,100% {transform:none}
+    }
+    @keyframes mi_set_meal_lower {
+      0%,40% {transform:translate(3px,.84px) rotate(3deg) scaleX(.75)}
+      68% {transform:translate(-.46px,-.17px) rotate(.7deg) scale(1.025,.9)}
+      82% {transform:translate(.15px,.12px) rotate(-.6deg)}
+      93% {transform:translateX(-.04px)}
+      100% {transform:none}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_set_meal .mi_set_meal_motion, svg.mi_set_meal:hover .mi_set_meal_motion > g {
+        transform-origin:var(--mi_set_meal_pivot);
+        animation:var(--mi_set_meal_action) .8s ease-in-out;
+      }
+      svg.mi_set_meal:hover .mi_set_meal_motion {animation-duration:0s}
+    }
+  </style>
+  <g class="mi_set_meal_motion" style="--mi_set_meal_action:mi_set_meal_serve;--mi_set_meal_pivot:12px 8.25px">
+    <g>
+      <rect x="1.5" y="2.5" width="21" height="11.5" rx="2.5" fill="#FF4769"/>
+      <g class="mi_set_meal_motion" fill="#FFF" style="--mi_set_meal_action:mi_set_meal_fish;--mi_set_meal_pivot:12px 8.25px">
+        <g>
+          <path d="M3.72 7.65C5.46 5.87 7.96 5 10.43 5C13.08 5 15.47 6.02 17.17 7.8Q17.59 8.25 17.17 8.7C15.47 10.48 13.08 11.5 10.43 11.5C7.96 11.5 5.46 10.63 3.72 8.85Q3.16 8.25 3.72 7.65Z"/>
+          <g class="mi_set_meal_motion" style="--mi_set_meal_action:mi_set_meal_flick;--mi_set_meal_pivot:16.88px 8.25px">
+            <g>
+              <path d="M16.57 7.82C17.26 6.67 18.36 5.93 19.55 5.68C20.08 5.57 20.5 5.94 20.5 6.43V10.07C20.5 10.56 20.08 10.93 19.55 10.82C18.36 10.57 17.26 9.83 16.57 8.68Q16.3 8.25 16.57 7.82Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="1.7">
+    <g class="mi_set_meal_motion" style="--mi_set_meal_action:mi_set_meal_upper;--mi_set_meal_pivot:12px 17.55px">
+      <g><path d="M3.4 18L20.6 17.1" stroke="#FF4769"/></g>
+    </g>
+    <g class="mi_set_meal_motion" style="--mi_set_meal_action:mi_set_meal_lower;--mi_set_meal_pivot:12px 21px">
+      <g><path d="M3.4 21H20.6" stroke="#DB2251"/></g>
+    </g>
+  </g>
+</svg>
