@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_compact_alt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_view_compact_alt_press {
+      0%,100% { transform:scale(1) }
+      24% { transform:scale(1.055,1.025) }
+      48% { transform:scale(.94,1.04) }
+      67% { transform:scale(1.036,.935) }
+      83% { transform:scale(.988,1.018) }
+    }
+    @keyframes mi_view_compact_alt_pack {
+      0%,100% { transform:translate(0,0) scale(1) }
+      22% { transform:translate(var(--out),-1.8px) scale(.94) }
+      44% { transform:translate(var(--in),-1.4px) scale(.88,1.07) }
+      58% { transform:translate(0,.28px) scale(1.05,.86) }
+      75% { transform:translate(0,-.34px) scale(.98,1.045) }
+      90% { transform:translate(0,.055px) scale(1.01,.99) }
+    }
+    @keyframes mi_view_compact_alt_follow {
+      0%,100% { transform:translate(0,0) scale(1) }
+      29% { transform:translate(var(--out),1.8px) scale(.94) }
+      51% { transform:translate(var(--in),1.4px) scale(.88,1.07) }
+      65% { transform:translate(0,-.28px) scale(1.05,.86) }
+      82% { transform:translate(0,.34px) scale(.98,1.045) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_view_compact_alt_part, .mi_view_compact_alt_part > g { transform-origin:var(--pivot) }
+      .mi_view_compact_alt_part, svg.mi_view_compact_alt:hover .mi_view_compact_alt_part > g {
+        animation:var(--move) .8s cubic-bezier(.34,0,.29,1)
+      }
+      svg.mi_view_compact_alt:hover .mi_view_compact_alt_part { animation-duration:0s }
+    }
+  </style>
+  <g class="mi_view_compact_alt_part" style="--pivot:12px 12px;--move:mi_view_compact_alt_press">
+    <g>
+      <path fill="#FF8700" d="M1.7 16h20.6v2a2.3 2.3 0 0 1-2.3 2.3H4A2.3 2.3 0 0 1 1.7 18Z"/>
+      <rect x="1.7" y="3.7" width="20.6" height="16" rx="2.3" fill="#FFC544"/>
+      <g fill="#fff" style="--move:mi_view_compact_alt_pack">
+        <g class="mi_view_compact_alt_part" style="--pivot:9.5px 9.25px;--out:-3.6px;--in:.24px">
+          <g><rect x="7.5" y="7.25" width="4" height="4" rx=".82"/></g>
+        </g>
+        <g class="mi_view_compact_alt_part" style="--pivot:14.5px 9.25px;--out:3.6px;--in:-.24px">
+          <g><rect x="12.5" y="7.25" width="4" height="4" rx=".82"/></g>
+        </g>
+      </g>
+      <g fill="#fff" style="--move:mi_view_compact_alt_follow">
+        <g class="mi_view_compact_alt_part" style="--pivot:9.5px 14.25px;--out:-3.6px;--in:.24px">
+          <g><rect x="7.5" y="12.25" width="4" height="4" rx=".82"/></g>
+        </g>
+        <g class="mi_view_compact_alt_part" style="--pivot:14.5px 14.25px;--out:3.6px;--in:-.24px">
+          <g><rect x="12.5" y="12.25" width="4" height="4" rx=".82"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

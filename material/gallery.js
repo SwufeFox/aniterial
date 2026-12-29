@@ -983,5 +983,6 @@ const gallery = {
   "mi_view_kanban": [2, "view_kanban"],
   "mi_view_sidebar": [2, "view_sidebar"],
   "mi_label_off": [2, "label_off"],
-  "mi_view_comfy_alt": [2, "view_comfy_alt"]
+  "mi_view_comfy_alt": [2, "view_comfy_alt"],
+  "mi_view_compact_alt": [2, "view_compact_alt"]
 }
