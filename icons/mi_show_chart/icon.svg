@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_show_chart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_show_chart_rise {
+      0%   {stroke-dashoffset:84; transform:scale(.94,.81)}
+      23%  {stroke-dashoffset:0; transform:scale(1.01,1.08)}
+      36%  {transform:scale(.99,.95)}
+      49%  {transform:scale(1,1)}
+      70%  {transform:scale(1.015,.96)}
+      85%  {transform:scale(1,1.015)}
+      100% {stroke-dashoffset:0; transform:scale(1,1)}
+    }
+    @keyframes mi_show_chart_dip {
+      0%,21% {stroke-dashoffset:104; transform:scale(1,.82)}
+      40%    {stroke-dashoffset:0; transform:scale(1,1.22)}
+      53%    {transform:scale(1,.91)}
+      64%    {transform:scale(1,1)}
+      76%    {transform:scale(1,1.08)}
+      89%    {transform:scale(1,.97)}
+      100%   {stroke-dashoffset:0; transform:scale(1,1)}
+    }
+    @keyframes mi_show_chart_peak {
+      0%,39% {stroke-dashoffset:104; transform:scale(.94,.72)}
+      65%    {stroke-dashoffset:0; transform:scale(1.04,1.19)}
+      78%    {transform:scale(.98,.92)}
+      90%    {transform:scale(1.01,1.035)}
+      100%   {stroke-dashoffset:0; transform:scale(1,1)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_show_chart_rise, svg.mi_show_chart:hover .mi_show_chart_rise > g {
+        transform-origin:9.5px 11.3px;
+        animation:mi_show_chart_rise .8s ease-in-out;
+      }
+      .mi_show_chart_dip, svg.mi_show_chart:hover .mi_show_chart_dip > g {
+        transform-origin:9.5px 11.3px;
+        animation:mi_show_chart_dip .8s ease-in-out;
+      }
+      .mi_show_chart_peak, svg.mi_show_chart:hover .mi_show_chart_peak > g {
+        transform-origin:13.6px 15.4px;
+        animation:mi_show_chart_peak .8s ease-in-out;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#22CA91" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="101 202">
+    <g class="mi_show_chart_dip">
+      <g>
+        <path stroke="#08A875" pathLength="100" d="M9.5 11.3 13.6 15.4"/>
+        <g class="mi_show_chart_peak">
+          <g>
+            <path pathLength="100" d="M13.6 15.4 21 6.2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="mi_show_chart_rise">
+      <g>
+        <path pathLength="100" d="M3 17.8 9.5 11.3"/>
+      </g>
+    </g>
+  </g>
+</svg>
