@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_stadium" fill="#339CFF">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_stadium_scene {
+        transform-origin: 12px 22px;
+        animation: mi_stadium_land .8s ease-in-out;
+      }
+      .mi_stadium_flag {
+        transform-origin: 0 0;
+        animation: mi_stadium_breeze .51s ease-in-out .09s;
+      }
+      .mi_stadium_middle { animation-delay: .19s }
+      .mi_stadium_right { animation-delay: .29s }
+      svg.mi_stadium:hover .mi_stadium_scene { animation-name: mi_stadium_land_again }
+      svg.mi_stadium:hover .mi_stadium_flag { animation-name: mi_stadium_breeze_again }
+    }
+    @keyframes mi_stadium_land {
+      0% { transform: translateY(-2.8px) scale(.93,.89); animation-timing-function: ease-in }
+      18% { transform: scale(.97,1.025) }
+      30% { transform: scale(1.078,.85) }
+      46% { transform: scale(.976,1.021) }
+      62% { transform: scale(1.014,.978) }
+      79% { transform: scale(.995,1.007) }
+      100% { transform: none }
+    }
+    @keyframes mi_stadium_land_again {
+      0% { transform: translateY(-2.8px) scale(.93,.89); animation-timing-function: ease-in }
+      18% { transform: scale(.97,1.025) }
+      30% { transform: scale(1.078,.85) }
+      46% { transform: scale(.976,1.021) }
+      62% { transform: scale(1.014,.978) }
+      79% { transform: scale(.995,1.007) }
+      100% { transform: none }
+    }
+    @keyframes mi_stadium_breeze {
+      0%,100% { transform: none }
+      13% { transform: translateY(.23px) skewY(16deg) scale(.79,1.03) }
+      33% { transform: translateY(-.36px) skewY(-19deg) scale(1.16,.88) }
+      54% { transform: translateY(.15px) skewY(12deg) scale(.92,1.02) }
+      73% { transform: skewY(-7deg) scale(1.06,.97) }
+      89% { transform: skewY(3deg) }
+    }
+    @keyframes mi_stadium_breeze_again {
+      0%,100% { transform: none }
+      13% { transform: translateY(.23px) skewY(16deg) scale(.79,1.03) }
+      33% { transform: translateY(-.36px) skewY(-19deg) scale(1.16,.88) }
+      54% { transform: translateY(.15px) skewY(12deg) scale(.92,1.02) }
+      73% { transform: skewY(-7deg) scale(1.06,.97) }
+      89% { transform: skewY(3deg) }
+    }
+  </style>
+  <defs>
+    <path id="mi_stadium_pennant" d="M0-1.16C0-1.55.38-1.78.74-1.6L3.12-.44C3.5-.25 3.5.25 3.12.44L.74 1.6C.38 1.78 0 1.55 0 1.16Z"/>
+  </defs>
+  <g class="mi_stadium_scene">
+    <g>
+      <path d="M1.8 10H22.2V18.65C22.2 20.48 19.48 21.65 15.05 22L14.8 21.5H9.2L8.95 22C4.52 21.65 1.8 20.48 1.8 18.65Z"/>
+      <ellipse cx="12" cy="10" rx="10.2" ry="3.05" fill="#0875EB"/>
+      <ellipse cx="12" cy="10" rx="7.65" ry="1.36" fill="white"/>
+      <path fill="white" d="M8.95 22V18.25Q8.95 16.7 10.5 16.7H13.5Q15.05 16.7 15.05 18.25V22Z"/>
+    </g>
+    <g transform="translate(3 4.35)">
+      <g class="mi_stadium_flag"><use href="#mi_stadium_pennant"/></g>
+    </g>
+    <g transform="translate(10.4 3.3)">
+      <g class="mi_stadium_flag mi_stadium_middle"><use href="#mi_stadium_pennant"/></g>
+    </g>
+    <g transform="translate(17.8 4.35)">
+      <g class="mi_stadium_flag mi_stadium_right"><use href="#mi_stadium_pennant"/></g>
+    </g>
+  </g>
+</svg>
