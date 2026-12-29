@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_bluetooth_drive">
+  <style>
+    @keyframes mi_bluetooth_drive_arrive {
+      0% { transform: translate(-2.6px,-2.7px) scale(.71) }
+      37% { transform: translate(.24px,.32px) scale(1.026) }
+      57% { transform: translate(-.12px,-.12px) scale(.989) }
+      76%,100% { transform: none }
+    }
+    @keyframes mi_bluetooth_drive_brake {
+      0% { transform: rotate(-3deg) }
+      28% { transform: translateY(-.32px) rotate(1deg) scale(.99,1.035) }
+      43% { transform: translateY(.74px) scale(1.027,.9) }
+      61% { transform: translateY(-.38px) scale(.985,1.032) }
+      73% { transform: translateY(.17px) scale(1.01,.98) }
+      87%,100% { transform: none }
+    }
+    @keyframes mi_bluetooth_drive_pair {
+      0%,28% { opacity: 0; transform: translate(-1.6px,2.7px) rotate(-24deg) scale(.28) }
+      43% { opacity: 1 }
+      50% { transform: translateY(-.13px) rotate(5deg) scale(1.09,1.065) }
+      65% { transform: translateY(.14px) rotate(-3deg) scale(.94,.89) }
+      83% { transform: rotate(1deg) scale(1.018,1.03) }
+      100% { opacity: 1; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_bluetooth_drive .drive, svg.mi_bluetooth_drive:hover .drive-replay {
+        transform-origin: 11.5px 16px;
+        animation: mi_bluetooth_drive_arrive .8s ease-in-out;
+      }
+      svg.mi_bluetooth_drive .body, svg.mi_bluetooth_drive:hover .body-replay {
+        transform-origin: 11.5px 19.8px;
+        animation: mi_bluetooth_drive_brake .8s ease-in-out;
+      }
+      svg.mi_bluetooth_drive .rune, svg.mi_bluetooth_drive:hover .rune-replay {
+        transform-origin: 18.45px 6.6px;
+        animation: mi_bluetooth_drive_pair .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="drive-replay">
+    <g class="drive">
+      <path fill="#1166EA" d="M4.05 18.8h3.8v1.65a1.9 1.9 0 0 1-3.8 0ZM15.15 18.8h3.8v1.65a1.9 1.9 0 0 1-3.8 0Z"/>
+      <g class="body-replay">
+        <g class="body">
+          <path fill="#339CFF" fill-rule="evenodd" d="
+            M3.05 12.65 4.87 7.5Q5.7 5.16 8.22 5.16H12.6
+            a1.14 1.14 0 0 1 0 2.28H8.4Q7.33 7.44 6.99 8.4L5.83 11.7
+            Q5.67 12.14 6.16 12.14H14.72C16.1 12.14 16.2 13.14 18.14 13.14H18.62
+            C20.35 13.14 21.38 14.4 21.38 16.04V16.98Q21.38 19.85 18.5 19.85H4.52
+            Q1.62 19.85 1.62 16.98V15.43Q1.62 13.59 3.05 12.65Z
+            M7.55 16a1.6 1.6 0 1 0-3.2 0 1.6 1.6 0 1 0 3.2 0Z
+            M18.65 16a1.6 1.6 0 1 0-3.2 0 1.6 1.6 0 1 0 3.2 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="rune-replay">
+    <g class="rune">
+      <path fill="none" stroke="#1166EA" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round" d="M15.38 4.3 21.8 8.9 18.45 11.2V2L21.8 4.3 15.38 8.9"/>
+    </g>
+  </g>
+</svg>
