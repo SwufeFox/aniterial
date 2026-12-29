@@ -1519,5 +1519,6 @@ const gallery = {
   "mi_attach_money": [7, "attach_money"],
   "mi_currency_bitcoin": [7, "currency_bitcoin"],
   "mi_currency_exchange": [7, "currency_exchange"],
-  "mi_currency_franc": [7, "currency_franc"]
+  "mi_currency_franc": [7, "currency_franc"],
+  "mi_currency_lira": [7, "currency_lira"]
 }
