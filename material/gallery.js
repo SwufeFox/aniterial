@@ -648,5 +648,6 @@ const gallery = {
   "mi_watch_off": [4, "watch_off"],
   "mi_keyboard": [4, "keyboard"],
   "mi_keyboard_alt": [4, "keyboard_alt"],
-  "mi_keyboard_backspace": [1, "keyboard_backspace"]
+  "mi_keyboard_backspace": [1, "keyboard_backspace"],
+  "mi_keyboard_tab": [1, "keyboard_tab"]
 }

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_tab" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    svg.mi_keyboard_tab .shaft {
+      --draw: translateX(-2.15px) scale(.9,1.1);
+      --hit: translateX(1.6px) scale(1.1,.88);
+      --press: translateX(2.25px) scale(.78,1.22);
+      --kick: translateX(-.7px) scale(.99,.91);
+      --return: translateX(.4px) scale(.955,1.06);
+      --settle: translateX(-.14px) scale(1.01,.98);
+    }
+    svg.mi_keyboard_tab .head {
+      --draw: translateX(-2.15px) scale(.86,1.12);
+      --hit: translateX(1.6px) scale(1.07,.91);
+      --press: translateX(2.25px) scale(.8,1.16);
+      --kick: translateX(-.7px) scale(1.08,.93);
+      --return: translateX(.4px) scale(.96,1.045);
+      --settle: translateX(-.14px) scale(1.02,.985);
+    }
+    svg.mi_keyboard_tab .stop {
+      transform-origin: 21px 12px;
+      --draw: none;
+      --hit: none;
+      --press: translateX(.55px) rotate(4deg) scale(.9,1.11);
+      --kick: translateX(-.4px) rotate(-7deg) scale(1.12,.92);
+      --return: translateX(.18px) rotate(4deg) scale(.96,1.045);
+      --settle: translateX(-.09px) rotate(-1.8deg) scale(1.02,.98);
+    }
+    svg.mi_keyboard_tab .arrow { transform-origin: 17.9px 12px }
+    @keyframes mi_keyboard_tab_load {
+      0%,100% { transform: none }
+      18% { transform: var(--draw); animation-timing-function: cubic-bezier(.55,0,.9,.7) }
+      35% { transform: var(--hit); animation-timing-function: ease-out }
+      45% { transform: var(--press) }
+      61% { transform: var(--kick) }
+      76% { transform: var(--return) }
+      88% { transform: var(--settle) }
+    }
+    @keyframes mi_keyboard_tab_replay {
+      0%,100% { transform: none }
+      18% { transform: var(--draw); animation-timing-function: cubic-bezier(.55,0,.9,.7) }
+      35% { transform: var(--hit); animation-timing-function: ease-out }
+      45% { transform: var(--press) }
+      61% { transform: var(--kick) }
+      76% { transform: var(--return) }
+      88% { transform: var(--settle) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_keyboard_tab > g { animation: mi_keyboard_tab_load .8s ease-in-out }
+      svg.mi_keyboard_tab:hover > g { animation-name: mi_keyboard_tab_load, mi_keyboard_tab_replay }
+    }
+  </style>
+  <g class="arrow shaft">
+    <path d="M3.1 12H15.6" stroke="#339CFF" stroke-width="3.1"/>
+  </g>
+  <g class="arrow head">
+    <path d="M11.55 7.2 16.35 12 11.55 16.8" stroke="#339CFF" stroke-width="3.1"/>
+  </g>
+  <g class="stop">
+    <path d="M21 6.8V17.2" stroke="#155CD6" stroke-width="3"/>
+  </g>
+</svg>
