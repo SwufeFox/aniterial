@@ -1212,5 +1212,6 @@ const gallery = {
   "mi_video_camera_back": [4, "video_camera_back"],
   "mi_video_camera_front": [4, "video_camera_front"],
   "mi_no_photography": [4, "no_photography"],
-  "mi_nest_cam_wired_stand": [4, "nest_cam_wired_stand"]
+  "mi_nest_cam_wired_stand": [4, "nest_cam_wired_stand"],
+  "mi_motion_photos_auto": [4, "motion_photos_auto"]
 }
