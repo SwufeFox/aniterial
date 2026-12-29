@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_data_thresholding" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_data_thresholding-tile {
+      0%, 100% { transform: none }
+      12% { transform: translateY(.55px) scale(1.055,.91) }
+      31% { transform: translateY(-.16px) scale(.96,1.046) }
+      48% { transform: scale(1.027,.968) }
+      69% { transform: scale(.987,1.015) }
+      85% { transform: scale(1.005,.995) }
+    }
+    @keyframes mi_data_thresholding-climb {
+      0%, 8% { stroke-dashoffset: 1.08; transform: scale(.94,.77) }
+      32% { stroke-dashoffset: .62; transform: scale(1,.93) }
+      44% { stroke-dashoffset: .4; transform: scale(1,.9) }
+      62% { stroke-dashoffset: 0; transform: scale(1.026,1.075) }
+      76% { transform: scale(.983,.958) }
+      89% { transform: scale(1.006,1.015) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_data_thresholding-wave {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.22px) scaleY(.87) }
+      41% { transform: translate(.38px,-.78px) scaleY(1.12) }
+      65% { transform: translate(-.12px,.28px) scaleY(.94) }
+      84% { transform: translateY(-.12px) scaleY(1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_data_thresholding .tile, svg.mi_data_thresholding:hover .tile > g {
+        transform-origin: 12px 12px;
+        animation: mi_data_thresholding-tile .8s ease-in-out;
+      }
+      svg.mi_data_thresholding .chart, svg.mi_data_thresholding:hover .chart > path {
+        transform-origin: 5.2px 12.7px;
+        animation: mi_data_thresholding-climb .8s cubic-bezier(.4,.15,.46,1);
+      }
+      svg.mi_data_thresholding .hatch, svg.mi_data_thresholding:hover .hatch > path {
+        transform-origin: 12px 17.75px;
+        animation: mi_data_thresholding-wave .4s ease-in-out var(--beat);
+      }
+    }
+  </style>
+  <g class="tile">
+    <g fill="#fff">
+      <rect x="2" y="2" width="20" height="20" rx="3.4" fill="#339CFF"/>
+      <g class="chart" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" stroke-dasharray="1.1 1.1" d="M5.2 12.7 10.6 7.8 13.9 10.1 18.8 5.4"/>
+      </g>
+      <g class="hatch" style="--beat:.16s"><path d="M4 16H6.5L4 18.5Z"/></g>
+      <g class="hatch" style="--beat:.22s"><path d="M5 19.5 8.5 16H10.75L7.25 19.5Z"/></g>
+      <g class="hatch" style="--beat:.28s"><path d="M9.1 19.5 12.6 16H14.9L11.4 19.5Z"/></g>
+      <g class="hatch" style="--beat:.34s"><path d="M13.25 19.5 16.75 16H19L15.5 19.5Z"/></g>
+      <g class="hatch" style="--beat:.40s"><path d="M17.5 19.5 20 17V19.5Z"/></g>
+    </g>
+  </g>
+</svg>
