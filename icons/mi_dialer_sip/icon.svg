@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dialer_sip" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_dialer_sip_answer {
+      0%,100% { transform:none }
+      13% { transform:translateY(.42px) rotate(3deg) scale(1.02,.95) }
+      36% { transform:translateY(-2.1px) rotate(-11deg) scale(.93,.97) }
+      57% { transform:translateY(.3px) rotate(3.5deg) scale(1.02,.96) }
+      76% { transform:translateY(-.42px) rotate(-2.4deg) }
+      90% { transform:rotate(.7deg) }
+    }
+    @keyframes mi_dialer_sip_reply {
+      0%,100% { transform:none }
+      12% { transform:translateY(.36px) rotate(2deg) scale(1.025,.94) }
+      34% { transform:translateY(-2.25px) rotate(-12deg) scale(.91,.97) }
+      55% { transform:translateY(.35px) rotate(4deg) scale(1.02,.955) }
+      75% { transform:translateY(-.5px) rotate(-2.6deg) }
+      90% { transform:rotate(.8deg) }
+    }
+    @keyframes mi_dialer_sip_pulse {
+      0%,100% { transform:none }
+      17% { transform:translateY(.43px) scale(1.07,.84) }
+      42% { transform:translateY(-.82px) scale(1.06,1.14) }
+      65% { transform:translateY(.23px) scale(1.04,.92) }
+      83% { transform:translateY(-.13px) scale(1,1.04) }
+    }
+    @keyframes mi_dialer_sip_echo {
+      0%,100% { transform:none }
+      16% { transform:translateY(.38px) scale(1.08,.85) }
+      40% { transform:translateY(-.86px) scale(1.07,1.12) }
+      64% { transform:translateY(.26px) scale(1.04,.91) }
+      83% { transform:translateY(-.14px) scale(1,1.04) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_dialer_sip .receiver { transform-origin:12px 12px; animation:mi_dialer_sip_answer .8s ease-in-out }
+      svg.mi_dialer_sip .glyph { animation:mi_dialer_sip_pulse .56s ease-in-out var(--lag) }
+      svg.mi_dialer_sip:hover .receiver { animation-name:mi_dialer_sip_reply }
+      svg.mi_dialer_sip:hover .glyph { animation-name:mi_dialer_sip_echo }
+    }
+  </style>
+  <g class="receiver" fill="#086EEB">
+    <path fill="#339CFF" d="M1.6 4.3C1.49 2.81 2.66 1.6 4.12 1.6H5.5C6.7 1.6 7.69 2.48 7.84 3.68L8.08 5.55C8.17 6.28 7.93 6.96 7.41 7.48L5.73 9.16C5.34 9.55 5.43 10.08 5.69 10.63C7.36 14.02 9.98 16.64 13.37 18.31C13.92 18.57 14.45 18.66 14.84 18.27L16.52 16.59C17.04 16.07 17.72 15.83 18.45 15.92L20.32 16.16C21.52 16.31 22.4 17.3 22.4 18.5V19.88C22.4 21.34 21.19 22.51 19.7 22.4C10.02 21.7 2.3 13.98 1.6 4.3Z"/>
+    <path d="M8.08 5.55L8.19 6.43C8.28 7.15 8.03 7.86 7.52 8.37L5.8 10.09Q5.28 10.61 4.76 10.09L4.47 9.8Q3.95 9.28 4.47 8.76L7.49 5.74Q8.02 5.21 8.08 5.55Z"/>
+    <path d="M18.45 15.92L17.57 15.81C16.85 15.72 16.14 15.97 15.63 16.48L13.91 18.2Q13.39 18.72 13.91 19.24L14.2 19.53Q14.72 20.05 15.24 19.53L18.26 16.51Q18.79 15.98 18.45 15.92Z"/>
+  </g>
+  <g fill="none" stroke="#086EEB" stroke-width="1.36" stroke-linecap="round" stroke-linejoin="round">
+    <g class="glyph" style="--lag:.08s;transform-origin:13px 5.05px">
+      <path d="M14.35 2.68H11.65V5.05H14.35V7.42H11.65"/>
+    </g>
+    <g class="glyph" style="--lag:.16s;transform-origin:16.75px 5.05px">
+      <path d="M16.75 2.68V7.42"/>
+    </g>
+    <g class="glyph" style="--lag:.24s;transform-origin:20.47px 5.05px">
+      <path d="M19.08 7.42V2.68H21.86V5.36H19.08"/>
+    </g>
+  </g>
+</svg>
