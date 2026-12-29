@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_power_input" width="128" height="128" viewBox="0 0 24 24">
+  <title>Power input</title>
+  <style>
+    @keyframes mi_power_input_charge {
+      0%,100% { transform:none; fill:#FFBF2F }
+      12% { transform:translateY(.3px) scale(.53,1.19); fill:#FF9000 }
+      28% { transform:translateY(-.6px) scale(1.02,.86); fill:#FFBF2F }
+      42% { transform:translateY(.2px) scale(.96,1.09) }
+      56% { transform:translateY(-.25px) scale(1.015,.97) }
+      75% { transform:scale(.99,1.02) }
+    }
+    @keyframes mi_power_input_pulse {
+      0%,100% { transform:none; fill:#FF9000 }
+      16% { transform:translateY(.52px) scale(1.1,.74); fill:#FF9000 }
+      39% { transform:translateY(-1.08px) scale(.89,1.26); fill:#FFBF2F }
+      62% { transform:translateY(.42px) scale(1.085,.86); fill:#FF9000 }
+      82% { transform:translateY(-.15px) scale(.98,1.06) }
+    }
+    svg.mi_power_input .rail { transform-origin:1.5px 9.75px; --motion:mi_power_input_charge .8s }
+    svg.mi_power_input .dash { --motion:mi_power_input_pulse .44s var(--delay) }
+    svg.mi_power_input rect { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_power_input g, svg.mi_power_input:hover rect {
+        animation:var(--motion) cubic-bezier(.35,0,.25,1);
+      }
+    }
+  </style>
+  <g class="rail" fill="#FFBF2F">
+    <rect x="1.5" y="8" width="21" height="3.5" rx="1.75"/>
+  </g>
+  <g class="dash" fill="#FF9000" style="transform-origin:4.5px 14.625px; --delay:.12s">
+    <rect x="1.5" y="13.25" width="6" height="2.75" rx="1.375"/>
+  </g>
+  <g class="dash" fill="#FF9000" style="transform-origin:12px 14.625px; --delay:.24s">
+    <rect x="9" y="13.25" width="6" height="2.75" rx="1.375"/>
+  </g>
+  <g class="dash" fill="#FF9000" style="transform-origin:19.5px 14.625px; --delay:.36s">
+    <rect x="16.5" y="13.25" width="6" height="2.75" rx="1.375"/>
+  </g>
+</svg>
