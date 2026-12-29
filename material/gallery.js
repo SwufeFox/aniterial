@@ -623,5 +623,6 @@ const gallery = {
   "mi_screen_lock_portrait": [4, "screen_lock_portrait"],
   "mi_screen_lock_rotation": [4, "screen_lock_rotation"],
   "mi_dock": [4, "dock"],
-  "mi_ad_units": [4, "ad_units"]
+  "mi_ad_units": [4, "ad_units"],
+  "mi_security_update": [6, "security_update", "system_security_update"]
 }

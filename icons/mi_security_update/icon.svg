@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_security_update">
+  <style>
+    svg.mi_security_update g { transform-origin: 12px 12px }
+    svg.mi_security_update .phone { --motion: mi_security_update_phone }
+    svg.mi_security_update .pane { --motion: mi_security_update_pane }
+    svg.mi_security_update .arrow { --motion: mi_security_update_arrow }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_security_update .play, svg.mi_security_update:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.3,0,.28,1) both;
+      }
+      svg.mi_security_update:hover .play { transform: none !important }
+    }
+    @keyframes mi_security_update_arrow {
+      0%,100% { transform: none }
+      18% { transform: translateY(-1.85px) scale(1.06,.89); animation-timing-function: cubic-bezier(.55,0,.85,.45) }
+      36% { transform: translateY(1.35px) scale(.91,1.15) }
+      44% { transform: translateY(2.45px) scale(1.17,.74) }
+      61% { transform: translateY(-1px) scale(.94,1.09) }
+      76% { transform: translateY(.45px) scale(1.05,.95) }
+      89% { transform: translateY(-.14px) scale(.99,1.02) }
+    }
+    @keyframes mi_security_update_pane {
+      0%,100% { transform: none }
+      23% { transform: translateY(-.28px) scale(.985,1.04) }
+      39% { transform: translateY(.25px) scale(1,1.05) }
+      49% { transform: translateY(.65px) scale(1.09,.91) }
+      65% { transform: translateY(-.34px) scale(.97,1.06) }
+      80% { transform: translateY(.14px) scale(1.02,.98) }
+    }
+    @keyframes mi_security_update_phone {
+      0%,35%,100% { transform: none }
+      51% { transform: translateY(.74px) scale(1.07,.92) }
+      66% { transform: translateY(-.44px) scale(.965,1.04) }
+      81% { transform: translateY(.18px) scale(1.02,.98) }
+      92% { transform: translateY(-.06px) scale(.995,1.005) }
+    }
+  </style>
+  <g class="phone play">
+    <g class="replay">
+      <rect x="5" y="1.75" width="14" height="20.5" rx="4" fill="#977AFF"/>
+      <g class="pane play">
+        <g class="replay">
+          <rect x="7" y="5.65" width="10" height="12.7" rx="1.4" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="arrow play">
+        <g class="replay">
+          <path fill="#7134EB" d="M10.8 12V9.2a1.2 1.2 0 0 1 2.4 0V12h1.47c.53 0 .8.62.44 1.01l-2.67 2.83a.61.61 0 0 1-.88 0l-2.67-2.83c-.36-.39-.09-1.01.44-1.01Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
