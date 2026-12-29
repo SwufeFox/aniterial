@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sensor_window" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_sensor_window_frame,svg.mi_sensor_window:hover .mi_sensor_window_frame_replay {
+      transform-origin:12px 12px;
+      animation:mi_sensor_window_spring .8s ease-in-out;
+    }
+    .mi_sensor_window_upper,svg.mi_sensor_window:hover .mi_sensor_window_upper_replay {
+      transform-origin:12px 4.65px;
+      animation:mi_sensor_window_drop .8s ease-in-out;
+    }
+    .mi_sensor_window_lower,svg.mi_sensor_window:hover .mi_sensor_window_lower_replay {
+      transform-origin:12px 19.35px;
+      animation:mi_sensor_window_lift .8s ease-in-out;
+    }
+    .mi_sensor_window_tab,svg.mi_sensor_window:hover .mi_sensor_window_tab_replay {
+      transform-origin:12px 11.3px;
+      animation:mi_sensor_window_unlock .8s ease-in-out;
+    }
+    svg.mi_sensor_window:hover :is(.mi_sensor_window_frame,.mi_sensor_window_upper,.mi_sensor_window_lower,.mi_sensor_window_tab) {
+      transform:none!important;
+    }
+    @keyframes mi_sensor_window_spring {
+      0%,100% {transform:scale(1)}
+      13% {transform:scale(1.035,.957)}
+      37% {transform:scale(.973,1.035)}
+      56% {transform:scale(1.008,.99)}
+      78% {transform:scale(1.024,.974)}
+      89% {transform:scale(.991,1.011)}
+    }
+    @keyframes mi_sensor_window_drop {
+      0%,22%,100% {transform:translateY(0)}
+      46% {transform:translateY(1.65px)}
+      59% {transform:translateY(1.32px)}
+      76% {transform:translateY(-.17px)}
+      87% {transform:translateY(.08px)}
+    }
+    @keyframes mi_sensor_window_lift {
+      0%,15%,100% {transform:translateY(0)}
+      39% {transform:translateY(-2.25px)}
+      53% {transform:translateY(-1.93px)}
+      79% {transform:translateY(.2px)}
+      89% {transform:translateY(-.11px)}
+    }
+    @keyframes mi_sensor_window_unlock {
+      0%,100% {transform:scale(1)}
+      8% {transform:scale(.94,1.19)}
+      17% {transform:scale(1.12,.12)}
+      26%,70% {transform:scale(1.05,.32)}
+      86% {transform:scale(.92,1.32)}
+      94% {transform:scale(1.04,.91)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_sensor_window g {animation:none!important}
+    }
+  </style>
+  <g class="mi_sensor_window_frame">
+    <g class="mi_sensor_window_frame_replay">
+      <rect x="3.6" y="1.75" width="16.8" height="20.5" rx="3.6" fill="#977AFF"/>
+      <rect x="5.5" y="3.65" width="13" height="16.7" rx="1.95" fill="#fff"/>
+      <g class="mi_sensor_window_upper">
+        <g class="mi_sensor_window_upper_replay">
+          <rect x="6.5" y="4.65" width="11" height="6.65" rx="1.25" fill="#7045E8"/>
+        </g>
+      </g>
+      <g class="mi_sensor_window_lower">
+        <g class="mi_sensor_window_lower_replay">
+          <rect x="5.9" y="11.3" width="12.2" height="2.9" rx=".3" fill="#fff"/>
+          <g class="mi_sensor_window_tab">
+            <g class="mi_sensor_window_tab_replay">
+              <path fill="#fff" d="M10.2 11.6v-1.15a.75.75 0 0 1 .75-.75h2.1a.75.75 0 0 1 .75.75v1.15Z"/>
+            </g>
+          </g>
+          <rect x="6.5" y="12.7" width="11" height="6.65" rx="1.25" fill="#7045E8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
