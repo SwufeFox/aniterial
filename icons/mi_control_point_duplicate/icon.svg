@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_control_point_duplicate" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FFC544" stroke-linecap="round" stroke-width="2.2">
+  <style>
+    .mi_control_point_duplicate_arc { --mi_control_point_duplicate_motion: mi_control_point_duplicate_split; --mi_control_point_duplicate_x: 2.75px }
+    .mi_control_point_duplicate_ring { --mi_control_point_duplicate_motion: mi_control_point_duplicate_push }
+    .mi_control_point_duplicate_bar { --mi_control_point_duplicate_motion: mi_control_point_duplicate_stretch }
+    .mi_control_point_duplicate_stem { --mi_control_point_duplicate_motion: mi_control_point_duplicate_pop }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_control_point_duplicate > g,
+      svg.mi_control_point_duplicate:hover > g > g {
+        transform-origin: var(--mi_control_point_duplicate_x, 14.25px) 12px;
+        animation: var(--mi_control_point_duplicate_motion) .8s cubic-bezier(.32,0,.27,1);
+      }
+      svg.mi_control_point_duplicate:hover > g { animation-duration: 0s }
+    }
+    @keyframes mi_control_point_duplicate_split {
+      0%, 16% { transform: translateX(3.2px) scale(.82,.8); opacity: 0 }
+      34% { transform: translateX(1.25px) scale(1.06,.92); opacity: 1 }
+      53% { transform: translateX(-.75px) scale(.88,1.06) }
+      72% { transform: translateX(.25px) scale(1.05,.97) }
+      87% { transform: translateX(-.08px) scale(.99,1.01) }
+      100% { transform: none }
+    }
+    @keyframes mi_control_point_duplicate_push {
+      0% { transform: translateX(-2.25px) scale(.95) }
+      16% { transform: translateX(-2.5px) scale(.82,.95) }
+      44% { transform: translateX(.28px) scale(1.07,.925) }
+      65% { transform: translateX(-.14px) scale(.96,1.04) }
+      84% { transform: translateX(.05px) scale(1.012,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_control_point_duplicate_stretch {
+      0% { transform: translateX(-2.25px) scaleX(.86) }
+      18% { transform: translateX(-2.5px) scale(.64,1.05) }
+      46% { transform: translateX(.24px) scale(1.17,.96) }
+      67% { transform: translateX(-.1px) scaleX(.91) }
+      86% { transform: scaleX(1.025) }
+      100% { transform: none }
+    }
+    @keyframes mi_control_point_duplicate_pop {
+      0% { transform: translateX(-2.25px) scaleY(.84) }
+      18% { transform: translateX(-2.5px) scaleY(.98) }
+      42% { transform: translateX(.15px) scaleY(.48) }
+      59% { transform: translateX(.05px) scaleY(1.18) }
+      78% { transform: scaleY(.92) }
+      91% { transform: scaleY(1.025) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_control_point_duplicate_arc">
+    <g><path d="M5.95 5.6C3.9 7.03 2.75 9.42 2.75 12S3.9 16.97 5.95 18.4"/></g>
+  </g>
+  <g class="mi_control_point_duplicate_ring">
+    <g><circle cx="14.25" cy="12" r="7"/></g>
+  </g>
+  <g class="mi_control_point_duplicate_bar" stroke="#E1AB44">
+    <g><path d="M11.35 12h5.8"/></g>
+  </g>
+  <g class="mi_control_point_duplicate_stem" stroke="#E1AB44">
+    <g><path d="M14.25 9.1v5.8"/></g>
+  </g>
+</svg>

@@ -1358,5 +1358,6 @@ const gallery = {
   "mi_highlight": [4, "highlight"],
   "mi_highlight_alt": [4, "highlight_alt"],
   "mi_tune": [4, "tune"],
-  "mi_control_point": [4, "control_point"]
+  "mi_control_point": [4, "control_point"],
+  "mi_control_point_duplicate": [4, "control_point_duplicate"]
 }
