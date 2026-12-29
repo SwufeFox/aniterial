@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wind_power" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    @keyframes mi_wind_power_spin {
+      0% { transform: rotate(0) }
+      15% { transform: rotate(-6deg) scale(.88,.83); animation-timing-function: cubic-bezier(.38,.05,.25,1) }
+      80% { transform: rotate(367deg) scale(.87) }
+      92% { transform: rotate(358deg) scale(1.018,.98) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_wind_power_hub {
+      0%,100% { transform: scale(1) }
+      17% { transform: scale(1.06,.81) }
+      35% { transform: scale(.87,1.02) }
+      68% { transform: scale(.92) }
+      85% { transform: scale(1.06) }
+    }
+    @keyframes mi_wind_power_gust {
+      0%,100% { transform: translateX(0); opacity: 1 }
+      10% { transform: translateX(1.25px) scaleX(1.15); opacity: 1 }
+      19% { transform: translateX(3px) scaleX(.55); opacity: 0 }
+      68% { transform: translateX(-1.35px) scaleX(.43); opacity: 0 }
+      89% { transform: translateX(.4px) scaleX(1.09); opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_wind_power_rotor, .mi_wind_power_center {
+        transform-origin: 12.9px 11.9px
+      }
+      .mi_wind_power_rotor { --mi_wind_power_motion: mi_wind_power_spin .8s ease-in-out }
+      .mi_wind_power_center { --mi_wind_power_motion: mi_wind_power_hub .8s ease-in-out }
+      .mi_wind_power_wind {
+        transform-origin: 5px 12px;
+        --mi_wind_power_motion: mi_wind_power_gust .72s ease-in-out var(--mi_wind_power_delay)
+      }
+      .mi_wind_power_part, svg.mi_wind_power:hover .mi_wind_power_part > g {
+        animation: var(--mi_wind_power_motion)
+      }
+      .mi_wind_power_part > g { transform-origin: inherit }
+    }
+  </style>
+  <g class="mi_wind_power_part mi_wind_power_wind" style="--mi_wind_power_delay:40ms">
+    <g><rect x="4.2" y="2.75" width="5.9" height="1.9" rx=".95"/></g>
+  </g>
+  <g class="mi_wind_power_part mi_wind_power_wind" style="--mi_wind_power_delay:0ms">
+    <g><rect x="1.5" y="6.25" width="4.95" height="1.9" rx=".95"/></g>
+  </g>
+  <g class="mi_wind_power_part mi_wind_power_wind" style="--mi_wind_power_delay:80ms">
+    <g><rect x="3.35" y="17.8" width="5.1" height="1.9" rx=".95"/></g>
+  </g>
+  <defs>
+    <clipPath id="mi_wind_power_clearance">
+      <path clip-rule="evenodd" d="M0 0H24V24H0Z M9.94 11.9a2.96 2.96 0 1 0 5.92 0 2.96 2.96 0 1 0-5.92 0Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mi_wind_power_clearance)">
+    <path fill="#06AC79" d="M11.8 13.9H14v6.36h1.01a1.12 1.12 0 0 1 0 2.24h-4.22a1.12 1.12 0 0 1 0-2.24h1.01Z"/>
+    <g class="mi_wind_power_part mi_wind_power_rotor">
+      <g>
+        <path d="M12.1 9.48C12.56 7.12 14.03 3.89 15.68 2.27 16.64 1.32 17.91 1.3 18.79 2.07 19.74 2.89 19.66 4.15 19.07 5.26 18.13 7.04 16.56 9.28 15.28 10.99Z"/>
+        <path d="M15.45 11.95C17.41 12.78 20.39 14.75 21.71 16.87 22.53 18.19 22.32 19.39 21.34 20.09 20.32 20.82 18.99 20.45 17.85 19.46 16.14 17.97 14.58 16.07 13.49 14.38Z"/>
+        <path d="M10.86 10.37C8.68 9.94 6.36 9.57 4.39 9.95 2.8 10.26 1.65 11.12 1.65 12.45 1.65 13.89 2.96 14.61 4.58 14.64 6.54 14.68 9.05 14.03 10.86 13.43Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_wind_power_part mi_wind_power_center" fill="#06AC79">
+    <g><circle cx="12.9" cy="11.9" r="1.66"/></g>
+  </g>
+</svg>

@@ -1771,5 +1771,6 @@ const gallery = {
   "mi_landslide": [7, "landslide"],
   "mi_terrain": [7, "terrain"],
   "mi_cyclone": [7, "cyclone"],
-  "mi_tornado": [7, "tornado"]
+  "mi_tornado": [7, "tornado"],
+  "mi_wind_power": [7, "wind_power"]
 }
