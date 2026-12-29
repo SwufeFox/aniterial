@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_featured_play_list" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_featured_play_list_panel { --mi_featured_play_list_motion: mi_featured_play_list_press }
+    .mi_featured_play_list_top { --mi_featured_play_list_motion: mi_featured_play_list_first }
+    .mi_featured_play_list_bottom { --mi_featured_play_list_motion: mi_featured_play_list_next }
+    .mi_featured_play_list_start, .mi_featured_play_list_replay { transform-origin: 12px 15px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_featured_play_list_start, svg.mi_featured_play_list:hover .mi_featured_play_list_replay {
+        animation: var(--mi_featured_play_list_motion) .8s cubic-bezier(.38,0,.22,1);
+      }
+      svg.mi_featured_play_list:hover .mi_featured_play_list_start { animation-duration: 0s }
+    }
+    @keyframes mi_featured_play_list_press {
+      0%, 86%, 100% { transform: none }
+      16% { transform: translateY(.6px) scale(1.06,.8) }
+      36% { transform: translateY(-.6px) scale(.94,1.12) }
+      54% { transform: translateY(.25px) scale(1.035,.94) }
+      70% { transform: translateY(-.08px) scale(.99,1.025) }
+    }
+    @keyframes mi_featured_play_list_first {
+      0%, 80%, 100% { transform: none; stroke-dasharray: 6.55 24 }
+      15% { transform: translateX(2.8px); stroke-dasharray: 1.6 24 }
+      37% { transform: translateX(-.45px); stroke-dasharray: 11.4 24 }
+      53% { transform: translateX(.22px); stroke-dasharray: 5.7 24 }
+      67% { transform: translateX(-.1px); stroke-dasharray: 7.05 24 }
+    }
+    @keyframes mi_featured_play_list_next {
+      0%, 12%, 100% { transform: none; stroke-dasharray: 6.55 24 }
+      30% { transform: translateX(3.5px); stroke-dasharray: 1 24 }
+      53% { transform: translateX(-.5px); stroke-dasharray: 10.8 24 }
+      69% { transform: translateX(.28px); stroke-dasharray: 5.45 24 }
+      84% { transform: translateX(-.1px); stroke-dasharray: 7 24 }
+    }
+  </style>
+  <g class="mi_featured_play_list_panel mi_featured_play_list_start">
+    <g class="mi_featured_play_list_replay">
+      <path fill="#0985F8" d="M1.5 15H22.5V17A3.5 3.5 0 0 1 19 20.5H5A3.5 3.5 0 0 1 1.5 17Z"/>
+      <rect fill="#48B5FF" x="1.5" y="3.5" width="21" height="15.8" rx="3.5"/>
+      <g fill="none" stroke="#fff" stroke-width="2.15" stroke-linecap="round" stroke-dasharray="6.55 24">
+        <g class="mi_featured_play_list_top mi_featured_play_list_start">
+          <g class="mi_featured_play_list_replay"><path d="M5.075 7H19"/></g>
+        </g>
+        <g class="mi_featured_play_list_bottom mi_featured_play_list_start">
+          <g class="mi_featured_play_list_replay"><path d="M5.075 11H19"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
