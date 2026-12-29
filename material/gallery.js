@@ -403,5 +403,6 @@ const gallery = {
   "mi_call_missed_outgoing": [3, "call_missed_outgoing"],
   "mi_call_received": [3, "call_received"],
   "mi_call_split": [3, "call_split"],
-  "mi_swap_calls": [3, "swap_calls"]
+  "mi_swap_calls": [3, "swap_calls"],
+  "mi_add_call": [3, "add_call"]
 }
