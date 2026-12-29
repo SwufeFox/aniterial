@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_zoom_out_map" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#7448EE" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_zoom_out_map_expand {
+      0%,100% { transform:none }
+      16% { transform:translate(.95px,.95px) scale(.89) }
+      38% { transform:translate(-1.13px,-1.13px) scale(1.06) }
+      57% { transform:translate(.44px,.44px) scale(.96) }
+      74% { transform:translate(-.21px,-.21px) scale(1.02) }
+      88% { transform:translate(.08px,.08px) }
+    }
+    @keyframes mi_zoom_out_map_replay {
+      0%,100% { transform:none }
+      14% { transform:translate(.91px,.91px) scale(.9) }
+      36% { transform:translate(-1.16px,-1.16px) scale(1.07) }
+      56% { transform:translate(.41px,.41px) scale(.95) }
+      73% { transform:translate(-.23px,-.23px) scale(1.02) }
+      88% { transform:translate(.07px,.07px) }
+    }
+    @keyframes mi_zoom_out_map_pull {
+      0%,100% { transform:none }
+      16% { transform:rotate(45deg) scale(.9,1.1) rotate(-45deg) }
+      32% { transform:rotate(45deg) scale(1.1,.94) rotate(-45deg) }
+      45% { transform:rotate(45deg) scale(.82,1.08) rotate(-45deg) }
+      61% { transform:rotate(45deg) scale(1.06,.97) rotate(-45deg) }
+      79% { transform:rotate(45deg) scale(.97,1.02) rotate(-45deg) }
+    }
+    @keyframes mi_zoom_out_map_follow {
+      0%,100% { transform:none }
+      18% { transform:rotate(45deg) scale(.91,1.1) rotate(-45deg) }
+      36% { transform:rotate(45deg) scale(1.08,.94) rotate(-45deg) }
+      51% { transform:rotate(45deg) scale(.81,1.09) rotate(-45deg) }
+      67% { transform:rotate(45deg) scale(1.05,.97) rotate(-45deg) }
+      84% { transform:rotate(45deg) scale(.98,1.02) rotate(-45deg) }
+    }
+    svg.mi_zoom_out_map .arrow, svg.mi_zoom_out_map .shaft {
+      transform-origin:3.35px 3.35px;
+      animation:mi_zoom_out_map_expand .8s cubic-bezier(.38,0,.25,1);
+    }
+    svg.mi_zoom_out_map .shaft { stroke:#977AFF; animation-name:mi_zoom_out_map_pull }
+    svg.mi_zoom_out_map .alternate .shaft { animation-name:mi_zoom_out_map_follow }
+    svg.mi_zoom_out_map:hover .arrow { animation-name:mi_zoom_out_map_replay }
+    svg.mi_zoom_out_map:hover .shaft { animation-name:mi_zoom_out_map_follow }
+    svg.mi_zoom_out_map:hover .alternate .shaft { animation-name:mi_zoom_out_map_pull }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_zoom_out_map .arrow, svg.mi_zoom_out_map .shaft { animation:none !important }
+    }
+  </style>
+  <g class="arrow">
+    <g class="shaft"><path d="M4.05 4.05 9.45 9.45"/></g>
+    <path d="M3.35 8V3.35H8"/>
+  </g>
+  <g transform="rotate(90 12 12)" class="alternate">
+    <g class="arrow">
+      <g class="shaft"><path d="M4.05 4.05 9.45 9.45"/></g>
+      <path d="M3.35 8V3.35H8"/>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="arrow">
+      <g class="shaft"><path d="M4.05 4.05 9.45 9.45"/></g>
+      <path d="M3.35 8V3.35H8"/>
+    </g>
+  </g>
+  <g transform="rotate(270 12 12)" class="alternate">
+    <g class="arrow">
+      <g class="shaft"><path d="M4.05 4.05 9.45 9.45"/></g>
+      <path d="M3.35 8V3.35H8"/>
+    </g>
+  </g>
+</svg>
