@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_luggage" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_luggage_ride { --mi_luggage_motion:mi_luggage_roll; transform-origin:12px 22.5px }
+    .mi_luggage_grip { --mi_luggage_motion:mi_luggage_pull; transform-origin:12px 5.9px }
+    .mi_luggage_case { --mi_luggage_motion:mi_luggage_flex; transform-origin:12px 21.1px }
+    .mi_luggage_left { --mi_luggage_motion:mi_luggage_land; transform-origin:7.9px 21.2px }
+    .mi_luggage_right { --mi_luggage_motion:mi_luggage_land; transform-origin:16.1px 21.2px }
+    svg.mi_luggage .mi_luggage_start, svg.mi_luggage:hover .mi_luggage_replay {
+      animation:var(--mi_luggage_motion) .8s cubic-bezier(.33,0,.24,1)
+    }
+    svg.mi_luggage:hover .mi_luggage_start { transform:none!important }
+    @keyframes mi_luggage_pull {
+      0%,100% { transform:none }
+      10% { transform:translateY(1.35px) }
+      25% { transform:translateY(-1.05px) }
+      46% { transform:translateY(.15px) }
+      60% { transform:translateY(-.28px) }
+      70% { transform:translateY(1.4px) }
+      82% { transform:translateY(-.21px) }
+      92% { transform:translateY(.1px) }
+    }
+    @keyframes mi_luggage_roll {
+      0%,25%,100% { transform:none }
+      46% { transform:translate(.22px,-.86px) rotate(8deg); animation-timing-function:cubic-bezier(.46,0,.8,.54) }
+      60% { transform:translate(.19px,-.3px) rotate(3.8deg) }
+      67% { transform:translate(.08px,.46px) rotate(-1.3deg) }
+      79% { transform:translateY(-.13px) rotate(.9deg) }
+      90% { transform:translateY(.08px) rotate(-.25deg) }
+    }
+    @keyframes mi_luggage_flex {
+      0%,100% { transform:none }
+      13% { transform:scale(1.024,.974) }
+      34% { transform:scale(.973,1.032) }
+      52% { transform:scale(1.01,.99) }
+      60% { transform:none }
+      67% { transform:scale(1.066,.93) }
+      79% { transform:scale(.98,1.019) }
+      90% { transform:scale(1.008,.992) }
+    }
+    @keyframes mi_luggage_land {
+      0%,25%,60%,100% { transform:none }
+      45% { transform:scale(.95,1.09) }
+      67% { transform:scale(1.21,.6) }
+      79% { transform:scale(.94,1.11) }
+      90% { transform:scale(1.04,.94) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_luggage .mi_luggage_start, svg.mi_luggage:hover .mi_luggage_replay { animation:none }
+    }
+  </style>
+  <g class="mi_luggage_ride mi_luggage_start" fill="#734EE8">
+    <g class="mi_luggage_ride mi_luggage_replay">
+      <g class="mi_luggage_grip mi_luggage_start">
+        <g class="mi_luggage_grip mi_luggage_replay">
+          <path d="M8.25 8V4.2C8.25 2.76 9.08 1.95 10.5 1.95H13.5C14.92 1.95 15.75 2.76 15.75 4.2V8H14.2V4.35Q14.2 3.5 13.35 3.5H10.65Q9.8 3.5 9.8 4.35V8Z"/>
+        </g>
+      </g>
+      <g class="mi_luggage_left mi_luggage_start">
+        <g class="mi_luggage_left mi_luggage_replay">
+          <rect x="6.7" y="19.1" width="2.4" height="3.4" rx="1.2"/>
+        </g>
+      </g>
+      <g class="mi_luggage_right mi_luggage_start">
+        <g class="mi_luggage_right mi_luggage_replay">
+          <rect x="14.9" y="19.1" width="2.4" height="3.4" rx="1.2"/>
+        </g>
+      </g>
+      <g class="mi_luggage_case mi_luggage_start">
+        <g class="mi_luggage_case mi_luggage_replay">
+          <rect x="5" y="5.9" width="14" height="15.2" rx="3.4" fill="#977AFF"/>
+          <path d="M8.75 9.15V17.85M12 9.15V17.85M15.25 9.15V17.85" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

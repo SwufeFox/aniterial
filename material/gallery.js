@@ -1470,5 +1470,6 @@ const gallery = {
   "mi_accessible_forward": [7, "accessible_forward"],
   "mi_not_accessible": [7, "not_accessible"],
   "mi_follow_the_signs": [7, "follow_the_signs"],
-  "mi_wheelchair_pickup": [7, "wheelchair_pickup"]
+  "mi_wheelchair_pickup": [7, "wheelchair_pickup"],
+  "mi_luggage": [7, "luggage"]
 }
