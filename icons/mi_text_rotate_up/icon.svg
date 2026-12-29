@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_text_rotate_up">
+  <style>
+    @keyframes mi_text_rotate_up_turn {
+      0%   { transform: translateY(1px) rotate(90deg) scale(.96); }
+      13%  { transform: translateY(1.5px) rotate(96deg) scale(.87,1.06); animation-timing-function: ease-in; }
+      33%  { transform: translate(-.48px,-.3px) rotate(44deg) scale(.92,.91); animation-timing-function: ease-out; }
+      54%  { transform: translate(-.28px,-.83px) rotate(-8deg) scale(1.01,.95); }
+      72%  { transform: translateY(.34px) rotate(4deg) scale(.97,1.05); }
+      87%  { transform: translateY(-.1px) rotate(-1.3deg) scale(1.01,.99); }
+      100% { transform: none; }
+    }
+    @keyframes mi_text_rotate_up_write {
+      0%,16% { stroke-dashoffset: 9.2; transform: translateY(0); }
+      26%  { stroke-dashoffset: 10.3; transform: translateY(0); }
+      66%  { stroke-dashoffset: 0; transform: translateY(-1.15px); }
+      80%  { stroke-dashoffset: 0; transform: translateY(.43px); }
+      92%  { stroke-dashoffset: 0; transform: translateY(-.12px); }
+      100% { stroke-dashoffset: 0; transform: none; }
+    }
+    @keyframes mi_text_rotate_up_lift {
+      0%,16% { transform: translateY(9.2px) scale(.96); }
+      26%  { transform: translateY(10.3px) scale(1.08,.84); }
+      66%  { transform: translateY(-1.15px) scale(.94,1.1); }
+      80%  { transform: translateY(.43px) scale(1.06,.91); }
+      92%  { transform: translateY(-.12px) scale(.98,1.03); }
+      100% { transform: none; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_text_rotate_up .mi_text_rotate_up_letter,
+      svg.mi_text_rotate_up:hover .mi_text_rotate_up_replayLetter {
+        transform-origin: 8.3px 12px;
+        animation: mi_text_rotate_up_turn .8s ease-in-out;
+      }
+      svg.mi_text_rotate_up .mi_text_rotate_up_shaft,
+      svg.mi_text_rotate_up:hover .mi_text_rotate_up_replayShaft {
+        stroke-dasharray: 14.25 16;
+        animation: mi_text_rotate_up_write .8s cubic-bezier(.42,0,.27,1);
+      }
+      svg.mi_text_rotate_up .mi_text_rotate_up_head,
+      svg.mi_text_rotate_up:hover .mi_text_rotate_up_replayHead {
+        transform-origin: 19.1px 7.1px;
+        animation: mi_text_rotate_up_lift .8s cubic-bezier(.42,0,.27,1);
+      }
+      svg.mi_text_rotate_up:hover > g > g {
+        transform: none !important;
+        stroke-dashoffset: inherit !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_text_rotate_up_replayLetter">
+    <g class="mi_text_rotate_up_letter">
+      <path fill="#FFC544" fill-rule="evenodd" d="M2 12C2 11.38 2.34 10.94 2.93 10.67L12.95 6.41C13.75 6.07 14.6 6.57 14.6 7.45C14.6 7.99 14.32 8.38 13.81 8.58L12.12 9.25V14.75L13.81 15.42C14.32 15.62 14.6 16.01 14.6 16.55C14.6 17.43 13.75 17.93 12.95 17.59L2.93 13.33C2.34 13.06 2 12.62 2 12ZM5.06 12 9.9 10.1V13.9Z"/>
+    </g>
+  </g>
+  <g class="mi_text_rotate_up_replayShaft">
+    <g class="mi_text_rotate_up_shaft">
+      <path d="M19.1 20.075V5.85" fill="none" stroke="#FF8700" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_text_rotate_up_replayHead">
+    <g class="mi_text_rotate_up_head">
+      <path fill="#FF8700" d="M18.38 3.15C18.74 2.68 19.46 2.68 19.82 3.15L22.04 5.96C22.41 6.43 22.08 7.1 21.48 7.1H16.72C16.12 7.1 15.79 6.43 16.16 5.96Z"/>
+    </g>
+  </g>
+</svg>

@@ -1052,5 +1052,6 @@ const gallery = {
   "mi_text_decrease": [2, "text_decrease"],
   "mi_text_fields": [2, "text_fields"],
   "mi_text_format": [2, "text_format"],
-  "mi_text_increase": [2, "text_increase"]
+  "mi_text_increase": [2, "text_increase"],
+  "mi_text_rotate_up": [2, "text_rotate_up"]
 }
