@@ -602,10 +602,18 @@ const keywords={
  "flutter_dash":"开发框架小鸟","catching_pokemon":"捕捉精灵球"
 }
 const officialKeys=new Set(Object.values(official).flat().map(normalize))
-const displayWords={Ios:'iOS',Pdf:'PDF',Mobiledata:'Mobile Data',Statusbar:'Status Bar',Wifi:'Wi-Fi',Lte:'LTE',Nfc:'NFC',Lan:'LAN',Rss:'RSS',Usb:'USB',Gps:'GPS',Vpn:'VPN',Sim:'SIM',Sms:'SMS',Hdr:'HDR'}
+const displayWords={Ios:'iOS',Mobiledata:'Mobile Data',Statusbar:'Status Bar',Wifi:'Wi-Fi',Textdirection:'Text Direction'}
+const acronyms=new Set((
+ 'ABC AC ADB ADF AOD API AR ATM AV CCW CSS CW DND DNS DVR EQ ETA EV FMD GIF GPP GPS HD HDR HLS HTML HTTP ISO '+
+ 'LAN LTE MMA MMS MP NAT NFC PDF PHP QR RAW RSS RTL RTT RV SD SIM SIP SMS SOS TOC TTY TV UGC USB VPN WB WC ZIP'
+).split(' '))
+function displayWord(word){
+ const upper=word.toUpperCase()
+ return displayWords[word]||(acronyms.has(upper)||/^\d+(?:x|g|k|mp|fps|d|p)$/.test(word)?upper:word)
+}
 function displayName(n){
  const base=(official[n][0]||n).replace(/^mi_/,'').replace(/_/g,' ').replace(/\b[a-z]/g,s=>s.toUpperCase()).replace(/([a-z])([A-Z])/g,'$1 $2')
- const label=base.split(' ').map(w=>displayWords[w]||(/^\d+(?:x|g|k|mp|fps|d|p)$/.test(w)?w.toUpperCase():w)).join(' ').replace(/^(4G|H|LTE|HDR|\d+K) Plus\b/,'$1+')
+ const label=base.split(' ').map(displayWord).join(' ').replace(/^(4G|H|LTE|HDR|\d+K) Plus\b/,'$1+')
  return !official[n].length&&officialKeys.has(normalize(n))?label+' · Jelly':label
 }
 for(const [i,n] of names.entries()){
