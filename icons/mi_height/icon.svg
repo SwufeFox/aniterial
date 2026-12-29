@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_height" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_height_measure {
+      0%, 100% { transform: translateY(0) scale(1) }
+      19% { transform: translateY(1.25px) scale(1.12,.85) }
+      42% { transform: translateY(-.85px) scale(.92,1.09) }
+      61% { transform: translateY(.42px) scale(1.06,.94) }
+      78% { transform: translateY(-.18px) scale(.98,1.025) }
+      91% { transform: translateY(.06px) scale(1.01,.99) }
+    }
+    @keyframes mi_height_stretch {
+      0%, 100% { transform: scale(1) }
+      22% { transform: scale(1.18,.8) }
+      45% { transform: scale(.86,1.125) }
+      66% { transform: scale(1.07,.94) }
+      83% { transform: scale(.97,1.028) }
+      95% { transform: scale(1.01,.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_height .mi_height_tip, svg.mi_height:hover .mi_height_tip > path {
+        transform-origin: 12px 6.6px;
+        animation: mi_height_measure .8s cubic-bezier(.36,0,.24,1);
+      }
+      svg.mi_height .mi_height_shaft, svg.mi_height:hover .mi_height_shaft > rect {
+        transform-origin: 12px 12px;
+        animation: mi_height_stretch .8s cubic-bezier(.36,0,.24,1);
+      }
+      svg.mi_height:hover .mi_height_tip, svg.mi_height:hover .mi_height_shaft {
+        animation-duration: 0s;
+      }
+    }
+  </style>
+  <g class="mi_height_shaft">
+    <rect x="10.8" y="4.65" width="2.4" height="14.7" rx="1.2" fill="#977AFF"/>
+  </g>
+  <g fill="#6945DE">
+    <g class="mi_height_tip">
+      <path d="M12 2c.26 0 .49.11.67.31l2.8 3.06c.46.5.11 1.23-.56 1.23H9.09c-.67 0-1.02-.73-.56-1.23l2.8-3.06C11.51 2.11 11.74 2 12 2Z"/>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="mi_height_tip">
+        <path d="M12 2c.26 0 .49.11.67.31l2.8 3.06c.46.5.11 1.23-.56 1.23H9.09c-.67 0-1.02-.73-.56-1.23l2.8-3.06C11.51 2.11 11.74 2 12 2Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
