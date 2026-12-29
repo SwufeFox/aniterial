@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_local_gas_station">
+  <style>
+    .mi_local_gas_station_pump { transform-origin: 7.85px 22px; --move-pump: mi_local_gas_station_press }
+    .mi_local_gas_station_hose { transform-origin: 13.6px 12.8px; --move-pump: mi_local_gas_station_stretch }
+    .mi_local_gas_station_nozzle { transform-origin: 19.2px 8.2px; --move-pump: mi_local_gas_station_swing }
+    .mi_local_gas_station_meter { transform-origin: 4.9px 7.1px; --move-pump: mi_local_gas_station_fill; opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_local_gas_station_start, svg.mi_local_gas_station:hover .mi_local_gas_station_replay {
+        animation: var(--move-pump) .8s cubic-bezier(.4,0,.25,1) both;
+      }
+    }
+    @keyframes mi_local_gas_station_press {
+      0%,100% { transform: scale(1) }
+      16% { transform: scale(1.065,.89) }
+      37% { transform: scale(.96,1.026) }
+      57% { transform: scale(1.025,.965) }
+      76% { transform: scale(.991,1.012) }
+    }
+    @keyframes mi_local_gas_station_stretch {
+      0%,100% { transform: scale(1) }
+      22% { transform: scale(.986,.91) }
+      43% { transform: scale(1.04,1.052) }
+      65% { transform: scale(.988,.97) }
+      84% { transform: scale(1.008,1.013) }
+    }
+    @keyframes mi_local_gas_station_swing {
+      0%,100% { transform: rotate(0deg) }
+      17% { transform: rotate(-4deg) }
+      39% { transform: rotate(23deg) }
+      64% { transform: rotate(-7deg) }
+      81% { transform: rotate(3deg) }
+    }
+    @keyframes mi_local_gas_station_fill {
+      0%,16% { transform: scaleX(0); opacity: 0 }
+      26% { transform: scaleX(.15); opacity: 1 }
+      65%,73% { transform: scaleX(1); opacity: 1 }
+      94%,100% { transform: scaleX(1); opacity: 0 }
+    }
+  </style>
+  <g class="mi_local_gas_station_hose mi_local_gas_station_start">
+    <g class="mi_local_gas_station_hose mi_local_gas_station_replay">
+      <path d="M12 12.8h2.25c1.1 0 1.8.73 1.8 1.85v3.9a2.55 2.55 0 0 0 5.1 0V8.2" fill="none" stroke="#007D68" stroke-width="1.8" stroke-linecap="round"/>
+      <g class="mi_local_gas_station_nozzle mi_local_gas_station_start">
+        <g class="mi_local_gas_station_nozzle mi_local_gas_station_replay">
+          <path d="m16.72 3.3 3.86 3.86" fill="none" stroke="#007D68" stroke-width="1.86" stroke-linecap="round"/>
+          <circle cx="19.2" cy="8.2" r="2.85" fill="#007D68"/>
+          <circle cx="19.2" cy="8.2" r="1.22" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_local_gas_station_pump mi_local_gas_station_start">
+    <g class="mi_local_gas_station_pump mi_local_gas_station_replay">
+      <path fill="#22CA91" d="M4.6 2h6.5a2.5 2.5 0 0 1 2.5 2.5v15.6a1.9 1.9 0 0 1-1.9 1.9H4a1.9 1.9 0 0 1-1.9-1.9V4.5A2.5 2.5 0 0 1 4.6 2Z"/>
+      <rect x="4" y="4.4" width="7.7" height="5.4" rx="1.15" fill="#fff"/>
+      <g fill="#007D68">
+        <rect class="mi_local_gas_station_meter mi_local_gas_station_start" x="4.9" y="5.3" width="5.9" height="3.6" rx=".6"/>
+        <rect class="mi_local_gas_station_meter mi_local_gas_station_replay" x="4.9" y="5.3" width="5.9" height="3.6" rx=".6"/>
+      </g>
+    </g>
+  </g>
+</svg>
