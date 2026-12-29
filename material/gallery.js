@@ -388,5 +388,6 @@ const gallery = {
   "mi_share": [3, "share"],
   "mi_edit_notifications": [3, "edit_notifications"],
   "mi_ios_share": [3, "ios_share"],
-  "mi_offline_share": [3, "offline_share"]
+  "mi_offline_share": [3, "offline_share"],
+  "mi_share_arrival_time": [3, "share_arrival_time"]
 }
