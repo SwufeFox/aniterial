@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_notes" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#339CFF" stroke-width="2.7" stroke-linecap="round">
+  <style>
+    .mi_notes_first { --mi_notes_write: mi_notes_top; transform-origin: 3.1px 6.2px }
+    .mi_notes_second { --mi_notes_write: mi_notes_middle; transform-origin: 3.1px 12px }
+    .mi_notes_third { --mi_notes_write: mi_notes_end; transform-origin: 3.1px 17.8px }
+    .mi_notes_line > path { transform-origin: inherit }
+    svg.mi_notes .mi_notes_line, svg.mi_notes:hover .mi_notes_line > path {
+      animation: var(--mi_notes_write) .8s ease-in-out;
+    }
+    @keyframes mi_notes_top {
+      0% { stroke-dashoffset: 17.9; transform: scale(.8,.72) }
+      6% { stroke-dashoffset: 16.8; transform: scale(.94,1.16) }
+      29% { stroke-dashoffset: 0; transform: scale(1.028,.88) }
+      39% { stroke-dashoffset: 0; transform: scale(.972,1.08) }
+      51%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_notes_middle {
+      0%,22% { opacity: 0; stroke-dashoffset: 17.9; transform: scale(.65) }
+      28% { opacity: 1; stroke-dashoffset: 17; transform: scale(.94,1.17) }
+      52% { stroke-dashoffset: 0; transform: scale(1.028,.87) }
+      63% { stroke-dashoffset: 0; transform: scale(.971,1.09) }
+      75%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_notes_end {
+      0%,46% { opacity: 0; stroke-dashoffset: 11.1; transform: scale(.65) }
+      53% { opacity: 1; stroke-dashoffset: 10.4; transform: scale(.93,1.18) }
+      72% { stroke-dashoffset: 0; transform: scale(1.078,.86) }
+      83% { stroke-dashoffset: 0; transform: scale(.95,1.11) }
+      92% { stroke-dashoffset: 0; transform: scale(1.018,.97) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_notes .mi_notes_line, svg.mi_notes:hover .mi_notes_line > path { animation: none }
+    }
+  </style>
+  <g class="mi_notes_line mi_notes_first" stroke-dasharray="18 22">
+    <path d="M3.1 6.2H20.9"/>
+  </g>
+  <g class="mi_notes_line mi_notes_second" stroke-dasharray="18 22">
+    <path d="M3.1 12H20.9"/>
+  </g>
+  <g class="mi_notes_line mi_notes_third" stroke="#087BEB" stroke-dasharray="11.2 16">
+    <path d="M3.1 17.8H14.05"/>
+  </g>
+</svg>
