@@ -580,5 +580,6 @@ const gallery = {
   "mi_web_asset": [5, "web_asset"],
   "mi_web_asset_off": [5, "web_asset_off"],
   "mi_web_stories": [5, "web_stories"],
-  "mi_browser_not_supported": [5, "browser_not_supported"]
+  "mi_browser_not_supported": [5, "browser_not_supported"],
+  "mi_browser_updated": [5, "browser_updated"]
 }
