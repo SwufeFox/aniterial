@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_table_bar" fill="#0875EB">
+  <style>
+    @keyframes mi_table_bar_rock {
+      0%, 100% { transform: rotate(0) scaleX(1) }
+      15% { transform: rotate(-6deg) scaleX(.99) }
+      34% { transform: rotate(5deg) scaleX(1.025) }
+      52% { transform: rotate(-3.2deg) scaleX(.99) }
+      69% { transform: rotate(1.7deg) scaleX(1.01) }
+      85% { transform: rotate(-.6deg) scaleX(1) }
+    }
+    @keyframes mi_table_bar_press {
+      0%, 10%, 100% { transform: scaleY(1) }
+      31% { transform: scaleY(.86) }
+      50% { transform: scaleY(1.055) }
+      67% { transform: scaleY(.974) }
+      83% { transform: scaleY(1.009) }
+    }
+    @keyframes mi_table_bar_spread {
+      0%, 22%, 100% { transform: scale(1) }
+      40% { transform: scale(1.095,.88) }
+      59% { transform: scale(.96,1.05) }
+      77% { transform: scale(1.02,.975) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_table_bar_top { --mi_table_bar_move: mi_table_bar_rock; transform-origin: 12px 6.15px }
+      .mi_table_bar_post { --mi_table_bar_move: mi_table_bar_press; transform-origin: 12px 17.25px }
+      .mi_table_bar_feet { --mi_table_bar_move: mi_table_bar_spread; transform-origin: 12px 21.4px }
+      .mi_table_bar_load, svg.mi_table_bar:hover .mi_table_bar_replay {
+        animation: var(--mi_table_bar_move) 800ms ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_table_bar_feet mi_table_bar_load">
+    <g class="mi_table_bar_feet mi_table_bar_replay">
+      <path d="M6.8 20.25 8.03 17.88Q8.35 17.25 9.06 17.25H14.94Q15.65 17.25 15.97 17.88L17.2 20.25"
+            stroke="#0875EB" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <g class="mi_table_bar_post mi_table_bar_load">
+    <g class="mi_table_bar_post mi_table_bar_replay">
+      <path d="M10.85 8.5h2.3v9.35h-2.3z"/>
+      <g class="mi_table_bar_top mi_table_bar_load">
+        <g class="mi_table_bar_top mi_table_bar_replay">
+          <path d="M1.75 6.15C1.75 8.62 6.34 10.45 12 10.45S22.25 8.62 22.25 6.15Z"/>
+          <ellipse cx="12" cy="6.15" rx="10.25" ry="3.25" fill="#48B5FF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
