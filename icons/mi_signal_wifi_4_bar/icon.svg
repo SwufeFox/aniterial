@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_4_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_signal_wifi_4_bar .pulse > g { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_signal_wifi_4_bar .fan, svg.mi_signal_wifi_4_bar:hover .echo {
+        transform-origin: 12px 19px;
+        animation: mi_signal_wifi_4_bar_bounce .8s ease-in-out;
+      }
+      .mi_signal_wifi_4_bar .first > g, svg.mi_signal_wifi_4_bar:hover .again > g {
+        transform-origin: 12px 19px;
+        animation: mi_signal_wifi_4_bar_ripple .44s ease-in-out var(--lag, 0s);
+      }
+      .mi_signal_wifi_4_bar .pulse > g:nth-child(2) { --lag: .12s }
+      .mi_signal_wifi_4_bar .pulse > g:nth-child(3) { --lag: .24s }
+      .mi_signal_wifi_4_bar .pulse > g:nth-child(4) { --lag: .36s }
+    }
+    @keyframes mi_signal_wifi_4_bar_bounce {
+      0%, 100% { transform: scale(1) }
+      14% { transform: scale(1.035,.86) }
+      36% { transform: scale(.93,1.05) }
+      61% { transform: scale(1.035,.965) }
+      77% { transform: scale(.993,1.025) }
+      91% { transform: scale(1.007,.993) }
+    }
+    @keyframes mi_signal_wifi_4_bar_ripple {
+      0% { transform: scale(.6,.64); opacity: 0 }
+      35% { transform: scale(1.04,1.025); opacity: .98 }
+      58% { transform: scale(.98,.98); opacity: .78 }
+      100% { transform: scale(1.05,1.055); opacity: 0 }
+    }
+  </style>
+  <g class="echo">
+    <g class="fan">
+      <path fill="#FF4769" d="M1.97 5.93C7.86 1.58 16.14 1.58 22.03 5.93C22.59 6.34 22.66 7.04 22.22 7.59L13.49 18.42C12.72 19.38 11.28 19.38 10.51 18.42L1.78 7.59C1.34 7.04 1.41 6.34 1.97 5.93Z"/>
+      <g fill="#FF9BB1" stroke-linecap="round">
+        <g class="pulse first">
+          <g><path id="mi_signal_wifi_4_bar_tip" d="M10.63 15.27Q12 14.9 13.37 15.27C13.96 15.44 14.06 15.98 13.7 16.46L12.76 17.64C12.38 18.12 11.62 18.12 11.24 17.64L10.3 16.46C9.94 15.98 10.04 15.44 10.63 15.27Z"/></g>
+          <g><path id="mi_signal_wifi_4_bar_inner" fill="none" stroke="#FF9BB1" stroke-width="2.1" d="M8.84 13.36Q12 11.67 15.16 13.36"/></g>
+          <g><path id="mi_signal_wifi_4_bar_middle" fill="none" stroke="#FF9BB1" stroke-width="2.2" d="M6.41 10.32Q12 6.78 17.59 10.32"/></g>
+          <g><path id="mi_signal_wifi_4_bar_outer" fill="none" stroke="#FF9BB1" stroke-width="2.3" d="M3.94 7.14Q12 2.25 20.06 7.14"/></g>
+        </g>
+        <g class="pulse again">
+          <g><use href="#mi_signal_wifi_4_bar_tip"/></g>
+          <g><use href="#mi_signal_wifi_4_bar_inner"/></g>
+          <g><use href="#mi_signal_wifi_4_bar_middle"/></g>
+          <g><use href="#mi_signal_wifi_4_bar_outer"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
