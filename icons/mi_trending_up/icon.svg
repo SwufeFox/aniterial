@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_trending_up" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_trending_up_draw {
+      0% { stroke-dashoffset: 102; stroke-width: 2 }
+      26% { stroke-dashoffset: 63.5; stroke-width: 3.2 }
+      43% { stroke-dashoffset: 38; stroke-width: 3.4 }
+      67% { stroke-dashoffset: 2; stroke-width: 2.95 }
+      80% { stroke-width: 3.2 }
+      100% { stroke-dashoffset: 0; stroke-width: 3.1 }
+    }
+    @keyframes mi_trending_up_toss {
+      0%, 43% { transform: translate(-5.6px,5.6px) scale(.32,.24); opacity: 0 }
+      52% { opacity: 1 }
+      67% { transform: translate(.36px,-.36px) scale(.97,1.06) }
+      72% { transform: translate(.43px,-.43px) scale(1.08,1.1) }
+      82% { transform: translate(-.24px,.24px) scale(1.03,.88) }
+      92% { transform: translate(.08px,-.08px) scale(.98,1.035) }
+      100% { transform: none; opacity: 1 }
+    }
+    svg.mi_trending_up .tip { transform-origin: 18.65px 9.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_trending_up > .line, svg.mi_trending_up:hover .line > .line {
+        animation: mi_trending_up_draw .8s cubic-bezier(.35,0,.55,1)
+      }
+      svg.mi_trending_up > .tip, svg.mi_trending_up:hover .tip > .tip {
+        animation: mi_trending_up_toss .8s cubic-bezier(.35,0,.55,1)
+      }
+      svg.mi_trending_up:hover > .tip { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <g class="line" fill="none" stroke="#339CFF" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="line">
+      <path d="M3.05 17l6-6 4 4 5.6-5.6" pathLength="100" stroke-dasharray="102 104"/>
+    </g>
+  </g>
+  <g class="tip" fill="#0085FF">
+    <g class="tip">
+      <path d="M17 5.55h4.45q1.05 0 1.05 1.05v4.45c0 .82-.97 1.22-1.55.64L16.36 7.1C15.78 6.52 16.18 5.55 17 5.55Z"/>
+    </g>
+  </g>
+</svg>
