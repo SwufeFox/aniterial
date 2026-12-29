@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_remove_shopping_cart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_remove_shopping_cart_frame {
+      transform-origin:15.6px 16px;
+      --brake:translate(.56px,.2px) rotate(3.8deg) scaleY(.9);
+      --spring:translate(-.25px,-.22px) rotate(-1.6deg) scaleY(1.04);
+      --impact:translateY(.38px) scaleY(.94);
+      --release:translateY(-.15px) scaleY(1.025)
+    }
+    .mi_remove_shopping_cart_basket {
+      transform-origin:15.6px 16px;
+      --brake:translate(.62px,.1px) rotate(3.8deg) scaleY(.84);
+      --spring:translate(-.22px,-.45px) rotate(-1.6deg) scaleY(1.09);
+      --impact:translateY(.35px) scaleY(.89);
+      --release:translateY(-.31px) scaleY(1.05)
+    }
+    .mi_remove_shopping_cart_rear {
+      transform-origin:8.35px 22.35px;
+      --brake:translate(.59px,-.12px) scale(1.04,.96);
+      --spring:translateX(-.23px) scale(1.13,.86);
+      --impact:scale(1.06,.92);
+      --release:scale(.96,1.05)
+    }
+    .mi_remove_shopping_cart_front {
+      transform-origin:15.6px 22.35px;
+      --brake:translateX(.74px) scale(1.16,.8);
+      --spring:translateX(-.29px) scale(.92,1.09);
+      --impact:scale(1.16,.81);
+      --release:scale(.93,1.07)
+    }
+    .mi_remove_shopping_cart_roll > * { animation:mi_remove_shopping_cart_stop .8s ease-in-out }
+    svg.mi_remove_shopping_cart:hover .mi_remove_shopping_cart_roll > * { animation-name:mi_remove_shopping_cart_stop_hover }
+    @keyframes mi_remove_shopping_cart_stop {
+      0% { transform:translateX(-.8px); animation-timing-function:cubic-bezier(.15,.5,.55,1) }
+      24% { transform:var(--brake) }
+      38% { transform:var(--spring) }
+      53%,100% { transform:none }
+      69% { transform:var(--impact) }
+      83% { transform:var(--release) }
+    }
+    @keyframes mi_remove_shopping_cart_stop_hover {
+      0% { transform:translateX(-.8px); animation-timing-function:cubic-bezier(.15,.5,.55,1) }
+      24% { transform:var(--brake) }
+      38% { transform:var(--spring) }
+      53%,100% { transform:none }
+      69% { transform:var(--impact) }
+      83% { transform:var(--release) }
+    }
+    .mi_remove_shopping_cart_slash {
+      transform-origin:4px 2.5px;
+      stroke-dasharray:27 34;
+      animation:mi_remove_shopping_cart_strike .8s ease-in-out
+    }
+    svg.mi_remove_shopping_cart:hover .mi_remove_shopping_cart_slash { animation-name:mi_remove_shopping_cart_strike_hover }
+    @keyframes mi_remove_shopping_cart_strike {
+      0%,31% { stroke-dashoffset:30; transform:none }
+      66% { stroke-dashoffset:0; transform:scale(1.032) }
+      80% { transform:scale(.98) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @keyframes mi_remove_shopping_cart_strike_hover {
+      0%,31% { stroke-dashoffset:30; transform:none }
+      66% { stroke-dashoffset:0; transform:scale(1.032) }
+      80% { transform:scale(.98) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_remove_shopping_cart .mi_remove_shopping_cart_roll > *,
+      svg.mi_remove_shopping_cart .mi_remove_shopping_cart_slash { animation:none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_remove_shopping_cart_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_remove_shopping_cart_slash" d="M4 2.5 21.4 19.9" stroke="black" stroke-width="4.15" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_remove_shopping_cart_roll" mask="url(#mi_remove_shopping_cart_gap)">
+    <path class="mi_remove_shopping_cart_frame" d="M2.55 4.95h.55q1.1 0 1.32 1.22L5.9 13.7Q6.35 16.1 8.8 16.1h7.5" fill="none" stroke="#007D68" stroke-width="2.1" stroke-linecap="round"/>
+    <path class="mi_remove_shopping_cart_basket" fill="#22CA91" d="M7.3 5.4h13.25c1.35 0 1.96.89 1.56 2.18l-1.5 4.7c-.38 1.18-1.22 1.77-2.5 1.77H9.96c-1.37 0-2.15-.67-2.42-1.99L6.15 6.99C5.88 5.95 6.28 5.4 7.3 5.4Z"/>
+  </g>
+  <g class="mi_remove_shopping_cart_roll" fill="#007D68">
+    <circle class="mi_remove_shopping_cart_rear" cx="8.35" cy="20.3" r="2.05"/>
+    <circle class="mi_remove_shopping_cart_front" cx="15.6" cy="20.3" r="2.05"/>
+  </g>
+  <path class="mi_remove_shopping_cart_slash" d="M4 2.5 21.4 19.9" stroke="#007D68" stroke-width="2.15" stroke-linecap="round"/>
+</svg>
