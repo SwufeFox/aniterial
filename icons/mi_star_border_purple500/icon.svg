@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_star_border_purple500" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_star_border_purple500_draw {
+      0% { stroke-dashoffset: 105 }
+      67%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_star_border_purple500_follow {
+      0%, 32% { stroke-dashoffset: 105; opacity: 0; transform: translateY(-1px) }
+      35% { opacity: 1 }
+      58% { stroke-dashoffset: 0; transform: translateY(.46px) }
+      78% { transform: translateY(-.23px) }
+      100% { stroke-dashoffset: 0; opacity: 1; transform: translateY(0) }
+    }
+    @keyframes mi_star_border_purple500_spring {
+      0% { transform: scale(.76,.66) }
+      27% { transform: scale(.95,1.02) }
+      57% { transform: scale(1.05,.935) }
+      71% { transform: scale(.975,1.04) }
+      86% { transform: scale(1.015,.985) }
+      100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_star_border_purple500 .star,
+      svg.mi_star_border_purple500:hover .replay {
+        transform-origin: 12px 12px;
+        animation: mi_star_border_purple500_spring .8s ease-in-out;
+      }
+      svg.mi_star_border_purple500 .gold,
+      svg.mi_star_border_purple500:hover .gold path {
+        animation: mi_star_border_purple500_draw .8s cubic-bezier(.32,0,.65,1);
+      }
+      svg.mi_star_border_purple500 .lavender,
+      svg.mi_star_border_purple500:hover .lavender path {
+        transform-origin: 12px 19px;
+        animation: mi_star_border_purple500_follow .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="star" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="105 110">
+    <g class="replay">
+      <g class="lavender" stroke="#977AFF" stroke-width="2.32">
+        <path pathLength="100" d="M17.98 18.36 18.36 19.66C18.74 20.98 17.39 21.85 16.23 21.2L12.6 19.15Q12 18.81 11.4 19.15L7.77 21.2C6.61 21.85 5.26 20.98 5.64 19.66L6.02 18.36"/>
+      </g>
+      <g class="gold" stroke="#FFC544" stroke-width="2.45">
+        <path pathLength="100" d="M12 2.8C12.54 2.8 12.9 3.1 13.12 3.62L14.86 7.69Q15.05 8.13 15.53 8.17L20.04 8.48C21.27 8.57 21.72 9.94 20.76 10.75L17.32 13.57Q16.89 13.92 17.03 14.45L18.14 18.34C18.48 19.55 17.19 20.43 16.14 19.78L12.53 17.52Q12 17.18 11.47 17.52L7.86 19.78C6.81 20.43 5.52 19.55 5.86 18.34L6.97 14.45Q7.11 13.92 6.68 13.57L3.24 10.75C2.28 9.94 2.73 8.57 3.96 8.48L8.47 8.17Q8.95 8.13 9.14 7.69L10.88 3.62C11.1 3.1 11.46 2.8 12 2.8Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
