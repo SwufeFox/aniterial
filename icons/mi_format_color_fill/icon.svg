@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_format_color_fill" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_format_color_fill_bucket { --mi-fill-move:mi_format_color_fill_tip; --mi-fill-pivot:9.65px 9.1px }
+    .mi_format_color_fill_paint { --mi-fill-move:mi_format_color_fill_slosh; --mi-fill-pivot:9.65px 9.1px }
+    .mi_format_color_fill_drop { --mi-fill-move:mi_format_color_fill_drip; --mi-fill-pivot:19px 13.4px }
+    .mi_format_color_fill_bar { --mi-fill-move:mi_format_color_fill_bounce; --mi-fill-pivot:12px 21px }
+    .mi_format_color_fill_wash { --mi-fill-move:mi_format_color_fill_ink; --mi-fill-pivot:2px 20px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_format_color_fill .mi_format_color_fill_play,
+      svg.mi_format_color_fill:hover .mi_format_color_fill_play > g {
+        transform-origin:var(--mi-fill-pivot);
+        animation:var(--mi-fill-move) .8s cubic-bezier(.4,0,.28,1);
+      }
+    }
+    @keyframes mi_format_color_fill_tip {
+      0%,100% { transform:none }
+      15% { transform:translate(-.45px,.15px) rotate(-11deg) scale(1.03,.94) }
+      37% { transform:translate(.4px,.38px) rotate(20deg) scale(1.04,.96) }
+      53% { transform:translate(.27px,.22px) rotate(15deg) }
+      72% { transform:translate(-.2px,0) rotate(-5deg) scale(.98,1.02) }
+      87% { transform:rotate(2deg) }
+    }
+    @keyframes mi_format_color_fill_slosh {
+      0%,100% { transform:none }
+      19% { transform:rotate(14deg) }
+      39% { transform:translateY(-.28px) rotate(-25deg) }
+      58% { transform:translateY(.36px) rotate(-12deg) }
+      76% { transform:rotate(8deg) }
+      90% { transform:rotate(-3deg) }
+    }
+    @keyframes mi_format_color_fill_drip {
+      0%,100% { transform:none }
+      15% { transform:translate(-2.75px,-5px) scale(.31,.38) }
+      35% { transform:translate(-1.45px,-1.47px) scale(.64,.69); animation-timing-function:cubic-bezier(.48,.03,.84,.67) }
+      52% { transform:translate(.22px,2.23px) scale(.87,1.16) }
+      59% { transform:translate(.22px,5.65px) scale(1.24,.23) }
+      63% { transform:translate(.22px,5.9px) scale(0) }
+      65% { transform:translate(-2px,-3px) scale(0) }
+      83% { transform:translate(.1px,.24px) scale(.95,1.11) }
+      92% { transform:translateY(-.12px) scale(1.04,.94) }
+    }
+    @keyframes mi_format_color_fill_bounce {
+      0%,51%,100% { transform:none }
+      59% { transform:translateY(.23px) scale(1.06,.74) }
+      72% { transform:scale(.967,1.16) }
+      86% { transform:scale(1.012,.95) }
+    }
+    @keyframes mi_format_color_fill_ink {
+      0%,85%,100% { transform:none }
+      26%,52% { transform:translateX(22px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_format_color_fill_inside">
+      <path d="M8.55 3.6Q9.65 2.5 10.75 3.6L15.52 8.37Q16.25 9.1 15.52 9.83L10.77 14.58Q9.65 15.7 8.53 14.58L4.17 10.22Q3.05 9.1 4.17 7.98Z"/>
+    </clipPath>
+    <clipPath id="mi_format_color_fill_swatch">
+      <rect x="1.9" y="18.1" width="20.2" height="4" rx="2"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_format_color_fill_play mi_format_color_fill_bucket">
+    <g>
+      <g clip-path="url(#mi_format_color_fill_inside)">
+        <g class="mi_format_color_fill_play mi_format_color_fill_paint">
+          <g><rect x=".5" y="8.95" width="18.3" height="10" fill="#FF8700"/></g>
+        </g>
+      </g>
+      <path d="M8.55 3.6Q9.65 2.5 10.75 3.6L15.52 8.37Q16.25 9.1 15.52 9.83L10.77 14.58Q9.65 15.7 8.53 14.58L4.17 10.22Q3.05 9.1 4.17 7.98Z"
+            fill="none" stroke="#FFC544" stroke-width="1.95" stroke-linejoin="round"/>
+      <path d="M6.52 2.4 8.2 4.08" stroke="#FFC544" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_format_color_fill_play mi_format_color_fill_drop">
+    <g>
+      <path fill="#FF8700" d="M18.67 10.64Q19 10.2 19.33 10.64C20 11.51 21.34 13.24 21.34 14.11A2.34 2.34 0 0 1 16.66 14.11C16.66 13.24 18 11.51 18.67 10.64Z"/>
+    </g>
+  </g>
+  <g class="mi_format_color_fill_play mi_format_color_fill_bar">
+    <g clip-path="url(#mi_format_color_fill_swatch)">
+      <rect x="1" y="17.5" width="22" height="5" fill="#FF8700"/>
+      <g class="mi_format_color_fill_play mi_format_color_fill_wash">
+        <g><rect x="-23.4" y="16.6" width="24.8" height="7" rx="3.5" fill="#FFC544"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
