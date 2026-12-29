@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_palette" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_palette_turn {
+      0%,100% { transform:rotate(0) scale(1) }
+      16% { transform:rotate(-11deg) scale(1.01,.93) }
+      41% { transform:rotate(15deg) scale(.978,1.035) }
+      66% { transform:rotate(-5deg) scale(1.018,.976) }
+      85% { transform:rotate(1.6deg) scale(.997,1.007) }
+    }
+    @keyframes mi_palette_dab {
+      0%,100% { transform:translateY(0) scale(1) }
+      19% { transform:translateY(.24px) scale(.66,.5) }
+      47% { transform:translateY(-.32px) scale(1.17,1.26) }
+      71% { transform:translateY(.08px) scale(.96,.89) }
+      88% { transform:translateY(-.04px) scale(1.035,1.06) }
+    }
+    .mi_palette_wrist {
+      transform-origin:14.4px 15.6px;
+      --mi_palette_motion:mi_palette_turn .8s ease-in-out;
+    }
+    .mi_palette_well {
+      --mi_palette_motion:mi_palette_dab .38s ease-in-out var(--mi_palette_delay);
+    }
+    .mi_palette_start { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_palette_start, svg.mi_palette:hover .mi_palette_replay { animation:var(--mi_palette_motion) }
+      svg.mi_palette:hover .mi_palette_start { transform:none !important }
+    }
+  </style>
+  <g class="mi_palette_wrist mi_palette_replay">
+    <g class="mi_palette_start">
+      <path fill="#FF982C" d="M1.75 11.8C1.75 17.57 6.29 22.2 11.95 22.2C14.42 22.2 15.95 21.05 15.95 19.12Q15.95 18.9 15.74 18.68L10.2 14Z"/>
+      <path fill="#FFC544" d="M12 1.8C17.65 1.8 22.25 6.04 22.25 11.25C22.25 13.96 20.35 15.65 17.72 15.65H16.1C14.94 15.65 14.16 16.05 14.16 16.83C14.16 17.84 15.95 18.09 15.95 19.12C15.95 20.25 14.03 20.83 11.95 20.83C6.44 20.83 1.75 16.8 1.75 11.8C1.75 6.22 6.33 1.8 12 1.8Z"/>
+      <g fill="#FFF">
+        <g class="mi_palette_well mi_palette_replay" style="transform-origin:5.85px 10.85px;--mi_palette_delay:115ms">
+          <g class="mi_palette_start"><circle cx="5.85" cy="10.85" r="1.83"/></g>
+        </g>
+        <g class="mi_palette_well mi_palette_replay" style="transform-origin:9.28px 6.55px;--mi_palette_delay:215ms">
+          <g class="mi_palette_start"><circle cx="9.28" cy="6.55" r="1.83"/></g>
+        </g>
+        <g class="mi_palette_well mi_palette_replay" style="transform-origin:14.72px 6.55px;--mi_palette_delay:315ms">
+          <g class="mi_palette_start"><circle cx="14.72" cy="6.55" r="1.83"/></g>
+        </g>
+        <g class="mi_palette_well mi_palette_replay" style="transform-origin:18.15px 10.85px;--mi_palette_delay:415ms">
+          <g class="mi_palette_start"><circle cx="18.15" cy="10.85" r="1.83"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
