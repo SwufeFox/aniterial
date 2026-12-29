@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_image_search" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_image_search_frame,.mi_image_search_frame > g { transform-origin: 11.1px 12.75px; }
+    .mi_image_search_peaks,.mi_image_search_peaks > g { transform-origin: 11.1px 18.45px; }
+    .mi_image_search_glass,.mi_image_search_glass > g { transform-origin: 16.35px 6.05px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_image_search_frame,svg.mi_image_search:hover .mi_image_search_frame > g {
+        animation: mi_image_search_flex .8s ease-in-out;
+      }
+      .mi_image_search_peaks,svg.mi_image_search:hover .mi_image_search_peaks > g {
+        animation: mi_image_search_focus .8s ease-in-out;
+      }
+      .mi_image_search_glass,svg.mi_image_search:hover .mi_image_search_glass > g {
+        animation: mi_image_search_scan .8s cubic-bezier(.36,0,.25,1);
+      }
+      svg.mi_image_search:hover > g { animation-duration: 0s; }
+    }
+    @keyframes mi_image_search_flex {
+      0%,18%,100% { transform: none; }
+      37% { transform: translate(-.22px,.18px) scale(1.025,.965); }
+      60% { transform: translate(.15px,0) scale(.98,1.02); }
+      81% { transform: scale(1.035,.955); }
+      91% { transform: scale(.99,1.017); }
+    }
+    @keyframes mi_image_search_focus {
+      0%,20%,100% { transform: none; }
+      39% { transform: translateX(-.35px) scale(.97,1.18); }
+      49% { transform: scale(1.035,.94); }
+      61% { transform: translateX(.22px) scale(.985,1.19); }
+      77% { transform: scale(1.04,.86); }
+      90% { transform: scale(.98,1.06); }
+    }
+    @keyframes mi_image_search_scan {
+      0%,100% { transform: none; }
+      9% { transform: translate(.22px,.18px) rotate(4deg) scale(1.05,.9); }
+      35% { transform: translate(-7.85px,6.25px) rotate(-13deg) scale(.95,1.04); }
+      57% { transform: translate(-2.95px,5.2px) rotate(5deg) scale(1.05); }
+      65% { transform: translate(-2.7px,5.5px) rotate(9deg) scale(1.08,.94); }
+      82% { transform: translate(.28px,-.41px) rotate(4deg) scale(.97,1.065); }
+      92% { transform: translate(-.17px,.24px) rotate(-2deg) scale(1.03,.965); }
+    }
+  </style>
+  <g class="mi_image_search_frame">
+    <g>
+      <path d="M9.55 4.3H6.3C3.98 4.3 2.7 5.58 2.7 7.9V17.6C2.7 19.92 3.98 21.2 6.3 21.2H16C18.32 21.2 19.6 19.92 19.6 17.6V14.55" fill="none" stroke="#22CA91" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_image_search_peaks">
+    <g>
+      <path fill="#22CA91" d="M6.28 18.45C5.44 18.45 5.12 17.71 5.59 17.09L7.77 14.22C8.23 13.61 8.94 13.6 9.44 14.17L10.67 15.58L12.9 12.76C13.4 12.12 14.17 12.13 14.64 12.81L16.64 15.72Q16.91 16.11 16.91 16.58V17.41Q16.91 18.45 15.84 18.45Z"/>
+    </g>
+  </g>
+  <g class="mi_image_search_glass" fill="none" stroke="#08A875">
+    <g>
+      <circle cx="16.35" cy="6.05" r="3.44" stroke-width="2.2"/>
+      <path d="M18.9 8.6L21.4 11.1" stroke-width="2.35" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
