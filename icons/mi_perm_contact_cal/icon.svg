@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_perm_contact_cal" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_perm_contact_cal .sheet { --motion: mi_perm_contact_cal_flip; --pivot: 12px 3.85px }
+    .mi_perm_contact_cal .portrait { --motion: mi_perm_contact_cal_pop; --pivot: 12px 19.95px }
+    .mi_perm_contact_cal .head { --motion: mi_perm_contact_cal_nod; --pivot: 12px 10.35px }
+    .mi_perm_contact_cal .rings { --motion: mi_perm_contact_cal_bind; --pivot: 12px 3.85px }
+    .mi_perm_contact_cal .play, svg.mi_perm_contact_cal:hover .replay {
+      transform-origin: var(--pivot);
+      animation: var(--motion) .8s cubic-bezier(.33,0,.24,1) 1;
+    }
+    @keyframes mi_perm_contact_cal_flip {
+      0%, 100% { transform: none }
+      10% { transform: scale(.985,1.014) }
+      31% { transform: perspective(180px) rotateX(49deg) }
+      51% { transform: scale(.985,1.02) }
+      68% { transform: scale(1.012,.961) }
+      83% { transform: scale(.996,1.01) }
+    }
+    @keyframes mi_perm_contact_cal_bind {
+      0%, 9%, 100% { transform: none }
+      27% { transform: translateY(.32px) scale(1.02,.78) }
+      41% { transform: translateY(-.22px) scale(.99,1.14) }
+      55% { transform: scale(1.01,.91) }
+      72% { transform: scale(1,1.035) }
+    }
+    @keyframes mi_perm_contact_cal_pop {
+      0%, 28%, 100% { transform: none }
+      49% { transform: scale(1.09,.81) }
+      66% { transform: translateY(-.8px) scale(.96,1.03) }
+      80% { transform: scale(1.035,.955) }
+      92% { transform: translateY(-.12px) scale(.994,1.006) }
+    }
+    @keyframes mi_perm_contact_cal_nod {
+      0%, 36%, 100% { transform: none }
+      52% { transform: translateY(.42px) scale(1.05,.92) }
+      69% { transform: translateY(-.62px) scale(.98,1.035) }
+      84% { transform: translateY(.22px) scale(1.035,.97) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_perm_contact_cal .play, svg.mi_perm_contact_cal:hover .replay { animation: none }
+    }
+  </style>
+  <g class="sheet replay">
+    <g class="play">
+      <rect x="2.25" y="3.85" width="19.5" height="18.6" rx="3.65" fill="#977AFF"/>
+      <g class="portrait replay" fill="#fff">
+        <g class="play">
+          <g class="head replay">
+            <g class="play">
+              <circle cx="12" cy="10.35" r="3.1"/>
+            </g>
+          </g>
+          <path d="M5.8 18.1C5.8 15.8 8.65 14.3 12 14.3S18.2 15.8 18.2 18.1Q18.2 19.95 16.05 19.95H7.95Q5.8 19.95 5.8 18.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="rings replay" fill="#5015C7">
+    <g class="play">
+      <rect x="6.2" y="1.55" width="2.9" height="4.6" rx="1.45"/>
+      <rect x="14.9" y="1.55" width="2.9" height="4.6" rx="1.45"/>
+    </g>
+  </g>
+</svg>
