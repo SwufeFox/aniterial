@@ -1,0 +1,75 @@
+<svg class="mi_camera_roll" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_camera_roll_case { transform-origin: 7.8px 13.4px; --mi_camera_roll_motion: mi_camera_roll_rock }
+    .mi_camera_roll_glint { transform-origin: 4.2px 8.8px; --mi_camera_roll_motion: mi_camera_roll_sweep }
+    .mi_camera_roll_tab { transform-origin: 10px 13px; --mi_camera_roll_motion: mi_camera_roll_flex }
+    .mi_camera_roll_strip { --mi_camera_roll_motion: mi_camera_roll_feed }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_camera_roll_run, svg.mi_camera_roll:hover .mi_camera_roll_run > g {
+        animation: var(--mi_camera_roll_motion) .8s ease-in-out
+      }
+      .mi_camera_roll_run > g { transform-origin: inherit }
+      svg.mi_camera_roll:hover .mi_camera_roll_run { transform: none !important }
+    }
+    @keyframes mi_camera_roll_rock {
+      0%,100% { transform: none }
+      20% { transform: translate(.4px,.45px) rotate(5deg) scale(1.055,.915) }
+      45% { transform: rotate(-4.7deg) scale(.965,1.045) }
+      65% { transform: rotate(2.4deg) scale(1.025,.97) }
+      83% { transform: rotate(-.8deg) scale(.99,1.01) }
+    }
+    @keyframes mi_camera_roll_sweep {
+      0%,100% { transform: none }
+      24% { transform: translate(-.68px,.45px) scale(.8,.92) }
+      53% { transform: translate(1.1px,-.19px) scale(1.12,1.05) }
+      74% { transform: translateX(-.24px) }
+    }
+    @keyframes mi_camera_roll_feed {
+      0%,100% { transform: none }
+      24% { transform: translateX(-7.65px) }
+      53% { transform: translateX(.7px) }
+      70% { transform: translateX(-.65px) }
+      85% { transform: translateX(.18px) }
+    }
+    @keyframes mi_camera_roll_flex {
+      0%,100% { transform: none }
+      24% { transform: skewY(-5deg) }
+      43% { transform: skewY(4.5deg) }
+      59% { transform: skewY(-5deg) }
+      76% { transform: skewY(2.3deg) }
+      90% { transform: skewY(-.7deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_camera_roll_slot">
+      <path d="M9.55 10C9.55 7.46 10.16 6.55 12.74 6.45L24 6V20L12.74 19.55C10.16 19.45 9.55 18.54 9.55 16Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_camera_roll_run mi_camera_roll_case">
+    <g>
+      <path fill="#977AFF" d="M7.8 1.85C9.9 1.85 10.4 1.96 10.78 3.24C10.93 3.75 11.14 3.96 11.71 4.09C13.52 4.5 13.96 5.88 13.96 8.85V16.9C13.96 21.03 13.04 21.95 8.94 21.95H6.79C2.69 21.95 1.75 21.03 1.75 16.9V8.85C1.75 5.88 2.18 4.5 3.99 4.09C4.56 3.96 4.77 3.75 4.92 3.24C5.3 1.96 5.8 1.85 7.8 1.85Z"/>
+      <g class="mi_camera_roll_run mi_camera_roll_glint">
+        <g>
+          <path d="M4.57 6.99C4.12 7.51 4.12 8.48 4.12 10.57" fill="none" stroke="#EEE9FF" stroke-width="1.7" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_camera_roll_run mi_camera_roll_tab">
+    <g clip-path="url(#mi_camera_roll_slot)">
+      <g class="mi_camera_roll_run mi_camera_roll_strip">
+        <g>
+          <path fill="#6938F5" d="M7 6.5H18.97C21.56 6.5 22.35 7.27 22.35 9.88V16.12C22.35 18.73 21.56 19.5 18.97 19.5H7Z"/>
+          <g fill="#FFF">
+            <rect x="11" y="8" width="2" height="2" rx=".53"/>
+            <rect x="15" y="8" width="2" height="2" rx=".53"/>
+            <rect x="19" y="8" width="2" height="2" rx=".53"/>
+            <rect x="11" y="16" width="2" height="2" rx=".53"/>
+            <rect x="15" y="16" width="2" height="2" rx=".53"/>
+            <rect x="19" y="16" width="2" height="2" rx=".53"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
