@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_wifi_calling">
+  <style>
+    svg.mi_wifi_calling .receiver, svg.mi_wifi_calling .receiver > g { transform-origin: 12px 12px }
+    svg.mi_wifi_calling .signal, svg.mi_wifi_calling .signal > g { transform-origin: 16.4px 11.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wifi_calling .receiver, svg.mi_wifi_calling:hover .receiver > g {
+        animation: mi_wifi_calling_lift .8s cubic-bezier(.32,0,.22,1) both
+      }
+      svg.mi_wifi_calling .signal, svg.mi_wifi_calling:hover .signal > g {
+        animation: mi_wifi_calling_unfold .8s cubic-bezier(.32,0,.24,1) both
+      }
+      svg.mi_wifi_calling:hover > g { animation: none }
+    }
+    @keyframes mi_wifi_calling_lift {
+      0%,100% { transform: none }
+      14% { transform: translate(-.1px,.35px) rotate(-2deg) scale(1.025,.92) }
+      33% { transform: translate(.32px,-1.45px) rotate(-4deg) scale(.95,.98) }
+      49% { transform: translate(.12px,-.94px) rotate(3deg) scale(1,.96) }
+      65% { transform: translateY(.45px) rotate(1deg) scale(1.035,.96) }
+      82% { transform: translateY(-.23px) rotate(-.8deg) scale(.985,1.01) }
+    }
+    @keyframes mi_wifi_calling_unfold {
+      0%,10%,100% { transform: none }
+      28% { transform: rotate(-8deg) scale(.34,.21) }
+      46% { transform: rotate(-2deg) scale(.79,1.12) }
+      59% { transform: scale(1.11,.92) }
+      73% { transform: scale(.95,1.045) }
+      86% { transform: scale(1.02,.985) }
+    }
+  </style>
+  <g class="receiver" fill="#339CFF">
+    <g>
+      <path d="M1.7 5.35C1.7 3.3 3.15 1.85 5.2 1.85C7.1 1.85 8.2 2.92 8.43 4.76L8.62 6.33C8.77 7.54 8.28 8.42 7.24 9.14C6.78 9.46 6.66 9.86 6.92 10.42C8.22 13.27 10.73 15.78 13.58 17.08C14.14 17.34 14.54 17.22 14.86 16.76C15.58 15.72 16.46 15.23 17.67 15.38L19.24 15.57C21.08 15.8 22.15 16.9 22.15 18.8C22.15 20.85 20.7 22.3 18.65 22.3C10.13 22.3 1.7 13.87 1.7 5.35Z"/>
+    </g>
+  </g>
+  <g class="signal" fill="#095AF3">
+    <g>
+      <path d="M10.91 4.42C14.02 1.76 18.78 1.76 21.89 4.42C22.44 4.89 22.5 5.56 22.02 6.12L17.32 11.37C16.84 11.92 15.96 11.92 15.48 11.37L10.78 6.12C10.3 5.56 10.36 4.89 10.91 4.42Z"/>
+    </g>
+  </g>
+</svg>
