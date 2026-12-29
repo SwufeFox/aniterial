@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_control_camera" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_control_camera_tilt {
+      0%,100% { transform:none }
+      5% { transform:translateY(.35px) scale(1.1,.88) }
+      14% { transform:translateY(-1.85px) scale(1.08,.9) }
+      24% { transform:translate(1.28px,-1.28px) rotate(45deg) scale(1.1,.93) }
+      34% { transform:translate(1.85px,0) rotate(90deg) scale(1.08,.9) }
+      44% { transform:translate(1.28px,1.28px) rotate(135deg) scale(1.1,.93) }
+      54% { transform:translate(0,1.85px) rotate(180deg) scale(1.08,.9) }
+      64% { transform:translate(-1.28px,1.28px) rotate(225deg) scale(1.1,.93) }
+      74% { transform:translate(-1.85px,0) rotate(270deg) scale(1.08,.9) }
+      86% { transform:translateX(.44px) scale(1.12,.91) }
+      94% { transform:translateX(-.14px) scale(.97,1.03) }
+    }
+    @keyframes mi_control_camera_press {
+      0%,100% { transform:none; fill:#977AFF }
+      15% { transform:translateY(.19px) scale(.96,1.04) }
+      40% { transform:translateY(-.96px) scale(1.14,.84); fill:#6938F5 }
+      69% { transform:translateY(.24px) scale(.95,1.09); fill:#977AFF }
+      85% { transform:translateY(-.1px) scale(1.02,.98) }
+    }
+    .mi_control_camera_stick, .mi_control_camera_stick > circle { transform-origin:12px 12px }
+    .mi_control_camera_arrow, .mi_control_camera_arrow > g { transform-origin:12px 4.25px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_control_camera_stick, svg.mi_control_camera:hover .mi_control_camera_stick > circle {
+        animation:mi_control_camera_tilt .8s cubic-bezier(.33,.1,.62,1)
+      }
+      .mi_control_camera_arrow, svg.mi_control_camera:hover .mi_control_camera_arrow > g {
+        animation:mi_control_camera_press .32s ease-in-out var(--mi_control_camera_delay,0s)
+      }
+    }
+  </style>
+  <defs>
+    <path id="mi_control_camera_chevron" d="M10.58 2.49C11.36 1.7 12.64 1.7 13.42 2.49L15.5 4.57C16 5.07 16 5.87 15.5 6.37C15 6.87 14.2 6.87 13.7 6.37L12.45 5.12Q12 4.67 11.55 5.12L10.3 6.37C9.8 6.87 9 6.87 8.5 6.37C8 5.87 8 5.07 8.5 4.57Z"/>
+  </defs>
+  <g fill="#977AFF">
+    <g class="mi_control_camera_arrow"><g><use xlink:href="#mi_control_camera_chevron"/></g></g>
+    <g transform="rotate(90 12 12)" style="--mi_control_camera_delay:.16s">
+      <g class="mi_control_camera_arrow"><g><use xlink:href="#mi_control_camera_chevron"/></g></g>
+    </g>
+    <g transform="rotate(180 12 12)" style="--mi_control_camera_delay:.32s">
+      <g class="mi_control_camera_arrow"><g><use xlink:href="#mi_control_camera_chevron"/></g></g>
+    </g>
+    <g transform="rotate(270 12 12)" style="--mi_control_camera_delay:.48s">
+      <g class="mi_control_camera_arrow"><g><use xlink:href="#mi_control_camera_chevron"/></g></g>
+    </g>
+  </g>
+  <g class="mi_control_camera_stick" fill="#6938F5">
+    <circle cx="12" cy="12" r="3.1"/>
+  </g>
+</svg>
