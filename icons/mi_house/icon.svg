@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_house" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    .mi_house_walls { transform-origin:12px 21.5px; --mi_house_action:mi_house_settle }
+    .mi_house_roof { transform-origin:12px 12.25px; --mi_house_action:mi_house_land }
+    .mi_house_chimney { transform-origin:18.25px 10px; --mi_house_action:mi_house_rise }
+    .mi_house_attic { transform-origin:12px 10px; --mi_house_action:mi_house_light }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_house .mi_house_once, svg.mi_house:hover .mi_house_replay {
+        animation:var(--mi_house_action) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_house_settle {
+      0% { transform:scale(1.03,.84) }
+      30% { transform:scale(.985,1.02) }
+      43% { transform:scale(1.06,.89) }
+      61% { transform:scale(.983,1.04) }
+      78% { transform:scale(1.01,.985) }
+      100% { transform:none }
+    }
+    @keyframes mi_house_land {
+      0% { transform:translateY(-1.85px) scale(.94,.89); animation-timing-function:ease-in }
+      30% { transform:translateY(-.22px) scale(.99,1.02) }
+      43% { transform:translateY(1px) scale(1.035,.89) }
+      61% { transform:translateY(-.37px) scale(.985,1.025) }
+      78% { transform:translateY(.15px) scale(1.008,.985) }
+      100% { transform:none }
+    }
+    @keyframes mi_house_rise {
+      0% { transform:scaleY(.54) }
+      34% { transform:scaleY(.86) }
+      49% { transform:scaleY(.68) }
+      72% { transform:scaleY(1.095) }
+      86% { transform:scaleY(.965) }
+      100% { transform:none }
+    }
+    @keyframes mi_house_light {
+      0%,46% { transform:scale(.8,.38); opacity:.12 }
+      68% { transform:scale(1.08,1.2); opacity:1 }
+      82% { transform:scale(.98,.92) }
+      100% { transform:none; opacity:1 }
+    }
+  </style>
+  <g class="mi_house_walls mi_house_once">
+    <g class="mi_house_walls mi_house_replay">
+      <path d="M4 11.5H20V19.8Q20 21.5 18.3 21.5H15.55Q14.25 21.5 14.25 20.2V14.6H9.75V20.2Q9.75 21.5 8.45 21.5H5.7Q4 21.5 4 19.8Z"/>
+    </g>
+  </g>
+  <g class="mi_house_roof mi_house_once">
+    <g class="mi_house_roof mi_house_replay">
+      <g class="mi_house_chimney mi_house_once">
+        <g class="mi_house_chimney mi_house_replay">
+          <path d="M16.5 10V4.35Q16.5 3.1 17.75 3.1H18.75Q20 3.1 20 4.35V10Z"/>
+        </g>
+      </g>
+      <path fill="#0875EB" d="M10.86 2.9Q12 1.9 13.14 2.9L22.21 10.97C22.76 11.46 22.43 12.25 21.7 12.25H2.3C1.57 12.25 1.24 11.46 1.79 10.97Z"/>
+      <g class="mi_house_attic mi_house_once">
+        <g class="mi_house_attic mi_house_replay">
+          <path fill="#FFF" d="M9.75 10a2.25 2.25 0 0 1 4.5 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
