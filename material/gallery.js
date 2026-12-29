@@ -1392,5 +1392,6 @@ const gallery = {
   "mi_navigation": [7, "navigation"],
   "mi_near_me": [7, "near_me"],
   "mi_assistant_navigation": [7, "assistant_navigation"],
-  "mi_flight_takeoff": [7, "flight_takeoff"]
+  "mi_flight_takeoff": [7, "flight_takeoff"],
+  "mi_flight_land": [7, "flight_land"]
 }
