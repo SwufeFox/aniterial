@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_panorama_wide_angle">
+  <style>
+    .mi_panorama_wide_angle_lens {
+      transform-origin: 12px 12px;
+      animation: mi_panorama_wide_angle_widen .8s cubic-bezier(.42,0,.25,1);
+    }
+    .mi_panorama_wide_angle_arch {
+      --mi_panorama_wide_angle_flat: path("M3.56 17.19 Q3.12 12 3.56 6.81 Q3.67 5.62 4.95 5.5 Q12 4.8 19.05 5.5 Q20.33 5.62 20.44 6.81 Q20.88 12 20.44 17.19");
+      --mi_panorama_wide_angle_round: path("M3.56 17.19 Q1.34 12 3.56 6.81 Q3.96 5.91 4.95 5.5 Q12 2.6 19.05 5.5 Q20.04 5.91 20.44 6.81 Q22.66 12 20.44 17.19");
+      animation: mi_panorama_wide_angle_bow .8s ease-in-out;
+    }
+    .mi_panorama_wide_angle_rim {
+      transform-origin: 12px 17.19px;
+      animation: mi_panorama_wide_angle_flex .8s ease-in-out;
+    }
+    svg.mi_panorama_wide_angle:hover .mi_panorama_wide_angle_lens { animation-name: mi_panorama_wide_angle_widen_again }
+    svg.mi_panorama_wide_angle:hover .mi_panorama_wide_angle_arch { animation-name: mi_panorama_wide_angle_bow_again }
+    svg.mi_panorama_wide_angle:hover .mi_panorama_wide_angle_rim { animation-name: mi_panorama_wide_angle_flex_again }
+    @keyframes mi_panorama_wide_angle_widen {
+      0%,100% { transform: scale(1) }
+      16% { transform: scale(.7,1.065) }
+      42% { transform: scale(1.06,.89) }
+      62% { transform: scale(.958,1.045) }
+      81% { transform: scale(1.016,.985) }
+    }
+    @keyframes mi_panorama_wide_angle_widen_again {
+      0%,100% { transform: scale(1) }
+      16% { transform: scale(.7,1.065) }
+      42% { transform: scale(1.06,.89) }
+      62% { transform: scale(.958,1.045) }
+      81% { transform: scale(1.016,.985) }
+    }
+    @keyframes mi_panorama_wide_angle_bow {
+      17% { d: var(--mi_panorama_wide_angle_flat) }
+      44% { d: var(--mi_panorama_wide_angle_round) }
+      71% { d: path("M3.56 17.19 Q2.16 12 3.56 6.81 Q3.85 5.76 4.95 5.5 Q12 3.84 19.05 5.5 Q20.15 5.76 20.44 6.81 Q21.84 12 20.44 17.19") }
+    }
+    @keyframes mi_panorama_wide_angle_bow_again {
+      17% { d: var(--mi_panorama_wide_angle_flat) }
+      44% { d: var(--mi_panorama_wide_angle_round) }
+      71% { d: path("M3.56 17.19 Q2.16 12 3.56 6.81 Q3.85 5.76 4.95 5.5 Q12 3.84 19.05 5.5 Q20.15 5.76 20.44 6.81 Q21.84 12 20.44 17.19") }
+    }
+    @keyframes mi_panorama_wide_angle_flex {
+      0%,100% { transform: scaleY(1) }
+      23% { transform: scaleY(.75) }
+      51% { transform: scaleY(1.31) }
+      71% { transform: scaleY(.88) }
+      87% { transform: scaleY(1.04) }
+    }
+    @keyframes mi_panorama_wide_angle_flex_again {
+      0%,100% { transform: scaleY(1) }
+      23% { transform: scaleY(.75) }
+      51% { transform: scaleY(1.31) }
+      71% { transform: scaleY(.88) }
+      87% { transform: scaleY(1.04) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_panorama_wide_angle .mi_panorama_wide_angle_lens,
+      svg.mi_panorama_wide_angle .mi_panorama_wide_angle_arch,
+      svg.mi_panorama_wide_angle .mi_panorama_wide_angle_rim { animation: none !important }
+    }
+  </style>
+  <g class="mi_panorama_wide_angle_lens" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path class="mi_panorama_wide_angle_rim" stroke="#08A875" d="M3.56 17.19 Q3.88 18.21 4.95 18.5 Q12 20.4 19.05 18.5 Q20.12 18.21 20.44 17.19"/>
+    <path class="mi_panorama_wide_angle_arch" stroke="#22CA91" d="M3.56 17.19 Q1.94 12 3.56 6.81 Q3.88 5.79 4.95 5.5 Q12 3.6 19.05 5.5 Q20.12 5.79 20.44 6.81 Q22.06 12 20.44 17.19"/>
+  </g>
+</svg>

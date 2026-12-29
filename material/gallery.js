@@ -1243,5 +1243,6 @@ const gallery = {
   "mi_panorama_photosphere": [4, "panorama_photosphere"],
   "mi_panorama_photosphere_select": [4, "panorama_photosphere_select"],
   "mi_panorama_vertical": [4, "panorama_vertical"],
-  "mi_panorama_vertical_select": [4, "panorama_vertical_select"]
+  "mi_panorama_vertical_select": [4, "panorama_vertical_select"],
+  "mi_panorama_wide_angle": [4, "panorama_wide_angle"]
 }
