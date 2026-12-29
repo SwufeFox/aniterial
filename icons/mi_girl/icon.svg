@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_girl" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    .mi_girl .hop { --motion:mi_girl_hop; transform-origin:12px 20px }
+    .mi_girl .legs { --motion:mi_girl_tuck; transform-origin:12px 15px }
+    .mi_girl .dress { --motion:mi_girl_sway; transform-origin:12px 10px }
+    .mi_girl .head { --motion:mi_girl_bob; transform-origin:12px 6px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_girl .start, svg.mi_girl:hover .replay { animation:var(--motion) .8s ease-in-out }
+      svg.mi_girl:hover .start { transform:none !important }
+    }
+    @keyframes mi_girl_hop {
+      0%,100% { transform:none }
+      15% { transform:scale(1.09,.89); animation-timing-function:ease-in }
+      26% { transform:translateY(-.6px) scale(.95,1.06); animation-timing-function:ease-out }
+      43% { transform:translate(.35px,-2.55px); animation-timing-function:ease-in }
+      61% { transform:scale(.98,1.02); animation-timing-function:ease-out }
+      69% { transform:scale(1.08,.91) }
+      82% { transform:scale(.98,1.025) }
+      92% { transform:scale(1.01,.99) }
+    }
+    @keyframes mi_girl_tuck {
+      0%,25%,61%,100% { transform:none }
+      44% { transform:rotate(7deg) scale(1.04,.84) }
+      54% { transform:rotate(-2deg) scale(1,.96) }
+    }
+    @keyframes mi_girl_sway {
+      0%,13%,100% { transform:none }
+      29% { transform:rotate(5deg) scale(.95,1.04) }
+      52% { transform:rotate(-7deg) scale(1.11,.94) }
+      73% { transform:rotate(4deg) scale(1.04,1.03) }
+      87% { transform:rotate(-1.5deg) }
+    }
+    @keyframes mi_girl_bob {
+      0%,100% { transform:none }
+      19% { transform:translateY(.24px) scale(.97,1.04) }
+      46% { transform:translate(.15px,-.22px) }
+      72% { transform:translateY(.32px) scale(1.02,.96) }
+      85% { transform:translateY(-.12px) }
+    }
+  </style>
+  <g class="hop start">
+    <g class="hop replay">
+      <g class="legs start">
+        <g class="legs replay">
+          <rect x="10.15" y="13.75" width="3.7" height="6.25" rx="1.05" fill="#176FEF"/>
+        </g>
+      </g>
+      <g class="dress start">
+        <g class="dress replay">
+          <path d="M12 8.8c.93 0 1.62.51 2 1.42l1.68 4c.58 1.39-.71 1.93-3.68 1.93s-4.26-.54-3.68-1.93l1.68-4c.38-.91 1.07-1.42 2-1.42Z"/>
+        </g>
+      </g>
+      <g class="head start">
+        <g class="head replay">
+          <circle cx="12" cy="6" r="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
