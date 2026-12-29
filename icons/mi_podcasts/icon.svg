@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_podcasts" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_podcasts_pop {
+      0%,100% { transform:scale(1) }
+      10% { transform:scale(1.16,.73) }
+      24% { transform:scale(1.12,1.26) }
+      39% { transform:scale(.9,.94) }
+      56% { transform:scale(1.06,1.03) }
+      74% { transform:scale(.98,1) }
+    }
+    @keyframes mi_podcasts_stem {
+      0%,100% { transform:scale(1) }
+      16% { transform:scale(1.17,.8) }
+      33% { transform:scale(.93,1.04) }
+      49% { transform:scale(1.04,.96) }
+      68% { transform:scale(.99,1.01) }
+    }
+    @keyframes mi_podcasts_near {
+      0%,100% { transform:scale(1) }
+      15% { transform:scale(.78,.76); opacity:.43 }
+      42% { transform:scale(1.09,1.1); opacity:1 }
+      57% { transform:scale(.94,.93) }
+      73% { transform:scale(1.025,1.03) }
+      87% { transform:scale(.99) }
+    }
+    @keyframes mi_podcasts_far {
+      0%,8%,100% { transform:scale(1) }
+      21% { transform:scale(.86,.85); opacity:.22 }
+      54% { transform:scale(1.08,1.075); opacity:1 }
+      70% { transform:scale(.955,.94) }
+      85% { transform:scale(1.02,1.015) }
+    }
+    svg.mi_podcasts .dot { --pulse:mi_podcasts_pop }
+    svg.mi_podcasts .stem { --pulse:mi_podcasts_stem }
+    svg.mi_podcasts .near { --pulse:mi_podcasts_near }
+    svg.mi_podcasts .far { --pulse:mi_podcasts_far }
+    svg.mi_podcasts g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_podcasts > g > g, svg.mi_podcasts:hover > g {
+        animation:var(--pulse) .8s cubic-bezier(.35,0,.3,1) both
+      }
+      svg.mi_podcasts:hover > g > g { transform:none !important; opacity:1 !important }
+    }
+  </style>
+  <g class="far" fill="none" stroke="#FF4769" stroke-width="2.35" stroke-linecap="round">
+    <g><path d="M5.02 18A9.2 9.2 0 1 1 18.98 18"/></g>
+  </g>
+  <g class="near" fill="none" stroke="#FF4769" stroke-width="2.35" stroke-linecap="round">
+    <g><path d="M7.56 15.33A5.55 5.55 0 1 1 16.44 15.33"/></g>
+  </g>
+  <g class="stem" fill="#CC0048">
+    <g><rect x="10.8" y="11.4" width="2.4" height="11" rx="1.2"/></g>
+  </g>
+  <g class="dot" fill="#CC0048">
+    <g><circle cx="12" cy="12" r="2.55"/></g>
+  </g>
+</svg>

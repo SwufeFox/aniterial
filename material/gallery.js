@@ -678,5 +678,6 @@ const gallery = {
   "mi_headset_off": [4, "headset_off"],
   "mi_speaker": [4, "speaker"],
   "mi_speaker_group": [4, "speaker_group"],
-  "mi_hearing_disabled": [4, "hearing_disabled"]
+  "mi_hearing_disabled": [4, "hearing_disabled"],
+  "mi_podcasts": [4, "podcasts"]
 }
