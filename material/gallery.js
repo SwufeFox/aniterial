@@ -1170,5 +1170,6 @@ const gallery = {
   "mi_playlist_remove": [4, "playlist_remove"],
   "mi_featured_play_list": [4, "featured_play_list"],
   "mi_dvr": [4, "dvr"],
-  "mi_fiber_dvr": [4, "fiber_dvr"]
+  "mi_fiber_dvr": [4, "fiber_dvr"],
+  "mi_picture_in_picture": [4, "picture_in_picture"]
 }
