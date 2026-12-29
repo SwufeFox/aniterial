@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_panorama_vertical" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_panorama_vertical_unfold {
+      0%   { transform: scale(1.03,.46) }
+      12%  { transform: scale(1.11,.35) }
+      43%  { transform: scale(.95,1.055) }
+      61%  { transform: scale(1.036,.928) }
+      77%  { transform: scale(.986,1.022) }
+      90%  { transform: scale(1.004,.994) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_panorama_vertical_spring {
+      0%,18% { transform: scale(.58,1.05) }
+      38%    { transform: scale(.75,.935) }
+      53%    { transform: scale(1.1,1.044) }
+      69%    { transform: scale(.936,.981) }
+      85%    { transform: scale(1.028,1.007) }
+      100%   { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_panorama_vertical_frame,
+      svg.mi_panorama_vertical:hover .mi_panorama_vertical_reopen {
+        transform-origin: 12px 12px;
+        animation: mi_panorama_vertical_unfold .8s cubic-bezier(.35,0,.24,1);
+      }
+      .mi_panorama_vertical_rims,
+      svg.mi_panorama_vertical:hover .mi_panorama_vertical_rebound {
+        transform-origin: 12px 12px;
+        animation: mi_panorama_vertical_spring .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_panorama_vertical_reopen">
+    <g class="mi_panorama_vertical_frame">
+      <path fill="#22CA91" fill-rule="evenodd" d="
+        M5.35 1.8H18.65
+        A1.75 1.75 0 0 1 20.22 4.32
+        C18.94 6.93 18.3 9.34 18.3 12
+        C18.3 14.66 18.94 17.07 20.22 19.68
+        A1.75 1.75 0 0 1 18.65 22.2H5.35
+        A1.75 1.75 0 0 1 3.78 19.68
+        C5.06 17.07 5.7 14.66 5.7 12
+        C5.7 9.34 5.06 6.93 3.78 4.32
+        A1.75 1.75 0 0 1 5.35 1.8Z
+        M6.56 4H17.44
+        Q17.9 4 17.72 4.42
+        C16.64 6.91 16.1 9.36 16.1 12
+        C16.1 14.64 16.64 17.09 17.72 19.58
+        Q17.9 20 17.44 20H6.56
+        Q6.1 20 6.28 19.58
+        C7.36 17.09 7.9 14.64 7.9 12
+        C7.9 9.36 7.36 6.91 6.28 4.42
+        Q6.1 4 6.56 4Z"/>
+      <g class="mi_panorama_vertical_rebound">
+        <g class="mi_panorama_vertical_rims" fill="#08A875">
+          <rect x="6.3" y="3" width="11.4" height="1" rx=".5"/>
+          <rect x="6.3" y="20" width="11.4" height="1" rx=".5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
