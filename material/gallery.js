@@ -1696,5 +1696,6 @@ const gallery = {
   "mi_ice_skating": [7, "ice_skating"],
   "mi_kayaking": [7, "kayaking"],
   "mi_kitesurfing": [7, "kitesurfing"],
-  "mi_paragliding": [7, "paragliding"]
+  "mi_paragliding": [7, "paragliding"],
+  "mi_roller_skating": [7, "roller_skating"]
 }
