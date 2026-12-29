@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cloudy_snowing" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_cloudy_snowing_cloud, svg.mi_cloudy_snowing:hover .mi_cloudy_snowing_cloud > g {
+        transform-origin: 12px 9px;
+        animation: mi_cloudy_snowing_puff 800ms ease-in-out;
+      }
+      .mi_cloudy_snowing_dot, svg.mi_cloudy_snowing:hover .mi_cloudy_snowing_dot > circle {
+        transform-origin: var(--center);
+        animation: mi_cloudy_snowing_drift calc(800ms - var(--wait)) var(--wait) cubic-bezier(.38,.22,.53,.91) backwards;
+      }
+      @keyframes mi_cloudy_snowing_puff {
+        0%   { transform: translateY(1px) scale(.82,.72) }
+        12%  { transform: translateY(1.2px) scale(1.04,.77) }
+        30%  { transform: scale(.98,1.07) }
+        46%  { transform: translateY(.3px) scale(1.05,.93) }
+        67%  { transform: translateY(-.12px) scale(.99,1.022) }
+        84%  { transform: scale(1.006,.992) }
+        100% { transform: none }
+      }
+      @keyframes mi_cloudy_snowing_drift {
+        0%   { transform: translate(var(--from)) scale(.34) }
+        33%  { transform: translate(var(--out)) scale(.88) }
+        65%  { transform: translate(var(--back)) scale(1.04) }
+        86%  { transform: translateY(.31px) scale(1.02,.96) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <g fill="#167CE8">
+    <g class="mi_cloudy_snowing_dot" style="--center:9px 21px;--wait:145ms;--from:.6px,-8.4px;--out:-1.12px,-5.6px;--back:.62px,-1.82px">
+      <circle cx="9" cy="21" r="1.25"/>
+    </g>
+    <g class="mi_cloudy_snowing_dot" style="--center:15px 21px;--wait:205ms;--from:-.68px,-8.4px;--out:1.04px,-5.4px;--back:-.72px,-1.7px">
+      <circle cx="15" cy="21" r="1.25"/>
+    </g>
+    <g class="mi_cloudy_snowing_dot" style="--center:6px 17.25px;--wait:320ms;--from:-.62px,-4.65px;--out:.66px,-2.64px;--back:-.58px,-.85px">
+      <circle cx="6" cy="17.25" r="1.25"/>
+    </g>
+    <g class="mi_cloudy_snowing_dot" style="--center:12px 17.25px;--wait:400ms;--from:.54px,-4.65px;--out:-.8px,-2.48px;--back:.52px,-.82px">
+      <circle cx="12" cy="17.25" r="1.25"/>
+    </g>
+    <g class="mi_cloudy_snowing_dot" style="--center:18px 17.25px;--wait:355ms;--from:-.74px,-4.65px;--out:.92px,-2.55px;--back:-.47px,-.92px">
+      <circle cx="18" cy="17.25" r="1.25"/>
+    </g>
+  </g>
+  <g class="mi_cloudy_snowing_cloud">
+    <g>
+      <path fill="#48B5FF" d="M6.35 14.25a4.6 4.6 0 0 1-.04-9.2C7.31 3.03 9.4 1.8 11.9 1.8c2.91 0 5.28 1.93 5.94 4.42h.39a4.015 4.015 0 0 1 0 8.03Z"/>
+    </g>
+  </g>
+</svg>
