@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_do_not_step">
+  <style>
+    .mi_do_not_step_boot {
+      transform-origin: 11.5px 12px;
+      animation: mi_do_not_step_land .8s ease-in-out;
+    }
+    .mi_do_not_step_bar {
+      stroke-dasharray: 27 30;
+      animation: mi_do_not_step_halt .8s ease-in-out;
+    }
+    svg.mi_do_not_step:hover .mi_do_not_step_boot { animation-name: mi_do_not_step_step; }
+    svg.mi_do_not_step:hover .mi_do_not_step_bar { animation-name: mi_do_not_step_stop; }
+    @keyframes mi_do_not_step_land {
+      0% { transform: translate(1.2px,-1.5px) rotate(8deg) scale(.9); }
+      15% { transform: translate(1.45px,-2.25px) rotate(13deg) scale(.86); animation-timing-function: ease-in; }
+      41% { transform: translate(-.32px,2.22px) rotate(-3deg) scale(1.045,.86); }
+      58% { transform: translate(.17px,-.52px) rotate(2.8deg) scale(.97,1.035); }
+      75% { transform: translate(0,.25px) rotate(-1deg) scale(1.01,.98); }
+      100% { transform: none; }
+    }
+    @keyframes mi_do_not_step_step {
+      0% { transform: translate(1.2px,-1.5px) rotate(8deg) scale(.9); }
+      15% { transform: translate(1.45px,-2.25px) rotate(13deg) scale(.86); animation-timing-function: ease-in; }
+      41% { transform: translate(-.32px,2.22px) rotate(-3deg) scale(1.045,.86); }
+      58% { transform: translate(.17px,-.52px) rotate(2.8deg) scale(.97,1.035); }
+      75% { transform: translate(0,.25px) rotate(-1deg) scale(1.01,.98); }
+      100% { transform: none; }
+    }
+    @keyframes mi_do_not_step_halt {
+      0%,24% { stroke-dashoffset: 28; }
+      54% { stroke-dashoffset: 0; }
+      66% { stroke-dashoffset: 3; }
+      82%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_do_not_step_stop {
+      0%,24% { stroke-dashoffset: 28; }
+      54% { stroke-dashoffset: 0; }
+      66% { stroke-dashoffset: 3; }
+      82%,100% { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_do_not_step .mi_do_not_step_boot,
+      svg.mi_do_not_step .mi_do_not_step_bar { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <mask id="mi_do_not_step_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_do_not_step_bar" d="M3.12 3.12 20.88 20.88" stroke="black" stroke-width="4.26" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_do_not_step_gap)">
+    <g class="mi_do_not_step_boot" fill="#FF4769">
+      <path d="M1.58 16.64C1.58 15.35 2.25 14.38 3.59 13.89Q3.97 13.75 4.31 13.58L5.69 14.76A.65.65 0 0 0 6.53 13.77L5.44 12.84Q5.73 12.59 6 12.26L7.32 13.38A.65.65 0 0 0 8.16 12.39L6.71 11.16C8.25 8.25 8.51 6.74 12.3 2.95C13.28 1.97 14.67 1.97 15.65 2.95L20.23 7.53Q20.62 7.92 20.23 8.31L10.73 17.81Q9.61 18.93 8.25 18.93H3.93C2.52 18.93 1.58 18.08 1.58 16.64Z"/>
+      <path d="M21.02 9.08Q21.4 8.7 21.73 9.12C22.66 10.29 22.52 11.51 21.53 12.5L19.15 14.88Q18.68 15.35 18.21 14.88L17.08 13.75Q16.71 13.38 17.08 13.02Z"/>
+    </g>
+  </g>
+  <path class="mi_do_not_step_bar" d="M3.12 3.12 20.88 20.88" stroke="#DE2859" stroke-width="2.46" stroke-linecap="round"/>
+</svg>
