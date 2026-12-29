@@ -1140,5 +1140,6 @@ const gallery = {
   "mi_slideshow": [4, "slideshow"],
   "mi_slow_motion_video": [4, "slow_motion_video"],
   "mi_subscriptions": [4, "subscriptions"],
-  "mi_featured_video": [4, "featured_video"]
+  "mi_featured_video": [4, "featured_video"],
+  "mi_local_play": [4, "local_play"]
 }
