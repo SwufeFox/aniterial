@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_align_vertical_top" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_align_vertical_top_guide {
+      --mi_align_vertical_top_motion: mi_align_vertical_top_recoil;
+      transform-origin: 12px 2.85px;
+    }
+    .mi_align_vertical_top_tall {
+      --mi_align_vertical_top_motion: mi_align_vertical_top_first;
+      transform-origin: 8.35px 5.85px;
+    }
+    .mi_align_vertical_top_short {
+      --mi_align_vertical_top_motion: mi_align_vertical_top_second;
+      transform-origin: 15.65px 5.85px;
+    }
+    @keyframes mi_align_vertical_top_first {
+      0%, 83%, 100% { transform: none }
+      15% { transform: translateY(3.7px) scale(1.18,.8) }
+      33% { transform: translateY(-.8px) scale(.9,1.09) }
+      42% { transform: translateY(-.3px) scale(1.14,.87) }
+      55% { transform: translateY(.45px) scale(.95,1.035) }
+      69% { transform: translateY(-.15px) scale(1.025,.975) }
+    }
+    @keyframes mi_align_vertical_top_second {
+      0%, 9%, 100% { transform: none }
+      32% { transform: translateY(5.8px) scale(1.16,.84) }
+      52% { transform: translateY(-.78px) scale(.86,1.21) }
+      61% { transform: translateY(-.32px) scale(1.18,.82) }
+      74% { transform: translateY(.64px) scale(.94,1.07) }
+      87% { transform: translateY(-.19px) scale(1.03,.97) }
+    }
+    @keyframes mi_align_vertical_top_recoil {
+      0%, 29%, 100% { transform: none }
+      36% { transform: translateY(-.58px) rotate(2.3deg) scale(1.045,.9) }
+      46% { transform: translateY(.14px) rotate(-.6deg) scale(.975,1.055) }
+      55% { transform: translateY(-.54px) rotate(-2.4deg) scale(1.055,.88) }
+      67% { transform: translateY(.22px) rotate(.85deg) scale(.965,1.07) }
+      81% { transform: translateY(-.1px) rotate(-.32deg) scale(1.015,.97) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_align_vertical_top > g, svg.mi_align_vertical_top:hover > g > rect {
+        animation: var(--mi_align_vertical_top_motion) .8s cubic-bezier(.35,0,.3,1) both;
+      }
+      svg.mi_align_vertical_top:hover > g { animation-duration: 0s }
+      svg.mi_align_vertical_top > g > rect { transform-origin: inherit }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="mi_align_vertical_top_guide">
+    <rect x="1.8" y="1.8" width="20.4" height="2.1" rx="1.05" fill="#6945DE"/>
+  </g>
+  <g class="mi_align_vertical_top_tall">
+    <rect x="6.75" y="5.85" width="3.2" height="16.35" rx="1.6"/>
+  </g>
+  <g class="mi_align_vertical_top_short">
+    <rect x="14.05" y="5.85" width="3.2" height="10.3" rx="1.6"/>
+  </g>
+</svg>
