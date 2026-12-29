@@ -1852,5 +1852,6 @@ const gallery = {
   "mi_vape_free": [6, "vape_free"],
   "mi_password": [6, "password"],
   "mi_lock_outline": [6, "lock_outline"],
-  "mi_phishing": [6, "phishing"]
+  "mi_phishing": [6, "phishing"],
+  "mi_https": [6, "https"]
 }
