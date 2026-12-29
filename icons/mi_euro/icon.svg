@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_euro" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Euro">
+  <style>
+    @keyframes mi_euro_sweep {
+      0%   { stroke-dashoffset: 47; transform: rotate(13deg) scale(.91,.83) }
+      37%  { stroke-dashoffset: 0; transform: rotate(-5deg) scale(.96,1.045) }
+      56%  { transform: rotate(2deg) scale(1.045,.945) }
+      76%  { transform: rotate(-1deg) scale(.99,1.02) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_euro_slide {
+      0%,17% { transform: translateX(4px) scale(.65,1.12) }
+      49%    { transform: translateX(-.58px) scale(1.055,.91) }
+      69%    { transform: translateX(.48px) scale(.97,1.055) }
+      84%    { transform: translateX(-.16px) scale(1.012,.985) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_euro_arc, svg.mi_euro:hover .mi_euro_arcReplay {
+        transform-origin: 15px 12px;
+        animation: mi_euro_sweep .8s cubic-bezier(.23,.66,.33,1) backwards;
+      }
+      .mi_euro_upper, svg.mi_euro:hover .mi_euro_upperReplay {
+        transform-origin: 9.8px 9.7px;
+        animation: mi_euro_slide .68s ease-in-out backwards;
+      }
+      .mi_euro_lower, svg.mi_euro:hover .mi_euro_lowerReplay {
+        transform-origin: 9.8px 14.3px;
+        animation: mi_euro_slide .68s ease-in-out .12s backwards;
+      }
+    }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke="#FFC544" stroke-width="2.3">
+    <g class="mi_euro_arc">
+      <g class="mi_euro_arcReplay">
+        <path stroke="#FF982C" stroke-width="2.55" pathLength="100" stroke-dasharray="101 110"
+              d="M19.85 4.64C18.46 3.71 16.79 3.18 15 3.18C10.12 3.18 6.18 7.13 6.18 12S10.12 20.82 15 20.82C16.79 20.82 18.46 20.29 19.85 19.36"/>
+      </g>
+    </g>
+    <g class="mi_euro_upper">
+      <g class="mi_euro_upperReplay">
+        <path d="M3.95 9.7H15.65"/>
+      </g>
+    </g>
+    <g class="mi_euro_lower">
+      <g class="mi_euro_lowerReplay">
+        <path d="M3.95 14.3H15.65"/>
+      </g>
+    </g>
+  </g>
+</svg>
