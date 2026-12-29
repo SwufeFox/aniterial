@@ -378,5 +378,6 @@ const gallery = {
   "mi_video_chat": [3, "video_chat"],
   "mi_video_call": [3, "video_call"],
   "mi_missed_video_call": [3, "missed_video_call"],
-  "mi_notifications_active": [3, "notifications_active", "notifications_on"]
+  "mi_notifications_active": [3, "notifications_active", "notifications_on"],
+  "mi_notifications_none": [3, "notifications_none"]
 }
