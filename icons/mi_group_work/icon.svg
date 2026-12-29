@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_group_work" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_group_work_disc {
+      0% { transform:scale(.83,.91) }
+      14% { transform:scale(1.044,.87) }
+      34% { transform:scale(.93,1.045) }
+      64% { transform:scale(1.038,.955) }
+      82% { transform:scale(.988,1.015) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_group_work_orbit {
+      0% { transform:rotate(-120deg) scale(.88) }
+      13% { transform:rotate(-134deg) scale(.8) }
+      64% { transform:rotate(11deg) scale(1.06) }
+      83% { transform:rotate(-3deg) scale(.985) }
+      100% { transform:rotate(0deg) scale(1) }
+    }
+    @keyframes mi_group_work_top {
+      0% { transform:scale(.28) }
+      30% { transform:scale(1.16) }
+      52% { transform:scale(.92) }
+      73% { transform:scale(1.035) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_group_work_right {
+      0%,12% { transform:scale(.28) }
+      43% { transform:scale(1.16) }
+      64% { transform:scale(.92) }
+      82% { transform:scale(1.035) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_group_work_left {
+      0%,24% { transform:scale(.28) }
+      56% { transform:scale(1.16) }
+      73% { transform:scale(.92) }
+      88% { transform:scale(1.035) }
+      100% { transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_group_work .play, svg.mi_group_work:hover .replay {
+        transform-origin:var(--mi-group-at,12px 12px);
+        animation:var(--mi-group-motion) .8s cubic-bezier(.35,0,.25,1) both;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_group_work_cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="play" style="--mi-group-motion:mi_group_work_orbit" fill="black">
+        <g class="replay">
+          <g class="play" style="--mi-group-motion:mi_group_work_top;--mi-group-at:12px 7.35px">
+            <g class="replay"><circle cx="12" cy="7.35" r="2.7"/></g>
+          </g>
+          <g class="play" style="--mi-group-motion:mi_group_work_right;--mi-group-at:16.05px 14.3px">
+            <g class="replay"><circle cx="16.05" cy="14.3" r="2.7"/></g>
+          </g>
+          <g class="play" style="--mi-group-motion:mi_group_work_left;--mi-group-at:7.95px 14.3px">
+            <g class="replay"><circle cx="7.95" cy="14.3" r="2.7"/></g>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="play" style="--mi-group-motion:mi_group_work_disc">
+    <g class="replay" mask="url(#mi_group_work_cutouts)">
+      <circle cx="12" cy="12" r="10.25" fill="#48B5FF"/>
+      <path d="M1.75 12a10.25 10.25 0 0 0 20.5 0a10.25 9.45 0 0 1-20.5 0Z" fill="#119DF5"/>
+    </g>
+  </g>
+</svg>
