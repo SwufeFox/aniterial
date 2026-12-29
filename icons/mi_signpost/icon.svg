@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signpost" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_signpost_rig { --mi_signpost_action: mi_signpost_recoil; --mi_signpost_origin: 12px 21.5px }
+    .mi_signpost_upper { --mi_signpost_action: mi_signpost_right; --mi_signpost_origin: 12px 6.9px }
+    .mi_signpost_lower { --mi_signpost_action: mi_signpost_left; --mi_signpost_origin: 12px 6.9px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signpost .mi_signpost_play, svg.mi_signpost:hover .mi_signpost_replay {
+        transform-origin: var(--mi_signpost_origin);
+        animation: var(--mi_signpost_action) .8s cubic-bezier(.36,0,.25,1) both;
+      }
+    }
+    @keyframes mi_signpost_recoil {
+      0%,100% { transform: rotate(0) }
+      12% { transform: rotate(1deg) }
+      27% { transform: rotate(-2.4deg) }
+      42% { transform: rotate(-.6deg) }
+      57% { transform: rotate(2.3deg) }
+      71% { transform: rotate(-1.15deg) }
+      85% { transform: rotate(.45deg) }
+    }
+    @keyframes mi_signpost_right {
+      0%,65%,100% { transform: none }
+      12% { transform: translateX(-1px) rotate(2deg) scale(.83,1.1) }
+      27% { transform: translateX(.84px) rotate(-4deg) scale(1.03,.92) }
+      40% { transform: translateX(-.34px) rotate(1.6deg) scale(.96,1.04) }
+      51% { transform: translateX(.15px) rotate(-.7deg) scale(1.015,.99) }
+    }
+    @keyframes mi_signpost_left {
+      0%,26%,100% { transform: none }
+      41% { transform: translateX(-1px) rotate(-2deg) scale(.83,1.1) }
+      57% { transform: translateX(.63px) rotate(3.5deg) scale(1.025,.92) }
+      71% { transform: translateX(-.36px) rotate(-1.5deg) scale(.96,1.04) }
+      84% { transform: translateX(.16px) rotate(.7deg) scale(1.015,.99) }
+    }
+  </style>
+  <g class="mi_signpost_rig mi_signpost_play" fill="#0875EB">
+    <g class="mi_signpost_replay">
+      <rect x="10.95" y="1.55" width="2.1" height="20.9" rx="1.05"/>
+      <g class="mi_signpost_upper mi_signpost_play">
+        <g class="mi_signpost_replay">
+          <path fill="#339CFF" d="M5.3 3.9H18.65L20.8 6.9L18.65 9.9H5.3C3.8 9.9 2.65 8.75 2.65 7.25V6.55C2.65 5.05 3.8 3.9 5.3 3.9Z"/>
+          <path d="M18.65 3.9Q19.32 3.9 19.85 4.4L21.49 5.96C22.04 6.48 22.04 7.32 21.49 7.84L19.85 9.4Q19.32 9.9 18.65 9.9C17.76 9.9 17.39 8.97 18.02 8.35L19.09 7.3Q19.5 6.9 19.09 6.5L18.02 5.45C17.39 4.83 17.76 3.9 18.65 3.9Z"/>
+        </g>
+      </g>
+      <g transform="translate(24 8) scale(-1 1)">
+        <g class="mi_signpost_lower mi_signpost_play">
+          <g class="mi_signpost_replay">
+            <path fill="#339CFF" d="M5.3 3.9H18.65L20.8 6.9L18.65 9.9H5.3C3.8 9.9 2.65 8.75 2.65 7.25V6.55C2.65 5.05 3.8 3.9 5.3 3.9Z"/>
+            <path d="M18.65 3.9Q19.32 3.9 19.85 4.4L21.49 5.96C22.04 6.48 22.04 7.32 21.49 7.84L19.85 9.4Q19.32 9.9 18.65 9.9C17.76 9.9 17.39 8.97 18.02 8.35L19.09 7.3Q19.5 6.9 19.09 6.5L18.02 5.45C17.39 4.83 17.76 3.9 18.65 3.9Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
