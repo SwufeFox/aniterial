@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_data_saver_on" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#339CFF">
+  <style>
+    .mi_data_saver_on .ring { --motion: mi_data_saver_on_turn }
+    .mi_data_saver_on .segment { --motion: mi_data_saver_on_click }
+    .mi_data_saver_on .plus { --motion: mi_data_saver_on_pop }
+    .mi_data_saver_on .stem { --motion: mi_data_saver_on_open }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_data_saver_on .play, svg.mi_data_saver_on:hover .replay {
+        transform-origin: 12px 12px;
+        animation: var(--motion) .8s cubic-bezier(.34,0,.22,1) both;
+      }
+    }
+    @keyframes mi_data_saver_on_turn {
+      0%, 100% { transform: rotate(0) scale(1) }
+      21% { transform: rotate(-24deg) scale(1.025,.94) }
+      47% { transform: rotate(9deg) scale(.98,1.035) }
+      69% { transform: rotate(-3deg) scale(1.012,.99) }
+      85% { transform: rotate(1deg) scale(1) }
+    }
+    @keyframes mi_data_saver_on_click {
+      0%, 100% { transform: rotate(0) }
+      16% { transform: rotate(4deg) }
+      36% { transform: rotate(-4deg) }
+      54% { transform: rotate(3deg) }
+      76% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_data_saver_on_pop {
+      0%, 100% { transform: rotate(0) scale(1) }
+      26% { transform: rotate(-9deg) scale(.68,.79) }
+      50% { transform: rotate(5deg) scale(1.18,1.04) }
+      68% { transform: rotate(-2deg) scale(.92,1.02) }
+      83% { transform: rotate(1deg) scale(1.035,.99) }
+    }
+    @keyframes mi_data_saver_on_open {
+      0%, 100% { transform: scaleY(1) }
+      24%, 32% { transform: scaleY(.23) }
+      56% { transform: scaleY(1.17) }
+      72% { transform: scaleY(.9) }
+      87% { transform: scaleY(1.045) }
+    }
+  </style>
+  <g class="ring play" stroke-width="3.1">
+    <g class="replay">
+      <path d="M11.17 3.34A8.7 8.7 0 1 0 19.09 17.05"/>
+      <g class="segment play" stroke="#096FF5">
+        <g class="replay">
+          <path d="M12.83 3.34A8.7 8.7 0 0 1 19.92 15.61"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="plus play" stroke-width="2.5" stroke-linecap="round">
+    <g class="replay">
+      <path d="M8.9 12h6.2"/>
+      <g class="stem play">
+        <g class="replay">
+          <path d="M12 8.9v6.2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

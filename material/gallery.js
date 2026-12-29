@@ -558,5 +558,6 @@ const gallery = {
   "mi_polymer": [5, "polymer"],
   "mi_storage": [5, "storage"],
   "mi_data_usage": [5, "data_usage"],
-  "mi_data_saver_off": [5, "data_saver_off"]
+  "mi_data_saver_off": [5, "data_saver_off"],
+  "mi_data_saver_on": [5, "data_saver_on"]
 }
