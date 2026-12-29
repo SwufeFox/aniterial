@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_see" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_local_see_camera { --mi_local_see_motion:mi_local_see_snap; transform-origin:11px 21.8px }
+    .mi_local_see_lens { --mi_local_see_motion:mi_local_see_focus; transform-origin:10.75px 14.65px }
+    .mi_local_see_iris { --mi_local_see_motion:mi_local_see_click; transform-origin:10.75px 14.65px }
+    .mi_local_see_pin { --mi_local_see_motion:mi_local_see_drop; transform-origin:16.9px 7.5px }
+    .mi_local_see_star { --mi_local_see_motion:mi_local_see_spark; transform-origin:16.9px 7.5px }
+    .mi_local_see_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_local_see_play, svg.mi_local_see:hover .mi_local_see_replay {
+        animation:var(--mi_local_see_motion) .8s cubic-bezier(.32,0,.26,1)
+      }
+    }
+    @keyframes mi_local_see_snap {
+      0%,74%,100% { transform:none }
+      12% { transform:translateY(-.38px) scale(.975,1.035) }
+      22% { transform:scale(1.04,.89) }
+      33% { transform:translateY(-.26px) scale(.975,1.045) }
+      47% { transform:none }
+      54% { transform:scale(1.022,.963) }
+      63% { transform:scale(.993,1.016) }
+    }
+    @keyframes mi_local_see_focus {
+      0%,52%,100% { transform:none }
+      13% { transform:scale(1.1) }
+      23% { transform:scale(.84) }
+      35% { transform:scale(1.055) }
+    }
+    @keyframes mi_local_see_click {
+      0%,12%,49%,100% { transform:none }
+      21%,24% { transform:scale(.05) }
+      33% { transform:scale(1.14) }
+      41% { transform:scale(.95) }
+    }
+    @keyframes mi_local_see_drop {
+      0%,15%,100% { transform:none }
+      23% { transform:translateY(.68px) scale(1.035,.91) }
+      37% { transform:translateY(-1.43px) scale(.89,.84); animation-timing-function:cubic-bezier(.48,0,.78,.37) }
+      48% { transform:translateY(.54px) scale(.94,1.045) }
+      54% { transform:translateY(1.98px) scale(1.07,.82) }
+      68% { transform:translateY(-.24px) scale(.96,1.055) }
+      79% { transform:translateY(.3px) scale(1.018,.966) }
+      90% { transform:translateY(-.08px) scale(.995,1.01) }
+    }
+    @keyframes mi_local_see_spark {
+      0%,27%,100% { transform:none }
+      40% { transform:translateY(.46px) rotate(-12deg) scale(.85) }
+      53% { transform:translateY(-.5px) rotate(-5deg) scale(.92) }
+      60% { transform:translateY(.45px) rotate(6deg) scale(.72) }
+      73% { transform:translateY(-.19px) rotate(-6deg) scale(1.18) }
+      86% { transform:rotate(3deg) scale(.94) }
+    }
+  </style>
+  <defs>
+    <path id="mi_local_see_marker" d="M16.9 1.9a5.6 5.6 0 0 1 5.6 5.6c0 2.6-2.22 5.05-4.76 7.54-.47.46-1.21.46-1.68 0C13.52 12.55 11.3 10.1 11.3 7.5a5.6 5.6 0 0 1 5.6-5.6Z"/>
+    <mask id="mi_local_see_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_local_see_pin mi_local_see_play">
+        <g class="mi_local_see_replay">
+          <use href="#mi_local_see_marker" fill="black" stroke="black" stroke-width="2.5"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_local_see_gap)">
+    <g class="mi_local_see_camera mi_local_see_play">
+      <g class="mi_local_see_replay">
+        <path fill="#22CA91" d="M1.5 10.95c0-1.98 1.22-3.2 3.2-3.2h.85c.54 0 .92-.17 1.22-.6l.58-.84c.44-.64.94-.91 1.77-.91h4.15c.81 0 1.33.27 1.77.91l.58.84c.3.43.68.6 1.22.6h.76c1.98 0 3.2 1.22 3.2 3.2v7.95c0 1.98-1.22 3.2-3.2 3.2H4.7c-1.98 0-3.2-1.22-3.2-3.2Z"/>
+        <g class="mi_local_see_lens mi_local_see_play">
+          <g class="mi_local_see_replay">
+            <circle fill="white" cx="10.75" cy="14.65" r="4.78"/>
+            <g class="mi_local_see_iris mi_local_see_play">
+              <g class="mi_local_see_replay">
+                <circle fill="#06AC79" cx="10.75" cy="14.65" r="2.95"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_local_see_pin mi_local_see_play">
+    <g class="mi_local_see_replay">
+      <use href="#mi_local_see_marker" fill="#06AC79"/>
+      <g class="mi_local_see_star mi_local_see_play">
+        <g class="mi_local_see_replay">
+          <path fill="white" d="M16.57 4.58q.33-.7.66 0l.8 1.77 1.93.18c.38.04.51.44.22.7l-1.46 1.28.42 1.88c.08.37-.25.61-.58.42l-1.66-.98-1.66.98c-.33.19-.66-.05-.58-.42l.42-1.88-1.46-1.28c-.29-.26-.16-.66.22-.7l1.93-.18Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
