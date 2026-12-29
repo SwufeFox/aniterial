@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_bike_scooter" fill="none" stroke="#22CA91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_bike_scooter_bike { --mi_bike_scooter_action: mi_bike_scooter_ride }
+    .mi_bike_scooter_fork { --mi_bike_scooter_action: mi_bike_scooter_steer; transform-origin: 17.9px 12.9px }
+    .mi_bike_scooter_tire { --mi_bike_scooter_action: mi_bike_scooter_land; transform-origin: 17.9px 12.9px }
+    .mi_bike_scooter_scooter { --mi_bike_scooter_action: mi_bike_scooter_kick; transform-origin: 5.2px 19.2px }
+    .mi_bike_scooter_stem { --mi_bike_scooter_action: mi_bike_scooter_flex; transform-origin: 9.2px 14.9px }
+    .mi_bike_scooter_wheel { --mi_bike_scooter_action: mi_bike_scooter_bounce; transform-origin: 9.7px 19.2px }
+    .mi_bike_scooter_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_bike_scooter .mi_bike_scooter_load,
+      svg.mi_bike_scooter:hover .mi_bike_scooter_replay {
+        animation: var(--mi_bike_scooter_action) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.mi_bike_scooter:hover .mi_bike_scooter_load { animation-duration: 0s }
+    }
+    @keyframes mi_bike_scooter_ride {
+      0%,100% { transform: none }
+      12% { transform: translate(-.48px,.36px) }
+      32% { transform: translate(.36px,-.98px) }
+      49% { transform: translate(.51px,.43px) }
+      67% { transform: translate(-.14px,-.16px) }
+      82% { transform: translate(.06px,.04px) }
+    }
+    @keyframes mi_bike_scooter_steer {
+      0%,100% { transform: none }
+      14% { transform: rotate(3deg) scaleY(.91) }
+      34% { transform: rotate(-5deg) scaleY(1.035) }
+      53% { transform: rotate(3deg) scaleY(.9) }
+      69% { transform: rotate(-1.5deg) scaleY(1.02) }
+      84% { transform: rotate(.6deg) }
+    }
+    @keyframes mi_bike_scooter_land {
+      0%,82%,100% { transform: none }
+      12% { transform: scale(1.055,.92) }
+      30% { transform: scale(.98,1.025) }
+      49% { transform: scale(1.065,.9) }
+      60% { transform: scale(.98,1.03) }
+      72% { transform: scale(1.012,.985) }
+    }
+    @keyframes mi_bike_scooter_kick {
+      0%,15%,100% { transform: none }
+      29% { transform: translate(-.45px,.22px) rotate(2deg) }
+      47% { transform: translate(.68px,-1.02px) rotate(-7deg) }
+      64% { transform: translate(.57px,.32px) rotate(1deg) }
+      79% { transform: translate(-.13px,-.18px) rotate(-1.3deg) }
+      91% { transform: translate(.06px,.04px) rotate(.4deg) }
+    }
+    @keyframes mi_bike_scooter_flex {
+      0%,16%,100% { transform: none }
+      30% { transform: rotate(2deg) scaleY(.91) }
+      51% { transform: rotate(-2deg) scaleY(1.04) }
+      68% { transform: rotate(3deg) scaleY(.89) }
+      82% { transform: rotate(-1.5deg) scaleY(1.02) }
+      93% { transform: rotate(.5deg) }
+    }
+    @keyframes mi_bike_scooter_bounce {
+      0%,15%,95%,100% { transform: none }
+      29% { transform: scale(1.08,.87) }
+      46% { transform: scale(.97,1.04) }
+      64% { transform: scale(1.1,.85) }
+      76% { transform: scale(.96,1.045) }
+      86% { transform: scale(1.02,.98) }
+    }
+  </style>
+  <g class="mi_bike_scooter_load mi_bike_scooter_bike">
+    <g class="mi_bike_scooter_replay">
+      <path stroke-width="1.8" d="M10.95 8H15.55M11.75 11.35H16.5"/>
+      <g class="mi_bike_scooter_load mi_bike_scooter_tire">
+        <g class="mi_bike_scooter_replay">
+          <circle stroke="#007D68" cx="17.9" cy="12.9" r="3.55"/>
+        </g>
+      </g>
+      <g class="mi_bike_scooter_load mi_bike_scooter_fork">
+        <g class="mi_bike_scooter_replay">
+          <path d="M14.66 4.24 17.9 12.9"/>
+          <path stroke="#007D68" d="M10.75 2.95H13.25Q14.18 2.95 14.51 3.83L14.7 4.34"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_bike_scooter_load mi_bike_scooter_scooter">
+    <g class="mi_bike_scooter_replay">
+      <g class="mi_bike_scooter_load mi_bike_scooter_wheel">
+        <g class="mi_bike_scooter_replay">
+          <circle stroke="#007D68" cx="9.7" cy="19.2" r="1.98" stroke-width="1.65"/>
+        </g>
+      </g>
+      <path d="M2.5 19.2H4.53Q5.22 19.2 5.4 18.48A4.35 4.35 0 0 1 10.24 14.88"/>
+      <g class="mi_bike_scooter_load mi_bike_scooter_stem">
+        <g class="mi_bike_scooter_replay">
+          <path d="M3.4 5.55H6.13Q7.01 5.55 7.21 6.43L9.2 14.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
