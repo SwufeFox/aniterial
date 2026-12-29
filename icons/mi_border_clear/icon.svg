@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_border_clear" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    .mi_border_clear_links rect, .mi_border_clear_nodes {
+      transform-origin: 12px 12px;
+      animation: mi_border_clear_release var(--bc-time, .8s) cubic-bezier(.33,0,.23,1) var(--bc-wait, 0s) both;
+    }
+    svg.mi_border_clear:hover .mi_border_clear_links rect,
+    svg.mi_border_clear:hover .mi_border_clear_nodes { animation-name: mi_border_clear_replay }
+    .mi_border_clear_links {
+      --bc-time: .74s; --bc-wait: .06s;
+      --bc-start: scale(3.82,1); --bc-load: scale(3.95,.87);
+      --bc-snap: scale(.68,1.38); --bc-back: scale(1.19,.87); --bc-echo: scale(.94,1.06);
+    }
+    .mi_border_clear_frame { --bc-time: .62s; --bc-wait: .18s }
+    .mi_border_clear_sides { --bc-time: .56s; --bc-wait: .24s }
+    .mi_border_clear_hub {
+      --bc-load: scale(1.45,.66); --bc-snap: scale(1.27,1.61);
+      --bc-back: scale(.84,.78); --bc-echo: scale(1.1,1.07);
+    }
+    .mi_border_clear_axes {
+      --bc-time: .68s; --bc-wait: .12s;
+      --bc-load: scale(.96); --bc-snap: scale(1.1,1.08);
+      --bc-back: scale(.965,.975); --bc-echo: scale(1.012);
+    }
+    .mi_border_clear_corners {
+      --bc-time: .5s; --bc-wait: .3s;
+      --bc-load: scale(.95,.97); --bc-snap: scale(1.084,1.104);
+      --bc-back: scale(.961,.953); --bc-echo: scale(1.015);
+    }
+    @keyframes mi_border_clear_release {
+      0%, 9% { transform: var(--bc-start, none) }
+      21% { transform: var(--bc-load) }
+      43% { transform: var(--bc-snap) }
+      62% { transform: var(--bc-back) }
+      80% { transform: var(--bc-echo) }
+      100% { transform: none }
+    }
+    @keyframes mi_border_clear_replay {
+      0%, 9% { transform: var(--bc-start, none) }
+      21% { transform: var(--bc-load) }
+      43% { transform: var(--bc-snap) }
+      62% { transform: var(--bc-back) }
+      80% { transform: var(--bc-echo) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_border_clear .mi_border_clear_links rect,
+      svg.mi_border_clear .mi_border_clear_nodes { animation: none !important }
+    }
+  </style>
+  <g class="mi_border_clear_links">
+    <rect x="6.425" y="10.925" width="2.15" height="2.15" rx=".55" style="transform-origin:7.5px 12px"/>
+    <rect x="15.425" y="10.925" width="2.15" height="2.15" rx=".55" style="transform-origin:16.5px 12px"/>
+    <g transform="rotate(90 12 12)">
+      <rect x="6.425" y="10.925" width="2.15" height="2.15" rx=".55" style="transform-origin:7.5px 12px"/>
+      <rect x="15.425" y="10.925" width="2.15" height="2.15" rx=".55" style="transform-origin:16.5px 12px"/>
+    </g>
+    <g class="mi_border_clear_frame">
+      <rect x="6.425" y="1.925" width="2.15" height="2.15" rx=".55" style="transform-origin:7.5px 3px"/>
+      <rect x="15.425" y="1.925" width="2.15" height="2.15" rx=".55" style="transform-origin:16.5px 3px"/>
+      <rect x="6.425" y="19.925" width="2.15" height="2.15" rx=".55" style="transform-origin:7.5px 21px"/>
+      <rect x="15.425" y="19.925" width="2.15" height="2.15" rx=".55" style="transform-origin:16.5px 21px"/>
+    </g>
+    <g class="mi_border_clear_sides" transform="rotate(90 12 12)">
+      <rect x="6.425" y="1.925" width="2.15" height="2.15" rx=".55" style="transform-origin:7.5px 3px"/>
+      <rect x="15.425" y="1.925" width="2.15" height="2.15" rx=".55" style="transform-origin:16.5px 3px"/>
+      <rect x="6.425" y="19.925" width="2.15" height="2.15" rx=".55" style="transform-origin:7.5px 21px"/>
+      <rect x="15.425" y="19.925" width="2.15" height="2.15" rx=".55" style="transform-origin:16.5px 21px"/>
+    </g>
+  </g>
+  <g class="mi_border_clear_nodes mi_border_clear_corners">
+    <rect x="1.925" y="1.925" width="2.15" height="2.15" rx=".55"/>
+    <rect x="19.925" y="1.925" width="2.15" height="2.15" rx=".55"/>
+    <rect x="1.925" y="19.925" width="2.15" height="2.15" rx=".55"/>
+    <rect x="19.925" y="19.925" width="2.15" height="2.15" rx=".55"/>
+  </g>
+  <g class="mi_border_clear_nodes mi_border_clear_axes">
+    <rect x="10.925" y="1.925" width="2.15" height="2.15" rx=".55"/>
+    <rect x="1.925" y="10.925" width="2.15" height="2.15" rx=".55"/>
+    <rect x="19.925" y="10.925" width="2.15" height="2.15" rx=".55"/>
+    <rect x="10.925" y="19.925" width="2.15" height="2.15" rx=".55"/>
+  </g>
+  <g class="mi_border_clear_nodes mi_border_clear_hub" fill="#0985F8">
+    <rect x="10.925" y="10.925" width="2.15" height="2.15" rx=".55"/>
+  </g>
+</svg>
