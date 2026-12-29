@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_tram" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_tram_arrival { --mi_tram_action:mi_tram_arrive; transform-origin:12px 12px }
+    .mi_tram_collector { --mi_tram_action:mi_tram_spring; transform-origin:13.4px 2.35px }
+    .mi_tram_cab { --mi_tram_action:mi_tram_sway; transform-origin:12px 19px }
+    .mi_tram_lamp { --mi_tram_action:mi_tram_light; transform-origin:12px 16.6px }
+    .mi_tram_move > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_tram .mi_tram_move, svg.mi_tram:hover .mi_tram_move > g {
+        animation:var(--mi_tram_action) .8s cubic-bezier(.36,0,.26,1) both;
+      }
+    }
+    @keyframes mi_tram_arrive {
+      0% { transform:scale(.78) }
+      45% { transform:scale(1.018) }
+      65% { transform:scale(.991) }
+      81% { transform:scale(1.004) }
+      100% { transform:none }
+    }
+    @keyframes mi_tram_spring {
+      0% { transform:translate(.6px,1.38px) rotate(3deg) }
+      23% { transform:translate(-.12px,-.22px) rotate(-.8deg) }
+      38% { transform:translateY(.06px) }
+      54% { transform:translate(.22px,.73px) rotate(-2.5deg) }
+      69% { transform:translate(-.06px,-.16px) rotate(.65deg) }
+      83% { transform:translateY(.1px) }
+      100% { transform:none }
+    }
+    @keyframes mi_tram_sway {
+      0% { transform:translate(-.24px,.18px) rotate(-3.4deg) scale(.99,.966) }
+      29% { transform:translate(.2px,-.14px) rotate(3.2deg) scale(.99,1.021) }
+      47% { transform:translate(-.12px,.43px) rotate(-1.9deg) scale(1.052,.947) }
+      63% { transform:translateY(-.15px) rotate(1.14deg) scale(.987,1.019) }
+      80% { transform:translateY(.07px) rotate(-.42deg) scale(1.007,.994) }
+      100% { transform:none }
+    }
+    @keyframes mi_tram_light {
+      0%,21% { transform:scale(.7); opacity:.58 }
+      42% { transform:scale(1.22); opacity:1 }
+      58% { transform:scale(.91) }
+      75% { transform:scale(1.04) }
+      100% { transform:none; opacity:1 }
+    }
+  </style>
+  <g class="mi_tram_move mi_tram_arrival" fill="#007D68">
+    <g>
+      <path d="M8.7 18.1h2.6l-2.85 3.96a1.1 1.1 0 0 1-.88.44h-.99a.77.77 0 0 1-.62-1.22Z"/>
+      <path d="M15.3 18.1h-2.6l2.85 3.96a1.1 1.1 0 0 0 .88.44h.99a.77.77 0 0 0 .62-1.22Z"/>
+      <g class="mi_tram_move mi_tram_collector">
+        <g>
+          <path d="M12.44 2.3h1.92l-2.68 5.4H9.76Z"/>
+          <rect x="6.3" y="1.5" width="11.4" height="1.7" rx=".85"/>
+        </g>
+      </g>
+      <g class="mi_tram_move mi_tram_cab">
+        <g fill="#fff">
+          <path fill="#22CA91" d="M12 4.85c5.56 0 8 1.44 8 4.84v6.89c0 2.23-1.48 3.72-3.72 3.72H7.72C5.48 20.3 4 18.81 4 16.58V9.69c0-3.4 2.44-4.84 8-4.84Z"/>
+          <rect x="5.8" y="8.15" width="12.4" height="5.35" rx="1.48"/>
+          <g class="mi_tram_move mi_tram_lamp">
+            <g><circle cx="12" cy="16.6" r="1.52"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
