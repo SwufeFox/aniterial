@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_monitor_weight" width="128" height="128" viewBox="0 0 24 24" fill="#06AC79">
+  <style>
+    @keyframes mi_monitor_weight_press {
+      0%,100% { transform:scale(1) }
+      22% { transform:scale(1.09,.81) }
+      42% { transform:scale(.96,1.055) }
+      59% { transform:scale(1.03,.944) }
+      74% { transform:scale(.99,1.018) }
+      87% { transform:scale(1.005,.992) }
+    }
+    @keyframes mi_monitor_weight_dial {
+      0%,100% { transform:translateY(0) scale(1) }
+      16% { transform:translateY(-.45px) scale(.95,1.07) }
+      29% { transform:translateY(.82px) scale(1.02,.94) }
+      47% { transform:translateY(-.48px) scale(1.04) }
+      65% { transform:translateY(.23px) scale(.98) }
+      83% { transform:translateY(-.08px) scale(1.01) }
+    }
+    @keyframes mi_monitor_weight_register {
+      0%,100% { transform:translateY(0) scale(1) }
+      19% { transform:translateY(.55px) scale(.62); opacity:.4 }
+      47% { transform:translateY(-1.36px) scale(1.23); opacity:1 }
+      72% { transform:translateY(.32px) scale(1.08,.85) }
+      88% { transform:translateY(-.12px) scale(.98,1.05) }
+    }
+    .mi_monitor_weight_start, svg.mi_monitor_weight:hover .mi_monitor_weight_again {
+      animation:var(--mw-motion) var(--mw-time,800ms) ease-in-out var(--mw-delay,0ms);
+    }
+    .mi_monitor_weight_again { transform-origin:inherit }
+    svg.mi_monitor_weight:hover .mi_monitor_weight_start { transform:none!important; opacity:1!important }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_monitor_weight_start, svg.mi_monitor_weight:hover .mi_monitor_weight_again { animation:none }
+    }
+  </style>
+  <g class="mi_monitor_weight_start" style="--mw-motion:mi_monitor_weight_press;transform-origin:12px 22px">
+    <g class="mi_monitor_weight_again">
+      <path d="M2 16H22V18.4A3.6 3.6 0 0 1 18.4 22H5.6A3.6 3.6 0 0 1 2 18.4Z"/>
+      <rect x="2" y="2" width="20" height="19" rx="3.6" fill="#22CA91"/>
+      <g class="mi_monitor_weight_start" style="--mw-motion:mi_monitor_weight_dial;transform-origin:12px 8.25px">
+        <g class="mi_monitor_weight_again">
+          <circle cx="12" cy="8.25" r="4.25" fill="#fff"/>
+          <g style="--mw-motion:mi_monitor_weight_register;--mw-time:400ms">
+            <g class="mi_monitor_weight_start" style="--mw-delay:120ms;transform-origin:9.65px 8.25px">
+              <g class="mi_monitor_weight_again"><circle cx="9.65" cy="8.25" r=".82"/></g>
+            </g>
+            <g class="mi_monitor_weight_start" style="--mw-delay:260ms;transform-origin:12px 8.25px">
+              <g class="mi_monitor_weight_again"><circle cx="12" cy="8.25" r=".82"/></g>
+            </g>
+            <g class="mi_monitor_weight_start" style="--mw-delay:400ms;transform-origin:14.35px 8.25px">
+              <g class="mi_monitor_weight_again"><circle cx="14.35" cy="8.25" r=".82"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

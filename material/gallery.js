@@ -1792,5 +1792,6 @@ const gallery = {
   "mi_fluorescent": [7, "fluorescent", "flourescent"],
   "mi_tungsten": [7, "tungsten"],
   "mi_emoji_objects": [7, "emoji_objects"],
-  "mi_monitor_heart": [6, "monitor_heart"]
+  "mi_monitor_heart": [6, "monitor_heart"],
+  "mi_monitor_weight": [6, "monitor_weight"]
 }
