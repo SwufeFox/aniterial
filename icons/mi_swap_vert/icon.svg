@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swap_vert" width="128" height="128" viewBox="0 0 24 24" fill="#08B67F">
+  <style>
+    @keyframes mi_swap_vert_spring {
+      0%, 100% { transform: none }
+      19% { transform: translateY(2.1px) scale(1.1,.82) }
+      43% { transform: translateY(-1.3px) scale(.94,1.07) }
+      61% { transform: translateY(.62px) scale(1.055,.93) }
+      77% { transform: translateY(-.28px) scale(.985,1.03) }
+      90% { transform: translateY(.09px) scale(1.01,.99) }
+    }
+    @keyframes mi_swap_vert_follow {
+      0%, 100% { transform: none }
+      17% { transform: scale(1.09,.84) }
+      36% { transform: scale(.89,1.23) }
+      53% { transform: scale(1.08,.85) }
+      70% { transform: scale(.965,1.075) }
+      85% { transform: scale(1.015,.97) }
+    }
+    svg.mi_swap_vert .arrow { --motion: mi_swap_vert_spring }
+    svg.mi_swap_vert .shaft { --motion: mi_swap_vert_follow }
+    svg.mi_swap_vert .down { --lag: 80ms }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_swap_vert .start, svg.mi_swap_vert:hover .replay {
+        transform-origin: 8.5px 7.8px;
+        animation: var(--motion) 720ms cubic-bezier(.35,0,.25,1) var(--lag,0ms);
+      }
+      svg.mi_swap_vert:hover .start { animation-duration: 0s }
+    }
+  </style>
+  <g class="arrow replay">
+    <g class="start">
+      <g class="shaft replay">
+        <rect class="start" x="7" y="5.7" width="3" height="9.2" rx="1.5" fill="#22CA91"/>
+      </g>
+      <path d="M7.53 2.94C8.04 2.34 8.96 2.34 9.47 2.94L12.1 6.04C12.68 6.73 12.19 7.8 11.29 7.8H5.71C4.81 7.8 4.32 6.73 4.9 6.04Z"/>
+    </g>
+  </g>
+  <g class="down" transform="rotate(180 12 12)">
+    <g class="arrow replay">
+      <g class="start">
+        <g class="shaft replay">
+          <rect class="start" x="7" y="5.7" width="3" height="9.2" rx="1.5" fill="#22CA91"/>
+        </g>
+        <path d="M7.53 2.94C8.04 2.34 8.96 2.34 9.47 2.94L12.1 6.04C12.68 6.73 12.19 7.8 11.29 7.8H5.71C4.81 7.8 4.32 6.73 4.9 6.04Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
