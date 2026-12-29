@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_accessible_forward" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_accessible_forward .mi_accessible_forward_part {
+      transform-box: view-box;
+      animation: mi_accessible_forward_push .8s ease-in-out;
+    }
+    svg.mi_accessible_forward:hover .mi_accessible_forward_part {
+      animation-name: mi_accessible_forward_replay;
+    }
+    .mi_accessible_forward_ride {
+      transform-origin: 8.6px 22.5px;
+      --reach: translateX(-.58px);
+      --drive: translateX(.91px);
+      --coast: translateX(1.08px);
+      --rebound: translateX(-.14px);
+    }
+    .mi_accessible_forward_wheel {
+      transform-origin: 8.6px 16.65px;
+      --reach: rotate(-7deg);
+      --drive: rotate(11deg);
+      --coast: rotate(13deg);
+      --rebound: rotate(-1.7deg);
+    }
+    .mi_accessible_forward_rider {
+      transform-origin: 11.9px 13.55px;
+      --reach: rotate(-4deg) scale(.99,1.01);
+      --drive: rotate(7.5deg) scale(1.025,.957);
+      --coast: rotate(4deg) scale(1.01,.98);
+      --rebound: rotate(-1.6deg) scale(.99,1.018);
+    }
+    .mi_accessible_forward_arm {
+      transform-origin: 14.85px 7.48px;
+      --reach: rotate(-2.8deg);
+      --drive: rotate(-7.6deg) scaleX(.94);
+      --coast: rotate(.8deg) scaleX(.975);
+      --rebound: rotate(1.6deg);
+    }
+    .mi_accessible_forward_head {
+      transform-origin: 17.45px 3.7px;
+      --reach: translate(.13px,.06px);
+      --drive: translate(-.23px,-.15px) scale(.985,1.025);
+      --coast: translate(.25px,.18px) scale(1.01,.99);
+      --rebound: translate(-.07px,-.08px);
+    }
+    .mi_accessible_forward_shin {
+      transform-origin: 19.15px 14.45px;
+      --reach: rotate(-2deg);
+      --drive: rotate(4.5deg);
+      --coast: rotate(-5.5deg);
+      --rebound: rotate(1.8deg);
+    }
+    @keyframes mi_accessible_forward_push {
+      0%,100% {transform:none}
+      18% {transform:var(--reach)}
+      46% {transform:var(--drive)}
+      59% {transform:var(--coast)}
+      81% {transform:var(--rebound)}
+    }
+    @keyframes mi_accessible_forward_replay {
+      0%,100% {transform:none}
+      18% {transform:var(--reach)}
+      46% {transform:var(--drive)}
+      59% {transform:var(--coast)}
+      81% {transform:var(--rebound)}
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_accessible_forward .mi_accessible_forward_part {animation:none}
+    }
+  </style>
+  <g class="mi_accessible_forward_part mi_accessible_forward_ride" fill="#977AFF" stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi_accessible_forward_part mi_accessible_forward_wheel">
+      <path d="M7.6 12A4.75 4.75 0 1 0 13.25 17.65" stroke="#734EE8" stroke-width="2.2" fill="none"/>
+    </g>
+    <g class="mi_accessible_forward_part mi_accessible_forward_shin">
+      <path d="M19.15 14.45V20.1" stroke="#977AFF" stroke-width="2.55"/>
+    </g>
+    <path d="M11.9 12.55H18.05C19.48 12.55 20.425 13.52 20.425 14.95V15.5H11.9A1.475 1.475 0 0 1 11.9 12.55Z"/>
+    <g class="mi_accessible_forward_part mi_accessible_forward_rider">
+      <path d="M11.9 13.55 14.85 8.3" stroke="#977AFF" stroke-width="4.05"/>
+      <g class="mi_accessible_forward_part mi_accessible_forward_arm">
+        <path d="M14.85 7.48H9.25Q8.03 7.48 7.61 8.38L7.18 9.22" fill="none" stroke="#977AFF" stroke-width="2.4"/>
+      </g>
+      <g class="mi_accessible_forward_part mi_accessible_forward_head">
+        <circle cx="17.45" cy="3.7" r="2.24"/>
+      </g>
+    </g>
+  </g>
+</svg>

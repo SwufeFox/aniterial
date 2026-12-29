@@ -1466,5 +1466,6 @@ const gallery = {
   "mi_run_circle": [7, "run_circle"],
   "mi_nordic_walking": [7, "nordic_walking"],
   "mi_assist_walker": [7, "assist_walker"],
-  "mi_accessible": [7, "accessible"]
+  "mi_accessible": [7, "accessible"],
+  "mi_accessible_forward": [7, "accessible_forward"]
 }
