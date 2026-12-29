@@ -1345,5 +1345,6 @@ const gallery = {
   "mi_tonality": [4, "tonality"],
   "mi_vignette": [4, "vignette"],
   "mi_auto_awesome_motion": [4, "auto_awesome_motion"],
-  "mi_flare": [4, "flare"]
+  "mi_flare": [4, "flare"],
+  "mi_face_retouching_natural": [4, "face_retouching_natural"]
 }
