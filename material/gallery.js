@@ -646,5 +646,6 @@ const gallery = {
   "mi_splitscreen": [1, "splitscreen"],
   "mi_watch": [4, "watch"],
   "mi_watch_off": [4, "watch_off"],
-  "mi_keyboard": [4, "keyboard"]
+  "mi_keyboard": [4, "keyboard"],
+  "mi_keyboard_alt": [4, "keyboard_alt"]
 }

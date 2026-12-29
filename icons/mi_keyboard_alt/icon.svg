@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_alt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_keyboard_alt .board { --motion:mi_keyboard_alt_board; --duration:800ms; --delay:0ms; transform-origin:12px 19.5px }
+    svg.mi_keyboard_alt .deck { --motion:mi_keyboard_alt_deck; transform-origin:12px 11px }
+    svg.mi_keyboard_alt .keys { --motion:mi_keyboard_alt_type; --duration:220ms }
+    svg.mi_keyboard_alt .space { --motion:mi_keyboard_alt_space; transform-origin:12px 15.9px }
+    svg.mi_keyboard_alt .replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_keyboard_alt .play, svg.mi_keyboard_alt:hover .replay {
+        animation:var(--motion) var(--duration) ease-in-out var(--delay) both
+      }
+    }
+    @keyframes mi_keyboard_alt_board {
+      0%,100% { transform:none }
+      11% { transform:rotate(-1.5deg) scale(1.016,.965) }
+      26% { transform:translateY(-.22px) scale(.99,1.018) }
+      45% { transform:rotate(1.45deg) scale(1.015,.97) }
+      57% { transform:translateY(-.25px) scale(.99,1.025) }
+      69% { transform:scale(1.04,.905) }
+      82% { transform:translateY(-.32px) scale(.98,1.045) }
+      92% { transform:scale(1.009,.985) }
+    }
+    @keyframes mi_keyboard_alt_deck {
+      0%,27%,54%,100% { transform:none }
+      13%,44% { transform:translateY(.25px) }
+      68% { transform:translateY(.55px) }
+      81% { transform:translateY(-.27px) }
+      91% { transform:translateY(.09px) }
+    }
+    @keyframes mi_keyboard_alt_type {
+      0%,100% { transform:none; opacity:1 }
+      30%,39% { transform:translateY(.8px) scale(.91,.57); opacity:.68 }
+      65% { transform:translateY(-.34px) scale(1.06,1.13); opacity:1 }
+      85% { transform:translateY(.09px) scale(1.02,.94) }
+    }
+    @keyframes mi_keyboard_alt_space {
+      0%,53%,100% { transform:none; opacity:1 }
+      58% { transform:translateY(-.14px) scale(.97,1.09) }
+      66%,69% { transform:translateY(.78px) scale(1.14,.54); opacity:.77 }
+      79% { transform:translateY(-.42px) scale(.93,1.19); opacity:1 }
+      90% { transform:translateY(.14px) scale(1.035,.91) }
+    }
+  </style>
+  <g class="board play">
+    <g class="replay">
+      <rect x="1.5" y="6" width="21" height="13.5" rx="3.25" fill="#DC1452"/>
+      <g class="deck play" fill="#FFF">
+        <g class="replay">
+          <rect x="1.5" y="4.5" width="21" height="13.75" rx="3.25" fill="#FF4769"/>
+          <g class="keys">
+            <g class="play" style="transform-origin:5.7px 8px">
+              <rect class="replay" x="4.2" y="6.5" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:9.9px 8px;--delay:105ms">
+              <rect class="replay" x="8.4" y="6.5" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:14.1px 8px;--delay:210ms">
+              <rect class="replay" x="12.6" y="6.5" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:18.3px 8px;--delay:315ms">
+              <rect class="replay" x="16.8" y="6.5" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:5.7px 12.2px;--delay:55ms">
+              <rect class="replay" x="4.2" y="10.7" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:9.9px 12.2px;--delay:155ms">
+              <rect class="replay" x="8.4" y="10.7" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:14.1px 12.2px;--delay:260ms">
+              <rect class="replay" x="12.6" y="10.7" width="3" height="3" rx=".95"/>
+            </g>
+            <g class="play" style="transform-origin:18.3px 12.2px;--delay:365ms">
+              <rect class="replay" x="16.8" y="10.7" width="3" height="3" rx=".95"/>
+            </g>
+          </g>
+          <g class="space play">
+            <rect class="replay" x="7.7" y="15.1" width="8.6" height="1.6" rx=".8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
