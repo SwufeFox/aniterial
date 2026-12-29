@@ -1374,5 +1374,6 @@ const gallery = {
   "mi_not_listed_location": [7, "not_listed_location"],
   "mi_place": [7, "place"],
   "mi_person_pin_circle": [7, "person_pin_circle"],
-  "mi_wrong_location": [7, "wrong_location"]
+  "mi_wrong_location": [7, "wrong_location"],
+  "mi_mode_of_travel": [7, "mode_of_travel"]
 }
