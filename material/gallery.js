@@ -1049,5 +1049,6 @@ const gallery = {
   "mi_format_underline": [2, "format_underline", "format_underlined"],
   "mi_font_download": [2, "font_download"],
   "mi_font_download_off": [2, "font_download_off"],
-  "mi_text_decrease": [2, "text_decrease"]
+  "mi_text_decrease": [2, "text_decrease"],
+  "mi_text_fields": [2, "text_fields"]
 }
