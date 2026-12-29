@@ -870,5 +870,6 @@ const gallery = {
   "mi_south_west": [1, "south_west"],
   "mi_arrow_back_ios": [1, "arrow_back_ios"],
   "mi_arrow_circle_down": [1, "arrow_circle_down"],
-  "mi_arrow_circle_left": [1, "arrow_circle_left"]
+  "mi_arrow_circle_left": [1, "arrow_circle_left"],
+  "mi_arrow_circle_right": [1, "arrow_circle_right"]
 }
