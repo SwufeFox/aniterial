@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_3_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_battery_3_bar_cell {
+      0%,100% {transform:scale(1)}
+      10% {transform:scale(1.1,.91)}
+      25% {transform:scale(.97,1.036)}
+      36% {transform:scale(1.04,.97)}
+      49% {transform:scale(.975,1.029)}
+      58% {transform:scale(1.055,.958)}
+      72% {transform:scale(.948,1.05)}
+      85% {transform:scale(1.026,.979)}
+    }
+    @keyframes mi_battery_3_bar_cap {
+      0%,100% {transform:scale(1)}
+      13% {transform:scale(1.16,.55)}
+      29% {transform:scale(.93,1.19)}
+      40% {transform:scale(1.09,.78)}
+      52% {transform:scale(.94,1.2)}
+      63% {transform:scale(1.13,.68)}
+      76% {transform:scale(.88,1.36)}
+      87% {transform:scale(1.06,.87)}
+      94% {transform:scale(.98,1.05)}
+    }
+    @keyframes mi_battery_3_bar_charge {
+      0%,8% {transform:scaleY(0)}
+      24% {transform:scaleY(.41)}
+      33% {transform:scaleY(.33)}
+      48% {transform:scaleY(.76)}
+      56% {transform:scaleY(.6667)}
+      72% {transform:scaleY(1.144)}
+      85% {transform:scaleY(.956)}
+      93% {transform:scaleY(1.022)}
+      100% {transform:scaleY(1)}
+    }
+    @keyframes mi_battery_3_bar_wave {
+      0%,100% {d:path("M8 14Q10 14 12 14T16 14V21H8Z")}
+      21%,68% {d:path("M8 13.6Q10 11.8 12 14T16 14.4V21H8Z")}
+      44%,80% {d:path("M8 14.3Q10 15.9 12 14T16 13.7V21H8Z")}
+      91% {d:path("M8 14Q10 13.4 12 14T16 14V21H8Z")}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_battery_3_bar .cell, svg.mi_battery_3_bar:hover .cell-replay {
+        transform-origin:12px 12px;
+        animation:mi_battery_3_bar_cell .8s ease-in-out;
+      }
+      svg.mi_battery_3_bar .cap, svg.mi_battery_3_bar:hover .cap-replay {
+        transform-origin:12px 4px;
+        animation:mi_battery_3_bar_cap .8s ease-in-out;
+      }
+      svg.mi_battery_3_bar .charge, svg.mi_battery_3_bar:hover .charge-replay {
+        transform-origin:12px 20px;
+        animation:mi_battery_3_bar_charge .8s ease-in-out;
+      }
+      svg.mi_battery_3_bar .charge path {
+        animation:mi_battery_3_bar_wave .8s ease-in-out;
+      }
+      svg.mi_battery_3_bar:hover .charge path {
+        animation-name:mi_battery_3_bar_wave,mi_battery_3_bar_wave;
+      }
+      svg.mi_battery_3_bar:hover :is(.cell,.cap,.charge) {animation-duration:0s}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="cell" fill="#FF950F">
+    <g class="cell-replay">
+      <g class="cap">
+        <g class="cap-replay">
+          <path d="M10 5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2Z"/>
+        </g>
+      </g>
+      <g class="charge">
+        <g class="charge-replay">
+          <path d="M8 14Q10 14 12 14T16 14V21H8Z"/>
+        </g>
+      </g>
+      <path fill="#FFC544" fill-rule="evenodd" d="M9 4h6a2.5 2.5 0 0 1 2.5 2.5v13a2.5 2.5 0 0 1-2.5 2.5H9a2.5 2.5 0 0 1-2.5-2.5v-13A2.5 2.5 0 0 1 9 4ZM9.5 6h5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"/>
+    </g>
+  </g>
+</svg>
