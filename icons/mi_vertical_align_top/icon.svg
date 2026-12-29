@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_vertical_align_top" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_vertical_align_top_climb {
+      0%, 100% { transform: translateY(0) scale(1); }
+      16% { transform: translateY(1.5px) scale(1.11,.92); }
+      33% { transform: translateY(-2.45px) scale(.91,1.12); }
+      44% { transform: translateY(-2.8px) scale(1.18,.81); }
+      65% { transform: translateY(.55px) scale(.97,1.025); }
+      81% { transform: translateY(-.28px) scale(1.025,.99); }
+    }
+    @keyframes mi_vertical_align_top_wobble {
+      0%, 32%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+      47% { transform: translateY(-.74px) rotate(2.8deg) scale(1.095,.86); }
+      61% { transform: translateY(.24px) rotate(-2deg) scale(.95,1.09); }
+      78% { transform: translateY(-.08px) rotate(.7deg) scale(1.02,.98); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_vertical_align_top_arrow {
+        transform-origin: 12px 7.9px;
+        --mi_vertical_align_top_motion: mi_vertical_align_top_climb;
+      }
+      .mi_vertical_align_top_bar {
+        transform-origin: 12px 2.975px;
+        --mi_vertical_align_top_motion: mi_vertical_align_top_wobble;
+      }
+      svg.mi_vertical_align_top > g,
+      svg.mi_vertical_align_top:hover > g > * {
+        animation: var(--mi_vertical_align_top_motion) .8s ease-in-out;
+      }
+      svg.mi_vertical_align_top:hover > g { transform: none !important; }
+      svg.mi_vertical_align_top > g > * { transform-origin: inherit; }
+    }
+  </style>
+  <g class="mi_vertical_align_top_bar">
+    <rect x="3.65" y="1.85" width="16.7" height="2.25" rx="1.125" fill="#6945DE"/>
+  </g>
+  <g class="mi_vertical_align_top_arrow">
+    <path fill="#977AFF" d="M12 7.9
+      C12.24 7.9 12.46 8 12.62 8.18
+      L15.21 11.06
+      C15.34 11.2 15.4 11.38 15.4 11.56
+      C15.4 12 15.05 12.35 14.61 12.35
+      H13.2 V21 A1.2 1.2 0 0 1 10.8 21
+      V12.35 H9.39
+      C8.95 12.35 8.6 12 8.6 11.56
+      C8.6 11.38 8.66 11.2 8.79 11.06
+      L11.38 8.18
+      C11.54 8 11.76 7.9 12 7.9Z"/>
+  </g>
+</svg>
