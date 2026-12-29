@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_visibility_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_visibility_off_blink {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(.98,1.08) }
+      32% { transform: scale(1.026,.14) }
+      38% { transform: scale(1.018,.16) }
+      58% { transform: scale(.97,1.1) }
+      74% { transform: scale(1.015,.955) }
+      87% { transform: scale(.996,1.015) }
+    }
+    @keyframes mi_visibility_off_glance {
+      0%,100% { transform: translate(0,0) scale(1) }
+      17% { transform: translate(-1.15px,-.5px) scale(1.04) }
+      34% { transform: translate(-.4px,0) scale(.82) }
+      60% { transform: translate(.95px,.45px) scale(.95) }
+      77% { transform: translate(-.22px,-.13px) scale(1.055) }
+      91% { transform: translate(.06px,.03px) scale(.99) }
+    }
+    @keyframes mi_visibility_off_sweep {
+      0%,28% { stroke-dashoffset: 26; transform: scale(.92) }
+      69% { stroke-dashoffset: 0; transform: scale(1.05) }
+      84% { stroke-dashoffset: 0; transform: scale(.98) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    .mi_visibility_off_eye { --mi_visibility_off_move: mi_visibility_off_blink }
+    .mi_visibility_off_iris { --mi_visibility_off_move: mi_visibility_off_glance }
+    .mi_visibility_off_line { --mi_visibility_off_move: mi_visibility_off_sweep }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_visibility_off_load, svg.mi_visibility_off:hover .mi_visibility_off_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_visibility_off_move) .8s cubic-bezier(.42,0,.24,1);
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_visibility_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_visibility_off_line mi_visibility_off_load">
+        <g class="mi_visibility_off_replay">
+          <path d="M3.85 3.15 20.85 20.15" stroke="black" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="25 32"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_visibility_off_gap)">
+    <g class="mi_visibility_off_eye mi_visibility_off_load">
+      <g class="mi_visibility_off_replay">
+        <path fill="#48B5FF" d="M1.4 11.32C4.01 7.44 7.64 4.6 12 4.6S19.99 7.44 22.6 11.32Q23 12 22.6 12.68C19.99 16.56 16.36 19.4 12 19.4S4.01 16.56 1.4 12.68Q1 12 1.4 11.32Z"/>
+        <g class="mi_visibility_off_iris mi_visibility_off_load">
+          <g class="mi_visibility_off_replay">
+            <circle cx="12" cy="12" r="5.15" fill="white"/>
+            <circle cx="12" cy="12" r="3.14" fill="#0985F8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_visibility_off_line mi_visibility_off_load">
+    <g class="mi_visibility_off_replay">
+      <path d="M3.1 3.9 20.1 20.9" stroke="#0985F8" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="25 32"/>
+    </g>
+  </g>
+</svg>
