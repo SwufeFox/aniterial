@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_fitness_center">
+  <style>
+    .mi_fitness_center_bar {
+      transform-origin:12px 12px;
+      animation:mi_fitness_center_lift .8s ease-in-out
+    }
+    .mi_fitness_center_upper,.mi_fitness_center_lower {
+      animation:mi_fitness_center_rattle .8s ease-in-out
+    }
+    .mi_fitness_center_upper {transform-origin:6.7px 6.7px}
+    .mi_fitness_center_lower {transform-origin:17.3px 17.3px}
+    .mi_fitness_center_outer {animation-duration:.77s;animation-delay:.03s}
+    svg.mi_fitness_center:hover .mi_fitness_center_bar {animation-name:mi_fitness_center_press}
+    svg.mi_fitness_center:hover :is(.mi_fitness_center_upper,.mi_fitness_center_lower) {animation-name:mi_fitness_center_clatter}
+    @keyframes mi_fitness_center_lift {
+      15% {transform:translateY(1.15px) scale(1.02,.93) rotate(2deg)}
+      42% {transform:translateY(-2px) scale(.89,.92) rotate(-17deg)}
+      52% {transform:translateY(-1.85px) scale(.9,.93) rotate(-13deg);animation-timing-function:ease-in}
+      67% {transform:translateY(1.1px) scale(1.01,.95) rotate(1deg)}
+      72% {transform:translateY(1.65px) scale(1.04,.855) rotate(3deg)}
+      83% {transform:translateY(-.35px) scale(.98,1) rotate(-2deg)}
+      92% {transform:translateY(.18px) rotate(.7deg)}
+    }
+    @keyframes mi_fitness_center_press {
+      15% {transform:translateY(1.15px) scale(1.02,.93) rotate(2deg)}
+      42% {transform:translateY(-2px) scale(.89,.92) rotate(-17deg)}
+      52% {transform:translateY(-1.85px) scale(.9,.93) rotate(-13deg);animation-timing-function:ease-in}
+      67% {transform:translateY(1.1px) scale(1.01,.95) rotate(1deg)}
+      72% {transform:translateY(1.65px) scale(1.04,.855) rotate(3deg)}
+      83% {transform:translateY(-.35px) scale(.98,1) rotate(-2deg)}
+      92% {transform:translateY(.18px) rotate(.7deg)}
+    }
+    @keyframes mi_fitness_center_rattle {
+      18% {transform:translateY(.23px) rotate(-2deg)}
+      34% {transform:translateY(.48px) rotate(6deg)}
+      48% {transform:translateY(-.18px) rotate(-4deg)}
+      65% {transform:translateY(-.48px) rotate(-5deg)}
+      74% {transform:translateY(.42px) rotate(5deg)}
+      85% {transform:translateY(-.2px) rotate(-3deg)}
+      93% {transform:rotate(1deg)}
+    }
+    @keyframes mi_fitness_center_clatter {
+      18% {transform:translateY(.23px) rotate(-2deg)}
+      34% {transform:translateY(.48px) rotate(6deg)}
+      48% {transform:translateY(-.18px) rotate(-4deg)}
+      65% {transform:translateY(-.48px) rotate(-5deg)}
+      74% {transform:translateY(.42px) rotate(5deg)}
+      85% {transform:translateY(-.2px) rotate(-3deg)}
+      93% {transform:rotate(1deg)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_fitness_center g {animation:none!important}
+    }
+  </style>
+  <g class="mi_fitness_center_bar" fill="none" stroke="#FFC544" stroke-linecap="round">
+    <path stroke-width="2.45" d="M3.15 3.15 20.85 20.85"/>
+    <g stroke="#FF982C" stroke-width="2.85">
+      <g class="mi_fitness_center_upper mi_fitness_center_outer"><path d="M3.1 6.8 6.8 3.1"/></g>
+      <g class="mi_fitness_center_lower mi_fitness_center_outer"><path d="M17.2 20.9 20.9 17.2"/></g>
+    </g>
+    <g stroke-width="3.2">
+      <g class="mi_fitness_center_upper"><path d="M3.45 9.95 9.95 3.45"/></g>
+      <g class="mi_fitness_center_lower"><path d="M14.05 20.55 20.55 14.05"/></g>
+    </g>
+  </g>
+</svg>
