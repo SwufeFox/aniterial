@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_nights_stay" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_nights_stay_drift, .mi_nights_stay_breeze { transform-origin: 6.25px 17.75px }
+    .mi_nights_stay_rock, .mi_nights_stay_sway { transform-origin: 12.6px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_nights_stay_drift, svg.mi_nights_stay:hover .mi_nights_stay_breeze {
+        animation: mi_nights_stay_drift .8s ease-in-out
+      }
+      .mi_nights_stay_rock, svg.mi_nights_stay:hover .mi_nights_stay_sway {
+        animation: mi_nights_stay_rock .8s ease-in-out
+      }
+    }
+    @keyframes mi_nights_stay_drift {
+      0%, 100% { transform: none }
+      13% { transform: translate(-.46px,.06px) scale(.92,1.07) }
+      40% { transform: translate(3.2px,.38px) scale(1.11,.91) }
+      53% { transform: translate(3.55px,.21px) scale(.98,1.03) }
+      81% { transform: translate(-.33px,-.1px) scale(1.03,.98) }
+    }
+    @keyframes mi_nights_stay_rock {
+      0%, 15%, 100% { transform: none }
+      28% { transform: translateY(.24px) rotate(3deg) scale(1.02,.96) }
+      56% { transform: translate(-.26px,-.24px) rotate(-13deg) scale(.98,1.025) }
+      80% { transform: rotate(5deg) scale(1.01,.985) }
+      93% { transform: rotate(-1.4deg) }
+    }
+  </style>
+  <defs>
+    <path id="mi_nights_stay_cloud" d="M5 21a3.25 3.25 0 1 1 3.08-4.3A2.19 2.19 0 1 1 8.65 21Z"/>
+    <mask id="mi_nights_stay_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="#fff" d="M0 0H24V24H0Z"/>
+      <g class="mi_nights_stay_drift">
+        <g class="mi_nights_stay_breeze">
+          <use href="#mi_nights_stay_cloud" fill="#000" stroke="#000" stroke-width="2.8" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_nights_stay_gap)">
+    <g class="mi_nights_stay_rock">
+      <g class="mi_nights_stay_sway">
+        <path fill="#895DF4" d="M10.8 1.77C11.93 1.57 12.67 2.68 12.1 3.64A7.2 7.2 0 0 0 20.49 14.12C21.6 13.76 22.57 14.78 22.13 15.88C20.6 19.67 16.91 22.2 12.6 22.2C6.92 22.2 2.34 17.6 2.34 11.93C2.34 6.88 5.96 2.63 10.8 1.77Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_nights_stay_drift">
+    <g class="mi_nights_stay_breeze">
+      <use href="#mi_nights_stay_cloud" fill="#FFAD29"/>
+    </g>
+  </g>
+</svg>
