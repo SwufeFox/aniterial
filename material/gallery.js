@@ -511,5 +511,6 @@ const gallery = {
   "mi_thumb_down_alt": [3, "thumb_down_alt"],
   "mi_thumb_up_off_alt": [3, "thumb_up_off_alt"],
   "mi_thumb_down_off_alt": [3, "thumb_down_off_alt"],
-  "mi_thumbs_up_down": [3, "thumbs_up_down"]
+  "mi_thumbs_up_down": [3, "thumbs_up_down"],
+  "mi_heart_broken": [3, "heart_broken"]
 }
