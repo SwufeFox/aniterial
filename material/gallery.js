@@ -606,5 +606,6 @@ const gallery = {
   "mi_tablet_mac": [4, "tablet_mac"],
   "mi_phonelink": [4, "phonelink"],
   "mi_phonelink_erase": [4, "phonelink_erase"],
-  "mi_phonelink_lock": [4, "phonelink_lock"]
+  "mi_phonelink_lock": [4, "phonelink_lock"],
+  "mi_phonelink_off": [4, "phonelink_off"]
 }

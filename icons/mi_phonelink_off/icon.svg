@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_phonelink_off" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    svg.mi_phonelink_off .laptop { --motion:mi_phonelink_off_laptop; transform-origin:8px 18px }
+    svg.mi_phonelink_off .phone { --motion:mi_phonelink_off_phone; transform-origin:19.2px 13.5px }
+    svg.mi_phonelink_off .tab { --motion:mi_phonelink_off_tab; transform-origin:19.2px 15px }
+    svg.mi_phonelink_off .strike {
+      --motion:mi_phonelink_off_strike; transform-origin:3.25px 3.5px;
+      stroke-dasharray:27 30; stroke-linecap:round; fill:none
+    }
+    svg.mi_phonelink_off .again { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_phonelink_off .play, svg.mi_phonelink_off:hover .again {
+        animation:var(--motion) .8s cubic-bezier(.32,0,.26,1) both
+      }
+      svg.mi_phonelink_off:hover .play { animation-duration:0s }
+    }
+    @keyframes mi_phonelink_off_laptop {
+      0%,13% { transform:translate(.35px,0) }
+      29% { transform:translate(-.62px,1.15px) rotate(-5deg) scale(.95,1.045) }
+      47% { transform:translate(-.37px,.6px) rotate(-1deg) scale(1.03,.87) }
+      65% { transform:translate(.17px,-.21px) rotate(1.5deg) scale(.98,1.04) }
+      82% { transform:translate(-.06px,.08px) scale(1.01,.985) }
+      100% { transform:none }
+    }
+    @keyframes mi_phonelink_off_phone {
+      0%,32% { transform:translate(-.37px,0) }
+      49% { transform:translate(.57px,-1.8px) rotate(6deg) scale(.88,1.07) }
+      66% { transform:translate(-.14px,.32px) rotate(-3deg) scale(1.05,.91) }
+      82% { transform:translate(.08px,-.23px) rotate(1.4deg) scale(.97,1.03) }
+      100% { transform:none }
+    }
+    @keyframes mi_phonelink_off_tab {
+      0%,42% { transform:none }
+      54% { transform:translateY(.65px) scaleX(.69) }
+      70% { transform:translateY(-.8px) scaleX(1.09) }
+      86% { transform:translateY(.17px) scaleX(.94) }
+      100% { transform:none }
+    }
+    @keyframes mi_phonelink_off_strike {
+      0%,8% { stroke-dashoffset:29; opacity:0; transform:scale(1) }
+      14% { opacity:1 }
+      51% { stroke-dashoffset:0; transform:scale(1.055) }
+      65% { transform:scale(.965) }
+      81% { transform:scale(1.014) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_phonelink_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="strike play" stroke="black" stroke-width="3.9">
+        <g class="again"><path d="M3.25 3.5 20.35 20.6"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_phonelink_off_gap)">
+    <g class="laptop play">
+      <g class="again">
+        <path d="M2.55 17.5V7.65A2.6 2.6 0 0 1 5.15 5.05H12.2A2.5 2.5 0 0 1 14.7 7.55V17.5H12.8V7.8A.85.85 0 0 0 11.95 6.95H5.3A.85.85 0 0 0 4.45 7.8V17.5Z"/>
+        <rect x="1.5" y="16.7" width="13.6" height="2.35" rx="1.175"/>
+      </g>
+    </g>
+    <g class="phone play">
+      <g class="again">
+        <path fill-rule="evenodd" d="M18.05 8H20.35A2.15 2.15 0 0 1 22.5 10.15V16.9A2.15 2.15 0 0 1 20.35 19.05H18.05A2.15 2.15 0 0 1 15.9 16.9V10.15A2.15 2.15 0 0 1 18.05 8ZM18.25 9.6A.8.8 0 0 0 17.45 10.4V16.65A.8.8 0 0 0 18.25 17.45H20.15A.8.8 0 0 0 20.95 16.65V10.4A.8.8 0 0 0 20.15 9.6Q20.15 10.4 19.45 10.4H18.95Q18.25 10.4 18.25 9.6Z"/>
+        <g class="tab play">
+          <g class="again"><rect x="18.25" y="14.5" width="1.9" height="1" rx=".5"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="strike play" stroke="#6137D9" stroke-width="2.15">
+    <g class="again"><path d="M3.25 3.5 20.35 20.6"/></g>
+  </g>
+</svg>
