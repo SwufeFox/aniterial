@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_vpn_lock" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_vpn_lock .earth {
+      transform-origin:11.65px 12.35px;
+      --start:translateX(-.43px) rotate(7deg) scale(.97);
+      --wind:translateX(-.48px) rotate(9.5deg) scale(.98,1.015);
+      --catch:translateX(.13px) rotate(-2deg);
+      --press:rotate(2.5deg) scale(1.036,.958);
+      --lift:rotate(-1.2deg) scale(.986,1.02);
+      --ease:rotate(.45deg);
+    }
+    svg.mi_vpn_lock .bow {
+      transform-origin:17.1px 6.23px;
+      --start:translateY(-.22px) rotate(-11deg);
+      --wind:translateY(-.34px) rotate(-15deg);
+      --catch:translateY(.1px);
+      --press:translateY(.45px) scale(1,.9);
+      --lift:translateY(-.26px) scale(1,1.05);
+      --ease:translateY(.09px);
+    }
+    svg.mi_vpn_lock .case {
+      transform-origin:19px 7.4px;
+      --start:translateY(.75px) scale(.96);
+      --wind:translateY(1.1px) rotate(4deg) scale(.95,1.04);
+      --catch:translateY(-.15px) scale(.96,1.05);
+      --press:translateY(.38px) scale(1.125,.82);
+      --lift:translateY(-.21px) scale(.945,1.09);
+      --ease:translateY(.07px) scale(1.025,.96);
+    }
+    svg.mi_vpn_lock .keyhole {
+      transform-origin:19px 7.4px;
+      --start:scale(.6);
+      --wind:scale(.7);
+      --catch:scale(.92);
+      --press:scale(.79);
+      --lift:scale(1.23);
+      --ease:scale(.94);
+    }
+    @keyframes mi_vpn_lock_close {
+      0%{transform:var(--start)} 23%{transform:var(--wind)}
+      48%{transform:var(--catch)} 57%{transform:var(--press)}
+      71%{transform:var(--lift)} 85%{transform:var(--ease)} 100%{transform:none}
+    }
+    @keyframes mi_vpn_lock_replay {
+      0%{transform:var(--start)} 23%{transform:var(--wind)}
+      48%{transform:var(--catch)} 57%{transform:var(--press)}
+      71%{transform:var(--lift)} 85%{transform:var(--ease)} 100%{transform:none}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_vpn_lock g {animation:mi_vpn_lock_close .8s cubic-bezier(.37,0,.27,1) both}
+      svg.mi_vpn_lock .keyhole {animation-duration:.66s;animation-delay:.14s}
+      svg.mi_vpn_lock:hover g {animation-name:mi_vpn_lock_replay}
+    }
+  </style>
+  <g class="earth" fill="#339CFF">
+    <path fill-rule="evenodd" d="M14.25 3.43C14.25 2.9 13.98 2.55 13.45 2.45A10.08 10.08 0 1 0 21.72 11.98C21.7 11.33 21.33 10.97 20.74 10.97C20.16 10.97 19.77 11.4 19.78 12.02C19.84 14 19.22 15.85 18.13 17.28C17.97 16.48 17.38 16 16.5 16H15.8Q15.12 16 15.12 15.31V14.96Q15.12 13.31 13.52 13.31H13Q12.21 13.31 12.21 12.52V12.23Q12.21 10.86 10.8 10.86H9.51Q8.83 10.86 8.83 10.16V9.67Q8.83 8.98 9.51 8.98H10.31Q11.87 8.98 11.87 7.5V7.09Q11.87 6.45 12.48 6.45Q14.25 6.45 14.25 4.7ZM3.78 10.31A8.13 8.13 0 0 0 10.68 20.49Q11.58 20.59 11.58 19.79V19.31Q11.58 18.63 10.92 18.63H10.73Q9.01 18.63 9.01 16.88V16.47Q9.01 15.23 10.04 15.05Q10.54 14.96 10.54 14.35V14.21Q10.54 13.19 9.47 13.19H7.86Q6.39 13.19 6.29 12.11Q6.25 11.63 5.62 11.63H5.34Q4.12 11.63 3.78 10.31Z"/>
+  </g>
+  <g class="bow" fill="none" stroke="#1166EA" stroke-width="1.48" stroke-linecap="round">
+    <path d="M17.1 6.23V4.37C17.1 1.79 20.9 1.79 20.9 4.37V4.97"/>
+  </g>
+  <g class="case">
+    <path fill="#1166EA" d="M19 4.7C21.64 4.7 22.46 5.13 22.46 7.36C22.46 9.23 21.75 10.18 20.28 9.98Q19 9.77 17.72 9.98C16.25 10.18 15.54 9.23 15.54 7.36C15.54 5.13 16.36 4.7 19 4.7Z"/>
+    <g class="keyhole" fill="#fff">
+      <path d="M18.47 7.65A1 1 0 1 1 19.53 7.65V8.42A.53 .53 0 0 1 18.47 8.42Z"/>
+    </g>
+  </g>
+</svg>
