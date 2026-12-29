@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_brightness_medium" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_brightness_medium_spring {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      17% { transform: rotate(-7deg) scale(1.035,.85); }
+      38% { transform: rotate(8deg) scale(.95,1.04); }
+      57% { transform: rotate(-3deg) scale(1.02,.965); }
+      77% { transform: rotate(1deg) scale(.99,1.012); }
+    }
+    @keyframes mi_brightness_medium_reveal {
+      0%, 7%, 100% { transform: rotate(0deg) scale(1); }
+      27% { transform: rotate(-12deg) scale(.075,.84); }
+      49% { transform: rotate(9deg) scale(1.13,1.035); }
+      68% { transform: rotate(-4deg) scale(.91,.99); }
+      84% { transform: rotate(1.6deg) scale(1.035,1); }
+    }
+    @keyframes mi_brightness_medium_rim {
+      0%, 12%, 100% { transform: translateY(0); }
+      29% { transform: translateY(.75px); }
+      52% { transform: translateY(-.52px); }
+      73% { transform: translateY(.2px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_brightness_medium g { transform-origin: 12px 12px; }
+      .mi_brightness_medium_body, svg.mi_brightness_medium:hover .mi_brightness_medium_bodyReplay {
+        animation: mi_brightness_medium_spring .8s ease-in-out;
+      }
+      .mi_brightness_medium_half, svg.mi_brightness_medium:hover .mi_brightness_medium_halfReplay {
+        animation: mi_brightness_medium_reveal .8s ease-in-out;
+      }
+      .mi_brightness_medium_edge, svg.mi_brightness_medium:hover .mi_brightness_medium_edgeReplay {
+        animation: mi_brightness_medium_rim .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_brightness_medium_sun" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24" mask-type="luminance">
+      <path fill="white" d="M10.73 2.13a1.8 1.8 0 0 1 2.54 0l2 2h2.8a1.8 1.8 0 0 1 1.8 1.8v2.8l2 2a1.8 1.8 0 0 1 0 2.54l-2 2v2.8a1.8 1.8 0 0 1-1.8 1.8h-2.8l-2 2a1.8 1.8 0 0 1-2.54 0l-2-2h-2.8a1.8 1.8 0 0 1-1.8-1.8v-2.8l-2-2a1.8 1.8 0 0 1 0-2.54l2-2v-2.8a1.8 1.8 0 0 1 1.8-1.8h2.8Z"/>
+      <g class="mi_brightness_medium_half">
+        <g class="mi_brightness_medium_halfReplay">
+          <path fill="black" d="M12 7.1a.96.96 0 0 1 1.15-.94 5.95 5.95 0 0 1 0 11.68.96.96 0 0 1-1.15-.94Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_brightness_medium_body">
+    <g class="mi_brightness_medium_bodyReplay">
+      <g mask="url(#mi_brightness_medium_sun)">
+        <rect width="24" height="24" fill="#FFC544"/>
+        <g class="mi_brightness_medium_edge">
+          <g class="mi_brightness_medium_edgeReplay">
+            <path fill="#E1AB44" d="M4 16.25Q4.48 18.4 6.55 18.4H8.1C9.98 18.4 10.2 20.77 12 20.77S14.02 18.4 15.9 18.4H17.45Q19.52 18.4 20 16.25V24H4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
