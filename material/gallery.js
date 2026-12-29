@@ -410,5 +410,6 @@ const gallery = {
   "mi_dialer_sip": [3, "dialer_sip"],
   "mi_phone_callback": [3, "phone_callback"],
   "mi_phone_disabled": [3, "phone_disabled"],
-  "mi_phone_enabled": [3, "phone_enabled"]
+  "mi_phone_enabled": [3, "phone_enabled"],
+  "mi_phone_forwarded": [3, "phone_forwarded"]
 }
