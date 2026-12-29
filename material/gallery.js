@@ -1414,5 +1414,6 @@ const gallery = {
   "mi_transit_enterexit": [7, "transit_enterexit"],
   "mi_outlined_flag": [7, "outlined_flag"],
   "mi_flag_circle": [7, "flag_circle"],
-  "mi_emoji_flags": [7, "emoji_flags"]
+  "mi_emoji_flags": [7, "emoji_flags"],
+  "mi_car_crash": [7, "car_crash"]
 }
