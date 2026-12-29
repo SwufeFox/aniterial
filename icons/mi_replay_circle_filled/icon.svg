@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128" class="mi_replay_circle_filled" role="img" aria-label="Replay">
+  <style>
+    @keyframes mi_replay_circle_filled_press {
+      0%,100% { transform:scale(1) }
+      14% { transform:scale(1.04,.91) }
+      31% { transform:scale(.965,1.04) }
+      53% { transform:scale(1) }
+      68% { transform:scale(1.028,.962) }
+      82% { transform:scale(.988,1.015) }
+    }
+    @keyframes mi_replay_circle_filled_spin {
+      0% { transform:rotate(0deg) }
+      14% { transform:rotate(21deg); animation-timing-function:cubic-bezier(.44,0,.19,1) }
+      67% { transform:rotate(-384deg) }
+      82% { transform:rotate(-352deg) }
+      93% { transform:rotate(-362deg) }
+      100% { transform:rotate(-360deg) }
+    }
+    @keyframes mi_replay_circle_filled_snap {
+      0%,12%,100% { transform:scale(1) }
+      24% { transform:rotate(6deg) scale(.82,1.09) }
+      44% { transform:rotate(-3deg) scale(1.18,.91) }
+      61% { transform:scale(1) }
+      73% { transform:rotate(-9deg) scale(1.2,.95) }
+      87% { transform:rotate(4deg) scale(.93,1.08) }
+      95% { transform:scale(1.04,.98) }
+    }
+    .mi_replay_circle_filled_base, svg.mi_replay_circle_filled:hover .mi_replay_circle_filled_base2 {
+      transform-origin:12px 12px;
+      animation:mi_replay_circle_filled_press .8s ease-in-out;
+    }
+    .mi_replay_circle_filled_arrow, svg.mi_replay_circle_filled:hover .mi_replay_circle_filled_arrow2 {
+      transform-origin:12px 12.4px;
+      animation:mi_replay_circle_filled_spin .8s ease-in-out;
+    }
+    .mi_replay_circle_filled_tip, svg.mi_replay_circle_filled:hover .mi_replay_circle_filled_tip2 {
+      transform-origin:12.6px 7.1px;
+      animation:mi_replay_circle_filled_snap .8s ease-in-out;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_replay_circle_filled g { animation:none !important }
+    }
+  </style>
+  <g class="mi_replay_circle_filled_base">
+    <g class="mi_replay_circle_filled_base2">
+      <circle cx="12" cy="12" r="10.4" fill="#FFC544"/>
+      <path fill="#FF9E00" d="M21.98 9.08A10.4 10.4 0 0 1 6.6 20.89A11.3 11.3 0 0 0 21.98 9.08Z"/>
+      <g class="mi_replay_circle_filled_arrow">
+        <g class="mi_replay_circle_filled_arrow2">
+          <path d="M6.7 12.4A5.3 5.3 0 1 0 12 7.1" fill="none" stroke="#FFF" stroke-width="2.35" stroke-linecap="round"/>
+          <g class="mi_replay_circle_filled_tip">
+            <g class="mi_replay_circle_filled_tip2">
+              <path fill="#FFF" d="M8.72 6.49 12.05 4.35Q13.12 3.68 13.12 4.97V9.23Q13.12 10.52 12.05 9.85L8.72 7.71Q7.78 7.1 8.72 6.49Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

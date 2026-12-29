@@ -1148,5 +1148,6 @@ const gallery = {
   "mi_forward_30": [4, "forward_30"],
   "mi_replay_5": [4, "replay_5"],
   "mi_replay_10": [4, "replay_10"],
-  "mi_replay_30": [4, "replay_30"]
+  "mi_replay_30": [4, "replay_30"],
+  "mi_replay_circle_filled": [4, "replay_circle_filled"]
 }
