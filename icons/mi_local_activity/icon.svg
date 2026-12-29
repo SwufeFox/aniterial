@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_activity" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_local_activity_present {
+      0% { transform: translate(-1.35px,4.5px) rotate(-12deg) scale(.76,.64) }
+      27% { transform: translateY(-.85px) rotate(3deg) scale(.985,1.05) }
+      41% { transform: rotate(-1.2deg) }
+      52% { transform: translateY(1.1px) scale(1.055,.86) }
+      68% { transform: translateY(-.46px) rotate(.9deg) scale(.98,1.045) }
+      82% { transform: translateY(.18px) scale(1.01,.98) }
+      100% { transform: none }
+    }
+    @keyframes mi_local_activity_press {
+      0% { transform: scaleY(.8) }
+      30% { transform: scaleY(1.16) }
+      42%,100% { transform: none }
+      54% { transform: scaleY(.72) }
+      71% { transform: scaleY(1.14) }
+      86% { transform: scaleY(.95) }
+    }
+    @keyframes mi_local_activity_stamp {
+      0%,18% { transform: translateY(-2px) rotate(-24deg) scale(.1); opacity: 0 }
+      29% { opacity: 1 }
+      36% { transform: translateY(-.52px) rotate(7deg) scale(1.21); animation-timing-function: ease-in }
+      52% { transform: translateY(.15px) rotate(-2deg) scale(.87,.81) }
+      69% { transform: translateY(-.2px) rotate(3deg) scale(1.08) }
+      84% { transform: rotate(-1deg) scale(.97) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_local_activity_ticket, svg.mi_local_activity:hover .mi_local_activity_offer {
+        transform-origin: 12px 12px;
+        animation: mi_local_activity_present .8s cubic-bezier(.27,.05,.28,1)
+      }
+      .mi_local_activity_lip, svg.mi_local_activity:hover .mi_local_activity_edge {
+        transform-origin: 12px 16px;
+        animation: mi_local_activity_press .8s ease-in-out
+      }
+      .mi_local_activity_star, svg.mi_local_activity:hover .mi_local_activity_mark {
+        transform-origin: 12px 11.4px;
+        animation: mi_local_activity_stamp .8s cubic-bezier(.26,.05,.28,1)
+      }
+      svg.mi_local_activity:hover .mi_local_activity_load { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_local_activity_offer">
+    <g class="mi_local_activity_ticket mi_local_activity_load">
+      <g class="mi_local_activity_edge">
+        <g class="mi_local_activity_lip mi_local_activity_load">
+          <path fill="#06AC79" d="M1.65 16H22.35V16.15C22.35 18.03 20.93 19.45 19.05 19.45H4.95C3.07 19.45 1.65 18.03 1.65 16.15Z"/>
+        </g>
+      </g>
+      <path fill="#22CA91" d="M4.95 4.55H19.05C20.93 4.55 22.35 5.97 22.35 7.85V9.16Q22.35 9.55 21.96 9.62C20.85 9.81 20.03 10.75 20.03 11.9S20.85 13.99 21.96 14.18Q22.35 14.25 22.35 14.64V16C22.35 17.23 21.16 18.1 19.78 18.1H4.22C2.84 18.1 1.65 17.23 1.65 16V14.64Q1.65 14.25 2.04 14.18C3.15 13.99 3.97 13.05 3.97 11.9S3.15 9.81 2.04 9.62Q1.65 9.55 1.65 9.16V7.85C1.65 5.97 3.07 4.55 4.95 4.55Z"/>
+      <g class="mi_local_activity_mark">
+        <g class="mi_local_activity_star mi_local_activity_load">
+          <path fill="#FFF" d="M12 6.55C12.35 6.55 12.62 6.76 12.75 7.1L13.61 9.19Q13.7 9.42 13.95 9.43L16.28 9.56C17.03 9.6 17.3 10.52 16.73 11.01L14.93 12.52Q14.73 12.69 14.8 12.94L15.4 15.16C15.6 15.9 14.83 16.45 14.2 16.04L12.24 14.77Q12 14.61 11.76 14.77L9.8 16.04C9.17 16.45 8.4 15.9 8.6 15.16L9.2 12.94Q9.27 12.69 9.07 12.52L7.27 11.01C6.7 10.52 6.97 9.6 7.72 9.56L10.05 9.43Q10.3 9.42 10.39 9.19L11.25 7.1C11.38 6.76 11.65 6.55 12 6.55Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
