@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_code_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_code_off .left { --mi_code_off_move:mi_code_off_left; transform-origin:5px 12px }
+    svg.mi_code_off .right { --mi_code_off_move:mi_code_off_right; transform-origin:19px 12px }
+    svg.mi_code_off .strike { --mi_code_off_move:mi_code_off_cut; transform-origin:3.95px 3.95px }
+    svg.mi_code_off .part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_code_off .part, svg.mi_code_off:hover .part > g {
+        animation:var(--mi_code_off_move) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_code_off_left {
+      0%,84%,100% { transform:none }
+      15% { transform:translate(.7px,-.2px) scale(1.05,.95) }
+      30% { transform:translate(-1.05px,.9px) rotate(-8deg) scale(.81,1.1) }
+      48% { transform:translate(.18px,-.2px) rotate(3deg) scale(1.06,.95) }
+      64% { transform:translate(-.13px,.1px) rotate(-1deg) scale(.98,1.02) }
+    }
+    @keyframes mi_code_off_right {
+      0%,15%,100% { transform:none }
+      34% { transform:translate(-.7px,.2px) scale(1.05,.95) }
+      49% { transform:translate(1.05px,-.9px) rotate(-8deg) scale(.81,1.1) }
+      67% { transform:translate(-.18px,.2px) rotate(3deg) scale(1.06,.95) }
+      83% { transform:translate(.13px,-.1px) rotate(-1deg) scale(.98,1.02) }
+    }
+    @keyframes mi_code_off_cut {
+      0% { stroke-dashoffset:25; transform:scale(.2); opacity:0 }
+      10% { stroke-dashoffset:23; transform:scale(1); opacity:1; animation-timing-function:linear }
+      51% { stroke-dashoffset:0; transform:scale(1.05) }
+      66% { transform:scale(.975) }
+      80% { transform:scale(1.01) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+  </style>
+  <g fill="#977AFF">
+    <g class="part left">
+      <g>
+        <path d="M4.99 7.99 7.11 10.11 5.22 12 8.26 15.04a1.5 1.5 0 0 1-2.12 2.12l-4.1-4.1a1.5 1.5 0 0 1 0-2.12Z"/>
+      </g>
+    </g>
+    <g class="part right">
+      <g>
+        <path d="M19.01 16.01 16.89 13.89 18.78 12 15.74 8.96a1.5 1.5 0 0 1 2.12-2.12l4.1 4.1a1.5 1.5 0 0 1 0 2.12Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="part strike" stroke="#6949DD" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="25">
+    <g>
+      <path d="M3.95 3.95 20.05 20.05"/>
+    </g>
+  </g>
+</svg>
