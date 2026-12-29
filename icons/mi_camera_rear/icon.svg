@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_camera_rear">
+  <style>
+    .mi_camera_rear_phone { transform-origin: 12px 18.6px; --mi_camera_rear_motion: mi_camera_rear_snap }
+    .mi_camera_rear_lens { transform-origin: 12px 5.7px; --mi_camera_rear_motion: mi_camera_rear_focus }
+    .mi_camera_rear_arrow { transform-origin: 9.15px 21.2px; --mi_camera_rear_motion: mi_camera_rear_slide }
+    .mi_camera_rear_dash { transform-origin: 16.7px 21.2px; --mi_camera_rear_motion: mi_camera_rear_follow }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_camera_rear_part > g { transform-origin: inherit }
+      .mi_camera_rear_part > g, svg.mi_camera_rear:hover .mi_camera_rear_part {
+        animation: var(--mi_camera_rear_motion) 800ms ease-in-out;
+      }
+      svg.mi_camera_rear:hover .mi_camera_rear_part > g { transform: none !important }
+    }
+    @keyframes mi_camera_rear_snap {
+      0%, 100% { transform: none }
+      18% { transform: scale(1.075,.935) }
+      37% { transform: scale(.962,1.036) }
+      57% { transform: scale(1.022,.981) }
+      76% { transform: scale(.992,1.008) }
+    }
+    @keyframes mi_camera_rear_focus {
+      0%, 100% { transform: none }
+      16% { transform: scale(.49) }
+      35% { transform: scale(1.41) }
+      52% { transform: scale(.81) }
+      68% { transform: scale(1.1) }
+      83% { transform: scale(.97) }
+    }
+    @keyframes mi_camera_rear_slide {
+      0%, 100% { transform: none }
+      18% { transform: translateX(-1.35px) scale(.87,1.07) }
+      33% { transform: translateX(.2px) scale(1.08,.94) }
+      48% { transform: translateX(2.45px) scale(.94,1.06) }
+      70% { transform: translateX(-.44px) scale(1.045,.97) }
+      85% { transform: translateX(.16px) }
+    }
+    @keyframes mi_camera_rear_follow {
+      0%, 33%, 100% { transform: none }
+      48% { transform: translateX(2.05px) scale(.72,1.21) }
+      58% { transform: translateX(2.64px) scale(1.11,.91) }
+      77% { transform: translateX(-.32px) scale(.93,1.05) }
+      90% { transform: translateX(.09px) }
+    }
+  </style>
+  <g class="mi_camera_rear_part mi_camera_rear_phone">
+    <g>
+      <rect x="5.1" y="1.4" width="13.8" height="17.2" rx="3" fill="#977AFF"/>
+      <g class="mi_camera_rear_part mi_camera_rear_lens">
+        <g><circle cx="12" cy="5.7" r="2" fill="#fff"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="#6938F5">
+    <g class="mi_camera_rear_part mi_camera_rear_arrow">
+      <g>
+        <path d="M6 20.3H10.1V19.9C10.1 19.57 10.36 19.3 10.69 19.3Q10.89 19.3 11.07 19.43L12.92 20.65Q13.2 20.83 13.2 21.2Q13.2 21.57 12.92 21.75L11.07 22.97Q10.89 23.1 10.69 23.1C10.36 23.1 10.1 22.83 10.1 22.5V22.1H6A.9 .9 0 0 1 6 20.3Z"/>
+      </g>
+    </g>
+    <g class="mi_camera_rear_part mi_camera_rear_dash">
+      <g><rect x="14.5" y="20.3" width="4.4" height="1.8" rx=".9"/></g>
+    </g>
+  </g>
+</svg>
