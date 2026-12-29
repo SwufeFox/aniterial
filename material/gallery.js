@@ -1905,5 +1905,6 @@ const gallery = {
   "mi_23mp": [4, "23mp"],
   "mi_24mp": [4, "24mp"],
   "mi_mp": [4, "mp"],
-  "mi_30fps": [4, "30fps"]
+  "mi_30fps": [4, "30fps"],
+  "mi_30fps_select": [4, "30fps_select"]
 }
