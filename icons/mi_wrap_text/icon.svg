@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_wrap_text">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wrap_text .mi_wrap_text_part,
+      svg.mi_wrap_text:hover .mi_wrap_text_part > path {
+        transform-origin: var(--mi_wrap_text_origin);
+        animation: var(--mi_wrap_text_motion) .8s cubic-bezier(.32,0,.22,1) both;
+      }
+      @keyframes mi_wrap_text_first {
+        0% { stroke-dashoffset: 20; transform: scale(.9,1.2) }
+        24% { stroke-dashoffset: 0; transform: scale(1.025,.9) }
+        34% { transform: scale(.985,1.055) }
+        45%,100% { transform: scale(1) }
+      }
+      @keyframes mi_wrap_text_second {
+        0%,14% { stroke-dashoffset: 20; transform: scale(1,1.16) }
+        37% { stroke-dashoffset: 0; transform: scale(1.04,.9) }
+        47%,100% { transform: scale(1) }
+      }
+      @keyframes mi_wrap_text_turn {
+        0%,33% { stroke-dashoffset: 20; animation-timing-function: cubic-bezier(.36,.1,.52,.92) }
+        62% { stroke-dashoffset: 0; transform: scale(1.055,.97) }
+        72% { transform: scale(.96,1.02) }
+        83%,100% { transform: scale(1) }
+      }
+      @keyframes mi_wrap_text_arrive {
+        0%,54% { transform: translateX(2.6px) scale(0) }
+        68% { transform: translateX(-.24px) scale(1.14,.86) }
+        76% { transform: translateX(.14px) scale(.93,1.1) }
+        85% { transform: scale(1.035,.975) }
+        96%,100% { transform: scale(1) }
+      }
+      @keyframes mi_wrap_text_last {
+        0%,64% { transform: scale(0,.66) }
+        80% { transform: scale(1.12,.86) }
+        89% { transform: scale(.94,1.07) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <g fill="none" stroke="#339CFF" stroke-width="3" stroke-linecap="round">
+    <g stroke-dasharray="19 24">
+      <g class="mi_wrap_text_part" style="--mi_wrap_text_motion:mi_wrap_text_first;--mi_wrap_text_origin:3px 4.25px">
+        <path d="M3 4.25H20.75"/>
+      </g>
+      <g class="mi_wrap_text_part" style="--mi_wrap_text_motion:mi_wrap_text_turn;--mi_wrap_text_origin:16px 11.25px">
+        <path stroke="#087BEB" d="M15.5 11.25H17.5a3.5 3.5 0 0 1 0 7H14"/>
+      </g>
+      <g class="mi_wrap_text_part" style="--mi_wrap_text_motion:mi_wrap_text_second;--mi_wrap_text_origin:3px 11.25px">
+        <path d="M3 11.25H16.25"/>
+      </g>
+    </g>
+    <g class="mi_wrap_text_part" style="--mi_wrap_text_motion:mi_wrap_text_last;--mi_wrap_text_origin:1.5px 18.25px">
+      <path d="M3 18.25H6.25"/>
+    </g>
+  </g>
+  <g class="mi_wrap_text_part" style="--mi_wrap_text_motion:mi_wrap_text_arrive;--mi_wrap_text_origin:15.25px 18.25px">
+    <path fill="#087BEB" d="M10.76 17.49 13.82 15.06C14.42 14.58 15.25 15 15.25 15.76V20.74C15.25 21.5 14.42 21.92 13.82 21.44L10.76 19.01C10.27 18.62 10.27 17.88 10.76 17.49Z"/>
+  </g>
+</svg>

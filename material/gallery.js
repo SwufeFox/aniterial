@@ -1031,5 +1031,6 @@ const gallery = {
   "mi_format_quote": [2, "format_quote"],
   "mi_notes": [2, "notes"],
   "mi_subject": [2, "subject"],
-  "mi_short_text": [2, "short_text"]
+  "mi_short_text": [2, "short_text"],
+  "mi_wrap_text": [2, "wrap_text"]
 }
