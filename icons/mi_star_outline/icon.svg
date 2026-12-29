@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_star_outline">
+  <style>
+    svg.mi_star_outline .bounce { --motion:mi_star_outline_bounce; transform-origin:12px 12px }
+    svg.mi_star_outline .trace { --motion:mi_star_outline_trace }
+    svg.mi_star_outline .glint { --motion:mi_star_outline_glint; transform-origin:12px 12.4px }
+    svg.mi_star_outline .wave { --motion:mi_star_outline_wave }
+    svg.mi_star_outline:hover .wave { --motion:mi_star_outline_wave_replay }
+    svg.mi_star_outline .start, svg.mi_star_outline:hover .replay {
+      animation:var(--motion) .8s cubic-bezier(.35,0,.25,1)
+    }
+    @keyframes mi_star_outline_bounce {
+      0% { transform:translateY(.8px) rotate(-11deg) scale(.76,.68) }
+      38% { transform:rotate(3deg) scale(.95,1.01) }
+      56% { transform:translateY(.65px) scale(1.045,.9) }
+      70% { transform:translateY(-.24px) scale(.98,1.06) }
+      85% { transform:scale(1.018,.977) }
+      100% { transform:none }
+    }
+    @keyframes mi_star_outline_trace {
+      0% { stroke-dasharray:105 110; stroke-dashoffset:105; animation-timing-function:cubic-bezier(.35,.15,.45,1) }
+      57%,100% { stroke-dasharray:105 110; stroke-dashoffset:0 }
+    }
+    @keyframes mi_star_outline_wave {
+      0%,41% { transform:translateY(4px) }
+      64% { transform:translateY(-.34px) }
+      88%,100% { transform:none }
+    }
+    @keyframes mi_star_outline_wave_replay {
+      0%,41% { transform:translateY(4px) }
+      64% { transform:translateY(-.34px) }
+      88%,100% { transform:none }
+    }
+    @keyframes mi_star_outline_glint {
+      0%,53% { fill-opacity:0; transform:rotate(-35deg) scale(.01) }
+      66% { fill-opacity:1; transform:rotate(4deg) scale(1.12) }
+      74% { fill-opacity:1; transform:rotate(-4deg) scale(.9) }
+      94% { fill-opacity:0; transform:rotate(42deg) scale(.01) }
+      100% { fill-opacity:0; transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_star_outline .start, svg.mi_star_outline:hover .replay { animation:none }
+    }
+  </style>
+  <defs>
+    <path id="mi_star_outline_ring" pathLength="100" d="
+      M12 2.95
+      C12.64 2.95 13.04 3.4 13.36 4.14
+      L14.74 7.26 Q15.04 7.97 15.9 8.04
+      L19.84 8.38 C21.25 8.51 21.8 9.91 20.63 10.97
+      L17.49 13.76 Q16.88 14.3 17.08 15.14
+      L18.02 19.01 C18.44 20.79 17.2 21.64 15.72 20.74
+      L12.85 18.99 Q12 18.47 11.15 18.99
+      L8.28 20.74 C6.8 21.64 5.56 20.79 5.98 19.01
+      L6.92 15.14 Q7.12 14.3 6.51 13.76
+      L3.37 10.97 C2.2 9.91 2.75 8.51 4.16 8.38
+      L8.1 8.04 Q8.96 7.97 9.26 7.26
+      L10.64 4.14 C10.96 3.4 11.36 2.95 12 2.95 Z"/>
+    <clipPath id="mi_star_outline_tips">
+      <path class="start wave" d="M3 16.5 C6.5 23.7 8.05 18.65 12 20.41 C15.95 18.65 17.5 23.7 21 16.5 V24 H3 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="start bounce">
+    <g class="replay bounce">
+      <g class="start trace" fill="none" stroke-width="2.16" stroke-linejoin="round" stroke-linecap="round">
+        <g class="replay trace">
+          <use href="#mi_star_outline_ring" stroke="#FFC544"/>
+          <use href="#mi_star_outline_ring" stroke="#E1AB44" clip-path="url(#mi_star_outline_tips)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="start glint" fill="#FFC544" fill-opacity="0">
+    <g class="replay glint">
+      <path d="M12 9.15 C12.36 11.37 13.03 12.04 15.25 12.4 C13.03 12.76 12.36 13.43 12 15.65 C11.64 13.43 10.97 12.76 8.75 12.4 C10.97 12.04 11.64 11.37 12 9.15 Z"/>
+    </g>
+  </g>
+</svg>

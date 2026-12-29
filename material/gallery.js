@@ -515,5 +515,6 @@ const gallery = {
   "mi_heart_broken": [3, "heart_broken"],
   "mi_volunteer_activism": [3, "volunteer_activism"],
   "mi_star_border": [3, "star_border"],
-  "mi_star_half": [3, "star_half"]
+  "mi_star_half": [3, "star_half"],
+  "mi_star_outline": [3, "star_outline"]
 }
