@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_watch_off">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_watch_off .upper, svg.mi_watch_off:hover .upper > g {
+        transform-origin: 12px 7.8px;
+        animation: mi_watch_off_upper .8s ease-in-out both;
+      }
+      svg.mi_watch_off .lower, svg.mi_watch_off:hover .lower > g {
+        transform-origin: 12px 16.2px;
+        animation: mi_watch_off_lower .8s ease-in-out both;
+      }
+      svg.mi_watch_off .case, svg.mi_watch_off:hover .case > g {
+        transform-origin: 12px 12px;
+        animation: mi_watch_off_case .8s ease-in-out both;
+      }
+      svg.mi_watch_off .slash, svg.mi_watch_off:hover .slash > g {
+        transform-origin: 12px 12px;
+        animation: mi_watch_off_slash .8s cubic-bezier(.42,0,.24,1) both;
+      }
+    }
+    @keyframes mi_watch_off_upper {
+      0%, 13%, 92%, 100% { transform: none }
+      32% { transform: translateX(.55px) rotate(-7deg) scale(1.08,.71) }
+      53% { transform: translateX(-.2px) rotate(3deg) scale(.96,1.05) }
+      73% { transform: rotate(-1deg) scale(1.01,.97) }
+    }
+    @keyframes mi_watch_off_lower {
+      0%, 35%, 100% { transform: none }
+      55% { transform: translateX(-.45px) rotate(-8deg) scale(1.08,.7) }
+      72% { transform: translateX(.22px) rotate(3deg) scale(.96,1.05) }
+      87% { transform: rotate(-1deg) scale(1.01,.97) }
+    }
+    @keyframes mi_watch_off_case {
+      0%, 18%, 97%, 100% { transform: none }
+      39% { transform: translate(.42px,.5px) rotate(45deg) scale(.86,1.09) rotate(-45deg) }
+      57% { transform: translate(-.2px,-.22px) rotate(45deg) scale(1.09,.93) rotate(-45deg) }
+      73% { transform: rotate(45deg) scale(.96,1.03) rotate(-45deg) }
+      86% { transform: rotate(45deg) scale(1.014,.989) rotate(-45deg) }
+    }
+    @keyframes mi_watch_off_slash {
+      0%, 8% { stroke-dashoffset: 29; transform: none }
+      60% { stroke-dashoffset: 0; transform: translate(.52px,.52px) }
+      76% { stroke-dashoffset: 0; transform: translate(-.19px,-.19px) }
+      88% { stroke-dashoffset: 0; transform: translate(.065px,.065px) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_watch_off_gap" x="0" y="0" width="24" height="24" maskUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="slash">
+        <g>
+          <path d="M3 3 21 21" stroke="#000" stroke-width="3.8" stroke-linecap="round" stroke-dasharray="28 32"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_watch_off_gap)" fill="#DF4A14">
+    <g class="upper">
+      <g>
+        <path d="M7.2 7.8 8 3.24C8.18 2.17 8.85 1.6 9.96 1.6h4.08c1.11 0 1.78.57 1.96 1.64l.8 4.56Z"/>
+      </g>
+    </g>
+    <g class="lower">
+      <g>
+        <path d="M7.2 16.2 8 20.76c.18 1.07.85 1.64 1.96 1.64h4.08c1.11 0 1.78-.57 1.96-1.64l.8-4.56Z"/>
+      </g>
+    </g>
+    <g class="case">
+      <g>
+        <circle cx="12" cy="12" r="7.5" fill="#FF602D"/>
+        <circle cx="12" cy="12" r="5.4" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+  <g class="slash">
+    <g>
+      <path d="M3 3 21 21" stroke="#B93F10" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="28 32"/>
+    </g>
+  </g>
+</svg>

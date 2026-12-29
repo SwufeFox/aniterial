@@ -644,5 +644,6 @@ const gallery = {
   "mi_close_fullscreen": [1, "close_fullscreen"],
   "mi_fit_screen": [1, "fit_screen"],
   "mi_splitscreen": [1, "splitscreen"],
-  "mi_watch": [4, "watch"]
+  "mi_watch": [4, "watch"],
+  "mi_watch_off": [4, "watch_off"]
 }
