@@ -1786,5 +1786,6 @@ const gallery = {
   "mi_toys": [7, "toys"],
   "mi_tapas": [7, "tapas"],
   "mi_goat": [7, "goat"],
-  "mi_pest_control": [7, "pest_control"]
+  "mi_pest_control": [7, "pest_control"],
+  "mi_pest_control_rodent": [7, "pest_control_rodent"]
 }
