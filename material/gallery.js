@@ -466,5 +466,6 @@ const gallery = {
   "mi_supervised_user_circle": [3, "supervised_user_circle"],
   "mi_co_present": [3, "co_present"],
   "mi_connect_without_contact": [3, "connect_without_contact"],
-  "mi_social_distance": [3, "social_distance"]
+  "mi_social_distance": [3, "social_distance"],
+  "mi_diversity_1": [3, "diversity_1"]
 }
