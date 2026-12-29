@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_photo_filter" width="128" height="128" viewBox="0 0 24 24" fill="#08A875">
+  <style>
+    .mi_photo_filter_frame { --mi_photo_filter_motion: mi_photo_filter_spring; transform-origin: 12px 12px }
+    .mi_photo_filter_center { --mi_photo_filter_motion: mi_photo_filter_flash; transform-origin: 12px 12px }
+    .mi_photo_filter_corner { --mi_photo_filter_motion: mi_photo_filter_glint; transform-origin: 17.5px 6.5px }
+    svg.mi_photo_filter > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_photo_filter > g, svg.mi_photo_filter:hover > g > g {
+        animation: var(--mi_photo_filter_motion) .8s cubic-bezier(.34,0,.22,1);
+      }
+    }
+    @keyframes mi_photo_filter_spring {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.75px) scale(1.046,.89) }
+      34% { transform: translateY(-.24px) scale(.96,1.06) }
+      53% { transform: translateY(.24px) scale(1.025,.962) }
+      73% { transform: scale(.99,1.015) }
+    }
+    @keyframes mi_photo_filter_flash {
+      0%, 83%, 100% { transform: none }
+      16% { transform: translateY(.55px) rotate(-32deg) scale(.55,.39) }
+      36% { transform: translateY(-.25px) rotate(8deg) scale(1.17,1.32) }
+      54% { transform: rotate(-5deg) scale(.92,.86) }
+      69% { transform: rotate(2deg) scale(1.05) }
+    }
+    @keyframes mi_photo_filter_glint {
+      0%, 21%, 100% { transform: none }
+      38% { transform: translate(-.32px,.32px) rotate(42deg) scale(.22) }
+      57% { transform: translate(.38px,-.38px) rotate(-9deg) scale(1.24,1.33) }
+      73% { transform: rotate(5deg) scale(.89,.82) }
+      87% { transform: rotate(-2deg) scale(1.06) }
+    }
+  </style>
+  <g class="mi_photo_filter_frame">
+    <g>
+      <path fill="none" stroke="#22CA91" stroke-width="2.2" stroke-linecap="round"
+        d="M13 3.5H6.4C4.5 3.5 3.5 4.5 3.5 6.4V17.6C3.5 19.5 4.5 20.5 6.4 20.5H17.6C19.5 20.5 20.5 19.5 20.5 17.6V11"/>
+    </g>
+  </g>
+  <g class="mi_photo_filter_center">
+    <g>
+      <path d="M11.47 8.62C11.64 8.08 12.36 8.08 12.53 8.62
+        Q13.18 10.82 15.38 11.47C15.92 11.64 15.92 12.36 15.38 12.53
+        Q13.18 13.18 12.53 15.38C12.36 15.92 11.64 15.92 11.47 15.38
+        Q10.82 13.18 8.62 12.53C8.08 12.36 8.08 11.64 8.62 11.47
+        Q10.82 10.82 11.47 8.62Z"/>
+    </g>
+  </g>
+  <g class="mi_photo_filter_corner">
+    <g>
+      <path d="M17.1 4.1C17.22 3.7 17.78 3.7 17.9 4.1
+        Q18.36 5.64 19.9 6.1C20.3 6.22 20.3 6.78 19.9 6.9
+        Q18.36 7.36 17.9 8.9C17.78 9.3 17.22 9.3 17.1 8.9
+        Q16.64 7.36 15.1 6.9C14.7 6.78 14.7 6.22 15.1 6.1
+        Q16.64 5.64 17.1 4.1Z"/>
+    </g>
+  </g>
+</svg>
