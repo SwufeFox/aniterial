@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hd" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_hd_badge {
+      0%,100% { transform:none }
+      15% { transform:translateY(.52px) scale(1.065,.89) }
+      32% { transform:translateY(-.42px) scale(.965,1.075) }
+      52% { transform:translateY(.28px) scale(1.045,.945) }
+      71% { transform:translateY(-.11px) scale(.99,1.022) }
+      87% { transform:scale(1.007,.992) }
+    }
+    @keyframes mi_hd_h {
+      0%,100% { transform:none }
+      17% { transform:translateX(.15px) scaleY(1.08) }
+      37% { transform:translateX(-.48px) scaleY(.92) }
+      54% { transform:translateX(.11px) scaleY(1.055) }
+      71% { transform:translateX(-.07px) scaleY(.985) }
+      87% { transform:none }
+    }
+    @keyframes mi_hd_crossbar {
+      0%,87%,100% { transform:none }
+      17% { transform:scaleX(.8) }
+      37% { transform:scaleX(1.24) }
+      54% { transform:scaleX(.92) }
+      71% { transform:scaleX(1.04) }
+    }
+    @keyframes mi_hd_stem {
+      0%,87%,100% { transform:none }
+      17% { transform:translateX(-.75px) }
+      37% { transform:translateX(.9px) }
+      54% { transform:translateX(-.3px) }
+      71% { transform:translateX(.15px) }
+    }
+    @keyframes mi_hd_d {
+      0%,29%,100% { transform:none }
+      39% { transform:translateX(.42px) scale(.96,1.035) }
+      53% { transform:translate(.48px,.66px) scale(1.08,.82) }
+      69% { transform:translate(.08px,-.36px) scale(.965,1.095) }
+      83% { transform:translateY(.12px) scale(1.02,.965) }
+      93% { transform:translateY(-.04px) scale(.997,1.012) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_hd .mi_hd_move, svg.mi_hd:hover .mi_hd_move > g {
+        animation:var(--mi_hd_action) .8s ease-in-out;
+      }
+      svg.mi_hd:hover .mi_hd_move { animation-duration:0s }
+      svg.mi_hd .mi_hd_move > g { transform-origin:inherit }
+    }
+  </style>
+  <g class="mi_hd_move" style="--mi_hd_action:mi_hd_badge;transform-origin:12px 12px">
+    <g>
+      <path fill="#157BE7" d="M2 18h20v1a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3Z"/>
+      <rect x="2" y="2" width="20" height="19.15" rx="3" fill="#339CFF"/>
+      <g class="mi_hd_move" style="--mi_hd_action:mi_hd_h;transform-origin:8.25px 11.75px" fill="none" stroke="#fff" stroke-width="1.85" stroke-linecap="round">
+        <g>
+          <path d="M6.375 8.875v5.75"/>
+          <g class="mi_hd_move" style="--mi_hd_action:mi_hd_crossbar;transform-origin:6.375px 11.75px">
+            <g><path d="M6.375 11.75h3.75" stroke-linecap="butt"/></g>
+          </g>
+          <g class="mi_hd_move" style="--mi_hd_action:mi_hd_stem;transform-origin:10.125px 11.75px">
+            <g><path d="M10.125 8.875v5.75"/></g>
+          </g>
+        </g>
+      </g>
+      <g class="mi_hd_move" style="--mi_hd_action:mi_hd_d;transform-origin:15.6px 11.75px">
+        <g>
+          <path fill="#fff" fill-rule="evenodd" d="M13.55 7.95h2.6a2.4 2.4 0 0 1 2.4 2.4v2.8a2.4 2.4 0 0 1-2.4 2.4h-2.6a.9.9 0 0 1-.9-.9v-5.8a.9.9 0 0 1 .9-.9ZM14.5 9.8v3.9h1.55a.65.65 0 0 0 .65-.65v-2.6a.65.65 0 0 0-.65-.65Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
