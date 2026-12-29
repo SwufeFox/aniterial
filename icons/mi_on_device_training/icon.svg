@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_on_device_training" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .mi_on_device_training .phone { transform-origin:12px 12px; --motion:mi_on_device_training_bounce }
+    .mi_on_device_training .orbit { transform-origin:12px 11.6px; --motion:mi_on_device_training_spin }
+    .mi_on_device_training .bulb { transform-origin:12px 11.6px; --motion:mi_on_device_training_light }
+    .mi_on_device_training .bar { transform-origin:12px 19.55px; --motion:mi_on_device_training_flex }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_on_device_training .play, svg.mi_on_device_training:hover .again { animation:var(--motion) .8s ease-in-out }
+      svg.mi_on_device_training:hover .play { animation-duration:0s }
+    }
+    @keyframes mi_on_device_training_spin {
+      0% { transform:rotate(0deg) }
+      10% { transform:rotate(-14deg) }
+      59% { transform:rotate(371deg) }
+      73% { transform:rotate(356deg) }
+      88%,100% { transform:rotate(360deg) }
+    }
+    @keyframes mi_on_device_training_light {
+      0%,100% { transform:scale(1); opacity:1 }
+      18%,45% { transform:scale(.5); opacity:.42 }
+      57% { transform:scale(.78,.72); opacity:.72 }
+      69% { transform:scale(1.19,1.12); opacity:1 }
+      81% { transform:scale(.93,.96) }
+      92% { transform:scale(1.045,1.025) }
+    }
+    @keyframes mi_on_device_training_bounce {
+      0%,48%,100% { transform:none }
+      60% { transform:translateY(.55px) scale(1.06,.94) }
+      72% { transform:translateY(-.53px) scale(.975,1.025) }
+      84% { transform:translateY(.25px) scale(1.03,.97) }
+      93% { transform:translateY(-.12px) scale(.99,1.01) }
+    }
+    @keyframes mi_on_device_training_flex {
+      0%,60%,100% { transform:none }
+      74% { transform:translateY(.22px) scaleX(.68) }
+      87% { transform:translateY(-.18px) scaleX(1.15) }
+    }
+  </style>
+  <g class="phone play">
+    <g class="phone again">
+      <rect x="4.5" y="1.5" width="15" height="21" rx="3.35" fill="#339CFF"/>
+      <rect x="5.65" y="2.9" width="12.7" height="18.2" rx="2.28" fill="#0872E5"/>
+      <g class="orbit play">
+        <g class="orbit again">
+          <path d="M8 14.16A4.75 4.75 0 0 1 12 6.85M16.05 9.12a4.75 4.75 0 0 1 0 4.96" fill="none" stroke="#fff" stroke-width="1.48" stroke-linecap="round"/>
+          <path d="M11.85 5.5c0-.35.38-.54.66-.34l1.88 1.35a.42.42 0 0 1 0 .68l-1.88 1.35c-.28.2-.66.01-.66-.34Z"/>
+        </g>
+      </g>
+      <g class="bulb play">
+        <g class="bulb again">
+          <path d="M9.5 11.83a2.5 2.5 0 1 1 5 0c0 .84-.4 1.47-.94 2.04-.25.27-.32.49-.35.81-.02.26-.23.45-.49.45h-1.44a.49.49 0 0 1-.49-.45c-.03-.32-.1-.54-.35-.81-.54-.57-.94-1.2-.94-2.04Z"/>
+          <rect x="10.69" y="15.78" width="2.62" height="1.12" rx=".56"/>
+        </g>
+      </g>
+      <g class="bar play">
+        <g class="bar again">
+          <rect x="9.82" y="19.08" width="4.36" height=".94" rx=".47"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
