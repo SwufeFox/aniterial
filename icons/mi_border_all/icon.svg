@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_border_all" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_border_all_flex {
+      0%   { transform: scale(.83,.92) }
+      13%  { transform: scale(1.04,.85) }
+      29%  { transform: scale(.98,1.02) }
+      45%  { transform: scale(.945,1.065) }
+      58%  { transform: scale(1.015,.98) }
+      71%  { transform: scale(1.065,.95) }
+      85%  { transform: scale(.984,1.018) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_border_all_split {
+      0%,14% { transform: scale(1.28,0) }
+      23%    { transform: scale(1.16,.18) }
+      44%    { transform: scale(.89,1.036) }
+      56%    { transform: scale(1.1,.986) }
+      69%    { transform: scale(.97,1.01) }
+      83%,100% { transform: scale(1) }
+    }
+    @keyframes mi_border_all_cross {
+      0%,39% { transform: scale(0,1.25) }
+      48%    { transform: scale(.17,1.22) }
+      70%    { transform: scale(1.057,.9) }
+      81%    { transform: scale(.966,1.1) }
+      91%    { transform: scale(1.012,.985) }
+      100%   { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_border_all:hover :is(.mi_border_all_grid, .mi_border_all_column, .mi_border_all_row) {
+        animation-duration: 0s;
+      }
+      .mi_border_all_grid, svg.mi_border_all:hover .mi_border_all_grid > g {
+        transform-origin: 12px 12px;
+        animation: mi_border_all_flex .8s ease-in-out;
+      }
+      .mi_border_all_column, svg.mi_border_all:hover .mi_border_all_column > path {
+        transform-origin: 12px 4px;
+        animation: mi_border_all_split .8s ease-in-out;
+      }
+      .mi_border_all_row, svg.mi_border_all:hover .mi_border_all_row > path {
+        transform-origin: 12px 12px;
+        animation: mi_border_all_cross .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_border_all_grid">
+    <g>
+      <g class="mi_border_all_column">
+        <path d="M12 4.05V19.95" fill="none" stroke="#0985F8" stroke-width="2.35" stroke-linecap="round"/>
+      </g>
+      <g class="mi_border_all_row">
+        <path fill="#0985F8" d="M4.05 10.825H10.025Q10.825 10.825 10.825 10.025H13.175Q13.175 10.825 13.975 10.825H19.95a1.175 1.175 0 0 1 0 2.35H13.975Q13.175 13.175 13.175 13.975H10.825Q10.825 13.175 10.025 13.175H4.05a1.175 1.175 0 0 1 0-2.35Z"/>
+      </g>
+      <rect x="2.975" y="2.975" width="18.05" height="18.05" rx="1.575" fill="none" stroke="#48B5FF" stroke-width="2.35"/>
+    </g>
+  </g>
+</svg>
