@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_wifi_statusbar_null" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="No Wi-Fi signal">
+  <style>
+    @keyframes mi_signal_wifi_statusbar_null_flex {
+      0%, 100% { transform: scale(1) }
+      19% { transform: scale(.96, 1.065) }
+      46% { transform: scale(1.037, .84) }
+      65% { transform: scale(.965, 1.07) }
+      82% { transform: scale(1.015, .974) }
+    }
+    @keyframes mi_signal_wifi_statusbar_null_retract {
+      0% { transform: scale(.86); opacity: 1 }
+      17% { transform: scale(1.05, 1.12); opacity: 1 }
+      40% { transform: scale(.57, .54); opacity: 1 }
+      49% { transform: scale(.63, .65); opacity: 1 }
+      63% { transform: scale(.22); opacity: 1 }
+      70%, 100% { transform: scale(0); opacity: 0 }
+    }
+    svg.mi_signal_wifi_statusbar_null .fan,
+    svg.mi_signal_wifi_statusbar_null .signal {
+      transform-origin: 12px 18.2px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signal_wifi_statusbar_null .fan.load,
+      svg.mi_signal_wifi_statusbar_null:hover .fan.replay {
+        animation: mi_signal_wifi_statusbar_null_flex .8s ease-in-out;
+      }
+      svg.mi_signal_wifi_statusbar_null .signal.load,
+      svg.mi_signal_wifi_statusbar_null:hover .signal.replay {
+        animation: mi_signal_wifi_statusbar_null_retract .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <path id="mi_signal_wifi_statusbar_null_last" fill="#DD1756"
+          d="M7.12 12.45 Q12 8.96 16.88 12.45 Q17.24 12.71 16.92 13.04 L12.55 17.48 Q12 18.03 11.45 17.48 L7.08 13.04 Q6.76 12.71 7.12 12.45Z"/>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="fan replay">
+    <g class="fan load">
+      <g class="signal load" opacity="0"><use href="#mi_signal_wifi_statusbar_null_last"/></g>
+      <g class="signal replay" opacity="0"><use href="#mi_signal_wifi_statusbar_null_last"/></g>
+      <path fill="none" stroke="#FF4769" stroke-width="2.2" stroke-linejoin="round"
+            d="M2.95 8.02 C8.07 3.53 15.93 3.53 21.05 8.02 Q21.75 8.63 21.1 9.28 L12.68 17.83 Q12 18.51 11.32 17.83 L2.9 9.28 Q2.25 8.63 2.95 8.02Z"/>
+    </g>
+  </g>
+</svg>
