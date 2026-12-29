@@ -490,5 +490,6 @@ const gallery = {
   "mi_sentiment_neutral": [3, "sentiment_neutral"],
   "mi_sentiment_satisfied": [3, "sentiment_satisfied"],
   "mi_sentiment_satisfied_alt": [3, "sentiment_satisfied_alt"],
-  "mi_sentiment_very_dissatisfied": [3, "sentiment_very_dissatisfied"]
+  "mi_sentiment_very_dissatisfied": [3, "sentiment_very_dissatisfied"],
+  "mi_sentiment_very_satisfied": [3, "sentiment_very_satisfied"]
 }
