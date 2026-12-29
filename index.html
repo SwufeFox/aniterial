@@ -293,7 +293,13 @@ function counters(){
  $('#empty p').textContent=onlySaved&&!saved.size?'点击图标详情里的爱心即可收藏':'没有找到匹配的图标'
  document.querySelectorAll('nav small').forEach((v,i)=>v.textContent=i?scope.filter(n=>meta[n]?.group===i).length:scope.length)
 }
+let allPlayback
+function stopPlaybackQueue(){
+ allPlayback?.disconnect()
+ allPlayback=null
+}
 function render(){
+ stopPlaybackQueue()
  const key=normalize(q.value.trim())
  shown=available.filter(n=>inBatch(n)&&(!onlySaved||saved.has(n))&&(!group||meta[n]?.group===group)&&meta[n].terms.some(t=>t.includes(key)))
  shown.sort((a,b)=>collator.compare(title(a),title(b)))
@@ -372,7 +378,25 @@ function resize(){el('value').textContent=size.value+' px';grid.style.setPropert
 size.oninput=resize
 el('labels').onchange=()=>grid.classList.toggle('hideNames',!el('labels').checked)
 el('reset').onclick=()=>{size.value=48;resize();el('motion').checked=el('labels').checked=true;el('labels').onchange();sort.value='az';el('home').click()}
-el('play').onclick=()=>grid.querySelectorAll('img').forEach((img,i)=>replay(img,shown[i]))
+el('play').onclick=()=>{
+ stopPlaybackQueue()
+ if(reduced.matches)return
+ const images=grid.querySelectorAll('img')
+ if(!window.IntersectionObserver)return images.forEach((img,i)=>replay(img,shown[i]))
+ // Play each result once, when it enters view, so later rows don't finish offscreen.
+ const targets=new Map()
+ allPlayback=new IntersectionObserver((entries,observer)=>{
+  if(observer!==allPlayback||reduced.matches)return
+  for(const {isIntersecting,target} of entries){
+   if(!isIntersecting||!targets.has(target))continue
+   observer.unobserve(target)
+   replay(target,targets.get(target))
+   targets.delete(target)
+  }
+  if(!targets.size)stopPlaybackQueue()
+ },{rootMargin:'-'+document.querySelector('header').offsetHeight+'px 0px 0px'})
+ images.forEach((img,i)=>{targets.set(img,shown[i]);allPlayback.observe(img)})
+}
 el('options').onclick=()=>document.body.classList.add('open')
 el('veil').onclick=()=>document.body.classList.remove('open')
 let typing
@@ -388,6 +412,7 @@ document.onkeydown=e=>{
  if(e.key==='/'&&document.activeElement!==q&&!detail.open){e.preventDefault();q.focus()}
 }
 function respectMotionPreference(){
+ stopPlaybackQueue()
  for(const id of ['motion','stage','repeat','play']){
   const button=el(id)
   button.disabled=reduced.matches||(id==='play'&&!shown.length)
