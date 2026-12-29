@@ -1887,5 +1887,6 @@ const gallery = {
   "mi_5mp": [4, "5mp"],
   "mi_6mp": [4, "6mp"],
   "mi_7mp": [4, "7mp"],
-  "mi_8mp": [4, "8mp"]
+  "mi_8mp": [4, "8mp"],
+  "mi_9mp": [4, "9mp"]
 }
