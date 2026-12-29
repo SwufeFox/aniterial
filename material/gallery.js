@@ -1749,5 +1749,6 @@ const gallery = {
   "mi_mode_night": [7, "mode_night"],
   "mi_nights_stay": [7, "nights_stay"],
   "mi_cloudy_snowing": [7, "cloudy_snowing"],
-  "mi_hail": [7, "hail"]
+  "mi_hail": [7, "hail"],
+  "mi_snowing": [7, "snowing"]
 }

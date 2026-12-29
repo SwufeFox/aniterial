@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_snowing" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    @keyframes mi_snowing_fall {
+      0%,100% { transform: none }
+      21% { transform: translate(var(--sway),var(--lift)) scale(.89,.86) }
+      49% { transform: translate(calc(-.72 * var(--sway)),-.55px) scale(.96,1.04) }
+      66% { transform: translate(0,.68px) scale(1.08,.91) }
+      82% { transform: translate(0,-.28px) scale(.97,1.03) }
+    }
+    @keyframes mi_snowing_replay {
+      0%,100% { transform: none }
+      21% { transform: translate(calc(-1 * var(--sway)),var(--lift)) scale(.89,.86) }
+      49% { transform: translate(calc(.72 * var(--sway)),-.55px) scale(.96,1.04) }
+      66% { transform: translate(0,.68px) scale(1.08,.91) }
+      82% { transform: translate(0,-.28px) scale(.97,1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_snowing .mi_snowing_row circle {
+        animation: mi_snowing_fall calc(800ms - var(--lag)) ease-in-out var(--lag);
+      }
+      svg.mi_snowing:hover .mi_snowing_row circle { animation-name: mi_snowing_replay }
+    }
+  </style>
+  <g class="mi_snowing_row" style="--lift:-1.35px">
+    <circle cx="4" cy="4.2" r="2.1" style="transform-origin:4px 4.2px;--sway:.74px;--lag:26ms"/>
+    <circle cx="12" cy="4.2" r="2.1" style="transform-origin:12px 4.2px;--sway:-.88px;--lag:0ms"/>
+    <circle cx="20" cy="4.2" r="2.1" style="transform-origin:20px 4.2px;--sway:.65px;--lag:60ms"/>
+  </g>
+  <g class="mi_snowing_row" style="--lift:-1.85px">
+    <circle cx="8" cy="9.4" r="2.1" style="transform-origin:8px 9.4px;--sway:-.63px;--lag:78ms"/>
+    <circle cx="16" cy="9.4" r="2.1" style="transform-origin:16px 9.4px;--sway:.92px;--lag:44ms"/>
+  </g>
+  <g class="mi_snowing_row" style="--lift:-2.3px">
+    <circle cx="4" cy="14.6" r="2.1" style="transform-origin:4px 14.6px;--sway:-.8px;--lag:120ms"/>
+    <circle cx="12" cy="14.6" r="2.1" style="transform-origin:12px 14.6px;--sway:.76px;--lag:89ms"/>
+    <circle cx="20" cy="14.6" r="2.1" style="transform-origin:20px 14.6px;--sway:-.71px;--lag:105ms"/>
+  </g>
+  <g class="mi_snowing_row" style="--lift:-2.7px">
+    <circle cx="8" cy="19.8" r="2.1" style="transform-origin:8px 19.8px;--sway:.86px;--lag:146ms"/>
+    <circle cx="16" cy="19.8" r="2.1" style="transform-origin:16px 19.8px;--sway:-.66px;--lag:168ms"/>
+  </g>
+</svg>
