@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_4g_plus_mobiledata" fill="none" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_4g_plus_mobiledata-rise {
+      0% { transform: translateY(1px) scale(1.07,.52) }
+      12% { transform: scale(1.1,.69) }
+      32% { transform: translateY(-1px) scale(.95,1.1) }
+      48% { transform: scale(1.05,.91) }
+      62% { transform: scale(.99,1.035) }
+      78%,100% { transform: none }
+    }
+    @keyframes mi_4g_plus_mobiledata-draw {
+      0%,13% { stroke-dashoffset: 106; opacity: 0 }
+      16% { opacity: 1 }
+      57% { stroke-dashoffset: 0; transform: scale(1.035,.94) }
+      71% { transform: scale(.98,1.04) }
+      87%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_4g_plus_mobiledata-boost {
+      0%,49% { transform: rotate(-32deg) scale(0) }
+      69% { transform: rotate(11deg) scale(1.14) }
+      81% { transform: rotate(-6deg) scale(.89,1) }
+      92% { transform: rotate(2deg) scale(1.04) }
+      100% { transform: none }
+    }
+    .mi_4g_plus_mobiledata .four { --motion: mi_4g_plus_mobiledata-rise; --pivot: 4.8px 15px }
+    .mi_4g_plus_mobiledata .letter { --motion: mi_4g_plus_mobiledata-draw; --pivot: 12.8px 10px }
+    .mi_4g_plus_mobiledata .plus { --motion: mi_4g_plus_mobiledata-boost; --pivot: 20px 10px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_4g_plus_mobiledata > g,
+      svg.mi_4g_plus_mobiledata:hover > g > path {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="four" stroke="#FF602D">
+    <path d="M2.45 6.1v4.2q0 .9 .9 .9h3.8M6.35 6.1v7.8"/>
+  </g>
+  <g class="letter" stroke="#E4420D">
+    <path pathLength="100" stroke-dasharray="104 112" d="M15.2 6.1h-3.28q-1.65 0-1.65 1.65v4.5q0 1.65 1.65 1.65h1.85q1.53 0 1.53-1.53V10.1h-1.75"/>
+  </g>
+  <g class="plus" stroke="#FF812B" stroke-width="2.1">
+    <path d="M18.4 10h3.2M20 8.4v3.2"/>
+  </g>
+</svg>

@@ -817,5 +817,6 @@ const gallery = {
   "mi_signal_wifi_statusbar_null": [4, "signal_wifi_statusbar_null"],
   "mi_1x_mobiledata": [4, "1x_mobiledata"],
   "mi_3g_mobiledata": [4, "3g_mobiledata"],
-  "mi_4g_mobiledata": [4, "4g_mobiledata"]
+  "mi_4g_mobiledata": [4, "4g_mobiledata"],
+  "mi_4g_plus_mobiledata": [4, "4g_plus_mobiledata"]
 }
