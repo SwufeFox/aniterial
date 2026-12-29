@@ -1691,5 +1691,6 @@ const gallery = {
   "mi_smoke_free": [7, "smoke_free"],
   "mi_smoking_rooms": [7, "smoking_rooms"],
   "mi_vaping_rooms": [7, "vaping_rooms"],
-  "mi_downhill_skiing": [7, "downhill_skiing"]
+  "mi_downhill_skiing": [7, "downhill_skiing"],
+  "mi_hiking": [7, "hiking"]
 }
