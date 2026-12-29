@@ -1033,5 +1033,6 @@ const gallery = {
   "mi_subject": [2, "subject"],
   "mi_short_text": [2, "short_text"],
   "mi_wrap_text": [2, "wrap_text"],
-  "mi_format_bold": [2, "format_bold"]
+  "mi_format_bold": [2, "format_bold"],
+  "mi_format_clear": [2, "format_clear"]
 }
