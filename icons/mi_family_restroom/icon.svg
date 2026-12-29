@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_family_restroom" fill="#339CFF">
+  <style>
+    .mi_family_restroom .parent { --move: mi_family_restroom_rise; --pivot: var(--x) 22px }
+    .mi_family_restroom .child { --move: mi_family_restroom_hop; --pivot: 11.5px 22px; --wait: 220ms }
+    .mi_family_restroom .head { --move: mi_family_restroom_nod; --pivot: var(--x) 4.35px }
+    .mi_family_restroom .child .head { --move: mi_family_restroom_look; --pivot: 11.5px 11.1px }
+    .mi_family_restroom .play, svg.mi_family_restroom:hover .repeat {
+      transform-origin: var(--pivot);
+      animation: var(--move) calc(800ms - var(--wait)) cubic-bezier(.36,0,.25,1) var(--wait) both;
+    }
+    @keyframes mi_family_restroom_rise {
+      0%, 100% { transform: none }
+      13% { transform: scale(1.035,.958) }
+      32% { transform: scale(.98,1.026) }
+      55% { transform: rotate(var(--lean)) scale(1.025,.968) }
+      75% { transform: rotate(var(--lean)) scale(.99,1.009) }
+    }
+    @keyframes mi_family_restroom_nod {
+      0%, 100% { transform: none }
+      18% { transform: translateY(.26px) scale(1.04,.95) }
+      38% { transform: translateY(-.16px) }
+      60% { transform: translate(var(--inward),.34px) scale(1.05,.93) }
+      80% { transform: translateY(-.09px) }
+    }
+    @keyframes mi_family_restroom_hop {
+      0%, 100% { transform: none }
+      26% { transform: scale(1.085,.9) }
+      51% { transform: translateY(-1.32px) scale(.965,1.046) }
+      73% { transform: scale(1.075,.928) }
+      87% { transform: scale(.99,1.015) }
+    }
+    @keyframes mi_family_restroom_look {
+      0%, 100% { transform: none }
+      16% { transform: translate(-.35px,0) }
+      33% { transform: translate(.28px,.24px) scale(1.04,.96) }
+      58% { transform: translateY(-.34px) }
+      78% { transform: translateY(.26px) scale(1.07,.9) }
+      91% { transform: translateY(-.08px) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_family_restroom .play, svg.mi_family_restroom:hover .repeat { animation: none }
+    }
+  </style>
+  <g class="parent play" style="--x:5px;--wait:0ms;--lean:1.6deg;--inward:.32px">
+    <g class="repeat">
+      <path fill="#126DF2" d="M3 15h4v5.85C7 21.49 6.49 22 5.85 22h-1.7C3.51 22 3 21.49 3 20.85Z"/>
+      <path d="M1.5 9.65A2.3 2.3 0 0 1 3.8 7.35h2.4a2.3 2.3 0 0 1 2.3 2.3v5.55A1.6 1.6 0 0 1 6.9 16.8H3.1a1.6 1.6 0 0 1-1.6-1.6Z"/>
+      <g class="head play"><g class="repeat"><circle cx="5" cy="4.35" r="2.25"/></g></g>
+    </g>
+  </g>
+  <g class="parent play" style="--x:18.5px;--wait:120ms;--lean:-1.6deg;--inward:-.32px">
+    <g class="repeat">
+      <path fill="#126DF2" d="M16.5 15h4v5.85c0 .64-.51 1.15-1.15 1.15h-1.7c-.64 0-1.15-.51-1.15-1.15Z"/>
+      <path d="M18.5 7.35c1.15 0 1.94.62 2.25 1.74l1.68 6.19c.31 1.13-.38 2.07-1.56 2.07h-4.74c-1.18 0-1.87-.94-1.56-2.07l1.68-6.19c.31-1.12 1.1-1.74 2.25-1.74Z"/>
+      <g class="head play"><g class="repeat"><circle cx="18.5" cy="4.35" r="2.25"/></g></g>
+    </g>
+  </g>
+  <g class="child play">
+    <g class="repeat">
+      <path fill="#126DF2" d="M10.15 17.8h2.7v3.3a.9.9 0 0 1-.9.9h-.9a.9.9 0 0 1-.9-.9Z"/>
+      <path fill="#70C2FF" d="M9.51 14.96c.06-.94.67-1.52 1.6-1.52h.78c.93 0 1.54.58 1.6 1.52l.16 2.6c.05.78-.39 1.24-1.17 1.24h-1.96c-.78 0-1.22-.46-1.17-1.24Z"/>
+      <g class="head play"><g class="repeat"><circle cx="11.5" cy="11.1" r="1.65"/></g></g>
+    </g>
+  </g>
+</svg>
