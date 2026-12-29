@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sports_martial_arts" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_sports_martial_arts_kick {
+      0%,100% { transform:none }
+      24% { transform:var(--chamber); animation-timing-function:cubic-bezier(.44,0,.78,.55) }
+      36% { transform:var(--lift); animation-timing-function:cubic-bezier(.16,.45,.32,1) }
+      48% { transform:var(--strike) }
+      65% { transform:var(--recoil) }
+      82% { transform:var(--balance) }
+    }
+    @keyframes mi_sports_martial_arts_replay {
+      0%,100% { transform:none }
+      24% { transform:var(--chamber); animation-timing-function:cubic-bezier(.44,0,.78,.55) }
+      36% { transform:var(--lift); animation-timing-function:cubic-bezier(.16,.45,.32,1) }
+      48% { transform:var(--strike) }
+      65% { transform:var(--recoil) }
+      82% { transform:var(--balance) }
+    }
+    .mi_sports_martial_arts .mi_sports_martial_arts_joint {
+      animation:mi_sports_martial_arts_kick .8s ease-in-out;
+    }
+    svg.mi_sports_martial_arts:hover .mi_sports_martial_arts_joint {
+      animation-name:mi_sports_martial_arts_replay;
+    }
+    .mi_sports_martial_arts_stance {
+      transform-origin:10.8px 22.5px;
+      --chamber:scale(1.015,.916); --lift:scale(1,.99); --strike:scale(.993,1.016);
+      --recoil:scale(1.008,.982); --balance:scale(.997,1.005);
+    }
+    .mi_sports_martial_arts_torso {
+      transform-origin:10.8px 12.15px;
+      --chamber:rotate(10deg); --lift:rotate(-1deg); --strike:rotate(-5deg);
+      --recoil:rotate(2deg); --balance:rotate(-.8deg);
+    }
+    .mi_sports_martial_arts_guard {
+      transform-origin:8.55px 7.8px;
+      --chamber:rotate(8deg); --lift:rotate(5deg); --strike:rotate(-6deg);
+      --recoil:rotate(-2deg); --balance:rotate(2deg);
+    }
+    .mi_sports_martial_arts_rear {
+      transform-origin:5.25px 9.5px;
+      --chamber:rotate(-12deg); --lift:rotate(-6deg); --strike:rotate(10deg);
+      --recoil:rotate(4deg); --balance:rotate(-3deg);
+    }
+    .mi_sports_martial_arts_thigh {
+      transform-origin:10.8px 12.15px;
+      --chamber:scaleX(.8) rotate(18deg); --lift:scaleX(1) rotate(-4deg); --strike:rotate(-6deg);
+      --recoil:rotate(4deg); --balance:rotate(-1.5deg);
+    }
+    .mi_sports_martial_arts_shin {
+      transform-origin:15.7px 7.88px;
+      --chamber:rotate(111deg); --lift:rotate(69deg); --strike:rotate(0deg);
+      --recoil:rotate(8deg); --balance:rotate(0deg);
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_sports_martial_arts .mi_sports_martial_arts_joint { animation:none !important }
+    }
+  </style>
+  <g class="mi_sports_martial_arts_joint mi_sports_martial_arts_stance" fill="#FFC544">
+    <path fill="#FF982C" d="M9.19 12.07Q9.19 10.56 10.8 10.56T12.41 12.07L11.99 21.36C11.92 22.88 9.68 22.88 9.61 21.36Z"/>
+    <g class="mi_sports_martial_arts_joint mi_sports_martial_arts_torso">
+      <g fill="none" stroke="#FF982C" stroke-width="2.26" stroke-linecap="round" stroke-linejoin="round">
+        <g class="mi_sports_martial_arts_joint mi_sports_martial_arts_guard">
+          <path d="M8.55 7.8 12.25 5.42 9.35 2.55"/>
+        </g>
+        <g class="mi_sports_martial_arts_joint mi_sports_martial_arts_rear">
+          <path d="M5.25 9.5 3.42 12.74 5.58 15.84"/>
+        </g>
+      </g>
+      <path d="M5 8.57Q6.48 8.08 7.71 6.94C8.43 6.29 9.28 6.49 9.88 7.08L12.49 9.64C13.68 10.79 13.6 12.25 12.44 13.44 11.47 14.43 10.02 14.44 8.88 13.64L4.76 10.91C3.78 10.26 3.88 8.94 5 8.57Z"/>
+      <circle cx="4.85" cy="5.03" r="2.24"/>
+    </g>
+    <g class="mi_sports_martial_arts_joint mi_sports_martial_arts_thigh">
+      <path d="M9.53 10.68 14.7 6.74A1.52 1.52 0 0 1 16.7 9.02L12.14 13.56A1.95 1.95 0 0 1 9.53 10.68Z"/>
+      <g class="mi_sports_martial_arts_joint mi_sports_martial_arts_shin">
+        <path d="M14.7 6.74 19.98 2.64A1.12 1.12 0 0 1 21.45 4.33L16.7 9.02A1.52 1.52 0 0 1 14.7 6.74Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
