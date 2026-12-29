@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hdr_off_select" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_hdr_off_select_part > path { transform-origin: inherit }
+    .mi_hdr_off_select_part > path, svg.mi_hdr_off_select:hover .mi_hdr_off_select_part {
+      animation: var(--mi_hdr_off_select_move) .8s cubic-bezier(.32,0,.24,1);
+    }
+    .mi_hdr_off_select_top { --mi_hdr_off_select_move: mi_hdr_off_select_open; transform-origin: 12px 7.1px }
+    .mi_hdr_off_select_base { --mi_hdr_off_select_move: mi_hdr_off_select_yield; transform-origin: 12px 7.1px }
+    .mi_hdr_off_select_bar { --mi_hdr_off_select_move: mi_hdr_off_select_strike; transform-origin: 7.65px 2.75px }
+    .mi_hdr_off_select_h { --mi_hdr_off_select_move: mi_hdr_off_select_press; transform-origin: 3.58px 21.1px }
+    .mi_hdr_off_select_d { --mi_hdr_off_select_move: mi_hdr_off_select_roll; transform-origin: 9.4px 18.1px }
+    .mi_hdr_off_select_r { --mi_hdr_off_select_move: mi_hdr_off_select_kick; transform-origin: 13.55px 20.35px }
+    .mi_hdr_off_select_plus { --mi_hdr_off_select_move: mi_hdr_off_select_turn; transform-origin: 20.55px 18.1px }
+    @keyframes mi_hdr_off_select_open {
+      0% { transform: translate(-.8px,.8px) rotate(-14deg) scale(.86,.92) }
+      28% { transform: translate(.5px,-.42px) rotate(4deg) scale(1.07,.98) }
+      48% { transform: translate(-.12px,.12px) rotate(-2deg) }
+      71%,100% { transform: none }
+    }
+    @keyframes mi_hdr_off_select_yield {
+      0% { transform: translate(.8px,-.8px) rotate(-14deg) scale(.86,.92) }
+      34% { transform: translate(-.48px,.62px) rotate(-4deg) scale(1.05,.95) }
+      54% { transform: translate(.14px,-.16px) rotate(2deg) scale(.97,1.04) }
+      78%,100% { transform: none }
+    }
+    @keyframes mi_hdr_off_select_strike {
+      0%,11% { stroke-dashoffset: 13.5; transform: scale(.87) }
+      41% { stroke-dashoffset: 0; transform: scale(1.09) }
+      57% { transform: scale(.96) }
+      72% { transform: scale(1.015) }
+      86%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_hdr_off_select_press {
+      0%,18% { transform: none }
+      33% { transform: scale(1.08,.73) }
+      49% { transform: scale(.95,1.13) }
+      64% { transform: scale(1.02,.96) }
+      77%,100% { transform: none }
+    }
+    @keyframes mi_hdr_off_select_roll {
+      0%,25% { transform: none }
+      40% { transform: translateY(.55px) rotate(-6deg) scale(1.05,.8) }
+      56% { transform: translateY(-.67px) rotate(5deg) scale(.94,1.08) }
+      72% { transform: translateY(.15px) rotate(-2deg) }
+      86%,100% { transform: none }
+    }
+    @keyframes mi_hdr_off_select_kick {
+      0%,32% { transform: none }
+      47% { transform: skewX(-5deg) scale(1.02,.79) }
+      62% { transform: skewX(5deg) scale(.97,1.13) }
+      77% { transform: skewX(-2deg) scale(1,.95) }
+      91%,100% { transform: none }
+    }
+    @keyframes mi_hdr_off_select_turn {
+      0%,39% { transform: rotate(-90deg) }
+      54% { transform: rotate(-105deg) scale(.64) }
+      72% { transform: rotate(9deg) scale(1.18) }
+      86% { transform: rotate(-4deg) scale(.94) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_hdr_off_select_part > path, svg.mi_hdr_off_select:hover .mi_hdr_off_select_part { animation: none }
+    }
+  </style>
+  <g fill="#FFC544">
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_top">
+      <path d="M9.35 1.95A5.8 5.8 0 0 1 17.15 9.75L15.63 8.23A3.8 3.8 0 0 0 10.87 3.47Z"/>
+    </g>
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_base">
+      <path d="M6.85 4.45A5.8 5.8 0 0 0 14.65 12.25L13.13 10.73A3.8 3.8 0 0 1 8.37 5.97Z"/>
+    </g>
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_bar" stroke="#FFC544" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="13 14">
+      <path d="M7.65 2.75L16.35 11.45"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#E1AB44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_h">
+      <path d="M1.95 15.85V20.35M1.95 18.05H5.2M5.2 15.85V20.35"/>
+    </g>
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_d">
+      <path d="M7.75 15.85H8.94C10.22 15.85 11.05 16.75 11.05 18.1S10.22 20.35 8.94 20.35H7.75Z"/>
+    </g>
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_r" stroke-width="1.44">
+      <path d="M13.55 20.38V15.82H15.31C16.2 15.82 16.74 16.43 16.74 17.24S16.2 18.66 15.31 18.66H13.55M15.13 18.66L16.72 20.38"/>
+    </g>
+    <g class="mi_hdr_off_select_part mi_hdr_off_select_plus">
+      <path d="M19.05 18.1H22.05M20.55 16.6V19.6"/>
+    </g>
+  </g>
+</svg>

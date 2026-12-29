@@ -1305,5 +1305,6 @@ const gallery = {
   "mi_hdr_auto": [4, "hdr_auto"],
   "mi_hdr_auto_select": [4, "hdr_auto_select"],
   "mi_hdr_enhanced_select": [4, "hdr_enhanced_select"],
-  "mi_hdr_off": [4, "hdr_off"]
+  "mi_hdr_off": [4, "hdr_off"],
+  "mi_hdr_off_select": [4, "hdr_off_select"]
 }
