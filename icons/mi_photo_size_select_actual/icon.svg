@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_photo_size_select_actual" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_photo_size_select_actual_tile {
+      transform-origin: 1.6px 20.6px;
+      --motion: mi_photo_size_select_actual_expand;
+    }
+    .mi_photo_size_select_actual_near {
+      transform-origin: 8.8px 17.25px;
+      --motion: mi_photo_size_select_actual_nearRise;
+    }
+    .mi_photo_size_select_actual_far {
+      transform-origin: 14.1px 17.25px;
+      --motion: mi_photo_size_select_actual_farRise;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_photo_size_select_actual_once,
+      svg.mi_photo_size_select_actual:hover .mi_photo_size_select_actual_replay {
+        animation: var(--motion) .8s cubic-bezier(.32,0,.21,1) both;
+      }
+      svg.mi_photo_size_select_actual:hover .mi_photo_size_select_actual_once {
+        animation-duration: 0s;
+      }
+    }
+    @keyframes mi_photo_size_select_actual_expand {
+      0%   { transform: scale(.53,.53) }
+      12%  { transform: scale(.57,.46) }
+      42%  { transform: scale(1.037,1.093) }
+      59%  { transform: scale(.975,.948) }
+      76%  { transform: scale(1.012,1.02) }
+      92%,100% { transform: scale(1) }
+    }
+    @keyframes mi_photo_size_select_actual_nearRise {
+      0%,19% { transform: scale(.88,.48) }
+      45% { transform: scale(.96,1.22) }
+      62% { transform: scale(1.055,.9) }
+      79% { transform: scale(.99,1.04) }
+      94%,100% { transform: scale(1) }
+    }
+    @keyframes mi_photo_size_select_actual_farRise {
+      0%,30% { transform: scale(.86,.38) }
+      56% { transform: scale(.94,1.23) }
+      72% { transform: scale(1.05,.9) }
+      87% { transform: scale(.99,1.045) }
+      100% { transform: scale(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_photo_size_select_actual_tile mi_photo_size_select_actual_once">
+    <g class="mi_photo_size_select_actual_tile mi_photo_size_select_actual_replay">
+      <rect x="1.6" y="3.4" width="20.8" height="17.2" rx="2.4" fill="#22CA91"/>
+      <path fill="#08A875" d="M1.92 19.4H22.08A2.4 2.4 0 0 1 20 20.6H4A2.4 2.4 0 0 1 1.92 19.4Z"/>
+      <g class="mi_photo_size_select_actual_near mi_photo_size_select_actual_once" fill="#FFF">
+        <g class="mi_photo_size_select_actual_near mi_photo_size_select_actual_replay">
+          <path d="M5.94 16.27 8.12 13.25Q8.79 12.34 9.5 13.22L12.79 17.25H6.44C5.88 17.25 5.64 16.69 5.94 16.27Z"/>
+        </g>
+      </g>
+      <g class="mi_photo_size_select_actual_far mi_photo_size_select_actual_once" fill="#FFF">
+        <g class="mi_photo_size_select_actual_far mi_photo_size_select_actual_replay">
+          <path d="M8.87 17.25 13.43 11.05Q14.11 10.12 14.76 11.07L18.07 16.28C18.37 16.75 18.08 17.25 17.54 17.25Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

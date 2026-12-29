@@ -1233,5 +1233,6 @@ const gallery = {
   "mi_image_search": [4, "image_search"],
   "mi_insert_photo": [4, "insert_photo"],
   "mi_monochrome_photos": [4, "monochrome_photos"],
-  "mi_photo_filter": [4, "photo_filter"]
+  "mi_photo_filter": [4, "photo_filter"],
+  "mi_photo_size_select_actual": [4, "photo_size_select_actual"]
 }
