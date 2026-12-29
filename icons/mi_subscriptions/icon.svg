@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_subscriptions" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Subscriptions">
+  <style>
+    .mi_subscriptions_back { transform-origin: 12px 2.8px; --mi_subscriptions_motion: mi_subscriptions_back; }
+    .mi_subscriptions_middle { transform-origin: 12px 6.5px; --mi_subscriptions_motion: mi_subscriptions_middle; }
+    .mi_subscriptions_video { transform-origin: 12px 15.7px; --mi_subscriptions_motion: mi_subscriptions_video; }
+    .mi_subscriptions_play { transform-origin: 12.2px 15.7px; --mi_subscriptions_motion: mi_subscriptions_play; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_subscriptions .mi_subscriptions_load,
+      svg.mi_subscriptions:hover .mi_subscriptions_replay {
+        animation: var(--mi_subscriptions_motion) .8s cubic-bezier(.36,0,.24,1) both;
+      }
+      svg.mi_subscriptions:hover .mi_subscriptions_load { animation-delay: -.8s; }
+    }
+    @keyframes mi_subscriptions_video {
+      0%   { transform: translateY(-1.8px) scale(.84,.78); }
+      11%  { transform: translateY(-2px) scale(.86,.87); animation-timing-function: cubic-bezier(.52,0,.82,.52); }
+      29%  { transform: translateY(2px) scale(1.075,.81); }
+      46%  { transform: translateY(-.55px) scale(.975,1.04); }
+      60%  { transform: translateY(.35px) scale(1.025,.96); }
+      73%  { transform: translateY(-.12px) scale(.995,1.01); }
+      86%,100% { transform: none; }
+    }
+    @keyframes mi_subscriptions_middle {
+      0%   { transform: translateY(-.6px) scale(.67,.88); }
+      18%  { transform: translateY(-1.15px) scale(.8,1); animation-timing-function: ease-in; }
+      36%  { transform: translateY(1.65px) scale(1.1,.77); }
+      52%  { transform: translateY(-.68px) scale(.94,1.08); }
+      66%  { transform: translateY(.32px) scale(1.035,.94); }
+      79%  { transform: translateY(-.12px) scale(.99,1.02); }
+      91%,100% { transform: none; }
+    }
+    @keyframes mi_subscriptions_back {
+      0%   { transform: translateY(-.3px) scale(.54,.82); }
+      24%  { transform: translateY(-.98px) scale(.82,1); animation-timing-function: ease-in; }
+      42%  { transform: translateY(1.48px) scale(1.18,.77); }
+      58%  { transform: translateY(-.7px) scale(.91,1.08); }
+      72%  { transform: translateY(.42px) scale(1.055,.93); }
+      86%  { transform: translateY(-.15px) scale(.98,1.025); }
+      100% { transform: none; }
+    }
+    @keyframes mi_subscriptions_play {
+      0%,26% { transform: translateX(-1px) scale(.32); opacity: .4; }
+      48%  { transform: translateX(1.08px) scale(1.22,1.1); opacity: 1; }
+      64%  { transform: translateX(-.36px) scale(.9,.97); }
+      79%  { transform: translateX(.17px) scale(1.055,1.03); }
+      95%,100% { transform: none; }
+    }
+  </style>
+  <g fill="#086FF0">
+    <g class="mi_subscriptions_back mi_subscriptions_replay">
+      <g class="mi_subscriptions_back mi_subscriptions_load">
+        <rect x="6" y="1.7" width="12" height="2.2" rx="1.1"/>
+      </g>
+    </g>
+    <g class="mi_subscriptions_middle mi_subscriptions_replay">
+      <g class="mi_subscriptions_middle mi_subscriptions_load">
+        <rect x="3.75" y="5.4" width="16.5" height="2.2" rx="1.1"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_subscriptions_video mi_subscriptions_replay">
+    <g class="mi_subscriptions_video mi_subscriptions_load">
+      <rect x="1.6" y="9.1" width="20.8" height="13.2" rx="2.25" fill="#339CFF"/>
+      <g class="mi_subscriptions_play mi_subscriptions_replay">
+        <g class="mi_subscriptions_play mi_subscriptions_load">
+          <path fill="#fff" d="M9.4 13.05C9.4 12.08 10.02 11.74 10.88 12.24L15.4 14.86C16.32 15.39 16.32 16.01 15.4 16.54L10.88 19.16C10.02 19.66 9.4 19.32 9.4 18.35Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
