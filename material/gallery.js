@@ -396,5 +396,6 @@ const gallery = {
   "mi_stop_screen_share": [3, "stop_screen_share"],
   "mi_mobile_screen_share": [3, "mobile_screen_share"],
   "mi_call": [3, "call"],
-  "mi_call_end": [3, "call_end"]
+  "mi_call_end": [3, "call_end"],
+  "mi_call_made": [3, "call_made"]
 }

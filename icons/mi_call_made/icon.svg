@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_call_made" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_call_made_launch {
+      0%,100% { transform: translate(0,0) }
+      22% { transform: translate(-4.6px,4.6px) }
+      46% { transform: translate(1.5px,-1.5px) }
+      65% { transform: translate(-.62px,.62px) }
+      82% { transform: translate(.2px,-.2px) }
+    }
+    @keyframes mi_call_made_shaft {
+      0%,100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+      22% { transform: rotate(-45deg) scale(.76,1.16) rotate(45deg) }
+      46% { transform: rotate(-45deg) scale(1.06,.92) rotate(45deg) }
+      58% { transform: rotate(-45deg) scale(.86,1.08) rotate(45deg) }
+      73% { transform: rotate(-45deg) scale(1.035,.98) rotate(45deg) }
+      87% { transform: rotate(-45deg) scale(.985,1.01) rotate(45deg) }
+    }
+    @keyframes mi_call_made_head {
+      0%,8%,100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+      26% { transform: rotate(-45deg) scale(.88,1.08) rotate(45deg) }
+      45% { transform: rotate(-45deg) scale(1.13,.88) rotate(45deg) }
+      58% { transform: rotate(-45deg) scale(.91,1.08) rotate(45deg) }
+      75% { transform: rotate(-45deg) scale(1.045,.965) rotate(45deg) }
+      89% { transform: rotate(-45deg) scale(.984,1.012) rotate(45deg) }
+    }
+    svg.mi_call_made .flight { --motion: mi_call_made_launch }
+    svg.mi_call_made .shaft { --motion: mi_call_made_shaft }
+    svg.mi_call_made .head { --motion: mi_call_made_head }
+    svg.mi_call_made .play, svg.mi_call_made:hover .again {
+      transform-origin: 20.2px 3.8px;
+      animation: var(--motion) .8s cubic-bezier(.4,0,.25,1);
+    }
+    svg.mi_call_made:hover .play { animation-duration: 0s }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_call_made .play, svg.mi_call_made:hover .again { animation: none }
+    }
+  </style>
+  <g class="flight play">
+    <g class="again">
+      <g class="shaft play">
+        <g class="again">
+          <path d="M3.8 20.2 19.7 4.3" stroke="#339CFF" stroke-width="2.7"/>
+        </g>
+      </g>
+      <g class="head play">
+        <g class="again">
+          <path d="M11.8 3.8H20.2V12.2" stroke="#095BEA" stroke-width="2.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
