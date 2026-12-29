@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_directions_boat" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    @keyframes mi_directions_boat_swell {
+      0%,100% { transform:none }
+      20% { transform:var(--port) }
+      43% { transform:var(--starboard) }
+      64% { transform:var(--dip) }
+      83% { transform:var(--rebound) }
+    }
+    @keyframes mi_directions_boat_replay {
+      0%,100% { transform:none }
+      20% { transform:var(--port) }
+      43% { transform:var(--starboard) }
+      64% { transform:var(--dip) }
+      83% { transform:var(--rebound) }
+    }
+    .mi_directions_boat_wave {
+      transform-origin:12px 20.6px;
+      --port:translate(-.7px,-.16px) rotate(-3deg) scale(.95,1.13);
+      --starboard:translate(.72px,.1px) rotate(2.6deg) scale(.97,.94);
+      --dip:translate(-.4px,.32px) rotate(-1.5deg) scale(1.03,.91);
+      --rebound:translate(.2px,-.12px) rotate(.7deg) scale(.99,1.05);
+    }
+    .mi_directions_boat_ship {
+      transform-origin:12px 14px;
+      --port:translate(-.3px,-.54px) rotate(-7.5deg) scale(.985,1.01);
+      --starboard:translate(.34px,-.25px) rotate(6.5deg) scale(1.01,.99);
+      --dip:translate(-.14px,.32px) rotate(-3.4deg) scale(1.04,.935);
+      --rebound:translate(.06px,-.21px) rotate(1.4deg) scale(.988,1.018);
+    }
+    .mi_directions_boat_bridge {
+      transform-origin:12px 11.6px;
+      --port:skewX(3deg) scale(1.02,.96);
+      --starboard:skewX(-3deg) scale(.98,1.035);
+      --dip:skewX(1.8deg) scale(1.02,.93);
+      --rebound:skewX(-.7deg) scale(.99,1.025);
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_directions_boat_wave { animation:mi_directions_boat_swell .8s ease-in-out }
+      .mi_directions_boat_ship { animation:mi_directions_boat_swell .76s ease-in-out .04s }
+      .mi_directions_boat_bridge { animation:mi_directions_boat_swell .72s ease-in-out .08s }
+      svg.mi_directions_boat:hover g { animation-name:mi_directions_boat_replay }
+    }
+  </style>
+  <g class="mi_directions_boat_ship">
+    <g class="mi_directions_boat_bridge">
+      <path fill="#0875EB" d="M9.55 5V3.03Q9.55 1.8 10.78 1.8H13.22Q14.45 1.8 14.45 3.03V5Z"/>
+      <path d="M4.04 12.5 5.1 6.67Q5.56 4.15 8.14 4.15H15.86Q18.44 4.15 18.9 6.67L19.96 12.5Z"/>
+      <path fill="#FFF" d="M6 11.72 6.84 7.2Q7.08 5.97 8.35 5.97H15.65Q16.92 5.97 17.16 7.2L18 11.72Z"/>
+    </g>
+    <path d="M12.3 9.08Q11.8 9 11.22 9.18L3.07 11.7C2.18 11.98 1.78 12.86 2.14 13.75L3.61 17.19C3.98 18.04 4.94 18.26 5.75 17.75C6.66 17.17 7.24 16.78 8 16.78C9.31 16.78 10.05 18.38 12 18.38H12.3Z"/>
+    <path fill="#0875EB" d="M12 9.06Q12.39 9.06 12.78 9.18L20.93 11.7C21.82 11.98 22.22 12.86 21.86 13.75L20.39 17.19C20.02 18.04 19.06 18.26 18.25 17.75C17.34 17.17 16.76 16.78 16 16.78C14.69 16.78 13.95 18.38 12 18.38Z"/>
+  </g>
+  <g class="mi_directions_boat_wave" fill="none" stroke="#0875EB" stroke-width="2.05" stroke-linecap="round">
+    <path d="M2.85 21.08C5.27 21.45 6.45 19.77 8 19.77S10.43 21.4 12 21.4 14.45 19.77 16 19.77 18.73 21.45 21.15 21.08"/>
+  </g>
+</svg>
