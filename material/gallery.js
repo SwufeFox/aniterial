@@ -1285,5 +1285,6 @@ const gallery = {
   "mi_filter_tilt_shift": [4, "filter_tilt_shift"],
   "mi_filter_vintage": [4, "filter_vintage"],
   "mi_brightness_1": [4, "brightness_1"],
-  "mi_brightness_2": [4, "brightness_2"]
+  "mi_brightness_2": [4, "brightness_2"],
+  "mi_brightness_3": [4, "brightness_3"]
 }

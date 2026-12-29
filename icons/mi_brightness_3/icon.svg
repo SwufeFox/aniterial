@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_brightness_3" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_brightness_3_phase {
+      --mi_brightness_3_thin: path("M7.45 2.2C12.87 2.2 17.25 6.58 17.25 12C17.25 17.42 12.87 21.8 7.45 21.8C6.25 21.8 6.08 20.58 7.15 20.26C11.36 19 14.1 16.07 14.1 12C14.1 7.93 11.36 5 7.15 3.74C6.08 3.42 6.25 2.2 7.45 2.2Z");
+      --mi_brightness_3_wide: path("M7.45 2.2C12.87 2.2 17.25 6.58 17.25 12C17.25 17.42 12.87 21.8 7.45 21.8C6.63 21.8 6.24 20.99 6.58 20C7.38 17.67 7.75 15.12 7.75 12C7.75 8.88 7.38 6.33 6.58 4C6.24 3.01 6.63 2.2 7.45 2.2Z");
+      --mi_brightness_3_echo: path("M7.45 2.2C12.87 2.2 17.25 6.58 17.25 12C17.25 17.42 12.87 21.8 7.45 21.8C6.35 21.8 6.06 20.64 7 20.18C10.37 18.53 12.3 15.59 12.3 12C12.3 8.41 10.37 5.47 7 3.82C6.06 3.36 6.35 2.2 7.45 2.2Z");
+    }
+    @keyframes mi_brightness_3_wax {
+      17% { d: var(--mi_brightness_3_thin) }
+      44% { d: var(--mi_brightness_3_wide) }
+      72% { d: var(--mi_brightness_3_echo) }
+    }
+    @keyframes mi_brightness_3_wax_again {
+      17% { d: var(--mi_brightness_3_thin) }
+      44% { d: var(--mi_brightness_3_wide) }
+      72% { d: var(--mi_brightness_3_echo) }
+    }
+    @keyframes mi_brightness_3_rock {
+      0%, 100% { transform: none }
+      16% { transform: translateX(-.6px) rotate(-10deg) scale(.92,1.035) }
+      43% { transform: translateX(.58px) rotate(14deg) scale(1.1,.89) }
+      67% { transform: translateX(-.25px) rotate(-5deg) scale(.96,1.055) }
+      84% { transform: rotate(1.8deg) scale(1.02,.98) }
+    }
+    @keyframes mi_brightness_3_rock_again {
+      0%, 100% { transform: none }
+      16% { transform: translateX(-.6px) rotate(-10deg) scale(.92,1.035) }
+      43% { transform: translateX(.58px) rotate(14deg) scale(1.1,.89) }
+      67% { transform: translateX(-.25px) rotate(-5deg) scale(.96,1.055) }
+      84% { transform: rotate(1.8deg) scale(1.02,.98) }
+    }
+    @keyframes mi_brightness_3_tide {
+      0%, 15%, 100% { transform: none }
+      32% { transform: translateY(.64px) rotate(10deg) }
+      57% { transform: translateY(-.78px) rotate(-24deg) }
+      80% { transform: translateY(.22px) rotate(6deg) }
+    }
+    @keyframes mi_brightness_3_tide_again {
+      0%, 15%, 100% { transform: none }
+      32% { transform: translateY(.64px) rotate(10deg) }
+      57% { transform: translateY(-.78px) rotate(-24deg) }
+      80% { transform: translateY(.22px) rotate(6deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_brightness_3_body {
+        transform-origin: 12px 12px;
+        animation: mi_brightness_3_rock .8s ease-in-out;
+      }
+      svg.mi_brightness_3:hover .mi_brightness_3_body { animation-name: mi_brightness_3_rock_again }
+      .mi_brightness_3_phase { animation: mi_brightness_3_wax .8s ease-in-out }
+      svg.mi_brightness_3:hover .mi_brightness_3_phase { animation-name: mi_brightness_3_wax_again }
+      .mi_brightness_3_rim {
+        transform-origin: 7.45px 12px;
+        animation: mi_brightness_3_tide .8s ease-in-out;
+      }
+      svg.mi_brightness_3:hover .mi_brightness_3_rim { animation-name: mi_brightness_3_tide_again }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_brightness_3_moon" clipPathUnits="userSpaceOnUse">
+      <path class="mi_brightness_3_phase" d="M7.45 2.2C12.87 2.2 17.25 6.58 17.25 12C17.25 17.42 12.87 21.8 7.45 21.8C6.4 21.8 6.08 20.68 6.94 20.15C9.77 18.4 11.4 15.33 11.4 12C11.4 8.67 9.77 5.6 6.94 3.85C6.08 3.32 6.4 2.2 7.45 2.2Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_brightness_3_body">
+    <g clip-path="url(#mi_brightness_3_moon)">
+      <path fill="#FFC544" d="M4 1H19V23H4Z"/>
+      <g class="mi_brightness_3_rim">
+        <path fill="#E1AB44" d="M2 18.4C7.83 23.34 15.51 19.02 17.66 12.65H21V26H2Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
