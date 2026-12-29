@@ -1932,5 +1932,6 @@ const gallery = {
   "mi_3p": [3, "3p"],
   "mi_quickreply": [3, "quickreply"],
   "mi_reply": [3, "reply"],
-  "mi_announcement": [3, "announcement"]
+  "mi_announcement": [3, "announcement"],
+  "mi_mms": [3, "mms"]
 }
