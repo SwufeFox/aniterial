@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_medication_liquid" viewBox="0 0 24 24" width="128" height="128" fill="#FFC544">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_medication_liquid_jar { transform-origin: 8.25px 14px }
+      .mi_medication_liquid_cap { transform-origin: 8.25px 3.8px }
+      .mi_medication_liquid_spoon { transform-origin: 19.5px 11.4px }
+      svg.mi_medication_liquid:hover .mi_medication_liquid_load { transform: none !important }
+      .mi_medication_liquid_jar.mi_medication_liquid_load, svg.mi_medication_liquid:hover .mi_medication_liquid_jar > .mi_medication_liquid_jar {
+        animation: mi_medication_liquid_measure .8s ease-in-out
+      }
+      .mi_medication_liquid_cap.mi_medication_liquid_load, svg.mi_medication_liquid:hover .mi_medication_liquid_cap > .mi_medication_liquid_cap {
+        animation: mi_medication_liquid_rebound .8s ease-in-out
+      }
+      .mi_medication_liquid_spoon.mi_medication_liquid_load, svg.mi_medication_liquid:hover .mi_medication_liquid_spoon > .mi_medication_liquid_spoon {
+        animation: mi_medication_liquid_scoop .8s ease-in-out
+      }
+      @keyframes mi_medication_liquid_measure {
+        0%, 100% { transform: none }
+        14% { transform: translateY(.45px) rotate(-4deg) scale(1.04,.94) }
+        39% { transform: translate(.08px,-.32px) rotate(12deg) scale(.95,1.005) }
+        62% { transform: translateY(.3px) rotate(-4.5deg) scale(1.03,.96) }
+        78% { transform: translateY(-.15px) rotate(1.8deg) scale(.99,1.015) }
+        91% { transform: rotate(-.55deg) }
+      }
+      @keyframes mi_medication_liquid_rebound {
+        0%, 100% { transform: none }
+        17% { transform: translateY(.34px) scale(1.025,.85) }
+        34% { transform: translateY(-.7px) rotate(-4deg) scale(.98,1.06) }
+        48% { transform: translateY(.22px) rotate(3deg) scale(1.02,.9) }
+        62% { transform: translateY(-.7px) rotate(3deg) }
+        75% { transform: translateY(.3px) rotate(-2deg) scale(1.01,.92) }
+        88% { transform: translateY(-.2px) rotate(.75deg) }
+      }
+      @keyframes mi_medication_liquid_scoop {
+        0%, 15%, 100% { transform: none }
+        26% { transform: translateY(.4px) rotate(4deg) scale(1.025,.96) }
+        49% { transform: translate(.32px,-2px) rotate(-12deg) }
+        69% { transform: translateY(.6px) rotate(8deg) scale(1.04,.94) }
+        84% { transform: translateY(-.35px) rotate(-4deg) scale(.99,1.025) }
+        94% { transform: rotate(1deg) }
+      }
+    }
+  </style>
+  <g class="mi_medication_liquid_jar mi_medication_liquid_load">
+    <g class="mi_medication_liquid_jar">
+      <rect x="1.5" y="6.5" width="13.5" height="15" rx="2.5"/>
+      <path d="M5.45 14h5.6M8.25 11.2v5.6" fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round"/>
+      <g class="mi_medication_liquid_cap mi_medication_liquid_load">
+        <g class="mi_medication_liquid_cap">
+          <rect x="2.3" y="2.5" width="11.9" height="2.6" rx="1.3" fill="#FF982C"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_medication_liquid_spoon mi_medication_liquid_load">
+    <g class="mi_medication_liquid_spoon">
+      <rect x="18.35" y="11.5" width="2.3" height="10" rx="1.15" fill="#FF982C"/>
+      <ellipse cx="19.5" cy="10.45" rx="2.95" ry="3.95"/>
+    </g>
+  </g>
+</svg>
