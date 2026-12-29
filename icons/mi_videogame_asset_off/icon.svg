@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_videogame_asset_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_videogame_asset_off .strike { --move:mi_videogame_asset_off_cut; transform-origin:12px 12px; stroke-dasharray:28 28 }
+    svg.mi_videogame_asset_off .case { --move:mi_videogame_asset_off_hit; transform-origin:12px 12px }
+    svg.mi_videogame_asset_off .pad { --move:mi_videogame_asset_off_pad; transform-origin:5.95px 12.3px }
+    svg.mi_videogame_asset_off .near { --move:mi_videogame_asset_off_press; transform-origin:17.15px 11.9px }
+    svg.mi_videogame_asset_off .far { --move:mi_videogame_asset_off_drop; transform-origin:19.45px 9.7px }
+    svg.mi_videogame_asset_off .replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_videogame_asset_off .play,
+      svg.mi_videogame_asset_off:hover .replay { animation:var(--move) .8s cubic-bezier(.32,0,.22,1) }
+    }
+    @keyframes mi_videogame_asset_off_cut {
+      0%,10% { opacity:0; stroke-dashoffset:28 }
+      15% { opacity:1; stroke-dashoffset:26; animation-timing-function:cubic-bezier(.45,0,.24,1) }
+      52% { stroke-dashoffset:0; transform:scale(1.045) }
+      66% { transform:scale(.976) }
+      82% { transform:scale(1.01) }
+      100% { transform:scale(1); stroke-dashoffset:0 }
+    }
+    @keyframes mi_videogame_asset_off_hit {
+      0%,100% { transform:none }
+      20% { transform:translateY(-.44px) rotate(-2deg) scale(.986,1.055) }
+      49% { transform:translateY(.76px) rotate(1.6deg) scale(1.034,.862) }
+      65% { transform:translateY(-.36px) rotate(-.9deg) scale(.977,1.074) }
+      81% { transform:translateY(.13px) scale(1.012,.968) }
+    }
+    @keyframes mi_videogame_asset_off_pad {
+      0%,22%,100% { transform:none }
+      40% { transform:translate(-.2px,.9px) rotate(-13deg) scale(.85) }
+      59% { transform:translateY(-.18px) rotate(6deg) scale(1.06) }
+      76% { transform:translateY(.2px) rotate(-2deg) scale(.97) }
+    }
+    @keyframes mi_videogame_asset_off_press {
+      0%,30%,100% { transform:none }
+      51% { transform:translate(.46px,.66px) scale(.81,.64) }
+      68% { transform:translateY(-.36px) scale(1.05,1.15) }
+      85% { transform:translateY(.12px) scale(.98,.92) }
+    }
+    @keyframes mi_videogame_asset_off_drop {
+      0%,38%,100% { transform:none }
+      58% { transform:translateY(1.2px) scale(.88,.7) }
+      74% { transform:translateY(-.42px) scale(1.02,1.15) }
+      89% { transform:translateY(.14px) scale(1,.95) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_videogame_asset_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="strike play">
+        <g class="replay">
+          <path d="M3.35 3.35 20.65 20.65" stroke="black" stroke-width="3.48" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_videogame_asset_off_gap)">
+    <g class="case play">
+      <g class="replay">
+        <path fill="#069F69" d="M1.6 11h20.8v2.65A4.2 4.2 0 0 1 18.2 17.85H5.8a4.2 4.2 0 0 1-4.2-4.2Z"/>
+        <rect x="1.6" y="6.15" width="20.8" height="10.55" rx="4.2" fill="#22CA91"/>
+        <g class="pad play">
+          <g class="replay">
+            <path d="M4.28 12.3h3.34M5.95 10.63v3.34" stroke="white" stroke-width="1.75" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="near play" fill="white">
+          <g class="replay"><circle cx="17.15" cy="11.9" r="1.19"/></g>
+        </g>
+        <g class="far play" fill="white">
+          <g class="replay"><circle cx="19.45" cy="9.7" r="1.19"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="strike play">
+    <g class="replay">
+      <path d="M3.35 3.35 20.65 20.65" stroke="#008452" stroke-width="2.15" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
