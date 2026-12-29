@@ -586,5 +586,6 @@ const gallery = {
   "mi_computer": [4, "computer"],
   "mi_monitor": [4, "monitor"],
   "mi_desktop_access_disabled": [4, "desktop_access_disabled"],
-  "mi_desktop_mac": [4, "desktop_mac"]
+  "mi_desktop_mac": [4, "desktop_mac"],
+  "mi_important_devices": [4, "important_devices"]
 }
