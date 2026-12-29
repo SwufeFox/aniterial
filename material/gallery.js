@@ -1023,5 +1023,6 @@ const gallery = {
   "mi_format_list_numbered_rtl": [2, "format_list_numbered_rtl"],
   "mi_format_align_center": [2, "format_align_center"],
   "mi_format_align_justify": [2, "format_align_justify"],
-  "mi_format_align_left": [2, "format_align_left"]
+  "mi_format_align_left": [2, "format_align_left"],
+  "mi_format_align_right": [2, "format_align_right"]
 }
