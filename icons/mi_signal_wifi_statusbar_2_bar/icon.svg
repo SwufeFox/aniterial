@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_signal_wifi_statusbar_2_bar">
+  <style>
+    @keyframes mi_signal_wifi_statusbar_2_bar_signal {
+      0%   { transform: scale(.32) }
+      24%  { transform: scale(.83) }
+      38%  { transform: scale(.65) }
+      60%  { transform: scale(1.19) }
+      77%  { transform: scale(.945) }
+      90%  { transform: scale(1.015) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_signal_wifi_statusbar_2_bar_fan {
+      0%, 100% { transform: scale(1) }
+      10% { transform: scale(1.025,.9) }
+      30% { transform: scale(.975,1.045) }
+      45% { transform: scale(1.02,.94) }
+      67% { transform: scale(.97,1.075) }
+      84% { transform: scale(1.015,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signal_wifi_statusbar_2_bar .fan,
+      svg.mi_signal_wifi_statusbar_2_bar:hover .fan-replay {
+        transform-origin: 12px 20px;
+        animation: mi_signal_wifi_statusbar_2_bar_fan .8s ease-in-out;
+      }
+      svg.mi_signal_wifi_statusbar_2_bar .signal,
+      svg.mi_signal_wifi_statusbar_2_bar:hover .signal-replay {
+        transform-origin: 12px 20.75px;
+        animation: mi_signal_wifi_statusbar_2_bar_signal .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_wifi_statusbar_2_bar_sector">
+      <path d="M12 4C15.8 4 19.34 5.24 22.16 7.54C22.9 8.14 22.95 9.2 22.28 9.87L13.18 19.5C12.53 20.17 11.47 20.17 10.82 19.5L1.72 9.87C1.05 9.2 1.1 8.14 1.84 7.54C4.66 5.24 8.2 4 12 4Z"/>
+    </clipPath>
+  </defs>
+  <g class="fan-replay">
+    <g class="fan">
+      <g clip-path="url(#mi_signal_wifi_statusbar_2_bar_sector)">
+        <rect width="24" height="24" fill="#FFADC0"/>
+        <g class="signal-replay">
+          <g class="signal">
+            <circle cx="12" cy="20.75" r="10.75" fill="#FF4769"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
