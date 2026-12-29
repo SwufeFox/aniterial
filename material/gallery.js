@@ -1424,5 +1424,6 @@ const gallery = {
   "mi_local_car_wash": [7, "local_car_wash"],
   "mi_local_shipping": [7, "local_shipping"],
   "mi_local_taxi": [7, "local_taxi"],
-  "mi_taxi_alert": [7, "taxi_alert"]
+  "mi_taxi_alert": [7, "taxi_alert"],
+  "mi_airport_shuttle": [7, "airport_shuttle"]
 }
