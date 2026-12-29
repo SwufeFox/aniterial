@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_2_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_signal_cellular_2_bar .ramp { transform-origin: 12px 22px }
+    svg.mi_signal_cellular_2_bar .level { transform-origin: 2px 22px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signal_cellular_2_bar .ramp.start,
+      svg.mi_signal_cellular_2_bar:hover .ramp.replay {
+        animation: mi_signal_cellular_2_bar_bounce .8s ease-in-out;
+      }
+      svg.mi_signal_cellular_2_bar .level.start,
+      svg.mi_signal_cellular_2_bar:hover .level.replay {
+        animation: mi_signal_cellular_2_bar_connect .8s cubic-bezier(.3,0,.24,1);
+      }
+    }
+    @keyframes mi_signal_cellular_2_bar_connect {
+      0%, 5% { transform: scaleX(.04) }
+      27% { transform: scaleX(.68) }
+      40% { transform: scaleX(.54) }
+      62% { transform: scaleX(1.14) }
+      77% { transform: scaleX(.948) }
+      89% { transform: scaleX(1.018) }
+      100% { transform: scaleX(1) }
+    }
+    @keyframes mi_signal_cellular_2_bar_bounce {
+      0%, 100% { transform: scale(1) }
+      11% { transform: scale(1.04,.89) }
+      32% { transform: scale(.975,1.03) }
+      46% { transform: scale(1.035,.92) }
+      68% { transform: scale(.97,1.034) }
+      82% { transform: scale(1.012,.977) }
+      93% { transform: scale(.996,1.006) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_cellular_2_bar_shape">
+      <path d="M3 22a1 1 0 0 1-.707-1.707l18-18A1 1 0 0 1 22 3v17.5A1.5 1.5 0 0 1 20.5 22Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="ramp start">
+    <g class="ramp replay">
+      <g clip-path="url(#mi_signal_cellular_2_bar_shape)">
+        <path fill="#FFB69C" d="M0 0H24V24H0Z"/>
+        <g class="level start">
+          <g class="level replay">
+            <path fill="#FF602D" d="M0 0H14V24H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
