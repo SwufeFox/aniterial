@@ -1843,5 +1843,6 @@ const gallery = {
   "mi_do_not_touch": [6, "do_not_touch"],
   "mi_no_adult_content": [6, "no_adult_content"],
   "mi_no_cell": [6, "no_cell"],
-  "mi_no_crash": [6, "no_crash"]
+  "mi_no_crash": [6, "no_crash"],
+  "mi_no_sim": [6, "no_sim"]
 }

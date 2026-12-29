@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_sim" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_no_sim_eject {
+      0%, 100% { transform: none }
+      18% { transform: translateY(2.15px) scale(1.055,.915) }
+      36% { transform: translateY(-.62px) rotate(2deg) scale(.965,1.035) }
+      52% { transform: translateY(.52px) rotate(-1deg) scale(1.026,.96) }
+      64% { transform: translateY(-.28px) scale(.99,1.018) }
+      76% { transform: translateY(.35px) scale(1.015,.98) }
+      88% { transform: translateY(-.1px) scale(.997,1.005) }
+    }
+    @keyframes mi_no_sim_cancel {
+      0%, 34% { stroke-dashoffset: 28 }
+      73% { stroke-dashoffset: 0 }
+      85% { stroke-dashoffset: 2.05 }
+      94% { stroke-dashoffset: 1.36 }
+      100% { stroke-dashoffset: 1.53 }
+    }
+    .mi_no_sim_mark {
+      stroke-dasharray: 26 30;
+      stroke-dashoffset: 1.53;
+      stroke-linecap: round;
+      fill: none;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_no_sim_card, svg.mi_no_sim:hover .mi_no_sim_card > path {
+        transform-origin: 12px 12px;
+        animation: mi_no_sim_eject .8s cubic-bezier(.4,0,.32,1);
+      }
+      svg.mi_no_sim:hover .mi_no_sim_card { transform: none !important }
+      .mi_no_sim_mark, svg.mi_no_sim:hover .mi_no_sim_mark > path {
+        animation: mi_no_sim_cancel .8s cubic-bezier(.35,0,.26,1);
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_sim_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_no_sim_mark" stroke="black" stroke-width="4.9">
+        <path d="M3.35 3.65 21.45 21.75"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_no_sim_clearance)">
+    <g class="mi_no_sim_card" fill="#FF4769">
+      <path d="M10.58 1.85H17.1C18.55 1.85 19.65 2.95 19.65 4.4V18.75C19.65 20.2 18.55 21.3 17.1 21.3H6.9C5.45 21.3 4.35 20.2 4.35 18.75V8.05Q4.35 7.52 4.73 7.14L9.67 2.23Q10.05 1.85 10.58 1.85Z"/>
+    </g>
+  </g>
+  <g class="mi_no_sim_mark" stroke="#DE2859" stroke-width="2.6">
+    <path d="M3.35 3.65 21.45 21.75"/>
+  </g>
+</svg>
