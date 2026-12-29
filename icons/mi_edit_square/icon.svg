@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_edit_square" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_edit_square_write {
+      0%,100% { transform:none }
+      20% { transform:translateX(3.8px) rotate(-2deg) scale(.75,.93) }
+      42% { transform:translateX(-1.35px) scale(.95,1.03) }
+      50% { transform:translateX(-1.15px) rotate(2deg) scale(.87,1.06) }
+      67% { transform:translateX(.85px) scale(.98,.98) }
+      81% { transform:translateX(-.4px) scale(1.01,1) }
+      92% { transform:translateX(.14px) }
+    }
+    @keyframes mi_edit_square_press {
+      0%,36%,100% { transform:none }
+      45% { transform:scale(.83,1.13) }
+      60% { transform:scale(1.07,.94) }
+      79% { transform:scale(.96,1.035) }
+    }
+    @keyframes mi_edit_square_follow {
+      0%,12%,100% { transform:none }
+      26% { transform:translateX(-.58px) scale(.95,1.05) }
+      42% { transform:translateX(.58px) }
+      54% { transform:translateX(-.65px) scale(.86,1.09) }
+      70% { transform:translateX(.2px) scale(1.03,.99) }
+      86% { transform:translateX(-.13px) }
+    }
+    @keyframes mi_edit_square_bounce {
+      0%,36%,100% { transform:none }
+      49% { transform:translate(-.24px,.3px) scale(1.045,.94) }
+      66% { transform:scale(.975,1.035) }
+      83% { transform:scale(1.012,.988) }
+    }
+    .mi_edit_square_pad { transform-origin:10.6px 13.4px }
+    .mi_edit_square_pen,.mi_edit_square_nib { transform-origin:0px 0px }
+    .mi_edit_square_cap { transform-origin:16.9px 0px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_edit_square>g>.mi_edit_square_pad,svg.mi_edit_square:hover .mi_edit_square_pad>.mi_edit_square_pad { animation:mi_edit_square_bounce .8s ease-in-out }
+      .mi_edit_square_stroke>.mi_edit_square_pen,svg.mi_edit_square:hover .mi_edit_square_pen>.mi_edit_square_pen { animation:mi_edit_square_write .8s ease-in-out }
+      .mi_edit_square_pen>.mi_edit_square_nib,svg.mi_edit_square:hover .mi_edit_square_nib>.mi_edit_square_nib { animation:mi_edit_square_press .8s ease-in-out }
+      .mi_edit_square_pen>.mi_edit_square_cap,svg.mi_edit_square:hover .mi_edit_square_cap>.mi_edit_square_cap { animation:mi_edit_square_follow .8s ease-in-out }
+    }
+  </style>
+  <g fill="#FF8700">
+    <g class="mi_edit_square_pad">
+      <g class="mi_edit_square_pad">
+        <path d="M4.65 4.4H12.2C12.8 4.4 13.07 5.1 12.62 5.55L6.57 11.6Q5.77 12.4 5.45 13.5L4.32 17.32C3.86 18.9 5.1 20.14 6.68 19.68L10.5 18.55Q11.6 18.23 12.4 17.43L18.45 11.38C18.9 10.93 19.6 11.2 19.6 11.8V19.35Q19.6 22.4 16.55 22.4H4.65Q1.6 22.4 1.6 19.35V7.45Q1.6 4.4 4.65 4.4Z"/>
+      </g>
+    </g>
+    <g class="mi_edit_square_stroke" transform="translate(6.5 17.5) rotate(-45)">
+      <g class="mi_edit_square_pen">
+        <g class="mi_edit_square_pen" fill="#FFC544">
+          <g class="mi_edit_square_nib">
+            <g class="mi_edit_square_nib">
+              <path d="M.56-.88Q-.88 0 .56.88L3.8 2.82Q4.08 3 4.39 3Q4.73 3 4.73 2.63V-2.63Q4.73-3 4.39-3Q4.08-3 3.8-2.82Z"/>
+            </g>
+          </g>
+          <rect x="5.86" y="-3.08" width="9.88" height="6.16" rx=".42"/>
+          <g class="mi_edit_square_cap" fill="#FF8700">
+            <g class="mi_edit_square_cap">
+              <path d="M16.9-2.66Q16.9-3.08 17.32-3.08H18.23C20.25-3.08 21.3-2.02 21.3 0S20.25 3.08 18.23 3.08H17.32Q16.9 3.08 16.9 2.66Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
