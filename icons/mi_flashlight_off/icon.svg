@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_flashlight_off" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    .mi_flashlight_off_lens { transform-origin:12px 4.9px }
+    .mi_flashlight_off_grip { transform-origin:12px 14px }
+    .mi_flashlight_off_strike { transform-origin:3.2px 3.55px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_flashlight_off_lens { --motion:mi_flashlight_off_dim }
+      .mi_flashlight_off_grip { --motion:mi_flashlight_off_press }
+      .mi_flashlight_off_strike { --motion:mi_flashlight_off_cross }
+      svg.mi_flashlight_off .mi_flashlight_off_start,
+      svg.mi_flashlight_off:hover .mi_flashlight_off_replay {
+        animation:var(--motion) .8s cubic-bezier(.35,0,.25,1)
+      }
+    }
+    @keyframes mi_flashlight_off_dim {
+      0%,100% { transform:none; opacity:1; fill:#FFC544 }
+      17% { transform:translateY(-.14px) scale(1.07,1.125); opacity:1; fill:#FFC544 }
+      37% { transform:translateY(.65px) scale(.87,.57); opacity:.3; fill:#E1AB44 }
+      52% { transform:translateY(-.16px) scale(1.04,1.11); opacity:.91; fill:#E1AB44 }
+      69% { transform:translateY(.12px) scale(.985,.94); opacity:1; fill:#FFC544 }
+      85% { transform:scale(1,1.025) }
+    }
+    @keyframes mi_flashlight_off_press {
+      0%,19%,100% { transform:none }
+      37% { transform:translateY(.36px) scale(1.06,.93) }
+      54% { transform:translateY(-.23px) scale(.97,1.045) }
+      70% { transform:translateY(.15px) scale(1.02,.978) }
+      86% { transform:scale(.995,1.01) }
+    }
+    @keyframes mi_flashlight_off_cross {
+      0%,23% { transform:scale(0) }
+      63% { transform:scale(1.025) }
+      77% { transform:scale(.972) }
+      90% { transform:scale(1.011) }
+      100% { transform:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_flashlight_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_flashlight_off_strike mi_flashlight_off_start">
+        <g class="mi_flashlight_off_strike mi_flashlight_off_replay">
+          <path d="M3.2 3.55 20.8 21.15" stroke="black" stroke-width="4.1" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_flashlight_off_gap)">
+    <g class="mi_flashlight_off_lens mi_flashlight_off_start">
+      <g class="mi_flashlight_off_lens mi_flashlight_off_replay">
+        <rect x="6" y="1.9" width="12" height="3.2" rx="1.6"/>
+      </g>
+    </g>
+    <g class="mi_flashlight_off_grip mi_flashlight_off_start">
+      <g class="mi_flashlight_off_grip mi_flashlight_off_replay">
+        <path fill-rule="evenodd" d="M6.76 6.7H17.24C17.91 6.7 18.19 7.23 17.87 7.82L16.29 10.45Q16 10.94 16 11.52V19.76Q16 22.1 13.66 22.1H10.34Q8 22.1 8 19.76V11.52Q8 10.94 7.71 10.45L6.13 7.82C5.81 7.23 6.09 6.7 6.76 6.7ZM13.35 12.4A1.35 1.35 0 1 0 10.65 12.4A1.35 1.35 0 1 0 13.35 12.4Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_flashlight_off_strike mi_flashlight_off_start">
+    <g class="mi_flashlight_off_strike mi_flashlight_off_replay">
+      <path d="M3.2 3.55 20.8 21.15" stroke="#E1AB44" stroke-width="2.35" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
