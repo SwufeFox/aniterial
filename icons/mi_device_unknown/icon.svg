@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_device_unknown" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    @keyframes mi_device_unknown_tilt {
+      0%,100% { transform:none }
+      13% { transform:translateY(.5px) rotate(-5deg) scale(1.07,.92) }
+      37% { transform:rotate(13deg) scale(.98,1.005) }
+      56% { transform:rotate(8deg) scale(.98,1.022) }
+      68% { transform:translateY(.36px) rotate(-4deg) scale(1.055,.945) }
+      82% { transform:rotate(2deg) scale(.98,1.025) }
+      92% { transform:rotate(-.8deg) scale(1.01,.99) }
+    }
+    @keyframes mi_device_unknown_write {
+      0%,6% { stroke-dashoffset:104; opacity:0 }
+      11% { opacity:1 }
+      54%,100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes mi_device_unknown_pop {
+      0%,49% { transform:translateY(-1.9px) scale(0) }
+      60% { transform:translateY(-.25px) scale(.82,1.18) }
+      68% { transform:translateY(.78px) scale(1.32,.78) }
+      80% { transform:translateY(-.38px) scale(.92,1.07) }
+      91% { transform:translateY(.1px) scale(1.07,.95) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_device_unknown .phone, svg.mi_device_unknown:hover .tilt {
+        transform-origin:12px 12px;
+        animation:mi_device_unknown_tilt .8s ease-in-out both
+      }
+      .mi_device_unknown .hook, svg.mi_device_unknown:hover .write {
+        stroke-dasharray:104 112;
+        animation:mi_device_unknown_write .8s cubic-bezier(.38,0,.56,1) both
+      }
+      .mi_device_unknown .point, svg.mi_device_unknown:hover .pop {
+        transform-origin:12px 16.1px;
+        animation:mi_device_unknown_pop .8s ease-in-out both
+      }
+    }
+  </style>
+  <g class="phone">
+    <g class="tilt">
+      <rect x="5.5" y="1.5" width="13" height="21" rx="3.1"/>
+      <rect x="7" y="4.8" width="10" height="14.4" rx="1.55" fill="#FFF"/>
+      <g class="hook">
+        <g class="write">
+          <path d="M9.64 9.39C9.92 8.29 10.84 7.61 12.07 7.61C13.48 7.61 14.4 8.45 14.4 9.62C14.4 11.19 12 11.38 12 12.84" pathLength="100" fill="none" stroke="#339CFF" stroke-width="2.1" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="point">
+        <g class="pop">
+          <circle cx="12" cy="16.1" r="1.22"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

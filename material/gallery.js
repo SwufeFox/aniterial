@@ -594,5 +594,6 @@ const gallery = {
   "mi_laptop_windows": [4, "laptop_windows"],
   "mi_install_desktop": [4, "install_desktop"],
   "mi_screen_search_desktop": [4, "screen_search_desktop"],
-  "mi_screenshot_monitor": [4, "screenshot_monitor"]
+  "mi_screenshot_monitor": [4, "screenshot_monitor"],
+  "mi_device_unknown": [4, "device_unknown"]
 }
