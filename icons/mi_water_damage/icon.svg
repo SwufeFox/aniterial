@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_water_damage" viewBox="0 0 24 24" width="128" height="128" fill="#FF4769">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_water_damage_walls { transform-origin: 12px 22px }
+      .mi_water_damage_roof { transform-origin: 12px 10px }
+      .mi_water_damage_drop { transform-origin: 12px 18.8px }
+      .mi_water_damage_start.mi_water_damage_walls,
+      svg.mi_water_damage:hover .mi_water_damage_walls > .mi_water_damage_walls {
+        animation: mi_water_damage_thud .8s ease-in-out
+      }
+      .mi_water_damage_start.mi_water_damage_roof,
+      svg.mi_water_damage:hover .mi_water_damage_roof > .mi_water_damage_roof {
+        animation: mi_water_damage_rattle .8s ease-in-out
+      }
+      .mi_water_damage_start.mi_water_damage_drop,
+      svg.mi_water_damage:hover .mi_water_damage_drop > .mi_water_damage_drop {
+        animation: mi_water_damage_fall .8s ease-in-out
+      }
+      svg.mi_water_damage:hover .mi_water_damage_start { transform: none !important }
+      .mi_water_damage_drop > path {
+        --mi_water_damage_round: path("M11.43 8.82 Q12 8.05 12.57 8.82 C13.8 10.49 15.55 13.15 15.55 15.25 C15.55 17.21 13.96 18.8 12 18.8 C10.04 18.8 8.45 17.21 8.45 15.25 C8.45 13.15 10.2 10.49 11.43 8.82Z");
+        --mi_water_damage_flat: path("M11.43 9.6 Q12 9.3 12.57 9.6 C14.3 10 15.55 12.6 15.55 15.2 C15.55 18.1 13.8 18.8 12 18.8 C10.2 18.8 8.45 18.1 8.45 15.2 C8.45 12.6 9.7 10 11.43 9.6Z");
+        animation: mi_water_damage_pool .8s ease-in-out
+      }
+      svg.mi_water_damage:hover .mi_water_damage_drop > path { animation-name: mi_water_damage_pool_again }
+      @keyframes mi_water_damage_fall {
+        0%,100% { transform: none }
+        15% { transform: translateY(-4.3px) scale(.73,.72); animation-timing-function:ease-in }
+        36% { transform: translateY(1.45px) scale(.83,1.14); animation-timing-function:ease-out }
+        46% { transform: translateY(1.55px) scale(1.52,.34) }
+        64% { transform: translateY(-.9px) scale(.9,1.055) }
+        77% { transform: translateY(.4px) scale(1.09,.91) }
+        89% { transform: translateY(-.16px) scale(.975,1.025) }
+      }
+      @keyframes mi_water_damage_pool {
+        35%,64% { d: var(--mi_water_damage_round) }
+        46% { d: var(--mi_water_damage_flat) }
+      }
+      @keyframes mi_water_damage_pool_again {
+        35%,64% { d: var(--mi_water_damage_round) }
+        46% { d: var(--mi_water_damage_flat) }
+      }
+      @keyframes mi_water_damage_thud {
+        0%,35%,100% { transform: none }
+        46% { transform: scale(1.065,.935) }
+        62% { transform: scale(.973,1.025) }
+        78% { transform: scale(1.012,.99) }
+      }
+      @keyframes mi_water_damage_rattle {
+        0%,33%,100% { transform: none }
+        14% { transform: translateY(-.46px) scale(.97,1.025) }
+        50% { transform: translateY(.85px) scale(1.055,.91) }
+        66% { transform: translateY(-.52px) rotate(-2.3deg) scale(.976,1.046) }
+        80% { transform: translateY(.2px) rotate(1.1deg) scale(1.012,.978) }
+        91% { transform: translateY(-.08px) rotate(-.4deg) }
+      }
+    }
+  </style>
+  <g class="mi_water_damage_start mi_water_damage_walls">
+    <g class="mi_water_damage_walls">
+      <path d="M4 11.5 12 5.6 20 11.5V19.6Q20 22 17.6 22H6.4Q4 22 4 19.6Z"/>
+      <path fill="#DE2859" d="M4 9 12 3.1 20 9V12.1L13.03 7.08Q12 6.34 10.97 7.08L4 12.1Z"/>
+    </g>
+  </g>
+  <g class="mi_water_damage_start mi_water_damage_roof">
+    <g class="mi_water_damage_roof">
+      <path d="M2.02 8.86 10.61 2.51Q12 1.48 13.39 2.51L21.98 8.86C23.31 9.85 21.84 11.9 20.46 10.91L13.03 5.52Q12 4.78 10.97 5.52L3.54 10.91C2.16 11.9 .69 9.85 2.02 8.86Z"/>
+    </g>
+  </g>
+  <g class="mi_water_damage_start mi_water_damage_drop" fill="#FFF">
+    <g class="mi_water_damage_drop">
+      <path d="M11.43 8.82 Q12 8.05 12.57 8.82 C13.8 10.49 15.55 13.15 15.55 15.25 C15.55 17.21 13.96 18.8 12 18.8 C10.04 18.8 8.45 17.21 8.45 15.25 C8.45 13.15 10.2 10.49 11.43 8.82Z"/>
+    </g>
+  </g>
+</svg>
