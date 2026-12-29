@@ -1168,5 +1168,6 @@ const gallery = {
   "mi_playlist_add_circle": [4, "playlist_add_circle"],
   "mi_playlist_play": [4, "playlist_play"],
   "mi_playlist_remove": [4, "playlist_remove"],
-  "mi_featured_play_list": [4, "featured_play_list"]
+  "mi_featured_play_list": [4, "featured_play_list"],
+  "mi_dvr": [4, "dvr"]
 }
