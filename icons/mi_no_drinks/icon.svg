@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_no_drinks">
+  <style>
+    .mi_no_drinks .mi_no_drinks_line {
+      fill: none;
+      stroke-linecap: round;
+      stroke-dasharray: 27 36;
+      transform-origin: 2.75px 2.75px;
+      animation: mi_no_drinks_strike .8s ease-in-out;
+    }
+    svg.mi_no_drinks:hover .mi_no_drinks_line { animation-name: mi_no_drinks_restrike }
+    .mi_no_drinks .mi_no_drinks_glass,
+    svg.mi_no_drinks:hover .mi_no_drinks_glassReplay {
+      transform-origin: 12px 21px;
+      animation: mi_no_drinks_tilt .8s ease-in-out;
+    }
+    .mi_no_drinks .mi_no_drinks_level,
+    svg.mi_no_drinks:hover .mi_no_drinks_levelReplay {
+      transform-origin: 12px 5.4px;
+      animation: mi_no_drinks_slosh .8s ease-in-out;
+    }
+    svg.mi_no_drinks:hover .mi_no_drinks_glass,
+    svg.mi_no_drinks:hover .mi_no_drinks_level { animation-duration: 0s }
+    @keyframes mi_no_drinks_strike {
+      0%, 7% { stroke-dashoffset: 31; transform: scale(1) }
+      47% { stroke-dashoffset: 0; transform: scale(1.024) }
+      64% { transform: scale(.988) }
+      80% { transform: scale(1.005) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_no_drinks_restrike {
+      0%, 7% { stroke-dashoffset: 31; transform: scale(1) }
+      47% { stroke-dashoffset: 0; transform: scale(1.024) }
+      64% { transform: scale(.988) }
+      80% { transform: scale(1.005) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_no_drinks_tilt {
+      0%, 100% { transform: rotate(0deg) scale(1) }
+      11% { transform: rotate(-1deg) scale(.99,1.02) }
+      30% { transform: rotate(4deg) scale(1.04,.91) }
+      48% { transform: rotate(-1.5deg) scale(.98,1.04) }
+      65% { transform: rotate(.8deg) scale(1.012,.98) }
+      82% { transform: rotate(-.3deg) scale(.995,1.008) }
+    }
+    @keyframes mi_no_drinks_slosh {
+      0%, 17%, 100% { transform: rotate(0deg) scaleY(1) }
+      35% { transform: rotate(-6deg) scaleY(.88) }
+      54% { transform: rotate(3.8deg) scaleY(1.11) }
+      72% { transform: rotate(-1.8deg) scaleY(.96) }
+      87% { transform: rotate(.7deg) scaleY(1.02) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_no_drinks * { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_drinks_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <path class="mi_no_drinks_line" d="M2.75 2.75 21.25 21.25" stroke="#000" stroke-width="4.7"/>
+    </mask>
+  </defs>
+  <g mask="url(#mi_no_drinks_gap)">
+    <g class="mi_no_drinks_glass">
+      <g class="mi_no_drinks_glassReplay">
+        <path fill="#FF4769" d="M4.88 2.45H19.12C20.8 2.45 21.65 4.43 20.51 5.7L13.48 13Q13.1 13.43 13.1 14.05V19.8H16a1.12 1.12 0 0 1 0 2.24H8a1.12 1.12 0 0 1 0-2.24h2.9v-5.75q0-.62-.38-1.05L3.49 5.7C2.35 4.43 3.2 2.45 4.88 2.45Z"/>
+        <g class="mi_no_drinks_level">
+          <g class="mi_no_drinks_levelReplay">
+            <path fill="#fff" d="M6.64 4.38H17.36C17.82 4.38 18.04 4.91 17.74 5.25L16.91 6.17Q16.68 6.42 16.34 6.42H7.66Q7.32 6.42 7.09 6.17L6.26 5.25C5.96 4.91 6.18 4.38 6.64 4.38Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="mi_no_drinks_line" d="M2.75 2.75 21.25 21.25" stroke="#CF174A" stroke-width="2.5"/>
+</svg>
