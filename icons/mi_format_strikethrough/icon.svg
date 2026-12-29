@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_format_strikethrough" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_format_strikethrough_cap {
+      0%,33% { transform: translateY(1.6px) scaleY(1.14) }
+      50% { transform: translateY(-.85px) scale(1.06,.9) }
+      66% { transform: translateY(.32px) scale(.976,1.035) }
+      80% { transform: translateY(-.14px) scale(1.012,.985) }
+      96%,100% { transform: none }
+    }
+    @keyframes mi_format_strikethrough_stem {
+      0%,36% { transform: translateY(-1.6px) scaleY(1.2) }
+      55% { transform: translateY(1px) scale(1.14,.87) }
+      71% { transform: translateY(-.32px) scale(.945,1.06) }
+      86% { transform: translateY(.13px) scale(1.02,.976) }
+      100% { transform: none }
+    }
+    @keyframes mi_format_strikethrough_sweep {
+      0%,14% { stroke-dashoffset: 19; opacity: 0; transform: scaleY(.45) }
+      19% { stroke-dashoffset: 18; opacity: 1; transform: scaleY(1.12) }
+      37% { stroke-dashoffset: 9; transform: scaleY(.94) }
+      56% { stroke-dashoffset: 0; transform: scale(1.065,.86) }
+      70% { transform: scale(.965,1.11) }
+      83% { transform: scale(1.012,.97) }
+      100% { stroke-dashoffset: 0; opacity: 1; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_format_strikethrough_top { --part: mi_format_strikethrough_cap; transform-origin: 12px 2px }
+      .mi_format_strikethrough_bottom { --part: mi_format_strikethrough_stem; transform-origin: 12px 22px }
+      .mi_format_strikethrough_line { --part: mi_format_strikethrough_sweep; transform-origin: 12px 13.5px }
+      svg.mi_format_strikethrough > g > path { transform-origin: inherit }
+      svg.mi_format_strikethrough > g > path,
+      svg.mi_format_strikethrough:hover > g { animation: var(--part) .8s cubic-bezier(.35,0,.25,1) }
+      svg.mi_format_strikethrough:hover > g > path { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_format_strikethrough_top">
+    <path d="M5.5 2H18.5a2.25 2.25 0 0 1 0 4.5h-4V11h-5V6.5h-4a2.25 2.25 0 0 1 0-4.5Z"/>
+  </g>
+  <g class="mi_format_strikethrough_bottom">
+    <path d="M9.5 16h5v3.5a2.5 2.5 0 0 1-5 0Z"/>
+  </g>
+  <g class="mi_format_strikethrough_line" fill="none" stroke="#FF8700" stroke-width="3" stroke-linecap="round" stroke-dasharray="19 21">
+    <path d="M3 13.5H21"/>
+  </g>
+</svg>
