@@ -655,5 +655,6 @@ const gallery = {
   "mi_keyboard_capslock": [1, "keyboard_capslock"],
   "mi_keyboard_command": [1, "keyboard_command"],
   "mi_keyboard_command_key": [1, "keyboard_command_key"],
-  "mi_keyboard_control_key": [1, "keyboard_control_key"]
+  "mi_keyboard_control_key": [1, "keyboard_control_key"],
+  "mi_keyboard_hide": [1, "keyboard_hide"]
 }
