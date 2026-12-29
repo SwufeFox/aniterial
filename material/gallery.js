@@ -1279,5 +1279,6 @@ const gallery = {
   "mi_filter_b_and_w": [4, "filter_b_and_w"],
   "mi_filter_center_focus": [4, "filter_center_focus"],
   "mi_filter_drama": [4, "filter_drama"],
-  "mi_filter_frames": [4, "filter_frames"]
+  "mi_filter_frames": [4, "filter_frames"],
+  "mi_filter_hdr": [4, "filter_hdr"]
 }
