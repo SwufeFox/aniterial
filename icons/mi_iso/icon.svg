@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_iso">
+  <style>
+    @keyframes mi_iso_gain {
+      0%,100% { transform: none }
+      12% { transform: translateY(.25px) scale(1.06,.73) }
+      31% { transform: translate(.45px,-.23px) scale(1.24,1.35) }
+      54% { transform: translate(-.3px,-.3px) scale(.82,.86) }
+      76% { transform: scale(1.06,1.04) }
+    }
+    @keyframes mi_iso_split {
+      0%,100% { transform: none }
+      13% { transform: translate(-.38px,-.38px) }
+      36% { transform: translate(1.45px,1.45px) }
+      60% { transform: translate(-1.1px,-1.1px) }
+      80% { transform: translate(.27px,.27px) }
+    }
+    @keyframes mi_iso_loss {
+      0%,21%,100% { transform: none }
+      42% { transform: translate(.36px,.9px) scale(.67,1.18) }
+      64% { transform: translate(-.68px,-.53px) scale(1.18,.8) }
+      81% { transform: translateY(.17px) scale(.92,1.08) }
+      92% { transform: scale(1.03,.97) }
+    }
+    .mi_iso .mi_iso_gain { --mi_iso_move: mi_iso_gain; transform-origin: 8px 8px }
+    .mi_iso .mi_iso_split { --mi_iso_move: mi_iso_split; transform-origin: 12px 12px }
+    .mi_iso .mi_iso_loss { --mi_iso_move: mi_iso_loss; transform-origin: 16px 16px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_iso .mi_iso_start, svg.mi_iso:hover .mi_iso_replay {
+        animation: var(--mi_iso_move) .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_iso_square">
+      <rect x="2.6" y="2.6" width="18.8" height="18.8" rx="2.15"/>
+    </clipPath>
+    <mask id="mi_iso_cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="white" d="M0 0H24V24H0Z"/>
+      <g class="mi_iso_gain mi_iso_start">
+        <g class="mi_iso_gain mi_iso_replay">
+          <path d="M6.125 8H9.875M8 6.125V9.875" stroke="black" stroke-width="1.65" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g clip-path="url(#mi_iso_square)" mask="url(#mi_iso_cutout)" fill="#E1AB44">
+    <path fill-rule="evenodd" d="M0 0H24V24H0ZM4.6 4.6H19.4V18.4A1 1 0 0 1 18.4 19.4H4.6Z"/>
+    <g class="mi_iso_split mi_iso_start">
+      <g class="mi_iso_split mi_iso_replay">
+        <path fill="#FFC544" d="M-6-6H30L-6 30Z"/>
+      </g>
+    </g>
+    <g class="mi_iso_loss mi_iso_start">
+      <g class="mi_iso_loss mi_iso_replay">
+        <rect x="13.3" y="15.175" width="5.4" height="1.65" rx=".825"/>
+      </g>
+    </g>
+  </g>
+</svg>
