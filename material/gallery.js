@@ -435,5 +435,6 @@ const gallery = {
   "mi_account_box": [3, "account_box"],
   "mi_import_contacts": [3, "import_contacts"],
   "mi_switch_account": [3, "switch_account"],
-  "mi_manage_accounts": [3, "manage_accounts"]
+  "mi_manage_accounts": [3, "manage_accounts"],
+  "mi_no_accounts": [3, "no_accounts"]
 }
