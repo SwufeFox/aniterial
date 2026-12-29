@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_atm" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke="#977AFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_atm_rise {
+      0%,100% { transform:none }
+      12% { transform:scale(1.07,.83) }
+      24% { transform:translateY(-1.2px) scale(.94,1.17) }
+      39% { transform:translateY(var(--mi_atm_peak)) scale(.99,1.02) }
+      56% { transform:translateY(-.4px) scale(.97,1.08) }
+      64% { transform:scale(1.08,.81) }
+      78% { transform:translateY(-.65px) scale(.98,1.05) }
+      90% { transform:scale(1.02,.96) }
+    }
+    @keyframes mi_atm_replay {
+      0%,100% { transform:none }
+      12% { transform:scale(1.07,.83) }
+      24% { transform:translateY(-1.2px) scale(.94,1.17) }
+      39% { transform:translateY(var(--mi_atm_peak)) scale(.99,1.02) }
+      56% { transform:translateY(-.4px) scale(.97,1.08) }
+      64% { transform:scale(1.08,.81) }
+      78% { transform:translateY(-.65px) scale(.98,1.05) }
+      90% { transform:scale(1.02,.96) }
+    }
+    svg.mi_atm .mi_atm_a { transform-origin:4.15px 15.3px; --mi_atm_peak:-2.75px; --mi_atm_delay:0ms }
+    svg.mi_atm .mi_atm_t { transform-origin:11.1px 15.3px; --mi_atm_peak:-3.5px; --mi_atm_delay:100ms }
+    svg.mi_atm .mi_atm_m { transform-origin:19px 15.3px; --mi_atm_peak:-2.65px; --mi_atm_delay:200ms }
+    svg.mi_atm > g {
+      animation:mi_atm_rise calc(800ms - var(--mi_atm_delay)) ease-in-out var(--mi_atm_delay) both;
+    }
+    svg.mi_atm:hover > g { animation-name:mi_atm_replay }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_atm > g, svg.mi_atm:hover > g { animation:none }
+    }
+  </style>
+  <g class="mi_atm_a">
+    <path d="M2.3 14.5v-3.8c0-.76.44-1.2 1.2-1.2h1.3c.76 0 1.2.44 1.2 1.2v3.8M2.3 12.85H6"/>
+  </g>
+  <g class="mi_atm_t" stroke="#734EE8">
+    <path d="M8.8 9.5h4.6M11.1 9.5v5"/>
+  </g>
+  <g class="mi_atm_m">
+    <path d="M16.3 14.5v-4.35q0-.65.65-.65h4.1q.65 0 .65.65v4.35M19 9.5v4"/>
+  </g>
+</svg>
