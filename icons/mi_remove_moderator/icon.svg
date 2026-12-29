@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_remove_moderator" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_remove_moderator_recoil {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.42px,-.26px) rotate(-3deg) scale(.96,1.025) }
+      45% { transform: translate(.86px,1px) rotate(6deg) scale(1.055,.84) }
+      63% { transform: translate(-.34px,-.19px) rotate(-3deg) scale(.96,1.045) }
+      79% { transform: translate(.16px,.18px) rotate(1.3deg) scale(1.018,.972) }
+      91% { transform: translate(-.05px,-.04px) rotate(-.4deg) scale(.995,1.008) }
+    }
+    @keyframes mi_remove_moderator_strike {
+      0%, 13% { stroke-dashoffset: 29.5; transform: scale(.95); animation-timing-function: cubic-bezier(.52,.02,.34,1) }
+      48% { stroke-dashoffset: 0; transform: scale(1.045) }
+      65% { transform: scale(.964) }
+      82% { transform: scale(1.012) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_remove_moderator_shield, svg.mi_remove_moderator:hover .mi_remove_moderator_shield > g {
+        transform-origin: 12px 12px;
+        animation: mi_remove_moderator_recoil .8s ease-in-out;
+      }
+      .mi_remove_moderator_slash, svg.mi_remove_moderator:hover .mi_remove_moderator_slash > g {
+        transform-origin: 12px 12px;
+        animation: mi_remove_moderator_strike .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_remove_moderator_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_remove_moderator_slash">
+        <g>
+          <path d="M3.31 2.59 21.71 20.99" fill="none" stroke="black" stroke-width="2.95" stroke-linecap="round" stroke-dasharray="28 32"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_remove_moderator_gap)">
+    <g class="mi_remove_moderator_shield">
+      <g>
+        <path fill="#22CA91" d="M10.72 1.77Q12 1.33 13.28 1.77L18.85 3.69C20.19 4.15 21 5.29 21 6.76V11.23C21 15.9 17.45 19.93 13.45 22.04Q12 22.86 10.55 22.04C6.55 19.93 3 15.9 3 11.23V6.76C3 5.29 3.81 4.15 5.15 3.69Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_remove_moderator_slash">
+    <g>
+      <path d="M2.8 3.1 21.2 21.5" fill="none" stroke="#06AC79" stroke-width="2.24" stroke-linecap="round" stroke-dasharray="28 32"/>
+    </g>
+  </g>
+</svg>
