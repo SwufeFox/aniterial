@@ -994,5 +994,6 @@ const gallery = {
   "mi_work_outline": [2, "work_outline"],
   "mi_work_history": [2, "work_history"],
   "mi_business_center": [2, "business_center"],
-  "mi_next_week": [2, "next_week"]
+  "mi_next_week": [2, "next_week"],
+  "mi_calendar_today": [2, "calendar_today"]
 }
