@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_commute">
+  <style>
+    .mi_commute_train { --mi_commute_move:mi_commute_pull_in; --mi_commute_pivot:8px 11px }
+    .mi_commute_car { --mi_commute_move:mi_commute_drive; --mi_commute_pivot:16px 15px }
+    .mi_commute_body { --mi_commute_move:mi_commute_brake; --mi_commute_pivot:16px 18.5px }
+    .mi_commute_train, .mi_commute_car, .mi_commute_body, svg.mi_commute:hover .mi_commute_replay {
+      transform-origin:var(--mi_commute_pivot);
+      animation:var(--mi_commute_move) .8s cubic-bezier(.34,.03,.31,1) both
+    }
+    @keyframes mi_commute_pull_in {
+      0% { transform:translate(1.3px,-2px) scale(.65) }
+      29% { transform:translate(-.16px,.44px) scale(1.036,.949) }
+      45% { transform:translate(.06px,-.18px) scale(.986,1.028) }
+      58% { transform:translateY(.08px) scale(1.008,.99) }
+      73%,100% { transform:none }
+    }
+    @keyframes mi_commute_drive {
+      0%,21% { transform:translate(.95px,-1.17px) scale(.67) }
+      52% { transform:translate(.04px,.32px) scale(1.018) }
+      68% { transform:translateY(-.11px) scale(.992) }
+      84%,100% { transform:none }
+    }
+    @keyframes mi_commute_brake {
+      0%,35% { transform:none }
+      46% { transform:translateY(-.16px) scale(.985,1.025) }
+      57% { transform:translateY(.53px) scale(1.033,.893) }
+      72% { transform:translateY(-.21px) scale(.989,1.026) }
+      85% { transform:translateY(.09px) scale(1.008,.98) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_commute g { animation:none !important }
+    }
+  </style>
+  <g class="mi_commute_train" fill="#007D68">
+    <g class="mi_commute_replay">
+      <path d="M5.85 18.03 3.5 20.64" fill="none" stroke="#007D68" stroke-width="1.96" stroke-linecap="round"/>
+      <path d="M1.5 6.78C1.5 3.8 3.1 2.25 6.02 2.25h4.87c2.9 0 4.41 1.64 4.41 4.38v.74h-2.26c-1.81 0-3.01.84-3.61 2.55l-1.05 3.01c-.23.66-.76 1.19-.76 2.67v2.98H5.48c-2.43 0-3.98-1.49-3.98-3.97Z"/>
+      <path fill="#FFF" d="M3.49 6.8c0-1.65.84-2.53 2.5-2.53h4.8c1.66 0 2.5.89 2.5 2.49v.61h-.25c-1.81 0-3.01.84-3.61 2.55l-.87 2.5H5.74c-1.46 0-2.25-.78-2.25-2.24Z"/>
+      <circle fill="#FFF" cx="4.75" cy="15.42" r="1.25"/>
+    </g>
+  </g>
+  <g class="mi_commute_car">
+    <g class="mi_commute_replay">
+      <g fill="#007D68">
+        <rect x="9.98" y="17.64" width="2.66" height="4.11" rx="1.3"/>
+        <rect x="19.36" y="17.64" width="2.66" height="4.11" rx="1.3"/>
+      </g>
+      <g class="mi_commute_body">
+        <g class="mi_commute_replay">
+          <path fill="#22CA91" d="M9.5 16.25c0-1.09.21-1.65.84-2.44l1.09-3.13c.42-1.22 1.25-1.81 2.59-1.81h3.96c1.34 0 2.17.59 2.59 1.81l1.09 3.13c.63.79.84 1.35.84 2.44v1.03c0 1.45-.77 2.23-2.24 2.23h-8.52c-1.47 0-2.24-.78-2.24-2.23Z"/>
+          <path fill="#FFF" d="M14.08 10.37h3.84c.7 0 1.03.25 1.26.91l.72 2.07c.16.49-.05.82-.58.82h-6.64c-.53 0-.74-.33-.58-.82l.72-2.07c.23-.66.56-.91 1.26-.91Z"/>
+          <g fill="#FFF">
+            <circle cx="12.05" cy="16.8" r="1.13"/>
+            <circle cx="19.95" cy="16.8" r="1.13"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
