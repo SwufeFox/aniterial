@@ -1411,5 +1411,6 @@ const gallery = {
   "mi_directions_off": [7, "directions_off"],
   "mi_assistant_direction": [7, "assistant_direction"],
   "mi_signpost": [7, "signpost"],
-  "mi_transit_enterexit": [7, "transit_enterexit"]
+  "mi_transit_enterexit": [7, "transit_enterexit"],
+  "mi_outlined_flag": [7, "outlined_flag"]
 }
