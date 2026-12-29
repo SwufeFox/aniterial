@@ -547,5 +547,6 @@ const gallery = {
   "mi_merge_type": [5, "merge_type"],
   "mi_device_hub": [5, "device_hub"],
   "mi_hub": [5, "hub"],
-  "mi_webhook": [5, "webhook"]
+  "mi_webhook": [5, "webhook"],
+  "mi_add_link": [5, "add_link"]
 }
