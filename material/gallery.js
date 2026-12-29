@@ -1752,5 +1752,6 @@ const gallery = {
   "mi_hail": [7, "hail"],
   "mi_snowing": [7, "snowing"],
   "mi_thunderstorm": [7, "thunderstorm"],
-  "mi_foggy": [7, "foggy"]
+  "mi_foggy": [7, "foggy"],
+  "mi_storm": [7, "storm"]
 }
