@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_update_disabled" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Update disabled">
+  <style>
+    @keyframes mi_update_disabled_turn {
+      0% { transform:rotate(-38deg) scale(.9) }
+      13% { transform:rotate(-44deg) scale(.87,.91) }
+      46% { transform:rotate(10deg) scale(1.02,.98) }
+      57% { transform:rotate(10deg) scale(1.04,.93) }
+      72% { transform:rotate(-4deg) scale(.98,1.035) }
+      86% { transform:rotate(1.5deg) scale(1.01,.99) }
+      100% { transform:none }
+    }
+    @keyframes mi_update_disabled_tick {
+      0%,12% { transform:rotate(-35deg) }
+      49% { transform:rotate(29deg) }
+      61% { transform:rotate(29deg) scale(1.08,.86) }
+      75% { transform:rotate(-7deg) scale(.96,1.05) }
+      90% { transform:rotate(3deg) }
+      100% { transform:none }
+    }
+    @keyframes mi_update_disabled_strike {
+      0%,24% { stroke-dashoffset:26; opacity:0; transform:scale(.88) }
+      32% { opacity:1 }
+      62% { stroke-dashoffset:0; transform:scale(1.075) }
+      76% { transform:scale(.954) }
+      89% { transform:scale(1.019) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    .mi_update_disabled .turn { --motion:mi_update_disabled_turn; --pivot:12.1px 11.65px }
+    .mi_update_disabled .tick { --motion:mi_update_disabled_tick; --pivot:12.25px 9.3px }
+    .mi_update_disabled .strike { --motion:mi_update_disabled_strike; --pivot:11.75px 12.25px; stroke-dasharray:26 28 }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_update_disabled .play, svg.mi_update_disabled:hover .play > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s cubic-bezier(.36,0,.26,1) both;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_update_disabled_gutters">
+      <path d="M2.8 0H24V21.2Z M0 3.8V24H20.2Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mi_update_disabled_gutters)">
+    <g class="play turn" fill="#FFC544">
+      <g>
+        <path d="M20.86 13.7A9 9 0 1 1 19.54 6.58" fill="none" stroke="#FFC544" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M16.68 7.54 21 5.05C21.7 4.65 22.49 5.26 22.33 6.05L21.48 10.41C21.36 11.05 20.71 11.37 20.13 11.06L16.69 9.28C15.99 8.92 15.97 7.95 16.68 7.54Z"/>
+      </g>
+    </g>
+  </g>
+  <g stroke="#FF8700" stroke-linecap="round">
+    <g class="play tick">
+      <g><path d="M12.25 6.21V8.25" stroke-width="2.35"/></g>
+    </g>
+    <g class="play strike">
+      <g><path d="M3.03 3.53 20.47 20.97" stroke-width="2.74"/></g>
+    </g>
+  </g>
+</svg>
