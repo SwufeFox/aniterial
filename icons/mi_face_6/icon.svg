@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_face_6" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    svg.mi_face_6 .head { --move: mi_face_6_tilt; transform-origin: 12px 12px }
+    svg.mi_face_6 .fringe { --move: mi_face_6_bob; transform-origin: 12px 12px }
+    svg.mi_face_6 .eyes { --move: mi_face_6_blink; transform-origin: 12px 13.4px }
+    svg.mi_face_6 .again { transform-origin: inherit }
+    svg.mi_face_6 .once, svg.mi_face_6:hover .again {
+      animation: var(--move) .8s cubic-bezier(.34,0,.24,1)
+    }
+    svg.mi_face_6:hover .once { animation-duration: 0s }
+    @keyframes mi_face_6_tilt {
+      0%,100% { transform: none }
+      15% { transform: translateY(.48px) rotate(-5deg) scale(1.045,.93) }
+      37% { transform: translateY(-.38px) rotate(17deg) scale(.965,1.045) }
+      54% { transform: rotate(12deg) scale(1.02,.985) }
+      76% { transform: translateY(.12px) rotate(-3deg) scale(1.01,.98) }
+      89% { transform: rotate(1deg) }
+    }
+    @keyframes mi_face_6_bob {
+      0%,9%,100% { transform: none }
+      23% { transform: translateY(.58px) rotate(-6deg) }
+      42% { transform: translateY(-.65px) rotate(-3deg) }
+      58% { transform: translateY(.38px) rotate(5deg) }
+      78% { transform: translateY(-.26px) rotate(2deg) }
+      90% { transform: translateY(.12px) rotate(-1deg) }
+    }
+    @keyframes mi_face_6_blink {
+      0%,8%,100% { transform: none }
+      17%,21% { transform: translateY(.34px) scaleY(.17) }
+      32% { transform: translate(.62px,-.35px) scaleY(1.15) }
+      46%,56% { transform: translate(.72px,-.15px) scaleY(1) }
+      76% { transform: translate(-.2px,.12px) scaleY(.95) }
+      88% { transform: translateY(-.06px) scaleY(1.025) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_face_6 .once, svg.mi_face_6:hover .again { animation: none }
+    }
+  </style>
+  <g class="head once">
+    <g class="again">
+      <circle cx="12" cy="12" r="10.35"/>
+      <circle cx="12" cy="12" r="8.55" fill="#FBF9FF"/>
+      <g class="fringe once">
+        <g class="again">
+          <path d="M2.6 12a9.4 9.4 0 0 1 18.8 0c-2.7 0-4.48-1.42-5.5-3.29a1.08 1.08 0 0 0-.95-.56h-5.9a1.08 1.08 0 0 0-.95.56C7.08 10.58 5.3 12 2.6 12Z"/>
+        </g>
+      </g>
+      <g class="eyes once" fill="#302058">
+        <g class="again">
+          <circle cx="8.8" cy="13.4" r="1.32"/>
+          <circle cx="15.2" cy="13.4" r="1.32"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

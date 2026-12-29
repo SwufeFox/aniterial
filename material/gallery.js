@@ -495,5 +495,6 @@ const gallery = {
   "mi_face_2": [3, "face_2"],
   "mi_face_4": [3, "face_4"],
   "mi_face_3": [3, "face_3"],
-  "mi_face_5": [3, "face_5"]
+  "mi_face_5": [3, "face_5"],
+  "mi_face_6": [3, "face_6"]
 }
