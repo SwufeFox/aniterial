@@ -578,5 +578,6 @@ const gallery = {
   "mi_build_circle": [1, "build_circle"],
   "mi_web": [5, "web"],
   "mi_web_asset": [5, "web_asset"],
-  "mi_web_asset_off": [5, "web_asset_off"]
+  "mi_web_asset_off": [5, "web_asset_off"],
+  "mi_web_stories": [5, "web_stories"]
 }

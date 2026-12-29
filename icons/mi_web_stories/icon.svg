@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_web_stories" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_web_stories .front { --motion: mi_web_stories_flick; --pivot: 8.1px 12px }
+    .mi_web_stories .next { --motion: mi_web_stories_slide; --pivot: 17.4px 12px }
+    .mi_web_stories .last { --motion: mi_web_stories_fan; --pivot: 21.3px 12px }
+    .mi_web_stories > g, .mi_web_stories:hover > g > g {
+      transform-origin: var(--pivot);
+      animation: var(--motion) .8s cubic-bezier(.33,0,.24,1);
+    }
+    .mi_web_stories:hover > g { transform: none !important }
+    @keyframes mi_web_stories_flick {
+      0%, 100% { transform: none }
+      20% { transform: translate(3.7px,.55px) rotate(4deg) scale(.95,.88) }
+      43% { transform: translate(0,-.28px) rotate(-7deg) scale(.94,1.025) }
+      62% { transform: translateX(.56px) rotate(2.8deg) scale(1.035,.965) }
+      80% { transform: translateX(-.12px) rotate(-1.1deg) scale(.99,1.01) }
+    }
+    @keyframes mi_web_stories_slide {
+      0%, 100% { transform: none }
+      24% { transform: translate(-3.4px,.4px) rotate(3deg) scale(.84,.85) }
+      52% { transform: translateY(-.2px) rotate(4deg) scale(1.07,1.06) }
+      70% { transform: translateX(-.25px) rotate(-2.4deg) scale(.94,.97) }
+      86% { transform: translateX(.15px) rotate(.8deg) scale(1.02,1.01) }
+    }
+    @keyframes mi_web_stories_fan {
+      0%, 100% { transform: none }
+      16%, 24% { transform: translate(-6.4px,.55px) rotate(5deg) scale(.86,.81) }
+      40% { transform: translateX(-1.2px) rotate(11deg) scale(.92,1.02) }
+      55% { transform: translate(.32px,-.24px) rotate(5deg) scale(1.07,1.09) }
+      74% { transform: translateX(-.3px) rotate(-4deg) scale(.96,.95) }
+      89% { transform: translateX(.1px) rotate(1.3deg) scale(1.01,1.02) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_web_stories > g, .mi_web_stories:hover > g > g { animation: none }
+    }
+  </style>
+  <g class="last" fill="#1365E9">
+    <g><path d="M20.2 6.3h.25a1.95 1.95 0 0 1 1.95 1.95v7.5a1.95 1.95 0 0 1-1.95 1.95h-.25Z"/></g>
+  </g>
+  <g class="next" fill="#1365E9">
+    <g><path d="M16.05 4.2h.35a2.35 2.35 0 0 1 2.35 2.35v10.9a2.35 2.35 0 0 1-2.35 2.35h-.35Z"/></g>
+  </g>
+  <g class="front" fill="#339CFF">
+    <g><rect x="1.6" y="2" width="13" height="20" rx="2.8"/></g>
+  </g>
+</svg>
