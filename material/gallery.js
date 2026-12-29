@@ -667,5 +667,6 @@ const gallery = {
   "mi_videogame_asset_off": [4, "videogame_asset_off"],
   "mi_keyboard_voice": [4, "keyboard_voice"],
   "mi_mic_external_off": [4, "mic_external_off"],
-  "mi_mic_external_on": [4, "mic_external_on"]
+  "mi_mic_external_on": [4, "mic_external_on"],
+  "mi_mic_none": [4, "mic_none"]
 }
