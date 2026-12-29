@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_currency_ruble" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_currency_ruble_bowl { transform-origin: 8px 13px }
+    .mi_currency_ruble_bar { transform-origin: 5.6px 17px }
+    @keyframes mi_currency_ruble_inflate {
+      0%   { transform: scale(.72,.83) }
+      12%  { transform: scale(.81,.69) }
+      36%  { transform: scale(1.13,1.047) }
+      53%  { transform: scale(.948,.954) }
+      70%  { transform: scale(1.024,1.017) }
+      86%  { transform: scale(.994,.995) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_currency_ruble_extend {
+      0%, 25% { transform: scale(.58,1.04) }
+      34%     { transform: scale(.51,1.12) }
+      58%     { transform: scale(1.17,.91) }
+      72%     { transform: scale(.92,1.06) }
+      86%     { transform: scale(1.035,.977) }
+      100%    { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_currency_ruble > .mi_currency_ruble_bowl,
+      svg.mi_currency_ruble:hover .mi_currency_ruble_bowl > .mi_currency_ruble_bowl {
+        animation: mi_currency_ruble_inflate .8s ease-in-out;
+      }
+      .mi_currency_ruble > .mi_currency_ruble_bar,
+      svg.mi_currency_ruble:hover .mi_currency_ruble_bar > .mi_currency_ruble_bar {
+        animation: mi_currency_ruble_extend .8s ease-in-out;
+      }
+    }
+  </style>
+  <path fill="#FF982C" d="M6.8 13H9.2V21a1.2 1.2 0 0 1-2.4 0Z"/>
+  <g class="mi_currency_ruble_bowl">
+    <g class="mi_currency_ruble_bowl">
+      <path stroke="#FF982C" stroke-width="2.4" d="M8 13V4.6Q8 3 9.6 3H13.65C16.65 3 18.6 5.13 18.6 8S16.65 13 13.65 13H5.6"/>
+      <path stroke="#FFF0A0" stroke-width=".78" d="M7.97 4.04Q8.36 2.94 9.58 2.94"/>
+    </g>
+  </g>
+  <g class="mi_currency_ruble_bar">
+    <g class="mi_currency_ruble_bar">
+      <path stroke="#FFC544" stroke-width="2.4" d="M5.6 17H12.45"/>
+    </g>
+  </g>
+</svg>
