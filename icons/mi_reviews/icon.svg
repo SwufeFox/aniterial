@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_reviews" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_reviews .balloon { transform-origin: 12px 16px }
+    svg.mi_reviews .gleam { transform-origin: 12px 9.65px }
+    svg.mi_reviews .wave { transform-origin: 12px 15px }
+    svg.mi_reviews .balloon.start, svg.mi_reviews:hover .balloon.replay { animation: mi_reviews_inflate .8s ease-in-out }
+    svg.mi_reviews .wave.start, svg.mi_reviews:hover .wave.replay { animation: mi_reviews_ripple .8s ease-in-out }
+    svg.mi_reviews .gleam.start, svg.mi_reviews:hover .gleam.replay { animation: mi_reviews_twinkle .8s ease-in-out }
+    @keyframes mi_reviews_inflate {
+      0% { transform: translate(-4px,3px) rotate(-9deg) scale(.42,.34) }
+      9% { transform: translate(-3.6px,3.2px) rotate(-6deg) scale(.56,.29) }
+      32% { transform: scale(1.035,1.075) }
+      47% { transform: translateY(.3px) scale(1.055,.924) }
+      64% { transform: scale(.979,1.03) }
+      82% { transform: scale(1.008,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_reviews_ripple {
+      0%,18% { transform: translateY(-1.5px) rotate(-5deg) }
+      38% { transform: translateY(.85px) rotate(4deg) }
+      55% { transform: translateY(-.45px) rotate(-2deg) }
+      75% { transform: translateY(.18px) rotate(1deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_reviews_twinkle {
+      0%,26% { transform: rotate(-55deg) scale(0) }
+      43% { transform: rotate(-18deg) scale(.47,1.14) }
+      56% { transform: rotate(7deg) scale(1.26,1.13) }
+      69% { transform: rotate(-4deg) scale(.87,.94) }
+      84% { transform: rotate(1deg) scale(1.045) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_reviews .start, svg.mi_reviews:hover .replay { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_reviews_outline">
+      <path d="M5.65 2.1H18.35C20.93 2.1 22.35 3.55 22.35 6.1V14.5C22.35 17.02 20.92 18.5 18.35 18.5H7.96C7.27 18.5 6.88 18.7 6.4 19.19L3.9 21.72C3.15 22.47 2 22.01 2 20.96V18.38C2 17.18 1.65 16.69 1.65 14.66V6.1C1.65 3.55 3.07 2.1 5.65 2.1Z"/>
+    </clipPath>
+    <mask id="mi_reviews_light" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="gleam start">
+        <g class="gleam replay">
+          <path fill="black" d="M11.53 5.52Q12 4.46 12.47 5.52C13.5 8.07 13.58 8.15 16.13 9.18Q17.19 9.65 16.13 10.12C13.58 11.15 13.5 11.23 12.47 13.78Q12 14.84 11.53 13.78C10.5 11.23 10.42 11.15 7.87 10.12Q6.81 9.65 7.87 9.18C10.42 8.15 10.5 8.07 11.53 5.52Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="balloon start">
+    <g class="balloon replay">
+      <g clip-path="url(#mi_reviews_outline)" mask="url(#mi_reviews_light)">
+        <rect width="24" height="24" fill="#FFC544"/>
+        <g class="wave start">
+          <g class="wave replay">
+            <path fill="#E1AB44" d="M-2 10C1 10 1 15.2 5.25 15.2C6.95 15.2 7.92 14.54 9.6 14.54C12.42 14.54 14.93 16.75 18.29 16.75C22.53 16.75 22.42 12.9 26 12.9V27H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
