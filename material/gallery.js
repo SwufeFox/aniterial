@@ -851,5 +851,6 @@ const gallery = {
   "mi_update_disabled": [1, "update_disabled"],
   "mi_tips_and_updates": [1, "tips_and_updates"],
   "mi_system_update": [4, "system_update"],
-  "mi_system_update_alt": [4, "system_update_alt", "system_update_tv"]
+  "mi_system_update_alt": [4, "system_update_alt", "system_update_tv"],
+  "mi_download_for_offline": [4, "download_for_offline"]
 }
