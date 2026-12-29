@@ -1480,5 +1480,6 @@ const gallery = {
   "mi_airline_seat_flat": [7, "airline_seat_flat"],
   "mi_airline_seat_flat_angled": [7, "airline_seat_flat_angled"],
   "mi_airline_seat_individual_suite": [7, "airline_seat_individual_suite"],
-  "mi_airline_seat_legroom_extra": [7, "airline_seat_legroom_extra"]
+  "mi_airline_seat_legroom_extra": [7, "airline_seat_legroom_extra"],
+  "mi_airline_seat_legroom_normal": [7, "airline_seat_legroom_normal"]
 }
