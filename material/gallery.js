@@ -1107,5 +1107,6 @@ const gallery = {
   "mi_area_chart": [2, "area_chart"],
   "mi_auto_graph": [2, "auto_graph"],
   "mi_multiline_chart": [2, "multiline_chart"],
-  "mi_show_chart": [2, "show_chart"]
+  "mi_show_chart": [2, "show_chart"],
+  "mi_ssid_chart": [2, "ssid_chart"]
 }

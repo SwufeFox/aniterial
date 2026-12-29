@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_ssid_chart" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_ssid_chart_rise {
+      0%   { stroke-dashoffset:87; transform:scale(.9,.61) }
+      18%  { stroke-dashoffset:58; transform:scale(.98,1.11) }
+      34%  { stroke-dashoffset:31; transform:scale(1.035,.83) }
+      55%  { stroke-dashoffset:0; transform:scale(1.04,1.115) }
+      70%  { transform:scale(.984,.935) }
+      84%  { transform:scale(1.006,1.025) }
+      100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+    @keyframes mi_ssid_chart_echo {
+      0%,12% { stroke-dashoffset:91; transform:scale(.94,.72) }
+      28%    { stroke-dashoffset:65; transform:scale(1.015,.9) }
+      42%    { stroke-dashoffset:46; transform:scale(.99,1.135) }
+      59%    { stroke-dashoffset:18; transform:scale(1.035,.79) }
+      71%    { stroke-dashoffset:0; transform:scale(1.045,1.11) }
+      85%    { transform:scale(.982,.955) }
+      100%   { stroke-dashoffset:0; transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_ssid_chart_high > g, svg.mi_ssid_chart:hover .mi_ssid_chart_high {
+        transform-origin:12px 8.5px;
+        animation:mi_ssid_chart_rise .8s cubic-bezier(.28,.15,.48,1);
+      }
+      .mi_ssid_chart_low > g, svg.mi_ssid_chart:hover .mi_ssid_chart_low {
+        transform-origin:12px 16.5px;
+        animation:mi_ssid_chart_echo .8s cubic-bezier(.32,.18,.48,1);
+      }
+    }
+  </style>
+  <g class="mi_ssid_chart_high" stroke="#22CA91">
+    <g>
+      <path pathLength="100" stroke-dasharray="102 106" d="M3 8.6 7.2 5.4 12.1 10.25 21 3.45"/>
+    </g>
+  </g>
+  <g class="mi_ssid_chart_low" stroke="#08A875">
+    <g>
+      <path pathLength="100" stroke-dasharray="102 106" d="M3 15.35 5.25 13.65 12.1 20.45 17.3 16.4H21"/>
+    </g>
+  </g>
+</svg>
