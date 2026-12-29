@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_panorama_photosphere" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_panorama_photosphere g { transform-origin: 12px 12px }
+    @keyframes mi_panorama_photosphere_unwrap {
+      0%, 9%, 100% { transform: rotate(0deg) scale(1) }
+      32% { transform: rotate(-12deg) scale(.67,1.04) }
+      59% { transform: rotate(3deg) scale(1.015,.88) }
+      77% { transform: rotate(-1.5deg) scale(.965,1.04) }
+      90% { transform: rotate(.4deg) scale(1.005,.99) }
+    }
+    @keyframes mi_panorama_photosphere_spin {
+      0% { transform: scale(1); stroke-dasharray: 50 0; stroke-dashoffset: 0 }
+      13% { transform: scale(1.03,.91); stroke-dasharray: 44 6; stroke-dashoffset: 6 }
+      32% { transform: scale(1.35,1.02); stroke-dasharray: 38 12; stroke-dashoffset: -22 }
+      59% { transform: scale(.98,1.07); stroke-dasharray: 40 10; stroke-dashoffset: -80 }
+      72% { transform: scale(1.05,.99); stroke-dasharray: 48 2; stroke-dashoffset: -102 }
+      86% { transform: scale(.98,1.03); stroke-dasharray: 50 0; stroke-dashoffset: -100 }
+      100% { transform: scale(1); stroke-dasharray: 50 0; stroke-dashoffset: -100 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_panorama_photosphere_belt, svg.mi_panorama_photosphere:hover .mi_panorama_photosphere_beltReplay {
+        animation: mi_panorama_photosphere_unwrap .8s ease-in-out;
+      }
+      .mi_panorama_photosphere_globe, svg.mi_panorama_photosphere:hover .mi_panorama_photosphere_globeReplay {
+        animation: mi_panorama_photosphere_spin .8s ease-in-out;
+      }
+      svg.mi_panorama_photosphere:hover .mi_panorama_photosphere_belt,
+      svg.mi_panorama_photosphere:hover .mi_panorama_photosphere_globe { animation-duration: 0s }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_panorama_photosphere_behind">
+      <path clip-rule="evenodd" d="M-8-8H32V32H-8Z M2.1 10.1Q2.1 8.8 3.45 8.35C8.6 6.7 15.4 6.7 20.55 8.35Q21.9 8.8 21.9 10.1V13.9Q21.9 15.2 20.55 15.65C15.4 17.3 8.6 17.3 3.45 15.65Q2.1 15.2 2.1 13.9Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_panorama_photosphere_beltReplay" stroke-width="2.2">
+    <g class="mi_panorama_photosphere_belt">
+      <g clip-path="url(#mi_panorama_photosphere_behind)">
+        <g class="mi_panorama_photosphere_globeReplay">
+          <g class="mi_panorama_photosphere_globe">
+            <circle cx="12" cy="12" r="8.95" pathLength="100" stroke="#22CA91" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <path stroke="#08A875" fill="transparent" d="M2.1 10.1Q2.1 8.8 3.45 8.35C8.6 6.7 15.4 6.7 20.55 8.35Q21.9 8.8 21.9 10.1V13.9Q21.9 15.2 20.55 15.65C15.4 17.3 8.6 17.3 3.45 15.65Q2.1 15.2 2.1 13.9Z"/>
+    </g>
+  </g>
+</svg>
