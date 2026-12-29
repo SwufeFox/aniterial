@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_dry_cleaning">
+  <style>
+    .mi_dry_cleaning_frame {
+      transform-origin: 12px 8.2px;
+      animation: mi_dry_cleaning_swing .8s ease-in-out;
+    }
+    .mi_dry_cleaning_towel {
+      transform-origin: 12px 15px;
+      animation: mi_dry_cleaning_drape .8s ease-in-out;
+    }
+    svg.mi_dry_cleaning:hover .mi_dry_cleaning_frame { animation-name: mi_dry_cleaning_swingBack }
+    svg.mi_dry_cleaning:hover .mi_dry_cleaning_towel { animation-name: mi_dry_cleaning_drapeBack }
+    @keyframes mi_dry_cleaning_swing {
+      0%, 100% { transform: none }
+      19% { transform: rotate(14deg) scale(.94,.96) }
+      45% { transform: rotate(-8deg) scale(.98,1.01) }
+      68% { transform: rotate(4deg) scale(1.01,.98) }
+      86% { transform: rotate(-1.5deg) }
+    }
+    @keyframes mi_dry_cleaning_drape {
+      0%, 100% { transform: none }
+      13% { transform: skewX(18deg) scaleY(.92) }
+      36% { transform: skewX(-16deg) scaleY(1.035) }
+      59% { transform: skewX(10deg) scaleY(.96) }
+      78% { transform: skewX(-5deg) scaleY(1.02) }
+      92% { transform: skewX(2deg) }
+    }
+    @keyframes mi_dry_cleaning_swingBack {
+      0%, 100% { transform: none }
+      19% { transform: rotate(-14deg) scale(.94,.96) }
+      45% { transform: rotate(8deg) scale(.98,1.01) }
+      68% { transform: rotate(-4deg) scale(1.01,.98) }
+      86% { transform: rotate(1.5deg) }
+    }
+    @keyframes mi_dry_cleaning_drapeBack {
+      0%, 100% { transform: none }
+      13% { transform: skewX(-18deg) scaleY(.92) }
+      36% { transform: skewX(16deg) scaleY(1.035) }
+      59% { transform: skewX(-10deg) scaleY(.96) }
+      78% { transform: skewX(5deg) scaleY(1.02) }
+      92% { transform: skewX(-2deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_dry_cleaning .mi_dry_cleaning_frame,
+      svg.mi_dry_cleaning .mi_dry_cleaning_towel { animation: none !important }
+    }
+  </style>
+  <g fill="none" stroke="#FF602D" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.08 4.02A2.17 2.17 0 1 0 11.56 6.74Q12 6.84 12 7.23V8.2"/>
+    <g class="mi_dry_cleaning_frame">
+      <path d="M12 8.2C12.47 8.2 12.88 8.35 13.34 8.58L20.46 12.08C21.07 12.38 21.4 12.89 21.4 13.53C21.4 14.39 20.72 15 19.84 15H4.16C3.28 15 2.6 14.39 2.6 13.53C2.6 12.89 2.93 12.38 3.54 12.08L10.66 8.58C11.12 8.35 11.53 8.2 12 8.2Z"/>
+      <g class="mi_dry_cleaning_towel" fill="#DB3C19" stroke="none">
+        <rect x="6.68" y="13.05" width="10.64" height="9.15" rx="2.04"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1686,5 +1686,6 @@ const gallery = {
   "mi_local_police": [7, "local_police"],
   "mi_local_post_office": [7, "local_post_office"],
   "mi_local_laundry_service": [7, "local_laundry_service"],
-  "mi_checkroom": [7, "checkroom"]
+  "mi_checkroom": [7, "checkroom"],
+  "mi_dry_cleaning": [7, "dry_cleaning"]
 }
