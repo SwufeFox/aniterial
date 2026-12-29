@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_stay_primary_portrait">
+  <style>
+    .mi_stay_primary_portrait_turn {
+      --mi_stay_primary_portrait_motion: mi_stay_primary_portrait_set;
+      transform-origin: 12px 12px;
+    }
+    .mi_stay_primary_portrait_top {
+      --mi_stay_primary_portrait_motion: mi_stay_primary_portrait_press;
+      transform-origin: 12px 5.2px;
+    }
+    .mi_stay_primary_portrait_bottom {
+      --mi_stay_primary_portrait_motion: mi_stay_primary_portrait_catch;
+      transform-origin: 12px 18.8px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_stay_primary_portrait .mi_stay_primary_portrait_load,
+      svg.mi_stay_primary_portrait:hover .mi_stay_primary_portrait_replay {
+        animation: var(--mi_stay_primary_portrait_motion) .8s cubic-bezier(.36,0,.24,1);
+      }
+    }
+    @keyframes mi_stay_primary_portrait_set {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      25% { transform: rotate(-15deg) scale(1.04,.92); }
+      47% { transform: rotate(3deg) scale(.97,1.003); }
+      62% { transform: rotate(-1.6deg) scale(1.03,.965); }
+      79% { transform: rotate(.5deg) scale(.99,1.003); }
+    }
+    @keyframes mi_stay_primary_portrait_press {
+      0%, 12%, 100% { transform: translateY(0) scaleY(1); }
+      32% { transform: translateY(.32px) scaleY(.84); }
+      46% { transform: translateY(-.04px) scaleY(1.01); }
+      55% { transform: translateY(.89px) scaleY(.93); }
+      70% { transform: translateY(-.095px) scaleY(1.015); }
+      84% { transform: translateY(.08px) scaleY(.99); }
+    }
+    @keyframes mi_stay_primary_portrait_catch {
+      0%, 19%, 100% { transform: translateY(0) scaleY(1); }
+      38% { transform: translateY(-.35px) scaleY(.86); }
+      51% { transform: translateY(.04px) scaleY(1.01); }
+      63% { transform: translateY(-.92px) scaleY(.91); }
+      77% { transform: translateY(.1px) scaleY(1.015); }
+      90% { transform: translateY(-.06px) scaleY(.99); }
+    }
+  </style>
+  <g class="mi_stay_primary_portrait_turn mi_stay_primary_portrait_load" fill="#977AFF">
+    <g class="mi_stay_primary_portrait_turn mi_stay_primary_portrait_replay">
+      <g class="mi_stay_primary_portrait_top mi_stay_primary_portrait_load">
+        <g class="mi_stay_primary_portrait_top mi_stay_primary_portrait_replay">
+          <path d="M5.2 4.7H8.4V5.2A1.2 1.2 0 0 0 7.2 6.4V14H5.2Z"/>
+          <path d="M18.8 4.7H15.6V5.2A1.2 1.2 0 0 1 16.8 6.4V14H18.8Z"/>
+          <path fill="#6938F5" d="M5.2 5.2V4A2.6 2.6 0 0 1 7.8 1.4H16.2A2.6 2.6 0 0 1 18.8 4V5.2Z"/>
+        </g>
+      </g>
+      <g class="mi_stay_primary_portrait_bottom mi_stay_primary_portrait_load">
+        <g class="mi_stay_primary_portrait_bottom mi_stay_primary_portrait_replay">
+          <path d="M5.2 19.3H8.4V18.8A1.2 1.2 0 0 1 7.2 17.6V10H5.2Z"/>
+          <path d="M18.8 19.3H15.6V18.8A1.2 1.2 0 0 0 16.8 17.6V10H18.8Z"/>
+          <path fill="#6938F5" d="M5.2 18.8V20A2.6 2.6 0 0 0 7.8 22.6H16.2A2.6 2.6 0 0 0 18.8 20V18.8Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
