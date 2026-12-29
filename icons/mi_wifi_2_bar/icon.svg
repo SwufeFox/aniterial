@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wifi_2_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_wifi_2_bar .wave { transform-origin: 12px 10px }
+    .mi_wifi_2_bar .dot { transform-origin: 12px 15px }
+    @keyframes mi_wifi_2_bar_pulse {
+      0%, 85%, 100% { transform: none }
+      8%  { transform: translateY(.35px) scale(1.12,.73) }
+      18% { transform: translateY(-.4px) scale(1.25,1.36) }
+      31% { transform: translateY(.25px) scale(.91,.84) }
+      39% { transform: scale(1) }
+      47% { transform: translateY(.3px) scale(1.09,.77) }
+      57% { transform: translateY(-.35px) scale(1.18,1.27) }
+      70% { transform: translateY(.12px) scale(.94,.9) }
+    }
+    @keyframes mi_wifi_2_bar_echo {
+      0%, 9%, 100% { transform: none }
+      16% { transform: translateY(.45px) scale(.86,.87) }
+      32% { transform: translateY(-2.3px) scale(1.34,1.15) }
+      43% { transform: translateY(-.4px) scale(1.06,.92) }
+      53% { transform: translateY(.42px) scale(.9,.92) }
+      68% { transform: translateY(-1.85px) scale(1.26,1.14) }
+      81% { transform: translateY(.32px) scale(.95,.91) }
+      91% { transform: translateY(-.16px) scale(1.03,1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wifi_2_bar > .wave, svg.mi_wifi_2_bar:hover .wave > .wave {
+        animation: mi_wifi_2_bar_echo .8s cubic-bezier(.3,0,.25,1)
+      }
+      svg.mi_wifi_2_bar > .dot, svg.mi_wifi_2_bar:hover .dot > .dot {
+        animation: mi_wifi_2_bar_pulse .8s cubic-bezier(.3,0,.25,1)
+      }
+      svg.mi_wifi_2_bar:hover > .wave, svg.mi_wifi_2_bar:hover > .dot {
+        animation-delay: -.8s
+      }
+    }
+  </style>
+  <g class="wave">
+    <g class="wave">
+      <path d="M6.5 11A7.25 7.25 0 0 1 17.5 11" stroke="#FF4769" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <g class="dot">
+    <g class="dot">
+      <circle cx="12" cy="15" r="2" fill="#DC164A"/>
+    </g>
+  </g>
+</svg>
