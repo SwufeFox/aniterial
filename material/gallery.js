@@ -1836,5 +1836,6 @@ const gallery = {
   "mi_dnd_forwardslash": [6, "dnd_forwardslash", "do_not_disturb_alt"],
   "mi_do_disturb": [6, "do_disturb"],
   "mi_do_disturb_alt": [6, "do_disturb_alt"],
-  "mi_do_disturb_off": [6, "do_disturb_off"]
+  "mi_do_disturb_off": [6, "do_disturb_off"],
+  "mi_do_disturb_on": [6, "do_disturb_on"]
 }

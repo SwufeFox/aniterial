@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_do_disturb_on" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_do_disturb_on_press {
+      0%, 100% { transform: none }
+      22% { transform: translateY(1.45px) scale(1.05,.83) }
+      42% { transform: translateY(-.18px) scale(.969,1.035) }
+      61% { transform: translateY(.32px) scale(1.017,.966) }
+      79% { transform: translateY(-.07px) scale(.995,1.009) }
+    }
+    @keyframes mi_do_disturb_on_click {
+      0%, 7%, 100% { stroke-dasharray: 4 8; transform: none }
+      26% { stroke-dasharray: .45 8; transform: translateY(.32px) scaleY(1.16) }
+      31% { stroke-dasharray: .45 8; transform: translateY(.48px) scaleY(.92) }
+      49% { stroke-dasharray: 5.62 8; transform: translateY(-.28px) scaleY(.91) }
+      67% { stroke-dasharray: 3.51 8; transform: translateY(.1px) scaleY(1.06) }
+      83% { stroke-dasharray: 4.15 8; transform: scaleY(.98) }
+    }
+    .mi_do_disturb_on_disk, .mi_do_disturb_on_disk > g,
+    .mi_do_disturb_on_minus, .mi_do_disturb_on_minus > g {
+      transform-origin: 12px 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_do_disturb_on_disk, svg.mi_do_disturb_on:hover .mi_do_disturb_on_disk > g {
+        animation: mi_do_disturb_on_press .8s ease-in-out;
+      }
+      .mi_do_disturb_on_minus, svg.mi_do_disturb_on:hover .mi_do_disturb_on_minus > g {
+        animation: mi_do_disturb_on_click .8s cubic-bezier(.36,0,.26,1);
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_do_disturb_on_disk">
+    <g>
+      <path fill="#DE2859" d="M1.75 12a10.25 10.25 0 0 0 20.5 0Z"/>
+      <path fill="#FF4769" d="M1.75 12a10.25 10.25 0 0 1 20.5 0 10.25 9.45 0 0 1-20.5 0Z"/>
+      <g class="mi_do_disturb_on_minus" stroke-dasharray="4 8">
+        <g>
+          <path fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" d="M12 12H6M12 12h6"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
