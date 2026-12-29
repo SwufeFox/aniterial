@@ -912,5 +912,6 @@ const gallery = {
   "mi_swipe_vertical": [1, "swipe_vertical"],
   "mi_repeat": [4, "repeat"],
   "mi_repeat_on": [4, "repeat_on"],
-  "mi_repeat_one": [4, "repeat_one"]
+  "mi_repeat_one": [4, "repeat_one"],
+  "mi_repeat_one_on": [4, "repeat_one_on"]
 }
