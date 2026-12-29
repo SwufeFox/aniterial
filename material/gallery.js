@@ -1391,5 +1391,6 @@ const gallery = {
   "mi_maps_ugc": [7, "maps_ugc"],
   "mi_navigation": [7, "navigation"],
   "mi_near_me": [7, "near_me"],
-  "mi_assistant_navigation": [7, "assistant_navigation"]
+  "mi_assistant_navigation": [7, "assistant_navigation"],
+  "mi_flight_takeoff": [7, "flight_takeoff"]
 }

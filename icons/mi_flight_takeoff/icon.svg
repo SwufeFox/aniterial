@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_flight_takeoff" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_flight_takeoff_plane { transform-origin:12px 12px; --mi_flight_takeoff_motion:mi_flight_takeoff_lift }
+    .mi_flight_takeoff_wing { transform-origin:12.7px 10.7px; --mi_flight_takeoff_motion:mi_flight_takeoff_flex }
+    .mi_flight_takeoff_fin { transform-origin:4.8px 13.6px; --mi_flight_takeoff_motion:mi_flight_takeoff_trail }
+    .mi_flight_takeoff_runway { transform-origin:12px 21px; --mi_flight_takeoff_motion:mi_flight_takeoff_roll }
+    .mi_flight_takeoff_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_flight_takeoff_part > g, svg.mi_flight_takeoff:hover .mi_flight_takeoff_part {
+        animation:var(--mi_flight_takeoff_motion) .8s cubic-bezier(.36,0,.22,1) both
+      }
+      svg.mi_flight_takeoff:hover .mi_flight_takeoff_part > g { transform:none !important }
+    }
+    @keyframes mi_flight_takeoff_lift {
+      0%   { transform:translate(-1.35px,5.12px) rotate(15deg) scale(.91,.98) }
+      19%  { transform:translate(-.55px,5.52px) rotate(14deg) scale(.99,.85); animation-timing-function:cubic-bezier(.49,0,.67,.46) }
+      34%  { transform:translate(-.15px,4.1px) rotate(5deg) scale(1.015,.98); animation-timing-function:cubic-bezier(.19,.58,.26,1) }
+      61%  { transform:translate(.62px,-1.23px) rotate(-6deg) scale(1.01,1.03) }
+      81%  { transform:translate(-.12px,.27px) rotate(1.6deg) scale(.99,.99) }
+      100% { transform:none }
+    }
+    @keyframes mi_flight_takeoff_flex {
+      0%   { transform:rotate(-4deg) }
+      25%  { transform:rotate(3deg) scaleY(.92) }
+      45%  { transform:rotate(-12deg) scaleY(.9) }
+      70%  { transform:rotate(6deg) scaleY(1.04) }
+      86%  { transform:rotate(-2.5deg) }
+      100% { transform:none }
+    }
+    @keyframes mi_flight_takeoff_trail {
+      0%, 18% { transform:none }
+      39% { transform:rotate(-9deg) scaleY(.93) }
+      65% { transform:rotate(6deg) }
+      83% { transform:rotate(-2deg) }
+      100% { transform:none }
+    }
+    @keyframes mi_flight_takeoff_roll {
+      0%   { transform:translateX(1.25px) scaleX(.83) }
+      20%  { transform:translate(.1px,.35px) scale(1.12,.76) }
+      43%  { transform:translate(-1.85px,-.35px) scale(.87,1.18) }
+      66%  { transform:translate(.32px,.12px) scale(1.035,.95) }
+      84%  { transform:translateX(-.1px) scaleX(.985) }
+      100% { transform:none }
+    }
+  </style>
+  <g class="mi_flight_takeoff_part mi_flight_takeoff_runway">
+    <g><rect x="3" y="19.9" width="18" height="2.2" rx="1.1" fill="#0875EB"/></g>
+  </g>
+  <g class="mi_flight_takeoff_part mi_flight_takeoff_plane" fill="#339CFF">
+    <g>
+      <g class="mi_flight_takeoff_part mi_flight_takeoff_fin">
+        <g>
+          <path d="M1.75 10.84C1.12 9.59 3.01 8.85 4.13 9.86L7.43 12.87L4.82 15.1Q3.75 15.45 3.18 14.18Z"/>
+        </g>
+      </g>
+      <path d="M3.18 14.18C2.72 13.1 3.41 12.23 4.72 11.88L19.47 7.93C20.87 7.55 22.09 8.03 22.39 9.15C22.69 10.27 21.87 11.32 20.45 11.7L5.75 15.64C4.41 16 3.67 15.32 3.18 14.18Z"/>
+      <g class="mi_flight_takeoff_part mi_flight_takeoff_wing">
+        <g>
+          <path fill="#0875EB" d="M6.44 4.8C5.63 3.43 7.2 2.15 8.47 3.14L15.33 8.49C16.59 9.47 16.35 10.86 14.94 11.24L11.91 12.05Q10.76 12.36 10.08 11.22Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
