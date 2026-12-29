@@ -1327,5 +1327,6 @@ const gallery = {
   "mi_flash_off": [4, "flash_off"],
   "mi_flash_on": [4, "flash_on"],
   "mi_flashlight_off": [4, "flashlight_off"],
-  "mi_flashlight_on": [4, "flashlight_on"]
+  "mi_flashlight_on": [4, "flashlight_on"],
+  "mi_no_flash": [4, "no_flash"]
 }
