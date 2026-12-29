@@ -1221,5 +1221,6 @@ const gallery = {
   "mi_shutter_speed": [4, "shutter_speed"],
   "mi_control_camera": [4, "control_camera"],
   "mi_lens": [4, "lens"],
-  "mi_lens_blur": [4, "lens_blur"]
+  "mi_lens_blur": [4, "lens_blur"],
+  "mi_dirty_lens": [4, "dirty_lens"]
 }
