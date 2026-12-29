@@ -967,5 +967,6 @@ const gallery = {
   "mi_edit_document": [2, "edit_document"],
   "mi_edit_attributes": [2, "edit_attributes"],
   "mi_edit_square": [2, "edit_square"],
-  "mi_mode_edit": [2, "mode_edit"]
+  "mi_mode_edit": [2, "mode_edit"],
+  "mi_edit_off": [2, "edit_off"]
 }
