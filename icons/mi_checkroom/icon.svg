@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_checkroom" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_checkroom_hook, .mi_checkroom_frame,
+    .mi_checkroom_hook > g, .mi_checkroom_frame > g { transform-origin: 12px 11.3px }
+    @keyframes mi_checkroom_catch {
+      0%, 100% { transform: rotate(0) scale(1) }
+      10% { transform: rotate(8deg) scale(1.04,.94) }
+      30% { transform: rotate(-5deg) scale(.98,1.04) }
+      51% { transform: rotate(3deg) scale(1.01,.98) }
+      71% { transform: rotate(-1.6deg) scale(.99,1.01) }
+      88% { transform: rotate(.7deg) scale(1) }
+    }
+    @keyframes mi_checkroom_swing {
+      0%, 6%, 100% { transform: rotate(0) scale(1) }
+      23% { transform: rotate(14deg) scale(.915,.94) }
+      45% { transform: rotate(-10deg) scale(.96,1.025) }
+      65% { transform: rotate(5.5deg) scale(.99,.974) }
+      83% { transform: rotate(-2.4deg) scale(1,1.015) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_checkroom_hook, svg.mi_checkroom:hover .mi_checkroom_hook > g {
+        animation: mi_checkroom_catch .8s ease-in-out
+      }
+      .mi_checkroom_frame, svg.mi_checkroom:hover .mi_checkroom_frame > g {
+        animation: mi_checkroom_swing .8s ease-in-out
+      }
+      svg.mi_checkroom:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_checkroom_hook">
+    <g>
+      <path d="M9.35 5.54C9.59 4.23 10.62 3.28 12 3.28A2.68 2.68 0 0 1 12.62 8.57Q12 8.72 12 9.41V11.3" fill="none" stroke="#DB3C19" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_checkroom_frame">
+    <g>
+      <rect x="3.02" y="18.8" width="17.96" height="2.35" rx="1.175" fill="#DB3C19"/>
+      <path fill="#FF602D" d="M4.05 21.15C1.88 21.15 1.06 18.5 2.71 17.1L10.42 10.56Q12 9.22 13.58 10.56L21.29 17.1C22.94 18.5 22.12 21.15 19.95 21.15H19.54C20.44 21.15 20.59 19.74 19.47 18.8L12.35 12.79Q12 12.5 11.65 12.79L4.53 18.8C3.41 19.74 3.56 21.15 4.46 21.15Z"/>
+    </g>
+  </g>
+</svg>
