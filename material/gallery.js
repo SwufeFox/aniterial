@@ -469,5 +469,6 @@ const gallery = {
   "mi_social_distance": [3, "social_distance"],
   "mi_diversity_1": [3, "diversity_1"],
   "mi_diversity_2": [3, "diversity_2"],
-  "mi_diversity_3": [3, "diversity_3"]
+  "mi_diversity_3": [3, "diversity_3"],
+  "mi_accessibility": [3, "accessibility"]
 }

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_accessibility" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_accessibility .figure { --motion:mi_accessibility_rise; transform-origin:12px 22px }
+    svg.mi_accessibility .arm { --motion:mi_accessibility_reach; transform-origin:14px 8.75px }
+    svg.mi_accessibility .head { --motion:mi_accessibility_nod; transform-origin:12px 4.35px }
+    svg.mi_accessibility .replay { transform-origin:inherit }
+    svg.mi_accessibility .figure, svg.mi_accessibility .arm, svg.mi_accessibility .head,
+    svg.mi_accessibility:hover .replay { animation:var(--motion) .8s cubic-bezier(.35,0,.25,1) }
+    svg.mi_accessibility:hover :is(.figure,.arm,.head) { transform:none !important }
+    @keyframes mi_accessibility_rise {
+      0%,100% { transform:scale(1) }
+      19% { transform:scale(1.055,.918) }
+      41% { transform:scale(.975,1.04) }
+      64% { transform:scale(1.025,.964) }
+      82% { transform:scale(.995,1.01) }
+    }
+    @keyframes mi_accessibility_reach {
+      0%,100% { transform:rotate(0deg) scale(1) }
+      17% { transform:rotate(39deg) scale(.86,1.08) }
+      44% { transform:rotate(-14deg) scale(1.23,.94) }
+      67% { transform:rotate(7deg) scale(.97,1.04) }
+      84% { transform:rotate(-2.5deg) scale(1.035,.99) }
+    }
+    @keyframes mi_accessibility_nod {
+      0%,100% { transform:translateY(0) scale(1) }
+      25% { transform:translateY(.32px) scale(1.085,.9) }
+      49% { transform:translateY(-.32px) scale(.94,1.06) }
+      71% { transform:translateY(.2px) scale(1.04,.96) }
+      88% { transform:translateY(-.06px) scale(.99,1.01) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_accessibility g { animation:none !important }
+    }
+  </style>
+  <g class="figure">
+    <g class="replay">
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="arm">
+          <g class="replay"><rect x="12.75" y="7.5" width="8.25" height="2.5" rx="1.25"/></g>
+        </g>
+      </g>
+      <g class="arm">
+        <g class="replay"><rect x="12.75" y="7.5" width="8.25" height="2.5" rx="1.25"/></g>
+      </g>
+      <path d="M10.25 7.5h3.5A1.25 1.25 0 0 1 15 8.75V20.5h-2.25v-5.05q0-.45-.45-.45h-.6q-.45 0-.45.45v5.05H9V8.75a1.25 1.25 0 0 1 1.25-1.25Z"/>
+      <g fill="#1068F3">
+        <path d="M9 20.2h2.25v.675a1.125 1.125 0 0 1-2.25 0Z"/>
+        <path d="M12.75 20.2H15v.675a1.125 1.125 0 0 1-2.25 0Z"/>
+      </g>
+      <g class="head">
+        <g class="replay"><circle cx="12" cy="4.35" r="2.35"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
