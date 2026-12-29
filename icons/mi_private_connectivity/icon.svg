@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_private_connectivity">
+  <style>
+    svg.mi_private_connectivity .plug { --move: mi_private_connectivity_plug; --pivot: 1.5px 12px }
+    svg.mi_private_connectivity .hub { --move: mi_private_connectivity_hub; --pivot: 12px 12px }
+    svg.mi_private_connectivity .bow { --move: mi_private_connectivity_bow; --pivot: 10px 10.5px }
+    svg.mi_private_connectivity .case { --move: mi_private_connectivity_case; --pivot: 12px 16.5px }
+    svg.mi_private_connectivity .dot { --move: mi_private_connectivity_dot; --pivot: 12px 13.5px }
+    svg.mi_private_connectivity .run,
+    svg.mi_private_connectivity:hover .run > g {
+      transform-origin: var(--pivot);
+      animation: var(--move) .8s cubic-bezier(.38,0,.3,1);
+    }
+    svg.mi_private_connectivity:hover .run { transform: none !important }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_private_connectivity .run, svg.mi_private_connectivity:hover .run > g { animation: none }
+    }
+    @keyframes mi_private_connectivity_plug {
+      0%, 82%, 100% { transform: none }
+      17% { transform: translateX(-.72px) scale(.58,.9) }
+      35% { transform: translateX(1.15px) scale(1,1.2) }
+      48% { transform: translateX(-.36px) scale(1,.92) }
+      61% { transform: translateX(.28px) scale(1,1.07) }
+    }
+    @keyframes mi_private_connectivity_hub {
+      0%, 100% { transform: none }
+      17% { transform: scale(.92,.98) }
+      36% { transform: scale(.88,1.1) }
+      47% { transform: scale(1.04,.99) }
+      56% { transform: scale(1.08,.91) }
+      71% { transform: scale(.96,1.045) }
+      86% { transform: scale(1.014,.99) }
+    }
+    @keyframes mi_private_connectivity_bow {
+      0%, 87%, 100% { transform: none }
+      23% { transform: translateY(-1.22px) rotate(-11deg) }
+      39% { transform: translateY(-1.1px) rotate(-9deg) }
+      52% { transform: translateY(.46px) scale(1.04,.92) }
+      65% { transform: translateY(-.23px) scale(.98,1.04) }
+      77% { transform: translateY(.08px) }
+    }
+    @keyframes mi_private_connectivity_case {
+      0%, 47%, 95%, 100% { transform: none }
+      55% { transform: scale(1.1,.89) }
+      68% { transform: scale(.96,1.055) }
+      81% { transform: scale(1.02,.98) }
+    }
+    @keyframes mi_private_connectivity_dot {
+      0%, 48%, 100% { transform: none }
+      57% { transform: scale(.65) }
+      71% { transform: scale(1.32) }
+      85% { transform: scale(.91) }
+    }
+  </style>
+  <g fill="#1166EA">
+    <g class="plug run"><g>
+      <rect x="1.5" y="10.6" width="5.4" height="2.8" rx="1.4"/>
+    </g></g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="plug run"><g>
+        <rect x="1.5" y="10.6" width="5.4" height="2.8" rx="1.4"/>
+      </g></g>
+    </g>
+  </g>
+  <g class="hub run"><g>
+    <circle cx="12" cy="12" r="7.6" fill="#339CFF"/>
+    <g class="bow run"><g>
+      <path d="M10 12V9.65a2 2 0 0 1 4 0v1.15" fill="none" stroke="#fff" stroke-width="1.55" stroke-linecap="round"/>
+    </g></g>
+    <g class="case run"><g>
+      <path fill="#fff" d="M12 10.45C15.24 10.45 15.8 10.69 15.8 13.5S15.24 16.55 12 16.55 8.2 16.31 8.2 13.5 8.76 10.45 12 10.45Z"/>
+      <g class="dot run"><g>
+        <circle cx="12" cy="13.5" r="1.08" fill="#1166EA"/>
+      </g></g>
+    </g></g>
+  </g></g>
+</svg>
