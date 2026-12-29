@@ -1179,5 +1179,6 @@ const gallery = {
   "mi_video_settings": [4, "video_settings"],
   "mi_video_stable": [4, "video_stable"],
   "mi_closed_caption": [4, "closed_caption"],
-  "mi_closed_caption_disabled": [4, "closed_caption_disabled"]
+  "mi_closed_caption_disabled": [4, "closed_caption_disabled"],
+  "mi_closed_caption_off": [4, "closed_caption_off"]
 }
