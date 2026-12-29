@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_power_settings_new" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_power_settings_new .switch {
+      transform-origin: 12px 7.7px;
+      --motion: mi_power_settings_new-press;
+    }
+    .mi_power_settings_new .ring {
+      transform-origin: 12px 12.2px;
+      --motion: mi_power_settings_new-spring;
+    }
+    .mi_power_settings_new .pulse { --motion: mi_power_settings_new-pulse }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_power_settings_new .start,
+      svg.mi_power_settings_new:hover .replay {
+        animation: var(--motion) .8s ease-in-out;
+      }
+      svg.mi_power_settings_new:hover .start { animation-duration: 0s }
+    }
+    @keyframes mi_power_settings_new-press {
+      0%,100% { transform: none }
+      8% { transform: translateY(-.35px) scale(.97,1.03) }
+      22% { transform: translateY(2.35px) scale(1.14,.78) }
+      31% { transform: translateY(2px) scale(1.07,.91) }
+      45% { transform: translateY(-.25px) scale(.94,1.09) }
+      63% { transform: translateY(.66px) scale(1.06,.93) }
+      79% { transform: translateY(-.2px) scale(.98,1.03) }
+    }
+    @keyframes mi_power_settings_new-pulse {
+      0%,20% { stroke-dashoffset: 30; animation-timing-function: linear }
+      66%,100% { stroke-dashoffset: -104 }
+    }
+    @keyframes mi_power_settings_new-spring {
+      0%,20%,100% { transform: none }
+      31% { transform: translateY(.35px) scale(1.04,.945) }
+      45% { transform: translateY(-.1px) scale(.98,1.025) }
+      63% { transform: translateY(1.1px) scale(1.09,.84) }
+      77% { transform: translateY(-.42px) scale(.95,1.095) }
+      90% { transform: translateY(.18px) scale(1.025,.97) }
+    }
+  </style>
+  <g class="ring start" fill="none" stroke-width="3.4" stroke-linecap="round">
+    <g class="ring replay">
+      <path stroke="#FFBF2F" d="M17.1 5.4A8.5 8.5 0 1 1 6.9 5.4"/>
+      <g class="pulse start" stroke="#FF9000" stroke-dashoffset="30">
+        <g class="pulse replay">
+          <path pathLength="100" stroke-dasharray="26 140" d="M17.1 5.4A8.5 8.5 0 1 1 6.9 5.4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="switch start">
+    <g class="switch replay">
+      <rect x="10" y="1.6" width="4" height="12.2" rx="2" fill="#FF9000"/>
+    </g>
+  </g>
+</svg>
