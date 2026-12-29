@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_create" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_create_sketch {
+      0%, 100% { transform: none }
+      14% { transform: translate(-.95px,-1.5px) rotate(6deg) scale(.945,.985) }
+      24% { transform: translate(-.65px,.82px) rotate(4deg) scale(.965,.91) }
+      39% { transform: translate(3.15px,-2.95px) rotate(.5deg) scale(.845,.84) }
+      51% { transform: translate(1.4px,.75px) rotate(-5deg) scale(.975,.935) }
+      66% { transform: translate(4.65px,-1.68px) rotate(-5.5deg) scale(.855,.84) }
+      83% { transform: translate(-.47px,.4px) rotate(3deg) scale(.99,1.015) }
+      93% { transform: translate(.22px,-.31px) rotate(-1deg) scale(.99) }
+    }
+    @keyframes mi_create_flick {
+      0%, 8%, 100% { transform: none }
+      19% { transform: translate(-.16px,-.36px) rotate(-5deg) }
+      29% { transform: translate(.5px,-.46px) rotate(7deg) scale(1.06,.98) }
+      44% { transform: translate(.18px,-.18px) rotate(3deg) scale(.96,1.04) }
+      56% { transform: translate(.55px,-.38px) rotate(-7deg) }
+      71% { transform: translate(.18px,-.18px) rotate(3deg) scale(1.05,.95) }
+      87% { transform: translate(.38px,-.32px) rotate(-5deg) }
+      95% { transform: translate(-.12px,.07px) rotate(2deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_create_pencil, svg.mi_create:hover .mi_create_redraw {
+        transform-origin: 2.8px 21.2px;
+        animation: mi_create_sketch .8s cubic-bezier(.42,0,.33,1);
+      }
+      .mi_create_cap, svg.mi_create:hover .mi_create_reflick {
+        transform-origin: 17.4px 6.6px;
+        animation: mi_create_flick .8s ease-in-out;
+      }
+      svg.mi_create:hover .mi_create_pencil, svg.mi_create:hover .mi_create_cap {
+        transform: none !important;
+      }
+    }
+  </style>
+  <g class="mi_create_redraw">
+    <g class="mi_create_pencil">
+      <path fill="#FFC544" d="M14.46 5.44 18.56 9.54 6.73 21.37Q6.35 21.75 5.81 21.75H3.15Q2.25 21.75 2.25 20.85V18.19Q2.25 17.65 2.63 17.27Z"/>
+      <g class="mi_create_reflick">
+        <g class="mi_create_cap">
+          <path fill="#FF8700" d="M15.34 4.56 17.12 2.78Q18.18 1.72 19.24 2.78L21.22 4.76Q22.28 5.82 21.22 6.88L19.44 8.66Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1918,5 +1918,6 @@ const gallery = {
   "mi_spellcheck": [2, "spellcheck"],
   "mi_functions": [2, "functions"],
   "mi_calculate": [2, "calculate"],
-  "mi_percent": [2, "percent"]
+  "mi_percent": [2, "percent"],
+  "mi_create": [2, "create"]
 }
