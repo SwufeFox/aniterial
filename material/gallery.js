@@ -1498,5 +1498,6 @@ const gallery = {
   "mi_atm": [7, "atm"],
   "mi_local_atm": [7, "local_atm"],
   "mi_credit_card": [7, "credit_card"],
-  "mi_credit_card_off": [7, "credit_card_off"]
+  "mi_credit_card_off": [7, "credit_card_off"],
+  "mi_credit_score": [7, "credit_score"]
 }
