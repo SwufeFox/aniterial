@@ -1077,5 +1077,6 @@ const gallery = {
   "mi_line_weight": [2, "line_weight"],
   "mi_height": [2, "height"],
   "mi_horizontal_rule": [2, "horizontal_rule"],
-  "mi_border_all": [2, "border_all"]
+  "mi_border_all": [2, "border_all"],
+  "mi_border_bottom": [2, "border_bottom"]
 }
