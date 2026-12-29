@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_blur_off" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @keyframes mi_blur_off_focus {
+      0%,100% {transform:scale(1)}
+      23% {transform:scale(.87,.92)}
+      48% {transform:scale(1.038,1.05)}
+      68% {transform:scale(.976,.962)}
+      84% {transform:scale(1.014,1.008)}
+    }
+    @keyframes mi_blur_off_draw {
+      0% {transform:scale(0,.55)}
+      7% {transform:scale(.045,1.22);animation-timing-function:linear}
+      59% {transform:scale(1.058,.9)}
+      73% {transform:scale(.963,1.105)}
+      88% {transform:scale(1.013,.975)}
+      100% {transform:scale(1)}
+    }
+    @keyframes mi_blur_off_clear {
+      from {transform:scale(1)}
+      to {transform:scale(0)}
+    }
+    @keyframes mi_blur_off_reclear {
+      from {transform:scale(1)}
+      to {transform:scale(0)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_blur_off .mi_blur_off_wave > g, svg.mi_blur_off:hover .mi_blur_off_wave {
+        transform-origin:12px 12px;
+        animation:mi_blur_off_focus .56s ease-in-out var(--mi_blur_off_lag) both;
+      }
+      svg.mi_blur_off .mi_blur_off_bar > g, svg.mi_blur_off:hover .mi_blur_off_bar {
+        transform-origin:0 0;
+        animation:mi_blur_off_draw .8s ease-in-out both;
+      }
+      svg.mi_blur_off .mi_blur_off_axis circle {
+        opacity:1;
+        animation:mi_blur_off_clear .1s ease-in var(--mi_blur_off_lag) both;
+      }
+      svg.mi_blur_off:hover .mi_blur_off_axis circle {animation-name:mi_blur_off_reclear}
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_blur_off_gap">
+      <path d="M0 2.35V24H21.65ZM2.35 0H24V21.65Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mi_blur_off_gap)">
+    <g class="mi_blur_off_wave" style="--mi_blur_off_lag:0s">
+      <g>
+        <circle cx="13.9" cy="10.1" r="1.63"/>
+        <circle cx="10.1" cy="13.9" r="1.63"/>
+      </g>
+    </g>
+    <g class="mi_blur_off_wave" style="--mi_blur_off_lag:.12s">
+      <g>
+        <circle cx="10.1" cy="6.3" r="1.16"/>
+        <circle cx="13.9" cy="6.3" r="1.16"/>
+        <circle cx="17.7" cy="6.3" r="1.16"/>
+        <circle cx="6.3" cy="10.1" r="1.16"/>
+        <circle cx="17.7" cy="10.1" r="1.16"/>
+        <circle cx="6.3" cy="13.9" r="1.16"/>
+        <circle cx="17.7" cy="13.9" r="1.16"/>
+        <circle cx="6.3" cy="17.7" r="1.16"/>
+        <circle cx="10.1" cy="17.7" r="1.16"/>
+        <circle cx="13.9" cy="17.7" r="1.16"/>
+      </g>
+    </g>
+    <g class="mi_blur_off_wave" style="--mi_blur_off_lag:.24s">
+      <g>
+        <circle cx="10.1" cy="2.5" r=".79"/>
+        <circle cx="13.9" cy="2.5" r=".79"/>
+        <circle cx="2.5" cy="10.1" r=".79"/>
+        <circle cx="21.5" cy="10.1" r=".79"/>
+        <circle cx="2.5" cy="13.9" r=".79"/>
+        <circle cx="21.5" cy="13.9" r=".79"/>
+        <circle cx="10.1" cy="21.5" r=".79"/>
+        <circle cx="13.9" cy="21.5" r=".79"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_blur_off_axis">
+    <circle cx="6.3" cy="6.3" r="1.16" opacity="0" style="transform-origin:6.3px 6.3px;--mi_blur_off_lag:.01s"/>
+    <circle cx="10.1" cy="10.1" r="1.63" opacity="0" style="transform-origin:10.1px 10.1px;--mi_blur_off_lag:.1s"/>
+    <circle cx="13.9" cy="13.9" r="1.63" opacity="0" style="transform-origin:13.9px 13.9px;--mi_blur_off_lag:.2s"/>
+    <circle cx="17.7" cy="17.7" r="1.16" opacity="0" style="transform-origin:17.7px 17.7px;--mi_blur_off_lag:.29s"/>
+  </g>
+  <g transform="translate(3.8 3.8) rotate(45)">
+    <g class="mi_blur_off_bar">
+      <g>
+        <path d="M0 0H23.2" stroke="#977AFF" stroke-width="2.28" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
