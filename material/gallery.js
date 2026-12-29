@@ -1558,5 +1558,6 @@ const gallery = {
   "mi_kebab_dining": [7, "kebab_dining"],
   "mi_local_dining": [7, "local_dining", "local_restaurant", "restaurant_menu"],
   "mi_local_pizza": [7, "local_pizza"],
-  "mi_lunch_dining": [7, "lunch_dining"]
+  "mi_lunch_dining": [7, "lunch_dining"],
+  "mi_ramen_dining": [7, "ramen_dining"]
 }
