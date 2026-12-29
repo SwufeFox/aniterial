@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cloud_sync" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_cloud_sync .motion {
+      transform-origin: 11.1px 11.5px;
+      animation: var(--mi_cloud_sync_action) .8s ease-in-out;
+    }
+    svg.mi_cloud_sync:hover .motion {
+      animation-name: var(--mi_cloud_sync_action), var(--mi_cloud_sync_action);
+    }
+    svg.mi_cloud_sync .ring { --mi_cloud_sync_action: mi_cloud_sync_ring }
+    svg.mi_cloud_sync .send { --mi_cloud_sync_action: mi_cloud_sync_send }
+    svg.mi_cloud_sync .receive { --mi_cloud_sync_action: mi_cloud_sync_receive }
+    svg.mi_cloud_sync .puff {
+      --mi_cloud_sync_action: mi_cloud_sync_puff;
+      transform-origin: 16.3px 17.5px;
+    }
+    svg.mi_cloud_sync .eye {
+      --mi_cloud_sync_action: mi_cloud_sync_blink;
+      transform-origin: 18px 17.85px;
+    }
+    @keyframes mi_cloud_sync_ring {
+      0%,100% { transform: translate(0,0) scale(1) }
+      26%,65% { transform: translate(-2px,-2.2px) scale(.67) }
+      86% { transform: translate(0,.08px) scale(1.012) }
+    }
+    @keyframes mi_cloud_sync_send {
+      0% { transform: rotate(0deg) }
+      14% { transform: rotate(6deg) }
+      76% { transform: rotate(-365deg) }
+      100% { transform: rotate(-360deg) }
+    }
+    @keyframes mi_cloud_sync_receive {
+      0% { transform: rotate(0deg) }
+      19% { transform: rotate(8deg) }
+      81% { transform: rotate(-366deg) }
+      100% { transform: rotate(-360deg) }
+    }
+    @keyframes mi_cloud_sync_puff {
+      0%,100% { transform: translate(0,0) scale(1) }
+      12% { transform: translate(.2px,.48px) scale(1.06,.88) }
+      28%,63% { transform: translate(1.35px,1.1px) scale(.85,.86) }
+      75% { transform: translate(.62px,-.15px) scale(.93,1.1) }
+      86% { transform: translate(.22px,.4px) scale(1.055,.9) }
+    }
+    @keyframes mi_cloud_sync_blink {
+      0%,73%,100% { transform: scaleY(1) }
+      85% { transform: scaleY(.24) }
+      94% { transform: scaleY(1.1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_cloud_sync .motion { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="motion ring" fill="none" stroke="#0954DB" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round">
+    <g class="motion send">
+      <path d="M10.05 2.9C5.82 3.38 2.58 7.03 2.58 11.4C2.58 14.95 4.63 17.47 7.75 19.35M3.95 19.35H7.75V15.55"/>
+    </g>
+    <g class="motion receive">
+      <path d="M19.68 11.13C19.53 7.65 17.5 5.04 14.13 3.42M14.13 7.22V3.42H17.93"/>
+    </g>
+  </g>
+  <g class="motion puff">
+    <path fill="#48B5FF" d="M13.04 15.72C13.32 13.95 14.81 12.72 16.56 12.72C18.23 12.72 19.55 13.76 20 15.22C21.48 15.34 22.47 16.66 22.47 18.37C22.47 20.24 21.14 21.67 19.57 21.67C18.9 21.67 18.64 21.46 18.18 21.46C17.58 21.46 17.11 22.15 16.14 22.15C15.03 22.15 14.67 21.47 14.03 21.47C13.52 21.47 13.34 21.62 12.82 21.62C11.19 21.62 10.11 20.37 10.11 18.8C10.11 17.18 11.3 15.88 13.04 15.72Z"/>
+    <path fill="none" stroke="#25163B" stroke-width="1" stroke-linecap="round" d="M13.87 18.09Q14.47 16.91 15.09 18.09"/>
+    <g class="motion eye">
+      <rect x="17.28" y="16.81" width="1.44" height="2.08" rx=".72" fill="#092341"/>
+    </g>
+  </g>
+</svg>

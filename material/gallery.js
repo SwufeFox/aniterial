@@ -561,5 +561,6 @@ const gallery = {
   "mi_data_saver_off": [5, "data_saver_off"],
   "mi_data_saver_on": [5, "data_saver_on"],
   "mi_data_exploration": [5, "data_exploration"],
-  "mi_data_thresholding": [5, "data_thresholding"]
+  "mi_data_thresholding": [5, "data_thresholding"],
+  "mi_cloud_sync": [5, "cloud_sync"]
 }
