@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_request_page" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_request_page .sheet { transform-origin: 12px 12px; --motion: mi_request_page_sheet }
+    .mi_request_page .fold { transform-origin: 16.9px 5px; --motion: mi_request_page_fold }
+    .mi_request_page .dollar { transform-origin: 12px 14px; --motion: mi_request_page_dollar }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_request_page .enter, svg.mi_request_page:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.34,0,.24,1) both;
+      }
+    }
+    @keyframes mi_request_page_sheet {
+      0%, 14% { transform: translateY(-.12px) scale(.95,1.02) }
+      38% { transform: translateY(.9px) scale(1.065,.9) }
+      54% { transform: translateY(-.15px) scale(.976,1.022) }
+      72% { transform: translateY(.25px) scale(1.017,.972) }
+      88%, 100% { transform: none }
+    }
+    @keyframes mi_request_page_dollar {
+      0% { transform: translate(-1.45px,-3.6px) rotate(-15deg) scale(.32); opacity: 0 }
+      15% { transform: translate(-1px,-2.9px) rotate(-8deg) scale(.69,.83); opacity: 1 }
+      33% { transform: translateY(1.25px) rotate(4deg) scale(1.22,.79) }
+      54% { transform: translate(-.2px,-.78px) rotate(-3deg) scale(.94,1.12) }
+      71% { transform: translateY(.37px) rotate(1deg) scale(1.06,.94) }
+      85% { transform: translateY(-.11px) scale(.985,1.025) }
+      100% { transform: none; opacity: 1 }
+    }
+    @keyframes mi_request_page_fold {
+      0%, 31% { transform: none }
+      47% { transform: translate(1.2px,-1.2px) rotate(9deg) }
+      66% { transform: translate(-.42px,.42px) rotate(-4deg) }
+      83% { transform: translate(.18px,-.18px) rotate(1.5deg) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_request_page_outline">
+      <path d="M7.2 1.5H13.4C14.54 1.5 15.33 1.83 16.13 2.63L19.27 5.77C20.07 6.57 20.4 7.36 20.4 8.5V18.9Q20.4 22.5 16.8 22.5H7.2Q3.6 22.5 3.6 18.9V5.1Q3.6 1.5 7.2 1.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="sheet enter">
+    <g class="sheet replay">
+      <g clip-path="url(#mi_request_page_outline)">
+        <path fill="#339CFF" d="M3 1H21V23H3Z"/>
+        <g class="fold enter">
+          <g class="fold replay">
+            <path fill="#A3D2FF" d="M13.4 0V5.85Q13.4 8.5 16.05 8.5H23V0Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="dollar enter">
+        <g class="dollar replay" stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path stroke-width="2.05" d="M14.45 10.7H9.5V14H14.5V17.3H9.55"/>
+          <path stroke-width="1.95" d="M12 9.1V10.6M12 17.4V18.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
