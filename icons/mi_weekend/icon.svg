@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_weekend">
+  <style>
+    .mi_weekend_back { transform-origin: 12px 13.6px }
+    .mi_weekend_front, .mi_weekend_arm { transform-origin: 12px 18.75px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_weekend_front, .mi_weekend_back, .mi_weekend_arm {
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.36,0,.32,1);
+      }
+      .mi_weekend_front { animation-name: mi_weekend_sink }
+      .mi_weekend_arm { animation-name: mi_weekend_yield }
+      .mi_weekend_back { animation-name: mi_weekend_cushion }
+      svg.mi_weekend:hover .mi_weekend_front { animation-name: mi_weekend_sink_hover }
+      svg.mi_weekend:hover .mi_weekend_arm { animation-name: mi_weekend_yield_hover }
+      svg.mi_weekend:hover .mi_weekend_back { animation-name: mi_weekend_cushion_hover }
+    }
+    @keyframes mi_weekend_sink {
+      25% { transform: scale(1.026,.81) }
+      52% { transform: scale(.99,1.05) }
+      74% { transform: scale(1.004,.984) }
+      94% { transform: none }
+    }
+    @keyframes mi_weekend_yield {
+      6% { transform: none }
+      32% { transform: skewX(var(--mi_weekend_out)) }
+      57% { transform: skewX(var(--mi_weekend_in)) }
+      79% { transform: skewX(var(--mi_weekend_echo)) }
+    }
+    @keyframes mi_weekend_cushion {
+      8% { transform: none }
+      34% { transform: translateY(.55px) scale(1.042,.79) }
+      59% { transform: translateY(-.24px) scale(.985,1.085) }
+      80% { transform: translateY(.08px) scale(1.006,.97) }
+    }
+    @keyframes mi_weekend_sink_hover {
+      25% { transform: scale(1.026,.81) }
+      52% { transform: scale(.99,1.05) }
+      74% { transform: scale(1.004,.984) }
+      94% { transform: none }
+    }
+    @keyframes mi_weekend_yield_hover {
+      6% { transform: none }
+      32% { transform: skewX(var(--mi_weekend_out)) }
+      57% { transform: skewX(var(--mi_weekend_in)) }
+      79% { transform: skewX(var(--mi_weekend_echo)) }
+    }
+    @keyframes mi_weekend_cushion_hover {
+      8% { transform: none }
+      34% { transform: translateY(.55px) scale(1.042,.79) }
+      59% { transform: translateY(-.24px) scale(.985,1.085) }
+      80% { transform: translateY(.08px) scale(1.006,.97) }
+    }
+  </style>
+  <g class="mi_weekend_back" fill="#F59A17">
+    <path d="M7.35 5.25h9.3c1.65 0 2.75 1.11 2.75 2.65 0 .3-.11.46-.37.59a3.29 3.29 0 0 0-1.78 2.96v1.13c0 .63-.39 1.02-1.04 1.02H7.79c-.65 0-1.04-.39-1.04-1.02v-1.13a3.29 3.29 0 0 0-1.78-2.96c-.26-.13-.37-.29-.37-.59 0-1.54 1.1-2.65 2.75-2.65Z"/>
+  </g>
+  <g class="mi_weekend_front" fill="#FFC544">
+    <g class="mi_weekend_arm" style="--mi_weekend_out:3.6deg;--mi_weekend_in:-1.15deg;--mi_weekend_echo:.38deg">
+      <path d="M1.5 11.45a2 2 0 0 1 4 0v1.47C5.5 14.24 6.24 15 7.58 15H13v3.75H4c-1.56 0-2.5-.94-2.5-2.5Z"/>
+    </g>
+    <g class="mi_weekend_arm" style="--mi_weekend_out:-3.6deg;--mi_weekend_in:1.15deg;--mi_weekend_echo:-.38deg">
+      <path d="M22.5 11.45a2 2 0 0 0-4 0v1.47c0 1.32-.74 2.08-2.08 2.08H11v3.75h9c1.56 0 2.5-.94 2.5-2.5Z"/>
+    </g>
+  </g>
+</svg>
