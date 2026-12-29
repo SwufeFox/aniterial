@@ -1254,5 +1254,6 @@ const gallery = {
   "mi_crop_3_2": [4, "crop_3_2"],
   "mi_crop_5_4": [4, "crop_5_4"],
   "mi_crop_7_5": [4, "crop_7_5"],
-  "mi_crop_din": [4, "crop_din"]
+  "mi_crop_din": [4, "crop_din"],
+  "mi_crop_free": [4, "crop_free"]
 }
