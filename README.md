@@ -1,5 +1,38 @@
 # Aniterial
 
+一套彩色动画图标。每个图标由独立的 SVG 路径和 CSS 动画组成，可直接在网页中使用，也提供透明背景的 PNG。
+
+[浏览图标库](https://aniterial.kfcv50.today/) · [最近添加](https://aniterial.kfcv50.today/?sort=recent) · [名称对照表](material/catalog.csv) · [MIT 许可](LICENSE)
+
+<p>
+  <a href="https://aniterial.kfcv50.today/?icon=Home"><img src="icons/Home/icon.svg" width="64" height="64" alt="首页"></a>
+  <a href="https://aniterial.kfcv50.today/?icon=Bell"><img src="icons/Bell/icon.svg" width="64" height="64" alt="通知"></a>
+  <a href="https://aniterial.kfcv50.today/?icon=Camera"><img src="icons/Camera/icon.svg" width="64" height="64" alt="相机"></a>
+  <a href="https://aniterial.kfcv50.today/?icon=Like"><img src="icons/Like/icon.svg" width="64" height="64" alt="喜欢"></a>
+  <a href="https://aniterial.kfcv50.today/?icon=Mail"><img src="icons/Mail/icon.svg" width="64" height="64" alt="邮件"></a>
+  <a href="https://aniterial.kfcv50.today/?icon=mi_cloud_download"><img src="icons/mi_cloud_download/icon.svg" width="64" height="64" alt="云下载"></a>
+</p>
+
+## 参考项目与许可
+
+Aniterial 是独立项目，原创代码、图标设计和动画采用 [MIT 许可](LICENSE)。感谢以下两个开源项目。
+
+- **[Material Icons](https://github.com/google/material-design-icons)** 由 Google 发布。图标名称、含义、圆角轮廓和状态区分参考了这套图标，展示站的检索与预览方式也参考了 [Google Fonts Icons](https://fonts.google.com/icons)。目录数据和官方字形参考图保留 [Apache 2.0 许可](material/LICENSE)。
+- **[madeofjelly](https://github.com/minwookshin/madeofjelly)** 由 Minwook Shin 创作。图标配色、分层方式和弹性动效参考了这个项目。彩色原图和分层示例由其 SVG 渲染，保留[原作者的 MIT 许可](refs/LICENSE)。
+
+制作时先用图像生成工具探索造型和拆件，再手写 SVG 路径、分组和关键帧。第三方素材的来源和改动见 [NOTICE](NOTICE)。
+
+## 在网页中使用
+
+将需要的 `icon.svg` 或 `icon.png` 复制到自己的项目中即可。SVG 加载时播放一次，系统开启减少动态效果时显示静止画面。需要悬停重播时，可将 SVG 内容直接内联到 HTML 中。
+
+```html
+<img src="icons/Bell/icon.svg" width="48" height="48" alt="通知">
+<img src="icons/Bell/icon.png" width="48" height="48" alt="通知">
+```
+
+## 浏览和搜索
+
 访问 https://aniterial.kfcv50.today 或在浏览器打开 index.html。使用中文或英文搜索，按分类浏览，调节 24 至 96 像素预览大小。悬停播放，点击打开详情，可收藏、重播和下载 SVG 或 PNG。本地预览读取 material/gallery.js，验收新图标时一并更新。手工调整目录后可用 python3 gallery_index.py 从已提交的图标清单重新生成索引。在线预览按同次提交的资源和官方名称生成。建议通过 HTTP 访问以启用浏览器直接下载。系统启用减少动态效果时显示静态图。复制浏览器地址即可分享当前搜索或单个图标，例如 [双箭头](https://aniterial.kfcv50.today/?q=double_arrow) 和 [跳至首页](https://aniterial.kfcv50.today/?icon=first_page)。
 
 按每 100 个作品划分收录批次。可对比[首批](https://aniterial.kfcv50.today/?batch=1)与[第 101–200 个作品](https://aniterial.kfcv50.today/?batch=2&sort=recent)，也可查看[最近添加](https://aniterial.kfcv50.today/?sort=recent)。同义别名共用一个作品位置。

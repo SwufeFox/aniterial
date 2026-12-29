@@ -61,7 +61,9 @@ html = html.replace(tag, '<script>const gallery = '+json.dumps(gallery).replace(
 assert 'concept.png' not in html
 (assets/'index.html').write_text(html)
 (assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names),'materialNames':sum(map(len,mapping.values()))}))
-(assets/'LICENSE.txt').write_bytes(git('show',rev+':refs/LICENSE')+b'\nMaterial Icons by Google, modified for Aniterial\n'+git('show',rev+':material/LICENSE'))
+(assets/'LICENSE.txt').write_bytes(b'\n\n'.join(
+ git('show',rev+':'+path) for path in ('NOTICE','LICENSE','refs/LICENSE','material/LICENSE')
+))
 paths={f'icons/{name}/icon.{ext}' for name in names for ext in ['svg','png']}
 for p in assets.rglob('*'):
  if p.is_file() and str(p.relative_to(assets)) not in paths|{'index.html','version.json','LICENSE.txt'}:
