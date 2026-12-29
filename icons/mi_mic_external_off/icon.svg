@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mic_external_off" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    svg.mi_mic_external_off .mic, svg.mi_mic_external_off:hover .mic > g {
+      transform-origin: 6.75px 17.5px;
+      animation: mi_mic_external_off_bump .8s ease-in-out;
+    }
+    svg.mi_mic_external_off .cord, svg.mi_mic_external_off:hover .cord > g {
+      transform-origin: 6.75px 17px;
+      animation: mi_mic_external_off_twitch .8s ease-in-out;
+    }
+    svg.mi_mic_external_off .slash, svg.mi_mic_external_off:hover .slash > g {
+      transform-origin: 0 0;
+      animation: mi_mic_external_off_strike .8s cubic-bezier(.32,0,.27,1);
+    }
+    @keyframes mi_mic_external_off_strike {
+      0%,10% { transform: scale(0); }
+      19% { transform: scale(.12,.86); }
+      47% { transform: scale(1.016,1.07); }
+      61% { transform: scale(.955,.93); }
+      76% { transform: scale(1.009,1.025); }
+      92%,100% { transform: none; }
+    }
+    @keyframes mi_mic_external_off_bump {
+      0%,15%,100% { transform: none; }
+      29% { transform: rotate(4deg) scale(1.1,.9); }
+      45% { transform: rotate(-2.8deg) scale(.96,1.033); }
+      63% { transform: rotate(1.4deg) scale(1.03,.974); }
+      81% { transform: rotate(-.6deg) scale(.99,1.01); }
+    }
+    @keyframes mi_mic_external_off_twitch {
+      0%,29%,100% { transform: none; }
+      44% { transform: skewX(-4deg) scale(1.023,.9); }
+      59% { transform: skewX(3deg) scale(.96,1.03); }
+      74% { transform: skewX(-1.6deg) scale(1.014,.957); }
+      88% { transform: skewX(.65deg) scale(.995,1.012); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mic_external_off g { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <mask id="mi_mic_external_off_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g transform="translate(2.6 2.6) rotate(45)">
+        <g class="slash"><g>
+          <path d="M0 0H26.6" stroke="black" stroke-width="3.85" stroke-linecap="round"/>
+        </g></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_mic_external_off_cut)">
+    <g class="cord"><g>
+      <path d="M6.75 16.7V17.65C6.75 19.6 8.1 21 10.08 21S13.4 19.6 13.4 17.65V6.05C13.4 4.12 14.77 2.7 16.75 2.7S20.1 4.12 20.1 6.05V19.2" fill="none" stroke="#0866EA" stroke-width="2.05" stroke-linecap="round"/>
+    </g></g>
+    <g class="mic"><g>
+      <circle cx="6.75" cy="5.65" r="3.9"/>
+      <path d="M4.92 9.87Q6.75 10.58 8.58 9.87C9.42 9.55 10.07 10.23 9.92 11.07L8.81 16.37C8.62 17.32 7.93 17.88 7.02 17.88H6.48C5.57 17.88 4.88 17.32 4.69 16.37L3.58 11.07C3.43 10.23 4.08 9.55 4.92 9.87Z"/>
+    </g></g>
+  </g>
+  <g transform="translate(2.6 2.6) rotate(45)">
+    <g class="slash"><g>
+      <path d="M0 0H26.6" stroke="#0866EA" stroke-width="2.15" stroke-linecap="round"/>
+    </g></g>
+  </g>
+</svg>
