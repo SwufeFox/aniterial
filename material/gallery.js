@@ -892,5 +892,6 @@ const gallery = {
   "mi_move_up": [1, "move_up"],
   "mi_expand": [1, "expand"],
   "mi_compress": [1, "compress"],
-  "mi_unfold_less": [1, "unfold_less"]
+  "mi_unfold_less": [1, "unfold_less"],
+  "mi_unfold_less_double": [1, "unfold_less_double"]
 }
