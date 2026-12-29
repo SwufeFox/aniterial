@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_devices_other" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_devices_other .display { --motion: mi_devices_other_display; --pivot: 11px 12px }
+    svg.mi_devices_other .phone { --motion: mi_devices_other_phone; --pivot: 18.75px 14px }
+    svg.mi_devices_other .watch { --motion: mi_devices_other_watch; --pivot: 10.9px 16.1px }
+    svg.mi_devices_other .dial { --motion: mi_devices_other_dial; --pivot: 10.9px 16.1px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_devices_other .enter, svg.mi_devices_other:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.38,0,.26,1);
+      }
+    }
+    @keyframes mi_devices_other_display {
+      0%, 46%, 100% { transform: none; fill: #339CFF }
+      10% { transform: scale(.9,.96); fill: #1265CE }
+      23% { transform: scale(1.045,1.055); fill: #339CFF }
+      35% { transform: scale(.987,.98) }
+    }
+    @keyframes mi_devices_other_phone {
+      0%, 17%, 68%, 100% { transform: none; fill: #339CFF }
+      28% { transform: translate(.38px,.72px) scale(.95,.87) rotate(5deg); fill: #1265CE }
+      42% { transform: translate(-.2px,-.38px) scale(1.02,1.06) rotate(-2deg); fill: #339CFF }
+      54% { transform: translateY(.15px) scale(1.04,.96) rotate(1deg) }
+    }
+    @keyframes mi_devices_other_watch {
+      0%, 38%, 100% { transform: none }
+      49% { transform: translateY(.62px) scale(1.09,.84) }
+      64% { transform: translateY(-1.6px) rotate(-8deg) scale(.96,1.1) }
+      78% { transform: translateY(.35px) rotate(4deg) scale(1.08,.92) }
+      89% { transform: translateY(-.28px) rotate(-2deg) scale(.98,1.03) }
+    }
+    @keyframes mi_devices_other_dial {
+      0%, 48%, 100% { transform: none }
+      56% { transform: scale(.8) }
+      70% { transform: scale(1.14) }
+      84% { transform: scale(.96) }
+    }
+  </style>
+  <g class="display enter">
+    <g class="replay">
+      <path d="M4.7 3.75h15.1a1.15 1.15 0 0 1 0 2.3H5.2c-.9 0-1.4.5-1.4 1.4v9.1c0 .9.5 1.4 1.4 1.4h.85a1.15 1.15 0 0 1 0 2.3H4.7c-2 0-3.2-1.2-3.2-3.2V6.95c0-2 1.2-3.2 3.2-3.2Z"/>
+    </g>
+  </g>
+  <g class="phone enter">
+    <g class="replay">
+      <rect x="15" y="7.65" width="7.5" height="12.6" rx="2.15"/>
+      <rect x="16.65" y="9.5" width="4.2" height="8.9" rx=".95" fill="#FFF"/>
+    </g>
+  </g>
+  <g class="watch enter">
+    <g class="replay">
+      <rect x="9.15" y="11.95" width="3.5" height="8.3" rx="1.05" fill="#1265CE"/>
+      <g class="dial enter">
+        <g class="replay">
+          <circle cx="10.9" cy="16.1" r="2.95"/>
+          <circle cx="10.9" cy="16.1" r="1.65" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
