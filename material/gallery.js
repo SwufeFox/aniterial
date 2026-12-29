@@ -1230,5 +1230,6 @@ const gallery = {
   "mi_hide_image": [4, "hide_image"],
   "mi_image_aspect_ratio": [4, "image_aspect_ratio"],
   "mi_image_not_supported": [4, "image_not_supported"],
-  "mi_image_search": [4, "image_search"]
+  "mi_image_search": [4, "image_search"],
+  "mi_insert_photo": [4, "insert_photo"]
 }
