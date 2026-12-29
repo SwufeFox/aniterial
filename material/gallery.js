@@ -1809,5 +1809,6 @@ const gallery = {
   "mi_6_ft_apart": [6, "6_ft_apart"],
   "mi_escalator_warning": [6, "escalator_warning"],
   "mi_local_hospital": [6, "local_hospital"],
-  "mi_local_pharmacy": [6, "local_pharmacy"]
+  "mi_local_pharmacy": [6, "local_pharmacy"],
+  "mi_medical_information": [6, "medical_information"]
 }
