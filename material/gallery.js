@@ -937,5 +937,6 @@ const gallery = {
   "mi_topic": [2, "topic"],
   "mi_newspaper": [2, "newspaper"],
   "mi_folder_copy": [2, "folder_copy"],
-  "mi_folder_off": [2, "folder_off"]
+  "mi_folder_off": [2, "folder_off"],
+  "mi_drive_folder_upload": [2, "drive_folder_upload"]
 }
