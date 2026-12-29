@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_token" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_token_lid  { --mi_token_action:mi_token_close; --mi_token_origin:12px 5.5px }
+    .mi_token_west { --mi_token_action:mi_token_left; --mi_token_origin:6.7px 15.4px }
+    .mi_token_east { --mi_token_action:mi_token_right; --mi_token_origin:17.3px 15.4px }
+    .mi_token_pin  { --mi_token_action:mi_token_lock; --mi_token_origin:12px 11.8px }
+    .mi_token_glint { --mi_token_action:mi_token_shine; --mi_token_origin:12px 4px }
+    svg.mi_token:not(:hover) .mi_token_part,
+    svg.mi_token:hover .mi_token_part > g {
+      transform-origin:var(--mi_token_origin);
+      animation:var(--mi_token_action) .8s cubic-bezier(.36,0,.23,1) both;
+    }
+    @keyframes mi_token_left {
+      0% { transform:translate(-1.85px,1.45px) rotate(-7deg) scale(.73,.77) }
+      34% { transform:translate(.16px,-.08px) scale(1.025,.97) }
+      49% { transform:translate(-.42px,.22px) scale(.96,1.02) }
+      65%,100% { transform:none }
+    }
+    @keyframes mi_token_right {
+      0%,9% { transform:translate(1.85px,1.45px) rotate(7deg) scale(.73,.77) }
+      42% { transform:translate(-.16px,-.08px) scale(1.025,.97) }
+      57% { transform:translate(.42px,.22px) scale(.96,1.02) }
+      73%,100% { transform:none }
+    }
+    @keyframes mi_token_close {
+      0%,17% { transform:translateY(-1.55px) scale(.8,.74) }
+      36% { transform:translateY(-.78px) scale(.93,.99) }
+      52% { transform:translateY(.45px) scale(1.045,.92) }
+      66% { transform:translateY(-.36px) scale(.985,1.035) }
+      81%,100% { transform:none }
+    }
+    @keyframes mi_token_lock {
+      0% { transform:translateY(.8px) scale(.68,.5) }
+      28% { transform:translateY(-.75px) scale(.9,1.22) }
+      50% { transform:translateY(.45px) scale(1.15,.76) }
+      66% { transform:translateY(-.22px) scale(1.06,1.2) }
+      81% { transform:scale(1.045,.945) }
+      100% { transform:none }
+    }
+    @keyframes mi_token_shine {
+      0%,46% { transform:scaleX(.45); opacity:.55 }
+      69% { transform:scaleX(1.17); opacity:1 }
+      90%,100% { transform:none; opacity:1 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_token .mi_token_part, svg.mi_token .mi_token_part > g { animation:none !important }
+    }
+  </style>
+  <g class="mi_token_part mi_token_lid">
+    <g>
+      <path fill="#FFC544" d="M10.83 1.86Q12 1.22 13.17 1.86L20.04 5.65C20.54 5.93 20.54 6.53 20.04 6.81L15.47 9.33Q15.12 9.53 14.83 9.1A3.91 3.91 0 0 0 9.17 9.1Q8.88 9.53 8.53 9.33L3.96 6.81C3.46 6.53 3.46 5.93 3.96 5.65Z"/>
+      <g class="mi_token_part mi_token_glint">
+        <g>
+          <path fill="none" stroke="#FFF0A0" stroke-width=".95" stroke-linecap="round" d="M9.72 4.59 11.57 3.57Q12 3.33 12.43 3.57L14.28 4.59"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_token_part mi_token_west">
+    <g>
+      <path fill="#FF982C" d="M2.3 8.86C2.3 8.26 2.88 7.98 3.38 8.26L7.88 10.75Q8.2 10.92 8.13 11.3A3.91 3.91 0 0 0 10.83 15.53Q11.2 15.65 11.2 16.04V21.72C11.2 22.32 10.66 22.62 10.13 22.33L3.46 18.65Q2.3 18.01 2.3 16.66Z"/>
+    </g>
+  </g>
+  <g class="mi_token_part mi_token_east">
+    <g>
+      <path fill="#F7861E" d="M21.7 8.86C21.7 8.26 21.12 7.98 20.62 8.26L16.12 10.75Q15.8 10.92 15.87 11.3A3.91 3.91 0 0 1 13.17 15.53Q12.8 15.65 12.8 16.04V21.72C12.8 22.32 13.34 22.62 13.87 22.33L20.54 18.65Q21.7 18.01 21.7 16.66Z"/>
+    </g>
+  </g>
+  <g class="mi_token_part mi_token_pin">
+    <g>
+      <circle cx="12" cy="11.8" r="2" fill="#FF8119"/>
+    </g>
+  </g>
+</svg>
