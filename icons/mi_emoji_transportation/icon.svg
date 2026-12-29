@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_emoji_transportation" viewBox="0 0 24 24" width="128" height="128" fill="#22CA91">
+  <style>
+    @keyframes mi_emoji_transportation_arrive {
+      0% { transform: translate(-1.5px,-3.5px) scale(.64) }
+      14% { transform: translate(-1.2px,-3.2px) scale(.67) }
+      48% { transform: translate(.12px,.38px) scale(1.04) }
+      68% { transform: translate(-.06px,-.14px) scale(.984) }
+      84% { transform: translateY(.06px) scale(1.008) }
+      100% { transform: none }
+    }
+    @keyframes mi_emoji_transportation_suspension {
+      0%,100% { transform: none }
+      12% { transform: translateY(.4px) scale(1.04,.91) }
+      32% { transform: translateY(-.32px) scale(.976,1.055) }
+      51% { transform: translateY(.58px) scale(1.05,.865) }
+      68% { transform: translateY(-.28px) scale(.98,1.05) }
+      83% { transform: translateY(.12px) scale(1.01,.98) }
+    }
+    @keyframes mi_emoji_transportation_parallax {
+      0%,12% { transform: translateX(1.1px) scale(1.03) }
+      47% { transform: translateX(-.48px) scale(.93,.94) }
+      66% { transform: translateX(.12px) scale(1.01,1.024) }
+      84% { transform: translateX(-.04px) scale(.996,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_emoji_transportation_glow {
+      0%,38%,100% { transform: none }
+      51% { transform: scale(.76) }
+      64% { transform: scale(1.25) }
+      80% { transform: scale(.94) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_emoji_transportation_city { --motion: mi_emoji_transportation_parallax; --pivot: 2.25px 21.5px }
+      .mi_emoji_transportation_car { --motion: mi_emoji_transportation_arrive; --pivot: 15.45px 22px }
+      .mi_emoji_transportation_body { --motion: mi_emoji_transportation_suspension; --pivot: 15.45px 19.9px }
+      .mi_emoji_transportation_left { --motion: mi_emoji_transportation_glow; --pivot: 11.5px 17.1px }
+      .mi_emoji_transportation_right { --motion: mi_emoji_transportation_glow; --pivot: 19.4px 17.1px }
+      svg.mi_emoji_transportation .mi_emoji_transportation_part,
+      svg.mi_emoji_transportation:hover .mi_emoji_transportation_part > g {
+        animation: var(--motion) .8s cubic-bezier(.37,0,.29,1);
+        transform-origin: var(--pivot);
+      }
+      svg.mi_emoji_transportation:hover .mi_emoji_transportation_part { transform: none !important }
+    }
+  </style>
+  <g class="mi_emoji_transportation_part mi_emoji_transportation_city">
+    <g>
+      <path d="M2.25 21.5V9.75C2.25 8.7 2.9 8.05 3.95 8.05H7.3Q7.8 8.05 7.8 7.55V3.95C7.8 2.9 8.45 2.25 9.5 2.25H12.7C13.75 2.25 14.4 2.9 14.4 3.95V6.95" stroke="#007D68" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <rect x="9.95" y="4.2" width="2.3" height="2.3" rx=".58"/>
+      <rect x="4.55" y="10.5" width="2.3" height="2.3" rx=".58"/>
+      <rect x="4.55" y="14.75" width="2.3" height="2.3" rx=".58"/>
+      <rect x="4.55" y="19" width="2.3" height="2.3" rx=".58"/>
+    </g>
+  </g>
+  <g class="mi_emoji_transportation_part mi_emoji_transportation_car">
+    <g>
+      <g fill="#007D68">
+        <rect x="9.55" y="18" width="2.6" height="4" rx="1.23"/>
+        <rect x="18.75" y="18" width="2.6" height="4" rx="1.23"/>
+      </g>
+      <g class="mi_emoji_transportation_part mi_emoji_transportation_body">
+        <g>
+          <path d="M12.8 9.2H18.1Q19.96 9.2 20.53 10.96L21.58 14.12Q22.45 14.71 22.45 16.03V17.76Q22.45 19.95 20.26 19.95H10.64Q8.45 19.95 8.45 17.76V16.03Q8.45 14.71 9.32 14.12L10.37 10.96Q10.94 9.2 12.8 9.2Z"/>
+          <path fill="white" d="M12.97 10.72H17.93Q18.82 10.72 19.1 11.56L19.7 13.39Q19.97 14.22 19.1 14.22H11.8Q10.93 14.22 11.2 13.39L11.8 11.56Q12.08 10.72 12.97 10.72Z"/>
+          <g class="mi_emoji_transportation_part mi_emoji_transportation_left">
+            <g><circle fill="white" cx="11.5" cy="17.1" r="1.2"/></g>
+          </g>
+          <g class="mi_emoji_transportation_part mi_emoji_transportation_right">
+            <g><circle fill="white" cx="19.4" cy="17.1" r="1.2"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
