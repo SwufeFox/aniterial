@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mood_bad" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_mood_bad_sigh {
+      0%,100% { transform:none }
+      16% { transform:translateY(-.16px) scale(.97,1.035) }
+      41% { transform:translateY(1.15px) scale(1.05,.89) }
+      63% { transform:translateY(-.16px) scale(.975,1.035) }
+      81% { transform:translateY(.32px) scale(1.012,.97) }
+    }
+    @keyframes mi_mood_bad_droop {
+      0%,100% { transform:none }
+      14% { transform:translateY(-.35px) scale(.96,1.1) }
+      38%,49% { transform:translateY(1.8px) rotate(var(--tilt)) scale(1.16,.29) }
+      69% { transform:translateY(-.38px) scale(.95,1.11) }
+      86% { transform:translateY(.18px) scale(1.035,.91) }
+    }
+    @keyframes mi_mood_bad_frown {
+      0%,100% { transform:none }
+      21% { transform:translateY(-.28px) scale(.9,.83) }
+      48% { transform:translateY(.65px) scale(.93,1.21) }
+      71% { transform:translateY(-.25px) scale(1.075,.89) }
+      89% { transform:translateY(.1px) scale(.98,1.045) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_mood_bad .face { --motion:mi_mood_bad_sigh; transform-origin:12px 12px }
+      svg.mi_mood_bad .left { --motion:mi_mood_bad_droop; --tilt:-21deg; transform-origin:8.65px 9.95px }
+      svg.mi_mood_bad .right { --motion:mi_mood_bad_droop; --tilt:21deg; transform-origin:15.35px 9.95px }
+      svg.mi_mood_bad .mouth { --motion:mi_mood_bad_frown; transform-origin:12px 16.9px }
+      svg.mi_mood_bad .load, svg.mi_mood_bad:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.38,0,.24,1)
+      }
+    }
+  </style>
+  <g class="face load" fill="#302058">
+    <g class="face replay">
+      <circle cx="12" cy="12" r="9.15" fill="#FBF9FF" stroke="#977AFF" stroke-width="2.2"/>
+      <g class="left load">
+        <g class="left replay"><circle cx="8.65" cy="9.95" r="1.58"/></g>
+      </g>
+      <g class="right load">
+        <g class="right replay"><circle cx="15.35" cy="9.95" r="1.58"/></g>
+      </g>
+      <g class="mouth load">
+        <g class="mouth replay">
+          <path d="M8 16.9C7.33 16.9 7.01 16.41 7.28 15.81C8.11 14.02 9.92 13.05 12 13.05C14.08 13.05 15.89 14.02 16.72 15.81C16.99 16.41 16.67 16.9 16 16.9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
