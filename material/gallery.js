@@ -1473,5 +1473,6 @@ const gallery = {
   "mi_wheelchair_pickup": [7, "wheelchair_pickup"],
   "mi_luggage": [7, "luggage"],
   "mi_no_luggage": [7, "no_luggage"],
-  "mi_card_travel": [7, "card_travel", "wallet_travel"]
+  "mi_card_travel": [7, "card_travel", "wallet_travel"],
+  "mi_hotel": [7, "hotel", "local_hotel"]
 }
