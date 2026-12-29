@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_turn_right" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_turn_right_draw {
+      0%   { stroke-dashoffset: 93; transform: scale(1.13,.86) }
+      26%  { stroke-dashoffset: 48; transform: scale(.95,1.05) }
+      36%  { stroke-dashoffset: 30; transform: scale(.99,1.02) }
+      50%  { stroke-dashoffset: 0; transform: scale(1) }
+      58%  { transform: scale(1.06,.96) }
+      73%  { transform: scale(.97,1.02) }
+      86%  { transform: scale(1.012,.99) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_turn_right_slide {
+      0%,26% { opacity: 0; transform: translateX(-10px) scale(.2) }
+      36%  { opacity: 1; transform: translateX(-6px) scale(.8,.68) }
+      50%  { transform: translateX(0) scale(1.13,.84) }
+      59%  { transform: translateX(1px) scale(.92,1.13) }
+      74%  { transform: translateX(-.64px) scale(1.06,.95) }
+      87%  { transform: translateX(.23px) scale(.98,1.025) }
+      100% { opacity: 1; transform: translateX(0) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_turn_right .shaft, svg.mi_turn_right:hover .shaft path {
+        transform-origin: 4.25px 9.75px;
+        animation: mi_turn_right_draw .8s cubic-bezier(.3,.15,.6,1);
+      }
+      svg.mi_turn_right .tip, svg.mi_turn_right:hover .tip path {
+        transform-origin: 19.75px 9.75px;
+        animation: mi_turn_right_slide .8s cubic-bezier(.3,.15,.6,1);
+      }
+    }
+  </style>
+  <g class="shaft" stroke="#22CA91" stroke-dasharray="102 104">
+    <path pathLength="100" d="M4.25 18.25V12.75A3 3 0 0 1 7.25 9.75H19"/>
+  </g>
+  <g class="tip" stroke="#08B67F">
+    <path d="M15.75 5.75 19.75 9.75 15.75 13.75"/>
+  </g>
+</svg>
