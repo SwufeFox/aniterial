@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_quickreply" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_quickreply_body, .mi_quickreply_body > g { transform-origin: 12px 10px }
+    .mi_quickreply_bolt, .mi_quickreply_bolt > g { transform-origin: 19px 12px }
+    .mi_quickreply_body, svg.mi_quickreply:hover .mi_quickreply_body > g {
+      animation: mi_quickreply_recoil .8s ease-in-out;
+    }
+    .mi_quickreply_bolt, svg.mi_quickreply:hover .mi_quickreply_bolt > g {
+      animation: mi_quickreply_strike .8s ease-in-out;
+    }
+    @keyframes mi_quickreply_recoil {
+      0%, 5%, 100% { transform: none }
+      21% { transform: translateY(-.85px) rotate(-2deg) scale(1.025,.94) }
+      36% { transform: translateY(.8px) rotate(2deg) scale(1.045,.86) }
+      53% { transform: translateY(-.24px) rotate(-1.1deg) scale(.975,1.045) }
+      69% { transform: translateY(.14px) rotate(.55deg) scale(1.015,.98) }
+      85% { transform: scale(.996,1.007) }
+    }
+    @keyframes mi_quickreply_strike {
+      0%, 100% { transform: none }
+      18% { transform: translate(.25px,-.75px) rotate(-5deg) scale(1.055,.62); animation-timing-function: ease-in }
+      30% { transform: translate(-.15px,.26px) rotate(2deg) scale(.9,1.04); animation-timing-function: ease-out }
+      41% { transform: translateY(1.05px) scale(1.09,.8) }
+      54% { transform: translateY(-.32px) rotate(-2deg) scale(.97,1.055) }
+      68% { transform: translateY(.16px) rotate(.7deg) scale(1.02,.955) }
+      82% { transform: translateY(-.08px) scale(.995,1.015) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_quickreply g { animation: none !important }
+    }
+  </style>
+  <g class="mi_quickreply_body">
+    <g fill="#48B5FF">
+      <path d="M5.4 2.25H18.6C20.73 2.25 22 3.52 22 5.65V9.2Q22 10.15 21.05 10.15H16.2Q14.25 10.15 14.25 12.1V17.15Q14.25 18.15 13.25 18.15H7.25Q6.44 18.15 5.88 18.72L3.31 21.35C2.8 21.87 2 21.58 2 20.84V5.65C2 3.52 3.27 2.25 5.4 2.25Z"/>
+    </g>
+  </g>
+  <g class="mi_quickreply_bolt">
+    <g fill="#0876EA">
+      <path d="M17.18 12H21.12C21.71 12 22.01 12.53 21.71 13.05L20.22 15.63Q20.06 15.92 20.39 15.92H21.52C22.16 15.92 22.43 16.52 22.05 17.02L18.39 21.78C18.04 22.23 17.34 21.96 17.44 21.39L18.02 18.26Q18.08 17.95 17.76 17.95H16.62Q15.84 17.95 15.92 17.16L16.34 12.78Q16.42 12 17.18 12Z"/>
+    </g>
+  </g>
+</svg>

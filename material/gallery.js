@@ -1929,5 +1929,6 @@ const gallery = {
   "mi_edgesensor_high": [4, "edgesensor_high"],
   "mi_edgesensor_low": [4, "edgesensor_low"],
   "mi_18_up_rating": [6, "18_up_rating"],
-  "mi_3p": [3, "3p"]
+  "mi_3p": [3, "3p"],
+  "mi_quickreply": [3, "quickreply"]
 }
