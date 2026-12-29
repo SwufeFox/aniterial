@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_insert_page_break" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    @keyframes mi_insert_page_break_lift {
+      0%   { transform: translateY(1.1px) scale(1,1.22) }
+      12%  { transform: translateY(1.8px) scale(1.05,1.13) }
+      37%  { transform: translateY(-.74px) scale(1.02,.94) }
+      55%  { transform: translateY(.24px) scale(.985,1.035) }
+      73%  { transform: translateY(-.1px) scale(1.007,.99) }
+      94%,100% { transform: none }
+    }
+    @keyframes mi_insert_page_break_drop {
+      0%   { transform: translateY(-1.1px) scale(1,1.4) }
+      12%  { transform: translateY(-1.8px) scale(1.05,1.28) }
+      42%  { transform: translateY(.76px) scale(1.045,.88) }
+      60%  { transform: translateY(-.22px) scale(.975,1.06) }
+      79%  { transform: translateY(.09px) scale(1.01,.98) }
+      100% { transform: none }
+    }
+    @keyframes mi_insert_page_break_fold {
+      0%   { transform: scale(1,.84) }
+      19%  { transform: scale(.88,.83) }
+      46%  { transform: scale(1.06,1.16) }
+      65%  { transform: scale(.96,.94) }
+      81%  { transform: scale(1.01,1.025) }
+      100% { transform: none }
+    }
+    @keyframes mi_insert_page_break_pop {
+      0%,49% { transform: scale(0) }
+      62%  { transform: translateY(-.24px) scale(1.15,1.24) }
+      74%  { transform: translateY(.12px) scale(.92,.88) }
+      86%  { transform: scale(1.035,1.04) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_insert_page_break_part > g,
+      svg.mi_insert_page_break:hover .mi_insert_page_break_part {
+        animation: var(--mi_insert_page_break_move) .8s cubic-bezier(.32,0,.26,1) var(--mi_insert_page_break_shift,0s);
+      }
+      .mi_insert_page_break_part > g { transform-origin: inherit }
+      svg.mi_insert_page_break:hover .mi_insert_page_break_part > g { animation-duration: 0s }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_insert_page_break_sheet">
+      <path d="M3.8 6.45C3.8 3.25 5.45 1.6 8.65 1.6H13.55C14.81 1.6 15.55 1.99 16.45 2.89L18.91 5.35C19.81 6.25 20.2 6.99 20.2 8.25V10.65Q20.2 11.1 19.75 11.1H4.25Q3.8 11.1 3.8 10.65Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_insert_page_break_part" style="--mi_insert_page_break_move:mi_insert_page_break_lift;transform-origin:12px 1.6px">
+    <g clip-path="url(#mi_insert_page_break_sheet)">
+      <path d="M3 1H21V12H3Z"/>
+      <g class="mi_insert_page_break_part" style="--mi_insert_page_break_move:mi_insert_page_break_fold;transform-origin:20.2px 1.6px">
+        <g>
+          <path fill="#A3D2FF" d="M13.55 1V5.74C13.55 7.44 14.36 8.25 16.06 8.25H21V1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_insert_page_break_part" style="--mi_insert_page_break_move:mi_insert_page_break_drop;transform-origin:12px 22.4px">
+    <g>
+      <path d="M4.25 16.9H19.75Q20.2 16.9 20.2 17.35V17.55C20.2 20.75 18.55 22.4 15.35 22.4H8.65C5.45 22.4 3.8 20.75 3.8 17.55V17.35Q3.8 16.9 4.25 16.9Z"/>
+    </g>
+  </g>
+  <g fill="#087BEB" style="--mi_insert_page_break_move:mi_insert_page_break_pop">
+    <g class="mi_insert_page_break_part" style="--mi_insert_page_break_shift:-.16s;transform-origin:4.125px 14px">
+      <g><rect x="1.25" y="12.95" width="5.75" height="2.1" rx="1.05"/></g>
+    </g>
+    <g class="mi_insert_page_break_part" style="--mi_insert_page_break_shift:-.08s;transform-origin:12px 14px">
+      <g><rect x="9.125" y="12.95" width="5.75" height="2.1" rx="1.05"/></g>
+    </g>
+    <g class="mi_insert_page_break_part" style="transform-origin:19.875px 14px">
+      <g><rect x="17" y="12.95" width="5.75" height="2.1" rx="1.05"/></g>
+    </g>
+  </g>
+</svg>
