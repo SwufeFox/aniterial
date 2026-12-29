@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dataset" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_dataset .panel { --part:mi_dataset-lock; transform-origin:12px 12px }
+    svg.mi_dataset .lip { --part:mi_dataset-lip; transform-origin:12px 19px }
+    svg.mi_dataset .nw { --part:mi_dataset-nw; transform-origin:8px 7.65px }
+    svg.mi_dataset .ne { --part:mi_dataset-ne; transform-origin:16px 7.65px }
+    svg.mi_dataset .sw { --part:mi_dataset-sw; transform-origin:8px 15.65px }
+    svg.mi_dataset .se { --part:mi_dataset-se; transform-origin:16px 15.65px }
+    svg.mi_dataset .replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_dataset .play, svg.mi_dataset:hover .replay {
+        animation:var(--part) .8s cubic-bezier(.38,0,.25,1) both
+      }
+    }
+    @keyframes mi_dataset-lock {
+      0% { transform:translateY(.8px) scale(.85,.75) }
+      14% { transform:translateY(-.22px) scale(.98,1.045) }
+      26% { transform:scale(1.035,.966) }
+      42% { transform:scale(.992,1.01) }
+      55% { transform:translateY(-.35px) scale(.98,1.012) }
+      68% { transform:translateY(.38px) scale(1.045,.93) }
+      82% { transform:translateY(-.12px) scale(.988,1.019) }
+      93% { transform:scale(1.006,.995) }
+      100% { transform:none }
+    }
+    @keyframes mi_dataset-lip {
+      0%,10% { transform:translateY(-.65px) }
+      21% { transform:translateY(.26px) }
+      36%,55% { transform:none }
+      69% { transform:translateY(-.6px) }
+      83% { transform:translateY(.28px) }
+      94% { transform:translateY(-.08px) }
+      100% { transform:none }
+    }
+    @keyframes mi_dataset-nw {
+      0%,5% { transform:scale(0) }
+      20% { transform:scale(1.16,1.09) }
+      30% { transform:scale(.94,.91) }
+      39% { transform:scale(1.035,1.02) }
+      48%,100% { transform:none }
+    }
+    @keyframes mi_dataset-ne {
+      0%,18% { transform:scale(0) }
+      33% { transform:scale(1.16,1.09) }
+      43% { transform:scale(.94,.91) }
+      52% { transform:scale(1.035,1.02) }
+      61%,100% { transform:none }
+    }
+    @keyframes mi_dataset-sw {
+      0%,31% { transform:scale(0) }
+      46% { transform:scale(1.16,1.09) }
+      56% { transform:scale(.94,.91) }
+      65% { transform:scale(1.035,1.02) }
+      74%,100% { transform:none }
+    }
+    @keyframes mi_dataset-se {
+      0%,44% { transform:scale(0) }
+      59% { transform:scale(1.16,1.09) }
+      69% { transform:scale(.94,.91) }
+      78% { transform:scale(1.035,1.02) }
+      87%,100% { transform:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_dataset-windows" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g fill="black">
+        <g class="play nw"><g class="replay"><rect x="5.1" y="4.75" width="5.8" height="5.8" rx="1.25"/></g></g>
+        <g class="play ne"><g class="replay"><rect x="13.1" y="4.75" width="5.8" height="5.8" rx="1.25"/></g></g>
+        <g class="play sw"><g class="replay"><rect x="5.1" y="12.75" width="5.8" height="5.8" rx="1.25"/></g></g>
+        <g class="play se"><g class="replay"><rect x="13.1" y="12.75" width="5.8" height="5.8" rx="1.25"/></g></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="play panel">
+    <g class="replay" mask="url(#mi_dataset-windows)">
+      <g class="play lip">
+        <g class="replay">
+          <path fill="#7245EB" d="M2 17.4H22V18.25C22 20.55 20.55 22 18.25 22H5.75C3.45 22 2 20.55 2 18.25Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M5.75 2H18.25C20.55 2 22 3.45 22 5.75V17.55C22 19.85 20.55 21.3 18.25 21.3H5.75C3.45 21.3 2 19.85 2 17.55V5.75C2 3.45 3.45 2 5.75 2Z"/>
+    </g>
+  </g>
+</svg>
