@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_sports">
+  <style>
+    .mi_sports_body { transform-origin: 21px 7.9px; --mi_sports_motion: mi_sports_pip }
+    .mi_sports_loop { transform-origin: 5.5px 8.8px; --mi_sports_motion: mi_sports_swing }
+    .mi_sports_ring { transform-origin: 10.95px 12.1px; --mi_sports_motion: mi_sports_pulse }
+    .mi_sports_auto, svg.mi_sports:hover .mi_sports_replay {
+      animation: var(--mi_sports_motion) .8s ease-in-out
+    }
+    svg.mi_sports:hover .mi_sports_auto { animation-duration: 0s }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_sports g { animation: none !important }
+    }
+    @keyframes mi_sports_pip {
+      0%, 100% { transform: none }
+      13% { transform: rotate(-6deg) scale(.94, 1.06) }
+      24% { transform: rotate(11deg) scale(1.025, .95) }
+      31% { transform: rotate(1deg) scale(.985, 1.04) }
+      38% { transform: rotate(8deg) scale(1.015, .98) }
+      50% { transform: rotate(-4deg) scale(.96, 1.045) }
+      60% { transform: rotate(7deg) scale(1.02, .965) }
+      67% { transform: rotate(-1deg) scale(.99, 1.02) }
+      74% { transform: rotate(4deg) scale(1.01, .985) }
+      85% { transform: rotate(-1.7deg) }
+      94% { transform: rotate(.6deg) }
+    }
+    @keyframes mi_sports_swing {
+      0%, 10%, 100% { transform: none }
+      20% { transform: rotate(-17deg) }
+      30% { transform: rotate(24deg) }
+      38% { transform: rotate(-12deg) }
+      46% { transform: rotate(14deg) }
+      56% { transform: rotate(-15deg) }
+      66% { transform: rotate(19deg) }
+      74% { transform: rotate(-10deg) }
+      82% { transform: rotate(8deg) }
+      91% { transform: rotate(-4deg) }
+    }
+    @keyframes mi_sports_pulse {
+      0%, 100% { transform: none }
+      15%, 52% { transform: scale(.86) }
+      26% { transform: scale(1.23) }
+      33%, 69% { transform: scale(.97) }
+      40%, 62% { transform: scale(1.16) }
+      76% { transform: scale(1.08) }
+      88% { transform: scale(.97) }
+    }
+  </style>
+  <g class="mi_sports_body mi_sports_auto">
+    <g class="mi_sports_body mi_sports_replay">
+      <g class="mi_sports_loop mi_sports_auto">
+        <g class="mi_sports_loop mi_sports_replay">
+          <circle cx="4.3" cy="8.05" r="1.85" fill="none" stroke="#FF982C" stroke-width="1.6"/>
+        </g>
+      </g>
+      <path fill="#FFC544" d="M10.95 5.65H20.9Q22.45 5.65 22.45 7.2V8.55Q22.45 10.1 20.9 10.1H19C17.94 10.1 17.4 10.7 17.4 11.7V12.1A6.45 6.45 0 1 1 10.95 5.65Z"/>
+      <g class="mi_sports_ring mi_sports_auto">
+        <g class="mi_sports_ring mi_sports_replay">
+          <circle cx="10.95" cy="12.1" r="2.85" fill="none" stroke="#FFF" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1705,5 +1705,6 @@ const gallery = {
   "mi_snowboarding": [7, "snowboarding"],
   "mi_snowshoeing": [7, "snowshoeing"],
   "mi_surfing": [7, "surfing"],
-  "mi_self_improvement": [7, "self_improvement"]
+  "mi_self_improvement": [7, "self_improvement"],
+  "mi_sports": [7, "sports"]
 }
