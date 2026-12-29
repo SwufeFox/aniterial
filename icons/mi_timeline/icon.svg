@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_timeline" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_timeline_draw {
+      0%, 8% { stroke-dashoffset: 26 }
+      65%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_timeline_bounce {
+      0% { transform: scale(var(--mi_timeline_start, 0)) }
+      29% { transform: translateY(var(--mi_timeline_lift)) scale(1.08, 1.24) }
+      54% { transform: translateY(0) scale(1.14, .83) }
+      77% { transform: scale(.96, 1.06) }
+      100% { transform: scale(1) }
+    }
+    .mi_timeline_node, .mi_timeline_node > g { transform-origin: var(--mi_timeline_center) }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_timeline_line, svg.mi_timeline:hover .mi_timeline_line > g {
+        animation: mi_timeline_draw .8s linear;
+      }
+      .mi_timeline_node, svg.mi_timeline:hover .mi_timeline_node > g {
+        animation: mi_timeline_bounce .32s ease-out var(--mi_timeline_delay) backwards;
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_timeline_line" stroke="#08A875" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="26 26">
+    <g><path d="M3.4 16.5 10 10 15 15 20.6 9"/></g>
+  </g>
+  <g fill="#22CA91">
+    <g class="mi_timeline_node" style="--mi_timeline_center:3.4px 16.5px;--mi_timeline_delay:0s;--mi_timeline_start:.6;--mi_timeline_lift:-.45px">
+      <g><circle cx="3.4" cy="16.5" r="2.1"/></g>
+    </g>
+    <g class="mi_timeline_node" style="--mi_timeline_center:10px 10px;--mi_timeline_delay:.2s;--mi_timeline_lift:-.72px">
+      <g><circle cx="10" cy="10" r="2.1"/></g>
+    </g>
+    <g class="mi_timeline_node" style="--mi_timeline_center:15px 15px;--mi_timeline_delay:.33s;--mi_timeline_lift:.62px">
+      <g><circle cx="15" cy="15" r="2.1"/></g>
+    </g>
+    <g class="mi_timeline_node" style="--mi_timeline_center:20.6px 9px;--mi_timeline_delay:.48s;--mi_timeline_lift:-.88px">
+      <g><circle cx="20.6" cy="9" r="2.1"/></g>
+    </g>
+  </g>
+</svg>

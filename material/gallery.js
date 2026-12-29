@@ -1109,5 +1109,6 @@ const gallery = {
   "mi_multiline_chart": [2, "multiline_chart"],
   "mi_show_chart": [2, "show_chart"],
   "mi_ssid_chart": [2, "ssid_chart"],
-  "mi_stacked_line_chart": [2, "stacked_line_chart"]
+  "mi_stacked_line_chart": [2, "stacked_line_chart"],
+  "mi_timeline": [2, "timeline"]
 }
