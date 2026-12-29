@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_curtains" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_curtains .mi_curtains_panel {
+      --gather:path("M3.5 20.8V4.5C3.5 3.12 4.62 2 6 2H12.2V3C12.06 7 11.85 9.4 11.28 11.65C11.92 14.3 12.09 16.65 12.2 20V20.8Z");
+      --draw:path("M3.5 20.8V4.5C3.5 3.12 4.62 2 6 2H12.2V3C11.66 6.18 9.28 8.98 6.42 10.55C9.05 12.52 10.76 15.49 11.34 20V20.8Z");
+      --return:path("M3.5 20.8V4.5C3.5 3.12 4.62 2 6 2H12.2V3C11.76 6.73 10.62 9.65 8.48 11.46C10.91 13.2 11.99 16.23 12.2 20V20.8Z");
+      --lift:path("M3.5 20.8V4.5C3.5 3.12 4.62 2 6 2H12.2V3C11.66 6.69 10.19 9.39 7.48 11C10.05 12.68 11.62 15.67 12.06 20V20.8Z");
+      transform-origin:3.5px 2px;
+      animation:mi_curtains_open .8s cubic-bezier(.33,0,.22,1) backwards;
+    }
+    .mi_curtains .mi_curtains_right .mi_curtains_panel {animation-duration:.74s;animation-delay:.06s}
+    svg.mi_curtains:hover .mi_curtains_panel {animation-name:mi_curtains_reopen}
+    @keyframes mi_curtains_open {
+      0% {d:var(--gather);transform:scale(1,.975)}
+      36% {d:var(--draw);transform:skewX(-3.5deg) scale(.87,1.025)}
+      58% {d:var(--return);transform:skewX(2deg) scale(1.045,.985)}
+      78% {d:var(--lift);transform:skewX(-.9deg) scale(.972,1.01)}
+      100% {transform:none}
+    }
+    @keyframes mi_curtains_reopen {
+      0% {d:var(--gather);transform:scale(1,.975)}
+      36% {d:var(--draw);transform:skewX(-3.5deg) scale(.87,1.025)}
+      58% {d:var(--return);transform:skewX(2deg) scale(1.045,.985)}
+      78% {d:var(--lift);transform:skewX(-.9deg) scale(.972,1.01)}
+      100% {transform:none}
+    }
+    .mi_curtains .mi_curtains_base, svg.mi_curtains:hover .mi_curtains_sill {
+      transform-origin:12px 20.85px;
+      animation:mi_curtains_settle .8s ease-in-out;
+    }
+    @keyframes mi_curtains_settle {
+      0%,12%,100% {transform:none}
+      28% {transform:scale(.93,1.16)}
+      49% {transform:scale(1.055,.86)}
+      68% {transform:scale(.979,1.06)}
+      83% {transform:scale(1.009,.978)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_curtains .mi_curtains_panel, svg.mi_curtains .mi_curtains_base, svg.mi_curtains .mi_curtains_sill {animation:none!important}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#977AFF">
+    <path class="mi_curtains_panel" d="M3.5 20.8V4.5C3.5 3.12 4.62 2 6 2H12.2V3C11.72 6.72 10.26 9.53 7.72 11.1C10.26 12.67 11.72 15.66 12.2 20V20.8Z"/>
+    <g class="mi_curtains_right" transform="translate(24 0) scale(-1 1)">
+      <path class="mi_curtains_panel" d="M3.5 20.8V4.5C3.5 3.12 4.62 2 6 2H12.2V3C11.72 6.72 10.26 9.53 7.72 11.1C10.26 12.67 11.72 15.66 12.2 20V20.8Z"/>
+    </g>
+  </g>
+  <g class="mi_curtains_base">
+    <rect class="mi_curtains_sill" x="1.5" y="19.65" width="21" height="2.4" rx="1.2" fill="#7045E8"/>
+  </g>
+</svg>

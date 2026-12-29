@@ -1627,5 +1627,6 @@ const gallery = {
   "mi_weekend": [7, "weekend"],
   "mi_blinds": [7, "blinds"],
   "mi_blinds_closed": [7, "blinds_closed"],
-  "mi_countertops": [7, "countertops"]
+  "mi_countertops": [7, "countertops"],
+  "mi_curtains": [7, "curtains"]
 }
