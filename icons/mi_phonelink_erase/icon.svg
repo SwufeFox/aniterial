@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_phonelink_erase">
+  <style>
+    .mi_phonelink_erase .phone { --move:mi_phonelink_erase_phone; transform-origin:14.25px 12px }
+    .mi_phonelink_erase .wipe { --move:mi_phonelink_erase_wipe; transform-origin:19px 12px }
+    .mi_phonelink_erase .pill { --move:mi_phonelink_erase_pill; transform-origin:14.25px 17.95px }
+    .mi_phonelink_erase .cross { --move:mi_phonelink_erase_cross; transform-origin:7.8px 12px }
+    .mi_phonelink_erase .first { --move:mi_phonelink_erase_first }
+    .mi_phonelink_erase .second { --move:mi_phonelink_erase_second }
+    .mi_phonelink_erase .joint { --move:mi_phonelink_erase_joint; transform-origin:7.8px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_phonelink_erase .auto, svg.mi_phonelink_erase:hover .replay { animation:var(--move) .8s cubic-bezier(.34,0,.3,1) }
+    }
+    @keyframes mi_phonelink_erase_phone {
+      0%,100% { transform:none }
+      17% { transform:translateX(-.28px) rotate(-2deg) scale(1.04,.95) }
+      34% { transform:translateX(.38px) rotate(1deg) scale(.98,1.025) }
+      48% { transform:translateX(.85px) rotate(3deg) scale(.91,1.04) }
+      65% { transform:translateX(-.28px) rotate(-1.6deg) scale(1.05,.95) }
+      82% { transform:translateX(.12px) rotate(.7deg) scale(.98,1.018) }
+    }
+    @keyframes mi_phonelink_erase_wipe {
+      0%,15% { fill-opacity:0; transform:scaleX(1) }
+      30% { fill-opacity:.38; transform:scaleX(1) }
+      55% { fill-opacity:.6; transform:scaleX(.12) }
+      60%,100% { fill-opacity:0; transform:scaleX(0) }
+    }
+    @keyframes mi_phonelink_erase_pill {
+      0%,34%,100% { transform:none }
+      52% { transform:translate(.45px,.28px) scale(.7,1.15) }
+      68% { transform:translate(-.3px,-.75px) scale(1.2,.84) }
+      83% { transform:translateY(.2px) scale(.93,1.06) }
+    }
+    @keyframes mi_phonelink_erase_cross {
+      0%,100% { transform:none }
+      12% { transform:translateX(-.42px) scale(.82,.88) rotate(-8deg) }
+      40% { transform:translateX(.28px) scale(1.04,.95) rotate(3deg) }
+      53% { transform:translateX(.65px) scale(1.15,1.08) }
+      67% { transform:translateX(-.24px) scale(.93,1.02) rotate(-3deg) }
+      83% { transform:scale(1.04,.98) rotate(1deg) }
+    }
+    @keyframes mi_phonelink_erase_first {
+      0%,7% { stroke-dasharray:0 14; stroke-opacity:0 }
+      12% { stroke-dasharray:.2 14; stroke-opacity:1 }
+      36%,100% { stroke-dasharray:11 14; stroke-opacity:1 }
+    }
+    @keyframes mi_phonelink_erase_second {
+      0%,23% { stroke-dasharray:0 14; stroke-opacity:0 }
+      28% { stroke-dasharray:.2 14; stroke-opacity:1 }
+      52%,100% { stroke-dasharray:11 14; stroke-opacity:1 }
+    }
+    @keyframes mi_phonelink_erase_joint {
+      0%,37% { transform:scale(0) }
+      48%,100% { transform:scale(1) }
+      60% { transform:scale(.84) }
+    }
+  </style>
+  <g class="phone auto"><g class="phone replay" fill="#977AFF">
+    <rect x="9.25" y="3.1" width="10.75" height="17.8" rx="3" fill="white"/>
+    <g class="wipe auto" fill-opacity="0"><g class="wipe replay">
+      <rect x="9.25" y="3.1" width="10.75" height="17.8" rx="3"/>
+    </g></g>
+    <path d="M8.5 6.05C8.5 4.18 9.85 2.9 11.8 2.9H16.7C18.7 2.9 20 4.25 20 6.25V17.75C20 19.75 18.7 21.1 16.7 21.1H11.8C9.85 21.1 8.5 19.82 8.5 17.95" fill="none" stroke="#977AFF" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="12.1" y="3.35" width="4.3" height="2.48" rx="1.24"/>
+    <g class="pill auto"><g class="pill replay">
+      <rect x="12" y="17.1" width="4.5" height="1.7" rx=".85"/>
+    </g></g>
+  </g></g>
+  <g class="cross auto"><g class="cross replay" stroke="#6935DA" stroke-width="2.65" stroke-linecap="round">
+    <g class="first auto"><g class="first replay">
+      <path d="M4.5 8.7 11.1 15.3"/>
+    </g></g>
+    <g class="second auto"><g class="second replay">
+      <path d="M4.5 15.3 11.1 8.7"/>
+    </g></g>
+    <g class="joint auto"><g class="joint replay">
+      <path d="M7.8 10.13 9.67 12 7.8 13.87 5.93 12Z" fill="#4820A7" stroke="none"/>
+    </g></g>
+  </g></g>
+</svg>
