@@ -1130,5 +1130,6 @@ const gallery = {
   "mi_app_shortcut": [1, "app_shortcut"],
   "mi_pan_tool_alt": [1, "pan_tool_alt"],
   "mi_back_hand": [1, "back_hand"],
-  "mi_backspace": [1, "backspace"]
+  "mi_backspace": [1, "backspace"],
+  "mi_space_bar": [1, "space_bar"]
 }
