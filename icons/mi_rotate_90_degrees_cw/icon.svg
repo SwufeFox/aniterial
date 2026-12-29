@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_rotate_90_degrees_cw">
+  <style>
+    .mi_rotate_90_degrees_cw .sweep {
+      transform-origin:11.05px 12.5px;
+      --motion:mi_rotate_90_degrees_cw_sweep;
+    }
+    .mi_rotate_90_degrees_cw .tip {
+      transform-origin:10.65px 4.45px;
+      --motion:mi_rotate_90_degrees_cw_tip;
+    }
+    .mi_rotate_90_degrees_cw .tile {
+      transform-origin:16.8px 12px;
+      --motion:mi_rotate_90_degrees_cw_tile;
+    }
+    svg.mi_rotate_90_degrees_cw .play,
+    svg.mi_rotate_90_degrees_cw:hover .replay {
+      animation:var(--motion) .8s cubic-bezier(.34,0,.25,1);
+    }
+    @keyframes mi_rotate_90_degrees_cw_sweep {
+      0% {transform:rotate(-60deg);stroke-dashoffset:12}
+      54% {transform:rotate(3deg);stroke-dashoffset:0}
+      73% {transform:rotate(-2deg);stroke-dashoffset:.5}
+      93%,100% {transform:rotate(0deg);stroke-dashoffset:0}
+    }
+    @keyframes mi_rotate_90_degrees_cw_tip {
+      0% {transform:scale(.82,.84)}
+      22% {transform:scale(.8,1.06)}
+      46% {transform:scale(1.12,.88)}
+      62% {transform:scale(.91,1.09)}
+      79% {transform:scale(1.04,.97)}
+      100% {transform:scale(1)}
+    }
+    @keyframes mi_rotate_90_degrees_cw_tile {
+      0%,12% {transform:rotate(-90deg) scale(1)}
+      26% {transform:rotate(-98deg) scale(.88,1.04)}
+      68% {transform:rotate(7deg) scale(1.05,.94)}
+      84% {transform:rotate(-3deg) scale(.98,1.02)}
+      100% {transform:rotate(0deg) scale(1)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_rotate_90_degrees_cw g {animation:none!important}
+    }
+  </style>
+  <g class="sweep replay" fill="#22CA91">
+    <g class="sweep play">
+      <path d="M11.05 4.45A8.05 8.05 0 1 0 13.75 20.08" fill="none" stroke="#22CA91" stroke-width="2.9" stroke-linecap="round" stroke-dasharray="28.25 40"/>
+      <g class="tip replay">
+        <g class="tip play">
+          <path d="M10.65 2.32C10.65 1.42 11.65 .95 12.37 1.49L15.17 3.6C15.74 4.03 15.74 4.87 15.17 5.3L12.37 7.41C11.65 7.95 10.65 7.48 10.65 6.58Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="tile replay" fill="#08B67F">
+    <g class="tile play">
+      <path d="M15.75 6.94C16.33 6.36 17.27 6.36 17.85 6.94L21.86 10.95C22.44 11.53 22.44 12.47 21.86 13.05L17.85 17.06C17.27 17.64 16.33 17.64 15.75 17.06L11.74 13.05C11.16 12.47 11.16 11.53 11.74 10.95Z"/>
+    </g>
+  </g>
+</svg>
