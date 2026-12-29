@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_settings_brightness" fill="#22CA91">
+  <style>
+    svg.mi_settings_brightness .panel { --motion:mi_settings_brightness_panel }
+    svg.mi_settings_brightness .sun { --motion:mi_settings_brightness_sun }
+    svg.mi_settings_brightness .shade { --motion:mi_settings_brightness_shade }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_settings_brightness .play, svg.mi_settings_brightness:hover .replay {
+        transform-origin:12px 12px;
+        animation:var(--motion) .8s cubic-bezier(.35,0,.28,1);
+      }
+    }
+    @keyframes mi_settings_brightness_shade {
+      0%,100% { transform:translateX(0) }
+      18% { transform:translateX(-2.25px) }
+      46% { transform:translateX(2.7px) }
+      68% { transform:translateX(-.65px) }
+      84% { transform:translateX(.22px) }
+    }
+    @keyframes mi_settings_brightness_sun {
+      0%,6%,100% { transform:rotate(0) scale(1) }
+      23% { transform:rotate(-13deg) scale(.95,.85) }
+      51% { transform:rotate(20deg) scale(1.12,1.15) }
+      72% { transform:rotate(-5deg) scale(.97,.94) }
+      88% { transform:rotate(2deg) scale(1.025) }
+    }
+    @keyframes mi_settings_brightness_panel {
+      0%,10%,100% { transform:scale(1); fill:#22CA91 }
+      27% { transform:scale(1.04,.92); fill:#15B987 }
+      55% { transform:scale(.965,1.07); fill:#2BD69C }
+      75% { transform:scale(1.018,.98); fill:#20C58E }
+      91% { transform:scale(.995,1.01); fill:#22CA91 }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_settings_brightness_disc">
+      <circle cx="12" cy="12" r="3.2"/>
+    </clipPath>
+  </defs>
+  <g class="panel play">
+    <g class="replay">
+      <rect x="1.7" y="3.8" width="20.6" height="16.4" rx="2.75"/>
+    </g>
+  </g>
+  <g class="sun play" fill="#fff">
+    <g class="replay">
+      <path d="M10.92 6.57
+        C11.35 5.62 12.65 5.62 13.08 6.57
+        L13.77 8 L15.26 7.48
+        C16.24 7.11 16.89 7.76 16.52 8.74
+        L16 10.23 L17.43 10.92
+        C18.38 11.35 18.38 12.65 17.43 13.08
+        L16 13.77 L16.52 15.26
+        C16.89 16.24 16.24 16.89 15.26 16.52
+        L13.77 16 L13.08 17.43
+        C12.65 18.38 11.35 18.38 10.92 17.43
+        L10.23 16 L8.74 16.52
+        C7.76 16.89 7.11 16.24 7.48 15.26
+        L8 13.77 L6.57 13.08
+        C5.62 12.65 5.62 11.35 6.57 10.92
+        L8 10.23 L7.48 8.74
+        C7.11 7.76 7.76 7.11 8.74 7.48
+        L10.23 8Z"/>
+    </g>
+  </g>
+  <g clip-path="url(#mi_settings_brightness_disc)">
+    <g class="shade play">
+      <g class="replay">
+        <rect x="12" y="8" width="8" height="8"/>
+      </g>
+    </g>
+  </g>
+</svg>
