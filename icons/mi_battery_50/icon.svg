@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_battery_50" role="img" aria-label="Battery 50%">
+  <style>
+    @keyframes mi_battery_50-spring {
+      0%, 88%, 100% { transform: none }
+      14% { transform: rotate(-9deg) scale(1.14,.84) }
+      30% { transform: rotate(7deg) scale(.94,1.05) }
+      46% { transform: rotate(-4deg) scale(1.065,.94) }
+      61% { transform: rotate(2deg) scale(.98,1.02) }
+      75% { transform: rotate(-.8deg) scale(1.01,.99) }
+    }
+    @keyframes mi_battery_50-terminal {
+      0%, 8%, 85%, 100% { transform: none }
+      21% { transform: scale(1.16,.58) }
+      39% { transform: scale(.92,1.21) }
+      55% { transform: scale(1.06,.87) }
+      70% { transform: scale(.98,1.06) }
+    }
+    @keyframes mi_battery_50-slosh {
+      0%, 5%, 100% { transform: skewY(0deg) }
+      20% { transform: skewY(27deg) }
+      38% { transform: skewY(-31deg) }
+      55% { transform: skewY(19deg) }
+      71% { transform: skewY(-10deg) }
+      86% { transform: skewY(4deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_50 .shell, svg.mi_battery_50:hover .shell > g {
+        transform-origin: 12px 18px;
+        animation: mi_battery_50-spring .8s ease-in-out;
+      }
+      svg.mi_battery_50 .tip, svg.mi_battery_50:hover .tip > g {
+        transform-origin: 12px 4px;
+        animation: mi_battery_50-terminal .8s ease-in-out;
+      }
+      svg.mi_battery_50 .charge, svg.mi_battery_50:hover .charge > g {
+        transform-origin: 12px 12px;
+        animation: mi_battery_50-slosh .8s ease-in-out;
+      }
+      svg.mi_battery_50:hover :is(.shell,.tip,.charge) { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_50-body">
+      <rect x="6.5" y="4" width="11" height="18" rx="2.25"/>
+    </clipPath>
+  </defs>
+  <g class="shell" fill="#FFDA86">
+    <g>
+      <g class="tip">
+        <g>
+          <path d="M10 5V3Q10 2 11 2H13Q14 2 14 3V5Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_battery_50-body)">
+        <path d="M5 3H19V23H5Z"/>
+        <g class="charge" fill="#FF9D14">
+          <g>
+            <path d="M5 12H19V27H5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
