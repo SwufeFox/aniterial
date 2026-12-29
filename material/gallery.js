@@ -517,5 +517,6 @@ const gallery = {
   "mi_star_border": [3, "star_border"],
   "mi_star_half": [3, "star_half"],
   "mi_star_outline": [3, "star_outline"],
-  "mi_star_rate": [3, "star_rate"]
+  "mi_star_rate": [3, "star_rate"],
+  "mi_star_purple500": [3, "star_purple500"]
 }
