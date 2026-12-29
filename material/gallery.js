@@ -1622,5 +1622,6 @@ const gallery = {
   "mi_deck": [7, "deck"],
   "mi_desk": [7, "desk"],
   "mi_king_bed": [7, "king_bed"],
-  "mi_living": [7, "living"]
+  "mi_living": [7, "living"],
+  "mi_single_bed": [7, "single_bed"]
 }

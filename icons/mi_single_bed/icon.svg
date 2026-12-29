@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_single_bed" fill="#F59A17">
+  <style>
+    @keyframes mi_single_bed_cushion {
+      0%,100% { transform: none }
+      24% { transform: translateY(.4px) scale(1.065,.9) }
+      45% { transform: translateY(-.25px) scale(.965,1.055) }
+      64% { transform: translateY(.12px) scale(1.022,.963) }
+      82% { transform: scale(.992,1.013) }
+    }
+    @keyframes mi_single_bed_headboard {
+      0%,11%,100% { transform: none }
+      32% { transform: translateY(.85px) rotate(2deg) scaleY(.92) }
+      54% { transform: translateY(-.38px) rotate(-1.6deg) scaleY(1.035) }
+      73% { transform: translateY(.23px) rotate(.8deg) }
+      88% { transform: rotate(-.35deg) }
+    }
+    @keyframes mi_single_bed_support {
+      0%,12%,100% { transform: none }
+      28% { transform: scale(1.047,.79) }
+      49% { transform: scale(.978,1.1) }
+      68% { transform: scale(1.013,.94) }
+      85% { transform: scale(.996,1.02) }
+    }
+    @keyframes mi_single_bed_dip {
+      22% { d: var(--mi_single_bed_low) }
+      44% { d: var(--mi_single_bed_high) }
+      63% { d: var(--mi_single_bed_soft) }
+      84% { d: var(--mi_single_bed_flat) }
+    }
+    @keyframes mi_single_bed_redip {
+      22% { d: var(--mi_single_bed_low) }
+      44% { d: var(--mi_single_bed_high) }
+      63% { d: var(--mi_single_bed_soft) }
+      84% { d: var(--mi_single_bed_flat) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_single_bed .mi_single_bed_top, svg.mi_single_bed:hover .mi_single_bed_topReplay {
+        transform-origin: 12px 9px;
+        animation: mi_single_bed_headboard .8s ease-in-out;
+      }
+      svg.mi_single_bed .mi_single_bed_legs, svg.mi_single_bed:hover .mi_single_bed_legsReplay {
+        transform-origin: 12px 21.5px;
+        animation: mi_single_bed_support .8s ease-in-out;
+      }
+      svg.mi_single_bed .mi_single_bed_pad, svg.mi_single_bed:hover .mi_single_bed_padReplay {
+        transform-origin: 12px 19px;
+        animation: mi_single_bed_cushion .8s ease-in-out;
+      }
+      svg.mi_single_bed .mi_single_bed_cover {
+        --mi_single_bed_low: path("M2 12.5Q2 8.75 5.75 8.75C8 8.75 9 10.7 12 10.7S16 8.75 18.25 8.75Q22 8.75 22 12.5V17Q22 19 20 19H4Q2 19 2 17Z");
+        --mi_single_bed_high: path("M2 12.5Q2 8.75 5.75 8.75C8 8.75 9 8.1 12 8.1S16 8.75 18.25 8.75Q22 8.75 22 12.5V17Q22 19 20 19H4Q2 19 2 17Z");
+        --mi_single_bed_soft: path("M2 12.5Q2 8.75 5.75 8.75C8 8.75 9 9.1 12 9.1S16 8.75 18.25 8.75Q22 8.75 22 12.5V17Q22 19 20 19H4Q2 19 2 17Z");
+        --mi_single_bed_flat: path("M2 12.5Q2 8.75 5.75 8.75C8 8.75 9 8.75 12 8.75S16 8.75 18.25 8.75Q22 8.75 22 12.5V17Q22 19 20 19H4Q2 19 2 17Z");
+        animation: mi_single_bed_dip .8s ease-in-out;
+      }
+      svg.mi_single_bed:hover .mi_single_bed_cover { animation-name: mi_single_bed_redip }
+    }
+  </style>
+  <g class="mi_single_bed_topReplay">
+    <g class="mi_single_bed_top">
+      <path d="M4.5 13V5.7A3.2 3.2 0 0 1 7.7 2.5H16.3A3.2 3.2 0 0 1 19.5 5.7V13Z"/>
+      <g fill="#fff">
+        <rect x="6.9" y="4.65" width="3.95" height="4.55" rx=".95"/>
+        <rect x="13.15" y="4.65" width="3.95" height="4.55" rx=".95"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_single_bed_legsReplay">
+    <g class="mi_single_bed_legs">
+      <path d="M3.15 17.8H6.95L6.07 20.72Q5.83 21.5 5.05 21.5T4.03 20.72Z"/>
+      <path d="M17.05 17.8H20.85L19.97 20.72Q19.73 21.5 18.95 21.5T17.93 20.72Z"/>
+    </g>
+  </g>
+  <g class="mi_single_bed_padReplay">
+    <g class="mi_single_bed_pad" fill="#FFC544">
+      <path class="mi_single_bed_cover" d="M2 12.5Q2 8.75 5.75 8.75C8 8.75 9 8.75 12 8.75S16 8.75 18.25 8.75Q22 8.75 22 12.5V17Q22 19 20 19H4Q2 19 2 17Z"/>
+    </g>
+  </g>
+</svg>
