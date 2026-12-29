@@ -5,6 +5,7 @@ from pathlib import Path
 import subprocess
 from xml.etree import ElementTree
 from PIL import Image
+from svg_scope import check_inline_names
 
 def committed_files():
     listing = subprocess.check_output(
@@ -46,6 +47,7 @@ def audit():
     preview = Path('material/gallery.js').read_text().split('const gallery = ',1)[1]
     gallery = json.loads(preview)
     assert set(gallery)==works
+    check_inline_names(Path('icons')/work/'icon.svg' for work in sorted(works))
     unique = {}
     for work in sorted(works):
         src = f'refs/{work}'

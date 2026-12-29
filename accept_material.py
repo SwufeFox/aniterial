@@ -1,6 +1,7 @@
 """After visual review, commit an individual new icon. Never generate geometry here."""
 from pathlib import Path
 import gallery_index
+from svg_scope import check_inline_names
 import csv,shutil,subprocess as sp,sys
 from xml.etree import ElementTree as ET
 
@@ -23,6 +24,7 @@ def accept(name,category):
     output=Path('icons')/key
     sample=Path('refs')/key
     assert not output.exists() and not sample.exists()
+    check_inline_names([*Path('icons').glob('*/icon.svg'), icon/'icon.svg'])
     output.mkdir()
     for f in ('concept.png','parts.png','icon.svg','icon.png'):
         shutil.copy2(icon/f,output/f)
