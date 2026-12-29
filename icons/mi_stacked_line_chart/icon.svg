@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_stacked_line_chart" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_stacked_line_chart_rise {
+      0%, 86%, 100% { transform: none }
+      16% { transform: translateY(.95px) scale(1.05,.56) }
+      43% { transform: translateY(-.48px) scale(.974,1.085) }
+      61% { transform: translateY(.14px) scale(1.009,.973) }
+      75% { transform: translateY(-.06px) scale(.997,1.01) }
+    }
+    @keyframes mi_stacked_line_chart_follow {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.95px) scale(1.05,.56) }
+      28% { transform: translateY(1.22px) scale(1.06,.51) }
+      57% { transform: translateY(-.24px) scale(.997,1.06) }
+      75% { transform: translateY(.17px) scale(1.012,.966) }
+      89% { transform: translateY(-.05px) scale(.996,1.012) }
+    }
+    .mi_stacked_line_chart_upper, .mi_stacked_line_chart_upper path { transform-origin: 12px 14.1px }
+    .mi_stacked_line_chart_lower, .mi_stacked_line_chart_lower path { transform-origin: 12px 20.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_stacked_line_chart_upper path, svg.mi_stacked_line_chart:hover .mi_stacked_line_chart_upper {
+        animation: mi_stacked_line_chart_rise .8s ease-in-out;
+      }
+      .mi_stacked_line_chart_lower path, svg.mi_stacked_line_chart:hover .mi_stacked_line_chart_lower {
+        animation: mi_stacked_line_chart_follow .8s ease-in-out;
+      }
+      svg.mi_stacked_line_chart:hover .mi_stacked_line_chart_upper path,
+      svg.mi_stacked_line_chart:hover .mi_stacked_line_chart_lower path { transform: none !important }
+    }
+  </style>
+  <g class="mi_stacked_line_chart_upper">
+    <path stroke="#22CA91" d="M3 14.1 9.7 7.7 14 11.35 21 3.6"/>
+  </g>
+  <g class="mi_stacked_line_chart_lower">
+    <path stroke="#08A875" d="M3 20.4 9.7 14 14 17.65 21 9.9"/>
+  </g>
+</svg>
