@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_south_west" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_south_west_move {
+      0%,100% { transform:translate(0,0) }
+      22% { transform:translate(2.75px,-2.75px) }
+      46% { transform:translate(-1.9px,1.9px) }
+      64% { transform:translate(.68px,-.68px) }
+      79% { transform:translate(-.29px,.29px) }
+      91% { transform:translate(.1px,-.1px) }
+    }
+    @keyframes mi_south_west_shaft {
+      0%,100% { transform:rotate(-45deg) scale(1) rotate(45deg) }
+      22% { transform:rotate(-45deg) scale(.81,1.13) rotate(45deg) }
+      46% { transform:rotate(-45deg) scale(1.16,.93) rotate(45deg) }
+      64% { transform:rotate(-45deg) scale(.91,1.06) rotate(45deg) }
+      79% { transform:rotate(-45deg) scale(1.04,.98) rotate(45deg) }
+      91% { transform:rotate(-45deg) scale(.986,1.01) rotate(45deg) }
+    }
+    @keyframes mi_south_west_head {
+      0%,100% { transform:scale(1) }
+      28% { transform:scale(.86) }
+      53% { transform:scale(1.09) }
+      70% { transform:scale(.95) }
+      85% { transform:scale(1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_south_west .move { --motion:mi_south_west_move }
+      svg.mi_south_west .shaft { --motion:mi_south_west_shaft }
+      svg.mi_south_west .head { --motion:mi_south_west_head }
+      svg.mi_south_west .play, svg.mi_south_west:hover .replay {
+        transform-origin:4.5px 19.5px;
+        animation:var(--motion) .8s ease-in-out;
+      }
+      svg.mi_south_west:hover .play { animation-duration:0s }
+    }
+  </style>
+  <g class="move play">
+    <g class="replay">
+      <g class="shaft play">
+        <g class="replay">
+          <path d="M19.5 4.5 5.5 18.5" stroke="#339CFF"/>
+        </g>
+      </g>
+      <g class="head play">
+        <g class="replay">
+          <path d="M4.5 11.5V19.5H12.5" stroke="#0085FF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

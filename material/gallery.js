@@ -866,5 +866,6 @@ const gallery = {
   "mi_north_east": [1, "north_east"],
   "mi_north_west": [1, "north_west"],
   "mi_south": [1, "south"],
-  "mi_south_east": [1, "south_east"]
+  "mi_south_east": [1, "south_east"],
+  "mi_south_west": [1, "south_west"]
 }
