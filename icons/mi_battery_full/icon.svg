@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_full" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_battery_full .cell {
+      --motion: mi_battery_full_bounce;
+      transform-origin: 12px 22px;
+    }
+    svg.mi_battery_full .cap {
+      --motion: mi_battery_full_tip;
+      transform-origin: 12px 4px;
+    }
+    svg.mi_battery_full .level {
+      --motion: mi_battery_full_charge;
+      transform-origin: 12px 3px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_full .play, svg.mi_battery_full:hover .replay {
+        animation: var(--motion) .8s ease-in-out;
+      }
+      svg.mi_battery_full:hover .play { animation-duration: 0s; }
+    }
+    @keyframes mi_battery_full_charge {
+      0%, 5% { transform: translateY(20.5px); animation-timing-function: cubic-bezier(.42,0,.75,.65); }
+      31% { transform: translateY(10px) rotate(-7deg); animation-timing-function: cubic-bezier(.25,.34,.6,.86); }
+      52%, 100% { transform: none; }
+    }
+    @keyframes mi_battery_full_bounce {
+      0%, 100% { transform: none; }
+      12% { transform: scale(1.075,.925); }
+      32% { transform: scale(.99,1.01); }
+      44% { transform: scale(1.045,.96); }
+      55% { transform: scale(.96,1.034); }
+      66% { transform: scale(1.07,.946); }
+      79% { transform: scale(.978,1.016); }
+      90% { transform: scale(1.009,.993); }
+    }
+    @keyframes mi_battery_full_tip {
+      0%, 35%, 100% { transform: none; }
+      51% { transform: scale(1.12,.65); }
+      65% { transform: translateY(-.55px) rotate(-12deg) scale(.94,1.32); }
+      78% { transform: rotate(6deg) scale(1.06,.8); }
+      89% { transform: rotate(-3deg) scale(.98,1.08); }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_full_shell">
+      <rect x="6.5" y="4" width="11" height="18" rx="2.1"/>
+    </clipPath>
+  </defs>
+  <g class="cell play">
+    <g class="cell replay">
+      <g class="cap play">
+        <g class="cap replay">
+          <path fill="#E66608" d="M10 5.6V3.05Q10 2 11.05 2h1.9Q14 2 14 3.05V5.6Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_battery_full_shell)">
+        <rect x="6" y="3.5" width="12" height="19" fill="#FFD458"/>
+        <g class="level play">
+          <g class="level replay">
+            <path fill="#FF9D14" d="M3 2.8C9 .5 13 5.1 21 2.8V24H3Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
