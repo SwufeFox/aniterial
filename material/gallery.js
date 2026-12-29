@@ -1264,5 +1264,6 @@ const gallery = {
   "mi_transform": [4, "transform"],
   "mi_flip": [4, "flip"],
   "mi_flip_to_back": [4, "flip_to_back"],
-  "mi_flip_to_front": [4, "flip_to_front"]
+  "mi_flip_to_front": [4, "flip_to_front"],
+  "mi_filter": [4, "filter"]
 }

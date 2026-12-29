@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_filter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_filter_stack {
+      0%,100% { transform:none }
+      23% { transform:translate(-.29px,.28px) rotate(1.7deg) scale(.98,1.008) }
+      48% { transform:translate(.98px,-.9px) rotate(-2.6deg) scale(.97,.96) }
+      67% { transform:translate(-.2px,.19px) rotate(.9deg) }
+      83% { transform:translate(.08px,-.06px) rotate(-.3deg) }
+    }
+    @keyframes mi_filter_photo {
+      0%,100% { transform:none }
+      21% { transform:translate(-1.32px,1.34px) rotate(-4deg) scale(.925,.875) }
+      42% { transform:translate(.32px,-.31px) rotate(1.6deg) scale(1.005,1.004) }
+      61% { transform:translate(-.26px,.24px) rotate(-1deg) scale(.994,.982) }
+      78% { transform:translate(.06px,-.06px) rotate(.32deg) }
+    }
+    @keyframes mi_filter_rise {
+      0%,12%,100% { transform:none }
+      32% { transform:translate(-.23px,.24px) scale(1.04,.56) }
+      54% { transform:translate(.19px,-1.42px) scale(.91,1.27) }
+      72% { transform:translateY(.14px) scale(1.045,.87) }
+      86% { transform:translateY(-.19px) scale(.985,1.045) }
+    }
+    .mi_filter .mi_filter_back, .mi_filter .mi_filter_back > g {
+      transform-origin:10px 14px;
+      --mi_filter_motion:mi_filter_stack;
+    }
+    .mi_filter .mi_filter_front, .mi_filter .mi_filter_front > g {
+      transform-origin:14px 10px;
+      --mi_filter_motion:mi_filter_photo;
+    }
+    .mi_filter .mi_filter_range, .mi_filter .mi_filter_range > g {
+      transform-origin:14px 14.4px;
+      --mi_filter_motion:mi_filter_rise;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_filter .mi_filter_play, svg.mi_filter:hover .mi_filter_play > g {
+        animation:var(--mi_filter_motion) .8s cubic-bezier(.35,0,.26,1);
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_filter_play mi_filter_back">
+    <g>
+      <path d="M2.75 6.75V19.2Q2.75 21.25 4.8 21.25H17.25" fill="none" stroke="#08A875" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_filter_play mi_filter_front">
+    <g>
+      <path fill="#22CA91" fill-rule="evenodd" d="M8.1 1.7H19.9A2.4 2.4 0 0 1 22.3 4.1V15.9A2.4 2.4 0 0 1 19.9 18.3H8.1A2.4 2.4 0 0 1 5.7 15.9V4.1A2.4 2.4 0 0 1 8.1 1.7ZM8.8 3.8H19.2Q20.2 3.8 20.2 4.8V15.2Q20.2 16.2 19.2 16.2H8.8Q7.8 16.2 7.8 15.2V4.8Q7.8 3.8 8.8 3.8Z"/>
+      <g class="mi_filter_play mi_filter_range">
+        <g>
+          <path fill="#08A875" d="M9.85 14.4C9.16 14.4 8.83 13.64 9.26 13.12L10.95 11.04Q11.61 10.23 12.3 11.01L13.38 12.22Q13.56 12.43 13.74 12.2L15.35 10.01C15.81 9.39 16.41 9.39 16.86 10.02L18.74 12.92C19.2 13.62 18.8 14.4 17.98 14.4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
