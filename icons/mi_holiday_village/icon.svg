@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_holiday_village">
+  <style>
+    @keyframes mi_holiday_village_land {
+      0%, 78%, 100% { transform: none }
+      11% { transform: scale(1.07,.86) }
+      25% { transform: translateY(-2.4px) scale(.96,1.035) }
+      34% { transform: translateY(-.5px) scale(.94,1.07) }
+      42% { transform: scale(1.095,.82) }
+      55% { transform: scale(.965,1.075) }
+      67% { transform: scale(1.02,.97) }
+    }
+    @keyframes mi_holiday_village_light {
+      0%, 36% { transform: scale(.6); opacity: .4 }
+      53% { transform: scale(1.32); opacity: 1 }
+      65% { transform: scale(.87) }
+      78% { transform: scale(1.06) }
+      90%, 100% { transform: none; opacity: 1 }
+    }
+    @keyframes mi_holiday_village_near {
+      0%, 34% { stroke-dashoffset: 20; opacity: 0 }
+      39% { opacity: 1 }
+      60% { stroke-dashoffset: 0; transform: scaleY(1.065) }
+      70% { transform: scaleY(.96) }
+      81%, 100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_holiday_village_far {
+      0%, 49% { stroke-dashoffset: 20; opacity: 0 }
+      54% { opacity: 1 }
+      76% { stroke-dashoffset: 0; transform: scaleY(1.065) }
+      88% { transform: scaleY(.96) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    .mi_holiday_village_house { --motion: mi_holiday_village_land; --pivot: 7.85px 20.2px }
+    .mi_holiday_village_window { --motion: mi_holiday_village_light; --pivot: 7.85px 11.45px }
+    .mi_holiday_village_first { --motion: mi_holiday_village_near; --pivot: 17.1px 20.2px }
+    .mi_holiday_village_last { --motion: mi_holiday_village_far; --pivot: 21.22px 20.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_holiday_village_part, svg.mi_holiday_village:hover .mi_holiday_village_part > g {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_holiday_village:hover .mi_holiday_village_part { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#0875EB" stroke-width="2.14" stroke-linecap="round" stroke-dasharray="18 24">
+    <g class="mi_holiday_village_part mi_holiday_village_first">
+      <g><path d="M17.1 19.13V9.84Q17.1 8.87 16.41 8.18L13.13 4.9"/></g>
+    </g>
+    <g class="mi_holiday_village_part mi_holiday_village_last">
+      <g><path d="M21.22 19.13V8.2Q21.22 7.23 20.53 6.54L18.89 4.9"/></g>
+    </g>
+  </g>
+  <g class="mi_holiday_village_part mi_holiday_village_house">
+    <g>
+      <path fill="#339CFF" d="M1.65 17.82V10.99Q1.65 9.76 2.52 8.89L6.47 4.94Q7.85 3.56 9.23 4.94L13.18 8.89Q14.05 9.76 14.05 10.99V17.82Q14.05 20.2 11.67 20.2H4.03Q1.65 20.2 1.65 17.82Z"/>
+      <path fill="#fff" d="M6.3 20.2V17.25a1.55 1.55 0 0 1 3.1 0v2.95Z"/>
+      <g class="mi_holiday_village_part mi_holiday_village_window">
+        <g><circle fill="#fff" cx="7.85" cy="11.45" r="1.2"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
