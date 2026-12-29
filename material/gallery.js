@@ -1509,5 +1509,6 @@ const gallery = {
   "mi_remove_shopping_cart": [7, "remove_shopping_cart"],
   "mi_local_grocery_store": [7, "local_grocery_store"],
   "mi_shopping_basket": [7, "shopping_basket"],
-  "mi_shopping_cart_checkout": [7, "shopping_cart_checkout"]
+  "mi_shopping_cart_checkout": [7, "shopping_cart_checkout"],
+  "mi_shop": [7, "shop"]
 }

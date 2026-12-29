@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_shop" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_shop_handle { --mi_shop_motion: mi_shop_pull; transform-origin: 12px 7.2px }
+    .mi_shop_bag { --mi_shop_motion: mi_shop_lift; transform-origin: 12px 21.8px }
+    .mi_shop_play { --mi_shop_motion: mi_shop_spring; transform-origin: 12.2px 14.5px }
+    .mi_shop_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_shop_part, svg.mi_shop:hover .mi_shop_part > g {
+        animation: var(--mi_shop_motion) .8s cubic-bezier(.36,0,.26,1) both;
+      }
+      svg.mi_shop:hover .mi_shop_part { transform: none !important }
+    }
+    @keyframes mi_shop_pull {
+      0%, 100% { transform: none }
+      10% { transform: scale(1.06,.8) }
+      25% { transform: scale(.93,1.32) }
+      42% { transform: scale(.99,1.26) }
+      61% { transform: scale(1.08,.67) }
+      73% { transform: scale(.97,1.12) }
+      86% { transform: scale(1.01,.96) }
+    }
+    @keyframes mi_shop_lift {
+      0%, 4%, 100% { transform: none }
+      14% { transform: scale(1.05,.92) }
+      28% { transform: translateY(-.6px) scale(.97,1.05) }
+      40% { transform: translateY(-2.3px) scale(1.02,.97); animation-timing-function: ease-in }
+      55% { transform: scale(.98,1.035) }
+      63% { transform: scale(1.065,.88) }
+      75% { transform: translateY(-.42px) scale(.99,1.025) }
+      87% { transform: scale(1.015,.98) }
+    }
+    @keyframes mi_shop_spring {
+      0%, 11%, 100% { transform: none }
+      22% { transform: translateY(.75px) scale(1.04,.91) }
+      33% { transform: translateY(-.35px) scale(.88,1.07) }
+      46% { transform: translate(.4px,-2.55px) scale(1.1); animation-timing-function: ease-in }
+      60% { transform: translateY(-.24px) scale(.95,1.06) }
+      68% { transform: translateY(1.13px) scale(1.12,.83) }
+      81% { transform: translateY(-.42px) scale(.97,1.06) }
+      92% { transform: translateY(.12px) scale(1.02,.98) }
+    }
+  </style>
+  <g class="mi_shop_part mi_shop_handle">
+    <g>
+      <path fill="#007D68" d="M6.8 11V5.6C6.8 3.6 8.1 2.35 10.1 2.35H13.9C15.9 2.35 17.2 3.6 17.2 5.6V11H15V5.65Q15 4.5 13.85 4.5H10.15Q9 4.5 9 5.65V11Z"/>
+    </g>
+  </g>
+  <g class="mi_shop_part mi_shop_bag">
+    <g>
+      <rect x="1.75" y="7.2" width="20.5" height="14.6" rx="3.1" fill="#22CA91"/>
+    </g>
+  </g>
+  <g class="mi_shop_part mi_shop_play">
+    <g>
+      <path fill="#FFF" d="M9 11.42C9 10.55 9.86 10.05 10.62 10.49L15.94 13.56C16.67 13.98 16.67 15.02 15.94 15.44L10.62 18.51C9.86 18.95 9 18.45 9 17.58Z"/>
+    </g>
+  </g>
+</svg>
