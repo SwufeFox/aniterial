@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_smoking_rooms" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    .mi_smoking_rooms_inner {
+      transform-origin:18.7px 14.3px;
+      --low:path("M18.7 14.3 V13.95 C18.7 12.55 17.3 11.6 15.95 11.6 H14.6 C13.05 11.6 11.9 10.5 11.9 9.1 C11.9 7.85 12.75 6.8 14 6.6");
+      --crest:path("M18.7 14.3 V13.25 C18.7 11.15 16.9 10.1 15.1 10.1 H13.45 C11.5 10.1 10.1 8.95 10.1 7.1 C10.1 5.6 11.3 4.5 12.7 4.4");
+      --wake:path("M18.7 14.3 V13.6 C18.7 11.95 17.55 10.8 15.8 10.8 H14.65 C12.9 10.8 11.2 9.7 11.2 8.1 C11.2 6.7 12.15 5.55 13.1 5.25");
+    }
+    .mi_smoking_rooms_outer {
+      transform-origin:21.55px 14.3px;
+      --low:path("M21.55 14.3 V13.4 C21.55 11.2 19.85 9.25 17.65 8.95 C18.95 8.5 19.6 7.6 19.6 6.45 C19.6 5.2 18.7 3.95 17.45 3.6");
+      --crest:path("M21.55 14.3 V12.3 C21.55 9.5 19.25 7.8 16.5 7.25 C18 6.7 18.55 5.75 18.55 4.45 C18.55 3 17.45 2.1 16.05 1.95");
+      --wake:path("M21.55 14.3 V12.9 C21.55 10.45 19.85 8.6 17.3 8.05 C18.45 7.55 19 6.55 19 5.3 C19 3.8 17.85 2.7 16.55 2.55");
+    }
+    @keyframes mi_smoking_rooms_rise {
+      17% {d:var(--low);transform:scaleY(.96)}
+      54% {d:var(--crest);transform:skewX(3deg) scaleY(1.015)}
+      80% {d:var(--wake);transform:skewX(-1.5deg)}
+    }
+    @keyframes mi_smoking_rooms_drift {
+      17% {d:var(--low);transform:scaleY(.96)}
+      54% {d:var(--crest);transform:skewX(3deg) scaleY(1.015)}
+      80% {d:var(--wake);transform:skewX(-1.5deg)}
+    }
+    .mi_smoking_rooms_body {
+      transform-origin:16.8px 18.2px;
+      --press:scale(.945,1.12);
+      --lift:scale(1.025,.92);
+    }
+    .mi_smoking_rooms_first, .mi_smoking_rooms_last {
+      transform-origin:18.7px 18.2px;
+      --press:translateY(.42px) scale(1.12,.74);
+      --lift:translateY(-.21px) scale(.96,1.12);
+    }
+    .mi_smoking_rooms_last {transform-origin:21.55px 18.2px}
+    @keyframes mi_smoking_rooms_tap {
+      16% {transform:var(--press)}
+      37% {transform:var(--lift)}
+      58% {transform:scale(.98,1.035)}
+      78% {transform:none}
+    }
+    @keyframes mi_smoking_rooms_bounce {
+      16% {transform:var(--press)}
+      37% {transform:var(--lift)}
+      58% {transform:scale(.98,1.035)}
+      78% {transform:none}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_smoking_rooms .mi_smoking_rooms_inner {animation:mi_smoking_rooms_rise 800ms ease-in-out}
+      svg.mi_smoking_rooms .mi_smoking_rooms_outer {animation:mi_smoking_rooms_rise 705ms ease-in-out 95ms}
+      svg.mi_smoking_rooms:hover .mi_smoking_rooms_smoke path {animation-name:mi_smoking_rooms_drift}
+      svg.mi_smoking_rooms .mi_smoking_rooms_body {animation:mi_smoking_rooms_tap 800ms ease-in-out}
+      svg.mi_smoking_rooms .mi_smoking_rooms_first {animation:mi_smoking_rooms_tap 750ms ease-in-out 50ms}
+      svg.mi_smoking_rooms .mi_smoking_rooms_last {animation:mi_smoking_rooms_tap 695ms ease-in-out 105ms}
+      svg.mi_smoking_rooms:hover .mi_smoking_rooms_bar rect {animation-name:mi_smoking_rooms_bounce}
+    }
+  </style>
+  <g class="mi_smoking_rooms_smoke" fill="none" stroke="#FFC544" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <path class="mi_smoking_rooms_inner" d="M18.7 14.3 V13.6 C18.7 11.95 17.4 10.8 15.7 10.8 H14.4 C12.65 10.8 11.3 9.55 11.3 8 C11.3 6.7 12.15 5.55 13.4 5.3"/>
+    <path class="mi_smoking_rooms_outer" d="M21.55 14.3 V12.9 C21.55 10.35 19.7 8.4 17 8 C18.3 7.55 19.05 6.55 19.05 5.4 C19.05 4.05 18.2 2.95 16.85 2.65"/>
+  </g>
+  <g class="mi_smoking_rooms_bar" fill="#F48B20">
+    <rect class="mi_smoking_rooms_body" x="1.5" y="16.4" width="15.3" height="3.6" rx="1.8" fill="#FFC544"/>
+    <rect class="mi_smoking_rooms_first" x="17.75" y="16.4" width="1.9" height="3.6" rx=".46"/>
+    <rect class="mi_smoking_rooms_last" x="20.6" y="16.4" width="1.9" height="3.6" rx=".46"/>
+  </g>
+</svg>
