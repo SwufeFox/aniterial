@@ -1920,5 +1920,6 @@ const gallery = {
   "mi_calculate": [2, "calculate"],
   "mi_percent": [2, "percent"],
   "mi_create": [2, "create"],
-  "mi_mode": [2, "mode"]
+  "mi_mode": [2, "mode"],
+  "mi_design_services": [2, "design_services"]
 }
