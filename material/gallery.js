@@ -1646,5 +1646,6 @@ const gallery = {
   "mi_lightbulb_circle": [7, "lightbulb_circle"],
   "mi_lightbulb_outline": [7, "lightbulb_outline"],
   "mi_nightlight": [7, "nightlight"],
-  "mi_nightlight_round": [7, "nightlight_round"]
+  "mi_nightlight_round": [7, "nightlight_round"],
+  "mi_bedtime": [7, "bedtime"]
 }
