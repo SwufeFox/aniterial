@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_directions_subway">
+  <style>
+    @keyframes mi_directions_subway_arrive {
+      0% { transform: translateY(-.85px) scale(.66) }
+      27%, 100% { transform: none }
+    }
+    @keyframes mi_directions_subway_brake {
+      0%, 16% { transform: none }
+      28% { transform: translateY(.5px) scale(1.075,.875) }
+      40% { transform: scale(.975,1.045) }
+      49% { transform: scale(1.014,.98) }
+      57%, 100% { transform: none }
+    }
+    @keyframes mi_directions_subway_track {
+      0%, 14% { transform: scaleX(.75) }
+      32% { transform: scale(1.11,1.18) }
+      45% { transform: scale(.97,.93) }
+      54%, 100% { transform: none }
+    }
+    @keyframes mi_directions_subway_open {
+      0%, 44% { transform: none }
+      61% { transform: translateX(var(--mi_directions_subway_out)) scaleX(.63) }
+      71% { transform: translateX(var(--mi_directions_subway_out)) scaleX(.68) }
+      87% { transform: translateX(var(--mi_directions_subway_in)) scaleX(1.06) }
+      94% { transform: scaleX(.97) }
+      100% { transform: none }
+    }
+    @keyframes mi_directions_subway_lights {
+      0%, 18% { transform: scale(.76) }
+      34% { transform: scale(1.23) }
+      44% { transform: scale(.93) }
+      54%, 100% { transform: none }
+    }
+    .mi_directions_subway_left {
+      --mi_directions_subway_out: -1.6px;
+      --mi_directions_subway_in: .24px;
+      --mi_directions_subway_origin: 8.5px 8.5px;
+    }
+    .mi_directions_subway_right {
+      --mi_directions_subway_out: 1.6px;
+      --mi_directions_subway_in: -.24px;
+      --mi_directions_subway_origin: 15.5px 8.5px;
+    }
+    .mi_directions_subway_ride { --mi_directions_subway_fx: mi_directions_subway_arrive; --mi_directions_subway_origin: 12px 12px }
+    .mi_directions_subway_car { --mi_directions_subway_fx: mi_directions_subway_brake; --mi_directions_subway_origin: 12px 20px }
+    .mi_directions_subway_base { --mi_directions_subway_fx: mi_directions_subway_track; --mi_directions_subway_origin: 12px 20px }
+    .mi_directions_subway_pane { --mi_directions_subway_fx: mi_directions_subway_open }
+    .mi_directions_subway_lamp { --mi_directions_subway_fx: mi_directions_subway_lights }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_directions_subway_play, svg.mi_directions_subway:hover .mi_directions_subway_replay {
+        transform-origin: var(--mi_directions_subway_origin);
+        animation: var(--mi_directions_subway_fx) .8s cubic-bezier(.32,0,.26,1) both;
+      }
+      svg.mi_directions_subway:hover .mi_directions_subway_play { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_directions_subway_play mi_directions_subway_ride">
+    <g class="mi_directions_subway_replay">
+      <g class="mi_directions_subway_play mi_directions_subway_base">
+        <g class="mi_directions_subway_replay">
+          <path fill="#007D68" d="M7.6 18.7H16.4L18.48 21.24C18.85 21.7 18.54 22.35 17.95 22.35H6.05C5.46 22.35 5.15 21.7 5.52 21.24Z"/>
+        </g>
+      </g>
+      <g class="mi_directions_subway_play mi_directions_subway_car" fill="#FFF">
+        <g class="mi_directions_subway_replay">
+          <path fill="#22CA91" d="M12 1.65C17.55 1.65 20 3.2 20 6.6V16.35C20 18.46 18.36 20.05 16.25 20.05H7.75C5.64 20.05 4 18.46 4 16.35V6.6C4 3.2 6.45 1.65 12 1.65Z"/>
+          <g class="mi_directions_subway_play mi_directions_subway_pane mi_directions_subway_left">
+            <g class="mi_directions_subway_replay">
+              <rect x="5.9" y="5.9" width="5.2" height="5.2" rx="1.2"/>
+            </g>
+          </g>
+          <g class="mi_directions_subway_play mi_directions_subway_pane mi_directions_subway_right">
+            <g class="mi_directions_subway_replay">
+              <rect x="12.9" y="5.9" width="5.2" height="5.2" rx="1.2"/>
+            </g>
+          </g>
+          <g class="mi_directions_subway_play mi_directions_subway_lamp" style="--mi_directions_subway_origin:7.6px 15.5px">
+            <g class="mi_directions_subway_replay">
+              <circle cx="7.6" cy="15.5" r="1.5"/>
+            </g>
+          </g>
+          <g class="mi_directions_subway_play mi_directions_subway_lamp" style="--mi_directions_subway_origin:16.4px 15.5px">
+            <g class="mi_directions_subway_replay">
+              <circle cx="16.4" cy="15.5" r="1.5"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
