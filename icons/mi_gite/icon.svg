@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gite" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_gite_house { --mi_gite_action: mi_gite_land; transform-origin: 12px 19.8px }
+    .mi_gite_stack { --mi_gite_action: mi_gite_pop; transform-origin: 7.85px 6.5px }
+    .mi_gite_window { --mi_gite_action: mi_gite_open; transform-origin: 8.65px 17.7px }
+    .mi_gite_end { --mi_gite_action: mi_gite_unfold; transform-origin: 18.15px 19.8px }
+    .mi_gite_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_gite_play, svg.mi_gite:hover .mi_gite_play > g {
+        animation: var(--mi_gite_action) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.mi_gite:hover .mi_gite_play { animation-duration: 0s }
+    }
+    @keyframes mi_gite_land {
+      0% { transform: translateY(-1.7px) scale(.91,.94); animation-timing-function: ease-in }
+      22% { transform: scale(1.055,.82) }
+      41% { transform: scale(.97,1.07) }
+      57% { transform: scale(1.018,.964) }
+      72% { transform: scale(.996,1.012) }
+      86%,100% { transform: none }
+    }
+    @keyframes mi_gite_unfold {
+      0%,17% { transform: scaleY(.28) }
+      46% { transform: scaleY(1.055) }
+      60% { transform: scaleY(.955) }
+      74% { transform: scaleY(1.015) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_gite_open {
+      0%,23% { transform: scale(.16,.24) }
+      50% { transform: scale(1.04,1.09) }
+      65% { transform: scale(.98,.96) }
+      79%,100% { transform: none }
+    }
+    @keyframes mi_gite_pop {
+      0%,45% { transform: scale(1,.08) }
+      66% { transform: scale(.88,1.5) }
+      78% { transform: scale(1.12,.78) }
+      90% { transform: scale(.97,1.09) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_gite_play mi_gite_house" fill="#339CFF">
+    <g>
+      <g class="mi_gite_play mi_gite_stack">
+        <g>
+          <rect x="6.7" y="4.2" width="2.3" height="4.8" rx="1.15"/>
+        </g>
+      </g>
+      <path d="M1.6 11.52Q1.6 10.32 2.45 9.47L4.84 7.08Q5.72 6.2 6.98 6.2H17.22Q18.51 6.2 19.43 7.12L21.93 9.62C22.66 10.35 22.51 11.2 21.77 11.64V17.38Q21.77 19.8 19.31 19.8H4.15Q1.6 19.8 1.6 17.25Z"/>
+      <g class="mi_gite_play mi_gite_window">
+        <g>
+          <rect x="3.7" y="12.47" width="9.9" height="5.23" rx=".85" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="mi_gite_play mi_gite_end">
+        <g>
+          <path fill="#0875EB" d="M14.2 19.8V11.72Q14.2 10.77 14.89 10.08L17.21 7.76Q18.15 6.82 19.09 7.76L21.41 10.08Q22.1 10.77 22.1 11.72V17.25Q22.1 19.8 19.55 19.8Z"/>
+          <path fill="#FFF" d="M16.08 16.98V11.79Q16.08 11.41 16.36 11.13L17.73 9.76Q18.15 9.34 18.57 9.76L19.94 11.13Q20.22 11.41 20.22 11.79V16.98Q20.22 17.7 19.5 17.7H16.8Q16.08 17.7 16.08 16.98Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
