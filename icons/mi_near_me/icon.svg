@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_near_me" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_near_me_seek {
+      0%, 100% { transform: translate(0,0) rotate(-45deg) scale(1) rotate(45deg) }
+      15% { transform: translate(0,0) rotate(-63deg) scale(.88) rotate(45deg) }
+      31% { transform: translate(0,0) rotate(-30deg) scale(.9) rotate(45deg) }
+      45% { transform: translate(-1.7px,1.7px) rotate(-45deg) scale(.71,1) rotate(45deg) }
+      60% { transform: translate(1.55px,-1.55px) rotate(-45deg) scale(.95,.8) rotate(45deg) }
+      74% { transform: translate(-.45px,.45px) rotate(-45deg) scale(.98,1.06) rotate(45deg) }
+      87% { transform: translate(.22px,-.22px) rotate(-45deg) scale(1.025,.97) rotate(45deg) }
+    }
+    @keyframes mi_near_me_fold {
+      0%, 5%, 100% { transform: rotate(0deg) }
+      20% { transform: rotate(6deg) }
+      36% { transform: rotate(-7deg) }
+      51% { transform: rotate(4deg) }
+      65% { transform: rotate(-8deg) }
+      79% { transform: rotate(3deg) }
+      91% { transform: rotate(-1deg) }
+    }
+    .mi_near_me_body, .mi_near_me_aim { transform-origin: 12px 12px }
+    .mi_near_me_fin, .mi_near_me_flex { transform-origin: 21.9px 4.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_near_me_body, svg.mi_near_me:hover .mi_near_me_aim {
+        animation: mi_near_me_seek .8s cubic-bezier(.3,0,.3,1)
+      }
+      .mi_near_me_fin, svg.mi_near_me:hover .mi_near_me_flex {
+        animation: mi_near_me_fold .8s ease-in-out
+      }
+      svg.mi_near_me:hover .mi_near_me_body, svg.mi_near_me:hover .mi_near_me_fin {
+        transform: none !important
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_near_me_outline">
+      <path d="M2.88 9.65 19.93 1.96C21.31 1.34 22.66 2.69 22.04 4.07L14.35 21.12C13.66 22.68 11.4 22.53 10.9 20.89L9.35 15.94Q9.04 14.96 8.06 14.65L3.11 13.1C1.47 12.6 1.32 10.34 2.88 9.65Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_near_me_body">
+    <g class="mi_near_me_aim">
+      <g clip-path="url(#mi_near_me_outline)">
+        <path fill="#339CFF" d="M0 0H24V24H0Z"/>
+        <g class="mi_near_me_fin">
+          <g class="mi_near_me_flex">
+            <path fill="#0875EB" d="M25 1 14 13.26C11.33 16.26 10.31 18.65 10.94 21.2L12 27H28V1Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

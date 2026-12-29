@@ -1389,5 +1389,6 @@ const gallery = {
   "mi_maps_home_work": [7, "maps_home_work"],
   "mi_satellite": [7, "satellite"],
   "mi_maps_ugc": [7, "maps_ugc"],
-  "mi_navigation": [7, "navigation"]
+  "mi_navigation": [7, "navigation"],
+  "mi_near_me": [7, "near_me"]
 }
