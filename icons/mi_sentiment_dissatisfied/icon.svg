@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sentiment_dissatisfied" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Dissatisfied">
+  <style>
+    @keyframes mi_sentiment_dissatisfied_sigh {
+      0%, 100% { transform: none }
+      15% { transform: translateY(-.23px) scale(.984,1.023) }
+      42% { transform: translateY(.67px) scale(1.043,.934) }
+      66% { transform: translateY(-.14px) scale(.974,1.031) }
+      83% { transform: translateY(.11px) scale(1.012,.986) }
+    }
+    @keyframes mi_sentiment_dissatisfied_frown {
+      0%, 100% { transform: none }
+      14% { transform: translateY(-.2px) scale(1.055,.7) }
+      39% { transform: translateY(.37px) scale(.84,1.31) }
+      54% { transform: translateY(.43px) scale(.89,1.19) }
+      73% { transform: translateY(-.12px) scale(1.045,.9) }
+      88% { transform: translateY(.05px) scale(.984,1.045) }
+    }
+    @keyframes mi_sentiment_dissatisfied_blink {
+      0%, 100% { transform: none }
+      30% { transform: translateY(.22px) scaleY(.96) }
+      44%, 50% { transform: translateY(.85px) scaleY(.21) }
+      64% { transform: translateY(.36px) scaleY(1.13) }
+      79% { transform: translateY(-.06px) scaleY(.96) }
+    }
+    .mi_sentiment_dissatisfied .face { transform-origin: 12px 12px; --motion: mi_sentiment_dissatisfied_sigh }
+    .mi_sentiment_dissatisfied .eyes { transform-origin: 12px 9.6px; --motion: mi_sentiment_dissatisfied_blink }
+    .mi_sentiment_dissatisfied .mouth { transform-origin: 12px 14.35px; --motion: mi_sentiment_dissatisfied_frown }
+    .mi_sentiment_dissatisfied .replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sentiment_dissatisfied .part, svg.mi_sentiment_dissatisfied:hover .replay {
+        animation: var(--motion) .8s ease-in-out;
+      }
+      svg.mi_sentiment_dissatisfied:hover .part { animation-duration: 0s }
+    }
+  </style>
+  <g class="part face">
+    <g class="replay">
+      <circle cx="12" cy="12" r="9.2" fill="#FBF9FF" stroke="#977AFF" stroke-width="2.2"/>
+      <g class="part eyes" fill="#302058">
+        <g class="replay">
+          <circle cx="8.5" cy="9.6" r="1.5"/>
+          <circle cx="15.5" cy="9.6" r="1.5"/>
+        </g>
+      </g>
+      <g class="part mouth">
+        <path class="replay" d="M7.95 16.6 C9.7 13.6 14.3 13.6 16.05 16.6" fill="none" stroke="#302058" stroke-width="1.65" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
