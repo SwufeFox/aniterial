@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_videogame_asset" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_videogame_asset_case {
+      0%,100% { transform:none }
+      13% { transform:translateY(.48px) rotate(-5deg) scale(1.025,.92) }
+      25% { transform:translateY(-.48px) rotate(1deg) scale(.98,1.06) }
+      35% { transform:translateY(.36px) rotate(3deg) scale(1.02,.95) }
+      44% { transform:translateY(-.26px) rotate(-1.5deg) }
+      55% { transform:translateY(.72px) rotate(5deg) scale(1.03,.88) }
+      70% { transform:translateY(-1.72px) rotate(-3deg) scale(.96,1.12) }
+      83% { transform:translateY(.47px) rotate(1.4deg) scale(1.04,.91) }
+      93% { transform:translateY(-.22px) scale(.99,1.035) }
+    }
+    @keyframes mi_videogame_asset_pad {
+      0%,38%,100% { transform:none }
+      12% { transform:translate(-.5px,.62px) rotate(-8deg) scale(.75,.68) }
+      23% { transform:translate(.14px,-.25px) rotate(4deg) scale(1.13) }
+      31% { transform:scale(.95) }
+      69% { transform:translateY(.24px) }
+      81% { transform:translateY(-.32px) }
+      90% { transform:translateY(.1px) }
+    }
+    @keyframes mi_videogame_asset_low {
+      0%,23%,59%,100% { transform:none }
+      34% { transform:translateY(.65px) scale(.7,.53) }
+      44% { transform:translateY(-.32px) scale(1.22) }
+      52% { transform:scale(.92) }
+      75% { transform:translateY(-.35px) }
+      86% { transform:translateY(.25px) scale(1.06,.9) }
+    }
+    @keyframes mi_videogame_asset_high {
+      0%,43%,100% { transform:none }
+      54% { transform:translateY(.7px) scale(.69,.52) }
+      66% { transform:translateY(-.36px) scale(1.24) }
+      78% { transform:translateY(.14px) scale(.94) }
+      89% { transform:translateY(-.16px) scale(1.08) }
+    }
+    svg.mi_videogame_asset .shell { --move:mi_videogame_asset_case; transform-origin:12px 12px }
+    svg.mi_videogame_asset .pad { --move:mi_videogame_asset_pad; transform-origin:7.1px 11.5px }
+    svg.mi_videogame_asset .low { --move:mi_videogame_asset_low; transform-origin:14.75px 12.85px }
+    svg.mi_videogame_asset .high { --move:mi_videogame_asset_high; transform-origin:18.45px 10.15px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_videogame_asset .play, svg.mi_videogame_asset:hover .replay {
+        animation:var(--move) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.mi_videogame_asset:hover .play { animation-duration:0s }
+    }
+  </style>
+  <g class="shell play">
+    <g class="shell replay" fill="#fff">
+      <rect x="1.5" y="7.25" width="21" height="10.55" rx="3.1" fill="#009E60"/>
+      <rect x="1.5" y="6.2" width="21" height="10.55" rx="3.1" fill="#22CA91"/>
+      <g class="pad play">
+        <g class="pad replay">
+          <path d="M6 9.2Q6 8.3 6.9 8.3H7.3Q8.2 8.3 8.2 9.2V10.4H9.4Q10.3 10.4 10.3 11.3V11.7Q10.3 12.6 9.4 12.6H8.2V13.8Q8.2 14.7 7.3 14.7H6.9Q6 14.7 6 13.8V12.6H4.8Q3.9 12.6 3.9 11.7V11.3Q3.9 10.4 4.8 10.4H6Z"/>
+        </g>
+      </g>
+      <g class="low play">
+        <g class="low replay"><circle cx="14.75" cy="12.85" r="1.55"/></g>
+      </g>
+      <g class="high play">
+        <g class="high replay"><circle cx="18.45" cy="10.15" r="1.55"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

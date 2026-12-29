@@ -662,5 +662,6 @@ const gallery = {
   "mi_mouse": [4, "mouse"],
   "mi_touch_app": [4, "touch_app"],
   "mi_gamepad": [4, "gamepad"],
-  "mi_games": [4, "games"]
+  "mi_games": [4, "games"],
+  "mi_videogame_asset": [4, "videogame_asset"]
 }
