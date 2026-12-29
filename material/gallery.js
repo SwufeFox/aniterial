@@ -582,5 +582,6 @@ const gallery = {
   "mi_web_stories": [5, "web_stories"],
   "mi_browser_not_supported": [5, "browser_not_supported"],
   "mi_browser_updated": [5, "browser_updated"],
-  "mi_open_in_browser": [5, "open_in_browser"]
+  "mi_open_in_browser": [5, "open_in_browser"],
+  "mi_computer": [4, "computer"]
 }
