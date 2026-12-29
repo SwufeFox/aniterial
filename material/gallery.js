@@ -1461,5 +1461,6 @@ const gallery = {
   "mi_toll": [7, "toll"],
   "mi_local_gas_station": [7, "local_gas_station"],
   "mi_ev_station": [7, "ev_station"],
-  "mi_directions_run": [7, "directions_run"]
+  "mi_directions_run": [7, "directions_run"],
+  "mi_directions_walk": [7, "directions_walk"]
 }
