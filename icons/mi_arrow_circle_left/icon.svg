@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_arrow_circle_left" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_arrow_circle_left_push {
+      0%, 100% { transform: none }
+      16% { transform: translateX(1.45px) scale(.89,1.08) }
+      33% { transform: translateX(-3.65px) scale(1.19,.9) }
+      42% { transform: translateX(-4.55px) scale(.83,1.13) }
+      62% { transform: translateX(.95px) scale(1.09,.94) }
+      78% { transform: translateX(-.48px) scale(.96,1.03) }
+      91% { transform: translateX(.12px) }
+    }
+    @keyframes mi_arrow_circle_left_spring {
+      0%, 10%, 100% { transform: none }
+      21% { transform: translateX(.42px) scale(.97,1.02) }
+      34% { transform: translateX(-.28px) scale(1.045,.94) }
+      46% { transform: translateX(-1.88px) scale(.88,1.075) }
+      65% { transform: translateX(.36px) scale(1.045,.956) }
+      81% { transform: translateX(-.25px) scale(.978,1.019) }
+      93% { transform: translateX(.05px) scale(1.008,.995) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_arrow_circle_left g {
+        transform-origin: 12px 12px;
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.38,0,.3,1);
+      }
+      svg.mi_arrow_circle_left .disk,
+      svg.mi_arrow_circle_left:hover .disk > g { animation-name: mi_arrow_circle_left_spring }
+      svg.mi_arrow_circle_left .arrow,
+      svg.mi_arrow_circle_left:hover .arrow > g { animation-name: mi_arrow_circle_left_push }
+      svg.mi_arrow_circle_left:hover > g { animation-duration: 0s }
+    }
+  </style>
+  <g class="disk">
+    <g><circle cx="12" cy="12" r="10.5" fill="#339CFF"/></g>
+  </g>
+  <g class="arrow">
+    <g>
+      <path fill="#FFF" d="M7.66 11.31 10.93 8.45C11.41 8.03 12.15 8.37 12.15 9V10.75H15.55A1.25 1.25 0 0 1 15.55 13.25H12.15V15C12.15 15.63 11.41 15.97 10.93 15.55L7.66 12.69C7.24 12.33 7.24 11.67 7.66 11.31Z"/>
+    </g>
+  </g>
+</svg>
