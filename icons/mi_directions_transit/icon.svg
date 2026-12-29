@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_directions_transit" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .mi_directions_transit_train { --mi_directions_transit_motion:mi_directions_transit_arrive; transform-origin:12px 12px }
+    .mi_directions_transit_base { --mi_directions_transit_motion:mi_directions_transit_spring; transform-origin:12px 22.25px }
+    .mi_directions_transit_car { --mi_directions_transit_motion:mi_directions_transit_bank; transform-origin:12px 19px }
+    .mi_directions_transit_left { --mi_directions_transit_motion:mi_directions_transit_beamL; transform-origin:7.5px 15.75px }
+    .mi_directions_transit_right { --mi_directions_transit_motion:mi_directions_transit_beamR; transform-origin:16.5px 15.75px }
+    .mi_directions_transit_start > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_directions_transit_start, svg.mi_directions_transit:hover .mi_directions_transit_start > g {
+        animation:var(--mi_directions_transit_motion) .8s ease-in-out
+      }
+      svg.mi_directions_transit:hover .mi_directions_transit_start { transform:none!important; opacity:1!important }
+    }
+    @keyframes mi_directions_transit_arrive {
+      0% { transform:translate(-2.25px,-1.65px) scale(.53); animation-timing-function:cubic-bezier(.34,.03,.65,.73) }
+      24% { transform:translate(.8px,-.9px) scale(.75); animation-timing-function:cubic-bezier(.35,.21,.58,1) }
+      49% { transform:translate(-.12px,.18px) scale(1.035) }
+      68%,100% { transform:none }
+    }
+    @keyframes mi_directions_transit_bank {
+      0% { transform:rotate(-6deg) }
+      23% { transform:rotate(4.5deg) }
+      41% { transform:rotate(-2.5deg) }
+      53% { transform:translateY(.64px) rotate(-.8deg) scale(1.065,.9) }
+      66% { transform:translateY(-.13px) rotate(.9deg) scale(.982,1.036) }
+      79% { transform:translateY(.17px) rotate(-.35deg) scale(1.016,.977) }
+      90% { transform:scale(.995,1.007) }
+      100% { transform:none }
+    }
+    @keyframes mi_directions_transit_spring {
+      0% { transform:scale(.83,1.12) }
+      42% { transform:scale(.98,1.04) }
+      56% { transform:scale(1.14,.75) }
+      70% { transform:scale(.93,1.17) }
+      83% { transform:scale(1.045,.94) }
+      100% { transform:none }
+    }
+    @keyframes mi_directions_transit_beamL {
+      0%,16% { transform:scale(.55); opacity:.48 }
+      35% { transform:scale(1.36); opacity:1 }
+      49% { transform:scale(.87) }
+      62% { transform:scale(1.08) }
+      77%,100% { transform:none; opacity:1 }
+    }
+    @keyframes mi_directions_transit_beamR {
+      0%,26% { transform:scale(.55); opacity:.48 }
+      45% { transform:scale(1.36); opacity:1 }
+      59% { transform:scale(.87) }
+      72% { transform:scale(1.08) }
+      87%,100% { transform:none; opacity:1 }
+    }
+  </style>
+  <g class="mi_directions_transit_start mi_directions_transit_train">
+    <g>
+      <g class="mi_directions_transit_start mi_directions_transit_base">
+        <g>
+          <path fill="#007D68" d="M8 18.5h8l2.02 2.78c.3.41.01.97-.5.97H6.48c-.51 0-.8-.56-.5-.97Z"/>
+        </g>
+      </g>
+      <g class="mi_directions_transit_start mi_directions_transit_car">
+        <g>
+          <path fill="#22CA91" d="M12 1.75c-4.95 0-8 .93-8 4.35v10.3c0 2.14 1.66 3.6 3.75 3.6h8.5C18.34 20 20 18.54 20 16.4V6.1c0-3.42-3.05-4.35-8-4.35Z"/>
+          <rect x="6" y="5.85" width="5.1" height="5.1" rx="1.1"/>
+          <rect x="12.9" y="5.85" width="5.1" height="5.1" rx="1.1"/>
+          <g class="mi_directions_transit_start mi_directions_transit_left">
+            <g><circle cx="7.5" cy="15.75" r="1.5"/></g>
+          </g>
+          <g class="mi_directions_transit_start mi_directions_transit_right">
+            <g><circle cx="16.5" cy="15.75" r="1.5"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
