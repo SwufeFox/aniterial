@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_g_mobiledata" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_g_mobiledata_draw {
+      0% { stroke-dashoffset: 26; opacity: 0 }
+      5% { opacity: 1 }
+      55%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_g_mobiledata_spring {
+      0% { transform: scale(.89, .92) }
+      42% { transform: scale(1.025, 1.04) }
+      60% { transform: scale(1) }
+      69% { transform: translateX(-.35px) scale(.93, 1.065) }
+      82% { transform: translateX(.12px) scale(1.035, .965) }
+      100% { transform: none }
+    }
+    @keyframes mi_g_mobiledata_slide {
+      0%, 43% { transform: translateX(4.5px) scale(.6, .8); opacity: 0 }
+      53% { opacity: 1 }
+      66% { transform: translateX(-.32px) scale(1.1, .93) }
+      78% { transform: translateX(.24px) scale(.94, 1.05) }
+      89% { transform: translateX(-.08px) scale(1.02, .99) }
+      100% { transform: none; opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_g_mobiledata .glyph, svg.mi_g_mobiledata:hover .glyph > g {
+        transform-origin: 12px 10px;
+        animation: mi_g_mobiledata_spring .8s ease-in-out;
+      }
+      svg.mi_g_mobiledata .outline, svg.mi_g_mobiledata:hover .outline > g {
+        animation: mi_g_mobiledata_draw .8s cubic-bezier(.32,.15,.48,1);
+      }
+      svg.mi_g_mobiledata .arm, svg.mi_g_mobiledata:hover .arm > g {
+        transform-origin: 15.5px 10px;
+        animation: mi_g_mobiledata_slide .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="glyph" fill="none" stroke-width="2.3" stroke-linecap="round">
+    <g>
+      <g class="outline" stroke="#FF602D" stroke-dasharray="26 30">
+        <g>
+          <path d="M15.25 6.15H10.1Q8.5 6.15 8.5 7.75V12.25Q8.5 13.85 10.1 13.85H13.9Q15.5 13.85 15.5 12.25V10.1"/>
+        </g>
+      </g>
+      <g class="arm" stroke="#E4420D">
+        <g>
+          <path d="M15.5 10H12.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
