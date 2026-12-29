@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_signal_wifi_2_bar">
+  <style>
+    .mi_signal_wifi_2_bar .fan { transform-origin: 12px 21px }
+    .mi_signal_wifi_2_bar .level { transform-origin: 12px 22px }
+    .mi_signal_wifi_2_bar .fan.enter,
+    svg.mi_signal_wifi_2_bar:hover .fan.replay {
+      animation: mi_signal_wifi_2_bar_fan .8s cubic-bezier(.35,0,.25,1);
+    }
+    .mi_signal_wifi_2_bar .level.enter,
+    svg.mi_signal_wifi_2_bar:hover .level.replay {
+      animation: mi_signal_wifi_2_bar_level .8s cubic-bezier(.34,0,.2,1);
+    }
+    @keyframes mi_signal_wifi_2_bar_level {
+      0% { transform: scale(.18,.14) }
+      24% { transform: scale(.68,.65) }
+      37% { transform: scale(.59,.54) }
+      60% { transform: scale(1.075,1.11) }
+      74% { transform: scale(.98,.95) }
+      87% { transform: scale(1.01,1.017) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_signal_wifi_2_bar_fan {
+      0%,100% { transform: scale(1) }
+      10% { transform: scale(1.03,.91) }
+      30% { transform: scale(.976,1.04) }
+      45% { transform: scale(1.028,.94) }
+      66% { transform: scale(.967,1.065) }
+      80% { transform: scale(1.018,.982) }
+      92% { transform: scale(.997,1.007) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_signal_wifi_2_bar g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_wifi_2_bar_sector">
+      <path d="M12 3.5C15.7 3.5 19.14 4.6 21.92 6.48C22.58 6.93 22.7 7.8 22.2 8.46L13.11 20.46C12.56 21.18 11.44 21.18 10.89 20.46L1.8 8.46C1.3 7.8 1.42 6.93 2.08 6.48C4.86 4.6 8.3 3.5 12 3.5Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="fan replay">
+    <g class="fan enter">
+      <g clip-path="url(#mi_signal_wifi_2_bar_sector)">
+        <rect width="24" height="24" fill="#FFADC0"/>
+        <g class="level replay">
+          <g class="level enter">
+            <circle cx="12" cy="22" r="12" fill="#FF4769"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

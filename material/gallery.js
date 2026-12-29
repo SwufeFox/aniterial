@@ -790,5 +790,6 @@ const gallery = {
   "mi_signal_wifi_0_bar": [4, "signal_wifi_0_bar"],
   "mi_network_wifi_3_bar": [4, "network_wifi_3_bar"],
   "mi_signal_wifi_1_bar": [4, "signal_wifi_1_bar"],
-  "mi_signal_wifi_1_bar_lock": [4, "signal_wifi_1_bar_lock"]
+  "mi_signal_wifi_1_bar_lock": [4, "signal_wifi_1_bar_lock"],
+  "mi_signal_wifi_2_bar": [4, "signal_wifi_2_bar"]
 }
