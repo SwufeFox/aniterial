@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bluetooth" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#339CFF" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_bluetooth_send {
+      0% { stroke-dashoffset: 92; transform: translate(-1px,-.7px) }
+      25% { stroke-dashoffset: 60; transform: translate(.3px,.25px) }
+      52%,100% { stroke-dashoffset: 0; transform: translate(0,0) }
+    }
+    @keyframes mi_bluetooth_answer {
+      0%,10% { stroke-dashoffset: 92; transform: translate(-1px,.7px) }
+      32% { stroke-dashoffset: 60; transform: translate(.3px,-.25px) }
+      61%,100% { stroke-dashoffset: 0; transform: translate(0,0) }
+    }
+    @keyframes mi_bluetooth_link {
+      0%,23% { transform: scale(1.18,.12); opacity: 0 }
+      31% { opacity: 1 }
+      55% { transform: scale(.91,1.005) }
+      68% { transform: scale(1.06,.93) }
+      84% { transform: scale(.98,1.005) }
+      100% { transform: scale(1); opacity: 1 }
+    }
+    @keyframes mi_bluetooth_pair {
+      0%,25% { transform: scale(1) }
+      38% { transform: scale(1.14,.83) }
+      58% { transform: scale(.93,1.046) }
+      73% { transform: scale(1.055,.963) }
+      88% { transform: scale(.986,1.012) }
+      100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_bluetooth g { transform-origin: 12px 12px; animation-duration: .8s; animation-timing-function: ease-in-out }
+      svg.mi_bluetooth .pair, svg.mi_bluetooth:hover .re-pair { animation-name: mi_bluetooth_pair }
+      svg.mi_bluetooth .send, svg.mi_bluetooth:hover .re-send { animation-name: mi_bluetooth_send; animation-timing-function: linear }
+      svg.mi_bluetooth .answer, svg.mi_bluetooth:hover .re-answer { animation-name: mi_bluetooth_answer; animation-timing-function: linear }
+      svg.mi_bluetooth .link, svg.mi_bluetooth:hover .re-link { animation-name: mi_bluetooth_link }
+    }
+  </style>
+  <g class="pair">
+    <g class="re-pair">
+      <g class="send" stroke="#2386EF" stroke-dasharray="105 105">
+        <g class="re-send"><path pathLength="100" d="M6.35 7.5 17.65 16.5 12 21"/></g>
+      </g>
+      <g class="link">
+        <g class="re-link"><path d="M12 3V21"/></g>
+      </g>
+      <g class="answer" stroke-dasharray="105 105">
+        <g class="re-answer"><path pathLength="100" d="M6.35 16.5 17.65 7.5 12 3"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
