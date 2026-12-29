@@ -1548,5 +1548,6 @@ const gallery = {
   "mi_coffee_maker": [7, "coffee_maker"],
   "mi_outdoor_grill": [7, "outdoor_grill"],
   "mi_kitchen": [7, "kitchen"],
-  "mi_soup_kitchen": [7, "soup_kitchen"]
+  "mi_soup_kitchen": [7, "soup_kitchen"],
+  "mi_bakery_dining": [7, "bakery_dining"]
 }
