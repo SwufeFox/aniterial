@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_format_paint" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_format_paint_press { transform-origin: 10.75px 22.4px }
+    .mi_format_paint_drum { transform-origin: 10.5px 5.25px }
+    .mi_format_paint_glint { transform-origin: 7.7px 3.95px }
+    .mi_format_paint_grip { transform-origin: 10.75px 14.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_format_paint_press > .mi_format_paint_press,
+      svg.mi_format_paint:hover > .mi_format_paint_press {
+        animation: mi_format_paint_roll .8s ease-in-out
+      }
+      .mi_format_paint_drum > .mi_format_paint_drum,
+      svg.mi_format_paint:hover .mi_format_paint_press > .mi_format_paint_drum {
+        animation: mi_format_paint_squash .8s ease-in-out
+      }
+      .mi_format_paint_glint > .mi_format_paint_glint,
+      svg.mi_format_paint:hover .mi_format_paint_stripe > .mi_format_paint_glint {
+        animation: mi_format_paint_turn .8s ease-in-out
+      }
+      .mi_format_paint_grip > .mi_format_paint_grip,
+      svg.mi_format_paint:hover .mi_format_paint_press > .mi_format_paint_grip {
+        animation: mi_format_paint_flex .8s ease-in-out
+      }
+    }
+    @keyframes mi_format_paint_roll {
+      0%,100% { transform: scaleY(1) }
+      13% { transform: scaleY(1.03) }
+      42% { transform: scaleY(.84) }
+      69% { transform: scaleY(1.032) }
+      84% { transform: scaleY(.977) }
+    }
+    @keyframes mi_format_paint_squash {
+      0%,100% { transform: scale(1) }
+      15% { transform: scale(1.02,.95) }
+      33% { transform: scale(.98,1.14) }
+      46% { transform: scale(1.055,.94) }
+      67% { transform: scale(.985,1.02) }
+      79% { transform: scale(1.015,.965) }
+    }
+    @keyframes mi_format_paint_turn {
+      0%,100% { transform: translateY(0) scaleY(1) }
+      13% { transform: translateY(-.65px) scaleY(.62) }
+      31% { transform: translateY(1.45px) scaleY(1.23) }
+      47% { transform: translateY(3.33px) scaleY(.65) }
+      72% { transform: translateY(-.42px) scaleY(.75) }
+      86% { transform: translateY(.32px) scaleY(1.06) }
+    }
+    @keyframes mi_format_paint_flex {
+      0%,100% { transform: rotate(0) }
+      18% { transform: rotate(-10deg) }
+      49% { transform: rotate(18deg) }
+      74% { transform: rotate(-9deg) }
+      89% { transform: rotate(3deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_format_paint_surface">
+      <rect x="1.75" y="2" width="17.5" height="6.5" rx="3"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_format_paint_press">
+    <g class="mi_format_paint_press">
+      <path d="M17.5 5.25H20.3Q21.5 5.25 21.5 6.45V9.45Q21.5 11 19.95 11H12.1Q10.75 11 10.75 12.35V15" fill="none" stroke="#ED7300" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="mi_format_paint_drum">
+        <g class="mi_format_paint_drum">
+          <rect x="1.75" y="2" width="17.5" height="6.5" rx="3" fill="#FFC544"/>
+          <g class="mi_format_paint_stripe" clip-path="url(#mi_format_paint_surface)">
+            <g class="mi_format_paint_glint">
+              <g class="mi_format_paint_glint">
+                <rect x="4" y="3.25" width="7.4" height="1.4" rx=".7" fill="#FFF"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="mi_format_paint_grip">
+        <g class="mi_format_paint_grip">
+          <rect x="8.35" y="13" width="4.8" height="9.4" rx="2.4" fill="#FF8700"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
