@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_tap_and_play" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_tap_and_play_device { --motion: mi_tap_and_play_receive; --pivot: 13.5px 11.5px }
+    .mi_tap_and_play_seed { --motion: mi_tap_and_play_tap }
+    .mi_tap_and_play_inner { --motion: mi_tap_and_play_first }
+    .mi_tap_and_play_outer { --motion: mi_tap_and_play_second }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_tap_and_play > g > g, svg.mi_tap_and_play:hover > g {
+        transform-origin: var(--pivot, 3px 22.5px);
+        animation: var(--motion) .8s cubic-bezier(.36,0,.22,1);
+      }
+    }
+    @keyframes mi_tap_and_play_tap {
+      0%, 68%, 100% { transform: scale(1) }
+      11% { transform: scale(1.18,.66) }
+      23% { transform: scale(.9,1.12) }
+      37% { transform: scale(1.06,.94) }
+      51% { transform: scale(.98,1.025) }
+    }
+    @keyframes mi_tap_and_play_first {
+      0%, 9%, 75%, 100% { transform: scale(1) }
+      21% { transform: scale(.84) }
+      38% { transform: scale(1.12) }
+      52% { transform: scale(.95) }
+      64% { transform: scale(1.025) }
+    }
+    @keyframes mi_tap_and_play_second {
+      0%, 19%, 88%, 100% { transform: scale(1) }
+      29% { transform: scale(.91) }
+      51% { transform: scale(1.085) }
+      66% { transform: scale(.966) }
+      78% { transform: scale(1.014) }
+    }
+    @keyframes mi_tap_and_play_receive {
+      0%, 35%, 100% { transform: none }
+      45% { transform: translateY(.18px) rotate(-1.2deg) scale(1.015,.97) }
+      58% { transform: translate(.52px,-.17px) rotate(3.4deg) scale(.975,1.005) }
+      73% { transform: translate(-.16px,.12px) rotate(-1.7deg) scale(1.015,.985) }
+      87% { transform: rotate(.65deg) }
+    }
+  </style>
+  <g class="mi_tap_and_play_device" fill="#339CFF">
+    <g>
+      <path d="M6.5 10.2V4.25A2.75 2.75 0 0 1 9.25 1.5h8.5a2.75 2.75 0 0 1 2.75 2.75v14.5a2.75 2.75 0 0 1-2.75 2.75h-2.1q-.4 0-.44-.4a12.3 12.3 0 0 0-.73-3q-.14-.35.26-.35h2.96a.8.8 0 0 0 .8-.8V5.8a.8.8 0 0 0-.8-.8H9.3a.8.8 0 0 0-.8.8v5.08q0 .4-.37.23a12.3 12.3 0 0 0-1.31-.5q-.32-.1-.32-.41Z"/>
+    </g>
+  </g>
+  <g class="mi_tap_and_play_seed" fill="#086FF0">
+    <g>
+      <path d="M3 19.86q0-.4.4-.35a3 3 0 0 1 2.59 2.59q.05.4-.35.4H3.45a.45.45 0 0 1-.45-.45Z"/>
+    </g>
+  </g>
+  <g class="mi_tap_and_play_inner" fill="none" stroke="#339CFF" stroke-width="2" stroke-linecap="round">
+    <g><path d="M4 16.58A6 6 0 0 1 8.92 21.5"/></g>
+  </g>
+  <g class="mi_tap_and_play_outer" fill="none" stroke="#086FF0" stroke-width="2" stroke-linecap="round">
+    <g><path d="M4 13.05A9.5 9.5 0 0 1 12.45 21.5"/></g>
+  </g>
+</svg>
