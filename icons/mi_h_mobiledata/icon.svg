@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_h_mobiledata" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.3" stroke-linecap="round">
+  <style>
+    svg.mi_h_mobiledata .left { --pivot: 8.5px 10px; --motion: mi_h_mobiledata_left }
+    svg.mi_h_mobiledata .right { --pivot: 15.5px 10px; --motion: mi_h_mobiledata_right }
+    svg.mi_h_mobiledata .bridge { --pivot: 9.2px 10px; --motion: mi_h_mobiledata_bridge }
+    svg.mi_h_mobiledata .part > g, svg.mi_h_mobiledata:hover .part {
+      transform-origin: var(--pivot);
+      animation: var(--motion) .8s cubic-bezier(.38,0,.25,1);
+    }
+    @keyframes mi_h_mobiledata_left {
+      0%,100% { transform: none }
+      17% { transform: translateX(-2px) rotate(-6deg) scale(1.15,.78) }
+      39% { transform: translateX(.52px) rotate(3deg) scale(.89,1.13) }
+      57% { transform: translateX(-.29px) scale(1.08,.94) }
+      75% { transform: translateX(.11px) scale(.97,1.025) }
+    }
+    @keyframes mi_h_mobiledata_right {
+      0%,5%,100% { transform: none }
+      23% { transform: translateX(2px) rotate(6deg) scale(1.15,.78) }
+      45% { transform: translateX(-.48px) rotate(-3deg) scale(.9,1.13) }
+      61% { transform: translateX(.55px) scale(1.1,.91) }
+      78% { transform: translateX(-.15px) scale(.96,1.04) }
+    }
+    @keyframes mi_h_mobiledata_bridge {
+      0%,100% { transform: none }
+      17% { transform: translateX(-2px) scale(0,.55) }
+      28% { transform: translateX(-.65px) scale(0,.75) }
+      47% { transform: scale(.97,1.18) }
+      61% { transform: translateX(-.18px) scale(1.1,.83) }
+      78% { transform: scale(.965,1.07) }
+      91% { transform: scale(1.01,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_h_mobiledata .part > g, svg.mi_h_mobiledata:hover .part { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="part bridge" stroke="#E4420D">
+    <g><path d="M9.2 10h5.6"/></g>
+  </g>
+  <g class="part left" stroke="#FF602D">
+    <g><path d="M8.5 6.15v7.7"/></g>
+  </g>
+  <g class="part right" stroke="#FF602D">
+    <g><path d="M15.5 6.15v7.7"/></g>
+  </g>
+</svg>
