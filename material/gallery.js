@@ -1224,5 +1224,6 @@ const gallery = {
   "mi_lens_blur": [4, "lens_blur"],
   "mi_dirty_lens": [4, "dirty_lens"],
   "mi_add_photo_alternate": [4, "add_photo_alternate"],
-  "mi_add_to_photos": [4, "add_to_photos"]
+  "mi_add_to_photos": [4, "add_to_photos"],
+  "mi_assistant_photo": [4, "assistant_photo"]
 }

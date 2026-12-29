@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_assistant_photo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_assistant_photo_lift {
+      0% { transform: scaleY(.81) }
+      10% { transform: scaleY(.76) }
+      31% { transform: scaleY(1.022) }
+      49% { transform: scaleY(.982) }
+      68% { transform: scaleY(1.007) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_assistant_photo_unfurl {
+      0% { transform: skewY(13deg) scale(.32,.93) }
+      12% { transform: skewY(18deg) scale(.25,1.06) }
+      36% { transform: skewY(-5deg) scale(1.016,.95) }
+      54% { transform: skewY(4deg) scale(.963,1.035) }
+      73% { transform: skewY(-1.8deg) scale(1.009,.988) }
+      90%,100% { transform: none }
+    }
+    @keyframes mi_assistant_photo_flutter {
+      0%,18% { transform: skewY(16deg) scaleX(.34) }
+      28% { transform: skewY(29deg) scaleX(.56) }
+      40% { transform: skewY(12deg) scaleX(.92) }
+      54% { transform: skewY(-18deg) scaleX(1.057) }
+      71% { transform: skewY(12deg) scaleX(.951) }
+      86% { transform: skewY(-5deg) scaleX(1.015) }
+      100% { transform: none }
+    }
+    .mi_assistant_photo_mast, svg.mi_assistant_photo:hover .mi_assistant_photo_mast_hover {
+      transform-origin: 3.6px 22.35px;
+      animation: mi_assistant_photo_lift .8s ease-in-out;
+    }
+    .mi_assistant_photo_hoist, svg.mi_assistant_photo:hover .mi_assistant_photo_hoist_hover {
+      transform-origin: 3.4px 8.4px;
+      animation: mi_assistant_photo_unfurl .8s cubic-bezier(.34,0,.26,1);
+    }
+    .mi_assistant_photo_fly, svg.mi_assistant_photo:hover .mi_assistant_photo_fly_hover {
+      transform-origin: 13.35px 10px;
+      animation: mi_assistant_photo_flutter .8s ease-in-out;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_assistant_photo g { animation: none !important }
+    }
+  </style>
+  <g class="mi_assistant_photo_mast">
+    <g class="mi_assistant_photo_mast_hover">
+      <rect x="2.25" y="1.65" width="2.7" height="20.7" rx="1.35" fill="#08A875"/>
+      <g class="mi_assistant_photo_hoist" fill="#22CA91">
+        <g class="mi_assistant_photo_hoist_hover">
+          <path d="M3.4 4.6Q3.4 3.35 4.65 3.35H11.2C12.3 3.35 12.96 3.84 13.35 4.8L14.45 7.5V13.3L13.35 15.4C12.45 14.91 12.5 13.45 10.65 13.45H4.65Q3.4 13.45 3.4 12.2Z"/>
+          <g class="mi_assistant_photo_fly">
+            <g class="mi_assistant_photo_fly_hover">
+              <path d="M13.35 4.8C13.72 5.71 14.14 6.15 15.2 6.15H19.95Q21.75 6.15 21.75 7.95V14.15Q21.75 15.95 19.95 15.95H15.15C14.31 15.95 13.88 15.69 13.35 15.4L12.35 12.6V7.2Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
