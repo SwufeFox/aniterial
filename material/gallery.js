@@ -1530,5 +1530,6 @@ const gallery = {
   "mi_euro_symbol": [7, "euro_symbol"],
   "mi_monetization_on": [7, "monetization_on"],
   "mi_money": [7, "money"],
-  "mi_money_off": [7, "money_off"]
+  "mi_money_off": [7, "money_off"],
+  "mi_money_off_csred": [7, "money_off_csred"]
 }
