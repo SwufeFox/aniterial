@@ -1478,5 +1478,6 @@ const gallery = {
   "mi_hotel_class": [7, "hotel_class"],
   "mi_flight_class": [7, "flight_class"],
   "mi_airline_seat_flat": [7, "airline_seat_flat"],
-  "mi_airline_seat_flat_angled": [7, "airline_seat_flat_angled"]
+  "mi_airline_seat_flat_angled": [7, "airline_seat_flat_angled"],
+  "mi_airline_seat_individual_suite": [7, "airline_seat_individual_suite"]
 }
