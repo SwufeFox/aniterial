@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_content_paste_go" width="128" height="128" viewBox="0 0 24 24" fill="#7025ED">
+  <style>
+    .mi_content_paste_go .board { transform-origin: 11.1px 5.7px; --motion: mi_content_paste_go_recoil }
+    .mi_content_paste_go .clip { transform-origin: 11.1px 5.6px; --motion: mi_content_paste_go_snap }
+    .mi_content_paste_go .arrow { transform-origin: 21.45px 17.25px; --motion: mi_content_paste_go_send }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_content_paste_go .play, svg.mi_content_paste_go:hover .again {
+        animation: var(--motion) .8s cubic-bezier(.34,0,.24,1);
+      }
+    }
+    @keyframes mi_content_paste_go_send {
+      0%, 9%, 100% { transform: none }
+      29% { transform: translateX(-4.25px) scale(.8,1.08) }
+      46% { transform: translateX(.9px) scale(1.16,.87) }
+      59% { transform: translateX(.42px) scale(.94,1.05) }
+      73% { transform: translateX(-.44px) scale(1.035,.98) }
+      87% { transform: translateX(.14px) }
+    }
+    @keyframes mi_content_paste_go_snap {
+      0%, 100% { transform: none }
+      17% { transform: translateY(-.32px) scale(.95,1.01) }
+      31% { transform: translateY(.75px) scale(1.1,.76) }
+      46% { transform: translateY(-.14px) scale(.97,1.03) }
+      61% { transform: translateY(.18px) scale(1.03,.96) }
+      78% { transform: translateY(-.07px) }
+    }
+    @keyframes mi_content_paste_go_recoil {
+      0%, 16%, 100% { transform: none }
+      32% { transform: translateY(.2px) scale(1.035,.95) }
+      47% { transform: translateX(-.58px) scale(.98,1.025) }
+      65% { transform: translateX(.23px) scale(1.012,.99) }
+      81% { transform: translateX(-.08px) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="board play">
+    <g class="board again">
+      <path fill="none" stroke="#977BFC" stroke-width="2.3" stroke-linecap="round"
+        d="M10.05 21.2H6.5a2.65 2.65 0 0 1-2.65-2.65V8.35A2.65 2.65 0 0 1 6.5 5.7h1.8m5.6 0h1.8a2.65 2.65 0 0 1 2.65 2.65v2.9"/>
+      <g class="clip play">
+        <g class="clip again">
+          <path fill-rule="evenodd" d="M8.45 4.05a2.65 2.65 0 0 1 5.3 0h.9a1.9 1.9 0 0 1 0 3.8h-7.1a1.9 1.9 0 0 1 0-3.8zM12.08 3.77a.98.98 0 1 0-1.96 0 .98.98 0 1 0 1.96 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="arrow play">
+    <g class="arrow again">
+      <path d="M12.75 17.25h7.5m-2.85-2.85 2.85 2.85-2.85 2.85" fill="none" stroke="#7025ED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

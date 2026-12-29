@@ -950,5 +950,6 @@ const gallery = {
   "mi_file_upload_off": [2, "file_upload_off"],
   "mi_backup": [2, "backup"],
   "mi_save_as": [2, "save_as"],
-  "mi_copy_all": [2, "copy_all"]
+  "mi_copy_all": [2, "copy_all"],
+  "mi_content_paste_go": [2, "content_paste_go"]
 }
