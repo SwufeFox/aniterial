@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_parking" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @keyframes mi_local_parking_brake {
+      0%   { transform: translateX(-3.3px) skewX(2deg) scale(.89,.94); animation-timing-function: cubic-bezier(.45,0,.85,.75) }
+      22%  { transform: translateX(-.65px) skewX(5deg) scale(1.04,.975); animation-timing-function: cubic-bezier(.22,.3,.56,1) }
+      36%  { transform: translateX(1.55px) skewX(-5deg) scale(.94,.87) }
+      56%  { transform: translateX(-.48px) skewX(2deg) scale(.99,1.025) }
+      74%  { transform: translateX(.16px) skewX(-.8deg) scale(1.01,.99) }
+      94%,100% { transform: none }
+    }
+    @keyframes mi_local_parking_bowl {
+      0%,17% { transform: scale(.91,1.015) }
+      30%    { transform: scale(1.04,.98) }
+      43%    { transform: scale(1.095,.87) }
+      62%    { transform: scale(.945,1.045) }
+      80%    { transform: scale(1.025,.982) }
+      100%   { transform: none }
+    }
+    @keyframes mi_local_parking_band {
+      0%,26% { transform: scaleY(.94) }
+      45%    { transform: scaleY(.82) }
+      65%    { transform: scaleY(1.14) }
+      82%    { transform: scaleY(.95) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_local_parking_drive, svg.mi_local_parking:hover .mi_local_parking_redrive {
+        transform-origin: 7.35px 22px;
+        animation: mi_local_parking_brake .8s cubic-bezier(.33,0,.43,1)
+      }
+      .mi_local_parking_loop, svg.mi_local_parking:hover .mi_local_parking_reloop {
+        transform-origin: 4.8px 11px;
+        animation: mi_local_parking_bowl .8s ease-in-out
+      }
+      .mi_local_parking_fold, svg.mi_local_parking:hover .mi_local_parking_refold {
+        transform-origin: 7.35px 11px;
+        animation: mi_local_parking_band .8s ease-in-out
+      }
+      svg.mi_local_parking:hover .mi_local_parking_initial { transform: none !important }
+    }
+  </style>
+  <g class="mi_local_parking_redrive">
+    <g class="mi_local_parking_drive mi_local_parking_initial">
+      <path d="M4.8 10.5H8.85L9.9 12.5V19.6a2.55 2.55 0 0 1-5.1 0Z"/>
+      <g class="mi_local_parking_refold">
+        <g class="mi_local_parking_fold mi_local_parking_initial">
+          <path fill="#D71855" d="M4.8 10.5H8.85L9.9 12.5V16.25C8.5 17.55 6.12 17.32 4.8 15.7Z"/>
+        </g>
+      </g>
+      <g class="mi_local_parking_reloop">
+        <g class="mi_local_parking_loop mi_local_parking_initial">
+          <path fill-rule="evenodd" d="M4.8 5C4.8 3.25 6.2 1.85 7.95 1.85H12.85C16.88 1.85 19.65 4.53 19.65 8.4C19.65 12.36 16.64 15.1 12.55 15.1H10C7.14 15.1 4.8 13.34 4.8 11.05ZM9.9 5.5V11.45H12.42C14.21 11.45 15.45 10.19 15.45 8.45C15.45 6.67 14.25 5.5 12.42 5.5Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
