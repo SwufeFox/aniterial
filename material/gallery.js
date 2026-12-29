@@ -1637,5 +1637,6 @@ const gallery = {
   "mi_home_max": [7, "home_max"],
   "mi_home_mini": [7, "home_mini"],
   "mi_microwave": [7, "microwave"],
-  "mi_ac_unit": [7, "ac_unit"]
+  "mi_ac_unit": [7, "ac_unit"],
+  "mi_heat_pump": [7, "heat_pump"]
 }
