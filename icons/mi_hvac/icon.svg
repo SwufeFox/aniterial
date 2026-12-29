@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hvac" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_hvac_housing {
+      0%,100% { transform: none }
+      14% { transform: translateY(.32px) scale(1.035,.93) }
+      35% { transform: translateY(-.34px) scale(.974,1.048) }
+      58% { transform: translateY(.16px) scale(1.023,.972) }
+      79% { transform: scale(.992,1.01) }
+    }
+    @keyframes mi_hvac_grille {
+      0%,100% { transform: none }
+      19% { transform: translateY(.22px) scale(.94) }
+      42% { transform: translateY(-.28px) scale(1.09) }
+      67% { transform: translateY(.13px) scale(.975) }
+      84% { transform: scale(1.012) }
+    }
+    @keyframes mi_hvac_tilt {
+      0%,100% { transform: none }
+      12% { transform: translateY(.14px) scaleY(1.15) }
+      34% { transform: translateY(-.62px) rotate(-4deg) scaleY(.43) }
+      46% { transform: translateY(-.48px) rotate(-2deg) scaleY(.51) }
+      67% { transform: translateY(.26px) rotate(1.5deg) scaleY(1.19) }
+      83% { transform: translateY(-.09px) scaleY(.91) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_hvac .mi_hvac_part, svg.mi_hvac:hover .mi_hvac_part > * {
+        transform-origin: 12px var(--mi_hvac_axis,12px);
+        animation: var(--mi_hvac_motion) cubic-bezier(.35,0,.26,1);
+      }
+      svg.mi_hvac:hover .mi_hvac_part { transform: none !important }
+    }
+  </style>
+  <g class="mi_hvac_part" style="--mi_hvac_motion:mi_hvac_housing .8s">
+    <rect x="1.5" y="1.5" width="21" height="21" rx="3.8" fill="#22CA91"/>
+  </g>
+  <g class="mi_hvac_part" style="--mi_hvac_motion:mi_hvac_grille .8s">
+    <g fill="#fff">
+      <circle cx="12" cy="12" r="7.15" fill="#0AA67C" stroke="#fff" stroke-width="2"/>
+      <g class="mi_hvac_part" style="--mi_hvac_axis:8.5px;--mi_hvac_motion:mi_hvac_tilt .66s">
+        <rect x="5.8" y="7.7" width="12.4" height="1.6" rx=".5"/>
+      </g>
+      <g class="mi_hvac_part" style="--mi_hvac_motion:mi_hvac_tilt .66s .07s">
+        <rect x="5.1" y="11.2" width="13.8" height="1.6" rx=".5"/>
+      </g>
+      <g class="mi_hvac_part" style="--mi_hvac_axis:15.5px;--mi_hvac_motion:mi_hvac_tilt .66s .14s">
+        <rect x="5.8" y="14.7" width="12.4" height="1.6" rx=".5"/>
+      </g>
+    </g>
+  </g>
+</svg>
