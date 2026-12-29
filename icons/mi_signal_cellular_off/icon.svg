@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_signal_cellular_off" fill="#FF602D">
+  <style>
+    @keyframes mi_signal_cellular_off_base {
+      0%,20% { transform: translate(.7px,-.7px) }
+      44% { transform: translate(-1.45px,2.9px) rotate(3deg) scale(.85,.83) }
+      65% { transform: translate(.35px,-.68px) rotate(-1deg) scale(1.01,1.04) }
+      82% { transform: translate(-.14px,.38px) scale(.99,.98) }
+      100% { transform: none }
+    }
+    @keyframes mi_signal_cellular_off_peak {
+      0%,24% { transform: translate(-2.18px,2.18px) scale(1.13) }
+      50% { transform: translate(3.3px,-1.55px) rotate(-2deg) scale(.8,.86) }
+      71% { transform: translate(-.7px,.28px) rotate(1deg) scale(1.04,1) }
+      87% { transform: translate(.37px,-.18px) scale(.98,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_signal_cellular_off_cut {
+      0% { opacity: 0; stroke-dashoffset: 105 }
+      8% { opacity: 1 }
+      47% { stroke-dashoffset: 0; transform: translate(.57px,.57px) scale(1.012) }
+      65% { transform: translate(-.28px,-.28px) scale(.98) }
+      82% { transform: translate(.12px,.12px) scale(1.006) }
+      100% { transform: none; stroke-dashoffset: 0 }
+    }
+    svg.mi_signal_cellular_off g { transform-origin: 10.45px 10.45px }
+    svg.mi_signal_cellular_off .base { --action: mi_signal_cellular_off_base }
+    svg.mi_signal_cellular_off .peak { --action: mi_signal_cellular_off_peak }
+    svg.mi_signal_cellular_off .cut { --action: mi_signal_cellular_off_cut }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signal_cellular_off > g > g,
+      svg.mi_signal_cellular_off:hover > g {
+        animation: var(--action) .8s cubic-bezier(.36,0,.23,1);
+      }
+      svg.mi_signal_cellular_off:hover > g > g {
+        transform: none !important;
+        stroke-dashoffset: inherit !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <g class="base">
+    <g><path d="M2.05 18.85 9.85 11.05 20.4 21.6H3.18C1.76 21.6 1.04 19.86 2.05 18.85Z"/></g>
+  </g>
+  <g class="peak">
+    <g><path d="M12.85 8.05 18.85 2.05C19.86 1.04 21.6 1.76 21.6 3.18V16.95Q21.6 17.96 20.88 17.24L12.85 9.21Q12.27 8.63 12.85 8.05Z"/></g>
+  </g>
+  <g class="cut">
+    <g><path d="M3.45 3.75 20.75 21.05" fill="none" stroke="#DE410C" stroke-width="2.9" stroke-linecap="round" pathLength="100" stroke-dasharray="105 105"/></g>
+  </g>
+</svg>
