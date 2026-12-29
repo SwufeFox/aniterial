@@ -1910,5 +1910,6 @@ const gallery = {
   "mi_60fps": [4, "60fps"],
   "mi_60fps_select": [4, "60fps_select"],
   "mi_autofps_select": [4, "autofps_select"],
-  "mi_abc": [2, "abc"]
+  "mi_abc": [2, "abc"],
+  "mi_123": [2, "123"]
 }
