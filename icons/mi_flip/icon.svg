@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_flip" fill="#977AFF">
+  <style>
+    @keyframes mi_flip_turn {
+      0%,100% { transform:scale(1) }
+      10% { transform:scale(1.045,.91) }
+      36% { transform:scale(-1.055,1.045) }
+      46% { transform:scale(-.97,.98) }
+      54% { transform:scale(-1,1) }
+      78% { transform:scale(1.055,.92) }
+      88% { transform:scale(.965,1.04) }
+    }
+    @keyframes mi_flip_pulse {
+      0%,100% { transform:scale(1) }
+      12%,53% { transform:scale(.92,1.02) }
+      25%,69% { transform:scale(1.22,.89) }
+      38%,81% { transform:scale(.87,1.04) }
+      92% { transform:scale(1.05,.985) }
+    }
+    svg.mi_flip g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_flip .mi_flip_solid > g, svg.mi_flip:hover .mi_flip_solid {
+        animation:mi_flip_turn .8s ease-in-out
+      }
+      svg.mi_flip .mi_flip_dots > g, svg.mi_flip:hover .mi_flip_dots {
+        animation:mi_flip_turn .75s ease-in-out .05s
+      }
+      svg.mi_flip .mi_flip_axis > g, svg.mi_flip:hover .mi_flip_axis {
+        animation:mi_flip_pulse .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_flip_solid">
+    <g>
+      <path d="M7.5 4.4H5.25Q3.2 4.4 3.2 6.45V17.55Q3.2 19.6 5.25 19.6H7.5"
+            fill="none" stroke="#977AFF" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_flip_dots">
+    <g>
+      <rect x="15.1" y="3" width="2.8" height="2.8" rx="1"/>
+      <rect x="19.4" y="3" width="2.8" height="2.8" rx="1"/>
+      <rect x="19.4" y="6.8" width="2.8" height="2.8" rx="1"/>
+      <rect x="19.4" y="10.6" width="2.8" height="2.8" rx="1"/>
+      <rect x="19.4" y="14.4" width="2.8" height="2.8" rx="1"/>
+      <rect x="19.4" y="18.2" width="2.8" height="2.8" rx="1"/>
+      <rect x="15.1" y="18.2" width="2.8" height="2.8" rx="1"/>
+    </g>
+  </g>
+  <g class="mi_flip_axis" fill="#6938F5">
+    <g>
+      <rect x="10.5" y="1.5" width="3" height="21" rx="1.5"/>
+    </g>
+  </g>
+</svg>
