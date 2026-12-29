@@ -1840,5 +1840,6 @@ const gallery = {
   "mi_do_disturb_on": [6, "do_disturb_on"],
   "mi_do_not_disturb_on_total_silence": [6, "do_not_disturb_on_total_silence"],
   "mi_do_not_step": [6, "do_not_step"],
-  "mi_do_not_touch": [6, "do_not_touch"]
+  "mi_do_not_touch": [6, "do_not_touch"],
+  "mi_no_adult_content": [6, "no_adult_content"]
 }
