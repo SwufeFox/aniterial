@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_splitscreen" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_splitscreen_open {
+      0%   { transform:translateY(4.1px) scale(1,1.28) }
+      12%  { transform:translateY(4.1px) }
+      0%,12% { stroke-dasharray:58 42; stroke-dashoffset:-21 }
+      28%  { transform:translateY(1px) scale(.96,1.04) }
+      28%,100% { stroke-dasharray:102 0; stroke-dashoffset:1 }
+      47%  { transform:translateY(-1.9px) scale(1.08,.8) }
+      65%  { transform:translateY(.45px) scale(.97,1.08) }
+      82%  { transform:translateY(-.26px) scale(1.018,.968) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_splitscreen .pane, svg.mi_splitscreen:hover .replay {
+        transform-origin:12px 8px;
+        animation:mi_splitscreen_open .74s cubic-bezier(.38,0,.25,1) var(--mi_splitscreen_lag,0s) both;
+      }
+      svg.mi_splitscreen:hover .pane { transform:none !important }
+    }
+  </style>
+  <g stroke="#977AFF" class="pane">
+    <g class="replay">
+      <path pathLength="100" d="M12 9.9H6.8A1.9 1.9 0 0 1 4.9 8V4.8A1.9 1.9 0 0 1 6.8 2.9H17.2A1.9 1.9 0 0 1 19.1 4.8V8A1.9 1.9 0 0 1 17.2 9.9Z"/>
+    </g>
+  </g>
+  <g transform="translate(0 24) scale(1 -1)" stroke="#7134EB" style="--mi_splitscreen_lag:.06s">
+    <g class="pane">
+      <g class="replay">
+        <path pathLength="100" d="M12 9.9H6.8A1.9 1.9 0 0 1 4.9 8V4.8A1.9 1.9 0 0 1 6.8 2.9H17.2A1.9 1.9 0 0 1 19.1 4.8V8A1.9 1.9 0 0 1 17.2 9.9Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
