@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fire_truck" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    @keyframes mi_fire_truck_run {
+      0%,100% { transform:translateX(0) }
+      16% { transform:translateX(-.7px) }
+      39% { transform:translateX(.72px) }
+      60% { transform:translateX(-.15px) }
+      79% { transform:translateX(.05px) }
+    }
+    @keyframes mi_fire_truck_spring {
+      0%,100% { transform:none }
+      15% { transform:translateY(.4px) rotate(-1deg) scaleY(.93) }
+      29% { transform:translateY(-.35px) rotate(-1deg) scaleY(1.04) }
+      42% { transform:translateY(.6px) rotate(2deg) scaleY(.92) }
+      62% { transform:translateY(-.22px) rotate(-.7deg) scaleY(1.025) }
+      79% { transform:translateY(.09px) scaleY(.985) }
+    }
+    @keyframes mi_fire_truck_raise {
+      0%,18%,100% { transform:none }
+      31% { transform:translateY(-.25px) rotate(2deg) }
+      53% { transform:rotate(-21deg) }
+      75% { transform:rotate(2.6deg) }
+      87% { transform:rotate(-3.5deg) }
+    }
+    @keyframes mi_fire_truck_alert {
+      0%,34%,68%,100% { transform:none }
+      16%,46% { transform:scale(1.13,1.37) }
+      27%,58% { transform:scale(1.05,.76) }
+      77% { transform:scale(1.04,1.12) }
+    }
+    @keyframes mi_fire_truck_tires {
+      0%,100% { transform:none }
+      18%,45% { transform:scaleY(.86) }
+      31%,61% { transform:scaleY(1.06) }
+      80% { transform:scaleY(.97) }
+    }
+    .mi_fire_truck_run { animation-name:mi_fire_truck_run }
+    .mi_fire_truck_spring { animation-name:mi_fire_truck_spring; transform-origin:12px 17.8px }
+    .mi_fire_truck_raise { animation-name:mi_fire_truck_raise; transform-origin:2.6px 7.1px }
+    .mi_fire_truck_alert { animation-name:mi_fire_truck_alert; transform-origin:17px 5.25px }
+    .mi_fire_truck_tires { animation-name:mi_fire_truck_tires; transform-origin:12px 20.65px }
+    svg.mi_fire_truck .mi_fire_truck_part { animation-duration:.8s; animation-timing-function:ease-in-out }
+    svg.mi_fire_truck:hover .mi_fire_truck_part { transform:none!important }
+    svg.mi_fire_truck:hover .mi_fire_truck_part > g { animation:inherit; transform-origin:inherit }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_fire_truck .mi_fire_truck_part, svg.mi_fire_truck:hover .mi_fire_truck_part > g { animation:none }
+    }
+  </style>
+  <g class="mi_fire_truck_part mi_fire_truck_run"><g>
+    <g class="mi_fire_truck_part mi_fire_truck_spring"><g>
+      <g class="mi_fire_truck_part mi_fire_truck_alert"><g>
+        <path d="M15.45 5.75V4.4a1.55 1.55 0 0 1 3.1 0v1.35Z"/>
+      </g></g>
+      <path fill="#22CA91" d="M1.7 12.75c0-1.2.94-2.15 2.15-2.15h8.4q.45 0 .45-.45V7.17c0-1.1.82-1.92 1.92-1.92h3.53c.92 0 1.53.43 1.89 1.25l1.99 4.55q.27.62.27 1.32v3.28c0 1.21-.94 2.15-2.15 2.15H3.85a2.12 2.12 0 0 1-2.15-2.15Z"/>
+      <path fill="#fff" d="M14.35 7.56q0-.71.71-.71h2.79q.63 0 .89.6l1.16 2.68c.23.54-.04.98-.6.98h-4.24q-.71 0-.71-.71Z"/>
+      <rect x="3.62" y="12.22" width="7.82" height="1.62" rx=".81" fill="#fff"/>
+      <g class="mi_fire_truck_part mi_fire_truck_raise"><g>
+        <path d="M2.46 5.5h8.44M2.46 8.74h8.44M3.46 5.5v3.24M6.68 5.5v3.24M9.9 5.5v3.24" fill="none" stroke="#007D68" stroke-width="1.52" stroke-linecap="round"/>
+      </g></g>
+    </g></g>
+    <g class="mi_fire_truck_part mi_fire_truck_tires"><g>
+      <circle cx="7.1" cy="17.8" r="2.85"/>
+      <circle cx="16.9" cy="17.8" r="2.85"/>
+      <circle cx="7.1" cy="17.8" r=".97" fill="#fff"/>
+      <circle cx="16.9" cy="17.8" r=".97" fill="#fff"/>
+    </g></g>
+  </g></g>
+</svg>
