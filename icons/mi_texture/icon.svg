@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_texture" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Texture">
+  <style>
+    .mi_texture_band, .mi_texture_band > g {
+      transform-origin: var(--mi_texture_axis) var(--mi_texture_axis);
+    }
+    .mi_texture_band > g, svg.mi_texture:hover .mi_texture_band {
+      animation: mi_texture_sweep .56s cubic-bezier(.38,0,.24,1) var(--mi_texture_lag) both;
+    }
+    @keyframes mi_texture_sweep {
+      0%,100% { transform: translate(0,0) rotate(-45deg) scale(1) rotate(45deg) }
+      24% { transform: translate(calc(-1 * var(--mi_texture_pull)),var(--mi_texture_pull)) rotate(-45deg) scale(.52,1.16) rotate(45deg) }
+      52% { transform: translate(.45px,-.45px) rotate(-45deg) scale(1.03,.88) rotate(45deg) }
+      74% { transform: translate(-.23px,.23px) rotate(-45deg) scale(.95,1.05) rotate(45deg) }
+      88% { transform: translate(.08px,-.08px) rotate(-45deg) scale(1.01,.985) rotate(45deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_texture_band > g, svg.mi_texture:hover .mi_texture_band { animation: none }
+    }
+  </style>
+  <g fill="#08A875">
+    <g class="mi_texture_band" style="--mi_texture_axis:4.6px;--mi_texture_pull:.85px;--mi_texture_lag:0s">
+      <g><path d="M1.75 5.45a3.7 3.7 0 0 1 3.7-3.7h1.79c.55 0 .82.66.43 1.05L2.8 7.67c-.39.39-1.05.12-1.05-.43Z"/></g>
+    </g>
+    <g class="mi_texture_band" fill="#22CA91" style="--mi_texture_axis:7.9px;--mi_texture_pull:2.25px;--mi_texture_lag:.06s">
+      <g><path d="M1.75 11.93q0-.48.34-.82l9.02-9.02q.34-.34.82-.34h3.58c.5 0 .74.6.39.95L2.7 15.9c-.35.35-.95.11-.95-.39Z"/></g>
+    </g>
+    <g class="mi_texture_band" style="--mi_texture_axis:12px;--mi_texture_pull:3.8px;--mi_texture_lag:.12s">
+      <g><path d="M2.2 19.25 19.25 2.2q.4-.4.91-.15a3.73 3.73 0 0 1 1.79 1.79q.25.51-.15.91L4.75 21.8q-.4.4-.91.15a3.73 3.73 0 0 1-1.79-1.79q-.25-.51.15-.91Z"/></g>
+    </g>
+    <g class="mi_texture_band" fill="#22CA91" style="--mi_texture_axis:16.1px;--mi_texture_pull:2.25px;--mi_texture_lag:.18s">
+      <g><path d="M22.25 12.07q0 .48-.34.82l-9.02 9.02q-.34.34-.82.34H8.49c-.5 0-.74-.6-.39-.95L21.3 8.1c.35-.35.95-.11.95.39Z"/></g>
+    </g>
+    <g class="mi_texture_band" style="--mi_texture_axis:19.4px;--mi_texture_pull:.85px;--mi_texture_lag:.24s">
+      <g><path d="M22.25 18.55a3.7 3.7 0 0 1-3.7 3.7h-1.79c-.55 0-.82-.66-.43-1.05l4.87-4.87c.39-.39 1.05-.12 1.05.43Z"/></g>
+    </g>
+  </g>
+</svg>
