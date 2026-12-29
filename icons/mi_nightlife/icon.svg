@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_nightlife" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_nightlife_glass { --mi_nightlife_motion: mi_nightlife_toast; transform-origin: 8px 19px }
+      .mi_nightlife_drink { --mi_nightlife_motion: mi_nightlife_slosh; transform-origin: 8px 7.75px }
+      .mi_nightlife_note { --mi_nightlife_motion: mi_nightlife_bounce; transform-origin: 16px 20px }
+      .mi_nightlife_head { --mi_nightlife_motion: mi_nightlife_beat; transform-origin: 16px 16.7px }
+      .mi_nightlife_start, svg.mi_nightlife:hover .mi_nightlife_replay {
+        animation: var(--mi_nightlife_motion) .8s cubic-bezier(.36,0,.28,1);
+      }
+      svg.mi_nightlife:hover .mi_nightlife_start { animation-duration: 0s }
+      @keyframes mi_nightlife_toast {
+        12% { transform: rotate(-3deg) scale(1.015,.955) }
+        32% { transform: translateY(-.65px) rotate(5.5deg) scale(.98,1.03) }
+        52% { transform: rotate(-3deg) scale(1.025,.965) }
+        71% { transform: rotate(2deg) scale(.99,1.013) }
+        87% { transform: rotate(-.8deg) }
+      }
+      @keyframes mi_nightlife_slosh {
+        15% { transform: rotate(8deg) }
+        38% { transform: rotate(-16deg) }
+        59% { transform: rotate(11deg) }
+        77% { transform: rotate(-5deg) }
+        92% { transform: rotate(2deg) }
+      }
+      @keyframes mi_nightlife_bounce {
+        13% { transform: rotate(-3deg) scale(1.055,.88) }
+        33% { transform: translateY(-2.05px) rotate(3deg) scale(.97,1.035) }
+        50% { transform: rotate(-2deg) scale(1.06,.91) }
+        67% { transform: translateY(-1.05px) rotate(2.3deg) scale(.985,1.02) }
+        81% { transform: rotate(-1deg) scale(1.025,.965) }
+        91% { transform: translateY(-.2px) }
+      }
+      @keyframes mi_nightlife_beat {
+        15%, 52% { transform: scale(1.065,.92) }
+        25%, 62% { transform: scale(.98,1.07) }
+        40%, 74% { transform: scale(1) }
+        83% { transform: scale(1.025,.97) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_nightlife_bowl">
+      <path d="M4.3 5.8h7.4q.46 0 .21 .39l-3.55 5.36q-.36 .54-.72 0L4.09 6.19q-.25-.39 .21-.39Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_nightlife_glass mi_nightlife_start" fill="#977AFF">
+    <g class="mi_nightlife_glass mi_nightlife_replay">
+      <rect x="4.75" y="18" width="6.5" height="2" rx="1"/>
+      <rect x="7" y="12.2" width="2" height="7" rx="1"/>
+      <path d="M2.85 4h10.3c1 0 1.55 1.1 1 1.92L9.11 13.5a1.33 1.33 0 0 1-2.22 0L1.85 5.92C1.3 5.1 1.85 4 2.85 4Z"/>
+      <g clip-path="url(#mi_nightlife_bowl)">
+        <rect x="3" y="5" width="10" height="8" fill="#FFF"/>
+        <g class="mi_nightlife_drink mi_nightlife_start">
+          <g class="mi_nightlife_drink mi_nightlife_replay">
+            <rect x="2" y="7.75" width="12" height="7" fill="#FF4769"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_nightlife_note mi_nightlife_start" fill="#977AFF">
+    <g class="mi_nightlife_note mi_nightlife_replay">
+      <path d="M17.1 16.7V5.85C17.1 4.8 17.9 4 19 4h1.9a1.45 1.45 0 0 1 0 2.9h-1.6v9.8a1.1 1.1 0 0 1-2.2 0Z"/>
+      <g class="mi_nightlife_head mi_nightlife_start">
+        <g class="mi_nightlife_head mi_nightlife_replay">
+          <circle cx="16" cy="16.7" r="3.3"/>
+          <ellipse cx="15.63" cy="16.22" rx="2.78" ry="2.56" fill="#54328D" transform="rotate(-33 15.63 16.22)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
