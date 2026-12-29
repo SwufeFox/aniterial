@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_balance" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    .mi_balance_beam { transform-origin: 12px 5px; --tilt: -15deg }
+    .mi_balance_left { transform-origin: 5.5px 5.6px; --tilt: 15deg; --lift: 1 }
+    .mi_balance_right { transform-origin: 18.5px 5.6px; --tilt: 15deg; --lift: -1 }
+    .mi_balance_sling { transform-origin: inherit }
+    @keyframes mi_balance_rock {
+      0%,100% { transform: rotate(0) }
+      22% { transform: rotate(var(--tilt)) }
+      48% { transform: rotate(calc(var(--tilt) * -.62)) }
+      70% { transform: rotate(calc(var(--tilt) * .27)) }
+      87% { transform: rotate(calc(var(--tilt) * -.09)) }
+    }
+    @keyframes mi_balance_rockAgain {
+      0%,100% { transform: rotate(0) }
+      22% { transform: rotate(var(--tilt)) }
+      48% { transform: rotate(calc(var(--tilt) * -.62)) }
+      70% { transform: rotate(calc(var(--tilt) * .27)) }
+      87% { transform: rotate(calc(var(--tilt) * -.09)) }
+    }
+    @keyframes mi_balance_bounce {
+      0%,9%,100% { transform: scale(1) }
+      28% { transform: scale(calc(1 - .04 * var(--lift)),calc(1 + .065 * var(--lift))) }
+      54% { transform: scale(calc(1 + .03 * var(--lift)),calc(1 - .045 * var(--lift))) }
+      76% { transform: scale(calc(1 - .015 * var(--lift)),calc(1 + .025 * var(--lift))) }
+      92% { transform: scaleY(calc(1 - .01 * var(--lift))) }
+    }
+    @keyframes mi_balance_bounceAgain {
+      0%,9%,100% { transform: scale(1) }
+      28% { transform: scale(calc(1 - .04 * var(--lift)),calc(1 + .065 * var(--lift))) }
+      54% { transform: scale(calc(1 + .03 * var(--lift)),calc(1 - .045 * var(--lift))) }
+      76% { transform: scale(calc(1 - .015 * var(--lift)),calc(1 + .025 * var(--lift))) }
+      92% { transform: scaleY(calc(1 - .01 * var(--lift))) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_balance_turn { animation: mi_balance_rock .8s ease-in-out }
+      .mi_balance_sling { animation: mi_balance_bounce .8s ease-in-out }
+      svg.mi_balance:hover .mi_balance_turn { animation-name: mi_balance_rockAgain }
+      svg.mi_balance:hover .mi_balance_sling { animation-name: mi_balance_bounceAgain }
+    }
+  </style>
+  <rect x="10.9" y="5" width="2.2" height="16" fill="#0875EB"/>
+  <rect x="2" y="19.9" width="20" height="2.2" rx="1.1"/>
+  <g class="mi_balance_beam mi_balance_turn">
+    <g class="mi_balance_left mi_balance_turn">
+      <g class="mi_balance_sling">
+        <path d="M2.55 13.4 5.5 5.6 8.45 13.4" fill="none" stroke="#0875EB" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2.25 13h6.5c.48 0 .82.38.73.85C9.16 15.42 7.65 16.3 5.5 16.3s-3.66-.88-3.98-2.45c-.09-.47.25-.85.73-.85Z"/>
+      </g>
+    </g>
+    <g class="mi_balance_right mi_balance_turn">
+      <g class="mi_balance_sling">
+        <path d="M15.55 13.4 18.5 5.6 21.45 13.4" fill="none" stroke="#0875EB" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M15.25 13h6.5c.48 0 .82.38.73.85C22.16 15.42 20.65 16.3 18.5 16.3s-3.66-.88-3.98-2.45c-.09-.47.25-.85.73-.85Z"/>
+      </g>
+    </g>
+    <rect x="2.25" y="3.9" width="19.5" height="2.2" rx="1.1"/>
+  </g>
+  <circle cx="12" cy="5" r="3"/>
+  <circle cx="12" cy="5" r="1.2" fill="#fff"/>
+</svg>

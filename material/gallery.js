@@ -1538,5 +1538,6 @@ const gallery = {
   "mi_savings": [7, "savings"],
   "mi_token": [7, "token"],
   "mi_generating_tokens": [7, "generating_tokens"],
-  "mi_receipt": [7, "receipt"]
+  "mi_receipt": [7, "receipt"],
+  "mi_balance": [7, "balance"]
 }
