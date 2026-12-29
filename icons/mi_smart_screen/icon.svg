@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_smart_screen" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_smart_screen .grips { --action: mi_smart_screen_squeeze }
+    svg.mi_smart_screen .display { --action: mi_smart_screen_flex }
+    svg.mi_smart_screen .dots { --action: mi_smart_screen_wave; --duration: .5s }
+    svg.mi_smart_screen .intro,
+    svg.mi_smart_screen:hover .replay {
+      transform-origin: var(--center, 12px) 12px;
+      animation: var(--action) var(--duration, .8s) cubic-bezier(.36,0,.24,1) var(--delay, 0s);
+    }
+    svg.mi_smart_screen:hover .intro { transform: none !important }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_smart_screen .intro, svg.mi_smart_screen:hover .replay { animation: none }
+    }
+    @keyframes mi_smart_screen_squeeze {
+      0%,100% { transform: scale(1) }
+      15% { transform: scale(.875,1.09) }
+      35% { transform: scale(1.07,.94) }
+      56% { transform: scale(.966,1.032) }
+      76% { transform: scale(1.015,.99) }
+    }
+    @keyframes mi_smart_screen_flex {
+      0%,6%,100% { transform: scale(1) }
+      21% { transform: scale(.93,1.06) }
+      41% { transform: scale(1.045,.95) }
+      62% { transform: scale(.98,1.02) }
+      82% { transform: scale(1.01,.992) }
+    }
+    @keyframes mi_smart_screen_wave {
+      0%,100% { transform: translateY(0) scale(1) }
+      13% { transform: translateY(.5px) scale(1.14,.74) }
+      36% { transform: translateY(-2.35px) scale(.93,1.23) }
+      61% { transform: translateY(.82px) scale(1.16,.82) }
+      80% { transform: translateY(-.36px) scale(.98,1.06) }
+    }
+  </style>
+  <g class="grips replay">
+    <rect class="intro" x="1.75" y="5.25" width="20.5" height="13.5" rx="3.8" fill="#339CFF"/>
+  </g>
+  <g class="display replay">
+    <g class="intro">
+      <rect x="5.65" y="7.05" width="12.7" height="9.9" rx="1.95" fill="#FFF"/>
+      <g class="dots" fill="#0878F5">
+        <g class="replay" style="--center:7.95px;--delay:.06s">
+          <circle class="intro" cx="7.95" cy="12" r=".96"/>
+        </g>
+        <g class="replay" style="--center:10.65px;--delay:.14s">
+          <circle class="intro" cx="10.65" cy="12" r=".96"/>
+        </g>
+        <g class="replay" style="--center:13.35px;--delay:.22s">
+          <circle class="intro" cx="13.35" cy="12" r=".96"/>
+        </g>
+        <g class="replay" style="--center:16.05px;--delay:.30s">
+          <circle class="intro" cx="16.05" cy="12" r=".96"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
