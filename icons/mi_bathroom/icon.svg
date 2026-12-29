@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_bathroom">
+  <style>
+    @keyframes mi_bathroom_pressure {
+      0%,100% { transform: none }
+      14% { transform: translateY(.18px) scale(.94,.88) }
+      32% { transform: translateY(-.64px) scale(1.09,1.06) }
+      52% { transform: translateY(.22px) scale(.98,.97) }
+      71% { transform: translateY(-.12px) scale(1.02,1.015) }
+      86% { transform: translateY(.04px) scale(.995,.99) }
+    }
+    @keyframes mi_bathroom_spray {
+      0%,100% { transform: none }
+      20% { transform: translateY(-.68px) scale(.78); animation-timing-function: cubic-bezier(.45,0,.75,.56) }
+      48% { transform: translateY(var(--fall)) scale(1.04) }
+      70% { transform: translateY(-.27px) scale(.93) }
+      86% { transform: translateY(.12px) scale(1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_bathroom .mi_bathroom_head,
+      svg.mi_bathroom:hover .mi_bathroom_head > g {
+        transform-origin: 12px 11px;
+        animation: mi_bathroom_pressure .8s ease-in-out;
+      }
+      svg.mi_bathroom .mi_bathroom_drop,
+      svg.mi_bathroom:hover .mi_bathroom_drop > circle {
+        transform-origin: var(--x) var(--y);
+        animation: mi_bathroom_spray .55s ease-in-out var(--delay);
+      }
+    }
+  </style>
+  <g>
+    <rect x="1.75" y="1.75" width="20.5" height="20.5" rx="4.6" fill="#977AFF"/>
+    <path fill="#7045E8" d="M1.75 16.25C7.2 21.3 16.8 21.3 22.25 16.25V17.65A4.6 4.6 0 0 1 17.65 22.25H6.35A4.6 4.6 0 0 1 1.75 17.65Z"/>
+  </g>
+  <g fill="#FFF">
+    <g class="mi_bathroom_head">
+      <g>
+        <path d="M7.05 11C6.53 11 6.12 10.59 6.17 10.08C6.44 7.05 8.94 4.95 12 4.95S17.56 7.05 17.83 10.08C17.88 10.59 17.47 11 16.95 11Z"/>
+      </g>
+    </g>
+    <g style="--y:13.65px;--fall:.88px">
+      <g class="mi_bathroom_drop" style="--x:8px;--delay:130ms"><circle cx="8" cy="13.65" r="1.12"/></g>
+      <g class="mi_bathroom_drop" style="--x:12px;--delay:70ms"><circle cx="12" cy="13.65" r="1.12"/></g>
+      <g class="mi_bathroom_drop" style="--x:16px;--delay:195ms"><circle cx="16" cy="13.65" r="1.12"/></g>
+    </g>
+    <g style="--y:17.5px;--fall:1.52px">
+      <g class="mi_bathroom_drop" style="--x:8px;--delay:185ms"><circle cx="8" cy="17.5" r="1.12"/></g>
+      <g class="mi_bathroom_drop" style="--x:12px;--delay:125ms"><circle cx="12" cy="17.5" r="1.12"/></g>
+      <g class="mi_bathroom_drop" style="--x:16px;--delay:250ms"><circle cx="16" cy="17.5" r="1.12"/></g>
+    </g>
+  </g>
+</svg>
