@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_checklist_rtl">
+  <style>
+    @keyframes mi_checklist_rtl_tick1 {
+      0%,68%,100% { stroke-dashoffset:0; transform:none }
+      11% { stroke-dashoffset:9.35; transform:translateY(.25px) rotate(8deg) scale(.62,.75) }
+      19% { stroke-dashoffset:7.1; transform:translateY(.48px) scale(1.05,.78) }
+      33% { stroke-dashoffset:0; transform:translateY(-.35px) rotate(-5deg) scale(1.1,1.16) }
+      44% { transform:translateY(.18px) rotate(2deg) scale(1.02,.9) }
+      56% { transform:scale(.98,1.04) }
+    }
+    @keyframes mi_checklist_rtl_tick2 {
+      0%,30%,100% { stroke-dashoffset:0; transform:none }
+      41% { stroke-dashoffset:9.35; transform:translateY(.25px) rotate(8deg) scale(.62,.75) }
+      49% { stroke-dashoffset:7.1; transform:translateY(.48px) scale(1.05,.78) }
+      63% { stroke-dashoffset:0; transform:translateY(-.35px) rotate(-5deg) scale(1.1,1.16) }
+      74% { transform:translateY(.18px) rotate(2deg) scale(1.02,.9) }
+      86% { transform:scale(.98,1.04) }
+    }
+    @keyframes mi_checklist_rtl_line1 {
+      0%,69%,100% { stroke-dashoffset:0; transform:none }
+      17% { stroke-dashoffset:9.4; transform:scale(.9,1.15) }
+      39% { stroke-dashoffset:0; transform:scale(1.08,.86) }
+      50% { transform:scale(.95,1.08) }
+      60% { transform:scale(1.02,.97) }
+    }
+    @keyframes mi_checklist_rtl_line2 {
+      0%,30%,100% { stroke-dashoffset:0; transform:none }
+      47% { stroke-dashoffset:9.4; transform:scale(.9,1.15) }
+      69% { stroke-dashoffset:0; transform:scale(1.08,.86) }
+      80% { transform:scale(.95,1.08) }
+      90% { transform:scale(1.02,.97) }
+    }
+    .mi_checklist_rtl_top { --mi_checklist_rtl_tick:mi_checklist_rtl_tick1; --mi_checklist_rtl_line:mi_checklist_rtl_line1 }
+    .mi_checklist_rtl_bottom { --mi_checklist_rtl_tick:mi_checklist_rtl_tick2; --mi_checklist_rtl_line:mi_checklist_rtl_line2 }
+    .mi_checklist_rtl_mark, .mi_checklist_rtl_mark > g { transform-origin:18.1px 0 }
+    .mi_checklist_rtl_bar, .mi_checklist_rtl_bar > g { transform-origin:10.7px 0 }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_checklist_rtl:hover .mi_checklist_rtl_mark, svg.mi_checklist_rtl:hover .mi_checklist_rtl_bar {
+        transform:none!important
+      }
+      .mi_checklist_rtl_mark, svg.mi_checklist_rtl:hover .mi_checklist_rtl_mark > g {
+        animation:var(--mi_checklist_rtl_tick) .8s ease-in-out
+      }
+      .mi_checklist_rtl_bar, svg.mi_checklist_rtl:hover .mi_checklist_rtl_bar > g {
+        animation:var(--mi_checklist_rtl_line) .8s ease-in-out
+      }
+    }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="#07855F">
+    <g class="mi_checklist_rtl_top" transform="translate(0 7.85)">
+      <g class="mi_checklist_rtl_bar">
+        <g>
+          <path d="M10.7 0H3.1" stroke="#07855F" stroke-width="3" stroke-dasharray="10 10"/>
+        </g>
+      </g>
+      <g class="mi_checklist_rtl_mark">
+        <g>
+          <path d="M15.15 0 17.15 2.1 21.05-2.1" fill="none" stroke="#22CA91" stroke-width="2.6" stroke-dasharray="10 10"/>
+          <path d="M14.21.9A1.3 1.3 0 0 1 16.09-.9Q16.42-.55 16.06-.2L14.55 1.26Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="mi_checklist_rtl_bottom" transform="translate(0 16.5)">
+      <g class="mi_checklist_rtl_bar">
+        <g>
+          <path d="M10.7 0H3.1" stroke="#07855F" stroke-width="3" stroke-dasharray="10 10"/>
+        </g>
+      </g>
+      <g class="mi_checklist_rtl_mark">
+        <g>
+          <path d="M15.15 0 17.15 2.1 21.05-2.1" fill="none" stroke="#22CA91" stroke-width="2.6" stroke-dasharray="10 10"/>
+          <path d="M14.21.9A1.3 1.3 0 0 1 16.09-.9Q16.42-.55 16.06-.2L14.55 1.26Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
