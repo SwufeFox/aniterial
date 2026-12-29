@@ -1398,5 +1398,6 @@ const gallery = {
   "mi_connecting_airports": [7, "connecting_airports"],
   "mi_airlines": [7, "airlines"],
   "mi_airline_stops": [7, "airline_stops"],
-  "mi_navigate_before": [7, "navigate_before"]
+  "mi_navigate_before": [7, "navigate_before"],
+  "mi_navigate_next": [7, "navigate_next"]
 }

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_navigate_next" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_navigate_next_slide {
+      0%, 100% { transform: translateX(0) scale(1); }
+      16% { transform: translateX(-1.5px) scale(.88, 1.03); }
+      38% { transform: translateX(4.2px) scale(1.12, .92); }
+      58% { transform: translateX(-.75px) scale(.94, 1.02); }
+      76% { transform: translateX(.38px) scale(1.025, .99); }
+      90% { transform: translateX(-.09px) scale(.995, 1); }
+    }
+    @keyframes mi_navigate_next_top {
+      0%, 100% { transform: rotate(0); }
+      15% { transform: rotate(5deg); }
+      33% { transform: rotate(-13deg); }
+      51% { transform: rotate(6deg); }
+      69% { transform: rotate(-3deg); }
+      84% { transform: rotate(1deg); }
+    }
+    @keyframes mi_navigate_next_bottom {
+      0%, 6%, 100% { transform: rotate(0); }
+      21% { transform: rotate(-5deg); }
+      40% { transform: rotate(15deg); }
+      59% { transform: rotate(-6deg); }
+      77% { transform: rotate(3deg); }
+      90% { transform: rotate(-1deg); }
+    }
+    svg.mi_navigate_next g { transform-origin: 16px 12px; }
+    .mi_navigate_next_slide { --mi_navigate_next_motion: mi_navigate_next_slide; }
+    .mi_navigate_next_top { --mi_navigate_next_motion: mi_navigate_next_top; }
+    .mi_navigate_next_bottom { --mi_navigate_next_motion: mi_navigate_next_bottom; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_navigate_next .mi_navigate_next_auto,
+      svg.mi_navigate_next:hover .mi_navigate_next_replay {
+        animation: var(--mi_navigate_next_motion) .8s ease-in-out;
+      }
+      svg.mi_navigate_next:hover .mi_navigate_next_auto { animation-duration: 0s; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_navigate_next_slide mi_navigate_next_auto" stroke-width="4.3" stroke-linecap="round">
+    <g class="mi_navigate_next_replay">
+      <g class="mi_navigate_next_bottom mi_navigate_next_auto">
+        <g class="mi_navigate_next_replay">
+          <path d="M8 20 16 12" stroke="#088BFA"/>
+        </g>
+      </g>
+      <g class="mi_navigate_next_top mi_navigate_next_auto">
+        <g class="mi_navigate_next_replay">
+          <path d="M8 4 16 12" stroke="#339CFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
