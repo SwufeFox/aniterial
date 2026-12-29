@@ -703,5 +703,6 @@ const gallery = {
   "mi_power_settings_new": [4, "power_settings_new"],
   "mi_settings_power": [4, "settings_power"],
   "mi_usb": [4, "usb"],
-  "mi_usb_off": [4, "usb_off"]
+  "mi_usb_off": [4, "usb_off"],
+  "mi_settings_remote": [4, "settings_remote"]
 }

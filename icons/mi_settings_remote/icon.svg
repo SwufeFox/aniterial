@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_settings_remote" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_settings_remote .handset { --motion: mi_settings_remote_recoil; --pivot: 12px 16px }
+    .mi_settings_remote .cap { --motion: mi_settings_remote_press; --pivot: 12px 13px }
+    .mi_settings_remote .near { --motion: mi_settings_remote_near; --pivot: 12px 5.65px }
+    .mi_settings_remote .far { --motion: mi_settings_remote_far; --pivot: 12px 2.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_settings_remote .play, svg.mi_settings_remote:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.33,0,.23,1) both;
+      }
+    }
+    @keyframes mi_settings_remote_press {
+      0%, 71%, 100% { transform: none }
+      16%, 24% { transform: translateY(.72px) scale(.93,.78) }
+      36% { transform: translateY(-.33px) scale(1.07,1.13) }
+      51% { transform: translateY(.09px) scale(1.02,.95) }
+    }
+    @keyframes mi_settings_remote_recoil {
+      0%, 7%, 84%, 100% { transform: none }
+      23% { transform: translateY(.93px) scale(1.105,.89) }
+      39% { transform: translateY(-.43px) scale(.955,1.064) }
+      54% { transform: translateY(.23px) scale(1.034,.968) }
+      68% { transform: translateY(-.08px) scale(.99,1.011) }
+    }
+    @keyframes mi_settings_remote_near {
+      0%, 7%, 77%, 100% { transform: none; opacity: 1 }
+      21% { transform: translateY(1.28px) scale(.46,.58); opacity: .16 }
+      39% { transform: translateY(-.44px) scale(1.15,1.08); opacity: 1 }
+      56% { transform: translateY(.21px) scale(.94,.96) }
+    }
+    @keyframes mi_settings_remote_far {
+      0%, 13%, 100% { transform: none; opacity: 1 }
+      27% { transform: translateY(.48px) scale(.78,.72); opacity: 0 }
+      36% { transform: translateY(.8px) scale(.65,.75); opacity: 0 }
+      55% { transform: translateY(-.36px) scale(1.21,1.09); opacity: 1 }
+      70% { transform: translateY(.21px) scale(.94,.96) }
+      84% { transform: translateY(-.07px) scale(1.025,1.02) }
+    }
+  </style>
+  <g class="handset play">
+    <g class="replay">
+      <rect x="8.1" y="9.1" width="7.8" height="13.3" rx="2.05" fill="#FFBF2F"/>
+      <circle cx="12" cy="13.71" r="1.76" fill="#FF9000"/>
+      <g class="cap play">
+        <g class="replay">
+          <circle cx="12" cy="13" r="1.88" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#FF9000" stroke-width="1.8" stroke-linecap="round">
+    <g class="near play">
+      <g class="replay">
+        <path d="M9.25 6.8a3.86 3.86 0 0 1 5.5 0"/>
+      </g>
+    </g>
+    <g class="far play">
+      <g class="replay">
+        <path d="M6.65 4.7a7.6 7.6 0 0 1 10.7 0"/>
+      </g>
+    </g>
+  </g>
+</svg>
