@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_run_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_run_circle_run {
+      0%,100% { transform:none }
+      18% { transform:var(--gather) }
+      39% { transform:var(--drive) }
+      61% { transform:var(--land) }
+      80% { transform:var(--lift) }
+      92% { transform:var(--settle) }
+    }
+    @keyframes mi_run_circle_replay {
+      0%,100% { transform:none }
+      18% { transform:var(--gather) }
+      39% { transform:var(--drive) }
+      61% { transform:var(--land) }
+      80% { transform:var(--lift) }
+      92% { transform:var(--settle) }
+    }
+    .mi_run_circle_disc {
+      transform-origin:12px 12px;
+      --gather:translateY(.36px) scale(1.064,.921);
+      --drive:translateY(-.38px) scale(.971,1.046);
+      --land:translateY(.28px) scale(1.053,.941);
+      --lift:translateY(-.15px) scale(.98,1.025);
+      --settle:scale(1.011,.989);
+    }
+    .mi_run_circle_runner {
+      transform-origin:11.35px 12.95px;
+      --gather:translate(-.46px,.52px) rotate(4deg);
+      --drive:translate(.43px,-.51px) rotate(-1deg);
+      --land:translate(-.21px,.46px) rotate(3deg);
+      --lift:translate(.19px,-.23px) rotate(-2deg);
+      --settle:translateY(.08px);
+    }
+    .mi_run_circle_head {
+      --gather:translate(-.21px,-.12px);
+      --drive:translate(.09px,.11px);
+      --land:translate(-.12px,-.11px);
+      --lift:translate(.08px,.05px);
+      --settle:translateY(-.05px);
+    }
+    .mi_run_circle_joint {
+      --gather:rotate(var(--swing));
+      --drive:rotate(calc(var(--swing) * -.62));
+      --land:rotate(calc(var(--swing) * .82));
+      --lift:rotate(calc(var(--swing) * -.37));
+      --settle:rotate(calc(var(--swing) * .12));
+    }
+    .mi_run_circle_leg { transform-origin:11.35px 12.95px }
+    .mi_run_circle_arm { transform-origin:12.55px 9.6px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_run_circle_motion { animation:mi_run_circle_run .8s cubic-bezier(.32,0,.35,1) }
+      .mi_run_circle_follow { animation-timing-function:cubic-bezier(.68,0,.71,1) }
+      svg.mi_run_circle:hover .mi_run_circle_motion { animation-name:mi_run_circle_replay }
+    }
+  </style>
+  <g class="mi_run_circle_disc mi_run_circle_motion">
+    <circle cx="12" cy="12" r="10.35" fill="#977AFF"/>
+  </g>
+  <g class="mi_run_circle_runner mi_run_circle_motion" fill="none" stroke="#fff" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi_run_circle_motion mi_run_circle_joint mi_run_circle_leg" style="--swing:-25deg">
+      <path d="M11.35 12.95 10.05 15.8"/>
+      <g class="mi_run_circle_motion mi_run_circle_joint mi_run_circle_follow" style="transform-origin:10.05px 15.8px;--swing:-13deg">
+        <path d="M10.05 15.8 6.95 15.38"/>
+      </g>
+    </g>
+    <g class="mi_run_circle_motion mi_run_circle_joint mi_run_circle_leg" style="--swing:27deg">
+      <path d="M11.35 12.95 14.12 15.26"/>
+      <g class="mi_run_circle_motion mi_run_circle_joint mi_run_circle_follow" style="transform-origin:14.12px 15.26px;--swing:-17deg">
+        <path d="M14.12 15.26V18.16"/>
+      </g>
+    </g>
+    <g class="mi_run_circle_motion mi_run_circle_joint mi_run_circle_arm" style="--swing:-12deg">
+      <path d="M12.55 9.45 9.24 10.13Q8.48 10.29 8.48 11.04V12.06" stroke-width="1.63"/>
+    </g>
+    <g class="mi_run_circle_motion mi_run_circle_joint mi_run_circle_arm" style="--swing:20deg">
+      <path d="M12.8 9.45Q14.12 11.82 16.61 12.13" stroke-width="1.68"/>
+    </g>
+    <path d="M12.55 9.6 11.35 12.95" stroke-width="2.55"/>
+    <g class="mi_run_circle_motion mi_run_circle_head mi_run_circle_follow" stroke="none" fill="#fff">
+      <circle cx="14.02" cy="6.43" r="1.51"/>
+    </g>
+  </g>
+</svg>
