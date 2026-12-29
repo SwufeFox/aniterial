@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_expand_circle_down" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_expand_circle_down .disk { transform-origin: 12px 12px; --motion: mi_expand_circle_down_press }
+    svg.mi_expand_circle_down .tip { transform-origin: 12px 14.1px; --motion: mi_expand_circle_down_dip }
+    svg.mi_expand_circle_down .arm { transform-origin: 12px 14.1px; --motion: mi_expand_circle_down_hinge }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_expand_circle_down .load,
+      svg.mi_expand_circle_down:hover .replay { animation: var(--motion) .8s cubic-bezier(.38,0,.24,1) }
+    }
+    @keyframes mi_expand_circle_down_press {
+      0%,100% { transform: none }
+      19% { transform: translateY(-.18px) scale(.976,1.021) }
+      45% { transform: translateY(1.2px) scale(1.038,.87) }
+      65% { transform: translateY(-.16px) scale(.97,1.023) }
+      82% { transform: translateY(.24px) scale(1.014,.976) }
+    }
+    @keyframes mi_expand_circle_down_dip {
+      0%,100% { transform: none }
+      14% { transform: translateY(-1.1px); animation-timing-function: cubic-bezier(.52,0,.68,.8) }
+      38% { transform: translateY(3.1px) }
+      59% { transform: translateY(-.78px) }
+      76% { transform: translateY(.42px) }
+      89% { transform: translateY(-.12px) }
+    }
+    @keyframes mi_expand_circle_down_hinge {
+      0%,100% { transform: none }
+      15% { transform: rotate(-7deg) }
+      32% { transform: rotate(12deg) }
+      47% { transform: rotate(-11deg) }
+      64% { transform: rotate(5deg) }
+      81% { transform: rotate(-2.5deg) }
+    }
+  </style>
+  <g class="disk replay">
+    <g class="disk load">
+      <circle cx="12" cy="12" r="10.5" fill="#339CFF"/>
+    </g>
+  </g>
+  <g class="tip replay" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round">
+    <g class="tip load">
+      <g class="arm replay">
+        <g class="arm load"><path d="M12 14.1 8.6 10.7"/></g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="arm replay">
+          <g class="arm load"><path d="M12 14.1 8.6 10.7"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
