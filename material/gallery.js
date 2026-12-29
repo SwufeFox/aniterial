@@ -1210,5 +1210,6 @@ const gallery = {
   "mi_photo_camera_back": [4, "photo_camera_back"],
   "mi_photo_camera_front": [4, "photo_camera_front"],
   "mi_video_camera_back": [4, "video_camera_back"],
-  "mi_video_camera_front": [4, "video_camera_front"]
+  "mi_video_camera_front": [4, "video_camera_front"],
+  "mi_no_photography": [4, "no_photography"]
 }

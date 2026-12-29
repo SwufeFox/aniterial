@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_photography" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_no_photography_body,.mi_no_photography_iris,.mi_no_photography_led,.mi_no_photography_bar,.mi_no_photography_play {
+      animation: .8s cubic-bezier(.33,0,.28,1) both;
+    }
+    .mi_no_photography_play { transform-origin: inherit }
+    .mi_no_photography_body { transform-origin: 12px 13px }
+    .mi_no_photography_iris { transform-origin: 12px 12.8px }
+    .mi_no_photography_led { transform-origin: 18.6px 8.8px }
+    .mi_no_photography_bar {
+      transform-origin: 2.65px 4.1px;
+      stroke-width: 2.15;
+      stroke-linecap: round;
+      stroke-dasharray: 27 31;
+      animation-name: mi_no_photography_draw;
+    }
+    .mi_no_photography_body > .mi_no_photography_play,
+    svg.mi_no_photography:hover .mi_no_photography_body { animation-name: mi_no_photography_snap }
+    .mi_no_photography_iris > .mi_no_photography_play,
+    svg.mi_no_photography:hover .mi_no_photography_iris { animation-name: mi_no_photography_shutter }
+    .mi_no_photography_led > .mi_no_photography_play,
+    svg.mi_no_photography:hover .mi_no_photography_led { animation-name: mi_no_photography_flash }
+    svg.mi_no_photography:hover .mi_no_photography_bar { animation-name: mi_no_photography_replay }
+    @keyframes mi_no_photography_snap {
+      0%,100% { transform: none }
+      15% { transform: translateY(.5px) scale(1.035,.91) }
+      32% { transform: translateY(-.4px) scale(.96,1.07) }
+      55% { transform: translate(.22px,.46px) rotate(2deg) scale(1.02,.94) }
+      74% { transform: rotate(-1.3deg) scale(.985,1.025) }
+      89% { transform: scale(1.006,.99) }
+    }
+    @keyframes mi_no_photography_shutter {
+      0%,100% { transform: none }
+      16% { transform: scale(1.14) }
+      31% { transform: rotate(-38deg) scale(.16) }
+      50% { transform: rotate(9deg) scale(1.08) }
+      68% { transform: rotate(-5deg) scale(.94) }
+      85% { transform: scale(1.025) }
+    }
+    @keyframes mi_no_photography_flash {
+      0%,14%,100% { transform: none }
+      25% { transform: scale(1.76) }
+      40% { transform: scale(.28) }
+      58% { transform: scale(1.23) }
+      78% { transform: scale(.91) }
+    }
+    @keyframes mi_no_photography_draw {
+      0%,24% { stroke-dashoffset: 28; transform: scale(.88) }
+      57% { stroke-dashoffset: 0; transform: scale(1.02) }
+      74% { transform: scale(.978) }
+      88% { transform: scale(1.007) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_no_photography_replay {
+      0%,24% { stroke-dashoffset: 28; transform: scale(.88) }
+      57% { stroke-dashoffset: 0; transform: scale(1.02) }
+      74% { transform: scale(.978) }
+      88% { transform: scale(1.007) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_no_photography * { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_photography_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g transform="translate(.55 -.55)">
+        <path class="mi_no_photography_bar" stroke="black" d="M2.65 4.1 20.35 21.8"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_no_photography_gap)">
+    <g class="mi_no_photography_body">
+      <g class="mi_no_photography_play">
+        <path d="M12 3c2.64 0 3.15 0 4.02 1.52.43.75.98.93 2.04 1.05 3.48.38 4.24 2.42 4.24 7.58 0 6.6-1.12 7.85-7.38 7.85H9.08C2.82 21 1.7 19.75 1.7 13.15c0-5.16.76-7.2 4.24-7.58 1.06-.12 1.61-.3 2.04-1.05C8.85 3 9.36 3 12 3Z"/>
+        <circle cx="12" cy="12.8" r="5.17" fill="white"/>
+        <g class="mi_no_photography_iris">
+          <g class="mi_no_photography_play">
+            <circle cx="12" cy="12.8" r="3.28"/>
+            <circle cx="13.72" cy="11.2" r=".74" fill="#EEE9FF"/>
+          </g>
+        </g>
+        <g class="mi_no_photography_led">
+          <g class="mi_no_photography_play">
+            <circle cx="18.6" cy="8.8" r=".95" fill="white"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path class="mi_no_photography_bar" stroke="#6938F5" d="M2.65 4.1 20.35 21.8"/>
+</svg>
