@@ -1641,5 +1641,6 @@ const gallery = {
   "mi_heat_pump": [7, "heat_pump"],
   "mi_hvac": [7, "hvac"],
   "mi_sensor_occupied": [7, "sensor_occupied"],
-  "mi_key_off": [6, "key_off"]
+  "mi_key_off": [6, "key_off"],
+  "mi_light": [7, "light"]
 }

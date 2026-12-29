@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_light" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_light_swing {
+      0%,100% { transform:rotate(0) scale(1) }
+      18% { transform:rotate(-8deg) scale(.935,.965) }
+      43% { transform:rotate(5.6deg) scale(.975,1.006) }
+      66% { transform:rotate(-3deg) scale(1,.988) }
+      85% { transform:rotate(1.15deg) scale(.995,1.005) }
+    }
+    @keyframes mi_light_flash {
+      0%,17%,100% { transform:translateX(0) scale(1); fill:#FFC544 }
+      31% { transform:translateX(.36px) scale(1.08,.74); fill:#FF9D27 }
+      48% { transform:translateX(-.38px) scale(1.16,1.17); fill:#FFE878 }
+      66% { transform:translateX(-.1px) scale(.95,.91); fill:#FFB42D }
+      81% { transform:translateX(.1px) scale(1.045,1.055); fill:#FFD65B }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_light .mi_light_hanger, svg.mi_light:hover .mi_light_hanger_replay {
+        transform-origin:12px 2.8px;
+        animation:mi_light_swing .8s ease-in-out;
+      }
+      svg.mi_light .mi_light_bulb, svg.mi_light:hover .mi_light_bulb_replay {
+        transform-origin:12px 17.6px;
+        animation:mi_light_flash .8s ease-in-out;
+      }
+      svg.mi_light:hover .mi_light_hanger, svg.mi_light:hover .mi_light_bulb {
+        animation-duration:0s;
+      }
+    }
+  </style>
+  <g class="mi_light_hanger">
+    <g class="mi_light_hanger_replay">
+      <rect x="10.85" y="1.65" width="2.3" height="5.6" rx="1.15" fill="#977AFF"/>
+      <path fill="#FFC544" d="M2.5 16.25V14.8a9.5 9.5 0 0 1 19 0v1.45Z"/>
+      <path fill="#FFF" d="M4.9 16.25V14.8a7.1 7.1 0 0 1 14.2 0v1.45Z"/>
+      <g class="mi_light_bulb" fill="#FFC544">
+        <g class="mi_light_bulb_replay">
+          <path d="M7.4 16.6h9.2v1a4.6 4.6 0 0 1-9.2 0Z"/>
+        </g>
+      </g>
+      <rect x="2" y="15.2" width="20" height="2.4" rx="1.2" fill="#302058"/>
+    </g>
+  </g>
+</svg>
