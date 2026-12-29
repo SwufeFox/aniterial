@@ -1164,5 +1164,6 @@ const gallery = {
   "mi_remove_from_queue": [4, "remove_from_queue"],
   "mi_queue_play_next": [4, "queue_play_next"],
   "mi_playlist_add": [4, "playlist_add"],
-  "mi_playlist_add_check_circle": [4, "playlist_add_check_circle"]
+  "mi_playlist_add_check_circle": [4, "playlist_add_check_circle"],
+  "mi_playlist_add_circle": [4, "playlist_add_circle"]
 }
