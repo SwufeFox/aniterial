@@ -618,5 +618,6 @@ const gallery = {
   "mi_screen_rotation_alt": [4, "screen_rotation_alt"],
   "mi_vibration": [4, "vibration"],
   "mi_add_to_home_screen": [4, "add_to_home_screen"],
-  "mi_screenshot": [4, "screenshot"]
+  "mi_screenshot": [4, "screenshot"],
+  "mi_screen_lock_landscape": [4, "screen_lock_landscape"]
 }
