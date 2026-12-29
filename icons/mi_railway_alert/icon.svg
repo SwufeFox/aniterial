@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_railway_alert" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_railway_alert_train { transform-origin:10px 19.65px; animation-name:mi_railway_alert_brake }
+    .mi_railway_alert_base { transform-origin:10px 22.45px; animation-name:mi_railway_alert_track }
+    .mi_railway_alert_light { transform-origin:10px 16.35px; animation-name:mi_railway_alert_flash }
+    .mi_railway_alert_badge { transform-origin:18px 5.95px; animation-name:mi_railway_alert_bounce }
+    svg.mi_railway_alert g { animation-duration:.8s; animation-timing-function:cubic-bezier(.32,0,.26,1) }
+    svg.mi_railway_alert:hover .mi_railway_alert_train { animation-name:mi_railway_alert_brakeAgain }
+    svg.mi_railway_alert:hover .mi_railway_alert_base { animation-name:mi_railway_alert_trackAgain }
+    svg.mi_railway_alert:hover .mi_railway_alert_light { animation-name:mi_railway_alert_flashAgain }
+    svg.mi_railway_alert:hover .mi_railway_alert_badge { animation-name:mi_railway_alert_bounceAgain }
+    @keyframes mi_railway_alert_brake {
+      0% { transform:translateY(-3.3px) scale(.74); animation-timing-function:cubic-bezier(.38,0,.72,.6) }
+      28% { transform:translateY(-.1px) scale(.99,1.01) }
+      39% { transform:translateY(.46px) scale(1.065,.88) }
+      55% { transform:scale(.985,1.043) }
+      71% { transform:scale(1.012,.984) }
+      92%,100% { transform:none }
+    }
+    @keyframes mi_railway_alert_brakeAgain {
+      0% { transform:translateY(-3.3px) scale(.74); animation-timing-function:cubic-bezier(.38,0,.72,.6) }
+      28% { transform:translateY(-.1px) scale(.99,1.01) }
+      39% { transform:translateY(.46px) scale(1.065,.88) }
+      55% { transform:scale(.985,1.043) }
+      71% { transform:scale(1.012,.984) }
+      92%,100% { transform:none }
+    }
+    @keyframes mi_railway_alert_track {
+      0% { transform:translateY(-4px) scale(.74); animation-timing-function:cubic-bezier(.38,0,.72,.6) }
+      28% { transform:translateY(-.12px) scale(.99) }
+      38% { transform:translateY(.4px) scale(1.08,.94) }
+      56%,100% { transform:none }
+    }
+    @keyframes mi_railway_alert_trackAgain {
+      0% { transform:translateY(-4px) scale(.74); animation-timing-function:cubic-bezier(.38,0,.72,.6) }
+      28% { transform:translateY(-.12px) scale(.99) }
+      38% { transform:translateY(.4px) scale(1.08,.94) }
+      56%,100% { transform:none }
+    }
+    @keyframes mi_railway_alert_flash {
+      0%,24% { transform:scale(.78) }
+      41% { transform:scale(1.22) }
+      57% { transform:scale(.93) }
+      74%,100% { transform:none }
+    }
+    @keyframes mi_railway_alert_flashAgain {
+      0%,24% { transform:scale(.78) }
+      41% { transform:scale(1.22) }
+      57% { transform:scale(.93) }
+      74%,100% { transform:none }
+    }
+    @keyframes mi_railway_alert_bounce {
+      0%,26% { transform:scale(.8) }
+      37% { transform:translateY(.75px) scale(.98,.85) }
+      53% { transform:translateY(-.47px) rotate(9deg) scale(1.08) }
+      69% { transform:translateY(.34px) rotate(-6deg) scale(.98,.94) }
+      84% { transform:translateY(-.15px) rotate(2deg) scale(1.02) }
+      100% { transform:none }
+    }
+    @keyframes mi_railway_alert_bounceAgain {
+      0%,26% { transform:scale(.8) }
+      37% { transform:translateY(.75px) scale(.98,.85) }
+      53% { transform:translateY(-.47px) rotate(9deg) scale(1.08) }
+      69% { transform:translateY(.34px) rotate(-6deg) scale(.98,.94) }
+      84% { transform:translateY(-.15px) rotate(2deg) scale(1.02) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_railway_alert g { animation:none !important }
+    }
+  </style>
+  <g class="mi_railway_alert_base" fill="#007D68">
+    <path d="M6.18 20.3H13.82Q14.32 20.3 14.71 20.59L16.04 21.58C16.43 21.88 16.22 22.45 15.72 22.45H4.28C3.78 22.45 3.57 21.88 3.96 21.58L5.29 20.59Q5.68 20.3 6.18 20.3Z"/>
+  </g>
+  <g class="mi_railway_alert_train" fill="#FFF">
+    <path fill="#22CA91" d="M2 8.1C2 4.64 5.12 3.25 10 3.25Q11.25 3.25 12.3 3.39Q13 3.48 12.75 4.17A5.55 5.55 0 0 0 17.42 11.47Q18 11.53 18 12.12V16.1C18 18.09 16.44 19.65 14.45 19.65H5.55C3.56 19.65 2 18.09 2 16.1Z"/>
+    <rect x="3.95" y="10.65" width="11.2" height="2.65" rx="1.325"/>
+    <g class="mi_railway_alert_light">
+      <circle cx="10" cy="16.35" r="1.62"/>
+    </g>
+  </g>
+  <g class="mi_railway_alert_badge">
+    <circle fill="#007D68" cx="18" cy="5.95" r="4.35"/>
+    <path fill="#FFF" d="M17.25 3.78A.75.75 0 0 1 18.75 3.78V6A.75.75 0 0 1 17.25 6ZM17.21 8.08A.79.79 0 1 1 18.79 8.08A.79.79 0 1 1 17.21 8.08Z"/>
+  </g>
+</svg>
