@@ -1847,5 +1847,6 @@ const gallery = {
   "mi_no_sim": [6, "no_sim"],
   "mi_no_stroller": [6, "no_stroller"],
   "mi_no_transfer": [6, "no_transfer"],
-  "mi_not_interested": [6, "not_interested"]
+  "mi_not_interested": [6, "not_interested"],
+  "mi_not_started": [6, "not_started"]
 }

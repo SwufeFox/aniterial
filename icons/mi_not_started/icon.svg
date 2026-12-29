@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_not_started" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_not_started_disk { transform-origin: 12px 12px; --mi_not_started_motion: mi_not_started_press }
+    .mi_not_started_bar { transform-origin: 8.8px 11.8px; --mi_not_started_motion: mi_not_started_recoil }
+    .mi_not_started_play { transform-origin: 14.4px 11.8px; --mi_not_started_motion: mi_not_started_start }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_not_started:not(:hover) .mi_not_started_once,
+      svg.mi_not_started:hover .mi_not_started_replay {
+        animation: var(--mi_not_started_motion) .8s cubic-bezier(.32,0,.22,1);
+      }
+    }
+    @keyframes mi_not_started_press {
+      0%,100% { transform: none }
+      15% { transform: translateY(.35px) scale(1.04,.93) }
+      30% { transform: translateY(-.25px) scale(.975,1.045) }
+      45% { transform: translateX(-.34px) scale(.945,1.04) }
+      62% { transform: translateX(.23px) scale(1.05,.96) }
+      80% { transform: scale(.985,1.015) }
+    }
+    @keyframes mi_not_started_recoil {
+      0%,8%,100% { transform: none }
+      23% { transform: translateX(.45px) scale(.94,1.06) }
+      44% { transform: translateX(-.83px) scale(1.16,.81) }
+      63% { transform: translateX(.28px) scale(.9,1.1) }
+      79% { transform: translateX(-.12px) scale(1.045,.965) }
+    }
+    @keyframes mi_not_started_start {
+      0%,100% { transform: none }
+      18% { transform: translateX(1.6px) scale(1.12,.9) }
+      37% { transform: translateX(-.92px) scale(.78,1.15) }
+      56% { transform: translateX(1.08px) scale(1.18,.89) }
+      72% { transform: translateX(-.22px) scale(.94,1.05) }
+      87% { transform: translateX(.1px) scale(1.03,.98) }
+    }
+  </style>
+  <g class="mi_not_started_disk mi_not_started_once">
+    <g class="mi_not_started_disk mi_not_started_replay">
+      <path fill="#DE2859" d="M3.8 18.15A10.25 10.25 0 0 0 20.2 18.15L12 12Z"/>
+      <path fill="#FF4769" d="M3.8 18.15A10.25 10.25 0 1 1 20.2 18.15C16 22.56 8 22.56 3.8 18.15Z"/>
+      <g class="mi_not_started_bar mi_not_started_once" fill="white">
+        <g class="mi_not_started_bar mi_not_started_replay">
+          <rect x="7.6" y="7.1" width="2.4" height="9.4" rx="1.2"/>
+        </g>
+      </g>
+      <g class="mi_not_started_play mi_not_started_once" fill="white">
+        <g class="mi_not_started_play mi_not_started_replay">
+          <path d="M11.75 9.4C11.75 8.55 12.55 8.16 13.26 8.61L16.98 10.98C17.63 11.39 17.63 12.21 16.98 12.62L13.26 14.99C12.55 15.44 11.75 15.05 11.75 14.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
