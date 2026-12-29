@@ -1090,5 +1090,6 @@ const gallery = {
   "mi_border_top": [2, "border_top"],
   "mi_border_vertical": [2, "border_vertical"],
   "mi_grid_3x3": [2, "grid_3x3"],
-  "mi_grid_4x4": [2, "grid_4x4"]
+  "mi_grid_4x4": [2, "grid_4x4"],
+  "mi_grid_goldenratio": [2, "grid_goldenratio"]
 }

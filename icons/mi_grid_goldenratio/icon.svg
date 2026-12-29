@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grid_goldenratio" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.15" stroke-linecap="round">
+  <style>
+    @keyframes mi_grid_goldenratio_columns {
+      0% { transform: translateX(calc(var(--side) * 2.6px)) scale(1.09,.81) }
+      12% { transform: translateX(calc(var(--side) * 3px)) scale(1.14,.78) }
+      39% { transform: translateX(calc(var(--side) * -.19px)) scale(.89,1.045) }
+      55% { transform: translateX(calc(var(--side) * .43px)) scale(1.06,.94) }
+      70% { transform: translateX(calc(var(--side) * -.07px)) scale(.97,1.018) }
+      84% { transform: translateX(calc(var(--side) * .07px)) scale(1.01,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_grid_goldenratio_rows {
+      0%,14% { transform: translateY(calc(var(--side) * 2.6px)) scale(.81,1.09) }
+      24% { transform: translateY(calc(var(--side) * 3px)) scale(.78,1.14) }
+      51% { transform: translateY(calc(var(--side) * -.19px)) scale(1.045,.89) }
+      66% { transform: translateY(calc(var(--side) * .43px)) scale(.94,1.06) }
+      79% { transform: translateY(calc(var(--side) * -.07px)) scale(1.018,.97) }
+      90% { transform: translateY(calc(var(--side) * .07px)) scale(.99,1.01) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_grid_goldenratio g { transform-origin: var(--pivot) }
+      svg.mi_grid_goldenratio > g,
+      svg.mi_grid_goldenratio:hover > g > g {
+        animation: var(--motion) .8s cubic-bezier(.38,0,.24,1) both;
+      }
+    }
+  </style>
+  <g stroke="#48B5FF" style="--motion:mi_grid_goldenratio_columns;--side:-1;--pivot:9.9px 12px">
+    <g><path d="M9.9 2.875V21.125"/></g>
+  </g>
+  <g stroke="#48B5FF" style="--motion:mi_grid_goldenratio_columns;--side:1;--pivot:14.1px 12px">
+    <g><path d="M14.1 2.875V21.125"/></g>
+  </g>
+  <g stroke="#0985F8" style="--motion:mi_grid_goldenratio_rows;--side:-1;--pivot:12px 9.9px">
+    <g><path d="M2.875 9.9H21.125"/></g>
+  </g>
+  <g stroke="#0985F8" style="--motion:mi_grid_goldenratio_rows;--side:1;--pivot:12px 14.1px">
+    <g><path d="M2.875 14.1H21.125"/></g>
+  </g>
+</svg>
