@@ -1571,5 +1571,6 @@ const gallery = {
   "mi_sports_bar": [7, "sports_bar"],
   "mi_wine_bar": [7, "wine_bar"],
   "mi_room_service": [7, "room_service"],
-  "mi_egg": [7, "egg"]
+  "mi_egg": [7, "egg"],
+  "mi_egg_alt": [7, "egg_alt"]
 }
