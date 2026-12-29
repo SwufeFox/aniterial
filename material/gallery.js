@@ -591,5 +591,6 @@ const gallery = {
   "mi_laptop": [4, "laptop"],
   "mi_laptop_chromebook": [4, "laptop_chromebook"],
   "mi_laptop_mac": [4, "laptop_mac"],
-  "mi_laptop_windows": [4, "laptop_windows"]
+  "mi_laptop_windows": [4, "laptop_windows"],
+  "mi_install_desktop": [4, "install_desktop"]
 }
