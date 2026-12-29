@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_spatial_audio" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @keyframes mi_spatial_audio_emit {
+      0% { transform:scale(.56); opacity:.3 }
+      22% { transform:scale(1.21); opacity:1 }
+      41% { transform:scale(.88) }
+      60% { transform:scale(1.07) }
+      78%,100% { transform:none }
+    }
+    @keyframes mi_spatial_audio_travel {
+      0%,10% { transform:scale(.74); opacity:.22 }
+      36% { transform:scale(1.11); opacity:1 }
+      58% { transform:scale(.92) }
+      77% { transform:scale(1.035) }
+      96%,100% { transform:none }
+    }
+    @keyframes mi_spatial_audio_listen {
+      0%,9%,100% { transform:none }
+      23% { transform:rotate(5deg) scale(.97,1.04) }
+      44% { transform:translateY(.38px) rotate(-11deg) scale(1.06,.92) }
+      64% { transform:rotate(6deg) scale(.96,1.06) }
+      83% { transform:rotate(-2deg) scale(1.02,.98) }
+    }
+    @keyframes mi_spatial_audio_bounce {
+      0%,26%,100% { transform:none }
+      48% { transform:scale(1.055,.9) }
+      68% { transform:scale(.965,1.055) }
+      87% { transform:scale(1.012,.985) }
+    }
+    .mi_spatial_audio_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_spatial_audio .mi_spatial_audio_part,
+      svg.mi_spatial_audio:hover .mi_spatial_audio_part > g {
+        animation:var(--mi_spatial_audio_motion) .8s cubic-bezier(.36,0,.22,1) both;
+      }
+    }
+  </style>
+  <g class="mi_spatial_audio_part" style="--mi_spatial_audio_motion:mi_spatial_audio_bounce;transform-origin:9.7px 22px">
+    <g>
+      <path d="M1.7 20.9v-1.46c0-1.31.8-2.48 2-3.02a13.4 13.4 0 0 1 12 0c1.2.54 2 1.71 2 3.02v1.46c0 .7-.4 1.1-1.1 1.1H2.8c-.7 0-1.1-.4-1.1-1.1Z"/>
+      <path fill="#DE410C" d="M9.7 15a13.4 13.4 0 0 1 6 1.42c1.2.54 2 1.71 2 3.02v1.46c0 .7-.4 1.1-1.1 1.1h-1.5c-.06-3.67-2.3-6.35-5.4-7Z"/>
+    </g>
+  </g>
+  <g class="mi_spatial_audio_part" style="--mi_spatial_audio_motion:mi_spatial_audio_listen;transform-origin:9.7px 14px">
+    <g><circle cx="9.7" cy="10" r="4.05"/></g>
+  </g>
+  <g fill="none" stroke-width="2.3" stroke-linecap="round">
+    <g class="mi_spatial_audio_part" style="--mi_spatial_audio_motion:mi_spatial_audio_travel;transform-origin:21.45px 2.65px">
+      <g><path stroke="#FF602D" d="M14.5 2.65a8 8 0 0 0 6.95 6.95"/></g>
+    </g>
+    <g class="mi_spatial_audio_part" style="--mi_spatial_audio_motion:mi_spatial_audio_emit;transform-origin:21.45px 2.65px">
+      <g><path stroke="#DE410C" d="M18.55 2.65a4 4 0 0 0 2.9 2.9"/></g>
+    </g>
+  </g>
+</svg>
