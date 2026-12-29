@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_deblur" fill="#FF4769">
+  <style>
+    @keyframes mi_deblur_outer {
+      0%, 62%, 100% { transform: none; opacity: 1 }
+      13% { transform: translateX(-.52px) scale(1.45,.8); opacity: .42 }
+      29% { transform: translateX(.5px) scale(.8,1.2); opacity: 1 }
+      45% { transform: translateX(-.14px) scale(1.1,.94) }
+    }
+    @keyframes mi_deblur_middle {
+      0%, 8%, 73%, 100% { transform: none; opacity: 1 }
+      23% { transform: translateX(-.28px) scale(1.34,.85); opacity: .46 }
+      39% { transform: translateX(.35px) scale(.82,1.1); opacity: 1 }
+      54% { transform: translateX(-.1px) scale(1.08,.96) }
+    }
+    @keyframes mi_deblur_inner {
+      0%, 17%, 85%, 100% { transform: none; opacity: 1 }
+      34% { transform: translateX(-.17px) scale(1.22,.85); opacity: .52 }
+      51% { transform: translateX(.56px) scale(.86,1.07); opacity: 1 }
+      66% { transform: translateX(-.1px) scale(1.06,.97) }
+    }
+    @keyframes mi_deblur_edge {
+      0%, 32%, 100% { transform: none; opacity: 1 }
+      53% { transform: translateX(1px) scale(.78,1.07); opacity: .76 }
+      68% { transform: translateX(-.11px) scale(1.1,.93); opacity: 1 }
+      82% { transform: translateX(.13px) scale(.97,1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_deblur_part, svg.mi_deblur:hover .mi_deblur_part > g {
+        transform-origin: var(--mi_deblur_x) 12px;
+        animation: var(--mi_deblur_motion) .8s cubic-bezier(.35,0,.25,1) both;
+      }
+      svg.mi_deblur:hover .mi_deblur_part { animation-duration: 0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_deblur_part" style="--mi_deblur_x:2.65px;--mi_deblur_motion:mi_deblur_outer">
+    <g>
+      <circle cx="2.65" cy="10" r=".78"/>
+      <circle cx="2.65" cy="14" r=".78"/>
+    </g>
+  </g>
+  <g class="mi_deblur_part" style="--mi_deblur_x:6.05px;--mi_deblur_motion:mi_deblur_middle">
+    <g>
+      <circle cx="6.05" cy="6.2" r="1.14"/>
+      <circle cx="6.05" cy="10" r="1.14"/>
+      <circle cx="6.05" cy="14" r="1.14"/>
+      <circle cx="6.05" cy="17.8" r="1.14"/>
+    </g>
+  </g>
+  <g class="mi_deblur_part" style="--mi_deblur_x:9.85px;--mi_deblur_motion:mi_deblur_inner">
+    <g>
+      <circle cx="9.85" cy="2.5" r=".78"/>
+      <circle cx="9.85" cy="6.2" r="1.14"/>
+      <circle cx="9.85" cy="10" r="1.56" fill="#977AFF"/>
+      <circle cx="9.85" cy="14" r="1.56" fill="#977AFF"/>
+      <circle cx="9.85" cy="17.8" r="1.14"/>
+      <circle cx="9.85" cy="21.5" r=".78"/>
+    </g>
+  </g>
+  <g class="mi_deblur_part" style="--mi_deblur_x:12.15px;--mi_deblur_motion:mi_deblur_edge">
+    <g>
+      <path d="M12.15 2.73C12.15 2.3 12.5 1.98 12.92 2.01A10.02 10.02 0 0 1 12.92 21.99C12.5 22.02 12.15 21.7 12.15 21.27Z"/>
+    </g>
+  </g>
+</svg>

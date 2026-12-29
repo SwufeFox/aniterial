@@ -1335,5 +1335,6 @@ const gallery = {
   "mi_blur_circular": [4, "blur_circular"],
   "mi_blur_linear": [4, "blur_linear"],
   "mi_blur_off": [4, "blur_off"],
-  "mi_blur_on": [4, "blur_on"]
+  "mi_blur_on": [4, "blur_on"],
+  "mi_deblur": [4, "deblur"]
 }
