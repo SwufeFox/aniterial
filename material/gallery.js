@@ -855,5 +855,6 @@ const gallery = {
   "mi_download_for_offline": [4, "download_for_offline"],
   "mi_offline_bolt": [4, "offline_bolt"],
   "mi_offline_pin": [4, "offline_pin"],
-  "mi_arrow_outward": [1, "arrow_outward"]
+  "mi_arrow_outward": [1, "arrow_outward"],
+  "mi_arrow_right_alt": [1, "arrow_right_alt"]
 }
