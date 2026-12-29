@@ -895,5 +895,6 @@ const gallery = {
   "mi_unfold_less": [1, "unfold_less"],
   "mi_unfold_less_double": [1, "unfold_less_double"],
   "mi_unfold_more": [1, "unfold_more"],
-  "mi_unfold_more_double": [1, "unfold_more_double"]
+  "mi_unfold_more_double": [1, "unfold_more_double"],
+  "mi_zoom_in_map": [1, "zoom_in_map"]
 }
