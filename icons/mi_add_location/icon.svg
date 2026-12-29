@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_location" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_add_location_land {
+      0%, 100% { transform: none }
+      10% { transform: scale(1.06,.9) }
+      27% { transform: translateY(-5.2px) scale(.84,.79); animation-timing-function: ease-in }
+      43% { transform: scale(.93,1.04); animation-timing-function: ease-out }
+      51% { transform: scale(1.14,.82) }
+      65% { transform: scale(.95,1.05) }
+      78% { transform: scale(1.025,.966) }
+      90% { transform: scale(.994,1.01) }
+    }
+    @keyframes mi_add_location_bloom {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.45px) scale(.85) }
+      42% { transform: translateY(-.55px) rotate(-19deg) scale(.43) }
+      52% { transform: translateY(.86px) rotate(-16deg) scale(.57,.46) }
+      68% { transform: translateY(-.42px) rotate(8deg) scale(1.24) }
+      81% { transform: translateY(.15px) rotate(-4deg) scale(.91) }
+      92% { transform: rotate(1deg) scale(1.035) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_add_location_pin, .mi_add_location_pin > g { transform-origin: 12px 22px }
+      .mi_add_location_plus, .mi_add_location_plus > g { transform-origin: 12px 10px }
+      .mi_add_location_pin > g, svg.mi_add_location:hover .mi_add_location_pin {
+        animation: mi_add_location_land .8s ease-in-out
+      }
+      .mi_add_location_plus > g, svg.mi_add_location:hover .mi_add_location_plus {
+        animation: mi_add_location_bloom .8s ease-in-out
+      }
+      svg.mi_add_location:hover .mi_add_location_pin > g,
+      svg.mi_add_location:hover .mi_add_location_plus > g { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_add_location_pin">
+    <g>
+      <path fill="#FF4769" d="M12 2C16.46 2 20 5.52 20 9.95C20 13.49 17.26 17.5 14.2 20.56Q12 21.7 9.8 20.56C6.74 17.5 4 13.49 4 9.95C4 5.52 7.54 2 12 2Z"/>
+      <path fill="#D71855" d="M9.8 20.56Q12 19.23 14.2 20.56C13.43 21.33 12.69 22 12 22S10.57 21.33 9.8 20.56Z"/>
+      <g class="mi_add_location_plus">
+        <g>
+          <path d="M9 10H15M12 7V13" fill="none" stroke="#FFF" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
