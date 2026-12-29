@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_filter_drama" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_filter_drama_roll {
+      0%,100% { transform: none }
+      18% { transform: translate(-1.55px,1.3px) rotate(-12deg) scale(.92,.8) }
+      43% { transform: translate(1.6px,-1.35px) rotate(8deg) scale(.925,1.12) }
+      64% { transform: translate(-.32px,.45px) rotate(-3deg) scale(1.027,.935) }
+      82% { transform: translate(.14px,-.17px) rotate(1deg) scale(.989,1.025) }
+    }
+    @keyframes mi_filter_drama_curl {
+      0%,9%,100% { stroke-dasharray: 5.42 20 }
+      27% { stroke-dasharray: 1.35 20 }
+      55% { stroke-dasharray: 8.2 20 }
+      74% { stroke-dasharray: 4.76 20 }
+      88% { stroke-dasharray: 5.69 20 }
+    }
+    .mi_filter_drama_body,.mi_filter_drama_wind { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_filter_drama_body,svg.mi_filter_drama:hover .mi_filter_drama_wind {
+        animation: mi_filter_drama_roll .8s ease-in-out
+      }
+      svg.mi_filter_drama:hover .mi_filter_drama_body { transform: none !important }
+      .mi_filter_drama_lobe,svg.mi_filter_drama:hover .mi_filter_drama_tip {
+        animation: mi_filter_drama_curl .8s ease-in-out
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_filter_drama_body" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi_filter_drama_wind">
+      <path stroke="#22CA91" d="M7.1 9.35Q7.66 9.35 8.18 9.47C8.86 7.34 10.71 5.95 13 5.95C15.78 5.95 17.9 8.11 17.9 10.9C19.93 10.9 21.45 12.47 21.45 14.45C21.45 16.42 19.89 18 17.85 18H7.02C4.49 18 2.55 16.1 2.55 13.65C2.55 11.21 4.51 9.35 7.1 9.35Z"/>
+      <g class="mi_filter_drama_lobe" stroke="#08A875" stroke-dasharray="5.42 20">
+        <path class="mi_filter_drama_tip" d="M7.1 9.35C9.11 9.35 10.7 10.56 11.17 12.35C11.52 13.69 10.85 14.99 9.38 15.13"/>
+      </g>
+    </g>
+  </g>
+</svg>
