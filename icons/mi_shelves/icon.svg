@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_shelves" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_shelves_upper { --wait:0ms; --start:4.6px; --drift:1.5px; --tilt:6deg; transform-origin:10px 11px }
+    .mi_shelves_lower { --wait:220ms; --start:-4.6px; --drift:-1.5px; --tilt:-6deg; transform-origin:14px 18.5px }
+    .mi_shelves_bin { fill:#7045E8; transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_shelves_level { animation:mi_shelves_spring 580ms ease-in-out var(--wait) backwards }
+      .mi_shelves_bin { animation:mi_shelves_place 580ms ease-in-out var(--wait) backwards }
+      svg.mi_shelves:hover .mi_shelves_level { animation-name:mi_shelves_spring,mi_shelves_flex }
+      svg.mi_shelves:hover .mi_shelves_bin { animation-name:mi_shelves_place,mi_shelves_lift }
+    }
+    @keyframes mi_shelves_place {
+      0% { opacity:0; transform:translate(var(--start),-2px) rotate(var(--tilt)) scale(.25) }
+      19% { opacity:1; transform:translate(var(--drift),-1.1px) rotate(var(--tilt)) scale(.88) }
+      34% { transform:none }
+      42% { transform:scale(1.12,.78) }
+      57% { transform:translateY(-.5px) scale(.95,1.06) }
+      71% { transform:scale(1.04,.93) }
+      85% { transform:scale(.99,1.02) }
+      100% { transform:none }
+    }
+    @keyframes mi_shelves_spring {
+      0%,34%,100% { transform:none }
+      42% { transform:translateY(.5px) }
+      57% { transform:translateY(-.18px) }
+      71% { transform:translateY(.09px) }
+    }
+    @keyframes mi_shelves_lift {
+      0%,34%,100% { transform:none }
+      8% { transform:scale(1.06,.88) }
+      21% { transform:translate(var(--start),-1.3px) rotate(var(--tilt)) scale(.8) }
+      42% { transform:scale(1.13,.76) }
+      57% { transform:translateY(-.46px) scale(.94,1.06) }
+      71% { transform:scale(1.04,.93) }
+      85% { transform:scale(.99,1.02) }
+    }
+    @keyframes mi_shelves_flex {
+      0%,34%,100% { transform:none }
+      8% { transform:translateY(.21px) }
+      21% { transform:translateY(-.16px) }
+      42% { transform:translateY(.52px) }
+      57% { transform:translateY(-.2px) }
+      71% { transform:translateY(.09px) }
+    }
+  </style>
+  <g>
+    <rect x="3" y="1.5" width="2.4" height="21" rx="1.2"/>
+    <rect x="18.6" y="1.5" width="2.4" height="21" rx="1.2"/>
+    <rect x="4" y="3.5" width="16" height="2" rx="1"/>
+  </g>
+  <g class="mi_shelves_level mi_shelves_upper">
+    <g class="mi_shelves_bin">
+      <rect x="7" y="7" width="6" height="4.3" rx="1"/>
+    </g>
+    <rect x="4" y="11" width="16" height="2" rx="1"/>
+  </g>
+  <g class="mi_shelves_level mi_shelves_lower">
+    <g class="mi_shelves_bin">
+      <rect x="11" y="14.5" width="6" height="4.3" rx="1"/>
+    </g>
+    <rect x="4" y="18.5" width="16" height="2" rx="1"/>
+  </g>
+</svg>

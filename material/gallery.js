@@ -1630,5 +1630,6 @@ const gallery = {
   "mi_countertops": [7, "countertops"],
   "mi_curtains": [7, "curtains"],
   "mi_curtains_closed": [7, "curtains_closed"],
-  "mi_fence": [7, "fence"]
+  "mi_fence": [7, "fence"],
+  "mi_shelves": [7, "shelves"]
 }
