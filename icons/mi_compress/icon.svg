@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_compress" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    svg.mi_compress .arrow, svg.mi_compress .press { transform-origin: 12px 7.8px }
+    svg.mi_compress .bar, svg.mi_compress .bounce { transform-origin: 12px 10px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_compress .arrow, svg.mi_compress:hover .press {
+        animation: mi_compress-press .8s cubic-bezier(.32,0,.34,1);
+      }
+      svg.mi_compress .bar, svg.mi_compress:hover .bounce {
+        animation: mi_compress-bounce .8s cubic-bezier(.34,0,.29,1);
+      }
+      svg.mi_compress:hover .arrow, svg.mi_compress:hover .bar { animation-duration: 0s }
+    }
+    @keyframes mi_compress-press {
+      0%, 100% { transform: none }
+      16% { transform: translateY(-.84px) scale(1.05,.95); animation-timing-function: ease-in }
+      31% { transform: translateY(.85px) scale(.91,1.08) }
+      42% { transform: translateY(1.44px) scale(1.16,.7) }
+      61% { transform: translateY(-.44px) scale(.95,1.055) }
+      76% { transform: translateY(.35px) scale(1.05,.93) }
+      90% { transform: translateY(-.09px) scale(.99,1.01) }
+    }
+    @keyframes mi_compress-bounce {
+      0%, 30%, 100% { transform: none }
+      44% { transform: translateY(.52px) scale(1.18,.75) }
+      65% { transform: translateY(-.39px) scale(.93,1.13) }
+      80% { transform: translateY(.16px) scale(1.04,.94) }
+      92% { transform: translateY(-.05px) scale(.99,1.02) }
+    }
+  </style>
+  <g class="arrow">
+    <g class="press">
+      <rect x="10.65" y="1.5" width="2.7" height="4.1" rx="1.35"/>
+      <path fill="#693FDB" d="M9.55 3.88h4.9c.74 0 1.11.9.57 1.41L12.6 7.56c-.34.32-.86.32-1.2 0L8.98 5.29c-.54-.51-.17-1.41.57-1.41Z"/>
+    </g>
+  </g>
+  <g class="bar">
+    <g class="bounce">
+      <rect x="3.5" y="8.9" width="17" height="2.25" rx="1.125"/>
+    </g>
+  </g>
+  <g transform="translate(0 24) scale(1 -1)">
+    <g class="bar">
+      <g class="bounce">
+        <rect x="3.5" y="8.9" width="17" height="2.25" rx="1.125"/>
+      </g>
+    </g>
+    <g class="arrow">
+      <g class="press">
+        <rect x="10.65" y="1.5" width="2.7" height="4.1" rx="1.35"/>
+        <path fill="#693FDB" d="M9.55 3.88h4.9c.74 0 1.11.9.57 1.41L12.6 7.56c-.34.32-.86.32-1.2 0L8.98 5.29c-.54-.51-.17-1.41.57-1.41Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
