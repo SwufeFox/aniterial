@@ -1794,5 +1794,6 @@ const gallery = {
   "mi_emoji_objects": [7, "emoji_objects"],
   "mi_monitor_heart": [6, "monitor_heart"],
   "mi_monitor_weight": [6, "monitor_weight"],
-  "mi_personal_injury": [6, "personal_injury"]
+  "mi_personal_injury": [6, "personal_injury"],
+  "mi_sick": [6, "sick"]
 }
