@@ -1051,5 +1051,6 @@ const gallery = {
   "mi_font_download_off": [2, "font_download_off"],
   "mi_text_decrease": [2, "text_decrease"],
   "mi_text_fields": [2, "text_fields"],
-  "mi_text_format": [2, "text_format"]
+  "mi_text_format": [2, "text_format"],
+  "mi_text_increase": [2, "text_increase"]
 }

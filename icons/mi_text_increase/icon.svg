@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_text_increase">
+  <style>
+    @keyframes mi_text_increase_grow {
+      0%, 8%, 100% { transform: scale(1) }
+      26% { transform: scale(.82,.68) }
+      49% { transform: scale(1.11,1.23) }
+      66% { transform: scale(1.05,.94) }
+      82% { transform: scale(.99,1.04) }
+    }
+    @keyframes mi_text_increase_tap {
+      0%, 86%, 100% { transform: translateY(0) scale(1) }
+      11% { transform: translateY(-.7px) scale(1.1) }
+      23% { transform: translateY(.65px) scale(.86,.72) }
+      40% { transform: translateY(-.55px) scale(1.14,1.22) }
+      56% { transform: translateY(.2px) scale(.97,.91) }
+      71% { transform: translateY(-.07px) scale(1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_text_increase_letter, .mi_text_increase_letter > g { transform-origin: 7.6px 18.9px }
+      .mi_text_increase_plus, .mi_text_increase_plus > g { transform-origin: 18.75px 12px }
+      .mi_text_increase_letter, svg.mi_text_increase:hover .mi_text_increase_letter > g {
+        animation: mi_text_increase_grow .8s ease-in-out;
+      }
+      .mi_text_increase_plus, svg.mi_text_increase:hover .mi_text_increase_plus > g {
+        animation: mi_text_increase_tap .8s ease-in-out;
+      }
+      svg.mi_text_increase:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_text_increase_letter">
+    <g>
+      <path fill="#FFC544" fill-rule="evenodd" d="
+        M7.6 5.1
+        C8.4 5.1 9.05 5.56 9.35 6.33
+        L13.61 17.22
+        C13.93 18.04 13.33 18.9 12.48 18.9
+        C11.96 18.9 11.51 18.59 11.32 18.09
+        L10.27 15.28 H4.93 L3.88 18.09
+        C3.69 18.59 3.24 18.9 2.72 18.9
+        C1.87 18.9 1.27 18.04 1.59 17.22
+        L5.85 6.33 C6.15 5.56 6.8 5.1 7.6 5.1 Z
+        M7.42 8.46 Q7.6 7.98 7.78 8.46
+        L9.51 13.15 H5.69 Z"/>
+    </g>
+  </g>
+  <g class="mi_text_increase_plus">
+    <g>
+      <path d="M16 12H21.5 M18.75 9.25V14.75" fill="none" stroke="#FF8700" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
