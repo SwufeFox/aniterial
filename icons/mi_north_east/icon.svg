@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_north_east" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    svg.mi_north_east .flight { --ne-move: mi_north_east_flight }
+    svg.mi_north_east .shaft { --ne-move: mi_north_east_shaft }
+    svg.mi_north_east .head { --ne-move: mi_north_east_head }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_north_east .play, svg.mi_north_east:hover .replay {
+        transform-origin: 19.5px 4.5px;
+        animation: var(--ne-move) 0.8s ease-in-out;
+      }
+      svg.mi_north_east:hover .play { animation-duration: 0s }
+    }
+    @keyframes mi_north_east_flight {
+      0%, 100% { transform: translate(0,0) }
+      20% { transform: translate(-2.8px,2.8px) }
+      43% { transform: translate(1.95px,-1.95px) }
+      64% { transform: translate(-.6px,.6px) }
+      81% { transform: translate(.25px,-.25px) }
+    }
+    @keyframes mi_north_east_shaft {
+      0%, 100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+      20% { transform: rotate(-45deg) scale(.82,1.13) rotate(45deg) }
+      43% { transform: rotate(-45deg) scale(1.15,.91) rotate(45deg) }
+      58% { transform: rotate(-45deg) scale(.86,1.08) rotate(45deg) }
+      73% { transform: rotate(-45deg) scale(1.04,.98) rotate(45deg) }
+      88% { transform: rotate(-45deg) scale(.985,1.01) rotate(45deg) }
+    }
+    @keyframes mi_north_east_head {
+      0%, 100% { transform: scale(1) }
+      23% { transform: scale(1.08) }
+      39% { transform: scale(.91) }
+      52% { transform: scale(1.07) }
+      68% { transform: scale(.97) }
+      84% { transform: scale(1.015) }
+    }
+  </style>
+  <g class="flight play">
+    <g class="replay">
+      <g class="shaft play">
+        <g class="replay">
+          <path stroke="#339CFF" d="M4.5 19.5 18.7 5.3"/>
+        </g>
+      </g>
+      <g class="head play">
+        <g class="replay">
+          <path stroke="#0085FF" d="M11.5 4.5h8v8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
