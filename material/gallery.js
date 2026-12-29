@@ -1060,5 +1060,6 @@ const gallery = {
   "mi_text_rotation_down": [2, "text_rotation_down"],
   "mi_text_rotation_none": [2, "text_rotation_none"],
   "mi_title": [2, "title"],
-  "mi_subscript": [2, "subscript"]
+  "mi_subscript": [2, "subscript"],
+  "mi_superscript": [2, "superscript"]
 }

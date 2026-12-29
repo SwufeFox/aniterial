@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_superscript" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_superscript_stretch {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.075, .88); }
+      31% { transform: scale(.925, 1.115); }
+      49% { transform: scale(1.04, .955); }
+      65% { transform: scale(.984, 1.025); }
+      81% { transform: scale(1.008, .99); }
+    }
+    @keyframes mi_superscript_raise {
+      0% { transform: translateY(var(--mi_superscript_start, 9.5px)); }
+      25% { transform: translateY(10.8px) scale(1.08, .9); animation-timing-function: ease-in; }
+      39% { transform: translateY(4.7px) scale(.94, 1.13); animation-timing-function: ease-out; }
+      53% { transform: translateY(-1.05px) scale(.98, 1.04); }
+      68% { transform: translateY(.55px) scale(1.07, .92); }
+      82% { transform: translateY(-.22px) scale(.98, 1.03); }
+      100% { transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_superscript_base, svg.mi_superscript:hover .mi_superscript_base > path {
+        transform-origin: 7.95px 20.8px;
+        animation: mi_superscript_stretch .8s ease-in-out;
+      }
+      .mi_superscript_power, svg.mi_superscript:hover .mi_superscript_power > path {
+        transform-origin: 19.15px 6.1px;
+        animation: mi_superscript_raise .8s ease-in-out;
+      }
+      svg.mi_superscript:hover > g { transform: none !important; }
+      svg.mi_superscript:hover .mi_superscript_power > path { --mi_superscript_start: 0px; }
+    }
+  </style>
+  <g class="mi_superscript_base" stroke="#FFC544" stroke-width="2.75">
+    <path d="M3 6.575 12.9 19.425 M12.9 6.575 3 19.425"/>
+  </g>
+  <g class="mi_superscript_power" stroke="#FF8700" stroke-width="1.8">
+    <path d="M17 4.62C17.3 3.75 18.1 3.3 19.08 3.3C20.28 3.3 21.09 4.02 21.09 5.02C21.09 5.75 20.69 6.17 20.03 6.71L16.9 8.9H21.4"/>
+  </g>
+</svg>
