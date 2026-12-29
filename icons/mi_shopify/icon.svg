@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_shopify" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_shopify_bag { --mi_shopify_move:mi_shopify_lift; --mi_shopify_pivot:12px 8px }
+    .mi_shopify_back { --mi_shopify_move:mi_shopify_pull; --mi_shopify_pivot:12.5px 7px }
+    .mi_shopify_front { --mi_shopify_move:mi_shopify_tug; --mi_shopify_pivot:9.5px 7.8px }
+    .mi_shopify_fold { --mi_shopify_move:mi_shopify_flex; --mi_shopify_pivot:16.85px 14px }
+    .mi_shopify_mark { --mi_shopify_move:mi_shopify_bob; --mi_shopify_pivot:10.2px 14.3px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_shopify_start, svg.mi_shopify:hover .mi_shopify_start > g {
+        animation:var(--mi_shopify_move) .8s ease-in-out;
+        transform-origin:var(--mi_shopify_pivot);
+      }
+      svg.mi_shopify:hover .mi_shopify_start { transform:none !important }
+    }
+    @keyframes mi_shopify_lift {
+      0%,100% { transform:none }
+      13% { transform:translateY(1px) scale(1.045,.93) }
+      29% { transform:translateY(-.48px) rotate(-2deg) scale(.965,1.025) }
+      44% { transform:translateY(-1.55px) rotate(-3.5deg) scale(.99,.96) }
+      62% { transform:translateY(1.3px) rotate(.8deg) scale(1.065,.91) }
+      76% { transform:translateY(-.28px) rotate(1.2deg) scale(.985,1.015) }
+      89% { transform:translateY(.15px) scale(1.008,.99) }
+    }
+    @keyframes mi_shopify_pull {
+      0%,100% { transform:none }
+      13% { transform:scale(.97,1.21) }
+      29% { transform:scaleY(.99) }
+      42% { transform:scaleY(.91) }
+      57% { transform:scaleY(1.09) }
+      66% { transform:scaleY(.79) }
+      78% { transform:scaleY(1.08) }
+      90% { transform:scaleY(.97) }
+    }
+    @keyframes mi_shopify_tug {
+      0%,100% { transform:none }
+      17% { transform:scale(.97,1.24) }
+      32% { transform:scaleY(1.02) }
+      46% { transform:scaleY(.86) }
+      60% { transform:scaleY(1.14) }
+      70% { transform:scaleY(.76) }
+      82% { transform:scaleY(1.1) }
+      93% { transform:scaleY(.98) }
+    }
+    @keyframes mi_shopify_flex {
+      0%,100% { transform:none }
+      17% { transform:scaleX(1.06) }
+      39% { transform:scaleX(.86) }
+      52% { transform:scaleX(.96) }
+      67% { transform:scaleX(1.09) }
+      81% { transform:scaleX(.96) }
+    }
+    @keyframes mi_shopify_bob {
+      0%,13%,100% { transform:none }
+      33% { transform:translateY(.52px) rotate(3deg) }
+      54% { transform:translateY(-.4px) rotate(-3deg) }
+      68% { transform:translateY(.42px) scale(1.05,.94) }
+      83% { transform:translateY(-.14px) scale(.98,1.03) }
+    }
+  </style>
+  <g class="mi_shopify_start mi_shopify_bag">
+    <g>
+      <g fill="none" stroke="#007D68" stroke-width="1.5" stroke-linecap="round">
+        <g class="mi_shopify_start mi_shopify_back">
+          <g><path d="M9.1 8.5C9.1 4.86 10.52 2.6 12.86 2.6C14.9 2.6 16 4.52 16.06 7.28"/></g>
+        </g>
+        <g class="mi_shopify_start mi_shopify_front">
+          <g><path d="M6.22 9.56C6.22 5.82 7.66 3.62 9.96 3.62C12.05 3.62 13.1 5.64 13.14 8.38"/></g>
+        </g>
+      </g>
+      <g class="mi_shopify_start mi_shopify_fold">
+        <g><path fill="#007D68" d="M16.85 5.58C17.34 5.58 17.72 5.74 18.12 6.01L18.8 6.48Q19.45 6.92 19.6 7.74L21.9 19.31C22.08 20.25 21.64 20.99 20.77 21.29L17.55 22.32Q17.22 22.43 16.85 22.43L15.9 21.8V6.3Z"/></g>
+      </g>
+      <path fill="#22CA91" d="M16.85 5.58V22.43Q16.56 22.43 16.3 22.4L3.67 21.05C2.54 20.93 1.88 20.05 2.08 18.97L4.03 9.63Q4.29 8.34 5.6 8.04L16.23 5.65Q16.55 5.58 16.85 5.58Z"/>
+      <g class="mi_shopify_start mi_shopify_mark">
+        <g><path fill="#fff" d="M14.46 9.23Q14.85 9.46 14.64 9.87L13.8 11.42Q13.6 11.79 13.19 11.59C12.61 11.31 12 11.09 11.41 11.09C10.47 11.09 9.88 11.49 9.88 12.1C9.88 13.36 13.7 13.34 13.7 16.24C13.7 18.65 11.85 20.09 9.14 20.09C7.86 20.09 6.55 19.69 5.66 18.99Q5.34 18.73 5.56 18.36L6.47 16.9Q6.71 16.52 7.1 16.78C7.86 17.29 8.65 17.54 9.26 17.54C10.06 17.54 10.58 17.18 10.58 16.57C10.58 15.13 6.85 15.29 6.85 12.38C6.85 10.14 8.81 8.56 11.59 8.56C12.66 8.56 13.68 8.8 14.46 9.23Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

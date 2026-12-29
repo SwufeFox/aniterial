@@ -1512,5 +1512,6 @@ const gallery = {
   "mi_shopping_cart_checkout": [7, "shopping_cart_checkout"],
   "mi_shop": [7, "shop"],
   "mi_shop_2": [7, "shop_2"],
-  "mi_shop_two": [7, "shop_two"]
+  "mi_shop_two": [7, "shop_two"],
+  "mi_shopify": [7, "shopify"]
 }
