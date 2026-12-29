@@ -1658,5 +1658,6 @@ const gallery = {
   "mi_construction": [7, "construction"],
   "mi_engineering": [7, "engineering"],
   "mi_hardware": [7, "hardware"],
-  "mi_home_repair_service": [7, "home_repair_service"]
+  "mi_home_repair_service": [7, "home_repair_service"],
+  "mi_plumbing": [7, "plumbing"]
 }
