@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_blur_on" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_blur_on circle {
+      animation-duration: .8s;
+      animation-timing-function: ease-in-out;
+    }
+    .mi_blur_on_core circle { animation-name: mi_blur_on_focus }
+    .mi_blur_on_middle circle { animation-name: mi_blur_on_spread }
+    .mi_blur_on_outer circle { animation-name: mi_blur_on_echo }
+    svg.mi_blur_on:hover .mi_blur_on_core circle { animation-name: mi_blur_on_focus_hover }
+    svg.mi_blur_on:hover .mi_blur_on_middle circle { animation-name: mi_blur_on_spread_hover }
+    svg.mi_blur_on:hover .mi_blur_on_outer circle { animation-name: mi_blur_on_echo_hover }
+
+    @keyframes mi_blur_on_focus {
+      0% { transform: scale(.7,.58) }
+      17% { transform: scale(1.08,1.13) }
+      41% { transform: scale(.63,.69) }
+      72% { transform: scale(1.07,1.04) }
+      86% { transform: scale(.97,.96) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_blur_on_spread {
+      0%,100% { transform: scale(1) }
+      15% { transform: scale(.79,.7) }
+      33% { transform: scale(1.31,1.37) }
+      55% { transform: scale(.79,.85) }
+      78% { transform: scale(1.06,1.04) }
+    }
+    @keyframes mi_blur_on_echo {
+      0%,19%,100% { transform: scale(1) }
+      32% { transform: scale(.83,.78) }
+      51% { transform: scale(1.66,1.73) }
+      69% { transform: scale(.92,.84) }
+      84% { transform: scale(1.12,1.07) }
+    }
+    @keyframes mi_blur_on_focus_hover {
+      0% { transform: scale(.7,.58) }
+      17% { transform: scale(1.08,1.13) }
+      41% { transform: scale(.63,.69) }
+      72% { transform: scale(1.07,1.04) }
+      86% { transform: scale(.97,.96) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_blur_on_spread_hover {
+      0%,100% { transform: scale(1) }
+      15% { transform: scale(.79,.7) }
+      33% { transform: scale(1.31,1.37) }
+      55% { transform: scale(.79,.85) }
+      78% { transform: scale(1.06,1.04) }
+    }
+    @keyframes mi_blur_on_echo_hover {
+      0%,19%,100% { transform: scale(1) }
+      32% { transform: scale(.83,.78) }
+      51% { transform: scale(1.66,1.73) }
+      69% { transform: scale(.92,.84) }
+      84% { transform: scale(1.12,1.07) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_blur_on circle { animation: none !important }
+    }
+  </style>
+  <g class="mi_blur_on_core" fill="#977AFF">
+    <circle cx="10" cy="10" r="1.48" style="transform-origin:10px 10px"/>
+    <circle cx="14" cy="10" r="1.48" style="transform-origin:14px 10px"/>
+    <circle cx="10" cy="14" r="1.48" style="transform-origin:10px 14px"/>
+    <circle cx="14" cy="14" r="1.48" style="transform-origin:14px 14px"/>
+  </g>
+  <g class="mi_blur_on_middle">
+    <circle cx="6" cy="6" r="1.21" style="transform-origin:6px 6px"/>
+    <circle cx="10" cy="6" r="1.21" style="transform-origin:10px 6px"/>
+    <circle cx="14" cy="6" r="1.21" style="transform-origin:14px 6px"/>
+    <circle cx="18" cy="6" r="1.21" style="transform-origin:18px 6px"/>
+    <circle cx="6" cy="10" r="1.21" style="transform-origin:6px 10px"/>
+    <circle cx="18" cy="10" r="1.21" style="transform-origin:18px 10px"/>
+    <circle cx="6" cy="14" r="1.21" style="transform-origin:6px 14px"/>
+    <circle cx="18" cy="14" r="1.21" style="transform-origin:18px 14px"/>
+    <circle cx="6" cy="18" r="1.21" style="transform-origin:6px 18px"/>
+    <circle cx="10" cy="18" r="1.21" style="transform-origin:10px 18px"/>
+    <circle cx="14" cy="18" r="1.21" style="transform-origin:14px 18px"/>
+    <circle cx="18" cy="18" r="1.21" style="transform-origin:18px 18px"/>
+  </g>
+  <g class="mi_blur_on_outer">
+    <circle cx="10" cy="2.5" r=".88" style="transform-origin:10px 2.5px"/>
+    <circle cx="14" cy="2.5" r=".88" style="transform-origin:14px 2.5px"/>
+    <circle cx="2.5" cy="10" r=".88" style="transform-origin:2.5px 10px"/>
+    <circle cx="21.5" cy="10" r=".88" style="transform-origin:21.5px 10px"/>
+    <circle cx="2.5" cy="14" r=".88" style="transform-origin:2.5px 14px"/>
+    <circle cx="21.5" cy="14" r=".88" style="transform-origin:21.5px 14px"/>
+    <circle cx="10" cy="21.5" r=".88" style="transform-origin:10px 21.5px"/>
+    <circle cx="14" cy="21.5" r=".88" style="transform-origin:14px 21.5px"/>
+  </g>
+</svg>
