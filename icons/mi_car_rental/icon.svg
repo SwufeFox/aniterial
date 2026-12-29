@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_car_rental">
+  <style>
+    .mi_car_rental_key { --mi_car_rental_move:mi_car_rental_turn; transform-origin:12px 4.25px }
+    .mi_car_rental_tires { --mi_car_rental_move:mi_car_rental_flex; transform-origin:12px 22.5px }
+    .mi_car_rental_body { --mi_car_rental_move:mi_car_rental_bounce; transform-origin:12px 20.25px }
+    .mi_car_rental_light { --mi_car_rental_move:mi_car_rental_flash }
+    .mi_car_rental_motion > g { transform-origin:inherit }
+    .mi_car_rental_motion, svg.mi_car_rental:hover .mi_car_rental_motion > g {
+      animation:var(--mi_car_rental_move) .8s ease-in-out
+    }
+    svg.mi_car_rental:hover .mi_car_rental_motion { animation-duration:0s }
+    @keyframes mi_car_rental_turn {
+      0%,100% { transform:none }
+      12% { transform:translate(-.35px,-.25px) rotate(-7deg) }
+      31% { transform:translate(.48px,.2px) rotate(19deg) scale(1,.42) }
+      39% { transform:translate(.48px,.2px) rotate(17deg) scale(1,.48) }
+      56% { transform:translate(-.14px,-.47px) rotate(-5deg) scale(1,.94) }
+      72% { transform:rotate(3deg) scale(1,1.06) }
+      87% { transform:rotate(-1deg) }
+    }
+    @keyframes mi_car_rental_bounce {
+      0%,27%,100% { transform:none }
+      41% { transform:translateY(.48px) scale(1.06,.91) }
+      56% { transform:translateY(-.36px) scale(.965,1.045) }
+      70% { transform:translateY(.21px) scale(1.025,.967) }
+      84% { transform:translateY(-.09px) scale(.992,1.012) }
+    }
+    @keyframes mi_car_rental_flex {
+      0%,32%,100% { transform:none }
+      45% { transform:scale(1.07,.8) }
+      60% { transform:scale(.966,1.12) }
+      75% { transform:scale(1.026,.93) }
+      88% { transform:scale(.994,1.025) }
+    }
+    @keyframes mi_car_rental_flash {
+      0%,24%,90%,100% { transform:none; opacity:1 }
+      33%,55% { transform:scale(.72); opacity:.5 }
+      44% { transform:scale(1.36); opacity:1 }
+      66% { transform:scale(1.3); opacity:1 }
+      79% { transform:scale(.93); opacity:1 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_car_rental_motion, .mi_car_rental_motion > g { animation:none !important }
+    }
+  </style>
+  <g class="mi_car_rental_motion mi_car_rental_key" fill="#007D68">
+    <g>
+      <path fill-rule="evenodd" d="M10.31 3.25H18a1 1 0 0 1 0 2h-.7V6a1 1 0 0 1-2 0v-.75h-4.99a2.75 2.75 0 1 1 0-2ZM8.9 4.25a1.15 1.15 0 1 0-2.3 0 1.15 1.15 0 1 0 2.3 0Z"/>
+    </g>
+  </g>
+  <g class="mi_car_rental_motion mi_car_rental_tires" fill="#007D68">
+    <g>
+      <rect x="5.5" y="18.2" width="3.2" height="4.3" rx="1.25"/>
+      <rect x="15.3" y="18.2" width="3.2" height="4.3" rx="1.25"/>
+    </g>
+  </g>
+  <g class="mi_car_rental_motion mi_car_rental_body" fill="#fff">
+    <g>
+      <path fill="#22CA91" d="M8.55 8.55h6.9c1.12 0 1.84.5 2.25 1.54l1.42 3.61c1.02.56 1.58 1.49 1.58 2.71v.97c0 1.73-1.13 2.87-2.87 2.87H6.17c-1.74 0-2.87-1.14-2.87-2.87v-.97c0-1.22.56-2.15 1.58-2.71l1.42-3.61c.41-1.04 1.13-1.54 2.25-1.54Z"/>
+      <path d="M9.1 10.15h5.8c.55 0 .87.22 1.08.75l.76 1.95c.2.51-.08.95-.65.95H7.91c-.57 0-.85-.44-.65-.95l.76-1.95c.21-.53.53-.75 1.08-.75Z"/>
+      <g class="mi_car_rental_motion mi_car_rental_light" style="transform-origin:7.1px 16.95px">
+        <g><circle cx="7.1" cy="16.95" r="1.3"/></g>
+      </g>
+      <g class="mi_car_rental_motion mi_car_rental_light" style="transform-origin:16.9px 16.95px">
+        <g><circle cx="16.9" cy="16.95" r="1.3"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
