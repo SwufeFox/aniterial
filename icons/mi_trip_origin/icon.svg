@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_trip_origin" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF4769">
+  <style>
+    @keyframes mi_trip_origin_spring {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(.86,.69) }
+      37% { transform: scale(1.01,1.06) }
+      56% { transform: scale(.88,.91) }
+      74% { transform: scale(1.04,1.01) }
+      88% { transform: scale(.985,.99) }
+    }
+    @keyframes mi_trip_origin_ripple {
+      0%, 13% { opacity: 0; transform: scale(.2) }
+      23% { opacity: .85; transform: scale(.33) }
+      54% { opacity: .68; transform: scale(.95) }
+      76%, 100% { opacity: 0; transform: scale(1) }
+    }
+    @keyframes mi_trip_origin_orbit {
+      0%, 8% { transform: rotate(0deg) }
+      22% { transform: rotate(-18deg); animation-timing-function: cubic-bezier(.34,.04,.26,1) }
+      79% { transform: rotate(377deg) }
+      90% { transform: rotate(356deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_trip_origin .mi_trip_origin_start,
+      svg.mi_trip_origin:hover .mi_trip_origin_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_trip_origin_action) .8s ease-in-out;
+      }
+      .mi_trip_origin_ring { --mi_trip_origin_action: mi_trip_origin_spring }
+      .mi_trip_origin_wave { --mi_trip_origin_action: mi_trip_origin_ripple }
+      .mi_trip_origin_accent { --mi_trip_origin_action: mi_trip_origin_orbit }
+    }
+  </style>
+  <rect width="24" height="24" stroke="none" pointer-events="all"/>
+  <g class="mi_trip_origin_wave" stroke-width="1.4">
+    <circle class="mi_trip_origin_start" cx="12" cy="12" r="10.6" opacity="0"/>
+    <circle class="mi_trip_origin_replay" cx="12" cy="12" r="10.6" opacity="0"/>
+  </g>
+  <g class="mi_trip_origin_ring mi_trip_origin_start">
+    <g class="mi_trip_origin_replay">
+      <circle cx="12" cy="12" r="8" stroke-width="4"/>
+      <g class="mi_trip_origin_accent mi_trip_origin_start">
+        <g class="mi_trip_origin_replay">
+          <path d="M19.84 13.6 A8 8 0 0 1 12.8 19.96" stroke="#D71855" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
