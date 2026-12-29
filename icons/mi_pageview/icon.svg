@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pageview" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_pageview .page, svg.mi_pageview .page > g { transform-origin: 12px 12px }
+    svg.mi_pageview .glass, svg.mi_pageview .glass > g,
+    svg.mi_pageview .handle, svg.mi_pageview .handle > g { transform-origin: 11.1px 11.1px }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_pageview .page, svg.mi_pageview:hover .page > g { animation: mi_pageview_page .8s ease-in-out }
+      svg.mi_pageview .scan, svg.mi_pageview:hover .scan > g { animation: mi_pageview_scan .8s ease-in-out }
+      svg.mi_pageview .glass, svg.mi_pageview:hover .glass > g { animation: mi_pageview_zoom .8s ease-in-out }
+      svg.mi_pageview .handle, svg.mi_pageview:hover .handle > g { animation: mi_pageview_swing .8s ease-in-out }
+      svg.mi_pageview:hover .play { animation-duration: 0s }
+    }
+
+    @keyframes mi_pageview_page {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(1.03,.95) }
+      38% { transform: scale(.98,1.025) }
+      57% { transform: scale(1.04,.94) }
+      72% { transform: scale(.985,1.035) }
+      86% { transform: scale(1.008,.99) }
+    }
+    @keyframes mi_pageview_scan {
+      0%, 100% { transform: translate(0,0) }
+      18% { transform: translate(-2.8px,-.35px) }
+      41% { transform: translate(2.55px,-.75px) }
+      60% { transform: translate(-.38px,.18px) }
+      77% { transform: translate(.15px,-.1px) }
+    }
+    @keyframes mi_pageview_zoom {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(.94,.9) }
+      32% { transform: scale(1.04,.99) }
+      44% { transform: scale(.96) }
+      61% { transform: scale(1.23) }
+      78% { transform: scale(.95) }
+      90% { transform: scale(1.025) }
+    }
+    @keyframes mi_pageview_swing {
+      0%, 100% { transform: rotate(0) scale(1) }
+      20% { transform: rotate(-12deg) scale(.95) }
+      38% { transform: rotate(12deg) scale(.97) }
+      53% { transform: rotate(-8deg) scale(.93) }
+      67% { transform: rotate(-3deg) scale(1.17) }
+      81% { transform: rotate(4deg) scale(.96) }
+      93% { transform: rotate(-1deg) scale(1.015) }
+    }
+  </style>
+  <g class="page play">
+    <g>
+      <path fill="#339CFF" d="M5.8 3.6h12.4c2.8 0 4.3 1.5 4.3 4.3v8.2c0 2.8-1.5 4.3-4.3 4.3H5.8c-2.8 0-4.3-1.5-4.3-4.3V7.9c0-2.8 1.5-4.3 4.3-4.3Z"/>
+    </g>
+  </g>
+  <g class="scan play">
+    <g>
+      <g class="handle play">
+        <g>
+          <path d="M13.65 13.65 16.6 16.6" stroke="#FFF" stroke-width="2.25" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="glass play">
+        <g>
+          <circle cx="11.1" cy="11.1" r="4.95" fill="#FFF"/>
+          <circle cx="11.1" cy="11.1" r="2.95" fill="#A3D3FF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -931,5 +931,6 @@ const gallery = {
   "mi_video_file": [2, "video_file"],
   "mi_request_page": [2, "request_page"],
   "mi_note_alt": [2, "note_alt"],
-  "mi_pages": [2, "pages"]
+  "mi_pages": [2, "pages"],
+  "mi_pageview": [2, "pageview"]
 }
