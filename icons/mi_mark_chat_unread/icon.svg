@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mark_chat_unread" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Mark chat unread">
+  <style>
+    svg.mi_mark_chat_unread .mcu-bubble {
+      transform-box: view-box;
+      transform-origin: 11.6px 12px;
+    }
+    svg.mi_mark_chat_unread .mcu-badge {
+      transform-box: view-box;
+      transform-origin: 19.1px 4.95px;
+    }
+    @keyframes mi_mark_chat_unread_pop {
+      0%   { transform: translate(-1.45px, 1.5px) scale(.04); }
+      13%  { transform: translate(-.55px, .6px) scale(.68, .84); }
+      27%  { transform: translate(.05px, -.06px) scale(1.21, 1.24); }
+      41%  { transform: translate(-.16px, .3px) scale(1.04, .83); }
+      56%  { transform: translate(.07px, -.14px) scale(.97, 1.09); }
+      71%  { transform: translate(0, .05px) scale(1.035, .97); }
+      85%  { transform: scale(.99, 1.015); }
+      100% { transform: none; }
+    }
+    @keyframes mi_mark_chat_unread_nudge {
+      0%, 18% { transform: none; }
+      37%  { transform: translate(-.4px, .92px) scale(1.035, .91); }
+      55%  { transform: translate(.22px, -.38px) scale(.96, 1.05); }
+      71%  { transform: translate(-.12px, .22px) scale(1.02, .977); }
+      86%  { transform: translate(.04px, -.08px) scale(.993, 1.009); }
+      100% { transform: none; }
+    }
+    svg.mi_mark_chat_unread .mcu-badge.mcu-load,
+    svg.mi_mark_chat_unread:hover .mcu-badge.mcu-replay {
+      animation: mi_mark_chat_unread_pop .8s cubic-bezier(.35, 0, .3, 1) both;
+    }
+    svg.mi_mark_chat_unread .mcu-bubble.mcu-load,
+    svg.mi_mark_chat_unread:hover .mcu-bubble.mcu-replay {
+      animation: mi_mark_chat_unread_nudge .8s cubic-bezier(.33, 0, .25, 1) both;
+    }
+    svg.mi_mark_chat_unread:hover .mcu-load { transform: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_mark_chat_unread .mcu-load,
+      svg.mi_mark_chat_unread .mcu-replay { animation: none !important; }
+    }
+  </style>
+  <g class="mcu-bubble mcu-load">
+    <g class="mcu-bubble mcu-replay">
+      <path fill="#48B5FF" d="M10.45 2.95
+        C11.84 2.95 13.05 2.95 14.09 3.08
+        C14.38 3.12 14.51 3.34 14.42 3.62
+        A4.87 4.87 0 0 0 21.12 9.38
+        C21.41 9.25 21.64 9.39 21.68 9.7
+        C21.77 10.32 21.8 10.95 21.8 11.68
+        C21.8 16.79 19.08 19.19 14.01 19.19
+        H11.06
+        C9.48 19.19 8.9 19.72 7.63 20.88
+        C6.72 21.71 6.1 22.03 5.51 22.03
+        C4.52 22.03 4.11 21.33 4.36 20.17
+        C4.65 18.85 4.91 18.32 4.13 17.75
+        C2.31 16.42 1.6 14.39 1.6 11.28
+        C1.6 5.52 4.24 2.95 10.45 2.95Z"/>
+    </g>
+  </g>
+  <g class="mcu-badge mcu-load">
+    <g class="mcu-badge mcu-replay">
+      <circle fill="#0949EC" cx="19.1" cy="4.95" r="3.32"/>
+    </g>
+  </g>
+</svg>
