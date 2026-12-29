@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_electric_scooter" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    @keyframes mi_electric_scooter_glide {
+      0%,100% { transform:none }
+      20% { transform:translateX(-.84px) scale(.985,.925) }
+      47% { transform:translate(.65px,-.36px) rotate(-2deg) }
+      65% { transform:translateX(.92px) scale(.985,.96) }
+      83% { transform:translate(-.24px,-.06px) scale(1,1.007) }
+    }
+    @keyframes mi_electric_scooter_steer {
+      0%,100% { transform:none }
+      29% { transform:rotate(-9deg) }
+      61% { transform:rotate(5deg) }
+      80% { transform:rotate(-2.5deg) }
+    }
+    @keyframes mi_electric_scooter_tire {
+      0%,100% { transform:none }
+      22% { transform:scale(1.06,.91) }
+      46% { transform:scale(.97,1.035) }
+      64% { transform:scale(1.1,.83) }
+      81% { transform:scale(.98,1.025) }
+    }
+    @keyframes mi_electric_scooter_charge {
+      0%,100% { transform:none; fill:#007D68 }
+      16% { transform:translateX(-1.2px) scale(.65,.84); fill:#22CA91 }
+      35% { transform:translate(.32px,-.1px) scale(1.21,1.11); fill:#22CA91 }
+      55% { transform:translateX(1.12px) scale(.9,.94); fill:#007D68 }
+      76% { transform:translateX(-.28px) scale(1.06,1.03) }
+    }
+    .mi_electric_scooter_frame > g, svg.mi_electric_scooter:hover .mi_electric_scooter_frame {
+      transform-origin:12px 18.6px;
+      animation:mi_electric_scooter_glide .8s ease-in-out;
+    }
+    .mi_electric_scooter_stem > g, svg.mi_electric_scooter:hover .mi_electric_scooter_stem {
+      transform-origin:18.35px 11.1px;
+      animation:mi_electric_scooter_steer .8s ease-in-out;
+    }
+    .mi_electric_scooter_front > g, svg.mi_electric_scooter:hover .mi_electric_scooter_front {
+      transform-origin:18.95px 18.6px;
+      animation:mi_electric_scooter_tire .8s ease-in-out;
+    }
+    .mi_electric_scooter_bolt > g, svg.mi_electric_scooter:hover .mi_electric_scooter_bolt {
+      transform-origin:12px 20.4px;
+      animation:mi_electric_scooter_charge .8s ease-in-out;
+    }
+    svg.mi_electric_scooter:hover g[class] > g {
+      transform:none !important;
+      fill:inherit !important;
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_electric_scooter g { animation:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_electric_scooter_frame">
+    <g>
+      <g class="mi_electric_scooter_stem">
+        <g>
+          <path d="M13 2.8h2.04q1.25 0 1.54 1.22l1.72 6.87" fill="none" stroke="#22CA91" stroke-width="2.3" stroke-linecap="round"/>
+          <rect x="10.65" y="1.6" width="4.1" height="2.4" rx="1.2"/>
+        </g>
+      </g>
+      <path fill="#22CA91" d="M2.06 13.16a3.52 3.52 0 0 1 5.1.63c.28.39.5.56.97.56h4.43c.37 0 .57-.16.72-.53a6 6 0 0 1 8.75-3.1C23.1 11.36 22.01 13.41 20.8 12.7a3.65 3.65 0 0 0-5.45 2.6c-.14.95-.59 1.47-1.56 1.47H6.86L5.9 14.7l-1.18-.59-1.79.22c-.78.1-1.43-.57-.87-1.17Z"/>
+      <g fill="none" stroke="#007D68" stroke-width="1.64">
+        <circle cx="4.32" cy="15.85" r="1.93"/>
+        <g class="mi_electric_scooter_front">
+          <g>
+            <circle cx="18.95" cy="15.85" r="1.93"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_electric_scooter_bolt">
+    <g>
+      <path d="M6.82 19.52h4.26l-.1-1.04q-.04-.45.4-.26l5.93 2.58q.47.22-.13.42h-4.26l.1 1.04q.04.45-.4.26l-5.93-2.58q-.47-.22.13-.42Z"/>
+    </g>
+  </g>
+</svg>
