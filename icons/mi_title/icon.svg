@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_title" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    .mi_title_bar { --mi_title_motion: mi_title_drop; transform-origin: 12px 4.1px }
+    .mi_title_stem { --mi_title_motion: mi_title_spring; transform-origin: 12px 22px }
+    .mi_title_lip { --mi_title_motion: mi_title_follow; transform-origin: 12px 5px }
+    .mi_title_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_title_load, svg.mi_title:hover .mi_title_replay {
+        animation: var(--mi_title_motion) .8s cubic-bezier(.36,0,.28,1) both
+      }
+      svg.mi_title:hover .mi_title_load { animation-duration: 0s }
+    }
+    @keyframes mi_title_drop {
+      0%, 100% { transform: none }
+      13% { transform: translateY(-.75px) rotate(-3deg) scale(.97,1.05); animation-timing-function: ease-in }
+      32% { transform: translateY(3.4px) rotate(2deg) scale(1.11,.79) }
+      52% { transform: translateY(-.84px) rotate(-2deg) scale(.95,1.09) }
+      69% { transform: translateY(.89px) rotate(1.2deg) scale(1.04,.94) }
+      84% { transform: translateY(-.28px) rotate(-.6deg) scale(.99,1.02) }
+    }
+    @keyframes mi_title_spring {
+      0%, 14%, 100% { transform: none }
+      19% { transform: scale(1.01,.99); animation-timing-function: ease-in }
+      33% { transform: scale(1.2,.79) }
+      51% { transform: scale(.93,1.054) }
+      69% { transform: scale(1.06,.945) }
+      83% { transform: scale(.98,1.018) }
+    }
+    @keyframes mi_title_follow {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.26px) }
+      29% { transform: translateY(-.46px) }
+      38% { transform: translateY(.45px) scaleX(.97) }
+      56% { transform: translateY(-.27px) }
+      74% { transform: translateY(.16px) }
+      88% { transform: translateY(-.06px) }
+    }
+  </style>
+  <g class="mi_title_bar mi_title_load">
+    <g class="mi_title_replay">
+      <g class="mi_title_lip mi_title_load" fill="#FF8700">
+        <g class="mi_title_replay">
+          <path d="M5.2 3.8H18.8a1.6 1.6 0 0 1 0 3.2H5.2a1.6 1.6 0 0 1 0-3.2Z"/>
+        </g>
+      </g>
+      <path d="M5.1 2H18.9a2.1 2.1 0 0 1 0 4.2H5.1a2.1 2.1 0 0 1 0-4.2Z"/>
+    </g>
+  </g>
+  <g class="mi_title_stem mi_title_load">
+    <g class="mi_title_replay">
+      <path d="M9.9 4.3h4.2v15.6a2.1 2.1 0 0 1-4.2 0Z"/>
+    </g>
+  </g>
+</svg>
