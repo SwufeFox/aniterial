@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_switch_access_shortcut" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    @keyframes mi_switch_access_shortcut_sweep {
+      0% { stroke-dashoffset: 96 }
+      10% { stroke-dashoffset: 105 }
+      21% { stroke-dashoffset: 83 }
+      32% { stroke-dashoffset: 55 }
+      43% { stroke-dashoffset: 29 }
+      54%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_switch_access_shortcut_tip {
+      0% { transform: translate(.15px,15px) rotate(-102deg) scale(.76) }
+      10% { transform: translate(1.5px,16px) rotate(-105deg) scale(.5,.66) }
+      21% { transform: translate(-1.97px,13.2px) rotate(-83deg) scale(.82) }
+      32% { transform: translate(-4.05px,7.95px) rotate(-50deg) scale(.91) }
+      43% { transform: translate(-3.14px,3px) rotate(-15deg) scale(.98) }
+      54% { transform: translate(.52px,-.39px) rotate(2deg) scale(1.08); animation-timing-function: ease-out }
+      66% { transform: translate(-.25px,.24px) scale(.94,1.06); animation-timing-function: ease-in-out }
+      80% { transform: translate(.09px,-.08px) scale(1.035,.98); animation-timing-function: ease-in-out }
+      95%,100% { transform: none }
+    }
+    @keyframes mi_switch_access_shortcut_pop {
+      0% { transform: translateY(.9px) rotate(var(--twist)) scale(.05); opacity: 0 }
+      32% { transform: translateY(-.3px) rotate(-7deg) scale(1.08,1.19); opacity: 1 }
+      50% { transform: translateY(.1px) rotate(4deg) scale(1.04,.85) }
+      72% { transform: rotate(-2deg) scale(.96,1.07) }
+      100% { transform: none }
+    }
+    .mi_switch_access_shortcut_spark {
+      --action: mi_switch_access_shortcut_pop;
+      --ease: ease-in-out;
+      --twist: -38deg;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_switch_access_shortcut > g,
+      svg.mi_switch_access_shortcut:hover > g > g {
+        transform-origin: var(--pivot, 0 0);
+        animation: var(--action) calc(.8s - var(--lag, 0s)) var(--ease, linear) var(--lag, 0s) both;
+      }
+      svg.mi_switch_access_shortcut:hover > g {
+        animation-delay: 0s;
+        animation-duration: 0s;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g style="--action:mi_switch_access_shortcut_sweep">
+    <g>
+      <path d="M18.3 21C14.82 19.04 12.65 15.77 12.65 11.98C12.65 8.94 14.1 6.23 16.8 4.34" fill="none" stroke="#48B5FF" stroke-width="2.35" stroke-linecap="round" pathLength="100" stroke-dasharray="105 105"/>
+    </g>
+  </g>
+  <g style="--action:mi_switch_access_shortcut_tip;--pivot:16.75px 4.95px">
+    <g>
+      <path fill="#0985F8" d="M14.15 1.8H18.8C19.45 1.8 19.9 2.25 19.9 2.9V7.53C19.9 8.32 18.96 8.72 18.39 8.15L13.54 3.3C12.97 2.73 13.37 1.8 14.15 1.8Z"/>
+    </g>
+  </g>
+  <g class="mi_switch_access_shortcut_spark" style="--pivot:7.15px 18px;--lag:.14s">
+    <g>
+      <path transform="translate(7.15 18)" d="M-.49-2.86C-.36-3.38.36-3.38.49-2.86Q.95-.95 2.86-.49C3.38-.36 3.38.36 2.86.49Q.95.95.49 2.86C.36 3.38-.36 3.38-.49 2.86Q-.95.95-2.86.49C-3.38.36-3.38-.36-2.86-.49Q-.95-.95-.49-2.86Z"/>
+    </g>
+  </g>
+  <g class="mi_switch_access_shortcut_spark" style="--pivot:3.95px 13px;--lag:.25s;--twist:45deg">
+    <g>
+      <path fill="#0985F8" transform="translate(3.95 13)" d="M-.32-1.65C-.24-1.98.24-1.98.32-1.65Q.57-.57 1.65-.32C1.98-.24 1.98.24 1.65.32Q.57.57.32 1.65C.24 1.98-.24 1.98-.32 1.65Q-.57.57-1.65.32C-1.98.24-1.98-.24-1.65-.32Q-.57-.57-.32-1.65Z"/>
+    </g>
+  </g>
+  <g class="mi_switch_access_shortcut_spark" style="--pivot:7.15px 8px;--lag:.36s">
+    <g>
+      <path transform="translate(7.15 8)" d="M-.49-2.86C-.36-3.38.36-3.38.49-2.86Q.95-.95 2.86-.49C3.38-.36 3.38.36 2.86.49Q.95.95.49 2.86C.36 3.38-.36 3.38-.49 2.86Q-.95.95-2.86.49C-3.38.36-3.38-.36-2.86-.49Q-.95-.95-.49-2.86Z"/>
+    </g>
+  </g>
+</svg>
