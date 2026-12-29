@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_filter_vintage" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_filter_vintage_bloom {
+      0% { transform: rotate(-13deg) scale(.78,.57) }
+      15% { transform: rotate(-17deg) scale(.95,.44) }
+      49% { transform: rotate(4deg) scale(.92,1.06) }
+      69% { transform: rotate(-2deg) scale(1.06,.94) }
+      85% { transform: rotate(1deg) scale(.99,1.02) }
+      100% { transform: none }
+    }
+    @keyframes mi_filter_vintage_fold {
+      0% { transform: scale(.18,.5) }
+      54% { transform: scale(1.12,.86) }
+      77% { transform: scale(.91,1.1) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_filter_vintage_petals > g > g,
+      svg.mi_filter_vintage:hover .mi_filter_vintage_petals use {
+        transform-origin: 12px 8.5px;
+        animation: mi_filter_vintage_bloom 600ms ease-in-out var(--mi_filter_vintage_delay,0ms) both;
+      }
+      .mi_filter_vintage_folds > g > g,
+      svg.mi_filter_vintage:hover .mi_filter_vintage_folds use {
+        transform-origin: 15.6px 12px;
+        animation: mi_filter_vintage_fold 370ms ease-out calc(230ms + var(--mi_filter_vintage_delay,0ms)) both;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_filter_vintage_center">
+      <path clip-rule="evenodd" d="M0 0H24V24H0Z M8.3 12a3.7 3.7 0 1 0 7.4 0a3.7 3.7 0 1 0-7.4 0Z"/>
+    </clipPath>
+    <path id="mi_filter_vintage_leaf" d="M11.3 1.76Q12 1.31 12.7 1.76C14.64 3 15.55 4.32 15.55 6.15C15.55 8.2 14.04 10.4 12 10.4C9.96 10.4 8.45 8.2 8.45 6.15C8.45 4.32 9.36 3 11.3 1.76Z"/>
+    <path id="mi_filter_vintage_overlap" d="M15 12Q16.67 10.73 18.52 12Q16.67 13.27 15 12Z"/>
+  </defs>
+  <g fill="#22CA91" clip-path="url(#mi_filter_vintage_center)">
+    <circle cx="12" cy="12" r="5.25"/>
+    <g class="mi_filter_vintage_petals">
+      <g><g><use href="#mi_filter_vintage_leaf"/></g></g>
+      <g transform="rotate(60 12 12)" style="--mi_filter_vintage_delay:40ms"><g><use href="#mi_filter_vintage_leaf"/></g></g>
+      <g transform="rotate(120 12 12)" style="--mi_filter_vintage_delay:80ms"><g><use href="#mi_filter_vintage_leaf"/></g></g>
+      <g transform="rotate(180 12 12)" style="--mi_filter_vintage_delay:120ms"><g><use href="#mi_filter_vintage_leaf"/></g></g>
+      <g transform="rotate(240 12 12)" style="--mi_filter_vintage_delay:160ms"><g><use href="#mi_filter_vintage_leaf"/></g></g>
+      <g transform="rotate(300 12 12)" style="--mi_filter_vintage_delay:200ms"><g><use href="#mi_filter_vintage_leaf"/></g></g>
+    </g>
+    <g class="mi_filter_vintage_folds" fill="#08A875">
+      <g transform="rotate(-60 12 12)"><g><use href="#mi_filter_vintage_overlap"/></g></g>
+      <g style="--mi_filter_vintage_delay:40ms"><g><use href="#mi_filter_vintage_overlap"/></g></g>
+      <g transform="rotate(60 12 12)" style="--mi_filter_vintage_delay:80ms"><g><use href="#mi_filter_vintage_overlap"/></g></g>
+      <g transform="rotate(120 12 12)" style="--mi_filter_vintage_delay:120ms"><g><use href="#mi_filter_vintage_overlap"/></g></g>
+      <g transform="rotate(180 12 12)" style="--mi_filter_vintage_delay:160ms"><g><use href="#mi_filter_vintage_overlap"/></g></g>
+      <g transform="rotate(240 12 12)" style="--mi_filter_vintage_delay:200ms"><g><use href="#mi_filter_vintage_overlap"/></g></g>
+    </g>
+  </g>
+</svg>
