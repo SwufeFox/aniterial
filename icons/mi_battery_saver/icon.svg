@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_battery_saver">
+  <style>
+    svg.mi_battery_saver .cell { --mi_battery_saver_motion: mi_battery_saver_squeeze }
+    svg.mi_battery_saver .terminal { --mi_battery_saver_motion: mi_battery_saver_press }
+    svg.mi_battery_saver .bar { --mi_battery_saver_motion: mi_battery_saver_span }
+    svg.mi_battery_saver .stem { --mi_battery_saver_motion: mi_battery_saver_engage }
+    svg.mi_battery_saver .start, svg.mi_battery_saver .replay { transform-origin: 12px 13px }
+    svg.mi_battery_saver .terminal, svg.mi_battery_saver .terminal > .replay { transform-origin: 12px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_saver .start, svg.mi_battery_saver:hover .replay {
+        animation: var(--mi_battery_saver_motion) .8s cubic-bezier(.35,0,.3,1);
+      }
+    }
+    @keyframes mi_battery_saver_press {
+      0%, 100% { transform: none }
+      16% { transform: scale(1.16,.32) }
+      32% { transform: scale(.95,1.09) }
+      47% { transform: scale(1.08,.68) }
+      66% { transform: scale(.94,1.09) }
+      83% { transform: scale(1.03,.94) }
+    }
+    @keyframes mi_battery_saver_span {
+      0%, 100% { transform: none }
+      18% { transform: scale(.64,1.08) }
+      32% { transform: scale(1.2,.94) }
+      51% { transform: scale(.84,1.07) }
+      70% { transform: scale(1.06,.98) }
+      86% { transform: scale(.98,1) }
+    }
+    @keyframes mi_battery_saver_engage {
+      0%, 100% { transform: none }
+      21% { transform: scale(1.12,.28) }
+      39% { transform: scale(.94,1.43) }
+      56% { transform: scale(1.05,.82) }
+      73% { transform: scale(.98,1.09) }
+      88% { transform: scale(1,.97) }
+    }
+    @keyframes mi_battery_saver_squeeze {
+      0%, 12%, 100% { transform: none }
+      25% { transform: scale(.96,1.028) }
+      42% { transform: scale(1.15,.8) }
+      59% { transform: scale(.935,1.04) }
+      74% { transform: scale(1.045,.948) }
+      88% { transform: scale(.984,1.015) }
+    }
+  </style>
+  <g class="cell start">
+    <g class="replay">
+      <g class="terminal start">
+        <g class="replay">
+          <path fill="#DE7E04" d="M10 5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2Z"/>
+        </g>
+      </g>
+      <rect x="6.5" y="4" width="11" height="18" rx="2.25" fill="#FF9D14"/>
+      <g fill="none" stroke="#FFF" stroke-width="2.25" stroke-linecap="round">
+        <g class="bar start">
+          <g class="replay"><path d="M9.625 13h4.75"/></g>
+        </g>
+        <g class="stem start">
+          <g class="replay"><path d="M12 10.625v4.75"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
