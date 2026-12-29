@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_addchart" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D" role="img" aria-label="Add chart">
+  <style>
+    @keyframes mi_addchart_pop {
+      0% { transform: translate(-.75px,1px) rotate(-32deg) scale(.08) }
+      22% { transform: rotate(7deg) scale(1.14,1.17) }
+      35% { transform: rotate(-4deg) scale(1.03,.86) }
+      48% { transform: rotate(2deg) scale(.97,1.07) }
+      63%,100% { transform: none }
+    }
+    @keyframes mi_addchart_left {
+      0%,16% { transform: scale(1.12,.18) }
+      41% { transform: scale(.93,1.17) }
+      54% { transform: scale(1.05,.92) }
+      66% { transform: scale(.98,1.04) }
+      79%,100% { transform: none }
+    }
+    @keyframes mi_addchart_center {
+      0%,24% { transform: scale(1.14,.13) }
+      51% { transform: scale(.91,1.14) }
+      65% { transform: scale(1.06,.9) }
+      77% { transform: scale(.98,1.04) }
+      91%,100% { transform: none }
+    }
+    @keyframes mi_addchart_right {
+      0%,34% { transform: scale(1.1,.26) }
+      60% { transform: scale(.9,1.24) }
+      74% { transform: scale(1.09,.88) }
+      86% { transform: scale(.97,1.05) }
+      100% { transform: none }
+    }
+    @keyframes mi_addchart_recoil {
+      0%,27% { transform: none }
+      43% { transform: translateY(.55px) scale(1.055,.95) }
+      61% { transform: translateY(-.28px) scale(.974,1.036) }
+      78% { transform: translateY(.14px) scale(1.013,.986) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_addchart .mi_addchart_part > g,
+      svg.mi_addchart:hover .mi_addchart_part {
+        transform-origin: var(--mi_addchart_origin);
+        animation: var(--mi_addchart_motion) .8s cubic-bezier(.32,0,.28,1);
+      }
+      svg.mi_addchart:hover .mi_addchart_part > g { animation-duration: 0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_addchart_part" style="--mi_addchart_origin:12px 12px;--mi_addchart_motion:mi_addchart_recoil">
+    <g>
+      <path d="M10 3.125H6.25a3.125 3.125 0 0 0-3.125 3.125v11.5a3.125 3.125 0 0 0 3.125 3.125h11.5a3.125 3.125 0 0 0 3.125-3.125V14" fill="none" stroke="#FF602D" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_addchart_part" style="--mi_addchart_origin:7.6px 17.6px;--mi_addchart_motion:mi_addchart_left">
+    <g><path d="M6.15 17.6v-5.55a1.45 1.45 0 0 1 2.9 0v5.55Z"/></g>
+  </g>
+  <g class="mi_addchart_part" style="--mi_addchart_origin:12px 17.6px;--mi_addchart_motion:mi_addchart_center">
+    <g><path d="M10.55 17.6V9.55a1.45 1.45 0 0 1 2.9 0v8.05Z"/></g>
+  </g>
+  <g class="mi_addchart_part" style="--mi_addchart_origin:16.4px 17.6px;--mi_addchart_motion:mi_addchart_right">
+    <g><path d="M14.95 17.6v-3.3a1.45 1.45 0 0 1 2.9 0v3.3Z"/></g>
+  </g>
+  <g class="mi_addchart_part" style="--mi_addchart_origin:18.25px 5.8px;--mi_addchart_motion:mi_addchart_pop">
+    <g><path d="M15.3 5.8h5.9M18.25 2.85v5.9" fill="none" stroke="#DE410C" stroke-width="2.5" stroke-linecap="round"/></g>
+  </g>
+</svg>
