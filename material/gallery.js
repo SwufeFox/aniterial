@@ -366,5 +366,6 @@ const gallery = {
   "mi_insert_comment": [3, "insert_comment"],
   "mi_mark_chat_read": [3, "mark_chat_read"],
   "mi_mode_comment": [3, "mode_comment"],
-  "mi_mark_chat_unread": [3, "mark_chat_unread"]
+  "mi_mark_chat_unread": [3, "mark_chat_unread"],
+  "mi_comment_bank": [3, "comment_bank"]
 }
