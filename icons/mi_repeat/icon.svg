@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_repeat" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#22CA91" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_repeat .outbound { --lead: -.32s }
+    .mi_repeat .arm { transform-origin: 4.2px 6px; animation-name: mi_repeat_push }
+    .mi_repeat .tip { transform-origin: 18.5px 6px; animation-name: mi_repeat_snap }
+    .mi_repeat .pulse { stroke: #08B67F; stroke-dasharray: 1 24; animation-name: mi_repeat_flow }
+    .mi_repeat .arm, .mi_repeat .tip, .mi_repeat .pulse {
+      animation-duration: .8s;
+      animation-delay: var(--lead, 0s);
+      animation-timing-function: cubic-bezier(.4,0,.32,1);
+    }
+    svg.mi_repeat:hover .arm { animation-name: mi_repeat_pushAgain }
+    svg.mi_repeat:hover .tip { animation-name: mi_repeat_snapAgain }
+    svg.mi_repeat:hover .pulse { animation-name: mi_repeat_flowAgain }
+
+    @keyframes mi_repeat_push {
+      0%,40%,100% { transform: none }
+      51% { transform: scale(.76,1.055) }
+      68% { transform: scale(1.043,.91) }
+      79% { transform: scale(.955,1.035) }
+      90% { transform: scale(1.012,.99) }
+    }
+    @keyframes mi_repeat_snap {
+      0%,42%,100% { transform: none }
+      54% { transform: rotate(-6deg) scale(.9,1.07) }
+      66% { transform: scale(1.04,.83) }
+      76% { transform: rotate(11deg) scale(.93,1.08) }
+      88% { transform: rotate(-4deg) scale(1.03,.96) }
+    }
+    @keyframes mi_repeat_flow {
+      0%,41%,100% { stroke-dashoffset: 0; opacity: 1 }
+      57% { stroke-dashoffset: -6; opacity: 1 }
+      69% { stroke-dashoffset: -15.8; opacity: 1 }
+      76% { stroke-dashoffset: -16; opacity: 0 }
+      77% { stroke-dashoffset: 0; opacity: 0 }
+    }
+    @keyframes mi_repeat_pushAgain {
+      0%,40%,100% { transform: none }
+      51% { transform: scale(.76,1.055) }
+      68% { transform: scale(1.043,.91) }
+      79% { transform: scale(.955,1.035) }
+      90% { transform: scale(1.012,.99) }
+    }
+    @keyframes mi_repeat_snapAgain {
+      0%,42%,100% { transform: none }
+      54% { transform: rotate(-6deg) scale(.9,1.07) }
+      66% { transform: scale(1.04,.83) }
+      76% { transform: rotate(11deg) scale(.93,1.08) }
+      88% { transform: rotate(-4deg) scale(1.03,.96) }
+    }
+    @keyframes mi_repeat_flowAgain {
+      0%,41%,100% { stroke-dashoffset: 0; opacity: 1 }
+      57% { stroke-dashoffset: -6; opacity: 1 }
+      69% { stroke-dashoffset: -15.8; opacity: 1 }
+      76% { stroke-dashoffset: -16; opacity: 0 }
+      77% { stroke-dashoffset: 0; opacity: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_repeat .arm, svg.mi_repeat .tip, svg.mi_repeat .pulse { animation: none !important }
+    }
+  </style>
+  <g class="outbound">
+    <g class="arm">
+      <path d="M4.2 10.05V8.25Q4.2 6 6.45 6H18.5"/>
+      <path class="pulse" d="M4.2 10.05V8.25Q4.2 6 6.45 6H18.5"/>
+      <g class="tip" stroke-width="3.5">
+        <path d="M17 3.2 20.45 6 17 8.8"/>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="arm">
+      <path d="M4.2 10.05V8.25Q4.2 6 6.45 6H18.5"/>
+      <path class="pulse" d="M4.2 10.05V8.25Q4.2 6 6.45 6H18.5"/>
+      <g class="tip" stroke-width="3.5">
+        <path d="M17 3.2 20.45 6 17 8.8"/>
+      </g>
+    </g>
+  </g>
+</svg>
