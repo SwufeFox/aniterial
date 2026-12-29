@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_3k" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="3K">
+  <style>
+    .mi_3k_tile { --mi_3k_motion: mi_3k_press; transform-origin: 12px 12px }
+    .mi_3k_top { --mi_3k_motion: mi_3k_first; transform-origin: 9.5px 9px }
+    .mi_3k_mid { --mi_3k_motion: mi_3k_second; transform-origin: 9.5px 11.9px }
+    .mi_3k_low { --mi_3k_motion: mi_3k_third; transform-origin: 9.5px 14.8px }
+    .mi_3k_k { --mi_3k_motion: mi_3k_snap; transform-origin: 15.4px 11.9px }
+    .mi_3k_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_3k_play, svg.mi_3k:hover .mi_3k_play > g {
+        animation: var(--mi_3k_motion) .8s cubic-bezier(.32,0,.22,1)
+      }
+    }
+    @keyframes mi_3k_press {
+      0%,100% { transform: none }
+      13% { transform: translateY(.5px) scale(1.045,.9) }
+      30% { transform: translateY(-.22px) scale(.955,1.04) }
+      48% { transform: translateY(.12px) scale(1.027,.971) }
+      67% { transform: scale(.987,1.014) }
+      82% { transform: scale(1.005,.996) }
+    }
+    @keyframes mi_3k_first {
+      0%,66%,100% { transform: scaleX(1) }
+      13% { transform: scaleX(.41) }
+      28% { transform: scaleX(1.28) }
+      40% { transform: scaleX(.9) }
+      52% { transform: scaleX(1.04) }
+    }
+    @keyframes mi_3k_second {
+      0%,8%,74%,100% { transform: scaleX(1) }
+      21% { transform: scaleX(.35) }
+      36% { transform: scaleX(1.4) }
+      48% { transform: scaleX(.87) }
+      60% { transform: scaleX(1.05) }
+    }
+    @keyframes mi_3k_third {
+      0%,16%,82%,100% { transform: scaleX(1) }
+      29% { transform: scaleX(.41) }
+      44% { transform: scaleX(1.28) }
+      56% { transform: scaleX(.9) }
+      68% { transform: scaleX(1.04) }
+    }
+    @keyframes mi_3k_snap {
+      0%,27%,100% { transform: none }
+      43% { transform: translate(.78px,.35px) rotate(8deg) scale(.72,.8) }
+      57% { transform: translate(.08px,-.52px) rotate(-4deg) scale(1.06,1.17) }
+      71% { transform: translate(.12px,.18px) rotate(2deg) scale(1.03,.92) }
+      85% { transform: translateY(-.09px) rotate(-.65deg) scale(.99,1.035) }
+    }
+  </style>
+  <g class="mi_3k_play mi_3k_tile">
+    <g>
+      <path fill="#157BE7" d="M2 18h20v1a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3Z"/>
+      <rect fill="#339CFF" x="2" y="2" width="20" height="19.15" rx="3"/>
+      <g fill="#FFF">
+        <path d="M9 8.1h.88c.75 0 1.17.42 1.17 1.17v5.26c0 .75-.42 1.17-1.17 1.17H9v-1.8h.25v-4H9Z"/>
+        <g class="mi_3k_play mi_3k_top">
+          <g><path d="M9.5 8.1H6.75a.9.9 0 0 0 0 1.8H9.5Z"/></g>
+        </g>
+        <g class="mi_3k_play mi_3k_mid">
+          <g><path d="M9.5 11.06H7.48a.84.84 0 0 0 0 1.68H9.5Z"/></g>
+        </g>
+        <g class="mi_3k_play mi_3k_low">
+          <g><path d="M9.5 13.9H6.75a.9.9 0 0 0 0 1.8H9.5Z"/></g>
+        </g>
+      </g>
+      <g class="mi_3k_play mi_3k_k">
+        <g>
+          <path d="M13.85 9v5.8M17.2 9l-2.83 2.76 2.88 3.04" fill="none" stroke="#FFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
