@@ -1563,5 +1563,6 @@ const gallery = {
   "mi_rice_bowl": [7, "rice_bowl"],
   "mi_set_meal": [7, "set_meal"],
   "mi_takeout_dining": [7, "takeout_dining"],
-  "mi_emoji_food_beverage": [7, "emoji_food_beverage"]
+  "mi_emoji_food_beverage": [7, "emoji_food_beverage"],
+  "mi_free_breakfast": [7, "free_breakfast"]
 }
