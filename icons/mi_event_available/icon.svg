@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_event_available" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_event_available_press {
+      0%,46%,100% { transform: none }
+      14% { transform: translateY(.7px) scale(1.045,.91) }
+      30% { transform: translateY(.1px) scale(.975,1.026) }
+      57% { transform: translateY(.45px) scale(1.035,.945) }
+      73% { transform: scale(.987,1.017) }
+      87% { transform: scale(1.006,.991) }
+    }
+    @keyframes mi_event_available_bind {
+      0%,8%,49%,100% { transform: none }
+      21% { transform: scale(1.07,.81) }
+      37% { transform: scale(.97,1.037) }
+      64% { transform: scale(1.055,.855) }
+      79% { transform: scale(.97,1.037) }
+      91% { transform: scale(1.01,.98) }
+    }
+    @keyframes mi_event_available_leaf {
+      0%,45%,100% { transform: none }
+      18% { transform: scale(.975,.86) }
+      34% { transform: scale(1.01,1.045) }
+      59% { transform: scale(1.025,.94) }
+      74% { transform: scale(.99,1.035) }
+      89% { transform: scale(1,.992) }
+    }
+    @keyframes mi_event_available_tick {
+      0%,14% { opacity: 0; stroke-dashoffset: 102; transform: scale(.88) }
+      17% { opacity: 1 }
+      31% { stroke-dashoffset: 67; transform: scale(.98,.93) }
+      54% { stroke-dashoffset: 0; transform: rotate(-4deg) scale(1.16,1.21) }
+      67% { transform: rotate(2deg) scale(.95,.9) }
+      81% { transform: rotate(-1deg) scale(1.035,1.055) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_event_available_body, svg.mi_event_available:hover .mi_event_available_body_r {
+        transform-origin: 12px 13px;
+        animation: mi_event_available_press .8s ease-in-out;
+      }
+      .mi_event_available_pin, svg.mi_event_available:hover .mi_event_available_pin_r {
+        transform-origin: 7px 6.9px;
+        animation: mi_event_available_bind .8s ease-in-out;
+      }
+      .mi_event_available_page, svg.mi_event_available:hover .mi_event_available_page_r {
+        transform-origin: 12px 9px;
+        animation: mi_event_available_leaf .8s ease-in-out;
+      }
+      .mi_event_available_mark, svg.mi_event_available:hover .mi_event_available_mark_r {
+        transform-origin: 12px 14.35px;
+        animation: mi_event_available_tick .8s cubic-bezier(.36,0,.28,1);
+      }
+    }
+  </style>
+  <g class="mi_event_available_body_r">
+    <g class="mi_event_available_body">
+      <rect x="2" y="3.8" width="20" height="18.2" rx="4.4" fill="#FF602D"/>
+      <g class="mi_event_available_pin_r" fill="#C73C00">
+        <g class="mi_event_available_pin">
+          <rect x="5.5" y="1.5" width="3" height="5.4" rx="1.5"/>
+          <rect x="6.4" y="3.6" width="1.2" height="2.3" rx=".6" fill="#FFF"/>
+        </g>
+      </g>
+      <g transform="translate(10 0)" fill="#C73C00">
+        <g class="mi_event_available_pin_r">
+          <g class="mi_event_available_pin">
+            <rect x="5.5" y="1.5" width="3" height="5.4" rx="1.5"/>
+            <rect x="6.4" y="3.6" width="1.2" height="2.3" rx=".6" fill="#FFF"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_event_available_page_r">
+        <g class="mi_event_available_page">
+          <path fill="#FFF" d="M4.3 9H19.7V17.2A2.5 2.5 0 0 1 17.2 19.7H6.8A2.5 2.5 0 0 1 4.3 17.2Z"/>
+          <g class="mi_event_available_mark_r">
+            <g class="mi_event_available_mark">
+              <path d="M8.85 14.3 10.95 16.4 15.15 12.2" fill="none" stroke="#FF602D" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="102 104"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

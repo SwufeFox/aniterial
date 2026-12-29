@@ -1001,5 +1001,6 @@ const gallery = {
   "mi_calendar_view_week": [2, "calendar_view_week"],
   "mi_edit_calendar": [2, "edit_calendar"],
   "mi_date_range": [2, "date_range"],
-  "mi_event": [2, "event"]
+  "mi_event": [2, "event"],
+  "mi_event_available": [2, "event_available"]
 }
