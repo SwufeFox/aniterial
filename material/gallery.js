@@ -1440,5 +1440,6 @@ const gallery = {
   "mi_directions_transit": [7, "directions_transit"],
   "mi_directions_transit_filled": [7, "directions_transit_filled"],
   "mi_railway_alert": [7, "railway_alert"],
-  "mi_subway": [7, "subway"]
+  "mi_subway": [7, "subway"],
+  "mi_train": [7, "train"]
 }

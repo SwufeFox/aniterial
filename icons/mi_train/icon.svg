@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_train">
+  <style>
+    .mi_train_approach { --mi_train_motion: mi_train_arrive; transform-origin: 12px 11px }
+    .mi_train_tracks { --mi_train_motion: mi_train_spread; transform-origin: 12px 19px }
+    .mi_train_car { --mi_train_motion: mi_train_suspension; transform-origin: 12px 13px }
+    .mi_train_glass { --mi_train_motion: mi_train_dip; transform-origin: 12px 8px }
+    .mi_train_left { --mi_train_motion: mi_train_beam; transform-origin: 7.6px 15.2px }
+    .mi_train_right { --mi_train_motion: mi_train_beam; transform-origin: 16.4px 15.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_train .mi_train_auto, svg.mi_train:hover .mi_train_replay {
+        animation: var(--mi_train_motion) .8s ease-in-out both;
+      }
+    }
+    @keyframes mi_train_arrive {
+      0% { transform: translateY(-.6px) scale(.58); animation-timing-function: cubic-bezier(.43,.05,.67,1) }
+      52% { transform: translateY(.08px) scale(1.012) }
+      77%, 100% { transform: none }
+    }
+    @keyframes mi_train_spread {
+      0% { transform: scale(.68,1.75) }
+      37% { transform: scale(1.14,1.16) }
+      57% { transform: scale(1.04,.97) }
+      80%, 100% { transform: none }
+    }
+    @keyframes mi_train_suspension {
+      0% { transform: rotate(-3deg) }
+      21% { transform: translateY(.3px) rotate(2.4deg) }
+      42% { transform: translateY(-.2px) rotate(-1.1deg) }
+      57% { transform: translateY(.7px) scale(1.055,.905) }
+      73% { transform: translateY(-.12px) scale(.983,1.024) }
+      87% { transform: translateY(.08px) scale(1.009,.991) }
+      100% { transform: none }
+    }
+    @keyframes mi_train_dip {
+      0%, 48% { transform: none }
+      62% { transform: translateY(.55px) scaleY(.93) }
+      78% { transform: translateY(-.18px) scaleY(1.025) }
+      100% { transform: none }
+    }
+    @keyframes mi_train_beam {
+      0%, 18% { transform: scale(.7) }
+      46% { transform: scale(1.26) }
+      63% { transform: scale(.93) }
+      81% { transform: scale(1.045) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_train_approach mi_train_auto">
+    <g class="mi_train_approach mi_train_replay">
+      <g class="mi_train_tracks mi_train_auto" fill="none" stroke="#007D68" stroke-width="2.15" stroke-linecap="round">
+        <g class="mi_train_tracks mi_train_replay">
+          <path d="M9.35 17.9 6.45 21.25"/>
+          <path d="M14.65 17.9 17.55 21.25"/>
+        </g>
+      </g>
+      <g class="mi_train_car mi_train_auto" fill="#fff">
+        <g class="mi_train_car mi_train_replay">
+          <path fill="#22CA91" d="M12 1.65C6.55 1.65 3.8 2.9 3.8 6.4V15.8C3.8 17.84 5.46 19.5 7.5 19.5H16.5C18.54 19.5 20.2 17.84 20.2 15.8V6.4C20.2 2.9 17.45 1.65 12 1.65Z"/>
+          <g class="mi_train_glass mi_train_auto">
+            <g class="mi_train_glass mi_train_replay">
+              <rect x="5.4" y="5.7" width="5.95" height="4.75" rx="1.25"/>
+              <rect x="12.65" y="5.7" width="5.95" height="4.75" rx="1.25"/>
+            </g>
+          </g>
+          <g class="mi_train_left mi_train_auto">
+            <g class="mi_train_left mi_train_replay"><circle cx="7.6" cy="15.2" r="1.5"/></g>
+          </g>
+          <g class="mi_train_right mi_train_auto">
+            <g class="mi_train_right mi_train_replay"><circle cx="16.4" cy="15.2" r="1.5"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
