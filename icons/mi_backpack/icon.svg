@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_backpack" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_backpack_bag { --mi_backpack_move: mi_backpack_land; transform-origin: 12px 22px }
+    .mi_backpack_tab { --mi_backpack_move: mi_backpack_flex; transform-origin: 8.5px 5px }
+    .mi_backpack_pull { --mi_backpack_move: mi_backpack_swing; transform-origin: 17px 12px }
+    .mi_backpack_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_backpack_start, svg.mi_backpack:hover .mi_backpack_replay {
+        animation: var(--mi_backpack_move) .8s ease-in-out
+      }
+      svg.mi_backpack:hover .mi_backpack_start { animation-duration: 0s }
+    }
+    @keyframes mi_backpack_land {
+      0%, 81%, 100% { transform: none }
+      13% { transform: translateY(-1px) rotate(-2deg) scale(.99,.99); animation-timing-function: ease-in }
+      30% { transform: scale(1.13,.85) }
+      45% { transform: scale(.96,1.035) }
+      58% { transform: scale(1.04,.96) }
+      70% { transform: scale(.99,1.01) }
+    }
+    @keyframes mi_backpack_flex {
+      0%, 19%, 88%, 100% { transform: none }
+      36% { transform: rotate(-20deg) scaleY(.72) }
+      51% { transform: rotate(11deg) scaleY(1.12) }
+      65% { transform: rotate(-7deg) scaleY(.91) }
+      77% { transform: rotate(3deg) scaleY(1.04) }
+    }
+    @keyframes mi_backpack_swing {
+      0%, 12%, 100% { transform: none }
+      26% { transform: rotate(-20deg) }
+      41% { transform: rotate(43deg) }
+      56% { transform: rotate(-25deg) }
+      70% { transform: rotate(14deg) }
+      82% { transform: rotate(-7deg) }
+      92% { transform: rotate(3deg) }
+    }
+  </style>
+  <g class="mi_backpack_bag mi_backpack_start">
+    <g class="mi_backpack_replay">
+      <g fill="#DD2858">
+        <g class="mi_backpack_tab mi_backpack_start">
+          <g class="mi_backpack_replay">
+            <rect x="6.9" y="2" width="3.2" height="5.4" rx="1.6"/>
+          </g>
+        </g>
+        <g transform="translate(24 0) scale(-1 1)">
+          <g class="mi_backpack_tab mi_backpack_start">
+            <g class="mi_backpack_replay">
+              <rect x="6.9" y="2" width="3.2" height="5.4" rx="1.6"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path fill="#FF4769" d="M4 9.3C4 6.2 6.2 4 9.3 4h5.4C17.8 4 20 6.2 20 9.3V19c0 1.8-1.2 3-3 3H7c-1.8 0-3-1.2-3-3Z"/>
+      <g fill="none" stroke="#FFF" stroke-width="2" stroke-linecap="round">
+        <path d="M7 12H17"/>
+        <g class="mi_backpack_pull mi_backpack_start">
+          <g class="mi_backpack_replay">
+            <path d="M17 12v2.3"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

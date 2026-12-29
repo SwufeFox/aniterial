@@ -1780,5 +1780,6 @@ const gallery = {
   "mi_thermostat_auto": [7, "thermostat_auto"],
   "mi_device_thermostat": [7, "device_thermostat"],
   "mi_dew_point": [7, "dew_point"],
-  "mi_umbrella": [7, "umbrella"]
+  "mi_umbrella": [7, "umbrella"],
+  "mi_backpack": [7, "backpack"]
 }
