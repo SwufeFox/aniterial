@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_safety_divider" fill="#22CA91">
+  <title>Safety divider</title>
+  <style>
+    .mi_safety_divider_panel {
+      --mi_safety_divider_action: mi_safety_divider_raise;
+      --mi_safety_divider_pivot: 12px 19.75px;
+    }
+    .mi_safety_divider_person {
+      --mi_safety_divider_action: mi_safety_divider_step;
+      --mi_safety_divider_pivot: 5.8px 16.5px;
+    }
+    .mi_safety_divider_head {
+      --mi_safety_divider_action: mi_safety_divider_bob;
+      --mi_safety_divider_pivot: 5.8px 9.7px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_safety_divider_load, svg.mi_safety_divider:hover .mi_safety_divider_replay {
+        transform-origin: var(--mi_safety_divider_pivot);
+        animation: var(--mi_safety_divider_action) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_safety_divider_raise {
+      0%,100% { transform: scale(1); }
+      17% { transform: scale(1.14,.29); }
+      38% { transform: scale(.92,1.09); }
+      55% { transform: scale(1.05,.95); }
+      72% { transform: scale(.98,1.022); }
+      87% { transform: scale(1.01,.994); }
+    }
+    @keyframes mi_safety_divider_step {
+      0%,100% { transform: translateX(0) scale(1); }
+      19% { transform: translateX(.24px) scale(1.01,.94); }
+      42% { transform: translateX(-1.02px) scale(.9,1.065); }
+      62% { transform: translateX(.12px) scale(1.035,.966); }
+      79% { transform: translateX(-.14px) scale(.985,1.014); }
+    }
+    @keyframes mi_safety_divider_bob {
+      0%,24%,100% { transform: translate(0,0) scale(1); }
+      48% { transform: translate(-.42px,-.42px) scale(1.06,.96); }
+      68% { transform: translate(.13px,.16px) scale(1.04,.95); }
+      84% { transform: translate(-.06px,-.09px) scale(.985,1.015); }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_safety_divider_panel mi_safety_divider_replay">
+    <g class="mi_safety_divider_load">
+      <rect x="10.875" y="4.25" width="2.25" height="15.5" rx="1.125" fill="#06AC79"/>
+    </g>
+  </g>
+  <g class="mi_safety_divider_person mi_safety_divider_replay">
+    <g class="mi_safety_divider_load">
+      <path d="M1.9 15.55C1.9 14 3.68 12.9 5.8 12.9S9.7 14 9.7 15.55Q9.7 16.5 8.7 16.5H2.9Q1.9 16.5 1.9 15.55Z"/>
+      <g class="mi_safety_divider_head mi_safety_divider_replay">
+        <circle class="mi_safety_divider_load" cx="5.8" cy="9.7" r="2.2"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="mi_safety_divider_person mi_safety_divider_replay">
+      <g class="mi_safety_divider_load">
+        <path d="M1.9 15.55C1.9 14 3.68 12.9 5.8 12.9S9.7 14 9.7 15.55Q9.7 16.5 8.7 16.5H2.9Q1.9 16.5 1.9 15.55Z"/>
+        <g class="mi_safety_divider_head mi_safety_divider_replay">
+          <circle class="mi_safety_divider_load" cx="5.8" cy="9.7" r="2.2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

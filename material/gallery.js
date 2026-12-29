@@ -1797,5 +1797,6 @@ const gallery = {
   "mi_personal_injury": [6, "personal_injury"],
   "mi_sick": [6, "sick"],
   "mi_health_and_safety": [6, "health_and_safety"],
-  "mi_safety_check": [6, "safety_check"]
+  "mi_safety_check": [6, "safety_check"],
+  "mi_safety_divider": [6, "safety_divider"]
 }
