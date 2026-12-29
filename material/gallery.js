@@ -785,5 +785,6 @@ const gallery = {
   "mi_perm_scan_wifi": [4, "perm_scan_wifi"],
   "mi_cell_wifi": [4, "cell_wifi"],
   "mi_network_wifi": [4, "network_wifi"],
-  "mi_network_wifi_1_bar": [4, "network_wifi_1_bar"]
+  "mi_network_wifi_1_bar": [4, "network_wifi_1_bar"],
+  "mi_network_wifi_2_bar": [4, "network_wifi_2_bar"]
 }
