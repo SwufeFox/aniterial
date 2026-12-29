@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_grain" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_grain_rattle {
+      0%,85%,100% { transform:none }
+      8%  { transform:translate(-.3px,.38px) scale(1.12,.82) rotate(-8deg) }
+      22% { transform:translate(.94px,-.92px) scale(.85,1.13) rotate(29deg) }
+      35% { transform:translate(-.96px,.48px) scale(1.08,.81) rotate(-24deg) }
+      47% { transform:translate(.76px,-.54px) scale(.93,1.09) rotate(18deg) }
+      58% { transform:translate(-.51px,.25px) scale(1.08,.92) rotate(-12deg) }
+      68% { transform:translate(.29px,-.14px) scale(.97,1.04) rotate(7deg) }
+      77% { transform:translate(-.12px,.06px) scale(1.02,.98) rotate(-3deg) }
+    }
+    @keyframes mi_grain_replay {
+      0%,85%,100% { transform:none }
+      8%  { transform:translate(-.3px,.38px) scale(1.12,.82) rotate(-8deg) }
+      22% { transform:translate(.94px,-.92px) scale(.85,1.13) rotate(29deg) }
+      35% { transform:translate(-.96px,.48px) scale(1.08,.81) rotate(-24deg) }
+      47% { transform:translate(.76px,-.54px) scale(.93,1.09) rotate(18deg) }
+      58% { transform:translate(-.51px,.25px) scale(1.08,.92) rotate(-12deg) }
+      68% { transform:translate(.29px,-.14px) scale(.97,1.04) rotate(7deg) }
+      77% { transform:translate(-.12px,.06px) scale(1.02,.98) rotate(-3deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_grain .mi_grain_dot {
+        transform-origin:0 0;
+        animation:mi_grain_rattle 680ms ease-in-out var(--mi_grain_lag) both;
+      }
+      svg.mi_grain:hover .mi_grain_dot { animation-name:mi_grain_replay }
+    }
+  </style>
+  <defs>
+    <g id="mi_grain_seed">
+      <circle r="2.5" fill="#22CA91"/>
+      <path d="M2-1.5A2.5 2.5 0 0 1-2 1.5A2.8 2.8 0 0 0 2-1.5Z" fill="#08A875"/>
+    </g>
+  </defs>
+  <g transform="translate(9.5 4.5)" style="--mi_grain_lag:0ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(19.5 4.5)" style="--mi_grain_lag:20ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(4.5 9.5)" style="--mi_grain_lag:30ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(14.5 9.5)" style="--mi_grain_lag:50ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(9.5 14.5)" style="--mi_grain_lag:70ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(19.5 14.5)" style="--mi_grain_lag:90ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(4.5 19.5)" style="--mi_grain_lag:100ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+  <g transform="translate(14.5 19.5)" style="--mi_grain_lag:120ms">
+    <g class="mi_grain_dot"><use xlink:href="#mi_grain_seed"/></g>
+  </g>
+</svg>
