@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_shortcut" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_shortcut_sweep {
+      0%  { stroke-dashoffset: 19; animation-timing-function: ease-in }
+      14% { stroke-dashoffset: 16 }
+      25% { stroke-dashoffset: 11.9 }
+      36% { stroke-dashoffset: 7.8; animation-timing-function: ease-out }
+      52% { stroke-dashoffset: 1; transform: scale(1,.89) }
+      62% { stroke-dashoffset: 0; transform: scale(1,1.06) }
+      76% { stroke-dashoffset: 1; transform: scale(1,.97) }
+      90%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_shortcut_turn {
+      0%  { transform: translate(-11.2px,8.2px) rotate(-90deg) scale(.52,.54); animation-timing-function: ease-in }
+      14% { transform: translate(-11.2px,5.2px) rotate(-90deg) scale(.76,.57) }
+      25% { transform: translate(-9.68px,1.52px) rotate(-45deg) scale(.88,.74) }
+      36% { transform: translate(-6px,0) rotate(0deg) scale(.98,.9); animation-timing-function: ease-out }
+      52% { transform: translate(-.25px,0) scale(.88,1.13); animation-timing-function: ease-in-out }
+      62% { transform: translate(.45px,0) scale(1.07,.91); animation-timing-function: ease-in-out }
+      76% { transform: translate(-.28px,0) scale(.96,1.05); animation-timing-function: ease-in-out }
+      89% { transform: translate(.1px,0) scale(1.02,.98); animation-timing-function: ease-out }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_shortcut_shaft > g, svg.mi_shortcut:hover .mi_shortcut_shaft {
+        transform-origin: 3.6px 9px;
+        animation: mi_shortcut_sweep .8s linear;
+      }
+      .mi_shortcut_head > g, svg.mi_shortcut:hover .mi_shortcut_head {
+        transform-origin: 14.8px 9px;
+        animation: mi_shortcut_turn .8s linear;
+      }
+      svg.mi_shortcut:hover .mi_shortcut_shaft > g,
+      svg.mi_shortcut:hover .mi_shortcut_head > g { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_shortcut_shaft">
+    <g>
+      <path d="M3.6 18.2V14.2A5.2 5.2 0 0 1 8.8 9H15.6" fill="none" stroke="#48B5FF" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="20 20"/>
+    </g>
+  </g>
+  <g class="mi_shortcut_head">
+    <g>
+      <path fill="#0985F8" d="M14.8 5.25C14.8 4.19 15.99 3.62 16.82 4.27L21.68 8C22.35 8.51 22.35 9.49 21.68 10L16.82 13.73C15.99 14.38 14.8 13.81 14.8 12.75Z"/>
+    </g>
+  </g>
+</svg>
