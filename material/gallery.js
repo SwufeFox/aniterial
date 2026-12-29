@@ -719,5 +719,6 @@ const gallery = {
   "mi_media_bluetooth_off": [4, "media_bluetooth_off"],
   "mi_media_bluetooth_on": [4, "media_bluetooth_on"],
   "mi_settings_bluetooth": [4, "settings_bluetooth"],
-  "mi_enhanced_encryption": [6, "enhanced_encryption"]
+  "mi_enhanced_encryption": [6, "enhanced_encryption"],
+  "mi_no_encryption": [6, "no_encryption"]
 }
