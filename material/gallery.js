@@ -1625,5 +1625,6 @@ const gallery = {
   "mi_living": [7, "living"],
   "mi_single_bed": [7, "single_bed"],
   "mi_weekend": [7, "weekend"],
-  "mi_blinds": [7, "blinds"]
+  "mi_blinds": [7, "blinds"],
+  "mi_blinds_closed": [7, "blinds_closed"]
 }
