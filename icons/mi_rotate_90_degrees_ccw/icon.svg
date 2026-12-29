@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_rotate_90_degrees_ccw">
+  <style>
+    .mi_rotate_90_degrees_ccw .tile { transform-origin: 7.2px 12px }
+    .mi_rotate_90_degrees_ccw .sweep { transform-origin: 13.1px 12.7px }
+    .mi_rotate_90_degrees_ccw .tip { transform-origin: 13.1px 4.45px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_rotate_90_degrees_ccw .tile { animation: mi_rotate_90_degrees_ccw_turn .8s ease-in-out }
+      .mi_rotate_90_degrees_ccw .trail { animation: mi_rotate_90_degrees_ccw_draw .8s ease-in-out }
+      .mi_rotate_90_degrees_ccw .sweep { animation: mi_rotate_90_degrees_ccw_arc .8s ease-in-out }
+      .mi_rotate_90_degrees_ccw .tip { animation: mi_rotate_90_degrees_ccw_pop .8s ease-in-out }
+      svg.mi_rotate_90_degrees_ccw:hover .tile { animation-name: mi_rotate_90_degrees_ccw_turn_again }
+      svg.mi_rotate_90_degrees_ccw:hover .trail { animation-name: mi_rotate_90_degrees_ccw_draw_again }
+      svg.mi_rotate_90_degrees_ccw:hover .sweep { animation-name: mi_rotate_90_degrees_ccw_arc_again }
+      svg.mi_rotate_90_degrees_ccw:hover .tip { animation-name: mi_rotate_90_degrees_ccw_pop_again }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_turn {
+      0% { transform: rotate(90deg) }
+      13% { transform: rotate(98deg) scale(.87,1.05) }
+      57% { transform: rotate(-8deg) scale(1.04,.92) }
+      76% { transform: rotate(3deg) scale(.97,1.03) }
+      100% { transform: none }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_draw {
+      0%,14% { stroke-dashoffset: 50; stroke-width: 2 }
+      64%,100% { stroke-dashoffset: 0; stroke-width: 2.7 }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_arc {
+      0%,14% { transform: rotate(90deg) }
+      64% { transform: rotate(-3deg) }
+      81% { transform: rotate(1.5deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_pop {
+      0%,27% { transform: scale(.72,.57) }
+      54% { transform: scale(.91,.94) }
+      68% { transform: scale(1.08,.97) }
+      82% { transform: scale(.97,1.06) }
+      100% { transform: none }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_turn_again {
+      0% { transform: rotate(90deg) }
+      13% { transform: rotate(98deg) scale(.87,1.05) }
+      57% { transform: rotate(-8deg) scale(1.04,.92) }
+      76% { transform: rotate(3deg) scale(.97,1.03) }
+      100% { transform: none }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_draw_again {
+      0%,14% { stroke-dashoffset: 50; stroke-width: 2 }
+      64%,100% { stroke-dashoffset: 0; stroke-width: 2.7 }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_arc_again {
+      0%,14% { transform: rotate(90deg) }
+      64% { transform: rotate(-3deg) }
+      81% { transform: rotate(1.5deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_rotate_90_degrees_ccw_pop_again {
+      0%,27% { transform: scale(.72,.57) }
+      54% { transform: scale(.91,.94) }
+      68% { transform: scale(1.08,.97) }
+      82% { transform: scale(.97,1.06) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="tile" fill="#08B67F" fill-rule="evenodd">
+    <path d="M5.77 7C6.56 6.21 7.84 6.21 8.63 7L12.2 10.57C12.99 11.36 12.99 12.64 12.2 13.43L8.63 17C7.84 17.79 6.56 17.79 5.77 17L2.2 13.43C1.41 12.64 1.41 11.36 2.2 10.57Z
+      M6.62 9.08C6.94 8.76 7.46 8.76 7.78 9.08L10.12 11.42C10.44 11.74 10.44 12.26 10.12 12.58L7.78 14.92C7.46 15.24 6.94 15.24 6.62 14.92L4.28 12.58C3.96 12.26 3.96 11.74 4.28 11.42Z"/>
+  </g>
+  <g fill="#22CA91">
+    <path class="trail" d="M10.45 20.55Q11.68 20.95 13.1 20.95C17.66 20.95 21.2 17.26 21.2 12.7S17.66 4.45 13.1 4.45H12.6"
+      fill="none" stroke="#22CA91" stroke-width="2.7" stroke-linecap="round" pathLength="100" stroke-dasharray="104 104"/>
+    <g class="sweep">
+      <g class="tip">
+        <path d="M9.26 3.63L12 1.54C12.7 1 13.7 1.5 13.7 2.39V6.51C13.7 7.4 12.7 7.9 12 7.36L9.26 5.27C8.72 4.86 8.72 4.04 9.26 3.63Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
