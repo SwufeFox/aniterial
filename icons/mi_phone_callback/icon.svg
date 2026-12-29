@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_phone_callback" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_phone_callback .incoming {
+      --callback-motion: mi_phone_callback-flick;
+      --callback-pivot: 13.6px 10.4px;
+    }
+    svg.mi_phone_callback .handset {
+      --callback-motion: mi_phone_callback-ring;
+      --callback-pivot: 12px 12px;
+    }
+    svg.mi_phone_callback .ear {
+      --callback-motion: mi_phone_callback-ear;
+      --callback-pivot: 7.4px 6px;
+    }
+    svg.mi_phone_callback .mouth {
+      --callback-motion: mi_phone_callback-mouth;
+      --callback-pivot: 18px 16.6px;
+    }
+    svg.mi_phone_callback .part > g,
+    svg.mi_phone_callback:hover .part {
+      transform-origin: var(--callback-pivot);
+      animation: var(--callback-motion) .8s ease-in-out;
+    }
+    svg.mi_phone_callback:hover .part > g { animation-duration: 0s }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_phone_callback g { animation: none !important }
+    }
+    @keyframes mi_phone_callback-flick {
+      0%, 79%, 100% { transform: translate(0,0) rotate(-45deg) scale(1) rotate(45deg) }
+      14% { transform: translate(1.15px,-1.15px) rotate(-45deg) scale(.91,1.05) rotate(45deg) }
+      29% { transform: translate(-3.4px,3.4px) rotate(-45deg) scale(1.12,.9) rotate(45deg) }
+      36% { transform: translate(-3.05px,3.05px) rotate(-45deg) scale(.85,1.04) rotate(45deg) }
+      52% { transform: translate(.45px,-.45px) rotate(-45deg) scale(1.03,.97) rotate(45deg) }
+      65% { transform: translate(-.21px,.21px) rotate(-45deg) scale(.98,1.01) rotate(45deg) }
+    }
+    @keyframes mi_phone_callback-ring {
+      0%, 27%, 100% { transform: none }
+      35% { transform: translate(-.65px,.65px) rotate(-3deg) scale(.95,.98) }
+      45% { transform: translate(.3px,-.3px) rotate(8deg) scale(1.03,.99) }
+      55% { transform: rotate(-8deg) scale(.99,1.03) }
+      64% { transform: rotate(6deg) }
+      73% { transform: rotate(-4.5deg) }
+      82% { transform: rotate(3deg) }
+      91% { transform: rotate(-1.5deg) }
+    }
+    @keyframes mi_phone_callback-ear {
+      0%, 34%, 91%, 100% { transform: none }
+      43% { transform: translateX(-.46px) scale(1.15,.79) }
+      54% { transform: translateX(.15px) scale(.93,1.12) }
+      65% { transform: translateX(-.25px) scale(1.08,.9) }
+      77% { transform: scale(.96,1.05) }
+    }
+    @keyframes mi_phone_callback-mouth {
+      0%, 43%, 100% { transform: none }
+      52% { transform: translateY(.46px) scale(.79,1.15) }
+      63% { transform: translateY(-.15px) scale(1.12,.93) }
+      74% { transform: translateY(.25px) scale(.9,1.08) }
+      86% { transform: scale(1.05,.96) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="part handset">
+    <g>
+      <path fill="#339CFF" d="M6 2
+        C7.45 2 8.25 2.85 8.78 4.18
+        C9.31 5.49 9.62 7.14 9.16 8.31
+        C8.83 9.15 8.12 9.42 7.27 9.86
+        Q6.55 10.23 6.88 11.03
+        C7.87 13.46 10.54 16.13 12.97 17.12
+        Q13.77 17.45 14.14 16.73
+        C14.58 15.88 14.85 15.17 15.69 14.84
+        C16.86 14.38 18.51 14.69 19.82 15.22
+        C21.15 15.75 22 16.55 22 18
+        C22 20.23 19.96 22.25 17.25 22.25
+        C10.28 22.25 1.75 13.72 1.75 6.75
+        C1.75 4.04 3.77 2 6 2Z"/>
+      <g fill="none" stroke="#075BEB" stroke-linecap="round" stroke-width="1.7">
+        <g class="part ear">
+          <g><path d="M7.03 4.48 Q7.77 5.94 7.52 7.48"/></g>
+        </g>
+        <g class="part mouth">
+          <g><path d="M16.52 16.48 Q18.06 16.23 19.52 16.97"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="part incoming">
+    <g>
+      <path d="M13.6 6v4.4H18 M13.6 10.4 20.95 3.05" fill="none" stroke="#075BEB" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
