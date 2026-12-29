@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_playlist_add_check_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_playlist_add_check_circle_bounce {
+      0% { transform: translateY(.6px) scale(.88,.9) }
+      15% { transform: translateY(.75px) scale(1.044,.89) }
+      34% { transform: translateY(-.08px) scale(.956,1.04) }
+      50% { transform: translateY(.14px) scale(1.03,.975) }
+      67% { transform: scale(.987,1.018) }
+      81% { transform: scale(1.014,.987) }
+      100% { transform: none }
+    }
+    @keyframes mi_playlist_add_check_circle_pop {
+      0% { opacity: 0; transform: scale(.18,.68) }
+      26% { opacity: 1; transform: scale(1.13,.95) }
+      40% { transform: scale(.93,1.08) }
+      54% { transform: scale(1.025,.99) }
+      67%,100% { transform: none }
+    }
+    @keyframes mi_playlist_add_check_circle_confirm {
+      0%,35% { opacity: 0; stroke-dashoffset: 12; transform: rotate(8deg) scale(.68) }
+      39% { opacity: 1; stroke-dashoffset: 12 }
+      50% { stroke-dashoffset: 8.4; transform: rotate(4deg) scale(.96,.82) }
+      68% { stroke-dashoffset: 0; transform: rotate(-7deg) scale(1.13,1.19) }
+      80% { transform: rotate(3deg) scale(.96,.91) }
+      91% { transform: rotate(-1deg) scale(1.025,1.04) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_playlist_add_check_circle_motion,
+      svg.mi_playlist_add_check_circle:hover .mi_playlist_add_check_circle_motion > g {
+        transform-origin: var(--pivot);
+        animation: var(--move) calc(800ms - var(--lag,0ms)) ease-in-out var(--lag,0ms) both;
+      }
+      .mi_playlist_add_check_circle_disk { --move: mi_playlist_add_check_circle_bounce; --pivot: 12px 12px; --lag: 0ms }
+      .mi_playlist_add_check_circle_row { --move: mi_playlist_add_check_circle_pop }
+      .mi_playlist_add_check_circle_tick {
+        --move: mi_playlist_add_check_circle_confirm;
+        --pivot: 14.1px 16px;
+        stroke-dasharray: 12 12;
+      }
+    }
+  </style>
+  <g class="mi_playlist_add_check_circle_motion mi_playlist_add_check_circle_disk">
+    <g>
+      <circle cx="12" cy="12" r="10.4" fill="#48B5FF"/>
+      <path fill="#0985F8" d="M2.4 16a10.4 10.4 0 0 0 19.2 0C19.5 19.38 16.06 21.34 12 21.34S4.5 19.38 2.4 16Z"/>
+      <g fill="white">
+        <g class="mi_playlist_add_check_circle_motion mi_playlist_add_check_circle_row" style="--pivot:6.25px 8px;--lag:35ms">
+          <g><rect x="6.25" y="7.075" width="7.15" height="1.85" rx=".925"/></g>
+        </g>
+        <g class="mi_playlist_add_check_circle_motion mi_playlist_add_check_circle_row" style="--pivot:6.25px 11.3px;--lag:105ms">
+          <g><rect x="6.25" y="10.375" width="7.15" height="1.85" rx=".925"/></g>
+        </g>
+        <g class="mi_playlist_add_check_circle_motion mi_playlist_add_check_circle_row" style="--pivot:6.25px 14.6px;--lag:175ms">
+          <g><rect x="6.25" y="13.675" width="3.3" height="1.85" rx=".925"/></g>
+        </g>
+      </g>
+      <g class="mi_playlist_add_check_circle_motion mi_playlist_add_check_circle_tick">
+        <g><path d="M12.4 14.3 14.1 16 17.45 12.65" fill="none" stroke="white" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
