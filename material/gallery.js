@@ -1037,5 +1037,6 @@ const gallery = {
   "mi_format_clear": [2, "format_clear"],
   "mi_format_color_fill": [2, "format_color_fill"],
   "mi_format_color_reset": [2, "format_color_reset"],
-  "mi_format_color_text": [2, "format_color_text"]
+  "mi_format_color_text": [2, "format_color_text"],
+  "mi_format_italic": [2, "format_italic"]
 }

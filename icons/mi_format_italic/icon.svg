@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_format_italic" fill="#FFC544">
+  <style>
+    @keyframes mi_format_italic_spring {
+      0%,100% { transform:scale(1) }
+      18% { transform:scale(1.07,.87) }
+      43% { transform:scale(.98,1.075) }
+      63% { transform:scale(1.03,.955) }
+      81% { transform:scale(.99,1.018) }
+    }
+    @keyframes mi_format_italic_lean {
+      0%,8% { transform:skewX(22.78deg) }
+      18% { transform:skewX(25deg) }
+      42% { transform:skewX(-8deg) }
+      62% { transform:skewX(3deg) }
+      80% { transform:skewX(-1.2deg) }
+      100% { transform:skewX(0deg) }
+    }
+    @keyframes mi_format_italic_cap {
+      0%,8% { transform:translateX(-3px) }
+      17% { transform:translateX(-3.4px) scaleX(.92) }
+      40% { transform:translateX(1.15px) scaleX(1.09) }
+      61% { transform:translateX(-.44px) scaleX(.96) }
+      79% { transform:translateX(.16px) scaleX(1.02) }
+      100% { transform:translateX(0) scaleX(1) }
+    }
+    @keyframes mi_format_italic_foot {
+      0%,14% { transform:translateX(3px) }
+      23% { transform:translateX(3.25px) scaleX(1.06) }
+      49% { transform:translateX(-1.15px) scaleX(1.1) }
+      70% { transform:translateX(.4px) scaleX(.96) }
+      86% { transform:translateX(-.14px) scaleX(1.02) }
+      100% { transform:translateX(0) scaleX(1) }
+    }
+    .mi_format_italic_body { --mi_format_italic_move:mi_format_italic_spring; transform-origin:12px 12px }
+    .mi_format_italic_stem { --mi_format_italic_move:mi_format_italic_lean; transform-origin:12px 11.75px }
+    .mi_format_italic_top { --mi_format_italic_move:mi_format_italic_cap; transform-origin:15px 4px }
+    .mi_format_italic_base { --mi_format_italic_move:mi_format_italic_foot; transform-origin:9px 20px }
+    .mi_format_italic_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_format_italic_part, svg.mi_format_italic:hover .mi_format_italic_part > g {
+        animation:var(--mi_format_italic_move) .8s ease-in-out;
+      }
+      svg.mi_format_italic:hover .mi_format_italic_part { animation-duration:0s }
+    }
+  </style>
+  <g class="mi_format_italic_part mi_format_italic_body">
+    <g>
+      <g class="mi_format_italic_part mi_format_italic_stem">
+        <g><path d="M12.75 4.25h4.8l-6.3 15h-4.8Z"/></g>
+      </g>
+      <g class="mi_format_italic_part mi_format_italic_top">
+        <g><path d="M11.3 2h7.4a2.05 2.05 0 0 1 0 4.1h-7.4a2.05 2.05 0 0 1 0-4.1Z"/></g>
+      </g>
+      <g class="mi_format_italic_part mi_format_italic_base">
+        <g>
+          <path fill="#FF8700" d="M3.25 19.65Q3.25 19.1 4 19.1h10q.75 0 .75.55c0 1.45-.91 2.35-2.28 2.35H5.53c-1.37 0-2.28-.9-2.28-2.35Z"/>
+          <path d="M5.3 17.6h7.4c1.13 0 2.05.91 2.05 2.05 0 .9-.96 1.48-2.1 1.48h-7.3c-1.14 0-2.1-.58-2.1-1.48 0-1.14.92-2.05 2.05-2.05Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
