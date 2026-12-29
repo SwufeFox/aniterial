@@ -853,5 +853,6 @@ const gallery = {
   "mi_system_update": [4, "system_update"],
   "mi_system_update_alt": [4, "system_update_alt", "system_update_tv"],
   "mi_download_for_offline": [4, "download_for_offline"],
-  "mi_offline_bolt": [4, "offline_bolt"]
+  "mi_offline_bolt": [4, "offline_bolt"],
+  "mi_offline_pin": [4, "offline_pin"]
 }
