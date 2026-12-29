@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swipe_vertical" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_swipe_vertical .swipe { --move:mi_swipe_vertical_hand; --pivot:15px 12.5px }
+    svg.mi_swipe_vertical .arc { --move:mi_swipe_vertical_arc; --pivot:5.75px 11.5px }
+    svg.mi_swipe_vertical .up { --move:mi_swipe_vertical_up; --pivot:5.75px 3px }
+    svg.mi_swipe_vertical .down { --move:mi_swipe_vertical_down; --pivot:5.75px 20px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_swipe_vertical .play, svg.mi_swipe_vertical:hover .replay {
+        transform-origin:var(--pivot);
+        animation:var(--move) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_swipe_vertical:hover .play { transform:none !important }
+    }
+    @keyframes mi_swipe_vertical_hand {
+      0%,100% { transform:none }
+      11% { transform:translateY(.95px) scale(1.025,.93) }
+      29% { transform:translateY(-2.7px) rotate(2deg) scale(1.03,.915) }
+      39% { transform:translateY(-2.15px) scale(.99,1.005) }
+      59% { transform:translateY(2.35px) rotate(-1.5deg) scale(1.05,.9) }
+      70% { transform:translateY(1.15px) scale(.99,1.03) }
+      84% { transform:translateY(-.55px) rotate(1deg) }
+      93% { transform:translateY(.17px) }
+    }
+    @keyframes mi_swipe_vertical_arc {
+      0%,100% { transform:none }
+      13% { transform:translateY(.35px) scaleY(.96) }
+      34% { transform:translateY(-.87px) scaleY(1.045) }
+      47% { transform:translateY(-.26px) scaleY(.96) }
+      64% { transform:translateY(1.12px) scaleY(1.055) }
+      81% { transform:translateY(-.35px) scaleY(.98) }
+      92% { transform:translateY(.14px) }
+    }
+    @keyframes mi_swipe_vertical_up {
+      0%,19%,65%,100% { transform:none }
+      36% { transform:rotate(-6deg) scale(1.15) }
+      48% { transform:rotate(3deg) scale(.91) }
+      56% { transform:scale(1.04) }
+    }
+    @keyframes mi_swipe_vertical_down {
+      0%,47%,100% { transform:none }
+      67% { transform:rotate(6deg) scale(1.16) }
+      79% { transform:rotate(-3deg) scale(.91) }
+      89% { transform:scale(1.04) }
+    }
+  </style>
+  <g class="arc play" stroke="#DA1548" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g class="replay">
+      <path d="M5.75 3C.9 7.63 .9 15.37 5.75 20"/>
+      <g class="up play"><path class="replay" d="M2.56 3.32 5.75 3 5.84 6.2"/></g>
+      <g class="down play"><path class="replay" d="M2.56 19.68 5.75 20 5.84 16.8"/></g>
+    </g>
+  </g>
+  <g class="swipe play" fill="#FF4769">
+    <path class="replay" d="M8.46 5.66C8.01 4.64 8.33 3.72 9.23 3.32C10.13 2.92 11.06 3.37 11.54 4.33L14.26 9.79C15.08 8.44 16.85 8.5 17.48 9.94C18.53 8.99 20.03 9.47 20.35 10.89C21.29 10.74 22.08 11.38 22.26 12.46L22.53 14.69C22.94 18.08 20.9 20.51 17.68 21.32C15.18 21.95 13.59 21.2 11.96 19.76C11 18.92 10.43 18.59 9.36 18.22C8.28 17.84 7.82 17.08 8.04 16.13C8.28 15.1 9.19 14.75 10.35 14.81L12.17 14.96Q12.6 15 12.42 14.59Z"/>
+  </g>
+</svg>
