@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grid_off" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    svg.mi_grid_off g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_grid_off_grid, svg.mi_grid_off:hover .mi_grid_off_grid > g {
+        animation:mi_grid_off_recoil .8s ease-in-out
+      }
+      .mi_grid_off_cols, svg.mi_grid_off:hover .mi_grid_off_cols > g {
+        animation:mi_grid_off_columns .8s ease-in-out
+      }
+      .mi_grid_off_rows, svg.mi_grid_off:hover .mi_grid_off_rows > g {
+        animation:mi_grid_off_lines .8s ease-in-out
+      }
+      .mi_grid_off_strike, svg.mi_grid_off:hover .mi_grid_off_strike > g {
+        animation:mi_grid_off_sweep .8s cubic-bezier(.35,0,.25,1)
+      }
+    }
+    @keyframes mi_grid_off_recoil {
+      0%,100% { transform:none }
+      14% { transform:translate(-.18px,-.18px) scale(1.035,.91) }
+      29% { transform:scale(.97,1.04) }
+      44% { transform:scale(1.01,.99) }
+      57% { transform:translate(.25px,.25px) scale(1.03,.92) }
+      72% { transform:translate(-.17px,-.17px) scale(.973,1.036) }
+      86% { transform:scale(1.012,.988) }
+    }
+    @keyframes mi_grid_off_columns {
+      0%,24%,100% { transform:none }
+      38% { transform:scaleX(1.18) }
+      55% { transform:scaleX(.84) }
+      71% { transform:scaleX(1.08) }
+      85% { transform:scaleX(.97) }
+    }
+    @keyframes mi_grid_off_lines {
+      0%,31%,100% { transform:none }
+      46% { transform:scaleY(1.17) }
+      62% { transform:scaleY(.84) }
+      78% { transform:scaleY(1.08) }
+      90% { transform:scaleY(.975) }
+    }
+    @keyframes mi_grid_off_sweep {
+      0%,14% { stroke-dashoffset:33; transform:none }
+      55% { stroke-dashoffset:4; transform:scale(1.04) }
+      70% { stroke-dashoffset:3; transform:scale(.969) }
+      85% { stroke-dashoffset:2; transform:scale(1.015) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_grid_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_grid_off_strike" stroke="black" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="32 40">
+        <g><path d="M2.75 2.75 21.25 21.25"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_grid_off_gap)" stroke-width="2.15">
+    <g class="mi_grid_off_grid">
+      <g>
+        <g class="mi_grid_off_cols" stroke="#0985F8">
+          <g><path d="M9 3V21 M15 3V21"/></g>
+        </g>
+        <g class="mi_grid_off_rows" stroke="#0985F8">
+          <g><path d="M3 9H21 M3 15H21"/></g>
+        </g>
+        <rect x="2.875" y="2.875" width="18.25" height="18.25" rx="1.675" stroke="#48B5FF"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_grid_off_strike" stroke="#0067D6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="32 40">
+    <g><path d="M2.75 2.75 21.25 21.25"/></g>
+  </g>
+</svg>
