@@ -501,5 +501,6 @@ const gallery = {
   "mi_emoji_emotions": [3, "emoji_emotions"],
   "mi_face_unlock": [3, "face_unlock"],
   "mi_child_care": [3, "child_care"],
-  "mi_psychology": [3, "psychology"]
+  "mi_psychology": [3, "psychology"],
+  "mi_psychology_alt": [3, "psychology_alt"]
 }
