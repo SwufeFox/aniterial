@@ -1237,5 +1237,6 @@ const gallery = {
   "mi_photo_size_select_actual": [4, "photo_size_select_actual"],
   "mi_photo_size_select_large": [4, "photo_size_select_large"],
   "mi_photo_size_select_small": [4, "photo_size_select_small"],
-  "mi_panorama_fish_eye": [4, "panorama_fish_eye", "panorama_fisheye"]
+  "mi_panorama_fish_eye": [4, "panorama_fish_eye", "panorama_fisheye"],
+  "mi_panorama_horizontal": [4, "panorama_horizontal"]
 }
