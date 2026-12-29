@@ -1194,5 +1194,6 @@ const gallery = {
   "mi_movie_creation": [4, "movie_creation"],
   "mi_movie_edit": [4, "movie_edit"],
   "mi_movie_filter": [4, "movie_filter"],
-  "mi_theaters": [4, "theaters"]
+  "mi_theaters": [4, "theaters"],
+  "mi_local_movies": [4, "local_movies"]
 }
