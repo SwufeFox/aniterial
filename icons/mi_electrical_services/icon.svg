@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_electrical_services" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    .mi_electrical_services_cord {
+      --rest: path("M4.1 3.15H8.3C12.5 3.15 12.5 9.2 8.3 9.2H6.25C1.5 9.2 1.5 16.35 6.25 16.35H8.3");
+      --coil: path("M4.1 3.15H9.1C13.75 3.15 13.75 8.65 9.1 8.65H5.95C1.1 8.65 1.1 16.35 5.95 16.35H7.06");
+      --pull: path("M4.1 3.15H8.75C12.35 3.15 12.35 9.35 8.75 9.35H6.6C2.1 9.35 2.1 16.35 6.6 16.35H9.36");
+      --taut: path("M4.1 3.15H7.25C11 3.15 11 9.5 7.25 9.5H6.9C2.68 9.5 2.68 16.35 6.9 16.35H9.18");
+      --slack: path("M4.1 3.15H8.55C13 3.15 13 8.96 8.55 8.96H6.07C1.3 8.96 1.3 16.35 6.07 16.35H7.88");
+      --settle: path("M4.1 3.15H8.15C12.3 3.15 12.3 9.26 8.15 9.26H6.36C1.65 9.26 1.65 16.35 6.36 16.35H8.45");
+    }
+    .mi_electrical_services_plug { transform-origin: 9.35px 16.35px }
+    .mi_electrical_services_bolt { transform-origin: 14.75px 16.35px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_electrical_services_cord,
+      .mi_electrical_services_plug,
+      .mi_electrical_services_bolt { animation-duration: .8s; animation-timing-function: ease-in-out }
+      .mi_electrical_services_cord { animation-name: mi_electrical_services_flex }
+      svg.mi_electrical_services:hover .mi_electrical_services_cord {
+        animation-name: mi_electrical_services_flex, mi_electrical_services_reflex
+      }
+      .mi_electrical_services_plug { animation-name: mi_electrical_services_reach }
+      svg.mi_electrical_services:hover .mi_electrical_services_plug {
+        animation-name: mi_electrical_services_reach, mi_electrical_services_reach_again
+      }
+      .mi_electrical_services_bolt { animation-name: mi_electrical_services_flash }
+      svg.mi_electrical_services:hover .mi_electrical_services_bolt {
+        animation-name: mi_electrical_services_flash, mi_electrical_services_flash_again
+      }
+    }
+    @keyframes mi_electrical_services_flex {
+      0%,100% { d: var(--rest) }
+      19% { d: var(--coil) }
+      39% { d: var(--pull) }
+      53% { d: var(--taut) }
+      71% { d: var(--slack) }
+      87% { d: var(--settle) }
+    }
+    @keyframes mi_electrical_services_reflex {
+      0%,100% { d: var(--rest) }
+      19% { d: var(--coil) }
+      39% { d: var(--pull) }
+      53% { d: var(--taut) }
+      71% { d: var(--slack) }
+      87% { d: var(--settle) }
+    }
+    @keyframes mi_electrical_services_reach {
+      0%,100% { transform: none }
+      19% { transform: translateX(-1.24px) scale(.93,1.08) }
+      39% { transform: translateX(1.06px) scale(1.012,.94) }
+      53% { transform: translateX(.88px) scale(.974,1.038) }
+      71% { transform: translateX(-.42px) scale(.98,1.023) }
+      87% { transform: translateX(.15px) scale(1.006,.989) }
+    }
+    @keyframes mi_electrical_services_reach_again {
+      0%,100% { transform: none }
+      19% { transform: translateX(-1.24px) scale(.93,1.08) }
+      39% { transform: translateX(1.06px) scale(1.012,.94) }
+      53% { transform: translateX(.88px) scale(.974,1.038) }
+      71% { transform: translateX(-.42px) scale(.98,1.023) }
+      87% { transform: translateX(.15px) scale(1.006,.989) }
+    }
+    @keyframes mi_electrical_services_flash {
+      0%,12%,100% { transform: none }
+      32% { transform: scale(.68) rotate(9deg) }
+      47% { transform: scale(1.24) rotate(-6deg) }
+      64% { transform: scale(.9) rotate(3deg) }
+      81% { transform: scale(1.04) rotate(-1deg) }
+    }
+    @keyframes mi_electrical_services_flash_again {
+      0%,12%,100% { transform: none }
+      32% { transform: scale(.68) rotate(9deg) }
+      47% { transform: scale(1.24) rotate(-6deg) }
+      64% { transform: scale(.9) rotate(3deg) }
+      81% { transform: scale(1.04) rotate(-1deg) }
+    }
+  </style>
+  <g>
+    <circle cx="4.1" cy="3.15" r="1.25"/>
+    <path class="mi_electrical_services_cord" fill="none" stroke="#FFC544" stroke-width="2.5"
+      d="M4.1 3.15H8.3C12.5 3.15 12.5 9.2 8.3 9.2H6.25C1.5 9.2 1.5 16.35 6.25 16.35H8.3"/>
+  </g>
+  <g class="mi_electrical_services_plug">
+    <g fill="#F49A19">
+      <path d="M12.2 14.1H10.5Q9.35 14.1 9.35 15.25V17.45Q9.35 18.6 10.5 18.6H12.2Z"/>
+      <path d="M18.95 12.95H20.95a1.15 1.15 0 0 1 0 2.3h-2Zm0 4.5H20.95a1.15 1.15 0 0 1 0 2.3h-2Z"/>
+    </g>
+    <path d="M11.5 14.5Q11.5 11.65 14.35 11.65H16.45Q17.95 11.65 17.95 13.15V19.55Q17.95 21.05 16.45 21.05H14.35Q11.5 21.05 11.5 18.2Z"/>
+    <g class="mi_electrical_services_bolt" fill="white">
+      <path d="M15.25 13.65C15.56 13.29 16.1 13.49 16 13.98L15.55 15.78H16.4C16.85 15.78 16.96 16.15 16.67 16.5L14.19 19.09C13.86 19.44 13.38 19.19 13.49 18.73L13.94 16.94H13.05C12.62 16.94 12.5 16.56 12.79 16.22Z"/>
+    </g>
+  </g>
+</svg>
