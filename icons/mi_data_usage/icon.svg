@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_data_usage" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_data_usage_spring {
+      0%   { transform: scale(.92,.86) }
+      29%  { transform: scale(.97,1.035) }
+      52%  { transform: scale(1.035,.96) }
+      71%  { transform: scale(.97,1.045) }
+      85%  { transform: scale(1.02,.985) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_data_usage_start {
+      0%   { stroke-dashoffset: 97; transform: rotate(-9deg) }
+      30%  { stroke-dashoffset: 0; transform: rotate(4deg) }
+      46%  { transform: rotate(-2deg) }
+      65%  { transform: rotate(0deg) }
+      77%  { transform: rotate(3deg) }
+      90%  { transform: rotate(-1deg) }
+      100% { stroke-dashoffset: 0; transform: rotate(0deg) }
+    }
+    @keyframes mi_data_usage_fill {
+      0%,23% { opacity: 0; stroke-dashoffset: 100; transform: rotate(4deg) }
+      29%    { opacity: 1 }
+      70%    { stroke-dashoffset: 0; transform: rotate(4deg) }
+      84%    { transform: rotate(-2deg) }
+      100%   { opacity: 1; stroke-dashoffset: 0; transform: rotate(0deg) }
+    }
+    svg.mi_data_usage g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_data_usage .dial, svg.mi_data_usage:hover .dial > g {
+        animation: mi_data_usage_spring .8s ease-in-out
+      }
+      svg.mi_data_usage .short, svg.mi_data_usage:hover .short > g {
+        animation: mi_data_usage_start .8s cubic-bezier(.32,0,.42,1)
+      }
+      svg.mi_data_usage .long, svg.mi_data_usage:hover .long > g {
+        animation: mi_data_usage_fill .8s cubic-bezier(.32,0,.3,1)
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="dial" stroke-width="3.25" stroke-linecap="round">
+    <g>
+      <g class="short">
+        <g>
+          <path stroke="#1768DE" pathLength="100" stroke-dasharray="101 110" d="M14.5 3.61A8.75 8.75 0 0 1 20.51 14.04"/>
+        </g>
+      </g>
+      <g class="long">
+        <g>
+          <path stroke="#339CFF" pathLength="100" stroke-dasharray="101 110" d="M18.03 18.34A8.75 8.75 0 1 1 9.5 3.61"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

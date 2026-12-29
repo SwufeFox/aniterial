@@ -556,5 +556,6 @@ const gallery = {
   "mi_extension": [5, "extension"],
   "mi_extension_off": [5, "extension_off"],
   "mi_polymer": [5, "polymer"],
-  "mi_storage": [5, "storage"]
+  "mi_storage": [5, "storage"],
+  "mi_data_usage": [5, "data_usage"]
 }
