@@ -1506,5 +1506,6 @@ const gallery = {
   "mi_payments": [7, "payments"],
   "mi_paypal": [7, "paypal"],
   "mi_add_shopping_cart": [7, "add_shopping_cart"],
-  "mi_remove_shopping_cart": [7, "remove_shopping_cart"]
+  "mi_remove_shopping_cart": [7, "remove_shopping_cart"],
+  "mi_local_grocery_store": [7, "local_grocery_store"]
 }

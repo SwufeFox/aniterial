@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_grocery_store" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    @keyframes mi_local_grocery_store_arrive {
+      0%   { transform:var(--mi_local_grocery_store_start) }
+      21%  { transform:var(--mi_local_grocery_store_push) }
+      39%  { transform:var(--mi_local_grocery_store_brake) }
+      51%  { transform:var(--mi_local_grocery_store_dip) }
+      67%  { transform:var(--mi_local_grocery_store_lift) }
+      83%  { transform:var(--mi_local_grocery_store_ease) }
+      100% { transform:none }
+    }
+    @keyframes mi_local_grocery_store_replay {
+      0%   { transform:var(--mi_local_grocery_store_start) }
+      21%  { transform:var(--mi_local_grocery_store_push) }
+      39%  { transform:var(--mi_local_grocery_store_brake) }
+      51%  { transform:var(--mi_local_grocery_store_dip) }
+      67%  { transform:var(--mi_local_grocery_store_lift) }
+      83%  { transform:var(--mi_local_grocery_store_ease) }
+      100% { transform:none }
+    }
+    .mi_local_grocery_store_part {
+      animation:mi_local_grocery_store_arrive .8s cubic-bezier(.35,0,.35,1);
+    }
+    svg.mi_local_grocery_store:hover .mi_local_grocery_store_part {
+      animation-name:mi_local_grocery_store_replay;
+    }
+    .mi_local_grocery_store_cart {
+      transform-origin:12px 22px;
+      --mi_local_grocery_store_start:translateX(-1.75px) scale(.89,.94);
+      --mi_local_grocery_store_push:translateX(-.32px) scale(.97,.99);
+      --mi_local_grocery_store_brake:translateX(.66px) scale(.98,1);
+      --mi_local_grocery_store_dip:translateX(.36px);
+      --mi_local_grocery_store_lift:translateX(-.17px);
+      --mi_local_grocery_store_ease:translateX(.06px);
+    }
+    .mi_local_grocery_store_bin {
+      transform-origin:13.5px 13.5px;
+      --mi_local_grocery_store_start:scale(.98,.94);
+      --mi_local_grocery_store_push:rotate(-2deg) scale(.98,1.06);
+      --mi_local_grocery_store_brake:rotate(2.3deg) scale(.99,.95);
+      --mi_local_grocery_store_dip:translateY(.26px) rotate(1.2deg) scale(1.036,.82);
+      --mi_local_grocery_store_lift:translateY(-.14px) rotate(-1.1deg) scale(.974,1.065);
+      --mi_local_grocery_store_ease:scale(1.012,.97);
+    }
+    .mi_local_grocery_store_grip {
+      transform-origin:6px 6px;
+      --mi_local_grocery_store_start:rotate(4deg);
+      --mi_local_grocery_store_push:rotate(-6deg);
+      --mi_local_grocery_store_brake:rotate(-3deg);
+      --mi_local_grocery_store_dip:rotate(7deg);
+      --mi_local_grocery_store_lift:rotate(-4deg);
+      --mi_local_grocery_store_ease:rotate(2deg);
+    }
+    .mi_local_grocery_store_rail {
+      transform-origin:13.5px 16px;
+      --mi_local_grocery_store_start:translateY(-.46px) rotate(-1deg);
+      --mi_local_grocery_store_push:translateY(-.2px) rotate(-1.4deg);
+      --mi_local_grocery_store_brake:translateY(.12px) rotate(1.7deg);
+      --mi_local_grocery_store_dip:translateY(.22px) scale(1,.92);
+      --mi_local_grocery_store_lift:translateY(-.09px) rotate(-.7deg);
+      --mi_local_grocery_store_ease:rotate(.35deg);
+    }
+    .mi_local_grocery_store_back {
+      transform-origin:8.5px 20px;
+      --mi_local_grocery_store_start:rotate(-66deg) scale(.94,1.07);
+      --mi_local_grocery_store_push:rotate(-23deg) scale(1.12,.91);
+      --mi_local_grocery_store_brake:translateY(-.19px) rotate(16deg) scale(.98,1.02);
+      --mi_local_grocery_store_dip:translateY(.22px) rotate(9deg) scale(1.13,.89);
+      --mi_local_grocery_store_lift:rotate(-6deg) scale(.96,1.04);
+      --mi_local_grocery_store_ease:scale(1.02,.98);
+    }
+    .mi_local_grocery_store_front {
+      transform-origin:18px 20px;
+      --mi_local_grocery_store_start:rotate(-58deg) scale(.96,1.05);
+      --mi_local_grocery_store_push:translateY(-.2px) rotate(-11deg) scale(.96,1.02);
+      --mi_local_grocery_store_brake:translateY(.27px) rotate(19deg) scale(1.17,.86);
+      --mi_local_grocery_store_dip:translateY(.08px) rotate(10deg) scale(1.05,.96);
+      --mi_local_grocery_store_lift:rotate(-5deg) scale(.98,1.02);
+      --mi_local_grocery_store_ease:scale(1.01,.99);
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_local_grocery_store_part { animation:none !important }
+    }
+  </style>
+  <g class="mi_local_grocery_store_part mi_local_grocery_store_cart">
+    <g class="mi_local_grocery_store_part mi_local_grocery_store_rail">
+      <path d="M8.8 12.1 7 14.75C6.59 15.35 6.93 16 7.7 16H20" fill="none" stroke="#007D68" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g class="mi_local_grocery_store_part mi_local_grocery_store_bin">
+      <g class="mi_local_grocery_store_part mi_local_grocery_store_grip">
+        <path d="M2.8 3H4.34C5 3 5.4 3.35 5.6 4L6.39 6.65" fill="none" stroke="#007D68" stroke-width="2.3" stroke-linecap="round"/>
+      </g>
+      <path fill="#22CA91" d="M6.08 4.85H21.04C21.98 4.85 22.58 5.66 22.26 6.58L20.31 12.04C19.98 12.96 19.23 13.5 18.19 13.5H9.02C7.88 13.5 7.08 12.89 6.74 11.85L4.91 6.52C4.61 5.64 5.17 4.85 6.08 4.85Z"/>
+    </g>
+    <g class="mi_local_grocery_store_part mi_local_grocery_store_back">
+      <circle cx="8.5" cy="20" r="2"/>
+    </g>
+    <g class="mi_local_grocery_store_part mi_local_grocery_store_front">
+      <circle cx="18" cy="20" r="2"/>
+    </g>
+  </g>
+</svg>
