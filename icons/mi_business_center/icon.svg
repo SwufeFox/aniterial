@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_business_center" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_business_center_compress {
+      0%, 34%, 65%, 100% { transform: scale(1) }
+      42% { transform: scale(1.04, .93) }
+      52% { transform: scale(.986, 1.009) }
+    }
+    @keyframes mi_business_center_close {
+      0%, 57%, 100% { transform: scale(1) }
+      15% { transform: scale(.976, .48) }
+      36% { transform: scale(1, 1.145) }
+      45% { transform: scale(1, .945) }
+    }
+    @keyframes mi_business_center_snap {
+      0%, 72%, 100% { transform: scale(1) }
+      14%, 37% { transform: scale(.94, .31) }
+      52% { transform: scale(.94, 1.16) }
+      61% { transform: scale(1.08, .91) }
+    }
+    @keyframes mi_business_center_bounce {
+      0%, 39%, 100% { transform: scale(1) }
+      52% { transform: scale(1.09, .5) }
+      65% { transform: scale(.94, 1.15) }
+      77% { transform: scale(1.03, .88) }
+      88% { transform: scale(.985, 1.05) }
+    }
+    .mi_business_center_case { --mi_business_center_action: mi_business_center_compress; transform-origin: 12px 22px }
+    .mi_business_center_lid { --mi_business_center_action: mi_business_center_close; transform-origin: 12px 6px }
+    .mi_business_center_clasp { --mi_business_center_action: mi_business_center_snap; transform-origin: 12px 11.4px }
+    .mi_business_center_handle { --mi_business_center_action: mi_business_center_bounce; transform-origin: 12px 6px }
+    .mi_business_center_enter { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_business_center .mi_business_center_enter,
+      svg.mi_business_center:hover .mi_business_center_replay {
+        animation: var(--mi_business_center_action) .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_business_center_case mi_business_center_replay" fill="#977AFF">
+    <g class="mi_business_center_enter">
+      <g class="mi_business_center_handle mi_business_center_replay">
+        <g class="mi_business_center_enter">
+          <path fill="#734EE8" d="M7.2 6.7C7.2 3.97 9.28 2 12 2s4.8 1.97 4.8 4.7h-2.25c0-1.57-1.04-2.65-2.55-2.65S9.45 5.13 9.45 6.7Z"/>
+        </g>
+      </g>
+      <path d="M2.6 14.6Q3.5 15 4.7 15h14.6q1.2 0 2.1-.4v3.85c0 2.15-1.4 3.55-3.55 3.55H6.15C4 22 2.6 20.6 2.6 18.45Z"/>
+      <g class="mi_business_center_lid mi_business_center_replay">
+        <g class="mi_business_center_enter">
+          <path d="M5.25 6h13.5c2.13 0 3.55 1.38 3.55 3.5V11c0 1.62-1.06 2.65-2.7 2.65H4.4c-1.64 0-2.7-1.03-2.7-2.65V9.5C1.7 7.38 3.12 6 5.25 6Z"/>
+          <g class="mi_business_center_clasp mi_business_center_replay">
+            <g class="mi_business_center_enter">
+              <rect x="9.25" y="11.4" width="5.5" height="5.8" rx="1.65" fill="#22CA91"/>
+              <circle cx="12" cy="14.3" r="1.12" fill="#FFF"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
