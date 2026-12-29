@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_merge" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF4769" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_merge .branch { --motion: mi_merge_join; stroke-dasharray: 102 105 }
+    .mi_merge .arms { --motion: mi_merge_press }
+    .mi_merge .stem { --motion: mi_merge_rise }
+    .mi_merge .tip { --motion: mi_merge_bounce; --pivot: 12px 3.25px }
+    .mi_merge .part > g, svg.mi_merge:hover .part {
+      transform-origin: var(--pivot, 12px 11.4px);
+      animation: var(--motion) .8s cubic-bezier(.36, 0, .22, 1);
+    }
+    svg.mi_merge:hover .part > g { animation-duration: 0s }
+    @keyframes mi_merge_join {
+      0% { stroke-dashoffset: var(--start) }
+      35%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_merge_press {
+      0% { transform: scale(1.1, 1.04) }
+      29% { transform: scale(.96, 1) }
+      39% { transform: scale(1.06, .86) }
+      58% { transform: scale(.95, 1.045) }
+      76% { transform: scale(1.02, .98) }
+      95%, 100% { transform: scale(1) }
+    }
+    @keyframes mi_merge_rise {
+      0%, 33% { transform: scale(1, 0) }
+      40% { transform: scale(1.06, .15) }
+      57% { transform: scale(.96, 1.09) }
+      72% { transform: scale(1.03, .93) }
+      86% { transform: scale(.99, 1.02) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_merge_bounce {
+      0%, 33% { transform: translateY(8.15px) scale(0) }
+      40% { transform: translateY(6.9px) scale(.52, .3) }
+      57% { transform: translateY(-.78px) scale(.9, 1.15) }
+      72% { transform: translateY(.57px) scale(1.12, .84) }
+      86% { transform: translateY(-.16px) scale(.97, 1.04) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_merge .part > g, svg.mi_merge:hover .part { animation: none }
+    }
+  </style>
+  <g class="part arms">
+    <g>
+      <g class="part branch" stroke="#ED245D" style="--start: 94">
+        <g><path pathLength="100" d="M19.45 20.85C17.1 16.85 12 16.78 12 11.4"/></g>
+      </g>
+      <g class="part branch" style="--start: 85">
+        <g><path pathLength="100" d="M4.55 20.85C6.9 16.85 12 16.78 12 11.4"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="part stem">
+    <g><path d="M12 11.4V3.25"/></g>
+  </g>
+  <g class="part tip">
+    <g><path d="M8.18 7.07 12 3.25 15.82 7.07"/></g>
+  </g>
+</svg>
