@@ -1926,5 +1926,6 @@ const gallery = {
   "mi_aod": [4, "aod"],
   "mi_app_blocking": [4, "app_blocking"],
   "mi_app_registration": [4, "app_registration"],
-  "mi_edgesensor_high": [4, "edgesensor_high"]
+  "mi_edgesensor_high": [4, "edgesensor_high"],
+  "mi_edgesensor_low": [4, "edgesensor_low"]
 }
