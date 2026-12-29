@@ -541,5 +541,6 @@ const gallery = {
   "mi_developer_mode": [5, "developer_mode"],
   "mi_developer_board": [5, "developer_board"],
   "mi_developer_board_off": [5, "developer_board_off"],
-  "mi_on_device_training": [5, "on_device_training"]
+  "mi_on_device_training": [5, "on_device_training"],
+  "mi_bug_report": [5, "bug_report"]
 }

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bug_report" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_bug_report .run { --action:mi_bug_report_scuttle; --joint:12px 13.6px }
+    svg.mi_bug_report .legs { --action:mi_bug_report_step; --side:1 }
+    svg.mi_bug_report .middle { --side:-1 }
+    svg.mi_bug_report .feelers { --action:mi_bug_report_flick; --side:1; --joint:9.95px 5.95px }
+    svg.mi_bug_report .right { --side:-1; --joint:14.05px 5.95px }
+    svg.mi_bug_report .marks { --action:mi_bug_report_look; --joint:12px 13.6px }
+    svg.mi_bug_report .play, svg.mi_bug_report:hover .again {
+      transform-origin:var(--joint);
+      animation:var(--action) .8s cubic-bezier(.36,0,.25,1) 1;
+    }
+    svg.mi_bug_report:hover .play { transform:none !important }
+    @keyframes mi_bug_report_scuttle {
+      0%,100% { transform:none }
+      11% { transform:translate(.18px,.34px) scale(1.075,.91) }
+      26% { transform:translate(-1.05px,-.13px) rotate(-4deg) scale(.966,1.016) }
+      41% { transform:translate(.96px,.23px) rotate(4.5deg) scale(1.023,.966) }
+      56% { transform:translate(-.84px,-.14px) rotate(-3.7deg) scale(.979,1.014) }
+      71% { transform:translate(.59px,.24px) rotate(2.8deg) scale(1.04,.948) }
+      85% { transform:translate(-.18px,-.06px) rotate(-1deg) scale(.98,1.023) }
+    }
+    @keyframes mi_bug_report_step {
+      0%,94%,100% { transform:none }
+      10%,40% { transform:rotate(calc(-14deg * var(--side))) }
+      25%,55% { transform:rotate(calc(15deg * var(--side))) }
+      70% { transform:rotate(calc(-11deg * var(--side))) }
+      83% { transform:rotate(calc(5deg * var(--side))) }
+    }
+    @keyframes mi_bug_report_flick {
+      0%,7%,100% { transform:none }
+      17% { transform:rotate(calc(-17deg * var(--side))) }
+      32% { transform:rotate(11deg) }
+      47% { transform:rotate(-12deg) }
+      62% { transform:rotate(10deg) }
+      76% { transform:rotate(calc(-13deg * var(--side))) }
+      89% { transform:rotate(calc(7deg * var(--side))) }
+      96% { transform:rotate(calc(-2deg * var(--side))) }
+    }
+    @keyframes mi_bug_report_look {
+      0%,100% { transform:none }
+      12%,47% { transform:translateX(-.55px) }
+      32%,63% { transform:translateX(.54px) }
+      76% { transform:translateY(.22px) scale(1.07,.85) }
+      89% { transform:translateY(-.1px) scale(.98,1.06) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_bug_report .play, svg.mi_bug_report:hover .again { animation:none }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="run play" fill="#977AFF">
+    <g class="again">
+      <g class="legs" fill="none" stroke="#977AFF" stroke-width="2" stroke-linecap="round">
+        <g class="play" style="--joint:6.35px 9.5px"><g class="again"><path d="M6.7 9.5H3.7"/></g></g>
+        <g class="play middle" style="--joint:6.35px 13.65px"><g class="again"><path d="M6.7 13.65H3.7"/></g></g>
+        <g class="play" style="--joint:6.35px 17.8px"><g class="again"><path d="M6.7 17.8H3.7"/></g></g>
+        <g class="play" style="--joint:17.65px 9.5px"><g class="again"><path d="M17.3 9.5H20.3"/></g></g>
+        <g class="play middle" style="--joint:17.65px 13.65px"><g class="again"><path d="M17.3 13.65H20.3"/></g></g>
+        <g class="play" style="--joint:17.65px 17.8px"><g class="again"><path d="M17.3 17.8H20.3"/></g></g>
+      </g>
+      <g class="feelers play">
+        <g class="again">
+          <path d="M9.95 5.95 8.15 3.15" stroke="#977AFF" stroke-width="1.7" stroke-linecap="round"/>
+          <circle cx="8.15" cy="3.15" r="1.4"/>
+        </g>
+      </g>
+      <g class="feelers right play">
+        <g class="again">
+          <path d="M14.05 5.95 15.85 3.15" stroke="#977AFF" stroke-width="1.7" stroke-linecap="round"/>
+          <circle cx="15.85" cy="3.15" r="1.4"/>
+        </g>
+      </g>
+      <rect x="5.6" y="5.1" width="12.8" height="17.2" rx="6.35"/>
+      <rect x="7.8" y="7.25" width="8.4" height="12.75" rx="4.15" fill="#302058"/>
+      <g class="marks play" fill="#FFF">
+        <g class="again">
+          <rect x="9.6" y="10.95" width="4.8" height="1.75" rx=".875"/>
+          <rect x="9.6" y="14.55" width="4.8" height="1.75" rx=".875"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
