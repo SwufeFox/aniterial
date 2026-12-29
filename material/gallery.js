@@ -954,5 +954,6 @@ const gallery = {
   "mi_content_paste_go": [2, "content_paste_go"],
   "mi_content_paste_off": [2, "content_paste_off"],
   "mi_content_paste_search": [2, "content_paste_search"],
-  "mi_backup_table": [2, "backup_table"]
+  "mi_backup_table": [2, "backup_table"],
+  "mi_attachment": [2, "attachment"]
 }
