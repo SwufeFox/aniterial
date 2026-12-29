@@ -958,5 +958,6 @@ const gallery = {
   "mi_attachment": [2, "attachment"],
   "mi_book": [2, "book"],
   "mi_local_library": [2, "local_library"],
-  "mi_library_add": [2, "library_add", "my_library_add"]
+  "mi_library_add": [2, "library_add", "my_library_add"],
+  "mi_library_add_check": [2, "library_add_check"]
 }

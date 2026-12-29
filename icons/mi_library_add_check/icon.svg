@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_library_add_check" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_library_add_check_stack {
+      0% { transform: translate(.7px,-.6px) scale(.89); }
+      23% { transform: none; }
+      34% { transform: translate(-.45px,.82px) scale(1.025,.92); }
+      49% { transform: translate(.12px,-.24px) scale(.99,1.025); }
+      64% { transform: translate(0,.11px); }
+      80%,100% { transform: none; }
+    }
+    @keyframes mi_library_add_check_land {
+      0% { transform: translate(1.95px,-2.1px) rotate(8deg) scale(.7,.72); animation-timing-function: ease-in; }
+      27% { transform: translate(-.16px,1.32px) scale(1.065,.89); }
+      41% { transform: translate(.12px,-.35px) rotate(-1deg) scale(.97,1.05); }
+      55% { transform: translate(0,.24px) scale(1.02,.985); }
+      69% { transform: translate(.08px,-.1px) scale(1.035); }
+      83% { transform: scale(.988); }
+      100% { transform: none; }
+    }
+    @keyframes mi_library_add_check_tick {
+      0%,28% { stroke-dashoffset: 13; opacity: 0; transform: scale(.89); }
+      34% { opacity: 1; }
+      44% { stroke-dashoffset: 9.25; transform: scale(.96,.9); }
+      63% { stroke-dashoffset: 0; transform: scale(1.04,1.08); }
+      71% { transform: rotate(-3deg) scale(1.17); }
+      82% { transform: rotate(1deg) scale(.945); }
+      92% { transform: scale(1.025); }
+      100% { transform: none; stroke-dashoffset: 0; opacity: 1; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_library_add_check_back, svg.mi_library_add_check:hover .mi_library_add_check_back > g {
+        transform-origin: 10px 21.1px;
+        animation: mi_library_add_check_stack .8s ease-in-out;
+      }
+      .mi_library_add_check_card, svg.mi_library_add_check:hover .mi_library_add_check_card > g {
+        transform-origin: 13.95px 10.05px;
+        animation: mi_library_add_check_land .8s ease-in-out;
+      }
+      .mi_library_add_check_mark, svg.mi_library_add_check:hover .mi_library_add_check_mark > g {
+        transform-origin: 13.95px 10.05px;
+        animation: mi_library_add_check_tick .8s ease-in-out;
+      }
+      svg.mi_library_add_check:hover :is(.mi_library_add_check_back,.mi_library_add_check_card,.mi_library_add_check_mark) {
+        animation-duration: 0s;
+      }
+    }
+  </style>
+  <g class="mi_library_add_check_back">
+    <g>
+      <path d="M2.9 6.25V18.4a2.7 2.7 0 0 0 2.7 2.7h12.15" stroke="#087BEB" stroke-width="2.4"/>
+    </g>
+  </g>
+  <g class="mi_library_add_check_card">
+    <g>
+      <rect x="5.6" y="1.7" width="16.7" height="16.7" rx="2.8" fill="#339CFF"/>
+      <g class="mi_library_add_check_mark">
+        <g>
+          <path d="M9.8 10.2l2.65 2.65L18.1 7.2" stroke="white" stroke-width="2.4" stroke-dasharray="13 16"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
