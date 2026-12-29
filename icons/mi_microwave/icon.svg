@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_microwave" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_microwave_body { transform-origin: 12px 20px }
+    .mi_microwave_start { transform-origin: 18.75px 15.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_microwave_body { animation: mi_microwave_bounce .8s ease-in-out }
+      .mi_microwave_start { animation: mi_microwave_push .8s ease-in-out }
+      .mi_microwave_heat { animation: mi_microwave_roll .8s cubic-bezier(.38,0,.24,1) }
+      .mi_microwave_top { animation-duration: .72s; animation-delay: .08s }
+      svg.mi_microwave:hover .mi_microwave_body { animation-name: mi_microwave_bounce, mi_microwave_rebound }
+      svg.mi_microwave:hover .mi_microwave_start { animation-name: mi_microwave_push, mi_microwave_press }
+      svg.mi_microwave:hover .mi_microwave_heat { animation-name: mi_microwave_roll, mi_microwave_ripple }
+    }
+    @keyframes mi_microwave_bounce {
+      15% { transform: scale(1.04,.91) }
+      31% { transform: translateY(-.45px) scale(.97,1.055) }
+      47% { transform: scale(1.02,.965) }
+      64% { transform: scale(.992,1.016) }
+      82% { transform: none }
+    }
+    @keyframes mi_microwave_rebound {
+      15% { transform: scale(1.04,.91) }
+      31% { transform: translateY(-.45px) scale(.97,1.055) }
+      47% { transform: scale(1.02,.965) }
+      64% { transform: scale(.992,1.016) }
+      82% { transform: none }
+    }
+    @keyframes mi_microwave_push {
+      12%,17% { transform: translateY(.25px) scale(.58); fill: #339CFF }
+      27% { transform: scale(1.23); fill: #fff }
+      38% { transform: scale(.9) }
+      50% { transform: none }
+    }
+    @keyframes mi_microwave_press {
+      12%,17% { transform: translateY(.25px) scale(.58); fill: #339CFF }
+      27% { transform: scale(1.23); fill: #fff }
+      38% { transform: scale(.9) }
+      50% { transform: none }
+    }
+    @keyframes mi_microwave_roll {
+      0%,15% { transform: none; stroke-dashoffset: 0 }
+      46% { stroke: #176FDC }
+      100% { transform: translateX(-6.4px); stroke-dashoffset: -50 }
+    }
+    @keyframes mi_microwave_ripple {
+      0%,15% { transform: none; stroke-dashoffset: 0 }
+      46% { stroke: #176FDC }
+      100% { transform: translateX(-6.4px); stroke-dashoffset: -50 }
+    }
+  </style>
+  <g class="mi_microwave_body" fill="#fff">
+    <rect x="1.5" y="4" width="21" height="16" rx="4" fill="#339CFF"/>
+    <rect x="3.5" y="6.25" width="12" height="11.5" rx="2.25"/>
+    <g fill="none" stroke="#339CFF" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="50 150">
+      <g class="mi_microwave_heat mi_microwave_top">
+        <path pathLength="100" d="M6.3 10c2.15-2.45 4.25 2.45 6.4 0s4.25 2.45 6.4 0"/>
+      </g>
+      <g class="mi_microwave_heat">
+        <path pathLength="100" d="M6.3 14c2.15-2.45 4.25 2.45 6.4 0s4.25 2.45 6.4 0"/>
+      </g>
+    </g>
+    <g>
+      <rect x="16.5" y="6.25" width="4.5" height="11.5" rx="1.5" fill="#176FDC"/>
+      <rect x="17.55" y="7.3" width="2.4" height="2.4" rx=".4"/>
+      <circle cx="18.75" cy="12" r="1.15"/>
+      <circle class="mi_microwave_start" cx="18.75" cy="15.5" r="1.15"/>
+    </g>
+  </g>
+</svg>
