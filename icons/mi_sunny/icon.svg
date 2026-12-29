@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sunny" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    svg.mi_sunny .mi_sunny_core {
+      transform-origin: 12px 12px;
+      animation: mi_sunny_pulse 800ms ease-in-out;
+    }
+    svg.mi_sunny .mi_sunny_rim {
+      transform-origin: 12px 12px;
+      animation: mi_sunny_sway 730ms ease-in-out 70ms;
+    }
+    svg.mi_sunny .mi_sunny_ray {
+      transform-origin: 12px 5.45px;
+      animation: mi_sunny_shine 394ms ease-in-out var(--mi_sunny_delay, 0ms);
+    }
+    svg.mi_sunny:hover .mi_sunny_core { animation-name: mi_sunny_bloom }
+    svg.mi_sunny:hover .mi_sunny_rim { animation-name: mi_sunny_swing }
+    svg.mi_sunny:hover .mi_sunny_ray { animation-name: mi_sunny_flash }
+
+    @keyframes mi_sunny_pulse {
+      15% { transform: scale(1.02,.86) }
+      33% { transform: scale(1.06,1.1) }
+      54% { transform: scale(.95,.93) }
+      74% { transform: scale(1.035) }
+      89% { transform: scale(.99) }
+    }
+    @keyframes mi_sunny_bloom {
+      14% { transform: scale(.89,.93) }
+      32% { transform: scale(1.1,1.055) }
+      53% { transform: scale(.94,.97) }
+      73% { transform: scale(1.03,1.04) }
+      90% { transform: scale(.99) }
+    }
+    @keyframes mi_sunny_sway {
+      18% { transform: rotate(-17deg) }
+      49% { transform: rotate(21deg) }
+      74% { transform: rotate(-6deg) }
+    }
+    @keyframes mi_sunny_swing {
+      20% { transform: rotate(15deg) }
+      47% { transform: rotate(-22deg) }
+      75% { transform: rotate(6deg) }
+    }
+    @keyframes mi_sunny_shine {
+      23% { transform: scale(1.08,.6); fill: #FF982C }
+      48% { transform: scale(.92,1.21); fill: #FFC544 }
+      71% { transform: scale(1.04,.86) }
+      87% { transform: scale(.99,1.045) }
+    }
+    @keyframes mi_sunny_flash {
+      20% { transform: scale(1.1,.56); fill: #FF982C }
+      44% { transform: scale(.91,1.21); fill: #FFC544 }
+      68% { transform: scale(1.04,.84) }
+      86% { transform: scale(.99,1.06) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_sunny .mi_sunny_core, svg.mi_sunny .mi_sunny_rim, svg.mi_sunny .mi_sunny_ray {
+        animation: none !important;
+      }
+    }
+  </style>
+  <g class="mi_sunny_core">
+    <circle cx="12" cy="12" r="5.5"/>
+    <g class="mi_sunny_rim">
+      <path fill="#FF982C" d="M16 9A5 5 0 0 1 9 16C13.25 17.4 17.4 13.25 16 9Z"/>
+    </g>
+  </g>
+  <g>
+    <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    <g transform="rotate(45 12 12)" style="--mi_sunny_delay:58ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+    <g transform="rotate(90 12 12)" style="--mi_sunny_delay:116ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+    <g transform="rotate(135 12 12)" style="--mi_sunny_delay:174ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+    <g transform="rotate(180 12 12)" style="--mi_sunny_delay:232ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+    <g transform="rotate(225 12 12)" style="--mi_sunny_delay:290ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+    <g transform="rotate(270 12 12)" style="--mi_sunny_delay:348ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+    <g transform="rotate(315 12 12)" style="--mi_sunny_delay:406ms">
+      <g class="mi_sunny_ray"><rect x="10.8" y="1.5" width="2.4" height="3.95" rx="1.2"/></g>
+    </g>
+  </g>
+</svg>
