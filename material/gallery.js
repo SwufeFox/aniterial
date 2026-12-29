@@ -1877,5 +1877,6 @@ const gallery = {
   "mi_9k_plus": [4, "9k_plus"],
   "mi_10k": [4, "10k"],
   "mi_hd": [4, "hd"],
-  "mi_sd": [4, "sd"]
+  "mi_sd": [4, "sd"],
+  "mi_hevc": [4, "hevc"]
 }
