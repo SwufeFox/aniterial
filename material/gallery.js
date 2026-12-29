@@ -1103,5 +1103,6 @@ const gallery = {
   "mi_stacked_bar_chart": [2, "stacked_bar_chart"],
   "mi_candlestick_chart": [2, "candlestick_chart"],
   "mi_leaderboard": [2, "leaderboard"],
-  "mi_waterfall_chart": [2, "waterfall_chart"]
+  "mi_waterfall_chart": [2, "waterfall_chart"],
+  "mi_area_chart": [2, "area_chart"]
 }
