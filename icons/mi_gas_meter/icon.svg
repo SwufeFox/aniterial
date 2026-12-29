@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gas_meter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_gas_meter_intake {
+      0%,55%,100% { transform:none }
+      10% { transform:scale(.92,1.53) }
+      22% { transform:scale(1.22,.49) }
+      34% { transform:scale(.95,1.23) }
+      44% { transform:scale(1.04,.91) }
+    }
+    @keyframes mi_gas_meter_pressure {
+      0%,12%,94%,100% { transform:none }
+      24% { transform:translateY(.72px) scale(1.08,.91) }
+      40% { transform:translateY(-.26px) scale(.97,1.07) }
+      54% { transform:translateY(.24px) scale(1.055,.968) }
+      69% { transform:scale(.984,1.017) }
+      82% { transform:scale(1.006,.994) }
+    }
+    @keyframes mi_gas_meter_swell {
+      0%,16%,100% { transform:none }
+      26% { transform:translateY(-.86px) scale(.76,.73) }
+      43% { transform:translateY(.25px) scale(1.22,1.39) }
+      54% { transform:translateY(1px) scale(1.48,1.04) }
+      68% { transform:translateY(-.45px) scale(.87,1.09) }
+      81% { transform:translateY(.19px) scale(1.095,.94) }
+      91% { transform:scale(.97,1.025) }
+    }
+    @keyframes mi_gas_meter_blink {
+      0%,39%,93%,100% { transform:none; opacity:1 }
+      51% { transform:scale(.75,.18); opacity:.35 }
+      64% { transform:scale(1.26,1.24); opacity:1 }
+      75% { transform:scale(.9,.87) }
+      84% { transform:scale(1.04,1.04) }
+    }
+    @keyframes mi_gas_meter_release {
+      0%,40%,92%,100% { transform:none }
+      51% { transform:scale(1.16,.65) }
+      63% { transform:scale(.94,1.55) }
+      74% { transform:scale(1.07,.81) }
+      84% { transform:scale(.97,1.09) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_gas_meter_in > g, svg.mi_gas_meter:hover .mi_gas_meter_in {
+        transform-origin:10px 4px;
+        animation:mi_gas_meter_intake .8s ease-in-out;
+      }
+      .mi_gas_meter_out > g, svg.mi_gas_meter:hover .mi_gas_meter_out {
+        transform-origin:14px 4px;
+        animation:mi_gas_meter_release .8s ease-in-out;
+      }
+      .mi_gas_meter_case > g, svg.mi_gas_meter:hover .mi_gas_meter_case {
+        transform-origin:12px 13px;
+        animation:mi_gas_meter_pressure .8s cubic-bezier(.36,0,.26,1);
+      }
+      .mi_gas_meter_display > g, svg.mi_gas_meter:hover .mi_gas_meter_display {
+        transform-origin:12px 8.95px;
+        animation:mi_gas_meter_blink .8s ease-in-out;
+      }
+      .mi_gas_meter_drop > g, svg.mi_gas_meter:hover .mi_gas_meter_drop {
+        transform-origin:12px 15px;
+        animation:mi_gas_meter_swell .8s cubic-bezier(.34,0,.24,1);
+      }
+      svg.mi_gas_meter:hover .mi_gas_meter_auto {
+        transform:none !important;
+        opacity:1 !important;
+      }
+    }
+  </style>
+  <g fill="#F49A19">
+    <g class="mi_gas_meter_in">
+      <g class="mi_gas_meter_auto">
+        <rect x="8.9" y="2" width="2.2" height="5.5" rx="1.1"/>
+      </g>
+    </g>
+    <g class="mi_gas_meter_out">
+      <g class="mi_gas_meter_auto">
+        <rect x="12.9" y="2" width="2.2" height="5.5" rx="1.1"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_gas_meter_case" fill="#FFF">
+    <g class="mi_gas_meter_auto">
+      <rect x="4" y="4" width="16" height="18" rx="4" fill="#FFC544"/>
+      <g class="mi_gas_meter_display">
+        <g class="mi_gas_meter_auto">
+          <rect x="7.8" y="7.85" width="8.4" height="2.2" rx="1.1"/>
+        </g>
+      </g>
+      <g class="mi_gas_meter_drop">
+        <g class="mi_gas_meter_auto">
+          <path d="M11.56 12.08C11.79 11.79 12.21 11.79 12.44 12.08L13.94 13.91C14.36 14.43 14.6 14.9 14.6 15.53C14.6 16.97 13.44 18.13 12 18.13C10.56 18.13 9.4 16.97 9.4 15.53C9.4 14.9 9.64 14.43 10.06 13.91Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
