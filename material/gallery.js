@@ -610,5 +610,6 @@ const gallery = {
   "mi_phonelink_off": [4, "phonelink_off"],
   "mi_phonelink_ring": [4, "phonelink_ring"],
   "mi_phonelink_setup": [4, "phonelink_setup"],
-  "mi_mobile_friendly": [4, "mobile_friendly"]
+  "mi_mobile_friendly": [4, "mobile_friendly"],
+  "mi_mobile_off": [4, "mobile_off"]
 }

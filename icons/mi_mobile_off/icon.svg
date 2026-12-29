@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mobile_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_mobile_off .phone { --mi_mobile_off_motion:mi_mobile_off_recoil; transform-origin:12px 12px }
+    .mi_mobile_off .screen { --mi_mobile_off_motion:mi_mobile_off_dim; transform-origin:12px 12px }
+    .mi_mobile_off .strike { --mi_mobile_off_motion:mi_mobile_off_strike; transform-origin:3.6px 3.6px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_mobile_off .start, svg.mi_mobile_off:hover .replay {
+        animation:var(--mi_mobile_off_motion) .8s ease-in-out both
+      }
+    }
+    @keyframes mi_mobile_off_strike {
+      0%,9% { transform:scale(0) }
+      16% { transform:scale(.12); animation-timing-function:cubic-bezier(.38,.05,.28,1) }
+      54% { transform:scale(1.062) }
+      68% { transform:scale(.977) }
+      82% { transform:scale(1.012) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_mobile_off_recoil {
+      0%,15%,100% { transform:none }
+      24% { transform:translate(-.35px,-.2px) rotate(-3deg) scale(.97,1.025) }
+      42% { transform:translate(.85px,.75px) rotate(6deg) scale(1.1,.89) }
+      61% { transform:translate(-.42px,-.18px) rotate(-3deg) scale(.95,1.045) }
+      77% { transform:translate(.16px,.16px) rotate(1.4deg) scale(1.035,.97) }
+      90% { transform:rotate(-.5deg) scale(.99,1.01) }
+    }
+    @keyframes mi_mobile_off_dim {
+      0%,27%,100% { transform:none; opacity:1 }
+      39% { transform:translate(-.45px,-.4px) scale(.99,1.04); opacity:.79 }
+      51% { transform:translate(.52px,.62px) scale(1.06,.67); opacity:.17 }
+      69% { transform:translate(-.2px,-.25px) scale(.96,1.075); opacity:.92 }
+      84% { transform:translateY(.1px) scale(1.02,.97); opacity:1 }
+    }
+  </style>
+  <defs>
+    <mask id="mi_mobile_off_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="strike start">
+        <g class="strike replay">
+          <path d="M3.6 3.6 20.4 20.4" stroke="#000" stroke-width="4.2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_mobile_off_cut)">
+    <g class="phone start">
+      <g class="phone replay">
+        <rect x="5.35" y="1.6" width="13.3" height="20.8" rx="3.3" fill="#977AFF"/>
+        <g class="screen start">
+          <g class="screen replay">
+            <rect x="7.5" y="5" width="9" height="14" rx="1.55" fill="#fff"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="strike start">
+    <g class="strike replay">
+      <path d="M3.6 3.6 20.4 20.4" stroke="#792FEE" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
