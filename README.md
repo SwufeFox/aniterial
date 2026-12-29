@@ -61,6 +61,8 @@ Check the icon at 24 px, replay it on hover, and verify its resting pose with re
 
 Aniterial is an independent project by [mizorewww](https://github.com/mizorewww). Its original code, artwork, and animations are available under the [MIT License](LICENSE).
 
+[@Magixyne](https://github.com/Magixyne) contributed the gallery's [animated controls](https://github.com/mizorewww/aniterial/pull/2), [search bar and sorting menu](https://github.com/mizorewww/aniterial/pull/3), and [Studio layout](https://github.com/mizorewww/aniterial/pull/4).
+
 - **[Material Icons](https://github.com/google/material-design-icons)** by Google provided the names, meanings, and rounded silhouettes. The [Google Fonts icon browser](https://fonts.google.com/icons) inspired the gallery. The upstream catalog data and glyph references retain their [Apache 2.0 license](material/LICENSE).
 - **[madeofjelly](https://github.com/minwookshin/madeofjelly)** by Minwook Shin inspired the colors, layered construction, and spring motion. The reference images and layer sheets rendered from its SVGs retain the [original MIT license](refs/LICENSE).
 

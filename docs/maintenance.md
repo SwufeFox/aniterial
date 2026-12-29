@@ -4,7 +4,9 @@
 
 ## Preview and audit
 
-The checked-in gallery runs from the repository root. Serve it over HTTP to test downloads and replay. Search by official name, check both themes at 24 and 96 px, and use the detail dialog to replay a single icon. The play-all control starts each icon when it enters the viewport.
+Serve the gallery over HTTP from the repository root to test downloads and replay. Search by official name and check the 32, 48, and 64 px previews in both themes. Hover over a card to reveal its replay and copy buttons. Select the card to open the download dialog.
+
+Play all starts each icon when it enters the viewport. Stop cancels playback for the remaining icons. With reduced motion enabled, the gallery displays static PNGs and keeps both download formats available.
 
 The read-only audit needs Git, Python, and [uv](https://docs.astral.sh/uv/). It checks the committed exports, design studies, reference layers, aliases, inline SVG identifiers, and gallery index.
 

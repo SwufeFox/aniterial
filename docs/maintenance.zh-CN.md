@@ -2,11 +2,11 @@
 
 ## 浏览和搜索
 
-访问 https://aniterial.kfcv50.today 或在浏览器打开 index.html。使用中文或英文搜索，按分类浏览，调节 24 至 96 像素预览大小。悬停播放，点击打开详情，可收藏、重播和下载 SVG 或 PNG。本地预览读取 material/gallery.js，验收新图标时一并更新。手工调整目录后可用 python3 gallery_index.py 从已提交的图标清单重新生成索引。在线预览按同次提交的资源和官方名称生成。建议通过 HTTP 访问以启用浏览器直接下载。系统启用减少动态效果时显示静态图。复制浏览器地址即可分享当前搜索或单个图标，例如 [双箭头](https://aniterial.kfcv50.today/?q=double_arrow) 和 [跳至首页](https://aniterial.kfcv50.today/?icon=first_page)。
+访问 https://aniterial.kfcv50.today 或在浏览器打开 index.html。使用中文或英文搜索，按分类浏览，在工具栏选择 32、48 或 64 像素的预览尺寸。鼠标悬停在卡片上可重播动画或复制图标名称。点击卡片打开详情，可收藏、重播和下载 SVG 或 PNG。本地预览读取 material/gallery.js，验收新图标时一并更新。手工调整目录后可用 python3 gallery_index.py 从已提交的图标清单重新生成索引。在线预览按同次提交的资源和官方名称生成。建议通过 HTTP 访问以启用浏览器直接下载。系统启用减少动态效果时显示静态图。复制浏览器地址即可分享当前搜索或单个图标，例如 [双箭头](https://aniterial.kfcv50.today/?q=double_arrow) 和 [跳至首页](https://aniterial.kfcv50.today/?icon=first_page)。
 
 按每 100 个作品划分收录批次。可对比[首批](https://aniterial.kfcv50.today/?batch=1)与[第 101–200 个作品](https://aniterial.kfcv50.today/?batch=2&sort=recent)，也可查看[最近添加](https://aniterial.kfcv50.today/?sort=recent)。同义别名共用一个作品位置。
 
-点击「全部播放」后，当前可见的图标会立即播放。其余图标滚动到可见区域时各播放一次。切换搜索、分类、排序或收录批次会结束这次播放队列。随时可以在详情中单独重播。
+点击「全部播放」后，当前可见的图标会立即播放。其余图标滚动到可见区域时各播放一次。点击「停止播放」可以取消剩余的播放队列。切换搜索、分类、排序或收录批次会结束这次播放队列。随时可以在详情中单独重播。
 
 每个 icons/名称 目录包含第一轮生成稿 concept.png、第二轮部件参考 parts.png、手写动画 icon.svg 和 512 像素透明静态图 icon.png。SVG 作为独立文件使用。设计以 Material Icons Rounded 为灵感。
 
