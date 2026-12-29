@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_pivot_table_chart" fill="#FF4769">
+  <style>
+    @keyframes mi_pivot_table_chart_corner {
+      0% { transform:rotate(-90deg) scale(.82) }
+      17% { transform:rotate(-45deg) scale(1.02,.8) }
+      34% { transform:rotate(7deg) scale(.94,1.1) }
+      49% { transform:rotate(-3deg) scale(1.04,.95) }
+      67%,100% { transform:none }
+    }
+    @keyframes mi_pivot_table_chart_row {
+      0%,7% { transform:rotate(30deg) scale(.42,.82) }
+      35% { transform:rotate(-2.5deg) scale(1.055,.91) }
+      49% { transform:rotate(2deg) scale(.95,1.06) }
+      63% { transform:rotate(-.7deg) scale(1.015,.98) }
+      78%,100% { transform:none }
+    }
+    @keyframes mi_pivot_table_chart_column {
+      0%,17% { transform:rotate(-30deg) scale(.82,.42) }
+      45% { transform:rotate(2.5deg) scale(.91,1.055) }
+      59% { transform:rotate(-2deg) scale(1.06,.95) }
+      73% { transform:rotate(.7deg) scale(.98,1.015) }
+      88%,100% { transform:none }
+    }
+    @keyframes mi_pivot_table_chart_turn {
+      0%,23% { transform:rotate(-58deg) scale(.46) }
+      53% { transform:translateY(-.65px) rotate(7deg) scale(.94,1.05) }
+      71% { transform:translateX(-.65px) rotate(-4deg) scale(1.05,.95) }
+      86% { transform:rotate(2deg) scale(.98,1.015) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_pivot_table_chart > g,
+      svg.mi_pivot_table_chart:hover > g > g {
+        animation:var(--mi_pivot_table_chart_motion) .8s cubic-bezier(.35,0,.22,1) both
+      }
+      svg.mi_pivot_table_chart > g > g { transform-origin:inherit }
+      svg.mi_pivot_table_chart:hover > g { animation-duration:0s }
+    }
+  </style>
+  <g style="transform-origin:4.55px 4.55px;--mi_pivot_table_chart_motion:mi_pivot_table_chart_corner">
+    <g><rect x="1.7" y="1.7" width="5.7" height="5.7" rx="2"/></g>
+  </g>
+  <g style="transform-origin:9.5px 4.55px;--mi_pivot_table_chart_motion:mi_pivot_table_chart_row">
+    <g><rect x="9.5" y="1.7" width="12.8" height="5.7" rx="1.9"/></g>
+  </g>
+  <g style="transform-origin:4.55px 9.5px;--mi_pivot_table_chart_motion:mi_pivot_table_chart_column">
+    <g><rect x="1.7" y="9.5" width="5.7" height="12.8" rx="1.9"/></g>
+  </g>
+  <g fill="#E52450" style="transform-origin:16px 16px;--mi_pivot_table_chart_motion:mi_pivot_table_chart_turn">
+    <g>
+      <path d="M18.15 9.8C18.47 9.45 19.03 9.45 19.35 9.8L22.04 12.67C22.54 13.21 22.16 14.05 21.43 14.05H20V15.9C20 18.16 18.16 20 15.9 20H14.05V21.43C14.05 22.16 13.21 22.54 12.67 22.04L9.8 19.35C9.45 19.03 9.45 18.47 9.8 18.15L12.67 15.46C13.21 14.96 14.05 15.34 14.05 16.07V17.5H15.9C16.78 17.5 17.5 16.78 17.5 15.9V14.05H16.07C15.34 14.05 14.96 13.21 15.46 12.67Z"/>
+    </g>
+  </g>
+</svg>
