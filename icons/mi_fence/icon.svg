@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fence" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_fence_rise {
+      0%   { transform: translateY(1.1px) scale(1,.74) }
+      12%  { transform: translateY(1.35px) scale(1.04,.7) }
+      44%  { transform: translateY(-.95px) scale(.98,1.036) }
+      64%  { transform: translateY(.32px) scale(1.03,.962) }
+      81%  { transform: translateY(-.13px) scale(.99,1.012) }
+      100% { transform: none }
+    }
+    @keyframes mi_fence_lower {
+      0%,12% { transform: translateY(.8px) rotate(-3deg) scale(.81,1.07) }
+      36%    { transform: translateY(-.34px) rotate(1.7deg) scale(1.04,.96) }
+      53%    { transform: translateY(.16px) rotate(-.9deg) scale(.985,1.04) }
+      73%    { transform: rotate(.4deg) scaleX(1.01) }
+      100%   { transform: none }
+    }
+    @keyframes mi_fence_upper {
+      0%,25% { transform: translateY(1.6px) rotate(3deg) scale(.78,1.08) }
+      55%    { transform: translateY(-.45px) rotate(-1.8deg) scale(1.045,.95) }
+      72%    { transform: translateY(.22px) rotate(.8deg) scale(.98,1.04) }
+      87%    { transform: translateY(-.08px) scaleX(1.01) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_fence_part, svg.mi_fence:hover .mi_fence_part > g {
+        transform-origin: var(--mi_fence_anchor);
+        animation: var(--mi_fence_move) cubic-bezier(.34,.04,.28,1) backwards;
+      }
+      svg.mi_fence:hover .mi_fence_part { transform: none !important }
+    }
+  </style>
+  <g fill="none" stroke="#977AFF" stroke-width="2.3" stroke-linejoin="round">
+    <g class="mi_fence_part" style="--mi_fence_anchor:7.3px 21px;--mi_fence_move:mi_fence_rise .56s">
+      <g><path d="M4.95 19.85V6.5L7.3 4.15 9.65 6.5V19.85Z"/></g>
+    </g>
+    <g class="mi_fence_part" style="--mi_fence_anchor:12px 21px;--mi_fence_move:mi_fence_rise .56s .12s">
+      <g><path d="M9.65 19.85V6.5L12 4.15 14.35 6.5V19.85Z"/></g>
+    </g>
+    <g class="mi_fence_part" style="--mi_fence_anchor:16.7px 21px;--mi_fence_move:mi_fence_rise .56s .24s">
+      <g><path d="M14.35 19.85V6.5L16.7 4.15 19.05 6.5V19.85Z"/></g>
+    </g>
+  </g>
+  <g fill="#7045E8">
+    <g class="mi_fence_part" style="--mi_fence_anchor:12px 15.15px;--mi_fence_move:mi_fence_lower .8s">
+      <g><rect x="1.5" y="14" width="21" height="2.3" rx="1.15"/></g>
+    </g>
+    <g class="mi_fence_part" style="--mi_fence_anchor:12px 10.45px;--mi_fence_move:mi_fence_upper .8s">
+      <g><rect x="1.5" y="9.3" width="21" height="2.3" rx="1.15"/></g>
+    </g>
+  </g>
+</svg>
