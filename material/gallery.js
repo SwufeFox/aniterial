@@ -1047,5 +1047,6 @@ const gallery = {
   "mi_format_textdirection_l_to_r": [2, "format_textdirection_l_to_r"],
   "mi_format_textdirection_r_to_l": [2, "format_textdirection_r_to_l"],
   "mi_format_underline": [2, "format_underline", "format_underlined"],
-  "mi_font_download": [2, "font_download"]
+  "mi_font_download": [2, "font_download"],
+  "mi_font_download_off": [2, "font_download_off"]
 }
