@@ -4,11 +4,13 @@
 
 按每 100 个作品划分收录批次。可对比[首批](https://aniterial.kfcv50.today/?batch=1)与[第 101–200 个作品](https://aniterial.kfcv50.today/?batch=2&sort=recent)，也可查看[最近添加](https://aniterial.kfcv50.today/?sort=recent)。同义别名共用一个作品位置。
 
+点击「全部播放」后，当前可见的图标会立即播放。其余图标滚动到可见区域时各播放一次。切换搜索、分类、排序或收录批次会结束这次播放队列。随时可以在详情中单独重播。
+
 每个 icons/名称 目录包含第一轮生成稿 concept.png、第二轮部件参考 parts.png、手写动画 icon.svg 和 512 像素透明静态图 icon.png。SVG 作为独立文件使用。设计以 Material Icons Rounded 为灵感。
 
 refs 中的原图与拆层渲染来自 madeofjelly，授权见 refs/LICENSE。编号 PNG 对应顶层组内的绘制顺序，单层预览会显示原先透明度为零的元素。queue.txt 按文件名排列，列出首批 100 项。
 
-prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和 ImageMagick。用 uv run --with playwright python verify.py Activity 可在本机 Chrome 检查单个动画并刷新静态图。batch.py 启动独立 Codex 任务并逐项提交，会使用生图额度。已提交的项目自动跳过。
+prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和 ImageMagick。用 uv run --with playwright python verify.py Activity 可在本机 Chrome 检查单个动画并刷新静态图。batch.py 仅对应首批 queue.txt，后续 Material 任务由当前会话直接分配全新上下文的子代理。
 
 ## 发布
 
