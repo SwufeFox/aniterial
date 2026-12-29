@@ -1118,5 +1118,6 @@ const gallery = {
   "mi_pie_chart_outlined": [2, "pie_chart_outlined"],
   "mi_pivot_table_chart": [2, "pivot_table_chart"],
   "mi_scatter_plot": [2, "scatter_plot"],
-  "mi_filter_alt": [1, "filter_alt"]
+  "mi_filter_alt": [1, "filter_alt"],
+  "mi_filter_alt_off": [1, "filter_alt_off"]
 }
