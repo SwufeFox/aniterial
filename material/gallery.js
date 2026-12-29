@@ -613,5 +613,6 @@ const gallery = {
   "mi_mobile_friendly": [4, "mobile_friendly"],
   "mi_mobile_off": [4, "mobile_off"],
   "mi_settings_cell": [4, "settings_cell"],
-  "mi_install_mobile": [4, "install_mobile"]
+  "mi_install_mobile": [4, "install_mobile"],
+  "mi_screen_rotation": [4, "screen_rotation"]
 }

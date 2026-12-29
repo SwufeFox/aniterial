@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 24 24" class="mi_screen_rotation">
+  <style>
+    .mi_screen_rotation .play,.mi_screen_rotation .replay { transform-origin:12px 12px }
+    .mi_screen_rotation .turn { --motion:mi_screen_rotation_turn }
+    .mi_screen_rotation .phone { --motion:mi_screen_rotation_phone }
+    .mi_screen_rotation .arrows { --motion:mi_screen_rotation_arrows }
+    .mi_screen_rotation .pill { --motion:mi_screen_rotation_pill; transform-origin:12px 17.75px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_screen_rotation .play,svg.mi_screen_rotation:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.39,0,.26,1)
+      }
+    }
+    @keyframes mi_screen_rotation_turn {
+      0% { transform:rotate(45deg) }
+      12% { transform:rotate(50deg) }
+      46% { transform:rotate(-50deg) }
+      56% { transform:rotate(-45deg) }
+      77% { transform:rotate(6deg) }
+      91% { transform:rotate(-1.8deg) }
+      100% { transform:rotate(0) }
+    }
+    @keyframes mi_screen_rotation_phone {
+      0%,100% { transform:scale(1) }
+      12% { transform:scale(1.05,.89) }
+      33% { transform:scale(.91,1.035) }
+      48% { transform:scale(1.04,.91) }
+      67% { transform:scale(.97,1.025) }
+      81% { transform:scale(1.02,.98) }
+    }
+    @keyframes mi_screen_rotation_arrows {
+      0%,100% { transform:rotate(0) }
+      14% { transform:rotate(-5deg) }
+      33% { transform:rotate(6deg) }
+      52% { transform:rotate(-7deg) }
+      72% { transform:rotate(-4deg) }
+      83% { transform:rotate(4deg) }
+      94% { transform:rotate(-1deg) }
+    }
+    @keyframes mi_screen_rotation_pill {
+      0%,15%,100% { transform:translateX(0) scaleX(1) }
+      35% { transform:translateX(-.9px) scaleX(.78) }
+      54% { transform:translateX(.72px) scaleX(1.07) }
+      77% { transform:translateX(.25px) scaleX(.9) }
+      88% { transform:translateX(-.3px) scaleX(1.04) }
+    }
+  </style>
+  <g class="turn play">
+    <g class="turn replay">
+      <g transform="rotate(-45 12 12)" fill="#977AFF">
+        <g class="phone play">
+          <g class="phone replay">
+            <rect x="6.15" y="2.25" width="11.7" height="19.5" rx="3.5"/>
+            <path fill="#FFF" d="M10.1 4.25C8.94 4.25 8.15 5.1 8.15 6.35v11.3c0 1.3.8 2.1 2.1 2.1h3.5c1.3 0 2.1-.8 2.1-2.1V6.35c0-1.25-.79-2.1-1.95-2.1v.22c0 .69-.45 1.13-1.13 1.13h-1.54c-.68 0-1.13-.44-1.13-1.13Z"/>
+            <g class="pill play">
+              <g class="pill replay">
+                <rect x="10" y="17" width="4" height="1.5" rx=".75"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="arrows play" fill="#743BF5">
+        <g class="arrows replay">
+          <path id="mi_screen_rotation_arrow" d="M13.53 3.04 15.7 1.59c.35-.24.83.01.83.44v.52c3.4.4 5.87 3.33 5.87 7.05v.3a.9.9 0 0 1-1.8 0v-.3c0-2.75-1.63-4.86-4.07-5.23v.55c0 .43-.48.68-.83.44l-2.17-1.45c-.31-.2-.31-.67 0-.87Z"/>
+          <use xlink:href="#mi_screen_rotation_arrow" transform="rotate(180 12 12)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
