@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_drink" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_local_drink_glass { transform-origin:12px 12px; --mi_local_drink_motion:mi_local_drink_lift }
+    .mi_local_drink_level { transform-origin:12px 7.6px; --mi_local_drink_motion:mi_local_drink_slosh }
+    .mi_local_drink_drop { transform-origin:12px 14.8px; --mi_local_drink_motion:mi_local_drink_bob }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_local_drink_auto, svg.mi_local_drink:hover .mi_local_drink_replay {
+        animation:var(--mi_local_drink_motion) .8s cubic-bezier(.36,0,.28,1)
+      }
+      svg.mi_local_drink:hover .mi_local_drink_auto { animation-delay:-.8s }
+    }
+    @keyframes mi_local_drink_lift {
+      0%,100% { transform:none }
+      14% { transform:translateY(.65px) rotate(-2deg) scale(1.05,.935) }
+      34% { transform:translate(-.18px,-.38px) rotate(8deg) scale(.97,.99) }
+      54% { transform:translateY(.4px) rotate(-5deg) scale(1.04,.96) }
+      72% { transform:translateY(-.24px) rotate(2deg) scale(.986,1.015) }
+      86% { transform:translateY(.1px) rotate(-.7deg) scale(1.01,.99) }
+    }
+    @keyframes mi_local_drink_slosh {
+      0%,100% { transform:none }
+      18% { transform:translateY(.18px) rotate(5deg) }
+      39% { transform:translate(-.65px,-.14px) rotate(-15deg) }
+      59% { transform:translate(.55px,.12px) rotate(11deg) }
+      77% { transform:translateX(-.3px) rotate(-5deg) }
+      91% { transform:rotate(1.6deg) }
+    }
+    @keyframes mi_local_drink_bob {
+      0%,10%,100% { transform:none }
+      25% { transform:translate(-.22px,.5px) scale(1.09,.9) }
+      45% { transform:translate(.38px,-.55px) rotate(-6deg) scale(.95,1.05) }
+      62% { transform:translate(-.25px,.45px) rotate(4deg) scale(1.08,.93) }
+      79% { transform:translate(.12px,-.23px) scale(.97,1.03) }
+      92% { transform:translateY(.09px) scale(1.02,.985) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_local_drink_inside">
+      <path d="M5.92 3.96H18.08C18.73 3.96 19.19 4.49 19.1 5.13L17.12 19.11Q16.95 20.35 15.7 20.35H8.3Q7.05 20.35 6.88 19.11L4.9 5.13C4.81 4.49 5.27 3.96 5.92 3.96Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_local_drink_glass mi_local_drink_auto">
+    <g class="mi_local_drink_glass mi_local_drink_replay">
+      <path fill="#FF982C" d="M5.02 2H18.98C20.7 2 21.63 3.93 20.78 5.31L18.74 19.82C18.54 21.2 17.61 22 16.24 22H7.76C6.39 22 5.46 21.2 5.26 19.82L3.22 5.31C2.37 3.93 3.3 2 5.02 2Z"/>
+      <g clip-path="url(#mi_local_drink_inside)">
+        <path fill="#FF602D" d="M4 3H20V21H4Z"/>
+        <g class="mi_local_drink_level mi_local_drink_auto">
+          <g class="mi_local_drink_level mi_local_drink_replay">
+            <path fill="#FFF" d="M1-1H23V7.9C20 7.9 18.8 7.39 16.2 7.48S13.75 7.8 12 7.8S9.8 7.53 7.8 7.48S4 7.9 1 7.9Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_local_drink_drop mi_local_drink_auto">
+        <g class="mi_local_drink_drop mi_local_drink_replay">
+          <path fill="#FFF" d="M11.52 10.42Q12 9.78 12.48 10.42C13.39 11.64 15.02 13.83 15.02 15.27A3.02 3.02 0 0 1 8.98 15.27C8.98 13.83 10.61 11.64 11.52 10.42Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
