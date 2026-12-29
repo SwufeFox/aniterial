@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_arrow_back_ios" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_arrow_back_ios_slide {
+      0%,100% { transform:translateX(0) scale(1) }
+      16% { transform:translateX(1.25px) scale(.91,1.04) }
+      39% { transform:translateX(-4.55px) scale(1.12,.94) }
+      50% { transform:translateX(-4.15px) scale(.9,1.07) }
+      72% { transform:translateX(.65px) scale(1.04,.97) }
+      87% { transform:translateX(-.28px) scale(.99,1.01) }
+    }
+    @keyframes mi_arrow_back_ios_upper {
+      0%,100% { transform:rotate(0deg) }
+      17% { transform:rotate(-6deg) }
+      37% { transform:rotate(12deg) }
+      54% { transform:rotate(-7deg) }
+      76% { transform:rotate(4deg) }
+      89% { transform:rotate(-1.5deg) }
+    }
+    @keyframes mi_arrow_back_ios_lower {
+      0%,5%,100% { transform:rotate(0deg) }
+      22% { transform:rotate(6deg) }
+      43% { transform:rotate(-12deg) }
+      60% { transform:rotate(7deg) }
+      81% { transform:rotate(-4deg) }
+      93% { transform:rotate(1deg) }
+    }
+    svg.mi_arrow_back_ios g { transform-origin:8.5px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_arrow_back_ios .slide, svg.mi_arrow_back_ios:hover .slide-again {
+        animation:mi_arrow_back_ios_slide .8s cubic-bezier(.38,0,.25,1)
+      }
+      svg.mi_arrow_back_ios .upper, svg.mi_arrow_back_ios:hover .upper-again {
+        animation:mi_arrow_back_ios_upper .8s ease-in-out
+      }
+      svg.mi_arrow_back_ios .lower, svg.mi_arrow_back_ios:hover .lower-again {
+        animation:mi_arrow_back_ios_lower .8s ease-in-out
+      }
+      svg.mi_arrow_back_ios:hover :is(.slide,.upper,.lower) { animation-duration:0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="slide" fill="none" stroke-width="4" stroke-linecap="round">
+    <g class="slide-again">
+      <g class="lower">
+        <g class="lower-again">
+          <path stroke="#0865F5" d="M8.5 12 15.5 19"/>
+        </g>
+      </g>
+      <g class="upper">
+        <g class="upper-again">
+          <path stroke="#2EA4FC" d="M8.5 12 15.5 5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
