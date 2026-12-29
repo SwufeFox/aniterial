@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_video_camera_back">
+  <style>
+    .mi_video_camera_back_lens {
+      --mi_video_camera_back_motion: mi_video_camera_back_focus;
+      --mi_video_camera_back_origin: 16px 12px;
+    }
+    .mi_video_camera_back_body {
+      --mi_video_camera_back_motion: mi_video_camera_back_lift;
+      --mi_video_camera_back_origin: 9.4px 12px;
+    }
+    .mi_video_camera_back_left {
+      --mi_video_camera_back_motion: mi_video_camera_back_near;
+      --mi_video_camera_back_origin: 7px 15.5px;
+    }
+    .mi_video_camera_back_right {
+      --mi_video_camera_back_motion: mi_video_camera_back_far;
+      --mi_video_camera_back_origin: 11px 15.5px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_video_camera_back_part, svg.mi_video_camera_back:hover .mi_video_camera_back_part > g {
+        transform-origin: var(--mi_video_camera_back_origin);
+        animation: var(--mi_video_camera_back_motion) .8s cubic-bezier(.32,0,.24,1);
+      }
+    }
+    @keyframes mi_video_camera_back_focus {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(.44,.68); }
+      32% { transform: scale(1.08,1.12); }
+      47% { transform: scale(.91,.95); }
+      63% { transform: scale(1.035,1.02); }
+      80% { transform: scale(.99); }
+    }
+    @keyframes mi_video_camera_back_lift {
+      0%, 100% { transform: none; }
+      14% { transform: translateY(.8px) scale(1.06,.87); }
+      31% { transform: translateY(-.8px) scale(.95,1.09); }
+      49% { transform: translateY(.32px) scale(1.035,.96); }
+      68% { transform: translateY(-.14px) scale(.99,1.02); }
+      84% { transform: translateY(.04px) scale(1.005,.995); }
+    }
+    @keyframes mi_video_camera_back_near {
+      0%, 100% { transform: scale(1); }
+      19% { transform: scale(1.09,.19); }
+      40% { transform: scale(.92,1.39); }
+      55% { transform: scale(1.05,.84); }
+      71% { transform: scale(.98,1.07); }
+      85% { transform: scale(1.01,.98); }
+    }
+    @keyframes mi_video_camera_back_far {
+      0%, 100% { transform: scale(1); }
+      25%, 33% { transform: scale(1.08,.14); }
+      54% { transform: scale(.93,1.36); }
+      69% { transform: scale(1.045,.86); }
+      84% { transform: scale(.98,1.06); }
+    }
+  </style>
+  <g class="mi_video_camera_back_part mi_video_camera_back_lens">
+    <g>
+      <path fill="#6938F5" d="M15 10.1Q15 9.5 15.6 9.15L19.95 6.6C21.17 5.88 22.3 6.5 22.3 7.96V16.04C22.3 17.5 21.17 18.12 19.95 17.4L15.6 14.85Q15 14.5 15 13.9Z"/>
+    </g>
+  </g>
+  <g class="mi_video_camera_back_part mi_video_camera_back_body">
+    <g fill="#fff">
+      <path fill="#977AFF" d="M6.75 4.6H12.05C15.36 4.6 17 6.22 17 9.46V14.54C17 17.78 15.36 19.4 12.05 19.4H6.75C3.44 19.4 1.8 17.78 1.8 14.54V9.46C1.8 6.22 3.44 4.6 6.75 4.6Z"/>
+      <g class="mi_video_camera_back_part mi_video_camera_back_left">
+        <g>
+          <path d="M5.14 15.5C4.48 15.5 4.21 14.85 4.59 14.36L6.34 12.14C6.69 11.7 7.28 11.7 7.64 12.14L9.51 14.36C9.92 14.85 9.59 15.5 8.99 15.5Z"/>
+        </g>
+      </g>
+      <g class="mi_video_camera_back_part mi_video_camera_back_right">
+        <g>
+          <path d="M7.79 15.5C7.15 15.5 6.87 14.88 7.25 14.37L9.91 10.9C10.32 10.36 11.05 10.36 11.46 10.9L14.24 14.37C14.64 14.87 14.32 15.5 13.7 15.5Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
