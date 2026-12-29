@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_keyboard_spring {
+      0%,100% { transform:none }
+      9%  { transform:rotate(-1.3deg) scale(1.012,.965) }
+      21% { transform:translateY(-.27px) scale(.99,1.022) }
+      34% { transform:scale(1.014,.956) }
+      46% { transform:rotate(1.25deg) scale(1.008,.98) }
+      57% { transform:translateY(-.3px) scale(.99,1.02) }
+      68% { transform:scale(1.034,.9) }
+      79% { transform:translateY(-.65px) scale(.974,1.055) }
+      90% { transform:scale(1.012,.975) }
+    }
+    @keyframes mi_keyboard_type {
+      0%,100% { transform:none; opacity:1 }
+      32% { transform:translateY(.73px) scaleY(.55); opacity:.48 }
+      65% { transform:translateY(-.27px) scaleY(1.09); opacity:1 }
+      85% { transform:translateY(.07px) scaleY(.96) }
+    }
+    @keyframes mi_keyboard_space {
+      0%,54%,100% { transform:none; opacity:1 }
+      60% { transform:translateY(-.22px) scale(.96,1.08) }
+      67% { transform:translateY(.8px) scale(1.07,.53); opacity:.56 }
+      77% { transform:translateY(-.4px) scale(.94,1.16); opacity:1 }
+      88% { transform:translateY(.14px) scale(1.024,.94) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_keyboard .case, .mi_keyboard .case > g { transform-origin:12px 18.85px }
+      .mi_keyboard .case > g, svg.mi_keyboard:hover .case { animation:mi_keyboard_spring .8s ease-in-out }
+      .mi_keyboard .keys g, .mi_keyboard .keys rect { transform-origin:0 var(--row) }
+      .mi_keyboard .keys rect, svg.mi_keyboard:hover .keys g { animation:mi_keyboard_type .19s ease-in-out var(--tap) }
+      .mi_keyboard .bar, .mi_keyboard .bar rect { transform-origin:12px 15.45px }
+      .mi_keyboard .bar rect, svg.mi_keyboard:hover .bar { animation:mi_keyboard_space .8s ease-in-out }
+    }
+  </style>
+  <g class="case">
+    <g fill="#fff">
+      <rect fill="#E82354" x="1.6" y="10" width="20.8" height="8.85" rx="2.8"/>
+      <rect fill="#FF4769" x="1.6" y="5.15" width="20.8" height="12.95" rx="2.8"/>
+      <g class="keys" style="--row:8.15px">
+        <g style="--tap:0ms"><rect x="3.45" y="6.8" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:90ms"><rect x="7.05" y="6.8" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:180ms"><rect x="10.65" y="6.8" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:270ms"><rect x="14.25" y="6.8" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:360ms"><rect x="17.85" y="6.8" width="2.7" height="2.7" rx=".85"/></g>
+      </g>
+      <g class="keys" style="--row:11.8px">
+        <g style="--tap:45ms"><rect x="3.45" y="10.45" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:135ms"><rect x="7.05" y="10.45" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:225ms"><rect x="10.65" y="10.45" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:315ms"><rect x="14.25" y="10.45" width="2.7" height="2.7" rx=".85"/></g>
+        <g style="--tap:405ms"><rect x="17.85" y="10.45" width="2.7" height="2.7" rx=".85"/></g>
+      </g>
+      <g class="bar">
+        <rect x="6.5" y="14.35" width="11" height="2.2" rx="1.1"/>
+      </g>
+    </g>
+  </g>
+</svg>
