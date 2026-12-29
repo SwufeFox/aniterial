@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_cell" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_no_cell_handset,.mi_no_cell_strike { transform-origin:12px 12px }
+    .mi_no_cell_strike { stroke-dasharray:26 34; stroke-linecap:round }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_no_cell_handset { animation:mi_no_cell_buzz .8s ease-in-out }
+      .mi_no_cell_strike { animation:mi_no_cell_sweep .8s cubic-bezier(.43,0,.22,1) }
+      svg.mi_no_cell:hover .mi_no_cell_handset { animation-name:mi_no_cell_ring }
+      svg.mi_no_cell:hover .mi_no_cell_strike { animation-name:mi_no_cell_cancel }
+    }
+    @keyframes mi_no_cell_buzz {
+      0%,100% { transform:none }
+      7%  { transform:translateX(-.58px) rotate(-5deg) scale(1.04,.96) }
+      14% { transform:translateX(.75px) rotate(6deg) scale(.97,1.02) }
+      21% { transform:translateX(-.78px) rotate(-6deg) }
+      28% { transform:translateX(.66px) rotate(5deg) }
+      35% { transform:translateX(-.55px) rotate(-4deg) }
+      42% { transform:translateX(.34px) rotate(2.5deg) }
+      49% { transform:none }
+      63% { transform:translate(.3px,.48px) scale(1.065,.93) }
+      78% { transform:translate(-.1px,-.16px) scale(.98,1.024) }
+      90% { transform:scale(1.006,.994) }
+    }
+    @keyframes mi_no_cell_ring {
+      0%,100% { transform:none }
+      7%  { transform:translateX(-.58px) rotate(-5deg) scale(1.04,.96) }
+      14% { transform:translateX(.75px) rotate(6deg) scale(.97,1.02) }
+      21% { transform:translateX(-.78px) rotate(-6deg) }
+      28% { transform:translateX(.66px) rotate(5deg) }
+      35% { transform:translateX(-.55px) rotate(-4deg) }
+      42% { transform:translateX(.34px) rotate(2.5deg) }
+      49% { transform:none }
+      63% { transform:translate(.3px,.48px) scale(1.065,.93) }
+      78% { transform:translate(-.1px,-.16px) scale(.98,1.024) }
+      90% { transform:scale(1.006,.994) }
+    }
+    @keyframes mi_no_cell_sweep {
+      0%,30% { stroke-dashoffset:27; transform:scale(.92) }
+      65% { stroke-dashoffset:0; transform:scale(1.055) }
+      80% { transform:scale(.982) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @keyframes mi_no_cell_cancel {
+      0%,30% { stroke-dashoffset:27; transform:scale(.92) }
+      65% { stroke-dashoffset:0; transform:scale(1.055) }
+      80% { transform:scale(.982) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_cell_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_no_cell_strike" d="M3.35 3.35 20.65 20.65" stroke="black" stroke-width="5"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_no_cell_clearance)">
+    <g class="mi_no_cell_handset">
+      <path fill="#FF4769" fill-rule="evenodd" d="M8.15 1.75H15.85A2.65 2.65 0 0 1 18.5 4.4V19.6A2.65 2.65 0 0 1 15.85 22.25H8.15A2.65 2.65 0 0 1 5.5 19.6V4.4A2.65 2.65 0 0 1 8.15 1.75ZM8.35 5.8H15.65Q16.45 5.8 16.45 6.6V17.4Q16.45 18.2 15.65 18.2H8.35Q7.55 18.2 7.55 17.4V6.6Q7.55 5.8 8.35 5.8Z"/>
+    </g>
+  </g>
+  <path class="mi_no_cell_strike" d="M3.35 3.35 20.65 20.65" stroke="#DE2859" stroke-width="2.6"/>
+</svg>
