@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fiber_manual_record" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_fiber_manual_record_press {
+      0%, 100% { transform: translateY(0) scale(1); }
+      19% { transform: translateY(.78px) scale(.79,.66); }
+      27% { transform: translateY(.44px) scale(.74,.75); }
+      48% { transform: translateY(-.18px) scale(1.045,1.075); }
+      65% { transform: translateY(.11px) scale(.975,.925); }
+      82% { transform: translateY(-.04px) scale(1.01,1.02); }
+    }
+    @keyframes mi_fiber_manual_record_pulse {
+      0%, 13% { transform: scale(.55); opacity: 0; }
+      24% { transform: scale(.79); opacity: .96; }
+      43% { transform: scale(.98); opacity: .78; }
+      76%, 100% { transform: scale(1); opacity: 0; }
+    }
+    .mi_fiber_manual_record g { transform-origin: 12px 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_fiber_manual_record_auto,
+      svg.mi_fiber_manual_record:hover .mi_fiber_manual_record_replay {
+        animation: mi_fiber_manual_record_press .8s cubic-bezier(.35,0,.28,1);
+      }
+      .mi_fiber_manual_record_wave,
+      svg.mi_fiber_manual_record:hover .mi_fiber_manual_record_echo {
+        animation: mi_fiber_manual_record_pulse .8s linear;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#FF4769" stroke-width="1.2">
+    <g class="mi_fiber_manual_record_wave" opacity="0">
+      <circle cx="12" cy="12" r="10.75"/>
+    </g>
+    <g class="mi_fiber_manual_record_echo" opacity="0">
+      <circle cx="12" cy="12" r="10.75"/>
+    </g>
+  </g>
+  <g class="mi_fiber_manual_record_auto">
+    <g class="mi_fiber_manual_record_replay">
+      <circle cx="12" cy="12" r="9.25" fill="#FF4769"/>
+      <path fill="#E52450" d="M2.75 12a9.25 9.25 0 0 0 18.5 0A9.25 8.47 0 0 1 2.75 12Z"/>
+    </g>
+  </g>
+</svg>
