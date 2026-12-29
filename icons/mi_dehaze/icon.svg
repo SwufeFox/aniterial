@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dehaze" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    .mi_dehaze_top { --mi_dehaze_drift:4.25px; --mi_dehaze_back:-.75px; --mi_dehaze_wait:0ms }
+    .mi_dehaze_mid { --mi_dehaze_drift:-4.6px; --mi_dehaze_back:.9px; --mi_dehaze_wait:80ms }
+    .mi_dehaze_low { --mi_dehaze_drift:3.8px; --mi_dehaze_back:-.65px; --mi_dehaze_wait:160ms }
+    .mi_dehaze_band, svg.mi_dehaze:hover .mi_dehaze_band > g {
+      transform-origin:12px 12px;
+      animation:mi_dehaze_lift 640ms ease-in-out var(--mi_dehaze_wait);
+    }
+    .mi_dehaze_tip, svg.mi_dehaze:hover .mi_dehaze_tip > path {
+      transform-origin:8px 12px;
+      animation:mi_dehaze_clear 640ms ease-in-out var(--mi_dehaze_wait);
+    }
+    @keyframes mi_dehaze_lift {
+      0%,100% { transform:translate(0,0) scale(1) }
+      15% { transform:translate(var(--mi_dehaze_back),.38px) scale(.94,1.14) }
+      42% { transform:translate(var(--mi_dehaze_drift),-1.55px) scale(.62,.76) }
+      55% { transform:translate(0,-1.9px) scale(.88,.85) }
+      71% { transform:translate(var(--mi_dehaze_back),.25px) scale(1.02,1.09) }
+      86% { transform:translate(0,-.18px) scale(.98,.97) }
+    }
+    @keyframes mi_dehaze_clear {
+      0%,12%,100% { transform:scaleX(1) }
+      31% { transform:scaleX(.48) }
+      57% { transform:scaleX(1.21) }
+      76% { transform:scaleX(.91) }
+      90% { transform:scaleX(1.03) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_dehaze g, svg.mi_dehaze path { animation:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mi_dehaze_top" transform="translate(0 -6)">
+    <g class="mi_dehaze_band"><g>
+      <path fill="#08A875" d="M10 10.4h10.65a1.6 1.6 0 0 1 0 3.2H10Z"/>
+      <path d="M10.5 10.4H3.35a1.6 1.6 0 0 0 0 3.2h7.15Z"/>
+      <g class="mi_dehaze_tip"><path d="M8 10.4h10.1c-.35 1.5-1.44 2.7-2.98 3.2H8Z"/></g>
+    </g></g>
+  </g>
+  <g class="mi_dehaze_mid">
+    <g class="mi_dehaze_band"><g>
+      <path fill="#08A875" d="M10 10.4h10.65a1.6 1.6 0 0 1 0 3.2H10Z"/>
+      <path d="M10.5 10.4H3.35a1.6 1.6 0 0 0 0 3.2h7.15Z"/>
+      <g class="mi_dehaze_tip"><path d="M8 10.4h10.1c-.35 1.5-1.44 2.7-2.98 3.2H8Z"/></g>
+    </g></g>
+  </g>
+  <g class="mi_dehaze_low" transform="translate(0 6)">
+    <g class="mi_dehaze_band"><g>
+      <path fill="#08A875" d="M10 10.4h10.65a1.6 1.6 0 0 1 0 3.2H10Z"/>
+      <path d="M10.5 10.4H3.35a1.6 1.6 0 0 0 0 3.2h7.15Z"/>
+      <g class="mi_dehaze_tip"><path d="M8 10.4h10.1c-.35 1.5-1.44 2.7-2.98 3.2H8Z"/></g>
+    </g></g>
+  </g>
+</svg>

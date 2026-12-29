@@ -1337,5 +1337,6 @@ const gallery = {
   "mi_blur_off": [4, "blur_off"],
   "mi_blur_on": [4, "blur_on"],
   "mi_deblur": [4, "deblur"],
-  "mi_grain": [4, "grain"]
+  "mi_grain": [4, "grain"],
+  "mi_dehaze": [4, "dehaze"]
 }
