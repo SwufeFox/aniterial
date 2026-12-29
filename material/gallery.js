@@ -1428,5 +1428,6 @@ const gallery = {
   "mi_airport_shuttle": [7, "airport_shuttle"],
   "mi_bus_alert": [7, "bus_alert"],
   "mi_commute": [7, "commute"],
-  "mi_directions_bus": [7, "directions_bus"]
+  "mi_directions_bus": [7, "directions_bus"],
+  "mi_directions_bus_filled": [7, "directions_bus_filled"]
 }
