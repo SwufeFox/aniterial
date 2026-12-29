@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_qr_code" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_qr_code_lock {
+      0% { transform: translate(var(--x),var(--y)) rotate(var(--tilt)) scale(.68,.76) }
+      12% { transform: translate(var(--x),var(--y)) rotate(var(--tilt)) scale(.8,.61) }
+      30% { transform: translate(calc(-.14 * var(--x)),calc(-.14 * var(--y))) scale(1.08,.94) }
+      42% { transform: scale(.95,1.055) }
+      55% { transform: scale(1.024,.988) }
+      69%,100% { transform: none }
+    }
+    @keyframes mi_qr_code_tile {
+      0% { transform: scale(0) }
+      43% { transform: scale(1.18,1.12) }
+      68% { transform: scale(.9,.95) }
+      85% { transform: scale(1.04,1.02) }
+      100% { transform: none }
+    }
+    .mi_qr_code .finders { --move: mi_qr_code_lock }
+    .mi_qr_code .tiles { --move: mi_qr_code_tile }
+    .mi_qr_code .piece, svg.mi_qr_code:hover .piece > g {
+      transform-origin: var(--origin);
+      animation: var(--move) .8s cubic-bezier(.32,0,.22,1) var(--wait) both;
+      animation-duration: calc(.8s - var(--wait));
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_qr_code .piece, svg.mi_qr_code:hover .piece > g { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="finders" fill="none" stroke="#FF4769" stroke-width="2.2">
+    <g class="piece" style="--origin:6.5px 6.5px;--wait:0s;--x:1.2px;--y:1.2px;--tilt:-9deg">
+      <g><rect x="3.1" y="3.1" width="6.8" height="6.8" rx="2.15"/></g>
+    </g>
+    <g class="piece" style="--origin:17.5px 6.5px;--wait:.11s;--x:-1.2px;--y:1.2px;--tilt:9deg">
+      <g><rect x="14.1" y="3.1" width="6.8" height="6.8" rx="2.15"/></g>
+    </g>
+    <g class="piece" style="--origin:6.5px 17.5px;--wait:.22s;--x:1.2px;--y:-1.2px;--tilt:9deg">
+      <g><rect x="3.1" y="14.1" width="6.8" height="6.8" rx="2.15"/></g>
+    </g>
+  </g>
+  <g class="tiles" fill="#D81F53">
+    <g class="piece" style="--origin:14.125px 14.125px;--wait:.36s">
+      <g><rect x="13.05" y="13.05" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:18.625px 14.125px;--wait:.39s">
+      <g><rect x="17.55" y="13.05" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:16.375px 16.375px;--wait:.42s">
+      <g><rect x="15.3" y="15.3" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:20.875px 16.375px;--wait:.45s">
+      <g><rect x="19.8" y="15.3" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:14.125px 18.625px;--wait:.48s">
+      <g><rect x="13.05" y="17.55" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:18.625px 18.625px;--wait:.51s">
+      <g><rect x="17.55" y="17.55" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:16.375px 20.875px;--wait:.54s">
+      <g><rect x="15.3" y="19.8" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+    <g class="piece" style="--origin:20.875px 20.875px;--wait:.57s">
+      <g><rect x="19.8" y="19.8" width="2.15" height="2.15" rx=".62"/></g>
+    </g>
+  </g>
+</svg>
