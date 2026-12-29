@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_thunderstorm" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_thunderstorm_cloud, .mi_thunderstorm_cloud > path { transform-origin: 12px 14.5px }
+    .mi_thunderstorm_left, .mi_thunderstorm_left > path { transform-origin: 9.85px 16.55px }
+    .mi_thunderstorm_right, .mi_thunderstorm_right > path { transform-origin: 15.85px 16.55px }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_thunderstorm_cloud > path, svg.mi_thunderstorm:hover .mi_thunderstorm_cloud {
+        animation: mi_thunderstorm_gather .8s ease-in-out;
+      }
+      .mi_thunderstorm_left > path, svg.mi_thunderstorm:hover .mi_thunderstorm_left {
+        animation: mi_thunderstorm_first .8s ease-in-out;
+      }
+      .mi_thunderstorm_right > path, svg.mi_thunderstorm:hover .mi_thunderstorm_right {
+        animation: mi_thunderstorm_second .8s ease-in-out;
+      }
+      svg.mi_thunderstorm:hover g > path { animation-duration: 0s }
+    }
+
+    @keyframes mi_thunderstorm_gather {
+      0%, 100% { transform: none }
+      18% { transform: translateY(-.5px) scale(.88,1.02) }
+      32% { transform: translate(-.2px,.25px) scale(1.085,.88) }
+      45% { transform: translateY(-.36px) scale(.965,1.035) }
+      58% { transform: translate(.22px,.18px) scale(1.055,.925) }
+      73% { transform: translateY(-.15px) scale(.985,1.017) }
+      87% { transform: scale(1.01,.992) }
+    }
+    @keyframes mi_thunderstorm_first {
+      0%, 69%, 100% { transform: none; stroke-dashoffset: 0 }
+      21% { transform: translateY(-.35px) scale(.9,.8); stroke-dashoffset: 80 }
+      35% { transform: scale(1.06,1.1); stroke-dashoffset: 0 }
+      49% { transform: scale(1,.94) }
+    }
+    @keyframes mi_thunderstorm_second {
+      0%, 23%, 91%, 100% { transform: none; stroke-dashoffset: 0 }
+      46% { transform: translateY(-.28px) scale(.9,.8); stroke-dashoffset: 80 }
+      60% { transform: scale(1.06,1.1); stroke-dashoffset: 0 }
+      74% { transform: scale(1,.94) }
+    }
+  </style>
+  <g class="mi_thunderstorm_cloud" fill="#48B5FF">
+    <path d="M6.8 14.5A4.8 4.8 0 0 1 6.05 4.96C7.1 2.87 9.27 1.5 11.87 1.5C14.91 1.5 17.47 3.58 18.08 6.24C20.27 6.36 22 8.15 22 10.36A4.14 4.14 0 0 1 17.86 14.5Z"/>
+  </g>
+  <g fill="none" stroke="#167CE8" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="102 104">
+    <g class="mi_thunderstorm_left">
+      <path pathLength="100" d="M9.85 16.55 7.95 18.72 10.05 19.66 8.15 21.8"/>
+    </g>
+    <g class="mi_thunderstorm_right">
+      <path pathLength="100" d="M15.85 16.55 13.95 18.72 16.05 19.66 14.15 21.8"/>
+    </g>
+  </g>
+</svg>
