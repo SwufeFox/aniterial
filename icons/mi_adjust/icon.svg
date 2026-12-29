@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_adjust" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_adjust_refocus {
+      0%, 100% { transform: scale(1) }
+      18% { transform: scale(.79,.72) }
+      39% { transform: scale(1.04,1.10) }
+      57% { transform: scale(.94,.91) }
+      73% { transform: scale(1.04,1.02) }
+      87% { transform: scale(.99) }
+    }
+    @keyframes mi_adjust_lock {
+      0%, 9%, 100% { transform: translate(0,0) scale(1) }
+      29% { transform: translate(2.8px,-1.6px) scale(.63,.68) }
+      44% { transform: translate(1.7px,-.9px) scale(.98,.71) }
+      55% { transform: translate(-.65px,.35px) scale(1.29,1.12) }
+      68% { transform: translate(.2px,-.12px) scale(.85,.95) }
+      81% { transform: translate(0,0) scale(1.06,1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_adjust g, svg.mi_adjust circle {
+        transform-origin: 12px 12px;
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.35,0,.2,1);
+      }
+      svg.mi_adjust .mi_adjust_ring, svg.mi_adjust:hover .mi_adjust_ring circle {
+        animation-name: mi_adjust_refocus;
+      }
+      svg.mi_adjust .mi_adjust_dot, svg.mi_adjust:hover .mi_adjust_dot circle {
+        animation-name: mi_adjust_lock;
+      }
+      svg.mi_adjust:hover g { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_adjust_ring">
+    <circle cx="12" cy="12" r="8.8" fill="none" stroke="#FF4769" stroke-width="2.4"/>
+  </g>
+  <g class="mi_adjust_dot">
+    <circle cx="12" cy="12" r="3" fill="#977AFF"/>
+  </g>
+</svg>
