@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_analytics" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_analytics_tile { --mi-analytics-motion: mi_analytics_press; transform-origin: 12px 12px }
+    .mi_analytics_left { --mi-analytics-motion: mi_analytics_first; transform-origin: 7.5px 17.7px }
+    .mi_analytics_middle { --mi-analytics-motion: mi_analytics_second; transform-origin: 12px 17.7px }
+    .mi_analytics_right { --mi-analytics-motion: mi_analytics_peak; transform-origin: 16.5px 17.7px }
+    .mi_analytics_dot { --mi-analytics-motion: mi_analytics_bounce; transform-origin: 12px 10.9px }
+    .mi_analytics_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_analytics_part, svg.mi_analytics:hover .mi_analytics_part > g {
+        animation: var(--mi-analytics-motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_analytics_press {
+      0%, 72%, 100% { transform: none }
+      16% { transform: translateY(.36px) scale(1.04,.93) }
+      39% { transform: translateY(-.15px) scale(.98,1.03) }
+      56% { transform: scale(1.01,.985) }
+    }
+    @keyframes mi_analytics_first {
+      0%, 69%, 100% { transform: none }
+      12% { transform: scale(1.11,.54) }
+      32% { transform: scale(.93,1.43) }
+      48% { transform: scale(1.04,.88) }
+      59% { transform: scale(.99,1.04) }
+    }
+    @keyframes mi_analytics_second {
+      0%, 8%, 80%, 100% { transform: none }
+      24% { transform: scale(1.16,.68) }
+      42% { transform: scale(.91,1.33) }
+      59% { transform: scale(1.06,.89) }
+      71% { transform: scale(.99,1.04) }
+    }
+    @keyframes mi_analytics_peak {
+      0%, 15%, 95%, 100% { transform: none }
+      32% { transform: scale(1.1,.42) }
+      56% { transform: scale(.95,1.13) }
+      72% { transform: scale(1.035,.92) }
+      85% { transform: scale(.99,1.025) }
+    }
+    @keyframes mi_analytics_bounce {
+      0%, 10%, 100% { transform: none }
+      24% { transform: translateY(2.45px) scale(1.18,.79) }
+      34% { transform: translateY(-.55px) scale(.84,1.18) }
+      49% { transform: translateY(-3.3px) }
+      69% { transform: translateY(.88px) scale(1.13,.87) }
+      83% { transform: translateY(-.54px) scale(.96,1.04) }
+    }
+  </style>
+  <g class="mi_analytics_part mi_analytics_tile">
+    <g fill="#fff">
+      <rect x="1.8" y="1.8" width="20.4" height="20.4" rx="2.6" fill="#FF602D"/>
+      <path fill="#DE410C" d="M1.8 18.9a2.6 2.6 0 0 0 2.6 2.6h15.2a2.6 2.6 0 0 0 2.6-2.6v.7a2.6 2.6 0 0 1-2.6 2.6H4.4a2.6 2.6 0 0 1-2.6-2.6Z"/>
+      <g class="mi_analytics_part mi_analytics_left">
+        <g><rect x="6.35" y="12" width="2.3" height="5.7" rx="1.15"/></g>
+      </g>
+      <g class="mi_analytics_part mi_analytics_middle">
+        <g><rect x="10.85" y="14.3" width="2.3" height="3.4" rx="1.15"/></g>
+      </g>
+      <g class="mi_analytics_part mi_analytics_right">
+        <g><rect x="15.35" y="6.3" width="2.3" height="11.4" rx="1.15"/></g>
+      </g>
+      <g class="mi_analytics_part mi_analytics_dot">
+        <g><circle cx="12" cy="10.9" r="1.15"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

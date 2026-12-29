@@ -1096,5 +1096,6 @@ const gallery = {
   "mi_grid_on": [2, "grid_on"],
   "mi_add_chart": [2, "add_chart"],
   "mi_addchart": [2, "addchart"],
-  "mi_bar_chart": [2, "bar_chart"]
+  "mi_bar_chart": [2, "bar_chart"],
+  "mi_analytics": [2, "analytics"]
 }
