@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_unfold_more" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_unfold_more_open {
+      0%, 100% { transform: none }
+      16% { transform: translateY(1.1px) scale(1.1,.8) }
+      38% { transform: translateY(-1.75px) scale(.92,1.14) }
+      57% { transform: translateY(.55px) scale(1.06,.91) }
+      73% { transform: translateY(-.28px) scale(.98,1.04) }
+      87% { transform: translateY(.09px) scale(1.01,.99) }
+    }
+    @keyframes mi_unfold_more_replay {
+      0%, 100% { transform: none }
+      16% { transform: translateY(1.1px) scale(1.1,.8) }
+      38% { transform: translateY(-1.75px) scale(.92,1.14) }
+      57% { transform: translateY(.55px) scale(1.06,.91) }
+      73% { transform: translateY(-.28px) scale(.98,1.04) }
+      87% { transform: translateY(.09px) scale(1.01,.99) }
+    }
+    svg.mi_unfold_more > g > g {
+      transform-origin: 12px 6.625px;
+      animation: mi_unfold_more_open .8s cubic-bezier(.32,0,.28,1) both;
+    }
+    svg.mi_unfold_more > .lower > g {
+      animation-delay: .06s;
+      animation-duration: .74s;
+    }
+    svg.mi_unfold_more:hover > g > g {
+      animation-name: mi_unfold_more_open, mi_unfold_more_replay;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_unfold_more > g > g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="upper" stroke="#977AFF">
+    <g><path d="M8.25 8.5 12 4.75 15.75 8.5"/></g>
+  </g>
+  <g class="lower" stroke="#7448EE" transform="translate(0 24) scale(1 -1)">
+    <g><path d="M8.25 8.5 12 4.75 15.75 8.5"/></g>
+  </g>
+</svg>
