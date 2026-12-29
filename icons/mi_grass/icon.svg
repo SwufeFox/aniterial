@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grass" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_grass .mi_grass_front { transform-origin: 8px 18.45px; --mi_grass_motion: mi_grass_front }
+    .mi_grass .mi_grass_back { transform-origin: 16px 18.45px; --mi_grass_motion: mi_grass_back }
+    .mi_grass .mi_grass_left { transform-origin: 9.5px 10px; --mi_grass_motion: mi_grass_left }
+    .mi_grass .mi_grass_right { transform-origin: 12.5px 11.6px; --mi_grass_motion: mi_grass_right }
+    .mi_grass > g > g { transform-origin: inherit }
+    svg.mi_grass > g, svg.mi_grass:hover > g > g {
+      animation: var(--mi_grass_motion) .8s ease-in-out;
+    }
+    @keyframes mi_grass_front {
+      0%, 83%, 100% { transform: none }
+      21% { transform: skewX(-8deg) scale(1.01,.97) }
+      45% { transform: skewX(3.6deg) scale(.995,1.025) }
+      65% { transform: skewX(-1.3deg) scale(1,.99) }
+    }
+    @keyframes mi_grass_back {
+      0%, 6%, 89%, 100% { transform: none }
+      30% { transform: skewX(-7deg) scale(.99,.92) }
+      55% { transform: skewX(3deg) scale(1,1.035) }
+      73% { transform: skewX(-1deg) scale(1,.988) }
+    }
+    @keyframes mi_grass_left {
+      0%, 4%, 95%, 100% { transform: none }
+      29% { transform: translate(.62px,.15px) rotate(13deg) scale(1.025,.98) }
+      55% { transform: translate(-.24px,-.12px) rotate(-6deg) scale(.99,1.03) }
+      76% { transform: translate(.09px,.04px) rotate(2.3deg) scale(1,.99) }
+    }
+    @keyframes mi_grass_right {
+      0%, 10%, 100% { transform: none }
+      37% { transform: translate(.58px,-.72px) rotate(6.5deg) scale(1,.978) }
+      62% { transform: translate(-.25px,-.09px) rotate(-4.5deg) scale(.99,1.025) }
+      82% { transform: translate(.08px,.04px) rotate(1.6deg) scale(1,.99) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_grass > g, svg.mi_grass:hover > g > g { animation: none }
+    }
+  </style>
+  <g class="mi_grass_left" fill="#22CA91">
+    <g>
+      <path d="M7.39 3.53C7.05 2.86 7.77 2.25 8.38 2.71C9.71 3.71 10.7 5.02 11.29 6.46Q11.4 6.72 11.25 6.99C10.73 7.92 10.4 8.91 10.19 9.84Q10.1 10.25 9.73 10L8.83 9.42Q8.58 9.27 8.6 8.98C8.7 7.07 8.25 5.26 7.39 3.53Z"/>
+    </g>
+  </g>
+  <g class="mi_grass_right" fill="#06AC79">
+    <g>
+      <path d="M12.01 11.42C12.31 7.99 14.76 5.02 18.18 4.06C18.86 3.87 19.32 4.64 18.8 5.17C17.73 6.25 16.93 7.51 16.38 8.99Q16.3 9.2 16.08 9.3C14.65 9.98 13.5 10.78 12.53 11.65Q11.96 12.16 12.01 11.42Z"/>
+    </g>
+  </g>
+  <g class="mi_grass_front" fill="#22CA91">
+    <g>
+      <path d="M2.9 18.45A1.15 1.15 0 0 1 2.9 16.15H7.45C6.92 14 5.44 12.04 3.58 10.99C2.91 10.61 3.17 9.66 3.98 9.69C8.22 9.82 11.9 13.43 12 17.96Q12.01 18.45 11.52 18.45Z"/>
+    </g>
+  </g>
+  <g class="mi_grass_back" fill="#06AC79">
+    <g>
+      <path d="M14.52 18.45Q14.06 18.45 14.04 17.98C13.98 16.6 13.73 15.34 13.29 14.2Q13.16 13.88 13.35 13.59C14.8 11.26 17.43 9.76 20.02 9.69C20.83 9.66 21.09 10.61 20.42 10.99C18.56 12.04 17.08 14 16.55 16.15H21.1A1.15 1.15 0 0 1 21.1 18.45Z"/>
+    </g>
+  </g>
+</svg>

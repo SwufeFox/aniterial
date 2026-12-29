@@ -1758,5 +1758,6 @@ const gallery = {
   "mi_severe_cold": [7, "severe_cold"],
   "mi_nature": [7, "nature"],
   "mi_nature_people": [7, "nature_people"],
-  "mi_park": [7, "park"]
+  "mi_park": [7, "park"],
+  "mi_grass": [7, "grass"]
 }
