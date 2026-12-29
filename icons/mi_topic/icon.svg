@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_topic" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_topic_land {
+      0% { transform: translateY(-1.35px) scale(.93,.96) }
+      21% { transform: scale(1.06,.89) }
+      37% { transform: translateY(-.35px) scale(.975,1.035) }
+      53% { transform: scale(1.015,.98) }
+      70%,100% { transform: none }
+    }
+    @keyframes mi_topic_tab {
+      0% { transform: scaleY(.94) }
+      27% { transform: scaleY(.58) }
+      46% { transform: scaleY(1.31) }
+      62% { transform: scaleY(.88) }
+      76% { transform: scaleY(1.045) }
+      89%,100% { transform: none }
+    }
+    @keyframes mi_topic_title {
+      0%,19% { stroke-dashoffset: 15 }
+      53% { stroke-dashoffset: 0; transform: scaleX(1.055) }
+      65% { transform: scaleX(.98) }
+      77%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_topic_detail {
+      0%,45% { stroke-dashoffset: 10 }
+      73% { stroke-dashoffset: 0; transform: scaleX(1.085) }
+      85% { transform: scaleX(.965) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_topic .folder, svg.mi_topic:hover .folder > g {
+        transform-origin: 12px 20px;
+        animation: mi_topic_land .8s ease-in-out;
+      }
+      svg.mi_topic .tab, svg.mi_topic:hover .tab > g {
+        transform-origin: 2px 6.5px;
+        animation: mi_topic_tab .8s ease-in-out;
+      }
+      svg.mi_topic .title, svg.mi_topic:hover .title > g {
+        transform-origin: 5px 11px;
+        animation: mi_topic_title .8s ease-in-out;
+      }
+      svg.mi_topic .detail, svg.mi_topic:hover .detail > g {
+        transform-origin: 5px 15.5px;
+        animation: mi_topic_detail .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="folder">
+    <g>
+      <g class="tab">
+        <g>
+          <path fill="#A3D2FF" d="M2 13V7.25C2 5.15 3.15 4 5.25 4H8.1C9.52 4 10.13 4.62 10.68 5.55C11.07 6.22 11.47 6.5 12.3 6.5V13Z"/>
+        </g>
+      </g>
+      <rect x="2" y="6.5" width="20" height="13.5" rx="3.25" fill="#339CFF"/>
+      <g fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round">
+        <g class="title" stroke-dasharray="14 20">
+          <g><path d="M6.125 11H17.875"/></g>
+        </g>
+        <g class="detail" stroke-dasharray="9 12">
+          <g><path d="M6.125 15.5H13.275"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
