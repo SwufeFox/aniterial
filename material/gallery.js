@@ -1153,5 +1153,6 @@ const gallery = {
   "mi_album": [4, "album"],
   "mi_music_video": [4, "music_video"],
   "mi_radio": [4, "radio"],
-  "mi_surround_sound": [4, "surround_sound"]
+  "mi_surround_sound": [4, "surround_sound"],
+  "mi_volume_down_alt": [4, "volume_down_alt"]
 }
