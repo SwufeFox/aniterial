@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_call_split" width="128" height="128" viewBox="0 0 24 24" fill="#0D64EF">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_call_split .trunk { --split: mi_call_split_trunk; transform-origin: 12px 12.9px }
+      svg.mi_call_split .left { --split: mi_call_split_left; transform-origin: 12px 12.9px }
+      svg.mi_call_split .right { --split: mi_call_split_right; transform-origin: 12px 12px }
+      svg.mi_call_split .nw { --split: mi_call_split_tip; transform-origin: 5px 5px }
+      svg.mi_call_split .ne { --split: mi_call_split_tip; transform-origin: 19px 5px }
+      svg.mi_call_split .play, svg.mi_call_split:hover .again {
+        animation: var(--split) .8s cubic-bezier(.35,0,.25,1)
+      }
+      @keyframes mi_call_split_trunk {
+        0%, 100% { transform: scale(1) }
+        15% { transform: scale(1.16,.77) }
+        37% { transform: scale(.94,1.045) }
+        58% { transform: scale(1.04,.94) }
+        78% { transform: scale(.99,1.015) }
+      }
+      @keyframes mi_call_split_left {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        19% { transform: rotate(9deg) scale(.73,.66) }
+        41% { transform: rotate(0deg) scale(1.032,1.026) }
+        59% { transform: rotate(2deg) scale(.93,.95) }
+        77% { transform: rotate(-.4deg) scale(1.012,1.008) }
+      }
+      @keyframes mi_call_split_right {
+        0%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        25% { transform: translate(-.8px,.95px) rotate(-9deg) scale(.71,.65) }
+        49% { transform: translate(0,0) rotate(0deg) scale(1.032,1.03) }
+        67% { transform: translate(-.22px,.22px) rotate(-2deg) scale(.93,.96) }
+        83% { transform: translate(0,0) rotate(.4deg) scale(1.01) }
+      }
+      @keyframes mi_call_split_tip {
+        0%, 15%, 100% { transform: scale(1) }
+        30% { transform: scale(1.13,.81) }
+        53% { transform: scale(.94,1.055) }
+        70% { transform: scale(1.05,.96) }
+        86% { transform: scale(.99,1.01) }
+      }
+    }
+  </style>
+  <g class="trunk play">
+    <g class="trunk again">
+      <path d="M12 12.9V20.9" fill="none" stroke="#339CFF" stroke-width="2.7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="left play">
+    <g class="left again">
+      <path d="M12 12.9Q12 12 11.36 11.36L4.6 4.6" fill="none" stroke="#339CFF" stroke-width="2.7" stroke-linecap="round"/>
+      <g class="nw play">
+        <g class="nw again">
+          <path d="M1.75 3Q1.75 1.75 3 1.75H7.6C8.62 1.75 9.11 2.96 8.39 3.68L3.68 8.39C2.96 9.11 1.75 8.62 1.75 7.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="right play">
+    <g class="right again">
+      <path d="M14.9 9.1L19.4 4.6" fill="none" stroke="#339CFF" stroke-width="2.7" stroke-linecap="round"/>
+      <g class="ne play">
+        <g class="ne again">
+          <path d="M22.25 3Q22.25 1.75 21 1.75H16.4C15.38 1.75 14.89 2.96 15.61 3.68L20.32 8.39C21.04 9.11 22.25 8.62 22.25 7.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
