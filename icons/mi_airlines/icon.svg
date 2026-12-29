@@ -37,8 +37,11 @@
     }
   </style>
   <defs>
-    <mask id="mi_airlines_profile" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-      <path fill="white" d="M1.62 19.72 11.9 4.68A3.3 3.3 0 0 1 14.62 3.25h5.76c1.32 0 2.27 1.13 2.03 2.43l-2.67 14.18c-.1.53-.54.89-1.08.89H2.17c-.56 0-.87-.58-.55-1.03Z"/>
+    <clipPath id="mi_airlines_profile">
+      <path d="M1.62 19.72 11.9 4.68A3.3 3.3 0 0 1 14.62 3.25h5.76c1.32 0 2.27 1.13 2.03 2.43l-2.67 14.18c-.1.53-.54.89-1.08.89H2.17c-.56 0-.87-.58-.55-1.03Z"/>
+    </clipPath>
+    <mask id="mi_airlines_opening" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
       <g class="mi_airlines_roundel mi_airlines_pop">
         <g class="mi_airlines_roundel">
           <circle cx="15.4" cy="10.65" r="2.68" fill="black"/>
@@ -47,11 +50,13 @@
     </mask>
   </defs>
   <g class="mi_airlines_fin mi_airlines_fly">
-    <g class="mi_airlines_fin" mask="url(#mi_airlines_profile)">
-      <path fill="#339CFF" d="M0 0H24V24H0Z"/>
-      <g class="mi_airlines_panel mi_airlines_wave">
-        <g class="mi_airlines_panel">
-          <path fill="#0875EB" d="M-2 20.55C9 19.43 18.1 17.14 25 7.25V25H-2Z"/>
+    <g class="mi_airlines_fin" mask="url(#mi_airlines_opening)">
+      <path fill="#339CFF" d="M1.62 19.72 11.9 4.68A3.3 3.3 0 0 1 14.62 3.25h5.76c1.32 0 2.27 1.13 2.03 2.43l-2.67 14.18c-.1.53-.54.89-1.08.89H2.17c-.56 0-.87-.58-.55-1.03Z"/>
+      <g clip-path="url(#mi_airlines_profile)">
+        <g class="mi_airlines_panel mi_airlines_wave">
+          <g class="mi_airlines_panel">
+            <path fill="#0875EB" d="M0 20.33C9.1 19.26 16.9 17.32 22.7 10.25V21.4H0Z"/>
+          </g>
         </g>
       </g>
     </g>
