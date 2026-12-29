@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_note_alt" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Edit note">
+  <style>
+    .mi_note_alt .board { --motion:mi_note_alt_press; transform-origin:12px 20px }
+    .mi_note_alt .clip { --motion:mi_note_alt_spring; transform-origin:12px 5.8px }
+    .mi_note_alt .pencil { --motion:mi_note_alt_write; transform-origin:6.7px 18.8px }
+    .mi_note_alt .eraser { --motion:mi_note_alt_flick; transform-origin:15.2px 10.3px }
+    .mi_note_alt .part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_note_alt .part, svg.mi_note_alt:hover .part > g {
+        animation:var(--motion) .8s cubic-bezier(.42,0,.28,1) 1
+      }
+      svg.mi_note_alt:hover .part { transform:none !important }
+    }
+    @keyframes mi_note_alt_press {
+      0%,100% { transform:none }
+      20% { transform:scale(1.045,.948) }
+      35% { transform:scale(.98,1.025) }
+      48% { transform:scale(1.024,.97) }
+      65% { transform:scale(.984,1.018) }
+      82% { transform:scale(1.008,.992) }
+    }
+    @keyframes mi_note_alt_spring {
+      0%,10%,100% { transform:none }
+      25% { transform:translateY(.8px) rotate(-5deg) scale(1.12,.8) }
+      40% { transform:rotate(4deg) scale(.94,1.17) }
+      54% { transform:translateY(.42px) rotate(-3deg) scale(1.06,.89) }
+      70% { transform:rotate(2deg) scale(.96,1.1) }
+      86% { transform:translateY(.12px) scale(1.02,.96) }
+    }
+    @keyframes mi_note_alt_write {
+      0%,100% { transform:none }
+      12% { transform:translate(-1.25px,-.9px) rotate(7deg) scale(.9) }
+      22% { transform:translate(-1.1px,.7px) rotate(1deg) scale(.94) }
+      35% { transform:translate(.65px,-1.5px) rotate(8deg) scale(.91) }
+      46% { transform:translate(.2px,.6px) rotate(-5deg) scale(.98) }
+      60% { transform:translate(2.3px,-1.25px) rotate(5deg) scale(.91) }
+      71% { transform:translate(1.9px,.3px) rotate(-6deg) scale(.98) }
+      86% { transform:translate(-.35px,-.25px) rotate(3deg) scale(1.02) }
+    }
+    @keyframes mi_note_alt_flick {
+      0%,100% { transform:none }
+      18%,40%,65% { transform:translate(.3px,-.3px) rotate(5deg) }
+      26%,51%,76% { transform:translate(-.17px,.17px) rotate(-4deg) }
+      90% { transform:translate(.1px,-.1px) }
+    }
+  </style>
+  <g class="part board"><g>
+    <path fill="#339CFF" d="M7.4 4h9.2c3.05 0 4.6 1.55 4.6 4.6v9.25c0 3.05-1.55 4.6-4.6 4.6H7.4c-3.05 0-4.6-1.55-4.6-4.6V8.6C2.8 5.55 4.35 4 7.4 4Z"/>
+  </g></g>
+  <g class="part clip"><g>
+    <path fill="#A3D2FF" d="M12 1.55c1.24 0 2.18.77 2.47 1.86.08.31.22.44.52.49.73.13 1.16.59 1.16 1.28 0 .8-.55 1.32-1.39 1.32H9.24c-.84 0-1.39-.52-1.39-1.32 0-.69.43-1.15 1.16-1.28.3-.05.44-.18.52-.49C9.82 2.32 10.76 1.55 12 1.55Z"/>
+    <circle cx="12" cy="3.86" r=".92" fill="#fff"/>
+  </g></g>
+  <g class="part pencil" fill="#fff"><g>
+    <path d="M13.05 9.65l2.8 2.8-5.73 5.73c-.24.24-.5.38-.84.46l-2.05.42c-.54.11-.89-.24-.78-.78l.42-2.05c.08-.34.22-.6.46-.84Z"/>
+    <g class="part eraser"><g>
+      <path d="M13.8 8.9l.81-.81c.64-.64 1.43-.64 2.07 0l.73.73c.64.64.64 1.43 0 2.07l-.81.81Z"/>
+    </g></g>
+  </g></g>
+</svg>

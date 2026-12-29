@@ -929,5 +929,6 @@ const gallery = {
   "mi_insert_drive_file": [2, "insert_drive_file"],
   "mi_audio_file": [2, "audio_file"],
   "mi_video_file": [2, "video_file"],
-  "mi_request_page": [2, "request_page"]
+  "mi_request_page": [2, "request_page"],
+  "mi_note_alt": [2, "note_alt"]
 }
