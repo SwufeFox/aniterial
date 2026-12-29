@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_currency_yen" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_currency_yen_spring {
+      0%   { transform: scale(.92,.94) }
+      14%  { transform: translateY(1.5px) scale(1.1,.76) }
+      34%  { transform: scale(.91,1.05) }
+      49%  { transform: translateY(.5px) scale(1.06,.92) }
+      65%  { transform: scale(.97,1.03) }
+      82%  { transform: scale(1.01,.985) }
+      100% { transform: none }
+    }
+    @keyframes mi_currency_yen_upper {
+      0%, 12% { transform: translateX(-2.65px) scale(.82,1.05) }
+      38%     { transform: translateX(1.15px) scale(1.08,.94) }
+      53%     { transform: translateX(-.45px) scale(.95,1.03) }
+      67%     { transform: translateX(.18px) }
+      82%, 100% { transform: none }
+    }
+    @keyframes mi_currency_yen_lower {
+      0%, 28% { transform: translateX(2.65px) scale(.82,1.05) }
+      54%     { transform: translateX(-1.2px) scale(1.08,.94) }
+      70%     { transform: translateX(.45px) scale(.95,1.03) }
+      85%     { transform: translateX(-.18px) }
+      100%    { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_currency_yen .mi_currency_yen_body,
+      svg.mi_currency_yen:hover .mi_currency_yen_body_replay {
+        transform-origin: 12px 12px;
+        animation: mi_currency_yen_spring .8s ease-in-out;
+      }
+      svg.mi_currency_yen .mi_currency_yen_top,
+      svg.mi_currency_yen:hover .mi_currency_yen_top_replay {
+        transform-origin: 12px 12px;
+        animation: mi_currency_yen_upper .8s ease-in-out;
+      }
+      svg.mi_currency_yen .mi_currency_yen_bottom,
+      svg.mi_currency_yen:hover .mi_currency_yen_bottom_replay {
+        transform-origin: 12px 16.45px;
+        animation: mi_currency_yen_lower .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_currency_yen_body_replay">
+    <g class="mi_currency_yen_body" stroke="#FFC544" stroke-width="2.2">
+      <path d="M6 3.1 12 12 18 3.1M12 12V20.9" stroke="#FF982C" stroke-width="2.4"/>
+      <g class="mi_currency_yen_top_replay">
+        <g class="mi_currency_yen_top">
+          <path d="M6.65 12H17.35"/>
+        </g>
+      </g>
+      <g class="mi_currency_yen_bottom_replay">
+        <g class="mi_currency_yen_bottom">
+          <path d="M6.65 16.45H17.35"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
