@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_event_repeat" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_event_repeat_turn, .mi_event_repeat_turn > g { transform-origin: 17.6px 17.45px }
+    .mi_event_repeat_left, .mi_event_repeat_left > g { transform-origin: 7px 6px }
+    .mi_event_repeat_right, .mi_event_repeat_right > g { transform-origin: 17px 6px }
+
+    @keyframes mi_event_repeat_spin {
+      0%   { transform: rotate(0deg) scale(1) }
+      12%  { transform: rotate(13deg) scale(.96,.88); animation-timing-function: ease-in }
+      29%  { transform: rotate(-61deg) scale(.78); animation-timing-function: linear }
+      55%  { transform: rotate(-292deg) scale(.78); animation-timing-function: ease-out }
+      74%  { transform: rotate(-375deg) scale(1.06,1.04) }
+      87%  { transform: rotate(-356deg) scale(.976,1.01) }
+      100% { transform: rotate(-360deg) scale(1) }
+    }
+    @keyframes mi_event_repeat_lift {
+      0%, 36%, 100% { transform: scale(1) }
+      49% { transform: scale(1.08,.82) }
+      65% { transform: scale(.94,1.15) }
+      80% { transform: scale(1.035,.94) }
+      91% { transform: scale(.985,1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_event_repeat_turn, svg.mi_event_repeat:hover .mi_event_repeat_turn > g {
+        animation: mi_event_repeat_spin .8s ease-in-out
+      }
+      .mi_event_repeat_left, svg.mi_event_repeat:hover .mi_event_repeat_left > g {
+        animation: mi_event_repeat_lift .8s ease-in-out
+      }
+      .mi_event_repeat_right, svg.mi_event_repeat:hover .mi_event_repeat_right > g {
+        animation: mi_event_repeat_lift .69s ease-in-out .11s
+      }
+      svg.mi_event_repeat:hover .mi_event_repeat_turn,
+      svg.mi_event_repeat:hover .mi_event_repeat_left,
+      svg.mi_event_repeat:hover .mi_event_repeat_right { animation-duration: 0s }
+    }
+  </style>
+  <g fill="#C73C00">
+    <path fill="#fff" d="M3.4 8H19.7V10.6C14.25 9.4 9.32 14.1 10.38 19.7H6.6C4.65 19.7 3.4 18.5 3.4 16.5Z"/>
+    <path fill="#FF602D" d="M9.8 21H6.4A4.4 4.4 0 0 1 2 16.6V8.2A4.4 4.4 0 0 1 6.4 3.8H16.6A4.4 4.4 0 0 1 21 8.2V10.05A1.25 1.25 0 0 1 18.5 10.05C18.42 9.36 17.74 9 16.75 9H6.8A2.3 2.3 0 0 0 4.5 11.3V16.2A2.3 2.3 0 0 0 6.8 18.5H9.8A1.25 1.25 0 0 1 9.8 21Z"/>
+    <g class="mi_event_repeat_left">
+      <g>
+        <rect x="5.5" y="1.5" width="3" height="5.4" rx="1.5"/>
+        <rect x="6.4" y="3.65" width="1.2" height="2.3" rx=".6" fill="#fff"/>
+      </g>
+    </g>
+    <g class="mi_event_repeat_right">
+      <g>
+        <rect x="15.5" y="1.5" width="3" height="5.4" rx="1.5"/>
+        <rect x="16.4" y="3.65" width="1.2" height="2.3" rx=".6" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_event_repeat_turn" stroke="#C73C00" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M13.84 19.13A4.12 4.12 0 1 0 17.6 13.33C16.05 13.33 14.75 14.25 13.86 15.7"/>
+      <path d="M13.86 12.83V15.3Q13.86 15.7 14.26 15.7H16.77"/>
+    </g>
+  </g>
+</svg>
