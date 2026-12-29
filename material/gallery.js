@@ -535,5 +535,6 @@ const gallery = {
   "mi_settings_ethernet": [5, "settings_ethernet"],
   "mi_css": [5, "css"],
   "mi_javascript": [5, "javascript"],
-  "mi_html": [5, "html"]
+  "mi_html": [5, "html"],
+  "mi_php": [5, "php"]
 }
