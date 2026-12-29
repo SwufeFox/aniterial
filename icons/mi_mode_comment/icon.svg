@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mode_comment" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_mode_comment .bubble {
+      transform-origin: 12px 10.35px;
+    }
+    .mi_mode_comment .tail {
+      transform-origin: 17.6px 17.25px;
+    }
+    .mi_mode_comment .bubble.enter,
+    svg.mi_mode_comment:hover .bubble.replay {
+      animation: mi_mode_comment_pop .8s cubic-bezier(.32,0,.38,1);
+    }
+    .mi_mode_comment .tail.enter,
+    svg.mi_mode_comment:hover .tail.replay {
+      animation: mi_mode_comment_flick .8s cubic-bezier(.29,0,.33,1);
+    }
+    .mi_mode_comment rect {
+      animation: mi_mode_comment_round .8s ease-in-out;
+    }
+    svg.mi_mode_comment:hover rect {
+      animation-name: mi_mode_comment_round, mi_mode_comment_round_again;
+    }
+    @keyframes mi_mode_comment_pop {
+      0%   { transform: translateY(1.65px) scale(.16,.205) }
+      10%  { transform: translateY(2.1px) scale(.235,.16) }
+      33%  { transform: translateY(-.43px) scale(.92,1.11) }
+      48%  { transform: translateY(.32px) scale(1.08,.91) }
+      64%  { transform: translateY(-.13px) scale(.967,1.042) }
+      80%  { transform: translateY(.05px) scale(1.014,.986) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes mi_mode_comment_flick {
+      0%, 26% { transform: skewX(-18deg) scale(.1,.01) }
+      38%     { transform: skewX(-11deg) scale(.71,.43) }
+      52%     { transform: skewX(7deg) scale(1.01,1.22) }
+      69%     { transform: skewX(-4deg) scale(.96,.85) }
+      85%     { transform: skewX(1.5deg) scale(1,1.055) }
+      100%    { transform: skewX(0deg) scale(1) }
+    }
+    @keyframes mi_mode_comment_round {
+      0%, 12% { rx: 10.15px; ry: 7.45px }
+      42%, 100% { rx: 4.1px; ry: 4.1px }
+    }
+    @keyframes mi_mode_comment_round_again {
+      0%, 12% { rx: 10.15px; ry: 7.45px }
+      42%, 100% { rx: 4.1px; ry: 4.1px }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_mode_comment g, .mi_mode_comment rect { animation: none !important }
+    }
+  </style>
+  <g class="bubble enter">
+    <g class="bubble replay">
+      <rect x="1.85" y="3.45" width="20.3" height="14.9" rx="4.1" fill="#106CF4"/>
+      <g class="tail enter">
+        <g class="tail replay">
+          <path fill="#106CF4" d="M14 13.2H21.9C21.9 15 21.18 15.95 21.18 17.44C21.18 18.54 21.6 20.06 21.6 21.03C21.6 21.99 20.78 22.35 19.96 21.74L16.83 19.26C15.98 18.58 15.23 18.35 14 18.35Z"/>
+          <path fill="#48B5FF" d="M14 12.6H22C22 14.76 20.62 15.2 20.62 16.9C20.62 18.02 20.9 19.03 20.9 19.77C20.9 20.49 20.38 20.66 19.78 20.2L17.04 18.12C16.21 17.48 15.34 17.25 14 17.25Z"/>
+        </g>
+      </g>
+      <rect x="1.85" y="2.35" width="20.3" height="14.9" rx="4.1" fill="#48B5FF"/>
+    </g>
+  </g>
+</svg>
