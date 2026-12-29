@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_vibration" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_vibration .handset { --mi_vibration_motion: mi_vibration_buzz }
+    .mi_vibration .home { --mi_vibration_motion: mi_vibration_lag }
+    .mi_vibration .inner { --mi_vibration_motion: mi_vibration_wave }
+    .mi_vibration .outer { --mi_vibration_motion: mi_vibration_echo }
+    .mi_vibration .start, .mi_vibration .replay { transform-origin: 12px 12px }
+    .mi_vibration .home { transform-origin: 12px 16.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_vibration .start, svg.mi_vibration:hover .replay {
+        animation: var(--mi_vibration_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_vibration_buzz {
+      0%, 40%, 94%, 100% { transform: none }
+      6%, 48% { transform: scale(1.055,.94) }
+      12% { transform: translateX(-.48px) rotate(-5deg) scale(.97,1.04) }
+      19% { transform: translateX(.5px) rotate(5deg) scale(.98,1.02) }
+      26%, 62% { transform: translateX(-.4px) rotate(-4deg) }
+      33%, 83% { transform: translateX(.16px) rotate(1.8deg) }
+      55% { transform: translateX(.5px) rotate(5deg) scale(.97,1.045) }
+      69% { transform: translateX(.31px) rotate(3.3deg) scale(1.02,.98) }
+      76% { transform: translateX(-.19px) rotate(-2deg) }
+    }
+    @keyframes mi_vibration_lag {
+      0%, 6%, 43%, 49%, 96%, 100% { transform: none }
+      14%, 64% { transform: translateX(.47px) scale(.9,1.12) }
+      21%, 57% { transform: translateX(-.47px) scale(1.06,.93) }
+      29%, 79% { transform: translateX(.24px) }
+      35%, 71%, 86% { transform: translateX(-.19px) }
+    }
+    @keyframes mi_vibration_wave {
+      0%, 44%, 90%, 100% { transform: none }
+      7%, 50% { transform: scale(.99,.79) }
+      19%, 62% { transform: scale(1.055,1.34) }
+      30%, 73% { transform: scale(1.01,.89) }
+      37%, 81% { transform: scale(1.02,1.06) }
+    }
+    @keyframes mi_vibration_echo {
+      0%, 10%, 52%, 100% { transform: none }
+      16%, 59% { transform: scaleY(.72) }
+      28%, 71% { transform: scale(1.038,1.54) }
+      39%, 82% { transform: scale(1.01,.85) }
+      46%, 90% { transform: scale(1.016,1.08) }
+    }
+  </style>
+  <g class="handset start">
+    <g class="replay">
+      <rect x="6.9" y="3.35" width="10.2" height="17.3" rx="3.2"/>
+      <path fill="#FFF" d="M10.35 5.15v.25a1.05 1.05 0 0 0 1.05 1.05h1.2a1.05 1.05 0 0 0 1.05-1.05v-.25c1.04 0 1.75.8 1.75 1.88v9.94c0 1.04-.84 1.88-1.88 1.88h-3.04a1.88 1.88 0 0 1-1.88-1.88V7.03c0-1.08.71-1.88 1.75-1.88Z"/>
+      <g class="home start">
+        <g class="home replay">
+          <rect x="10.15" y="16.05" width="3.7" height="1.5" rx=".75"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="inner start">
+    <g class="replay">
+      <rect x="4" y="7.6" width="1.8" height="8.8" rx=".9"/>
+      <rect x="18.2" y="7.6" width="1.8" height="8.8" rx=".9"/>
+    </g>
+  </g>
+  <g class="outer start" fill="#BDA7FF">
+    <g class="replay">
+      <rect x="1.5" y="9.5" width="1.55" height="5" rx=".775"/>
+      <rect x="20.95" y="9.5" width="1.55" height="5" rx=".775"/>
+    </g>
+  </g>
+</svg>
