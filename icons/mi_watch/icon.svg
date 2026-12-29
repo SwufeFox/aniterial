@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_watch" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_watch .band {
+        --move: mi_watch_clasp;
+        transform-origin: 12px 7.5px;
+      }
+      svg.mi_watch .lower { --lag: 64ms }
+      svg.mi_watch .case {
+        --move: mi_watch_spring;
+        transform-origin: 12px 12px;
+      }
+      svg.mi_watch .hand {
+        --move: mi_watch_sweep;
+        transform-origin: 12px 12px;
+      }
+      svg.mi_watch .play, svg.mi_watch:hover .replay {
+        animation: var(--move) calc(800ms - var(--lag, 0ms)) cubic-bezier(.34,0,.3,1) var(--lag, 0ms);
+      }
+    }
+    @keyframes mi_watch_clasp {
+      0%, 100% { transform: none }
+      11% { transform: rotate(-3deg) scale(.95,1.07) }
+      27% { transform: translateY(.3px) rotate(2deg) scale(1.12,.72) }
+      46% { transform: rotate(-1deg) scale(.96,1.085) }
+      63% { transform: scale(1.035,.947) }
+      81% { transform: scale(.993,1.015) }
+    }
+    @keyframes mi_watch_spring {
+      0%, 10%, 100% { transform: none }
+      24% { transform: translateY(.22px) scale(.98,1.025) }
+      35% { transform: translateY(-.12px) scale(1.09,.9) }
+      49% { transform: scale(.955,1.065) }
+      64% { transform: scale(1.03,.973) }
+      79% { transform: scale(.99,1.013) }
+    }
+    @keyframes mi_watch_sweep {
+      0%, 25% { visibility: hidden; opacity: 0; transform: rotate(-48deg) scale(.15) }
+      39% { visibility: visible; opacity: 1; transform: rotate(-32deg) scale(1.08);
+            animation-timing-function: cubic-bezier(.36,.02,.24,1) }
+      78% { visibility: visible; opacity: 1; transform: rotate(335deg) scale(1) }
+      85% { visibility: visible; opacity: 1; transform: rotate(326deg) scale(1.05) }
+      96%, 100% { visibility: hidden; opacity: 0; transform: rotate(330deg) scale(.1) }
+    }
+  </style>
+  <g fill="#D34B10">
+    <g class="band play">
+      <g class="band replay">
+        <path d="M7.58 7.6l.75-4.68A1.68 1.68 0 0 1 9.99 1.5h4.02a1.68 1.68 0 0 1 1.66 1.42l.75 4.68Q16.65 9 15.2 9H8.8Q7.35 9 7.58 7.6Z"/>
+      </g>
+    </g>
+    <g class="lower" transform="rotate(180 12 12)">
+      <g class="band play">
+        <g class="band replay">
+          <path d="M7.58 7.6l.75-4.68A1.68 1.68 0 0 1 9.99 1.5h4.02a1.68 1.68 0 0 1 1.66 1.42l.75 4.68Q16.65 9 15.2 9H8.8Q7.35 9 7.58 7.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="case play" fill="#FF602D">
+    <g class="case replay">
+      <circle cx="12" cy="12" r="7.25"/>
+      <circle cx="12" cy="12" r="5.35" fill="#fff"/>
+      <g visibility="hidden">
+        <g class="hand play">
+          <g class="hand replay">
+            <path d="M12 12V8.8" fill="none" stroke="#FF602D" stroke-width="1.15" stroke-linecap="round"/>
+            <circle cx="12" cy="12" r="1.02"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
