@@ -1217,5 +1217,6 @@ const gallery = {
   "mi_motion_photos_off": [4, "motion_photos_off"],
   "mi_motion_photos_on": [4, "motion_photos_on"],
   "mi_motion_photos_pause": [4, "motion_photos_pause"],
-  "mi_motion_photos_paused": [4, "motion_photos_paused"]
+  "mi_motion_photos_paused": [4, "motion_photos_paused"],
+  "mi_shutter_speed": [4, "shutter_speed"]
 }

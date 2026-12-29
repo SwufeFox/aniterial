@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_shutter_speed" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_shutter_speed_body { --mi_shutter_speed_move:mi_shutter_speed_bounce; --mi_shutter_speed_pivot:12px 13.5px }
+    .mi_shutter_speed_cap { --mi_shutter_speed_move:mi_shutter_speed_pop; --mi_shutter_speed_pivot:12px 2.45px }
+    .mi_shutter_speed_push { --mi_shutter_speed_move:mi_shutter_speed_press; --mi_shutter_speed_pivot:12px 4.5px }
+    .mi_shutter_speed_iris { --mi_shutter_speed_move:mi_shutter_speed_twist; --mi_shutter_speed_pivot:12px 13.5px }
+    .mi_shutter_speed_blades { --mi_shutter_speed_move:mi_shutter_speed_snap; --mi_shutter_speed_pivot:17.65px 12.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_shutter_speed .mi_shutter_speed_load, svg.mi_shutter_speed:hover .mi_shutter_speed_replay {
+        transform-origin:var(--mi_shutter_speed_pivot);
+        animation:var(--mi_shutter_speed_move) .8s cubic-bezier(.38,0,.22,1);
+      }
+      svg.mi_shutter_speed:hover .mi_shutter_speed_load { animation-duration:0s }
+    }
+    @keyframes mi_shutter_speed_press {
+      0%,8%,100% { transform:none }
+      23%,36% { transform:translateY(1.06px) scale(1.14,.72) }
+      55% { transform:translateY(-.24px) scale(.94,1.08) }
+      69% { transform:translateY(.11px) scale(1.03,.96) }
+      82% { transform:none }
+    }
+    @keyframes mi_shutter_speed_bounce {
+      0%,15%,100% { transform:none }
+      30% { transform:translateY(.32px) scale(1.055,.935) }
+      51% { transform:translateY(-.1px) scale(.972,1.026) }
+      68% { transform:scale(1.016,.982) }
+      84% { transform:scale(.995,1.006) }
+    }
+    @keyframes mi_shutter_speed_pop {
+      0%,20%,100% { transform:none }
+      38% { transform:translateY(.62px) scale(1.09,.8) }
+      57% { transform:translateY(-.17px) scale(.96,1.06) }
+      75% { transform:translateY(.12px) scale(1.02,.96) }
+    }
+    @keyframes mi_shutter_speed_twist {
+      0%,100% { transform:none }
+      17% { transform:rotate(-6deg) scale(1.02) }
+      36%,42% { transform:rotate(32deg) scale(.88) }
+      66% { transform:rotate(-9deg) scale(1.045) }
+      83% { transform:rotate(3deg) scale(.99) }
+    }
+    @keyframes mi_shutter_speed_snap {
+      0%,17%,100% { transform:none }
+      36%,42% { transform:rotate(-8.8deg) scale(1.98,.98) }
+      65% { transform:rotate(3deg) scale(.91,1) }
+      82% { transform:rotate(-1deg) scale(1.04,1) }
+    }
+  </style>
+  <defs>
+    <path id="mi_shutter_speed_leaf" d="M14.55 12.5h3.12c.27 0 .49.2.51.47a6.2 6.2 0 0 1-1.15 4.16c-.21.29-.65.27-.83-.04l-2.09-3.83a.51.51 0 0 1 .44-.76Z"/>
+  </defs>
+  <g class="mi_shutter_speed_body mi_shutter_speed_load">
+    <g class="mi_shutter_speed_replay">
+      <g class="mi_shutter_speed_cap mi_shutter_speed_load">
+        <g class="mi_shutter_speed_replay">
+          <rect x="8.95" y="1.4" width="6.1" height="2.1" rx="1.05"/>
+        </g>
+      </g>
+      <g transform="rotate(45 12 13.5)">
+        <g class="mi_shutter_speed_push mi_shutter_speed_load">
+          <g class="mi_shutter_speed_replay">
+            <path d="M11.22 5.32V3.94a1.2 1.2 0 1 1 1.56 0v1.38Z"/>
+          </g>
+        </g>
+      </g>
+      <circle cx="12" cy="13.5" r="8.1" fill="none" stroke="#977AFF" stroke-width="1.9"/>
+      <g class="mi_shutter_speed_iris mi_shutter_speed_load" fill="#6938F5">
+        <g class="mi_shutter_speed_replay">
+          <g class="mi_shutter_speed_blades">
+            <g class="mi_shutter_speed_load"><g class="mi_shutter_speed_replay"><use xlink:href="#mi_shutter_speed_leaf"/></g></g>
+            <g transform="rotate(60 12 13.5)"><g class="mi_shutter_speed_load"><g class="mi_shutter_speed_replay"><use xlink:href="#mi_shutter_speed_leaf"/></g></g></g>
+            <g transform="rotate(120 12 13.5)"><g class="mi_shutter_speed_load"><g class="mi_shutter_speed_replay"><use xlink:href="#mi_shutter_speed_leaf"/></g></g></g>
+            <g transform="rotate(180 12 13.5)"><g class="mi_shutter_speed_load"><g class="mi_shutter_speed_replay"><use xlink:href="#mi_shutter_speed_leaf"/></g></g></g>
+            <g transform="rotate(240 12 13.5)"><g class="mi_shutter_speed_load"><g class="mi_shutter_speed_replay"><use xlink:href="#mi_shutter_speed_leaf"/></g></g></g>
+            <g transform="rotate(300 12 13.5)"><g class="mi_shutter_speed_load"><g class="mi_shutter_speed_replay"><use xlink:href="#mi_shutter_speed_leaf"/></g></g></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
