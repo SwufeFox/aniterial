@@ -934,5 +934,6 @@ const gallery = {
   "mi_pages": [2, "pages"],
   "mi_pageview": [2, "pageview"],
   "mi_find_in_page": [2, "find_in_page"],
-  "mi_topic": [2, "topic"]
+  "mi_topic": [2, "topic"],
+  "mi_newspaper": [2, "newspaper"]
 }
