@@ -1442,5 +1442,6 @@ const gallery = {
   "mi_railway_alert": [7, "railway_alert"],
   "mi_subway": [7, "subway"],
   "mi_train": [7, "train"],
-  "mi_tram": [7, "tram"]
+  "mi_tram": [7, "tram"],
+  "mi_two_wheeler": [7, "two_wheeler"]
 }
