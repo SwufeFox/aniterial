@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_panorama_photosphere_select" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_panorama_photosphere_select_wrap {
+      0%   { transform: translate(-3.8px,.65px) scale(.22,.36) }
+      32%  { transform: translate(.38px,-.38px) scale(.89,.62) }
+      48%  { transform: translateY(.3px) scale(1.018,.86) }
+      65%  { transform: translateY(-.16px) scale(.965,1.095) }
+      82%  { transform: translateY(.08px) scale(1.008,.96) }
+      100% { transform: none }
+    }
+    @keyframes mi_panorama_photosphere_select_bob {
+      0%   { transform: translateY(.6px) scale(.95,.89) }
+      21%  { transform: translateY(-.33px) scale(.87,1.027) }
+      52%  { transform: translateY(.53px) scale(1.045,.925) }
+      70%  { transform: translateY(-.24px) scale(.985,1.026) }
+      87%  { transform: translateY(.12px) scale(1.01,.985) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_panorama_photosphere_select g { transform-origin: 12px 12px }
+      .mi_panorama_photosphere_select_globe,
+      svg.mi_panorama_photosphere_select:hover .mi_panorama_photosphere_select_globe > g {
+        animation: mi_panorama_photosphere_select_bob .8s ease-in-out;
+      }
+      .mi_panorama_photosphere_select_belt,
+      svg.mi_panorama_photosphere_select:hover .mi_panorama_photosphere_select_belt > g {
+        animation: mi_panorama_photosphere_select_wrap .8s cubic-bezier(.28,0,.24,1);
+      }
+    }
+  </style>
+  <g class="mi_panorama_photosphere_select_globe">
+    <g>
+      <circle cx="12" cy="12" r="8.95" fill="none" stroke="#08A875" stroke-width="2.2"/>
+    </g>
+  </g>
+  <g class="mi_panorama_photosphere_select_belt">
+    <g>
+      <path fill="#22CA91" d="M12 6.2C8.3 6.2 4.86 6.83 2.28 8.05C1.48 8.43 1 9.18 1 10.05V13.95C1 14.82 1.48 15.57 2.28 15.95C4.86 17.17 8.3 17.8 12 17.8S19.14 17.17 21.72 15.95C22.52 15.57 23 14.82 23 13.95V10.05C23 9.18 22.52 8.43 21.72 8.05C19.14 6.83 15.7 6.2 12 6.2Z"/>
+    </g>
+  </g>
+</svg>
