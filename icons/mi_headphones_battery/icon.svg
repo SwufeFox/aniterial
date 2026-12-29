@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_headphones_battery" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_headphones_battery .band { --move: mi_headphones_battery_band; transform-origin: 8.2px 13.3px }
+    .mi_headphones_battery .pad { --move: mi_headphones_battery_pad; transform-origin: 4.2px 15.6px }
+    .mi_headphones_battery .cell { --move: mi_headphones_battery_cell; transform-origin: 19.5px 19.55px }
+    .mi_headphones_battery .level { --move: mi_headphones_battery_level }
+    .mi_headphones_battery .play, svg.mi_headphones_battery:hover .replay {
+      animation: var(--move) .8s cubic-bezier(.35,0,.23,1)
+    }
+    @keyframes mi_headphones_battery_level {
+      0%,7% { transform: translateY(11.8px) }
+      32% { transform: translateY(5.7px) }
+      42% { transform: translateY(6.45px) }
+      65%,100% { transform: translateY(0) }
+    }
+    @keyframes mi_headphones_battery_cell {
+      0%,47%,100% { transform: none }
+      57% { transform: scale(1.07,.93) }
+      69% { transform: translateY(-.55px) scale(.94,1.07) }
+      81% { transform: scale(1.05,.96) }
+      91% { transform: scale(.99,1.015) }
+    }
+    @keyframes mi_headphones_battery_pad {
+      0%,12%,100% { transform: none }
+      32%,67% { transform: translate(.4px,-.55px) rotate(-6deg) scale(1.12,.89) }
+      45%,79% { transform: translate(-.23px,.22px) rotate(4deg) scale(.93,1.09) }
+      53%,90% { transform: translate(.11px,-.12px) scale(1.03,.97) }
+    }
+    @keyframes mi_headphones_battery_band {
+      0%,17%,100% { transform: none }
+      36%,71% { transform: scale(.96,.89) }
+      49%,83% { transform: scale(1.03,1.07) }
+      58%,93% { transform: scale(.99,.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_headphones_battery .play, svg.mi_headphones_battery:hover .replay { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_headphones_battery_body">
+      <rect x="16.5" y="5.7" width="6" height="13.85" rx="1.55"/>
+    </clipPath>
+  </defs>
+  <g class="band play">
+    <g class="band replay">
+      <path d="M1.93 14.25C1.72 13.23 1.67 12.34 1.67 11.43C1.67 7.26 4.32 4.35 8.2 4.35S14.73 7.26 14.73 11.43C14.73 12.34 14.68 13.23 14.47 14.25L12.34 13.72C12.47 12.88 12.53 12.08 12.53 11.43C12.53 8.54 10.83 6.62 8.2 6.62S3.87 8.54 3.87 11.43C3.87 12.08 3.93 12.88 4.06 13.72Z"/>
+    </g>
+  </g>
+  <g class="pad play">
+    <g class="pad replay">
+      <path fill="#CF0050" d="M2.08 14.47C1.98 12.19 4.25 11.17 4.85 13.03L4.93 14.45Z"/>
+      <path d="M1.5 15.62C1.5 13.94 2.84 12.7 4.41 12.7C5.71 12.7 6.18 13.64 6.57 15C6.81 15.86 6.98 16.67 6.98 17.28C6.98 18.79 5.96 19.6 4.46 19.6C2.44 19.6 1.5 17.76 1.5 15.62Z"/>
+    </g>
+  </g>
+  <g transform="translate(16.4 0) scale(-1 1)">
+    <g class="pad play">
+      <g class="pad replay">
+        <path fill="#CF0050" d="M2.08 14.47C1.98 12.19 4.25 11.17 4.85 13.03L4.93 14.45Z"/>
+        <path d="M1.5 15.62C1.5 13.94 2.84 12.7 4.41 12.7C5.71 12.7 6.18 13.64 6.57 15C6.81 15.86 6.98 16.67 6.98 17.28C6.98 18.79 5.96 19.6 4.46 19.6C2.44 19.6 1.5 17.76 1.5 15.62Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="cell play" fill="#CF0050">
+    <g class="cell replay">
+      <path d="M18.23 5.85V5.18Q18.23 4.38 19.03 4.38H19.97Q20.77 4.38 20.77 5.18V5.85Z"/>
+      <g clip-path="url(#mi_headphones_battery_body)">
+        <rect x="16" y="5" width="7" height="15" opacity=".28"/>
+        <g class="level play">
+          <g class="level replay">
+            <path d="M16 5Q19.5 4.52 23 5V20H16Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
