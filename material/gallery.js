@@ -1066,5 +1066,6 @@ const gallery = {
   "mi_insert_emoticon": [2, "insert_emoticon"],
   "mi_align_horizontal_center": [2, "align_horizontal_center"],
   "mi_align_horizontal_left": [2, "align_horizontal_left"],
-  "mi_align_horizontal_right": [2, "align_horizontal_right"]
+  "mi_align_horizontal_right": [2, "align_horizontal_right"],
+  "mi_align_vertical_bottom": [2, "align_vertical_bottom"]
 }
