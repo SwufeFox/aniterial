@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_tonality" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_tonality_frame,.mi_tonality_spine {
+      transform-origin:12px 12px;
+      animation:mi_tonality_press .8s ease-in-out both;
+    }
+    .mi_tonality_spine { animation-name:mi_tonality_split }
+    .mi_tonality_bars rect {
+      transform-origin:12px var(--mi_tonality_y);
+      animation:mi_tonality_tone .48s ease-in-out var(--mi_tonality_delay) both;
+    }
+    svg.mi_tonality:hover .mi_tonality_frame { animation-name:mi_tonality_press_again }
+    svg.mi_tonality:hover .mi_tonality_spine { animation-name:mi_tonality_split_again }
+    svg.mi_tonality:hover .mi_tonality_bars rect { animation-name:mi_tonality_tone_again }
+    @keyframes mi_tonality_press {
+      0% { transform:scale(.91,.92) }
+      14% { transform:scale(1.025,.86) }
+      32% { transform:scale(.972,1.055) }
+      53% { transform:scale(1.035,.987) }
+      74% { transform:scale(.992,1.009) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_tonality_press_again {
+      0% { transform:scale(.91,.92) }
+      14% { transform:scale(1.025,.86) }
+      32% { transform:scale(.972,1.055) }
+      53% { transform:scale(1.035,.987) }
+      74% { transform:scale(.992,1.009) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_tonality_split {
+      0% { transform:scale(1.28,.15) }
+      23% { transform:scale(.92,1.07) }
+      38% { transform:scale(1.06,.975) }
+      60%,100% { transform:scale(1) }
+    }
+    @keyframes mi_tonality_split_again {
+      0% { transform:scale(1.28,.15) }
+      23% { transform:scale(.92,1.07) }
+      38% { transform:scale(1.06,.975) }
+      60%,100% { transform:scale(1) }
+    }
+    @keyframes mi_tonality_tone {
+      0% { transform:scale(.08,.55) }
+      42% { transform:scale(1.04,.8) }
+      61% { transform:scale(.96,1.18) }
+      80% { transform:scale(1,.94) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_tonality_tone_again {
+      0% { transform:scale(.08,.55) }
+      42% { transform:scale(1.04,.8) }
+      61% { transform:scale(.96,1.18) }
+      80% { transform:scale(1,.94) }
+      100% { transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_tonality_frame,.mi_tonality_spine,.mi_tonality_bars rect { animation:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_tonality_inside">
+      <circle cx="12" cy="12" r="8.8"/>
+    </clipPath>
+  </defs>
+  <circle cx="12" cy="12" r="10.25" fill="none" pointer-events="all"/>
+  <g class="mi_tonality_frame">
+    <g class="mi_tonality_bars" fill="#08A875" clip-path="url(#mi_tonality_inside)">
+      <rect x="12" y="5.1" width="7.2" height="1.8" rx=".8" style="--mi_tonality_y:6px;--mi_tonality_delay:80ms"/>
+      <rect x="12" y="8.1" width="8.7" height="1.8" rx=".8" style="--mi_tonality_y:9px;--mi_tonality_delay:140ms"/>
+      <rect x="12" y="11.1" width="9" height="1.8" rx=".8" style="--mi_tonality_y:12px;--mi_tonality_delay:200ms"/>
+      <rect x="12" y="14.1" width="8.7" height="1.8" rx=".8" style="--mi_tonality_y:15px;--mi_tonality_delay:260ms"/>
+      <rect x="12" y="17.1" width="7.2" height="1.8" rx=".8" style="--mi_tonality_y:18px;--mi_tonality_delay:320ms"/>
+    </g>
+    <rect class="mi_tonality_spine" fill="#22CA91" x="11" y="3" width="2" height="18" rx="1"/>
+    <circle cx="12" cy="12" r="9.2" stroke="#22CA91" stroke-width="2.1" fill="none"/>
+  </g>
+</svg>
