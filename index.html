@@ -73,34 +73,42 @@ h1{font-size:23px;font-weight:550;display:flex;align-items:center;gap:12px}
 #empty{text-align:center;margin:12vh 0;color:var(--muted)}
 #empty button{margin:14px auto}
 dialog{color:var(--ink);background:var(--bg);border:0;border-radius:28px;padding:24px;width:min(400px,96vw);margin:auto 18px auto auto}
-dialog::backdrop,#veil{background:#10182947}
-dialog .row{margin:0 0 18px;gap:4px}
-dialog h2{flex:1;min-width:0;overflow-wrap:anywhere;font-size:21px}
+dialog::backdrop{background:#10182947}
+body:has(dialog[open]){overflow:hidden}
+#detail .row{margin:0 0 18px;gap:4px}
+#detail h2{flex:1;min-width:0;overflow-wrap:anywhere;font-size:21px}
 #stage{width:100%;height:264px;background:var(--panel);border-radius:20px}
 #stage img{width:144px;height:144px}
 #repeat{margin:12px auto 20px}
 .download{display:flex;gap:10px}
 .download a{flex:1;padding:14px 5px;background:var(--selected);color:var(--on)}
 .download a:first-child{background:var(--blue);color:var(--bg)}
-#options,#veil,#mobileSort{display:none}
+#options,#dismissFilters{display:none}
 #save[aria-pressed=true] svg,#favorites.active svg{fill:currentColor}
 @media(max-width:960px){
-header{padding:0 18px;gap:14px;height:80px}.brand{width:auto;font-size:22px}aside{top:80px;z-index:6;display:none}.open aside{display:block}.open #veil{display:block;position:fixed;inset:0;z-index:5}main{margin:0;padding:8px 20px 48px}#options{display:flex}.search{height:52px}.tools{gap:0}kbd{display:none}
+header{padding:0 18px;gap:14px;height:80px}.brand{width:auto;font-size:22px}main{margin:0;padding:8px 20px 48px}.search{height:52px}.tools{gap:0}kbd{display:none}
+aside{display:none}
+#options,#dismissFilters{display:flex}
+#drawer{inset:80px auto 14px 14px;margin:0;padding:0;width:var(--side);max-width:88vw;height:auto;max-height:none;border-radius:24px;background:var(--panel);overscroll-behavior:contain}
+#drawer aside{display:block;position:static;width:auto;overflow:visible}
+#drawer .row{gap:2px;margin-inline:4px}
+#drawer #reset{margin-left:auto}
 }
 @media(max-width:680px){
-header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex-basis:100%;height:46px;padding:0 14px}.brand svg{width:30px;height:30px}.sort{padding-left:8px}.sort span{display:none}.sort select{font-size:12px}aside{top:12px;max-width:88vw}h1{font-size:18px;gap:6px}#count{font-size:12px}#play{padding:8px 12px;font-size:13px}main{padding:5px 12px 48px}.bar{padding:0 5px;margin-bottom:4px}#grid{grid-template-columns:repeat(auto-fill,minmax(max(90px,calc(var(--size) + 26px)),1fr));gap:4px}.tile{min-height:calc(var(--size) + 68px);gap:14px}.tile span{font-size:12px}dialog{margin:auto auto 8px}
+#drawer{top:12px}
+header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex-basis:100%;height:46px;padding:0 14px}.brand svg{width:30px;height:30px}.sort{padding-left:8px}.sort span{display:none}.sort select{font-size:12px}h1{font-size:18px;gap:6px}#count{font-size:12px}#play{padding:8px 12px;font-size:13px}main{padding:5px 12px 48px}.bar{padding:0 5px;margin-bottom:4px}#grid{grid-template-columns:repeat(auto-fill,minmax(max(90px,calc(var(--size) + 26px)),1fr));gap:4px}.tile{min-height:calc(var(--size) + 68px);gap:14px}.tile span{font-size:12px}dialog{margin:auto auto 8px}
 }
 </style>
 <header>
-<button id="options" class="round" aria-label="筛选和显示设置" data-i="tune"></button>
+<button id="options" class="round" aria-label="筛选和显示设置" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" data-i="tune"></button>
 <button class="brand" id="home" aria-label="Aniterial 首页"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="7" fill="#4285ff"/><path d="M19 10a7 7 0 1 1 14 0v7H19Z" fill="#ff6758"/><path d="M3 26a7 7 0 0 1 7-7h7v14h-7a7 7 0 0 1-7-7" fill="#ffbc12"/><rect x="19" y="19" width="14" height="14" rx="4" fill="#06bd8c"/></svg>Aniterial</button>
 <div class="search"><span data-i="search"></span><input id="q" type="search" placeholder="搜索图标" aria-label="搜索图标" autocomplete="off"><kbd>/</kbd>
 <label class="sort"><span>排序</span><select id="sort" aria-label="排序"><option value="az">名称 A–Z</option><option value="za">名称 Z–A</option><option value="category">按分类</option><option value="recent">最近添加</option></select></label></div>
 <div class="tools"><button id="favorites" class="round" data-i="heart" title="我的收藏" aria-label="我的收藏"></button><button id="theme" class="round" title="切换主题" aria-label="切换主题"></button></div>
 </header>
-<div id="veil"></div>
+<dialog id="drawer" aria-labelledby="settingsTitle"></dialog>
 <aside>
-<div class="row"><h2 data-i="tune">显示设置</h2><button class="blue" id="reset" data-i="reset">重置</button></div>
+<div class="row"><h2 id="settingsTitle" data-i="tune">显示设置</h2><button class="blue" id="reset" data-i="reset">重置</button><button id="dismissFilters" class="round" data-i="close" aria-label="关闭筛选和显示设置"></button></div>
 <div class="range"><label for="size">图标尺寸 <output id="value">48 px</output></label><input type="range" min="24" max="96" step="4" value="48" id="size"><div class="ends"><span>24 px</span><span>96 px</span></div></div>
 <label class="toggle">悬停播放<input type="checkbox" id="motion" checked></label>
 <label class="toggle">显示名称<input type="checkbox" id="labels" checked></label>
@@ -755,7 +763,7 @@ el('save').onclick=()=>{
  if(tile)tile.classList.toggle('saved',saved.has(current))
 }
 detail.onclose=()=>{if(!detail.open)updateLink();if(onlySaved&&!saved.has(current))render()}
-function choose(i){group=i;onlySaved=false;document.body.classList.remove('open');render()}
+function choose(i){group=i;onlySaved=false;drawer.close();render()}
 groups.forEach(([name,k],i)=>{
  const b=document.createElement('button')
  b.innerHTML=icon(k)+name+'<small></small>'
@@ -787,8 +795,37 @@ el('play').onclick=()=>{
  },{rootMargin:'-'+document.querySelector('header').offsetHeight+'px 0px 0px'})
  images.forEach((img,i)=>{targets.set(img,shown[i]);allPlayback.observe(img)})
 }
-el('options').onclick=()=>document.body.classList.add('open')
-el('veil').onclick=()=>document.body.classList.remove('open')
+const drawer=el('drawer'), options=el('options'), sidebar=$('aside')
+const compact=matchMedia('(max-width:960px)')
+// Move the same controls so current filters and keyboard handlers survive a resize.
+function placeFilters(){
+ const active=document.activeElement
+ drawer.close()
+ if(compact.matches){
+  drawer.append(sidebar)
+  if(sidebar.contains(active))options.focus()
+ }else{
+  drawer.after(sidebar)
+  if(sidebar.contains(active)){
+   const next=active===el('dismissFilters')?el('size'):active
+   next.focus()
+  }
+ }
+}
+compact.addEventListener('change',placeFilters)
+placeFilters()
+options.onclick=()=>{
+ drawer.showModal()
+ options.setAttribute('aria-expanded','true')
+ el('dismissFilters').focus()
+}
+drawer.onclose=()=>options.setAttribute('aria-expanded',String(drawer.open))
+el('dismissFilters').onclick=()=>drawer.close()
+drawer.onclick=e=>{
+ if(e.target!==drawer)return
+ const r=drawer.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)drawer.close()
+}
 let typing
 q.oninput=()=>{
  render()
@@ -798,8 +835,7 @@ q.oninput=()=>{
 sort.onchange=()=>{updateLink();render()}
 batch.onchange=()=>{updateLink();choose(0)}
 document.onkeydown=e=>{
- if(e.key==='Escape')document.body.classList.remove('open')
- if(e.key==='/'&&document.activeElement!==q&&!detail.open){e.preventDefault();q.focus()}
+ if(e.key==='/'&&document.activeElement!==q&&!detail.open&&!drawer.open){e.preventDefault();q.focus()}
 }
 function respectMotionPreference(){
  stopPlaybackQueue()
