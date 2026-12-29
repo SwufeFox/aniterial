@@ -1152,5 +1152,6 @@ const gallery = {
   "mi_replay_circle_filled": [4, "replay_circle_filled"],
   "mi_album": [4, "album"],
   "mi_music_video": [4, "music_video"],
-  "mi_radio": [4, "radio"]
+  "mi_radio": [4, "radio"],
+  "mi_surround_sound": [4, "surround_sound"]
 }
