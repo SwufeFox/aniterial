@@ -1514,5 +1514,6 @@ const gallery = {
   "mi_shop_2": [7, "shop_2"],
   "mi_shop_two": [7, "shop_two"],
   "mi_shopify": [7, "shopify"],
-  "mi_woo_commerce": [7, "woo_commerce"]
+  "mi_woo_commerce": [7, "woo_commerce"],
+  "mi_card_giftcard": [7, "card_giftcard", "wallet_giftcard"]
 }
