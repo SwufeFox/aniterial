@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_u_turn_right">
+  <style>
+    @keyframes mi_u_turn_right_route {
+      0% { stroke-dashoffset: 34.5 }
+      18% { stroke-dashoffset: 25 }
+      46% { stroke-dashoffset: 9.6; transform: scaleY(1) }
+      62% { stroke-dashoffset: 0; transform: scaleY(1.13) }
+      75% { transform: scaleY(.92) }
+      88% { transform: scaleY(1.035) }
+      100% { stroke-dashoffset: 0; transform: scaleY(1) }
+    }
+    @keyframes mi_u_turn_right_turn {
+      0% { transform: translate(-9.8px,2.1px) rotate(-180deg) scale(.6,.76) }
+      18% { transform: translate(-9.8px,-7.4px) rotate(-180deg) scale(.78,.92) }
+      25% { transform: translate(-8.36px,-10.86px) rotate(-135deg) scale(.66,.84) }
+      32% { transform: translate(-4.9px,-12.05px) rotate(-90deg) scale(.52,.8) }
+      39% { transform: translate(-1.44px,-10.51px) rotate(-45deg) scale(.55,.68) }
+      46% { transform: translate(0,-7.4px) rotate(0deg) scale(.78,.92) }
+      59% { transform: translateY(1.35px) scale(.87,1.16) }
+      64% { transform: translateY(1.8px) scale(1.14,.8) }
+      76% { transform: translateY(-.72px) scale(.94,1.09) }
+      89% { transform: translateY(.24px) scale(1.035,.96) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    svg.mi_u_turn_right .route { --motion: mi_u_turn_right_route; transform-origin: 15.2px 8.45px }
+    svg.mi_u_turn_right .tip { --motion: mi_u_turn_right_turn; transform-origin: 15.2px 15.85px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_u_turn_right .play, svg.mi_u_turn_right:hover .replay {
+        animation: var(--motion) .8s linear;
+      }
+      svg.mi_u_turn_right:hover .play { animation-duration: 0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="route replay" stroke="#22CA91" stroke-dasharray="36 36">
+      <g class="route play">
+        <path d="M5.4 20.45V8.45A4.9 4.9 0 0 1 15.2 8.45V14.9"/>
+      </g>
+    </g>
+    <g class="tip replay" stroke="#08B67F">
+      <g class="tip play">
+        <path d="M11.8 12.45 15.2 15.85 18.6 12.45"/>
+      </g>
+    </g>
+  </g>
+</svg>
