@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_no_sim" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    svg.mi_signal_cellular_no_sim > .upper {
+      --motion: mi_signal_cellular_no_sim_upper;
+      --pivot: 14px 8px;
+    }
+    svg.mi_signal_cellular_no_sim > .lower {
+      --motion: mi_signal_cellular_no_sim_lower;
+      --pivot: 10px 16px;
+    }
+    svg.mi_signal_cellular_no_sim > .slash {
+      --motion: mi_signal_cellular_no_sim_draw;
+      --pivot: 12px 12px;
+    }
+    svg.mi_signal_cellular_no_sim > g,
+    svg.mi_signal_cellular_no_sim:hover > g > path {
+      transform-origin: var(--pivot);
+      animation: var(--motion) .8s cubic-bezier(.32,0,.22,1);
+    }
+    @keyframes mi_signal_cellular_no_sim_upper {
+      0%, 12% { transform: translate(-.55px,.55px) scale(.97,1.035) }
+      37% { transform: translate(1.2px,-1.3px) rotate(2deg) scale(1.07,.91) }
+      57% { transform: translate(-.19px,.17px) scale(.97,1.035) }
+      76% { transform: translate(.14px,-.14px) scale(1.013,.986) }
+      100% { transform: none }
+    }
+    @keyframes mi_signal_cellular_no_sim_lower {
+      0%, 21% { transform: translate(.55px,-.55px) scale(.97,1.035) }
+      46% { transform: translate(-1.2px,1.4px) rotate(-2deg) scale(1.065,.91) }
+      66% { transform: translate(.22px,-.2px) scale(.97,1.04) }
+      83% { transform: translate(-.13px,.15px) scale(1.012,.984) }
+      100% { transform: none }
+    }
+    @keyframes mi_signal_cellular_no_sim_draw {
+      0% { opacity: 0; stroke-dashoffset: 27.8; animation-timing-function: linear }
+      7% { opacity: 1; stroke-dashoffset: 27; transform: scale(.96) }
+      47% { stroke-dashoffset: 0; transform: scale(1.055) }
+      63% { transform: scale(.966) }
+      79% { transform: scale(1.014) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_signal_cellular_no_sim > g,
+      svg.mi_signal_cellular_no_sim:hover > g > path { animation: none }
+    }
+  </style>
+  <g class="upper">
+    <path d="M8 4.6 10.12 2.48Q10.8 1.8 11.86 1.8H17.1C18.62 1.8 19.7 2.88 19.7 4.4V16.3Z"/>
+  </g>
+  <g class="lower">
+    <path d="M4.64 8.54 17.49 21.39Q16.86 22 15.72 22H6.9C5.38 22 4.3 20.92 4.3 19.4V9.96Q4.3 9.11 4.64 8.54Z"/>
+  </g>
+  <g class="slash" fill="none" stroke="#DE410C" stroke-width="2.72" stroke-linecap="round" stroke-dasharray="27 28">
+    <path d="M2.95 3.2 20.87 21.12"/>
+  </g>
+</svg>
