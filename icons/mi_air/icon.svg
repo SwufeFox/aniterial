@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_air" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#48B5FF" stroke-width="2.2" stroke-linecap="round">
+  <style>
+    .mi_air_high { --time: 660ms; --lag: 0ms; --push: 2.35px; transform-origin: 2.75px 8.5px }
+    .mi_air_long { --time: 710ms; --lag: 70ms; --push: .45px; transform-origin: 2.75px 12.15px }
+    .mi_air_low { --time: 640ms; --lag: 160ms; --push: 1.2px; transform-origin: 2.75px 15.8px }
+    .mi_air_flow { stroke-dashoffset: -83 }
+    .mi_air_echo { transform-origin: inherit }
+    .mi_air_flow, svg.mi_air:hover .mi_air_echo {
+      animation: mi_air_gust var(--time) ease-in-out var(--lag)
+    }
+    .mi_air_tip { stroke: #167CE8; stroke-dasharray: 19 110 }
+    @keyframes mi_air_gust {
+      0%, 100% { transform: none; stroke-dashoffset: -83; stroke-width: 2.2 }
+      13% { transform: translateX(-.42px) scale(.88,1.05) }
+      16% { stroke-dashoffset: -102; stroke-width: 0 }
+      17% { stroke-dashoffset: 21; stroke-width: 0; animation-timing-function: linear }
+      26% { stroke-dashoffset: -1; stroke-width: 2.2; animation-timing-function: linear }
+      42% { transform: translateX(var(--push)) scale(1,.87); stroke-dashoffset: -44; animation-timing-function: ease-out }
+      63% { transform: translateX(.15px) scale(.975,1.08); stroke-dashoffset: -89; stroke-width: 2.32 }
+      79% { transform: translateX(-.18px) scale(1.014,.965); stroke-dashoffset: -80; stroke-width: 2.2 }
+      91% { transform: translateX(.07px) scale(.996,1.012); stroke-dashoffset: -84 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_air_flow, svg.mi_air:hover .mi_air_echo { animation: none }
+    }
+  </style>
+  <defs>
+    <path id="mi_air_upper" pathLength="100" d="M2.75 8.5H14.9a2.75 2.75 0 1 0-2.44-4.02"/>
+    <path id="mi_air_middle" pathLength="100" d="M2.75 12.15H18.5a2.75 2.75 0 0 1 .46 5.46"/>
+    <path id="mi_air_lower" pathLength="100" d="M2.75 15.8H10.9a2.5 2.5 0 1 1-2.13 3.81"/>
+  </defs>
+  <g class="mi_air_flow mi_air_high">
+    <g class="mi_air_echo">
+      <use href="#mi_air_upper" stroke-width="2.2"/>
+      <use href="#mi_air_upper" class="mi_air_tip"/>
+    </g>
+  </g>
+  <g class="mi_air_flow mi_air_long">
+    <g class="mi_air_echo">
+      <use href="#mi_air_middle" stroke-width="2.2"/>
+      <use href="#mi_air_middle" class="mi_air_tip"/>
+    </g>
+  </g>
+  <g class="mi_air_flow mi_air_low">
+    <g class="mi_air_echo">
+      <use href="#mi_air_lower" stroke-width="2.2"/>
+      <use href="#mi_air_lower" class="mi_air_tip"/>
+    </g>
+  </g>
+</svg>
