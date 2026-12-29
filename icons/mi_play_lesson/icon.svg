@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_play_lesson" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_play_lesson_cover { transform-origin: 2px 11.5px; --mi_play_lesson_action: mi_play_lesson_open }
+    .mi_play_lesson_ribbon { transform-origin: 8.5px 3.5px; --mi_play_lesson_action: mi_play_lesson_slip }
+    .mi_play_lesson_button { transform-origin: 17.15px 17.35px; --mi_play_lesson_action: mi_play_lesson_bounce }
+    .mi_play_lesson_arrow { transform-origin: 17.15px 17.35px; --mi_play_lesson_action: mi_play_lesson_play }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_play_lesson .mi_play_lesson_once, svg.mi_play_lesson:hover .mi_play_lesson_again {
+        animation: var(--mi_play_lesson_action) .8s cubic-bezier(.33,0,.24,1);
+      }
+    }
+    @keyframes mi_play_lesson_open {
+      0%, 100% { transform: none }
+      13% { transform: translateY(.32px) scale(1.025,.94) }
+      36% { transform: translate(.24px,.05px) rotate(-4deg) scale(.72,.96) }
+      60% { transform: scale(1.027,.965) }
+      76% { transform: rotate(-1deg) scale(.965,1.012) }
+      89% { transform: scale(1.006,.993) }
+    }
+    @keyframes mi_play_lesson_slip {
+      0%, 13%, 100% { transform: none }
+      33% { transform: rotate(-7deg) scale(1.04,.72) }
+      53% { transform: rotate(6deg) scale(.96,1.23) }
+      69% { transform: rotate(-3deg) scale(1.02,.91) }
+      84% { transform: rotate(1deg) scale(1,1.035) }
+    }
+    @keyframes mi_play_lesson_bounce {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.65px) scale(.9,.76) }
+      34% { transform: translate(.1px,-1.25px) scale(.59,.68) }
+      52% { transform: translateY(.45px) scale(1.09,.87) }
+      66% { transform: translateY(-.48px) scale(.96,1.08) }
+      80% { transform: translateY(.14px) scale(1.04,.97) }
+      91% { transform: scale(.99,1.013) }
+    }
+    @keyframes mi_play_lesson_play {
+      0%, 18%, 100% { transform: none }
+      39% { transform: translateX(-.63px) scale(.74) }
+      60% { transform: translateX(.7px) scale(1.07,.98) }
+      77% { transform: translateX(-.24px) scale(.96,1.02) }
+      90% { transform: translateX(.08px) }
+    }
+  </style>
+  <g fill="#086FF0">
+    <path d="M5 2.6H15.9Q18 2.6 18 4.7V10.75A6.65 6.65 0 0 0 11.25 20.4H5Z"/>
+    <path fill="#fff" d="M6 3.7H15.5Q16.85 3.7 16.85 5.05V9.8Q12.55 10.1 10.55 13.8H6Z"/>
+  </g>
+  <g class="mi_play_lesson_cover mi_play_lesson_once">
+    <g class="mi_play_lesson_cover mi_play_lesson_again">
+      <path fill="#339CFF" d="M4.45 1.5H15.95Q18.4 1.5 18.4 3.95V11.23A6.25 6.25 0 0 0 12.52 21.55H4.45Q2 21.55 2 19.1V3.95Q2 1.5 4.45 1.5Z"/>
+      <g class="mi_play_lesson_ribbon mi_play_lesson_once">
+        <g class="mi_play_lesson_ribbon mi_play_lesson_again">
+          <path fill="#fff" d="M6.45 3.5H10.55Q11 3.5 11 3.95V9.7C11 10.24 10.56 10.47 10.12 10.19L8.73 9.28Q8.5 9.13 8.27 9.28L6.88 10.19C6.44 10.47 6 10.24 6 9.7V3.95Q6 3.5 6.45 3.5Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_play_lesson_button mi_play_lesson_once">
+    <g class="mi_play_lesson_button mi_play_lesson_again">
+      <circle fill="#086FF0" cx="17.15" cy="17.35" r="4.95"/>
+      <g class="mi_play_lesson_arrow mi_play_lesson_once">
+        <g class="mi_play_lesson_arrow mi_play_lesson_again">
+          <path fill="#fff" d="M15.45 15.4C15.45 14.73 15.88 14.54 16.44 14.86L19.62 16.72Q20.67 17.35 19.62 17.98L16.44 19.84C15.88 20.16 15.45 19.97 15.45 19.3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
