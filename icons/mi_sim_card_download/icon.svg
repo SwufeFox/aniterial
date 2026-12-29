@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sim_card_download" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_sim_card_download .card { transform-origin:12px 22px; --motion:mi_sim_card_download_card }
+    .mi_sim_card_download .lip { transform-origin:12px 18px; --motion:mi_sim_card_download_lip }
+    .mi_sim_card_download .arrow { transform-origin:12px 17.5px; --motion:mi_sim_card_download_drop }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_sim_card_download .play, svg.mi_sim_card_download:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.35,0,.35,1);
+      }
+      svg.mi_sim_card_download:hover .play { animation-duration:0s }
+    }
+    @keyframes mi_sim_card_download_drop {
+      0%,100% { transform:none }
+      18% { transform:translateY(-2.9px) scale(1.06,.92); animation-timing-function:cubic-bezier(.55,0,.88,.58) }
+      36% { transform:translateY(2.2px) scale(.89,1.16) }
+      43% { transform:translateY(2.35px) scale(1.16,.74) }
+      60% { transform:translateY(-.95px) scale(.95,1.07) }
+      75% { transform:translateY(.42px) scale(1.04,.95) }
+      88% { transform:translateY(-.12px) scale(.99,1.015) }
+    }
+    @keyframes mi_sim_card_download_card {
+      0%,100% { transform:none }
+      23% { transform:scale(.985,1.026) }
+      36% { transform:scale(1,1) }
+      47% { transform:translateY(.35px) scale(1.085,.88) }
+      63% { transform:scale(.965,1.05) }
+      79% { transform:scale(1.015,.98) }
+      91% { transform:scale(.995,1.006) }
+    }
+    @keyframes mi_sim_card_download_lip {
+      0%,37%,100% { transform:none }
+      50% { transform:scaleY(.83) }
+      67% { transform:scaleY(1.15) }
+      82% { transform:scaleY(.95) }
+    }
+  </style>
+  <g class="card replay">
+    <g class="card play">
+      <g class="lip replay">
+        <g class="lip play">
+          <path fill="#7134EB" d="M4 18h16v1.8a2.2 2.2 0 0 1-2.2 2.2H6.2A2.2 2.2 0 0 1 4 19.8Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M10.9 2h6.9A2.2 2.2 0 0 1 20 4.2v14.6a2.2 2.2 0 0 1-2.2 2.2H6.2A2.2 2.2 0 0 1 4 18.8V8.9c0-.6.23-1.14.65-1.56l4.69-4.69A2.2 2.2 0 0 1 10.9 2Z"/>
+      <g class="arrow replay">
+        <g class="arrow play">
+          <path fill="#FFF" d="M10.55 12V7.8a1.45 1.45 0 0 1 2.9 0V12h2.35c.73 0 1.1.88.58 1.4l-3.8 3.8a.82.82 0 0 1-1.16 0l-3.8-3.8c-.52-.52-.15-1.4.58-1.4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
