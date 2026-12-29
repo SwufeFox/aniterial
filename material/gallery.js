@@ -1609,5 +1609,6 @@ const gallery = {
   "mi_no_meeting_room": [7, "no_meeting_room"],
   "mi_room_preferences": [7, "room_preferences"],
   "mi_shower": [7, "shower"],
-  "mi_window": [7, "window"]
+  "mi_window": [7, "window"],
+  "mi_sensor_door": [7, "sensor_door"]
 }
