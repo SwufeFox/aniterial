@@ -1807,5 +1807,6 @@ const gallery = {
   "mi_baby_changing_station": [6, "baby_changing_station"],
   "mi_sign_language": [6, "sign_language"],
   "mi_6_ft_apart": [6, "6_ft_apart"],
-  "mi_escalator_warning": [6, "escalator_warning"]
+  "mi_escalator_warning": [6, "escalator_warning"],
+  "mi_local_hospital": [6, "local_hospital"]
 }
