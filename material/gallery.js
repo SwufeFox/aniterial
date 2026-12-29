@@ -1160,5 +1160,6 @@ const gallery = {
   "mi_noise_control_off": [4, "noise_control_off"],
   "mi_equalizer": [4, "equalizer"],
   "mi_queue": [4, "queue"],
-  "mi_add_to_queue": [4, "add_to_queue"]
+  "mi_add_to_queue": [4, "add_to_queue"],
+  "mi_remove_from_queue": [4, "remove_from_queue"]
 }
