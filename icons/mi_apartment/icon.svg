@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_apartment" fill="#fff">
+  <style>
+    @keyframes mi_apartment_rise {
+      0%   { transform: scale(1.02,.64) }
+      11%  { transform: scale(1.05,.53) }
+      43%  { transform: scale(.974,var(--mi_apartment_peak)) }
+      62%  { transform: scale(1.021,.952) }
+      80%  { transform: scale(.994,1.013) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_apartment_light {
+      0%   { opacity: 0; transform: scale(.58,.14) }
+      50%  { opacity: 1; transform: scale(1.08,1.15) }
+      76%  { transform: scale(.97,.94) }
+      100% { opacity: 1; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_apartment_block > g, svg.mi_apartment:hover .mi_apartment_block {
+        transform-origin: 12px 22px;
+        animation: mi_apartment_rise calc(.8s - var(--mi_apartment_start)) cubic-bezier(.32,.05,.26,1) var(--mi_apartment_start) backwards;
+      }
+      .mi_apartment_pane > rect, svg.mi_apartment:hover .mi_apartment_pane {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: mi_apartment_light .22s ease-out var(--mi_apartment_on) backwards;
+      }
+    }
+  </style>
+  <g class="mi_apartment_block" style="--mi_apartment_start:.065s;--mi_apartment_peak:1.085">
+    <g>
+      <path fill="#0875EB" d="M8.4 6.8H4.6C2.95 6.8 2 7.75 2 9.4v10C2 21.05 2.95 22 4.6 22h3.8Z"/>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.41s"><rect x="3.5" y="8.3" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.275s"><rect x="3.5" y="13.1" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.17s"><rect x="3.5" y="17.9" width="2.6" height="2.6" rx=".7"/></g>
+    </g>
+  </g>
+  <g class="mi_apartment_block" style="--mi_apartment_start:.13s;--mi_apartment_peak:1.11">
+    <g>
+      <path fill="#0875EB" d="M15.6 11.6h3.8c1.65 0 2.6.95 2.6 2.6v5.2c0 1.65-.95 2.6-2.6 2.6h-3.8Z"/>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.38s"><rect x="17.9" y="13.1" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.235s"><rect x="17.9" y="17.9" width="2.6" height="2.6" rx=".7"/></g>
+    </g>
+  </g>
+  <g class="mi_apartment_block" style="--mi_apartment_start:0s;--mi_apartment_peak:1.032">
+    <g>
+      <path fill="#339CFF" d="M7.2 22V4.6C7.2 2.95 8.15 2 9.8 2h4.4c1.65 0 2.6.95 2.6 2.6V22Z"/>
+      <path d="M10.35 22v-2.75c0-.99.66-1.65 1.65-1.65s1.65.66 1.65 1.65V22Z"/>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.535s"><rect x="8.3" y="3.5" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.58s"><rect x="13.1" y="3.5" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.45s"><rect x="8.3" y="8.3" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.49s"><rect x="13.1" y="8.3" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.31s"><rect x="8.3" y="13.1" width="2.6" height="2.6" rx=".7"/></g>
+      <g class="mi_apartment_pane" style="--mi_apartment_on:.345s"><rect x="13.1" y="13.1" width="2.6" height="2.6" rx=".7"/></g>
+    </g>
+  </g>
+</svg>
