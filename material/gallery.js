@@ -449,5 +449,6 @@ const gallery = {
   "mi_pause": [4, "pause"],
   "mi_music_note": [4, "music_note"],
   "mi_checklist": [2, "checklist"],
-  "mi_code": [5, "code"]
+  "mi_code": [5, "code"],
+  "mi_person_add_alt_1": [3, "person_add_alt_1"]
 }
