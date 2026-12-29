@@ -1018,5 +1018,6 @@ const gallery = {
   "mi_timer_3_select": [1, "timer_3_select"],
   "mi_approval": [2, "approval"],
   "mi_checklist_rtl": [2, "checklist_rtl"],
-  "mi_format_list_bulleted_add": [2, "format_list_bulleted_add"]
+  "mi_format_list_bulleted_add": [2, "format_list_bulleted_add"],
+  "mi_format_list_numbered": [2, "format_list_numbered"]
 }

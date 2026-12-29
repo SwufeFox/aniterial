@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_format_list_numbered" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_format_list_numbered_digit {
+      stroke: #0076E9;
+      stroke-width: 1.25;
+      transform-origin: 3.5px var(--mi_fln_y);
+    }
+    .mi_format_list_numbered_line {
+      stroke: #339CFF;
+      stroke-width: 2.7;
+      transform-origin: 8.65px var(--mi_fln_y);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_format_list_numbered_digit,
+      svg.mi_format_list_numbered:hover .mi_format_list_numbered_digit > path {
+        animation: mi_format_list_numbered_count 520ms cubic-bezier(.25,.68,.33,1) var(--mi_fln_lag) both;
+      }
+      .mi_format_list_numbered_line,
+      svg.mi_format_list_numbered:hover .mi_format_list_numbered_line > path {
+        stroke-dasharray: 15 30;
+        animation: mi_format_list_numbered_write 520ms cubic-bezier(.32,.68,.33,1) var(--mi_fln_lag) both;
+      }
+      .mi_format_list_numbered_digit > path,
+      .mi_format_list_numbered_line > path { transform-origin: inherit }
+    }
+    @keyframes mi_format_list_numbered_count {
+      0%   { transform: translateY(.9px) scale(.5,.35); opacity: .3 }
+      24%  { transform: translateY(-.55px) scale(.97,1.12); opacity: 1 }
+      42%  { transform: translateY(.24px) scale(1.14,.86) }
+      62%  { transform: translateY(-.14px) scale(.97,1.05) }
+      82%,100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes mi_format_list_numbered_write {
+      0%,15% { stroke-dashoffset: 14.95; transform: scale(.7,.7) }
+      26%    { stroke-dashoffset: 14.4; transform: scale(.95,1.13) }
+      66%    { stroke-dashoffset: 0; transform: scale(1.035,.92) }
+      82%    { stroke-dashoffset: 0; transform: scale(.978,1.04) }
+      100%   { stroke-dashoffset: 0; transform: scale(1) }
+    }
+  </style>
+  <g style="--mi_fln_y:5px;--mi_fln_lag:0ms">
+    <g class="mi_format_list_numbered_digit">
+      <path d="M2.4 4.04 3.7 3.2v3.6M2.64 6.8h2.01"/>
+    </g>
+    <g class="mi_format_list_numbered_line">
+      <path d="M8.65 5h12.3"/>
+    </g>
+  </g>
+  <g style="--mi_fln_y:12px;--mi_fln_lag:140ms">
+    <g class="mi_format_list_numbered_digit">
+      <path d="M2.42 10.91C2.72 9.93 4.58 9.94 4.58 11.08 4.58 12.05 2.49 12.66 2.35 13.8H4.68"/>
+    </g>
+    <g class="mi_format_list_numbered_line">
+      <path d="M8.65 12h12.3"/>
+    </g>
+  </g>
+  <g style="--mi_fln_y:19px;--mi_fln_lag:280ms">
+    <g class="mi_format_list_numbered_digit">
+      <path d="M2.43 17.62C2.98 16.9 4.56 17.1 4.56 18.05 4.56 18.64 4.03 18.94 3.34 18.94 4.14 18.94 4.68 19.24 4.68 19.87 4.68 20.91 3 21.13 2.32 20.34"/>
+    </g>
+    <g class="mi_format_list_numbered_line">
+      <path d="M8.65 19h12.3"/>
+    </g>
+  </g>
+</svg>
