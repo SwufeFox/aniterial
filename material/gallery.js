@@ -888,5 +888,6 @@ const gallery = {
   "mi_swap_horizontal_circle": [1, "swap_horizontal_circle"],
   "mi_swap_vert": [1, "swap_vert"],
   "mi_swap_vert_circle": [1, "swap_vert_circle", "swap_vertical_circle"],
-  "mi_move_down": [1, "move_down"]
+  "mi_move_down": [1, "move_down"],
+  "mi_move_up": [1, "move_up"]
 }
