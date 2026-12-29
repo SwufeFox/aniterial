@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_option_key" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke-width="3.5" stroke-linecap="round">
+  <style>
+    @keyframes mi_keyboard_option_key_press {
+      0%, 100% { transform: scale(1) }
+      10% { transform: scale(.99,1.025) }
+      30% { transform: scale(1.04,.7) }
+      49% { transform: scale(.965,1.105) }
+      65% { transform: scale(1.018,.952) }
+      81% { transform: scale(.994,1.016) }
+    }
+    @keyframes mi_keyboard_option_key_tap {
+      0%, 8%, 100% { transform: translateY(0) scale(1) }
+      24% { transform: translateY(4.45px) scale(1.1,.74) }
+      33% { transform: translateY(4px) scale(1.025,.98) }
+      54% { transform: translateY(-1.34px) scale(.94,1.1) }
+      71% { transform: translateY(.76px) scale(1.05,.91) }
+      86% { transform: translateY(-.32px) scale(.985,1.035) }
+    }
+    .mi_keyboard_option_key > .arm {
+      --action: mi_keyboard_option_key_press;
+      transform-origin: 12px 18.25px;
+    }
+    .mi_keyboard_option_key > .bar {
+      --action: mi_keyboard_option_key_tap;
+      transform-origin: 18.4px 5.75px;
+    }
+    .mi_keyboard_option_key > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_keyboard_option_key > g,
+      svg.mi_keyboard_option_key:hover > g > g {
+        animation: var(--action) .8s cubic-bezier(.35,0,.26,1);
+      }
+    }
+  </style>
+  <g class="arm" stroke="#22CA91">
+    <g>
+      <path d="M3.4 5.75H7.08C7.98 5.75 8.47 6.03 8.93 6.83L15.07 17.17C15.53 17.97 16.02 18.25 16.92 18.25H20.6"/>
+    </g>
+  </g>
+  <g class="bar" stroke="#109D72">
+    <g>
+      <path d="M16.2 5.75H20.6"/>
+    </g>
+  </g>
+</svg>
