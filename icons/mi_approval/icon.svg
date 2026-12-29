@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_approval" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_approval_press {
+      0%,100% { transform:none }
+      16% { transform:translateY(-.75px) scale(1.03,.99); animation-timing-function:ease-in }
+      29% { transform:translateY(1px) scale(.92,1.09); animation-timing-function:ease-out }
+      41% { transform:translateY(3.95px) scale(1.15,.8) }
+      57% { transform:translateY(-.35px) scale(.96,1.03) }
+      71% { transform:translateY(.35px) scale(1.035,.96) }
+      85% { transform:translateY(-.1px) scale(.99,1.012) }
+    }
+    @keyframes mi_approval_compress {
+      0%,29%,100% { transform:none }
+      43% { transform:scale(1.15,.67) }
+      61% { transform:scale(.95,1.085) }
+      75% { transform:scale(1.025,.96) }
+      89% { transform:scale(.99,1.014) }
+    }
+    @keyframes mi_approval_flex {
+      0%,33%,100% { transform:none }
+      46% { transform:translateY(.45px) scale(1.05,.79) }
+      65% { transform:translateY(-.2px) scale(.93,1.1) }
+      80% { transform:scale(1.025,.96) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_approval_grip { --mi_approval_action:mi_approval_press; --mi_approval_origin:12px 13.75px }
+      .mi_approval_pad { --mi_approval_action:mi_approval_compress; --mi_approval_origin:12px 22.5px }
+      .mi_approval_slot { --mi_approval_action:mi_approval_flex; --mi_approval_origin:12px 17.5px }
+      svg.mi_approval .mi_approval_auto, svg.mi_approval:hover .mi_approval_replay {
+        transform-origin:var(--mi_approval_origin);
+        animation:var(--mi_approval_action) .8s ease-in-out;
+      }
+      svg.mi_approval:hover .mi_approval_auto { transform:none !important }
+    }
+  </style>
+  <g class="mi_approval_grip mi_approval_auto">
+    <g class="mi_approval_replay">
+      <path fill="#22CA91" d="M12 1.5c3.05 0 5.5 2.4 5.5 5.3 0 1.15-.49 2.03-1.15 2.96l-2.67 3.18c-.42.53-1 .81-1.68.81s-1.26-.28-1.68-.81L7.65 9.76C6.99 8.83 6.5 7.95 6.5 6.8c0-2.9 2.45-5.3 5.5-5.3Z"/>
+    </g>
+  </g>
+  <g class="mi_approval_pad mi_approval_auto">
+    <g class="mi_approval_replay">
+      <rect x="2.6" y="14.75" width="18.8" height="7.75" rx="2.25" fill="#07855F"/>
+      <g class="mi_approval_slot mi_approval_auto">
+        <g class="mi_approval_replay">
+          <rect x="5" y="16.5" width="14" height="2" rx="1" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
