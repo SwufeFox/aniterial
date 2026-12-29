@@ -974,5 +974,6 @@ const gallery = {
   "mi_rebase_edit": [2, "rebase_edit"],
   "mi_history_edu": [2, "history_edu"],
   "mi_label": [2, "label"],
-  "mi_label_important": [2, "label_important"]
+  "mi_label_important": [2, "label_important"],
+  "mi_label_important_outline": [2, "label_important_outline"]
 }
