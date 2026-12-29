@@ -1644,5 +1644,6 @@ const gallery = {
   "mi_key_off": [6, "key_off"],
   "mi_light": [7, "light"],
   "mi_lightbulb_circle": [7, "lightbulb_circle"],
-  "mi_lightbulb_outline": [7, "lightbulb_outline"]
+  "mi_lightbulb_outline": [7, "lightbulb_outline"],
+  "mi_nightlight": [7, "nightlight"]
 }
