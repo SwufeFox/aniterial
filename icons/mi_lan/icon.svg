@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_lan" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_lan .piece, svg.mi_lan:hover .piece > g {
+      transform-origin: var(--mi_lan-origin, 12px 12px);
+      animation: var(--mi_lan-motion) .8s cubic-bezier(.38,0,.27,1);
+    }
+    @keyframes mi_lan_send {
+      0%, 51%, 100% { transform: none }
+      11% { transform: scale(1.14,.8) }
+      24% { transform: scale(.92,1.05) }
+      37% { transform: scale(1.04,.96) }
+    }
+    @keyframes mi_lan_stem {
+      0%, 8% { stroke-dashoffset: 6 }
+      27%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_lan_branch_left {
+      0%, 23% { stroke-dashoffset: 12 }
+      48%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_lan_branch_right {
+      0%, 28% { stroke-dashoffset: 12 }
+      57%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_lan_left {
+      0%, 44% { transform: translateY(-3.3px) scale(0) }
+      57% { transform: translateY(-.2px) scale(.88,1.1) }
+      65% { transform: translateY(.48px) scale(1.12,.87) }
+      75% { transform: translateY(-.16px) scale(.96,1.05) }
+      83% { transform: translateY(.1px) scale(1.025,.98) }
+      91%, 100% { transform: none }
+    }
+    @keyframes mi_lan_right {
+      0%, 53% { transform: translateY(-3.3px) scale(0) }
+      66% { transform: translateY(-.2px) scale(.88,1.1) }
+      74% { transform: translateY(.48px) scale(1.12,.87) }
+      84% { transform: translateY(-.16px) scale(.96,1.05) }
+      92% { transform: translateY(.1px) scale(1.025,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_lan .piece, svg.mi_lan:hover .piece > g { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke="#075EEA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g class="piece" style="--mi_lan-motion:mi_lan_stem">
+      <g><path stroke-dasharray="5 8" d="M12 8V12"/></g>
+    </g>
+    <g class="piece" style="--mi_lan-motion:mi_lan_branch_left">
+      <g><path stroke-dasharray="11 14" d="M12 12H7.5A1.5 1.5 0 0 0 6 13.5V16"/></g>
+    </g>
+    <g class="piece" style="--mi_lan-motion:mi_lan_branch_right">
+      <g><path stroke-dasharray="11 14" d="M12 12H16.5A1.5 1.5 0 0 1 18 13.5V16"/></g>
+    </g>
+  </g>
+  <g class="piece" style="--mi_lan-motion:mi_lan_send;--mi_lan-origin:12px 9.25px">
+    <g><rect x="7.75" y="1.5" width="8.5" height="7.75" rx="2.35"/></g>
+  </g>
+  <g class="piece" style="--mi_lan-motion:mi_lan_left;--mi_lan-origin:6px 18.625px">
+    <g><rect x="1.75" y="14.75" width="8.5" height="7.75" rx="2.35"/></g>
+  </g>
+  <g class="piece" style="--mi_lan-motion:mi_lan_right;--mi_lan-origin:18px 18.625px">
+    <g><rect x="13.75" y="14.75" width="8.5" height="7.75" rx="2.35"/></g>
+  </g>
+</svg>
