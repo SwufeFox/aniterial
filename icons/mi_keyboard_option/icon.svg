@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_option" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_keyboard_option_press {
+      0%, 100% { transform: none }
+      21% { transform: skewX(-3deg) scale(1.045,.71) }
+      30% { transform: skewX(-2.6deg) scale(1.04,.74) }
+      49% { transform: skewX(1.3deg) scale(.985,1.10) }
+      66% { transform: skewX(-.6deg) scale(1.01,.958) }
+      82% { transform: scale(.997,1.014) }
+    }
+    @keyframes mi_keyboard_option_kick {
+      0%, 17%, 100% { transform: none }
+      30% { transform: translateY(.9px) rotate(4deg) scale(1.08,.82) }
+      48% { transform: translateY(-2.35px) rotate(-9deg) scale(.94,1.1) }
+      64% { transform: translateY(.52px) rotate(4deg) scale(1.055,.91) }
+      79% { transform: translateY(-.32px) rotate(-2deg) }
+      90% { transform: translateY(.1px) rotate(.6deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_keyboard_option .stem {
+        --motion: mi_keyboard_option_press;
+        transform-origin: 12px 19.6px;
+      }
+      svg.mi_keyboard_option .bar {
+        --motion: mi_keyboard_option_kick;
+        transform-origin: 18.75px 5.975px;
+      }
+      svg.mi_keyboard_option > g > g { transform-origin: inherit }
+      svg.mi_keyboard_option > g > g,
+      svg.mi_keyboard_option:hover > g { animation: var(--motion) .8s cubic-bezier(.32,0,.23,1) }
+      svg.mi_keyboard_option:hover > g > g { transform: none !important }
+    }
+  </style>
+  <g class="stem" fill="#22CA91">
+    <g>
+      <path d="M2.55 4.4H7.9C8.71 4.4 9.39 4.81 9.8 5.5L16.1 15.94Q16.41 16.45 17 16.45H21.45Q22.5 16.45 22.5 17.5V18.55Q22.5 19.6 21.45 19.6H16.1C15.29 19.6 14.61 19.19 14.2 18.5L7.9 8.06Q7.59 7.55 7 7.55H2.55Q1.5 7.55 1.5 6.5V5.45Q1.5 4.4 2.55 4.4Z"/>
+    </g>
+  </g>
+  <g class="bar" fill="#00AD76">
+    <g>
+      <rect x="15" y="4.4" width="7.5" height="3.15" rx="1.05"/>
+    </g>
+  </g>
+</svg>
