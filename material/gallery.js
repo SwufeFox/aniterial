@@ -880,5 +880,6 @@ const gallery = {
   "mi_turn_sharp_left": [1, "turn_sharp_left"],
   "mi_turn_sharp_right": [1, "turn_sharp_right"],
   "mi_turn_slight_left": [1, "turn_slight_left"],
-  "mi_turn_slight_right": [1, "turn_slight_right"]
+  "mi_turn_slight_right": [1, "turn_slight_right"],
+  "mi_u_turn_left": [1, "u_turn_left"]
 }
