@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_add_shopping_cart" fill="#007D68">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_add_shopping_cart .mi_add_shopping_cart_part,
+      svg.mi_add_shopping_cart:hover .mi_add_shopping_cart_part > g {
+        transform-origin: var(--cart-pivot);
+        animation: var(--cart-motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_add_shopping_cart:hover .mi_add_shopping_cart_part {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+    @keyframes mi_add_shopping_cart_roll {
+      0% { transform: translateX(-2.35px) scaleX(.86) }
+      31% { transform: translateX(.47px) scaleX(.98) }
+      47% { transform: translateX(-.17px) scaleX(1.01) }
+      57%,100% { transform: none }
+    }
+    @keyframes mi_add_shopping_cart_frame {
+      0% { transform: scaleY(.95) }
+      17% { transform: rotate(-1.4deg) scaleY(1.02) }
+      33% { transform: rotate(2.2deg) scaleY(.94) }
+      49% { transform: rotate(-1deg) scaleY(1.025) }
+      58% { transform: none }
+      68% { transform: translateY(.27px) scale(1.035,.87) }
+      81% { transform: scale(.99,1.04) }
+      92% { transform: scaleY(.985) }
+      100% { transform: none }
+    }
+    @keyframes mi_add_shopping_cart_wheel {
+      0% { transform: rotate(-82deg) }
+      31% { transform: translateY(.16px) scale(1.09,.92) rotate(13deg) }
+      46% { transform: rotate(-5deg) }
+      55%,61% { transform: none }
+      70% { transform: translateY(.25px) scale(1.12,.88) }
+      83% { transform: translateY(-.08px) scale(.97,1.04) }
+      100% { transform: none }
+    }
+    @keyframes mi_add_shopping_cart_add {
+      0%,24% { opacity: 0; transform: translateY(-3.45px) rotate(-24deg) scale(.15) }
+      45% { opacity: 1; transform: translateY(-1.85px) rotate(-10deg) scale(.72); animation-timing-function: ease-in }
+      60% { transform: translateY(.3px) rotate(2deg) scale(.93,1.09) }
+      67% { transform: translateY(1.45px) rotate(4deg) scale(1.12,.83) }
+      81% { transform: translateY(-.5px) rotate(-2deg) scale(.96,1.04) }
+      92% { transform: translateY(.16px) scale(1.03,.97) }
+      100% { opacity: 1; transform: none }
+    }
+  </style>
+  <g class="mi_add_shopping_cart_part" style="--cart-motion:mi_add_shopping_cart_roll;--cart-pivot:13.25px 20.4px">
+    <g>
+      <g class="mi_add_shopping_cart_part" style="--cart-motion:mi_add_shopping_cart_frame;--cart-pivot:13.25px 16.15px">
+        <g fill="none" stroke="#22CA91" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke-width="2.3" d="M8.85 12.25 7.3 14.8Q6.5 16.15 8.25 16.15H19.15"/>
+          <path stroke-width="2.6" d="M2.95 3.5h1.17q1.18 0 1.53 1.15l1.91 5.97q.52 1.63 2.24 1.63h6.64q1.76 0 2.45-1.65l2.16-5.1"/>
+        </g>
+      </g>
+      <g class="mi_add_shopping_cart_part" style="--cart-motion:mi_add_shopping_cart_wheel;--cart-pivot:8.25px 20.4px">
+        <g><circle cx="8.25" cy="20.4" r="2.1"/></g>
+      </g>
+      <g class="mi_add_shopping_cart_part" style="--cart-motion:mi_add_shopping_cart_wheel;--cart-pivot:18.25px 20.4px">
+        <g><circle cx="18.25" cy="20.4" r="2.1"/></g>
+      </g>
+      <g class="mi_add_shopping_cart_part" style="--cart-motion:mi_add_shopping_cart_add;--cart-pivot:13.25px 5.55px">
+        <g>
+          <path fill="none" stroke="#007D68" stroke-width="2.5" stroke-linecap="round" d="M10.55 5.55h5.4m-2.7-2.7v5.4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

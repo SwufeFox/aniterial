@@ -1504,5 +1504,6 @@ const gallery = {
   "mi_card_membership": [7, "card_membership", "wallet_membership"],
   "mi_payment": [7, "payment"],
   "mi_payments": [7, "payments"],
-  "mi_paypal": [7, "paypal"]
+  "mi_paypal": [7, "paypal"],
+  "mi_add_shopping_cart": [7, "add_shopping_cart"]
 }
