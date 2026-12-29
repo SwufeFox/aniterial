@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_aod" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_aod_lift {
+      0%,100% { transform: none }
+      16% { transform: translateY(.65px) scale(1.065,.937) }
+      35% { transform: translateY(-.15px) scale(.966,1.026) }
+      46% { transform: translateY(-.72px) scale(1.018,.972) }
+      66% { transform: translateY(.23px) scale(1.026,.978) }
+      82% { transform: translateY(-.11px) scale(.99,1.009) }
+    }
+    @keyframes mi_aod_illuminate {
+      0%,100% { opacity: 1; transform: none }
+      17% { opacity: .24; transform: translateY(.54px) scale(.42,.72) }
+      44% { opacity: 1; transform: translateY(-.24px) scale(1.09,1.12) }
+      65% { transform: translateY(.1px) scale(.94,.96) }
+      83% { transform: scale(1.02,1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_aod_phone { transform-origin: 12px 12px; --mi_aod_play: mi_aod_lift .8s }
+      .mi_aod_first { transform-origin: 12px 10.45px; --mi_aod_play: mi_aod_illuminate .66s }
+      .mi_aod_second { transform-origin: 12px 13.55px; --mi_aod_play: mi_aod_illuminate .66s .14s }
+      .mi_aod_load, svg.mi_aod:hover .mi_aod_again { animation: var(--mi_aod_play) ease-in-out }
+    }
+  </style>
+  <g class="mi_aod_phone mi_aod_load">
+    <g class="mi_aod_phone mi_aod_again">
+      <rect x="5.4" y="1.5" width="13.2" height="21" rx="3.35" fill="#977AFF"/>
+      <rect x="7.25" y="5.25" width="9.5" height="13.5" rx="1.8" fill="#FFF"/>
+      <g stroke-width="1.8" stroke-linecap="round">
+        <g class="mi_aod_first mi_aod_load">
+          <g class="mi_aod_first mi_aod_again">
+            <path d="M9.45 10.45H14.55" stroke="#7034EA"/>
+          </g>
+        </g>
+        <g class="mi_aod_second mi_aod_load">
+          <g class="mi_aod_second mi_aod_again">
+            <path d="M10.35 13.55H13.65" stroke="#977AFF"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
