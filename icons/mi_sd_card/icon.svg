@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sd_card" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="SD card">
+  <style>
+    svg.mi_sd_card .card { --motion:mi_sd_card_insert; transform-origin:12px 12px }
+    svg.mi_sd_card .lip { --motion:mi_sd_card_lock; transform-origin:12px 21px }
+    svg.mi_sd_card .pin { --motion:mi_sd_card_click; --duration:.4s; transform-origin:var(--x) 6px }
+    svg.mi_sd_card .start, svg.mi_sd_card:hover .replay {
+      animation:var(--motion) var(--duration,.8s) cubic-bezier(.32,0,.22,1) var(--delay,0s)
+    }
+    svg.mi_sd_card:hover .start { animation-duration:0s }
+    @keyframes mi_sd_card_insert {
+      0%,100% { transform:none }
+      22% { transform:translate(.35px,-1.1px) rotate(10deg) scale(.98,.95); animation-timing-function:cubic-bezier(.52,0,.9,.62) }
+      39% { transform:translateY(2.25px) rotate(-.6deg) scale(1.075,.87) }
+      56% { transform:translateY(-.41px) rotate(-2deg) scale(.975,1.04) }
+      72% { transform:translateY(.5px) rotate(.85deg) scale(1.02,.973) }
+      87% { transform:translateY(-.12px) rotate(-.24deg) scale(.996,1.008) }
+    }
+    @keyframes mi_sd_card_lock {
+      0%,100% { transform:none }
+      24% { transform:scaleY(1.46) }
+      39% { transform:scaleY(.54) }
+      51% { transform:scaleY(1.25) }
+      68% { transform:scaleY(.9) }
+      81% { transform:scaleY(1.045) }
+    }
+    @keyframes mi_sd_card_click {
+      0%,100% { transform:none }
+      21% { transform:translateY(1.3px) scale(1.1,.76) }
+      47% { transform:translateY(-.92px) scale(.91,1.16) }
+      70% { transform:translateY(.4px) scale(1.04,.92) }
+      87% { transform:translateY(-.1px) scale(.98,1.04) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_sd_card .start, svg.mi_sd_card:hover .replay { animation:none }
+    }
+  </style>
+  <g class="card start">
+    <g class="card replay">
+      <g class="lip start">
+        <g class="lip replay">
+          <path fill="#7134EB" d="M4 17h16v2.8a2.2 2.2 0 0 1-2.2 2.2H6.2A2.2 2.2 0 0 1 4 19.8Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M10.86 2h6.94A2.2 2.2 0 0 1 20 4.2v14.85a2.2 2.2 0 0 1-2.2 2.2H6.2A2.2 2.2 0 0 1 4 19.05V8.86c0-.55.22-1.08.61-1.47l4.78-4.78A2.08 2.08 0 0 1 10.86 2Z"/>
+      <g fill="#fff">
+        <g class="pin start" style="--x:11px;--delay:.29s">
+          <g class="pin replay"><rect x="10" y="4" width="2" height="4" rx="1"/></g>
+        </g>
+        <g class="pin start" style="--x:14px;--delay:.345s">
+          <g class="pin replay"><rect x="13" y="4" width="2" height="4" rx="1"/></g>
+        </g>
+        <g class="pin start" style="--x:17px;--delay:.4s">
+          <g class="pin replay"><rect x="16" y="4" width="2" height="4" rx="1"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -691,5 +691,6 @@ const gallery = {
   "mi_qr_code_2": [5, "qr_code_2"],
   "mi_qr_code_scanner": [5, "qr_code_scanner"],
   "mi_barcode_reader": [5, "barcode_reader"],
-  "mi_sd_storage": [4, "sd_storage"]
+  "mi_sd_storage": [4, "sd_storage"],
+  "mi_sd_card": [4, "sd_card"]
 }
