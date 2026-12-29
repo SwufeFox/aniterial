@@ -1833,5 +1833,6 @@ const gallery = {
   "mi_fire_hydrant": [6, "fire_hydrant"],
   "mi_fire_hydrant_alt": [6, "fire_hydrant_alt"],
   "mi_block_flipped": [6, "block_flipped"],
-  "mi_dnd_forwardslash": [6, "dnd_forwardslash", "do_not_disturb_alt"]
+  "mi_dnd_forwardslash": [6, "dnd_forwardslash", "do_not_disturb_alt"],
+  "mi_do_disturb": [6, "do_disturb"]
 }
