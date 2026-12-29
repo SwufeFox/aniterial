@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_meals" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_no_meals_fork, svg.mi_no_meals:hover .mi_no_meals_fork > g {
+        transform-origin: 9.3px 5px;
+        animation: mi_no_meals_fork 800ms ease-in-out both;
+      }
+      .mi_no_meals_knife, svg.mi_no_meals:hover .mi_no_meals_knife > g {
+        transform-origin: 19.3px 16px;
+        animation: mi_no_meals_knife 800ms ease-in-out both;
+      }
+      .mi_no_meals_strike, svg.mi_no_meals:hover .mi_no_meals_strike > g {
+        stroke-dasharray: 29 36;
+        animation: mi_no_meals_strike 800ms cubic-bezier(.45,0,.25,1) both;
+      }
+    }
+    @keyframes mi_no_meals_strike {
+      0%, 7% { stroke-dashoffset: 32 }
+      63%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_no_meals_fork {
+      0%, 19%, 85%, 100% { transform: none }
+      32% { transform: translate(-.15px,-.2px) rotate(4.5deg) scale(1.065,.94) }
+      49% { transform: translate(.05px,.08px) rotate(-2deg) scale(.975,1.03) }
+      66% { transform: rotate(.75deg) scale(1.01,.99) }
+    }
+    @keyframes mi_no_meals_knife {
+      0%, 39%, 100% { transform: none }
+      54% { transform: translate(.18px,-.35px) rotate(4deg) scale(1.06,.945) }
+      72% { transform: translate(-.07px,.12px) rotate(-1.7deg) scale(.98,1.02) }
+      86% { transform: rotate(.65deg) scale(1.01,.992) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_meals_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_no_meals_strike" stroke="black" stroke-width="4.15" stroke-linecap="round">
+        <g><path d="M2.7 3.25 20.75 21.3"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_no_meals_gap)" fill="#FF4769">
+    <g class="mi_no_meals_fork">
+      <g>
+        <path d="M5 2.8a1 1 0 0 1 2 0v3.7a.65.65 0 0 0 1.3 0V2.8a1 1 0 0 1 2 0v3.7a.65.65 0 0 0 1.3 0V2.8a1 1 0 0 1 2 0v5.6c0 2.11-1.15 3.79-2.9 4.48-.17.07-.25.19-.25.39v6.48a1.15 1.15 0 0 1-2.3 0v-6.48c0-.2-.08-.32-.25-.39C6.15 12.19 5 10.51 5 8.4Z"/>
+      </g>
+    </g>
+    <g class="mi_no_meals_knife">
+      <g>
+        <path d="M20.5 2.9v16.85a1.15 1.15 0 0 1-2.3 0V13.4a.4.4 0 0 0-.4-.4h-.2a2.2 2.2 0 0 1-2.2-2.2V7.14c0-2.55 1.55-4.53 3.67-5.28.72-.25 1.43.24 1.43 1.04Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_no_meals_strike" stroke="#CF174A" stroke-width="2.2" stroke-linecap="round">
+    <g><path d="M2.7 3.25 20.75 21.3"/></g>
+  </g>
+</svg>
