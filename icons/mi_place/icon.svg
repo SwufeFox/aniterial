@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_place" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_place_plant {
+      0%,100% { transform: none }
+      12% { transform: rotate(3deg) scale(1.075,.89) }
+      31% { transform: translate(.7px,-6px) rotate(-16deg) scale(.83,.74); animation-timing-function: cubic-bezier(.46,0,.86,.56) }
+      46% { transform: rotate(7deg) scale(.9,1.04) }
+      54% { transform: rotate(9deg) scale(1.12,.8) }
+      68% { transform: rotate(-5deg) scale(.96,1.045) }
+      81% { transform: rotate(2deg) scale(1.03,.965) }
+      92% { transform: rotate(-.6deg) scale(.995,1.01) }
+    }
+    @keyframes mi_place_focus {
+      0%,10%,100% { transform: none }
+      19% { transform: translateY(-.55px) scale(1.08,.9) }
+      34% { transform: translate(1.25px,1.75px) scale(.9,1.14) }
+      48% { transform: translate(-1.65px,-1.35px) scale(.85,1.2) }
+      59% { transform: translate(.35px,1.8px) scale(1.24,.66) }
+      74% { transform: translate(.7px,-.8px) scale(.94,1.15) }
+      87% { transform: translate(-.3px,.36px) scale(1.06,.96) }
+    }
+    svg.mi_place .mi_place_pin, svg.mi_place:hover .mi_place_replant {
+      transform-origin: 12px 22px;
+      animation: mi_place_plant .8s ease-in-out;
+    }
+    svg.mi_place .mi_place_eye, svg.mi_place:hover .mi_place_refocus {
+      transform-origin: 12px 10px;
+      animation: mi_place_focus .8s ease-in-out;
+    }
+    svg.mi_place:hover .mi_place_pin, svg.mi_place:hover .mi_place_eye { animation-duration: 0s }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_place g { animation: none !important }
+    }
+  </style>
+  <g class="mi_place_replant">
+    <g class="mi_place_pin">
+      <path fill="#D71855" d="M9.7 19.98Q12 18.75 14.3 19.98L13.36 21.2C12.96 21.72 12.53 22 12 22S11.04 21.72 10.64 21.2Z"/>
+      <path fill="#FF4769" d="M4 10a8 8 0 0 1 16 0c0 3.25-2.8 6.22-5.7 9.98Q12 21.8 9.7 19.98C6.8 16.22 4 13.25 4 10Z"/>
+      <g class="mi_place_refocus">
+        <g class="mi_place_eye">
+          <circle cx="12" cy="10" r="2.25" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

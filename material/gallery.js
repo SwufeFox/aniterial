@@ -1371,5 +1371,6 @@ const gallery = {
   "mi_location_off": [7, "location_off"],
   "mi_location_pin": [7, "location_pin"],
   "mi_location_history": [7, "location_history", "person_pin"],
-  "mi_not_listed_location": [7, "not_listed_location"]
+  "mi_not_listed_location": [7, "not_listed_location"],
+  "mi_place": [7, "place"]
 }
