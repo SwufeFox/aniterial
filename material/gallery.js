@@ -1267,5 +1267,6 @@ const gallery = {
   "mi_flip_to_front": [4, "flip_to_front"],
   "mi_filter": [4, "filter"],
   "mi_filter_1": [4, "filter_1"],
-  "mi_filter_2": [4, "filter_2"]
+  "mi_filter_2": [4, "filter_2"],
+  "mi_filter_3": [4, "filter_3"]
 }
