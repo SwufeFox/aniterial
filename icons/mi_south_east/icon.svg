@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_south_east" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_south_east_flight {
+      0%, 100% { transform: translate(0,0) }
+      20% { transform: translate(-2.4px,-2.4px) }
+      41% { transform: translate(2px,2px) }
+      62% { transform: translate(-.6px,-.6px) }
+      80% { transform: translate(.22px,.22px) }
+    }
+    @keyframes mi_south_east_shaft {
+      0%, 100% { transform: rotate(45deg) scale(1) rotate(-45deg) }
+      20% { transform: rotate(45deg) scale(.78,1.14) rotate(-45deg) }
+      41% { transform: rotate(45deg) scale(1.16,.92) rotate(-45deg) }
+      60% { transform: rotate(45deg) scale(.88,1.07) rotate(-45deg) }
+      77% { transform: rotate(45deg) scale(1.05,.98) rotate(-45deg) }
+      90% { transform: rotate(45deg) scale(.98,1.01) rotate(-45deg) }
+    }
+    @keyframes mi_south_east_head {
+      0%, 100% { transform: scale(1) }
+      24% { transform: scale(.88) }
+      48% { transform: scale(1.09) }
+      68% { transform: scale(.955) }
+      85% { transform: scale(1.018) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_south_east .flight { --motion: mi_south_east_flight }
+      svg.mi_south_east .shaft { --motion: mi_south_east_shaft }
+      svg.mi_south_east .head { --motion: mi_south_east_head }
+      svg.mi_south_east .start, svg.mi_south_east:hover .replay {
+        transform-origin: 19.4px 19.4px;
+        animation: var(--motion) .8s cubic-bezier(.4,0,.26,1);
+      }
+      svg.mi_south_east:hover .start { transform: none !important }
+    }
+  </style>
+  <g class="flight replay">
+    <g class="start">
+      <g class="shaft replay">
+        <g class="start"><path stroke="#339CFF" d="M4.6 4.6 18.4 18.4"/></g>
+      </g>
+      <g class="head replay">
+        <g class="start"><path stroke="#0085FF" d="M11.4 19.4h8v-8"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
