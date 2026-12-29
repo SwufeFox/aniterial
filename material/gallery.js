@@ -1329,5 +1329,6 @@ const gallery = {
   "mi_flashlight_off": [4, "flashlight_off"],
   "mi_flashlight_on": [4, "flashlight_on"],
   "mi_no_flash": [4, "no_flash"],
-  "mi_center_focus_strong": [4, "center_focus_strong"]
+  "mi_center_focus_strong": [4, "center_focus_strong"],
+  "mi_center_focus_weak": [4, "center_focus_weak"]
 }
