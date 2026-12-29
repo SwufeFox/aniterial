@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_car_repair" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    @keyframes mi_car_repair_extend {
+      0%, 85%, 100% { transform: scaleY(1) }
+      23% { transform: scaleY(.48) }
+      53% { transform: scaleY(1.11) }
+      69% { transform: scaleY(.96) }
+    }
+    @keyframes mi_car_repair_lift {
+      0%, 85%, 100% { transform: translateY(0) }
+      23% { transform: translateY(2.4px) }
+      53% { transform: translateY(-.5px) }
+      69% { transform: translateY(.18px) }
+    }
+    @keyframes mi_car_repair_spring {
+      0%, 100% { transform: none }
+      12% { transform: translateY(-.23px) scale(.98,1.03) }
+      31% { transform: translateY(.62px) scale(1.06,.87) }
+      59% { transform: translateY(-.23px) scale(.975,1.034) }
+      73% { transform: translateY(.26px) scale(1.025,.95) }
+      87% { transform: translateY(-.08px) scale(.994,1.012) }
+    }
+    .mi_car_repair_piston { --mi_car_repair_motion: mi_car_repair_extend; transform-origin: 12px 22.3px }
+    .mi_car_repair_platform { --mi_car_repair_motion: mi_car_repair_lift; transform-origin: 12px 17.7px }
+    .mi_car_repair_chassis { --mi_car_repair_motion: mi_car_repair_spring; transform-origin: 12px 13.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_car_repair_load, svg.mi_car_repair:hover .mi_car_repair_replay {
+        animation: var(--mi_car_repair_motion) .8s cubic-bezier(.42,0,.25,1);
+      }
+      svg.mi_car_repair:hover .mi_car_repair_load { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_car_repair_load mi_car_repair_piston">
+    <g class="mi_car_repair_replay mi_car_repair_piston">
+      <path d="M10.8 17.45h2.4v3.65a1.2 1.2 0 0 1-2.4 0Z"/>
+    </g>
+  </g>
+  <g class="mi_car_repair_load mi_car_repair_platform">
+    <g class="mi_car_repair_replay mi_car_repair_platform">
+      <rect x="2.75" y="16.5" width="18.5" height="2.4" rx="1.2"/>
+      <rect x="5.25" y="11.3" width="2.8" height="3.95" rx="1.4"/>
+      <rect x="15.95" y="11.3" width="2.8" height="3.95" rx="1.4"/>
+      <g class="mi_car_repair_load mi_car_repair_chassis">
+        <g class="mi_car_repair_replay mi_car_repair_chassis" fill="white">
+          <path fill="#22CA91" d="M8.8 1.8h6.4c1.08 0 1.87.58 2.28 1.57l1.39 3.51c.89.5 1.33 1.28 1.33 2.4v2.02c0 1.19-.81 2-2 2H5.8c-1.19 0-2-.81-2-2V9.28c0-1.12.44-1.9 1.33-2.4l1.39-3.51C6.93 2.38 7.72 1.8 8.8 1.8Z"/>
+          <path d="M9.08 3.65h5.84c.52 0 .83.2 1.01.65l.82 2.04c.19.48-.09.91-.61.91H7.86c-.52 0-.8-.43-.61-.91l.82-2.04c.18-.45.49-.65 1.01-.65Z"/>
+          <circle cx="7.25" cy="10.25" r="1.28"/>
+          <circle cx="16.75" cy="10.25" r="1.28"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

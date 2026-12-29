@@ -1416,5 +1416,6 @@ const gallery = {
   "mi_flag_circle": [7, "flag_circle"],
   "mi_emoji_flags": [7, "emoji_flags"],
   "mi_car_crash": [7, "car_crash"],
-  "mi_car_rental": [7, "car_rental"]
+  "mi_car_rental": [7, "car_rental"],
+  "mi_car_repair": [7, "car_repair"]
 }
