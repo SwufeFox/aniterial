@@ -1522,5 +1522,6 @@ const gallery = {
   "mi_currency_franc": [7, "currency_franc"],
   "mi_currency_lira": [7, "currency_lira"],
   "mi_currency_pound": [7, "currency_pound"],
-  "mi_currency_ruble": [7, "currency_ruble"]
+  "mi_currency_ruble": [7, "currency_ruble"],
+  "mi_currency_rupee": [7, "currency_rupee"]
 }
