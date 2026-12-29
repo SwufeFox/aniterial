@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_missed_video_call" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Missed video call">
+  <style>
+    svg.mi_missed_video_call .camera {
+      transform-origin: 10px 12px;
+      --mvc-motion: mi_missed_video_call_recoil;
+    }
+    svg.mi_missed_video_call .lens {
+      transform-origin: 17px 12px;
+      --mvc-motion: mi_missed_video_call_lens;
+    }
+    svg.mi_missed_video_call .trail {
+      --mvc-motion: mi_missed_video_call_trace;
+    }
+    svg.mi_missed_video_call .tip {
+      transform-origin: 4.9px 9.5px;
+      --mvc-motion: mi_missed_video_call_tip;
+    }
+    svg.mi_missed_video_call .mvc-load,
+    svg.mi_missed_video_call:hover .mvc-hover {
+      animation: var(--mvc-motion) .8s cubic-bezier(.34,0,.28,1) both;
+    }
+    @keyframes mi_missed_video_call_recoil {
+      0%, 100% { transform: none; }
+      12% { transform: translate(.28px,-.35px) rotate(2deg) scale(.985,1.025); }
+      27% { transform: translate(.16px,1.28px) rotate(-3deg) scale(1.055,.84); }
+      47% { transform: translate(-.9px,-1.28px) rotate(6deg) scale(.945,1.095); }
+      64% { transform: translate(.33px,.55px) rotate(-2.3deg) scale(1.037,.95); }
+      81% { transform: translate(-.15px,-.21px) rotate(.85deg) scale(.99,1.015); }
+    }
+    @keyframes mi_missed_video_call_lens {
+      0%, 100% { transform: none; }
+      16% { transform: scale(1.06,.94); }
+      29% { transform: translateY(-.32px) scale(.72,1.12); }
+      51% { transform: translateY(.42px) scale(1.19,.86); }
+      66% { transform: translateY(-.18px) scale(.86,1.1); }
+      79% { transform: scale(1.07,.96); }
+      90% { transform: scale(.98,1.02); }
+    }
+    @keyframes mi_missed_video_call_trace {
+      0% { stroke-dashoffset: 16; animation-timing-function: cubic-bezier(.33,.04,.65,1); }
+      47%, 100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_missed_video_call_tip {
+      0%, 38% { transform: scale(0); }
+      51% { transform: scale(1.23); }
+      64% { transform: scale(.91); }
+      77% { transform: scale(1.04); }
+      92%, 100% { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_missed_video_call .mvc-load,
+      svg.mi_missed_video_call:hover .mvc-hover { animation: none; }
+    }
+  </style>
+  <g class="camera mvc-load">
+    <g class="camera mvc-hover">
+      <g class="lens mvc-load">
+        <g class="lens mvc-hover">
+          <path fill="#794CF4" d="M15 10.9Q15 9.93 15.88 9.44L19.85 7.2C21.03 6.54 22.1 7.18 22.1 8.52V15.48C22.1 16.82 21.03 17.46 19.85 16.8L15.88 14.56Q15 14.07 15 13.1Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M9.8 5.3C13.39 5.3 15.18 5.3 16.43 6.56C17.68 7.82 17.7 9.47 17.7 12C17.7 14.53 17.68 16.18 16.43 17.44C15.18 18.7 13.39 18.7 9.8 18.7C6.21 18.7 4.42 18.7 3.17 17.44C1.92 16.18 1.9 14.53 1.9 12C1.9 9.47 1.92 7.82 3.17 6.56C4.42 5.3 6.21 5.3 9.8 5.3Z"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <g class="trail mvc-load">
+          <g class="trail mvc-hover">
+            <path stroke-dasharray="16" d="M15 9.7L10.8 13.9Q10.05 14.65 9.3 13.9L4.9 9.5"/>
+          </g>
+        </g>
+        <g class="tip mvc-load">
+          <g class="tip mvc-hover">
+            <path d="M4.9 13.15V9.5H8.55"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
