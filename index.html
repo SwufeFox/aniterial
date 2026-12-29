@@ -308,12 +308,14 @@ const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 const previewSrc=n=>src(n,reduced.matches?'png':'svg')
 const cache=new Map()
+const recentFiles={}
 // A new gallery revision can reach an edge before its new images are available.
 const retryDelays=[500,1500,3000,6000,12000,24000,40000,60000]
 function retryPreview(img){
  const previous=img.getAttribute('src')
  if(location.protocol==='file:'||!previous?.startsWith('icons/'))return
  const [path,attempt='0']=previous.split('?retry=')
+ if(recentFiles[path]){img.src=recentFiles[path];return}
  const delay=retryDelays[Number(attempt)]
  if(delay===undefined)return
  setTimeout(()=>{
@@ -329,7 +331,7 @@ async function replay(img,n){
   return
  }
  if(location.protocol==='file:'){img.src=src(n)+'?play='+performance.now();return}
- if(!cache.has(n))cache.set(n,fetch(src(n)).then(r=>{if(!r.ok)throw Error();return r.blob()}))
+ if(!cache.has(n))cache.set(n,fetch(recentFiles[src(n)]||src(n)).then(r=>{if(!r.ok)throw Error();return r.blob()}))
  img.dataset.replay=n
  try{
   const blob=await cache.get(n)
@@ -406,6 +408,18 @@ function updateLink(n){
  else url.searchParams.delete('icon')
  if(url.href!==location.href)history.replaceState(null,'',url)
 }
+// Keep the shareable href. A click can save the exact bytes from this revision
+// even while the edge is still receiving its new static assets.
+for(const ext of ['svg','png'])el(ext).addEventListener('click',event=>{
+ const link=event.currentTarget
+ const data=recentFiles[link.getAttribute('href')]
+ if(!data||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+ event.preventDefault()
+ const download=document.createElement('a')
+ download.href=data
+ download.download=link.download
+ download.click()
+})
 function openDetail(n){
  el('officialName').textContent=(official[n]||[]).join(' · ');current=n;el('name').textContent=title(n)
  el('save').setAttribute('aria-pressed',saved.has(n))

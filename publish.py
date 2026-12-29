@@ -1,6 +1,6 @@
 """Publish committed gallery assets with cf CLI, serialized across local commits."""
 from pathlib import Path
-import csv, fcntl, json, re, subprocess as sp, time, sys
+import base64, csv, fcntl, json, re, subprocess as sp, time, sys
 base=Path('.work/publish')
 base.mkdir(parents=True,exist_ok=True)
 lock=(base/'deploy.lock').open('w')
@@ -47,6 +47,16 @@ names = [n for n in order if n in present] + sorted(present - order.keys())
 gallery = {n: [categories.get(n,0), *mapping.get(n,[])] for n in names}
 tag = '<script src="material/gallery.js"></script>'
 assert html.count(tag) == 1
+# An edge can serve the new index before it has all the files in that wave.
+# Include the three most recent exports, with a fixed limit independent of catalog size.
+recent = {}
+for name in names[-3:]:
+ for ext, mime in [('svg', 'image/svg+xml'), ('png', 'image/png')]:
+  path = f'icons/{name}/icon.{ext}'
+  data = base64.b64encode(git('show',rev+':'+path)).decode('ascii')
+  recent[path] = f'data:{mime};base64,{data}'
+assert html.count('const recentFiles={}') == 1
+html = html.replace('const recentFiles={}', 'const recentFiles='+json.dumps(recent))
 html = html.replace(tag, '<script>const gallery = '+json.dumps(gallery).replace('<',r'\u003c')+'</script>')
 assert 'concept.png' not in html
 (assets/'index.html').write_text(html)
