@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_rule_folder" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_rule_folder .folder { --motion:mi_rule_folder_bounce; --pivot:12px 20px }
+    .mi_rule_folder .paper { --motion:mi_rule_folder_peek; --pivot:12px 10px }
+    .mi_rule_folder .check { --motion:mi_rule_folder_draw; --pivot:8px 15.3px; stroke-dasharray:11 13 }
+    .mi_rule_folder .cross { --motion:mi_rule_folder_pop; --pivot:16.3px 15.3px }
+    .mi_rule_folder .play, svg.mi_rule_folder:hover .replay {
+      transform-origin:var(--pivot);
+      animation:var(--motion) .8s cubic-bezier(.3,0,.25,1)
+    }
+    svg.mi_rule_folder:hover .play { animation-duration:0s }
+    @keyframes mi_rule_folder_bounce {
+      0%,100% { transform:none }
+      13% { transform:scale(1.05,.9) }
+      32% { transform:translateY(-.65px) rotate(-2deg) scale(.97,1.06) }
+      49% { transform:rotate(-1deg) scale(1.01,.98) }
+      61% { transform:rotate(2deg) scale(1.04,.93) }
+      74% { transform:rotate(-1deg) scale(.985,1.04) }
+      87% { transform:scale(1.01,.985) }
+    }
+    @keyframes mi_rule_folder_peek {
+      0%,100% { transform:none }
+      16% { transform:translateY(.7px) }
+      37% { transform:translateY(-1.05px) rotate(-2deg) }
+      56% { transform:translateY(.45px) rotate(1deg) }
+      71% { transform:translateY(-.55px) }
+      85% { transform:translateY(.15px) }
+    }
+    @keyframes mi_rule_folder_draw {
+      0%,10% { stroke-dashoffset:11; opacity:0 }
+      15% { opacity:1 }
+      19% { stroke-dashoffset:8; transform:scale(.94) }
+      40% { stroke-dashoffset:0; transform:scale(1.1) }
+      51% { transform:scale(.96) }
+      65%,100% { transform:none; stroke-dashoffset:0 }
+    }
+    @keyframes mi_rule_folder_pop {
+      0%,40% { transform:rotate(-26deg) scale(0) }
+      59% { transform:rotate(5deg) scale(1.18) }
+      71% { transform:rotate(-3deg) scale(.91) }
+      84% { transform:rotate(1deg) scale(1.04) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_rule_folder .play, svg.mi_rule_folder:hover .replay { animation:none }
+    }
+  </style>
+  <g class="folder play">
+    <g class="replay">
+      <path fill="#F6A326" d="M2.15 7.05Q2.15 3.8 5.4 3.8H8.45C9.67 3.8 10.22 4.09 10.97 4.84L12.25 6.1H18.43Q21.85 6.1 21.85 9.52V15.4Q21.85 18.6 18.65 18.6H5.35Q2.15 18.6 2.15 15.4Z"/>
+      <g class="paper play">
+        <g class="replay">
+          <rect x="3.85" y="7.5" width="16.3" height="9" rx="2.25" fill="#FFF8E9"/>
+        </g>
+      </g>
+      <path fill="#FFC649" d="M4.62 9.35H19.38C21.35 9.35 22.3 10.28 22.2 12.17L21.9 16.91C21.76 19.13 20.56 20.2 18.18 20.2H5.82C3.44 20.2 2.24 19.13 2.1 16.91L1.8 12.17C1.7 10.28 2.65 9.35 4.62 9.35Z"/>
+      <rect x="4" y="9.98" width="16" height="1.04" rx=".52" fill="#FFE4A2"/>
+      <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <g class="check play">
+          <g class="replay">
+            <path pathLength="10" d="M5.45 15.5 7.1 17.15 10.75 13.45"/>
+          </g>
+        </g>
+        <g class="cross play">
+          <g class="replay">
+            <path d="M14.5 13.5 18.1 17.1M18.1 13.5 14.5 17.1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

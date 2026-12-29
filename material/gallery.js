@@ -940,5 +940,6 @@ const gallery = {
   "mi_folder_off": [2, "folder_off"],
   "mi_drive_folder_upload": [2, "drive_folder_upload"],
   "mi_drive_file_move_outline": [2, "drive_file_move_outline"],
-  "mi_drive_file_move_rtl": [2, "drive_file_move_rtl"]
+  "mi_drive_file_move_rtl": [2, "drive_file_move_rtl"],
+  "mi_rule_folder": [2, "rule_folder"]
 }
