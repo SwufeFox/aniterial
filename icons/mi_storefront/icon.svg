@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_storefront" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_storefront_shop {
+      --mi_storefront_origin: 12px 21.4px;
+      --mi_storefront_motion: mi_storefront_land .8s;
+    }
+    .mi_storefront_awning {
+      --mi_storefront_origin: 12px 2.6px;
+      --mi_storefront_motion: mi_storefront_unfold .8s;
+    }
+    .mi_storefront_stripe {
+      --mi_storefront_origin: 12px 4.65px;
+      --mi_storefront_motion: mi_storefront_wave .38s var(--mi_storefront_wait);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_storefront .mi_storefront_part > g,
+      svg.mi_storefront:hover .mi_storefront_part {
+        transform-origin: var(--mi_storefront_origin);
+        animation: var(--mi_storefront_motion) cubic-bezier(.32,0,.28,1) both;
+      }
+    }
+    @keyframes mi_storefront_land {
+      0% { transform: translateY(-.78px) scale(.98,1); }
+      18% { transform: scale(1.03,.92); }
+      36% { transform: scale(.985,1.034); }
+      53% { transform: scale(1.01,.985); }
+      69% { transform: scale(.996,1.006); }
+      84%,100% { transform: none; }
+    }
+    @keyframes mi_storefront_unfold {
+      0% { transform: scale(.945,.53); }
+      14% { transform: scale(.955,.46); }
+      41% { transform: scale(1.035,1.115); }
+      58% { transform: scale(.992,.95); }
+      72% { transform: scale(1.004,1.018); }
+      88%,100% { transform: none; }
+    }
+    @keyframes mi_storefront_wave {
+      0%,100% { transform: none; }
+      24% { transform: scaleY(.79); }
+      52% { transform: scaleY(1.15); }
+      77% { transform: scaleY(.955); }
+    }
+  </style>
+  <g class="mi_storefront_part mi_storefront_shop">
+    <g>
+      <path fill="#339CFF" d="M2.6 6.9Q2.6 5.45 4.05 5.45H19.95Q21.4 5.45 21.4 6.9V18.95C21.4 20.48 20.48 21.4 18.95 21.4H5.05C3.52 21.4 2.6 20.48 2.6 18.95Z"/>
+      <g class="mi_storefront_part mi_storefront_awning">
+        <g fill="#FFF">
+          <path fill="#0875EB" d="M4.95 2.6H19.05C20.12 2.6 20.83 3.18 21.15 4.19L22.21 7.6C22.34 8.02 22.4 8.41 22.4 8.77C22.4 10.53 21.12 11.9 19.31 11.9C18.27 11.9 17.45 11.4 16.8 10.64C16.21 11.42 15.36 11.9 14.4 11.9C13.44 11.9 12.57 11.42 12 10.64C11.43 11.42 10.56 11.9 9.6 11.9C8.64 11.9 7.79 11.42 7.2 10.64C6.55 11.4 5.73 11.9 4.69 11.9C2.88 11.9 1.6 10.53 1.6 8.77C1.6 8.41 1.66 8.02 1.79 7.6L2.85 4.19C3.17 3.18 3.88 2.6 4.95 2.6Z"/>
+          <g class="mi_storefront_part mi_storefront_stripe" style="--mi_storefront_wait:.22s">
+            <g><path d="M4.78 4.65H6.91L6.24 8.66C6.12 9.39 5.62 9.88 4.92 9.88C4 9.88 3.4 9.05 3.68 8.17Z"/></g>
+          </g>
+          <g class="mi_storefront_part mi_storefront_stripe" style="--mi_storefront_wait:.285s">
+            <g><path d="M8.85 4.65H11V8.51C11 9.3 10.42 9.88 9.64 9.88C8.79 9.88 8.15 9.18 8.28 8.32Z"/></g>
+          </g>
+          <g class="mi_storefront_part mi_storefront_stripe" style="--mi_storefront_wait:.35s">
+            <g><path d="M15.15 4.65H13V8.51C13 9.3 13.58 9.88 14.36 9.88C15.21 9.88 15.85 9.18 15.72 8.32Z"/></g>
+          </g>
+          <g class="mi_storefront_part mi_storefront_stripe" style="--mi_storefront_wait:.415s">
+            <g><path d="M19.22 4.65H17.09L17.76 8.66C17.88 9.39 18.38 9.88 19.08 9.88C20 9.88 20.6 9.05 20.32 8.17Z"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

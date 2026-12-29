@@ -1491,5 +1491,6 @@ const gallery = {
   "mi_business": [7, "business"],
   "mi_store_mall_directory": [7, "store_mall_directory"],
   "mi_account_balance": [7, "account_balance"],
-  "mi_store": [7, "store"]
+  "mi_store": [7, "store"],
+  "mi_storefront": [7, "storefront"]
 }
