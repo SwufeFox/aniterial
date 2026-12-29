@@ -1322,5 +1322,6 @@ const gallery = {
   "mi_wb_shade": [4, "wb_shade"],
   "mi_wb_sunny": [4, "wb_sunny"],
   "mi_wb_twighlight": [4, "wb_twighlight"],
-  "mi_wb_twilight": [4, "wb_twilight"]
+  "mi_wb_twilight": [4, "wb_twilight"],
+  "mi_flash_auto": [4, "flash_auto"]
 }
