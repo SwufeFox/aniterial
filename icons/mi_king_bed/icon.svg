@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_king_bed" width="128" height="128" viewBox="0 0 24 24" fill="#F59A17">
+  <style>
+    .mi_king_bed_frame { --mi_king_bed_action:mi_king_bed_give; transform-origin:12px 17.5px }
+    .mi_king_bed_pillow { --mi_king_bed_action:mi_king_bed_puff; transform-origin:8.3px 10.2px }
+    .mi_king_bed_mattress { --mi_king_bed_action:mi_king_bed_spring; transform-origin:12px 19.6px }
+    .mi_king_bed_surface { --mi_king_bed_action:mi_king_bed_sag }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_king_bed .mi_king_bed_move {
+        animation:var(--mi_king_bed_action) calc(800ms - var(--mi_king_bed_lag,0ms)) ease-in-out var(--mi_king_bed_lag,0ms)
+      }
+      svg.mi_king_bed:hover .mi_king_bed_move {
+        animation-name:var(--mi_king_bed_action),var(--mi_king_bed_action)
+      }
+    }
+    @keyframes mi_king_bed_spring {
+      0%,100% { transform:none }
+      23% { transform:scale(1.055,.89) }
+      44% { transform:scale(.974,1.062) }
+      63% { transform:scale(1.018,.967) }
+      81% { transform:scale(.994,1.012) }
+    }
+    @keyframes mi_king_bed_sag {
+      22% { d:path("M4.2 10.2C6.8 10.2 8.3 12.1 12 12.1S17.2 10.2 19.8 10.2Q22.45 10.2 22.45 12.85V15.55Q22.45 17.55 20.45 17.55H3.55Q1.55 17.55 1.55 15.55V12.85Q1.55 10.2 4.2 10.2Z") }
+      43% { d:path("M4.2 10.2C6.8 10.2 8.3 9.4 12 9.4S17.2 10.2 19.8 10.2Q22.45 10.2 22.45 12.85V15.55Q22.45 17.55 20.45 17.55H3.55Q1.55 17.55 1.55 15.55V12.85Q1.55 10.2 4.2 10.2Z") }
+      63% { d:path("M4.2 10.2C6.8 10.2 8.3 10.6 12 10.6S17.2 10.2 19.8 10.2Q22.45 10.2 22.45 12.85V15.55Q22.45 17.55 20.45 17.55H3.55Q1.55 17.55 1.55 15.55V12.85Q1.55 10.2 4.2 10.2Z") }
+      81% { d:path("M4.2 10.2C6.8 10.2 8.3 10.06 12 10.06S17.2 10.2 19.8 10.2Q22.45 10.2 22.45 12.85V15.55Q22.45 17.55 20.45 17.55H3.55Q1.55 17.55 1.55 15.55V12.85Q1.55 10.2 4.2 10.2Z") }
+    }
+    @keyframes mi_king_bed_give {
+      0%,100% { transform:none }
+      27% { transform:scale(1.018,.94) }
+      49% { transform:scale(.99,1.031) }
+      68% { transform:scale(1.006,.985) }
+      84% { transform:scale(1,1.005) }
+    }
+    @keyframes mi_king_bed_puff {
+      0%,100% { transform:none }
+      27% { transform:translateY(.57px) rotate(8deg) scale(1.045,.88) }
+      50% { transform:translateY(-.48px) rotate(-6deg) scale(.96,1.09) }
+      68% { transform:translateY(.22px) rotate(3deg) scale(1.025,.95) }
+      85% { transform:translateY(-.09px) rotate(-1.2deg) scale(.99,1.018) }
+    }
+  </style>
+  <g>
+    <path d="M2.6 16.65H5.9L5.15 18.99C4.88 19.86 3.62 19.86 3.35 18.99Z"/>
+    <path d="M18.1 16.65H21.4L20.65 18.99C20.38 19.86 19.12 19.86 18.85 18.99Z"/>
+  </g>
+  <g class="mi_king_bed_frame mi_king_bed_move">
+    <rect x="3.55" y="4.55" width="16.9" height="10.5" rx="2.55"/>
+    <g class="mi_king_bed_pillow mi_king_bed_move" style="--mi_king_bed_lag:18ms">
+      <rect x="5.5" y="6.5" width="5.6" height="7.8" rx="1.35" fill="#fff"/>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="mi_king_bed_pillow mi_king_bed_move" style="--mi_king_bed_lag:76ms">
+        <rect x="5.5" y="6.5" width="5.6" height="7.8" rx="1.35" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_king_bed_mattress mi_king_bed_move" fill="#FFC544">
+    <path class="mi_king_bed_surface mi_king_bed_move" d="M4.2 10.2C6.8 10.2 8.3 10.2 12 10.2S17.2 10.2 19.8 10.2Q22.45 10.2 22.45 12.85V15.55Q22.45 17.55 20.45 17.55H3.55Q1.55 17.55 1.55 15.55V12.85Q1.55 10.2 4.2 10.2Z"/>
+  </g>
+</svg>
