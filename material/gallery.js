@@ -577,5 +577,6 @@ const gallery = {
   "mi_settings_voice": [5, "settings_voice"],
   "mi_build_circle": [1, "build_circle"],
   "mi_web": [5, "web"],
-  "mi_web_asset": [5, "web_asset"]
+  "mi_web_asset": [5, "web_asset"],
+  "mi_web_asset_off": [5, "web_asset_off"]
 }
