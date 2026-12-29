@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_scanner">
+  <style>
+    svg.mi_scanner .load, svg.mi_scanner:hover .replay {
+      transform-origin: var(--pivot, 0 0);
+      animation: var(--motion) .8s ease-in-out;
+    }
+    svg.mi_scanner:hover .load { animation-duration: 0s }
+    @keyframes mi_scanner_press {
+      0%,27%,52%,100% { transform: scale(1) }
+      34% { transform: scale(1.055,.89) }
+      43% { transform: scale(.99,1.03) }
+      59% { transform: scale(1.024,.95) }
+      72% { transform: scale(.977,1.045) }
+      84% { transform: scale(1.012,.98) }
+    }
+    @keyframes mi_scanner_lid {
+      0%,100% { transform: rotate(0deg) }
+      9% { transform: rotate(2.5deg); animation-timing-function: cubic-bezier(.5,0,.87,.48) }
+      29%,59% { transform: rotate(-20deg); animation-timing-function: cubic-bezier(.18,.62,.45,1) }
+      76% { transform: rotate(4.5deg) }
+      87% { transform: rotate(-1.8deg) }
+      95% { transform: rotate(.55deg) }
+    }
+    @keyframes mi_scanner_flash {
+      0%,30% { transform: translateX(0); animation-timing-function: linear }
+      59%,100% { transform: translateX(26px) }
+    }
+    @keyframes mi_scanner_status {
+      0%,23%,100% { transform: scale(1); fill: white }
+      35%,49% { transform: scale(.76); fill: #a3d1ff }
+      62% { transform: scale(1.22); fill: white }
+      73% { transform: scale(.93) }
+      84% { transform: scale(1.05) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_scanner .load, svg.mi_scanner:hover .replay { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_scanner_cover">
+      <rect x="1.8" y="9.1" width="20.05" height="3.4" rx="1.7"/>
+    </clipPath>
+  </defs>
+  <g class="load" style="--motion:mi_scanner_press;--pivot:12px 20.35px">
+    <g class="replay">
+      <path fill="#9acfff" d="M18.7 10.8h3.15v3.4H18.7z"/>
+      <g class="load" style="--motion:mi_scanner_lid;--pivot:20.15px 10.8px">
+        <g class="replay">
+          <g transform="rotate(20 20.15 10.8)">
+            <rect x="1.8" y="9.1" width="20.05" height="3.4" rx="1.7" fill="#9acfff"/>
+            <g clip-path="url(#mi_scanner_cover)">
+              <g class="load" style="--motion:mi_scanner_flash">
+                <g class="replay">
+                  <path fill="white" opacity=".85" d="M-2.6 9H-.85l-1.3 3.6H-3.9zm2.45 0h.7l-1.3 3.6h-.7z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path fill="#339cff" d="M5 11.9h14c2.23 0 3.35 1.1 3.35 3.35V17c0 2.23-1.12 3.35-3.35 3.35H5c-2.23 0-3.35-1.12-3.35-3.35v-1.75C1.65 13 2.77 11.9 5 11.9Z"/>
+      <path fill="#baddff" d="M18.75 11.9H19c1.64 0 2.66.59 3.1 1.8h-1.35c-1.23 0-1.9-.58-2-1.8Z"/>
+      <g fill="white" class="load" style="--motion:mi_scanner_status;--pivot:5.4px 16.125px">
+        <g class="replay">
+          <rect x="4.05" y="14.775" width="2.7" height="2.7" rx=".74"/>
+        </g>
+      </g>
+      <rect x="8.45" y="14.95" width="11.5" height="2.35" rx="1.175" fill="white"/>
+    </g>
+  </g>
+</svg>
