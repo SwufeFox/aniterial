@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_airline_seat_flat" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_airline_seat_flat_level {
+      0%   { transform: rotate(13deg) }
+      12%  { transform: rotate(15deg) }
+      52%  { transform: rotate(-2.4deg) }
+      74%  { transform: rotate(.8deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes mi_airline_seat_flat_cushion {
+      0%, 24% { transform: scale(.99,1.04) }
+      48%  { transform: translateY(-.24px) scale(.99,1.07) }
+      58%  { transform: translateY(.16px) scale(1.02,.9) }
+      76%  { transform: scale(.995,1.035) }
+      100% { transform: none }
+    }
+    @keyframes mi_airline_seat_flat_nod {
+      0%, 24% { transform: translateY(-.25px) }
+      51%  { transform: translateY(-.85px) scale(.96,1.04) }
+      64%  { transform: translateY(.2px) scale(1.075,.89) }
+      79%  { transform: translateY(-.23px) scale(.975,1.03) }
+      91%  { transform: scale(1.015,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_airline_seat_flat_tray {
+        transform-origin: 12px 14.7px;
+        --mi_airline_seat_flat_motion: mi_airline_seat_flat_level;
+      }
+      .mi_airline_seat_flat_cover {
+        transform-origin: 15.65px 12.5px;
+        --mi_airline_seat_flat_motion: mi_airline_seat_flat_cushion;
+      }
+      .mi_airline_seat_flat_head {
+        transform-origin: 4.85px 12.5px;
+        --mi_airline_seat_flat_motion: mi_airline_seat_flat_nod;
+      }
+      .mi_airline_seat_flat_load,
+      svg.mi_airline_seat_flat:hover .mi_airline_seat_flat_replay {
+        animation: var(--mi_airline_seat_flat_motion) .8s cubic-bezier(.36,0,.28,1);
+      }
+      svg.mi_airline_seat_flat:hover .mi_airline_seat_flat_load { animation-duration: 0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <path fill="#FF8700" d="M8 15.3Q8 14 9.3 14H14.7Q16 14 16 15.3V16.65Q16 17.8 14.85 17.8H9.15Q8 17.8 8 16.65Z"/>
+  <g class="mi_airline_seat_flat_tray mi_airline_seat_flat_load" fill="#FFC544">
+    <g class="mi_airline_seat_flat_tray mi_airline_seat_flat_replay">
+      <rect fill="#FF8700" x="1.8" y="13.65" width="20.4" height="2.1" rx="1.05"/>
+      <g class="mi_airline_seat_flat_cover mi_airline_seat_flat_load">
+        <g class="mi_airline_seat_flat_cover mi_airline_seat_flat_replay">
+          <path d="M9.1 8.55A2.15 2.15 0 0 1 11.25 6.4H18.2A4 4 0 0 1 22.2 10.4V11.95Q22.2 12.5 21.65 12.5H9.65Q9.1 12.5 9.1 11.95Z"/>
+        </g>
+      </g>
+      <g class="mi_airline_seat_flat_head mi_airline_seat_flat_load">
+        <g class="mi_airline_seat_flat_head mi_airline_seat_flat_replay">
+          <circle cx="4.85" cy="9.45" r="3.05"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
