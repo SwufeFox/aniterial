@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fire_hydrant" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_fire_hydrant_body, svg.mi_fire_hydrant:hover .mi_fire_hydrant_body_replay {
+        transform-origin: 12px 22.35px;
+        animation: mi_fire_hydrant_rock .8s ease-in-out;
+      }
+      .mi_fire_hydrant_valve, svg.mi_fire_hydrant:hover .mi_fire_hydrant_valve_replay {
+        transform-origin: 12px 4.55px;
+        animation: mi_fire_hydrant_twist .8s cubic-bezier(.35,0,.24,1);
+      }
+      .mi_fire_hydrant_band, svg.mi_fire_hydrant:hover .mi_fire_hydrant_band_replay {
+        transform-origin: 12px 14.6px;
+        animation: mi_fire_hydrant_pulse .8s ease-in-out;
+      }
+      svg.mi_fire_hydrant:hover .mi_fire_hydrant_start { animation-duration: 0s }
+    }
+    @keyframes mi_fire_hydrant_twist {
+      0%, 100% { transform: rotate(0deg) }
+      10% { transform: rotate(-6deg) }
+      26% { transform: rotate(18deg) }
+      37% { transform: rotate(14deg) }
+      53% { transform: rotate(-6deg) }
+      69% { transform: rotate(3deg) }
+      84% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_fire_hydrant_rock {
+      0%, 14%, 100% { transform: rotate(0deg) scale(1) }
+      32% { transform: rotate(-1deg) scale(1.07,.925) }
+      49% { transform: rotate(5deg) scale(.97,1.025) }
+      67% { transform: rotate(-2.8deg) scale(1.025,.978) }
+      83% { transform: rotate(1.1deg) scale(.995,1.007) }
+    }
+    @keyframes mi_fire_hydrant_pulse {
+      0%, 24%, 100% { transform: scale(1) }
+      39% { transform: scale(1.13,.91) }
+      55% { transform: scale(.94,1.09) }
+      72% { transform: scale(1.04,.97) }
+      87% { transform: scale(.99,1.01) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_fire_hydrant_body mi_fire_hydrant_start">
+    <g class="mi_fire_hydrant_body_replay">
+      <path d="M10.5 6.1h3v.6c2.04.55 3.64 1.95 4.02 3.65.06.3-.09.45-.38.45H6.86c-.29 0-.44-.15-.38-.45.38-1.7 1.98-3.1 4.02-3.65Z"/>
+      <g class="mi_fire_hydrant_band mi_fire_hydrant_start">
+        <g class="mi_fire_hydrant_band_replay">
+          <rect x="6.45" y="12.12" width="11.1" height="4.96" rx=".38" fill="#FFC544"/>
+        </g>
+      </g>
+      <path d="M6.85 18.4h10.3q.4 0 .4.4v1.05a2.5 2.5 0 0 1-2.5 2.5h-6.1a2.5 2.5 0 0 1-2.5-2.5v-1.05q0-.4.4-.4Z"/>
+      <g class="mi_fire_hydrant_valve mi_fire_hydrant_start">
+        <g class="mi_fire_hydrant_valve_replay">
+          <path d="M4.46 3.99 10.5 2.9v3.3L4.46 5.11Q4.1 5.05 4.1 4.7v-.3q0-.35.36-.41Z"/>
+          <path d="M13.6 2.93c1.28-.23 2.68-.63 3.99-1.11.38-.14.66.03.66.45v4.56c0 .42-.28.59-.66.45-1.31-.48-2.71-.88-3.99-1.11Z"/>
+          <circle cx="12" cy="4.55" r="2.85"/>
+          <circle cx="12" cy="4.55" r="1.19" fill="#FFC544"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
