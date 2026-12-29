@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_music_video" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_music_video_bounce {
+      0%,100% { transform:none }
+      12% { transform:translate(-.55px,1px) rotate(-5deg) scale(1.14,.8) }
+      32% { transform:translate(.9px,-1.12px) rotate(13deg) scale(.96,1.03) }
+      49% { transform:translate(1.1px,1.02px) rotate(4deg) scale(1.12,.81) }
+      66% { transform:translate(-.4px,-.48px) rotate(-6deg) scale(.98,1.02) }
+      79% { transform:translate(-.3px,.42px) rotate(-2deg) scale(1.05,.93) }
+      91% { transform:translate(.08px,-.14px) rotate(2deg) }
+    }
+    @keyframes mi_music_video_pulse {
+      0%,6%,100% { transform:none }
+      16% { transform:translateY(.4px) scale(1.055,.94) }
+      34% { transform:translateY(-.42px) scale(.95,1.09) }
+      54% { transform:translateY(.36px) scale(1.065,.93) }
+      70% { transform:translateY(-.2px) scale(.98,1.045) }
+      84% { transform:translateY(.1px) scale(1.022,.98) }
+      94% { transform:scale(.994,1.01) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_music_video .mi_music_video_note { --mi_music_video_action:mi_music_video_bounce }
+      svg.mi_music_video .mi_music_video_rim { --mi_music_video_action:mi_music_video_pulse }
+      svg.mi_music_video .mi_music_video_intro,
+      svg.mi_music_video:hover > g {
+        transform-origin:12px 12px;
+        animation:var(--mi_music_video_action) .8s cubic-bezier(.37,0,.32,1);
+      }
+      svg.mi_music_video:hover .mi_music_video_intro { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_music_video_rim">
+    <g class="mi_music_video_intro">
+      <rect x="2.7" y="4.65" width="18.6" height="14.7" rx="2.5" fill="none" stroke="#FF4769" stroke-width="2.2"/>
+    </g>
+  </g>
+  <g class="mi_music_video_note">
+    <g class="mi_music_video_intro">
+      <path fill="#E52450" d="M11.1 8.5c0-.64.51-1.15 1.15-1.15h2.9a1.15 1.15 0 0 1 0 2.3h-2.4v4.6a2.4 2.4 0 1 1-2.4-2.4c.26 0 .51.04.75.12Z"/>
+    </g>
+  </g>
+</svg>
