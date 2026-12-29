@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_solar_power" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_solar_power_shine {
+      0%, 76%, 100% { transform: none }
+      10% { transform: scale(1.065,.82) }
+      23% { transform: scale(.95,1.15) }
+      38% { transform: scale(1.035,.94) }
+      54% { transform: scale(.99,1.025) }
+    }
+    @keyframes mi_solar_power_beam {
+      0%, 78%, 100% { transform: none }
+      13% { transform: translateY(-.13px) scale(1.1,.76) }
+      32% { transform: translateY(.35px) scale(.92,1.12) }
+      48% { transform: translateY(-.1px) scale(1.045,.94) }
+      64% { transform: translateY(.07px) scale(.98,1.03) }
+    }
+    @keyframes mi_solar_power_charge {
+      0%, 100% { transform: none; fill: currentColor }
+      21% { transform: rotate(-8deg) scale(.94,.48); fill: currentColor }
+      41% { transform: rotate(2deg) scale(1.025,1.085); fill: #FFDE7B }
+      62% { transform: rotate(-1deg) scale(.99,.95); fill: #FFC544 }
+      80% { transform: rotate(.4deg) scale(1,1.02); fill: currentColor }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_solar_power_disk, svg.mi_solar_power:hover .mi_solar_power_disk > g {
+        transform-origin: 12px 1.55px;
+        animation: mi_solar_power_shine .8s ease-in-out;
+      }
+      .mi_solar_power_ray, svg.mi_solar_power:hover .mi_solar_power_ray > g {
+        transform-origin: 0 0;
+        animation: mi_solar_power_beam calc(.8s - var(--beam)) ease-in-out var(--beam);
+      }
+      .mi_solar_power_cell, svg.mi_solar_power:hover .mi_solar_power_cell > g {
+        transform-origin: var(--hinge);
+        animation: mi_solar_power_charge calc(.8s - var(--hit)) ease-in-out var(--hit);
+      }
+    }
+  </style>
+  <g class="mi_solar_power_disk">
+    <g>
+      <path fill="#FFC544" d="M7.1 1.55h9.8c.34 0 .55.25.51.6C17.11 4.88 14.8 7 12 7S6.89 4.88 6.59 2.15c-.04-.35.17-.6.51-.6Z"/>
+      <path d="M12.14 5.69c1.65-.06 3.08-1.12 3.69-2.59" fill="none" stroke="#FF982C" stroke-width=".94" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#FFC544" stroke-width="2.05" stroke-linecap="round">
+    <g transform="translate(4.21 2.86) rotate(90)" style="--beam:70ms">
+      <g class="mi_solar_power_ray"><g><path d="M0 0v1.3"/></g></g>
+    </g>
+    <g transform="translate(19.79 2.86) rotate(-90)" style="--beam:70ms">
+      <g class="mi_solar_power_ray"><g><path d="M0 0v1.3"/></g></g>
+    </g>
+    <g transform="translate(6.15 7) rotate(45)" style="--beam:110ms">
+      <g class="mi_solar_power_ray"><g><path d="M0 0v1.36"/></g></g>
+    </g>
+    <g transform="translate(17.85 7) rotate(-45)" style="--beam:110ms">
+      <g class="mi_solar_power_ray"><g><path d="M0 0v1.36"/></g></g>
+    </g>
+    <g transform="translate(12 9.06)" style="--beam:150ms">
+      <g class="mi_solar_power_ray"><g><path d="M0 0v1.2"/></g></g>
+    </g>
+  </g>
+  <g color="#FFB13A" fill="currentColor" style="--hinge:7.3px 14.5px">
+    <g class="mi_solar_power_cell" style="--hit:215ms">
+      <g><path d="M5.83 12.55h4.87q.65 0 .65.65v2.71q0 .59-.59.59H4.11c-.54 0-.88-.42-.7-.94l.68-1.81c.28-.75.79-1.2 1.74-1.2Z"/></g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="mi_solar_power_cell" style="--hit:260ms">
+        <g><path d="M5.83 12.55h4.87q.65 0 .65.65v2.71q0 .59-.59.59H4.11c-.54 0-.88-.42-.7-.94l.68-1.81c.28-.75.79-1.2 1.74-1.2Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g color="#FF982C" fill="currentColor" style="--hinge:6.5px 20.1px">
+    <g class="mi_solar_power_cell" style="--hit:335ms">
+      <g><path d="M3.31 17.8h7.45q.59 0 .59.59v3.36q0 .7-.7.7H2.9c-1.02 0-1.6-.84-1.26-1.82l.81-2.2q.23-.63.86-.63Z"/></g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="mi_solar_power_cell" style="--hit:390ms">
+        <g><path d="M3.31 17.8h7.45q.59 0 .59.59v3.36q0 .7-.7.7H2.9c-1.02 0-1.6-.84-1.26-1.82l.81-2.2q.23-.63.86-.63Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
