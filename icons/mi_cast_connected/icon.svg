@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cast_connected" width="128" height="128" viewBox="0 0 24 24" fill="#1166EA">
+  <style>
+    .mi_cast_connected .receiver { --motion: mi_cast_connected_receive; --pivot: 12px 12px }
+    .mi_cast_connected .screen { --motion: mi_cast_connected_light; --pivot: 12px 12px }
+    .mi_cast_connected .source { --motion: mi_cast_connected_send; --pivot: 2.7px 19.3px }
+    .mi_cast_connected .near { --motion: mi_cast_connected_near; --pivot: 1.5px 20.4px }
+    .mi_cast_connected .far { --motion: mi_cast_connected_far; --pivot: 1.5px 20.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_cast_connected .part, svg.mi_cast_connected:hover .part > g {
+        transform-box: view-box;
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.28,.05,.28,1);
+      }
+    }
+    @keyframes mi_cast_connected_send {
+      0%,52%,100% { transform: scale(1) }
+      10% { transform: scale(1.14,.68) }
+      21% { transform: scale(.92,1.19) }
+      34% { transform: scale(1.07,.94) }
+    }
+    @keyframes mi_cast_connected_near {
+      0%,13% { opacity: 0; transform: scale(.64) }
+      30% { opacity: 1; transform: scale(1.11) }
+      45% { transform: scale(.96) }
+      60%,100% { opacity: 1; transform: scale(1) }
+    }
+    @keyframes mi_cast_connected_far {
+      0%,28% { opacity: 0; transform: scale(.73) }
+      48% { opacity: 1; transform: scale(1.055) }
+      61% { transform: scale(.975) }
+      75%,100% { opacity: 1; transform: scale(1) }
+    }
+    @keyframes mi_cast_connected_light {
+      0%,43% { clip-path: circle(9px at 1.5px 20.4px); transform: scale(.98) }
+      71% { clip-path: circle(25px at 1.5px 20.4px); transform: scale(1.045,1.06) }
+      85% { transform: scale(.985,.98) }
+      100% { clip-path: circle(25px at 1.5px 20.4px); transform: scale(1) }
+    }
+    @keyframes mi_cast_connected_receive {
+      0%,49%,100% { transform: scale(1) }
+      60% { transform: scale(1.025,.956) }
+      72% { transform: scale(.987,1.05) }
+      86% { transform: scale(1.01,.986) }
+    }
+  </style>
+  <g class="part receiver">
+    <g>
+      <path fill="none" stroke="#339CFF" stroke-width="2.25" stroke-linecap="round"
+            d="M2.625 8.25V7.6A2.875 2.875 0 0 1 5.5 4.725H18.5A2.875 2.875 0 0 1 21.375 7.6V16.4A2.875 2.875 0 0 1 18.5 19.275H13.65"/>
+      <g class="part screen">
+        <g>
+          <path d="M4.95 9.33V8.55Q4.95 7.05 6.45 7.05H17.55Q19.05 7.05 19.05 8.55V15.45Q19.05 16.95 17.55 16.95H12.57Q12.01 16.95 11.8 16.41A11.05 11.05 0 0 0 5.49 10.1Q4.95 9.89 4.95 9.33Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="part source">
+    <g>
+      <path d="M1.5 17.98Q1.5 17.3 2.18 17.4A2.83 2.83 0 0 1 4.5 19.72Q4.6 20.4 3.92 20.4H2.2Q1.5 20.4 1.5 19.7Z"/>
+    </g>
+  </g>
+  <g stroke="#1166EA" stroke-width="2" stroke-linecap="round" fill="none">
+    <g class="part near">
+      <g><path d="M2.5 15.05A5.47 5.47 0 0 1 6.85 19.4"/></g>
+    </g>
+    <g class="part far">
+      <g><path d="M2.5 11.7A8.76 8.76 0 0 1 10.2 19.4"/></g>
+    </g>
+  </g>
+</svg>
