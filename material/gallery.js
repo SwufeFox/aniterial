@@ -69,7 +69,7 @@ const gallery = {
   "More": [0, "more_horiz", "keyboard_control"],
   "Music": [0, "music_note"],
   "PartyPopper": [0, "celebration"],
-  "Pause": [0, "pause"],
+  "Pause": [0],
   "Pin": [0, "push_pin"],
   "Plan": [0, "checklist"],
   "Play": [0, "play_circle"],
@@ -445,5 +445,6 @@ const gallery = {
   "mi_person_search": [3, "person_search"],
   "mi_person_off": [3, "person_off"],
   "mi_person_add": [3, "person_add"],
-  "mi_remember_me": [3, "remember_me"]
+  "mi_remember_me": [3, "remember_me"],
+  "mi_pause": [4, "pause"]
 }
