@@ -1536,5 +1536,6 @@ const gallery = {
   "mi_price_change": [7, "price_change"],
   "mi_price_check": [7, "price_check"],
   "mi_savings": [7, "savings"],
-  "mi_token": [7, "token"]
+  "mi_token": [7, "token"],
+  "mi_generating_tokens": [7, "generating_tokens"]
 }
