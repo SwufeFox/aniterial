@@ -1105,5 +1105,6 @@ const gallery = {
   "mi_leaderboard": [2, "leaderboard"],
   "mi_waterfall_chart": [2, "waterfall_chart"],
   "mi_area_chart": [2, "area_chart"],
-  "mi_auto_graph": [2, "auto_graph"]
+  "mi_auto_graph": [2, "auto_graph"],
+  "mi_multiline_chart": [2, "multiline_chart"]
 }

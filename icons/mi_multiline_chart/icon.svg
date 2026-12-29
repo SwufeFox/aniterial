@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_multiline_chart" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_multiline_chart_sweep {
+      0%   { stroke-dashoffset: 90; transform: scale(.86,.74) }
+      32%  { stroke-dashoffset: 37; transform: scale(1.02,1.1) }
+      56%  { stroke-dashoffset: 18; transform: scale(.98,.87) }
+      75%  { stroke-dashoffset: 0; transform: scale(1.03,1.15) }
+      89%  { stroke-dashoffset: 0; transform: scale(.99,.96) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_multiline_chart_climb {
+      0%   { stroke-dashoffset: 93; transform: scale(.95,.85) }
+      12%  { stroke-dashoffset: 91; transform: scale(.9,.67) }
+      32%  { stroke-dashoffset: 64; transform: scale(1,1.06) }
+      46%  { stroke-dashoffset: 44; transform: scale(.97,.86) }
+      63%  { stroke-dashoffset: 0; transform: scale(1.02,1.14) }
+      77%  { stroke-dashoffset: 0; transform: scale(.986,.94) }
+      89%  { stroke-dashoffset: 0; transform: scale(1.005,1.025) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_multiline_chart .mi_multiline_chart_arc,
+      svg.mi_multiline_chart:hover .mi_multiline_chart_arc_replay {
+        transform-origin: 2.9px 8px;
+        animation: mi_multiline_chart_sweep .8s cubic-bezier(.32,.04,.4,1) both;
+      }
+      svg.mi_multiline_chart .mi_multiline_chart_rise,
+      svg.mi_multiline_chart:hover .mi_multiline_chart_rise_replay {
+        transform-origin: 2.9px 18px;
+        animation: mi_multiline_chart_climb .8s cubic-bezier(.32,.04,.4,1) both;
+      }
+    }
+  </style>
+  <g class="mi_multiline_chart_arc" stroke="#08A875">
+    <g class="mi_multiline_chart_arc_replay">
+      <path pathLength="100" stroke-dasharray="102 104" d="M2.9 8C4.85 6.48 7.12 5.64 9.5 5.64C14.68 5.64 19 10.12 20 16"/>
+    </g>
+  </g>
+  <g class="mi_multiline_chart_rise" stroke="#22CA91">
+    <g class="mi_multiline_chart_rise_replay">
+      <path pathLength="100" stroke-dasharray="102 104" d="M2.9 18 9.55 11.5 13.65 15.5 21.1 7"/>
+    </g>
+  </g>
+</svg>
