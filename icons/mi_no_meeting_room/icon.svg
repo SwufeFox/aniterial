@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_meeting_room" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_no_meeting_room_leaf, svg.mi_no_meeting_room:hover .mi_no_meeting_room_leaf > g {
+      transform-origin: 5.1px 12px;
+      animation: mi_no_meeting_room_swing .8s ease-in-out;
+    }
+    .mi_no_meeting_room_knob, svg.mi_no_meeting_room:hover .mi_no_meeting_room_knob > g {
+      transform-origin: 8.95px 14.9px;
+      animation: mi_no_meeting_room_turn .8s ease-in-out;
+    }
+    .mi_no_meeting_room_slash, svg.mi_no_meeting_room:hover .mi_no_meeting_room_slash > g {
+      transform-origin: 2.9px 2.9px;
+      animation: mi_no_meeting_room_strike .8s cubic-bezier(.35,0,.22,1);
+    }
+    @keyframes mi_no_meeting_room_swing {
+      0%, 100% { transform: scale(1); }
+      23% { transform: scale(.79,1.035); }
+      48% { transform: scale(1.12,.966); }
+      68% { transform: scale(.951,1.018); }
+      85% { transform: scale(1.014,.994); }
+    }
+    @keyframes mi_no_meeting_room_turn {
+      0%, 8%, 100% { transform: rotate(0) scale(1); }
+      28% { transform: rotate(-19deg) scale(1.1,.91); }
+      54% { transform: rotate(12deg) scale(.94,1.09); }
+      74% { transform: rotate(-5deg) scale(1.035,.99); }
+    }
+    @keyframes mi_no_meeting_room_strike {
+      0%, 13% { stroke-dashoffset: 29; transform: scale(1); }
+      61% { stroke-dashoffset: 0; transform: scale(1.021); }
+      78% { stroke-dashoffset: 0; transform: scale(.986); }
+      100% { stroke-dashoffset: 0; transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_no_meeting_room g { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_meeting_room_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24" mask-type="luminance">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_no_meeting_room_slash">
+        <g>
+          <path d="M2.9 2.9 21.1 21.1" stroke="black" stroke-width="4.9" stroke-linecap="round" stroke-dasharray="27 32"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_no_meeting_room_gap)">
+    <path fill="#7045E8" d="M9.3 3.65h8.25c1.28 0 2.1.82 2.1 2.1v12.78a1.1 1.1 0 0 1-2.2 0V6.6a.75.75 0 0 0-.75-.75H9.3Z"/>
+    <rect x="3.05" y="18.9" width="5.5" height="2.04" rx="1.02" fill="#977AFF"/>
+    <g class="mi_no_meeting_room_leaf">
+      <g>
+        <path fill="#977AFF" d="M5.1 5.96c0-.74.35-1.24 1.05-1.48l5.78-1.97c1.24-.42 2.27.34 2.27 1.67v15.54c0 1.23-.84 1.96-2.05 1.85l-7.05-.63Z"/>
+        <g class="mi_no_meeting_room_knob">
+          <g>
+            <rect x="8" y="13.6" width="1.9" height="2.6" rx=".64" fill="white"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_no_meeting_room_slash">
+    <g>
+      <path d="M2.9 2.9 21.1 21.1" stroke="#7045E8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="27 32"/>
+    </g>
+  </g>
+</svg>
