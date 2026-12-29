@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sports_score" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_sports_score_flick {
+      0%, 100% { transform: none }
+      12% { transform: rotate(-2deg) scale(.93,.915) }
+      27% { transform: rotate(2deg) scale(1.04,1.026) }
+      46% { transform: rotate(-.8deg) scale(.985,.986) }
+      66% { transform: rotate(.35deg) scale(1.005,1.006) }
+    }
+    @keyframes mi_sports_score_reflick {
+      0%, 100% { transform: none }
+      12% { transform: rotate(-2deg) scale(.93,.915) }
+      27% { transform: rotate(2deg) scale(1.04,1.026) }
+      46% { transform: rotate(-.8deg) scale(.985,.986) }
+      66% { transform: rotate(.35deg) scale(1.005,1.006) }
+    }
+    @keyframes mi_sports_score_wave {
+      0%, 100% { transform: skewY(0deg) }
+      21% { transform: skewY(calc(38deg * var(--s))) }
+      49% { transform: skewY(calc(-30deg * var(--s))) }
+      75% { transform: skewY(calc(13deg * var(--s))) }
+    }
+    @keyframes mi_sports_score_rewave {
+      0%, 100% { transform: skewY(0deg) }
+      21% { transform: skewY(calc(38deg * var(--s))) }
+      49% { transform: skewY(calc(-30deg * var(--s))) }
+      75% { transform: skewY(calc(13deg * var(--s))) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sports_score_staff {
+        transform-origin: 3.6px 22.5px;
+        animation: mi_sports_score_flick .8s ease-in-out;
+      }
+      .mi_sports_score_fold {
+        transform-origin: var(--pivot) 9.7px;
+        animation: mi_sports_score_wave .55s ease-in-out var(--lag);
+      }
+      svg.mi_sports_score:hover .mi_sports_score_staff { animation-name: mi_sports_score_reflick }
+      svg.mi_sports_score:hover .mi_sports_score_fold { animation-name: mi_sports_score_rewave }
+    }
+  </style>
+  <g class="mi_sports_score_staff" fill="#FFC544">
+    <!-- Paired folds move each shared edge together, with more lift at the fly. -->
+    <g class="mi_sports_score_fold" style="--pivot:4.8px;--lag:0s;--s:.38">
+      <path d="M4.5 5.5H7.6V8.3H4.5ZM4.5 11.1H7.6V13.9H4.5Z"/>
+    </g>
+    <g class="mi_sports_score_fold" style="--pivot:10.4px;--lag:0s;--s:-.38">
+      <g class="mi_sports_score_fold" style="--pivot:7.6px;--lag:50ms;--s:.57">
+        <path d="M7.6 2.7H10.4V5.5H7.6ZM7.6 8.3H10.4V11.1H7.6ZM7.6 13.9H10.4V16.7H7.6Z"/>
+      </g>
+    </g>
+    <g class="mi_sports_score_fold" style="--pivot:13.2px;--lag:50ms;--s:-.57">
+      <g class="mi_sports_score_fold" style="--pivot:10.4px;--lag:100ms;--s:.73">
+        <path d="M10.4 5.5H13.2V8.3H10.4ZM10.4 11.1H13.2V13.9H10.4Z"/>
+      </g>
+    </g>
+    <g class="mi_sports_score_fold" style="--pivot:16px;--lag:100ms;--s:-.73">
+      <g class="mi_sports_score_fold" style="--pivot:13.2px;--lag:150ms;--s:.86">
+        <path d="M13.2 2.7H16V5.5H13.2ZM13.2 8.3H16V11.1H13.2ZM13.2 13.9H16V16.7H13.2Z"/>
+      </g>
+    </g>
+    <g class="mi_sports_score_fold" style="--pivot:18.8px;--lag:150ms;--s:-.86">
+      <g class="mi_sports_score_fold" style="--pivot:16px;--lag:200ms;--s:.95">
+        <path d="M16 5.5H18.8V8.3H16ZM16 11.1H18.8V13.9H16Z"/>
+      </g>
+    </g>
+    <g class="mi_sports_score_fold" style="--pivot:21.6px;--lag:200ms;--s:-.95">
+      <g class="mi_sports_score_fold" style="--pivot:18.8px;--lag:250ms;--s:1">
+        <path d="M18.8 2.7H20.7Q21.6 2.7 21.6 3.6V5.5H18.8ZM18.8 8.3H21.6V11.1H18.8ZM18.8 13.9H21.6V15.8Q21.6 16.7 20.7 16.7H18.8Z"/>
+      </g>
+    </g>
+    <rect x="2.4" y="1.5" width="2.4" height="21" rx="1.2" fill="#FF982C"/>
+  </g>
+</svg>
