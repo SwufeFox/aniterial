@@ -634,7 +634,11 @@ const keywords={
  "flutter_dash":"开发框架小鸟","catching_pokemon":"捕捉精灵球"
 }
 const officialKeys=new Set(Object.values(official).flat().map(normalize))
-const displayWords={Ios:'iOS',Mobiledata:'Mobile Data',Statusbar:'Status Bar',Wifi:'Wi-Fi',Textdirection:'Text Direction'}
+const displayWords={Ios:'iOS',Mobiledata:'Mobile Data',Statusbar:'Status Bar',Wifi:'Wi-Fi',Textdirection:'Text Direction',Angleup:'Angle Up',Angledown:'Angle Down'}
+const directionTerms={
+ format_textdirection_l_to_r:['LTR','text direction left to right','left to right','从左向右','从左到右','左到右'],
+ format_textdirection_r_to_l:['RTL','text direction right to left','right to left','从右向左','从右到左','右到左']
+}
 const acronyms=new Set((
  'ABC AC ADB ADF AOD API AR ATM AV CCW CSS CW DND DNS DVR EQ ETA EV FMD GIF GPP GPS HD HDR HLS HTML HTTP ISO '+
  'LAN LTE MMA MMS MP NAT NFC PDF PHP QR RAW RSS RTL RTT RV SD SIM SIP SMS SOS TOC TTY TV UGC USB VPN WB WC ZIP'
@@ -646,6 +650,8 @@ function displayWord(word){
 function displayName(n){
  const base=(official[n][0]||n).replace(/^mi_/,'').replace(/_/g,' ').replace(/\b[a-z]/g,s=>s.toUpperCase()).replace(/([a-z])([A-Z])/g,'$1 $2')
  const label=base.split(' ').map(displayWord).join(' ').replace(/^(4G|H|LTE|HDR|\d+K) Plus\b/,'$1+')
+ const direction=directionTerms[official[n][0]]
+ if(direction)return 'Format Text Direction '+direction[0]
  return !official[n].length&&officialKeys.has(normalize(n))?label+' · Jelly':label
 }
 for(const [i,n] of names.entries()){
@@ -653,8 +659,10 @@ for(const [i,n] of names.entries()){
  meta[n].position=i
  const keys=official[n]||[]
  meta[n].label=displayName(n)
- meta[n].terms=[n.replace(/^mi_/,''),meta[n].word,...keys,...keys.map(k=>keywords[k])].filter(Boolean).map(normalize)
- meta[n].exact=keys.map(normalize)
+ const synonyms=directionTerms[keys[0]]||[]
+ const terms=[n.replace(/^mi_/,''),meta[n].label,meta[n].word,...keys.map(k=>keywords[k])]
+ meta[n].exact=[...keys,...synonyms].map(normalize)
+ meta[n].terms=[...meta[n].exact,...terms.filter(Boolean).map(normalize)]
  if(keys[0]?.endsWith('_mobiledata'))meta[n].exact.push(normalize(keys[0].replace(/_mobiledata$/,'')))
 }
 let group=0,onlySaved=false,current='',available=names.slice(),shown=[],saved=new Set()
