@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_navigate_before" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_navigate_before_slide {
+      0%, 100% { transform: translateX(0) scale(1); }
+      15% { transform: translateX(1.2px) scale(.88,1.02); }
+      38% { transform: translateX(-4.1px) scale(1.14,.92); }
+      60% { transform: translateX(.68px) scale(.94,1.02); }
+      78% { transform: translateX(-.28px) scale(1.03,.99); }
+    }
+    @keyframes mi_navigate_before_upper {
+      0%, 100% { transform: rotate(0deg); }
+      15% { transform: rotate(-4deg); }
+      33% { transform: rotate(10deg); }
+      51% { transform: rotate(-6deg); }
+      69% { transform: rotate(3deg); }
+      84% { transform: rotate(-1deg); }
+    }
+    @keyframes mi_navigate_before_lower {
+      0%, 100% { transform: rotate(0deg); }
+      19% { transform: rotate(4deg); }
+      39% { transform: rotate(-12deg); }
+      57% { transform: rotate(6deg); }
+      74% { transform: rotate(-3deg); }
+      89% { transform: rotate(1deg); }
+    }
+    .mi_navigate_before_body { --mi_navigate_before_motion: mi_navigate_before_slide; }
+    .mi_navigate_before_top { --mi_navigate_before_motion: mi_navigate_before_upper; }
+    .mi_navigate_before_bottom { --mi_navigate_before_motion: mi_navigate_before_lower; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_navigate_before_start, svg.mi_navigate_before:hover .mi_navigate_before_replay {
+        transform-origin: 8px 12px;
+        animation: var(--mi_navigate_before_motion) .8s cubic-bezier(.4,0,.3,1);
+      }
+      svg.mi_navigate_before:hover .mi_navigate_before_start { transform: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_navigate_before_body mi_navigate_before_replay" fill="none" stroke-width="4.3" stroke-linecap="round">
+    <g class="mi_navigate_before_start">
+      <g class="mi_navigate_before_bottom mi_navigate_before_replay">
+        <g class="mi_navigate_before_start">
+          <path stroke="#088BFA" d="M8 12 16 20"/>
+        </g>
+      </g>
+      <g class="mi_navigate_before_top mi_navigate_before_replay">
+        <g class="mi_navigate_before_start">
+          <path stroke="#339CFF" d="M8 12 16 4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
