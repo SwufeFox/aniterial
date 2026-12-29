@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_architecture" fill="#339CFF">
+  <style>
+    @keyframes mi_architecture_sweep {
+      0%,100% { transform:rotate(0) }
+      16% { transform:rotate(-6deg) }
+      46% { transform:rotate(16deg) }
+      70% { transform:rotate(-4deg) }
+      86% { transform:rotate(1.5deg) }
+    }
+    @keyframes mi_architecture_hinge {
+      0%,100% { transform:scale(1) }
+      20% { transform:scale(.95,1.05) }
+      50% { transform:scale(1.1,.9) }
+      74% { transform:scale(.96,1.04) }
+      89% { transform:scale(1.02,.98) }
+    }
+    @keyframes mi_architecture_grip {
+      0%,100% { transform:scale(1) }
+      24% { transform:scale(.94,1.1) }
+      56% { transform:scale(1.14,.82) }
+      79% { transform:scale(.93,1.11) }
+      92% { transform:scale(1.03,.96) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_architecture_leg { --mi_architecture_motion:mi_architecture_sweep }
+      .mi_architecture_joint { --mi_architecture_motion:mi_architecture_hinge }
+      .mi_architecture_handle { --mi_architecture_motion:mi_architecture_grip; --mi_architecture_origin:12px 4.5px }
+      .mi_architecture_play,svg.mi_architecture:hover .mi_architecture_replay {
+        transform-origin:var(--mi_architecture_origin,12px 7px);
+        animation:var(--mi_architecture_motion) .8s cubic-bezier(.4,0,.23,1);
+      }
+      svg.mi_architecture:hover .mi_architecture_play { animation-duration:0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_architecture_leg mi_architecture_replay">
+    <g class="mi_architecture_play">
+      <path d="M9.03 9.64Q9.12 9.42 9.3 9.58A3.74 3.74 0 0 0 11.21 10.66Q11.48 10.72 11.38 10.98L7.6 20.46 6.28 20.12 5.19 19.25Z"/>
+      <path fill="#0875EB" d="M5.19 19.25 7.6 20.46Q7.49 20.76 7.23 21.04L6.04 22.31Q5.62 22.75 5.45 22.15L5.13 20.25Q5 19.73 5.19 19.25Z"/>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="mi_architecture_leg mi_architecture_replay">
+      <g class="mi_architecture_play">
+        <path d="M9.03 9.64Q9.12 9.42 9.3 9.58A3.74 3.74 0 0 0 11.21 10.66Q11.48 10.72 11.38 10.98L7.6 20.46 6.28 20.12 5.19 19.25Z"/>
+        <path fill="#0875EB" d="M5.19 19.25 7.6 20.46Q7.49 20.76 7.23 21.04L6.04 22.31Q5.62 22.75 5.45 22.15L5.13 20.25Q5 19.73 5.19 19.25Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_architecture_joint mi_architecture_replay">
+    <g class="mi_architecture_play">
+      <g class="mi_architecture_handle mi_architecture_replay">
+        <g class="mi_architecture_play">
+          <rect x="11" y="1.55" width="2" height="4.5" rx="1"/>
+        </g>
+      </g>
+      <circle cx="12" cy="7" r="3.16"/>
+      <circle cx="12" cy="7" r=".98" fill="#fff"/>
+    </g>
+  </g>
+</svg>
