@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_travel_explore" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_travel_explore_globe, svg.mi_travel_explore:hover .mi_travel_explore_globeReplay {
+      transform-origin: 11.55px 11.8px;
+      animation: mi_travel_explore_turn .8s cubic-bezier(.4,0,.25,1);
+    }
+    .mi_travel_explore_lens, svg.mi_travel_explore:hover .mi_travel_explore_lensReplay {
+      transform-origin: 15.35px 15.2px;
+      animation: mi_travel_explore_scan .8s cubic-bezier(.4,0,.25,1);
+    }
+    svg.mi_travel_explore:hover .mi_travel_explore_globe,
+    svg.mi_travel_explore:hover .mi_travel_explore_lens { transform: none !important }
+    @keyframes mi_travel_explore_scan {
+      0%,100% { transform: none }
+      11% { transform: translate(.22px,.33px) rotate(2deg) scale(1.035,.93) }
+      32% { transform: translate(-2.2px,-.82px) rotate(-14deg) scale(.86,.92) }
+      55% { transform: translate(1.4px,-1.9px) rotate(14deg) scale(.97,.91) }
+      73% { transform: translate(-.2px,.34px) rotate(-3deg) scale(1.025,.98) }
+      86% { transform: translate(.07px,-.14px) rotate(1deg) scale(.99,1.015) }
+    }
+    @keyframes mi_travel_explore_turn {
+      0%,10%,100% { transform: none }
+      36% { transform: translate(-.38px,-.22px) rotate(12deg) scale(.94,.99) }
+      61% { transform: translate(.16px,-.35px) rotate(-12deg) scale(1.015,.95) }
+      78% { transform: translate(-.1px,.06px) rotate(3deg) scale(.985,1.025) }
+      91% { transform: rotate(-1deg) scale(1.01,.99) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_travel_explore g { animation: none !important }
+    }
+  </style>
+  <g class="mi_travel_explore_globeReplay">
+    <g class="mi_travel_explore_globe" fill="#FF4769">
+      <path d="M11.55 20.75a8.95 8.95 0 1 1 8.38-12.1" fill="none" stroke="#FF4769" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M10.25 3.25C9.93 4.17 8.87 4.64 8.87 5.91c0 1.04.72 1.59 1.81 1.59h.48c.72 0 .94.33 1.05 1.03.14.91.72 1.34 1.53 1.34 1.29 0 2.47-.87 3.04-1.95.4-.75.91-1.03 1.92-1.08L16.41 4.6l-2.67-1.25z"/>
+      <path d="M3.4 8.17h1.37c1.44 0 2.07.52 2.36 1.53.19.65.49.95 1.15 1.13.98.27 1.43.9 1.43 1.77 0 1.07-.71 1.7-1.68 1.89-1.1.21-1.38.65-1.7 1.51-.22.6-.57 1.07-1.01 1.45L3.3 14.6l-.58-3.33z"/>
+    </g>
+  </g>
+  <g class="mi_travel_explore_lensReplay">
+    <g class="mi_travel_explore_lens" fill="#906EF5">
+      <path d="M17.26 18.78l1.76-1.76 3.1 3.1a1.245 1.245 0 0 1-1.76 1.76z"/>
+      <path fill="#302157" d="M17.26 18.78l1.76-1.76 1.02 1.02c.21.21-.09.73-.59 1.23-.49.49-.97.73-1.17.53z"/>
+      <circle cx="15.35" cy="15.2" r="3.55" fill="none" stroke="#906EF5" stroke-width="2.1"/>
+    </g>
+  </g>
+</svg>
