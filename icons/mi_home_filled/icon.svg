@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_home_filled" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_home_filled_rise {
+      0% { transform: scale(.87,.58) }
+      11% { transform: scale(1.06,.48) }
+      37% { transform: scale(.966,1.02) }
+      54% { transform: scale(1.055,.906) }
+      70% { transform: scale(.99,1.016) }
+      85% { transform: scale(1.008,.988) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_home_filled_peak {
+      0% { transform: scaleY(.78) }
+      21% { transform: scaleY(.5) }
+      45% { transform: scaleY(1.085) }
+      61% { transform: scaleY(.87) }
+      77% { transform: scaleY(1.042) }
+      90% { transform: scaleY(.989) }
+      100% { transform: scaleY(1) }
+    }
+    @keyframes mi_home_filled_open {
+      0%,29% { transform: scale(.55,.08) }
+      44% { transform: scale(.83,.52) }
+      61% { transform: scale(1.11,1.16) }
+      76% { transform: scale(.955,.92) }
+      89% { transform: scale(1.018,1.024) }
+      100% { transform: scale(1) }
+    }
+    .mi_home_filled_base { --mi_home_filled_move: mi_home_filled_rise; transform-origin: 12px 22px }
+    .mi_home_filled_roof { --mi_home_filled_move: mi_home_filled_peak; transform-origin: 12px 9.3px }
+    .mi_home_filled_door { --mi_home_filled_move: mi_home_filled_open; transform-origin: 12px 22px }
+    .mi_home_filled_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_home_filled_start, svg.mi_home_filled:hover .mi_home_filled_replay {
+        animation: var(--mi_home_filled_move) .8s ease-in-out;
+      }
+      svg.mi_home_filled:hover .mi_home_filled_start { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_home_filled_base mi_home_filled_start" fill="#339CFF">
+    <g class="mi_home_filled_replay">
+      <g class="mi_home_filled_roof mi_home_filled_start">
+        <g class="mi_home_filled_replay">
+          <path fill="#0875EB" d="M3 9.9V9.12Q3 8.15 3.84 7.52L10.92 2.21Q12 1.4 13.08 2.21L20.16 7.52Q21 8.15 21 9.12V9.9Z"/>
+          <path d="M4.05 10L11.4 4.49Q12 4.04 12.6 4.49L19.95 10Z"/>
+        </g>
+      </g>
+      <path d="M3 9.3H21V20.1Q21 22 19.1 22H4.9Q3 22 3 20.1Z"/>
+      <g class="mi_home_filled_door mi_home_filled_start">
+        <g class="mi_home_filled_replay">
+          <path fill="#FFF" d="M8.6 22V14.2H15.4V22Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
