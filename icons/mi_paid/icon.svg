@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_paid">
+  <style>
+    @keyframes mi_paid_stamp {
+      0%,100% { transform: none }
+      17% { transform: translateY(-2.7px) scale(.86,.83); animation-timing-function: ease-in }
+      30% { transform: translateY(.6px) scale(.96,1.04); animation-timing-function: ease-out }
+      37% { transform: translateY(2.45px) scale(1.095,.84) }
+      54% { transform: translateY(-.62px) scale(.96,1.04) }
+      68% { transform: translateY(.81px) scale(1.035,.965) }
+      81% { transform: translateY(-.25px) scale(.99,1.01) }
+    }
+    @keyframes mi_paid_spring {
+      0%,100% { transform: none }
+      18% { transform: translateY(.5px) rotate(-9deg) scale(.95) }
+      34% { transform: translateY(-.75px) rotate(-3deg) scale(.95,1.03) }
+      44% { transform: translateY(1px) rotate(5deg) scale(1.09,.82) }
+      60% { transform: translateY(-.33px) rotate(-3deg) scale(.95,1.08) }
+      74% { transform: translateY(.34px) rotate(1.5deg) scale(1.035,.95) }
+      87% { transform: translateY(-.12px) scale(.99,1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_paid .mi_paid_coin, svg.mi_paid:hover .mi_paid_replay {
+        transform-origin: 12px 12px;
+        animation: mi_paid_stamp .8s ease-in-out;
+      }
+      svg.mi_paid .mi_paid_dollar, svg.mi_paid:hover .mi_paid_recoil {
+        transform-origin: 12px 12px;
+        animation: mi_paid_spring .8s ease-in-out;
+      }
+      svg.mi_paid:hover .mi_paid_coin, svg.mi_paid:hover .mi_paid_dollar { transform: none !important }
+    }
+  </style>
+  <g class="mi_paid_coin">
+    <g class="mi_paid_replay">
+      <circle cx="12" cy="12" r="10.25" fill="#FFC544"/>
+      <circle cx="12" cy="12" r="8" fill="#FF982C"/>
+      <g class="mi_paid_dollar" fill="none" stroke="#FFF" stroke-linecap="round">
+        <g class="mi_paid_recoil">
+          <path stroke-width="1.85" d="M12 6.42V7.9M12 16.1V17.58"/>
+          <path stroke-width="2.05" d="M14.3 9.12C13.77 8.36 13 8 11.97 8C10.48 8 9.43 8.75 9.43 9.9C9.43 11.07 10.53 11.5 12 11.9C13.65 12.35 14.68 12.84 14.68 14.04C14.68 15.27 13.58 16.03 12.03 16.03C10.8 16.03 9.89 15.5 9.37 14.55"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
