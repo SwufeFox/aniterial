@@ -21,7 +21,7 @@ const gallery = {
   "Chevron": [0, "expand_more"],
   "Close": [0, "close"],
   "Cloud": [0, "cloud"],
-  "Code": [0, "code"],
+  "Code": [0],
   "Coin": [0],
   "Columns": [0, "view_column"],
   "Connect": [0],
@@ -448,5 +448,6 @@ const gallery = {
   "mi_remember_me": [3, "remember_me"],
   "mi_pause": [4, "pause"],
   "mi_music_note": [4, "music_note"],
-  "mi_checklist": [2, "checklist"]
+  "mi_checklist": [2, "checklist"],
+  "mi_code": [5, "code"]
 }
