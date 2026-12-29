@@ -1474,5 +1474,6 @@ const gallery = {
   "mi_luggage": [7, "luggage"],
   "mi_no_luggage": [7, "no_luggage"],
   "mi_card_travel": [7, "card_travel", "wallet_travel"],
-  "mi_hotel": [7, "hotel", "local_hotel"]
+  "mi_hotel": [7, "hotel", "local_hotel"],
+  "mi_hotel_class": [7, "hotel_class"]
 }
