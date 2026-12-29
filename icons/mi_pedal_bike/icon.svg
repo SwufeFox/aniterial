@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pedal_bike" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#22CA91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_pedal_bike_ride { transform-origin: 5.95px 15.25px; --mi_pedal_bike_action: mi_pedal_bike_hop }
+    .mi_pedal_bike_back { transform-origin: 5.95px 15.25px; --mi_pedal_bike_action: mi_pedal_bike_rear_tire }
+    .mi_pedal_bike_front { transform-origin: 18.05px 15.25px; --mi_pedal_bike_action: mi_pedal_bike_front_tire }
+    .mi_pedal_bike_seat { transform-origin: 9.6px 10.2px; --mi_pedal_bike_action: mi_pedal_bike_spring }
+    .mi_pedal_bike_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_pedal_bike_load, svg.mi_pedal_bike:hover .mi_pedal_bike_replay {
+        animation: var(--mi_pedal_bike_action) .8s cubic-bezier(.38,0,.28,1)
+      }
+      svg.mi_pedal_bike:hover .mi_pedal_bike_load { transform: none !important }
+    }
+    @keyframes mi_pedal_bike_hop {
+      0%,100% { transform: translate(0,0) rotate(0) }
+      16% { transform: translate(-.22px,.44px) rotate(1.8deg) }
+      35% { transform: translate(0,.12px) rotate(-11deg) }
+      47% { transform: translate(.03px,-.7px) rotate(-7deg) }
+      63% { transform: translate(.08px,-.7px) rotate(6deg) }
+      75% { transform: translate(.12px,.52px) rotate(-3deg) }
+      87% { transform: translate(.04px,-.2px) rotate(.8deg) }
+    }
+    @keyframes mi_pedal_bike_rear_tire {
+      0%,100% { transform: scale(1) }
+      16% { transform: scale(1.06,.9) }
+      35% { transform: scale(1.02,.97) }
+      47% { transform: scale(.96,1.06) }
+      63% { transform: scale(1) }
+      75% { transform: scale(1.08,.88) }
+      87% { transform: scale(.97,1.04) }
+    }
+    @keyframes mi_pedal_bike_front_tire {
+      0%,47%,90%,100% { transform: scale(1) }
+      16% { transform: scale(1.11,.82) }
+      29% { transform: scale(.95,1.08) }
+      63% { transform: scale(1.09,.87) }
+      75% { transform: scale(.97,1.03) }
+    }
+    @keyframes mi_pedal_bike_spring {
+      0%,100% { transform: rotate(0) scaleY(1) }
+      20% { transform: rotate(5deg) scaleY(.8) }
+      42% { transform: rotate(-5deg) scaleY(1.2) }
+      59% { transform: rotate(3deg) scaleY(.95) }
+      67% { transform: rotate(-3deg) scaleY(1.12) }
+      79% { transform: rotate(4deg) scaleY(.81) }
+      91% { transform: rotate(-2deg) scaleY(1.08) }
+    }
+  </style>
+  <g class="mi_pedal_bike_ride mi_pedal_bike_load">
+    <g class="mi_pedal_bike_replay">
+      <g stroke="#007D68" stroke-width="1.9">
+        <g class="mi_pedal_bike_back mi_pedal_bike_load">
+          <g class="mi_pedal_bike_replay">
+            <circle cx="5.95" cy="15.25" r="3.5"/>
+          </g>
+        </g>
+        <g class="mi_pedal_bike_front mi_pedal_bike_load">
+          <g class="mi_pedal_bike_replay">
+            <circle cx="18.05" cy="15.25" r="3.5"/>
+          </g>
+        </g>
+      </g>
+      <path d="M5.95 15.25h5.55l4.72-5.05H9.6l1.9 5.05"/>
+      <path d="M18.05 15.25 15.8 9.04c-.26-.72.04-1.37.04-2.14 0-1.06-.67-1.7-1.76-1.7h-1.43"/>
+      <g class="mi_pedal_bike_seat mi_pedal_bike_load">
+        <g class="mi_pedal_bike_replay">
+          <path d="M9.6 10.2 8.5 7.3"/>
+          <path d="M6.98 7.3h3.08" stroke="#007D68" stroke-width="1.95"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
