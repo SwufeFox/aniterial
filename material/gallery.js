@@ -943,5 +943,6 @@ const gallery = {
   "mi_drive_file_move_rtl": [2, "drive_file_move_rtl"],
   "mi_rule_folder": [2, "rule_folder"],
   "mi_snippet_folder": [2, "snippet_folder"],
-  "mi_download_done": [2, "download_done"]
+  "mi_download_done": [2, "download_done"],
+  "mi_file_download_done": [2, "file_download_done"]
 }

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_file_download_done" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_file_download_done_draw {
+      0% { stroke-dashoffset: 104; transform: translateY(-1px) scale(.92) }
+      18% { stroke-dashoffset: 72; transform: translateY(.65px) scale(1.02,.94) }
+      43% { stroke-dashoffset: 0; transform: translateY(-.45px) scale(1.035,1.055) }
+      56% { transform: translateY(1.85px) scale(1.08,.86) }
+      71% { transform: translateY(-.5px) scale(.97,1.035) }
+      85% { transform: translateY(.18px) scale(1.012,.985) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_file_download_done_land {
+      0%,44% { transform: none }
+      59% { transform: translateY(1.55px) scale(1.17,.72) }
+      74% { transform: translateY(-.65px) scale(.91,1.12) }
+      88% { transform: translateY(.24px) scale(1.04,.94) }
+      100% { transform: none }
+    }
+    svg.mi_file_download_done .check { transform-origin: 12px 14.8px; --motion: mi_file_download_done_draw }
+    svg.mi_file_download_done .line { transform-origin: 12px 20px; --motion: mi_file_download_done_land }
+    svg.mi_file_download_done > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_file_download_done > g, svg.mi_file_download_done:hover > g > g {
+        animation: var(--motion) .8s cubic-bezier(.36,.05,.26,1)
+      }
+      svg.mi_file_download_done:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="check" stroke="#48B5FF">
+    <g>
+      <path d="M3.65 9.55 8.9 14.8 20.35 3.35" pathLength="100" stroke-dasharray="104 110"/>
+    </g>
+  </g>
+  <g class="line" stroke="#198FEA">
+    <g>
+      <path d="M5.4 20H18.6"/>
+    </g>
+  </g>
+</svg>
