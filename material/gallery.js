@@ -811,5 +811,6 @@ const gallery = {
   "mi_signal_wifi_statusbar_connected_no_internet": [4, "signal_wifi_statusbar_connected_no_internet"],
   "mi_signal_wifi_statusbar_connected_no_internet_1": [4, "signal_wifi_statusbar_connected_no_internet_1"],
   "mi_signal_wifi_statusbar_connected_no_internet_2": [4, "signal_wifi_statusbar_connected_no_internet_2"],
-  "mi_signal_wifi_statusbar_connected_no_internet_3": [4, "signal_wifi_statusbar_connected_no_internet_3"]
+  "mi_signal_wifi_statusbar_connected_no_internet_3": [4, "signal_wifi_statusbar_connected_no_internet_3"],
+  "mi_signal_wifi_statusbar_connected_no_internet_4": [4, "signal_wifi_statusbar_connected_no_internet_4"]
 }
