@@ -1316,5 +1316,6 @@ const gallery = {
   "mi_raw_off": [4, "raw_off"],
   "mi_raw_on": [4, "raw_on"],
   "mi_wb_auto": [4, "wb_auto"],
-  "mi_wb_cloudy": [4, "wb_cloudy"]
+  "mi_wb_cloudy": [4, "wb_cloudy"],
+  "mi_wb_incandescent": [4, "wb_incandescent"]
 }

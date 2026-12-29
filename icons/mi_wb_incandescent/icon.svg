@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wb_incandescent" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_wb_incandescent_socket {
+      --mi_wb_incandescent_motion: mi_wb_incandescent_click 800ms;
+      --mi_wb_incandescent_pivot: 12px 5.5px;
+    }
+    .mi_wb_incandescent_glass {
+      --mi_wb_incandescent_motion: mi_wb_incandescent_light 800ms;
+      --mi_wb_incandescent_pivot: 12px 6px;
+    }
+    .mi_wb_incandescent_wire {
+      --mi_wb_incandescent_motion: mi_wb_incandescent_heat 800ms;
+      --mi_wb_incandescent_pivot: 12px 8px;
+    }
+    .mi_wb_incandescent_rays {
+      --mi_wb_incandescent_motion: mi_wb_incandescent_shine 480ms 320ms;
+      --mi_wb_incandescent_pivot: 12px 20.5px;
+    }
+    .mi_wb_incandescent_slant { --mi_wb_incandescent_motion: mi_wb_incandescent_shine 430ms 370ms }
+    .mi_wb_incandescent_bottom { --mi_wb_incandescent_motion: mi_wb_incandescent_shine 380ms 420ms }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wb_incandescent .mi_wb_incandescent_part > g,
+      svg.mi_wb_incandescent:hover .mi_wb_incandescent_part {
+        transform-origin: var(--mi_wb_incandescent_pivot);
+        animation: var(--mi_wb_incandescent_motion) ease-in-out both;
+      }
+    }
+    @keyframes mi_wb_incandescent_click {
+      0%, 62%, 100% { transform: scale(1) }
+      14% { transform: scale(1.1,.74) }
+      29% { transform: scale(.96,1.08) }
+      44% { transform: scale(1.025,.96) }
+    }
+    @keyframes mi_wb_incandescent_light {
+      0% { transform: scale(1); opacity: .45 }
+      17% { transform: scale(1.05,.87); opacity: .32 }
+      30% { opacity: 1 }
+      34% { transform: scale(.97,1.09) }
+      49% { transform: scale(1.09,.96) }
+      66% { transform: scale(.975,1.025) }
+      84%, 100% { transform: scale(1); opacity: 1 }
+    }
+    @keyframes mi_wb_incandescent_heat {
+      0%, 15% { transform: scale(.45,.1); opacity: 0 }
+      32% { transform: scale(.76,1.05); opacity: 1 }
+      45% { transform: scale(1.16,.96) }
+      62% { transform: scale(.94,1.02) }
+      83%, 100% { transform: scale(1); opacity: 1 }
+    }
+    @keyframes mi_wb_incandescent_shine {
+      0% { transform: translateY(-2px) scale(.34,.12); opacity: 0 }
+      23% { opacity: 1 }
+      41% { transform: translateY(.22px) scale(.95,1.08) }
+      67% { transform: translateY(-.3px) scale(1.06,.86) }
+      84% { transform: translateY(.1px) scale(.99,1.035) }
+      100% { transform: translateY(0) scale(1); opacity: 1 }
+    }
+  </style>
+  <g class="mi_wb_incandescent_part mi_wb_incandescent_glass">
+    <g>
+      <circle cx="12" cy="11.75" r="6.3" fill="#FFC544"/>
+      <g class="mi_wb_incandescent_part mi_wb_incandescent_wire">
+        <g>
+          <path d="M12 8v3.15m-2.4 2.4 2.4-2.4 2.4 2.4" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_wb_incandescent_part mi_wb_incandescent_socket">
+    <g>
+      <path d="M8.65 5.45V3.4c0-1.05.85-1.9 1.9-1.9h2.9c1.05 0 1.9.85 1.9 1.9v2.05Z" fill="#977AFF"/>
+      <rect x="8.05" y="4.5" width="7.9" height="1.9" rx=".95" fill="#302058"/>
+    </g>
+  </g>
+  <g class="mi_wb_incandescent_rays" fill="none" stroke="#FFC544" stroke-width="1.9" stroke-linecap="round">
+    <g transform="rotate(90 12 11.75)">
+      <g class="mi_wb_incandescent_part"><g><path d="M12 19.65v1.65"/></g></g>
+    </g>
+    <g transform="rotate(45 12 11.75)" class="mi_wb_incandescent_slant">
+      <g class="mi_wb_incandescent_part"><g><path d="M12 19.65v1.65"/></g></g>
+    </g>
+    <g class="mi_wb_incandescent_part mi_wb_incandescent_bottom"><g><path d="M12 19.65v1.65"/></g></g>
+    <g transform="rotate(-45 12 11.75)" class="mi_wb_incandescent_slant">
+      <g class="mi_wb_incandescent_part"><g><path d="M12 19.65v1.65"/></g></g>
+    </g>
+    <g transform="rotate(-90 12 11.75)">
+      <g class="mi_wb_incandescent_part"><g><path d="M12 19.65v1.65"/></g></g>
+    </g>
+  </g>
+</svg>
