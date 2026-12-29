@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_shop_two" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_shop_two .mi_shop_two_rear {
+      transform-origin: 9.5px 16.5px;
+      --gather: translate(.18px,-.15px) rotate(1.5deg);
+      --fan: rotate(-4.5deg);
+      --lift: translate(-.06px,.13px) rotate(-6deg);
+      --land: rotate(-1.7deg);
+      --bounce: translate(.12px,-.1px) rotate(1.8deg);
+      --ease: rotate(-.6deg);
+    }
+    .mi_shop_two .mi_shop_two_front {
+      transform-origin: 13.75px 12.4px;
+      --gather: translate(-.23px,.72px) rotate(-2deg) scale(1.036,.9);
+      --fan: translate(.5px,-.77px) rotate(10deg) scale(.94,.94);
+      --lift: translate(.44px,-.64px) rotate(7deg) scale(.96,.95);
+      --land: translate(-.14px,.61px) rotate(-2.7deg) scale(1.044,.92);
+      --bounce: translate(.11px,-.25px) rotate(1.7deg) scale(.985,1.015);
+      --ease: translate(0,.08px) rotate(-.5deg) scale(1.006,.99);
+    }
+    .mi_shop_two .mi_shop_two_handle {
+      transform-origin: 13.75px 6.1px;
+      --gather: scale(1.08,.8);
+      --fan: skewX(-6deg) scale(.96,1.08);
+      --lift: skewX(4deg) scale(1.02,.95);
+      --land: scale(.98,1.06);
+      --bounce: skewX(-2deg) scale(1.04,.88);
+      --ease: scale(.99,1.04);
+    }
+    .mi_shop_two .mi_shop_two_play {
+      transform-origin: 13.75px 12.4px;
+      --gather: scale(.96);
+      --fan: translateX(-.38px) scale(.85);
+      --lift: translateX(.58px) scale(1.2);
+      --land: translateX(-.1px) scale(.94);
+      --bounce: translateX(.12px) scale(1.055);
+      --ease: scale(.99);
+    }
+    @keyframes mi_shop_two_open {
+      0%,100% { transform: none }
+      15% { transform: var(--gather) }
+      37% { transform: var(--fan) }
+      49% { transform: var(--lift) }
+      66% { transform: var(--land) }
+      80% { transform: var(--bounce) }
+      91% { transform: var(--ease) }
+    }
+    @keyframes mi_shop_two_replay {
+      0%,100% { transform: none }
+      15% { transform: var(--gather) }
+      37% { transform: var(--fan) }
+      49% { transform: var(--lift) }
+      66% { transform: var(--land) }
+      80% { transform: var(--bounce) }
+      91% { transform: var(--ease) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_shop_two g { animation: mi_shop_two_open .8s ease-in-out }
+      svg.mi_shop_two:hover g { animation-name: mi_shop_two_replay }
+    }
+  </style>
+  <g class="mi_shop_two_rear">
+    <path d="M2.75 10v8.3c0 1.85 1.1 2.95 2.95 2.95h12.45" fill="none" stroke="#007D68" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+  <g class="mi_shop_two_front">
+    <g class="mi_shop_two_handle">
+      <path d="M10.35 6.8V4.5c0-1.1.6-1.7 1.7-1.7h3.4c1.1 0 1.7.6 1.7 1.7v2.3" fill="none" stroke="#007D68" stroke-width="2.1"/>
+    </g>
+    <rect x="5.25" y="6.1" width="17" height="12.6" rx="2.6" fill="#22CA91"/>
+    <g class="mi_shop_two_play">
+      <path d="M11.55 10.05c0-.78.76-1.2 1.43-.82l4.03 2.35c.64.37.64 1.27 0 1.64l-4.03 2.35c-.67.38-1.43-.04-1.43-.82Z" fill="#FFF"/>
+    </g>
+  </g>
+</svg>
