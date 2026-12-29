@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gradient" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    @keyframes mi_gradient_spring {
+      0%,100% { transform:scale(1) }
+      14% { transform:translateY(.5px) scale(1.045,.9) }
+      36% { transform:scale(.954,1.048) }
+      56% { transform:scale(1.027,.964) }
+      76% { transform:scale(.986,1.016) }
+    }
+    @keyframes mi_gradient_swell {
+      0%,100% { transform:scaleY(1) }
+      16% { transform:scaleY(.64) }
+      33% { transform:scaleY(1.19) }
+      50% { transform:scaleY(.94) }
+      68% { transform:scaleY(1.035) }
+    }
+    @keyframes mi_gradient_phase {
+      0% { opacity:0; transform:translateY(1.6px) scaleY(.12) }
+      33% { opacity:1; transform:translateY(-.42px) scaleY(1.16) }
+      56% { transform:translateY(.16px) scaleY(.9) }
+      77% { transform:translateY(-.07px) scaleY(1.04) }
+      100% { opacity:1; transform:translateY(0) scaleY(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_gradient_frame, svg.mi_gradient:hover .mi_gradient_frame > g {
+        transform-origin:12px 12px;
+        animation:mi_gradient_spring .8s ease-in-out both;
+      }
+      .mi_gradient_base, svg.mi_gradient:hover .mi_gradient_base > path {
+        transform-origin:12px 19.7px;
+        animation:mi_gradient_swell .8s ease-in-out both;
+      }
+      .mi_gradient_row, svg.mi_gradient:hover .mi_gradient_row > path {
+        transform-origin:12px var(--mi_gradient_y);
+        animation:mi_gradient_phase calc(800ms - var(--mi_gradient_delay)) ease-out var(--mi_gradient_delay) both;
+      }
+    }
+  </style>
+  <g class="mi_gradient_frame">
+    <g>
+      <g class="mi_gradient_row" style="--mi_gradient_y:14px;--mi_gradient_delay:140ms">
+        <path d="M6.5 12.9h2.2v2.7H6.5z M10.9 12.9h2.2v2.7h-2.2z M15.3 12.9h2.2v2.7h-2.2z"/>
+      </g>
+      <g class="mi_gradient_row" style="--mi_gradient_y:11.8px;--mi_gradient_delay:245ms">
+        <path d="M3.8 10.7h2.7v2.2H3.8z M8.7 10.7h2.2v2.2H8.7z M13.1 10.7h2.2v2.2h-2.2z M17.5 10.7h2.7v2.2h-2.7z"/>
+      </g>
+      <g class="mi_gradient_row" style="--mi_gradient_y:9.6px;--mi_gradient_delay:350ms">
+        <path d="M6.5 8.5h2.2v2.2H6.5z M10.9 8.5h2.2v2.2h-2.2z M15.3 8.5h2.2v2.2h-2.2z"/>
+      </g>
+      <g class="mi_gradient_base">
+        <path fill="#08A875" fill-rule="evenodd" d="M3.8 15.1h16.4v2.1q0 3-3 3H6.8q-3 0-3-3z M6.5 16.2h2.2v2.2H6.5z M10.9 16.2h2.2v2.2h-2.2z M15.3 16.2h2.2v2.2h-2.2z"/>
+      </g>
+      <path fill-rule="evenodd" d="M7.3 1.8h9.4c3.6 0 5.5 1.9 5.5 5.5v9.4c0 3.6-1.9 5.5-5.5 5.5H7.3c-3.6 0-5.5-1.9-5.5-5.5V7.3c0-3.6 1.9-5.5 5.5-5.5z M7.3 4.3q-3 0-3 3v9.4q0 3 3 3h9.4q3 0 3-3V7.3q0-3-3-3z"/>
+    </g>
+  </g>
+</svg>
