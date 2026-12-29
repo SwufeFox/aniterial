@@ -456,5 +456,6 @@ const gallery = {
   "mi_group_add": [3, "group_add"],
   "mi_group_remove": [3, "group_remove"],
   "mi_people_alt": [3, "people_alt"],
-  "mi_people_outline": [3, "people_outline"]
+  "mi_people_outline": [3, "people_outline"],
+  "mi_group_off": [3, "group_off"]
 }

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_group_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_group_off .front-head { --move:mi_group_off_duck; transform-origin:8.65px 7.8px }
+    .mi_group_off .front-body { --move:mi_group_off_crouch; transform-origin:8.65px 20.3px }
+    .mi_group_off .back-head { --move:mi_group_off_nod; transform-origin:16.75px 7.65px }
+    .mi_group_off .back-body { --move:mi_group_off_tuck; transform-origin:16.75px 17.9px }
+    .mi_group_off .slash { --move:mi_group_off_strike; transform-origin:3px 3px; stroke-dasharray:30 30 }
+    .mi_group_off .play > g { transform-origin:inherit }
+    .mi_group_off .play, svg.mi_group_off:hover .play > g { animation:var(--move) .8s cubic-bezier(.32,0,.22,1) }
+    @keyframes mi_group_off_strike {
+      0%,9% { stroke-dashoffset:30; opacity:0 }
+      15% { opacity:1 }
+      48% { stroke-dashoffset:0; transform:scale(1.053) }
+      62% { transform:scale(.974) }
+      77% { transform:scale(1.01) }
+      100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+    @keyframes mi_group_off_duck {
+      0%,12% { transform:none }
+      28% { transform:translate(-.65px,1.95px) scale(1.08,.79) }
+      52% { transform:translate(.1px,-.64px) scale(.94,1.08) }
+      69% { transform:translate(0,.24px) scale(1.03,.97) }
+      88%,100% { transform:none }
+    }
+    @keyframes mi_group_off_crouch {
+      0%,20% { transform:none }
+      37% { transform:translateX(-.22px) scale(1.08,.77) }
+      56% { transform:scale(.96,1.07) }
+      74% { transform:scale(1.01,.98) }
+      92%,100% { transform:none }
+    }
+    @keyframes mi_group_off_nod {
+      0%,27% { transform:none }
+      45% { transform:translate(.84px,1.74px) scale(1.11,.78) }
+      66% { transform:translate(-.18px,-.68px) scale(.94,1.1) }
+      83% { transform:translate(.08px,.24px) scale(1.04,.96) }
+      100% { transform:none }
+    }
+    @keyframes mi_group_off_tuck {
+      0%,32% { transform:none }
+      50% { transform:translateX(.4px) scale(1.07,.75) }
+      70% { transform:scale(.95,1.08) }
+      86% { transform:scale(1.02,.97) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_group_off .play, svg.mi_group_off:hover .play > g { animation:none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_group_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="play slash" stroke="black" stroke-linecap="round" stroke-width="3.38">
+        <g><path d="M3 3 20.75 20.75"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_group_off_gap)">
+    <g fill="#80D0FF">
+      <g class="play back-body">
+        <g><path d="M11.1 15.98C11.1 13.6 13.58 11.86 16.75 11.86S22.4 13.6 22.4 15.98Q22.4 17.9 20.28 17.9H13.22Q11.1 17.9 11.1 15.98Z"/></g>
+      </g>
+      <g class="play back-head">
+        <g><circle cx="16.75" cy="7.65" r="3.3"/></g>
+      </g>
+    </g>
+    <g fill="#48B5FF">
+      <g class="play front-body">
+        <g><path d="M1.6 17.86C1.6 14.9 4.79 12.84 8.65 12.84S15.7 14.9 15.7 17.86Q15.7 20.3 13.08 20.3H4.22Q1.6 20.3 1.6 17.86Z"/></g>
+      </g>
+      <g class="play front-head">
+        <g><circle cx="8.65" cy="7.8" r="4.06"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="play slash" stroke="#114BD3" stroke-linecap="round" stroke-width="2.2">
+    <g><path d="M3 3 20.75 20.75"/></g>
+  </g>
+</svg>
