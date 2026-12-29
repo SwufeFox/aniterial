@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_to_photos" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_add_to_photos_back, .mi_add_to_photos_back > g { transform-origin: 10px 14px }
+    .mi_add_to_photos_card, .mi_add_to_photos_card > g,
+    .mi_add_to_photos_plus, .mi_add_to_photos_plus > g { transform-origin: 14px 10px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_add_to_photos_back, svg.mi_add_to_photos:hover .mi_add_to_photos_back > g {
+        animation: mi_add_to_photos_stack .8s ease-in-out;
+      }
+      .mi_add_to_photos_card, svg.mi_add_to_photos:hover .mi_add_to_photos_card > g {
+        animation: mi_add_to_photos_slide .8s ease-in-out;
+      }
+      .mi_add_to_photos_plus, svg.mi_add_to_photos:hover .mi_add_to_photos_plus > g {
+        animation: mi_add_to_photos_pop .8s ease-in-out;
+      }
+    }
+    @keyframes mi_add_to_photos_stack {
+      0% { transform: translate(2.5px,-2.5px) scale(.84) }
+      28% { transform: translate(-.42px,.42px) scale(1.01) }
+      40% { transform: translate(.18px,-.18px) }
+      51% { transform: translate(-.24px,.36px) scale(1.02,.96) }
+      70%, 100% { transform: none }
+    }
+    @keyframes mi_add_to_photos_slide {
+      0% { transform: translate(1.7px,-1.7px) rotate(8deg) scale(.62) }
+      18% { transform: translate(1.4px,-1.4px) rotate(6deg) scale(.76) }
+      44% { transform: translate(-.58px,.72px) rotate(-2deg) scale(1.035,.94) }
+      60% { transform: translate(.24px,-.21px) rotate(.7deg) scale(.98,1.025) }
+      76% { transform: translate(-.08px,.09px) scale(1.01,.99) }
+      91%, 100% { transform: none }
+    }
+    @keyframes mi_add_to_photos_pop {
+      0%, 32% { transform: scale(0) }
+      57% { transform: scale(1.13,1.17) }
+      71% { transform: scale(.97,.91) }
+      85% { transform: scale(1.025,1.04) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_add_to_photos_back">
+    <g>
+      <path d="M3 6.85V17C3 19.65 4.35 21 7 21H17.15" fill="none" stroke="#08A875" stroke-width="2.25" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_add_to_photos_card">
+    <g>
+      <rect x="5.75" y="1.75" width="16.5" height="16.5" rx="4.25" fill="#22CA91"/>
+      <g class="mi_add_to_photos_plus">
+        <g>
+          <path d="M10.25 10H17.75M14 6.25V13.75" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
