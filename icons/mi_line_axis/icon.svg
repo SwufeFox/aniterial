@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_line_axis" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_line_axis_fall { --pivot: 3px 12px; --trend: mi_line_axis_falling }
+    .mi_line_axis_rise { --pivot: 3px 18.5px; --trend: mi_line_axis_rising }
+    svg.mi_line_axis > g, svg.mi_line_axis:hover > g > path {
+      transform-origin: var(--pivot);
+      animation: var(--trend) .8s ease-in-out;
+    }
+    svg.mi_line_axis:hover > g { transform: none !important }
+    @keyframes mi_line_axis_falling {
+      0%   { transform: skewY(-16deg) scaleY(.8) }
+      14%  { transform: skewY(-20deg) scaleY(.7) }
+      43%  { transform: skewY(4deg) scaleY(1.08) }
+      65%  { transform: skewY(-1.8deg) scaleY(.96) }
+      82%  { transform: skewY(.55deg) scaleY(1.01) }
+      100% { transform: skewY(0deg) scaleY(1) }
+    }
+    @keyframes mi_line_axis_rising {
+      0%   { transform: skewY(13deg) scaleY(.74) }
+      23%  { transform: skewY(15deg) scaleY(.72) }
+      57%  { transform: skewY(-4deg) scaleY(1.08) }
+      76%  { transform: skewY(1.65deg) scaleY(.97) }
+      90%  { transform: skewY(-.5deg) scaleY(1.01) }
+      100% { transform: skewY(0deg) scaleY(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_line_axis > g, svg.mi_line_axis:hover > g > path { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_line_axis_fall" stroke="#08A875">
+    <path d="M3 12 8.65 6.35 Q9.5 5.5 10.36 6.32 L21 16.5"/>
+  </g>
+  <g class="mi_line_axis_rise" stroke="#22CA91">
+    <path d="M3 18.5 8.65 12.85 Q9.5 12 10.35 12.85 L12.65 15.15 Q13.5 16 14.3 15.1 L21 7.5"/>
+  </g>
+</svg>
