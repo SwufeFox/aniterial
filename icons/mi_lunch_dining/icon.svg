@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_lunch_dining" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @keyframes mi_lunch_dining_land {
+      0% {transform:translate(-2px,-2.4px) rotate(-5deg) scale(.73,.84)}
+      22% {transform:scale(1.075,.77)}
+      32% {transform:translateY(-.4px) scale(.97,1.06)}
+      42% {transform:scale(1.025,.94)}
+      49% {transform:none}
+      57% {transform:scale(1.05,.86)}
+      70% {transform:scale(.98,1.05)}
+      83% {transform:scale(1.01,.98)}
+      100% {transform:none}
+    }
+    @keyframes mi_lunch_dining_stack {
+      0% {transform:translate(2px,-2.1px) rotate(5deg) scale(.65,.8)}
+      20% {transform:translate(.65px,-1.8px) rotate(3deg) scale(.91,1)}
+      39% {transform:translateY(.6px) scale(1.055,.82)}
+      47% {transform:translateY(-.18px) scale(.98,1.03)}
+      55% {transform:translateY(.56px) scale(1.07,.8)}
+      68% {transform:translateY(-.16px) scale(.98,1.03)}
+      82% {transform:translateY(.1px) scale(1.015,.96)}
+      100% {transform:none}
+    }
+    @keyframes mi_lunch_dining_drop {
+      0% {transform:translate(-1px,-3.2px) rotate(-5deg) scale(.69,.71)}
+      28% {transform:translateY(-2.45px) rotate(-3deg) scale(.95,.86);animation-timing-function:ease-in}
+      46% {transform:translateY(-.25px) rotate(-1deg) scale(.96,1.08)}
+      53% {transform:translateY(.81px) scale(1.08,.77)}
+      67% {transform:translateY(-.68px) rotate(1.5deg) scale(.975,1.06)}
+      81% {transform:translateY(.21px) scale(1.025,.95)}
+      91% {transform:translateY(-.08px) scale(.994,1.01)}
+      100% {transform:none}
+    }
+    @keyframes mi_lunch_dining_wave {
+      51%,99% {d:var(--mi_lunch_dining_rest)}
+      61% {d:var(--mi_lunch_dining_left)}
+      72% {d:var(--mi_lunch_dining_middle)}
+      83% {d:var(--mi_lunch_dining_right)}
+    }
+    @keyframes mi_lunch_dining_wave_hover {
+      51%,99% {d:var(--mi_lunch_dining_rest)}
+      61% {d:var(--mi_lunch_dining_left)}
+      72% {d:var(--mi_lunch_dining_middle)}
+      83% {d:var(--mi_lunch_dining_right)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_lunch_dining_base > g, svg.mi_lunch_dining:hover .mi_lunch_dining_base {
+        transform-origin:12px 21.2px;
+        animation:mi_lunch_dining_land .8s ease-in-out;
+      }
+      .mi_lunch_dining_leaf > g, svg.mi_lunch_dining:hover .mi_lunch_dining_leaf {
+        transform-origin:12px 13px;
+        animation:mi_lunch_dining_stack .8s ease-in-out;
+      }
+      .mi_lunch_dining_cap > g, svg.mi_lunch_dining:hover .mi_lunch_dining_cap {
+        transform-origin:12px 10px;
+        animation:mi_lunch_dining_drop .8s ease-in-out;
+      }
+      svg.mi_lunch_dining:hover > g > g {animation-duration:0s}
+      .mi_lunch_dining_leaf path {
+        --mi_lunch_dining_rest:path("M2.8 13.2 C3.6 12.85 4 12.4 5 12.4 S7.2 13.6 8.5 13.6 S10.7 12.4 12 12.4 S14.2 13.6 15.5 13.6 S17.7 12.4 19 12.4 C20 12.4 20.4 12.85 21.2 13.2");
+        --mi_lunch_dining_left:path("M2.8 13 C3.6 12.4 4 11.65 5 11.65 S7.2 13.5 8.5 13.5 S10.7 12.85 12 12.85 S14.2 13.6 15.5 13.6 S17.7 12.4 19 12.4 C20 12.4 20.4 12.85 21.2 13.2");
+        --mi_lunch_dining_middle:path("M2.8 13.3 C3.6 13 4 12.75 5 12.75 S7.2 13.5 8.5 13.5 S10.7 11.75 12 11.75 S14.2 13.5 15.5 13.5 S17.7 12.75 19 12.75 C20 12.75 20.4 13 21.2 13.3");
+        --mi_lunch_dining_right:path("M2.8 13.2 C3.6 12.85 4 12.4 5 12.4 S7.2 13.6 8.5 13.6 S10.7 12.6 12 12.6 S14.2 13.6 15.5 13.6 S17.7 11.94 19 11.94 C20 11.94 20.4 12.45 21.2 13");
+        animation:mi_lunch_dining_wave .8s ease-in-out;
+      }
+      svg.mi_lunch_dining:hover .mi_lunch_dining_leaf path {animation-name:mi_lunch_dining_wave_hover}
+    }
+  </style>
+  <g class="mi_lunch_dining_base">
+    <g><path d="M4.05 16h15.9c1.24 0 2.05.85 2.05 2.1v.42c0 1.56-1.12 2.68-2.7 2.68H4.7c-1.58 0-2.7-1.12-2.7-2.68v-.42C2 16.85 2.81 16 4.05 16Z"/></g>
+  </g>
+  <g class="mi_lunch_dining_leaf">
+    <g><path fill="none" stroke="#DB2251" stroke-width="2.1" stroke-linecap="round" d="M2.8 13.2 C3.6 12.85 4 12.4 5 12.4 S7.2 13.6 8.5 13.6 S10.7 12.4 12 12.4 S14.2 13.6 15.5 13.6 S17.7 12.4 19 12.4 C20 12.4 20.4 12.85 21.2 13.2"/></g>
+  </g>
+  <g class="mi_lunch_dining_cap">
+    <g><path d="M3.08 10C2.4 10 1.94 9.48 2.02 8.78 2.5 4.86 6.52 2.6 12 2.6s9.5 2.26 9.98 6.18c.08.7-.38 1.22-1.06 1.22Z"/></g>
+  </g>
+</svg>
