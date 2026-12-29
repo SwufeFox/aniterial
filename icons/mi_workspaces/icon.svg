@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_workspaces" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_workspaces_orbit { --mi-workspaces-motion: mi_workspaces_turn; transform-origin: 12px 13.3px }
+    .mi_workspaces_top { --mi-workspaces-motion: mi_workspaces_rise; transform-origin: 12px 6.9px }
+    .mi_workspaces_left { --mi-workspaces-motion: mi_workspaces_swing; transform-origin: 5.9px 17.1px }
+    .mi_workspaces_right { --mi-workspaces-motion: mi_workspaces_drop; transform-origin: 18.1px 17.1px }
+    .mi_workspaces_play { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_workspaces_play, svg.mi_workspaces:hover .mi_workspaces_replay {
+        animation: var(--mi-workspaces-motion) .8s cubic-bezier(.36,0,.32,1) both
+      }
+      svg.mi_workspaces:hover .mi_workspaces_play { animation-delay: -.8s }
+    }
+    @keyframes mi_workspaces_turn {
+      0% { transform: rotate(-121deg) scale(.53); animation-timing-function: cubic-bezier(.38,.05,.23,1) }
+      56% { transform: rotate(6deg) scale(1) }
+      74% { transform: rotate(-2.5deg) scale(.99) }
+      89% { transform: rotate(.8deg) scale(1) }
+      100% { transform: rotate(0) scale(1) }
+    }
+    @keyframes mi_workspaces_rise {
+      0% { transform: translateY(1px) scale(.71,.85) }
+      32% { transform: translateY(-.8px) scale(1.1,.86) }
+      48% { transform: translateY(-.4px) scale(.88,1.13) }
+      65% { transform: translateY(.35px) scale(1.06,.95) }
+      82% { transform: translateY(-.14px) scale(.98,1.02) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes mi_workspaces_swing {
+      0% { transform: translate(1.2px,-.6px) scale(.81,.66) }
+      34% { transform: translate(.65px,-.25px) scale(.89,1.07) }
+      55% { transform: translate(-.26px,.35px) scale(1.08,.87) }
+      70% { transform: translate(.34px,-.2px) scale(.95,1.05) }
+      87% { transform: translate(-.13px,.08px) scale(1.02,.98) }
+      100% { transform: translate(0) scale(1) }
+    }
+    @keyframes mi_workspaces_drop {
+      0% { transform: translate(-1.4px,-.7px) scale(.62,.77) }
+      42% { transform: translate(-.45px,-.8px) scale(.89,1.15) }
+      62% { transform: translate(.3px,.72px) scale(1.13,.84) }
+      78% { transform: translate(-.24px,-.38px) scale(.94,1.07) }
+      91% { transform: translate(.1px,.15px) scale(1.025,.97) }
+      100% { transform: translate(0) scale(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_workspaces_orbit mi_workspaces_replay" stroke-linecap="round" stroke-width=".84">
+    <g class="mi_workspaces_play">
+      <g class="mi_workspaces_top mi_workspaces_replay">
+        <g class="mi_workspaces_play">
+          <circle cx="12" cy="6.9" r="4.1"/>
+          <path d="M9.35 5.88A2.84 2.84 0 0 1 11.45 4.11" stroke="#D1BEFF" fill="none"/>
+        </g>
+      </g>
+      <g class="mi_workspaces_left mi_workspaces_replay">
+        <g class="mi_workspaces_play">
+          <circle cx="5.9" cy="17.1" r="4.1"/>
+          <path d="M3.25 16.08A2.84 2.84 0 0 1 5.35 14.31" stroke="#D1BEFF" fill="none"/>
+        </g>
+      </g>
+      <g class="mi_workspaces_right mi_workspaces_replay">
+        <g class="mi_workspaces_play">
+          <circle cx="18.1" cy="17.1" r="4.1" fill="#FFC544"/>
+          <path d="M15.45 16.08A2.84 2.84 0 0 1 17.55 14.31" stroke="#FFE7A6" fill="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
