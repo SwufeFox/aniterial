@@ -1845,5 +1845,6 @@ const gallery = {
   "mi_no_cell": [6, "no_cell"],
   "mi_no_crash": [6, "no_crash"],
   "mi_no_sim": [6, "no_sim"],
-  "mi_no_stroller": [6, "no_stroller"]
+  "mi_no_stroller": [6, "no_stroller"],
+  "mi_no_transfer": [6, "no_transfer"]
 }
