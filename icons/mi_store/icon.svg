@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_store" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_store_shop   { --mi_store_move: mi_store_settle; transform-origin: 12px 21px }
+    .mi_store_pane   { --mi_store_move: mi_store_open; transform-origin: 8.625px 18.75px }
+    .mi_store_awning { --mi_store_move: mi_store_unroll; transform-origin: 12px 6.375px }
+    .mi_store_sign   { --mi_store_move: mi_store_pop; transform-origin: 12px 4.125px }
+    .mi_store_again  { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_store .mi_store_load, svg.mi_store:hover .mi_store_again {
+        animation: var(--mi_store_move) .8s cubic-bezier(.38,0,.24,1);
+      }
+    }
+    @keyframes mi_store_settle {
+      0%, 100% { transform: none }
+      13% { transform: scale(1.025,.89) }
+      31% { transform: scale(.97,1.035) }
+      51% { transform: scale(1.02,.94) }
+      68% { transform: scale(.992,1.02) }
+      84% { transform: scale(1.006,.992) }
+    }
+    @keyframes mi_store_unroll {
+      0%, 100% { transform: none }
+      22% { transform: scale(.92,.31) }
+      29% { transform: scale(.93,.34) }
+      49% { transform: scale(1.028,1.19) }
+      65% { transform: scale(.982,.91) }
+      80% { transform: scale(1.01,1.035) }
+      92% { transform: scale(.997,.99) }
+    }
+    @keyframes mi_store_open {
+      0%, 100% { transform: none }
+      23%, 34% { transform: scale(.88,.11) }
+      58% { transform: scale(1.045,1.07) }
+      72% { transform: scale(.97,.95) }
+      87% { transform: scale(1.01,1.018) }
+    }
+    @keyframes mi_store_pop {
+      0%, 100% { transform: none }
+      23% { transform: translateY(.4px) scale(.68,1.08) }
+      40% { transform: translateY(.25px) scale(.84,.8) }
+      54% { transform: translateY(-.65px) scale(1.07,1.05) }
+      70% { transform: translateY(.22px) scale(.95,.94) }
+      84% { transform: translateY(-.14px) scale(1.02,1.02) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_store_shop mi_store_load" fill="#339CFF">
+    <g class="mi_store_again">
+      <g fill="#FFF">
+        <path d="M13.8 10H19.2V19.7Q19.2 21 18.46 21H14.54Q13.8 21 13.8 19.7Z"/>
+        <path fill="#0875EB" d="M4.6 7H19.4Q21 7 21 8.6V19.875a1.125 1.125 0 0 1-2.25 0V11.5Q18.75 10.25 17.5 10.25H15.5Q14.25 10.25 14.25 11.5V19.65Q14.25 21 12.9 21H4.75Q3 21 3 19.25V8.6Q3 7 4.6 7Z"/>
+        <g class="mi_store_pane mi_store_load">
+          <g class="mi_store_again">
+            <rect x="5.25" y="10.25" width="6.75" height="8.5" rx=".78"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_store_awning mi_store_load">
+        <g class="mi_store_again">
+          <path d="M4.66 6.375H19.34Q20.7 6.375 20.99 7.72L22.2 12.57C22.41 13.55 21.88 14.25 20.84 14.25H3.16C2.12 14.25 1.59 13.55 1.8 12.57L3.01 7.72Q3.3 6.375 4.66 6.375Z"/>
+        </g>
+      </g>
+      <g class="mi_store_sign mi_store_load">
+        <g class="mi_store_again">
+          <rect x="3" y="3" width="18" height="2.25" rx="1.125"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
