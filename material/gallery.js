@@ -886,5 +886,6 @@ const gallery = {
   "mi_compare_arrows": [1, "compare_arrows"],
   "mi_swap_horiz": [1, "swap_horiz"],
   "mi_swap_horizontal_circle": [1, "swap_horizontal_circle"],
-  "mi_swap_vert": [1, "swap_vert"]
+  "mi_swap_vert": [1, "swap_vert"],
+  "mi_swap_vert_circle": [1, "swap_vert_circle", "swap_vertical_circle"]
 }

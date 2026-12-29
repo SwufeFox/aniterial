@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swap_vert_circle" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_swap_vert_circle .mint {
+        transform-origin: 12px 12px;
+        animation: mi_swap_vert_circle_flex 800ms ease-in-out;
+      }
+      .mi_swap_vert_circle .arrow {
+        transform-origin: 8.8px 9.3px;
+        animation: mi_swap_vert_circle_spring 740ms cubic-bezier(.35,0,.22,1);
+      }
+      .mi_swap_vert_circle .second { animation-delay: 60ms }
+      svg.mi_swap_vert_circle:hover .mint { animation-name: mi_swap_vert_circle_press }
+      svg.mi_swap_vert_circle:hover .arrow { animation-name: mi_swap_vert_circle_send }
+    }
+    @keyframes mi_swap_vert_circle_flex {
+      0%,100% { transform: scale(1) }
+      21% { transform: scale(1.063,.912) }
+      43% { transform: scale(.948,1.078) }
+      62% { transform: scale(1.034,.96) }
+      80% { transform: scale(.986,1.019) }
+    }
+    @keyframes mi_swap_vert_circle_spring {
+      0%,100% { transform: translateY(0) scale(1) }
+      19% { transform: translateY(1.7px) scale(1.045,.8) }
+      39% { transform: translateY(-1.35px) scale(.93,1.13) }
+      58% { transform: translateY(.58px) scale(1.024,.94) }
+      75% { transform: translateY(-.27px) scale(.985,1.036) }
+      89% { transform: translateY(.09px) scale(1.005,.99) }
+    }
+    @keyframes mi_swap_vert_circle_press {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(1.07,.9) }
+      40% { transform: scale(.94,1.08) }
+      60% { transform: scale(1.04,.954) }
+      79% { transform: scale(.983,1.022) }
+    }
+    @keyframes mi_swap_vert_circle_send {
+      0%,100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(1.85px) scale(1.05,.78) }
+      36% { transform: translateY(-1.44px) scale(.92,1.14) }
+      56% { transform: translateY(.67px) scale(1.03,.92) }
+      74% { transform: translateY(-.32px) scale(.98,1.045) }
+      89% { transform: translateY(.1px) scale(1.006,.987) }
+    }
+  </style>
+  <g class="mint">
+    <circle cx="12" cy="12" r="10.5" fill="#22CA91"/>
+  </g>
+  <g class="arrow">
+    <path d="M8.14 5.2c.36-.37.96-.37 1.32 0l2.75 2.81c.48.49.13 1.29-.55 1.29H10.1V13a1.3 1.3 0 0 1-2.6 0V9.3H5.94c-.68 0-1.03-.8-.55-1.29Z"/>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="arrow second">
+      <path d="M8.14 5.2c.36-.37.96-.37 1.32 0l2.75 2.81c.48.49.13 1.29-.55 1.29H10.1V13a1.3 1.3 0 0 1-2.6 0V9.3H5.94c-.68 0-1.03-.8-.55-1.29Z"/>
+    </g>
+  </g>
+</svg>
