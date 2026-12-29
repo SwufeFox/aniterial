@@ -641,5 +641,6 @@ const gallery = {
   "mi_cast_for_education": [4, "cast_for_education"],
   "mi_fullscreen": [1, "fullscreen"],
   "mi_fullscreen_exit": [1, "fullscreen_exit"],
-  "mi_close_fullscreen": [1, "close_fullscreen"]
+  "mi_close_fullscreen": [1, "close_fullscreen"],
+  "mi_fit_screen": [1, "fit_screen"]
 }

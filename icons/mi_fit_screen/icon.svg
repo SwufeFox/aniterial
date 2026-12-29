@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_fit_screen">
+  <style>
+    @keyframes mi_fit_screen_resize {
+      0%   { transform: scale(1.22,1.4) }
+      12%  { transform: scale(1.26,1.5) }
+      38%  { transform: scale(.84,.74) }
+      49%  { transform: scale(.91,1.04) }
+      60%  { transform: scale(1.08,1.03) }
+      77%  { transform: scale(.978,.958) }
+      90%  { transform: scale(1.008,1.012) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_fit_screen_catch {
+      0%   { transform: translate(-.7px,-1.45px) scale(.89,.92) }
+      17%  { transform: translate(-.76px,-1.8px) scale(.98,1.06) }
+      44%  { transform: translate(1.48px,1.34px) scale(.96,.9) }
+      64%  { transform: translate(-.48px,-.62px) scale(1.04,1.08) }
+      81%  { transform: translate(.19px,.22px) scale(.98,.97) }
+      100% { transform: translate(0,0) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_fit_screen .screen {
+        --fit-action: mi_fit_screen_resize;
+        transform-origin: 12px 12px;
+      }
+      svg.mi_fit_screen .corner {
+        --fit-action: mi_fit_screen_catch;
+        transform-origin: 2.8px 4.8px;
+      }
+      svg.mi_fit_screen .part > g { transform-origin: inherit }
+      svg.mi_fit_screen .part > g, svg.mi_fit_screen:hover .part {
+        animation: var(--fit-action) .8s cubic-bezier(.39,0,.28,1);
+      }
+      svg.mi_fit_screen:hover .part > g { transform: none !important }
+    }
+  </style>
+  <g class="part screen">
+    <g><rect x="5.75" y="8" width="12.5" height="8" rx="2.15" fill="#7134EB"/></g>
+  </g>
+  <g fill="none" stroke="#977AFF" stroke-width="2.6" stroke-linecap="round">
+    <g class="part corner">
+      <g><path d="M6.8 4.8H4.35A1.55 1.55 0 0 0 2.8 6.35V8.45"/></g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="part corner">
+        <g><path d="M6.8 4.8H4.35A1.55 1.55 0 0 0 2.8 6.35V8.45"/></g>
+      </g>
+    </g>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="part corner">
+        <g><path d="M6.8 4.8H4.35A1.55 1.55 0 0 0 2.8 6.35V8.45"/></g>
+      </g>
+    </g>
+    <g transform="translate(24 24) scale(-1 -1)">
+      <g class="part corner">
+        <g><path d="M6.8 4.8H4.35A1.55 1.55 0 0 0 2.8 6.35V8.45"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
