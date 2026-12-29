@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_work_outline" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_work_outline_draw {
+      0% { stroke-dashoffset: 104 }
+      56%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_work_outline_lift {
+      0% { transform: scale(.84,.78) }
+      34% { transform: scale(.99,1) }
+      52% { transform: scale(1.045,.9) }
+      70% { transform: scale(.975,1.019) }
+      85% { transform: scale(1.012,.977) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_work_outline_flip {
+      0%, 49% { transform: skewX(-15deg) scale(1,0) }
+      66% { transform: skewX(4deg) scale(.97,1.065) }
+      78% { transform: skewX(-2deg) scale(1.03,.86) }
+      90% { transform: skewX(1deg) scale(.99,1.04) }
+      100% { transform: skewX(0) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_work_outline_lift, svg.mi_work_outline:hover .mi_work_outline_lift_again {
+        transform-origin: 12px 22px;
+        animation: mi_work_outline_lift .8s ease-in-out;
+      }
+      .mi_work_outline_handle, svg.mi_work_outline:hover .mi_work_outline_handle_again {
+        transform-origin: 12px 6.7px;
+        animation: mi_work_outline_flip .8s cubic-bezier(.3,0,.32,1);
+      }
+      .mi_work_outline_frame, svg.mi_work_outline:hover .mi_work_outline_frame_again {
+        animation: mi_work_outline_draw .8s cubic-bezier(.34,.02,.32,1);
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_work_outline_lift">
+    <g class="mi_work_outline_lift_again">
+      <g class="mi_work_outline_handle">
+        <path class="mi_work_outline_handle_again" stroke="#734EE8" stroke-width="2.1"
+              d="M9.05 6.7V4.35Q9.05 3.05 10.35 3.05H13.65Q14.95 3.05 14.95 4.35V6.7"/>
+      </g>
+      <g class="mi_work_outline_frame">
+        <path class="mi_work_outline_frame_again" stroke="#977AFF" stroke-width="2.2" pathLength="100" stroke-dasharray="104 106"
+              d="M12 7.1H19.6A1.6 1.6 0 0 1 21.2 8.7V19.3A1.6 1.6 0 0 1 19.6 20.9H4.4A1.6 1.6 0 0 1 2.8 19.3V8.7A1.6 1.6 0 0 1 4.4 7.1Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
