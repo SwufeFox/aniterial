@@ -1782,5 +1782,6 @@ const gallery = {
   "mi_dew_point": [7, "dew_point"],
   "mi_umbrella": [7, "umbrella"],
   "mi_backpack": [7, "backpack"],
-  "mi_no_backpack": [7, "no_backpack"]
+  "mi_no_backpack": [7, "no_backpack"],
+  "mi_toys": [7, "toys"]
 }

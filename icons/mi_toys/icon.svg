@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_toys" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_toys_drive { --mi_toys_move: mi_toys_drive }
+    .mi_toys_body { --mi_toys_move: mi_toys_pitch; transform-origin: 12px 17px }
+    .mi_toys_key { --mi_toys_move: mi_toys_wind; transform-origin: 3.65px 7.2px }
+    .mi_toys_rear { --mi_toys_move: mi_toys_push; transform-origin: 7.2px 20.1px }
+    .mi_toys_front { --mi_toys_move: mi_toys_hop; transform-origin: 17px 20.1px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_toys .mi_toys_load, svg.mi_toys:hover .mi_toys_replay {
+        animation: var(--mi_toys_move) 800ms cubic-bezier(.38,0,.26,1)
+      }
+      svg.mi_toys:hover .mi_toys_load { animation-duration: 0s }
+    }
+    @keyframes mi_toys_wind {
+      0%,28%,53%,100% { transform: scaleX(1) }
+      14%,40% { transform: scaleX(.32) }
+      64% { transform: scaleX(.36) }
+      77% { transform: scaleX(1.09) }
+      89% { transform: scaleX(.94) }
+    }
+    @keyframes mi_toys_drive {
+      0%,100% { transform: translateX(0) }
+      28% { transform: translateX(-.7px) }
+      55% { transform: translateX(.98px) }
+      76% { transform: translateX(-.2px) }
+      89% { transform: translateX(.06px) }
+    }
+    @keyframes mi_toys_pitch {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      28% { transform: rotate(2deg) scale(1.015,.89) }
+      46% { transform: rotate(-4deg) scale(.98,1.06) }
+      62% { transform: rotate(2.5deg) scale(1.02,.94) }
+      79% { transform: rotate(-1deg) scale(.995,1.02) }
+      91% { transform: rotate(.35deg) scale(1,.993) }
+    }
+    @keyframes mi_toys_push {
+      0%,19%,100% { transform: scale(1) }
+      33% { transform: scale(1.11,.85) }
+      49% { transform: scale(.96,1.07) }
+      66% { transform: scale(1.04,.96) }
+      82% { transform: scale(.99,1.01) }
+    }
+    @keyframes mi_toys_hop {
+      0%,29%,100% { transform: translateY(0) scale(1) }
+      48% { transform: translateY(-.68px) scale(.98,1.02) }
+      61% { transform: translateY(0) scale(1.11,.86) }
+      76% { transform: translateY(0) scale(.96,1.055) }
+      88% { transform: translateY(0) scale(1.015,.99) }
+    }
+  </style>
+  <g class="mi_toys_drive mi_toys_load" fill="#DD2858">
+    <g class="mi_toys_drive mi_toys_replay">
+      <g class="mi_toys_body mi_toys_load">
+        <g class="mi_toys_body mi_toys_replay">
+          <g transform="rotate(-39 3.65 7.2)" stroke="#DD2858" stroke-linecap="round" stroke-width="1.8">
+            <path d="M3.65 7.2V12"/>
+            <g class="mi_toys_key mi_toys_load">
+              <g class="mi_toys_key mi_toys_replay">
+                <path d="M2.15 7.2h3" stroke-width="1.9"/>
+              </g>
+            </g>
+          </g>
+          <path fill="#FF4769" fill-rule="evenodd" d="
+            M5.45 10.45 6.8 6.3Q7.55 4.05 9.95 4.05H14.1Q16.45 4.05 17.25 6.25L18.8 10.5
+            C20.75 10.82 22.05 12.35 22.05 14.35
+            C22.05 16.55 20.3 18.25 18.1 18.25H6.15
+            C3.96 18.25 2.15 16.55 2.15 14.35
+            C2.15 12.36 3.54 10.77 5.45 10.45Z
+            M10.55 6.05H9.9Q8.96 6.05 8.65 7.02L7.78 9.63Q7.53 10.4 8.33 10.4H10.55Q11.2 10.4 11.2 9.75V6.7Q11.2 6.05 10.55 6.05Z
+            M13.65 6.05H14.1Q15.1 6.05 15.46 7.02L16.4 9.61Q16.68 10.4 15.84 10.4H13.65Q13 10.4 13 9.75V6.7Q13 6.05 13.65 6.05Z"/>
+        </g>
+      </g>
+      <g class="mi_toys_rear mi_toys_load">
+        <g class="mi_toys_rear mi_toys_replay">
+          <circle cx="7.2" cy="17.15" r="2.95"/>
+          <circle cx="7.2" cy="17.15" r="1.1" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="mi_toys_front mi_toys_load">
+        <g class="mi_toys_front mi_toys_replay">
+          <circle cx="17" cy="17.15" r="2.95"/>
+          <circle cx="17" cy="17.15" r="1.1" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
