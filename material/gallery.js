@@ -438,5 +438,6 @@ const gallery = {
   "mi_manage_accounts": [3, "manage_accounts"],
   "mi_no_accounts": [3, "no_accounts"],
   "mi_badge": [3, "badge"],
-  "mi_person_outline": [3, "person_outline"]
+  "mi_person_outline": [3, "person_outline"],
+  "mi_person_2": [3, "person_2"]
 }
