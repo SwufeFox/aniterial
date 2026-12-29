@@ -474,5 +474,6 @@ const gallery = {
   "mi_settings_accessibility": [3, "settings_accessibility"],
   "mi_family_restroom": [3, "family_restroom"],
   "mi_boy": [3, "boy"],
-  "mi_girl": [3, "girl"]
+  "mi_girl": [3, "girl"],
+  "mi_man": [3, "man"]
 }

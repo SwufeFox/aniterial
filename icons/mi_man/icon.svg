@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_man" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_man .mi_man-back { --motion:mi_man-back; transform-origin:11px 14px }
+    svg.mi_man .mi_man-step { --motion:mi_man-step; transform-origin:13px 14px }
+    svg.mi_man .mi_man-body { --motion:mi_man-body; transform-origin:12px 15px }
+    svg.mi_man .mi_man-nod { --motion:mi_man-nod; transform-origin:12px 4px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_man .mi_man-play, svg.mi_man:hover .mi_man-replay {
+        animation:var(--motion) 800ms cubic-bezier(.4,0,.24,1) both
+      }
+    }
+    @keyframes mi_man-back {
+      0%,14%,86%,100% { transform:none }
+      36% { transform:translateX(.32px) rotate(4deg) }
+      55% { transform:translate(.58px,-.88px) rotate(10deg) scaleY(.93) }
+      71% { transform:translateX(.05px) rotate(-2deg) }
+    }
+    @keyframes mi_man-step {
+      0%,75%,100% { transform:none }
+      13% { transform:translateX(-.25px) rotate(2deg) }
+      31% { transform:translate(.15px,-.85px) rotate(-13deg) scaleY(.92) }
+      47% { transform:translateX(.54px) rotate(-5deg) }
+      62% { transform:translateX(.28px) rotate(1deg) }
+    }
+    @keyframes mi_man-body {
+      0%,100% { transform:none }
+      14% { transform:translate(-.32px,.26px) rotate(-2deg) scale(1.035,.95) }
+      34% { transform:translate(.24px,-.27px) rotate(3deg) scale(.985,1.012) }
+      51% { transform:translate(.62px,.32px) rotate(2deg) scale(1.05,.94) }
+      70% { transform:translate(.05px,-.2px) rotate(-1.8deg) scale(.99,1.01) }
+      85% { transform:translate(-.07px,.08px) rotate(.4deg) scale(1.01,.99) }
+    }
+    @keyframes mi_man-nod {
+      0%,10%,100% { transform:none }
+      20% { transform:translate(-.13px,.25px) scale(1.04,.95) }
+      39% { transform:translate(.16px,-.08px) scale(.99,1.012) }
+      58% { transform:translate(.32px,.53px) scale(1.08,.885) }
+      77% { transform:translate(-.1px,-.08px) scale(.99,1.012) }
+      90% { transform:translateY(.1px) scale(1.015,.98) }
+    }
+  </style>
+  <g fill="#1267ED">
+    <g class="mi_man-back mi_man-play">
+      <g class="mi_man-back mi_man-replay">
+        <path d="M10 13h2.15v9H11a1 1 0 0 1-1-1Z"/>
+      </g>
+    </g>
+    <g class="mi_man-step mi_man-play">
+      <g class="mi_man-step mi_man-replay">
+        <path d="M11.85 13H14v8a1 1 0 0 1-1 1h-1.15Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_man-body mi_man-play">
+    <g class="mi_man-body mi_man-replay">
+      <path d="M10.2 7h3.6A2.2 2.2 0 0 1 16 9.2v4.55A1.25 1.25 0 0 1 14.75 15h-5.5A1.25 1.25 0 0 1 8 13.75V9.2A2.2 2.2 0 0 1 10.2 7Z"/>
+      <g class="mi_man-nod mi_man-play">
+        <g class="mi_man-nod mi_man-replay">
+          <circle cx="12" cy="4" r="2.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
