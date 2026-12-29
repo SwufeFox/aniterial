@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cell_wifi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_cell_wifi .cell { --pulse: mi_cell_wifi_cell; --pivot: 16px 22.2px }
+    .mi_cell_wifi .seed { --pulse: mi_cell_wifi_seed; --pivot: 9.25px 12.1px }
+    .mi_cell_wifi .near { --pulse: mi_cell_wifi_near; --pivot: 9.25px 8.55px }
+    .mi_cell_wifi .far  { --pulse: mi_cell_wifi_far;  --pivot: 9.25px 5.65px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_cell_wifi > g, svg.mi_cell_wifi:hover > g > path {
+        transform-box: view-box;
+        transform-origin: var(--pivot);
+        animation: var(--pulse) .8s cubic-bezier(.35,0,.22,1) both;
+      }
+    }
+    @keyframes mi_cell_wifi_cell {
+      0%, 77%, 100% { transform: none }
+      12% { transform: scale(1.09,.79) }
+      26% { transform: translate(-.35px,-.35px) scale(.97,1.09) }
+      40% { transform: scale(1.04,.95) }
+      55% { transform: scale(.99,1.02) }
+    }
+    @keyframes mi_cell_wifi_seed {
+      0%, 12%, 78%, 100% { transform: none }
+      24% { transform: translate(.4px,.75px) scale(.9,.73) }
+      36% { transform: translateY(-.55px) scale(1.17,1.13) }
+      49% { transform: translateY(.22px) scale(.94,.87) }
+      62% { transform: scale(1.03,1.06) }
+    }
+    @keyframes mi_cell_wifi_near {
+      0%, 86%, 100% { transform: none; opacity: 1 }
+      26% { transform: translateY(.25px) scale(.8,.84); opacity: .4 }
+      48% { transform: translateY(-.48px) scale(1.14,1.05); opacity: 1 }
+      62% { transform: translateY(.15px) scale(.95,.96) }
+      74% { transform: scale(1.025,1.03) }
+    }
+    @keyframes mi_cell_wifi_far {
+      0%, 100% { transform: none; opacity: 1 }
+      23% { transform: translateY(.2px) scale(.85,.89); opacity: .28 }
+      39% { transform: scale(.92,.94); opacity: .36 }
+      60% { transform: translateY(-.38px) scale(1.07,1.06); opacity: 1 }
+      75% { transform: translateY(.2px) scale(.95,.96) }
+      88% { transform: translateY(-.08px) scale(1.02,1.025) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="cell" fill="#DC164A" fill-rule="evenodd">
+    <path d="M6.75 20.06 20.06 6.75A1.25 1.25 0 0 1 22.2 7.64V20.7Q22.2 22.2 20.7 22.2H7.64A1.25 1.25 0 0 1 6.75 20.06Z
+             M17 13.1 20 10.1V20H17Z"/>
+  </g>
+  <g class="seed" fill="#FF4769">
+    <path d="M8.02 10.8H10.48C11.25 10.8 11.64 11.66 11.15 12.25L10.02 13.62Q9.25 14.54 8.48 13.62L7.35 12.25C6.86 11.66 7.25 10.8 8.02 10.8Z"/>
+  </g>
+  <g class="near" fill="none" stroke="#FF4769" stroke-width="2.35" stroke-linecap="round">
+    <path d="M5.7 8.55C7.68 6.61 10.82 6.61 12.8 8.55"/>
+  </g>
+  <g class="far" fill="none" stroke="#FF4769" stroke-width="2.4" stroke-linecap="round">
+    <path d="M2.95 5.65C6.43 2.25 12.07 2.25 15.55 5.65"/>
+  </g>
+</svg>
