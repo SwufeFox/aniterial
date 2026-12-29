@@ -1320,5 +1320,6 @@ const gallery = {
   "mi_wb_incandescent": [4, "wb_incandescent"],
   "mi_wb_iridescent": [4, "wb_iridescent"],
   "mi_wb_shade": [4, "wb_shade"],
-  "mi_wb_sunny": [4, "wb_sunny"]
+  "mi_wb_sunny": [4, "wb_sunny"],
+  "mi_wb_twighlight": [4, "wb_twighlight"]
 }

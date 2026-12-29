@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wb_twighlight" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_wb_twighlight_rise {
+      0% { transform:translateY(5.3px) scale(.8,.61) }
+      11% { transform:translateY(3.9px) scale(.94,.85) }
+      38% { transform:translateY(-.58px) scale(.96,1.1) }
+      55% { transform:translateY(.24px) scale(1.045,.94) }
+      71% { transform:translateY(-.08px) scale(.99,1.02) }
+      84%,100% { transform:none }
+    }
+    @keyframes mi_wb_twighlight_peak {
+      0%,35% { transform:translateY(.85px) scale(0) }
+      55% { transform:translateY(-.18px) scale(.95,1.22) }
+      69% { transform:scale(1.06,.9) }
+      81%,100% { transform:none }
+    }
+    @keyframes mi_wb_twighlight_flare {
+      0%,44% { transform:translateY(1.55px) scale(0) }
+      65% { transform:translateY(-.3px) scale(.97,1.18) }
+      77% { transform:translateY(.08px) scale(1.04,.93) }
+      89%,100% { transform:none }
+    }
+    @keyframes mi_wb_twighlight_settle {
+      0%,51% { transform:none }
+      67% { transform:translateY(.46px) scale(1.055,.84) }
+      82% { transform:translateY(-.17px) scale(.975,1.08) }
+      92% { transform:translateY(.05px) scale(1.012,.97) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_wb_twighlight_sun { --tw-motion:mi_wb_twighlight_rise; --tw-pivot:12px 14.2px }
+      .mi_wb_twighlight_top { --tw-motion:mi_wb_twighlight_peak; --tw-pivot:12px 6.35px }
+      .mi_wb_twighlight_side { --tw-motion:mi_wb_twighlight_flare; --tw-pivot:12px 6.35px }
+      .mi_wb_twighlight_base { --tw-motion:mi_wb_twighlight_settle; --tw-pivot:12px 18px }
+      .mi_wb_twighlight_part, svg.mi_wb_twighlight:hover .mi_wb_twighlight_part > g {
+        transform-origin:var(--tw-pivot);
+        animation:var(--tw-motion) .8s cubic-bezier(.32,0,.24,1) both;
+      }
+      svg.mi_wb_twighlight:hover .mi_wb_twighlight_part { animation-duration:0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="#FFC544">
+    <g class="mi_wb_twighlight_part mi_wb_twighlight_sun">
+      <g>
+        <path d="M6.56 14.2a.53.53 0 0 1-.53-.59C6.37 10.63 8.91 8.35 12 8.35s5.63 2.28 5.97 5.26a.53.53 0 0 1-.53.59Z"/>
+      </g>
+    </g>
+    <g class="mi_wb_twighlight_part mi_wb_twighlight_top">
+      <g><rect x="10.9" y="3.1" width="2.2" height="3.25" rx=".42"/></g>
+    </g>
+    <g transform="translate(-6.45 2.4) rotate(-45 12 4.725)">
+      <g class="mi_wb_twighlight_part mi_wb_twighlight_side">
+        <g><rect x="10.9" y="3.1" width="2.2" height="3.25" rx=".42"/></g>
+      </g>
+    </g>
+    <g transform="translate(6.45 2.4) rotate(45 12 4.725)">
+      <g class="mi_wb_twighlight_part mi_wb_twighlight_side">
+        <g><rect x="10.9" y="3.1" width="2.2" height="3.25" rx=".42"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_wb_twighlight_part mi_wb_twighlight_base">
+    <g>
+      <rect x="2" y="15.8" width="20" height="4.4" rx=".78" fill="#977AFF"/>
+      <path fill="#302057" d="M2 16.58a.78.78 0 0 1 .78-.78h18.44a.78.78 0 0 1 .78.78q0 .47-.5.47h-19q-.5 0-.5-.47Z"/>
+    </g>
+  </g>
+</svg>
