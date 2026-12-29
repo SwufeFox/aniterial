@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_camera_enhance" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_camera_enhance_body { transform-origin:12px 17px; --motion:mi_camera_enhance_press }
+    .mi_camera_enhance_lens { transform-origin:12px 13px; --motion:mi_camera_enhance_shutter }
+    .mi_camera_enhance_star { transform-origin:12px 13px; --motion:mi_camera_enhance_twinkle }
+    .mi_camera_enhance_light { transform-origin:18.5px 9px; --motion:mi_camera_enhance_flash }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_camera_enhance .mi_camera_enhance_play,
+      svg.mi_camera_enhance:hover .mi_camera_enhance_replay {
+        animation:var(--motion) .8s cubic-bezier(.35,0,.2,1);
+      }
+    }
+    @keyframes mi_camera_enhance_press {
+      0%,100% { transform:scale(1) }
+      21% { transform:scale(1.065,.86) }
+      40% { transform:scale(.955,1.105) }
+      61% { transform:scale(1.025,.96) }
+      80% { transform:scale(.994,1.014) }
+    }
+    @keyframes mi_camera_enhance_shutter {
+      0%,10%,100% { transform:scale(1) }
+      24% { transform:scale(1.04,.27) }
+      42% { transform:scale(1.12,1.08) }
+      62% { transform:scale(.945,.97) }
+      82% { transform:scale(1.024) }
+    }
+    @keyframes mi_camera_enhance_twinkle {
+      0%,9% { transform:rotate(-90deg) scale(1) }
+      25% { transform:rotate(-78deg) scale(.34); opacity:.25 }
+      51% { transform:rotate(12deg) scale(1.12); opacity:1 }
+      68% { transform:rotate(-5deg) scale(.87) }
+      83% { transform:rotate(2deg) scale(1.05) }
+      100% { transform:rotate(0) scale(1) }
+    }
+    @keyframes mi_camera_enhance_flash {
+      0%,11%,68%,100% { transform:scale(1); opacity:1 }
+      22% { transform:scale(.55); opacity:.32 }
+      32% { transform:scale(1.8); opacity:1 }
+      49% { transform:scale(.78) }
+    }
+  </style>
+  <g class="mi_camera_enhance_body mi_camera_enhance_play">
+    <g class="mi_camera_enhance_body mi_camera_enhance_replay">
+      <path fill="#977AFF" d="M12 3C14.45 3 15 3.1 15.87 4.44C16.31 5.12 16.72 5.44 17.65 5.56C21.47 6.04 22.3 7.96 22.3 12.64C22.3 20.11 21.43 21 12 21C2.57 21 1.7 20.11 1.7 12.64C1.7 7.96 2.53 6.04 6.35 5.56C7.28 5.44 7.69 5.12 8.13 4.44C9 3.1 9.55 3 12 3Z"/>
+      <g class="mi_camera_enhance_lens mi_camera_enhance_play">
+        <g class="mi_camera_enhance_lens mi_camera_enhance_replay">
+          <circle fill="#fff" cx="12" cy="13" r="5.1"/>
+          <g class="mi_camera_enhance_star mi_camera_enhance_play">
+            <g class="mi_camera_enhance_star mi_camera_enhance_replay">
+              <path fill="#6938F5" d="M12 9L13.26 11.74L16 13L13.26 14.26L12 17L10.74 14.26L8 13L10.74 11.74Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="mi_camera_enhance_light mi_camera_enhance_play">
+        <g class="mi_camera_enhance_light mi_camera_enhance_replay">
+          <circle fill="#fff" cx="18.5" cy="9" r=".96"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
