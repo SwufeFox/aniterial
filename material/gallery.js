@@ -725,5 +725,6 @@ const gallery = {
   "mi_private_connectivity": [6, "private_connectivity"],
   "mi_vpn_lock": [6, "vpn_lock"],
   "mi_fingerprint": [6, "fingerprint"],
-  "mi_battery_0_bar": [4, "battery_0_bar"]
+  "mi_battery_0_bar": [4, "battery_0_bar"],
+  "mi_battery_1_bar": [4, "battery_1_bar"]
 }

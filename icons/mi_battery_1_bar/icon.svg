@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_1_bar" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_battery_1_bar .cell { --motion: mi_battery_1_bar_cell; --anchor: 12px 22px }
+    svg.mi_battery_1_bar .level { --motion: mi_battery_1_bar_level; --anchor: 12px 20px }
+    svg.mi_battery_1_bar .cap { --motion: mi_battery_1_bar_cap; --anchor: 12px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_1_bar .play, svg.mi_battery_1_bar:hover .replay {
+        transform-origin: var(--anchor);
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_battery_1_bar:hover .play { animation-delay: -.8s }
+    }
+    @keyframes mi_battery_1_bar_cell {
+      0%, 86%, 100% { transform: scale(1) }
+      13% { transform: scale(1.09,.91) }
+      31% { transform: scale(.96,1.045) }
+      48% { transform: scale(1.04,.963) }
+      63% { transform: scale(.985,1.012) }
+      75% { transform: scale(1.006,.995) }
+    }
+    @keyframes mi_battery_1_bar_level {
+      0%, 10% { transform: skewY(0deg) scaleY(0) }
+      30% { transform: skewY(-6deg) scaleY(2.15) }
+      47% { transform: skewY(4deg) scaleY(.56) }
+      62% { transform: skewY(-2deg) scaleY(1.28) }
+      76% { transform: skewY(1deg) scaleY(.9) }
+      90%, 100% { transform: skewY(0deg) scaleY(1) }
+    }
+    @keyframes mi_battery_1_bar_cap {
+      0%, 16%, 100% { transform: scale(1) }
+      31% { transform: scale(1.14,.65) }
+      47% { transform: scale(.9,1.48) }
+      63% { transform: scale(1.09,.79) }
+      77% { transform: scale(.97,1.13) }
+      89% { transform: scale(1.015,.955) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="cell play" fill="#FF950F">
+    <g class="replay">
+      <g class="cap play">
+        <g class="replay">
+          <path d="M10 4.5V3.1C10 2.42 10.42 2 11.1 2h1.8C13.58 2 14 2.42 14 3.1v1.4Z"/>
+        </g>
+      </g>
+      <g class="level play">
+        <g class="replay">
+          <path d="M8 18h8v2.3H8Z"/>
+        </g>
+      </g>
+      <path fill="#FFC544" fill-rule="evenodd" d="M9.25 4h5.5C16.48 4 17.5 5.02 17.5 6.75v12.5C17.5 20.98 16.48 22 14.75 22h-5.5C7.52 22 6.5 20.98 6.5 19.25V6.75C6.5 5.02 7.52 4 9.25 4ZM9.6 6C8.9 6 8.5 6.4 8.5 7.1v11.8c0 .7.4 1.1 1.1 1.1h4.8c.7 0 1.1-.4 1.1-1.1V7.1C15.5 6.4 15.1 6 14.4 6Z"/>
+    </g>
+  </g>
+</svg>
