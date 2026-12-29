@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_control_point" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round">
+  <style>
+    .mi_control_point_ring { --mi_control_point_motion: mi_control_point_ripple }
+    .mi_control_point_bar { --mi_control_point_motion: mi_control_point_extend }
+    .mi_control_point_stem { --mi_control_point_motion: mi_control_point_add }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_control_point > g,
+      svg.mi_control_point:hover > g > g {
+        transform-origin: 12px 12px;
+        animation: var(--mi_control_point_motion) .8s cubic-bezier(.35,0,.22,1);
+      }
+      svg.mi_control_point:hover > g { transform: none !important }
+    }
+    @keyframes mi_control_point_ripple {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.8px) scale(1.07,.82) }
+      34% { transform: translateY(-.35px) scale(.91,1.08) }
+      49% { transform: scale(1.11,.98) }
+      62% { transform: scale(.99,1.08) }
+      76% { transform: scale(.96,.98) }
+      88% { transform: scale(1.018,.995) }
+    }
+    @keyframes mi_control_point_extend {
+      0%, 100% { transform: none }
+      22% { transform: scale(.25,1.08) }
+      42% { transform: scale(1.29,.94) }
+      58% { transform: scale(.86,1.06) }
+      73% { transform: scale(1.06,.98) }
+      86% { transform: scale(.98,1) }
+    }
+    @keyframes mi_control_point_add {
+      0%, 100% { transform: none }
+      18%, 32% { transform: scale(1.08,.22) }
+      54% { transform: scale(.94,1.32) }
+      69% { transform: scale(1.05,.84) }
+      81% { transform: scale(.99,1.07) }
+      91% { transform: scale(1,.98) }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_control_point_ring" stroke="#FFC544">
+    <g><circle cx="12" cy="12" r="8.9"/></g>
+  </g>
+  <g class="mi_control_point_bar" stroke="#E1AB44">
+    <g><path d="M8.1 12h7.8"/></g>
+  </g>
+  <g class="mi_control_point_stem" stroke="#E1AB44">
+    <g><path d="M12 8.1v7.8"/></g>
+  </g>
+</svg>

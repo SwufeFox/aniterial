@@ -1357,5 +1357,6 @@ const gallery = {
   "mi_opacity": [4, "opacity"],
   "mi_highlight": [4, "highlight"],
   "mi_highlight_alt": [4, "highlight_alt"],
-  "mi_tune": [4, "tune"]
+  "mi_tune": [4, "tune"],
+  "mi_control_point": [4, "control_point"]
 }
