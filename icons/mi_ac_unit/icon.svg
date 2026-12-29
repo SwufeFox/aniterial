@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_ac_unit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_ac_unit_turn {
+      0%   { transform: rotate(-15deg) scale(.93,.8) }
+      26%  { transform: rotate(-9deg) scale(.94,1.012) }
+      51%  { transform: rotate(5deg) scale(1.012,.98) }
+      72%  { transform: rotate(-2deg) scale(.99,1.012) }
+      89%  { transform: rotate(.5deg) scale(1.005,.995) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes mi_ac_unit_grow {
+      0%   { transform: scale(.82,.11) }
+      44%  { transform: scale(.95,1.035) }
+      63%  { transform: scale(1.045,.965) }
+      82%  { transform: scale(.99,1.01) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_ac_unit_open {
+      0%   { transform: scale(0,.15) }
+      19%  { transform: scale(.31,.73) }
+      46%  { transform: scale(1.1,.96) }
+      66%  { transform: scale(.94,1.035) }
+      84%  { transform: scale(1.018,.99) }
+      100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_ac_unit_turn > g, svg.mi_ac_unit:hover .mi_ac_unit_turn {
+        transform-origin: 12px 12px;
+        animation: mi_ac_unit_turn .8s ease-in-out;
+      }
+      .mi_ac_unit_stem > g, svg.mi_ac_unit:hover .mi_ac_unit_stem {
+        transform-origin: 12px 12px;
+        animation: mi_ac_unit_grow calc(800ms - var(--lag)) cubic-bezier(.29,.13,.26,1) var(--lag) backwards;
+      }
+      .mi_ac_unit_fork > g, svg.mi_ac_unit:hover .mi_ac_unit_fork {
+        transform-origin: 12px 8.6px;
+        animation: mi_ac_unit_open calc(800ms - var(--lag)) ease-in-out var(--lag) backwards;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_ac_unit_turn">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#0AA67C" stroke-width="2.25">
+        <g class="mi_ac_unit_fork" style="--lag:150ms">
+          <g><path d="M8.25 4.85 12 8.6l3.75-3.75"/></g>
+        </g>
+        <g transform="rotate(90 12 12)">
+          <g class="mi_ac_unit_fork" style="--lag:190ms">
+            <g><path d="M8.25 4.85 12 8.6l3.75-3.75"/></g>
+          </g>
+        </g>
+        <g transform="rotate(180 12 12)">
+          <g class="mi_ac_unit_fork" style="--lag:230ms">
+            <g><path d="M8.25 4.85 12 8.6l3.75-3.75"/></g>
+          </g>
+        </g>
+        <g transform="rotate(270 12 12)">
+          <g class="mi_ac_unit_fork" style="--lag:270ms">
+            <g><path d="M8.25 4.85 12 8.6l3.75-3.75"/></g>
+          </g>
+        </g>
+      </g>
+      <g stroke="#22CA91" stroke-width="2.6">
+        <g class="mi_ac_unit_stem" style="--lag:0ms">
+          <g><path d="M12 2.9V21.1"/></g>
+        </g>
+        <g transform="rotate(90 12 12)">
+          <g class="mi_ac_unit_stem" style="--lag:46ms">
+            <g><path d="M12 2.9V21.1"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
