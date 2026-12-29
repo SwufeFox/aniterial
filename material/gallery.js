@@ -1198,5 +1198,6 @@ const gallery = {
   "mi_local_movies": [4, "local_movies"],
   "mi_camera_enhance": [4, "camera_enhance", "enhance_photo_translate"],
   "mi_camera_front": [4, "camera_front"],
-  "mi_camera_indoor": [4, "camera_indoor"]
+  "mi_camera_indoor": [4, "camera_indoor"],
+  "mi_camera_outdoor": [4, "camera_outdoor"]
 }
