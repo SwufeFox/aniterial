@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_share_location" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Share location">
+  <style>
+    svg.mi_share_location .msl-pin {
+      --msl-action: msl-drop;
+      --msl-origin: 12px 18px;
+    }
+    svg.mi_share_location .msl-west { --msl-action: msl-send; }
+    svg.mi_share_location .msl-north { --msl-action: msl-north; }
+    svg.mi_share_location .msl-upper { --msl-action: msl-upper; }
+    svg.mi_share_location .msl-lower { --msl-action: msl-lower; }
+    svg.mi_share_location .msl-south { --msl-action: msl-south; }
+
+    svg.mi_share_location .msl-play,
+    svg.mi_share_location:hover .msl-replay {
+      transform-origin: var(--msl-origin, 12px 12px);
+      animation: var(--msl-action) 800ms cubic-bezier(.32, 0, .28, 1) 1;
+    }
+    svg.mi_share_location:hover .msl-play {
+      transform: none !important;
+      stroke: inherit !important;
+    }
+
+    @keyframes msl-drop {
+      0%   { transform: translateY(-2.2px) scale(1.04,.88); }
+      10%  { transform: translateY(-2.9px) scale(.97,.91);
+             animation-timing-function: cubic-bezier(.53,.02,.86,.54); }
+      27%  { transform: translateY(1.25px) scale(.9,1.09); }
+      35%  { transform: translateY(1.25px) scale(1.15,.79); }
+      50%  { transform: translateY(-.64px) scale(.94,1.05); }
+      63%  { transform: translateY(.27px) scale(1.055,.95); }
+      76%  { transform: translateY(-.12px) scale(.985,1.016); }
+      90%,100% { transform: translateY(0) scale(1); }
+    }
+    @keyframes msl-send {
+      0%,26% { transform: scale(1); stroke: #1058EB; }
+      31% { transform: scale(.952); }
+      41% { transform: scale(1.074); stroke: #339CFF; }
+      54% { transform: scale(.977); stroke: #1058EB; }
+      66%,100% { transform: scale(1); }
+    }
+    @keyframes msl-north {
+      0%,34% { transform: scale(1); stroke: #1058EB; }
+      40% { transform: scale(.93); }
+      49% { transform: scale(1.09); stroke: #339CFF; }
+      61% { transform: scale(.975); stroke: #1058EB; }
+      73%,100% { transform: scale(1); }
+    }
+    @keyframes msl-upper {
+      0%,43% { transform: scale(1); stroke: #1058EB; }
+      49% { transform: scale(.93); }
+      58% { transform: scale(1.09); stroke: #339CFF; }
+      70% { transform: scale(.975); stroke: #1058EB; }
+      82%,100% { transform: scale(1); }
+    }
+    @keyframes msl-lower {
+      0%,52% { transform: scale(1); stroke: #1058EB; }
+      58% { transform: scale(.93); }
+      67% { transform: scale(1.09); stroke: #339CFF; }
+      79% { transform: scale(.975); stroke: #1058EB; }
+      91%,100% { transform: scale(1); }
+    }
+    @keyframes msl-south {
+      0%,61% { transform: scale(1); stroke: #1058EB; }
+      67% { transform: scale(.93); }
+      76% { transform: scale(1.09); stroke: #339CFF; }
+      88% { transform: scale(.975); stroke: #1058EB; }
+      100% { transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_share_location .msl-play,
+      svg.mi_share_location:hover .msl-replay { animation: none; }
+    }
+  </style>
+
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke="#1058EB" stroke-width="2.2" stroke-linecap="round">
+    <g class="msl-replay msl-west">
+      <g class="msl-play">
+        <path d="M10 21.19A9.4 9.4 0 0 1 10 2.81"/>
+      </g>
+    </g>
+    <g class="msl-replay msl-north">
+      <g class="msl-play">
+        <path d="M14 2.81A9.4 9.4 0 0 1 17.05 4.07"/>
+      </g>
+    </g>
+    <g class="msl-replay msl-upper">
+      <g class="msl-play">
+        <path d="M19.93 6.95A9.4 9.4 0 0 1 21.19 10"/>
+      </g>
+    </g>
+    <g class="msl-replay msl-lower">
+      <g class="msl-play">
+        <path d="M21.19 14A9.4 9.4 0 0 1 19.93 17.05"/>
+      </g>
+    </g>
+    <g class="msl-replay msl-south">
+      <g class="msl-play">
+        <path d="M17.05 19.93A9.4 9.4 0 0 1 14 21.19"/>
+      </g>
+    </g>
+  </g>
+  <g class="msl-replay msl-pin">
+    <g class="msl-play">
+      <path fill="#339CFF" fill-rule="evenodd" d="
+        M12 6
+        C14.66 6 16.8 8.13 16.8 10.76
+        C16.8 12.88 14.53 15.82 12.77 17.66
+        C12.34 18.11 11.66 18.11 11.23 17.66
+        C9.47 15.82 7.2 12.88 7.2 10.76
+        C7.2 8.13 9.34 6 12 6Z
+        M14.12 10.67A2.12 2.12 0 1 0 9.88 10.67
+        A2.12 2.12 0 1 0 14.12 10.67Z"/>
+    </g>
+  </g>
+</svg>
