@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_0_bar" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_signal_cellular_0_bar_bounce {
+      0%, 100% { transform: scale(1); }
+      13% { transform: scale(1.034, .82); }
+      36% { transform: scale(.945, 1.024); }
+      56% { transform: scale(1.026, .925); }
+      73% { transform: scale(.986, 1.013); }
+      87% { transform: scale(1.006, .979); }
+    }
+    @keyframes mi_signal_cellular_0_bar_search {
+      0%, 8% { opacity: 0; stroke-dasharray: 1 99; stroke-dashoffset: 0; }
+      16% { opacity: 1; stroke-dasharray: 6 94; stroke-dashoffset: -2; }
+      33% { stroke-dasharray: 15 85; stroke-dashoffset: -24; }
+      52% { stroke-dasharray: 11 89; stroke-dashoffset: -53; }
+      70% { opacity: 1; stroke-dasharray: 13 87; stroke-dashoffset: -74; }
+      84% { opacity: .9; stroke-dasharray: 4 96; stroke-dashoffset: -95; }
+      92%, 100% { opacity: 0; stroke-dasharray: 1 99; stroke-dashoffset: -99; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_signal_cellular_0_bar > g,
+      svg.mi_signal_cellular_0_bar:hover > g > g {
+        transform-origin: 12px 21px;
+        animation: mi_signal_cellular_0_bar_bounce .8s ease-in-out;
+      }
+      svg.mi_signal_cellular_0_bar .scan,
+      svg.mi_signal_cellular_0_bar:hover .rescan {
+        animation: mi_signal_cellular_0_bar_search .8s linear;
+      }
+      svg.mi_signal_cellular_0_bar:hover .scan { visibility: hidden; }
+    }
+  </style>
+  <g stroke="#DF4112" stroke-width="1.95">
+    <g>
+      <path d="M2.9 21.1 21.1 2.9V21.1Z" stroke="#FF602D" stroke-width="2.3"/>
+      <path class="scan" d="M2.9 21.1 21.1 2.9V21.1Z" pathLength="100" opacity="0"/>
+      <path class="rescan" d="M2.9 21.1 21.1 2.9V21.1Z" pathLength="100" opacity="0"/>
+    </g>
+  </g>
+</svg>
