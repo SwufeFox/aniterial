@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_doorbell">
+  <style>
+    .mi_doorbell g { animation-duration: .8s; animation-timing-function: ease-in-out }
+    .mi_doorbell_tile, .mi_doorbell_tile > g { transform-origin: 12px 14px }
+    .mi_doorbell_bell, .mi_doorbell_bell > g { transform-origin: 12px 7px }
+    .mi_doorbell_tap, .mi_doorbell_tap > g { transform-origin: 12px 18px }
+    .mi_doorbell_tile, svg.mi_doorbell:hover .mi_doorbell_tile > g { animation-name: mi_doorbell_press }
+    .mi_doorbell_bell, svg.mi_doorbell:hover .mi_doorbell_bell > g { animation-name: mi_doorbell_swing }
+    .mi_doorbell_tap, svg.mi_doorbell:hover .mi_doorbell_tap > g { animation-name: mi_doorbell_strike }
+    @keyframes mi_doorbell_press {
+      0%, 100% { transform: scale(1) }
+      9% { transform: scale(1.04,.93) }
+      21% { transform: scale(.977,1.032) }
+      38% { transform: scale(1.018,.976) }
+      54% { transform: scale(.993,1.012) }
+      71% { transform: scale(1.004,.995) }
+    }
+    @keyframes mi_doorbell_swing {
+      0%, 100% { transform: rotate(0deg) }
+      9% { transform: rotate(-6deg) }
+      23% { transform: rotate(18deg) }
+      40% { transform: rotate(-16deg) }
+      56% { transform: rotate(11deg) }
+      70% { transform: rotate(-6deg) }
+      82% { transform: rotate(3deg) }
+      92% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_doorbell_strike {
+      0%, 5%, 100% { transform: translateX(0) rotate(0deg) }
+      10% { transform: translateX(-.85px) rotate(4deg) }
+      19% { transform: translateX(3.3px) rotate(-10deg) }
+      35% { transform: translateX(-3.25px) rotate(10deg) }
+      51% { transform: translateX(2.6px) rotate(-8deg) }
+      65% { transform: translateX(-1.8px) rotate(5deg) }
+      79% { transform: translateX(1px) rotate(-3deg) }
+      90% { transform: translateX(-.45px) rotate(1deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_doorbell g { animation: none !important }
+    }
+  </style>
+  <g class="mi_doorbell_tile">
+    <g>
+      <path fill="#FFA10A" d="M2 18.5H22V19.5A3 3 0 0 1 19 22.5H5A3 3 0 0 1 2 19.5Z"/>
+      <path fill="#FFC544" d="M10.35 2.06C11.31 1.31 12.69 1.31 13.65 2.06L20.86 7.72C21.58 8.28 22 9.14 22 10.05V18.5A3 3 0 0 1 19 21.5H5A3 3 0 0 1 2 18.5V10.05C2 9.14 2.42 8.28 3.14 7.72Z"/>
+      <path fill="none" stroke="#FFEDC4" stroke-width="1.25" stroke-linecap="round" d="M6.25 8.75C6.83 7.58 7.79 6.62 9.05 6.03"/>
+      <g class="mi_doorbell_bell" fill="#fff">
+        <g>
+          <path d="M11.1 7A.9.9 0 0 1 12.9 7V7.55C14.94 7.95 16.05 9.59 16.23 11.8C16.34 13.09 16.6 13.52 17.2 14.24C18.16 15.4 17.62 16.26 16.22 16.42C14.19 16.65 9.81 16.65 7.78 16.42C6.38 16.26 5.84 15.4 6.8 14.24C7.4 13.52 7.66 13.09 7.77 11.8C7.95 9.59 9.06 7.95 11.1 7.55Z"/>
+          <g class="mi_doorbell_tap">
+            <g>
+              <path d="M9.9 17.85H14.1A2.1 2.1 0 0 1 9.9 17.85Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
