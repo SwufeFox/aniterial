@@ -1540,5 +1540,6 @@ const gallery = {
   "mi_generating_tokens": [7, "generating_tokens"],
   "mi_receipt": [7, "receipt"],
   "mi_balance": [7, "balance"],
-  "mi_table_bar": [7, "table_bar"]
+  "mi_table_bar": [7, "table_bar"],
+  "mi_table_restaurant": [7, "table_restaurant"]
 }

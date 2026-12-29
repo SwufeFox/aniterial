@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_table_restaurant" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_table_restaurant_top {
+      --mi_table_restaurant_motion: mi_table_restaurant_settle;
+      transform-origin: 12px 11px;
+    }
+    .mi_table_restaurant_leg {
+      --mi_table_restaurant_motion: mi_table_restaurant_kick;
+      transform-origin: 6px 11px;
+    }
+    .mi_table_restaurant_bar {
+      --mi_table_restaurant_motion: mi_table_restaurant_stretch;
+      transform-origin: 12px 15px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_table_restaurant_piece,
+      svg.mi_table_restaurant:hover .mi_table_restaurant_piece > g {
+        animation: var(--mi_table_restaurant_motion) .8s cubic-bezier(.35,0,.28,1);
+      }
+      .mi_table_restaurant_piece > g { transform-origin: inherit }
+    }
+    @keyframes mi_table_restaurant_settle {
+      0%, 100% { transform: none }
+      15% { transform: translateY(-.65px) scale(.975,1.055) }
+      34% { transform: translateY(.84px) scale(1.045,.86) }
+      54% { transform: translateY(-.38px) scale(.976,1.07) }
+      71% { transform: translateY(.18px) scale(1.013,.968) }
+      86% { transform: translateY(-.06px) scale(.995,1.012) }
+    }
+    @keyframes mi_table_restaurant_kick {
+      0%, 100% { transform: none }
+      19% { transform: translateY(-.5px) skewX(4deg) scaleY(1.055) }
+      40% { transform: translateY(.76px) skewX(-11deg) scaleY(.917) }
+      60% { transform: translateY(-.31px) skewX(4.4deg) scaleY(1.035) }
+      76% { transform: translateY(.14px) skewX(-2deg) scaleY(.985) }
+      90% { transform: translateY(-.05px) skewX(.7deg) scaleY(1.005) }
+    }
+    @keyframes mi_table_restaurant_stretch {
+      0%, 100% { transform: none }
+      22% { transform: translateY(-.25px) scale(.96,1.04) }
+      44% { transform: translateY(.6px) scale(1.105,.88) }
+      64% { transform: translateY(-.24px) scale(.958,1.055) }
+      80% { transform: translateY(.12px) scale(1.02,.978) }
+      93% { transform: translateY(-.04px) scale(.994,1.008) }
+    }
+  </style>
+  <g fill="#0875EB">
+    <g class="mi_table_restaurant_piece mi_table_restaurant_bar">
+      <g><path d="M5.15 14h13.7v2H5.15z"/></g>
+    </g>
+    <g stroke="#0875EB" stroke-width="2.35" stroke-linecap="round">
+      <g class="mi_table_restaurant_piece mi_table_restaurant_leg">
+        <g><path d="M6.25 9.7 4.35 19"/></g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="mi_table_restaurant_piece mi_table_restaurant_leg">
+          <g><path d="M6.25 9.7 4.35 19"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_table_restaurant_piece mi_table_restaurant_top">
+    <g>
+      <path fill="#48B5FF" d="M5.64 3.85h12.72c.98 0 1.7.53 2.07 1.4l1.82 4.02c.4.89-.18 1.73-1.15 1.73H2.9c-.97 0-1.55-.84-1.15-1.73l1.82-4.02c.37-.87 1.09-1.4 2.07-1.4Z"/>
+    </g>
+  </g>
+</svg>
