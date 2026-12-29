@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_flash_off">
+  <style>
+    .mi_flash_off_bolt, svg.mi_flash_off:hover .mi_flash_off_bolt > g {
+      transform-origin: 12px 12px;
+      animation: mi_flash_off_charge .8s ease-in-out;
+    }
+    .mi_flash_off_rays, svg.mi_flash_off:hover .mi_flash_off_rays > g {
+      transform-origin: 12px 12px;
+      animation: mi_flash_off_flash .8s ease-out;
+    }
+    .mi_flash_off_slash, svg.mi_flash_off:hover .mi_flash_off_slash > g {
+      transform-origin: 3.6px 3.6px;
+      animation: mi_flash_off_cancel .8s cubic-bezier(.35,0,.32,1);
+    }
+    @keyframes mi_flash_off_charge {
+      0%, 100% { transform: none }
+      11% { transform: scale(1.08,.83) }
+      22% { transform: scale(1.13,1.045) }
+      34% { transform: scale(1.02,.98) }
+      49% { transform: translate(.45px,.6px) rotate(6deg) scale(1.12,.82) }
+      65% { transform: rotate(-2deg) scale(.94,1.035) }
+      81% { transform: rotate(1deg) scale(1.03,.975) }
+    }
+    @keyframes mi_flash_off_flash {
+      0%, 12% { transform: scale(.66); stroke-width: 0 }
+      23% { transform: scale(.92); stroke-width: 1.7 }
+      31% { transform: scale(1); stroke-width: 1.4 }
+      43%, 100% { transform: scale(1.08); stroke-width: 0 }
+    }
+    @keyframes mi_flash_off_cancel {
+      0%, 23% { transform: scale(0) }
+      54% { transform: scale(1.04) }
+      69% { transform: scale(.94) }
+      83% { transform: scale(1.012) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_flash_off g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_flash_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_flash_off_slash">
+        <g><path d="M3.6 3.6 20.4 20.4" stroke="black" stroke-width="3.75" stroke-linecap="round"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_flash_off_rays" stroke="#E1AB44" stroke-width="0" stroke-linecap="round">
+    <g><path d="M3 7.6 4.6 8.4 M19.4 8.4 21 7.6 M3 16.4 4.6 15.6 M19.4 15.6 21 16.4"/></g>
+  </g>
+  <g mask="url(#mi_flash_off_gap)">
+    <g class="mi_flash_off_bolt">
+      <g>
+        <path fill="#FFC544" d="M8.55 1.9H15.3C16.4 1.9 16.93 2.75 16.49 3.76L13.77 9.8H15.55C16.82 9.8 17.26 10.78 16.62 11.84L11.13 21.52C10.56 22.51 9.42 22.15 9.5 21.03L10.01 13.9H8.55C7.61 13.9 7.15 13.4 7.15 12.5V3.3C7.15 2.4 7.62 1.9 8.55 1.9Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_flash_off_slash">
+    <g><path d="M3.6 3.6 20.4 20.4" stroke="#E1AB44" stroke-width="2.2" stroke-linecap="round"/></g>
+  </g>
+</svg>
