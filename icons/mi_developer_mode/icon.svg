@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_developer_mode" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_developer_mode .cap { --motion:mi_developer_mode_open; --pivot:12px 4px }
+    .mi_developer_mode .left { --motion:mi_developer_mode_left; --pivot:7px 12px }
+    .mi_developer_mode .right { --motion:mi_developer_mode_right; --pivot:17px 12px }
+    .mi_developer_mode .start, .mi_developer_mode .again { transform-origin:var(--pivot) }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_developer_mode .start, svg.mi_developer_mode:hover .again {
+        animation:var(--motion) .8s cubic-bezier(.35,0,.25,1) both
+      }
+      svg.mi_developer_mode:hover .start { transform:none !important; opacity:1 !important }
+    }
+    @keyframes mi_developer_mode_open {
+      0% { transform:translateY(4.2px) scale(.96,1) }
+      12% { transform:translateY(5px) scale(1.06,.83) }
+      37% { transform:translateY(-.55px) scale(.96,1.06) }
+      55% { transform:translateY(.25px) scale(1.035,.95) }
+      73% { transform:translateY(-.12px) scale(.99,1.02) }
+      92%,100% { transform:none }
+    }
+    @keyframes mi_developer_mode_left {
+      0%,17% { transform:translateX(3.7px) scale(.22,.1); opacity:0 }
+      27% { opacity:1 }
+      44% { transform:translateX(-1px) scale(1.16,1.04) }
+      59% { transform:translateX(.38px) scale(.9,1.03) }
+      75% { transform:translateX(-.15px) scale(1.04,.98) }
+      94%,100% { transform:none; opacity:1 }
+    }
+    @keyframes mi_developer_mode_right {
+      0%,24% { transform:translateX(-3.7px) scale(.22,.1); opacity:0 }
+      34% { opacity:1 }
+      51% { transform:translateX(1px) scale(1.16,1.04) }
+      66% { transform:translateX(-.38px) scale(.9,1.03) }
+      82% { transform:translateX(.15px) scale(1.04,.98) }
+      100% { transform:none; opacity:1 }
+    }
+  </style>
+  <g fill="#339CFF">
+    <g class="cap">
+      <g class="start"><g class="again">
+        <path d="M4.9 6V4.4A2.9 2.9 0 0 1 7.8 1.5h8.4a2.9 2.9 0 0 1 2.9 2.9V6a1 1 0 0 1-2 0v-.55q0-.4-.4-.4H7.3q-.4 0-.4.4V6a1 1 0 0 1-2 0Z"/>
+      </g></g>
+    </g>
+    <g class="cap" transform="translate(0 24) scale(1 -1)">
+      <g class="start"><g class="again">
+        <path d="M4.9 6V4.4A2.9 2.9 0 0 1 7.8 1.5h8.4a2.9 2.9 0 0 1 2.9 2.9V6a1 1 0 0 1-2 0v-.55q0-.4-.4-.4H7.3q-.4 0-.4.4V6a1 1 0 0 1-2 0Z"/>
+      </g></g>
+    </g>
+  </g>
+  <g fill="none" stroke="#0758F5" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+    <g class="left">
+      <g class="start"><g class="again">
+        <path d="M8.9 8.85 5.2 12l3.7 3.15"/>
+      </g></g>
+    </g>
+    <g class="right">
+      <g class="start"><g class="again">
+        <path d="M15.1 8.85 18.8 12l-3.7 3.15"/>
+      </g></g>
+    </g>
+  </g>
+</svg>

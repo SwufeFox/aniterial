@@ -537,5 +537,6 @@ const gallery = {
   "mi_javascript": [5, "javascript"],
   "mi_html": [5, "html"],
   "mi_php": [5, "php"],
-  "mi_tag": [5, "tag"]
+  "mi_tag": [5, "tag"],
+  "mi_developer_mode": [5, "developer_mode"]
 }
