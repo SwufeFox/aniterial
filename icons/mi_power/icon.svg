@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_power" width="128" height="128" viewBox="0 0 24 24" fill="#FF9000">
+  <style>
+    svg.mi_power .plug { --motion: mi_power_jump; transform-origin: 12px 12px }
+    svg.mi_power .pin { --motion: mi_power_click; transform-origin: 8.5px 6.75px }
+    svg.mi_power .cord { --motion: mi_power_flex; transform-origin: 12px 18.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_power:not(:hover) .start,
+      svg.mi_power:hover .again {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1) 1;
+      }
+    }
+    @keyframes mi_power_jump {
+      0%,100% { transform: none }
+      17% { transform: translateY(1.7px) scale(1.11,.875) }
+      32% { transform: translateY(-.45px) scale(.95,1.02) }
+      41% { transform: translateY(-2.2px) scale(1.05,.87) }
+      52% { transform: translateY(-.65px) scale(.96,1.025) }
+      62% { transform: translateY(.52px) scale(1.035,.96) }
+      76% { transform: translateY(-.21px) scale(.98,1.015) }
+      88% { transform: translateY(.08px) scale(1.01,.99) }
+    }
+    @keyframes mi_power_click {
+      0%,100% { transform: none }
+      19% { transform: skewX(13deg) scaleY(.92) }
+      32% { transform: skewX(-6deg) scaleY(.96) }
+      43% { transform: skewX(1deg) scaleY(.57) }
+      52% { transform: skewX(2deg) scaleY(.91) }
+      60% { transform: skewX(7deg) scaleY(1.09) }
+      73% { transform: skewX(-4deg) scaleY(.97) }
+      87% { transform: skewX(1deg) scaleY(1.015) }
+    }
+    @keyframes mi_power_flex {
+      0%,100% { transform: none }
+      20% { transform: skewX(-11deg) scaleY(.76) }
+      38% { transform: skewX(17deg) scaleY(1.25) }
+      53% { transform: skewX(-15deg) scaleY(.89) }
+      68% { transform: skewX(9deg) scaleY(1.09) }
+      84% { transform: skewX(-4deg) scaleY(.97) }
+    }
+  </style>
+  <g class="plug start">
+    <g class="plug again">
+      <g class="pin start">
+        <rect class="pin again" x="7" y="1.7" width="3" height="7.8" rx="1.5"/>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="pin start">
+          <rect class="pin again" x="7" y="1.7" width="3" height="7.8" rx="1.5"/>
+        </g>
+      </g>
+      <g class="cord start">
+        <rect class="cord again" x="9.6" y="16.2" width="4.8" height="6.1" rx="1.65"/>
+      </g>
+      <path fill="#FFBF2F" d="M7.15 6.75h9.7c1.73 0 2.7.97 2.7 2.7v2.38c0 1.22-.35 2.04-1.11 2.91l-2.56 2.92c-.82.94-1.64 1.29-2.92 1.29h-1.92c-1.28 0-2.1-.35-2.92-1.29l-2.56-2.92c-.76-.87-1.11-1.69-1.11-2.91V9.45c0-1.73.97-2.7 2.7-2.7Z"/>
+    </g>
+  </g>
+</svg>

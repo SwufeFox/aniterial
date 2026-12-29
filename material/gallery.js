@@ -696,5 +696,6 @@ const gallery = {
   "mi_sd_card_alert": [4, "sd_card_alert"],
   "mi_sim_card": [4, "sim_card"],
   "mi_sim_card_alert": [4, "sim_card_alert"],
-  "mi_sim_card_download": [4, "sim_card_download"]
+  "mi_sim_card_download": [4, "sim_card_download"],
+  "mi_power": [4, "power"]
 }
