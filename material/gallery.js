@@ -1913,5 +1913,6 @@ const gallery = {
   "mi_abc": [2, "abc"],
   "mi_123": [2, "123"],
   "mi_type_specimen": [2, "type_specimen"],
-  "mi_numbers": [2, "numbers"]
+  "mi_numbers": [2, "numbers"],
+  "mi_strikethrough_s": [2, "strikethrough_s"]
 }
