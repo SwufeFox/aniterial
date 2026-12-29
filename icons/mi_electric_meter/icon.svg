@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_electric_meter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_electric_meter_current {
+      0% { stroke-dashoffset: 2.6 }
+      23% { stroke-dashoffset: -4 }
+      58% { stroke-dashoffset: -10.6 }
+      85%, 100% { stroke-dashoffset: -17.5 }
+    }
+    @keyframes mi_electric_meter_kick {
+      0%, 9%, 100% { transform: none }
+      21% { transform: translateY(.42px) scale(1.045,.95) }
+      35% { transform: translateY(-.5px) scale(.96,1.035) }
+      51% { transform: translateY(.14px) scale(1.02,.98) }
+      67% { transform: translateY(-.1px) scale(.992,1.009) }
+      80% { transform: translateY(.15px) scale(1.008,.99) }
+    }
+    @keyframes mi_electric_meter_strike {
+      0%, 13%, 92%, 100% { transform: none }
+      24% { transform: translate(-.28px,.6px) rotate(-7deg) scale(.85,.74) }
+      36% { transform: translate(.14px,-.08px) rotate(5deg) scale(1.23,1.16) }
+      47% { transform: translate(-.16px,.26px) rotate(-4deg) scale(.96,.9) }
+      58% { transform: rotate(2deg) scale(1.09,1.06) }
+      73% { transform: rotate(-1deg) scale(.98,.97) }
+    }
+    @keyframes mi_electric_meter_readout {
+      0%, 27%, 100% { transform: none }
+      38% { transform: translateY(-.25px) scale(.79,1.09) }
+      56% { transform: scale(1.17,.93) }
+      72% { transform: scale(.95,1.04) }
+      86% { transform: scale(1.025,.98) }
+    }
+    @keyframes mi_electric_meter_scan {
+      0%, 34% { stroke-dashoffset: 4.8 }
+      72%, 100% { stroke-dashoffset: -7.8 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_electric_meter .mi_electric_meter_part,
+      svg.mi_electric_meter:hover .mi_electric_meter_part > g {
+        transform-origin: var(--mi_electric_meter_pivot, 12px 10.65px);
+        animation: var(--mi_electric_meter_action) .8s cubic-bezier(.34,0,.3,1);
+      }
+      svg.mi_electric_meter:hover .mi_electric_meter_part { animation-duration: 0s }
+    }
+  </style>
+  <g fill="#F49A19">
+    <rect x="8.65" y="16" width="2.3" height="6.5" rx="1.15"/>
+    <rect x="13.05" y="16" width="2.3" height="6.5" rx="1.15"/>
+    <g class="mi_electric_meter_part" style="--mi_electric_meter_action:mi_electric_meter_current"
+       fill="none" stroke="white" stroke-width="1.05" stroke-linecap="round" stroke-dasharray="1.8 24" stroke-dashoffset="2.6">
+      <g><path d="M9.8 21.55V15.4H14.2V21.55"/></g>
+    </g>
+  </g>
+  <g class="mi_electric_meter_part" style="--mi_electric_meter_action:mi_electric_meter_kick" fill="white">
+    <g>
+      <circle cx="12" cy="10.65" r="9.15" fill="#FFC544"/>
+      <g class="mi_electric_meter_part" style="--mi_electric_meter_action:mi_electric_meter_strike;--mi_electric_meter_pivot:12px 13.4px">
+        <g>
+          <path d="M12.6 9.65C13.2 8.99 14.02 9.34 13.81 10.2L13.28 12.1H14.57C15.36 12.1 15.55 12.78 15.03 13.36L11.4 17.34C10.8 18 9.98 17.65 10.19 16.79L10.72 14.89H9.43C8.64 14.89 8.45 14.21 8.97 13.63Z"/>
+        </g>
+      </g>
+      <g class="mi_electric_meter_part" style="--mi_electric_meter_action:mi_electric_meter_readout;--mi_electric_meter_pivot:12px 6.65px">
+        <g>
+          <rect x="7" y="5.3" width="10" height="2.7" rx="1.35"/>
+          <g class="mi_electric_meter_part" style="--mi_electric_meter_action:mi_electric_meter_scan"
+             stroke="#F49A19" stroke-width="1.45" stroke-linecap="round" stroke-dasharray="4 16" stroke-dashoffset="4.8">
+            <g><path d="M8.35 6.65H15.65"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
