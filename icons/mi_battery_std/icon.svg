@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_std" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_battery_std .cell { transform-origin: 12px 22px }
+    svg.mi_battery_std .terminal { transform-origin: 12px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_std .cell.load,
+      svg.mi_battery_std:hover .cell.replay {
+        animation: mi_battery_std_seat .8s cubic-bezier(.32,0,.36,1) both;
+      }
+      svg.mi_battery_std .terminal.load,
+      svg.mi_battery_std:hover .terminal.replay {
+        animation: mi_battery_std_contact .8s ease-in-out both;
+      }
+      svg.mi_battery_std:hover .load { transform: none !important }
+    }
+    @keyframes mi_battery_std_seat {
+      0%, 100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(-3.2px) scale(.98,.9); animation-timing-function: ease-in }
+      31% { transform: translateY(.35px) scale(.96,1.03); animation-timing-function: ease-out }
+      41% { transform: translateY(.35px) scale(1.15,.82) }
+      55% { transform: translateY(0) scale(.955,1.045) }
+      68% { transform: scale(1.04,.955) }
+      81% { transform: scale(.988,1.015) }
+      91% { transform: scale(1.006,.994) }
+    }
+    @keyframes mi_battery_std_contact {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(1.07,.68) }
+      31% { transform: scale(.95,1.25) }
+      45% { transform: scale(1.15,.22) }
+      54% { transform: scale(1.05,.76) }
+      63% { transform: scale(.92,1.36) }
+      74% { transform: scale(1.06,.76) }
+      85% { transform: scale(.97,1.13) }
+      94% { transform: scale(1.01,.96) }
+    }
+  </style>
+  <g class="cell load">
+    <g class="cell replay">
+      <g class="terminal load">
+        <g class="terminal replay">
+          <path fill="#E9730B" d="M10 5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2Z"/>
+        </g>
+      </g>
+      <rect x="6.5" y="4" width="11" height="18" rx="1.9" fill="#FF9D14"/>
+    </g>
+  </g>
+</svg>
