@@ -710,5 +710,6 @@ const gallery = {
   "mi_settings_input_component": [4, "settings_input_component"],
   "mi_settings_input_composite": [4, "settings_input_composite"],
   "mi_settings_input_svideo": [4, "settings_input_svideo"],
-  "mi_bluetooth": [4, "bluetooth"]
+  "mi_bluetooth": [4, "bluetooth"],
+  "mi_bluetooth_audio": [4, "bluetooth_audio"]
 }
