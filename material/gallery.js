@@ -526,5 +526,6 @@ const gallery = {
   "mi_bookmark_add": [2, "bookmark_add"],
   "mi_bookmark_added": [2, "bookmark_added"],
   "mi_bookmark_border": [2, "bookmark_border", "bookmark_outline"],
-  "mi_bookmark_remove": [2, "bookmark_remove"]
+  "mi_bookmark_remove": [2, "bookmark_remove"],
+  "mi_bookmarks": [2, "bookmarks"]
 }
