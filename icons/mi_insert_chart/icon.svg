@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_insert_chart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_insert_chart_tile { transform-origin: 12px 12px; --mi_insert_chart_motion: mi_insert_chart_insert }
+    .mi_insert_chart_left { transform-origin: 7.5px 17.6px; --mi_insert_chart_motion: mi_insert_chart_medium }
+    .mi_insert_chart_center { transform-origin: 12px 17.6px; --mi_insert_chart_motion: mi_insert_chart_tall }
+    .mi_insert_chart_right { transform-origin: 16.5px 17.6px; --mi_insert_chart_motion: mi_insert_chart_short }
+    .mi_insert_chart_play { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_insert_chart .mi_insert_chart_play,
+      svg.mi_insert_chart:hover .mi_insert_chart_replay {
+        animation: var(--mi_insert_chart_motion) .8s cubic-bezier(.35,0,.24,1);
+      }
+    }
+    @keyframes mi_insert_chart_insert {
+      0%,72%,100% { transform: none }
+      13% { transform: translateY(-1.65px) scale(.78,.82); animation-timing-function: cubic-bezier(.58,0,.84,.52) }
+      27% { transform: translateY(1px) scale(1.05,.9) }
+      40% { transform: translateY(-.18px) scale(.976,1.036) }
+      54% { transform: translateY(.27px) scale(1.014,.976) }
+    }
+    @keyframes mi_insert_chart_medium {
+      0%,78%,100% { transform: none }
+      23%,27% { transform: scale(1.12,.32) }
+      45% { transform: scale(.94,1.24) }
+      57% { transform: scale(1.04,.91) }
+      67% { transform: scale(.99,1.04) }
+    }
+    @keyframes mi_insert_chart_tall {
+      0%,4%,89%,100% { transform: none }
+      26%,35% { transform: scale(1.12,.22) }
+      55% { transform: scale(.94,1.17) }
+      68% { transform: scale(1.04,.92) }
+      78% { transform: scale(.99,1.035) }
+    }
+    @keyframes mi_insert_chart_short {
+      0%,8%,100% { transform: none }
+      29%,45% { transform: scale(1.12,.56) }
+      64% { transform: scale(.92,1.42) }
+      77% { transform: scale(1.06,.86) }
+      88% { transform: scale(.98,1.06) }
+    }
+  </style>
+  <g class="mi_insert_chart_tile mi_insert_chart_replay">
+    <g class="mi_insert_chart_play">
+      <path fill="#DE410C" d="M1.8 18.75H22.2V19.6A2.6 2.6 0 0 1 19.6 22.2H4.4A2.6 2.6 0 0 1 1.8 19.6Z"/>
+      <rect fill="#FF602D" x="1.8" y="1.8" width="20.4" height="19.55" rx="2.6"/>
+      <g fill="#FFF">
+        <g class="mi_insert_chart_left mi_insert_chart_replay">
+          <g class="mi_insert_chart_play">
+            <rect x="6.325" y="10" width="2.35" height="7.6" rx="1.175"/>
+          </g>
+        </g>
+        <g class="mi_insert_chart_center mi_insert_chart_replay">
+          <g class="mi_insert_chart_play">
+            <rect x="10.825" y="6.4" width="2.35" height="11.2" rx="1.175"/>
+          </g>
+        </g>
+        <g class="mi_insert_chart_right mi_insert_chart_replay">
+          <g class="mi_insert_chart_play">
+            <rect x="15.325" y="13.2" width="2.35" height="4.4" rx="1.175"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
