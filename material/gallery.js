@@ -400,5 +400,6 @@ const gallery = {
   "mi_call_made": [3, "call_made"],
   "mi_call_merge": [3, "call_merge"],
   "mi_call_missed": [3, "call_missed"],
-  "mi_call_missed_outgoing": [3, "call_missed_outgoing"]
+  "mi_call_missed_outgoing": [3, "call_missed_outgoing"],
+  "mi_call_received": [3, "call_received"]
 }
