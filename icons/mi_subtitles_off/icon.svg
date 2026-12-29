@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_subtitles_off">
+  <style>
+    @keyframes mi_subtitles_off_wipe {
+      0%, 14% { stroke-dashoffset: 30; opacity: 0; transform: scale(.93) }
+      17% { stroke-dashoffset: 29; opacity: 1; transform: scale(.97) }
+      56% { stroke-dashoffset: 0; transform: scale(1.035) }
+      69% { stroke-dashoffset: 4.2; transform: scale(.97) }
+      83% { stroke-dashoffset: 0; transform: scale(1.012) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_subtitles_off_squash {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(1.055,.9) }
+      33% { transform: scale(.958,1.053) }
+      55% { transform: scale(1.047,.93) }
+      73% { transform: scale(.983,1.023) }
+      88% { transform: scale(1.008,.99) }
+    }
+    @keyframes mi_subtitles_off_cut {
+      0%, 30% { transform: scale(1.71,1) }
+      49% { transform: scale(.39,1.2) }
+      65% { transform: scale(1.13,.89) }
+      79% { transform: scale(.92,1.06) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_subtitles_off_flick {
+      0%, 27%, 100% { transform: scale(1) }
+      44% { transform: scale(.64,1.19) }
+      60% { transform: scale(1.11,.9) }
+      76% { transform: scale(.96,1.04) }
+    }
+    @keyframes mi_subtitles_off_hush {
+      0%, 39% { transform: scale(1.29,1) }
+      57% { transform: scale(.66,1.2) }
+      71% { transform: scale(1.055,.92) }
+      85% { transform: scale(.97,1.035) }
+      100% { transform: scale(1) }
+    }
+    .mi_subtitles_off_pen { --motion: mi_subtitles_off_wipe; transform-origin: 12px 12px }
+    .mi_subtitles_off_screen { --motion: mi_subtitles_off_squash; transform-origin: 12px 12px }
+    .mi_subtitles_off_word { --motion: mi_subtitles_off_flick; transform-origin: 4px 13.1px }
+    .mi_subtitles_off_end { --motion: mi_subtitles_off_cut; transform-origin: 20px 13.1px }
+    .mi_subtitles_off_line { --motion: mi_subtitles_off_hush; transform-origin: 4px 17.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_subtitles_off_start, svg.mi_subtitles_off:hover .mi_subtitles_off_replay {
+        animation: var(--motion) .8s cubic-bezier(.37,0,.4,1) both;
+        transform-origin: inherit;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_subtitles_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24" mask-type="luminance">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_subtitles_off_pen" stroke="black" stroke-width="3.05" stroke-linecap="round" stroke-dasharray="30 30">
+        <g class="mi_subtitles_off_start"><g class="mi_subtitles_off_replay">
+          <path d="M3.13 1.87 22.13 20.87"/>
+        </g></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_subtitles_off_gap)">
+    <g class="mi_subtitles_off_screen" fill="#fff">
+      <g class="mi_subtitles_off_start"><g class="mi_subtitles_off_replay">
+        <rect x="1.9" y="3.05" width="20.2" height="17.9" rx="2.35" fill="#48B5FF"/>
+        <g class="mi_subtitles_off_word">
+          <g class="mi_subtitles_off_start"><g class="mi_subtitles_off_replay">
+            <rect x="4" y="12.05" width="4.25" height="2.1" rx="1.05"/>
+          </g></g>
+        </g>
+        <g class="mi_subtitles_off_end">
+          <g class="mi_subtitles_off_start"><g class="mi_subtitles_off_replay">
+            <rect x="14.25" y="12.05" width="5.75" height="2.1" rx="1.05"/>
+          </g></g>
+        </g>
+        <g class="mi_subtitles_off_line">
+          <g class="mi_subtitles_off_start"><g class="mi_subtitles_off_replay">
+            <rect x="4" y="16.15" width="10.4" height="2.1" rx="1.05"/>
+          </g></g>
+        </g>
+      </g></g>
+    </g>
+  </g>
+  <g class="mi_subtitles_off_pen" stroke="#0985F8" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="30 30">
+    <g class="mi_subtitles_off_start"><g class="mi_subtitles_off_replay">
+      <path d="M2.5 2.5 21.5 21.5"/>
+    </g></g>
+  </g>
+</svg>
