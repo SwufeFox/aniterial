@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_local_atm">
+  <style>
+    .mi_local_atm_case { transform-origin:12px 12px; --mi_local_atm_motion:mi_local_atm_press }
+    .mi_local_atm_face { transform-origin:12px 11.5px; --mi_local_atm_motion:mi_local_atm_lift }
+    .mi_local_atm_cash { transform-origin:12px 11.5px; --mi_local_atm_motion:mi_local_atm_flip }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_local_atm .mi_local_atm_load,
+      svg.mi_local_atm:hover .mi_local_atm_replay {
+        animation:var(--mi_local_atm_motion) .8s cubic-bezier(.35,0,.24,1)
+      }
+    }
+    @keyframes mi_local_atm_press {
+      0%,100% { transform:none }
+      17% { transform:translateY(1.05px) scale(1.035,.88) }
+      40% { transform:translateY(-.68px) scale(.95,1.035) }
+      62% { transform:translateY(.55px) scale(1.024,.94) }
+      80% { transform:translateY(-.2px) scale(.99,1.02) }
+    }
+    @keyframes mi_local_atm_lift {
+      0%,100% { transform:none }
+      20% { transform:translateY(.38px) }
+      46% { transform:translateY(-.36px) }
+      65% { transform:translateY(.27px) }
+      84% { transform:translateY(-.1px) }
+    }
+    @keyframes mi_local_atm_flip {
+      0%,10%,100% { transform:none }
+      23% { transform:translateY(1.65px) scale(1.12,.64) }
+      34% { transform:translateY(.55px) scale(1.16,.16) }
+      50% { transform:translateY(-.88px) scale(.87,.82) }
+      61% { transform:translateY(-.12px) scale(1.08,1.045) }
+      73% { transform:translateY(.54px) scale(1.1,.87) }
+      86% { transform:translateY(-.17px) scale(.97,1.02) }
+    }
+  </style>
+  <g class="mi_local_atm_case mi_local_atm_load">
+    <g class="mi_local_atm_case mi_local_atm_replay">
+      <rect x="1.5" y="5.5" width="21" height="15" rx="3.5" fill="#734EE8"/>
+      <g class="mi_local_atm_face mi_local_atm_load">
+        <g class="mi_local_atm_face mi_local_atm_replay">
+          <rect x="1.5" y="3.5" width="21" height="16" rx="3.5" fill="#977AFF"/>
+          <rect x="3.5" y="5.5" width="17" height="12" rx="1.75" fill="#FFF"/>
+          <g class="mi_local_atm_cash mi_local_atm_load">
+            <g class="mi_local_atm_cash mi_local_atm_replay">
+              <path fill="#22CA91" d="M11 7.5a1 1 0 0 1 2 0h1.5a1 1 0 0 1 0 2h-3.6q-.4 0-.4.4v.2q0 .4.4.4h2.85q1.75 0 1.75 1.75v1.5q0 1.75-1.75 1.75H13a1 1 0 0 1-2 0H9.5a1 1 0 0 1 0-2h3.6q.4 0 .4-.4v-.2q0-.4-.4-.4h-2.85Q8.5 12.5 8.5 10.75v-1.5Q8.5 7.5 10.25 7.5Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

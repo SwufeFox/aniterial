@@ -1495,5 +1495,6 @@ const gallery = {
   "mi_storefront": [7, "storefront"],
   "mi_local_convenience_store": [7, "local_convenience_store"],
   "mi_wallet": [7, "wallet"],
-  "mi_atm": [7, "atm"]
+  "mi_atm": [7, "atm"],
+  "mi_local_atm": [7, "local_atm"]
 }
