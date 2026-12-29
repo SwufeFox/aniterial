@@ -1803,5 +1803,6 @@ const gallery = {
   "mi_remove_moderator": [6, "remove_moderator"],
   "mi_blind": [6, "blind"],
   "mi_masks": [6, "masks"],
-  "mi_clean_hands": [6, "clean_hands"]
+  "mi_clean_hands": [6, "clean_hands"],
+  "mi_baby_changing_station": [6, "baby_changing_station"]
 }
