@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_waterfall_chart" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @keyframes mi_waterfall_chart_first {
+      0%,38%,100% { transform:none }
+      7% { transform:scale(1.14,.61) }
+      20% { transform:scale(.9,1.19) }
+      29% { transform:scale(1.05,.93) }
+    }
+    @keyframes mi_waterfall_chart_second {
+      0%,9%,47%,100% { transform:none }
+      16% { transform:translateY(2px) scale(1.12,.68) }
+      29% { transform:translateY(-.75px) scale(.91,1.14) }
+      38% { transform:translateY(.25px) scale(1.05,.93) }
+    }
+    @keyframes mi_waterfall_chart_third {
+      0%,18%,56%,100% { transform:none }
+      25% { transform:translateY(2.3px) scale(1.12,.7) }
+      38% { transform:translateY(-.8px) scale(.9,1.15) }
+      47% { transform:translateY(.3px) scale(1.06,.92) }
+    }
+    @keyframes mi_waterfall_chart_dot {
+      0%,27%,66%,100% { transform:none }
+      34% { transform:translateY(2.6px) scale(1.13,.78) }
+      46% { transform:translateY(-.95px) scale(.89,1.19) }
+      55% { transform:translateY(.45px) scale(1.1,.86) }
+    }
+    @keyframes mi_waterfall_chart_total {
+      0%,39%,100% { transform:none; stroke-dashoffset:0 }
+      55% { transform:scale(1.15,.88); stroke-dashoffset:14.5 }
+      72% { transform:scale(.91,1.068); stroke-dashoffset:0 }
+      82% { transform:scale(1.06,.925) }
+      91% { transform:scale(.98,1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_waterfall_chart > g > g,
+      svg.mi_waterfall_chart:hover > g {
+        transform-origin:var(--mi_waterfall_chart_origin);
+        animation:var(--mi_waterfall_chart_motion) .8s cubic-bezier(.35,0,.35,1);
+      }
+      svg.mi_waterfall_chart:hover > g > g {
+        transform:none !important;
+        stroke-dashoffset:inherit !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g style="--mi_waterfall_chart_motion:mi_waterfall_chart_first;--mi_waterfall_chart_origin:3.2px 21.75px">
+    <g>
+      <rect x="1.5" y="13.25" width="3.4" height="8.5" rx="1.7"/>
+      <path fill="#DE410C" d="M1.5 19.8C2 21.02 4.4 21.02 4.9 19.8V20.05A1.7 1.7 0 0 1 1.5 20.05Z"/>
+    </g>
+  </g>
+  <g style="--mi_waterfall_chart_motion:mi_waterfall_chart_second;--mi_waterfall_chart_origin:7.6px 15.15px">
+    <g>
+      <rect x="5.9" y="8.9" width="3.4" height="6.25" rx="1.7"/>
+      <path fill="#DE410C" d="M5.9 13.2C6.4 14.42 8.8 14.42 9.3 13.2V13.45A1.7 1.7 0 0 1 5.9 13.45Z"/>
+    </g>
+  </g>
+  <g style="--mi_waterfall_chart_motion:mi_waterfall_chart_third;--mi_waterfall_chart_origin:12px 9.75px">
+    <g>
+      <rect x="10.3" y="4.85" width="3.4" height="4.9" rx="1.7"/>
+      <path fill="#DE410C" d="M10.3 7.8C10.8 9.02 13.2 9.02 13.7 7.8V8.05A1.7 1.7 0 0 1 10.3 8.05Z"/>
+    </g>
+  </g>
+  <g style="--mi_waterfall_chart_motion:mi_waterfall_chart_dot;--mi_waterfall_chart_origin:16.4px 3.95px">
+    <g>
+      <circle cx="16.4" cy="3.95" r="1.7"/>
+    </g>
+  </g>
+  <g style="--mi_waterfall_chart_motion:mi_waterfall_chart_total;--mi_waterfall_chart_origin:20.8px 21.75px">
+    <g>
+      <path stroke="#FF602D" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="17 21" d="M20.8 20.05V3.95"/>
+      <path fill="#DE410C" d="M19.1 19.8C19.6 21.02 22 21.02 22.5 19.8V20.05A1.7 1.7 0 0 1 19.1 20.05Z"/>
+    </g>
+  </g>
+</svg>
