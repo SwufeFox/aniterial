@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sports_cricket" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_sports_cricket_swing {
+      0%, 100% { transform: none }
+      22% { transform: translate(1.65px,.65px) rotate(-11deg); animation-timing-function: ease-in }
+      41% { transform: translate(.42px,.75px) rotate(6deg); animation-timing-function: ease-out }
+      53% { transform: translate(.28px,1.5px) rotate(11.5deg) }
+      75% { transform: translate(.15px,-.15px) rotate(-3deg) }
+      90% { transform: rotate(1deg) }
+    }
+    @keyframes mi_sports_cricket_rebound {
+      0%, 7%, 100% { transform: rotate(-39deg) }
+      7% { animation-timing-function: ease-in }
+      37% { transform: translate(-1.75px,1.6px) rotate(-39deg) scale(1.03,.97) }
+      41% { transform: translate(-1.95px,1.75px) rotate(-39deg) scale(.8,1.15); animation-timing-function: ease-out }
+      50% { transform: translate(.05px,-.3px) rotate(-39deg) scale(1.12,.91); animation-timing-function: ease-out }
+      63% { transform: translate(1.05px,-1.05px) rotate(-39deg) scale(.98,1.02) }
+      80% { transform: translate(-.3px,.22px) rotate(-39deg) scale(1.03,.97) }
+      92% { transform: translate(.1px,-.08px) rotate(-39deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sports_cricket_bat, .mi_sports_cricket_batReplay { transform-origin: 19px 19.6px }
+      .mi_sports_cricket_ball, .mi_sports_cricket_ballReplay { transform-origin: 18.55px 5.3px }
+      .mi_sports_cricket_bat, svg.mi_sports_cricket:hover .mi_sports_cricket_batReplay {
+        animation: mi_sports_cricket_swing .8s ease-in-out
+      }
+      .mi_sports_cricket_ball, svg.mi_sports_cricket:hover .mi_sports_cricket_ballReplay {
+        animation: mi_sports_cricket_rebound .8s ease-in-out
+      }
+      svg.mi_sports_cricket:hover .mi_sports_cricket_bat,
+      svg.mi_sports_cricket:hover .mi_sports_cricket_ball { transform: none !important }
+    }
+  </style>
+  <g class="mi_sports_cricket_bat">
+    <g class="mi_sports_cricket_batReplay">
+      <g transform="translate(9.1 9.8) rotate(45)">
+        <rect x="-8.25" y="-3.4" width="16.5" height="6.8" rx="1.45" fill="#FFC544"/>
+        <path fill="#FF982C" d="M9.6-1.15H14.75a1.15 1.15 0 0 1 0 2.3H9.6Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_sports_cricket_ball">
+    <g class="mi_sports_cricket_ballReplay">
+      <circle cx="18.55" cy="5.3" r="3.45" fill="#FF982C"/>
+    </g>
+  </g>
+</svg>
