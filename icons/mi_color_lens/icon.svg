@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_color_lens" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_color_lens_tilt {
+      0%   { transform: rotate(-9deg) scale(.92,.97) }
+      14%  { transform: translateY(.65px) rotate(-18deg) scale(1.015,.89) }
+      39%  { transform: translateY(-.16px) rotate(11deg) scale(.97,1.03) }
+      65%  { transform: translateY(.18px) rotate(-4.5deg) scale(1.025,.978) }
+      84%  { transform: rotate(1.5deg) scale(.993,1.01) }
+      100% { transform: none }
+    }
+    @keyframes mi_color_lens_pop {
+      0%   { transform: scale(0) }
+      38%  { transform: scale(1.12,1.23) }
+      61%  { transform: scale(1.01,.88) }
+      81%  { transform: scale(.985,1.04) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_color_lens_plate, svg.mi_color_lens:hover .mi_color_lens_replay {
+        transform-origin: 12px 12px;
+        animation: mi_color_lens_tilt .8s ease-in-out;
+      }
+      .mi_color_lens_well circle { transform-origin: inherit }
+      .mi_color_lens_well circle, svg.mi_color_lens:hover .mi_color_lens_well {
+        animation: mi_color_lens_pop .4s cubic-bezier(.3,.05,.25,1) var(--mi_color_lens_lag) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_color_lens_holes" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g fill="black">
+        <g class="mi_color_lens_well" style="transform-origin:5.55px 10.6px;--mi_color_lens_lag:.1s">
+          <circle cx="5.55" cy="10.6" r="1.98"/>
+        </g>
+        <g class="mi_color_lens_well" style="transform-origin:9.2px 6.1px;--mi_color_lens_lag:.2s">
+          <circle cx="9.2" cy="6.1" r="1.98"/>
+        </g>
+        <g class="mi_color_lens_well" style="transform-origin:14.8px 6.1px;--mi_color_lens_lag:.3s">
+          <circle cx="14.8" cy="6.1" r="1.98"/>
+        </g>
+        <g class="mi_color_lens_well" style="transform-origin:18.45px 10.6px;--mi_color_lens_lag:.4s">
+          <circle cx="18.45" cy="10.6" r="1.98"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_color_lens_replay">
+    <g class="mi_color_lens_plate" mask="url(#mi_color_lens_holes)">
+      <path fill="#E1AB44" d="M1.7 12.1C1.7 17.82 6.35 22.3 11.97 22.3C13.98 22.3 15.45 21.52 15.45 20.28C15.45 19.86 14.68 19.65 14.02 19.31L2.14 11.48Z"/>
+      <path fill="#FFC544" d="M1.7 12.1C1.7 6.28 6.3 1.7 12 1.7C17.65 1.7 22.3 6.08 22.3 11.24C22.3 14.05 20.24 16.24 17.29 15.9C15.12 15.65 13.63 16.52 13.63 17.91C13.63 19.14 15.45 19.12 15.45 20.28C15.05 21.02 13.5 21.35 11.99 21.35C6.86 21.35 1.7 17.06 1.7 12.1Z"/>
+    </g>
+  </g>
+</svg>
