@@ -676,5 +676,6 @@ const gallery = {
   "mi_headset": [4, "headset"],
   "mi_headset_mic": [4, "headset_mic"],
   "mi_headset_off": [4, "headset_off"],
-  "mi_speaker": [4, "speaker"]
+  "mi_speaker": [4, "speaker"],
+  "mi_speaker_group": [4, "speaker_group"]
 }
