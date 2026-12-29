@@ -1041,5 +1041,6 @@ const gallery = {
   "mi_format_italic": [2, "format_italic"],
   "mi_format_overline": [2, "format_overline"],
   "mi_format_paint": [2, "format_paint"],
-  "mi_format_shapes": [2, "format_shapes"]
+  "mi_format_shapes": [2, "format_shapes"],
+  "mi_format_size": [2, "format_size"]
 }
