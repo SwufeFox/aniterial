@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swap_horizontal_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_swap_horizontal_circle_flex {
+      0%,100% { transform:scale(1) }
+      21% { transform:scale(.928,1.064) }
+      43% { transform:scale(1.078,.927) }
+      61% { transform:scale(.965,1.032) }
+      79% { transform:scale(1.014,.988) }
+    }
+    @keyframes mi_swap_horizontal_circle_send {
+      0%,100% { transform:translate(0) scale(1) }
+      18% { transform:translate(-2.45px,-.45px) scale(.84,1.06) }
+      37% { transform:translate(1.35px,0) scale(1.09,.91) }
+      46% { transform:translate(1.52px,0) scale(.94,1.06) }
+      64% { transform:translate(-.53px,0) scale(1.04,.98) }
+      81% { transform:translate(.18px,0) scale(.985,1.012) }
+    }
+    .mi_swap_horizontal_circle .disk {
+      transform-origin:12px 12px;
+      --motion:mi_swap_horizontal_circle_flex;
+    }
+    .mi_swap_horizontal_circle .arrow {
+      transform-origin:14.4px 9.2px;
+      --motion:mi_swap_horizontal_circle_send;
+    }
+    .mi_swap_horizontal_circle .lower { --duration:.74s; --lag:.06s }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_swap_horizontal_circle .play,
+      svg.mi_swap_horizontal_circle:hover .replay {
+        animation:var(--motion) var(--duration,.8s) cubic-bezier(.32,0,.25,1) var(--lag,0s) both;
+      }
+      svg.mi_swap_horizontal_circle:hover .play { transform:none !important }
+    }
+  </style>
+  <g class="disk play">
+    <g class="disk replay">
+      <circle cx="12" cy="12" r="10.5" fill="#22CA91"/>
+    </g>
+  </g>
+  <g fill="#fff">
+    <g class="arrow play">
+      <g class="arrow replay">
+        <path d="M10.65 8.05H15.05V6.93C15.05 6.15 15.95 5.75 16.55 6.26L19.02 8.4C19.5 8.82 19.5 9.58 19.02 10L16.55 12.14C15.95 12.65 15.05 12.25 15.05 11.47V10.35H10.65A1.15 1.15 0 0 1 10.65 8.05Z"/>
+      </g>
+    </g>
+    <g class="lower" transform="rotate(180 12 12)">
+      <g class="arrow play">
+        <g class="arrow replay">
+          <path d="M10.65 8.05H15.05V6.93C15.05 6.15 15.95 5.75 16.55 6.26L19.02 8.4C19.5 8.82 19.5 9.58 19.02 10L16.55 12.14C15.95 12.65 15.05 12.25 15.05 11.47V10.35H10.65A1.15 1.15 0 0 1 10.65 8.05Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
