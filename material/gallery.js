@@ -1613,5 +1613,6 @@ const gallery = {
   "mi_sensor_door": [7, "sensor_door"],
   "mi_sensor_window": [7, "sensor_window"],
   "mi_bed": [7, "bed"],
-  "mi_bedroom_baby": [7, "bedroom_baby"]
+  "mi_bedroom_baby": [7, "bedroom_baby"],
+  "mi_bedroom_child": [7, "bedroom_child"]
 }
