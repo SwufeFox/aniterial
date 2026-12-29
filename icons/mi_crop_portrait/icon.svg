@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_crop_portrait">
+  <style>
+    @keyframes mi_crop_portrait_turn {
+      0%   { transform: rotate(-90deg) }
+      13%  { transform: rotate(-96deg) scale(1.04,.92); animation-timing-function: ease-in }
+      33%  { transform: rotate(-55deg) scale(.87,.88); animation-timing-function: linear }
+      43%  { transform: rotate(-25deg) scale(.9,.92); animation-timing-function: ease-out }
+      57%  { transform: rotate(7deg) scale(1.07,.94) }
+      72%  { transform: rotate(-3deg) scale(.97,1.045) }
+      86%  { transform: rotate(1deg) scale(1.01,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_crop_portrait_follow {
+      0%, 13% { transform: none }
+      39%  { transform: translateX(2.9px) scaleX(.5) }
+      52%  { transform: translateX(1.25px) scaleX(.8) }
+      65%  { transform: translateX(-1.9px) scaleX(.68) }
+      79%  { transform: translateX(.78px) scaleX(.87) }
+      91%  { transform: translateX(-.24px) scaleX(.96) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_crop_portrait_frame, svg.mi_crop_portrait:hover .mi_crop_portrait_replay {
+        transform-origin: 12px 12px;
+        animation: mi_crop_portrait_turn .8s ease-in-out;
+      }
+      .mi_crop_portrait_edge, svg.mi_crop_portrait:hover .mi_crop_portrait_echo {
+        transform-origin: 12px 21.1px;
+        animation: mi_crop_portrait_follow .8s ease-in-out;
+      }
+      svg.mi_crop_portrait:hover .mi_crop_portrait_frame,
+      svg.mi_crop_portrait:hover .mi_crop_portrait_edge { animation-delay: -.8s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_crop_portrait_replay">
+    <g class="mi_crop_portrait_frame">
+      <path fill="#977AFF" fill-rule="evenodd" d="M6.5 1.8H17.5A2.3 2.3 0 0 1 19.8 4.1V19.9A2.3 2.3 0 0 1 17.5 22.2H6.5A2.3 2.3 0 0 1 4.2 19.9V4.1A2.3 2.3 0 0 1 6.5 1.8Z M7.5 4H16.5A1.1 1.1 0 0 1 17.6 5.1V18.9A1.1 1.1 0 0 1 16.5 20H7.5A1.1 1.1 0 0 1 6.4 18.9V5.1A1.1 1.1 0 0 1 7.5 4Z"/>
+      <g class="mi_crop_portrait_echo">
+        <g class="mi_crop_portrait_edge">
+          <rect x="5.4" y="20" width="13.2" height="2.2" rx="1.1" fill="#6938F5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
