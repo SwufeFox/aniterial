@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_water" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#FF4769" stroke-width="2.35" stroke-linecap="round">
+  <style>
+    svg.mi_water {
+      --mi_water_rest: path("M3 .65q.84 0 1.5 -.65t1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65");
+      --mi_water_rise: path("M3 0q.66 .82 1.5 .82t1.5 -.82 1.5 -.82 1.5 .82 1.5 .82 1.5 -.82 1.5 -.82 1.5 .82 1.5 .82 1.5 -.82 1.5 -.82 1.5 .82");
+      --mi_water_swell: path("M3 -.83q.84 0 1.5 .83t1.5 .83 1.5 -.83 1.5 -.83 1.5 .83 1.5 .83 1.5 -.83 1.5 -.83 1.5 .83 1.5 .83 1.5 -.83 1.5 -.83");
+      --mi_water_fall: path("M3 0q.66 -.76 1.5 -.76t1.5 .76 1.5 .76 1.5 -.76 1.5 -.76 1.5 .76 1.5 .76 1.5 -.76 1.5 -.76 1.5 .76 1.5 .76 1.5 -.76");
+    }
+    .mi_water .mi_water_line {
+      transform-origin: 12px 0;
+      animation: mi_water_flow 680ms linear;
+    }
+    .mi_water .mi_water_middle { animation-delay: 60ms }
+    .mi_water .mi_water_deep { animation-delay: 120ms }
+    svg.mi_water:hover .mi_water_line { animation-name: mi_water_replay }
+    @keyframes mi_water_flow {
+      9%  { transform: translate(-.3px,.1px) scale(1.025,.9) }
+      24% { d: var(--mi_water_rise) }
+      38% { transform: translate(.15px,-.28px) scale(.98,1.055) }
+      44% { d: var(--mi_water_swell) }
+      63% { d: var(--mi_water_fall); transform: translate(.38px,.12px) scale(1.01,.98) }
+      83% { d: var(--mi_water_rest); transform: translate(.3px,.05px) }
+      93% { transform: translate(-.09px,-.04px) scale(.995,1.015) }
+    }
+    @keyframes mi_water_replay {
+      9%  { transform: translate(-.3px,.1px) scale(1.025,.9) }
+      24% { d: var(--mi_water_rise) }
+      38% { transform: translate(.15px,-.28px) scale(.98,1.055) }
+      44% { d: var(--mi_water_swell) }
+      63% { d: var(--mi_water_fall); transform: translate(.38px,.12px) scale(1.01,.98) }
+      83% { d: var(--mi_water_rest); transform: translate(.3px,.05px) }
+      93% { transform: translate(-.09px,-.04px) scale(.995,1.015) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_water .mi_water_line { animation: none !important }
+    }
+  </style>
+  <g transform="translate(0 7.3)">
+    <path class="mi_water_line" d="M3 .65q.84 0 1.5 -.65t1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65"/>
+  </g>
+  <g transform="translate(0 12)">
+    <path class="mi_water_line mi_water_middle" d="M3 .65q.84 0 1.5 -.65t1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65"/>
+  </g>
+  <g transform="translate(0 16.7)" stroke="#DE2859">
+    <path class="mi_water_line mi_water_deep" d="M3 .65q.84 0 1.5 -.65t1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65 1.5 -.65 1.5 -.65 1.5 .65 1.5 .65"/>
+  </g>
+</svg>
