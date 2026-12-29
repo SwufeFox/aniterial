@@ -1468,5 +1468,6 @@ const gallery = {
   "mi_assist_walker": [7, "assist_walker"],
   "mi_accessible": [7, "accessible"],
   "mi_accessible_forward": [7, "accessible_forward"],
-  "mi_not_accessible": [7, "not_accessible"]
+  "mi_not_accessible": [7, "not_accessible"],
+  "mi_follow_the_signs": [7, "follow_the_signs"]
 }
