@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_downloading" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_downloading .ring { transform-origin: 12px 12px }
+    svg.mi_downloading .arrow { transform-origin: 12px 12.8px }
+    svg.mi_downloading .tip { transform-origin: 12px 13px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_downloading .ring.play, svg.mi_downloading:hover .ring.replay {
+        animation: mi_downloading_progress .8s cubic-bezier(.4,0,.23,1)
+      }
+      svg.mi_downloading .arrow.play, svg.mi_downloading:hover .arrow.replay {
+        animation: mi_downloading_drop .8s ease-in-out
+      }
+      svg.mi_downloading .tip.play, svg.mi_downloading:hover .tip.replay {
+        animation: mi_downloading_bounce .8s ease-in-out
+      }
+    }
+    @keyframes mi_downloading_progress {
+      0% { transform: rotate(0) }
+      76% { transform: rotate(370deg) }
+      90% { transform: rotate(358deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_downloading_drop {
+      0%, 100% { transform: translateY(0) scale(1) }
+      19% { transform: translateY(-1.35px) scale(1.05,.9) }
+      34% { transform: translateY(.15px) scale(.9,1.13) }
+      47% { transform: translateY(1.85px) scale(1.13,.81) }
+      66% { transform: translateY(-.66px) scale(.96,1.06) }
+      83% { transform: translateY(.23px) scale(1.02,.97) }
+    }
+    @keyframes mi_downloading_bounce {
+      0%, 100% { transform: scale(1) }
+      25% { transform: scale(.94,1.06) }
+      42% { transform: scale(.98,.95) }
+      54% { transform: scale(1.07,.83) }
+      71% { transform: scale(.96,1.08) }
+      87% { transform: scale(1.02,.97) }
+    }
+  </style>
+  <g class="ring replay" stroke="#48B5FF" stroke-width="2.25" stroke-linecap="round" fill="none">
+    <g class="ring play">
+      <path d="M9.94 21.12A9.35 9.35 0 0 1 9.94 2.88"/>
+      <path d="M14.06 2.88A9.35 9.35 0 0 1 17.02 4.11"/>
+      <path d="M19.89 6.98A9.35 9.35 0 0 1 21.12 9.94"/>
+      <path d="M21.12 14.06A9.35 9.35 0 0 1 19.89 17.02"/>
+      <path d="M17.02 19.89A9.35 9.35 0 0 1 14.06 21.12"/>
+    </g>
+  </g>
+  <g class="arrow replay">
+    <g class="arrow play">
+      <rect x="10.4" y="6.1" width="3.2" height="9" rx="1.6" fill="#48B5FF"/>
+      <g class="tip replay">
+        <g class="tip play">
+          <path fill="#198FEA" d="M7.59 13.74A1.57 1.57 0 0 1 9.85 11.56L11.05 12.8Q12 13.78 12.95 12.8L14.15 11.56A1.57 1.57 0 0 1 16.41 13.74L13.42 16.85C12.63 17.67 11.37 17.67 10.58 16.85Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
