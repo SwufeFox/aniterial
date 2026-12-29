@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_people_outline" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_people_outline .enter,.mi_people_outline .replay{transform-origin:var(--pivot)}
+    @media (prefers-reduced-motion:no-preference){
+      .mi_people_outline .enter,.mi_people_outline:hover .replay{animation:var(--move) .8s cubic-bezier(.35,0,.25,1) both}
+    }
+    @keyframes mi_people_outline_ring{
+      0%{stroke-dashoffset:84;transform:translateY(1px) scale(.82,.7)}
+      34%{stroke-dashoffset:0;transform:translateY(-.48px) scale(.98,1.07)}
+      48%{transform:translateY(.18px) scale(1.03,.96)}
+      59%{transform:none}
+      74%{transform:translate(.34px,.5px) scale(1.03,.93)}
+      87%{transform:translateY(-.16px) scale(.99,1.025)}
+      100%{stroke-dashoffset:0;transform:none}
+    }
+    @keyframes mi_people_outline_arch{
+      0%,9%{stroke-dashoffset:100;opacity:0;transform:scale(.86,.7)}
+      12%{opacity:1}
+      44%{stroke-dashoffset:0;transform:scale(.98,1.06)}
+      57%{transform:scale(1.035,.945)}
+      73%{transform:scale(.99,1.025)}
+      100%{stroke-dashoffset:0;transform:none}
+    }
+    @keyframes mi_people_outline_peek{
+      0%,26%{transform:translate(-7px,1px) scale(.78,.87)}
+      55%{transform:translate(.6px,-.86px) scale(.96,1.1)}
+      68%{transform:translate(-.2px,.66px) scale(1.08,.88)}
+      82%{transform:translate(.1px,-.29px) scale(.975,1.05)}
+      93%{transform:translateY(.08px) scale(1.01,.985)}
+      100%{transform:none}
+    }
+    @keyframes mi_people_outline_join{
+      0%,33%{transform:translateX(-7.2px) scale(.78,.65)}
+      61%{transform:translateX(.42px) scale(1,1.055)}
+      74%{transform:translateX(-.2px) scale(1,.92)}
+      86%{transform:translateX(.07px) scale(1,1.03)}
+      100%{transform:none}
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_people_outline_gap">
+      <path d="M12 1H24V22H17.1V18.3C17.1 15.87 15.55 13.91 13 12.79Q12.33 12.5 12.82 11.96C14.95 9.64 14.98 5.77 12 3Z"/>
+    </clipPath>
+  </defs>
+  <g fill="#80D0FF" clip-path="url(#mi_people_outline_gap)">
+    <g class="enter" style="--move:mi_people_outline_join;--pivot:17px 18px">
+      <g class="replay">
+        <path d="M11.5 16.5C11.5 14.1 13.86 12.2 16.85 12.2S22.35 14.05 22.35 16.35Q22.35 18 20.53 18H13Q11.5 18 11.5 16.5Z"/>
+      </g>
+    </g>
+    <g class="enter" style="--move:mi_people_outline_peek;--pivot:17.45px 7.65px">
+      <g class="replay">
+        <circle cx="17.45" cy="7.65" r="3.42"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#48B5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g class="enter" style="--move:mi_people_outline_arch;--pivot:8.85px 19.5px">
+      <g class="replay">
+        <path pathLength="100" stroke-dasharray="100 100" d="M3.97 19.5Q2.65 19.5 2.65 18.28C2.65 16.01 5.22 14.05 8.85 14.05S15.05 16.01 15.05 18.28Q15.05 19.5 13.73 19.5Z"/>
+      </g>
+    </g>
+    <g class="enter" style="--move:mi_people_outline_ring;--pivot:8.85px 7.65px">
+      <g class="replay">
+        <path pathLength="100" stroke-dasharray="100 100" d="M8.85 4.41a3.24 3.24 0 1 1 0 6.48a3.24 3.24 0 1 1 0-6.48Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
