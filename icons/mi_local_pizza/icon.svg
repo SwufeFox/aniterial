@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_pizza" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_local_pizza .mi_local_pizza_part,
+      svg.mi_local_pizza:hover .mi_local_pizza_part > g {
+        transform-origin: var(--mi_local_pizza_pivot);
+        animation: var(--mi_local_pizza_motion) .8s cubic-bezier(.38,0,.32,1);
+      }
+      svg.mi_local_pizza:hover .mi_local_pizza_part { transform: none !important }
+    }
+    @keyframes mi_local_pizza_lift {
+      0%,100% { transform: none }
+      17% { transform: translateY(1.85px) rotate(2deg) scaleX(1.045) }
+      36% { transform: translateY(-.74px) rotate(-6deg) scaleX(.98) }
+      58% { transform: translateY(.32px) rotate(2.8deg) }
+      78% { transform: translateY(-.12px) rotate(-1deg) }
+    }
+    @keyframes mi_local_pizza_pull {
+      0%,100% { transform: none }
+      17% { transform: skewX(2deg) scaleY(.88) }
+      40% { transform: skewX(-8deg) scaleY(1.055) }
+      59% { transform: skewX(6deg) scaleY(.85) }
+      76% { transform: skewX(-2deg) scaleY(1.035) }
+      90% { transform: skewX(.6deg) scaleY(.989) }
+    }
+    @keyframes mi_local_pizza_upper {
+      0%,100% { transform: none }
+      18% { transform: translate(.12px,-.28px) scale(1.1,.86) }
+      37% { transform: translate(-.45px,.74px) scale(.89,1.12) }
+      53% { transform: translate(.32px,-.7px) scale(1.07,.94) }
+      69% { transform: translate(.1px,.34px) scale(.96,1.04) }
+      84% { transform: translateY(-.12px) }
+    }
+    @keyframes mi_local_pizza_lower {
+      0%,100% { transform: none }
+      20% { transform: translate(.26px,-.84px) scale(1.07,.9) }
+      42% { transform: translate(-1.14px,.96px) scale(.87,1.13) }
+      62% { transform: translate(.92px,-1.92px) scale(1.1,.88) }
+      79% { transform: translate(-.35px,.55px) scale(.95,1.06) }
+      92% { transform: translate(.09px,-.15px) }
+    }
+  </style>
+  <g class="mi_local_pizza_part" style="--mi_local_pizza_motion:mi_local_pizza_lift;--mi_local_pizza_pivot:12px 5.8px">
+    <g>
+      <g class="mi_local_pizza_part" style="--mi_local_pizza_motion:mi_local_pizza_pull">
+        <g>
+          <path fill="#FF4769" d="M3.14 5.8C8.17 2.12 15.83 2.12 20.86 5.8L13 21.62C12.59 22.44 11.41 22.44 11 21.62Z"/>
+        </g>
+      </g>
+      <path d="M3.48 5.8C8.45 2.25 15.55 2.25 20.52 5.8" fill="none" stroke="#DB2251" stroke-width="2.7" stroke-linecap="round"/>
+      <g class="mi_local_pizza_part" style="--mi_local_pizza_motion:mi_local_pizza_upper;--mi_local_pizza_pivot:8.95px 8.35px">
+        <g><circle cx="8.95" cy="8.35" r="2.17" fill="#FFF"/></g>
+      </g>
+      <g class="mi_local_pizza_part" style="--mi_local_pizza_motion:mi_local_pizza_lower;--mi_local_pizza_pivot:12.55px 13.9px">
+        <g><circle cx="12.55" cy="13.9" r="2.17" fill="#FFF"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
