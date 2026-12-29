@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_fiber_dvr">
+  <style>
+    .mi_fiber_dvr_panel {
+      transform-origin:12px 17px;
+      animation:mi_fiber_dvr_press .8s ease-in-out;
+    }
+    .mi_fiber_dvr_glyphs > g { animation:mi_fiber_dvr_scan .56s ease-in-out }
+    .mi_fiber_dvr_glyphs > .mi_fiber_dvr_d { transform-origin:6.1px 11.75px }
+    .mi_fiber_dvr_glyphs > .mi_fiber_dvr_v { transform-origin:12px 11.75px; animation-delay:.12s }
+    .mi_fiber_dvr_glyphs > .mi_fiber_dvr_r { transform-origin:17.9px 11.75px; animation-delay:.24s }
+    svg.mi_fiber_dvr:hover .mi_fiber_dvr_panel { animation-name:mi_fiber_dvr_repress }
+    svg.mi_fiber_dvr:hover .mi_fiber_dvr_glyphs > g { animation-name:mi_fiber_dvr_rescan }
+    @keyframes mi_fiber_dvr_press {
+      0%,100% { transform:none }
+      12% { transform:scale(1.045,.9) }
+      30% { transform:translateY(-.46px) scale(.97,1.05) }
+      49% { transform:scale(1.02,.97) }
+      63% { transform:scale(.99,1.022) }
+      76% { transform:scale(1.03,.945) }
+      89% { transform:scale(.992,1.014) }
+    }
+    @keyframes mi_fiber_dvr_repress {
+      0%,100% { transform:none }
+      12% { transform:scale(1.045,.9) }
+      30% { transform:translateY(-.46px) scale(.97,1.05) }
+      49% { transform:scale(1.02,.97) }
+      63% { transform:scale(.99,1.022) }
+      76% { transform:scale(1.03,.945) }
+      89% { transform:scale(.992,1.014) }
+    }
+    @keyframes mi_fiber_dvr_scan {
+      0%,100% { transform:none }
+      15% { transform:translateY(.8px) scale(1.06,.76) }
+      39% { transform:translateY(-2.25px) scale(.94,1.16) }
+      64% { transform:translateY(.58px) scale(1.06,.84) }
+      82% { transform:translateY(-.45px) scale(.98,1.05) }
+    }
+    @keyframes mi_fiber_dvr_rescan {
+      0%,100% { transform:none }
+      15% { transform:translateY(.8px) scale(1.06,.76) }
+      39% { transform:translateY(-2.25px) scale(.94,1.16) }
+      64% { transform:translateY(.58px) scale(1.06,.84) }
+      82% { transform:translateY(-.45px) scale(.98,1.05) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_fiber_dvr g { animation:none!important }
+    }
+  </style>
+  <g class="mi_fiber_dvr_panel">
+    <path fill="#086FF0" d="M1.4 14h21.2v2.65c0 2.36-1.69 4.05-4.05 4.05H5.45c-2.36 0-4.05-1.69-4.05-4.05Z"/>
+    <rect x="1.4" y="3.3" width="21.2" height="16.25" rx="4.05" fill="#339CFF"/>
+    <g class="mi_fiber_dvr_glyphs" fill="#FFF" fill-rule="evenodd">
+      <g class="mi_fiber_dvr_d">
+        <path d="M4.46 8.6h1.31c1.89 0 2.97 1.18 2.97 3.15S7.66 14.9 5.77 14.9H4.46c-.56 0-.88-.32-.88-.88V9.48c0-.56.32-.88.88-.88Zm.69 1.44v3.42h.57c1 0 1.45-.56 1.45-1.71s-.45-1.71-1.45-1.71Z"/>
+      </g>
+      <g class="mi_fiber_dvr_v">
+        <path d="M9.37 9.68a.8.8 0 0 1 1.51-.54L12 12.56l1.12-3.42a.8.8 0 0 1 1.51.54l-1.67 4.53c-.16.45-.49.73-.96.73s-.8-.28-.96-.73Z"/>
+      </g>
+      <g class="mi_fiber_dvr_r">
+        <path d="M16.35 8.6h1.72c1.45 0 2.32.8 2.32 2.14 0 .97-.44 1.63-1.23 1.97l1.07 1a.76.76 0 0 1-1.08 1.07l-1.76-1.87h-.36v1.22a.78.78 0 0 1-1.56 0V9.48c0-.56.32-.88.88-.88Zm.68 1.38v1.54h.99c.55 0 .83-.27.83-.78s-.28-.76-.83-.76Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
