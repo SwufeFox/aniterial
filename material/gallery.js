@@ -898,5 +898,6 @@ const gallery = {
   "mi_unfold_more_double": [1, "unfold_more_double"],
   "mi_zoom_in_map": [1, "zoom_in_map"],
   "mi_zoom_out_map": [1, "zoom_out_map"],
-  "mi_zoom_in": [1, "zoom_in"]
+  "mi_zoom_in": [1, "zoom_in"],
+  "mi_zoom_out": [1, "zoom_out"]
 }

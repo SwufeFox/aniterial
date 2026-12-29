@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_zoom_out" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_zoom_out .glass, .mi_zoom_out:hover .glass > g {
+      transform-origin: 12px 12px;
+      animation: mi_zoom_out_pull .8s ease-in-out both;
+    }
+    .mi_zoom_out .grip, .mi_zoom_out:hover .grip > g {
+      transform-origin: 15px 15px;
+      animation: mi_zoom_out_follow .8s ease-in-out both;
+    }
+    .mi_zoom_out .minus, .mi_zoom_out:hover .minus > g {
+      transform-origin: 10px 10px;
+      animation: mi_zoom_out_draw .8s ease-in-out both;
+    }
+    .mi_zoom_out .shine, .mi_zoom_out:hover .shine > g {
+      transform-origin: 10px 10px;
+      animation: mi_zoom_out_glide .8s ease-in-out both;
+    }
+    @keyframes mi_zoom_out_pull {
+      0%, 16% { transform: scale(1.03) }
+      43% { transform: scale(.69,.63) }
+      68% { transform: scale(1.015,1.03) }
+      84% { transform: scale(.98,.965) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_zoom_out_follow {
+      0%, 19% { transform: scale(.96) rotate(-2deg) }
+      42% { transform: scale(1.13) rotate(6deg) }
+      66% { transform: scale(.89) rotate(-4deg) }
+      84% { transform: scale(1.02) rotate(1deg) }
+      100% { transform: scale(1) rotate(0deg) }
+    }
+    @keyframes mi_zoom_out_draw {
+      0% { opacity: 0; stroke-dashoffset: 5.3 }
+      6% { opacity: 1 }
+      28% { stroke-dashoffset: 0; transform: scale(1.13,.87) }
+      47% { transform: scale(.9,1.14) }
+      65% { transform: scale(1.06,.95) }
+      83%, 100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_zoom_out_glide {
+      0%, 21% { transform: rotate(0deg) }
+      50% { transform: rotate(32deg) }
+      76% { transform: rotate(-5deg) }
+      100% { transform: rotate(0deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_zoom_out g { animation: none !important }
+    }
+  </style>
+  <g class="glass" stroke-linecap="round">
+    <g>
+      <g class="grip">
+        <g><path d="M15 15 20.3 20.3" stroke="#977AFF" stroke-width="4.3"/></g>
+      </g>
+      <circle cx="10" cy="10" r="8.5" fill="#977AFF"/>
+      <circle cx="10" cy="10" r="5.5" fill="#C9BAFF"/>
+      <g class="shine">
+        <g><path d="M6.85 7.75Q7.7 6.45 9.18 6.2" fill="none" stroke="#FFF" stroke-width="1.35"/></g>
+      </g>
+      <g class="minus">
+        <g><path d="M7.4 10H12.6" stroke="#572AD6" stroke-width="2.2" stroke-dasharray="5.3 8"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
