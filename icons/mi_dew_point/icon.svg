@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dew_point" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @keyframes mi_dew_point_pulse {
+      0%,100% { transform:scale(1) }
+      16% { transform:scale(1.1,.87) }
+      33% { transform:scale(.946,1.03) }
+      49% { transform:scale(1.045,.95) }
+      68% { transform:scale(.985,1.017) }
+      84% { transform:scale(1.008,.991) }
+    }
+    @keyframes mi_dew_point_level {
+      0%,100% { transform:scaleY(1) }
+      19% { transform:scaleY(.72) }
+      44% { transform:scaleY(1.22) }
+      62% { transform:scaleY(.93) }
+      79% { transform:scaleY(1.035) }
+    }
+    @keyframes mi_dew_point_condense {
+      0% { transform:translateY(-.72px) scale(.13); opacity:0 }
+      25% { transform:translateY(-.61px) scale(.69,.61); opacity:1 }
+      48% { transform:translateY(.08px) scale(.91,1.17) }
+      63% { transform:translateY(.52px) scale(1.14,.83) }
+      79% { transform:translateY(-.13px) scale(.96,1.06) }
+      91% { transform:translateY(.06px) scale(1.02,.98) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_dew_point_meter,svg.mi_dew_point:hover .mi_dew_point_meter>g {
+        transform-origin:7.8px 17.3px;
+        animation:mi_dew_point_pulse .8s ease-in-out
+      }
+      .mi_dew_point_channel,svg.mi_dew_point:hover .mi_dew_point_channel>rect {
+        transform-origin:7.8px 3.4px;
+        animation:mi_dew_point_level .8s ease-in-out
+      }
+      .mi_dew_point_drop,svg.mi_dew_point:hover .mi_dew_point_drop>path {
+        transform-origin:0px 0px;
+        animation:mi_dew_point_condense .54s ease-in-out var(--mi_dew_point_lag) backwards
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_dew_point_meter">
+    <g>
+      <path d="M4.65 4.8a3.15 3.15 0 0 1 6.3 0v8.23q0 .28.21.5a5.05 5.05 0 1 1-6.72 0q.21-.22.21-.5Z"/>
+      <path fill="#E64012" d="M2.86 18.35c1.2 1.53 2.92 2.34 4.94 2.34s3.74-.81 4.94-2.34a5.05 5.05 0 0 1-9.88 0Z"/>
+      <g class="mi_dew_point_channel">
+        <rect x="6.4" y="3.4" width="2.8" height="8.4" rx="1.4" fill="#fff"/>
+      </g>
+      <path d="M9.64 5.4H8.16a.51.51 0 0 0 0 1.02h1.48Zm0 2.46H8.16a.51.51 0 0 0 0 1.02h1.48Z"/>
+    </g>
+  </g>
+  <g transform="translate(19.6 5.95)">
+    <g class="mi_dew_point_drop" style="--mi_dew_point_lag:.06s">
+      <path d="M-.32-2.4Q0-2.84.32-2.4C1-1.48 1.84-.5 1.84.33a1.84 1.84 0 1 1-3.68 0c0-.83.84-1.81 1.52-2.73Z"/>
+    </g>
+  </g>
+  <g transform="translate(14.75 9.3)">
+    <g class="mi_dew_point_drop" style="--mi_dew_point_lag:.16s">
+      <path d="M-.32-2.4Q0-2.84.32-2.4C1-1.48 1.84-.5 1.84.33a1.84 1.84 0 1 1-3.68 0c0-.83.84-1.81 1.52-2.73Z"/>
+    </g>
+  </g>
+  <g transform="translate(19.6 12.65)">
+    <g class="mi_dew_point_drop" style="--mi_dew_point_lag:.26s">
+      <path d="M-.32-2.4Q0-2.84.32-2.4C1-1.48 1.84-.5 1.84.33a1.84 1.84 0 1 1-3.68 0c0-.83.84-1.81 1.52-2.73Z"/>
+    </g>
+  </g>
+</svg>
