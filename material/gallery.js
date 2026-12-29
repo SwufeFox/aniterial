@@ -1121,5 +1121,6 @@ const gallery = {
   "mi_filter_alt": [1, "filter_alt"],
   "mi_filter_alt_off": [1, "filter_alt_off"],
   "mi_filter_list": [1, "filter_list"],
-  "mi_filter_list_alt": [1, "filter_list_alt"]
+  "mi_filter_list_alt": [1, "filter_list_alt"],
+  "mi_filter_list_off": [1, "filter_list_off"]
 }

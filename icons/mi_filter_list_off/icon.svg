@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_filter_list_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_filter_list_off_top { --mi_filter_list_off_motion:mi_filter_list_off_shorten; --mi_filter_list_off_pivot:12px 6.3px }
+    .mi_filter_list_off_middle { --mi_filter_list_off_motion:mi_filter_list_off_split; --mi_filter_list_off_pivot:12px 12px }
+    .mi_filter_list_off_bottom { --mi_filter_list_off_motion:mi_filter_list_off_bounce; --mi_filter_list_off_pivot:12px 17.7px }
+    .mi_filter_list_off_slash { --mi_filter_list_off_motion:mi_filter_list_off_cut; --mi_filter_list_off_pivot:2.5px 2.5px; stroke-dasharray:32 32 }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_filter_list_off_play, svg.mi_filter_list_off:hover .mi_filter_list_off_play > g {
+        transform-origin:var(--mi_filter_list_off_pivot);
+        animation:var(--mi_filter_list_off_motion) .8s cubic-bezier(.34,0,.28,1);
+      }
+      svg.mi_filter_list_off:hover .mi_filter_list_off_play { animation-duration:0s }
+    }
+    @keyframes mi_filter_list_off_shorten {
+      0%,33% { transform:scale(1,1) }
+      19% { transform:scale(1.08,.84) }
+      38% { transform:scale(.78,1.24) }
+      55% { transform:scale(1.06,.93) }
+      70% { transform:scale(.98,1.03) }
+      84%,100% { transform:scale(1,1) }
+    }
+    @keyframes mi_filter_list_off_split {
+      0%,17% { transform:scale(1,1) }
+      33% { transform:scale(1.19,.87) }
+      50% { transform:translateY(.36px) scale(.79,1.19) }
+      67% { transform:translateY(-.12px) scale(1.1,.91) }
+      81% { transform:scale(.97,1.04) }
+      94%,100% { transform:scale(1,1) }
+    }
+    @keyframes mi_filter_list_off_bounce {
+      0%,28% { transform:scale(1,1) }
+      47% { transform:scale(1.55,.82) }
+      62% { transform:translate(-.7px,.62px) scale(.77,1.24) }
+      76% { transform:translate(.12px,-.23px) scale(1.15,.89) }
+      89% { transform:translateY(.08px) scale(.95,1.04) }
+      100% { transform:translate(0,0) scale(1,1) }
+    }
+    @keyframes mi_filter_list_off_cut {
+      0%,14% { stroke-dashoffset:32; opacity:0; transform:scale(1) }
+      18% { stroke-dashoffset:31.9; opacity:1; transform:scale(1); animation-timing-function:cubic-bezier(.42,.04,.57,1) }
+      67% { stroke-dashoffset:0; transform:scale(1.028) }
+      78% { transform:scale(.955) }
+      90% { transform:scale(1.012) }
+      100% { stroke-dashoffset:0; opacity:1; transform:scale(1) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_filter_list_off_notch" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_filter_list_off_slash mi_filter_list_off_play">
+        <g><path d="M3.35 1.65 22.35 20.65" stroke="black" stroke-width="2.8" stroke-linecap="round"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_filter_list_off_notch)" fill="#339CFF">
+    <g class="mi_filter_list_off_top mi_filter_list_off_play">
+      <g><rect x="2" y="4.925" width="20" height="2.75" rx="1.375"/></g>
+    </g>
+    <g class="mi_filter_list_off_middle mi_filter_list_off_play">
+      <g><rect x="5.25" y="10.625" width="13.5" height="2.75" rx="1.375"/></g>
+    </g>
+    <g class="mi_filter_list_off_bottom mi_filter_list_off_play">
+      <g><rect x="9.6" y="16.325" width="4.8" height="2.75" rx="1.375"/></g>
+    </g>
+  </g>
+  <g class="mi_filter_list_off_slash mi_filter_list_off_play">
+    <g><path d="M2.5 2.5 21.5 21.5" stroke="#086FF0" stroke-width="2.4" stroke-linecap="round"/></g>
+  </g>
+</svg>
