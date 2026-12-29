@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_view_cozy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_view_cozy_rebound {
+      0%,100% { transform:none }
+      14% { transform:translateY(.65px) scale(1.045,.91) }
+      35% { transform:translateY(-.6px) scale(.966,1.055) }
+      56% { transform:translateY(.25px) scale(1.025,.968) }
+      76% { transform:translateY(-.12px) scale(.99,1.014) }
+    }
+    @keyframes mi_view_cozy_ripple {
+      0%,100% { transform:none }
+      23% { transform:translate(var(--x),var(--y)) rotate(var(--tilt)) scale(.74,.66) }
+      49% { transform:translate(calc(-.12 * var(--x)),calc(-.12 * var(--y))) scale(1.11,1.17) }
+      68% { transform:translate(calc(.08 * var(--x)),calc(.08 * var(--y))) scale(.96,.92) }
+      85% { transform:scale(1.015,1.035) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_view_cozy_panel,svg.mi_view_cozy:hover .mi_view_cozy_surface {
+        transform-origin:12px 12px;
+        animation:mi_view_cozy_rebound .8s ease-in-out;
+      }
+      .mi_view_cozy_cell,svg.mi_view_cozy:hover .mi_view_cozy_cell > rect {
+        transform-origin:var(--center);
+        animation:mi_view_cozy_ripple .53s cubic-bezier(.35,0,.3,1) var(--wait);
+      }
+    }
+  </style>
+  <g class="mi_view_cozy_panel">
+    <g class="mi_view_cozy_surface">
+      <rect x="1.7" y="4.45" width="20.6" height="15.85" rx="2.3" fill="#FF8700"/>
+      <rect x="1.7" y="3.7" width="20.6" height="15.85" rx="2.3" fill="#FFC544"/>
+      <g fill="#fff">
+        <g class="mi_view_cozy_cell" style="--center:9.2px 9px;--wait:0s;--x:-2.45px;--y:-1.3px;--tilt:-12deg">
+          <rect x="7.2" y="7" width="4" height="4" rx=".83"/>
+        </g>
+        <g class="mi_view_cozy_cell" style="--center:14.8px 9px;--wait:.09s;--x:2.45px;--y:-1.3px;--tilt:12deg">
+          <rect x="12.8" y="7" width="4" height="4" rx=".83"/>
+        </g>
+        <g class="mi_view_cozy_cell" style="--center:14.8px 14.6px;--wait:.18s;--x:2.45px;--y:1.3px;--tilt:-12deg">
+          <rect x="12.8" y="12.6" width="4" height="4" rx=".83"/>
+        </g>
+        <g class="mi_view_cozy_cell" style="--center:9.2px 14.6px;--wait:.27s;--x:-2.45px;--y:1.3px;--tilt:12deg">
+          <rect x="7.2" y="12.6" width="4" height="4" rx=".83"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
