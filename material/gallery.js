@@ -960,5 +960,6 @@ const gallery = {
   "mi_local_library": [2, "local_library"],
   "mi_library_add": [2, "library_add", "my_library_add"],
   "mi_library_add_check": [2, "library_add_check"],
-  "mi_library_books": [2, "library_books", "my_library_books"]
+  "mi_library_books": [2, "library_books", "my_library_books"],
+  "mi_collections_bookmark": [2, "collections_bookmark"]
 }
