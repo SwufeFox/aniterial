@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_rowing" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_rowing_leg { --mi_rowing_motion:mi_rowing_push; --mi_rowing_pivot:3.55px 19.55px }
+    .mi_rowing_body { --mi_rowing_motion:mi_rowing_lean; --mi_rowing_pivot:14.65px 15px }
+    .mi_rowing_head { --mi_rowing_motion:mi_rowing_nod; --mi_rowing_pivot:15.1px 4px }
+    .mi_rowing_hand { --mi_rowing_motion:mi_rowing_draw; --mi_rowing_pivot:5.65px 11.35px }
+    .mi_rowing_oar { --mi_rowing_motion:mi_rowing_sweep }
+    .mi_rowing_arm { --mi_rowing_motion:mi_rowing_flex }
+    .mi_rowing_elbow { --mi_rowing_motion:mi_rowing_fold; --mi_rowing_pivot:10.45px 10.9px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_rowing:hover .mi_rowing_load { transform:none !important }
+      svg.mi_rowing .mi_rowing_load, svg.mi_rowing:hover .mi_rowing_play {
+        transform-origin:var(--mi_rowing_pivot);
+        animation:var(--mi_rowing_motion) .8s cubic-bezier(.38,0,.24,1)
+      }
+    }
+    @keyframes mi_rowing_push {
+      0%,100% { transform:none }
+      15% { transform:scale(.95,1.1) }
+      44% { transform:scale(1.07,.81) }
+      83% { transform:scale(.98,1.04) }
+    }
+    @keyframes mi_rowing_lean {
+      0%,100% { transform:none }
+      16% { transform:translate(-.38px,-.25px) rotate(-12deg) scale(1.04,.93) }
+      48% { transform:translate(.64px,.35px) rotate(13deg) scale(.98,1.03) }
+      84% { transform:translate(-.13px,0) rotate(-3deg) scale(1.02,.98) }
+    }
+    @keyframes mi_rowing_nod {
+      0%,100% { transform:none }
+      21% { transform:translate(-.36px,.14px) scale(1.06,.94) }
+      54% { transform:translate(.32px,-.11px) scale(.96,1.04) }
+      87% { transform:translate(-.14px,.08px) scale(1.03,.97) }
+    }
+    @keyframes mi_rowing_draw {
+      0%,100% { transform:none }
+      17% { transform:translate(-1.05px,.36px) }
+      51% { transform:translate(3.45px,-1.8px) }
+      81% { transform:translate(-.31px,-.42px) }
+    }
+    @keyframes mi_rowing_sweep {
+      0%,100% { transform:none }
+      17% { transform:rotate(-7deg) }
+      51% { transform:rotate(25deg) scale(.77) }
+      81% { transform:rotate(-10deg) scale(.99) }
+      92% { transform:rotate(1.25deg) }
+    }
+    @keyframes mi_rowing_flex {
+      0%,100% { transform:none }
+      17% { transform:rotate(-2deg) }
+      51% { transform:rotate(26deg) }
+      81% { transform:rotate(2deg) }
+    }
+    @keyframes mi_rowing_fold {
+      0%,100% { transform:none }
+      17% { transform:rotate(3deg) scaleX(.89) }
+      51% { transform:rotate(-35deg) scaleX(.75) }
+      81% { transform:rotate(3deg) }
+    }
+  </style>
+  <defs>
+    <g id="mi_rowing_paddle" transform="rotate(33 5.65 11.35)">
+      <rect x="3.5" y="10.45" width="16.5" height="1.8" rx=".9"/>
+      <path d="M18.25 11.35c0-1.2.47-1.75 1.6-1.87l2.44-.23c1.12-.1 1.67.47 1.67 1.52v1.16c0 1.05-.55 1.62-1.67 1.52l-2.44-.23c-1.13-.12-1.6-.67-1.6-1.87Z"/>
+    </g>
+    <mask id="mi_rowing_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="white" d="M0 0H24V24H0Z"/>
+      <g class="mi_rowing_hand mi_rowing_load"><g class="mi_rowing_play">
+        <g class="mi_rowing_oar mi_rowing_load"><g class="mi_rowing_play">
+          <use href="#mi_rowing_paddle" fill="black" stroke="black" stroke-width="1.2"/>
+        </g></g>
+      </g></g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_rowing_clearance)">
+    <g class="mi_rowing_leg mi_rowing_load"><g class="mi_rowing_play">
+      <path d="M2.44 18.39 6.02 14c.59-.73 1.24-1 2.2-.95l6.55.38.23 3.63H8.73c-.43 0-.66.14-.94.48l-2.91 3.27c-.67.72-1.76.77-2.46.12-.74-.69-.75-1.75.02-2.54Z"/>
+    </g></g>
+    <g class="mi_rowing_body mi_rowing_load"><g class="mi_rowing_play">
+      <path d="M15 7.4c1.67 0 2.88 1.32 2.88 3.12v3.53c0 1.95-1.13 3.01-3.08 3.01h-4.38v-3.84c1.35 0 1.88-.59 1.88-1.87v-1.14C12.3 8.51 13.39 7.4 15 7.4Z"/>
+      <g class="mi_rowing_head mi_rowing_load"><g class="mi_rowing_play">
+        <circle cx="15.1" cy="4" r="2.56"/>
+      </g></g>
+    </g></g>
+  </g>
+  <g class="mi_rowing_hand mi_rowing_load"><g class="mi_rowing_play">
+    <g class="mi_rowing_oar mi_rowing_load"><g class="mi_rowing_play">
+      <use href="#mi_rowing_paddle" fill="#7045E8"/>
+    </g></g>
+    <g class="mi_rowing_arm mi_rowing_load"><g class="mi_rowing_play">
+      <g class="mi_rowing_elbow mi_rowing_load"><g class="mi_rowing_play">
+        <path d="M10.45 10.9Q12.6 10.38 14.65 8.91" fill="none" stroke="#977AFF" stroke-width="2.52" stroke-linecap="round"/>
+      </g></g>
+      <path d="M5.65 11.35c.85-.36 2.97-.02 4.8-.45" fill="none" stroke="#977AFF" stroke-width="2.52" stroke-linecap="round"/>
+      <circle cx="5.65" cy="11.35" r="1.37"/>
+    </g></g>
+  </g></g>
+</svg>
