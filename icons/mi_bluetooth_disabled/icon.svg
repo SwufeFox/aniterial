@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bluetooth_disabled" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_bluetooth_disabled .upper, svg.mi_bluetooth_disabled:hover .upperReplay {
+        transform-origin: 12px 10px;
+        animation: mi_bluetooth_disabled_upper .8s ease-in-out;
+      }
+      .mi_bluetooth_disabled .lower, svg.mi_bluetooth_disabled:hover .lowerReplay {
+        transform-origin: 12px 12px;
+        animation: mi_bluetooth_disabled_lower .8s ease-in-out;
+      }
+      .mi_bluetooth_disabled .bridge, svg.mi_bluetooth_disabled:hover .bridgeReplay {
+        animation: mi_bluetooth_disabled_break .8s ease-in-out;
+      }
+      .mi_bluetooth_disabled .slash, svg.mi_bluetooth_disabled:hover .slashReplay {
+        animation: mi_bluetooth_disabled_strike .8s cubic-bezier(.42,0,.4,1);
+      }
+    }
+    @keyframes mi_bluetooth_disabled_break {
+      0%, 27% { stroke-width: 2.4 }
+      38%, 100% { stroke-width: 0 }
+    }
+    @keyframes mi_bluetooth_disabled_upper {
+      0%, 16% { transform: none }
+      28% { transform: translateY(.28px) scale(1.03,.93) }
+      47% { transform: translate(1.45px,-.91px) rotate(11deg) scale(1.08,.91) }
+      66% { transform: translate(-.34px,.36px) rotate(-5deg) scale(.95,1.04) }
+      82% { transform: translate(.15px,-.13px) rotate(2deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_bluetooth_disabled_lower {
+      0%, 29% { transform: none }
+      40% { transform: scale(.96,1.04) }
+      55% { transform: translate(-1.08px,.87px) rotate(7deg) scale(1.08,.89) }
+      72% { transform: translate(.31px,-.24px) rotate(-3deg) scale(.97,1.04) }
+      87% { transform: translate(-.11px,.12px) rotate(1deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_bluetooth_disabled_strike {
+      0%, 7% { stroke-dashoffset: 23; stroke-width: 0 }
+      14% { stroke-dashoffset: 20; stroke-width: 2.55 }
+      54% { stroke-dashoffset: 0; stroke-width: 2.95 }
+      70% { stroke-dashoffset: 1.95; stroke-width: 2.38 }
+      88%, 100% { stroke-dashoffset: 0; stroke-width: 2.6 }
+    }
+  </style>
+  <g fill="none" stroke="#339CFF" stroke-linecap="round" stroke-linejoin="round">
+    <g class="bridge" stroke-width="0">
+      <g class="bridgeReplay">
+        <path d="M6 6 17.5 17.5M12 7.35V12L15.7 8.6"/>
+      </g>
+    </g>
+    <g class="lower" stroke-width="2.4">
+      <g class="lowerReplay">
+        <path d="M6 17.55 12 12V21.1L17.5 17.5"/>
+      </g>
+    </g>
+    <g class="upper" fill="#339CFF" stroke="none">
+      <g class="upperReplay">
+        <path d="M10.8 6.85V2.9a1.2 1.2 0 0 1 1.96-.93l5.55 4.52a1.2 1.2 0 0 1 .07 1.8l-3.02 3.12-1.7-1.7 2.07-2.18L13.2 5.44v3.81Z"/>
+      </g>
+    </g>
+    <g class="slash" stroke="#1166EA" stroke-width="2.6" stroke-dasharray="22 24">
+      <g class="slashReplay">
+        <path d="M4.75 4.75 19.25 19.25"/>
+      </g>
+    </g>
+  </g>
+</svg>
