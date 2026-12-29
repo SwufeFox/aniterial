@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_cameraswitch">
+  <style>
+    .mi_cameraswitch_turn,.mi_cameraswitch_flip,.mi_cameraswitch_lens {
+      transform-origin:12px 12px;
+      animation:mi_cameraswitch_turn .8s cubic-bezier(.45,0,.24,1) both;
+    }
+    .mi_cameraswitch_flip {animation-name:mi_cameraswitch_flip}
+    .mi_cameraswitch_lens {transform-origin:12px 12.4px;animation-name:mi_cameraswitch_lens}
+    svg.mi_cameraswitch:hover .mi_cameraswitch_turn {animation-name:mi_cameraswitch_turnAgain}
+    svg.mi_cameraswitch:hover .mi_cameraswitch_flip {animation-name:mi_cameraswitch_flipAgain}
+    svg.mi_cameraswitch:hover .mi_cameraswitch_lens {animation-name:mi_cameraswitch_lensAgain}
+    @keyframes mi_cameraswitch_turn {
+      0% {transform:rotate(0)}
+      12% {transform:rotate(8deg)}
+      68% {transform:rotate(-190deg)}
+      84% {transform:rotate(-177deg)}
+      100% {transform:rotate(-180deg)}
+    }
+    @keyframes mi_cameraswitch_turnAgain {
+      0% {transform:rotate(0)}
+      12% {transform:rotate(8deg)}
+      68% {transform:rotate(-190deg)}
+      84% {transform:rotate(-177deg)}
+      100% {transform:rotate(-180deg)}
+    }
+    @keyframes mi_cameraswitch_flip {
+      0%,100% {transform:scale(1) skewY(0)}
+      18% {transform:scale(1.08,.88) skewY(3deg);animation-timing-function:ease-in}
+      42% {transform:scale(.13,1.08) skewY(-6deg);animation-timing-function:ease-out}
+      65% {transform:scale(1.1,.93) skewY(2deg)}
+      81% {transform:scale(.97,1.04) skewY(-1deg)}
+    }
+    @keyframes mi_cameraswitch_flipAgain {
+      0%,100% {transform:scale(1) skewY(0)}
+      18% {transform:scale(1.08,.88) skewY(3deg);animation-timing-function:ease-in}
+      42% {transform:scale(.13,1.08) skewY(-6deg);animation-timing-function:ease-out}
+      65% {transform:scale(1.1,.93) skewY(2deg)}
+      81% {transform:scale(.97,1.04) skewY(-1deg)}
+    }
+    @keyframes mi_cameraswitch_lens {
+      0%,18%,100% {transform:translateX(0) scale(1)}
+      41% {transform:translateX(-2px) scale(0)}
+      45% {transform:translateX(2px) scale(0)}
+      73% {transform:translateX(-.15px) scale(1.12)}
+      87% {transform:translateX(0) scale(.95)}
+    }
+    @keyframes mi_cameraswitch_lensAgain {
+      0%,18%,100% {transform:translateX(0) scale(1)}
+      41% {transform:translateX(-2px) scale(0)}
+      45% {transform:translateX(2px) scale(0)}
+      73% {transform:translateX(-.15px) scale(1.12)}
+      87% {transform:translateX(0) scale(.95)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_cameraswitch g {animation:none!important}
+    }
+  </style>
+  <g class="mi_cameraswitch_turn" fill="#6938F5">
+    <path id="mi_cameraswitch_arrow" d="M9.21 2.31C10.12 2 11.03 1.85 12 1.85C17.37 1.85 21.79 5.84 22.28 10.88C22.42 12.34 20.23 12.57 20.07 11.09C19.62 7.11 16.21 4.06 12 4.06C11.16 4.06 10.36 4.18 9.59 4.42L9.72 5.09C9.85 5.76 9.35 6.17 8.7 5.98L5.4 5.02C4.79 4.84 4.66 4.25 5.13 3.84L7.92 1.68C8.4 1.31 9.03 1.51 9.15 2.05Z"/>
+    <use href="#mi_cameraswitch_arrow" transform="rotate(180 12 12)"/>
+  </g>
+  <g class="mi_cameraswitch_flip" fill="#977AFF">
+    <path d="M12 7.12C13.62 7.12 13.87 7.17 14.44 8.09C14.69 8.49 14.88 8.58 15.36 8.67C17.17 9 17.5 10.01 17.5 12.58C17.5 16.03 16.82 16.74 12 16.74C7.18 16.74 6.5 16.03 6.5 12.58C6.5 10.01 6.83 9 8.64 8.67C9.12 8.58 9.31 8.49 9.56 8.09C10.13 7.17 10.38 7.12 12 7.12Z"/>
+    <circle cx="15.36" cy="10.31" r=".57" fill="white"/>
+    <g class="mi_cameraswitch_lens">
+      <circle cx="12" cy="12.4" r="2.72" fill="white"/>
+      <circle cx="12" cy="12.4" r="1.55"/>
+      <circle cx="12.51" cy="11.87" r=".46" fill="white" opacity=".84"/>
+    </g>
+  </g>
+</svg>

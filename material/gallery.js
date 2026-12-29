@@ -1201,5 +1201,6 @@ const gallery = {
   "mi_camera_indoor": [4, "camera_indoor"],
   "mi_camera_outdoor": [4, "camera_outdoor"],
   "mi_camera_rear": [4, "camera_rear"],
-  "mi_camera_roll": [4, "camera_roll"]
+  "mi_camera_roll": [4, "camera_roll"],
+  "mi_cameraswitch": [4, "cameraswitch"]
 }
