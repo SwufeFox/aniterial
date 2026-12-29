@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bubble_chart" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_bubble_chart_large { transform-origin: 15.9px 7.8px; --mi_bubble_chart_rise: mi_bubble_chart_float }
+    .mi_bubble_chart_medium { transform-origin: 6px 14.1px; --mi_bubble_chart_rise: mi_bubble_chart_bob }
+    .mi_bubble_chart_small { transform-origin: 15.4px 19.2px; --mi_bubble_chart_rise: mi_bubble_chart_hop }
+    svg.mi_bubble_chart > g > circle { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_bubble_chart > g > circle, svg.mi_bubble_chart:hover > g {
+        animation: var(--mi_bubble_chart_rise) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_bubble_chart_float {
+      0%,100% { transform: none }
+      12% { transform: translate(.04px,1.55px) scale(1.1,.81) }
+      25% { transform: translate(.28px,.43px) scale(.89,1.13) }
+      40% { transform: translate(.18px,-.97px) scale(1.07,.92) }
+      58% { transform: translate(-.12px,.5px) scale(.965,1.05) }
+      77% { transform: translate(.06px,-.21px) scale(1.02,.98) }
+    }
+    @keyframes mi_bubble_chart_bob {
+      0%,10%,100% { transform: none }
+      23% { transform: translate(.16px,1.48px) scale(1.13,.8) }
+      37% { transform: translate(-.32px,-.51px) scale(.86,1.17) }
+      49% { transform: translate(-.22px,-2.18px) scale(1.09,.93) }
+      65% { transform: translate(.14px,.65px) scale(.94,1.06) }
+      82% { transform: translate(-.08px,-.22px) scale(1.025,.97) }
+    }
+    @keyframes mi_bubble_chart_hop {
+      0%,21%,100% { transform: none }
+      33% { transform: translate(-.21px,1.17px) scale(1.2,.73) }
+      45% { transform: translate(.48px,-.43px) scale(.81,1.21) }
+      56% { transform: translate(1px,-1.85px) scale(1.12,.91) }
+      70% { transform: translate(-.25px,.52px) scale(.91,1.08) }
+      84% { transform: translate(.08px,-.32px) scale(1.035,.96) }
+    }
+  </style>
+  <g class="mi_bubble_chart_large"><circle cx="15.9" cy="7.8" r="5.9"/></g>
+  <g class="mi_bubble_chart_medium"><circle cx="6" cy="14.1" r="3.95" fill="#E52450"/></g>
+  <g class="mi_bubble_chart_small"><circle cx="15.4" cy="19.2" r="2.45"/></g>
+</svg>
