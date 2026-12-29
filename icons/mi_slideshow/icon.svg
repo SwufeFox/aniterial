@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_slideshow">
+  <style>
+    svg.mi_slideshow { pointer-events: bounding-box }
+    .mi_slideshow_frame, .mi_slideshow_frameReplay { transform-origin: 12px 12px }
+    .mi_slideshow_play, .mi_slideshow_playReplay { transform-origin: 12.4px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_slideshow_frame, svg.mi_slideshow:hover .mi_slideshow_frameReplay {
+        animation: mi_slideshow_flex .8s ease-in-out;
+      }
+      .mi_slideshow_play, svg.mi_slideshow:hover .mi_slideshow_playReplay {
+        animation: mi_slideshow_advance .8s ease-in-out;
+      }
+    }
+    @keyframes mi_slideshow_flex {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(.88,1.045) }
+      34% { transform: scale(1.045,.91) }
+      50% { transform: scale(.96,1.028) }
+      67% { transform: scale(1.022,.98) }
+      83% { transform: scale(.993,1.007) }
+    }
+    @keyframes mi_slideshow_advance {
+      0%, 100% { transform: translateX(0) scale(1); opacity: 1 }
+      16% { transform: translateX(-1.15px) scale(.82,1.12); animation-timing-function: ease-in }
+      26% { transform: translateX(1.9px) scale(1.19,.84); opacity: 1 }
+      35% { transform: translateX(5px) scale(.53,.68); opacity: 0 }
+      36% { transform: translateX(-5px) scale(.53,.68); opacity: 0 }
+      48% { transform: translateX(-1.8px) scale(1.18,.86); opacity: 1; animation-timing-function: ease-out }
+      61% { transform: translateX(1.05px) scale(.87,1.1) }
+      76% { transform: translateX(-.42px) scale(1.065,.96) }
+      89% { transform: translateX(.13px) scale(.98,1.02) }
+    }
+  </style>
+  <g class="mi_slideshow_frameReplay">
+    <g class="mi_slideshow_frame">
+      <path fill="#339CFF" fill-rule="evenodd" d="M4.4 1.8H19.6A2.6 2.6 0 0 1 22.2 4.4V19.6A2.6 2.6 0 0 1 19.6 22.2H4.4A2.6 2.6 0 0 1 1.8 19.6V4.4A2.6 2.6 0 0 1 4.4 1.8ZM5.2 4.05H18.8A1.15 1.15 0 0 1 19.95 5.2V18.8A1.15 1.15 0 0 1 18.8 19.95H5.2A1.15 1.15 0 0 1 4.05 18.8V5.2A1.15 1.15 0 0 1 5.2 4.05Z"/>
+    </g>
+  </g>
+  <g class="mi_slideshow_playReplay">
+    <g class="mi_slideshow_play">
+      <path fill="#086FF0" d="M9.6 8.86C9.6 8.08 10.25 7.75 10.89 8.23L14.96 11.31C15.49 11.71 15.49 12.29 14.96 12.69L10.89 15.77C10.25 16.25 9.6 15.92 9.6 15.14Z"/>
+    </g>
+  </g>
+</svg>
