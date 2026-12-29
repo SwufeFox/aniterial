@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bungalow" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_bungalow_settle {
+      0% { transform:scale(.92,.78) }
+      26% { transform:scale(.98,1.01) }
+      39% { transform:scale(1.08,.86) }
+      56% { transform:scale(.975,1.03) }
+      72% { transform:scale(1.02,.975) }
+      87% { transform:scale(.995,1.007) }
+      100% { transform:none }
+    }
+    @keyframes mi_bungalow_land {
+      0% { transform:translateY(-.35px) scale(.92,.76) }
+      21% { transform:translateY(-.36px) scale(.97,.94) }
+      29% { transform:translateY(.55px) scale(1,1.02) }
+      40% { transform:translateY(3.05px) scale(1.085,.885) }
+      55% { transform:translateY(-.35px) scale(.98,1.015) }
+      71% { transform:translateY(.65px) scale(1.025,.975) }
+      86% { transform:translateY(-.16px) scale(.994,1.01) }
+      100% { transform:none }
+    }
+    @keyframes mi_bungalow_light {
+      0%,38% { fill:#0875EB; transform:scale(.82) }
+      50% { fill:#fff; transform:scale(1.25) }
+      60% { fill:#BCE6FF; transform:scale(.9) }
+      74% { fill:#fff; transform:scale(1.1) }
+      86% { transform:scale(.975) }
+      100% { fill:#fff; transform:none }
+    }
+    .mi_bungalow_walls, .mi_bungalow_walls > g { transform-origin:12px 22.5px }
+    .mi_bungalow_roof, .mi_bungalow_roof > g { transform-origin:12px 1.5px }
+    .mi_bungalow_pane, .mi_bungalow_pane > g { transform-origin:12px 12.35px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_bungalow_walls, svg.mi_bungalow:hover .mi_bungalow_walls > g { animation:mi_bungalow_settle .8s ease-in-out }
+      .mi_bungalow_roof, svg.mi_bungalow:hover .mi_bungalow_roof > g { animation:mi_bungalow_land .8s ease-in-out }
+      .mi_bungalow_pane, svg.mi_bungalow:hover .mi_bungalow_pane > g { animation:mi_bungalow_light .8s ease-in-out }
+    }
+  </style>
+  <g class="mi_bungalow_walls">
+    <g>
+      <path fill="#339CFF" d="M5.8 13.45 12 3.35l6.2 10.1v6.42c0 1.76-.87 2.63-2.63 2.63H13v-1h-2v1H8.43c-1.76 0-2.63-.87-2.63-2.63Z"/>
+      <path fill="#fff" d="M10.6 22.5v-4.66a1.4 1.4 0 0 1 2.8 0v4.66Z"/>
+      <g class="mi_bungalow_pane" fill="#fff">
+        <g><circle cx="12" cy="12.35" r="1.38"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_bungalow_roof">
+    <g>
+      <path fill="#0875EB" d="M3 14.35 10.34 2.4c.77-1.3 2.55-1.3 3.32 0L21 14.35a1.37 1.37 0 0 1-2.34 1.43l-6.3-10.26q-.36-.6-.72 0l-6.3 10.26A1.37 1.37 0 0 1 3 14.35Z"/>
+    </g>
+  </g>
+</svg>
