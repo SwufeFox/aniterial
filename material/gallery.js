@@ -1101,5 +1101,6 @@ const gallery = {
   "mi_insert_chart": [2, "insert_chart"],
   "mi_insert_chart_outlined": [2, "insert_chart_outlined"],
   "mi_stacked_bar_chart": [2, "stacked_bar_chart"],
-  "mi_candlestick_chart": [2, "candlestick_chart"]
+  "mi_candlestick_chart": [2, "candlestick_chart"],
+  "mi_leaderboard": [2, "leaderboard"]
 }
