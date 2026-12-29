@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_local_phone" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_local_phone_ring {
+      0%,41%,100% { transform: none }
+      8%,50% { transform: translate(.32px,-.22px) rotate(11deg) scale(1.02,.93) }
+      16%,58% { transform: translate(.24px,-.32px) rotate(-11deg) scale(.93,1.02) }
+      24%,66% { transform: rotate(7deg) scale(1.015,.965) }
+      32%,74% { transform: rotate(-4deg) scale(.98,1.01) }
+      83% { transform: rotate(2.5deg) }
+      91% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_local_phone_ear {
+      0%,4%,44%,100% { transform: none }
+      12%,54% { transform: translate(.2px,.16px) rotate(-9deg) scale(1.07,.92) }
+      20%,62% { transform: translate(-.14px,-.18px) rotate(7deg) scale(.95,1.055) }
+      28%,70% { transform: rotate(-5deg) scale(1.04,.97) }
+      36%,78% { transform: rotate(3deg) scale(.98,1.02) }
+      90% { transform: rotate(-1.5deg) }
+    }
+    @keyframes mi_local_phone_mouth {
+      0%,6%,46%,100% { transform: none }
+      14%,56% { transform: translate(.14px,.16px) rotate(-7deg) scale(1.04,.94) }
+      22%,64% { transform: translate(-.18px,-.21px) rotate(9deg) scale(.92,1.075) }
+      30%,72% { transform: rotate(-5deg) scale(1.04,.96) }
+      38%,80% { transform: rotate(3deg) scale(.98,1.025) }
+      92% { transform: rotate(-1.5deg) }
+    }
+    .mi_local_phone .ring { transform-origin: 12px 12px; --motion: mi_local_phone_ring }
+    .mi_local_phone .ear { transform-origin: 6px 6.4px; --motion: mi_local_phone_ear }
+    .mi_local_phone .mouth { transform-origin: 17.6px 18px; --motion: mi_local_phone_mouth }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_local_phone .start, svg.mi_local_phone:hover .replay { animation: var(--motion) .8s ease-in-out }
+      svg.mi_local_phone:hover .start { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="ring start" fill="#087BFA">
+    <g class="ring replay">
+      <path fill="#339CFF" d="M2.44 5.72C.72 9.57 3.02 13.92 6.55 17.45S14.43 23.28 18.28 21.56C20.54 20.55 19.09 16.98 16.72 17.78C14.48 18.54 11.41 16.89 9.26 14.74S5.46 9.52 6.22 7.28C7.02 4.91 3.45 3.46 2.44 5.72Z"/>
+      <g class="ear start">
+        <g class="ear replay">
+          <path d="M4.25 2.6C5.73 1.34 7.53 1.55 8.52 3.23L9.9 5.62C10.56 6.76 10.3 7.94 9.33 8.9L7.73 10.42C6.55 11.5 4.79 11.28 3.86 9.92L2.32 7.62C1.52 6.35 1.79 4.67 2.99 3.68Z"/>
+        </g>
+      </g>
+      <g class="mouth start">
+        <g class="mouth replay">
+          <path d="M21.4 19.75C22.66 18.27 22.45 16.47 20.77 15.48L18.38 14.1C17.24 13.44 16.06 13.7 15.1 14.67L13.58 16.27C12.5 17.45 12.72 19.21 14.08 20.14L16.38 21.68C17.65 22.48 19.33 22.21 20.32 21.01Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
