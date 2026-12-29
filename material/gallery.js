@@ -1565,5 +1565,6 @@ const gallery = {
   "mi_takeout_dining": [7, "takeout_dining"],
   "mi_emoji_food_beverage": [7, "emoji_food_beverage"],
   "mi_free_breakfast": [7, "free_breakfast"],
-  "mi_liquor": [7, "liquor"]
+  "mi_liquor": [7, "liquor"],
+  "mi_local_bar": [7, "local_bar"]
 }
