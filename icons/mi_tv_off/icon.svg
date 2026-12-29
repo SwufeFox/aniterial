@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_tv_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_tv_off .set { --move: mi_tv_off_set; transform-origin: 12px 13.3px }
+    svg.mi_tv_off .rod { --move: mi_tv_off_rod; transform-origin: 12px 6.2px }
+    svg.mi_tv_off .signal { --move: mi_tv_off_signal; transform-origin: 12px 13.3px }
+    svg.mi_tv_off .strike { --move: mi_tv_off_strike; stroke-dasharray: 1.04 1.2; transform-origin: 12px 12.7px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_tv_off .start, svg.mi_tv_off:hover .again { animation: var(--move) .8s ease-in-out }
+    }
+    @keyframes mi_tv_off_set {
+      0%, 92%, 100% { transform: none }
+      17% { transform: translate(-.12px,-.15px) rotate(-1deg) scale(.978,1.012) }
+      44% { transform: translate(.08px,.86px) rotate(1.65deg) scale(1.035,.855) }
+      61% { transform: translateY(-.08px) rotate(-1deg) scale(.975,1.02) }
+      76% { transform: translateY(.17px) scale(1.012,.971) }
+    }
+    @keyframes mi_tv_off_rod {
+      0%, 29%, 100% { transform: none }
+      50% { transform: rotate(var(--spread)) }
+      71% { transform: rotate(var(--return)) }
+      86% { transform: rotate(var(--echo)) }
+    }
+    @keyframes mi_tv_off_signal {
+      0%, 14% { transform: scale(1); fill-opacity: .45 }
+      8% { fill-opacity: .14 }
+      26% { transform: scale(.92,.1); fill-opacity: .86 }
+      35% { transform: scale(.075,.1); fill-opacity: 1 }
+      40%, 100% { transform: scale(0); fill-opacity: 0 }
+    }
+    @keyframes mi_tv_off_strike {
+      0%, 13% { stroke-dashoffset: 1.1; transform: scale(.94) }
+      45% { stroke-dashoffset: 0; transform: scale(1.03) }
+      59% { transform: scale(.976) }
+      74%, 100% { stroke-dashoffset: 0; transform: none }
+    }
+  </style>
+  <defs>
+    <mask id="mi_tv_off_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="strike start">
+        <g class="strike again">
+          <path d="M3 4.3 21 21.1" pathLength="1" stroke="black" stroke-width="4.05" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_tv_off_cut)" fill="#339CFF">
+    <g class="set start">
+      <g class="set again">
+        <g class="rod start" style="--spread:-15deg;--return:5deg;--echo:-2deg">
+          <g class="rod again">
+            <path d="M12 6.2 8.4 2.6" stroke="#339CFF" stroke-width="1.1"/>
+            <circle cx="8.4" cy="2.6" r=".95"/>
+          </g>
+        </g>
+        <g class="rod start" style="--spread:19deg;--return:-6deg;--echo:2.5deg">
+          <g class="rod again">
+            <path d="M12 6.2 15.6 2.6" stroke="#339CFF" stroke-width="1.1"/>
+            <circle cx="15.6" cy="2.6" r=".95"/>
+          </g>
+        </g>
+        <path d="M9.85 6.5a2.15 2.15 0 0 1 4.3 0Z"/>
+        <rect x="1.75" y="5.95" width="20.5" height="14.7" rx="4.55"/>
+        <rect x="4.3" y="8.5" width="15.4" height="9.6" rx="2.55" fill="white"/>
+        <g class="signal start" fill-opacity="0">
+          <g class="signal again">
+            <rect x="4.3" y="8.5" width="15.4" height="9.6" rx="2.55" fill="#0C46E5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="strike start">
+    <g class="strike again">
+      <path d="M3 4.3 21 21.1" pathLength="1" stroke="#0C46E5" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
