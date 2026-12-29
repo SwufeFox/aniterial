@@ -1676,5 +1676,6 @@ const gallery = {
   "mi_reduce_capacity": [7, "reduce_capacity"],
   "mi_room": [7, "room"],
   "mi_streetview": [7, "streetview"],
-  "mi_local_parking": [7, "local_parking"]
+  "mi_local_parking": [7, "local_parking"],
+  "mi_local_mall": [7, "local_mall"]
 }
