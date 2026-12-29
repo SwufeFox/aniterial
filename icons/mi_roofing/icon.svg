@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_roofing" role="img" aria-label="Roofing">
+  <style>
+    .mi_roofing_pitch { transform-origin: 12px 12px }
+    .mi_roofing_stack { transform-origin: 18.1px 9px }
+    .mi_roofing_pane { transform-origin: 12px 18.25px }
+
+    @keyframes mi_roofing_raise {
+      0%   { transform: rotate(-6deg) scale(.69,.23) }
+      31%  { transform: rotate(1.8deg) scale(.975,1.12) }
+      46%  { transform: rotate(-.9deg) scale(1.045,.91) }
+      60%  { transform: scale(.985,1.035) }
+      75%,100% { transform: none }
+    }
+    @keyframes mi_roofing_extend {
+      0%,26% { transform: skewX(-25deg) scale(.28,.04) }
+      49%  { transform: skewX(7deg) scale(.92,1.17) }
+      62%  { transform: skewX(-3deg) scale(1.07,.92) }
+      73%  { transform: skewX(1deg) scale(.98,1.03) }
+      85%,100% { transform: none }
+    }
+    @keyframes mi_roofing_pop {
+      0%,38% { transform: translateY(2px) rotate(-22deg) scale(0) }
+      61%  { transform: translateY(-1.3px) rotate(7deg) scale(1.12,1.16) }
+      74%  { transform: translateY(.46px) rotate(-3deg) scale(1.09,.86) }
+      87%  { transform: translateY(-.18px) rotate(1deg) scale(.96,1.05) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_roofing_pitch > .mi_roofing_pitch, svg.mi_roofing:hover > .mi_roofing_pitch {
+        animation: mi_roofing_raise .8s ease-in-out
+      }
+      .mi_roofing_stack > .mi_roofing_stack, svg.mi_roofing:hover .mi_roofing_pitch > .mi_roofing_stack {
+        animation: mi_roofing_extend .8s ease-in-out
+      }
+      .mi_roofing_pane > .mi_roofing_pane, svg.mi_roofing:hover > .mi_roofing_pane {
+        animation: mi_roofing_pop .8s ease-in-out
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_roofing_pitch">
+    <g class="mi_roofing_pitch">
+      <g class="mi_roofing_stack">
+        <g class="mi_roofing_stack">
+          <path fill="#0875EB" d="M16.4 8.55V4.42Q16.4 3.2 17.62 3.2H18.58Q19.8 3.2 19.8 4.42V11.6Z"/>
+        </g>
+      </g>
+      <path fill="#339CFF" d="M2.13 10.91 10.31 3.42Q12 1.87 13.69 3.42L21.87 10.91A1.43 1.43 0 0 1 19.93 13.01L12.5 6.21Q12 5.75 11.5 6.21L4.07 13.01A1.43 1.43 0 0 1 2.13 10.91Z"/>
+    </g>
+  </g>
+  <g class="mi_roofing_pane">
+    <g class="mi_roofing_pane">
+      <path fill="#0875EB" fill-rule="evenodd" d="M10.25 15H13.75Q15.25 15 15.25 16.5V20Q15.25 21.5 13.75 21.5H10.25Q8.75 21.5 8.75 20V16.5Q8.75 15 10.25 15ZM10.5 16.75H13.5V19.75H10.5Z"/>
+    </g>
+  </g>
+</svg>
