@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_av_timer" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="AV timer">
+  <style>
+    .mi_av_timer_case { --mi_av_timer_move: mi_av_timer_bounce; transform-origin: 12px 12px }
+    .mi_av_timer_hand { --mi_av_timer_move: mi_av_timer_sweep; transform-origin: 12px 12px }
+    .mi_av_timer_right { --mi_av_timer_move: mi_av_timer_three; transform-origin: 17.85px 12px }
+    .mi_av_timer_bottom { --mi_av_timer_move: mi_av_timer_six; transform-origin: 12px 17.85px }
+    .mi_av_timer_left { --mi_av_timer_move: mi_av_timer_nine; transform-origin: 6.15px 12px }
+    .mi_av_timer_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_av_timer .mi_av_timer_auto, svg.mi_av_timer:hover .mi_av_timer_replay {
+        animation: var(--mi_av_timer_move) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_av_timer_bounce {
+      0%,100% { transform: scale(1) }
+      10% { transform: scale(1.04,.9) }
+      24% { transform: scale(.95,1.04) }
+      45% { transform: scale(1.01,.99) }
+      65% { transform: scale(1) }
+      72% { transform: scale(1.04,.94) }
+      84% { transform: scale(.98,1.025) }
+    }
+    @keyframes mi_av_timer_sweep {
+      0% { transform: rotate(-302deg) }
+      10% { transform: rotate(-315deg); animation-timing-function: cubic-bezier(.32,0,.6,1) }
+      70% { transform: rotate(14deg) }
+      81% { transform: rotate(-6deg) }
+      91% { transform: rotate(2deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes mi_av_timer_three {
+      0%,23%,49%,100% { transform: scale(1) }
+      29% { transform: scale(.6) }
+      36% { transform: scale(1.48) }
+      43% { transform: scale(.9) }
+    }
+    @keyframes mi_av_timer_six {
+      0%,34%,60%,100% { transform: scale(1) }
+      40% { transform: scale(.6) }
+      47% { transform: scale(1.48) }
+      54% { transform: scale(.9) }
+    }
+    @keyframes mi_av_timer_nine {
+      0%,47%,73%,100% { transform: scale(1) }
+      53% { transform: scale(.6) }
+      60% { transform: scale(1.48) }
+      67% { transform: scale(.9) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_av_timer_case mi_av_timer_auto" fill="#FF602D">
+    <g class="mi_av_timer_replay">
+      <g class="mi_av_timer_right mi_av_timer_auto">
+        <g class="mi_av_timer_replay"><circle cx="17.85" cy="12" r="1.14"/></g>
+      </g>
+      <g class="mi_av_timer_bottom mi_av_timer_auto">
+        <g class="mi_av_timer_replay"><circle cx="12" cy="17.85" r="1.14"/></g>
+      </g>
+      <g class="mi_av_timer_left mi_av_timer_auto">
+        <g class="mi_av_timer_replay"><circle cx="6.15" cy="12" r="1.14"/></g>
+      </g>
+      <g class="mi_av_timer_hand mi_av_timer_auto">
+        <g class="mi_av_timer_replay">
+          <path d="M12 12 5.85 5.85" stroke="#CA3E00" stroke-width="2.12" stroke-linecap="round"/>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="1.7" fill="#CA3E00"/>
+      <path d="M12 5.35V2.9A9.1 9.1 0 1 1 5.57 5.57" fill="none" stroke="#FF602D" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
