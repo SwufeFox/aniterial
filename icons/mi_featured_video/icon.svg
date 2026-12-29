@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_featured_video" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_featured_video_tile { transform-origin: 12px 12px; --mi_featured_video_motion: mi_featured_video_bounce }
+    .mi_featured_video_base { transform-origin: 12px 12px; --mi_featured_video_motion: mi_featured_video_follow }
+    .mi_featured_video_thumb { transform-origin: 7.9px 9px; --mi_featured_video_motion: mi_featured_video_dock }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_featured_video_start, svg.mi_featured_video:hover .mi_featured_video_replay {
+        animation: var(--mi_featured_video_motion) .8s cubic-bezier(.34,0,.32,1);
+      }
+      svg.mi_featured_video:hover .mi_featured_video_start { transform: none !important }
+    }
+    @keyframes mi_featured_video_dock {
+      0%   { transform: translate(4.1px,2.3px) scale(1.88,1.62) }
+      14%  { transform: translate(4.35px,2.55px) scale(2.03,1.78); animation-timing-function: cubic-bezier(.49,0,.62,1) }
+      44%  { transform: translate(-.8px,-.49px) scale(.84,.89) }
+      60%  { transform: translate(.46px,.23px) scale(1.12,1.04) }
+      74%  { transform: translate(-.18px,-.13px) scale(.96,.98) }
+      87%  { transform: translate(.055px,.03px) scale(1.015,1.01) }
+      100% { transform: none }
+    }
+    @keyframes mi_featured_video_bounce {
+      0%, 8%, 100% { transform: none }
+      23% { transform: translate(.19px,.33px) scale(1.03,.965) }
+      37% { transform: translate(.28px,.42px) scale(.99,1.015) }
+      49% { transform: translate(-.63px,-.82px) scale(.94,1.064) }
+      64% { transform: translate(.26px,.48px) scale(1.043,.95) }
+      80% { transform: translate(-.12px,-.18px) scale(.986,1.018) }
+      92% { transform: translateY(.05px) scale(1.006,.995) }
+    }
+    @keyframes mi_featured_video_follow {
+      0%, 18%, 100% { transform: none }
+      32% { transform: translateY(-.56px) }
+      49% { transform: translateY(.73px) }
+      58% { transform: translateY(-.76px) }
+      72% { transform: translateY(.37px) }
+      86% { transform: translateY(-.14px) }
+    }
+  </style>
+  <g class="mi_featured_video_tile mi_featured_video_start">
+    <g class="mi_featured_video_tile mi_featured_video_replay">
+      <g class="mi_featured_video_base mi_featured_video_start">
+        <g class="mi_featured_video_base mi_featured_video_replay">
+          <rect x="1.5" y="5" width="21" height="15.5" rx="2.85" fill="#086FF0"/>
+        </g>
+      </g>
+      <rect x="1.5" y="3.5" width="21" height="15.55" rx="2.75" fill="#339CFF"/>
+      <g class="mi_featured_video_thumb mi_featured_video_start">
+        <g class="mi_featured_video_thumb mi_featured_video_replay">
+          <rect x="3.6" y="5.6" width="8.6" height="6.8" rx="1.15" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

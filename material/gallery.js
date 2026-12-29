@@ -1139,5 +1139,6 @@ const gallery = {
   "mi_personal_video": [4, "personal_video"],
   "mi_slideshow": [4, "slideshow"],
   "mi_slow_motion_video": [4, "slow_motion_video"],
-  "mi_subscriptions": [4, "subscriptions"]
+  "mi_subscriptions": [4, "subscriptions"],
+  "mi_featured_video": [4, "featured_video"]
 }
