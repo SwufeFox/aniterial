@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_battery_5_bar">
+  <style>
+    @keyframes mi_battery_5_bar_spring {
+      0%, 100% { transform: scale(1) }
+      14% { transform: scale(1.12,.89) }
+      39% { transform: scale(.94,1.05) }
+      58% { transform: scale(1.045,.965) }
+      76% { transform: scale(.985,1.012) }
+    }
+    @keyframes mi_battery_5_bar_charge {
+      0% { transform: translateY(6px) skewY(0deg) }
+      13% { transform: translateY(7.4px) skewY(5deg) }
+      41% { transform: translateY(-1.7px) skewY(-20deg) }
+      63% { transform: translateY(.6px) skewY(12deg) }
+      82% { transform: translateY(-.16px) skewY(-3deg) }
+      100% { transform: translateY(0) skewY(0deg) }
+    }
+    @keyframes mi_battery_5_bar_cap {
+      0%, 15%, 100% { transform: scale(1) }
+      32% { transform: scale(1.15,.62) }
+      54% { transform: scale(.87,1.48) }
+      71% { transform: scale(1.08,.83) }
+      86% { transform: scale(.98,1.055) }
+    }
+    svg.mi_battery_5_bar .shell { transform-origin: 12px 22px }
+    svg.mi_battery_5_bar .level { transform-origin: 12px 10px }
+    svg.mi_battery_5_bar .cap { transform-origin: 12px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_battery_5_bar .shell.play, svg.mi_battery_5_bar:hover .shell.replay {
+        animation: mi_battery_5_bar_spring .8s ease-in-out;
+      }
+      svg.mi_battery_5_bar .level.play, svg.mi_battery_5_bar:hover .level.replay {
+        animation: mi_battery_5_bar_charge .8s cubic-bezier(.38,0,.22,1);
+      }
+      svg.mi_battery_5_bar .cap.play, svg.mi_battery_5_bar:hover .cap.replay {
+        animation: mi_battery_5_bar_cap .8s ease-in-out;
+      }
+      svg.mi_battery_5_bar:hover .play { animation-duration: 0s }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_5_bar_well">
+      <rect x="7.8" y="5.4" width="8.4" height="15.2" rx="1.5"/>
+    </clipPath>
+  </defs>
+  <g class="shell play" fill="#FF950F">
+    <g class="shell replay">
+      <g class="cap play">
+        <g class="cap replay">
+          <path d="M10 4.8V3.1Q10 2 11.1 2h1.8Q14 2 14 3.1v1.7Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_battery_5_bar_well)">
+        <g class="level play">
+          <g class="level replay">
+            <rect x="7" y="10" width="10" height="22"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#FFC544" fill-rule="evenodd" d="M9.2 4h5.6a2.7 2.7 0 0 1 2.7 2.7v12.6a2.7 2.7 0 0 1-2.7 2.7H9.2a2.7 2.7 0 0 1-2.7-2.7V6.7A2.7 2.7 0 0 1 9.2 4Zm.55 2h4.5a1.25 1.25 0 0 1 1.25 1.25v11.5A1.25 1.25 0 0 1 14.25 20h-4.5a1.25 1.25 0 0 1-1.25-1.25V7.25A1.25 1.25 0 0 1 9.75 6Z"/>
+    </g>
+  </g>
+</svg>
