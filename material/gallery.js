@@ -979,5 +979,6 @@ const gallery = {
   "mi_label_outline": [2, "label_outline"],
   "mi_new_label": [2, "new_label"],
   "mi_loyalty": [2, "loyalty"],
-  "mi_sticky_note_2": [2, "sticky_note_2"]
+  "mi_sticky_note_2": [2, "sticky_note_2"],
+  "mi_view_kanban": [2, "view_kanban"]
 }
