@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_contacts" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_contacts .upper { --motion:mi_contacts_rails; --lift:-.64px; --dip:.33px; --pivot:12px 2.5px }
+    svg.mi_contacts .lower { --motion:mi_contacts_rails; --lift:.64px; --dip:-.33px; --pivot:12px 21.5px }
+    svg.mi_contacts .card { --motion:mi_contacts_flip; --pivot:12px 12px }
+    svg.mi_contacts .head { --motion:mi_contacts_head; --pivot:12px 9.35px }
+    svg.mi_contacts .shoulders { --motion:mi_contacts_shoulders; --pivot:12px 17.25px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_contacts .part, svg.mi_contacts:hover .part > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_contacts_rails {
+      0%,82%,100% { transform:none }
+      11% { transform:translateY(var(--dip)) scaleX(.93) }
+      29% { transform:translateY(var(--lift)) scaleX(1.11) }
+      50% { transform:translateY(var(--dip)) scaleX(.96) }
+      65% { transform:translateY(calc(var(--lift) * .3)) scaleX(1.025) }
+    }
+    @keyframes mi_contacts_flip {
+      0% { transform:perspective(96px) rotateX(-180deg) scale(1) }
+      10% { transform:perspective(96px) rotateX(-191deg) scale(1.03,.93); animation-timing-function:cubic-bezier(.5,0,.7,.48) }
+      25% { transform:perspective(96px) rotateX(-90deg) scale(1.02); animation-timing-function:cubic-bezier(.17,.55,.4,1) }
+      44% { transform:perspective(96px) rotateX(11deg) scale(.97,1.08) }
+      57% { transform:perspective(96px) rotateX(-5deg) scale(1.02,.96) }
+      71% { transform:perspective(96px) rotateX(2deg) scale(.995,1.015) }
+      85%,100% { transform:none }
+    }
+    @keyframes mi_contacts_shoulders {
+      0%,88%,100% { transform:none }
+      10% { transform:translateY(-.4px) scale(1.05,.91) }
+      23% { transform:translateY(-4.6px) scale(.9,.05); opacity:0 }
+      37% { transform:translateY(.25px) scale(.4,.05); opacity:0 }
+      44% { opacity:1 }
+      56% { transform:translateY(-.12px) scale(.94,1.13) }
+      69% { transform:scale(1.07,.88) }
+      79% { transform:scale(.98,1.04) }
+    }
+    @keyframes mi_contacts_head {
+      0%,100% { transform:none }
+      10% { transform:translateY(.24px) scale(1.05,.91) }
+      23% { transform:translateY(2.3px) scale(.92,.07); opacity:0 }
+      39% { transform:translateY(4.8px) scale(.3,.15); opacity:0 }
+      47% { opacity:1 }
+      57% { transform:translateY(-.88px) scale(.96,1.12) }
+      69% { transform:translateY(.67px) scale(1.1,.86) }
+      81% { transform:translateY(-.32px) scale(.97,1.05) }
+      91% { transform:translateY(.1px) scale(1.02,.98) }
+    }
+  </style>
+  <g fill="#5B22D3">
+    <g class="part upper"><g><rect x="4.25" y="1.5" width="15.5" height="2" rx="1"/></g></g>
+    <g class="part lower"><g><rect x="4.25" y="20.5" width="15.5" height="2" rx="1"/></g></g>
+  </g>
+  <g class="part card"><g><rect x="1.75" y="5" width="20.5" height="14" rx="2.65" fill="#977AFF"/></g></g>
+  <g fill="#FFF">
+    <g class="part shoulders"><g><path d="M12 12.65c3.16 0 5.35 1.51 5.35 3.16 0 .96-.67 1.44-1.77 1.44H8.42c-1.1 0-1.77-.48-1.77-1.44 0-1.65 2.19-3.16 5.35-3.16Z"/></g></g>
+    <g class="part head"><g><circle cx="12" cy="9.35" r="2.6"/></g></g>
+  </g>
+</svg>
