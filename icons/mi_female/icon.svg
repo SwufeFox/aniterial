@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_female" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_female .sway { --mi_female_motion: mi_female_sway }
+    .mi_female .stem { --mi_female_motion: mi_female_stem }
+    .mi_female .arms { --mi_female_motion: mi_female_arms }
+    .mi_female .sway, .mi_female .stem { transform-origin: 12px 14px }
+    .mi_female .arms { transform-origin: 12px 18.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_female .intro, svg.mi_female:hover .replay {
+        animation: var(--mi_female_motion) .8s cubic-bezier(.36,0,.25,1)
+      }
+      svg.mi_female:hover .intro { animation-duration: 0s }
+    }
+    @keyframes mi_female_sway {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.65px) rotate(-16deg) scale(1.11,.88) }
+      38% { transform: translateY(-.2px) rotate(13deg) scale(.95,1.035) }
+      57% { transform: rotate(-7deg) scale(1.04,.96) }
+      74% { transform: rotate(3deg) scale(.985,1.018) }
+      88% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_female_stem {
+      0%, 100% { transform: none }
+      20% { transform: rotate(22deg) scale(1.06,.36) }
+      42% { transform: rotate(-26deg) scale(.96,1.095) }
+      61% { transform: rotate(16deg) scale(1.04,.91) }
+      78% { transform: rotate(-7deg) scale(1,1.04) }
+      91% { transform: rotate(2deg) scale(1,.99) }
+    }
+    @keyframes mi_female_arms {
+      0%, 100% { transform: none }
+      24% { transform: scaleX(.3) }
+      49% { transform: scaleX(1.19) }
+      67% { transform: scaleX(.91) }
+      83% { transform: scaleX(1.045) }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="sway intro" stroke-width="2.5" stroke-linecap="round">
+    <g class="sway replay">
+      <g class="stem intro" stroke="#651CE6">
+        <g class="stem replay">
+          <path d="M12 14.25V21.25"/>
+          <g class="arms intro">
+            <g class="arms replay">
+              <path d="M9.25 18.6h5.5"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <circle cx="12" cy="8.25" r="5.5" stroke="#977AFF"/>
+    </g>
+  </g>
+</svg>
