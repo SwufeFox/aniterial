@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_contact_page" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_contact_page .paper { transform-origin: 12px 12px; --motion: mi_contact_page_paper }
+    .mi_contact_page .fold { transform-origin: 14.75px 2px; --motion: mi_contact_page_fold }
+    .mi_contact_page .head { transform-origin: 12px 10.65px; --motion: mi_contact_page_head }
+    .mi_contact_page .shoulders { transform-origin: 12px 19.25px; --motion: mi_contact_page_shoulders }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_contact_page .enter, svg.mi_contact_page:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.33,0,.25,1);
+      }
+    }
+    @keyframes mi_contact_page_paper {
+      0% { transform: translateY(3px) rotate(-7deg) scale(.84,.54) }
+      27% { transform: scale(.97,1.04) }
+      44% { transform: translateY(.45px) scale(1.05,.94) }
+      63% { transform: scale(.99,1.018) }
+      81% { transform: scale(1.006,.992) }
+      100% { transform: none }
+    }
+    @keyframes mi_contact_page_fold {
+      0%,14% { transform: rotate(45deg) scaleY(-.9) rotate(-45deg) }
+      43% { transform: rotate(45deg) scaleY(1.11) rotate(-45deg) }
+      56% { transform: rotate(45deg) scaleY(.94) rotate(-45deg) }
+      71%,100% { transform: rotate(45deg) scaleY(1) rotate(-45deg) }
+    }
+    @keyframes mi_contact_page_head {
+      0%,21% { transform: translateY(5.25px) scale(0) }
+      49% { transform: translateY(-.65px) scale(.96,1.1) }
+      65% { transform: translateY(.35px) scale(1.07,.91) }
+      82% { transform: translateY(-.16px) scale(.98,1.03) }
+      100% { transform: none }
+    }
+    @keyframes mi_contact_page_shoulders {
+      0%,32% { transform: scale(.55,0) }
+      57% { transform: scale(.98,1.1) }
+      71% { transform: scale(1.06,.91) }
+      87% { transform: scale(.99,1.025) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="paper enter">
+    <g class="paper replay">
+      <path fill="#977AFF" d="M6.2 2H14.35Q14.75 2 15.05 2.3L19.95 7.2Q20.25 7.5 20.25 7.9V19.55A2.45 2.45 0 0 1 17.8 22H6.2A2.45 2.45 0 0 1 3.75 19.55V4.45A2.45 2.45 0 0 1 6.2 2Z"/>
+      <g class="fold enter">
+        <g class="fold replay">
+          <path fill="#6209DC" d="M14.35 2Q14.75 2 15.05 2.3L19.95 7.2Q20.25 7.5 20.25 7.9H16.2A1.85 1.85 0 0 1 14.35 6.05Z"/>
+        </g>
+      </g>
+      <g class="head enter" fill="#FFF">
+        <g class="head replay">
+          <circle cx="12" cy="10.65" r="2.65"/>
+        </g>
+      </g>
+      <g class="shoulders enter" fill="#FFF">
+        <g class="shoulders replay">
+          <path d="M12 14.45C9.08 14.45 6.8 15.72 6.8 17.66Q6.8 19.25 8.64 19.25H15.36Q17.2 19.25 17.2 17.66C17.2 15.72 14.92 14.45 12 14.45Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

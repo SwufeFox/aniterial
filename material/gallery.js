@@ -427,5 +427,6 @@ const gallery = {
   "mi_dialpad": [3, "dialpad"],
   "mi_contacts": [3, "contacts"],
   "mi_contact_emergency": [3, "contact_emergency"],
-  "mi_contact_mail": [3, "contact_mail", "quick_contacts_mail"]
+  "mi_contact_mail": [3, "contact_mail", "quick_contacts_mail"],
+  "mi_contact_page": [3, "contact_page"]
 }
