@@ -440,5 +440,6 @@ const gallery = {
   "mi_badge": [3, "badge"],
   "mi_person_outline": [3, "person_outline"],
   "mi_person_2": [3, "person_2"],
-  "mi_person_3": [3, "person_3"]
+  "mi_person_3": [3, "person_3"],
+  "mi_person_4": [3, "person_4"]
 }
