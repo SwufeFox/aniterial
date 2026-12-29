@@ -1408,5 +1408,6 @@ const gallery = {
   "mi_edit_road": [7, "edit_road"],
   "mi_remove_road": [7, "remove_road"],
   "mi_directions": [7, "directions"],
-  "mi_directions_off": [7, "directions_off"]
+  "mi_directions_off": [7, "directions_off"],
+  "mi_assistant_direction": [7, "assistant_direction"]
 }
