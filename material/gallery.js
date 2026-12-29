@@ -1661,5 +1661,6 @@ const gallery = {
   "mi_home_repair_service": [7, "home_repair_service"],
   "mi_plumbing": [7, "plumbing"],
   "mi_precision_manufacturing": [7, "precision_manufacturing"],
-  "mi_flatware": [7, "flatware"]
+  "mi_flatware": [7, "flatware"],
+  "mi_cleaning_services": [7, "cleaning_services"]
 }
