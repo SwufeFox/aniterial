@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_keyboard_double_arrow_down" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_keyboard_double_arrow_down_lead {
+      0%, 100% { transform: none }
+      11% { transform: translateY(-.55px) scale(1.04,.94) }
+      29% { transform: translateY(2.45px) scale(.94,1.11) }
+      37% { transform: translateY(3px) scale(1.12,.82) }
+      48% { transform: translateY(1.95px) scale(1.04,.96) }
+      65% { transform: translateY(-.47px) scale(.97,1.05) }
+      81% { transform: translateY(.19px) scale(1.02,.98) }
+    }
+    @keyframes mi_keyboard_double_arrow_down_follow {
+      0%, 12%, 100% { transform: none }
+      23% { transform: translateY(-.62px) scale(1.03,.95) }
+      40% { transform: translateY(2.15px) scale(.94,1.1) }
+      47% { transform: translateY(2.65px) scale(1.09,.86) }
+      59% { transform: translateY(.74px) scale(1.01,.99) }
+      72% { transform: translateY(-.57px) scale(.97,1.05) }
+      87% { transform: translateY(.21px) scale(1.02,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_keyboard_double_arrow_down > .lower {
+        --drop: mi_keyboard_double_arrow_down_lead;
+        transform-origin: 12px 20px;
+      }
+      svg.mi_keyboard_double_arrow_down > .upper {
+        --drop: mi_keyboard_double_arrow_down_follow;
+        transform-origin: 12px 12.75px;
+      }
+      svg.mi_keyboard_double_arrow_down > g,
+      svg.mi_keyboard_double_arrow_down:hover > g > g {
+        animation: var(--drop) .8s ease-in-out;
+      }
+      svg.mi_keyboard_double_arrow_down > g > g { transform-origin: inherit }
+      svg.mi_keyboard_double_arrow_down:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="upper" stroke="#339CFF">
+    <g><path d="M6.25 5.625 12 11.125 17.75 5.625"/></g>
+  </g>
+  <g class="lower" stroke="#1166EA">
+    <g><path d="M6.25 12.875 12 18.375 17.75 12.875"/></g>
+  </g>
+</svg>
