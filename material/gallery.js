@@ -945,5 +945,6 @@ const gallery = {
   "mi_snippet_folder": [2, "snippet_folder"],
   "mi_download_done": [2, "download_done"],
   "mi_file_download_done": [2, "file_download_done"],
-  "mi_downloading": [2, "downloading"]
+  "mi_downloading": [2, "downloading"],
+  "mi_file_download_off": [2, "file_download_off"]
 }
