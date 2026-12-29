@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 24 24" class="mi_network_check">
+  <style>
+    svg.mi_network_check .sweep { --mi_network_check_motion:mi_network_check_sweep }
+    svg.mi_network_check .near { --mi_network_check_motion:mi_network_check_near }
+    svg.mi_network_check .far { --mi_network_check_motion:mi_network_check_far }
+    svg.mi_network_check .hub { --mi_network_check_motion:mi_network_check_hub }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_network_check .start, svg.mi_network_check:hover .replay {
+        transform-origin:12px 18.4px;
+        animation:var(--mi_network_check_motion) .8s cubic-bezier(.35,0,.28,1);
+      }
+      svg.mi_network_check:hover .start { animation-duration:0s }
+    }
+    @keyframes mi_network_check_sweep {
+      0% { transform:rotate(-57deg) scale(.9) }
+      11% { transform:rotate(-64deg) scale(.86) }
+      48% { transform:rotate(12deg) scale(1.035) }
+      67% { transform:rotate(-5deg) scale(.985) }
+      83% { transform:rotate(1.8deg) scale(1.01) }
+      100% { transform:rotate(0) scale(1) }
+    }
+    @keyframes mi_network_check_near {
+      0%,12% { transform:scale(.83,.74); opacity:.45 }
+      39% { transform:scale(1.075,1.08); opacity:1 }
+      57% { transform:scale(.97,.95) }
+      75% { transform:scale(1.02,1.025) }
+      92%,100% { transform:scale(1) }
+    }
+    @keyframes mi_network_check_far {
+      0%,24% { transform:scale(.9,.88); opacity:.3 }
+      52% { transform:scale(1.055,1.07); opacity:1 }
+      70% { transform:scale(.97,.965) }
+      87% { transform:scale(1.012,1.018) }
+      100% { transform:scale(1) }
+    }
+    @keyframes mi_network_check_hub {
+      0%,100% { transform:scale(1) }
+      12% { transform:scale(1.16,.82) }
+      34% { transform:scale(.94,1.09) }
+      53% { transform:scale(1.1,.93) }
+      72% { transform:scale(.97,1.04) }
+    }
+  </style>
+  <defs>
+    <path id="mi_network_check_hand" d="M10.66 17.93 15.7 5.14C15.96 4.48 16.92 4.8 16.76 5.47L13.38 18.85Z"/>
+    <mask id="mi_network_check_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="sweep replay">
+        <g class="start">
+          <use xlink:href="#mi_network_check_hand" fill="black" stroke="black" stroke-width="2.1" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke="#22CA91" stroke-linecap="round" mask="url(#mi_network_check_gap)">
+    <g class="far replay">
+      <g class="start">
+        <path d="M3.1 9.75C7.72 4.16 16.28 4.16 20.9 9.75" stroke-width="3.2"/>
+      </g>
+    </g>
+    <g class="near replay">
+      <g class="start">
+        <path d="M6.2 13.62C9.24 10.15 14.76 10.15 17.8 13.62" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#00976D">
+    <g class="sweep replay">
+      <g class="start">
+        <use xlink:href="#mi_network_check_hand"/>
+      </g>
+    </g>
+    <g class="hub replay">
+      <g class="start">
+        <circle cx="12" cy="18.4" r="2.05"/>
+      </g>
+    </g>
+  </g>
+</svg>
