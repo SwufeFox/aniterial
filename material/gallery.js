@@ -1350,5 +1350,6 @@ const gallery = {
   "mi_face_retouching_off": [4, "face_retouching_off"],
   "mi_color_lens": [4, "color_lens"],
   "mi_colorize": [4, "colorize"],
-  "mi_invert_colors": [4, "invert_colors", "invert_colors_on"]
+  "mi_invert_colors": [4, "invert_colors", "invert_colors_on"],
+  "mi_invert_colors_off": [4, "invert_colors_off"]
 }
