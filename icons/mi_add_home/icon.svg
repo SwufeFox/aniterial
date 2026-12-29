@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_home" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_add_home_house { --mi_add_home_motion:mi_add_home_rise; transform-origin:10.5px 20.25px }
+    .mi_add_home_badge { --mi_add_home_motion:mi_add_home_pop; transform-origin:17px 17px }
+    .mi_add_home_bar { --mi_add_home_motion:mi_add_home_reach; transform-origin:17px 17px }
+    .mi_add_home_stem { --mi_add_home_motion:mi_add_home_extend; transform-origin:17px 17px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_add_home_part > g { transform-origin:inherit }
+      .mi_add_home_part > g, svg.mi_add_home:hover .mi_add_home_part {
+        animation:var(--mi_add_home_motion) .8s cubic-bezier(.34,0,.27,1)
+      }
+      svg.mi_add_home:hover .mi_add_home_part > g { transform:none !important }
+    }
+    @keyframes mi_add_home_rise {
+      0% { transform:translateY(1.1px) scale(.88,.6) }
+      10% { transform:translateY(1.4px) scale(1.07,.51) }
+      32% { transform:translateY(-.27px) scale(.97,1.04) }
+      47% { transform:scale(1.035,.96) }
+      60% { transform:scale(.99,1.014) }
+      74%,100% { transform:none }
+    }
+    @keyframes mi_add_home_pop {
+      0%,27% { transform:translate(.5px,1.7px) scale(0) }
+      57% { transform:translate(.1px,.14px) scale(1.13) }
+      72% { transform:translateY(.28px) scale(.96,.89) }
+      86% { transform:translateY(-.09px) scale(1.025,1.05) }
+      100% { transform:none }
+    }
+    @keyframes mi_add_home_reach {
+      0%,38% { transform:scale(0) }
+      57% { transform:scale(1.14,.91) }
+      71% { transform:scale(.93,1.07) }
+      86%,100% { transform:none }
+    }
+    @keyframes mi_add_home_extend {
+      0%,49% { transform:scale(0) }
+      69% { transform:scale(.9,1.18) }
+      82% { transform:scale(1.08,.91) }
+      100% { transform:none }
+    }
+  </style>
+  <g class="mi_add_home_part mi_add_home_house">
+    <g>
+      <path fill="#339CFF" d="M2 9.56C2 8.05 2.42 7.18 3.61 6.27L8.25 2.7C9.78 1.52 11.22 1.52 12.75 2.7L17.39 6.27C18.58 7.18 19 8.05 19 9.56V10.17A7.12 7.12 0 0 0 10.66 20.25H6.2C3.42 20.25 2 18.83 2 16.05Z"/>
+    </g>
+  </g>
+  <g class="mi_add_home_part mi_add_home_badge">
+    <g fill="#fff">
+      <circle cx="17" cy="17" r="5.35" fill="#0875EB"/>
+      <g class="mi_add_home_part mi_add_home_bar">
+        <g><rect x="13.7" y="16.1" width="6.6" height="1.8" rx=".9"/></g>
+      </g>
+      <g class="mi_add_home_part mi_add_home_stem">
+        <g><rect x="16.1" y="13.7" width="1.8" height="6.6" rx=".9"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
