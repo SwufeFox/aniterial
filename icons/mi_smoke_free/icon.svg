@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_smoke_free" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_smoke_free .mi_smoke_free_play,
+      svg.mi_smoke_free:hover .mi_smoke_free_play > g {
+        animation: var(--mi_smoke_free_move) .8s ease-in-out;
+        transform-origin: var(--mi_smoke_free_pivot);
+      }
+      .mi_smoke_free_cut {
+        --mi_smoke_free_move: mi_smoke_free_strike;
+        --mi_smoke_free_pivot: 11.15px 12.9px;
+      }
+      @keyframes mi_smoke_free_strike {
+        0%, 8% { stroke-dashoffset: 25.5; transform: scale(.96) }
+        60% { stroke-dashoffset: 0; transform: scale(1.043) }
+        77% { stroke-dashoffset: 0; transform: scale(.976) }
+        90% { stroke-dashoffset: 0; transform: scale(1.009) }
+        100% { stroke-dashoffset: 0; transform: scale(1) }
+      }
+      @keyframes mi_smoke_free_recoil {
+        0%, 29%, 100% { transform: none }
+        42% { transform: translateY(.57px) scale(1.05,.71) }
+        57% { transform: translateY(-.22px) scale(.967,1.12) }
+        74% { transform: translateY(.11px) scale(1.013,.95) }
+      }
+      @keyframes mi_smoke_free_tip {
+        0%, 38%, 100% { transform: none }
+        49% { transform: translateY(.48px) scale(1.06,.76) }
+        65% { transform: translateY(-.24px) scale(.94,1.08) }
+        82% { transform: translateY(.12px) scale(1,.95) }
+      }
+      @keyframes mi_smoke_free_curl {
+        0%, 100% { transform: none }
+        23% { transform: skewX(-5deg) scaleY(.84) }
+        54% { transform: skewX(7deg) scaleY(1.05) }
+        79% { transform: skewX(-2deg) scaleY(.97) }
+      }
+      @keyframes mi_smoke_free_wisp {
+        0%, 8%, 100% { transform: none }
+        34% { transform: skewX(-5deg) scaleY(.8) }
+        65% { transform: skewX(6deg) scaleY(1.07) }
+        86% { transform: skewX(-2deg) scaleY(.98) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_smoke_free_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_smoke_free_play mi_smoke_free_cut" stroke="black" stroke-width="4.55" stroke-linecap="round" stroke-dasharray="25 30">
+        <g><path d="M2.75 4.5 19.55 21.3"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g fill="none" stroke="#FFC544" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi_smoke_free_play" style="--mi_smoke_free_move:mi_smoke_free_curl;--mi_smoke_free_pivot:18.72px 10.4px">
+      <g><path d="M18.72 10.4V10C18.72 8.56 17.59 7.58 16.15 7.58H14.65C13.04 7.58 11.83 6.5 11.83 5.06C11.83 3.79 12.77 2.78 14.22 2.55"/></g>
+    </g>
+    <g class="mi_smoke_free_play" style="--mi_smoke_free_move:mi_smoke_free_wisp;--mi_smoke_free_pivot:21.57px 10.4px">
+      <g><path d="M21.57 10.4V9.07C21.57 6.97 20.13 5.52 18.03 5.21C19.15 4.83 19.92 4 20.26 2.93"/></g>
+    </g>
+  </g>
+  <g mask="url(#mi_smoke_free_gap)">
+    <g class="mi_smoke_free_play" style="--mi_smoke_free_move:mi_smoke_free_recoil;--mi_smoke_free_pivot:9.2px 14.1px">
+      <g><rect x="1.5" y="12.3" width="15.35" height="3.6" rx="1.8"/></g>
+    </g>
+  </g>
+  <g class="mi_smoke_free_play" fill="#F48B20" style="--mi_smoke_free_move:mi_smoke_free_tip;--mi_smoke_free_pivot:20.15px 14.1px">
+    <g>
+      <rect x="17.8" y="12.3" width="1.84" height="3.6" rx=".58"/>
+      <rect x="20.65" y="12.3" width="1.84" height="3.6" rx=".58"/>
+    </g>
+  </g>
+  <g class="mi_smoke_free_play mi_smoke_free_cut" stroke="#FFC544" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="25 30">
+    <g><path d="M2.75 4.5 19.55 21.3"/></g>
+  </g>
+</svg>
