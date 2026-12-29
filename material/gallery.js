@@ -1361,5 +1361,6 @@ const gallery = {
   "mi_control_point": [4, "control_point"],
   "mi_control_point_duplicate": [4, "control_point_duplicate"],
   "mi_stay_current_landscape": [4, "stay_current_landscape"],
-  "mi_stay_current_portrait": [4, "stay_current_portrait"]
+  "mi_stay_current_portrait": [4, "stay_current_portrait"],
+  "mi_stay_primary_landscape": [4, "stay_primary_landscape"]
 }
