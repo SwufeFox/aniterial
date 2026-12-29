@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_playlist_add" width="128" height="128" viewBox="0 0 24 24" fill="#48B5FF">
+  <style>
+    @keyframes mi_playlist_add_first {
+      0% { transform: translateY(1.8px) scale(.57, .82) }
+      26% { transform: translateY(-.45px) scale(1.06, 1.08) }
+      42% { transform: translateY(.15px) scale(.97, .96) }
+      58%, 100% { transform: none }
+    }
+    @keyframes mi_playlist_add_second {
+      0%, 11% { transform: translateY(1.8px) scale(.57, .82) }
+      37% { transform: translateY(-.45px) scale(1.05, 1.08) }
+      53% { transform: translateY(.15px) scale(.97, .96) }
+      69%, 100% { transform: none }
+    }
+    @keyframes mi_playlist_add_insert {
+      0%, 31% { opacity: 0; transform: translateX(1.35px) scale(.28, .64) }
+      44% { opacity: 1 }
+      60% { transform: scale(1.08, .88) }
+      74% { transform: scale(.95, 1.11) }
+      87% { transform: scale(1.02, .97) }
+      100% { transform: none }
+    }
+    @keyframes mi_playlist_add_press {
+      0% { transform: rotate(-12deg) scale(.84) }
+      28% { transform: translateY(.55px) rotate(-6deg) scale(.74, .58) }
+      47% { transform: translateY(-.32px) rotate(6deg) scale(1.09, 1.17) }
+      63% { transform: translateY(.14px) rotate(-3deg) scale(.96, .89) }
+      80% { transform: rotate(1deg) scale(1.02, 1.05) }
+      100% { transform: none }
+    }
+    .mi_playlist_add_top { --mi_playlist_add_motion: mi_playlist_add_first; transform-origin: 1.7px 6.1px }
+    .mi_playlist_add_mid { --mi_playlist_add_motion: mi_playlist_add_second; transform-origin: 1.7px 10.55px }
+    .mi_playlist_add_new { --mi_playlist_add_motion: mi_playlist_add_insert; transform-origin: 10.5px 15px }
+    .mi_playlist_add_plus { --mi_playlist_add_motion: mi_playlist_add_press; transform-origin: 17.6px 15.1px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_playlist_add > g, svg.mi_playlist_add:hover > g > g {
+        animation: var(--mi_playlist_add_motion) .8s cubic-bezier(.34, 0, .24, 1);
+      }
+      svg.mi_playlist_add:hover > g { animation-duration: 0s }
+      svg.mi_playlist_add > g > g { transform-origin: inherit }
+    }
+  </style>
+  <g class="mi_playlist_add_top">
+    <g><rect x="1.7" y="4.975" width="13.2" height="2.25" rx="1.125"/></g>
+  </g>
+  <g class="mi_playlist_add_mid">
+    <g><rect x="1.7" y="9.425" width="13.2" height="2.25" rx="1.125"/></g>
+  </g>
+  <g class="mi_playlist_add_new">
+    <g><rect x="1.7" y="13.875" width="8.8" height="2.25" rx="1.125"/></g>
+  </g>
+  <g class="mi_playlist_add_plus">
+    <g><path d="M13.75 15.1h7.7M17.6 11.25v7.7" fill="none" stroke="#0985F8" stroke-width="2.3" stroke-linecap="round"/></g>
+  </g>
+</svg>

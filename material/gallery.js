@@ -1162,5 +1162,6 @@ const gallery = {
   "mi_queue": [4, "queue"],
   "mi_add_to_queue": [4, "add_to_queue"],
   "mi_remove_from_queue": [4, "remove_from_queue"],
-  "mi_queue_play_next": [4, "queue_play_next"]
+  "mi_queue_play_next": [4, "queue_play_next"],
+  "mi_playlist_add": [4, "playlist_add"]
 }
