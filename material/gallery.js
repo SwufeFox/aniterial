@@ -1175,5 +1175,6 @@ const gallery = {
   "mi_picture_in_picture_alt": [4, "picture_in_picture_alt"],
   "mi_cancel_presentation": [4, "cancel_presentation"],
   "mi_pause_presentation": [4, "pause_presentation"],
-  "mi_video_label": [4, "video_label"]
+  "mi_video_label": [4, "video_label"],
+  "mi_video_settings": [4, "video_settings"]
 }
