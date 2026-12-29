@@ -548,5 +548,6 @@ const gallery = {
   "mi_device_hub": [5, "device_hub"],
   "mi_hub": [5, "hub"],
   "mi_webhook": [5, "webhook"],
-  "mi_add_link": [5, "add_link"]
+  "mi_add_link": [5, "add_link"],
+  "mi_insert_link": [5, "insert_link"]
 }

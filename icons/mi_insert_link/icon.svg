@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_insert_link" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#48B5FF" stroke-width="2.5" stroke-linecap="round">
+  <style>
+    @keyframes mi_insert_link_join {
+      0%   { transform: translate(-1.85px,-1.65px) rotate(9deg) scale(.7,.86) }
+      13%  { transform: translate(-2.1px,-1.9px) rotate(12deg) scale(.64,1.02) }
+      37%  { transform: translateX(.58px) scale(1.05,.92) }
+      45%  { transform: translateX(1.32px) scale(.9,1.11) }
+      62%  { transform: translateX(-.53px) scale(1.07,.95) }
+      78%  { transform: translateX(.24px) scale(.97,1.03) }
+      90%  { transform: translateX(-.06px) scale(1.01,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_insert_link_lock {
+      0%,32% { transform: scale(0) }
+      45%    { transform: scale(.33,1.26) }
+      58%    { transform: scale(1.22,.86) }
+      72%    { transform: scale(.89,1.14) }
+      86%    { transform: scale(1.045,.96) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_insert_link .loop, svg.mi_insert_link:hover .loop > path {
+        transform-origin: 6.4px 12px;
+        animation: mi_insert_link_join .8s ease-in-out;
+      }
+      svg.mi_insert_link .bar, svg.mi_insert_link:hover .bar > path {
+        transform-origin: 12px 12px;
+        animation: mi_insert_link_lock .8s ease-in-out;
+      }
+      svg.mi_insert_link:hover g.loop, svg.mi_insert_link:hover g.bar { animation-duration: 0s }
+    }
+  </style>
+  <g class="loop">
+    <path d="M9.9 8.15H6.85a3.85 3.85 0 0 0 0 7.7H9.9"/>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="loop">
+      <path d="M9.9 8.15H6.85a3.85 3.85 0 0 0 0 7.7H9.9"/>
+    </g>
+  </g>
+  <g class="bar" stroke="#179CF7" stroke-width="2.25">
+    <path d="M9.1 12h5.8"/>
+  </g>
+</svg>
