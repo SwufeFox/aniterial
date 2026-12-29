@@ -498,5 +498,6 @@ const gallery = {
   "mi_face_5": [3, "face_5"],
   "mi_face_6": [3, "face_6"],
   "mi_tag_faces": [3, "tag_faces"],
-  "mi_emoji_emotions": [3, "emoji_emotions"]
+  "mi_emoji_emotions": [3, "emoji_emotions"],
+  "mi_face_unlock": [3, "face_unlock"]
 }

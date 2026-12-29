@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_face_unlock" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Face unlock">
+  <style>
+    .mi_face_unlock .head { --motion:mi_face_unlock_nod; transform-origin:12px 12px }
+    .mi_face_unlock .hair { --motion:mi_face_unlock_sway; transform-origin:9.1px 3.35px }
+    .mi_face_unlock .eyes { --motion:mi_face_unlock_blink; transform-origin:12px 13.2px }
+    .mi_face_unlock .beam { --motion:mi_face_unlock_scan; --pace:linear; transform-origin:12px 12px; opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_face_unlock .start, svg.mi_face_unlock:hover .repeat { animation:var(--motion) .8s var(--pace,ease-in-out) }
+    }
+    @keyframes mi_face_unlock_scan {
+      0%,5% { opacity:0; transform:translateY(-6px) scaleX(.34) }
+      12% { opacity:.8; transform:translateY(-4.25px) scaleX(.78) }
+      26% { opacity:.9; transform:scaleX(1) }
+      42% { opacity:.8; transform:translateY(4.8px) scaleX(.78) }
+      49%,100% { opacity:0; transform:translateY(6.9px) scaleX(.26) }
+    }
+    @keyframes mi_face_unlock_nod {
+      0%,43%,100% { transform:none }
+      12% { transform:translateY(-.24px) scale(.98,1.025) }
+      59% { transform:translateY(1.05px) scale(1.048,.89) }
+      76% { transform:translateY(-.22px) scale(.97,1.025) }
+      89% { transform:translateY(.13px) scale(1.012,.984) }
+    }
+    @keyframes mi_face_unlock_blink {
+      0%,100% { transform:none }
+      14% { transform:translateY(-.35px) scaleY(1.09) }
+      44% { transform:translateY(.25px) }
+      54%,60% { transform:translateY(1.28px) scaleY(.16) }
+      73% { transform:translateY(-.48px) scaleY(1.14) }
+      86% { transform:translateY(.2px) scaleY(.96) }
+    }
+    @keyframes mi_face_unlock_sway {
+      0%,46%,100% { transform:none }
+      64% { transform:scaleY(1.14) }
+      81% { transform:scaleY(.93) }
+      92% { transform:scaleY(1.025) }
+    }
+  </style>
+  <g class="head start">
+    <g class="head repeat">
+      <circle cx="12" cy="12" r="9.4" stroke="#977AFF" stroke-width="2" fill="#FBF9FF"/>
+      <g class="hair start" fill="none" stroke="#977AFF" stroke-width="2" stroke-linecap="round">
+        <g class="hair repeat">
+          <path d="M9.1 3.35C8.8 6.92 6.42 9.96 2.98 11.15"/>
+          <path d="M9.1 3.35C11.35 7.62 16.03 9.62 20.55 8.7"/>
+        </g>
+      </g>
+      <g class="eyes start" fill="#302058">
+        <g class="eyes repeat">
+          <circle cx="8.8" cy="13.2" r="1.37"/>
+          <circle cx="15.2" cy="13.2" r="1.37"/>
+        </g>
+      </g>
+      <g stroke="#977AFF" stroke-width="1.12" stroke-linecap="round">
+        <g class="beam start"><path d="M4.65 12h14.7"/></g>
+        <g class="beam repeat"><path d="M4.65 12h14.7"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
