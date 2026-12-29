@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_brush">
+  <style>
+    .mi_brush_sweep { --mi_brush_action: mi_brush_sweep; transform-origin: 12px 12px }
+    .mi_brush_tuft { --mi_brush_action: mi_brush_flex; transform-origin: 9.6px 15px }
+    .mi_brush_cap { --mi_brush_action: mi_brush_bob; transform-origin: 19px 5px }
+    .mi_brush_paint { --mi_brush_action: mi_brush_paint; transform-origin: 2px 21.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_brush .mi_brush_load, svg.mi_brush:hover .mi_brush_replay {
+        animation: var(--mi_brush_action) .8s cubic-bezier(.4,0,.25,1)
+      }
+      svg.mi_brush:hover .mi_brush_load { animation-duration: 0s }
+    }
+    @keyframes mi_brush_sweep {
+      0%,100% { transform: none }
+      14% { transform: translate(-.2px,-.4px) rotate(4deg) scale(.97) }
+      30% { transform: translate(.3px,1.2px) rotate(1deg) scale(.97) }
+      48% { transform: translate(2.25px,.25px) rotate(-9deg) scale(.87) }
+      60% { transform: translate(3.4px,-1px) rotate(-14deg) scale(.81) }
+      77% { transform: translate(-.18px,-.35px) rotate(3deg) scale(.99) }
+      89% { transform: translate(.4px,.22px) rotate(-1deg) }
+    }
+    @keyframes mi_brush_flex {
+      0%,14%,100% { transform: none }
+      33% { transform: rotate(3deg) skewX(0deg) scale(1.08,.81) }
+      49% { transform: rotate(0deg) skewX(-13deg) scale(1.08,.93) }
+      64% { transform: rotate(-1deg) skewX(-4deg) scale(.91,1.13) }
+      80% { transform: rotate(-4deg) skewX(0deg) scale(1.03,.94) }
+      90% { transform: rotate(2deg) scale(.98,1.03) }
+    }
+    @keyframes mi_brush_bob {
+      0%,14%,100% { transform: none }
+      34% { transform: translate(-.28px,.28px) }
+      54% { transform: translate(.32px,-.32px) rotate(4deg) }
+      68% { transform: translate(-.2px,.2px) rotate(-3deg) }
+      82% { transform: translate(.14px,-.14px) }
+    }
+    @keyframes mi_brush_paint {
+      0%,28% { visibility: hidden; opacity: 0; transform: scale(.1,.5) }
+      36% { visibility: visible; opacity: 1; transform: scale(.4,1) }
+      58% { visibility: visible; opacity: 1; transform: scale(1,1) }
+      75%,100% { visibility: hidden; opacity: 0; transform: translate(4.5px,-.7px) scale(.35,.4) }
+    }
+  </style>
+  <g fill="#E1AB44" visibility="hidden" class="mi_brush_paint mi_brush_load">
+    <g class="mi_brush_paint mi_brush_replay">
+      <path d="M2 21.58Q2 21 2.84 20.98C4.82 20.9 6.72 20.62 8.51 19.7Q9.21 19.37 9.51 19.9Q9.78 20.53 8.94 20.93C6.9 21.95 4.4 22.33 2.7 22.23Q2 22.2 2 21.58Z"/>
+    </g>
+  </g>
+  <g class="mi_brush_sweep mi_brush_load">
+    <g class="mi_brush_sweep mi_brush_replay" fill="#FFC544">
+      <path d="M9.4 12.15 16.72 4.12Q17.08 3.72 17.47 4.11L19.89 6.53Q20.28 6.92 19.88 7.28L11.85 14.6Q11.3 15.1 10.77 14.57L9.43 13.23Q8.9 12.7 9.4 12.15Z"/>
+      <g class="mi_brush_cap mi_brush_load">
+        <g class="mi_brush_cap mi_brush_replay">
+          <path d="M17.96 3.01 18.32 2.65A2.15 2.15 0 0 1 21.36 5.69L21 6.05Q20.8 6.25 20.6 6.05L17.96 3.41Q17.76 3.21 17.96 3.01Z"/>
+        </g>
+      </g>
+      <g class="mi_brush_tuft mi_brush_load" fill="#E1AB44">
+        <g class="mi_brush_tuft mi_brush_replay">
+          <path d="M2.27 19.9C3.76 19.9 4.12 18.83 4.34 17.48C4.64 15.52 5.89 14.25 7.66 14.25C9.54 14.25 10.94 15.76 10.94 17.58C10.94 20.17 8.5 22.13 5.59 22.13C4.1 22.13 2.73 21.55 1.98 20.7C1.61 20.28 1.79 19.9 2.27 19.9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
