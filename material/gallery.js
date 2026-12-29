@@ -417,5 +417,6 @@ const gallery = {
   "mi_phone_missed": [3, "phone_missed"],
   "mi_phone_paused": [3, "phone_paused"],
   "mi_perm_phone_msg": [3, "perm_phone_msg"],
-  "mi_speaker_phone": [3, "speaker_phone"]
+  "mi_speaker_phone": [3, "speaker_phone"],
+  "mi_phone_bluetooth_speaker": [3, "phone_bluetooth_speaker"]
 }

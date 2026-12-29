@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_phone_bluetooth_speaker" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_phone_bluetooth_speaker_pickup {
+      0%, 100% { transform: none }
+      14% { transform: translate(-.15px,.32px) rotate(-6deg) scale(.97,.94) }
+      34% { transform: translate(.4px,-.32px) rotate(9deg) scale(.99,.97) }
+      51% { transform: translate(-.08px,.14px) rotate(-5deg) scale(.98,1.02) }
+      67% { transform: rotate(3deg) scale(1.02,.98) }
+      83% { transform: rotate(-1.2deg) }
+    }
+    @keyframes mi_phone_bluetooth_speaker_pair {
+      0%, 13%, 100% { transform: none }
+      31% { transform: translate(-1.15px,1.1px) scale(.75,.68) }
+      49% { transform: translate(.36px,-.05px) scale(1.17,1.1) }
+      63% { transform: translate(-.22px,.32px) scale(.91,.94) }
+      78% { transform: scale(1.06,1.035) }
+      90% { transform: scale(.98) }
+    }
+    @keyframes mi_phone_bluetooth_speaker_flash {
+      0%, 30% { fill-opacity: 0; transform: translate(-1px,1px) rotate(-35deg) scale(.1) }
+      49% { fill-opacity: 1; transform: rotate(4deg) scale(1.16) }
+      60% { fill-opacity: 1; transform: translate(.3px,-.3px) rotate(14deg) scale(.83) }
+      78%, 100% { fill-opacity: 0; transform: translate(1.35px,-1.35px) rotate(45deg) scale(.05) }
+    }
+    svg.mi_phone_bluetooth_speaker .receiver { transform-origin: 12px 12px; --motion: mi_phone_bluetooth_speaker_pickup }
+    svg.mi_phone_bluetooth_speaker .rune { transform-origin: 17.25px 7.5px; --motion: mi_phone_bluetooth_speaker_pair }
+    svg.mi_phone_bluetooth_speaker .spark { transform-origin: 11.25px 12.55px; --motion: mi_phone_bluetooth_speaker_flash }
+    svg.mi_phone_bluetooth_speaker > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_phone_bluetooth_speaker > g,
+      svg.mi_phone_bluetooth_speaker:hover > g > g {
+        animation: var(--motion) .8s cubic-bezier(.32,0,.32,1);
+      }
+      svg.mi_phone_bluetooth_speaker:hover > g { animation-duration: 0s }
+    }
+  </style>
+  <rect x="2" y="2" width="20" height="20" fill="none" pointer-events="all"/>
+  <g class="receiver" fill="#339CFF">
+    <g>
+      <path d="M2 5.16C2 3.47 3.19 2.3 4.88 2.3H5.6C7.14 2.3 8.14 3.28 8.29 4.76L8.57 7.21C8.7 8.34 8.31 9.22 7.41 9.86L6.36 10.6C6.2 10.71 6.16 10.86 6.25 11.04C7.64 13.97 10.03 16.36 12.96 17.75C13.14 17.84 13.29 17.8 13.4 17.64L14.14 16.59C14.78 15.69 15.66 15.3 16.79 15.43L19.24 15.71C20.72 15.86 21.7 16.86 21.7 18.4V19.12C21.7 20.81 20.53 22 18.84 22C9.52 22 2 14.48 2 5.16Z"/>
+    </g>
+  </g>
+  <g class="rune" fill="none" stroke="#103CE5" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M13.55 4.85 20.95 10.15 17.25 12.8V2.2L20.95 4.85 13.55 10.15"/>
+    </g>
+  </g>
+  <g class="spark" fill="#FFC345" fill-opacity="0">
+    <g>
+      <path d="M11 10.82Q11.25 10.16 11.5 10.82C11.8 11.68 12.12 12 12.98 12.3Q13.64 12.55 12.98 12.8C12.12 13.1 11.8 13.42 11.5 14.28Q11.25 14.94 11 14.28C10.7 13.42 10.38 13.1 9.52 12.8Q8.86 12.55 9.52 12.3C10.38 12 10.7 11.68 11 10.82Z"/>
+    </g>
+  </g>
+</svg>
