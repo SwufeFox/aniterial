@@ -693,5 +693,6 @@ const gallery = {
   "mi_barcode_reader": [5, "barcode_reader"],
   "mi_sd_storage": [4, "sd_storage"],
   "mi_sd_card": [4, "sd_card"],
-  "mi_sd_card_alert": [4, "sd_card_alert"]
+  "mi_sd_card_alert": [4, "sd_card_alert"],
+  "mi_sim_card": [4, "sim_card"]
 }
