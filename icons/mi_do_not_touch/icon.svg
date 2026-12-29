@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_do_not_touch" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_do_not_touch_palm {
+      transform-origin: 13.5px 17.5px;
+      animation: mi_do_not_touch_recoil .8s ease-in-out;
+    }
+    .mi_do_not_touch_slash {
+      stroke-dasharray: 27 30;
+      animation: mi_do_not_touch_sweep .8s cubic-bezier(.46,0,.19,1);
+    }
+    svg.mi_do_not_touch:hover .mi_do_not_touch_palm {
+      animation-name: mi_do_not_touch_recoil, mi_do_not_touch_replay;
+    }
+    svg.mi_do_not_touch:hover .mi_do_not_touch_slash {
+      animation-name: mi_do_not_touch_sweep, mi_do_not_touch_resweep;
+    }
+    @keyframes mi_do_not_touch_recoil {
+      0%   { transform: translate(.25px,.4px) rotate(2deg) scale(.93,.91) }
+      23%  { transform: translate(-.2px,-.26px) rotate(-2.8deg) scale(1.01,1.026) }
+      49%  { transform: translate(.67px,.8px) rotate(5deg) scale(.94,.84) }
+      71%  { transform: translate(-.12px,-.14px) rotate(-1.2deg) scale(1.022,1.029) }
+      86%  { transform: translate(.05px,.1px) rotate(.6deg) scale(1,.985) }
+      100% { transform: none }
+    }
+    @keyframes mi_do_not_touch_replay {
+      0%   { transform: translate(.25px,.4px) rotate(2deg) scale(.93,.91) }
+      23%  { transform: translate(-.2px,-.26px) rotate(-2.8deg) scale(1.01,1.026) }
+      49%  { transform: translate(.67px,.8px) rotate(5deg) scale(.94,.84) }
+      71%  { transform: translate(-.12px,-.14px) rotate(-1.2deg) scale(1.022,1.029) }
+      86%  { transform: translate(.05px,.1px) rotate(.6deg) scale(1,.985) }
+      100% { transform: none }
+    }
+    @keyframes mi_do_not_touch_sweep {
+      0%,21% { stroke-dashoffset: 28 }
+      60%    { stroke-dashoffset: 1 }
+      71%    { stroke-dashoffset: 3.05 }
+      84%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_do_not_touch_resweep {
+      0%,21% { stroke-dashoffset: 28 }
+      60%    { stroke-dashoffset: 1 }
+      71%    { stroke-dashoffset: 3.05 }
+      84%,100% { stroke-dashoffset: 0 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_do_not_touch_palm, .mi_do_not_touch_slash { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="mi_do_not_touch_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_do_not_touch_slash" d="M3.15 3.8 20.7 21.35" stroke="black" stroke-width="4.72" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_do_not_touch_clearance)">
+    <g class="mi_do_not_touch_palm">
+      <path fill="#FF4769" d="M7.12 13.8V4.97a1.31 1.31 0 0 1 2.62 0v5.53a.46.46 0 0 0 .92 0V2.96a1.34 1.34 0 0 1 2.68 0v7.54a.46.46 0 0 0 .92 0V3.94a1.31 1.31 0 0 1 2.62 0v6.56a.46.46 0 0 0 .92 0V6.07a1.26 1.26 0 0 1 2.52 0v10.17c0 3.47-1.95 5.86-5.04 5.86h-3.57c-1.54 0-2.66-.59-3.69-1.8l-5.37-6.26a1.66 1.66 0 0 1 2.38-2.3l1.73 1.96q.36.4.36.1Z"/>
+    </g>
+  </g>
+  <path class="mi_do_not_touch_slash" d="M3.15 3.8 20.7 21.35" fill="none" stroke="#DE2859" stroke-width="2.36" stroke-linecap="round"/>
+</svg>
