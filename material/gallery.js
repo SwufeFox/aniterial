@@ -973,5 +973,6 @@ const gallery = {
   "mi_drive_file_rename_outline": [2, "drive_file_rename_outline"],
   "mi_rebase_edit": [2, "rebase_edit"],
   "mi_history_edu": [2, "history_edu"],
-  "mi_label": [2, "label"]
+  "mi_label": [2, "label"],
+  "mi_label_important": [2, "label_important"]
 }
