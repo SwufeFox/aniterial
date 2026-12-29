@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_phone_enabled" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    svg.mi_phone_enabled .handset { --motion: mi_phone_enabled_pickup; transform-origin: 12px 12px }
+    svg.mi_phone_enabled .ear { --motion: mi_phone_enabled_listen; transform-origin: 18.5px 6px }
+    svg.mi_phone_enabled .mic { --motion: mi_phone_enabled_answer; transform-origin: 6px 18.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_phone_enabled .start, svg.mi_phone_enabled:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.24,1);
+      }
+      svg.mi_phone_enabled:hover .start { transform: none !important }
+    }
+    @keyframes mi_phone_enabled_pickup {
+      0%, 100% { transform: none }
+      15% { transform: translateY(1.45px) scale(.93,.87) rotate(11deg) }
+      37% { transform: translate(-.8px,-.22px) scale(1.08,.82) rotate(-31deg) }
+      56% { transform: translate(.14px,.32px) scale(1,.98) rotate(6deg) }
+      72% { transform: translate(-.12px,-.16px) scale(1.01,.98) rotate(-6deg) }
+      87% { transform: rotate(1.7deg) }
+    }
+    @keyframes mi_phone_enabled_listen {
+      0%, 15%, 100% { transform: none }
+      29% { transform: scale(.9,1.06) }
+      45% { transform: translateX(-.32px) scale(1.17,.91) }
+      61% { transform: scale(.94,1.04) }
+      78% { transform: scale(1.05,.98) }
+    }
+    @keyframes mi_phone_enabled_answer {
+      0%, 29%, 100% { transform: none }
+      43% { transform: scale(1.05,.9) }
+      58% { transform: translateY(-.32px) scale(.91,1.17) }
+      72% { transform: scale(1.03,.94) }
+      86% { transform: scale(.98,1.04) }
+    }
+  </style>
+  <g class="handset start">
+    <g class="handset replay">
+      <path d="M6.5 17.2C12.25 16.7 16.7 12.25 17.2 6.5H21.65C21 14.62 14.62 21 6.5 21.65Z"/>
+      <g class="ear start">
+        <g class="ear replay">
+          <rect x="14.75" y="1.75" width="7.5" height="8.4" rx="2.65"/>
+          <rect x="15.85" y="2.95" width="2.2" height="6" rx="1.1" fill="#0849E8"/>
+        </g>
+      </g>
+      <g class="mic start">
+        <g class="mic replay">
+          <rect x="1.75" y="14.75" width="8.4" height="7.5" rx="2.65"/>
+          <rect x="2.95" y="15.85" width="6" height="2.2" rx="1.1" fill="#0849E8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
