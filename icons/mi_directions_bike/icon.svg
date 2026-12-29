@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_directions_bike" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_directions_bike .mi_directions_bike_rear {
+      transform-origin: 5.57px 21.52px;
+      --load: scale(1.035,.93);
+      --lift: scale(.99,1.025);
+      --crest: translateY(-.42px);
+      --drive: scale(1.04,.925);
+      --catch: scale(.99,1.02);
+      --ease: scale(1.005,.99);
+    }
+    .mi_directions_bike .mi_directions_bike_front {
+      transform-origin: 18.43px 21.52px;
+      --load: scale(1.025,.95);
+      --lift: translateY(-.48px);
+      --crest: scale(1.04,.92);
+      --drive: scale(.99,1.025);
+      --catch: scale(1.018,.965);
+      --ease: scale(.995,1.01);
+    }
+    .mi_directions_bike .mi_directions_bike_rider {
+      transform-origin: 8.68px 10.85px;
+      --load: translate(-.12px,.22px) scale(1.02,.97);
+      --lift: translate(-.08px,-.12px);
+      --crest: translate(.04px,-.39px);
+      --drive: translate(.1px,-.08px);
+      --catch: translateY(.18px) scale(1.01,.985);
+      --ease: translateY(-.055px);
+    }
+    .mi_directions_bike .mi_directions_bike_shoulders {
+      transform-origin: 8.68px 10.85px;
+      --load: rotate(6deg);
+      --lift: rotate(-3deg);
+      --crest: rotate(7deg);
+      --drive: rotate(3deg);
+      --catch: rotate(-2.5deg);
+      --ease: rotate(1deg);
+    }
+    .mi_directions_bike .mi_directions_bike_arm {
+      transform-origin: 12.25px 7.21px;
+      --load: rotate(-12deg) scale(.94);
+      --lift: rotate(7deg) scale(1.04);
+      --crest: rotate(-12deg) scale(.93);
+      --drive: rotate(-6deg) scale(.965);
+      --catch: rotate(4deg) scale(1.02);
+      --ease: rotate(-2deg);
+    }
+    .mi_directions_bike .mi_directions_bike_thigh {
+      transform-origin: 8.68px 10.85px;
+      --load: rotate(2deg);
+      --lift: rotate(-16deg);
+      --crest: rotate(-30deg);
+      --drive: rotate(-19deg);
+      --catch: rotate(3deg);
+      --ease: rotate(-1deg);
+    }
+    .mi_directions_bike .mi_directions_bike_shin {
+      transform-origin: 12px 13.69px;
+      --load: rotate(-1deg);
+      --lift: rotate(32deg);
+      --crest: rotate(41deg);
+      --drive: rotate(21deg);
+      --catch: rotate(-5deg);
+      --ease: rotate(2deg);
+    }
+    @keyframes mi_directions_bike_pedal {
+      0%,100% { transform: none }
+      13% { transform: var(--load) }
+      32% { transform: var(--lift) }
+      52% { transform: var(--crest) }
+      71% { transform: var(--drive) }
+      85% { transform: var(--catch) }
+      94% { transform: var(--ease) }
+    }
+    @keyframes mi_directions_bike_replay {
+      0%,100% { transform: none }
+      13% { transform: var(--load) }
+      32% { transform: var(--lift) }
+      52% { transform: var(--crest) }
+      71% { transform: var(--drive) }
+      85% { transform: var(--catch) }
+      94% { transform: var(--ease) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_directions_bike g { animation: mi_directions_bike_pedal .8s cubic-bezier(.34,.08,.62,.96) }
+      svg.mi_directions_bike:hover g { animation-name: mi_directions_bike_replay }
+    }
+  </style>
+  <g class="mi_directions_bike_rear">
+    <circle cx="5.57" cy="17.35" r="3.39" fill="none" stroke="#007D68" stroke-width="1.56"/>
+  </g>
+  <g class="mi_directions_bike_front">
+    <circle cx="18.43" cy="17.35" r="3.39" fill="none" stroke="#007D68" stroke-width="1.56"/>
+  </g>
+  <g class="mi_directions_bike_rider" fill="#22CA91">
+    <g class="mi_directions_bike_thigh">
+      <path d="M7.53 12.23a1.8 1.8 0 0 1 2.47-2.6l2.79 3.31a1.09 1.09 0 0 1-1.44 1.63Z"/>
+      <g class="mi_directions_bike_shin">
+        <path d="M12 13.69v4.74" stroke="#22CA91" stroke-width="2.14" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g class="mi_directions_bike_shoulders">
+      <path d="M8.68 10.85 12.25 7.21" stroke="#22CA91" stroke-width="3.6" stroke-linecap="round"/>
+      <g class="mi_directions_bike_arm">
+        <path d="M12.1 6.04Q13 5.22 14.05 6.98C15.22 8.66 16.27 9.29 18.28 9.54a1.08 1.08 0 0 1-.2 2.15C15.43 11.46 13.73 10.08 11.88 7.92Z"/>
+      </g>
+      <circle cx="15.75" cy="4.03" r="1.84"/>
+    </g>
+  </g>
+</svg>

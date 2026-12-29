@@ -1445,5 +1445,6 @@ const gallery = {
   "mi_tram": [7, "tram"],
   "mi_two_wheeler": [7, "two_wheeler"],
   "mi_motorcycle": [7, "motorcycle"],
-  "mi_bike_scooter": [7, "bike_scooter"]
+  "mi_bike_scooter": [7, "bike_scooter"],
+  "mi_directions_bike": [7, "directions_bike"]
 }
