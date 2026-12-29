@@ -1477,5 +1477,6 @@ const gallery = {
   "mi_hotel": [7, "hotel", "local_hotel"],
   "mi_hotel_class": [7, "hotel_class"],
   "mi_flight_class": [7, "flight_class"],
-  "mi_airline_seat_flat": [7, "airline_seat_flat"]
+  "mi_airline_seat_flat": [7, "airline_seat_flat"],
+  "mi_airline_seat_flat_angled": [7, "airline_seat_flat_angled"]
 }
