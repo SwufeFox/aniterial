@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_turn_slight_right" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_turn_slight_right_draw {
+      0%   { stroke-dashoffset: 97; transform: scale(1.1,.88) }
+      9%   { stroke-dashoffset: 92; transform: scale(1.15,.85) }
+      26%  { stroke-dashoffset: 66; transform: scale(.94,1.04) }
+      36%  { stroke-dashoffset: 51; transform: scale(1.02,.98) }
+      56%  { stroke-dashoffset: 6; transform: scale(.99,1) }
+      68%  { stroke-dashoffset: 0; transform: scale(1.048,1.024) }
+      79%  { stroke-dashoffset: 0; transform: scale(.983,.989) }
+      90%  { stroke-dashoffset: 0; transform: scale(1.007,1.004) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_turn_slight_right_veer {
+      0%   { transform: translate(-8.6px,14.9px) rotate(-45deg) scale(.38) }
+      9%   { transform: translate(-8.6px,14px) rotate(-45deg) scale(.72,.54) }
+      26%  { transform: translate(-8.6px,9.4px) rotate(-43deg) scale(.84,.94) }
+      36%  { transform: translate(-7.3px,7.3px) rotate(-13deg) scale(.94,.88) }
+      46%  { transform: translate(-4px,4px) rotate(3deg) scale(.98) }
+      56%  { transform: translate(-.7px,.7px) rotate(1deg) scale(1) }
+      63%  { transform: translate(.65px,-.65px) rotate(2deg) scale(.98,1.04) }
+      74%  { transform: translate(-.24px,.24px) rotate(-2deg) scale(1.05,.96) }
+      87%  { transform: translate(.09px,-.09px) rotate(.6deg) scale(.99,1.01) }
+      100% { transform: translate(0,0) rotate(0deg) scale(1) }
+    }
+    svg.mi_turn_slight_right .stem {
+      --motion: mi_turn_slight_right_draw;
+      transform-origin: 7.7px 20.2px;
+    }
+    svg.mi_turn_slight_right .tip {
+      --motion: mi_turn_slight_right_veer;
+      transform-origin: 16.3px 3.7px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_turn_slight_right .start,
+      svg.mi_turn_slight_right:hover .replay {
+        animation: var(--motion) .8s linear;
+      }
+      svg.mi_turn_slight_right:hover .start {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="stem start" stroke="#22CA91" stroke-width="3.4">
+    <g class="stem replay">
+      <path pathLength="100" stroke-dasharray="101 110" d="M7.7 20.2V13.8Q7.7 12.3 8.76 11.24L15.45 4.55"/>
+    </g>
+  </g>
+  <g class="tip start" stroke="#08B67F" stroke-width="3.5">
+    <g class="tip replay">
+      <path d="M10.6 3.7H16.3V9.4"/>
+    </g>
+  </g>
+</svg>
