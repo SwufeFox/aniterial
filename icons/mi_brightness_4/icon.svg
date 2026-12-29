@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_brightness_4">
+  <style>
+    @keyframes mi_brightness_4_sun {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      16% { transform: rotate(-8deg) scale(1.045,.88); }
+      40% { transform: rotate(13deg) scale(.94,1.065); }
+      61% { transform: rotate(-4deg) scale(1.033,.966); }
+      80% { transform: rotate(1.5deg) scale(.992,1.012); }
+    }
+    @keyframes mi_brightness_4_phase {
+      0%, 9%, 100% { transform: scale(1); }
+      28% { transform: scale(.39,.84); }
+      53% { transform: scale(1.275,1.035); }
+      73% { transform: scale(.88,.985); }
+      88% { transform: scale(1.035,1); }
+    }
+    .mi_brightness_4_sun, .mi_brightness_4_sunReplay { transform-origin: 12px 12px; }
+    .mi_brightness_4_phase, .mi_brightness_4_phaseReplay { transform-origin: 17.95px 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_brightness_4_sun, svg.mi_brightness_4:hover .mi_brightness_4_sunReplay {
+        animation: mi_brightness_4_sun .8s ease-in-out;
+      }
+      .mi_brightness_4_phase, svg.mi_brightness_4:hover .mi_brightness_4_phaseReplay {
+        animation: mi_brightness_4_phase .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_brightness_4_outline">
+      <path d="M11.4 1.85 A.85 .85 0 0 1 12.6 1.85
+        L15.15 4.4 H18.75 A.85 .85 0 0 1 19.6 5.25
+        V8.85 L22.15 11.4 A.85 .85 0 0 1 22.15 12.6
+        L19.6 15.15 V18.75 A.85 .85 0 0 1 18.75 19.6
+        H15.15 L12.6 22.15 A.85 .85 0 0 1 11.4 22.15
+        L8.85 19.6 H5.25 A.85 .85 0 0 1 4.4 18.75
+        V15.15 L1.85 12.6 A.85 .85 0 0 1 1.85 11.4
+        L4.4 8.85 V5.25 A.85 .85 0 0 1 5.25 4.4 H8.85 Z"/>
+    </clipPath>
+    <mask id="mi_brightness_4_moon" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_brightness_4_phase">
+        <g class="mi_brightness_4_phaseReplay">
+          <path fill="black" d="M10.6 6.22 A5.95 5.95 0 1 1 10.6 17.78
+            C10.14 17.67 10.05 17.09 10.44 16.83
+            A5.94 5.94 0 0 0 10.44 7.17
+            C10.05 6.91 10.14 6.33 10.6 6.22Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_brightness_4_sun">
+    <g class="mi_brightness_4_sunReplay">
+      <g clip-path="url(#mi_brightness_4_outline)" mask="url(#mi_brightness_4_moon)">
+        <rect width="24" height="24" fill="#FFC544"/>
+        <path fill="#E1AB44" d="M4.4 17.72 Q4.4 18.66 5.45 18.66 H8.5
+          Q9.06 18.66 9.47 19.07 L11.33 20.93 Q12 21.6 12.67 20.93
+          L14.53 19.07 Q14.94 18.66 15.5 18.66 H18.55
+          Q19.6 18.66 19.6 17.72 L21 23 H3 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
