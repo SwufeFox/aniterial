@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hdr_enhanced_select" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_hdr_enhanced_select_disc {
+      --pivot: 12px 7.1px;
+      --motion: mi_hdr_enhanced_select_click .8s;
+    }
+    .mi_hdr_enhanced_select_h {
+      --pivot: 3.55px 18.1px;
+      --motion: mi_hdr_enhanced_select_lift .6s .2s;
+    }
+    .mi_hdr_enhanced_select_d {
+      --pivot: 9.25px 18.1px;
+      --motion: mi_hdr_enhanced_select_lift .54s .26s;
+    }
+    .mi_hdr_enhanced_select_r {
+      --pivot: 14.85px 18.1px;
+      --motion: mi_hdr_enhanced_select_lift .48s .32s;
+    }
+    .mi_hdr_enhanced_select_plus {
+      --pivot: 20.45px 18.1px;
+      --motion: mi_hdr_enhanced_select_boost .8s;
+    }
+    svg.mi_hdr_enhanced_select > g,
+    svg.mi_hdr_enhanced_select:hover > g > g {
+      transform-origin: var(--pivot);
+      animation: var(--motion) cubic-bezier(.32,0,.22,1);
+    }
+    @keyframes mi_hdr_enhanced_select_click {
+      0% { transform: translateY(0) scale(1) rotate(0); }
+      15% { transform: translateY(.7px) scale(1.1,.83) rotate(-9deg); }
+      39% { transform: translateY(0) scale(.96,1.05) rotate(97deg); }
+      54% { transform: translateY(.22px) scale(1.04,.96) rotate(86deg); }
+      72% { transform: translateY(0) scale(.99,1.015) rotate(91.5deg); }
+      90%,100% { transform: translateY(0) scale(1) rotate(90deg); }
+    }
+    @keyframes mi_hdr_enhanced_select_lift {
+      0%,100% { transform: none; }
+      14% { transform: translateY(.48px) scale(1.04,.88); }
+      38% { transform: translateY(-1px) scale(.96,1.08); }
+      61% { transform: translateY(.25px) scale(1.02,.95); }
+      79% { transform: translateY(-.12px) scale(.99,1.02); }
+    }
+    @keyframes mi_hdr_enhanced_select_boost {
+      0%,44%,100% { transform: none; }
+      55% { transform: translateY(.46px) rotate(13deg) scale(.75); }
+      70% { transform: translateY(-1.13px) rotate(-8deg) scale(1.11); }
+      82% { transform: translateY(.24px) rotate(4deg) scale(.93); }
+      93% { transform: translateY(-.1px) rotate(-1deg) scale(1.03); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_hdr_enhanced_select > g,
+      svg.mi_hdr_enhanced_select:hover > g > g { animation: none; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_hdr_enhanced_select_disc">
+    <g>
+      <path fill="#FFC544" fill-rule="evenodd" d="M12 1.3a5.8 5.8 0 1 1 0 11.6 5.8 5.8 0 1 1 0-11.6Z
+        M10.95 4.85a1.05 1.05 0 0 1 2.1 0v1.2h1.2a1.05 1.05 0 0 1 0 2.1h-1.2v1.2a1.05 1.05 0 0 1-2.1 0v-1.2h-1.2a1.05 1.05 0 0 1 0-2.1h1.2Z"/>
+    </g>
+  </g>
+  <g class="mi_hdr_enhanced_select_h">
+    <g>
+      <path fill="none" stroke="#E1AB44" stroke-width="1.5" stroke-linecap="round" d="M1.95 15.85v4.5M5.15 15.85v4.5M1.95 18.05h3.2"/>
+    </g>
+  </g>
+  <g class="mi_hdr_enhanced_select_d">
+    <g>
+      <path fill="none" stroke="#E1AB44" stroke-width="1.5" stroke-linejoin="round" d="M7.6 15.85h1.15c1.34 0 2.2.93 2.2 2.25s-.86 2.25-2.2 2.25H7.6Z"/>
+    </g>
+  </g>
+  <g class="mi_hdr_enhanced_select_r">
+    <g>
+      <path fill="#E1AB44" fill-rule="evenodd" d="M12.55 15.85a.75.75 0 0 1 .75-.75h1.67c1.34 0 2.16.86 2.16 2.05 0 .88-.42 1.53-1.13 1.86l.98.91a.71.71 0 0 1-1.04.97l-1.46-1.68h-.44v1.14a.745.745 0 0 1-1.49 0Z
+        M14.04 16.45v1.45h.9c.48 0 .76-.28.76-.73 0-.43-.28-.72-.76-.72Z"/>
+    </g>
+  </g>
+  <g class="mi_hdr_enhanced_select_plus">
+    <g>
+      <path fill="none" stroke="#E1AB44" stroke-width="1.45" stroke-linecap="round" d="M18.825 18.1h3.25M20.45 16.475v3.25"/>
+    </g>
+  </g>
+</svg>
