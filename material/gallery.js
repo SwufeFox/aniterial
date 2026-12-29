@@ -1552,5 +1552,6 @@ const gallery = {
   "mi_bakery_dining": [7, "bakery_dining"],
   "mi_bento": [7, "bento"],
   "mi_breakfast_dining": [7, "breakfast_dining"],
-  "mi_brunch_dining": [7, "brunch_dining"]
+  "mi_brunch_dining": [7, "brunch_dining"],
+  "mi_dinner_dining": [7, "dinner_dining"]
 }
