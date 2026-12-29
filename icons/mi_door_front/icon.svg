@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_door_front" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_door_front_hinge { transform-origin: 4px 20px }
+    .mi_door_front_knob { transform-origin: 14.3px 12px }
+    .mi_door_front_sill { transform-origin: 12px 22.25px }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_door_front_hinge > .mi_door_front_hinge,
+      svg.mi_door_front:hover > .mi_door_front_hinge {
+        animation: mi_door_front_swing .8s ease-in-out;
+      }
+      .mi_door_front_knob > .mi_door_front_knob,
+      svg.mi_door_front:hover .mi_door_front_hinge > .mi_door_front_knob {
+        animation: mi_door_front_press .8s ease-in-out;
+      }
+      .mi_door_front_sill > .mi_door_front_sill,
+      svg.mi_door_front:hover > .mi_door_front_sill {
+        animation: mi_door_front_land .8s ease-in-out;
+      }
+    }
+    @keyframes mi_door_front_swing {
+      0%, 100% { transform: perspective(65px) rotateY(0deg) scaleX(1) }
+      13% { transform: perspective(65px) rotateY(0deg) scaleX(1.018) }
+      43% { transform: perspective(65px) rotateY(54deg) scaleX(1) }
+      52% { transform: perspective(65px) rotateY(51deg) scaleX(1) }
+      73% { transform: perspective(65px) rotateY(0deg) scaleX(1.035) }
+      84% { transform: perspective(65px) rotateY(15deg) scaleX(1) }
+      94% { transform: perspective(65px) rotateY(0deg) scaleX(1.006) }
+    }
+    @keyframes mi_door_front_press {
+      0%, 100% { transform: translateY(0) scale(1) }
+      11% { transform: translateY(.46px) scale(.84,.7) }
+      23% { transform: translateY(-.16px) scale(1.24,1.14) }
+      44% { transform: translateY(0) scale(1.62,1.04) }
+      54% { transform: translateY(0) scale(1.53,1.04) }
+      72% { transform: translateY(0) scale(1) }
+      78% { transform: translateY(.28px) scale(1.2,.83) }
+      88% { transform: translateY(-.1px) scale(.98,1.1) }
+    }
+    @keyframes mi_door_front_land {
+      0%, 69%, 100% { transform: scale(1) }
+      76% { transform: scale(1.04,.86) }
+      86% { transform: scale(.986,1.055) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_door_front_hinge">
+    <g class="mi_door_front_hinge">
+      <path fill="#977AFF" d="M4 21V4.55A2.8 2.8 0 0 1 6.8 1.75H17.2A2.8 2.8 0 0 1 20 4.55V21Z"/>
+      <g class="mi_door_front_knob">
+        <g class="mi_door_front_knob">
+          <circle fill="#FFF" cx="14.3" cy="12" r="1.23"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_door_front_sill">
+    <g class="mi_door_front_sill">
+      <rect fill="#7045E8" x="1.75" y="19.8" width="20.5" height="2.45" rx="1.225"/>
+    </g>
+  </g>
+</svg>
