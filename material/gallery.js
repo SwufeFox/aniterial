@@ -454,5 +454,6 @@ const gallery = {
   "mi_person_add_disabled": [3, "person_add_disabled"],
   "mi_person_remove": [3, "person_remove", "person_remove_alt_1"],
   "mi_group_add": [3, "group_add"],
-  "mi_group_remove": [3, "group_remove"]
+  "mi_group_remove": [3, "group_remove"],
+  "mi_people_alt": [3, "people_alt"]
 }
