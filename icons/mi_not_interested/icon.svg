@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_not_interested" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_not_interested_shake {
+      0%,100% { transform: none }
+      11% { transform: translateX(-1.45px) rotate(-8deg) scale(.91,1.055) }
+      25% { transform: translateX(1.55px) rotate(9deg) scale(.9,1.065) }
+      39% { transform: translateX(-1.12px) rotate(-6deg) scale(.95,1.035) }
+      49% { transform: translate(-.35px,-.35px) scale(.93) }
+      59% { transform: translate(.33px,.32px) scale(1.06,1.025) }
+      71% { transform: translate(-.09px,-.07px) scale(.982,1.018) }
+      85% { transform: scale(1.012,.99) }
+    }
+    @keyframes mi_not_interested_snap {
+      0%,27%,100% { transform: none; stroke-dashoffset: 0 }
+      46% { transform: rotate(-19deg); stroke-dashoffset: 12 }
+      58% { transform: rotate(9deg); stroke-dashoffset: 0 }
+      71% { transform: rotate(-4deg); stroke-dashoffset: 1.35 }
+      84% { transform: rotate(1.6deg); stroke-dashoffset: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_not_interested_body, svg.mi_not_interested:hover .mi_not_interested_body_replay {
+        transform-origin: 12px 12px;
+        animation: mi_not_interested_shake .8s ease-in-out;
+      }
+      .mi_not_interested_bar, svg.mi_not_interested:hover .mi_not_interested_bar_replay {
+        transform-origin: 12px 12px;
+        animation: mi_not_interested_snap .8s cubic-bezier(.3,0,.22,1);
+      }
+      svg.mi_not_interested:hover .mi_not_interested_body,
+      svg.mi_not_interested:hover .mi_not_interested_bar {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <path fill="transparent" pointer-events="all" d="M0 0H24V24H0Z"/>
+  <g class="mi_not_interested_body" fill="none">
+    <g class="mi_not_interested_body_replay">
+      <path stroke="#FF4769" stroke-width="2.6" d="M12 3.05a8.95 8.95 0 1 1 0 17.9 8.95 8.95 0 1 1 0-17.9Z"/>
+      <g class="mi_not_interested_bar">
+        <g class="mi_not_interested_bar_replay">
+          <path stroke="#DE2859" stroke-width="2.75" stroke-linecap="round" stroke-dasharray="18 20" d="M5.85 5.85 18.15 18.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
