@@ -1301,5 +1301,6 @@ const gallery = {
   "mi_exposure_minus_2": [4, "exposure_minus_2", "exposure_neg_2"],
   "mi_exposure_plus_1": [4, "exposure_plus_1"],
   "mi_exposure_plus_2": [4, "exposure_plus_2"],
-  "mi_exposure_zero": [4, "exposure_zero"]
+  "mi_exposure_zero": [4, "exposure_zero"],
+  "mi_hdr_auto": [4, "hdr_auto"]
 }

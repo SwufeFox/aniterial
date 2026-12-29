@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hdr_auto" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_hdr_auto_shutter {
+      0%, 100% { transform: scale(1) }
+      14% { transform: scale(1.045,.81) }
+      33% { transform: scale(.95,1.07) }
+      54% { transform: scale(1.03,.96) }
+      75% { transform: scale(.99,1.015) }
+    }
+    @keyframes mi_hdr_auto_focus {
+      0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+      21% { transform: translateY(.58px) rotate(-6deg) scale(.78,.63) }
+      44% { transform: translateY(-.4px) rotate(4deg) scale(1.055,1.1) }
+      65% { transform: translateY(.12px) rotate(-1.5deg) scale(.98,.95) }
+      83% { transform: translateY(-.05px) rotate(.5deg) scale(1.01,1.02) }
+    }
+    @keyframes mi_hdr_auto_aperture {
+      0%, 10%, 100% { transform: scale(1) }
+      30% { transform: scale(.26) }
+      53% { transform: scale(1.16) }
+      73% { transform: scale(.9) }
+      89% { transform: scale(1.03) }
+    }
+    .mi_hdr_auto_disc, .mi_hdr_auto_discHover,
+    .mi_hdr_auto_a, .mi_hdr_auto_aHover { transform-origin: 12px 12px }
+    .mi_hdr_auto_iris, .mi_hdr_auto_irisHover { transform-origin: 12px 11.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_hdr_auto_disc, svg.mi_hdr_auto:hover .mi_hdr_auto_discHover {
+        animation: mi_hdr_auto_shutter .8s ease-in-out
+      }
+      .mi_hdr_auto_a, svg.mi_hdr_auto:hover .mi_hdr_auto_aHover {
+        animation: mi_hdr_auto_focus .8s ease-in-out
+      }
+      .mi_hdr_auto_iris, svg.mi_hdr_auto:hover .mi_hdr_auto_irisHover {
+        animation: mi_hdr_auto_aperture .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_hdr_auto_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_hdr_auto_aHover">
+        <g class="mi_hdr_auto_a">
+          <path fill="black" d="M12 6.35
+            C12.8 6.35 13.44 6.8 13.76 7.55
+            L17.09 15.55
+            C17.35 16.16 17.08 16.81 16.49 17.06
+            C15.9 17.31 15.25 17.02 15 16.41
+            L14.29 14.63 H9.71 L9 16.41
+            C8.75 17.02 8.1 17.31 7.51 17.06
+            C6.92 16.81 6.65 16.16 6.91 15.55
+            L10.24 7.55
+            C10.56 6.8 11.2 6.35 12 6.35Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_hdr_auto_cut)">
+    <g class="mi_hdr_auto_discHover">
+      <g class="mi_hdr_auto_disc">
+        <circle cx="12" cy="12" r="9.8" fill="#FFC544"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_hdr_auto_aHover">
+    <g class="mi_hdr_auto_a">
+      <g class="mi_hdr_auto_irisHover">
+        <g class="mi_hdr_auto_iris">
+          <path fill="#E1AB44" d="M10.36 12.72 11.8 9.1 Q12 8.61 12.2 9.1 L13.64 12.72Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
