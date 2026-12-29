@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cyclone" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#06AC79" stroke-linecap="round">
+  <style>
+    .mi_cyclone_wind,.mi_cyclone_eye {
+      transform-origin:12px 12px;
+      animation:mi_cyclone_spin .8s ease-in-out;
+    }
+    .mi_cyclone_eye { animation-name:mi_cyclone_pulse }
+    .mi_cyclone_wind use { animation:mi_cyclone_gust .8s ease-in-out }
+    svg.mi_cyclone:hover .mi_cyclone_wind { animation-name:mi_cyclone_spin_again }
+    svg.mi_cyclone:hover .mi_cyclone_eye { animation-name:mi_cyclone_pulse_again }
+    svg.mi_cyclone:hover .mi_cyclone_wind use { animation-name:mi_cyclone_gust_again }
+    @keyframes mi_cyclone_spin {
+      0% { transform:rotate(0) scale(1) }
+      14% { transform:rotate(-13deg) scale(.94,.86); animation-timing-function:cubic-bezier(.46,0,.22,1) }
+      77% { transform:rotate(372deg) scale(.95) }
+      90% { transform:rotate(356deg) scale(1.02,.99) }
+      100% { transform:rotate(360deg) scale(1) }
+    }
+    @keyframes mi_cyclone_spin_again {
+      0% { transform:rotate(0) scale(1) }
+      14% { transform:rotate(-13deg) scale(.94,.86); animation-timing-function:cubic-bezier(.46,0,.22,1) }
+      77% { transform:rotate(372deg) scale(.95) }
+      90% { transform:rotate(356deg) scale(1.02,.99) }
+      100% { transform:rotate(360deg) scale(1) }
+    }
+    @keyframes mi_cyclone_gust {
+      0%,48%,100% { stroke-dasharray:10.2 12 }
+      17% { stroke-dasharray:6.7 12 }
+      80% { stroke-dasharray:8.8 12 }
+    }
+    @keyframes mi_cyclone_gust_again {
+      0%,48%,100% { stroke-dasharray:10.2 12 }
+      17% { stroke-dasharray:6.7 12 }
+      80% { stroke-dasharray:8.8 12 }
+    }
+    @keyframes mi_cyclone_pulse {
+      0%,8% { transform:rotate(0) scale(1) }
+      26% { transform:rotate(25deg) scale(.88,.65) }
+      57% { transform:rotate(140deg) scale(1.08,.96) }
+      78% { transform:rotate(180deg) scale(.88) }
+      91% { transform:rotate(180deg) scale(1.06) }
+      100% { transform:rotate(180deg) scale(1) }
+    }
+    @keyframes mi_cyclone_pulse_again {
+      0%,8% { transform:rotate(0) scale(1) }
+      26% { transform:rotate(25deg) scale(.88,.65) }
+      57% { transform:rotate(140deg) scale(1.08,.96) }
+      78% { transform:rotate(180deg) scale(.88) }
+      91% { transform:rotate(180deg) scale(1.06) }
+      100% { transform:rotate(180deg) scale(1) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_cyclone * { animation:none !important }
+    }
+  </style>
+  <defs>
+    <path id="mi_cyclone_arm" pathLength="10" d="M9.08 5.64A7 7 0 0 1 12 5C15.56 5 18.64 5.7 20.94 6.78"/>
+  </defs>
+  <g class="mi_cyclone_wind">
+    <circle cx="12" cy="12" r="7" stroke-width="2.36"/>
+    <g stroke="#22CA91" stroke-width="2.44">
+      <use href="#mi_cyclone_arm"/>
+      <use href="#mi_cyclone_arm" transform="rotate(90 12 12)"/>
+      <use href="#mi_cyclone_arm" transform="rotate(180 12 12)"/>
+      <use href="#mi_cyclone_arm" transform="rotate(270 12 12)"/>
+    </g>
+  </g>
+  <g class="mi_cyclone_eye">
+    <circle cx="12" cy="12" r="2.98" stroke-width="2.04"/>
+  </g>
+</svg>
