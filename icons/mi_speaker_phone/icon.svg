@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_speaker_phone" role="img" aria-label="Speaker phone">
+  <style>
+    .mi_speaker_phone .phone { --motion: mi_speaker_phone_jump; transform-origin: 12px 22.4px }
+    .mi_speaker_phone .near { --motion: mi_speaker_phone_call; transform-origin: 12px 6px }
+    .mi_speaker_phone .far { --motion: mi_speaker_phone_echo; transform-origin: 12px 2.6px }
+    .mi_speaker_phone > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_speaker_phone > g > g, svg.mi_speaker_phone:hover > g {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.25,1);
+      }
+    }
+    @keyframes mi_speaker_phone_jump {
+      0%,100% { transform: none }
+      14% { transform: scale(1.15,.85) }
+      31% { transform: translateY(-1.15px) scale(.94,1.075) }
+      41% { transform: translateY(-1.9px) scale(1.03,.975) }
+      56% { transform: scale(1.12,.89) }
+      69% { transform: translateY(-.4px) scale(.98,1.027) }
+      81% { transform: scale(1.02,.976) }
+    }
+    @keyframes mi_speaker_phone_call {
+      0%,100% { transform: none; opacity: 1 }
+      14% { transform: translateY(1px) scale(.47,.62); opacity: 0 }
+      30% { transform: translateY(-1.12px) scale(.85,.8); opacity: 1 }
+      42% { transform: translateY(-.85px) scale(1.18,.96) }
+      56% { transform: translateY(.62px) scale(.91,.95) }
+      71% { transform: translateY(-.24px) scale(1.045,1.03) }
+      85% { transform: translateY(.08px) scale(.985) }
+    }
+    @keyframes mi_speaker_phone_echo {
+      0%,100% { transform: none; opacity: 1 }
+      17% { transform: translateY(.2px) scale(.9,.86); opacity: 0 }
+      26% { transform: translateY(1px) scale(.48,.55); opacity: 0 }
+      39% { transform: translateY(-.12px) scale(.99,.82); opacity: 1 }
+      52% { transform: translateY(-.4px) scale(1.21,1.02) }
+      66% { transform: translateY(.28px) scale(.94,.91) }
+      80% { transform: translateY(-.11px) scale(1.04,1.02) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="phone">
+    <g>
+      <path fill="#339CFF" d="M7.6 20.45v-9.1a2 2 0 0 1 2-2h4.8a2 2 0 0 1 2 2v9.1h-1.95v-.35a.7.7 0 0 0 .7-.7v-7.2a.7.7 0 0 0-.7-.7h-4.9a.7.7 0 0 0-.7.7v7.2a.7.7 0 0 0 .7.7v.35Z"/>
+      <path fill="#0963EB" d="M7.6 20.1h8.8v.3a2 2 0 0 1-2 2H9.6a2 2 0 0 1-2-2Z"/>
+    </g>
+  </g>
+  <g class="near" fill="none" stroke="#0963EB" stroke-width="1.9" stroke-linecap="round">
+    <g><path d="M8.6 7c1.8-1.88 5-1.88 6.8 0"/></g>
+  </g>
+  <g class="far" fill="none" stroke="#339CFF" stroke-width="1.9" stroke-linecap="round">
+    <g><path d="M5.8 5.2c3.2-3.6 9.2-3.6 12.4 0"/></g>
+  </g>
+</svg>
