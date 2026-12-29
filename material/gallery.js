@@ -1368,5 +1368,6 @@ const gallery = {
   "mi_add_location_alt": [7, "add_location_alt"],
   "mi_edit_location": [7, "edit_location"],
   "mi_edit_location_alt": [7, "edit_location_alt"],
-  "mi_location_off": [7, "location_off"]
+  "mi_location_off": [7, "location_off"],
+  "mi_location_pin": [7, "location_pin"]
 }
