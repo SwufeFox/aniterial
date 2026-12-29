@@ -391,5 +391,6 @@ const gallery = {
   "mi_offline_share": [3, "offline_share"],
   "mi_share_arrival_time": [3, "share_arrival_time"],
   "mi_share_location": [3, "share_location"],
-  "mi_emergency_share": [3, "emergency_share"]
+  "mi_emergency_share": [3, "emergency_share"],
+  "mi_screen_share": [3, "screen_share"]
 }
