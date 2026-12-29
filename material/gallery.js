@@ -1783,5 +1783,6 @@ const gallery = {
   "mi_umbrella": [7, "umbrella"],
   "mi_backpack": [7, "backpack"],
   "mi_no_backpack": [7, "no_backpack"],
-  "mi_toys": [7, "toys"]
+  "mi_toys": [7, "toys"],
+  "mi_tapas": [7, "tapas"]
 }

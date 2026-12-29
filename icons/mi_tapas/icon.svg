@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_tapas" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_tapas_skewer { --mi_tapas_move: mi_tapas_hop; transform-origin: 7px 22px }
+      .mi_tapas_top { --mi_tapas_move: mi_tapas_bite; --mi_tapas_time: .74s; transform-origin: 7px 6.25px }
+      .mi_tapas_bottom { --mi_tapas_move: mi_tapas_bite; --mi_tapas_time: .74s; --mi_tapas_lag: .06s; transform-origin: 7px 12px }
+      .mi_tapas_glass { --mi_tapas_move: mi_tapas_toast; transform-origin: 18px 15px }
+      .mi_tapas_wine { --mi_tapas_move: mi_tapas_slosh; transform-origin: 18px 6.75px }
+      .mi_tapas_load, svg.mi_tapas:hover .mi_tapas_replay {
+        animation: var(--mi_tapas_move) var(--mi_tapas_time,.8s) ease-in-out var(--mi_tapas_lag,0s)
+      }
+      .mi_tapas_replay { transform-origin: inherit }
+      svg.mi_tapas:hover .mi_tapas_load { animation-duration: 0s }
+    }
+    @keyframes mi_tapas_hop {
+      0%,100% { transform: none }
+      14% { transform: rotate(-2.5deg) scale(1.04,.925) }
+      34% { transform: translateY(-.9px) rotate(1.6deg) scale(.98,1.01) }
+      54% { transform: rotate(-2deg) scale(1.035,.943) }
+      70% { transform: translateY(-.35px) rotate(.7deg) }
+      84% { transform: scale(1.01,.988) }
+    }
+    @keyframes mi_tapas_bite {
+      0%,100% { transform: none }
+      15% { transform: scale(1.04,.88) }
+      32% { transform: translateY(.28px) scale(.94,1.08) }
+      47% { transform: translateY(-.48px) scale(1.01,.94) }
+      63% { transform: translateY(.28px) scale(1.055,.86) }
+      79% { transform: translateY(-.14px) scale(.98,1.05) }
+    }
+    @keyframes mi_tapas_toast {
+      0%,100% { transform: none }
+      14% { transform: rotate(3.5deg) }
+      34% { transform: translateY(-.42px) rotate(-6.5deg) }
+      53% { transform: rotate(4deg) }
+      69% { transform: rotate(-1.75deg) }
+      84% { transform: rotate(.65deg) }
+    }
+    @keyframes mi_tapas_slosh {
+      0%,10%,100% { transform: none }
+      19% { transform: skewY(9deg) }
+      31% { transform: skewY(-14deg) }
+      44% { transform: skewY(23deg) }
+      60% { transform: skewY(-14deg) }
+      76% { transform: skewY(7deg) }
+      90% { transform: skewY(-2.5deg) }
+    }
+  </style>
+  <g class="mi_tapas_skewer mi_tapas_load">
+    <g class="mi_tapas_replay">
+      <rect x="6" y="2" width="2" height="20" rx="1" fill="#DD2858"/>
+      <g class="mi_tapas_top mi_tapas_load">
+        <g class="mi_tapas_replay">
+          <rect x="2" y="4" width="10" height="4.5" rx="2.25"/>
+        </g>
+      </g>
+      <g class="mi_tapas_bottom mi_tapas_load">
+        <g class="mi_tapas_replay">
+          <rect x="2" y="9.75" width="10" height="4.5" rx="2.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_tapas_glass mi_tapas_load">
+    <g class="mi_tapas_replay">
+      <path d="M18 13v8m-2 0h4" fill="none" stroke="#DD2858" stroke-width="2" stroke-linecap="round"/>
+      <path d="M15.35 2h5.3C21.4 2 22 2.6 22 3.35v6.9a4 4 0 0 1-8 0v-6.9C14 2.6 14.6 2 15.35 2Z"/>
+      <path d="M15.75 8V4.1q0-.45.45-.45h3.6q.45 0 .45.45V8Z" fill="#FFF"/>
+      <g class="mi_tapas_wine mi_tapas_load">
+        <g class="mi_tapas_replay">
+          <rect x="15.4" y="6.75" width="5.2" height="2.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
