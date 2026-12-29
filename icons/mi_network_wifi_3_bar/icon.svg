@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_network_wifi_3_bar" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    svg.mi_network_wifi_3_bar g, svg.mi_network_wifi_3_bar use { transform-origin: 12px 19.55px }
+    svg.mi_network_wifi_3_bar .fan, svg.mi_network_wifi_3_bar:hover .fan-replay {
+      animation: mi_network_wifi_3_bar_fan .8s ease-in-out
+    }
+    svg.mi_network_wifi_3_bar .level, svg.mi_network_wifi_3_bar:hover .level-replay {
+      animation: mi_network_wifi_3_bar_level .8s ease-in-out
+    }
+    svg.mi_network_wifi_3_bar .core, svg.mi_network_wifi_3_bar:hover .core-replay {
+      animation: mi_network_wifi_3_bar_core .8s ease-in-out
+    }
+    svg.mi_network_wifi_3_bar .waves use { opacity: 0 }
+    svg.mi_network_wifi_3_bar .rise use, svg.mi_network_wifi_3_bar:hover .rise-replay use {
+      animation: mi_network_wifi_3_bar_rise .46s linear var(--lag)
+    }
+    svg.mi_network_wifi_3_bar:hover .rise { visibility: hidden }
+    svg.mi_network_wifi_3_bar:hover :is(.fan,.level,.core) { transform: none !important }
+    @keyframes mi_network_wifi_3_bar_fan {
+      0%,100% { transform: scale(1) }
+      13% { transform: scale(1.04,.9) }
+      34% { transform: scale(.97,1.06) }
+      51% { transform: scale(1.025,.97) }
+      74% { transform: scale(1.04,1.035) }
+      88% { transform: scale(.99,.985) }
+    }
+    @keyframes mi_network_wifi_3_bar_level {
+      0%,100% { transform: scale(1) }
+      12% { transform: scale(.73) }
+      37% { transform: scale(1.08) }
+      52% { transform: scale(.92) }
+      69% { transform: scale(1.065) }
+      84% { transform: scale(.975) }
+    }
+    @keyframes mi_network_wifi_3_bar_core {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(.64) }
+      43% { transform: scale(1.055) }
+      59% { transform: scale(.89) }
+      78% { transform: scale(1.03) }
+    }
+    @keyframes mi_network_wifi_3_bar_rise {
+      0% { transform: scale(.15); opacity: 0; stroke-width: 4 }
+      18% { opacity: 1; stroke-width: 2.9 }
+      70% { opacity: .95; stroke-width: 1.6 }
+      100% { transform: scale(1.075); opacity: 0; stroke-width: 1 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_network_wifi_3_bar g, svg.mi_network_wifi_3_bar use { animation: none !important }
+    }
+  </style>
+  <defs>
+    <path id="mi_network_wifi_3_bar_ripple" d="M7.65 11.93Q12 9.12 16.35 11.93"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="fan">
+    <g class="fan-replay">
+      <path fill="none" stroke="#FF4769" stroke-width="2" stroke-linejoin="round"
+        d="M2.94 7.3C5.41 5.18 8.62 4 12 4S18.59 5.18 21.06 7.3Q21.86 7.99 21.15 8.81L12.9 18.53Q12 19.59 11.1 18.53L2.85 8.81Q2.14 7.99 2.94 7.3Z"/>
+      <g class="level">
+        <g class="level-replay">
+          <path d="M5.15 11.56C7 9.94 9.38 9 12 9S17 9.94 18.85 11.56L12 19.12Z"/>
+          <g class="core">
+            <g class="core-replay">
+              <path fill="#F3375C" d="M6.83 12.07Q6.48 11.66 6.94 11.36C8.38 10.4 10.14 9.95 12 9.95S15.62 10.4 17.06 11.36Q17.52 11.66 17.17 12.07L12.78 17.26Q12 18.18 11.22 17.26Z"/>
+            </g>
+          </g>
+          <g class="waves" fill="none" stroke="#FFB7CA" stroke-linecap="round">
+            <g class="rise">
+              <use href="#mi_network_wifi_3_bar_ripple" style="--lag:.04s"/>
+              <use href="#mi_network_wifi_3_bar_ripple" style="--lag:.19s"/>
+              <use href="#mi_network_wifi_3_bar_ripple" style="--lag:.34s"/>
+            </g>
+            <g class="rise-replay">
+              <use href="#mi_network_wifi_3_bar_ripple" style="--lag:.04s"/>
+              <use href="#mi_network_wifi_3_bar_ripple" style="--lag:.19s"/>
+              <use href="#mi_network_wifi_3_bar_ripple" style="--lag:.34s"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
