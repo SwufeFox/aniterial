@@ -766,5 +766,6 @@ const gallery = {
   "mi_signal_cellular_nodata": [4, "signal_cellular_nodata"],
   "mi_signal_cellular_null": [4, "signal_cellular_null"],
   "mi_signal_cellular_off": [4, "signal_cellular_off"],
-  "mi_network_cell": [4, "network_cell"]
+  "mi_network_cell": [4, "network_cell"],
+  "mi_network_locked": [4, "network_locked"]
 }

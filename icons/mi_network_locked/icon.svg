@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_network_locked" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_network_locked .signal { transform-origin: 2.7px 22px }
+    svg.mi_network_locked .lock { transform-origin: 18.65px 19.2px }
+    svg.mi_network_locked .shackle { transform-origin: 16.55px 16.55px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_network_locked .start,
+      svg.mi_network_locked:hover .replay {
+        animation: var(--mi_network_locked_motion) .8s cubic-bezier(.34,0,.24,1);
+      }
+      svg.mi_network_locked .signal { --mi_network_locked_motion: mi_network_locked_rise }
+      svg.mi_network_locked .lock { --mi_network_locked_motion: mi_network_locked_pop }
+      svg.mi_network_locked .shackle { --mi_network_locked_motion: mi_network_locked_snap }
+    }
+    @keyframes mi_network_locked_rise {
+      0% { transform: scale(.22,.1) }
+      27% { transform: scale(1.035,1.032) }
+      40% { transform: scale(.974,.965) }
+      55% { transform: scale(1.006,1.012) }
+      64%,100% { transform: scale(1) }
+    }
+    @keyframes mi_network_locked_pop {
+      0%,24% { transform: translateY(2.5px) scale(0) }
+      44% { transform: translateY(.32px) scale(1.075,1.04) }
+      55% { transform: translateY(.23px) scale(.96,.93) }
+      64% { transform: scale(1) }
+      72% { transform: translateY(.46px) scale(1.1,.84) }
+      82% { transform: translateY(-.27px) scale(.95,1.07) }
+      91% { transform: translateY(.07px) scale(1.02,.975) }
+      100% { transform: none }
+    }
+    @keyframes mi_network_locked_snap {
+      0%,48% { transform: rotate(-26deg) }
+      58% { transform: rotate(-29deg) }
+      69% { transform: rotate(3deg) }
+      78% { transform: rotate(-2deg) }
+      88%,100% { transform: rotate(0) }
+    }
+  </style>
+  <g class="signal start" fill="#FF602D">
+    <g class="signal replay">
+      <path d="M2.8 22C1.67 22 1.12 20.63 1.92 19.83L19.3 2.45C20.25 1.5 21.85 2.17 21.85 3.52V9.6C21.85 10.34 21.15 10.75 20.5 10.48C19.92 10.24 19.31 10.12 18.65 10.12C15.58 10.12 13.2 12.59 13.2 15.73V20.87C13.2 21.5 12.7 22 12.07 22Z"/>
+    </g>
+  </g>
+  <g class="lock start" fill="#DE410C">
+    <g class="lock replay">
+      <g class="shackle start">
+        <g class="shackle replay">
+          <path d="M16.55 16.65V14.98A2.1 2.1 0 0 1 20.75 14.98V16.65" fill="none" stroke="#DE410C" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+      </g>
+      <rect x="14.85" y="16.4" width="7.6" height="5.6" rx="1.62"/>
+    </g>
+  </g>
+</svg>
