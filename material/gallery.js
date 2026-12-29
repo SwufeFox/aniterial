@@ -382,5 +382,6 @@ const gallery = {
   "mi_notifications_none": [3, "notifications_none"],
   "mi_notifications_off": [3, "notifications_off"],
   "mi_notifications_paused": [3, "notifications_paused"],
-  "mi_notification_add": [3, "notification_add"]
+  "mi_notification_add": [3, "notification_add"],
+  "mi_notification_important": [3, "notification_important"]
 }

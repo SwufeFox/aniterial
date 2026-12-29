@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_notification_important" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Important notification">
+  <style>
+    svg.mi_notification_important .bell {
+      transform-origin: 12px 10.4px;
+      --mi-ni-motion: mi-ni-jump;
+    }
+    svg.mi_notification_important .clapper {
+      transform-origin: 12px 21.1px;
+      --mi-ni-motion: mi-ni-ring;
+    }
+    svg.mi_notification_important .bar {
+      transform-origin: 12px 12.85px;
+      --mi-ni-motion: mi-ni-alert;
+    }
+    svg.mi_notification_important .dot {
+      transform-origin: 12px 15.05px;
+      --mi-ni-motion: mi-ni-pop;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_notification_important .arrival,
+      svg.mi_notification_important:hover .replay {
+        transform-box: view-box;
+        animation: var(--mi-ni-motion) .8s cubic-bezier(.32,0,.5,1) 1;
+      }
+      svg.mi_notification_important:hover .arrival { animation-duration: 0s; }
+    }
+    @keyframes mi-ni-jump {
+      0%, 100% { transform: none; }
+      13% {
+        transform: translateY(1.55px) rotate(2deg) scale(1.1,.85);
+        animation-timing-function: cubic-bezier(.23,.62,.53,1);
+      }
+      27% { transform: translateY(-.62px) rotate(-6deg) scale(.93,1.05); }
+      40% { transform: translateY(-1.65px) rotate(7deg) scale(1.015,.955); }
+      55% {
+        transform: translateY(-.55px) rotate(-4.5deg) scale(.96,1.04);
+        animation-timing-function: cubic-bezier(.5,0,.8,.55);
+      }
+      65% { transform: translateY(1.23px) rotate(1.8deg) scale(1.08,.89); }
+      77% { transform: translateY(-.38px) rotate(-1.2deg) scale(.985,1.027); }
+      88% { transform: translateY(.18px) rotate(.4deg) scale(1.013,.985); }
+    }
+    @keyframes mi-ni-ring {
+      0%, 6%, 100% { transform: none; }
+      17% { transform: translate(-.32px,.48px) rotate(3deg) scale(1.12,.82); }
+      27% { transform: translate(-1.1px,.16px) rotate(5deg) scale(.94,1.1); }
+      37% { transform: translate(1.5px,-1.12px) rotate(-7deg) scale(1.03,.96); }
+      47% { transform: translate(-1.6px,-1.21px) rotate(6deg) scale(.98,1.02); }
+      57% { transform: translate(.96px,-.14px) rotate(-4deg) scale(.94,1.09); }
+      69% { transform: translate(-.48px,.6px) rotate(2deg) scale(1.18,.76); }
+      81% { transform: translate(.36px,-.38px) rotate(-1.5deg) scale(.93,1.07); }
+      92% { transform: translate(-.12px,.12px) rotate(.6deg) scale(1.04,.965); }
+    }
+    @keyframes mi-ni-alert {
+      0%, 8%, 100% { transform: none; }
+      21% { transform: translateY(.43px) scale(1.12,.76); }
+      36% { transform: translateY(-.65px) scale(1.12,1.24); }
+      49% { transform: translateY(-.12px) scale(.96,.95); }
+      58% { transform: translateY(-.3px) scale(1.01,1.07); }
+      68% { transform: translateY(.46px) scale(1.17,.76); }
+      81% { transform: translateY(-.18px) scale(.96,1.1); }
+      91% { transform: translateY(.06px) scale(1.02,.97); }
+    }
+    @keyframes mi-ni-pop {
+      0%, 13%, 100% { transform: none; }
+      25% { transform: translateY(.55px) scale(1.16,.78); }
+      37% { transform: translateY(-.1px) scale(1.14,1.17); }
+      45% { transform: translateY(-.55px) scale(.97,1.04); }
+      59% { transform: translateY(.11px) scale(1.04,.94); }
+      71% { transform: translateY(.53px) scale(1.26,.75); }
+      84% { transform: translateY(-.27px) scale(.93,1.11); }
+      94% { transform: translateY(.08px) scale(1.05,.94); }
+    }
+  </style>
+  <g class="clapper arrival">
+    <g class="clapper replay">
+      <path fill="#FF9000" d="M9.16 19.63Q12 19.79 14.84 19.63Q15.08 19.62 15.05 19.87C14.92 21.46 13.6 22.65 12 22.65S9.08 21.46 8.95 19.87Q8.92 19.62 9.16 19.63Z"/>
+    </g>
+  </g>
+  <g class="bell arrival">
+    <g class="bell replay">
+      <path fill="#FFC544" d="M12 1.95C13.14 1.95 13.98 2.69 14.16 3.79C17.7 4.64 19.37 7.31 19.65 10.88C19.89 13.95 21.65 14.43 21.65 16.15C21.65 18.15 18.71 18.66 12 18.66C5.29 18.66 2.35 18.15 2.35 16.15C2.35 14.43 4.11 13.95 4.35 10.88C4.63 7.31 6.3 4.64 9.84 3.79C10.02 2.69 10.86 1.95 12 1.95Z"/>
+      <path fill="none" stroke="#FFEDC5" stroke-width="1.53" stroke-linecap="round" d="M6.91 11.06C7.01 9.17 7.77 7.76 9.29 7.12"/>
+      <g fill="#FFF">
+        <g class="bar arrival">
+          <g class="bar replay">
+            <path d="M10.82 7.45a1.18 1.18 0 0 1 2.36 0v4.22a1.18 1.18 0 0 1-2.36 0Z"/>
+          </g>
+        </g>
+        <g class="dot arrival">
+          <g class="dot replay">
+            <path d="M12 13.84a1.21 1.21 0 1 1 0 2.42 1.21 1.21 0 1 1 0-2.42Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
