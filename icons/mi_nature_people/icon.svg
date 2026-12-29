@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_nature_people" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    .mi_nature_people_tree, .mi_nature_people_tree > g {
+      transform-origin: 15px 21px;
+      --mi_nature_people_move: mi_nature_people_sway;
+    }
+    .mi_nature_people_crown, .mi_nature_people_crown > g {
+      transform-origin: 15px 15.5px;
+      --mi_nature_people_move: mi_nature_people_bloom;
+    }
+    .mi_nature_people_person, .mi_nature_people_person > g {
+      transform-origin: 4.5px 20.5px;
+      --mi_nature_people_move: mi_nature_people_lean;
+    }
+    .mi_nature_people_head, .mi_nature_people_head > g {
+      transform-origin: 4.5px 9.5px;
+      --mi_nature_people_move: mi_nature_people_nod;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_nature_people .mi_nature_people_part,
+      svg.mi_nature_people:hover .mi_nature_people_part > g {
+        animation: var(--mi_nature_people_move) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_nature_people_sway {
+      0%, 100% { transform: none }
+      17% { transform: rotate(-.85deg) scaleY(.92) }
+      42% { transform: rotate(3.5deg) scaleY(1.022) }
+      67% { transform: rotate(-1.25deg) scaleY(.988) }
+      85% { transform: rotate(.45deg) scaleY(1.005) }
+    }
+    @keyframes mi_nature_people_bloom {
+      0%, 7%, 100% { transform: none }
+      23% { transform: rotate(-1.5deg) scale(1,.925) }
+      47% { transform: rotate(5deg) scale(.974,1.015) }
+      72% { transform: rotate(-2deg) scale(1.012,.98) }
+      90% { transform: rotate(.6deg) scale(1,1.006) }
+    }
+    @keyframes mi_nature_people_lean {
+      0%, 9%, 100% { transform: none }
+      25% { transform: rotate(-2.3deg) scale(1.02,.92) }
+      49% { transform: rotate(3deg) scale(.975,1.046) }
+      72% { transform: rotate(-.8deg) scale(1.015,.977) }
+      89% { transform: rotate(.3deg) scaleY(1.006) }
+    }
+    @keyframes mi_nature_people_nod {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.04px,-.38px) scale(1.01,.99) }
+      31% { transform: translate(-.08px,-.32px) scale(1.03,.96) }
+      56% { transform: translate(.24px,-.48px) scale(.99,1.02) }
+      77% { transform: translate(-.07px,-.24px) }
+      92% { transform: translate(.03px,-.1px) }
+    }
+  </style>
+  <g class="mi_nature_people_part mi_nature_people_tree">
+    <g>
+      <path fill="#06AC79" d="M14 12h2v9h-2z"/>
+      <g class="mi_nature_people_part mi_nature_people_crown">
+        <g>
+          <circle cx="15" cy="9" r="7"/>
+          <path fill="#06AC79" d="M11.5 15.062A7 7 0 0 0 21.762 7.19C20.62 11.37 15.9 14.98 11.5 15.062Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_nature_people_part mi_nature_people_person">
+    <g>
+      <path fill="#06AC79" d="M3 16h3v5H3z"/>
+      <path d="M3.25 12h2.5C6.44 12 7 12.56 7 13.25v3.15a.6.6 0 0 1-.6.6H2.6a.6.6 0 0 1-.6-.6v-3.15C2 12.56 2.56 12 3.25 12Z"/>
+      <g class="mi_nature_people_part mi_nature_people_head">
+        <g>
+          <circle cx="4.5" cy="9.5" r="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="3" y="20" width="16" height="2" rx="1"/>
+</svg>
