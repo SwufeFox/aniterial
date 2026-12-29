@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_short_text" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.9" stroke-linecap="round" stroke-dasharray="25 25">
+  <style>
+    @keyframes mi_short_text_flow {
+      0% { stroke-dashoffset: 20; transform: scaleY(1.14) }
+      34% { stroke-dashoffset: 6.7; transform: scaleY(.91) }
+      48% { stroke-dashoffset: 8.25; transform: scaleY(1.07) }
+      61% { stroke-dashoffset: 7.48; transform: scaleY(.98) }
+      76%, 100% { stroke-dashoffset: 7.7; transform: scaleY(1) }
+    }
+    @keyframes mi_short_text_shorten {
+      0%, 19% { stroke-dashoffset: 22; transform: scaleY(1) }
+      27% { stroke-dashoffset: 22.6; transform: scaleY(1.16) }
+      56% { stroke-dashoffset: 9.6; transform: scaleY(.9) }
+      73% { stroke-dashoffset: 16.45; transform: scaleY(1.13) }
+      86% { stroke-dashoffset: 14.87; transform: scaleY(.96) }
+      100% { stroke-dashoffset: 15.3; transform: scaleY(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_short_text_long, svg.mi_short_text:hover .mi_short_text_long > path {
+        transform-origin: 3.35px 9px;
+        animation: mi_short_text_flow .8s cubic-bezier(.35,0,.25,1);
+      }
+      .mi_short_text_short, svg.mi_short_text:hover .mi_short_text_short > path {
+        transform-origin: 3.35px 15px;
+        animation: mi_short_text_shorten .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+  </style>
+  <g class="mi_short_text_long" stroke="#339CFF" stroke-dashoffset="7.7">
+    <path d="M3.35 9H21.65"/>
+  </g>
+  <g class="mi_short_text_short" stroke="#087BEB" stroke-dashoffset="15.3">
+    <path d="M3.35 15H21.65"/>
+  </g>
+</svg>
