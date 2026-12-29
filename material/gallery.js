@@ -1761,5 +1761,6 @@ const gallery = {
   "mi_park": [7, "park"],
   "mi_grass": [7, "grass"],
   "mi_agriculture": [7, "agriculture"],
-  "mi_compost": [7, "compost"]
+  "mi_compost": [7, "compost"],
+  "mi_eco": [7, "eco"]
 }

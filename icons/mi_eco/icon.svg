@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_eco">
+  <style>
+    .mi_eco .mi_eco_leaf { transform-origin: 6px 20px }
+    .mi_eco .mi_eco_fold { transform-origin: 7px 20px }
+    .mi_eco .mi_eco_edge {
+      --mi_eco_curl: path("M4.44 19.67 C2.16 16.88 2.94 12.72 5.99 10.52 C10.28 7.42 16.54 7.25 19.75 10.83 Q20.43 11.59 19.52 11.97 C16.92 13.06 16.44 17.18 14.39 19.42 C12.59 21.39 9.61 22.38 7.12 21.42 Q6.78 21.29 6.89 20.93 C8.1 17.35 10.49 14.79 13.64 13.06 C9.6 13.89 6.22 16.79 4.44 19.67Z");
+      --mi_eco_bend: path("M4.44 19.67 C1.14 16.12 1.22 10.58 4.91 6.9 C8.31 3.51 15.08 2.28 20.04 1.52 Q21.11 1.36 21.18 2.43 C21.58 8.06 20.12 15.79 16.64 19.35 C14 22.05 10.22 22.91 7.12 21.42 Q6.78 21.26 6.86 20.91 C7.74 16.64 9.97 12.28 13.31 8.98 C9.51 11.11 6.37 15.11 4.44 19.67Z");
+    }
+    @keyframes mi_eco_grow {
+      0% { transform: rotate(4deg) scale(.72,.72) }
+      15% { transform: rotate(9deg) scale(.79,.61) }
+      40% { transform: rotate(-1deg) scale(.99,1.018) }
+      60% { transform: rotate(2.6deg) scale(.97,.93) }
+      80% { transform: rotate(-.7deg) scale(1,1.01) }
+      100% { transform: none }
+    }
+    @keyframes mi_eco_flex {
+      0%,19% { d: var(--mi_eco_curl) }
+      49% { d: var(--mi_eco_bend) }
+    }
+    @keyframes mi_eco_turn {
+      0%,21% { transform: rotate(17deg) }
+      50% { transform: rotate(-6deg) }
+      70% { transform: rotate(3deg) }
+      86% { transform: rotate(-1deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_eco_regrow {
+      0% { transform: rotate(4deg) scale(.72,.72) }
+      15% { transform: rotate(9deg) scale(.79,.61) }
+      40% { transform: rotate(-1deg) scale(.99,1.018) }
+      60% { transform: rotate(2.6deg) scale(.97,.93) }
+      80% { transform: rotate(-.7deg) scale(1,1.01) }
+      100% { transform: none }
+    }
+    @keyframes mi_eco_reflex {
+      0%,19% { d: var(--mi_eco_curl) }
+      49% { d: var(--mi_eco_bend) }
+    }
+    @keyframes mi_eco_return {
+      0%,21% { transform: rotate(17deg) }
+      50% { transform: rotate(-6deg) }
+      70% { transform: rotate(3deg) }
+      86% { transform: rotate(-1deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_eco .mi_eco_leaf { animation: mi_eco_grow .8s ease-in-out }
+      .mi_eco .mi_eco_fold { animation: mi_eco_turn .8s ease-in-out }
+      .mi_eco .mi_eco_edge { animation: mi_eco_flex .8s ease-in-out }
+      svg.mi_eco:hover .mi_eco_leaf { animation-name: mi_eco_regrow }
+      svg.mi_eco:hover .mi_eco_fold { animation-name: mi_eco_return }
+      svg.mi_eco:hover .mi_eco_edge { animation-name: mi_eco_reflex }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_eco_outline">
+      <path class="mi_eco_edge" d="M4.44 19.67 C.9 16.16 .82 10.77 4.23 7.12 C7.48 3.64 15.46 2.23 21.26 1.77 Q22.33 1.68 22.24 2.75 C21.72 8.45 20.24 16.16 16.91 19.55 C14.34 22.17 10.44 23.02 7.12 21.42 Q6.78 21.26 6.86 20.91 C7.79 16.44 10.17 12.4 13.76 9.37 C9.78 11.37 6.45 15.14 4.44 19.67Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_eco_leaf" clip-path="url(#mi_eco_outline)">
+    <rect width="24" height="24" fill="#22CA91"/>
+    <g class="mi_eco_fold">
+      <path fill="#06AC79" d="M4.8 23.4 C7.52 15.34 12.66 15.28 17.81 9.37 C19.9 6.97 21.4 4.34 22.25 1.44 L31 -4 V30 H4.8Z"/>
+    </g>
+  </g>
+</svg>
