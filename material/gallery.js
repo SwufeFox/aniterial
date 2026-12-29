@@ -1348,5 +1348,6 @@ const gallery = {
   "mi_flare": [4, "flare"],
   "mi_face_retouching_natural": [4, "face_retouching_natural"],
   "mi_face_retouching_off": [4, "face_retouching_off"],
-  "mi_color_lens": [4, "color_lens"]
+  "mi_color_lens": [4, "color_lens"],
+  "mi_colorize": [4, "colorize"]
 }

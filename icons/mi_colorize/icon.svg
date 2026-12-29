@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_colorize" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_colorize .mi_colorize_dip { --mi_colorize_action:mi_colorize_dip; transform-origin:12px 8px }
+    .mi_colorize .mi_colorize_bulb { --mi_colorize_action:mi_colorize_squeeze; transform-origin:12px 8px }
+    .mi_colorize .mi_colorize_band { --mi_colorize_action:mi_colorize_flex; transform-origin:12px 8px }
+    .mi_colorize .mi_colorize_ink { --mi_colorize_action:mi_colorize_draw; transform-origin:12px 18px }
+    .mi_colorize .mi_colorize_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_colorize .mi_colorize_play,
+      svg.mi_colorize:hover .mi_colorize_replay {
+        animation:var(--mi_colorize_action) .8s cubic-bezier(.37,0,.22,1) 1;
+      }
+    }
+    @keyframes mi_colorize_dip {
+      0%,100% { transform:translateY(0) }
+      13% { transform:translateY(-.28px) }
+      35% { transform:translateY(.53px) }
+      59% { transform:translateY(-.32px) }
+      76% { transform:translateY(.12px) }
+    }
+    @keyframes mi_colorize_squeeze {
+      0%,100% { transform:scale(1) }
+      10% { transform:scale(.97,1.035) }
+      30%,36% { transform:scale(1.16,.58) }
+      52% { transform:scale(.93,1.075) }
+      67% { transform:scale(1.045,.955) }
+      82% { transform:scale(.985,1.02) }
+    }
+    @keyframes mi_colorize_flex {
+      0%,13%,100% { transform:scale(1) }
+      35% { transform:scale(1.085,.81) }
+      57% { transform:scale(.95,1.095) }
+      73% { transform:scale(1.025,.97) }
+    }
+    @keyframes mi_colorize_draw {
+      0%,12%,100% { transform:translateY(0) }
+      39% { transform:translateY(4.2px) }
+      63% { transform:translateY(-3.85px) }
+      79% { transform:translateY(.82px) }
+      91% { transform:translateY(-.28px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_colorize_chamber">
+      <path d="M9.55 8H14.45V21.5Q14.45 22.3 13.98 22.94L12 25.72 10.02 22.94Q9.55 22.3 9.55 21.5Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g transform="rotate(45 12 12)" fill="#FFC544">
+    <g class="mi_colorize_dip mi_colorize_play">
+      <g class="mi_colorize_replay">
+        <g clip-path="url(#mi_colorize_chamber)" fill="#E1AB44">
+          <g class="mi_colorize_ink mi_colorize_play">
+            <g class="mi_colorize_replay">
+              <path d="M8.8 21.2C11.5 20.85 11.33 18.43 12.79 17.3Q14.19 16.23 15.2 15.16V34H8.8Z"/>
+            </g>
+          </g>
+        </g>
+        <path fill-rule="evenodd" d="M8.38 7.8H15.62V20.6Q15.62 22.01 14.86 23.15L13.03 25.76Q12 27.14 10.97 25.76L9.14 23.15Q8.38 22.01 8.38 20.6ZM10.06 8.4V20.53Q10.06 21.43 10.56 22.15L11.58 23.57Q12 24.13 12.42 23.57L13.44 22.15Q13.94 21.43 13.94 20.53V8.4Z"/>
+        <g class="mi_colorize_bulb mi_colorize_play">
+          <g class="mi_colorize_replay">
+            <path d="M8.62 8.24 8.25 3.58C8.05 1.04 9.68-.74 12-.74S15.95 1.04 15.75 3.58L15.38 8.24Z"/>
+          </g>
+        </g>
+        <g class="mi_colorize_band mi_colorize_play" fill="#E1AB44">
+          <g class="mi_colorize_replay">
+            <rect x="6.12" y="6.53" width="11.76" height="2.94" rx="1.47"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
