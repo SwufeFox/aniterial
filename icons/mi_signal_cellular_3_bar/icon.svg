@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_3_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_signal_cellular_3_bar .level { transform-origin: 1.8px 22.15px }
+    .mi_signal_cellular_3_bar .tip { transform-origin: 12px 22.15px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_signal_cellular_3_bar .level.start,
+      svg.mi_signal_cellular_3_bar:hover .level.replay {
+        animation: mi_signal_cellular_3_bar_acquire .8s cubic-bezier(.32,0,.25,1);
+      }
+      .mi_signal_cellular_3_bar .tip.start,
+      svg.mi_signal_cellular_3_bar:hover .tip.replay {
+        animation: mi_signal_cellular_3_bar_spring .8s ease-in-out;
+      }
+    }
+    @keyframes mi_signal_cellular_3_bar_acquire {
+      0% { transform: scaleX(.045) }
+      18% { transform: scaleX(.39) }
+      27% { transform: scaleX(.34) }
+      42% { transform: scaleX(.73) }
+      51% { transform: scaleX(.67) }
+      68% { transform: scaleX(1.075) }
+      79% { transform: scaleX(.97) }
+      90% { transform: scaleX(1.012) }
+      100% { transform: scaleX(1) }
+    }
+    @keyframes mi_signal_cellular_3_bar_spring {
+      0%, 100% { transform: skewX(0deg) scale(1) }
+      9% { transform: skewX(.6deg) scale(1.026,.92) }
+      23% { transform: skewX(-.6deg) scale(.99,1.014) }
+      33% { transform: skewX(.5deg) scale(1.017,.96) }
+      47% { transform: skewX(-.9deg) scale(.988,1.019) }
+      57% { transform: skewX(.7deg) scale(1.02,.95) }
+      73% { transform: skewX(-1.2deg) scale(.98,1.024) }
+      84% { transform: skewX(.52deg) scale(1.009,.98) }
+      93% { transform: skewX(-.24deg) scale(.996,1.008) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_cellular_3_bar_outline">
+      <path d="M2.12 20.4 20.4 2.12C21.04 1.48 22.15 1.92 22.15 2.84V20.65Q22.15 22.15 20.65 22.15H2.84C1.92 22.15 1.48 21.04 2.12 20.4Z"/>
+    </clipPath>
+  </defs>
+  <g class="tip start">
+    <g class="tip replay">
+      <g clip-path="url(#mi_signal_cellular_3_bar_outline)">
+        <rect width="24" height="24" fill="#FFB69C"/>
+        <g class="level start">
+          <g class="level replay">
+            <rect width="17" height="24" fill="#FF602D"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
