@@ -1382,5 +1382,6 @@ const gallery = {
   "mi_compass_calibration": [7, "compass_calibration"],
   "mi_near_me_disabled": [7, "near_me_disabled"],
   "mi_explore_off": [7, "explore_off"],
-  "mi_travel_explore": [7, "travel_explore"]
+  "mi_travel_explore": [7, "travel_explore"],
+  "mi_explore": [7, "explore"]
 }
