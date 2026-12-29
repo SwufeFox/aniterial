@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_battery_80" width="128" height="128" viewBox="0 0 24 24">
+  <title>Battery 80%</title>
+  <style>
+    .mi_battery_80 .cell { --motion: mi_battery_80_cell; transform-origin: 12px 12px }
+    .mi_battery_80 .terminal { --motion: mi_battery_80_terminal; transform-origin: 12px 4px }
+    .mi_battery_80 .charge { --motion: mi_battery_80_charge; transform-origin: 12px 22px }
+    .mi_battery_80 .crest { --motion: mi_battery_80_crest; transform-origin: 12px 6px }
+    .mi_battery_80 .play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_battery_80 .play, svg.mi_battery_80:hover .play > g {
+        animation: var(--motion) .8s cubic-bezier(.34,0,.24,1) both;
+      }
+      svg.mi_battery_80:hover .play { animation-delay: -.8s }
+      svg.mi_battery_80:hover .crest { animation-fill-mode: none; transform: none }
+    }
+    @keyframes mi_battery_80_cell {
+      0%,100% { transform: scale(1) }
+      16% { transform: translateY(.8px) scale(1.105,.9) }
+      42% { transform: scale(.936,1.05) }
+      59% { transform: translateY(.32px) scale(1.055,.961) }
+      76% { transform: scale(.98,1.017) }
+      90% { transform: scale(1.006,.996) }
+    }
+    @keyframes mi_battery_80_charge {
+      0% { transform: translateY(11.4px) }
+      13% { transform: translateY(12.6px) }
+      45% { transform: translateY(-.5px) }
+      61% { transform: translateY(1.1px) }
+      77% { transform: translateY(-.15px) }
+      90% { transform: translateY(.12px) }
+      100% { transform: translateY(0) }
+    }
+    @keyframes mi_battery_80_crest {
+      0% { transform: translateX(-6px) scaleY(0) }
+      17% { transform: translateX(-4px) scaleY(.56) }
+      32% { transform: translateX(-1px) scaleY(1) }
+      45% { transform: translateX(3px) scaleY(.43) }
+      61% { transform: translateX(7px) scaleY(.58) }
+      76% { transform: translateX(12px) scaleY(.21) }
+      94%,100% { transform: translateX(15px) scaleY(0) }
+    }
+    @keyframes mi_battery_80_terminal {
+      0%,23%,100% { transform: scale(1) }
+      39% { transform: scale(1.17,.6) }
+      55% { transform: scale(.9,1.41) }
+      70% { transform: scale(1.09,.78) }
+      83% { transform: scale(.96,1.1) }
+      94% { transform: scale(1.012,.98) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_battery_80_shell">
+      <rect x="6.5" y="4" width="11" height="18" rx="1.85"/>
+    </clipPath>
+  </defs>
+  <g class="cell play" fill="#FFDA86">
+    <g>
+      <g class="terminal play">
+        <g><path d="M10 4.6V2.9Q10 2 10.9 2H13.1Q14 2 14 2.9V4.6Z"/></g>
+      </g>
+      <g clip-path="url(#mi_battery_80_shell)">
+        <path d="M5 3H19V23H5Z"/>
+        <g class="charge play" fill="#FF9D14">
+          <g>
+            <path d="M5 6H19V24H5Z"/>
+            <g class="crest play" transform="scale(1 0)">
+              <g><path d="M-10 6C-7 6-6 3.4-3 3.4S1 6 4 6C7 6 8 3.4 11 3.4S15 6 18 6C21 6 22 3.4 25 3.4S29 6 32 6V7H-10Z"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
