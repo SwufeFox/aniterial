@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_safety_check" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Safety check">
+  <style>
+    @keyframes mi_safety_check_guard {
+      0%,100% { transform: translateY(0) scale(1) }
+      13% { transform: translateY(1.2px) scale(1.07,.86) }
+      33% { transform: translateY(-.06px) scale(.95,1.034) }
+      52% { transform: translateY(.42px) scale(1.04,.95) }
+      70% { transform: translateY(-.12px) scale(.986,1.018) }
+      86% { transform: translateY(.08px) scale(1.006,.992) }
+    }
+    @keyframes mi_safety_check_dial {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(.83) }
+      41% { transform: scale(1.1) }
+      59% { transform: scale(.96) }
+      78% { transform: scale(1.04) }
+    }
+    @keyframes mi_safety_check_sweep {
+      0% { transform: rotate(-360deg) }
+      13% { transform: rotate(-375deg) }
+      51% { transform: rotate(-58deg) }
+      56% { transform: rotate(-60deg) }
+      64% { transform: rotate(-27deg) }
+      69% { transform: rotate(-30deg) }
+      78% { transform: rotate(7deg) }
+      87% { transform: rotate(-3deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes mi_safety_check_hour {
+      0%,15% { transform: rotate(-30deg) }
+      55% { transform: rotate(-5deg) }
+      74% { transform: rotate(-3deg) }
+      84% { transform: rotate(4deg) }
+      100% { transform: rotate(0) }
+    }
+    .mi_safety_check_guard, .mi_safety_check_guard > g { transform-origin: 12px 12px }
+    .mi_safety_check_dial, .mi_safety_check_dial g { transform-origin: 12px 11.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_safety_check_guard > g, svg.mi_safety_check:hover .mi_safety_check_guard {
+        animation: mi_safety_check_guard .8s ease-in-out
+      }
+      .mi_safety_check_dial > g, svg.mi_safety_check:hover .mi_safety_check_dial {
+        animation: mi_safety_check_dial .8s ease-in-out
+      }
+      .mi_safety_check_minute > g, svg.mi_safety_check:hover .mi_safety_check_minute {
+        animation: mi_safety_check_sweep .8s ease-in-out
+      }
+      .mi_safety_check_hour > g, svg.mi_safety_check:hover .mi_safety_check_hour {
+        animation: mi_safety_check_hour .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_safety_check_guard">
+    <g>
+      <path fill="#06AC79" d="M4.25 16.3C5.89 19.07 8.72 21.42 10.9 22.28C11.62 22.57 12.38 22.57 13.1 22.28C15.28 21.42 18.11 19.07 19.75 16.3L17 13H7Z"/>
+      <path fill="#22CA91" d="M10.84 1.7C11.59 1.43 12.41 1.43 13.16 1.7L18.8 3.63C20.28 4.14 21.2 5.37 21.2 6.97V11.28C21.2 13.08 20.65 14.78 19.75 16.3C17.6 18.76 14.95 20.05 12 20.05S6.4 18.76 4.25 16.3C3.35 14.78 2.8 13.08 2.8 11.28V6.97C2.8 5.37 3.72 4.14 5.2 3.63Z"/>
+      <g class="mi_safety_check_dial">
+        <g>
+          <circle fill="#fff" cx="12" cy="11.5" r="5.75"/>
+          <g fill="none" stroke="#06AC79" stroke-width="1.42" stroke-linecap="round">
+            <g class="mi_safety_check_minute">
+              <g><path d="M12 11.5V7.82"/></g>
+            </g>
+            <g class="mi_safety_check_hour">
+              <g><path d="M12 11.5L14.25 13.75"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
