@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_local_post_office">
+  <style>
+    @keyframes mi_local_post_office_bounce {
+      0%,100% { transform: none }
+      12% { transform: scale(1.048,.91) }
+      25% { transform: translateY(-.4px) scale(.976,1.025) }
+      43% { transform: translateY(1.15px) scale(.99,.965) }
+      57% { transform: translateY(.8px) scale(.99,.985) }
+      70% { transform: translateY(-.45px) scale(.975,1.035) }
+      78% { transform: scale(1.052,.924) }
+      89% { transform: scale(.985,1.024) }
+    }
+    @keyframes mi_local_post_office_flip {
+      0%,9%,100% { transform: scaleY(1); stroke-opacity: 1 }
+      15% { transform: scaleY(1.08); stroke-opacity: 1 }
+      25% { transform: scaleY(.1); stroke-opacity: 0 }
+      37% { transform: scaleY(-1.1); stroke-opacity: 0 }
+      45% { transform: scaleY(-.96); stroke-opacity: 0 }
+      57% { transform: scaleY(-1.02); stroke-opacity: 0 }
+      67% { transform: scaleY(.08); stroke-opacity: 0 }
+      76% { transform: scaleY(1.09); stroke-opacity: 1 }
+      85% { transform: scaleY(.94); stroke-opacity: 1 }
+      93% { transform: scaleY(1.018); stroke-opacity: 1 }
+    }
+    @keyframes mi_local_post_office_peek {
+      0%,26%,72%,100% { transform: scaleY(1) }
+      44% { transform: scaleY(2.89) }
+      51% { transform: scaleY(2.62) }
+      57% { transform: scaleY(2.69) }
+    }
+    .mi_local_post_office_mail { transform-origin: 12px 19.75px; --mi_local_post_office_action: mi_local_post_office_bounce }
+    .mi_local_post_office_lid { transform-origin: 12px 7.75px; --mi_local_post_office_action: mi_local_post_office_flip }
+    .mi_local_post_office_note { transform-origin: 12px 18.5px; --mi_local_post_office_action: mi_local_post_office_peek }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_local_post_office_once, svg.mi_local_post_office:hover .mi_local_post_office_again {
+        animation: var(--mi_local_post_office_action) .8s cubic-bezier(.4,0,.35,1);
+      }
+      svg.mi_local_post_office:hover .mi_local_post_office_once { animation-iteration-count: 0 }
+    }
+  </style>
+  <g class="mi_local_post_office_mail mi_local_post_office_again">
+    <g class="mi_local_post_office_mail mi_local_post_office_once">
+      <path fill="#06AC79" d="M1.75 7.75Q1.75 4.25 5.25 4.25H18.75Q22.25 4.25 22.25 7.75L18.75 14H5.25Z"/>
+      <g class="mi_local_post_office_lid mi_local_post_office_again">
+        <g class="mi_local_post_office_lid mi_local_post_office_once">
+          <path fill="#06AC79" d="M1.75 7.75H22.25Q22.25 8.28 21.27 8.82L13.3 13.24Q12 13.96 10.7 13.24L2.73 8.82Q1.75 8.28 1.75 7.75Z"/>
+        </g>
+      </g>
+      <g class="mi_local_post_office_note mi_local_post_office_again">
+        <g class="mi_local_post_office_note mi_local_post_office_once">
+          <rect x="4.4" y="13.3" width="15.2" height="5.2" rx="1.25" ry=".46" fill="white"/>
+        </g>
+      </g>
+      <path fill="#22CA91" d="M1.75 7.75Q2.67 7.75 3.65 8.3L10.85 12.34Q12 13 13.15 12.34L20.35 8.3Q21.33 7.75 22.25 7.75V16.25Q22.25 19.75 18.75 19.75H5.25Q1.75 19.75 1.75 16.25Z"/>
+      <g class="mi_local_post_office_lid mi_local_post_office_again">
+        <g class="mi_local_post_office_lid mi_local_post_office_once">
+          <path d="M4 7.75 10.98 11.97Q12 12.59 13.02 11.97L20 7.75" fill="none" stroke="white" stroke-width="1.85" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

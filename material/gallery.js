@@ -1683,5 +1683,6 @@ const gallery = {
   "mi_leave_bags_at_home": [7, "leave_bags_at_home"],
   "mi_local_activity": [7, "local_activity", "local_attraction"],
   "mi_local_see": [7, "local_see"],
-  "mi_local_police": [7, "local_police"]
+  "mi_local_police": [7, "local_police"],
+  "mi_local_post_office": [7, "local_post_office"]
 }
