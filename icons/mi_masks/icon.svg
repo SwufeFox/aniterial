@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_masks">
+  <style>
+    @keyframes mi_masks_breathe {
+      0%,100% { transform: none }
+      16% { transform: translateY(.38px) scale(.95,.9) }
+      44% { transform: translateY(-.36px) scale(1.065,1.17) }
+      67% { transform: translateY(.12px) scale(.986,.96) }
+      84% { transform: scale(1.008,1.02) }
+    }
+    @keyframes mi_masks_stretch {
+      0%,9%,100% { transform: none }
+      26% { transform: translateY(.22px) scale(.955,.9) }
+      53% { transform: translateY(-.24px) scale(1.04,1.125) }
+      74% { transform: scale(.985,.955) }
+      89% { transform: scale(1.007,1.018) }
+    }
+    @keyframes mi_masks_crease {
+      0%,12%,100% { transform: none }
+      28% { transform: translateY(.28px) scale(.85,.68) }
+      50% { transform: translateY(-.23px) scale(1.12,1.18) }
+      72% { transform: translateY(.08px) scale(.96,.89) }
+      87% { transform: scale(1.015,1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_masks_fabric, .mi_masks_fabric > g { transform-origin: 12px 12px; --mi_masks_motion: mi_masks_breathe }
+      .mi_masks_loops, .mi_masks_loops > g { transform-origin: 12px 12px; --mi_masks_motion: mi_masks_stretch }
+      .mi_masks_fold, .mi_masks_fold > g { transform-origin: 12px 8.5px; --mi_masks_motion: mi_masks_crease }
+      .mi_masks_run, svg.mi_masks:hover .mi_masks_run > g {
+        animation: var(--mi_masks_motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_masks_loops mi_masks_run" fill="none" stroke="#734EE8" stroke-width="1.5" stroke-linecap="round">
+    <g>
+      <path d="M6.65 10C6.18 8.1 5.45 6.9 4.16 6.9C2.9 6.9 2.25 7.9 2.25 9.54C2.25 13.05 4.45 16.25 8.05 16.25"/>
+      <path d="M17.35 10C17.82 8.1 18.55 6.9 19.84 6.9C21.1 6.9 21.75 7.9 21.75 9.54C21.75 13.05 19.55 16.25 15.95 16.25"/>
+    </g>
+  </g>
+  <g class="mi_masks_fabric mi_masks_run">
+    <g>
+      <path fill="#734EE8" d="M5.35 13.65H18.65C18.65 16.46 15.45 18.3 12 18.3S5.35 16.46 5.35 13.65Z"/>
+      <path fill="#977AFF" d="M12 5.7C13.85 5.7 14.7 7.15 17.28 7.56C18.24 7.71 18.75 8.42 18.75 9.37V13.72C18.75 15.03 18.18 15.77 16.95 16.08C15.38 16.48 13.72 16.78 12 16.78S8.62 16.48 7.05 16.08C5.82 15.77 5.25 15.03 5.25 13.72V9.37C5.25 8.42 5.76 7.71 6.72 7.56C9.3 7.15 10.15 5.7 12 5.7Z"/>
+      <g class="mi_masks_fold mi_masks_run">
+        <g>
+          <path fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round" d="M9.48 9.05C10.47 8.62 11.2 8.02 12 8.02S13.53 8.62 14.52 9.05"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
