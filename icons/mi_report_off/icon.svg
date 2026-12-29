@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_report_off">
+  <style>
+    .mi_report_off_sign { --mi_report_off_motion:mi_report_off_bounce; transform-origin:12px 12px }
+    .mi_report_off_stem { --mi_report_off_motion:mi_report_off_alert; transform-origin:12px 9px }
+    .mi_report_off_dot { --mi_report_off_motion:mi_report_off_hop; transform-origin:12px 17.8px }
+    .mi_report_off_bar {
+      --mi_report_off_motion:mi_report_off_cancel;
+      stroke-dasharray:30 40; stroke-dashoffset:4.2; stroke-linecap:round;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_report_off_play, svg.mi_report_off:hover .mi_report_off_play > * {
+        animation:var(--mi_report_off_motion) .8s cubic-bezier(.38,0,.25,1);
+      }
+      .mi_report_off_play > * { transform-origin:inherit }
+      svg.mi_report_off:hover .mi_report_off_play { animation-duration:0s }
+    }
+    @keyframes mi_report_off_bounce {
+      0%,100% { transform:none }
+      13% { transform:translateY(.72px) scale(1.055,.925) }
+      31% { transform:translateY(-.86px) scale(.975,1.015) }
+      50% { transform:translateY(.54px) scale(1.046,.94) }
+      65% { transform:translate(.42px,.37px) rotate(3deg) scale(.95,1.015) }
+      82% { transform:translate(-.2px,-.14px) rotate(-1.3deg) scale(1.02,.98) }
+    }
+    @keyframes mi_report_off_alert {
+      0%,100% { transform:none }
+      14% { transform:translateY(.6px) scale(1.14,.84) }
+      30% { transform:translateY(-.36px) scale(.92,1.21) }
+      46% { transform:translateY(.25px) scale(1.08,.94) }
+      61% { transform:translateY(-.42px) scale(1.04,.91) }
+      77% { transform:scale(.98,1.02) }
+    }
+    @keyframes mi_report_off_hop {
+      0%,100% { transform:none }
+      16% { transform:translateY(.15px) scale(1.18,.78) }
+      36% { transform:translateY(-1.05px) scale(.92,1.1) }
+      51% { transform:translateY(.44px) scale(1.12,.88) }
+      67% { transform:scale(.96,1.05) }
+      81% { transform:translateY(.25px) scale(1.04,.96) }
+    }
+    @keyframes mi_report_off_cancel {
+      0%,33% { stroke-dashoffset:31 }
+      65% { stroke-dashoffset:3.1 }
+      79% { stroke-dashoffset:4.7 }
+      100% { stroke-dashoffset:4.2 }
+    }
+  </style>
+  <defs>
+    <mask id="mi_report_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="mi_report_off_play mi_report_off_bar" stroke="#000" stroke-width="4.55">
+        <path d="M2.95 3.25 21.65 21.95"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_report_off_gap)">
+    <g class="mi_report_off_play mi_report_off_sign">
+      <g fill="#fff">
+        <path fill="#FFC544" d="M8.65 1.75H15.35
+          A2.2 2.2 0 0 1 16.9 2.4L21.6 7.1
+          A2.2 2.2 0 0 1 22.25 8.65V15.35
+          A2.2 2.2 0 0 1 21.6 16.9L16.9 21.6
+          A2.2 2.2 0 0 1 15.35 22.25H8.65
+          A2.2 2.2 0 0 1 7.1 21.6L2.4 16.9
+          A2.2 2.2 0 0 1 1.75 15.35V8.65
+          A2.2 2.2 0 0 1 2.4 7.1L7.1 2.4
+          A2.2 2.2 0 0 1 8.65 1.75Z"/>
+        <g class="mi_report_off_play mi_report_off_stem">
+          <rect x="10.4" y="4.75" width="3.2" height="8.7" rx="1.6"/>
+        </g>
+        <g class="mi_report_off_play mi_report_off_dot">
+          <circle cx="12" cy="17.8" r="1.6"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_report_off_play mi_report_off_bar" stroke="#FF8A0A" stroke-width="2.25">
+    <path d="M2.95 3.25 21.65 21.95"/>
+  </g>
+</svg>
