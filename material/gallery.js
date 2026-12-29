@@ -1387,5 +1387,6 @@ const gallery = {
   "mi_public_off": [7, "public_off"],
   "mi_south_america": [7, "south_america"],
   "mi_maps_home_work": [7, "maps_home_work"],
-  "mi_satellite": [7, "satellite"]
+  "mi_satellite": [7, "satellite"],
+  "mi_maps_ugc": [7, "maps_ugc"]
 }
