@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sd" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_sd_case { transform-origin: 12px 12px; --mi_sd_motion: mi_sd_press }
+    .mi_sd_s { transform-origin: 8.3px 11.7px; --mi_sd_motion: mi_sd_flex }
+    .mi_sd_d { transform-origin: 13.75px 11.7px; --mi_sd_motion: mi_sd_expand }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sd_load, svg.mi_sd:hover .mi_sd_replay {
+        animation: var(--mi_sd_motion) .8s cubic-bezier(.35,0,.3,1);
+      }
+    }
+    @keyframes mi_sd_press {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.65px) scale(1.05,.9) }
+      33% { transform: translateY(-.45px) scale(.955,1.075) }
+      53% { transform: translateY(.23px) scale(1.035,.958) }
+      72% { transform: translateY(-.12px) scale(.985,1.025) }
+      87% { transform: scale(1.006,.99) }
+    }
+    @keyframes mi_sd_flex {
+      0%, 5%, 90%, 100% { transform: none }
+      17% { transform: translate(-.32px,.5px) skewX(6deg) scale(1.08,.85) }
+      34% { transform: translate(-.42px,-.98px) skewX(-10deg) scale(.94,1.19) }
+      50% { transform: translate(-.07px,.38px) skewX(6deg) scale(1.045,.92) }
+      65% { transform: translate(-.1px,-.22px) skewX(-3deg) scale(.99,1.05) }
+      78% { transform: translateY(.06px) skewX(1deg) scale(1,.98) }
+    }
+    @keyframes mi_sd_expand {
+      0%, 20%, 100% { transform: none }
+      34% { transform: translate(.25px,.43px) scale(.91,.85) }
+      52% { transform: translate(.28px,-.94px) scale(1.19,1.21) }
+      68% { transform: translate(.04px,.28px) scale(.96,.91) }
+      82% { transform: translate(.05px,-.14px) scale(1.045,1.055) }
+      92% { transform: translateY(.03px) scale(.99,.985) }
+    }
+  </style>
+  <g class="mi_sd_case mi_sd_load">
+    <g class="mi_sd_case mi_sd_replay">
+      <path fill="#157BE7" d="M1.75 17.5 3 15.8h18l1.25 1.7c0 1.94-1.31 3.25-3.25 3.25H5c-1.94 0-3.25-1.31-3.25-3.25Z"/>
+      <path fill="#339CFF" d="M5 3.25h14c1.94 0 3.25 1.31 3.25 3.25v11c0 1.51-1.42 2.4-3.25 2.4H5c-1.83 0-3.25-.89-3.25-2.4v-11C1.75 4.56 3.06 3.25 5 3.25Z"/>
+      <g fill="none" stroke="#fff" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+        <g class="mi_sd_s mi_sd_load">
+          <g class="mi_sd_s mi_sd_replay">
+            <path d="M10.12 8.85H7.8c-.89 0-1.4.55-1.4 1.43s.51 1.44 1.4 1.44h1.02c.9 0 1.41.56 1.41 1.44s-.51 1.44-1.41 1.44H6.45"/>
+          </g>
+        </g>
+        <g class="mi_sd_d mi_sd_load">
+          <g class="mi_sd_d mi_sd_replay">
+            <path d="M13.75 8.85h1.86c1.32 0 2 .68 2 2v1.75c0 1.32-.68 2-2 2h-1.86Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
