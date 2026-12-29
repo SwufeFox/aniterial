@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_wine_bar">
+  <style>
+    @keyframes mi_wine_bar_swirl {
+      0%,94%,100% { transform: none }
+      12% { transform: translate(-.2px,.3px) rotate(-3deg) scale(1.055,.94) }
+      30% { transform: translate(.5px,-.23px) rotate(10deg) scale(.985,1.005) }
+      48% { transform: translate(-.56px,-.12px) rotate(-8deg) scale(1.015,.99) }
+      64% { transform: translate(.23px,.14px) rotate(4deg) scale(1.025,.975) }
+      79% { transform: translate(-.08px,-.1px) rotate(-1.6deg) scale(.99,1.01) }
+    }
+    @keyframes mi_wine_bar_lift {
+      0%,95%,100% { transform: none }
+      10% { transform: translate(-.18px,.3px) rotate(-2deg) scale(1.05,.95) }
+      29% { transform: translate(.65px,-.4px) rotate(9deg) scale(.99,1) }
+      47% { transform: translate(-.5px,-.25px) rotate(-8.5deg) }
+      63% { transform: translate(.18px,.22px) rotate(4.5deg) scale(1.035,.96) }
+      80% { transform: translate(-.1px,-.15px) rotate(-2deg) scale(.99,1.015) }
+    }
+    @keyframes mi_wine_bar_wave {
+      0%,10% { transform: translateX(0) }
+      100% { transform: translateX(-49px) }
+    }
+    @keyframes mi_wine_bar_ripple {
+      0%,8% { transform: translateX(0) }
+      100% { transform: translateX(-49px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wine_bar .mi_wine_bar_glass {
+        transform-origin: 12px 17.8px;
+        animation: mi_wine_bar_swirl .8s ease-in-out;
+      }
+      svg.mi_wine_bar .mi_wine_bar_liquid {
+        transform-origin: 12px 6.4px;
+        animation: mi_wine_bar_wave .8s linear;
+      }
+      svg.mi_wine_bar:hover .mi_wine_bar_glass { animation-name: mi_wine_bar_lift }
+      svg.mi_wine_bar:hover .mi_wine_bar_liquid { animation-name: mi_wine_bar_ripple }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_wine_bar_window">
+      <rect x="7" y="3.55" width="10" height="4.95" rx=".55"/>
+    </clipPath>
+  </defs>
+  <g class="mi_wine_bar_glass">
+    <path fill="#FF602D" d="M7 1.8H17A1.75 1.75 0 0 1 18.75 3.55V7.95
+      C18.75 11.11 16.58 13.76 13.68 14.49Q13.2 14.61 13.2 15.06V19.5
+      Q13.2 19.8 13.5 19.8H15.45A1.2 1.2 0 0 1 15.45 22.2H8.55
+      A1.2 1.2 0 0 1 8.55 19.8H10.5Q10.8 19.8 10.8 19.5V15.06
+      Q10.8 14.61 10.32 14.49C7.42 13.76 5.25 11.11 5.25 7.95V3.55
+      A1.75 1.75 0 0 1 7 1.8Z"/>
+    <g clip-path="url(#mi_wine_bar_window)">
+      <path fill="#FFF" d="M6 3H18V9H6Z"/>
+      <g class="mi_wine_bar_liquid">
+        <path fill="#FF982C" d="M5 6.4H17C19 6.4 19.5 7.6 21.3 7.6
+          C24.4 7.6 26 5 29 5S35 7.55 38 7.55
+          S42.5 5.6 45 5.6S49 6.85 51 6.85
+          S53.2 6.25 54 6.25S55 6.4 56 6.4H68V10H5Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
