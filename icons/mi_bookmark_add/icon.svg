@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bookmark_add" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_bookmark_add_bounce {
+      0%,100% { transform:none }
+      16% { transform:translateY(1.15px) scale(1.085,.89) }
+      36% { transform:translateY(-.8px) scale(.945,1.012) }
+      45% { transform:translateY(-.8px) scale(.982,.98) }
+      60% { transform:translateY(.82px) scale(1.065,.93) }
+      77% { transform:translateY(-.3px) scale(.975,1.025) }
+      90% { transform:translateY(.16px) scale(1.01,.99) }
+    }
+    @keyframes mi_bookmark_add_glint {
+      0%,100% { transform:none }
+      24% { transform:translateY(.9px) scaleY(.74) }
+      46% { transform:translateY(-.42px) scaleY(1.18) }
+      66% { transform:translateY(.6px) scaleY(.85) }
+      85% { transform:translateY(-.18px) scaleY(1.04) }
+    }
+    @keyframes mi_bookmark_add_pop {
+      0%,12% { transform:translate(-1.2px,1.55px) rotate(-14deg) scale(.5) }
+      35% { transform:translate(.05px,-.5px) rotate(-5deg) scale(.86) }
+      53% { transform:translate(.12px,.06px) rotate(4deg) scale(1.19) }
+      68% { transform:translateY(.39px) rotate(-2deg) scale(.89) }
+      83% { transform:translateY(-.14px) scale(1.05) }
+      100% { transform:none }
+    }
+    @keyframes mi_bookmark_add_across {
+      0%,12% { stroke-dashoffset:6 }
+      35%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes mi_bookmark_add_down {
+      0%,28% { stroke-dashoffset:6 }
+      50%,100% { stroke-dashoffset:0 }
+    }
+    svg.mi_bookmark_add .ribbon { --motion:mi_bookmark_add_bounce; transform-origin:10.95px 12px }
+    svg.mi_bookmark_add .glint { --motion:mi_bookmark_add_glint; transform-origin:5.25px 8.1px }
+    svg.mi_bookmark_add .plus { --motion:mi_bookmark_add_pop; transform-origin:17.9px 5.15px }
+    svg.mi_bookmark_add .across { --motion:mi_bookmark_add_across }
+    svg.mi_bookmark_add .down { --motion:mi_bookmark_add_down }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_bookmark_add .play, svg.mi_bookmark_add:hover .replay {
+        animation:var(--motion) .8s cubic-bezier(.36,0,.28,1)
+      }
+      svg.mi_bookmark_add:hover .play { animation-duration:0s }
+    }
+  </style>
+  <g class="ribbon play">
+    <g class="ribbon replay">
+      <path fill="#FFC544" d="M2.75 7.1Q2.75 1.75 8.1 1.75H12.98
+        Q13.47 1.75 13.21 2.15A5.57 5.57 0 0 0 18.71 10.66
+        Q19.15 10.59 19.15 11.03V18.99
+        C19.15 22.02 17.38 23.05 15.15 21.63L11.93 19.49
+        Q10.95 18.83 9.97 19.49L6.75 21.63
+        C4.52 23.05 2.75 22.02 2.75 18.99Z"/>
+      <g class="glint play">
+        <rect class="glint replay" x="4.4" y="5" width="1.7" height="6.2" rx=".85" fill="#FFE3A6"/>
+      </g>
+    </g>
+  </g>
+  <g class="plus play" fill="none" stroke="#D96504" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="5.5 7">
+    <g class="plus replay">
+      <g class="across play">
+        <path class="across replay" d="M15.6 5.15H20.2"/>
+      </g>
+      <g class="down play">
+        <path class="down replay" d="M17.9 2.85V7.45"/>
+      </g>
+    </g>
+  </g>
+</svg>
