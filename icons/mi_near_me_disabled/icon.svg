@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_near_me_disabled" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_near_me_disabled_scan { --motion:mi_near_me_disabled_scan; transform-origin:12px 12px }
+    .mi_near_me_disabled_tip { --motion:mi_near_me_disabled_tip; transform-origin:13.6px 10.4px }
+    .mi_near_me_disabled_tail { --motion:mi_near_me_disabled_tail; transform-origin:10.4px 13.6px }
+    .mi_near_me_disabled_slash { --motion:mi_near_me_disabled_slash; transform-origin:0 0 }
+    .mi_near_me_disabled_replay { transform-origin:inherit }
+    .mi_near_me_disabled_play, svg.mi_near_me_disabled:hover .mi_near_me_disabled_replay {
+      animation:var(--motion) .8s cubic-bezier(.42,0,.25,1) both
+    }
+    svg.mi_near_me_disabled:hover .mi_near_me_disabled_play { animation-duration:0s }
+    .mi_near_me_disabled_bridge { animation:mi_near_me_disabled_cut .8s linear }
+    svg.mi_near_me_disabled:hover .mi_near_me_disabled_bridge { animation-name:mi_near_me_disabled_recut }
+    @keyframes mi_near_me_disabled_scan {
+      0% { transform:rotate(-33deg) scale(.76,.73) }
+      21% { transform:rotate(24deg) scale(.81,.86) }
+      38% { transform:rotate(-9deg) scale(.96,.91) }
+      50% { transform:rotate(0deg) scale(1.02) }
+      63% { transform:scale(.97) }
+      79% { transform:scale(1.01) }
+      100% { transform:none }
+    }
+    @keyframes mi_near_me_disabled_cut {
+      0%,45% { opacity:1 }
+      54%,100% { opacity:0 }
+    }
+    @keyframes mi_near_me_disabled_recut {
+      0%,45% { opacity:1 }
+      54%,100% { opacity:0 }
+    }
+    @keyframes mi_near_me_disabled_tip {
+      0%,49% { transform:none }
+      61% { transform:translate(1px,-1px) scale(.91) }
+      75% { transform:translate(-.19px,.19px) scale(1.045) }
+      88% { transform:translate(.1px,-.1px) scale(.99) }
+      100% { transform:none }
+    }
+    @keyframes mi_near_me_disabled_tail {
+      0%,53% { transform:none }
+      65% { transform:translate(-.85px,.85px) scale(1.035,.96) }
+      80% { transform:translate(.2px,-.2px) scale(.98,1.02) }
+      93%,100% { transform:none }
+    }
+    @keyframes mi_near_me_disabled_slash {
+      0%,35% { transform:scale(0) }
+      42% { transform:scale(.14,1.12) }
+      60% { transform:scale(1.045,.93) }
+      72% { transform:scale(.94,1.14) }
+      85% { transform:scale(1.014,.97) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_near_me_disabled * { animation:none !important }
+    }
+  </style>
+  <g fill="#FF4769" class="mi_near_me_disabled_scan mi_near_me_disabled_play">
+    <g class="mi_near_me_disabled_replay">
+      <path class="mi_near_me_disabled_bridge" opacity="0" d="M4.93 8.51 10.06 6.5 17.5 13.94 15.49 19.07Z"/>
+      <g class="mi_near_me_disabled_tip mi_near_me_disabled_play">
+        <g class="mi_near_me_disabled_replay">
+          <path d="M9.8 6.6 19.23 2.91C20.65 2.35 21.65 3.35 21.09 4.77L17.4 14.2Z"/>
+        </g>
+      </g>
+      <g class="mi_near_me_disabled_tail mi_near_me_disabled_play">
+        <g class="mi_near_me_disabled_replay">
+          <path d="M5.2 8.4 15.6 18.8 14.88 20.64C14.15 22.5 11.46 22.42 10.85 20.51L9.36 15.86Q9.06 14.94 8.14 14.64L3.49 13.15C1.58 12.54 1.5 9.85 3.36 9.12Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(3.2 3.2) rotate(45)">
+    <g class="mi_near_me_disabled_slash mi_near_me_disabled_play">
+      <g class="mi_near_me_disabled_replay">
+        <path d="M0 0H24.9" fill="none" stroke="#906EF5" stroke-width="2.8" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
