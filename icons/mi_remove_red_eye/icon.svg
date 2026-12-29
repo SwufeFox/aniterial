@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_remove_red_eye">
+  <style>
+    .mi_remove_red_eye {
+      --mi_remove_red_eye_open: path("M2.4 12C4.93 8.34 8.08 5.75 12 5.75S19.07 8.34 21.6 12C19.07 15.66 15.92 18.25 12 18.25S4.93 15.66 2.4 12Z");
+      --mi_remove_red_eye_shut: path("M2.4 12C5.04 13.38 8.44 14.06 12 14.06S18.96 13.38 21.6 12C18.96 13.38 15.56 14.06 12 14.06S5.04 13.38 2.4 12Z");
+    }
+    .mi_remove_red_eye_lid { animation: mi_remove_red_eye_blink .8s ease-in-out }
+    svg.mi_remove_red_eye:hover .mi_remove_red_eye_lid { animation-name: mi_remove_red_eye_reblink }
+    .mi_remove_red_eye_load, .mi_remove_red_eye_replay {
+      transform-origin: 12px 12px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.36,0,.22,1);
+    }
+    .mi_remove_red_eye_load, svg.mi_remove_red_eye:hover .mi_remove_red_eye_replay { animation-name: var(--mi_remove_red_eye_motion) }
+    .mi_remove_red_eye_frame { --mi_remove_red_eye_motion: mi_remove_red_eye_spring }
+    .mi_remove_red_eye_pupil { --mi_remove_red_eye_motion: mi_remove_red_eye_look }
+    .mi_remove_red_eye_glint { --mi_remove_red_eye_motion: mi_remove_red_eye_shine; transform-origin: 10.8px 10.6px }
+    @keyframes mi_remove_red_eye_blink {
+      0%,39%,68%,100% { d: var(--mi_remove_red_eye_open) }
+      51%,55% { d: var(--mi_remove_red_eye_shut) }
+    }
+    @keyframes mi_remove_red_eye_reblink {
+      0%,39%,68%,100% { d: var(--mi_remove_red_eye_open) }
+      51%,55% { d: var(--mi_remove_red_eye_shut) }
+    }
+    @keyframes mi_remove_red_eye_spring {
+      0%,100% { transform: scale(1) }
+      20% { transform: scale(.985,1.035) }
+      37% { transform: scale(1) }
+      53% { transform: scale(1.04,.88) }
+      67% { transform: scale(.97,1.095) }
+      81% { transform: scale(1.012,.97) }
+    }
+    @keyframes mi_remove_red_eye_look {
+      0%,100% { transform: translate(0,0) scale(1) }
+      17% { transform: translate(2.62px,-.26px) scale(.9,.97) }
+      28%,43% { transform: translate(2.33px,-.18px) scale(.94,.98) }
+      56% { transform: translate(.95px,.55px) scale(.9) }
+      70% { transform: translate(-.38px,0) scale(1.08) }
+      84% { transform: translate(.08px,0) scale(.98) }
+    }
+    @keyframes mi_remove_red_eye_shine {
+      0%,100% { transform: translate(0,0) scale(1) }
+      22%,40% { transform: translate(.55px,.1px) scale(.86) }
+      57% { transform: translate(.25px,.32px) scale(.7) }
+      75% { transform: translate(-.12px,0) scale(1.24) }
+      88% { transform: translate(0,0) scale(.94) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_remove_red_eye .mi_remove_red_eye_lid, svg.mi_remove_red_eye .mi_remove_red_eye_load, svg.mi_remove_red_eye .mi_remove_red_eye_replay { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_remove_red_eye_clip">
+      <path class="mi_remove_red_eye_lid" d="M2.4 12C4.93 8.34 8.08 5.75 12 5.75S19.07 8.34 21.6 12C19.07 15.66 15.92 18.25 12 18.25S4.93 15.66 2.4 12Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mi_remove_red_eye_frame mi_remove_red_eye_load">
+    <g class="mi_remove_red_eye_frame mi_remove_red_eye_replay">
+      <g clip-path="url(#mi_remove_red_eye_clip)">
+        <g class="mi_remove_red_eye_pupil mi_remove_red_eye_load">
+          <g class="mi_remove_red_eye_pupil mi_remove_red_eye_replay">
+            <circle cx="12" cy="12" r="3.5" fill="#0985F8"/>
+            <g class="mi_remove_red_eye_glint mi_remove_red_eye_load">
+              <g class="mi_remove_red_eye_glint mi_remove_red_eye_replay">
+                <circle cx="10.8" cy="10.6" r=".81" fill="white"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path class="mi_remove_red_eye_lid" d="M2.4 12C4.93 8.34 8.08 5.75 12 5.75S19.07 8.34 21.6 12C19.07 15.66 15.92 18.25 12 18.25S4.93 15.66 2.4 12Z" fill="none" stroke="#48B5FF" stroke-width="2.2" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

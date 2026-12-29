@@ -1245,5 +1245,6 @@ const gallery = {
   "mi_panorama_vertical": [4, "panorama_vertical"],
   "mi_panorama_vertical_select": [4, "panorama_vertical_select"],
   "mi_panorama_wide_angle": [4, "panorama_wide_angle"],
-  "mi_panorama_wide_angle_select": [4, "panorama_wide_angle_select"]
+  "mi_panorama_wide_angle_select": [4, "panorama_wide_angle_select"],
+  "mi_remove_red_eye": [4, "remove_red_eye"]
 }
