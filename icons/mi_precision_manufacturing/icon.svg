@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_precision_manufacturing" role="img" aria-label="Precision manufacturing">
+  <style>
+    @keyframes mi_precision_manufacturing_reach {
+      0%,100% { transform:rotate(0) scale(1) }
+      14% { transform:rotate(-3.5deg) scale(.99,1.01) }
+      39% { transform:rotate(2.6deg) scale(1.016,.962) }
+      51% { transform:rotate(2deg) scale(1.01,.98) }
+      71% { transform:rotate(-1.6deg) scale(.994,1.012) }
+      87% { transform:rotate(.55deg) scale(1.005,.995) }
+    }
+    @keyframes mi_precision_manufacturing_lower {
+      0%,100% { transform:rotate(0) }
+      14% { transform:rotate(2.5deg) }
+      39% { transform:rotate(17.4deg) }
+      52% { transform:rotate(15deg) }
+      71% { transform:rotate(-1.25deg) }
+      87% { transform:rotate(.8deg) }
+    }
+    @keyframes mi_precision_manufacturing_pinch {
+      0%,19%,100% { transform:rotate(0) }
+      34% { transform:rotate(-4deg) }
+      50%,68% { transform:rotate(15deg) }
+      83% { transform:rotate(-3.5deg) }
+      92% { transform:rotate(1.2deg) }
+    }
+    .mi_precision_manufacturing_arm { transform-origin:10px 20px; --motion:mi_precision_manufacturing_reach }
+    .mi_precision_manufacturing_link { transform-origin:5.3px 7.25px; --motion:mi_precision_manufacturing_lower }
+    .mi_precision_manufacturing_jaw { transform-origin:14.35px 5.18px; --motion:mi_precision_manufacturing_pinch }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_precision_manufacturing_play, svg.mi_precision_manufacturing:hover .mi_precision_manufacturing_again {
+        animation:var(--motion) .8s cubic-bezier(.36,0,.28,1)
+      }
+      svg.mi_precision_manufacturing:hover .mi_precision_manufacturing_play { animation-duration:0s }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#FF602D" class="mi_precision_manufacturing_arm mi_precision_manufacturing_play">
+    <g class="mi_precision_manufacturing_arm mi_precision_manufacturing_again">
+      <g class="mi_precision_manufacturing_link mi_precision_manufacturing_play">
+        <g class="mi_precision_manufacturing_link mi_precision_manufacturing_again">
+          <path fill="#DB3C19" d="M5.3 5.55H14.3V8.95H5.3Z"/>
+          <g stroke="#FF602D" stroke-width="2.32" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <g class="mi_precision_manufacturing_jaw mi_precision_manufacturing_play">
+              <g class="mi_precision_manufacturing_jaw mi_precision_manufacturing_again">
+                <path d="M14.35 5.18 18.15 2.72 21.25 4.35"/>
+              </g>
+            </g>
+            <g transform="translate(0 14.5) scale(1 -1)">
+              <g class="mi_precision_manufacturing_jaw mi_precision_manufacturing_play">
+                <g class="mi_precision_manufacturing_jaw mi_precision_manufacturing_again">
+                  <path d="M14.35 5.18 18.15 2.72 21.25 4.35"/>
+                </g>
+              </g>
+            </g>
+          </g>
+          <rect x="12.85" y="3.4" width="2.9" height="7.7" rx="1.45"/>
+        </g>
+      </g>
+      <path d="M2.95 9.1 6.6 20.2H13.55L7.25 7.95Z"/>
+      <circle cx="5.3" cy="7.25" r="3.55"/>
+      <circle cx="5.3" cy="7.25" r="1.55" fill="#FFF"/>
+    </g>
+  </g>
+  <rect x="1.65" y="18.65" width="13.7" height="3.8" rx="1.9" fill="#DB3C19"/>
+</svg>
