@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mi_flood" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_flood_surge {
+      0%,100% { transform:translateY(0) }
+      14% { transform:translateY(.24px) }
+      36% { transform:translateY(-1.18px) }
+      59% { transform:translateY(.32px) }
+      79% { transform:translateY(-.19px) }
+    }
+    @keyframes mi_flood_rock {
+      0%,100% { transform:translate(0,0) rotate(0deg) scale(1) }
+      15% { transform:translate(-.18px,.12px) rotate(-4deg) scale(1.02,.96) }
+      39% { transform:translate(.18px,1.46px) rotate(10deg) scale(.98,1.02) }
+      61% { transform:translate(-.17px,.12px) rotate(-5deg) scale(1.03,.95) }
+      81% { transform:translate(.06px,.12px) rotate(2deg) scale(.99,1.01) }
+    }
+    @keyframes mi_flood_crest {
+      0%,100% { transform:translateX(0) scale(1) }
+      14% { transform:translateX(-.33px) scale(1.03,.9) }
+      36% { transform:translateX(.93px) scale(.96,1.21) }
+      59% { transform:translateX(-.41px) scale(1.04,.92) }
+      79% { transform:translateX(.22px) scale(.99,1.06) }
+    }
+    @keyframes mi_flood_ripple {
+      0%,10%,100% { transform:translate(0,0) scale(1) }
+      25% { transform:translate(-.42px,.45px) scale(1.03,.9) }
+      46% { transform:translate(.95px,-.15px) scale(.97,1.02) }
+      68% { transform:translate(-.38px,.36px) scale(1.04,.93) }
+      85% { transform:translate(.17px,-.13px) scale(.99,1.04) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_flood .mi_flood_play, svg.mi_flood:hover .mi_flood_play > g {
+        transform-origin:12px var(--mi_flood_y,16px);
+        animation:var(--mi_flood_motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_flood_surface">
+      <path d="M0 0H24V16H0Z"/>
+    </clipPath>
+    <path id="mi_flood_wave" fill="none" stroke="#DE2859" stroke-width="2.16" stroke-linecap="round"
+      d="M2.8 16.39C3.63 16.07 4.14 15.45 5.45 15.45S7.4 16.55 8.72 16.55 10.67 15.45 12 15.45 13.96 16.55 15.28 16.55 17.24 15.45 18.55 15.45 20.37 16.07 21.2 16.39"/>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="mi_flood_play" style="--mi_flood_motion:mi_flood_surge">
+    <g>
+      <g clip-path="url(#mi_flood_surface)">
+        <g class="mi_flood_play" style="--mi_flood_motion:mi_flood_rock">
+          <g>
+            <path fill="#FF4769" d="M5.03 9.46 10.37 2.76 17.92 5.56 21.63 19.4H16.89L14.38 9.99Q14.21 9.34 13.56 9.51L10.52 10.32Q9.87 10.5 10.04 11.15L12.25 19.4H7.69Z"/>
+            <path fill="none" stroke="#DE2859" stroke-width="2.23" stroke-linecap="round" d="M3.23 11.72 9.59 3.72Q10.24 2.89 11.23 3.26L20.26 6.62"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_flood_play" style="--mi_flood_motion:mi_flood_crest">
+        <g><use xlink:href="#mi_flood_wave"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_flood_play" style="--mi_flood_motion:mi_flood_ripple;--mi_flood_y:20.45px">
+    <g><use xlink:href="#mi_flood_wave" y="4.45"/></g>
+  </g>
+</svg>
