@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_lens">
+  <style>
+    .mi_lens_glass,.mi_lens_rim,.mi_lens_glint {
+      transform-origin:12px 12px;
+      animation-duration:.8s;
+      animation-timing-function:cubic-bezier(.33,0,.24,1);
+    }
+    .mi_lens_glass { animation-name:mi_lens_focus }
+    .mi_lens_rim { animation-name:mi_lens_flex }
+    .mi_lens_glint { animation-name:mi_lens_sweep; animation-timing-function:linear }
+    svg.mi_lens:hover .mi_lens_glass { animation-name:mi_lens_focus,mi_lens_focus }
+    svg.mi_lens:hover .mi_lens_rim { animation-name:mi_lens_flex,mi_lens_flex }
+    svg.mi_lens:hover .mi_lens_glint { animation-name:mi_lens_sweep,mi_lens_sweep }
+    @keyframes mi_lens_focus {
+      0%,100% { transform:scale(1) }
+      21% { transform:scale(.88,.73) }
+      43% { transform:scale(1.045,1.105) }
+      61% { transform:scale(1.02,.947) }
+      78% { transform:scale(.99,1.019) }
+    }
+    @keyframes mi_lens_flex {
+      0%,9%,100% { transform:translateY(0) }
+      28% { transform:translateY(-1.05px) }
+      50% { transform:translateY(.77px) }
+      68% { transform:translateY(-.34px) }
+      84% { transform:translateY(.12px) }
+    }
+    @keyframes mi_lens_sweep {
+      0%,22% { opacity:0; transform:translate(-9px,-6px) scale(.35) }
+      33% { opacity:.7; transform:translate(-5px,-4.6px) scale(.95) }
+      45% { opacity:.95; transform:translate(.8px,-2.7px) scale(1.4) }
+      56% { opacity:.72; transform:translate(6px,-.9px) scale(.9) }
+      66%,100% { opacity:0; transform:translate(9px,.4px) scale(.25) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_lens_glass,.mi_lens_rim,.mi_lens_glint { animation:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_lens_disc"><circle cx="12" cy="12" r="10"/></clipPath>
+  </defs>
+  <g class="mi_lens_glass" clip-path="url(#mi_lens_disc)">
+    <rect width="24" height="24" fill="#977AFF"/>
+    <g class="mi_lens_rim" fill="#6938F5">
+      <path d="M0 13C4 18 7 20.55 12 20.55S20 18 24 13V24H0Z"/>
+    </g>
+    <g class="mi_lens_glint" opacity="0">
+      <path d="M10.55 13.25 13.45 10.75" fill="none" stroke="#F3F0FF" stroke-width="1.75" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
