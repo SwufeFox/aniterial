@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pool" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_pool_body { transform-origin: 12px 10px; animation: mi_pool_drive .8s ease-in-out }
+    .mi_pool_arm { transform-origin: 11px 6.5px; animation: mi_pool_stroke .8s ease-in-out }
+    .mi_pool_head { transform-origin: 17.9px 5.2px; animation: mi_pool_breathe .8s ease-in-out }
+    .mi_pool_front { transform-origin: 12px 15.8px; animation: mi_pool_flow .8s cubic-bezier(.25,0,.36,1) }
+    .mi_pool_back { transform-origin: 12px 20.1px; animation: mi_pool_flow .8s cubic-bezier(.47,0,.57,1) }
+    svg.mi_pool:hover .mi_pool_body { animation-name: mi_pool_drive_again }
+    svg.mi_pool:hover .mi_pool_arm { animation-name: mi_pool_stroke_again }
+    svg.mi_pool:hover .mi_pool_head { animation-name: mi_pool_breathe_again }
+    svg.mi_pool:hover .mi_pool_front, svg.mi_pool:hover .mi_pool_back { animation-name: mi_pool_flow_again }
+    @keyframes mi_pool_stroke {
+      23% { transform: rotate(-45deg) scale(1.04,.94) }
+      52% { transform: rotate(13deg) }
+      73% { transform: rotate(-8deg) }
+      89% { transform: rotate(2deg) }
+    }
+    @keyframes mi_pool_drive {
+      25% { transform: translate(-.44px,.33px) scale(.99,.9) }
+      54% { transform: translate(.72px,-.08px) scale(1.04,1) }
+      81% { transform: translate(-.12px,.08px) scale(.99,1.02) }
+    }
+    @keyframes mi_pool_breathe {
+      31% { transform: translate(-.12px,.56px) scale(1.06,.94) }
+      59% { transform: translate(1px,-.51px) scale(.96,1.04) }
+      78% { transform: translate(.19px,.28px) scale(1.03,.97) }
+      91% { transform: translate(-.08px,-.06px) }
+    }
+    @keyframes mi_pool_flow {
+      to { transform: translateX(-6.3px); stroke-dashoffset: -1 }
+    }
+    @keyframes mi_pool_stroke_again {
+      23% { transform: rotate(-45deg) scale(1.04,.94) }
+      52% { transform: rotate(13deg) }
+      73% { transform: rotate(-8deg) }
+      89% { transform: rotate(2deg) }
+    }
+    @keyframes mi_pool_drive_again {
+      25% { transform: translate(-.44px,.33px) scale(.99,.9) }
+      54% { transform: translate(.72px,-.08px) scale(1.04,1) }
+      81% { transform: translate(-.12px,.08px) scale(.99,1.02) }
+    }
+    @keyframes mi_pool_breathe_again {
+      31% { transform: translate(-.12px,.56px) scale(1.06,.94) }
+      59% { transform: translate(1px,-.51px) scale(.96,1.04) }
+      78% { transform: translate(.19px,.28px) scale(1.03,.97) }
+      91% { transform: translate(-.08px,-.06px) }
+    }
+    @keyframes mi_pool_flow_again {
+      to { transform: translateX(-6.3px); stroke-dashoffset: -1 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_pool * { animation: none !important }
+    }
+  </style>
+  <g class="mi_pool_body">
+    <path d="M9.94 7.56 12.06 5.44 17.13 10.51 16.42 11.22 12 10.72 7.18 11.53 6.34 11.16Z"/>
+    <path fill="#DE2859" d="M6.34 11.16C9.3 9.02 13.66 8.65 17.13 10.51L17.57 10.95Q18.07 11.45 17.43 11.74C15 12.85 14 11.05 12 11.05S9 12.85 6.57 11.74Q5.99 11.51 6.34 11.16Z"/>
+    <g class="mi_pool_arm">
+      <path fill="none" stroke="#FF4769" stroke-linecap="round" stroke-width="3" d="M5.65 3.85C8.4 3.85 9.4 4.9 11 6.5"/>
+    </g>
+  </g>
+  <g class="mi_pool_head">
+    <circle cx="17.9" cy="5.2" r="2.8"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="2.16" stroke-dasharray="3 6">
+    <path class="mi_pool_front" stroke="#FF4769" pathLength="4" d="M2.55 16.45C3.87 16.45 4.38 15.15 5.7 15.15S7.53 16.45 8.85 16.45 10.68 15.15 12 15.15 13.83 16.45 15.15 16.45 16.98 15.15 18.3 15.15 20.13 16.45 21.45 16.45 23.28 15.15 24.6 15.15 26.43 16.45 27.75 16.45"/>
+    <path class="mi_pool_back" stroke="#DE2859" pathLength="4" d="M2.55 20.75C3.87 20.75 4.38 19.45 5.7 19.45S7.53 20.75 8.85 20.75 10.68 19.45 12 19.45 13.83 20.75 15.15 20.75 16.98 19.45 18.3 19.45 20.13 20.75 21.45 20.75 23.28 19.45 24.6 19.45 26.43 20.75 27.75 20.75"/>
+  </g>
+</svg>
