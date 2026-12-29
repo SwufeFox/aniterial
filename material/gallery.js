@@ -779,5 +779,6 @@ const gallery = {
   "mi_wifi_protected_setup": [4, "wifi_protected_setup"],
   "mi_wifi_tethering": [4, "wifi_tethering"],
   "mi_wifi_tethering_error": [4, "wifi_tethering_error"],
-  "mi_wifi_tethering_error_rounded": [4, "wifi_tethering_error_rounded"]
+  "mi_wifi_tethering_error_rounded": [4, "wifi_tethering_error_rounded"],
+  "mi_wifi_tethering_off": [4, "wifi_tethering_off"]
 }
