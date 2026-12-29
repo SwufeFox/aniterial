@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_wifi_off" role="img" aria-label="Wi-Fi off">
+  <style>
+    .mi_wifi_off .outer { --motion:mi_wifi_off_outer; --pivot:12px 7px }
+    .mi_wifi_off .inner { --motion:mi_wifi_off_inner; --pivot:12px 12px }
+    .mi_wifi_off .tip { --motion:mi_wifi_off_tip; --pivot:12px 18px }
+    .mi_wifi_off .cut { --motion:mi_wifi_off_cut; stroke-dasharray:28 30; stroke-dashoffset:4 }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_wifi_off .part, svg.mi_wifi_off:hover .part > g {
+        transform-origin:var(--pivot,12px 12px);
+        animation:var(--motion) .8s cubic-bezier(.3,.05,.32,1) both;
+      }
+    }
+    @keyframes mi_wifi_off_cut {
+      0%,7% { stroke-dashoffset:29 }
+      56% { stroke-dashoffset:2.5 }
+      71% { stroke-dashoffset:5.1 }
+      85% { stroke-dashoffset:3.7 }
+      100% { stroke-dashoffset:4 }
+    }
+    @keyframes mi_wifi_off_outer {
+      0%,14%,92%,100% { transform:none }
+      29% { transform:translateY(-1.15px) scale(.91,1.18) }
+      45% { transform:translateY(.65px) scale(1.034,.8) }
+      61% { transform:translateY(-.34px) scale(.974,1.08) }
+      77% { transform:translateY(.12px) scale(1.01,.97) }
+    }
+    @keyframes mi_wifi_off_inner {
+      0%,23%,96%,100% { transform:none }
+      39% { transform:translateY(.98px) scale(1.12,.73) }
+      54% { transform:translateY(-.75px) scale(.88,1.17) }
+      69% { transform:translateY(.33px) scale(1.05,.92) }
+      83% { transform:translateY(-.13px) scale(.98,1.04) }
+    }
+    @keyframes mi_wifi_off_tip {
+      0%,36%,100% { transform:none }
+      52% { transform:translate(-.37px,1.1px) scale(1.17,.68) }
+      66% { transform:translateY(-.63px) scale(.85,1.22) }
+      79% { transform:translateY(.26px) scale(1.08,.91) }
+      90% { transform:translateY(-.08px) scale(.98,1.04) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_wifi_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="part cut" stroke="black" stroke-width="4.1" stroke-linecap="round">
+        <g><path d="M4.35 3.05 21.5 21.58"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g mask="url(#mi_wifi_off_gap)" stroke="#FF4769" stroke-width="3.2" stroke-linecap="round" fill="none">
+    <g class="part outer">
+      <g><path d="M3.15 9.1C8.25 4.58 15.75 4.58 20.85 9.1"/></g>
+    </g>
+    <g class="part inner">
+      <g><path d="M6.85 13.25C9.8 10.65 14.2 10.65 17.15 13.25"/></g>
+    </g>
+  </g>
+  <g class="part tip" fill="#FF4769">
+    <g><path d="M9.85 16.54C11.13 15.72 12.87 15.72 14.15 16.54Q15.15 17.2 14.35 18.12L12.82 19.79Q12 20.68 11.18 19.79L9.65 18.12Q8.85 17.2 9.85 16.54Z"/></g>
+  </g>
+  <g class="part cut" stroke="#DC164A" stroke-width="2.36" stroke-linecap="round">
+    <g><path d="M4.35 3.05 21.5 21.58"/></g>
+  </g>
+</svg>
