@@ -24,9 +24,11 @@ prepare.py 从同级 madeofjelly 目录准备参考图，需要 rsvg-convert 和
 
 ### 参考图与进度
 
-material/plan.csv 列出追加制作的 2,107 个独立图标，按名称记录 Jelly 示例和展示站分类。refs 中保存 119 个 Jelly 原作的彩色渲染和真实拆层。计划表只说明选用哪张参考图，完成情况以 material/catalog.csv 的 icon 字段和独立 Git 提交为准。
+material/plan.csv 列出追加制作的 2,111 个独立图标，按名称记录 Jelly 示例和展示站分类。refs 中保存 119 个 Jelly 原作的彩色渲染和真实拆层。计划表只说明选用哪张参考图，完成情况以 material/catalog.csv 的 icon 字段和独立 Git 提交为准。
 
-续做时先读取 material/catalog.csv，跳过已有作品的名称。首批和返工作品已对应 105 个主名称，另有 64 个同图同义的别名对照见 material/aliases.txt。验收主名称时一并关联别名。每次只把一个名称、对应的彩色参考、分层图与语义图交给一个全新上下文的子代理。
+续做时先读取 material/catalog.csv，跳过已有作品的名称。首批和返工作品已对应 101 个主名称，另有 64 个同图同义的别名对照见 material/aliases.txt。验收主名称时一并关联别名。每次只把一个名称、对应的彩色参考、分层图与语义图交给一个全新上下文的子代理。
+
+首批 100 个作品全部保留。Invite 的加号在右侧，对应 person_add_alt。左侧加号版 person_add 单独绘制。使用原目录名 Pause、Music、Plan、Code 仍可访问首批设计。使用官方名称 pause、music_note、checklist、code 可找到双竖条、单音符、两行清单和双尖括号版本。
 
 运行 `uv run --with pillow python audit_material.py` 可只读核对已提交作品的资源、两轮生成稿是否重复、示例和图层来源、别名、分类及本地预览索引。输出分别统计作品数、已覆盖名称、已关联别名、剩余名称与仍需独立制作的作品数。
 
