@@ -458,5 +458,6 @@ const gallery = {
   "mi_people_alt": [3, "people_alt"],
   "mi_people_outline": [3, "people_outline"],
   "mi_group_off": [3, "group_off"],
-  "mi_group_work": [3, "group_work"]
+  "mi_group_work": [3, "group_work"],
+  "mi_groups": [3, "groups"]
 }

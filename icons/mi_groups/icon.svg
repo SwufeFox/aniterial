@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_groups" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_groups .lead { --motion:mi_groups_pop; --pivot:12px 19.4px }
+    .mi_groups .front { --motion:mi_groups_lift; --pivot:12px 8.2px }
+    .mi_groups .side { --motion:mi_groups_gather; --pivot:5.4px 17.45px }
+    .mi_groups .left { --motion:mi_groups_nodLeft; --pivot:5.4px 9.5px }
+    .mi_groups .right { --motion:mi_groups_nodRight; --pivot:5.4px 9.5px }
+    .mi_groups .play, svg.mi_groups:hover .replay {
+      transform-origin:var(--pivot);
+      animation:var(--motion) .8s cubic-bezier(.35,0,.25,1);
+    }
+    @keyframes mi_groups_pop {
+      0%,86%,100% { transform:none }
+      12% { transform:scale(1.07,.89) }
+      31% { transform:translateY(-.9px) scale(.96,1.045) }
+      49% { transform:scale(1.06,.93) }
+      64% { transform:translateY(-.25px) scale(.985,1.02) }
+      76% { transform:scale(1.01,.99) }
+    }
+    @keyframes mi_groups_lift {
+      0%,80%,100% { transform:none }
+      16% { transform:translateY(.42px) scale(1.045,.94) }
+      35% { transform:translateY(-.23px) scale(.98,1.035) }
+      53% { transform:translateY(.45px) scale(1.05,.94) }
+      68% { transform:translateY(-.14px) }
+    }
+    @keyframes mi_groups_gather {
+      0%,8%,88%,100% { transform:none }
+      26% { transform:translate(-.7px,.58px) scale(.925,.9) }
+      45% { transform:translate(.38px,-.62px) scale(.97,1.045) }
+      61% { transform:translate(-.13px,.12px) scale(1.035,.95) }
+      75% { transform:translate(.07px,-.12px) scale(.99,1.015) }
+    }
+    @keyframes mi_groups_nodLeft {
+      0%,27%,83%,100% { transform:none }
+      42% { transform:translateY(-.4px) }
+      56% { transform:translate(.25px,.65px) scale(1.07,.88) }
+      69% { transform:translateY(-.24px) scale(.98,1.035) }
+    }
+    @keyframes mi_groups_nodRight {
+      0%,41%,100% { transform:none }
+      55% { transform:translateY(-.4px) }
+      69% { transform:translate(.25px,.65px) scale(1.07,.88) }
+      83% { transform:translateY(-.24px) scale(.98,1.035) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_groups .play, svg.mi_groups:hover .replay { animation:none }
+    }
+  </style>
+  <g fill="#85CEFF">
+    <g class="side play">
+      <g class="replay">
+        <path d="M1.5 16c0-2 1.81-3.55 3.9-3.55S9.3 14 9.3 16c0 .95-.59 1.45-1.53 1.45H3.03C2.09 17.45 1.5 16.95 1.5 16Z"/>
+        <g class="left play">
+          <g class="replay"><circle cx="5.4" cy="9.5" r="2.2"/></g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="side play">
+        <g class="replay">
+          <path d="M1.5 16c0-2 1.81-3.55 3.9-3.55S9.3 14 9.3 16c0 .95-.59 1.45-1.53 1.45H3.03C2.09 17.45 1.5 16.95 1.5 16Z"/>
+          <g class="right play">
+            <g class="replay"><circle cx="5.4" cy="9.5" r="2.2"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="lead play" fill="#48B5FF">
+    <g class="replay">
+      <path d="M5.65 17.45c0-2.88 2.94-4.85 6.35-4.85s6.35 1.97 6.35 4.85c0 1.29-.74 1.95-2.07 1.95H7.72c-1.33 0-2.07-.66-2.07-1.95Z"/>
+      <g class="front play">
+        <g class="replay"><circle cx="12" cy="8.2" r="3.5"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
