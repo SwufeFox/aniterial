@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_calendar_view_month">
+  <style>
+    .mi_calendar_view_month_panel {
+      transform-origin: 12px 12px;
+      animation: mi_calendar_view_month_settle 800ms ease-in-out;
+    }
+    .mi_calendar_view_month_cell {
+      animation: mi_calendar_view_month_open 460ms ease-in-out var(--mi_calendar_view_month_delay);
+    }
+    svg.mi_calendar_view_month:hover .mi_calendar_view_month_panel { animation-name: mi_calendar_view_month_land }
+    svg.mi_calendar_view_month:hover .mi_calendar_view_month_cell { animation-name: mi_calendar_view_month_reopen }
+    @keyframes mi_calendar_view_month_settle {
+      0%,100% { transform: none }
+      14% { transform: translateY(-1.35px) scale(.97,1.04) }
+      30% { transform: translateY(.85px) scale(1.065,.88) }
+      48% { transform: translateY(-.55px) scale(.977,1.055) }
+      66% { transform: translateY(.24px) scale(1.018,.973) }
+      83% { transform: translateY(-.09px) scale(.994,1.009) }
+    }
+    @keyframes mi_calendar_view_month_land {
+      0%,100% { transform: none }
+      14% { transform: translateY(-1.35px) scale(.97,1.04) }
+      30% { transform: translateY(.85px) scale(1.065,.88) }
+      48% { transform: translateY(-.55px) scale(.977,1.055) }
+      66% { transform: translateY(.24px) scale(1.018,.973) }
+      83% { transform: translateY(-.09px) scale(.994,1.009) }
+    }
+    @keyframes mi_calendar_view_month_open {
+      0%,100% { transform: none }
+      32% { transform: scale(.78,.17) }
+      55% { transform: scale(.97,1.12) }
+      72% { transform: scale(1.055,.927) }
+      87% { transform: scale(.99,1.026) }
+    }
+    @keyframes mi_calendar_view_month_reopen {
+      0%,100% { transform: none }
+      32% { transform: scale(.78,.17) }
+      55% { transform: scale(.97,1.12) }
+      72% { transform: scale(1.055,.927) }
+      87% { transform: scale(.99,1.026) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_calendar_view_month_panel, .mi_calendar_view_month_cell { animation: none !important }
+    }
+  </style>
+  <g class="mi_calendar_view_month_panel">
+    <path fill="#C73C00" d="M1.7 16.9H22.3V18.1A2.3 2.3 0 0 1 20 20.4H4A2.3 2.3 0 0 1 1.7 18.1Z"/>
+    <rect x="1.7" y="3.6" width="20.6" height="16.15" rx="2.3" fill="#FF602D"/>
+    <g fill="#FFF">
+      <g class="mi_calendar_view_month_cell" style="transform-origin:6.1px 8.25px;--mi_calendar_view_month_delay:0ms">
+        <rect x="3.9" y="5.55" width="4.4" height="5.4" rx="1.05"/>
+      </g>
+      <g class="mi_calendar_view_month_cell" style="transform-origin:12px 8.25px;--mi_calendar_view_month_delay:136ms">
+        <rect x="9.8" y="5.55" width="4.4" height="5.4" rx="1.05"/>
+      </g>
+      <g class="mi_calendar_view_month_cell" style="transform-origin:17.9px 8.25px;--mi_calendar_view_month_delay:272ms">
+        <rect x="15.7" y="5.55" width="4.4" height="5.4" rx="1.05"/>
+      </g>
+      <g class="mi_calendar_view_month_cell" style="transform-origin:6.1px 15.1px;--mi_calendar_view_month_delay:68ms">
+        <rect x="3.9" y="12.4" width="4.4" height="5.4" rx="1.05"/>
+      </g>
+      <g class="mi_calendar_view_month_cell" style="transform-origin:12px 15.1px;--mi_calendar_view_month_delay:204ms">
+        <rect x="9.8" y="12.4" width="4.4" height="5.4" rx="1.05"/>
+      </g>
+      <g class="mi_calendar_view_month_cell" style="transform-origin:17.9px 15.1px;--mi_calendar_view_month_delay:340ms">
+        <rect x="15.7" y="12.4" width="4.4" height="5.4" rx="1.05"/>
+      </g>
+    </g>
+  </g>
+</svg>
