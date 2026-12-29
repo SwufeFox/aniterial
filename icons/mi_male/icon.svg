@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_male" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    svg.mi_male .stem { --mi_male-motion: mi_male_extend }
+    svg.mi_male .point { --mi_male-motion: mi_male_project }
+    svg.mi_male .wings { --mi_male-motion: mi_male_flex }
+    svg.mi_male .ring { --mi_male-motion: mi_male_spring }
+    svg.mi_male .play, svg.mi_male .replay { transform-origin: 13px 11px }
+    svg.mi_male .wings, svg.mi_male .wings > .replay { transform-origin: 21px 3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_male .play, svg.mi_male:hover .replay {
+        animation: var(--mi_male-motion) .8s cubic-bezier(.36,0,.24,1) both;
+      }
+      svg.mi_male:hover .play { animation-duration: 0s }
+    }
+    @keyframes mi_male_extend {
+      0%, 100% { transform: rotate(-45deg) scaleX(1) rotate(45deg) }
+      23% { transform: rotate(-45deg) scaleX(.58) rotate(45deg) }
+      43% { transform: rotate(-45deg) scaleX(1.1) rotate(45deg) }
+      61% { transform: rotate(-45deg) scaleX(.92) rotate(45deg) }
+      79% { transform: rotate(-45deg) scaleX(1.025) rotate(45deg) }
+    }
+    @keyframes mi_male_project {
+      0%, 100% { transform: translate(0,0) }
+      23% { transform: translate(-3.36px,3.36px) }
+      43% { transform: translate(.8px,-.8px) }
+      61% { transform: translate(-.64px,.64px) }
+      79% { transform: translate(.2px,-.2px) }
+    }
+    @keyframes mi_male_flex {
+      0%, 10%, 100% { transform: scale(1) }
+      30% { transform: scale(.73) }
+      53% { transform: scale(1.14) }
+      71% { transform: scale(.94) }
+      87% { transform: scale(1.02) }
+    }
+    @keyframes mi_male_spring {
+      0%, 100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+      18% { transform: rotate(-45deg) scale(.82,1.15) rotate(45deg) }
+      38% { transform: rotate(-45deg) scale(1.12,.91) rotate(45deg) }
+      56% { transform: rotate(-45deg) scale(.94,1.06) rotate(45deg) }
+      74% { transform: rotate(-45deg) scale(1.025,.98) rotate(45deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#700AFF">
+    <g class="stem play">
+      <g class="replay"><path d="M13 11 21 3"/></g>
+    </g>
+    <g class="point play">
+      <g class="replay">
+        <g class="wings play">
+          <g class="replay"><path d="M16 3h5v5"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="ring play" stroke="#977AFF">
+    <g class="replay"><circle cx="8.75" cy="15.25" r="5.75"/></g>
+  </g>
+</svg>
