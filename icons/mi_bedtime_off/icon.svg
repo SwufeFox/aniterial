@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_bedtime_off" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_bedtime_off_drift {
+      19% { transform: translate(.16px,-.32px) rotate(-5deg) scale(.985,1.015) }
+      51% { transform: translate(-.12px,.3px) rotate(5deg) scale(1.043,.943) }
+      72% { transform: translate(0,-.15px) rotate(-1.6deg) scale(.982,1.022) }
+      87% { transform: rotate(.6deg) scale(1.008,.994) }
+    }
+    @keyframes mi_bedtime_off_draw {
+      0%,19% { stroke-dashoffset: 29; opacity: 0 }
+      24% { opacity: 1 }
+      64%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_bedtime_off_twinkle {
+      0%,36% { transform: none }
+      53% { transform: translate(.32px,-.32px) rotate(17deg) scale(1.13,.95) }
+      69% { transform: rotate(-13deg) scale(.64,.74) }
+      86% { transform: rotate(5deg) scale(1.09) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_bedtime_off_moon, svg.mi_bedtime_off:hover .mi_bedtime_off_moon_replay {
+        transform-origin: 12px 12px;
+        animation: mi_bedtime_off_drift .8s ease-in-out;
+      }
+      .mi_bedtime_off_slash, svg.mi_bedtime_off:hover .mi_bedtime_off_slash_replay {
+        animation: mi_bedtime_off_draw .8s cubic-bezier(.42,0,.26,1);
+      }
+      .mi_bedtime_off_star, svg.mi_bedtime_off:hover .mi_bedtime_off_star_replay {
+        transform-origin: 17.5px 6.45px;
+        animation: mi_bedtime_off_twinkle .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_bedtime_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_bedtime_off_slash">
+        <g class="mi_bedtime_off_slash_replay">
+          <path d="M3.2 3.5 20.8 21.1" stroke="black" stroke-width="4.8" stroke-linecap="round" stroke-dasharray="28 36"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_bedtime_off_gap)">
+    <g class="mi_bedtime_off_moon">
+      <g class="mi_bedtime_off_moon_replay">
+        <path fill="#895DF4" d="M10.5 1.86C11.66 1.69 12.2 2.53 11.69 3.61C11.04 4.97 10.72 6.16 10.75 7.38C10.84 11.96 14.17 15.73 18.35 16.24C19.62 16.39 20.04 17.19 19.22 18.39C17.53 20.75 14.81 22.07 11.86 22.07C6.22 22.07 1.82 17.65 1.82 12.06C1.82 6.93 5.65 2.58 10.5 1.86Z"/>
+        <path d="M4.54 12.25Q6.38 11.62 5.97 13.55M8.54 15.03 8.08 16.68" fill="none" stroke="#251852" stroke-width="1.68" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_bedtime_off_star">
+    <g class="mi_bedtime_off_star_replay">
+      <path fill="#FFAD29" d="M17.51 3.86C18.04 2.73 18.85 2.98 18.84 4.28C18.83 5.6 18.95 5.83 20.13 6.44C21.24 7.01 21 7.85 19.71 7.83C18.39 7.8 18.1 7.98 17.49 9.08C16.85 10.23 16.13 9.87 16.18 8.58C16.23 7.34 16.05 7.03 14.89 6.45C13.71 5.87 14.03 5.03 15.36 5.09C16.67 5.15 16.99 4.98 17.51 3.86Z"/>
+    </g>
+  </g>
+  <g class="mi_bedtime_off_slash">
+    <g class="mi_bedtime_off_slash_replay">
+      <path d="M3.2 3.5 20.8 21.1" stroke="#7954E8" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="28 36"/>
+    </g>
+  </g>
+</svg>
