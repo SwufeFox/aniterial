@@ -573,5 +573,6 @@ const gallery = {
   "mi_settings_brightness": [5, "settings_brightness", "settings_display"],
   "mi_settings_system_daydream": [5, "settings_system_daydream"],
   "mi_display_settings": [5, "display_settings"],
-  "mi_settings_overscan": [5, "settings_overscan"]
+  "mi_settings_overscan": [5, "settings_overscan"],
+  "mi_settings_voice": [5, "settings_voice"]
 }

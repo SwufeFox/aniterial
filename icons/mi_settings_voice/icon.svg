@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_settings_voice" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    .mi_settings_voice .swing { --motion: mi_settings_voice_swing; --pivot: 12px 17.6px }
+    .mi_settings_voice .capsule { --motion: mi_settings_voice_listen; --pivot: 12px 10px }
+    .mi_settings_voice .left { --motion: mi_settings_voice_left; --pivot: 8.4px 21.4px }
+    .mi_settings_voice .middle { --motion: mi_settings_voice_middle; --pivot: 12px 21.4px }
+    .mi_settings_voice .right { --motion: mi_settings_voice_right; --pivot: 15.6px 21.4px }
+    .mi_settings_voice .part, .mi_settings_voice .part > g { transform-origin: var(--pivot) }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_settings_voice .part, svg.mi_settings_voice:hover .part > g {
+        animation: var(--motion) .8s cubic-bezier(.36,0,.26,1);
+      }
+    }
+    @keyframes mi_settings_voice_swing {
+      0%,100% { transform: rotate(0) }
+      16% { transform: rotate(-11deg) }
+      38% { transform: rotate(10deg) }
+      57% { transform: rotate(-5deg) }
+      74% { transform: rotate(2.5deg) }
+      89% { transform: rotate(-.9deg) }
+    }
+    @keyframes mi_settings_voice_listen {
+      0%,100% { transform: rotate(0) scale(1) }
+      12% { transform: rotate(4deg) scale(1.09,.82) }
+      25% { transform: rotate(-4deg) scale(.95,1.045) }
+      42% { transform: rotate(-3deg) scale(1.07,.87) }
+      54% { transform: rotate(3deg) scale(.97,1.04) }
+      68% { transform: rotate(1deg) scale(1.03,.94) }
+      82% { transform: rotate(-1deg) scale(.99,1.015) }
+    }
+    @keyframes mi_settings_voice_left {
+      0%,14%,69%,100% { transform: translateY(0) scale(1) }
+      23% { transform: translateY(.18px) scale(1.09,.8) }
+      35% { transform: translateY(-.95px) scale(1.12,1.5) }
+      48% { transform: translateY(.2px) scale(1.16,.81) }
+      58% { transform: translateY(-.15px) scale(.97,1.1) }
+    }
+    @keyframes mi_settings_voice_middle {
+      0%,27%,83%,100% { transform: scale(1) }
+      36% { transform: scale(1.12,.77) }
+      48% { transform: scale(1.24,1.32) }
+      61% { transform: scale(1.14,.82) }
+      71% { transform: scale(.97,1.11) }
+    }
+    @keyframes mi_settings_voice_right {
+      0%,40%,100% { transform: translateY(0) scale(1) }
+      49% { transform: translateY(.18px) scale(1.09,.8) }
+      61% { transform: translateY(-.95px) scale(1.12,1.5) }
+      74% { transform: translateY(.2px) scale(1.16,.81) }
+      86% { transform: translateY(-.15px) scale(.97,1.1) }
+    }
+  </style>
+  <g class="part swing">
+    <g>
+      <rect x="10.95" y="15.4" width="2.1" height="3.6" rx="1.05" fill="#009960"/>
+      <path d="M6.25 8.25V10a5.75 5.75 0 0 0 11.5 0V8.25" fill="none" stroke="#22CA91" stroke-width="2.1" stroke-linecap="round"/>
+      <g class="part capsule">
+        <g>
+          <rect x="8.6" y="1.5" width="6.8" height="11.9" rx="3.4"/>
+          <path d="M15.4 6.5V10a3.4 3.4 0 0 1-5.44 2.72C13.18 12.88 15.23 10.14 15.4 6.5Z" fill="#009960"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="part left"><g><circle cx="8.4" cy="21.4" r="1.1"/></g></g>
+  <g class="part middle"><g><circle cx="12" cy="21.4" r="1.1" fill="#009960"/></g></g>
+  <g class="part right"><g><circle cx="15.6" cy="21.4" r="1.1"/></g></g>
+</svg>
