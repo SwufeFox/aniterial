@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_yard" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .mi_yard_move { transform-origin: 12px 9.4px }
+    .mi_yard_move > g { transform-origin: inherit }
+    .mi_yard_tile { --mi_yard_action: mi_yard_settle; transform-origin: 12px 22px }
+    .mi_yard_leaf { --mi_yard_action: mi_yard_unfold; transform-origin: 12px 19.25px; --mi_yard_span: 720ms }
+    .mi_yard_flower { --mi_yard_action: mi_yard_rise }
+    .mi_yard_petal { --mi_yard_action: mi_yard_open; --mi_yard_span: 680ms }
+    .mi_yard_center { --mi_yard_action: mi_yard_pulse }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_yard_move, svg.mi_yard:hover .mi_yard_move > g {
+        animation: var(--mi_yard_action) var(--mi_yard_span,800ms) cubic-bezier(.35,0,.26,1) var(--mi_yard_delay,0ms) backwards;
+      }
+    }
+    @keyframes mi_yard_settle {
+      0% { transform: scale(.96,.95) }
+      14% { transform: scale(1.035,.92) }
+      36% { transform: scale(.98,1.03) }
+      59% { transform: scale(1.012,.985) }
+      80% { transform: scale(.997,1.005) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_yard_unfold {
+      0% { transform: rotate(23deg) scale(.44) }
+      12% { transform: rotate(26deg) scale(.41) }
+      45% { transform: rotate(-8deg) scale(1.07) }
+      67% { transform: rotate(3deg) scale(.97) }
+      84% { transform: rotate(-1deg) scale(1.01) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes mi_yard_rise {
+      0% { transform: translateY(3.6px) rotate(-14deg) scale(.46) }
+      15% { transform: translateY(4px) rotate(-17deg) scale(.41,.35) }
+      51% { transform: translateY(-.25px) rotate(4deg) scale(1.015,1.05) }
+      73% { transform: translateY(.09px) rotate(-2deg) scale(1,.98) }
+      100% { transform: translateY(0) rotate(0deg) scale(1) }
+    }
+    @keyframes mi_yard_open {
+      0%, 19% { transform: scale(.65) }
+      55% { transform: scale(1.08) }
+      74% { transform: scale(.96) }
+      89% { transform: scale(1.012) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_yard_pulse {
+      0%, 30% { transform: scale(.62) }
+      63% { transform: scale(1.15) }
+      81% { transform: scale(.94) }
+      100% { transform: scale(1) }
+    }
+  </style>
+  <g class="mi_yard_move mi_yard_tile"><g>
+    <rect x="2" y="2" width="20" height="20" rx="4.2" fill="#339CFF"/>
+    <g class="mi_yard_move mi_yard_leaf"><g>
+      <path d="M12 19.25C9.1 19.35 6.63 17.6 5.98 15.02C5.79 14.25 6.26 13.78 7.04 13.91C9.81 14.37 11.9 16.46 12 19.25Z"/>
+    </g></g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="mi_yard_move mi_yard_leaf" style="--mi_yard_delay:60ms"><g>
+        <path d="M12 19.25C9.1 19.35 6.63 17.6 5.98 15.02C5.79 14.25 6.26 13.78 7.04 13.91C9.81 14.37 11.9 16.46 12 19.25Z"/>
+      </g></g>
+    </g>
+    <g class="mi_yard_move mi_yard_flower"><g>
+      <circle cx="12" cy="9.4" r="2.7"/>
+      <g class="mi_yard_move mi_yard_petal"><g>
+        <circle cx="12" cy="12.4" r="1.72"/>
+      </g></g>
+      <g class="mi_yard_move mi_yard_petal" style="--mi_yard_delay:40ms"><g>
+        <circle cx="9.4" cy="10.9" r="1.72"/>
+        <circle cx="14.6" cy="10.9" r="1.72"/>
+      </g></g>
+      <g class="mi_yard_move mi_yard_petal" style="--mi_yard_delay:80ms"><g>
+        <circle cx="9.4" cy="7.9" r="1.72"/>
+        <circle cx="14.6" cy="7.9" r="1.72"/>
+      </g></g>
+      <g class="mi_yard_move mi_yard_petal" style="--mi_yard_delay:120ms"><g>
+        <circle cx="12" cy="6.4" r="1.72"/>
+      </g></g>
+      <g class="mi_yard_move mi_yard_center"><g>
+        <circle cx="12" cy="9.4" r="1.68" fill="#0875EB"/>
+      </g></g>
+    </g></g>
+  </g></g>
+</svg>
