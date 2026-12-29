@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_webhook" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_webhook .hook { --motion:mi_webhook_hook; --time:.3s }
+    .mi_webhook .signal {
+      --motion:mi_webhook_send; --time:.22s; --ease:linear;
+      stroke:#7648ED; stroke-dasharray:22 112; stroke-dashoffset:25
+    }
+    .mi_webhook .dot { --motion:mi_webhook_catch; --time:.22s }
+    .mi_webhook .start { --motion:mi_webhook_return; --time:.8s }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_webhook .part, svg.mi_webhook:hover .part > g {
+        transform-origin:var(--at);
+        animation:var(--motion) var(--time) var(--ease,ease-in-out) var(--delay,0s)
+      }
+    }
+    @keyframes mi_webhook_send {
+      from { stroke-dashoffset:25 }
+      to { stroke-dashoffset:-103 }
+    }
+    @keyframes mi_webhook_hook {
+      0%,100% { transform:none }
+      24% { transform:scale(.96,.955) rotate(-1deg) }
+      57% { transform:scale(1.047,1.055) rotate(1.5deg) }
+      80% { transform:scale(.985,.99) }
+    }
+    @keyframes mi_webhook_catch {
+      0%,100% { transform:none }
+      22% { transform:scale(1.19,.78) }
+      51% { transform:scale(.93,1.23) }
+      78% { transform:scale(1.06,.95) }
+    }
+    @keyframes mi_webhook_return {
+      0%,27%,73%,100% { transform:none }
+      5%,78% { transform:scale(1.19,.78) }
+      12%,85% { transform:scale(.93,1.23) }
+      19%,93% { transform:scale(1.06,.95) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke="#977AFF" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round">
+    <g class="part hook" style="--at:12px 7px">
+      <g>
+        <path id="mi_webhook_right" pathLength="100" d="M12 7 15.45 13.33A4 4 0 1 1 15.4 20.34"/>
+        <g class="part signal"><g><use href="#mi_webhook_right"/></g></g>
+      </g>
+    </g>
+    <g class="part hook" style="--at:17.35px 16.85px;--delay:.21s">
+      <g>
+        <path id="mi_webhook_left" pathLength="100" d="M17.35 16.85H10.65A4 4 0 1 1 4.73 13.34"/>
+        <g class="part signal"><g><use href="#mi_webhook_left"/></g></g>
+      </g>
+    </g>
+    <g class="part hook" style="--at:6.65px 16.85px;--delay:.42s">
+      <g>
+        <path id="mi_webhook_top" pathLength="100" d="M6.65 16.85 10.08 10.51A4 4 0 1 1 15.93 6.25"/>
+        <g class="part signal"><g><use href="#mi_webhook_top"/></g></g>
+      </g>
+    </g>
+  </g>
+  <g fill="#7648ED">
+    <g class="part start" style="--at:12px 7px"><g><circle cx="12" cy="7" r="1.62"/></g></g>
+    <g class="part dot" style="--at:17.35px 16.85px;--delay:.165s"><g><circle cx="17.35" cy="16.85" r="1.62"/></g></g>
+    <g class="part dot" style="--at:6.65px 16.85px;--delay:.375s"><g><circle cx="6.65" cy="16.85" r="1.62"/></g></g>
+  </g>
+</svg>
