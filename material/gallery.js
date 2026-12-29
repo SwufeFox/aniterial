@@ -1191,5 +1191,6 @@ const gallery = {
   "mi_fiber_smart_record": [4, "fiber_smart_record"],
   "mi_emergency_recording": [4, "emergency_recording"],
   "mi_movie": [4, "movie"],
-  "mi_movie_creation": [4, "movie_creation"]
+  "mi_movie_creation": [4, "movie_creation"],
+  "mi_movie_edit": [4, "movie_edit"]
 }
