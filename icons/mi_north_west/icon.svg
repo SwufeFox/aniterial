@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_north_west" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_north_west_flight {
+      0%, 100% { transform: translate(0, 0) }
+      18% { transform: translate(3px, 3px) }
+      41% { transform: translate(-2px, -2px) }
+      65% { transform: translate(.62px, .62px) }
+      82% { transform: translate(-.22px, -.22px) }
+    }
+    @keyframes mi_north_west_shaft {
+      0%, 100% { transform: rotate(45deg) scale(1) rotate(-45deg) }
+      18% { transform: rotate(45deg) scale(.82, 1.1) rotate(-45deg) }
+      41% { transform: rotate(45deg) scale(1.16, .94) rotate(-45deg) }
+      56% { transform: rotate(45deg) scale(.89, 1.06) rotate(-45deg) }
+      74% { transform: rotate(45deg) scale(1.045, .98) rotate(-45deg) }
+      89% { transform: rotate(45deg) scale(.985, 1.01) rotate(-45deg) }
+    }
+    @keyframes mi_north_west_head {
+      0%, 100% { transform: scale(1) }
+      18% { transform: scale(.87) }
+      36% { transform: scale(.95) }
+      49% { transform: scale(1.105) }
+      69% { transform: scale(.96) }
+      85% { transform: scale(1.015) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_north_west .flight { --motion: mi_north_west_flight }
+      svg.mi_north_west .shaft { --motion: mi_north_west_shaft }
+      svg.mi_north_west .head { --motion: mi_north_west_head }
+      svg.mi_north_west .move, svg.mi_north_west:hover .replay {
+        transform-origin: 4.5px 4.5px;
+        animation: var(--motion) .8s cubic-bezier(.43, 0, .32, 1);
+      }
+      svg.mi_north_west:hover .move { animation-duration: 0s }
+    }
+  </style>
+  <g class="move flight">
+    <g class="replay">
+      <g class="move shaft">
+        <path class="replay" stroke="#339CFF" d="M5.4 5.4 19.5 19.5"/>
+      </g>
+      <g class="move head">
+        <path class="replay" stroke="#0085FF" d="M4.5 12.5V4.5H12.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
