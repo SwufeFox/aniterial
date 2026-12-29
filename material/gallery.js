@@ -1185,5 +1185,6 @@ const gallery = {
   "mi_subtitles_off": [4, "subtitles_off"],
   "mi_explicit": [4, "explicit"],
   "mi_high_quality": [4, "high_quality"],
-  "mi_fiber_new": [4, "fiber_new"]
+  "mi_fiber_new": [4, "fiber_new"],
+  "mi_fiber_pin": [4, "fiber_pin"]
 }
