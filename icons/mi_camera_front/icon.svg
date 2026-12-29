@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_camera_front" fill="#977AFF">
+  <style>
+    .mi_camera_front_phone { --move-front: mi_camera_front_frame; transform-origin: 12px 18.6px }
+    .mi_camera_front_head { --move-front: mi_camera_front_focus; transform-origin: 12px 7.4px }
+    .mi_camera_front_bust { --move-front: mi_camera_front_rise; transform-origin: 12px 17px }
+    .mi_camera_front_arrow { --move-front: mi_camera_front_slide; transform-origin: 9px 21.2px }
+    .mi_camera_front_dash { --move-front: mi_camera_front_skip; transform-origin: 16.7px 21.2px }
+    .mi_camera_front_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_camera_front:hover .mi_camera_front_part { transform: none !important }
+      svg.mi_camera_front .mi_camera_front_part,
+      svg.mi_camera_front:hover .mi_camera_front_part > g {
+        animation: var(--move-front) .8s cubic-bezier(.36,0,.22,1) both;
+      }
+    }
+    @keyframes mi_camera_front_frame {
+      0%, 88%, 100% { transform: none }
+      18% { transform: scale(1.06,.93) }
+      41% { transform: scale(.975,1.036) }
+      62% { transform: scale(1.018,.985) }
+    }
+    @keyframes mi_camera_front_focus {
+      0%, 94%, 100% { transform: none }
+      15% { transform: translateY(.72px) scale(.84,.75) }
+      40% { transform: translateY(-.28px) scale(1.26) }
+      63% { transform: translateY(.16px) scale(.94) }
+      79% { transform: scale(1.035) }
+    }
+    @keyframes mi_camera_front_rise {
+      0%, 7%, 100% { transform: none }
+      24% { transform: scale(1.035,.81) }
+      48% { transform: scale(1.075,1.1) }
+      70% { transform: scale(1,.965) }
+      86% { transform: scale(1,1.018) }
+    }
+    @keyframes mi_camera_front_slide {
+      0%, 6%, 100% { transform: none }
+      23% { transform: translateX(-1.25px) scale(.85,1.045) }
+      46% { transform: translateX(2.45px) scale(1.07,.91) }
+      70% { transform: translateX(-.37px) scale(.95,1.025) }
+      86% { transform: translateX(.15px) }
+    }
+    @keyframes mi_camera_front_skip {
+      0%, 28%, 100% { transform: none }
+      46% { transform: translateX(2.05px) scale(.71,1.13) }
+      56% { transform: translateX(3.2px) scale(1.08,.92) }
+      77% { transform: translateX(-.31px) scale(.93,1.05) }
+      90% { transform: translateX(.1px) }
+    }
+  </style>
+  <g class="mi_camera_front_part mi_camera_front_phone">
+    <g>
+      <rect x="5.1" y="1.4" width="13.8" height="17.2" rx="2.65"/>
+      <rect x="7" y="3.3" width="10" height="13.4" rx="1.25" fill="#FFF"/>
+      <g class="mi_camera_front_part mi_camera_front_head">
+        <g><circle cx="12" cy="7.4" r="2.15"/></g>
+      </g>
+      <g class="mi_camera_front_part mi_camera_front_bust">
+        <g>
+          <path d="M6.8 17v-2.45c0-2.15 2.99-3.4 5.2-3.4s5.2 1.25 5.2 3.4V17Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#6938F5">
+    <g class="mi_camera_front_part mi_camera_front_arrow">
+      <g>
+        <path d="M6 20.3h4v-.43c0-.5.54-.76.94-.45l2.06 1.34a.55.55 0 0 1 0 .88l-2.06 1.34c-.4.31-.94.05-.94-.45v-.43H6a.9.9 0 0 1 0-1.8Z"/>
+      </g>
+    </g>
+    <g class="mi_camera_front_part mi_camera_front_dash">
+      <g><rect x="14.5" y="20.3" width="4.4" height="1.8" rx=".9"/></g>
+    </g>
+  </g>
+</svg>
