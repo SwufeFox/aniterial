@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_villa" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_villa_rise {
+      0% { transform: scale(1.025,.82) }
+      10% { transform: scale(1.045,.75) }
+      37% { transform: scale(.984,1.052) }
+      54% { transform: scale(1.012,.975) }
+      70% { transform: scale(.996,1.008) }
+      85%,100% { transform: none }
+    }
+    @keyframes mi_villa_build {
+      0%,15% { transform: scale(1.02,.7) }
+      24% { transform: scale(1.05,.63) }
+      50% { transform: scale(.97,1.085) }
+      66% { transform: scale(1.025,.955) }
+      81% { transform: scale(.994,1.014) }
+      96%,100% { transform: none }
+    }
+    @keyframes mi_villa_open {
+      0%,36% { transform: scale(.55,.62) }
+      62% { transform: scale(1.24,1.12) }
+      77% { transform: scale(.93,.96) }
+      89% { transform: scale(1.025,1.01) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_villa_wall { transform-origin: 6px 22px; animation: mi_villa_rise .8s ease-in-out }
+      .mi_villa_gate { transform-origin: 15.4px 22px; animation: mi_villa_build .8s ease-in-out }
+      .mi_villa_door { transform-origin: 15.4px 22px; animation: mi_villa_open .8s ease-in-out }
+      svg.mi_villa:hover .mi_villa_part { transform: none !important }
+      svg.mi_villa:hover .mi_villa_part > g { transform-origin: inherit; animation: inherit }
+    }
+  </style>
+  <g class="mi_villa_part mi_villa_wall">
+    <g>
+      <path fill="#339CFF" d="M1.75 8.35C1.75 7.32 2.16 6.75 3.1 6.39L14.33 2.17C15.54 1.72 16.55 2.39 16.55 3.7V8.87Q16.55 9.45 15.97 9.45H7.78C6.79 9.45 6.25 9.99 6.25 10.98V22H3.94C2.49 22 1.75 21.26 1.75 19.81Z"/>
+    </g>
+  </g>
+  <g class="mi_villa_part mi_villa_gate">
+    <g>
+      <path fill="#0875EB" d="M8.5 13.48C8.5 12.25 9.1 11.65 10.33 11.65H17.65C17.65 10.38 18.68 9.35 19.95 9.35S22.25 10.38 22.25 11.65V19.82C22.25 21.26 21.51 22 20.07 22H10.68C9.24 22 8.5 21.26 8.5 19.82Z"/>
+      <g class="mi_villa_part mi_villa_door">
+        <g>
+          <path fill="#FFF" d="M14.1 22V17.6C14.1 16.87 14.66 16.3 15.4 16.3S16.7 16.87 16.7 17.6V22Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
