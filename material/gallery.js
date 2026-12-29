@@ -1332,5 +1332,6 @@ const gallery = {
   "mi_center_focus_strong": [4, "center_focus_strong"],
   "mi_center_focus_weak": [4, "center_focus_weak"],
   "mi_adjust": [4, "adjust"],
-  "mi_blur_circular": [4, "blur_circular"]
+  "mi_blur_circular": [4, "blur_circular"],
+  "mi_blur_linear": [4, "blur_linear"]
 }

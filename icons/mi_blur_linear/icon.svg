@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_blur_linear" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769" pointer-events="all">
+  <style>
+    .mi_blur_linear .mi_blur_linear_bars {
+      transform-origin: 12px 12px;
+      animation: mi_blur_linear_frame .8s ease-in-out;
+    }
+    .mi_blur_linear .mi_blur_linear_field circle {
+      transform-origin: var(--mi-blur-x) 12px;
+      animation: mi_blur_linear_focus .5s ease-in-out var(--mi-blur-delay);
+    }
+    .mi_blur_linear .mi_blur_linear_field circle:first-child { transform-origin: var(--mi-blur-x) 7.45px }
+    .mi_blur_linear .mi_blur_linear_field circle:last-child { transform-origin: var(--mi-blur-x) 16.55px }
+    svg.mi_blur_linear:hover .mi_blur_linear_bars { animation-name: mi_blur_linear_frame_again }
+    svg.mi_blur_linear:hover .mi_blur_linear_field circle { animation-name: mi_blur_linear_focus_again }
+
+    @keyframes mi_blur_linear_frame {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(.89,.92) }
+      31% { transform: scale(1.055,1.065) }
+      57% { transform: scale(.96,.97) }
+      79% { transform: scale(1.014,1.012) }
+    }
+    @keyframes mi_blur_linear_frame_again {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(.89,.92) }
+      31% { transform: scale(1.055,1.065) }
+      57% { transform: scale(.96,.97) }
+      79% { transform: scale(1.014,1.012) }
+    }
+    @keyframes mi_blur_linear_focus {
+      0%, 100% { transform: translateX(0) scale(1) }
+      17% { transform: translateX(-.34px) scale(.6,.78) }
+      39% { transform: translateX(.32px) scale(var(--mi-blur-peak)) }
+      61% { transform: translateX(-.1px) scale(.85,.95) }
+      80% { transform: translateX(.04px) scale(1.07,1.04) }
+    }
+    @keyframes mi_blur_linear_focus_again {
+      0%, 100% { transform: translateX(0) scale(1) }
+      17% { transform: translateX(-.34px) scale(.6,.78) }
+      39% { transform: translateX(.32px) scale(var(--mi-blur-peak)) }
+      61% { transform: translateX(-.1px) scale(.85,.95) }
+      80% { transform: translateX(.04px) scale(1.07,1.04) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_blur_linear .mi_blur_linear_bars,
+      .mi_blur_linear .mi_blur_linear_field circle { animation: none !important }
+    }
+  </style>
+  <g class="mi_blur_linear_bars">
+    <rect x="1.8" y="1.8" width="20.4" height="2.5" rx="1.25"/>
+    <rect x="1.8" y="19.7" width="20.4" height="2.5" rx="1.25"/>
+  </g>
+  <g class="mi_blur_linear_field">
+    <g style="--mi-blur-x:5.25px; --mi-blur-delay:0s; --mi-blur-peak:1.23,1.12">
+      <circle cx="5.25" cy="7.45" r="1.72"/>
+      <circle cx="5.25" cy="12" r="1.72"/>
+      <circle cx="5.25" cy="16.55" r="1.72"/>
+    </g>
+    <g fill="#977AFF" style="--mi-blur-x:10px; --mi-blur-delay:.1s; --mi-blur-peak:1.47,1.35">
+      <circle cx="10" cy="7.45" r="1.38"/>
+      <circle cx="10" cy="12" r="1.38"/>
+      <circle cx="10" cy="16.55" r="1.38"/>
+    </g>
+    <g fill="#977AFF" style="--mi-blur-x:14.75px; --mi-blur-delay:.2s; --mi-blur-peak:1.72,1.57">
+      <circle cx="14.75" cy="7.45" r="1.19"/>
+      <circle cx="14.75" cy="12" r="1.19"/>
+      <circle cx="14.75" cy="16.55" r="1.19"/>
+    </g>
+    <g style="--mi-blur-x:19.5px; --mi-blur-delay:.3s; --mi-blur-peak:2.38,2.2">
+      <circle cx="19.5" cy="7.45" r=".83"/>
+      <circle cx="19.5" cy="12" r=".83"/>
+      <circle cx="19.5" cy="16.55" r=".83"/>
+    </g>
+  </g>
+</svg>
