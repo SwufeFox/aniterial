@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_wheelchair_pickup">
+  <style>
+    @keyframes mi_wheelchair_pickup_arrive {
+      0% { transform:translateX(1.05px) }
+      41% { transform:translateX(-.85px) }
+      65% { transform:translateX(.24px) }
+      84% { transform:translateX(-.06px) }
+      100% { transform:none }
+    }
+    @keyframes mi_wheelchair_pickup_roll {
+      0% { transform:rotate(11.7deg) }
+      41% { transform:rotate(-9.45deg) }
+      65% { transform:rotate(2.7deg) }
+      84% { transform:rotate(-.65deg) }
+      100% { transform:none }
+    }
+    @keyframes mi_wheelchair_pickup_tip {
+      0% { transform:rotate(-1deg) }
+      22% { transform:rotate(3.5deg) scaleY(1.02) }
+      48% { transform:rotate(-4.6deg) scaleY(.934) }
+      70% { transform:rotate(1.7deg) scaleY(1.024) }
+      87% { transform:rotate(-.45deg) scaleY(.992) }
+      100% { transform:none }
+    }
+    @keyframes mi_wheelchair_pickup_shift {
+      0% { transform:skewX(-1.15deg) }
+      13% { transform:skewX(-2deg) scale(.99,1.012) }
+      51% { transform:skewX(3.2deg) scale(1.046,.946) }
+      73% { transform:skewX(-.9deg) scale(.986,1.02) }
+      88% { transform:skewX(.28deg) scale(1.005,.994) }
+      100% { transform:none }
+    }
+    @keyframes mi_wheelchair_pickup_nod {
+      0% { transform:translate(.42px,0) }
+      17% { transform:translate(.74px,-.22px) }
+      55% { transform:translate(-1.04px,.9px) }
+      76% { transform:translate(.32px,-.32px) }
+      90% { transform:translate(-.08px,.1px) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_wheelchair_pickup_chair { --mi_wheelchair_pickup_move:mi_wheelchair_pickup_arrive; transform-origin:13.1px 17.04px }
+      .mi_wheelchair_pickup_rim { --mi_wheelchair_pickup_move:mi_wheelchair_pickup_roll; transform-origin:13.1px 17.04px }
+      .mi_wheelchair_pickup_frame { --mi_wheelchair_pickup_move:mi_wheelchair_pickup_tip; transform-origin:13.65px 14.35px }
+      .mi_wheelchair_pickup_body { --mi_wheelchair_pickup_move:mi_wheelchair_pickup_shift; transform-origin:5.75px 22.2px }
+      .mi_wheelchair_pickup_head { --mi_wheelchair_pickup_move:mi_wheelchair_pickup_nod; transform-origin:5.75px 3.83px }
+      .mi_wheelchair_pickup_part > * { transform-origin:inherit }
+      .mi_wheelchair_pickup_part > *, svg.mi_wheelchair_pickup:hover .mi_wheelchair_pickup_part {
+        animation:var(--mi_wheelchair_pickup_move) .8s ease-in-out
+      }
+      svg.mi_wheelchair_pickup:hover .mi_wheelchair_pickup_part > * { animation-duration:0s }
+    }
+  </style>
+  <g fill="#977AFF">
+    <g class="mi_wheelchair_pickup_part mi_wheelchair_pickup_body">
+      <path d="M4.59 7.13H6.91C8.42 7.13 9.43 8.12 9.43 9.65V10.47Q9.43 11.01 8.99 11.33C7.08 12.68 5.98 14.7 5.98 17.04C5.98 18.76 6.54 20.13 7.54 21.39C7.86 21.8 7.64 22.2 7.12 22.2H5.12C4.35 22.2 3.91 21.73 3.91 20.95V15.39H3.49C2.59 15.39 2.07 14.85 2.07 13.95V9.65C2.07 8.12 3.08 7.13 4.59 7.13Z"/>
+    </g>
+    <g class="mi_wheelchair_pickup_part mi_wheelchair_pickup_head">
+      <circle cx="5.75" cy="3.83" r="2.26"/>
+    </g>
+  </g>
+  <g class="mi_wheelchair_pickup_part mi_wheelchair_pickup_chair" fill="none" stroke="#734EE8" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="mi_wheelchair_pickup_part mi_wheelchair_pickup_rim">
+        <path stroke-width="2.08" d="M10.13 14.18A4.12 4.12 0 1 0 17.12 17.94"/>
+      </g>
+      <g class="mi_wheelchair_pickup_part mi_wheelchair_pickup_frame">
+        <path stroke-width="2.2" d="M13.65 8.81V13.42Q13.65 14.35 14.58 14.35H18.03Q18.71 14.35 19.07 14.93L21.05 18.08"/>
+      </g>
+    </g>
+  </g>
+</svg>
