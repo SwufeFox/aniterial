@@ -1176,5 +1176,6 @@ const gallery = {
   "mi_cancel_presentation": [4, "cancel_presentation"],
   "mi_pause_presentation": [4, "pause_presentation"],
   "mi_video_label": [4, "video_label"],
-  "mi_video_settings": [4, "video_settings"]
+  "mi_video_settings": [4, "video_settings"],
+  "mi_video_stable": [4, "video_stable"]
 }

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_video_stable" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_video_stable_frame, .mi_video_stable_image, .mi_video_stable_replay {
+      transform-origin: 12px 12px;
+    }
+    @keyframes mi_video_stable_shake {
+      0%, 100% { transform: none }
+      10% { transform: translate(-.48px,.26px) rotate(-28deg) scale(.93,.96) }
+      22% { transform: translate(.33px,-.12px) rotate(8deg) scale(.96,.91) }
+      35% { transform: translate(-.28px,.19px) rotate(-18deg) scale(.99,.97) }
+      48% { transform: translate(.18px,-.13px) rotate(4deg) scale(.98) }
+      62% { transform: translate(-.09px,.06px) rotate(-6deg) scale(1.02,.99) }
+      76% { transform: rotate(1.7deg) }
+      88% { transform: rotate(-.6deg) }
+    }
+    @keyframes mi_video_stable_absorb {
+      0%, 5%, 100% { transform: none }
+      16% { transform: translate(-.24px,.25px) rotate(-4.5deg) scale(.97,1.055) }
+      28% { transform: translate(.21px,-.2px) rotate(3.2deg) scale(1.012,.974) }
+      42% { transform: translate(-.14px,.16px) rotate(-2.2deg) scale(.98,1.025) }
+      56% { transform: translate(.08px,-.09px) rotate(1.2deg) scale(1.014,.987) }
+      70% { transform: rotate(-.65deg) scale(.994,1.008) }
+      85% { transform: rotate(.25deg) scale(1.003,.998) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_video_stable_frame, svg.mi_video_stable:hover .mi_video_stable_frame > .mi_video_stable_replay {
+        animation: mi_video_stable_absorb .8s ease-in-out;
+      }
+      .mi_video_stable_image, svg.mi_video_stable:hover .mi_video_stable_image > .mi_video_stable_replay {
+        animation: mi_video_stable_shake .8s ease-in-out;
+      }
+      svg.mi_video_stable:hover > g { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_video_stable_frame">
+    <g class="mi_video_stable_replay">
+      <rect x="2.45" y="4.45" width="19.1" height="15.1" rx="3.2" fill="none" stroke="#339CFF" stroke-width="2.3"/>
+    </g>
+  </g>
+  <g class="mi_video_stable_image">
+    <g class="mi_video_stable_replay">
+      <rect x="5.25" y="7.75" width="13.5" height="8.5" rx="1.8" fill="#086FF0" transform="rotate(13 12 12)"/>
+    </g>
+  </g>
+</svg>
