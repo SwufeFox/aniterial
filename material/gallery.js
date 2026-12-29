@@ -924,5 +924,6 @@ const gallery = {
   "mi_sort": [1, "sort"],
   "mi_sort_by_alpha": [1, "sort_by_alpha"],
   "mi_file_open": [2, "file_open"],
-  "mi_file_present": [2, "file_present"]
+  "mi_file_present": [2, "file_present"],
+  "mi_upload_file": [2, "upload_file"]
 }

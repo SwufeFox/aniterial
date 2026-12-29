@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_upload_file">
+  <style>
+    .mi_upload_file .sheet { transform-origin:12px 12px; --move:mi_upload_file-sheet }
+    .mi_upload_file .fold { transform-origin:16.9px 5px; --move:mi_upload_file-fold }
+    .mi_upload_file .arrow { transform-origin:12px 14px; --move:mi_upload_file-arrow }
+    .mi_upload_file .start, svg.mi_upload_file:hover .replay {
+      animation:var(--move) .8s cubic-bezier(.32,0,.24,1) both
+    }
+    @keyframes mi_upload_file-sheet {
+      0%,100% { transform:none }
+      21% { transform:translateY(1.15px) scale(1.075,.89) }
+      43% { transform:translateY(-.16px) scale(.965,1.024) }
+      64% { transform:translateY(.47px) scale(1.032,.955) }
+      81% { transform:translateY(-.06px) scale(.99,1.012) }
+    }
+    @keyframes mi_upload_file-arrow {
+      0%,100% { transform:none }
+      17% { transform:translateY(1.4px) scale(1.1,.84) }
+      39% { transform:translateY(-3.45px) scale(.91,1.12) }
+      60% { transform:translateY(.68px) scale(1.07,.91) }
+      77% { transform:translateY(-.38px) scale(.98,1.04) }
+      90% { transform:translateY(.11px) }
+    }
+    @keyframes mi_upload_file-fold {
+      0%,13%,100% { transform:none }
+      23% { transform:translate(-.33px,.33px) }
+      45% { transform:translate(1.55px,-1.55px) }
+      68% { transform:translate(-.48px,.48px) }
+      84% { transform:translate(.17px,-.17px) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_upload_file .start, svg.mi_upload_file:hover .replay { animation:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_upload_file-page">
+      <path d="M7.2 1.5H13.4C14.48 1.5 15.26 1.86 16.03 2.63L19.27 5.87C20.04 6.64 20.4 7.42 20.4 8.5V18.9Q20.4 22.5 16.8 22.5H7.2Q3.6 22.5 3.6 18.9V5.1Q3.6 1.5 7.2 1.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="sheet start">
+    <g class="sheet replay">
+      <g clip-path="url(#mi_upload_file-page)">
+        <path fill="#339CFF" d="M3 1H21V23H3Z"/>
+        <g class="fold start">
+          <g class="fold replay">
+            <path fill="#A3D2FF" d="M13.4 0H22V8.5H15.9Q13.4 8.5 13.4 6Z"/>
+          </g>
+        </g>
+        <g class="arrow start">
+          <g class="arrow replay">
+            <path fill="#FFF" d="M11.29 9.55Q12 8.84 12.71 9.55L15.68 12.52C16.24 13.08 15.85 14 15.06 14H13.3V17.6A1.3 1.3 0 0 1 10.7 17.6V14H8.94C8.15 14 7.76 13.08 8.32 12.52Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
