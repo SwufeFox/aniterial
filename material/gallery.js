@@ -1383,5 +1383,6 @@ const gallery = {
   "mi_near_me_disabled": [7, "near_me_disabled"],
   "mi_explore_off": [7, "explore_off"],
   "mi_travel_explore": [7, "travel_explore"],
-  "mi_explore": [7, "explore"]
+  "mi_explore": [7, "explore"],
+  "mi_public_off": [7, "public_off"]
 }

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_public_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_public_off_bounce {
+      0% { transform:scale(.92,1.035) }
+      22% { transform:scale(1.045,.965) }
+      45% { transform:scale(1) }
+      65% { transform:translate(.15px,.33px) scale(1.032,.915) }
+      80% { transform:translate(-.1px,-.16px) scale(.98,1.028) }
+      100% { transform:none }
+    }
+    @keyframes mi_public_off_turn {
+      0% { transform:translateX(5.6px) scaleX(1.12) }
+      44% { transform:translateX(-.65px) scaleX(.9) }
+      61% { transform:translateX(.22px) scaleX(1.03) }
+      81%,100% { transform:none }
+    }
+    @keyframes mi_public_off_arrive {
+      0% { transform:translateX(5.6px) scaleX(.42) }
+      51% { transform:translateX(-.53px) scaleX(1.09) }
+      70% { transform:translateX(.18px) scaleX(.96) }
+      89%,100% { transform:none }
+    }
+    @keyframes mi_public_off_switch {
+      0%,31% { stroke-dashoffset:27; transform:scale(.86) }
+      65% { stroke-dashoffset:0; transform:scale(1.05) }
+      79% { stroke-dashoffset:0; transform:scale(.974) }
+      91% { stroke-dashoffset:0; transform:scale(1.01) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_public_off_ball,svg.mi_public_off:hover .mi_public_off_ballAgain {
+        transform-origin:12px 12px; animation:mi_public_off_bounce .8s ease-in-out
+      }
+      .mi_public_off_west,svg.mi_public_off:hover .mi_public_off_westAgain {
+        transform-origin:8px 12px; animation:mi_public_off_turn .8s ease-in-out
+      }
+      .mi_public_off_east,svg.mi_public_off:hover .mi_public_off_eastAgain {
+        transform-origin:18px 9px; animation:mi_public_off_arrive .8s ease-in-out
+      }
+      .mi_public_off_bar,svg.mi_public_off:hover .mi_public_off_barAgain {
+        transform-origin:3.8px 3.8px; animation:mi_public_off_switch .8s cubic-bezier(.42,0,.24,1)
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_public_off_rim">
+      <circle cx="12" cy="12" r="8.85"/>
+    </clipPath>
+    <mask id="mi_public_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="mi_public_off_bar" stroke="#000" stroke-width="4.25" stroke-linecap="round" stroke-dasharray="26 32">
+        <g class="mi_public_off_barAgain"><path d="M3.8 3.8 20.2 20.2"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_public_off_gap)">
+    <g class="mi_public_off_ball">
+      <g class="mi_public_off_ballAgain">
+        <circle cx="12" cy="12" r="10.25" fill="#48B5FF"/>
+        <g clip-path="url(#mi_public_off_rim)" fill="#fff">
+          <g class="mi_public_off_west">
+            <g class="mi_public_off_westAgain">
+              <path d="M3 8.8C4 6 7 3.8 9.1 3.8c1.7 0 1.25 1.15 2.65.88 1.9-.36 2.37 1.84.95 2.45L11.6 7.6c-.84.36-.52 1.4-1.62 1.69l-2.62.7c-1.62.43-.38 2.37-1.5 2.61C4.5 12.9 4 10.8 3 10.8Z"/>
+              <path d="M6.06 14.58c0-1.7 1.96-2.5 3.25-1.51l.85.66c.71.55 1.43.11 1.9 1.25.22.52 1.02.57 1.02 1.42 0 1.13-1.33 1.44-1.85 2.42-.5.96-.98 2.22-1.96 2.05-1.07-.19-1.08-2.12-1.08-3.24 0-1.27-2.13-.78-2.13-3.05Z"/>
+            </g>
+          </g>
+          <g class="mi_public_off_east">
+            <g class="mi_public_off_eastAgain">
+              <path d="M17.3 4.15c-1.97 0-2.98 2.26-1.46 3.08 1.53.82-.14 1.49.48 2.93.69 1.61 3.07.18 3.55 2.28.24 1.04 1.31 1.13 1.78.38L22 4Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_public_off_bar" stroke="#187EE0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 32">
+    <g class="mi_public_off_barAgain"><path d="M3.8 3.8 20.2 20.2"/></g>
+  </g>
+</svg>
