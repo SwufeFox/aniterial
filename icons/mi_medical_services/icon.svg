@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_medical_services">
+  <style>
+    .mi_medical_services_handle { transform-origin:12px 7px; --mi_medical_services_motion:mi_medical_services_pickup }
+    .mi_medical_services_case { transform-origin:12px 21.5px; --mi_medical_services_motion:mi_medical_services_carry }
+    .mi_medical_services_plus { transform-origin:12px 14.25px; --mi_medical_services_motion:mi_medical_services_bounce }
+    .mi_medical_services_load { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_medical_services_load, svg.mi_medical_services:hover .mi_medical_services_replay {
+        animation:var(--mi_medical_services_motion) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.mi_medical_services:hover .mi_medical_services_load { animation-duration:0s }
+    }
+    @keyframes mi_medical_services_pickup {
+      0%,100% { transform:none }
+      7% { transform:translateY(.52px) scale(1.04,.94) }
+      23% { transform:translateY(-1.86px) scale(.97,1.04) }
+      40% { transform:translate(.18px,-1.93px) scale(1.02,.99); animation-timing-function:ease-in }
+      57% { transform:translate(-.13px,-.16px) }
+      65% { transform:translateY(1.63px) scale(1.05,.92) }
+      76% { transform:translateY(-.88px) scale(.98,1.03) }
+      88% { transform:translateY(.28px) }
+    }
+    @keyframes mi_medical_services_carry {
+      0%,100% { transform:none }
+      9% { transform:scale(1.023,.963) }
+      20% { transform:translateY(-.05px) scale(.975,1.063); animation-timing-function:ease-out }
+      31% { transform:translate(.14px,-1.52px) rotate(2.8deg) scale(.961,1.049) }
+      40% { transform:translate(.17px,-2.43px) rotate(-.8deg) scale(1.018,.967); animation-timing-function:ease-in }
+      54% { transform:translate(-.19px,-1.3px) rotate(-2.8deg) scale(.988,1); animation-timing-function:ease-in }
+      62% { transform:scale(1.058,.894) }
+      74% { transform:translateY(-.45px) scale(.98,1.025) }
+      86% { transform:scale(1.012,.98) }
+    }
+    @keyframes mi_medical_services_bounce {
+      0%,10%,100% { transform:none }
+      24% { transform:translateY(.76px) scale(.94,1.07) }
+      44% { transform:translateY(-.86px) scale(1.08,.96) }
+      57% { transform:translateY(-.35px) scale(.98,1.06) }
+      66% { transform:translateY(1.07px) scale(1.16,.8) }
+      79% { transform:translateY(-.73px) scale(.98,1.13) }
+      91% { transform:translateY(.2px) scale(1.04,.97) }
+    }
+  </style>
+  <g class="mi_medical_services_handle mi_medical_services_replay">
+    <g class="mi_medical_services_load">
+      <path fill="#FF982C" d="M7 9.5V5.1A2.3 2.3 0 0 1 9.3 2.8H14.7A2.3 2.3 0 0 1 17 5.1V9.5H15V5.35A.55.55 0 0 0 14.45 4.8H9.55A.55.55 0 0 0 9 5.35V9.5Z"/>
+    </g>
+  </g>
+  <g class="mi_medical_services_case mi_medical_services_replay">
+    <g class="mi_medical_services_load">
+      <rect x="1.75" y="7" width="20.5" height="14.5" rx="3" fill="#FFC544"/>
+      <g class="mi_medical_services_plus mi_medical_services_replay" fill="#fff">
+        <g class="mi_medical_services_load">
+          <rect x="7" y="12.85" width="10" height="2.8" rx="1.4"/>
+          <rect x="10.6" y="9.25" width="2.8" height="10" rx="1.4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
