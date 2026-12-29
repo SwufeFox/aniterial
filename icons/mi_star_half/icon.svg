@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_star_half" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_star_half_spring {
+      0%   { transform: translateY(.7px) rotate(-6deg) scale(.89,.93) }
+      16%  { transform: translateY(.9px) rotate(-4deg) scale(1.03,.85) }
+      38%  { transform: translateY(-.3px) rotate(3deg) scale(.96,1.06) }
+      53%  { transform: rotate(2deg) scale(1.05,.95) }
+      71%  { transform: rotate(-1.4deg) scale(.98,1.025) }
+      86%  { transform: rotate(.5deg) scale(1.01,.99) }
+      100% { transform: none }
+    }
+    @keyframes mi_star_half_sweep {
+      0%,12% { transform: translateX(-10px) skewX(-6deg) }
+      51%    { transform: translateX(.65px) skewX(2deg) }
+      68%    { transform: translateX(-.24px) skewX(-1deg) }
+      84%,100% { transform: none }
+    }
+    @keyframes mi_star_half_wave {
+      0%,35% { transform: translateY(5px) }
+      60%    { transform: translateY(-.68px) rotate(5deg) }
+      77%    { transform: translateY(.28px) rotate(-3deg) }
+      91%    { transform: translateY(-.08px) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_star_half .star, svg.mi_star_half:hover .replay-star {
+        transform-origin: 12px 12px;
+        animation: mi_star_half_spring .8s ease-in-out both;
+      }
+      svg.mi_star_half .sweep, svg.mi_star_half:hover .replay-sweep {
+        transform-origin: 12px 12px;
+        animation: mi_star_half_sweep .8s cubic-bezier(.36,0,.25,1) both;
+      }
+      svg.mi_star_half .wave, svg.mi_star_half:hover .replay-wave {
+        transform-origin: 8px 18px;
+        animation: mi_star_half_wave .8s ease-in-out both;
+      }
+    }
+  </style>
+  <defs>
+    <path id="mi_star_half_shape" d="M12 3.08
+      C12.65 3.08 12.99 3.58 13.31 4.3 L14.85 7.66
+      Q15.13 8.27 15.83 8.34 L19.75 8.78
+      C21.45 8.96 21.77 10.14 20.56 11.31 L17.65 14.05
+      Q17.14 14.53 17.31 15.24 L18.15 19.04
+      C18.51 20.7 17.45 21.46 15.98 20.62 L12.63 18.78
+      Q12 18.44 11.37 18.78 L8.02 20.62
+      C6.55 21.46 5.49 20.7 5.85 19.04 L6.69 15.24
+      Q6.86 14.53 6.35 14.05 L3.44 11.31
+      C2.23 10.14 2.55 8.96 4.25 8.78 L8.17 8.34
+      Q8.87 8.27 9.15 7.66 L10.69 4.3
+      C11.01 3.58 11.35 3.08 12 3.08Z"/>
+    <clipPath id="mi_star_half_inside">
+      <use href="#mi_star_half_shape"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="replay-star">
+    <g class="star">
+      <use href="#mi_star_half_shape" fill="none" stroke="#FFC544" stroke-width="2.3" stroke-linejoin="round"/>
+      <g clip-path="url(#mi_star_half_inside)">
+        <g class="replay-sweep">
+          <g class="sweep">
+            <rect x="-4" width="16" height="24"/>
+            <g class="replay-wave">
+              <path class="wave" fill="#E1AB44" d="M5 15.6 C6.55 19.65 8.92 15.8 12 17.9 V23 H5Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
