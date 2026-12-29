@@ -19,12 +19,31 @@ header{position:sticky;top:0;background:var(--bg);z-index:3;height:94px;padding:
 .brand{font-size:26px;font-weight:600;letter-spacing:-1.2px;width:calc(var(--side) - 8px);padding:0;justify-content:flex-start}
 .brand:hover{background:transparent}
 .brand svg{width:37px;height:37px;stroke:none}
-.search{background:var(--panel);border-radius:40px;padding:0 20px;height:60px;flex:1;max-width:960px;gap:14px}
-.search:focus-within{box-shadow:inset 0 0 0 2px var(--blue)}
-.search input{flex:1;width:0;outline:0;font-size:16px;cursor:text}
+.search{background:var(--panel);border-radius:40px;padding:0 10px 0 20px;height:60px;flex:1;max-width:960px;gap:12px;transition:background .15s,box-shadow .15s}
+.search:hover{box-shadow:inset 0 0 0 1px var(--line)}
+.search:has(#q:focus){background:var(--bg);box-shadow:inset 0 0 0 2px var(--blue),0 4px 16px #075acb14}
+:root.dark .search:has(#q:focus){background:var(--panel);box-shadow:inset 0 0 0 2px var(--blue),0 4px 18px #00000047}
+.search>[data-i=search]{display:flex;color:var(--muted);transition:color .15s}
+.search:has(#q:focus)>[data-i=search]{color:var(--blue)}
+.search input{flex:1;width:0;min-width:0;height:100%;outline:0;font-size:16px;cursor:text}
 .search input::placeholder{color:var(--muted)}
-kbd{color:var(--muted);padding:2px 8px;border:1px solid var(--line);border-radius:6px}
-.sort{border-left:1px solid var(--line);padding-left:20px}
+kbd{color:var(--muted);background:var(--bg);font-size:12px;line-height:1;padding:5px 8px;border:1px solid var(--line);border-radius:8px;transition:opacity .15s}
+.search:has(#q:focus) kbd,.search:has(#q:not(:placeholder-shown)) kbd{opacity:0;pointer-events:none}
+.sort{position:relative;display:flex;align-items:center;gap:6px;padding-left:16px}
+.sort:before{content:'';position:absolute;left:0;width:1px;height:24px;background:var(--line)}
+.sort>span{color:var(--muted);font-size:13px;white-space:nowrap}
+.sort-btn{height:40px;padding:0 12px 0 14px;gap:6px;border-radius:999px;font-size:14px;font-weight:500;color:var(--ink)}
+.sort-btn svg{width:16px;height:16px;color:var(--muted);transition:transform .16s}
+.sort-btn[aria-expanded=true]{background:var(--selected);color:var(--on)}
+.sort-btn[aria-expanded=true] svg{color:var(--on);transform:rotate(180deg)}
+.sort-btn:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.sort-menu{position:absolute;top:calc(100% + 18px);right:0;min-width:160px;padding:6px;border-radius:20px;background:var(--bg);border:1px solid var(--line);box-shadow:0 12px 32px #1018291f,0 2px 6px #1018290d;display:flex;flex-direction:column;gap:2px;z-index:10}
+:root.dark .sort-menu{background:var(--panel);box-shadow:0 14px 36px #00000073}
+.sort-menu button{width:100%;justify-content:space-between;padding:9px 12px;border-radius:14px;font-size:14px;font-weight:450;gap:12px}
+.sort-menu button svg{width:16px;height:16px;opacity:0}
+.sort-menu button[aria-selected=true]{background:var(--selected);color:var(--on);font-weight:550}
+.sort-menu button[aria-selected=true] svg{opacity:1;color:var(--blue)}
+@media(prefers-reduced-motion:reduce){.search,.search>[data-i=search],kbd,.sort-btn svg{transition:none}}
 select{padding:6px 0}
 .tools{margin-left:auto}
 .round{width:44px;height:44px;padding:0}
@@ -86,7 +105,7 @@ body:has(dialog[open]){overflow:hidden}
 #options,#dismissFilters{display:none}
 #save[aria-pressed=true] svg,#favorites.active svg{fill:currentColor}
 @media(max-width:960px){
-header{padding:0 18px;gap:14px;height:80px}.brand{width:auto;font-size:22px}main{margin:0;padding:8px 20px 48px}.search{height:52px}.tools{gap:0}kbd{display:none}
+header{padding:0 18px;gap:14px;height:80px}.brand{width:auto;font-size:22px}main{margin:0;padding:8px 20px 48px}.search{height:52px;padding:0 8px 0 16px}.sort-btn{height:36px;padding:0 10px 0 12px}.sort-menu{top:calc(100% + 16px)}.tools{gap:0}kbd{display:none}
 aside{display:none}
 #options,#dismissFilters{display:flex}
 #drawer{inset:80px auto 14px 14px;margin:0;padding:0;width:var(--side);max-width:88vw;height:auto;max-height:none;border-radius:24px;background:var(--panel);overscroll-behavior:contain}
@@ -96,14 +115,14 @@ aside{display:none}
 }
 @media(max-width:680px){
 #drawer{top:12px}
-header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex-basis:100%;height:46px;padding:0 14px}.brand svg{width:30px;height:30px}.sort{padding-left:8px}.sort span{display:none}.sort select{font-size:12px}h1{font-size:18px;gap:6px}#count{font-size:12px}#play{padding:8px 12px;font-size:13px}main{padding:5px 12px 48px}.bar{padding:0 5px;margin-bottom:4px}#grid{grid-template-columns:repeat(auto-fill,minmax(max(90px,calc(var(--size) + 26px)),1fr));gap:4px}.tile{min-height:calc(var(--size) + 68px);gap:14px}.tile span{font-size:12px}dialog{margin:auto auto 8px}
+header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex-basis:100%;height:46px;padding:0 7px 0 14px;gap:8px}.brand svg{width:30px;height:30px}.sort{padding-left:10px}.sort>span{display:none}.sort-btn{height:32px;padding:0 10px;font-size:13px}.sort-menu{top:calc(100% + 14px)}h1{font-size:18px;gap:6px}#count{font-size:12px}#play{padding:8px 12px;font-size:13px}main{padding:5px 12px 48px}.bar{padding:0 5px;margin-bottom:4px}#grid{grid-template-columns:repeat(auto-fill,minmax(max(90px,calc(var(--size) + 26px)),1fr));gap:4px}.tile{min-height:calc(var(--size) + 68px);gap:14px}.tile span{font-size:12px}dialog{margin:auto auto 8px}
 }
 </style>
 <header>
 <button id="options" class="round" aria-label="筛选和显示设置" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" data-i="tune"></button>
 <button class="brand" id="home" aria-label="Aniterial 首页"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="7" fill="#4285ff"/><path d="M19 10a7 7 0 1 1 14 0v7H19Z" fill="#ff6758"/><path d="M3 26a7 7 0 0 1 7-7h7v14h-7a7 7 0 0 1-7-7" fill="#ffbc12"/><rect x="19" y="19" width="14" height="14" rx="4" fill="#06bd8c"/></svg>Aniterial</button>
 <div class="search"><span data-i="search"></span><input id="q" type="search" placeholder="搜索图标" aria-label="搜索图标" autocomplete="off"><kbd>/</kbd>
-<label class="sort"><span>排序</span><select id="sort" aria-label="排序"><option value="az">名称 A–Z</option><option value="za">名称 Z–A</option><option value="category">按分类</option><option value="recent">最近添加</option></select></label></div>
+<div class="sort"><span id="sortLabel">排序</span><button type="button" id="sortBtn" class="sort-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="sortLabel sortText"><span id="sortText">名称 A–Z</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button><div id="sortMenu" class="sort-menu" role="listbox" aria-labelledby="sortLabel" hidden></div><select id="sort" aria-label="排序" hidden><option value="az">名称 A–Z</option><option value="za">名称 Z–A</option><option value="category">按分类</option><option value="recent">最近添加</option></select></div></div>
 <div class="tools"><button id="favorites" class="round" data-i="heart" title="我的收藏" aria-label="我的收藏"></button><button id="theme" class="round" title="切换主题" aria-label="切换主题"></button></div>
 </header>
 <dialog id="drawer" aria-labelledby="settingsTitle"></dialog>
@@ -785,7 +804,7 @@ el('home').onclick=el('clear').onclick=()=>{q.value='';batch.value='0';updateLin
 function resize(){el('value').textContent=size.value+' px';grid.style.setProperty('--size',size.value+'px')}
 size.oninput=resize
 el('labels').onchange=()=>grid.classList.toggle('hideNames',!el('labels').checked)
-el('reset').onclick=()=>{size.value=48;resize();el('motion').checked=el('labels').checked=true;el('labels').onchange();sort.value='az';el('home').click()}
+el('reset').onclick=()=>{size.value=48;resize();el('motion').checked=el('labels').checked=true;el('labels').onchange();sort.value='az';syncSort();el('home').click()}
 el('play').onclick=()=>{
  stopPlaybackQueue()
  if(reduced.matches)return
@@ -836,16 +855,59 @@ drawer.onclick=e=>{
  const r=drawer.getBoundingClientRect()
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)drawer.close()
 }
+const sortBtn=el('sortBtn'), sortMenu=el('sortMenu'), sortText=el('sortText')
+const sortItems=[...sort.options].map(opt=>{
+ const b=document.createElement('button')
+ b.type='button'
+ b.setAttribute('role','option')
+ b.dataset.value=opt.value
+ b.innerHTML='<span>'+opt.textContent+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7.5"/></svg>'
+ b.onclick=()=>{
+  sort.value=opt.value
+  syncSort()
+  setSortOpen(false)
+  updateLink()
+  render()
+ }
+ sortMenu.append(b)
+ return b
+})
+function syncSort(){
+ const active=sort.selectedOptions[0]||sort.options[0]
+ sortText.textContent=active.textContent
+ sortItems.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.value===sort.value)))
+}
+function setSortOpen(open,focusItem=false){
+ sortMenu.hidden=!open
+ sortBtn.setAttribute('aria-expanded',String(open))
+ if(open&&focusItem)(sortItems.find(b=>b.dataset.value===sort.value)||sortItems[0]).focus()
+}
+sortBtn.onclick=()=>setSortOpen(sortMenu.hidden)
+sortBtn.onkeydown=e=>{
+ if(['ArrowDown','ArrowUp','Enter',' '].includes(e.key)){e.preventDefault();setSortOpen(true,true)}
+ else if(e.key==='Escape')setSortOpen(false)
+}
+sortMenu.onkeydown=e=>{
+ const i=sortItems.indexOf(document.activeElement)
+ if(e.key==='ArrowDown'){e.preventDefault();sortItems[(i+1)%sortItems.length].focus()}
+ else if(e.key==='ArrowUp'){e.preventDefault();sortItems[(i-1+sortItems.length)%sortItems.length].focus()}
+ else if(e.key==='Home'){e.preventDefault();sortItems[0].focus()}
+ else if(e.key==='End'){e.preventDefault();sortItems[sortItems.length-1].focus()}
+ else if(e.key==='Escape'){e.preventDefault();setSortOpen(false);sortBtn.focus()}
+ else if(e.key==='Tab')setSortOpen(false)
+}
+document.addEventListener('pointerdown',e=>{if(!sortMenu.hidden&&!e.target.closest('.sort'))setSortOpen(false)})
+$('.search>[data-i=search]').onclick=()=>q.focus()
 let typing
 q.oninput=()=>{
  render()
  clearTimeout(typing)
  typing=setTimeout(()=>updateLink(detail.open?current:null),250)
 }
-sort.onchange=()=>{updateLink();render()}
+sort.onchange=()=>{syncSort();updateLink();render()}
 batch.onchange=()=>{updateLink();choose(0)}
 document.onkeydown=e=>{
- if(e.key==='/'&&document.activeElement!==q&&!detail.open&&!drawer.open){e.preventDefault();q.focus()}
+ if(e.key==='/'&&document.activeElement!==q&&!detail.open&&!drawer.open){e.preventDefault();setSortOpen(false);q.focus()}
 }
 function respectMotionPreference(){
  stopPlaybackQueue()
@@ -868,6 +930,7 @@ for(const field of [sort,batch]){
  const value=params.get(field.id)
  if([...field.options].some(o=>o.value===value))field.value=value
 }
+syncSort()
 q.value=params.get('q')||''
 render()
 const requested=params.get('icon')
