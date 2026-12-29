@@ -844,5 +844,6 @@ const gallery = {
   "mi_radar": [4, "radar"],
   "mi_airplanemode_active": [4, "airplanemode_active", "airplanemode_on"],
   "mi_airplanemode_inactive": [4, "airplanemode_inactive", "airplanemode_off"],
-  "mi_sync_alt": [1, "sync_alt"]
+  "mi_sync_alt": [1, "sync_alt"],
+  "mi_sync_disabled": [1, "sync_disabled"]
 }

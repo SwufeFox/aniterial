@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sync_disabled" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_sync_disabled .wheel { transform-origin:12px 12px; animation:mi_sync_disabled_spin .8s both }
+    svg.mi_sync_disabled .tip { transform-origin:7.1px 18.3px; animation:mi_sync_disabled_tap .8s both }
+    svg.mi_sync_disabled .cut { animation:mi_sync_disabled_cut .8s both }
+    svg.mi_sync_disabled .strike { transform-origin:12px 12px; animation:mi_sync_disabled_draw .8s both }
+    svg.mi_sync_disabled:hover .wheel { animation-name:mi_sync_disabled_spin_hover }
+    svg.mi_sync_disabled:hover .tip { animation-name:mi_sync_disabled_tap_hover }
+    svg.mi_sync_disabled:hover .cut { animation-name:mi_sync_disabled_cut_hover }
+    svg.mi_sync_disabled:hover .strike { animation-name:mi_sync_disabled_draw_hover }
+    @keyframes mi_sync_disabled_spin {
+      0% { transform:rotate(156deg) scale(.86) }
+      12% { transform:rotate(162deg) scale(.82,.87) }
+      36% { transform:rotate(22deg) scale(.87) }
+      49% { transform:rotate(-8deg) scale(.96,1.035) }
+      62% { transform:rotate(4deg) scale(1.04,.955) }
+      78% { transform:rotate(-1.6deg) scale(.99,1.015) }
+      100% { transform:rotate(0) scale(1) }
+    }
+    @keyframes mi_sync_disabled_spin_hover {
+      0% { transform:rotate(156deg) scale(.86) }
+      12% { transform:rotate(162deg) scale(.82,.87) }
+      36% { transform:rotate(22deg) scale(.87) }
+      49% { transform:rotate(-8deg) scale(.96,1.035) }
+      62% { transform:rotate(4deg) scale(1.04,.955) }
+      78% { transform:rotate(-1.6deg) scale(.99,1.015) }
+      100% { transform:rotate(0) scale(1) }
+    }
+    @keyframes mi_sync_disabled_tap {
+      0%,44%,100% { transform:scale(1) }
+      54% { transform:scale(1.13,.83) }
+      67% { transform:scale(.93,1.11) }
+      82% { transform:scale(1.04,.965) }
+    }
+    @keyframes mi_sync_disabled_tap_hover {
+      0%,44%,100% { transform:scale(1) }
+      54% { transform:scale(1.13,.83) }
+      67% { transform:scale(.93,1.11) }
+      82% { transform:scale(1.04,.965) }
+    }
+    @keyframes mi_sync_disabled_cut {
+      0%,38% { transform:translate(-18px,-18px) }
+      74%,100% { transform:translate(0,0) }
+    }
+    @keyframes mi_sync_disabled_cut_hover {
+      0%,38% { transform:translate(-18px,-18px) }
+      74%,100% { transform:translate(0,0) }
+    }
+    @keyframes mi_sync_disabled_draw {
+      0%,38% { opacity:0; stroke-dashoffset:26 }
+      42% { opacity:1 }
+      74% { stroke-dashoffset:0; transform:scale(1.052) }
+      86% { transform:scale(.977) }
+      100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+    @keyframes mi_sync_disabled_draw_hover {
+      0%,38% { opacity:0; stroke-dashoffset:26 }
+      42% { opacity:1 }
+      74% { stroke-dashoffset:0; transform:scale(1.052) }
+      86% { transform:scale(.977) }
+      100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_sync_disabled * { animation:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_sync_disabled_gap">
+      <path class="cut" d="M-40-43.65H80V80H-43.65V-40L21 24.65 24.65 21Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mi_sync_disabled_gap)" fill="#08B67F" stroke-linecap="round">
+    <g class="wheel">
+      <g>
+        <path d="M8.95 4.4A8.2 8.2 0 0 0 7.25 18.68" fill="none" stroke="#22CA91" stroke-width="3.25"/>
+        <g class="tip">
+          <path d="M4.42 21.7C3.5 21.7 3.05 20.59 3.7 19.94L8.56 15.08C9.22 14.42 10.33 14.9 10.33 15.82V20.52Q10.33 21.7 9.15 21.7Z"/>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)">
+        <path d="M8.95 4.4A8.2 8.2 0 0 0 7.25 18.68" fill="none" stroke="#22CA91" stroke-width="3.25"/>
+        <g class="tip">
+          <path d="M4.42 21.7C3.5 21.7 3.05 20.59 3.7 19.94L8.56 15.08C9.22 14.42 10.33 14.9 10.33 15.82V20.52Q10.33 21.7 9.15 21.7Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="strike" stroke="#08B67F" stroke-width="2.85" stroke-linecap="round" stroke-dasharray="26 30">
+    <path d="M3 3 21 21"/>
+  </g>
+</svg>
