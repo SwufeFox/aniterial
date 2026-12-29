@@ -1823,5 +1823,6 @@ const gallery = {
   "mi_biotech": [6, "biotech"],
   "mi_coronavirus": [6, "coronavirus"],
   "mi_emergency": [6, "emergency"],
-  "mi_crisis_alert": [6, "crisis_alert"]
+  "mi_crisis_alert": [6, "crisis_alert"],
+  "mi_dangerous": [6, "dangerous"]
 }

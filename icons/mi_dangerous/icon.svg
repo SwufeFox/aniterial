@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dangerous" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_dangerous_shudder {
+      10% { transform:translate(-.32px,.32px) rotate(-6deg) scale(1.025,.92) }
+      21% { transform:translate(.34px,-.12px) rotate(7deg) scale(.96,1.025) }
+      32% { transform:translate(-.32px,.1px) rotate(-5deg) scale(1.025,.975) }
+      42% { transform:translate(.23px,-.12px) rotate(4deg) }
+      53% { transform:rotate(-3deg) scale(1.045,.95) }
+      66% { transform:rotate(2deg) scale(.98,1.035) }
+      82% { transform:rotate(-.75deg) scale(1.01,.99) }
+    }
+    @keyframes mi_dangerous_cross {
+      0%,10% { transform:rotate(13deg) scale(.82) }
+      29% { transform:rotate(-11deg) scale(1.06) }
+      43% { transform:rotate(7deg) scale(.94) }
+      56% { transform:rotate(-5deg) scale(1.16) }
+      70% { transform:rotate(3deg) scale(.94) }
+      86% { transform:rotate(-1deg) scale(1.025) }
+    }
+    @keyframes mi_dangerous_first {
+      0%,8% { stroke-dashoffset:12.5 }
+      33%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes mi_dangerous_second {
+      0%,28% { stroke-dashoffset:12.5 }
+      53%,100% { stroke-dashoffset:0 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_dangerous_sign, svg.mi_dangerous:hover .mi_dangerous_sign_replay {
+        transform-origin:12px 12px;
+        animation:mi_dangerous_shudder .8s ease-in-out;
+      }
+      .mi_dangerous_mark, svg.mi_dangerous:hover .mi_dangerous_mark_replay {
+        transform-origin:12px 11.6px;
+        animation:mi_dangerous_cross .8s ease-in-out;
+      }
+      .mi_dangerous_left, svg.mi_dangerous:hover .mi_dangerous_left_replay {
+        animation:mi_dangerous_first .8s cubic-bezier(.35,0,.2,1);
+      }
+      .mi_dangerous_right, svg.mi_dangerous:hover .mi_dangerous_right_replay {
+        animation:mi_dangerous_second .8s cubic-bezier(.35,0,.2,1);
+      }
+      svg.mi_dangerous:hover .mi_dangerous_load { animation-duration:0s }
+    }
+  </style>
+  <g class="mi_dangerous_sign mi_dangerous_load">
+    <g class="mi_dangerous_sign_replay">
+      <path fill="#FF8A0A" d="M1.95 14.6H22.05V15.45A2.8 2.8 0 0 1 21.23 17.43L16.98 21.68A2.8 2.8 0 0 1 15 22.5H9A2.8 2.8 0 0 1 7.02 21.68L2.77 17.43A2.8 2.8 0 0 1 1.95 15.45Z"/>
+      <path fill="#FFC544" d="M9 1.55H15A2.8 2.8 0 0 1 16.98 2.37L21.23 6.62A2.8 2.8 0 0 1 22.05 8.6V14.6A2.8 2.8 0 0 1 21.23 16.58L16.98 20.83A2.8 2.8 0 0 1 15 21.65H9A2.8 2.8 0 0 1 7.02 20.83L2.77 16.58A2.8 2.8 0 0 1 1.95 14.6V8.6A2.8 2.8 0 0 1 2.77 6.62L7.02 2.37A2.8 2.8 0 0 1 9 1.55Z"/>
+      <g class="mi_dangerous_mark mi_dangerous_load" fill="none" stroke="#FFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 15">
+        <g class="mi_dangerous_mark_replay">
+          <g class="mi_dangerous_left mi_dangerous_load">
+            <g class="mi_dangerous_left_replay">
+              <path d="M8.55 8.15L15.45 15.05"/>
+            </g>
+          </g>
+          <g class="mi_dangerous_right mi_dangerous_load">
+            <g class="mi_dangerous_right_replay">
+              <path d="M15.45 8.15L8.55 15.05"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
