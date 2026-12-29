@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_mode_edit_outline" pointer-events="bounding-box">
+  <style>
+    @keyframes mi_mode_edit_outline_draw {
+      0% { stroke-dashoffset: 104; transform: rotate(-45deg) scale(.83,1.13) rotate(45deg) }
+      35% { stroke-dashoffset: 35; transform: rotate(-45deg) scale(.98,1.01) rotate(45deg) }
+      54% { stroke-dashoffset: 0; transform: rotate(-45deg) scale(1,.99) rotate(45deg) }
+      65% { transform: rotate(-45deg) scale(.947,1.12) rotate(45deg) }
+      78% { transform: rotate(-45deg) scale(1.018,.96) rotate(45deg) }
+      90% { transform: rotate(-45deg) scale(.994,1.012) rotate(45deg) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_mode_edit_outline_snap {
+      0%,42% { transform: translate(1.6px,-1.6px) rotate(-45deg) scale(0) rotate(45deg) }
+      55% { transform: translate(.58px,-.58px) rotate(-45deg) scale(1.14,.92) rotate(45deg) }
+      65% { transform: translate(-.97px,.97px) rotate(-45deg) scale(.76,1.1) rotate(45deg) }
+      79% { transform: translate(.39px,-.39px) rotate(-45deg) scale(1.08,.97) rotate(45deg) }
+      91% { transform: translate(-.13px,.13px) rotate(-45deg) scale(.97,1.015) rotate(45deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_mode_edit_outline_barrel { stroke-dasharray: 104 110 }
+      .mi_mode_edit_outline_barrel, svg.mi_mode_edit_outline:hover .mi_mode_edit_outline_barrel > g {
+        transform-origin: 3px 21px;
+        animation: mi_mode_edit_outline_draw .8s cubic-bezier(.28,.1,.43,1);
+      }
+      .mi_mode_edit_outline_cap, svg.mi_mode_edit_outline:hover .mi_mode_edit_outline_cap > g {
+        transform-origin: 18.8px 5.2px;
+        animation: mi_mode_edit_outline_snap .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_mode_edit_outline_barrel" fill="none" stroke="#FFC544" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path pathLength="100" d="M2.9 21.1V17.56Q2.9 16.68 3.53 16.05L13.86 5.72 18.28 10.14 7.95 20.47Q7.32 21.1 6.44 21.1Z"/>
+    </g>
+  </g>
+  <g class="mi_mode_edit_outline_cap" fill="#FF8700">
+    <g>
+      <path d="M15.05 3.72Q14.69 3.36 15.05 3L15.41 2.64C16.83 1.22 18.87 1.62 20.47 3.22L20.78 3.53C22.38 5.13 22.78 7.17 21.36 8.59L21 8.95Q20.64 9.31 20.28 8.95Z"/>
+    </g>
+  </g>
+</svg>
