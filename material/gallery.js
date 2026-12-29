@@ -860,5 +860,6 @@ const gallery = {
   "mi_trending_up": [1, "trending_up"],
   "mi_trending_down": [1, "trending_down"],
   "mi_trending_flat": [1, "trending_flat", "trending_neutral"],
-  "mi_east": [1, "east"]
+  "mi_east": [1, "east"],
+  "mi_west": [1, "west"]
 }

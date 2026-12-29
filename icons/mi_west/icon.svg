@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_west" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_west_tip {
+      0%,100% { transform: none }
+      22% { transform: translateX(3.6px) scale(.82,1.13) }
+      42% { transform: translateX(-.74px) scale(1.09,.9) }
+      55% { transform: translateX(-.5px) scale(.92,1.07) }
+      68% { transform: translateX(.65px) scale(1.03,.97) }
+      83% { transform: translateX(-.22px) scale(.99,1.01) }
+    }
+    @keyframes mi_west_shaft {
+      0%,100% { transform: none }
+      22% { transform: translateX(3.6px) scale(.81,1.14) }
+      42% { transform: translateX(-.74px) scale(1.075,.92) }
+      56% { transform: translateX(-.48px) scale(.84,1.12) }
+      68% { transform: translateX(.65px) scale(.98,.98) }
+      76% { transform: translateX(.15px) scale(1.03,.97) }
+      88% { transform: translateX(-.14px) scale(.99,1.01) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_west .mi_west_tip { --west-part: mi_west_tip; transform-origin: 3.1px 12px }
+      svg.mi_west .mi_west_shaft { --west-part: mi_west_shaft; transform-origin: 4.5px 12px }
+      svg.mi_west > g > g { transform-origin: inherit }
+      svg.mi_west > g, svg.mi_west:hover > g > g {
+        animation: var(--west-part) .8s cubic-bezier(.38,0,.25,1);
+      }
+      svg.mi_west:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="mi_west_shaft">
+    <g><path d="M4.5 12H20.9" fill="none" stroke="#339CFF" stroke-width="3.2" stroke-linecap="round"/></g>
+  </g>
+  <g class="mi_west_tip">
+    <g><path d="M8.5 6.6 3.1 12l5.4 5.4" fill="none" stroke="#0085FF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+</svg>
