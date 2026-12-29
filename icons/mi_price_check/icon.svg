@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_price_check" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_price_check_stamp {
+      0% { transform: translateY(-1.4px) rotate(-3deg) scale(1.06,.87) }
+      19% { transform: translateY(1.75px) scale(1.12,.79) }
+      33% { transform: translateY(.12px) scale(.95,1.06) }
+      45% { transform: translateY(.2px) scale(1.025,.975) }
+      55%,100% { transform: none }
+    }
+    @keyframes mi_price_check_write {
+      0%,37% { stroke-dashoffset: 104; opacity: 0 }
+      41% { opacity: 1 }
+      55% { stroke-dashoffset: 68; transform: none }
+      76% { stroke-dashoffset: 0; transform: scale(1.055,1.09) }
+      88% { transform: scale(.98,.965) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_price_check .mi_price_check_price, svg.mi_price_check:hover .mi_price_check_reprice {
+        transform-origin: 6.75px 9px;
+        animation: mi_price_check_stamp .8s ease-in-out;
+      }
+      .mi_price_check .mi_price_check_tick, svg.mi_price_check:hover .mi_price_check_retick {
+        transform-origin: 14.6px 20.75px;
+        animation: mi_price_check_write .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_price_check_price" stroke="#FF982C" stroke-width="2.5">
+    <g class="mi_price_check_reprice">
+      <path d="M10.25 5H3.25V9H10.25V13H3.25"/>
+      <path d="M6.75 3V5M6.75 13V15"/>
+    </g>
+  </g>
+  <g class="mi_price_check_tick" stroke="#FFC544" stroke-width="2.7">
+    <g class="mi_price_check_retick">
+      <path d="M11.3 17.45 14.6 20.75 21 13.95" pathLength="100" stroke-dasharray="101 110"/>
+    </g>
+  </g>
+</svg>
