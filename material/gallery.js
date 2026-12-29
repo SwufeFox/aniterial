@@ -1484,5 +1484,6 @@ const gallery = {
   "mi_airline_seat_legroom_normal": [7, "airline_seat_legroom_normal"],
   "mi_airline_seat_legroom_reduced": [7, "airline_seat_legroom_reduced"],
   "mi_airline_seat_recline_extra": [7, "airline_seat_recline_extra"],
-  "mi_airline_seat_recline_normal": [7, "airline_seat_recline_normal"]
+  "mi_airline_seat_recline_normal": [7, "airline_seat_recline_normal"],
+  "mi_garage": [7, "garage"]
 }
