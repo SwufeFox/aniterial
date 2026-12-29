@@ -462,5 +462,6 @@ const gallery = {
   "mi_groups": [3, "groups"],
   "mi_groups_2": [3, "groups_2"],
   "mi_groups_3": [3, "groups_3"],
-  "mi_supervisor_account": [3, "supervisor_account"]
+  "mi_supervisor_account": [3, "supervisor_account"],
+  "mi_supervised_user_circle": [3, "supervised_user_circle"]
 }

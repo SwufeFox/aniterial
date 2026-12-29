@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_supervised_user_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_supervised_user_circle .badge { --motion:mi_supervised_user_circle_turn; transform-origin:12px 12px }
+    .mi_supervised_user_circle .lead { --motion:mi_supervised_user_circle_nod; transform-origin:9.2px 8.45px }
+    .mi_supervised_user_circle .reply { --motion:mi_supervised_user_circle_answer; transform-origin:15.7px 10.1px }
+    .mi_supervised_user_circle .back { --motion:mi_supervised_user_circle_dip; transform-origin:9px 19.95px }
+    .mi_supervised_user_circle .front { --motion:mi_supervised_user_circle_lift; transform-origin:15px 20.2px }
+    .mi_supervised_user_circle .part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_supervised_user_circle .part,
+      svg.mi_supervised_user_circle:hover .part > g {
+        animation:var(--motion) .8s cubic-bezier(.32,0,.28,1) both
+      }
+    }
+    @keyframes mi_supervised_user_circle_turn {
+      0% { transform:rotate(-13deg) scale(.21,.9) }
+      32% { transform:rotate(4deg) scale(1.042,.944) }
+      48% { transform:rotate(-1.8deg) scale(.964,1.033) }
+      65% { transform:rotate(.7deg) scale(1.016,.99) }
+      84%,100% { transform:none }
+    }
+    @keyframes mi_supervised_user_circle_nod {
+      0%,18% { transform:none }
+      29% { transform:translate(-.2px,-.53px) scale(.96,1.06) }
+      44% { transform:translate(.53px,.98px) scale(1.06,.83) }
+      58% { transform:translate(-.07px,-.28px) scale(.97,1.05) }
+      69% { transform:translateY(.13px) scale(1.02,.98) }
+      81%,100% { transform:none }
+    }
+    @keyframes mi_supervised_user_circle_dip {
+      0%,32% { transform:none }
+      49% { transform:scale(1.02,.92) }
+      63% { transform:scale(.99,1.035) }
+      79%,100% { transform:none }
+    }
+    @keyframes mi_supervised_user_circle_answer {
+      0%,42% { transform:none }
+      53% { transform:translate(.11px,-.48px) scale(.93,1.1) }
+      67% { transform:translate(-.47px,.91px) scale(1.09,.81) }
+      80% { transform:translate(.08px,-.38px) scale(.96,1.08) }
+      91% { transform:translateY(.12px) scale(1.03,.97) }
+      100% { transform:none }
+    }
+    @keyframes mi_supervised_user_circle_lift {
+      0%,54% { transform:none }
+      71% { transform:scale(1.028,.9) }
+      84% { transform:scale(.976,1.055) }
+      100% { transform:none }
+    }
+  </style>
+  <g class="part badge">
+    <g fill="#fff">
+      <circle cx="12" cy="12" r="10.4" fill="#1987EF"/>
+      <ellipse cx="12" cy="11.5" rx="10.4" ry="9.9" fill="#48B5FF"/>
+      <g class="part back">
+        <g>
+          <path d="M4.44 14.88C5.14 13.28 7.04 12.5 9.2 12.5C10.58 12.5 11.86 12.81 12.75 13.46C10.63 14.62 9.87 16.91 10.13 19.95C7.49 19.34 5.4 17.46 4.44 15.28Q4.35 15.08 4.44 14.88Z"/>
+        </g>
+      </g>
+      <g class="part lead">
+        <g><circle cx="9.2" cy="8.45" r="2.95"/></g>
+      </g>
+      <g class="part front">
+        <g>
+          <path d="M11.43 20.18C11.06 16.53 12.38 13.57 15.7 13.57C17.42 13.57 18.77 14.17 19.41 15.36Q19.51 15.55 19.4 15.76C17.93 18.63 14.94 20.44 11.43 20.18Z"/>
+        </g>
+      </g>
+      <g class="part reply">
+        <g><circle cx="15.7" cy="10.1" r="2.3"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
