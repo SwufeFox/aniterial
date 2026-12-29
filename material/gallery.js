@@ -545,5 +545,6 @@ const gallery = {
   "mi_bug_report": [5, "bug_report"],
   "mi_merge": [5, "merge"],
   "mi_merge_type": [5, "merge_type"],
-  "mi_device_hub": [5, "device_hub"]
+  "mi_device_hub": [5, "device_hub"],
+  "mi_hub": [5, "hub"]
 }

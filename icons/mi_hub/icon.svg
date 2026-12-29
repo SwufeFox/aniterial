@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hub" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_hub .link { fill:none; stroke:#E82051; stroke-width:1.7; stroke-linecap:round }
+    .mi_hub .spark { fill:#FF9DAF; opacity:0 }
+    .mi_hub .core { transform-origin:12px 12.65px }
+    .mi_hub .node { transform-origin:12px 4.45px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_hub .core { animation:mi_hub_beat .8s ease-in-out }
+      .mi_hub .spark { animation:mi_hub_send .64s linear var(--mi_hub_lag) }
+      .mi_hub .node { animation:mi_hub_receive .64s ease-in-out var(--mi_hub_lag) }
+      svg.mi_hub:hover .core { animation-name:mi_hub_beatHover }
+      svg.mi_hub:hover .spark { animation-name:mi_hub_sendHover }
+      svg.mi_hub:hover .node { animation-name:mi_hub_receiveHover }
+    }
+    @keyframes mi_hub_beat {
+      0%,100% { transform:scale(1) }
+      11% { transform:scale(.93,.77) }
+      24% { transform:scale(1.14,1.18) }
+      40% { transform:scale(.89,.92) }
+      56% { transform:scale(1.07,1.03) }
+      75% { transform:scale(.98,.96) }
+    }
+    @keyframes mi_hub_beatHover {
+      0%,100% { transform:scale(1) }
+      11% { transform:scale(.8,.94) }
+      24% { transform:scale(1.18,1.14) }
+      40% { transform:scale(.91,.87) }
+      56% { transform:scale(1.04,1.09) }
+      75% { transform:scale(.96,.99) }
+    }
+    @keyframes mi_hub_send {
+      0%,19% { transform:translateY(0); opacity:0 }
+      23% { opacity:1 }
+      42% { transform:translateY(-6px); opacity:1 }
+      43%,100% { transform:translateY(-6px); opacity:0 }
+    }
+    @keyframes mi_hub_sendHover {
+      0%,18% { transform:translateY(0); opacity:0 }
+      22% { opacity:1 }
+      41% { transform:translateY(-6px); opacity:1 }
+      42%,100% { transform:translateY(-6px); opacity:0 }
+    }
+    @keyframes mi_hub_receive {
+      0%,17%,100% { transform:translateY(0) scale(1) }
+      31% { transform:translateY(.56px) scale(.99,.78) }
+      47% { transform:translateY(-.58px) scale(.97,1.12) }
+      61% { transform:translateY(.33px) scale(1.16,.88) }
+      76% { transform:translateY(-.2px) scale(.97,1.08) }
+      88% { transform:translateY(.08px) scale(1.03,.97) }
+    }
+    @keyframes mi_hub_receiveHover {
+      0%,16%,100% { transform:translateY(0) scale(1) }
+      30% { transform:translateY(.62px) scale(1.04,.76) }
+      46% { transform:translateY(-.54px) scale(.94,1.14) }
+      60% { transform:translateY(.39px) scale(1.18,.87) }
+      75% { transform:translateY(-.21px) scale(.96,1.07) }
+      88% { transform:translateY(.08px) scale(1.03,.97) }
+    }
+  </style>
+  <g style="--mi_hub_lag:0s">
+    <path class="link" d="M12 12.65V4.45"/>
+    <circle class="spark" cx="12" cy="10.5" r=".82"/>
+    <g class="node"><circle cx="12" cy="4.45" r="2.65"/></g>
+  </g>
+  <g transform="rotate(70 12 12.65)" style="--mi_hub_lag:.04s">
+    <path class="link" d="M12 12.65V4.45"/>
+    <circle class="spark" cx="12" cy="10.5" r=".82"/>
+    <g class="node"><circle cx="12" cy="4.45" r="2.65"/></g>
+  </g>
+  <g transform="rotate(143 12 12.65)" style="--mi_hub_lag:.08s">
+    <path class="link" d="M12 12.65V4.45"/>
+    <circle class="spark" cx="12" cy="10.5" r=".82"/>
+    <g class="node"><circle cx="12" cy="4.45" r="2.65"/></g>
+  </g>
+  <g transform="rotate(-143 12 12.65)" style="--mi_hub_lag:.12s">
+    <path class="link" d="M12 12.65V4.45"/>
+    <circle class="spark" cx="12" cy="10.5" r=".82"/>
+    <g class="node"><circle cx="12" cy="4.45" r="2.65"/></g>
+  </g>
+  <g transform="rotate(-70 12 12.65)" style="--mi_hub_lag:.16s">
+    <path class="link" d="M12 12.65V4.45"/>
+    <circle class="spark" cx="12" cy="10.5" r=".82"/>
+    <g class="node"><circle cx="12" cy="4.45" r="2.65"/></g>
+  </g>
+  <g class="core">
+    <circle cx="12" cy="12.65" r="4.1"/>
+    <path fill="#E82051" d="M8.1 13.92C10 16.52 14 16.52 15.9 13.92A4.1 4.1 0 0 1 8.1 13.92Z"/>
+  </g>
+</svg>
