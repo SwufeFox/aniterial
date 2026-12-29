@@ -433,5 +433,6 @@ const gallery = {
   "mi_contact_support": [3, "contact_support"],
   "mi_perm_contact_cal": [3, "perm_contact_cal", "perm_contact_calendar"],
   "mi_account_box": [3, "account_box"],
-  "mi_import_contacts": [3, "import_contacts"]
+  "mi_import_contacts": [3, "import_contacts"],
+  "mi_switch_account": [3, "switch_account"]
 }

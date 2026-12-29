@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_switch_account" role="img" aria-label="Switch account">
+  <style>
+    svg.mi_switch_account .rear {
+      --motion: mi_switch_account_rear;
+      transform-origin: 10.25px 13.75px;
+    }
+    svg.mi_switch_account .front {
+      --motion: mi_switch_account_front;
+      transform-origin: 13.75px 10.25px;
+    }
+    svg.mi_switch_account .head {
+      --motion: mi_switch_account_head;
+      transform-origin: 13.75px 7.1px;
+    }
+    svg.mi_switch_account .shoulders {
+      --motion: mi_switch_account_shoulders;
+      transform-origin: 13.75px 16.3px;
+    }
+    svg.mi_switch_account .replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_switch_account .play,
+      svg.mi_switch_account:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.32,0,.24,1);
+      }
+      svg.mi_switch_account:hover .play { transform: none !important }
+    }
+    @keyframes mi_switch_account_rear {
+      0%, 84%, 100% { transform: none }
+      26% { transform: translate(.75px,-.75px) scale(.95) }
+      49% { transform: translate(-.54px,.54px) scale(1.02) }
+      66% { transform: translate(.18px,-.18px) scale(.99) }
+    }
+    @keyframes mi_switch_account_front {
+      0%, 82%, 100% { transform: none }
+      24% { transform: translate(-2.75px,2.7px) scale(1.035,.94) }
+      46% { transform: translate(.66px,-.58px) scale(.97,1.03) }
+      63% { transform: translate(-.35px,.31px) scale(1.018,.98) }
+    }
+    @keyframes mi_switch_account_shoulders {
+      0%, 12%, 90%, 100% { transform: none }
+      32% { transform: translate(-.35px,.45px) scale(1.1,.79) }
+      54% { transform: translate(.32px,-.3px) scale(.93,1.09) }
+      71% { transform: translate(-.16px,.15px) scale(1.04,.93) }
+    }
+    @keyframes mi_switch_account_head {
+      0%, 16%, 100% { transform: none }
+      36% { transform: translate(-.65px,1.17px) scale(1.12,.86) }
+      57% { transform: translate(.51px,-1.27px) scale(.92,1.1) }
+      74% { transform: translate(-.22px,.46px) scale(1.06,.93) }
+      87% { transform: translate(.07px,-.2px) scale(.98,1.025) }
+    }
+  </style>
+  <g class="rear play">
+    <g class="replay">
+      <path fill="#6425F5" d="M4.1 6.1C4.1 5.68 3.87 5.47 3.48 5.56C2.37 5.81 1.65 6.8 1.65 8V19.3C1.65 21.13 2.87 22.35 4.7 22.35H16C17.2 22.35 18.19 21.63 18.44 20.52C18.53 20.13 18.32 19.9 17.9 19.9H8.95C5.88 19.9 4.1 18.12 4.1 15.05Z"/>
+    </g>
+  </g>
+  <g class="front play">
+    <g class="replay" fill="#FFF">
+      <rect x="5.15" y="1.65" width="17.2" height="17.2" rx="3.8" fill="#977AFF"/>
+      <g class="shoulders play">
+        <g class="replay">
+          <path d="M13.75 11C10.46 11 8.05 12.48 8.05 14.5C8.05 15.77 8.79 16.3 10.27 16.3H17.23C18.71 16.3 19.45 15.77 19.45 14.5C19.45 12.48 17.04 11 13.75 11Z"/>
+        </g>
+      </g>
+      <g class="head play">
+        <g class="replay">
+          <circle cx="13.75" cy="7.1" r="2.95"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
