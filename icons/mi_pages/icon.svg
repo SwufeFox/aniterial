@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pages" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_pages .page, .mi_pages .again { transform-origin: 6.4px 6.4px }
+    .mi_pages .page, svg.mi_pages:hover .again {
+      animation: mi_pages_snap .56s cubic-bezier(.35,0,.27,1) var(--mi_pages_lag) both;
+    }
+    .mi_pages .fold, svg.mi_pages:hover .glint {
+      animation: mi_pages_fold .56s ease-in-out var(--mi_pages_lag) both;
+    }
+    @keyframes mi_pages_snap {
+      0%,100% { transform: none }
+      26% { transform: translate(.75px,1.25px) rotate(-14deg) scale(.68,.6) }
+      51% { transform: translate(-.13px,-.14px) rotate(2deg) scale(1.055,.94) }
+      68% { transform: translate(.14px,.14px) rotate(-1.5deg) scale(.96,1.04) }
+      84% { transform: translate(-.04px,-.05px) scale(1.015,.99) }
+    }
+    @keyframes mi_pages_fold {
+      0%,100% { opacity: 1 }
+      32% { opacity: .14 }
+      58% { opacity: 1 }
+      76% { opacity: .74 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_pages .page, svg.mi_pages .fold, svg.mi_pages:hover .again, svg.mi_pages:hover .glint { animation: none }
+    }
+  </style>
+  <defs>
+    <path id="mi_pages_corner" fill="#339CFF" d="M5.45 1.75H10.2Q11.05 1.75 11.05 2.6V6.65Q11.05 7.6 10.13 7.37L8.14 6.86C7.25 6.63 6.63 7.25 6.86 8.14L7.37 10.13Q7.6 11.05 6.65 11.05H2.6Q1.75 11.05 1.75 10.2V5.45C1.75 3 3 1.75 5.45 1.75Z"/>
+    <path id="mi_pages_flap" fill="#A1D2FF" d="M1.75 5.45C1.75 3 3 1.75 5.45 1.75V3.75Q5.45 5.45 3.75 5.45Z"/>
+  </defs>
+  <g style="--mi_pages_lag:0s">
+    <g class="again"><g class="page">
+      <use href="#mi_pages_corner"/>
+      <g class="glint"><g class="fold"><use href="#mi_pages_flap"/></g></g>
+    </g></g>
+  </g>
+  <g transform="rotate(90 12 12)" style="--mi_pages_lag:.08s">
+    <g class="again"><g class="page">
+      <use href="#mi_pages_corner"/>
+      <g class="glint"><g class="fold"><use href="#mi_pages_flap"/></g></g>
+    </g></g>
+  </g>
+  <g transform="rotate(180 12 12)" style="--mi_pages_lag:.16s">
+    <g class="again"><g class="page">
+      <use href="#mi_pages_corner"/>
+      <g class="glint"><g class="fold"><use href="#mi_pages_flap"/></g></g>
+    </g></g>
+  </g>
+  <g transform="rotate(270 12 12)" style="--mi_pages_lag:.24s">
+    <g class="again"><g class="page">
+      <use href="#mi_pages_corner"/>
+      <g class="glint"><g class="fold"><use href="#mi_pages_flap"/></g></g>
+    </g></g>
+  </g>
+</svg>
