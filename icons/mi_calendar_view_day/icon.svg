@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_calendar_view_day" width="128" height="128" viewBox="0 0 24 24" fill="#CA3D00">
+  <style>
+    @keyframes mi_calendar_view_day_select {
+      0%,100% { transform:scale(1) }
+      16% { transform:scale(1.065,.65) }
+      39% { transform:scale(.94,1.36) }
+      60% { transform:scale(1.03,.9) }
+      77% { transform:scale(.99,1.045) }
+      90% { transform:scale(1.004,.988) }
+    }
+    @keyframes mi_calendar_view_day_above {
+      0%,100% { transform:translateY(0) scale(1) }
+      17% { transform:translateY(1.6px) scale(.93,1.1) }
+      42% { transform:translateY(-2.05px) scale(1.055,.87) }
+      63% { transform:translateY(.55px) scale(.97,1.05) }
+      80% { transform:translateY(-.22px) scale(1.012,.98) }
+    }
+    @keyframes mi_calendar_view_day_below {
+      0%,100% { transform:translateY(0) scale(1) }
+      19% { transform:translateY(-1.6px) scale(.93,1.1) }
+      46% { transform:translateY(2.05px) scale(1.055,.87) }
+      67% { transform:translateY(-.55px) scale(.97,1.05) }
+      84% { transform:translateY(.22px) scale(1.012,.98) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_calendar_view_day_panel { transform-origin:12px 12px; animation:mi_calendar_view_day_select .8s ease-in-out }
+      .mi_calendar_view_day_top { transform-origin:12px 4px; animation:mi_calendar_view_day_above .8s ease-in-out }
+      .mi_calendar_view_day_bottom { transform-origin:12px 20px; animation:mi_calendar_view_day_below .8s ease-in-out }
+      svg.mi_calendar_view_day:hover > g { animation-duration:0s }
+      svg.mi_calendar_view_day:hover > g > g { transform-origin:inherit; animation:inherit; animation-duration:.8s }
+    }
+  </style>
+  <g class="mi_calendar_view_day_top">
+    <g><rect x="2" y="3" width="20" height="2" rx="1"/></g>
+  </g>
+  <g class="mi_calendar_view_day_panel">
+    <g>
+      <rect x="2" y="8" width="20" height="9" rx="2.8"/>
+      <rect x="2" y="7" width="20" height="9" rx="2.8" fill="#FF602D"/>
+    </g>
+  </g>
+  <g class="mi_calendar_view_day_bottom">
+    <g><rect x="2" y="19" width="20" height="2" rx="1"/></g>
+  </g>
+</svg>
