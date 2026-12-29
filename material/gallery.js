@@ -939,5 +939,6 @@ const gallery = {
   "mi_folder_copy": [2, "folder_copy"],
   "mi_folder_off": [2, "folder_off"],
   "mi_drive_folder_upload": [2, "drive_folder_upload"],
-  "mi_drive_file_move_outline": [2, "drive_file_move_outline"]
+  "mi_drive_file_move_outline": [2, "drive_file_move_outline"],
+  "mi_drive_file_move_rtl": [2, "drive_file_move_rtl"]
 }
