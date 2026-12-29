@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_more_time" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    .mi_more_time_rim { --mi_more_time_move: mi_more_time_pulse }
+    .mi_more_time_minute { --mi_more_time_move: mi_more_time_sweep }
+    .mi_more_time_hour { --mi_more_time_move: mi_more_time_tick }
+    .mi_more_time_plus { --mi_more_time_move: mi_more_time_add; --mi_more_time_pivot: 18.6px 5.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_more_time > g, svg.mi_more_time:hover > g > g {
+        transform-origin: var(--mi_more_time_pivot, 11px 13px);
+        animation: var(--mi_more_time_move) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_more_time_pulse {
+      0%, 100% { transform: scale(1) }
+      14% { transform: translateY(.36px) scale(1.04,.925) }
+      34% { transform: translateY(-.2px) scale(.968,1.04) }
+      62% { transform: scale(1.035,.97) }
+      81% { transform: scale(.986,1.015) }
+    }
+    @keyframes mi_more_time_sweep {
+      0% { transform: rotate(0) }
+      12% { transform: rotate(-12deg) }
+      64% { transform: rotate(373deg) }
+      80% { transform: rotate(355deg) }
+      94%, 100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_more_time_tick {
+      0%, 12% { transform: rotate(-30deg) }
+      66% { transform: rotate(6deg) }
+      82% { transform: rotate(-2deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes mi_more_time_add {
+      0%, 21%, 100% { transform: translateY(0) scale(1) }
+      40% { transform: translateY(1.1px) scale(.74,.53) }
+      59% { transform: translateY(-.3px) scale(1.09,1.065) }
+      73% { transform: translateY(.36px) scale(1.035,.89) }
+      87% { transform: translateY(-.13px) scale(.98,1.04) }
+    }
+  </style>
+  <g class="mi_more_time_rim" stroke="#FFC544" stroke-width="2.3">
+    <g><path d="M11.9 4.85A8.2 8.2 0 1 0 19.15 12.1"/></g>
+  </g>
+  <g class="mi_more_time_minute" stroke="#FF8700" stroke-width="1.9">
+    <g><path d="M11 13V8.25"/></g>
+  </g>
+  <g class="mi_more_time_hour" stroke="#FF8700" stroke-width="1.9">
+    <g><path d="M11 13l3.6 2.25"/></g>
+  </g>
+  <g class="mi_more_time_plus" stroke="#FF6500" stroke-width="2.3">
+    <g><path d="M15.95 5.6h5.3M18.6 2.95v5.3"/></g>
+  </g>
+</svg>

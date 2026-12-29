@@ -1009,5 +1009,6 @@ const gallery = {
   "mi_insert_invitation": [2, "insert_invitation"],
   "mi_today": [2, "today"],
   "mi_history": [1, "history"],
-  "mi_manage_history": [1, "manage_history"]
+  "mi_manage_history": [1, "manage_history"],
+  "mi_more_time": [1, "more_time"]
 }
