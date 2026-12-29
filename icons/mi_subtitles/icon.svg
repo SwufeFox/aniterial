@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_subtitles" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_subtitles_panel { --mi_subtitles_motion: mi_subtitles_bounce; --mi_subtitles_origin: 12px 12px }
+    .mi_subtitles_top   { --mi_subtitles_motion: mi_subtitles_scroll; --mi_subtitles_origin: 12px 13.1px }
+    .mi_subtitles_one   { --mi_subtitles_motion: mi_subtitles_first;  --mi_subtitles_origin: 4px 13.1px }
+    .mi_subtitles_two   { --mi_subtitles_motion: mi_subtitles_second; --mi_subtitles_origin: 9.95px 13.1px }
+    .mi_subtitles_three { --mi_subtitles_motion: mi_subtitles_third;  --mi_subtitles_origin: 4px 17.2px }
+    .mi_subtitles_four  { --mi_subtitles_motion: mi_subtitles_last;   --mi_subtitles_origin: 15.95px 17.2px }
+    .mi_subtitles_part, svg.mi_subtitles:hover .mi_subtitles_part > g {
+      transform-origin: var(--mi_subtitles_origin);
+      animation: var(--mi_subtitles_motion) .8s cubic-bezier(.32,0,.22,1);
+    }
+    @keyframes mi_subtitles_bounce {
+      0%,100% { transform: none }
+      11% { transform: translateY(.55px) scale(1.055,.92) }
+      26% { transform: translateY(-.4px) scale(.966,1.05) }
+      39% { transform: translateY(.16px) scale(1.02,.975) }
+      55% { transform: translateY(-.25px) scale(.98,1.03) }
+      76% { transform: translateY(.28px) scale(1.028,.96) }
+      89% { transform: translateY(-.09px) scale(.992,1.012) }
+    }
+    @keyframes mi_subtitles_scroll {
+      0%,9%,72%,100% { transform: none }
+      11%,38% { transform: translateY(4.1px) }
+      56% { transform: translateY(-.45px) }
+      64% { transform: translateY(.14px) }
+    }
+    @keyframes mi_subtitles_first {
+      0%,36%,100% { opacity: 1; transform: none }
+      9%,11% { opacity: 0; transform: scale(.08,.6) }
+      24% { opacity: 1; transform: scale(1.13,1.12) }
+    }
+    @keyframes mi_subtitles_second {
+      0%,51%,100% { opacity: 1; transform: none }
+      9%,21% { opacity: 0; transform: scale(.04,.6) }
+      39% { opacity: 1; transform: scale(1.065,1.09) }
+    }
+    @keyframes mi_subtitles_third {
+      0%,78%,100% { opacity: 1; transform: none }
+      9%,47% { opacity: 0; transform: translateY(1px) scale(.04,.6) }
+      65% { opacity: 1; transform: translateY(-.27px) scale(1.065,1.1) }
+    }
+    @keyframes mi_subtitles_last {
+      0%,100% { opacity: 1; transform: none }
+      9%,62% { opacity: 0; transform: translateY(.9px) scale(.08,.6) }
+      78% { opacity: 1; transform: translateY(-.34px) scale(1.13,1.16) }
+      89% { transform: translateY(.12px) scale(.97,.93) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_subtitles_part, svg.mi_subtitles:hover .mi_subtitles_part > g { animation: none }
+    }
+  </style>
+  <g class="mi_subtitles_part mi_subtitles_panel">
+    <g>
+      <path fill="#0985F8" d="M1.9 17.8H22.1V18.65A2.3 2.3 0 0 1 19.8 20.95H4.2A2.3 2.3 0 0 1 1.9 18.65Z"/>
+      <rect fill="#48B5FF" x="1.9" y="3.05" width="20.2" height="17.1" rx="2.3"/>
+      <g fill="#fff">
+        <g class="mi_subtitles_part mi_subtitles_top">
+          <g>
+            <g class="mi_subtitles_part mi_subtitles_one">
+              <g><rect x="4" y="12.1" width="4.05" height="2" rx="1"/></g>
+            </g>
+            <g class="mi_subtitles_part mi_subtitles_two">
+              <g><rect x="9.95" y="12.1" width="10.05" height="2" rx="1"/></g>
+            </g>
+          </g>
+        </g>
+        <g class="mi_subtitles_part mi_subtitles_three">
+          <g><rect x="4" y="16.2" width="10.05" height="2" rx="1"/></g>
+        </g>
+        <g class="mi_subtitles_part mi_subtitles_four">
+          <g><rect x="15.95" y="16.2" width="4.05" height="2" rx="1"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
