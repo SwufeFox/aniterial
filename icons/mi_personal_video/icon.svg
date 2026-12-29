@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_personal_video" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_personal_video_on {
+      0%,100% { transform: none }
+      17% { transform: translateY(.4px) scale(1.045,.79) }
+      39% { transform: translateY(-.3px) scale(.936,1.12) }
+      58% { transform: translateY(.2px) scale(1.033,.943) }
+      75% { transform: translateY(-.1px) scale(.986,1.025) }
+      89% { transform: scale(1.006,.991) }
+    }
+    @keyframes mi_personal_video_recoil {
+      0%,8%,100% { transform: none }
+      23% { transform: scale(1.2,.84) }
+      45% { transform: scale(.84,1.26) }
+      64% { transform: scale(1.1,.88) }
+      80% { transform: scale(.956,1.065) }
+      92% { transform: scale(1.018,.98) }
+    }
+    @keyframes mi_personal_video_light {
+      0%,7% { transform: scale(.05,.08); opacity: 0 }
+      13% { transform: scale(.15,.1); opacity: 1 }
+      24% { transform: scale(.95,.1); opacity: 1 }
+      41% { transform: scale(1); opacity: .58 }
+      68%,100% { transform: scale(1); opacity: 0 }
+    }
+    .mi_personal_video_flash { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_personal_video_frame { transform-origin: 12px 18.8px; --mi_personal_video_move: mi_personal_video_on }
+      .mi_personal_video_foot { transform-origin: 12px 21px; --mi_personal_video_move: mi_personal_video_recoil }
+      .mi_personal_video_light { transform-origin: 12px 10.95px; --mi_personal_video_move: mi_personal_video_light }
+      .mi_personal_video_start, svg.mi_personal_video:hover .mi_personal_video_replay {
+        animation: var(--mi_personal_video_move) .8s ease-in-out both
+      }
+      svg.mi_personal_video:hover .mi_personal_video_start { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_personal_video_foot mi_personal_video_start">
+    <g class="mi_personal_video_foot mi_personal_video_replay">
+      <path fill="#086FF0" d="M8 18h8v2.14c0 .5-.36.86-.86.86H8.86c-.5 0-.86-.36-.86-.86Z"/>
+    </g>
+  </g>
+  <g class="mi_personal_video_frame mi_personal_video_start">
+    <g class="mi_personal_video_frame mi_personal_video_replay">
+      <g class="mi_personal_video_light mi_personal_video_start mi_personal_video_flash">
+        <g class="mi_personal_video_light mi_personal_video_replay">
+          <rect x="3.3" y="5.1" width="17.4" height="11.7" rx="1.05" fill="#086FF0"/>
+        </g>
+      </g>
+      <path fill="#339CFF" fill-rule="evenodd" d="M3.55 3.1h16.9a2.25 2.25 0 0 1 2.25 2.25v11.2a2.25 2.25 0 0 1-2.25 2.25H3.55a2.25 2.25 0 0 1-2.25-2.25V5.35A2.25 2.25 0 0 1 3.55 3.1ZM4.45 5.25a1 1 0 0 0-1 1v9.4a1 1 0 0 0 1 1h15.1a1 1 0 0 0 1-1v-9.4a1 1 0 0 0-1-1Z"/>
+    </g>
+  </g>
+</svg>
