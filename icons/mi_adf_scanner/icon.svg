@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_adf_scanner">
+  <style>
+    @keyframes mi_adf_scanner_feed {
+      0%,100% { transform: none }
+      12% { transform: translateY(-.45px) rotate(-1.5deg) }
+      41%,48% { transform: translateY(11.3px) scaleX(.96) }
+      70% { transform: translateY(-.86px) rotate(1.6deg) scaleX(.97) }
+      83% { transform: translateY(.46px) rotate(-.75deg) scaleX(1.02) }
+      93% { transform: translateY(-.13px) }
+    }
+    @keyframes mi_adf_scanner_roll {
+      0%,8%,100% { transform: none }
+      19% { transform: scale(.983,1.05) }
+      42% { transform: scale(1.04,.88) }
+      56% { transform: scale(.971,1.09) }
+      71% { transform: scale(1.023,.942) }
+      86% { transform: scale(.993,1.018) }
+    }
+    @keyframes mi_adf_scanner_blink {
+      0%,15%,100% { opacity: 1; transform: none }
+      27%,55% { opacity: .22; transform: scale(.62) }
+      40%,69% { opacity: 1; transform: scale(1.31) }
+      83% { opacity: 1; transform: scale(.9) }
+    }
+    svg.mi_adf_scanner .paper { --action: mi_adf_scanner_feed; transform-origin: 12px 12.8px }
+    svg.mi_adf_scanner .scanner { --action: mi_adf_scanner_roll; transform-origin: 12px 21px }
+    svg.mi_adf_scanner .lamp { --action: mi_adf_scanner_blink; transform-origin: 18.8px 16.9px }
+    svg.mi_adf_scanner .replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_adf_scanner .play, svg.mi_adf_scanner:hover .replay {
+        animation: var(--action) .8s cubic-bezier(.32,0,.34,1) 1;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_adf_scanner_intake">
+      <rect width="24" height="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mi_adf_scanner_intake)">
+    <g class="paper play">
+      <g class="replay">
+        <path fill="#A3D3FF" d="M5.65 15.8V6.25C5.65 4.04 6.69 3 8.9 3H15.1C17.31 3 18.35 4.04 18.35 6.25V15.8Z"/>
+        <path fill="#FFF" d="M7.45 15.6V6.35C7.45 5.24 7.89 4.8 9 4.8H15C16.11 4.8 16.55 5.24 16.55 6.35V15.6Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="scanner play">
+    <g class="replay">
+      <path fill="#339CFF" d="M5.35 12.8H18.65C21.28 12.8 22.5 14.02 22.5 16.65V17.15C22.5 19.78 21.28 21 18.65 21H5.35C2.72 21 1.5 19.78 1.5 17.15V16.65C1.5 14.02 2.72 12.8 5.35 12.8Z"/>
+      <g class="lamp play">
+        <g class="replay">
+          <circle cx="18.8" cy="16.9" r="1.1" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

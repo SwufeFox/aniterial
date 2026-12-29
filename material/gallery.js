@@ -685,5 +685,6 @@ const gallery = {
   "mi_print_disabled": [2, "print_disabled"],
   "mi_local_print_shop": [2, "local_print_shop", "local_printshop"],
   "mi_scanner": [2, "scanner"],
-  "mi_document_scanner": [2, "document_scanner"]
+  "mi_document_scanner": [2, "document_scanner"],
+  "mi_adf_scanner": [2, "adf_scanner"]
 }
