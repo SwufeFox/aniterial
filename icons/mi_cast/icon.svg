@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cast" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_cast > g { transform-origin: 1.5px 20.5px }
+    .mi_cast > .screen { --mi_cast-action: mi_cast-receive; transform-origin: 12px 12px }
+    .mi_cast > .dot { --mi_cast-action: mi_cast-send }
+    .mi_cast > .near { --mi_cast-action: mi_cast-near }
+    .mi_cast > .far { --mi_cast-action: mi_cast-far }
+    .mi_cast > g > path { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_cast > g > path, svg.mi_cast:hover > g {
+        animation: var(--mi_cast-action) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_cast-send {
+      0%, 64%, 100% { transform: scale(1) }
+      12% { transform: scale(1.11,.62) }
+      25% { transform: scale(.91,1.2) }
+      36% { transform: scale(1.13,.92) }
+      49% { transform: scale(.98,1.04) }
+    }
+    @keyframes mi_cast-near {
+      0%, 73%, 100% { transform: scale(1); opacity: 1 }
+      13% { transform: scale(.81); opacity: .14 }
+      37% { transform: scale(1.1); opacity: 1 }
+      51% { transform: scale(.95) }
+      62% { transform: scale(1.025) }
+    }
+    @keyframes mi_cast-far {
+      0%, 87%, 100% { transform: scale(1); opacity: 1 }
+      21% { transform: scale(.84); opacity: .1 }
+      52% { transform: scale(1.1); opacity: 1 }
+      66% { transform: scale(.96) }
+      76% { transform: scale(1.018) }
+    }
+    @keyframes mi_cast-receive {
+      0%, 38%, 100% { transform: none }
+      57% { transform: translate(.26px,-.8px) scale(1.015,1.075) }
+      72% { transform: translate(-.12px,.24px) scale(1.035,.935) }
+      86% { transform: translate(0,-.12px) scale(.99,1.022) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="screen" fill="none" stroke="#339CFF" stroke-width="2.6" stroke-linecap="round">
+    <path d="M2.8 8.6V7.95A3.15 3.15 0 0 1 5.95 4.8H18.05A3.15 3.15 0 0 1 21.2 7.95V16.05A3.15 3.15 0 0 1 18.05 19.2H13.4"/>
+  </g>
+  <g class="dot" fill="#1166EA">
+    <path d="M1.5 18.24Q1.5 17.73 2 17.82A2.72 2.72 0 0 1 4.18 20Q4.27 20.5 3.76 20.5H2.02Q1.5 20.5 1.5 19.98Z"/>
+  </g>
+  <g class="near" fill="none" stroke="#1166EA" stroke-width="2.12" stroke-linecap="round">
+    <path d="M2.56 15.7A4.92 4.92 0 0 1 6.3 19.44"/>
+  </g>
+  <g class="far" fill="none" stroke="#1166EA" stroke-width="2.12" stroke-linecap="round">
+    <path d="M2.56 12.37A8.2 8.2 0 0 1 9.63 19.44"/>
+  </g>
+</svg>
