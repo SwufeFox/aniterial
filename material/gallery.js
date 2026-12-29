@@ -422,5 +422,6 @@ const gallery = {
   "mi_settings_phone": [3, "settings_phone"],
   "mi_wifi_calling": [3, "wifi_calling"],
   "mi_wifi_calling_1": [3, "wifi_calling_1"],
-  "mi_wifi_calling_2": [3, "wifi_calling_2"]
+  "mi_wifi_calling_2": [3, "wifi_calling_2"],
+  "mi_wifi_calling_3": [3, "wifi_calling_3"]
 }
