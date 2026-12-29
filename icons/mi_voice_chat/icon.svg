@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_voice_chat" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    svg.mi_voice_chat .vc-bubble { transform-origin: 12px 11.5px; --vc-motion: mi_voice_chat_bubble; }
+    svg.mi_voice_chat .vc-rim { transform-origin: 12px 18px; --vc-motion: mi_voice_chat_rim; }
+    svg.mi_voice_chat .vc-camera { transform-origin: 11.5px 10px; --vc-motion: mi_voice_chat_camera; }
+    svg.mi_voice_chat .vc-lens { transform-origin: 14.5px 10px; --vc-motion: mi_voice_chat_lens; }
+    svg.mi_voice_chat .vc-enter, svg.mi_voice_chat:hover .vc-replay {
+      transform-box: view-box;
+      animation: var(--vc-motion) 800ms cubic-bezier(.33,0,.23,1) 1;
+    }
+    svg.mi_voice_chat:hover .vc-enter { animation-delay: -800ms; }
+    @keyframes mi_voice_chat_bubble {
+      0%, 5%, 100% { transform: translateY(0) scale(1); }
+      22% { transform: translateY(.68px) scale(1.06,.89); }
+      43% { transform: translateY(-.52px) scale(.955,1.08); }
+      62% { transform: translateY(.28px) scale(1.035,.955); }
+      79% { transform: translateY(-.11px) scale(.99,1.015); }
+      91% { transform: translateY(.04px) scale(1.006,.993); }
+    }
+    @keyframes mi_voice_chat_rim {
+      0%, 9%, 100% { transform: translateY(0); }
+      25% { transform: translateY(-.52px); }
+      47% { transform: translateY(.34px); }
+      66% { transform: translateY(-.26px); }
+      82% { transform: translateY(.1px); }
+      93% { transform: translateY(-.04px); }
+    }
+    @keyframes mi_voice_chat_camera {
+      0%, 100% { transform: translate(0,0) rotate(0deg) scale(1); }
+      18% { transform: translate(.76px,.27px) rotate(5deg) scale(.91,.88); }
+      36% { transform: translate(-.6px,-.35px) rotate(-8deg) scale(1.06,1.04); }
+      55% { transform: translate(.24px,.18px) rotate(4deg) scale(.97,.98); }
+      73% { transform: translate(-.12px,-.08px) rotate(-1.7deg) scale(1.02); }
+      88% { transform: translate(.04px,0) rotate(.55deg) scale(.995); }
+    }
+    @keyframes mi_voice_chat_lens {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(.24,.68); }
+      33% { transform: scale(1.42,1.17); }
+      49% { transform: scale(.81,.9); }
+      65% { transform: scale(1.11,1.04); }
+      81% { transform: scale(.965,.98); }
+      92% { transform: scale(1.012,1.005); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_voice_chat .vc-enter, svg.mi_voice_chat:hover .vc-replay { animation: none; }
+    }
+  </style>
+  <g class="vc-bubble vc-enter">
+    <g class="vc-bubble vc-replay">
+      <g class="vc-rim vc-enter">
+        <g class="vc-rim vc-replay">
+          <path fill="#E50956" d="M6.5 3.1H17.5C20.3 3.1 22.3 5.1 22.3 7.9V14.05C22.3 16.85 20.3 18.85 17.5 18.85H8.13Q7.47 18.85 6.98 19.3L4.48 21.59C3.84 22.18 2.91 21.64 3.15 20.78L3.89 18.44Q4.01 18.04 3.68 17.79C2.4 16.86 1.7 15.56 1.7 14.05V7.9C1.7 5.1 3.7 3.1 6.5 3.1Z"/>
+        </g>
+      </g>
+      <path fill="#FF4769" d="M6.5 2.15H17.5C20.3 2.15 22.3 4.15 22.3 6.95V13.1C22.3 15.9 20.3 17.9 17.5 17.9H8.13Q7.47 17.9 6.98 18.35L4.48 20.64C3.84 21.23 2.91 20.69 3.15 19.83L3.89 17.49Q4.01 17.09 3.68 16.84C2.4 15.91 1.7 14.61 1.7 13.1V6.95C1.7 4.15 3.7 2.15 6.5 2.15Z"/>
+      <g class="vc-camera vc-enter" fill="#fff">
+        <g class="vc-camera vc-replay">
+          <g class="vc-lens vc-enter">
+            <g class="vc-lens vc-replay">
+              <path d="M13.8 9.42Q13.8 8.96 14.19 8.73L16.91 7.08C17.51 6.72 18.2 7.13 18.2 7.84V12.16C18.2 12.87 17.51 13.28 16.91 12.92L14.19 11.27Q13.8 11.04 13.8 10.58Z"/>
+            </g>
+          </g>
+          <rect x="6.15" y="5.9" width="8.35" height="8.2" rx="2.06"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
