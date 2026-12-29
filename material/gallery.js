@@ -571,5 +571,6 @@ const gallery = {
   "mi_perm_data_setting": [5, "perm_data_setting"],
   "mi_perm_device_info": [5, "perm_device_info", "perm_device_information"],
   "mi_settings_brightness": [5, "settings_brightness", "settings_display"],
-  "mi_settings_system_daydream": [5, "settings_system_daydream"]
+  "mi_settings_system_daydream": [5, "settings_system_daydream"],
+  "mi_display_settings": [5, "display_settings"]
 }
