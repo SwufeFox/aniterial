@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_coffee_maker" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @keyframes mi_coffee_maker_flex {
+      0%, 100% { transform: none }
+      16% { transform: scale(1.012,.977) }
+      31% { transform: scale(.994,1.014) }
+      49% { transform: scale(1.02,.963) }
+      65% { transform: scale(.991,1.018) }
+      81% { transform: scale(1.004,.993) }
+    }
+    @keyframes mi_coffee_maker_press {
+      0%, 53%, 100% { transform: none }
+      16% { transform: scale(.97,1.12) }
+      30% { transform: scale(1.04,.79) }
+      41% { transform: scale(.99,1.05) }
+    }
+    @keyframes mi_coffee_maker_drip {
+      0%, 100% { transform: none }
+      15% { transform: translateY(-.4px) scale(1.1,.83); animation-timing-function: ease-in }
+      31% { transform: translateY(.45px) scale(.8,1.19); animation-timing-function: linear }
+      38% { transform: translateY(2px) scale(.81,1.2); animation-timing-function: linear }
+      45% { transform: translateY(4.8px) scale(1.14,.46) }
+      46% { transform: translateY(4.8px) scale(0) }
+      65% { transform: translateY(-2.35px) scale(0) }
+      84% { transform: translateY(.13px) scale(.97,1.1) }
+      93% { transform: translateY(-.07px) scale(1.04,.95) }
+    }
+    @keyframes mi_coffee_maker_bounce {
+      0%, 37%, 100% { transform: none }
+      48% { transform: scale(1.085,.84) }
+      61% { transform: translateY(-.92px) scale(.955,1.065) }
+      73% { transform: scale(1.04,.939) }
+      85% { transform: scale(.98,1.026) }
+    }
+    @keyframes mi_coffee_maker_slosh {
+      0%, 42%, 100% { transform: none }
+      53% { transform: rotate(-3deg) scaleY(.82) }
+      66% { transform: rotate(4deg) scaleY(1.13) }
+      78% { transform: rotate(-2deg) scaleY(.95) }
+      90% { transform: rotate(1deg) scaleY(1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_coffee_maker .mi_coffee_maker_part,
+      svg.mi_coffee_maker:hover .mi_coffee_maker_part > g {
+        animation: var(--mi_coffee_maker_action) .8s ease-in-out;
+        transform-origin: var(--mi_coffee_maker_pivot);
+      }
+    }
+  </style>
+  <g class="mi_coffee_maker_part" style="--mi_coffee_maker_action:mi_coffee_maker_flex;--mi_coffee_maker_pivot:12px 19.8px">
+    <g>
+      <g class="mi_coffee_maker_part" style="--mi_coffee_maker_action:mi_coffee_maker_press;--mi_coffee_maker_pivot:13.25px 4.5px">
+        <g>
+          <path fill="#D53D1D" d="M8 4h10.5v1.45c0 .75-.59 1.35-1.35 1.35h-7.8C8.6 6.8 8 6.2 8 5.45Z"/>
+        </g>
+      </g>
+      <path d="M6.22 1.5H19.5a1.5 1.5 0 0 1 0 3H7.25c-.8 0-1.45.65-1.45 1.45v12.4c0 .8.65 1.45 1.45 1.45h12.4a1.35 1.35 0 0 1 0 2.7H6.22A3.22 3.22 0 0 1 3 19.28V4.72A3.22 3.22 0 0 1 6.22 1.5Z"/>
+      <g class="mi_coffee_maker_part" style="--mi_coffee_maker_action:mi_coffee_maker_drip;--mi_coffee_maker_pivot:13.25px 9.5px">
+        <g>
+          <path d="M13.02 8.09q.23-.25.46 0c.39.43 1.1 1.06 1.1 1.64a1.33 1.33 0 0 1-2.66 0c0-.58.71-1.21 1.1-1.64Z"/>
+        </g>
+      </g>
+      <g class="mi_coffee_maker_part" style="--mi_coffee_maker_action:mi_coffee_maker_bounce;--mi_coffee_maker_pivot:13.25px 19.8px">
+        <g>
+          <path d="M9.4 12.25h7.7c1.02 0 1.56.8 1.24 1.66.43.66.66 1.35.66 2.16 0 2.26-1.94 4.06-4.27 4.06h-2.96c-2.33 0-4.27-1.8-4.27-4.06 0-.81.23-1.5.66-2.16-.32-.86.22-1.66 1.24-1.66Z"/>
+          <g class="mi_coffee_maker_part" style="--mi_coffee_maker_action:mi_coffee_maker_slosh;--mi_coffee_maker_pivot:13.25px 18.95px">
+            <g>
+              <path fill="#D53D1D" d="M8.62 15h9.26c.08.29.12.56.12.84 0 1.82-1.55 3.25-3.38 3.25h-2.74c-1.83 0-3.38-1.43-3.38-3.25 0-.28.04-.55.12-.84Z"/>
+              <path d="M16.57 16.21c-.19.79-.94 1.36-1.8 1.47" fill="none" stroke="white" stroke-linecap="round" stroke-width="1.08"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
