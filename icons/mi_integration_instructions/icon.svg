@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_integration_instructions" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_integration_instructions_clamp {
+      0%, 100% { transform: none }
+      18% { transform: translateY(-.42px) scale(.94,1.025) }
+      34% { transform: translateY(1.75px) scale(1.12,.82) }
+      52% { transform: translateY(-.25px) scale(.96,1.06) }
+      68% { transform: translateY(.38px) scale(1.04,.95) }
+      83% { transform: translateY(-.1px) scale(.99,1.02) }
+    }
+    @keyframes mi_integration_instructions_press {
+      0%, 23%, 100% { transform: none }
+      38% { transform: scale(1.05,.922) }
+      55% { transform: scale(.978,1.03) }
+      71% { transform: scale(1.014,.98) }
+      86% { transform: scale(.996,1.006) }
+    }
+    @keyframes mi_integration_instructions_open {
+      0%, 10%, 100% { transform: none }
+      32% { transform: translateX(.68px) scale(.88,1.04) }
+      51% { transform: translateX(-1.1px) scale(.98,.86) }
+      69% { transform: translateX(.38px) scale(1.04,1.06) }
+      84% { transform: translateX(-.18px) scale(.99,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_integration_instructions .board {
+        --motion: mi_integration_instructions_press;
+        --pivot: 12px 22.35px;
+      }
+      svg.mi_integration_instructions .clamp {
+        --motion: mi_integration_instructions_clamp;
+        --pivot: 12px 4.35px;
+      }
+      svg.mi_integration_instructions .bracket {
+        --motion: mi_integration_instructions_open;
+        --pivot: 8px 13.9px;
+      }
+      svg.mi_integration_instructions .start,
+      svg.mi_integration_instructions:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="board replay">
+    <g class="start">
+      <rect x="3.1" y="4.4" width="17.8" height="17.95" rx="2.8" fill="#977AFF"/>
+      <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <g class="bracket replay">
+          <g class="start"><path d="M9.45 11 6.55 13.9l2.9 2.9"/></g>
+        </g>
+        <g transform="translate(24 0) scale(-1 1)">
+          <g class="bracket replay">
+            <g class="start"><path d="M9.45 11 6.55 13.9l2.9 2.9"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="clamp replay">
+    <g class="start">
+      <path fill="#5C20CE" d="M8.4 4.35h.9a2.7 2.7 0 0 1 5.4 0h.9a1.25 1.25 0 0 1 0 2.5H8.4a1.25 1.25 0 0 1 0-2.5Z"/>
+      <circle fill="#fff" cx="12" cy="3.7" r=".82"/>
+    </g>
+  </g>
+</svg>
