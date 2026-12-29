@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_desktop_access_disabled">
+  <style>
+    .mi_desktop_access_disabled .screen {
+      --motion: mi_desktop_access_disabled_recoil;
+      transform-origin: 12px 17.9px;
+    }
+    .mi_desktop_access_disabled .stand {
+      --motion: mi_desktop_access_disabled_press;
+      transform-origin: 12px 22.3px;
+    }
+    .mi_desktop_access_disabled .strike {
+      --motion: mi_desktop_access_disabled_draw;
+      transform-origin: 2.85px 2.85px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_desktop_access_disabled .intro,
+      .mi_desktop_access_disabled:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.38,0,.26,1);
+      }
+      .mi_desktop_access_disabled:hover .intro { animation-duration: 0s; }
+    }
+    @keyframes mi_desktop_access_disabled_draw {
+      0%, 7% { stroke-dashoffset: 1.15; opacity: 0; }
+      15% { stroke-dashoffset: .98; opacity: 1; }
+      47% { stroke-dashoffset: 0; transform: scale(1.035); }
+      61% { transform: scale(.975); }
+      76% { transform: scale(1.008); }
+      92%, 100% { stroke-dashoffset: 0; transform: none; }
+    }
+    @keyframes mi_desktop_access_disabled_recoil {
+      0%, 10%, 100% { transform: none; }
+      23% { transform: translateY(-.18px) rotate(-3deg) scale(.965,1.025); }
+      41% { transform: translateY(.23px) rotate(4.5deg) scale(.95,.985); }
+      51% { transform: translateY(.86px) rotate(2deg) scale(1.025,.895); }
+      66% { transform: translateY(-.38px) rotate(-2.7deg) scale(.975,1.045); }
+      81% { transform: translateY(.14px) rotate(1.1deg) scale(1.01,.98); }
+      92% { transform: rotate(-.38deg); }
+    }
+    @keyframes mi_desktop_access_disabled_press {
+      0%, 26%, 100% { transform: none; }
+      38% { transform: scale(.96,1.06); }
+      55% { transform: scale(1.105,.8); }
+      70% { transform: scale(.955,1.085); }
+      85% { transform: scale(1.025,.965); }
+    }
+  </style>
+  <defs>
+    <mask id="mi_desktop_access_disabled_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="strike intro">
+        <g class="strike replay">
+          <path d="M2.85 2.85 21.15 21.15" pathLength="1" stroke-dasharray="1.1 1.2" stroke="black" stroke-width="3.95" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g fill="#339CFF" mask="url(#mi_desktop_access_disabled_gap)">
+    <g class="stand intro">
+      <g class="stand replay">
+        <rect x="10.45" y="16.35" width="3.1" height="4.7" rx=".7"/>
+        <rect x="6.25" y="19.65" width="11.5" height="2.65" rx="1.325"/>
+      </g>
+    </g>
+    <g class="screen intro">
+      <g class="screen replay">
+        <rect x="1.5" y="2.55" width="21" height="15.35" rx="4.55"/>
+        <rect x="4.2" y="5.25" width="15.6" height="9.8" rx="2.3" fill="#FFF"/>
+      </g>
+    </g>
+  </g>
+  <g class="strike intro">
+    <g class="strike replay">
+      <path d="M2.85 2.85 21.15 21.15" pathLength="1" stroke-dasharray="1.1 1.2" stroke="#084CE2" stroke-width="2.55" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

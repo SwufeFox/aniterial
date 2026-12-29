@@ -584,5 +584,6 @@ const gallery = {
   "mi_browser_updated": [5, "browser_updated"],
   "mi_open_in_browser": [5, "open_in_browser"],
   "mi_computer": [4, "computer"],
-  "mi_monitor": [4, "monitor"]
+  "mi_monitor": [4, "monitor"],
+  "mi_desktop_access_disabled": [4, "desktop_access_disabled"]
 }
