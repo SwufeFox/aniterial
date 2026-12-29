@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swap_horiz" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_swap_horiz .arrow, .mi_swap_horiz .shaft {
+      transform-origin: 16.5px 8.5px;
+      animation: .8s cubic-bezier(.37,0,.25,1) both;
+    }
+    .mi_swap_horiz .upper .arrow, svg.mi_swap_horiz:hover .lower .arrow { animation-name: mi_swap_horiz_send }
+    .mi_swap_horiz .lower .arrow, svg.mi_swap_horiz:hover .upper .arrow { animation-name: mi_swap_horiz_reply }
+    .mi_swap_horiz .upper .shaft, svg.mi_swap_horiz:hover .lower .shaft { animation-name: mi_swap_horiz_trail }
+    .mi_swap_horiz .lower .shaft, svg.mi_swap_horiz:hover .upper .shaft { animation-name: mi_swap_horiz_follow }
+    @keyframes mi_swap_horiz_send {
+      0%, 100% { transform: none }
+      27% { transform: translate(-6.75px,-1.65px) scale(.89,1.08) }
+      52% { transform: translateX(1.3px) scale(1.05,.91) }
+      67% { transform: translateX(-.57px) scale(.94,1.06) }
+      83% { transform: translateX(.22px) scale(1.02,.98) }
+    }
+    @keyframes mi_swap_horiz_reply {
+      0%, 6%, 100% { transform: none }
+      33% { transform: translate(-6.75px,-1.65px) scale(.89,1.08) }
+      58% { transform: translateX(1.3px) scale(1.05,.91) }
+      73% { transform: translateX(-.57px) scale(.94,1.06) }
+      88% { transform: translateX(.22px) scale(1.02,.98) }
+    }
+    @keyframes mi_swap_horiz_trail {
+      0%, 100% { transform: none }
+      22% { transform: scale(.8,1.14) }
+      44% { transform: scale(1.32,.87) }
+      60% { transform: scale(.84,1.13) }
+      76% { transform: scale(1.07,.95) }
+      89% { transform: scale(.98,1.02) }
+    }
+    @keyframes mi_swap_horiz_follow {
+      0%, 6%, 100% { transform: none }
+      28% { transform: scale(.8,1.14) }
+      50% { transform: scale(1.32,.87) }
+      66% { transform: scale(.84,1.13) }
+      82% { transform: scale(1.07,.95) }
+      93% { transform: scale(.98,1.02) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_swap_horiz .arrow, .mi_swap_horiz .shaft { animation: none !important }
+    }
+  </style>
+  <g class="upper">
+    <g class="arrow">
+      <g class="shaft">
+        <rect x="9.25" y="7" width="9.25" height="3" rx="1.5" fill="#22CA91"/>
+      </g>
+      <path fill="#08B67F" d="M16 6.02C16 4.92 17.2 4.37 18.07 5.06L21.21 7.55C21.83 8.05 21.83 8.95 21.21 9.45L18.07 11.94C17.2 12.63 16 12.08 16 10.98Q16 10.4 16.43 9.99V7.01Q16 6.6 16 6.02Z"/>
+    </g>
+  </g>
+  <g class="lower" transform="rotate(180 12 12)">
+    <g class="arrow">
+      <g class="shaft">
+        <rect x="9.25" y="7" width="9.25" height="3" rx="1.5" fill="#22CA91"/>
+      </g>
+      <path fill="#08B67F" d="M16 6.02C16 4.92 17.2 4.37 18.07 5.06L21.21 7.55C21.83 8.05 21.83 8.95 21.21 9.45L18.07 11.94C17.2 12.63 16 12.08 16 10.98Q16 10.4 16.43 9.99V7.01Q16 6.6 16 6.02Z"/>
+    </g>
+  </g>
+</svg>
