@@ -1056,5 +1056,6 @@ const gallery = {
   "mi_text_rotate_up": [2, "text_rotate_up"],
   "mi_text_rotate_vertical": [2, "text_rotate_vertical"],
   "mi_text_rotation_angledown": [2, "text_rotation_angledown"],
-  "mi_text_rotation_angleup": [2, "text_rotation_angleup"]
+  "mi_text_rotation_angleup": [2, "text_rotation_angleup"],
+  "mi_text_rotation_down": [2, "text_rotation_down"]
 }
