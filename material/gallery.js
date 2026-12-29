@@ -404,5 +404,6 @@ const gallery = {
   "mi_call_received": [3, "call_received"],
   "mi_call_split": [3, "call_split"],
   "mi_swap_calls": [3, "swap_calls"],
-  "mi_add_call": [3, "add_call"]
+  "mi_add_call": [3, "add_call"],
+  "mi_add_ic_call": [3, "add_ic_call"]
 }

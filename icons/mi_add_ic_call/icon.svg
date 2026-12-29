@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_add_ic_call" fill="#0759E8">
+  <style>
+    .mi_add_ic_call .phone { --motion:mi_add_ic_call_ring; transform-origin:12px 12px }
+    .mi_add_ic_call .add { --motion:mi_add_ic_call_pop; transform-origin:17.3px 6.7px }
+    .mi_add_ic_call .echo { --motion:mi_add_ic_call_echo; transform-origin:17.3px 6.7px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_add_ic_call .play, svg.mi_add_ic_call:hover .again { animation:var(--motion) .8s ease-in-out }
+      svg.mi_add_ic_call:hover .play { animation-duration:0s }
+      svg.mi_add_ic_call:hover .echo.play { opacity:1 }
+      svg.mi_add_ic_call:hover .echo.again { opacity:0 }
+    }
+    @keyframes mi_add_ic_call_ring {
+      0%,100% { transform:none }
+      11% { transform:translate(-.18px,.3px) rotate(-4deg) scale(1.025,.92) }
+      23% { transform:translate(.22px,-.14px) rotate(8deg) scale(.95,.98) }
+      35% { transform:rotate(-8deg) scale(.98,.96) }
+      47% { transform:rotate(6deg) scale(.97,1.02) }
+      60% { transform:rotate(-4deg) scale(1.01,.99) }
+      74% { transform:rotate(2deg) }
+      87% { transform:rotate(-.8deg) }
+    }
+    @keyframes mi_add_ic_call_pop {
+      0%,16%,100% { transform:none }
+      32% { transform:translate(-.6px,.7px) rotate(-17deg) scale(.68,.53) }
+      47% { transform:rotate(8deg) scale(1.12,1.18) }
+      61% { transform:rotate(-4deg) scale(.96,.88) }
+      76% { transform:rotate(2deg) scale(1.04,1.07) }
+      89% { transform:scale(.99,.98) }
+    }
+    @keyframes mi_add_ic_call_echo {
+      0%,39% { opacity:0; transform:scale(.7) }
+      50% { opacity:.38; transform:scale(1.04) }
+      78%,100% { opacity:0; transform:scale(1.24) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="phone again">
+    <g class="phone play">
+      <path fill="#339CFF" d="M1.8 6.05C1.8 15 9 22.2 17.95 22.2V19.05L15.72 16.82C15.27 17.27 14.87 17.42 14.1 17.1C11.08 15.86 8.14 12.92 6.9 9.9C6.58 9.13 6.73 8.73 7.18 8.28L4.95 6.05Z"/>
+      <rect x="1.8" y="1.8" width="6.3" height="7.4" rx="3.15"/>
+      <rect x="14.8" y="15.9" width="7.4" height="6.3" rx="3.15"/>
+    </g>
+  </g>
+  <g fill="none" stroke-width="2.8" stroke-linecap="round">
+    <g class="echo again" stroke="#339CFF">
+      <g class="echo play" opacity="0">
+        <path d="M13.85 6.7h6.9M17.3 3.25v6.9"/>
+      </g>
+    </g>
+    <g class="add again" stroke="#0759E8">
+      <g class="add play">
+        <path d="M13.85 6.7h6.9M17.3 3.25v6.9"/>
+      </g>
+    </g>
+  </g>
+</svg>
