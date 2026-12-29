@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_pan_tool_alt" fill="#FF4769">
+  <style>
+    @keyframes mi_pan_tool_alt_pan {
+      0%,100% { transform: none }
+      12% { transform: translate(-.4px,-.15px) rotate(-2deg) scale(.99,1.02) }
+      29% { transform: translate(-1.1px,.3px) rotate(-4deg) scale(1.055,.91) }
+      51% { transform: translate(1.7px,.48px) rotate(5deg) scale(1.025,.94) }
+      69% { transform: translate(.15px,-.14px) rotate(-2.5deg) scale(.98,1.022) }
+      84% { transform: translate(-.32px,.11px) rotate(1deg) scale(1.01,.99) }
+    }
+    @keyframes mi_pan_tool_alt_press {
+      0%,100% { transform: none }
+      10% { transform: scale(.98,1.04) }
+      25% { transform: skewX(5deg) scale(1.14,.71) }
+      45% { transform: skewX(-6deg) scale(1.09,.79) }
+      55% { transform: skewX(-2deg) scale(1.1,.76) }
+      67% { transform: skewX(3deg) scale(.96,1.07) }
+      81% { transform: skewX(-1deg) scale(1.04,.945) }
+      92% { transform: scale(.99,1.017) }
+    }
+    @keyframes mi_pan_tool_alt_curl {
+      0%,12%,100% { transform: none }
+      34% { transform: rotate(10deg) scale(.91,.97) }
+      56% { transform: rotate(-9deg) scale(1.04,.96) }
+      73% { transform: rotate(6deg) scale(.98,1) }
+      88% { transform: rotate(-2deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_pan_tool_alt_motion, svg.mi_pan_tool_alt:hover .mi_pan_tool_alt_motion > g {
+        transform-origin: var(--mi_pan_tool_alt_pivot);
+        animation: var(--mi_pan_tool_alt_action) .8s cubic-bezier(.36,0,.26,1);
+      }
+      svg.mi_pan_tool_alt:hover .mi_pan_tool_alt_motion { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_pan_tool_alt_motion" style="--mi_pan_tool_alt_action:mi_pan_tool_alt_pan;--mi_pan_tool_alt_pivot:12px 15px">
+    <g>
+      <g class="mi_pan_tool_alt_motion" style="--mi_pan_tool_alt_action:mi_pan_tool_alt_curl;--mi_pan_tool_alt_pivot:12.5px 22px">
+        <g>
+          <path fill="#E52450" d="M3.7 13.38C3.04 14 3.31 14.96 4.04 15.8L8.18 20.56C9.01 21.52 9.78 22 11.16 22H12.58Q13.97 22 13.89 20.32L12.52 17.34 6.15 14.02Z"/>
+          <path d="M3.7 13.38C4.5 12.64 5.54 13.04 6.71 13.42L10.41 14.62 13.91 17.28 13.17 21.61C11.2 21.6 10.5 20.93 9.61 19.62 8.07 17.36 3.48 15.1 3.7 13.38Z"/>
+        </g>
+      </g>
+      <path d="M9.22 12.24Q9.22 9.96 11.38 9.96H13.07C13.95 9.96 14.46 10.1 15.17 10.43L19.07 12.28C20.41 12.92 20.88 13.84 20.68 15.42L20.08 19.6C19.84 21.23 18.99 22 17.38 22H12.4C10.93 22 10.26 20.7 9.74 19.27 9.33 18.14 9.22 16.82 9.22 15.75Z"/>
+      <g class="mi_pan_tool_alt_motion" style="--mi_pan_tool_alt_action:mi_pan_tool_alt_press;--mi_pan_tool_alt_pivot:10.8px 11.8px">
+        <g>
+          <path d="M8.94 3.95C8.94 2.8 9.73 2 10.8 2S12.66 2.8 12.66 3.95V15.36C12.66 17.96 8.94 17.96 8.94 15.36Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

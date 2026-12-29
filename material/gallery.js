@@ -1127,5 +1127,6 @@ const gallery = {
   "mi_shortcut": [1, "shortcut"],
   "mi_switch_access_shortcut": [1, "switch_access_shortcut"],
   "mi_switch_access_shortcut_add": [1, "switch_access_shortcut_add"],
-  "mi_app_shortcut": [1, "app_shortcut"]
+  "mi_app_shortcut": [1, "app_shortcut"],
+  "mi_pan_tool_alt": [1, "pan_tool_alt"]
 }
