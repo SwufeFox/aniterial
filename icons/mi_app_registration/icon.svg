@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_app_registration" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_app_registration_register {
+      0%,100% { transform:none; fill:#977AFF }
+      23% { transform:translateY(.4px) scale(.7,.53); fill:#734EE8 }
+      49% { transform:translateY(-.15px) scale(1.03,1.06); fill:#977AFF }
+      70% { transform:translateY(.13px) scale(1.09,.91) }
+      86% { transform:translateY(-.04px) scale(.97,1.03) }
+    }
+    @keyframes mi_app_registration_write {
+      0%,100% { transform:none }
+      23% { transform:translate(.28px,-.62px) rotate(1deg) scale(.95) }
+      43% { transform:translate(-1.36px,0) rotate(7deg) scale(.9) }
+      54% { transform:translate(-.17px,.79px) rotate(5deg) scale(.89) }
+      70% { transform:translate(3.6px,-1.64px) rotate(-5deg) scale(.795) }
+      78% { transform:translate(3.35px,-2.14px) rotate(-6deg) scale(.8) }
+      91% { transform:translate(-.35px,.15px) rotate(1deg) scale(1.012) }
+    }
+    @keyframes mi_app_registration_cap {
+      0%,17%,100% { transform:none }
+      31% { transform:translate(.34px,-.34px) }
+      47% { transform:translate(-.06px,.06px) }
+      57% { transform:translate(.24px,-.24px) }
+      71% { transform:translate(-.03px,.03px) }
+      81% { transform:translate(.26px,-.26px) }
+      94% { transform:translate(-.08px,.08px) }
+    }
+    @keyframes mi_app_registration_ink {
+      0%,42% { stroke-dashoffset:8 }
+      43% { stroke-dashoffset:7 }
+      54% { stroke-dashoffset:5.57 }
+      70%,75% { stroke-dashoffset:0 }
+      91%,100% { stroke-dashoffset:-8 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_app_registration:hover :is(.mi_app_registration_dot,.mi_app_registration_pen,.mi_app_registration_end) {
+        transform:none !important;
+      }
+      .mi_app_registration_dot, svg.mi_app_registration:hover .mi_app_registration_dot > circle {
+        transform-origin:var(--center);
+        animation:mi_app_registration_register 440ms ease-in-out var(--lag);
+      }
+      .mi_app_registration_pen, svg.mi_app_registration:hover .mi_app_registration_pen > g {
+        transform-origin:10.12px 21.88px;
+        animation:mi_app_registration_write .8s ease-in-out;
+      }
+      .mi_app_registration_end, svg.mi_app_registration:hover .mi_app_registration_end > path {
+        animation:mi_app_registration_cap .8s ease-in-out;
+      }
+      .mi_app_registration_mark, svg.mi_app_registration:hover .mi_app_registration_mark > path {
+        animation:mi_app_registration_ink .8s ease-in-out;
+      }
+    }
+  </style>
+  <g fill="#977AFF">
+    <g class="mi_app_registration_dot" style="--center:4.6px 4.6px;--lag:0ms"><circle cx="4.6" cy="4.6" r="2.86"/></g>
+    <g class="mi_app_registration_dot" style="--center:11.9px 4.6px;--lag:72ms"><circle cx="11.9" cy="4.6" r="2.86"/></g>
+    <g class="mi_app_registration_dot" style="--center:19.2px 4.6px;--lag:144ms"><circle cx="19.2" cy="4.6" r="2.86"/></g>
+    <g class="mi_app_registration_dot" style="--center:4.6px 11.9px;--lag:288ms"><circle cx="4.6" cy="11.9" r="2.86"/></g>
+    <g class="mi_app_registration_dot" style="--center:11.9px 11.9px;--lag:216ms"><circle cx="11.9" cy="11.9" r="2.86"/></g>
+    <g class="mi_app_registration_dot" style="--center:4.6px 19.2px;--lag:360ms"><circle cx="4.6" cy="19.2" r="2.86"/></g>
+  </g>
+  <g class="mi_app_registration_mark" fill="none" stroke="#734EE8" stroke-width=".92" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 20" stroke-dashoffset="8">
+    <path d="M8.76 21.88 9.95 22.67 13.72 20.24"/>
+  </g>
+  <g class="mi_app_registration_pen" fill="#734EE8">
+    <g>
+      <path d="M17.31 11.79 20.21 14.69 14.09 20.81C13.79 21.11 13.4 21.32 13 21.43L10.89 22.04C10.19 22.24 9.76 21.81 9.96 21.11L10.57 19C10.68 18.6 10.89 18.21 11.19 17.91Z"/>
+      <g class="mi_app_registration_end">
+        <path d="M18.34 10.76 19.16 9.94C19.8 9.3 20.68 9.3 21.32 9.94L22.06 10.68C22.7 11.32 22.7 12.2 22.06 12.84L21.24 13.66Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

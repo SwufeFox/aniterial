@@ -1924,5 +1924,6 @@ const gallery = {
   "mi_design_services": [2, "design_services"],
   "mi_palette": [2, "palette"],
   "mi_aod": [4, "aod"],
-  "mi_app_blocking": [4, "app_blocking"]
+  "mi_app_blocking": [4, "app_blocking"],
+  "mi_app_registration": [4, "app_registration"]
 }
