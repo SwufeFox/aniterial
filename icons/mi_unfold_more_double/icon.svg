@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_unfold_more_double" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_unfold_more_double_lead {
+      0%,100% { transform: none }
+      16% { transform: translateY(1.25px) scale(1.1,.72) }
+      40% { transform: translateY(-.55px) scale(.94,1.1) }
+      62% { transform: translateY(.3px) scale(1.05,.92) }
+      80% { transform: translateY(-.13px) scale(.98,1.03) }
+    }
+    @keyframes mi_unfold_more_double_follow {
+      0%,6%,100% { transform: none }
+      23% { transform: translateY(.62px) scale(1.12,.72) }
+      48% { transform: translateY(-.8px) scale(.98,1.02) }
+      69% { transform: translateY(.32px) scale(1.05,.92) }
+      86% { transform: translateY(-.11px) scale(.99,1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_unfold_more_double .outer,
+      svg.mi_unfold_more_double:hover .outer > path {
+        transform-origin: 12px 4.2px;
+        animation: mi_unfold_more_double_lead .8s cubic-bezier(.34,0,.24,1);
+      }
+      svg.mi_unfold_more_double .inner,
+      svg.mi_unfold_more_double:hover .inner > path {
+        transform-origin: 12px 8.45px;
+        animation: mi_unfold_more_double_follow .8s cubic-bezier(.34,0,.24,1);
+      }
+      svg.mi_unfold_more_double:hover .outer,
+      svg.mi_unfold_more_double:hover .inner { animation: none }
+    }
+  </style>
+  <g stroke="#977AFF">
+    <g class="outer"><path d="M8.25 5.75 12 2.65 15.75 5.75"/></g>
+    <g class="inner"><path d="M8.25 10 12 6.9 15.75 10"/></g>
+  </g>
+  <g stroke="#7448EE" transform="translate(0 24) scale(1 -1)">
+    <g class="outer"><path d="M8.25 5.75 12 2.65 15.75 5.75"/></g>
+    <g class="inner"><path d="M8.25 10 12 6.9 15.75 10"/></g>
+  </g>
+</svg>
