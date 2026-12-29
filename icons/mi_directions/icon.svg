@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_directions" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_directions_swivel {
+      0%, 100% { transform: none }
+      18% { transform: rotate(-14deg) scale(.66,1.04) }
+      44% { transform: rotate(6deg) scale(1.06,.94) }
+      66% { transform: rotate(-3deg) scale(.96,1.035) }
+      84% { transform: rotate(1deg) scale(1.016,.99) }
+    }
+    @keyframes mi_directions_draw {
+      0%, 60%, 100% { stroke-dashoffset: 0 }
+      17% { stroke-dashoffset: 9.85; animation-timing-function: cubic-bezier(.34,0,.63,1) }
+    }
+    @keyframes mi_directions_point {
+      0%, 100% { transform: none }
+      12% { transform: translateX(-6.3px) scale(0) }
+      38% { transform: translateX(-4.6px) scale(0) }
+      62% { transform: translateX(.72px) scale(1.14,.92) }
+      76% { transform: translateX(-.24px) scale(.92,1.08) }
+      89% { transform: translateX(.1px) scale(1.03,.97) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_directions_sign, svg.mi_directions:hover .mi_directions_sign_replay {
+        transform-origin: 12px 12px;
+        animation: mi_directions_swivel .8s ease-in-out;
+      }
+      .mi_directions_stem, svg.mi_directions:hover .mi_directions_stem_replay {
+        animation: mi_directions_draw .8s ease-in-out;
+      }
+      .mi_directions_tip, svg.mi_directions:hover .mi_directions_tip_replay {
+        transform-origin: 15.5px 11px;
+        animation: mi_directions_point .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_directions_sign">
+    <g class="mi_directions_sign_replay">
+      <path fill="#0875EB" d="M1.7 11.6H22.3V12.4C22.3 12.96 22.08 13.52 21.64 13.95L13.6 21.75C12.72 22.61 11.28 22.61 10.4 21.75L2.36 13.95C1.92 13.52 1.7 12.96 1.7 12.4Z"/>
+      <path fill="#339CFF" d="M10.4 2.25C11.28 1.39 12.72 1.39 13.6 2.25L21.64 10.05C22.52 10.9 22.52 12.3 21.64 13.15L13.6 20.95C12.72 21.81 11.28 21.81 10.4 20.95L2.36 13.15C1.48 12.3 1.48 10.9 2.36 10.05Z"/>
+      <g fill="none" stroke="#fff" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round">
+        <g class="mi_directions_stem">
+          <g class="mi_directions_stem_replay">
+            <path stroke-dasharray="10.5 11" d="M8.85 15.18V12.6Q8.85 11 10.45 11H15.5"/>
+          </g>
+        </g>
+        <g class="mi_directions_tip">
+          <g class="mi_directions_tip_replay">
+            <path d="M13.88 8.65 16.36 11 13.88 13.35"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
