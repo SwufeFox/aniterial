@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_install_mobile" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_install_mobile_drop {
+      0% { transform:translateY(-1.2px) scale(.95,.94) }
+      16% { transform:translateY(-2.95px) scale(1.03,.89); animation-timing-function:cubic-bezier(.48,0,.84,.56) }
+      39% { transform:translateY(1.5px) scale(.94,1.1) }
+      48% { transform:translateY(2.6px) scale(1.12,.8) }
+      65% { transform:translateY(-1.05px) scale(.96,1.06) }
+      79% { transform:translateY(.44px) scale(1.03,.95) }
+      91% { transform:translateY(-.14px) scale(.99,1.015) }
+      100% { transform:none }
+    }
+    @keyframes mi_install_mobile_spring {
+      0%,38%,100% { transform:none }
+      51% { transform:scale(1.075,.884) }
+      66% { transform:scale(.966,1.036) }
+      79% { transform:scale(1.021,.962) }
+      91% { transform:scale(.993,1.011) }
+    }
+    @keyframes mi_install_mobile_home {
+      0%,44%,100% { transform:none }
+      56% { transform:translateY(.65px) scale(1.19,.73) }
+      70% { transform:translateY(-.9px) scale(.83,1.18) }
+      84% { transform:translateY(.28px) scale(1.08,.93) }
+      94% { transform:translateY(-.08px) scale(.98,1.02) }
+    }
+    svg.mi_install_mobile .phone { --move:mi_install_mobile_spring; transform-origin:10.45px 22.35px }
+    svg.mi_install_mobile .arrow { --move:mi_install_mobile_drop; transform-origin:16.75px 12.25px }
+    svg.mi_install_mobile .pill { --move:mi_install_mobile_home; transform-origin:10.45px 17px }
+    svg.mi_install_mobile .play { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_install_mobile .play, svg.mi_install_mobile:hover .again {
+        animation:var(--move) .8s cubic-bezier(.35,0,.28,1) both
+      }
+      svg.mi_install_mobile:hover .play { animation-duration:0s }
+    }
+  </style>
+  <g class="phone again" fill="#977AFF">
+    <g class="play">
+      <path fill="#FFF" d="M7.6 3.9h3.85c2.25 0 3.9 1.35 3.9 3.6v10c0 1.7-1.15 2.6-2.75 2.6h-5c-1.95 0-3.2-1.2-3.2-3.2V7.1c0-1.95 1.25-3.2 3.2-3.2Z"/>
+      <path d="M12.5 1.65H7.15a4.4 4.4 0 0 0-4.4 4.4v11.9a4.4 4.4 0 0 0 4.4 4.4h6.6a4.4 4.4 0 0 0 4.4-4.4V16.6a1.4 1.4 0 0 0-2.8 0v.7a2.1 2.1 0 0 1-2.1 2.1h-5.6a2.1 2.1 0 0 1-2.1-2.1V6.65a2.1 2.1 0 0 1 2.1-2.1H8c0 .9.57 1.55 1.48 1.55h1.34c.91 0 1.48-.65 1.48-1.55h.2a1.45 1.45 0 0 0 0-2.9Z"/>
+      <g class="pill again">
+        <g class="play">
+          <rect x="8.25" y="16.12" width="4.4" height="1.76" rx=".88"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="arrow again">
+    <g class="play">
+      <path d="M16.75 4.65v7.6m-3.2-3.2 3.2 3.2 3.2-3.2" stroke="#6025EC" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+</svg>
