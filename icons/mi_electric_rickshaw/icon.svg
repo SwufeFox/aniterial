@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_electric_rickshaw" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    @keyframes mi_electric_rickshaw_drive {
+      17% { transform:var(--rush); fill:var(--flash) }
+      37% { transform:var(--lift); fill:var(--ink) }
+      58% { transform:var(--land) }
+      78% { transform:var(--settle) }
+    }
+    @keyframes mi_electric_rickshaw_replay {
+      17% { transform:var(--rush); fill:var(--flash) }
+      37% { transform:var(--lift); fill:var(--ink) }
+      58% { transform:var(--land) }
+      78% { transform:var(--settle) }
+    }
+    svg.mi_electric_rickshaw { --ink:#007D68 }
+    svg.mi_electric_rickshaw .mi_electric_rickshaw_part {
+      --flash:var(--ink);
+      fill:var(--ink);
+      animation:mi_electric_rickshaw_drive calc(.8s - var(--lag,0s)) ease-in-out var(--lag,0s);
+    }
+    svg.mi_electric_rickshaw:hover .mi_electric_rickshaw_part {
+      animation-name:mi_electric_rickshaw_replay;
+    }
+    .mi_electric_rickshaw_chassis {
+      --ink:#22CA91;
+      --lag:.05s;
+      transform-origin:11.5px 13px;
+      --rush:translate(-.35px,.34px) rotate(.9deg) scale(1.01,.93);
+      --lift:translate(.52px,-.38px) rotate(-1.8deg) scale(1,1.025);
+      --land:translate(-.15px,.3px) rotate(1.2deg) scale(1.01,.96);
+      --settle:translate(.07px,-.13px) rotate(-.45deg) scale(1,1.012);
+    }
+    .mi_electric_rickshaw_canopy {
+      --lag:.12s;
+      transform-origin:9.5px 4.2px;
+      --rush:translateY(.23px) scale(1.04,.8);
+      --lift:translateY(-.15px) scale(.98,1.12);
+      --land:translateY(.12px) scale(1.025,.88);
+      --settle:scale(.99,1.045);
+    }
+    .mi_electric_rickshaw_rear {
+      --lag:.06s;
+      transform-origin:6px 15.85px;
+      --rush:translateX(-.36px) scale(1.09,.88);
+      --lift:translateX(.5px) scale(.98,1.04);
+      --land:translateX(-.16px) scale(1.05,.93);
+      --settle:translateX(.07px) scale(.99,1.02);
+    }
+    .mi_electric_rickshaw_front {
+      --lag:.025s;
+      transform-origin:19.65px 15.85px;
+      --rush:translateX(-.31px) scale(1.05,.93);
+      --lift:translate(.56px,-.47px) scale(.97,1.035);
+      --land:translateX(-.13px) scale(1.1,.88);
+      --settle:translate(.08px,-.08px) scale(.98,1.03);
+    }
+    svg.mi_electric_rickshaw .mi_electric_rickshaw_bolt {
+      --ink:#007D68;
+      --flash:#22CA91;
+      transform-origin:12px 19.83px;
+      --rush:translateX(-1.15px) scale(.47,.82);
+      --lift:translateX(.62px) scale(1.27,1.16);
+      --land:translateX(-.15px) scale(.86,.91);
+      --settle:translateX(.08px) scale(1.06,1.04);
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_electric_rickshaw .mi_electric_rickshaw_part { animation:none !important }
+    }
+  </style>
+  <g class="mi_electric_rickshaw_part mi_electric_rickshaw_chassis" fill="#22CA91">
+    <path fill="#007D68" d="M8.2 7.1h.95c.64 0 1.1.46 1.1 1.1v.64h1.68a.88.88 0 0 1 0 1.76H8.2Z"/>
+    <path fill-rule="evenodd" d="M1.85 4.16q0-1.1 1.1-1.1h12.6q1.05 0 1.7.87l3.4 4.56q.33.45.44 1.08l.19 1.1q.08.52.08 1v.3a2 2 0 0 1-2 2H3.85a2 2 0 0 1-2-2ZM4.39 4.1a.78.78 0 0 0-.78.78V7.2q0 .62.62.62h2.5q.62 0 .62-.62V4.88a.78.78 0 0 0-.78-.78ZM9.87 4.1a.8.8 0 0 0-.8.8v6.8q0 .47.47.47h4.22q.47 0 .47-.47V4.9a.8.8 0 0 0-.8-.8ZM15.86 5v2.73q0 .48.48.48h2.04q.49 0 .2-.4L16.3 4.84q-.44-.52-.44.16Z"/>
+    <g class="mi_electric_rickshaw_part mi_electric_rickshaw_canopy">
+      <path d="M1.5 3.7c.16-.99 1.29-1.78 2.62-1.78h10.6c1.27 0 2.33.69 2.65 1.67.16.49-.19.88-.7.88h-.8l-.79-.37H3.73l-.62.37h-.92c-.46 0-.76-.31-.69-.77Z"/>
+    </g>
+  </g>
+  <g class="mi_electric_rickshaw_part mi_electric_rickshaw_rear">
+    <circle cx="6" cy="13.1" r="2.75"/>
+    <circle cx="6" cy="13.1" r=".95" fill="#fff"/>
+  </g>
+  <g class="mi_electric_rickshaw_part mi_electric_rickshaw_front">
+    <circle cx="19.65" cy="13.1" r="2.75"/>
+    <circle cx="19.65" cy="13.1" r=".95" fill="#fff"/>
+  </g>
+  <g class="mi_electric_rickshaw_part mi_electric_rickshaw_bolt">
+    <path d="M7.14 19.26h3.82v-1.57q0-.58.53-.33l5.48 2.56q.65.34-.09.34h-3.84v1.64q0 .58-.53.33L7.03 19.6q-.65-.34.11-.34Z"/>
+  </g>
+</svg>
