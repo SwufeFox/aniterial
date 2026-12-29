@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_calculate" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_calculate_case { --mi_calculate_motion:mi_calculate_press; transform-origin:12px 18px }
+    .mi_calculate_minus { --mi_calculate_motion:mi_calculate_subtract; transform-origin:7.9px 7.5px }
+    .mi_calculate_cross { --mi_calculate_motion:mi_calculate_multiply; transform-origin:16.1px 7.5px }
+    .mi_calculate_plus { --mi_calculate_motion:mi_calculate_add; transform-origin:7.9px 15.5px }
+    .mi_calculate_equal { --mi_calculate_motion:mi_calculate_answer; transform-origin:16.1px 15.5px }
+    .mi_calculate_play > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_calculate .mi_calculate_play,
+      svg.mi_calculate:hover .mi_calculate_play > g {
+        animation:var(--mi_calculate_motion) .8s ease-in-out
+      }
+    }
+    @keyframes mi_calculate_press {
+      0%,18%,36%,54%,100% { transform:none }
+      9%,27%,45% { transform:translateY(.14px) scale(1.015,.972) }
+      63% { transform:translateY(.26px) scale(1.04,.95) }
+      74% { transform:translateY(-.2px) scale(.975,1.023) }
+      86% { transform:scale(1.01,.986) }
+    }
+    @keyframes mi_calculate_subtract {
+      0%,35% { transform:none }
+      9% { transform:translateY(.6px) scale(.75,.62) }
+      19% { transform:translateY(-.6px) scale(1.16,1.22) }
+      28% { transform:translateY(.1px) scale(.96,.91) }
+    }
+    @keyframes mi_calculate_multiply {
+      18%,53% { transform:none }
+      27% { transform:translateY(.5px) rotate(-8deg) scale(.8,.67) }
+      37% { transform:translateY(-.54px) rotate(9deg) scale(1.12,1.15) }
+      46% { transform:rotate(-3deg) scale(.95) }
+    }
+    @keyframes mi_calculate_add {
+      36%,71% { transform:none }
+      45% { transform:translateY(.55px) scale(.82,.64) }
+      55% { transform:translateY(-.58px) rotate(-6deg) scale(1.1,1.16) }
+      64% { transform:rotate(2deg) scale(.97,.92) }
+    }
+    @keyframes mi_calculate_answer {
+      54%,100% { transform:none }
+      63% { transform:translateY(.52px) scale(.83,.965) }
+      74% { transform:translateY(-.7px) scale(1.19,1.18) }
+      85% { transform:translateY(.2px) scale(.92,.96) }
+      93% { transform:translateY(-.08px) scale(1.04) }
+    }
+  </style>
+  <g class="mi_calculate_play mi_calculate_case">
+    <g>
+      <path fill="#FF982C" d="M2 14h20v3.8c0 2.4-1.8 4.2-4.2 4.2H6.2C3.8 22 2 20.2 2 17.8Z"/>
+      <path fill="#FFC544" d="M6.3 2h11.4C20.2 2 22 3.8 22 6.3v10.6c0 2.25-1.65 3.75-3.9 3.75H5.9C3.65 20.65 2 19.15 2 16.9V6.3C2 3.8 3.8 2 6.3 2Z"/>
+      <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
+        <g class="mi_calculate_play mi_calculate_minus">
+          <g><path d="M5.8 7.5H10"/></g>
+        </g>
+        <g class="mi_calculate_play mi_calculate_cross">
+          <g><path d="m14.35 5.75 3.5 3.5m0-3.5-3.5 3.5"/></g>
+        </g>
+        <g class="mi_calculate_play mi_calculate_plus">
+          <g><path d="M5.6 15.5h4.6m-2.3-2.3v4.6"/></g>
+        </g>
+        <g class="mi_calculate_play mi_calculate_equal">
+          <g><path d="M14 13.72h4.2M14 17.28h4.2"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
