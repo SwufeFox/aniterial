@@ -1721,5 +1721,6 @@ const gallery = {
   "mi_sports_mma": [7, "sports_mma"],
   "mi_sports_motorsports": [7, "sports_motorsports"],
   "mi_sports_rugby": [7, "sports_rugby"],
-  "mi_sports_score": [7, "sports_score"]
+  "mi_sports_score": [7, "sports_score"],
+  "mi_sports_soccer": [7, "sports_soccer"]
 }
