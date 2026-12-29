@@ -1418,5 +1418,6 @@ const gallery = {
   "mi_car_crash": [7, "car_crash"],
   "mi_car_rental": [7, "car_rental"],
   "mi_car_repair": [7, "car_repair"],
-  "mi_directions_car_filled": [7, "directions_car_filled"]
+  "mi_directions_car_filled": [7, "directions_car_filled"],
+  "mi_drive_eta": [7, "drive_eta"]
 }

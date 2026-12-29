@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_drive_eta">
+  <style>
+    .mi_drive_eta_car { --mi_drive_eta_motion:mi_drive_eta_arrive; transform-origin:12px 12px }
+    .mi_drive_eta_body { --mi_drive_eta_motion:mi_drive_eta_brake; transform-origin:12px 18.5px }
+    .mi_drive_eta_glass { --mi_drive_eta_motion:mi_drive_eta_tilt; transform-origin:12px 10.5px }
+    .mi_drive_eta_left { --mi_drive_eta_motion:mi_drive_eta_light; transform-origin:6.15px 14.2px }
+    .mi_drive_eta_right { --mi_drive_eta_motion:mi_drive_eta_light; transform-origin:17.85px 14.2px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_drive_eta_part, svg.mi_drive_eta:hover .mi_drive_eta_part > g {
+        animation:var(--mi_drive_eta_motion) .8s cubic-bezier(.37,0,.27,1)
+      }
+      .mi_drive_eta_part > g { transform-origin:inherit }
+    }
+    @keyframes mi_drive_eta_arrive {
+      0% { transform:translateY(-2.65px) scale(.57); animation-timing-function:cubic-bezier(.3,.08,.48,1) }
+      48% { transform:translateY(.24px) scale(1.018) }
+      73%,100% { transform:none }
+    }
+    @keyframes mi_drive_eta_brake {
+      0% { transform:none }
+      28% { transform:translateY(-.32px) scale(.99,1.02) }
+      49% { transform:translateY(1.03px) scale(1.026,.89) }
+      66% { transform:translateY(-.42px) scale(.986,1.035) }
+      82% { transform:translateY(.18px) scale(1.006,.983) }
+      100% { transform:none }
+    }
+    @keyframes mi_drive_eta_tilt {
+      0%,37% { transform:none }
+      55% { transform:translateY(.35px) scale(1.025,.87) }
+      71% { transform:translateY(-.17px) scale(.99,1.052) }
+      87% { transform:scaleY(.98) }
+      100% { transform:none }
+    }
+    @keyframes mi_drive_eta_light {
+      0%,43% { transform:none }
+      54% { transform:translateY(.26px) scale(1.08,.8) }
+      68% { transform:translateY(-.1px) scale(1.24) }
+      84% { transform:scale(.94) }
+      100% { transform:none }
+    }
+  </style>
+  <g class="mi_drive_eta_part mi_drive_eta_car">
+    <g>
+      <g fill="#007D68">
+        <path d="M4.35 16.7h3.5v2.85c0 .96-.65 1.6-1.6 1.6h-.3c-.95 0-1.6-.64-1.6-1.6Z"/>
+        <path d="M16.15 16.7h3.5v2.85c0 .96-.65 1.6-1.6 1.6h-.3c-.95 0-1.6-.64-1.6-1.6Z"/>
+      </g>
+      <g class="mi_drive_eta_part mi_drive_eta_body" fill="#fff">
+        <g>
+          <path fill="#22CA91" d="M8.05 2.85h7.9c1.33 0 2.41.78 2.87 2.03l1.75 4.95c.1.28.22.47.46.65a3.2 3.2 0 0 1 1.27 2.57v2.45a3 3 0 0 1-3 3H4.7a3 3 0 0 1-3-3v-2.45a3.2 3.2 0 0 1 1.27-2.57c.24-.18.36-.37.46-.65l1.75-4.95c.46-1.25 1.54-2.03 2.87-2.03Z"/>
+          <g class="mi_drive_eta_part mi_drive_eta_glass">
+            <g>
+              <path d="M8.2 4.7h7.6c.6 0 1.04.32 1.24.89l1.35 3.84c.2.56-.15 1.07-.75 1.07H6.36c-.6 0-.95-.51-.75-1.07l1.35-3.84c.2-.57.64-.89 1.24-.89Z"/>
+            </g>
+          </g>
+          <g class="mi_drive_eta_part mi_drive_eta_left">
+            <g><circle cx="6.15" cy="14.2" r="1.6"/></g>
+          </g>
+          <g class="mi_drive_eta_part mi_drive_eta_right">
+            <g><circle cx="17.85" cy="14.2" r="1.6"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
