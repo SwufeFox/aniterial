@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_build_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_build_circle_turn {
+      0%,100% { transform:rotate(0) }
+      19% { transform:rotate(-30deg) }
+      43% { transform:rotate(23deg) }
+      55% { transform:rotate(20deg) }
+      74% { transform:rotate(-5deg) }
+      87% { transform:rotate(2deg) }
+    }
+    @keyframes mi_build_circle_spring {
+      0%,100% { transform:scale(1) }
+      23% { transform:scale(.967,1.035) }
+      48% { transform:translateY(.25px) scale(1.053,.931) }
+      67% { transform:translateY(-.15px) scale(.978,1.032) }
+      83% { transform:scale(1.012,.988) }
+    }
+    @keyframes mi_build_circle_lip {
+      0%,26%,100% { transform:scaleY(1) }
+      53% { transform:scaleY(.963) }
+      73% { transform:scaleY(1.022) }
+      89% { transform:scaleY(.99) }
+    }
+    svg.mi_build_circle .badge,svg.mi_build_circle .lip { transform-origin:12px 12px }
+    svg.mi_build_circle .spanner { transform-origin:9.85px 9.85px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_build_circle .play,svg.mi_build_circle:hover .replay {
+        animation:var(--mi_build_circle_part) .8s cubic-bezier(.38,0,.28,1);
+      }
+      svg.mi_build_circle .badge { --mi_build_circle_part:mi_build_circle_spring }
+      svg.mi_build_circle .lip { --mi_build_circle_part:mi_build_circle_lip }
+      svg.mi_build_circle .spanner { --mi_build_circle_part:mi_build_circle_turn }
+    }
+  </style>
+  <g class="badge play">
+    <g class="badge replay">
+      <g class="lip play">
+        <g class="lip replay">
+          <ellipse cx="12" cy="12.4" rx="10.1" ry="9.85" fill="#DD421B"/>
+        </g>
+      </g>
+      <ellipse cx="12" cy="11.65" rx="10.25" ry="9.9" fill="#FF602D"/>
+      <g class="spanner play">
+        <g class="spanner replay">
+          <path fill="#FFF" d="M8.65 6.28A3.77 3.77 0 0 1 13.46 10.94L17.38 14.86A1.78 1.78 0 0 1 14.86 17.38L10.94 13.46A3.77 3.77 0 0 1 6.28 8.65Q6.47 8.09 6.91 8.53L8.71 10.33 10 10 10.33 8.71 8.53 6.91Q8.09 6.47 8.65 6.28Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
