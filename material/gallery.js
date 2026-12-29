@@ -1917,5 +1917,6 @@ const gallery = {
   "mi_strikethrough_s": [2, "strikethrough_s"],
   "mi_spellcheck": [2, "spellcheck"],
   "mi_functions": [2, "functions"],
-  "mi_calculate": [2, "calculate"]
+  "mi_calculate": [2, "calculate"],
+  "mi_percent": [2, "percent"]
 }
