@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gamepad" width="128" height="128" viewBox="0 0 24 24" fill="#00965F">
+  <style>
+    svg.mi_gamepad .face { fill: #22CA91 }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_gamepad .key, svg.mi_gamepad:hover .replay {
+        transform-origin: var(--at);
+        animation: mi_gamepad_press 300ms cubic-bezier(.3,0,.25,1) calc(var(--lag) + 20ms);
+      }
+      svg.mi_gamepad .face, svg.mi_gamepad:hover .cap {
+        animation: mi_gamepad_travel 320ms cubic-bezier(.3,0,.25,1) var(--lag);
+      }
+    }
+    @keyframes mi_gamepad_press {
+      0%, 100% { transform: translateY(0) scale(1) }
+      23%, 34% { transform: translateY(.31px) scale(.94,.81) }
+      59% { transform: translateY(-.12px) scale(1.02,1.085) }
+      81% { transform: translateY(.04px) scale(1,.974) }
+    }
+    @keyframes mi_gamepad_travel {
+      0%, 100% { transform: translateY(0); fill: #22CA91 }
+      23%, 35% { transform: translateY(.87px); fill: #0BB47B }
+      57% { transform: translateY(-.29px); fill: #22CA91 }
+      78% { transform: translateY(.1px) }
+    }
+  </style>
+  <defs>
+    <path id="mi_gamepad_up" d="M10.1 1.6h3.8a1.7 1.7 0 0 1 1.7 1.7v2.44q0 .58-.41.99l-2.43 2.43q-.76.76-1.52 0L8.81 6.73q-.41-.41-.41-.99V3.3a1.7 1.7 0 0 1 1.7-1.7Z"/>
+    <path id="mi_gamepad_right" d="M22.4 9.65v3.8a1.7 1.7 0 0 1-1.7 1.7h-3.34q-.58 0-.99-.41l-2.43-2.43q-.76-.76 0-1.52l2.43-2.43q.41-.41.99-.41h3.34a1.7 1.7 0 0 1 1.7 1.7Z"/>
+    <use id="mi_gamepad_down" href="#mi_gamepad_up" transform="rotate(180 12 11.55)"/>
+    <use id="mi_gamepad_left" href="#mi_gamepad_right" transform="rotate(180 12 11.55)"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="key" style="--at:12px 6px;--lag:0ms">
+    <g class="replay">
+      <use href="#mi_gamepad_up" y=".9"/>
+      <g class="face"><g class="cap"><use href="#mi_gamepad_up"/></g></g>
+    </g>
+  </g>
+  <g class="key" style="--at:18px 12px;--lag:160ms">
+    <g class="replay">
+      <use href="#mi_gamepad_right" y=".9"/>
+      <g class="face"><g class="cap"><use href="#mi_gamepad_right"/></g></g>
+    </g>
+  </g>
+  <g class="key" style="--at:12px 18px;--lag:320ms">
+    <g class="replay">
+      <use href="#mi_gamepad_down" y=".9"/>
+      <g class="face"><g class="cap"><use href="#mi_gamepad_down"/></g></g>
+    </g>
+  </g>
+  <g class="key" style="--at:6px 12px;--lag:480ms">
+    <g class="replay">
+      <use href="#mi_gamepad_left" y=".9"/>
+      <g class="face"><g class="cap"><use href="#mi_gamepad_left"/></g></g>
+    </g>
+  </g>
+</svg>
