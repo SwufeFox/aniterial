@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_directions_transit_filled" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_directions_transit_filled_train { --mi_directions_transit_filled_motion:mi_directions_transit_filled_glide; transform-origin:12px 12px }
+    .mi_directions_transit_filled_car { --mi_directions_transit_filled_motion:mi_directions_transit_filled_bank; transform-origin:12px 19.5px }
+    .mi_directions_transit_filled_track { --mi_directions_transit_filled_motion:mi_directions_transit_filled_align; transform-origin:12px 20px }
+    .mi_directions_transit_filled_panes { --mi_directions_transit_filled_motion:mi_directions_transit_filled_turn; transform-origin:12px 8.5px }
+    .mi_directions_transit_filled_left { --mi_directions_transit_filled_motion:mi_directions_transit_filled_light; transform-origin:8.5px 15px }
+    .mi_directions_transit_filled_right { --mi_directions_transit_filled_motion:mi_directions_transit_filled_light; transform-origin:15.5px 15px }
+    .mi_directions_transit_filled_part > g { transform-origin:inherit }
+    .mi_directions_transit_filled_part, svg.mi_directions_transit_filled:hover .mi_directions_transit_filled_part > g {
+      animation:var(--mi_directions_transit_filled_motion) .8s cubic-bezier(.36,0,.24,1) both
+    }
+    @keyframes mi_directions_transit_filled_glide {
+      0% { transform:translate(-2.4px,-1.6px) scale(.72); animation-timing-function:cubic-bezier(.24,.14,.27,1) }
+      63% { transform:translate(.17px,.1px) scale(1.008) }
+      100% { transform:none }
+    }
+    @keyframes mi_directions_transit_filled_bank {
+      0% { transform:rotate(-6.5deg) scale(.97,1) }
+      48% { transform:rotate(1.6deg) scale(1.01,1) }
+      62% { transform:rotate(.65deg) scale(1.035,.952) }
+      82% { transform:rotate(-.35deg) scale(.994,1.012) }
+      100% { transform:none }
+    }
+    @keyframes mi_directions_transit_filled_align {
+      0% { transform:translateX(.35px) skewX(-12deg) scale(.82,.64) }
+      51% { transform:translateX(-.12px) skewX(2deg) scale(1.055,1.06) }
+      72% { transform:translateX(0) skewX(0) scale(.985,.96) }
+      95%,100% { transform:none }
+    }
+    @keyframes mi_directions_transit_filled_turn {
+      0% { transform:translateX(.55px) scaleX(.92) }
+      52% { transform:translateX(-.14px) scaleX(1.01) }
+      67% { transform:translateY(.16px) }
+      91%,100% { transform:none }
+    }
+    @keyframes mi_directions_transit_filled_light {
+      0%,22% { transform:scale(.78); opacity:.55 }
+      49% { transform:scale(1.24); opacity:1 }
+      74% { transform:scale(.95) }
+      94%,100% { transform:none; opacity:1 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_directions_transit_filled g { animation:none !important }
+    }
+  </style>
+  <g class="mi_directions_transit_filled_part mi_directions_transit_filled_train">
+    <g>
+      <g class="mi_directions_transit_filled_part mi_directions_transit_filled_track">
+        <g>
+          <path fill="#007D68" d="M8.75 18.5h6.5l2.82 2.67c.42.4.14 1.08-.44 1.08H6.37c-.58 0-.86-.68-.44-1.08Z"/>
+        </g>
+      </g>
+      <g class="mi_directions_transit_filled_part mi_directions_transit_filled_car" fill="#fff">
+        <g>
+          <path fill="#22CA91" d="M12 1.75c2.17 0 4.03.25 5.51.78C19.16 3.12 20 4.43 20 6.25v10.02c0 2.18-1.64 3.88-3.86 3.88H7.86C5.64 20.15 4 18.45 4 16.27V6.25c0-1.82.84-3.13 2.49-3.72C7.97 2 9.83 1.75 12 1.75Z"/>
+          <g class="mi_directions_transit_filled_part mi_directions_transit_filled_panes">
+            <g>
+              <rect x="6" y="7" width="5" height="3" rx=".82"/>
+              <rect x="13" y="7" width="5" height="3" rx=".82"/>
+            </g>
+          </g>
+          <g class="mi_directions_transit_filled_part mi_directions_transit_filled_left">
+            <g><circle cx="8.5" cy="15" r="1.5"/></g>
+          </g>
+          <g class="mi_directions_transit_filled_part mi_directions_transit_filled_right">
+            <g><circle cx="15.5" cy="15" r="1.5"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
