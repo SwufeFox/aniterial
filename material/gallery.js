@@ -900,5 +900,6 @@ const gallery = {
   "mi_zoom_out_map": [1, "zoom_out_map"],
   "mi_zoom_in": [1, "zoom_in"],
   "mi_zoom_out": [1, "zoom_out"],
-  "mi_swipe": [1, "swipe"]
+  "mi_swipe": [1, "swipe"],
+  "mi_swipe_down": [1, "swipe_down"]
 }

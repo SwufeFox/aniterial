@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_swipe_down" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Swipe down">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_swipe_down .hand { --move: mi_swipe_down_swipe; --pivot: 15px 14.5px }
+      .mi_swipe_down .shaft { --move: mi_swipe_down_draw; --pivot: 6.1px 2.45px }
+      .mi_swipe_down .tip { --move: mi_swipe_down_follow; --pivot: 4.62px 13.35px }
+      .mi_swipe_down .enter, svg.mi_swipe_down:hover .replay {
+        transform-origin: var(--pivot);
+        animation: var(--move) .8s cubic-bezier(.34,0,.26,1);
+      }
+      svg.mi_swipe_down:hover .enter {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+    @keyframes mi_swipe_down_swipe {
+      0%, 100% { transform: none }
+      20% { transform: translate(.24px,-3.05px) rotate(3deg) scale(.95,.89); animation-timing-function: cubic-bezier(.5,0,.73,.48) }
+      47% { transform: translate(-.13px,.52px) rotate(-1deg) scale(.94,1.045) }
+      56% { transform: translate(-.09px,1.69px) rotate(-3deg) scale(1.055,.92) }
+      75% { transform: translate(.1px,-.52px) rotate(1.4deg) scale(.98,1.022) }
+      89% { transform: translateY(.14px) scale(1.008,.991) }
+    }
+    @keyframes mi_swipe_down_draw {
+      0%, 8% { stroke-dashoffset: 105; opacity: 0; transform: none }
+      16% { stroke-dashoffset: 82; opacity: 1; animation-timing-function: linear }
+      35% { stroke-dashoffset: 43; animation-timing-function: linear }
+      54% { stroke-dashoffset: 0; transform: none }
+      62% { transform: scaleY(1.076) }
+      78% { transform: scaleY(.963) }
+      100% { stroke-dashoffset: 0; opacity: 1; transform: none }
+    }
+    @keyframes mi_swipe_down_follow {
+      0%, 10% { transform: translate(.8px,-10.1px) scale(.32); opacity: 0 }
+      16% { transform: translate(.37px,-9.04px) scale(.57); opacity: 1; animation-timing-function: linear }
+      35% { transform: translate(-.47px,-4.72px) scale(.91,1.04); animation-timing-function: linear }
+      54% { transform: scale(.96,1.1) }
+      62% { transform: translateY(.82px) scale(1.08,.82) }
+      78% { transform: translateY(-.4px) scale(.97,1.07) }
+      91% { transform: translateY(.12px) scale(1.015,.975) }
+      100% { transform: none; opacity: 1 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#DA1548" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round">
+    <g class="shaft enter">
+      <g class="replay">
+        <path pathLength="100" stroke-dasharray="105 105" d="M6.1 2.45C3.87 5.52 3.57 9.3 4.62 13.35"/>
+      </g>
+    </g>
+    <g class="tip enter">
+      <g class="replay">
+        <path d="M2.25 10.93 4.62 13.35 7.02 10.93"/>
+      </g>
+    </g>
+  </g>
+  <g class="hand enter" fill="#FF4769">
+    <g class="replay">
+      <path d="M8.52 5.58
+        C8.15 4.69 8.52 3.77 9.36 3.42
+        C10.18 3.08 11.11 3.43 11.49 4.31
+        L13.78 9.75
+        C14.55 8.7 16.08 8.83 16.56 10.15
+        C17.41 9.29 18.84 9.65 19.22 10.89
+        C20.15 10.14 21.27 10.76 21.61 11.9
+        L22.25 14.2
+        C23.03 17.18 21.72 19.83 19.02 21.02
+        C16.95 21.93 14.98 21.74 13.19 20.49
+        C11.93 19.6 10.67 18.86 9.13 18.1
+        C8.17 17.63 7.93 16.65 8.35 15.86
+        C8.73 15.15 9.51 14.89 10.34 15.1
+        L12.02 15.55
+        Q12.79 15.76 12.47 14.99Z"/>
+    </g>
+  </g>
+</svg>
