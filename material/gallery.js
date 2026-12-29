@@ -707,5 +707,6 @@ const gallery = {
   "mi_settings_remote": [4, "settings_remote"],
   "mi_settings_input_hdmi": [4, "settings_input_hdmi"],
   "mi_settings_input_antenna": [4, "settings_input_antenna"],
-  "mi_settings_input_component": [4, "settings_input_component"]
+  "mi_settings_input_component": [4, "settings_input_component"],
+  "mi_settings_input_composite": [4, "settings_input_composite"]
 }

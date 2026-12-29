@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_settings_input_composite">
+  <style>
+    svg.mi_settings_input_composite { --timing: .8s 0s }
+    .mi_settings_input_composite .outer { --timing: .64s .16s }
+    .mi_settings_input_composite .plug { --step: 1px; transform-origin: 12px 11.5px }
+    .mi_settings_input_composite .jack { --step: -1px; transform-origin: 12px 13.35px }
+    .mi_settings_input_composite .plug, .mi_settings_input_composite .jack {
+      --windup: translateY(calc(-.58 * var(--step))) scale(.95,1.02);
+      --contact: translateY(var(--step)) scale(1.03,.98);
+      --press: translateY(var(--step)) scale(1.14,.77);
+      --spring: translateY(calc(-.44 * var(--step))) scale(.945,1.04);
+      --echo: translateY(calc(.31 * var(--step))) scale(1.045,.94);
+      --ease: translateY(calc(-.12 * var(--step))) scale(.98,1.015);
+      animation: mi_settings_input_composite_test var(--timing) cubic-bezier(.35,0,.28,1);
+    }
+    svg.mi_settings_input_composite:hover :is(.plug,.jack) { animation-name: mi_settings_input_composite_replay }
+    @keyframes mi_settings_input_composite_test {
+      0%,100% { transform: none }
+      10% { transform: var(--windup) }
+      23% { transform: var(--contact) }
+      31% { transform: var(--press) }
+      50% { transform: var(--spring) }
+      65% { transform: var(--echo) }
+      81% { transform: var(--ease) }
+    }
+    @keyframes mi_settings_input_composite_replay {
+      0%,100% { transform: none }
+      11% { transform: var(--windup) }
+      24% { transform: var(--contact) }
+      32% { transform: var(--press) }
+      51% { transform: var(--spring) }
+      66% { transform: var(--echo) }
+      82% { transform: var(--ease) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_settings_input_composite :is(.plug,.jack) { animation: none !important }
+    }
+  </style>
+  <defs>
+    <g id="mi_settings_input_composite_plug" fill="#FF9000">
+      <path d="M11.15 6.4V3.35a1.08 1.08 0 1 1 1.7 0V6.4Z"/>
+      <path fill="#FFBF2F" d="M9.1 11.5V7.4c0-1.03.62-1.65 1.65-1.65h2.5c1.03 0 1.65.62 1.65 1.65v4.1Z"/>
+      <path d="M12 11.5c.35-1.35 2.35-.77 2.9-3.15v3.15Z"/>
+    </g>
+    <g id="mi_settings_input_composite_jack">
+      <path fill="#FFBF2F" d="M9.1 13.35h5.8v2.35a2.9 2.9 0 0 1-5.8 0Z"/>
+      <path fill="#FF9000" d="M14.9 14.82v.88c0 1.32-.81 2.37-2 2.76v3.04a.9.9 0 0 1-1.8 0v-2.83c0-1.93 3.1-1.38 3.8-3.85Z"/>
+    </g>
+  </defs>
+  <g class="outer" transform="translate(-7.5 0)">
+    <g class="plug"><use href="#mi_settings_input_composite_plug"/></g>
+    <g class="jack"><use href="#mi_settings_input_composite_jack"/></g>
+  </g>
+  <g class="plug"><use href="#mi_settings_input_composite_plug"/></g>
+  <g class="jack"><use href="#mi_settings_input_composite_jack"/></g>
+  <g class="outer" transform="translate(7.5 0)">
+    <g class="plug"><use href="#mi_settings_input_composite_plug"/></g>
+    <g class="jack"><use href="#mi_settings_input_composite_jack"/></g>
+  </g>
+</svg>
