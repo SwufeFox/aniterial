@@ -1639,5 +1639,6 @@ const gallery = {
   "mi_microwave": [7, "microwave"],
   "mi_ac_unit": [7, "ac_unit"],
   "mi_heat_pump": [7, "heat_pump"],
-  "mi_hvac": [7, "hvac"]
+  "mi_hvac": [7, "hvac"],
+  "mi_sensor_occupied": [7, "sensor_occupied"]
 }

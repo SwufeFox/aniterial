@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sensor_occupied" viewBox="0 0 24 24" width="128" height="128" fill="#22CA91">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_sensor_occupied_head, .mi_sensor_occupied_head > g {
+        --mi_sensor_occupied_motion: mi_sensor_occupied_arrive;
+        transform-origin: 12px 8.25px;
+      }
+      .mi_sensor_occupied_shoulders, .mi_sensor_occupied_shoulders > g {
+        --mi_sensor_occupied_motion: mi_sensor_occupied_lift;
+        transform-origin: 12px 17.5px;
+      }
+      .mi_sensor_occupied_arcs, .mi_sensor_occupied_arcs > g {
+        --mi_sensor_occupied_motion: mi_sensor_occupied_detect;
+        transform-origin: 12px 12px;
+      }
+      svg.mi_sensor_occupied > g, svg.mi_sensor_occupied:hover > g > g {
+        animation: var(--mi_sensor_occupied_motion) 800ms cubic-bezier(.32, 0, .24, 1);
+      }
+    }
+    @keyframes mi_sensor_occupied_arrive {
+      0% { transform: translateY(1.9px) scale(.6, .44); opacity: .25 }
+      24% { transform: translateY(-.9px) scale(.97, 1.1); opacity: 1 }
+      42% { transform: translateY(.36px) scale(1.07, .91) }
+      58% { transform: translateY(-.16px) scale(.98, 1.035) }
+      75%, 100% { transform: none }
+    }
+    @keyframes mi_sensor_occupied_lift {
+      0%, 7% { transform: scale(.58, .36); opacity: .2 }
+      30% { transform: scale(.95, 1.08); opacity: 1 }
+      46% { transform: scale(1.075, .91) }
+      63% { transform: scale(.98, 1.025) }
+      80%, 100% { transform: none }
+    }
+    @keyframes mi_sensor_occupied_detect {
+      0% { transform: scale(.95); opacity: .38 }
+      23% { transform: scale(.89); opacity: .58 }
+      46% { transform: scale(1.055); opacity: 1 }
+      63% { transform: scale(.96); opacity: .78 }
+      81% { transform: scale(1.026); opacity: 1 }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_sensor_occupied_arcs" fill="none" stroke="#0AA67C" stroke-width="2.3" stroke-linecap="round">
+    <g>
+      <path d="M2.95 7.85A10 10 0 0 1 7.85 2.95"/>
+      <path d="M16.15 2.95A10 10 0 0 1 21.05 7.85"/>
+      <path d="M21.05 16.15A10 10 0 0 1 16.15 21.05"/>
+      <path d="M7.85 21.05A10 10 0 0 1 2.95 16.15"/>
+    </g>
+  </g>
+  <g class="mi_sensor_occupied_head">
+    <g>
+      <circle cx="12" cy="8.25" r="3.05"/>
+    </g>
+  </g>
+  <g class="mi_sensor_occupied_shoulders">
+    <g>
+      <path d="M6.55 16.1C6.55 14.02 9.06 12.7 12 12.7S17.45 14.02 17.45 16.1Q17.45 17.5 16.05 17.5H7.95Q6.55 17.5 6.55 16.1Z"/>
+    </g>
+  </g>
+</svg>
