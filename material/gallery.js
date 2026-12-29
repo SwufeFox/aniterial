@@ -1731,5 +1731,6 @@ const gallery = {
   "mi_fitness_center": [7, "fitness_center"],
   "mi_snowmobile": [7, "snowmobile"],
   "mi_stadium": [7, "stadium"],
-  "mi_castle": [7, "castle"]
+  "mi_castle": [7, "castle"],
+  "mi_fort": [7, "fort"]
 }

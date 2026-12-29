@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fort" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_fort .mi_fort_building { --mi_fort_action: mi_fort_land; --mi_fort_pivot: 12px 21px }
+    .mi_fort .mi_fort_left { --mi_fort_action: mi_fort_leftImpact; --mi_fort_pivot: 6.25px 21px }
+    .mi_fort .mi_fort_right { --mi_fort_action: mi_fort_rightImpact; --mi_fort_pivot: 17.75px 21px }
+    .mi_fort .mi_fort_wall { --mi_fort_action: mi_fort_brace; --mi_fort_pivot: 12px 21px }
+    .mi_fort .mi_fort_arch { --mi_fort_action: mi_fort_open; --mi_fort_pivot: 12px 21px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_fort .mi_fort_load, svg.mi_fort:hover .mi_fort_replay {
+        transform-origin: var(--mi_fort_pivot);
+        animation: var(--mi_fort_action) 800ms ease-in-out;
+      }
+    }
+    @keyframes mi_fort_land {
+      0% { transform: translateY(-3.7px) scale(.94,.85); animation-timing-function: cubic-bezier(.47,0,.8,.48) }
+      22%,100% { transform: none }
+    }
+    @keyframes mi_fort_leftImpact {
+      0%,20% { transform: none }
+      30% { transform: scale(1.075,.82) }
+      45% { transform: scale(.975,1.055) }
+      59% { transform: scale(1.015,.971) }
+      74% { transform: scale(.994,1.009) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_fort_rightImpact {
+      0%,22% { transform: none }
+      31% { transform: scale(.98,1.042) }
+      42% { transform: scale(1.075,.82) }
+      57% { transform: scale(.975,1.055) }
+      71% { transform: scale(1.015,.971) }
+      86% { transform: scale(.994,1.009) }
+      100% { transform: none }
+    }
+    @keyframes mi_fort_brace {
+      0%,23% { transform: scaleY(.91) }
+      36% { transform: scaleY(.76) }
+      51% { transform: scaleY(1.045) }
+      65% { transform: scaleY(.972) }
+      81%,100% { transform: none }
+    }
+    @keyframes mi_fort_open {
+      0%,38% { transform: scale(.72,.18) }
+      63% { transform: scale(1.04,1.12) }
+      77% { transform: scale(1,.955) }
+      90% { transform: scaleY(1.012) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="mi_fort_building mi_fort_load" fill="#339CFF">
+    <g class="mi_fort_replay">
+      <g class="mi_fort_wall mi_fort_load" fill="#0875EB">
+        <path class="mi_fort_replay" d="M8 10h8v11H8Z"/>
+      </g>
+      <g class="mi_fort_left mi_fort_load">
+        <path class="mi_fort_replay" d="M1.5 4a1 1 0 0 1 2 0v1.15h1.75V4a1 1 0 0 1 2 0v1.15H9V4a1 1 0 0 1 2 0v2.2c0 .56-.2 1.04-.6 1.44L9 9.04V21H3.55c-1.17 0-2.05-.88-2.05-2.05v-1.08c0-.57.2-1.04.6-1.44l1.4-1.4V9.04l-1.4-1.4c-.4-.4-.6-.88-.6-1.44Z"/>
+      </g>
+      <g class="mi_fort_right mi_fort_load">
+        <path class="mi_fort_replay" d="M13 4a1 1 0 0 1 2 0v1.15h1.75V4a1 1 0 0 1 2 0v1.15h1.75V4a1 1 0 0 1 2 0v2.2c0 .56-.2 1.04-.6 1.44l-1.4 1.4v5.99l1.4 1.4c.4.4.6.87.6 1.44v1.08c0 1.17-.88 2.05-2.05 2.05H15V9.04l-1.4-1.4c-.4-.4-.6-.88-.6-1.44Z"/>
+      </g>
+      <g class="mi_fort_arch mi_fort_load" fill="#FFF">
+        <path class="mi_fort_replay" d="M9.9 21v-2.9a2.1 2.1 0 0 1 4.2 0V21Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
