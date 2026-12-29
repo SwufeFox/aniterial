@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_soap">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_soap .mi_soap_part,
+      svg.mi_soap:hover .mi_soap_part > g {
+        transform-origin: var(--mi_soap_origin);
+        animation: var(--mi_soap_motion) ease-in-out;
+      }
+      svg.mi_soap:hover .mi_soap_part { animation-duration: 0s }
+    }
+    @keyframes mi_soap_rub {
+      0%, 100% { transform: none }
+      12% { transform: translate(-.63px,.36px) rotate(2deg) scale(.94,.97) }
+      30% { transform: translate(.51px,-.46px) rotate(-4deg) scale(1.014,1.025) }
+      47% { transform: translate(-.6px,.23px) rotate(2.8deg) scale(.955,.99) }
+      65% { transform: translate(.39px,-.3px) rotate(-1.9deg) scale(1.012,1.02) }
+      83% { transform: translate(-.15px,.09px) rotate(.75deg) scale(.99,1) }
+    }
+    @keyframes mi_soap_thumb {
+      0%, 100% { transform: none }
+      17% { transform: skewX(-6deg) scaleY(.92) }
+      36% { transform: skewX(5deg) scaleY(1.055) }
+      54% { transform: skewX(-4deg) scaleY(.95) }
+      72% { transform: skewX(2deg) scaleY(1.025) }
+      89% { transform: skewX(-1deg) }
+    }
+    @keyframes mi_soap_pop {
+      0%, 100% { transform: none; opacity: 1 }
+      11% { transform: translateY(.16px) scale(1.07,.88) }
+      29% { transform: translate(var(--mi_soap_drift)) scale(.96,1.08); stroke-width: 1.2; opacity: 1 }
+      37% { transform: translate(var(--mi_soap_drift)) scale(1.23); stroke-width: .14; opacity: 0 }
+      46% { transform: translateY(1.35px) scale(.1); stroke-width: 1.2; opacity: 0 }
+      71% { transform: translateY(-.18px) scale(1.08); opacity: 1 }
+      86% { transform: translateY(.08px) scale(.96) }
+    }
+  </style>
+  <g fill="#06AC79" class="mi_soap_part" style="--mi_soap_motion:mi_soap_rub .8s;--mi_soap_origin:8px 16px">
+    <g>
+      <g class="mi_soap_part" style="--mi_soap_motion:mi_soap_thumb .8s;--mi_soap_origin:1.7px 15.6px">
+        <g>
+          <path d="M1.7 15.6v-2.12c0-.9.34-1.63 1.02-2.28l5.8-5.5c.55-.52 1.16-.48 1.66.02l.22.22c.57.57.64 1.24.24 1.95L8.9 10.94C7.5 13.4 7.45 16.7 5 17.6c-1.8.64-3.3-.3-3.3-2Z"/>
+        </g>
+      </g>
+      <path fill="#22CA91" d="M1.7 15.6c0-3.31 3.38-5.95 7.34-5.95H18.4a1.18 1.18 0 0 1 0 2.36h-5.9a.49.49 0 0 0 0 .98h7.78a1.18 1.18 0 0 1 0 2.36H12.5a.49.49 0 0 0 0 .98h6.84a1.18 1.18 0 0 1 0 2.36H12.5a.49.49 0 0 0 0 .98h4.93a1.18 1.18 0 0 1 0 2.36H4.55a2.85 2.85 0 0 1-2.85-2.85Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#06AC79">
+    <g class="mi_soap_part" stroke-width="1.24" style="--mi_soap_motion:mi_soap_pop .64s;--mi_soap_origin:14.1px 6.62px;--mi_soap_drift:-1.25px,-2.48px">
+      <g><circle cx="14.1" cy="6.62" r="1.5"/></g>
+    </g>
+    <g class="mi_soap_part" stroke-width="1.16" style="--mi_soap_motion:mi_soap_pop .64s .08s;--mi_soap_origin:19.48px 5.94px;--mi_soap_drift:.83px,-2.37px">
+      <g><circle cx="19.48" cy="5.94" r="1.28"/></g>
+    </g>
+  </g>
+  <g class="mi_soap_part" fill="#22CA91" style="--mi_soap_motion:mi_soap_pop .64s .16s;--mi_soap_origin:16.23px 2.84px;--mi_soap_drift:.3px,-.68px">
+    <g><circle cx="16.23" cy="2.84" r="1.25"/></g>
+  </g>
+</svg>
