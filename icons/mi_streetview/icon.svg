@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_streetview" width="128" height="128" viewBox="0 0 24 24" fill="#D71855">
+  <style>
+    @keyframes mi_streetview_pan {
+      0% { transform:translate(1.8px,.35px) scale(1.07,.96) }
+      37% { transform:translate(-1.12px,-.15px) scale(.95,1.035) }
+      65% { transform:translate(.18px,.06px) scale(1.018,.99) }
+      85% { transform:translate(-.05px,0) }
+      100% { transform:none }
+    }
+    @keyframes mi_streetview_approach {
+      0%,9% { transform:translate(2.4px,.65px) scale(.59,.56) }
+      46% { transform:translate(-.72px,0) scale(1.04,.925) }
+      66% { transform:translate(.18px,0) scale(.986,1.035) }
+      84% { transform:translate(-.06px,0) scale(1.01,.99) }
+      100% { transform:none }
+    }
+    @keyframes mi_streetview_look {
+      0%,14% { transform:translate(3.15px,3.4px) scale(.53) }
+      44% { transform:translate(-.68px,-.38px) scale(.965,1.07) }
+      58% { transform:translate(-.1px,.35px) scale(1.055,.92) }
+      73% { transform:translate(.18px,-.16px) scale(.98,1.035) }
+      88% { transform:translate(-.04px,.05px) scale(1.008,.989) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_streetview_map, svg.mi_streetview:hover .mi_streetview_map > path {
+        transform-origin:7px 12px;
+        animation:mi_streetview_pan .8s cubic-bezier(.35,0,.22,1);
+      }
+      .mi_streetview_shoulders, svg.mi_streetview:hover .mi_streetview_shoulders > path {
+        transform-origin:16.5px 21.5px;
+        animation:mi_streetview_approach .8s cubic-bezier(.36,0,.25,1);
+      }
+      .mi_streetview_head, svg.mi_streetview:hover .mi_streetview_head > circle {
+        transform-origin:17px 6.75px;
+        animation:mi_streetview_look .8s cubic-bezier(.42,0,.25,1);
+      }
+      svg.mi_streetview:hover > g { transform:none !important }
+    }
+  </style>
+  <g class="mi_streetview_map" fill="#FF4769">
+    <path d="M2 18.6V6.8A3.3 3.3 0 0 1 5.3 3.5H10.85Q11.3 3.5 11.12 3.92A6.55 6.55 0 0 0 12.13 11.13Q12.5 11.55 12.08 11.93L3.22 20.34Q2.76 20.78 2.47 20.23Q2 19.48 2 18.6Z"/>
+  </g>
+  <g class="mi_streetview_shoulders">
+    <path d="M10.75 20.6V18.9C10.75 15.54 13.44 13.3 17 13.3C19.5 13.3 21.75 14.29 21.75 16.89V18.55A2.95 2.95 0 0 1 18.8 21.5H11.65Q10.75 21.5 10.75 20.6Z"/>
+  </g>
+  <g class="mi_streetview_head">
+    <circle cx="17" cy="6.75" r="5.15"/>
+  </g>
+</svg>
