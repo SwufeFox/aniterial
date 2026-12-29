@@ -917,5 +917,6 @@ const gallery = {
   "mi_shuffle": [4, "shuffle"],
   "mi_shuffle_on": [4, "shuffle_on"],
   "mi_rotate_90_degrees_ccw": [1, "rotate_90_degrees_ccw"],
-  "mi_rotate_90_degrees_cw": [1, "rotate_90_degrees_cw"]
+  "mi_rotate_90_degrees_cw": [1, "rotate_90_degrees_cw"],
+  "mi_rotate_left": [1, "rotate_left"]
 }
