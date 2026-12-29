@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wifi_1_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_wifi_1_bar_hop {
+      0%, 100% { transform: none }
+      11% { transform: translateY(.58px) scale(1.31,.74) }
+      18% { transform: translateY(-1.32px) scale(.84,1.25); animation-timing-function: ease-out }
+      33% { transform: translateY(-3.46px) scale(1.04,.98); animation-timing-function: ease-in }
+      47% { transform: translateY(-.47px) scale(.88,1.19) }
+      53% { transform: translateY(.68px) scale(1.39,.69); animation-timing-function: ease-out }
+      67% { transform: translateY(-.95px) scale(.95,1.09); animation-timing-function: ease-in }
+      78% { transform: translateY(.24px) scale(1.11,.89) }
+      88% { transform: translateY(-.18px) scale(.98,1.03) }
+    }
+    @keyframes mi_wifi_1_bar_ping {
+      0%, 51% { transform: translateY(.5px) scale(.31); opacity: 0 }
+      59% { transform: scale(.69); stroke-width: 1.55; opacity: .81 }
+      100% { transform: scale(1.86); stroke-width: .22; opacity: 0 }
+    }
+    svg.mi_wifi_1_bar .signal, svg.mi_wifi_1_bar .signal circle, svg.mi_wifi_1_bar .waves circle {
+      transform-origin: 12px 10.3px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_wifi_1_bar .signal, svg.mi_wifi_1_bar:hover .signal circle {
+        animation: mi_wifi_1_bar_hop .8s ease-in-out;
+      }
+      svg.mi_wifi_1_bar .waves .first, svg.mi_wifi_1_bar:hover .waves .replay {
+        animation: mi_wifi_1_bar_ping .8s ease-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="waves" fill="none" stroke="#DC164A" stroke-width="1">
+    <circle class="first" cx="12" cy="10.3" r="4.6" opacity="0"/>
+    <circle class="replay" cx="12" cy="10.3" r="4.6" opacity="0"/>
+  </g>
+  <g class="signal">
+    <circle cx="12" cy="10.3" r="2.2" fill="#FF4769"/>
+  </g>
+</svg>
