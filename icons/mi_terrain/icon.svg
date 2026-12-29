@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_terrain" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_terrain_uplift {
+      0%   { transform: scale(1.02,.5) }
+      9%   { transform: scale(1.05,.42) }
+      42%  { transform: scale(.96,1.15) }
+      62%  { transform: scale(1.025,.93) }
+      79%  { transform: scale(.992,1.026) }
+      92%  { transform: scale(1.003,.994) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_terrain_foothill {
+      0%   { transform: scale(1.015,.62) }
+      22%  { transform: scale(1.05,.5) }
+      56%  { transform: scale(.95,1.17) }
+      74%  { transform: scale(1.03,.91) }
+      89%  { transform: scale(.99,1.03) }
+      100% { transform: scale(1) }
+    }
+    .mi_terrain_back, .mi_terrain_back > g { transform-origin: 14.1px 18.2px }
+    .mi_terrain_front, .mi_terrain_front > g { transform-origin: 6.95px 18.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_terrain_back > g, svg.mi_terrain:hover .mi_terrain_back {
+        animation: mi_terrain_uplift .8s cubic-bezier(.36,0,.28,1)
+      }
+      .mi_terrain_front > g, svg.mi_terrain:hover .mi_terrain_front {
+        animation: mi_terrain_foothill .8s cubic-bezier(.36,0,.28,1)
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="mi_terrain_back">
+    <g>
+      <path fill="#22CA91" d="M10.35 10.35 12.75 13.55A1 1 0 0 1 11.15 14.75C10.96 14.5 10.67 14.35 10.35 14.35H9.1C8.04 14.35 7.2 15.2 7.2 16.27S8.04 18.2 9.1 18.2H20.9C22.1 18.2 22.79 16.83 22.07 15.87L15.3 6.84C14.7 6.04 13.5 6.04 12.9 6.84Z"/>
+    </g>
+  </g>
+  <g class="mi_terrain_front">
+    <g>
+      <path fill="#06AC79" d="M3.1 18.2C1.9 18.2 1.21 16.83 1.93 15.87L5.85 10.65C6.4 9.92 7.5 9.92 8.05 10.65L12.46 16.53C12.98 17.22 12.49 18.2 11.62 18.2Z"/>
+    </g>
+  </g>
+</svg>
