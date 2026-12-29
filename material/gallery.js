@@ -1767,5 +1767,6 @@ const gallery = {
   "mi_emoji_nature": [7, "emoji_nature"],
   "mi_forest": [7, "forest"],
   "mi_volcano": [7, "volcano"],
-  "mi_whatshot": [7, "whatshot"]
+  "mi_whatshot": [7, "whatshot"],
+  "mi_landslide": [7, "landslide"]
 }
