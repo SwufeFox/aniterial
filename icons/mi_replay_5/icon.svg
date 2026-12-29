@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_replay_5" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_replay_5_rewind {
+      0%   { transform: translateY(0) rotate(0deg) scale(1) }
+      13%  { transform: translateY(0) rotate(12deg) scale(1.02,.95); animation-timing-function: ease-in }
+      29%  { transform: translateY(-.85px) rotate(-59deg) scale(.89); animation-timing-function: linear }
+      53%  { transform: translateY(-.85px) rotate(-284deg) scale(.89); animation-timing-function: ease-out }
+      71%  { transform: translateY(0) rotate(-371deg) scale(.99,1.02) }
+      85%  { transform: translateY(0) rotate(-357deg) scale(1.01,.99) }
+      100% { transform: translateY(0) rotate(-360deg) scale(1) }
+    }
+    @keyframes mi_replay_5_flick {
+      0%,100% { transform: scale(1) }
+      14% { transform: scale(.87,1.05) }
+      33%,53% { transform: scale(1.13,.84) }
+      73% { transform: scale(.94,1.06) }
+      86% { transform: scale(1.04,.98) }
+    }
+    @keyframes mi_replay_5_bounce {
+      0%,13%,100% { transform: translateY(0) scale(1) }
+      22% { transform: translateY(.18px) scale(1.09,.78) }
+      38%,49% { transform: translateY(-1.75px) scale(.83,.91) }
+      65% { transform: translateY(.44px) scale(1.14,.84) }
+      77% { transform: translateY(-.34px) scale(.97,1.12) }
+      89% { transform: translateY(.09px) scale(1.04,.97) }
+    }
+    .mi_replay_5_orbit { transform-origin: 12px 13.6px; --mi_replay_5_motion: mi_replay_5_rewind }
+    .mi_replay_5_tip { transform-origin: 12px 6.05px; --mi_replay_5_motion: mi_replay_5_flick }
+    .mi_replay_5_digit { transform-origin: 12px 14.5px; --mi_replay_5_motion: mi_replay_5_bounce }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_replay_5 .mi_replay_5_start, svg.mi_replay_5:hover .mi_replay_5_again {
+        animation: var(--mi_replay_5_motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_replay_5_orbit mi_replay_5_again">
+    <g class="mi_replay_5_orbit mi_replay_5_start">
+      <path d="M4.45 13.6A7.55 7.55 0 1 0 12 6.05" fill="none" stroke="#FFC544" stroke-width="2.45" stroke-linecap="round"/>
+      <g class="mi_replay_5_tip mi_replay_5_again">
+        <g class="mi_replay_5_tip mi_replay_5_start">
+          <path fill="#FF9E00" d="M7.48 5.29 11.24 1.84C11.71 1.41 12.45 1.74 12.45 2.38V9.33C12.45 9.96 11.72 10.3 11.25 9.88L7.48 6.49C7.12 6.17 7.12 5.61 7.48 5.29Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_replay_5_digit mi_replay_5_again">
+    <g class="mi_replay_5_digit mi_replay_5_start">
+      <path fill="none" stroke="#E88100" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round"
+        d="M13.12 12.43H11.06L10.81 14.4C11.13 14.26 11.53 14.15 11.97 14.15C12.77 14.15 13.31 14.6 13.31 15.31C13.31 16.08 12.76 16.58 11.96 16.58C11.41 16.58 10.96 16.35 10.72 15.96"/>
+    </g>
+  </g>
+</svg>
