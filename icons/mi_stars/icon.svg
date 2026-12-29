@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_stars" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_stars .medallion,svg.mi_stars .punch,svg.mi_stars .swell {
+      transform-origin:12px 12px;
+      animation-duration:800ms;
+      animation-timing-function:cubic-bezier(.32,0,.25,1);
+    }
+    svg.mi_stars .swell {transform-origin:12px 19px}
+    svg.mi_stars .medallion.play,svg.mi_stars:hover .medallion.again {animation-name:mi_stars_land}
+    svg.mi_stars .punch.play,svg.mi_stars:hover .punch.again {animation-name:mi_stars_stamp}
+    svg.mi_stars .swell.play,svg.mi_stars:hover .swell.again {animation-name:mi_stars_ripple}
+    svg.mi_stars:hover .play {animation-duration:0s}
+    @keyframes mi_stars_land {
+      0% {transform:translateY(-3.6px) scale(.66,.73);animation-timing-function:cubic-bezier(.48,0,.8,.46)}
+      18% {transform:translateY(.6px) scale(.86,1.04)}
+      27% {transform:translateY(2.1px) scale(1.09,.82)}
+      44% {transform:translateY(-.6px) scale(.94,1.04)}
+      60% {transform:translateY(.65px) scale(1.04,.95)}
+      76% {transform:translateY(-.25px) scale(.985,1.018)}
+      90%,100% {transform:none}
+    }
+    @keyframes mi_stars_stamp {
+      0%,21% {transform:rotate(-26deg) scale(0)}
+      30% {transform:rotate(-18deg) scale(.36,.25)}
+      46% {transform:rotate(7deg) scale(1.17,1.2)}
+      61% {transform:rotate(-4deg) scale(.92,.89)}
+      76% {transform:rotate(2deg) scale(1.045)}
+      89% {transform:rotate(-.6deg) scale(.988)}
+      100% {transform:none}
+    }
+    @keyframes mi_stars_ripple {
+      0% {transform:translateY(-.65px) rotate(-6deg)}
+      31% {transform:translateY(1.65px) rotate(5deg)}
+      51% {transform:translateY(-1px) rotate(-7deg)}
+      68% {transform:translateY(.55px) rotate(4deg)}
+      85% {transform:translateY(-.2px) rotate(-1.6deg)}
+      100% {transform:none}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_stars .play,svg.mi_stars .again {animation:none!important}
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_stars_rim">
+      <circle cx="12" cy="12" r="10.2"/>
+    </clipPath>
+    <mask id="mi_stars_cut" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="-4" y="-4" width="32" height="32" fill="white"/>
+      <g class="punch again">
+        <g class="punch play">
+          <path fill="black" d="M11.09 5.56
+            C11.45 4.68 12.55 4.68 12.91 5.56
+            L14 8.12 Q14.19 8.58 14.7 8.62
+            L17.48 8.85 C18.48 8.93 18.8 10.02 18.05 10.67
+            L15.94 12.49 Q15.56 12.82 15.68 13.34
+            L16.32 16.07 C16.55 17.02 15.63 17.68 14.8 17.18
+            L12.42 15.75 Q12 15.5 11.58 15.75
+            L9.2 17.18 C8.37 17.68 7.45 17.02 7.68 16.07
+            L8.32 13.34 Q8.44 12.82 8.06 12.49
+            L5.95 10.67 C5.2 10.02 5.52 8.93 6.52 8.85
+            L9.3 8.62 Q9.81 8.58 10 8.12Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="medallion again">
+    <g class="medallion play" clip-path="url(#mi_stars_rim)">
+      <g mask="url(#mi_stars_cut)">
+        <path fill="#FFC544" d="M0 0H24V24H0Z"/>
+        <g class="swell again">
+          <g class="swell play">
+            <path fill="#E1AB44" d="M-3 20
+              C1 20 2.08 16.18 5.45 17.45
+              C7.35 18.17 7.73 18.64 10.14 18.28
+              C13.74 17.74 14.66 20.42 17.93 19.51
+              C20.78 18.72 23 15.3 27 15.3V28H-3Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
