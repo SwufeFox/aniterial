@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_tungsten">
+  <style>
+    .mi_tungsten_swing { transform-origin:12px 2px; animation:mi_tungsten_sway .8s ease-in-out }
+    .mi_tungsten_bulb { transform-origin:12px 6.5px; animation:mi_tungsten_light .8s ease-in-out }
+    .mi_tungsten_wire { transform-origin:12px 8px; animation:mi_tungsten_flick .8s ease-out }
+    .mi_tungsten_rays { transform-origin:12px 11.65px; animation:mi_tungsten_shine .8s ease-in-out }
+    svg.mi_tungsten:hover .mi_tungsten_swing { animation-name:mi_tungsten_sway_again }
+    svg.mi_tungsten:hover .mi_tungsten_bulb { animation-name:mi_tungsten_light_again }
+    svg.mi_tungsten:hover .mi_tungsten_wire { animation-name:mi_tungsten_flick_again }
+    svg.mi_tungsten:hover .mi_tungsten_rays { animation-name:mi_tungsten_shine_again }
+    @keyframes mi_tungsten_sway {
+      0%,100% { transform:rotate(0) }
+      15% { transform:rotate(9deg) }
+      37% { transform:rotate(-5deg) }
+      59% { transform:rotate(2.4deg) }
+      80% { transform:rotate(-.9deg) }
+    }
+    @keyframes mi_tungsten_sway_again {
+      0%,100% { transform:rotate(0) }
+      15% { transform:rotate(9deg) }
+      37% { transform:rotate(-5deg) }
+      59% { transform:rotate(2.4deg) }
+      80% { transform:rotate(-.9deg) }
+    }
+    @keyframes mi_tungsten_light {
+      0%,19% { fill:#FF982C; transform:scale(1.05,.91) }
+      33% { fill:#FFDA66; transform:scale(.95,1.09) }
+      47% { fill:#FFC544; transform:scale(1.05,.96) }
+      63% { transform:scale(.98,1.025) }
+      84%,100% { transform:scale(1) }
+    }
+    @keyframes mi_tungsten_light_again {
+      0%,19% { fill:#FF982C; transform:scale(1.05,.91) }
+      33% { fill:#FFDA66; transform:scale(.95,1.09) }
+      47% { fill:#FFC544; transform:scale(1.05,.96) }
+      63% { transform:scale(.98,1.025) }
+      84%,100% { transform:scale(1) }
+    }
+    @keyframes mi_tungsten_flick {
+      0%,12% { opacity:.22; transform:scaleY(.88) }
+      18% { opacity:1 }
+      24% { opacity:.36 }
+      33% { opacity:1; transform:scaleY(1.1) }
+      49%,100% { opacity:1; transform:scaleY(1) }
+    }
+    @keyframes mi_tungsten_flick_again {
+      0%,12% { opacity:.22; transform:scaleY(.88) }
+      18% { opacity:1 }
+      24% { opacity:.36 }
+      33% { opacity:1; transform:scaleY(1.1) }
+      49%,100% { opacity:1; transform:scaleY(1) }
+    }
+    @keyframes mi_tungsten_shine {
+      0%,28% { opacity:0; transform:scale(.62) }
+      46% { opacity:1; transform:scale(1.075) }
+      61% { transform:scale(.94) }
+      78% { transform:scale(1.025) }
+      100% { opacity:1; transform:scale(1) }
+    }
+    @keyframes mi_tungsten_shine_again {
+      0%,28% { opacity:0; transform:scale(.62) }
+      46% { opacity:1; transform:scale(1.075) }
+      61% { transform:scale(.94) }
+      78% { transform:scale(1.025) }
+      100% { opacity:1; transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_tungsten g { animation:none !important }
+    }
+  </style>
+  <g class="mi_tungsten_rays" fill="none" stroke="#FF982C" stroke-width="1.95" stroke-linecap="round">
+    <path d="M2.6 11.65H4M20 11.65H21.4"/>
+    <path d="M5.35 18.3L6.35 17.3M17.65 17.3L18.65 18.3"/>
+    <path d="M12 19.65V21.05"/>
+  </g>
+  <g class="mi_tungsten_swing">
+    <g class="mi_tungsten_bulb" fill="#FFC544">
+      <circle cx="12" cy="11.65" r="5.8"/>
+      <g class="mi_tungsten_wire" fill="none" stroke="#FFF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 8.9V11.45M9.85 13.6L12 11.45L14.15 13.6"/>
+      </g>
+    </g>
+    <rect x="8.9" y="5.85" width="6.2" height="1.35" rx=".675" fill="#FF982C"/>
+    <path fill="#977AFF" fill-rule="evenodd" d="M8.8 5.85V4A2.1 2.1 0 0 1 10.9 1.9H13.1A2.1 2.1 0 0 1 15.2 4V5.85Q15.2 6.5 14.55 6.5H9.45Q8.8 6.5 8.8 5.85ZM10.95 3.2V5.3H13.05V3.2Z"/>
+  </g>
+</svg>
