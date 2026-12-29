@@ -1857,5 +1857,6 @@ const gallery = {
   "mi_charging_station": [6, "charging_station"],
   "mi_login": [6, "login"],
   "mi_logout": [6, "logout"],
-  "mi_1k": [4, "1k"]
+  "mi_1k": [4, "1k"],
+  "mi_1k_plus": [4, "1k_plus"]
 }
