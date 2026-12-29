@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_wifi_protected_setup" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Wi-Fi Protected Setup">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_wifi_protected_setup .lead { --mi-wps-turn: mi_wifi_protected_setup_pair }
+      .mi_wifi_protected_setup .follow { --mi-wps-turn: mi_wifi_protected_setup_lock }
+      .mi_wifi_protected_setup .play,
+      svg.mi_wifi_protected_setup:hover .replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi-wps-turn) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_wifi_protected_setup_pair {
+      0%   { transform: rotate(180deg) }
+      12%  { transform: rotate(190deg) scale(.98,.86); animation-timing-function: cubic-bezier(.38,0,.23,1) }
+      59%  { transform: rotate(-8deg) scale(1.06,.92) }
+      75%  { transform: rotate(3deg) scale(.97,1.025) }
+      88%  { transform: rotate(-1deg) scale(1.01,.99) }
+      100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_wifi_protected_setup_lock {
+      0%   { transform: rotate(180deg) }
+      13%  { transform: rotate(190deg) scale(.96,.89); animation-timing-function: cubic-bezier(.34,0,.20,1) }
+      65%  { transform: rotate(-9deg) scale(1.07,.91) }
+      80%  { transform: rotate(3.5deg) scale(.96,1.025) }
+      92%  { transform: rotate(-1deg) scale(1.01,.99) }
+      100% { transform: rotate(0deg) }
+    }
+  </style>
+  <defs>
+    <g id="mi_wifi_protected_setup_arrow" fill="#FF4769">
+      <path d="M14.5 3.15C18.17 4.22 20.72 7.57 20.72 11.43C20.72 14.14 19.59 16.51 17.83 18.13C17.2 18.71 16.31 18.13 16.59 17.31C17.78 13.79 16.98 10.25 14.73 8.1C13.8 7.2 12.68 6.72 11.76 6.48L12.3 3.26Z"/>
+      <path fill="#DC164A" d="M11.76 6.48C12.68 6.72 13.8 7.2 14.73 8.1C15.02 6.79 14.63 5.71 13.78 4.98Z"/>
+      <path d="M11.7 1.75H16.4C17.28 1.75 17.7 2.71 17.06 3.35L12.12 8.29C11.52 8.89 10.52 8.5 10.52 7.62V2.93C10.52 2.23 11 1.75 11.7 1.75Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="lead">
+    <g class="play"><g class="replay"><use href="#mi_wifi_protected_setup_arrow"/></g></g>
+  </g>
+  <g class="follow" transform="rotate(180 12 12)">
+    <g class="play"><g class="replay"><use href="#mi_wifi_protected_setup_arrow"/></g></g>
+  </g>
+</svg>
