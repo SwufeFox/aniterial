@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_text_rotation_none" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_text_rotation_none_upright {
+      0%   { transform: rotate(-13deg) scale(.97); }
+      17%  { transform: translateY(.25px) rotate(-18deg) scale(1.055,.9); }
+      45%  { transform: translateY(-.42px) rotate(4.5deg) scale(.96,1.045); }
+      62%  { transform: translateY(.14px) rotate(-2deg) scale(1.035,.965); }
+      81%  { transform: rotate(.75deg) scale(.99,1.012); }
+      100% { transform: none; }
+    }
+    @keyframes mi_text_rotation_none_draw {
+      0%,18% { stroke-dashoffset: 92; }
+      66%,100% { stroke-dashoffset: 0; }
+    }
+    @keyframes mi_text_rotation_none_point {
+      0%,18% { transform: translateX(-12px) scale(.78,.76); }
+      66%  { transform: translateX(.84px) scale(1.1,.9); }
+      80%  { transform: translateX(-.27px) scale(.94,1.065); }
+      91%  { transform: translateX(.09px) scale(1.02,.98); }
+      100% { transform: none; }
+    }
+    .mi_text_rotation_none_letter > g, svg.mi_text_rotation_none:hover .mi_text_rotation_none_letter {
+      transform-origin: 12px 8.3px;
+      animation: mi_text_rotation_none_upright .8s ease-in-out;
+    }
+    .mi_text_rotation_none_shaft > g, svg.mi_text_rotation_none:hover .mi_text_rotation_none_shaft {
+      stroke-dasharray: 100 110;
+      animation: mi_text_rotation_none_draw .8s cubic-bezier(.42,0,.2,1);
+    }
+    .mi_text_rotation_none_head > g, svg.mi_text_rotation_none:hover .mi_text_rotation_none_head {
+      transform-origin: 16.4px 19.1px;
+      animation: mi_text_rotation_none_point .8s cubic-bezier(.42,0,.2,1);
+    }
+    svg.mi_text_rotation_none:hover g > g {
+      transform: none !important;
+      stroke-dashoffset: inherit !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_text_rotation_none g { animation: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_text_rotation_none_letter" fill="#FFC544">
+    <g>
+      <path fill-rule="evenodd" d="M12 2C12.66 2 13.14 2.35 13.4 2.97L17.6 13C17.91 13.75 17.37 14.6 16.55 14.6C16.03 14.6 15.65 14.32 15.46 13.84L14.73 11.94H9.27L8.54 13.84C8.35 14.32 7.97 14.6 7.45 14.6C6.63 14.6 6.09 13.75 6.4 13L10.6 2.97C10.86 2.35 11.34 2 12 2ZM12 4.82L10.08 9.86H13.92Z"/>
+    </g>
+  </g>
+  <g class="mi_text_rotation_none_shaft" fill="none" stroke="#FF8700" stroke-width="2.25" stroke-linecap="round">
+    <g>
+      <path pathLength="100" d="M3.925 19.1H17.7"/>
+    </g>
+  </g>
+  <g class="mi_text_rotation_none_head" fill="#FF8700">
+    <g>
+      <path d="M16.4 16.8C16.4 16.14 17.13 15.78 17.67 16.16L20.88 18.46C21.31 18.77 21.31 19.43 20.88 19.74L17.67 22.04C17.13 22.42 16.4 22.06 16.4 21.4Z"/>
+    </g>
+  </g>
+</svg>
