@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_phone_iphone" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_phone_iphone .phone { --motion: mi_phone_iphone_bounce; transform-origin: 12px 12px }
+    .mi_phone_iphone .home { --motion: mi_phone_iphone_press; transform-origin: 12px 20.1px }
+    .mi_phone_iphone .screen { --motion: mi_phone_iphone_wake; transform-origin: 12px 17.9px }
+    .mi_phone_iphone .sheen { --motion: mi_phone_iphone_glint; transform-origin: 12px 11px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_phone_iphone .load, svg.mi_phone_iphone:hover .replay {
+        animation: var(--motion) .8s cubic-bezier(.35,0,.23,1)
+      }
+    }
+    @keyframes mi_phone_iphone_bounce {
+      0%, 5%, 100% { transform: none }
+      20% { transform: translateY(.85px) scale(1.08,.91) }
+      39% { transform: translateY(-.32px) scale(.95,1.05) }
+      58% { transform: translateY(.29px) scale(1.035,.966) }
+      76% { transform: translateY(-.1px) scale(.988,1.012) }
+      89% { transform: scale(1.004,.995) }
+    }
+    @keyframes mi_phone_iphone_press {
+      0%, 86%, 100% { transform: none }
+      15% { transform: translateY(.28px) scale(.68,.46) }
+      32% { transform: translateY(-.15px) scale(1.12,1.23) }
+      48% { transform: scale(1.04,.86) }
+      66% { transform: scale(.98,1.065) }
+    }
+    @keyframes mi_phone_iphone_wake {
+      0%, 87%, 100% { fill: #fff; transform: none }
+      21% { fill: #b5a0ff; transform: scale(.94,.87) }
+      43% { fill: #d0c3ff; transform: scale(1.035,1.05) }
+      61% { fill: #eee9ff; transform: scale(.992,.98) }
+      76% { fill: #fff; transform: scale(1.004,1.008) }
+    }
+    @keyframes mi_phone_iphone_glint {
+      0%, 21% { transform: translateX(0) }
+      70%, 100% { transform: translateX(25px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_phone_iphone_glass">
+      <rect x="7" y="3.95" width="10" height="13.95" rx="1.75"/>
+    </clipPath>
+  </defs>
+  <g class="phone load" fill="#fff">
+    <g class="phone replay">
+      <rect x="5" y="1.65" width="14" height="20.7" rx="4.2" fill="#977AFF"/>
+      <g class="screen load">
+        <g class="screen replay">
+          <g clip-path="url(#mi_phone_iphone_glass)">
+            <rect x="6" y="3" width="12" height="16"/>
+            <g class="sheen load" fill="#fff">
+              <g class="sheen replay">
+                <path d="M.6 3h3.2l-7 16h-3.2zm4.6 0h1.1l-7 16h-1.1z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="home load">
+        <g class="home replay">
+          <circle cx="12" cy="20.1" r="1.36"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

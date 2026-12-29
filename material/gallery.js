@@ -598,5 +598,6 @@ const gallery = {
   "mi_device_unknown": [4, "device_unknown"],
   "mi_devices": [4, "devices"],
   "mi_devices_other": [4, "devices_other"],
-  "mi_phone_android": [4, "phone_android"]
+  "mi_phone_android": [4, "phone_android"],
+  "mi_phone_iphone": [4, "phone_iphone"]
 }
