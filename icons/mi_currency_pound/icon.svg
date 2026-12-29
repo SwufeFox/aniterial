@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_currency_pound" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_currency_pound_flex {
+      0%, 100% { transform: none }
+      18% { transform: skewX(-5deg) scale(1.08,.84) }
+      41% { transform: skewX(3deg) scale(.95,1.028) }
+      59% { transform: skewX(-1.5deg) scale(1.035,.956) }
+      77% { transform: skewX(.6deg) scale(.988,1.013) }
+    }
+    @keyframes mi_currency_pound_curl {
+      20% { d: var(--mi_currency_pound_tucked) }
+      43% { d: var(--mi_currency_pound_open) }
+      74%, 100% { d: var(--mi_currency_pound_rest) }
+    }
+    @keyframes mi_currency_pound_recurl {
+      20% { d: var(--mi_currency_pound_tucked) }
+      43% { d: var(--mi_currency_pound_open) }
+      74%, 100% { d: var(--mi_currency_pound_rest) }
+    }
+    @keyframes mi_currency_pound_cross {
+      0%, 14%, 100% { transform: none }
+      33% { transform: rotate(18deg) scale(.57,1.16) }
+      53% { transform: rotate(-11deg) scale(1.24,.86) }
+      69% { transform: rotate(5deg) scale(.91,1.07) }
+      84% { transform: rotate(-2deg) scale(1.04,.98) }
+    }
+    .mi_currency_pound_stroke {
+      --mi_currency_pound_tucked: path("M14.2 8.5 C16.9 7.6 16.8 3.5 13 3.5 C9.6 3.5 7.7 5.6 7.7 8 C7.7 10.6 10.3 11 10.3 14 C10.3 17.6 8.3 19.2 6.8 20.7 C9.8 20.3 12.4 20.7 14.1 20.7 C15.8 20.7 16.9 20 17.4 18.3");
+      --mi_currency_pound_open: path("M18.2 4.85 C16.7 3.65 15.3 3.1 12.8 3.1 C9.5 3.1 7.5 5.2 7.5 7.3 C7.5 9.7 10.3 11.3 10.3 14 C10.3 16.8 9.2 18.8 6.8 20.7 C9.4 20.7 12.2 20.7 14.1 20.7 C16.3 20.7 17.5 20.3 18.2 19.95");
+      --mi_currency_pound_rest: path("M16.9 6.15 C16.35 4.2 14.65 3.1 12.45 3.1 C9.8 3.1 7.85 5.1 7.85 7.55 C7.85 9.95 10.3 11.1 10.3 14 C10.3 16.7 8.85 19.1 6.8 20.7 C9.4 20.5 12 20.7 14.1 20.7 C15.7 20.7 17 20.35 17.75 19.25");
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_currency_pound_body, .mi_currency_pound_replay { transform-origin: 12px 20.7px }
+      .mi_currency_pound_bar, .mi_currency_pound_bar_replay { transform-origin: 10.2px 12.9px }
+      .mi_currency_pound_body, svg.mi_currency_pound:hover .mi_currency_pound_replay { animation: mi_currency_pound_flex .8s ease-in-out }
+      .mi_currency_pound_bar, svg.mi_currency_pound:hover .mi_currency_pound_bar_replay { animation: mi_currency_pound_cross .8s ease-in-out }
+      .mi_currency_pound_stroke { animation: mi_currency_pound_curl .8s ease-in-out }
+      svg.mi_currency_pound:hover .mi_currency_pound_stroke { animation-name: mi_currency_pound_recurl }
+    }
+  </style>
+  <g class="mi_currency_pound_replay">
+    <g class="mi_currency_pound_body">
+      <path class="mi_currency_pound_stroke" stroke="#FF982C" stroke-width="2.4" d="M16.9 6.15 C16.35 4.2 14.65 3.1 12.45 3.1 C9.8 3.1 7.85 5.1 7.85 7.55 C7.85 9.95 10.3 11.1 10.3 14 C10.3 16.7 8.85 19.1 6.8 20.7 C9.4 20.5 12 20.7 14.1 20.7 C15.7 20.7 17 20.35 17.75 19.25"/>
+      <g class="mi_currency_pound_bar_replay">
+        <g class="mi_currency_pound_bar">
+          <path stroke="#FFC544" stroke-width="2.25" d="M6.95 12.9H13.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
