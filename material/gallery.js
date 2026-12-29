@@ -682,5 +682,6 @@ const gallery = {
   "mi_podcasts": [4, "podcasts"],
   "mi_perm_camera_mic": [4, "perm_camera_mic"],
   "mi_linked_camera": [4, "linked_camera"],
-  "mi_print_disabled": [2, "print_disabled"]
+  "mi_print_disabled": [2, "print_disabled"],
+  "mi_local_print_shop": [2, "local_print_shop", "local_printshop"]
 }
