@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_sports_hockey" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_sports_hockey_back { --wind:32deg; --hit:-6deg; --kick:3.5deg; --time:800ms; --lag:0ms }
+    .mi_sports_hockey_front { --wind:29deg; --hit:-9deg; --kick:5deg; --time:720ms; --lag:80ms }
+    .mi_sports_hockey_load, .mi_sports_hockey_replay { transform-origin:15.5px 19px }
+    @keyframes mi_sports_hockey_swing {
+      0% { transform:translateY(-.65px) rotate(24deg) scale(.88) }
+      15% { transform:translateY(-.9px) rotate(var(--wind)) scale(.84) }
+      41% { transform:translate(-.35px,.2px) rotate(var(--hit)) scale(1.04,.92) }
+      61% { transform:translateY(-.16px) rotate(var(--kick)) scale(.985,1.008) }
+      79% { transform:rotate(-1.9deg) scale(1.01,.99) }
+      91% { transform:rotate(.65deg) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_sports_hockey_load, svg.mi_sports_hockey:hover .mi_sports_hockey_replay {
+        animation:mi_sports_hockey_swing var(--time) cubic-bezier(.4,0,.25,1) var(--lag) backwards
+      }
+      svg.mi_sports_hockey:hover .mi_sports_hockey_load { transform:none !important }
+    }
+  </style>
+  <g class="mi_sports_hockey_back" transform="translate(24 0) scale(-1 1)">
+    <g class="mi_sports_hockey_load">
+      <g class="mi_sports_hockey_replay">
+        <path fill="#FF982C" d="M6.03 4.88a1.8 1.8 0 0 1 3.2-1.66l6.8 13.07Q16.4 17 17.22 17h3.28a2.1 2.1 0 0 1 0 4.2h-4.53q-1.45 0-2.12-1.29Z"/>
+        <path fill="#FFF" d="M19 17h1.4v4.2H19Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_sports_hockey_front">
+    <g class="mi_sports_hockey_load">
+      <g class="mi_sports_hockey_replay">
+        <path fill="#FFC544" d="M6.03 4.88a1.8 1.8 0 0 1 3.2-1.66l6.8 13.07Q16.4 17 17.22 17h3.28a2.1 2.1 0 0 1 0 4.2h-4.53q-1.45 0-2.12-1.29Z"/>
+        <path fill="#FFF" d="M19 17h1.4v4.2H19Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
