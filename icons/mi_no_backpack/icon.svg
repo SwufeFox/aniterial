@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_backpack" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_no_backpack_recoil {
+      0%,100% { transform: none }
+      13% { transform: translateY(.5px) rotate(-3deg) scale(1.055,.93) }
+      32% { transform: translateY(-.22px) rotate(3deg) scale(.96,1.032) }
+      59% { transform: translateY(.95px) rotate(-4deg) scale(1.08,.885) }
+      74% { transform: translateY(-.22px) rotate(2deg) scale(.97,1.03) }
+      87% { transform: translateY(.15px) rotate(-.8deg) scale(1.015,.98) }
+    }
+    @keyframes mi_no_backpack_zip {
+      0%,6% { transform: translateX(-10px) }
+      30% { transform: rotate(43deg) }
+      44% { transform: rotate(-30deg) }
+      61% { transform: rotate(23deg) }
+      76% { transform: rotate(-16deg) }
+      89% { transform: rotate(6deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_no_backpack_strike {
+      0%,23% { stroke-dashoffset: 29 }
+      59% { stroke-dashoffset: 1 }
+      74% { stroke-dashoffset: 3.1 }
+      88% { stroke-dashoffset: 2.1 }
+      100% { stroke-dashoffset: 2.3 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_no_backpack_bag, svg.mi_no_backpack:hover .mi_no_backpack_bag_again {
+        transform-origin: 12px 12px;
+        animation: mi_no_backpack_recoil .8s ease-in-out;
+      }
+      .mi_no_backpack_pull, svg.mi_no_backpack:hover .mi_no_backpack_pull_again {
+        transform-origin: 17px 12px;
+        animation: mi_no_backpack_zip .8s ease-in-out;
+      }
+      .mi_no_backpack_bar, svg.mi_no_backpack:hover .mi_no_backpack_bar_again {
+        animation: mi_no_backpack_strike .8s cubic-bezier(.36,0,.18,1);
+      }
+      svg.mi_no_backpack:hover :is(.mi_no_backpack_bag,.mi_no_backpack_pull,.mi_no_backpack_bar) {
+        animation-duration: 0s;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_backpack_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_no_backpack_bar_again" stroke-dasharray="28 32" stroke-dashoffset="2.3">
+        <path class="mi_no_backpack_bar" d="M2.9 2.9 21.65 21.65" stroke="black" stroke-width="4.3" stroke-linecap="round"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_no_backpack_clearance)">
+    <g class="mi_no_backpack_bag_again">
+      <g class="mi_no_backpack_bag">
+        <g fill="#DD2858">
+          <rect x="7" y="1.65" width="3" height="6" rx="1.5"/>
+          <rect x="14" y="1.65" width="3" height="6" rx="1.5"/>
+        </g>
+        <path fill="#FF4769" d="M10.4 4h3.2C17.65 4 20 6.64 20 10.75v8.05c0 2.05-1.15 3.2-3.2 3.2H7.2C5.15 22 4 20.85 4 18.8v-8.05C4 6.64 6.35 4 10.4 4Z"/>
+        <g fill="none" stroke="white" stroke-width="2" stroke-linecap="round">
+          <path d="M7 12H17"/>
+          <g class="mi_no_backpack_pull_again">
+            <path class="mi_no_backpack_pull" d="M17 12v2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_no_backpack_bar_again" stroke-dasharray="28 32" stroke-dashoffset="2.3">
+    <path class="mi_no_backpack_bar" d="M2.9 2.9 21.65 21.65" stroke="#DD2858" stroke-width="2.15" stroke-linecap="round"/>
+  </g>
+</svg>
