@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_signal_cellular_4_bar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_signal_cellular_4_bar .signal {
+      transform-origin:12px 22px;
+      animation:mi_signal_cellular_4_bar_rise .8s ease-in-out;
+    }
+    .mi_signal_cellular_4_bar .charge {
+      opacity:0;
+      animation:mi_signal_cellular_4_bar_light .36s ease-in-out var(--lag);
+    }
+    svg.mi_signal_cellular_4_bar:hover .signal {animation-name:mi_signal_cellular_4_bar_replay}
+    svg.mi_signal_cellular_4_bar:hover .charge {animation-name:mi_signal_cellular_4_bar_relight}
+    @keyframes mi_signal_cellular_4_bar_rise {
+      0%,100% {transform:none}
+      14% {transform:scale(1.06,.78) skewX(4deg)}
+      39% {transform:scale(1.015,.89) skewX(1deg)}
+      63% {transform:scale(.98,1.055) skewX(-2deg)}
+      78% {transform:scale(1.018,.965) skewX(.8deg)}
+      90% {transform:scale(.997,1.012) skewX(-.3deg)}
+    }
+    @keyframes mi_signal_cellular_4_bar_replay {
+      0%,100% {transform:none}
+      14% {transform:scale(1.06,.78) skewX(4deg)}
+      39% {transform:scale(1.015,.89) skewX(1deg)}
+      63% {transform:scale(.98,1.055) skewX(-2deg)}
+      78% {transform:scale(1.018,.965) skewX(.8deg)}
+      90% {transform:scale(.997,1.012) skewX(-.3deg)}
+    }
+    @keyframes mi_signal_cellular_4_bar_light {
+      0% {opacity:0;transform:scale(.12,.35)}
+      32% {opacity:1;transform:scale(1,1)}
+      50% {opacity:.84;transform:scale(1,1)}
+      100% {opacity:0;transform:translateX(1.4px) scale(.75,1)}
+    }
+    @keyframes mi_signal_cellular_4_bar_relight {
+      0% {opacity:0;transform:scale(.12,.35)}
+      32% {opacity:1;transform:scale(1,1)}
+      50% {opacity:.84;transform:scale(1,1)}
+      100% {opacity:0;transform:translateX(1.4px) scale(.75,1)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_signal_cellular_4_bar .signal,.mi_signal_cellular_4_bar .charge {animation:none!important}
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_signal_cellular_4_bar_wedge">
+      <path d="M3.18 22C2.11 22 1.59 20.73 2.35 19.97L19.97 2.35C20.73 1.59 22 2.11 22 3.18V18.7C22 20.8 20.8 22 18.7 22Z"/>
+    </clipPath>
+  </defs>
+  <g class="signal">
+    <g clip-path="url(#mi_signal_cellular_4_bar_wedge)">
+      <path fill="#FF602D" d="M1 1H23V23H1Z"/>
+      <g fill="#FF9D45">
+        <g class="charge" style="--lag:0ms;transform-origin:2px 22px">
+          <path d="M1 23V14.2H6.1Q7.5 14.2 7.5 15.6V23Z"/>
+        </g>
+        <g class="charge" style="--lag:130ms;transform-origin:7.35px 22px">
+          <path d="M7.35 23V9.2H11.1Q12.5 9.2 12.5 10.6V23Z"/>
+        </g>
+        <g class="charge" style="--lag:260ms;transform-origin:12.35px 22px">
+          <path d="M12.35 23V4.2H16.1Q17.5 4.2 17.5 5.6V23Z"/>
+        </g>
+        <g class="charge" style="--lag:390ms;transform-origin:17.35px 22px">
+          <path d="M17.35 23V1H23V23Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
