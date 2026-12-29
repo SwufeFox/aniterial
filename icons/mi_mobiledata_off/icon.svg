@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mobiledata_off" width="128" height="128" viewBox="0 0 24 24" fill="#E7470C">
+  <style>
+    svg.mi_mobiledata_off .down { --transfer: mi_mobiledata_off_download }
+    svg.mi_mobiledata_off .up { --transfer: mi_mobiledata_off_upload }
+    svg.mi_mobiledata_off .stop { --transfer: mi_mobiledata_off_cancel }
+    svg.mi_mobiledata_off .run,
+    svg.mi_mobiledata_off .replay { transform-origin: 7.45px 16.5px }
+    svg.mi_mobiledata_off .stop .run,
+    svg.mi_mobiledata_off .stop .replay { transform-origin: 3.3px 3.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_mobiledata_off .run,
+      svg.mi_mobiledata_off:hover .replay {
+        animation: var(--transfer) .8s cubic-bezier(.36,0,.25,1);
+      }
+      svg.mi_mobiledata_off:hover .run { animation-duration: 0s }
+    }
+    @keyframes mi_mobiledata_off_download {
+      0% { transform: translateY(-3.7px) scale(1.06,.92) }
+      31% { transform: translateY(.45px) scale(.93,1.09) }
+      44% { transform: translateY(.6px) scale(1.13,.78) }
+      61% { transform: translateY(-.1px) scale(.97,1.04) }
+      77% { transform: translateY(.15px) scale(1.025,.97) }
+      100% { transform: none }
+    }
+    @keyframes mi_mobiledata_off_upload {
+      0% { transform: translateY(-3px) }
+      11% { transform: translateY(-3.65px) scale(1.08,.9) }
+      44% { transform: translateY(.4px) scale(.93,1.09) }
+      57% { transform: translateY(.55px) scale(1.14,.77) }
+      72% { transform: translateY(-.1px) scale(.97,1.04) }
+      86% { transform: translateY(.12px) scale(1.02,.97) }
+      100% { transform: none }
+    }
+    @keyframes mi_mobiledata_off_cancel {
+      0%,24% { stroke-dashoffset: 27; opacity: 0 }
+      28% { stroke-dashoffset: 25; opacity: 1; animation-timing-function: linear }
+      64% { stroke-dashoffset: 0; transform: scale(1.04) }
+      78% { transform: scale(.977) }
+      90% { transform: scale(1.008) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+  </style>
+  <g class="down">
+    <g class="run">
+      <g class="replay">
+        <path fill="#FF602D" d="M5.5 17.25v-7.02c0-.64.46-.84.92-.38l2.62 2.62c.26.26.36.48.36.88v3.9Z"/>
+        <path d="M3.95 16.5h7c1.03 0 1.53 1.18.84 1.94l-3.37 3.32a1.38 1.38 0 0 1-1.94 0l-3.37-3.32c-.69-.76-.19-1.94.84-1.94Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="up" transform="rotate(180 12 12)">
+    <g class="run">
+      <g class="replay">
+        <path fill="#FF602D" d="M5.5 17.25v-7.02c0-.64.46-.84.92-.38l2.62 2.62c.26.26.36.48.36.88v3.9Z"/>
+        <path d="M3.95 16.5h7c1.03 0 1.53 1.18.84 1.94l-3.37 3.32a1.38 1.38 0 0 1-1.94 0l-3.37-3.32c-.69-.76-.19-1.94.84-1.94Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="stop" fill="none" stroke="#E7470C" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="26 30">
+    <g class="run">
+      <g class="replay">
+        <path d="M3.3 3.3 20.7 20.7"/>
+      </g>
+    </g>
+  </g>
+</svg>
