@@ -872,5 +872,6 @@ const gallery = {
   "mi_arrow_circle_down": [1, "arrow_circle_down"],
   "mi_arrow_circle_left": [1, "arrow_circle_left"],
   "mi_arrow_circle_right": [1, "arrow_circle_right"],
-  "mi_arrow_circle_up": [1, "arrow_circle_up"]
+  "mi_arrow_circle_up": [1, "arrow_circle_up"],
+  "mi_arrow_drop_down_circle": [1, "arrow_drop_down_circle"]
 }
