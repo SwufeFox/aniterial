@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_receipt" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_receipt_spring { --motion:mi_receipt_bounce; transform-origin:12px 21px }
+    .mi_receipt_paper { --motion:mi_receipt_feed; transform-origin:12px 19px }
+    .mi_receipt_edge { --motion:mi_receipt_flex; transform-origin:12px 19px }
+    .mi_receipt_ink { --motion:mi_receipt_print; --duration:320ms; transform-origin:6.75px 12px }
+    .mi_receipt_auto,svg.mi_receipt:hover .mi_receipt_hover {
+      animation:var(--motion) var(--duration,800ms) cubic-bezier(.3,0,.24,1) var(--delay,0ms) both
+    }
+    @keyframes mi_receipt_bounce {
+      0% { transform:scale(.97,.96) }
+      10% { transform:scale(1.045,.92) }
+      34% { transform:scale(.981,1.014) }
+      50% { transform:scale(1.023,.967) }
+      66% { transform:scale(.991,1.01) }
+      80% { transform:scale(1.005,.996) }
+      100% { transform:none }
+    }
+    @keyframes mi_receipt_feed {
+      0% { transform:translateY(10px) }
+      9% { transform:translateY(11.1px) }
+      35% { transform:translateY(-.42px) }
+      50% { transform:translateY(.58px) }
+      65% { transform:translateY(-.11px) }
+      78%,100% { transform:none }
+    }
+    @keyframes mi_receipt_flex {
+      0%,13% { transform:translateY(-.52px) }
+      28% { transform:translateY(.44px) }
+      40% { transform:translateY(-.4px) }
+      56% { transform:translateY(.36px) }
+      72% { transform:translateY(-.16px) }
+      86% { transform:translateY(.07px) }
+      100% { transform:none }
+    }
+    @keyframes mi_receipt_print {
+      0% { stroke-dashoffset:12; opacity:0; transform:translateY(.65px) }
+      15% { opacity:1 }
+      56% { stroke-dashoffset:0; transform:translateY(-.13px) scaleX(1.054) }
+      78% { transform:translateY(.07px) scaleX(.975) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_receipt_auto,svg.mi_receipt:hover .mi_receipt_hover { animation:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_receipt_window"><rect width="24" height="19.5"/></clipPath>
+    <path id="mi_receipt_cut" d="M3.25 18.5H20.75V21.77
+      C20.75 22.47 20.17 22.72 19.71 22.26
+      L19.13 21.63Q18.875 21.36 18.62 21.63
+      L17.95 22.29Q17.5 22.74 17.05 22.29
+      L16.38 21.63Q16.125 21.36 15.87 21.63
+      L15.2 22.29Q14.75 22.74 14.3 22.29
+      L13.63 21.63Q13.375 21.36 13.12 21.63
+      L12.45 22.29Q12 22.74 11.55 22.29
+      L10.88 21.63Q10.625 21.36 10.37 21.63
+      L9.7 22.29Q9.25 22.74 8.8 22.29
+      L8.13 21.63Q7.875 21.36 7.62 21.63
+      L6.95 22.29Q6.5 22.74 6.05 22.29
+      L5.38 21.63Q5.125 21.36 4.87 21.63
+      L4.29 22.26C3.83 22.72 3.25 22.47 3.25 21.77Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_receipt_spring mi_receipt_auto" fill="#22CA91">
+    <g class="mi_receipt_spring mi_receipt_hover">
+      <g class="mi_receipt_edge mi_receipt_auto" fill="#007D68">
+        <g class="mi_receipt_edge mi_receipt_hover"><use href="#mi_receipt_cut"/></g>
+      </g>
+      <g clip-path="url(#mi_receipt_window)">
+        <g class="mi_receipt_paper mi_receipt_auto">
+          <g class="mi_receipt_paper mi_receipt_hover">
+            <use href="#mi_receipt_cut" transform="translate(0 24) scale(1 -1)"/>
+            <path d="M3.25 4.8H20.75V21H3.25Z"/>
+            <g fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="12 16">
+              <g class="mi_receipt_ink mi_receipt_auto" style="--delay:280ms">
+                <path class="mi_receipt_ink mi_receipt_hover" d="M6.75 7.7H17.25"/>
+              </g>
+              <g class="mi_receipt_ink mi_receipt_auto" style="--delay:380ms">
+                <path class="mi_receipt_ink mi_receipt_hover" d="M6.75 11.7H17.25"/>
+              </g>
+              <g class="mi_receipt_ink mi_receipt_auto" style="--delay:480ms">
+                <path class="mi_receipt_ink mi_receipt_hover" d="M6.75 15.7H17.25"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <use href="#mi_receipt_cut" y="-.75"/>
+    </g>
+  </g>
+</svg>
