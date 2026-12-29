@@ -1791,5 +1791,6 @@ const gallery = {
   "mi_cruelty_free": [7, "cruelty_free"],
   "mi_fluorescent": [7, "fluorescent", "flourescent"],
   "mi_tungsten": [7, "tungsten"],
-  "mi_emoji_objects": [7, "emoji_objects"]
+  "mi_emoji_objects": [7, "emoji_objects"],
+  "mi_monitor_heart": [6, "monitor_heart"]
 }

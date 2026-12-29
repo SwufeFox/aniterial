@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_monitor_heart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_monitor_heart_beat {
+      0%,100% { transform: none }
+      15% { transform: scale(.965,1.025) }
+      31% { transform: translateY(.58px) scale(1.038,.9) }
+      51% { transform: translateY(-.72px) scale(.948,1.112) }
+      70% { transform: translateY(.23px) scale(1.032,.952) }
+      85% { transform: scale(.989,1.021) }
+    }
+    @keyframes mi_monitor_heart_wave {
+      0% { transform: scaleY(.5) }
+      26% { transform: scaleY(1.21) }
+      38% { transform: scaleY(.87) }
+      48% { transform: scaleY(1.22) }
+      64% { transform: scaleY(.88) }
+      79% { transform: scaleY(1.055) }
+      100% { transform: none }
+    }
+    @keyframes mi_monitor_heart_draw {
+      0% { stroke-dashoffset: 112 }
+      7% { stroke-dashoffset: 105 }
+      81%,100% { stroke-dashoffset: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_monitor_heart_case, svg.mi_monitor_heart:hover .mi_monitor_heart_case > g {
+        transform-origin: 12px 12px;
+        animation: mi_monitor_heart_beat .8s ease-in-out;
+      }
+      .mi_monitor_heart_signal, svg.mi_monitor_heart:hover .mi_monitor_heart_signal > g {
+        transform-origin: 12px 12px;
+        animation: mi_monitor_heart_wave .8s ease-in-out;
+      }
+      .mi_monitor_heart_trace, svg.mi_monitor_heart:hover .mi_monitor_heart_trace > path {
+        animation: mi_monitor_heart_draw .8s linear;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_monitor_heart_display">
+      <rect x="1.6" y="3.65" width="20.8" height="16.7" rx="3.05"/>
+    </clipPath>
+  </defs>
+  <g class="mi_monitor_heart_case">
+    <g clip-path="url(#mi_monitor_heart_display)">
+      <path fill="#22CA91" d="M1 3H23V21H1Z"/>
+      <g class="mi_monitor_heart_signal">
+        <g>
+          <path fill="#06AC79" d="M1 12H7.65L9.85 16 14 7.55 16.35 12H23V32H1Z"/>
+          <g class="mi_monitor_heart_trace" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path pathLength="100" stroke-dasharray="105 115" d="M1.6 12H7.65L9.85 16 14 7.55 16.35 12H22.4"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
