@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grid_4x4" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round">
+  <style>
+    @keyframes mi_grid_4x4_column {
+      0%, 97%, 100% { transform: none }
+      25% { transform: translateY(calc(-3.9 * var(--mi_grid_4x4_step))) rotate(-5deg) scale(1.15,.67) }
+      52% { transform: translateY(calc(.42 * var(--mi_grid_4x4_step))) rotate(2deg) scale(.93,1.05) }
+      70% { transform: translateY(calc(-.74 * var(--mi_grid_4x4_step))) rotate(-1deg) scale(1.05,.94) }
+      86% { transform: translateY(calc(.19 * var(--mi_grid_4x4_step))) scale(.98,1.018) }
+    }
+    @keyframes mi_grid_4x4_row {
+      0%, 97%, 100% { transform: none }
+      25% { transform: translateX(calc(-3.9 * var(--mi_grid_4x4_step))) rotate(-5deg) scale(.67,1.15) }
+      52% { transform: translateX(calc(.42 * var(--mi_grid_4x4_step))) rotate(2deg) scale(1.05,.93) }
+      70% { transform: translateX(calc(-.74 * var(--mi_grid_4x4_step))) rotate(-1deg) scale(.94,1.05) }
+      86% { transform: translateX(calc(.19 * var(--mi_grid_4x4_step))) scale(1.018,.98) }
+    }
+    .mi_grid_4x4_bar { --mi_grid_4x4_step: 1px }
+    .mi_grid_4x4_bar:nth-child(2) { --mi_grid_4x4_step: -1px }
+    .mi_grid_4x4_bar, .mi_grid_4x4_bar > g { transform-origin: var(--mi_grid_4x4_center) }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_grid_4x4_bar, svg.mi_grid_4x4:hover .mi_grid_4x4_bar > g {
+        animation: var(--mi_grid_4x4_motion) max(560ms, 730ms - var(--mi_grid_4x4_lag) * .75) cubic-bezier(.34,0,.24,1) var(--mi_grid_4x4_lag);
+      }
+      svg.mi_grid_4x4:hover .mi_grid_4x4_bar { transform: none !important }
+    }
+  </style>
+  <g stroke="#48B5FF" style="--mi_grid_4x4_motion:mi_grid_4x4_column">
+    <g class="mi_grid_4x4_bar" style="--mi_grid_4x4_center:6px 12px;--mi_grid_4x4_lag:0ms">
+      <g><path d="M6 2.8125V21.1875"/></g>
+    </g>
+    <g class="mi_grid_4x4_bar" style="--mi_grid_4x4_center:12px 12px;--mi_grid_4x4_lag:48ms">
+      <g><path d="M12 2.8125V21.1875"/></g>
+    </g>
+    <g class="mi_grid_4x4_bar" style="--mi_grid_4x4_center:18px 12px;--mi_grid_4x4_lag:96ms">
+      <g><path d="M18 2.8125V21.1875"/></g>
+    </g>
+  </g>
+  <g stroke="#0985F8" style="--mi_grid_4x4_motion:mi_grid_4x4_row">
+    <g class="mi_grid_4x4_bar" style="--mi_grid_4x4_center:12px 6px;--mi_grid_4x4_lag:144ms">
+      <g><path d="M2.8125 6H21.1875"/></g>
+    </g>
+    <g class="mi_grid_4x4_bar" style="--mi_grid_4x4_center:12px 12px;--mi_grid_4x4_lag:192ms">
+      <g><path d="M2.8125 12H21.1875"/></g>
+    </g>
+    <g class="mi_grid_4x4_bar" style="--mi_grid_4x4_center:12px 18px;--mi_grid_4x4_lag:240ms">
+      <g><path d="M2.8125 18H21.1875"/></g>
+    </g>
+  </g>
+</svg>
