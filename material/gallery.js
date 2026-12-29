@@ -1831,5 +1831,6 @@ const gallery = {
   "mi_sos": [6, "sos"],
   "mi_fire_extinguisher": [6, "fire_extinguisher"],
   "mi_fire_hydrant": [6, "fire_hydrant"],
-  "mi_fire_hydrant_alt": [6, "fire_hydrant_alt"]
+  "mi_fire_hydrant_alt": [6, "fire_hydrant_alt"],
+  "mi_block_flipped": [6, "block_flipped"]
 }
