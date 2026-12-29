@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_motion_photos_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_motion_photos_off_pinch {
+      0%,98%,100% { transform:scale(1) }
+      19% { transform:scale(.96,1.12) }
+      40% { transform:scale(1.09,.42) }
+      58% { transform:scale(.92,1.1) }
+      74% { transform:scale(1.03,.94) }
+      88% { transform:scale(.99,1.02) }
+    }
+    @keyframes mi_motion_photos_off_pulse {
+      0%,17%,98%,100% { transform:scale(1) }
+      32% { transform:scale(.96,1.05) }
+      49% { transform:scale(1.055,.85) }
+      65% { transform:scale(.97,1.05) }
+      82% { transform:scale(1.012,.985) }
+    }
+    @keyframes mi_motion_photos_off_strike {
+      0%,15% { transform:translateX(-12px) scale(0,.6); opacity:0 }
+      22% { transform:translateX(-11px) scale(.09,.95); opacity:1 }
+      59% { transform:translateX(.48px) scale(1.04,.94) }
+      72% { transform:translateX(-.22px) scale(.97,1.08) }
+      86% { transform:translateX(.08px) scale(1.012,.98) }
+      98%,100% { transform:translateX(0) scale(1); opacity:1 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_motion_photos_off_ring { --mi_motion_photos_off_motion:mi_motion_photos_off_pulse }
+      .mi_motion_photos_off_disk { --mi_motion_photos_off_motion:mi_motion_photos_off_pinch }
+      .mi_motion_photos_off_slash { --mi_motion_photos_off_motion:mi_motion_photos_off_strike }
+      svg.mi_motion_photos_off .mi_motion_photos_off_part > g,
+      svg.mi_motion_photos_off:hover .mi_motion_photos_off_part {
+        transform-origin:12px 12px;
+        animation:var(--mi_motion_photos_off_motion) .8s cubic-bezier(.38,0,.24,1);
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_motion_photos_off_clearance" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36">
+      <rect x="-6" y="-6" width="36" height="36" fill="white"/>
+      <g transform="rotate(45 12 12)">
+        <g class="mi_motion_photos_off_part mi_motion_photos_off_slash">
+          <g><path d="M0 12H24" stroke="black" stroke-width="4" stroke-linecap="round"/></g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_motion_photos_off_clearance)">
+    <g class="mi_motion_photos_off_part mi_motion_photos_off_ring">
+      <g><circle cx="12" cy="12" r="9.15" fill="none" stroke="#977AFF" stroke-width="2.15"/></g>
+    </g>
+    <g class="mi_motion_photos_off_part mi_motion_photos_off_disk">
+      <g><circle cx="12" cy="12" r="6.15" fill="#977AFF"/></g>
+    </g>
+  </g>
+  <g transform="rotate(45 12 12)">
+    <g class="mi_motion_photos_off_part mi_motion_photos_off_slash">
+      <g><path d="M0 12H24" stroke="#6938F5" stroke-width="2.1" stroke-linecap="round"/></g>
+    </g>
+  </g>
+</svg>
