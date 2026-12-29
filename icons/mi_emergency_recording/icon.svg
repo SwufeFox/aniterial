@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_emergency_recording">
+  <style>
+    @keyframes mi_emergency_recording_snap {
+      0%,100% { transform: none }
+      15% { transform: translateY(.7px) rotate(-3deg) scale(1.07,.88) }
+      33% { transform: translateY(-.9px) rotate(5deg) scale(.92,1.1) }
+      49% { transform: translateY(.3px) rotate(-3deg) scale(1.05,.95) }
+      65% { transform: translateY(-.3px) rotate(2deg) scale(.98,1.04) }
+      82% { transform: rotate(-1deg) scale(1.01,.99) }
+    }
+    @keyframes mi_emergency_recording_zoom {
+      0%,8%,100% { transform: none }
+      23% { transform: translateY(.45px) scale(.7,.87) }
+      40% { transform: translateY(-.45px) scale(1.12,1.22) }
+      56% { transform: translateY(.25px) scale(.87,.92) }
+      73% { transform: scale(1.06,1.08) }
+      88% { transform: scale(.98,.98) }
+    }
+    @keyframes mi_emergency_recording_alert {
+      0%,100% { transform: none }
+      13% { transform: rotate(-19deg) scale(.7) }
+      32% { transform: rotate(76deg) scale(1.26) }
+      47% { transform: rotate(48deg) scale(.86) }
+      64% { transform: rotate(-14deg) scale(1.16) }
+      79% { transform: rotate(7deg) scale(.95) }
+      91% { transform: rotate(-2deg) scale(1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_emergency_recording_body, svg.mi_emergency_recording:hover .mi_emergency_recording_body > g {
+        transform-origin: 9.65px 12px;
+        animation: mi_emergency_recording_snap .8s ease-in-out;
+      }
+      .mi_emergency_recording_lens, svg.mi_emergency_recording:hover .mi_emergency_recording_lens > g {
+        transform-origin: 17px 12px;
+        animation: mi_emergency_recording_zoom .8s ease-in-out;
+      }
+      .mi_emergency_recording_star, svg.mi_emergency_recording:hover .mi_emergency_recording_star > g {
+        transform-origin: 9.65px 12px;
+        animation: mi_emergency_recording_alert .8s cubic-bezier(.3,0,.27,1);
+      }
+      svg.mi_emergency_recording:hover .mi_emergency_recording_load { transform: none !important }
+    }
+  </style>
+  <g class="mi_emergency_recording_lens mi_emergency_recording_load">
+    <g>
+      <path fill="#E52450" d="M15.5 10.6 20.7 7.52C21.48 7.06 22.35 7.61 22.35 8.54V15.46C22.35 16.39 21.48 16.94 20.7 16.48L15.5 13.4Z"/>
+    </g>
+  </g>
+  <g class="mi_emergency_recording_body mi_emergency_recording_load">
+    <g>
+      <rect x="1.7" y="4" width="15.9" height="16" rx="3.15" fill="#FF4769"/>
+      <g class="mi_emergency_recording_star mi_emergency_recording_load">
+        <g>
+          <path d="M9.65 7.8V16.2M6.01 9.9 13.29 14.1M6.01 14.1 13.29 9.9" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1188,5 +1188,6 @@ const gallery = {
   "mi_fiber_new": [4, "fiber_new"],
   "mi_fiber_pin": [4, "fiber_pin"],
   "mi_fiber_manual_record": [4, "fiber_manual_record"],
-  "mi_fiber_smart_record": [4, "fiber_smart_record"]
+  "mi_fiber_smart_record": [4, "fiber_smart_record"],
+  "mi_emergency_recording": [4, "emergency_recording"]
 }
