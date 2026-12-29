@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_house_siding" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    .mi_house_siding_frame { --mi_house_siding_motion: mi_house_siding_settle; transform-origin: 12px 21.25px }
+    .mi_house_siding_base { --mi_house_siding_motion: mi_house_siding_first; transform-origin: 12px 18.9px }
+    .mi_house_siding_mid { --mi_house_siding_motion: mi_house_siding_second; transform-origin: 12px 14.45px }
+    .mi_house_siding_top { --mi_house_siding_motion: mi_house_siding_third; transform-origin: 12px 10px }
+    .mi_house_siding_roof { --mi_house_siding_motion: mi_house_siding_spring; transform-origin: 12px 11px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_house_siding .mi_house_siding_start,
+      svg.mi_house_siding:hover .mi_house_siding_replay {
+        animation: var(--mi_house_siding_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_house_siding_settle {
+      0% { transform: translateY(-.55px) }
+      17% { transform: scale(1.016,.957) }
+      29% { transform: scale(.995,1.012) }
+      42%,55% { transform: none }
+      66% { transform: scale(1.012,.975) }
+      79% { transform: scale(.998,1.006) }
+      93%,100% { transform: none }
+    }
+    @keyframes mi_house_siding_first {
+      0% { transform: translateY(-2.15px) scaleY(.9) }
+      22% { transform: translateY(.27px) scaleY(.88) }
+      32% { transform: translateY(-.16px) scaleY(1.04) }
+      43%,100% { transform: none }
+    }
+    @keyframes mi_house_siding_second {
+      0%,13% { transform: translateY(-1.75px) scaleY(.9) }
+      35% { transform: translateY(.26px) scaleY(.88) }
+      45% { transform: translateY(-.16px) scaleY(1.04) }
+      56%,100% { transform: none }
+    }
+    @keyframes mi_house_siding_third {
+      0%,26% { transform: translateY(-1.05px) scaleY(.93) }
+      48% { transform: translateY(.22px) scaleY(.9) }
+      57% { transform: translateY(-.13px) scaleY(1.03) }
+      69%,100% { transform: none }
+    }
+    @keyframes mi_house_siding_spring {
+      0%,37% { transform: none }
+      51% { transform: translateY(-.59px) scale(.987,1.018) }
+      66% { transform: translateY(.23px) scale(1.026,.931) }
+      79% { transform: translateY(-.13px) scale(.992,1.026) }
+      90% { transform: scale(1.004,.992) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_house_siding_frame mi_house_siding_start">
+    <g class="mi_house_siding_frame mi_house_siding_replay">
+      <g class="mi_house_siding_base mi_house_siding_start">
+        <g class="mi_house_siding_base mi_house_siding_replay">
+          <rect x="5.25" y="16.55" width="13.5" height="2.35" rx=".65"/>
+        </g>
+      </g>
+      <g class="mi_house_siding_mid mi_house_siding_start">
+        <g class="mi_house_siding_mid mi_house_siding_replay">
+          <rect x="5.25" y="12.1" width="13.5" height="2.35" rx=".65"/>
+        </g>
+      </g>
+      <g class="mi_house_siding_top mi_house_siding_start">
+        <g class="mi_house_siding_top mi_house_siding_replay">
+          <rect x="6.1" y="7.65" width="11.8" height="2.35" rx=".65"/>
+        </g>
+      </g>
+      <g fill="#0875EB">
+        <rect x="4" y="8.65" width="2.4" height="12.6" rx="1.2"/>
+        <rect x="17.6" y="8.65" width="2.4" height="12.6" rx="1.2"/>
+      </g>
+      <g class="mi_house_siding_roof mi_house_siding_start">
+        <g class="mi_house_siding_roof mi_house_siding_replay">
+          <path d="M1.86 10.43 10.91 2.5Q12 1.54 13.09 2.5L22.14 10.43C22.82 11.03 22.47 12 21.54 12H20L12.35 5.23Q12 4.92 11.65 5.23L4 12H2.46C1.53 12 1.18 11.03 1.86 10.43Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
