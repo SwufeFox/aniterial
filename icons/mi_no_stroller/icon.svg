@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_no_stroller" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_no_stroller_roll { --mi_no_stroller_action:mi_no_stroller_roll; transform-origin:11px 20px }
+    .mi_no_stroller_seat { --mi_no_stroller_action:mi_no_stroller_brake; transform-origin:11px 16.6px }
+    .mi_no_stroller_hood { --mi_no_stroller_action:mi_no_stroller_fold; transform-origin:9.4px 9px }
+    .mi_no_stroller_handle { --mi_no_stroller_action:mi_no_stroller_flex; transform-origin:15.76px 5.91px }
+    .mi_no_stroller_front { --mi_no_stroller_action:mi_no_stroller_front; transform-origin:5.85px 22.02px }
+    .mi_no_stroller_rear { --mi_no_stroller_action:mi_no_stroller_rear; transform-origin:13.35px 22.02px }
+    .mi_no_stroller_slash { --mi_no_stroller_action:mi_no_stroller_sweep; transform-origin:3.15px 3.05px }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_no_stroller .mi_no_stroller_play, svg.mi_no_stroller:hover .mi_no_stroller_replay {
+        animation:var(--mi_no_stroller_action) .8s cubic-bezier(.34,0,.24,1)
+      }
+    }
+    @keyframes mi_no_stroller_roll {
+      0% { transform:translateX(.76px) }
+      35% { transform:translateX(-1.42px) }
+      67% { transform:translateX(.16px) }
+      83% { transform:translateX(-.07px) }
+      100% { transform:translateX(0) }
+    }
+    @keyframes mi_no_stroller_brake {
+      0%,100% { transform:rotate(0) scale(1) }
+      23% { transform:rotate(1.6deg) scale(.99,1.02) }
+      40% { transform:rotate(-4.4deg) scale(1.035,.905) }
+      62% { transform:rotate(1.9deg) scale(.985,1.034) }
+      81% { transform:rotate(-.65deg) scale(1.008,.99) }
+    }
+    @keyframes mi_no_stroller_fold {
+      0%,100% { transform:rotate(0) }
+      24% { transform:rotate(5deg) }
+      45% { transform:rotate(-10deg) }
+      65% { transform:rotate(4deg) }
+      85% { transform:rotate(-1.4deg) }
+    }
+    @keyframes mi_no_stroller_flex {
+      0%,100% { transform:rotate(0) }
+      27% { transform:rotate(5deg) }
+      43% { transform:rotate(-8deg) }
+      63% { transform:rotate(3.5deg) }
+      82% { transform:rotate(-1.5deg) }
+    }
+    @keyframes mi_no_stroller_front {
+      0%,24%,100% { transform:scale(1) }
+      36% { transform:scale(1.15,.82) }
+      53% { transform:scale(.94,1.07) }
+      69% { transform:scale(1.03,.965) }
+    }
+    @keyframes mi_no_stroller_rear {
+      0%,28%,100% { transform:translateY(0) scale(1) }
+      41% { transform:translateY(-.56px) scale(.96,1.035) }
+      54% { transform:translateY(0) scale(1.12,.87) }
+      73% { transform:translateY(0) scale(.98,1.025) }
+    }
+    @keyframes mi_no_stroller_sweep {
+      0%,31% { stroke-dashoffset:29; transform:scale(1) }
+      72% { stroke-dashoffset:0; transform:scale(1.033) }
+      85% { stroke-dashoffset:0; transform:scale(.985) }
+      100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_no_stroller_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_no_stroller_slash mi_no_stroller_play">
+        <g class="mi_no_stroller_slash mi_no_stroller_replay">
+          <path d="M3.15 3.05 20.95 20.85" stroke="black" stroke-width="4.56" stroke-linecap="round" stroke-dasharray="27 32"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g fill="#FF4769" mask="url(#mi_no_stroller_gap)">
+    <g class="mi_no_stroller_roll mi_no_stroller_play">
+      <g class="mi_no_stroller_roll mi_no_stroller_replay">
+        <g class="mi_no_stroller_seat mi_no_stroller_play">
+          <g class="mi_no_stroller_seat mi_no_stroller_replay">
+            <g class="mi_no_stroller_hood mi_no_stroller_play">
+              <g class="mi_no_stroller_hood mi_no_stroller_replay">
+                <path d="M6.67 2.52C8.85 1.5 11.81 1.52 13.89 2.56Q14.95 3.03 14.16 3.94L11.04 7.55Q10.69 7.96 10.07 7.24L6.51 3.65Q5.94 3.04 6.67 2.52Z"/>
+              </g>
+            </g>
+            <path d="M5.72 14.87 15.59 4.56Q16.06 4.07 16.62 4.55L17.25 5.35V15.07Q17.25 16.6 15.72 16.6H6.5C5.56 16.6 5.06 15.56 5.72 14.87Z"/>
+            <g class="mi_no_stroller_handle mi_no_stroller_play">
+              <g class="mi_no_stroller_handle mi_no_stroller_replay">
+                <path d="M15.76 5.91 17.7 3.88C18.99 2.52 21.22 3.32 21.22 5.23" fill="none" stroke="#FF4769" stroke-width="2.1" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="mi_no_stroller_front mi_no_stroller_play">
+          <g class="mi_no_stroller_front mi_no_stroller_replay">
+            <circle cx="5.85" cy="19.87" r="2.15"/>
+          </g>
+        </g>
+        <g class="mi_no_stroller_rear mi_no_stroller_play">
+          <g class="mi_no_stroller_rear mi_no_stroller_replay">
+            <circle cx="13.35" cy="19.87" r="2.15"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_no_stroller_slash mi_no_stroller_play">
+    <g class="mi_no_stroller_slash mi_no_stroller_replay">
+      <path d="M3.15 3.05 20.95 20.85" stroke="#DE2859" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="27 32"/>
+    </g>
+  </g>
+</svg>
