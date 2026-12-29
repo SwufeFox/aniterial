@@ -1689,5 +1689,6 @@ const gallery = {
   "mi_checkroom": [7, "checkroom"],
   "mi_dry_cleaning": [7, "dry_cleaning"],
   "mi_smoke_free": [7, "smoke_free"],
-  "mi_smoking_rooms": [7, "smoking_rooms"]
+  "mi_smoking_rooms": [7, "smoking_rooms"],
+  "mi_vaping_rooms": [7, "vaping_rooms"]
 }
