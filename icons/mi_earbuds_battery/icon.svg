@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_earbuds_battery" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_earbuds_battery .cell { --motion: mi_earbuds_battery_cell; --pivot: 19.3px 18.45px }
+      svg.mi_earbuds_battery .level { --motion: mi_earbuds_battery_level; --pivot: 19.3px 18.45px }
+      svg.mi_earbuds_battery .low { --motion: mi_earbuds_battery_low; --pivot: 13.55px 16.15px }
+      svg.mi_earbuds_battery .high { --motion: mi_earbuds_battery_high; --pivot: 2.45px 7.85px }
+      svg.mi_earbuds_battery .part > g, svg.mi_earbuds_battery:hover .part {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_earbuds_battery_level {
+      0%,8% { transform: scaleY(.1) }
+      49%,100% { transform: scaleY(1) }
+    }
+    @keyframes mi_earbuds_battery_cell {
+      0%,78%,100% { transform: none }
+      13% { transform: scale(1.08,.9) }
+      41% { transform: scale(.95,1.09) }
+      56% { transform: scale(1.04,.95) }
+      68% { transform: scale(.99,1.02) }
+    }
+    @keyframes mi_earbuds_battery_low {
+      0%,25%,81%,100% { transform: none }
+      35% { transform: translateY(-.5px) scale(1.09,.85) }
+      49% { transform: translateY(1.45px) scale(.93,1.14) }
+      61% { transform: translateY(-.39px) scale(1.05,.93) }
+      71% { transform: translateY(.16px) scale(.98,1.03) }
+    }
+    @keyframes mi_earbuds_battery_high {
+      0%,41%,100% { transform: none }
+      51% { transform: translateY(.5px) scale(1.09,.85) }
+      66% { transform: translateY(-1.45px) scale(.93,1.14) }
+      79% { transform: translateY(.39px) scale(1.05,.93) }
+      90% { transform: translateY(-.16px) scale(.98,1.03) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#C7114B" stroke-width="1.7" stroke-linecap="round" fill="none">
+    <path d="M2.45 11.4v3.4a2.775 2.775 0 0 0 5.55 0V9.2a2.775 2.775 0 0 1 5.55 0v3.4"/>
+    <g class="part high">
+      <g>
+        <path d="M2.45 7.85v5.4"/>
+        <circle cx="3.8" cy="7.85" r="2.3" stroke="none" fill="#FF4769"/>
+      </g>
+    </g>
+    <g class="part low">
+      <g>
+        <path d="M13.55 16.15v-5.4"/>
+        <circle cx="12.2" cy="16.15" r="2.3" stroke="none" fill="#FF4769"/>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="mi_earbuds_battery_shell">
+      <path d="M18 6.8v-.65q0-.6.6-.6H20q.6 0 .6.6v.65h.55q1.35 0 1.35 1.35v8.95q0 1.35-1.35 1.35h-3.7q-1.35 0-1.35-1.35V8.15q0-1.35 1.35-1.35Z"/>
+    </clipPath>
+  </defs>
+  <g class="part cell">
+    <g clip-path="url(#mi_earbuds_battery_shell)">
+      <rect x="15" y="4" width="8" height="16"/>
+      <g class="part level">
+        <g>
+          <rect x="15" y="4" width="8" height="16" fill="#CF0050"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
