@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_web" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_web .window { transform-origin:12px 12px; --web-motion:mi_web_window }
+    svg.mi_web .upper { transform-origin:4.8px 10.7px; --web-motion:mi_web_upper }
+    svg.mi_web .lower { transform-origin:4.8px 16.5px; --web-motion:mi_web_lower }
+    svg.mi_web .rail { transform-origin:18.4px 10px; --web-motion:mi_web_rail }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_web .load, svg.mi_web:hover .replay {
+        animation:var(--web-motion) .8s cubic-bezier(.36,0,.25,1) both
+      }
+    }
+    @keyframes mi_web_window {
+      0%,100% { transform:none }
+      15% { transform:translateY(.7px) scale(1.04,.84) }
+      34% { transform:translateY(-.55px) scale(.96,1.08) }
+      53% { transform:translateY(.15px) scale(1.03,.97) }
+      71% { transform:translateY(-.2px) scale(.99,1.025) }
+      84% { transform:translateY(.1px) scale(1.01,.99) }
+    }
+    @keyframes mi_web_upper {
+      0%,72%,100% { transform:none }
+      15% { transform:translateY(-.6px) scale(.23,.64) }
+      39% { transform:scale(1.09,.92) }
+      51% { transform:scale(.95,1.07) }
+      62% { transform:scale(1.02,.98) }
+    }
+    @keyframes mi_web_lower {
+      0%,85%,100% { transform:none }
+      21%,28% { transform:translateY(-1px) scale(.23,.64) }
+      52% { transform:scale(1.09,.92) }
+      64% { transform:scale(.95,1.07) }
+      75% { transform:scale(1.02,.98) }
+    }
+    @keyframes mi_web_rail {
+      0%,100% { transform:none }
+      26%,40% { transform:translateY(-.5px) scale(.61,.26) }
+      66% { transform:scale(.91,1.1) }
+      79% { transform:scale(1.09,.94) }
+      90% { transform:scale(.98,1.02) }
+    }
+  </style>
+  <g class="window load" fill="#fff">
+    <g class="window replay">
+      <rect x="1.5" y="3.5" width="21" height="17" rx="3.9" fill="#339CFF"/>
+      <g class="upper load">
+        <g class="upper replay">
+          <rect x="3.5" y="8.7" width="11" height="4" rx="1.25"/>
+        </g>
+      </g>
+      <g class="lower load">
+        <g class="lower replay">
+          <rect x="3.5" y="14.5" width="11" height="4" rx="1.25"/>
+        </g>
+      </g>
+      <g class="rail load">
+        <g class="rail replay">
+          <rect x="16.3" y="8.7" width="4.2" height="9.8" rx="1.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

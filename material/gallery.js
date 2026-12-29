@@ -575,5 +575,6 @@ const gallery = {
   "mi_display_settings": [5, "display_settings"],
   "mi_settings_overscan": [5, "settings_overscan"],
   "mi_settings_voice": [5, "settings_voice"],
-  "mi_build_circle": [1, "build_circle"]
+  "mi_build_circle": [1, "build_circle"],
+  "mi_web": [5, "web"]
 }
