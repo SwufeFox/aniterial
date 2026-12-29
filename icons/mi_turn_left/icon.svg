@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_turn_left" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Turn left">
+  <style>
+    @keyframes mi_turn_left_bend {
+      0% { stroke-dashoffset: 26.5 }
+      24% { stroke-dashoffset: 17.5 }
+      36% { stroke-dashoffset: 12.5 }
+      50% { stroke-dashoffset: 6.5 }
+      58%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_turn_left_slide {
+      0%, 24% { opacity: 0; transform: translateX(11.75px) scale(.22,.14) }
+      36% { opacity: 1; transform: translateX(6.6px) scale(.94,.72) }
+      50% { transform: translateX(.1px) scale(1.16,.86) }
+      58% { transform: translateX(-1.15px) scale(1.06,.98) }
+      71% { transform: translateX(.52px) scale(.9,1.11) }
+      84% { transform: translateX(-.19px) scale(1.04,.97) }
+      100% { opacity: 1; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_turn_left .bend, svg.mi_turn_left:hover .bend-replay {
+        animation: mi_turn_left_bend .8s linear;
+      }
+      .mi_turn_left .tip, svg.mi_turn_left:hover .tip-replay {
+        transform-origin: 4.25px 9.75px;
+        animation: mi_turn_left_slide .8s cubic-bezier(.3,0,.36,1);
+      }
+      svg.mi_turn_left:hover .tip {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <g class="bend" stroke="#22CA91" stroke-dasharray="28 28">
+      <g class="bend-replay">
+        <path d="M19.75 18.25V12.75A3 3 0 0 0 16.75 9.75H5.8"/>
+      </g>
+    </g>
+    <g class="tip" stroke="#08B67F">
+      <g class="tip-replay">
+        <path d="M8.25 5.75 4.25 9.75 8.25 13.75"/>
+      </g>
+    </g>
+  </g>
+</svg>
