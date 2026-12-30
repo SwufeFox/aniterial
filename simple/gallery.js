@@ -399,5 +399,6 @@ const simpleIcons = {
 "si_bambulab":{"title":"Bambu Lab","slug":"bambulab","hex":"00AE42","source":"https://bambulab.com","group":4,"jelly":"Sprout"},
 "si_bandcamp":{"title":"Bandcamp","slug":"bandcamp","hex":"408294","source":"https://bandcamp.com/buttons","group":5,"jelly":"Gem"},
 "si_bandlab":{"title":"BandLab","slug":"bandlab","hex":"F12C18","source":"https://www.bandlab.com","group":1,"jelly":"Volume"},
-"si_bandsintown":{"title":"Bandsintown","slug":"bandsintown","hex":"00CEC8","source":"https://www.company.bandsintown.com/brand-assets","group":5,"jelly":"Activity"}
+"si_bandsintown":{"title":"Bandsintown","slug":"bandsintown","hex":"00CEC8","source":"https://www.company.bandsintown.com/brand-assets","group":5,"jelly":"Activity"},
+"si_bankofamerica":{"title":"Bank of America","slug":"bankofamerica","hex":"012169","source":"https://www.bankofamerica.com","group":5,"jelly":"Checkpoint"}
 }
