@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dunked" width="128" height="128" viewBox="0 0 24 24" fill="#209FDE">
+  <style>
+    .si_dunked_ball { transform-origin: 7.15px 22.25px; --si_dunked_move: si_dunked_drop }
+    .si_dunked_post { transform-origin: 17.1px 22.25px; --si_dunked_move: si_dunked_kick }
+    .si_dunked_base { transform-origin: 17.1px 16.9px; --si_dunked_move: si_dunked_swell }
+    .si_dunked_once, svg.si_dunked:hover .si_dunked_again {
+      animation: var(--si_dunked_move) 800ms ease-in-out;
+    }
+    svg.si_dunked:hover .si_dunked_once { transform: none !important }
+    @keyframes si_dunked_drop {
+      0%, 95%, 100% { transform: none }
+      7% { transform: scale(1.11,.83); animation-timing-function: ease-in }
+      12% { transform: translateY(-2.8px) scale(.89,1.19); animation-timing-function: ease-out }
+      28% { transform: translateY(-11.9px) scale(1.04,.96); animation-timing-function: ease-in }
+      48% { transform: scale(.87,1.22); animation-timing-function: ease-out }
+      53% { transform: translateX(-.25px) scale(1.23,.68); animation-timing-function: ease-in }
+      57% { transform: translateY(-.5px) scale(.93,1.12); animation-timing-function: ease-out }
+      68% { transform: translateY(-3.35px) scale(1.035,.96); animation-timing-function: ease-in }
+      80% { transform: scale(.97,1.06) }
+      84% { transform: scale(1.09,.87) }
+      90% { transform: scale(.98,1.035) }
+    }
+    @keyframes si_dunked_kick {
+      0%, 48%, 94%, 100% { transform: none }
+      57% { transform: skewX(-6deg) scale(1.065,.85) }
+      69% { transform: skewX(2deg) scale(.98,1.04) }
+      83% { transform: skewX(-1.5deg) scale(1.02,.957) }
+    }
+    @keyframes si_dunked_swell {
+      0%, 51%, 100% { transform: none }
+      63% { transform: translateY(-2.5px) rotate(19deg) }
+      76% { transform: translateY(.65px) rotate(-9deg) }
+      88% { transform: translateY(-.55px) rotate(4deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_dunked_once, svg.si_dunked:hover .si_dunked_again { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_dunked_stem">
+      <path d="M13.5 2.35Q13.5 1.75 14.1 1.75H17.1a3.6 3.6 0 0 1 3.6 3.6v16.3q0 .6-.6.6h-3a3.6 3.6 0 0 1-3.6-3.6Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_dunked_ball si_dunked_once">
+    <g class="si_dunked_ball si_dunked_again">
+      <circle cx="7.15" cy="18.4" r="3.85"/>
+    </g>
+  </g>
+  <g class="si_dunked_post si_dunked_once">
+    <g class="si_dunked_post si_dunked_again">
+      <g clip-path="url(#si_dunked_stem)">
+        <path d="M12 1H22V23H12Z"/>
+        <g class="si_dunked_base si_dunked_once">
+          <g class="si_dunked_base si_dunked_again">
+            <path fill="#465FF4" d="M7 19C14 19 20 17 23 11H27V30H7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
