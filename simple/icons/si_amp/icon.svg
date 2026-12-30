@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_amp" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_amp g { transform-origin: 12px 12px }
+    @keyframes si_amp_charge {
+      0%, 100% { transform: none }
+      16% { transform: translate(.46px,-.96px) scale(1.12,.8) }
+      37% { transform: translate(-.29px,.59px) scale(.96,1.095) }
+      48% { transform: translate(-.39px,.84px) scale(1.12,.84) }
+      64% { transform: translate(.14px,-.34px) scale(.97,1.055) }
+      80% { transform: translate(-.06px,.12px) scale(1.016,.98) }
+    }
+    @keyframes si_amp_spring {
+      0%, 100% { transform: none }
+      19% { transform: scale(1.04,.915) }
+      38% { transform: scale(.95,1.05) }
+      49% { transform: scale(1.05,.9) }
+      66% { transform: scale(.977,1.035) }
+      83% { transform: scale(1.012,.986) }
+    }
+    @keyframes si_amp_pulse {
+      0%, 100% { transform: none }
+      9% { transform: translateY(2px) }
+      9.1% { transform: translateY(-17px) }
+      42% { transform: translateY(.84px) }
+      55% { transform: translateY(-.76px) }
+      72% { transform: translateY(.22px) }
+      87% { transform: translateY(-.06px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_amp_disc, svg.si_amp:hover .si_amp_disc_replay { animation: si_amp_spring .8s ease-in-out }
+      .si_amp_bolt, svg.si_amp:hover .si_amp_bolt_replay { animation: si_amp_charge .8s ease-in-out }
+      .si_amp_gold, svg.si_amp:hover .si_amp_gold_replay { animation: si_amp_pulse .8s cubic-bezier(.36,0,.4,1) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_amp_cut">
+      <path d="M12.93 5.73Q13.19 5.3 13.66 5.3H13.83Q14.44 5.3 14.31 5.96L13.35 10.08Q13.3 10.34 13.56 10.34H15.16C15.83 10.34 16.09 10.89 15.73 11.47L11.07 18.27Q10.81 18.7 10.34 18.7H10.17Q9.56 18.7 9.69 18.04L10.65 13.92Q10.7 13.66 10.44 13.66H8.84C8.17 13.66 7.91 13.11 8.27 12.53Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_amp_disc">
+    <g class="si_amp_disc_replay">
+      <circle cx="12" cy="12" r="10.25" fill="#005af0"/>
+    </g>
+  </g>
+  <g class="si_amp_bolt">
+    <g class="si_amp_bolt_replay">
+      <g clip-path="url(#si_amp_cut)">
+        <rect x="7" y="5" width="10" height="14" fill="#fff"/>
+        <g class="si_amp_gold">
+          <g class="si_amp_gold_replay">
+            <rect x="7" y="17.1" width="10" height="4.6" fill="#ffc64c"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
