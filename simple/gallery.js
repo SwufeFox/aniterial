@@ -623,5 +623,6 @@ const simpleIcons = {
 "si_civicrm":{"title":"CiviCRM","slug":"civicrm","hex":"81C459","source":"https://civicrm.org/trademark","group":4,"jelly":"Repost"},
 "si_civo":{"title":"Civo","slug":"civo","hex":"239DFF","source":"https://www.civo.com/brand-assets","guidelines":"https://www.civo.com/brand-assets","group":5,"jelly":"Connect"},
 "si_clarifai":{"title":"Clarifai","slug":"clarifai","hex":"1955FF","source":"https://www.clarifai.com","group":5,"jelly":"RunLog"},
-"si_claris":{"title":"Claris","slug":"claris","hex":"000000","source":"https://www.claris.com","group":8,"jelly":"Gem"}
+"si_claris":{"title":"Claris","slug":"claris","hex":"000000","source":"https://www.claris.com","group":8,"jelly":"Gem"},
+"si_clarivate":{"title":"Clarivate","slug":"clarivate","hex":"93FF9E","source":"https://clarivate.com","group":4,"jelly":"Status"}
 }

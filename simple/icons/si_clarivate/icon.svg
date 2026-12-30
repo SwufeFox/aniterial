@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_clarivate">
+  <style>
+    .si_clarivate_start,.si_clarivate_replay { transform-origin:12px 12px }
+    .si_clarivate_start,svg.si_clarivate:hover .si_clarivate_replay {
+      animation:si_clarivate_orbit 680ms ease-in-out var(--si_clarivate_beat,0ms) backwards
+    }
+    @keyframes si_clarivate_orbit {
+      0% { transform:rotate(-120deg) }
+      14% { transform:rotate(-128deg) scale(.975,.8); animation-timing-function:cubic-bezier(.42,0,.72,.5) }
+      38% { transform:rotate(-76deg) scale(1.01,.67); animation-timing-function:cubic-bezier(.26,.4,.55,1) }
+      67% { transform:rotate(5deg) scale(.955,1.055) }
+      82% { transform:rotate(-2deg) scale(1.015,.965) }
+      94% { transform:rotate(.5deg) scale(.996,1.009) }
+      100% { transform:rotate(0) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_clarivate_start,svg.si_clarivate:hover .si_clarivate_replay { animation:none }
+    }
+  </style>
+  <defs>
+    <g id="si_clarivate_band">
+      <path fill="#16ca84" d="M2.54 8.55
+        Q2.72 7.53 3 6.6
+        C3.18 6 3.52 5.68 4.16 5.6
+        Q6 5.37 8.08 5.52
+        Q9.15 5.6 8.79 6.66
+        C7.59 10.15 7.59 13.85 8.79 17.34
+        Q9.15 18.4 8.08 18.48
+        Q6 18.63 4.16 18.4
+        C3.52 18.32 3.18 18 3 17.4
+        Q2.72 16.47 2.54 15.45
+        Q1.94 12 2.54 8.55Z"/>
+      <path fill="#00966e" d="M2.54 8.55
+        Q2.72 7.53 3 6.6
+        C3.18 6 3.52 5.68 4.16 5.6
+        Q6 5.37 8.08 5.52
+        Q9.15 5.6 8.79 6.66
+        C7.35 8.32 5.13 9.02 2.54 8.55Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(120 12 12)">
+    <g class="si_clarivate_start">
+      <g class="si_clarivate_replay"><use href="#si_clarivate_band"/></g>
+    </g>
+  </g>
+  <g transform="rotate(240 12 12)" style="--si_clarivate_beat:60ms">
+    <g class="si_clarivate_start">
+      <g class="si_clarivate_replay"><use href="#si_clarivate_band"/></g>
+    </g>
+  </g>
+  <g class="si_clarivate_start" style="--si_clarivate_beat:120ms">
+    <g class="si_clarivate_replay"><use href="#si_clarivate_band"/></g>
+  </g>
+</svg>
