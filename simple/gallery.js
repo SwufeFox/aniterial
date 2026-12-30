@@ -618,5 +618,6 @@ const simpleIcons = {
 "si_circuitverse":{"title":"CircuitVerse","slug":"circuitverse","hex":"42B883","source":"https://circuitverse.org","group":4,"jelly":"Activity"},
 "si_cirrusci":{"title":"Cirrus CI","slug":"cirrusci","hex":"4051B5","source":"https://cirrus-ci.org","group":5,"jelly":"Workflow"},
 "si_cisco":{"title":"Cisco","slug":"cisco","hex":"1BA0D7","source":"https://www.cisco.com","group":5,"jelly":"Mic"},
-"si_citrix":{"title":"Citrix","slug":"citrix","hex":"452170","source":"https://brand.citrix.com","group":6,"jelly":"Code"}
+"si_citrix":{"title":"Citrix","slug":"citrix","hex":"452170","source":"https://brand.citrix.com","group":6,"jelly":"Code"},
+"si_citroen":{"title":"Citroën","slug":"citroen","hex":"DA291C","source":"https://www.stellantis.com/en/brands/citroen","group":1,"jelly":"Close"}
 }

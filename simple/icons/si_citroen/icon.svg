@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_citroen" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_citroen_frame, .si_citroen_frame > g { transform-origin: 12px 12px }
+    .si_citroen_upper, .si_citroen_upper > g { transform-origin: 12px 9px }
+    .si_citroen_lower, .si_citroen_lower > g { transform-origin: 12px 13.85px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_citroen_frame, svg.si_citroen:hover .si_citroen_frame > g { animation: si_citroen_spring 750ms ease-in-out }
+      .si_citroen_upper, svg.si_citroen:hover .si_citroen_upper > g { animation: si_citroen_lead 800ms cubic-bezier(.4,0,.25,1) }
+      .si_citroen_lower, svg.si_citroen:hover .si_citroen_lower > g { animation: si_citroen_follow 800ms cubic-bezier(.4,0,.25,1) }
+    }
+    @keyframes si_citroen_spring {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.68px) scale(1.065,.9) }
+      33% { transform: translateY(-.25px) scale(.955,1.05) }
+      46% { transform: translateY(-.55px) scale(.988,1.024) }
+      59% { transform: translateY(.42px) scale(1.04,.946) }
+      77% { transform: translateY(-.16px) scale(.986,1.019) }
+      91% { transform: scale(1.005,.994) }
+    }
+    @keyframes si_citroen_lead {
+      0%, 100% { transform: none }
+      12% { transform: translateY(.48px) }
+      28% { transform: translateY(-1.18px) }
+      39% { transform: translateY(-1.05px) }
+      54% { transform: translateY(.32px) }
+      70% { transform: translateY(-.23px) }
+      86% { transform: translateY(.07px) }
+    }
+    @keyframes si_citroen_follow {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.86px) }
+      24% { transform: translateY(.68px) }
+      39% { transform: translateY(-1.42px) }
+      56% { transform: translateY(.45px) }
+      72% { transform: translateY(-.29px) }
+      88% { transform: translateY(.1px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_citroen_inner">
+      <ellipse cx="12" cy="12" rx="7.8" ry="9.75"/>
+    </clipPath>
+  </defs>
+  <g class="si_citroen_frame">
+    <g>
+      <g clip-path="url(#si_citroen_inner)" fill="#FF4863">
+        <g class="si_citroen_upper">
+          <g>
+            <path d="M2.5 12.48 10.98 6.26Q12 5.51 13.02 6.26L21.5 12.48V15L12.45 8.36Q12 8.03 11.55 8.36L2.5 15Z"/>
+          </g>
+        </g>
+        <g class="si_citroen_lower">
+          <g>
+            <path d="M2.5 17.33 10.98 11.11Q12 10.36 13.02 11.11L21.5 17.33V19.85L12.45 13.21Q12 12.88 11.55 13.21L2.5 19.85Z"/>
+          </g>
+        </g>
+      </g>
+      <ellipse cx="12" cy="12" rx="7.8" ry="9.75" fill="none" stroke="#ED143C" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>
