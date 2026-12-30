@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_plagiarism" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_plagiarism_scan {
+      0%, 95%, 100% { transform: none }
+      21% { transform: translate(-2px,-1.75px) rotate(-11deg) scale(.96) }
+      51% { transform: translate(2.3px,.12px) rotate(9deg) scale(1.04) }
+      69% { transform: translate(-.62px,.62px) rotate(-4deg) scale(1.09,.95) }
+      82% { transform: translate(.18px,-.22px) rotate(1deg) scale(.98,1.04) }
+    }
+    @keyframes mi_plagiarism_paper {
+      0%, 8%, 97%, 100% { transform: none }
+      27% { transform: translate(.18px,.22px) rotate(1.8deg) scale(1.02,.98) }
+      57% { transform: translate(-.18px,-.14px) rotate(-1.6deg) scale(.99,1.016) }
+      73% { transform: translateY(.25px) rotate(.7deg) scale(1.034,.955) }
+      86% { transform: rotate(-.25deg) scale(.99,1.012) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_plagiarism_sheet, svg.mi_plagiarism:hover .mi_plagiarism_sheet > g {
+        transform-origin: 12px 12px;
+        animation: mi_plagiarism_paper .8s ease-in-out;
+      }
+      .mi_plagiarism_glass, svg.mi_plagiarism:hover .mi_plagiarism_glass > g {
+        transform-origin: 11.15px 13.95px;
+        animation: mi_plagiarism_scan .8s cubic-bezier(.36,0,.23,1);
+      }
+    }
+  </style>
+  <g class="mi_plagiarism_sheet">
+    <g>
+      <path fill="#339CFF" d="M7.35 1.65h6.6l6.65 6.65v10.1c0 2.57-1.38 3.95-3.95 3.95h-9.3c-2.57 0-3.95-1.38-3.95-3.95V5.6c0-2.57 1.38-3.95 3.95-3.95Z"/>
+      <path fill="#A3D2FF" d="M13.95 1.65c1.1 0 1.95.38 2.75 1.18l2.72 2.72c.8.8 1.18 1.65 1.18 2.75h-4.2c-1.62 0-2.45-.83-2.45-2.45Z"/>
+    </g>
+  </g>
+  <g class="mi_plagiarism_glass" fill="none" stroke="#FFF" stroke-width="2.1" stroke-linecap="round">
+    <g>
+      <circle cx="11.15" cy="13.95" r="2.8"/>
+      <path d="M13.15 15.95l2 2"/>
+    </g>
+  </g>
+</svg>

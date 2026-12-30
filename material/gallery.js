@@ -2034,5 +2034,6 @@ const gallery = {
   "mi_dynamic_feed": [2, "dynamic_feed"],
   "mi_dynamic_form": [2, "dynamic_form"],
   "mi_feed": [2, "feed"],
-  "mi_grading": [2, "grading"]
+  "mi_grading": [2, "grading"],
+  "mi_plagiarism": [2, "plagiarism"]
 }
