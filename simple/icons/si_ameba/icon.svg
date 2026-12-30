@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ameba" width="128" height="128" viewBox="0 0 24 24" fill="#00A16B">
+  <style>
+    .si_ameba_rise { transform-origin: 12px 15px; --si_ameba_motion: si_ameba_rise }
+    .si_ameba_ink { transform-origin: 12px 15px; --si_ameba_motion: si_ameba_ink }
+    .si_ameba_stem { transform-origin: 12px 9px; --si_ameba_motion: si_ameba_stem }
+    .si_ameba_right { transform-origin: 12px 7.2px; --si_ameba_motion: si_ameba_right }
+    .si_ameba_left { transform-origin: 12px 7.3px; --si_ameba_motion: si_ameba_left }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_ameba .si_ameba_auto, svg.si_ameba:hover .si_ameba_replay {
+        animation: var(--si_ameba_motion) 800ms cubic-bezier(.27,.05,.28,1);
+      }
+    }
+    @keyframes si_ameba_rise {
+      0% { transform: translate(-1.1px,2.1px) rotate(-9deg) scale(.72,.65) }
+      23% { transform: translateY(-.8px) rotate(3deg) scale(.97,1.11) }
+      39% { transform: translateY(.24px) rotate(-1.7deg) scale(1.07,.92) }
+      55% { transform: translateY(-.1px) rotate(.6deg) scale(.985,1.025) }
+      73%,100% { transform: none }
+    }
+    @keyframes si_ameba_ink {
+      0%,10% { transform: translateY(.4px) rotate(7deg) scale(.95) }
+      29% { transform: translateY(-.28px) rotate(-5deg) scale(1.06) }
+      45% { transform: rotate(2deg) scale(.98) }
+      63%,100% { transform: none }
+    }
+    @keyframes si_ameba_stem {
+      0%,18% { transform: scaleY(0) }
+      43% { transform: scaleY(1.03) }
+      56%,100% { transform: none }
+    }
+    @keyframes si_ameba_right {
+      0%,21% { transform: rotate(-35deg) scale(.14,.3) }
+      55% { transform: rotate(9deg) scale(1.09,.95) }
+      72% { transform: rotate(-3deg) scale(.98,1.02) }
+      90%,100% { transform: none }
+    }
+    @keyframes si_ameba_left {
+      0%,34% { transform: rotate(38deg) scale(.15,.26) }
+      66% { transform: rotate(-10deg) scale(1.09,.95) }
+      83% { transform: rotate(4deg) scale(.98,1.02) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_ameba_rise si_ameba_auto">
+    <g class="si_ameba_rise si_ameba_replay">
+      <g class="si_ameba_stem si_ameba_auto">
+        <g class="si_ameba_stem si_ameba_replay">
+          <rect x="11" y="5.8" width="2" height="4.4" rx="1"/>
+          <g class="si_ameba_right si_ameba_auto">
+            <g class="si_ameba_right si_ameba_replay">
+              <path d="M11.63 7.24C11.5 3.52 14.53 1.45 17.8 1.45Q19.12 1.45 18.98 2.76C18.56 6.25 15.76 7.58 11.63 7.24Z"/>
+            </g>
+          </g>
+          <g class="si_ameba_left si_ameba_auto">
+            <g class="si_ameba_left si_ameba_replay">
+              <path fill="#36D49A" d="M12.1 7.46C8.56 7.6 5.95 6.73 5.36 3.71Q5.12 2.42 6.5 2.49C9.86 2.63 12.12 4.24 12.1 7.46Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path d="M10 8.8H14C18.87 8.8 21.65 11.11 21.65 14.9S18.87 21 14 21H10C8.78 21 7.71 20.87 6.87 20.63L4.51 22.26C3.69 22.82 3.05 22.36 3.36 21.41L4.04 19.18C2.92 18.14 2.35 16.66 2.35 14.9C2.35 11.11 5.13 8.8 10 8.8Z"/>
+      <g class="si_ameba_ink si_ameba_auto">
+        <g class="si_ameba_ink si_ameba_replay">
+          <path fill="#FFF" fill-rule="evenodd" d="M12.04 10.84C14.03 10.84 15.05 11.96 14.59 13.77C14.19 15.37 13.8 16.48 14.51 16.48C15.09 16.48 15.67 15.82 16.13 15.25C16.89 14.33 18.01 15.05 17.59 16.06C17.03 17.46 15.64 18.65 14.21 18.65C13.3 18.65 12.65 18.21 12.39 17.35C11.52 18.36 10.48 18.93 9.35 18.93C7.66 18.93 6.63 17.87 6.63 16.19C6.63 13.53 9.15 10.84 12.04 10.84ZM11.97 12.68C10.51 12.68 8.75 14.5 8.75 16.09C8.75 16.69 9.08 16.98 9.59 16.98C10.76 16.98 12.27 14.94 12.59 13.44C12.7 12.93 12.44 12.68 11.97 12.68Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
