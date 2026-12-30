@@ -2173,5 +2173,6 @@ const gallery = {
   "mi_pin_drop": [1, "pin_drop"],
   "mi_pin_end": [1, "pin_end"],
   "mi_pin_invoke": [1, "pin_invoke"],
-  "mi_rocket": [7, "rocket"]
+  "mi_rocket": [7, "rocket"],
+  "mi_add_business": [7, "add_business"]
 }
