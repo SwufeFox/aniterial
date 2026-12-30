@@ -791,5 +791,6 @@ const simpleIcons = {
 "si_dailydotdev":{"title":"daily.dev","slug":"dailydotdev","hex":"CE3DF3","source":"https://brand.daily.dev/d/4gCtbahXkzKk/guidelines","guidelines":"https://brand.daily.dev","group":6,"jelly":"Code"},
 "si_dailymotion":{"title":"Dailymotion","slug":"dailymotion","hex":"0A0A0A","source":"https://careers.dailymotion.com","group":8,"jelly":"Play"},
 "si_daisyui":{"title":"daisyUI","slug":"daisyui","hex":"FFC63A","source":"https://daisyui.com/brand","guidelines":"https://daisyui.com/brand","group":3,"jelly":"Sun"},
-"si_dapr":{"title":"Dapr","slug":"dapr","hex":"0D2192","source":"https://github.com/dapr/dapr/blob/18575823c74318c811d6cd6f57ffac76d5debe93/img/dapr_logo.svg","group":5,"jelly":"Monitor"}
+"si_dapr":{"title":"Dapr","slug":"dapr","hex":"0D2192","source":"https://github.com/dapr/dapr/blob/18575823c74318c811d6cd6f57ffac76d5debe93/img/dapr_logo.svg","group":5,"jelly":"Monitor"},
+"si_darkreader":{"title":"Dark Reader","slug":"darkreader","hex":"141E24","source":"https://github.com/simple-icons/simple-icons/pull/3348#issuecomment-667090608","group":8,"jelly":"Moon"}
 }
