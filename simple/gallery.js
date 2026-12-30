@@ -663,5 +663,6 @@ const simpleIcons = {
 "si_cocos":{"title":"Cocos","slug":"cocos","hex":"55C2E1","source":"https://www.cocos.com/en/","group":5,"jelly":"Gem"},
 "si_coda":{"title":"Coda","slug":"coda","hex":"F46A54","source":"https://coda.io","group":1,"jelly":"Stop"},
 "si_codacy":{"title":"Codacy","slug":"codacy","hex":"222F29","source":"https://www.codacy.com/blog/","group":4,"jelly":"Context"},
-"si_codeclimate":{"title":"Code Climate","slug":"codeclimate","hex":"000000","source":"https://codeclimate.com/github/codeclimate/python-test-reporter/badges/","group":8,"jelly":"Chevron"}
+"si_codeclimate":{"title":"Code Climate","slug":"codeclimate","hex":"000000","source":"https://codeclimate.com/github/codeclimate/python-test-reporter/badges/","group":8,"jelly":"Chevron"},
+"si_codeblocks":{"title":"Code::Blocks","slug":"codeblocks","hex":"41AD48","source":"https://wiki.codeblocks.org/index.php/Main_Page","group":4,"jelly":"Sprout"}
 }
