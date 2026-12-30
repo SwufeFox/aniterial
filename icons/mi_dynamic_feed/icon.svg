@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dynamic_feed" viewBox="0 0 24 24" width="128" height="128" fill="#339CFF">
+  <style>
+    .mi_dynamic_feed_front { --feed-step: mi_dynamic_feed_turn; transform-origin: 16px 8px }
+    .mi_dynamic_feed_mid { --feed-step: mi_dynamic_feed_advance; transform-origin: 11.5px 12px }
+    .mi_dynamic_feed_back { --feed-step: mi_dynamic_feed_refill; transform-origin: 7.5px 16px }
+    .mi_dynamic_feed_layer > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_dynamic_feed_layer, svg.mi_dynamic_feed:hover .mi_dynamic_feed_layer > g {
+        animation: var(--feed-step) 800ms ease-in-out;
+      }
+    }
+    @keyframes mi_dynamic_feed_turn {
+      0%, 82%, 100% { transform: none; opacity: 1 }
+      11% { transform: translate(-.15px,.28px) scale(1.045,.89); opacity: 1 }
+      28% { transform: translate(3.5px,-3.5px) scale(.36,.25); opacity: 0 }
+      29% { transform: translate(-2.8px,2.8px); opacity: 0 }
+      43% { transform: translate(-1px,1px); opacity: 1 }
+      55% { transform: translate(.38px,-.54px) scale(1.04,1.065) }
+      68% { transform: translate(-.14px,.18px) scale(1.02,.95) }
+    }
+    @keyframes mi_dynamic_feed_advance {
+      0%, 13%, 90%, 100% { transform: none; opacity: 1 }
+      29% { transform: translate(1.2px,-1.2px); opacity: 1 }
+      43% { transform: translate(3px,-3px); opacity: 0 }
+      44% { transform: translate(-2.4px,2.4px); opacity: 0 }
+      58% { transform: translate(-.6px,.6px); opacity: 1 }
+      68% { transform: translate(.27px,-.27px) scale(.99,1.025) }
+      80% { transform: translate(-.09px,.09px) }
+    }
+    @keyframes mi_dynamic_feed_refill {
+      0%, 26%, 96%, 100% { transform: none; opacity: 1 }
+      44% { transform: translate(1.6px,-1.6px); opacity: 1 }
+      58% { transform: translate(3.4px,-3.4px); opacity: 0; stroke: #339CFF }
+      59% { transform: translate(-1.3px,1.3px) scale(.64,.54); opacity: 0; stroke: #A3D2FF }
+      76% { transform: translate(.43px,-.43px) scale(1.055,1.08); opacity: 1 }
+      86% { transform: translate(-.15px,.15px) scale(.985,.975) }
+    }
+  </style>
+  <g fill="none" stroke-width="2.2" stroke-linecap="round">
+    <g class="mi_dynamic_feed_layer mi_dynamic_feed_back" stroke="#A3D2FF">
+      <g><path d="M3 12v6.15Q3 20 4.85 20H12"/></g>
+    </g>
+    <g class="mi_dynamic_feed_layer mi_dynamic_feed_mid" stroke="#339CFF">
+      <g><path d="M7 8v6.15Q7 16 8.85 16H16"/></g>
+    </g>
+  </g>
+  <g class="mi_dynamic_feed_layer mi_dynamic_feed_front">
+    <g>
+      <path fill-rule="evenodd" d="M12.8 3h6.4Q22 3 22 5.8v4.4Q22 13 19.2 13h-6.4Q10 13 10 10.2V5.8Q10 3 12.8 3ZM13 7Q12.1 7 12.1 7.9V10Q12.1 10.9 13 10.9h6Q19.9 10.9 19.9 10V7.9Q19.9 7 19 7Z"/>
+    </g>
+  </g>
+</svg>
