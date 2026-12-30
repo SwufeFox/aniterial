@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_dlna">
+  <style>
+    @keyframes si_dlna_relay {
+      0%,100% { transform: none }
+      20% { transform: translateX(-2.25px) scaleX(.84) }
+      40% { transform: translateX(.83px) scaleX(1.12) }
+      53% { transform: translateX(.54px) scaleX(.86) }
+      70% { transform: translateX(-.28px) scaleX(1.06) }
+      86% { transform: translateX(.11px) scaleX(.98) }
+    }
+    @keyframes si_dlna_bounce {
+      0%,100% { transform: none }
+      11% { transform: rotate(-3deg) scale(.946,1.061) }
+      23% { transform: rotate(3deg) scale(1.045,.958) }
+      36% { transform: rotate(1deg) scale(.971,1.038) }
+      48% { transform: rotate(-3deg) scale(1.04,.963) }
+      61% { transform: rotate(-1deg) scale(.965,1.044) }
+      74% { transform: rotate(2.5deg) scale(1.036,.966) }
+      88% { transform: rotate(-.8deg) scale(.986,1.014) }
+    }
+    @keyframes si_dlna_lip {
+      0%,39%,100% { transform: none }
+      53% { transform: translateY(.36px) }
+      71% { transform: translateY(-.55px) }
+      86% { transform: translateY(.18px) }
+    }
+    .si_dlna_case { --si_dlna_move: si_dlna_bounce 746ms; transform-origin: 12px 12px }
+    .si_dlna_track { --si_dlna_move: si_dlna_relay 420ms ease-in-out var(--si_dlna_wait,0ms); transform-origin: 0 0 }
+    .si_dlna_face { --si_dlna_move: si_dlna_lip 800ms; transform-origin: 12px 20px }
+    .si_dlna_again { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dlna_play, svg.si_dlna:hover .si_dlna_again { animation: var(--si_dlna_move) }
+      svg.si_dlna:hover .si_dlna_play { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_dlna_slot" d="M-22-.76H-3.56C-2.78-.76-2.28-.97-1.86-1.49A2.38 2.38 0 1 1 -1.86 1.49C-2.28.97-2.78.76-3.56.76H-22Z"/>
+    <mask id="si_dlna_network" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="white" d="M12 2.7C17.21 2.7 21.66 5.94 22.48 10.26C22.59 10.85 22.23 11.24 21.58 11.24V12.76C22.23 12.76 22.59 13.15 22.48 13.74C21.66 18.06 17.21 21.3 12 21.3C8.93 21.3 6.02 20.18 4.05 18.17C3.75 17.86 3.94 17.48 4.38 17.48V15.96H3.81C2.99 15.96 2.42 15.56 2.11 14.85C1.29 13.01 1.29 10.99 2.11 9.15C2.42 8.44 2.99 8.04 3.81 8.04H4.38V6.52C3.94 6.52 3.75 6.14 4.05 5.83C6.02 3.82 8.93 2.7 12 2.7Z"/>
+      <g fill="black">
+        <g transform="translate(14.55 7.28)">
+          <g class="si_dlna_play si_dlna_track">
+            <g class="si_dlna_again"><use href="#si_dlna_slot"/></g>
+          </g>
+        </g>
+        <g transform="translate(8.1 12) scale(-1 1)" style="--si_dlna_wait:190ms">
+          <g class="si_dlna_play si_dlna_track">
+            <g class="si_dlna_again"><use href="#si_dlna_slot"/></g>
+          </g>
+        </g>
+        <g transform="translate(14.55 16.72)" style="--si_dlna_wait:380ms">
+          <g class="si_dlna_play si_dlna_track">
+            <g class="si_dlna_again"><use href="#si_dlna_slot"/></g>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_dlna_play si_dlna_case">
+    <g class="si_dlna_again">
+      <g mask="url(#si_dlna_network)">
+        <path fill="#069E69" d="M0 0H24V24H0Z"/>
+        <g class="si_dlna_play si_dlna_face">
+          <g class="si_dlna_again">
+            <path fill="#19C67F" d="M0 0H24V11.5C22 16.84 17.95 19.83 12 19.83C7.38 19.83 2.81 17.62 0 14.18Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

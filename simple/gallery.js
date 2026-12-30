@@ -877,5 +877,6 @@ const simpleIcons = {
 "si_distrobox":{"title":"Distrobox","slug":"distrobox","hex":"4F433C","source":"https://github.com/89luca89/distrobox/blob/71cf8295fb74bb2805904cb3fb497556331ec169/docs/assets/brand/svg/distrobox-logomark-light-mono.svg","guidelines":"https://github.com/89luca89/distrobox/blob/71cf8295fb74bb2805904cb3fb497556331ec169/docs/assets/brand/distrobox-logo-guidelines.pdf","group":2,"jelly":"Model"},
 "si_distrokid":{"title":"Distrokid","slug":"distrokid","hex":"231F20","source":"https://distrokid.com/logo","group":8,"jelly":"Voice"},
 "si_django":{"title":"Django","slug":"django","hex":"092E20","source":"https://www.djangoproject.com/community/logos/","group":4,"jelly":"Repost"},
-"si_dlib":{"title":"Dlib","slug":"dlib","hex":"008000","source":"https://github.com/davisking/dlib/blob/8a2c7442074339ac9ffceff6ef5a49e0114222b9/docs/docs/dlib-logo-and-icons.svg","group":4,"jelly":"Settings"}
+"si_dlib":{"title":"Dlib","slug":"dlib","hex":"008000","source":"https://github.com/davisking/dlib/blob/8a2c7442074339ac9ffceff6ef5a49e0114222b9/docs/docs/dlib-logo-and-icons.svg","group":4,"jelly":"Settings"},
+"si_dlna":{"title":"DLNA","slug":"dlna","hex":"48A842","source":"https://commons.wikimedia.org/wiki/File:DLNA_logo.svg","group":4,"jelly":"Repost"}
 }
