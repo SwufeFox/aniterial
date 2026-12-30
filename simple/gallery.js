@@ -359,5 +359,6 @@ const simpleIcons = {
 "si_autentique":{"title":"Autentique","slug":"autentique","hex":"3379F2","source":"https://www.autentique.com.br","group":5,"jelly":"File"},
 "si_auth0":{"title":"Auth0","slug":"auth0","hex":"EB5424","source":"https://auth0.com","group":2,"jelly":"Flame"},
 "si_authelia":{"title":"Authelia","slug":"authelia","hex":"113155","source":"https://github.com/authelia/authelia/blob/8316cd4eb7a6f0778c8f480c61ad76a88416fc3a/docs/static/images/branding/logo.svg","guidelines":"https://www.authelia.com/reference/guides/branding","license":{"type":"Apache-2.0"},"group":5,"jelly":"Lock"},
-"si_authentik":{"title":"Authentik","slug":"authentik","hex":"FD4B2D","source":"https://github.com/goauthentik/authentik/blob/2c64f72ebc57dad9789c1fb799dd7cd39003d043/web/icons/icon.svg","group":1,"jelly":"Tools"}
+"si_authentik":{"title":"Authentik","slug":"authentik","hex":"FD4B2D","source":"https://github.com/goauthentik/authentik/blob/2c64f72ebc57dad9789c1fb799dd7cd39003d043/web/icons/icon.svg","group":1,"jelly":"Tools"},
+"si_autocad":{"title":"AutoCAD","slug":"autocad","hex":"E51050","source":"https://www.autodesk.com/blogs/autocad","group":7,"jelly":"Checkpoint"}
 }

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_autocad" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_autocad_spine { transform-origin: 5px 10.4px; --si_autocad_motion: si_autocad_crease }
+    .si_autocad_cover { transform-origin: 5px 10.4px; --si_autocad_motion: si_autocad_unfold }
+    .si_autocad_back { transform-origin: 5px 19.7px; --si_autocad_motion: si_autocad_slip }
+    .si_autocad_letter { transform-origin: 12.2px 13px; --si_autocad_motion: si_autocad_set }
+    .si_autocad_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_autocad_play, svg.si_autocad:hover .si_autocad_replay {
+        animation: var(--si_autocad_motion) .8s cubic-bezier(.38,0,.24,1)
+      }
+    }
+    @keyframes si_autocad_crease {
+      0%, 88%, 100% { transform: skewY(0deg) scaleX(1) }
+      18% { transform: skewY(9deg) scaleX(.54) }
+      44% { transform: skewY(-5deg) scaleX(1.12) }
+      64% { transform: skewY(2deg) scaleX(.95) }
+    }
+    @keyframes si_autocad_unfold {
+      0%, 92%, 100% { transform: skewY(0deg) scaleX(1) }
+      25% { transform: skewY(-7deg) scaleX(.56) }
+      53% { transform: skewY(2deg) scaleX(1.018) }
+      71% { transform: skewY(-.8deg) scaleX(.965) }
+    }
+    @keyframes si_autocad_slip {
+      0%, 95%, 100% { transform: translate(0,0) scaleY(1) }
+      25% { transform: translate(1.1px,.4px) scaleY(.72) }
+      50% { transform: translate(0,0) scaleY(.96) }
+      63% { transform: translate(0,.1px) scaleY(1.055) }
+      79% { transform: translate(0,0) scaleY(.98) }
+    }
+    @keyframes si_autocad_set {
+      0%, 18%, 100% { transform: scale(1) }
+      34% { transform: scale(1.1,.79) }
+      58% { transform: scale(.94,1.12) }
+      74% { transform: scale(1.055,.94) }
+      87% { transform: scale(.99,1.025) }
+    }
+  </style>
+  <g class="si_autocad_spine si_autocad_play">
+    <g class="si_autocad_replay">
+      <path fill="#d51350" d="M5 2.45 5.65 2.6V18.1L5 18.3 2.64 19.74C2.06 20.09 1.5 19.8 1.5 19.13V5.34Q1.5 4.38 2.33 3.9L4.3 2.67Q4.65 2.45 5 2.45Z"/>
+    </g>
+  </g>
+  <g class="si_autocad_cover si_autocad_play">
+    <g class="si_autocad_replay">
+      <g class="si_autocad_back si_autocad_play">
+        <g class="si_autocad_replay">
+          <path fill="#d51350" d="M20.75 6.15a.875.875 0 0 1 1.75 0V19.3Q22.5 21.55 20.25 21.55H4.88C3.84 21.55 3.61 20.67 4.32 20.25L4.97 19.86Q5.24 19.7 5.65 19.7H19Q20.75 19.7 20.75 17.95Z"/>
+        </g>
+      </g>
+      <path fill="#ff3457" d="M5 2.45H17.1Q19.35 2.45 19.35 4.7V16.05Q19.35 18.3 17.1 18.3H5Z"/>
+      <g class="si_autocad_letter si_autocad_play">
+        <g class="si_autocad_replay">
+          <path fill="white" fill-rule="evenodd" d="M11.93 5.12H12.47Q13.59 5.12 14 6.24L17.17 13.97C17.91 15.83 15.37 16.47 14.82 14.91L14.15 13.13H10.25L9.58 14.91C9.03 16.47 6.49 15.83 7.23 13.97L10.4 6.24Q10.81 5.12 11.93 5.12ZM12.2 7.57 10.86 11.04H13.54Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
