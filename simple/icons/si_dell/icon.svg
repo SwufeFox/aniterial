@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dell" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_dell_ring, .si_dell_ring_replay { transform-origin: 12px 12px }
+    .si_dell_e, .si_dell_e_replay { transform-origin: 10.72px 12px }
+    @keyframes si_dell_tip {
+      0%, 100% { transform: none }
+      21% { transform: translateY(.22px) rotate(34deg) scale(1.05,.9) }
+      38% { transform: translateY(-.68px) rotate(23deg) scale(.98,1.06) }
+      56% { transform: translateY(.18px) rotate(-10deg) scale(.97,.93) }
+      72% { transform: translateY(-.12px) rotate(4deg) scale(.99,1.03) }
+      86% { transform: rotate(-1.6deg) }
+    }
+    @keyframes si_dell_bounce {
+      0%, 22%, 100% { transform: none }
+      37% { transform: scale(.99,1.045) }
+      59% { transform: scale(1.056,.91) }
+      75% { transform: scale(.995,1.036) }
+      88% { transform: scale(1.014,.984) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dell_e, svg.si_dell:hover .si_dell_e_replay { animation: si_dell_tip .8s ease-in-out }
+      .si_dell_ring, svg.si_dell:hover .si_dell_ring_replay { animation: si_dell_bounce .8s ease-in-out }
+      svg.si_dell:hover .si_dell_e, svg.si_dell:hover .si_dell_ring { transform: none !important }
+    }
+  </style>
+  <g class="si_dell_ring">
+    <g class="si_dell_ring_replay">
+      <circle cx="12" cy="12" r="10.05" stroke="#36AEFA" stroke-width="1.22"/>
+    </g>
+  </g>
+  <g stroke="#1B78E7" stroke-width="1.1">
+    <path d="M4.57 10.42H5.4C6.36 10.42 6.95 11.05 6.95 12S6.36 13.58 5.4 13.58H4.57Z"/>
+    <g class="si_dell_e">
+      <g class="si_dell_e_replay">
+        <path transform="rotate(-34 10.72 12)" stroke="#1299F6" stroke-width=".96"
+              d="M11.57 10.24H9.87V13.76H11.57M9.87 12H11.44"/>
+      </g>
+    </g>
+    <path d="M14.55 10.42V13.58H15.93"/>
+    <path d="M18.17 10.42V13.58H19.55"/>
+  </g>
+</svg>
