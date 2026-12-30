@@ -77,5 +77,6 @@ const simpleIcons = {
 "si_gitee":{"title":"Gitee","slug":"gitee","hex":"C71D23","source":"https://gitee.com/about_us","group":1,"jelly":"Voice"},
 "si_gitbook":{"title":"GitBook","slug":"gitbook","hex":"BBDDE5","source":"https://www.gitbook.com","group":5,"jelly":"Code"},
 "si_googlemaps":{"title":"Google Maps","slug":"googlemaps","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Maps_icon.svg","group":5,"jelly":"Location"},
-"si_googlecloud":{"title":"Google Cloud","slug":"googlecloud","hex":"4285F4","source":"https://cloud.google.com","group":5,"jelly":"Group"}
+"si_googlecloud":{"title":"Google Cloud","slug":"googlecloud","hex":"4285F4","source":"https://cloud.google.com","group":5,"jelly":"Group"},
+"si_googleanalytics":{"title":"Google Analytics","slug":"googleanalytics","hex":"E37400","source":"https://marketingplatform.google.com/intl/en_uk/about/analytics/","group":2,"jelly":"Coin"}
 }
