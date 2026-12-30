@@ -1992,5 +1992,6 @@ const gallery = {
   "mi_commit": [5, "commit"],
   "mi_mediation": [5, "mediation"],
   "mi_adb": [5, "adb"],
-  "mi_api": [5, "api"]
+  "mi_api": [5, "api"],
+  "mi_http": [5, "http"]
 }
