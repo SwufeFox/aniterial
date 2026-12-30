@@ -748,5 +748,6 @@ const simpleIcons = {
 "si_cpanel":{"title":"cPanel","slug":"cpanel","hex":"FF6C2C","source":"https://cpanel.net/company/cpanel-brand-guide/","group":2,"jelly":"Tools"},
 "si_craftcms":{"title":"Craft CMS","slug":"craftcms","hex":"E5422B","source":"https://craftcms.com/brand-resources","group":1,"jelly":"Stop"},
 "si_craftsman":{"title":"Craftsman","slug":"craftsman","hex":"D6001C","source":"https://www.craftsman.com","group":1,"jelly":"Music"},
-"si_cratedb":{"title":"CrateDB","slug":"cratedb","hex":"009DC7","source":"https://github.com/crate/crate-docs-theme/blob/cbd734b3617489ca937f35e30f37f3f6c1870e1f/src/crate/theme/rtd/crate/static/images/crate-logo.svg","group":5,"jelly":"Connect"}
+"si_cratedb":{"title":"CrateDB","slug":"cratedb","hex":"009DC7","source":"https://github.com/crate/crate-docs-theme/blob/cbd734b3617489ca937f35e30f37f3f6c1870e1f/src/crate/theme/rtd/crate/static/images/crate-logo.svg","group":5,"jelly":"Connect"},
+"si_crayon":{"title":"Crayon","slug":"crayon","hex":"FF6A4C","source":"https://www.crayon.com","group":1,"jelly":"Attach"}
 }
