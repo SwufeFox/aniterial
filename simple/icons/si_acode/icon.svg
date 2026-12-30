@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_acode" width="128" height="128" viewBox="0 0 24 24" fill="#3499FE">
+  <style>
+    .si_acode_bracket { --si_acode_move: si_acode_pair; transform-origin: 1.5px 12px }
+    .si_acode_back { --si_acode_move: si_acode_slash; transform-origin: 12px 4.9px }
+    .si_acode_front { --si_acode_move: si_acode_backslash; transform-origin: 12px 4.9px }
+    .si_acode_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_acode_play, svg.si_acode:hover .si_acode_replay {
+        animation: var(--si_acode_move) .8s cubic-bezier(.35,0,.25,1)
+      }
+    }
+    @keyframes si_acode_pair {
+      0%, 94%, 100% { transform: none }
+      15% { transform: translateX(-.4px) scale(1.06,.86) }
+      38% { transform: translateX(2.45px) scale(.83,1.12) }
+      56% { transform: translateX(-.4px) scale(1.04,.91) }
+      74% { transform: translateX(.38px) scale(.96,1.04) }
+      86% { transform: translateX(-.1px) scale(1.01,.99) }
+    }
+    @keyframes si_acode_slash {
+      0%, 94%, 100% { transform: none }
+      11% { transform: translateY(-.28px) rotate(1deg) scale(.98,1.04) }
+      33% { transform: translateY(1px) rotate(-11.5deg) scale(1.04,.86) }
+      40% { transform: translateY(.85px) rotate(-11.5deg) scale(1.03,.89) }
+      58% { transform: translateY(-.52px) rotate(2deg) scale(.96,1.07) }
+      73% { transform: translateY(.2px) rotate(-1.6deg) scale(1.02,.97) }
+      85% { transform: rotate(.45deg) }
+    }
+    @keyframes si_acode_backslash {
+      0%, 9%, 97%, 100% { transform: none }
+      18% { transform: translateY(-.24px) rotate(-1deg) scale(.98,1.03) }
+      39% { transform: translateY(1.04px) rotate(11.5deg) scale(1.1,.86) }
+      62% { transform: translateY(-.57px) rotate(-2deg) scale(.96,1.07) }
+      77% { transform: translateY(.18px) rotate(1.6deg) scale(1.02,.97) }
+      89% { transform: rotate(-.45deg) }
+    }
+  </style>
+  <g fill="none" stroke="#3499FE" stroke-width="2.48" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_acode_play si_acode_bracket">
+      <g class="si_acode_replay"><path d="M5.62 9.04 2.74 12l2.56 2.73"/></g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_acode_play si_acode_bracket">
+        <g class="si_acode_replay"><path d="M5.62 9.04 2.74 12l2.56 2.73"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_acode_play si_acode_back" fill="#0969E9">
+    <g class="si_acode_replay">
+      <path d="M11.53 4.3h.91c.68 0 1.16.59 1.03 1.25l-2.7 13.42c-.1.49-.52.83-1.02.83h-.98c-.67 0-1.15-.59-1.02-1.25l2.76-13.42c.1-.49.52-.83 1.02-.83Z"/>
+    </g>
+  </g>
+  <g class="si_acode_play si_acode_front">
+    <g class="si_acode_replay">
+      <path d="M11.45 4.2h1.02c.5 0 .92.34 1.02.83l2.76 13.52c.13.66-.35 1.25-1.02 1.25h-.98c-.5 0-.92-.34-1.02-.83L10.43 5.45c-.14-.66.35-1.25 1.02-1.25Z"/>
+    </g>
+  </g>
+</svg>
