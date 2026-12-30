@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_aspect_ratio" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes mi_aspect_ratio_resize {
+      0%, 95%, 100% { transform: scale(1); }
+      13% { transform: scale(1.025, .91); }
+      37% { transform: scale(.82, 1.15); }
+      61% { transform: scale(1.04, .835); }
+      77% { transform: scale(.965, 1.055); }
+      88% { transform: scale(1.01, .985); }
+    }
+    @keyframes mi_aspect_ratio_crop {
+      0%, 94%, 100% { transform: translate(0, 0); }
+      16% { transform: translate(.85px, .55px); }
+      39% { transform: translate(.35px, -.38px); }
+      63% { transform: translate(-.28px, .56px); }
+      78% { transform: translate(.45px, .16px); }
+      87% { transform: translate(-.12px, -.09px); }
+    }
+    .mi_aspect_ratio_size {
+      transform-origin: 12px 12px;
+      --mi_aspect_ratio_motion: mi_aspect_ratio_resize;
+    }
+    .mi_aspect_ratio_mark {
+      transform-origin: 7px 9px;
+      --mi_aspect_ratio_motion: mi_aspect_ratio_crop;
+    }
+    .mi_aspect_ratio_end { --mi_aspect_ratio_lag: 40ms; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_aspect_ratio .mi_aspect_ratio_play,
+      svg.mi_aspect_ratio:hover .mi_aspect_ratio_replay {
+        animation: var(--mi_aspect_ratio_motion) calc(800ms - var(--mi_aspect_ratio_lag, 0ms)) cubic-bezier(.38, 0, .3, 1) var(--mi_aspect_ratio_lag, 0ms);
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_aspect_ratio_size mi_aspect_ratio_play">
+    <g class="mi_aspect_ratio_size mi_aspect_ratio_replay">
+      <rect x="2.65" y="4.65" width="18.7" height="14.7" rx="3.35" stroke="#339CFF" stroke-width="2.3"/>
+      <g stroke="#0876EA" stroke-width="2.1" stroke-linecap="round">
+        <g class="mi_aspect_ratio_mark mi_aspect_ratio_play">
+          <g class="mi_aspect_ratio_mark mi_aspect_ratio_replay">
+            <path d="M7.05 11.9V10.3Q7.05 9.05 8.3 9.05H10.1"/>
+          </g>
+        </g>
+        <g class="mi_aspect_ratio_end" transform="rotate(180 12 12)">
+          <g class="mi_aspect_ratio_mark mi_aspect_ratio_play">
+            <g class="mi_aspect_ratio_mark mi_aspect_ratio_replay">
+              <path d="M7.05 11.9V10.3Q7.05 9.05 8.3 9.05H10.1"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

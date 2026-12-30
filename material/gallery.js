@@ -1976,5 +1976,6 @@ const gallery = {
   "mi_layers_clear": [4, "layers_clear"],
   "mi_leak_add": [4, "leak_add"],
   "mi_leak_remove": [4, "leak_remove"],
-  "mi_now_widgets": [4, "now_widgets", "widgets"]
+  "mi_now_widgets": [4, "now_widgets", "widgets"],
+  "mi_aspect_ratio": [4, "aspect_ratio"]
 }
