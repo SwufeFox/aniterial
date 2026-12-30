@@ -489,5 +489,6 @@ const simpleIcons = {
 "si_boots":{"title":"Boots","slug":"boots","hex":"05054B","source":"https://www.boots-uk.com","group":5,"jelly":"Link"},
 "si_bootstrap":{"title":"Bootstrap","slug":"bootstrap","hex":"7952B3","source":"https://getbootstrap.com/docs/5.3/about/brand","guidelines":"https://getbootstrap.com/docs/5.3/about/brand","license":{"type":"MIT"},"group":6,"jelly":"Code"},
 "si_borgbackup":{"title":"BorgBackup","slug":"borgbackup","hex":"00DD00","source":"https://www.borgbackup.org","group":4,"jelly":"Plan"},
-"si_bosch":{"title":"Bosch","slug":"bosch","hex":"EA0016","source":"https://www.bosch.de","group":1,"jelly":"Target"}
+"si_bosch":{"title":"Bosch","slug":"bosch","hex":"EA0016","source":"https://www.bosch.de","group":1,"jelly":"Target"},
+"si_bose":{"title":"Bose","slug":"bose","hex":"000000","source":"https://www.bose.com","guidelines":"https://www.bose.com/legal/terms-of-use","group":8,"jelly":"Views"}
 }
