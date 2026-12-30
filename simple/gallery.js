@@ -901,5 +901,6 @@ const simpleIcons = {
 "si_doxygen":{"title":"Doxygen","slug":"doxygen","hex":"2C4AA8","source":"https://github.com/doxygen/doxygen/blob/2e73e6a53abe00a57b7eb0ea5ed6474baf4ebab7/templates/html/doxygen.svg","group":5,"jelly":"File"},
 "si_dpd":{"title":"DPD","slug":"dpd","hex":"DC0032","source":"https://www.dpd.com","group":1,"jelly":"Group"},
 "si_dragonframe":{"title":"Dragonframe","slug":"dragonframe","hex":"D4911E","source":"https://dragonframe.com","group":2,"jelly":"Camera"},
-"si_draugiemdotlv":{"title":"Draugiem.lv","slug":"draugiemdotlv","hex":"FF6600","source":"https://www.frype.com/applications/dev/docs/logos/","group":2,"jelly":"Priority"}
+"si_draugiemdotlv":{"title":"Draugiem.lv","slug":"draugiemdotlv","hex":"FF6600","source":"https://www.frype.com/applications/dev/docs/logos/","group":2,"jelly":"Priority"},
+"si_dreamstime":{"title":"Dreamstime","slug":"dreamstime","hex":"50A901","source":"https://www.dreamstime.com","group":4,"jelly":"Retry"}
 }
