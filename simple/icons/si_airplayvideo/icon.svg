@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_airplayvideo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_airplayvideo_cast {
+      0%, 96%, 100% { transform: translateY(0) scale(1); }
+      16% { transform: translateY(1.45px) scale(1.09,.76); }
+      35% { transform: translateY(-2.45px) scale(.7,1.09); }
+      57% { transform: translateY(.75px) scale(1.05,.9); }
+      73% { transform: translateY(-.4px) scale(.93,1.04); }
+      86% { transform: translateY(.13px) scale(1.01,.98); }
+    }
+    @keyframes si_airplayvideo_receive {
+      0%, 21%, 100% { transform: translateY(0) scale(1); }
+      43% { transform: translateY(-1px) scale(1.045,.965); }
+      61% { transform: translateY(.32px) scale(.985,1.023); }
+      77% { transform: translateY(-.18px) scale(1.01,.99); }
+      90% { transform: translateY(.05px) scale(.997,1.004); }
+    }
+    .si_airplayvideo_display, .si_airplayvideo_display > g { transform-origin: 12px 9.6px; }
+    .si_airplayvideo_triangle, .si_airplayvideo_triangle > g { transform-origin: 12px 17.2px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_airplayvideo_display, svg.si_airplayvideo:hover .si_airplayvideo_display > g {
+        animation: si_airplayvideo_receive .8s ease-in-out;
+      }
+      .si_airplayvideo_triangle, svg.si_airplayvideo:hover .si_airplayvideo_triangle > g {
+        animation: si_airplayvideo_cast .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_airplayvideo_display">
+    <g>
+      <path fill="none" stroke="#309BFF" stroke-width="2.2" stroke-linecap="round"
+        d="M6 15.4H4.9C3.44 15.4 2.6 14.56 2.6 13.1V6.25C2.6 4.79 3.44 3.95 4.9 3.95H19.1C20.56 3.95 21.4 4.79 21.4 6.25V13.1C21.4 14.56 20.56 15.4 19.1 15.4H18"/>
+    </g>
+  </g>
+  <g class="si_airplayvideo_triangle">
+    <g>
+      <path fill="#0878F9"
+        d="M11.31 13.32C11.66 12.88 12.34 12.88 12.69 13.32L17.95 19.95C18.42 20.55 18.02 21.4 17.25 21.4H6.75C5.98 21.4 5.58 20.55 6.05 19.95Z"/>
+    </g>
+  </g>
+</svg>
