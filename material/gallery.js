@@ -1942,5 +1942,6 @@ const gallery = {
   "mi_recent_actors": [3, "recent_actors"],
   "mi_support_agent": [3, "support_agent"],
   "mi_perm_identity": [3, "perm_identity"],
-  "mi_attribution": [3, "attribution"]
+  "mi_attribution": [3, "attribution"],
+  "mi_add_reaction": [3, "add_reaction"]
 }
