@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_2k" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="2K">
+  <style>
+    .si_2k_tile { transform-origin:12px 12px; --si_2k_move:si_2k_taps }
+    .si_2k_glint { transform-origin:1.65px 1.65px; --si_2k_move:si_2k_ripple }
+    .si_2k_two { transform-origin:10.9px 17px; --si_2k_move:si_2k_first }
+    .si_2k_k { transform-origin:13px 17px; --si_2k_move:si_2k_second }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_2k_play, svg.si_2k:hover .si_2k_replay {
+        animation:var(--si_2k_move) .8s cubic-bezier(.33,0,.24,1)
+      }
+    }
+    @keyframes si_2k_taps {
+      0%,30%,71%,100% { transform:none }
+      12%,45% { transform:translateY(.42px) scale(1.037,.926) }
+      21%,55% { transform:translateY(-.12px) scale(.976,1.035) }
+      64% { transform:scale(1.012,.986) }
+    }
+    @keyframes si_2k_ripple {
+      0%,36%,90%,100% { transform:none }
+      14% { transform:scale(.86,.9) }
+      26% { transform:scale(1.05,1.08) }
+      50% { transform:scale(1.16,.88) }
+      65% { transform:scale(.94,1.09) }
+      77% { transform:scale(1.025,.98) }
+    }
+    @keyframes si_2k_first {
+      0%,57%,100% { transform:none }
+      11% { transform:translateY(.42px) scale(1.064,.8) }
+      26% { transform:translateY(-1.42px) rotate(-3deg) scale(.94,1.055) }
+      39% { transform:translateY(.16px) scale(1.025,.935) }
+      48% { transform:translateY(-.28px) scale(.99,1.02) }
+    }
+    @keyframes si_2k_second {
+      0%,30%,94%,100% { transform:none }
+      44% { transform:translateY(.48px) scale(1.065,.8) }
+      60% { transform:translateY(-1.58px) rotate(3deg) scale(.938,1.055) }
+      73% { transform:translateY(.21px) scale(1.035,.925) }
+      83% { transform:translateY(-.32px) scale(.985,1.025) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_2k_outline">
+      <path d="M12 1.65c3.96 0 6.4.11 8.35 2.06 1.87 1.87 2 4.31 2 8.29s-.13 6.42-2 8.29c-1.95 1.95-4.39 2.06-8.35 2.06s-6.4-.11-8.35-2.06c-1.87-1.87-2-4.31-2-8.29s.13-6.42 2-8.29C5.6 1.76 8.04 1.65 12 1.65Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_2k_tile si_2k_play">
+    <g class="si_2k_tile si_2k_replay">
+      <g clip-path="url(#si_2k_outline)">
+        <path fill="#ed0d36" d="M1 1H23V23H1Z"/>
+        <g class="si_2k_glint si_2k_play">
+          <g class="si_2k_glint si_2k_replay">
+            <path fill="#ff4567" d="M0 0H13.65C12.75 3.9 10.35 5.25 7.05 6.2 4.22 7.02 2.18 8.52 1.06 11.9H0Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_2k_two si_2k_play">
+          <g class="si_2k_two si_2k_replay">
+            <path d="M5.52 9.62C5.95 8.72 6.74 8.18 7.78 8.18 8.99 8.18 9.76 8.94 9.76 10.01 9.76 12.31 5.27 13.05 5.27 15.82H9.85"/>
+          </g>
+        </g>
+        <g class="si_2k_k si_2k_play">
+          <g class="si_2k_k si_2k_replay">
+            <path d="M14.16 8.18V15.82M14.16 12.77 18.56 8.18M15.42 11.46 18.76 15.82"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

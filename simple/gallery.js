@@ -110,5 +110,6 @@ const simpleIcons = {
 "si_1001tracklists":{"title":"1001Tracklists","slug":"1001tracklists","hex":"40AEF0","source":"https://www.1001tracklists.com","group":5,"jelly":"Music"},
 "si_1panel":{"title":"1Panel","slug":"1panel","hex":"0854C1","source":"https://1panel.cn","group":5,"jelly":"Connect"},
 "si_1password":{"title":"1Password","slug":"1password","hex":"145FE4","source":"https://1password.com/press","guidelines":"https://1password.com/press","group":5,"jelly":"Key"},
-"si_2fas":{"title":"2FAS","slug":"2fas","hex":"EC1C24","source":"https://2fas.com/press-kit","guidelines":"https://2fas.com/press-kit","group":1,"jelly":"Stop"}
+"si_2fas":{"title":"2FAS","slug":"2fas","hex":"EC1C24","source":"https://2fas.com/press-kit","guidelines":"https://2fas.com/press-kit","group":1,"jelly":"Stop"},
+"si_2k":{"title":"2K","slug":"2k","hex":"DD0700","source":"https://support.2k.com/hc/en-us/articles/203972113-Digital-Copies-of-2K-Manuals","group":1,"jelly":"Voice"}
 }
