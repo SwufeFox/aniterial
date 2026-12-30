@@ -747,13 +747,16 @@ function displayName(n){
 function aliasNames({aka=[],old=[],loc={},dup=[]}={}){
  return [...aka,...old,...Object.values(loc),...dup.map(r=>r.title)].filter(s=>typeof s==='string')
 }
+const brandPrefixes=new Map([['Google','谷歌'],['Android','安卓'],['Apache','阿帕奇'],['Apple','苹果']])
 const brandKeywords={
- google:'谷歌',youtube:'油管',git:'版本控制',github:'代码托管',gitlab:'代码托管',cloudflare:'云服务',figma:'设计',vuedotjs:'vue',
- javascript:'js',typescript:'ts',nodedotjs:'node',instagram:'照片墙',spotify:'音乐',apple:'苹果',bilibili:'哔哩哔哩 B站',
+ youtube:'油管',git:'版本控制',github:'代码托管',gitlab:'代码托管',cloudflare:'云服务',figma:'设计',vuedotjs:'vue',
+ javascript:'js',typescript:'ts',nodedotjs:'node',instagram:'照片墙',spotify:'音乐',bilibili:'哔哩哔哩 B站',
  wechat:'微信',alipay:'支付宝',baidu:'百度',tiktok:'抖音',telegram:'电报',sinaweibo:'新浪微博',zhihu:'知乎',douban:'豆瓣',
  taobao:'淘宝',qq:'腾讯QQ',kuaishou:'快手',alibabacloud:'阿里云',alibabadotcom:'阿里巴巴',bytedance:'字节跳动',
  xiaohongshu:'小红书 rednote',xiaomi:'小米',huawei:'华为',oneplus:'一加',honor:'荣耀',lenovo:'联想',dji:'大疆',gitee:'码云',
- android:'安卓',androidauto:'安卓车载 安卓Auto',androidstudio:'安卓开发 安卓Studio',
+ androidauto:'安卓车载',androidstudio:'安卓开发',
+ appgallery:'华为应用市场 华为应用商店',appstore:'苹果应用商店 苹果商店',applearcade:'苹果游戏',
+ applemusic:'苹果音乐',applenews:'苹果新闻',applepodcasts:'苹果播客',appletv:'苹果电视',
  googlechrome:'谷歌浏览器',googlephotos:'谷歌相册',googledrive:'谷歌云端硬盘',googlemaps:'谷歌地图',
  googleanalytics:'谷歌分析',googlesheets:'谷歌表格 谷歌电子表格',googledocs:'谷歌文档',googleslides:'谷歌幻灯片 谷歌演示文稿',
  googletranslate:'谷歌翻译',googlecloud:'谷歌云',gmail:'谷歌邮箱 GoogleMail',googleplay:'谷歌应用商店',googlegemini:'谷歌双子座',
@@ -771,9 +774,10 @@ for(const [i,n] of names.entries()){
  if(simpleMode){
   const {title:label,group,hex,slug,aliases}=simpleIcons[n]
   const keywords=brandKeywords[slug]?.split(' ')||[]
+  const prefix=label.split(' ',1)[0]
+  if(brandPrefixes.has(prefix))keywords.push(brandPrefixes.get(prefix)+label.slice(prefix.length))
   const exact=[slug,label,...aliasNames(aliases),...keywords].map(normalize)
-  const family=label.startsWith('Google ')?'谷歌':''
-  const terms=[...exact,...[n,'#'+hex,groups[group][0],family].map(normalize)]
+  const terms=[...exact,...[n,'#'+hex,groups[group][0]].map(normalize)]
   meta[n]={label,group,position:i,terms,exact}
   continue
  }
