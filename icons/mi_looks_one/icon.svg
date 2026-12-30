@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_looks_one" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_looks_one_press {
+      0%, 7%, 92%, 100% { transform: none }
+      20% { transform: translateY(.41px) scale(1.043,.957) }
+      38% { transform: translateY(-.35px) scale(.974,1.04) }
+      55% { transform: translateY(.5px) scale(1.055,.947) }
+      71% { transform: translateY(-.16px) scale(.986,1.017) }
+      83% { transform: translateY(.06px) scale(1.006,.994) }
+    }
+    @keyframes mi_looks_one_stand {
+      0%, 87%, 100% { transform: none }
+      16% { transform: rotate(-12deg) scale(1.11,.74) }
+      34% { transform: rotate(4deg) scale(.94,1.16) }
+      51% { transform: rotate(-2.5deg) scale(1.07,.91) }
+      66% { transform: rotate(1deg) scale(.982,1.04) }
+      78% { transform: rotate(-.4deg) scale(1.01,.986) }
+    }
+    @keyframes mi_looks_one_flick {
+      0%, 9%, 94%, 100% { transform: none }
+      19% { transform: rotate(15deg) scaleX(.92) }
+      33% { transform: rotate(-21deg) scaleX(.96) }
+      46% { transform: rotate(14deg) scaleX(1.16) }
+      61% { transform: rotate(-8deg) scaleX(.94) }
+      75% { transform: rotate(4deg) scaleX(1.04) }
+      86% { transform: rotate(-1.5deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_looks_one .mi_looks_one_tile,
+      svg.mi_looks_one:hover .mi_looks_one_tile > g {
+        transform-origin: 12px 12px;
+        animation: mi_looks_one_press .8s ease-in-out;
+      }
+      svg.mi_looks_one .mi_looks_one_digit,
+      svg.mi_looks_one:hover .mi_looks_one_digit > g {
+        transform-origin: 12.85px 16.3px;
+        animation: mi_looks_one_stand .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.mi_looks_one .mi_looks_one_cap,
+      svg.mi_looks_one:hover .mi_looks_one_cap > g {
+        transform-origin: 12.85px 7.7px;
+        animation: mi_looks_one_flick .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_looks_one_tile">
+    <g>
+      <path fill="#08AC79" d="M2.25 17.75h19.5v.8a3.2 3.2 0 0 1-3.2 3.2H5.45a3.2 3.2 0 0 1-3.2-3.2Z"/>
+      <rect fill="#22CA91" x="2.25" y="2.25" width="19.5" height="18.7" rx="3.2"/>
+      <g class="mi_looks_one_digit" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+        <g>
+          <path d="M12.85 16.3V7.7"/>
+          <g class="mi_looks_one_cap">
+            <g>
+              <path d="M12.7 7.7H10.15"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
