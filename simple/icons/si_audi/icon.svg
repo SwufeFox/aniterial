@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_audi" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    .si_audi_wave,.si_audi_replay { transform-origin: 0 0 }
+    .si_audi_two { --si_audi_delay: 80ms }
+    .si_audi_three { --si_audi_delay: 160ms }
+    .si_audi_four { --si_audi_delay: 240ms }
+    @keyframes si_audi_link {
+      0%   { transform: translateY(4px) scale(.44,.5) rotate(-56deg) }
+      11%  { transform: translateY(4.55px) scale(.58,.4) rotate(-62deg) }
+      37%  { transform: translateY(-2.25px) scale(.92,1.14) rotate(-17deg) }
+      56%  { transform: translateY(.55px) scale(1.1,.84) rotate(9deg) }
+      73%  { transform: translateY(-.36px) scale(.97,1.06) rotate(-4deg) }
+      88%  { transform: translateY(.12px) scale(1.02,.98) rotate(1deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_audi_wave,svg.si_audi:hover .si_audi_replay {
+        animation: si_audi_link 560ms cubic-bezier(.36,0,.28,1) var(--si_audi_delay,0ms) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_audi_back">
+      <path d="M1.6-3A3.4 3.4 0 1 0 1.6 3"/>
+      <path stroke="#1460DF" d="M1.6 3A3.4 3.4 0 0 0 3.4 0"/>
+    </g>
+    <path id="si_audi_front" stroke="#1460DF" d="M3.4 0A3.4 3.4 0 0 0 1.6-3"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#119BEF" stroke-width=".94" stroke-linecap="round">
+    <g transform="translate(5.25 12)">
+      <g class="si_audi_wave"><use class="si_audi_replay" href="#si_audi_back"/></g>
+    </g>
+    <g transform="translate(9.75 12)" class="si_audi_two">
+      <g class="si_audi_wave"><use class="si_audi_replay" href="#si_audi_back"/></g>
+    </g>
+    <g transform="translate(14.25 12)" class="si_audi_three">
+      <g class="si_audi_wave"><use class="si_audi_replay" href="#si_audi_back"/></g>
+    </g>
+    <g transform="translate(18.75 12)" class="si_audi_four">
+      <g class="si_audi_wave"><g class="si_audi_replay"><circle r="3.4"/></g></g>
+    </g>
+    <g transform="translate(5.25 12)">
+      <g class="si_audi_wave"><use class="si_audi_replay" href="#si_audi_front"/></g>
+    </g>
+    <g transform="translate(9.75 12)" class="si_audi_two">
+      <g class="si_audi_wave"><use class="si_audi_replay" href="#si_audi_front"/></g>
+    </g>
+    <g transform="translate(14.25 12)" class="si_audi_three">
+      <g class="si_audi_wave"><use class="si_audi_replay" href="#si_audi_front"/></g>
+    </g>
+  </g>
+</svg>

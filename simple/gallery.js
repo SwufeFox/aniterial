@@ -348,5 +348,6 @@ const simpleIcons = {
 "si_atlassian":{"title":"Atlassian","slug":"atlassian","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"Send"},
 "si_atomgit":{"title":"AtomGit","slug":"atomgit","hex":"DA203E","source":"https://cdn-static.atomgit.com/doc/logo.svg","aliases":{"old":["GitCode"]},"group":1,"jelly":"Branch"},
 "si_auchan":{"title":"Auchan","slug":"auchan","hex":"D6180B","source":"https://www.auchan.fr","group":1,"jelly":"Checkpoint"},
-"si_audacity":{"title":"Audacity","slug":"audacity","hex":"0000CC","source":"https://github.com/audacity/audacity/blob/c818449c69193f5311b430fbf600d8d6cbe49047/images/audacity.svg","group":5,"jelly":"Connect"}
+"si_audacity":{"title":"Audacity","slug":"audacity","hex":"0000CC","source":"https://github.com/audacity/audacity/blob/c818449c69193f5311b430fbf600d8d6cbe49047/images/audacity.svg","group":5,"jelly":"Connect"},
+"si_audi":{"title":"Audi","slug":"audi","hex":"BB0A30","source":"https://www.audi.com/ci/en/intro/basics/rings.html","guidelines":"https://www.audi.com/ci/en/intro/basics/rings.html","group":1,"jelly":"Link"}
 }
