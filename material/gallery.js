@@ -2054,5 +2054,6 @@ const gallery = {
   "mi_reorder": [2, "reorder"],
   "mi_segment": [2, "segment"],
   "mi_assessment": [2, "assessment"],
-  "mi_poll": [2, "poll"]
+  "mi_poll": [2, "poll"],
+  "mi_legend_toggle": [2, "legend_toggle"]
 }
