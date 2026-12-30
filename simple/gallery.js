@@ -824,5 +824,6 @@ const simpleIcons = {
 "si_decentraland":{"title":"Decentraland","slug":"decentraland","hex":"FF2D55","source":"https://github.com/decentraland/catalyst/issues/1726#issuecomment-2078585173","guidelines":"https://decentraland.org/brand","group":1,"jelly":"Image"},
 "si_deepcool":{"title":"DeepCool","slug":"deepcool","hex":"068584","source":"https://www.deepcool.com","group":5,"jelly":"Activity"},
 "si_deepgram":{"title":"Deepgram","slug":"deepgram","hex":"E042FF","source":"https://deepgram.com/icon.svg","guidelines":"https://deepgram.com/company/newsroom","group":6,"jelly":"Reasoning"},
-"si_deepin":{"title":"deepin","slug":"deepin","hex":"007CFF","source":"https://commons.wikimedia.org/wiki/File:Deepin_logo.svg","group":5,"jelly":"Repost"}
+"si_deepin":{"title":"deepin","slug":"deepin","hex":"007CFF","source":"https://commons.wikimedia.org/wiki/File:Deepin_logo.svg","group":5,"jelly":"Repost"},
+"si_deepl":{"title":"DeepL","slug":"deepl","hex":"0F2B46","source":"https://www.deepl.com/press.html","group":5,"jelly":"Share"}
 }

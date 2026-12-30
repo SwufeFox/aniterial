@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_deepl">
+  <style>
+    .si_deepl_once,.si_deepl_once > g {
+      transform-origin:var(--si_deepl_pivot);
+    }
+    .si_deepl_once,.si_deepl:hover .si_deepl_once > g {
+      animation:var(--si_deepl_motion) cubic-bezier(.36,0,.24,1);
+    }
+    .si_deepl:hover .si_deepl_once { transform:none !important }
+    .si_deepl_bubble {
+      --si_deepl_pivot:12px 12px;
+      --si_deepl_motion:si_deepl_reply 740ms;
+    }
+    .si_deepl_tail {
+      --si_deepl_pivot:12px 13px;
+      --si_deepl_motion:si_deepl_flick 800ms;
+    }
+    .si_deepl_signal {
+      --si_deepl_pivot:9.6px 7.7px;
+      --si_deepl_motion:si_deepl_translate 800ms;
+    }
+    .si_deepl_in {
+      --si_deepl_pivot:9.6px 7.7px;
+      --si_deepl_motion:si_deepl_pulse 340ms;
+    }
+    .si_deepl_mid {
+      --si_deepl_pivot:15.3px 10.9px;
+      --si_deepl_motion:si_deepl_pulse 340ms 160ms;
+    }
+    .si_deepl_out {
+      --si_deepl_pivot:9.6px 14.1px;
+      --si_deepl_motion:si_deepl_pulse 340ms 320ms;
+    }
+    @keyframes si_deepl_pulse {
+      0%,100% { transform:none }
+      10% { transform:scale(1.08,.83) }
+      28% { transform:scale(1.39,1.45) }
+      51% { transform:scale(.88,.94) }
+      73% { transform:scale(1.06,1.04) }
+    }
+    @keyframes si_deepl_translate {
+      0%,12% { transform:none }
+      32% { transform:translate(5.7px,3.2px) }
+      52%,100% { transform:translate(0,6.4px) }
+    }
+    @keyframes si_deepl_reply {
+      0%,42%,100% { transform:none }
+      56% { transform:translateY(.23px) rotate(1.6deg) scale(1.065,.91) }
+      69% { transform:translateY(-.16px) rotate(-2.4deg) scale(.958,1.05) }
+      84% { transform:rotate(.8deg) scale(1.018,.979) }
+    }
+    @keyframes si_deepl_flick {
+      0%,47%,100% { transform:none }
+      60% { transform:scaleY(.907) }
+      74% { transform:scaleY(1.07) }
+      88% { transform:scaleY(.975) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_deepl_once,.si_deepl:hover .si_deepl_once > g { animation:none }
+    }
+  </style>
+  <g class="si_deepl_once si_deepl_bubble">
+    <g>
+      <g class="si_deepl_once si_deepl_tail">
+        <g>
+          <path fill="#36A5FF" d="M3.3 13h17.4v1.38c0 1.1-.49 1.91-1.46 2.47l-2.83 1.63c-.53.31-.75.72-.75 1.34v1.9c0 .66-.56.98-1.14.65l-9.76-5.52c-.97-.56-1.46-1.37-1.46-2.47Z"/>
+        </g>
+      </g>
+      <path fill="#2063C9" d="M10.92 1.79c.69-.4 1.47-.4 2.16 0l6.43 3.72c.79.46 1.19 1.15 1.19 2.07v5.81c0 .94-.44 1.67-1.27 2.15l-3.36 1.94c-.85.49-1.18 1.04-1.18 1.97v.87c0 .53-.34.74-.81.47l-9.51-5.25c-.83-.48-1.27-1.21-1.27-2.15V7.58c0-.92.4-1.61 1.19-2.07Z"/>
+      <g fill="#fff">
+        <path d="M9.6 7.7l5.7 3.2-5.7 3.2" fill="none" stroke="#fff" stroke-width="1.24" stroke-linejoin="round"/>
+        <g class="si_deepl_once si_deepl_signal">
+          <g><circle cx="9.6" cy="7.7" r="1.14" fill="#AAF2FF"/></g>
+        </g>
+        <g class="si_deepl_once si_deepl_in">
+          <g><circle cx="9.6" cy="7.7" r="1.55"/></g>
+        </g>
+        <g class="si_deepl_once si_deepl_mid">
+          <g><circle cx="15.3" cy="10.9" r="1.55"/></g>
+        </g>
+        <g class="si_deepl_once si_deepl_out">
+          <g><circle cx="9.6" cy="14.1" r="1.55"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
