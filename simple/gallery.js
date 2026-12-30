@@ -468,5 +468,6 @@ const simpleIcons = {
 "si_blueprint":{"title":"Blueprint","slug":"blueprint","hex":"137CBD","source":"https://blueprintjs.com/docs","group":5,"jelly":"Database"},
 "si_bluesky":{"title":"Bluesky","slug":"bluesky","hex":"1185FE","source":"https://bsky.social/about/blog/press-faq","guidelines":"https://bsky.social/about/blog/press-faq","aliases":{"aka":["bsky"]},"group":5,"jelly":"Share"},
 "si_bluesound":{"title":"Bluesound","slug":"bluesound","hex":"0F131E","source":"https://www.bluesound.com/products/node-x","group":8,"jelly":"Workflow"},
-"si_bluetooth":{"title":"Bluetooth","slug":"bluetooth","hex":"0082FC","source":"https://www.bluetooth.com/develop-with-bluetooth/marketing-branding","guidelines":"https://www.bluetooth.com/develop-with-bluetooth/marketing-branding","group":5,"jelly":"Connect"}
+"si_bluetooth":{"title":"Bluetooth","slug":"bluetooth","hex":"0082FC","source":"https://www.bluetooth.com/develop-with-bluetooth/marketing-branding","guidelines":"https://www.bluetooth.com/develop-with-bluetooth/marketing-branding","group":5,"jelly":"Connect"},
+"si_bmcsoftware":{"title":"BMC Software","slug":"bmcsoftware","hex":"FE5000","source":"https://www.bmc.com","group":2,"jelly":"Tools"}
 }
