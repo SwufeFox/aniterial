@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_antv" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_antv_frame { transform-origin: 12px 12px }
+    .si_antv_corner { transform-origin: 19.7px 5.65px }
+    .si_antv_core { transform-origin: 12px 9.82px }
+    @keyframes si_antv_spring {
+      0% { transform: translateY(.8px) scale(.94,.85) }
+      35% { transform: translateY(-.35px) scale(.97,1.055) }
+      57% { transform: translateY(.45px) scale(1.035,.94) }
+      76% { transform: translateY(-.13px) scale(.99,1.018) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_antv_plot {
+      0% { stroke-dashoffset: 83 }
+      56%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_antv_lock {
+      0%,23% { transform: translate(.55px,-1.1px) rotate(-28deg) scale(.58) }
+      45% { transform: translate(.6px,-.75px) rotate(8deg) scale(.91) }
+      61% { transform: scale(1.03) }
+      77% { transform: translate(.23px,-.16px) rotate(-3deg) scale(.98) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_antv_turn {
+      0%,15% { transform: translateY(-.55px) rotate(-120deg) scale(.48) }
+      46% { transform: translateY(.22px) rotate(-36deg) scale(.8) }
+      65% { transform: translateY(.74px) rotate(6deg) scale(1.1,.88) }
+      81% { transform: translateY(-.23px) rotate(-2deg) scale(.96,1.07) }
+      97%,100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_antv_frame, .si_antv_line, .si_antv_corner, .si_antv_core {
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.32,0,.24,1);
+      }
+      .si_antv_frame { animation-name: si_antv_spring }
+      .si_antv_line { animation-name: si_antv_plot }
+      .si_antv_corner { animation-name: si_antv_lock }
+      .si_antv_core { animation-name: si_antv_turn }
+      svg.si_antv .si_antv_replay { animation-name: none }
+      svg.si_antv:hover g:not(.si_antv_replay) { transform: none !important; stroke-dashoffset: 0 !important }
+      svg.si_antv:hover .si_antv_replay { animation-name: inherit }
+    }
+  </style>
+  <g class="si_antv_frame">
+    <g class="si_antv_frame si_antv_replay">
+      <g fill="none" stroke="#8153EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_antv_line" stroke-dasharray="101 101">
+          <g class="si_antv_line si_antv_replay">
+            <path pathLength="100" d="M13.25 3.75H4.07A1.4 1.4 0 0 0 2.86 5.85L10.79 19.58A1.4 1.4 0 0 0 13.21 19.58L17.8 11.59"/>
+          </g>
+        </g>
+        <g class="si_antv_corner">
+          <g class="si_antv_corner si_antv_replay">
+            <path d="M17.05 3.75H19.93A1.4 1.4 0 0 1 21.14 5.85L19.7 8.3"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_antv_core">
+        <g class="si_antv_core si_antv_replay">
+          <path fill="#9B7BFF" d="M9.85 7.87H14.15A.72 .72 0 0 1 14.77 8.95L12.62 12.67A.72 .72 0 0 1 11.38 12.67L9.23 8.95A.72 .72 0 0 1 9.85 7.87Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

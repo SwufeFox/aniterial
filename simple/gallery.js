@@ -243,5 +243,6 @@ const simpleIcons = {
 "si_antdesign":{"title":"Ant Design","slug":"antdesign","hex":"0170FE","source":"https://ant.design","group":5,"jelly":"Gem"},
 "si_anta":{"title":"Anta","slug":"anta","hex":"D70010","source":"https://www.anta.com","group":1,"jelly":"Group"},
 "si_antena3":{"title":"Antena 3","slug":"antena3","hex":"FF7328","source":"https://www.antena3.com","group":2,"jelly":"Flame"},
-"si_antennapod":{"title":"AntennaPod","slug":"antennapod","hex":"364FF3","source":"https://github.com/AntennaPod/Branding/blob/115dc180bb562eab4e5edc55eccfbdc11cd56873/Logo/logo-icon-white-out.svg","group":5,"jelly":"Volume"}
+"si_antennapod":{"title":"AntennaPod","slug":"antennapod","hex":"364FF3","source":"https://github.com/AntennaPod/Branding/blob/115dc180bb562eab4e5edc55eccfbdc11cd56873/Logo/logo-icon-white-out.svg","group":5,"jelly":"Volume"},
+"si_antv":{"title":"AntV","slug":"antv","hex":"8B5DFF","source":"https://antv.vision","group":6,"jelly":"Model"}
 }
