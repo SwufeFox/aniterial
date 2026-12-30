@@ -2005,5 +2005,6 @@ const gallery = {
   "mi_cable": [5, "cable"],
   "mi_cell_tower": [5, "cell_tower"],
   "mi_noise_aware": [5, "noise_aware"],
-  "mi_nearby_error": [5, "nearby_error"]
+  "mi_nearby_error": [5, "nearby_error"],
+  "mi_nearby_off": [5, "nearby_off"]
 }
