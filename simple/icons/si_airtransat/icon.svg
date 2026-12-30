@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_airtransat" width="128" height="128" viewBox="0 0 24 24" fill="#078FEA">
+  <style>
+    .si_airtransat_flight, .si_airtransat_tail { transform-origin: 12px 12px }
+    .si_airtransat_glint { transform-origin: 13.6px 4.1px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_airtransat_start, svg.si_airtransat:hover .si_airtransat_replay {
+        animation: var(--si_airtransat_motion) .8s cubic-bezier(.34,0,.24,1);
+      }
+      .si_airtransat_flight { --si_airtransat_motion: si_airtransat_climb }
+      .si_airtransat_tail { --si_airtransat_motion: si_airtransat_follow }
+      .si_airtransat_glint { --si_airtransat_motion: si_airtransat_shine }
+    }
+    @keyframes si_airtransat_climb {
+      0%, 100% { transform: none }
+      16% { transform: translate(-1.7px,1.85px) rotate(-5deg) scale(.8,.7) }
+      44% { transform: translate(1.35px,-1.32px) rotate(2.5deg) scale(.93,.94) }
+      65% { transform: translate(-.38px,.38px) rotate(-1.5deg) scale(1.035,.98) }
+      82% { transform: translate(.12px,-.15px) scale(.99,1.015) }
+    }
+    @keyframes si_airtransat_follow {
+      0%, 14%, 100% { transform: none }
+      34% { transform: translate(-.8px,1.05px) rotate(-3deg) }
+      53% { transform: translate(-.23px,.12px) rotate(1.8deg) }
+      72% { transform: translate(.13px,.17px) rotate(-.8deg) }
+      87% { transform: translate(-.05px,.04px) }
+    }
+    @keyframes si_airtransat_shine {
+      0%, 100% { transform: none; opacity: 1 }
+      21% { transform: translate(-1.45px,1.42px) scale(.22); opacity: .2 }
+      48% { transform: translate(.85px,-.58px) scale(.76); opacity: 1 }
+      72% { transform: translate(-.18px,.18px) scale(.96) }
+    }
+  </style>
+  <g class="si_airtransat_flight si_airtransat_start">
+    <g class="si_airtransat_flight si_airtransat_replay">
+      <path d="M4.86 15.92C5.03 14.71 5.85 12.76 5.85 12.06C5.85 11.25 1.7 10.04 1.7 8.6C1.7 7.21 5.26 6.86 8.53 6.66C9.43 6.6 10.14 5.59 11.17 4.62C12.58 3.29 14.46 2.11 16.64 1.6C17.31 1.44 17.48 1.91 16.97 2.29C13.54 4.81 12.37 7.68 11.02 8.33C10.11 8.77 6.79 8.55 5.64 9.02C5.08 9.25 8.28 10.47 8.28 11.66C8.28 12.76 6.52 14.93 5.57 16.22C5.24 16.67 4.77 16.53 4.86 15.92Z"/>
+      <g class="si_airtransat_glint si_airtransat_start">
+        <path class="si_airtransat_glint si_airtransat_replay" fill="#FFC747" d="M11.17 4.62C12.58 3.29 14.46 2.11 16.64 1.6C14.85 2.39 13.87 3.58 12.86 4.68C12.04 5.57 10.23 5.51 11.17 4.62Z"/>
+      </g>
+      <g class="si_airtransat_tail si_airtransat_start">
+        <g class="si_airtransat_tail si_airtransat_replay">
+          <path d="M15.51 5.71C15.89 5.08 16.42 5.29 16.43 5.97C16.46 7.02 16.71 7.13 17.86 7.32C20.55 7.76 22.27 8.16 22.27 9.28C22.27 10.61 18.57 11.46 17.55 12.6C17.09 13.11 17.88 14.99 18.27 16.72C18.44 17.47 18.61 18.19 18.61 18.86C18.61 20.31 17.36 20.56 15.97 19.67C14.45 18.69 12.62 17.16 11.56 17.16C9.83 17.16 7.59 18.6 5.48 20.03C4.28 20.84 3.17 21.77 2.42 22.32C1.85 22.74 1.46 22.31 1.91 21.74C4.05 19.03 9.63 14.32 11.55 14.32C12.99 14.32 15.28 16.61 15.68 16.36C16.05 16.13 14.79 13.5 14.79 12.27C14.79 10.99 18.38 9.99 18.15 9.57C17.92 9.15 14.27 9.61 14.27 8.1C14.27 7.38 15 6.55 15.51 5.71Z"/>
+          <path fill="#0958C4" d="M18.27 16.72C18.44 17.47 18.61 18.19 18.61 18.86C18.61 20.31 17.36 20.56 15.97 19.67C14.45 18.69 12.62 17.16 11.56 17.16C9.83 17.16 7.59 18.6 5.48 20.03C7.73 18.12 10.13 16.19 12.14 16.19C14.21 16.19 16.99 19.7 18.27 16.72Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
