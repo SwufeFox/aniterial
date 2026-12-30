@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_outbound" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_outbound_launch {
+      0%, 96%, 100% { transform: none }
+      21% { transform: translateX(-2.2px) scale(.8, 1.1) }
+      38% { transform: translateX(1.3px) scale(1.035, .94) }
+      56% { transform: translateX(-.64px) scale(.92, 1.055) }
+      72% { transform: translateX(.28px) scale(1.04, .98) }
+      85% { transform: translateX(-.1px) scale(.99, 1.01) }
+    }
+    @keyframes mi_outbound_stretch {
+      0%, 7%, 100% { transform: none }
+      26% { transform: translateX(-.55px) scale(.9, 1.075) }
+      45% { transform: translateX(.88px) scale(1.135, .885) }
+      63% { transform: translateX(-.36px) scale(.94, 1.05) }
+      79% { transform: translateX(.16px) scale(1.027, .98) }
+      91% { transform: translateX(-.05px) scale(.992, 1.006) }
+    }
+    @keyframes mi_outbound_tilt {
+      0%, 15%, 100% { transform: none }
+      32% { transform: rotate(10deg) }
+      52% { transform: rotate(-16deg) }
+      70% { transform: rotate(7deg) }
+      87% { transform: rotate(-2deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_outbound .mi_outbound_motion {
+        transform-origin: 12px 12px;
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.36, 0, .24, 1);
+      }
+      svg.mi_outbound .mi_outbound_disk,
+      svg.mi_outbound:hover .mi_outbound_disk_replay { animation-name: mi_outbound_stretch }
+      svg.mi_outbound .mi_outbound_face,
+      svg.mi_outbound:hover .mi_outbound_face_replay { animation-name: mi_outbound_tilt }
+      svg.mi_outbound .mi_outbound_arrow,
+      svg.mi_outbound:hover .mi_outbound_arrow_replay { animation-name: mi_outbound_launch }
+    }
+  </style>
+  <g transform="rotate(-45 12 12)">
+    <g class="mi_outbound_motion mi_outbound_disk">
+      <g class="mi_outbound_motion mi_outbound_disk_replay">
+        <circle cx="12" cy="12" r="10.25" fill="#1599F2"/>
+        <g transform="rotate(45 12 12)">
+          <g class="mi_outbound_motion mi_outbound_face">
+            <g class="mi_outbound_motion mi_outbound_face_replay">
+              <path fill="#48B5FF" d="M1.75 12a10.25 10.25 0 0 1 20.5 0a10.25 8.9 0 0 1-20.5 0Z"/>
+            </g>
+          </g>
+        </g>
+        <g class="mi_outbound_motion mi_outbound_arrow">
+          <g class="mi_outbound_motion mi_outbound_arrow_replay">
+            <path fill="#FFF" d="M13.2 10.65V8.3c0-.76.92-1.14 1.46-.6l3.69 3.69q.61.61 0 1.22l-3.69 3.69c-.54.54-1.46.16-1.46-.6v-2.35H6.65a1.35 1.35 0 0 1 0-2.7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

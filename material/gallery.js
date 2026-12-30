@@ -2150,5 +2150,6 @@ const gallery = {
   "mi_get_app": [2, "get_app"],
   "mi_exit_to_app": [1, "exit_to_app"],
   "mi_launch": [1, "launch"],
-  "mi_open_in_new_off": [1, "open_in_new_off"]
+  "mi_open_in_new_off": [1, "open_in_new_off"],
+  "mi_outbound": [1, "outbound", "outbond"]
 }
