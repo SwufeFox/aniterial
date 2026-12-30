@@ -702,5 +702,6 @@ const simpleIcons = {
 "si_comma":{"title":"comma","slug":"comma","hex":"51FF00","source":"https://comma.ai","group":4,"jelly":"Sprout"},
 "si_commerzbank":{"title":"Commerzbank","slug":"commerzbank","hex":"FFCC33","source":"https://commons.wikimedia.org/wiki/Category:Commerzbank_logos","group":3,"jelly":"Coin"},
 "si_commitlint":{"title":"commitlint","slug":"commitlint","hex":"000000","source":"https://github.com/conventional-changelog/commitlint/blob/0b177635472214faac5a5800ced970bf4d2e6012/docs/assets/icon.svg","group":8,"jelly":"Prompt"},
-"si_commodore":{"title":"Commodore","slug":"commodore","hex":"1E2A4E","source":"https://commodore.inc","group":5,"jelly":"Copy"}
+"si_commodore":{"title":"Commodore","slug":"commodore","hex":"1E2A4E","source":"https://commodore.inc","group":5,"jelly":"Copy"},
+"si_commonlisp":{"title":"Common Lisp","slug":"commonlisp","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Lisp_logo.svg","group":8,"jelly":"Repost"}
 }

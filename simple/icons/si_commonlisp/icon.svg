@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_commonlisp" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_commonlisp_orbit {
+      0%   { transform:scale(1) rotate(-360deg) }
+      13%  { transform:scale(1.045,.89) rotate(-374deg) }
+      66%  { transform:scale(.955,1.045) rotate(16deg) }
+      84%  { transform:scale(1.02,.975) rotate(-5deg) }
+      100% { transform:scale(1) rotate(0deg) }
+    }
+    @keyframes si_commonlisp_fold {
+      0%,12% { transform:translateX(0) rotate(0deg) scale(1) }
+      40%    { transform:translateX(.52px) rotate(-10deg) scale(.72,.62) }
+      66%    { transform:translateX(0) rotate(5deg) scale(1,.94) }
+      80%    { transform:translateX(.12px) rotate(-4deg) scale(.9,1.01) }
+      91%    { transform:translateX(0) rotate(2deg) scale(1,.96) }
+      100%   { transform:translateX(0) rotate(0deg) scale(1) }
+    }
+    .si_commonlisp_disc { transform-origin:12px 12px }
+    .si_commonlisp_glyph { transform-origin:16.2px 10.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_commonlisp_disc.si_commonlisp_load,
+      svg.si_commonlisp:hover .si_commonlisp_disc.si_commonlisp_play {
+        animation:si_commonlisp_orbit 740ms cubic-bezier(.43,0,.3,1)
+      }
+      .si_commonlisp_glyph.si_commonlisp_load,
+      svg.si_commonlisp:hover .si_commonlisp_glyph.si_commonlisp_play {
+        animation:si_commonlisp_fold 730ms ease-in-out var(--si_commonlisp_delay,0ms)
+      }
+      .si_commonlisp_inverse { --si_commonlisp_delay:70ms }
+      svg.si_commonlisp:hover .si_commonlisp_load { transform:none !important }
+    }
+  </style>
+  <g class="si_commonlisp_disc si_commonlisp_load">
+    <g class="si_commonlisp_disc si_commonlisp_play">
+      <circle cx="12" cy="12" r="10.5" fill="#078366"/>
+      <path fill="#91FBD0" d="M4.8 5.65A9.6 9.6 0 0 1 19.2 18.35A4.8 4.8 0 0 1 12 12A4.8 4.8 0 0 0 4.8 5.65Z"/>
+      <g fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_commonlisp_glyph si_commonlisp_load" stroke="#02785E">
+          <g class="si_commonlisp_glyph si_commonlisp_play">
+            <path d="M14.96 5.91C15.68 6.25 16.02 7.77 16.32 8.63C17.25 10.97 18.06 13.01 18.62 15.04M16.32 8.63C16.06 10.7 14.81 12.94 13.63 15.04"/>
+          </g>
+        </g>
+        <g class="si_commonlisp_inverse" transform="rotate(180 12 12)" stroke="#ACFFDE">
+          <g class="si_commonlisp_glyph si_commonlisp_load">
+            <g class="si_commonlisp_glyph si_commonlisp_play">
+              <path d="M14.96 5.91C15.68 6.25 16.02 7.77 16.32 8.63C17.25 10.97 18.06 13.01 18.62 15.04M16.32 8.63C16.06 10.7 14.81 12.94 13.63 15.04"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
