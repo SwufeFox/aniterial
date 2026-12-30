@@ -698,5 +698,6 @@ const simpleIcons = {
 "si_coinbase":{"title":"Coinbase","slug":"coinbase","hex":"0052FF","source":"https://www.coinbase.com/press","group":5,"jelly":"Connect"},
 "si_coinmarketcap":{"title":"CoinMarketCap","slug":"coinmarketcap","hex":"17181B","source":"https://www.coinmarketcap.com","group":8,"jelly":"Activity"},
 "si_collaboraonline":{"title":"Collabora Online","slug":"collaboraonline","hex":"5C2983","source":"https://www.collaboraonline.com/branding-guidelines","guidelines":"https://www.collaboraonline.com/branding-guidelines","aliases":{"aka":["Collabora Office","Collabora Productivity"]},"group":6,"jelly":"Workflow"},
-"si_comicfury":{"title":"ComicFury","slug":"comicfury","hex":"79BD42","source":"https://comicfury.com/images/gator-icon-black.png","group":4,"jelly":"Inbox"}
+"si_comicfury":{"title":"ComicFury","slug":"comicfury","hex":"79BD42","source":"https://comicfury.com/images/gator-icon-black.png","group":4,"jelly":"Inbox"},
+"si_comma":{"title":"comma","slug":"comma","hex":"51FF00","source":"https://comma.ai","group":4,"jelly":"Sprout"}
 }

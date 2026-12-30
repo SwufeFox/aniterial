@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_comma" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_comma_drop {
+      0% { transform: translateY(-4px) scale(.66); animation-timing-function: ease-in }
+      17% { transform: translateY(.4px) scale(.78,.98) }
+      27% { transform: translateY(2px) scale(1.16,.74) }
+      44% { transform: translateY(-.26px) scale(.94,1.045) }
+      59% { transform: translateY(.36px) scale(1.045,.96) }
+      75% { transform: translateY(-.09px) scale(.985,1.015) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_comma_flick {
+      0%,18% { transform: rotate(-42deg) scale(.12) }
+      30% { transform: rotate(-30deg) scale(.36) }
+      53% { transform: rotate(10deg) scale(1.04) }
+      69% { transform: rotate(-5deg) scale(.975) }
+      83% { transform: rotate(2deg) scale(1.012) }
+      100% { transform: none }
+    }
+    .si_comma_body, .si_comma_body > g { transform-origin: 11.75px 11.75px }
+    .si_comma_tail, .si_comma_tail > g { transform-origin: 13px 6.55px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_comma_body, svg.si_comma:hover .si_comma_body > g { animation: si_comma_drop .8s ease-in-out }
+      .si_comma_tail, svg.si_comma:hover .si_comma_tail > g { animation: si_comma_flick .8s ease-in-out }
+      svg.si_comma:hover .si_comma_body, svg.si_comma:hover .si_comma_tail { transform: none !important }
+    }
+  </style>
+  <g class="si_comma_body">
+    <g>
+      <g class="si_comma_tail">
+        <g>
+          <path fill="#05AE62" d="M11.38 3.34Q12.82 1.4 14.42 2.4C16.78 3.87 17.77 6.47 17.77 9.47C17.77 15.52 14.55 20.54 8.12 22.34C7.56 22.5 7.23 22.22 7.23 21.68V21.22C7.23 20.78 7.42 20.52 7.85 20.29C11.41 18.46 13.56 15.52 13.65 12.04C13.67 11.35 13.34 11.17 12.57 11.45C11.72 11.76 10.81 10.43 10.65 9.1Q10.23 4.9 11.38 3.34Z"/>
+        </g>
+      </g>
+      <path fill="#61DC2C" d="M11.65 1.6C12.76 1.6 13.62 1.9 14.42 2.4C15.69 3.2 16.07 4.89 15.99 6.27C15.81 9.22 13.87 11.74 10.96 11.74C8.39 11.74 6.23 9.89 6.23 7.32C6.23 4.24 8.65 1.6 11.65 1.6Z"/>
+    </g>
+  </g>
+</svg>
