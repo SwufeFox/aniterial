@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_vite" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_vite_strike { transform-origin: 12px 12px }
+    .si_vite_charge { transform-origin: 12px 8px }
+    .si_vite_tip { transform-origin: 13px 18px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_vite_strike.si_vite_load, svg.si_vite:hover .si_vite_strike.si_vite_replay {
+        animation: si_vite_strike 800ms ease-in-out
+      }
+      .si_vite_charge.si_vite_load, svg.si_vite:hover .si_vite_charge.si_vite_replay {
+        animation: si_vite_charge 800ms ease-in-out
+      }
+      .si_vite_tip.si_vite_load, svg.si_vite:hover .si_vite_tip.si_vite_replay {
+        animation: si_vite_tip 800ms ease-in-out
+      }
+    }
+    @keyframes si_vite_strike {
+      0% { transform: translate(.4px,-.4px) scale(.88,.83) }
+      14% { transform: translate(.64px,-1.6px) scale(.97,.8) }
+      25% { transform: translate(-.52px,.46px) scale(.92,1.02) }
+      33% { transform: translateY(1.38px) scale(1.035,.88) }
+      49% { transform: translate(.15px,-.22px) scale(.96,1.04) }
+      65% { transform: translateY(.4px) scale(1.018,.96) }
+      81% { transform: translateY(-.07px) scale(.995,1.01) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_vite_charge {
+      0% { transform: translate(2px,-3.7px) scale(.9,.82) }
+      13% { transform: translate(1.25px,-1.85px) }
+      24% { transform: translate(-.64px,2.05px) scale(1,1.26) }
+      39% { transform: translate(.42px,-1.28px) scale(1,.92) }
+      54% { transform: translate(-.2px,.6px) }
+      72% { transform: translateY(-.22px) }
+      90%,100% { transform: none }
+    }
+    @keyframes si_vite_tip {
+      0%,14% { transform: translate(1.8px,4.6px) }
+      27% { transform: translate(-.6px,-4.46px) scale(1.06,1.08) }
+      41% { transform: translate(.4px,1.8px) scale(.85,.88) }
+      57% { transform: translate(-.18px,-1.15px) scale(1.04,1.05) }
+      72% { transform: translateY(.45px) }
+      86% { transform: translateY(-.14px) }
+      98%,100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_vite_bolt">
+      <path d="M6.42 2H18.8C19.61 2 20.04 2.86 19.57 3.52L16.8 7.42C16.27 8.17 16.7 9 17.59 9H21.55C22.37 9 22.8 9.89 22.28 10.55L13.56 21.62C13.03 22.3 12 21.96 12 21.11V17.06C12 16.45 11.55 16 10.94 16H6.44C5.62 16 5.2 15.14 5.67 14.48L8.45 10.57C8.99 9.81 8.56 9 7.68 9H2.45C1.63 9 1.2 8.14 1.68 7.47L5.18 2.63Q5.63 2 6.42 2Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_vite_strike si_vite_load">
+    <g class="si_vite_strike si_vite_replay">
+      <g clip-path="url(#si_vite_bolt)">
+        <path fill="#9135ff" d="M0 0H24V24H0Z"/>
+        <g class="si_vite_charge si_vite_load">
+          <g class="si_vite_charge si_vite_replay">
+            <path fill="#ac83ff" d="M-6-12H30V5H19.3C17.2 8.12 13.53 11.66 9.78 11.66C9.09 11.66 8.9 11.18 9.32 10.59L10.57 8.84C11.13 8.05 10.68 7.2 9.73 7.2H-6Z"/>
+          </g>
+        </g>
+        <g class="si_vite_tip si_vite_load">
+          <g class="si_vite_tip si_vite_replay">
+            <path fill="#ffbd19" d="M11.3 33V19.92Q11.3 18.91 12.24 18.39L26 10.95V33Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

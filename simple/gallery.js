@@ -21,5 +21,6 @@ const simpleIcons = {
 "si_github":{"title":"GitHub","slug":"github","hex":"181717","source":"https://github.com/logos","guidelines":"https://github.com/logos","group":8,"jelly":"Branch"},
 "si_gitlab":{"title":"GitLab","slug":"gitlab","hex":"FC6D26","source":"https://about.gitlab.com/press/press-kit/","guidelines":"https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/","group":2,"jelly":"Flame"},
 "si_docker":{"title":"Docker","slug":"docker","hex":"6172FF","source":"https://www.docker.com/company/newsroom/media-resources/","guidelines":"https://www.docker.com/company/newsroom/media-resources/","group":5,"jelly":"Monitor"},
-"si_python":{"title":"Python","slug":"python","hex":"3776AB","source":"https://www.python.org/community/logos/","guidelines":"https://www.python.org/community/logos/","group":5,"jelly":"Connect"}
+"si_python":{"title":"Python","slug":"python","hex":"3776AB","source":"https://www.python.org/community/logos/","guidelines":"https://www.python.org/community/logos/","group":5,"jelly":"Connect"},
+"si_vite":{"title":"Vite","slug":"vite","hex":"9135FF","source":"https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vite/vite-icon-color-bracketless.svg","group":6,"jelly":"Code"}
 }
