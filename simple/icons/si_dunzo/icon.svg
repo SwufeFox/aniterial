@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dunzo" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Dunzo">
+  <style>
+    .si_dunzo_tile { transform-origin:12px 12px; --si_dunzo_motion:si_dunzo_dash }
+    .si_dunzo_top { transform-origin:10px 9px; --si_dunzo_motion:si_dunzo_lift }
+    .si_dunzo_bowl { transform-origin:13px 14px; --si_dunzo_motion:si_dunzo_snap }
+    .si_dunzo_zip { --si_dunzo_motion:si_dunzo_flash }
+    @keyframes si_dunzo_dash {
+      0%,94%,100% { transform:none }
+      16% { transform:translate(-.32px,.42px) scale(1.032,.91) }
+      39% { transform:translate(.4px,-.37px) skewX(-2deg) scale(.95,1.035) }
+      56% { transform:translate(-.13px,.12px) scale(1.035,.962) }
+      75% { transform:scale(.987,1.012) }
+    }
+    @keyframes si_dunzo_lift {
+      0%,6%,90%,100% { transform:none }
+      27% { transform:translate(-1.08px,-1.26px) rotate(-5deg) }
+      44% { transform:translate(.04px,.07px) }
+      60% { transform:translate(-.38px,-.31px) rotate(-1.8deg) }
+      77% { transform:translate(.02px,.02px) }
+    }
+    @keyframes si_dunzo_snap {
+      0%,13%,100% { transform:none }
+      36% { transform:translate(1.16px,1.08px) rotate(5deg) }
+      53% { transform:translate(-.07px,-.06px) }
+      68% { transform:translate(.42px,.34px) rotate(1.8deg) }
+      84% { transform:translate(-.04px,-.04px) }
+    }
+    @keyframes si_dunzo_flash {
+      0%,11% { stroke-dashoffset:8 }
+      32% { stroke-dashoffset:-7 }
+      53%,100% { stroke-dashoffset:-26 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_dunzo_load, svg.si_dunzo:hover .si_dunzo_replay {
+        animation:var(--si_dunzo_motion) .8s cubic-bezier(.33,0,.24,1)
+      }
+      .si_dunzo_load.si_dunzo_zip, svg.si_dunzo:hover .si_dunzo_replay.si_dunzo_zip {
+        animation-timing-function:linear
+      }
+      svg.si_dunzo:hover .si_dunzo_load { transform:none!important; stroke-dashoffset:8!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_dunzo_cut">
+      <path d="M5.43 15.47 8.74 8.23 11.76 10.43 14.7 5.6 Q16.93 6.45 17.62 8.96 L13.5 14.89 10.51 12.85 6.93 17.58 Q5.05 17.58 5.43 15.47Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_dunzo_tile si_dunzo_load">
+    <g class="si_dunzo_tile si_dunzo_replay">
+      <rect x="2.5" y="2.75" width="20" height="19.75" rx="4.32" fill="#00795C"/>
+      <rect x="1.5" y="1.5" width="20" height="19.75" rx="4.32" fill="#06CA99"/>
+      <g clip-path="url(#si_dunzo_cut)">
+        <path fill="#00795C" d="M5 5H18V18H5Z"/>
+        <g class="si_dunzo_zip si_dunzo_load" stroke-dashoffset="8">
+          <g class="si_dunzo_zip si_dunzo_replay">
+            <path fill="none" stroke="#08B996" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 36" d="M4.3 18.6 9.76 10.73 12.7 13.02 18.15 5.27"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_dunzo_top si_dunzo_load">
+        <g class="si_dunzo_top si_dunzo_replay">
+          <path fill="#FFF" d="M7.09 5.96 Q7.22 5.08 8.14 5.08 H12.37 Q13.83 5.08 14.83 5.62 Q15.18 5.79 14.99 6.12 L12.31 10.98 Q12.1 11.4 11.73 11.1 L9.66 9.41 Q9.24 9.07 8.97 9.57 L5.71 15.8 Q5.3 16.52 5.43 15.57Z"/>
+        </g>
+      </g>
+      <g class="si_dunzo_bowl si_dunzo_load">
+        <g class="si_dunzo_bowl si_dunzo_replay">
+          <path fill="#FFF" d="M6.54 17.02 10.08 12.3 Q10.39 11.88 10.77 12.2 L12.87 13.9 Q13.29 14.24 13.58 13.82 L17.07 8.8 Q17.43 8.32 17.62 8.9 C19.07 13.11 15.64 17.58 11.13 17.58 H6.91 Q6.16 17.58 6.54 17.02Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
