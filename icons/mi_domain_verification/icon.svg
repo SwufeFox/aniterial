@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_domain_verification">
+  <style>
+    @keyframes mi_domain_verification_window {
+      0%, 94%, 100% { transform: scale(1); }
+      14% { transform: scale(1.045,.9); }
+      29% { transform: scale(.974,1.045); }
+      41% { transform: scale(1.025,.952); }
+      62% { transform: scale(.982,1.038); }
+      76% { transform: scale(1.012,.98); }
+      86% { transform: scale(.996,1.007); }
+    }
+    @keyframes mi_domain_verification_verify {
+      0% { stroke-dashoffset: 0; transform: scale(1); }
+      15%, 18% { stroke-dashoffset: 12.2; transform: scale(.82); }
+      38% { stroke-dashoffset: 8; transform: translateY(.32px) scale(.96,.89); }
+      57% { stroke-dashoffset: 0; transform: rotate(-2deg) scale(1.11,1.09); }
+      71% { transform: rotate(1.5deg) scale(.94,.93); }
+      84% { transform: rotate(-.5deg) scale(1.026); }
+      96%, 100% { stroke-dashoffset: 0; transform: scale(1); }
+    }
+    .mi_domain_verification_frame { transform-origin: 12px 21px; }
+    .mi_domain_verification_mark { transform-origin: 12px 13.15px; }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_domain_verification > .mi_domain_verification_frame,
+      svg.mi_domain_verification:hover .mi_domain_verification_frame > .mi_domain_verification_frame {
+        animation: mi_domain_verification_window .8s ease-in-out;
+      }
+      .mi_domain_verification_frame > .mi_domain_verification_mark,
+      svg.mi_domain_verification:hover .mi_domain_verification_mark > .mi_domain_verification_mark {
+        animation: mi_domain_verification_verify .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_domain_verification_frame">
+    <g class="mi_domain_verification_frame">
+      <rect x="2" y="3" width="20" height="18" rx="3" fill="#339CFF"/>
+      <path fill="#fff" d="M4.25 7.5h15.5v9.75q0 1.5-1.5 1.5H5.75q-1.5 0-1.5-1.5Z"/>
+      <g class="mi_domain_verification_mark">
+        <g class="mi_domain_verification_mark">
+          <path d="M8.25 13.15l2.5 2.5 5-5" fill="none" stroke="#0875EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="12" stroke-dasharray="12 14"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
