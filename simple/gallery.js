@@ -127,5 +127,6 @@ const simpleIcons = {
 "si_abb":{"title":"ABB","slug":"abb","hex":"FF000F","source":"https://global.abb","group":1,"jelly":"Stop"},
 "si_abbott":{"title":"Abbott","slug":"abbott","hex":"008FC7","source":"https://commons.wikimedia.org/wiki/File:Logo_Abbott_Laboratories.svg","group":5,"jelly":"Connect"},
 "si_abbvie":{"title":"Abbvie","slug":"abbvie","hex":"071D49","source":"https://www.abbvie.com","group":5,"jelly":"Monitor"},
-"si_aboutdotme":{"title":"about.me","slug":"aboutdotme","hex":"333333","source":"https://about.me/assets","guidelines":"https://about.me/assets","group":8,"jelly":"User"}
+"si_aboutdotme":{"title":"about.me","slug":"aboutdotme","hex":"333333","source":"https://about.me/assets","guidelines":"https://about.me/assets","group":8,"jelly":"User"},
+"si_abstract":{"title":"Abstract","slug":"abstract","hex":"191A1B","source":"https://www.abstract.com/about","group":8,"jelly":"Code"}
 }

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_abstract" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_abstract_tile, .si_abstract_tile > g {
+      transform-origin: 12px 12px;
+      --si_abstract_move: si_abstract_spring;
+    }
+    .si_abstract_ring, .si_abstract_ring > g {
+      transform-origin: 10px 13.9px;
+      --si_abstract_move: si_abstract_roll;
+    }
+    .si_abstract_angle, .si_abstract_angle > g {
+      transform-origin: 17px 7px;
+      --si_abstract_move: si_abstract_snap;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_abstract_tile, .si_abstract_ring, .si_abstract_angle,
+      svg.si_abstract:hover .si_abstract_replay {
+        animation: var(--si_abstract_move) .8s cubic-bezier(.35,0,.2,1);
+      }
+    }
+    @keyframes si_abstract_spring {
+      0% { transform: scale(.93,.96) }
+      20% { transform: scale(.984,1.034) }
+      39% { transform: translateY(.26px) scale(1.044,.939) }
+      57% { transform: scale(.982,1.024) }
+      73% { transform: scale(1.012,.991) }
+      93%,100% { transform: none }
+    }
+    @keyframes si_abstract_roll {
+      0% { transform: translate(-4.25px,.17px) rotate(-123deg) scale(.67); stroke-dashoffset: 11 }
+      20% { transform: translate(-2.54px,.28px) rotate(-58deg) scale(.88,.98); stroke-dashoffset: 4.5 }
+      39% { transform: translate(.54px,.57px) rotate(9deg) scale(1.09,.88); stroke-dashoffset: 0 }
+      54% { transform: translate(-.19px,-.21px) rotate(-4deg) scale(.97,1.04) }
+      69% { transform: translate(.07px,.07px) rotate(1deg) scale(1.013,.99) }
+      85%,100% { transform: none }
+    }
+    @keyframes si_abstract_snap {
+      0%,25% { transform: translate(.84px,-1.1px) rotate(-10deg) scale(.66) }
+      40% { transform: translate(1.06px,-1.33px) rotate(-12deg) scale(.75) }
+      60% { transform: translate(-.1px,.14px) rotate(1.6deg) scale(1.065) }
+      74% { transform: translate(.08px,-.1px) rotate(-1deg) scale(.978) }
+      94%,100% { transform: none }
+    }
+  </style>
+  <g class="si_abstract_tile">
+    <g class="si_abstract_replay">
+      <path fill="#4324BE" d="M12 2.4C20.26 2.4 22.5 4.68 22.5 12.15S20.38 22.5 12 22.5C4.69 22.5 2.14 20.05 2.14 12.3S4.83 2.4 12 2.4Z"/>
+      <path fill="#895AF9" d="M11.86 1.5C19.82 1.5 22.32 3.73 22.32 11.37C22.32 18.49 18.9 21.31 11.39 21.31C3.82 21.31 1.5 19.37 1.5 11.6C1.5 3.88 3.85 1.5 11.86 1.5Z"/>
+      <g stroke="#fff" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <g class="si_abstract_ring">
+          <g class="si_abstract_replay">
+            <circle cx="10" cy="13.9" r="2.94" stroke-dasharray="19 21"/>
+          </g>
+        </g>
+        <g class="si_abstract_angle">
+          <g class="si_abstract_replay">
+            <path d="M7 7H17V17"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
