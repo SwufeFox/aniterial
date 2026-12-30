@@ -530,5 +530,6 @@ const simpleIcons = {
 "si_bunnydotnet":{"title":"bunny.net","slug":"bunnydotnet","hex":"FFAA49","source":"https://bunny.net","group":2,"jelly":"Bolt"},
 "si_bunq":{"title":"bunq","slug":"bunq","hex":"3394D7","source":"https://press.bunq.com/media_kits","group":5,"jelly":"Activity"},
 "si_burgerking":{"title":"Burger King","slug":"burgerking","hex":"D62300","source":"https://www.bk.com","guidelines":"https://www.bk.com/trademarks","group":1,"jelly":"Flame"},
-"si_burpsuite":{"title":"Burp Suite","slug":"burpsuite","hex":"FF6633","source":"https://portswigger.net","group":2,"jelly":"Tools"}
+"si_burpsuite":{"title":"Burp Suite","slug":"burpsuite","hex":"FF6633","source":"https://portswigger.net","group":2,"jelly":"Tools"},
+"si_burton":{"title":"Burton","slug":"burton","hex":"000000","source":"https://brand.burton.com/logo","guidelines":"https://brand.burton.com/logo","group":8,"jelly":"Views"}
 }
