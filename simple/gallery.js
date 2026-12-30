@@ -389,5 +389,6 @@ const simpleIcons = {
 "si_babylondotjs":{"title":"Babylon.js","slug":"babylondotjs","hex":"BB464B","source":"https://github.com/BabylonJS/Brand-Toolkit/blob/8583d4d9bf252a233fa480fa02ac6f367d5207a1/babylon_logo/monochrome/babylon_logo_monochrome_dark.svg","group":1,"jelly":"Gift"},
 "si_backblaze":{"title":"Backblaze","slug":"backblaze","hex":"E21E29","source":"https://www.backblaze.com/company/news.html","guidelines":"https://www.backblaze.com/company/news.html","group":1,"jelly":"Flame"},
 "si_backbone":{"title":"Backbone","slug":"backbone","hex":"000000","source":"https://backbone.com/press","guidelines":"https://backbone.com/press","group":8,"jelly":"Memory"},
-"si_backbonedotjs":{"title":"Backbone.js","slug":"backbonedotjs","hex":"0071B5","source":"https://commons.wikimedia.org/wiki/File:Backbone.js_logo.svg","license":{"type":"MIT"},"group":5,"jelly":"Connect"}
+"si_backbonedotjs":{"title":"Backbone.js","slug":"backbonedotjs","hex":"0071B5","source":"https://commons.wikimedia.org/wiki/File:Backbone.js_logo.svg","license":{"type":"MIT"},"group":5,"jelly":"Connect"},
+"si_backendless":{"title":"Backendless","slug":"backendless","hex":"1D77BD","source":"https://backendless.com","group":5,"jelly":"Database"}
 }
