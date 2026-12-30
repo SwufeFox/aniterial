@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_conekta" width="128" height="128" viewBox="0 0 24 24" fill="#355FED">
+  <style>
+    .si_conekta_bow { --si_conekta_at: 7px 12px; --si_conekta_fx: si_conekta_push 720ms }
+    .si_conekta_top { --si_conekta_at: 16px 6.5px; --si_conekta_fx: si_conekta_sweep 700ms }
+    .si_conekta_bottom { --si_conekta_at: 16px 6.5px; --si_conekta_fx: si_conekta_sweep 710ms 46ms }
+    .si_conekta_glint { --si_conekta_at: 5.9px 7.62px; --si_conekta_fx: si_conekta_flash 800ms }
+    .si_conekta_play, svg.si_conekta:hover .si_conekta_replay {
+      transform-origin: var(--si_conekta_at);
+      animation: var(--si_conekta_fx) cubic-bezier(.38,0,.24,1);
+    }
+    svg.si_conekta:hover .si_conekta_play { transform: none !important }
+    @keyframes si_conekta_push {
+      0%,100% { transform: none }
+      19% { transform: translateX(-.48px) scale(1.075,.82) }
+      37% { transform: translateX(1.1px) scale(1.13,.94) }
+      56% { transform: translateX(-.28px) scale(.93,1.035) }
+      76% { transform: translateX(.12px) scale(1.035,.98) }
+    }
+    @keyframes si_conekta_sweep {
+      0%,100% { transform: none }
+      19% { transform: translate(.32px,-.25px) rotate(-11deg) scale(.88,.83) }
+      41% { transform: translate(.22px,.19px) rotate(6.5deg) scale(1.04,1.012) }
+      60% { transform: translate(.13px,-.16px) rotate(-4deg) scale(.98,.97) }
+      78% { transform: translateY(.07px) rotate(1.6deg) scale(1.01) }
+    }
+    @keyframes si_conekta_flash {
+      0%,100% { transform: none }
+      22% { transform: translate(-.32px,.42px) scale(.77) }
+      47% { transform: translate(.55px,-.46px) scale(1.18) }
+      68% { transform: translate(-.15px,.21px) scale(.91) }
+      84% { transform: translate(.1px,-.08px) scale(1.035) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_conekta_play, svg.si_conekta:hover .si_conekta_replay { animation: none }
+    }
+  </style>
+  <defs>
+    <g id="si_conekta_sail">
+      <path d="M9.03 2.49C8.68 2.37 8.7 2.03 9.07 1.97C12.11 1.46 15.54 1.38 18.48 1.72C19.98 1.89 21.02 2.75 21.42 4.12C21.85 5.6 22.06 7.3 21.94 8.97C21.91 9.49 21.69 9.91 21.28 10.17C20.6 10.61 19.83 10.43 19.32 9.78C16.67 6.4 12.98 3.91 9.03 2.49Z"/>
+      <path fill="#719BFF" d="M9.03 2.49C14.58 3.32 20.85 5.79 21.28 10.17C20.6 10.61 19.83 10.43 19.32 9.78C16.67 6.4 12.98 3.91 9.03 2.49Z"/>
+    </g>
+  </defs>
+  <g class="si_conekta_bow si_conekta_play">
+    <g class="si_conekta_replay">
+      <path d="M2.04 12C2.04 9.47 3.09 6.94 4.87 5.04C5.46 4.41 6.15 4.19 7.01 4.34C8.78 4.64 10.52 5.46 11.74 6.55C11.99 6.77 12.08 7.04 12.01 7.39C11.39 10.37 11.39 13.63 12.01 16.61C12.08 16.96 11.99 17.23 11.74 17.45C10.52 18.54 8.78 19.36 7.01 19.66C6.15 19.81 5.46 19.59 4.87 18.96C3.09 17.06 2.04 14.53 2.04 12Z"/>
+      <path fill="#80B5FF" d="M11.74 6.55C11.99 6.77 12.08 7.04 12.01 7.39C11.39 10.37 11.39 13.63 12.01 16.61C12.08 16.96 11.99 17.23 11.74 17.45C9.56 15.93 8.38 14.05 8.38 12C8.38 9.95 9.56 8.07 11.74 6.55Z"/>
+      <g class="si_conekta_glint si_conekta_play">
+        <g class="si_conekta_replay">
+          <path d="M5.18 8.42 6.62 6.82" stroke="white" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_conekta_top si_conekta_play">
+    <g class="si_conekta_replay"><use href="#si_conekta_sail"/></g>
+  </g>
+  <g transform="translate(0 24) scale(1 -1)">
+    <g class="si_conekta_bottom si_conekta_play">
+      <g class="si_conekta_replay"><use href="#si_conekta_sail"/></g>
+    </g>
+  </g>
+</svg>

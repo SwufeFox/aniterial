@@ -711,5 +711,6 @@ const simpleIcons = {
 "si_comsol":{"title":"Comsol","slug":"comsol","hex":"368CCB","source":"https://cdn.comsol.com/company/comsol-brand-guide-November2019.pdf","group":5,"jelly":"Table"},
 "si_conan":{"title":"Conan","slug":"conan","hex":"6699CB","source":"https://conan.io","group":5,"jelly":"Database"},
 "si_concourse":{"title":"Concourse","slug":"concourse","hex":"3398DC","source":"https://concourse-ci.org","group":5,"jelly":"Share"},
-"si_condaforge":{"title":"Conda-Forge","slug":"condaforge","hex":"000000","source":"https://github.com/conda-forge/conda-forge.github.io/blob/34adb68298ca266af13c3d615f7af8b6c232f6fb/img/anvil.svg","group":8,"jelly":"Tools"}
+"si_condaforge":{"title":"Conda-Forge","slug":"condaforge","hex":"000000","source":"https://github.com/conda-forge/conda-forge.github.io/blob/34adb68298ca266af13c3d615f7af8b6c232f6fb/img/anvil.svg","group":8,"jelly":"Tools"},
+"si_conekta":{"title":"Conekta","slug":"conekta","hex":"0A1837","source":"https://www.conekta.com","group":5,"jelly":"Gem"}
 }
