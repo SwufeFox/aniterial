@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_chase">
+  <style>
+    @keyframes si_chase_turn {
+      0%,100% { transform: rotate(0deg) }
+      31% { transform: rotate(-21deg) }
+      65% { transform: rotate(3.4deg) }
+      84% { transform: rotate(-.9deg) }
+    }
+    @keyframes si_chase_slide {
+      0%,100% { transform: translateX(0) scale(1) }
+      29% { transform: translateX(3px) scale(.66,.84) }
+      57% { transform: translateX(-.13px) scale(1.035,.93) }
+      76% { transform: translateX(.38px) scale(.964,1.038) }
+      91% { transform: translateX(-.04px) scale(1.007,.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_chase_start, svg.si_chase:hover .si_chase_spin {
+        transform-origin: 12px 12px;
+        animation: si_chase_turn 740ms ease-in-out;
+      }
+      .si_chase_fold, svg.si_chase:hover .si_chase_refold {
+        transform-origin: 9.1px 7.4px;
+        animation: si_chase_slide 590ms cubic-bezier(.38,0,.22,1) var(--si_chase_delay,0ms);
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_chase_heel">
+      <path fill="#0964d6" d="M10.4 1.6H11.5L14 7.4H9.79A.69.69 0 0 1 9.1 6.71V2.9A1.3 1.3 0 0 1 10.4 1.6Z"/>
+      <path fill="#269bff" d="M10.78 1.6H15.18Q15.91 1.6 16.43 2.12L20.75 6.26C21.18 6.67 20.91 7.4 20.3 7.4H13.24L11.06 5.22Q10.78 4.94 10.78 4.54Z"/>
+    </g>
+    <g id="si_chase_tip">
+      <path fill="#0964d6" d="M12.68 1.6H15.18Q15.91 1.6 16.43 2.12L20.75 6.26C21.18 6.67 20.91 7.4 20.3 7.4H17.45L12.68 2.83Z"/>
+      <path fill="#269bff" d="M10.4 1.6H13.52L19.57 7.4H9.79A.69.69 0 0 1 9.1 6.71V2.9A1.3 1.3 0 0 1 10.4 1.6Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_chase_start">
+    <g class="si_chase_spin">
+      <g class="si_chase_fold">
+        <g class="si_chase_refold"><use href="#si_chase_heel"/></g>
+      </g>
+      <g transform="rotate(90 12 12)" style="--si_chase_delay:70ms">
+        <g class="si_chase_fold">
+          <g class="si_chase_refold"><use href="#si_chase_tip"/></g>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)" style="--si_chase_delay:140ms">
+        <g class="si_chase_fold">
+          <g class="si_chase_refold"><use href="#si_chase_heel"/></g>
+        </g>
+      </g>
+      <g transform="rotate(270 12 12)" style="--si_chase_delay:210ms">
+        <g class="si_chase_fold">
+          <g class="si_chase_refold"><use href="#si_chase_tip"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

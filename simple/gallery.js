@@ -587,5 +587,6 @@ const simpleIcons = {
 "si_channel4":{"title":"Channel 4","slug":"channel4","hex":"AAFF89","source":"https://mediaassets.channel4.com/guidelines/guide/34286b7b-ea25-404d-a43b-e912fc85b0e0/page/8a2dd59a-51df-4f47-aa37-c235a761455e","guidelines":"https://mediaassets.channel4.com/guidelines/guide/34286b7b-ea25-404d-a43b-e912fc85b0e0","group":4,"jelly":"Plan"},
 "si_charles":{"title":"Charles","slug":"charles","hex":"F3F5F5","source":"https://www.charlesproxy.com","group":8,"jelly":"Gem"},
 "si_chartdotjs":{"title":"Chart.js","slug":"chartdotjs","hex":"FF6384","source":"https://www.chartjs.org","group":1,"jelly":"Voice"},
-"si_chartmogul":{"title":"ChartMogul","slug":"chartmogul","hex":"13324B","source":"https://chartmogul.com/company/","group":5,"jelly":"RunLog"}
+"si_chartmogul":{"title":"ChartMogul","slug":"chartmogul","hex":"13324B","source":"https://chartmogul.com/company/","group":5,"jelly":"RunLog"},
+"si_chase":{"title":"Chase","slug":"chase","hex":"117ACA","source":"https://commons.wikimedia.org/wiki/File:Chase_logo_2007.svg","group":5,"jelly":"Send"}
 }
