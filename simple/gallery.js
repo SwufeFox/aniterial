@@ -76,5 +76,6 @@ const simpleIcons = {
 "si_dji":{"title":"DJI","slug":"dji","hex":"000000","source":"https://www.dji.com","group":8,"jelly":"Board"},
 "si_gitee":{"title":"Gitee","slug":"gitee","hex":"C71D23","source":"https://gitee.com/about_us","group":1,"jelly":"Voice"},
 "si_gitbook":{"title":"GitBook","slug":"gitbook","hex":"BBDDE5","source":"https://www.gitbook.com","group":5,"jelly":"Code"},
-"si_googlemaps":{"title":"Google Maps","slug":"googlemaps","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Maps_icon.svg","group":5,"jelly":"Location"}
+"si_googlemaps":{"title":"Google Maps","slug":"googlemaps","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Maps_icon.svg","group":5,"jelly":"Location"},
+"si_googlecloud":{"title":"Google Cloud","slug":"googlecloud","hex":"4285F4","source":"https://cloud.google.com","group":5,"jelly":"Group"}
 }
