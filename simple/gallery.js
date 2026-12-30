@@ -932,5 +932,6 @@ const simpleIcons = {
 "si_ebay":{"title":"eBay","slug":"ebay","hex":"E53238","source":"https://go.developer.ebay.com/logos","group":1,"jelly":"Group"},
 "si_ebox":{"title":"EBOX","slug":"ebox","hex":"BE2323","source":"https://www.ebox.ca","group":1,"jelly":"Gift"},
 "si_eclipseadoptium":{"title":"Eclipse Adoptium","slug":"eclipseadoptium","hex":"FF1464","source":"https://www.eclipse.org/org/artwork/","guidelines":"https://www.eclipse.org/legal/logo_guidelines.php","group":7,"jelly":"Like"},
-"si_eclipseche":{"title":"Eclipse Che","slug":"eclipseche","hex":"525C86","source":"https://www.eclipse.org/che/","group":5,"jelly":"Model"}
+"si_eclipseche":{"title":"Eclipse Che","slug":"eclipseche","hex":"525C86","source":"https://www.eclipse.org/che/","group":5,"jelly":"Model"},
+"si_eclipseide":{"title":"Eclipse IDE","slug":"eclipseide","hex":"2C2255","source":"https://www.eclipse.org/artwork/","group":5,"jelly":"Moon"}
 }

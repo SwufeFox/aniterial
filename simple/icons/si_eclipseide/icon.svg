@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_eclipseide">
+  <style>
+    @keyframes si_eclipseide_spring {
+      0%,100% { transform:scale(1) }
+      28% { transform:scale(1.04,.9) }
+      57% { transform:scale(.957,1.022) }
+      78% { transform:scale(1.012,.983) }
+    }
+    @keyframes si_eclipseide_orbit {
+      0%,100% { transform:rotate(0deg) }
+      26% { transform:rotate(-32deg) }
+      59% { transform:rotate(14deg) }
+      81% { transform:rotate(-4deg) }
+    }
+    @keyframes si_eclipseide_sweep {
+      0%,100% { transform:translate(0,0) }
+      32% { transform:translate(-17.5px,1px) }
+      69% { transform:translate(2.4px,.7px) }
+      85% { transform:translate(-.65px,-.2px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_eclipseide_body, .si_eclipseide:hover .si_eclipseide_body > g {
+        transform-origin:12px 12px;
+        animation:si_eclipseide_spring 740ms ease-in-out;
+      }
+      .si_eclipseide_rim, .si_eclipseide:hover .si_eclipseide_rim > g {
+        transform-origin:13.95px 12px;
+        animation:si_eclipseide_orbit 800ms ease-in-out;
+      }
+      .si_eclipseide_light, .si_eclipseide:hover .si_eclipseide_light > g {
+        transform-origin:10.4px 5.2px;
+        animation:si_eclipseide_sweep 800ms ease-in-out;
+      }
+      .si_eclipseide:hover .si_eclipseide_load { transform:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_eclipseide_disk">
+      <path d="M6.98 8.15C6.49 8.15 6.25 7.71 6.5 7.28C7.98 4.75 10.76 3.25 13.95 3.25S19.92 4.75 21.4 7.28C21.65 7.71 21.41 8.15 20.92 8.15Z"/>
+      <rect x="5.45" y="9.65" width="17" height="1.6" rx=".8"/>
+      <rect x="5.45" y="12.75" width="17" height="1.6" rx=".8"/>
+      <path d="M6.98 15.85C6.49 15.85 6.25 16.29 6.5 16.72C7.98 19.25 10.76 20.75 13.95 20.75S19.92 19.25 21.4 16.72C21.65 16.29 21.41 15.85 20.92 15.85Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_eclipseide_body si_eclipseide_load">
+    <g>
+      <g class="si_eclipseide_rim si_eclipseide_load">
+        <g>
+          <path fill="#FFA920" d="M10.42 1.52C5.41 1.9 1.34 6.26 1.34 12S5.41 22.1 10.42 22.48C11.13 22.53 11.26 21.76 10.58 21.53C6.58 20.18 3.73 16.53 3.73 12S6.58 3.82 10.58 2.47C11.26 2.24 11.13 1.47 10.42 1.52Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_eclipseide_disk)">
+        <rect width="24" height="24" fill="#6446CF"/>
+        <g class="si_eclipseide_light si_eclipseide_load">
+          <g>
+            <circle cx="10.4" cy="5.2" r="14.15" fill="#895BF5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
