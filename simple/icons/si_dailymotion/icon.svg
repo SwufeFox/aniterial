@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dailymotion" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_dailymotion_reel { transform-origin:12px 12px; --si_dailymotion_turn:si_dailymotion_spin .75s }
+    .si_dailymotion_top { transform-origin:7px 5.75px; --si_dailymotion_turn:si_dailymotion_feed .76s }
+    .si_dailymotion_bottom { transform-origin:8px 18.25px; --si_dailymotion_turn:si_dailymotion_pull .8s }
+    .si_dailymotion_flash { opacity:0; stroke-dasharray:23 125; --si_dailymotion_turn:si_dailymotion_glide .8s }
+    @keyframes si_dailymotion_spin {
+      0%,100% { transform:rotate(0) scale(1) }
+      16% { transform:rotate(-4deg) scale(.937,1.022) }
+      41% { transform:rotate(5deg) scale(1.04,.91) }
+      65% { transform:rotate(-2.6deg) scale(.977,1.033) }
+      83% { transform:rotate(.9deg) scale(1.012,.99) }
+    }
+    @keyframes si_dailymotion_feed {
+      0%,100% { transform:translateX(0) }
+      12% { transform:translateX(.7px) }
+      35% { transform:translateX(-1.2px) }
+      59% { transform:translateX(.54px) }
+      79% { transform:translateX(-.24px) }
+    }
+    @keyframes si_dailymotion_pull {
+      0%,100% { transform:translateX(0) }
+      17% { transform:translateX(-.7px) }
+      37% { transform:translateX(.75px) }
+      60% { transform:translateX(-1.22px) }
+      82% { transform:translateX(.32px) }
+    }
+    @keyframes si_dailymotion_glide {
+      0%,13% { stroke-dashoffset:25; opacity:0 }
+      23% { opacity:1 }
+      56% { opacity:1 }
+      71%,100% { stroke-dashoffset:-104; opacity:0 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_dailymotion_load, svg.si_dailymotion:hover .si_dailymotion_replay {
+        animation:var(--si_dailymotion_turn) ease-in-out
+      }
+      svg.si_dailymotion:hover .si_dailymotion_load { transform:none!important }
+      svg.si_dailymotion:hover .si_dailymotion_load.si_dailymotion_flash { opacity:0!important }
+    }
+  </style>
+  <g class="si_dailymotion_load si_dailymotion_reel" stroke="#216FFF" stroke-width="1.7" stroke-linejoin="round">
+    <g class="si_dailymotion_replay si_dailymotion_reel">
+      <path d="M9.5 2.4H11.6a9.6 9.6 0 0 1 0 19.2H9.5M9.5 5.75H11.6a6.25 6.25 0 0 1 0 12.5H9.5M9.5 9.1H11.6a2.9 2.9 0 0 1 0 5.8H9.5"/>
+      <g class="si_dailymotion_load si_dailymotion_top">
+        <g class="si_dailymotion_replay si_dailymotion_top">
+          <path d="M11 2.4H3.25M11 5.75H6.95M11 9.1H6.95"/>
+          <path d="M3.25 2.4 6.95 5.75V9.1L3.25 5.75Z" fill="#16DFE1" stroke-width="1.45"/>
+        </g>
+      </g>
+      <g class="si_dailymotion_load si_dailymotion_bottom">
+        <g class="si_dailymotion_replay si_dailymotion_bottom">
+          <path d="M11 14.9H4.95M11 18.25H8.65M11 21.6H8.65"/>
+          <path d="M4.95 14.9 8.65 18.25V21.6L4.95 18.25Z" fill="#16DFE1" stroke-width="1.45"/>
+        </g>
+      </g>
+      <g stroke="#16DFE1" stroke-linecap="round">
+        <path class="si_dailymotion_load si_dailymotion_flash" pathLength="100" d="M9.5 5.75H11.6a6.25 6.25 0 0 1 0 12.5H9.5"/>
+        <path class="si_dailymotion_replay si_dailymotion_flash" pathLength="100" d="M9.5 5.75H11.6a6.25 6.25 0 0 1 0 12.5H9.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
