@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_civo" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#2298F6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_civo_open {
+      0%, 100% { transform: none }
+      10% { transform: scale(.89,1.14) }
+      23% { transform: scale(1.045,.91) }
+      36% { transform: scale(.985,1.035) }
+      50% { transform: none }
+    }
+    @keyframes si_civo_tap {
+      0%, 6%, 53%, 100% { transform: none }
+      16% { transform: scaleY(.71) }
+      26% { transform: translateY(-.48px) scaleY(1.11) }
+      36% { transform: scaleY(.92) }
+      44% { transform: scaleY(1.035) }
+    }
+    @keyframes si_civo_spring {
+      0%, 21%, 100% { transform: none }
+      34% { transform: scaleY(1.14) }
+      46% { transform: scaleY(.935) }
+      56% { transform: scaleY(1.025) }
+      71% { transform: scale(1.027,.94) }
+      83% { transform: scale(.988,1.042) }
+      93% { transform: scale(1.004,.986) }
+    }
+    @keyframes si_civo_connect {
+      0%, 13% { opacity: 0; stroke-dashoffset: 100 }
+      15% { opacity: 1; stroke-dashoffset: 99 }
+      34% { stroke-dashoffset: 73 }
+      52% { stroke-dashoffset: 40 }
+      72%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_civo_fold {
+      0%, 33% { opacity: 0 }
+      40%, 100% { opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_civo_c { --si_civo_fx: si_civo_open; transform-origin: 5.7px 12px }
+      .si_civo_i { --si_civo_fx: si_civo_tap; transform-origin: 8.62px 14.67px }
+      .si_civo_vo { --si_civo_fx: si_civo_spring; transform-origin: 11.55px 9.33px }
+      .si_civo_line { --si_civo_fx: si_civo_connect; --si_civo_ease: linear }
+      .si_civo_tip { --si_civo_fx: si_civo_fold }
+      .si_civo_play, svg.si_civo:hover .si_civo_replay {
+        animation: var(--si_civo_fx) .8s var(--si_civo_ease,ease-in-out);
+      }
+      .si_civo_replay { transform-origin: inherit }
+    }
+  </style>
+  <g class="si_civo_c si_civo_play">
+    <g class="si_civo_replay">
+      <path d="M5.7 9.63C5.36 9.43 4.97 9.33 4.56 9.33C3.17 9.33 2.15 10.49 2.15 12S3.17 14.67 4.56 14.67C4.97 14.67 5.36 14.57 5.7 14.37"/>
+    </g>
+  </g>
+  <g class="si_civo_i si_civo_play">
+    <g class="si_civo_replay">
+      <path d="M8.62 9.33V14.67"/>
+    </g>
+  </g>
+  <g class="si_civo_vo si_civo_play">
+    <g class="si_civo_replay">
+      <g class="si_civo_line si_civo_play">
+        <g class="si_civo_replay">
+          <path pathLength="100" stroke-dasharray="102 150" d="M11.55 9.33L14.3 14.67L16.55 10.74C17.08 9.8 17.97 9.33 19.12 9.33C20.68 9.33 21.85 10.46 21.85 12S20.68 14.67 19.12 14.67C18.64 14.67 18.25 14.57 17.9 14.37"/>
+        </g>
+      </g>
+      <g class="si_civo_tip si_civo_play" fill="#1168EC" stroke="none">
+        <g class="si_civo_replay">
+          <path d="M14.34 12.99L15.01 14.3C15.21 14.69 15.06 15.17 14.67 15.38C14.28 15.58 13.8 15.43 13.59 15.04L13.42 14.71Q13.6 14.71 13.82 14.31Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
