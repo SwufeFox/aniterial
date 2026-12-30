@@ -47,5 +47,6 @@ const simpleIcons = {
 "si_tiktok":{"title":"TikTok","slug":"tiktok","hex":"000000","source":"https://tiktok.com","group":8,"jelly":"Music"},
 "si_x":{"title":"X","slug":"x","hex":"000000","source":"https://x.com","guidelines":"https://about.x.com/en/who-we-are/brand-toolkit","aliases":{"aka":["Twitter"]},"group":8,"jelly":"Close"},
 "si_facebook":{"title":"Facebook","slug":"facebook","hex":"0866FF","source":"https://about.meta.com/brand/resources/facebook/logo","guidelines":"https://about.meta.com/brand/resources/facebook/logo","group":5,"jelly":"Connect"},
-"si_pinterest":{"title":"Pinterest","slug":"pinterest","hex":"BD081C","source":"https://business.pinterest.com/en/brand-guidelines","guidelines":"https://business.pinterest.com/en/brand-guidelines","group":1,"jelly":"Pin"}
+"si_pinterest":{"title":"Pinterest","slug":"pinterest","hex":"BD081C","source":"https://business.pinterest.com/en/brand-guidelines","guidelines":"https://business.pinterest.com/en/brand-guidelines","group":1,"jelly":"Pin"},
+"si_dribbble":{"title":"Dribbble","slug":"dribbble","hex":"EA4C89","source":"https://dribbble.com/branding","group":7,"jelly":"Voice"}
 }

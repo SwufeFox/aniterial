@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dribbble" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_dribbble g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dribbble_bounce, svg.si_dribbble:hover .si_dribbble_bounce_again { animation: si_dribbble_bounce .8s ease-in-out }
+      .si_dribbble_roll, svg.si_dribbble:hover .si_dribbble_roll_again { animation: si_dribbble_roll .8s ease-in-out }
+      .si_dribbble_flex, svg.si_dribbble:hover .si_dribbble_flex_again { animation: si_dribbble_flex .8s ease-in-out }
+    }
+    @keyframes si_dribbble_bounce {
+      0%, 100% { transform: translate(0,0) scale(1) }
+      12% { transform: translate(0,1.87px) scale(1.044,.82); animation-timing-function: ease-out }
+      22% { transform: translate(-.46px,-.16px) scale(.93,1.022); animation-timing-function: ease-out }
+      39% { transform: translate(-.1px,-1.8px) scale(.84,.85); animation-timing-function: ease-in }
+      56% { transform: translate(.45px,-.16px) scale(.93,1.022); animation-timing-function: ease-in }
+      64% { transform: translate(0,1.64px) scale(1.044,.842); animation-timing-function: ease-out }
+      78% { transform: translate(.22px,-.77px) scale(.95,.965); animation-timing-function: ease-in }
+      88% { transform: translate(0,.57px) scale(1.02,.945) }
+      96% { transform: translate(0,-.09px) scale(.995,1.006) }
+    }
+    @keyframes si_dribbble_roll {
+      0%, 100% { transform: rotate(0deg) }
+      14% { transform: rotate(-12deg); animation-timing-function: linear }
+      56% { transform: rotate(38deg) }
+      64% { transform: rotate(41deg) }
+      85% { transform: rotate(-5deg) }
+      94% { transform: rotate(1.3deg) }
+    }
+    @keyframes si_dribbble_flex {
+      0%, 100% { transform: rotate(0deg) }
+      19% { transform: rotate(6deg) }
+      35% { transform: rotate(-5deg) }
+      57% { transform: rotate(-2deg) }
+      69% { transform: rotate(6deg) }
+      85% { transform: rotate(-2.5deg) }
+      95% { transform: rotate(.7deg) }
+    }
+  </style>
+  <defs>
+    <path id="si_dribbble_diagonal" d="M8.4 3.55C11.64 7.91 14.16 13.47 15.37 20.48Q15.53 21.35 16.43 21.13Q17.27 20.93 17.12 20.12C15.91 13.02 13.23 7.03 9.84 2.51Q9.28 1.82 8.58 2.35Q7.92 2.88 8.4 3.55Z"/>
+    <clipPath id="si_dribbble_crossings">
+      <use href="#si_dribbble_diagonal"/>
+    </clipPath>
+    <path id="si_dribbble_arcs" d="M2.84 10.88C9.18 10.78 16.03 9.45 18.68 5.64M6.23 19.18C9.36 13.73 14.59 11.59 21.12 12.95" fill="none" stroke-linecap="round" stroke-width="1.7"/>
+  </defs>
+  <g class="si_dribbble_bounce">
+    <g class="si_dribbble_bounce_again">
+      <circle cx="12" cy="12" r="9.46" fill="none" stroke="#fc3b72" stroke-width="1.82"/>
+      <g class="si_dribbble_roll">
+        <g class="si_dribbble_roll_again">
+          <use href="#si_dribbble_diagonal" fill="#f73471"/>
+          <g class="si_dribbble_flex">
+            <g class="si_dribbble_flex_again">
+              <use href="#si_dribbble_arcs" stroke="#fc3b72"/>
+            </g>
+          </g>
+          <g clip-path="url(#si_dribbble_crossings)">
+            <g class="si_dribbble_flex">
+              <g class="si_dribbble_flex_again">
+                <use href="#si_dribbble_arcs" stroke="#d9195d"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
