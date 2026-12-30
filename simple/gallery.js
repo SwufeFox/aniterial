@@ -452,5 +452,6 @@ const simpleIcons = {
 "si_bitrise":{"title":"Bitrise","slug":"bitrise","hex":"683D87","source":"https://www.bitrise.io/presskit","group":6,"jelly":"Memory"},
 "si_bitsy":{"title":"Bitsy","slug":"bitsy","hex":"6767B2","source":"https://www.bitsy.org/image/cat.svg","group":5,"jelly":"Code"},
 "si_bittorrent":{"title":"BitTorrent","slug":"bittorrent","hex":"050505","source":"https://www.bittorrent.com/products","guidelines":"https://www.bittorrent.com/pressroom","group":8,"jelly":"History"},
-"si_bitwarden":{"title":"Bitwarden","slug":"bitwarden","hex":"175DDC","source":"https://bitwarden.com/brand","guidelines":"https://bitwarden.com/brand","group":5,"jelly":"Lock"}
+"si_bitwarden":{"title":"Bitwarden","slug":"bitwarden","hex":"175DDC","source":"https://bitwarden.com/brand","guidelines":"https://bitwarden.com/brand","group":5,"jelly":"Lock"},
+"si_bitwig":{"title":"Bitwig","slug":"bitwig","hex":"FF5A00","source":"https://www.bitwig.com","group":2,"jelly":"Priority"}
 }
