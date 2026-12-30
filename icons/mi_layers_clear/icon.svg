@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_layers_clear" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_layers_clear_tile{transform-origin:12px 9.15px;animation:mi_layers_clear_lift .8s ease-in-out}
+    .mi_layers_clear_base{transform-origin:12px 18px;animation:mi_layers_clear_drop .8s ease-in-out}
+    .mi_layers_clear_slash{stroke-dasharray:27 31;stroke-linecap:round;animation:mi_layers_clear_wipe .8s cubic-bezier(.48,0,.23,1)}
+    svg.mi_layers_clear:hover .mi_layers_clear_tile{animation-name:mi_layers_clear_liftAgain}
+    svg.mi_layers_clear:hover .mi_layers_clear_base{animation-name:mi_layers_clear_dropAgain}
+    svg.mi_layers_clear:hover .mi_layers_clear_slash{animation-name:mi_layers_clear_wipeAgain}
+    @keyframes mi_layers_clear_lift{
+      16%{transform:translateY(.65px) scale(1.05,.88)}
+      42%{transform:translate(.45px,-1.12px) rotate(-4deg) scale(.94,1.05)}
+      63%{transform:translate(-.17px,.42px) rotate(1.4deg) scale(1.025,.95)}
+      81%{transform:translateY(-.16px) scale(.99,1.02)}
+    }
+    @keyframes mi_layers_clear_drop{
+      23%{transform:translateY(-.55px) scale(1.035,.94)}
+      55%{transform:translate(-.4px,1.12px) rotate(3deg) scale(.95,1.06)}
+      74%{transform:translate(.14px,-.33px) rotate(-1deg) scale(1.02,.96)}
+      88%{transform:translateY(.12px)}
+    }
+    @keyframes mi_layers_clear_wipe{
+      0%,13%{stroke-dashoffset:28}
+      57%{stroke-dashoffset:0}
+      69%{stroke-dashoffset:2.4}
+      83%,100%{stroke-dashoffset:0}
+    }
+    @keyframes mi_layers_clear_liftAgain{
+      16%{transform:translateY(.65px) scale(1.05,.88)}
+      42%{transform:translate(.45px,-1.12px) rotate(-4deg) scale(.94,1.05)}
+      63%{transform:translate(-.17px,.42px) rotate(1.4deg) scale(1.025,.95)}
+      81%{transform:translateY(-.16px) scale(.99,1.02)}
+    }
+    @keyframes mi_layers_clear_dropAgain{
+      23%{transform:translateY(-.55px) scale(1.035,.94)}
+      55%{transform:translate(-.4px,1.12px) rotate(3deg) scale(.95,1.06)}
+      74%{transform:translate(.14px,-.33px) rotate(-1deg) scale(1.02,.96)}
+      88%{transform:translateY(.12px)}
+    }
+    @keyframes mi_layers_clear_wipeAgain{
+      0%,13%{stroke-dashoffset:28}
+      57%{stroke-dashoffset:0}
+      69%{stroke-dashoffset:2.4}
+      83%,100%{stroke-dashoffset:0}
+    }
+    @media(prefers-reduced-motion:reduce){
+      svg.mi_layers_clear .mi_layers_clear_tile,svg.mi_layers_clear .mi_layers_clear_base,svg.mi_layers_clear .mi_layers_clear_slash{animation:none!important}
+    }
+  </style>
+  <defs>
+    <mask id="mi_layers_clear_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path class="mi_layers_clear_slash" d="M3.15 2.85 21.15 20.85" stroke="black" stroke-width="4.95"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#mi_layers_clear_gap)">
+    <g class="mi_layers_clear_base">
+      <path d="M3.25 14.98 10.45 19.44Q12 20.4 13.55 19.44L20.75 14.98" stroke="#734EE8" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <g class="mi_layers_clear_tile">
+      <path fill="#977AFF" d="M9.94 2.9C11.23 2.1 12.77 2.1 14.06 2.9L21.25 7.35C22.75 8.27 22.75 10.03 21.25 10.95L14.06 15.4C12.77 16.2 11.23 16.2 9.94 15.4L2.75 10.95C1.25 10.03 1.25 8.27 2.75 7.35Z"/>
+    </g>
+  </g>
+  <path class="mi_layers_clear_slash" d="M3.15 2.85 21.15 20.85" stroke="#5829B9" stroke-width="2.35"/>
+</svg>
