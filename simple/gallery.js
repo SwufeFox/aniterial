@@ -447,5 +447,6 @@ const simpleIcons = {
 "si_bitcoincash":{"title":"Bitcoin Cash","slug":"bitcoincash","hex":"0AC18E","source":"https://www.bitcoincash.org/graphics","group":4,"jelly":"Check"},
 "si_bitcoinsv":{"title":"Bitcoin SV","slug":"bitcoinsv","hex":"EAB300","source":"https://bitcoinsv.com","group":3,"jelly":"Coin"},
 "si_bitcomet":{"title":"BitComet","slug":"bitcomet","hex":"F49923","source":"https://en.wikipedia.org/wiki/File:BitComet_logo.svg","group":2,"jelly":"Bolt"},
-"si_bitdefender":{"title":"Bitdefender","slug":"bitdefender","hex":"ED1C24","source":"https://brand.bitdefender.com","group":1,"jelly":"Checkpoint"}
+"si_bitdefender":{"title":"Bitdefender","slug":"bitdefender","hex":"ED1C24","source":"https://brand.bitdefender.com","group":1,"jelly":"Checkpoint"},
+"si_bitly":{"title":"Bitly","slug":"bitly","hex":"EE6123","source":"https://bitly.com/pages/press","group":2,"jelly":"Timer"}
 }

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bitly" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_bitly_mark { transform-origin: 12px 12px }
+    .si_bitly_letter { transform-origin: 13.45px 21.25px }
+    .si_bitly_hook { transform-origin: 10.05px 18px }
+    @keyframes si_bitly_spring {
+      0% { transform: rotate(-12deg) scale(.9,.96) }
+      34% { transform: rotate(3deg) scale(.99,1.04) }
+      49% { transform: rotate(-1deg) scale(1.05,.92) }
+      73% { transform: scale(.98,1.025) }
+      100% { transform: none }
+    }
+    @keyframes si_bitly_sweep {
+      0% { stroke-dashoffset: 92; animation-timing-function: cubic-bezier(.35,0,.59,.67) }
+      47%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_bitly_loop {
+      0%,46% { stroke-dashoffset: 104 }
+      70%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_bitly_bounce {
+      0%,46% { transform: scale(1.035,.78) }
+      65% { transform: scale(.95,1.09) }
+      79% { transform: scale(1.02,.96) }
+      100% { transform: none }
+    }
+    @keyframes si_bitly_flick {
+      0%,51% { stroke-dashoffset: 104; transform: skewX(6deg) scaleY(.82) }
+      76% { stroke-dashoffset: 0; transform: skewX(-5deg) scaleY(1.12) }
+      88% { stroke-dashoffset: 0; transform: skewX(2deg) scaleY(.95) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bitly_mark.si_bitly_auto, svg.si_bitly:hover .si_bitly_mark.si_bitly_replay { animation: si_bitly_spring 750ms ease-in-out }
+      .si_bitly_arc.si_bitly_auto, svg.si_bitly:hover .si_bitly_arc.si_bitly_replay { animation: si_bitly_sweep 800ms linear }
+      .si_bitly_bowl.si_bitly_auto, svg.si_bitly:hover .si_bitly_bowl.si_bitly_replay { animation: si_bitly_loop 800ms linear }
+      .si_bitly_letter.si_bitly_auto, svg.si_bitly:hover .si_bitly_letter.si_bitly_replay { animation: si_bitly_bounce 760ms ease-in-out }
+      .si_bitly_hook.si_bitly_auto, svg.si_bitly:hover .si_bitly_hook.si_bitly_replay { animation: si_bitly_flick 800ms ease-in-out }
+    }
+  </style>
+  <g class="si_bitly_mark si_bitly_auto" stroke-dasharray="102 110">
+    <g class="si_bitly_mark si_bitly_replay">
+      <g class="si_bitly_arc si_bitly_auto">
+        <g class="si_bitly_arc si_bitly_replay">
+          <path stroke="#FF662A" stroke-width="2.2" pathLength="100" d="M6.1 19.3C3.94 17.59 2.6 15 2.6 12a9.4 9.4 0 0 1 18.8 0c0 4.73-3.93 9.25-7.95 9.25"/>
+        </g>
+      </g>
+      <g class="si_bitly_letter si_bitly_auto" stroke="#F64B0B" stroke-width="2.4">
+        <g class="si_bitly_letter si_bitly_replay">
+          <g class="si_bitly_bowl si_bitly_auto">
+            <g class="si_bitly_bowl si_bitly_replay">
+              <path pathLength="100" d="M13.45 21.25c-2.13 0-3.4-1.05-3.4-3.25 0-2.8 1.58-4.75 4.03-4.75 1.99 0 3.02 1.44 3.02 3.61 0 2.72-1.37 4.39-3.65 4.39Z"/>
+            </g>
+          </g>
+          <g class="si_bitly_hook si_bitly_auto">
+            <g class="si_bitly_hook si_bitly_replay">
+              <path pathLength="100" d="M10.05 18v-7.7c0-1.44-.35-2.05-1.25-2.05-.48 0-.88.23-1.12.67"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
