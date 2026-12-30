@@ -561,5 +561,6 @@ const simpleIcons = {
 "si_cardmarket":{"title":"Cardmarket","slug":"cardmarket","hex":"012169","source":"https://github.com/simple-icons/simple-icons/issues/13380#issuecomment-2993697122","group":5,"jelly":"Sources"},
 "si_carlsberggroup":{"title":"Carlsberg Group","slug":"carlsberggroup","hex":"00321E","source":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","guidelines":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","group":4,"jelly":"Sprout"},
 "si_carrd":{"title":"Carrd","slug":"carrd","hex":"596CAF","source":"https://carrd.co/docs/general/brand-assets","group":5,"jelly":"Code"},
-"si_carrefour":{"title":"Carrefour","slug":"carrefour","hex":"004E9F","source":"https://en.wikipedia.org/wiki/File:Carrefour_logo_no_tag.svg","group":5,"jelly":"Share"}
+"si_carrefour":{"title":"Carrefour","slug":"carrefour","hex":"004E9F","source":"https://en.wikipedia.org/wiki/File:Carrefour_logo_no_tag.svg","group":5,"jelly":"Share"},
+"si_carto":{"title":"Carto","slug":"carto","hex":"EB1510","source":"https://carto.com/brand/","group":1,"jelly":"Location"}
 }
