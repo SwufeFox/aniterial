@@ -795,5 +795,6 @@ const simpleIcons = {
 "si_darkreader":{"title":"Dark Reader","slug":"darkreader","hex":"141E24","source":"https://github.com/simple-icons/simple-icons/pull/3348#issuecomment-667090608","group":8,"jelly":"Moon"},
 "si_darty":{"title":"Darty","slug":"darty","hex":"EB1B23","source":"https://www.darty.com","group":1,"jelly":"Stop"},
 "si_daserste":{"title":"Das Erste","slug":"daserste","hex":"001A4B","source":"https://commons.wikimedia.org/wiki/File:Das_Erste_2014.svg","group":5,"jelly":"Play"},
-"si_dash":{"title":"Dash","slug":"dash","hex":"008DE4","source":"https://www.dash.org/brand-assets/","guidelines":"https://www.dash.org/brand-guidelines/","group":5,"jelly":"Send"}
+"si_dash":{"title":"Dash","slug":"dash","hex":"008DE4","source":"https://www.dash.org/brand-assets/","guidelines":"https://www.dash.org/brand-guidelines/","group":5,"jelly":"Send"},
+"si_dash0":{"title":"Dash0","slug":"dash0","hex":"EA3D3B","source":"https://www.dash0.com","group":1,"jelly":"Group"}
 }
