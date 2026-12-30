@@ -2073,5 +2073,6 @@ const gallery = {
   "mi_query_builder": [2, "query_builder"],
   "mi_work": [2, "work"],
   "mi_work_off": [2, "work_off"],
-  "mi_cases": [2, "cases"]
+  "mi_cases": [2, "cases"],
+  "mi_confirmation_num": [2, "confirmation_num", "confirmation_number"]
 }

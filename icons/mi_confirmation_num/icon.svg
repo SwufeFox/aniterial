@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_confirmation_num" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_confirmation_num_flex {
+      0%, 96%, 100% { transform: none }
+      14% { transform: translateY(.64px) rotate(-2deg) scale(1.025,.91) }
+      32% { transform: translateY(-.65px) rotate(1deg) scale(.94,1.055) }
+      54% { transform: translateY(-.28px) scale(.99,.98) }
+      69% { transform: translateY(.45px) scale(1.035,.95) }
+      81% { transform: translateY(-.15px) scale(.988,1.02) }
+    }
+    @keyframes mi_confirmation_num_tear {
+      0%, 10%, 95%, 100% { transform: none }
+      25% { transform: rotate(var(--back)) }
+      53% { transform: translateX(var(--pull)) rotate(var(--bend)) }
+      69% { transform: rotate(var(--back)) }
+      81% { transform: rotate(var(--echo)) }
+    }
+    @keyframes mi_confirmation_num_punch {
+      0%, 100% { transform: none }
+      19% { transform: scale(.63,.48) }
+      40% { transform: scale(1.45,1.5) }
+      61% { transform: scale(.88,.82) }
+      79% { transform: scale(1.08) }
+    }
+    .mi_confirmation_num_ticket { --motion: mi_confirmation_num_flex }
+    .mi_confirmation_num_left {
+      --motion: mi_confirmation_num_tear;
+      --pull: -.2px; --bend: -5.5deg; --back: 1.8deg; --echo: -.8deg;
+    }
+    .mi_confirmation_num_right {
+      --motion: mi_confirmation_num_tear;
+      --pull: .2px; --bend: 5.5deg; --back: -1.8deg; --echo: .8deg;
+    }
+    .mi_confirmation_num_holes { --motion: mi_confirmation_num_punch; --length: .4s }
+    .mi_confirmation_num_top { --y: 7.75px; --delay: .03s }
+    .mi_confirmation_num_middle { --delay: .19s }
+    .mi_confirmation_num_bottom { --y: 16.25px; --delay: .35s }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_confirmation_num_play,
+      svg.mi_confirmation_num:hover .mi_confirmation_num_play > g {
+        transform-origin: 12px var(--y,12px);
+        animation: var(--motion) var(--length,.8s) cubic-bezier(.38,0,.25,1) var(--delay,0s);
+      }
+    }
+  </style>
+  <g class="mi_confirmation_num_play mi_confirmation_num_ticket" fill="#22CA91">
+    <g>
+      <g class="mi_confirmation_num_play mi_confirmation_num_left">
+        <g>
+          <path d="M12.5 4H4.55C2.95 4 2 4.95 2 6.55V8.8C2 9.45 2.31 9.88 2.87 10.14A2.05 2.05 0 0 1 2.87 13.86C2.31 14.12 2 14.55 2 15.2V17.45C2 19.05 2.95 20 4.55 20H12.5Z"/>
+        </g>
+      </g>
+      <g class="mi_confirmation_num_play mi_confirmation_num_right">
+        <g>
+          <path d="M11.5 4H19.45C21.05 4 22 4.95 22 6.55V8.8C22 9.45 21.69 9.88 21.13 10.14A2.05 2.05 0 0 0 21.13 13.86C21.69 14.12 22 14.55 22 15.2V17.45C22 19.05 21.05 20 19.45 20H11.5Z"/>
+        </g>
+      </g>
+      <g class="mi_confirmation_num_holes" fill="#fff">
+        <g class="mi_confirmation_num_play mi_confirmation_num_top">
+          <g><rect x="10.9" y="6.65" width="2.2" height="2.2" rx=".41"/></g>
+        </g>
+        <g class="mi_confirmation_num_play mi_confirmation_num_middle">
+          <g><rect x="10.9" y="10.9" width="2.2" height="2.2" rx=".41"/></g>
+        </g>
+        <g class="mi_confirmation_num_play mi_confirmation_num_bottom">
+          <g><rect x="10.9" y="15.15" width="2.2" height="2.2" rx=".41"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
