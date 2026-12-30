@@ -2157,5 +2157,6 @@ const gallery = {
   "mi_open_with": [1, "open_with"],
   "mi_next_plan": [1, "next_plan"],
   "mi_tab": [1, "tab"],
-  "mi_tab_unselected": [1, "tab_unselected"]
+  "mi_tab_unselected": [1, "tab_unselected"],
+  "mi_menu_open": [1, "menu_open"]
 }
