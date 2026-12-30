@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_eac" width="128" height="128" viewBox="0 0 24 24" fill="#8868F4">
+  <style>
+    .si_eac_e { --si_eac_move:si_eac_left; --si_eac_pivot:4.15px 12px }
+    .si_eac_a { --si_eac_move:si_eac_press; --si_eac_pivot:12px 12px }
+    .si_eac_c { --si_eac_move:si_eac_right; --si_eac_pivot:19.85px 12px }
+    .si_eac_arm { --si_eac_move:si_eac_latch; --si_eac_pivot:4.15px 12px }
+    .si_eac_bar { --si_eac_move:si_eac_slide; --si_eac_pivot:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_eac_load, svg.si_eac:hover .si_eac_load > g {
+        transform-origin:var(--si_eac_pivot);
+        animation:var(--si_eac_move) .8s cubic-bezier(.36,0,.25,1)
+      }
+      svg.si_eac:hover .si_eac_load { transform:none !important }
+    }
+    @keyframes si_eac_press {
+      0%,65%,100% { transform:none }
+      16%,23% { transform:translateY(-2.7px) scale(1.055,.7) }
+      38% { transform:translateY(.55px) scale(.98,1.035) }
+      49% { transform:translateY(-.32px) scale(1.02,.955) }
+    }
+    @keyframes si_eac_left {
+      0%,8%,78%,100% { transform:none }
+      26%,35% { transform:translate(-.55px,2.4px) scale(1.045,.74) }
+      52% { transform:translate(.15px,-.5px) scale(.98,1.03) }
+      63% { transform:translateY(.25px) scale(1.02,.96) }
+    }
+    @keyframes si_eac_right {
+      0%,14%,89%,100% { transform:none }
+      32%,42% { transform:translate(.55px,2.4px) scale(1.045,.74) }
+      60% { transform:translate(-.15px,-.5px) scale(.98,1.03) }
+      72% { transform:translateY(.25px) scale(1.02,.96) }
+    }
+    @keyframes si_eac_slide {
+      0%,6%,81%,100% { transform:none }
+      26%,40% { transform:translateY(-3.65px) }
+      56% { transform:translateY(.65px) scaleY(.88) }
+      67% { transform:translateY(-.32px) scaleY(1.07) }
+    }
+    @keyframes si_eac_latch {
+      0%,15%,100% { transform:none }
+      34%,52% { transform:translateY(3.65px) }
+      68% { transform:translateY(-.68px) scaleY(.88) }
+      81% { transform:translateY(.31px) scaleY(1.06) }
+    }
+  </style>
+  <g class="si_eac_load si_eac_e">
+    <g>
+      <g class="si_eac_load si_eac_arm">
+        <g>
+          <path fill="#7046E6" d="M3.5 10.4H4.15Q4.15 10.8 4.55 10.8H5.5Q6.55 10.8 6.55 11.85V12.15Q6.55 13.2 5.5 13.2H4.55Q4.15 13.2 4.15 13.6H3.5Z"/>
+        </g>
+      </g>
+      <path d="M3.1 1.75H5.5Q6.55 1.75 6.55 2.8V3.1Q6.55 4.15 5.5 4.15H4.55Q4.15 4.15 4.15 4.55V19.45Q4.15 19.85 4.55 19.85H5.5Q6.55 19.85 6.55 20.9V21.2Q6.55 22.25 5.5 22.25H3.1Q1.75 22.25 1.75 20.9V3.1Q1.75 1.75 3.1 1.75Z"/>
+    </g>
+  </g>
+  <g class="si_eac_load si_eac_a">
+    <g>
+      <g class="si_eac_load si_eac_bar">
+        <g>
+          <path d="M10.2 10.4H10.8Q10.8 10.8 11.2 10.8H12.8Q13.2 10.8 13.2 10.4H13.8V13.6H13.2Q13.2 13.2 12.8 13.2H11.2Q10.8 13.2 10.8 13.6H10.2Z"/>
+        </g>
+      </g>
+      <path fill="#7046E6" d="M9.75 1.75H14.25Q15.6 1.75 15.6 3.1V21.15Q15.6 22.25 14.5 22.25H14.3Q13.2 22.25 13.2 21.15V4.55Q13.2 4.15 12.8 4.15H11.2Q10.8 4.15 10.8 4.55V21.15Q10.8 22.25 9.7 22.25H9.5Q8.4 22.25 8.4 21.15V3.1Q8.4 1.75 9.75 1.75Z"/>
+    </g>
+  </g>
+  <g class="si_eac_load si_eac_c">
+    <g>
+      <path d="M18.8 1.75H21.2Q22.25 1.75 22.25 2.8V3.1Q22.25 4.15 21.2 4.15H20.25Q19.85 4.15 19.85 4.55V19.45Q19.85 19.85 20.25 19.85H21.2Q22.25 19.85 22.25 20.9V21.2Q22.25 22.25 21.2 22.25H18.8Q17.45 22.25 17.45 20.9V3.1Q17.45 1.75 18.8 1.75Z"/>
+    </g>
+  </g>
+</svg>

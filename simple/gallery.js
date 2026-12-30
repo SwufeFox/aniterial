@@ -924,5 +924,6 @@ const simpleIcons = {
 "si_dynatrace":{"title":"Dynatrace","slug":"dynatrace","hex":"1496FF","source":"https://www.dynatrace.com/company/press-kit/","group":5,"jelly":"Gem"},
 "si_edotleclerc":{"title":"E.Leclerc","slug":"edotleclerc","hex":"0066CC","source":"https://www.e.leclerc/assets/images/sue-logo.svg","group":5,"jelly":"Status"},
 "si_e3":{"title":"E3","slug":"e3","hex":"E73D2F","source":"https://commons.wikimedia.org/wiki/File:E3_Logo.svg","aliases":{"aka":["Electronic Entertainment Expo"]},"group":1,"jelly":"Priority"},
-"si_ea":{"title":"EA","slug":"ea","hex":"000000","source":"https://www.ea.com","group":8,"jelly":"Code"}
+"si_ea":{"title":"EA","slug":"ea","hex":"000000","source":"https://www.ea.com","group":8,"jelly":"Code"},
+"si_eac":{"title":"EAC","slug":"eac","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:EAC-black-on-white.svg","aliases":{"aka":["Eurasian Conformity"]},"group":8,"jelly":"Columns"}
 }
