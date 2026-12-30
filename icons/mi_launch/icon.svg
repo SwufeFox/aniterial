@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_launch" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_launch_frame { transform-origin: 12px 12px }
+    .mi_launch_arrow { transform-origin: 20.75px 3.25px }
+    @keyframes mi_launch_push {
+      0%, 96%, 100% { transform: none }
+      20% { transform: translate(-2.65px, 2.65px) rotate(-45deg) scale(.8,.95) rotate(45deg) }
+      37% { transform: translate(1.22px,-1.22px) rotate(-45deg) scale(1.08,.95) rotate(45deg) }
+      46% { transform: translate(1px,-1px) rotate(-45deg) scale(.94,1.035) rotate(45deg) }
+      62% { transform: translate(-.5px,.5px) rotate(-45deg) scale(1.035,.98) rotate(45deg) }
+      79% { transform: translate(.16px,-.16px) rotate(-45deg) scale(.985,1.01) rotate(45deg) }
+    }
+    @keyframes mi_launch_recoil {
+      0%, 12%, 98%, 100% { transform: none }
+      27% { transform: translate(-.2px,.2px) scale(.96) }
+      43% { transform: translate(-.65px,.65px) scale(1.045,1.015) }
+      58% { transform: translate(.26px,-.26px) scale(.99,1.028) }
+      73% { transform: translate(-.14px,.14px) scale(1.008,.984) }
+      87% { transform: translate(.05px,-.05px) scale(.995,1.005) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_launch > .mi_launch_arrow,
+      svg.mi_launch:hover .mi_launch_arrow > .mi_launch_arrow {
+        animation: mi_launch_push .8s cubic-bezier(.34,0,.28,1);
+      }
+      svg.mi_launch > .mi_launch_frame,
+      svg.mi_launch:hover .mi_launch_frame > .mi_launch_frame {
+        animation: mi_launch_recoil .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_launch_frame">
+    <g class="mi_launch_frame">
+      <path d="M9.3 3.25H6.1C4.23 3.25 3.25 4.23 3.25 6.1V17.9C3.25 19.77 4.23 20.75 6.1 20.75H17.9C19.77 20.75 20.75 19.77 20.75 17.9V14.7"
+            fill="none" stroke="#48B5FF" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_launch_arrow">
+    <g class="mi_launch_arrow">
+      <path d="M14.85 3.25H20.75V9.15M20.75 3.25 9.25 14.75"
+            fill="none" stroke="#48B5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path fill="#158BFA" d="M13.63 3.52Q13.97 3.85 14.53 3.85H18.38L17.73 4.5H14.85A1.25 1.25 0 0 1 13.63 3.52Z
+        M21.96 2.94Q22 3.08 22 3.25V9.15A1.25 1.25 0 0 1 19.5 9.15V6.27L10.134 15.634A1.25 1.25 0 0 1 8.06 15.13Q8.8 15.67 9.5 15.4Z"/>
+    </g>
+  </g>
+</svg>
