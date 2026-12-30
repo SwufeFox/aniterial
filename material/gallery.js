@@ -1962,5 +1962,6 @@ const gallery = {
   "mi_auto_awesome_mosaic": [4, "auto_awesome_mosaic"],
   "mi_branding_watermark": [4, "branding_watermark"],
   "mi_browse_gallery": [4, "browse_gallery"],
-  "mi_burst_mode": [4, "burst_mode"]
+  "mi_burst_mode": [4, "burst_mode"],
+  "mi_compare": [4, "compare"]
 }

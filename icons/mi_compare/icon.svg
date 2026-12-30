@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_compare" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_compare .mi_compare_slider,
+    .mi_compare .mi_compare_photo {
+      --step: 1px;
+      transform-origin: 12px 12px;
+      animation: mi_compare_sweep 800ms cubic-bezier(.42,0,.25,1);
+    }
+    .mi_compare .mi_compare_photo { --step: -1px }
+    .mi_compare .mi_compare_bar {
+      transform-origin: 11px 12px;
+      animation: mi_compare_bounce 800ms ease-in-out;
+    }
+    .mi_compare .mi_compare_peak {
+      transform-origin: 12px 18.5px;
+      animation: mi_compare_bounce 738ms ease-in-out 62ms;
+    }
+    svg.mi_compare:hover .mi_compare_slider,
+    svg.mi_compare:hover .mi_compare_photo { animation-name: mi_compare_resweep }
+    svg.mi_compare:hover .mi_compare_bar,
+    svg.mi_compare:hover .mi_compare_peak { animation-name: mi_compare_rebound }
+    @keyframes mi_compare_sweep {
+      0%,100% { transform: translateX(0) }
+      10% { transform: translateX(calc(.6 * var(--step))) }
+      32% { transform: translateX(calc(-3.2 * var(--step))) }
+      61% { transform: translateX(calc(3.15 * var(--step))) }
+      82% { transform: translateX(calc(-.62 * var(--step))) }
+      93% { transform: translateX(calc(.16 * var(--step))) }
+    }
+    @keyframes mi_compare_resweep {
+      0%,100% { transform: translateX(0) }
+      10% { transform: translateX(calc(.6 * var(--step))) }
+      32% { transform: translateX(calc(-3.2 * var(--step))) }
+      61% { transform: translateX(calc(3.15 * var(--step))) }
+      82% { transform: translateX(calc(-.62 * var(--step))) }
+      93% { transform: translateX(calc(.16 * var(--step))) }
+    }
+    @keyframes mi_compare_bounce {
+      0%,100% { transform: scaleY(1) }
+      10%,61% { transform: scaleY(.9) }
+      24%,48% { transform: scaleY(1.055) }
+      34% { transform: scaleY(.92) }
+      75% { transform: scaleY(1.045) }
+      87% { transform: scaleY(.98) }
+    }
+    @keyframes mi_compare_rebound {
+      0%,100% { transform: scaleY(1) }
+      10%,61% { transform: scaleY(.9) }
+      24%,48% { transform: scaleY(1.055) }
+      34% { transform: scaleY(.92) }
+      75% { transform: scaleY(1.045) }
+      87% { transform: scaleY(.98) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_compare * { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_compare_before"><rect x="-4" width="15" height="24"/></clipPath>
+    <clipPath id="mi_compare_after"><rect x="14" width="15" height="24"/></clipPath>
+    <path id="mi_compare_mountain" d="M4.4 17.15 11.05 9.95Q12 8.85 12.95 9.95L19.6 17.15Q19.5 18.5 18.1 18.5H5.9Q4.5 18.5 4.4 17.15Z"/>
+  </defs>
+  <g class="mi_compare_slider" fill="#22CA91">
+    <g clip-path="url(#mi_compare_before)">
+      <g class="mi_compare_photo">
+        <rect x="2.25" y="3.25" width="19.5" height="17.5" rx="3.6"/>
+        <g class="mi_compare_peak" fill="#fff">
+          <use href="#mi_compare_mountain"/>
+        </g>
+      </g>
+    </g>
+    <g clip-path="url(#mi_compare_after)">
+      <g class="mi_compare_photo">
+        <path d="M9 3.25H18.15A3.6 3.6 0 0 1 21.75 6.85V17.15A3.6 3.6 0 0 1 18.15 20.75H9V18.15H18.1A1.5 1.5 0 0 0 19.6 16.65V6.9A1.5 1.5 0 0 0 18.1 5.4H9Z"/>
+        <g class="mi_compare_peak" fill="#009F70">
+          <use href="#mi_compare_mountain"/>
+        </g>
+      </g>
+    </g>
+    <g class="mi_compare_bar" fill="#009F70">
+      <rect x="9.9" y="1.5" width="2.2" height="21" rx="1.1"/>
+    </g>
+  </g>
+</svg>
