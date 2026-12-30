@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_query_stats" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_query_stats_rise, .mi_query_stats_rise > path { transform-origin: 17.55px 8.8px }
+    .mi_query_stats_lens, .mi_query_stats_lens > g,
+    .mi_query_stats_grip, .mi_query_stats_grip > path { transform-origin: 16.05px 15.7px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_query_stats_chart, svg.mi_query_stats:hover .mi_query_stats_chart > path { animation: mi_query_stats_draw .8s linear }
+      .mi_query_stats_rise, svg.mi_query_stats:hover .mi_query_stats_rise > path { animation: mi_query_stats_climb .8s ease-out }
+      .mi_query_stats_lens, svg.mi_query_stats:hover .mi_query_stats_lens > g { animation: mi_query_stats_focus .8s cubic-bezier(.4,0,.24,1) }
+      .mi_query_stats_grip, svg.mi_query_stats:hover .mi_query_stats_grip > path { animation: mi_query_stats_turn .8s ease-in-out }
+    }
+    @keyframes mi_query_stats_draw {
+      0% { stroke-dashoffset: 100 }
+      39%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_query_stats_climb {
+      0%, 39% { stroke-dashoffset: 104; transform: scale(1) }
+      58% { stroke-dashoffset: 0; transform: scale(1.09) }
+      70% { transform: scale(.97) }
+      82%, 100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_query_stats_focus {
+      0% { transform: translate(-4.7px,2.8px) scale(.62) }
+      28% { transform: translate(-1.9px,1.3px) scale(.83,.75) }
+      47% { transform: translate(.78px,.16px) scale(.87,.93) }
+      64% { transform: translate(0,.4px) scale(1.09,1.07) }
+      77% { transform: translate(0,-.06px) scale(.98,.93) }
+      88% { transform: translate(0,.1px) scale(1.015,1.02) }
+      97%, 100% { transform: translate(0,0) scale(1) }
+    }
+    @keyframes mi_query_stats_turn {
+      0% { transform: rotate(-18deg) }
+      38% { transform: rotate(13deg) }
+      66% { transform: rotate(-4deg) }
+      81% { transform: rotate(4deg) }
+      98%, 100% { transform: rotate(0deg) }
+    }
+  </style>
+  <g stroke="#22CA91" stroke-width="2.32" stroke-dasharray="102 106">
+    <g class="mi_query_stats_chart">
+      <path pathLength="100" d="M2.75 15.9 5.9 10.38Q6.22 9.82 6.64 10.32L8.7 12.8Q9.05 13.23 9.34 12.74L12.47 7.32Q12.82 6.72 13.2 7.32L14.15 8.85"/>
+    </g>
+    <g class="mi_query_stats_rise">
+      <path pathLength="100" d="M17.55 8.8 21.25 2.8"/>
+    </g>
+  </g>
+  <g class="mi_query_stats_lens" stroke="#089762">
+    <g>
+      <g class="mi_query_stats_grip">
+        <path d="M18.6 18.25 21.2 20.85" stroke-width="2.36"/>
+      </g>
+      <circle cx="16.05" cy="15.7" r="3.48" stroke-width="2.12"/>
+    </g>
+  </g>
+</svg>
