@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_artixlinux" width="128" height="128" viewBox="0 0 24 24" fill="#31a5fa">
+  <style>
+    @keyframes si_artixlinux_turn {
+      11% { transform:translate(-.2px,.35px) rotate(-3deg) scale(.94,.82) }
+      29% { transform:translate(-1.1px,-.1px) rotate(5deg) scale(.86,1.02) }
+      49% { transform:rotate(-.8deg) scale(1.02,.98) }
+      64% { transform:translateX(-.15px) scale(.985,1.01) }
+      75% { transform:none }
+    }
+    @keyframes si_artixlinux_lift {
+      18% { transform:none }
+      31% { transform:translateX(.55px) rotate(4deg) scale(.97,.82) }
+      48% { transform:translate(.15px,-.78px) rotate(-5deg) scale(.88,1.02) }
+      65% { transform:rotate(.9deg) scale(1.02,.98) }
+      76% { transform:scale(.99,1.015) }
+      87% { transform:none }
+    }
+    @keyframes si_artixlinux_flick {
+      39% { transform:none }
+      53% { transform:translate(.36px,.25px) rotate(-7deg) scale(.89,.78) }
+      70% { transform:translate(.68px,.38px) rotate(8deg) scale(.86,1.03) }
+      83% { transform:rotate(-2deg) scale(1.02,.96) }
+      93% { transform:scale(.99,1.01) }
+      100% { transform:none }
+    }
+    @keyframes si_artixlinux_sheen {
+      0% { transform:translateX(0) }
+      86%,100% { transform:translateX(34px) }
+    }
+    .si_artixlinux_west { transform-origin:8px 16px; --si_artixlinux_motion:si_artixlinux_turn }
+    .si_artixlinux_peak { transform-origin:13px 8px; --si_artixlinux_motion:si_artixlinux_lift }
+    .si_artixlinux_east { transform-origin:19px 20px; --si_artixlinux_motion:si_artixlinux_flick }
+    .si_artixlinux_facet > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_artixlinux_facet, svg.si_artixlinux:hover .si_artixlinux_facet > g {
+        animation:var(--si_artixlinux_motion) .8s cubic-bezier(.35,0,.23,1)
+      }
+      .si_artixlinux_glint, svg.si_artixlinux:hover .si_artixlinux_glint > use {
+        animation:si_artixlinux_sheen .8s linear
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_artixlinux_light" fill="#b5efff" opacity=".56" d="M-4 0H-1L-6 24H-9ZM-6 0H-5L-10 24H-11Z"/>
+    <clipPath id="si_artixlinux_top_clip"><use href="#si_artixlinux_top"/></clipPath>
+    <clipPath id="si_artixlinux_left_clip"><use href="#si_artixlinux_left"/></clipPath>
+    <clipPath id="si_artixlinux_right_clip"><use href="#si_artixlinux_right"/></clipPath>
+  </defs>
+  <g class="si_artixlinux_facet si_artixlinux_peak">
+    <g>
+      <path id="si_artixlinux_top" d="M11.27 2.1C11.57 1.47 12.41 1.46 12.74 2.09L18.5 12.82C18.8 13.39 18.31 13.88 17.74 13.6L8.63 9.1C8.22 8.9 8.09 8.5 8.29 8.09Z"/>
+      <g clip-path="url(#si_artixlinux_top_clip)">
+        <g class="si_artixlinux_glint"><use href="#si_artixlinux_light"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_artixlinux_facet si_artixlinux_west">
+    <g>
+      <path id="si_artixlinux_left" fill="#1888f5" d="M6.77 11.6C6.98 11.17 7.41 11.01 7.87 11.2L17.09 15.12C17.68 15.37 17.68 16.03 17.09 16.27L2.42 22.28C1.86 22.51 1.41 22.03 1.68 21.47Z"/>
+      <g clip-path="url(#si_artixlinux_left_clip)">
+        <g class="si_artixlinux_glint"><use href="#si_artixlinux_light"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_artixlinux_facet si_artixlinux_east">
+    <g>
+      <path id="si_artixlinux_right" d="M14.36 19.54L19.12 17C19.52 16.79 19.94 16.93 20.16 17.35L22.33 21.59C22.59 22.1 22.16 22.53 21.63 22.37L14.42 20.49C13.86 20.34 13.84 19.82 14.36 19.54Z"/>
+      <g clip-path="url(#si_artixlinux_right_clip)">
+        <g class="si_artixlinux_glint"><use href="#si_artixlinux_light"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
