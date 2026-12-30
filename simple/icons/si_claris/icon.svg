@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_claris" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_claris_right { fill: #147ff1; --si_claris_step: .64px; --si_claris_echo: .14px }
+    .si_claris_left { fill: #36aaf3; --si_claris_step: -.64px; --si_claris_echo: -.14px }
+    .si_claris_rim { --si_claris_motion: si_claris_open 740ms ease-in-out; transform-origin: 22px 12px }
+    .si_claris_arc { --si_claris_motion: si_claris_open 760ms ease-in-out; transform-origin: 2px 12px }
+    .si_claris_blade { --si_claris_motion: si_claris_lock 775ms ease-in-out; transform-origin: 17px 12px }
+    .si_claris_leaf { --si_claris_motion: si_claris_lock 800ms ease-in-out; transform-origin: 6.5px 12px }
+    .si_claris_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_claris_part, svg.si_claris:hover .si_claris_part > g { animation: var(--si_claris_motion) }
+    }
+    @keyframes si_claris_open {
+      0%, 100% { transform: none }
+      12% { transform: scale(1.008,.98) }
+      33% { transform: translateX(var(--si_claris_step)) scale(.755,1.04) }
+      43% { transform: translateX(var(--si_claris_step)) scale(.795,1.03) }
+      65% { transform: scale(1.019,.985) }
+      80% { transform: translateX(var(--si_claris_echo)) scale(.958,1.01) }
+    }
+    @keyframes si_claris_lock {
+      0%, 13%, 100% { transform: none }
+      23% { transform: scale(1.024,.92) }
+      39% { transform: translateX(calc(var(--si_claris_step) * 1.55)) scale(.74,1.03) }
+      57% { transform: scale(1.035,.945) }
+      74% { transform: translateX(var(--si_claris_echo)) scale(.942,1.02) }
+      88% { transform: scale(1.009,.99) }
+    }
+  </style>
+  <g class="si_claris_right">
+    <g class="si_claris_part si_claris_rim">
+      <g>
+        <path d="M12.26 1.5C17.91 1.59 22.4 6.22 22.4 12S17.91 22.41 12.26 22.5C11.81 22.51 11.56 21.98 11.87 21.65L20.8 12.39Q21.17 12 20.8 11.61L11.87 2.35C11.56 2.02 11.81 1.49 12.26 1.5Z"/>
+      </g>
+    </g>
+    <g class="si_claris_part si_claris_blade">
+      <g>
+        <path d="M11.85 5.95C14.89 6.44 17.05 8.94 17.05 12S14.89 17.56 11.85 18.05C11.42 18.14 11.14 17.64 11.41 17.29L15.32 12.32C15.47 12.13 15.47 11.87 15.32 11.68L11.41 6.71C11.14 6.36 11.42 5.86 11.85 5.95Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_claris_left">
+    <g class="si_claris_part si_claris_arc">
+      <g>
+        <path d="M10.5 3.64C5.4 3.64 1.6 7.22 1.6 12S5.4 20.36 10.5 20.36C10.95 20.36 11.2 19.82 10.88 19.5L3.09 12.39Q2.66 12 3.09 11.61L10.88 4.5C11.2 4.18 10.95 3.64 10.5 3.64Z"/>
+      </g>
+    </g>
+    <g class="si_claris_part si_claris_leaf">
+      <g>
+        <path d="M10.5 8.06C8.36 8.13 6.56 9.76 6.56 12S8.36 15.87 10.5 15.94C10.91 15.96 11.13 15.46 10.87 15.15L8.22 12.32Q7.92 12 8.22 11.68L10.87 8.85C11.13 8.54 10.91 8.04 10.5 8.06Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
