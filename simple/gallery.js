@@ -908,5 +908,6 @@ const simpleIcons = {
 "si_drooble":{"title":"Drooble","slug":"drooble","hex":"19C4BE","source":"https://blog.drooble.com/press/","group":5,"jelly":"Mic"},
 "si_dropbox":{"title":"Dropbox","slug":"dropbox","hex":"0061FF","source":"https://www.dropbox.com/branding","group":5,"jelly":"Database"},
 "si_drupal":{"title":"Drupal","slug":"drupal","hex":"0678BE","source":"https://www.drupal.org/about/media-kit/logos","group":5,"jelly":"Send"},
-"si_dsautomobiles":{"title":"DS Automobiles","slug":"dsautomobiles","hex":"1D1717","source":"https://www.stellantis.com/en/brands/ds","group":8,"jelly":"Gem"}
+"si_dsautomobiles":{"title":"DS Automobiles","slug":"dsautomobiles","hex":"1D1717","source":"https://www.stellantis.com/en/brands/ds","group":8,"jelly":"Gem"},
+"si_dts":{"title":"DTS","slug":"dts","hex":"F98B2B","source":"https://xperi.com/brands/dts/","guidelines":"https://xperi.com/terms-conditions/","group":2,"jelly":"Volume"}
 }
