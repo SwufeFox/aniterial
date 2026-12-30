@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bluetooth" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bluetooth_body,.si_bluetooth_bodyReplay,
+    .si_bluetooth_arms,.si_bluetooth_armsReplay,
+    .si_bluetooth_loops,.si_bluetooth_loopsReplay { transform-origin: 12px 12px }
+    .si_bluetooth_wave,.si_bluetooth_waveReplay { transform-origin: 12px 21px }
+    @keyframes si_bluetooth_spring {
+      0%,100% { transform: none }
+      23% { transform: scale(1.075,.95) }
+      44% { transform: scale(.94,1.04) }
+      60% { transform: scale(1.055,.968) }
+      76% { transform: scale(.983,1.014) }
+    }
+    @keyframes si_bluetooth_pair {
+      0%,100% { transform: none }
+      19%,27% { transform: translateX(-2px) scale(.77,.85) }
+      44% { transform: translateX(.2px) scale(1.09,1.07) }
+      59% { transform: translateX(-.09px) scale(.96,.94) }
+      78% { transform: scale(1.03,1.02) }
+    }
+    @keyframes si_bluetooth_receive {
+      0%,100% { transform: none }
+      25%,30% { transform: translateX(1.3px) scale(.96,.94) }
+      46% { transform: translateX(-.12px) scale(1.06,1.025) }
+      63% { transform: scale(.96,.97) }
+      80% { transform: scale(1.025,1.012) }
+    }
+    @keyframes si_bluetooth_pulse {
+      0%,30%,100% { transform: none }
+      43% { transform: translateY(.85px) }
+      62% { transform: translateY(-2.15px) scaleY(.72) }
+      82% { transform: translateY(.32px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bluetooth_body,svg.si_bluetooth:hover .si_bluetooth_bodyReplay { animation: si_bluetooth_spring 750ms ease-in-out }
+      .si_bluetooth_arms,svg.si_bluetooth:hover .si_bluetooth_armsReplay { animation: si_bluetooth_pair 800ms ease-in-out }
+      .si_bluetooth_loops,svg.si_bluetooth:hover .si_bluetooth_loopsReplay { animation: si_bluetooth_receive 800ms ease-in-out }
+      .si_bluetooth_wave,svg.si_bluetooth:hover .si_bluetooth_waveReplay { animation: si_bluetooth_pulse 800ms ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bluetooth_capsule">
+      <path d="M12 1.6C17.6 1.6 19.7 5.35 19.7 12S17.6 22.4 12 22.4 4.3 18.65 4.3 12 6.4 1.6 12 1.6Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_bluetooth_body">
+    <g class="si_bluetooth_bodyReplay">
+      <g clip-path="url(#si_bluetooth_capsule)">
+        <path fill="#168FFA" d="M3 1H21V23H3Z"/>
+        <g class="si_bluetooth_wave">
+          <g class="si_bluetooth_waveReplay">
+            <path fill="#0566E8" d="M3 16.6Q12 24 21 16.6V28H3Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_bluetooth_arms">
+          <g class="si_bluetooth_armsReplay">
+            <path d="M7.65 8.4 12 12 7.65 15.6"/>
+          </g>
+        </g>
+        <g class="si_bluetooth_loops">
+          <g class="si_bluetooth_loopsReplay">
+            <path d="M12 4.8 16.35 8.4 12 12 16.35 15.6 12 19.2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
