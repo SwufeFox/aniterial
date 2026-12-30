@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_daserste">
+  <title>Das Erste</title>
+  <style>
+    @keyframes si_daserste_press {
+      0%   { transform: scale(.82,.85) }
+      16%  { transform: scale(1.05,.86) }
+      43%  { transform: scale(.96,1.055) }
+      66%  { transform: scale(1.025,.975) }
+      84%  { transform: scale(.991,1.009) }
+      100% { transform: none }
+    }
+    @keyframes si_daserste_swing {
+      0%   { transform: rotate(-42deg) scale(.72,.62) }
+      13%  { transform: rotate(-54deg) scale(.85,.56) }
+      42%  { transform: rotate(10deg) scale(.97,1.075) }
+      63%  { transform: rotate(-4deg) scale(1.04,.96) }
+      82%  { transform: rotate(1.5deg) scale(.99,1.015) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_daserste_disc { --si_daserste_motion: si_daserste_press 720ms }
+      .si_daserste_one  { --si_daserste_motion: si_daserste_swing 740ms }
+      .si_daserste_echo { --si_daserste_motion: si_daserste_swing 740ms 60ms }
+      .si_daserste_move, svg.si_daserste:hover .si_daserste_move > g {
+        transform-origin: 12px 12px;
+        animation: var(--si_daserste_motion) cubic-bezier(.35,0,.23,1) backwards;
+      }
+      svg.si_daserste:hover .si_daserste_move { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_daserste_glyph" d="M5.58 9.91Q5.58 9.46 6 9.3L15.32 5.91Q16.08 5.63 16.08 6.44V15.83Q16.08 16.27 15.65 16.43L9.86 18.54Q9.1 18.82 9.1 18.02V11.25Q9.1 10.82 8.69 10.97L6.3 11.84Q5.58 12.1 5.58 11.34Z"/>
+  </defs>
+  <g class="si_daserste_move si_daserste_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#248FF8"/>
+      <g class="si_daserste_move si_daserste_echo">
+        <g><use href="#si_daserste_glyph" x=".88" y=".78" fill="#1354DB"/></g>
+      </g>
+      <g class="si_daserste_move si_daserste_one">
+        <g><use href="#si_daserste_glyph" fill="#fff"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
