@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_contentful" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="4.5" stroke-linecap="round">
+  <style>
+    .si_contentful_gold {
+      --si_contentful_play: si_contentful_link 390ms;
+      --si_contentful_tilt: 15deg;
+      --si_contentful_kick: -3deg;
+      --si_contentful_start: 11;
+      --si_contentful_shown: 1;
+      transform-origin: 7.2px 6.2px;
+    }
+    .si_contentful_mint {
+      --si_contentful_play: si_contentful_link 365ms 150ms;
+      --si_contentful_tilt: 8deg;
+      --si_contentful_kick: -1deg;
+      transform-origin: 7.2px 6.2px;
+    }
+    .si_contentful_coral {
+      --si_contentful_play: si_contentful_link 420ms 310ms;
+      --si_contentful_tilt: -14deg;
+      --si_contentful_kick: 3deg;
+      transform-origin: 7.2px 17.8px;
+    }
+    .si_contentful_upper {
+      --si_contentful_play: si_contentful_pin 540ms 135ms;
+      --si_contentful_slide: -.55px;
+      transform-origin: 7.2px 6.2px;
+    }
+    .si_contentful_lower {
+      --si_contentful_play: si_contentful_pin 505ms 295ms;
+      --si_contentful_slide: .55px;
+      transform-origin: 7.2px 17.8px;
+    }
+    svg.si_contentful > g > g { transform-origin: inherit }
+    svg.si_contentful > g, svg.si_contentful:hover > g > g {
+      animation: var(--si_contentful_play) cubic-bezier(.35,0,.28,1) backwards;
+    }
+    svg.si_contentful:hover > g {
+      transform: none !important;
+      opacity: 1 !important;
+      stroke-dashoffset: 0 !important;
+    }
+    @keyframes si_contentful_link {
+      0% {
+        opacity: var(--si_contentful_shown,0);
+        stroke-dashoffset: var(--si_contentful_start,14);
+        transform: rotate(var(--si_contentful_tilt)) scale(.8,.86);
+      }
+      2% { opacity: 1 }
+      48% { stroke-dashoffset: 0; transform: rotate(var(--si_contentful_kick)) scale(1.035,1.02) }
+      73% { transform: scale(.974,.988) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_contentful_pin {
+      0% { transform: scale(0) }
+      17% { transform: scale(1.23,1.09) }
+      31% { transform: scale(.94,1.04) }
+      45% { transform: scale(1) }
+      67% { transform: translate(.64px,var(--si_contentful_slide)) scale(1.05) }
+      85% { transform: translateX(-.16px) scale(.98,1.02) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_contentful > g, svg.si_contentful:hover > g > g { animation: none }
+    }
+  </style>
+  <g class="si_contentful_gold">
+    <g><path stroke="#FFBF08" stroke-dasharray="14 40" d="M19.1 6.52A8.2 8.2 0 0 0 7.2 6.2"/></g>
+  </g>
+  <g class="si_contentful_mint">
+    <g><path stroke="#1DC89C" stroke-dasharray="14 40" d="M7.2 6.2A8.2 8.2 0 0 0 7.2 17.8"/></g>
+  </g>
+  <g class="si_contentful_coral">
+    <g><path stroke="#FF4958" stroke-dasharray="14 40" d="M7.2 17.8A8.2 8.2 0 0 0 19.1 17.48"/></g>
+  </g>
+  <g class="si_contentful_upper">
+    <g><circle fill="#FF760B" cx="7.2" cy="6.2" r="2.31"/></g>
+  </g>
+  <g class="si_contentful_lower">
+    <g><circle fill="#465DEB" cx="7.2" cy="17.8" r="2.31"/></g>
+  </g>
+</svg>
