@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_propane_tank">
+  <style>
+    g.mi_propane_tank_lift,svg.mi_propane_tank:hover .mi_propane_tank_lift>g{
+      animation:mi_propane_tank_bounce .8s ease-in-out;
+      transform-origin:12px 22.25px
+    }
+    g.mi_propane_tank_grip,svg.mi_propane_tank:hover .mi_propane_tank_grip>g{
+      animation:mi_propane_tank_recoil .8s ease-in-out;
+      transform-origin:12px 7px
+    }
+    g.mi_propane_tank_valve,svg.mi_propane_tank:hover .mi_propane_tank_valve>g{
+      animation:mi_propane_tank_turn .8s ease-in-out;
+      transform-origin:12px 7px
+    }
+    @keyframes mi_propane_tank_bounce{
+      0%,100%{transform:none}
+      16%{transform:scale(1.105,.85);animation-timing-function:ease-out}
+      33%{transform:translateY(-1.5px) scale(1.025,.951);animation-timing-function:ease-in}
+      44%{transform:translateY(-.64px) scale(.99,.991)}
+      53%{transform:scale(1.13,.815);animation-timing-function:ease-out}
+      68%{transform:translateY(-.38px) scale(.99,1)}
+      81%{transform:scale(1.03,.966)}
+      93%{transform:scale(.995,1.007)}
+    }
+    @keyframes mi_propane_tank_recoil{
+      0%,12%,45%,100%{transform:none}
+      22%{transform:skewX(-6deg) scaleY(.95)}
+      36%{transform:skewX(4deg) scaleY(1.006)}
+      58%{transform:skewX(7deg) scaleY(.935)}
+      73%{transform:skewX(-3deg) scaleY(1.045)}
+      86%{transform:skewX(1deg) scaleY(.968)}
+    }
+    @keyframes mi_propane_tank_turn{
+      0%,43%,100%{transform:none}
+      16%{transform:scale(.55,.86)}
+      34%{transform:scale(1.09,1.035)}
+      56%{transform:scale(1.13,.8)}
+      72%{transform:scale(.92,1.06)}
+      82%{transform:scale(1.04,.96)}
+    }
+    @media (prefers-reduced-motion:reduce){
+      svg.mi_propane_tank g{animation:none!important}
+    }
+  </style>
+  <g class="mi_propane_tank_lift" fill="#DF411E">
+    <g>
+      <g class="mi_propane_tank_grip">
+        <g>
+          <path d="M6.75 8V4.25A2.5 2.5 0 0 1 9.25 1.75h5.5a2.5 2.5 0 0 1 2.5 2.5V8h-2V4.25a.7.7 0 0 0-.7-.7h-5.1a.7.7 0 0 0-.7.7V8Z"/>
+        </g>
+      </g>
+      <g class="mi_propane_tank_valve">
+        <g>
+          <path d="M11.12 7.6V6.6a.69.69 0 0 1 0-1.38h1.76a.69.69 0 0 1 0 1.38v1Z"/>
+        </g>
+      </g>
+      <path fill="#FF602D" d="M4 12.55v-1.2C4 8.5 6.06 7 9.4 7h5.2c3.34 0 5.4 1.5 5.4 4.35v1.2a.45.45 0 0 1-.45.45H4.45a.45.45 0 0 1-.45-.45Z"/>
+      <g>
+        <path d="M4.43 20 5 17.8h14l.57 2.2c-.65 1.45-2 2.25-3.95 2.25H8.38c-1.95 0-3.3-.8-3.95-2.25Z"/>
+        <path fill="#FF602D" d="M4 15.45a.45.45 0 0 1 .45-.45h15.1a.45.45 0 0 1 .45.45v2.5c0 .8-.15 1.43-.43 2.05-1.74-1.84-13.4-1.84-15.14 0C4.15 19.38 4 18.75 4 17.95Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
