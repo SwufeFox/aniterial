@@ -2040,5 +2040,6 @@ const gallery = {
   "mi_quiz": [2, "quiz"],
   "mi_request_quote": [2, "request_quote"],
   "mi_summarize": [2, "summarize"],
-  "mi_wysiwyg": [2, "wysiwyg"]
+  "mi_wysiwyg": [2, "wysiwyg"],
+  "mi_auto_stories": [2, "auto_stories"]
 }
