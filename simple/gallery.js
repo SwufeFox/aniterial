@@ -222,5 +222,6 @@ const simpleIcons = {
 "si_americanairlines":{"title":"American Airlines","slug":"americanairlines","hex":"0078D2","source":"https://news.aa.com","group":5,"jelly":"Send"},
 "si_americanexpress":{"title":"American Express","slug":"americanexpress","hex":"2E77BC","source":"https://commons.wikimedia.org/wiki/File:American_Express_logo_(2018).svg","group":5,"jelly":"Monitor"},
 "si_amg":{"title":"AMG","slug":"amg","hex":"000000","source":"https://www.mercedes-amg.com","group":8,"jelly":"Columns"},
-"si_amp":{"title":"AMP","slug":"amp","hex":"005AF0","source":"https://amp.dev","group":5,"jelly":"Bolt"}
+"si_amp":{"title":"AMP","slug":"amp","hex":"005AF0","source":"https://amp.dev","group":5,"jelly":"Bolt"},
+"si_amul":{"title":"Amul","slug":"amul","hex":"ED1D24","source":"https://amul.com/classic/products/horeca.php","group":1,"jelly":"Group"}
 }
