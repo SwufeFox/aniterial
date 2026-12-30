@@ -862,5 +862,6 @@ const simpleIcons = {
 "si_dictionarydotcom":{"title":"Dictionary.com","slug":"dictionarydotcom","hex":"0049D7","source":"https://www.dictionary.com","group":5,"jelly":"File"},
 "si_dify":{"title":"Dify","slug":"dify","hex":"0033FF","source":"https://github.com/langgenius/dify/blob/48f6b2e885eb40230dfe318fe4d3fb71b50dbc02/web/public/logo/logo.svg","guidelines":"https://dify.ai/dify-brand-usage-terms","license":{"type":"custom","url":"https://dify.ai/end-user-license-agreement"},"group":5,"jelly":"Terminal"},
 "si_digg":{"title":"Digg","slug":"digg","hex":"000000","source":"https://digg.com","group":8,"jelly":"Views"},
-"si_digikeyelectronics":{"title":"Digi-Key Electronics","slug":"digikeyelectronics","hex":"CC0000","source":"https://www.digikey.com","group":1,"jelly":"Stop"}
+"si_digikeyelectronics":{"title":"Digi-Key Electronics","slug":"digikeyelectronics","hex":"CC0000","source":"https://www.digikey.com","group":1,"jelly":"Stop"},
+"si_digitalocean":{"title":"DigitalOcean","slug":"digitalocean","hex":"0080FF","source":"https://www.digitalocean.com/press/","guidelines":"https://www.digitalocean.com/press/","group":5,"jelly":"Context"}
 }
