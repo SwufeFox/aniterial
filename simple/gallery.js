@@ -894,5 +894,6 @@ const simpleIcons = {
 "si_dolphin":{"title":"Dolphin","slug":"dolphin","hex":"00AAFF","source":"https://github.com/dolphin-emu/dolphin/blob/6851ed73f41f43b9a2da23e7f4cb58f58a904fe2/Data/dolphin-emu.svg","group":5,"jelly":"Share"},
 "si_doordash":{"title":"DoorDash","slug":"doordash","hex":"FF3008","source":"https://www.doordash.com/about/","group":1,"jelly":"Tools"},
 "si_dota2":{"title":"Dota 2","slug":"dota2","hex":"BF2E1A","source":"https://commons.wikimedia.org/wiki/File:Dota_logo.svg","group":1,"jelly":"Stop"},
-"si_doubanread":{"title":"Douban Read","slug":"doubanread","hex":"24D2C8","source":"https://read.douban.com","license":{"type":"custom","url":"https://www.douban.com/about/legal#info_data"},"group":5,"jelly":"Image"}
+"si_doubanread":{"title":"Douban Read","slug":"doubanread","hex":"24D2C8","source":"https://read.douban.com","license":{"type":"custom","url":"https://www.douban.com/about/legal#info_data"},"group":5,"jelly":"Image"},
+"si_dovecot":{"title":"Dovecot","slug":"dovecot","hex":"54BCAB","source":"https://commons.wikimedia.org/wiki/File:Dovecot_logo.svg","group":5,"jelly":"Activity"}
 }
