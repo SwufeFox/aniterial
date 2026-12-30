@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cryptomator" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_cryptomator_shackle { transform-origin: 7.4px 7.4px }
+    .si_cryptomator_shield { transform-origin: 12px 22.5px }
+    .si_cryptomator_keyhole { transform-origin: 12px 14.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cryptomator_shackle.si_cryptomator_load,
+      svg.si_cryptomator:hover .si_cryptomator_shackle.si_cryptomator_replay {
+        animation: si_cryptomator_snap 800ms ease-in-out;
+      }
+      .si_cryptomator_shield.si_cryptomator_load,
+      svg.si_cryptomator:hover .si_cryptomator_shield.si_cryptomator_replay {
+        animation: si_cryptomator_squash 800ms ease-in-out;
+      }
+      .si_cryptomator_keyhole.si_cryptomator_load,
+      svg.si_cryptomator:hover .si_cryptomator_keyhole.si_cryptomator_replay {
+        animation: si_cryptomator_click 800ms ease-in-out;
+      }
+      svg.si_cryptomator:hover .si_cryptomator_load { transform: none !important }
+    }
+    @keyframes si_cryptomator_snap {
+      0%, 90%, 100% { transform: none }
+      24% { transform: translateY(1.5px) rotate(-27deg) }
+      35% { transform: translateY(1.35px) rotate(-25deg); animation-timing-function: cubic-bezier(.55,0,.9,.58) }
+      47% { transform: translateY(2px) rotate(2deg) }
+      61% { transform: translateY(-.48px) rotate(-1deg) }
+      74% { transform: translateY(.2px) }
+    }
+    @keyframes si_cryptomator_squash {
+      0%, 91%, 100% { transform: none }
+      27% { transform: scale(1.045,.92) }
+      43% { transform: scale(.97,1.03) }
+      50% { transform: translateY(.35px) scale(1.1,.86) }
+      64% { transform: scale(.96,1.05) }
+      77% { transform: scale(1.025,.98) }
+    }
+    @keyframes si_cryptomator_click {
+      0%, 44%, 100% { transform: none }
+      52% { transform: translateY(.55px) rotate(12deg) scale(1.08,.88) }
+      66% { transform: rotate(-9deg) scale(1.07) }
+      78% { transform: rotate(5deg) scale(.95) }
+      89% { transform: rotate(-2deg) scale(1.02) }
+    }
+  </style>
+  <g class="si_cryptomator_shackle si_cryptomator_load">
+    <g class="si_cryptomator_shackle si_cryptomator_replay">
+      <path fill="#059957" d="M6.15 11.6V7.4a5.85 5.85 0 1 1 11.7 0v.9c0 .37-.28.65-.65.65H16a.65.65 0 0 1-.65-.65v-.9a3.35 3.35 0 1 0-6.7 0v4.2Z"/>
+    </g>
+  </g>
+  <g class="si_cryptomator_shield si_cryptomator_load">
+    <g class="si_cryptomator_shield si_cryptomator_replay">
+      <path fill="#19C788" d="M3.6 11.1c0-2.02 1.86-3.4 4.05-3.4C9.3 7.7 10.55 8.8 12 8.8s2.7-1.1 4.35-1.1c2.19 0 4.05 1.38 4.05 3.4v2.05c0 4.29-3.99 7.61-7.31 9.1-.76.34-1.42.34-2.18 0-3.32-1.49-7.31-4.81-7.31-9.1Z"/>
+      <g class="si_cryptomator_keyhole si_cryptomator_load">
+        <g class="si_cryptomator_keyhole si_cryptomator_replay">
+          <path fill="#fff" d="M10.9 15.4a2.45 2.45 0 1 1 2.2 0l.72 2.6a.71.71 0 0 1-.69.9h-2.26a.71.71 0 0 1-.69-.9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
