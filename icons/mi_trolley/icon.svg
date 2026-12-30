@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_trolley" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_trolley_move, svg.mi_trolley:hover .mi_trolley_move > g {
+        animation: var(--mi_trolley_action) ease-in-out;
+      }
+      svg.mi_trolley:hover .mi_trolley_move > g { transform-origin: inherit }
+    }
+    @keyframes mi_trolley_roll {
+      0%, 96%, 100% { transform: translateX(0) }
+      14% { transform: translateX(-.68px) }
+      44% { transform: translateX(.69px) }
+      68% { transform: translateX(-.29px) }
+      83% { transform: translateX(.09px) }
+    }
+    @keyframes mi_trolley_spring {
+      0%, 94%, 100% { transform: none }
+      16% { transform: scaleY(.94) }
+      32% { transform: translateY(-.36px) scaleY(1.022) }
+      45% { transform: translateY(-.14px) scaleY(.988) }
+      55% { transform: translateY(-.26px) scaleY(1.016) }
+      69% { transform: scaleY(.962) }
+      82% { transform: scaleY(1.012) }
+    }
+    @keyframes mi_trolley_front {
+      0%, 17%, 91%, 100% { transform: none }
+      25% { transform: scale(1.035,.9) }
+      43% { transform: translateY(-2.35px) rotate(4deg) scale(.97,1.04) }
+      60% { transform: scale(1.04,.86) }
+      72% { transform: translateY(-.51px) rotate(-1.5deg) }
+      82% { transform: scale(1.012,.97) }
+    }
+    @keyframes mi_trolley_rear {
+      0%, 25%, 97%, 100% { transform: none }
+      35% { transform: scale(1.03,.92) }
+      53% { transform: translate(.1px,-1.85px) rotate(-3deg) scale(.97,1.04) }
+      69% { transform: scale(1.035,.88) }
+      80% { transform: translateY(-.43px) rotate(1deg) }
+      90% { transform: scale(1.01,.97) }
+    }
+    @keyframes mi_trolley_wheel {
+      0%, 94%, 100% { transform: none }
+      15% { transform: rotate(-19deg) }
+      26% { transform: translateY(.14px) scale(1.06,.93) rotate(-4deg) }
+      35% { transform: translateY(-.26px) scale(.98,1.015) rotate(12deg) }
+      46% { transform: translateY(.08px) scale(1.04,.96) rotate(20deg) }
+      67% { transform: rotate(-8deg) }
+      83% { transform: rotate(3deg) }
+    }
+  </style>
+  <g class="mi_trolley_move" style="--mi_trolley_action:mi_trolley_roll .8s">
+    <g>
+      <g class="mi_trolley_move" style="--mi_trolley_action:mi_trolley_spring .8s;transform-origin:12px 17px">
+        <g>
+          <path d="M3 2h1.2C5.4 2 6 2.7 6 3.85v10.3c0 .56.29.85.86.85H21a1 1 0 0 1 0 2H6.55C4.92 17 4 16.07 4 14.45V4.3a.3.3 0 0 0-.3-.3H3a1 1 0 0 1 0-2Z"/>
+          <g class="mi_trolley_move" style="--mi_trolley_action:mi_trolley_rear .8s;transform-origin:10.4px 13.45px">
+            <g><rect x="7.4" y="7.45" width="6" height="6" rx="1.35"/></g>
+          </g>
+          <g class="mi_trolley_move" style="--mi_trolley_action:mi_trolley_front .8s;transform-origin:18px 13.45px">
+            <g><rect x="15" y="7.45" width="6" height="6" rx="1.35"/></g>
+          </g>
+        </g>
+      </g>
+      <g class="mi_trolley_move" fill="#007D68" style="--mi_trolley_action:mi_trolley_wheel .72s .08s;transform-origin:6.5px 20.4px">
+        <g><circle cx="6.5" cy="20.4" r="2"/></g>
+      </g>
+      <g class="mi_trolley_move" fill="#007D68" style="--mi_trolley_action:mi_trolley_wheel .8s;transform-origin:19.75px 20.4px">
+        <g><circle cx="19.75" cy="20.4" r="2"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

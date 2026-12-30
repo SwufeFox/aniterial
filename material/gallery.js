@@ -2200,5 +2200,6 @@ const gallery = {
   "mi_production_quantity_limits": [7, "production_quantity_limits"],
   "mi_rv_hookup": [7, "rv_hookup"],
   "mi_stroller": [7, "stroller"],
-  "mi_time_to_leave": [7, "time_to_leave"]
+  "mi_time_to_leave": [7, "time_to_leave"],
+  "mi_trolley": [7, "trolley"]
 }
