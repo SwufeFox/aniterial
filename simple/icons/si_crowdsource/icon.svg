@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_crowdsource" width="128" height="128" viewBox="0 0 24 24" fill="#299DFB">
+  <style>
+    @keyframes si_crowdsource_toss {
+      0%,100% { transform:scale(1) }
+      15% { transform:scale(1.068,.815) }
+      35% { transform:scale(1.018,1.085) }
+      55% { transform:scale(1.035,.946) }
+      74% { transform:scale(1,1.025) }
+      88% { transform:scale(1.006,.993) }
+    }
+    @keyframes si_crowdsource_reach {
+      0%,100% { transform:scale(1) }
+      19% { transform:scale(1.085,.87) }
+      40% { transform:scale(.945,1.054) }
+      63% { transform:scale(1.034,.952) }
+      81% { transform:scale(.99,1.012) }
+    }
+    @keyframes si_crowdsource_rise {
+      0%,100% { transform:translate(0,0) scale(1) }
+      12% { transform:translateY(.11px) scale(1.06,.89) }
+      36% { transform:translate(var(--si_crowdsource_x),var(--si_crowdsource_y)) scale(.96,1.055) }
+      60% { transform:translateY(.21px) scale(1.07,.92) }
+      78% { transform:translateY(-.29px) scale(.98,1.025) }
+      91% { transform:translateY(.045px) scale(1.01,.99) }
+    }
+    .si_crowdsource_auto > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_crowdsource_auto, svg.si_crowdsource:hover .si_crowdsource_auto > g {
+        animation:var(--si_crowdsource_motion) ease-in-out
+      }
+      svg.si_crowdsource:hover .si_crowdsource_auto { transform:none!important }
+    }
+  </style>
+  <defs>
+    <g id="si_crowdsource_arm">
+      <path fill="#0878EF" d="M4.32 14.89C4.67 15.66 4.68 16.16 4.79 17.14C5 19 5.89 20.14 7.17 20.57Q8 20.88 8 19.96V17.74L6.8 16.39Z"/>
+      <path d="M1.77 10.72C.78 9.43 2.6 7.9 3.74 9.01L6.87 12.25C7.62 13.03 8 13.9 8 15.02V18.62C6.42 18.39 5.44 17.39 4.32 14.89Q4.1 14.4 3.77 13.98Z"/>
+    </g>
+  </defs>
+  <g class="si_crowdsource_auto" style="transform-origin:12px 20.7px;--si_crowdsource_motion:si_crowdsource_toss 740ms">
+    <g>
+      <use href="#si_crowdsource_arm"/>
+      <use href="#si_crowdsource_arm" transform="translate(24 0) scale(-1 1)"/>
+    </g>
+  </g>
+  <g class="si_crowdsource_auto" style="transform-origin:12px 21.5px;--si_crowdsource_motion:si_crowdsource_reach 740ms">
+    <g>
+      <path d="M9.6 17.43C9.6 16.03 10.59 15 12 15S14.4 16.03 14.4 17.43V20.59Q14.4 21.1 13.91 21.23Q12 21.77 10.09 21.23Q9.6 21.1 9.6 20.59Z"/>
+    </g>
+  </g>
+  <g class="si_crowdsource_auto" style="transform-origin:12px 11.6px;--si_crowdsource_motion:si_crowdsource_rise 585ms 75ms;--si_crowdsource_x:0px;--si_crowdsource_y:-.97px">
+    <g><circle cx="12" cy="11.6" r="1.8"/></g>
+  </g>
+  <g class="si_crowdsource_auto" style="transform-origin:7.9px 7.9px;--si_crowdsource_motion:si_crowdsource_rise 585ms 110ms;--si_crowdsource_x:-.62px;--si_crowdsource_y:-1.42px">
+    <g><circle cx="7.9" cy="7.9" r="1.8" fill="#FFB707"/></g>
+  </g>
+  <g class="si_crowdsource_auto" style="transform-origin:16.1px 7.9px;--si_crowdsource_motion:si_crowdsource_rise 585ms 160ms;--si_crowdsource_x:.62px;--si_crowdsource_y:-1.42px">
+    <g><circle cx="16.1" cy="7.9" r="1.8" fill="#23B35B"/></g>
+  </g>
+  <g class="si_crowdsource_auto" style="transform-origin:12px 4.25px;--si_crowdsource_motion:si_crowdsource_rise 585ms 215ms;--si_crowdsource_x:0px;--si_crowdsource_y:-1.62px">
+    <g><circle cx="12" cy="4.25" r="1.8" fill="#FA4339"/></g>
+  </g>
+</svg>
