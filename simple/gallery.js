@@ -212,5 +212,6 @@ const simpleIcons = {
 "si_alliedmodders":{"title":"AlliedModders","slug":"alliedmodders","hex":"1578D3","source":"https://forums.alliedmods.net","group":5,"jelly":"Terminal"},
 "si_alltrails":{"title":"AllTrails","slug":"alltrails","hex":"142800","source":"https://www.alltrails.com/press?section=press-page-kit","group":4,"jelly":"Sprout"},
 "si_almalinux":{"title":"AlmaLinux","slug":"almalinux","hex":"000000","source":"https://almalinux.org","guidelines":"https://almalinux.org/p/the-almalinux-os-trademark-usage-policy/","group":8,"jelly":"PartyPopper"},
-"si_alphaxiv":{"title":"alphaXiv","slug":"alphaxiv","hex":"9A2036","source":"https://alphaxiv.org","group":1,"jelly":"Group"}
+"si_alphaxiv":{"title":"alphaXiv","slug":"alphaxiv","hex":"9A2036","source":"https://alphaxiv.org","group":1,"jelly":"Group"},
+"si_alpinelinux":{"title":"Alpine Linux","slug":"alpinelinux","hex":"0D597F","source":"https://alpinelinux.org","group":5,"jelly":"Gem"}
 }
