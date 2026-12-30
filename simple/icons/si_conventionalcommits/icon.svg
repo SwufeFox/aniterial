@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_conventionalcommits" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_conventionalcommits_join {
+      0% { stroke-dashoffset: 86 }
+      58%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_conventionalcommits_spring {
+      0% { transform: scale(.84,.91) }
+      39% { transform: scale(1.03,.98) }
+      54% { transform: scale(1,1) }
+      63% { transform: scale(.87,1.07) }
+      76% { transform: scale(1.05,.96) }
+      89% { transform: scale(.986,1.012) }
+      100% { transform: scale(1,1) }
+    }
+    @keyframes si_conventionalcommits_rim {
+      0%, 30% { transform: rotate(-176deg); opacity: 0 }
+      44% { transform: rotate(-82deg); opacity: 1 }
+      58% { transform: rotate(0deg) }
+      70% { transform: rotate(32deg); animation-timing-function: ease-in-out }
+      86% { transform: rotate(-7deg); animation-timing-function: ease-in-out }
+      100% { transform: rotate(0deg); opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_conventionalcommits g { transform-origin: 12px 12px }
+      .si_conventionalcommits_load,
+      svg.si_conventionalcommits:hover .si_conventionalcommits_replay {
+        animation: si_conventionalcommits_spring 760ms ease-in-out
+      }
+      .si_conventionalcommits_ink,
+      svg.si_conventionalcommits:hover .si_conventionalcommits_redraw {
+        animation: si_conventionalcommits_join 800ms cubic-bezier(.3,0,.6,1)
+      }
+      .si_conventionalcommits_shade,
+      svg.si_conventionalcommits:hover .si_conventionalcommits_sweep {
+        animation: si_conventionalcommits_rim 800ms linear
+      }
+      svg.si_conventionalcommits:hover .si_conventionalcommits_load,
+      svg.si_conventionalcommits:hover .si_conventionalcommits_shade {
+        transform: none !important;
+        opacity: 1 !important
+      }
+      svg.si_conventionalcommits:hover .si_conventionalcommits_ink {
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_conventionalcommits_load">
+    <g class="si_conventionalcommits_replay">
+      <g class="si_conventionalcommits_ink">
+        <g class="si_conventionalcommits_redraw">
+          <path d="M2.5 12a9.5 9.5 0 1 1 19 0a9.5 9.5 0 1 1-19 0Z" fill="none" stroke="#fc3d7e" stroke-width="1.8" stroke-linecap="round" pathLength="100" stroke-dasharray="102 150"/>
+        </g>
+      </g>
+      <g class="si_conventionalcommits_shade">
+        <g class="si_conventionalcommits_sweep">
+          <path fill="#d52b65" d="M1.6 12a10.4 10.4 0 0 0 20.8 0a10.4 9.08 0 0 1-20.8 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
