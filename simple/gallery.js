@@ -604,5 +604,6 @@ const simpleIcons = {
 "si_chinaeasternairlines":{"title":"China Eastern Airlines","slug":"chinaeasternairlines","hex":"1A2477","source":"https://uk.ceair.com/newCMS/uk/en/content/en_Footer/Support/201904/t20190404_5763.html","group":5,"jelly":"Share"},
 "si_chinarailway":{"title":"China Railway","slug":"chinarailway","hex":"FF2600","source":"https://commons.wikimedia.org/wiki/File:China_Railways.svg","group":1,"jelly":"Location"},
 "si_chinasouthernairlines":{"title":"China Southern Airlines","slug":"chinasouthernairlines","hex":"008BCB","source":"https://www.csair.com/en/about/investor/yejibaogao/2020/","group":5,"jelly":"Globe"},
-"si_chocolatey":{"title":"Chocolatey","slug":"chocolatey","hex":"80B5E3","source":"https://chocolatey.org/media-kit","group":5,"jelly":"ExternalLink"}
+"si_chocolatey":{"title":"Chocolatey","slug":"chocolatey","hex":"80B5E3","source":"https://chocolatey.org/media-kit","group":5,"jelly":"ExternalLink"},
+"si_chromatic":{"title":"Chromatic","slug":"chromatic","hex":"FC521F","source":"https://www.chromatic.com","group":1,"jelly":"Flame"}
 }
