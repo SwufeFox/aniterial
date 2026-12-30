@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_front_loader" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    @keyframes mi_front_loader_spring {
+      0%,100% {transform:none}
+      14% {transform:translateY(.17px) rotate(2.8deg) scale(1.015,.94)}
+      36% {transform:translateY(-.14px) rotate(-2.6deg) scale(.99,1.04)}
+      47% {transform:rotate(1deg) scale(1,.98)}
+      59% {transform:rotate(-1.7deg) scale(1,1.025)}
+      78% {transform:translateY(.1px) rotate(1.9deg) scale(1.01,.96)}
+      90% {transform:rotate(-.75deg) scale(1,1.014)}
+    }
+    @keyframes mi_front_loader_lift {
+      0%,100% {transform:none}
+      14% {transform:rotate(15deg)}
+      40% {transform:rotate(-42deg)}
+      57% {transform:rotate(-38deg)}
+      78% {transform:rotate(7deg)}
+      89% {transform:rotate(-2.5deg)}
+    }
+    @keyframes mi_front_loader_tip {
+      0%,100% {transform:none}
+      14% {transform:rotate(-4deg)}
+      40% {transform:rotate(28deg)}
+      56% {transform:rotate(68deg)}
+      63% {transform:rotate(49deg)}
+      78% {transform:rotate(-11deg)}
+      89% {transform:rotate(6deg)}
+    }
+    @keyframes mi_front_loader_compress {
+      0%,100% {transform:none}
+      15% {transform:scale(1.05,.91)}
+      36% {transform:scale(.98,1.04)}
+      48% {transform:scale(1.02,.965)}
+      60% {transform:scale(.99,1.02)}
+      79% {transform:scale(1.04,.935)}
+      91% {transform:scale(.99,1.015)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_front_loader_body {--action:mi_front_loader_spring;transform-origin:8.3px 16.6px}
+      .mi_front_loader_arm {--action:mi_front_loader_lift;transform-origin:14px 12.45px}
+      .mi_front_loader_bucket {--action:mi_front_loader_tip;transform-origin:18.1px 12.45px}
+      .mi_front_loader_rear {--action:mi_front_loader_compress;transform-origin:4.5px 19.5px}
+      .mi_front_loader_front {--action:mi_front_loader_compress;transform-origin:12.15px 19.5px}
+      .mi_front_loader_replay {transform-origin:inherit}
+      .mi_front_loader_play,svg.mi_front_loader:hover .mi_front_loader_replay {
+        animation:var(--action) .8s cubic-bezier(.42,0,.3,1)
+      }
+    }
+  </style>
+  <g class="mi_front_loader_body mi_front_loader_play">
+    <g class="mi_front_loader_replay">
+      <path d="M1.45 12a2.85 2.85 0 0 1 2.85-2.85h2.85l.3-3.07A1.75 1.75 0 0 1 9.2 4.5h2.58c1.39 0 2.41.91 2.56 2.32l.65 6.5v2.06c0 1.19-.74 1.87-1.89 1.87H3.48c-1.28 0-2.03-.78-2.03-2.07Z"/>
+      <g fill="#FFF">
+        <path d="M8.85 10.14l.24-3.16q.06-.8.88-.8h1.37c.85 0 1.23.41 1.32 1.28l.28 2.66q.09.94-.88.94H9.7q-.92 0-.85-.92Z"/>
+        <rect x="3.2" y="10.8" width="3.85" height="1.2" rx=".6"/>
+      </g>
+      <g class="mi_front_loader_arm mi_front_loader_play">
+        <g class="mi_front_loader_replay">
+          <rect x="13.1" y="11.55" width="5.9" height="1.8" rx=".9" fill="#007D68"/>
+          <g class="mi_front_loader_bucket mi_front_loader_play">
+            <g class="mi_front_loader_replay">
+              <path d="M16.85 10.4c0-.53.17-.96.56-1.35l.79-.79c.52-.51 1.19-.38 1.52.26l2.08 4.56a.9.9 0 0 1-.15 1.79h-3.08c-1.06 0-1.72-.68-1.72-1.73Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_front_loader_rear mi_front_loader_play" fill="#007D68">
+    <g class="mi_front_loader_replay">
+      <circle cx="4.5" cy="16.65" r="2.85"/>
+      <circle cx="4.5" cy="16.65" r="1.08" fill="#FFF"/>
+    </g>
+  </g>
+  <g class="mi_front_loader_front mi_front_loader_play" fill="#007D68">
+    <g class="mi_front_loader_replay">
+      <circle cx="12.15" cy="16.65" r="2.85"/>
+      <circle cx="12.15" cy="16.65" r="1.08" fill="#FFF"/>
+    </g>
+  </g>
+</svg>
