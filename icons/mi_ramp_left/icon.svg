@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_ramp_left" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#22CA91" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_ramp_left_lane, .mi_ramp_left_lane > g { transform-origin: 12px 9px }
+    .mi_ramp_left_arrow, .mi_ramp_left_arrow > g { transform-origin: 12px 21px }
+    .mi_ramp_left_point, .mi_ramp_left_point > g { transform-origin: 12px 3px }
+    .mi_ramp_left_lane, svg.mi_ramp_left:hover .mi_ramp_left_lane > g {
+      animation: mi_ramp_left_merge .8s ease-in-out
+    }
+    .mi_ramp_left_arrow, svg.mi_ramp_left:hover .mi_ramp_left_arrow > g {
+      animation: mi_ramp_left_lift .8s ease-in-out
+    }
+    .mi_ramp_left_point, svg.mi_ramp_left:hover .mi_ramp_left_point > g {
+      animation: mi_ramp_left_flex .8s ease-in-out
+    }
+    @keyframes mi_ramp_left_merge {
+      0%, 94%, 100% { transform: none }
+      12% { transform: scale(1.14, 1.09) }
+      38% { transform: translateY(-1px) scale(.77, .73) }
+      59% { transform: translateY(.25px) scale(1.08, 1.05) }
+      77% { transform: scale(.97, .96) }
+    }
+    @keyframes mi_ramp_left_lift {
+      0%, 14%, 96%, 100% { transform: none }
+      33% { transform: scale(1.12, .85) }
+      51% { transform: scale(.94, 1.021) }
+      68% { transform: scale(1.04, .956) }
+      83% { transform: scale(.985, 1.009) }
+    }
+    @keyframes mi_ramp_left_flex {
+      0%, 20%, 98%, 100% { transform: none }
+      37% { transform: scale(1.17, .77) }
+      55% { transform: scale(.86, 1.055) }
+      71% { transform: scale(1.08, .92) }
+      86% { transform: scale(.98, 1.025) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_ramp_left g { animation: none !important }
+    }
+  </style>
+  <g class="mi_ramp_left_lane" stroke="#06AC79">
+    <g><path d="M18 17.5C14.5 15.1 12 12.5 12 9"/></g>
+  </g>
+  <g class="mi_ramp_left_arrow">
+    <g>
+      <path d="M12 21V3.4"/>
+      <g class="mi_ramp_left_point">
+        <g><path d="M8.8 6.2 12 3 15.2 6.2"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
