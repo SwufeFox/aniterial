@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_details">
+  <style>
+    .mi_details_frame { transform-origin: 12px 20px }
+    .mi_details_bar { transform-origin: 12px 19.2px }
+    .mi_details_frame.mi_details_load,
+    svg.mi_details:hover .mi_details_frame.mi_details_replay {
+      animation: mi_details_rise .8s cubic-bezier(.35,0,.25,1);
+    }
+    .mi_details_bar.mi_details_load,
+    svg.mi_details:hover .mi_details_bar.mi_details_replay {
+      animation: mi_details_divide .8s cubic-bezier(.35,0,.22,1);
+    }
+    @keyframes mi_details_rise {
+      0% { transform: scale(.91,.78) }
+      11% { transform: scale(1.045,.63) }
+      39% { transform: scale(.95,1.065) }
+      55% { transform: scale(1.028,.948) }
+      69% { transform: scale(.989,1.023) }
+      84% { transform: scale(1.005,.991) }
+      96%,100% { transform: scale(1) }
+    }
+    @keyframes mi_details_divide {
+      0%,19% { transform: rotate(-90deg) scale(1,.26) }
+      37% { transform: rotate(-35deg) scale(1.07,.30) }
+      49% { transform: rotate(5deg) scale(.97,.53) }
+      63% { transform: rotate(-1.7deg) scale(.96,1.046) }
+      76% { transform: rotate(.8deg) scale(1.08,.962) }
+      87% { transform: rotate(-.35deg) scale(.986,1.012) }
+      98%,100% { transform: rotate(0deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_details .mi_details_load,
+      svg.mi_details .mi_details_replay { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_details_frame mi_details_load">
+    <g class="mi_details_frame mi_details_replay">
+      <path fill="#FF4769" fill-rule="evenodd" d="
+        M10.49 3.87 A1.75 1.75 0 0 1 13.51 3.87
+        L22.01 18.37 A1.75 1.75 0 0 1 20.5 21
+        H3.5 A1.75 1.75 0 0 1 1.99 18.37 Z
+        M11.68 6.18 Q12 5.62 12.32 6.18
+        L19.4 18.25 Q19.72 18.8 19.08 18.8
+        H4.92 Q4.28 18.8 4.6 18.25 Z"/>
+      <g class="mi_details_bar mi_details_load">
+        <g class="mi_details_bar mi_details_replay">
+          <path d="M12 19.2V6.05" fill="none" stroke="#CA194F" stroke-width="2.1" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
