@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cable" width="128" height="128" viewBox="0 0 24 24" fill="#F49A19">
+  <style>
+    .mi_cable_pull { transform-origin:5.2px 16.6px }
+    .mi_cable_loop { transform-origin:12px 12px }
+    .mi_cable_reply { transform-origin:18.8px 7.4px }
+    @keyframes mi_cable_tug {
+      0%,96%,100% { transform:none }
+      13% { transform:translateY(-1.45px) rotate(-5deg) scale(1.08,.9) }
+      27% { transform:translateY(.78px) rotate(2deg) scale(.94,1.04) }
+      45% { transform:translateY(-.64px) rotate(-3deg) scale(1.04,.95) }
+      62% { transform:translateY(.33px) rotate(1.5deg) scale(.98,1.025) }
+      79% { transform:translateY(-.12px) rotate(-.5deg) }
+    }
+    @keyframes mi_cable_flex {
+      0%,8%,97%,100% { transform:none }
+      19% { transform:translateY(-.22px) scaleY(1.045) }
+      34% { transform:translateY(.83px) scaleY(.865) }
+      47% { transform:translateY(-.52px) scaleY(.87) }
+      61% { transform:translateY(-.1px) scaleY(1.075) }
+      76% { transform:translateY(.1px) scaleY(.965) }
+      88% { transform:scaleY(1.012) }
+    }
+    @keyframes mi_cable_charge {
+      0%,24% { stroke-dashoffset:10 }
+      63%,100% { stroke-dashoffset:-104 }
+    }
+    @keyframes mi_cable_recoil {
+      0%,32%,98%,100% { transform:none }
+      46% { transform:translateY(.83px) rotate(3deg) scale(1.04,.95) }
+      58% { transform:translateY(1.55px) rotate(-4deg) scale(1.085,.89) }
+      71% { transform:translateY(-.73px) rotate(3deg) scale(.935,1.045) }
+      83% { transform:translateY(.36px) rotate(-1.5deg) scale(1.025,.97) }
+      91% { transform:translateY(-.13px) rotate(.6deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_cable > .mi_cable_pull, svg.mi_cable:hover .mi_cable_pull > .mi_cable_pull { animation:mi_cable_tug .8s ease-in-out }
+      .mi_cable > .mi_cable_loop, svg.mi_cable:hover .mi_cable_loop > .mi_cable_loop { animation:mi_cable_flex .8s ease-in-out }
+      .mi_cable_flow, svg.mi_cable:hover .mi_cable_surge { animation:mi_cable_charge .8s cubic-bezier(.32,0,.68,1) }
+      .mi_cable > .mi_cable_reply, svg.mi_cable:hover .mi_cable_reply > .mi_cable_reply { animation:mi_cable_recoil .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <path id="mi_cable_wire" pathLength="100" d="M5.2 16.6V6.45a3.4 3.4 0 0 1 6.8 0v11.1a3.4 3.4 0 0 0 6.8 0V7.4"/>
+  </defs>
+  <g class="mi_cable_loop" fill="none">
+    <g class="mi_cable_loop">
+      <use href="#mi_cable_wire" stroke="#F49A19" stroke-width="2.5"/>
+      <g class="mi_cable_flow" stroke-dashoffset="10">
+        <g class="mi_cable_surge">
+          <use href="#mi_cable_wire" stroke="white" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="7 110"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_cable_pull">
+    <g class="mi_cable_pull">
+      <rect x="3" y="18.3" width="4.4" height="3.9" rx="1.2"/>
+      <rect x="1.8" y="14.2" width="6.8" height="5.7" rx="1.55" fill="#FFC544"/>
+    </g>
+  </g>
+  <g class="mi_cable_reply">
+    <g class="mi_cable_reply">
+      <rect x="16.6" y="1.8" width="4.4" height="3.9" rx="1.2"/>
+      <rect x="15.4" y="4.1" width="6.8" height="5.7" rx="1.55" fill="#FFC544"/>
+    </g>
+  </g>
+</svg>
