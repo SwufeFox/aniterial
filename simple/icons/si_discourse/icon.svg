@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_discourse" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_discourse_shell { --si_discourse_motion:si_discourse_bounce .74s }
+    .si_discourse_sky { --si_discourse_motion:si_discourse_echo .62s .04s; --si_discourse_shift:-.19px,-.26px }
+    .si_discourse_violet { --si_discourse_motion:si_discourse_echo .62s .11s; --si_discourse_shift:.35px,-.06px }
+    .si_discourse_coral { --si_discourse_motion:si_discourse_echo .62s .18s; --si_discourse_shift:.07px,.41px }
+    .si_discourse_reply { --si_discourse_motion:si_discourse_speak .8s; --si_discourse_pivot:5.6px 18.8px }
+    .si_discourse_auto, svg.si_discourse:hover .si_discourse_replay {
+      transform-origin:var(--si_discourse_pivot,12px 12px);
+      animation:var(--si_discourse_motion) ease-in-out;
+    }
+    svg.si_discourse:hover .si_discourse_auto { transform:none!important }
+    @keyframes si_discourse_bounce {
+      0%,100% { transform:none }
+      17% { transform:translateY(1.42px) scale(1.054,.84) }
+      37% { transform:translateY(-.18px) scale(.936,1.052) }
+      57% { transform:translateY(.49px) scale(1.034,.943) }
+      77% { transform:scale(.986,1.021) }
+    }
+    @keyframes si_discourse_speak {
+      0%,100% { transform:none }
+      19% { transform:rotate(5deg) scale(.81,.72) }
+      38% { transform:rotate(-3deg) scale(1.082,1.063) }
+      57% { transform:rotate(2deg) scale(.944,.975) }
+      77% { transform:rotate(-1deg) scale(1.023,1.014) }
+    }
+    @keyframes si_discourse_echo {
+      0%,100% { transform:none }
+      20% { transform:scale(.87) }
+      44% { transform:translate(var(--si_discourse_shift)) scale(1.04) }
+      65% { transform:scale(.945) }
+      83% { transform:scale(1.021) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_discourse_auto, svg.si_discourse:hover .si_discourse_replay { animation:none }
+    }
+  </style>
+  <g class="si_discourse_auto si_discourse_shell">
+    <g class="si_discourse_replay">
+      <path fill="#0a1d36" stroke="#546fa6" stroke-width="1" d="M12 2a10 10 0 0 1 0 20H3.04A1.04 1.04 0 0 1 2 20.96V12A10 10 0 0 1 12 2Z"/>
+      <g class="si_discourse_auto si_discourse_sky">
+        <g class="si_discourse_replay">
+          <circle cx="11.6" cy="11.35" r="6.74" fill="#43bbff"/>
+        </g>
+      </g>
+      <g class="si_discourse_auto si_discourse_violet">
+        <g class="si_discourse_replay">
+          <circle cx="12.83" cy="11.97" r="6.47" fill="#a28aff"/>
+        </g>
+      </g>
+      <g class="si_discourse_auto si_discourse_coral">
+        <g class="si_discourse_replay">
+          <circle cx="11.96" cy="12.92" r="6.22" fill="#ff7f6c"/>
+        </g>
+      </g>
+      <g class="si_discourse_auto si_discourse_reply">
+        <g class="si_discourse_replay">
+          <path fill="#fff" d="M6.55 14.72A5.52 5.52 0 1 1 9.58 17.31Q9.27 17.2 8.97 17.35L5.84 18.84C5.39 19.05 5.04 18.71 5.22 18.25L6.57 15.28Q6.7 14.99 6.55 14.72Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
