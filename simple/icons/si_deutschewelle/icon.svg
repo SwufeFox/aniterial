@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_deutschewelle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_deutschewelle_send {transform-origin:7.5px 12px;--si_deutschewelle_motion:si_deutschewelle_transmit}
+    .si_deutschewelle_receive {transform-origin:16.5px 12px;--si_deutschewelle_motion:si_deutschewelle_echo}
+    .si_deutschewelle_signal {transform-origin:10px 12px;--si_deutschewelle_motion:si_deutschewelle_wave}
+    .si_deutschewelle_load > g {transform-origin:inherit}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_deutschewelle_load, svg.si_deutschewelle:hover .si_deutschewelle_load > g {
+        animation:var(--si_deutschewelle_motion) .8s cubic-bezier(.4,0,.3,1)
+      }
+      svg.si_deutschewelle:hover .si_deutschewelle_load {transform:none!important}
+    }
+    @keyframes si_deutschewelle_transmit {
+      0%,75%,100% {transform:none}
+      14% {transform:translateX(-.22px) scale(.95,1.16)}
+      28% {transform:translateX(.08px) scale(1.05,.92)}
+      43% {transform:translateX(-.1px) scale(.97,1.07)}
+      60% {transform:scale(1.015,.975)}
+    }
+    @keyframes si_deutschewelle_wave {
+      0%,18% {transform:none;animation-timing-function:cubic-bezier(.34,0,.62,1)}
+      67%,100% {transform:translateX(14px)}
+    }
+    @keyframes si_deutschewelle_echo {
+      0%,28%,100% {transform:none}
+      40% {transform:translateX(.2px) scale(.94,1.16)}
+      56% {transform:translateX(.21px) scale(1.09,.93)}
+      72% {transform:translateX(-.06px) scale(.985,1.07)}
+      86% {transform:scale(1.016,.98)}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_deutschewelle_left"><circle cx="7.5" cy="12" r="6"/></clipPath>
+    <clipPath id="si_deutschewelle_right"><circle cx="16.5" cy="12" r="6"/></clipPath>
+  </defs>
+  <g class="si_deutschewelle_load si_deutschewelle_receive">
+    <g>
+      <g clip-path="url(#si_deutschewelle_right)">
+        <path fill="#0874ea" d="M10 5h13v14H10z"/>
+        <g class="si_deutschewelle_load si_deutschewelle_signal">
+          <g>
+            <path fill="#3ab7ff" d="M7 6C11.4 8.6 11.4 15.4 7 18C9.35 14.4 9.35 9.6 7 6Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_deutschewelle_load si_deutschewelle_send">
+    <g>
+      <g clip-path="url(#si_deutschewelle_left)">
+        <path fill="#3bb4fc" d="M1 5h13v14H1z"/>
+        <circle cx="16.5" cy="12" r="6" fill="#0798fa"/>
+      </g>
+      <circle cx="7.5" cy="12" r="4.64" fill="#fff"/>
+    </g>
+  </g>
+  <path fill="#0874ea" fill-rule="evenodd" d="M5.65 9.4H7.5C9.26 9.4 10.3 10.45 10.3 12S9.26 14.6 7.5 14.6H5.65Q5.15 14.6 5.15 14.1V9.9Q5.15 9.4 5.65 9.4ZM6.7 10.8V13.2H7.46C8.29 13.2 8.72 12.75 8.72 12S8.29 10.8 7.46 10.8Z"/>
+  <path fill="#fff" d="M13.86 9.5H14.6Q14.94 9.5 15.03 9.84L15.73 12.37L16.44 9.83Q16.54 9.5 16.87 9.5H17.29Q17.62 9.5 17.72 9.83L18.43 12.37L19.13 9.84Q19.22 9.5 19.56 9.5H20.3Q20.78 9.5 20.63 9.97L19.26 14.15Q19.14 14.5 18.78 14.5H18.15Q17.82 14.5 17.71 14.17L17.08 12.29L16.45 14.17Q16.34 14.5 16.01 14.5H15.38Q15.02 14.5 14.9 14.15L13.53 9.97Q13.38 9.5 13.86 9.5Z"/>
+</svg>
