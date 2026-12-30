@@ -139,5 +139,6 @@ const simpleIcons = {
 "si_acode":{"title":"Acode","slug":"acode","hex":"3499FE","source":"https://github.com/Acode-Foundation/acode.app/blob/b54aa548716a029871249cc5c3ad9ca0657aa734/client/res/logo.svg","group":5,"jelly":"Monitor"},
 "si_actigraph":{"title":"ActiGraph","slug":"actigraph","hex":"3A4259","source":"https://theactigraph.com","group":5,"jelly":"Activity"},
 "si_activeloop":{"title":"Activeloop","slug":"activeloop","hex":"FFB746","source":"https://github.com/simple-icons/simple-icons/issues/11387#issuecomment-2208988862","guidelines":"https://www.figma.com/design/BkHRpmCiMOqY1iJMniKC6F/Activeloop-Brandbook--final-?node-id=3-91","aliases":{"dup":[{"title":"Deep Lake"}]},"group":2,"jelly":"Coin"},
-"si_activision":{"title":"Activision","slug":"activision","hex":"000000","source":"https://www.activision.com","group":8,"jelly":"Board"}
+"si_activision":{"title":"Activision","slug":"activision","hex":"000000","source":"https://www.activision.com","group":8,"jelly":"Board"},
+"si_activitypub":{"title":"ActivityPub","slug":"activitypub","hex":"F1007E","source":"https://activitypub.rocks","license":{"type":"CC0-1.0"},"group":7,"jelly":"Voice"}
 }

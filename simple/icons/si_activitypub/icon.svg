@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_activitypub" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_activitypub_sender { transform-origin: 10px 12px }
+    .si_activitypub_post { transform-origin: 6px 14.35px }
+    .si_activitypub_inbox { transform-origin: 21.5px 12px }
+    .si_activitypub_receipt { transform-origin: 14.35px 12px }
+    .si_activitypub_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_activitypub_sender, svg.si_activitypub:hover .si_activitypub_sender > .si_activitypub_replay {
+        animation: si_activitypub_send .8s ease-in-out
+      }
+      .si_activitypub_post, svg.si_activitypub:hover .si_activitypub_post > .si_activitypub_replay {
+        animation: si_activitypub_push .8s ease-in-out
+      }
+      .si_activitypub_inbox, svg.si_activitypub:hover .si_activitypub_inbox > .si_activitypub_replay {
+        animation: si_activitypub_catch .8s ease-in-out
+      }
+      .si_activitypub_receipt, svg.si_activitypub:hover .si_activitypub_receipt > .si_activitypub_replay {
+        animation: si_activitypub_deliver .8s ease-in-out
+      }
+    }
+    @keyframes si_activitypub_push {
+      0%, 64%, 100% { transform: none }
+      13% { transform: translate(-.84px,.85px) scale(1.12,.84); fill: #ff526a }
+      27% { transform: translate(.21px,0) scale(.72,1.11); fill: #ff136e }
+      41% { transform: translate(-.36px,.34px) scale(1.06,.93) }
+      53% { transform: scale(.94,1.04) }
+    }
+    @keyframes si_activitypub_send {
+      0%, 71%, 100% { transform: none }
+      18% { transform: translate(-.31px,.72px) scale(.96,.86) }
+      32% { transform: translate(.12px,-.75px) scale(1.025,1.13); color: #ff4868 }
+      47% { transform: translate(-.15px,.31px) scale(.99,.94) }
+      61% { transform: translateY(-.11px) scale(1,1.02) }
+    }
+    @keyframes si_activitypub_deliver {
+      0%, 30%, 90%, 100% { transform: none; fill: #9b65df }
+      41% { transform: translateX(-.27px) scale(.87,1.13); fill: #ff277b }
+      54% { transform: translateX(.66px) scale(1.08,.85); fill: #ff4868 }
+      66% { transform: translateX(-.18px) scale(.91,1.07); fill: #bc5fdf }
+      79% { transform: translateX(.13px) scale(1.02,.98) }
+    }
+    @keyframes si_activitypub_catch {
+      0%, 42%, 96%, 100% { transform: none; color: #8053c7 }
+      49% { transform: translateX(.12px) scale(1.015,.97) }
+      59% { transform: translateX(.36px) scale(.93,1.18); color: #b863e7 }
+      72% { transform: scale(1.018,.91); color: #8958ce }
+      84% { transform: translateX(.12px) scale(.98,1.04) }
+    }
+  </style>
+  <g class="si_activitypub_sender" color="#f51a76">
+    <g class="si_activitypub_replay">
+      <path d="M2.5 12 10.05 6.35V17.65" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="si_activitypub_post" fill="#f1007e">
+        <g class="si_activitypub_replay">
+          <path d="M4 13.84 6.52 12.38C6.91 12.15 7.4 12.44 7.4 12.89V15.81C7.4 16.26 6.91 16.55 6.52 16.32L4 14.86C3.61 14.63 3.61 14.07 4 13.84Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_activitypub_inbox" color="#8053c7">
+    <g class="si_activitypub_replay">
+      <path d="M13.95 6.35 21.5 12 13.95 17.65" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="si_activitypub_receipt" fill="#9b65df">
+        <g class="si_activitypub_replay">
+          <path d="M16.3 11.49 13.78 10.03C13.39 9.8 12.9 10.09 12.9 10.54V13.46C12.9 13.91 13.39 14.2 13.78 13.97L16.3 12.51C16.69 12.28 16.69 11.72 16.3 11.49Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
