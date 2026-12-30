@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_calibreweb">
+  <style>
+    .si_calibreweb_body, .si_calibreweb_body_hover { transform-origin: 12px 12px }
+    .si_calibreweb_tip, .si_calibreweb_tip_hover { transform-origin: 11.98px 20.94px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_calibreweb_pen, svg.si_calibreweb:hover .si_calibreweb_pen_hover {
+        animation: si_calibreweb_write 800ms linear
+      }
+      .si_calibreweb_body, svg.si_calibreweb:hover .si_calibreweb_body_hover {
+        animation: si_calibreweb_press 800ms ease-in-out
+      }
+      .si_calibreweb_tip, svg.si_calibreweb:hover .si_calibreweb_tip_hover {
+        animation: si_calibreweb_turn 800ms ease-in-out
+      }
+    }
+    @keyframes si_calibreweb_write {
+      0% { opacity: 0; stroke-width: 2.5; stroke-dashoffset: 105 }
+      6% { opacity: 1; stroke-width: 4.3 }
+      49% { stroke-width: 4.3 }
+      62% { stroke-dashoffset: 0 }
+      68%, 100% { stroke-width: 11 }
+    }
+    @keyframes si_calibreweb_press {
+      0% { transform: translate(.45px,.3px) rotate(7deg) scale(.9,.85) }
+      25% { transform: rotate(-3deg) scale(.97,1.02) }
+      45% { transform: translateY(.45px) rotate(-2deg) scale(1.06,.93) }
+      64% { transform: translateY(-.08px) rotate(1.4deg) scale(.975,1.032) }
+      79% { transform: rotate(-.7deg) scale(1.013,.988) }
+      94%, 100% { transform: none }
+    }
+    @keyframes si_calibreweb_turn {
+      0%, 45% { transform: none }
+      54% { transform: rotate(11deg) }
+      68% { transform: rotate(-16deg) }
+      81% { transform: rotate(5deg) }
+      92% { transform: rotate(-1.7deg) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <mask id="si_calibreweb_ink" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_calibreweb_pen" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round">
+        <g class="si_calibreweb_pen_hover">
+          <path pathLength="100" stroke-dasharray="104 220"
+            d="M11.38 11.36C14.16 11.16 17.02 8.86 17.02 6C17.02 4.24 15.92 3.04 14.24 3.04C10.24 3.04 6.55 8.08 6.55 13.92C6.55 18.27 8.49 20.94 11.98 20.94C14.19 20.94 16.2 19.74 17.45 18.05"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_calibreweb_body" fill="#1DC690">
+    <g class="si_calibreweb_body_hover">
+      <g mask="url(#si_calibreweb_ink)">
+        <path fill="#009580" d="M12.7 4.92C14.17 4.21 15.58 4.72 15.58 6.13C15.58 8.08 13.7 9.76 11.34 10.04C12.96 10.72 15.46 10.98 16.8 9.62C17.88 8.25 18.44 7.23 18.5 5.95C18.55 4.28 17.21 2.88 15.72 3.09C14.32 3.29 13.27 4.04 12.7 4.92Z"/>
+        <path d="M11.34 10.04C10.47 10.07 9.9 10.61 9.9 11.38C9.9 12.21 10.53 12.79 11.4 12.76C13.24 12.69 15.44 11.34 16.8 9.62C15.44 10.24 13.72 10.06 11.34 10.04Z"/>
+        <path d="M18.5 5.95C18.62 3.26 17 1.55 14.36 1.55C9.37 1.55 5.02 7.17 5.02 13.92C5.02 19.1 7.63 22.45 11.98 22.45A1.51 1.51 0 0 0 11.98 19.43C9.35 19.43 8.08 17.27 8.08 13.89C8.08 9.84 9.82 6.31 12.7 4.92C15.3 3.26 18.25 3.5 18.5 5.95Z"/>
+        <g class="si_calibreweb_tip">
+          <g class="si_calibreweb_tip_hover">
+            <path d="M11.98 19.43C13.56 19.43 14.89 18.7 16.22 17.22C16.77 16.64 17.62 16.54 18.25 16.98C18.89 17.43 19.04 18.29 18.53 19.03C16.98 21.23 14.62 22.45 11.98 22.45A1.51 1.51 0 0 1 11.98 19.43Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
