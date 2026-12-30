@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googleplay" width="128" height="128" viewBox="0 0 24 24">
+  <title>Google Play</title>
+  <style>
+    .si_googleplay_launch { --si_googleplay_motion: si_googleplay_launch; transform-origin: 13.5px 12px }
+    .si_googleplay_blue { --si_googleplay_motion: si_googleplay_push; transform-origin: 12.5px 12px }
+    .si_googleplay_green { --si_googleplay_motion: si_googleplay_lift; transform-origin: 13.5px 11px }
+    .si_googleplay_red { --si_googleplay_motion: si_googleplay_swing; transform-origin: 13.5px 13px }
+    .si_googleplay_gold { --si_googleplay_motion: si_googleplay_lead; transform-origin: 14.5px 12px }
+    .si_googleplay .si_googleplay_part > * { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googleplay .si_googleplay_part,
+      svg.si_googleplay:hover .si_googleplay_part > * {
+        animation: var(--si_googleplay_motion) .8s cubic-bezier(.38,0,.22,1);
+      }
+    }
+    @keyframes si_googleplay_launch {
+      0%,96%,100% { transform: translateX(0) }
+      19% { transform: translateX(-1.55px) }
+      44% { transform: translateX(1.24px) }
+      68% { transform: translateX(-.36px) }
+      83% { transform: translateX(.12px) }
+    }
+    @keyframes si_googleplay_push {
+      0%,93%,100% { transform: none }
+      18% { transform: translateX(-.85px) scale(.78,.7) }
+      42% { transform: translateX(-.72px) scale(1.1,.87) }
+      63% { transform: scale(1.025,1.02) }
+      78% { transform: scale(1.025,.98) }
+    }
+    @keyframes si_googleplay_lift {
+      0%,90%,100% { transform: none }
+      19% { transform: translate(-.22px,-1.25px) rotate(16deg) scale(.46) }
+      48% { transform: translateY(-.18px) rotate(2.5deg) scale(1.01) }
+      66% { transform: translateY(-.12px) rotate(.5deg) scale(.93) }
+      79% { transform: rotate(1deg) scale(1.015) }
+    }
+    @keyframes si_googleplay_swing {
+      0%,5%,98%,100% { transform: none }
+      25% { transform: translate(-.22px,1.25px) rotate(-16deg) scale(.46) }
+      55% { transform: translateY(.18px) rotate(-2.5deg) scale(1.01) }
+      73% { transform: translateY(.12px) rotate(-.5deg) scale(.93) }
+      86% { transform: rotate(-1deg) scale(1.015) }
+    }
+    @keyframes si_googleplay_lead {
+      0%,85%,100% { transform: none }
+      15% { transform: scale(.68,.71) }
+      37% { transform: translateX(.24px) scale(1.055,.82) }
+      56% { transform: translateX(.16px) scale(.89,1.035) }
+      72% { transform: translateX(.09px) scale(1.035,.97) }
+    }
+  </style>
+  <g class="si_googleplay_part si_googleplay_launch">
+    <g>
+      <g class="si_googleplay_part si_googleplay_blue">
+        <path fill="#309DFF" d="M2.56 4.2Q2.56 3.26 2.77 2.65Q2.88 2.38 3.15 2.65L12.1 11.6Q12.5 12 12.1 12.4L3.15 21.35Q2.88 21.62 2.77 21.35Q2.56 20.74 2.56 19.8Z"/>
+      </g>
+      <g class="si_googleplay_part si_googleplay_green">
+        <path fill="#4DD75B" d="M4.33 1.83Q4 1.5 4.48 1.5C5.14 1.5 5.65 1.72 6.18 2.02L16.21 7.75Q16.55 7.95 16.29 8.21L13.81 10.69Q13.5 11 13.19 10.69Z"/>
+      </g>
+      <g class="si_googleplay_part si_googleplay_red">
+        <path fill="#FF4555" d="M4.33 22.17Q4 22.5 4.48 22.5C5.14 22.5 5.65 22.28 6.18 21.98L16.21 16.25Q16.55 16.05 16.29 15.79L13.81 13.31Q13.5 13 13.19 13.31Z"/>
+      </g>
+      <g class="si_googleplay_part si_googleplay_gold">
+        <path fill="#FFC817" d="M14.84 11.66L17.27 9.23Q17.57 8.93 17.95 9.14L20.22 10.43C21.8 11.33 21.8 12.67 20.22 13.57L17.95 14.86Q17.57 15.07 17.27 14.77L14.84 12.34Q14.5 12 14.84 11.66Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
