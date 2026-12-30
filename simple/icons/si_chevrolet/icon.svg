@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_chevrolet">
+  <style>
+    .si_chevrolet g { transform-origin: 12px 12px }
+    @keyframes si_chevrolet_extend {
+      0% { transform: scale(.47,.96) }
+      11% { transform: scale(.39,1.12) }
+      32% { transform: scale(1.04,.94) }
+      46% { transform: scale(.965,1.035) }
+      59%,100% { transform: scale(1) }
+    }
+    @keyframes si_chevrolet_spring {
+      0% { transform: scale(1.05,.84) }
+      15% { transform: scale(.89,1.22) }
+      35% { transform: scale(1.08,.88) }
+      50% { transform: scale(.97,1.055) }
+      67%,100% { transform: scale(1) }
+    }
+    @keyframes si_chevrolet_sweep {
+      0%,55% { transform: translateX(0) }
+      100% { transform: translateX(25px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_chevrolet_wings, svg.si_chevrolet:hover .si_chevrolet_wings > g {
+        animation: si_chevrolet_extend .8s cubic-bezier(.38,0,.22,1)
+      }
+      .si_chevrolet_center, svg.si_chevrolet:hover .si_chevrolet_center > g {
+        animation: si_chevrolet_spring .8s ease-in-out
+      }
+      .si_chevrolet_light, svg.si_chevrolet:hover .si_chevrolet_light > g {
+        animation: si_chevrolet_sweep .8s cubic-bezier(.32,.08,.66,.94)
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_chevrolet_inlay" d="M5.15 10.85H20.52Q20.96 10.85 20.75 11.25L19.98 12.69Q19.74 13.15 18.85 13.15H3.48Q3.04 13.15 3.25 12.75L4.02 11.31Q4.26 10.85 5.15 10.85Z"/>
+    <rect id="si_chevrolet_hub" x="9.55" y="9.35" width="4.9" height="5.3" rx=".47"/>
+    <clipPath id="si_chevrolet_face">
+      <use href="#si_chevrolet_inlay"/>
+      <use href="#si_chevrolet_hub"/>
+    </clipPath>
+  </defs>
+  <g fill="#CD850A">
+    <g class="si_chevrolet_wings">
+      <g>
+        <path d="M4.45 9.75H21.82C22.4 9.75 22.68 10.26 22.39 10.81L20.91 13.54Q20.53 14.25 19.55 14.25H2.18C1.6 14.25 1.32 13.74 1.61 13.19L3.09 10.46Q3.47 9.75 4.45 9.75Z"/>
+      </g>
+    </g>
+    <g class="si_chevrolet_center">
+      <g>
+        <rect x="8.45" y="8.25" width="7.1" height="7.5" rx=".86"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#FFCB35">
+    <g class="si_chevrolet_wings">
+      <g><use href="#si_chevrolet_inlay"/></g>
+    </g>
+    <g class="si_chevrolet_center">
+      <g><use href="#si_chevrolet_hub"/></g>
+    </g>
+  </g>
+  <g clip-path="url(#si_chevrolet_face)">
+    <g class="si_chevrolet_light">
+      <g><path d="M-3.8 15.8 .3 8.2" stroke="#FFF4CC" stroke-width="1.85" stroke-linecap="round" opacity=".77"/></g>
+    </g>
+  </g>
+</svg>
