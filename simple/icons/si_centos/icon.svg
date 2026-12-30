@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_centos" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_centos_diamond { --si_centos_move: si_centos_lock 480ms; transform-origin: 12px 6.3px }
+    .si_centos_corner { --si_centos_move: si_centos_link 460ms; transform-origin: 6.6px 6.6px }
+    .si_centos_piece > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_centos_piece, svg.si_centos:hover .si_centos_piece > g {
+        animation: var(--si_centos_move) ease-in-out var(--si_centos_delay) backwards
+      }
+    }
+    @keyframes si_centos_lock {
+      0%   { transform: translateY(-2.5px) scale(.52,.53) }
+      33%  { transform: translateY(-1.16px) scale(.8,.91) }
+      59%  { transform: translateY(.3px) scale(1.06,.92) }
+      79%  { transform: translateY(-.14px) scale(.97,1.04) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes si_centos_link {
+      0%   { transform: translate(-2.65px,-2.65px) rotate(-13deg) scale(.58) }
+      36%  { transform: translate(-1px,-1px) rotate(-5deg) scale(.94,1.04) }
+      59%  { transform: translate(.36px,.36px) rotate(4deg) scale(1.07,.93) }
+      78%  { transform: translate(-.14px,-.14px) rotate(-2deg) scale(.97,1.035) }
+      100% { transform: translate(0,0) rotate(0deg) scale(1) }
+    }
+  </style>
+  <defs>
+    <path id="si_centos_arrow" fill="#7045DE" fill-rule="evenodd" d="
+      M11.24 1.8 Q12 1.16 12.76 1.8 L17.4 5.65 Q18.16 6.3 17.4 6.95
+      L12.76 10.8 Q12 11.44 11.24 10.8 L6.6 6.95 Q5.84 6.3 6.6 5.65 Z
+      M11.75 3.98 Q12 3.76 12.25 3.98 L14.58 6.06 Q14.85 6.3 14.58 6.54
+      L12.25 8.62 Q12 8.84 11.75 8.62 L9.42 6.54 Q9.15 6.3 9.42 6.06 Z"/>
+    <rect id="si_centos_frame" x="3.95" y="3.95" width="5.3" height="5.3" rx=".76" stroke-width="1.7"/>
+  </defs>
+  <g class="si_centos_piece si_centos_diamond" style="--si_centos_delay:0ms">
+    <g><use href="#si_centos_arrow"/></g>
+  </g>
+  <g transform="rotate(90 12 12)">
+    <g class="si_centos_piece si_centos_diamond" style="--si_centos_delay:80ms">
+      <g><use href="#si_centos_arrow"/></g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_centos_piece si_centos_diamond" style="--si_centos_delay:160ms">
+      <g><use href="#si_centos_arrow"/></g>
+    </g>
+  </g>
+  <g transform="rotate(270 12 12)">
+    <g class="si_centos_piece si_centos_diamond" style="--si_centos_delay:240ms">
+      <g><use href="#si_centos_arrow"/></g>
+    </g>
+  </g>
+  <g transform="rotate(90 12 12)">
+    <g class="si_centos_piece si_centos_corner" style="--si_centos_delay:100ms">
+      <g><use href="#si_centos_frame" stroke="#60CF48"/></g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_centos_piece si_centos_corner" style="--si_centos_delay:180ms">
+      <g><use href="#si_centos_frame" stroke="#218DF6"/></g>
+    </g>
+  </g>
+  <g transform="rotate(270 12 12)">
+    <g class="si_centos_piece si_centos_corner" style="--si_centos_delay:260ms">
+      <g><use href="#si_centos_frame" stroke="#FFBB1E"/></g>
+    </g>
+  </g>
+  <g class="si_centos_piece si_centos_corner" style="--si_centos_delay:340ms">
+    <g><use href="#si_centos_frame" stroke="#987BFF"/></g>
+  </g>
+</svg>
