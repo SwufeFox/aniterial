@@ -543,5 +543,6 @@ const simpleIcons = {
 "si_caddy":{"title":"Caddy","slug":"caddy","hex":"1F88C0","source":"https://caddyserver.com","group":5,"jelly":"Lock"},
 "si_cadillac":{"title":"Cadillac","slug":"cadillac","hex":"000000","source":"https://www.cadillac.com","guidelines":"https://www.gm.com/copyright-trademark","group":8,"jelly":"Approval"},
 "si_cafepress":{"title":"CafePress","slug":"cafepress","hex":"58A616","source":"https://en.wikipedia.org/wiki/CafePress#/media/File:CafePress_logo.svg","group":4,"jelly":"Plan"},
-"si_cairographics":{"title":"Cairo Graphics","slug":"cairographics","hex":"F39914","source":"https://github.com/freedesktop/cairo/blob/44f808fce9f437e14f2b0ef4e1583def8ab578ae/doc/tutorial/slides/cairo-title.svg","group":2,"jelly":"Coin"}
+"si_cairographics":{"title":"Cairo Graphics","slug":"cairographics","hex":"F39914","source":"https://github.com/freedesktop/cairo/blob/44f808fce9f437e14f2b0ef4e1583def8ab578ae/doc/tutorial/slides/cairo-title.svg","group":2,"jelly":"Coin"},
+"si_cairometro":{"title":"Cairo Metro","slug":"cairometro","hex":"C10C0C","source":"https://en.wikipedia.org/wiki/File:Cairo_metro_logo2012.svg","group":1,"jelly":"Stop"}
 }

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_cairometro" role="img" aria-label="Cairo Metro">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cairometro_train, .si_cairometro_train > g { transform-origin: 12px 12px }
+      .si_cairometro_m, .si_cairometro_m > g { transform-origin: 12px 17.25px }
+      .si_cairometro_word, .si_cairometro_word > g { transform-origin: 12px 10.55px }
+      .si_cairometro_dot, .si_cairometro_dot > g { transform-origin: var(--si_cairometro_x) 5.6px }
+      .si_cairometro_train, svg.si_cairometro:hover .si_cairometro_train > g {
+        animation: si_cairometro_arrive 750ms cubic-bezier(.28,.03,.25,1)
+      }
+      .si_cairometro_m, svg.si_cairometro:hover .si_cairometro_m > g {
+        animation: si_cairometro_brake 740ms ease-in-out
+      }
+      .si_cairometro_word, svg.si_cairometro:hover .si_cairometro_word > g {
+        animation: si_cairometro_sway 770ms ease-in-out
+      }
+      .si_cairometro_dot, svg.si_cairometro:hover .si_cairometro_dot > g {
+        animation: si_cairometro_signal 470ms ease-in-out var(--si_cairometro_delay) backwards
+      }
+      @keyframes si_cairometro_arrive {
+        0% { transform: translate(-4.9px,-1.25px) skewX(-10deg) scale(.54,.46); animation-timing-function: cubic-bezier(.24,.42,.24,1) }
+        48% { transform: translate(.56px,.24px) skewX(-3deg) scale(.97,1.025) }
+        65% { transform: translate(-.23px,.36px) skewX(1.3deg) scale(1.033,.939) }
+        83% { transform: translate(.07px,-.1px) scale(.992,1.015) }
+        100% { transform: none }
+      }
+      @keyframes si_cairometro_brake {
+        0% { transform: translateX(-1.08px) scale(.82,.63) }
+        34% { transform: translateX(-.38px) scale(.99,.94) }
+        51% { transform: translateX(.48px) skewX(-3deg) scale(.93,1.054) }
+        69% { transform: translateX(-.15px) scale(1.045,.895) }
+        85% { transform: scale(.99,1.025) }
+        100% { transform: none }
+      }
+      @keyframes si_cairometro_sway {
+        0% { transform: translate(-.85px,.65px) scale(.8) }
+        35% { transform: translateX(-.36px) scale(.97) }
+        55% { transform: translate(.58px,-.23px) scale(.955,1.04) }
+        73% { transform: translate(-.2px,.18px) scale(1.018,.93) }
+        100% { transform: none }
+      }
+      @keyframes si_cairometro_signal {
+        0% { transform: translateY(.68px) scale(.35); opacity: 0 }
+        29% { transform: translateY(-.4px) scale(1.06,1.12); opacity: 1 }
+        52% { transform: translateY(.26px) scale(1.15,.78) }
+        74% { transform: translateY(-.19px) scale(.94,1.09) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <g class="si_cairometro_train" fill="#e9113e">
+    <g>
+      <path fill="#fff" stroke="#ff4364" stroke-width="1.42" stroke-linejoin="round" d="
+        M11.45 2.34 Q12 1.79 12.55 2.34
+        L14.56 4.35 Q14.82 4.61 15.19 4.61
+        H18.5 Q19.39 4.61 19.39 5.5
+        V8.81 Q19.39 9.18 19.65 9.44
+        L21.66 11.45 Q22.21 12 21.66 12.55
+        L19.65 14.56 Q19.39 14.82 19.39 15.19
+        V18.5 Q19.39 19.39 18.5 19.39
+        H15.19 Q14.82 19.39 14.56 19.65
+        L12.55 21.66 Q12 22.21 11.45 21.66
+        L9.44 19.65 Q9.18 19.39 8.81 19.39
+        H5.5 Q4.61 19.39 4.61 18.5
+        V15.19 Q4.61 14.82 4.35 14.56
+        L2.34 12.55 Q1.79 12 2.34 11.45
+        L4.35 9.44 Q4.61 9.18 4.61 8.81
+        V5.5 Q4.61 4.61 5.5 4.61
+        H8.81 Q9.18 4.61 9.44 4.35 Z"/>
+      <g class="si_cairometro_m">
+        <g>
+          <path d="M7.04 11.72 H9.44 Q9.74 11.72 9.96 11.94
+            L11.75 13.73 Q12 13.98 12.25 13.73
+            L14.04 11.94 Q14.26 11.72 14.56 11.72 H16.96
+            Q17.45 11.72 17.45 12.21 V16.89 Q17.45 17.38 16.96 17.38
+            H14.73 Q14.24 17.38 14.24 16.89 V15.48
+            Q14.24 15.21 14.05 15.4 L12.31 17.14 Q12 17.45 11.69 17.14
+            L9.95 15.4 Q9.76 15.21 9.76 15.48 V16.89
+            Q9.76 17.38 9.27 17.38 H7.04 Q6.55 17.38 6.55 16.89
+            V12.21 Q6.55 11.72 7.04 11.72 Z"/>
+        </g>
+      </g>
+      <g class="si_cairometro_word">
+        <g fill-rule="evenodd">
+          <path d="M6.88 6.58 H9.02 Q9.34 6.58 9.34 6.9 V10.22
+            Q9.34 10.55 9.02 10.55 H6.79 Q6.55 10.55 6.55 10.31 V9.99
+            Q6.55 9.75 6.79 9.75 H8.51 V9.08 H6.88 Q6.55 9.08 6.55 8.75
+            V6.9 Q6.55 6.58 6.88 6.58 Z
+            M7.39 7.36 V8.3 H8.51 V7.36 Z"/>
+          <path d="M10.19 10.55 Q9.95 10.55 9.95 10.31 V9.97
+            Q9.95 9.73 10.19 9.73 H10.37 V6.82 Q10.37 6.58 10.61 6.58
+            H10.98 Q11.22 6.58 11.22 6.82 V8.16 H13.02 V6.82
+            Q13.02 6.58 13.26 6.58 H13.63 Q13.87 6.58 13.87 6.82
+            V9.73 H14.64 V6.91 Q14.64 6.58 14.97 6.58 H17.12
+            Q17.45 6.58 17.45 6.91 V10.22 Q17.45 10.55 17.12 10.55
+            H13.35 Q13.02 10.55 13.02 10.22 V8.98 H11.22 V10.22
+            Q11.22 10.55 10.89 10.55 Z
+            M15.47 7.4 V9.73 H16.62 V7.4 Z"/>
+        </g>
+      </g>
+      <g class="si_cairometro_dot" style="--si_cairometro_x:11px;--si_cairometro_delay:330ms">
+        <g><path d="M10.73 5.1 H11.35 Q11.55 5.1 11.55 5.3 V5.9 Q11.55 6.1 11.35 6.1 H10.73 Q10.53 6.1 10.53 5.9 V5.3 Q10.53 5.1 10.73 5.1 Z"/></g>
+      </g>
+      <g class="si_cairometro_dot" style="--si_cairometro_x:13px;--si_cairometro_delay:250ms">
+        <g><path d="M12.65 5.1 H13.27 Q13.47 5.1 13.47 5.3 V5.9 Q13.47 6.1 13.27 6.1 H12.65 Q12.45 6.1 12.45 5.9 V5.3 Q12.45 5.1 12.65 5.1 Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
