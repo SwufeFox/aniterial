@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_backbone">
+  <style>
+    .si_backbone_join { transform-origin: 1.5px 18.8px }
+    .si_backbone_glint { transform-origin: 12px 2.9px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_backbone_join.si_backbone_start,
+      svg.si_backbone:hover .si_backbone_join.si_backbone_replay {
+        animation: si_backbone_snap 750ms cubic-bezier(.32,0,.25,1);
+      }
+      .si_backbone_glint.si_backbone_start,
+      svg.si_backbone:hover .si_backbone_glint.si_backbone_replay {
+        animation: si_backbone_flash 800ms cubic-bezier(.34,0,.24,1);
+      }
+    }
+    @keyframes si_backbone_snap {
+      0%, 100% { transform: none }
+      23% { transform: translate(-.12px,.23px) rotate(-3deg) scale(.81,.79) }
+      42% { transform: translate(-.22px,0) rotate(0deg) scale(1.026,1.045) }
+      61% { transform: translate(-.08px,.1px) rotate(-1deg) scale(.946,.944) }
+      80% { transform: translate(-.07px,0) rotate(0deg) scale(1.008,1.016) }
+    }
+    @keyframes si_backbone_flash {
+      0%, 18%, 100% { transform: none }
+      36% { transform: translateY(.5px) rotate(-44deg) scale(.58) }
+      54% { transform: translateY(-.04px) rotate(10deg) scale(1.19) }
+      72% { transform: translateY(.12px) rotate(-5deg) scale(.9) }
+      87% { transform: translateY(0) rotate(2deg) scale(1.04) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_backbone_join si_backbone_start">
+    <g class="si_backbone_join si_backbone_replay">
+      <g id="si_backbone_half">
+        <path fill="#9168FA" fill-rule="evenodd" d="
+          M1.5 12.02 Q1.5 9.74 3.78 9.74 H4.66 Q5.1 9.74 5.43 9.87
+          V7.5 Q5.43 5.2 7.73 5.2 H8.94 Q11.24 5.2 11.24 7.5
+          V21.96 Q11.24 22.68 10.55 22.42 L2.14 19.15 Q1.5 18.9 1.5 18.21 Z
+          M2.8 17.72 L5.61 18.81 V12.03 Q5.61 11.04 4.62 11.04 H3.79 Q2.8 11.04 2.8 12.03 Z
+          M6.75 19.25 L9.93 20.49 V7.51 Q9.93 6.5 8.92 6.5 H7.76 Q6.75 6.5 6.75 7.51 Z"/>
+        <path fill="#6B40DF" d="
+          M2.58 17.63 V12.03 Q2.58 10.82 3.79 10.82 H4.62 Q5.83 10.82 5.83 12.03
+          V18.89 L5.43 18.74 V12.03 Q5.43 11.22 4.62 11.22 H3.79 Q2.98 11.22 2.98 12.03 V17.79 Z
+          M6.53 19.16 V7.51 Q6.53 6.28 7.76 6.28 H8.92 Q10.15 6.28 10.15 7.51
+          V20.58 L9.75 20.42 V7.51 Q9.75 6.68 8.92 6.68 H7.76 Q6.93 6.68 6.93 7.51 V19.32 Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_backbone_join si_backbone_start">
+      <g class="si_backbone_join si_backbone_replay">
+        <use href="#si_backbone_half"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_backbone_glint si_backbone_start">
+    <g class="si_backbone_glint si_backbone_replay">
+      <path fill="#7144EB" d="
+        M11.78 1.6 Q12 1.25 12.22 1.6 Q12.67 2.36 13.66 2.68
+        Q14.08 2.9 13.66 3.12 Q12.67 3.44 12.22 4.2 Q12 4.55 11.78 4.2
+        Q11.33 3.44 10.34 3.12 Q9.92 2.9 10.34 2.68 Q11.33 2.36 11.78 1.6 Z"/>
+    </g>
+  </g>
+</svg>
