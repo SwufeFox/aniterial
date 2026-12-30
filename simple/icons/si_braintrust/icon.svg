@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_braintrust">
+  <style>
+    .si_braintrust g { transform-origin: 12px 12px }
+    @keyframes si_braintrust_pulse {
+      0%, 100% { transform: none }
+      19% { transform: translate(-1.2px, 1.7px) scale(.84, .76) }
+      41% { transform: translate(.25px, -.22px) scale(1.025, 1.03) }
+      61% { transform: translate(-.15px, .52px) scale(1.038, .917) }
+      80% { transform: translate(.06px, -.09px) scale(.975, 1.024) }
+    }
+    @keyframes si_braintrust_glint {
+      0%, 7% { transform: rotate(0deg) scale(1) }
+      25% { transform: rotate(-41deg) scale(.38) }
+      49% { transform: rotate(19deg) scale(1.038) }
+      69% { transform: rotate(-8deg) scale(.91) }
+      85% { transform: rotate(3deg) scale(1.013) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_braintrust_press, svg.si_braintrust:hover .si_braintrust_repress {
+        animation: si_braintrust_pulse .8s cubic-bezier(.36, 0, .26, 1)
+      }
+      .si_braintrust_shine, svg.si_braintrust:hover .si_braintrust_reshine {
+        animation: si_braintrust_glint .8s cubic-bezier(.36, 0, .25, 1)
+      }
+    }
+  </style>
+  <g class="si_braintrust_press">
+    <g class="si_braintrust_repress">
+      <path fill="#9273FC" d="M1.8 12A10.2 10.2 0 1 1 12 22.2H3.5A1.7 1.7 0 0 1 1.8 20.5Z"/>
+      <g class="si_braintrust_shine">
+        <g class="si_braintrust_reshine">
+          <path d="M12.9 5.35A6.7 6.7 0 0 1 18.38 9.95" fill="none" stroke="#DDCEFF" stroke-width="2.22" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
