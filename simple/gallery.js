@@ -887,5 +887,6 @@ const simpleIcons = {
 "si_doctrine":{"title":"Doctrine","slug":"doctrine","hex":"FC6A31","source":"https://www.doctrine-project.org","group":2,"jelly":"Undo"},
 "si_docusaurus":{"title":"Docusaurus","slug":"docusaurus","hex":"3ECC5F","source":"https://github.com/facebook/docusaurus/blob/67c40069d1062b5aae530b696e6f66bf9618a696/website/static/img/docusaurus.svg","group":4,"jelly":"Inbox"},
 "si_dodopayments":{"title":"Dodo Payments","slug":"dodopayments","hex":"C6FE1E","source":"https://dodopayments.com/brand","guidelines":"https://dodopayments.com/brand","group":4,"jelly":"Check"},
-"si_dogecoin":{"title":"Dogecoin","slug":"dogecoin","hex":"C2A633","source":"https://cryptologos.cc/dogecoin","group":3,"jelly":"Coin"}
+"si_dogecoin":{"title":"Dogecoin","slug":"dogecoin","hex":"C2A633","source":"https://cryptologos.cc/dogecoin","group":3,"jelly":"Coin"},
+"si_doi":{"title":"DOI","slug":"doi","hex":"FAB70C","source":"https://www.doi.org/images/logos/header_logo_cropped.svg","guidelines":"https://www.doi.org/resources/130718-trademark-policy.pdf","group":3,"jelly":"Coin"}
 }

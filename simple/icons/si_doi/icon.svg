@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_doi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_doi_plate { --si_doi_motion: si_doi_register 740ms; --si_doi_pivot: 12px 12px }
+    .si_doi_d { --si_doi_motion: si_doi_press 390ms; --si_doi_pivot: 6.55px 16.1px }
+    .si_doi_o { --si_doi_motion: si_doi_press 390ms 115ms; --si_doi_pivot: 13.84px 16.1px }
+    .si_doi_i { --si_doi_motion: si_doi_press 390ms 230ms; --si_doi_pivot: 19.05px 16.1px }
+    .si_doi_dot { --si_doi_motion: si_doi_set 800ms; --si_doi_pivot: 19.05px 7.45px }
+    .si_doi_play, .si_doi_replay { transform-origin: var(--si_doi_pivot) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_doi_play, svg.si_doi:hover .si_doi_replay {
+        animation: var(--si_doi_motion) cubic-bezier(.36,0,.24,1);
+      }
+      svg.si_doi:hover .si_doi_play { transform: none !important }
+    }
+    @keyframes si_doi_register {
+      0%, 100% { transform: none }
+      17% { transform: translateY(-.38px) rotate(-5deg) scale(.98,1.028) }
+      32% { transform: translateY(.52px) rotate(-2deg) scale(1.05,.923) }
+      46% { transform: translateY(-.27px) rotate(2deg) scale(.98,1.03) }
+      63% { transform: translateY(.28px) rotate(1deg) scale(1.028,.958) }
+      79% { transform: translateY(-.12px) rotate(-.8deg) scale(.992,1.012) }
+    }
+    @keyframes si_doi_press {
+      0%, 100% { transform: none }
+      32% { transform: translateY(-1.15px) scale(.94,1.04) }
+      53% { transform: translateY(.25px) scale(1.015,.84) }
+      74% { transform: translateY(-.16px) scale(.98,1.04) }
+    }
+    @keyframes si_doi_set {
+      0%, 17%, 100% { transform: none }
+      43% { transform: translate(-3.6px,-3.16px) scale(1.08,.97) }
+      52% { transform: translate(-1.21px,-2.05px) scale(.94,1.1) }
+      62% { transform: translateY(.14px) scale(1.15,.82) }
+      73% { transform: translate(-.25px,-.76px) scale(.95,1.06) }
+      84% { transform: translateY(.09px) scale(1.07,.92) }
+      92% { transform: translateY(-.14px) }
+    }
+  </style>
+  <g class="si_doi_play si_doi_plate">
+    <g class="si_doi_replay" fill="#271567" fill-rule="evenodd">
+      <path fill="#ff861b" d="M1.5 12C1.5 8 22.5 8 22.5 12a10.5 10.5 0 0 1-21 0Z"/>
+      <path fill="#ffca32" d="M1.5 12a10.5 10.5 0 0 1 21 0c0 5.03-4.7 9.1-10.5 9.1S1.5 17.03 1.5 12Z"/>
+      <g class="si_doi_play si_doi_d">
+        <g class="si_doi_replay">
+          <path d="M7.78 7.27a.86.86 0 0 1 1.72 0V13c0 1.85-1.27 3.1-2.98 3.1S3.54 14.8 3.54 13s1.21-3.08 2.83-3.08c.59 0 1.07.21 1.41.57ZM6.53 11.51c-.8 0-1.3.61-1.3 1.49s.5 1.51 1.3 1.51c.79 0 1.3-.63 1.3-1.51s-.51-1.49-1.3-1.49Z"/>
+        </g>
+      </g>
+      <g class="si_doi_play si_doi_o">
+        <g class="si_doi_replay">
+          <path d="M13.84 9.92c1.74 0 2.95 1.31 2.95 3.08s-1.21 3.1-2.95 3.1-2.95-1.33-2.95-3.1 1.21-3.08 2.95-3.08Zm0 1.59c-.78 0-1.29.61-1.29 1.49s.51 1.51 1.29 1.51 1.29-.63 1.29-1.51-.51-1.49-1.29-1.49Z"/>
+        </g>
+      </g>
+      <g class="si_doi_play si_doi_i">
+        <g class="si_doi_replay">
+          <path d="M18.19 10.94a.86.86 0 0 1 1.72 0v4.23a.86.86 0 0 1-1.72 0Z"/>
+        </g>
+      </g>
+      <g class="si_doi_play si_doi_dot">
+        <g class="si_doi_replay">
+          <circle cx="19.05" cy="7.45" r="1.06"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
