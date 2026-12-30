@@ -178,5 +178,6 @@ const simpleIcons = {
 "si_airindia":{"title":"Air India","slug":"airindia","hex":"DA0E29","source":"https://www.airindia.com","group":1,"jelly":"Flame"},
 "si_airserbia":{"title":"Air Serbia","slug":"airserbia","hex":"0E203F","source":"https://www.airserbia.com","group":5,"jelly":"Send"},
 "si_airtransat":{"title":"Air Transat","slug":"airtransat","hex":"172B54","source":"https://www.airtransat.com","group":5,"jelly":"Star"},
-"si_airasia":{"title":"AirAsia","slug":"airasia","hex":"FF0000","source":"https://www.airasia.com/shop","group":1,"jelly":"Stop"}
+"si_airasia":{"title":"AirAsia","slug":"airasia","hex":"FF0000","source":"https://www.airasia.com/shop","group":1,"jelly":"Stop"},
+"si_airbnb":{"title":"Airbnb","slug":"airbnb","hex":"FF5A5F","source":"https://www.airbnb.com","group":1,"jelly":"Like"}
 }

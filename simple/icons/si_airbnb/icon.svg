@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_airbnb">
+  <style>
+    @keyframes si_airbnb_flow {
+      0% { stroke-dasharray: 104 104; stroke-dashoffset: 99; }
+      71%, 100% { stroke-dasharray: 104 104; stroke-dashoffset: 0; }
+    }
+    @keyframes si_airbnb_spring {
+      0% { transform: scale(.84,.73); }
+      25% { transform: scale(1.04,.95); }
+      40% { transform: scale(.97,1.04); }
+      53% { transform: scale(1.07,.9); }
+      72% { transform: scale(.97,1.04); }
+      86% { transform: scale(1.018,.982); }
+      100% { transform: scale(1); }
+    }
+    @keyframes si_airbnb_fold {
+      0%, 25% { opacity: 0; stroke-width: .1; }
+      48% { opacity: 1; stroke-width: 2.12; }
+      57% { stroke-width: 1.74; }
+      74%, 100% { opacity: 1; stroke-width: 2.1; }
+    }
+    @keyframes si_airbnb_wrap {
+      0%, 48% { opacity: 0; stroke-width: .1; }
+      68% { opacity: 1; stroke-width: 2.16; }
+      80% { stroke-width: 1.72; }
+      97%, 100% { opacity: 1; stroke-width: 2.1; }
+    }
+    .si_airbnb_ribbon, .si_airbnb_again { transform-origin: 12px 15.5px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_airbnb_ribbon, svg.si_airbnb:hover .si_airbnb_again {
+        animation: si_airbnb_flow .8s cubic-bezier(.38,.08,.59,1), si_airbnb_spring .8s ease-in-out;
+      }
+      .si_airbnb_left, svg.si_airbnb:hover .si_airbnb_left_again { animation: si_airbnb_fold .8s ease-in-out; }
+      .si_airbnb_right, svg.si_airbnb:hover .si_airbnb_right_again { animation: si_airbnb_wrap .8s ease-in-out; }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_airbnb_left_bend">
+      <path d="M1.9 16.6C2.72 20.42 6.76 21.2 9.51 19.23Q9.25 20.75 11.24 20.9V23H1.9Z"/>
+    </clipPath>
+    <clipPath id="si_airbnb_underpass">
+      <path d="M11.65 20.3Q12.7 19.33 13.52 18.15C16.2 21.54 21.32 20.53 22.1 16.6V23H11.65Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_airbnb_ribbon" fill="none" stroke="#ff555d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_airbnb_again">
+      <path id="si_airbnb_loop" pathLength="100" d="M12 2.62
+        C10.42 2.62 9.57 3.56 8.82 4.96
+        C7.42 7.55 5.14 12.07 3.83 14.94
+        C3.44 15.78 3.2 16.45 3.2 17.4
+        C3.2 19.63 4.9 21.36 7.13 21.36
+        C8.77 21.36 10.49 20.12 12 18.36
+        C13.43 16.69 14.66 14.51 14.66 12.7
+        C14.66 11.02 13.53 9.97 12 9.97
+        C10.47 9.97 9.34 11.02 9.34 12.7
+        C9.34 14.51 10.57 16.69 12 18.36
+        C13.51 20.12 15.23 21.36 16.87 21.36
+        C19.1 21.36 20.8 19.63 20.8 17.4
+        C20.8 16.45 20.56 15.78 20.17 14.94
+        C18.86 12.07 16.58 7.55 15.18 4.96
+        C14.43 3.56 13.58 2.62 12 2.62Z"/>
+      <g stroke="#dc3864">
+        <g class="si_airbnb_left" clip-path="url(#si_airbnb_left_bend)">
+          <use class="si_airbnb_left_again" href="#si_airbnb_loop"/>
+        </g>
+        <g class="si_airbnb_right" clip-path="url(#si_airbnb_underpass)">
+          <use class="si_airbnb_right_again" href="#si_airbnb_loop"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
