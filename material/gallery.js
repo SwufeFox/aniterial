@@ -2111,5 +2111,6 @@ const gallery = {
   "mi_switch_left": [1, "switch_left"],
   "mi_switch_right": [1, "switch_right"],
   "mi_category": [1, "category"],
-  "mi_interests": [1, "interests"]
+  "mi_interests": [1, "interests"],
+  "mi_all_out": [1, "all_out"]
 }

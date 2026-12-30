@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_all_out" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_all_out_pulse {
+      0%,92%,100% { transform:scale(1) }
+      16% { transform:scale(.79,.65) }
+      23% { transform:scale(.77,.83) }
+      38% { transform:scale(1.15,1.19) }
+      52% { transform:scale(1.05,.94) }
+      64% { transform:scale(.93,.98) }
+      78% { transform:scale(1.03,1.04) }
+    }
+    @keyframes mi_all_out_expand {
+      0%,7%,96%,100% { transform:scale(1) }
+      23% { transform:scale(.86) }
+      38% { transform:scale(1.09,1.12) }
+      46% { transform:scale(1.12,1.09) }
+      66% { transform:scale(.966,.98) }
+      81% { transform:scale(1.023) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_all_out_ring, .mi_all_out_ring > g { --mi_all_out_motion:mi_all_out_pulse }
+      .mi_all_out_corners, .mi_all_out_corners > g { --mi_all_out_motion:mi_all_out_expand }
+      svg.mi_all_out > g, svg.mi_all_out:hover > g > g {
+        transform-origin:12px 12px;
+        animation:var(--mi_all_out_motion) .8s cubic-bezier(.4,0,.32,1);
+      }
+      svg.mi_all_out:hover > g { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_all_out_ring">
+    <g>
+      <circle cx="12" cy="12" r="7" fill="none" stroke="#FF4769" stroke-width="2.8"/>
+    </g>
+  </g>
+  <g class="mi_all_out_corners" fill="#D6074D">
+    <g>
+      <path d="M2.75 1.9H6.15C6.56 1.9 6.76 2.4 6.47 2.69L2.69 6.47C2.4 6.76 1.9 6.56 1.9 6.15V2.75Q1.9 1.9 2.75 1.9Z"/>
+      <path d="M21.25 1.9H17.85C17.44 1.9 17.24 2.4 17.53 2.69L21.31 6.47C21.6 6.76 22.1 6.56 22.1 6.15V2.75Q22.1 1.9 21.25 1.9Z"/>
+      <path d="M21.25 22.1H17.85C17.44 22.1 17.24 21.6 17.53 21.31L21.31 17.53C21.6 17.24 22.1 17.44 22.1 17.85V21.25Q22.1 22.1 21.25 22.1Z"/>
+      <path d="M2.75 22.1H6.15C6.56 22.1 6.76 21.6 6.47 21.31L2.69 17.53C2.4 17.24 1.9 17.44 1.9 17.85V21.25Q1.9 22.1 2.75 22.1Z"/>
+    </g>
+  </g>
+</svg>
