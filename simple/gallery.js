@@ -493,5 +493,6 @@ const simpleIcons = {
 "si_bose":{"title":"Bose","slug":"bose","hex":"000000","source":"https://www.bose.com","guidelines":"https://www.bose.com/legal/terms-of-use","group":8,"jelly":"Views"},
 "si_botblecms":{"title":"Botble CMS","slug":"botblecms","hex":"205081","source":"https://botble.com","group":5,"jelly":"Connect"},
 "si_boulanger":{"title":"boulanger","slug":"boulanger","hex":"FD5300","source":"https://www.boulanger.com","group":2,"jelly":"Timer"},
-"si_bower":{"title":"Bower","slug":"bower","hex":"EF5734","source":"https://bower.io/docs/about/#brand","group":1,"jelly":"Tools"}
+"si_bower":{"title":"Bower","slug":"bower","hex":"EF5734","source":"https://bower.io/docs/about/#brand","group":1,"jelly":"Tools"},
+"si_box":{"title":"Box","slug":"box","hex":"0061D5","source":"https://www.box.com/en-gb/about-us/press","guidelines":"https://www.box.com/en-gb/about-us/press","group":5,"jelly":"Link"}
 }

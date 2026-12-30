@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_box" width="128" height="128" viewBox="0 0 24 24" fill="#0965ee">
+  <style>
+    .si_box_b,.si_box_o{transform-origin:8.55px 13.6px}
+    .si_box_up,.si_box_down{transform-origin:19.5px 13.6px}
+    .si_box_b{--si_box_motion:si_box_lift}
+    .si_box_o{--si_box_motion:si_box_bounce}
+    .si_box_up{--si_box_motion:si_box_open}
+    .si_box_down{--si_box_motion:si_box_cross}
+    .si_box_part>g{transform-origin:inherit}
+    @media (prefers-reduced-motion:no-preference){
+      svg.si_box .si_box_part,svg.si_box:hover .si_box_part>g{animation:var(--si_box_motion) .8s ease-in-out}
+    }
+    @keyframes si_box_lift{
+      0%{transform:translateY(.7px) scale(.8,.69)}
+      22%{transform:translateY(-1px) scale(1.05,1.14)}
+      40%{transform:translateY(.38px) scale(1.04,.9)}
+      56%{transform:translateY(-.19px) scale(.99,1.04)}
+      70%{transform:translateY(.06px) scale(1,.986)}
+      84%,100%{transform:none}
+    }
+    @keyframes si_box_bounce{
+      0%,9%{transform:translateY(.7px) scale(.79,.75)}
+      19%{transform:translateY(.8px) scale(.92,.67)}
+      34%{transform:translateY(-.86px) scale(.95,1.16)}
+      51%{transform:translateY(.34px) scale(1.01,.9)}
+      67%{transform:translateY(-.15px) scale(.99,1.045)}
+      80%{transform:translateY(.05px) scale(1,.986)}
+      92%,100%{transform:none}
+    }
+    @keyframes si_box_open{
+      0%,20%{transform:rotate(-17deg) scale(.64)}
+      30%{transform:rotate(-21deg) scale(.58)}
+      49%{transform:translateX(.16px) rotate(2deg) scale(1.03)}
+      66%{transform:rotate(-6deg) scale(.95)}
+      81%{transform:rotate(1deg) scale(1.01)}
+      94%,100%{transform:none}
+    }
+    @keyframes si_box_cross{
+      0%,28%{transform:rotate(13deg) scale(.63)}
+      39%{transform:rotate(18deg) scale(.56)}
+      58%{transform:translateX(.17px) rotate(-2deg) scale(1.035)}
+      74%{transform:rotate(6deg) scale(.94)}
+      88%{transform:rotate(-1.3deg) scale(1.012)}
+      100%{transform:none}
+    }
+  </style>
+  <g class="si_box_part si_box_b">
+    <g>
+      <path fill-rule="evenodd" d="M1.45 7.5a.9 .9 0 0 1 1.8 0v2.87A3.8 3.8 0 1 1 1.45 13.6ZM3.25 13.6a2 2 0 1 0 4 0 2 2 0 1 0-4 0Z"/>
+    </g>
+  </g>
+  <g class="si_box_part si_box_o">
+    <g>
+      <path fill-rule="evenodd" d="M8.05 13.6a3.8 3.8 0 1 1 7.6 0 3.8 3.8 0 1 1-7.6 0ZM9.85 13.6a2 2 0 1 0 4 0 2 2 0 1 0-4 0Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="1.9">
+    <g class="si_box_part si_box_up">
+      <g><path stroke="#0965ee" d="M17.4 16.45l4.2-5.7"/></g>
+    </g>
+    <g class="si_box_part si_box_down">
+      <g><path stroke="#3badff" d="M17.4 10.75l4.2 5.7"/></g>
+    </g>
+  </g>
+</svg>
