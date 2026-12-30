@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_apachecloudstack" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_apachecloudstack_cloud {
+      --si_apachecloudstack_move: si_apachecloudstack_puff;
+      transform-origin: 12px 11.65px;
+    }
+    .si_apachecloudstack_top {
+      --si_apachecloudstack_move: si_apachecloudstack_insert;
+      --si_apachecloudstack_x: -2.1px;
+      transform-origin: 12px 15.1px;
+    }
+    .si_apachecloudstack_bottom {
+      --si_apachecloudstack_move: si_apachecloudstack_insert;
+      --si_apachecloudstack_x: 2.1px;
+      --si_apachecloudstack_lag: 120ms;
+      transform-origin: 12px 20.5px;
+    }
+    .si_apachecloudstack_light {
+      --si_apachecloudstack_move: si_apachecloudstack_flash;
+      transform-origin: 6.5px var(--si_apachecloudstack_y);
+    }
+    .si_apachecloudstack_meter {
+      --si_apachecloudstack_move: si_apachecloudstack_transfer;
+      stroke: #a3f8ff;
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-dasharray: 7 8;
+      stroke-dashoffset: 3.6;
+    }
+    .si_apachecloudstack_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_apachecloudstack:hover .si_apachecloudstack_play { transform: none !important; opacity: 1 !important }
+      .si_apachecloudstack_play, svg.si_apachecloudstack:hover .si_apachecloudstack_play > g {
+        animation: var(--si_apachecloudstack_move) calc(800ms - var(--si_apachecloudstack_lag, 0ms)) cubic-bezier(.38,0,.24,1) var(--si_apachecloudstack_lag, 0ms);
+      }
+    }
+    @keyframes si_apachecloudstack_puff {
+      0%, 86%, 100% { transform: none }
+      14% { transform: scale(1.065,.77) }
+      35% { transform: translateY(-.2px) scale(.92,1.065) }
+      53% { transform: scale(1.035,.91) }
+      69% { transform: scale(.985,1.027) }
+    }
+    @keyframes si_apachecloudstack_insert {
+      0%, 9%, 78%, 100% { transform: none }
+      29% { transform: translateX(var(--si_apachecloudstack_x)) scale(.94,.94) }
+      49% { transform: translateX(calc(var(--si_apachecloudstack_x) * -.32)) scale(1.045,.9) }
+      63% { transform: translateX(calc(var(--si_apachecloudstack_x) * .1)) scale(.985,1.02) }
+    }
+    @keyframes si_apachecloudstack_flash {
+      0%, 24%, 88%, 100% { opacity: 1; transform: none; fill: #a3f8ff }
+      36% { opacity: .25; transform: scale(.68) }
+      49% { opacity: 1; transform: scale(1.36); fill: #fff }
+      62% { transform: scale(.86) }
+      73% { transform: scale(1.12); fill: #fff }
+    }
+    @keyframes si_apachecloudstack_transfer {
+      0%, 23%, 98%, 100% { stroke-dashoffset: 3.6 }
+      41% { stroke-dashoffset: 6.4 }
+      65% { stroke-dashoffset: 0 }
+      83% { stroke-dashoffset: 4.15 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_apachecloudstack_play si_apachecloudstack_cloud">
+    <g>
+      <path fill="#3cb6fa" d="M5.55 11.65C3.24 11.65 1.7 10.28 1.7 8.25C1.7 6.32 3.29 4.78 5.44 4.78H5.94C6.27 4.78 6.45 4.65 6.63 4.37C7.72 2.56 9.57 1.5 12 1.5C14.43 1.5 16.28 2.56 17.37 4.37C17.55 4.65 17.73 4.78 18.06 4.78H18.56C20.71 4.78 22.3 6.32 22.3 8.25C22.3 10.28 20.76 11.65 18.45 11.65Z"/>
+    </g>
+  </g>
+  <g fill="#a3f8ff">
+    <g class="si_apachecloudstack_play si_apachecloudstack_top" style="--si_apachecloudstack_y:15.1px">
+      <g>
+        <rect x="3.8" y="13.2" width="16.4" height="3.8" rx="1.4" fill="#0873df"/>
+        <g class="si_apachecloudstack_play si_apachecloudstack_light">
+          <g><circle cx="6.5" cy="15.1" r=".95"/></g>
+        </g>
+        <g class="si_apachecloudstack_play si_apachecloudstack_meter">
+          <g><path d="M17.5 15.1h-7"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_apachecloudstack_play si_apachecloudstack_bottom" style="--si_apachecloudstack_y:20.5px">
+      <g>
+        <rect x="3.8" y="18.6" width="16.4" height="3.8" rx="1.4" fill="#0873df"/>
+        <g class="si_apachecloudstack_play si_apachecloudstack_light">
+          <g><circle cx="6.5" cy="20.5" r=".95"/></g>
+        </g>
+        <g class="si_apachecloudstack_play si_apachecloudstack_meter">
+          <g><path d="M17.5 20.5h-7"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
