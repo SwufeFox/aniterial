@@ -67,5 +67,6 @@ const simpleIcons = {
 "si_xiaohongshu":{"title":"Xiaohongshu","slug":"xiaohongshu","hex":"FF2442","source":"https://pro.xiaohongshu.com","aliases":{"loc":{"zh-CN":"小红书"}},"group":1,"jelly":"Stop"},
 "si_sinaweibo":{"title":"Sina Weibo","slug":"sinaweibo","hex":"E6162D","source":"https://en.wikipedia.org/wiki/Sina_Weibo","group":1,"jelly":"Voice"},
 "si_bytedance":{"title":"ByteDance","slug":"bytedance","hex":"3C8CFF","source":"https://www.bytedance.com","group":5,"jelly":"Reply"},
-"si_meituan":{"title":"Meituan","slug":"meituan","hex":"FFD100","source":"https://www.meituan.com/media","aliases":{"loc":{"zh-CN":"美团"}},"group":3,"jelly":"Coin"}
+"si_meituan":{"title":"Meituan","slug":"meituan","hex":"FFD100","source":"https://www.meituan.com/media","aliases":{"loc":{"zh-CN":"美团"}},"group":3,"jelly":"Coin"},
+"si_xiaomi":{"title":"Xiaomi","slug":"xiaomi","hex":"FF6900","source":"https://www.mi.com/global","group":2,"jelly":"Flame"}
 }
