@@ -557,5 +557,6 @@ const simpleIcons = {
 "si_capacitor":{"title":"Capacitor","slug":"capacitor","hex":"119EFF","source":"https://github.com/ionic-team/ionicons-site/blob/b0c97018d737b763301154231b34e1b882c0c84d/docs/ionicons/svg/logo-capacitor.svg","group":5,"jelly":"Connect"},
 "si_caprover":{"title":"CapRover","slug":"caprover","hex":"ED5B26","source":"https://github.com/caprover/caprover-website/blob/3ddf18f00923a89639193c578a8f25418b30c0b6/graphics/logo.svg","group":2,"jelly":"Timer"},
 "si_carthrottle":{"title":"Car Throttle","slug":"carthrottle","hex":"FF9C42","source":"https://www.carthrottle.com","group":2,"jelly":"Tools"},
-"si_cardano":{"title":"Cardano","slug":"cardano","hex":"0133AD","source":"https://cardano.org/brand-assets/","group":5,"jelly":"Connect"}
+"si_cardano":{"title":"Cardano","slug":"cardano","hex":"0133AD","source":"https://cardano.org/brand-assets/","group":5,"jelly":"Connect"},
+"si_cardmarket":{"title":"Cardmarket","slug":"cardmarket","hex":"012169","source":"https://github.com/simple-icons/simple-icons/issues/13380#issuecomment-2993697122","group":5,"jelly":"Sources"}
 }
