@@ -333,5 +333,6 @@ const simpleIcons = {
 "si_asciidoctor":{"title":"Asciidoctor","slug":"asciidoctor","hex":"E40046","source":"https://github.com/asciidoctor/brand/blob/b9cf5e276616f4770c4f1227e646e7daee0cbf24/logo/logo-fill-bw.svg","group":7,"jelly":"Checkpoint"},
 "si_asciinema":{"title":"asciinema","slug":"asciinema","hex":"D40000","source":"https://github.com/asciinema/asciinema-logo/blob/1c743621830c0d8c92fd0076b4f15f75b4cf79f4/logo-red.svg","group":1,"jelly":"Stop"},
 "si_asda":{"title":"ASDA","slug":"asda","hex":"68A51C","source":"https://www.asda.com","group":4,"jelly":"Sprout"},
-"si_aseprite":{"title":"Aseprite","slug":"aseprite","hex":"7D929E","source":"https://www.aseprite.org","group":5,"jelly":"Camera"}
+"si_aseprite":{"title":"Aseprite","slug":"aseprite","hex":"7D929E","source":"https://www.aseprite.org","group":5,"jelly":"Camera"},
+"si_aspire":{"title":"Aspire","slug":"aspire","hex":"7455DD","source":"https://github.com/microsoft/aspire-brand/blob/f9eb464dec47870de23d55dd7b3c00d39122813d/logo/developer-tools/aspire-plain.svg","guidelines":"https://github.com/microsoft/aspire-brand/tree/main/logo/developer-tools#developer-icon-usage-permission","license":{"type":"CC0-1.0"},"group":5,"jelly":"Code"}
 }
