@@ -2177,5 +2177,6 @@ const gallery = {
   "mi_add_business": [7, "add_business"],
   "mi_corporate_fare": [7, "corporate_fare"],
   "mi_domain": [7, "domain"],
-  "mi_domain_add": [7, "domain_add"]
+  "mi_domain_add": [7, "domain_add"],
+  "mi_domain_disabled": [7, "domain_disabled"]
 }
