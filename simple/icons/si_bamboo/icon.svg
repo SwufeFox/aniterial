@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bamboo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bamboo_turn {
+      0%,100% { transform: rotate(0) scale(1) }
+      21% { transform: rotate(-20deg) scale(.89) }
+      46% { transform: rotate(7deg) scale(1.02) }
+      67% { transform: rotate(-3deg) scale(.975) }
+      85% { transform: rotate(1deg) scale(1.006) }
+    }
+    @keyframes si_bamboo_build {
+      0%,100% { fill: #339dff }
+      39% { fill: #146bf4 }
+    }
+    @keyframes si_bamboo_launch {
+      0%,100% { transform: translateX(0) scale(1) }
+      20% { transform: translateX(-.65px) scale(.8,1.055) }
+      43% { transform: translateX(1.06px) scale(1.045,.86) }
+      63% { transform: translateX(-.18px) scale(.945,1.05) }
+      80% { transform: translateX(.22px) scale(1.025,.97) }
+      92% { transform: translateX(-.04px) scale(.99,1.008) }
+    }
+    .si_bamboo_ring {
+      transform-origin: 12px 13.1px;
+      --si_bamboo_motion: si_bamboo_turn 750ms ease-in-out;
+    }
+    .si_bamboo_arc {
+      --si_bamboo_motion: si_bamboo_build 405ms ease-in-out var(--si_bamboo_delay);
+    }
+    .si_bamboo_arrow {
+      transform-origin: 12.72px 7.2px;
+      --si_bamboo_motion: si_bamboo_launch 800ms ease-in-out;
+    }
+    .si_bamboo_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bamboo_start, svg.si_bamboo:hover .si_bamboo_replay { animation: var(--si_bamboo_motion) }
+    }
+  </style>
+  <g class="si_bamboo_ring si_bamboo_start" fill="#339dff">
+    <g class="si_bamboo_replay">
+      <g class="si_bamboo_arc si_bamboo_start" style="--si_bamboo_delay:0ms">
+        <g class="si_bamboo_replay">
+          <path d="M16.67 13.22H20.5C21.13 13.22 21.55 13.67 21.46 14.31A9.54 9.54 0 0 1 14.13 22.4C13.57 22.53 13.15 22.17 13.11 21.6L12.86 17.57Q12.82 16.81 13.49 16.59A3.8 3.8 0 0 0 15.72 13.9Q15.87 13.22 16.67 13.22Z"/>
+        </g>
+      </g>
+      <g class="si_bamboo_arc si_bamboo_start" style="--si_bamboo_delay:102ms">
+        <g class="si_bamboo_replay">
+          <path d="M11.22 17.6V21.53C11.22 22.15 10.82 22.6 10.2 22.48A9.55 9.55 0 0 1 2.74 15.41C2.59 14.8 2.93 14.38 3.54 14.34L7.52 14.04Q8.22 13.99 8.53 14.65A3.8 3.8 0 0 0 10.61 16.64Q11.22 16.88 11.22 17.6Z"/>
+        </g>
+      </g>
+      <g class="si_bamboo_arc si_bamboo_start" style="--si_bamboo_delay:204ms">
+        <g class="si_bamboo_replay">
+          <path d="M3.51 12.38C2.88 12.38 2.45 11.95 2.57 11.34A9.58 9.58 0 0 1 9.76 3.79C10.35 3.65 10.77 4.01 10.81 4.62L11.08 8.59Q11.13 9.31 10.44 9.63A3.8 3.8 0 0 0 8.46 11.71Q8.22 12.38 7.52 12.38Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bamboo_arrow si_bamboo_start" fill="#105ced">
+    <g class="si_bamboo_replay">
+      <path d="M12.72 2.44C12.72 1.54 13.65 1.12 14.34 1.68L20.01 6.39C20.55 6.84 20.55 7.56 20.01 8.01L14.34 12.72C13.65 13.28 12.72 12.86 12.72 11.96Z"/>
+    </g>
+  </g>
+</svg>
