@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_boat" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="boAt" fill="#ff3856">
+  <style>
+    .si_boat_hull { transform-origin: 12px 19.6px; --si_boat_action: si_boat_rock }
+    .si_boat_sail { transform-origin: 12px 16px; --si_boat_action: si_boat_billow }
+    .si_boat_fold { transform-origin: 6px 16px; --si_boat_action: si_boat_ripple }
+    .si_boat_play, svg.si_boat:hover .si_boat_replay {
+      animation: var(--si_boat_action) 800ms cubic-bezier(.36,0,.3,1);
+    }
+    @keyframes si_boat_rock {
+      0%, 95%, 100% { transform: none }
+      18% { transform: translate(-.23px,.12px) rotate(-2deg) }
+      42% { transform: translate(.5px,-.32px) rotate(6deg) }
+      66% { transform: translate(-.14px,.11px) rotate(-2.7deg) }
+      83% { transform: translate(.06px,-.05px) rotate(.9deg) }
+    }
+    @keyframes si_boat_billow {
+      0%, 93%, 100% { transform: none }
+      11% { transform: skewX(3.5deg) scale(.94,1.015) }
+      30% { transform: skewX(-8deg) scale(1.14,.925) }
+      54% { transform: skewX(3deg) scale(.95,1.026) }
+      74% { transform: skewX(-1.6deg) scale(1.035,.985) }
+    }
+    @keyframes si_boat_ripple {
+      0%, 9%, 100% { transform: none }
+      20% { transform: scaleY(.88) }
+      38% { transform: scaleY(1.32) }
+      62% { transform: scaleY(.85) }
+      81% { transform: scaleY(1.06) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_boat_play, svg.si_boat:hover .si_boat_replay { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_boat_canvas">
+      <path d="M11.24 2.02C11.52 1.29 12.55 1.29 12.83 2.02L16.96 11.82C17.19 12.38 16.92 12.97 16.33 13.15L7.21 15.96C6.47 16.19 5.83 15.49 6.11 14.77Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_boat_hull si_boat_play">
+    <g class="si_boat_hull si_boat_replay">
+      <path d="M4.08 17.65H19.92C20.72 17.65 21.14 18.5 20.74 19.16L19.21 21.71C18.91 22.21 18.4 22.5 17.8 22.5H6.2C5.6 22.5 5.09 22.21 4.79 21.71L3.26 19.16C2.86 18.5 3.28 17.65 4.08 17.65Z"/>
+      <g class="si_boat_sail si_boat_play">
+        <g class="si_boat_sail si_boat_replay">
+          <g clip-path="url(#si_boat_canvas)">
+            <rect x="4" y="1" width="15" height="16"/>
+            <g class="si_boat_fold si_boat_play">
+              <g class="si_boat_fold si_boat_replay">
+                <path fill="#e30727" d="M3.9 17.8C7.2 14.25 15.8 12.36 14.93 4.3L21 2V19H3Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
