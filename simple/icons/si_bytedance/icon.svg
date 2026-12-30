@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bytedance" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bytedance_beat, .si_bytedance_replay,
+    .si_bytedance_tide, .si_bytedance_echo { transform-origin: var(--si_bytedance_center) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bytedance_beat, svg.si_bytedance:hover .si_bytedance_replay {
+        animation: si_bytedance_pulse 560ms cubic-bezier(.36,0,.27,1) var(--si_bytedance_delay)
+      }
+      .si_bytedance_tide, svg.si_bytedance:hover .si_bytedance_echo {
+        animation: si_bytedance_ripple 560ms ease-in-out var(--si_bytedance_delay)
+      }
+    }
+    @keyframes si_bytedance_pulse {
+      0%, 100% { transform: translateY(0) scale(1) }
+      15% { transform: translateY(1px) scale(1.075,.74) }
+      37% { transform: translateY(var(--si_bytedance_jump)) scale(.93,var(--si_bytedance_peak)) }
+      56% { transform: translateY(.54px) scale(1.045,.88) }
+      73% { transform: translateY(-.28px) scale(.98,1.048) }
+      88% { transform: translateY(.1px) scale(1.01,.982) }
+    }
+    @keyframes si_bytedance_ripple {
+      0%, 15%, 100% { transform: translateY(0) }
+      35% { transform: translateY(1.05px) }
+      55% { transform: translateY(-1.6px) }
+      76% { transform: translateY(.52px) }
+      90% { transform: translateY(-.14px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bytedance_left">
+      <path d="M1.5 4.65C1.5 4 2 3.61 2.62 3.79L4.56 4.35Q5.25 4.55 5.25 5.28V18.72Q5.25 19.45 4.56 19.65L2.62 20.21C2 20.39 1.5 20 1.5 19.35Z"/>
+    </clipPath>
+    <clipPath id="si_bytedance_low">
+      <path d="M7.25 11.97C7.25 11.32 7.75 10.93 8.37 11.11L10.31 11.67Q11 11.87 11 12.6V19.22Q11 19.95 10.31 20.15L8.37 20.71C7.75 20.89 7.25 20.5 7.25 19.85Z"/>
+    </clipPath>
+    <clipPath id="si_bytedance_high">
+      <path d="M13 10.25Q13 9.52 13.69 9.32L15.63 8.76C16.25 8.58 16.75 8.97 16.75 9.62V17.5C16.75 18.15 16.25 18.54 15.63 18.36L13.69 17.8Q13 17.6 13 16.87Z"/>
+    </clipPath>
+    <clipPath id="si_bytedance_right">
+      <path d="M18.75 3.67C18.75 3.02 19.25 2.63 19.87 2.81L21.81 3.37Q22.5 3.57 22.5 4.3V19.7Q22.5 20.43 21.81 20.63L19.87 21.19C19.25 21.37 18.75 20.98 18.75 20.33Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="si_bytedance_beat" style="--si_bytedance_center:3.375px 12px;--si_bytedance_delay:0ms;--si_bytedance_jump:-.64px;--si_bytedance_peak:1.09">
+    <g class="si_bytedance_replay" clip-path="url(#si_bytedance_left)">
+      <path fill="#38BFFA" d="M1 3H6V21H1Z"/>
+      <g class="si_bytedance_tide">
+        <g class="si_bytedance_echo"><path fill="#3485FC" d="M1 15.45C2.2 13.02 4.67 13.32 6 10.86V25H1Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bytedance_beat" style="--si_bytedance_center:9.125px 15.91px;--si_bytedance_delay:80ms;--si_bytedance_jump:-3.15px;--si_bytedance_peak:1.24">
+    <g class="si_bytedance_replay" clip-path="url(#si_bytedance_low)">
+      <path fill="#3485FC" d="M7 10H12V22H7Z"/>
+      <g class="si_bytedance_tide">
+        <g class="si_bytedance_echo"><path fill="#38BFFA" d="M7 18.22C7.96 16.94 10 16.24 12 15.3V25H7Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bytedance_beat" style="--si_bytedance_center:14.875px 13.56px;--si_bytedance_delay:160ms;--si_bytedance_jump:-2.45px;--si_bytedance_peak:1.27">
+    <g class="si_bytedance_replay" clip-path="url(#si_bytedance_high)">
+      <path fill="#38BFFA" d="M12 8H17V19H12Z"/>
+      <g class="si_bytedance_tide">
+        <g class="si_bytedance_echo"><path fill="#3485FC" d="M12 16.55C13.45 14.06 15.88 14.64 17 12.62V22H12Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bytedance_beat" style="--si_bytedance_center:20.625px 12px;--si_bytedance_delay:240ms;--si_bytedance_jump:-.36px;--si_bytedance_peak:1.065">
+    <g class="si_bytedance_replay" clip-path="url(#si_bytedance_right)">
+      <path fill="#3485FC" d="M18 2H23V22H18Z"/>
+      <g class="si_bytedance_tide">
+        <g class="si_bytedance_echo"><path fill="#38BFFA" d="M18 14.91C19.2 12.82 21.22 12.04 23 11.07V25H18Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
