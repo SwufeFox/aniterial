@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_codersrank">
+  <style>
+    .si_codersrank_left {
+      transform-origin: 7px 12.5px;
+      --si_codersrank_move: si_codersrank_rise;
+    }
+    .si_codersrank_right {
+      transform-origin: 17px 11.5px;
+      --si_codersrank_move: si_codersrank_snap;
+    }
+    .si_codersrank_leg {
+      transform-origin: 15.45px 14.7px;
+      --si_codersrank_move: si_codersrank_kick;
+    }
+    .si_codersrank_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_codersrank_part, svg.si_codersrank:hover .si_codersrank_replay {
+        animation: var(--si_codersrank_move) 800ms cubic-bezier(.38,0,.23,1);
+      }
+      svg.si_codersrank:hover .si_codersrank_part { transform: none !important }
+    }
+    @keyframes si_codersrank_rise {
+      0% { transform: none }
+      14% { transform: translate(-.35px,1.6px) rotate(5deg) scale(1.03,.76) }
+      36% { transform: translate(-.32px,-2.25px) rotate(-6deg) scale(.93,1.11) }
+      56% { transform: translate(-.14px,.55px) rotate(2deg) scale(1.025,.91) }
+      72% { transform: translateY(-.24px) rotate(-1deg) scale(.99,1.035) }
+      89%,100% { transform: none }
+    }
+    @keyframes si_codersrank_snap {
+      0%,9% { transform: none }
+      24% { transform: translate(.27px,2.1px) rotate(4deg) scale(1.02,.76) }
+      47% { transform: translate(.61px,-2.38px) rotate(-5deg) scale(.94,1.1) }
+      65% { transform: translate(.1px,.57px) rotate(2deg) scale(1.03,.9) }
+      80% { transform: translateY(-.2px) rotate(-.7deg) scale(.99,1.03) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_codersrank_kick {
+      0%,19% { transform: none }
+      36% { transform: rotate(-14deg) scale(.92,.68) }
+      56% { transform: rotate(13deg) scale(1,1.16) }
+      72% { transform: rotate(-7deg) scale(1,.9) }
+      86% { transform: rotate(3deg) scale(1,1.04) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_codersrank_part si_codersrank_left">
+    <g class="si_codersrank_replay">
+      <path fill="#9376FA" d="M2.47 11.84 12.05 5.55C12.74 5.1 13.37 5.58 13.05 6.35L11.63 9.79Q11.49 10.13 11.17 10.32L6.91 12.94Q6.29 13.32 6.93 13.69L8.63 14.67Q9.22 15.01 8.95 15.65L8.1 17.66Q7.77 18.44 7.03 18.01L2.46 15.34C1.8 14.96 1.5 14.41 1.5 13.65V13.51C1.5 12.79 1.79 12.28 2.47 11.84Z"/>
+    </g>
+  </g>
+  <g class="si_codersrank_part si_codersrank_right" fill="#37A6AC">
+    <g class="si_codersrank_replay">
+      <g class="si_codersrank_part si_codersrank_leg">
+        <g class="si_codersrank_replay">
+          <path d="M14.58 14.63 16.57 13.48 19.47 17.77Q20.1 18.7 18.95 18.7H17.28Z"/>
+          <path fill="#7754DF" d="M13.44 15.22 14.99 14.23 18 18.7H16.28Q15.82 18.7 15.54 18.3Z"/>
+        </g>
+      </g>
+      <path d="M21.53 12.16 11.95 18.45C11.26 18.9 10.63 18.42 10.95 17.65L12.37 14.21Q12.51 13.87 12.83 13.68L17.09 11.06Q17.71 10.68 17.07 10.31L15.37 9.33Q14.78 8.99 15.05 8.35L15.9 6.34Q16.23 5.56 16.97 5.99L21.54 8.66C22.2 9.04 22.5 9.59 22.5 10.35V10.49C22.5 11.21 22.21 11.72 21.53 12.16Z"/>
+    </g>
+  </g>
+</svg>

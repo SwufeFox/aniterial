@@ -682,5 +682,6 @@ const simpleIcons = {
 "si_codenewbie":{"title":"CodeNewbie","slug":"codenewbie","hex":"9013FE","source":"https://community.codenewbie.org","group":6,"jelly":"Reasoning"},
 "si_codeproject":{"title":"CodeProject","slug":"codeproject","hex":"FF9900","source":"https://www.codeproject.com","group":2,"jelly":"Bolt"},
 "si_coder":{"title":"Coder","slug":"coder","hex":"090B0B","source":"https://coder.com/brand#3-logos","guidelines":"https://coder.com/brand","group":8,"jelly":"Terminal"},
-"si_coderabbit":{"title":"CodeRabbit","slug":"coderabbit","hex":"FF570A","source":"https://www.coderabbit.ai/brand","guidelines":"https://www.coderabbit.ai/brand","group":2,"jelly":"Timer"}
+"si_coderabbit":{"title":"CodeRabbit","slug":"coderabbit","hex":"FF570A","source":"https://www.coderabbit.ai/brand","guidelines":"https://www.coderabbit.ai/brand","group":2,"jelly":"Timer"},
+"si_codersrank":{"title":"CodersRank","slug":"codersrank","hex":"67A4AC","source":"https://codersrank.io","group":5,"jelly":"Code"}
 }
