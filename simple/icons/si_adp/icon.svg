@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_adp" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_adp_link {
+      0% { stroke-dasharray:16 84; stroke-dashoffset:8 }
+      66%,100% { stroke-dasharray:103 0; stroke-dashoffset:51.5 }
+    }
+    @keyframes si_adp_write {
+      0% { opacity:0; stroke-dasharray:105 110; stroke-dashoffset:107; transform:translateX(-.35px) scale(.78,.88) }
+      9% { opacity:1 }
+      64% { stroke-dasharray:105 110; stroke-dashoffset:0; transform:scale(1.08,1.04) }
+      83% { stroke-dasharray:105 110; stroke-dashoffset:0; transform:scale(.97,.96) }
+      100% { stroke-dasharray:105 110; stroke-dashoffset:0; transform:scale(1) }
+    }
+    @keyframes si_adp_settle {
+      0% { transform:scale(.94,.86) }
+      21% { transform:scale(.97,1.07) }
+      56% { transform:scale(1.025,.93) }
+      73% { transform:scale(.99,1.045) }
+      89% { transform:scale(1.004,.987) }
+      100% { transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_adp_load,svg.si_adp:hover .si_adp_replay {
+        transform-origin:12px 12px;
+        animation:si_adp_settle .8s ease-in-out
+      }
+      .si_adp_edge,svg.si_adp:hover .si_adp_edge > path {
+        animation:si_adp_link .8s cubic-bezier(.4,0,.45,1)
+      }
+      .si_adp_inset,svg.si_adp:hover .si_adp_inset > path {
+        transform-origin:var(--si_adp_pivot);
+        animation:si_adp_write .34s ease-in-out var(--si_adp_wait) backwards
+      }
+    }
+  </style>
+  <g class="si_adp_load">
+    <g class="si_adp_replay">
+      <g class="si_adp_edge" stroke="#EE263C" stroke-width="1.36">
+        <path pathLength="100" d="M2.12 17 7.1 7.55Q7.39 7 8.03 7H12C13.94 7 15.49 8.29 15.95 10.32V7H18.5C20.51 7 21.88 8.68 21.88 10.75S20.51 14.5 18.5 14.5V17H15.95V14.05C15.27 15.8 13.86 17 12 17H9.1V14.5H6.25L4.87 17Z"/>
+      </g>
+      <g stroke="#FF5666" stroke-width="1.29">
+        <g class="si_adp_inset" style="--si_adp_pivot:9.1px 12px;--si_adp_wait:.13s">
+          <path pathLength="100" d="M7.32 12H9.1V9.5"/>
+        </g>
+        <g class="si_adp_inset" style="--si_adp_pivot:12px 12px;--si_adp_wait:.28s">
+          <path pathLength="100" d="M11.5 9.5H11.96C13.17 9.5 13.97 10.6 13.97 12S13.17 14.5 11.96 14.5H11.5"/>
+        </g>
+        <g class="si_adp_inset" style="--si_adp_pivot:18.5px 10.75px;--si_adp_wait:.46s">
+          <path pathLength="100" d="M18.28 9.5H18.5C19.14 9.5 19.55 10.05 19.55 10.75S19.14 12 18.5 12H18.28"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
