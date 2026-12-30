@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_hexagon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_hexagon_turn, svg.mi_hexagon:hover .mi_hexagon_turn > g {
+        transform-origin:12px 12px;
+        animation:mi_hexagon_turn .8s cubic-bezier(.35,0,.28,1)
+      }
+      .mi_hexagon_cut, svg.mi_hexagon:hover .mi_hexagon_cut > g {
+        transform-origin:12px 10px;
+        animation:mi_hexagon_cut .8s ease-in-out
+      }
+      .mi_hexagon_glint, svg.mi_hexagon:hover .mi_hexagon_glint > g {
+        transform-origin:6.9px 6.75px;
+        animation:mi_hexagon_glint .8s ease-in-out
+      }
+    }
+    @keyframes mi_hexagon_turn {
+      0%,100% { transform:rotate(0) scale(1) }
+      14% { transform:rotate(-9deg) scale(1.05,.86) }
+      42% { transform:rotate(39deg) scale(.87,1.045) }
+      65% { transform:rotate(-7deg) scale(1.045,.94) }
+      82% { transform:rotate(2.5deg) scale(.98,1.02) }
+    }
+    @keyframes mi_hexagon_cut {
+      0%,13%,100% { transform:translateX(0) scaleX(1); fill:#96E6FF }
+      38% { transform:translateX(-1.7px) scaleX(.53); fill:#96E6FF }
+      56% { transform:translateX(1.1px) scaleX(1.28); fill:#D8FAFF }
+      73% { transform:translateX(-.48px) scaleX(.9); fill:#96E6FF }
+      87% { transform:translateX(.15px) scaleX(1.04) }
+    }
+    @keyframes mi_hexagon_glint {
+      0%,17%,100% { transform:translate(0,0) scale(1); opacity:1 }
+      38% { transform:translate(4.2px,.3px) scale(1.42); opacity:1 }
+      57% { transform:translate(10.8px,0) scale(.3); opacity:0 }
+      60% { transform:translate(-1px,1.5px) scale(.25); opacity:0 }
+      78% { transform:translate(.3px,-.38px) scale(1.16); opacity:1 }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_hexagon_edge">
+      <path d="M7.8 2.75h8.4c.72 0 1.37.38 1.73 1L22.11 11c.36.62.36 1.38 0 2l-4.18 7.25c-.36.62-1.01 1-1.73 1H7.8c-.72 0-1.37-.38-1.73-1L1.89 13a2 2 0 0 1 0-2l4.18-7.25c.36-.62 1.01-1 1.73-1Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_hexagon_turn">
+    <g>
+      <g clip-path="url(#mi_hexagon_edge)">
+        <path fill="#339CFF" d="M1 2h22v20H1Z"/>
+        <path fill="#48B5FF" d="M1 2h22v8H1Z"/>
+        <g class="mi_hexagon_cut" fill="#96E6FF">
+          <g>
+            <path d="M12 2.75 16.5 10 12 21.25 7.5 10Z"/>
+          </g>
+        </g>
+        <g class="mi_hexagon_glint">
+          <g>
+            <path d="m6.1 7.95 1.6-2.4" fill="none" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
