@@ -247,5 +247,6 @@ const simpleIcons = {
 "si_antv":{"title":"AntV","slug":"antv","hex":"8B5DFF","source":"https://antv.vision","group":6,"jelly":"Model"},
 "si_anycubic":{"title":"Anycubic","slug":"anycubic","hex":"476695","source":"https://store.anycubic.com/pages/firmware-software","group":5,"jelly":"Gem"},
 "si_anydesk":{"title":"AnyDesk","slug":"anydesk","hex":"EF443B","source":"https://anydesk.com","group":1,"jelly":"Group"},
-"si_anytype":{"title":"Anytype","slug":"anytype","hex":"FF6A7B","source":"https://github.com/anyproto/anytype-ts/blob/544498296ceb4b6ed2970414de493f7f72bd0fcf/src/img/logo/symbol.svg","group":1,"jelly":"Branch"}
+"si_anytype":{"title":"Anytype","slug":"anytype","hex":"FF6A7B","source":"https://github.com/anyproto/anytype-ts/blob/544498296ceb4b6ed2970414de493f7f72bd0fcf/src/img/logo/symbol.svg","group":1,"jelly":"Branch"},
+"si_apache":{"title":"Apache","slug":"apache","hex":"7C297D","source":"https://www.apache.org/foundation/press/kit","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":7,"jelly":"Edit"}
 }
