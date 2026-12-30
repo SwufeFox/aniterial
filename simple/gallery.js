@@ -789,5 +789,6 @@ const simpleIcons = {
 "si_dacia":{"title":"Dacia","slug":"dacia","hex":"646B52","source":"https://commons.wikimedia.org/wiki/File:Dacia-Logo-2021.svg","group":4,"jelly":"Repost"},
 "si_daf":{"title":"DAF","slug":"daf","hex":"00529B","source":"https://www.daf.com/en","group":5,"jelly":"Table"},
 "si_dailydotdev":{"title":"daily.dev","slug":"dailydotdev","hex":"CE3DF3","source":"https://brand.daily.dev/d/4gCtbahXkzKk/guidelines","guidelines":"https://brand.daily.dev","group":6,"jelly":"Code"},
-"si_dailymotion":{"title":"Dailymotion","slug":"dailymotion","hex":"0A0A0A","source":"https://careers.dailymotion.com","group":8,"jelly":"Play"}
+"si_dailymotion":{"title":"Dailymotion","slug":"dailymotion","hex":"0A0A0A","source":"https://careers.dailymotion.com","group":8,"jelly":"Play"},
+"si_daisyui":{"title":"daisyUI","slug":"daisyui","hex":"FFC63A","source":"https://daisyui.com/brand","guidelines":"https://daisyui.com/brand","group":3,"jelly":"Sun"}
 }
