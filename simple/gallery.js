@@ -680,5 +680,6 @@ const simpleIcons = {
 "si_codementor":{"title":"Codementor","slug":"codementor","hex":"003648","source":"https://www.codementor.io","group":5,"jelly":"Monitor"},
 "si_codemirror":{"title":"CodeMirror","slug":"codemirror","hex":"D30707","source":"https://github.com/codemirror/CodeMirror/blob/6e7aa65a8bfb64837ae9d082b674b2f5ee056d2c/doc/logo.svg","group":1,"jelly":"Music"},
 "si_codenewbie":{"title":"CodeNewbie","slug":"codenewbie","hex":"9013FE","source":"https://community.codenewbie.org","group":6,"jelly":"Reasoning"},
-"si_codeproject":{"title":"CodeProject","slug":"codeproject","hex":"FF9900","source":"https://www.codeproject.com","group":2,"jelly":"Bolt"}
+"si_codeproject":{"title":"CodeProject","slug":"codeproject","hex":"FF9900","source":"https://www.codeproject.com","group":2,"jelly":"Bolt"},
+"si_coder":{"title":"Coder","slug":"coder","hex":"090B0B","source":"https://coder.com/brand#3-logos","guidelines":"https://coder.com/brand","group":8,"jelly":"Terminal"}
 }

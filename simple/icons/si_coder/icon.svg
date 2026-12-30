@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_coder" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_coder_letter { transform-origin: 1.5px 12px }
+    .si_coder_cursor { transform-origin: 14.25px 12px }
+    @keyframes si_coder_type {
+      0%, 12% { transform: scale(0,.85); opacity: 0 }
+      17% { opacity: 1 }
+      34% { transform: scale(1,1.1) }
+      42% { transform: scale(1.035,.82) }
+      55% { transform: scale(.945,1.07) }
+      66% { transform: scale(1.012,.965) }
+      82%, 100% { transform: none }
+    }
+    @keyframes si_coder_blink {
+      0% { transform: translateX(-11.25px) }
+      7% { transform: translateX(-11.25px) scale(1.08,.67) }
+      12% { transform: translateX(-11.25px) scale(.95,1.09) }
+      34% { transform: scale(.83,1.14) }
+      42% { transform: translateX(.42px) scale(.94,.91) }
+      55% { transform: translateX(-.42px) scale(1.09,1.03); opacity: 1 }
+      65%, 73% { transform: scale(1,.08); opacity: 0 }
+      83% { transform: scale(.94,1.14); opacity: 1 }
+      92% { transform: scale(1.035,.955) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_coder_auto.si_coder_letter, svg.si_coder:hover .si_coder_replay.si_coder_letter {
+        animation: si_coder_type .8s cubic-bezier(.35,0,.2,1)
+      }
+      .si_coder_auto.si_coder_cursor, svg.si_coder:hover .si_coder_replay.si_coder_cursor {
+        animation: si_coder_blink .8s cubic-bezier(.35,0,.2,1)
+      }
+      svg.si_coder:hover .si_coder_auto { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <g class="si_coder_auto si_coder_letter">
+    <g class="si_coder_replay si_coder_letter">
+      <path fill="#245FF5" d="M12.53 9.54C11.84 7.91 9.87 7 7.31 7C3.86 7 1.5 9.03 1.5 12S3.86 17 7.31 17C9.87 17 11.84 16.09 12.53 14.46C12.86 13.71 12.36 13.08 11.58 13.08H10.81C10.25 13.08 9.99 13.28 9.56 13.74C9.01 14.32 8.31 14.56 7.31 14.56C5.57 14.56 4.49 13.57 4.49 12S5.57 9.44 7.31 9.44C8.31 9.44 9.01 9.68 9.56 10.26C9.99 10.72 10.25 10.92 10.81 10.92H11.58C12.36 10.92 12.86 10.29 12.53 9.54Z"/>
+    </g>
+  </g>
+  <g class="si_coder_auto si_coder_cursor">
+    <g class="si_coder_replay si_coder_cursor">
+      <rect x="14.25" y="7.7" width="8.25" height="8.6" rx="1.25" fill="#319DF9"/>
+    </g>
+  </g>
+</svg>
