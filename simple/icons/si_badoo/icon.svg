@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_badoo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_badoo_body { --beat: si_badoo_pulse; transform-origin: 12px 12px }
+    .si_badoo_left { --beat: si_badoo_first; transform-origin: 7.1px 9.5px }
+    .si_badoo_right { --beat: si_badoo_second; transform-origin: 16.9px 10.72px }
+    .si_badoo_arc { --beat: si_badoo_echo; transform-origin: 12px 11px }
+    .si_badoo_part > g { transform-origin: inherit }
+    .si_badoo_part, svg.si_badoo:hover .si_badoo_part > g {
+      animation: var(--beat) .8s cubic-bezier(.37,0,.2,1)
+    }
+    @keyframes si_badoo_pulse {
+      0%, 100% { transform: none }
+      12% { transform: translateY(.68px) scale(1.06,.86) }
+      27% { transform: translateY(-.5px) scale(.98,1.07) }
+      43% { transform: translateY(-.25px) scale(1.055,.98) }
+      58% { transform: scale(.966,1.06) }
+      74% { transform: translateY(.15px) scale(1.025,.97) }
+      88% { transform: scale(.992,1.01) }
+    }
+    @keyframes si_badoo_first {
+      0%, 100% { transform: none }
+      10% { transform: scaleY(.87) }
+      25% { transform: scaleY(1.27) }
+      42% { transform: scaleY(.92) }
+      59% { transform: scaleY(1.09) }
+      76% { transform: scaleY(.975) }
+    }
+    @keyframes si_badoo_second {
+      0%, 12%, 100% { transform: none }
+      25% { transform: scaleY(.87) }
+      42% { transform: scaleY(1.31) }
+      58% { transform: scaleY(.94) }
+      73% { transform: scaleY(1.07) }
+      87% { transform: scaleY(.985) }
+    }
+    @keyframes si_badoo_echo {
+      0%, 12%, 100% { transform: none }
+      29% { transform: translateY(.2px) rotate(7deg) scale(.91,1.06) }
+      48% { transform: translateY(-.5px) rotate(-7deg) scale(1.12,.95) }
+      65% { transform: translateY(.28px) rotate(3deg) scale(.97,1.07) }
+      83% { transform: translateY(-.1px) rotate(-1deg) scale(1.035,.985) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_badoo_part, svg.si_badoo:hover .si_badoo_part > g { animation: none }
+    }
+  </style>
+  <defs>
+    <mask id="si_badoo_opening" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_badoo_part si_badoo_arc">
+        <g>
+          <path fill="black" d="M6.12 9.76Q6.11 9.5 6.37 9.5H7.94Q8.17 9.5 8.18 9.74C8.3 11.78 9.95 13.38 12 13.38S15.7 11.78 15.82 9.74Q15.83 9.5 16.06 9.5H17.63Q17.89 9.5 17.88 9.76C17.75 12.92 15.17 15.44 12 15.44S6.25 12.92 6.12 9.76Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_badoo_part si_badoo_body">
+    <g>
+      <g mask="url(#si_badoo_opening)" fill="#8B59F5">
+        <path d="M1.6 9.5C1.6 8.32 8.58 8.64 12 8.64C16 8.64 22.48 9.55 22.31 10.72C21.57 15.88 16.2 20 12 20C7.44 20 1.6 15.16 1.6 9.5Z"/>
+        <g class="si_badoo_part si_badoo_left">
+          <g>
+            <path d="M1.6 9.5C1.6 6.46 4.06 4 7.1 4S12.6 6.46 12.6 9.5C12.6 10.25 1.6 10.25 1.6 9.5Z"/>
+          </g>
+        </g>
+        <g class="si_badoo_part si_badoo_right">
+          <g>
+            <path fill="#652BDB" d="M11.55 8.2C12.14 5.79 14.31 4 16.9 4C19.94 4 22.4 6.46 22.4 9.5Q22.4 10.11 22.31 10.72C18.64 12.81 13.8 11.29 11.76 8.92Q11.45 8.6 11.55 8.2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
