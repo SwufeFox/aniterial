@@ -262,5 +262,6 @@ const simpleIcons = {
 "si_apachedruid":{"title":"Apache Druid","slug":"apachedruid","hex":"29F1FB","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Gem"},
 "si_apacheecharts":{"title":"Apache ECharts","slug":"apacheecharts","hex":"AA344D","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Voice"},
 "si_apacheflink":{"title":"Apache Flink","slug":"apacheflink","hex":"E6526F","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Like"},
-"si_apachefreemarker":{"title":"Apache FreeMarker","slug":"apachefreemarker","hex":"326CAC","source":"https://www.apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"}
+"si_apachefreemarker":{"title":"Apache FreeMarker","slug":"apachefreemarker","hex":"326CAC","source":"https://www.apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"},
+"si_apachegroovy":{"title":"Apache Groovy","slug":"apachegroovy","hex":"4298B8","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"}
 }
