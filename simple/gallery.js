@@ -41,5 +41,6 @@ const simpleIcons = {
 "si_safari":{"title":"Safari","slug":"safari","hex":"006CFF","source":"https://apps.apple.com/us/app/safari/id1146562112","group":5,"jelly":"Connect"},
 "si_ubuntu":{"title":"Ubuntu","slug":"ubuntu","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand","group":2,"jelly":"Flame"},
 "si_telegram":{"title":"Telegram","slug":"telegram","hex":"26A5E4","source":"https://telegram.org/tour/screenshots","group":5,"jelly":"Send"},
-"si_whatsapp":{"title":"WhatsApp","slug":"whatsapp","hex":"25D366","source":"https://about.meta.com/brand/resources/whatsapp/whatsapp-brand","guidelines":"https://about.meta.com/brand/resources/whatsapp/whatsapp-brand","group":4,"jelly":"Activity"}
+"si_whatsapp":{"title":"WhatsApp","slug":"whatsapp","hex":"25D366","source":"https://about.meta.com/brand/resources/whatsapp/whatsapp-brand","guidelines":"https://about.meta.com/brand/resources/whatsapp/whatsapp-brand","group":4,"jelly":"Activity"},
+"si_wechat":{"title":"WeChat","slug":"wechat","hex":"07C160","source":"https://wechat.design/tool/brand","guidelines":"https://wechat.design/brand/main-brand","group":4,"jelly":"Sprout"}
 }

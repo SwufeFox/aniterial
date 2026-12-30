@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_wechat" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .si_wechat_call { --si_wechat_move:si_wechat_say; transform-origin:9.25px 9.6px }
+    .si_wechat_reply { --si_wechat_move:si_wechat_answer; transform-origin:16.4px 15.6px }
+    .si_wechat_first { --si_wechat_move:si_wechat_lilt; transform-origin:8.85px 7.4px }
+    .si_wechat_second { --si_wechat_move:si_wechat_echo; transform-origin:16.4px 14.15px }
+    .si_wechat_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_wechat_part, svg.si_wechat:hover .si_wechat_part > g {
+        animation:var(--si_wechat_move) .8s ease-in-out
+      }
+    }
+    @keyframes si_wechat_say {
+      0%,49%,85%,100% { transform:none }
+      10% { transform:translateY(.52px) scale(1.05,.87) }
+      25% { transform:translate(-.32px,-.85px) scale(.95,1.05) }
+      39% { transform:translateY(.26px) scale(1.025,.94) }
+      63% { transform:translate(-.1px,-.42px) scale(.99,1.02) }
+    }
+    @keyframes si_wechat_answer {
+      0%,30%,96%,100% { transform:none }
+      46% { transform:translateY(.8px) scale(1.065,.84) }
+      62% { transform:translate(.28px,-1.35px) scale(.95,1.09) }
+      76% { transform:translateY(.34px) scale(1.04,.92) }
+      87% { transform:translateY(-.18px) scale(.99,1.03) }
+    }
+    @keyframes si_wechat_lilt {
+      0%,8%,54%,100% { transform:none }
+      21% { transform:translateY(-.24px) rotate(10deg) }
+      32% { transform:translateY(-.3px) rotate(-10deg) }
+      43% { transform:translateY(.1px) rotate(3deg) }
+    }
+    @keyframes si_wechat_echo {
+      0%,44%,93%,100% { transform:none }
+      57% { transform:translateY(-.22px) rotate(-11deg) }
+      69% { transform:translateY(-.28px) rotate(12deg) }
+      80% { transform:translateY(.13px) rotate(-4deg) }
+    }
+  </style>
+  <defs>
+    <mask id="si_wechat_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="si_wechat_part si_wechat_reply">
+        <g><ellipse cx="16.4" cy="15.6" rx="7.72" ry="6.74" fill="#000"/></g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#si_wechat_gap)">
+    <g class="si_wechat_part si_wechat_call">
+      <g>
+        <path fill="#05AE76" d="M9.25 3.1C13.55 3.1 17 5.99 17 9.6S13.55 16.1 9.25 16.1C8.39 16.1 7.59 15.99 6.86 15.8Q6.53 15.71 6.24 15.87L4.42 16.89C3.96 17.15 3.48 16.78 3.62 16.27L4.01 14.81Q4.1 14.47 3.82 14.25C2.39 13.08 1.5 11.43 1.5 9.6C1.5 5.99 4.95 3.1 9.25 3.1Z"/>
+        <g class="si_wechat_part si_wechat_first">
+          <g>
+            <circle cx="6.45" cy="7.4" r="1.09"/>
+            <circle cx="11.25" cy="7.4" r="1.09"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_wechat_part si_wechat_reply">
+    <g>
+      <path fill="#24D29A" d="M16.4 10.5C19.78 10.5 22.5 12.77 22.5 15.6C22.5 17.04 21.8 18.34 20.65 19.28Q20.42 19.48 20.5 19.76L20.8 20.88C20.92 21.34 20.5 21.65 20.1 21.43L18.64 20.62Q18.4 20.48 18.12 20.55C17.58 20.66 17.01 20.7 16.4 20.7C13.02 20.7 10.3 18.43 10.3 15.6S13.02 10.5 16.4 10.5Z"/>
+      <g class="si_wechat_part si_wechat_second">
+        <g>
+          <circle cx="14.36" cy="14.15" r=".94"/>
+          <circle cx="18.44" cy="14.15" r=".94"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
