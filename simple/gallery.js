@@ -235,5 +235,6 @@ const simpleIcons = {
 "si_anilist":{"title":"AniList","slug":"anilist","hex":"02A9FF","source":"https://anilist.co","group":5,"jelly":"File"},
 "si_animalplanet":{"title":"Animal Planet","slug":"animalplanet","hex":"0073FF","source":"https://www.animalplanet.com","group":5,"jelly":"Globe"},
 "si_animedotjs":{"title":"Anime.js","slug":"animedotjs","hex":"000000","source":"https://github.com/simple-icons/simple-icons/pull/13197#issuecomment-2900606090","group":8,"jelly":"Code"},
-"si_ankermake":{"title":"AnkerMake","slug":"ankermake","hex":"88F387","source":"https://www.ankermake.com","group":4,"jelly":"Sprout"}
+"si_ankermake":{"title":"AnkerMake","slug":"ankermake","hex":"88F387","source":"https://www.ankermake.com","group":4,"jelly":"Sprout"},
+"si_anki":{"title":"Anki","slug":"anki","hex":"80C2EE","source":"https://commons.wikimedia.org/wiki/File:Anki-icon.svg","guidelines":"https://github.com/ankitects/anki/blob/4ab0db3127af8508317f84174aff9d20faedc41a/LICENSE","license":{"type":"AGPL-3.0-only"},"group":5,"jelly":"Star"}
 }
