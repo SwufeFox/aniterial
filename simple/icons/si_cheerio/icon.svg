@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_cheerio">
+  <style>
+    @keyframes si_cheerio_bounce {
+      0%, 92%, 100% { transform: none }
+      13% { transform: translateY(.85px) scale(1.04,.86) }
+      32% { transform: translateY(-.18px) scale(.93,1.034) }
+      52% { transform: translateY(.35px) scale(1.026,.95) }
+      72% { transform: translateY(-.12px) scale(.985,1.016) }
+    }
+    @keyframes si_cheerio_turn {
+      0%, 100% { transform: none }
+      15% { transform: rotate(12deg) scale(.83,.91) }
+      42% { transform: rotate(-13deg) scale(1.045) }
+      63% { transform: rotate(5deg) scale(.965) }
+      79% { transform: rotate(-3deg) scale(1.055,.99) }
+      91% { transform: rotate(1deg) scale(.99,1.015) }
+    }
+    @keyframes si_cheerio_write {
+      0%, 9% { stroke-dashoffset: 106 }
+      80%, 100% { stroke-dashoffset: 0 }
+    }
+    .si_cheerio_tile, .si_cheerio_tile_replay { transform-origin: 12px 12px }
+    .si_cheerio_letter, .si_cheerio_letter_replay { transform-origin: 12.55px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cheerio_tile, svg.si_cheerio:hover .si_cheerio_tile_replay {
+        animation: si_cheerio_bounce .8s ease-in-out
+      }
+      .si_cheerio_letter, svg.si_cheerio:hover .si_cheerio_letter_replay {
+        animation: si_cheerio_turn .8s ease-in-out
+      }
+      .si_cheerio_line, svg.si_cheerio:hover .si_cheerio_line_replay {
+        animation: si_cheerio_write .8s cubic-bezier(.37,.09,.25,1)
+      }
+    }
+  </style>
+  <g class="si_cheerio_tile">
+    <g class="si_cheerio_tile_replay">
+      <rect x="1.75" y="1.75" width="20.5" height="20.5" rx="4.15" fill="#F45E16"/>
+      <g class="si_cheerio_letter">
+        <g class="si_cheerio_letter_replay">
+          <g class="si_cheerio_line">
+            <g class="si_cheerio_line_replay">
+              <path fill="#FF990C" stroke="#FFF" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round"
+                    pathLength="100" stroke-dasharray="104 130"
+                    d="M16.55 9.05 17.94 8.01
+                       Q18.22 7.8 18 7.53
+                       A7.05 7.05 0 1 0 18 16.47
+                       Q18.22 16.2 17.94 15.99
+                       L15.15 13.9 Q14.92 13.73 14.73 13.97
+                       A2.94 2.94 0 1 1 14.73 10.03
+                       Q14.92 10.27 15.15 10.1 Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

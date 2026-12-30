@@ -594,5 +594,6 @@ const simpleIcons = {
 "si_checkio":{"title":"CheckiO","slug":"checkio","hex":"008DB6","source":"https://py.checkio.org/blog/","group":5,"jelly":"Gem"},
 "si_checkmarx":{"title":"Checkmarx","slug":"checkmarx","hex":"54B848","source":"https://www.checkmarx.com/resources/datasheets/","group":4,"jelly":"Check"},
 "si_checkmk":{"title":"Checkmk","slug":"checkmk","hex":"15D1A0","source":"https://checkmk.com","group":4,"jelly":"Upload"},
-"si_chedraui":{"title":"Chedraui","slug":"chedraui","hex":"E0832F","source":"https://www.chedraui.com.mx","group":2,"jelly":"Tools"}
+"si_chedraui":{"title":"Chedraui","slug":"chedraui","hex":"E0832F","source":"https://www.chedraui.com.mx","group":2,"jelly":"Tools"},
+"si_cheerio":{"title":"Cheerio","slug":"cheerio","hex":"E88C1F","source":"https://github.com/cheeriojs/cheerio/blob/60b538772c34f2dd93e9c62e410b2751d0a69ff3/website/static/img/orange-c.svg","license":{"type":"MIT"},"group":2,"jelly":"Tag"}
 }
