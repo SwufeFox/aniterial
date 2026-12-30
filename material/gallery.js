@@ -2122,5 +2122,6 @@ const gallery = {
   "mi_pattern": [1, "pattern"],
   "mi_pentagon": [1, "pentagon"],
   "mi_rectangle": [1, "rectangle"],
-  "mi_square": [1, "square"]
+  "mi_square": [1, "square"],
+  "mi_all_inclusive": [1, "all_inclusive"]
 }
