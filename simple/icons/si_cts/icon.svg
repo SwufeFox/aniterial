@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cts" width="128" height="128" viewBox="0 0 24 24" fill="#F63C43">
+  <style>
+    .si_cts_c { transform-origin: 5.7px 16.7px; --si_cts_tilt: -5deg }
+    .si_cts_t { transform-origin: 11.85px 15.2px; --si_cts_delay: 100ms }
+    .si_cts_s { transform-origin: 19.15px 16.7px; --si_cts_delay: 200ms; --si_cts_side: .54px }
+    .si_cts_foot { transform-origin: 17px 18.5px }
+    .si_cts_play > g { transform-origin: inherit }
+    @keyframes si_cts_drop {
+      0% { transform: translate(var(--si_cts_side,0px),-2.55px) rotate(var(--si_cts_tilt,0deg)) scale(.95,1.01); animation-timing-function: ease-in }
+      24% { transform: translate(var(--si_cts_side,0px),-1.46px) rotate(0deg) scale(.925,1.055); animation-timing-function: linear }
+      35% { transform: translate(0,0) rotate(0deg) scale(.976,1.036) }
+      43% { transform: scale(1.044,.89) }
+      59% { transform: translateY(-.58px) scale(.972,1.035) }
+      72% { transform: scale(1.015,.96) }
+      86% { transform: translateY(-.12px) scale(.995,1.008) }
+      100% { transform: none }
+    }
+    @keyframes si_cts_tap {
+      0% { transform: none }
+      28% { transform: translateY(.72px) rotate(-7deg) scale(1.04,.8) }
+      57% { transform: translateY(-.2px) rotate(4deg) scale(.96,1.045) }
+      79% { transform: translateY(.12px) rotate(-1deg) scale(1.01,.97) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cts_play, svg.si_cts:hover .si_cts_play > g {
+        animation: si_cts_drop 560ms ease-in-out var(--si_cts_delay,0ms) backwards;
+      }
+      .si_cts_foot, svg.si_cts:hover .si_cts_foot > g {
+        animation: si_cts_tap 390ms ease-in-out 410ms;
+      }
+      svg.si_cts:hover .si_cts_play { transform: none !important }
+    }
+  </style>
+  <g class="si_cts_play si_cts_c">
+    <g>
+      <path d="M5.7 8.4V9.7Q5.7 10.05 5.32 10.11C4.24 10.28 3.68 11.2 3.68 12.34C3.68 13.72 4.57 14.69 5.88 14.69C6.63 14.69 7.18 14.37 7.7 13.84Q8.01 13.51 8.31 13.85L9.04 14.67Q9.33 15 9 15.33C8.16 16.19 7.05 16.72 5.83 16.72C3.64 16.72 1.87 15.39 1.51 13.24C1.46 12.96 1.43 12.66 1.43 12.34C1.43 10.02 3.01 8.27 5.26 8.02Q5.7 7.97 5.7 8.4Z"/>
+      <path fill="#D62149" d="M1.51 13.24C3.17 15.37 6.32 16.28 9 15.33C8.16 16.19 7.05 16.72 5.83 16.72C3.64 16.72 1.87 15.39 1.51 13.24Z"/>
+    </g>
+  </g>
+  <g class="si_cts_play si_cts_t">
+    <g>
+      <path d="M8.94 5.46H14.62C15.25 5.46 15.62 5.86 15.62 6.49C15.62 7.12 15.25 7.52 14.62 7.52H13.33Q13.03 7.52 13.03 7.82V14.47Q13.03 15.22 12.28 15.22H11.42Q10.67 15.22 10.67 14.47V7.82Q10.67 7.52 10.37 7.52H8.94C8.31 7.52 7.94 7.12 7.94 6.49C7.94 5.86 8.31 5.46 8.94 5.46Z"/>
+      <path fill="#D62149" d="M10.67 13.73Q11.85 14.24 13.03 13.73V14.47Q13.03 15.22 12.28 15.22H11.42Q10.67 15.22 10.67 14.47Z"/>
+    </g>
+  </g>
+  <g class="si_cts_play si_cts_s">
+    <g>
+      <path d="M22 8.71C21.36 8.28 20.39 8 19.5 8C17.53 8 16.16 9.08 16.16 10.72C16.16 12.13 17.19 12.72 18.88 13.24C19.91 13.56 20.44 13.79 20.44 14.21Q20.44 14.63 19.99 14.78Q19.71 14.87 19.71 15.2V16.3Q19.71 16.76 20.17 16.66C21.65 16.34 22.49 15.52 22.57 14.26C22.68 12.54 21.55 11.95 19.94 11.46C18.78 11.11 18.26 10.91 18.26 10.47C18.26 10.05 18.76 9.86 19.41 9.86C20.07 9.86 20.62 10.05 21.16 10.34Q21.58 10.56 21.81 10.14L22.17 9.46Q22.43 8.99 22 8.71Z"/>
+      <path fill="#D62149" d="M19.71 15.54C20.85 15.5 21.95 14.97 22.57 14.26C22.49 15.52 21.65 16.34 20.17 16.66Q19.71 16.76 19.71 16.3Z"/>
+      <g class="si_cts_play si_cts_foot">
+        <g>
+          <path d="M15.53 17.96L16.67 15.27Q16.8 14.97 17.14 14.97H17.89Q18.25 14.97 18.25 15.34V18.13Q18.25 18.54 17.84 18.54H15.92Q15.29 18.54 15.53 17.96Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
