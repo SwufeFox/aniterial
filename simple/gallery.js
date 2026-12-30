@@ -601,5 +601,6 @@ const simpleIcons = {
 "si_chessdotcom":{"title":"Chess.com","slug":"chessdotcom","hex":"81B64C","source":"https://www.chess.com/article/view/chess-com-brand-resources","guidelines":"https://www.chess.com/article/view/chess-com-brand-resources","group":4,"jelly":"Sprout"},
 "si_chevrolet":{"title":"Chevrolet","slug":"chevrolet","hex":"CD9834","source":"https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/shopping-tools/download-catalog/02-pdf/2019-chevrolet-corvette-catalog.pdf","group":2,"jelly":"Plus"},
 "si_chianetwork":{"title":"Chia Network","slug":"chianetwork","hex":"5ECE71","source":"https://www.chia.net/branding/","guidelines":"https://www.chia.net/wp-content/uploads/2022/08/Guidelines-for-Using-Chia-Network.pdf","license":{"type":"custom","url":"https://www.chia.net/wp-content/uploads/2022/08/Chia-Trademark-Policy.pdf"},"group":4,"jelly":"Sprout"},
-"si_chinaeasternairlines":{"title":"China Eastern Airlines","slug":"chinaeasternairlines","hex":"1A2477","source":"https://uk.ceair.com/newCMS/uk/en/content/en_Footer/Support/201904/t20190404_5763.html","group":5,"jelly":"Share"}
+"si_chinaeasternairlines":{"title":"China Eastern Airlines","slug":"chinaeasternairlines","hex":"1A2477","source":"https://uk.ceair.com/newCMS/uk/en/content/en_Footer/Support/201904/t20190404_5763.html","group":5,"jelly":"Share"},
+"si_chinarailway":{"title":"China Railway","slug":"chinarailway","hex":"FF2600","source":"https://commons.wikimedia.org/wiki/File:China_Railways.svg","group":1,"jelly":"Location"}
 }
