@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_lyrics" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_lyrics_bubble {
+      transform-origin: 10px 13px;
+      --mi_lyrics_press: scale(1.02,.94);
+      --mi_lyrics_lift: translateY(-.25px) scale(.975,1.04);
+      --mi_lyrics_land: scale(1.012,.97);
+      --mi_lyrics_echo: scale(.994,1.014);
+    }
+    .mi_lyrics_note {
+      transform-origin: 17.7px 9px;
+      --mi_lyrics_press: translateY(.24px) rotate(-4deg) scale(1.07,.875);
+      --mi_lyrics_lift: translate(.65px,-1.18px) rotate(4deg) scale(.92,1.04);
+      --mi_lyrics_land: translateY(.22px) rotate(-3deg) scale(1.045,.925);
+      --mi_lyrics_echo: translate(.2px,-.41px) rotate(2deg) scale(.97,1.02);
+    }
+    .mi_lyrics_bar {
+      --mi_lyrics_press: scale(.55,1.06);
+      --mi_lyrics_lift: translateY(-.28px) scale(1.075,.96);
+      --mi_lyrics_land: translateY(.1px) scale(.91,1.04);
+      --mi_lyrics_echo: scale(1.03,.99);
+    }
+    .mi_lyrics_verse { transform-origin: 4px 8.1px; }
+    .mi_lyrics_chorus { transform-origin: 4px 11.5px; }
+    .mi_lyrics_end { transform-origin: 4px 14.9px; }
+    @keyframes mi_lyrics_sing {
+      0%,100% { transform: none; }
+      14% { transform: var(--mi_lyrics_press); }
+      36% { transform: var(--mi_lyrics_lift); }
+      56% { transform: var(--mi_lyrics_land); }
+      74% { transform: var(--mi_lyrics_echo); }
+    }
+    @keyframes mi_lyrics_replay {
+      0%,100% { transform: none; }
+      14% { transform: var(--mi_lyrics_press); }
+      36% { transform: var(--mi_lyrics_lift); }
+      56% { transform: var(--mi_lyrics_land); }
+      74% { transform: var(--mi_lyrics_echo); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_lyrics_part { animation: mi_lyrics_sing 800ms ease-in-out; }
+      .mi_lyrics_bar { animation-duration: 600ms; }
+      .mi_lyrics_verse { animation-delay: 30ms; }
+      .mi_lyrics_chorus { animation-delay: 115ms; }
+      .mi_lyrics_end { animation-delay: 200ms; }
+      svg.mi_lyrics:hover .mi_lyrics_part { animation-name: mi_lyrics_replay; }
+    }
+  </style>
+  <g class="mi_lyrics_part mi_lyrics_bubble">
+    <path fill="#FF4769" d="M5.55 4.2H12.9C13.87 4.2 14.61 4.53 14.99 5.06Q15.33 5.54 14.82 5.93C13.61 6.81 12.98 8.03 12.98 9.48C12.98 11.82 14.88 13.52 17.3 13.52C17.77 13.52 18.2 13.46 18.62 13.34C19.24 13.16 19.55 13.46 19.55 14.09V15.61C19.55 17.97 17.98 19.55 15.58 19.55H7.24C6.77 19.55 6.51 19.68 6.12 20.05C5.04 21.08 3.84 21.89 2.86 22.13C2.13 22.31 1.73 21.64 2.13 21.03C2.59 20.33 2.88 19.66 2.93 19.03Q2.95 18.73 2.73 18.51C1.96 17.75 1.6 16.78 1.6 15.58V8.15C1.6 5.73 3.13 4.2 5.55 4.2Z"/>
+    <g fill="#fff">
+      <g class="mi_lyrics_part mi_lyrics_bar mi_lyrics_verse">
+        <rect x="4" y="7.2" width="7.35" height="1.8" rx=".9"/>
+      </g>
+      <g class="mi_lyrics_part mi_lyrics_bar mi_lyrics_chorus">
+        <rect x="4" y="10.6" width="7.35" height="1.8" rx=".9"/>
+      </g>
+      <g class="mi_lyrics_part mi_lyrics_bar mi_lyrics_end">
+        <rect x="4" y="14" width="4.95" height="1.8" rx=".9"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_lyrics_part mi_lyrics_note">
+    <path fill="#D91D54" d="M18.46 3.76C18.46 3.02 18.81 2.64 19.57 2.52L21.16 2.28C21.94 2.16 22.4 2.58 22.4 3.32C22.4 3.95 22.1 4.32 21.47 4.43L20.28 4.64V8.56C20.28 10.2 19.02 11.46 17.28 11.46C15.95 11.46 15.03 10.58 15.03 9.37C15.03 7.86 16.38 6.8 18.11 6.8Q18.46 6.8 18.46 6.45Z"/>
+  </g>
+</svg>
