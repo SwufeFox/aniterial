@@ -185,5 +185,6 @@ const simpleIcons = {
 "si_airbyte":{"title":"Airbyte","slug":"airbyte","hex":"615EFF","source":"https://airbyte.com","group":5,"jelly":"Rocket"},
 "si_aircall":{"title":"Aircall","slug":"aircall","hex":"00B388","source":"https://aircall.io","group":4,"jelly":"Sprout"},
 "si_airplayaudio":{"title":"AirPlay Audio","slug":"airplayaudio","hex":"000000","source":"https://developer.apple.com/design/human-interface-guidelines/airplay/overview/icons","guidelines":"https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html","group":8,"jelly":"Volume"},
-"si_airplayvideo":{"title":"AirPlay Video","slug":"airplayvideo","hex":"000000","source":"https://developer.apple.com/design/human-interface-guidelines/airplay/overview/icons/","guidelines":"https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html","group":8,"jelly":"Monitor"}
+"si_airplayvideo":{"title":"AirPlay Video","slug":"airplayvideo","hex":"000000","source":"https://developer.apple.com/design/human-interface-guidelines/airplay/overview/icons/","guidelines":"https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html","group":8,"jelly":"Monitor"},
+"si_airtable":{"title":"Airtable","slug":"airtable","hex":"18BFFF","source":"https://airtable.com/newsroom","group":5,"jelly":"Table"}
 }
