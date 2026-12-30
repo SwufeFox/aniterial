@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_apachepulsar">
+  <style>
+    .si_apachepulsar_wave, .si_apachepulsar_wave > g {transform-origin:12px 14.48px}
+    .si_apachepulsar_tail, .si_apachepulsar_tail > g {transform-origin:20.1px 14.48px}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_apachepulsar_wave, svg.si_apachepulsar:hover .si_apachepulsar_wave > g {animation:si_apachepulsar_surge .8s ease-in-out}
+      .si_apachepulsar_tail, svg.si_apachepulsar:hover .si_apachepulsar_tail > g {animation:si_apachepulsar_ripple .8s ease-in-out}
+      .si_apachepulsar_front, svg.si_apachepulsar:hover .si_apachepulsar_front > g {animation:si_apachepulsar_sweep .8s linear}
+      .si_apachepulsar_back, svg.si_apachepulsar:hover .si_apachepulsar_back > g {animation:si_apachepulsar_echo .8s linear}
+    }
+    @keyframes si_apachepulsar_surge {
+      0%,100% {transform:scale(1) skewX(0deg)}
+      15% {transform:scale(.945,.8) skewX(11deg)}
+      33% {transform:scale(.96,1.15) skewX(4deg)}
+      49% {transform:scale(.94,1.065) skewX(-11deg)}
+      63% {transform:scale(1.018,.91) skewX(-2deg)}
+      78% {transform:scale(.99,1.04) skewX(2deg)}
+      91% {transform:scale(1,.99) skewX(-.5deg)}
+    }
+    @keyframes si_apachepulsar_ripple {
+      0%,13%,100% {transform:scale(1)}
+      31% {transform:scale(1.015,1.29)}
+      53% {transform:scale(.95,.89)}
+      69% {transform:scale(1.012,1.12)}
+      84% {transform:scale(.995,.96)}
+    }
+    @keyframes si_apachepulsar_sweep {
+      0% {stroke-dashoffset:18}
+      71%,100% {stroke-dashoffset:-103}
+    }
+    @keyframes si_apachepulsar_echo {
+      0%,34% {stroke-dashoffset:18}
+      88%,100% {stroke-dashoffset:-103}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#168fff" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_apachepulsar_tail" stroke="#52b5ff" stroke-width="1.82">
+      <g>
+        <path id="si_apachepulsar_lower" pathLength="100" d="M2.48 18.52H3.3C8.2 18.52 9.2 14.48 18.95 14.48H20.1"/>
+        <g class="si_apachepulsar_back" stroke-dashoffset="18">
+          <g>
+            <use href="#si_apachepulsar_lower" stroke="#168fff" stroke-width="1.9" stroke-dasharray="15 120"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_apachepulsar_wave" stroke-width="2.08">
+      <g>
+        <path stroke-width="1.72" d="M2.48 9.9H8.62M16.66 9.9H21.52"/>
+        <path id="si_apachepulsar_crest" pathLength="100" d="M2.48 14.48H3.3C6.05 14.48 7.43 12.14 8.62 9.9S10.65 5.45 12.58 5.45C14.44 5.45 15.71 7.96 16.66 9.9C17.83 12.29 18.47 14.48 20.1 14.48H21.52"/>
+        <g class="si_apachepulsar_front" stroke-dashoffset="18">
+          <g>
+            <use href="#si_apachepulsar_crest" stroke="#73d5ff" stroke-width="2.19" stroke-dasharray="15 120"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
