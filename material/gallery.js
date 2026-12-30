@@ -2071,5 +2071,6 @@ const gallery = {
   "mi_upcoming": [2, "upcoming"],
   "mi_punch_clock": [2, "punch_clock"],
   "mi_query_builder": [2, "query_builder"],
-  "mi_work": [2, "work"]
+  "mi_work": [2, "work"],
+  "mi_work_off": [2, "work_off"]
 }
