@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_chartdotjs" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_chartdotjs_bounce {
+      0%,100% { transform:none }
+      18% { transform:translateY(.3px) scale(1.05,.92) }
+      41% { transform:translateY(-.1px) scale(.976,1.044) }
+      64% { transform:scale(1.015,.981) }
+      84% { transform:scale(.995,1.007) }
+    }
+    @keyframes si_chartdotjs_rise {
+      0%,100% { transform:none }
+      18% { transform:translateX(var(--si_chartdotjs_pull)) scaleY(.57) }
+      43% { transform:translateX(var(--si_chartdotjs_push)) scaleY(1.11) }
+      65% { transform:translateX(var(--si_chartdotjs_echo)) scaleY(.947) }
+      84% { transform:scaleY(1.018) }
+    }
+    .si_chartdotjs_coral {
+      --si_chartdotjs_pull:-.9px; --si_chartdotjs_push:.52px; --si_chartdotjs_echo:-.23px;
+      --si_chartdotjs_delay:0ms;
+    }
+    .si_chartdotjs_blue {
+      --si_chartdotjs_pull:1.45px; --si_chartdotjs_push:-.8px; --si_chartdotjs_echo:.34px;
+      --si_chartdotjs_delay:80ms;
+    }
+    .si_chartdotjs_gold {
+      --si_chartdotjs_pull:.86px; --si_chartdotjs_push:-.47px; --si_chartdotjs_echo:.21px;
+      --si_chartdotjs_delay:160ms;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_chartdotjs_frame, svg.si_chartdotjs:hover .si_chartdotjs_frame > g {
+        transform-origin:12px 12px;
+        animation:si_chartdotjs_bounce 740ms ease-in-out;
+      }
+      .si_chartdotjs_wave, svg.si_chartdotjs:hover .si_chartdotjs_wave > g {
+        transform-origin:12px 20.5px;
+        animation:si_chartdotjs_rise 640ms ease-in-out var(--si_chartdotjs_delay);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_chartdotjs_interior">
+      <path d="M12 1.95 20.7 7v10L12 22.05 3.3 17V7Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_chartdotjs_frame">
+    <g>
+      <g clip-path="url(#si_chartdotjs_interior)">
+        <g class="si_chartdotjs_wave si_chartdotjs_gold">
+          <g>
+            <path fill="#FFC63D" d="M0 13.6C3.6 11.3 6.1 14.45 9 14.45 12.6 14.45 14.1 8.85 17.25 8.85 20.3 8.85 21 13.2 24 13.2V26H0Z"/>
+          </g>
+        </g>
+        <g class="si_chartdotjs_wave si_chartdotjs_blue">
+          <g>
+            <path fill="#3BA9FF" d="M0 12.3C1.7 12.3 3 13.5 5 13.5 7.8 13.5 8.95 9.18 11.55 9.18 14.25 9.18 14.66 13.85 17.8 13.85 20 13.85 21.6 12.5 24 12.5V26H0Z"/>
+          </g>
+        </g>
+        <g class="si_chartdotjs_wave si_chartdotjs_coral">
+          <g>
+            <path fill="#FF728A" d="M0 14.3C2.95 14.3 3.53 8.96 6.38 8.96 9.1 8.96 9.62 16.04 12.2 16.04 14.84 16.04 15.38 11.05 18.63 11.05 21.16 11.05 21.9 13.25 24 13.25V26H0Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="none" stroke="#F23665" stroke-width="1.6" stroke-linejoin="round" d="M11.18 2.45Q12 1.98 12.82 2.45L19.88 6.53Q20.7 7 20.7 7.95V16.05Q20.7 17 19.88 17.47L12.82 21.55Q12 22.02 11.18 21.55L4.12 17.47Q3.3 17 3.3 16.05V7.95Q3.3 7 4.12 6.53Z"/>
+    </g>
+  </g>
+</svg>

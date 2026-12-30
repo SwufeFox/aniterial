@@ -585,5 +585,6 @@ const simpleIcons = {
 "si_chakraui":{"title":"Chakra UI","slug":"chakraui","hex":"1BB2A9","source":"https://github.com/chakra-ui/chakra-ui/blob/e08025b359146d80ab46f1d35da82a11780c5316/media/logomark-colored.svg","group":5,"jelly":"Activity"},
 "si_changedetection":{"title":"Change Detection","slug":"changedetection","hex":"3056D3","source":"https://changedetection.io","group":5,"jelly":"Repost"},
 "si_channel4":{"title":"Channel 4","slug":"channel4","hex":"AAFF89","source":"https://mediaassets.channel4.com/guidelines/guide/34286b7b-ea25-404d-a43b-e912fc85b0e0/page/8a2dd59a-51df-4f47-aa37-c235a761455e","guidelines":"https://mediaassets.channel4.com/guidelines/guide/34286b7b-ea25-404d-a43b-e912fc85b0e0","group":4,"jelly":"Plan"},
-"si_charles":{"title":"Charles","slug":"charles","hex":"F3F5F5","source":"https://www.charlesproxy.com","group":8,"jelly":"Gem"}
+"si_charles":{"title":"Charles","slug":"charles","hex":"F3F5F5","source":"https://www.charlesproxy.com","group":8,"jelly":"Gem"},
+"si_chartdotjs":{"title":"Chart.js","slug":"chartdotjs","hex":"FF6384","source":"https://www.chartjs.org","group":1,"jelly":"Voice"}
 }
