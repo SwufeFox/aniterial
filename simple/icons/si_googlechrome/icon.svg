@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_googlechrome">
+  <style>
+    .si_googlechrome g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_googlechrome_wheel, svg.si_googlechrome:hover .si_googlechrome_turn {
+        animation:si_googlechrome_spin .8s ease-in-out;
+      }
+      .si_googlechrome_ring, svg.si_googlechrome:hover .si_googlechrome_open {
+        animation:si_googlechrome_aperture .8s ease-in-out;
+      }
+      .si_googlechrome_hub, svg.si_googlechrome:hover .si_googlechrome_pop {
+        animation:si_googlechrome_focus .8s ease-in-out;
+      }
+    }
+    @keyframes si_googlechrome_spin {
+      0% { transform:scale(1) rotate(0deg) }
+      14% { transform:scale(1.035,.87) rotate(-17deg) }
+      64% { transform:scale(.98,1.04) rotate(373deg) }
+      81% { transform:scale(1.016,.985) rotate(357deg) }
+      96%,100% { transform:scale(1) rotate(360deg) }
+    }
+    @keyframes si_googlechrome_aperture {
+      0%,6% { transform:scale(1) }
+      26% { transform:scale(.85) }
+      53% { transform:scale(1.16) }
+      71% { transform:scale(.965) }
+      83% { transform:scale(1.02) }
+      96%,100% { transform:scale(1) }
+    }
+    @keyframes si_googlechrome_focus {
+      0%,9% { transform:scale(1) }
+      32% { transform:scale(.48) }
+      59% { transform:scale(1.04) }
+      74% { transform:scale(.9,1.01) }
+      87% { transform:scale(1.02,.98) }
+      98%,100% { transform:scale(1) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_googlechrome_rim">
+      <circle cx="12" cy="12" r="10.4"/>
+    </clipPath>
+  </defs>
+  <g class="si_googlechrome_wheel">
+    <g class="si_googlechrome_turn">
+      <g clip-path="url(#si_googlechrome_rim)">
+        <path fill="#21bf61" d="M0 0H24V24H0Z"/>
+        <path fill="#ff4766" d="M.45 0H24V10H12L8.54 14Z"/>
+        <path fill="#ffce16" d="M12 8H24V24H9.69L15.46 14 12 12Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_googlechrome_ring">
+    <g class="si_googlechrome_open">
+      <circle fill="#fff" cx="12" cy="12" r="5.2"/>
+      <g class="si_googlechrome_hub">
+        <g class="si_googlechrome_pop">
+          <circle fill="#4285f4" cx="12" cy="12" r="3.75"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
