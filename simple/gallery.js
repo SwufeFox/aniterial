@@ -917,5 +917,6 @@ const simpleIcons = {
 "si_dungeonsanddragons":{"title":"Dungeons & Dragons","slug":"dungeonsanddragons","hex":"ED1C24","source":"https://dnd.wizards.com/articles/features/basicrules","guidelines":"https://dnd.wizards.com/articles/features/fan-site-kit","aliases":{"aka":["D&D"]},"group":1,"jelly":"Group"},
 "si_dunked":{"title":"Dunked","slug":"dunked","hex":"2DA9D7","source":"https://dunked.com","group":5,"jelly":"Model"},
 "si_dunzo":{"title":"Dunzo","slug":"dunzo","hex":"00D290","source":"https://www.dunzo.com","group":4,"jelly":"Repost"},
-"si_duolingo":{"title":"Duolingo","slug":"duolingo","hex":"58CC02","source":"https://design.duolingo.com","guidelines":"https://design.duolingo.com","group":4,"jelly":"Sprout"}
+"si_duolingo":{"title":"Duolingo","slug":"duolingo","hex":"58CC02","source":"https://design.duolingo.com","guidelines":"https://design.duolingo.com","group":4,"jelly":"Sprout"},
+"si_duplicati":{"title":"Duplicati","slug":"duplicati","hex":"1E3A8A","source":"https://duplicati.com","group":5,"jelly":"Copy"}
 }
