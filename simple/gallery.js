@@ -730,5 +730,6 @@ const simpleIcons = {
 "si_convex":{"title":"Convex","slug":"convex","hex":"EE342F","source":"https://www.convex.dev/brand","guidelines":"https://www.convex.dev/brand","group":1,"jelly":"Stop"},
 "si_cookiecutter":{"title":"Cookiecutter","slug":"cookiecutter","hex":"D4AA00","source":"https://github.com/cookiecutter/cookiecutter/blob/52dd18513bbab7f0fbfcb2938c9644d9092247cf/logo/cookiecutter-logo.svg","group":3,"jelly":"Coin"},
 "si_coolermaster":{"title":"Cooler Master","slug":"coolermaster","hex":"1E1E28","source":"https://www.coolermaster.com/branding","guidelines":"https://www.coolermaster.com/branding","group":5,"jelly":"Board"},
-"si_coolify":{"title":"Coolify","slug":"coolify","hex":"6B16ED","source":"https://github.com/coollabsio/coolify/blob/ac1d98f6035caff10f36fa10508326b4791dec07/public/coolify-logo-monochrome.svg","group":6,"jelly":"Sidebar"}
+"si_coolify":{"title":"Coolify","slug":"coolify","hex":"6B16ED","source":"https://github.com/coollabsio/coolify/blob/ac1d98f6035caff10f36fa10508326b4791dec07/public/coolify-logo-monochrome.svg","group":6,"jelly":"Sidebar"},
+"si_copaairlines":{"title":"Copa Airlines","slug":"copaairlines","hex":"0032A0","source":"https://www.copaair.com","group":5,"jelly":"Send"}
 }

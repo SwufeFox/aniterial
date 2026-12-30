@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_copaairlines" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_copaairlines_lift {
+      0% { transform:translateY(.8px) scale(.83,.86) }
+      17% { transform:translateY(.64px) scale(1.03,.87) }
+      43% { transform:translateY(-.42px) scale(.98,1.06) }
+      68% { transform:translateY(.18px) scale(1.025,.98) }
+      86% { transform:scale(.995,1.009) }
+      100% { transform:none }
+    }
+    @keyframes si_copaairlines_fly {
+      from { stroke-dashoffset:1.18 }
+      to { stroke-dashoffset:0 }
+    }
+    @keyframes si_copaairlines_rise {
+      0% { transform:translateY(7px) }
+      62% { transform:translateY(-.38px) }
+      83% { transform:translateY(.14px) }
+      100% { transform:none }
+    }
+    @keyframes si_copaairlines_turn {
+      0% { opacity:0; transform:translate(-.55px,-.45px) scale(.2) }
+      52% { opacity:1; transform:translate(.08px,.07px) scale(1.12) }
+      77% { transform:scale(.96) }
+      100% { opacity:1; transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_copaairlines_lift,svg.si_copaairlines:hover .si_copaairlines_lift > g {
+        transform-origin:12px 12px;
+        animation:si_copaairlines_lift 740ms ease-in-out;
+      }
+      .si_copaairlines_sweep,svg.si_copaairlines:hover .si_copaairlines_sweep > path {
+        animation:si_copaairlines_fly 440ms cubic-bezier(.35,.02,.3,.93) var(--si_copaairlines_delay) backwards;
+      }
+      .si_copaairlines_sea,svg.si_copaairlines:hover .si_copaairlines_sea > path {
+        animation:si_copaairlines_rise 470ms ease-in-out 240ms backwards;
+      }
+      .si_copaairlines_dash,svg.si_copaairlines:hover .si_copaairlines_dash > path {
+        transform-origin:var(--si_copaairlines_pivot);
+        animation:si_copaairlines_turn 275ms ease-out var(--si_copaairlines_delay) backwards;
+      }
+      svg.si_copaairlines:hover :is(.si_copaairlines_lift,.si_copaairlines_sea,.si_copaairlines_dash) {
+        transform:none!important;
+        opacity:1!important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_copaairlines_tile">
+      <rect x="2" y="2" width="20" height="20" rx="3.75"/>
+    </clipPath>
+    <clipPath id="si_copaairlines_north">
+      <path d="M.5 8.8C6.32 6.07 13.47 5.44 19.45 7.17C19.78 7.27 19.72 7.61 19.38 7.56C13.07 6.47 6.74 7.28 .5 10.76Z"/>
+    </clipPath>
+    <clipPath id="si_copaairlines_high">
+      <path d="M.5 11.93C6.91 8.65 14.56 7.98 20.76 9.91C21.11 10.02 21.03 10.43 20.65 10.36C13.65 9.09 6.67 10.51 .5 13.91Z"/>
+    </clipPath>
+    <clipPath id="si_copaairlines_mid">
+      <path d="M.5 15.27C6.66 11.95 15.22 10.36 23 12.53V13.04C14.53 11.9 7.18 13.41 .5 17.32Z"/>
+    </clipPath>
+    <clipPath id="si_copaairlines_low">
+      <path d="M.5 18.55C5.91 15 11.17 13.64 15.09 14.98C17.71 15.88 19.38 17.99 19.91 20.5C19.97 20.8 19.63 20.89 19.49 20.6C16.4 14.22 9.44 15.17 .5 20.42Z"/>
+    </clipPath>
+    <clipPath id="si_copaairlines_south">
+      <path d="M1.7 22.54C6.71 19.04 11.95 16.99 15.93 18.51C18.16 19.36 19.59 20.88 20.19 23H19.1C16.26 18.62 11.55 18.71 4.04 23Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_copaairlines_lift">
+    <g>
+      <g clip-path="url(#si_copaairlines_tile)">
+        <path fill="#124CE2" d="M0 0H24V24H0Z"/>
+        <g class="si_copaairlines_sea">
+          <path fill="#2196FA" d="M0 19.86C9.47 14.04 17.35 12.93 20.36 23.5H0Z"/>
+        </g>
+        <g fill="none" stroke="#FFF" stroke-width="3.3" stroke-linecap="round" stroke-dasharray="1.1 2">
+          <g class="si_copaairlines_sweep" style="--si_copaairlines_delay:0ms">
+            <path clip-path="url(#si_copaairlines_north)" pathLength="1" d="M.5 9.77C6.7 6.53 13.29 5.9 19.69 7.39"/>
+          </g>
+          <g class="si_copaairlines_sweep" style="--si_copaairlines_delay:76ms">
+            <path clip-path="url(#si_copaairlines_high)" pathLength="1" d="M.5 12.96C6.76 9.53 14.16 8.45 21.08 10.17"/>
+          </g>
+          <g class="si_copaairlines_sweep" style="--si_copaairlines_delay:155ms">
+            <path clip-path="url(#si_copaairlines_mid)" pathLength="1" d="M.5 16.29C6.96 12.57 15 11.18 23 12.8"/>
+          </g>
+          <g class="si_copaairlines_sweep" style="--si_copaairlines_delay:232ms">
+            <path clip-path="url(#si_copaairlines_low)" pathLength="1" d="M.5 19.51C9.64 13.79 17.81 13.69 19.75 20.81"/>
+          </g>
+          <g class="si_copaairlines_sweep" style="--si_copaairlines_delay:327ms">
+            <path clip-path="url(#si_copaairlines_south)" pathLength="1" d="M1.7 23.54C10.39 17.53 16.04 16.92 19.67 23.05"/>
+          </g>
+        </g>
+        <g fill="#FFF">
+          <g class="si_copaairlines_dash" style="--si_copaairlines_delay:285ms;--si_copaairlines_pivot:8.7px 8.35px">
+            <path d="M7.71 8C8.42 7.94 9.38 8.14 10.01 8.52C10.19 8.63 10.14 8.83 9.9 8.79L7.7 8.49C7.42 8.45 7.42 8.03 7.71 8Z"/>
+          </g>
+          <g class="si_copaairlines_dash" style="--si_copaairlines_delay:401ms;--si_copaairlines_pivot:13.55px 10.8px">
+            <path d="M12.73 10.36C13.35 10.39 14.05 10.75 14.5 11.27C14.63 11.43 14.49 11.57 14.29 11.48L12.59 10.84C12.31 10.73 12.43 10.34 12.73 10.36Z"/>
+          </g>
+          <g class="si_copaairlines_dash" style="--si_copaairlines_delay:525ms;--si_copaairlines_pivot:17px 14.55px">
+            <path d="M15.89 13.25C17.03 13.76 18.08 15.04 18.5 16.16C18.59 16.4 18.33 16.53 18.17 16.32C17.39 15.32 16.61 14.63 15.51 13.9C15.11 13.63 15.44 13.05 15.89 13.25Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
