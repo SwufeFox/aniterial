@@ -386,5 +386,6 @@ const simpleIcons = {
 "si_b4x":{"title":"B4X","slug":"b4x","hex":"14AECB","source":"https://www.b4x.com/android/forum/threads/b4x-svg-icon-for-simpleicons-library.163853/#post-1004900","group":5,"jelly":"Link"},
 "si_babel":{"title":"Babel","slug":"babel","hex":"F9DC3E","source":"https://github.com/babel/website/blob/93330158b6ecca1ab88d3be8dbf661f5c2da6c76/website/static/img/babel-black.svg","group":3,"jelly":"Edit"},
 "si_babelio":{"title":"Babelio","slug":"babelio","hex":"FBB91E","source":"https://www.babelio.com","group":3,"jelly":"Folder"},
-"si_babylondotjs":{"title":"Babylon.js","slug":"babylondotjs","hex":"BB464B","source":"https://github.com/BabylonJS/Brand-Toolkit/blob/8583d4d9bf252a233fa480fa02ac6f367d5207a1/babylon_logo/monochrome/babylon_logo_monochrome_dark.svg","group":1,"jelly":"Gift"}
+"si_babylondotjs":{"title":"Babylon.js","slug":"babylondotjs","hex":"BB464B","source":"https://github.com/BabylonJS/Brand-Toolkit/blob/8583d4d9bf252a233fa480fa02ac6f367d5207a1/babylon_logo/monochrome/babylon_logo_monochrome_dark.svg","group":1,"jelly":"Gift"},
+"si_backblaze":{"title":"Backblaze","slug":"backblaze","hex":"E21E29","source":"https://www.backblaze.com/company/news.html","guidelines":"https://www.backblaze.com/company/news.html","group":1,"jelly":"Flame"}
 }
