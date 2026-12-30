@@ -867,5 +867,6 @@ const simpleIcons = {
 "si_dinersclub":{"title":"Diners Club","slug":"dinersclub","hex":"004C97","source":"https://www.dinersclub.com/about-us/press","group":5,"jelly":"Play"},
 "si_dior":{"title":"Dior","slug":"dior","hex":"000000","source":"https://www.dior.com","group":8,"jelly":"Knowledge"},
 "si_directus":{"title":"Directus","slug":"directus","hex":"263238","source":"https://directus.io","group":5,"jelly":"Send"},
-"si_discogs":{"title":"Discogs","slug":"discogs","hex":"333333","source":"https://www.discogs.com/brand","group":8,"jelly":"Context"}
+"si_discogs":{"title":"Discogs","slug":"discogs","hex":"333333","source":"https://www.discogs.com/brand","group":8,"jelly":"Context"},
+"si_discord":{"title":"Discord","slug":"discord","hex":"5865F2","source":"https://discord.com/branding","guidelines":"https://discord.com/branding","group":5,"jelly":"Prompt"}
 }
