@@ -599,5 +599,6 @@ const simpleIcons = {
 "si_chef":{"title":"Chef","slug":"chef","hex":"F09820","source":"https://www.chef.io","group":2,"jelly":"Timer"},
 "si_chemex":{"title":"Chemex","slug":"chemex","hex":"4D2B1A","source":"https://vtlogo.com/chemex-coffeemaker-vector-logo-svg/","group":2,"jelly":"Code"},
 "si_chessdotcom":{"title":"Chess.com","slug":"chessdotcom","hex":"81B64C","source":"https://www.chess.com/article/view/chess-com-brand-resources","guidelines":"https://www.chess.com/article/view/chess-com-brand-resources","group":4,"jelly":"Sprout"},
-"si_chevrolet":{"title":"Chevrolet","slug":"chevrolet","hex":"CD9834","source":"https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/shopping-tools/download-catalog/02-pdf/2019-chevrolet-corvette-catalog.pdf","group":2,"jelly":"Plus"}
+"si_chevrolet":{"title":"Chevrolet","slug":"chevrolet","hex":"CD9834","source":"https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/shopping-tools/download-catalog/02-pdf/2019-chevrolet-corvette-catalog.pdf","group":2,"jelly":"Plus"},
+"si_chianetwork":{"title":"Chia Network","slug":"chianetwork","hex":"5ECE71","source":"https://www.chia.net/branding/","guidelines":"https://www.chia.net/wp-content/uploads/2022/08/Guidelines-for-Using-Chia-Network.pdf","license":{"type":"custom","url":"https://www.chia.net/wp-content/uploads/2022/08/Chia-Trademark-Policy.pdf"},"group":4,"jelly":"Sprout"}
 }
