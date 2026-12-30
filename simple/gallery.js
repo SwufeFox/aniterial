@@ -395,5 +395,6 @@ const simpleIcons = {
 "si_backstage_casting":{"title":"Backstage","slug":"backstage_casting","hex":"000000","source":"https://backstage.com","group":8,"jelly":"Columns"},
 "si_badoo":{"title":"Badoo","slug":"badoo","hex":"783BF9","source":"https://badoo.com","group":6,"jelly":"Moon"},
 "si_bakalari":{"title":"Bakaláři","slug":"bakalari","hex":"00A2E2","source":"https://konference.bakalari.cz","group":5,"jelly":"File"},
-"si_bamboo":{"title":"Bamboo","slug":"bamboo","hex":"0052CC","source":"https://www.atlassian.design/guidelines/marketing/resources/logo-files","group":5,"jelly":"RunLog"}
+"si_bamboo":{"title":"Bamboo","slug":"bamboo","hex":"0052CC","source":"https://www.atlassian.design/guidelines/marketing/resources/logo-files","group":5,"jelly":"RunLog"},
+"si_bambulab":{"title":"Bambu Lab","slug":"bambulab","hex":"00AE42","source":"https://bambulab.com","group":4,"jelly":"Sprout"}
 }
