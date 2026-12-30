@@ -2012,5 +2012,6 @@ const gallery = {
   "mi_density_medium": [2, "density_medium"],
   "mi_density_small": [2, "density_small"],
   "mi_horizontal_distribute": [2, "horizontal_distribute"],
-  "mi_horizontal_split": [2, "horizontal_split"]
+  "mi_horizontal_split": [2, "horizontal_split"],
+  "mi_vertical_distribute": [2, "vertical_distribute"]
 }
