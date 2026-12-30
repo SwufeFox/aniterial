@@ -668,5 +668,6 @@ const simpleIcons = {
 "si_codeberg":{"title":"Codeberg","slug":"codeberg","hex":"2185D0","source":"https://codeberg.org/Codeberg/Design/src/commit/ac514aa9aaa2457d4af3c3e13df3ab136d22a49a/logo/special/codeberg-logo_special_fake-transaprency.svg","guidelines":"https://codeberg.org/Codeberg/Design","license":{"type":"CC0-1.0"},"group":5,"jelly":"Globe"},
 "si_codebuddy":{"title":"CodeBuddy","slug":"codebuddy","hex":"6C4DFF","source":"https://www.codebuddy.cn","group":5,"jelly":"Code"},
 "si_codecademy":{"title":"Codecademy","slug":"codecademy","hex":"1F4056","source":"https://www.codecademy.com","group":5,"jelly":"Terminal"},
-"si_codeceptjs":{"title":"CodeceptJS","slug":"codeceptjs","hex":"F6E05E","source":"https://github.com/codeceptjs/codeceptjs.github.io/blob/c7917445b9a70a9daacf20986c403c3299f5c960/favicon/safari-pinned-tab.svg","group":3,"jelly":"Key"}
+"si_codeceptjs":{"title":"CodeceptJS","slug":"codeceptjs","hex":"F6E05E","source":"https://github.com/codeceptjs/codeceptjs.github.io/blob/c7917445b9a70a9daacf20986c403c3299f5c960/favicon/safari-pinned-tab.svg","group":3,"jelly":"Key"},
+"si_codechef":{"title":"CodeChef","slug":"codechef","hex":"5B4638","source":"https://www.codechef.com","group":2,"jelly":"GraduationCap"}
 }
