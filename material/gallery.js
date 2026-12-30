@@ -1959,5 +1959,6 @@ const gallery = {
   "mi_piano": [4, "piano"],
   "mi_piano_off": [4, "piano_off"],
   "mi_art_track": [4, "art_track"],
-  "mi_auto_awesome_mosaic": [4, "auto_awesome_mosaic"]
+  "mi_auto_awesome_mosaic": [4, "auto_awesome_mosaic"],
+  "mi_branding_watermark": [4, "branding_watermark"]
 }
