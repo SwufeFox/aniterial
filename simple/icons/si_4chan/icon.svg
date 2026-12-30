@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_4chan" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_4chan_whorl, .si_4chan_whorl > g { transform-origin: 12px 12px }
+    .si_4chan_leaf, .si_4chan_leaf > g { transform-origin: 10.8px 9.1px }
+    @keyframes si_4chan_spin {
+      0%   { transform: rotate(-90deg) }
+      13%  { transform: rotate(-103deg) }
+      66%  { transform: rotate(4deg) }
+      84%  { transform: rotate(-1.25deg) }
+      100% { transform: rotate(0deg) }
+    }
+    @keyframes si_4chan_unfurl {
+      0%   { transform: rotate(-23deg) scale(.28,.5) }
+      15%  { transform: rotate(-18deg) scale(.42,.39) }
+      48%  { transform: rotate(-5deg) scale(.87,.78) }
+      67%  { transform: rotate(2.5deg) scale(1.035,.97) }
+      83%  { transform: rotate(-1.5deg) scale(.975,1.04) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_4chan_whorl, svg.si_4chan:hover .si_4chan_whorl > g {
+        animation: si_4chan_spin 800ms cubic-bezier(.33,0,.45,1)
+      }
+      .si_4chan_leaf, svg.si_4chan:hover .si_4chan_leaf > g {
+        animation: si_4chan_unfurl 665ms ease-in-out var(--si_4chan_delay, 0ms) backwards
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_4chan_heart" d="M4.58 5.75C2.32 5.09 2.87 2.29 5.76 2.21C8.73 2.13 10.54 5.36 11.15 8.48C11.26 9.06 11.03 9.38 10.5 9.55C7.55 10.5 3.9 10.45 2.29 9.1C.87 7.91 1.91 6.33 4.58 5.75Z"/>
+    <path id="si_4chan_fold" d="M4.58 5.75C6.94 6.1 7.16 8.9 10.5 9.55C7.55 10.5 3.9 10.45 2.29 9.1C.87 7.91 1.91 6.33 4.58 5.75Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="si_4chan_whorl">
+    <g>
+      <g class="si_4chan_leaf">
+        <g>
+          <use xlink:href="#si_4chan_heart" fill="#20c997"/>
+          <use xlink:href="#si_4chan_fold" fill="#06aa7b"/>
+        </g>
+      </g>
+      <g transform="rotate(90 12 12)">
+        <g class="si_4chan_leaf" style="--si_4chan_delay:45ms">
+          <g>
+            <use xlink:href="#si_4chan_heart" fill="#06aa7b"/>
+            <use xlink:href="#si_4chan_fold" fill="#20c997"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)">
+        <g class="si_4chan_leaf" style="--si_4chan_delay:90ms">
+          <g>
+            <use xlink:href="#si_4chan_heart" fill="#20c997"/>
+            <use xlink:href="#si_4chan_fold" fill="#06aa7b"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(270 12 12)">
+        <g class="si_4chan_leaf" style="--si_4chan_delay:135ms">
+          <g>
+            <use xlink:href="#si_4chan_heart" fill="#06aa7b"/>
+            <use xlink:href="#si_4chan_fold" fill="#20c997"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

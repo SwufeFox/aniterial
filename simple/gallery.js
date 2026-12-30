@@ -115,5 +115,6 @@ const simpleIcons = {
 "si_30secondsofcode":{"title":"30 seconds of code","slug":"30secondsofcode","hex":"5395FD","source":"https://github.com/Chalarangelo/30-seconds-of-code/blob/44c0ba94857a7796026c6795c47e964126876d5a/logo/logo-resources/logo.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Timer"},
 "si_365datascience":{"title":"365 Data Science","slug":"365datascience","hex":"000C1F","source":"https://365datascience.com","group":8,"jelly":"Board"},
 "si_3m":{"title":"3M","slug":"3m","hex":"FF0000","source":"https://www.3m.com","group":1,"jelly":"Stop"},
-"si_42":{"title":"42","slug":"42","hex":"000000","source":"https://www.42network.org","group":8,"jelly":"Code"}
+"si_42":{"title":"42","slug":"42","hex":"000000","source":"https://www.42network.org","group":8,"jelly":"Code"},
+"si_4chan":{"title":"4chan","slug":"4chan","hex":"006600","source":"https://www.4chan.org","group":4,"jelly":"Sprout"}
 }
