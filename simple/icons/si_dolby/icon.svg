@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dolby" width="128" height="128" viewBox="0 0 24 24" fill="#865EF8">
+  <style>
+    @keyframes si_dolby_left {
+      0%,100% { transform:scale(1) }
+      16% { transform:scale(.8,1.26) }
+      36% { transform:scale(1.08,.8) }
+      55% { transform:scale(.9,1.13) }
+      72% { transform:scale(1.04,.94) }
+      87% { transform:scale(.985,1.025) }
+    }
+    @keyframes si_dolby_right {
+      0%,100% { transform:scale(1) }
+      16% { transform:scale(1.065,.84) }
+      36% { transform:scale(.8,1.26) }
+      55% { transform:scale(1.065,.85) }
+      72% { transform:scale(.94,1.08) }
+      87% { transform:scale(1.02,.97) }
+    }
+    @keyframes si_dolby_level_l {
+      0%,9%,100% { transform:scaleY(1) }
+      23% { transform:scaleY(1.09) }
+      43% { transform:scaleY(.49) }
+      62% { transform:scaleY(1.08) }
+      79% { transform:scaleY(.8) }
+      92% { transform:scaleY(1.04) }
+    }
+    @keyframes si_dolby_level_r {
+      0%,9%,100% { transform:scaleY(1) }
+      23% { transform:scaleY(.55) }
+      43% { transform:scaleY(1.09) }
+      62% { transform:scaleY(.66) }
+      79% { transform:scaleY(1.06) }
+      92% { transform:scaleY(.93) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_dolby_l { --si_dolby_pulse:si_dolby_left; transform-origin:10.4px 12px }
+      .si_dolby_r { --si_dolby_pulse:si_dolby_right; transform-origin:13.6px 12px }
+      .si_dolby_l .si_dolby_bar { --si_dolby_pulse:si_dolby_level_l; transform-origin:3.7px 12px }
+      .si_dolby_r .si_dolby_bar { --si_dolby_pulse:si_dolby_level_r; transform-origin:20.3px 12px }
+      .si_dolby_play { transform-origin:inherit }
+      .si_dolby_start, svg.si_dolby:hover .si_dolby_play { animation:var(--si_dolby_pulse) .8s ease-in-out }
+      svg.si_dolby:hover .si_dolby_start { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="si_dolby_l si_dolby_start">
+    <g class="si_dolby_play">
+      <path d="M2.65 4.8H3.8a7.2 7.2 0 0 1 0 14.4H2.65a1.05 1.05 0 0 1-1.05-1.05V5.85A1.05 1.05 0 0 1 2.65 4.8Z"/>
+      <g class="si_dolby_bar si_dolby_start">
+        <g class="si_dolby_play">
+          <rect x="2.7" y="6.2" width="2" height="11.6" rx="1" fill="#CAB6FF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_dolby_r si_dolby_start">
+    <g class="si_dolby_play">
+      <path d="M21.35 4.8H20.2a7.2 7.2 0 0 0 0 14.4H21.35a1.05 1.05 0 0 0 1.05-1.05V5.85A1.05 1.05 0 0 0 21.35 4.8Z"/>
+      <g class="si_dolby_bar si_dolby_start">
+        <g class="si_dolby_play">
+          <rect x="19.3" y="6.2" width="2" height="11.6" rx="1" fill="#CAB6FF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
