@@ -2162,5 +2162,6 @@ const gallery = {
   "mi_rounded_corner": [2, "rounded_corner"],
   "mi_square_foot": [2, "square_foot"],
   "mi_straighten": [2, "straighten"],
-  "mi_looks": [4, "looks"]
+  "mi_looks": [4, "looks"],
+  "mi_looks_3": [4, "looks_3"]
 }
