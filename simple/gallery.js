@@ -551,5 +551,6 @@ const simpleIcons = {
 "si_calendly":{"title":"Calendly","slug":"calendly","hex":"006BFF","source":"https://calendly.com/newsroom","guidelines":"https://calendly.com/newsroom","group":5,"jelly":"Retry"},
 "si_calibreweb":{"title":"Calibre-Web","slug":"calibreweb","hex":"45B29D","source":"https://github.com/janeczku/calibre-web/blob/ab11919c0bff5ddea1eed2bfd80fd7ea26f05710/cps/static/icon.svg","group":5,"jelly":"Restore"},
 "si_campaignmonitor":{"title":"Campaign Monitor","slug":"campaignmonitor","hex":"111324","source":"https://www.campaignmonitor.com/company/brand/","group":8,"jelly":"Link"},
-"si_camunda":{"title":"Camunda","slug":"camunda","hex":"FC5D0D","source":"https://camunda.com/brand","guidelines":"https://camunda.com/brand","group":2,"jelly":"Priority"}
+"si_camunda":{"title":"Camunda","slug":"camunda","hex":"FC5D0D","source":"https://camunda.com/brand","guidelines":"https://camunda.com/brand","group":2,"jelly":"Priority"},
+"si_canonical":{"title":"Canonical","slug":"canonical","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand/","license":{"type":"CC-BY-SA-3.0"},"group":2,"jelly":"Flame"}
 }

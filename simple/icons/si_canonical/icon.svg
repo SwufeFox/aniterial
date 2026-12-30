@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_canonical" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_canonical_cloth { --si_canonical_play:si_canonical_lift 744ms; transform-origin:12px 1.6px }
+    .si_canonical_fold { --si_canonical_play:si_canonical_ripple 768ms; transform-origin:19px 1.6px }
+    .si_canonical_ring { --si_canonical_play:si_canonical_gather 800ms; transform-origin:12.2px 15.3px }
+    .si_canonical_nodes { --si_canonical_play:si_canonical_join 800ms; transform-origin:12.2px 15.3px }
+    .si_canonical_auto, svg.si_canonical:hover .si_canonical_again { animation:var(--si_canonical_play) cubic-bezier(.36,0,.27,1) }
+    @keyframes si_canonical_lift {
+      0%,100% { transform:none }
+      15% { transform:skewX(-1.8deg) scale(.98,1.019) }
+      39% { transform:skewX(5.5deg) scale(1.045,.903) }
+      62% { transform:skewX(-2.1deg) scale(.987,1.018) }
+      81% { transform:skewX(.65deg) scale(1.004,.991) }
+    }
+    @keyframes si_canonical_ripple {
+      0%,9%,100% { transform:none }
+      25% { transform:scale(.85,1.07) }
+      44% { transform:scale(1.3,.82) }
+      66% { transform:scale(.94,1.18) }
+      83% { transform:scale(1.045,.96) }
+    }
+    @keyframes si_canonical_gather {
+      0%,7%,100% { transform:none }
+      23% { transform:rotate(-10deg) scale(.97) }
+      44% { transform:rotate(24deg) scale(.86) }
+      67% { transform:rotate(-6deg) scale(1.028) }
+      84% { transform:rotate(2deg) scale(.987) }
+    }
+    @keyframes si_canonical_join {
+      0%,14%,100% { transform:none }
+      34% { transform:scale(1.09) }
+      53% { transform:scale(.916) }
+      72% { transform:scale(1.022) }
+      88% { transform:scale(.993) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_canonical_auto, svg.si_canonical:hover .si_canonical_again { animation:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_canonical_edge">
+      <rect x="5" y="1.6" width="14" height="20.8" rx="1.85"/>
+    </clipPath>
+    <path id="si_canonical_arc" d="M4.96-1.4A5.15 5.15 0 0 1 4.96 1.4Q4.84 1.78 4.5 1.65L3.7 1.36Q3.41 1.25 3.5 .95A3.63 3.63 0 0 0 3.5-.95Q3.41-1.25 3.7-1.36L4.5-1.65Q4.84-1.78 4.96-1.4Z"/>
+  </defs>
+  <g class="si_canonical_cloth si_canonical_auto">
+    <g class="si_canonical_cloth si_canonical_again">
+      <g clip-path="url(#si_canonical_edge)">
+        <path fill="#F75322" d="M4 1H20V23H4Z"/>
+        <g class="si_canonical_fold si_canonical_auto">
+          <g class="si_canonical_fold si_canonical_again">
+            <path fill="#FFC548" d="M14.1 0H21V8L19 6.4C17.95 4.6 15.25 4.69 14.35 1.6Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_canonical_ring si_canonical_auto" fill="#fff">
+        <g class="si_canonical_ring si_canonical_again">
+          <g transform="rotate(3 12.2 15.3)">
+            <g transform="translate(12.2 15.3)">
+              <use href="#si_canonical_arc"/>
+              <use href="#si_canonical_arc" transform="rotate(120)"/>
+              <use href="#si_canonical_arc" transform="rotate(240)"/>
+            </g>
+            <g class="si_canonical_nodes si_canonical_auto">
+              <g class="si_canonical_nodes si_canonical_again">
+                <circle cx="7.81" cy="15.3" r="1.24"/>
+                <circle cx="14.395" cy="11.5" r="1.24"/>
+                <circle cx="14.395" cy="19.1" r="1.24"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
