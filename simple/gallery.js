@@ -761,5 +761,6 @@ const simpleIcons = {
 "si_criticalrole":{"title":"Critical Role","slug":"criticalrole","hex":"000000","source":"https://critrole.com","group":8,"jelly":"Gem"},
 "si_crowdin":{"title":"Crowdin","slug":"crowdin","hex":"2E3340","source":"https://support.crowdin.com/using-logo/","group":5,"jelly":"Volume"},
 "si_crowdsource":{"title":"Crowdsource","slug":"crowdsource","hex":"4285F4","source":"https://crowdsource.google.com/about/","group":5,"jelly":"Assign"},
-"si_crunchbase":{"title":"Crunchbase","slug":"crunchbase","hex":"0288D1","source":"https://crunchbase.com","group":5,"jelly":"Table"}
+"si_crunchbase":{"title":"Crunchbase","slug":"crunchbase","hex":"0288D1","source":"https://crunchbase.com","group":5,"jelly":"Table"},
+"si_crunchyroll":{"title":"Crunchyroll","slug":"crunchyroll","hex":"FF5E00","source":"https://www.crunchyroll.com","group":2,"jelly":"Flame"}
 }

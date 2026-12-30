@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_crunchyroll" width="128" height="128" viewBox="0 0 24 24" fill="#ff6025">
+  <style>
+    @keyframes si_crunchyroll_orbit {
+      0%,100% { transform:rotate(0) scale(1) }
+      16% { transform:rotate(-15deg) scale(1.02,.925) }
+      44% { transform:rotate(46deg) scale(.956,1.025) }
+      70% { transform:rotate(-8deg) scale(1.015,.978) }
+      87% { transform:rotate(2deg) scale(.993,1.005) }
+    }
+    @keyframes si_crunchyroll_roll {
+      0%,100% { transform:rotate(0) scale(1) }
+      17% { transform:rotate(10deg) scale(.973,.95) }
+      39% { transform:rotate(-31deg) scale(.946,.997) }
+      61% { transform:rotate(21deg) scale(1,.968) }
+      81% { transform:rotate(-5deg) scale(.987,1) }
+    }
+    @keyframes si_crunchyroll_glide {
+      0%,16%,100% { transform:rotate(0) }
+      44% { transform:rotate(-21deg) }
+      69% { transform:rotate(15deg) }
+      86% { transform:rotate(-4deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_crunchyroll_shell { --si_crunchyroll_play:si_crunchyroll_orbit 745ms; transform-origin:12.3px 12.3px }
+      .si_crunchyroll_disc { --si_crunchyroll_play:si_crunchyroll_roll 780ms; transform-origin:13.55px 13.55px }
+      .si_crunchyroll_glint { --si_crunchyroll_play:si_crunchyroll_glide 800ms; transform-origin:13.55px 13.55px }
+      .si_crunchyroll_auto, svg.si_crunchyroll:hover .si_crunchyroll_replay {
+        animation:var(--si_crunchyroll_play) cubic-bezier(.36,0,.26,1)
+      }
+      svg.si_crunchyroll:hover .si_crunchyroll_auto { transform:none !important }
+    }
+  </style>
+  <g class="si_crunchyroll_shell si_crunchyroll_auto">
+    <g class="si_crunchyroll_shell si_crunchyroll_replay">
+      <path d="M22.55 9.24A10.7 10.7 0 1 0 9.24 22.55C9.87 22.74 9.94 21.97 9.39 21.68A9.14 9.14 0 1 1 21.68 9.39C21.97 9.94 22.74 9.87 22.55 9.24Z"/>
+      <g class="si_crunchyroll_disc si_crunchyroll_auto">
+        <g class="si_crunchyroll_disc si_crunchyroll_replay">
+          <path d="M16.32 6.43Q16.98 6.69 16.38 7.07A3.55 3.55 0 1 0 20.47 12.85Q21.12 12.33 21.18 13.05A7.65 7.65 0 1 1 16.32 6.43Z"/>
+          <g class="si_crunchyroll_glint si_crunchyroll_auto">
+            <g class="si_crunchyroll_glint si_crunchyroll_replay">
+              <path fill="#ffcf47" d="M8.37 16.52C8 15.82 8.8 15.26 9.34 15.79C11.66 18.06 14.68 18.4 17.09 16.89C17.76 16.47 18.39 17.19 17.88 17.75C15.25 20.6 10.27 20.08 8.37 16.52Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
