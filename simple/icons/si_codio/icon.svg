@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_codio">
+  <style>
+    .si_codio_frame { --si_codio_move: si_codio_click; transform-origin: 12px 12px }
+    .si_codio_base { --si_codio_move: si_codio_open_base; transform-origin: 2.85px 17.05px }
+    .si_codio_cap { --si_codio_move: si_codio_open_cap; transform-origin: 2.85px 6.95px }
+    .si_codio_glint { --si_codio_move: si_codio_shine; transform-origin: 7.08px 5.89px }
+    .si_codio_load > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_codio_load, svg.si_codio:hover .si_codio_load > g {
+        animation: var(--si_codio_move) .8s cubic-bezier(.42,0,.24,1)
+      }
+      svg.si_codio:hover .si_codio_load { transform: none !important }
+    }
+    @keyframes si_codio_click {
+      0%, 94%, 100% { transform: none }
+      19% { transform: translateX(.62px) scale(1.06,.9) }
+      40% { transform: scale(.98,1.025) }
+      54% { transform: scale(1.035,.96) }
+      72% { transform: scale(.99,1.018) }
+    }
+    @keyframes si_codio_open_base {
+      0%, 87%, 100% { transform: rotate(-30deg) scaleY(1) skewX(0deg) rotate(30deg) }
+      14% { transform: rotate(-30deg) scaleY(.58) skewX(-11deg) rotate(30deg) }
+      38% { transform: rotate(-30deg) scaleY(1.065) skewX(2deg) rotate(30deg) }
+      54% { transform: rotate(-30deg) scaleY(.91) skewX(-2deg) rotate(30deg) }
+      71% { transform: rotate(-30deg) scaleY(1.025) skewX(.6deg) rotate(30deg) }
+    }
+    @keyframes si_codio_open_cap {
+      0%, 94%, 100% { transform: rotate(30deg) scaleY(1) skewX(0deg) rotate(-30deg) }
+      23% { transform: rotate(30deg) scaleY(.55) skewX(13deg) rotate(-30deg) }
+      49% { transform: rotate(30deg) scaleY(1.095) skewX(-2deg) rotate(-30deg) }
+      64% { transform: rotate(30deg) scaleY(.91) skewX(2deg) rotate(-30deg) }
+      79% { transform: rotate(30deg) scaleY(1.02) skewX(-.5deg) rotate(-30deg) }
+    }
+    @keyframes si_codio_shine {
+      0%, 100% { transform: none }
+      30% { transform: translate(-.6px,.35px) scale(.57) }
+      61% { transform: translate(1.97px,-1.14px) scale(1.14) }
+      80% { transform: translate(-.36px,.21px) scale(.93) }
+    }
+  </style>
+  <g class="si_codio_load si_codio_frame">
+    <g>
+      <path fill="#2996F8" d="M2.85 6.95 3.26 6.83 7.94 9.29 8.01 9.57Q7.7 9.75 7.7 10.11V13.89Q7.7 14.25 8.01 14.43L7.94 14.71 3.26 17.17 2.85 17.05Z"/>
+      <g class="si_codio_load si_codio_base">
+        <g>
+          <path fill="#326FF0" d="M2.85 17.05 7.7 14.25 11.56 16.48Q12 16.73 12.44 16.48L16.3 14.25Q16.74 14 17.18 14.25L20.85 16.37C21.43 16.71 21.43 17.29 20.85 17.63L12.81 22.27Q12 22.74 11.19 22.27L3.73 17.96Q2.85 17.45 2.85 17.05Z"/>
+        </g>
+      </g>
+      <g class="si_codio_load si_codio_cap">
+        <g>
+          <path fill="#51C6FC" d="M2.85 6.95Q2.85 6.55 3.73 6.04L11.19 1.73Q12 1.26 12.81 1.73L20.85 6.37C21.43 6.71 21.43 7.29 20.85 7.63L17.18 9.75Q16.74 10 16.3 9.75L12.44 7.52Q12 7.27 11.56 7.52L7.7 9.75Z"/>
+          <g class="si_codio_load si_codio_glint">
+            <g>
+              <path d="M6.03 6.5 8.13 5.28" fill="none" stroke="#fff" stroke-width="1.28" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
