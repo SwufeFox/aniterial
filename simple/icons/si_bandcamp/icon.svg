@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bandcamp">
+  <style>
+    .si_bandcamp_body,.si_bandcamp_band{transform-origin:12px 12px}
+    .si_bandcamp_glint{transform-origin:8.8px 9.45px}
+    @keyframes si_bandcamp_lean{
+      0%,100%{transform:none}
+      17%{transform:skewX(14deg) scale(.98,.86)}
+      41%{transform:skewX(-8deg) scale(.966,1.09)}
+      64%{transform:skewX(3.8deg) scale(1,.962)}
+      83%{transform:skewX(-1.5deg) scale(.998,1.014)}
+    }
+    @keyframes si_bandcamp_sweep{
+      0%{transform:translateX(-20.4px)}
+      17%{transform:translateX(-21.1px);animation-timing-function:cubic-bezier(.42,0,.28,1)}
+      70%{transform:translateX(.78px)}
+      86%{transform:translateX(-.21px)}
+      100%{transform:none}
+    }
+    @keyframes si_bandcamp_flash{
+      0%,100%{transform:none}
+      25%{transform:translate(-.51px,.94px) scale(.8)}
+      40%,56%{transform:translate(-1.45px,2.64px) scale(0)}
+      77%{transform:translate(.18px,-.33px) scale(1.14)}
+      89%{transform:translate(-.08px,.15px) scale(.94)}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .si_bandcamp_body,svg.si_bandcamp:hover .si_bandcamp_body>g{animation:si_bandcamp_lean .76s ease-in-out}
+      .si_bandcamp_band,svg.si_bandcamp:hover .si_bandcamp_band>g{animation:si_bandcamp_sweep .8s ease-in-out}
+      .si_bandcamp_glint,svg.si_bandcamp:hover .si_bandcamp_glint>g{animation:si_bandcamp_flash .8s ease-in-out}
+      .si_bandcamp_body>g,.si_bandcamp_band>g,.si_bandcamp_glint>g{transform-origin:inherit}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bandcamp_silhouette">
+      <path d="M8.62 6H21.5C22.3 6 22.8 6.85 22.4 7.57L17.2 16.97Q16.63 18 15.38 18H2.5C1.7 18 1.2 17.15 1.6 16.43L6.8 7.03Q7.37 6 8.62 6Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_bandcamp_body"><g>
+    <g clip-path="url(#si_bandcamp_silhouette)">
+      <path fill="#109fd7" d="M0 4H24V20H0Z"/>
+      <g class="si_bandcamp_band"><g>
+        <path fill="#7ce3f7" d="M14.3 4h5.4l-8.8 16H5.5Zm20.4 0h5.4l-8.8 16h-5.4Zm20.4 0h5.4l-8.8 16h-5.4Z"/>
+      </g></g>
+      <g class="si_bandcamp_glint"><g>
+        <path d="M8.1 10.7L9.5 8.2" fill="none" stroke="#fff" stroke-width="1.38" stroke-linecap="round"/>
+      </g></g>
+    </g>
+  </g></g>
+</svg>
