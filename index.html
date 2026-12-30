@@ -235,6 +235,7 @@ if(simpleMode){
  document.title='Simple Icons · Aniterial'
  el('q').placeholder='搜索品牌、别名或色号'
  el('q').setAttribute('aria-label',el('q').placeholder)
+ el('detail').setAttribute('aria-describedby','officialName')
  $('aside h2[data-i=folder]').lastChild.textContent='品牌原色'
  $('nav').setAttribute('aria-label','按品牌原色筛选')
 }
@@ -770,9 +771,11 @@ const brandKeywords={
  americanairlines:'美国航空 美航',ana:'全日空 全日本空输 全日空航空公司',americanexpress:'美国运通 Amex',
  amd:'超微半导体',amg:'梅赛德斯AMG 奔驰AMG',animalplanet:'动物星球',anta:'安踏',antdesign:'蚂蚁设计'
 }
+const brandTitleCounts=new Map()
 for(const [i,n] of names.entries()){
  if(simpleMode){
   const {title:label,group,hex,slug,aliases}=simpleIcons[n]
+  brandTitleCounts.set(label,(brandTitleCounts.get(label)||0)+1)
   const keywords=brandKeywords[slug]?.split(' ')||[]
   const prefix=label.split(' ',1)[0]
   if(brandPrefixes.has(prefix))keywords.push(brandPrefixes.get(prefix)+label.slice(prefix.length))
@@ -897,7 +900,9 @@ function render(){
  for(const n of shown){
   const b=document.createElement('button')
   b.className='tile'+(saved.has(n)?' saved':'')
-  b.setAttribute('aria-label',title(n))
+  // The Simple Icons catalog includes distinct brands sharing a display name.
+  if(simpleMode&&brandTitleCounts.get(title(n))>1)b.title=title(n)+' · '+simpleIcons[n].slug
+  b.setAttribute('aria-label',b.title||title(n))
   b.innerHTML='<img alt="" loading="lazy"><span></span>'
   b.lastChild.textContent=title(n)
   const img=b.firstChild
