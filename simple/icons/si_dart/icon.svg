@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dart" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dart_kite { transform-origin: 12px 12px }
+    .si_dart_sky, .si_dart_sea { transform-origin: 5.3px 5.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dart_auto.si_dart_kite, svg.si_dart:hover .si_dart_replay.si_dart_kite { animation: si_dart_snap .8s ease-in-out }
+      .si_dart_auto.si_dart_sky, svg.si_dart:hover .si_dart_replay.si_dart_sky { animation: si_dart_fold .8s ease-in-out }
+      .si_dart_auto.si_dart_sea, svg.si_dart:hover .si_dart_replay.si_dart_sea { animation: si_dart_turn .8s ease-in-out }
+    }
+    @keyframes si_dart_snap {
+      0%, 100% { transform: rotate(0deg) scale(1) }
+      24% { transform: rotate(-9deg) scale(.91,.82) }
+      47% { transform: rotate(3deg) scale(.985,1.035) }
+      66% { transform: rotate(-1.5deg) scale(1.025,.965) }
+      84% { transform: rotate(.45deg) scale(.993,1.01) }
+    }
+    @keyframes si_dart_fold {
+      0%, 88%, 100% { transform: rotate(45deg) scaleY(1) rotate(-45deg) }
+      20% { transform: rotate(55deg) scaleY(.31) rotate(-45deg) }
+      45% { transform: rotate(45deg) scaleY(1.065) rotate(-45deg) }
+      64% { transform: rotate(46deg) scaleY(.91) rotate(-45deg) }
+    }
+    @keyframes si_dart_turn {
+      0%, 7%, 97%, 100% { transform: rotate(45deg) scaleY(1) rotate(-45deg) }
+      31% { transform: rotate(36deg) scaleY(.23) rotate(-45deg) }
+      56% { transform: rotate(45deg) scaleY(1.075) rotate(-45deg) }
+      73% { transform: rotate(43.5deg) scaleY(.9) rotate(-45deg) }
+      87% { transform: rotate(45deg) scaleY(1.025) rotate(-45deg) }
+    }
+  </style>
+  <g class="si_dart_auto si_dart_kite">
+    <g class="si_dart_replay si_dart_kite">
+      <g class="si_dart_auto si_dart_sky">
+        <g class="si_dart_replay si_dart_sky">
+          <path fill="#125AC6" d="M4.97 4.97Q5.3 4.64 5.9 4.34L10.8 1.89C12.02 1.28 13.19 1.48 14.16 2.45L15.16 3.45 12.8 6.8H5.4Z"/>
+          <path fill="#168DF4" d="M5.3 5.3H10.4Q11.6 5.3 12.45 4.45L14.3 2.59 21.55 9.84Q22.4 10.69 22.4 11.89V16.55Q22.4 18.3 20.65 18.3H19.1Q18.3 18.3 18.3 19.1V19.8L5.3 6.8Z"/>
+        </g>
+      </g>
+      <g class="si_dart_auto si_dart_sea">
+        <g class="si_dart_replay si_dart_sea">
+          <path fill="#125AC6" d="M5.3 4.7Q5.1 4.84 4.97 4.97Q4.64 5.3 4.34 5.9L1.89 10.8C1.28 12.02 1.48 13.19 2.45 14.16L6.2 17.91 6.2 7.3 5.3 5.3Z"/>
+          <path fill="#46D3FF" d="M5.3 5.3 18.3 18.3V20.65Q18.3 22.4 16.55 22.4H11.89Q10.69 22.4 9.84 21.55L5.3 17.01Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
