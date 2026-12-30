@@ -855,5 +855,6 @@ const simpleIcons = {
 "si_devuan":{"title":"Devuan","slug":"devuan","hex":"004489","source":"https://git.devuan.org/devuan/documentation/src/commit/f4931e70e17f043c2824d591bba7c7f70ed583b6/art/graphics/logo/devuan-emblem.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Send"},
 "si_dgraph":{"title":"Dgraph","slug":"dgraph","hex":"E50695","source":"https://dgraph.io","group":7,"jelly":"Branch"},
 "si_dhl":{"title":"DHL","slug":"dhl","hex":"FFCC00","source":"https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html","guidelines":"https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html","group":3,"jelly":"Board"},
-"si_diagramsdotnet":{"title":"diagrams.net","slug":"diagramsdotnet","hex":"F08705","source":"https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg","aliases":{"aka":["draw.io"]},"group":2,"jelly":"Priority"}
+"si_diagramsdotnet":{"title":"diagrams.net","slug":"diagramsdotnet","hex":"F08705","source":"https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg","aliases":{"aka":["draw.io"]},"group":2,"jelly":"Priority"},
+"si_dialogflow":{"title":"Dialogflow","slug":"dialogflow","hex":"FF9800","source":"https://dialogflow.cloud.google.com","group":2,"jelly":"Folder"}
 }

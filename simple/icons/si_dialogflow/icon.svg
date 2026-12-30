@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dialogflow" width="128" height="128" viewBox="0 0 24 24">
+  <title>Dialogflow</title>
+  <style>
+    .si_dialogflow_bubble {
+      --si_dialogflow_motion: si_dialogflow_reply;
+      transform-origin: 12px 12px;
+    }
+    .si_dialogflow_lid {
+      --si_dialogflow_motion: si_dialogflow_open;
+      transform-origin: 12px 1.5px;
+    }
+    .si_dialogflow_tail {
+      --si_dialogflow_motion: si_dialogflow_flick;
+      transform-origin: 12px 20.52px;
+    }
+    .si_dialogflow_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dialogflow_load, svg.si_dialogflow:hover .si_dialogflow_replay {
+        animation: var(--si_dialogflow_motion) 800ms cubic-bezier(.33,0,.2,1);
+      }
+      svg.si_dialogflow:hover .si_dialogflow_load { transform: none !important }
+    }
+    @keyframes si_dialogflow_reply {
+      0%, 93%, 100% { transform: none }
+      17% { transform: translateY(1.18px) scale(1.09,.86) }
+      39% { transform: translateY(-.57px) scale(.945,1.01) }
+      60% { transform: translateY(.46px) scale(1.04,.95) }
+      77% { transform: translateY(-.18px) scale(.984,1.012) }
+    }
+    @keyframes si_dialogflow_open {
+      0%, 95%, 100% { transform: none }
+      18% { transform: scaleY(.96) }
+      36% { transform: rotate(-5deg) scale(1.035,.71) }
+      52% { transform: rotate(2.5deg) scale(.98,.87) }
+      64% { transform: scaleY(1.01) }
+      79% { transform: rotate(-1.5deg) scaleY(.93) }
+    }
+    @keyframes si_dialogflow_flick {
+      0%, 8%, 100% { transform: none }
+      24% { transform: skewY(25deg) }
+      45% { transform: skewY(-12deg) }
+      64% { transform: skewY(8deg) }
+      81% { transform: skewY(-3deg) }
+    }
+  </style>
+  <g class="si_dialogflow_bubble si_dialogflow_load">
+    <g class="si_dialogflow_replay">
+      <g class="si_dialogflow_lid si_dialogflow_load">
+        <g class="si_dialogflow_replay">
+          <path fill="#ffbe29" d="M10.72 1.84Q12 1.14 13.28 1.84L19.65 5.34C20.54 5.83 20.54 6.57 19.65 7.06L12.96 10.74Q12 11.26 11.04 10.74L4.35 7.06C3.46 6.57 3.46 5.83 4.35 5.34Z"/>
+          <path fill="none" stroke="#ffecb6" stroke-width="1.38" stroke-linecap="round" d="M12.06 8.02 16.35 5.66"/>
+        </g>
+      </g>
+      <g fill="#ff9800">
+        <g class="si_dialogflow_tail si_dialogflow_load">
+          <g class="si_dialogflow_replay">
+            <path d="M7.55 15.62V21.74C7.55 22.39 8.13 22.68 8.71 22.35L12 20.52 12.65 19.66V15.62Z"/>
+          </g>
+        </g>
+        <path d="M12 12.91Q11.63 12.91 11.24 12.7L4.27 8.87C3.69 8.55 3.4 8.86 3.4 9.46V14.48Q3.4 15.76 4.59 16.41L7.14 17.83Q7.55 18.06 7.55 18.51L9.48 18.9 12.66 19.64V13.61Z"/>
+      </g>
+      <path fill="#fa720c" d="M12 12.91Q12.37 12.91 12.76 12.7L19.73 8.87C20.31 8.55 20.6 8.86 20.6 9.46V14.48Q20.6 15.76 19.41 16.41L12 20.52Z"/>
+    </g>
+  </g>
+</svg>
