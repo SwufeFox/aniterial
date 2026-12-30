@@ -909,5 +909,6 @@ const simpleIcons = {
 "si_dropbox":{"title":"Dropbox","slug":"dropbox","hex":"0061FF","source":"https://www.dropbox.com/branding","group":5,"jelly":"Database"},
 "si_drupal":{"title":"Drupal","slug":"drupal","hex":"0678BE","source":"https://www.drupal.org/about/media-kit/logos","group":5,"jelly":"Send"},
 "si_dsautomobiles":{"title":"DS Automobiles","slug":"dsautomobiles","hex":"1D1717","source":"https://www.stellantis.com/en/brands/ds","group":8,"jelly":"Gem"},
-"si_dts":{"title":"DTS","slug":"dts","hex":"F98B2B","source":"https://xperi.com/brands/dts/","guidelines":"https://xperi.com/terms-conditions/","group":2,"jelly":"Volume"}
+"si_dts":{"title":"DTS","slug":"dts","hex":"F98B2B","source":"https://xperi.com/brands/dts/","guidelines":"https://xperi.com/terms-conditions/","group":2,"jelly":"Volume"},
+"si_dtube":{"title":"DTube","slug":"dtube","hex":"F01A30","source":"https://github.com/dtube/about/blob/bb688ac6588bb6e664f61c0e10f03c51f577444b/img/kit/Logo_Black_D.svg","group":1,"jelly":"Stop"}
 }

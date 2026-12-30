@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dtube" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dtube_body { transform-origin: 9.35px 12px }
+    .si_dtube_play { transform-origin: 9.45px 12px }
+    .si_dtube_dot { transform-origin: 20.4px 18.3px }
+    @keyframes si_dtube_press {
+      0%, 100% { transform: none }
+      17% { transform: translateX(-.25px) scale(.93,1.05) }
+      37% { transform: translateX(.14px) scale(1.055,.94) }
+      57% { transform: scale(.975,1.033) }
+      77% { transform: scale(1.012,.99) }
+    }
+    @keyframes si_dtube_start {
+      0%, 100% { transform: none }
+      16% { transform: translateX(-.85px) scale(.72,.82) }
+      33% { transform: translateX(.98px) scale(1.15,1.08) }
+      52% { transform: translateX(-.25px) scale(.94,1.03) }
+      72% { transform: translateX(.13px) scale(1.035,.99) }
+    }
+    @keyframes si_dtube_pop {
+      0%, 28%, 100% { transform: none }
+      37% { transform: translateY(.6px) scale(1.15,.71) }
+      45% { transform: translate(.4px,-1.55px) scale(.83,1.22) }
+      56% { transform: translate(.54px,-3px) scale(1.09,1.05) }
+      68% { transform: translate(.12px,-.65px) scale(.91,1.14) }
+      73% { transform: translateY(.4px) scale(1.15,.81) }
+      85% { transform: translateY(-.5px) scale(.96,1.07) }
+      94% { transform: translateY(.11px) scale(1.05,.95) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dtube_body.si_dtube_load, svg.si_dtube:hover .si_dtube_body.si_dtube_replay {
+        animation: si_dtube_press .74s ease-in-out
+      }
+      .si_dtube_play.si_dtube_load, svg.si_dtube:hover .si_dtube_play.si_dtube_replay {
+        animation: si_dtube_start .74s ease-in-out
+      }
+      .si_dtube_dot.si_dtube_load, svg.si_dtube:hover .si_dtube_dot.si_dtube_replay {
+        animation: si_dtube_pop .8s ease-in-out
+      }
+      svg.si_dtube:hover .si_dtube_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_dtube_face" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="#fff" d="M3.35 3.6H9.3C14.15 3.6 17.2 6.88 17.2 12S14.15 20.4 9.3 20.4H3.35A1.85 1.85 0 0 1 1.5 18.55V5.45A1.85 1.85 0 0 1 3.35 3.6Z"/>
+      <g class="si_dtube_play si_dtube_load">
+        <g class="si_dtube_play si_dtube_replay">
+          <path fill="#000" d="M6.65 8.88C6.65 8.17 7.41 7.73 8.01 8.09L13.37 11.22C13.98 11.58 13.98 12.42 13.37 12.78L8.01 15.91C7.41 16.27 6.65 15.83 6.65 15.12Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g fill="#fb3553">
+    <g class="si_dtube_body si_dtube_load">
+      <g class="si_dtube_body si_dtube_replay">
+        <g mask="url(#si_dtube_face)">
+          <path d="M1 3H18V21H1Z"/>
+          <path fill="#de103c" d="M1 19.85C5.65 17.45 13.2 19.12 18 11.78V21H1Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_dtube_dot si_dtube_load">
+      <g class="si_dtube_dot si_dtube_replay">
+        <circle cx="20.4" cy="18.3" r="2.1"/>
+      </g>
+    </g>
+  </g>
+</svg>
