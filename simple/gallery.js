@@ -271,5 +271,6 @@ const simpleIcons = {
 "si_apachejmeter":{"title":"Apache JMeter","slug":"apachejmeter","hex":"D22128","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Music"},
 "si_apachekafka":{"title":"Apache Kafka","slug":"apachekafka","hex":"231F20","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":8,"jelly":"Workflow"},
 "si_apachekylin":{"title":"Apache Kylin","slug":"apachekylin","hex":"F09D13","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"},
-"si_apachelucene":{"title":"Apache Lucene","slug":"apachelucene","hex":"019B8F","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Search"}
+"si_apachelucene":{"title":"Apache Lucene","slug":"apachelucene","hex":"019B8F","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Search"},
+"si_apachemaven":{"title":"Apache Maven","slug":"apachemaven","hex":"C71A36","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Checkpoint"}
 }
