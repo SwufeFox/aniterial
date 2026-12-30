@@ -204,5 +204,6 @@ const simpleIcons = {
 "si_alfred":{"title":"Alfred","slug":"alfred","hex":"5C1F87","source":"https://www.alfredapp.com","group":6,"jelly":"Moon"},
 "si_algolia":{"title":"Algolia","slug":"algolia","hex":"003DFF","source":"https://algolia.frontify.com/d/1AZwVNcFZiu7/style-guide#/basics/algolia-logo","guidelines":"https://algolia.frontify.com/d/1AZwVNcFZiu7/style-guide","group":5,"jelly":"Globe"},
 "si_algorand":{"title":"Algorand","slug":"algorand","hex":"000000","source":"https://www.algorand.com/about/media-kit","guidelines":"https://algorand.com/about/media-kit","group":8,"jelly":"Expand"},
-"si_alibabadotcom":{"title":"Alibaba.com","slug":"alibabadotcom","hex":"FF6A00","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Tag"}
+"si_alibabadotcom":{"title":"Alibaba.com","slug":"alibabadotcom","hex":"FF6A00","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Tag"},
+"si_alienware":{"title":"Alienware","slug":"alienware","hex":"541BAE","source":"https://www.dell.com/en-us/gaming/alienware","group":6,"jelly":"Agent"}
 }
