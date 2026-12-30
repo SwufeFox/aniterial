@@ -2009,5 +2009,6 @@ const gallery = {
   "mi_nearby_off": [5, "nearby_off"],
   "mi_spatial_tracking": [5, "spatial_tracking"],
   "mi_density_large": [2, "density_large"],
-  "mi_density_medium": [2, "density_medium"]
+  "mi_density_medium": [2, "density_medium"],
+  "mi_density_small": [2, "density_small"]
 }
