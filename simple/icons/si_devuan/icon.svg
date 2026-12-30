@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_devuan" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_devuan_flick, .si_devuan_reflick { transform-origin: 12px 11.5px }
+    .si_devuan_ink, .si_devuan_reink { transform-origin: 20px 11px }
+    @keyframes si_devuan_write {
+      0% { stroke-dashoffset: 79 }
+      58%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_devuan_flick {
+      0% { transform: translate(-.3px,.8px) rotate(-5deg) scale(.8,.72) }
+      38% { transform: translate(.4px,-.1px) rotate(2deg) scale(1.01,.87) }
+      63% { transform: translate(-.16px,.14px) rotate(-1.7deg) scale(1.02,1.05) }
+      82% { transform: rotate(.9deg) scale(.98,.96) }
+      100% { transform: none }
+    }
+    @keyframes si_devuan_ink {
+      0%, 14% { transform: translateY(-5.7px) rotate(2deg) }
+      55% { transform: translateY(2.8px) rotate(-8deg) }
+      74% { transform: translateY(-.94px) rotate(3deg) }
+      89% { transform: translateY(.31px) rotate(-1deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_devuan_pen, svg.si_devuan:hover .si_devuan_repen { animation: si_devuan_write 800ms cubic-bezier(.36,.04,.25,1) }
+      .si_devuan_flick, svg.si_devuan:hover .si_devuan_reflick { animation: si_devuan_flick 740ms ease-in-out }
+      .si_devuan_ink, svg.si_devuan:hover .si_devuan_reink { animation: si_devuan_ink 800ms ease-in-out }
+      svg.si_devuan:hover .si_devuan_flick, svg.si_devuan:hover .si_devuan_ink { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_devuan_contour">
+      <path d="M1.6 1.9C12.82 3.17 22.4 7.66 22.4 11.33C22.4 14.95 14.29 19.22 4.53 22.02A2.2 2.2 0 0 1 3.43 17.66C12.1 15.9 18.45 12.96 18.45 10.41C18.45 7.84 12.57 5.08 1.6 1.9Z"/>
+    </clipPath>
+    <mask id="si_devuan_sweep" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_devuan_pen">
+        <path class="si_devuan_repen" d="M1.6 1.9C11.52 3.86 20.4 7.41 20.4 10.9C20.4 14.32 11.45 18.07 3.98 19.84" pathLength="100" stroke-dasharray="102 110" stroke-linecap="round" stroke-width="5.6" stroke="white" fill="none"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_devuan_flick">
+    <g class="si_devuan_reflick">
+      <g clip-path="url(#si_devuan_contour)" mask="url(#si_devuan_sweep)">
+        <path fill="#106BF4" d="M0 0H24V24H0Z"/>
+        <g class="si_devuan_ink">
+          <path class="si_devuan_reink" fill="#329DFF" d="M-5-12H30V5H24C22.4 11.54 19.94 14.16 17.9 12.04L-5 8.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -851,5 +851,6 @@ const simpleIcons = {
 "si_devexpress":{"title":"DevExpress","slug":"devexpress","hex":"FF7200","source":"https://www.devexpress.com/aboutus/","group":2,"jelly":"Tools"},
 "si_deviantart":{"title":"DeviantArt","slug":"deviantart","hex":"05CC47","source":"https://help.deviantart.com/21","group":4,"jelly":"Activity"},
 "si_devpost":{"title":"Devpost","slug":"devpost","hex":"003E54","source":"https://github.com/challengepost/supportcenter/blob/e40066cde2ed25dc14c0541edb746ff8c6933114/images/devpost-icon-rgb.svg","group":5,"jelly":"Gem"},
-"si_devrant":{"title":"devRant","slug":"devrant","hex":"F99A66","source":"https://devrant.com","group":2,"jelly":"Tag"}
+"si_devrant":{"title":"devRant","slug":"devrant","hex":"F99A66","source":"https://devrant.com","group":2,"jelly":"Tag"},
+"si_devuan":{"title":"Devuan","slug":"devuan","hex":"004489","source":"https://git.devuan.org/devuan/documentation/src/commit/f4931e70e17f043c2824d591bba7c7f70ed583b6/art/graphics/logo/devuan-emblem.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Send"}
 }
