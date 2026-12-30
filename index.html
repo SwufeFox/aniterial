@@ -718,16 +718,22 @@ const brandKeywords={
  xiaohongshu:'小红书 rednote',xiaomi:'小米',huawei:'华为',oneplus:'一加',honor:'荣耀',lenovo:'联想',dji:'大疆',gitee:'码云',
  android:'安卓',googlechrome:'谷歌浏览器',googlephotos:'谷歌相册',googledrive:'谷歌云端硬盘',googlemaps:'谷歌地图',
  googleanalytics:'谷歌分析',googlesheets:'谷歌表格 谷歌电子表格',googledocs:'谷歌文档',googleslides:'谷歌幻灯片 谷歌演示文稿',
- googletranslate:'谷歌翻译',googlecloud:'谷歌云',gmail:'谷歌邮箱 Google Mail',googleplay:'谷歌应用商店',googlegemini:'谷歌双子座',
+ googletranslate:'谷歌翻译',googlecloud:'谷歌云',gmail:'谷歌邮箱 GoogleMail',googleplay:'谷歌应用商店',googlegemini:'谷歌双子座',
  python:'蟒蛇',cplusplus:'cpp',dotnet:'dotnet',applepay:'苹果支付',netflix:'网飞',paypal:'贝宝',mastercard:'万事达',
- firefox:'火狐',firefoxbrowser:'火狐浏览器',ubuntu:'乌班图',facebook:'脸书',x:'twitter 推特',deepl:'翻译',dropbox:'网盘'
+ firefox:'火狐',firefoxbrowser:'火狐浏览器',ubuntu:'乌班图',facebook:'脸书',x:'twitter 推特',deepl:'翻译',dropbox:'网盘',
+ meituan:'美团',abbott:'雅培',abbvie:'艾伯维',accenture:'埃森哲',acer:'宏碁',acura:'讴歌',activision:'动视',
+ adblock:'广告拦截',adblockplus:'广告拦截',adguard:'广告拦截',adidas:'阿迪达斯',agora:'声网',
+ aeroflot:'俄罗斯航空 俄航',aeromexico:'墨西哥航空',aircanada:'加拿大航空 加航',airchina:'中国国际航空 中国国航 国航',
+ airfrance:'法国航空 法航',airindia:'印度航空',airserbia:'塞尔维亚航空',airtransat:'越洋航空',airasia:'亚洲航空 亚航',
+ airbnb:'爱彼迎',airbus:'空中客车 空客',airplayaudio:'苹果隔空播放 音频投送',airplayvideo:'苹果隔空播放 视频投屏'
 }
 for(const [i,n] of names.entries()){
  if(simpleMode){
   const {title:label,group,hex,slug,aliases}=simpleIcons[n]
-  const exact=[slug,label,...aliasNames(aliases)].map(normalize)
+  const keywords=brandKeywords[slug]?.split(' ')||[]
+  const exact=[slug,label,...aliasNames(aliases),...keywords].map(normalize)
   const family=label.startsWith('Google ')?'谷歌':''
-  const terms=[...exact,...[n,'#'+hex,groups[group][0],family,brandKeywords[slug]||''].map(normalize)]
+  const terms=[...exact,...[n,'#'+hex,groups[group][0],family].map(normalize)]
   meta[n]={label,group,position:i,terms,exact}
   continue
  }
