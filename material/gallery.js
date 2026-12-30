@@ -2080,5 +2080,6 @@ const gallery = {
   "mi_pix": [2, "pix"],
   "mi_publish": [2, "publish"],
   "mi_published_with_changes": [2, "published_with_changes"],
-  "mi_unpublished": [2, "unpublished"]
+  "mi_unpublished": [2, "unpublished"],
+  "mi_auto_delete": [2, "auto_delete"]
 }

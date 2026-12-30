@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_auto_delete" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_auto_delete_bin { transform-origin: 9px 18.8px; --mi_auto_delete_move: mi_auto_delete_squash }
+    .mi_auto_delete_lid { transform-origin: 9px 4.8px; --mi_auto_delete_move: mi_auto_delete_hop }
+    .mi_auto_delete_dial { transform-origin: 16.35px 16.35px; --mi_auto_delete_move: mi_auto_delete_ring }
+    .mi_auto_delete_hour { transform-origin: 16.35px 16.35px; --mi_auto_delete_move: mi_auto_delete_tock }
+    .mi_auto_delete_minute { transform-origin: 16.35px 16.35px; --mi_auto_delete_move: mi_auto_delete_tick }
+    .mi_auto_delete_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_auto_delete_part, svg.mi_auto_delete:hover .mi_auto_delete_part > g {
+        animation: var(--mi_auto_delete_move) 800ms cubic-bezier(.31,.02,.22,1);
+      }
+    }
+    @keyframes mi_auto_delete_tick {
+      0% { transform: rotate(0deg) }
+      9% { transform: rotate(-24deg) }
+      22% { transform: rotate(90deg) }
+      33% { transform: rotate(181deg) }
+      44% { transform: rotate(270deg) }
+      55% { transform: rotate(375deg) }
+      65% { transform: rotate(354deg) }
+      76% { transform: rotate(362deg) }
+      88%,100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_auto_delete_tock {
+      0%,9% { transform: rotate(0deg) }
+      18% { transform: rotate(-32deg) }
+      45% { transform: rotate(-12deg) }
+      59% { transform: rotate(13deg) }
+      71% { transform: rotate(-5deg) }
+      81% { transform: rotate(2deg) }
+      93%,100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_auto_delete_ring {
+      0%,100% { transform: none }
+      10% { transform: translateY(.22px) scale(1.025,.94) }
+      27% { transform: translateY(-.26px) scale(.98,1.03) }
+      45% { transform: translateY(.3px) scale(1.04,.91) }
+      56% { transform: translateY(-.66px) scale(1.055,1.085) }
+      68% { transform: translateY(.26px) scale(1.03,.95) }
+      81% { transform: translateY(-.14px) scale(.99,1.025) }
+      94% { transform: none }
+    }
+    @keyframes mi_auto_delete_squash {
+      0%,39%,100% { transform: none }
+      51% { transform: scale(1.045,.92) }
+      60% { transform: scale(.975,1.035) }
+      70% { transform: scale(1.075,.86) }
+      80% { transform: scale(.97,1.04) }
+      91% { transform: scale(1.015,.98) }
+    }
+    @keyframes mi_auto_delete_hop {
+      0%,40%,100% { transform: none }
+      51% { transform: translateY(.85px) rotate(-3deg) }
+      59% { transform: translateY(-.42px) rotate(8deg) }
+      65% { transform: translateY(-.3px) rotate(-7deg) }
+      71% { transform: translateY(1.62px) scale(1.04,.91) }
+      81% { transform: translateY(-.35px) rotate(3deg) }
+      91% { transform: translateY(.23px) rotate(-1.4deg) }
+    }
+  </style>
+  <g fill="#FF4769">
+    <g class="mi_auto_delete_part mi_auto_delete_bin">
+      <g>
+        <path d="M3.17 7.97H14.83Q15.55 7.97 15.48 8.7L14.69 15.58C14.48 17.6 13.19 18.8 11.11 18.8H6.89C4.81 18.8 3.52 17.6 3.31 15.58L2.52 8.7Q2.45 7.97 3.17 7.97Z"/>
+        <path d="M5.78 10.54 6.08 15.25M9.32 10.54 9.02 15.25" fill="none" stroke="#FFF" stroke-width="1.58" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g class="mi_auto_delete_part mi_auto_delete_lid">
+      <g>
+        <path d="M2.82 3.57H6.07C6.15 2.58 6.9 1.96 7.91 1.96H10.09C11.1 1.96 11.85 2.58 11.93 3.57H15.18A1.32 1.32 0 0 1 15.18 6.21H2.82A1.32 1.32 0 0 1 2.82 3.57Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_auto_delete_part mi_auto_delete_dial" fill="#DE1A4F">
+    <g>
+      <circle cx="16.35" cy="16.35" r="6.15"/>
+      <circle cx="16.35" cy="16.35" r="4.74" fill="#FFF5F7"/>
+      <g fill="none" stroke="#DE1A4F" stroke-width="1.44" stroke-linecap="round">
+        <g class="mi_auto_delete_part mi_auto_delete_hour">
+          <g><path d="M16.35 16.35 18.44 17.56"/></g>
+        </g>
+        <g class="mi_auto_delete_part mi_auto_delete_minute">
+          <g><path d="M16.35 16.35V13.26"/></g>
+        </g>
+      </g>
+      <circle cx="16.35" cy="16.35" r=".85"/>
+    </g>
+  </g>
+</svg>
