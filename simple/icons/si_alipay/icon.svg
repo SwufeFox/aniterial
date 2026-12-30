@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_alipay">
+  <style>
+    @keyframes si_alipay_press {
+      0%,48%,100% { transform: none }
+      12% { transform: translateY(.65px) scale(1.055,.89) }
+      27% { transform: translateY(-.3px) scale(.957,1.045) }
+      39% { transform: scale(1.018,.98) }
+      63% { transform: translateX(-.28px) scale(.985,1.016) }
+      80% { transform: translateX(.36px) scale(1.03,.968) }
+      90% { transform: translateX(-.09px) scale(.993,1.009) }
+    }
+    @keyframes si_alipay_across {
+      0% { transform: scaleX(.12) }
+      20% { transform: scaleX(1.073) }
+      32%,100% { transform: none }
+    }
+    @keyframes si_alipay_down {
+      0%,10% { transform: scaleY(0) }
+      28% { transform: scaleY(1.055) }
+      37%,100% { transform: none }
+    }
+    @keyframes si_alipay_turn {
+      0%,22% { transform: scaleX(0) }
+      38% { transform: scaleX(1.022) }
+      44%,100% { transform: none }
+    }
+    @keyframes si_alipay_curl {
+      0%,36% { stroke-dashoffset: 104 }
+      60%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_alipay_flow {
+      0%,57% { stroke-dashoffset: 104 }
+      80%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_alipay_flick {
+      0%,62%,100% { transform: none }
+      79% { transform: skewY(-2.9deg) }
+      89% { transform: skewY(1.35deg) }
+      96% { transform: skewY(-.4deg) }
+    }
+    .si_alipay_press { --si_alipay_action: si_alipay_press; transform-origin: 12px 12px }
+    .si_alipay_across { --si_alipay_action: si_alipay_across; transform-origin: 5.45px 6.22px }
+    .si_alipay_down { --si_alipay_action: si_alipay_down; transform-origin: 12px 3.88px }
+    .si_alipay_turn { --si_alipay_action: si_alipay_turn; transform-origin: 6.22px 9.23px }
+    .si_alipay_curl { --si_alipay_action: si_alipay_curl }
+    .si_alipay_flow { --si_alipay_action: si_alipay_flow }
+    .si_alipay_flick { --si_alipay_action: si_alipay_flick; transform-origin: 3.7px 15.65px }
+    .si_alipay_play > g { transform-origin: inherit }
+    .si_alipay_play, svg.si_alipay:hover .si_alipay_play > g {
+      animation: var(--si_alipay_action) .8s cubic-bezier(.35,0,.33,1)
+    }
+    .si_alipay_curl, .si_alipay_flow, svg.si_alipay:hover .si_alipay_curl > g, svg.si_alipay:hover .si_alipay_flow > g {
+      animation-timing-function: linear
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_alipay_play, svg.si_alipay:hover .si_alipay_play > g { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_alipay_tile">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.65"/>
+    </clipPath>
+    <mask id="si_alipay_descent" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_alipay_play si_alipay_curl">
+        <g>
+          <path d="M16.43 8.58C15.14 13.17 11.65 18.69 7.13 18.69C5.03 18.69 3.7 17.5 3.7 15.65V14.94"
+                fill="none" stroke="white" stroke-width="3.1" pathLength="100" stroke-dasharray="104 104"/>
+        </g>
+      </g>
+    </mask>
+    <mask id="si_alipay_ribbon" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_alipay_play si_alipay_flow">
+        <g>
+          <path d="M3.7 16.45V15.65C3.7 13.76 5.41 12.41 7.51 12.41C11.87 12.41 17.53 16.03 23.67 17.68"
+                fill="none" stroke="white" stroke-width="3.85" pathLength="100" stroke-dasharray="104 104"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_alipay_play si_alipay_press">
+    <g>
+      <g clip-path="url(#si_alipay_tile)">
+        <path fill="#2198FA" d="M1 1H23V23H1Z"/>
+        <path fill="#2475FC" d="M1 18.85C2.26 20.67 4.11 21.18 6.66 21.18H17.34C19.89 21.18 21.74 20.67 23 18.85V23H1Z"/>
+        <g fill="white">
+          <g class="si_alipay_play si_alipay_across">
+            <g>
+              <path d="M6.11 5.56H17.89A.66.66 0 0 1 17.89 6.88H6.11A.66.66 0 0 1 6.11 5.56Z"/>
+            </g>
+          </g>
+          <g class="si_alipay_play si_alipay_down">
+            <g>
+              <path d="M10.78 9.25V4.97C10.78 4.26 11.23 3.88 12 3.88S13.22 4.26 13.22 4.97V9.25Z"/>
+            </g>
+          </g>
+          <g class="si_alipay_play si_alipay_turn">
+            <g>
+              <path d="M6.86 8.59H16.78Q17.58 8.59 17.38 9.38L17.24 9.87H6.86A.64.64 0 0 1 6.86 8.59Z"/>
+            </g>
+          </g>
+          <path mask="url(#si_alipay_descent)" d="M14.98 9.23C13.78 13.39 10.77 17.91 7.06 17.91C5.41 17.91 4.36 17.05 4.36 15.65H3.04C3.04 17.96 4.67 19.47 7.17 19.47C12.29 19.47 16.1 13.96 17.38 9.38L17.4 9.23Z"/>
+          <g class="si_alipay_play si_alipay_flick">
+            <g>
+              <path mask="url(#si_alipay_ribbon)" d="M3.04 16.03V15.65C3.04 13.35 5.08 11.6 7.61 11.6C12.15 11.6 17.49 14.66 23.22 15.84V19.18C17.43 17.54 11.68 13.12 7.39 13.12C5.73 13.12 4.36 14.25 4.36 15.65V16.03Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
