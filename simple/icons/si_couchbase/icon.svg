@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_couchbase" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_couchbase_disc {
+      0%,9%,100% { transform: none }
+      34% { transform: translateY(.64px) scale(1.065,.914) }
+      55% { transform: translateY(-.28px) scale(.962,1.042) }
+      74% { transform: translateY(.13px) scale(1.021,.978) }
+      88% { transform: scale(.994,1.007) }
+    }
+    @keyframes si_couchbase_frame {
+      0%,100% { transform: none }
+      12% { transform: translateY(-.18px) scale(.99,1.03) }
+      30% { transform: translateY(.81px) scale(1.067,.89) }
+      51% { transform: translateY(-.56px) scale(.955,1.078) }
+      70% { transform: translateY(.25px) scale(1.024,.966) }
+      86% { transform: translateY(-.08px) scale(.992,1.012) }
+    }
+    @keyframes si_couchbase_seat {
+      0%,100% { transform: none }
+      9% { transform: scaleY(1.11) }
+      26% { transform: scaleY(.25) }
+      46% { transform: scaleY(1.39) }
+      65% { transform: scaleY(.83) }
+      81% { transform: scaleY(1.066) }
+      92% { transform: scaleY(.978) }
+    }
+    @keyframes si_couchbase_arm {
+      0%,15%,100% { transform: none }
+      35% { transform: skewX(12deg) scaleY(.82) }
+      55% { transform: skewX(-7deg) scaleY(1.14) }
+      73% { transform: skewX(3.5deg) scaleY(.941) }
+      88% { transform: skewX(-1.3deg) scaleY(1.021) }
+    }
+    .si_couchbase_disc { transform-origin: 12px 12px; --si_couchbase_motion: si_couchbase_disc 746ms }
+    .si_couchbase_frame { transform-origin: 12px 14px; --si_couchbase_motion: si_couchbase_frame 764ms }
+    .si_couchbase_seat { transform-origin: 12px 14px; --si_couchbase_motion: si_couchbase_seat 755ms }
+    .si_couchbase_arm { transform-origin: 4.9px 13px; --si_couchbase_motion: si_couchbase_arm 764ms }
+    .si_couchbase_right { --si_couchbase_motion: si_couchbase_arm 764ms 36ms }
+    .si_couchbase_auto > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_couchbase_auto, svg.si_couchbase:hover .si_couchbase_auto > g {
+        animation: var(--si_couchbase_motion) cubic-bezier(.36,0,.3,1)
+      }
+      svg.si_couchbase:hover .si_couchbase_auto { transform: none !important }
+    }
+  </style>
+  <g class="si_couchbase_auto si_couchbase_disc">
+    <g><circle cx="12" cy="12" r="10.5" fill="#fa334b"/></g>
+  </g>
+  <g class="si_couchbase_auto si_couchbase_frame" fill="#fff">
+    <g>
+      <path d="M4.9 12.7Q12 14.06 19.1 12.7V13.66C19.1 14.49 18.61 15 17.78 15.13Q12 16 6.22 15.13C5.39 15 4.9 14.49 4.9 13.66Z"/>
+      <g class="si_couchbase_auto si_couchbase_seat">
+        <g><path d="M6.63 12.02Q12 11.37 17.37 12.02V14.32H6.63Z"/></g>
+      </g>
+      <g class="si_couchbase_auto si_couchbase_arm">
+        <g><path d="M4.9 13.03V9.88C4.9 8.97 5.46 8.43 6.28 8.36Q7.03 8.29 7.76 8.29C8.11 8.29 8.38 8.55 8.38 8.91V14.07H5.67Q4.9 14.07 4.9 13.03Z"/></g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="si_couchbase_auto si_couchbase_arm si_couchbase_right">
+          <g><path d="M4.9 13.03V9.88C4.9 8.97 5.46 8.43 6.28 8.36Q7.03 8.29 7.76 8.29C8.11 8.29 8.38 8.55 8.38 8.91V14.07H5.67Q4.9 14.07 4.9 13.03Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
