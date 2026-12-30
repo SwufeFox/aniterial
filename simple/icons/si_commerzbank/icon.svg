@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_commerzbank">
+  <style>
+    @keyframes si_commerzbank_lock {
+      0% { transform:rotate(-120deg) scale(.89,.94) }
+      13% { transform:rotate(-129deg) scale(.95,.81); animation-timing-function:cubic-bezier(.42,0,.16,1) }
+      61% { transform:rotate(8deg) scale(.975,1.055) }
+      76% { transform:rotate(-3.6deg) scale(1.035,.97) }
+      89% { transform:rotate(1.1deg) scale(.993,1.012) }
+      100% { transform:none }
+    }
+    @keyframes si_commerzbank_tuck {
+      0%,100% { transform:none }
+      24% { transform:scale(.36) }
+      52% { transform:scale(1) }
+      68% { transform:scale(.78) }
+      84% { transform:scale(1) }
+      93% { transform:scale(.955) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_commerzbank_turn, .si_commerzbank_turn > g { transform-origin:12px 12px }
+      .si_commerzbank_fold, .si_commerzbank_fold > g { transform-origin:3.43px 15.86px }
+      .si_commerzbank_turn, svg.si_commerzbank:hover .si_commerzbank_turn > g {
+        animation:si_commerzbank_lock 740ms ease-in-out;
+      }
+      .si_commerzbank_fold, svg.si_commerzbank:hover .si_commerzbank_fold > g {
+        animation:si_commerzbank_tuck 640ms ease-in-out var(--si_commerzbank_delay,0ms);
+      }
+      svg.si_commerzbank:hover .si_commerzbank_turn, svg.si_commerzbank:hover .si_commerzbank_fold {
+        transform:none !important;
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_commerzbank_crease">
+      <path fill="#FF891A" d="M1.89 13.2C3.05 15.21 4.7 15.7 7.8 15.7H8.2C6.23 15.83 4.67 17.6 4.97 18.53Z"/>
+      <path fill="#FFF1A0" d="M4.97 18.53C4.21 17.2 5.9 15.7 8.2 15.7H12.65a.58.58 0 0 1 0 1.16H8.38C6.61 16.86 5.34 17.44 4.97 18.53Z"/>
+    </g>
+  </defs>
+  <g class="si_commerzbank_turn">
+    <g>
+      <path fill="#FFC52E" fill-rule="evenodd" d="M7.99 2.65H16.01C16.87 2.65 17.66 3.11 18.09 3.85L22.11 10.8C22.54 11.54 22.54 12.46 22.11 13.2L18.09 20.15C17.66 20.89 16.87 21.35 16.01 21.35H7.99C7.13 21.35 6.34 20.89 5.91 20.15L1.89 13.2C1.46 12.46 1.46 11.54 1.89 10.8L5.91 3.85C6.34 3.11 7.13 2.65 7.99 2.65ZM11.05 6.25C11.47 5.52 12.53 5.52 12.95 6.25L17.46 14.05C17.88 14.78 17.35 15.7 16.5 15.7H7.5C6.65 15.7 6.12 14.78 6.54 14.05Z"/>
+      <g class="si_commerzbank_fold">
+        <g><use href="#si_commerzbank_crease"/></g>
+      </g>
+      <g transform="rotate(120 12 12)" style="--si_commerzbank_delay:80ms">
+        <g class="si_commerzbank_fold">
+          <g><use href="#si_commerzbank_crease"/></g>
+        </g>
+      </g>
+      <g transform="rotate(240 12 12)" style="--si_commerzbank_delay:160ms">
+        <g class="si_commerzbank_fold">
+          <g><use href="#si_commerzbank_crease"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
