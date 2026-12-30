@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pix" width="128" height="128" viewBox="0 0 24 24" fill="#56E5B2">
+  <title>Pix</title>
+  <style>
+    .mi_pix_top { --mi_pix_motion: mi_pix_send; transform-origin: 12px 5.5px }
+    .mi_pix_band { --mi_pix_motion: mi_pix_link; transform-origin: 12px 12px }
+    .mi_pix_bottom { --mi_pix_motion: mi_pix_receive; transform-origin: 12px 18.5px }
+    .mi_pix > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_pix > g, svg.mi_pix:hover > g > g {
+        animation: var(--mi_pix_motion) .8s cubic-bezier(.36,0,.23,1);
+      }
+    }
+    @keyframes mi_pix_send {
+      0% { transform: translate(-3.1px,-1.55px) rotate(-13deg) scale(.67,.56) }
+      29% { transform: translate(.2px,-.18px) rotate(1deg) scale(1.035,.81) }
+      48% { transform: translate(-.1px,-.5px) rotate(-.6deg) scale(.96,.99) }
+      68% { transform: translateY(-.04px) scale(1.016,.975) }
+      88%,100% { transform: none }
+    }
+    @keyframes mi_pix_link {
+      0%,8% { transform: scale(.43,.58) }
+      26% { transform: scale(.72,.79) }
+      43% { transform: scale(1.044,.865) }
+      59% { transform: scale(.96,.99) }
+      75% { transform: scale(1.017,.978) }
+      92%,100% { transform: none }
+    }
+    @keyframes mi_pix_receive {
+      0%,15% { transform: translate(3.1px,1.55px) rotate(-13deg) scale(.67,.56) }
+      45% { transform: translate(-.2px,.18px) rotate(1deg) scale(1.035,.81) }
+      62% { transform: translate(.1px,.5px) rotate(-.6deg) scale(.96,.99) }
+      80% { transform: translateY(.04px) scale(1.016,.975) }
+      97%,100% { transform: none }
+    }
+  </style>
+  <g class="mi_pix_top">
+    <g>
+      <path d="M6.7 5.68 9.84 2.54C11.03 1.35 12.97 1.35 14.16 2.54L17.3 5.68C16.19 5.68 15.67 6.02 14.95 6.69L12.44 9.03Q12 9.44 11.56 9.03L9.05 6.69C8.33 6.02 7.81 5.68 6.7 5.68Z"/>
+    </g>
+  </g>
+  <g class="mi_pix_band" fill="#22CA91">
+    <g>
+      <path d="M4.95 7.43H6.35C7.13 7.43 7.51 7.62 8.03 8.1L10.61 10.5Q12 11.8 13.39 10.5L15.97 8.1C16.49 7.62 16.87 7.43 17.65 7.43H19.05L21.46 9.84C22.65 11.03 22.65 12.97 21.46 14.16L19.05 16.57H17.65C16.87 16.57 16.49 16.38 15.97 15.9L13.39 13.5Q12 12.2 10.61 13.5L8.03 15.9C7.51 16.38 7.13 16.57 6.35 16.57H4.95L2.54 14.16C1.35 12.97 1.35 11.03 2.54 9.84Z"/>
+    </g>
+  </g>
+  <g class="mi_pix_bottom">
+    <g>
+      <path d="M6.7 18.32C7.81 18.32 8.33 17.98 9.05 17.31L11.56 14.97Q12 14.56 12.44 14.97L14.95 17.31C15.67 17.98 16.19 18.32 17.3 18.32L14.16 21.46C12.97 22.65 11.03 22.65 9.84 21.46Z"/>
+    </g>
+  </g>
+</svg>
