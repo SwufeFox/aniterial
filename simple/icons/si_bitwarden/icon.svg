@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bitwarden" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bitwarden_shell, .si_bitwarden_shell > g { transform-origin: 12px 12px }
+    .si_bitwarden_panel, .si_bitwarden_panel > g { transform-origin: 12px 11.5px }
+    .si_bitwarden_rim, .si_bitwarden_rim > g { transform-origin: 12px 12.1px }
+    @keyframes si_bitwarden_brace {
+      0%, 100% { transform: none }
+      27% { transform: translate(-.42px,-.23px) rotate(-2deg) scale(.91,1.025) }
+      49% { transform: translate(.32px,.55px) rotate(1.6deg) scale(1.075,.91) }
+      69% { transform: translate(-.1px,-.13px) rotate(-.6deg) scale(.974,1.028) }
+      85% { transform: translateY(.08px) scale(1.01,.99) }
+    }
+    @keyframes si_bitwarden_hinge {
+      0%, 6%, 100% { transform: none }
+      29% { transform: skewY(-16deg) scale(.34,.955) }
+      47% { transform: skewY(2deg) scale(1.065,.985) }
+      62% { transform: skewY(-2deg) scaleX(.905) }
+      76% { transform: scaleX(1.025) }
+      88% { transform: scaleX(.988) }
+    }
+    @keyframes si_bitwarden_catch {
+      0%, 18%, 100% { transform: none }
+      36% { transform: scaleY(.94) }
+      52% { transform: scaleY(1.084) }
+      66% { transform: scaleY(.954) }
+      79% { transform: scaleY(1.026) }
+      91% { transform: scaleY(.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bitwarden_shell, svg.si_bitwarden:hover .si_bitwarden_shell > g {
+        animation: si_bitwarden_brace 752ms cubic-bezier(.38,0,.25,1)
+      }
+      .si_bitwarden_panel, svg.si_bitwarden:hover .si_bitwarden_panel > g {
+        animation: si_bitwarden_hinge 800ms cubic-bezier(.48,0,.23,1)
+      }
+      .si_bitwarden_rim, svg.si_bitwarden:hover .si_bitwarden_rim > g {
+        animation: si_bitwarden_catch 800ms cubic-bezier(.36,0,.26,1)
+      }
+    }
+  </style>
+  <g class="si_bitwarden_shell">
+    <g>
+      <g class="si_bitwarden_rim">
+        <g>
+          <path fill="#165ee5" d="M3.4 12.1C3.4 16.68 7.06 19.98 11.12 22Q12 22.44 12.88 22C16.94 19.98 20.6 16.68 20.6 12.1Z"/>
+        </g>
+      </g>
+      <path fill="#148bfa" d="M5 1.8H19Q20.6 1.8 20.6 3.4V12.1C20.6 16.05 16.95 18.79 12.97 20.63Q12 21.09 11.03 20.63C7.05 18.79 3.4 16.05 3.4 12.1V3.4Q3.4 1.8 5 1.8Z"/>
+      <g class="si_bitwarden_panel">
+        <g>
+          <path fill="#fff" d="M12 4.12Q12 3.9 12.22 3.9H17.96Q18.5 3.9 18.5 4.44V12.1C18.5 15.08 15.62 17.65 12.36 19.33Q12 19.51 12 19.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
