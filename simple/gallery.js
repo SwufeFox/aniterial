@@ -605,5 +605,6 @@ const simpleIcons = {
 "si_chinarailway":{"title":"China Railway","slug":"chinarailway","hex":"FF2600","source":"https://commons.wikimedia.org/wiki/File:China_Railways.svg","group":1,"jelly":"Location"},
 "si_chinasouthernairlines":{"title":"China Southern Airlines","slug":"chinasouthernairlines","hex":"008BCB","source":"https://www.csair.com/en/about/investor/yejibaogao/2020/","group":5,"jelly":"Globe"},
 "si_chocolatey":{"title":"Chocolatey","slug":"chocolatey","hex":"80B5E3","source":"https://chocolatey.org/media-kit","group":5,"jelly":"ExternalLink"},
-"si_chromatic":{"title":"Chromatic","slug":"chromatic","hex":"FC521F","source":"https://www.chromatic.com","group":1,"jelly":"Flame"}
+"si_chromatic":{"title":"Chromatic","slug":"chromatic","hex":"FC521F","source":"https://www.chromatic.com","group":1,"jelly":"Flame"},
+"si_chromewebstore":{"title":"Chrome Web Store","slug":"chromewebstore","hex":"4285F4","source":"https://chromewebstore.google.com","group":5,"jelly":"Home"}
 }
