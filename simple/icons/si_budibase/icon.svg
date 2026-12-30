@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_budibase" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_budibase_tile { transform-origin: 12px 12px }
+    .si_budibase_left { transform-origin: 8.45px 13.7px }
+    .si_budibase_right { transform-origin: 15.45px 13.7px }
+    svg.si_budibase > .si_budibase_tile,
+    svg.si_budibase:hover .si_budibase_tile > .si_budibase_tile {
+      animation: si_budibase_press 740ms ease-in-out
+    }
+    svg.si_budibase > .si_budibase_left,
+    svg.si_budibase:hover .si_budibase_left > .si_budibase_left {
+      animation: si_budibase_dock 760ms cubic-bezier(.32,0,.25,1)
+    }
+    svg.si_budibase > .si_budibase_right,
+    svg.si_budibase:hover .si_budibase_right > .si_budibase_right {
+      animation: si_budibase_join 800ms cubic-bezier(.32,0,.25,1)
+    }
+    @keyframes si_budibase_press {
+      0% { transform: scale(.92,.95) }
+      18% { transform: scale(1.01,1.03) }
+      30% { transform: translateY(.31px) scale(1.035,.96) }
+      46% { transform: scale(.985,1.02) }
+      61% { transform: translateY(.25px) scale(1.03,.97) }
+      79% { transform: scale(.99,1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_budibase_dock {
+      0% { transform: translate(-.62px,-2.5px) rotate(-7deg) scale(.84,.9) }
+      12% { transform: translate(-.53px,-2.85px) rotate(-5deg) scale(.93,1.02) }
+      29% { transform: translate(-.16px,.62px) rotate(3deg) scale(1.06,.86) }
+      44% { transform: translateY(-.36px) scale(.97,1.06) }
+      52% { transform: none }
+      61% { transform: translate(-.42px,.17px) rotate(-4deg) scale(.96,1.02) }
+      78% { transform: translateX(.12px) rotate(1deg) }
+      100% { transform: none }
+    }
+    @keyframes si_budibase_join {
+      0%,18% { transform: translate(1.08px,1.35px) rotate(8deg) scale(.84,.87) }
+      29% { transform: translate(1.18px,1.6px) rotate(6deg) scale(.89,.79) }
+      43% { transform: translate(1.17px,-2.18px) rotate(9deg) scale(.91,1.05) }
+      57% { transform: translate(-.43px,.46px) rotate(-3deg) scale(1.05,.89) }
+      71% { transform: translate(.14px,-.43px) rotate(2deg) scale(.99,1.055) }
+      85% { transform: translateY(.11px) scale(1.01,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_budibase g { animation: none !important }
+    }
+  </style>
+  <g class="si_budibase_tile">
+    <g class="si_budibase_tile">
+      <rect x="1.6" y="1.6" width="20.8" height="20.8" rx="3.6" fill="#926FFA"/>
+      <path fill="#7045E4" d="M3.54 21.995C11.97 21.49 20.83 22.32 22.4 17.24V18.8A3.6 3.6 0 0 1 18.8 22.4H5.2A3.6 3.6 0 0 1 3.54 21.995Z"/>
+    </g>
+  </g>
+  <g class="si_budibase_left">
+    <g class="si_budibase_left">
+      <path fill="#fff" fill-rule="evenodd" d="M5.46 6.65H6.3Q7.02 6.65 7.02 7.37V10.7C7.48 10.3 8.07 10.12 8.78 10.12C10.78 10.12 12.27 11.69 12.27 13.7S10.78 17.28 8.78 17.28C8.05 17.28 7.47 17.07 6.96 16.62Q6.85 17.05 6.27 17.05H5.46Q4.74 17.05 4.74 16.33V7.37Q4.74 6.65 5.46 6.65ZM6.9 13.7A1.55 1.58 0 1 0 10 13.7A1.55 1.58 0 1 0 6.9 13.7Z"/>
+    </g>
+  </g>
+  <g class="si_budibase_right">
+    <g class="si_budibase_right">
+      <path fill="#fff" fill-rule="evenodd" d="M12.46 6.65H13.3Q14.02 6.65 14.02 7.37V10.7C14.48 10.3 15.07 10.12 15.78 10.12C17.78 10.12 19.27 11.69 19.27 13.7S17.78 17.28 15.78 17.28C15.05 17.28 14.47 17.07 13.96 16.62Q13.85 17.05 13.27 17.05H12.46Q11.74 17.05 11.74 16.33V7.37Q11.74 6.65 12.46 6.65ZM13.9 13.7A1.55 1.58 0 1 0 17 13.7A1.55 1.58 0 1 0 13.9 13.7Z"/>
+    </g>
+  </g>
+</svg>

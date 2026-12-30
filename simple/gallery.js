@@ -514,5 +514,6 @@ const simpleIcons = {
 "si_bsd":{"title":"BSD","slug":"bsd","hex":"AB2B28","source":"https://freebsdfoundation.org/about-us/about-the-foundation/project","guidelines":"https://freebsdfoundation.org/about-us/about-the-foundation/project","group":1,"jelly":"Voice"},
 "si_bspwm":{"title":"bspwm","slug":"bspwm","hex":"2E2E2E","source":"https://github.com/baskerville/bspwm/blob/8fc2269fe0f29a785885bcd9122812eae7226d7b/artworks/bspwm_logo.svg","group":8,"jelly":"Sidebar"},
 "si_bt":{"title":"BT","slug":"bt","hex":"6400AA","source":"https://www.bt.com","group":6,"jelly":"Reasoning"},
-"si_buddy":{"title":"Buddy","slug":"buddy","hex":"1A86FD","source":"https://buddy.works/about","group":5,"jelly":"Chevron"}
+"si_buddy":{"title":"Buddy","slug":"buddy","hex":"1A86FD","source":"https://buddy.works/about","group":5,"jelly":"Chevron"},
+"si_budibase":{"title":"Budibase","slug":"budibase","hex":"000000","source":"https://github.com/Budibase/budibase/blob/6137ffd9a278ecb3e4dbb42af804c9652741699e/packages/builder/assets/bb-emblem.svg","group":8,"jelly":"Prompt"}
 }
