@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_coze" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_coze_ask {
+      0%,77%,100% { transform:none }
+      9% { transform:translate(.3px,1px) scale(.93,.8) }
+      24% { transform:translate(.45px,.15px) scale(1.12,1.14) }
+      39% { transform:translate(-.12px,-.42px) scale(.96,.94) }
+      53% { transform:translate(.1px,.12px) scale(1.025,1.04) }
+      65% { transform:scale(.995,.987) }
+    }
+    @keyframes si_coze_answer {
+      0%,16%,86%,100% { transform:none }
+      30% { transform:translate(.15px,1.16px) scale(.93,.76) }
+      46% { transform:translate(-.53px,-.9px) scale(1.075,1.12) }
+      60% { transform:translate(.08px,.48px) scale(1.015,.93) }
+      73% { transform:translate(-.06px,-.18px) scale(.99,1.025) }
+    }
+    @keyframes si_coze_type {
+      0%,100% { transform:none }
+      13% { transform:translateY(.3px) scale(1.03,.8) }
+      41% { transform:translateY(-1.65px) scale(.96,1.12) }
+      66% { transform:translateY(.47px) scale(1.04,.9) }
+      85% { transform:translateY(-.18px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_coze_load > g { transform-origin:inherit }
+      .si_coze_back, svg.si_coze:hover .si_coze_back > g {
+        animation:si_coze_ask .8s ease-in-out;
+      }
+      .si_coze_front, svg.si_coze:hover .si_coze_front > g {
+        animation:si_coze_answer .8s ease-in-out;
+      }
+      .si_coze_dot, svg.si_coze:hover .si_coze_dot > g {
+        animation:si_coze_type 330ms ease-in-out var(--si_coze_delay);
+      }
+      svg.si_coze:hover .si_coze_load { transform:none !important }
+    }
+  </style>
+  <rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="#5559eb"/>
+  <g class="si_coze_load si_coze_back" style="transform-origin:9.55px 9.1px">
+    <g>
+      <path fill="#b9a1ff" d="M9.55 3.86C13.05 3.86 15.9 6.1 15.9 9.1S13.05 14.34 9.55 14.34C8.7 14.34 7.9 14.21 7.19 13.98C6.98 13.91 6.78 13.95 6.61 14.1C5.87 14.73 4.93 15.17 4 15.33C3.56 15.41 3.31 14.96 3.56 14.62C4.02 14 4.39 13.33 4.49 12.64C4.52 12.44 4.48 12.28 4.35 12.12C3.62 11.24 3.2 10.23 3.2 9.1C3.2 6.1 6.05 3.86 9.55 3.86Z"/>
+    </g>
+  </g>
+  <g class="si_coze_load si_coze_front" style="transform-origin:14px 14px">
+    <g fill="#5559eb">
+      <path fill="#fff" d="M14 8.65C17.76 8.65 20.75 10.94 20.75 14C20.75 15.25 20.25 16.34 19.39 17.25C19.25 17.4 19.2 17.57 19.24 17.78C19.36 18.4 19.65 19.04 20.12 19.72C20.4 20.12 20.1 20.54 19.63 20.46C18.64 20.3 17.69 19.84 16.87 19.17C16.68 19.02 16.48 18.98 16.26 19.04C15.56 19.25 14.8 19.35 14 19.35C10.24 19.35 7.25 17.06 7.25 14S10.24 8.65 14 8.65Z"/>
+      <g class="si_coze_load si_coze_dot" style="transform-origin:10.6px 14px;--si_coze_delay:330ms">
+        <g><circle cx="10.6" cy="14" r="1.04"/></g>
+      </g>
+      <g class="si_coze_load si_coze_dot" style="transform-origin:14px 14px;--si_coze_delay:400ms">
+        <g><circle cx="14" cy="14" r="1.04"/></g>
+      </g>
+      <g class="si_coze_load si_coze_dot" style="transform-origin:17.4px 14px;--si_coze_delay:470ms">
+        <g><circle cx="17.4" cy="14" r="1.04"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
