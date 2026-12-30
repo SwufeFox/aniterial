@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_commonworkflowlanguage" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_commonworkflowlanguage_coil {
+      transform-origin:12px 12px;
+      --si_commonworkflowlanguage_motion:si_commonworkflowlanguage_spring .8s ease-in-out;
+    }
+    .si_commonworkflowlanguage_in {
+      transform-origin:10.3px 6.1px;
+      --si_commonworkflowlanguage_motion:si_commonworkflowlanguage_launch .8s ease-in-out;
+    }
+    .si_commonworkflowlanguage_out {
+      transform-origin:10.3px 19.5px;
+      --si_commonworkflowlanguage_motion:si_commonworkflowlanguage_catch .8s ease-in-out;
+    }
+    .si_commonworkflowlanguage_signal {
+      opacity:0;
+      --si_commonworkflowlanguage_motion:si_commonworkflowlanguage_pass .8s linear;
+    }
+    .si_commonworkflowlanguage_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_commonworkflowlanguage_load,
+      svg.si_commonworkflowlanguage:hover .si_commonworkflowlanguage_replay {
+        animation:var(--si_commonworkflowlanguage_motion);
+      }
+      svg.si_commonworkflowlanguage:hover .si_commonworkflowlanguage_load { transform:none !important }
+      svg.si_commonworkflowlanguage:hover .si_commonworkflowlanguage_signal {
+        opacity:1 !important;
+        stroke-dashoffset:12 !important;
+      }
+    }
+    @keyframes si_commonworkflowlanguage_spring {
+      0%,94%,100% { transform:none }
+      12% { transform:translateY(1.2px) scale(1.18,.82) }
+      27% { transform:translateY(-.1px) scale(.93,1.055) }
+      42% { transform:scale(1.06,.955) }
+      56% { transform:scale(.98,1.02) }
+      73% { transform:translateY(.44px) scale(1.1,.935) }
+      85% { transform:scale(.97,1.018) }
+    }
+    @keyframes si_commonworkflowlanguage_launch {
+      0%,19%,100% { transform:none }
+      8% { transform:rotate(21deg) }
+      15% { transform:rotate(-7deg) }
+    }
+    @keyframes si_commonworkflowlanguage_pass {
+      0%,18% { stroke-dashoffset:12; opacity:0 }
+      25%,67% { opacity:1 }
+      74%,100% { stroke-dashoffset:-104; opacity:0 }
+    }
+    @keyframes si_commonworkflowlanguage_catch {
+      0%,72%,100% { transform:none }
+      79% { transform:rotate(21deg) }
+      87% { transform:rotate(-14deg) }
+      94% { transform:rotate(5deg) }
+    }
+  </style>
+  <g class="si_commonworkflowlanguage_coil si_commonworkflowlanguage_load" stroke="#ff4669" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_commonworkflowlanguage_replay">
+      <g class="si_commonworkflowlanguage_in si_commonworkflowlanguage_load">
+        <g class="si_commonworkflowlanguage_replay">
+          <path d="M13.75 2.65 10.3 6.1"/>
+        </g>
+      </g>
+      <path stroke="#d61748" d="M10.77 6.57 13.65 9.45"/>
+      <path d="M13.18 9.92 10.3 12.8"/>
+      <path stroke="#d61748" d="M10.77 13.27 13.65 16.15"/>
+      <path d="M13.18 16.62 10.3 19.5"/>
+      <g class="si_commonworkflowlanguage_out si_commonworkflowlanguage_load">
+        <g class="si_commonworkflowlanguage_replay">
+          <path stroke="#d61748" d="M10.77 19.97 12.1 21.3"/>
+        </g>
+      </g>
+      <g class="si_commonworkflowlanguage_signal si_commonworkflowlanguage_load" stroke="#ffd1c7" stroke-width="1.12" stroke-dasharray="9 120">
+        <g class="si_commonworkflowlanguage_replay">
+          <path pathLength="100" d="M13.75 2.65 10.3 6.1 13.65 9.45 10.3 12.8 13.65 16.15 10.3 19.5 12.1 21.3"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
