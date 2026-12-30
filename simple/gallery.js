@@ -746,5 +746,6 @@ const simpleIcons = {
 "si_coveralls":{"title":"Coveralls","slug":"coveralls","hex":"3F5767","source":"https://coveralls.io","group":5,"jelly":"Star"},
 "si_coze":{"title":"Coze","slug":"coze","hex":"4D53E8","source":"https://www.coze.com/home","group":5,"jelly":"Reasoning"},
 "si_cpanel":{"title":"cPanel","slug":"cpanel","hex":"FF6C2C","source":"https://cpanel.net/company/cpanel-brand-guide/","group":2,"jelly":"Tools"},
-"si_craftcms":{"title":"Craft CMS","slug":"craftcms","hex":"E5422B","source":"https://craftcms.com/brand-resources","group":1,"jelly":"Stop"}
+"si_craftcms":{"title":"Craft CMS","slug":"craftcms","hex":"E5422B","source":"https://craftcms.com/brand-resources","group":1,"jelly":"Stop"},
+"si_craftsman":{"title":"Craftsman","slug":"craftsman","hex":"D6001C","source":"https://www.craftsman.com","group":1,"jelly":"Music"}
 }
