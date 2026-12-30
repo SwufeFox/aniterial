@@ -670,5 +670,6 @@ const simpleIcons = {
 "si_codecademy":{"title":"Codecademy","slug":"codecademy","hex":"1F4056","source":"https://www.codecademy.com","group":5,"jelly":"Terminal"},
 "si_codeceptjs":{"title":"CodeceptJS","slug":"codeceptjs","hex":"F6E05E","source":"https://github.com/codeceptjs/codeceptjs.github.io/blob/c7917445b9a70a9daacf20986c403c3299f5c960/favicon/safari-pinned-tab.svg","group":3,"jelly":"Key"},
 "si_codechef":{"title":"CodeChef","slug":"codechef","hex":"5B4638","source":"https://www.codechef.com","group":2,"jelly":"GraduationCap"},
-"si_codecov":{"title":"Codecov","slug":"codecov","hex":"F01F7A","source":"https://codecov.io","group":7,"jelly":"Like"}
+"si_codecov":{"title":"Codecov","slug":"codecov","hex":"F01F7A","source":"https://codecov.io","group":7,"jelly":"Like"},
+"si_codecrafters":{"title":"CodeCrafters","slug":"codecrafters","hex":"171920","source":"https://github.com/codecrafters-io/frontend/blob/2f15115b73843fea57a412ce243ff1cedb5e69f7/public/assets/images/logo/logomark-color.svg","group":8,"jelly":"Code"}
 }
