@@ -574,5 +574,6 @@ const simpleIcons = {
 "si_ccleaner":{"title":"CCleaner","slug":"ccleaner","hex":"CB2D29","source":"https://www.ccleaner.com","group":1,"jelly":"Stop"},
 "si_cdprojekt":{"title":"CD Projekt","slug":"cdprojekt","hex":"DC0D15","source":"https://www.cdprojekt.com/en/media/logotypes/","group":1,"jelly":"Checkpoint"},
 "si_ce":{"title":"CE","slug":"ce","hex":"000000","source":"https://single-market-economy.ec.europa.eu/single-market/ce-marking_en","guidelines":"https://single-market-economy.ec.europa.eu/single-market/ce-marking_en","group":8,"jelly":"Code"},
-"si_celery":{"title":"Celery","slug":"celery","hex":"37814A","source":"https://github.com/celery/celery/blob/4d77ddddb10797011dc10dd2e4e1e7a7467b8431/docs/images/favicon.ico","group":4,"jelly":"Approval"}
+"si_celery":{"title":"Celery","slug":"celery","hex":"37814A","source":"https://github.com/celery/celery/blob/4d77ddddb10797011dc10dd2e4e1e7a7467b8431/docs/images/favicon.ico","group":4,"jelly":"Approval"},
+"si_celestron":{"title":"Celestron","slug":"celestron","hex":"F47216","source":"https://www.celestron.com","group":2,"jelly":"Flame"}
 }
