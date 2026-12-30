@@ -487,5 +487,6 @@ const simpleIcons = {
 "si_boost":{"title":"Boost","slug":"boost","hex":"F7901E","source":"https://www.boostmobile.com","group":2,"jelly":"Priority"},
 "si_boosty":{"title":"Boosty","slug":"boosty","hex":"F15F2C","source":"https://boosty.to/app/brand","guidelines":"https://boosty.to/app/brand","group":2,"jelly":"Flame"},
 "si_boots":{"title":"Boots","slug":"boots","hex":"05054B","source":"https://www.boots-uk.com","group":5,"jelly":"Link"},
-"si_bootstrap":{"title":"Bootstrap","slug":"bootstrap","hex":"7952B3","source":"https://getbootstrap.com/docs/5.3/about/brand","guidelines":"https://getbootstrap.com/docs/5.3/about/brand","license":{"type":"MIT"},"group":6,"jelly":"Code"}
+"si_bootstrap":{"title":"Bootstrap","slug":"bootstrap","hex":"7952B3","source":"https://getbootstrap.com/docs/5.3/about/brand","guidelines":"https://getbootstrap.com/docs/5.3/about/brand","license":{"type":"MIT"},"group":6,"jelly":"Code"},
+"si_borgbackup":{"title":"BorgBackup","slug":"borgbackup","hex":"00DD00","source":"https://www.borgbackup.org","group":4,"jelly":"Plan"}
 }
