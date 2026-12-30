@@ -95,5 +95,6 @@ const simpleIcons = {
 "si_mongodb":{"title":"MongoDB","slug":"mongodb","hex":"47A248","source":"https://www.mongodb.com/pressroom","group":4,"jelly":"Sprout"},
 "si_redis":{"title":"Redis","slug":"redis","hex":"FF4438","source":"https://redis.io/brand-guidelines","guidelines":"https://redis.io/brand-guidelines","group":1,"jelly":"Stop"},
 "si_sqlite":{"title":"SQLite","slug":"sqlite","hex":"003B57","source":"https://github.com/sqlite/sqlite/blob/43e862723ec680542ca6f608f9963c0993dd7324/art/sqlite370.eps","group":5,"jelly":"Reply"},
-"si_supabase":{"title":"Supabase","slug":"supabase","hex":"3FCF8E","source":"https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg","group":4,"jelly":"Sprout"}
+"si_supabase":{"title":"Supabase","slug":"supabase","hex":"3FCF8E","source":"https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg","group":4,"jelly":"Sprout"},
+"si_graphql":{"title":"GraphQL","slug":"graphql","hex":"E10098","source":"https://graphql.org/brand","guidelines":"https://graphql.org/brand","group":7,"jelly":"Voice"}
 }
