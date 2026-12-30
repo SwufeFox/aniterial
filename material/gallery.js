@@ -1981,5 +1981,6 @@ const gallery = {
   "mi_call_to_action": [4, "call_to_action"],
   "mi_present_to_all": [4, "present_to_all"],
   "mi_disc_full": [4, "disc_full"],
-  "mi_eject": [4, "eject"]
+  "mi_eject": [4, "eject"],
+  "mi_grade": [4, "grade"]
 }

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grade" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_grade_stamp, .mi_grade_replay { transform-origin: 12px 12px }
+    .mi_grade_ripple, .mi_grade_echo { transform-origin: 12px 18px }
+    .mi_grade_stamp, svg.mi_grade:hover .mi_grade_replay {
+      animation: mi_grade_award .8s cubic-bezier(.36,0,.32,1);
+    }
+    .mi_grade_ripple, svg.mi_grade:hover .mi_grade_echo {
+      animation: mi_grade_wave .8s ease-in-out;
+    }
+    @keyframes mi_grade_award {
+      0%, 94%, 100% { transform: none }
+      18% { transform: translateY(-2.55px) rotate(-16deg) scale(.77); animation-timing-function: ease-in }
+      31% { transform: rotate(-3deg) scale(.94,1.04) }
+      39% { transform: translateY(1.78px) scale(1.08,.83) }
+      54% { transform: translateY(-.64px) rotate(8deg) scale(.96,1.036) }
+      68% { transform: translateY(.48px) rotate(-3.6deg) scale(1.03,.952) }
+      81% { transform: translateY(-.18px) rotate(1.45deg) scale(.992,1.014) }
+    }
+    @keyframes mi_grade_wave {
+      0%, 7%, 98%, 100% { transform: none }
+      24% { transform: translateY(.63px) rotate(6deg) }
+      36% { transform: translateY(-1.14px) rotate(-3deg) }
+      45% { transform: translateY(1.15px) rotate(-5deg) }
+      61% { transform: translateY(-.64px) rotate(4.5deg) }
+      74% { transform: translateY(.35px) rotate(-2deg) }
+      86% { transform: translateY(-.11px) rotate(1deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_grade_stamp, .mi_grade_ripple, svg.mi_grade:hover .mi_grade_replay, svg.mi_grade:hover .mi_grade_echo { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_grade_silhouette">
+      <path d="M12 2
+        C12.97 2 13.44 2.72 13.89 3.76
+        L15.18 6.78 Q15.48 7.5 16.28 7.57
+        L19.98 7.9 C21.53 8.04 22.26 8.68 22.26 9.75
+        C22.26 10.41 21.88 10.94 21.17 11.56
+        L18.44 13.9 Q17.84 14.42 18.02 15.21
+        L18.94 19.08 C19.41 21.14 17.89 22.32 16.13 21.34
+        L12.71 19.35 Q12 18.94 11.29 19.35
+        L7.87 21.34 C6.11 22.32 4.59 21.14 5.06 19.08
+        L5.98 15.21 Q6.16 14.42 5.56 13.9
+        L2.83 11.56 C2.12 10.94 1.74 10.41 1.74 9.75
+        C1.74 8.68 2.47 8.04 4.02 7.9
+        L7.72 7.57 Q8.52 7.5 8.82 6.78
+        L10.11 3.76 C10.56 2.72 11.03 2 12 2Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_grade_stamp">
+    <g class="mi_grade_replay">
+      <g clip-path="url(#mi_grade_silhouette)">
+        <path fill="#FFC544" d="M0 0H24V24H0Z"/>
+        <g class="mi_grade_ripple">
+          <g class="mi_grade_echo">
+            <path fill="#E1AB44" d="M2 13
+              C5.17 13 4.28 18.61 7.32 18.61
+              C8.94 18.61 10.39 17.24 12 17.24
+              C13.61 17.24 15.06 18.61 16.68 18.61
+              C19.72 18.61 18.83 13 22 13
+              H26V26H-2V13Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
