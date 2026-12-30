@@ -1950,5 +1950,6 @@ const gallery = {
   "mi_transcribe": [3, "transcribe"],
   "mi_rtt": [3, "rtt"],
   "mi_tty": [3, "tty"],
-  "mi_sip": [3, "sip"]
+  "mi_sip": [3, "sip"],
+  "mi_g_translate": [3, "g_translate"]
 }
