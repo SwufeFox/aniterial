@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_beijingsubway">
+  <style>
+    @keyframes si_beijingsubway_loop {
+      0%,100% { transform: none }
+      12% { transform: rotate(5deg) scale(.96,1.04) }
+      39% { transform: rotate(-4deg) scale(1.035,.965) }
+      60% { transform: rotate(1deg) scale(.959,1.035) }
+      78% { transform: scale(1.016,.987) }
+    }
+    @keyframes si_beijingsubway_train {
+      0%,5% { stroke-dashoffset: 12 }
+      60%,100% { stroke-dashoffset: -102 }
+    }
+    @keyframes si_beijingsubway_arrival {
+      0%,34%,100% { transform: none }
+      47% { transform: translateX(.32px) scale(.98,1.01) }
+      58% { transform: translateX(-.42px) scale(.9,1.07) }
+      72% { transform: translateX(.18px) scale(1.046,.956) }
+      86% { transform: translateX(-.07px) scale(.979,1.016) }
+    }
+    .si_beijingsubway_part, .si_beijingsubway_part > g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_beijingsubway_track, svg.si_beijingsubway:hover .si_beijingsubway_track > g {
+        animation: si_beijingsubway_loop .74s ease-in-out
+      }
+      .si_beijingsubway_service, svg.si_beijingsubway:hover .si_beijingsubway_service > g {
+        animation: si_beijingsubway_train .8s cubic-bezier(.35,.06,.55,.95)
+      }
+      .si_beijingsubway_station, svg.si_beijingsubway:hover .si_beijingsubway_station > g {
+        animation: si_beijingsubway_arrival .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="si_beijingsubway_part si_beijingsubway_track" fill="none" stroke-width="2.48" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path stroke="#165FE7" d="M20.47 8.35A9.22 9.22 0 1 0 21.15 13.15H16.45"/>
+      <g class="si_beijingsubway_service" stroke="#299FFA" stroke-dasharray="11 109" stroke-dashoffset="12">
+        <g>
+          <path pathLength="100" d="M20.47 8.35A9.22 9.22 0 1 0 21.15 13.15H16.45"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_beijingsubway_part si_beijingsubway_station">
+    <g>
+      <path fill="#299FFA" fill-rule="evenodd" d="M8.52 7.1H13.72C15.95 7.1 17.05 9.46 17.05 12S15.95 16.9 13.72 16.9H8.52Q7.4 16.9 7.4 15.78V8.22Q7.4 7.1 8.52 7.1Z
+        M10.04 9.03Q9.6 9.03 9.6 9.47V14.53Q9.6 14.97 10.04 14.97H12.84C14.01 14.97 14.63 14.34 14.63 13.42C14.63 12.67 14.15 12.14 13.31 11.95C14.03 11.72 14.42 11.26 14.42 10.55C14.42 9.66 13.82 9.03 12.73 9.03Z"/>
+    </g>
+  </g>
+</svg>
