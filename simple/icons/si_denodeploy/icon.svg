@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_denodeploy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_denodeploy_launch {
+      0%,94%,100% { transform: none }
+      23% { transform: translate(-1.55px,1.35px) rotate(-8deg) scale(.88,.79) }
+      50% { transform: translate(.96px,-.74px) scale(1.015) }
+      69% { transform: translate(-.32px,.22px) rotate(2deg) scale(.98,1.01) }
+      83% { transform: translate(.12px,-.12px) rotate(-1deg) }
+    }
+    @keyframes si_denodeploy_thrust {
+      0%,10%,100% { transform: none }
+      26% { transform: scale(.43) }
+      49% { transform: scale(1.34) }
+      63% { transform: scale(.79) }
+      78% { transform: scale(1.12) }
+      89% { transform: scale(.94) }
+    }
+    @keyframes si_denodeploy_recoil {
+      0%,8%,95%,100% { transform: none }
+      30% { transform: scale(1.065,.78) }
+      54% { transform: rotate(-3deg) scale(.96,1.055) }
+      73% { transform: rotate(1.5deg) scale(1.025,.947) }
+      86% { transform: rotate(-.55deg) scale(.995,1.02) }
+    }
+    .si_denodeploy_ship { --si_denodeploy_motion: si_denodeploy_launch; transform-origin: 12px 11px }
+    .si_denodeploy_jet { --si_denodeploy_motion: si_denodeploy_thrust; transform-origin: 10.18px 12.62px }
+    .si_denodeploy_shell { --si_denodeploy_motion: si_denodeploy_recoil; transform-origin: 11px 22.4px }
+    .si_denodeploy_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_denodeploy_auto, svg.si_denodeploy:hover .si_denodeploy_replay {
+        animation: var(--si_denodeploy_motion) .8s cubic-bezier(.34,0,.22,1)
+      }
+      svg.si_denodeploy:hover .si_denodeploy_auto { transform: none !important }
+    }
+  </style>
+  <g class="si_denodeploy_ship si_denodeploy_auto">
+    <g class="si_denodeploy_replay">
+      <g class="si_denodeploy_jet si_denodeploy_auto">
+        <g class="si_denodeploy_replay">
+          <path fill="#FFB931" d="M9.13 11.89Q9.55 11.79 9.84 12.08L10.72 12.96Q11.01 13.25 10.91 13.67C10.57 15 8.84 15.4 7.71 15.64Q7 15.8 7.16 15.09C7.4 13.96 7.8 12.23 9.13 11.89Z"/>
+        </g>
+      </g>
+      <g fill="#087F8B">
+        <path d="M12.75 6.01L11.05 10.04 7.51 10.17C6.76 10.2 6.39 9.37 6.89 8.81L8.65 6.84C9.55 5.83 10.87 5.71 12.75 6.01Z"/>
+        <path d="M16.79 10.05L12.76 11.75 12.63 15.29C12.6 16.04 13.43 16.41 13.99 15.91L15.96 14.15C16.97 13.25 17.09 11.93 16.79 10.05Z"/>
+      </g>
+      <path fill="#0DA9EF" d="M20.83 1.74C16.63 1.19 11.24 4.06 9.87 8.32Q9.69 8.88 10.01 9.35C10.91 10.67 12.13 11.89 13.45 12.79Q13.92 13.11 14.48 12.93C18.86 11.52 22.12 6.72 21.78 2.69Q21.71 1.85 20.83 1.74Z"/>
+      <circle cx="16.5" cy="6.7" r="2.5" fill="white"/>
+      <circle cx="16.5" cy="6.7" r="1.25" fill="#08B8B2"/>
+    </g>
+  </g>
+  <g class="si_denodeploy_shell si_denodeploy_auto">
+    <g class="si_denodeploy_replay">
+      <path fill="#07BBAA" d="M2.04 14.25C2.13 13.43 3.15 13.12 3.7 13.76L6.7 17.26Q7.1 17.74 7.67 17.47L9.68 16.5Q10.26 16.22 10.83 16.59L13.24 18.13Q13.82 18.5 14.35 18.03L18.7 14.15C19.4 13.53 20.4 14.12 20.27 15.04C19.67 19.19 15.89 22.4 11.1 22.4C6.18 22.4 1.59 18.56 2.04 14.25Z"/>
+    </g>
+  </g>
+</svg>
