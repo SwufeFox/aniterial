@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_discount">
+  <style>
+    @keyframes mi_discount_fan {
+      0%, 94%, 100% { transform: none }
+      13% { transform: scale(1.035,.95) }
+      38% { transform: rotate(-8deg) scale(.975,.935) }
+      59% { transform: rotate(.8deg) scale(1.025,.951) }
+      76% { transform: rotate(-2.1deg) scale(.995,1.005) }
+    }
+    @keyframes mi_discount_follow {
+      0%, 14%, 98%, 100% { transform: none }
+      45% { transform: rotate(6deg) scale(.985,.957) }
+      64% { transform: translateY(.29px) rotate(-.8deg) scale(1.01,.99) }
+      81% { transform: rotate(1.1deg) }
+    }
+    @keyframes mi_discount_punch {
+      0%, 33%, 93%, 100% { transform: none }
+      48% { transform: scale(.42) }
+      58% { transform: scale(1.37) }
+      70% { transform: scale(.87) }
+      81% { transform: scale(1.06) }
+    }
+    .mi_discount .mi_discount_piece {
+      transform-origin: 6.5px 5.25px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.35,0,.25,1);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_discount_front, svg.mi_discount:hover .mi_discount_front > g { animation-name: mi_discount_fan }
+      .mi_discount_back, svg.mi_discount:hover .mi_discount_back > g { animation-name: mi_discount_follow }
+      .mi_discount_hole, svg.mi_discount:hover .mi_discount_hole > g { animation-name: mi_discount_punch }
+    }
+  </style>
+  <defs>
+    <mask id="mi_discount_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_discount_piece mi_discount_hole">
+        <g class="mi_discount_piece">
+          <circle cx="6.5" cy="5.25" r="1.56" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="mi_discount_piece mi_discount_back">
+    <g class="mi_discount_piece">
+      <path fill="#009E67" d="M2.75 12.65Q2.75 11.94 3.31 12.42L11.96 19.8C12.59 20.34 13.46 20.34 14.1 19.8L20.41 14.41Q20.89 14 21.09 14.67C21.39 15.63 21.13 16.43 20.4 17.05L14.7 21.92C13.68 22.79 12.38 22.79 11.36 21.92L3.68 15.36C3.03 14.81 2.75 14.2 2.75 13.34Z"/>
+    </g>
+  </g>
+  <g class="mi_discount_piece mi_discount_front">
+    <g class="mi_discount_piece">
+      <path fill="#22CA91" mask="url(#mi_discount_cut)" d="M5.74 1.55H11.9C12.71 1.55 13.36 1.81 13.93 2.38L20.49 8.94C21.54 9.99 21.5 11.16 20.4 12.1L14.7 16.97C13.68 17.84 12.38 17.84 11.36 16.97L3.68 10.41C3.03 9.86 2.75 9.25 2.75 8.39V4.54C2.75 2.57 3.76 1.55 5.74 1.55Z"/>
+    </g>
+  </g>
+</svg>
