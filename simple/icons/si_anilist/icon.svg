@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_anilist" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_anilist_a { transform-origin: 8.625px 19.75px }
+    .si_anilist_l { transform-origin: 18px 19.75px }
+    .si_anilist_fold { transform-origin: 18px 4.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_anilist_a.si_anilist_start, svg.si_anilist:hover .si_anilist_a.si_anilist_replay {
+        animation: si_anilist_first .8s ease-in-out
+      }
+      .si_anilist_l.si_anilist_start, svg.si_anilist:hover .si_anilist_l.si_anilist_replay {
+        animation: si_anilist_next .8s ease-in-out
+      }
+      .si_anilist_fold.si_anilist_start, svg.si_anilist:hover .si_anilist_fold.si_anilist_replay {
+        animation: si_anilist_turn .8s ease-in-out
+      }
+    }
+    @keyframes si_anilist_first {
+      0%   { transform: translate(-.56px,-3.25px) scale(.91,.9) }
+      18%  { transform: translate(-.34px,-1.08px) scale(.96,1.04) }
+      32%  { transform: translateY(.34px) scale(1.045,.9) }
+      49%  { transform: translate(-.2px,-.44px) scale(.967,1.03) }
+      65%  { transform: translateY(.1px) scale(1.01,.985) }
+      82%,100% { transform: none }
+    }
+    @keyframes si_anilist_next {
+      0%,16% { transform: translate(.55px,-3.25px) scale(.91,.9) }
+      34% { transform: translate(.2px,-1.05px) scale(.97,1.04) }
+      49% { transform: translate(.33px,.35px) scale(.96,.915) }
+      65% { transform: translate(.1px,-.43px) scale(1.012,1.03) }
+      81% { transform: translate(.08px,.09px) scale(.99,.988) }
+      95%,100% { transform: none }
+    }
+    @keyframes si_anilist_turn {
+      0%,37% { transform: scale(.56,.4) }
+      62% { transform: scale(1.1,1.21) }
+      78% { transform: scale(.96,.92) }
+      96%,100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_anilist_letter">
+      <path d="M13.51 4.25H16C17.2 4.25 18 5.05 18 6.25V15.18Q18 15.65 18.47 15.65H21.2Q22.5 15.65 22.5 16.95V18.45Q22.5 19.75 21.2 19.75H18.75Q17.86 19.75 17.57 18.91L12.82 5.16Q12.51 4.25 13.51 4.25Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_anilist_a si_anilist_start">
+    <g class="si_anilist_a si_anilist_replay">
+      <path fill="#228EFA" fill-rule="evenodd" d="M7.66 4.25H9.59Q10.76 4.25 11.14 5.35L15.69 18.49C15.92 19.16 15.48 19.75 14.76 19.75H12.46Q11.7 19.75 11.46 19.02L10.93 17.36Q10.81 17 10.43 17H6.82Q6.44 17 6.32 17.36L5.79 19.02Q5.55 19.75 4.79 19.75H2.49C1.77 19.75 1.33 19.16 1.56 18.49L6.11 5.35Q6.49 4.25 7.66 4.25ZM8.2 9.03L6.71 13.06Q6.48 13.72 7.18 13.72H10.07Q10.77 13.72 10.54 13.06L9.05 9.03Q8.625 7.92 8.2 9.03Z"/>
+    </g>
+  </g>
+  <g class="si_anilist_l si_anilist_start">
+    <g class="si_anilist_l si_anilist_replay">
+      <g clip-path="url(#si_anilist_letter)">
+        <path fill="#26AFFD" d="M12 4H23V20H12Z"/>
+        <g class="si_anilist_fold si_anilist_start">
+          <g class="si_anilist_fold si_anilist_replay">
+            <path fill="#A5D7FF" d="M15.12 3H19V7.36H17.07Q15.12 7.36 15.12 5.41Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
