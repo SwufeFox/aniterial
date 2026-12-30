@@ -480,5 +480,6 @@ const simpleIcons = {
 "si_bombardier":{"title":"Bombardier","slug":"bombardier","hex":"000000","source":"https://bombardier.com","guidelines":"https://bombardier.com/en/trademarks","group":8,"jelly":"Workflow"},
 "si_bookalope":{"title":"Bookalope","slug":"bookalope","hex":"DC2829","source":"https://bookalope.net","group":1,"jelly":"Checkpoint"},
 "si_bookbub":{"title":"BookBub","slug":"bookbub","hex":"F44336","source":"https://insights.bookbub.com/bookbub-follow-bookmark-buttons-for-authors-websites","group":1,"jelly":"Group"},
-"si_bookingdotcom":{"title":"Booking.com","slug":"bookingdotcom","hex":"003A9A","source":"https://www.bookingholdings.com/media-room","guidelines":"https://www.bookingholdings.com/media-room","group":5,"jelly":"File"}
+"si_bookingdotcom":{"title":"Booking.com","slug":"bookingdotcom","hex":"003A9A","source":"https://www.bookingholdings.com/media-room","guidelines":"https://www.bookingholdings.com/media-room","group":5,"jelly":"File"},
+"si_bookmeter":{"title":"Bookmeter","slug":"bookmeter","hex":"64BC4B","source":"https://bookmeter.com","group":4,"jelly":"Plan"}
 }

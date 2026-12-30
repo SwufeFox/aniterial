@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bookmeter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bookmeter_rise {
+      0% { transform: scale(1,var(--level)) }
+      11% { transform: scale(1.045,var(--dip)) }
+      46% { transform: scale(.92,var(--peak)) }
+      65% { transform: scale(1.04,.917) }
+      82% { transform: scale(.984,1.024) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_bookmeter_surge {
+      0%,22% { transform: translateY(2.6px) }
+      50% { transform: translateY(-2.3px) }
+      69% { transform: translateY(.8px) }
+      85% { transform: translateY(-.35px) }
+      100% { transform: translateY(0) }
+    }
+    .si_bookmeter_bar, .si_bookmeter_bar > g,
+    .si_bookmeter_fill, .si_bookmeter_fill > path {
+      transform-origin: var(--axis) 22.25px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bookmeter_bar, svg.si_bookmeter:hover .si_bookmeter_bar > g {
+        animation: si_bookmeter_rise 550ms cubic-bezier(.33,0,.26,1) var(--lag) backwards;
+      }
+      .si_bookmeter_fill, svg.si_bookmeter:hover .si_bookmeter_fill > path {
+        animation: si_bookmeter_surge 620ms ease-in-out var(--lag) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bookmeter_short">
+      <rect x="2.15" y="14.05" width="5.3" height="8.2" rx="1.42"/>
+    </clipPath>
+    <clipPath id="si_bookmeter_medium">
+      <rect x="9.35" y="8" width="5.3" height="14.25" rx="1.42"/>
+    </clipPath>
+    <clipPath id="si_bookmeter_tall">
+      <rect x="16.55" y="2" width="5.3" height="20.25" rx="1.42"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#10BD88">
+    <g class="si_bookmeter_bar" style="--axis:4.8px;--level:.54;--dip:.41;--peak:1.19;--lag:0ms">
+      <g>
+        <g clip-path="url(#si_bookmeter_short)">
+          <path d="M1 13H8V23H1Z"/>
+          <g class="si_bookmeter_fill" fill="#75CE47">
+            <path d="M1.7 21.6C2.9 18.3 6.2 20.5 7.9 17.8V28H1.7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_bookmeter_bar" style="--axis:12px;--level:.35;--dip:.259;--peak:1.126;--lag:90ms">
+      <g>
+        <g clip-path="url(#si_bookmeter_medium)">
+          <path d="M9 7H15V23H9Z"/>
+          <g class="si_bookmeter_fill" fill="#75CE47">
+            <path d="M8.9 21.4C10.2 17.9 13.4 20.1 15.1 17.1V28H8.9Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_bookmeter_bar" style="--axis:19.2px;--level:.27;--dip:.202;--peak:1.032;--lag:180ms">
+      <g>
+        <g clip-path="url(#si_bookmeter_tall)">
+          <path d="M16 1H23V23H16Z"/>
+          <g class="si_bookmeter_fill" fill="#75CE47">
+            <path d="M16.1 21.2C17.4 17.3 20.8 19.8 22.3 16.4V28H16.1Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
