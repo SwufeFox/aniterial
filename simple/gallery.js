@@ -638,5 +638,6 @@ const simpleIcons = {
 "si_cloudfoundry":{"title":"Cloud Foundry","slug":"cloudfoundry","hex":"0C9ED5","source":"https://www.cloudfoundry.org","guidelines":"https://www.cloudfoundry.org/logo/","group":5,"jelly":"Mic"},
 "si_cloudnativebuild":{"title":"Cloud Native Build","slug":"cloudnativebuild","hex":"F76945","source":"https://docs.cnb.cool/en/logo.html","group":1,"jelly":"Flame"},
 "si_cloudbees":{"title":"CloudBees","slug":"cloudbees","hex":"1997B5","source":"https://www.cloudbees.com","group":5,"jelly":"Link"},
-"si_cloudcannon":{"title":"CloudCannon","slug":"cloudcannon","hex":"407AFC","source":"https://cloudcannon.com","group":5,"jelly":"Cloud"}
+"si_cloudcannon":{"title":"CloudCannon","slug":"cloudcannon","hex":"407AFC","source":"https://cloudcannon.com","group":5,"jelly":"Cloud"},
+"si_cloudera":{"title":"Cloudera","slug":"cloudera","hex":"F96702","source":"https://www.cloudera.com","group":2,"jelly":"Timer"}
 }
