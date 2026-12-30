@@ -107,5 +107,6 @@ const simpleIcons = {
 "si_e":{"title":"/e/","slug":"e","hex":"000000","source":"https://doc.e.foundation","group":8,"jelly":"Code"},
 "si_1dot1dot1dot1":{"title":"1.1.1.1","slug":"1dot1dot1dot1","hex":"221E68","source":"https://one.one.one.one","group":5,"jelly":"Cloud"},
 "si_1and1":{"title":"1&1","slug":"1and1","hex":"003D8F","source":"https://www.united-internet.de/en/newsroom/media-center/logos.html","group":5,"jelly":"Monitor"},
-"si_1001tracklists":{"title":"1001Tracklists","slug":"1001tracklists","hex":"40AEF0","source":"https://www.1001tracklists.com","group":5,"jelly":"Music"}
+"si_1001tracklists":{"title":"1001Tracklists","slug":"1001tracklists","hex":"40AEF0","source":"https://www.1001tracklists.com","group":5,"jelly":"Music"},
+"si_1panel":{"title":"1Panel","slug":"1panel","hex":"0854C1","source":"https://1panel.cn","group":5,"jelly":"Connect"}
 }
