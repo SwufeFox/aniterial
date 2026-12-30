@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_postman" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_postman_disk { --si_postman_play:si_postman_bounce; transform-origin:12px 12px }
+    .si_postman_pen { --si_postman_play:si_postman_launch; transform-origin:12px 12px }
+    .si_postman_tip { --si_postman_play:si_postman_turn; transform-origin:16.9px 7.1px }
+    .si_postman_tail { --si_postman_play:si_postman_flick; transform-origin:7.85px 17.7px }
+    .si_postman_wake { --si_postman_play:si_postman_streak; transform-origin:11px 13px }
+    .si_postman_auto,.si_postman_auto > g { transform-box:view-box }
+    .si_postman_auto > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_postman_auto,svg.si_postman:hover .si_postman_auto > g {
+        animation:var(--si_postman_play) .8s cubic-bezier(.34,0,.24,1)
+      }
+    }
+    @keyframes si_postman_bounce {
+      0%,96%,100% { transform:none }
+      19% { transform:scale(1.055,.926) }
+      43% { transform:scale(.956,1.066) }
+      64% { transform:scale(1.027,.974) }
+      81% { transform:scale(.993,1.012) }
+    }
+    @keyframes si_postman_launch {
+      0%,94%,100% { transform:none }
+      20% { transform:translate(-1.37px,1.14px) rotate(-16deg) scale(.83) }
+      43% { transform:translate(1.13px,-1.04px) rotate(7deg) scale(.88) }
+      63% { transform:translate(-.36px,.3px) rotate(-4deg) scale(1.015) }
+      79% { transform:translate(.14px,-.14px) rotate(1.3deg) scale(.99) }
+    }
+    @keyframes si_postman_turn {
+      0%,16%,93%,100% { transform:none }
+      35% { transform:rotate(-58deg) }
+      54% { transform:rotate(22deg) }
+      73% { transform:rotate(-7deg) }
+    }
+    @keyframes si_postman_flick {
+      0%,8%,96%,100% { transform:none }
+      27% { transform:rotate(19deg) scale(.82) }
+      47% { transform:rotate(-12deg) scale(1.34) }
+      66% { transform:rotate(8deg) scale(.9) }
+      82% { transform:rotate(-3deg) scale(1.06) }
+    }
+    @keyframes si_postman_streak {
+      0%,21% { stroke:#ffcc4a; opacity:0; transform:translate(-1.6px,1.6px) scale(.85) }
+      36% { stroke:#ffcc4a; opacity:1; transform:none }
+      59%,100% { stroke:#ffcc4a; opacity:0; transform:translate(1.7px,-1.7px) scale(1.06) }
+    }
+  </style>
+  <g class="si_postman_auto si_postman_disk">
+    <g><circle cx="12" cy="12" r="10.5" fill="#ff602b"/></g>
+  </g>
+  <g class="si_postman_auto si_postman_wake">
+    <g stroke-width="1.15" stroke-linecap="round">
+      <path d="M5.9 11.7 9.1 8.5M13.7 18.15l2.6-2.6"/>
+    </g>
+  </g>
+  <g class="si_postman_auto si_postman_pen" fill="white">
+    <g>
+      <g class="si_postman_auto si_postman_tail">
+        <g fill="#ffc747">
+          <path d="M7.98 17.05 6.3 18.73c-.26.26-.09.7.28.72l1.79.09c.34.02.56-.32.45-.62l-.56-1.71Z"/>
+        </g>
+      </g>
+      <path d="M13.51 9.36 7.99 14.88c-.34.34-.91.02-.79-.45.69-2.61 3.31-5.73 5.94-5.92.47-.03.7.52.37.85Z"/>
+      <path d="M14.64 10.49c.33-.33.88-.1.85.37-.2 2.71-3 5.12-7.02 7.32a.51.51 0 0 1-.61-.09l-.46-.46Z"/>
+      <g class="si_postman_auto si_postman_tip">
+        <g>
+          <circle cx="16.9" cy="7.1" r="2.12"/>
+          <path d="m18.49 5.56-1.54 1.54 1.54 1.54" fill="none" stroke="#ff602b" stroke-width=".81" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
