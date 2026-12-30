@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_minor_crash" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_minor_crash_jolt {
+      0%,95%,100% { transform:none }
+      12% { transform:translate(-.18px,-.18px) rotate(-1deg) scale(.985,1.015) }
+      22% { transform:translate(.34px,.83px) rotate(2.6deg) scale(1.075,.84) }
+      36% { transform:translate(-.32px,-.13px) rotate(-1.65deg) scale(.97,1.008) }
+      50% { transform:translate(.2px,.32px) rotate(1.25deg) scale(1.03,.94) }
+      65% { transform:translate(-.09px,-.1px) rotate(-.65deg) scale(.985,1.01) }
+      80% { transform:translateY(.08px) scale(1.006,.99) }
+    }
+    @keyframes mi_minor_crash_tires {
+      0%,15%,90%,100% { transform:none }
+      26% { transform:scale(1.045,.8) }
+      41% { transform:translateY(-.36px) scale(.98,1.06) }
+      55% { transform:scale(1.02,.91) }
+      72% { transform:scale(.995,1.025) }
+    }
+    @keyframes mi_minor_crash_burst {
+      0%,21% { transform:translateY(.04px) scale(0) }
+      38% { transform:translateY(-.09px) scale(1.14) }
+      52% { transform:translateY(.06px) scale(.86) }
+      67% { transform:translateY(-.05px) scale(1.06) }
+      81% { transform:scale(.98) }
+      93%,100% { transform:none }
+    }
+    .mi_minor_crash_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_minor_crash_part, svg.mi_minor_crash:hover .mi_minor_crash_part > g {
+        animation:var(--mi_minor_crash_motion) calc(800ms - var(--mi_minor_crash_delay,0ms)) cubic-bezier(.33,0,.26,1) var(--mi_minor_crash_delay,0ms) backwards
+      }
+    }
+  </style>
+  <g class="mi_minor_crash_part" fill="#007D68" style="--mi_minor_crash_motion:mi_minor_crash_tires;transform-origin:12px 22.4px">
+    <g>
+      <rect x="4.45" y="17.45" width="3.05" height="4.95" rx="1.3"/>
+      <rect x="16.5" y="17.45" width="3.05" height="4.95" rx="1.3"/>
+    </g>
+  </g>
+  <g class="mi_minor_crash_part" fill="white" style="--mi_minor_crash_motion:mi_minor_crash_jolt;transform-origin:12px 19.8px">
+    <g>
+      <path fill="#22CA91" d="M8.25 7.3h7.5c1.03 0 1.93.63 2.29 1.59l1.36 3.61q.07.2.26.31a3.34 3.34 0 0 1 1.59 2.85v2.04a2.45 2.45 0 0 1-2.45 2.45H5.2a2.45 2.45 0 0 1-2.45-2.45v-2.04a3.34 3.34 0 0 1 1.59-2.85q.19-.11.26-.31l1.36-3.61A2.45 2.45 0 0 1 8.25 7.3Z"/>
+      <path d="M8.83 8.95h6.34c.52 0 .96.31 1.15.8l.75 2c.19.51-.18 1.05-.73 1.05H7.66c-.55 0-.92-.54-.73-1.05l.75-2c.19-.49.63-.8 1.15-.8Z"/>
+      <circle cx="6.6" cy="16.4" r="1.68"/>
+      <circle cx="17.4" cy="16.4" r="1.68"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#007D68" stroke-width="1.8" stroke-linecap="round" style="--mi_minor_crash_motion:mi_minor_crash_burst">
+    <g class="mi_minor_crash_part" style="transform-origin:12px 5.2px">
+      <g><path d="M12 4.55v-1.9"/></g>
+    </g>
+    <g class="mi_minor_crash_part" style="transform-origin:8.65px 5.55px;--mi_minor_crash_delay:35ms">
+      <g><path d="M8.65 4.65 7.2 3.05"/></g>
+    </g>
+    <g class="mi_minor_crash_part" style="transform-origin:15.35px 5.55px;--mi_minor_crash_delay:55ms">
+      <g><path d="M15.35 4.65 16.8 3.05"/></g>
+    </g>
+  </g>
+</svg>
