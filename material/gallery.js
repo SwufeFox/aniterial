@@ -2146,5 +2146,6 @@ const gallery = {
   "mi_change_circle": [1, "change_circle"],
   "mi_restart_alt": [1, "restart_alt"],
   "mi_mode_standby": [1, "mode_standby"],
-  "mi_track_changes": [1, "track_changes"]
+  "mi_track_changes": [1, "track_changes"],
+  "mi_get_app": [2, "get_app"]
 }
