@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_horizontal_split" fill="#977AFF">
+  <style>
+    .mi_horizontal_split_top { --split-motion: mi_horizontal_split_top; transform-origin: 12px 5.2px }
+    .mi_horizontal_split_line { --split-motion: mi_horizontal_split_line; transform-origin: 12px 9.7px }
+    .mi_horizontal_split_pane { --split-motion: mi_horizontal_split_pane; transform-origin: 12px 16.5px }
+    svg.mi_horizontal_split > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_horizontal_split > g,
+      svg.mi_horizontal_split:hover > g > g {
+        animation: var(--split-motion) .8s cubic-bezier(.38,0,.24,1)
+      }
+    }
+    @keyframes mi_horizontal_split_top {
+      0%, 94%, 100% { transform: none }
+      13% { transform: translateY(.55px) scale(.9,1.06) }
+      36% { transform: translateY(-1.55px) scale(1.06,.87) }
+      62% { transform: translateY(.32px) scale(.97,1.07) }
+      79% { transform: translateY(-.13px) scale(1.01,.98) }
+    }
+    @keyframes mi_horizontal_split_line {
+      0%, 7%, 97%, 100% { transform: none }
+      20% { transform: translateY(.28px) scale(.84,1.1) }
+      41% { transform: translateY(-1.28px) scale(1.045,.91) }
+      64% { transform: translateY(.29px) scale(.96,1.06) }
+      83% { transform: translateY(-.11px) scale(1.015,.98) }
+    }
+    @keyframes mi_horizontal_split_pane {
+      0%, 96%, 100% { transform: none }
+      12% { transform: translateY(-.48px) scale(.96,.94) }
+      35% { transform: translateY(1.7px) scale(1.07,.83) }
+      59% { transform: translateY(-.36px) scale(.95,1.05) }
+      77% { transform: translateY(.16px) scale(1.02,.975) }
+    }
+  </style>
+  <g class="mi_horizontal_split_top">
+    <g><rect x="2.25" y="4" width="19.5" height="2.4" rx="1.2"/></g>
+  </g>
+  <g class="mi_horizontal_split_line">
+    <g><rect x="2.25" y="8.5" width="19.5" height="2.4" rx="1.2"/></g>
+  </g>
+  <g class="mi_horizontal_split_pane" fill="#734EE8">
+    <g><rect x="2.25" y="13" width="19.5" height="7" rx="1.8"/></g>
+  </g>
+</svg>
