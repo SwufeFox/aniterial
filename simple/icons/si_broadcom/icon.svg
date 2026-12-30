@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_broadcom" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_broadcom_beat {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(1.046,.929) }
+      36% { transform: scale(.965,1.051) }
+      55% { transform: scale(1.028,.966) }
+      73% { transform: scale(.989,1.015) }
+      88% { transform: scale(1.005,.994) }
+    }
+    @keyframes si_broadcom_signal {
+      0%, 100% { transform: scale(1) }
+      13% { transform: scale(1.062,.755) }
+      29% { transform: scale(.944,1.187) }
+      46% { transform: scale(1.033,.842) }
+      62% { transform: scale(1.082,1.102) }
+      77% { transform: scale(.973,.951) }
+      90% { transform: scale(1.013,1.018) }
+    }
+    .si_broadcom_disc, .si_broadcom_disc > g { transform-origin: 12px 12px }
+    .si_broadcom_wave, .si_broadcom_wave > g { transform-origin: 12px 15.75px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_broadcom_disc, svg.si_broadcom:hover .si_broadcom_disc > g {
+        animation: si_broadcom_beat 750ms ease-in-out
+      }
+      .si_broadcom_wave, svg.si_broadcom:hover .si_broadcom_wave > g {
+        animation: si_broadcom_signal 800ms cubic-bezier(.38,0,.26,1)
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_broadcom_rim">
+      <circle cx="12" cy="12" r="10.3"/>
+    </clipPath>
+  </defs>
+  <g class="si_broadcom_disc">
+    <g clip-path="url(#si_broadcom_rim)">
+      <path fill="#F51B42" d="M0 0H24V24H0Z"/>
+      <g class="si_broadcom_wave">
+        <g>
+          <path fill="#CA1039" stroke="#FFF" stroke-width="1.94" stroke-linejoin="round"
+            d="M-3 18
+               C.3 18 2.3 15.3 4.15 15.3
+               C5.55 15.3 6.59 16.92 8.1 16.92
+               C9.18 16.92 9.58 16.09 9.9 14.59
+               C10.68 10.89 10.95 7.08 12 7.08
+               C13.05 7.08 13.32 10.89 14.1 14.59
+               C14.42 16.09 14.82 16.92 15.9 16.92
+               C17.41 16.92 18.45 15.3 19.85 15.3
+               C21.7 15.3 23.7 18 27 18
+               V32H-3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
