@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_deepgram" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_deepgram_body { transform-origin: 14px 12px }
+    .si_deepgram_counter { transform-origin: 13px 12px }
+    .si_deepgram_bowl { transform-origin: 12.1px 12px }
+
+    @keyframes si_deepgram_breathe {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(1.03,.865) }
+      34% { transform: scale(.903,1.09) }
+      51% { transform: scale(1.025,.926) }
+      67% { transform: scale(.963,1.046) }
+      83% { transform: scale(1.01,.984) }
+    }
+    @keyframes si_deepgram_sing {
+      0%, 100% { transform: scale(1) }
+      13% { transform: scale(1.025,.44) }
+      29% { transform: scale(.765,1.103) }
+      46% { transform: scale(.96,.63) }
+      62% { transform: scale(.855,1.067) }
+      78% { transform: scale(1.012,.914) }
+      90% { transform: scale(.985,1.018) }
+    }
+    @keyframes si_deepgram_echo {
+      0%, 6%, 100% { transform: scaleX(1) }
+      22% { transform: scaleX(.86) }
+      39% { transform: scaleX(1.072) }
+      55% { transform: scaleX(.89) }
+      71% { transform: scaleX(1.057) }
+      86% { transform: scaleX(.972) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_deepgram_body.si_deepgram_load, svg.si_deepgram:hover .si_deepgram_body.si_deepgram_replay {
+        animation: si_deepgram_breathe 740ms ease-in-out;
+      }
+      .si_deepgram_counter.si_deepgram_load, svg.si_deepgram:hover .si_deepgram_counter.si_deepgram_replay {
+        animation: si_deepgram_sing 760ms ease-in-out;
+      }
+      .si_deepgram_bowl.si_deepgram_load, svg.si_deepgram:hover .si_deepgram_bowl.si_deepgram_replay {
+        animation: si_deepgram_echo 800ms ease-in-out;
+      }
+      svg.si_deepgram:hover .si_deepgram_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_deepgram_opening" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_deepgram_counter si_deepgram_load">
+        <g class="si_deepgram_counter si_deepgram_replay">
+          <path fill="black" d="M8.55 9.35C8.55 6.28 9.58 4.85 12.32 4.85C15.85 4.85 17.65 7.84 17.65 12S15.85 19.15 12.32 19.15C9.58 19.15 8.55 17.72 8.55 14.65Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_deepgram_body si_deepgram_load">
+    <g class="si_deepgram_body si_deepgram_replay">
+      <g mask="url(#si_deepgram_opening)">
+        <g class="si_deepgram_bowl si_deepgram_load">
+          <g class="si_deepgram_bowl si_deepgram_replay">
+            <path fill="#F84ACE" d="M12.1 2.2C18.08 2.2 22.3 6.24 22.3 12S18.08 21.8 12.1 21.8Z"/>
+          </g>
+        </g>
+        <path fill="#8354FF" d="M3.36 2.02C7 2.77 9.15 2.2 12.1 2.2C15.54 2.2 19.56 6.34 19.56 12S15.54 21.8 12.1 21.8C9.15 21.8 7 21.23 3.36 21.98C2.38 22.18 1.7 21.6 1.7 20.76C1.7 20.1 2.06 19.73 2.81 19.48C4.91 18.79 5.23 17.28 5.23 14.24V9.76C5.23 6.72 4.91 5.21 2.81 4.52C2.06 4.27 1.7 3.9 1.7 3.24C1.7 2.4 2.38 1.82 3.36 2.02Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
