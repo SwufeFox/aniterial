@@ -437,5 +437,6 @@ const simpleIcons = {
 "si_billboard":{"title":"Billboard","slug":"billboard","hex":"000000","source":"https://www.billboard.com","group":8,"jelly":"Columns"},
 "si_bim":{"title":"BIM","slug":"bim","hex":"EB1928","source":"https://commons.wikimedia.org/wiki/File:Bim_(company)_logo.svg","group":1,"jelly":"Group"},
 "si_binance":{"title":"Binance","slug":"binance","hex":"F0B90B","source":"https://binance.com","group":3,"jelly":"Coin"},
-"si_biolink":{"title":"Bio Link","slug":"biolink","hex":"000000","source":"https://bio.link","group":8,"jelly":"Link"}
+"si_biolink":{"title":"Bio Link","slug":"biolink","hex":"000000","source":"https://bio.link","group":8,"jelly":"Link"},
+"si_bioconductor":{"title":"Bioconductor","slug":"bioconductor","hex":"1A81C2","source":"https://github.com/Bioconductor/BiocStickers/blob/2e3af2dd45ce43e18110c91b687ebcb996cffae9/Bioconductor/Bioconductor-note.svg","guidelines":"https://bioconductor.org/about/logo/","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Connect"}
 }
