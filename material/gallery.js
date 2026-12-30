@@ -2215,5 +2215,6 @@ const gallery = {
   "mi_escalator": [7, "escalator"],
   "mi_transfer_within_a_station": [7, "transfer_within_a_station"],
   "mi_wc": [7, "wc"],
-  "mi_departure_board": [7, "departure_board"]
+  "mi_departure_board": [7, "departure_board"],
+  "mi_co2": [7, "co2"]
 }
