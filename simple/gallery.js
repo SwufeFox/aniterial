@@ -255,5 +255,6 @@ const simpleIcons = {
 "si_apacheavro":{"title":"Apache Avro","slug":"apacheavro","hex":"30638E","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"},
 "si_apachecassandra":{"title":"Apache Cassandra","slug":"apachecassandra","hex":"1287B1","source":"https://www.apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Eye"},
 "si_apachecloudstack":{"title":"Apache CloudStack","slug":"apachecloudstack","hex":"2AA5DC","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Cloud"},
-"si_apachecordova":{"title":"Apache Cordova","slug":"apachecordova","hex":"E8E8E8","source":"https://cordova.apache.org/artwork","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":8,"jelly":"Memory"}
+"si_apachecordova":{"title":"Apache Cordova","slug":"apachecordova","hex":"E8E8E8","source":"https://cordova.apache.org/artwork","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":8,"jelly":"Memory"},
+"si_apachecouchdb":{"title":"Apache CouchDB","slug":"apachecouchdb","hex":"E42528","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Stop"}
 }
