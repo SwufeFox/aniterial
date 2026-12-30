@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_deepcool" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_deepcool_intake,.si_deepcool_intake>g{transform-origin:10px 13.3px}
+    .si_deepcool_outlet,.si_deepcool_outlet>g{transform-origin:13.75px 15.75px}
+    .si_deepcool_current{fill:none;stroke:#abffe4;stroke-width:1.45;stroke-linecap:round;stroke-dasharray:4 32;stroke-dashoffset:5;stroke-opacity:0}
+    @keyframes si_deepcool_in {
+      0%{transform:translate(-2px,-1px) scale(.78,.72)}
+      21%{transform:translate(-.5px,-.12px) scale(.92,1.055)}
+      39%{transform:translate(.2px,.08px) scale(1.07,.96)}
+      58%{transform:translate(-.22px,-.2px) scale(.985,1.02)}
+      78%,100%{transform:none}
+    }
+    @keyframes si_deepcool_out {
+      0%,34%{transform:translate(1.5px,1.25px) scale(.7,.73)}
+      49%{transform:translate(.7px,.3px) scale(.84,.62)}
+      62%{transform:translate(-.15px,0) scale(1.16,.95)}
+      74%{transform:scale(.96,1.09)}
+      85%{transform:scale(1.02,.975)}
+      96%,100%{transform:none}
+    }
+    @keyframes si_deepcool_supply {
+      0%,5%{stroke-dashoffset:5;stroke-opacity:0}
+      12%{stroke-opacity:1}
+      46%{stroke-opacity:1}
+      54%,100%{stroke-dashoffset:-21;stroke-opacity:0}
+    }
+    @keyframes si_deepcool_return {
+      0%,49%{stroke-dashoffset:5;stroke-opacity:0}
+      61%{stroke-opacity:1}
+      85%{stroke-opacity:1}
+      100%{stroke-dashoffset:-11;stroke-opacity:0}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .si_deepcool_intake,svg.si_deepcool:hover .si_deepcool_intake>g{animation:si_deepcool_in 800ms ease-in-out}
+      .si_deepcool_outlet,svg.si_deepcool:hover .si_deepcool_outlet>g{animation:si_deepcool_out 800ms ease-in-out}
+      .si_deepcool_supply,svg.si_deepcool:hover .si_deepcool_supply>path{animation:si_deepcool_supply 800ms linear}
+      .si_deepcool_return,svg.si_deepcool:hover .si_deepcool_return>path{animation:si_deepcool_return 800ms linear}
+      svg.si_deepcool:hover .si_deepcool_intake,svg.si_deepcool:hover .si_deepcool_outlet{transform:none!important}
+    }
+  </style>
+  <g class="si_deepcool_intake">
+    <g>
+      <path fill="#19c69a" d="M9.25 3a1.4 1.4 0 0 1 2.8 0v5.1q0 1.8-1.8 1.8h-2.3q-.55 0-.55.55v.9q0 .55.55.55H10a1.4 1.4 0 0 1 0 2.8H6.5q-1.9 0-1.9-1.9V9q0-1.9 1.9-1.9h2.2q.55 0 .55-.55Z"/>
+      <path fill="#05ad8e" d="M9.25 6.55v.88q0 1.1-1.15 1.1H6.5q0-1.43 1.35-1.43h.85q.55 0 .55-.55ZM4.6 12.8q0-.95 1.32-1.25 0 1.9 2.16 1.9 0 1.25-1.58 1.25-1.9 0-1.9-1.9Z"/>
+      <g class="si_deepcool_current si_deepcool_supply">
+        <path d="M10.65 3v4.1q0 1.4-1.4 1.4H7.4Q6 8.5 6 9.9v2q0 1.4 1.4 1.4H10"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_deepcool_outlet">
+    <g>
+      <path fill="#049c8b" d="M12.35 21v-4.75q0-1.9 1.9-1.9H18a1.4 1.4 0 0 1 0 2.8h-2.3q-.55 0-.55.55V21a1.4 1.4 0 0 1-2.8 0Z"/>
+      <path fill="#058783" d="M12.35 16.25q0-1.9 1.9-1.9H16q0 1.25-1.1 1.25-1.28 0-1.28 1.4 0 1.08-1.27 1.08Z"/>
+      <g class="si_deepcool_current si_deepcool_return">
+        <path d="M13.75 21v-3.85q0-1.4 1.4-1.4H18"/>
+      </g>
+    </g>
+  </g>
+</svg>
