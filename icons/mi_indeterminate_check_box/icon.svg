@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_indeterminate_check_box">
+  <style>
+    @keyframes mi_indeterminate_check_box_press {
+      0%, 92%, 100% { transform: none }
+      20% { transform: translateY(1.55px) scale(1.075,.83) }
+      42% { transform: translateY(-.34px) scale(.965,1.043) }
+      61% { transform: translateY(.43px) scale(1.028,.95) }
+      77% { transform: translateY(-.1px) scale(.992,1.012) }
+    }
+    @keyframes mi_indeterminate_check_box_face {
+      0%, 88%, 100% { transform: none }
+      20% { transform: scaleY(1.05) }
+      44% { transform: scaleY(.977) }
+      62% { transform: scaleY(1.012) }
+      78% { transform: scaleY(.996) }
+    }
+    @keyframes mi_indeterminate_check_box_slide {
+      0%, 6%, 96%, 100% { transform: none }
+      26% { transform: translate(-2.45px,.47px) scale(.53,1.24) }
+      47% { transform: translate(.95px,-.42px) scale(1.16,.88) }
+      65% { transform: translate(-.37px,.18px) scale(.91,1.08) }
+      82% { transform: translate(.12px,-.06px) scale(1.035,.975) }
+    }
+    .mi_indeterminate_check_box_press, .mi_indeterminate_check_box_slide { transform-origin: 12px 12px }
+    .mi_indeterminate_check_box_face { transform-origin: 12px 2.2px }
+    svg.mi_indeterminate_check_box g > g:not([class]) { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_indeterminate_check_box_press, svg.mi_indeterminate_check_box:hover .mi_indeterminate_check_box_press > g {
+        animation: mi_indeterminate_check_box_press 800ms ease-in-out
+      }
+      .mi_indeterminate_check_box_face, svg.mi_indeterminate_check_box:hover .mi_indeterminate_check_box_face > g {
+        animation: mi_indeterminate_check_box_face 800ms ease-in-out
+      }
+      .mi_indeterminate_check_box_slide, svg.mi_indeterminate_check_box:hover .mi_indeterminate_check_box_slide > g {
+        animation: mi_indeterminate_check_box_slide 800ms ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_indeterminate_check_box_press">
+    <g>
+      <rect x="2.32" y="11" width="19.36" height="10.8" rx="3.7" fill="#DF204D"/>
+      <g class="mi_indeterminate_check_box_face">
+        <g>
+          <rect x="2.2" y="2.2" width="19.6" height="18.5" rx="3.7" fill="#FF4769"/>
+        </g>
+      </g>
+      <g class="mi_indeterminate_check_box_slide">
+        <g>
+          <rect x="6.5" y="10.7" width="11" height="2.6" rx="1.3" fill="#FFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2101,5 +2101,6 @@ const gallery = {
   "mi_flaky": [1, "flaky"],
   "mi_remove_done": [1, "remove_done"],
   "mi_where_to_vote": [1, "where_to_vote"],
-  "mi_deselect": [1, "deselect"]
+  "mi_deselect": [1, "deselect"],
+  "mi_indeterminate_check_box": [1, "indeterminate_check_box"]
 }
