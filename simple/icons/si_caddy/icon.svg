@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_caddy" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linejoin="round" pointer-events="bounding-box">
+  <style>
+    .si_caddy_orbit { --si_caddy_motion: si_caddy_turn; transform-origin: 11.75px 12px }
+    .si_caddy_lock { --si_caddy_motion: si_caddy_catch; transform-origin: 11.75px 12px }
+    .si_caddy_bow { --si_caddy_motion: si_caddy_latch; transform-origin: 9.05px 10.3px }
+    .si_caddy_large { --si_caddy_motion: si_caddy_snap; transform-origin: 5.54px 18.66px }
+    .si_caddy_small { --si_caddy_motion: si_caddy_ping; transform-origin: 20.07px 6.78px }
+    .si_caddy_pin { --si_caddy_motion: si_caddy_insert; transform-origin: 6.9px 17.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_caddy .si_caddy_start, svg.si_caddy:hover .si_caddy_replay {
+        animation: var(--si_caddy_motion) .8s cubic-bezier(.42,0,.26,1)
+      }
+    }
+    @keyframes si_caddy_turn {
+      0% { transform: rotate(-34deg) scale(.925) }
+      15% { transform: rotate(-42deg) scale(.92) }
+      53% { transform: rotate(3.5deg) scale(1.012) }
+      69% { transform: rotate(-1.8deg) scale(.993) }
+      83% { transform: rotate(.55deg) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_caddy_catch {
+      0% { transform: rotate(-27deg) scale(.84) }
+      15% { transform: rotate(-38deg) scale(.82,.84) }
+      53% { transform: rotate(1deg) scale(1.035,.89) }
+      69% { transform: rotate(-.7deg) scale(.98,1.045) }
+      83% { transform: rotate(.2deg) scale(1.008,.983) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_caddy_latch {
+      0% { transform: rotate(-34deg) }
+      25% { transform: rotate(-40deg) }
+      37% { transform: rotate(-32deg) }
+      50% { transform: rotate(2deg) scale(1,.92) }
+      64% { transform: rotate(-4deg) scale(1,1.02) }
+      78% { transform: rotate(1deg) }
+      90%,100% { transform: none }
+    }
+    @keyframes si_caddy_insert {
+      0%,32% { transform: scale(.16) }
+      55% { transform: scale(1.09) }
+      71% { transform: scale(.92) }
+      84% { transform: scale(1.025) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_caddy_snap {
+      0%,40% { transform: scale(.93) }
+      57% { transform: scale(1.08) }
+      73% { transform: scale(.97) }
+      87% { transform: scale(1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_caddy_ping {
+      0%,48% { transform: scale(.94) }
+      66% { transform: scale(1.12) }
+      81% { transform: scale(.95) }
+      92% { transform: scale(1.02) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_caddy_orbit si_caddy_start" stroke="#0875E9">
+    <g class="si_caddy_orbit si_caddy_replay">
+      <path stroke-width="1.22" d="M3.7 17.62A9.8 9.8 0 0 1 19.16 5.56M20.72 8.14A9.8 9.8 0 0 1 6.75 20.43"/>
+      <g class="si_caddy_large si_caddy_start">
+        <g class="si_caddy_large si_caddy_replay">
+          <g class="si_caddy_pin si_caddy_start">
+            <g class="si_caddy_pin si_caddy_replay">
+              <path fill="#249EFA" stroke="none" d="M6.36 16.87 10.44 13.01C10.96 12.52 11.7 13.25 11.21 13.78L7.34 17.85Z"/>
+            </g>
+          </g>
+          <circle cx="5.54" cy="18.66" r="2.04" stroke-width="1.34"/>
+        </g>
+      </g>
+      <g class="si_caddy_small si_caddy_start">
+        <g class="si_caddy_small si_caddy_replay">
+          <path fill="#249EFA" stroke="none" d="M18.58 7.4 17.54 8.49C17.08 8.98 17.76 9.68 18.26 9.22L19.51 8.06Z"/>
+          <circle cx="20.07" cy="6.78" r="1.47" stroke-width="1.14"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_caddy_lock si_caddy_start" stroke="#249EFA" stroke-width="1.74" stroke-linecap="round">
+    <g class="si_caddy_lock si_caddy_replay">
+      <g class="si_caddy_bow si_caddy_start">
+        <g class="si_caddy_bow si_caddy_replay">
+          <path d="M9.05 10.3V8.62a2.7 2.7 0 0 1 5.4 0v1.68"/>
+        </g>
+      </g>
+      <path d="M6.85 13.25V11.9c0-1.04.58-1.6 1.63-1.6h6.54c1.05 0 1.63.56 1.63 1.6v4.06c0 1.06-.58 1.64-1.63 1.64h-4.37"/>
+    </g>
+  </g>
+</svg>
