@@ -195,5 +195,6 @@ const simpleIcons = {
 "si_akiflow":{"title":"Akiflow","slug":"akiflow","hex":"AF38F9","source":"https://www.akiflow.com","group":6,"jelly":"Code"},
 "si_alacritty":{"title":"Alacritty","slug":"alacritty","hex":"F46D01","source":"https://github.com/alacritty/alacritty/blob/6d8db6b9dfadd6164c4be7a053f25db8ef6b7998/extra/logo/alacritty-simple.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"},
 "si_alamy":{"title":"Alamy","slug":"alamy","hex":"00FF7B","source":"https://www.alamy.com","group":4,"jelly":"Sprout"},
-"si_albertheijn":{"title":"Albert Heijn","slug":"albertheijn","hex":"04ACE6","source":"https://www.ah.nl","group":5,"jelly":"Connect"}
+"si_albertheijn":{"title":"Albert Heijn","slug":"albertheijn","hex":"04ACE6","source":"https://www.ah.nl","group":5,"jelly":"Connect"},
+"si_albumoftheyear":{"title":"Album of the Year","slug":"albumoftheyear","hex":"222222","source":"https://albumoftheyear.org","group":8,"jelly":"Music"}
 }
