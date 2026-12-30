@@ -849,5 +849,6 @@ const simpleIcons = {
 "si_devbox":{"title":"Devbox","slug":"devbox","hex":"280459","source":"https://github.com/jetify-com/devbox/blob/c3cab01d7375726f0121a25fc0f5c838484246f7/docs/app/static/img/devbox_logo_light.svg","group":6,"jelly":"Code"},
 "si_developmentcontainers":{"title":"Development Containers","slug":"developmentcontainers","hex":"2753E3","source":"https://github.com/microsoft/fluentui-system-icons/blob/3e1e525f4499a22d46039ef54e9b9a86b809bc66/assets/Cube/SVG/ic_fluent_cube_24_regular.svg","license":{"type":"CC-BY-4.0"},"aliases":{"aka":["devcontainers"]},"group":5,"jelly":"Database"},
 "si_devexpress":{"title":"DevExpress","slug":"devexpress","hex":"FF7200","source":"https://www.devexpress.com/aboutus/","group":2,"jelly":"Tools"},
-"si_deviantart":{"title":"DeviantArt","slug":"deviantart","hex":"05CC47","source":"https://help.deviantart.com/21","group":4,"jelly":"Activity"}
+"si_deviantart":{"title":"DeviantArt","slug":"deviantart","hex":"05CC47","source":"https://help.deviantart.com/21","group":4,"jelly":"Activity"},
+"si_devpost":{"title":"Devpost","slug":"devpost","hex":"003E54","source":"https://github.com/challengepost/supportcenter/blob/e40066cde2ed25dc14c0541edb746ff8c6933114/images/devpost-icon-rgb.svg","group":5,"jelly":"Gem"}
 }
