@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_avianca" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_avianca_takeoff {
+      0%, 100% { transform: none }
+      20% { transform: translate(-.55px,.55px) scale(.93,.95) }
+      49% { transform: translate(1.2px,-1.25px) scale(1,.96) }
+      73% { transform: translate(-.17px,.14px) scale(.99,1.015) }
+    }
+    @keyframes si_avianca_sweep {
+      0%, 100% { transform: none }
+      17% { transform: rotate(-17deg) scale(.88,.74) }
+      43% { transform: rotate(11deg) scale(.96,.9) }
+      66% { transform: rotate(-3.5deg) scale(1.03,.985) }
+      83% { transform: rotate(1.4deg) scale(1,.98) }
+    }
+    @keyframes si_avianca_stream {
+      0%, 7%, 100% { transform: none }
+      25% { transform: skewY(-8deg) scaleX(.94) }
+      46% { transform: skewY(8.5deg) scaleX(1.035) }
+      68% { transform: skewY(-5deg) scaleX(.99) }
+      85% { transform: skewY(1.8deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_avianca_flight, svg.si_avianca:hover .si_avianca_flight > g {
+        animation: si_avianca_takeoff 760ms ease-in-out;
+        transform-origin: 12px 16.8px;
+      }
+      .si_avianca_wing, svg.si_avianca:hover .si_avianca_wing > g {
+        animation: si_avianca_sweep 760ms ease-in-out;
+        transform-origin: 12.3px 15.85px;
+      }
+      .si_avianca_tip, svg.si_avianca:hover .si_avianca_tip > g {
+        animation: si_avianca_stream 800ms ease-in-out;
+        transform-origin: 14px 17.5px;
+      }
+    }
+  </style>
+  <g class="si_avianca_flight" fill="#EC0A3B">
+    <g>
+      <path d="M11 15.22C13.24 15.48 16.1 15.15 17.56 16.91C17.84 17.25 17.67 17.58 17.22 17.55C16.11 17.47 15.02 17.57 13.98 17.94C12.9 16.97 11.88 15.97 11 15.22Z"/>
+      <g class="si_avianca_tip">
+        <g>
+          <path d="M6.43 17.45H13.83C15.84 19.32 18.31 20.69 21.23 21.56C21.82 21.74 21.69 22.29 21.1 22.33C17.63 22.57 14.92 21.98 12.25 20.47C9.82 19.09 8.63 18.78 6.51 18.54C5.68 18.45 5.62 17.45 6.43 17.45Z"/>
+        </g>
+      </g>
+      <g class="si_avianca_wing">
+        <g>
+          <path fill="#FF3857" d="M4.08 2.01C4.5 1.41 5.21 1.58 5.36 2.27C6.36 6.91 8.98 12.09 12.55 15.97C6.56 15.64 2.39 12.85 2.39 7.55C2.39 5.39 2.94 3.59 4.08 2.01Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

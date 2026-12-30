@@ -372,5 +372,6 @@ const simpleIcons = {
 "si_autozone":{"title":"AutoZone","slug":"autozone","hex":"D52B1E","source":"https://www.autozone.com","group":1,"jelly":"Flame"},
 "si_avajs":{"title":"avajs","slug":"avajs","hex":"4B4B77","source":"https://github.com/avajs/ava/blob/6f8e30c94626238a5b26deadac319089fa43d333/media/logo.svg","group":5,"jelly":"Columns"},
 "si_avaloniaui":{"title":"AvaloniaUI","slug":"avaloniaui","hex":"165BFF","source":"https://avaloniaui.net","guidelines":"https://avaloniaui.net/brand","group":5,"jelly":"Connect"},
-"si_avast":{"title":"Avast","slug":"avast","hex":"FF7800","source":"https://press.avast.com/media-materials#logos-and-brand-guidelines","guidelines":"https://press.avast.com/media-materials#logos-and-brand-guidelines","group":2,"jelly":"Settings"}
+"si_avast":{"title":"Avast","slug":"avast","hex":"FF7800","source":"https://press.avast.com/media-materials#logos-and-brand-guidelines","guidelines":"https://press.avast.com/media-materials#logos-and-brand-guidelines","group":2,"jelly":"Settings"},
+"si_avianca":{"title":"avianca","slug":"avianca","hex":"FF0000","source":"https://www.avianca.com","group":1,"jelly":"Checkpoint"}
 }
