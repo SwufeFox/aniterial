@@ -733,5 +733,6 @@ const simpleIcons = {
 "si_coolify":{"title":"Coolify","slug":"coolify","hex":"6B16ED","source":"https://github.com/coollabsio/coolify/blob/ac1d98f6035caff10f36fa10508326b4791dec07/public/coolify-logo-monochrome.svg","group":6,"jelly":"Sidebar"},
 "si_copaairlines":{"title":"Copa Airlines","slug":"copaairlines","hex":"0032A0","source":"https://www.copaair.com","group":5,"jelly":"Send"},
 "si_coppel":{"title":"Coppel","slug":"coppel","hex":"0266AE","source":"https://www.coppel.com","group":5,"jelly":"Key"},
-"si_cora":{"title":"Cora","slug":"cora","hex":"E61845","source":"https://www.cora.fr","group":1,"jelly":"Like"}
+"si_cora":{"title":"Cora","slug":"cora","hex":"E61845","source":"https://www.cora.fr","group":1,"jelly":"Like"},
+"si_coreboot":{"title":"Coreboot","slug":"coreboot","hex":"000000","source":"https://coreboot.org/assets/images/banner.svg","license":{"type":"custom","url":"https://coreboot.org/about.html"},"group":8,"jelly":"Rocket"}
 }

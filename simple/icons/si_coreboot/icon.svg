@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_coreboot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_coreboot_chip { --si_coreboot_motion: si_coreboot_start }
+    .si_coreboot_sides { --si_coreboot_motion: si_coreboot_connect }
+    .si_coreboot_ends { --si_coreboot_motion: si_coreboot_pulse }
+    .si_coreboot_arrow { --si_coreboot_motion: si_coreboot_launch }
+    .si_coreboot_streak { --si_coreboot_motion: si_coreboot_light }
+    .si_coreboot_load, .si_coreboot_load > g { transform-origin: 12px 12px }
+    .si_coreboot_streak, .si_coreboot_streak > g { transform-origin: 7.15px 16.85px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_coreboot_load, svg.si_coreboot:hover .si_coreboot_load > g {
+        animation: var(--si_coreboot_motion) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.si_coreboot:hover .si_coreboot_load {
+        transform: none !important;
+        opacity: 1 !important
+      }
+    }
+    @keyframes si_coreboot_start {
+      0% { transform: scale(.91) }
+      17% { transform: scale(1.025,.83) }
+      39% { transform: scale(.97,1.035) }
+      58% { transform: scale(1.015,.975) }
+      76% { transform: scale(.995,1.01) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_coreboot_connect {
+      0%,10% { transform: scaleX(.875) }
+      30% { transform: scaleX(1.045) }
+      46% { transform: scaleX(.955) }
+      63% { transform: scaleX(1.02) }
+      84%,100% { transform: none }
+    }
+    @keyframes si_coreboot_pulse {
+      0%,22% { transform: scaleY(.875) }
+      43% { transform: scaleY(1.035) }
+      58% { transform: scaleY(.95) }
+      74% { transform: scaleY(1.02) }
+      92%,100% { transform: none }
+    }
+    @keyframes si_coreboot_launch {
+      0% { transform: translate(-1.5px,1.5px) scale(.94) }
+      17% { transform: translate(-2.25px,2.25px) scale(.91) }
+      43% { transform: translate(.72px,-.72px) scale(1.02) }
+      62% { transform: translate(.035px,-.035px) scale(.985) }
+      77% { transform: translate(.2px,-.2px) scale(1.01) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_coreboot_light {
+      0%,36% { opacity: 0; transform: scale(.12) }
+      47% { opacity: 1; transform: scale(1.18) }
+      63% { opacity: .78; transform: scale(.78) }
+      81% { opacity: 1; transform: scale(1.075) }
+      100% { opacity: 1; transform: none }
+    }
+  </style>
+  <g class="si_coreboot_load si_coreboot_chip">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#9476ff" stroke-width="2.4">
+        <g class="si_coreboot_load si_coreboot_sides">
+          <g><path d="M2.7 8H6M2.7 12H6M2.7 16H6M18 8H21.3M18 12H21.3M18 16H21.3"/></g>
+        </g>
+        <g class="si_coreboot_load si_coreboot_ends">
+          <g><path d="M8 2.7V6M12 2.7V6M16 2.7V6M8 18V21.3M12 18V21.3M16 18V21.3"/></g>
+        </g>
+      </g>
+      <rect x="4" y="4" width="16" height="16" rx="3.55" fill="#218ff8"/>
+      <g class="si_coreboot_load si_coreboot_arrow">
+        <g><path d="M10.65 8H16V13.35M16 8L10.85 13.15" stroke="white" stroke-width="2.3"/></g>
+      </g>
+      <g class="si_coreboot_load si_coreboot_streak">
+        <g><path d="M7.15 16.85L8.35 15.65" stroke="#ffcb45" stroke-width="1.8"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
