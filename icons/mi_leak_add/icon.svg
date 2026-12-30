@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_leak_add" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .mi_leak_add_source { --mi_leak_add_motion: mi_leak_add_emit }
+    .mi_leak_add_near { --mi_leak_add_motion: mi_leak_add_inner }
+    .mi_leak_add_far { --mi_leak_add_motion: mi_leak_add_outer }
+    .mi_leak_add_answer { --mi_leak_add_time: .64s .16s }
+    .mi_leak_add_signal > g,
+    svg.mi_leak_add:hover .mi_leak_add_signal > g > g {
+      transform-origin: 2.75px 2.75px;
+      animation: var(--mi_leak_add_motion) var(--mi_leak_add_time, .8s) cubic-bezier(.35,0,.25,1);
+    }
+    svg.mi_leak_add:hover .mi_leak_add_signal > g { animation-duration: 0s }
+    @keyframes mi_leak_add_emit {
+      0%, 66%, 100% { transform: scale(1) }
+      10% { transform: translate(-.35px,-.35px) scale(1.05,.68) }
+      22% { transform: translate(-.43px,-.43px) scale(1.11,1.16) }
+      34% { transform: scale(.89,.93) }
+      49% { transform: scale(1.035,1.02) }
+    }
+    @keyframes mi_leak_add_inner {
+      0%, 68%, 100% { transform: scale(1); stroke: #977AFF; stroke-dasharray: 101 120; stroke-dashoffset: 0 }
+      15% { transform: scale(.975); stroke: #734EE8; stroke-dasharray: 22 120; stroke-dashoffset: -39 }
+      33% { transform: scale(1.025); stroke: #734EE8; stroke-dasharray: 101 120; stroke-dashoffset: 0 }
+      47% { transform: scale(.99); stroke: #977AFF }
+      58% { transform: scale(1.012) }
+    }
+    @keyframes mi_leak_add_outer {
+      0%, 12%, 100% { transform: scale(1); stroke: #977AFF; stroke-dasharray: 101 120; stroke-dashoffset: 0 }
+      27% { transform: scale(1.01); stroke: #977AFF; stroke-dasharray: 16 120; stroke-dashoffset: -42 }
+      48% { transform: scale(1.135); stroke: #734EE8; stroke-dasharray: 101 120; stroke-dashoffset: 0 }
+      65% { transform: scale(1.006); stroke: #977AFF }
+      80% { transform: scale(1.035) }
+      91% { transform: scale(.99) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_leak_add .mi_leak_add_signal g { animation: none !important }
+    }
+  </style>
+  <g stroke="#977AFF" stroke-width="2.25" stroke-linecap="round">
+    <g class="mi_leak_add_signal">
+      <g class="mi_leak_add_source"><g>
+        <path fill="#734EE8" stroke="none" d="M2.75 2.75H6A3.25 3.25 0 0 1 2.75 6Z"/>
+      </g></g>
+      <g class="mi_leak_add_near"><g>
+        <path pathLength="100" d="M8.5 2.75A5.75 5.75 0 0 1 2.75 8.5"/>
+      </g></g>
+      <g class="mi_leak_add_far"><g>
+        <path pathLength="100" d="M12.15 2.75A9.4 9.4 0 0 1 2.75 12.15"/>
+      </g></g>
+    </g>
+    <g class="mi_leak_add_signal mi_leak_add_answer" transform="rotate(180 12 12)">
+      <g class="mi_leak_add_source"><g>
+        <path fill="#734EE8" stroke="none" d="M2.75 2.75H6A3.25 3.25 0 0 1 2.75 6Z"/>
+      </g></g>
+      <g class="mi_leak_add_near"><g>
+        <path pathLength="100" d="M8.5 2.75A5.75 5.75 0 0 1 2.75 8.5"/>
+      </g></g>
+      <g class="mi_leak_add_far"><g>
+        <path pathLength="100" d="M12.15 2.75A9.4 9.4 0 0 1 2.75 12.15"/>
+      </g></g>
+    </g>
+  </g>
+</svg>
