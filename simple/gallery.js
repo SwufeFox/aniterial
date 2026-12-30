@@ -712,5 +712,6 @@ const simpleIcons = {
 "si_conan":{"title":"Conan","slug":"conan","hex":"6699CB","source":"https://conan.io","group":5,"jelly":"Database"},
 "si_concourse":{"title":"Concourse","slug":"concourse","hex":"3398DC","source":"https://concourse-ci.org","group":5,"jelly":"Share"},
 "si_condaforge":{"title":"Conda-Forge","slug":"condaforge","hex":"000000","source":"https://github.com/conda-forge/conda-forge.github.io/blob/34adb68298ca266af13c3d615f7af8b6c232f6fb/img/anvil.svg","group":8,"jelly":"Tools"},
-"si_conekta":{"title":"Conekta","slug":"conekta","hex":"0A1837","source":"https://www.conekta.com","group":5,"jelly":"Gem"}
+"si_conekta":{"title":"Conekta","slug":"conekta","hex":"0A1837","source":"https://www.conekta.com","group":5,"jelly":"Gem"},
+"si_confluence":{"title":"Confluence","slug":"confluence","hex":"172B4D","source":"https://www.atlassian.com/company/news/press-kit","group":5,"jelly":"Share"}
 }

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_confluence" fill="#218EF9">
+  <style>
+    .si_confluence_lower { --si_confluence_lag: 60ms }
+    .si_confluence_band { transform-origin: 12px 6.5px; --si_confluence_move: si_confluence_pass }
+    .si_confluence_fold { transform-origin: 13.2px 5.08px; --si_confluence_move: si_confluence_roll }
+    .si_confluence_tip { transform-origin: 13.2px 5.08px; --si_confluence_move: si_confluence_lift }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_confluence_load, svg.si_confluence:hover .si_confluence_replay {
+        animation: var(--si_confluence_move) 740ms cubic-bezier(.35,0,.25,1) var(--si_confluence_lag,0ms);
+      }
+      svg.si_confluence:hover .si_confluence_load { transform: none !important }
+    }
+    @keyframes si_confluence_pass {
+      0%,95%,100% { transform: none }
+      23% { transform: translate(-2.65px,-.5px) scale(.82,1.085) }
+      48% { transform: translate(1.25px,.25px) scale(.96,.92) }
+      68% { transform: translate(-.57px,-.21px) scale(1.025,1.035) }
+      83% { transform: translate(.19px,.06px) scale(.99,.986) }
+    }
+    @keyframes si_confluence_roll {
+      0%,9%,98%,100% { transform: none }
+      32% { transform: translateX(-1.8px) skewY(7deg) }
+      56% { transform: translateX(2.15px) skewY(-6deg) }
+      74% { transform: translateX(-.59px) skewY(3deg) }
+      88% { transform: translateX(.22px) }
+    }
+    @keyframes si_confluence_lift {
+      0%,16%,100% { transform: none }
+      38% { transform: skewY(10deg) }
+      62% { transform: skewY(-9deg) }
+      80% { transform: skewY(4deg) }
+      91% { transform: skewY(-1deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_confluence_curve">
+      <path d="M2.48 5.93 4.04 2.6Q4.59 1.43 5.79 2L10.72 4.36C13.48 5.67 14.83 5.32 16.29 2.95L16.68 2.32Q17.34 1.25 18.45 1.93L21.77 3.96Q22.91 4.66 22.22 5.81C20.04 9.45 17.5 11.2 13.77 11.2 11.82 11.2 9.54 10.43 7.77 9.6L3.08 7.4Q2.03 6.91 2.48 5.93Z"/>
+    </clipPath>
+    <path id="si_confluence_shadow" fill="#1455CE" d="M9 2C15 6.15 20 11.23 25.8 2.8V-1H9Z"/>
+    <path id="si_confluence_return" d="M7 1.6C11.5 6.57 20.85 6.62 25.8 2V-1H7Z"/>
+  </defs>
+  <g class="si_confluence_band si_confluence_load">
+    <g class="si_confluence_band si_confluence_replay">
+      <g clip-path="url(#si_confluence_curve)">
+        <path d="M1 1H23V12H1Z"/>
+        <g class="si_confluence_fold si_confluence_load">
+          <g class="si_confluence_fold si_confluence_replay"><use href="#si_confluence_shadow"/></g>
+        </g>
+        <g class="si_confluence_tip si_confluence_load">
+          <g class="si_confluence_tip si_confluence_replay"><use href="#si_confluence_return"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_confluence_lower" transform="rotate(180 12 12)">
+    <g class="si_confluence_band si_confluence_load">
+      <g class="si_confluence_band si_confluence_replay">
+        <g clip-path="url(#si_confluence_curve)">
+          <path d="M1 1H23V12H1Z"/>
+          <g class="si_confluence_fold si_confluence_load">
+            <g class="si_confluence_fold si_confluence_replay"><use href="#si_confluence_shadow"/></g>
+          </g>
+          <g class="si_confluence_tip si_confluence_load">
+            <g class="si_confluence_tip si_confluence_replay"><use href="#si_confluence_return"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
