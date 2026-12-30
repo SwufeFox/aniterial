@@ -123,5 +123,6 @@ const simpleIcons = {
 "si_99designs":{"title":"99designs","slug":"99designs","hex":"FE5F50","source":"https://99designs.com/branding","guidelines":"https://99designs.com/branding","group":1,"jelly":"Voice"},
 "si_9gag":{"title":"9GAG","slug":"9gag","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:9gag_logo.svg","group":8,"jelly":"Code"},
 "si_aframe":{"title":"A-Frame","slug":"aframe","hex":"EF2D5E","source":"https://aframe.io/docs","group":1,"jelly":"Target"},
-"si_abdownloadmanager":{"title":"AB Download Manager","slug":"abdownloadmanager","hex":"897BFF","source":"https://abdownloadmanager.com","license":{"type":"Apache-2.0"},"aliases":{"aka":["ABDM"]},"group":5,"jelly":"Download"}
+"si_abdownloadmanager":{"title":"AB Download Manager","slug":"abdownloadmanager","hex":"897BFF","source":"https://abdownloadmanager.com","license":{"type":"Apache-2.0"},"aliases":{"aka":["ABDM"]},"group":5,"jelly":"Download"},
+"si_abb":{"title":"ABB","slug":"abb","hex":"FF000F","source":"https://global.abb","group":1,"jelly":"Stop"}
 }
