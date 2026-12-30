@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_chocolatey" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_chocolatey_pack { --move:si_chocolatey_squeeze 740ms; --pin:12px 21.6px }
+    .si_chocolatey_bar { --move:si_chocolatey_unwrap 720ms; --pin:15px 2.4px }
+    .si_chocolatey_foil { --move:si_chocolatey_peel 660ms; --pin:8.3px 2.4px }
+    .si_chocolatey_c { --move:si_chocolatey_flex 650ms; --pin:9.5px 13.3px }
+    .si_chocolatey_top { --move:si_chocolatey_pop 390ms 310ms backwards; --pin:17px 11.9px }
+    .si_chocolatey_bottom { --move:si_chocolatey_pop 390ms 410ms backwards; --pin:16.6px 16px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_chocolatey .si_chocolatey_play, svg.si_chocolatey:hover .si_chocolatey_play > g {
+        transform-origin:var(--pin);
+        animation:var(--move) cubic-bezier(.34,0,.25,1);
+      }
+    }
+    @keyframes si_chocolatey_squeeze {
+      0%,100% { transform:none }
+      15% { transform:rotate(1.3deg) scale(1.045,.885) }
+      38% { transform:rotate(-1deg) scale(.972,1.035) }
+      56% { transform:rotate(.65deg) scale(1.023,.972) }
+      76% { transform:rotate(-.3deg) scale(.994,1.009) }
+    }
+    @keyframes si_chocolatey_unwrap {
+      0%,14% { transform:translate(-1.65px,7.8px) scale(1,.7) }
+      41% { transform:translate(.2px,-.63px) scale(.994,1.05) }
+      59% { transform:translate(-.15px,.58px) scale(1,.98) }
+      78% { transform:translate(0,-.17px) }
+      100% { transform:none }
+    }
+    @keyframes si_chocolatey_peel {
+      0%,19% { transform:translateY(1.8px) }
+      40% { transform:scale(1,.916) }
+      60% { transform:scale(1,1.058) }
+      79% { transform:scale(1,.975) }
+      100% { transform:none }
+    }
+    @keyframes si_chocolatey_flex {
+      0%,100% { transform:none }
+      25% { transform:translateY(.48px) rotate(-7deg) scale(.95,.9) }
+      49% { transform:translateY(-.24px) rotate(3deg) scale(1.04,1.043) }
+      70% { transform:rotate(-1.5deg) scale(.985) }
+    }
+    @keyframes si_chocolatey_pop {
+      0% { opacity:0; transform:translateY(.65px) scale(.05) }
+      16% { opacity:1 }
+      41% { transform:translateY(-.1px) scale(1.14,1.16) }
+      62% { transform:scale(1.03,.87) }
+      80% { transform:scale(.98,1.045) }
+      100% { transform:none }
+    }
+  </style>
+  <g class="si_chocolatey_play si_chocolatey_pack">
+    <g>
+      <g class="si_chocolatey_play si_chocolatey_bar">
+        <g>
+          <path fill="#823E29" d="M8.6 4.4Q8.6 2.35 10.65 2.35H14.25Q14.89 2.35 15.23 2.7Q15.45 2.93 15.78 2.93H19.52Q21.7 2.93 21.7 5.12V12H8.6Z"/>
+          <g fill="#C06B3D">
+            <rect x="9.56" y="3.24" width="5.02" height="4.6" rx="1.1"/>
+            <rect x="15.65" y="3.78" width="5.1" height="4.17" rx="1.1"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_chocolatey_play si_chocolatey_foil">
+        <g>
+          <path fill="#AFE5FF" d="M7.9 2.4H9.12Q9.7 2.4 10.06 2.88L11.26 4.37Q11.42 4.59 11.81 4.65L14.27 5.04Q15.03 5.16 15.45 5.74L16.87 7.55Q17.08 7.83 17.45 7.87L19.69 8.15Q20.47 8.23 21.01 8.75L21.46 9.17Q21.78 9.48 21.78 10.04V12.5H7.9Z"/>
+        </g>
+      </g>
+      <path fill="#1279DD" d="M2.85 16.9H21.15L21.41 18.68Q21.51 19.22 22.36 20.68Q22.91 21.72 21.54 21.72H2.45Q1.09 21.72 1.61 20.62L2.19 19.38Q2.54 18.65 2.85 16.9Z"/>
+      <path fill="#28A8F7" d="M3.31 2.4H8.13Q8.54 2.4 8.8 2.75L10.64 5.16Q10.91 5.53 11.47 5.62L14 6.05Q14.49 6.12 14.78 6.51L16.16 8.32Q16.5 8.8 17.17 8.88L19.7 9.21Q20.17 9.27 20.6 9.55L21.32 10.04Q21.82 10.38 21.82 10.99V16.3Q21.82 16.67 21.6 17L21.09 17.83Q20.05 19.98 17.57 19.98H5.31Q3.21 19.98 2.21 18.59L1.77 17.96Q1.47 17.54 1.81 17.09L2.51 16.18Q2.74 15.9 2.5 15.61L1.79 14.7Q1.46 14.26 1.79 13.83L2.51 12.9Q2.74 12.61 2.5 12.32L1.79 11.4Q1.46 10.96 1.79 10.53L2.51 9.6Q2.74 9.31 2.5 9.02L1.79 8.1Q1.46 7.66 1.79 7.23L2.51 6.3Q2.74 6.01 2.5 5.72L1.83 4.87C1.11 3.94 2.01 2.4 3.31 2.4Z"/>
+      <g fill="white">
+        <g class="si_chocolatey_play si_chocolatey_c">
+          <g>
+            <path d="M12.98 11.73C12.34 12.35 11.28 12.19 11.43 11.18C11.57 10.33 11.52 9.9 10.91 9.9C9.57 9.9 7.66 12.14 7.66 14.28C7.66 15.5 8.32 16.11 9.36 16.11C10.45 16.11 11.56 15.41 12.59 14.43C13.54 13.53 14.33 14.56 13.58 15.74C12.57 17.33 10.62 18.46 8.79 18.46C6.44 18.46 5.02 16.94 5.02 14.63C5.02 11.24 8.12 7.7 11.11 7.7C13.07 7.7 13.87 8.68 13.87 9.86C13.87 10.61 13.53 11.23 12.98 11.73Z"/>
+          </g>
+        </g>
+        <g class="si_chocolatey_play si_chocolatey_top">
+          <g>
+            <path d="M15.72 12.19C15.8 11.4 16.57 10.69 17.38 10.69C18 10.69 18.38 11.12 18.29 11.74C18.17 12.51 17.43 13.17 16.65 13.17C16.02 13.17 15.65 12.79 15.72 12.19Z"/>
+          </g>
+        </g>
+        <g class="si_chocolatey_play si_chocolatey_bottom">
+          <g>
+            <path d="M15.32 16.27C15.4 15.48 16.17 14.77 16.98 14.77C17.6 14.77 17.98 15.2 17.89 15.82C17.77 16.59 17.03 17.25 16.25 17.25C15.62 17.25 15.25 16.87 15.32 16.27Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
