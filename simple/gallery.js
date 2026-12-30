@@ -206,5 +206,6 @@ const simpleIcons = {
 "si_algorand":{"title":"Algorand","slug":"algorand","hex":"000000","source":"https://www.algorand.com/about/media-kit","guidelines":"https://algorand.com/about/media-kit","group":8,"jelly":"Expand"},
 "si_alibabadotcom":{"title":"Alibaba.com","slug":"alibabadotcom","hex":"FF6A00","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Tag"},
 "si_alienware":{"title":"Alienware","slug":"alienware","hex":"541BAE","source":"https://www.dell.com/en-us/gaming/alienware","group":6,"jelly":"Agent"},
-"si_aliexpress":{"title":"AliExpress","slug":"aliexpress","hex":"FF4747","source":"https://www.alibabagroup.com/en/ir/reports","group":1,"jelly":"Like"}
+"si_aliexpress":{"title":"AliExpress","slug":"aliexpress","hex":"FF4747","source":"https://www.alibabagroup.com/en/ir/reports","group":1,"jelly":"Like"},
+"si_alist":{"title":"AList","slug":"alist","hex":"70C6BE","source":"https://alistgo.com","group":5,"jelly":"Plan"}
 }
