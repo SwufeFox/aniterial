@@ -133,6 +133,35 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 #brandInfo a{padding:5px 0;color:var(--blue);white-space:normal;overflow-wrap:anywhere}
 #brandInfo a:hover{text-decoration:underline}
 #brandInfo small{flex-basis:100%;font-size:12px}
+#starPrompt{margin:auto;width:min(428px,calc(100vw - 32px));padding:30px 28px 28px;text-align:center;box-shadow:0 12px 48px #0d203429;overscroll-behavior:contain}
+#starPrompt::backdrop{background:#10182959;backdrop-filter:blur(4px)}
+#starClose{position:absolute;top:12px;right:12px}
+#starClose img{width:20px;height:20px}
+.star-art{position:relative;display:grid;place-items:center;width:176px;margin:0 auto 12px}
+.star-art img{width:88px;height:88px}
+.star-art:before,.star-art:after{position:absolute;content:"";width:10px;height:10px}
+.star-art:before{left:22px;top:15px;border-radius:50%;background:#4285ff;box-shadow:116px 50px 0 -1px #06bd8c}
+.star-art:after{right:20px;top:18px;transform:rotate(28deg);border-radius:3px;background:#ff6758;box-shadow:-90px 100px 0 -1px #977aff}
+#starTitle{display:block;outline:none;font-size:23px;line-height:1.35;font-weight:650;letter-spacing:-.4px}
+#starCopy{margin:10px auto 6px;max-width:21em;font-size:15px;line-height:1.65;text-wrap:balance;color:var(--muted)}
+.star-choice{margin:0 auto 14px;min-height:44px;width:fit-content;color:var(--muted);gap:8px;cursor:pointer}
+.star-choice input{margin:0;width:17px;height:17px;accent-color:var(--blue)}
+.star-actions{display:flex;gap:10px}
+.star-actions>*{min-height:46px;font-size:15px;font-weight:550}
+#starSkip{flex:1;background:var(--wash);color:var(--on)}
+#starSkip:hover{background:var(--selected)}
+#starLink{flex:1.4;gap:6px;background:var(--blue);color:var(--bg)}
+#starLink:hover{filter:brightness(1.09)}
+@media(max-width:400px){
+ #starPrompt{padding:24px 18px 20px}
+ #starTitle{font-size:21px}
+ .star-actions>*{padding:10px 8px;font-size:14px}
+}
+@media(max-height:410px){
+ #starPrompt{padding-block:16px}
+ .star-art{display:none}
+ #starTitle{padding:0 24px;font-size:19px}
+}
 .brands #officialName{display:flex;align-items:center;gap:5px}
 .brands #grid:not(.hideNames) .tile{justify-content:flex-start}
 @media(max-width:980px) and (min-width:901px),(max-width:680px){
@@ -180,6 +209,17 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="replay">重播动画</button>
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
 <div id="brandInfo" hidden></div>
+</dialog>
+<dialog id="starPrompt" aria-labelledby="starTitle" aria-describedby="starCopy">
+<button type="button" class="round" id="starClose" data-i="close" aria-label="关闭并进入图标库"></button>
+<div class="star-art" aria-hidden="true"></div>
+<h2 id="starTitle" tabindex="-1" autofocus>给 Aniterial 点个 Star？</h2>
+<p id="starCopy">如果这套动画图标对你有帮助，欢迎在 GitHub 上支持我们。</p>
+<label class="star-choice"><input type="checkbox" id="starRemember">下次不再提示</label>
+<div class="star-actions">
+<button type="button" id="starSkip">直接进入</button>
+<a id="starLink" href="https://github.com/mizorewww/aniterial" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a>
+</div>
 </dialog>
 <script src="material/gallery.js"></script>
 <script src="simple/gallery.js"></script>
@@ -1089,7 +1129,7 @@ q.oninput=()=>{
 sort.onchange=()=>{syncSort();updateLink();render()}
 batch.onchange=()=>{updateLink();choose(0)}
 document.onkeydown=e=>{
- if(e.key==='/'&&document.activeElement!==q&&!detail.open&&!drawer.open){e.preventDefault();setSortOpen(false);q.focus()}
+ if(e.key==='/'&&document.activeElement!==q&&!detail.open&&!drawer.open&&!starPrompt.open){e.preventDefault();setSortOpen(false);q.focus()}
 }
 function respectMotionPreference(){
  stopPlaybackQueue()
@@ -1119,9 +1159,37 @@ for(const field of [sort,batch]){
 syncSort()
 q.value=params.get('q')||''
 render()
-const requested=params.get('icon')
-if(requested){
+function openRequestedIcon(){
+ const requested=params.get('icon')
+ if(!requested)return
  const selected=names.find(n=>official[n].includes(requested))||names.find(n=>n===requested)
  if(selected)openDetail(selected)
 }
+const starPrompt=el('starPrompt')
+function inviteStar(){
+ const hideKey='aniterial.hideStarPrompt',seenKey='aniterial.starPromptSeen'
+ try{if(localStorage.getItem(hideKey)==='1')return false}catch{}
+ try{if(sessionStorage.getItem(seenKey)==='1')return false}catch{}
+ if(typeof starPrompt.showModal!=='function')return false
+ setUiIcon($('.star-art'),'star')
+ el('starRemember').onchange=e=>{
+  try{
+   if(e.target.checked)localStorage.setItem(hideKey,'1')
+   else localStorage.removeItem(hideKey)
+  }catch{}
+ }
+ starPrompt.onclose=()=>{
+  try{sessionStorage.setItem(seenKey,'1')}catch{}
+  openRequestedIcon()
+ }
+ el('starClose').onclick=el('starSkip').onclick=el('starLink').onclick=()=>starPrompt.close()
+ starPrompt.onclick=e=>{
+  if(e.target!==starPrompt)return
+  const r=starPrompt.getBoundingClientRect()
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)starPrompt.close()
+ }
+ starPrompt.showModal()
+ return true
+}
+if(!inviteStar())openRequestedIcon()
 </script></html>
