@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bitcoin">
+  <style>
+    .si_bitcoin_coin, .si_bitcoin_face, .si_bitcoin_mark {
+      transform-origin: 12px 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bitcoin > .si_bitcoin_coin, svg.si_bitcoin:hover .si_bitcoin_coin > .si_bitcoin_coin {
+        animation: si_bitcoin_hop 740ms ease-in-out;
+      }
+      .si_bitcoin_coin > .si_bitcoin_face, svg.si_bitcoin:hover .si_bitcoin_face > .si_bitcoin_face {
+        animation: si_bitcoin_turn 760ms ease-in-out;
+      }
+      .si_bitcoin_face > .si_bitcoin_mark, svg.si_bitcoin:hover .si_bitcoin_mark > .si_bitcoin_mark {
+        animation: si_bitcoin_swing 800ms ease-in-out;
+      }
+    }
+    @keyframes si_bitcoin_hop {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.78px) scale(1.04,.91) }
+      38% { transform: translateY(-.8px) scale(.9,.965) }
+      61% { transform: translateY(.81px) scale(1.04,.91) }
+      78% { transform: translateY(-.22px) scale(.985,1.025) }
+      91% { transform: translateY(.1px) scale(1.008,.99) }
+    }
+    @keyframes si_bitcoin_turn {
+      0%, 100% { transform: none }
+      15% { transform: translateX(-.38px) }
+      37% { transform: translateX(.72px) scaleX(.96) }
+      62% { transform: translateX(-.47px) scaleX(.987) }
+      81% { transform: translateX(.14px) }
+    }
+    @keyframes si_bitcoin_swing {
+      0%, 100% { transform: none }
+      17% { transform: rotate(-21deg) }
+      42% { transform: rotate(26deg) }
+      64% { transform: rotate(-10deg) }
+      81% { transform: rotate(4deg) }
+      93% { transform: rotate(-1deg) }
+    }
+  </style>
+  <g class="si_bitcoin_coin">
+    <g class="si_bitcoin_coin">
+      <circle cx="12" cy="12" r="10.4" fill="#FFC440"/>
+      <g class="si_bitcoin_face">
+        <g class="si_bitcoin_face">
+          <circle cx="12" cy="12" r="9.05" fill="#FF8017"/>
+          <g class="si_bitcoin_mark">
+            <g class="si_bitcoin_mark">
+              <path transform="rotate(14 12 12)" fill="#fff" fill-rule="evenodd" d="
+                M7.7 6.94H9.48V5.67a.72.72 0 0 1 1.44 0V6.94H12.5V5.67a.72.72 0 0 1 1.44 0V7
+                C15.76 7.18 16.8 8.08 16.8 9.56
+                C16.8 10.62 16.27 11.32 15.33 11.69
+                C16.54 12 17.23 12.83 17.23 14.09
+                C17.23 15.9 16.05 16.85 13.94 17.01
+                V18.33a.72.72 0 0 1-1.44 0V17.06H10.92V18.33a.72.72 0 0 1-1.44 0V17.06H7.56
+                a.9.9 0 0 1 0-1.8H8.03Q8.7 15.26 8.7 14.59V9.4Q8.7 8.72 8.03 8.72H7.7a.89.89 0 0 1 0-1.78Z
+                M11.07 8.94Q11.07 8.67 11.34 8.67H12.55
+                C13.74 8.67 14.42 9.04 14.42 9.83S13.74 11 12.55 11H11.34Q11.07 11 11.07 10.73Z
+                M11.07 12.88Q11.07 12.61 11.34 12.61H12.68
+                C14.07 12.61 14.78 13.02 14.78 13.96S14.07 15.3 12.68 15.3H11.34Q11.07 15.3 11.07 15.03Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

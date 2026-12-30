@@ -442,5 +442,6 @@ const simpleIcons = {
 "si_biome":{"title":"Biome","slug":"biome","hex":"60A5FA","source":"https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg","aliases":{"old":["Rome"]},"group":5,"jelly":"Globe"},
 "si_bisecthosting":{"title":"BisectHosting","slug":"bisecthosting","hex":"0D1129","source":"https://www.bisecthosting.com","group":5,"jelly":"Memory"},
 "si_bit":{"title":"Bit","slug":"bit","hex":"592EC1","source":"https://bit.dev","group":6,"jelly":"Gem"},
-"si_bitbucket":{"title":"Bitbucket","slug":"bitbucket","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"File"}
+"si_bitbucket":{"title":"Bitbucket","slug":"bitbucket","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"File"},
+"si_bitcoin":{"title":"Bitcoin","slug":"bitcoin","hex":"F7931A","source":"https://bitcoin.org","group":2,"jelly":"Coin"}
 }
