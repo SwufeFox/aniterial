@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_punch_clock" fill="#FF602D">
+  <style>
+    .mi_punch_clock_case, .mi_punch_clock_case > g { transform-origin: 12px 22.5px }
+    .mi_punch_clock_minute, .mi_punch_clock_hour,
+    .mi_punch_clock_minute > g, .mi_punch_clock_hour > g { transform-origin: 12px 14.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_punch_clock_card, svg.mi_punch_clock:hover .mi_punch_clock_card > g { animation: mi_punch_clock_insert .8s ease-in-out }
+      .mi_punch_clock_case, svg.mi_punch_clock:hover .mi_punch_clock_case > g { animation: mi_punch_clock_stamp .8s ease-in-out }
+      .mi_punch_clock_minute, svg.mi_punch_clock:hover .mi_punch_clock_minute > g { animation: mi_punch_clock_tick .8s ease-in-out }
+      .mi_punch_clock_hour, svg.mi_punch_clock:hover .mi_punch_clock_hour > g { animation: mi_punch_clock_click .8s ease-in-out }
+    }
+    @keyframes mi_punch_clock_insert {
+      0%, 96%, 100% { transform: translateY(0) }
+      12% { transform: translateY(-.36px) }
+      30%, 41% { transform: translateY(4.85px) }
+      62% { transform: translateY(-.42px) }
+      76% { transform: translateY(.36px) }
+      88% { transform: translateY(-.1px) }
+    }
+    @keyframes mi_punch_clock_stamp {
+      0%, 21%, 96%, 100% { transform: scale(1) }
+      34% { transform: scale(1.07,.89) }
+      51% { transform: scale(.96,1.065) }
+      67% { transform: scale(1.025,.967) }
+      82% { transform: scale(.99,1.012) }
+    }
+    @keyframes mi_punch_clock_tick {
+      0%, 18% { transform: rotate(0) }
+      29% { transform: rotate(-19deg) }
+      64% { transform: rotate(375deg) }
+      76% { transform: rotate(354deg) }
+      87% { transform: rotate(362deg) }
+      96%, 100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_punch_clock_click {
+      0%, 27%, 94%, 100% { transform: rotate(0) }
+      41% { transform: rotate(-24deg) }
+      66% { transform: rotate(9deg) }
+      79% { transform: rotate(-4deg) }
+    }
+  </style>
+  <g class="mi_punch_clock_card">
+    <g>
+      <path d="M6.25 9V3.5a2 2 0 0 1 2-2h7.5a2 2 0 0 1 2 2V9Z"/>
+      <path fill="#FFD1B5" d="M7.7 8V3.7a.75.75 0 0 1 .75-.75h7.1a.75.75 0 0 1 .75.75V8Z"/>
+    </g>
+  </g>
+  <g class="mi_punch_clock_case">
+    <g>
+      <rect x="2.4" y="6" width="19.2" height="16.5" rx="3.25"/>
+      <circle cx="12" cy="14.25" r="6.4" fill="#FFF"/>
+      <g stroke="#FF602D" stroke-width="1.85" stroke-linecap="round">
+        <g class="mi_punch_clock_hour">
+          <g><path d="M12 14.25 14.85 15.9"/></g>
+        </g>
+        <g class="mi_punch_clock_minute">
+          <g><path d="M12 14.25V10.2"/></g>
+        </g>
+      </g>
+      <circle cx="12" cy="14.25" r="1.22"/>
+    </g>
+  </g>
+</svg>

@@ -2068,5 +2068,6 @@ const gallery = {
   "mi_difference": [2, "difference"],
   "mi_repartition": [2, "repartition"],
   "mi_free_cancellation": [2, "free_cancellation"],
-  "mi_upcoming": [2, "upcoming"]
+  "mi_upcoming": [2, "upcoming"],
+  "mi_punch_clock": [2, "punch_clock"]
 }
