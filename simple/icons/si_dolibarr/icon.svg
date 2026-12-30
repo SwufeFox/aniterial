@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dolibarr" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dolibarr_letter { transform-origin: 12px 22.15px; --si_dolibarr_motion: si_dolibarr_flex }
+    .si_dolibarr_bowl { --si_dolibarr_motion: si_dolibarr_sweep }
+    .si_dolibarr_dot { transform-origin: 19.55px 4.3px; --si_dolibarr_motion: si_dolibarr_spring }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dolibarr_load, svg.si_dolibarr:hover .si_dolibarr_replay {
+        animation: var(--si_dolibarr_motion) 800ms cubic-bezier(.38,0,.28,1);
+      }
+      svg.si_dolibarr:hover .si_dolibarr_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+    @keyframes si_dolibarr_flex {
+      0%, 91%, 100% { transform: scale(1) }
+      21% { transform: scale(1.045,.84) }
+      37% { transform: scale(.945,1.045) }
+      55% { transform: scale(1.03,.95) }
+      70% { transform: scale(.985,1.014) }
+      82% { transform: scale(1.006,.994) }
+    }
+    @keyframes si_dolibarr_sweep {
+      0%, 44%, 100% { stroke-dashoffset: 0 }
+      21% { stroke-dashoffset: 7.5 }
+    }
+    @keyframes si_dolibarr_spring {
+      0%, 100% { transform: translate(0,0) scale(1) }
+      10% { transform: translate(.15px,.48px) scale(.93,1.09) }
+      21% { transform: translate(.34px,2.63px) scale(1.08,.78) }
+      37% { transform: translate(.06px,-.56px) scale(.9,1.1) }
+      47% { transform: translate(.94px,-.8px) scale(.96,1.035) }
+      66% { transform: translate(.04px,-.03px) scale(1.08,.87) }
+      80% { transform: translate(.37px,-.56px) scale(.95,1.04) }
+      91% { transform: translate(0,.04px) scale(1.025,.975) }
+    }
+  </style>
+  <g class="si_dolibarr_letter si_dolibarr_load">
+    <g class="si_dolibarr_letter si_dolibarr_replay">
+      <path fill="#2376F5" d="M4.2 1.9H11c1.52 0 2.65.12 3.7.41.48.13.64.42.55.89a4.44 4.44 0 0 0 5.32 5.41c.58-.14.9.03 1.06.6.27.95.42 1.97.42 2.96 0 6.2-4.22 9.98-10.98 9.98h-.32q-.9 0-.9-.9v-3.93q0-.9.9-.9h.49c2.95 0 4.68-1.55 4.68-4.31 0-2.94-1.73-4.45-4.68-4.45H8.8q-.85 0-.85.85v12.74q0 .9-.9.9H4.2a2.35 2.35 0 0 1-2.35-2.35V4.25A2.35 2.35 0 0 1 4.2 1.9Z"/>
+      <path fill="#A6D5FF" d="M4.17 4.2c.34-.63.94-.94 1.76-.94h5.13c.95 0 1.59.34 1.89.99.21.46-.06.89-.59.89H4.73c-.57 0-.82-.47-.56-.94Z"/>
+      <g class="si_dolibarr_bowl si_dolibarr_load">
+        <g class="si_dolibarr_bowl si_dolibarr_replay">
+          <path d="M12.73 19.64c3.84-.52 6.16-2.65 6.71-6.05" fill="none" stroke="#1149C4" stroke-width="2.3" stroke-linecap="round" pathLength="10" stroke-dasharray="11 16"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_dolibarr_dot si_dolibarr_load">
+    <g class="si_dolibarr_dot si_dolibarr_replay">
+      <circle cx="19.55" cy="4.3" r="2.6" fill="#FFB51D"/>
+      <path d="M18.23 4.04q.24-1.02 1.39-1.07" stroke="#FFE89C" stroke-width=".92" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>
