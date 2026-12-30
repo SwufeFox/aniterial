@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_audioboom" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_audioboom_disc {
+      0%,100% { transform:scale(1) }
+      12% { transform:scale(1.045,.935) }
+      24% { transform:scale(.985,1.05) }
+      40% { transform:scale(1.026,.982) }
+      55% { transform:scale(.985,1.026) }
+      69% { transform:scale(1.014,.992) }
+      86% { transform:scale(.997,1.005) }
+    }
+    @keyframes si_audioboom_left {
+      0%,76%,100% { stroke-dashoffset:3.2 }
+      12% { stroke-dashoffset:6.65 }
+      23% { stroke-dashoffset:2.35 }
+      37% { stroke-dashoffset:5.05 }
+      51% { stroke-dashoffset:2.76 }
+      63% { stroke-dashoffset:3.57 }
+    }
+    @keyframes si_audioboom_center {
+      0%,9%,85%,100% { stroke-dashoffset:3.5 }
+      22% { stroke-dashoffset:6.3 }
+      34% { stroke-dashoffset:1.75 }
+      48% { stroke-dashoffset:5.35 }
+      61% { stroke-dashoffset:2.65 }
+      73% { stroke-dashoffset:3.86 }
+    }
+    @keyframes si_audioboom_right {
+      0%,25%,92%,100% { stroke-dashoffset:7.35 }
+      32% { stroke-dashoffset:7.85 }
+      44% { stroke-dashoffset:4.72 }
+      57% { stroke-dashoffset:7.76 }
+      70% { stroke-dashoffset:6.15 }
+      82% { stroke-dashoffset:7.57 }
+    }
+    @keyframes si_audioboom_tip {
+      0%,36%,98%,100% { transform:translateX(0) scale(1) }
+      45% { transform:translateX(-.12px) scale(.88,1.17) }
+      56% { transform:translateX(.8px) scale(1.22,1.46) }
+      68% { transform:translateX(-.1px) scale(1.07,.84) }
+      80% { transform:translateX(.32px) scale(1.1,1.17) }
+      90% { transform:translateX(0) scale(.97,1.02) }
+    }
+    .si_audioboom_pulse, .si_audioboom_pulse > g { transform-origin:12px 12px }
+    .si_audioboom_dot, .si_audioboom_dot > g { transform-origin:18.8px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_audioboom_pulse, svg.si_audioboom:hover .si_audioboom_pulse > g {
+        animation:var(--si_audioboom_motion) .8s cubic-bezier(.4,0,.24,1)
+      }
+    }
+  </style>
+  <g class="si_audioboom_pulse" style="--si_audioboom_motion:si_audioboom_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#1196FA"/>
+      <path fill="#075CEA" d="M22.2 9.5A10.5 10.5 0 0 1 8.8 22C16.25 22.35 22.35 16.6 22.2 9.5Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 16">
+    <g class="si_audioboom_pulse" style="--si_audioboom_motion:si_audioboom_left" stroke-dashoffset="3.2">
+      <g><path d="M8 10.25V4.5M8 13.75V19.5"/></g>
+    </g>
+    <g class="si_audioboom_pulse" style="--si_audioboom_motion:si_audioboom_center" stroke-dashoffset="3.5">
+      <g><path d="M11.6 12V5.6M11.6 12V18.4"/></g>
+    </g>
+    <g class="si_audioboom_pulse" style="--si_audioboom_motion:si_audioboom_right" stroke-dashoffset="7.35">
+      <g><path d="M15.2 10.25V6.8M15.2 13.75V17.2"/></g>
+    </g>
+  </g>
+  <g class="si_audioboom_pulse si_audioboom_dot" style="--si_audioboom_motion:si_audioboom_tip">
+    <g><circle cx="18.8" cy="12" r="1.04" fill="#fff"/></g>
+  </g>
+</svg>

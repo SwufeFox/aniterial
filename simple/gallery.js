@@ -352,5 +352,6 @@ const simpleIcons = {
 "si_audi":{"title":"Audi","slug":"audi","hex":"BB0A30","source":"https://www.audi.com/ci/en/intro/basics/rings.html","guidelines":"https://www.audi.com/ci/en/intro/basics/rings.html","group":1,"jelly":"Link"},
 "si_audible":{"title":"Audible","slug":"audible","hex":"F8991C","source":"https://commons.wikimedia.org/wiki/File:Audible_logo.svg","group":2,"jelly":"History"},
 "si_audiotechnica":{"title":"Audio-Technica","slug":"audiotechnica","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Audio-technica.svg","group":8,"jelly":"Code"},
-"si_audiobookshelf":{"title":"Audiobookshelf","slug":"audiobookshelf","hex":"82612C","source":"https://github.com/advplyr/audiobookshelf/blob/0d9d2fa4be9b642f0948e52ddff71ff370fd524d/images/banner.svg","group":2,"jelly":"Archive"}
+"si_audiobookshelf":{"title":"Audiobookshelf","slug":"audiobookshelf","hex":"82612C","source":"https://github.com/advplyr/audiobookshelf/blob/0d9d2fa4be9b642f0948e52ddff71ff370fd524d/images/banner.svg","group":2,"jelly":"Archive"},
+"si_audioboom":{"title":"Audioboom","slug":"audioboom","hex":"007CE2","source":"https://audioboom.com/about/brand-guidelines","group":5,"jelly":"Play"}
 }
