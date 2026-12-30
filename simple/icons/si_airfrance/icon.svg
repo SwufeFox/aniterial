@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_airfrance">
+  <style>
+    .si_airfrance_lift { transform-origin: 7.5px 19px }
+    .si_airfrance_fold, .si_airfrance_tip { transform-origin: 1.5px 17.75px }
+    @keyframes si_airfrance_depart {
+      0% { transform: translate(-.72px,1.6px) scale(.78,.68) }
+      14% { transform: translate(-.94px,2.2px) scale(.81,.54) }
+      44% { transform: translate(.58px,-.78px) rotate(-1.4deg) scale(.997,1.057) }
+      63% { transform: translate(-.22px,.34px) rotate(1deg) scale(.982,.96) }
+      81% { transform: translate(.12px,-.16px) scale(1,1.018) }
+      100% { transform: none }
+    }
+    @keyframes si_airfrance_unfurl {
+      0%,16% { transform: scale(.57,.68) }
+      48% { transform: scale(1.41,1.33) }
+      68% { transform: scale(.9,.94) }
+      86% { transform: scale(1.035,1.02) }
+      100% { transform: none }
+    }
+    @keyframes si_airfrance_stream {
+      0%,25% { transform: scale(.35,.51) }
+      55% { transform: scale(1.31,1.17) }
+      74% { transform: scale(.87,.91) }
+      90% { transform: scale(1.04,1.02) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_airfrance_auto.si_airfrance_lift, svg.si_airfrance:hover .si_airfrance_replay.si_airfrance_lift { animation: si_airfrance_depart .8s ease-in-out }
+      .si_airfrance_auto.si_airfrance_fold, svg.si_airfrance:hover .si_airfrance_replay.si_airfrance_fold { animation: si_airfrance_unfurl .8s ease-in-out }
+      .si_airfrance_auto.si_airfrance_tip, svg.si_airfrance:hover .si_airfrance_replay.si_airfrance_tip { animation: si_airfrance_stream .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_airfrance_ribbon">
+      <path d="M13.61 4.85h7.95c.75 0 1.18.84.76 1.46l-6.68 9.72c-1.42 2.07-3.24 3.12-5.52 3.12H2.9a1.4 1.4 0 0 1-.22-2.78c1.78-.28 2.94-1.08 3.86-2.42l5.8-8.43a1.54 1.54 0 0 1 1.27-.67Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_airfrance_lift si_airfrance_auto">
+    <g class="si_airfrance_lift si_airfrance_replay">
+      <g clip-path="url(#si_airfrance_ribbon)">
+        <path fill="#2899F9" d="M1 4h22v16H1z"/>
+        <g class="si_airfrance_fold si_airfrance_auto">
+          <g class="si_airfrance_fold si_airfrance_replay">
+            <path fill="#1556CE" d="M-2 5h12L7.9 12C6.25 14.53 6.1 19.15 2.89 19.15H-2Z"/>
+          </g>
+        </g>
+        <g class="si_airfrance_tip si_airfrance_auto">
+          <g class="si_airfrance_tip si_airfrance_replay">
+            <path fill="#FF4144" d="M-2 5h12C9.8 8.4 8.36 11 6.54 13.95c-1.38 2.21-2.41 4.1-5.04 3.8H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

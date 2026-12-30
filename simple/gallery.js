@@ -173,5 +173,6 @@ const simpleIcons = {
 "si_aiohttp":{"title":"AIOHTTP","slug":"aiohttp","hex":"2C5BB4","source":"https://github.com/aio-libs/aiohttp/blob/fb5fe72b1bca3b899af579d376f5fe45745410e4/docs/aiohttp-plain.svg","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"},
 "si_aiqfome":{"title":"Aiqfome","slug":"aiqfome","hex":"7A1FA2","source":"https://github.com/aiqfome/aiq-design-system/blob/457a104c6cb1a42975908fdb05b2e0b83f3fabb4/public/logo.svg","group":6,"jelly":"Code"},
 "si_aircanada":{"title":"Air Canada","slug":"aircanada","hex":"F01428","source":"https://www.aircanada.com","group":1,"jelly":"Group"},
-"si_airchina":{"title":"Air China","slug":"airchina","hex":"E30E17","source":"https://www.airchina.com.cn/en/investor_relations","group":1,"jelly":"Voice"}
+"si_airchina":{"title":"Air China","slug":"airchina","hex":"E30E17","source":"https://www.airchina.com.cn/en/investor_relations","group":1,"jelly":"Voice"},
+"si_airfrance":{"title":"Air France","slug":"airfrance","hex":"002157","source":"https://www.airfrance.fr","group":5,"jelly":"Send"}
 }
