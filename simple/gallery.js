@@ -234,5 +234,6 @@ const simpleIcons = {
 "si_anichart":{"title":"AniChart","slug":"anichart","hex":"41B1EA","source":"https://anichart.net","guidelines":"https://anilist.co/terms","group":5,"jelly":"Table"},
 "si_anilist":{"title":"AniList","slug":"anilist","hex":"02A9FF","source":"https://anilist.co","group":5,"jelly":"File"},
 "si_animalplanet":{"title":"Animal Planet","slug":"animalplanet","hex":"0073FF","source":"https://www.animalplanet.com","group":5,"jelly":"Globe"},
-"si_animedotjs":{"title":"Anime.js","slug":"animedotjs","hex":"000000","source":"https://github.com/simple-icons/simple-icons/pull/13197#issuecomment-2900606090","group":8,"jelly":"Code"}
+"si_animedotjs":{"title":"Anime.js","slug":"animedotjs","hex":"000000","source":"https://github.com/simple-icons/simple-icons/pull/13197#issuecomment-2900606090","group":8,"jelly":"Code"},
+"si_ankermake":{"title":"AnkerMake","slug":"ankermake","hex":"88F387","source":"https://www.ankermake.com","group":4,"jelly":"Sprout"}
 }

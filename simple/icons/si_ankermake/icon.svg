@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_ankermake" role="img" aria-label="AnkerMake">
+  <style>
+    @keyframes si_ankermake_press {
+      0%, 96%, 100% { transform: none }
+      15% { transform: scale(1.015,.92) }
+      36% { transform: translateX(-.55px) scale(.96,1.06) }
+      55% { transform: scale(1.018,.81) }
+      71% { transform: translateX(-.17px) scale(.99,1.04) }
+      84% { transform: scale(1,.988) }
+    }
+    @keyframes si_ankermake_nozzle {
+      0%, 97%, 100% { transform: none }
+      21% { transform: scaleY(.96) }
+      41% { transform: scaleY(.9) }
+      58% { transform: scaleY(1.08) }
+      74% { transform: scaleY(.95) }
+      87% { transform: scaleY(1.015) }
+    }
+    @keyframes si_ankermake_place {
+      0%, 98%, 100% { transform: none }
+      15% { transform: translateY(1.25px) scale(1.08,.84) }
+      37% { transform: translateY(-2.15px) scale(.78,.92) }
+      55% { transform: translateY(3.2px) scale(1.21,.74) }
+      64% { transform: translateY(2.65px) scale(.96,1.09) }
+      76% { transform: translateY(-.57px) scale(.93,1.05) }
+      89% { transform: translateY(.2px) scale(1.04,.96) }
+    }
+    .si_ankermake_arm, .si_ankermake_arm > g {
+      transform-origin: 4.1px 20.9px;
+      --si_ankermake_motion: si_ankermake_press;
+    }
+    .si_ankermake_tip, .si_ankermake_tip > g {
+      transform-origin: 1.55px 5.3px;
+      --si_ankermake_motion: si_ankermake_nozzle;
+    }
+    .si_ankermake_gem, .si_ankermake_gem > g {
+      transform-origin: 12px 14.6px;
+      --si_ankermake_motion: si_ankermake_place;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ankermake_play, svg.si_ankermake:hover .si_ankermake_play > g {
+        animation: var(--si_ankermake_motion) .8s cubic-bezier(.36,0,.31,1);
+      }
+    }
+  </style>
+  <g fill="#059668">
+    <g class="si_ankermake_play si_ankermake_arm">
+      <g>
+        <path d="M1.55 5.3Q1.55 3.5 3.6 4.4L6.65 7.35V19.7Q6.65 20.9 5.45 20.9H2.75Q1.55 20.9 1.55 19.7Z"/>
+        <g class="si_ankermake_play si_ankermake_tip" fill="#1BC68A">
+          <g>
+            <path d="M1.55 5.3C1.55 3.34 3.92 2.37 5.3 3.75L10.72 9.17Q11.36 9.81 10.72 10.45L8.74 12.43Q8.1 13.07 7.46 12.43L2.2 7.17C1.75 6.72 1.55 6.1 1.55 5.3Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_ankermake_play si_ankermake_arm">
+        <g>
+          <path d="M1.55 5.3Q1.55 3.5 3.6 4.4L6.65 7.35V19.7Q6.65 20.9 5.45 20.9H2.75Q1.55 20.9 1.55 19.7Z"/>
+          <g class="si_ankermake_play si_ankermake_tip" fill="#1BC68A">
+            <g>
+              <path d="M1.55 5.3C1.55 3.34 3.92 2.37 5.3 3.75L10.72 9.17Q11.36 9.81 10.72 10.45L8.74 12.43Q8.1 13.07 7.46 12.43L2.2 7.17C1.75 6.72 1.55 6.1 1.55 5.3Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_ankermake_play si_ankermake_gem" fill="#0BB65C">
+    <g>
+      <path d="M11.35 12.3Q12 11.65 12.65 12.3L14.3 13.95Q14.95 14.6 14.3 15.25L12.65 16.9Q12 17.55 11.35 16.9L9.7 15.25Q9.05 14.6 9.7 13.95Z"/>
+    </g>
+  </g>
+</svg>
