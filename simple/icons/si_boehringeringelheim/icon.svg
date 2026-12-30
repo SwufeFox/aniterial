@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_boehringeringelheim" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#009F7A" stroke-width="1.34" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_boehringeringelheim_enclose {
+      0% { stroke-dasharray:24 130; stroke-dashoffset:-38; transform:scale(1.03,.88) }
+      45% { stroke-dasharray:102 130; stroke-dashoffset:1; transform:scale(.99,1.034) }
+      70% { transform:scale(1.008,.987) }
+      100% { stroke-dasharray:102 130; stroke-dashoffset:1; transform:scale(1) }
+    }
+    @keyframes si_boehringeringelheim_raise {
+      0% { transform:scaleY(.15) }
+      11% { transform:scaleY(.085) }
+      43% { transform:scaleY(var(--peak)) }
+      64% { transform:scaleY(.957) }
+      82% { transform:scaleY(1.014) }
+      100% { transform:scaleY(1) }
+    }
+    @keyframes si_boehringeringelheim_crown {
+      0% { transform:translateY(9.5px) scale(.79,.49) }
+      10% { transform:translateY(10.3px) scale(1.07,.39) }
+      39% { transform:translateY(-.26px) scale(.96,1.08) }
+      58% { transform:translateY(.22px) scale(1.07,.91) }
+      77% { transform:translateY(-.15px) scale(.985,1.045) }
+      90% { transform:translateY(.05px) scale(1.01,.985) }
+      100% { transform:translateY(0) scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_boehringeringelheim > g > g { transform-origin:inherit }
+      .si_boehringeringelheim_arc, svg.si_boehringeringelheim:hover .si_boehringeringelheim_arc > g {
+        animation:si_boehringeringelheim_enclose 680ms ease-in-out;
+      }
+      .si_boehringeringelheim_columns, svg.si_boehringeringelheim:hover .si_boehringeringelheim_columns > g {
+        animation:si_boehringeringelheim_raise var(--rise) ease-in-out var(--wait) backwards;
+      }
+      .si_boehringeringelheim_roof, svg.si_boehringeringelheim:hover .si_boehringeringelheim_roof > g {
+        animation:si_boehringeringelheim_crown 800ms ease-in-out;
+      }
+    }
+  </style>
+  <g class="si_boehringeringelheim_arc" style="transform-origin:12px 12px">
+    <g><path pathLength="100" d="M4.65 14.2V18.55A9.84 9.84 0 1 1 19.35 18.55V14.2"/></g>
+  </g>
+  <g class="si_boehringeringelheim_columns" style="transform-origin:12px 20.54px;--rise:505ms;--wait:175ms;--peak:1.13">
+    <g><path d="M7.1 20.54V14.2M16.9 20.54V14.2"/></g>
+  </g>
+  <g class="si_boehringeringelheim_columns" stroke="#0CBF60" style="transform-origin:12px 21.54px;--rise:650ms;--wait:90ms;--peak:1.025">
+    <g><path d="M9.55 21.54V9.65M14.45 21.54V9.65"/></g>
+  </g>
+  <g class="si_boehringeringelheim_columns" stroke="#0CBF60" stroke-width="1.44" style="transform-origin:12px 21.78px;--rise:720ms;--wait:0ms;--peak:1.11">
+    <g><path d="M12 21.78V9.65"/></g>
+  </g>
+  <g class="si_boehringeringelheim_roof" stroke="#0CBF60" stroke-width="1.55" style="transform-origin:12px 6.86px">
+    <g><path d="M9.15 6.86 12 4.9 14.85 6.86"/></g>
+  </g>
+</svg>
