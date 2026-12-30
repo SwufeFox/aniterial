@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_datagrip" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="DataGrip">
+  <style>
+    .si_datagrip_tile { transform-origin:12px 12px; --si_datagrip_play:si_datagrip_press 740ms }
+    .si_datagrip_corner { transform-origin:22.4px 22.4px; --si_datagrip_play:si_datagrip_wave 800ms }
+    .si_datagrip_d { transform-origin:7.5px 9.5px; --si_datagrip_play:si_datagrip_type_d 800ms }
+    .si_datagrip_g { transform-origin:16.6px 9.5px; --si_datagrip_play:si_datagrip_type_g 800ms }
+    .si_datagrip_cursor { stroke-dasharray:5.25px 18px; --si_datagrip_play:si_datagrip_seek 800ms }
+    .si_datagrip_run > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_datagrip_run, svg.si_datagrip:hover .si_datagrip_run > g {
+        animation:var(--si_datagrip_play) cubic-bezier(.37,0,.24,1)
+      }
+      svg.si_datagrip:hover .si_datagrip_run { transform:none!important }
+    }
+    @keyframes si_datagrip_press {
+      0%,100% { transform:none }
+      12% { transform:rotate(-1.8deg) scale(1.031,.925) }
+      30% { transform:rotate(1.6deg) scale(.962,1.045) }
+      51% { transform:rotate(2deg) scale(1.021,.971) }
+      72% { transform:rotate(-1deg) scale(.985,1.019) }
+      88% { transform:rotate(.35deg) scale(1.008,.993) }
+    }
+    @keyframes si_datagrip_type_d {
+      0%,61%,100% { transform:none }
+      9% { transform:translateY(.3px) scale(1.042,.9) }
+      22% { transform:translateY(-1.32px) rotate(-5deg) scale(.953,1.09) }
+      36% { transform:translateY(.24px) scale(1.032,.932) }
+      48% { transform:translateY(-.27px) rotate(1deg) }
+    }
+    @keyframes si_datagrip_type_g {
+      0%,23%,83%,100% { transform:none }
+      33% { transform:translateY(.36px) scale(1.04,.9) }
+      46% { transform:translateY(-1.32px) rotate(6deg) scale(.957,1.09) }
+      59% { transform:translateY(.23px) scale(1.034,.93) }
+      71% { transform:translateY(-.25px) rotate(-1.5deg) }
+    }
+    @keyframes si_datagrip_wave {
+      0%,100% { transform:none }
+      10% { transform:scale(1.035,1.04) }
+      31% { transform:scale(.76,.46) }
+      55% { transform:scale(.81,.49) }
+      77% { transform:scale(1.065,1.065) }
+      90% { transform:scale(.975,.974) }
+    }
+    @keyframes si_datagrip_seek {
+      0%,100% { stroke-dasharray:5.25px 18px; stroke-dashoffset:0 }
+      11% { stroke-dasharray:2.6px 18px; stroke-dashoffset:0 }
+      24% { stroke-dasharray:5.9px 18px; stroke-dashoffset:-2.5px }
+      36% { stroke-dasharray:1.8px 18px; stroke-dashoffset:-12.3px }
+      46% { stroke-dasharray:5.55px 18px; stroke-dashoffset:-8.9px }
+      54% { stroke-dasharray:3.4px 18px; stroke-dashoffset:-10.45px }
+      65% { stroke-dasharray:6.1px 18px; stroke-dashoffset:-2.6px }
+      76% { stroke-dasharray:2.45px 18px; stroke-dashoffset:0 }
+      88% { stroke-dasharray:5.85px 18px; stroke-dashoffset:0 }
+      95% { stroke-dasharray:5.07px 18px; stroke-dashoffset:0 }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_datagrip_frame">
+      <rect x="1.6" y="1.6" width="20.8" height="20.8" rx="3.5"/>
+    </clipPath>
+  </defs>
+  <g class="si_datagrip_run si_datagrip_tile">
+    <g>
+      <g clip-path="url(#si_datagrip_frame)">
+        <path fill="#076887" d="M0 0H24V24H0Z"/>
+        <g class="si_datagrip_run si_datagrip_corner">
+          <g>
+            <path fill="#289FFF" d="M4 25C8.8 18.25 21.2 21.28 23 12H25V25Z"/>
+            <path fill="#20E5C8" d="M8.55 25C12.4 20.04 21.6 22.05 23.1 15.3H25V25Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_datagrip_run si_datagrip_d">
+        <g>
+          <path fill="#FFF" fill-rule="evenodd" d="M4.85 5H6.8C9.43 5 11.08 6.85 11.08 9.5S9.43 14 6.8 14H4.85A.95.95 0 0 1 3.9 13.05V5.95A.95.95 0 0 1 4.85 5ZM5.96 6.92V12.08H6.78C8.23 12.08 9.01 11.07 9.01 9.5S8.23 6.92 6.78 6.92Z"/>
+        </g>
+      </g>
+      <g class="si_datagrip_run si_datagrip_g">
+        <g>
+          <path fill="#FFF" d="M19.89 5.9C20.29 6.28 20.29 6.9 19.93 7.29C19.55 7.7 18.99 7.69 18.54 7.33C18.12 6.98 17.67 6.8 17.05 6.8C15.69 6.8 14.8 7.93 14.8 9.5C14.8 11.16 15.68 12.27 17.13 12.27C17.73 12.27 18.19 12.12 18.58 11.83V10.76H17.34A.86.86 0 0 1 17.34 9.04H19.6C20.15 9.04 20.48 9.38 20.48 9.93V12.14C20.48 12.57 20.32 12.86 20 13.13C19.22 13.79 18.26 14.16 17.06 14.16C14.48 14.16 12.77 12.24 12.77 9.5C12.77 6.85 14.53 4.84 17.06 4.84C18.24 4.84 19.21 5.24 19.89 5.9Z"/>
+        </g>
+      </g>
+      <g class="si_datagrip_run si_datagrip_cursor">
+        <g>
+          <path d="M4.85 17.5H19.35" fill="none" stroke="#35F5C2" stroke-width="1.9" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
