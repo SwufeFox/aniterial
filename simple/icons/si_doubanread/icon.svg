@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_doubanread">
+  <style>
+    .si_doubanread_leaf, .si_doubanread_leaf > g { transform-origin: 3px 14px }
+    .si_doubanread_fold, .si_doubanread_fold > g { transform-origin: 4px 20px }
+    @keyframes si_doubanread_lift {
+      0%, 100% { transform: none }
+      15% { transform: skewY(.6deg) scale(1.028,.68) }
+      40% { transform: skewY(-7.7deg) scale(.88,1) }
+      65% { transform: skewY(.2deg) scale(1.012,.92) }
+      82% { transform: skewY(-1.25deg) scale(.985,1.014) }
+    }
+    @keyframes si_doubanread_follow {
+      0%, 8%, 100% { transform: none }
+      28% { transform: skewY(2deg) scale(1.015,.78) }
+      47% { transform: skewY(-3.3deg) scale(.952,1.025) }
+      65% { transform: skewY(1.4deg) scale(1.01,.92) }
+      83% { transform: skewY(-.65deg) scale(.992,1.017) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_doubanread_leaf, svg.si_doubanread:hover .si_doubanread_leaf > g {
+        animation: si_doubanread_lift 750ms cubic-bezier(.37,0,.25,1);
+      }
+      .si_doubanread_fold, svg.si_doubanread:hover .si_doubanread_fold > g {
+        animation: si_doubanread_follow 800ms cubic-bezier(.37,0,.25,1);
+      }
+      svg.si_doubanread:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_doubanread_fold">
+    <g>
+      <path fill="#008B88" d="M3.7 19.56C6.24 16.77 9.8 15.62 13.73 15.64C16.8 15.66 18.81 14.84 20.56 13.02C21.17 12.38 21.99 12.73 21.82 13.7C20.95 18.62 17.58 21.47 12.43 20.5C9.16 19.88 6.81 19.87 4.51 20.79C3.56 21.17 3 20.34 3.7 19.56Z"/>
+    </g>
+  </g>
+  <g class="si_doubanread_leaf">
+    <g>
+      <path fill="#079F9B" d="M1.55 16.72C1.74 9.55 4.44 4.9 9.57 4.9C13.24 4.9 16.92 7.31 20.58 3.61C21.37 2.81 22.56 3.24 22.44 4.64C21.93 10.46 18.59 13.48 13.09 13.55C8.79 13.6 5.55 14.96 3.12 17.36C2.46 18.01 1.52 17.7 1.55 16.72Z"/>
+      <path fill="#15C9BE" d="M1.55 16.72C1.74 9.55 4.44 4.9 9.57 4.9C13.24 4.9 16.92 7.31 20.58 3.61C21.19 2.99 21.97 3.11 22.28 3.78C20.75 9.4 17.48 11.45 12.44 11.75C7.46 12.05 4.53 13.43 1.55 16.72Z"/>
+    </g>
+  </g>
+</svg>

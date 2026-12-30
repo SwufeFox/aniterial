@@ -893,5 +893,6 @@ const simpleIcons = {
 "si_dolibarr":{"title":"Dolibarr","slug":"dolibarr","hex":"263C5C","source":"https://github.com/Dolibarr/dolibarr-foundation/blob/39f562651f88c4c4a4cd5754c18a7a2cd3dd5e59/logo-cliparts/dolibarr_256x256_color.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Folder"},
 "si_dolphin":{"title":"Dolphin","slug":"dolphin","hex":"00AAFF","source":"https://github.com/dolphin-emu/dolphin/blob/6851ed73f41f43b9a2da23e7f4cb58f58a904fe2/Data/dolphin-emu.svg","group":5,"jelly":"Share"},
 "si_doordash":{"title":"DoorDash","slug":"doordash","hex":"FF3008","source":"https://www.doordash.com/about/","group":1,"jelly":"Tools"},
-"si_dota2":{"title":"Dota 2","slug":"dota2","hex":"BF2E1A","source":"https://commons.wikimedia.org/wiki/File:Dota_logo.svg","group":1,"jelly":"Stop"}
+"si_dota2":{"title":"Dota 2","slug":"dota2","hex":"BF2E1A","source":"https://commons.wikimedia.org/wiki/File:Dota_logo.svg","group":1,"jelly":"Stop"},
+"si_doubanread":{"title":"Douban Read","slug":"doubanread","hex":"24D2C8","source":"https://read.douban.com","license":{"type":"custom","url":"https://www.douban.com/about/legal#info_data"},"group":5,"jelly":"Image"}
 }
