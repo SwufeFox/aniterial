@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_circle .mi_circle_land, .mi_circle .mi_circle_lip,
+    .mi_circle .mi_circle_bounce, .mi_circle .mi_circle_roll {
+      transform-origin: 12px 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_circle .mi_circle_land, svg.mi_circle:hover .mi_circle_bounce {
+        animation: mi_circle_drop .8s ease-in-out;
+      }
+      .mi_circle .mi_circle_lip, svg.mi_circle:hover .mi_circle_roll {
+        animation: mi_circle_ripple .8s ease-in-out;
+      }
+      svg.mi_circle:hover .mi_circle_land, svg.mi_circle:hover .mi_circle_lip {
+        transform: none !important;
+      }
+    }
+    @keyframes mi_circle_drop {
+      0%   { transform: translate(-1.85px,-4.35px) rotate(-14deg) scale(.68,.63); animation-timing-function: ease-in }
+      13%  { transform: translate(-.55px,-.38px) rotate(-7deg) scale(.76,1.035); animation-timing-function: ease-out }
+      22%  { transform: translate(0,3.18px) rotate(1deg) scale(1.09,.69) }
+      33%  { transform: translate(.78px,-.44px) rotate(7deg) scale(.875,1.027); animation-timing-function: ease-out }
+      41%  { transform: translate(1px,-2px) rotate(10deg) scale(.93,.88); animation-timing-function: ease-in }
+      52%  { transform: translate(.2px,.12px) rotate(3deg) scale(.956,1.025); animation-timing-function: ease-out }
+      59%  { transform: translate(0,1.6px) rotate(-2deg) scale(1.062,.844) }
+      70%  { transform: translate(-.44px,-.4px) rotate(-6deg) scale(.966,1.03) }
+      81%  { transform: translate(.12px,.5px) rotate(3deg) scale(1.024,.958) }
+      91%  { transform: translate(-.05px,-.13px) rotate(-1deg) scale(.994,1.013) }
+      98%, 100% { transform: none }
+    }
+    @keyframes mi_circle_ripple {
+      0%   { transform: rotate(-25deg) translateY(.35px) }
+      16%  { transform: rotate(-12deg) translateY(.55px) }
+      27%  { transform: rotate(8deg) translateY(-1.25px) }
+      39%  { transform: rotate(18deg) translateY(.44px) }
+      55%  { transform: rotate(5deg) translateY(.12px) }
+      64%  { transform: rotate(-10deg) translateY(-.7px) }
+      76%  { transform: rotate(-6deg) translateY(.28px) }
+      86%  { transform: rotate(5deg) translateY(-.23px) }
+      94%  { transform: rotate(-2deg) translateY(.06px) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_circle_disk">
+      <circle cx="12" cy="12" r="10.25"/>
+    </clipPath>
+  </defs>
+  <g class="mi_circle_land">
+    <g class="mi_circle_bounce">
+      <g clip-path="url(#mi_circle_disk)">
+        <rect width="24" height="24" fill="#FF4769"/>
+        <g class="mi_circle_lip">
+          <g class="mi_circle_roll">
+            <path fill="#EB1852" d="M.9 10.22a11.1 11.1 0 0 0 22.2 0V25H.9Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
