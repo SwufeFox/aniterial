@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cryptpad" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_cryptpad_page { transform-origin:12px 12px; --si_cryptpad_move:si_cryptpad_press }
+    .si_cryptpad_flap { transform-origin:15.5px 1.5px; --si_cryptpad_move:si_cryptpad_fold }
+    .si_cryptpad_lock { transform-origin:12px 11.9px; --si_cryptpad_move:si_cryptpad_turn }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_cryptpad_start, svg.si_cryptpad:hover .si_cryptpad_replay {
+        animation:var(--si_cryptpad_move) .8s ease-in-out;
+      }
+      svg.si_cryptpad:hover .si_cryptpad_start { transform:none !important; fill:inherit !important }
+    }
+    @keyframes si_cryptpad_press {
+      0% { transform:translateY(.25px) rotate(-2deg) scale(.95,.96) }
+      15% { transform:rotate(-3deg) scale(.97,1.01) }
+      33% { transform:rotate(1.5deg) scale(1.04,.96) }
+      46% { transform:rotate(-1deg) scale(.98,1.025) }
+      59% { transform:translateY(.38px) scale(1.075,.92) }
+      72% { transform:translateY(-.15px) scale(.97,1.04) }
+      84% { transform:scale(1.015,.985) }
+      94%,100% { transform:none }
+    }
+    @keyframes si_cryptpad_fold {
+      0%,6% { transform:rotate(45deg) scaleY(-1) rotate(-45deg); fill:#329fff }
+      18% { transform:rotate(45deg) scaleY(.025) rotate(-45deg); fill:#1679ff }
+      32% { transform:rotate(45deg) scaleY(1.13) rotate(-45deg); fill:#b7e8ff }
+      42% { transform:rotate(45deg) scaleY(.9) rotate(-45deg) }
+      52%,100% { transform:rotate(45deg) scaleY(1) rotate(-45deg); fill:#a5dfff }
+    }
+    @keyframes si_cryptpad_turn {
+      0%,27% { transform:rotate(82deg) scale(.78) }
+      38% { transform:rotate(98deg) scale(.86) }
+      59% { transform:rotate(-10deg) scale(1.08,.96) }
+      73% { transform:rotate(5deg) scale(.96,1.04) }
+      87% { transform:rotate(-2deg) scale(1.015,.99) }
+      100% { transform:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_cryptpad_sheet">
+      <path d="M5.7 1.5H15.5Q16.05 1.5 16.47 1.92L20.23 5.68Q20.65 6.1 20.65 6.65V12.9C20.65 17.68 17.44 20.16 12.94 22.27Q12 22.71 11.06 22.27C6.56 20.16 3.35 17.68 3.35 12.9V3.85Q3.35 1.5 5.7 1.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_cryptpad_page si_cryptpad_start">
+    <g class="si_cryptpad_page si_cryptpad_replay">
+      <g clip-path="url(#si_cryptpad_sheet)">
+        <path fill="#329fff" d="M3 1H21V23H3Z"/>
+        <path fill="#1365f6" d="M3 1H12V11.25H3ZM12 11.25H21V23H12Z"/>
+      </g>
+      <g fill="#a5dfff">
+        <g class="si_cryptpad_flap si_cryptpad_start">
+          <g class="si_cryptpad_flap si_cryptpad_replay">
+            <path d="M15.5 1.5Q16.25 1.5 16.78 2.03L20.12 5.37Q20.65 5.9 20.65 6.65H16.94Q15.5 6.65 15.5 5.21Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_cryptpad_lock si_cryptpad_start">
+        <g class="si_cryptpad_lock si_cryptpad_replay">
+          <path fill="#fff" d="M10.67 12.55A3.06 3.06 0 1 1 13.33 12.55L14.38 15.94C14.6 16.64 14.17 17.15 13.48 17.15H10.52C9.83 17.15 9.4 16.64 9.62 15.94Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
