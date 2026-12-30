@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_react" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="React">
+  <style>
+    .si_react_part, .si_react_part > g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_react_part, svg.si_react:hover .si_react_part > g {
+        animation: var(--si_react_motion) .8s cubic-bezier(.35,0,.22,1);
+      }
+    }
+    @keyframes si_react_clockwise {
+      0%   { transform: rotate(-48deg) scale(.84,.94) }
+      11%  { transform: rotate(-55deg) scale(.91,.77) }
+      42%  { transform: rotate(8deg) scale(1.04,1.02) }
+      62%  { transform: rotate(-3deg) scale(.98,1.01) }
+      80%  { transform: rotate(1deg) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_react_counter {
+      0%   { transform: rotate(49deg) scale(.84,.94) }
+      16%  { transform: rotate(55deg) scale(.91,.77) }
+      48%  { transform: rotate(-7deg) scale(1.04,1.02) }
+      68%  { transform: rotate(3deg) scale(.98,1.01) }
+      85%  { transform: rotate(-1deg) }
+      98%,100% { transform: none }
+    }
+    @keyframes si_react_equator {
+      0%   { transform: scale(.89,.98) }
+      14%  { transform: scale(1.03,.7) }
+      36%  { transform: scale(.95,1.14) }
+      55%  { transform: scale(1.035,.98) }
+      73%  { transform: scale(.99,1.02) }
+      91%,100% { transform: none }
+    }
+    @keyframes si_react_pulse {
+      0%,28% { transform: scale(0) }
+      54%  { transform: scale(1.1,1.18) }
+      71%  { transform: scale(.97,.86) }
+      86%  { transform: scale(1.02,1.05) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke-width="1.48">
+    <g transform="rotate(60 12 12)" stroke="#1556DE">
+      <g class="si_react_part" style="--si_react_motion:si_react_clockwise">
+        <g><ellipse cx="12" cy="12" rx="9.76" ry="4.15"/></g>
+      </g>
+    </g>
+    <g transform="rotate(-60 12 12)" stroke="#197BFA">
+      <g class="si_react_part" style="--si_react_motion:si_react_counter">
+        <g><ellipse cx="12" cy="12" rx="9.76" ry="4.15"/></g>
+      </g>
+    </g>
+    <g class="si_react_part" style="--si_react_motion:si_react_equator" stroke="#48B5FF">
+      <g><ellipse cx="12" cy="12" rx="9.76" ry="4.15"/></g>
+    </g>
+  </g>
+  <g class="si_react_part" style="--si_react_motion:si_react_pulse">
+    <g><circle cx="12" cy="12" r="1.7" fill="#1556DE"/></g>
+  </g>
+</svg>
