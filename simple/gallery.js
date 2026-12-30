@@ -664,5 +664,6 @@ const simpleIcons = {
 "si_coda":{"title":"Coda","slug":"coda","hex":"F46A54","source":"https://coda.io","group":1,"jelly":"Stop"},
 "si_codacy":{"title":"Codacy","slug":"codacy","hex":"222F29","source":"https://www.codacy.com/blog/","group":4,"jelly":"Context"},
 "si_codeclimate":{"title":"Code Climate","slug":"codeclimate","hex":"000000","source":"https://codeclimate.com/github/codeclimate/python-test-reporter/badges/","group":8,"jelly":"Chevron"},
-"si_codeblocks":{"title":"Code::Blocks","slug":"codeblocks","hex":"41AD48","source":"https://wiki.codeblocks.org/index.php/Main_Page","group":4,"jelly":"Sprout"}
+"si_codeblocks":{"title":"Code::Blocks","slug":"codeblocks","hex":"41AD48","source":"https://wiki.codeblocks.org/index.php/Main_Page","group":4,"jelly":"Sprout"},
+"si_codeberg":{"title":"Codeberg","slug":"codeberg","hex":"2185D0","source":"https://codeberg.org/Codeberg/Design/src/commit/ac514aa9aaa2457d4af3c3e13df3ab136d22a49a/logo/special/codeberg-logo_special_fake-transaprency.svg","guidelines":"https://codeberg.org/Codeberg/Design","license":{"type":"CC0-1.0"},"group":5,"jelly":"Globe"}
 }

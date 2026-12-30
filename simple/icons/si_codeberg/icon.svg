@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_codeberg" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Codeberg">
+  <style>
+    @keyframes si_codeberg_rise {
+      0%   { transform: scale(.94,.68) }
+      13%  { transform: scale(1.065,.56) }
+      43%  { transform: scale(.958,1.045) }
+      64%  { transform: scale(1.024,.96) }
+      83%  { transform: scale(.994,1.012) }
+      100% { transform: none }
+    }
+    @keyframes si_codeberg_climb {
+      0%   { transform: translateY(.6px) scale(.1,.64); opacity: 0; stroke: #57ccff }
+      42%  { transform: translateY(-.12px) scale(1.055,1.06); opacity: 1; stroke: #28b5ff }
+      68%  { transform: translateY(.05px) scale(.93,.97); stroke: #1384ed }
+      100% { transform: none; opacity: 1; stroke: #107de4 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_codeberg_sky, .si_codeberg_sky > g { transform-origin: 12px 17.5px }
+      .si_codeberg_band, .si_codeberg_band > g { transform-origin: var(--si_codeberg_pivot) }
+      .si_codeberg_sky, svg.si_codeberg:hover .si_codeberg_sky > g {
+        animation: si_codeberg_rise 740ms ease-in-out;
+      }
+      .si_codeberg_band, svg.si_codeberg:hover .si_codeberg_band > g {
+        animation: si_codeberg_climb 350ms ease-in-out var(--si_codeberg_delay) backwards;
+      }
+      svg.si_codeberg:hover .si_codeberg_sky, svg.si_codeberg:hover .si_codeberg_band {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_codeberg_sky">
+    <g>
+      <path fill="#35affb" d="M3.03 17.48a10.5 10.5 0 1 1 17.94 0q-.44.72-.95-.02L13.05 7.13q-.78-1.15-1.61-.04L4 17.5q-.53.7-.97-.02Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#107de4" stroke-width="1.3" stroke-linecap="round">
+    <g class="si_codeberg_band" style="--si_codeberg_pivot:15px 21.02px;--si_codeberg_delay:130ms">
+      <g><path d="M15 21.02h1.26"/></g>
+    </g>
+    <g class="si_codeberg_band" style="--si_codeberg_pivot:14.3px 18.42px;--si_codeberg_delay:210ms">
+      <g><path d="M14.3 18.42h4.16"/></g>
+    </g>
+    <g class="si_codeberg_band" style="--si_codeberg_pivot:13.6px 15.82px;--si_codeberg_delay:290ms">
+      <g><path d="M13.6 15.82h3"/></g>
+    </g>
+    <g class="si_codeberg_band" style="--si_codeberg_pivot:12.9px 13.22px;--si_codeberg_delay:370ms">
+      <g><path d="M12.9 13.22h1.96"/></g>
+    </g>
+    <g class="si_codeberg_band" style="--si_codeberg_pivot:12.2px 10.62px;--si_codeberg_delay:450ms">
+      <g><path d="M12.2 10.62h.81"/></g>
+    </g>
+  </g>
+</svg>
