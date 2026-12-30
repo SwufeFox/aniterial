@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_cyberdefenders" fill="#3767EF">
+  <style>
+    @keyframes si_cyberdefenders_tip {
+      0%,94%,100% { transform:none }
+      13% { transform:translateY(.45px) rotate(4deg) scale(1.04,.91) }
+      39% { transform:translate(-.3px,-1.1px) rotate(-21deg) scale(.94,.8) }
+      58% { transform:translateY(.48px) rotate(4deg) scale(1.045,.92) }
+      76% { transform:translateY(-.18px) rotate(-3deg) }
+    }
+    @keyframes si_cyberdefenders_lean {
+      0%,95%,100% { transform:none }
+      17% { transform:skewX(-6deg) scaleY(.89) }
+      35% { transform:skewX(10deg) }
+      48% { transform:skewX(-4deg) }
+      63% { transform:skewX(-7deg) scaleY(.87) }
+      80% { transform:skewX(3deg) scaleY(1.04) }
+    }
+    @keyframes si_cyberdefenders_bounce {
+      0%,100% { transform:none }
+      13% { transform:scale(1.07,.9) }
+      39% { transform:rotate(3deg) scale(.95,1.06) }
+      59% { transform:scale(1.1,.86) }
+      76% { transform:scale(.97,1.035) }
+      88% { transform:scale(1.02,.98) }
+    }
+    .si_cyberdefenders_hat { transform-origin:12px 8.3px; --si_cyberdefenders_motion:si_cyberdefenders_tip }
+    .si_cyberdefenders_crown { transform-origin:12px 7.3px; --si_cyberdefenders_motion:si_cyberdefenders_lean }
+    .si_cyberdefenders_d { transform-origin:12px 22.5px; --si_cyberdefenders_motion:si_cyberdefenders_bounce }
+    .si_cyberdefenders_load > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_cyberdefenders_load, svg.si_cyberdefenders:hover .si_cyberdefenders_load > g {
+        animation:var(--si_cyberdefenders_motion) .8s cubic-bezier(.38,0,.22,1)
+      }
+      svg.si_cyberdefenders:hover .si_cyberdefenders_load { transform:none!important }
+    }
+  </style>
+  <g class="si_cyberdefenders_load si_cyberdefenders_hat">
+    <g>
+      <path d="M1.5 7.17C1.65 5.77 4.05 5.52 7.5 5.94L16.8 7C19.96 7.37 22.63 8.51 22.5 9.74C22.33 11.33 18.33 11.51 14.5 11.03C9.74 10.44 1.28 9.39 1.5 7.17Z"/>
+      <g class="si_cyberdefenders_load si_cyberdefenders_crown">
+        <g>
+          <path d="M5.26 6.17L6.72 3.22C7.27 2.09 8.12 1.5 9.22 1.5C10.48 1.5 11.28 2.49 12.1 2.49C12.91 2.49 13.7 1.5 14.8 1.5C15.48 1.5 16.05 1.76 16.48 2.23L17.86 7.65Z"/>
+          <path fill="#0E94FF" d="M16.48 2.23C17.32 3.14 18.06 5.16 18.79 7.84L11.62 6.86C13.13 4.81 14.75 3.22 16.48 2.23Z"/>
+          <path fill="#45F1AC" d="M5.87 4.92Q5.99 4.69 6.37 4.67C9.43 4.5 14.52 6.17 18.08 6.34Q18.4 6.35 18.49 6.63L18.87 7.97Q18.98 8.36 18.49 8.36C14.71 8.35 8.58 6.19 5.35 6.39Q5.06 6.4 5.18 6.14Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_cyberdefenders_load si_cyberdefenders_d">
+    <g>
+      <path fill-rule="evenodd" d="M7.8 12.75H12.21C15.48 12.75 17.62 14.63 17.62 17.62C17.62 20.61 15.48 22.5 12.21 22.5H7.8Q6.65 22.5 6.65 21.35V13.9Q6.65 12.75 7.8 12.75ZM9.67 15.07V20.18H12.02C13.65 20.18 14.54 19.2 14.54 17.62S13.65 15.07 12.02 15.07Z"/>
+    </g>
+  </g>
+</svg>
