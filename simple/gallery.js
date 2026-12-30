@@ -769,5 +769,6 @@ const simpleIcons = {
 "si_crystal":{"title":"Crystal","slug":"crystal","hex":"000000","source":"https://crystal-lang.org/media/","group":8,"jelly":"Gem"},
 "si_csdn":{"title":"CSDN","slug":"csdn","hex":"FC5531","source":"https://www.csdn.net/company/index.html","group":1,"jelly":"Tools"},
 "si_cssdesignawards":{"title":"CSS Design Awards","slug":"cssdesignawards","hex":"280FEE","source":"https://www.cssdesignawards.com","group":5,"jelly":"Workflow"},
-"si_cssmodules":{"title":"CSS Modules","slug":"cssmodules","hex":"000000","source":"https://github.com/css-modules/logos/blob/32e4717062e4328ed861fa92d5d9cfd47859362f/css-modules-logo.svg","group":8,"jelly":"File"}
+"si_cssmodules":{"title":"CSS Modules","slug":"cssmodules","hex":"000000","source":"https://github.com/css-modules/logos/blob/32e4717062e4328ed861fa92d5d9cfd47859362f/css-modules-logo.svg","group":8,"jelly":"File"},
+"si_csswizardry":{"title":"CSS Wizardry","slug":"csswizardry","hex":"F43059","source":"https://csswizardry.com","group":1,"jelly":"Music"}
 }
