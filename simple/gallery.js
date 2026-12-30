@@ -19,5 +19,6 @@ const simpleIcons = {
 "si_npm":{"title":"npm","slug":"npm","hex":"CB3837","source":"https://www.npmjs.com","guidelines":"https://docs.npmjs.com/policies/logos-and-usage","group":1,"jelly":"Stop"},
 "si_nodedotjs":{"title":"Node.js","slug":"nodedotjs","hex":"5FA04E","source":"https://nodejs.org/en/about/branding","guidelines":"https://nodejs.org/en/about/branding","group":4,"jelly":"Sprout"},
 "si_github":{"title":"GitHub","slug":"github","hex":"181717","source":"https://github.com/logos","guidelines":"https://github.com/logos","group":8,"jelly":"Branch"},
-"si_gitlab":{"title":"GitLab","slug":"gitlab","hex":"FC6D26","source":"https://about.gitlab.com/press/press-kit/","guidelines":"https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/","group":2,"jelly":"Flame"}
+"si_gitlab":{"title":"GitLab","slug":"gitlab","hex":"FC6D26","source":"https://about.gitlab.com/press/press-kit/","guidelines":"https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/","group":2,"jelly":"Flame"},
+"si_docker":{"title":"Docker","slug":"docker","hex":"6172FF","source":"https://www.docker.com/company/newsroom/media-resources/","guidelines":"https://www.docker.com/company/newsroom/media-resources/","group":5,"jelly":"Monitor"}
 }
