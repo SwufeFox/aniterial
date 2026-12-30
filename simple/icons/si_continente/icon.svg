@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_continente" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_continente g { transform-origin: 12px 12px }
+    @keyframes si_continente_orbit {
+      0%, 9% { transform: scale(1) rotate(0deg) }
+      21% { transform: scale(1.033,.96) rotate(-18deg) }
+      71% { transform: scale(.978,1.04) rotate(375deg) }
+      87% { transform: scale(1.012,.99) rotate(356deg) }
+      100% { transform: scale(1) rotate(360deg) }
+    }
+    @keyframes si_continente_turn {
+      0% { transform: rotate(0deg) scale(1) }
+      14% { transform: rotate(15deg) scale(.96,1.03) }
+      48% { transform: rotate(-117deg) scale(1.03,.97) }
+      75% { transform: rotate(13deg) scale(.98,1.035) }
+      90% { transform: rotate(-4deg) scale(1.015,.99) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes si_continente_pulse {
+      0%, 100% { transform: scale(1) }
+      12% { transform: scale(1.16,.72) }
+      25% { transform: scale(1.21,1.32) }
+      44% { transform: scale(.82,.85) }
+      62% { transform: scale(1.3,1.27) }
+      77% { transform: scale(.92,.85) }
+      89% { transform: scale(1.03,1.09) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_continente_orbit, svg.si_continente:hover .si_continente_orbit > g {
+        animation: si_continente_orbit 750ms cubic-bezier(.44,0,.24,1)
+      }
+      .si_continente_turn, svg.si_continente:hover .si_continente_turn > g {
+        animation: si_continente_turn 760ms ease-in-out
+      }
+      .si_continente_pulse, svg.si_continente:hover .si_continente_pulse > g {
+        animation: si_continente_pulse 800ms ease-in-out
+      }
+      svg.si_continente:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="si_continente_orbit">
+    <g>
+      <circle cx="12" cy="12" r="9.4" stroke="#EA1636" stroke-width="2.2" fill="none"/>
+      <path fill="#FF506A" d="M1.5 12A10.5 10.5 0 0 1 16 2.29C14.9 3.04 13.45 3.46 12 3.7A8.3 8.3 0 0 0 5.36 7.02C3.56 8.35 2.25 10.09 1.5 12Z"/>
+    </g>
+  </g>
+  <g class="si_continente_turn">
+    <g>
+      <path d="M15.32 8.68A4.7 4.7 0 1 0 15.32 15.32" fill="none" stroke="#F51F39" stroke-width="3.1" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_continente_pulse">
+    <g>
+      <circle cx="12" cy="12" r="1.25" fill="#FF405A"/>
+    </g>
+  </g>
+</svg>
