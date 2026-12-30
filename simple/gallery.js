@@ -113,5 +113,6 @@ const simpleIcons = {
 "si_2fas":{"title":"2FAS","slug":"2fas","hex":"EC1C24","source":"https://2fas.com/press-kit","guidelines":"https://2fas.com/press-kit","group":1,"jelly":"Stop"},
 "si_2k":{"title":"2K","slug":"2k","hex":"DD0700","source":"https://support.2k.com/hc/en-us/articles/203972113-Digital-Copies-of-2K-Manuals","group":1,"jelly":"Voice"},
 "si_30secondsofcode":{"title":"30 seconds of code","slug":"30secondsofcode","hex":"5395FD","source":"https://github.com/Chalarangelo/30-seconds-of-code/blob/44c0ba94857a7796026c6795c47e964126876d5a/logo/logo-resources/logo.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Timer"},
-"si_365datascience":{"title":"365 Data Science","slug":"365datascience","hex":"000C1F","source":"https://365datascience.com","group":8,"jelly":"Board"}
+"si_365datascience":{"title":"365 Data Science","slug":"365datascience","hex":"000C1F","source":"https://365datascience.com","group":8,"jelly":"Board"},
+"si_3m":{"title":"3M","slug":"3m","hex":"FF0000","source":"https://www.3m.com","group":1,"jelly":"Stop"}
 }
