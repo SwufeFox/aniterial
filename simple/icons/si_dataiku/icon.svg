@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_dataiku">
+  <style>
+    .si_dataiku_field,.si_dataiku_plume { transform-origin:12px 12px }
+    .si_dataiku_perch { transform-origin:12px 17.85px }
+    @keyframes si_dataiku_spring {
+      0% { transform:scale(.93,.94) }
+      25% { transform:scale(1.04,.97) }
+      49% { transform:scale(.985,1.025) }
+      71% { transform:scale(1.01,.993) }
+      90%,100% { transform:none }
+    }
+    @keyframes si_dataiku_flutter {
+      0% { transform:translate(-.85px,-1.4px) rotate(-24deg) scale(.78,.82) }
+      28% { transform:translate(-.32px,-.3px) rotate(17deg) scale(.99,.91) }
+      53% { transform:translate(.26px,-.62px) rotate(-9deg) scale(.93,.98) }
+      73% { transform:translateY(.09px) rotate(4deg) scale(1.02,.975) }
+      86% { transform:translateY(-.1px) rotate(-1.5deg) }
+      95%,100% { transform:none }
+    }
+    @keyframes si_dataiku_settle {
+      0%,29% { transform:scaleX(.44) }
+      62% { transform:scaleX(1.09) }
+      77% { transform:translateY(.27px) scale(1.02,.84) }
+      89% { transform:translateY(-.07px) scale(.97,1.04) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_dataiku > .si_dataiku_field,svg.si_dataiku:hover .si_dataiku_field > .si_dataiku_field {
+        animation:si_dataiku_spring .8s ease-in-out
+      }
+      .si_dataiku > .si_dataiku_plume,svg.si_dataiku:hover .si_dataiku_plume > .si_dataiku_plume {
+        animation:si_dataiku_flutter .8s ease-in-out
+      }
+      .si_dataiku > .si_dataiku_perch,svg.si_dataiku:hover .si_dataiku_perch > .si_dataiku_perch {
+        animation:si_dataiku_settle .8s ease-in-out
+      }
+      svg.si_dataiku:hover > g { transform:none !important }
+    }
+  </style>
+  <g class="si_dataiku_field">
+    <circle class="si_dataiku_field" cx="12" cy="12" r="10.5" fill="#079995"/>
+  </g>
+  <g class="si_dataiku_plume">
+    <path class="si_dataiku_plume" fill="#fff" fill-rule="evenodd" d="
+      M5.98 17.04 Q6.3 16.23 6.81 15.45
+      C6.21 12.83 7.33 10.51 9.04 9.03
+      Q9.46 8.68 9.5 9.22 L9.54 9.72
+      C9.59 10.26 10.32 10.33 10.46 9.8
+      L10.8 8.48 C11.37 6.28 14.66 5.36 17 5.38
+      Q18.6 5.38 18.55 7
+      C18.48 9.54 17.44 11.62 15.48 11.96
+      L14.18 12.18 C13.54 12.28 13.63 13.05 14.2 13.1
+      L15.43 13.21 Q15.98 13.25 15.6 13.67
+      C14.06 15.35 11.72 15.51 10.01 15.71
+      C8.42 15.9 7.9 16.5 7.4 17.68
+      A.78 .78 0 0 1 5.98 17.04 Z
+      M7.65 15.24 C8.39 12.88 12.68 9.04 16.13 7.57
+      C16.38 7.46 16.51 7.67 16.32 7.86
+      C13.46 10.7 10.77 13.4 8.02 15.48
+      Q7.46 15.91 7.65 15.24 Z"/>
+  </g>
+  <g class="si_dataiku_perch">
+    <path class="si_dataiku_perch" d="M12 17.85H16.65" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
