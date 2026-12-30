@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_domain_add" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_domain_add_building {
+      transform-origin: 12px 21px;
+      --mi_domain_add_motion: mi_domain_add_rise 800ms;
+    }
+    .mi_domain_add_lights {
+      transform-origin: 7px var(--mi_domain_add_floor);
+      --mi_domain_add_motion: mi_domain_add_light 230ms var(--mi_domain_add_delay) backwards;
+    }
+    .mi_domain_add_plus {
+      transform-origin: 20px 20px;
+      --mi_domain_add_motion: mi_domain_add_attach 800ms;
+    }
+    .mi_domain_add_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_domain_add_auto, svg.mi_domain_add:hover .mi_domain_add_replay {
+        animation: var(--mi_domain_add_motion) cubic-bezier(.3,0,.23,1);
+      }
+    }
+    @keyframes mi_domain_add_rise {
+      0% { transform: scale(.985,.86) }
+      13% { transform: scale(1.05,.72) }
+      33% { transform: scale(.965,1.055) }
+      48% { transform: scale(1.02,.95) }
+      62% { transform: scale(.99,1.018) }
+      76%, 100% { transform: scale(1) }
+    }
+    @keyframes mi_domain_add_light {
+      0% { opacity: .28; transform: scaleY(.55) }
+      60% { opacity: 1; transform: scaleY(1.16) }
+      100% { opacity: 1; transform: scaleY(1) }
+    }
+    @keyframes mi_domain_add_attach {
+      0%, 30% { opacity: .4; transform: rotate(-24deg) scale(.35) }
+      46% { opacity: 1; transform: rotate(-16deg) scale(.82,.48) }
+      62% { transform: rotate(7deg) scale(.975,1.055) }
+      76% { transform: rotate(-2deg) scale(1.04,.91) }
+      89% { transform: rotate(1deg) scale(.985,1.022) }
+      98%, 100% { transform: rotate(0deg) scale(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_domain_add_auto mi_domain_add_building">
+    <g class="mi_domain_add_replay" fill="#339CFF">
+      <g>
+        <path fill="none" stroke="#0875EB" stroke-width="2" stroke-linecap="round" d="M11 8H19Q21 8 21 10V14"/>
+        <rect x="16" y="11" width="2" height="2" rx=".5"/>
+        <rect x="16" y="15" width="2" height="2" rx=".5"/>
+      </g>
+      <path d="M2 5.2Q2 3 4.2 3H9.8Q12 3 12 5.2V11H13.5Q14 11 14 11.5V12.5Q14 13 13.5 13H12V15H13.5Q14 15 14 15.5V16.5Q14 17 13.5 17H12V19H14.5A1 1 0 0 1 14.5 21H4.2Q2 21 2 18.8Z"/>
+      <g fill="#fff">
+        <g class="mi_domain_add_auto mi_domain_add_lights" style="--mi_domain_add_floor:6px;--mi_domain_add_delay:360ms">
+          <g class="mi_domain_add_replay">
+            <rect x="4" y="5" width="2" height="2" rx=".5"/>
+            <rect x="8" y="5" width="2" height="2" rx=".5"/>
+          </g>
+        </g>
+        <g class="mi_domain_add_auto mi_domain_add_lights" style="--mi_domain_add_floor:10px;--mi_domain_add_delay:290ms">
+          <g class="mi_domain_add_replay">
+            <rect x="4" y="9" width="2" height="2" rx=".5"/>
+            <rect x="8" y="9" width="2" height="2" rx=".5"/>
+          </g>
+        </g>
+        <g class="mi_domain_add_auto mi_domain_add_lights" style="--mi_domain_add_floor:14px;--mi_domain_add_delay:220ms">
+          <g class="mi_domain_add_replay">
+            <rect x="4" y="13" width="2" height="2" rx=".5"/>
+            <rect x="8" y="13" width="2" height="2" rx=".5"/>
+          </g>
+        </g>
+        <g class="mi_domain_add_auto mi_domain_add_lights" style="--mi_domain_add_floor:18px;--mi_domain_add_delay:150ms">
+          <g class="mi_domain_add_replay">
+            <rect x="4" y="17" width="2" height="2" rx=".5"/>
+            <rect x="8" y="17" width="2" height="2" rx=".5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_domain_add_auto mi_domain_add_plus">
+    <g class="mi_domain_add_replay" fill="none" stroke="#2BCC60" stroke-width="2" stroke-linecap="round">
+      <path d="M18 20H22M20 18V22"/>
+    </g>
+  </g>
+</svg>
