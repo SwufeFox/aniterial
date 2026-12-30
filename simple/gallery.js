@@ -566,5 +566,6 @@ const simpleIcons = {
 "si_cashapp":{"title":"Cash App","slug":"cashapp","hex":"00C244","source":"https://cash.app/press","group":4,"jelly":"Billing"},
 "si_castbox":{"title":"Castbox","slug":"castbox","hex":"F55B23","source":"https://castbox.fm/newsroom/","group":2,"jelly":"Volume"},
 "si_castorama":{"title":"Castorama","slug":"castorama","hex":"0078D7","source":"https://www.castorama.fr","group":5,"jelly":"Connect"},
-"si_castro":{"title":"Castro","slug":"castro","hex":"00B265","source":"https://supertop.co/castro/press/","group":4,"jelly":"Status"}
+"si_castro":{"title":"Castro","slug":"castro","hex":"00B265","source":"https://supertop.co/castro/press/","group":4,"jelly":"Status"},
+"si_caterpillar":{"title":"Caterpillar","slug":"caterpillar","hex":"FFCD11","source":"https://commons.wikimedia.org/wiki/File:Caterpillar_logo.svg","group":3,"jelly":"Warning"}
 }
