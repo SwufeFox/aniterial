@@ -728,5 +728,6 @@ const simpleIcons = {
 "si_conventionalcommits":{"title":"Conventional Commits","slug":"conventionalcommits","hex":"FE5196","source":"https://www.conventionalcommits.org","license":{"type":"MIT"},"group":7,"jelly":"Like"},
 "si_convertio":{"title":"Convertio","slug":"convertio","hex":"FF3333","source":"https://convertio.co","group":1,"jelly":"Stop"},
 "si_convex":{"title":"Convex","slug":"convex","hex":"EE342F","source":"https://www.convex.dev/brand","guidelines":"https://www.convex.dev/brand","group":1,"jelly":"Stop"},
-"si_cookiecutter":{"title":"Cookiecutter","slug":"cookiecutter","hex":"D4AA00","source":"https://github.com/cookiecutter/cookiecutter/blob/52dd18513bbab7f0fbfcb2938c9644d9092247cf/logo/cookiecutter-logo.svg","group":3,"jelly":"Coin"}
+"si_cookiecutter":{"title":"Cookiecutter","slug":"cookiecutter","hex":"D4AA00","source":"https://github.com/cookiecutter/cookiecutter/blob/52dd18513bbab7f0fbfcb2938c9644d9092247cf/logo/cookiecutter-logo.svg","group":3,"jelly":"Coin"},
+"si_coolermaster":{"title":"Cooler Master","slug":"coolermaster","hex":"1E1E28","source":"https://www.coolermaster.com/branding","guidelines":"https://www.coolermaster.com/branding","group":5,"jelly":"Board"}
 }
