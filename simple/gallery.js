@@ -640,5 +640,6 @@ const simpleIcons = {
 "si_cloudbees":{"title":"CloudBees","slug":"cloudbees","hex":"1997B5","source":"https://www.cloudbees.com","group":5,"jelly":"Link"},
 "si_cloudcannon":{"title":"CloudCannon","slug":"cloudcannon","hex":"407AFC","source":"https://cloudcannon.com","group":5,"jelly":"Cloud"},
 "si_cloudera":{"title":"Cloudera","slug":"cloudera","hex":"F96702","source":"https://www.cloudera.com","group":2,"jelly":"Timer"},
-"si_cloudflarepages":{"title":"Cloudflare Pages","slug":"cloudflarepages","hex":"F38020","source":"https://pages.cloudflare.com","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Tools"}
+"si_cloudflarepages":{"title":"Cloudflare Pages","slug":"cloudflarepages","hex":"F38020","source":"https://pages.cloudflare.com","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Tools"},
+"si_cloudflareworkers":{"title":"Cloudflare Workers","slug":"cloudflareworkers","hex":"F38020","source":"https://www.cloudflare.com/developer-platform/products/","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Flame"}
 }
