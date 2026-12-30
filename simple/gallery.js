@@ -652,5 +652,6 @@ const simpleIcons = {
 "si_cmake":{"title":"CMake","slug":"cmake","hex":"064F8C","source":"https://www.kitware.com/platforms/","group":5,"jelly":"Gem"},
 "si_cncf":{"title":"CNCF","slug":"cncf","hex":"231F20","source":"https://github.com/cncf/artwork/blob/d2ed716cc0769e6c65d2e58f9a503fca02b60a56/examples/other.md#cncf-logos","guidelines":"https://www.cncf.io/brand-guidelines/","group":8,"jelly":"Expand"},
 "si_cnes":{"title":"CNES","slug":"cnes","hex":"204F8C","source":"https://fr.m.wikipedia.org/wiki/Fichier:Logo_CNES_2017_triangulaire_bleu.png","group":5,"jelly":"Moon"},
-"si_cnet":{"title":"CNET","slug":"cnet","hex":"E71D1D","source":"https://www.cnet.com","group":1,"jelly":"Stop"}
+"si_cnet":{"title":"CNET","slug":"cnet","hex":"E71D1D","source":"https://www.cnet.com","group":1,"jelly":"Stop"},
+"si_cnn":{"title":"CNN","slug":"cnn","hex":"CC0000","source":"https://edition.cnn.com","group":1,"jelly":"Branch"}
 }

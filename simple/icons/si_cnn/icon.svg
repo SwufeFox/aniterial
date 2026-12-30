@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cnn" width="128" height="128" viewBox="0 0 24 24">
+  <title>Live reporting</title>
+  <style>
+    .si_cnn_mic { --si_cnn_move:si_cnn_lift; transform-origin:12.25px 23.4px }
+    .si_cnn_foam { --si_cnn_move:si_cnn_bob; transform-origin:12.25px 14.4px }
+    .si_cnn_light { --si_cnn_move:si_cnn_live; transform-origin:12.25px 16.65px }
+    .si_cnn_near { --si_cnn_move:si_cnn_send; transform-origin:12.25px 4.77px }
+    .si_cnn_far { --si_cnn_move:si_cnn_echo; transform-origin:12.25px 1.7px }
+    .si_cnn_replay { transform-origin:inherit }
+    .si_cnn_auto, svg.si_cnn:hover .si_cnn_replay { animation:var(--si_cnn_move) 800ms ease-in-out }
+    svg.si_cnn:hover .si_cnn_auto { transform:none!important; opacity:1!important }
+    @keyframes si_cnn_lift {
+      0% { transform:rotate(-23deg) scale(.9,.72) }
+      12% { transform:rotate(-27deg) scale(1.05,.68) }
+      30% { transform:rotate(6deg) scale(.95,1.06) }
+      45% { transform:rotate(-2.5deg) scale(1.03,.97) }
+      61% { transform:rotate(1deg) scale(.99,1.01) }
+      78%,100% { transform:none }
+    }
+    @keyframes si_cnn_bob {
+      0%,19% { transform:scale(1.09,.85) }
+      28% { transform:scale(.93,1.12) }
+      38% { transform:scale(1.08,.9) }
+      52% { transform:scale(.99,1.02) }
+      66%,100% { transform:none }
+    }
+    @keyframes si_cnn_live {
+      0%,21% { opacity:.4; transform:scale(.65) }
+      36% { opacity:1; transform:scale(1.28) }
+      49% { transform:scale(.86) }
+      65% { transform:scale(1.1) }
+      83%,100% { transform:none }
+    }
+    @keyframes si_cnn_send {
+      0%,40% { opacity:0; transform:translateY(.35px) scale(.13,.32) }
+      51% { opacity:1 }
+      58% { transform:translateY(-.16px) scale(1.13,1.04) }
+      72% { transform:scale(.92,.98) }
+      87%,100% { transform:none }
+    }
+    @keyframes si_cnn_echo {
+      0%,57% { opacity:0; transform:scale(.13,.32) }
+      70% { opacity:1 }
+      78% { transform:translateY(-.18px) scale(1.08,1.03) }
+      90% { transform:scale(.95,.98) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_cnn_auto, svg.si_cnn:hover .si_cnn_replay { animation:none }
+    }
+  </style>
+  <g transform="rotate(42.5 12.25 11.25)" fill="#ff425f">
+    <g class="si_cnn_auto si_cnn_mic">
+      <g class="si_cnn_replay">
+        <rect x="10" y="16.4" width="4.5" height="9.25" rx="2.25"/>
+        <rect x="8.1" y="13.55" width="8.3" height="5.6" rx="1.4" fill="#ca1251"/>
+        <g class="si_cnn_auto si_cnn_foam">
+          <g class="si_cnn_replay">
+            <path d="M9.16 14.05a4.15 4.15 0 1 1 6.18 0Q14.99 14.45 14.44 14.45H10.06Q9.51 14.45 9.16 14.05Z"/>
+          </g>
+        </g>
+        <g class="si_cnn_auto si_cnn_light">
+          <g class="si_cnn_replay">
+            <circle cx="12.25" cy="16.65" r="1.25" fill="#fff"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g fill="none" stroke="#ff425f" stroke-width="1.6" stroke-linecap="round">
+      <g class="si_cnn_auto si_cnn_near">
+        <g class="si_cnn_replay">
+          <path d="M9.61 5.33a6.48 6.48 0 0 1 5.28 0"/>
+        </g>
+      </g>
+      <g class="si_cnn_auto si_cnn_far">
+        <g class="si_cnn_replay">
+          <path d="M7.77 2.82a9.55 9.55 0 0 1 8.96 0"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
