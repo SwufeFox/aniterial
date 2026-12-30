@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_beatstars" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_beatstars_body,.si_beatstars_echo { transform-origin:12px 12px }
+    .si_beatstars_star,.si_beatstars_swing { transform-origin:17.3px 12px }
+    @keyframes si_beatstars_beat {
+      0%,100% { transform:none }
+      18% { transform:translateX(-.3px) scale(.955,1.025) }
+      37% { transform:translateX(.55px) scale(1.105,.88) }
+      53% { transform:translateX(-.15px) scale(.95,1.054) }
+      75% { transform:translateX(.3px) scale(1.06,.934) }
+      88% { transform:scale(.985,1.019) }
+    }
+    @keyframes si_beatstars_strike {
+      0%,100% { transform:none }
+      17% { transform:rotate(-12deg) scale(.68,.92) }
+      31% { transform:rotate(4deg) scale(1.015,.92) }
+      45% { transform:rotate(8deg) scale(.91,1.1) }
+      56% { transform:rotate(9deg) scale(.76,.96) }
+      68% { transform:rotate(-4deg) scale(1.01,.94) }
+      82% { transform:rotate(-3deg) scale(.94,1.055) }
+      92% { transform:rotate(1.5deg) scale(1,.98) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_beatstars_body,svg.si_beatstars:hover .si_beatstars_echo {
+        animation:si_beatstars_beat .75s cubic-bezier(.37,0,.28,1)
+      }
+      .si_beatstars_star,svg.si_beatstars:hover .si_beatstars_swing {
+        animation:si_beatstars_strike .8s cubic-bezier(.39,0,.22,1)
+      }
+    }
+  </style>
+  <g class="si_beatstars_body">
+    <g class="si_beatstars_echo">
+      <path fill="#ff3c60" d="M5.15 1.5H17.38Q18.13 1.5 18.66 2.04L20.11 3.55Q20.6 4.06 20.6 4.77V9.91Q20.6 10.53 20.02 10.79L17.19 12L20.02 13.21Q20.6 13.47 20.6 14.09V19.23Q20.6 19.94 20.11 20.45L18.66 21.96Q18.13 22.5 17.38 22.5H5.15Q3.4 22.5 3.4 20.75V3.25Q3.4 1.5 5.15 1.5Z M7.83 5.1Q6.95 5.1 6.95 5.98V18.02Q6.95 18.9 7.83 18.9H16.12Q17 18.9 17 18.02V5.98Q17 5.1 16.12 5.1Z"/>
+      <g class="si_beatstars_star">
+        <g class="si_beatstars_swing">
+          <path fill="#ed0735" d="M17.06 11.66Q17.7 12 17.06 12.34L14.35 13.29Q14 13.42 13.98 13.79L13.88 15.95Q13.84 16.73 13.25 16.09L11.77 14.2Q11.55 13.92 11.21 14.01L9.39 14.51Q8.46 14.74 8.97 13.96L10.08 12.34Q10.31 12 10.08 11.66L8.97 10.04Q8.46 9.26 9.39 9.49L11.21 9.99Q11.55 10.08 11.77 9.8L13.25 7.91Q13.84 7.27 13.88 8.05L13.98 10.21Q14 10.58 14.35 10.71Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
