@@ -120,5 +120,6 @@ const simpleIcons = {
 "si_4d":{"title":"4D","slug":"4d","hex":"004088","source":"https://www.4d.com","group":5,"jelly":"Monitor"},
 "si_500px":{"title":"500px","slug":"500px","hex":"222222","source":"https://500px.com","group":8,"jelly":"Camera"},
 "si_7zip":{"title":"7Zip","slug":"7zip","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:7ziplogo.svg","group":8,"jelly":"Archive"},
-"si_99designs":{"title":"99designs","slug":"99designs","hex":"FE5F50","source":"https://99designs.com/branding","guidelines":"https://99designs.com/branding","group":1,"jelly":"Voice"}
+"si_99designs":{"title":"99designs","slug":"99designs","hex":"FE5F50","source":"https://99designs.com/branding","guidelines":"https://99designs.com/branding","group":1,"jelly":"Voice"},
+"si_9gag":{"title":"9GAG","slug":"9gag","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:9gag_logo.svg","group":8,"jelly":"Code"}
 }
