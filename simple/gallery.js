@@ -191,5 +191,6 @@ const simpleIcons = {
 "si_ajv":{"title":"Ajv","slug":"ajv","hex":"23C8D2","source":"https://github.com/ajv-validator/ajv/blob/95b15b683dfb60f63c5129b0426629b968d53af8/docs/.vuepress/public/img/ajv.svg","license":{"type":"MIT"},"group":5,"jelly":"Gem"},
 "si_akamai":{"title":"Akamai","slug":"akamai","hex":"0096D6","source":"https://www.akamai.com","group":5,"jelly":"Reply"},
 "si_akasaair":{"title":"Akasa Air","slug":"akasaair","hex":"FF6300","source":"https://www.akasaair.com","group":2,"jelly":"Flame"},
-"si_akaunting":{"title":"Akaunting","slug":"akaunting","hex":"6DA252","source":"https://akaunting.com/logo","license":{"type":"GPL-3.0-only"},"group":4,"jelly":"Activity"}
+"si_akaunting":{"title":"Akaunting","slug":"akaunting","hex":"6DA252","source":"https://akaunting.com/logo","license":{"type":"GPL-3.0-only"},"group":4,"jelly":"Activity"},
+"si_akiflow":{"title":"Akiflow","slug":"akiflow","hex":"AF38F9","source":"https://www.akiflow.com","group":6,"jelly":"Code"}
 }
