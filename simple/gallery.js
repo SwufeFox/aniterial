@@ -322,5 +322,6 @@ const simpleIcons = {
 "si_arkecosystem":{"title":"ARK Ecosystem","slug":"arkecosystem","hex":"C9292C","source":"https://ark.io","group":1,"jelly":"Stop"},
 "si_arlo":{"title":"Arlo","slug":"arlo","hex":"49B48A","source":"https://www.arlo.com","group":4,"jelly":"Activity"},
 "si_arm":{"title":"Arm","slug":"arm","hex":"0091BD","source":"https://www.arm.com","guidelines":"https://www.arm.com/company/policies/trademarks/guidelines-corporate-logo","group":5,"jelly":"File"},
-"si_armkeil":{"title":"Arm Keil","slug":"armkeil","hex":"394049","source":"https://www.keil.arm.com","group":5,"jelly":"Memory"}
+"si_armkeil":{"title":"Arm Keil","slug":"armkeil","hex":"394049","source":"https://www.keil.arm.com","group":5,"jelly":"Memory"},
+"si_arstechnica":{"title":"Ars Technica","slug":"arstechnica","hex":"FF4E00","source":"https://arstechnica.com","group":2,"jelly":"Flame"}
 }
