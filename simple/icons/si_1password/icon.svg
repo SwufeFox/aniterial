@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_1password" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_1password_rim {
+      0%, 6%, 96%, 100% { transform: scale(1) }
+      18% { transform: scale(1.036,.935) }
+      37% { transform: scale(.975,1.04) }
+      52% { transform: scale(1) }
+      73% { transform: scale(1.04,.93) }
+      83% { transform: scale(.983,1.025) }
+    }
+    @keyframes si_1password_cylinder {
+      0%, 89%, 100% { transform: scale(1) }
+      13% { transform: scale(.965) }
+      38% { transform: scale(1.055) }
+      49%, 55% { transform: scale(1.016) }
+      69% { transform: scale(.95) }
+      79% { transform: scale(1.03) }
+    }
+    @keyframes si_1password_unlock {
+      0%, 91%, 100% { transform: rotate(0deg) }
+      13% { transform: rotate(-11deg) }
+      37% { transform: rotate(97deg) }
+      46%, 54% { transform: rotate(90deg) }
+      70% { transform: rotate(-8deg) }
+      80% { transform: rotate(3deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_1password g {
+        transform-origin: 12px 12px;
+        animation-duration: .8s;
+        animation-timing-function: cubic-bezier(.35,0,.28,1);
+      }
+      .si_1password_rim, svg.si_1password:hover .si_1password_rim > g { animation-name: si_1password_rim }
+      .si_1password_cylinder, svg.si_1password:hover .si_1password_cylinder > g { animation-name: si_1password_cylinder }
+      .si_1password_slot, svg.si_1password:hover .si_1password_slot > g { animation-name: si_1password_unlock }
+    }
+  </style>
+  <g class="si_1password_rim">
+    <g fill="#145FE4">
+      <circle cx="12" cy="12" r="10.4"/>
+      <g class="si_1password_cylinder">
+        <g>
+          <circle cx="12" cy="12" r="7.75" fill="#1595FA"/>
+          <g class="si_1password_slot">
+            <g>
+              <rect x="10" y="6" width="4" height="12" rx="1" fill="#FFF"/>
+              <path d="M10 9.4 11.28 10.37Q11.52 10.55 11.28 10.73L10 11.7Z
+                       M14 14.6 12.72 13.63Q12.48 13.45 12.72 13.27L14 12.3Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
