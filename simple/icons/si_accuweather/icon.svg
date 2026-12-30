@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_accuweather" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_accuweather_shine {
+      0% { transform: rotate(0deg) scale(1) }
+      16% { transform: rotate(-10deg) scale(.925,.9) }
+      49% { transform: rotate(98deg) scale(1.04) }
+      69% { transform: rotate(87deg) scale(.98) }
+      85% { transform: rotate(91deg) scale(1.01) }
+      100% { transform: rotate(90deg) scale(1) }
+    }
+    @keyframes si_accuweather_rise {
+      0%,5% { transform: translateY(0) scale(1) }
+      18% { transform: translateY(.53px) scale(.94,.76) }
+      44% { transform: translateY(-.96px) scale(.9,.92) }
+      57% { transform: translateY(-.14px) scale(.97,1.04) }
+      68% { transform: translateY(.47px) scale(1.03,.89) }
+      83% { transform: translateY(-.21px) scale(.98,1.02) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    .si_accuweather g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_accuweather_rays, svg.si_accuweather:hover .si_accuweather_rays > g {
+        animation: si_accuweather_shine .8s cubic-bezier(.36,0,.25,1);
+      }
+      .si_accuweather_orb, svg.si_accuweather:hover .si_accuweather_orb > g {
+        animation: si_accuweather_rise .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="si_accuweather_rays">
+    <g>
+      <path fill="#FF6022" fill-rule="evenodd" d="
+        M11.4 1.98 Q12 .94 12.6 1.98
+        L13.72 3.94 Q14 4.43 14.49 4.15
+        L16.49 3.02 Q17.53 2.42 17.53 3.62
+        L17.53 5.9 Q17.53 6.47 18.1 6.47
+        L20.38 6.47 Q21.58 6.47 20.98 7.51
+        L19.85 9.51 Q19.57 10 20.06 10.28
+        L22.02 11.4 Q23.06 12 22.02 12.6
+        L20.06 13.72 Q19.57 14 19.85 14.49
+        L20.98 16.49 Q21.58 17.53 20.38 17.53
+        L18.1 17.53 Q17.53 17.53 17.53 18.1
+        L17.53 20.38 Q17.53 21.58 16.49 20.98
+        L14.49 19.85 Q14 19.57 13.72 20.06
+        L12.6 22.02 Q12 23.06 11.4 22.02
+        L10.28 20.06 Q10 19.57 9.51 19.85
+        L7.51 20.98 Q6.47 21.58 6.47 20.38
+        L6.47 18.1 Q6.47 17.53 5.9 17.53
+        L3.62 17.53 Q2.42 17.53 3.02 16.49
+        L4.15 14.49 Q4.43 14 3.94 13.72
+        L1.98 12.6 Q.94 12 1.98 11.4
+        L3.94 10.28 Q4.43 10 4.15 9.51
+        L3.02 7.51 Q2.42 6.47 3.62 6.47
+        L5.9 6.47 Q6.47 6.47 6.47 5.9
+        L6.47 3.62 Q6.47 2.42 7.51 3.02
+        L9.51 4.15 Q10 4.43 10.28 3.94 Z
+        M12 5.2 a6.8 6.8 0 1 0 0 13.6 a6.8 6.8 0 1 0 0-13.6 Z"/>
+    </g>
+  </g>
+  <g class="si_accuweather_orb">
+    <g>
+      <circle cx="12" cy="12" r="5.1" fill="#FFC543"/>
+    </g>
+  </g>
+</svg>

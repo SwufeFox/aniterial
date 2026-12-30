@@ -132,5 +132,6 @@ const simpleIcons = {
 "si_abusedotch":{"title":"abuse.ch","slug":"abusedotch","hex":"00465B","source":"https://abuse.ch","group":5,"jelly":"Approval"},
 "si_academia":{"title":"Academia","slug":"academia","hex":"41454A","source":"https://www.academia.edu","group":8,"jelly":"Board"},
 "si_accenture":{"title":"Accenture","slug":"accenture","hex":"A100FF","source":"https://www.accenture.com","group":6,"jelly":"Code"},
-"si_accusoft":{"title":"Accusoft","slug":"accusoft","hex":"A9225C","source":"https://www.accusoft.com","group":7,"jelly":"Voice"}
+"si_accusoft":{"title":"Accusoft","slug":"accusoft","hex":"A9225C","source":"https://www.accusoft.com","group":7,"jelly":"Voice"},
+"si_accuweather":{"title":"AccuWeather","slug":"accuweather","hex":"FF6600","source":"https://accuweather.com","group":2,"jelly":"Flame"}
 }
