@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_piano" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_piano_case { --motion: mi_piano_rock; --hinge: 12px 12px }
+    .mi_piano_low { --motion: mi_piano_press; --hinge: 6.5px 4.25px }
+    .mi_piano_high { --motion: mi_piano_answer; --hinge: 17.5px 4.25px }
+    .mi_piano_sharp1 { --motion: mi_piano_flex1; --hinge: 9.25px 4.25px }
+    .mi_piano_sharp2 { --motion: mi_piano_flex2; --hinge: 14.75px 4.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_piano .mi_piano_start, svg.mi_piano:hover .mi_piano_replay {
+        transform-origin: var(--hinge);
+        animation: var(--motion) 800ms cubic-bezier(.32,0,.28,1);
+      }
+    }
+    @keyframes mi_piano_rock {
+      0%,37%,100% { transform: none }
+      15% { transform: translateY(.4px) rotate(-1.2deg) scale(1.025,.965) }
+      27% { transform: translateY(-.22px) rotate(.45deg) scale(.99,1.015) }
+      51% { transform: translateY(.36px) rotate(1deg) scale(1.022,.97) }
+      65% { transform: translateY(-.24px) rotate(-.4deg) scale(.99,1.018) }
+      80% { transform: translateY(.08px) scale(1.005,.994) }
+    }
+    @keyframes mi_piano_press {
+      0%,47%,100% { transform: none; opacity: 1 }
+      12%,18% { transform: scale(1.04,.8); opacity: .68 }
+      28% { transform: scale(.99,1.045); opacity: 1 }
+      37% { transform: scaleY(.98) }
+    }
+    @keyframes mi_piano_answer {
+      0%,36%,88%,100% { transform: none; opacity: 1 }
+      48%,54% { transform: scale(1.04,.82); opacity: .7 }
+      65% { transform: scale(.99,1.04); opacity: 1 }
+      76% { transform: scaleY(.984) }
+    }
+    @keyframes mi_piano_flex1 {
+      0%,8%,54%,100% { transform: none }
+      21% { transform: scale(.97,1.14) }
+      33% { transform: scale(1.02,.94) }
+      43% { transform: scaleY(1.02) }
+    }
+    @keyframes mi_piano_flex2 {
+      0%,44%,100% { transform: none }
+      57% { transform: scale(.97,1.13) }
+      70% { transform: scale(1.02,.95) }
+      82% { transform: scaleY(1.02) }
+    }
+  </style>
+  <g class="mi_piano_case mi_piano_start">
+    <g class="mi_piano_replay">
+      <rect x="2" y="2" width="20" height="20" rx="3.25" fill="#FF4769"/>
+      <g fill="#fff">
+        <g class="mi_piano_low mi_piano_start">
+          <g class="mi_piano_replay">
+            <path d="M5.65 4.25H8.65V18.8Q8.65 19.75 7.7 19.75H5.65Q4.25 19.75 4.25 18.35V5.65Q4.25 4.25 5.65 4.25Z"/>
+          </g>
+        </g>
+        <path d="M9.85 4.25H14.15V18.8Q14.15 19.75 13.2 19.75H10.8Q9.85 19.75 9.85 18.8Z"/>
+        <g class="mi_piano_high mi_piano_start">
+          <g class="mi_piano_replay">
+            <path d="M15.35 4.25H18.35Q19.75 4.25 19.75 5.65V18.35Q19.75 19.75 18.35 19.75H16.3Q15.35 19.75 15.35 18.8Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#DA1D53">
+        <g class="mi_piano_sharp1 mi_piano_start">
+          <g class="mi_piano_replay">
+            <path d="M7.5 4.25H11V11.85C11 12.9 10.33 13.55 9.25 13.55S7.5 12.9 7.5 11.85Z"/>
+          </g>
+        </g>
+        <g class="mi_piano_sharp2 mi_piano_start">
+          <g class="mi_piano_replay">
+            <path d="M13 4.25H16.5V11.85C16.5 12.9 15.83 13.55 14.75 13.55S13 12.9 13 11.85Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
