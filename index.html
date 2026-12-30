@@ -978,6 +978,10 @@ function brandInfo({hex,slug,source,guidelines,license}){
   panel.append(a)
  }
  addLink('品牌来源',source)
+ // Simple Icons 16.42.0 lists Elastic's trademark page for BigCommerce.
+ if(slug==='bigcommerce'&&guidelines==='https://www.elastic.co/legal/trademarks'){
+  guidelines='https://partners.bigcommerce.com/English/bc_trademark_usage.aspx'
+ }
  if(guidelines)addLink('使用指南',guidelines)
  if(license){
   if(license.url)addLink(license.type,license.url)
