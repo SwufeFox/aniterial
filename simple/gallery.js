@@ -647,5 +647,6 @@ const simpleIcons = {
 "si_cloudsmith":{"title":"Cloudsmith","slug":"cloudsmith","hex":"2A6FE1","source":"https://cloudsmith.com/company/brand/","guidelines":"https://cloudsmith.com/company/brand/","group":5,"jelly":"Gem"},
 "si_cloudways":{"title":"Cloudways","slug":"cloudways","hex":"2C39BD","source":"https://www.cloudways.com/en/media-kit.php","group":5,"jelly":"Send"},
 "si_clubforce":{"title":"Clubforce","slug":"clubforce","hex":"191176","source":"https://clubforce.com/media-centre","guidelines":"https://clubforce.com/media-centre","group":5,"jelly":"Approval"},
-"si_clubhouse":{"title":"Clubhouse","slug":"clubhouse","hex":"FFE450","source":"https://www.clubhouse.com/press","group":3,"jelly":"Sun"}
+"si_clubhouse":{"title":"Clubhouse","slug":"clubhouse","hex":"FFE450","source":"https://www.clubhouse.com/press","group":3,"jelly":"Sun"},
+"si_clyp":{"title":"Clyp","slug":"clyp","hex":"3CBDB1","source":"https://clyp.it","group":5,"jelly":"Activity"}
 }
