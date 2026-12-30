@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_castbox" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Castbox">
+  <style>
+    .si_castbox_case, .si_castbox_case > g { transform-origin: 12px 12px }
+    .si_castbox_bar, .si_castbox_bar > g { transform-origin: 0 var(--si_castbox_axis,12px) }
+    .si_castbox_dot, .si_castbox_dot > g { transform-origin: 18.5px 12.9px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_castbox_case, svg.si_castbox:hover .si_castbox_case > g {
+        animation: si_castbox_bounce 740ms ease-in-out;
+      }
+      .si_castbox_bar, svg.si_castbox:hover .si_castbox_bar > g {
+        animation: si_castbox_voice 600ms cubic-bezier(.4,0,.25,1) var(--si_castbox_delay);
+      }
+      .si_castbox_dot, svg.si_castbox:hover .si_castbox_dot > g {
+        animation: si_castbox_echo 600ms ease-in-out 200ms;
+      }
+    }
+    @keyframes si_castbox_bounce {
+      0%, 100% { transform: none }
+      16% { transform: scale(1.045,.934) }
+      37% { transform: scale(.978,1.038) }
+      59% { transform: scale(1.022,.971) }
+      78% { transform: scale(.99,1.014) }
+    }
+    @keyframes si_castbox_voice {
+      0%, 100% { transform: none }
+      13% { transform: scaleY(.79) }
+      31% { transform: scaleY(var(--si_castbox_peak)) }
+      49% { transform: scaleY(.66) }
+      67% { transform: scaleY(1.22) }
+      84% { transform: scaleY(.91) }
+    }
+    @keyframes si_castbox_echo {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.31px) scaleY(.8) }
+      38% { transform: translateY(-1.42px) scaleY(1.44) }
+      59% { transform: translateY(.46px) scaleY(.84) }
+      79% { transform: translateY(-.32px) scaleY(1.14) }
+    }
+  </style>
+  <g class="si_castbox_case">
+    <g>
+      <path fill="#ff5e24" d="M11 1.72a2 2 0 0 1 2 0l7.3 4.22a2 2 0 0 1 1 1.73v8.66a2 2 0 0 1-1 1.73L13 22.28a2 2 0 0 1-2 0l-7.3-4.22a2 2 0 0 1-1-1.73V7.67a2 2 0 0 1 1-1.73Z"/>
+      <path fill="#ff8b15" d="M2.7 15.27a2 2 0 0 0 1 1.73l7.3 4.22a2 2 0 0 0 2 0L20.3 17a2 2 0 0 0 1-1.73v1.06a2 2 0 0 1-1 1.73L13 22.28a2 2 0 0 1-2 0l-7.3-4.22a2 2 0 0 1-1-1.73Z"/>
+      <g fill="#fff">
+        <path d="M5.8 11.47q.2.45.85.45t.85-.45v1.86q-.2-.45-.85-.45t-.85.45ZM8.5 10.61q.04.54.65.54t.65-.54v2.08q-.06-.54-.65-.54t-.65.54ZM11 11.04q.05.54.65.54t.65-.54v2.08q-.05-.54-.65-.54t-.65.54Z"/>
+        <g class="si_castbox_bar" style="--si_castbox_axis:12.4px;--si_castbox_delay:0ms;--si_castbox_peak:1.64">
+          <g><rect x="4.7" y="10.66" width="1.4" height="3.4" rx=".7"/></g>
+        </g>
+        <g class="si_castbox_bar" style="--si_castbox_delay:40ms;--si_castbox_peak:1.28">
+          <g><rect x="7.2" y="9.4" width="1.4" height="6.65" rx=".7"/></g>
+        </g>
+        <g class="si_castbox_bar" style="--si_castbox_delay:80ms;--si_castbox_peak:1.51">
+          <g><rect x="9.7" y="8.28" width="1.4" height="6.23" rx=".7"/></g>
+        </g>
+        <g class="si_castbox_bar" style="--si_castbox_delay:120ms;--si_castbox_peak:1.37">
+          <g><rect x="12.2" y="8.83" width="1.4" height="5.76" rx=".7"/></g>
+        </g>
+        <g class="si_castbox_bar" style="--si_castbox_delay:160ms;--si_castbox_peak:1.67">
+          <g><rect x="15" y="10.62" width="1.4" height="3.82" rx=".7"/></g>
+        </g>
+        <g class="si_castbox_dot">
+          <g><rect x="17.8" y="11.93" width="1.4" height="1.94" rx=".7"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
