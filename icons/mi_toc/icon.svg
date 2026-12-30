@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_toc" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_toc_fill {
+      0%, 100% { stroke-dashoffset: 0; transform: none }
+      21% { stroke-dashoffset: 11.8; transform: scale(1, 1.12) }
+      49% { stroke-dashoffset: 0; transform: scale(1.033, .84) }
+      62% { stroke-dashoffset: 0; transform: scale(.94, 1.09) }
+      76% { transform: scale(1.014, .97) }
+      89% { transform: none }
+    }
+    @keyframes mi_toc_pop {
+      0%, 24%, 100% { transform: none }
+      44% { transform: scale(.65, .58) }
+      59% { transform: translateX(.18px) scale(1.12, 1.15) }
+      73% { transform: translateX(-.11px) scale(.89, 1.08) }
+      86% { transform: scale(1.055, .96) }
+      97% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_toc .mi_toc_bar, svg.mi_toc:hover .mi_toc_bar > g {
+        transform-origin: 3.125px var(--mi_toc_y);
+        animation: mi_toc_fill 560ms ease-in-out var(--mi_toc_delay);
+      }
+      svg.mi_toc .mi_toc_mark, svg.mi_toc:hover .mi_toc_mark > g {
+        transform-origin: 20.875px var(--mi_toc_y);
+        animation: mi_toc_pop 560ms ease-in-out var(--mi_toc_delay);
+      }
+    }
+  </style>
+  <g fill="#0876EA" stroke="#339CFF" stroke-width="3.25" stroke-linecap="round">
+    <g style="--mi_toc_y:6px;--mi_toc_delay:0ms">
+      <g class="mi_toc_bar" stroke-dasharray="14 16"><g><path d="M3.125 6H15.375"/></g></g>
+      <g class="mi_toc_mark" stroke="none"><g><rect x="19.25" y="4.375" width="3.25" height="3.25" rx=".72"/></g></g>
+    </g>
+    <g style="--mi_toc_y:12px;--mi_toc_delay:120ms">
+      <g class="mi_toc_bar" stroke-dasharray="14 16"><g><path d="M3.125 12H15.375"/></g></g>
+      <g class="mi_toc_mark" stroke="none"><g><rect x="19.25" y="10.375" width="3.25" height="3.25" rx=".72"/></g></g>
+    </g>
+    <g style="--mi_toc_y:18px;--mi_toc_delay:240ms">
+      <g class="mi_toc_bar" stroke-dasharray="14 16"><g><path d="M3.125 18H15.375"/></g></g>
+      <g class="mi_toc_mark" stroke="none"><g><rect x="19.25" y="16.375" width="3.25" height="3.25" rx=".72"/></g></g>
+    </g>
+  </g>
+</svg>
