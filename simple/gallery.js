@@ -11,5 +11,6 @@ const simpleIcons = {
 "si_react":{"title":"React","slug":"react","hex":"61DAFB","source":"https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg","aliases":{"dup":[{"title":"React Native","source":"https://reactnative.dev"}]},"group":5,"jelly":"Reply"},
 "si_javascript":{"title":"JavaScript","slug":"javascript","hex":"F7DF1E","source":"https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg","license":{"type":"MIT"},"group":3,"jelly":"Coin"},
 "si_typescript":{"title":"TypeScript","slug":"typescript","hex":"3178C6","source":"https://www.typescriptlang.org/branding","guidelines":"https://www.typescriptlang.org/branding","group":5,"jelly":"Connect"},
-"si_vercel":{"title":"Vercel","slug":"vercel","hex":"000000","source":"https://vercel.com/geist/brands","guidelines":"https://vercel.com/geist/brands","group":8,"jelly":"Code"}
+"si_vercel":{"title":"Vercel","slug":"vercel","hex":"000000","source":"https://vercel.com/geist/brands","guidelines":"https://vercel.com/geist/brands","group":8,"jelly":"Code"},
+"si_notion":{"title":"Notion","slug":"notion","hex":"000000","source":"https://www.notion.so","group":8,"jelly":"Board"}
 }
