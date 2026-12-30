@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_track_changes" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_track_changes_lock {
+      0%   { transform: rotate(-56deg) scale(.98) }
+      12%  { transform: rotate(-65deg) scale(.94,1.03) }
+      54%  { transform: rotate(5deg) scale(1.04,.95) }
+      70%  { transform: rotate(-2deg) scale(.98,1.035) }
+      83%  { transform: rotate(.8deg) scale(1.012,.99) }
+      96%,100% { transform: none }
+    }
+    @keyframes mi_track_changes_trace {
+      0%   { stroke-dashoffset: 24 }
+      12%  { stroke-dashoffset: 28 }
+      54%  { stroke-dashoffset: 2 }
+      70%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_track_changes_echo {
+      0%   { stroke-dashoffset: 30 }
+      12%  { stroke-dashoffset: 33 }
+      54%  { stroke-dashoffset: 7 }
+      67%  { stroke-dashoffset: 0 }
+      79%  { stroke-dashoffset: 3.5 }
+      93%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_track_changes_pulse {
+      0%   { transform: scale(.85) }
+      18%  { transform: scale(1.1,.9) }
+      49%  { transform: scale(.85,1.05) }
+      61%  { transform: scale(1.2,1.08) }
+      77%  { transform: scale(.94,.96) }
+      89%  { transform: scale(1.03) }
+      100% { transform: none }
+    }
+    .mi_track_changes_body { --mi_track_changes_motion: mi_track_changes_lock }
+    .mi_track_changes_outer { --mi_track_changes_motion: mi_track_changes_trace }
+    .mi_track_changes_inner { --mi_track_changes_motion: mi_track_changes_echo }
+    .mi_track_changes_dot { --mi_track_changes_motion: mi_track_changes_pulse }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_track_changes .mi_track_changes_play,
+      svg.mi_track_changes:hover .mi_track_changes_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_track_changes_motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_track_changes_body mi_track_changes_play" fill="none" stroke-linecap="round">
+    <g class="mi_track_changes_replay">
+      <g class="mi_track_changes_outer mi_track_changes_play" stroke-dasharray="102 120">
+        <g class="mi_track_changes_replay">
+          <path d="M12 2.8A9.2 9.2 0 1 0 18.97 6" pathLength="100" stroke="#FF4769" stroke-width="2.2"/>
+        </g>
+      </g>
+      <g class="mi_track_changes_inner mi_track_changes_play" stroke-dasharray="102 120">
+        <g class="mi_track_changes_replay">
+          <path d="M12 6.8A5.2 5.2 0 1 0 16.38 9.2" pathLength="100" stroke="#977AFF" stroke-width="2.0"/>
+        </g>
+      </g>
+      <path d="M12 12V2.85" stroke="#FF4769" stroke-width="2.3"/>
+      <g class="mi_track_changes_dot mi_track_changes_play">
+        <g class="mi_track_changes_replay">
+          <circle cx="12" cy="12" r="2.1" fill="#FF4769"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
