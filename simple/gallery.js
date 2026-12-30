@@ -864,5 +864,6 @@ const simpleIcons = {
 "si_digg":{"title":"Digg","slug":"digg","hex":"000000","source":"https://digg.com","group":8,"jelly":"Views"},
 "si_digikeyelectronics":{"title":"Digi-Key Electronics","slug":"digikeyelectronics","hex":"CC0000","source":"https://www.digikey.com","group":1,"jelly":"Stop"},
 "si_digitalocean":{"title":"DigitalOcean","slug":"digitalocean","hex":"0080FF","source":"https://www.digitalocean.com/press/","guidelines":"https://www.digitalocean.com/press/","group":5,"jelly":"Context"},
-"si_dinersclub":{"title":"Diners Club","slug":"dinersclub","hex":"004C97","source":"https://www.dinersclub.com/about-us/press","group":5,"jelly":"Play"}
+"si_dinersclub":{"title":"Diners Club","slug":"dinersclub","hex":"004C97","source":"https://www.dinersclub.com/about-us/press","group":5,"jelly":"Play"},
+"si_dior":{"title":"Dior","slug":"dior","hex":"000000","source":"https://www.dior.com","group":8,"jelly":"Knowledge"}
 }
