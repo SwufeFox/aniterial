@@ -732,5 +732,6 @@ const simpleIcons = {
 "si_coolermaster":{"title":"Cooler Master","slug":"coolermaster","hex":"1E1E28","source":"https://www.coolermaster.com/branding","guidelines":"https://www.coolermaster.com/branding","group":5,"jelly":"Board"},
 "si_coolify":{"title":"Coolify","slug":"coolify","hex":"6B16ED","source":"https://github.com/coollabsio/coolify/blob/ac1d98f6035caff10f36fa10508326b4791dec07/public/coolify-logo-monochrome.svg","group":6,"jelly":"Sidebar"},
 "si_copaairlines":{"title":"Copa Airlines","slug":"copaairlines","hex":"0032A0","source":"https://www.copaair.com","group":5,"jelly":"Send"},
-"si_coppel":{"title":"Coppel","slug":"coppel","hex":"0266AE","source":"https://www.coppel.com","group":5,"jelly":"Key"}
+"si_coppel":{"title":"Coppel","slug":"coppel","hex":"0266AE","source":"https://www.coppel.com","group":5,"jelly":"Key"},
+"si_cora":{"title":"Cora","slug":"cora","hex":"E61845","source":"https://www.cora.fr","group":1,"jelly":"Like"}
 }
