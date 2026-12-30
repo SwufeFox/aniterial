@@ -30,5 +30,6 @@ const simpleIcons = {
 "si_swift":{"title":"Swift","slug":"swift","hex":"F05138","source":"https://developer.apple.com/swift/resources/","guidelines":"https://developer.apple.com/swift/resources/","group":1,"jelly":"Flame"},
 "si_rust":{"title":"Rust","slug":"rust","hex":"000000","source":"https://www.rust-lang.org","guidelines":"https://www.rust-lang.org/policies/media-guide","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Settings"},
 "si_go":{"title":"Go","slug":"go","hex":"00ADD8","source":"https://blog.golang.org/go-brand","guidelines":"https://blog.golang.org/go-brand","group":5,"jelly":"Reply"},
-"si_kotlin":{"title":"Kotlin","slug":"kotlin","hex":"7F52FF","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","aliases":{"loc":{"ko-KR":"코틀린"}},"group":6,"jelly":"Code"}
+"si_kotlin":{"title":"Kotlin","slug":"kotlin","hex":"7F52FF","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","aliases":{"loc":{"ko-KR":"코틀린"}},"group":6,"jelly":"Code"},
+"si_ruby":{"title":"Ruby","slug":"ruby","hex":"CC342D","source":"https://www.ruby-lang.org/en/about/logo/","license":{"type":"CC-BY-SA-2.5"},"group":1,"jelly":"Gem"}
 }

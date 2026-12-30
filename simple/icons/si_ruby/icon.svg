@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ruby" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_ruby_stone { transform-origin: 12px 12px }
+    .si_ruby_glint { transform-origin: 7.55px 7.55px }
+    @keyframes si_ruby_tilt {
+      0%,100% { transform: none }
+      15% { transform: translateY(.42px) rotate(3deg) scale(1.03,.93) }
+      39.5% { transform: translateY(-.12px) rotate(-12deg) scale(.935,.96) }
+      64% { transform: rotate(5deg) scale(1.01,.985) }
+      83% { transform: rotate(-2deg) scale(.99,1.01) }
+    }
+    @keyframes si_ruby_polish {
+      0%,16%,90%,100% { transform: translateX(0) }
+      62% { transform: translateX(27px); animation-timing-function: step-end }
+    }
+    @keyframes si_ruby_flash {
+      0%,11%,91%,100% { transform: none }
+      25% { transform: translate(-1.2px,1.55px) scale(.68) }
+      48% { transform: translate(2.5px,-1.1px) scale(1.17) }
+      70% { transform: translate(-.65px,.75px) scale(.9) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ruby_load.si_ruby_stone, svg.si_ruby:hover .si_ruby_replay.si_ruby_stone { animation: si_ruby_tilt .75s ease-in-out }
+      .si_ruby_load.si_ruby_ray, svg.si_ruby:hover .si_ruby_replay.si_ruby_ray { animation: si_ruby_polish .8s ease-in-out }
+      .si_ruby_load.si_ruby_glint, svg.si_ruby:hover .si_ruby_replay.si_ruby_glint { animation: si_ruby_flash .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_ruby_table">
+      <path d="M1.7 13.38C1.7 9.38 9.38 1.7 13.38 1.7C15 1.7 15.89 2.55 15.89 4.1C15.89 8.1 8.1 15.89 4.1 15.89C2.55 15.89 1.7 15 1.7 13.38Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_ruby_load si_ruby_stone">
+    <g class="si_ruby_replay si_ruby_stone">
+      <path fill="#f51737" d="M1.58 17.58C1.58 15.95 2.06 14.57 2.89 13.28L13.28 2.89C14.57 2.06 15.95 1.58 17.58 1.58C20.82 1.58 22.59 3.68 22.39 6.85L21.48 19.88Q21.38 21.38 19.88 21.48L6.85 22.39C3.68 22.59 1.58 20.82 1.58 17.58Z"/>
+      <path fill="#be0d40" d="M14.35 2.75 22.39 6.85 13.5 8.95ZM2.75 14.35 6.85 22.39 8.95 13.5ZM8.95 13.5 20.91 20.91 13.5 8.95Z"/>
+      <path fill="#ff404d" d="M8.95 13.5 16.68 16.68 13.5 8.95Z"/>
+      <g clip-path="url(#si_ruby_table)">
+        <path fill="#ff6373" d="M0 0H17V17H0Z"/>
+        <g class="si_ruby_load si_ruby_ray">
+          <g class="si_ruby_replay si_ruby_ray">
+            <path fill="#fff" opacity=".44" d="M-6 0H-2L-6 17H-10Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_ruby_load si_ruby_glint">
+        <g class="si_ruby_replay si_ruby_glint">
+          <path d="M6.1 9.1Q7.45 7.45 9.1 6.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
