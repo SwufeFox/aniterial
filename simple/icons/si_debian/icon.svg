@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_debian" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_debian_turn { transform-origin: 12px 12px }
+    .si_debian_tail { transform-origin: 13.7px 22px }
+    .si_debian_curl { transform-origin: 14px 15px }
+    @keyframes si_debian_paint {
+      0% { stroke-dashoffset: 103; opacity: 0 }
+      4% { opacity: 1 }
+      100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_debian_wind {
+      0% { transform: rotate(-17deg) scale(.84,.72) }
+      43% { transform: rotate(-5deg) scale(1.045,.94) }
+      74% { transform: rotate(4deg) scale(.973,1.043) }
+      90% { transform: rotate(-1deg) scale(1.012,.986) }
+      100% { transform: none }
+    }
+    @keyframes si_debian_pull {
+      0% { transform: rotate(-9deg) }
+      65% { transform: rotate(2deg) }
+      100% { transform: none }
+    }
+    @keyframes si_debian_lift {
+      0% { transform: translateY(1.6px) scaleY(.76) }
+      55% { transform: translateY(-.26px) scaleY(1.03) }
+      80% { transform: translateY(.08px) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_debian_brush.si_debian_load, svg.si_debian:hover .si_debian_brush.si_debian_replay {
+        animation: si_debian_paint 615ms cubic-bezier(.28,.12,.57,1)
+      }
+      .si_debian_turn.si_debian_load, svg.si_debian:hover .si_debian_turn.si_debian_replay {
+        animation: si_debian_wind 750ms ease-in-out
+      }
+      .si_debian_tail.si_debian_load, svg.si_debian:hover .si_debian_tail.si_debian_replay {
+        animation: si_debian_pull 360ms 45ms ease-out backwards
+      }
+      .si_debian_curl.si_debian_load, svg.si_debian:hover .si_debian_curl.si_debian_replay {
+        animation: si_debian_lift 380ms 420ms ease-in-out backwards
+      }
+      svg.si_debian:hover .si_debian_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_debian_silhouette">
+      <path d="M13.63 22.36
+        C7.93 22.58 3.2 17.24 3.2 11.24
+        C3.2 5.79 7.49 1.55 12.75 1.55
+        C17.43 1.55 20.8 4.78 20.8 9.1
+        C20.8 13.05 17.6 15.99 14.02 15.99
+        C11.1 15.99 9.08 13.96 9.08 11.35
+        C9.08 8.92 10.99 7.13 13.22 7.13
+        C14.6 7.13 15.76 7.79 16.08 8.78
+        C16.17 9.06 15.98 9.17 15.76 9.01
+        C15.19 8.59 14.52 8.38 13.78 8.38
+        C12.12 8.38 10.99 9.58 10.99 11.17
+        C10.99 12.94 12.35 14.17 14.13 14.17
+        C16.7 14.17 18.63 11.99 18.63 9.31
+        C18.63 6.29 16.04 4.16 12.92 4.16
+        C8.89 4.16 5.73 7.37 5.73 11.61
+        C5.73 16.41 9.11 20.53 13.67 21.9
+        C14.03 22.01 14 22.35 13.63 22.36Z"/>
+    </clipPath>
+    <mask id="si_debian_ink" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_debian_brush si_debian_load">
+        <g class="si_debian_brush si_debian_replay">
+          <path fill="none" stroke="white" stroke-width="3.55" stroke-linecap="round" pathLength="100" stroke-dasharray="103 170"
+            d="M15.86 22.58
+              C9.36 21.84 4.46 16.82 4.46 11.42
+              C4.46 6.56 8.16 2.85 12.83 2.85
+              C16.77 2.85 19.72 5.54 19.72 9.21
+              C19.72 12.52 17.14 15.08 14.08 15.08
+              C11.69 15.08 10.04 13.47 10.04 11.26
+              C10.04 9.21 11.54 7.75 13.5 7.75
+              C14.64 7.75 15.65 8.26 16.1 9.1"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_debian_turn si_debian_load">
+    <g class="si_debian_turn si_debian_replay">
+      <g clip-path="url(#si_debian_silhouette)" mask="url(#si_debian_ink)">
+        <path fill="#fa3370" d="M0 0H24V24H0Z"/>
+        <g class="si_debian_tail si_debian_load">
+          <g class="si_debian_tail si_debian_replay">
+            <path fill="#cd1755" d="M3.34 8.15C2.82 14.05 8.37 20.32 14.58 22.3V25H0V8.15Z"/>
+          </g>
+        </g>
+        <g class="si_debian_curl si_debian_load">
+          <g class="si_debian_curl si_debian_replay">
+            <path fill="#cd1755" d="M8.87 9.36C9.25 12.91 11.39 14.91 14.08 14.91C17.67 14.91 20.34 12.39 21.19 8.05L23 17H8Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
