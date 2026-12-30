@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_telegram">
+  <style>
+    .si_telegram_sky,.si_telegram_jet { transform-origin:12px 12px }
+    .si_telegram_crease { transform-origin:14.6px 9.6px }
+    @keyframes si_telegram_bounce {
+      0%,94%,100% { transform:none }
+      21% { transform:translate(-.12px,.23px) scale(1.027,.935) }
+      46% { transform:translate(.14px,-.13px) scale(.974,1.028) }
+      67% { transform:scale(1.016,.982) }
+      81% { transform:scale(.995,1.006) }
+    }
+    @keyframes si_telegram_bank {
+      0%,94%,100% { transform:none }
+      21% { transform:translate(-1.13px,.77px) rotate(11deg) scale(.92,1.04) }
+      43% { transform:translate(1.48px,-1.21px) rotate(-13deg) scale(.97,.86) }
+      63% { transform:translate(-.36px,.24px) rotate(5deg) scale(1.02,1.03) }
+      79% { transform:translate(.13px,-.11px) rotate(-2deg) scale(.99) }
+    }
+    @keyframes si_telegram_flex {
+      0%,11%,97%,100% { transform:none }
+      29% { transform:rotate(6deg) scale(.96) }
+      51% { transform:rotate(-7deg) scale(1.025) }
+      70% { transform:rotate(3deg) }
+      86% { transform:rotate(-1deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_telegram_sky,.si_telegram_jet,.si_telegram_crease {
+        animation-duration:.8s;
+        animation-timing-function:cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_telegram > .si_telegram_sky,svg.si_telegram:hover .si_telegram_sky > .si_telegram_sky { animation-name:si_telegram_bounce }
+      svg.si_telegram > .si_telegram_jet,svg.si_telegram:hover .si_telegram_jet > .si_telegram_jet { animation-name:si_telegram_bank }
+      .si_telegram_jet > .si_telegram_crease,svg.si_telegram:hover .si_telegram_crease > .si_telegram_crease { animation-name:si_telegram_flex }
+    }
+  </style>
+  <g class="si_telegram_sky">
+    <g class="si_telegram_sky">
+      <circle cx="12" cy="12" r="10.5" fill="#26A5E4"/>
+    </g>
+  </g>
+  <g class="si_telegram_jet">
+    <g class="si_telegram_jet">
+      <path fill="#086CC1" d="M7.6 12.58 15.44 8.8 11.39 15.63 8.3 14.71Q7.8 14.56 7.6 12.58Z"/>
+      <g class="si_telegram_crease">
+        <g class="si_telegram_crease">
+          <path fill="#41DDF8" d="M7.04 12.62 14.92 9.22 8.71 14.53C8.19 14.99 7.65 14.78 7.45 14.11Z"/>
+        </g>
+      </g>
+      <path fill="#FFF" d="M5.85 11.47C8.79 10.2 13.79 8.06 16.38 7.12 17.56 6.69 18.03 7.21 17.82 8.41L16.12 16.42C15.86 17.69 14.98 18.04 13.91 17.34L10.65 15.21C9.95 14.75 9.93 14.15 10.52 13.57L14.57 9.75C14.84 9.48 14.61 9.27 14.31 9.46L8.53 13.17Q7.74 13.68 6.93 13.42L5.69 13.03C4.68 12.71 4.74 11.95 5.85 11.47Z"/>
+    </g>
+  </g>
+</svg>

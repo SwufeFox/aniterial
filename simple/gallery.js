@@ -39,5 +39,6 @@ const simpleIcons = {
 "si_googleplay":{"title":"Google Play","slug":"googleplay","hex":"414141","source":"https://partnermarketinghub.withgoogle.com/brands/google-play/visual-identity/primary-logos/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-play/visual-identity/primary-logos/","group":8,"jelly":"Play"},
 "si_apple":{"title":"Apple","slug":"apple","hex":"000000","source":"https://www.apple.com","group":8,"jelly":"Sprout"},
 "si_safari":{"title":"Safari","slug":"safari","hex":"006CFF","source":"https://apps.apple.com/us/app/safari/id1146562112","group":5,"jelly":"Connect"},
-"si_ubuntu":{"title":"Ubuntu","slug":"ubuntu","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand","group":2,"jelly":"Flame"}
+"si_ubuntu":{"title":"Ubuntu","slug":"ubuntu","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand","group":2,"jelly":"Flame"},
+"si_telegram":{"title":"Telegram","slug":"telegram","hex":"26A5E4","source":"https://telegram.org/tour/screenshots","group":5,"jelly":"Send"}
 }
