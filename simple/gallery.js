@@ -704,5 +704,6 @@ const simpleIcons = {
 "si_commitlint":{"title":"commitlint","slug":"commitlint","hex":"000000","source":"https://github.com/conventional-changelog/commitlint/blob/0b177635472214faac5a5800ced970bf4d2e6012/docs/assets/icon.svg","group":8,"jelly":"Prompt"},
 "si_commodore":{"title":"Commodore","slug":"commodore","hex":"1E2A4E","source":"https://commodore.inc","group":5,"jelly":"Copy"},
 "si_commonlisp":{"title":"Common Lisp","slug":"commonlisp","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Lisp_logo.svg","group":8,"jelly":"Repost"},
-"si_commonworkflowlanguage":{"title":"Common Workflow Language","slug":"commonworkflowlanguage","hex":"B5314C","source":"https://github.com/common-workflow-language/logo/blob/54b1624bc88df6730fa7b6c928a05fc9c939e47e/CWL-Logo-nofonts.svg","group":1,"jelly":"Music"}
+"si_commonworkflowlanguage":{"title":"Common Workflow Language","slug":"commonworkflowlanguage","hex":"B5314C","source":"https://github.com/common-workflow-language/logo/blob/54b1624bc88df6730fa7b6c928a05fc9c939e47e/CWL-Logo-nofonts.svg","group":1,"jelly":"Music"},
+"si_compilerexplorer":{"title":"Compiler Explorer","slug":"compilerexplorer","hex":"67C52A","source":"https://github.com/compiler-explorer/infra/blob/8d362efe7ddc24e6a625f7db671d0a6e7600e3c9/logo/icon/CompilerExplorer%20Logo%20Icon%20SVG.svg","group":4,"jelly":"Settings"}
 }
