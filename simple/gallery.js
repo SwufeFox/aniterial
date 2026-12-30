@@ -73,5 +73,6 @@ const simpleIcons = {
 "si_oppo":{"title":"OPPO","slug":"oppo","hex":"2D683D","source":"https://www.figma.com/community/file/832815970641696814/OPPO-Media-Kit","guidelines":"https://www.oppo.com/en/terms/","group":4,"jelly":"Sprout"},
 "si_vivo":{"title":"vivo","slug":"vivo","hex":"415FFF","source":"https://www.vivo.com","group":5,"jelly":"Connect"},
 "si_oneplus":{"title":"OnePlus","slug":"oneplus","hex":"F5010C","source":"https://www.oneplus.com/ca_en/brand/asset","group":1,"jelly":"Stop"},
-"si_dji":{"title":"DJI","slug":"dji","hex":"000000","source":"https://www.dji.com","group":8,"jelly":"Board"}
+"si_dji":{"title":"DJI","slug":"dji","hex":"000000","source":"https://www.dji.com","group":8,"jelly":"Board"},
+"si_gitee":{"title":"Gitee","slug":"gitee","hex":"C71D23","source":"https://gitee.com/about_us","group":1,"jelly":"Voice"}
 }
