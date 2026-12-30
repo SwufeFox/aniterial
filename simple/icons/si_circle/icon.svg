@@ -1,0 +1,63 @@
+<svg class="si_circle" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_circle g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_circle .si_circle_rings, .si_circle:hover .si_circle_rings > g {
+        animation:si_circle_spring 740ms ease-in-out
+      }
+      .si_circle .si_circle_ne, .si_circle:hover .si_circle_ne > g {
+        animation:si_circle_lock 670ms cubic-bezier(.33,0,.22,1)
+      }
+      .si_circle .si_circle_sw, .si_circle:hover .si_circle_sw > g {
+        animation:si_circle_catch 740ms cubic-bezier(.33,0,.22,1)
+      }
+      .si_circle .si_circle_glint, .si_circle:hover .si_circle_glint > g {
+        animation:si_circle_glide 800ms ease-in-out
+      }
+    }
+    @keyframes si_circle_spring {
+      0%,100% { transform:scale(1) }
+      17% { transform:scale(1.025,.937) }
+      45% { transform:scale(.975,1.037) }
+      66% { transform:scale(1.032,.966) }
+      84% { transform:scale(.99,1.012) }
+    }
+    @keyframes si_circle_lock {
+      0% { transform:rotate(59deg) }
+      15% { transform:rotate(69deg) }
+      57% { transform:rotate(-9deg) }
+      78% { transform:rotate(3deg) }
+      100% { transform:rotate(0) }
+    }
+    @keyframes si_circle_catch {
+      0%,9% { transform:rotate(-55deg) }
+      24% { transform:rotate(-66deg) }
+      63% { transform:rotate(8deg) }
+      82% { transform:rotate(-2.5deg) }
+      100% { transform:rotate(0) }
+    }
+    @keyframes si_circle_glide {
+      0%,24% { transform:rotate(-58deg) }
+      66% { transform:rotate(16deg) }
+      85% { transform:rotate(-4deg) }
+      100% { transform:rotate(0) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_circle_rings" stroke="#8058f2" stroke-width="1.26" stroke-linecap="round">
+    <g>
+      <circle cx="12" cy="12" r="9.88"/>
+      <circle cx="12" cy="12" r="7.2" stroke="#a288fa"/>
+      <circle cx="12" cy="12" r="4.52"/>
+      <g class="si_circle_ne">
+        <g><path d="M15.3 8.7 18.87 5.13"/></g>
+      </g>
+      <g class="si_circle_sw">
+        <g><path d="M8.7 15.3 5.13 18.87"/></g>
+      </g>
+      <g class="si_circle_glint" stroke="#d9ceff" stroke-width=".61">
+        <g><path d="M8.28 9.43A4.52 4.52 0 0 1 10.42 7.76"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

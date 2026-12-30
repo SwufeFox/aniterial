@@ -612,5 +612,6 @@ const simpleIcons = {
 "si_cilium":{"title":"Cilium","slug":"cilium","hex":"F8C517","source":"https://github.com/cilium/cilium/blob/774a91f0e7497d9c9085234005ec81f1065c3783/Documentation/images/logo-solo.svg","group":3,"jelly":"Board"},
 "si_cinema4d":{"title":"Cinema 4D","slug":"cinema4d","hex":"011A6A","source":"https://www.maxon.net/en/about-maxon/branding","group":5,"jelly":"Connect"},
 "si_cinnamon":{"title":"Cinnamon","slug":"cinnamon","hex":"DC682E","source":"https://projects.linuxmint.com/cinnamon","group":2,"jelly":"Send"},
-"si_cinny":{"title":"Cinny","slug":"cinny","hex":"000000","source":"https://cinny.in/assets/cinny.svg","group":8,"jelly":"Reply"}
+"si_cinny":{"title":"Cinny","slug":"cinny","hex":"000000","source":"https://cinny.in/assets/cinny.svg","group":8,"jelly":"Reply"},
+"si_circle":{"title":"Circle","slug":"circle","hex":"8669AE","source":"https://www.circle.com","group":6,"jelly":"Search"}
 }
