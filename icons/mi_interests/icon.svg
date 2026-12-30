@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_interests" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_interests_triangle { --mi_interests_move: mi_interests_tilt; transform-origin: 6.45px 6.4px }
+    .mi_interests_heart { --mi_interests_move: mi_interests_beat; transform-origin: 17.55px 6.4px }
+    .mi_interests_circle { --mi_interests_move: mi_interests_bounce; transform-origin: 6.45px 17.55px }
+    .mi_interests_square { --mi_interests_move: mi_interests_twist; transform-origin: 17.55px 17.55px }
+    svg.mi_interests > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_interests > g, svg.mi_interests:hover > g > g {
+        animation: var(--mi_interests_move) .8s cubic-bezier(.36,0,.26,1)
+      }
+      svg.mi_interests:hover > g { transform: none !important }
+    }
+    @keyframes mi_interests_beat {
+      0%, 94%, 100% { transform: none }
+      10% { transform: translateY(.36px) scale(.91,.8) }
+      25% { transform: translateY(-.35px) scale(1.14,1.19) }
+      40% { transform: translateY(.25px) scale(.9,.87) }
+      55% { transform: translateY(-.23px) scale(1.1,1.13) }
+      70% { transform: scale(.97,.93) }
+      82% { transform: scale(1.02) }
+    }
+    @keyframes mi_interests_tilt {
+      0%, 12%, 78%, 100% { transform: none }
+      29% { transform: translate(-.48px,.13px) rotate(-13deg) scale(.89,.83) }
+      45% { transform: translate(-.1px,-.44px) rotate(5deg) scale(.97,1.11) }
+      61% { transform: rotate(-3deg) scale(1.03,.94) }
+    }
+    @keyframes mi_interests_twist {
+      0%, 18%, 88%, 100% { transform: none }
+      34% { transform: translate(.38px,.62px) rotate(15deg) scale(.88,.81) }
+      51% { transform: translate(.08px,.24px) rotate(-6deg) scale(.99,1.04) }
+      67% { transform: rotate(3deg) scale(1.02,.96) }
+    }
+    @keyframes mi_interests_bounce {
+      0%, 28%, 96%, 100% { transform: none }
+      46% { transform: translate(-.48px,.95px) scale(1.1,.8) }
+      62% { transform: translate(-.12px,-.21px) scale(.9,1.07) }
+      77% { transform: translateY(.35px) scale(1.04,.93) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_interests_triangle">
+    <g>
+      <path d="M5.34 2.66C5.82 1.78 7.08 1.78 7.56 2.66L11.04 8.91C11.5 9.75 10.91 10.8 9.92 10.8H2.98C1.99 10.8 1.4 9.75 1.86 8.91Z"/>
+    </g>
+  </g>
+  <g class="mi_interests_heart" fill="#E51E54">
+    <g>
+      <path d="M17.55 3.28C16.93 2.43 16.2 2 15.23 2C13.71 2 12.55 3.2 12.55 4.73C12.55 6.81 14.63 8.85 16.78 10.52C17.24 10.88 17.86 10.88 18.32 10.52C20.47 8.85 22.55 6.81 22.55 4.73C22.55 3.2 21.39 2 19.87 2C18.9 2 18.17 2.43 17.55 3.28Z"/>
+    </g>
+  </g>
+  <g class="mi_interests_circle">
+    <g><circle cx="6.45" cy="17.55" r="4.55"/></g>
+  </g>
+  <g class="mi_interests_square">
+    <g><rect x="13.05" y="13.05" width="9" height="9" rx="2.4"/></g>
+  </g>
+</svg>
