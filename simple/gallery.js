@@ -686,5 +686,6 @@ const simpleIcons = {
 "si_codersrank":{"title":"CodersRank","slug":"codersrank","hex":"67A4AC","source":"https://codersrank.io","group":5,"jelly":"Code"},
 "si_coderwall":{"title":"Coderwall","slug":"coderwall","hex":"3E8DCC","source":"https://github.com/twolfson/coderwall-svg/tree/e87fb90eab5e401210a174f9418b5af0a246758e","group":5,"jelly":"RunLog"},
 "si_codesandbox":{"title":"CodeSandbox","slug":"codesandbox","hex":"151515","source":"https://codesandbox.io/CodeSandbox-Press-Kit.zip","group":8,"jelly":"Model"},
-"si_codeship":{"title":"Codeship","slug":"codeship","hex":"004466","source":"https://app.codeship.com","group":5,"jelly":"Send"}
+"si_codeship":{"title":"Codeship","slug":"codeship","hex":"004466","source":"https://app.codeship.com","group":5,"jelly":"Send"},
+"si_codesignal":{"title":"CodeSignal","slug":"codesignal","hex":"1062FB","source":"https://codesignal.com","group":5,"jelly":"Send"}
 }

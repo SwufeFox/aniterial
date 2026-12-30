@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_codesignal" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_codesignal_span { transform-origin: 12px 12px; --si_codesignal_move: si_codesignal_open }
+    .si_codesignal_wing { transform-origin: 12px 12px; --si_codesignal_move: si_codesignal_fold }
+    .si_codesignal_point { transform-origin: 12px 13.23px; --si_codesignal_move: si_codesignal_spring }
+    .si_codesignal_auto, svg.si_codesignal:hover .si_codesignal_replay {
+      animation: var(--si_codesignal_move) 800ms cubic-bezier(.38,0,.25,1)
+    }
+    svg.si_codesignal:hover .si_codesignal_auto { transform: none !important }
+    @keyframes si_codesignal_open {
+      0%, 94%, 100% { transform: none }
+      20% { transform: translateY(.64px) scale(.84,.93) }
+      42% { transform: translateY(-.35px) scale(1.075,1.025) }
+      63% { transform: translateY(.16px) scale(.97,.99) }
+      79% { transform: translateY(-.05px) scale(1.012,1.004) }
+    }
+    @keyframes si_codesignal_fold {
+      0%, 93%, 100% { transform: skewY(0) }
+      18% { transform: skewY(-14deg) }
+      43% { transform: skewY(6.4deg) }
+      62% { transform: skewY(-3deg) }
+      78% { transform: skewY(1.2deg) }
+    }
+    @keyframes si_codesignal_spring {
+      0%, 8%, 100% { transform: scaleY(1) }
+      29% { transform: scaleY(.77) }
+      53% { transform: scaleY(1.14) }
+      72% { transform: scaleY(.94) }
+      87% { transform: scaleY(1.022) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_codesignal_auto, .si_codesignal_replay { animation: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_codesignal_chevron" fill="#1062FB" d="M8.64 12.39H10.32L10.83 13.23 11.76 15.9Q11.85 16.16 12 16.16H12.14V21.49H12Q11.53 21.49 11.34 20.94L8.81 13.23Z"/>
+    <path id="si_codesignal_feathers" fill="#299BFA" d="M12.14 6.28H12Q11.83 6.28 11.74 6.05L10.98 4.24Q10.83 3.87 10.44 3.82L2.37 2.66C1.81 2.58 1.36 3.13 1.57 3.68L4.47 11.47Q4.64 11.89 5.07 11.95L8.24 12.41Q8.53 12.45 8.63 12.74L8.81 13.23H10.83L10.03 11.04Q9.91 10.7 9.51 10.64L6.31 10.18C5.32 10.04 5.49 8.45 6.56 8.6L8.92 8.94Q9.22 8.99 9.11 8.69L8.66 7.5Q8.56 7.27 8.31 7.23L5.11 6.77C4.08 6.62 4.28 5.03 5.37 5.19L9.4 5.77Q9.67 5.81 9.79 6.09L11.71 11.03Q11.81 11.3 12 11.3H12.14Z"/>
+  </defs>
+  <g class="si_codesignal_span si_codesignal_auto">
+    <g class="si_codesignal_span si_codesignal_replay">
+      <g class="si_codesignal_wing si_codesignal_auto">
+        <g class="si_codesignal_wing si_codesignal_replay">
+          <g class="si_codesignal_point si_codesignal_auto">
+            <g class="si_codesignal_point si_codesignal_replay"><use xlink:href="#si_codesignal_chevron"/></g>
+          </g>
+          <use xlink:href="#si_codesignal_feathers"/>
+        </g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="si_codesignal_wing si_codesignal_auto">
+          <g class="si_codesignal_wing si_codesignal_replay">
+            <g class="si_codesignal_point si_codesignal_auto">
+              <g class="si_codesignal_point si_codesignal_replay"><use xlink:href="#si_codesignal_chevron"/></g>
+            </g>
+            <use xlink:href="#si_codesignal_feathers"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
