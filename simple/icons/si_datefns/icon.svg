@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_datefns" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#BC358F" stroke-linecap="round">
+  <style>
+    @keyframes si_datefns_minutes {
+      0%,6% { transform:rotate(-111deg) scaleY(.54) }
+      18% { transform:rotate(-70deg) scaleY(.59) }
+      23%,28% { transform:rotate(-75deg) scaleY(.58) }
+      39% { transform:rotate(-34deg) scaleY(.73) }
+      44%,49% { transform:rotate(-39deg) scaleY(.7) }
+      62% { transform:rotate(6deg) scaleY(1.065) }
+      73% { transform:rotate(-3deg) scaleY(.98) }
+      84% { transform:rotate(1deg) scaleY(1.01) }
+      94%,100% { transform:rotate(0deg) scaleY(1) }
+    }
+    @keyframes si_datefns_hours {
+      0%,11% { transform:rotate(-37deg) }
+      24%,31% { transform:rotate(-24deg) }
+      45%,52% { transform:rotate(-12deg) }
+      67% { transform:rotate(7deg) }
+      80% { transform:rotate(-2deg) }
+      91% { transform:rotate(.8deg) }
+      100% { transform:rotate(0deg) }
+    }
+    @keyframes si_datefns_spring {
+      0% { transform:scale(1.05,.9) }
+      20% { transform:translateX(-.48px) scale(1.06,1.065) }
+      33% { transform:translateX(.15px) scale(.95,.96) }
+      46% { transform:translateX(-.24px) scale(1.03,1.035) }
+      56% { transform:translateX(.16px) scale(.96,.95) }
+      69% { transform:translateX(-.57px) scale(1.06,1.085) }
+      84% { transform:translateX(.09px) scale(.98,.98) }
+      100% { transform:translateX(0) scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_datefns_brace {
+        --si_datefns_pivot:5px 12px;
+        --si_datefns_motion:si_datefns_spring .75s ease-in-out var(--si_datefns_delay,0s) backwards;
+      }
+      .si_datefns_long { --si_datefns_motion:si_datefns_minutes .8s cubic-bezier(.32,0,.19,1) }
+      .si_datefns_short { --si_datefns_motion:si_datefns_hours .8s cubic-bezier(.37,0,.18,1) }
+      .si_datefns_load, svg.si_datefns:hover .si_datefns_replay {
+        transform-origin:var(--si_datefns_pivot,11px 13px);
+        animation:var(--si_datefns_motion);
+      }
+      svg.si_datefns:hover .si_datefns_load { transform:none!important }
+    }
+  </style>
+  <g stroke-width="2.7">
+    <g class="si_datefns_load si_datefns_brace">
+      <g class="si_datefns_replay">
+        <path d="M6.25 4.15C4 6.03 2.85 8.92 2.85 12S4 17.97 6.25 19.85"/>
+      </g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)" style="--si_datefns_delay:.04s">
+      <g class="si_datefns_load si_datefns_brace">
+        <g class="si_datefns_replay">
+          <path d="M6.25 4.15C4 6.03 2.85 8.92 2.85 12S4 17.97 6.25 19.85"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_datefns_load si_datefns_long">
+    <g class="si_datefns_replay">
+      <path stroke="#FF612B" stroke-width="2.18" d="M11 13V5.6"/>
+    </g>
+  </g>
+  <g class="si_datefns_load si_datefns_short">
+    <g class="si_datefns_replay">
+      <path stroke-width="2.1" d="M11 13L15.85 8.15"/>
+      <circle cx="11" cy="13" r="1.24" fill="#BC358F" stroke="none"/>
+    </g>
+  </g>
+</svg>
