@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pnpm" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_pnpm_stack {
+      0%   { transform: translateY(-1.2px) rotate(-15deg) scale(.48) }
+      18%  { transform: translateY(-.7px) rotate(-4deg) scale(.69,.87) }
+      36%  { transform: translateY(.36px) rotate(0deg) scale(1.065,.8) }
+      54%  { transform: translateY(-.13px) scale(.945,1.05) }
+      72%  { transform: translateY(.06px) scale(1.025,.965) }
+      88%  { transform: scale(.99,1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_pnpm_seal {
+      0%,24% { transform: rotate(-45deg) scale(.3) }
+      50%    { transform: rotate(8deg) scale(1.16) }
+      68%    { transform: rotate(-4deg) scale(.9) }
+      84%    { transform: rotate(1deg) scale(1.04) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pnpm_cell { --si_pnpm_move: si_pnpm_stack }
+      .si_pnpm_seal { --si_pnpm_move: si_pnpm_seal }
+      .si_pnpm_cell, .si_pnpm_seal,
+      svg.si_pnpm:hover .si_pnpm_cell > g, svg.si_pnpm:hover .si_pnpm_seal > g {
+        transform-origin: var(--si_pnpm_pivot);
+        animation: var(--si_pnpm_move) 450ms ease-in-out var(--si_pnpm_delay) backwards;
+      }
+    }
+  </style>
+  <g fill="#606d80">
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:4.5px 19.5px;--si_pnpm_delay:0ms">
+      <g><rect x="1.65" y="16.65" width="5.7" height="5.7" rx="1.3"/></g>
+    </g>
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:12px 19.5px;--si_pnpm_delay:50ms">
+      <g><rect x="9.15" y="16.65" width="5.7" height="5.7" rx="1.3"/></g>
+    </g>
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:19.5px 19.5px;--si_pnpm_delay:100ms">
+      <g><rect x="16.65" y="16.65" width="5.7" height="5.7" rx="1.3"/></g>
+    </g>
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:12px 12px;--si_pnpm_delay:150ms">
+      <g><rect x="9.15" y="9.15" width="5.7" height="5.7" rx="1.3"/></g>
+    </g>
+  </g>
+  <g fill="#ff971e">
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:19.5px 12px;--si_pnpm_delay:200ms">
+      <g>
+        <rect x="16.65" y="9.15" width="5.7" height="5.7" rx="1.3"/>
+        <g class="si_pnpm_seal" fill="#fff1a6"><g><rect x="18.25" y="10.75" width="2.5" height="2.5" rx=".64"/></g></g>
+      </g>
+    </g>
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:19.5px 4.5px;--si_pnpm_delay:250ms">
+      <g>
+        <rect x="16.65" y="1.65" width="5.7" height="5.7" rx="1.3"/>
+        <g class="si_pnpm_seal" fill="#fff1a6"><g><rect x="18.25" y="3.25" width="2.5" height="2.5" rx=".64"/></g></g>
+      </g>
+    </g>
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:12px 4.5px;--si_pnpm_delay:300ms">
+      <g>
+        <rect x="9.15" y="1.65" width="5.7" height="5.7" rx="1.3"/>
+        <g class="si_pnpm_seal" fill="#fff1a6"><g><rect x="10.75" y="3.25" width="2.5" height="2.5" rx=".64"/></g></g>
+      </g>
+    </g>
+    <g class="si_pnpm_cell" style="--si_pnpm_pivot:4.5px 4.5px;--si_pnpm_delay:350ms">
+      <g>
+        <rect x="1.65" y="1.65" width="5.7" height="5.7" rx="1.3"/>
+        <g class="si_pnpm_seal" fill="#fff1a6"><g><rect x="3.25" y="3.25" width="2.5" height="2.5" rx=".64"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>
