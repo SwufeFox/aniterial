@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cilium" width="128" height="128" viewBox="0 0 24 24" color="#FFB908">
+  <style>
+    @keyframes si_cilium_pulse {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(.79,.67); color: #FA9109; }
+      31% { transform: scale(1.19,1.16); color: #FFD83D; }
+      50% { transform: scale(.91,.94); color: #FFAE07; }
+      67% { transform: scale(1.04,1.025); }
+      83% { transform: scale(.988,.99); }
+    }
+    @keyframes si_cilium_wave {
+      0%, 100% { transform: translate(0,0) scale(1); }
+      18% { transform: translate(0,0) scale(.85,.78); color: #FC9808; }
+      39% { transform: translate(var(--si_cilium_jump)) scale(1.085,1.04); color: #FFD538; }
+      60% { transform: translate(0,0) scale(.945,.925); color: #FFB305; }
+      78% { transform: translate(var(--si_cilium_echo)) scale(1.018,1.024); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cilium .si_cilium_start, svg.si_cilium:hover .si_cilium_replay {
+        transform-origin: 0 0;
+        animation: var(--si_cilium_motion) ease-in-out;
+      }
+      svg.si_cilium:hover .si_cilium_start { transform: none !important; color: inherit !important; }
+    }
+  </style>
+  <defs>
+    <g id="si_cilium_cell">
+      <path fill="#F08705" d="M-3.325 0Q-3.325 .25-3.18 .5L-2.07 2.43Q-1.78 2.93-1.2 2.93H1.2Q1.78 2.93 2.07 2.43L3.18 .5Q3.325 .25 3.325 0L2.95 .09 1.62 1.68H-1.62L-2.95 .09Z"/>
+      <path fill="currentColor" fill-rule="evenodd" d="
+        M-3.325 0 Q-3.325-.25-3.18-.5 L-2.07-2.43 Q-1.78-2.93-1.2-2.93
+        H1.2 Q1.78-2.93 2.07-2.43 L3.18-.5 Q3.325-.25 3.325 0
+        C3.325 .19 3.23 .34 3.1 .47 L1.99 1.68 Q1.7 2 1.2 2
+        H-1.2 Q-1.7 2-1.99 1.68 L-3.1 .47 C-3.23 .34-3.325 .19-3.325 0Z
+        M-.73-1.53 H.73 Q.9-1.53 .99-1.38 L1.7-.15 Q1.79 0 1.7 .15
+        L.99 1.38 Q.9 1.53 .73 1.53 H-.73 Q-.9 1.53-.99 1.38
+        L-1.7 .15 Q-1.79 0-1.7-.15 L-.99-1.38 Q-.9-1.53-.73-1.53Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 12)" style="--si_cilium_motion:si_cilium_pulse 800ms">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+  <g transform="translate(12 4.5)" style="--si_cilium_motion:si_cilium_wave 635ms 60ms;--si_cilium_jump:0,-.7px;--si_cilium_echo:0,-.17px">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+  <g transform="translate(5.35 8.25)" style="--si_cilium_motion:si_cilium_wave 635ms 95ms;--si_cilium_jump:-.84px,-.48px;--si_cilium_echo:-.18px,-.1px">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+  <g transform="translate(18.65 8.25)" style="--si_cilium_motion:si_cilium_wave 635ms 95ms;--si_cilium_jump:.84px,-.48px;--si_cilium_echo:.18px,-.1px">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+  <g transform="translate(5.35 15.75)" style="--si_cilium_motion:si_cilium_wave 635ms 130ms;--si_cilium_jump:-.84px,.48px;--si_cilium_echo:-.18px,.1px">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+  <g transform="translate(18.65 15.75)" style="--si_cilium_motion:si_cilium_wave 635ms 130ms;--si_cilium_jump:.84px,.48px;--si_cilium_echo:.18px,.1px">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+  <g transform="translate(12 19.5)" style="--si_cilium_motion:si_cilium_wave 635ms 165ms;--si_cilium_jump:0,.7px;--si_cilium_echo:0,.17px">
+    <g class="si_cilium_start"><g class="si_cilium_replay"><use href="#si_cilium_cell"/></g></g>
+  </g>
+</svg>
