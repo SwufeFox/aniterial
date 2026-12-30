@@ -564,5 +564,6 @@ const simpleIcons = {
 "si_carrefour":{"title":"Carrefour","slug":"carrefour","hex":"004E9F","source":"https://en.wikipedia.org/wiki/File:Carrefour_logo_no_tag.svg","group":5,"jelly":"Share"},
 "si_carto":{"title":"Carto","slug":"carto","hex":"EB1510","source":"https://carto.com/brand/","group":1,"jelly":"Location"},
 "si_cashapp":{"title":"Cash App","slug":"cashapp","hex":"00C244","source":"https://cash.app/press","group":4,"jelly":"Billing"},
-"si_castbox":{"title":"Castbox","slug":"castbox","hex":"F55B23","source":"https://castbox.fm/newsroom/","group":2,"jelly":"Volume"}
+"si_castbox":{"title":"Castbox","slug":"castbox","hex":"F55B23","source":"https://castbox.fm/newsroom/","group":2,"jelly":"Volume"},
+"si_castorama":{"title":"Castorama","slug":"castorama","hex":"0078D7","source":"https://www.castorama.fr","group":5,"jelly":"Connect"}
 }
