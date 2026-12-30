@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_blackmagicdesign" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Blackmagic Design">
+  <style>
+    @keyframes si_blackmagicdesign_frame {
+      0%, 100% { transform: scale(1) }
+      23% { transform: scale(1.54,.62) }
+      46% { transform: scale(.84,1.045) }
+      67% { transform: scale(1.1,.93) }
+      85% { transform: scale(.97,1.01) }
+    }
+    @keyframes si_blackmagicdesign_focus {
+      0%, 100% { transform: scale(1) }
+      29% { transform: scale(1.24) }
+      53% { transform: scale(1) }
+      75% { transform: scale(1.09) }
+    }
+    .si_blackmagicdesign_play, svg.si_blackmagicdesign:hover .si_blackmagicdesign_replay {
+      transform-origin: 0 0;
+      animation: si_blackmagicdesign_frame 520ms cubic-bezier(.35,0,.26,1) var(--si_blackmagicdesign_delay,0ms);
+    }
+    .si_blackmagicdesign_lens, svg.si_blackmagicdesign:hover .si_blackmagicdesign_refocus {
+      transform-origin: 0 0;
+      animation: si_blackmagicdesign_focus 480ms ease-in-out calc(var(--si_blackmagicdesign_delay,0ms) + 60ms);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_blackmagicdesign g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <rect id="si_blackmagicdesign_outline" x="-2.4" y="-2.4" width="4.8" height="4.8" rx="1.2" stroke-width="1.2" fill="none"/>
+    <path id="si_blackmagicdesign_corners" stroke="none"
+      d="M-1.8-.5V-.9a.9.9 0 0 1 .9-.9h.4C-1.67-2.78-2.78-1.67-1.8-.5Z
+         M1.8 .5V.9a.9.9 0 0 1-.9.9H.5C1.67 2.78 2.78 1.67 1.8 .5Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 4.5)" stroke="#FFC43F" fill="#F9A313">
+    <g class="si_blackmagicdesign_play">
+      <g class="si_blackmagicdesign_replay">
+        <use href="#si_blackmagicdesign_outline"/>
+        <g class="si_blackmagicdesign_lens">
+          <g class="si_blackmagicdesign_refocus"><use href="#si_blackmagicdesign_corners"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(12 12)" stroke="#FFA200" fill="#FA7900" style="--si_blackmagicdesign_delay:130ms">
+    <g class="si_blackmagicdesign_play">
+      <g class="si_blackmagicdesign_replay">
+        <use href="#si_blackmagicdesign_outline"/>
+        <g class="si_blackmagicdesign_lens">
+          <g class="si_blackmagicdesign_refocus"><use href="#si_blackmagicdesign_corners"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(12 19.5)" stroke="#FF7B0D" fill="#E95106" style="--si_blackmagicdesign_delay:260ms">
+    <g class="si_blackmagicdesign_play">
+      <g class="si_blackmagicdesign_replay">
+        <use href="#si_blackmagicdesign_outline"/>
+        <g class="si_blackmagicdesign_lens">
+          <g class="si_blackmagicdesign_refocus"><use href="#si_blackmagicdesign_corners"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
