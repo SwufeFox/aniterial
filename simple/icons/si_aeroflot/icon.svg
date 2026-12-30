@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_aeroflot" viewBox="0 0 24 24" width="128" height="128" fill="#329EFF">
+  <style>
+    @keyframes si_aeroflot_lift {
+      0%,100% { transform:none }
+      15% { transform:translateY(.75px) scale(1.025,.86) }
+      34% { transform:translateY(.25px) scale(.97,1.06) }
+      53% { transform:translateY(-1.85px) scale(.99,1.07) }
+      73% { transform:translateY(.32px) scale(1.01,.95) }
+      87% { transform:translateY(-.14px) scale(1,1.02) }
+    }
+    @keyframes si_aeroflot_spread {
+      0%,100% { transform:none }
+      14% { transform:rotate(-8deg) scale(.67,1.05) }
+      35% { transform:rotate(31deg) scale(1.08,.95) }
+      54% { transform:rotate(-10deg) scale(1.04,1) }
+      71% { transform:rotate(7deg) }
+      86% { transform:rotate(-2deg) }
+    }
+    @keyframes si_aeroflot_fan {
+      0%,100% { transform:none }
+      20% { transform:scaleX(.66) }
+      36% { transform:translateX(-.5px) scaleX(.85) }
+      47% { transform:translateX(-.12px) scaleX(1.1) }
+      61% { transform:scaleX(.94) }
+      77% { transform:scaleX(1.035) }
+    }
+    @keyframes si_aeroflot_swing {
+      0%,17%,100% { transform:none }
+      35% { transform:translateY(.28px) rotate(-8deg) }
+      59% { transform:translateY(-.53px) rotate(12deg) }
+      76% { transform:translateY(.12px) rotate(-5deg) }
+      91% { transform:rotate(2deg) }
+    }
+    @keyframes si_aeroflot_trail {
+      0%,100% { transform:none }
+      21% { transform:scale(1.08,.71) }
+      56% { transform:scale(.88,1.22) }
+      78% { transform:scale(1.04,.9) }
+      91% { transform:scale(.99,1.03) }
+    }
+    .si_aeroflot_body { --motion:si_aeroflot_lift; --pivot:12px 12px }
+    .si_aeroflot_wing { --motion:si_aeroflot_spread; --pivot:7.94px 11.15px }
+    .si_aeroflot_feathers { --motion:si_aeroflot_fan; --pivot:6.45px 12px }
+    .si_aeroflot_hammer { --motion:si_aeroflot_swing; --pivot:11.75px 10.4px }
+    .si_aeroflot_stems { --motion:si_aeroflot_trail; --pivot:12px 14.65px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_aeroflot_play, svg.si_aeroflot:hover .si_aeroflot_play > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_aeroflot_lower" d="M3.95 13.05H6.6Q6.96 13.05 7.16 13.37L8.09 14.56Q8.36 15.01 7.83 15.07C6.21 15.22 4.53 14.58 3.69 13.54Q3.38 13.05 3.95 13.05Z"/>
+    <path id="si_aeroflot_middle" fill="#2159DF" d="M2.75 11.47H5.96Q6.33 11.47 6.44 11.83L6.94 13.18Q7.1 13.6 6.63 13.67L5.15 13.77C3.94 13.85 2.85 13.07 2.36 12.08Q2.11 11.47 2.75 11.47Z"/>
+    <path id="si_aeroflot_upper" d="M2.08 10.2H8.25V12L3.78 12.3C2.88 12.36 1.98 11.85 1.56 11.07C1.31 10.62 1.57 10.2 2.08 10.2Z"/>
+  </defs>
+  <g class="si_aeroflot_play si_aeroflot_body"><g>
+    <g class="si_aeroflot_play si_aeroflot_stems"><g>
+      <path d="M10.53 14.69 9.48 16.89M13.47 14.69 14.52 16.89" stroke="#2159DF" stroke-width="1.43" stroke-linecap="round"/>
+    </g></g>
+    <g class="si_aeroflot_play si_aeroflot_wing"><g>
+      <g class="si_aeroflot_play si_aeroflot_feathers"><g>
+        <use href="#si_aeroflot_lower"/>
+        <use href="#si_aeroflot_middle"/>
+      </g></g>
+      <use href="#si_aeroflot_upper"/>
+    </g></g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_aeroflot_play si_aeroflot_wing"><g>
+        <g class="si_aeroflot_play si_aeroflot_feathers"><g>
+          <use href="#si_aeroflot_lower"/>
+          <use href="#si_aeroflot_middle"/>
+        </g></g>
+        <use href="#si_aeroflot_upper"/>
+      </g></g>
+    </g>
+    <path d="M7.54 11.02Q7.54 10.2 8.32 10.2C8.77 10.2 9.01 10.48 9.01 10.99C9.01 12.74 10.27 14.04 12 14.04C13.67 14.04 15.01 12.71 15.01 10.99C15.01 9.11 13.85 7.56 11.95 6.6Q11.6 6.39 12.04 6.38C14.65 6.48 16.46 8.56 16.46 11.02C16.46 13.59 14.53 15.56 12 15.56C9.47 15.56 7.54 13.59 7.54 11.02Z"/>
+    <g class="si_aeroflot_play si_aeroflot_hammer"><g>
+      <path fill="#2159DF" d="M10.04 9.5 12.04 8.54Q12.52 8.31 12.77 8.76L12.97 9.16Q13.18 9.58 12.71 9.81L12.29 10.02L13.18 11.86C13.55 12.64 12.39 13.2 12.01 12.43L11.11 10.59L10.66 10.8Q10.18 11.03 9.97 10.58L9.78 10.18Q9.56 9.73 10.04 9.5Z"/>
+    </g></g>
+  </g></g>
+</svg>
