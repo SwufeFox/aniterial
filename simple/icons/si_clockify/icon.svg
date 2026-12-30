@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_clockify">
+  <style>
+    @keyframes si_clockify_wind {
+      0%, 94%, 100% { transform: scale(1) rotate(0deg) }
+      18% { transform: scale(.94, 1.025) rotate(-15deg) }
+      43% { transform: scale(.99, .94) rotate(7deg) }
+      64% { transform: scale(.986, 1.022) rotate(-2deg) }
+      80% { transform: scale(1, .993) rotate(.7deg) }
+    }
+    @keyframes si_clockify_minute {
+      0%, 92%, 100% { transform: rotate(0deg) }
+      18% { transform: rotate(-33deg) }
+      43% { transform: rotate(4deg) }
+      64% { transform: rotate(-5deg) }
+      80% { transform: rotate(1.5deg) }
+    }
+    @keyframes si_clockify_hour {
+      0%, 18%, 100% { transform: rotate(0deg) }
+      43% { transform: rotate(32deg) }
+      64% { transform: rotate(-4deg) }
+      82% { transform: rotate(2.5deg) }
+    }
+    @keyframes si_clockify_pin {
+      0%, 14%, 100% { transform: scale(1) }
+      28% { transform: scale(.72, .85) }
+      51% { transform: scale(1.14, 1.08) }
+      70% { transform: scale(.94) }
+      86% { transform: scale(1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_clockify g { transform-origin: 13.05px 12px }
+      .si_clockify_wind { --si_clockify_motion: si_clockify_wind }
+      .si_clockify_hour { --si_clockify_motion: si_clockify_hour }
+      .si_clockify_minute { --si_clockify_motion: si_clockify_minute }
+      .si_clockify_pin { --si_clockify_motion: si_clockify_pin }
+      .si_clockify .si_clockify_play, svg.si_clockify:hover .si_clockify_replay {
+        animation: var(--si_clockify_motion) .8s cubic-bezier(.39, 0, .24, 1);
+      }
+    }
+  </style>
+  <g class="si_clockify_wind si_clockify_play">
+    <g class="si_clockify_replay" fill="none" stroke="#03A9F4" stroke-linecap="round" stroke-width="2.1">
+      <path d="M14.9 3.3a8.9 8.9 0 1 0 0 17.4" stroke-width="3.2"/>
+      <g class="si_clockify_hour si_clockify_play">
+        <g class="si_clockify_replay">
+          <path d="M16.25 8.8 19.6 5.45"/>
+        </g>
+      </g>
+      <g class="si_clockify_minute si_clockify_play">
+        <g class="si_clockify_replay">
+          <path d="M16.25 15.2 19.6 18.55"/>
+        </g>
+      </g>
+      <g class="si_clockify_pin si_clockify_play">
+        <g class="si_clockify_replay">
+          <circle cx="13.05" cy="12" r="1.65" stroke="none" fill="#FFBD13"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

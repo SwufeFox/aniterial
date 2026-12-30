@@ -631,5 +631,6 @@ const simpleIcons = {
 "si_clickhouse":{"title":"ClickHouse","slug":"clickhouse","hex":"FFCC01","source":"https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg","group":3,"jelly":"Board"},
 "si_clickup":{"title":"ClickUp","slug":"clickup","hex":"7B68EE","source":"https://clickup.com/brand","group":5,"jelly":"PartyPopper"},
 "si_cline":{"title":"Cline","slug":"cline","hex":"18181B","source":"https://cline.bot/assets/branding/logos/cline-wordmark-black.svg","group":8,"jelly":"Agent"},
-"si_clion":{"title":"CLion","slug":"clion","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"}
+"si_clion":{"title":"CLion","slug":"clion","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"},
+"si_clockify":{"title":"Clockify","slug":"clockify","hex":"03A9F4","source":"https://clockify.me/brand-assets","group":5,"jelly":"History"}
 }
