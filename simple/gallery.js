@@ -287,5 +287,6 @@ const simpleIcons = {
 "si_apachetomcat":{"title":"Apache Tomcat","slug":"apachetomcat","hex":"F8DC75","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":3,"jelly":"Bolt"},
 "si_aparat":{"title":"Aparat","slug":"aparat","hex":"ED145B","source":"https://www.aparat.com/logo","group":7,"jelly":"Target"},
 "si_apifox":{"title":"Apifox","slug":"apifox","hex":"F44A53","source":"https://apifox.com","group":1,"jelly":"Location"},
-"si_apmterminals":{"title":"APM Terminals","slug":"apmterminals","hex":"FF6441","source":"https://www.apmterminals.com","group":1,"jelly":"Priority"}
+"si_apmterminals":{"title":"APM Terminals","slug":"apmterminals","hex":"FF6441","source":"https://www.apmterminals.com","group":1,"jelly":"Priority"},
+"si_apollographql":{"title":"Apollo GraphQL","slug":"apollographql","hex":"311C87","source":"https://www.apollographql.com","group":5,"jelly":"Memory"}
 }
