@@ -151,5 +151,6 @@ const simpleIcons = {
 "si_adblockplus":{"title":"Adblock Plus","slug":"adblockplus","hex":"C70D2C","source":"https://adblockplus.org","group":1,"jelly":"Voice"},
 "si_addydotio":{"title":"addy.io","slug":"addydotio","hex":"19216C","source":"https://addy.io","guidelines":"https://addy.io/brand","group":5,"jelly":"Connect"},
 "si_adguard":{"title":"AdGuard","slug":"adguard","hex":"68BC71","source":"https://adguard.com/en/media-materials.html","group":4,"jelly":"Approval"},
-"si_adidas":{"title":"Adidas","slug":"adidas","hex":"000000","source":"https://www.adidas.com","group":8,"jelly":"Columns"}
+"si_adidas":{"title":"Adidas","slug":"adidas","hex":"000000","source":"https://www.adidas.com","group":8,"jelly":"Columns"},
+"si_adminer":{"title":"Adminer","slug":"adminer","hex":"34567C","source":"https://www.adminer.org","group":5,"jelly":"Database"}
 }
