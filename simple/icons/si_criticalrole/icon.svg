@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_criticalrole">
+  <style>
+    .si_criticalrole_die { --si_criticalrole_move: si_criticalrole_roll 750ms; --si_criticalrole_at: 12px 12px }
+    .si_criticalrole_faces { --si_criticalrole_move: si_criticalrole_turn 750ms }
+    .si_criticalrole_glint { --si_criticalrole_move: si_criticalrole_flash 800ms; --si_criticalrole_at: 6.1px 6px }
+    .si_criticalrole_c { --si_criticalrole_move: si_criticalrole_hop 740ms 10ms; --si_criticalrole_at: 8.5px 12.4px }
+    .si_criticalrole_r { --si_criticalrole_move: si_criticalrole_hop 740ms 60ms; --si_criticalrole_at: 15.6px 12.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_criticalrole_load, svg.si_criticalrole:hover .si_criticalrole_play {
+        transform-origin: var(--si_criticalrole_at);
+        animation: var(--si_criticalrole_move) cubic-bezier(.36,0,.26,1);
+      }
+      svg.si_criticalrole:hover .si_criticalrole_load { transform: none !important }
+    }
+    @keyframes si_criticalrole_roll {
+      0%,100% { transform: none }
+      15% { transform: translate(-.48px,.72px) rotate(-14deg) scale(1,.91) }
+      38% { transform: translate(.22px,-.9px) rotate(20deg) scale(.93,.96) }
+      54% { transform: translate(.62px,.96px) rotate(8deg) scale(1.027,.875) }
+      71% { transform: translate(-.19px,-.32px) rotate(-6deg) scale(.98,1.012) }
+      86% { transform: translate(.06px,.23px) rotate(2deg) scale(1.01,.972) }
+    }
+    @keyframes si_criticalrole_turn {
+      0%,100% { transform: none }
+      16% { transform: translateX(-.46px) skewX(4deg) }
+      40% { transform: translateX(.68px) skewX(-6deg) }
+      56% { transform: translateX(.24px) skewX(3deg) }
+      73% { transform: translateX(-.23px) skewX(-1.5deg) }
+      88% { transform: translateX(.09px) }
+    }
+    @keyframes si_criticalrole_hop {
+      0%,100% { transform: none }
+      16% { transform: translateY(.28px) scaleY(.95) }
+      36% { transform: translateY(-.38px) scaleY(1.08) }
+      55% { transform: translateY(.56px) scaleY(.91) }
+      72% { transform: translateY(-.31px) scaleY(1.055) }
+      88% { transform: translateY(.1px) scaleY(.98) }
+    }
+    @keyframes si_criticalrole_flash {
+      0%,100% { transform: none }
+      19% { transform: translate(.58px,-.37px) scale(.78) }
+      41% { transform: translate(-.5px,.38px) scale(.5) }
+      65% { transform: translate(.28px,-.17px) scale(1.18) }
+      82% { transform: scale(.9) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_criticalrole_outline">
+      <path d="M10.65 1.65Q12 .85 13.35 1.65L20.15 5.68Q21.65 6.56 21.65 8.3V15.7Q21.65 17.44 20.15 18.32L13.35 22.35Q12 23.15 10.65 22.35L3.85 18.32Q2.35 17.44 2.35 15.7V8.3Q2.35 6.56 3.85 5.68Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_criticalrole_die si_criticalrole_load">
+    <g class="si_criticalrole_play">
+      <g clip-path="url(#si_criticalrole_outline)">
+        <path fill="#299AFB" d="M0 0H24V24H0Z"/>
+        <g class="si_criticalrole_faces si_criticalrole_load">
+          <g class="si_criticalrole_play">
+            <path fill="#5652EE" d="M12 0H24V8.7L12 7Z"/>
+            <path fill="#95E5FF" d="M12 .94 18 8H6Z"/>
+            <path fill="#53C5FF" d="M2.1 8 7 7.06 3.6 14.2ZM21.9 8 17 7.06 20.4 14.2Z"/>
+            <path fill="#3835CA" d="M0 16.6 3 15.4H21L24 16.6V24H0Z"/>
+            <path fill="#53C5FF" d="M7 17.5H17L12 23.12Z"/>
+            <path fill="#4C41E8" d="M6.76 7.1H17.24L21.7 15.77 16.46 18.15H7.54L2.3 15.77Z"/>
+            <g fill="none" stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.76">
+              <g class="si_criticalrole_glint si_criticalrole_load">
+                <g class="si_criticalrole_play">
+                  <path stroke-width="1.08" d="M5.4 6.47 6.86 5.43"/>
+                </g>
+              </g>
+              <g class="si_criticalrole_c si_criticalrole_load">
+                <g class="si_criticalrole_play">
+                  <path d="M10.29 10.37C8.58 8.81 5.94 10.03 5.94 12.42S8.58 16.03 10.29 14.47"/>
+                </g>
+              </g>
+              <g class="si_criticalrole_r si_criticalrole_load">
+                <g class="si_criticalrole_play">
+                  <path d="M13.68 15.12V9.72H15.7C18.4 9.72 18.4 13.06 15.7 13.06H13.68M15.54 13.06 17.56 15.12"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
