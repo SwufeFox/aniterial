@@ -2181,5 +2181,6 @@ const gallery = {
   "mi_domain_disabled": [7, "domain_disabled"],
   "mi_domain_verification": [7, "domain_verification"],
   "mi_foundation": [7, "foundation"],
-  "mi_real_estate_agent": [7, "real_estate_agent"]
+  "mi_real_estate_agent": [7, "real_estate_agent"],
+  "mi_event_seat": [7, "event_seat"]
 }
