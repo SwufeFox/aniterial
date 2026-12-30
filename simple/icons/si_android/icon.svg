@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_android">
+  <style>
+    .si_android_shell { --si_android_motion: si_android_wake; transform-origin: 12px 12px }
+    .si_android_mark { --si_android_motion: si_android_launch; transform-origin: 12px 12.4px }
+    .si_android_swipe { --si_android_motion: si_android_swipe; transform-origin: 12px 20.5px }
+    .si_android_bar { --si_android_motion: si_android_signal; transform-origin: 12px 6px }
+    .si_android_mid { --si_android_delay: 70ms }
+    .si_android_high { --si_android_delay: 140ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_android_auto, svg.si_android:hover .si_android_replay {
+        animation: var(--si_android_motion) var(--si_android_duration,800ms) ease-in-out var(--si_android_delay,0ms);
+      }
+      .si_android_bar { --si_android_duration: 660ms }
+    }
+    @keyframes si_android_wake {
+      0%, 88%, 100% { transform: none }
+      13% { transform: translateY(.7px) rotate(-4deg) scale(1.075,.89) }
+      29% { transform: rotate(3.5deg) scale(.95,1.035) }
+      43% { transform: rotate(-2.8deg) scale(1.025,.97) }
+      58% { transform: rotate(1.7deg) scale(.99,1.015) }
+      73% { transform: rotate(-.65deg) }
+    }
+    @keyframes si_android_launch {
+      0%, 81%, 100% { transform: none }
+      17% { transform: translateY(.92px) scale(.75,.65) }
+      36% { transform: scale(1.13,1.025) }
+      49% { transform: translateY(.3px) scale(.96,.9) }
+      64% { transform: scale(1.035,1.01) }
+    }
+    @keyframes si_android_signal {
+      0%, 95%, 100% { transform: none }
+      28% { transform: scaleY(.32); opacity: .36 }
+      51% { transform: scaleY(1.18); opacity: 1 }
+      67% { transform: scaleY(.85) }
+      82% { transform: scaleY(1.055) }
+    }
+    @keyframes si_android_swipe {
+      0%, 83%, 100% { transform: none }
+      12% { transform: translateX(-1.8px) scaleX(.54) }
+      29% { transform: translateX(1.25px) scaleX(1.42) }
+      45% { transform: translateX(2.2px) scaleX(.75) }
+      64% { transform: translateX(-.55px) scaleX(1.08) }
+    }
+  </style>
+  <g class="si_android_shell si_android_auto">
+    <g class="si_android_shell si_android_replay">
+      <path fill="#24D189" d="M4 18.95V6.35C4 3.12 7.48 1.6 12 1.6S20 3.12 20 6.35V18.95Z"/>
+      <path fill="#007663" d="M4 18.6H20V19.1A3.3 3.3 0 0 1 16.7 22.4H7.3A3.3 3.3 0 0 1 4 19.1Z"/>
+      <g class="si_android_swipe si_android_auto">
+        <g class="si_android_swipe si_android_replay">
+          <rect x="9.15" y="19.85" width="5.7" height="1.3" rx=".65" fill="#fff"/>
+        </g>
+      </g>
+      <g class="si_android_mark si_android_auto">
+        <g class="si_android_mark si_android_replay">
+          <path fill="#fff" fill-rule="evenodd" d="M10.56 8.42C11.15 7.24 12.85 7.24 13.44 8.42L17.38 15.41C17.85 16.23 17.25 17.22 16.33 17.22C15.84 17.22 15.45 16.99 15.2 16.52L14.58 15.33Q14.49 15.15 14.26 15.15H9.74Q9.51 15.15 9.42 15.33L8.8 16.52C8.55 16.99 8.16 17.22 7.67 17.22C6.75 17.22 6.15 16.23 6.62 15.41ZM11.72 10.63L10.55 12.91Q10.38 13.25 10.76 13.25H13.24Q13.62 13.25 13.45 12.91L12.28 10.63Q12 10.11 11.72 10.63Z"/>
+        </g>
+      </g>
+      <g fill="#006652">
+        <g class="si_android_bar si_android_auto">
+          <g class="si_android_bar si_android_replay">
+            <rect x="8.4" y="4.45" width="1.55" height="1.55" rx=".775"/>
+          </g>
+        </g>
+        <g class="si_android_bar si_android_mid si_android_auto">
+          <g class="si_android_bar si_android_replay">
+            <rect x="11.4" y="3.85" width="1.55" height="2.15" rx=".775"/>
+          </g>
+        </g>
+        <g class="si_android_bar si_android_high si_android_auto">
+          <g class="si_android_bar si_android_replay">
+            <rect x="14.4" y="3.25" width="1.55" height="2.75" rx=".775"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

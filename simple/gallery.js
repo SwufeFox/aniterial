@@ -227,5 +227,6 @@ const simpleIcons = {
 "si_ana":{"title":"ANA","slug":"ana","hex":"13448F","source":"https://www.ana.co.jp/en/eur/the-ana-experience/brand","group":5,"jelly":"Send"},
 "si_anaconda":{"title":"Anaconda","slug":"anaconda","hex":"44A833","source":"https://www.anaconda.com","group":4,"jelly":"Status"},
 "si_analogue":{"title":"Analogue","slug":"analogue","hex":"1A1A1A","source":"https://www.analogue.co","group":8,"jelly":"Columns"},
-"si_andela":{"title":"Andela","slug":"andela","hex":"173B3F","source":"https://andela.com","group":5,"jelly":"Connect"}
+"si_andela":{"title":"Andela","slug":"andela","hex":"173B3F","source":"https://andela.com","group":5,"jelly":"Connect"},
+"si_android":{"title":"Android","slug":"android","hex":"3DDC84","source":"https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups","guidelines":"https://developer.android.com/distribute/marketing-tools/brand-guidelines#brand-android","license":{"type":"CC-BY-3.0"},"group":4,"jelly":"Settings"}
 }
