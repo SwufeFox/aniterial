@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_eclipsemosquitto" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_eclipsemosquitto .si_eclipsemosquitto_load,
+    .si_eclipsemosquitto .si_eclipsemosquitto_load > g {
+      transform-origin: 12px 11.45px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_eclipsemosquitto .si_eclipsemosquitto_load,
+      svg.si_eclipsemosquitto:hover .si_eclipsemosquitto_load > g {
+        animation: var(--si_eclipsemosquitto_action) .8s ease-in-out;
+      }
+      svg.si_eclipsemosquitto:hover .si_eclipsemosquitto_load {
+        transform: none !important;
+      }
+      svg.si_eclipsemosquitto:hover .si_eclipsemosquitto_pulse {
+        stroke-dashoffset: 24 !important;
+      }
+    }
+    @keyframes si_eclipsemosquitto_emit {
+      0%, 72%, 100% {transform: none}
+      13% {transform: scale(1.07,.72)}
+      27% {transform: scale(.95,1.24)}
+      41% {transform: scale(1.1,.94)}
+      57% {transform: scale(.98,1.05)}
+    }
+    @keyframes si_eclipsemosquitto_needle {
+      0%, 100% {transform: none}
+      17% {transform: scale(1.12,.76)}
+      35% {transform: scale(.9,1.15)}
+      52% {transform: scale(1.04,.935)}
+      70% {transform: scale(.98,1.035)}
+      86% {transform: scale(1.01,.988)}
+    }
+    @keyframes si_eclipsemosquitto_ripple {
+      0%, 10%, 94%, 100% {stroke-width: 1.12}
+      22% {stroke-width: 1}
+      43% {stroke-width: 1.2}
+      61% {stroke-width: 1.06}
+      78% {stroke-width: 1.15}
+    }
+    @keyframes si_eclipsemosquitto_signal {
+      0%, 20% {stroke-dashoffset: 24; animation-timing-function: cubic-bezier(.32,0,.68,1)}
+      98%, 100% {stroke-dashoffset: -102}
+    }
+  </style>
+  <defs>
+    <g id="si_eclipsemosquitto_fold">
+      <path stroke="#3154D6" d="M7.84 15.105 6.07 16.665A7.9 7.9 0 0 1 6.814 5.488L5.268 3.707A10.26 10.26 0 0 0 4.297 18.225"/>
+      <path stroke="#1587FA" d="M9.78 13.75A3.2 3.2 0 0 1 9.9 9.035L8.365 7.267A5.54 5.54 0 0 0 7.84 15.105"/>
+    </g>
+    <path id="si_eclipsemosquitto_route" pathLength="100" d="M9.78 13.75A3.2 3.2 0 0 1 9.9 9.035L8.365 7.267A5.54 5.54 0 0 0 7.84 15.105L6.07 16.665A7.9 7.9 0 0 1 6.814 5.488L5.268 3.707A10.26 10.26 0 0 0 4.297 18.225"/>
+  </defs>
+  <g class="si_eclipsemosquitto_load" style="--si_eclipsemosquitto_action:si_eclipsemosquitto_needle">
+    <g>
+      <path fill="#3154D6" d="M11.36 11.45H12.64L12.14 20.64Q12.12 20.93 12 20.93T11.86 20.64Z"/>
+    </g>
+  </g>
+  <g class="si_eclipsemosquitto_load" style="--si_eclipsemosquitto_action:si_eclipsemosquitto_emit">
+    <g>
+      <circle fill="#1587FA" cx="12" cy="11.45" r="1.42"/>
+    </g>
+  </g>
+  <g class="si_eclipsemosquitto_load" style="--si_eclipsemosquitto_action:si_eclipsemosquitto_ripple" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <use href="#si_eclipsemosquitto_fold"/>
+      <use href="#si_eclipsemosquitto_fold" transform="translate(24 0) scale(-1 1)"/>
+      <g class="si_eclipsemosquitto_load si_eclipsemosquitto_pulse" style="--si_eclipsemosquitto_action:si_eclipsemosquitto_signal" stroke="#49C6FF" stroke-width="1.04" stroke-dasharray="22 130" stroke-dashoffset="24">
+        <g>
+          <use href="#si_eclipsemosquitto_route"/>
+          <use href="#si_eclipsemosquitto_route" transform="translate(24 0) scale(-1 1)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
