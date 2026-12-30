@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_byjus" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_byjus_lift {
+      0%,100% { transform: none }
+      14% { transform: translateY(1px) scale(1.065,.895) }
+      32% { transform: translateY(-.38px) scale(.953,1.041) }
+      46% { transform: translateY(-.8px) scale(1.01,.991) }
+      64% { transform: translateY(.68px) scale(1.049,.935) }
+      82% { transform: translateY(-.23px) scale(.987,1.014) }
+    }
+    @keyframes si_byjus_float {
+      0%,100% { transform: none }
+      19% { transform: translateY(.52px) }
+      43% { transform: translateY(-.72px) }
+      65% { transform: translateY(.39px) }
+      83% { transform: translateY(-.15px) }
+    }
+    @keyframes si_byjus_write {
+      0% { stroke-dashoffset: 104; opacity: 0 }
+      4% { opacity: 1 }
+      100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_byjus_tilt {
+      0% { transform: rotate(10deg) scale(.88) }
+      41% { transform: rotate(5deg) scale(.98) }
+      68% { transform: rotate(-5deg) scale(1.028) }
+      84% { transform: rotate(1.8deg) scale(.98) }
+      100% { transform: none }
+    }
+    .si_byjus_tile, .si_byjus_tile > g,
+    .si_byjus_face, .si_byjus_face > g,
+    .si_byjus_letter, .si_byjus_letter > g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_byjus_tile, svg.si_byjus:hover .si_byjus_tile > g {
+        animation: si_byjus_lift 740ms ease-in-out
+      }
+      .si_byjus_face, svg.si_byjus:hover .si_byjus_face > g {
+        animation: si_byjus_float 760ms ease-in-out
+      }
+      .si_byjus_letter, svg.si_byjus:hover .si_byjus_letter > g {
+        animation: si_byjus_write 495ms cubic-bezier(.31,.08,.54,1) 45ms backwards,
+                   si_byjus_tilt 800ms ease-in-out
+      }
+    }
+  </style>
+  <g class="si_byjus_tile">
+    <g>
+      <rect x="2" y="1.5" width="20" height="21" rx="4.8" fill="#AE79FF"/>
+      <g class="si_byjus_face">
+        <g>
+          <rect x="1.75" y="2.45" width="20.5" height="19.1" rx="4.8" fill="#8128C8"/>
+          <g class="si_byjus_letter" fill="none" stroke="#FFF" stroke-width="1.32" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="102 125">
+            <g>
+              <path pathLength="100" d="M9.84 18.13 6.78 7.59Q6.45 6.45 7.59 6.12L11.45 5.01C14.78 4.05 17.04 7.8 14.99 10.15C19.04 10.88 19.36 16.64 15.19 17.85L11.32 18.97Q10.17 19.3 9.84 18.13Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
