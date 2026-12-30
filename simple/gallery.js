@@ -634,5 +634,6 @@ const simpleIcons = {
 "si_clion":{"title":"CLion","slug":"clion","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"},
 "si_clockify":{"title":"Clockify","slug":"clockify","hex":"03A9F4","source":"https://clockify.me/brand-assets","group":5,"jelly":"History"},
 "si_clojure":{"title":"Clojure","slug":"clojure","hex":"5881D8","source":"https://commons.wikimedia.org/wiki/File:Clojure_logo.svg","group":5,"jelly":"Diff"},
-"si_cloud66":{"title":"Cloud 66","slug":"cloud66","hex":"3C72B9","source":"https://www.cloud66.com","group":5,"jelly":"Approval"}
+"si_cloud66":{"title":"Cloud 66","slug":"cloud66","hex":"3C72B9","source":"https://www.cloud66.com","group":5,"jelly":"Approval"},
+"si_cloudfoundry":{"title":"Cloud Foundry","slug":"cloudfoundry","hex":"0C9ED5","source":"https://www.cloudfoundry.org","guidelines":"https://www.cloudfoundry.org/logo/","group":5,"jelly":"Mic"}
 }
