@@ -2149,5 +2149,6 @@ const gallery = {
   "mi_track_changes": [1, "track_changes"],
   "mi_get_app": [2, "get_app"],
   "mi_exit_to_app": [1, "exit_to_app"],
-  "mi_launch": [1, "launch"]
+  "mi_launch": [1, "launch"],
+  "mi_open_in_new_off": [1, "open_in_new_off"]
 }
