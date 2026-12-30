@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bandlab">
+  <style>
+    .si_bandlab_flask { transform-origin: 12px 22px }
+    .si_bandlab_note { transform-origin: 11.7px 14.3px }
+    .si_bandlab_head { transform-origin: 13.4px 13.2px }
+    @keyframes si_bandlab_bounce {
+      0%,100% { transform: none }
+      14% { transform: translate(.2px,1px) rotate(3deg) scale(1.06,.86) }
+      34% { transform: translate(.2px,-.7px) rotate(7deg) scale(.95,1.008) }
+      53% { transform: translate(-.17px,.55px) rotate(-3deg) scale(1.03,.94) }
+      69% { transform: translate(.1px,-.31px) rotate(2deg) scale(.98,1.02) }
+      85% { transform: translateY(.14px) rotate(-1deg) scale(1.01,.986) }
+    }
+    @keyframes si_bandlab_pulse {
+      0%,5%,100% { transform: none }
+      20% { transform: scale(1.075,.88) }
+      40% { transform: scale(.966,1.052) }
+      58% { transform: scale(1.04,.94) }
+      74% { transform: scale(.986,1.022) }
+      88% { transform: scale(1.006,.99) }
+    }
+    @keyframes si_bandlab_beat {
+      0%,9%,100% { transform: none }
+      19% { transform: scale(1.09,.88) }
+      38% { transform: scale(.97,1.08) }
+      56% { transform: scale(1.06,.94) }
+      72% { transform: scale(.99,1.04) }
+      89% { transform: scale(1.02,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_bandlab > .si_bandlab_flask, svg.si_bandlab:hover .si_bandlab_flask > .si_bandlab_flask {
+        animation: si_bandlab_pulse .75s ease-in-out
+      }
+      svg.si_bandlab > .si_bandlab_note, svg.si_bandlab:hover .si_bandlab_note > .si_bandlab_note {
+        animation: si_bandlab_bounce .76s ease-in-out
+      }
+      .si_bandlab_note > .si_bandlab_head, svg.si_bandlab:hover .si_bandlab_head > .si_bandlab_head {
+        animation: si_bandlab_beat .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="si_bandlab_flask">
+    <g class="si_bandlab_flask">
+      <path d="M6.65 7.85 3.73 13C1.66 16.65 3.97 21 8.7 21h6.6c4.73 0 7.04-4.35 4.97-8l-2.92-5.15"
+            fill="none" stroke="#F63823" stroke-width="2.7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_bandlab_note">
+    <g class="si_bandlab_note">
+      <path d="M13.47 13.3 9.65 3.22 14.95 2.95" fill="none" stroke="#FF6028"
+            stroke-width="2.64" stroke-linejoin="round" stroke-linecap="round"/>
+      <g class="si_bandlab_head">
+        <g class="si_bandlab_head">
+          <ellipse cx="11.53" cy="14.22" rx="3.61" ry="2.56" transform="rotate(-30 11.53 14.22)" fill="#FF6028"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

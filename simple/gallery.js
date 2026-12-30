@@ -397,5 +397,6 @@ const simpleIcons = {
 "si_bakalari":{"title":"Bakaláři","slug":"bakalari","hex":"00A2E2","source":"https://konference.bakalari.cz","group":5,"jelly":"File"},
 "si_bamboo":{"title":"Bamboo","slug":"bamboo","hex":"0052CC","source":"https://www.atlassian.design/guidelines/marketing/resources/logo-files","group":5,"jelly":"RunLog"},
 "si_bambulab":{"title":"Bambu Lab","slug":"bambulab","hex":"00AE42","source":"https://bambulab.com","group":4,"jelly":"Sprout"},
-"si_bandcamp":{"title":"Bandcamp","slug":"bandcamp","hex":"408294","source":"https://bandcamp.com/buttons","group":5,"jelly":"Gem"}
+"si_bandcamp":{"title":"Bandcamp","slug":"bandcamp","hex":"408294","source":"https://bandcamp.com/buttons","group":5,"jelly":"Gem"},
+"si_bandlab":{"title":"BandLab","slug":"bandlab","hex":"F12C18","source":"https://www.bandlab.com","group":1,"jelly":"Volume"}
 }
