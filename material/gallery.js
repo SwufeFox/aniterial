@@ -2058,5 +2058,6 @@ const gallery = {
   "mi_legend_toggle": [2, "legend_toggle"],
   "mi_low_priority": [2, "low_priority"],
   "mi_insights": [2, "insights"],
-  "mi_query_stats": [2, "query_stats"]
+  "mi_query_stats": [2, "query_stats"],
+  "mi_donut_large": [2, "donut_large"]
 }

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_donut_large" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_donut_large_left {
+      0% { stroke-dashoffset:100; transform:scale(.86,.78) }
+      34% { stroke-dashoffset:0; transform:scale(1.05,.96) }
+      46% { transform:scale(.97,1.04) }
+      58% { transform:scale(1.012,.99) }
+      68%,100% { transform:scale(1) }
+    }
+    @keyframes mi_donut_large_upper {
+      0%,31% { stroke-dashoffset:105; transform:scale(.9,.82) }
+      55% { stroke-dashoffset:0; transform:scale(.98,1.05) }
+      65% { transform:scale(1.035,.97) }
+      74% { transform:scale(.99,1.012) }
+      82%,100% { transform:scale(1) }
+    }
+    @keyframes mi_donut_large_lower {
+      0%,52% { stroke-dashoffset:105; transform:scale(.82,.9) }
+      75% { stroke-dashoffset:0; transform:scale(1.05,.98) }
+      85% { transform:scale(.97,1.04) }
+      93% { transform:scale(1.012,.99) }
+      100% { transform:scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_donut_large_left { --mi_donut_large_part:mi_donut_large_left }
+      .mi_donut_large_upper { --mi_donut_large_part:mi_donut_large_upper }
+      .mi_donut_large_lower { --mi_donut_large_part:mi_donut_large_lower }
+      svg.mi_donut_large > g, svg.mi_donut_large:hover > g > g {
+        transform-origin:12px 12px;
+        animation:var(--mi_donut_large_part) .8s cubic-bezier(.32,0,.28,1);
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_donut_large_left" fill="none" stroke="#FF4769" stroke-width="3.3" stroke-linecap="round">
+    <g><path pathLength="100" stroke-dasharray="101 112" d="M9.4 20.3A8.7 8.7 0 0 1 9.4 3.7"/></g>
+  </g>
+  <g class="mi_donut_large_upper" fill="none" stroke="#FF638F" stroke-width="3.3" stroke-linecap="round">
+    <g><path pathLength="100" stroke-dasharray="101 112" d="M14.6 3.7A8.7 8.7 0 0 1 20.3 9.4"/></g>
+  </g>
+  <g class="mi_donut_large_lower" fill="none" stroke="#FF4769" stroke-width="3.3" stroke-linecap="round">
+    <g><path pathLength="100" stroke-dasharray="101 112" d="M20.3 14.6A8.7 8.7 0 0 1 14.6 20.3"/></g>
+  </g>
+</svg>
