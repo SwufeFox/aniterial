@@ -454,5 +454,6 @@ const simpleIcons = {
 "si_bittorrent":{"title":"BitTorrent","slug":"bittorrent","hex":"050505","source":"https://www.bittorrent.com/products","guidelines":"https://www.bittorrent.com/pressroom","group":8,"jelly":"History"},
 "si_bitwarden":{"title":"Bitwarden","slug":"bitwarden","hex":"175DDC","source":"https://bitwarden.com/brand","guidelines":"https://bitwarden.com/brand","group":5,"jelly":"Lock"},
 "si_bitwig":{"title":"Bitwig","slug":"bitwig","hex":"FF5A00","source":"https://www.bitwig.com","group":2,"jelly":"Priority"},
-"si_black":{"title":"Black","slug":"black","hex":"000000","source":"https://black.readthedocs.io","group":8,"jelly":"Prompt"}
+"si_black":{"title":"Black","slug":"black","hex":"000000","source":"https://black.readthedocs.io","group":8,"jelly":"Prompt"},
+"si_blackberry":{"title":"Blackberry","slug":"blackberry","hex":"000000","source":"https://www.blackberry.com","group":8,"jelly":"Columns"}
 }
