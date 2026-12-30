@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_autoit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_autoit g { transform-origin: 12px 12px }
+      .si_autoit_ring, svg.si_autoit:hover .si_autoit_ring > g {
+        animation: si_autoit_pulse 740ms ease-in-out;
+      }
+      .si_autoit_arc, svg.si_autoit:hover .si_autoit_arc > g {
+        animation: si_autoit_orbit 780ms ease-in-out;
+      }
+      .si_autoit_peak, svg.si_autoit:hover .si_autoit_peak > g {
+        animation: si_autoit_launch 800ms ease-in-out;
+      }
+    }
+    @keyframes si_autoit_pulse {
+      0%, 100% { transform: scale(1) }
+      14% { transform: scale(1.035,.94) }
+      36% { transform: scale(.98,1.04) }
+      63% { transform: scale(1.03,.96) }
+      83% { transform: scale(.99,1.015) }
+    }
+    @keyframes si_autoit_orbit {
+      0% { transform: rotate(0) }
+      12% { transform: rotate(-14deg) }
+      78% { transform: rotate(371deg) }
+      91% { transform: rotate(358deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes si_autoit_launch {
+      0%, 100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(.38px) scale(.98,.83) }
+      38% { transform: translateY(-1.15px) scale(.94,1.14) }
+      58% { transform: translateY(.3px) scale(1,.87) }
+      74% { transform: translateY(-.44px) scale(.98,1.055) }
+      88% { transform: translateY(.08px) scale(1,.97) }
+    }
+  </style>
+  <g class="si_autoit_ring">
+    <g>
+      <circle cx="12" cy="12" r="9.4" fill="none" stroke="#2699fa" stroke-width="2.1"/>
+      <g class="si_autoit_arc" fill="none" stroke="#1169dc" stroke-width="2.1" stroke-linecap="round">
+        <g>
+          <path d="M21.25 13.67A9.4 9.4 0 0 1 12 21.4"/>
+        </g>
+      </g>
+      <g class="si_autoit_peak" fill="#2699fa">
+        <g>
+          <path d="M10.5 7.94C10.88 7.38 11.37 7.1 12 7.1S13.12 7.38 13.5 7.94L18.02 14.54C18.35 15.02 18.05 15.45 17.47 15.45H10.36Q10.1 15.45 10.25 15.23L11.43 13.54Q11.57 13.34 11.82 13.34H14.29L12 9.95L8.52 15.08Q8.27 15.45 7.8 15.45H6.53C5.95 15.45 5.65 15.02 5.98 14.54Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
