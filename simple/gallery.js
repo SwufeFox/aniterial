@@ -895,5 +895,6 @@ const simpleIcons = {
 "si_doordash":{"title":"DoorDash","slug":"doordash","hex":"FF3008","source":"https://www.doordash.com/about/","group":1,"jelly":"Tools"},
 "si_dota2":{"title":"Dota 2","slug":"dota2","hex":"BF2E1A","source":"https://commons.wikimedia.org/wiki/File:Dota_logo.svg","group":1,"jelly":"Stop"},
 "si_doubanread":{"title":"Douban Read","slug":"doubanread","hex":"24D2C8","source":"https://read.douban.com","license":{"type":"custom","url":"https://www.douban.com/about/legal#info_data"},"group":5,"jelly":"Image"},
-"si_dovecot":{"title":"Dovecot","slug":"dovecot","hex":"54BCAB","source":"https://commons.wikimedia.org/wiki/File:Dovecot_logo.svg","group":5,"jelly":"Activity"}
+"si_dovecot":{"title":"Dovecot","slug":"dovecot","hex":"54BCAB","source":"https://commons.wikimedia.org/wiki/File:Dovecot_logo.svg","group":5,"jelly":"Activity"},
+"si_dovetail":{"title":"Dovetail","slug":"dovetail","hex":"190041","source":"https://dovetail.com/help/press-kit","guidelines":"https://dovetail.com/help/press-kit","group":6,"jelly":"Workflow"}
 }

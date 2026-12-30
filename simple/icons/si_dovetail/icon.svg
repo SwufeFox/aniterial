@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dovetail" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dovetail_upper { --si_dovetail_motion: si_dovetail_seat; }
+    .si_dovetail_lower { --si_dovetail_motion: si_dovetail_catch; }
+    .si_dovetail_right { --si_dovetail_motion: si_dovetail_lock; }
+    .si_dovetail_load, .si_dovetail_replay { transform-origin: 0 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dovetail_load, svg.si_dovetail:hover .si_dovetail_replay {
+        animation: var(--si_dovetail_motion) 800ms cubic-bezier(.4,0,.23,1);
+      }
+      svg.si_dovetail:hover .si_dovetail_load { transform: none !important; }
+    }
+    @keyframes si_dovetail_seat {
+      0%, 54%, 91%, 100% { transform: none; }
+      15% { transform: translate(-1.45px,-1.35px) rotate(-8deg) scale(.82); }
+      32% { transform: translate(.16px,.32px) rotate(0deg) scale(1.04,.9); }
+      43% { transform: translate(-.15px,-.27px) rotate(0deg) scale(.98,1.04); }
+      65% { transform: translate(-.68px,-.5px) rotate(-3deg) scale(.94,1.03); }
+      78% { transform: translate(.07px,.09px) rotate(0deg) scale(1.01,.98); }
+    }
+    @keyframes si_dovetail_catch {
+      0%, 5%, 59%, 100% { transform: none; }
+      23% { transform: translate(-1.38px,1.45px) rotate(8deg) scale(.8); }
+      41% { transform: translate(.14px,-.3px) rotate(0deg) scale(1.05,.9); }
+      51% { transform: translate(-.18px,.21px) rotate(0deg) scale(.97,1.04); }
+      71% { transform: translate(-.53px,.57px) rotate(4deg) scale(.95,1.02); }
+      84% { transform: translate(.1px,-.11px) rotate(0deg) scale(1.02,.97); }
+    }
+    @keyframes si_dovetail_lock {
+      0%, 11%, 94%, 100% { transform: none; }
+      36% { transform: translate(2.42px,-1.4px) rotate(7deg) scale(.75); }
+      58% { transform: translate(-.48px,.28px) rotate(0deg) scale(.9,1.1); }
+      68% { transform: translate(.52px,-.3px) rotate(0deg) scale(1.07,.96); }
+      80% { transform: translate(-.14px,.08px) rotate(0deg) scale(.98,1.02); }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_dovetail_edge">
+      <path d="M-.66-4.76 Q0-5.09 .66-4.73 L4.06-2.78 Q4.62-2.46 4.62-1.82 V1.82 Q4.62 2.46 4.06 2.78 L1.11 4.48 C.61 4.77 0 4.4 0 3.83 V.56 Q0 .08-.43-.13 L-3.86-1.84 C-4.39-2.11-4.39-2.89-3.86-3.16Z"/>
+    </clipPath>
+    <g id="si_dovetail_fold" clip-path="url(#si_dovetail_edge)">
+      <path fill="#9B79FF" d="M-5-6H5V6H-5Z"/>
+      <path fill="#763DE5" d="M-1 .63 5-2.67V5H-1Z"/>
+    </g>
+  </defs>
+  <g class="si_dovetail_upper" transform="translate(6.55 6.36)">
+    <g class="si_dovetail_load">
+      <g class="si_dovetail_replay"><use href="#si_dovetail_fold"/></g>
+    </g>
+  </g>
+  <g class="si_dovetail_lower" transform="translate(6.55 17.64)">
+    <g class="si_dovetail_load">
+      <g class="si_dovetail_replay"><use href="#si_dovetail_fold"/></g>
+    </g>
+  </g>
+  <g class="si_dovetail_right" transform="translate(17.05 12)">
+    <g class="si_dovetail_load">
+      <g class="si_dovetail_replay"><use href="#si_dovetail_fold"/></g>
+    </g>
+  </g>
+</svg>
