@@ -430,5 +430,6 @@ const simpleIcons = {
 "si_betterstack":{"title":"Better Stack","slug":"betterstack","hex":"000000","source":"https://betterstack.com","group":8,"jelly":"Model"},
 "si_betterdiscord":{"title":"BetterDiscord","slug":"betterdiscord","hex":"3E82E5","source":"https://github.com/BetterDiscord/docs/blob/a6ba3a369c7149bdce099eca1df6330cc09ac472/static/branding/logo_small.svg","group":5,"jelly":"Monitor"},
 "si_bevy":{"title":"Bevy","slug":"bevy","hex":"232326","source":"https://github.com/bevyengine/bevy/blob/371c90f6faecf318ff66e3c6efa6f9f48781f63f/assets/branding/bevy_bird_simpleicons.svg","group":8,"jelly":"Code"},
-"si_bigcartel":{"title":"Big Cartel","slug":"bigcartel","hex":"222222","source":"https://www.bigcartel.com","group":8,"jelly":"Gem"}
+"si_bigcartel":{"title":"Big Cartel","slug":"bigcartel","hex":"222222","source":"https://www.bigcartel.com","group":8,"jelly":"Gem"},
+"si_bigbasket":{"title":"bigbasket","slug":"bigbasket","hex":"A5CD39","source":"https://www.bigbasket.com","group":4,"jelly":"Sprout"}
 }
