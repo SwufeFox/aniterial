@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_chakraui">
+  <style>
+    @keyframes si_chakraui_pulse {
+      0%,100% { transform: none }
+      21% { transform: translateY(-.35px) scale(.91,.95) }
+      33% { transform: scale(.97,1.095) }
+      43% { transform: translateY(.75px) scale(1.065,.885) }
+      58% { transform: translateY(-.22px) scale(.975,1.04) }
+      73% { transform: translateY(.12px) scale(1.018,.98) }
+      87% { transform: scale(.994,1.008) }
+    }
+    @keyframes si_chakraui_strike {
+      0%,100% { transform: none }
+      18% { transform: translate(1.12px,-2.05px) rotate(10deg) scale(.78,.69) }
+      27% { transform: rotate(6deg) scale(1.09,1.025) }
+      36% { transform: translate(-.85px,1.64px) rotate(4deg) scale(1.17,.8) }
+      53% { transform: translate(.26px,-.52px) rotate(-5deg) scale(.91,.985) }
+      67% { transform: translate(-.12px,.27px) rotate(2deg) scale(1.045,.96) }
+      83% { transform: rotate(-1deg) scale(.98,1.006) }
+    }
+    @keyframes si_chakraui_wave {
+      0%,15%,100% { transform: none }
+      29% { transform: translateY(-1.2px) rotate(-6deg) }
+      42% { transform: translateY(2.1px) rotate(5deg) }
+      58% { transform: translateY(-2.3px) rotate(-8deg) }
+      74% { transform: translateY(.8px) rotate(4deg) }
+      88% { transform: translateY(-.23px) rotate(-1deg) }
+    }
+    .si_chakraui_body, .si_chakraui_body > g,
+    .si_chakraui_bolt, .si_chakraui_bolt > g { transform-origin: 12px 12px }
+    .si_chakraui_tide, .si_chakraui_tide > g { transform-origin: 12px 16px }
+    .si_chakraui_body, svg.si_chakraui:hover .si_chakraui_body > g { animation: si_chakraui_pulse 740ms ease-in-out }
+    .si_chakraui_bolt, svg.si_chakraui:hover .si_chakraui_bolt > g { animation: si_chakraui_strike 760ms ease-in-out }
+    .si_chakraui_tide, svg.si_chakraui:hover .si_chakraui_tide > g { animation: si_chakraui_wave 800ms ease-in-out }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_chakraui g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_chakraui_hex">
+      <path d="M8.2 2.8H15.8C17 2.8 18.04 3.4 18.64 4.44L22.18 10.68Q22.93 12 22.18 13.32L18.64 19.56C18.04 20.6 17 21.2 15.8 21.2H8.2C7 21.2 5.96 20.6 5.36 19.56L1.82 13.32Q1.07 12 1.82 10.68L5.36 4.44C5.96 3.4 7 2.8 8.2 2.8Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_chakraui_body">
+    <g>
+      <g clip-path="url(#si_chakraui_hex)">
+        <path fill="#1BC694" d="M0 0H24V24H0Z"/>
+        <g class="si_chakraui_tide">
+          <g>
+            <path fill="#08A69B" d="M-2 20Q12 11.3 26 20V27H-2Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_chakraui_bolt">
+        <g>
+          <path fill="#fff" d="M11.56 4.99C11.8 4.6 12.38 4.76 12.38 5.22V9.36Q12.38 9.9 12.91 10L17.12 10.78C17.48 10.85 17.57 11.15 17.37 11.44L12.44 19.01C12.2 19.4 11.62 19.24 11.62 18.78V14.64Q11.62 14.1 11.09 14L6.88 13.22C6.52 13.15 6.43 12.85 6.63 12.56Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

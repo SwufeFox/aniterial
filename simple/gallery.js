@@ -581,5 +581,6 @@ const simpleIcons = {
 "si_cesium":{"title":"Cesium","slug":"cesium","hex":"6CADDF","source":"https://cesium.com/press/","group":5,"jelly":"Globe"},
 "si_chai":{"title":"Chai","slug":"chai","hex":"A30701","source":"https://github.com/simple-icons/simple-icons/issues/4983#issuecomment-796736373","group":1,"jelly":"Mention"},
 "si_chainguard":{"title":"Chainguard","slug":"chainguard","hex":"4445E7","source":"https://www.chainguard.dev","group":5,"jelly":"Approval"},
-"si_chainlink":{"title":"Chainlink","slug":"chainlink","hex":"375BD2","source":"https://chain.link/brand-assets","group":5,"jelly":"Link"}
+"si_chainlink":{"title":"Chainlink","slug":"chainlink","hex":"375BD2","source":"https://chain.link/brand-assets","group":5,"jelly":"Link"},
+"si_chakraui":{"title":"Chakra UI","slug":"chakraui","hex":"1BB2A9","source":"https://github.com/chakra-ui/chakra-ui/blob/e08025b359146d80ab46f1d35da82a11780c5316/media/logomark-colored.svg","group":5,"jelly":"Activity"}
 }
