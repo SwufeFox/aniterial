@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bsd" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bsd_b { --beat:0ms; --lift:-2.2px; transform-origin:4.6px 16.8px }
+    .si_bsd_s { --beat:100ms; --lift:-3px; transform-origin:11.9px 16.8px }
+    .si_bsd_d { --beat:200ms; --lift:-2.4px; transform-origin:19.25px 16.8px }
+    .si_bsd_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bsd_letter, svg.si_bsd:hover .si_bsd_replay {
+        animation:si_bsd_hop 570ms ease-in-out var(--beat), si_bsd_ink 600ms cubic-bezier(.45,0,.23,1) var(--beat)
+      }
+    }
+    @keyframes si_bsd_hop {
+      0%,100% { transform:none }
+      14% { transform:scale(1.025,.83) }
+      34% { transform:translateY(var(--lift)) scale(.95,1.1) }
+      45% { transform:translateY(var(--lift)) scale(1,.99) }
+      63% { transform:scale(1.025,.88) }
+      80% { transform:translateY(-.4px) scale(.99,1.04) }
+      92% { transform:scale(1,.985) }
+    }
+    @keyframes si_bsd_ink {
+      0%,10% { stroke-dashoffset:100 }
+      100% { stroke-dashoffset:0 }
+    }
+  </style>
+  <defs>
+    <path id="si_bsd_bowls" pathLength="100" d="M2.28 10.03C2.28 8.59 3.08 7.95 4.42 7.95C5.67 7.95 6.4 8.62 6.4 9.69C6.4 10.79 5.72 11.56 4.75 11.56C6.08 11.56 6.98 12.43 6.98 13.75C6.98 15.12 6.05 16.05 4.56 16.05H2.28Z"/>
+    <path id="si_bsd_spine" pathLength="100" d="M13.57 8.48C13.01 8.08 12.45 7.88 11.74 7.88C10.76 7.88 10.04 8.61 10.04 9.76C10.04 11.67 13.76 11.81 13.76 14.05C13.76 15.33 12.93 16.12 11.77 16.12C11.1 16.12 10.43 15.9 9.98 15.55"/>
+    <path id="si_bsd_bow" pathLength="100" d="M18.49 7.95C20.43 7.95 21.72 9.67 21.72 12C21.72 14.33 20.43 16.05 18.49 16.05H16.84V7.95Z"/>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g fill="none" stroke="#E61738" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_bsd_letter si_bsd_b">
+      <g class="si_bsd_replay">
+        <use href="#si_bsd_bowls"/>
+        <path d="M2.28 11.56H4.75"/>
+        <use href="#si_bsd_bowls" stroke="#FF4864" stroke-dasharray="9 41"/>
+      </g>
+    </g>
+    <g class="si_bsd_letter si_bsd_s">
+      <g class="si_bsd_replay">
+        <use href="#si_bsd_spine"/>
+        <use href="#si_bsd_spine" stroke="#FF4864" stroke-dasharray="7 86 7 0"/>
+      </g>
+    </g>
+    <g class="si_bsd_letter si_bsd_d">
+      <g class="si_bsd_replay">
+        <use href="#si_bsd_bow"/>
+        <use href="#si_bsd_bow" stroke="#FF4864" stroke-dasharray="9 31 9 51"/>
+      </g>
+    </g>
+  </g>
+</svg>
