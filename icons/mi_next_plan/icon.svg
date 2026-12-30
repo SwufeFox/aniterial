@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_next_plan" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_next_plan_bounce {
+      0%,96%,100% { transform: none }
+      14% { transform: scale(1.03,.94) }
+      41% { transform: scale(.967,1.036) }
+      58% { transform: translateY(.55px) scale(1.05,.9) }
+      72% { transform: scale(.976,1.046) }
+      85% { transform: scale(1.012,.982) }
+    }
+    @keyframes mi_next_plan_wave {
+      0%,96%,100% { transform: none }
+      22% { transform: rotate(9deg) translateY(.45px) }
+      54% { transform: rotate(-13deg) translateY(-.7px) }
+      71% { transform: rotate(7deg) translateY(.57px) }
+      85% { transform: rotate(-3deg) translateY(-.18px) }
+    }
+    @keyframes mi_next_plan_sweep {
+      0% { stroke-dashoffset: 87 }
+      12% { stroke-dashoffset: 82 }
+      23% { stroke-dashoffset: 63 }
+      31% { stroke-dashoffset: 42 }
+      39% { stroke-dashoffset: 22 }
+      48%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_next_plan_lead {
+      0% { transform: translate(-9.53px,1.14px) rotate(-104deg) scale(.54) }
+      12% { transform: translate(-9.21px,.69px) rotate(-96deg) scale(.62) }
+      23% { transform: translate(-7.44px,-1.04px) rotate(-74deg) scale(.77) }
+      31% { transform: translate(-4.43px,-1.87px) rotate(-45deg) scale(.88) }
+      39% { transform: translate(-1.75px,-1.28px) rotate(-20deg) scale(.96) }
+      48% { transform: translate(.17px,.27px) rotate(3deg) scale(1.03) }
+      54% { transform: translate(.39px,.41px) rotate(6deg) scale(1.09) }
+      66% { transform: translate(-.16px,-.15px) rotate(-3deg) scale(.93) }
+      80% { transform: translate(.04px,.03px) rotate(1deg) scale(1.02) }
+      95%,100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_next_plan_disc,svg.mi_next_plan:hover .mi_next_plan_disc > g { transform-origin: 12px 12px; animation: mi_next_plan_bounce .8s ease-in-out }
+      .mi_next_plan_tide,svg.mi_next_plan:hover .mi_next_plan_tide > g { transform-origin: 12px 12px; animation: mi_next_plan_wave .8s ease-in-out }
+      .mi_next_plan_arc,svg.mi_next_plan:hover .mi_next_plan_arc > g { animation: mi_next_plan_sweep .8s linear }
+      .mi_next_plan_tip,svg.mi_next_plan:hover .mi_next_plan_tip > g { transform-origin: 15.87px 11.43px; animation: mi_next_plan_lead .8s linear }
+      svg.mi_next_plan:hover .mi_next_plan_tip { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_next_plan_rim">
+      <circle cx="12" cy="12" r="10.2"/>
+    </clipPath>
+  </defs>
+  <g class="mi_next_plan_disc">
+    <g>
+      <g clip-path="url(#mi_next_plan_rim)">
+        <path fill="#22CA91" d="M1 1H23V23H1Z"/>
+        <g class="mi_next_plan_tide">
+          <g>
+            <path fill="#0BAD7C" d="M-2 20C5 16.8 7.6 19.25 12 19.25S19 16.8 26 20V26H-2Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_next_plan_arc" fill="none" stroke="#fff" stroke-width="2.22" stroke-linecap="round" stroke-dasharray="102 105">
+        <g>
+          <path pathLength="100" d="M5.85 13.95C6.54 11.35 8.83 9.55 11.43 9.55C13.65 9.55 15.46 10.6 16.72 12.35"/>
+        </g>
+      </g>
+      <g class="mi_next_plan_tip" fill="#fff">
+        <g>
+          <path d="M17.72 9.47C18.23 8.96 19.08 9.3 19.08 10.04V14.36Q19.08 15.27 18.17 15.27H13.85C13.12 15.27 12.77 14.42 13.29 13.9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
