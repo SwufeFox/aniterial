@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_roundabout_right" fill="none" stroke="#22CA91" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_roundabout_right_enter {
+      0% { transform: scale(1.14,.44) }
+      17% { transform: scale(.94,1.07) }
+      29% { transform: scale(1.04,.95) }
+      42%,100% { transform: none }
+    }
+    @keyframes mi_roundabout_right_turn {
+      0%,7% { stroke-dashoffset: 102; transform: scale(.92,1.04) }
+      28% { transform: scale(1.06,.93) }
+      42% { transform: scale(.98,1.035) }
+      52%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_roundabout_right_exit {
+      0%,52% { transform: scaleX(0) }
+      70% { transform: scaleX(1.05) }
+      81% { transform: scaleX(.93) }
+      91% { transform: scaleX(1.015) }
+      100% { transform: none }
+    }
+    @keyframes mi_roundabout_right_point {
+      0%,58% { transform: scale(0) }
+      72% { transform: scale(.95,1.18) }
+      83% { transform: scale(1.07,.9) }
+      92% { transform: scale(.985,1.035) }
+      100% { transform: none }
+    }
+    .mi_roundabout_right_stem { transform-origin: 8.5px 14.6px }
+    .mi_roundabout_right_ring { transform-origin: 8.5px 14.6px }
+    .mi_roundabout_right_arm { transform-origin: 13.85px 9.25px }
+    .mi_roundabout_right_tip { transform-origin: 21px 9.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      g.mi_roundabout_right_stem, svg.mi_roundabout_right:hover path.mi_roundabout_right_stem {
+        animation: mi_roundabout_right_enter .8s ease-in-out
+      }
+      g.mi_roundabout_right_ring, svg.mi_roundabout_right:hover path.mi_roundabout_right_ring {
+        animation: mi_roundabout_right_turn .8s cubic-bezier(.4,0,.6,1)
+      }
+      g.mi_roundabout_right_arm, svg.mi_roundabout_right:hover .mi_roundabout_right_arm > .mi_roundabout_right_replay {
+        animation: mi_roundabout_right_exit .8s ease-out
+      }
+      g.mi_roundabout_right_tip, svg.mi_roundabout_right:hover path.mi_roundabout_right_tip {
+        animation: mi_roundabout_right_point .8s ease-out
+      }
+    }
+    .mi_roundabout_right_replay { transform-origin: 13.85px 9.25px }
+  </style>
+  <g class="mi_roundabout_right_stem">
+    <path class="mi_roundabout_right_stem" d="M8.5 20.8V14.6"/>
+  </g>
+  <g class="mi_roundabout_right_ring">
+    <path class="mi_roundabout_right_ring" pathLength="100" stroke-dasharray="102 105" d="M8.5 14.6A5.35 5.35 0 1 1 13.85 9.25"/>
+  </g>
+  <g class="mi_roundabout_right_arm">
+    <g class="mi_roundabout_right_replay">
+      <path d="M13.85 9.25H20.5"/>
+      <g class="mi_roundabout_right_tip">
+        <path class="mi_roundabout_right_tip" stroke="#06AC79" d="M17.8 6.05 21 9.25 17.8 12.45"/>
+      </g>
+    </g>
+  </g>
+</svg>
