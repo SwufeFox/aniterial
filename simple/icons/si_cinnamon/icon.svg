@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cinnamon" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_cinnamon_frame { transform-origin: 12px 12px }
+    .si_cinnamon_far, .si_cinnamon_near { transform-origin: 10.9px 16.1px }
+    @keyframes si_cinnamon_spring {
+      0%, 100% { transform: none }
+      13% { transform: translateY(.55px) scale(1.052,.917) }
+      39% { transform: translateY(-.3px) scale(.97,1.045) }
+      62% { transform: translateY(.15px) scale(1.018,.98) }
+      82% { transform: scale(.995,1.007) }
+    }
+    @keyframes si_cinnamon_rise {
+      0% { transform: scale(1.04,.62) }
+      10% { transform: scale(1.07,.5) }
+      38% { transform: scale(.94,1.17) }
+      62% { transform: scale(1.015,.967) }
+      81% { transform: scale(.994,1.017) }
+      100% { transform: none }
+    }
+    @keyframes si_cinnamon_follow {
+      0% { transform: scale(1.07,.51) }
+      21% { transform: scale(1.11,.36) }
+      53% { transform: scale(.99,1.115) }
+      72% { transform: scale(1.025,.945) }
+      87% { transform: scale(.996,1.024) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cinnamon_load.si_cinnamon_frame, svg.si_cinnamon:hover .si_cinnamon_replay.si_cinnamon_frame {
+        animation: si_cinnamon_spring .74s ease-in-out
+      }
+      .si_cinnamon_load.si_cinnamon_far, svg.si_cinnamon:hover .si_cinnamon_replay.si_cinnamon_far {
+        animation: si_cinnamon_rise .75s ease-in-out
+      }
+      .si_cinnamon_load.si_cinnamon_near, svg.si_cinnamon:hover .si_cinnamon_replay.si_cinnamon_near {
+        animation: si_cinnamon_follow .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_cinnamon_horizon">
+      <circle cx="12" cy="12" r="9.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_cinnamon_load si_cinnamon_frame">
+    <g class="si_cinnamon_replay si_cinnamon_frame">
+      <g clip-path="url(#si_cinnamon_horizon)">
+        <g class="si_cinnamon_load si_cinnamon_far">
+          <g class="si_cinnamon_replay si_cinnamon_far">
+            <path fill="#F56520" d="M1 20.25 11.37 8.13Q12.23 7.13 12.83 8.29L13.39 9.38Q13.61 9.8 13.41 10.27L10.9 16.1H23V42H1Z"/>
+          </g>
+        </g>
+        <g class="si_cinnamon_load si_cinnamon_near">
+          <g class="si_cinnamon_replay si_cinnamon_near">
+            <path fill="#FF9825" d="M-30.54 64.26 10.9 16.1 16.08 10.08Q16.84 9.2 17.61 10.08L23 16.25V64.26Z"/>
+          </g>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="9.55" fill="none" stroke="#F56520" stroke-width="1.9"/>
+    </g>
+  </g>
+</svg>
