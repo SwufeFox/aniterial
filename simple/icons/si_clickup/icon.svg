@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_clickup" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_clickup_up, .si_clickup_up_replay { transform-origin: 12px 11.94px }
+    .si_clickup_arc, .si_clickup_arc_replay { transform-origin: 12px 22.4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_clickup_up, svg.si_clickup:hover .si_clickup_up_replay {
+        animation: si_clickup_launch 800ms cubic-bezier(.37,0,.26,1);
+      }
+      .si_clickup_arc, svg.si_clickup:hover .si_clickup_arc_replay {
+        animation: si_clickup_spring 800ms cubic-bezier(.36,0,.32,1);
+      }
+    }
+    @keyframes si_clickup_spring {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.45px) scale(1.06,.77) }
+      36% { transform: translateY(-.72px) scale(.94,1.035) }
+      53% { transform: translateY(.32px) scale(1.035,.915) }
+      69% { transform: translateY(-.18px) scale(.986,1.023) }
+      84% { transform: translateY(.07px) scale(1.006,.988) }
+    }
+    @keyframes si_clickup_launch {
+      0%, 4%, 96%, 100% { transform: none }
+      20% { transform: translateY(1.85px) scale(1.068,.82); animation-timing-function: cubic-bezier(.32,0,.35,1) }
+      37% { transform: translateY(-.48px) scale(.95,1.005) }
+      45% { transform: translateY(-1.52px) scale(.968,.904) }
+      61% { transform: translateY(.66px) scale(1.034,.953) }
+      76% { transform: translateY(-.27px) scale(.985,1.017) }
+      87% { transform: translateY(.1px) scale(1.006,.991) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_clickup_peak">
+      <path d="M3.48 8.29 10.26 2.4C11.26 1.53 12.74 1.53 13.74 2.4L20.52 8.29A2.084 2.084 0 0 1 17.78 11.43L12.62 6.97Q12 6.43 11.38 6.97L6.22 11.43A2.084 2.084 0 0 1 3.48 8.29Z"/>
+    </clipPath>
+    <clipPath id="si_clickup_bow">
+      <path d="M5.55 15.17C7.36 17.25 9.52 18.24 12 18.24S16.64 17.25 18.45 15.17A2.078 2.078 0 0 1 21.59 17.89C19.05 20.83 15.72 22.4 12 22.4S4.95 20.83 2.41 17.89A2.078 2.078 0 0 1 5.55 15.17Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_clickup_up">
+    <g class="si_clickup_up_replay">
+      <g clip-path="url(#si_clickup_peak)">
+        <path fill="#FFA52F" d="M1 0H23V13H1Z"/>
+        <path fill="#FF456B" d="M1 0H9C13 1.7 14.2 4.8 11 7.5L9 13H1Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_clickup_arc">
+    <g class="si_clickup_arc_replay">
+      <g clip-path="url(#si_clickup_bow)">
+        <path fill="#299AFF" d="M0 13H24V24H0Z"/>
+        <path fill="#9164FA" d="M0 13H12.3C13.9 18.2 12.3 21.5 7 23H0Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

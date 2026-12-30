@@ -628,5 +628,6 @@ const simpleIcons = {
 "si_claudecode":{"title":"Claude Code","slug":"claudecode","hex":"D97757","source":"https://code.claude.com","group":2,"jelly":"Tools"},
 "si_clerk":{"title":"Clerk","slug":"clerk","hex":"6C47FF","source":"https://clerk.com","group":5,"jelly":"Search"},
 "si_clevercloud":{"title":"Clever Cloud","slug":"clevercloud","hex":"171C36","source":"https://www.clever-cloud.com","group":5,"jelly":"Gem"},
-"si_clickhouse":{"title":"ClickHouse","slug":"clickhouse","hex":"FFCC01","source":"https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg","group":3,"jelly":"Board"}
+"si_clickhouse":{"title":"ClickHouse","slug":"clickhouse","hex":"FFCC01","source":"https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg","group":3,"jelly":"Board"},
+"si_clickup":{"title":"ClickUp","slug":"clickup","hex":"7B68EE","source":"https://clickup.com/brand","group":5,"jelly":"PartyPopper"}
 }
