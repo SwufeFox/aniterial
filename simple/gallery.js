@@ -406,5 +406,6 @@ const simpleIcons = {
 "si_barmenia":{"title":"Barmenia","slug":"barmenia","hex":"009FE3","source":"https://barmenia.de","group":5,"jelly":"Home"},
 "si_baseui":{"title":"Base UI","slug":"baseui","hex":"EDEDED","source":"https://base-ui.com","group":8,"jelly":"Model"},
 "si_basecamp":{"title":"Basecamp","slug":"basecamp","hex":"1D2D35","source":"https://basecamp.com/about/press","group":5,"jelly":"Sprout"},
-"si_baserow":{"title":"Baserow","slug":"baserow","hex":"5190EF","source":"https://baserow.io","group":5,"jelly":"Table"}
+"si_baserow":{"title":"Baserow","slug":"baserow","hex":"5190EF","source":"https://baserow.io","group":5,"jelly":"Table"},
+"si_basicattentiontoken":{"title":"Basic Attention Token","slug":"basicattentiontoken","hex":"80247B","source":"https://brave.com/media-assets","aliases":{"aka":["BAT"]},"group":7,"jelly":"Model"}
 }
