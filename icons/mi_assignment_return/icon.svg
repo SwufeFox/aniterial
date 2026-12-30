@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_assignment_return" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_assignment_return_board { transform-origin: 12px 13px }
+    .mi_assignment_return_clip { transform-origin: 12px 6.6px }
+    .mi_assignment_return_arrow { transform-origin: 12px 14px }
+    .mi_assignment_return_board.mi_assignment_return_load,
+    svg.mi_assignment_return:hover .mi_assignment_return_board.mi_assignment_return_replay {
+      animation: mi_assignment_return_kick .8s cubic-bezier(.32,0,.28,1)
+    }
+    .mi_assignment_return_clip.mi_assignment_return_load,
+    svg.mi_assignment_return:hover .mi_assignment_return_clip.mi_assignment_return_replay {
+      animation: mi_assignment_return_press .8s cubic-bezier(.3,0,.27,1)
+    }
+    .mi_assignment_return_arrow.mi_assignment_return_load,
+    svg.mi_assignment_return:hover .mi_assignment_return_arrow.mi_assignment_return_replay {
+      animation: mi_assignment_return_swipe .8s cubic-bezier(.27,0,.22,1)
+    }
+    @keyframes mi_assignment_return_kick {
+      0%, 100% { transform: none }
+      21% { transform: translate(.38px,.25px) rotate(2.5deg) scale(1.035,.96) }
+      36% { transform: translate(.56px,0) rotate(1deg) }
+      49% { transform: translate(-.76px,.12px) rotate(-3deg) scale(.972,1.012) }
+      68% { transform: translate(.34px,.08px) rotate(1.4deg) scale(1.016,.985) }
+      84% { transform: translateX(-.11px) rotate(-.45deg) }
+    }
+    @keyframes mi_assignment_return_press {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.62px) scale(1.06,.85) }
+      30% { transform: translateY(-.1px) scale(.965,1.03) }
+      43% { transform: translate(-.32px,.13px) rotate(-2deg) }
+      56% { transform: translate(.48px,.26px) rotate(3deg) scale(1.025,.94) }
+      72% { transform: translate(-.16px,-.06px) rotate(-1deg) scale(.99,1.02) }
+      88% { transform: translate(.06px,.05px) rotate(.4deg) }
+    }
+    @keyframes mi_assignment_return_swipe {
+      0%, 8%, 100% { transform: none }
+      25% { transform: translateX(2.15px) scale(.79,1.04); animation-timing-function: cubic-bezier(.5,0,.75,.6) }
+      36% { transform: translateX(-.9px) scale(1.16,.91); animation-timing-function: ease-out }
+      43% { transform: translateX(-2.2px) scale(.8,1.08) }
+      62% { transform: translateX(.7px) scale(1.035,.965) }
+      78% { transform: translateX(-.23px) scale(.98,1.017) }
+      91% { transform: translateX(.07px) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_assignment_return g { animation: none !important }
+    }
+  </style>
+  <g class="mi_assignment_return_board mi_assignment_return_load">
+    <g class="mi_assignment_return_board mi_assignment_return_replay">
+      <rect x="3" y="4" width="18" height="18" rx="3" fill="#22CA91"/>
+      <g class="mi_assignment_return_clip mi_assignment_return_load">
+        <g class="mi_assignment_return_clip mi_assignment_return_replay">
+          <path fill="#009B64" d="M8.4 3.55H9.18C9.5 2.25 10.62 1.35 12 1.35S14.5 2.25 14.82 3.55H15.6A1.55 1.55 0 0 1 15.6 6.65H8.4A1.55 1.55 0 0 1 8.4 3.55Z"/>
+          <circle cx="12" cy="4.25" r="1" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="mi_assignment_return_arrow mi_assignment_return_load">
+        <g class="mi_assignment_return_arrow mi_assignment_return_replay">
+          <path fill="#FFF" d="M6.46 13.16 10.68 9.19C11.36 8.55 12.46 9.04 12.46 9.97V12.1H16.45C17.44 12.1 17.98 12.83 17.98 14S17.44 15.9 16.45 15.9H12.46V18.03C12.46 18.96 11.36 19.45 10.68 18.81L6.46 14.84C5.97 14.38 5.97 13.62 6.46 13.16Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

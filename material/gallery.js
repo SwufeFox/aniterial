@@ -2024,5 +2024,6 @@ const gallery = {
   "mi_assignment": [2, "assignment"],
   "mi_assignment_add": [2, "assignment_add"],
   "mi_assignment_ind": [2, "assignment_ind"],
-  "mi_assignment_late": [2, "assignment_late"]
+  "mi_assignment_late": [2, "assignment_late"],
+  "mi_assignment_return": [2, "assignment_return"]
 }
