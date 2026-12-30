@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_agentskills" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_agentskills_join {
+      0% { transform:translateX(1.85px) scaleY(.83) }
+      62% { transform:translateX(-.32px) scaleY(1.025) }
+      82% { transform:translateX(.09px) scaleY(.992) }
+      100% { transform:none }
+    }
+    @keyframes si_agentskills_settle {
+      0% { transform:scale(.88) }
+      19% { transform:scale(.86,.82) }
+      45% { transform:scale(.94,.97) }
+      58% { transform:scale(1.065,.93) }
+      73% { transform:scale(.976,1.046) }
+      87% { transform:scale(1.014,.984) }
+      100% { transform:none }
+    }
+    @keyframes si_agentskills_pulse {
+      0%,20% { transform:scale(.76) }
+      47% { transform:scale(1) }
+      57% { transform:scale(.93); fill:#9d80ff }
+      73% { transform:scale(1.095); fill:#c3acff }
+      89% { transform:scale(.972); fill:#a286ff }
+      100% { transform:none; fill:#a286ff }
+    }
+    .si_agentskills_frame { --si_agentskills_motion:si_agentskills_settle .8s ease-in-out }
+    .si_agentskills_panels { --si_agentskills_motion:si_agentskills_join .37s ease-in-out var(--si_agentskills_wait,0s) backwards }
+    .si_agentskills_center { --si_agentskills_motion:si_agentskills_pulse .8s ease-in-out }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_agentskills_play, svg.si_agentskills:hover .si_agentskills_replay {
+        transform-origin:12px 12px;
+        animation:var(--si_agentskills_motion)
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_agentskills_facet" d="M21.05 6.77Q21.25 7.12 21.25 7.52V16.48Q21.25 17.06 20.88 17.46L18.08 15.75V8.49Z"/>
+  </defs>
+  <g class="si_agentskills_frame">
+    <g class="si_agentskills_play">
+      <g class="si_agentskills_replay">
+        <g class="si_agentskills_panels">
+          <g class="si_agentskills_play">
+            <use class="si_agentskills_replay" href="#si_agentskills_facet" fill="#805cde"/>
+          </g>
+          <g transform="rotate(180 12 12)">
+            <g class="si_agentskills_play">
+              <use class="si_agentskills_replay" href="#si_agentskills_facet" fill="#805cde"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_agentskills_panels" style="--si_agentskills_wait:65ms">
+          <g transform="rotate(60 12 12)">
+            <g class="si_agentskills_play">
+              <use class="si_agentskills_replay" href="#si_agentskills_facet" fill="#906cec"/>
+            </g>
+          </g>
+          <g transform="rotate(240 12 12)">
+            <g class="si_agentskills_play">
+              <use class="si_agentskills_replay" href="#si_agentskills_facet" fill="#8965e9"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_agentskills_panels" style="--si_agentskills_wait:130ms">
+          <g transform="rotate(120 12 12)">
+            <g class="si_agentskills_play">
+              <use class="si_agentskills_replay" href="#si_agentskills_facet" fill="#8965e9"/>
+            </g>
+          </g>
+          <g transform="rotate(300 12 12)">
+            <g class="si_agentskills_play">
+              <use class="si_agentskills_replay" href="#si_agentskills_facet" fill="#9472f2"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_agentskills_center" fill="#a286ff">
+          <g class="si_agentskills_play">
+            <g class="si_agentskills_replay">
+              <path d="M11.6 3.87Q12 3.64 12.4 3.87L18.84 7.59Q19.24 7.82 19.24 8.28V15.72Q19.24 16.18 18.84 16.41L12.4 20.13Q12 20.36 11.6 20.13L5.16 16.41Q4.76 16.18 4.76 15.72V8.28Q4.76 7.82 5.16 7.59Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

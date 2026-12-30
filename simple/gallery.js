@@ -164,5 +164,6 @@ const simpleIcons = {
 "si_afdian":{"title":"AFDIAN","slug":"afdian","hex":"946CE6","source":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","guidelines":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","aliases":{"loc":{"zh-CN":"爱发电"}},"group":6,"jelly":"Code"},
 "si_affine":{"title":"AFFiNE","slug":"affine","hex":"1E96EB","source":"https://affine.pro","group":5,"jelly":"Monitor"},
 "si_afterpay":{"title":"Afterpay","slug":"afterpay","hex":"B2FCE4","source":"https://www.afterpay.com/en-AU/business/resources/marketing/logos","guidelines":"https://www.afterpay.com/en-AU/business/resources/marketing/brand-tools/brand-guidelines","group":4,"jelly":"Repost"},
-"si_aftership":{"title":"AfterShip","slug":"aftership","hex":"FF6B2B","source":"https://www.aftership.com","group":2,"jelly":"Flame"}
+"si_aftership":{"title":"AfterShip","slug":"aftership","hex":"FF6B2B","source":"https://www.aftership.com","group":2,"jelly":"Flame"},
+"si_agentskills":{"title":"Agent Skills","slug":"agentskills","hex":"000000","source":"https://github.com/agentskills/agentskills/blob/5d4c1fda3f786fff826c7f56b6cb3341e7f3a911/docs/favicon.svg","group":8,"jelly":"Agent"}
 }
