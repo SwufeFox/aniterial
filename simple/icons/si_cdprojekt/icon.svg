@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cdprojekt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_cdprojekt_bowl, .si_cdprojekt_bowlReplay { transform-origin: 15.5px 15.5px }
+    .si_cdprojekt_curl, .si_cdprojekt_curlReplay { transform-origin: 12.5px 6.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cdprojekt_bowl, svg.si_cdprojekt:hover .si_cdprojekt_bowlReplay { animation: si_cdprojekt_press .8s ease-in-out }
+      .si_cdprojekt_ink, svg.si_cdprojekt:hover .si_cdprojekt_inkReplay { animation: si_cdprojekt_write .8s linear }
+      .si_cdprojekt_curl, svg.si_cdprojekt:hover .si_cdprojekt_curlReplay { animation: si_cdprojekt_lift .8s ease-in-out }
+    }
+    @keyframes si_cdprojekt_press {
+      0% { transform: translate(-4px,1px) scale(.22,.18) }
+      26% { transform: translate(-.3px,0) scale(1.08,.87) }
+      42% { transform: scale(.96,1.055) }
+      59% { transform: scale(1.025,.975) }
+      76% { transform: scale(.991,1.009) }
+      91%,100% { transform: none }
+    }
+    @keyframes si_cdprojekt_write {
+      0%,14% { stroke-dashoffset: 112; opacity: 0 }
+      17% { stroke-dashoffset: 107; opacity: 1 }
+      34% { stroke-dashoffset: 74 }
+      51% { stroke-dashoffset: 31 }
+      70%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_cdprojekt_lift {
+      0%,20% { transform: rotate(8deg) scale(.86,.91) }
+      43% { transform: rotate(4deg) scale(1.024,.97) }
+      64% { transform: rotate(-3.4deg) scale(.99,1.018) }
+      79% { transform: rotate(2.3deg) scale(1.01,.99) }
+      91% { transform: rotate(-.85deg) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <mask id="si_cdprojekt_sweep" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_cdprojekt_ink">
+        <g class="si_cdprojekt_inkReplay">
+          <path d="M12 16.25C7.5 18.35 3.25 15.5 3.25 11.3S6.4 5.03 10 5C14.45 4.96 17.6 5.06 20.25 2.45" pathLength="100" fill="none" stroke="white" stroke-width="5.2" stroke-linecap="round" stroke-dasharray="104 130"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_cdprojekt_bowl">
+    <g class="si_cdprojekt_bowlReplay">
+      <path fill="#df1236" fill-rule="evenodd" d="M11.2 8.5H15.2C19.45 8.5 22.45 11.27 22.45 15.4C22.45 19.45 19.29 22.3 15.2 22.3H11.2C10.14 22.3 9.45 21.6 9.45 20.55V10.25C9.45 9.2 10.14 8.5 11.2 8.5ZM12.9 11.55V19.25H15.02C17.42 19.25 18.92 17.72 18.92 15.4S17.42 11.55 15.02 11.55Z"/>
+    </g>
+  </g>
+  <g class="si_cdprojekt_curl">
+    <g class="si_cdprojekt_curlReplay">
+      <path mask="url(#si_cdprojekt_sweep)" fill="#ff405c" d="M1.55 11.3C1.55 6.64 5.16 3.3 9.86 3.3C12.01 3.3 13.62 3.96 15.57 3.62C17.08 3.36 18.22 2.78 19.21 1.83C20.43 .66 22.11 2.18 20.9 3.63C18.99 5.92 14.68 6.18 10.02 6.7C7.12 7.02 4.96 8.51 4.96 11.3C4.96 13.93 6.95 15.56 9.4 15.56C10.52 15.56 11.26 15.32 12.02 14.99C12.58 14.75 12.9 15.05 12.9 15.57V17.05C12.9 18.18 11.09 18.93 9.17 18.93C4.84 18.93 1.55 15.66 1.55 11.3Z"/>
+    </g>
+  </g>
+</svg>
