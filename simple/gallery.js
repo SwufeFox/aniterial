@@ -439,5 +439,6 @@ const simpleIcons = {
 "si_binance":{"title":"Binance","slug":"binance","hex":"F0B90B","source":"https://binance.com","group":3,"jelly":"Coin"},
 "si_biolink":{"title":"Bio Link","slug":"biolink","hex":"000000","source":"https://bio.link","group":8,"jelly":"Link"},
 "si_bioconductor":{"title":"Bioconductor","slug":"bioconductor","hex":"1A81C2","source":"https://github.com/Bioconductor/BiocStickers/blob/2e3af2dd45ce43e18110c91b687ebcb996cffae9/Bioconductor/Bioconductor-note.svg","guidelines":"https://bioconductor.org/about/logo/","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Connect"},
-"si_biome":{"title":"Biome","slug":"biome","hex":"60A5FA","source":"https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg","aliases":{"old":["Rome"]},"group":5,"jelly":"Globe"}
+"si_biome":{"title":"Biome","slug":"biome","hex":"60A5FA","source":"https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg","aliases":{"old":["Rome"]},"group":5,"jelly":"Globe"},
+"si_bisecthosting":{"title":"BisectHosting","slug":"bisecthosting","hex":"0D1129","source":"https://www.bisecthosting.com","group":5,"jelly":"Memory"}
 }
