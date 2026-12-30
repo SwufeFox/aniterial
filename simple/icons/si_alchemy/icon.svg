@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_alchemy" width="128" height="128" viewBox="0 0 24 24" fill="#238FF6">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_alchemy .si_alchemy_wheel, svg.si_alchemy:hover .si_alchemy_wheel > g {
+        transform-origin: 12px 14.55px;
+        animation: si_alchemy_turn .8s cubic-bezier(.4,0,.24,1);
+      }
+      svg.si_alchemy .si_alchemy_band, svg.si_alchemy:hover .si_alchemy_band > g {
+        transform-origin: 15.47px 18.86px;
+        animation: si_alchemy_lock .68s ease-in-out var(--si_alchemy_lag, 0s);
+      }
+      svg.si_alchemy .si_alchemy_shine, svg.si_alchemy:hover .si_alchemy_shine > g {
+        transform-origin: 12.47px 19.28px;
+        animation: si_alchemy_flash .8s ease-in-out;
+      }
+    }
+    @keyframes si_alchemy_turn {
+      0%, 96%, 100% { transform: translateY(0) rotate(0) scale(1) }
+      13% { transform: translateY(.38px) rotate(4deg) scale(.96,.87) }
+      38% { transform: translateY(-2.02px) rotate(-48deg) scale(.85,.84) }
+      64% { transform: translateY(.3px) rotate(3.6deg) scale(1.016,.944) }
+      79% { transform: translateY(-.17px) rotate(-1.6deg) scale(.988,1.025) }
+    }
+    @keyframes si_alchemy_lock {
+      0%, 100% { transform: translateY(0) rotate(0) scale(1) }
+      38% { transform: translateY(1.24px) rotate(7deg) scale(.79,.93) }
+      66% { transform: translateY(-.08px) rotate(-.9deg) scale(1.006,.96) }
+      83% { transform: translateY(.21px) rotate(.72deg) scale(.986,1.035) }
+    }
+    @keyframes si_alchemy_flash {
+      0%, 98%, 100% { transform: translateX(0) scale(1) }
+      37% { transform: translateX(1.38px) scale(.36) }
+      63% { transform: translateX(-.18px) scale(1.2,1.06) }
+      80% { transform: translateX(.23px) scale(.87,.93) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_alchemy_wheel">
+    <g>
+      <g transform="rotate(120 12 14.55)">
+        <g class="si_alchemy_band">
+          <g>
+            <path d="M8.55 19.75 10.03 17.18Q10.26 16.78 10.73 16.78H20.22Q20.68 16.78 20.91 17.18L22.4 19.75A.8.8 0 0 1 21.71 20.95H9.24A.8.8 0 0 1 8.55 19.75Z"/>
+            <path fill="#84E4FF" d="M10.73 16.78H20.22Q20.68 16.78 20.91 17.18L22.4 19.75Z"/>
+            <g class="si_alchemy_shine">
+              <g>
+                <path d="M11.48 19.28h1.98" fill="none" stroke="white" stroke-width="1.06" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_alchemy_band" style="--si_alchemy_lag:.055s">
+        <g>
+          <path d="M8.55 19.75 10.03 17.18Q10.26 16.78 10.73 16.78H20.22Q20.68 16.78 20.91 17.18L22.4 19.75A.8.8 0 0 1 21.71 20.95H9.24A.8.8 0 0 1 8.55 19.75Z"/>
+          <path fill="#84E4FF" d="M8.55 19.75 10.03 17.18Q10.26 16.78 10.73 16.78H20.22Z"/>
+        </g>
+      </g>
+      <g transform="rotate(240 12 14.55)">
+        <g class="si_alchemy_band" style="--si_alchemy_lag:.11s">
+          <g>
+            <path d="M8.55 19.75 10.03 17.18Q10.26 16.78 10.73 16.78H20.22Q20.68 16.78 20.91 17.18L22.4 19.75A.8.8 0 0 1 21.71 20.95H9.24A.8.8 0 0 1 8.55 19.75Z"/>
+            <path fill="#84E4FF" d="M8.55 19.75 10.03 17.18Q10.26 16.78 10.73 16.78H20.22Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
