@@ -742,5 +742,6 @@ const simpleIcons = {
 "si_couchbase":{"title":"Couchbase","slug":"couchbase","hex":"EA2328","source":"https://www.couchbase.com","group":1,"jelly":"Stop"},
 "si_counterstrike":{"title":"Counter-Strike","slug":"counterstrike","hex":"000000","source":"https://www.counter-strike.net","group":8,"jelly":"Target"},
 "si_countingworkspro":{"title":"CountingWorks PRO","slug":"countingworkspro","hex":"2E3084","source":"https://www.countingworks.com/blog","group":5,"jelly":"Workflow"},
-"si_coursera":{"title":"Coursera","slug":"coursera","hex":"0056D2","source":"https://about.coursera.org/press","group":5,"jelly":"Connect"}
+"si_coursera":{"title":"Coursera","slug":"coursera","hex":"0056D2","source":"https://about.coursera.org/press","group":5,"jelly":"Connect"},
+"si_coveralls":{"title":"Coveralls","slug":"coveralls","hex":"3F5767","source":"https://coveralls.io","group":5,"jelly":"Star"}
 }

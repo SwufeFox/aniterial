@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_coveralls" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_coveralls_plate,.si_coveralls_stamp { transform-origin:12px 12px }
+    .si_coveralls_gold { transform-origin:12px 16px }
+    @keyframes si_coveralls_stamp {
+      0% { transform:translateY(-2.6px) rotate(-29deg) scale(.5); animation-timing-function:ease-out }
+      19% { transform:translateY(-1.7px) rotate(-13deg) scale(.79,.88); animation-timing-function:ease-in }
+      32% { transform:translateY(.15px) rotate(-2deg) scale(.96,1.07) }
+      39% { transform:translateY(1.35px) scale(1.11,.77) }
+      55% { transform:translateY(-.35px) rotate(4deg) scale(.96,1.05) }
+      70% { transform:translateY(.18px) rotate(-1.8deg) scale(1.023,.97) }
+      85% { transform:rotate(.6deg) scale(.995,1.01) }
+      100% { transform:none }
+    }
+    @keyframes si_coveralls_plate {
+      0%,34% { transform:none }
+      44% { transform:translateY(.68px) rotate(3.2deg) scale(1.04,.91) }
+      61% { transform:translateY(-.23px) rotate(-2.5deg) scale(.978,1.026) }
+      79% { transform:rotate(1deg) scale(1.008,.99) }
+      100% { transform:none }
+    }
+    @keyframes si_coveralls_gold {
+      0%,31% { transform:translateY(1.15px) rotate(-5deg) }
+      45% { transform:translateY(-1.13px) rotate(8deg) }
+      63% { transform:translateY(.58px) rotate(-6deg) }
+      82% { transform:translateY(-.18px) rotate(2deg) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_coveralls_plate.si_coveralls_load,svg.si_coveralls:hover .si_coveralls_plate.si_coveralls_replay { animation:si_coveralls_plate .8s ease-in-out }
+      .si_coveralls_stamp.si_coveralls_load,svg.si_coveralls:hover .si_coveralls_stamp.si_coveralls_replay { animation:si_coveralls_stamp .8s ease-in-out }
+      .si_coveralls_gold.si_coveralls_load,svg.si_coveralls:hover .si_coveralls_gold.si_coveralls_replay { animation:si_coveralls_gold .8s ease-in-out }
+      svg.si_coveralls:hover .si_coveralls_load { transform:none!important }
+    }
+  </style>
+  <defs>
+    <path id="si_coveralls_shape" d="M11.18 5.04Q12 3.33 12.82 5.04L14.34 8.62Q14.53 9.08 15.09 9.1L18.87 9.22C19.87 9.26 20.12 10.17 19.32 10.84L16.34 13.27Q15.9 13.61 16.06 14.2L17.13 17.97C17.46 19.14 16.71 19.72 15.69 19.1L12.51 17.12Q12 16.79 11.49 17.12L8.31 19.1C7.29 19.72 6.54 19.14 6.87 17.97L7.94 14.2Q8.1 13.61 7.66 13.27L4.68 10.84C3.88 10.17 4.13 9.26 5.13 9.22L8.91 9.1Q9.47 9.08 9.66 8.62Z"/>
+    <clipPath id="si_coveralls_edge"><use href="#si_coveralls_shape"/></clipPath>
+  </defs>
+  <g class="si_coveralls_plate si_coveralls_load">
+    <g class="si_coveralls_plate si_coveralls_replay">
+      <rect x="1.8" y="1.8" width="20.4" height="20.4" rx="2.8" fill="#20788d"/>
+      <g class="si_coveralls_stamp si_coveralls_load">
+        <g class="si_coveralls_stamp si_coveralls_replay">
+          <use href="#si_coveralls_shape" fill="#fff"/>
+          <g clip-path="url(#si_coveralls_edge)">
+            <g class="si_coveralls_gold si_coveralls_load">
+              <g class="si_coveralls_gold si_coveralls_replay">
+                <path fill="#ffc447" d="M3 14C7.7 19.25 9 14.36 12.64 15.96S17 18.12 21 14V23H3Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
