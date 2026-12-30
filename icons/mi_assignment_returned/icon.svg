@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_assignment_returned" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_assignment_returned_board, .mi_assignment_returned_board > g { transform-origin: 12px 22px }
+    .mi_assignment_returned_clip, .mi_assignment_returned_clip > g { transform-origin: 12px 6.5px }
+    .mi_assignment_returned_arrow, .mi_assignment_returned_arrow > g { transform-origin: 12px 18.5px }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_assignment_returned_board, svg.mi_assignment_returned:hover .mi_assignment_returned_board > g {
+        animation: mi_assignment_returned_catch .8s ease-in-out;
+      }
+      .mi_assignment_returned_clip, svg.mi_assignment_returned:hover .mi_assignment_returned_clip > g {
+        animation: mi_assignment_returned_press .8s ease-in-out;
+      }
+      .mi_assignment_returned_arrow, svg.mi_assignment_returned:hover .mi_assignment_returned_arrow > g {
+        animation: mi_assignment_returned_drop .8s ease-in-out;
+      }
+    }
+
+    @keyframes mi_assignment_returned_drop {
+      0%, 93%, 100% { transform: none }
+      20% { transform: translateY(-1.95px) scale(1.06,.88); animation-timing-function: cubic-bezier(.44,0,.86,.58) }
+      36% { transform: translateY(1.25px) scale(.9,1.12) }
+      44% { transform: translateY(1.25px) scale(1.14,.81) }
+      61% { transform: translateY(-.55px) scale(.96,1.02) }
+      76% { transform: translateY(.21px) scale(1.025,.97) }
+    }
+    @keyframes mi_assignment_returned_catch {
+      0%, 34%, 91%, 100% { transform: none }
+      46% { transform: translateY(.36px) scale(1.044,.95) }
+      62% { transform: scale(.987,1.006) }
+      77% { transform: scale(1.008,.992) }
+    }
+    @keyframes mi_assignment_returned_press {
+      0%, 36%, 95%, 100% { transform: none }
+      10% { transform: translateY(.33px) scale(1.04,.86) }
+      23% { transform: translateY(-.16px) scale(.98,1.01) }
+      52% { transform: translateY(.53px) scale(1.065,.9) }
+      68% { transform: translateY(-.14px) scale(.975,1.005) }
+      81% { transform: translateY(.09px) scale(1.01,.98) }
+    }
+  </style>
+  <g class="mi_assignment_returned_board">
+    <g>
+      <rect x="3" y="4" width="18" height="18" rx="3" fill="#339CFF"/>
+      <g class="mi_assignment_returned_clip">
+        <g>
+          <path fill="#0876EA" d="M8.25 3.5H9.2C9.52 2.22 10.64 1.35 12 1.35S14.48 2.22 14.8 3.5H15.75A1.5 1.5 0 0 1 15.75 6.5H8.25A1.5 1.5 0 0 1 8.25 3.5Z"/>
+          <circle cx="12" cy="4.15" r="1.05" fill="#fff"/>
+        </g>
+      </g>
+      <g class="mi_assignment_returned_arrow">
+        <g>
+          <path fill="#fff" d="M10.9 8.85H13.1Q14.1 8.85 14.1 9.85V13H16.15C16.9 13 17.23 13.9 16.7 14.43L12.7 18.2Q12 18.86 11.3 18.2L7.3 14.43C6.77 13.9 7.1 13 7.85 13H9.9V9.85Q9.9 8.85 10.9 8.85Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

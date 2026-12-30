@@ -2025,5 +2025,6 @@ const gallery = {
   "mi_assignment_add": [2, "assignment_add"],
   "mi_assignment_ind": [2, "assignment_ind"],
   "mi_assignment_late": [2, "assignment_late"],
-  "mi_assignment_return": [2, "assignment_return"]
+  "mi_assignment_return": [2, "assignment_return"],
+  "mi_assignment_returned": [2, "assignment_returned"]
 }
