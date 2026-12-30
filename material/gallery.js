@@ -2132,5 +2132,6 @@ const gallery = {
   "mi_find_replace": [1, "find_replace"],
   "mi_loupe": [1, "loupe"],
   "mi_manage_search": [1, "manage_search"],
-  "mi_troubleshoot": [1, "troubleshoot"]
+  "mi_troubleshoot": [1, "troubleshoot"],
+  "mi_youtube_searched_for": [1, "youtube_searched_for"]
 }
