@@ -583,5 +583,6 @@ const simpleIcons = {
 "si_chainguard":{"title":"Chainguard","slug":"chainguard","hex":"4445E7","source":"https://www.chainguard.dev","group":5,"jelly":"Approval"},
 "si_chainlink":{"title":"Chainlink","slug":"chainlink","hex":"375BD2","source":"https://chain.link/brand-assets","group":5,"jelly":"Link"},
 "si_chakraui":{"title":"Chakra UI","slug":"chakraui","hex":"1BB2A9","source":"https://github.com/chakra-ui/chakra-ui/blob/e08025b359146d80ab46f1d35da82a11780c5316/media/logomark-colored.svg","group":5,"jelly":"Activity"},
-"si_changedetection":{"title":"Change Detection","slug":"changedetection","hex":"3056D3","source":"https://changedetection.io","group":5,"jelly":"Repost"}
+"si_changedetection":{"title":"Change Detection","slug":"changedetection","hex":"3056D3","source":"https://changedetection.io","group":5,"jelly":"Repost"},
+"si_channel4":{"title":"Channel 4","slug":"channel4","hex":"AAFF89","source":"https://mediaassets.channel4.com/guidelines/guide/34286b7b-ea25-404d-a43b-e912fc85b0e0/page/8a2dd59a-51df-4f47-aa37-c235a761455e","guidelines":"https://mediaassets.channel4.com/guidelines/guide/34286b7b-ea25-404d-a43b-e912fc85b0e0","group":4,"jelly":"Plan"}
 }
