@@ -707,5 +707,6 @@ const simpleIcons = {
 "si_commonworkflowlanguage":{"title":"Common Workflow Language","slug":"commonworkflowlanguage","hex":"B5314C","source":"https://github.com/common-workflow-language/logo/blob/54b1624bc88df6730fa7b6c928a05fc9c939e47e/CWL-Logo-nofonts.svg","group":1,"jelly":"Music"},
 "si_compilerexplorer":{"title":"Compiler Explorer","slug":"compilerexplorer","hex":"67C52A","source":"https://github.com/compiler-explorer/infra/blob/8d362efe7ddc24e6a625f7db671d0a6e7600e3c9/logo/icon/CompilerExplorer%20Logo%20Icon%20SVG.svg","group":4,"jelly":"Settings"},
 "si_composer":{"title":"Composer","slug":"composer","hex":"885630","source":"https://getcomposer.org","group":2,"jelly":"Volume"},
-"si_comptia":{"title":"CompTIA","slug":"comptia","hex":"C8202F","source":"https://www.comptia.org","guidelines":"https://www.comptia.org/newsroom/media-library","group":1,"jelly":"Close"}
+"si_comptia":{"title":"CompTIA","slug":"comptia","hex":"C8202F","source":"https://www.comptia.org","guidelines":"https://www.comptia.org/newsroom/media-library","group":1,"jelly":"Close"},
+"si_comsol":{"title":"Comsol","slug":"comsol","hex":"368CCB","source":"https://cdn.comsol.com/company/comsol-brand-guide-November2019.pdf","group":5,"jelly":"Table"}
 }
