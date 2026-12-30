@@ -443,5 +443,6 @@ const simpleIcons = {
 "si_bisecthosting":{"title":"BisectHosting","slug":"bisecthosting","hex":"0D1129","source":"https://www.bisecthosting.com","group":5,"jelly":"Memory"},
 "si_bit":{"title":"Bit","slug":"bit","hex":"592EC1","source":"https://bit.dev","group":6,"jelly":"Gem"},
 "si_bitbucket":{"title":"Bitbucket","slug":"bitbucket","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"File"},
-"si_bitcoin":{"title":"Bitcoin","slug":"bitcoin","hex":"F7931A","source":"https://bitcoin.org","group":2,"jelly":"Coin"}
+"si_bitcoin":{"title":"Bitcoin","slug":"bitcoin","hex":"F7931A","source":"https://bitcoin.org","group":2,"jelly":"Coin"},
+"si_bitcoincash":{"title":"Bitcoin Cash","slug":"bitcoincash","hex":"0AC18E","source":"https://www.bitcoincash.org/graphics","group":4,"jelly":"Check"}
 }
