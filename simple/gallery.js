@@ -74,5 +74,6 @@ const simpleIcons = {
 "si_vivo":{"title":"vivo","slug":"vivo","hex":"415FFF","source":"https://www.vivo.com","group":5,"jelly":"Connect"},
 "si_oneplus":{"title":"OnePlus","slug":"oneplus","hex":"F5010C","source":"https://www.oneplus.com/ca_en/brand/asset","group":1,"jelly":"Stop"},
 "si_dji":{"title":"DJI","slug":"dji","hex":"000000","source":"https://www.dji.com","group":8,"jelly":"Board"},
-"si_gitee":{"title":"Gitee","slug":"gitee","hex":"C71D23","source":"https://gitee.com/about_us","group":1,"jelly":"Voice"}
+"si_gitee":{"title":"Gitee","slug":"gitee","hex":"C71D23","source":"https://gitee.com/about_us","group":1,"jelly":"Voice"},
+"si_gitbook":{"title":"GitBook","slug":"gitbook","hex":"BBDDE5","source":"https://www.gitbook.com","group":5,"jelly":"Code"}
 }
