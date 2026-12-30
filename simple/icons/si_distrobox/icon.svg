@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_distrobox" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_distrobox_land {
+      0%   { transform: translateY(-.72px) scale(.94,1.01) }
+      12%  { transform: translateY(-.26px) scale(.94,1.04) }
+      26%  { transform: translateY(1.82px) scale(1.105,.818) }
+      48%  { transform: translateY(-.08px) scale(.952,1.062) }
+      68%  { transform: translateY(.58px) scale(1.033,.945) }
+      84%  { transform: translateY(-.08px) scale(.987,1.017) }
+      100% { transform: none }
+    }
+    @keyframes si_distrobox_type {
+      0%,13% { transform: none }
+      25% { transform: scale(.8,.91) }
+      40% { transform: translate(var(--si_distrobox_x),var(--si_distrobox_y)) scale(1.08) }
+      57% { transform: scale(.94,.98) }
+      75%,100% { transform: none }
+    }
+    @keyframes si_distrobox_cursor {
+      0%,10% { transform: none; opacity: 1 }
+      24%,46% { transform: scale(.14); opacity: 0 }
+      56% { opacity: 1 }
+      68% { transform: scale(1.12) }
+      84% { transform: scale(.93) }
+      100% { transform: none; opacity: 1 }
+    }
+    .si_distrobox_case { --si_distrobox_action: si_distrobox_land 740ms; --si_distrobox_origin: 12px 12px }
+    .si_distrobox_left { --si_distrobox_lag: 0ms; --si_distrobox_x: .67px; --si_distrobox_y: .36px }
+    .si_distrobox_top { --si_distrobox_lag: 80ms; --si_distrobox_x: .75px; --si_distrobox_y: -.4px }
+    .si_distrobox_right { --si_distrobox_lag: 160ms; --si_distrobox_x: .65px; --si_distrobox_y: -.35px }
+    .si_distrobox_prompt { --si_distrobox_action: si_distrobox_type 640ms var(--si_distrobox_lag) }
+    .si_distrobox_bar { --si_distrobox_action: si_distrobox_cursor 640ms var(--si_distrobox_lag) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_distrobox_load, svg.si_distrobox:hover .si_distrobox_replay {
+        transform-origin: var(--si_distrobox_origin);
+        animation: var(--si_distrobox_action) ease-in-out;
+      }
+      svg.si_distrobox:hover .si_distrobox_load { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <g class="si_distrobox_case si_distrobox_load">
+    <g class="si_distrobox_replay">
+      <path fill="#D9C9FF" d="M2.04 7.6Q2.12 7.04 2.4 6.55L12 9.6 21.6 6.55Q21.88 7.04 21.96 7.6L15 14 12.44 22.49Q12 22.55 11.56 22.49L9 14Z"/>
+      <path fill="#997BFF" d="M2.4 6.55Q2.83 5.78 3.68 5.34L10.41 1.82Q12 1.01 13.59 1.82L20.32 5.34Q21.17 5.78 21.6 6.55Q21.27 7.31 20.35 7.8L13.27 11.56Q12 12.24 10.73 11.56L3.65 7.8Q2.73 7.31 2.4 6.55Z"/>
+      <path fill="#7D54ED" d="M2.04 7.6Q2.5 8.18 3.24 8.57L10.86 12.61Q11.56 12.98 11.56 13.79V22.49Q10.96 22.41 10.4 22.1L3.72 18.45C2.62 17.85 2 16.79 2 15.55V8.18Q2 7.88 2.04 7.6Z"/>
+      <path fill="#632FE0" d="M21.96 7.6Q21.5 8.18 20.76 8.57L13.14 12.61Q12.44 12.98 12.44 13.79V22.49Q13.04 22.41 13.6 22.1L20.28 18.45C21.38 17.85 22 16.79 22 15.55V8.18Q22 7.88 21.96 7.6Z"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_distrobox_left">
+          <g class="si_distrobox_prompt si_distrobox_load" style="--si_distrobox_origin:5.05px 13.75px">
+            <path class="si_distrobox_replay" d="M4.09 11.76 6.05 14.43 4.09 15.26"/>
+          </g>
+          <g class="si_distrobox_bar si_distrobox_load" style="--si_distrobox_origin:7.84px 17px">
+            <path class="si_distrobox_replay" d="M7.65 16.9 9.49 17.9"/>
+          </g>
+        </g>
+        <g class="si_distrobox_top">
+          <g class="si_distrobox_prompt si_distrobox_load" style="--si_distrobox_origin:10.4px 6.62px">
+            <path class="si_distrobox_replay" d="M8.4 6.38 11.9 5.22 10.54 7.99"/>
+          </g>
+          <g class="si_distrobox_bar si_distrobox_load" style="--si_distrobox_origin:14px 7.4px">
+            <path class="si_distrobox_replay" d="M13.78 7.52 16.04 6.3"/>
+          </g>
+        </g>
+        <g class="si_distrobox_right">
+          <g class="si_distrobox_prompt si_distrobox_load" style="--si_distrobox_origin:15.42px 16px">
+            <path class="si_distrobox_replay" d="M14.54 14.36 16.35 15.06 14.54 18.06"/>
+          </g>
+          <g class="si_distrobox_bar si_distrobox_load" style="--si_distrobox_origin:18.44px 16.93px">
+            <path class="si_distrobox_replay" d="M18.23 17.04 19.96 16.1"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

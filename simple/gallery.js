@@ -873,5 +873,6 @@ const simpleIcons = {
 "si_discourse":{"title":"Discourse","slug":"discourse","hex":"000000","source":"https://www.discourse.org","group":8,"jelly":"Reply"},
 "si_discover":{"title":"Discover","slug":"discover","hex":"FF6000","source":"https://www.discovernetwork.com/en-us/business-resources/free-signage-logos","group":2,"jelly":"Flame"},
 "si_disqus":{"title":"Disqus","slug":"disqus","hex":"2E9FFF","source":"https://disqus.com/brand","group":5,"jelly":"Reply"},
-"si_disroot":{"title":"Disroot","slug":"disroot","hex":"50162D","source":"https://disroot.org/en","group":7,"jelly":"Like"}
+"si_disroot":{"title":"Disroot","slug":"disroot","hex":"50162D","source":"https://disroot.org/en","group":7,"jelly":"Like"},
+"si_distrobox":{"title":"Distrobox","slug":"distrobox","hex":"4F433C","source":"https://github.com/89luca89/distrobox/blob/71cf8295fb74bb2805904cb3fb497556331ec169/docs/assets/brand/svg/distrobox-logomark-light-mono.svg","guidelines":"https://github.com/89luca89/distrobox/blob/71cf8295fb74bb2805904cb3fb497556331ec169/docs/assets/brand/distrobox-logo-guidelines.pdf","group":2,"jelly":"Model"}
 }
