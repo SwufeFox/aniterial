@@ -859,5 +859,6 @@ const simpleIcons = {
 "si_dialogflow":{"title":"Dialogflow","slug":"dialogflow","hex":"FF9800","source":"https://dialogflow.cloud.google.com","group":2,"jelly":"Folder"},
 "si_diaspora":{"title":"Diaspora","slug":"diaspora","hex":"000000","source":"https://wiki.diasporafoundation.org/Branding","group":8,"jelly":"Sparkles"},
 "si_dicebear":{"title":"DiceBear","slug":"dicebear","hex":"0284C7","source":"https://github.com/dicebear/brand/blob/f1471839b82900c1b6da4a606d28b319949ebfc9/src/icon.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Monitor"},
-"si_dictionarydotcom":{"title":"Dictionary.com","slug":"dictionarydotcom","hex":"0049D7","source":"https://www.dictionary.com","group":5,"jelly":"File"}
+"si_dictionarydotcom":{"title":"Dictionary.com","slug":"dictionarydotcom","hex":"0049D7","source":"https://www.dictionary.com","group":5,"jelly":"File"},
+"si_dify":{"title":"Dify","slug":"dify","hex":"0033FF","source":"https://github.com/langgenius/dify/blob/48f6b2e885eb40230dfe318fe4d3fb71b50dbc02/web/public/logo/logo.svg","guidelines":"https://dify.ai/dify-brand-usage-terms","license":{"type":"custom","url":"https://dify.ai/end-user-license-agreement"},"group":5,"jelly":"Terminal"}
 }
