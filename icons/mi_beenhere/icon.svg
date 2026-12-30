@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_beenhere">
+  <style>
+    @keyframes mi_beenhere_stamp {
+      0% { transform: translateY(-6px) scale(.69,.68); animation-timing-function: cubic-bezier(.47,0,.83,.52) }
+      24% { transform: scale(.95,1); animation-timing-function: ease-out }
+      33% { transform: scale(1.1,.84) }
+      49% { transform: scale(.97,1.016) }
+      62% { transform: scale(1.02,.97) }
+      77%,100% { transform: scale(1) }
+    }
+    @keyframes mi_beenhere_write {
+      0%,30% { stroke-dashoffset: 15; opacity: 0 }
+      36% { stroke-dashoffset: 14.6; opacity: 1 }
+      47% { stroke-dashoffset: 10.25; animation-timing-function: cubic-bezier(.3,.08,.36,1) }
+      70%,100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes mi_beenhere_spring {
+      0%,42% { transform: translateY(.35px) scale(.95) }
+      50% { transform: translateY(.6px) scale(1.02,.9) }
+      69% { transform: translateY(-.35px) scale(1.06,1.1) }
+      81% { transform: translateY(.15px) scale(.98,.95) }
+      95%,100% { transform: scale(1) }
+    }
+    .mi_beenhere_badge { transform-origin: 12px 22.5px }
+    .mi_beenhere_mark { transform-origin: 12px 10.4px; stroke-dasharray: 15 16 }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_beenhere > .mi_beenhere_badge,
+      svg.mi_beenhere:hover .mi_beenhere_badge > .mi_beenhere_badge {
+        animation: mi_beenhere_stamp .8s ease-in-out
+      }
+      svg.mi_beenhere .mi_beenhere_badge > .mi_beenhere_mark,
+      svg.mi_beenhere:hover .mi_beenhere_mark > .mi_beenhere_mark {
+        animation: mi_beenhere_write .8s linear, mi_beenhere_spring .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_beenhere_badge">
+    <g class="mi_beenhere_badge">
+      <path fill="#22CA91" d="M5.25 1.5h13.5A2.25 2.25 0 0 1 21 3.75v11.69c0 .76-.39 1.47-1.03 1.9l-7.08 4.85q-.89.62-1.78 0l-7.08-4.85C3.39 16.91 3 16.2 3 15.44V3.75A2.25 2.25 0 0 1 5.25 1.5Z"/>
+      <g class="mi_beenhere_mark">
+        <g class="mi_beenhere_mark">
+          <path fill="none" stroke="#FFF" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M7.1 10.45 10.45 13.8 16.9 7"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
