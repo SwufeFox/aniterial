@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_atandt" width="128" height="128" viewBox="0 0 24 24" fill="#009BDB">
+  <style>
+    @keyframes si_atandt_roll {
+      0%,100% { transform: none }
+      15% { transform: scale(1.04,.91) rotate(-13deg) }
+      44% { transform: scale(.958,1.035) rotate(35deg) }
+      67% { transform: scale(1.022,.972) rotate(-7deg) }
+      85% { transform: scale(.994,1.009) rotate(2deg) }
+    }
+    @keyframes si_atandt_sweep {
+      0%,100% { transform: none }
+      16% { transform: translateX(-2px) rotate(-4deg) }
+      46% { transform: translateX(6px) rotate(8deg) }
+      70% { transform: translateX(-2.4px) rotate(-3deg) }
+      88% { transform: translateX(.6px) }
+    }
+    .si_atandt_roll { transform-origin: 12px 12px }
+    .si_atandt_sweep { transform-origin: 12px 8px }
+    .si_atandt_equator { transform-origin: 12px 12px; --si_atandt_lag: 65ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_atandt_load.si_atandt_roll, svg.si_atandt:hover .si_atandt_replay.si_atandt_roll {
+        animation: si_atandt_roll 740ms ease-in-out
+      }
+      .si_atandt_load.si_atandt_sweep, svg.si_atandt:hover .si_atandt_replay.si_atandt_sweep {
+        animation: si_atandt_sweep 735ms ease-in-out var(--si_atandt_lag,0ms)
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_atandt_north">
+      <path d="M4.48 4.98C5.15 8.36 17.5 7.1 19.16 4.88Q19.3 4.68 19.48 4.87Q20.14 5.56 20.6 6.36C21.61 8.11 17.24 9.55 12.53 9.44C7.45 9.32 3.09 7.96 3.31 6.47Q3.38 6.02 4.17 4.91Q4.4 4.65 4.48 4.98Z"/>
+    </clipPath>
+    <clipPath id="si_atandt_middle">
+      <path d="M2.4 8.54C4.36 12.41 18.69 11.31 21.42 8.21Q21.65 7.94 21.76 8.27Q22.19 9.31 22.36 10.36C22.72 12.46 18.13 13.74 12.63 13.58C6.68 13.41 1.42 11.72 1.68 10.06Q1.8 9.3 2.06 8.55Q2.19 8.16 2.4 8.54Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_atandt_load si_atandt_roll">
+    <g class="si_atandt_replay si_atandt_roll">
+      <path fill="#22B9F5" d="M6.2 3.26C7.77 2.18 9.87 1.52 12 1.52C14.01 1.52 15.96 2.09 17.54 3.11Q18.19 3.52 17.54 4.02C15.52 5.51 8.43 5.86 6.18 4.3Q5.49 3.81 6.2 3.26Z"/>
+      <g clip-path="url(#si_atandt_north)">
+        <path d="M0 0H24V11H0Z"/>
+        <g class="si_atandt_load si_atandt_sweep">
+          <g class="si_atandt_replay si_atandt_sweep">
+            <path fill="#22B9F5" d="M-8 -4H20.1V5.36C20.1 7.48 12.66 9.47 -8 9.66Z"/>
+          </g>
+        </g>
+      </g>
+      <g clip-path="url(#si_atandt_middle)">
+        <path d="M0 7H24V15H0Z"/>
+        <g class="si_atandt_load si_atandt_sweep si_atandt_equator">
+          <g class="si_atandt_replay si_atandt_sweep si_atandt_equator">
+            <path fill="#22B9F5" d="M-9 0H21.63V8.11C21.63 11.59 9 13.44 -9 12.89Z"/>
+          </g>
+        </g>
+      </g>
+      <path d="M1.87 12.38C4.66 16.65 18.24 15.45 22.11 12.03Q22.48 11.69 22.46 12.17Q22.42 13.43 22.06 14.72C21.5 16.66 17.17 17.64 12.34 17.49C7.86 17.35 3.01 16.06 1.99 14.48Q1.67 13.75 1.55 12.51Q1.49 11.96 1.87 12.38Z"/>
+      <path d="M3.46 17.07C7.04 19.68 17.08 19.39 20.65 16.69Q21.03 16.4 20.81 16.86Q20.35 17.72 19.8 18.26C16.52 21.02 7.68 20.99 4.33 18.49Q3.72 18 3.21 17.21Q2.95 16.71 3.46 17.07Z"/>
+      <path d="M6.67 20.84C9.5 21.76 14.56 21.69 17.23 20.71Q17.72 20.52 17.34 20.93C15.88 21.93 13.94 22.48 12 22.48C10.1 22.48 8.12 21.96 6.55 21.05Q6.2 20.69 6.67 20.84Z"/>
+    </g>
+  </g>
+</svg>

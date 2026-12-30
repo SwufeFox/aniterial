@@ -341,5 +341,6 @@ const simpleIcons = {
 "si_astra":{"title":"Astra","slug":"astra","hex":"5C2EDE","source":"https://wpastra.com/brand-assets","group":6,"jelly":"Search"},
 "si_astral":{"title":"Astral","slug":"astral","hex":"261230","source":"https://brandpad.io/astral","guidelines":"https://brandpad.io/astral","group":6,"jelly":"Model"},
 "si_astro":{"title":"Astro","slug":"astro","hex":"BC52EE","source":"https://astro.build/press","group":6,"jelly":"Rocket"},
-"si_asus":{"title":"ASUS","slug":"asus","hex":"000000","source":"https://www.asus.com","group":8,"jelly":"Code"}
+"si_asus":{"title":"ASUS","slug":"asus","hex":"000000","source":"https://www.asus.com","group":8,"jelly":"Code"},
+"si_atandt":{"title":"AT&T","slug":"atandt","hex":"009FDB","source":"https://www.att.com","group":5,"jelly":"Globe"}
 }
