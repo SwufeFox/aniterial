@@ -1997,5 +1997,6 @@ const gallery = {
   "mi_copyright": [5, "copyright"],
   "mi_logo_dev": [5, "logo_dev"],
   "mi_dns": [5, "dns"],
-  "mi_batch_prediction": [5, "batch_prediction"]
+  "mi_batch_prediction": [5, "batch_prediction"],
+  "mi_model_training": [5, "model_training"]
 }
