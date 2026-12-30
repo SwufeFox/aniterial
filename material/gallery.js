@@ -2231,5 +2231,6 @@ const gallery = {
   "mi_fax": [3, "fax"],
   "mi_adobe": [5, "adobe"],
   "mi_apple": [5, "apple"],
-  "mi_wordpress": [5, "wordpress"]
+  "mi_wordpress": [5, "wordpress"],
+  "mi_discord": [3, "discord"]
 }
