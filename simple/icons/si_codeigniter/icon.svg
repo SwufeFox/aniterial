@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_codeigniter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_codeigniter_ignite {
+      0%   { transform: translateY(.85px) skewX(-9deg) scale(.33,.31) }
+      10%  { transform: translateY(1.7px) skewX(5deg) scale(.51,.22) }
+      32%  { transform: translateY(0) skewX(10deg) scale(.9,1.045) }
+      51%  { transform: translateY(.3px) skewX(-13deg) scale(1.05,.87) }
+      69%  { transform: translateY(0) skewX(5deg) scale(.97,1.026) }
+      85%  { transform: translateY(.06px) skewX(-2deg) scale(1.013,.976) }
+      100% { transform: none }
+    }
+    @keyframes si_codeigniter_flicker {
+      0%   { transform: skewX(-6deg) scale(1.12,1.06) }
+      21%  { transform: skewX(5deg) scale(.68,.43) }
+      39%  { transform: skewX(6deg) scale(.94,1.15) }
+      56%  { transform: skewX(-6deg) scale(1.08,.76) }
+      72%  { transform: skewX(5deg) scale(.95,1.08) }
+      88%  { transform: skewX(-2deg) scale(1.02,.96) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_codeigniter_flame, .si_codeigniter_flameReplay { transform-origin: 12px 19px }
+      .si_codeigniter_core, .si_codeigniter_coreReplay { transform-origin: 12px 20.8px }
+      .si_codeigniter_flame, svg.si_codeigniter:hover .si_codeigniter_flameReplay {
+        animation: si_codeigniter_ignite 750ms cubic-bezier(.38,0,.26,1)
+      }
+      .si_codeigniter_core, svg.si_codeigniter:hover .si_codeigniter_coreReplay {
+        animation: si_codeigniter_flicker 800ms ease-in-out
+      }
+      svg.si_codeigniter:hover .si_codeigniter_flame,
+      svg.si_codeigniter:hover .si_codeigniter_core { transform: none !important }
+    }
+  </style>
+  <g class="si_codeigniter_flame">
+    <g class="si_codeigniter_flameReplay">
+      <path fill="#ff5025" d="M12 22.5C6.95 22.5 3.2 19.62 3.2 15.45C3.2 11.86 5.92 9.31 8.37 7.1C10.41 5.26 11.35 3.97 11.32 2.25C11.31 1.57 11.98 1.26 12.5 1.72C14.03 3.08 14.43 4.92 13.81 7.12C13.19 9.33 13.78 10.96 15.26 10.96C16.08 10.96 16.63 10.43 16.68 9.62C16.72 9.03 17.27 8.83 17.76 9.2C19.66 10.65 20.8 12.71 20.8 15.19C20.8 19.42 17.08 22.5 12 22.5Z"/>
+      <g class="si_codeigniter_core">
+        <g class="si_codeigniter_coreReplay">
+          <path fill="#ffce45" d="M11.94 21.1C9.05 21.1 6.7 19.35 6.7 17.15C6.7 16 7.23 15.03 8.07 14.42C8.45 14.14 8.83 14.38 8.75 14.84C8.56 15.94 9.11 16.57 9.99 16.57C10.8 16.57 11.36 15.98 11.36 15.18C11.36 13.8 9.71 13.09 10 10.89C10.09 10.22 10.69 10.04 11.13 10.51C12.81 12.33 17.24 13.33 17.24 16.93C17.24 19.31 14.93 21.1 11.94 21.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
