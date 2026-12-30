@@ -2184,5 +2184,6 @@ const gallery = {
   "mi_real_estate_agent": [7, "real_estate_agent"],
   "mi_event_seat": [7, "event_seat"],
   "mi_roller_shades": [7, "roller_shades"],
-  "mi_roller_shades_closed": [7, "roller_shades_closed"]
+  "mi_roller_shades_closed": [7, "roller_shades_closed"],
+  "mi_vertical_shades": [7, "vertical_shades"]
 }

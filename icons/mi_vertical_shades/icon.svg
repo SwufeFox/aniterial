@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_vertical_shades" fill="#FFC544">
+  <style>
+    @keyframes mi_vertical_shades_draw {
+      0%, 100% { transform: skewX(0deg) scaleX(1) }
+      13% { transform: skewX(0deg) scaleX(1.14) }
+      35% { transform: skewX(4deg) scaleX(.58) }
+      46% { transform: skewX(-3.8deg) scaleX(.61) }
+      64% { transform: skewX(-1.4deg) scaleX(1.06) }
+      73% { transform: skewX(1.5deg) scaleX(1.02) }
+      86% { transform: skewX(-.5deg) scaleX(.97) }
+    }
+    @keyframes mi_vertical_shades_settle {
+      0%, 31%, 100% { transform: scale(1) }
+      48% { transform: scale(1.046,.82) }
+      67% { transform: scale(.972,1.15) }
+      84% { transform: scale(1.01,.95) }
+    }
+    svg.mi_vertical_shades .mi_vertical_shades_panel {
+      --mi_vertical_shades_motion: mi_vertical_shades_draw;
+      transform-origin: 4px 5px;
+    }
+    svg.mi_vertical_shades .mi_vertical_shades_sill {
+      --mi_vertical_shades_motion: mi_vertical_shades_settle;
+      transform-origin: 12px 19px;
+    }
+    svg.mi_vertical_shades .mi_vertical_shades_right {
+      --mi_vertical_shades_lag: 36ms;
+    }
+    svg.mi_vertical_shades .mi_vertical_shades_part > * { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_vertical_shades .mi_vertical_shades_part,
+      svg.mi_vertical_shades:hover .mi_vertical_shades_part > * {
+        animation: var(--mi_vertical_shades_motion) calc(800ms - var(--mi_vertical_shades_lag, 0ms)) ease-in-out var(--mi_vertical_shades_lag, 0ms);
+      }
+    }
+  </style>
+  <path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2Z"/>
+  <g class="mi_vertical_shades_part mi_vertical_shades_panel">
+    <path d="M4 5Q4 4.6 4.4 4.25H10V19.5H4Z"/>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="mi_vertical_shades_part mi_vertical_shades_panel mi_vertical_shades_right">
+      <path d="M4 5Q4 4.6 4.4 4.25H10V19.5H4Z"/>
+    </g>
+  </g>
+  <g class="mi_vertical_shades_part mi_vertical_shades_sill">
+    <rect x="2" y="19" width="20" height="2" rx="1" fill="#F59A17"/>
+  </g>
+</svg>
