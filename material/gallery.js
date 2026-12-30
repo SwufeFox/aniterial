@@ -2020,5 +2020,6 @@ const gallery = {
   "mi_width_wide": [2, "width_wide"],
   "mi_padding": [2, "padding"],
   "mi_margin": [2, "margin"],
-  "mi_amp_stories": [2, "amp_stories"]
+  "mi_amp_stories": [2, "amp_stories"],
+  "mi_assignment": [2, "assignment"]
 }
