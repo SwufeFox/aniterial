@@ -1995,5 +1995,6 @@ const gallery = {
   "mi_api": [5, "api"],
   "mi_http": [5, "http"],
   "mi_copyright": [5, "copyright"],
-  "mi_logo_dev": [5, "logo_dev"]
+  "mi_logo_dev": [5, "logo_dev"],
+  "mi_dns": [5, "dns"]
 }

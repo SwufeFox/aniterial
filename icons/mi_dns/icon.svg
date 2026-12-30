@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dns" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="DNS">
+  <style>
+    .mi_dns_query { --mi_dns_move: mi_dns_send; --mi_dns_at: 12px 6.5px }
+    .mi_dns_reply { --mi_dns_move: mi_dns_return; --mi_dns_at: 12px 17.5px }
+    .mi_dns_tx { --mi_dns_move: mi_dns_request; --mi_dns_at: 6.25px 6.1px }
+    .mi_dns_rx { --mi_dns_move: mi_dns_response; --mi_dns_at: 6.25px 17.1px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_dns .mi_dns_play, svg.mi_dns:hover .mi_dns_replay {
+        transform-origin: var(--mi_dns_at);
+        animation: var(--mi_dns_move) .8s cubic-bezier(.36,0,.22,1);
+      }
+    }
+    @keyframes mi_dns_send {
+      0%,61%,100% { transform: none }
+      12% { transform: translate(-1.12px,-.34px) scale(.93,1.075) }
+      27% { transform: translate(.53px,.17px) scale(1.012,.87) }
+      39% { transform: translate(-.3px,-.14px) scale(.98,1.05) }
+      50% { transform: translate(.1px,.06px) scale(1.006,.98) }
+    }
+    @keyframes mi_dns_return {
+      0%,33%,96%,100% { transform: none }
+      45% { transform: translate(1.12px,.34px) scale(.93,1.075) }
+      60% { transform: translate(-.53px,-.17px) scale(1.012,.87) }
+      73% { transform: translate(.3px,.14px) scale(.98,1.05) }
+      85% { transform: translate(-.1px,-.06px) scale(1.006,.98) }
+    }
+    @keyframes mi_dns_request {
+      0%,55%,100% { transform: none }
+      11% { transform: scale(.68) }
+      24% { transform: translateX(1.9px) scale(1.54,.84) }
+      35% { transform: translateX(-.23px) scale(.91,1.19) }
+      45% { transform: translateX(.1px) scale(1.05,.94) }
+    }
+    @keyframes mi_dns_response {
+      0%,35%,97%,100% { transform: none }
+      47% { transform: translateX(1.9px) scale(.71) }
+      56% { transform: translateX(1px) scale(1.41,.85) }
+      65% { transform: translateX(-.27px) scale(1.13,1.2) }
+      76% { transform: translateX(.15px) scale(.88) }
+      87% { transform: scale(1.055) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_dns_query mi_dns_play">
+    <g class="mi_dns_replay">
+      <path fill="#0876EA" d="M2 8 3 7H21L22 8C22 9.96 21.04 11 19.4 11H4.6C2.96 11 2 9.96 2 8Z"/>
+      <path fill="#339CFF" d="M4.6 2H19.4C21 2 22 3 22 4.6V8C22 9.12 20.93 9.95 19.4 9.95H4.6C3.07 9.95 2 9.12 2 8V4.6C2 3 3 2 4.6 2Z"/>
+      <g class="mi_dns_tx mi_dns_play">
+        <circle class="mi_dns_replay" fill="#FFF" cx="6.25" cy="6.1" r="2.05"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_dns_reply mi_dns_play">
+    <g class="mi_dns_replay">
+      <path fill="#0876EA" d="M2 19 3 18H21L22 19C22 20.96 21.04 22 19.4 22H4.6C2.96 22 2 20.96 2 19Z"/>
+      <path fill="#339CFF" d="M4.6 13H19.4C21 13 22 14 22 15.6V19C22 20.12 20.93 20.95 19.4 20.95H4.6C3.07 20.95 2 20.12 2 19V15.6C2 14 3 13 4.6 13Z"/>
+      <g class="mi_dns_rx mi_dns_play">
+        <circle class="mi_dns_replay" fill="#FFF" cx="6.25" cy="17.1" r="2.05"/>
+      </g>
+    </g>
+  </g>
+</svg>
