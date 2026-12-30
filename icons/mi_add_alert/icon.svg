@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_alert" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_add_alert_ring {
+      0%, 94%, 100% { transform: none }
+      11% { transform: translateY(.48px) rotate(-5deg) scale(1.07,.92) }
+      27% { transform: translateY(-.48px) rotate(16deg) scale(.96,1.04) }
+      45% { transform: rotate(-13deg) scale(1.02,.97) }
+      61% { transform: rotate(8deg) scale(.985,1.02) }
+      75% { transform: rotate(-4deg) scale(1.01,.99) }
+      86% { transform: rotate(1.6deg) }
+    }
+    @keyframes mi_add_alert_strike {
+      0%, 9%, 100% { transform: none }
+      19% { transform: translateX(2.1px) rotate(-6deg) }
+      36% { transform: translateX(-2.45px) rotate(7deg) }
+      54% { transform: translateX(1.8px) rotate(-5deg) }
+      69% { transform: translateX(-1.1px) rotate(4deg) }
+      82% { transform: translateX(.62px) rotate(-2deg) }
+      93% { transform: translateX(-.23px) }
+    }
+    @keyframes mi_add_alert_pop {
+      0%, 9% { transform: translateY(1px) scale(0) }
+      30% { transform: translateY(-.25px) rotate(-8deg) scale(1.17) }
+      45% { transform: rotate(5deg) scale(.93,.88) }
+      60% { transform: rotate(-3deg) scale(1.04,1.07) }
+      73% { transform: scale(.98) }
+      84%, 100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_add_alert_bell, .mi_add_alert_bell > g { transform-origin: 12px 8px }
+      .mi_add_alert_clapper, .mi_add_alert_clapper > g { transform-origin: 12px 20.1px }
+      .mi_add_alert_plus, .mi_add_alert_plus > g { transform-origin: 12px 11.5px }
+      .mi_add_alert_bell, svg.mi_add_alert:hover .mi_add_alert_bell > g { animation: mi_add_alert_ring .8s ease-in-out }
+      .mi_add_alert_clapper, svg.mi_add_alert:hover .mi_add_alert_clapper > g { animation: mi_add_alert_strike .8s ease-in-out }
+      .mi_add_alert_plus, svg.mi_add_alert:hover .mi_add_alert_plus > g { animation: mi_add_alert_pop .8s ease-in-out }
+      svg.mi_add_alert:hover :is(.mi_add_alert_bell,.mi_add_alert_clapper,.mi_add_alert_plus) { transform: none !important }
+    }
+  </style>
+  <g class="mi_add_alert_bell">
+    <g>
+      <path d="M10.35 3.55V3.2a1.65 1.65 0 0 1 3.3 0v.35C16.45 4.26 18.4 6.8 18.4 10v5.9h.75a1.225 1.225 0 0 1 0 2.45H4.85a1.225 1.225 0 0 1 0-2.45h.75V10c0-3.2 1.95-5.74 4.75-6.45Z"/>
+      <path d="M7.8 8.45c.24-1.14.96-2.04 2.02-2.56" fill="none" stroke="#FFEEC6" stroke-width="1.45" stroke-linecap="round"/>
+      <g class="mi_add_alert_plus">
+        <g>
+          <path d="M9.75 11.5h4.5M12 9.25v4.5" fill="none" stroke="#FFF" stroke-width="2.1" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="mi_add_alert_clapper">
+        <g>
+          <path d="M9.65 20.1a2.35 2.35 0 0 0 4.7 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

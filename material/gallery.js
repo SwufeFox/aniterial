@@ -2085,5 +2085,6 @@ const gallery = {
   "mi_assured_workload": [2, "assured_workload"],
   "mi_add_box": [1, "add_box"],
   "mi_add_circle_outline": [1, "add_circle_outline"],
-  "mi_plus_one": [1, "plus_one"]
+  "mi_plus_one": [1, "plus_one"],
+  "mi_add_alert": [1, "add_alert"]
 }
