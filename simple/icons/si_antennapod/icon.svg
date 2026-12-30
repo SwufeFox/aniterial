@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_antennapod" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_antennapod_emit {
+      0% { transform:scale(.87); stroke-width:.35; stroke-dasharray:0 110; stroke-dashoffset:-50; opacity:0 }
+      16% { transform:scale(.985); stroke-width:.88; opacity:1 }
+      38% { transform:scale(1.055); stroke-width:var(--si_antennapod_weight) }
+      54% { stroke-dasharray:102 110; stroke-dashoffset:1 }
+      73% { transform:scale(.99) }
+      96%,100% { transform:scale(1); stroke-dasharray:102 110; stroke-dashoffset:1 }
+    }
+    @keyframes si_antennapod_transmit {
+      0%,82%,100% { transform:scale(1) }
+      10% { transform:scale(1.09,.88) }
+      23% { transform:scale(.96,1.035) }
+      37% { transform:scale(1.05,.95) }
+      52% { transform:scale(.985,1.02) }
+      67% { transform:scale(1.01,.99) }
+    }
+    @keyframes si_antennapod_foot {
+      0%,7%,80%,100% { transform:scale(1) }
+      18% { transform:scale(1.1,.77) }
+      32% { transform:scale(.94,1.09) }
+      49% { transform:scale(1.04,.94) }
+      65% { transform:scale(.99,1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_antennapod_wave, svg.si_antennapod:hover .si_antennapod_wave > g {
+        transform-origin:12px 12px;
+        animation:si_antennapod_emit 500ms ease-in-out var(--si_antennapod_delay) backwards;
+      }
+      .si_antennapod_mast, svg.si_antennapod:hover .si_antennapod_mast > g {
+        transform-origin:12px 18.8px;
+        animation:si_antennapod_transmit 800ms ease-in-out;
+      }
+      .si_antennapod_base, svg.si_antennapod:hover .si_antennapod_base > g {
+        transform-origin:12px 22.55px;
+        animation:si_antennapod_foot 800ms ease-in-out;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#364ff3" stroke-linecap="round">
+    <g class="si_antennapod_wave" stroke-width="1.8" style="--si_antennapod_delay:240ms;--si_antennapod_weight:1.8">
+      <g><path pathLength="100" d="M6.27 19.83A9.7 9.7 0 1 1 17.73 19.83"/></g>
+    </g>
+    <g class="si_antennapod_wave" stroke="#148cf8" stroke-width="1.54" style="--si_antennapod_delay:144ms;--si_antennapod_weight:1.54">
+      <g><path pathLength="100" d="M7.6 17.08A6.72 6.72 0 1 1 16.4 17.08"/></g>
+    </g>
+    <g class="si_antennapod_wave" stroke-width="1.46" style="--si_antennapod_delay:48ms;--si_antennapod_weight:1.46">
+      <g><path pathLength="100" d="M8.72 14.15A3.92 3.92 0 1 1 15.28 14.15"/></g>
+    </g>
+  </g>
+  <g class="si_antennapod_mast">
+    <g>
+      <path fill="#148cf8" d="M11.46 13h1.08l1.72 4.79q.23.66-.47.81-1.79.38-3.58 0-.7-.15-.47-.81Z"/>
+      <circle cx="12" cy="12" r="1.29" stroke="#364ff3" stroke-width="1.1" fill="none"/>
+    </g>
+  </g>
+  <g class="si_antennapod_base" fill="#148cf8">
+    <g>
+      <path d="M9.18 20.49Q9.4 19.87 10.1 20q1.9.36 3.8 0 .7-.13.92.49l.29.8q.29.79-.56.97-2.55.58-5.1 0-.85-.18-.56-.97Z"/>
+    </g>
+  </g>
+</svg>
