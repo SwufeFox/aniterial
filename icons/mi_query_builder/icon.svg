@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_query_builder" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_query_builder_dial { --mi_query_builder_motion: mi_query_builder_bounce }
+    .mi_query_builder_minute { --mi_query_builder_motion: mi_query_builder_sweep }
+    .mi_query_builder_hour { --mi_query_builder_motion: mi_query_builder_tick }
+    .mi_query_builder_pin { --mi_query_builder_motion: mi_query_builder_pop }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_query_builder_play, svg.mi_query_builder:hover .mi_query_builder_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_query_builder_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_query_builder_bounce {
+      0%, 47%, 96%, 100% { transform: scale(1) }
+      12% { transform: scale(1.043,.905) }
+      26% { transform: scale(.953,1.044) }
+      66% { transform: scale(1.04,.93) }
+      78% { transform: scale(.975,1.026) }
+      88% { transform: scale(1.01,.988) }
+    }
+    @keyframes mi_query_builder_sweep {
+      0% { transform: rotate(-360deg) }
+      12% { transform: rotate(-371deg); animation-timing-function: cubic-bezier(.42,.02,.38,1) }
+      52% { transform: rotate(-60deg) }
+      61% { transform: rotate(-30deg) }
+      70% { transform: rotate(8deg) }
+      80% { transform: rotate(-3deg) }
+      90%, 100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_query_builder_tick {
+      0%, 19% { transform: rotate(-30deg) }
+      53% { transform: rotate(-7deg) }
+      65% { transform: rotate(-5deg) }
+      76% { transform: rotate(6deg) }
+      86% { transform: rotate(-2deg) }
+      95%, 100% { transform: rotate(0deg) }
+    }
+    @keyframes mi_query_builder_pop {
+      0%, 56%, 93%, 100% { transform: scale(1) }
+      67% { transform: scale(.86) }
+      77% { transform: scale(1.22) }
+      86% { transform: scale(.96) }
+    }
+  </style>
+  <g class="mi_query_builder_dial mi_query_builder_play" fill="none" stroke="#FF602D" stroke-width="2.1" stroke-linecap="round">
+    <g class="mi_query_builder_replay">
+      <circle cx="12" cy="12" r="9.1" stroke-width="2.4"/>
+      <g class="mi_query_builder_hour mi_query_builder_play">
+        <g class="mi_query_builder_replay">
+          <path d="M12 12 15.81 14.2"/>
+        </g>
+      </g>
+      <g class="mi_query_builder_minute mi_query_builder_play">
+        <g class="mi_query_builder_replay">
+          <path d="M12 12V6.65"/>
+        </g>
+      </g>
+      <g class="mi_query_builder_pin mi_query_builder_play">
+        <g class="mi_query_builder_replay">
+          <circle cx="12" cy="12" r="1.48" stroke="none" fill="#E84B0A"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
