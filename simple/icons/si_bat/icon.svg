@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bat" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bat_open  { transform-origin: 9px 11.15px }
+    .si_bat_close { transform-origin: 12px 13.3px }
+    .si_bat_tab   { transform-origin: 12px 14.85px }
+
+    @keyframes si_bat_open {
+      0%   { transform: translate(-.65px,-.35px) scale(.46,.74) }
+      28%  { transform: scale(1.045,.87) }
+      51%  { transform: translate(-.18px,-.65px) scale(.93,1.13) }
+      74%  { transform: scale(1.018,.96) }
+      100% { transform: none }
+    }
+    @keyframes si_bat_close {
+      0%,9% { transform: translate(.9px,.72px) scale(.83,.55) }
+      36%   { transform: scale(1.035,.92) }
+      58%   { transform: translate(0,-.14px) scale(.95,1.08) }
+      79%   { transform: scale(1.012,.976) }
+      100%  { transform: none }
+    }
+    @keyframes si_bat_tab {
+      0%,19% { transform: scaleY(.39) }
+      48%    { transform: scaleY(1.28) }
+      68%    { transform: scaleY(.89) }
+      84%    { transform: scaleY(1.045) }
+      100%   { transform: none }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bat_start.si_bat_open, svg.si_bat:hover .si_bat_open > .si_bat_open {
+        animation: si_bat_open 740ms ease-in-out
+      }
+      .si_bat_start.si_bat_close, svg.si_bat:hover .si_bat_close > .si_bat_close {
+        animation: si_bat_close 760ms ease-in-out
+      }
+      .si_bat_start.si_bat_tab, svg.si_bat:hover .si_bat_tab > .si_bat_tab {
+        animation: si_bat_tab 800ms ease-in-out
+      }
+    }
+  </style>
+  <g fill="#9879FF">
+    <g class="si_bat_open si_bat_start">
+      <g class="si_bat_open">
+        <path d="M1.86 10.54 8.12 6.8Q8.82 6.38 8.82 7.18V9.66Q8.82 10.07 8.46 10.28L7.37 10.93Q7 11.15 7.37 11.37L8.79 12.21Q9.19 12.45 8.79 12.69L6.59 14Q6.25 14.2 5.91 14L1.86 11.76C1.32 11.46 1.32 10.86 1.86 10.54Z"/>
+      </g>
+    </g>
+    <g class="si_bat_close si_bat_start">
+      <g class="si_bat_close">
+        <g class="si_bat_tab si_bat_start">
+          <g class="si_bat_tab">
+            <path d="M10.4 14.85V9.1Q10.4 8.29 11.1 8.68L11.77 9.06Q12 9.19 12.23 9.06L12.9 8.68Q13.6 8.29 13.6 9.1V14.85Z"/>
+          </g>
+        </g>
+        <path fill="#5455E7" d="M7.93 14.76 10.4 13.28 11.7 14.06Q12 14.24 12.3 14.06L16.63 11.37Q17 11.15 16.63 10.93L15.54 10.28Q15.18 10.07 15.18 9.66V7.18Q15.18 6.38 15.88 6.8L22.14 10.54C22.68 10.86 22.68 11.44 22.14 11.76L12.57 17.33Q12 17.66 11.43 17.33L7.93 15.29Q7.48 15.03 7.93 14.76Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
