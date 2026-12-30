@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bluesky" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bluesky_flight {
+      0%,100% { transform:translateY(0) rotate(0) }
+      12% { transform:translateY(.56px) rotate(-1deg) }
+      36% { transform:translateY(-1.08px) rotate(1.6deg) }
+      53% { transform:translateY(-.35px) rotate(.8deg) }
+      69% { transform:translateY(-.8px) rotate(-1deg) }
+      87% { transform:translateY(.14px) rotate(.3deg) }
+    }
+    @keyframes si_bluesky_fore {
+      0%,100% { transform:scale(1) }
+      10% { transform:scale(1.025,.92) }
+      25% { transform:scale(.49,1.065) }
+      40% { transform:scale(1.035,.97) }
+      55% { transform:scale(.62,1.055) }
+      70% { transform:scale(1.025,.985) }
+      83% { transform:scale(.91,1.015) }
+    }
+    @keyframes si_bluesky_hind {
+      0%,14%,100% { transform:scale(1) }
+      29% { transform:scale(.59,.9) }
+      44% { transform:scale(1.055,1.065) }
+      59% { transform:scale(.72,.94) }
+      74% { transform:scale(1.04,1.035) }
+      88% { transform:scale(.93,.965) }
+    }
+    .si_bluesky g { transform-origin:12px 13.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bluesky_flight, svg.si_bluesky:hover .si_bluesky_flight > g {
+        animation:si_bluesky_flight .8s ease-in-out;
+      }
+      .si_bluesky_fore, svg.si_bluesky:hover .si_bluesky_fore > g {
+        animation:si_bluesky_fore .8s ease-in-out;
+      }
+      .si_bluesky_hind, svg.si_bluesky:hover .si_bluesky_hind > g {
+        animation:si_bluesky_hind .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="si_bluesky_flight">
+    <g>
+      <g class="si_bluesky_hind" fill="#1179F5">
+        <g>
+          <path d="M12 12.8C9.23 13.11 3.84 14.35 3.84 16.94C3.84 18.67 6.24 21.1 8.14 21.1C9.72 21.1 10.89 19.22 11.74 16.57Q12 15.76 12.26 16.57C13.11 19.22 14.28 21.1 15.86 21.1C17.76 21.1 20.16 18.67 20.16 16.94C20.16 14.35 14.77 13.11 12 12.8Z"/>
+        </g>
+      </g>
+      <g class="si_bluesky_fore" fill="#269EFF">
+        <g>
+          <path d="M11.7 10.85C9.56 6.98 5.37 2.9 3.36 2.9C1.93 2.9 1.36 3.89 1.52 5.75L1.96 10.38C2.21 12.99 4.05 14.54 7.09 14.54C8.86 14.54 10.44 14.05 11.63 13.62Q12 13.49 12.37 13.62C13.56 14.05 15.14 14.54 16.91 14.54C19.95 14.54 21.79 12.99 22.04 10.38L22.48 5.75C22.64 3.89 22.07 2.9 20.64 2.9C18.63 2.9 14.44 6.98 12.3 10.85Q12 11.39 11.7 10.85Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
