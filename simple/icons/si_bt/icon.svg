@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bt" width="128" height="128" viewBox="0 0 24 24" fill="#8042EF">
+  <style>
+    .si_bt_ring { transform-origin:12px 12px; --si_bt_motion:si_bt_ping 740ms ease-in-out }
+    .si_bt_arc { transform-origin:12px 12px; --si_bt_motion:si_bt_transmit 800ms ease-in-out }
+    .si_bt_b { transform-origin:8.65px 12px; --si_bt_motion:si_bt_send 660ms ease-in-out }
+    .si_bt_t { transform-origin:15.4px 12px; --si_bt_motion:si_bt_receive 800ms ease-in-out }
+    .si_bt_replay { transform-origin:inherit }
+    .si_bt_play, svg.si_bt:hover .si_bt_replay { animation:var(--si_bt_motion) }
+    @keyframes si_bt_ping {
+      0%,100% { transform:scale(1) }
+      14% { transform:scale(.955,.94) }
+      34% { transform:scale(1.064,1.085) }
+      54% { transform:scale(.995,.969) }
+      72% { transform:scale(1.044,1.031) }
+      87% { transform:scale(.993,1.004) }
+    }
+    @keyframes si_bt_transmit {
+      0% { transform:rotate(0); stroke-dasharray:14 62 }
+      12% { transform:rotate(-12deg); stroke-dasharray:9 62; animation-timing-function:cubic-bezier(.34,.08,.26,1) }
+      77% { transform:rotate(371deg); stroke-dasharray:17 62 }
+      91% { transform:rotate(357deg); stroke-dasharray:13 62 }
+      100% { transform:rotate(360deg); stroke-dasharray:14 62 }
+    }
+    @keyframes si_bt_send {
+      0%,100% { transform:none; fill:#8042EF }
+      14% { transform:translateY(.26px) scale(1.02,.93) }
+      34% { transform:translateY(-.85px) scale(.95,1.1); fill:#A689FF }
+      55% { transform:translateY(.32px) scale(1.04,.95); fill:#8042EF }
+      76% { transform:translateY(-.16px) scale(.99,1.025) }
+    }
+    @keyframes si_bt_receive {
+      0%,21%,100% { transform:none; fill:#8042EF }
+      30% { transform:translateY(.3px) scale(1.02,.91) }
+      42% { transform:translateY(-.65px) scale(.93,1.09); fill:#A689FF }
+      59% { transform:translateY(.36px) scale(1.03,.94); fill:#8042EF }
+      75% { transform:translateY(-.19px) scale(.99,1.035) }
+      89% { transform:translateY(.06px) scale(1,.985) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_bt_play, svg.si_bt:hover .si_bt_replay { animation:none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_bt_play si_bt_ring" fill="none" stroke-width="1.6">
+    <g class="si_bt_replay">
+      <circle cx="12" cy="12" r="9.6" stroke="#8042EF"/>
+      <g class="si_bt_play si_bt_arc" stroke="#A689FF" stroke-linecap="round" stroke-dasharray="14 62">
+        <g class="si_bt_replay">
+          <circle cx="12" cy="12" r="9.6" transform="rotate(193 12 12)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bt_play si_bt_b">
+    <g class="si_bt_replay">
+      <path fill-rule="evenodd" d="M6.8 8.3H9.02C10.39 8.3 11.23 9.08 11.23 10.34C11.23 11.04 10.95 11.56 10.38 11.89C11.07 12.18 11.45 12.79 11.45 13.56C11.45 14.89 10.54 15.7 9.1 15.7H6.8Q6 15.7 6 14.9V9.1Q6 8.3 6.8 8.3Z
+        M7.77 9.98Q7.77 9.77 7.98 9.77H8.79C9.29 9.77 9.58 10.03 9.58 10.5C9.58 10.97 9.29 11.23 8.79 11.23H7.98Q7.77 11.23 7.77 11.02Z
+        M7.77 12.84Q7.77 12.63 7.98 12.63H8.93C9.47 12.63 9.77 12.92 9.77 13.43C9.77 13.94 9.47 14.23 8.93 14.23H7.98Q7.77 14.23 7.77 14.02Z"/>
+    </g>
+  </g>
+  <g class="si_bt_play si_bt_t">
+    <g class="si_bt_replay">
+      <path d="M13.35 8.3H17.48Q18.15 8.3 18.15 8.97V9.37Q18.15 10.04 17.48 10.04H16.34V15Q16.34 15.7 15.64 15.7H15.19Q14.49 15.7 14.49 15V10.04H13.35Q12.68 10.04 12.68 9.37V8.97Q12.68 8.3 13.35 8.3Z"/>
+    </g>
+  </g>
+</svg>
