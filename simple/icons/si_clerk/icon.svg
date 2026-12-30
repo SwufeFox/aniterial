@@ -5,6 +5,9 @@
     .si_clerk_latch, svg.si_clerk:hover .si_clerk_latchAgain { animation:si_clerk_release 780ms ease-in-out }
     .si_clerk_dot, svg.si_clerk:hover .si_clerk_dotAgain { animation:si_clerk_pulse 800ms ease-in-out }
     .si_clerk_glint, svg.si_clerk:hover .si_clerk_glintAgain { animation:si_clerk_shine 800ms ease-in-out }
+    svg.si_clerk:hover :is(.si_clerk_turn, .si_clerk_latch, .si_clerk_dot, .si_clerk_glint) {
+      transform:none !important
+    }
     @keyframes si_clerk_unlock {
       0%,100% { transform:rotate(0) scale(1) }
       17% { transform:rotate(-11deg) scale(1.02,.94) }
