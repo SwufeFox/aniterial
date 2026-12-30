@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_automattic" width="128" height="128" viewBox="0 0 24 24" fill="#3EADF4">
+  <style>
+    .si_automattic g[class] { transform-origin:12px 12px }
+    .si_automattic_rim,svg.si_automattic:hover .si_automattic_rimReplay {
+      animation:si_automattic_spring 750ms cubic-bezier(.4,0,.25,1)
+    }
+    .si_automattic_wave,svg.si_automattic:hover .si_automattic_waveReplay {
+      animation:si_automattic_ripple 800ms cubic-bezier(.42,0,.23,1)
+    }
+    .si_automattic_bar,svg.si_automattic:hover .si_automattic_barReplay {
+      animation:si_automattic_flick 800ms cubic-bezier(.45,0,.23,1)
+    }
+    @keyframes si_automattic_flick {
+      0%,92%,100% { transform:rotate(0deg) scale(1) }
+      20% { transform:rotate(47deg) scale(1.18,.69) }
+      41% { transform:rotate(-14deg) scale(.89,1.15) }
+      57% { transform:rotate(8deg) scale(1.05,.94) }
+      71% { transform:rotate(-3.5deg) scale(.97,1.03) }
+      83% { transform:rotate(1.4deg) scale(1.01,.99) }
+    }
+    @keyframes si_automattic_spring {
+      0%,100% { transform:scale(1) }
+      23% { transform:scale(1.043,.91) }
+      46% { transform:scale(.949,1.076) }
+      65% { transform:scale(1.028,.959) }
+      83% { transform:scale(.989,1.018) }
+    }
+    @keyframes si_automattic_ripple {
+      0%,12%,100% { transform:rotate(0deg) translateY(0) }
+      30% { transform:rotate(-11deg) translateY(.6px) }
+      49% { transform:rotate(21deg) translateY(-.72px) }
+      67% { transform:rotate(-9deg) translateY(.39px) }
+      83% { transform:rotate(4deg) translateY(-.16px) }
+    }
+    svg.si_automattic:hover :is(.si_automattic_rim,.si_automattic_wave,.si_automattic_bar) { transform:none!important }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_automattic g { animation:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_automattic_ring">
+      <path clip-rule="evenodd" d="M12 2.4C18.05 2.4 22.4 6.27 22.4 12S18.05 21.6 12 21.6 1.6 17.73 1.6 12 5.95 2.4 12 2.4ZM12 5.24C7.82 5.24 4.96 7.88 4.96 12S7.82 18.76 12 18.76 19.04 16.12 19.04 12 16.18 5.24 12 5.24Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_automattic_rim">
+    <g class="si_automattic_rimReplay" clip-path="url(#si_automattic_ring)">
+      <path d="M0 0H24V24H0Z"/>
+      <g class="si_automattic_wave">
+        <g class="si_automattic_waveReplay">
+          <path fill="#108CE8" d="M-1 10C1.7 16.5 6.15 20.24 12 20.24S22.3 16.5 25 10V26H-1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(32.5 12 12)">
+    <g class="si_automattic_bar">
+      <g class="si_automattic_barReplay">
+        <path d="M12 9.12V14.88" stroke="#3EADF4" stroke-width="2.68" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

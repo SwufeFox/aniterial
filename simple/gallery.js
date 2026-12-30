@@ -366,5 +366,6 @@ const simpleIcons = {
 "si_autodeskmaya":{"title":"Autodesk Maya","slug":"autodeskmaya","hex":"37A5CC","source":"https://area.autodesk.com/learn/courses/maya-intro","group":5,"jelly":"Gem"},
 "si_autodeskrevit":{"title":"Autodesk Revit","slug":"autodeskrevit","hex":"186BFF","source":"https://www.autodesk.com/products/revit","group":5,"jelly":"File"},
 "si_autohotkey":{"title":"AutoHotkey","slug":"autohotkey","hex":"334455","source":"https://www.autohotkey.com","group":5,"jelly":"Prompt"},
-"si_autoit":{"title":"AutoIt","slug":"autoit","hex":"5D83AC","source":"https://www.autoitscript.com","group":5,"jelly":"Monitor"}
+"si_autoit":{"title":"AutoIt","slug":"autoit","hex":"5D83AC","source":"https://www.autoitscript.com","group":5,"jelly":"Monitor"},
+"si_automattic":{"title":"Automattic","slug":"automattic","hex":"3499CD","source":"https://automattic.com/press/brand-materials","group":5,"jelly":"Globe"}
 }
