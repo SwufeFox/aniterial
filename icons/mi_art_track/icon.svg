@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_art_track" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_art_track_bounce {
+      0%, 100% { transform: none }
+      12% { transform: translate(-.1px,.65px) scale(1.06,.87) }
+      33% { transform: translate(-.15px,-2.2px) rotate(-8deg) scale(.94,1.1) }
+      53% { transform: translate(-.1px,.5px) rotate(2deg) scale(1.05,.9) }
+      70% { transform: translateY(-.55px) rotate(-2deg) scale(.985,1.04) }
+      85% { transform: translateY(.1px) scale(1.01,.98) }
+    }
+    @keyframes mi_art_track_peaks {
+      0%, 100% { transform: none }
+      19% { transform: scale(1.03,.81) }
+      41% { transform: translateY(-.48px) scale(.97,1.22) }
+      60% { transform: scale(1.04,.86) }
+      77% { transform: scale(.99,1.06) }
+    }
+    @keyframes mi_art_track_pulse {
+      0%, 100% { stroke-dasharray: 6 10 }
+      25% { stroke-dasharray: 2.3 10 }
+      51% { stroke-dasharray: 6.9 10 }
+      71% { stroke-dasharray: 5.5 10 }
+      86% { stroke-dasharray: 6.15 10 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_art_track_cover, svg.mi_art_track:hover .mi_art_track_cover > g {
+        transform-origin: 7px 12px;
+        animation: mi_art_track_bounce .8s ease-in-out;
+      }
+      .mi_art_track_land, svg.mi_art_track:hover .mi_art_track_land > g {
+        transform-origin: 7px 15.4px;
+        animation: mi_art_track_peaks .8s ease-in-out;
+      }
+      .mi_art_track_list > g, svg.mi_art_track:hover .mi_art_track_list > g > g {
+        animation: mi_art_track_pulse .56s ease-in-out var(--mi_art_track_delay);
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_art_track_cover">
+    <g>
+      <rect x="2" y="7" width="10" height="10" rx="2.35" fill="#22CA91"/>
+      <g class="mi_art_track_land">
+        <g>
+          <path fill="#fff" d="M4.35 15.4C3.59 15.4 3.25 14.76 3.69 14.17L4.7 12.83Q5.2 12.18 5.75 12.81L6.53 13.72L7.89 11.85Q8.43 11.1 8.97 11.85L10.33 14.17C10.74 14.84 10.37 15.4 9.65 15.4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_art_track_list" fill="none" stroke="#009F70" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 10">
+    <g style="--mi_art_track_delay:.08s"><g><path d="M15 8h7"/></g></g>
+    <g style="--mi_art_track_delay:.16s"><g><path d="M15 12h7"/></g></g>
+    <g style="--mi_art_track_delay:.24s"><g><path d="M15 16h7"/></g></g>
+  </g>
+</svg>

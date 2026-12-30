@@ -1957,5 +1957,6 @@ const gallery = {
   "mi_rsvp": [3, "rsvp"],
   "mi_lyrics": [4, "lyrics"],
   "mi_piano": [4, "piano"],
-  "mi_piano_off": [4, "piano_off"]
+  "mi_piano_off": [4, "piano_off"],
+  "mi_art_track": [4, "art_track"]
 }
