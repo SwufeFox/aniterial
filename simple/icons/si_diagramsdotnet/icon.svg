@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_diagramsdotnet" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .si_diagramsdotnet_tile {
+      --si_diagramsdotnet_motion: si_diagramsdotnet_press 740ms;
+      transform-origin: 12px 12px;
+    }
+    .si_diagramsdotnet_top {
+      --si_diagramsdotnet_motion: si_diagramsdotnet_launch 380ms;
+      transform-origin: 12px 8.4px;
+    }
+    .si_diagramsdotnet_first {
+      --si_diagramsdotnet_motion: si_diagramsdotnet_draw 210ms 90ms;
+    }
+    .si_diagramsdotnet_second {
+      --si_diagramsdotnet_motion: si_diagramsdotnet_draw 210ms 200ms;
+    }
+    .si_diagramsdotnet_left {
+      --si_diagramsdotnet_motion: si_diagramsdotnet_pop 390ms 300ms;
+      --si_diagramsdotnet_tilt: 4deg;
+      transform-origin: 7.5px 14.6px;
+    }
+    .si_diagramsdotnet_right {
+      --si_diagramsdotnet_motion: si_diagramsdotnet_pop 390ms 410ms;
+      --si_diagramsdotnet_tilt: -4deg;
+      transform-origin: 16.5px 14.6px;
+    }
+    .si_diagramsdotnet_load > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_diagramsdotnet_load,
+      svg.si_diagramsdotnet:hover .si_diagramsdotnet_load > g {
+        animation: var(--si_diagramsdotnet_motion) cubic-bezier(.32,0,.28,1) backwards;
+      }
+      svg.si_diagramsdotnet:hover .si_diagramsdotnet_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+    @keyframes si_diagramsdotnet_press {
+      0% { transform: scale(.95,.95) }
+      15% { transform: scale(1.025,.96) translateY(.25px) }
+      33% { transform: scale(.98,1.025) translateY(-.25px) }
+      49% { transform: none }
+      63% { transform: scale(1.018,.965) translateY(.3px) }
+      79% { transform: scale(.988,1.018) translateY(-.15px) }
+      100% { transform: none }
+    }
+    @keyframes si_diagramsdotnet_launch {
+      0% { transform: scale(.74,.68) }
+      32% { transform: scale(.96,1.18) }
+      55% { transform: scale(1.09,.9) }
+      77% { transform: scale(.98,1.04) }
+      100% { transform: none }
+    }
+    @keyframes si_diagramsdotnet_draw {
+      0% { stroke-dashoffset: 8; opacity: 0 }
+      5% { opacity: 1 }
+      100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_diagramsdotnet_pop {
+      0% { transform: rotate(0deg) scale(0) }
+      35% { transform: rotate(var(--si_diagramsdotnet_tilt)) scale(.97,1.17) }
+      56% { transform: rotate(calc(-.6 * var(--si_diagramsdotnet_tilt))) scale(1.13,.89) }
+      77% { transform: rotate(0deg) scale(.964,1.056) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_diagramsdotnet_load si_diagramsdotnet_tile">
+    <g>
+      <path fill="#e94d08" d="M2 15h20v3.25A3.75 3.75 0 0 1 18.25 22H5.75A3.75 3.75 0 0 1 2 18.25Z"/>
+      <rect x="2" y="2" width="20" height="19" rx="3.75" fill="#ff671f"/>
+      <g fill="none" stroke="#fff" stroke-width="1.45" stroke-linecap="round" stroke-dasharray="8 16">
+        <g class="si_diagramsdotnet_load si_diagramsdotnet_first">
+          <g><path d="M10.9 8.4 7.5 14.6"/></g>
+        </g>
+        <g class="si_diagramsdotnet_load si_diagramsdotnet_second">
+          <g><path d="M13.1 8.4 16.5 14.6"/></g>
+        </g>
+      </g>
+      <g class="si_diagramsdotnet_load si_diagramsdotnet_top">
+        <g><rect x="8.75" y="4.3" width="6.5" height="5.2" rx="1.5"/></g>
+      </g>
+      <g class="si_diagramsdotnet_load si_diagramsdotnet_left">
+        <g><rect x="4.25" y="13.5" width="6.5" height="5.2" rx="1.5"/></g>
+      </g>
+      <g class="si_diagramsdotnet_load si_diagramsdotnet_right">
+        <g><rect x="13.25" y="13.5" width="6.5" height="5.2" rx="1.5"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
