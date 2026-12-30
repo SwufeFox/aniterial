@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_blueprint" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_blueprint_draft {
+      0% {stroke-dashoffset:104; opacity:0}
+      3% {opacity:1}
+      100% {stroke-dashoffset:0}
+    }
+    @keyframes si_blueprint_dock {
+      0% {transform:translate(1.7px,1px) scale(.18); opacity:0}
+      22% {opacity:1}
+      67% {transform:translate(-.12px,-.07px) scale(1.031)}
+      85% {transform:scale(.983)}
+      100% {transform:none}
+    }
+    @keyframes si_blueprint_press {
+      0% {transform:scale(.92,.89)}
+      40% {transform:scale(.988,1.018)}
+      60% {transform:scale(1.054,.94)}
+      77% {transform:scale(.98,1.029)}
+      91% {transform:scale(1.009,.991)}
+      100% {transform:none}
+    }
+    @keyframes si_blueprint_tile {
+      0% {transform:scale(.05); opacity:0}
+      18% {opacity:1}
+      49% {transform:scale(1.09)}
+      72% {transform:scale(.83)}
+      100% {transform:none}
+    }
+    .si_blueprint_press, .si_blueprint_press > g {transform-origin:12px 12px}
+    .si_blueprint_wall, .si_blueprint_wall > g {transform-origin:16.55px 14.625px}
+    .si_blueprint_tile, .si_blueprint_tile > g {transform-origin:9.725px 10.69px}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_blueprint_press, svg.si_blueprint:hover .si_blueprint_press > g {
+        animation:si_blueprint_press 740ms ease-in-out
+      }
+      .si_blueprint_frame, svg.si_blueprint:hover .si_blueprint_frame > g {
+        stroke-dasharray:104 120;
+        animation:si_blueprint_draft 360ms cubic-bezier(.32,0,.32,1) backwards
+      }
+      .si_blueprint_inset, svg.si_blueprint:hover .si_blueprint_inset > g {
+        stroke-dasharray:104 120;
+        animation:si_blueprint_draft 270ms ease-out 130ms backwards
+      }
+      .si_blueprint_wall, svg.si_blueprint:hover .si_blueprint_wall > g {
+        animation:si_blueprint_dock 340ms ease-in-out 205ms backwards
+      }
+      .si_blueprint_seams, svg.si_blueprint:hover .si_blueprint_seams > g {
+        stroke-dasharray:104 120;
+        animation:si_blueprint_draft 205ms ease-out 315ms backwards
+      }
+      .si_blueprint_tile, svg.si_blueprint:hover .si_blueprint_tile > g {
+        animation:si_blueprint_tile 370ms ease-in-out 430ms backwards
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_blueprint_press" stroke="#1277EE" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_blueprint_frame">
+        <g>
+          <path pathLength="100" d="M3.35 7.05 11.4 2.43Q12 2.08 12.6 2.43L20.65 7.05"/>
+          <path pathLength="100" d="M3.35 7.05V16.25Q3.35 16.95 3.96 17.3L12 21.92"/>
+          <path pathLength="100" d="M3.35 7.05 7.45 9.375"/>
+        </g>
+      </g>
+      <g class="si_blueprint_wall" fill="#1277EE">
+        <g>
+          <path d="M20.65 7.05V16.25Q20.65 16.95 20.04 17.3L12 21.92V17.25L16.55 14.625V9.375Z"/>
+        </g>
+      </g>
+      <g class="si_blueprint_tile" fill="#49BDFF" stroke="none">
+        <g>
+          <path d="M7.45 9.375 12 6.75V12L7.45 14.625Z"/>
+        </g>
+      </g>
+      <g class="si_blueprint_inset">
+        <g>
+          <path pathLength="100" d="M7.45 9.375 12 6.75 16.55 9.375"/>
+          <path pathLength="100" d="M7.45 9.375V14.625L12 17.25"/>
+        </g>
+      </g>
+      <g class="si_blueprint_seams" stroke-width="1.28">
+        <g>
+          <path pathLength="100" d="M12 12V6.75"/>
+          <path pathLength="100" d="M12 12 7.45 14.625"/>
+          <path pathLength="100" d="M12 12 16.55 14.625"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

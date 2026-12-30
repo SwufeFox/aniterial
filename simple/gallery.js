@@ -464,5 +464,6 @@ const simpleIcons = {
 "si_blockbench":{"title":"Blockbench","slug":"blockbench","hex":"1E93D9","source":"https://www.blockbench.net/wiki/blockbench/logos","guidelines":"https://www.blockbench.net/wiki/blockbench/logos","group":5,"jelly":"Monitor"},
 "si_blockchaindotcom":{"title":"Blockchain.com","slug":"blockchaindotcom","hex":"121D33","source":"https://www.blockchain.com/en/press","guidelines":"https://www.blockchain.com/en/press","group":5,"jelly":"Gem"},
 "si_blogger":{"title":"Blogger","slug":"blogger","hex":"FF5722","source":"https://www.blogger.com","group":2,"jelly":"Calendar"},
-"si_bloglovin":{"title":"Bloglovin","slug":"bloglovin","hex":"000000","source":"https://www.bloglovin.com/widgets","group":8,"jelly":"Prompt"}
+"si_bloglovin":{"title":"Bloglovin","slug":"bloglovin","hex":"000000","source":"https://www.bloglovin.com/widgets","group":8,"jelly":"Prompt"},
+"si_blueprint":{"title":"Blueprint","slug":"blueprint","hex":"137CBD","source":"https://blueprintjs.com/docs","group":5,"jelly":"Database"}
 }
