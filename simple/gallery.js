@@ -218,5 +218,6 @@ const simpleIcons = {
 "si_alternativeto":{"title":"AlternativeTo","slug":"alternativeto","hex":"0289D5","source":"https://alternativeto.net","group":5,"jelly":"Link"},
 "si_alwaysdata":{"title":"Alwaysdata","slug":"alwaysdata","hex":"E9568E","source":"https://www.alwaysdata.com","group":7,"jelly":"Voice"},
 "si_amd":{"title":"AMD","slug":"amd","hex":"ED1C24","source":"https://www.amd.com","group":1,"jelly":"Checkpoint"},
-"si_ameba":{"title":"Ameba","slug":"ameba","hex":"2D8C3C","source":"https://ameblo.jp","aliases":{"aka":["Ameba Blog","Ameblo"],"loc":{"ja-JP":"アメブロ"}},"group":4,"jelly":"Sprout"}
+"si_ameba":{"title":"Ameba","slug":"ameba","hex":"2D8C3C","source":"https://ameblo.jp","aliases":{"aka":["Ameba Blog","Ameblo"],"loc":{"ja-JP":"アメブロ"}},"group":4,"jelly":"Sprout"},
+"si_americanairlines":{"title":"American Airlines","slug":"americanairlines","hex":"0078D2","source":"https://news.aa.com","group":5,"jelly":"Send"}
 }
