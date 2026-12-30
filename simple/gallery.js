@@ -193,5 +193,6 @@ const simpleIcons = {
 "si_akasaair":{"title":"Akasa Air","slug":"akasaair","hex":"FF6300","source":"https://www.akasaair.com","group":2,"jelly":"Flame"},
 "si_akaunting":{"title":"Akaunting","slug":"akaunting","hex":"6DA252","source":"https://akaunting.com/logo","license":{"type":"GPL-3.0-only"},"group":4,"jelly":"Activity"},
 "si_akiflow":{"title":"Akiflow","slug":"akiflow","hex":"AF38F9","source":"https://www.akiflow.com","group":6,"jelly":"Code"},
-"si_alacritty":{"title":"Alacritty","slug":"alacritty","hex":"F46D01","source":"https://github.com/alacritty/alacritty/blob/6d8db6b9dfadd6164c4be7a053f25db8ef6b7998/extra/logo/alacritty-simple.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"}
+"si_alacritty":{"title":"Alacritty","slug":"alacritty","hex":"F46D01","source":"https://github.com/alacritty/alacritty/blob/6d8db6b9dfadd6164c4be7a053f25db8ef6b7998/extra/logo/alacritty-simple.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"},
+"si_alamy":{"title":"Alamy","slug":"alamy","hex":"00FF7B","source":"https://www.alamy.com","group":4,"jelly":"Sprout"}
 }
