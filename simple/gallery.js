@@ -503,5 +503,6 @@ const simpleIcons = {
 "si_brave":{"title":"Brave","slug":"brave","hex":"FB542B","source":"https://brave.com/brave-branding-assets","guidelines":"https://brave.com/brave-branding-assets","group":1,"jelly":"Tools"},
 "si_braveorigin":{"title":"Brave Origin","slug":"braveorigin","hex":"000000","source":"https://brave.com/origin/","group":8,"jelly":"Memory"},
 "si_breaker":{"title":"Breaker","slug":"breaker","hex":"003DAD","source":"https://www.breaker.audio/i/brand","group":5,"jelly":"Search"},
-"si_brenntag":{"title":"Brenntag","slug":"brenntag","hex":"1A0033","source":"https://www.brenntag.com","group":6,"jelly":"Code"}
+"si_brenntag":{"title":"Brenntag","slug":"brenntag","hex":"1A0033","source":"https://www.brenntag.com","group":6,"jelly":"Code"},
+"si_brevo":{"title":"Brevo","slug":"brevo","hex":"0B996E","source":"https://www.brevo.com","group":4,"jelly":"Check"}
 }

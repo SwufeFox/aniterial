@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_brevo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_brevo_disc { transform-origin: 12px 12px; --si_brevo_move: si_brevo_bounce 750ms }
+    .si_brevo_top { transform-origin: 10px 11.4px; --si_brevo_move: si_brevo_lift 740ms }
+    .si_brevo_bottom { transform-origin: 10px 11.4px; --si_brevo_move: si_brevo_follow 800ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_brevo_auto, svg.si_brevo:hover .si_brevo_replay {
+        animation: var(--si_brevo_move) cubic-bezier(.36,0,.24,1);
+      }
+    }
+    @keyframes si_brevo_bounce {
+      0%,100% { transform: none }
+      14% { transform: translateY(.66px) scale(1.066,.87) rotate(-5deg) }
+      35% { transform: translateY(-.32px) scale(.933,1.05) rotate(3deg) }
+      55% { transform: translateY(.23px) scale(1.037,.953) rotate(-1.7deg) }
+      77% { transform: translateY(-.1px) scale(.989,1.015) rotate(.6deg) }
+    }
+    @keyframes si_brevo_lift {
+      0%,100% { transform: none }
+      12% { transform: skewY(3deg) scaleY(.84) }
+      32% { transform: skewY(-3deg) scaleY(1.18) }
+      51% { transform: skewY(2deg) scaleY(.912) }
+      70% { transform: skewY(-.8deg) scaleY(1.038) }
+      87% { transform: scaleY(.989) }
+    }
+    @keyframes si_brevo_follow {
+      0%,10%,100% { transform: none }
+      27% { transform: skewY(-2deg) scaleY(.83) }
+      46% { transform: skewY(3deg) scaleY(1.155) }
+      63% { transform: skewY(-1deg) scaleY(.925) }
+      79% { transform: skewY(.5deg) scaleY(1.035) }
+      91% { transform: scaleY(.991) }
+    }
+  </style>
+  <g class="si_brevo_disc si_brevo_auto" fill="#fff">
+    <g class="si_brevo_disc si_brevo_replay">
+      <circle cx="12" cy="12" r="10.45" fill="#06AA73"/>
+      <g class="si_brevo_bottom si_brevo_auto">
+        <g class="si_brevo_bottom si_brevo_replay">
+          <path d="M7.8 13.65H9.8V16.31Q9.8 16.65 10.14 16.65H11.7C13.75 16.65 15.16 15.56 15.16 14.16C15.16 12.97 14.29 12.14 13.04 11.86L14.45 10.62C16.11 11.25 17.21 12.5 17.21 14.14C17.21 16.64 14.96 18.55 11.79 18.55H9Q7.8 18.55 7.8 17.35Z"/>
+        </g>
+      </g>
+      <g class="si_brevo_top si_brevo_auto">
+        <g class="si_brevo_top si_brevo_replay">
+          <path fill-rule="evenodd" d="M7.8 15.2V6.75Q7.8 5.55 9 5.55H12.59C14.79 5.55 16.17 6.84 16.17 8.67C16.17 10.94 14.4 11.91 11.98 12.7C10.77 13.1 9.8 13.74 9.8 15.04V15.2ZM9.8 11.95V7.86Q9.8 7.45 10.21 7.45H12.53C13.54 7.45 14.13 7.94 14.13 8.68C14.13 9.7 13.16 10.29 11.91 10.7C10.85 11.05 10.22 11.4 9.8 11.95Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
