@@ -716,5 +716,6 @@ const simpleIcons = {
 "si_confluence":{"title":"Confluence","slug":"confluence","hex":"172B4D","source":"https://www.atlassian.com/company/news/press-kit","group":5,"jelly":"Share"},
 "si_construct3":{"title":"Construct 3","slug":"construct3","hex":"00FFDA","source":"https://www.construct.net","guidelines":"https://www.construct.net","group":5,"jelly":"Retry"},
 "si_consul":{"title":"Consul","slug":"consul","hex":"F24C53","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":1,"jelly":"Group"},
-"si_contabo":{"title":"Contabo","slug":"contabo","hex":"00AAEB","source":"https://contabo.com","group":5,"jelly":"Link"}
+"si_contabo":{"title":"Contabo","slug":"contabo","hex":"00AAEB","source":"https://contabo.com","group":5,"jelly":"Link"},
+"si_contactlesspayment":{"title":"Contactless Payment","slug":"contactlesspayment","hex":"000000","source":"https://en.wikipedia.org/wiki/Contactless_payment","group":8,"jelly":"Volume"}
 }

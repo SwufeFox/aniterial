@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_contactlesspayment" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_contactlesspayment_tap {
+      0%, 100% { transform: none }
+      15% { transform: translate(.32px,-.82px) rotate(8deg) }
+      34% { transform: translate(-.87px,.55px) rotate(-11deg) scale(.91,1.05) }
+      44% { transform: translate(-.65px,.45px) rotate(-8deg) scale(.96,1.02) }
+      66% { transform: translate(.19px,-.36px) rotate(4deg) }
+      84% { transform: translate(-.08px,.1px) rotate(-1.5deg) }
+    }
+    @keyframes si_contactlesspayment_rim {
+      0%, 19%, 100% { transform: none }
+      39% { transform: scale(.981,1.066) }
+      60% { transform: scale(1.018,.976) }
+      79% { transform: scale(.995,1.01) }
+    }
+    @keyframes si_contactlesspayment_signal {
+      0%, 100% { transform: none; stroke: #ff602b }
+      17% { transform: scaleY(.89); stroke: #ed4140 }
+      44% { transform: scaleY(var(--si_contactlesspayment_rise,1.11)); stroke: #ffab24 }
+      72% { transform: scaleY(.955); stroke: #ff7627 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_contactlesspayment_hand {
+        --si_contactlesspayment_play: si_contactlesspayment_tap 740ms;
+        --si_contactlesspayment_origin: 19.6px 13.25px;
+      }
+      .si_contactlesspayment_field { --si_contactlesspayment_play: si_contactlesspayment_rim 700ms }
+      .si_contactlesspayment_waves {
+        --si_contactlesspayment_play: si_contactlesspayment_signal 380ms;
+      }
+      .si_contactlesspayment_auto,
+      .si_contactlesspayment_auto > g {
+        transform-origin: var(--si_contactlesspayment_origin,10.6px 12px);
+      }
+      .si_contactlesspayment_auto,
+      svg.si_contactlesspayment:hover .si_contactlesspayment_auto > g {
+        animation: var(--si_contactlesspayment_play) var(--si_contactlesspayment_delay,0ms) cubic-bezier(.34,0,.22,1);
+      }
+      svg.si_contactlesspayment:hover .si_contactlesspayment_auto {
+        transform: none !important;
+        stroke: inherit !important;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#ff602b" stroke-linecap="round">
+    <g class="si_contactlesspayment_auto si_contactlesspayment_field">
+      <g><ellipse cx="10.6" cy="12" rx="8.95" ry="7.47" stroke-width="1.22"/></g>
+    </g>
+    <g class="si_contactlesspayment_waves" stroke-width="1.33">
+      <g class="si_contactlesspayment_auto" style="--si_contactlesspayment_delay:180ms;--si_contactlesspayment_rise:1.35">
+        <g><path d="M4.27 10.67c.6.78.6 1.88 0 2.66"/></g>
+      </g>
+      <g class="si_contactlesspayment_auto" style="--si_contactlesspayment_delay:260ms;--si_contactlesspayment_rise:1.2">
+        <g><path d="M6.63 9.62c.96 1.46.96 3.3 0 4.76"/></g>
+      </g>
+      <g class="si_contactlesspayment_auto" style="--si_contactlesspayment_delay:340ms;--si_contactlesspayment_rise:1.14">
+        <g><path d="M8.91 8.56c1.42 2.07 1.42 4.81 0 6.88"/></g>
+      </g>
+      <g class="si_contactlesspayment_auto" style="--si_contactlesspayment_delay:420ms">
+        <g><path d="M11.19 7.5c1.89 2.69 1.89 6.31 0 9"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_contactlesspayment_auto si_contactlesspayment_hand" fill="#ff872e">
+    <g>
+      <path d="M18.55 10.6l1.46-.16c.89-.09 1.47.39 1.91 1.22l.6 1.14c.56 1.05.53 2.13-.03 3.08-.34.58-.94.92-1.7.8l-.73-.12c-.84-.14-1.48-.55-1.89-1.22l-1.31-.94c-.53-.39-.52-1.12.04-1.5z"/>
+      <rect x="14.96" y="8.72" width="5.88" height="4.94" rx=".88" fill="#da3343" transform="rotate(11 17.9 11.19)"/>
+      <path d="M21.25 12.84l-2.52-1.8c-.51-.37-1.15-.31-1.51.18-.36.5-.22 1.11.3 1.49l1.06.78c.36.27.5.53.57.9l.14.64 2.32.33z"/>
+    </g>
+  </g>
+</svg>
