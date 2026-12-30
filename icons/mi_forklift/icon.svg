@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_forklift" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    .mi_forklift_cab { --mi_forklift_motion: mi_forklift_rock; transform-origin: 9px 17px }
+    .mi_forklift_rear { --mi_forklift_motion: mi_forklift_bounce; transform-origin: 4.6px 20.5px }
+    .mi_forklift_front { --mi_forklift_motion: mi_forklift_press; transform-origin: 12.6px 20.5px }
+    .mi_forklift_slide { --mi_forklift_motion: mi_forklift_lift; transform-origin: 18px 18.3px }
+    .mi_forklift_tine { --mi_forklift_motion: mi_forklift_flex; transform-origin: 18px 18.3px }
+    .mi_forklift_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_forklift_start, svg.mi_forklift:hover .mi_forklift_replay {
+        animation: var(--mi_forklift_motion) 800ms ease-in-out;
+      }
+    }
+    @keyframes mi_forklift_lift {
+      0%, 96%, 100% { transform: translateY(0) }
+      12% { transform: translateY(.5px) }
+      36% { transform: translateY(-5.8px) }
+      46% { transform: translateY(-5.05px) }
+      54% { transform: translateY(-5.25px) }
+      73% { transform: translateY(.45px) }
+      84% { transform: translateY(-.48px) }
+    }
+    @keyframes mi_forklift_flex {
+      0%, 10%, 98%, 100% { transform: rotate(0) }
+      23% { transform: rotate(9deg) }
+      41% { transform: rotate(-9deg) }
+      51% { transform: rotate(3deg) }
+      65% { transform: rotate(-6deg) }
+      77% { transform: rotate(10deg) }
+      88% { transform: rotate(-4deg) }
+    }
+    @keyframes mi_forklift_rock {
+      0%, 97%, 100% { transform: none }
+      16% { transform: translateY(.34px) rotate(3deg) scale(1.01,.91) }
+      37% { transform: translateY(-.32px) rotate(-4deg) scale(.99,1.045) }
+      49% { transform: rotate(1.6deg) scaleY(.98) }
+      64% { transform: rotate(-1.4deg) scaleY(1.02) }
+      77% { transform: translateY(.28px) rotate(2.6deg) scale(1.01,.93) }
+      88% { transform: rotate(-1.2deg) scaleY(1.025) }
+    }
+    @keyframes mi_forklift_press {
+      0%, 54%, 96%, 100% { transform: none }
+      18% { transform: scale(1.04,.88) }
+      38% { transform: scale(.97,1.065) }
+      78% { transform: scale(1.035,.9) }
+      88% { transform: scale(.985,1.035) }
+    }
+    @keyframes mi_forklift_bounce {
+      0%, 56%, 97%, 100% { transform: none }
+      22% { transform: scale(.97,1.05) }
+      41% { transform: scale(1.06,.9) }
+      81% { transform: scale(1.04,.94) }
+      91% { transform: scale(.985,1.025) }
+    }
+  </style>
+  <g class="mi_forklift_start mi_forklift_cab">
+    <g class="mi_forklift_replay">
+      <path fill="#22CA91" d="M3.75 11.15V6.35c0-1.25.87-2.15 2.13-2.15h3.45c1.02 0 1.76.49 2.2 1.42l3.83 8.27c.27.58.39 1.18.39 1.88v.7c0 1.23-.9 2.08-2.1 2.08H3.83a2.38 2.38 0 0 1-2.38-2.38v-2.53c0-1.36.97-2.4 2.3-2.49Z"/>
+      <path fill="#fff" d="M5.6 6.86c0-.5.32-.81.81-.81h2.62c.49 0 .77.21.96.63l2.46 5.36c.18.4-.03.76-.48.76H8.46c-.37 0-.65-.12-.91-.37l-1.63-1.56a1.04 1.04 0 0 1-.32-.79Z"/>
+    </g>
+  </g>
+  <g class="mi_forklift_start mi_forklift_rear">
+    <g class="mi_forklift_replay">
+      <circle cx="4.6" cy="17.95" r="2.55"/>
+      <circle cx="4.6" cy="17.95" r="1.1" fill="#fff"/>
+    </g>
+  </g>
+  <g class="mi_forklift_start mi_forklift_front">
+    <g class="mi_forklift_replay">
+      <circle cx="12.6" cy="17.35" r="3.15"/>
+      <circle cx="12.6" cy="17.35" r="1.4" fill="#fff"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#007D68" stroke-width="2" stroke-linecap="round">
+    <path d="M18 4.5v7"/>
+    <g class="mi_forklift_start mi_forklift_slide">
+      <g class="mi_forklift_replay">
+        <path d="M18 10.5v7.8"/>
+        <g class="mi_forklift_start mi_forklift_tine">
+          <g class="mi_forklift_replay">
+            <path d="M18 18.3h3.55"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

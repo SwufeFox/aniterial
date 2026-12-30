@@ -2191,5 +2191,6 @@ const gallery = {
   "mi_handyman": [7, "handyman"],
   "mi_miscellaneous_services": [7, "miscellaneous_services"],
   "mi_scale": [7, "scale"],
-  "mi_conveyor_belt": [7, "conveyor_belt"]
+  "mi_conveyor_belt": [7, "conveyor_belt"],
+  "mi_forklift": [7, "forklift"]
 }
