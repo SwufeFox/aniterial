@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fax" width="128" height="128" viewBox="0 0 24 24" fill="#339CFF">
+  <style>
+    .mi_fax_sheet { --mi_fax_motion:mi_fax_feed; transform-origin:15px 9.25px }
+    .mi_fax_body { --mi_fax_motion:mi_fax_press; transform-origin:15px 20.25px }
+    .mi_fax_key { --mi_fax_motion:mi_fax_tap; transform-origin:19.9px 16.55px }
+    .mi_fax_phone { --mi_fax_motion:mi_fax_hop; transform-origin:3.75px 20.75px }
+    .mi_fax_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_fax_auto, svg.mi_fax:hover .mi_fax_replay {
+        animation:var(--mi_fax_motion) .8s cubic-bezier(.38,0,.23,1);
+      }
+    }
+    @keyframes mi_fax_tap {
+      0%, 32%, 100% { transform:none }
+      11% { transform:translateY(.27px) scale(.8) }
+      21% { transform:scale(1.13) }
+    }
+    @keyframes mi_fax_feed {
+      0%, 94%, 100% { transform:none }
+      12% { transform:translateY(-.48px) }
+      28% { transform:translateY(1.85px) }
+      34% { transform:translateY(1.72px) }
+      47% { transform:translateY(3.15px) }
+      66% { transform:translateY(-1.17px) rotate(-1.1deg) }
+      81% { transform:translateY(.4px) rotate(.45deg) }
+    }
+    @keyframes mi_fax_press {
+      0%, 87%, 100% { transform:none }
+      13% { transform:scale(1.018,.955) }
+      24% { transform:scale(.99,1.025) }
+      45% { transform:scale(1.035,.91) }
+      61% { transform:scale(.979,1.052) }
+      74% { transform:scale(1.012,.976) }
+    }
+    @keyframes mi_fax_hop {
+      0%, 40%, 98%, 100% { transform:none }
+      53% { transform:scale(1.07,.93) }
+      68% { transform:translateY(-1.46px) rotate(-2deg) scale(.96,1.04) }
+      81% { transform:scale(1.055,.95) }
+      90% { transform:scale(.985,1.016) }
+    }
+  </style>
+  <g class="mi_fax_auto mi_fax_sheet">
+    <g class="mi_fax_replay">
+      <path fill="#076CEF" d="M9.25 13V5.85A2.6 2.6 0 0 1 11.85 3.25H18.15A2.6 2.6 0 0 1 20.75 5.85V13Z"/>
+      <path fill="#FFF" d="M10.9 12.75V5.95Q10.9 4.9 11.95 4.9H18.05Q19.1 4.9 19.1 5.95V12.75Z"/>
+    </g>
+  </g>
+  <g class="mi_fax_auto mi_fax_body">
+    <g class="mi_fax_replay">
+      <rect x="7.5" y="9.25" width="15" height="11" rx="2.8"/>
+      <g fill="#FFF">
+        <rect x="9.4" y="11.85" width="4.4" height="5.8" rx="1.18"/>
+        <circle cx="16.35" cy="12.95" r="1.03"/>
+        <circle cx="19.9" cy="12.95" r="1.03"/>
+        <circle cx="16.35" cy="16.55" r="1.03"/>
+        <g class="mi_fax_auto mi_fax_key">
+          <g class="mi_fax_replay">
+            <circle cx="19.9" cy="16.55" r="1.03"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_fax_auto mi_fax_phone">
+    <g class="mi_fax_replay">
+      <rect x="1.5" y="7.25" width="4.5" height="13.5" rx="2.25"/>
+    </g>
+  </g>
+</svg>

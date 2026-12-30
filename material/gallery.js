@@ -2227,5 +2227,6 @@ const gallery = {
   "mi_support": [7, "support"],
   "mi_casino": [7, "casino"],
   "mi_cookie": [7, "cookie"],
-  "mi_contactless": [3, "contactless"]
+  "mi_contactless": [3, "contactless"],
+  "mi_fax": [3, "fax"]
 }
