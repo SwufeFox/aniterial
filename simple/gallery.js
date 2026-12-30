@@ -760,5 +760,6 @@ const simpleIcons = {
 "si_crewai":{"title":"CrewAI","slug":"crewai","hex":"FF5A50","source":"https://github.com/crewAIInc/crewAI/blob/a7696d5aed7a85333735dde370fd9f0547aaabf5/docs/favicon.svg","group":1,"jelly":"Priority"},
 "si_criticalrole":{"title":"Critical Role","slug":"criticalrole","hex":"000000","source":"https://critrole.com","group":8,"jelly":"Gem"},
 "si_crowdin":{"title":"Crowdin","slug":"crowdin","hex":"2E3340","source":"https://support.crowdin.com/using-logo/","group":5,"jelly":"Volume"},
-"si_crowdsource":{"title":"Crowdsource","slug":"crowdsource","hex":"4285F4","source":"https://crowdsource.google.com/about/","group":5,"jelly":"Assign"}
+"si_crowdsource":{"title":"Crowdsource","slug":"crowdsource","hex":"4285F4","source":"https://crowdsource.google.com/about/","group":5,"jelly":"Assign"},
+"si_crunchbase":{"title":"Crunchbase","slug":"crunchbase","hex":"0288D1","source":"https://crunchbase.com","group":5,"jelly":"Table"}
 }

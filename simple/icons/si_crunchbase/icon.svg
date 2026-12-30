@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_crunchbase" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_crunchbase_plate { --si_crunchbase_motion:si_crunchbase_press; transform-origin:12px 12px }
+      .si_crunchbase_c { --si_crunchbase_motion:si_crunchbase_open; transform-origin:8px 13px }
+      .si_crunchbase_b { --si_crunchbase_motion:si_crunchbase_bounce; transform-origin:16px 13px }
+      .si_crunchbase_ring { --si_crunchbase_motion:si_crunchbase_close; transform-origin:16px 13px }
+      .si_crunchbase_stem { --si_crunchbase_motion:si_crunchbase_rise; transform-origin:13.4px 13px }
+      .si_crunchbase_load > g { transform-origin:inherit }
+      .si_crunchbase_load, svg.si_crunchbase:hover .si_crunchbase_load > g {
+        animation:var(--si_crunchbase_motion) .8s ease-in-out
+      }
+      svg.si_crunchbase:hover .si_crunchbase_load {
+        transform:none !important;
+        opacity:1 !important;
+        stroke-dashoffset:0 !important
+      }
+    }
+    @keyframes si_crunchbase_press {
+      0% { transform:scale(.95) }
+      14% { transform:translateY(.8px) scale(1.045,.89) }
+      34% { transform:translateY(-.42px) scale(.965,1.033) }
+      56% { transform:translateY(.46px) scale(1.034,.945) }
+      74% { transform:translateY(-.18px) scale(.987,1.016) }
+      92%,100% { transform:none }
+    }
+    @keyframes si_crunchbase_open {
+      0%,5% { stroke-dashoffset:1.05; opacity:0; transform:translateY(.75px) scale(.83) }
+      10% { opacity:1 }
+      39% { stroke-dashoffset:0; transform:translateY(-1.04px) scale(.95,1.06) }
+      54% { transform:translateY(.43px) scale(1.055,.91) }
+      70% { transform:translateY(-.38px) scale(.985,1.03) }
+      85% { transform:translateY(.11px) scale(1.01,.985) }
+      97%,100% { stroke-dashoffset:0; transform:none; opacity:1 }
+    }
+    @keyframes si_crunchbase_bounce {
+      0%,9% { transform:translateY(.75px) scale(.83) }
+      32% { transform:translateY(-.25px) scale(1,.96) }
+      51% { transform:translateY(-1.1px) scale(.95,1.07) }
+      66% { transform:translateY(.43px) scale(1.05,.91) }
+      82% { transform:translateY(-.29px) scale(.99,1.025) }
+      100% { transform:none }
+    }
+    @keyframes si_crunchbase_close {
+      0%,9% { stroke-dashoffset:1.05; opacity:0 }
+      14% { opacity:1 }
+      48%,100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_crunchbase_rise {
+      0%,10% { transform:scaleY(.05); opacity:0 }
+      15% { opacity:1 }
+      34% { transform:scaleY(.54) }
+      48% { transform:scaleY(.95) }
+      59% { transform:scaleY(1.11) }
+      74% { transform:scaleY(.945) }
+      88% { transform:scaleY(1.018) }
+      100% { transform:none; opacity:1 }
+    }
+  </style>
+  <g class="si_crunchbase_load si_crunchbase_plate">
+    <g>
+      <rect x="1.5" y="2.55" width="21" height="19.95" rx="4.9" fill="#0586df"/>
+      <rect x="1.5" y="1.5" width="21" height="19.95" rx="4.9" fill="#22aaf7"/>
+      <g fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round">
+        <g class="si_crunchbase_load si_crunchbase_c">
+          <g>
+            <path pathLength="1" stroke-dasharray="1.05 2" d="M9.98 11.32A2.6 2.6 0 1 0 9.98 14.68"/>
+          </g>
+        </g>
+        <g class="si_crunchbase_load si_crunchbase_b">
+          <g>
+            <g class="si_crunchbase_load si_crunchbase_ring">
+              <g>
+                <path pathLength="1" stroke-dasharray="1.05 2" d="M13.4 13a2.6 2.6 0 1 1 5.2 0a2.6 2.6 0 1 1-5.2 0Z"/>
+              </g>
+            </g>
+            <g class="si_crunchbase_load si_crunchbase_stem">
+              <g>
+                <path d="M13.4 6.9V15.42"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
