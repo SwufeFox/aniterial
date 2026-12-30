@@ -828,5 +828,6 @@ const simpleIcons = {
 "si_deepl":{"title":"DeepL","slug":"deepl","hex":"0F2B46","source":"https://www.deepl.com/press.html","group":5,"jelly":"Share"},
 "si_deepmind":{"title":"DeepMind","slug":"deepmind","hex":"4285F4","source":"https://deepmind.google","aliases":{"aka":["Google DeepMind"]},"group":5,"jelly":"Status"},
 "si_deepnote":{"title":"Deepnote","slug":"deepnote","hex":"3793EF","source":"https://deepnote.com","group":5,"jelly":"File"},
-"si_deepseek":{"title":"DeepSeek","slug":"deepseek","hex":"5786FE","source":"https://www.deepseek.com","group":5,"jelly":"Send"}
+"si_deepseek":{"title":"DeepSeek","slug":"deepseek","hex":"5786FE","source":"https://www.deepseek.com","group":5,"jelly":"Send"},
+"si_deezer":{"title":"Deezer","slug":"deezer","hex":"A238FF","source":"https://deezerbrand.com/document/37#/-/logo","guidelines":"https://deezerbrand.com/document/37#/-/logo","group":6,"jelly":"Voice"}
 }
