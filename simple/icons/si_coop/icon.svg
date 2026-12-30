@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_coop" fill="#48B5FC" fill-rule="evenodd">
+  <style>
+    .si_coop_c { transform-origin:11.2px 10.35px; --si_coop_x:-2.5px; --si_coop_y:-2.25px; --si_coop_lag:0s }
+    .si_coop_top { transform-origin:12.8px 10.35px; --si_coop_x:2.5px; --si_coop_y:-2.25px; --si_coop_lag:60ms }
+    .si_coop_low { transform-origin:11.2px 11.95px; --si_coop_x:-2.5px; --si_coop_y:2.25px; --si_coop_lag:105ms }
+    .si_coop_p { transform-origin:12.8px 11.95px; --si_coop_x:2.5px; --si_coop_y:2.25px; --si_coop_lag:170ms }
+    .si_coop_lobe > g { transform-origin:inherit }
+    .si_coop_top, .si_coop_low { fill:#00A6E7; --si_coop_impact:scale(.85,1.07); --si_coop_return:scale(1.085,.92) }
+    @keyframes si_coop_join {
+      0% { transform:translate(var(--si_coop_x),var(--si_coop_y)) scale(.72) }
+      12% { transform:translate(var(--si_coop_x),var(--si_coop_y)) scale(.64,.8) }
+      36% { transform:var(--si_coop_impact,scale(1.11,.84)) }
+      53% { transform:var(--si_coop_return,scale(.92,1.06)) }
+      68% { transform:scale(1.04,.97) }
+      82% { transform:scale(.984,1.014) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_coop .si_coop_lobe, svg.si_coop:hover .si_coop_lobe > g {
+        animation:si_coop_join 630ms cubic-bezier(.34,0,.26,1) var(--si_coop_lag) backwards
+      }
+      svg.si_coop:hover .si_coop_lobe { transform:none !important }
+    }
+  </style>
+  <g class="si_coop_lobe si_coop_c">
+    <g>
+      <path d="M6.65 1.45C9.37 1.45 10.87 2.46 11.12 4.34Q11.22 5.06 10.47 5.06H9.03C8.56 5.06 8.39 4.95 8.18 4.59C7.92 4.14 7.5 3.93 6.65 3.93C5.24 3.93 4.79 4.44 4.79 5.9S5.24 7.87 6.65 7.87C7.49 7.87 7.98 7.7 8.25 7.25Q8.53 6.78 9.09 7.01L10.44 7.57Q11.03 7.82 10.72 8.43C10.04 9.77 8.83 10.35 6.65 10.35C3.34 10.35 2.05 9.05 2.05 5.9S3.34 1.45 6.65 1.45Z"/>
+    </g>
+  </g>
+  <g class="si_coop_lobe si_coop_top">
+    <g>
+      <path d="M17.38 1.45C20.66 1.45 21.95 2.75 21.95 5.9S20.66 10.35 17.38 10.35S12.8 9.05 12.8 5.9S14.09 1.45 17.38 1.45ZM17.38 3.93C15.97 3.93 15.52 4.44 15.52 5.9S15.97 7.87 17.38 7.87S19.23 7.36 19.23 5.9S18.78 3.93 17.38 3.93Z"/>
+    </g>
+  </g>
+  <g class="si_coop_lobe si_coop_low">
+    <g>
+      <path d="M6.62 11.95C9.91 11.95 11.2 13.25 11.2 16.4S9.91 20.85 6.62 20.85S2.05 19.55 2.05 16.4S3.34 11.95 6.62 11.95ZM6.62 14.43C5.22 14.43 4.77 14.94 4.77 16.4S5.22 18.37 6.62 18.37S8.48 17.86 8.48 16.4S8.03 14.43 6.62 14.43Z"/>
+    </g>
+  </g>
+  <g class="si_coop_lobe si_coop_p">
+    <g>
+      <path d="M12.8 16.4C12.8 13.25 14.09 11.95 17.38 11.95S21.95 13.25 21.95 16.4C21.95 19.17 20.78 20.27 18.34 20.62L15.97 20.96Q15.52 21.02 15.52 21.48V21.73Q15.52 22.55 14.7 22.55H13.62Q12.8 22.55 12.8 21.73ZM17.38 14.43C15.97 14.43 15.52 14.94 15.52 16.4S15.97 18.37 17.38 18.37S19.23 17.86 19.23 16.4S18.78 14.43 17.38 14.43Z"/>
+    </g>
+  </g>
+</svg>
