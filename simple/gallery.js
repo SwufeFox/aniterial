@@ -655,5 +655,6 @@ const simpleIcons = {
 "si_cnet":{"title":"CNET","slug":"cnet","hex":"E71D1D","source":"https://www.cnet.com","group":1,"jelly":"Stop"},
 "si_cnn":{"title":"CNN","slug":"cnn","hex":"CC0000","source":"https://edition.cnn.com","group":1,"jelly":"Branch"},
 "si_coop":{"title":"Co-op","slug":"coop","hex":"00B1E7","source":"https://www.co-operative.coop/media/assets","group":5,"jelly":"More"},
-"si_cobalt":{"title":"cobalt","slug":"cobalt","hex":"FFFFFF","source":"https://cobalt.tools","group":8,"jelly":"Chevron"}
+"si_cobalt":{"title":"cobalt","slug":"cobalt","hex":"FFFFFF","source":"https://cobalt.tools","group":8,"jelly":"Chevron"},
+"si_cocacola":{"title":"Coca-Cola","slug":"cocacola","hex":"D00013","source":"https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg","group":1,"jelly":"Music"}
 }
