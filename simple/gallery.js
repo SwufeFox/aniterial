@@ -470,5 +470,6 @@ const simpleIcons = {
 "si_bluesound":{"title":"Bluesound","slug":"bluesound","hex":"0F131E","source":"https://www.bluesound.com/products/node-x","group":8,"jelly":"Workflow"},
 "si_bluetooth":{"title":"Bluetooth","slug":"bluetooth","hex":"0082FC","source":"https://www.bluetooth.com/develop-with-bluetooth/marketing-branding","guidelines":"https://www.bluetooth.com/develop-with-bluetooth/marketing-branding","group":5,"jelly":"Connect"},
 "si_bmcsoftware":{"title":"BMC Software","slug":"bmcsoftware","hex":"FE5000","source":"https://www.bmc.com","group":2,"jelly":"Tools"},
-"si_bmw":{"title":"BMW","slug":"bmw","hex":"0066B1","source":"https://bmw.com","group":5,"jelly":"Globe"}
+"si_bmw":{"title":"BMW","slug":"bmw","hex":"0066B1","source":"https://bmw.com","group":5,"jelly":"Globe"},
+"si_bnbchain":{"title":"BNB Chain","slug":"bnbchain","hex":"F0B90B","source":"https://www.bnbchain.org","group":3,"jelly":"Coin"}
 }
