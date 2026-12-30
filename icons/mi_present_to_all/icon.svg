@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_present_to_all">
+  <style>
+    @keyframes mi_present_to_all_lift {
+      0%, 96%, 100% { transform: none }
+      17% { transform: translateY(1.8px) scale(1.12,.76); animation-timing-function: cubic-bezier(.42,0,.66,.49) }
+      28% { transform: translateY(.15px) scale(.91,1.16); animation-timing-function: cubic-bezier(.17,.57,.36,1) }
+      40% { transform: translateY(-1.95px) scale(.97,1.05) }
+      58% { transform: translateY(.66px) scale(1.065,.91) }
+      74% { transform: translateY(-.33px) scale(.985,1.035) }
+      87% { transform: translateY(.1px) scale(1.01,.99) }
+    }
+    @keyframes mi_present_to_all_spring {
+      0%, 8%, 100% { transform: none }
+      21% { transform: translateY(.45px) scale(1.045,.94) }
+      44% { transform: translateY(-.8px) scale(.96,1.09) }
+      63% { transform: translateY(.34px) scale(1.027,.959) }
+      79% { transform: translateY(-.14px) scale(.992,1.018) }
+      91% { transform: translateY(.04px) scale(1.004,.995) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_present_to_all_screen { --mi_present_to_all_motion: mi_present_to_all_spring }
+      .mi_present_to_all_arrow { --mi_present_to_all_motion: mi_present_to_all_lift }
+      svg.mi_present_to_all > g,
+      svg.mi_present_to_all:hover > g > g {
+        transform-origin: 12px 12px;
+        animation: var(--mi_present_to_all_motion) .8s cubic-bezier(.36,0,.3,1);
+      }
+      svg.mi_present_to_all:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="mi_present_to_all_screen">
+    <g>
+      <path fill="#339CFF" fill-rule="evenodd" d="M6.3 3H17.7C20.22 3 22 4.78 22 7.3V16.7C22 19.22 20.22 21 17.7 21H6.3C3.78 21 2 19.22 2 16.7V7.3C2 4.78 3.78 3 6.3 3ZM6.5 5.5H17.5C18.7 5.5 19.5 6.3 19.5 7.5V16.5C19.5 17.7 18.7 18.5 17.5 18.5H6.5C5.3 18.5 4.5 17.7 4.5 16.5V7.5C4.5 6.3 5.3 5.5 6.5 5.5Z"/>
+    </g>
+  </g>
+  <g class="mi_present_to_all_arrow">
+    <g>
+      <path fill="#0876EA" d="M11.37 8.16C11.72 7.81 12.28 7.81 12.63 8.16L15.97 11.45C16.44 11.91 16.1 12.7 15.45 12.7H13.5V15.17C13.5 15.7 13.12 16.1 12.57 16.1H11.43C10.88 16.1 10.5 15.7 10.5 15.17V12.7H8.55C7.9 12.7 7.56 11.91 8.03 11.45Z"/>
+    </g>
+  </g>
+</svg>

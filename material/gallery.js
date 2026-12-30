@@ -1978,5 +1978,6 @@ const gallery = {
   "mi_leak_remove": [4, "leak_remove"],
   "mi_now_widgets": [4, "now_widgets", "widgets"],
   "mi_aspect_ratio": [4, "aspect_ratio"],
-  "mi_call_to_action": [4, "call_to_action"]
+  "mi_call_to_action": [4, "call_to_action"],
+  "mi_present_to_all": [4, "present_to_all"]
 }
