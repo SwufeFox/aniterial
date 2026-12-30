@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dinersclub" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dinersclub_card { --si_dinersclub_motion: si_dinersclub_swipe; transform-origin: 12px 12px }
+    .si_dinersclub_disc { --si_dinersclub_motion: si_dinersclub_slide; transform-origin: 10.5px 12px }
+    .si_dinersclub_left { --si_dinersclub_motion: si_dinersclub_openLeft; transform-origin: 7px 12px }
+    .si_dinersclub_right { --si_dinersclub_motion: si_dinersclub_openRight; transform-origin: 14px 12px }
+    .si_dinersclub_auto > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dinersclub_auto, svg.si_dinersclub:hover .si_dinersclub_auto > g {
+        animation: var(--si_dinersclub_motion) .8s cubic-bezier(.38,0,.24,1)
+      }
+      svg.si_dinersclub:hover .si_dinersclub_auto { transform: none !important }
+    }
+    @keyframes si_dinersclub_swipe {
+      0%, 94%, 100% { transform: none }
+      19% { transform: translate(-2.35px,.7px) rotate(-9deg) scale(.8,.96) }
+      44% { transform: translate(1.42px,-.65px) rotate(6deg) scale(.92,1.04) }
+      61% { transform: translate(-.36px,.16px) rotate(-2.6deg) scale(1.034,.945) }
+      78% { transform: translate(.14px,-.07px) rotate(.8deg) scale(.99,1.012) }
+    }
+    @keyframes si_dinersclub_slide {
+      0%, 8%, 95%, 100% { transform: none }
+      24% { transform: translateX(2.35px) scale(.95,1) }
+      49% { transform: translateX(.04px) scale(1,.96) }
+      66% { transform: translateX(.52px) }
+      81% { transform: translateX(.03px) }
+    }
+    @keyframes si_dinersclub_openLeft {
+      0%, 13%, 94%, 100% { transform: none }
+      30% { transform: translateX(.7px) scale(.82,.9) }
+      50% { transform: translateX(-.64px) scale(.91,1.03) }
+      68% { transform: translateX(.27px) scale(1.04,.96) }
+      82% { transform: translateX(-.09px) }
+    }
+    @keyframes si_dinersclub_openRight {
+      0%, 20%, 100% { transform: none }
+      37% { transform: translateX(-.7px) scale(.82,.9) }
+      57% { transform: translateX(.64px) scale(.91,1.03) }
+      75% { transform: translateX(-.27px) scale(1.04,.96) }
+      89% { transform: translateX(.09px) }
+    }
+  </style>
+  <g class="si_dinersclub_auto si_dinersclub_card">
+    <g>
+      <rect x="1.5" y="3" width="21" height="18" rx="9" fill="#248FF4"/>
+      <g class="si_dinersclub_auto si_dinersclub_disc">
+        <g fill="#004E9B">
+          <circle cx="10.5" cy="12" r="7.45" fill="#fff"/>
+          <g class="si_dinersclub_auto si_dinersclub_left">
+            <g>
+              <path d="M8.85 8.1V15.9C8.85 16.41 8.51 16.66 8.04 16.42C6.38 15.58 5.25 13.92 5.25 12C5.25 10.08 6.38 8.42 8.04 7.58C8.51 7.34 8.85 7.59 8.85 8.1Z"/>
+            </g>
+          </g>
+          <g class="si_dinersclub_auto si_dinersclub_right">
+            <g>
+              <path d="M12.15 8.1V15.9C12.15 16.41 12.49 16.66 12.96 16.42C14.62 15.58 15.75 13.92 15.75 12C15.75 10.08 14.62 8.42 12.96 7.58C12.49 7.34 12.15 7.59 12.15 8.1Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

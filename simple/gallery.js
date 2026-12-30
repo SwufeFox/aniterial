@@ -863,5 +863,6 @@ const simpleIcons = {
 "si_dify":{"title":"Dify","slug":"dify","hex":"0033FF","source":"https://github.com/langgenius/dify/blob/48f6b2e885eb40230dfe318fe4d3fb71b50dbc02/web/public/logo/logo.svg","guidelines":"https://dify.ai/dify-brand-usage-terms","license":{"type":"custom","url":"https://dify.ai/end-user-license-agreement"},"group":5,"jelly":"Terminal"},
 "si_digg":{"title":"Digg","slug":"digg","hex":"000000","source":"https://digg.com","group":8,"jelly":"Views"},
 "si_digikeyelectronics":{"title":"Digi-Key Electronics","slug":"digikeyelectronics","hex":"CC0000","source":"https://www.digikey.com","group":1,"jelly":"Stop"},
-"si_digitalocean":{"title":"DigitalOcean","slug":"digitalocean","hex":"0080FF","source":"https://www.digitalocean.com/press/","guidelines":"https://www.digitalocean.com/press/","group":5,"jelly":"Context"}
+"si_digitalocean":{"title":"DigitalOcean","slug":"digitalocean","hex":"0080FF","source":"https://www.digitalocean.com/press/","guidelines":"https://www.digitalocean.com/press/","group":5,"jelly":"Context"},
+"si_dinersclub":{"title":"Diners Club","slug":"dinersclub","hex":"004C97","source":"https://www.dinersclub.com/about-us/press","group":5,"jelly":"Play"}
 }
