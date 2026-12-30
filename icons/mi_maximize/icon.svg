@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_maximize">
+  <style>
+    @keyframes mi_maximize_rise {
+      0%   { transform: translateY(7.5px) scale(.49,1.05) }
+      13%  { transform: translateY(8.5px) scale(.43,.82); animation-timing-function: cubic-bezier(.4,0,.2,1) }
+      41%  { transform: translateY(-.75px) scale(1.09,.78) }
+      58%  { transform: translateY(.54px) scale(.94,1.12) }
+      73%  { transform: translateY(-.18px) scale(1.027,.95) }
+      86%  { transform: translateY(.05px) scale(.993,1.02) }
+      96%,100% { transform: none }
+    }
+    @keyframes mi_maximize_rim {
+      0%,13% { transform: scale(.96,.87) }
+      31%    { transform: scale(.86,1.69) }
+      47%    { transform: scale(1,.72) }
+      65%    { transform: scale(.98,1.27) }
+      80%    { transform: scale(1,.93) }
+      91%    { transform: scale(1,1.025) }
+      100%   { transform: none }
+    }
+    .mi_maximize g { transform-origin: 12px 4px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_maximize_start, svg.mi_maximize:hover .mi_maximize_replay {
+        animation: mi_maximize_rise .8s ease-in-out;
+      }
+      .mi_maximize_lip, svg.mi_maximize:hover .mi_maximize_echo {
+        animation: mi_maximize_rim .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_maximize_start">
+    <g class="mi_maximize_replay">
+      <g class="mi_maximize_lip">
+        <g class="mi_maximize_echo">
+          <path fill="#6E46F5" d="M2.7 4C2.7 3.7 3.18 3.55 4.15 3.55H19.85C20.82 3.55 21.3 3.7 21.3 4A1.45 1.45 0 0 1 19.85 5.45H4.15A1.45 1.45 0 0 1 2.7 4Z"/>
+        </g>
+      </g>
+      <path fill="#977AFF" d="M4.15 2.55H19.85A1.45 1.45 0 0 1 21.3 4C21.3 4.58 20.72 4.97 19.85 4.97H4.15C3.28 4.97 2.7 4.58 2.7 4A1.45 1.45 0 0 1 4.15 2.55Z"/>
+    </g>
+  </g>
+</svg>
