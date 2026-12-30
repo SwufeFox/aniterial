@@ -735,5 +735,6 @@ const simpleIcons = {
 "si_coppel":{"title":"Coppel","slug":"coppel","hex":"0266AE","source":"https://www.coppel.com","group":5,"jelly":"Key"},
 "si_cora":{"title":"Cora","slug":"cora","hex":"E61845","source":"https://www.cora.fr","group":1,"jelly":"Like"},
 "si_coreboot":{"title":"Coreboot","slug":"coreboot","hex":"000000","source":"https://coreboot.org/assets/images/banner.svg","license":{"type":"custom","url":"https://coreboot.org/about.html"},"group":8,"jelly":"Rocket"},
-"si_coreldraw":{"title":"CorelDRAW","slug":"coreldraw","hex":"000000","source":"https://www.coreldraw.com/en/learn/webinars/ebook-embroidery","group":8,"jelly":"Location"}
+"si_coreldraw":{"title":"CorelDRAW","slug":"coreldraw","hex":"000000","source":"https://www.coreldraw.com/en/learn/webinars/ebook-embroidery","group":8,"jelly":"Location"},
+"si_coronaengine":{"title":"Corona Engine","slug":"coronaengine","hex":"F96F29","source":"https://coronalabs.com","guidelines":"https://coronalabs.com/presskit.pdf","group":2,"jelly":"Lightbulb"}
 }

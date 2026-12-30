@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_coronaengine" fill="#F96F29">
+  <style>
+    .si_coronaengine_rim {
+      --si_coronaengine_action: si_coronaengine_flex;
+      transform-origin: 12px 12px;
+    }
+    .si_coronaengine_rotor {
+      --si_coronaengine_action: si_coronaengine_turn;
+      transform-origin: 12px 12px;
+    }
+    .si_coronaengine_leaf {
+      --si_coronaengine_action: si_coronaengine_open;
+      transform-origin: 12px 17.5px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_coronaengine_start,
+      svg.si_coronaengine:hover .si_coronaengine_replay {
+        animation: var(--si_coronaengine_action) 800ms cubic-bezier(.35,0,.24,1);
+      }
+      svg.si_coronaengine:hover .si_coronaengine_start { transform: none !important }
+    }
+    @keyframes si_coronaengine_turn {
+      0% { transform: rotate(-86deg) }
+      15% { transform: rotate(-102deg) }
+      55% { transform: rotate(9deg) }
+      74% { transform: rotate(-3deg) }
+      89% { transform: rotate(.8deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes si_coronaengine_open {
+      0% { transform: translateY(-.8px) rotate(-20deg) scale(.7,.93) }
+      18% { transform: translateY(-1.26px) rotate(-33deg) scale(.55,.92) }
+      56% { transform: translateY(.2px) rotate(3deg) scale(.99,1.02) }
+      76% { transform: translateY(-.29px) rotate(-6deg) scale(.93,.98) }
+      91% { transform: translateY(.06px) rotate(1deg) scale(1,1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_coronaengine_flex {
+      0%, 9% { transform: none }
+      24% { transform: scale(1.05,.92) }
+      43% { transform: scale(.975,1.055) }
+      60% { transform: scale(1.035,.986) }
+      76% { transform: scale(.991,1.018) }
+      93%, 100% { transform: none }
+    }
+  </style>
+  <defs>
+    <g id="si_coronaengine_blade">
+      <path d="M9.56 16.45C9.86 15.77 10.22 15.56 10.82 15.79C12.14 16.31 13.11 16.56 14.45 16.8C14.94 16.89 15 17.22 14.62 17.6C13.74 18.5 12.25 19.06 10.99 18.77C9.59 18.45 9.04 17.58 9.56 16.45Z"/>
+      <path fill="#FFC547" d="M10.2 16.95C10.23 16.6 10.44 16.54 10.78 16.71C11.55 17.11 12.54 17.37 13.41 17.41C13.6 17.42 13.63 17.53 13.45 17.65C12.63 18.17 11.65 18.29 10.9 18.03C10.43 17.86 10.16 17.44 10.2 16.95Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_coronaengine_rim si_coronaengine_start">
+    <circle class="si_coronaengine_rim si_coronaengine_replay" cx="12" cy="12" r="9.65" fill="none" stroke="#F96F29" stroke-width="1.7"/>
+  </g>
+  <g class="si_coronaengine_rotor si_coronaengine_start">
+    <g class="si_coronaengine_rotor si_coronaengine_replay">
+      <g class="si_coronaengine_leaf si_coronaengine_start">
+        <use class="si_coronaengine_leaf si_coronaengine_replay" href="#si_coronaengine_blade"/>
+      </g>
+      <g transform="rotate(72 12 12)">
+        <g class="si_coronaengine_leaf si_coronaengine_start">
+          <use class="si_coronaengine_leaf si_coronaengine_replay" href="#si_coronaengine_blade"/>
+        </g>
+      </g>
+      <g transform="rotate(144 12 12)">
+        <g class="si_coronaengine_leaf si_coronaengine_start">
+          <use class="si_coronaengine_leaf si_coronaengine_replay" href="#si_coronaengine_blade"/>
+        </g>
+      </g>
+      <g transform="rotate(216 12 12)">
+        <g class="si_coronaengine_leaf si_coronaengine_start">
+          <use class="si_coronaengine_leaf si_coronaengine_replay" href="#si_coronaengine_blade"/>
+        </g>
+      </g>
+      <g transform="rotate(288 12 12)">
+        <g class="si_coronaengine_leaf si_coronaengine_start">
+          <use class="si_coronaengine_leaf si_coronaengine_replay" href="#si_coronaengine_blade"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
