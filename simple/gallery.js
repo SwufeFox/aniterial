@@ -625,5 +625,6 @@ const simpleIcons = {
 "si_clarifai":{"title":"Clarifai","slug":"clarifai","hex":"1955FF","source":"https://www.clarifai.com","group":5,"jelly":"RunLog"},
 "si_claris":{"title":"Claris","slug":"claris","hex":"000000","source":"https://www.claris.com","group":8,"jelly":"Gem"},
 "si_clarivate":{"title":"Clarivate","slug":"clarivate","hex":"93FF9E","source":"https://clarivate.com","group":4,"jelly":"Status"},
-"si_claudecode":{"title":"Claude Code","slug":"claudecode","hex":"D97757","source":"https://code.claude.com","group":2,"jelly":"Tools"}
+"si_claudecode":{"title":"Claude Code","slug":"claudecode","hex":"D97757","source":"https://code.claude.com","group":2,"jelly":"Tools"},
+"si_clerk":{"title":"Clerk","slug":"clerk","hex":"6C47FF","source":"https://clerk.com","group":5,"jelly":"Search"}
 }

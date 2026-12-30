@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_clerk" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_clerk g { transform-origin:14px 12px }
+    .si_clerk_turn, svg.si_clerk:hover .si_clerk_turnAgain { animation:si_clerk_unlock 740ms ease-in-out }
+    .si_clerk_latch, svg.si_clerk:hover .si_clerk_latchAgain { animation:si_clerk_release 780ms ease-in-out }
+    .si_clerk_dot, svg.si_clerk:hover .si_clerk_dotAgain { animation:si_clerk_pulse 800ms ease-in-out }
+    .si_clerk_glint, svg.si_clerk:hover .si_clerk_glintAgain { animation:si_clerk_shine 800ms ease-in-out }
+    @keyframes si_clerk_unlock {
+      0%,100% { transform:rotate(0) scale(1) }
+      17% { transform:rotate(-11deg) scale(1.02,.94) }
+      44% { transform:rotate(24deg) scale(.97,1.02) }
+      70% { transform:rotate(-5deg) scale(1.01,.99) }
+      86% { transform:rotate(1.5deg) scale(1) }
+    }
+    @keyframes si_clerk_release {
+      0%,22%,100% { transform:rotate(0) }
+      46% { transform:rotate(-15deg) }
+      70% { transform:rotate(1.2deg) }
+      84% { transform:rotate(-2.4deg) }
+    }
+    @keyframes si_clerk_pulse {
+      0%,16%,100% { transform:scale(1) }
+      35% { transform:scale(.86,.73) }
+      53% { transform:scale(1.17,1.25) }
+      71% { transform:scale(1.02,.91) }
+      86% { transform:scale(.99,1.04) }
+    }
+    @keyframes si_clerk_shine {
+      0%,22%,100% { transform:rotate(0) }
+      40% { transform:rotate(-16deg) }
+      61% { transform:rotate(34deg) }
+      81% { transform:rotate(-6deg) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_clerk g { animation:none !important }
+    }
+  </style>
+  <g class="si_clerk_turn" fill="#8059FF">
+    <g class="si_clerk_turnAgain">
+      <path d="M20.05 3.42 A10.5 10.5 0 0 0 5.42 18.05
+               Q5.95 18.79 6.61 18.13 L8.61 16.13 Q9.1 15.64 8.74 15.05
+               A6.08 6.08 0 0 1 17.05 6.74
+               Q17.64 7.1 18.13 6.61 L20.13 4.61 Q20.79 3.95 20.05 3.42Z"/>
+      <g class="si_clerk_latch">
+        <g class="si_clerk_latchAgain">
+          <path d="M7.95 20.58 A10.5 10.5 0 0 0 20.05 20.58
+                   Q20.79 20.05 20.13 19.39 L18.13 17.39 Q17.64 16.9 17.05 17.26
+                   A6.08 6.08 0 0 1 10.95 17.26
+                   Q10.36 16.9 9.87 17.39 L7.87 19.39 Q7.21 20.05 7.95 20.58Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_clerk_dot">
+    <g class="si_clerk_dotAgain">
+      <circle cx="14" cy="12" r="3.26" fill="#AA90FF"/>
+      <g class="si_clerk_glint">
+        <g class="si_clerk_glintAgain">
+          <path d="M12.18 11.85 A1.83 1.83 0 0 1 13.85 10.18" fill="none" stroke="white" stroke-width="1.06" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
