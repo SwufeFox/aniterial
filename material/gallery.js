@@ -2229,5 +2229,6 @@ const gallery = {
   "mi_cookie": [7, "cookie"],
   "mi_contactless": [3, "contactless"],
   "mi_fax": [3, "fax"],
-  "mi_adobe": [5, "adobe"]
+  "mi_adobe": [5, "adobe"],
+  "mi_apple": [5, "apple"]
 }
