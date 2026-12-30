@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_affine" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_affine_frame,.si_affine_fold,.si_affine_iris { transform-origin:12px 14.5px }
+    @keyframes si_affine_frame {
+      0%,78%,100% { transform:scale(1) }
+      14% { transform:scale(1.028,.82) }
+      33% { transform:scale(.94,1.065) }
+      50% { transform:scale(1.02,.965) }
+      64% { transform:scale(.991,1.014) }
+    }
+    @keyframes si_affine_fold {
+      0%,9% { transform:rotate(24deg) scale(1.13,.13); opacity:0 }
+      21% { opacity:1 }
+      38% { transform:rotate(-5deg) scale(.95,1.08) }
+      53% { transform:rotate(2deg) scale(1.025,.975) }
+      72%,100% { transform:rotate(0) scale(1) }
+    }
+    @keyframes si_affine_iris {
+      0%,29% { transform:rotate(47deg) scale(1.56,.25); opacity:0 }
+      43% { opacity:1 }
+      58% { transform:rotate(-9deg) scale(.89,1.1) }
+      72% { transform:rotate(4deg) scale(1.05,.96) }
+      85% { transform:rotate(-1deg) scale(.99,1.01) }
+      96%,100% { transform:rotate(0) scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_affine_frame.si_affine_start,svg.si_affine:hover .si_affine_frame.si_affine_replay { animation:si_affine_frame .8s ease-in-out }
+      .si_affine_fold.si_affine_start,svg.si_affine:hover .si_affine_fold.si_affine_replay { animation:si_affine_fold .8s ease-in-out }
+      .si_affine_iris.si_affine_start,svg.si_affine:hover .si_affine_iris.si_affine_replay { animation:si_affine_iris .8s ease-in-out }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_affine_frame si_affine_start" stroke="#2D9EFF" stroke-linejoin="round">
+    <g class="si_affine_frame si_affine_replay">
+      <g class="si_affine_iris si_affine_start">
+        <g class="si_affine_iris si_affine_replay">
+          <path d="M9.16 12.04 15.55 13.28 11.29 18.18Z" stroke-width="1.4"/>
+        </g>
+      </g>
+      <g class="si_affine_fold si_affine_start">
+        <g class="si_affine_fold si_affine_replay">
+          <path d="M9.61 7.94 18.87 15.71 7.52 19.85Z" stroke="#086AEE" stroke-width="1.65"/>
+        </g>
+      </g>
+      <path d="M11.22 3.75a.9.9 0 0 1 1.56 0l8.92 15.45a.9.9 0 0 1-.78 1.35H3.08a.9.9 0 0 1-.78-1.35Z" stroke-width="1.95"/>
+    </g>
+  </g>
+</svg>

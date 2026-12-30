@@ -161,5 +161,6 @@ const simpleIcons = {
 "si_aegisauthenticator":{"title":"Aegis Authenticator","slug":"aegisauthenticator","hex":"005E9D","source":"https://getaegis.app/aegis.svg","group":5,"jelly":"Lock"},
 "si_aeroflot":{"title":"Aeroflot","slug":"aeroflot","hex":"02458D","source":"https://www.aeroflot.ru/ru-en/information/onboard/press","group":5,"jelly":"Send"},
 "si_aeromexico":{"title":"Aeroméxico","slug":"aeromexico","hex":"0B2343","source":"https://www.aeromexico.com","group":5,"jelly":"Send"},
-"si_afdian":{"title":"AFDIAN","slug":"afdian","hex":"946CE6","source":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","guidelines":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","aliases":{"loc":{"zh-CN":"爱发电"}},"group":6,"jelly":"Code"}
+"si_afdian":{"title":"AFDIAN","slug":"afdian","hex":"946CE6","source":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","guidelines":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","aliases":{"loc":{"zh-CN":"爱发电"}},"group":6,"jelly":"Code"},
+"si_affine":{"title":"AFFiNE","slug":"affine","hex":"1E96EB","source":"https://affine.pro","group":5,"jelly":"Monitor"}
 }
