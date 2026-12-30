@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_firebase" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_firebase_body, .si_firebase_body > g { transform-origin: 12px 22.4px }
+    .si_firebase_flame, .si_firebase_flame > g { transform-origin: 12px 22px }
+    .si_firebase_curl, .si_firebase_curl > g { transform-origin: 9.5px 22px }
+    .si_firebase_glow, .si_firebase_glow > g { transform-origin: 12.6px 19px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_firebase_body, svg.si_firebase:hover .si_firebase_body > g { animation: si_firebase_bounce .8s ease-in-out }
+      .si_firebase_flame, svg.si_firebase:hover .si_firebase_flame > g { animation: si_firebase_lick .8s ease-in-out }
+      .si_firebase_curl, svg.si_firebase:hover .si_firebase_curl > g { animation: si_firebase_flick .8s ease-in-out }
+      .si_firebase_glow, svg.si_firebase:hover .si_firebase_glow > g { animation: si_firebase_roll .8s ease-in-out }
+    }
+    @keyframes si_firebase_bounce {
+      0%, 95%, 100% { transform: scale(1) }
+      15% { transform: scale(1.105,.865) }
+      34% { transform: scale(.93,1.021) }
+      53% { transform: scale(1.045,.947) }
+      70% { transform: scale(.982,1.013) }
+      84% { transform: scale(1.008,.99) }
+    }
+    @keyframes si_firebase_lick {
+      0%, 93%, 100% { transform: skewX(0deg) scaleY(1) }
+      15% { transform: skewX(4deg) scaleY(.91) }
+      33% { transform: skewX(-8deg) scaleY(1.002) }
+      54% { transform: skewX(5deg) scaleY(.978) }
+      71% { transform: skewX(-2.3deg) scaleY(1.006) }
+      84% { transform: skewX(.8deg) scaleY(.996) }
+    }
+    @keyframes si_firebase_flick {
+      0%, 10%, 96%, 100% { transform: skewX(0deg) scaleY(1) }
+      26% { transform: skewX(-4deg) scaleY(.86) }
+      45% { transform: skewX(6deg) scaleY(1.19) }
+      64% { transform: skewX(-3deg) scaleY(.93) }
+      80% { transform: skewX(1.4deg) scaleY(1.042) }
+    }
+    @keyframes si_firebase_roll {
+      0%, 15%, 100% { transform: skewX(0deg) }
+      33% { transform: skewX(-9deg) }
+      54% { transform: skewX(7deg) }
+      72% { transform: skewX(-3.5deg) }
+      87% { transform: skewX(1.5deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_firebase_leaf">
+      <path d="M5.31 9.45C6.18 9.25 7.02 9.19 7.83 9.3C11.26 9.77 13.8 12.56 13.8 15.96C13.8 18.65 12.25 20.91 9.5 22C6.05 20.93 3.58 17.74 3.58 13.97C3.58 12.58 3.9 11.26 4.52 10.09Q4.79 9.57 5.31 9.45Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_firebase_body">
+    <g>
+      <g class="si_firebase_flame">
+        <g>
+          <path fill="#FC4932" d="M11.71 1.94C12.16 1.53 12.82 1.56 13.21 2.03C17.06 6.64 20.42 10.06 20.42 13.97C20.42 18.63 16.65 22.4 12 22.4C10.75 22.4 9.58 22.17 8.55 21.58C6.35 20.32 6.18 16.67 7.66 9.44C8.19 6.47 9.48 3.97 11.71 1.94Z"/>
+        </g>
+      </g>
+      <g class="si_firebase_curl">
+        <g>
+          <g clip-path="url(#si_firebase_leaf)">
+            <path fill="#FF8B15" d="M3 8H15V23H3Z"/>
+            <g class="si_firebase_glow">
+              <g>
+                <path fill="#FFC843" d="M7.68 7C7.68 12.79 9.71 17.81 16.6 21.13V7Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
