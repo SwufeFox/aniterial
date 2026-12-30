@@ -335,5 +335,6 @@ const simpleIcons = {
 "si_asda":{"title":"ASDA","slug":"asda","hex":"68A51C","source":"https://www.asda.com","group":4,"jelly":"Sprout"},
 "si_aseprite":{"title":"Aseprite","slug":"aseprite","hex":"7D929E","source":"https://www.aseprite.org","group":5,"jelly":"Camera"},
 "si_aspire":{"title":"Aspire","slug":"aspire","hex":"7455DD","source":"https://github.com/microsoft/aspire-brand/blob/f9eb464dec47870de23d55dd7b3c00d39122813d/logo/developer-tools/aspire-plain.svg","guidelines":"https://github.com/microsoft/aspire-brand/tree/main/logo/developer-tools#developer-icon-usage-permission","license":{"type":"CC0-1.0"},"group":5,"jelly":"Code"},
-"si_assemblyscript":{"title":"AssemblyScript","slug":"assemblyscript","hex":"007ACC","source":"https://www.assemblyscript.org","group":5,"jelly":"Monitor"}
+"si_assemblyscript":{"title":"AssemblyScript","slug":"assemblyscript","hex":"007ACC","source":"https://www.assemblyscript.org","group":5,"jelly":"Monitor"},
+"si_asterisk":{"title":"Asterisk","slug":"asterisk","hex":"F68F1E","source":"https://commons.wikimedia.org/wiki/File:Asterisk_logo.svg","group":2,"jelly":"Flame"}
 }

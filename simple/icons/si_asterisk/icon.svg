@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_asterisk" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_asterisk_voice, .si_asterisk_reply, .si_asterisk_key, .si_asterisk_echo {
+      transform-origin: 12px 11.6px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_asterisk_voice, svg.si_asterisk:hover .si_asterisk_reply {
+        animation: si_asterisk_speak .8s cubic-bezier(.35,0,.22,1);
+      }
+      .si_asterisk_key, svg.si_asterisk:hover .si_asterisk_echo {
+        animation: si_asterisk_dial .8s cubic-bezier(.36,0,.24,1);
+      }
+    }
+    @keyframes si_asterisk_speak {
+      0%, 95%, 100% { transform: none }
+      16% { transform: translate(.5px,1.45px) rotate(4deg) scale(.91,.76) }
+      36% { transform: translate(-.12px,-.28px) rotate(-1.6deg) scale(1.02,1.048) }
+      54% { transform: translate(.24px,.65px) rotate(2deg) scale(.98,.92) }
+      71% { transform: translate(0,-.15px) rotate(-.8deg) scale(1.01,1.026) }
+      84% { transform: translate(0,.08px) scale(1,.99) }
+    }
+    @keyframes si_asterisk_dial {
+      0%, 8% { transform: rotate(-60deg) }
+      25% { transform: rotate(-73deg) scale(.68) }
+      48% { transform: rotate(9deg) scale(1.08) }
+      64% { transform: rotate(-4deg) scale(.94) }
+      80% { transform: rotate(1.5deg) scale(1.02) }
+      96%, 100% { transform: none }
+    }
+  </style>
+  <g class="si_asterisk_voice">
+    <g class="si_asterisk_reply">
+      <path fill="#FFC546" d="M2.28 10.87C1.75 11.96 1.5 13.04 1.5 14.22C1.5 18.2 4.93 20.84 9.45 20.84C11.59 20.84 13.34 20.34 15.23 19.54L13.47 15.8L3.52 9.78Z"/>
+      <path fill="#FF691F" d="M2.28 10.87C4.42 6.47 9.32 3.03 14.73 3.03C19.43 3.03 22.5 5.77 22.5 9.78C22.5 12.57 21.04 15.16 18.9 17.1Q18.61 17.36 18.77 17.73L19.79 20.12C20.03 20.68 19.55 21.15 18.99 20.94L15.91 19.56Q15.56 19.4 15.23 19.54C9.17 20.24 1.18 17.59 2.28 10.87Z"/>
+      <g class="si_asterisk_key" fill="#FFF">
+        <g class="si_asterisk_echo">
+          <rect x="10.76" y="6.1" width="2.48" height="11" rx=".76"/>
+          <rect x="10.76" y="6.1" width="2.48" height="11" rx=".76" transform="rotate(60 12 11.6)"/>
+          <rect x="10.76" y="6.1" width="2.48" height="11" rx=".76" transform="rotate(-60 12 11.6)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
