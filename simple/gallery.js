@@ -661,5 +661,6 @@ const simpleIcons = {
 "si_cockroachlabs":{"title":"Cockroach Labs","slug":"cockroachlabs","hex":"6933FF","source":"https://www.cockroachlabs.com","group":6,"jelly":"Workflow"},
 "si_cocoapods":{"title":"CocoaPods","slug":"cocoapods","hex":"EE3322","source":"https://github.com/CocoaPods/shared_resources/tree/3125baf19976bd240c86459645f45b68d2facd10","license":{"type":"CC-BY-NC-4.0"},"group":1,"jelly":"Mention"},
 "si_cocos":{"title":"Cocos","slug":"cocos","hex":"55C2E1","source":"https://www.cocos.com/en/","group":5,"jelly":"Gem"},
-"si_coda":{"title":"Coda","slug":"coda","hex":"F46A54","source":"https://coda.io","group":1,"jelly":"Stop"}
+"si_coda":{"title":"Coda","slug":"coda","hex":"F46A54","source":"https://coda.io","group":1,"jelly":"Stop"},
+"si_codacy":{"title":"Codacy","slug":"codacy","hex":"222F29","source":"https://www.codacy.com/blog/","group":4,"jelly":"Context"}
 }
