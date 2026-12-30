@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_algorand" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_algorand_rise {
+      0%   { stroke-dashoffset: 42; transform: scale(.9,.72) }
+      10%  { stroke-dashoffset: 34; transform: scale(1.035,.65) }
+      27%  { stroke-dashoffset: 17; transform: scale(.965,1.025) }
+      43%  { stroke-dashoffset: 0; transform: scale(1.035,.925) }
+      53%  { transform: scale(1,1) }
+      65%  { transform: scale(.985,1.02) }
+      77%  { transform: scale(1.008,.986) }
+      91%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes si_algorand_lock {
+      0%,33% { opacity: 0; stroke-dashoffset: 20; transform: scale(.5) }
+      43% { opacity: 1; stroke-dashoffset: 19; transform: scale(1.04,.87) }
+      64% { stroke-dashoffset: 0; transform: translate(.65px,-.975px) }
+      75% { transform: translate(-.26px,.39px) }
+      85% { transform: translate(.1px,-.15px) }
+      95%,100% { opacity: 1; stroke-dashoffset: 0; transform: translate(0,0) }
+    }
+    .si_algorand_arch, .si_algorand_arch > g { transform-origin: 12px 20.6px }
+    .si_algorand_slash, .si_algorand_slash > g { transform-origin: 10.4px 20.65px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_algorand_arch, svg.si_algorand:hover .si_algorand_arch > g {
+        animation: si_algorand_rise .8s ease-in-out
+      }
+      .si_algorand_slash, svg.si_algorand:hover .si_algorand_slash > g {
+        animation: si_algorand_lock .8s cubic-bezier(.32,0,.24,1)
+      }
+    }
+  </style>
+  <g class="si_algorand_arch" stroke="#6645ed" stroke-width="3.6" stroke-dasharray="44">
+    <g><path d="M3.4 20.6 14.85 3.4 20.6 20.6"/></g>
+  </g>
+  <g class="si_algorand_slash" stroke="#9b7cff" stroke-width="3.5" stroke-dasharray="20">
+    <g><path d="M10.4 20.65 19.95 6.325"/></g>
+  </g>
+</svg>
