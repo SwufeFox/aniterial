@@ -2044,5 +2044,6 @@ const gallery = {
   "mi_auto_stories": [2, "auto_stories"],
   "mi_pending_actions": [2, "pending_actions"],
   "mi_pending": [2, "pending"],
-  "mi_how_to_vote": [2, "how_to_vote"]
+  "mi_how_to_vote": [2, "how_to_vote"],
+  "mi_inventory": [2, "inventory"]
 }

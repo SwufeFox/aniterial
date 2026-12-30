@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_inventory">
+  <style>
+    .mi_inventory_board {transform-origin:11.5px 21px}
+    .mi_inventory_clip {transform-origin:11.5px 5.8px}
+    .mi_inventory_tick {transform-origin:15.35px 19.8px}
+    .mi_inventory_play.mi_inventory_tick,svg.mi_inventory:hover .mi_inventory_replay.mi_inventory_tick {animation:mi_inventory_stamp .8s ease-in-out}
+    .mi_inventory_play.mi_inventory_board,svg.mi_inventory:hover .mi_inventory_replay.mi_inventory_board {animation:mi_inventory_press .8s ease-in-out}
+    .mi_inventory_play.mi_inventory_clip,svg.mi_inventory:hover .mi_inventory_replay.mi_inventory_clip {animation:mi_inventory_snap .8s ease-in-out}
+    @keyframes mi_inventory_stamp {
+      0%,91%,100% {transform:none}
+      21% {transform:translate(-1.4px,-3.4px) rotate(14deg) scale(.73)}
+      33% {transform:translate(-.3px,-1.65px) rotate(4deg) scale(.92,1.06)}
+      42% {transform:translateY(.85px) scale(1.05,.76)}
+      58% {transform:translateY(-.52px) rotate(4deg) scale(.96,1.04)}
+      74% {transform:translateY(.15px) rotate(-1deg) scale(1.01,.96)}
+    }
+    @keyframes mi_inventory_press {
+      0%,31%,90%,100% {transform:none}
+      45% {transform:translateY(.28px) rotate(1.8deg) scale(1.045,.93)}
+      61% {transform:rotate(-.9deg) scale(.986,1.017)}
+      76% {transform:rotate(.35deg) scale(1.007,.992)}
+    }
+    @keyframes mi_inventory_snap {
+      0%,39%,96%,100% {transform:none}
+      51% {transform:translateY(.66px) rotate(6deg) scale(1.08,.84)}
+      66% {transform:translateY(-.15px) rotate(-4deg) scale(.95,1.043)}
+      81% {transform:translateY(.12px) rotate(1.5deg) scale(1.02,.97)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_inventory g {animation:none!important}
+    }
+  </style>
+  <g class="mi_inventory_board mi_inventory_play">
+    <g class="mi_inventory_board mi_inventory_replay">
+      <path d="M9.55 21H6.05A2.55 2.55 0 0 1 3.5 18.45V8.05A2.55 2.55 0 0 1 6.05 5.5H16.95A2.55 2.55 0 0 1 19.5 8.05V8.45" fill="none" stroke="#FFC544" stroke-width="2.7" stroke-linecap="round"/>
+      <g class="mi_inventory_clip mi_inventory_play">
+        <g class="mi_inventory_clip mi_inventory_replay">
+          <path fill="#FFC544" d="M8.65 3.55C9.01 2.23 10.05 1.5 11.5 1.5S13.99 2.23 14.35 3.55H14.85C16.14 3.55 17 4.47 17 5.73S16.14 7.95 14.85 7.95H8.15C6.86 7.95 6 6.99 6 5.73S6.86 3.55 8.15 3.55Z"/>
+          <circle cx="11.5" cy="4.15" r="1.08" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_inventory_tick mi_inventory_play">
+    <g class="mi_inventory_tick mi_inventory_replay">
+      <path d="M12.15 16.6 15.35 19.8 21 14.15" fill="none" stroke="#F49A19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
