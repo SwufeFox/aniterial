@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mediation" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_mediation .mi_mediation_part,
+    .mi_mediation:hover .mi_mediation_part > g {
+      transform-origin:var(--pivot,4.7px 12px);
+      animation:var(--motion) calc(.8s - var(--lag,0s)) cubic-bezier(.32,0,.2,1) var(--lag,0s);
+    }
+    @keyframes mi_mediation_feed {
+      0%,48%,100% { transform:none }
+      7% { transform:translateX(-.16px) scale(.86,1.08) }
+      17% { transform:translateX(1.16px) scale(1.14,.88) }
+      29% { transform:translateX(-.1px) scale(.94,1.05) }
+      38% { transform:translateX(.13px) scale(1.03,.98) }
+    }
+    @keyframes mi_mediation_collect {
+      0%,14%,83%,100% { transform:none }
+      30% { transform:scale(1.05,.97) }
+      47% { transform:scale(.81,1.025) }
+      59% { transform:scale(1.08,.95) }
+      71% { transform:scale(.97,1.02) }
+    }
+    @keyframes mi_mediation_in {
+      0%,16% { stroke-dashoffset:4 }
+      49%,100% { stroke-dashoffset:-14 }
+    }
+    @keyframes mi_mediation_send {
+      0%,33%,89%,100% { transform:none }
+      48% { transform:scale(.88,1.22) }
+      61% { transform:scale(1.05,.85) }
+      74% { transform:scale(.97,1.06) }
+    }
+    @keyframes mi_mediation_tip {
+      0%,32%,96%,100% { transform:none }
+      48% { transform:translateX(-1.53px) scale(.83,1.14) }
+      63% { transform:translateX(.4px) scale(1.019,.86) }
+      76% { transform:translateX(-.42px) scale(.98,1.08) }
+      86% { transform:translateX(.15px) scale(1,.96) }
+    }
+    @keyframes mi_mediation_out {
+      0%,32% { stroke-dashoffset:4 }
+      47% { stroke-dashoffset:-6 }
+      65%,100% { stroke-dashoffset:-16 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .mi_mediation .mi_mediation_part,
+      .mi_mediation:hover .mi_mediation_part > g { animation:none }
+    }
+  </style>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_collect" fill="none" stroke="#DE2053" stroke-width="2.55" stroke-linecap="round">
+    <g>
+      <path d="M4.7 4.65C9.6 4.65 13 7.55 13 12S9.6 19.35 4.7 19.35"/>
+      <g stroke="#FF4769" stroke-width="2.45" stroke-dasharray="3 30" stroke-dashoffset="4">
+        <g class="mi_mediation_part" style="--motion:mi_mediation_in">
+          <g><path d="M4.7 4.65C9.6 4.65 13 7.55 13 12"/></g>
+        </g>
+        <g class="mi_mediation_part" style="--motion:mi_mediation_in;--lag:.116s">
+          <g><path d="M4.7 19.35C9.6 19.35 13 16.45 13 12"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_send">
+    <g><rect x="4.7" y="10.85" width="14" height="2.3" rx="1.15"/></g>
+  </g>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_tip;--pivot:18px 12px">
+    <g><path d="M16.65 9.3C16.65 8.45 17.6 8 18.28 8.51L21.94 11.2C22.49 11.6 22.49 12.4 21.94 12.8L18.28 15.49C17.6 16 16.65 15.55 16.65 14.7Z"/></g>
+  </g>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_out" stroke="#DE2053" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="3 30" stroke-dashoffset="4">
+    <g><path d="M4.7 12H18.8"/></g>
+  </g>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_feed;--pivot:4.7px 4.65px">
+    <g><circle cx="4.7" cy="4.65" r="3.1"/></g>
+  </g>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_feed;--lag:.084s">
+    <g><circle cx="4.7" cy="12" r="3.1"/></g>
+  </g>
+  <g class="mi_mediation_part" style="--motion:mi_mediation_feed;--lag:.164s;--pivot:4.7px 19.35px">
+    <g><circle cx="4.7" cy="19.35" r="3.1"/></g>
+  </g>
+</svg>
