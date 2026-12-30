@@ -168,5 +168,6 @@ const simpleIcons = {
 "si_agentskills":{"title":"Agent Skills","slug":"agentskills","hex":"000000","source":"https://github.com/agentskills/agentskills/blob/5d4c1fda3f786fff826c7f56b6cb3341e7f3a911/docs/favicon.svg","group":8,"jelly":"Agent"},
 "si_agora":{"title":"Agora","slug":"agora","hex":"099DFD","source":"https://github.com/AgoraIO/Docs-Source/blob/849872dd0496bada0a2dceecb3f79663e3b2d323/assets/images/others/agora-logo.svg","guidelines":"https://www.agora.io/en/terms-of-service/","group":5,"jelly":"Connect"},
 "si_aidungeon":{"title":"AI Dungeon","slug":"aidungeon","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:AI_Dungeon_Logo.png","group":8,"jelly":"Terminal"},
-"si_aisdk":{"title":"AI SDK","slug":"aisdk","hex":"000000","source":"https://vercel.com/geist/brands#ai-sdk","guidelines":"https://vercel.com/legal/terms","group":8,"jelly":"Code"}
+"si_aisdk":{"title":"AI SDK","slug":"aisdk","hex":"000000","source":"https://vercel.com/geist/brands#ai-sdk","guidelines":"https://vercel.com/legal/terms","group":8,"jelly":"Code"},
+"si_aib":{"title":"AIB","slug":"aib","hex":"7F2B7B","source":"https://aib.ie","aliases":{"aka":["Allied Irish Banks"]},"group":7,"jelly":"Code"}
 }
