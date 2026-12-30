@@ -846,5 +846,6 @@ const simpleIcons = {
 "si_deutschetelekom":{"title":"Deutsche Telekom","slug":"deutschetelekom","hex":"E20074","source":"https://tmap.t-mobile.com/portals/pro74u7a/EXTBrandPortal","guidelines":"https://tmap.t-mobile.com/portals/pro74u7a/EXTBrandPortal","aliases":{"aka":["T-Mobile"],"loc":{"de-AT":"Magenta Telekom","mk-MK":"Македонски Телеком"}},"group":7,"jelly":"Pin"},
 "si_deutschewelle":{"title":"Deutsche Welle","slug":"deutschewelle","hex":"05B2FC","source":"https://www.dw.com","group":5,"jelly":"More"},
 "si_devdotto":{"title":"dev.to","slug":"devdotto","hex":"0A0A0A","source":"https://dev.to","group":8,"jelly":"Prompt"},
-"si_devbox":{"title":"Devbox","slug":"devbox","hex":"280459","source":"https://github.com/jetify-com/devbox/blob/c3cab01d7375726f0121a25fc0f5c838484246f7/docs/app/static/img/devbox_logo_light.svg","group":6,"jelly":"Code"}
+"si_devbox":{"title":"Devbox","slug":"devbox","hex":"280459","source":"https://github.com/jetify-com/devbox/blob/c3cab01d7375726f0121a25fc0f5c838484246f7/docs/app/static/img/devbox_logo_light.svg","group":6,"jelly":"Code"},
+"si_developmentcontainers":{"title":"Development Containers","slug":"developmentcontainers","hex":"2753E3","source":"https://github.com/microsoft/fluentui-system-icons/blob/3e1e525f4499a22d46039ef54e9b9a86b809bc66/assets/Cube/SVG/ic_fluent_cube_24_regular.svg","license":{"type":"CC-BY-4.0"},"aliases":{"aka":["devcontainers"]},"group":5,"jelly":"Database"}
 }
