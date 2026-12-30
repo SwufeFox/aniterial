@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_carthrottle" width="128" height="128" viewBox="0 0 24 24" fill="#ff602a">
+  <style>
+    @keyframes si_carthrottle_launch {
+      0%,100% { transform:none }
+      17% { transform:translateX(-.68px) skewX(3deg) scale(.96,.91) }
+      37% { transform:translateX(.56px) skewX(-3deg) scale(.98,1.02) }
+      55% { transform:translateX(-.24px) skewX(1.2deg) scale(1.012,.98) }
+      72% { transform:translateX(.2px) skewX(-1.1deg) }
+      88% { transform:translateX(-.06px) }
+    }
+    @keyframes si_carthrottle_rev {
+      0%,100% { transform:none }
+      15% { transform:translateY(.46px) scaleY(.8) }
+      33% { transform:translateY(-.38px) scaleY(1.15) }
+      48% { transform:translateY(.26px) scaleY(.91) }
+      63% { transform:translateY(-.2px) scaleY(1.085) }
+      78% { transform:translateY(.09px) scaleY(.965) }
+      90% { transform:scaleY(1.015) }
+    }
+    .si_carthrottle_frame { --si_carthrottle_motion:si_carthrottle_launch 740ms ease-in-out }
+    .si_carthrottle_bar { --si_carthrottle_motion:si_carthrottle_rev 620ms ease-in-out var(--si_carthrottle_delay,0ms) }
+    .si_carthrottle_load,.si_carthrottle_replay { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_carthrottle_load,svg.si_carthrottle:hover .si_carthrottle_replay { animation:var(--si_carthrottle_motion) }
+    }
+  </style>
+  <defs>
+    <g id="si_carthrottle_post">
+      <path fill="#ff9c42" d="M4.86 5H2.24C1.7 5 1.44 5.61 1.78 6.04L2.75 7.3Q3 7.62 3 8.02H5.3V5.5Z"/>
+      <path d="M4.86 5H5.88C6.59 5 7.16 5.57 7.16 6.28V17.4C7.16 18.28 6.44 19 5.56 19H4.28C3.57 19 3 18.43 3 17.72V6.86C3 5.83 3.83 5 4.86 5Z"/>
+    </g>
+  </defs>
+  <g class="si_carthrottle_frame">
+    <g class="si_carthrottle_load">
+      <g class="si_carthrottle_replay">
+        <g transform="translate(12 12) skewX(-10.5) translate(-12 -12)">
+          <path d="M5 9.5H7.16Q7.16 10.06 7.72 10.06H9.36Q9.92 10.06 9.92 9.5H14.08Q14.08 10.06 14.64 10.06H16.28Q16.84 10.06 16.84 9.5H19V14.5H16.84Q16.84 13.94 16.28 13.94H14.64Q14.08 13.94 14.08 14.5H9.92Q9.92 13.94 9.36 13.94H7.72Q7.16 13.94 7.16 14.5H5Z"/>
+          <g class="si_carthrottle_bar">
+            <g class="si_carthrottle_load">
+              <g class="si_carthrottle_replay"><use href="#si_carthrottle_post"/></g>
+            </g>
+          </g>
+          <g class="si_carthrottle_bar" style="--si_carthrottle_delay:90ms">
+            <g class="si_carthrottle_load">
+              <g class="si_carthrottle_replay"><use href="#si_carthrottle_post" x="6.92"/></g>
+            </g>
+          </g>
+          <g class="si_carthrottle_bar" style="--si_carthrottle_delay:180ms">
+            <g class="si_carthrottle_load">
+              <g class="si_carthrottle_replay"><use href="#si_carthrottle_post" transform="translate(24 24) rotate(180)"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

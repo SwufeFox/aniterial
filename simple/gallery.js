@@ -555,5 +555,6 @@ const simpleIcons = {
 "si_canonical":{"title":"Canonical","slug":"canonical","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand/","license":{"type":"CC-BY-SA-3.0"},"group":2,"jelly":"Flame"},
 "si_canvas":{"title":"Canvas","slug":"canvas","hex":"E72429","source":"https://www.instructure.com/about/brand-guide/media-resources","guidelines":"https://www.instructure.com/about/brand-guide/media-resources","group":1,"jelly":"Group"},
 "si_capacitor":{"title":"Capacitor","slug":"capacitor","hex":"119EFF","source":"https://github.com/ionic-team/ionicons-site/blob/b0c97018d737b763301154231b34e1b882c0c84d/docs/ionicons/svg/logo-capacitor.svg","group":5,"jelly":"Connect"},
-"si_caprover":{"title":"CapRover","slug":"caprover","hex":"ED5B26","source":"https://github.com/caprover/caprover-website/blob/3ddf18f00923a89639193c578a8f25418b30c0b6/graphics/logo.svg","group":2,"jelly":"Timer"}
+"si_caprover":{"title":"CapRover","slug":"caprover","hex":"ED5B26","source":"https://github.com/caprover/caprover-website/blob/3ddf18f00923a89639193c578a8f25418b30c0b6/graphics/logo.svg","group":2,"jelly":"Timer"},
+"si_carthrottle":{"title":"Car Throttle","slug":"carthrottle","hex":"FF9C42","source":"https://www.carthrottle.com","group":2,"jelly":"Tools"}
 }
