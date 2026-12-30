@@ -929,5 +929,6 @@ const simpleIcons = {
 "si_eagle":{"title":"Eagle","slug":"eagle","hex":"0072EF","source":"https://en.eagle.cool","group":5,"jelly":"Eye"},
 "si_easyeda":{"title":"EasyEDA","slug":"easyeda","hex":"1765F6","source":"https://easyeda.com","aliases":{"loc":{"zh-CN":"嘉立创EDA"}},"group":5,"jelly":"Connect"},
 "si_easyjet":{"title":"easyJet","slug":"easyjet","hex":"FF6600","source":"https://www.easyjet.com","group":2,"jelly":"Tag"},
-"si_ebay":{"title":"eBay","slug":"ebay","hex":"E53238","source":"https://go.developer.ebay.com/logos","group":1,"jelly":"Group"}
+"si_ebay":{"title":"eBay","slug":"ebay","hex":"E53238","source":"https://go.developer.ebay.com/logos","group":1,"jelly":"Group"},
+"si_ebox":{"title":"EBOX","slug":"ebox","hex":"BE2323","source":"https://www.ebox.ca","group":1,"jelly":"Gift"}
 }
