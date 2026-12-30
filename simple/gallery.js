@@ -773,5 +773,6 @@ const simpleIcons = {
 "si_csswizardry":{"title":"CSS Wizardry","slug":"csswizardry","hex":"F43059","source":"https://csswizardry.com","group":1,"jelly":"Music"},
 "si_cts":{"title":"CTS","slug":"cts","hex":"E53236","source":"https://commons.wikimedia.org/wiki/File:Logo_Compagnie_des_transports_strasbourgeois.svg","aliases":{"aka":["Compagnie des Transports Strasbourgeois"]},"group":1,"jelly":"Like"},
 "si_cucumber":{"title":"Cucumber","slug":"cucumber","hex":"23D96C","source":"https://cucumber.io","group":4,"jelly":"Sprout"},
-"si_cultura":{"title":"Cultura","slug":"cultura","hex":"1D2C54","source":"https://www.cultura.com","group":5,"jelly":"Knowledge"}
+"si_cultura":{"title":"Cultura","slug":"cultura","hex":"1D2C54","source":"https://www.cultura.com","group":5,"jelly":"Knowledge"},
+"si_curl":{"title":"curl","slug":"curl","hex":"073551","source":"https://curl.haxx.se/logo/","group":5,"jelly":"Terminal"}
 }

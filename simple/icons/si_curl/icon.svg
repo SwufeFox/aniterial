@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_curl" fill="none" stroke="#247EEF">
+  <style>
+    @keyframes si_curl_tap {
+      0%,100% { transform:none }
+      15% { transform:translateX(-.59px) scale(.88,1.09) }
+      32% { transform:translateX(.24px) scale(1.11,.91) }
+      57% { transform:translateX(-.12px) scale(.96,1.04) }
+      78% { transform:translateX(.05px) scale(1.02,.99) }
+    }
+    @keyframes si_curl_spring {
+      0%,100% { transform:none }
+      17% { transform:translateY(.65px) scale(1.085,.86) }
+      51% { transform:translateY(-.64px) scale(.96,1.065) }
+      72% { transform:translateY(.23px) scale(1.028,.966) }
+      88% { transform:translateY(-.09px) scale(.99,1.013) }
+    }
+    @keyframes si_curl_flow {
+      0%,13% { stroke-dashoffset:5 }
+      55%,100% { stroke-dashoffset:-13 }
+    }
+    @keyframes si_curl_arrive {
+      0%,41%,100% { transform:none }
+      54% { transform:scale(1.17,.94) }
+      69% { transform:scale(.95,1.12) }
+      84% { transform:scale(1.05,.98) }
+    }
+    .si_curl_dot { --si_curl_fx:si_curl_tap }
+    .si_curl_line { --si_curl_fx:si_curl_spring; transform-origin:0 0 }
+    .si_curl_tip { --si_curl_fx:si_curl_arrive; transform-origin:0 -16.2px }
+    .si_curl_signal { --si_curl_fx:si_curl_flow; stroke:#25E4C4; stroke-dasharray:4 24; stroke-dashoffset:5 }
+    .si_curl_play > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_curl_play, svg.si_curl:hover .si_curl_play > g {
+        animation:var(--si_curl_fx) 480ms ease-in-out var(--si_curl_delay,0ms)
+      }
+      svg.si_curl:hover .si_curl_play { transform:none!important; stroke-dashoffset:5!important }
+    }
+  </style>
+  <g stroke-width="1.04">
+    <g class="si_curl_play si_curl_dot" style="transform-origin:3.2px 9.25px">
+      <g><circle cx="3.2" cy="9.25" r="1.3"/></g>
+    </g>
+    <g class="si_curl_play si_curl_dot" style="transform-origin:3.2px 14.75px;--si_curl_delay:48ms">
+      <g><circle cx="3.2" cy="14.75" r="1.3"/></g>
+    </g>
+  </g>
+  <g transform="translate(6.55 19.15) rotate(28)" style="--si_curl_delay:48ms">
+    <g class="si_curl_play si_curl_line"><g>
+      <path d="M0 -1.2V-15" stroke-width="2.3"/>
+      <g class="si_curl_play si_curl_signal">
+        <g><path d="M0 -2.2V-14" stroke-width="2.1" stroke-linecap="round"/></g>
+      </g>
+      <g stroke="#00A49C" stroke-width="1.08">
+        <circle r="1.37"/>
+        <g class="si_curl_play si_curl_tip"><g><circle cy="-16.2" r="1.37"/></g></g>
+      </g>
+    </g></g>
+  </g>
+  <g transform="translate(20.75 4.85) rotate(208)" style="--si_curl_delay:320ms">
+    <g class="si_curl_play si_curl_line"><g>
+      <path d="M0 -1.2V-15" stroke-width="2.3"/>
+      <g class="si_curl_play si_curl_signal">
+        <g><path d="M0 -2.2V-14" stroke-width="2.1" stroke-linecap="round"/></g>
+      </g>
+      <g stroke="#00A49C" stroke-width="1.08">
+        <circle r="1.37"/>
+        <g class="si_curl_play si_curl_tip"><g><circle cy="-16.2" r="1.37"/></g></g>
+      </g>
+    </g></g>
+  </g>
+</svg>
