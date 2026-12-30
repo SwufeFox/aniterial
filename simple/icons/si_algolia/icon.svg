@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_algolia" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_algolia_spring {
+      0%,94%,100% { transform:scale(1) }
+      16% { transform:scale(1.03,.93) }
+      36% { transform:scale(.978,1.044) }
+      56% { transform:scale(1.036,.975) }
+      74% { transform:scale(.989,1.013) }
+    }
+    @keyframes si_algolia_search {
+      0%,96%,100% { transform:rotate(0deg) scale(1) }
+      18% { transform:rotate(1deg) scale(.86) }
+      37% { transform:rotate(2.4deg) scale(1.025) }
+      52% { transform:rotate(-3deg) scale(.987) }
+      64% { transform:rotate(0deg) scale(1.043) }
+      79% { transform:rotate(.65deg) scale(.98) }
+    }
+    @keyframes si_algolia_sweep {
+      0%,54%,100% { stroke-dashoffset:0 }
+      20% { stroke-dashoffset:9.5 }
+    }
+    @keyframes si_algolia_ping {
+      0%,41% { transform:scale(.18); opacity:0 }
+      49% { transform:scale(.45); opacity:1 }
+      63% { opacity:.75 }
+      86%,100% { transform:scale(1.35); opacity:0 }
+    }
+    .si_algolia_body,.si_algolia_body > g,.si_algolia_pulse { transform-origin:12px 12px }
+    .si_algolia_lens,.si_algolia_lens > g { transform-origin:21.3px 21.3px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_algolia_body,svg.si_algolia:hover .si_algolia_body > g { animation:si_algolia_spring .8s ease-in-out }
+      .si_algolia_lens,svg.si_algolia:hover .si_algolia_lens > g { animation:si_algolia_search .8s ease-in-out }
+      .si_algolia_arc,svg.si_algolia:hover .si_algolia_arc > path { animation:si_algolia_sweep .8s ease-in-out }
+      .si_algolia_pulse:first-child,svg.si_algolia:hover .si_algolia_pulse:last-child { animation:si_algolia_ping .8s ease-out }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_algolia_body">
+    <g>
+      <g class="si_algolia_lens" stroke="#26ADFF">
+        <g>
+          <path d="M21.3 21.3 14.85 15.9"/>
+          <g class="si_algolia_arc" stroke-dasharray="26.2 32">
+            <path d="M14.85 15.9A4.83 4.83 0 1 1 16.83 12.1"/>
+          </g>
+          <g opacity="0.95" stroke-width="1.28">
+            <circle class="si_algolia_pulse" cx="12" cy="12" r="2.6" opacity="0"/>
+            <circle class="si_algolia_pulse" cx="12" cy="12" r="2.6" opacity="0"/>
+          </g>
+        </g>
+      </g>
+      <path stroke="#2055FF" d="M15 20.8A9.3 9.3 0 1 1 12 2.7H21.3V21.3"/>
+    </g>
+  </g>
+</svg>

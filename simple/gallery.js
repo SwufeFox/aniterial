@@ -201,5 +201,6 @@ const simpleIcons = {
 "si_alchemy":{"title":"Alchemy","slug":"alchemy","hex":"0C0C0E","source":"https://www.alchemy.com","group":8,"jelly":"Gem"},
 "si_aldinord":{"title":"Aldi Nord","slug":"aldinord","hex":"2490D7","source":"https://commons.wikimedia.org/wiki/File:Aldi_Nord_201x_logo.svg","group":5,"jelly":"Filter"},
 "si_aldisud":{"title":"Aldi Süd","slug":"aldisud","hex":"00005F","source":"https://www.aldi-sued.de","group":5,"jelly":"Home"},
-"si_alfred":{"title":"Alfred","slug":"alfred","hex":"5C1F87","source":"https://www.alfredapp.com","group":6,"jelly":"Moon"}
+"si_alfred":{"title":"Alfred","slug":"alfred","hex":"5C1F87","source":"https://www.alfredapp.com","group":6,"jelly":"Moon"},
+"si_algolia":{"title":"Algolia","slug":"algolia","hex":"003DFF","source":"https://algolia.frontify.com/d/1AZwVNcFZiu7/style-guide#/basics/algolia-logo","guidelines":"https://algolia.frontify.com/d/1AZwVNcFZiu7/style-guide","group":5,"jelly":"Globe"}
 }
