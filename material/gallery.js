@@ -2135,5 +2135,6 @@ const gallery = {
   "mi_troubleshoot": [1, "troubleshoot"],
   "mi_youtube_searched_for": [1, "youtube_searched_for"],
   "mi_disabled_visible": [1, "disabled_visible"],
-  "mi_start": [1, "start"]
+  "mi_start": [1, "start"],
+  "mi_straight": [1, "straight"]
 }
