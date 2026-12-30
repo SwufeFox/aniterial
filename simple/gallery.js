@@ -33,5 +33,6 @@ const simpleIcons = {
 "si_kotlin":{"title":"Kotlin","slug":"kotlin","hex":"7F52FF","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","aliases":{"loc":{"ko-KR":"코틀린"}},"group":6,"jelly":"Code"},
 "si_ruby":{"title":"Ruby","slug":"ruby","hex":"CC342D","source":"https://www.ruby-lang.org/en/about/logo/","license":{"type":"CC-BY-SA-2.5"},"group":1,"jelly":"Gem"},
 "si_googlechrome":{"title":"Google Chrome","slug":"googlechrome","hex":"4285F4","source":"https://www.google.com/chrome","guidelines":"https://partnermarketinghub.withgoogle.com/brands/chrome","group":5,"jelly":"Group"},
-"si_gmail":{"title":"Gmail","slug":"gmail","hex":"EA4335","source":"https://fonts.gstatic.com/s/i/productlogos/gmail_2020q4/v8/192px.svg","group":1,"jelly":"Mail"}
+"si_gmail":{"title":"Gmail","slug":"gmail","hex":"EA4335","source":"https://fonts.gstatic.com/s/i/productlogos/gmail_2020q4/v8/192px.svg","group":1,"jelly":"Mail"},
+"si_googledrive":{"title":"Google Drive","slug":"googledrive","hex":"4285F4","source":"https://developers.google.com/drive/web/branding","group":5,"jelly":"Group"}
 }
