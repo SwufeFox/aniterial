@@ -737,5 +737,6 @@ const simpleIcons = {
 "si_coreboot":{"title":"Coreboot","slug":"coreboot","hex":"000000","source":"https://coreboot.org/assets/images/banner.svg","license":{"type":"custom","url":"https://coreboot.org/about.html"},"group":8,"jelly":"Rocket"},
 "si_coreldraw":{"title":"CorelDRAW","slug":"coreldraw","hex":"000000","source":"https://www.coreldraw.com/en/learn/webinars/ebook-embroidery","group":8,"jelly":"Location"},
 "si_coronaengine":{"title":"Corona Engine","slug":"coronaengine","hex":"F96F29","source":"https://coronalabs.com","guidelines":"https://coronalabs.com/presskit.pdf","group":2,"jelly":"Lightbulb"},
-"si_coronarenderer":{"title":"Corona Renderer","slug":"coronarenderer","hex":"E6502A","source":"https://corona-renderer.com/about","group":1,"jelly":"Flame"}
+"si_coronarenderer":{"title":"Corona Renderer","slug":"coronarenderer","hex":"E6502A","source":"https://corona-renderer.com/about","group":1,"jelly":"Flame"},
+"si_corsair":{"title":"Corsair","slug":"corsair","hex":"231F20","source":"https://www.corsair.com/newsroom/company-logos","guidelines":"https://www.corsair.com/newsroom/company-logos","group":8,"jelly":"Send"}
 }
