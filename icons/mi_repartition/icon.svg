@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_repartition" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_repartition_turn { --mi_repartition_motion:mi_repartition_turn; transform-origin:21.15px 5.7px }
+    .mi_repartition_tip { --mi_repartition_motion:mi_repartition_tip; transform-origin:3.05px 5.7px }
+    .mi_repartition_row { --mi_repartition_motion:mi_repartition_row; transform-origin:12px 19px }
+    .mi_repartition_first { --mi_repartition_motion:mi_repartition_first; transform-origin:8.8px 19px }
+    .mi_repartition_second { --mi_repartition_motion:mi_repartition_second; transform-origin:15.2px 19px }
+    .mi_repartition_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_repartition .mi_repartition_part,
+      svg.mi_repartition:hover .mi_repartition_part > g {
+        animation:var(--mi_repartition_motion) .8s cubic-bezier(.32,0,.28,1)
+      }
+    }
+    @keyframes mi_repartition_turn {
+      0%,92%,100% { transform:scale(1) }
+      27% { transform:scale(.63,.91) }
+      49% { transform:scale(1.018,1.025) }
+      65% { transform:scale(.94,.98) }
+      80% { transform:scale(1.01,1.008) }
+    }
+    @keyframes mi_repartition_tip {
+      0%,18%,93%,100% { transform:scale(1) }
+      33% { transform:scale(1.31,.82) }
+      51% { transform:scale(.86,1.07) }
+      68% { transform:scale(1.06,.95) }
+      81% { transform:scale(.98,1.02) }
+    }
+    @keyframes mi_repartition_row {
+      0%,9%,94%,100% { transform:scale(1) }
+      29% { transform:scale(.95,1.08) }
+      54% { transform:scale(1.035,.88) }
+      72% { transform:scale(.98,1.05) }
+      85% { transform:scale(1.007,.985) }
+    }
+    @keyframes mi_repartition_first {
+      0%,6%,94%,100% { transform:translateX(0) }
+      28% { transform:translateX(1.65px) }
+      51% { transform:translateX(-1.65px) }
+      70% { transform:translateX(.7px) }
+      83% { transform:translateX(-.22px) }
+    }
+    @keyframes mi_repartition_second {
+      0%,96%,100% { transform:translateX(0) }
+      20% { transform:translateX(1.65px) }
+      30% { transform:translateX(1.4px) }
+      60% { transform:translateX(-1.55px) }
+      77% { transform:translateX(.55px) }
+      88% { transform:translateX(-.16px) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_repartition_part mi_repartition_turn" fill="none" stroke="#48B5FF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M3 12.5H17.75a3.4 3.4 0 0 0 0-6.8H3.35"/>
+      <g class="mi_repartition_part mi_repartition_tip">
+        <g><path d="M5.7 3.05 3.05 5.7 5.7 8.35"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_repartition_part mi_repartition_row" fill="#48B5FF">
+    <g>
+      <rect x="1.5" y="15.5" width="21" height="7" rx="2.2"/>
+      <rect x="3.5" y="17.5" width="17" height="3" rx=".65" fill="#DBF2FF"/>
+      <g class="mi_repartition_part mi_repartition_first">
+        <g><rect x="7.8" y="16.5" width="2" height="5" rx=".75"/></g>
+      </g>
+      <g class="mi_repartition_part mi_repartition_second">
+        <g><rect x="14.2" y="16.5" width="2" height="5" rx=".75"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
