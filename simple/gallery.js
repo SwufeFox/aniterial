@@ -546,5 +546,6 @@ const simpleIcons = {
 "si_cairographics":{"title":"Cairo Graphics","slug":"cairographics","hex":"F39914","source":"https://github.com/freedesktop/cairo/blob/44f808fce9f437e14f2b0ef4e1583def8ab578ae/doc/tutorial/slides/cairo-title.svg","group":2,"jelly":"Coin"},
 "si_cairometro":{"title":"Cairo Metro","slug":"cairometro","hex":"C10C0C","source":"https://en.wikipedia.org/wiki/File:Cairo_metro_logo2012.svg","group":1,"jelly":"Stop"},
 "si_caixabank":{"title":"CaixaBank","slug":"caixabank","hex":"007EAE","source":"https://www.caixabank.es/deployedfiles/particulares/Estaticos/Imagenes/Geolocalizador_CXB.svg","group":5,"jelly":"Share"},
-"si_cakephp":{"title":"CakePHP","slug":"cakephp","hex":"D33C43","source":"https://cakephp.org/logos","group":1,"jelly":"Gift"}
+"si_cakephp":{"title":"CakePHP","slug":"cakephp","hex":"D33C43","source":"https://cakephp.org/logos","group":1,"jelly":"Gift"},
+"si_caldotcom":{"title":"Cal.com","slug":"caldotcom","hex":"292929","source":"https://design.cal.com/assets/logos","group":8,"jelly":"Prompt"}
 }
