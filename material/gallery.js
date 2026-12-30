@@ -1945,5 +1945,6 @@ const gallery = {
   "mi_attribution": [3, "attribution"],
   "mi_add_reaction": [3, "add_reaction"],
   "mi_recommend": [3, "recommend"],
-  "mi_handshake": [3, "handshake"]
+  "mi_handshake": [3, "handshake"],
+  "mi_interpreter_mode": [3, "interpreter_mode"]
 }
