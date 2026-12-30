@@ -484,5 +484,6 @@ const simpleIcons = {
 "si_bookmeter":{"title":"Bookmeter","slug":"bookmeter","hex":"64BC4B","source":"https://bookmeter.com","group":4,"jelly":"Plan"},
 "si_bookmyshow":{"title":"BookMyShow","slug":"bookmyshow","hex":"C4242B","source":"https://in.bookmyshow.com","group":1,"jelly":"Gift"},
 "si_bookstack":{"title":"BookStack","slug":"bookstack","hex":"0288D1","source":"https://www.bookstackapp.com","group":5,"jelly":"Knowledge"},
-"si_boost":{"title":"Boost","slug":"boost","hex":"F7901E","source":"https://www.boostmobile.com","group":2,"jelly":"Priority"}
+"si_boost":{"title":"Boost","slug":"boost","hex":"F7901E","source":"https://www.boostmobile.com","group":2,"jelly":"Priority"},
+"si_boosty":{"title":"Boosty","slug":"boosty","hex":"F15F2C","source":"https://boosty.to/app/brand","guidelines":"https://boosty.to/app/brand","group":2,"jelly":"Flame"}
 }
