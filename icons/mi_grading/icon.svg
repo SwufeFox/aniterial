@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_grading" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_grading_review {
+      0%,100% { transform:scale(1); stroke:#339CFF }
+      28% { transform:scale(.74,1.13); stroke:#0876EA }
+      58% { transform:scale(1.045,.91); stroke:#0876EA }
+      79% { transform:scale(.98,1.04); stroke:#339CFF }
+    }
+    @keyframes mi_grading_sign {
+      0%,48% { stroke-dashoffset:13; transform:scale(.86,.77) }
+      57% { stroke-dashoffset:9; transform:scale(.96,1.03) }
+      63% { stroke-dashoffset:7.6; transform:scale(1.03,.89) }
+      78% { stroke-dashoffset:1; transform:scale(1.09,1.1) }
+      88% { stroke-dashoffset:0; transform:scale(.97,.95) }
+      97%,100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_grading .mi_grading_rows > g,
+      svg.mi_grading:hover .mi_grading_rows > g > path {
+        transform-origin:2.5px var(--mi_grading_y);
+        animation:mi_grading_review 240ms ease-in-out var(--mi_grading_delay);
+      }
+      svg.mi_grading .mi_grading_mark,
+      svg.mi_grading:hover .mi_grading_mark > path {
+        transform-origin:16px 19px;
+        animation:mi_grading_sign 800ms cubic-bezier(.35,0,.5,1);
+      }
+    }
+  </style>
+  <g class="mi_grading_rows" stroke="#339CFF" stroke-width="2.5">
+    <g style="--mi_grading_y:3px;--mi_grading_delay:0ms"><path d="M3.75 3H20.25"/></g>
+    <g style="--mi_grading_y:7.5px;--mi_grading_delay:67ms"><path d="M3.75 7.5H20.25"/></g>
+    <g style="--mi_grading_y:12px;--mi_grading_delay:134ms"><path d="M3.75 12H20.25"/></g>
+    <g style="--mi_grading_y:16.5px;--mi_grading_delay:201ms"><path d="M3.75 16.5H9.5"/></g>
+    <g style="--mi_grading_y:21px;--mi_grading_delay:268ms"><path d="M3.75 21H9.5"/></g>
+  </g>
+  <g class="mi_grading_mark" stroke="#0876EA" stroke-width="2.7" stroke-dasharray="12 14">
+    <path pathLength="10" d="M14 18.7 15.9 20.6 20 16.5"/>
+  </g>
+</svg>
