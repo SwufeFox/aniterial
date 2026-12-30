@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_deluge" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_deluge_splash {
+      0%, 100% { transform: none }
+      12% { transform: translateY(-.35px) scale(.96, 1.025) }
+      30% { transform: translateY(1.65px) scale(1.13, .84) }
+      49% { transform: translateY(-.12px) scale(.945, 1.045) }
+      65% { transform: translateY(.52px) scale(1.045, .95) }
+      82% { transform: scale(.985, 1.014) }
+    }
+    @keyframes si_deluge_break {
+      0%, 100% { transform: none }
+      18% { transform: rotate(-3deg) scaleY(.9) }
+      39% { transform: rotate(4deg) scaleY(1.2) }
+      53% { transform: rotate(8deg) scaleY(1.045) }
+      67% { transform: rotate(-4deg) scaleY(.91) }
+      82% { transform: rotate(2deg) scaleY(1.045) }
+      92% { transform: rotate(-.7deg) scaleY(.987) }
+    }
+    .si_deluge_shell { transform-origin: 12px 12px }
+    .si_deluge_swell { transform-origin: 12px 19px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_deluge_shell.si_deluge_load,
+      svg.si_deluge:hover .si_deluge_shell.si_deluge_replay {
+        animation: si_deluge_splash 740ms cubic-bezier(.36,0,.3,1)
+      }
+      .si_deluge_swell.si_deluge_load,
+      svg.si_deluge:hover .si_deluge_swell.si_deluge_replay {
+        animation: si_deluge_break 735ms cubic-bezier(.39,0,.32,1) 65ms
+      }
+      svg.si_deluge:hover .si_deluge_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_deluge_outline">
+      <path d="M10.66 2.12C11.3 1.16 12.7 1.16 13.34 2.12L18.31 9.62C19.36 11.2 19.9 12.92 19.9 14.7C19.9 19.06 16.36 22.6 12 22.6C7.64 22.6 4.1 19.06 4.1 14.7C4.1 12.92 4.64 11.2 5.69 9.62Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_deluge_shell si_deluge_load">
+    <g class="si_deluge_shell si_deluge_replay">
+      <g clip-path="url(#si_deluge_outline)">
+        <path fill="#3AB3FC" d="M3 0H21V21H17.9V14.9C17.9 13.48 17.43 12.05 16.55 10.73L12.36 4.45Q12 3.91 11.64 4.45L7.45 10.73C6.57 12.05 6.1 13.48 6.1 14.9V21H3Z"/>
+        <g class="si_deluge_swell si_deluge_load">
+          <g class="si_deluge_swell si_deluge_replay">
+            <path fill="#0D72E5" fill-rule="evenodd" d="M0 19C4.48 18 4.87 10.68 10.18 10.68C12.25 10.68 13.86 11.92 14.14 13.05C14.35 13.93 13.4 14.52 12.73 13.94C11.93 13.25 10.87 13.87 10.87 14.96C10.87 16.16 12.16 16.98 13.79 16.98C17.27 16.98 18.79 12.83 24 10V26H0Z
+              M7.96 13.31C7.22 13.31 6.48 14.46 6.48 15.76C6.48 18.35 9.07 20.51 12 20.51C13.66 20.51 15.17 19.86 16.03 18.87C16.36 18.49 16.08 18.09 15.63 18.24C14.92 18.49 14.29 18.63 13.52 18.63C10.61 18.63 8.53 17.04 8.53 14.97C8.53 14.29 9.02 13.31 7.96 13.31Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

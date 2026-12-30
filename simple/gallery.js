@@ -833,5 +833,6 @@ const simpleIcons = {
 "si_deliveroo":{"title":"Deliveroo","slug":"deliveroo","hex":"00CCBC","source":"https://deliveroo.com","group":5,"jelly":"Cart"},
 "si_dell":{"title":"Dell","slug":"dell","hex":"007DB8","source":"https://www.dell.com","guidelines":"https://brand.delltechnologies.com/logos/","group":5,"jelly":"Globe"},
 "si_delphi":{"title":"Delphi","slug":"delphi","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Stop"},
-"si_delta":{"title":"Delta","slug":"delta","hex":"003366","source":"https://news.delta.com/delta-air-lines-logos-brand-guidelines","group":5,"jelly":"Send"}
+"si_delta":{"title":"Delta","slug":"delta","hex":"003366","source":"https://news.delta.com/delta-air-lines-logos-brand-guidelines","group":5,"jelly":"Send"},
+"si_deluge":{"title":"Deluge","slug":"deluge","hex":"094491","source":"https://github.com/deluge-torrent/deluge/blob/0b5f45b486e8e974ba8a0b1d6e8edcd124fca62a/deluge/ui/data/pixmaps/deluge.svg","license":{"type":"GPL-3.0-only"},"group":5,"jelly":"Mic"}
 }
