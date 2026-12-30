@@ -326,5 +326,6 @@ const simpleIcons = {
 "si_arstechnica":{"title":"Ars Technica","slug":"arstechnica","hex":"FF4E00","source":"https://arstechnica.com","group":2,"jelly":"Flame"},
 "si_artifacthub":{"title":"Artifact Hub","slug":"artifacthub","hex":"417598","source":"https://github.com/artifacthub/hub/blob/b7df64e044687e5788d6e7e809539679eb9fe45a/web/public/static/media/logo/artifacthub-brand-white.svg","group":5,"jelly":"Gem"},
 "si_artixlinux":{"title":"Artix Linux","slug":"artixlinux","hex":"10A0CC","source":"https://gitea.artixlinux.org/artix/artwork/src/commit/256432e3d06b3e9024bfd6912768e80281ea3746/icons/logo-gray.svg","group":5,"jelly":"Share"},
-"si_artstation":{"title":"ArtStation","slug":"artstation","hex":"13AFF0","source":"https://www.artstation.com/about/logo","group":5,"jelly":"Send"}
+"si_artstation":{"title":"ArtStation","slug":"artstation","hex":"13AFF0","source":"https://www.artstation.com/about/logo","group":5,"jelly":"Send"},
+"si_arxiv":{"title":"arXiv","slug":"arxiv","hex":"B31B1B","source":"https://arxiv.org","guidelines":"https://arxiv.org/about/brand","group":1,"jelly":"Close"}
 }
