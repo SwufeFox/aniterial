@@ -264,5 +264,6 @@ const simpleIcons = {
 "si_apacheflink":{"title":"Apache Flink","slug":"apacheflink","hex":"E6526F","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Like"},
 "si_apachefreemarker":{"title":"Apache FreeMarker","slug":"apachefreemarker","hex":"326CAC","source":"https://www.apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"},
 "si_apachegroovy":{"title":"Apache Groovy","slug":"apachegroovy","hex":"4298B8","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"},
-"si_apacheguacamole":{"title":"Apache Guacamole","slug":"apacheguacamole","hex":"578B34","source":"https://apache.org/logos","license":{"type":"Apache-2.0"},"group":4,"jelly":"Sprout"}
+"si_apacheguacamole":{"title":"Apache Guacamole","slug":"apacheguacamole","hex":"578B34","source":"https://apache.org/logos","license":{"type":"Apache-2.0"},"group":4,"jelly":"Sprout"},
+"si_apachehadoop":{"title":"Apache Hadoop","slug":"apachehadoop","hex":"66CCFF","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Cloud"}
 }
