@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_coffeescript">
+  <style>
+    .si_coffeescript_cup { transform-origin: 13.6px 14.6px }
+    .si_coffeescript_foam { transform-origin: 13.6px 12px }
+    .si_coffeescript_steam { transform-origin: 13.6px 4.45px }
+    @keyframes si_coffeescript_rock {
+      0%,100% { transform: none }
+      16% { transform: translate(-.05px,.85px) rotate(3deg) scale(1.04,.87) }
+      39% { transform: translate(.18px,-.3px) rotate(-10deg) scale(.97,1.035) }
+      63% { transform: translate(-.31px,.2px) rotate(6.5deg) scale(1.01,.97) }
+      83% { transform: rotate(-2.5deg) scale(.99,1.012) }
+    }
+    @keyframes si_coffeescript_slosh {
+      0%,7%,100% { transform: none }
+      21% { transform: translateY(.28px) skewY(-5deg) }
+      45% { transform: translateY(.12px) skewY(6.5deg) }
+      67% { transform: translateY(.17px) skewY(-6deg) }
+      85% { transform: skewY(2.5deg) }
+    }
+    @keyframes si_coffeescript_drift {
+      0%,100% { transform: none }
+      15% { transform: translate(.45px,.83px) rotate(3deg) scale(.9,.94) }
+      37% { transform: translate(-1.32px,-.19px) rotate(-5deg) scale(1.05,.91) }
+      60% { transform: translate(1.23px,-.39px) rotate(4deg) scale(.98,1.025) }
+      80% { transform: translate(-.55px,.16px) rotate(-2deg) scale(1.02,.98) }
+      93% { transform: translate(.16px,-.12px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_coffeescript_cup.si_coffeescript_auto, svg.si_coffeescript:hover .si_coffeescript_cup.si_coffeescript_replay {
+        animation: si_coffeescript_rock 740ms ease-in-out
+      }
+      .si_coffeescript_foam.si_coffeescript_auto, svg.si_coffeescript:hover .si_coffeescript_foam.si_coffeescript_replay {
+        animation: si_coffeescript_slosh 780ms ease-in-out
+      }
+      .si_coffeescript_steam.si_coffeescript_auto, svg.si_coffeescript:hover .si_coffeescript_steam.si_coffeescript_replay {
+        animation: si_coffeescript_drift 800ms ease-in-out
+      }
+      svg.si_coffeescript:hover .si_coffeescript_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_coffeescript_bowl">
+      <path d="M4.9 9.52C4.82 8.65 5.61 8.06 6.42 8.4C9.64 9.78 17.56 9.78 20.78 8.4C21.59 8.06 22.38 8.65 22.3 9.52C21.97 13.4 20.42 16.32 18.61 19.07C17.93 20.1 17.88 21.04 16.87 21.53C15.47 22.21 11.73 22.21 10.33 21.53C9.32 21.04 9.27 20.1 8.59 19.07C6.78 16.32 5.23 13.4 4.9 9.52Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_coffeescript_cup si_coffeescript_auto">
+    <g class="si_coffeescript_cup si_coffeescript_replay">
+      <path d="M6.3 11.55C4.11 11.11 2.46 12.61 2.46 14.56C2.46 17.22 5.13 18.82 8.35 17.72" fill="none" stroke="#AC5738" stroke-width="2.12" stroke-linecap="round"/>
+      <g clip-path="url(#si_coffeescript_bowl)">
+        <path fill="#B96540" d="M4 8H23V23H4Z"/>
+        <g class="si_coffeescript_foam si_coffeescript_auto">
+          <g class="si_coffeescript_foam si_coffeescript_replay">
+            <path fill="#FFAD29" d="M3 5H24V9.4C19.6 13.12 7.6 13.12 3 9.4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_coffeescript_steam si_coffeescript_auto">
+    <g class="si_coffeescript_steam si_coffeescript_replay">
+      <path fill="#8959F2" d="M10.93 2.42C9.08 1.26 6.59 2.37 6.59 4.48C6.59 6.16 7.87 7.28 9.79 7.28C13.17 7.28 14.59 3.51 17.38 3.51C18.19 3.51 18.73 3.85 18.73 4.49C18.73 5.3 17.76 5.71 16.9 5.27C16.04 4.78 15.16 6.04 16.03 6.7C17.78 8 20.59 6.78 20.59 4.49C20.59 2.71 19.24 1.61 17.3 1.61C13.84 1.61 12.24 5.36 9.82 5.36C8.93 5.36 8.41 5.03 8.41 4.48C8.41 3.69 9.31 3.38 10.07 3.79C11.03 4.28 11.82 3.03 10.93 2.42Z"/>
+    </g>
+  </g>
+</svg>
