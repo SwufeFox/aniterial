@@ -260,5 +260,6 @@ const simpleIcons = {
 "si_apachedolphinscheduler":{"title":"Apache DolphinScheduler","slug":"apachedolphinscheduler","hex":"85CDF0","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Queue"},
 "si_apachedoris":{"title":"Apache Doris","slug":"apachedoris","hex":"444FD9","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Model"},
 "si_apachedruid":{"title":"Apache Druid","slug":"apachedruid","hex":"29F1FB","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Gem"},
-"si_apacheecharts":{"title":"Apache ECharts","slug":"apacheecharts","hex":"AA344D","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Voice"}
+"si_apacheecharts":{"title":"Apache ECharts","slug":"apacheecharts","hex":"AA344D","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Voice"},
+"si_apacheflink":{"title":"Apache Flink","slug":"apacheflink","hex":"E6526F","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Like"}
 }
