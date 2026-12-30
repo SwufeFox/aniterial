@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_telegram" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_telegram_send {
+      0%, 96%, 100% { transform: translate(0,0) rotate(0deg) scale(1); }
+      20% { transform: translate(-1.65px,1.12px) rotate(9deg) scale(.86,.92); animation-timing-function: cubic-bezier(.35,0,.18,1); }
+      43% { transform: translate(1.72px,-1.28px) rotate(-8deg) scale(.9,.84); }
+      65% { transform: translate(-.44px,.35px) rotate(3deg) scale(1.025); }
+      82% { transform: translate(.15px,-.11px) rotate(-1deg) scale(.99); }
+    }
+    @keyframes mi_telegram_spring {
+      0%, 7%, 100% { transform: rotate(-35deg) scale(1) rotate(35deg); }
+      25% { transform: rotate(-35deg) scale(.906,1.038) rotate(35deg); }
+      48% { transform: rotate(-35deg) scale(1.04,.93) rotate(35deg); }
+      69% { transform: rotate(-35deg) scale(.969,1.015) rotate(35deg); }
+      86% { transform: rotate(-35deg) scale(1.01,.994) rotate(35deg); }
+    }
+    .mi_telegram_disk, .mi_telegram_disk > g,
+    .mi_telegram_plane, .mi_telegram_plane > g { transform-origin: 12px 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_telegram_disk, svg.mi_telegram:hover .mi_telegram_disk > g {
+        animation: mi_telegram_spring .8s ease-in-out;
+      }
+      .mi_telegram_plane, svg.mi_telegram:hover .mi_telegram_plane > g {
+        animation: mi_telegram_send .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_telegram_disk">
+    <g>
+      <circle cx="12" cy="12" r="10.45" fill="#339CFF"/>
+      <g class="mi_telegram_plane">
+        <g>
+          <path fill="#fff" d="M6.05 11.09 16.5 6.8
+            C17.88 6.24 18.73 7.02 18.38 8.43
+            L16.12 17.05
+            C15.76 18.43 14.74 18.78 13.61 17.95
+            L10.8 15.87
+            C10.09 15.35 10.05 14.78 10.68 14.17
+            L15 10.03
+            C15.41 9.64 14.93 9.15 14.5 9.44
+            L9.13 13.08
+            C8.48 13.52 7.96 13.63 7.24 13.41
+            L6.08 13.06
+            C4.8 12.67 4.8 11.6 6.05 11.09Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

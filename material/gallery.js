@@ -2239,5 +2239,6 @@ const gallery = {
   "mi_reddit": [3, "reddit"],
   "mi_snapchat": [3, "snapchat"],
   "mi_wechat": [3, "wechat"],
-  "mi_tiktok": [3, "tiktok"]
+  "mi_tiktok": [3, "tiktok"],
+  "mi_telegram": [3, "telegram"]
 }
