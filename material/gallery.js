@@ -2139,5 +2139,6 @@ const gallery = {
   "mi_straight": [1, "straight"],
   "mi_import_export": [1, "import_export"],
   "mi_input": [1, "input"],
-  "mi_output": [1, "output"]
+  "mi_output": [1, "output"],
+  "mi_read_more": [1, "read_more"]
 }
