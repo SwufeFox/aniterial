@@ -59,5 +59,6 @@ const simpleIcons = {
 "si_deno":{"title":"Deno","slug":"deno","hex":"000000","source":"https://github.com/denoland/docs/blob/5dee713844c7447f80acd4093caa9d350d80bf36/static/img/logo.svg","guidelines":"https://deno.com/brand","license":{"type":"MIT"},"group":8,"jelly":"Code"},
 "si_zhihu":{"title":"Zhihu","slug":"zhihu","hex":"0084FF","source":"https://www.zhihu.com","group":5,"jelly":"Monitor"},
 "si_douban":{"title":"Douban","slug":"douban","hex":"2D963D","source":"https://www.douban.com/about","license":{"type":"custom","url":"https://www.douban.com/about/legal#info_data"},"group":4,"jelly":"Activity"},
-"si_qq":{"title":"QQ","slug":"qq","hex":"1EBAFC","source":"https://en.wikipedia.org/wiki/File:Tencent_QQ.svg","guidelines":"https://qq.design/brand/BrandDesign/Logo","group":5,"jelly":"Send"}
+"si_qq":{"title":"QQ","slug":"qq","hex":"1EBAFC","source":"https://en.wikipedia.org/wiki/File:Tencent_QQ.svg","guidelines":"https://qq.design/brand/BrandDesign/Logo","group":5,"jelly":"Send"},
+"si_baidu":{"title":"Baidu","slug":"baidu","hex":"2932E1","source":"https://www.baidu.com","group":5,"jelly":"Connect"}
 }
