@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_codefactor" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_codefactor_pass {
+      0%   { transform: scale(.8); fill: #de1050 }
+      14%  { transform: translateX(-.32px) scale(.72,1.04); fill: #f82f61 }
+      32%  { transform: translateX(.26px) scale(1.22,.94); fill: #ff8381 }
+      52%  { transform: translateX(-.14px) scale(.92,1.13); fill: #ff4767 }
+      73%  { transform: scale(1.06,.96); fill: #de1050 }
+      100% { transform: none; fill: #de1050 }
+    }
+    @keyframes si_codefactor_write {
+      0%   { stroke-dashoffset: 10.8; transform: scale(.65) }
+      17%  { stroke-dashoffset: 10.2; transform: scale(.95,1.12) }
+      54%  { stroke-dashoffset: 0; transform: scale(1.065,.88) }
+      73%  { transform: scale(.952,1.08) }
+      88%  { transform: scale(1.016,.98) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_codefactor_dot { animation: si_codefactor_pass 440ms ease-in-out backwards }
+      .si_codefactor_line { animation: si_codefactor_write 460ms ease-in-out backwards; stroke-dasharray: 11 22 }
+      svg.si_codefactor:hover :is(.si_codefactor_dot,.si_codefactor_line) {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        fill: #de1050 !important;
+      }
+      svg.si_codefactor:hover :is(.si_codefactor_dot,.si_codefactor_line) > * {
+        transform-origin: inherit;
+        animation: inherit;
+      }
+    }
+  </style>
+  <g fill="#de1050">
+    <g class="si_codefactor_dot" style="transform-origin:4px 4px">
+      <circle cx="4" cy="4" r="2.35"/>
+    </g>
+    <g class="si_codefactor_dot" style="transform-origin:4px 12px;animation-delay:180ms">
+      <circle cx="4" cy="12" r="2.35"/>
+    </g>
+    <g class="si_codefactor_dot" style="transform-origin:4px 20px;animation-delay:360ms">
+      <circle cx="4" cy="20" r="2.35"/>
+    </g>
+  </g>
+  <g stroke="#ff4767" stroke-width="4.7" stroke-linecap="round">
+    <g class="si_codefactor_line" style="transform-origin:11.4px 4px;animation-delay:90ms">
+      <path pathLength="10" d="M11.4 4H20.1"/>
+    </g>
+    <g class="si_codefactor_line" style="transform-origin:11.4px 12px;animation-delay:270ms">
+      <path pathLength="10" d="M11.4 12H16.4"/>
+    </g>
+  </g>
+</svg>
