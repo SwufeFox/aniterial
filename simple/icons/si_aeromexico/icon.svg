@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_aeromexico" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_aeromexico_glide {
+      0%, 100% { transform: none }
+      21% { transform: translate(-1.42px,.45px) rotate(3deg) scale(.91,1.07) }
+      48% { transform: translate(.65px,-.78px) rotate(-4deg) scale(1.026,.94) }
+      69% { transform: translate(-.32px,.16px) rotate(1.5deg) scale(.984,1.026) }
+      85% { transform: translate(.1px,-.08px) rotate(-.5deg) scale(1.006,.99) }
+    }
+    @keyframes si_aeromexico_fan {
+      0%, 100% { transform: none }
+      20% { transform: scaleX(.84) }
+      49% { transform: rotate(var(--fan)) scaleX(var(--reach)) }
+      72% { transform: scaleX(.95) }
+      87% { transform: scaleX(1.025) }
+    }
+    @keyframes si_aeromexico_lift {
+      0%, 100% { transform: none }
+      27% { transform: translate(.13px,.34px) rotate(5deg) }
+      54% { transform: translate(.24px,-.04px) rotate(-5deg) }
+      76% { transform: translate(.04px,.19px) rotate(2deg) }
+    }
+    .si_aeromexico_body { --flight: si_aeromexico_glide; transform-origin: 12px 12px }
+    .si_aeromexico_feather { --flight: si_aeromexico_fan }
+    .si_aeromexico_profile { --flight: si_aeromexico_lift; transform-origin: 17.5px 14.8px }
+    .si_aeromexico_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_aeromexico_play, svg.si_aeromexico:hover .si_aeromexico_replay {
+        animation: var(--flight) calc(800ms - var(--lag, 0ms)) ease-in-out var(--lag, 0ms);
+      }
+    }
+  </style>
+  <g class="si_aeromexico_body si_aeromexico_play" fill="#239AFF">
+    <g class="si_aeromexico_replay">
+      <g class="si_aeromexico_feather si_aeromexico_play" style="transform-origin:8.1px 10.52px;--fan:-.5deg;--reach:1.29;--lag:20ms">
+        <g class="si_aeromexico_replay">
+          <rect x="3.12" y="9.76" width="5.74" height="1.52" rx=".76"/>
+        </g>
+      </g>
+      <g class="si_aeromexico_feather si_aeromexico_play" style="transform-origin:9.24px 13.48px;--fan:-3deg;--reach:1.13;--lag:55ms">
+        <g class="si_aeromexico_replay">
+          <rect x="1.7" y="12.72" width="8.3" height="1.52" rx=".76"/>
+        </g>
+      </g>
+      <g class="si_aeromexico_feather si_aeromexico_play" style="transform-origin:10px 16.44px;--fan:-8deg;--reach:1.24;--lag:90ms">
+        <g class="si_aeromexico_replay">
+          <rect x="3.68" y="15.68" width="7.08" height="1.52" rx=".76"/>
+        </g>
+      </g>
+      <g class="si_aeromexico_feather si_aeromexico_play" style="transform-origin:9.12px 19.4px;--fan:-18deg;--reach:1.57;--lag:125ms">
+        <g class="si_aeromexico_replay">
+          <rect x="6.33" y="18.64" width="3.55" height="1.52" rx=".76"/>
+        </g>
+      </g>
+      <path d="M5.36 8.32Q4.66 8.32 5.16 7.84L8.36 4.92Q8.7 4.6 9.26 4.47C11.96 3.81 15.06 3.76 17.49 4.47Q18.44 4.76 18.9 5.48Q19.17 5.91 18.64 5.91H15.61Q15.11 5.91 15.5 6.25L16.77 7.37C19.88 6.95 22.3 8.22 22.3 10.97Q22.3 11.55 21.76 11.32C19.68 10.41 17.25 9.99 14.88 10.34Q13 10.62 13 12.6V15.55C13 18.21 11.46 20.16 9.12 20.16A.76.76 0 0 1 9.12 18.64H10.53A.72.72 0 0 0 10.53 17.2H10A.76.76 0 0 1 10 15.68H10.1A.72.72 0 0 0 10.1 14.24H9.24A.76.76 0 0 1 9.24 12.72A.72.72 0 0 0 9.24 11.28H8.1A.76.76 0 0 1 8.1 9.76A.72.72 0 0 0 8.1 8.32Z"/>
+      <g class="si_aeromexico_profile si_aeromexico_play">
+        <g class="si_aeromexico_replay">
+          <path fill="#265CF0" d="M14.5 13.4C14.5 12.1 15.65 11.39 16.8 11.96L17.72 12.42L18.46 11.95Q19.04 11.58 19.38 12.2L20.7 14.57Q21.06 15.24 20.31 15.36L19.65 15.47V16.56Q19.65 17.9 18.3 17.9H16.14Q14.5 17.9 14.5 16.26Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

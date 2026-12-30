@@ -159,5 +159,6 @@ const simpleIcons = {
 "si_adventofcode":{"title":"Advent Of Code","slug":"adventofcode","hex":"FFFF66","source":"https://adventofcode.com","group":3,"jelly":"Star"},
 "si_adyen":{"title":"Adyen","slug":"adyen","hex":"0ABF53","source":"https://www.adyen.com/press-and-media/presskit","guidelines":"https://www.adyen.com/press-and-media/presskit","group":4,"jelly":"Activity"},
 "si_aegisauthenticator":{"title":"Aegis Authenticator","slug":"aegisauthenticator","hex":"005E9D","source":"https://getaegis.app/aegis.svg","group":5,"jelly":"Lock"},
-"si_aeroflot":{"title":"Aeroflot","slug":"aeroflot","hex":"02458D","source":"https://www.aeroflot.ru/ru-en/information/onboard/press","group":5,"jelly":"Send"}
+"si_aeroflot":{"title":"Aeroflot","slug":"aeroflot","hex":"02458D","source":"https://www.aeroflot.ru/ru-en/information/onboard/press","group":5,"jelly":"Send"},
+"si_aeromexico":{"title":"Aeroméxico","slug":"aeromexico","hex":"0B2343","source":"https://www.aeromexico.com","group":5,"jelly":"Send"}
 }
