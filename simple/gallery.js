@@ -379,5 +379,6 @@ const simpleIcons = {
 "si_await":{"title":"Await","slug":"await","hex":"9973FF","source":"https://awaitwidget.com","group":6,"jelly":"Workflow"},
 "si_awesomelists":{"title":"Awesome Lists","slug":"awesomelists","hex":"FC60A8","source":"https://github.com/sindresorhus/awesome/tree/52b6dbacde01c2595f2133a5378cb8d2f89906fa/media/logo.svg","group":7,"jelly":"Like"},
 "si_awesomewm":{"title":"awesomeWM","slug":"awesomewm","hex":"535D6C","source":"https://awesomewm.org","group":5,"jelly":"Sidebar"},
-"si_awwwards":{"title":"Awwwards","slug":"awwwards","hex":"222222","source":"https://www.awwwards.com","group":8,"jelly":"Columns"}
+"si_awwwards":{"title":"Awwwards","slug":"awwwards","hex":"222222","source":"https://www.awwwards.com","group":8,"jelly":"Columns"},
+"si_axios":{"title":"Axios","slug":"axios","hex":"5A29E4","source":"https://github.com/axios/axios-docs/blob/ba35d67160f94419c1b0292831cd1a4b378adb42/assets/logo.svg","group":6,"jelly":"Expand"}
 }
