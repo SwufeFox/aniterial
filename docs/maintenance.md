@@ -36,8 +36,12 @@ uv run --with pillow --with playwright python review_art.py "mi_$name"
 python3 accept_material.py "$name=$category"
 ```
 
+## Brand icons
+
+The [Simple Icons guide](../simple/README.md) covers upstream metadata, reference staging, and artwork review for the separate brand collection. Use `uv run --with pillow python audit_simple.py` to check its files and verify that its SVG identifiers remain independent of the Material library.
+
 ## Publishing
 
 The project site uses the Cloudflare CLI and the local post-commit hook in [`.githooks/`](../.githooks/post-commit). A new clone can preview and test the icons without configuring deployment. The publisher reads the committed files and includes only the gallery, exports, license notices, and version information.
 
-Compare [version.json](https://aniterial.kfcv50.today/version.json) with the deployed commit. The `icons` field counts drawings. The `materialNames` field also counts supported aliases. Deployment logs live in `.work/deploy.log`.
+Compare [version.json](https://aniterial.kfcv50.today/version.json) with the deployed commit. The `icons` field counts drawings in the Material view. The `materialNames` field includes supported aliases. The `simpleIcons` and `simpleTotal` fields report accepted brand drawings and upstream catalog size. Deployment logs live in `.work/deploy.log`.
