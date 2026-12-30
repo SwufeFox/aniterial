@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gavel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_gavel_mallet { transform-origin: 15.25px 14.85px }
+    .mi_gavel_block { transform-origin: 6.875px 22.25px }
+
+    @keyframes mi_gavel_knock {
+      0%, 100% { transform: none }
+      18% {
+        transform: translate(.3px, .1px) rotate(11deg);
+        animation-timing-function: cubic-bezier(.5, 0, .85, .42)
+      }
+      36% { transform: translate(-.55px, -2.45px) rotate(-45deg) }
+      41% { transform: translate(-.84px, -1.09px) scale(1.035, .93) rotate(-45deg) }
+      45% {
+        transform: translate(-.55px, -2.9px) rotate(-45deg);
+        animation-timing-function: cubic-bezier(.17, .67, .35, 1)
+      }
+      64% { transform: translate(.12px, -.12px) rotate(4deg) }
+      78% { transform: translate(-.1px, .14px) rotate(-7deg) }
+      90% { transform: rotate(1.6deg) }
+    }
+    @keyframes mi_gavel_thump {
+      0%, 36%, 88%, 100% { transform: none }
+      41% { transform: scale(1.12, .7) }
+      51% { transform: scale(.95, 1.14) }
+      62% { transform: scale(1.035, .92) }
+      75% { transform: scale(.985, 1.035) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_gavel > .mi_gavel_mallet,
+      svg.mi_gavel:hover .mi_gavel_mallet > .mi_gavel_mallet {
+        animation: mi_gavel_knock .8s ease-in-out
+      }
+      svg.mi_gavel > .mi_gavel_block,
+      svg.mi_gavel:hover .mi_gavel_block > .mi_gavel_block {
+        animation: mi_gavel_thump .8s ease-in-out
+      }
+      svg.mi_gavel:hover > .mi_gavel_mallet,
+      svg.mi_gavel:hover > .mi_gavel_block { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_gavel_block">
+    <g class="mi_gavel_block">
+      <rect x="1.65" y="19.35" width="10.45" height="2.9" rx="1.45" fill="#DB3C19"/>
+    </g>
+  </g>
+  <g class="mi_gavel_mallet">
+    <g class="mi_gavel_mallet">
+      <g transform="translate(15.25 14.85) rotate(45)" fill="#FF602D">
+        <rect x="-12.7" y="-6.95" width="8.4" height="3.15" rx="1.575"/>
+        <path d="M-11.4-2.2H6.3a2.2 2.2 0 0 1 0 4.4h-17.7a1.3 1.3 0 0 1-1.3-1.3V-.9a1.3 1.3 0 0 1 1.3-1.3Z"/>
+        <rect x="-12.7" y="3.8" width="8.4" height="3.15" rx="1.575"/>
+      </g>
+    </g>
+  </g>
+</svg>
