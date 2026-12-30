@@ -345,5 +345,6 @@ const simpleIcons = {
 "si_atandt":{"title":"AT&T","slug":"atandt","hex":"009FDB","source":"https://www.att.com","group":5,"jelly":"Globe"},
 "si_atari":{"title":"Atari","slug":"atari","hex":"E4202E","source":"https://atarivcs.com","group":1,"jelly":"Stop"},
 "si_atlasos":{"title":"AtlasOS","slug":"atlasos","hex":"1A91FF","source":"https://docs.atlasos.net/branding","guidelines":"https://docs.atlasos.net/branding","group":5,"jelly":"Share"},
-"si_atlassian":{"title":"Atlassian","slug":"atlassian","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"Send"}
+"si_atlassian":{"title":"Atlassian","slug":"atlassian","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"Send"},
+"si_atomgit":{"title":"AtomGit","slug":"atomgit","hex":"DA203E","source":"https://cdn-static.atomgit.com/doc/logo.svg","aliases":{"old":["GitCode"]},"group":1,"jelly":"Branch"}
 }
