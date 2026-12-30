@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_arm" width="128" height="128" viewBox="0 0 24 24" fill="#1089f4" role="img" aria-label="Arm">
+  <style>
+    .si_arm_a { --si_arm_x:4.5px; --si_arm_delay:0ms }
+    .si_arm_r { --si_arm_x:10.9px; --si_arm_delay:115ms }
+    .si_arm_m { --si_arm_x:18.4px; --si_arm_delay:230ms }
+    .si_arm_a,.si_arm_r,.si_arm_m {
+      --si_arm_motion:si_arm_pulse 570ms ease-in-out var(--si_arm_delay)
+    }
+    .si_arm_stem { --si_arm_motion:si_arm_flex 485ms ease-in-out calc(var(--si_arm_delay) + 40ms) }
+    .si_arm_arch { --si_arm_motion:si_arm_flex 485ms ease-in-out calc(var(--si_arm_delay) + 85ms) }
+    .si_arm_load,.si_arm_replay { transform-origin:var(--si_arm_x) 15.2px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_arm_load,svg.si_arm:hover .si_arm_replay { animation:var(--si_arm_motion) }
+    }
+    @keyframes si_arm_pulse {
+      0%,96%,100% { transform:none }
+      14% { transform:scale(1.025,.83) }
+      36% { transform:translateY(-1.68px) scale(.975,1.12) }
+      62% { transform:scale(1.02,.91) }
+      80% { transform:translateY(-.24px) scale(.99,1.04) }
+    }
+    @keyframes si_arm_flex {
+      0%,97%,100% { transform:none }
+      18% { transform:scaleY(.9) }
+      43% { transform:scaleY(1.1) }
+      68% { transform:scaleY(.955) }
+      84% { transform:scaleY(1.025) }
+    }
+  </style>
+  <g class="si_arm_a si_arm_load">
+    <g class="si_arm_replay">
+      <path fill-rule="evenodd" d="M4.28 8.8C5.94 8.8 7.1 10.07 7.1 12S5.94 15.2 4.28 15.2C2.61 15.2 1.4 13.86 1.4 12S2.61 8.8 4.28 8.8ZM4.5 10.3C3.59 10.3 3.01 11.04 3.01 12S3.59 13.7 4.5 13.7C5.43 13.7 6.03 12.98 6.03 12S5.43 10.3 4.5 10.3Z"/>
+      <g class="si_arm_stem si_arm_load">
+        <g class="si_arm_replay">
+          <path d="M5.98 9.65a.81.81 0 0 1 1.62 0v4.7a.81.81 0 0 1-1.62 0Z"/>
+          <path fill="#70c2ff" d="M6.02 9.4a.81.81 0 0 1 1.58.25v.63h-.57c-.63 0-.97-.29-1.01-.88Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_arm_r si_arm_load">
+    <g class="si_arm_replay">
+      <path d="M9.05 9.65a.81.81 0 0 1 1.62 0v4.7a.81.81 0 0 1-1.62 0Z"/>
+      <g class="si_arm_stem si_arm_load">
+        <g class="si_arm_replay">
+          <path d="M9.76 11.53C10.08 9.91 10.87 8.8 11.94 8.8a.81.81 0 0 1 0 1.62c-.86 0-1.27.72-1.27 1.94v.4h-.91Z"/>
+          <path fill="#70c2ff" d="M10.91 9.97c-.12-.74.37-1.17 1.03-1.17a.81.81 0 0 1 .74 1.14c-.55-.08-1.07-.07-1.77.03Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_arm_m si_arm_load">
+    <g class="si_arm_replay">
+      <path d="M14.2 9.65a.81.81 0 0 1 1.62 0v4.7a.81.81 0 0 1-1.62 0Z"/>
+      <g class="si_arm_stem si_arm_load">
+        <g class="si_arm_replay">
+          <path d="M15.01 11.56c0-1.43.9-2.76 2.09-2.76 1.39 0 2.11.95 2.11 2.59v2.96a.81.81 0 0 1-1.62 0v-2.89c0-.77-.25-1.13-.76-1.13-.64 0-1.01.57-1.01 1.46v.83h-.81Z"/>
+        </g>
+      </g>
+      <g class="si_arm_arch si_arm_load">
+        <g class="si_arm_replay">
+          <path d="M18.4 11.56c0-1.43.9-2.76 2.09-2.76 1.39 0 2.11.95 2.11 2.59v2.96a.81.81 0 0 1-1.62 0v-2.89c0-.77-.25-1.13-.76-1.13-.64 0-1.01.57-1.01 1.46v.83h-.81Z"/>
+          <path fill="#70c2ff" d="M20.49 8.8c1.12 0 1.8.61 2.03 1.72h-.57c-.95 0-1.46-.57-1.46-1.72Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
