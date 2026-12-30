@@ -718,5 +718,6 @@ const simpleIcons = {
 "si_consul":{"title":"Consul","slug":"consul","hex":"F24C53","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":1,"jelly":"Group"},
 "si_contabo":{"title":"Contabo","slug":"contabo","hex":"00AAEB","source":"https://contabo.com","group":5,"jelly":"Link"},
 "si_contactlesspayment":{"title":"Contactless Payment","slug":"contactlesspayment","hex":"000000","source":"https://en.wikipedia.org/wiki/Contactless_payment","group":8,"jelly":"Volume"},
-"si_containerd":{"title":"containerd","slug":"containerd","hex":"575757","source":"https://cncf-branding.netlify.app/projects/containerd/","group":8,"jelly":"Archive"}
+"si_containerd":{"title":"containerd","slug":"containerd","hex":"575757","source":"https://cncf-branding.netlify.app/projects/containerd/","group":8,"jelly":"Archive"},
+"si_contao":{"title":"Contao","slug":"contao","hex":"F47C00","source":"https://contao.org","guidelines":"https://contao.org/en/media","group":2,"jelly":"Flame"}
 }
