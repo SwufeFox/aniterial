@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_editorconfig">
+  <style>
+    @keyframes si_editorconfig_snap {
+      0%   { transform: rotate(-45deg) }
+      19%  { transform: scale(1.03,.94) rotate(-53deg) }
+      51%  { transform: scale(.97,1.04) rotate(6deg) }
+      73%  { transform: scale(1.01,.985) rotate(-2deg) }
+      100% { transform: rotate(0deg) }
+    }
+    @keyframes si_editorconfig_align {
+      0%   { transform: none }
+      27%  { transform: translate(-.62px,-1.07px) scale(.96,.84) }
+      54%  { transform: translate(.16px,.38px) scale(.94,1.08) }
+      73%  { transform: translate(-.12px,-.14px) scale(1.025,.965) }
+      88%  { transform: translate(0,.05px) scale(1,1.012) }
+      100% { transform: none }
+    }
+    .si_editorconfig_cog, .si_editorconfig_cog > g { transform-origin: 12px 12px }
+    .si_editorconfig_brace, .si_editorconfig_brace > g { transform-origin: 8.5px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_editorconfig_cog, svg.si_editorconfig:hover .si_editorconfig_cog > g {
+        animation: si_editorconfig_snap 740ms cubic-bezier(.38,0,.24,1)
+      }
+      .si_editorconfig_brace, svg.si_editorconfig:hover .si_editorconfig_brace > g {
+        animation: si_editorconfig_align 720ms cubic-bezier(.36,0,.22,1)
+      }
+      .si_editorconfig_close, svg.si_editorconfig:hover .si_editorconfig_close > g {
+        animation-delay: 80ms
+      }
+      svg.si_editorconfig:hover .si_editorconfig_cog,
+      svg.si_editorconfig:hover .si_editorconfig_brace { transform: none !important }
+    }
+  </style>
+  <g class="si_editorconfig_cog" fill="#00a77d">
+    <g>
+      <circle cx="12" cy="12" r="8.15"/>
+      <rect x="9.7" y="1.5" width="4.6" height="21" rx="2"/>
+      <rect x="1.5" y="9.7" width="21" height="4.6" rx="2"/>
+      <rect x="9.7" y="1.5" width="4.6" height="21" rx="2" transform="rotate(45 12 12)"/>
+      <rect x="9.7" y="1.5" width="4.6" height="21" rx="2" transform="rotate(-45 12 12)"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_editorconfig_brace">
+      <g>
+        <path d="M10 8.1C8.92 8.1 8.43 8.66 8.43 9.7V10.28Q8.43 11.69 7 12Q8.43 12.31 8.43 13.72V14.3C8.43 15.34 8.92 15.9 10 15.9"/>
+      </g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_editorconfig_brace si_editorconfig_close">
+        <g>
+          <path d="M10 8.1C8.92 8.1 8.43 8.66 8.43 9.7V10.28Q8.43 11.69 7 12Q8.43 12.31 8.43 13.72V14.3C8.43 15.34 8.92 15.9 10 15.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -940,5 +940,6 @@ const simpleIcons = {
 "si_ecosia":{"title":"Ecosia","slug":"ecosia","hex":"008009","source":"https://www.ecosia.org/imprint","guidelines":"https://www.ecosia.org/imprint","group":4,"jelly":"Sprout"},
 "si_ecovacs":{"title":"Ecovacs","slug":"ecovacs","hex":"1E384B","source":"https://www.ecovacs.com","group":5,"jelly":"Retry"},
 "si_edeka":{"title":"EDEKA","slug":"edeka","hex":"1B66B3","source":"https://www.edeka.de","group":5,"jelly":"File"},
-"si_edgeimpulse":{"title":"Edge Impulse","slug":"edgeimpulse","hex":"3B47C2","source":"https://edgeimpulse.com/branding","guidelines":"https://edgeimpulse.com/branding","group":5,"jelly":"RunLog"}
+"si_edgeimpulse":{"title":"Edge Impulse","slug":"edgeimpulse","hex":"3B47C2","source":"https://edgeimpulse.com/branding","guidelines":"https://edgeimpulse.com/branding","group":5,"jelly":"RunLog"},
+"si_editorconfig":{"title":"EditorConfig","slug":"editorconfig","hex":"FEFEFE","source":"https://editorconfig.org","group":8,"jelly":"Settings"}
 }
