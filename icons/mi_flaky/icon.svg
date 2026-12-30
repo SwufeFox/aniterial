@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_flaky">
+  <style>
+    .mi_flaky_disk, .mi_flaky_disk > g { transform-origin: 12px 12px }
+    .mi_flaky_fail, .mi_flaky_fail > g { transform-origin: 8.7px 8.7px }
+    .mi_flaky_pass, .mi_flaky_pass > g { transform-origin: 15px 15px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_flaky_disk, svg.mi_flaky:hover .mi_flaky_disk > g { animation: mi_flaky_press .8s ease-in-out }
+      .mi_flaky_fail, svg.mi_flaky:hover .mi_flaky_fail > g { animation: mi_flaky_shake .8s ease-in-out }
+      .mi_flaky_pass, svg.mi_flaky:hover .mi_flaky_pass > g { animation: mi_flaky_nod .8s ease-in-out }
+    }
+    @keyframes mi_flaky_press {
+      0%, 31%, 91%, 100% { transform: none }
+      46% { transform: scale(1.045,.92) }
+      61% { transform: scale(.974,1.042) }
+      75% { transform: scale(1.01,.986) }
+    }
+    @keyframes mi_flaky_shake {
+      0%, 54%, 100% { transform: none }
+      10% { transform: translateX(-.58px) rotate(-12deg) scale(1.09) }
+      21% { transform: translateX(.48px) rotate(11deg) scale(1.04) }
+      31% { transform: translateX(-.32px) rotate(-7deg) }
+      42% { transform: translateX(.13px) rotate(3deg) scale(.92) }
+    }
+    @keyframes mi_flaky_nod {
+      0%, 24%, 95%, 100% { transform: none }
+      45% { transform: translateY(.52px) rotate(9deg) scale(.78) }
+      63% { transform: translateY(-.24px) rotate(-6deg) scale(1.105) }
+      77% { transform: translateY(.14px) rotate(3deg) scale(.965) }
+      87% { transform: rotate(-1deg) scale(1.017) }
+    }
+  </style>
+  <g class="mi_flaky_disk">
+    <g>
+      <circle cx="12" cy="12" r="10.35" fill="#22CA91"/>
+      <path fill="#D9FFF3" d="M18.15 5.85A8.69 8.69 0 0 1 5.85 18.15Z"/>
+      <g class="mi_flaky_fail">
+        <g>
+          <path d="M7 7l3.4 3.4M10.4 7 7 10.4" fill="none" stroke="#FFF" stroke-width="1.95" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="mi_flaky_pass">
+        <g>
+          <path d="M12.25 15.1 14.16 17.05 17.95 13" fill="none" stroke="#008B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

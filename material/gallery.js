@@ -2097,5 +2097,6 @@ const gallery = {
   "mi_check": [1, "check"],
   "mi_beenhere": [1, "beenhere"],
   "mi_done_all": [1, "done_all"],
-  "mi_done_outline": [1, "done_outline"]
+  "mi_done_outline": [1, "done_outline"],
+  "mi_flaky": [1, "flaky"]
 }
