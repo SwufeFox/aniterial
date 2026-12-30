@@ -238,5 +238,6 @@ const simpleIcons = {
 "si_ankermake":{"title":"AnkerMake","slug":"ankermake","hex":"88F387","source":"https://www.ankermake.com","group":4,"jelly":"Sprout"},
 "si_anki":{"title":"Anki","slug":"anki","hex":"80C2EE","source":"https://commons.wikimedia.org/wiki/File:Anki-icon.svg","guidelines":"https://github.com/ankitects/anki/blob/4ab0db3127af8508317f84174aff9d20faedc41a/LICENSE","license":{"type":"AGPL-3.0-only"},"group":5,"jelly":"Star"},
 "si_ansible":{"title":"Ansible","slug":"ansible","hex":"EE0000","source":"https://www.ansible.com/logos","group":1,"jelly":"Stop"},
-"si_answer":{"title":"Answer","slug":"answer","hex":"0033FF","source":"https://answer.dev","group":5,"jelly":"Reply"}
+"si_answer":{"title":"Answer","slug":"answer","hex":"0033FF","source":"https://answer.dev","group":5,"jelly":"Reply"},
+"si_ansys":{"title":"Ansys","slug":"ansys","hex":"FFB71B","source":"https://www.ansys.com/about-ansys/brand","group":2,"jelly":"Board"}
 }
