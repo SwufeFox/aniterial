@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_change_circle" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_change_circle g { transform-origin: 12px 12px }
+    @keyframes mi_change_circle_exchange {
+      0%       { transform: rotate(0deg) scale(1) }
+      14%      { transform: rotate(13deg) scale(.96,.89) }
+      58%      { transform: rotate(-196deg) scale(1.04,1.01) }
+      74%      { transform: rotate(-174deg) scale(.98,1.02) }
+      87%      { transform: rotate(-182deg) scale(1.01,.99) }
+      97%,100% { transform: rotate(-180deg) scale(1) }
+    }
+    @keyframes mi_change_circle_bounce {
+      0%,8%    { transform: scale(1) }
+      21%      { transform: scale(1.04,.95) }
+      43%      { transform: scale(.97,1.04) }
+      65%      { transform: scale(1.04,.965) }
+      82%      { transform: scale(.987,1.016) }
+      98%,100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_change_circle_pair, svg.mi_change_circle:hover .mi_change_circle_pair_replay {
+        animation: mi_change_circle_exchange .8s cubic-bezier(.42,0,.26,1)
+      }
+      .mi_change_circle_disk, svg.mi_change_circle:hover .mi_change_circle_disk_replay {
+        animation: mi_change_circle_bounce .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_change_circle_disk">
+    <g class="mi_change_circle_disk_replay">
+      <circle fill="#22CA91" cx="12" cy="12" r="10.35"/>
+      <path fill="#08AC79" d="M1.65 12A10.35 10.35 0 0 0 22.35 12A10.35 9.61 0 0 1 1.65 12Z"/>
+    </g>
+  </g>
+  <g class="mi_change_circle_pair" fill="#FFF">
+    <g class="mi_change_circle_pair_replay">
+      <path id="mi_change_circle_arrow" d="M12.15 5.31C15.79 5.39 18.69 8.34 18.69 12Q18.69 12.95 18.44 13.83A1.14 1.14 0 0 1 16.24 13.21Q16.41 12.62 16.41 12C16.41 9.61 14.52 7.67 12.15 7.59V8.34C12.15 9 11.4 9.36 10.88 8.96L8.41 7.08C7.99 6.76 7.99 6.14 8.41 5.82L10.88 3.94C11.4 3.54 12.15 3.9 12.15 4.56Z"/>
+      <use href="#mi_change_circle_arrow" transform="rotate(180 12 12)"/>
+    </g>
+  </g>
+</svg>
