@@ -818,5 +818,6 @@ const simpleIcons = {
 "si_dblp":{"title":"dblp","slug":"dblp","hex":"004F9F","source":"https://dblp.org","group":5,"jelly":"Knowledge"},
 "si_dcentertainment":{"title":"DC Entertainment","slug":"dcentertainment","hex":"0078F0","source":"https://www.readdc.com","group":5,"jelly":"Table"},
 "si_delonghi":{"title":"De'Longhi","slug":"delonghi","hex":"072240","source":"https://www.delonghi.com","group":5,"jelly":"Table"},
-"si_debian":{"title":"Debian","slug":"debian","hex":"A81D33","source":"https://www.debian.org/logos","guidelines":"https://www.debian.org/logos/","license":{"type":"CC-BY-SA-3.0"},"group":1,"jelly":"Like"}
+"si_debian":{"title":"Debian","slug":"debian","hex":"A81D33","source":"https://www.debian.org/logos","guidelines":"https://www.debian.org/logos/","license":{"type":"CC-BY-SA-3.0"},"group":1,"jelly":"Like"},
+"si_debridlink":{"title":"Debrid-Link","slug":"debridlink","hex":"264E70","source":"https://debrid-link.com/brand","guidelines":"https://debrid-link.com/brand","group":5,"jelly":"Link"}
 }

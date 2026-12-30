@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_debridlink" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_debridlink_d { transform-origin: 11.1px 17.55px; --si_debridlink_move: si_debridlink_drop }
+    .si_debridlink_l { transform-origin: 12.8px 17.55px; --si_debridlink_move: si_debridlink_lift }
+    .si_debridlink_roof { --si_debridlink_move: si_debridlink_slide }
+    .si_debridlink_stem { --si_debridlink_move: si_debridlink_catch }
+    .si_debridlink_foot { --si_debridlink_move: si_debridlink_extend }
+    .si_debridlink_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_debridlink_auto, svg.si_debridlink:hover .si_debridlink_replay {
+        animation: var(--si_debridlink_move) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.si_debridlink:hover .si_debridlink_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+    @keyframes si_debridlink_drop {
+      0%, 92%, 100% { transform: none }
+      13% { transform: scale(1.052,.86) }
+      29% { transform: translateY(-2.15px) scale(.88,1.11) }
+      43% { transform: translateY(.58px) scale(1.076,.79) }
+      57% { transform: translateY(-.38px) scale(.964,1.06) }
+      72% { transform: scale(1.018,.97) }
+    }
+    @keyframes si_debridlink_slide {
+      0%, 87%, 100% { transform: none }
+      23% { transform: translateX(-1.64px) }
+      42% { transform: translateX(.18px) }
+      58% { transform: translateX(-.56px) }
+    }
+    @keyframes si_debridlink_catch {
+      0%, 53%, 83%, 100% { stroke-dashoffset: 0 }
+      30% { stroke-dashoffset: 1.68 }
+      65% { stroke-dashoffset: .54 }
+    }
+    @keyframes si_debridlink_lift {
+      0%, 17%, 100% { transform: none }
+      32% { transform: scale(1.04,.8) }
+      48% { transform: translateY(-1.9px) scale(.86,1.18) }
+      62% { transform: translateY(.62px) scale(1.074,.76) }
+      76% { transform: translateY(-.36px) scale(.957,1.07) }
+      88% { transform: scale(1.014,.975) }
+    }
+    @keyframes si_debridlink_extend {
+      0%, 18%, 64%, 100% { stroke-dashoffset: 0 }
+      45% { stroke-dashoffset: 3.46 }
+      78% { stroke-dashoffset: .8 }
+    }
+  </style>
+  <g fill="#1175dc" stroke-width="2.5" stroke-linecap="round">
+    <g class="si_debridlink_auto si_debridlink_d">
+      <g class="si_debridlink_replay">
+        <path d="M1.55 14.02H4.05V14.68Q4.05 15.05 4.42 15.05H5.32V17.55H3.82C2.35 17.55 1.55 16.75 1.55 15.28Z"/>
+        <path fill="none" stroke="#32aafa" d="M2.8 7.7H6.05C8.56 7.7 9.85 9.32 9.85 12S8.56 16.3 6.05 16.3H5.25"/>
+        <g class="si_debridlink_auto si_debridlink_roof">
+          <g class="si_debridlink_replay">
+            <path d="M4.78 6.45H6.05A1.25 1.25 0 0 1 6.05 8.95H4.78A1.25 1.25 0 0 0 4.78 6.45Z"/>
+          </g>
+        </g>
+        <g class="si_debridlink_auto si_debridlink_stem">
+          <g class="si_debridlink_replay">
+            <path stroke="#32aafa" stroke-dasharray="1.85 8" d="M2.8 14.1V12.25"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_debridlink_auto si_debridlink_l">
+      <g class="si_debridlink_replay">
+        <path d="M12.8 12.8H15.3V14Q15.3 15.05 16.4 15.05H16.96V17.55H16.1C13.91 17.55 12.8 16.44 12.8 14.25Z"/>
+        <path fill="#32aafa" d="M12.8 13V7.7A1.25 1.25 0 0 1 15.3 7.7V14Q15.3 15.05 16.4 15.05Q15.96 15.47 15.24 15.47C13.89 15.47 12.8 14.37 12.8 13Z"/>
+        <g class="si_debridlink_auto si_debridlink_foot">
+          <g class="si_debridlink_replay">
+            <path stroke="#32aafa" stroke-dasharray="4.35 10" d="M16.85 16.3H21.2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
