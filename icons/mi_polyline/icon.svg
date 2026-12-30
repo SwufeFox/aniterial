@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_polyline" width="128" height="128" viewBox="0 0 24 24" fill="#7959F4">
+  <style>
+    @keyframes mi_polyline_first {
+      0% { transform: rotate(-7deg) scale(.72) }
+      5% { transform: scale(1.13,.76) }
+      13% { transform: scale(.95,1.11) }
+      21% { transform: scale(1.04,.96) }
+      28%,49%,100% { transform: none }
+      37% { transform: translate(-.24px,.23px) rotate(-3deg) }
+    }
+    @keyframes mi_polyline_down {
+      0%,10% { stroke-dashoffset: 13 }
+      34%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_polyline_corner {
+      0%,30% { transform: scale(0) }
+      38% { transform: translate(-.4px,.22px) rotate(-6deg) scale(1.15,.94) }
+      45% { transform: translate(.14px,-.08px) rotate(3deg) scale(.92,1.08) }
+      54%,63%,82%,100% { transform: none }
+      71% { transform: translate(.34px,.17px) rotate(3deg) scale(1.06,.96) }
+    }
+    @keyframes mi_polyline_across {
+      0%,38% { stroke-dashoffset: 17 }
+      66%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_polyline_last {
+      0%,62% { transform: scale(0) }
+      71% { transform: translate(.38px,.2px) rotate(5deg) scale(1.13,.94) }
+      78% { transform: translate(-.13px,-.1px) rotate(-3deg) scale(.92,1.09) }
+      86% { transform: scale(1.04,.96) }
+      96%,100% { transform: none }
+    }
+    @keyframes mi_polyline_press {
+      0% { transform: scale(.59) }
+      48% { transform: scale(1.07) }
+      74% { transform: scale(.965) }
+      100% { transform: none }
+    }
+    .mi_polyline_a { --mi_polyline_origin: 13.15px 5px; --mi_polyline_lag: 0ms }
+    .mi_polyline_b { --mi_polyline_origin: 5.9px 12.6px; --mi_polyline_lag: 250ms }
+    .mi_polyline_c { --mi_polyline_origin: 18.1px 19px; --mi_polyline_lag: 520ms }
+    .mi_polyline g, .mi_polyline rect { transform-origin: var(--mi_polyline_origin, 0 0) }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_polyline_a, svg.mi_polyline:hover .mi_polyline_a > g { animation: mi_polyline_first 800ms ease-in-out }
+      .mi_polyline_b, svg.mi_polyline:hover .mi_polyline_b > g { animation: mi_polyline_corner 800ms ease-in-out }
+      .mi_polyline_c, svg.mi_polyline:hover .mi_polyline_c > g { animation: mi_polyline_last 800ms ease-in-out }
+      .mi_polyline_ab, svg.mi_polyline:hover .mi_polyline_ab > g { animation: mi_polyline_down 800ms cubic-bezier(.42,0,.65,1) }
+      .mi_polyline_bc, svg.mi_polyline:hover .mi_polyline_bc > g { animation: mi_polyline_across 800ms cubic-bezier(.42,0,.65,1) }
+      .mi_polyline_face, svg.mi_polyline:hover .mi_polyline_face > rect {
+        animation: mi_polyline_press 235ms ease-in-out var(--mi_polyline_lag) backwards;
+      }
+    }
+  </style>
+  <g fill="none" stroke="#7959F4" stroke-width="2.2" stroke-linecap="round">
+    <g class="mi_polyline_ab" stroke-dasharray="11 24">
+      <g><path d="M13.15 5 5.9 12.6"/></g>
+    </g>
+    <g class="mi_polyline_bc" stroke-dasharray="15 30">
+      <g><path d="M5.9 12.6 18.1 19"/></g>
+    </g>
+  </g>
+  <g class="mi_polyline_a">
+    <g>
+      <rect x="9.95" y="1.8" width="6.4" height="6.4" rx="1.7"/>
+      <g class="mi_polyline_face" fill="#977AFF"><rect x="10.55" y="2.4" width="5.2" height="5.2" rx="1.15"/></g>
+    </g>
+  </g>
+  <g class="mi_polyline_b">
+    <g>
+      <rect x="2.7" y="9.4" width="6.4" height="6.4" rx="1.7"/>
+      <g class="mi_polyline_face" fill="#977AFF"><rect x="3.3" y="10" width="5.2" height="5.2" rx="1.15"/></g>
+    </g>
+  </g>
+  <g class="mi_polyline_c">
+    <g>
+      <rect x="14.9" y="15.8" width="6.4" height="6.4" rx="1.7"/>
+      <g class="mi_polyline_face" fill="#977AFF"><rect x="15.5" y="16.4" width="5.2" height="5.2" rx="1.15"/></g>
+    </g>
+  </g>
+</svg>

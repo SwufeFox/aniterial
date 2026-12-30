@@ -2124,5 +2124,6 @@ const gallery = {
   "mi_rectangle": [1, "rectangle"],
   "mi_square": [1, "square"],
   "mi_all_inclusive": [1, "all_inclusive"],
-  "mi_emoji_symbols": [1, "emoji_symbols"]
+  "mi_emoji_symbols": [1, "emoji_symbols"],
+  "mi_polyline": [1, "polyline"]
 }
