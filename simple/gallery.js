@@ -416,5 +416,6 @@ const simpleIcons = {
 "si_beatport":{"title":"Beatport","slug":"beatport","hex":"01FF95","source":"https://www.beatport.com","guidelines":"https://support.beatport.com/hc/en-us/articles/4412316336404-Beatport-Logos-and-Images","group":4,"jelly":"Activity"},
 "si_beats":{"title":"Beats","slug":"beats","hex":"005571","source":"https://www.elastic.co/beats","guidelines":"https://www.elastic.co/legal/trademarks","group":5,"jelly":"Mic"},
 "si_beatsbydre":{"title":"Beats by Dre","slug":"beatsbydre","hex":"E01F3D","source":"https://www.beatsbydre.com","group":1,"jelly":"Stop"},
-"si_beatstars":{"title":"BeatStars","slug":"beatstars","hex":"EB0000","source":"https://beatstars.world/brand-guidelines","guidelines":"https://beatstars.world/brand-guidelines","group":1,"jelly":"Music"}
+"si_beatstars":{"title":"BeatStars","slug":"beatstars","hex":"EB0000","source":"https://beatstars.world/brand-guidelines","guidelines":"https://beatstars.world/brand-guidelines","group":1,"jelly":"Music"},
+"si_beekeeperstudio":{"title":"Beekeeper Studio","slug":"beekeeperstudio","hex":"FAD83B","source":"https://www.beekeeperstudio.io/press","guidelines":"https://www.beekeeperstudio.io/legal/trademark","group":3,"jelly":"Star"}
 }
