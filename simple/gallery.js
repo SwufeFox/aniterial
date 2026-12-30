@@ -520,5 +520,6 @@ const simpleIcons = {
 "si_buffer":{"title":"Buffer","slug":"buffer","hex":"231F20","source":"https://buffer.com","group":8,"jelly":"Model"},
 "si_bugatti":{"title":"Bugatti","slug":"bugatti","hex":"000000","source":"https://newsroom.bugatti.com","group":8,"jelly":"Memory"},
 "si_bugcrowd":{"title":"Bugcrowd","slug":"bugcrowd","hex":"F26822","source":"https://www.bugcrowd.com/about/press-kit","guidelines":"https://www.bugcrowd.com/about/press-kit","group":2,"jelly":"Tag"},
-"si_buhl":{"title":"Buhl","slug":"buhl","hex":"023E84","source":"https://buhl.de","group":5,"jelly":"Monitor"}
+"si_buhl":{"title":"Buhl","slug":"buhl","hex":"023E84","source":"https://buhl.de","group":5,"jelly":"Monitor"},
+"si_buildkite":{"title":"Buildkite","slug":"buildkite","hex":"14CC80","source":"https://buildkite.com/brand-assets","guidelines":"https://buildkite.com/brand-assets","group":4,"jelly":"Repost"}
 }
