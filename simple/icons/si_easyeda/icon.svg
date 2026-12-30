@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_easyeda" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_easyeda_bounce {
+      0%,100% {transform:none}
+      14% {transform:scale(1.055,.84)}
+      32% {transform:scale(.958,1.105)}
+      49% {transform:scale(1.025,.955)}
+      70% {transform:scale(.99,1.025)}
+    }
+    @keyframes si_easyeda_current {
+      0% {stroke-dashoffset:9}
+      46%,100% {stroke-dashoffset:-43}
+    }
+    @keyframes si_easyeda_connect {
+      0%,35%,100% {transform:none}
+      47% {transform:scale(1.16)}
+      62% {transform:scale(.97,.93)}
+      79% {transform:scale(1.035)}
+    }
+    @keyframes si_easyeda_extend {
+      0%,100% {transform:none}
+      20%,42% {transform:scale(.08,1.08)}
+      63% {transform:scale(1.07,.91)}
+      79% {transform:scale(.96,1.055)}
+      90% {transform:scale(1.015,.985)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_easyeda_run,.si_easyeda_run > g {
+        transform-origin:var(--si_easyeda_origin,0 0);
+        animation-duration:800ms;
+        animation-timing-function:ease-in-out;
+      }
+      .si_easyeda_cloud,.si_easyeda_cloud > g {animation-duration:740ms}
+      .si_easyeda_wire,.si_easyeda_wire > g {animation-timing-function:linear}
+      .si_easyeda_run,svg.si_easyeda:hover .si_easyeda_run > g {
+        animation-name:var(--si_easyeda_motion)
+      }
+      svg.si_easyeda:hover .si_easyeda_run {transform:none!important;stroke-dashoffset:9!important}
+    }
+  </style>
+  <g class="si_easyeda_run si_easyeda_cloud" style="--si_easyeda_motion:si_easyeda_bounce;--si_easyeda_origin:12px 16.35px">
+    <g>
+      <g fill="none" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke="#309BFA">
+          <path id="si_easyeda_contour" pathLength="40" d="M16.8 16.55H17.7C19.77 16.55 21.44 14.88 21.44 12.81S19.77 9.07 17.7 9.07C17.17 6.8 15.19 5.15 12.8 5.15C10.82 5.15 9.07 6.32 8.24 8.05C7.81 7.91 7.36 7.83 6.88 7.83C4.49 7.83 2.56 9.76 2.56 12.15C2.56 14.02 3.76 15.63 5.43 16.2"/>
+        </g>
+        <g class="si_easyeda_run si_easyeda_wire" stroke="#2167FA" stroke-dasharray="6 66" stroke-dashoffset="9" style="--si_easyeda_motion:si_easyeda_current">
+          <g><use href="#si_easyeda_contour"/></g>
+        </g>
+      </g>
+      <g fill="#2167FA">
+        <g transform="translate(8.3 16.35) rotate(-26.565)">
+          <g class="si_easyeda_run" style="--si_easyeda_motion:si_easyeda_extend;--si_easyeda_origin:1.86px 0px">
+            <g><rect x="1.86" y="-1.06" width="7.66" height="2.12" rx="1.06"/></g>
+          </g>
+        </g>
+        <g class="si_easyeda_run" style="--si_easyeda_motion:si_easyeda_connect;--si_easyeda_origin:8.3px 16.35px">
+          <g><circle cx="8.3" cy="16.35" r="2.38" stroke="#2167FA" stroke-width="1.84" fill="none"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
