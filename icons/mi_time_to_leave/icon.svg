@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_time_to_leave" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_time_to_leave_axle { --mi_time_to_leave_motion: mi_time_to_leave_roll; transform-origin: 12px 17px }
+    .mi_time_to_leave_body { --mi_time_to_leave_motion: mi_time_to_leave_start; transform-origin: 12px 15px }
+    .mi_time_to_leave_left { --mi_time_to_leave_motion: mi_time_to_leave_flash; transform-origin: 5.85px 14.35px }
+    .mi_time_to_leave_right { --mi_time_to_leave_motion: mi_time_to_leave_flash; transform-origin: 18.15px 14.35px }
+    .mi_time_to_leave_move > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_time_to_leave .mi_time_to_leave_move,
+      svg.mi_time_to_leave:hover .mi_time_to_leave_move > g {
+        animation: var(--mi_time_to_leave_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_time_to_leave_start {
+      0%, 97%, 100% { transform: none }
+      9%  { transform: translateY(.38px) rotate(-1.8deg) scale(1.018,.954) }
+      19% { transform: translateY(-.35px) rotate(1.4deg) scale(.985,1.025) }
+      27% { transform: rotate(-.6deg) scale(.976,.988) }
+      40% { transform: translateY(-.28px) scale(.886,.84) }
+      59% { transform: translateY(-.45px) scale(1.052,1.05) }
+      72% { transform: translateY(.62px) scale(1.022,.947) }
+      85% { transform: translateY(-.18px) scale(.995,1.016) }
+    }
+    @keyframes mi_time_to_leave_roll {
+      0%, 12%, 98%, 100% { transform: none }
+      23% { transform: scale(.99,1.035) }
+      43% { transform: translateY(-.82px) scale(.888,.81) }
+      63% { transform: translateY(.54px) scale(1.048,1.085) }
+      76% { transform: translateY(.34px) scale(1.01,.91) }
+      88% { transform: translateY(-.08px) scale(.997,1.024) }
+    }
+    @keyframes mi_time_to_leave_flash {
+      0%, 51%, 100% { transform: none; opacity: 1 }
+      11% { transform: scale(.68); opacity: .48 }
+      24% { transform: scale(1.42); opacity: 1 }
+      35% { transform: scale(.92) }
+      43% { transform: scale(1.08) }
+    }
+  </style>
+  <g class="mi_time_to_leave_move mi_time_to_leave_axle" fill="#007D68">
+    <g>
+      <rect x="2.55" y="15.4" width="3.5" height="5.8" rx="1.75"/>
+      <rect x="17.95" y="15.4" width="3.5" height="5.8" rx="1.75"/>
+    </g>
+  </g>
+  <g class="mi_time_to_leave_move mi_time_to_leave_body" fill="#fff">
+    <g>
+      <path fill="#22CA91" d="M6.55 3h10.9c1.24 0 2.2.69 2.6 1.87l1.9 5.54c.17.5.25.99.25 1.54v3.95a2.85 2.85 0 0 1-2.85 2.85H4.65A2.85 2.85 0 0 1 1.8 15.9v-3.95c0-.55.08-1.04.25-1.54l1.9-5.54C4.35 3.69 5.31 3 6.55 3Z"/>
+      <path d="M7.08 4.8h9.84c.69 0 1.19.36 1.42 1.02l1.19 3.49c.16.48-.12.84-.62.84H5.09c-.5 0-.78-.36-.62-.84l1.19-3.49c.23-.66.73-1.02 1.42-1.02Z"/>
+      <g class="mi_time_to_leave_move mi_time_to_leave_left">
+        <g><circle cx="5.85" cy="14.35" r="1.575"/></g>
+      </g>
+      <g class="mi_time_to_leave_move mi_time_to_leave_right">
+        <g><circle cx="18.15" cy="14.35" r="1.575"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
