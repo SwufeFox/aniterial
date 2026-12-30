@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_astro" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_astro_lift { transform-origin:12px 14px }
+    .si_astro_flare { transform-origin:12px 16px }
+    @keyframes si_astro_launch {
+      0%,100% { transform:none }
+      17% { transform:translateY(.38px) scale(1.08,.87) }
+      36% { transform:translateY(-.55px) scale(.945,1.035) }
+      47% { transform:translateY(-1.02px) scale(.98,1) }
+      68% { transform:translateY(.22px) scale(1.035,.965) }
+      84% { transform:translateY(-.13px) scale(.99,1.012) }
+    }
+    @keyframes si_astro_flick {
+      0%,7%,100% { transform:none }
+      18% { transform:translateY(.5px) skewX(8deg) scale(1.04,.63) }
+      31% { transform:translateY(.09px) skewX(-16deg) scale(.93,1.13) }
+      43% { transform:translateY(-.39px) skewX(6deg) scale(.86,1.18) }
+      55% { transform:translateY(-.54px) skewX(-12deg) scale(.95,.86) }
+      70% { transform:translateY(.3px) skewX(4deg) scale(1.05,1.04) }
+      82% { transform:translateY(.05px) skewX(-5deg) scale(.98,.94) }
+      92% { transform:skewX(2deg) scale(1,1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_astro_auto.si_astro_lift, svg.si_astro:hover .si_astro_replay.si_astro_lift {
+        animation:si_astro_launch .8s cubic-bezier(.35,0,.32,1)
+      }
+      .si_astro_auto.si_astro_flare, svg.si_astro:hover .si_astro_replay.si_astro_flare {
+        animation:si_astro_flick .8s ease-in-out
+      }
+      svg.si_astro:hover .si_astro_auto { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_astro_auto si_astro_lift">
+    <g class="si_astro_replay si_astro_lift">
+      <path fill="#9744eb" d="M10.09 1.8h3.82c.92 0 1.56.42 1.92 1.29l4.91 11.15c.22.53-.23.99-.76.77a14.05 14.05 0 0 0-4.79-1.04c-.37-.02-.57-.17-.69-.52l-1.93-6.14c-.18-.6-.96-.6-1.14 0L9.5 13.45c-.12.35-.32.5-.69.52a14.05 14.05 0 0 0-4.79 1.04c-.53.22-.98-.24-.76-.77L8.17 3.09c.36-.87 1-1.29 1.92-1.29Z"/>
+      <path fill="#bf80fa" d="M10.09 1.8h2.17c-.05 3.48-2.93 6.42-7.27 8.51l3.18-7.22c.36-.87 1-1.29 1.92-1.29Z"/>
+    </g>
+  </g>
+  <g class="si_astro_auto si_astro_flare">
+    <g class="si_astro_replay si_astro_flare">
+      <path fill="#ff911c" d="M8.23 16.03c.05-.36.32-.49.63-.28 1.47 1.04 4.73 1.31 6.3.23.31-.21.58-.08.65.28.43 2.26-.93 3.17-1.96 3.87-.76.52-.99 1.02-.86 1.78.07.39-.16.55-.48.36-1.2-.68-1.31-1.79-1.41-2.72-.12-1.02-1.34-1.09-1.65-.12-.09.28-.3.33-.49.09-.69-.84-.94-2.17-.73-3.49Z"/>
+    </g>
+  </g>
+</svg>

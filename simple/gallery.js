@@ -339,5 +339,6 @@ const simpleIcons = {
 "si_asterisk":{"title":"Asterisk","slug":"asterisk","hex":"F68F1E","source":"https://commons.wikimedia.org/wiki/File:Asterisk_logo.svg","group":2,"jelly":"Flame"},
 "si_astonmartin":{"title":"Aston Martin","slug":"astonmartin","hex":"00665E","source":"https://www.astonmartin.com","group":5,"jelly":"Approval"},
 "si_astra":{"title":"Astra","slug":"astra","hex":"5C2EDE","source":"https://wpastra.com/brand-assets","group":6,"jelly":"Search"},
-"si_astral":{"title":"Astral","slug":"astral","hex":"261230","source":"https://brandpad.io/astral","guidelines":"https://brandpad.io/astral","group":6,"jelly":"Model"}
+"si_astral":{"title":"Astral","slug":"astral","hex":"261230","source":"https://brandpad.io/astral","guidelines":"https://brandpad.io/astral","group":6,"jelly":"Model"},
+"si_astro":{"title":"Astro","slug":"astro","hex":"BC52EE","source":"https://astro.build/press","group":6,"jelly":"Rocket"}
 }
