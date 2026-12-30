@@ -904,5 +904,6 @@ const simpleIcons = {
 "si_draugiemdotlv":{"title":"Draugiem.lv","slug":"draugiemdotlv","hex":"FF6600","source":"https://www.frype.com/applications/dev/docs/logos/","group":2,"jelly":"Priority"},
 "si_dreamstime":{"title":"Dreamstime","slug":"dreamstime","hex":"50A901","source":"https://www.dreamstime.com","group":4,"jelly":"Retry"},
 "si_drizzle":{"title":"Drizzle","slug":"drizzle","hex":"C5F74F","source":"https://orm.drizzle.team","group":4,"jelly":"Sprout"},
-"si_drone":{"title":"Drone","slug":"drone","hex":"212121","source":"https://github.com/drone/brand/tree/f3ba7a1ad3c35abfe9571ea9c3ea93dff9912955","group":8,"jelly":"Context"}
+"si_drone":{"title":"Drone","slug":"drone","hex":"212121","source":"https://github.com/drone/brand/tree/f3ba7a1ad3c35abfe9571ea9c3ea93dff9912955","group":8,"jelly":"Context"},
+"si_drooble":{"title":"Drooble","slug":"drooble","hex":"19C4BE","source":"https://blog.drooble.com/press/","group":5,"jelly":"Mic"}
 }
