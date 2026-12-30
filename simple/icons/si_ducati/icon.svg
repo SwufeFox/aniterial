@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ducati" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Ducati">
+  <style>
+    @keyframes si_ducati_bank {
+      0%,100% { transform:none }
+      18% { transform:skewX(6deg) scale(1.04,.9) }
+      47% { transform:skewX(-5.5deg) scale(1.01,1.035) }
+      68% { transform:skewX(2deg) scale(1.018,.98) }
+      85% { transform:skewX(-.7deg) scale(.995,1.01) }
+    }
+    @keyframes si_ducati_accelerate {
+      0% { transform:translateX(-26px) }
+      16% { transform:translateX(-21px) }
+      36% { transform:translateX(-12px) }
+      100% { transform:none }
+    }
+    @keyframes si_ducati_bend {
+      0% { transform:translateY(.8px) scaleY(.67) }
+      36% { transform:translateY(.17px) scaleY(1.16) }
+      58% { transform:scaleY(.89) }
+      79% { transform:scaleY(1.045) }
+      100% { transform:none }
+    }
+    @keyframes si_ducati_rim {
+      0%,100% { transform:none }
+      27% { transform:scaleY(.91) }
+      50% { transform:scaleY(1.061) }
+      71% { transform:scaleY(.965) }
+      88% { transform:scaleY(1.014) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_ducati_shell { --si_ducati_pivot:12px 6.25px; --si_ducati_play:si_ducati_bank 740ms ease-in-out }
+      .si_ducati_edge { --si_ducati_pivot:12px 10px; --si_ducati_play:si_ducati_rim 800ms ease-in-out }
+      .si_ducati_stripe { --si_ducati_pivot:20px 9.5px; --si_ducati_play:si_ducati_bend 760ms ease-in-out }
+      .si_ducati_dash { --si_ducati_pivot:3px 13px; --si_ducati_play:si_ducati_accelerate 420ms linear }
+      svg.si_ducati .si_ducati_once, svg.si_ducati:hover .si_ducati_once > g {
+        transform-origin:var(--si_ducati_pivot);
+        animation:var(--si_ducati_play)
+      }
+      svg.si_ducati:hover .si_ducati_once { transform:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_ducati_shield">
+      <path d="M12 1.45C15.15 1.45 18.95 2.26 20.79 3.37C21.94 4.06 22.35 5 22.35 6.35C22.35 12.39 17.84 19.27 13.17 22.2Q12 22.93 10.83 22.2C6.16 19.27 1.65 12.39 1.65 6.35C1.65 5 2.06 4.06 3.21 3.37C5.05 2.26 8.85 1.45 12 1.45Z"/>
+    </clipPath>
+    <clipPath id="si_ducati_corner">
+      <path d="M.1 13.8C2.82 9.76 11.38 9.16 24 9.49V10.78C10.06 11.04 4.78 13.4 5.3 17.9H.1Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_ducati_once si_ducati_shell">
+    <g>
+      <g clip-path="url(#si_ducati_shield)">
+        <path fill="#FA183C" d="M0 0H24V24H0Z"/>
+        <g class="si_ducati_once si_ducati_edge">
+          <g>
+            <path fill="#C70932" d="M-2 8H1.25C2.7 14 8.26 19.36 11.03 20.75Q12 21.31 12.97 20.75C15.74 19.36 21.3 14 22.75 8H26V25H-2Z"/>
+          </g>
+        </g>
+        <g class="si_ducati_once si_ducati_stripe">
+          <g>
+            <g clip-path="url(#si_ducati_corner)">
+              <g class="si_ducati_once si_ducati_dash">
+                <g>
+                  <path fill="#fff" d="M-6 6H28L22 19H-6Z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#fff" fill-rule="evenodd" transform="matrix(1 0 -.18 1 1.44 0)">
+    <path d="M3.12 4.5H4.3C5.42 4.5 5.97 5.07 5.97 6.22C5.97 7.39 5.39 8 4.28 8H3.12Q2.95 8 2.95 7.83V4.67Q2.95 4.5 3.12 4.5ZM4.01 5.35V7.15H4.24C4.72 7.15 4.91 6.9 4.91 6.23C4.91 5.61 4.71 5.35 4.24 5.35Z"/>
+    <path d="M6.43 4.67Q6.43 4.5 6.6 4.5H7.32Q7.49 4.5 7.49 4.67V6.65Q7.49 7.18 7.9 7.18Q8.32 7.18 8.32 6.65V4.67Q8.32 4.5 8.49 4.5H9.18Q9.35 4.5 9.35 4.67V6.71C9.35 7.6 8.86 8.06 7.89 8.06C6.92 8.06 6.43 7.6 6.43 6.71Z"/>
+    <path d="M12.63 5.1Q12.72 5.24 12.6 5.35L12.09 5.77Q11.96 5.86 11.85 5.73Q11.65 5.4 11.35 5.4C10.99 5.4 10.82 5.72 10.82 6.25C10.82 6.81 11 7.11 11.36 7.11Q11.66 7.11 11.88 6.77Q11.97 6.64 12.11 6.74L12.6 7.08Q12.74 7.17 12.64 7.34Q12.24 8.06 11.32 8.06C10.3 8.06 9.75 7.4 9.75 6.25C9.75 5.1 10.33 4.44 11.37 4.44Q12.22 4.44 12.63 5.1Z"/>
+    <path d="M13.86 4.67Q13.92 4.5 14.1 4.5H15.02Q15.2 4.5 15.25 4.67L16.24 7.81Q16.3 8 16.11 8H15.34Q15.18 8 15.14 7.84L15.05 7.46H14.01L13.91 7.84Q13.87 8 13.71 8H12.98Q12.79 8 12.85 7.81ZM14.53 5.48L14.2 6.68H14.86Z"/>
+    <path d="M16.07 4.5H18.71Q18.88 4.5 18.88 4.67V5.23Q18.88 5.4 18.71 5.4H17.93V7.83Q17.93 8 17.76 8H17.02Q16.85 8 16.85 7.83V5.4H16.07Q15.9 5.4 15.9 5.23V4.67Q15.9 4.5 16.07 4.5Z"/>
+    <path d="M19.53 4.5H20.27Q20.44 4.5 20.44 4.67V7.83Q20.44 8 20.27 8H19.53Q19.36 8 19.36 7.83V4.67Q19.36 4.5 19.53 4.5Z"/>
+  </g>
+</svg>
