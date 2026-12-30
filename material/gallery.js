@@ -1974,5 +1974,6 @@ const gallery = {
   "mi_3d_rotation": [4, "3d_rotation"],
   "mi_animation": [4, "animation"],
   "mi_layers_clear": [4, "layers_clear"],
-  "mi_leak_add": [4, "leak_add"]
+  "mi_leak_add": [4, "leak_add"],
+  "mi_leak_remove": [4, "leak_remove"]
 }

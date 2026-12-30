@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_leak_remove" role="img">
+  <title>Wireless link disabled</title>
+  <style>
+    .mi_leak_remove_send { --leakRemovePivot:2.75px 2.75px; --leakRemoveLag:0ms }
+    .mi_leak_remove_receive { --leakRemovePivot:21.25px 21.25px; --leakRemoveLag:120ms }
+    .mi_leak_remove_inner { --leakRemoveMotion:mi_leak_remove_pulse 680ms ease-in-out var(--leakRemoveLag) backwards }
+    .mi_leak_remove_outer { --leakRemoveMotion:mi_leak_remove_echo 680ms ease-in-out var(--leakRemoveLag) backwards }
+    .mi_leak_remove_slash {
+      --leakRemovePivot:2.95px 2.95px;
+      --leakRemoveMotion:mi_leak_remove_cut 800ms ease-in-out;
+      stroke-dasharray:28 30;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_leak_remove_part, svg.mi_leak_remove:hover .mi_leak_remove_part > path {
+        transform-origin:var(--leakRemovePivot);
+        animation:var(--leakRemoveMotion);
+      }
+    }
+    @keyframes mi_leak_remove_pulse {
+      0% { transform:scale(.6,.74); opacity:.38 }
+      19% { transform:scale(1.065,1.035); opacity:1 }
+      31% { transform:scale(.98,1); opacity:1 }
+      47% { transform:scale(.86,.93); opacity:.26 }
+      64% { transform:scale(1.045,1.02); opacity:1 }
+      82% { transform:scale(.985,.993) }
+      100% { transform:scale(1); opacity:1 }
+    }
+    @keyframes mi_leak_remove_echo {
+      0% { transform:scale(.82,.84); opacity:.12 }
+      28% { transform:scale(1.07,1.085); opacity:1 }
+      41% { transform:scale(1.01); opacity:1 }
+      55% { transform:scale(.97,.94); opacity:.29 }
+      72% { transform:scale(1.025,1.045); opacity:1 }
+      88% { transform:scale(1,.985) }
+      100% { transform:scale(1); opacity:1 }
+    }
+    @keyframes mi_leak_remove_cut {
+      0%,23% { stroke-dashoffset:29; transform:scale(1) }
+      66% { stroke-dashoffset:0; transform:scale(1.035) }
+      77% { stroke-dashoffset:0; transform:scale(.955) }
+      89% { stroke-dashoffset:0; transform:scale(1.012) }
+      100% { stroke-dashoffset:0; transform:scale(1) }
+    }
+  </style>
+  <defs>
+    <mask id="mi_leak_remove_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g transform="translate(.72 -.72)">
+        <g class="mi_leak_remove_part mi_leak_remove_slash">
+          <path d="M2.95 2.95 21.05 21.05" stroke="black" stroke-width="3.35" stroke-linecap="round"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#977AFF" stroke-width="2.2" mask="url(#mi_leak_remove_gap)">
+      <g class="mi_leak_remove_send">
+        <g class="mi_leak_remove_part mi_leak_remove_inner">
+          <path d="M8.75 2.75 A6 6 0 0 1 2.75 8.75"/>
+        </g>
+        <g class="mi_leak_remove_part mi_leak_remove_outer">
+          <path d="M12.35 2.75 A9.6 9.6 0 0 1 2.75 12.35"/>
+        </g>
+      </g>
+      <g class="mi_leak_remove_receive">
+        <g class="mi_leak_remove_part mi_leak_remove_inner">
+          <path d="M15.25 21.25 A6 6 0 0 1 21.25 15.25"/>
+        </g>
+        <g class="mi_leak_remove_part mi_leak_remove_outer">
+          <path d="M11.65 21.25 A9.6 9.6 0 0 1 21.25 11.65"/>
+        </g>
+      </g>
+    </g>
+    <g class="mi_leak_remove_part mi_leak_remove_slash">
+      <path d="M2.95 2.95 21.05 21.05" stroke="#734EE8" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>
