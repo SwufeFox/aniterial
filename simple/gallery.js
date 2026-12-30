@@ -111,5 +111,6 @@ const simpleIcons = {
 "si_1panel":{"title":"1Panel","slug":"1panel","hex":"0854C1","source":"https://1panel.cn","group":5,"jelly":"Connect"},
 "si_1password":{"title":"1Password","slug":"1password","hex":"145FE4","source":"https://1password.com/press","guidelines":"https://1password.com/press","group":5,"jelly":"Key"},
 "si_2fas":{"title":"2FAS","slug":"2fas","hex":"EC1C24","source":"https://2fas.com/press-kit","guidelines":"https://2fas.com/press-kit","group":1,"jelly":"Stop"},
-"si_2k":{"title":"2K","slug":"2k","hex":"DD0700","source":"https://support.2k.com/hc/en-us/articles/203972113-Digital-Copies-of-2K-Manuals","group":1,"jelly":"Voice"}
+"si_2k":{"title":"2K","slug":"2k","hex":"DD0700","source":"https://support.2k.com/hc/en-us/articles/203972113-Digital-Copies-of-2K-Manuals","group":1,"jelly":"Voice"},
+"si_30secondsofcode":{"title":"30 seconds of code","slug":"30secondsofcode","hex":"5395FD","source":"https://github.com/Chalarangelo/30-seconds-of-code/blob/44c0ba94857a7796026c6795c47e964126876d5a/logo/logo-resources/logo.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Timer"}
 }

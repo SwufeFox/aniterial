@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_30secondsofcode">
+  <style>
+    .si_30secondsofcode_three {
+      transform-origin: 9px 12px;
+      --si_30secondsofcode_fx: si_30secondsofcode_wind;
+    }
+    .si_30secondsofcode_dot {
+      transform-origin: 9px 12px;
+      --si_30secondsofcode_fx: si_30secondsofcode_tick;
+    }
+    .si_30secondsofcode_zero {
+      transform-origin: 16.54px 12px;
+      --si_30secondsofcode_fx: si_30secondsofcode_bounce;
+    }
+    .si_30secondsofcode_glint {
+      stroke-dasharray: 10 40;
+      stroke-dashoffset: 12;
+      --si_30secondsofcode_fx: si_30secondsofcode_sweep;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_30secondsofcode_play, svg.si_30secondsofcode:hover .si_30secondsofcode_repeat {
+        animation: var(--si_30secondsofcode_fx) .8s ease-in-out;
+      }
+    }
+    @keyframes si_30secondsofcode_sweep {
+      0%, 8% { stroke-dashoffset: 12 }
+      92%, 100% { stroke-dashoffset: -33 }
+    }
+    @keyframes si_30secondsofcode_wind {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(.9, 1.09) }
+      36% { transform: scale(1.04, .98) }
+      50% { transform: scale(1.055, .9) }
+      66% { transform: scale(.96, 1.055) }
+      81% { transform: scale(1.02, .98) }
+    }
+    @keyframes si_30secondsofcode_tick {
+      0%, 25%, 100% { transform: scale(1) }
+      35% { transform: scale(.83, 1.08) }
+      50% { transform: scale(1.34, 1.29) }
+      65% { transform: scale(.88, .94) }
+      77% { transform: scale(1.11, 1.04) }
+      89% { transform: scale(.97, .98) }
+    }
+    @keyframes si_30secondsofcode_bounce {
+      0%, 100% { transform: translateX(0) scale(1) }
+      23% { transform: translateX(.16px) scale(.97, 1.06) }
+      44% { transform: translateX(0) scale(1) }
+      57% { transform: translateX(.28px) scale(1.025, .91) }
+      72% { transform: translateX(.08px) scale(.96, 1.055) }
+      86% { transform: translateX(.12px) scale(1.01, .985) }
+    }
+  </style>
+  <defs>
+    <path id="si_30secondsofcode_loop" d="M12.72 4.5C13.78 3.72 15.12 3.24 16.54 3.24C19.95 3.24 22.5 5.83 22.5 9V15C22.5 18.17 19.95 20.76 16.54 20.76C15.12 20.76 13.78 20.28 12.72 19.5Q12.44 19.28 12.62 18.96Q13.13 18.1 13.38 17.2Q13.52 16.73 13.94 17.08C14.71 17.73 15.54 18.14 16.54 18.14C18.43 18.14 19.88 16.73 19.88 15V9C19.88 7.27 18.43 5.86 16.54 5.86C15.54 5.86 14.71 6.27 13.94 6.92Q13.52 7.27 13.38 6.8Q13.13 5.9 12.62 5.04Q12.44 4.72 12.72 4.5Z"/>
+    <clipPath id="si_30secondsofcode_track">
+      <use href="#si_30secondsofcode_loop"/>
+    </clipPath>
+    <path id="si_30secondsofcode_arc" d="M12 6.73Q13.78 4.55 16.54 4.55C19.17 4.55 21.19 6.55 21.19 9V15C21.19 17.45 19.17 19.45 16.54 19.45Q13.78 19.45 12 17.27"/>
+  </defs>
+  <g class="si_30secondsofcode_zero si_30secondsofcode_play">
+    <g class="si_30secondsofcode_zero si_30secondsofcode_repeat">
+      <use href="#si_30secondsofcode_loop" fill="#2063df"/>
+      <g clip-path="url(#si_30secondsofcode_track)" fill="none" stroke="#5395fd" stroke-width="3.3" stroke-linecap="round">
+        <use class="si_30secondsofcode_glint si_30secondsofcode_play" href="#si_30secondsofcode_arc"/>
+        <use class="si_30secondsofcode_glint si_30secondsofcode_repeat" href="#si_30secondsofcode_arc"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_30secondsofcode_three si_30secondsofcode_play" fill="none" stroke="#428bfa" stroke-width="2.62" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_30secondsofcode_three si_30secondsofcode_repeat">
+      <path d="M2.83 6.45C3.6 5.24 4.86 4.55 6.29 4.55C8.8 4.55 10.65 6.48 10.65 8.88C10.65 10.32 9.8 11.44 8.49 12C9.8 12.56 10.65 13.68 10.65 15.12C10.65 17.52 8.8 19.45 6.29 19.45C4.86 19.45 3.6 18.76 2.83 17.55"/>
+      <g class="si_30secondsofcode_dot si_30secondsofcode_play">
+        <g class="si_30secondsofcode_dot si_30secondsofcode_repeat">
+          <path d="M8.49 12H12.46"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
