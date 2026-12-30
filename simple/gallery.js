@@ -534,5 +534,6 @@ const simpleIcons = {
 "si_burton":{"title":"Burton","slug":"burton","hex":"000000","source":"https://brand.burton.com/logo","guidelines":"https://brand.burton.com/logo","group":8,"jelly":"Views"},
 "si_buymeacoffee":{"title":"Buy Me A Coffee","slug":"buymeacoffee","hex":"FFDD00","source":"https://www.buymeacoffee.com/brand","group":3,"jelly":"Trophy"},
 "si_buysellads":{"title":"BuySellAds","slug":"buysellads","hex":"EB4714","source":"https://docs.buysellads.com","group":2,"jelly":"Voice"},
-"si_buzzfeed":{"title":"BuzzFeed","slug":"buzzfeed","hex":"EE3322","source":"https://www.buzzfeed.com/press/assets","group":1,"jelly":"Location"}
+"si_buzzfeed":{"title":"BuzzFeed","slug":"buzzfeed","hex":"EE3322","source":"https://www.buzzfeed.com/press/assets","group":1,"jelly":"Location"},
+"si_bvg":{"title":"BVG","slug":"bvg","hex":"F0D722","source":"https://www.bvg.de","aliases":{"aka":["Berliner Verkehrsbetriebe"]},"group":3,"jelly":"Star"}
 }
