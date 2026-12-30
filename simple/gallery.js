@@ -426,5 +426,6 @@ const simpleIcons = {
 "si_bentoml":{"title":"BentoML","slug":"bentoml","hex":"000000","source":"https://github.com/bentoml/BentoML/blob/2169ebe9bc74e3d89ceba5dda8f8e1b85f08efa5/docs/source/_static/img/logo-light.svg","group":8,"jelly":"Model"},
 "si_bereal":{"title":"BeReal","slug":"bereal","hex":"000000","source":"https://bereal.com","group":8,"jelly":"Camera"},
 "si_betfair":{"title":"Betfair","slug":"betfair","hex":"FFB80B","source":"https://www.betfair.com","group":3,"jelly":"Archive"},
-"si_betterauth":{"title":"Better Auth","slug":"betterauth","hex":"FFFFFF","source":"https://github.com/better-auth/better-auth/blob/fd62eba1d0ec71b3abb17ece92a4aae0c3c85270/docs/public/branding/better-auth-logo-light.svg","group":8,"jelly":"Approval"}
+"si_betterauth":{"title":"Better Auth","slug":"betterauth","hex":"FFFFFF","source":"https://github.com/better-auth/better-auth/blob/fd62eba1d0ec71b3abb17ece92a4aae0c3c85270/docs/public/branding/better-auth-logo-light.svg","group":8,"jelly":"Approval"},
+"si_betterstack":{"title":"Better Stack","slug":"betterstack","hex":"000000","source":"https://betterstack.com","group":8,"jelly":"Model"}
 }
