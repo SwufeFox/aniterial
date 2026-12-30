@@ -758,5 +758,6 @@ const simpleIcons = {
 "si_crehana":{"title":"Crehana","slug":"crehana","hex":"4B22F4","source":"https://www.crehana.com","group":5,"jelly":"Code"},
 "si_crewunited":{"title":"Crew United","slug":"crewunited","hex":"000000","source":"https://www.crew-united.com","group":8,"jelly":"Link"},
 "si_crewai":{"title":"CrewAI","slug":"crewai","hex":"FF5A50","source":"https://github.com/crewAIInc/crewAI/blob/a7696d5aed7a85333735dde370fd9f0547aaabf5/docs/favicon.svg","group":1,"jelly":"Priority"},
-"si_criticalrole":{"title":"Critical Role","slug":"criticalrole","hex":"000000","source":"https://critrole.com","group":8,"jelly":"Gem"}
+"si_criticalrole":{"title":"Critical Role","slug":"criticalrole","hex":"000000","source":"https://critrole.com","group":8,"jelly":"Gem"},
+"si_crowdin":{"title":"Crowdin","slug":"crowdin","hex":"2E3340","source":"https://support.crowdin.com/using-logo/","group":5,"jelly":"Volume"}
 }
