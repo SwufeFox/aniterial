@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_mode_fan_off" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_mode_fan_off_brake {
+      0% { transform: scale(.96,.96) rotate(-315deg); animation-timing-function: cubic-bezier(.28,.48,.57,.81) }
+      48% { transform: scale(1.03,.94) rotate(-18deg); animation-timing-function: cubic-bezier(.3,.49,.55,1) }
+      63% { transform: scale(.94,1.045) rotate(7deg) }
+      79% { transform: scale(1.017,.984) rotate(-2.4deg) }
+      93%,100% { transform: scale(1) rotate(0deg) }
+    }
+    @keyframes mi_mode_fan_off_draw {
+      0%,17% { transform: scale(0,.65); opacity: 0 }
+      22% { opacity: 1 }
+      58% { transform: scale(1.053,.94) }
+      72% { transform: scale(.97,1.12) }
+      84% { transform: scale(1.012,.98) }
+      96%,100% { transform: scale(1) }
+    }
+    .mi_mode_fan_off_rotor, .mi_mode_fan_off_spin { transform-origin: 12px 12px }
+    .mi_mode_fan_off_slash, .mi_mode_fan_off_mark { transform-origin: 0 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_mode_fan_off_rotor, svg.mi_mode_fan_off:hover .mi_mode_fan_off_spin {
+        animation: mi_mode_fan_off_brake .8s ease-in-out
+      }
+      .mi_mode_fan_off_slash, svg.mi_mode_fan_off:hover .mi_mode_fan_off_mark {
+        animation: mi_mode_fan_off_draw .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <path id="mi_mode_fan_off_blade" d="M10.46 11.4C10.07 9.54 8.02 8.32 8.02 6.14C8.02 3.54 10.64 1.72 13.55 1.72C15.67 1.72 16.94 2.92 16.94 4.5C16.94 5.84 16.01 6.79 14.74 7.02C13.21 7.3 12.8 8.79 12.91 10.61L12 12.3Z"/>
+    <mask id="mi_mode_fan_off_gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g transform="rotate(45 12 12)">
+        <g class="mi_mode_fan_off_slash">
+          <g class="mi_mode_fan_off_mark">
+            <path d="M0 12H24" stroke="black" stroke-width="4.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_mode_fan_off_gap)" fill="#FF4769">
+    <g class="mi_mode_fan_off_rotor">
+      <g class="mi_mode_fan_off_spin">
+        <use href="#mi_mode_fan_off_blade"/>
+        <use href="#mi_mode_fan_off_blade" transform="rotate(90 12 12)"/>
+        <use href="#mi_mode_fan_off_blade" transform="rotate(180 12 12)"/>
+        <use href="#mi_mode_fan_off_blade" transform="rotate(270 12 12)"/>
+        <circle cx="12" cy="12" r="3.7"/>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(45 12 12)">
+    <g class="mi_mode_fan_off_slash">
+      <g class="mi_mode_fan_off_mark">
+        <path d="M0 12H24" stroke="#D71855" stroke-width="2.24" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+  <rect width="24" height="24" fill="transparent"/>
+</svg>
