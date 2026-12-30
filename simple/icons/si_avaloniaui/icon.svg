@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_avaloniaui">
+  <style>
+    @keyframes si_avaloniaui_bounce {
+      0%,100% { transform: none }
+      16% { transform: rotate(-3deg) scale(.95,1.035) }
+      39% { transform: rotate(3deg) scale(1.05,.935) }
+      61% { transform: rotate(-2deg) scale(.972,1.025) }
+      82% { transform: rotate(.8deg) scale(1.012,.989) }
+    }
+    @keyframes si_avaloniaui_swell {
+      0%,10%,100% { transform: none }
+      43% { transform: translate(1.8px,1px) }
+      69% { transform: translate(-.7px,-.35px) }
+      88% { transform: translate(.22px,.08px) }
+    }
+    @keyframes si_avaloniaui_roll {
+      0%,100% { transform: none }
+      10% { transform: rotate(7deg) }
+      35% { transform: rotate(-44deg) }
+      61% { transform: rotate(13deg) }
+      78% { transform: rotate(-5deg) }
+      91% { transform: rotate(1.5deg) }
+    }
+    @keyframes si_avaloniaui_pulse {
+      0%,100% { transform: none }
+      13% { transform: translateX(-.26px) scale(1.06,.91) }
+      28% { transform: scale(.89,1.11) }
+      40% { transform: translateX(-.34px) scale(1.12,.89) }
+      55% { transform: scale(.93,1.08) }
+      66% { transform: translateX(-.23px) scale(1.08,.94) }
+      83% { transform: scale(.96,1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_avaloniaui_shell, svg.si_avaloniaui:hover .si_avaloniaui_shell > g {
+        transform-origin: 12px 12px;
+        animation: si_avaloniaui_bounce 740ms ease-in-out;
+      }
+      .si_avaloniaui_wave, svg.si_avaloniaui:hover .si_avaloniaui_wave > g {
+        transform-origin: 8px 6px;
+        animation: si_avaloniaui_swell 800ms ease-in-out;
+      }
+      .si_avaloniaui_bowl, svg.si_avaloniaui:hover .si_avaloniaui_bowl > g {
+        transform-origin: 12.55px 12px;
+        animation: si_avaloniaui_roll 800ms cubic-bezier(.42,0,.28,1);
+      }
+      .si_avaloniaui_bead, svg.si_avaloniaui:hover .si_avaloniaui_bead > g {
+        transform-origin: 4.95px 12px;
+        animation: si_avaloniaui_pulse 800ms ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_avaloniaui_drop">
+      <path d="M12 1.6C17.55 1.6 22 6.25 22 12V20A2.4 2.4 0 0 1 19.6 22.4H12C6.45 22.4 2 17.75 2 12S6.45 1.6 12 1.6Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_avaloniaui_shell">
+    <g>
+      <g clip-path="url(#si_avaloniaui_drop)">
+        <path fill="#155BFA" d="M1 1H23V23H1Z"/>
+        <g class="si_avaloniaui_wave">
+          <g>
+            <path fill="#30A7FF" d="M-2-2H15.7C15.6 8.55 3 3.55 1.9 15.25H-2Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#FFF">
+        <path d="M15.6 12H19V17.85Q19 18.45 18.4 18.45H16.2Q15.6 18.45 15.6 17.85Z"/>
+        <g class="si_avaloniaui_bowl">
+          <g>
+            <path fill-rule="evenodd" d="M6.5 9.75A6.45 6.45 0 1 1 6.5 14.25A2.73 2.73 0 0 0 6.5 9.75ZM9.5 12a3.05 3.05 0 1 0 6.1 0 3.05 3.05 0 1 0-6.1 0Z"/>
+            <g class="si_avaloniaui_bead">
+              <g>
+                <circle cx="4.95" cy="12" r="1.18"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
