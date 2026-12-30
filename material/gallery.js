@@ -2179,5 +2179,6 @@ const gallery = {
   "mi_domain": [7, "domain"],
   "mi_domain_add": [7, "domain_add"],
   "mi_domain_disabled": [7, "domain_disabled"],
-  "mi_domain_verification": [7, "domain_verification"]
+  "mi_domain_verification": [7, "domain_verification"],
+  "mi_foundation": [7, "foundation"]
 }
