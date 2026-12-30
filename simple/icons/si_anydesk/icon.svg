@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_anydesk" width="128" height="128" viewBox="0 0 24 24" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+  <style>
+    .si_anydesk_local {
+      transform-origin: 8.85px 12px;
+      --si_anydesk_motion: si_anydesk_send;
+    }
+    .si_anydesk_remote {
+      transform-origin: 18.05px 12px;
+      --si_anydesk_motion: si_anydesk_receive;
+    }
+    svg.si_anydesk > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_anydesk > g, svg.si_anydesk:hover > g > g {
+        animation: var(--si_anydesk_motion) .8s cubic-bezier(.38,0,.22,1);
+      }
+    }
+    @keyframes si_anydesk_send {
+      0%, 94%, 100% { transform: none }
+      22% { transform: translateX(-1.52px) scale(.82,1.035) }
+      42% { transform: translateX(.28px) scale(1.045,.955) }
+      56% { transform: translateX(-.18px) scale(.95,1.035) }
+      73% { transform: translateX(.035px) scale(1.01,.99) }
+    }
+    @keyframes si_anydesk_receive {
+      0%, 12%, 100% { transform: none }
+      32% { transform: translateX(.4px) scale(.96,.87) }
+      51% { transform: translateX(.72px) scale(.91,1.075) }
+      68% { transform: translateX(-.065px) scale(1.016,.985) }
+      83% { transform: translateX(.1px) scale(.992,1.008) }
+    }
+  </style>
+  <g class="si_anydesk_local">
+    <g>
+      <path d="M8.85 6.2 14.65 12 8.85 17.8 3.05 12Z" fill="#fb243e" stroke="#fb243e"/>
+    </g>
+  </g>
+  <g class="si_anydesk_remote">
+    <g>
+      <path d="M15.15 6.2 20.95 12 15.15 17.8" fill="none" stroke="#ff4865"/>
+    </g>
+  </g>
+</svg>
