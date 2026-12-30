@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_browserslist" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_browserslist_sun, .si_browserslist_window { transform-origin: 12px 12px }
+    .si_browserslist_bar { transform-origin: 8.9px 9.15px }
+    .si_browserslist_check { transform-origin: 12px 13.4px }
+    @keyframes si_browserslist_sweep {
+      0% { transform: rotate(-120deg) scale(.97) }
+      15% { transform: rotate(-132deg) scale(1.02,.92) }
+      68% { transform: rotate(7deg) scale(.99,1.05) }
+      85% { transform: rotate(-2deg) scale(1.015,.985) }
+      100% { transform: rotate(0deg) scale(1) }
+    }
+    @keyframes si_browserslist_open {
+      0%,10% { transform: translateY(.45px) scale(.84,.68) }
+      37% { transform: translateY(-.25px) scale(.97,1.07) }
+      55% { transform: scale(1.04,.95) }
+      72%,100% { transform: scale(1) }
+    }
+    @keyframes si_browserslist_load {
+      0%,15% { transform: scaleX(0) }
+      47% { transform: scaleX(1.055) }
+      61%,100% { transform: scaleX(1) }
+    }
+    @keyframes si_browserslist_confirm {
+      0%,42% { opacity: 0; stroke-dashoffset: 8.1; transform: scale(1) }
+      45% { opacity: 1 }
+      73% { stroke-dashoffset: 0; transform: scale(1.09) }
+      87% { transform: scale(.96) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_browserslist > .si_browserslist_sun,
+      svg.si_browserslist:hover .si_browserslist_sun > .si_browserslist_sun {
+        animation: si_browserslist_sweep 740ms ease-in-out
+      }
+      svg.si_browserslist > .si_browserslist_window,
+      svg.si_browserslist:hover .si_browserslist_window > .si_browserslist_window {
+        animation: si_browserslist_open 800ms ease-in-out
+      }
+      .si_browserslist_window > .si_browserslist_bar,
+      svg.si_browserslist:hover .si_browserslist_bar > .si_browserslist_bar {
+        animation: si_browserslist_load 800ms ease-in-out
+      }
+      .si_browserslist_window > .si_browserslist_check,
+      svg.si_browserslist:hover .si_browserslist_check > .si_browserslist_check {
+        animation: si_browserslist_confirm 800ms ease-in-out
+      }
+    }
+  </style>
+  <g class="si_browserslist_sun" fill="#FFC63D">
+    <g class="si_browserslist_sun">
+      <path d="M12.45 4.45
+        Q14.96 2.86 17.88 3.38 C18.35 3.47 18.41 3.89 18 4.12 Q16.7 4.84 16.05 5.62
+        Q19.04 5.55 21.38 7.41 C21.76 7.71 21.6 8.1 21.14 8.11 Q19.74 8.15 18.56 8.35
+        Q21.26 9.88 22.46 12.53 C22.66 12.97 22.32 13.27 21.91 13.08 Q20.62 12.5 19.55 12.45
+        Q21.14 14.96 20.62 17.88 C20.53 18.35 20.11 18.41 19.88 18 Q19.16 16.7 18.38 16.05
+        Q18.45 19.04 16.59 21.38 C16.29 21.76 15.9 21.6 15.89 21.14 Q15.85 19.74 15.65 18.56
+        Q14.12 21.26 11.47 22.46 C11.03 22.66 10.73 22.32 10.92 21.91 Q11.5 20.62 11.55 19.55
+        Q9.04 21.14 6.12 20.62 C5.65 20.53 5.59 20.11 6 19.88 Q7.3 19.16 7.95 18.38
+        Q4.96 18.45 2.62 16.59 C2.24 16.29 2.4 15.9 2.86 15.89 Q4.26 15.85 5.44 15.65
+        Q2.74 14.12 1.54 11.47 C1.34 11.03 1.68 10.73 2.09 10.92 Q3.38 11.5 4.45 11.55
+        Q2.86 9.04 3.38 6.12 C3.47 5.65 3.89 5.59 4.12 6 Q4.84 7.3 5.62 7.95
+        Q5.55 4.96 7.41 2.62 C7.71 2.24 8.1 2.4 8.11 2.86 Q8.15 4.26 8.35 5.44
+        Q9.88 2.74 12.53 1.54 C12.97 1.34 13.27 1.68 13.08 2.09 Q12.5 3.38 12.45 4.45Z"/>
+    </g>
+  </g>
+  <g class="si_browserslist_window">
+    <g class="si_browserslist_window" fill="none" stroke="#FFD439" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6.8" y="7.15" width="10.4" height="9.7" rx="2" fill="#301640" stroke="none"/>
+      <g class="si_browserslist_bar">
+        <g class="si_browserslist_bar">
+          <path d="M8.9 9.15H15.1" stroke-width="1.35"/>
+        </g>
+      </g>
+      <g class="si_browserslist_check">
+        <g class="si_browserslist_check">
+          <path d="m9.8 13.32 1.48 1.45 2.98-2.78" stroke-width="1.6" stroke-dasharray="8 12"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -508,5 +508,6 @@ const simpleIcons = {
 "si_brex":{"title":"Brex","slug":"brex","hex":"212121","source":"https://www.brex.com/journal/press","group":8,"jelly":"Link"},
 "si_bricks":{"title":"Bricks","slug":"bricks","hex":"FFD54D","source":"https://bricksbuilder.io","group":3,"jelly":"Board"},
 "si_britishairways":{"title":"British Airways","slug":"britishairways","hex":"2E5C99","source":"https://www.britishairways.com","group":5,"jelly":"Share"},
-"si_broadcom":{"title":"Broadcom","slug":"broadcom","hex":"E31837","source":"https://www.broadcom.com/support","license":{"type":"custom","url":"https://logorequest.broadcom.com/Home.aspx"},"group":1,"jelly":"Voice"}
+"si_broadcom":{"title":"Broadcom","slug":"broadcom","hex":"E31837","source":"https://www.broadcom.com/support","license":{"type":"custom","url":"https://logorequest.broadcom.com/Home.aspx"},"group":1,"jelly":"Voice"},
+"si_browserslist":{"title":"Browserslist","slug":"browserslist","hex":"FFD539","source":"https://github.com/browserslist/browsersl.ist/blob/067a07ccb0ed6e93b9a09746f0cc14ce04ee3fd1/client/public/logo.svg","license":{"type":"MIT"},"group":3,"jelly":"Sun"}
 }
