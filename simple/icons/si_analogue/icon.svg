@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_analogue" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_analogue_disc,.si_analogue_disc > g { transform-origin:5.95px 17.15px }
+    .si_analogue_arm,.si_analogue_arm > g { transform-origin:18.05px 17.15px }
+    .si_analogue_glint,.si_analogue_glint > g { transform-origin:12px 6.85px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_analogue_disc,svg.si_analogue:hover .si_analogue_disc > g { animation:si_analogue_roll .8s ease-in-out }
+      .si_analogue_arm,svg.si_analogue:hover .si_analogue_arm > g { animation:si_analogue_rock .8s ease-in-out }
+      .si_analogue_glint,svg.si_analogue:hover .si_analogue_glint > g { animation:si_analogue_sweep .8s ease-in-out }
+    }
+    @keyframes si_analogue_roll {
+      0% { transform:translate(-1.95px,-2.4px) rotate(-48deg) scale(.59,.67); animation-timing-function:ease-in }
+      24% { transform:translate(-.38px,.61px) rotate(-9deg) scale(1.015,.86); animation-timing-function:ease-out }
+      43% { transform:translate(.58px,-.44px) rotate(8deg) scale(.965,1.04) }
+      65% { transform:translate(-.22px,.16px) rotate(-3deg) scale(1.015,.964) }
+      83% { transform:translate(.05px,-.05px) rotate(.7deg) scale(.995,1.01) }
+      100% { transform:none }
+    }
+    @keyframes si_analogue_rock {
+      0%,17% { transform:none }
+      48% { transform:rotate(9deg) }
+      68% { transform:rotate(-2.3deg) }
+      85% { transform:rotate(.8deg) }
+      100% { transform:none }
+    }
+    @keyframes si_analogue_sweep {
+      0%,25% { transform:none }
+      55% { transform:rotate(-23deg) }
+      75% { transform:rotate(8deg) }
+      100% { transform:none }
+    }
+  </style>
+  <g class="si_analogue_disc">
+    <g><circle cx="5.95" cy="17.15" r="4.35" fill="#a17bff"/></g>
+  </g>
+  <g class="si_analogue_arm">
+    <g stroke-linecap="round" fill="none">
+      <path d="M12 6.85 18.05 17.15" stroke="#7950ed" stroke-width="8.7"/>
+      <g class="si_analogue_glint">
+        <g><path d="M9.55 5.83A2.65 2.65 0 0 1 12.81 4.33" stroke="#ba9bff" stroke-width="1.65"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
