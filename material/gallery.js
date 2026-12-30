@@ -2038,5 +2038,6 @@ const gallery = {
   "mi_plagiarism": [2, "plagiarism"],
   "mi_post_add": [2, "post_add"],
   "mi_quiz": [2, "quiz"],
-  "mi_request_quote": [2, "request_quote"]
+  "mi_request_quote": [2, "request_quote"],
+  "mi_summarize": [2, "summarize"]
 }

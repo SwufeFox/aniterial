@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_summarize" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_summarize_page {
+      0%,100% { transform: none }
+      17% { transform: translate(.18px,.2px) rotate(1.8deg) scale(1.035,.96) }
+      36% { transform: translate(.32px,-.22px) rotate(2.6deg) scale(1.015,1.018) }
+      64% { transform: translate(-.35px,0) rotate(-2.6deg) scale(.952,1.034) }
+      81% { transform: translate(.12px,.1px) rotate(.85deg) scale(1.018,.984) }
+      93% { transform: rotate(-.25deg) scale(.996,1.004) }
+    }
+    @keyframes mi_summarize_fold {
+      0%,20%,100% { transform: none }
+      43% { transform: scale(.93) }
+      72% { transform: scale(1.09) }
+      87% { transform: scale(.975) }
+    }
+    @keyframes mi_summarize_condense {
+      0%,100% { stroke-dasharray: .01 16; transform: none }
+      24%,38% { stroke-dasharray: var(--mi_summarize_length) 16; transform: scale(1,.88) }
+      63% { stroke-dasharray: .01 16; transform: translateX(-.46px) scale(.82,1.17) }
+      77% { stroke-dasharray: .01 16; transform: translateX(.18px) scale(1.16,.91) }
+      90% { stroke-dasharray: .01 16; transform: translateX(-.06px) scale(.96,1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_summarize_page { --mi_summarize_motion: mi_summarize_page 800ms; --mi_summarize_pivot: 12px 12px }
+      .mi_summarize_fold { --mi_summarize_motion: mi_summarize_fold 800ms; --mi_summarize_pivot: 20.75px 1.75px }
+      .mi_summarize_row { --mi_summarize_motion: mi_summarize_condense 640ms var(--mi_summarize_lag) }
+      .mi_summarize_auto, svg.mi_summarize:hover .mi_summarize_replay {
+        transform-origin: var(--mi_summarize_pivot);
+        animation: var(--mi_summarize_motion) cubic-bezier(.36,0,.24,1);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_summarize_paper">
+      <path d="M6.7 1.75H13.85C14.97 1.75 15.76 2.1 16.55 2.89L19.61 5.95C20.4 6.74 20.75 7.53 20.75 8.65V18.8C20.75 21.05 19.55 22.25 17.3 22.25H6.7C4.45 22.25 3.25 21.05 3.25 18.8V5.2C3.25 2.95 4.45 1.75 6.7 1.75Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_summarize_auto mi_summarize_page">
+    <g class="mi_summarize_replay">
+      <g clip-path="url(#mi_summarize_paper)">
+        <path fill="#339CFF" d="M2 1H22V23H2Z"/>
+        <g class="mi_summarize_auto mi_summarize_fold">
+          <g class="mi_summarize_replay">
+            <path fill="#A3D2FF" d="M13.85 0H23V8.65H16.28C14.64 8.65 13.85 7.86 13.85 6.22Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="2.4" stroke-linecap="round" stroke-dasharray=".01 16">
+        <g class="mi_summarize_auto mi_summarize_row" style="--mi_summarize_pivot:8px 7.5px;--mi_summarize_length:3.5;--mi_summarize_lag:0ms">
+          <g class="mi_summarize_replay"><path d="M8 7.5H11.5"/></g>
+        </g>
+        <g class="mi_summarize_auto mi_summarize_row" style="--mi_summarize_pivot:8px 12px;--mi_summarize_length:8.7;--mi_summarize_lag:80ms">
+          <g class="mi_summarize_replay"><path d="M8 12H16.7"/></g>
+        </g>
+        <g class="mi_summarize_auto mi_summarize_row" style="--mi_summarize_pivot:8px 16.5px;--mi_summarize_length:6.15;--mi_summarize_lag:160ms">
+          <g class="mi_summarize_replay"><path d="M8 16.5H14.15"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
