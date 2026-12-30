@@ -421,5 +421,6 @@ const simpleIcons = {
 "si_beijingsubway":{"title":"Beijing Subway","slug":"beijingsubway","hex":"004A9D","source":"https://zh.wikipedia.org/wiki/File:Beijing_Subway_Logo.svg","group":5,"jelly":"Share"},
 "si_bem":{"title":"BEM","slug":"bem","hex":"000000","source":"https://en.bem.info","group":8,"jelly":"Columns"},
 "si_bentley":{"title":"Bentley","slug":"bentley","hex":"333333","source":"https://en.wikipedia.org/wiki/File:Bentley_logo_2.svg","group":8,"jelly":"Expand"},
-"si_bento":{"title":"Bento","slug":"bento","hex":"768CFF","source":"https://bento.me","group":5,"jelly":"Workspace"}
+"si_bento":{"title":"Bento","slug":"bento","hex":"768CFF","source":"https://bento.me","group":5,"jelly":"Workspace"},
+"si_bentobox":{"title":"BentoBox","slug":"bentobox","hex":"F15541","source":"https://www.getbento.com","group":1,"jelly":"Calendar"}
 }
