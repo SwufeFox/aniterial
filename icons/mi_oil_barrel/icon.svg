@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_oil_barrel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_oil_barrel_land {
+      0% { transform:translateY(-3.2px) rotate(-1.8deg) scale(.94,.83); animation-timing-function:cubic-bezier(.5,0,.85,.5) }
+      21% { transform:rotate(.62deg) scale(.99,1.004); animation-timing-function:ease-out }
+      29% { transform:rotate(.35deg) scale(1.052,.845) }
+      43% { transform:rotate(-1.05deg) scale(.972,1.02) }
+      56% { transform:rotate(.7deg) scale(1.019,.962) }
+      68% { transform:rotate(-.38deg) scale(.992,1.011) }
+      81%,100% { transform:none }
+    }
+    @keyframes mi_oil_barrel_ribs {
+      0%,14% { transform:none }
+      25% { transform:translateY(-.5px) }
+      34% { transform:translateY(.76px) }
+      49% { transform:translateY(-.31px) }
+      62% { transform:translateY(.14px) }
+      75%,100% { transform:none }
+    }
+    @keyframes mi_oil_barrel_slosh {
+      0% { transform:translateY(-.35px) rotate(-3deg) scale(.95) }
+      24% { transform:translate(-.18px,-1px) rotate(-7deg) scale(.91,1.095) }
+      38% { transform:translate(.32px,1.52px) rotate(9deg) scale(1.12,.78) }
+      54% { transform:translate(-.27px,-.83px) rotate(-8deg) scale(.93,1.1) }
+      69% { transform:translate(.16px,.43px) rotate(4deg) scale(1.046,.93) }
+      82% { transform:translateY(-.17px) rotate(-2deg) scale(.986,1.025) }
+      96%,100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_oil_barrel_shell, svg.mi_oil_barrel:hover .mi_oil_barrel_shell_replay {
+        transform-origin:12px 22px;
+        animation:mi_oil_barrel_land .8s ease-in-out;
+      }
+      .mi_oil_barrel_hoop, svg.mi_oil_barrel:hover .mi_oil_barrel_hoop_replay {
+        transform-origin:12px 12px;
+        animation:mi_oil_barrel_ribs .8s ease-in-out;
+      }
+      .mi_oil_barrel_drop, svg.mi_oil_barrel:hover .mi_oil_barrel_drop_replay {
+        transform-origin:12px 13.3px;
+        animation:mi_oil_barrel_slosh .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_oil_barrel_shell" fill="#DF411E">
+    <g class="mi_oil_barrel_shell_replay">
+      <rect x="4" y="3.5" width="16" height="17" fill="#FF602D"/>
+      <rect x="2" y="2" width="20" height="3" rx="1.5"/>
+      <rect x="2" y="19" width="20" height="3" rx="1.5"/>
+      <g class="mi_oil_barrel_hoop">
+        <g class="mi_oil_barrel_hoop_replay">
+          <rect x="2" y="11" width="4.25" height="2" rx="1"/>
+          <rect x="17.75" y="11" width="4.25" height="2" rx="1"/>
+        </g>
+      </g>
+      <g class="mi_oil_barrel_drop">
+        <g class="mi_oil_barrel_drop_replay">
+          <path fill="#FFF" d="M12 7.25C12.34 7.25 12.59 7.43 12.8 7.7C14.06 9.36 15.75 11.1 15.75 13.26A3.75 3.75 0 0 1 8.25 13.26C8.25 11.1 9.94 9.36 11.2 7.7C11.41 7.43 11.66 7.25 12 7.25Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
