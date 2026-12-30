@@ -2240,5 +2240,6 @@ const gallery = {
   "mi_snapchat": [3, "snapchat"],
   "mi_wechat": [3, "wechat"],
   "mi_tiktok": [3, "tiktok"],
-  "mi_telegram": [3, "telegram"]
+  "mi_telegram": [3, "telegram"],
+  "mi_fitbit": [7, "fitbit"]
 }
