@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_beats" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_beats_pulse {
+      0%, 94%, 100% { transform: none }
+      13% { transform: translateY(.32px) scale(1.125,.78) }
+      30% { transform: translateY(-.28px) scale(.88,1.018) }
+      46% { transform: translateY(.24px) scale(1.085,.85) }
+      61% { transform: translateY(-.22px) scale(.93,1.014) }
+      74% { transform: scale(1.035,.955) }
+      85% { transform: scale(.99,1.008) }
+    }
+    @keyframes si_beats_echo {
+      0%, 7%, 100% { transform: none }
+      21% { transform: translateY(.4px) scale(1.12,.71) }
+      36% { transform: translateY(-.1px) scale(.96,1.036) }
+      54% { transform: translateY(.28px) scale(1.075,.8) }
+      69% { transform: translateY(-.08px) scale(.97,1.03) }
+      82% { transform: scale(1.022,.953) }
+      92% { transform: scale(.992,1.01) }
+    }
+    .si_beats_top, .si_beats_top > g { transform-origin: 14px 14.5px }
+    .si_beats_base, .si_beats_base > g { transform-origin: 12px 22.3px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_beats_top, svg.si_beats:hover .si_beats_top > g {
+        animation: si_beats_pulse .8s cubic-bezier(.35,0,.25,1)
+      }
+      .si_beats_base, svg.si_beats:hover .si_beats_base > g {
+        animation: si_beats_echo .8s cubic-bezier(.35,0,.25,1)
+      }
+    }
+  </style>
+  <g class="si_beats_top">
+    <g>
+      <path fill="#43B3FF" d="M5.4 1.7H11a6.4 6.4 0 0 1 0 12.8H5a1.1 1.1 0 0 1-1.1-1.1V3.2a1.5 1.5 0 0 1 1.5-1.5Z"/>
+    </g>
+  </g>
+  <g class="si_beats_base">
+    <g>
+      <path fill="#0085F5" d="M4.95 16.5H11c2.91 0 5.46-1.47 6.99-3.71.31-.46.86-.47 1.15-.01a6.2 6.2 0 0 1 .96 3.32 6.2 6.2 0 0 1-6.2 6.2H5.4a1.5 1.5 0 0 1-1.5-1.5v-3.25a1.05 1.05 0 0 1 1.05-1.05Z"/>
+    </g>
+  </g>
+</svg>
