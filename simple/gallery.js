@@ -835,5 +835,6 @@ const simpleIcons = {
 "si_delphi":{"title":"Delphi","slug":"delphi","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Stop"},
 "si_delta":{"title":"Delta","slug":"delta","hex":"003366","source":"https://news.delta.com/delta-air-lines-logos-brand-guidelines","group":5,"jelly":"Send"},
 "si_deluge":{"title":"Deluge","slug":"deluge","hex":"094491","source":"https://github.com/deluge-torrent/deluge/blob/0b5f45b486e8e974ba8a0b1d6e8edcd124fca62a/deluge/ui/data/pixmaps/deluge.svg","license":{"type":"GPL-3.0-only"},"group":5,"jelly":"Mic"},
-"si_denodeploy":{"title":"Deno Deploy","slug":"denodeploy","hex":"002633","source":"https://deno.com/logos/deploy/mark.svg","guidelines":"https://deno.com/brand","group":5,"jelly":"Rocket"}
+"si_denodeploy":{"title":"Deno Deploy","slug":"denodeploy","hex":"002633","source":"https://deno.com/logos/deploy/mark.svg","guidelines":"https://deno.com/brand","group":5,"jelly":"Rocket"},
+"si_denon":{"title":"Denon","slug":"denon","hex":"0B131A","source":"https://www.denon.com","guidelines":"https://www.denon.com/en-us/support/termsofuse.html","group":8,"jelly":"Views"}
 }
