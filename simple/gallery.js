@@ -643,5 +643,6 @@ const simpleIcons = {
 "si_cloudflarepages":{"title":"Cloudflare Pages","slug":"cloudflarepages","hex":"F38020","source":"https://pages.cloudflare.com","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Tools"},
 "si_cloudflareworkers":{"title":"Cloudflare Workers","slug":"cloudflareworkers","hex":"F38020","source":"https://www.cloudflare.com/developer-platform/products/","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Flame"},
 "si_cloudinary":{"title":"Cloudinary","slug":"cloudinary","hex":"3448C5","source":"https://cloudinary.com","group":5,"jelly":"Download"},
-"si_cloudron":{"title":"Cloudron","slug":"cloudron","hex":"03A9F4","source":"https://www.cloudron.io/brand-assets.html","group":5,"jelly":"Connect"}
+"si_cloudron":{"title":"Cloudron","slug":"cloudron","hex":"03A9F4","source":"https://www.cloudron.io/brand-assets.html","group":5,"jelly":"Connect"},
+"si_cloudsmith":{"title":"Cloudsmith","slug":"cloudsmith","hex":"2A6FE1","source":"https://cloudsmith.com/company/brand/","guidelines":"https://cloudsmith.com/company/brand/","group":5,"jelly":"Gem"}
 }
