@@ -412,5 +412,6 @@ const simpleIcons = {
 "si_bat":{"title":"bat","slug":"bat","hex":"31369E","source":"https://github.com/sharkdp/bat/blob/018a4826211b8b486883b720a5daa65eca2d4604/doc/logo-header.svg","group":5,"jelly":"Memory"},
 "si_bata":{"title":"Bata","slug":"bata","hex":"DD282E","source":"https://www.bata.com","group":1,"jelly":"Checkpoint"},
 "si_battledotnet":{"title":"Battle.net","slug":"battledotnet","hex":"4381C3","source":"https://battle.net","group":5,"jelly":"Connect"},
-"si_bazel":{"title":"Bazel","slug":"bazel","hex":"43A047","source":"https://bazel.build","group":4,"jelly":"Check"}
+"si_bazel":{"title":"Bazel","slug":"bazel","hex":"43A047","source":"https://bazel.build","group":4,"jelly":"Check"},
+"si_beatport":{"title":"Beatport","slug":"beatport","hex":"01FF95","source":"https://www.beatport.com","guidelines":"https://support.beatport.com/hc/en-us/articles/4412316336404-Beatport-Logos-and-Images","group":4,"jelly":"Activity"}
 }

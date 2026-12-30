@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_beatport" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_beatport_arm { transform-origin: 9.4px 11.3px }
+    .si_beatport_ring { transform-origin: 14.25px 16.35px }
+    @keyframes si_beatport_cue {
+      0%, 100% { transform: none }
+      16% { transform: rotate(18deg) scale(.96,1.04) }
+      30% { transform: translate(.2px,.55px) rotate(-9deg) scale(1.08,.9) }
+      47% { transform: rotate(8deg) scale(.97,1.04) }
+      61% { transform: translate(.1px,.3px) rotate(-5deg) scale(1.04,.95) }
+      79% { transform: rotate(3deg) scale(.99,1.015) }
+    }
+    @keyframes si_beatport_pulse {
+      0%, 23%, 100% { transform: none }
+      33% { transform: translate(.35px,.35px) rotate(45deg) scale(.86,1.08) rotate(-45deg) }
+      45% { transform: scale(1.11,1.065) }
+      56% { transform: scale(.97) }
+      64% { transform: translate(.2px,.2px) rotate(45deg) scale(.92,1.05) rotate(-45deg) }
+      75% { transform: scale(1.065,1.045) }
+      88% { transform: scale(.98,.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_beatport > .si_beatport_arm,
+      svg.si_beatport:hover .si_beatport_arm > .si_beatport_arm {
+        animation: si_beatport_cue .8s ease-in-out
+      }
+      svg.si_beatport > .si_beatport_ring,
+      svg.si_beatport:hover .si_beatport_ring > .si_beatport_ring {
+        animation: si_beatport_pulse .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="si_beatport_ring">
+    <g class="si_beatport_ring">
+      <circle cx="14.25" cy="16.35" r="4.75" stroke="#00A363" stroke-width="2.8"/>
+    </g>
+  </g>
+  <g class="si_beatport_arm">
+    <g class="si_beatport_arm">
+      <path d="M10.65 3.1V8.2C10.65 9.39 10.17 10.53 9.32 11.38L5.15 15.55" stroke="#08D98B" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
