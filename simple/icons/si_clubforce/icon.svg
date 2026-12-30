@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_clubforce" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_clubforce_press {
+      0%,100% { transform: none }
+      27% { transform: scale(.956,.956) }
+      48% { transform: scale(1.04,.93) }
+      67% { transform: scale(.974,1.035) }
+      85% { transform: scale(1.012,.989) }
+    }
+    @keyframes si_clubforce_lift {
+      0%,100% { transform: none }
+      25% { transform: translate(-1.4px,-1.2px) rotate(-6deg) scale(.89) }
+      46% { transform: translate(.1px,.1px) scale(1.01) }
+      63% { transform: translate(-.33px,-.28px) rotate(-1.5deg) }
+      81% { transform: translate(.04px,.04px) }
+    }
+    @keyframes si_clubforce_lock {
+      0%,7%,100% { transform: none }
+      30% { transform: translate(1.5px,1.35px) rotate(5deg) scale(.87) }
+      49% { transform: translate(-.09px,-.09px) scale(1.01) }
+      68% { transform: translate(.27px,.25px) rotate(1.2deg) }
+      85% { transform: translate(-.03px,-.03px) }
+    }
+    @keyframes si_clubforce_fold {
+      0%,10%,100% { transform: none }
+      33%,45% { transform: scale(.12) }
+      66% { transform: scale(1.09) }
+      82% { transform: scale(.9) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_clubforce_press { --motion: si_clubforce_press 740ms; --pivot: 12px 12px }
+      .si_clubforce_lift { --motion: si_clubforce_lift 740ms; --pivot: 10.7px 9.1px }
+      .si_clubforce_lock { --motion: si_clubforce_lock 760ms; --pivot: 12.6px 12.6px }
+      .si_clubforce_fold { --motion: si_clubforce_fold 800ms; --pivot: 6.2px 5.5px }
+      .si_clubforce_play, .si_clubforce_play > g { transform-origin: var(--pivot) }
+      .si_clubforce_play, svg.si_clubforce:hover .si_clubforce_play > g {
+        animation: var(--motion) cubic-bezier(.4,0,.22,1)
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_clubforce_corner">
+      <path d="M7.12 5.5h8.33q.43 0 .08.27l-2.24 1.7q-.2.15-.44.15H8.6q-.28 0-.28.28v2.96q0 .26-.22.43l-1.59 1.2q-.31.24-.31-.16V6.42q0-.92.92-.92Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_clubforce_play si_clubforce_press">
+    <g>
+      <rect x="1.65" y="1.65" width="20.7" height="20.7" rx="4.6" fill="#4935d5"/>
+      <g class="si_clubforce_play si_clubforce_lift">
+        <g>
+          <g clip-path="url(#si_clubforce_corner)">
+            <rect x="5" y="5" width="12" height="9" fill="#fff"/>
+            <g class="si_clubforce_play si_clubforce_fold">
+              <g>
+                <path fill="#55edb8" d="M4 4h7.1L4 11.1Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_clubforce_play si_clubforce_lock">
+        <g>
+          <path fill="#fff" d="M17.8 7.08v6.79q0 .37-.3.6l-5.11 3.81q-.39.29-.78 0l-4.26-3.19q-.32-.24 0-.49l1.2-.93q.27-.21.54 0L12 15.85l3.15-2.37-3.03-2.11q-.3-.21 0-.43l1.37-1q.24-.18.49 0l1.7 1.19V8.65q0-.27.21-.43l1.59-1.3q.32-.26.32.16Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
