@@ -841,5 +841,6 @@ const simpleIcons = {
 "si_depositphotos":{"title":"Depositphotos","slug":"depositphotos","hex":"000000","source":"https://blog.depositphotos.com","group":8,"jelly":"Camera"},
 "si_derspiegel":{"title":"Der Spiegel","slug":"derspiegel","hex":"E64415","source":"https://www.spiegel.de","group":1,"jelly":"Flame"},
 "si_deutschebahn":{"title":"Deutsche Bahn","slug":"deutschebahn","hex":"F01414","source":"https://www.bahn.de","group":1,"jelly":"Stop"},
-"si_deutschebank":{"title":"Deutsche Bank","slug":"deutschebank","hex":"0018A8","source":"https://www.db.com","group":5,"jelly":"Table"}
+"si_deutschebank":{"title":"Deutsche Bank","slug":"deutschebank","hex":"0018A8","source":"https://www.db.com","group":5,"jelly":"Table"},
+"si_deutschepost":{"title":"Deutsche Post","slug":"deutschepost","hex":"FFCC00","source":"https://www.deutschepost.de","guidelines":"https://www.dpdhl-brands.com/de/dp/logo","group":3,"jelly":"Coin"}
 }
