@@ -1983,5 +1983,6 @@ const gallery = {
   "mi_disc_full": [4, "disc_full"],
   "mi_eject": [4, "eject"],
   "mi_grade": [4, "grade"],
-  "mi_assistant": [4, "assistant"]
+  "mi_assistant": [4, "assistant"],
+  "mi_auto_fix_high": [4, "auto_fix_high"]
 }
