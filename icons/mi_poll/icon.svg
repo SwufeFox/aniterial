@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_poll" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_poll .mi_poll_tile, svg.mi_poll:hover .mi_poll_tile > g {
+      transform-origin: 12px 12px;
+      animation: mi_poll_bounce .8s ease-in-out;
+    }
+    svg.mi_poll .mi_poll_left, svg.mi_poll:hover .mi_poll_left > path {
+      animation: mi_poll_leftVotes .8s ease-in-out;
+    }
+    svg.mi_poll .mi_poll_center, svg.mi_poll:hover .mi_poll_center > path {
+      animation: mi_poll_winner .8s ease-in-out;
+    }
+    svg.mi_poll .mi_poll_right, svg.mi_poll:hover .mi_poll_right > path {
+      animation: mi_poll_rightVotes .8s ease-in-out;
+    }
+    @keyframes mi_poll_bounce {
+      0%, 96%, 100% { transform: scale(1); }
+      10% { transform: scale(1.035,.955); }
+      24% { transform: scale(.98,1.025); }
+      46% { transform: scale(1.045,.94); }
+      64% { transform: scale(.96,1.06); }
+      77% { transform: scale(1.02,.98); }
+      87% { transform: scale(.995,1.008); }
+    }
+    @keyframes mi_poll_leftVotes {
+      0%, 84%, 100% { stroke-dashoffset: 6.3; }
+      21% { stroke-dashoffset: 1.9; }
+      44% { stroke-dashoffset: 8; }
+      64% { stroke-dashoffset: 5.7; }
+      74% { stroke-dashoffset: 6.5; }
+    }
+    @keyframes mi_poll_rightVotes {
+      0%, 9%, 91%, 100% { stroke-dashoffset: 9.3; }
+      38% { stroke-dashoffset: 2.1; }
+      62% { stroke-dashoffset: 9.9; }
+      76% { stroke-dashoffset: 8.9; }
+    }
+    @keyframes mi_poll_winner {
+      0%, 96%, 100% { stroke-dashoffset: 3.3; }
+      22% { stroke-dashoffset: 9.1; }
+      36% { stroke-dashoffset: 7.3; }
+      46% { stroke-dashoffset: 8.3; }
+      65% { stroke-dashoffset: 1.25; }
+      77% { stroke-dashoffset: 4; }
+      87% { stroke-dashoffset: 3.05; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_poll g, svg.mi_poll path { animation: none !important; }
+    }
+  </style>
+  <g class="mi_poll_tile">
+    <g>
+      <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="3.8" fill="#FF602D"/>
+      <g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="12 14">
+        <g class="mi_poll_left" stroke-dashoffset="6.3">
+          <path d="M7.5 16.35V4.35"/>
+        </g>
+        <g class="mi_poll_center" stroke-dashoffset="3.3">
+          <path d="M12 16.35V4.35"/>
+        </g>
+        <g class="mi_poll_right" stroke-dashoffset="9.3">
+          <path d="M16.5 16.35V4.35"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

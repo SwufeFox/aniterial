@@ -2053,5 +2053,6 @@ const gallery = {
   "mi_clear_all": [2, "clear_all"],
   "mi_reorder": [2, "reorder"],
   "mi_segment": [2, "segment"],
-  "mi_assessment": [2, "assessment"]
+  "mi_assessment": [2, "assessment"],
+  "mi_poll": [2, "poll"]
 }
