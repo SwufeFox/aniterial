@@ -355,5 +355,6 @@ const simpleIcons = {
 "si_audiobookshelf":{"title":"Audiobookshelf","slug":"audiobookshelf","hex":"82612C","source":"https://github.com/advplyr/audiobookshelf/blob/0d9d2fa4be9b642f0948e52ddff71ff370fd524d/images/banner.svg","group":2,"jelly":"Archive"},
 "si_audioboom":{"title":"Audioboom","slug":"audioboom","hex":"007CE2","source":"https://audioboom.com/about/brand-guidelines","group":5,"jelly":"Play"},
 "si_audiomack":{"title":"Audiomack","slug":"audiomack","hex":"FFA200","source":"https://styleguide.audiomack.com","group":2,"jelly":"Bolt"},
-"si_aurelia":{"title":"Aurelia","slug":"aurelia","hex":"ED2B88","source":"https://aurelia.io","group":7,"jelly":"Gift"}
+"si_aurelia":{"title":"Aurelia","slug":"aurelia","hex":"ED2B88","source":"https://aurelia.io","group":7,"jelly":"Gift"},
+"si_autentique":{"title":"Autentique","slug":"autentique","hex":"3379F2","source":"https://www.autentique.com.br","group":5,"jelly":"File"}
 }
