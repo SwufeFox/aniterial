@@ -654,5 +654,6 @@ const simpleIcons = {
 "si_cnes":{"title":"CNES","slug":"cnes","hex":"204F8C","source":"https://fr.m.wikipedia.org/wiki/Fichier:Logo_CNES_2017_triangulaire_bleu.png","group":5,"jelly":"Moon"},
 "si_cnet":{"title":"CNET","slug":"cnet","hex":"E71D1D","source":"https://www.cnet.com","group":1,"jelly":"Stop"},
 "si_cnn":{"title":"CNN","slug":"cnn","hex":"CC0000","source":"https://edition.cnn.com","group":1,"jelly":"Branch"},
-"si_coop":{"title":"Co-op","slug":"coop","hex":"00B1E7","source":"https://www.co-operative.coop/media/assets","group":5,"jelly":"More"}
+"si_coop":{"title":"Co-op","slug":"coop","hex":"00B1E7","source":"https://www.co-operative.coop/media/assets","group":5,"jelly":"More"},
+"si_cobalt":{"title":"cobalt","slug":"cobalt","hex":"FFFFFF","source":"https://cobalt.tools","group":8,"jelly":"Chevron"}
 }

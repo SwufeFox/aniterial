@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cobalt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_cobalt_push {
+      0%, 84%, 100% { transform: translateX(0) scale(1) }
+      16% { transform: translateX(-.76px) scale(.8,1.15) }
+      34% { transform: translateX(1.12px) scale(1.04,.84) }
+      52% { transform: translateX(-.29px) scale(.92,1.07) }
+      70% { transform: translateX(.16px) scale(1.015,.98) }
+    }
+    @keyframes si_cobalt_sprint {
+      0%, 100% { transform: translateX(0) scale(1) }
+      16% { transform: translateX(-.28px) scale(1) }
+      34% { transform: translateX(.12px) scale(.82,1.14) }
+      52% { transform: translateX(.86px) scale(1.1,.84) }
+      70% { transform: translateX(-.46px) scale(.94,1.08) }
+      84% { transform: translateX(.21px) scale(1.025,.97) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cobalt_back { transform-origin: 1.6px 12.2px }
+      .si_cobalt_front { transform-origin: 12.6px 12.2px }
+      .si_cobalt_load.si_cobalt_back, svg.si_cobalt:hover .si_cobalt_replay.si_cobalt_back {
+        animation: si_cobalt_push .8s cubic-bezier(.35,0,.24,1)
+      }
+      .si_cobalt_load.si_cobalt_front, svg.si_cobalt:hover .si_cobalt_replay.si_cobalt_front {
+        animation: si_cobalt_sprint .8s cubic-bezier(.35,0,.24,1)
+      }
+      svg.si_cobalt:hover .si_cobalt_load { transform: none !important }
+    }
+  </style>
+  <g class="si_cobalt_load si_cobalt_back">
+    <g class="si_cobalt_replay si_cobalt_back">
+      <path fill="#1968f5" d="M9.56 11.82H12.6V12.86Q12.6 13.36 12.16 13.58L2.56 18.6C2.08 18.85 1.6 18.58 1.6 18.06V16.75Q1.6 16.25 2.04 16.03L9.56 12.2Z"/>
+      <path fill="#309cf9" d="M1.6 5.92C1.6 5.4 2.08 5.12 2.55 5.38L12.18 10.78Q12.6 11.02 12.6 11.52V12.2H9.56L2.02 8.17Q1.6 7.94 1.6 7.48Z"/>
+    </g>
+  </g>
+  <g transform="translate(9.8 0)">
+    <g class="si_cobalt_load si_cobalt_front">
+      <g class="si_cobalt_replay si_cobalt_front">
+        <path fill="#1968f5" d="M9.56 11.82H12.6V12.86Q12.6 13.36 12.16 13.58L2.56 18.6C2.08 18.85 1.6 18.58 1.6 18.06V16.75Q1.6 16.25 2.04 16.03L9.56 12.2Z"/>
+        <path fill="#309cf9" d="M1.6 5.92C1.6 5.4 2.08 5.12 2.55 5.38L12.18 10.78Q12.6 11.02 12.6 11.52V12.2H9.56L2.02 8.17Q1.6 7.94 1.6 7.48Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
