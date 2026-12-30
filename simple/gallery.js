@@ -461,5 +461,6 @@ const simpleIcons = {
 "si_blazor":{"title":"Blazor","slug":"blazor","hex":"512BD4","source":"https://commons.wikimedia.org/wiki/File:Blazor.png","group":5,"jelly":"Reasoning"},
 "si_blender":{"title":"Blender","slug":"blender","hex":"E87D0D","source":"https://www.blender.org/about/logo","guidelines":"https://www.blender.org/about/logo","group":2,"jelly":"Flame"},
 "si_blibli":{"title":"Blibli","slug":"blibli","hex":"0072FF","source":"https://www.blibli.com","group":5,"jelly":"File"},
-"si_blockbench":{"title":"Blockbench","slug":"blockbench","hex":"1E93D9","source":"https://www.blockbench.net/wiki/blockbench/logos","guidelines":"https://www.blockbench.net/wiki/blockbench/logos","group":5,"jelly":"Monitor"}
+"si_blockbench":{"title":"Blockbench","slug":"blockbench","hex":"1E93D9","source":"https://www.blockbench.net/wiki/blockbench/logos","guidelines":"https://www.blockbench.net/wiki/blockbench/logos","group":5,"jelly":"Monitor"},
+"si_blockchaindotcom":{"title":"Blockchain.com","slug":"blockchaindotcom","hex":"121D33","source":"https://www.blockchain.com/en/press","guidelines":"https://www.blockchain.com/en/press","group":5,"jelly":"Gem"}
 }
