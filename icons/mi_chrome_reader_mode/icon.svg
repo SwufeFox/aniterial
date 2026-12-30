@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_chrome_reader_mode" viewBox="0 0 24 24" width="128" height="128" fill="#339CFF">
+  <style>
+    @keyframes mi_chrome_reader_mode_expand {
+      0% { transform: scale(.83,1.02) }
+      11% { transform: scale(.77,1.065) }
+      39% { transform: scale(1.04,.95) }
+      60% { transform: scale(.985,1.018) }
+      81% { transform: scale(1.005,.995) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_chrome_reader_mode_open {
+      0% { transform: scale(.28,.89) }
+      12% { transform: scale(.16,.94) }
+      42% { transform: scale(1.13,1.025) }
+      61% { transform: scale(.96,.99) }
+      80% { transform: scale(1.012,1) }
+      100% { transform: scale(1) }
+    }
+    @keyframes mi_chrome_reader_mode_write {
+      0% { stroke-dashoffset: 6.1px }
+      55% { stroke-dashoffset: 0; transform: scaleX(1.035) }
+      76% { stroke-dashoffset: 0; transform: scaleX(.95) }
+      100% { stroke-dashoffset: 0; transform: scaleX(1) }
+    }
+    .mi_chrome_reader_mode_panel, .mi_chrome_reader_mode_panel > g { transform-origin: 12px 12px }
+    .mi_chrome_reader_mode_page, .mi_chrome_reader_mode_page > g { transform-origin: 20.75px 12px }
+    .mi_chrome_reader_mode_line, .mi_chrome_reader_mode_line > path { transform-origin: 13.25px 12px }
+    .mi_chrome_reader_mode_panel, svg.mi_chrome_reader_mode:hover .mi_chrome_reader_mode_panel > g {
+      animation: mi_chrome_reader_mode_expand .8s ease-in-out
+    }
+    .mi_chrome_reader_mode_page, svg.mi_chrome_reader_mode:hover .mi_chrome_reader_mode_page > g {
+      animation: mi_chrome_reader_mode_open .8s ease-in-out
+    }
+    .mi_chrome_reader_mode_line, svg.mi_chrome_reader_mode:hover .mi_chrome_reader_mode_line > path {
+      animation: mi_chrome_reader_mode_write .4s ease-out var(--mi_chrome_reader_mode_delay) backwards
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_chrome_reader_mode * { animation: none !important }
+    }
+  </style>
+  <g class="mi_chrome_reader_mode_panel">
+    <g>
+      <path d="M5.25 4h13.5c2.5 0 3.75 1.25 3.75 3.75v8.5c0 2.5-1.25 3.75-3.75 3.75H5.25C2.75 20 1.5 18.75 1.5 16.25v-8.5C1.5 5.25 2.75 4 5.25 4Z"/>
+      <g class="mi_chrome_reader_mode_page">
+        <g>
+          <path fill="#FFF" d="M12 5.75h6.75c1.35 0 2 .65 2 2v8.5c0 1.35-.65 2-2 2H12Z"/>
+          <g fill="none" stroke="#339CFF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5.2 8">
+            <g class="mi_chrome_reader_mode_line" style="--mi_chrome_reader_mode_delay:.24s">
+              <path d="M14 9h4.75"/>
+            </g>
+            <g class="mi_chrome_reader_mode_line" style="--mi_chrome_reader_mode_delay:.32s">
+              <path d="M14 12h4.75"/>
+            </g>
+            <g class="mi_chrome_reader_mode_line" style="--mi_chrome_reader_mode_delay:.4s">
+              <path d="M14 15h4.75"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
