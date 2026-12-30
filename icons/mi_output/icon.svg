@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_output" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_output_eject {
+      0%, 100% { transform: none }
+      23% { transform: translateX(-3.7px) scale(.79,1.06) }
+      45% { transform: translateX(1.32px) scale(1.08,.7) }
+      66% { transform: translateX(-.6px) scale(.96,1.04) }
+      83% { transform: translateX(.16px) scale(1.02,.975) }
+    }
+    @keyframes mi_output_follow {
+      0%, 24%, 100% { transform: none }
+      41% { transform: scaleX(1.075) }
+      55% { transform: scaleX(.84) }
+      72% { transform: scaleX(1.045) }
+      88% { transform: scaleX(.988) }
+    }
+    @keyframes mi_output_recoil {
+      0%, 10%, 100% { transform: none }
+      26% { transform: translateX(.15px) scale(1.018,.975) }
+      49% { transform: translateX(-.89px) scale(.99,1.08) }
+      69% { transform: translateX(.25px) scale(1.008,.977) }
+      85% { transform: translateX(-.08px) scale(.998,1.008) }
+    }
+    .mi_output_frame { transform-origin: 3.2px 12px; --mi_output_move: mi_output_recoil }
+    .mi_output_arrow { transform-origin: 20.5px 12px; --mi_output_move: mi_output_eject }
+    .mi_output_shaft { transform-origin: 19.5px 12px; --mi_output_move: mi_output_follow }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_output_start, svg.mi_output:hover .mi_output_replay {
+        animation: var(--mi_output_move) .8s cubic-bezier(.4,0,.3,1);
+      }
+      svg.mi_output:hover .mi_output_start { transform: none !important }
+    }
+  </style>
+  <g class="mi_output_frame mi_output_start">
+    <g class="mi_output_frame mi_output_replay">
+      <path stroke="#0876E3" stroke-width="2.4" d="M20.2 5.6Q20.2 3.5 18.1 3.5H5.5Q3.2 3.5 3.2 5.8V18.2Q3.2 20.5 5.5 20.5H18.1Q20.2 20.5 20.2 18.4"/>
+    </g>
+  </g>
+  <g class="mi_output_arrow mi_output_start" stroke="#339CFF" stroke-width="2.6">
+    <g class="mi_output_arrow mi_output_replay">
+      <g class="mi_output_shaft mi_output_start">
+        <g class="mi_output_shaft mi_output_replay">
+          <path d="M9.45 12H19.5"/>
+        </g>
+      </g>
+      <path d="m16.7 8.2 3.8 3.8-3.8 3.8"/>
+    </g>
+  </g>
+</svg>
