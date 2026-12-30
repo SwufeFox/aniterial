@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cases" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_cases_lift {
+      0%,100% { transform: none }
+      14% { transform: translateY(.05px) scale(1.035,.915) }
+      34% { transform: translate(.48px,-1.3px) scale(.96,.99) }
+      43% { transform: translate(.38px,-1.2px) scale(.99,1) }
+      60% { transform: translateY(.28px) scale(1.045,.91) }
+      75% { transform: translate(.1px,-.49px) scale(.986,1.016) }
+      88% { transform: translateY(.08px) scale(1.01,.986) }
+    }
+    @keyframes mi_cases_follow {
+      0%,14%,100% { transform: none }
+      20% { transform: translateY(.08px) scale(.958,.92) }
+      36% { transform: translate(.27px,-1.04px) scale(.978,1.045) }
+      43% { transform: translate(.33px,-1.16px) scale(.995,1.02) }
+      60% { transform: translateY(.32px) }
+      65% { transform: translateY(.36px) scale(1.06,.91) }
+      77% { transform: translate(.06px,-.39px) scale(.985,1.026) }
+      90% { transform: translateY(.08px) scale(1.01,.985) }
+    }
+    @keyframes mi_cases_grip {
+      0%,100% { transform: none }
+      9% { transform: scale(1.06,.84) }
+      21% { transform: scale(.94,1.18) }
+      38% { transform: scale(1.035,.94) }
+      52% { transform: scale(.98,1.035) }
+      64% { transform: scale(1.05,.83) }
+      79% { transform: scale(.98,1.075) }
+      90% { transform: scale(1.01,.976) }
+    }
+    .mi_cases_rear, .mi_cases_rear > g { transform-origin: 3.5px 20px }
+    .mi_cases_case, .mi_cases_case > g { transform-origin: 5px 18.5px }
+    .mi_cases_handle, .mi_cases_handle > g { transform-origin: 13.75px 5.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_cases_rear, svg.mi_cases:hover .mi_cases_rear > g { animation: mi_cases_follow .8s ease-in-out }
+      .mi_cases_case, svg.mi_cases:hover .mi_cases_case > g { animation: mi_cases_lift .8s ease-in-out }
+      .mi_cases_handle, svg.mi_cases:hover .mi_cases_handle > g { animation: mi_cases_grip .8s ease-in-out }
+      svg.mi_cases:hover .mi_cases_rear, svg.mi_cases:hover .mi_cases_case, svg.mi_cases:hover .mi_cases_handle { animation-duration: 0s }
+    }
+  </style>
+  <g class="mi_cases_rear">
+    <g>
+      <path d="M2.5 9.75v7.15A4.1 4.1 0 0 0 6.6 21H18" fill="none" stroke="#6B37DA" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_cases_case" fill="#977AFF">
+    <g>
+      <g class="mi_cases_handle">
+        <g>
+          <path d="M9.55 6.45V4.4A2.4 2.4 0 0 1 11.95 2h3.6a2.4 2.4 0 0 1 2.4 2.4v2.05h-1.9v-2a.6.6 0 0 0-.6-.6h-3.4a.6.6 0 0 0-.6.6v2Z"/>
+        </g>
+      </g>
+      <rect x="5" y="5.8" width="17.5" height="12.7" rx="3.2"/>
+    </g>
+  </g>
+</svg>
