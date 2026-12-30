@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_datadotai" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_datadotai_stone {
+      transform-origin: 12px 12px;
+      --si_datadotai_motion: si_datadotai_rock 750ms;
+    }
+    .si_datadotai_cut {
+      transform-origin: 12px 10.2px;
+      --si_datadotai_motion: si_datadotai_turn 780ms;
+    }
+    .si_datadotai_glint {
+      transform-origin: 7px 7.25px;
+      --si_datadotai_motion: si_datadotai_flash 800ms;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_datadotai_load, svg.si_datadotai:hover .si_datadotai_replay {
+        animation: var(--si_datadotai_motion) ease-in-out;
+      }
+      svg.si_datadotai:hover .si_datadotai_load { transform: none !important }
+    }
+    @keyframes si_datadotai_rock {
+      0%, 100% { transform: none }
+      16% { transform: translateY(.8px) rotate(-5deg) scale(1.055,.88) }
+      39% { transform: translateY(-.85px) rotate(7deg) scale(.93,1.075) }
+      62% { transform: translateY(.32px) rotate(-3.5deg) scale(1.035,.95) }
+      82% { transform: translateY(-.16px) rotate(1.3deg) scale(.985,1.02) }
+    }
+    @keyframes si_datadotai_turn {
+      0%, 100% { transform: none }
+      22% { transform: skewX(4.5deg) scaleX(.87) }
+      46% { transform: skewX(-4.5deg) scaleX(1.09) }
+      68% { transform: skewX(2deg) scaleX(.95) }
+      86% { transform: skewX(-.8deg) scaleX(1.025) }
+    }
+    @keyframes si_datadotai_flash {
+      0%, 100% { transform: none }
+      10% { transform: translate(.35px,-.35px) scale(1.12) }
+      20% { transform: translate(.8px,-.8px) scale(0) }
+      21% { transform: translate(4px,4.2px) rotate(-12deg) scale(0) }
+      32% { transform: translate(5px,3.25px) rotate(-12deg) scale(1.25) }
+      43% { transform: translate(5.65px,2.4px) rotate(-12deg) scale(0) }
+      44% { transform: translate(9px,-1px) rotate(90deg) scale(0) }
+      56% { transform: translate(10px,0) rotate(90deg) scale(1.14) }
+      70% { transform: translate(10.85px,.85px) rotate(90deg) scale(0) }
+      71% { transform: translate(-.75px,.75px) scale(0) }
+      86% { transform: translate(.12px,-.12px) scale(1.15) }
+      94% { transform: scale(.96) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_datadotai_silhouette">
+      <path d="M9.35 3H14.65Q15.7 3 16.45 3.75L21.85 9.15Q23.15 10.45 21.85 11.75L13.35 20.5Q12 21.9 10.65 20.5L2.15 11.75Q.85 10.45 2.15 9.15L7.55 3.75Q8.3 3 9.35 3Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_datadotai_stone si_datadotai_load">
+    <g class="si_datadotai_stone si_datadotai_replay">
+      <g clip-path="url(#si_datadotai_silhouette)">
+        <path fill="#176FF1" d="M1 2H23V22H1Z"/>
+        <path fill="#2DA9F9" d="M1 2H23V10.2H1Z"/>
+        <g class="si_datadotai_cut si_datadotai_load">
+          <g class="si_datadotai_cut si_datadotai_replay">
+            <path fill="#A0F3FF" d="M8.45 2.7H15.55L12 6.25Z"/>
+            <path fill="#89E7FF" d="M12 6.25L15.95 10.2L12.24 20.02Q12 20.66 11.76 20.02L8.05 10.2Z"/>
+          </g>
+        </g>
+        <g class="si_datadotai_glint si_datadotai_load">
+          <g class="si_datadotai_glint si_datadotai_replay">
+            <path d="M6.1 8.15L7.9 6.35" stroke="white" stroke-width="1.55" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
