@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_arkecosystem" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .si_arkecosystem_tile { transform-origin:12px 12px; --si_arkecosystem_motion:si_arkecosystem_spring }
+    .si_arkecosystem_peak { transform-origin:12px 8.7px; --si_arkecosystem_motion:si_arkecosystem_rise }
+    .si_arkecosystem_core { transform-origin:12px 12.6px; --si_arkecosystem_motion:si_arkecosystem_lift }
+    .si_arkecosystem_bar { transform-origin:12px 16.1px; --si_arkecosystem_motion:si_arkecosystem_recoil }
+    .si_arkecosystem_part > g { transform-origin:inherit }
+    .si_arkecosystem_part, svg.si_arkecosystem:hover .si_arkecosystem_part > g {
+      animation:var(--si_arkecosystem_motion) .8s cubic-bezier(.36,0,.28,1)
+    }
+    @keyframes si_arkecosystem_spring {
+      0%,88%,100% { transform:none }
+      16% { transform:translateY(.86px) scale(1.045,.9) }
+      35% { transform:translateY(-.09px) scale(.963,1.042) }
+      54% { transform:translateY(.24px) scale(1.017,.972) }
+      70% { transform:scale(.994,1.009) }
+    }
+    @keyframes si_arkecosystem_rise {
+      0%,85%,100% { transform:none }
+      15% { transform:scale(1.035,.88) }
+      32% { transform:translateY(-.73px) scale(.965,1.048) }
+      53% { transform:translateY(.12px) scale(1.014,.961) }
+      69% { transform:translateY(-.14px) scale(.994,1.012) }
+    }
+    @keyframes si_arkecosystem_lift {
+      0%,12%,91%,100% { transform:none }
+      23% { transform:translateY(.32px) scale(1.09,.88) }
+      39% { transform:translateY(-.61px) scale(.93,1.1) }
+      58% { transform:translateY(.18px) scale(1.06,.95) }
+      75% { transform:translateY(-.12px) }
+    }
+    @keyframes si_arkecosystem_recoil {
+      0%,14%,97%,100% { transform:none }
+      28% { transform:translateY(.78px) scale(.79,1.09) }
+      46% { transform:translateY(-.26px) scale(1.13,.92) }
+      64% { transform:translateY(.32px) scale(.94,1.035) }
+      80% { transform:translateY(-.08px) scale(1.025,.99) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_arkecosystem_part, svg.si_arkecosystem:hover .si_arkecosystem_part > g { animation:none }
+    }
+  </style>
+  <g class="si_arkecosystem_part si_arkecosystem_tile">
+    <g>
+      <rect x="1.7" y="2.55" width="20.6" height="19.75" rx="4.4" fill="#d90e40"/>
+      <rect x="1.7" y="1.7" width="20.6" height="19.75" rx="4.4" fill="#fa395b"/>
+      <g class="si_arkecosystem_part si_arkecosystem_peak">
+        <g>
+          <path d="M11.65 4.52Q12 3.9 12.35 4.52L20.14 18.24C20.32 18.56 20.07 18.74 19.83 18.45L12.21 8.83Q12 8.56 11.79 8.83L4.17 18.45C3.93 18.74 3.68 18.56 3.86 18.24Z"/>
+        </g>
+      </g>
+      <g class="si_arkecosystem_part si_arkecosystem_core">
+        <g>
+          <path d="M11.81 11.35Q12 11.1 12.19 11.35L13.64 13.16Q13.91 13.52 13.46 13.52H10.54Q10.09 13.52 10.36 13.16Z"/>
+        </g>
+      </g>
+      <g class="si_arkecosystem_part si_arkecosystem_bar">
+        <g>
+          <path d="M9.57 15.2H14.43Q14.65 15.2 14.78 15.38L15.83 16.8Q16.05 17.12 15.64 17.12H8.36Q7.95 17.12 8.17 16.8L9.22 15.38Q9.35 15.2 9.57 15.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
