@@ -766,5 +766,6 @@ const simpleIcons = {
 "si_cryengine":{"title":"CRYENGINE","slug":"cryengine","hex":"000000","source":"https://www.cryengine.com/brand","group":8,"jelly":"Eye"},
 "si_cryptomator":{"title":"Cryptomator","slug":"cryptomator","hex":"49B04A","source":"https://github.com/cryptomator/docs/blob/795a5a414b7e848cbfd4502a4ff63cfdb3adfb15/source/img/logo-mono-white.svg","group":4,"jelly":"Approval"},
 "si_cryptpad":{"title":"CryptPad","slug":"cryptpad","hex":"0087FF","source":"https://cryptpad.org","group":5,"jelly":"Lock"},
-"si_crystal":{"title":"Crystal","slug":"crystal","hex":"000000","source":"https://crystal-lang.org/media/","group":8,"jelly":"Gem"}
+"si_crystal":{"title":"Crystal","slug":"crystal","hex":"000000","source":"https://crystal-lang.org/media/","group":8,"jelly":"Gem"},
+"si_csdn":{"title":"CSDN","slug":"csdn","hex":"FC5531","source":"https://www.csdn.net/company/index.html","group":1,"jelly":"Tools"}
 }
