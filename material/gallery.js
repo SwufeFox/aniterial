@@ -2079,5 +2079,6 @@ const gallery = {
   "mi_point_of_sale": [2, "point_of_sale"],
   "mi_pix": [2, "pix"],
   "mi_publish": [2, "publish"],
-  "mi_published_with_changes": [2, "published_with_changes"]
+  "mi_published_with_changes": [2, "published_with_changes"],
+  "mi_unpublished": [2, "unpublished"]
 }
