@@ -560,5 +560,6 @@ const simpleIcons = {
 "si_cardano":{"title":"Cardano","slug":"cardano","hex":"0133AD","source":"https://cardano.org/brand-assets/","group":5,"jelly":"Connect"},
 "si_cardmarket":{"title":"Cardmarket","slug":"cardmarket","hex":"012169","source":"https://github.com/simple-icons/simple-icons/issues/13380#issuecomment-2993697122","group":5,"jelly":"Sources"},
 "si_carlsberggroup":{"title":"Carlsberg Group","slug":"carlsberggroup","hex":"00321E","source":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","guidelines":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","group":4,"jelly":"Sprout"},
-"si_carrd":{"title":"Carrd","slug":"carrd","hex":"596CAF","source":"https://carrd.co/docs/general/brand-assets","group":5,"jelly":"Code"}
+"si_carrd":{"title":"Carrd","slug":"carrd","hex":"596CAF","source":"https://carrd.co/docs/general/brand-assets","group":5,"jelly":"Code"},
+"si_carrefour":{"title":"Carrefour","slug":"carrefour","hex":"004E9F","source":"https://en.wikipedia.org/wiki/File:Carrefour_logo_no_tag.svg","group":5,"jelly":"Share"}
 }
