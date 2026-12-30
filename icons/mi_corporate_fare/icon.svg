@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_corporate_fare" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_corporate_fare_tower {
+      --mi-cf-motion: mi_corporate_fare_rise 800ms;
+      --mi-cf-pivot: 12.5px 22px;
+    }
+    .mi_corporate_fare_wing {
+      --mi-cf-motion: mi_corporate_fare_extend 800ms;
+      --mi-cf-pivot: 12.5px 22px;
+    }
+    .mi_corporate_fare_window {
+      --mi-cf-motion: mi_corporate_fare_light 310ms var(--mi-cf-delay) backwards;
+    }
+    .mi_corporate_fare_move, svg.mi_corporate_fare:hover .mi_corporate_fare_move > g {
+      transform-origin: var(--mi-cf-pivot);
+      animation: var(--mi-cf-motion) cubic-bezier(.33,0,.22,1);
+    }
+    @keyframes mi_corporate_fare_rise {
+      0% { transform: scale(.94,.82) }
+      11% { transform: scale(1.03,.75) }
+      35% { transform: scale(.965,1.032) }
+      51% { transform: scale(1.018,.945) }
+      67% { transform: scale(.99,1.015) }
+      81% { transform: scale(1.004,.993) }
+      93%,100% { transform: scale(1) }
+    }
+    @keyframes mi_corporate_fare_extend {
+      0%,16% { transform: scale(.72,.76) }
+      27% { transform: scale(.85,.66) }
+      52% { transform: scale(1.04,1.09) }
+      66% { transform: scale(.985,.945) }
+      81% { transform: scale(1.008,1.018) }
+      97%,100% { transform: scale(1) }
+    }
+    @keyframes mi_corporate_fare_light {
+      0% { opacity: .26; transform: scale(.54,.78) }
+      43% { opacity: 1; transform: scale(1.1,1.09) }
+      71% { transform: scale(.96,.96) }
+      95%,100% { opacity: 1; transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_corporate_fare .mi_corporate_fare_move,
+      svg.mi_corporate_fare:hover .mi_corporate_fare_move > g { animation: none }
+    }
+  </style>
+  <g class="mi_corporate_fare_move mi_corporate_fare_wing" fill="#0875EB">
+    <g>
+      <path d="M10.5 6.5H19.6Q22.5 6.5 22.5 9.4V19.1Q22.5 22 19.6 22H10.5Z"/>
+      <path fill="#FFF" d="M11 8.65H19.2Q20.4 8.65 20.4 9.85V18.65Q20.4 19.85 19.2 19.85H11Z"/>
+      <g class="mi_corporate_fare_move mi_corporate_fare_window" style="--mi-cf-pivot:16.45px 12.1px;--mi-cf-delay:490ms">
+        <g><rect x="14.15" y="11" width="4.6" height="2.2" rx="1.05"/></g>
+      </g>
+      <g class="mi_corporate_fare_move mi_corporate_fare_window" style="--mi-cf-pivot:16.45px 16.4px;--mi-cf-delay:418ms">
+        <g><rect x="14.15" y="15.3" width="4.6" height="2.2" rx="1.05"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_corporate_fare_move mi_corporate_fare_tower" fill="#FFF">
+    <g>
+      <path fill="#339CFF" d="M1.5 5Q1.5 2 4.5 2H9.5Q12.5 2 12.5 5V22H4.5Q1.5 22 1.5 19Z"/>
+      <g class="mi_corporate_fare_move mi_corporate_fare_window" style="--mi-cf-pivot:7px 5.4px;--mi-cf-delay:346ms">
+        <g><rect x="3.5" y="4.3" width="7" height="2.2" rx="1"/></g>
+      </g>
+      <g class="mi_corporate_fare_move mi_corporate_fare_window" style="--mi-cf-pivot:7px 9.8px;--mi-cf-delay:274ms">
+        <g><rect x="3.5" y="8.7" width="7" height="2.2" rx="1"/></g>
+      </g>
+      <g class="mi_corporate_fare_move mi_corporate_fare_window" style="--mi-cf-pivot:7px 14.2px;--mi-cf-delay:202ms">
+        <g><rect x="3.5" y="13.1" width="7" height="2.2" rx="1"/></g>
+      </g>
+      <g class="mi_corporate_fare_move mi_corporate_fare_window" style="--mi-cf-pivot:7px 18.6px;--mi-cf-delay:130ms">
+        <g><rect x="3.5" y="17.5" width="7" height="2.2" rx="1"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
