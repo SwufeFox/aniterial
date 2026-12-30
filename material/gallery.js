@@ -2093,5 +2093,6 @@ const gallery = {
   "mi_pan_tool": [1, "pan_tool"],
   "mi_pinch": [1, "pinch"],
   "mi_front_hand": [3, "front_hand"],
-  "mi_waving_hand": [3, "waving_hand"]
+  "mi_waving_hand": [3, "waving_hand"],
+  "mi_check": [1, "check"]
 }

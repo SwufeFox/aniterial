@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_check" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_check_ink, .mi_check_replay {
+      transform-origin: 8.4px 17.5px;
+      stroke-dasharray: 26 30;
+    }
+    .mi_check_ink, svg.mi_check:hover .mi_check_replay {
+      animation: mi_check_write .8s linear, mi_check_bounce .8s ease-in-out;
+    }
+    .mi_check_arm, .mi_check_tip { transform-origin: 8.4px 17.5px }
+    .mi_check_arm, svg.mi_check:hover .mi_check_tip {
+      animation: mi_check_flick .8s ease-in-out;
+    }
+    svg.mi_check:hover .mi_check_ink, svg.mi_check:hover .mi_check_arm {
+      transform: none !important;
+    }
+    @keyframes mi_check_write {
+      0% { stroke-dashoffset: 25.98; stroke-width: 1 }
+      10% { stroke-dashoffset: 24.1; stroke-width: 3.1 }
+      25% { stroke-dashoffset: 19; stroke-width: 3.38 }
+      34% { stroke-dashoffset: 15.6; stroke-width: 3.15 }
+      48% { stroke-dashoffset: 4; stroke-width: 3 }
+      53%, 100% { stroke-dashoffset: 0; stroke-width: 3.1 }
+    }
+    @keyframes mi_check_bounce {
+      0%, 12% { transform: none }
+      29% { transform: translateY(1.25px) scale(1.035,.84) }
+      53% { transform: translateY(-.82px) scale(.99,1.045) }
+      68% { transform: translateY(.42px) scale(1.025,.94) }
+      82% { transform: translateY(-.16px) scale(.997,1.022) }
+      96%, 100% { transform: none }
+    }
+    @keyframes mi_check_flick {
+      0%, 20% { transform: none }
+      40% { transform: skewY(6deg) }
+      56% { transform: skewY(-4deg) }
+      71% { transform: skewY(2deg) }
+      85% { transform: skewY(-.7deg) }
+      98%, 100% { transform: none }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_check .mi_check_ink, svg.mi_check:hover .mi_check_replay,
+      svg.mi_check .mi_check_arm, svg.mi_check:hover .mi_check_tip { animation: none }
+    }
+  </style>
+  <g class="mi_check_ink" fill="none" stroke="#22CA91" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <g class="mi_check_replay">
+      <g class="mi_check_arm">
+        <path class="mi_check_tip" d="M3.45 13.4 7 16.95 C7.78 17.73 9.05 17.73 9.83 16.95 L20.55 6.23"/>
+      </g>
+    </g>
+  </g>
+</svg>
