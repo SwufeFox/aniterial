@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_apachehive">
+  <style>
+    .si_apachehive_base {
+      --si_apachehive_motion: si_apachehive_land;
+      transform-origin: 12px 22.35px;
+    }
+    .si_apachehive_middle {
+      --si_apachehive_motion: si_apachehive_stack;
+      transform-origin: 12px 18.35px;
+    }
+    .si_apachehive_top {
+      --si_apachehive_motion: si_apachehive_press;
+      transform-origin: 12px 14.35px;
+    }
+    .si_apachehive_cell {
+      --si_apachehive_motion: si_apachehive_fill;
+      --si_apachehive_time: .4s;
+      transform-origin: 0 0;
+    }
+    .si_apachehive_auto > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_apachehive_auto, svg.si_apachehive:hover .si_apachehive_auto > g {
+        animation: var(--si_apachehive_motion) var(--si_apachehive_time,.8s) ease-in-out var(--si_apachehive_delay,0s) backwards;
+      }
+    }
+    @keyframes si_apachehive_land {
+      0% { transform: scale(.78,.72) }
+      19% { transform: scale(1.038,.91) }
+      34% { transform: scale(.985,1.01) }
+      51% { transform: scale(1.04,.89) }
+      69% { transform: scale(.985,1.015) }
+      84% { transform: scale(1.008,.985) }
+      100% { transform: none }
+    }
+    @keyframes si_apachehive_stack {
+      0% { transform: translateY(-2px) scale(.63,.68) }
+      24% { transform: translateY(.22px) scale(1.025,.93) }
+      38% { transform: translateY(-.45px) scale(.99,.99) }
+      51% { transform: translateY(.2px) scale(1.01,.96) }
+      72%,100% { transform: none }
+    }
+    @keyframes si_apachehive_press {
+      0%,8% { transform: translateY(-2.7px) scale(.5,.52) }
+      33% { transform: translateY(-1.62px) scale(.98,.89) }
+      50% { transform: translateY(.38px) scale(1.025,.935) }
+      67% { transform: translateY(-.27px) scale(.995,.99) }
+      80% { transform: translateY(.12px) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_apachehive_fill {
+      0% { transform: translateY(-.6px) rotate(-28deg) scale(.18) }
+      44% { transform: rotate(4deg) scale(1.06,.94) }
+      66% { transform: scale(.92,1.04) }
+      85% { transform: scale(1.02,.98) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <path id="si_apachehive_tier" d="M10.55 1.93Q12 1.27 13.45 1.93L20.16 5.09C21.39 5.67 22 6.56 22 7.8V8.55C22 9.75 21.32 10.67 20.13 11.2L13.45 14.03Q12 14.67 10.55 14.03L3.87 11.2C2.68 10.67 2 9.75 2 8.55V7.8C2 6.56 2.61 5.67 3.84 5.09Z"/>
+    <path id="si_apachehive_hex" d="M-.5-2.01Q0-2.25.5-2.01L2.03-1.27Q2.55-1.02 2.55-.45V.45Q2.55 1.02 2.03 1.27L.5 2.01Q0 2.25-.5 2.01L-2.03 1.27Q-2.55 1.02-2.55.45V-.45Q-2.55-1.02-2.03-1.27Z"/>
+  </defs>
+  <g class="si_apachehive_auto si_apachehive_base" fill="#B55706">
+    <g>
+      <use href="#si_apachehive_tier" y="8" fill="#FFBA28"/>
+      <g class="si_apachehive_auto si_apachehive_middle">
+        <g>
+          <use href="#si_apachehive_tier" transform="translate(.78 5.79) scale(.935 1)"/>
+          <use href="#si_apachehive_tier" y="4" fill="#FFC334"/>
+        </g>
+      </g>
+      <g class="si_apachehive_auto si_apachehive_top">
+        <g>
+          <use href="#si_apachehive_tier" transform="translate(.78 1.79) scale(.935 1)"/>
+          <use href="#si_apachehive_tier" fill="#FFCC3F"/>
+          <g transform="translate(12 5)">
+            <g class="si_apachehive_auto si_apachehive_cell" style="--si_apachehive_delay:.24s">
+              <g><use href="#si_apachehive_hex"/></g>
+            </g>
+          </g>
+          <g transform="translate(8.62 9.42)">
+            <g class="si_apachehive_auto si_apachehive_cell" style="--si_apachehive_delay:.32s">
+              <g><use href="#si_apachehive_hex"/></g>
+            </g>
+          </g>
+          <g transform="translate(15.38 9.42)">
+            <g class="si_apachehive_auto si_apachehive_cell" style="--si_apachehive_delay:.4s">
+              <g><use href="#si_apachehive_hex"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
