@@ -676,5 +676,6 @@ const simpleIcons = {
 "si_codeforces":{"title":"Codeforces","slug":"codeforces","hex":"1F8ACB","source":"https://codeforces.com","group":5,"jelly":"Priority"},
 "si_codefresh":{"title":"Codefresh","slug":"codefresh","hex":"08B1AB","source":"https://codefresh.io","group":5,"jelly":"Sprout"},
 "si_codeigniter":{"title":"CodeIgniter","slug":"codeigniter","hex":"EF4223","source":"https://www.codeigniter.com/help/legal","group":1,"jelly":"Flame"},
-"si_codemagic":{"title":"Codemagic","slug":"codemagic","hex":"F45E3F","source":"https://codemagic.io","group":1,"jelly":"Sparkles"}
+"si_codemagic":{"title":"Codemagic","slug":"codemagic","hex":"F45E3F","source":"https://codemagic.io","group":1,"jelly":"Sparkles"},
+"si_codementor":{"title":"Codementor","slug":"codementor","hex":"003648","source":"https://www.codementor.io","group":5,"jelly":"Monitor"}
 }
