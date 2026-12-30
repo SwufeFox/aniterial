@@ -857,5 +857,6 @@ const simpleIcons = {
 "si_dhl":{"title":"DHL","slug":"dhl","hex":"FFCC00","source":"https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html","guidelines":"https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html","group":3,"jelly":"Board"},
 "si_diagramsdotnet":{"title":"diagrams.net","slug":"diagramsdotnet","hex":"F08705","source":"https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg","aliases":{"aka":["draw.io"]},"group":2,"jelly":"Priority"},
 "si_dialogflow":{"title":"Dialogflow","slug":"dialogflow","hex":"FF9800","source":"https://dialogflow.cloud.google.com","group":2,"jelly":"Folder"},
-"si_diaspora":{"title":"Diaspora","slug":"diaspora","hex":"000000","source":"https://wiki.diasporafoundation.org/Branding","group":8,"jelly":"Sparkles"}
+"si_diaspora":{"title":"Diaspora","slug":"diaspora","hex":"000000","source":"https://wiki.diasporafoundation.org/Branding","group":8,"jelly":"Sparkles"},
+"si_dicebear":{"title":"DiceBear","slug":"dicebear","hex":"0284C7","source":"https://github.com/dicebear/brand/blob/f1471839b82900c1b6da4a606d28b319949ebfc9/src/icon.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Monitor"}
 }

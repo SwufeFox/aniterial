@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_dicebear">
+  <style>
+    @keyframes si_dicebear_roll {
+      0%   { transform: translate(-1.85px,1.65px) scale(.84) rotate(-120deg); animation-timing-function: cubic-bezier(.25,.52,.65,1) }
+      29%  { transform: translate(-.45px,-2.2px) scale(.84) rotate(-51deg); animation-timing-function: cubic-bezier(.4,0,.85,.68) }
+      51%  { transform: translate(.58px,1.95px) scale(1.045,.87) rotate(9deg); animation-timing-function: ease-out }
+      69%  { transform: translate(.25px,-.8px) scale(.965,1.006) rotate(-4.8deg) }
+      84%  { transform: translateY(.54px) scale(1.018,.95) rotate(1.8deg) }
+      100% { transform: none }
+    }
+    @keyframes si_dicebear_pip {
+      0%,100% { transform: none }
+      22% { transform: translateY(.22px) scale(.78,.62) }
+      51% { transform: translateY(-.12px) scale(1.04,1.1) }
+      76% { transform: scale(.97,.94) }
+    }
+    @keyframes si_dicebear_one {
+      0%,100% { transform: none }
+      20% { transform: translateY(.45px) scale(.95,.56) }
+      48% { transform: translateY(-.73px) scale(1.18,1.22) }
+      72% { transform: translateY(.19px) scale(1.03,.88) }
+      88% { transform: translateY(-.08px) scale(.99,1.05) }
+    }
+    .si_dicebear_body {
+      --si_dicebear_action: si_dicebear_roll 740ms ease-in-out;
+      --si_dicebear_pivot: 12px 12px
+    }
+    .si_dicebear_dots {
+      --si_dicebear_action: si_dicebear_pip 300ms ease-in-out var(--si_dicebear_delay);
+      --si_dicebear_pivot: 0 0
+    }
+    .si_dicebear_top {
+      --si_dicebear_action: si_dicebear_one 340ms ease-in-out 460ms;
+      --si_dicebear_pivot: 12px 6.8px
+    }
+    .si_dicebear_auto,.si_dicebear_replay { transform-origin: var(--si_dicebear_pivot) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dicebear_auto,svg.si_dicebear:hover .si_dicebear_replay { animation: var(--si_dicebear_action) }
+      svg.si_dicebear:hover .si_dicebear_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_dicebear_shell">
+      <path d="M10.52 1.98C11.44 1.46 12.56 1.46 13.48 1.98L19.87 5.62C20.97 6.24 21.5 7.21 21.5 8.35V15.65C21.5 16.79 20.97 17.76 19.87 18.38L13.48 22.02C12.56 22.54 11.44 22.54 10.52 22.02L4.13 18.38C3.03 17.76 2.5 16.79 2.5 15.65V8.35C2.5 7.21 3.03 6.24 4.13 5.62Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_dicebear_body si_dicebear_auto">
+    <g class="si_dicebear_replay" fill="white">
+      <g clip-path="url(#si_dicebear_shell)">
+        <path fill="#1789f3" d="M0 0H24V24H0Z"/>
+        <path fill="#0962de" d="M12 0H24V24H12Z"/>
+        <path fill="#40aafb" d="M0 0H24V5.4L12 12 0 5.4Z"/>
+      </g>
+      <g class="si_dicebear_dots" style="--si_dicebear_delay:380ms" transform="translate(5.15 11.32)">
+        <g class="si_dicebear_auto"><g class="si_dicebear_replay">
+          <ellipse rx="1.15" ry="1.55" transform="rotate(-30)"/>
+        </g></g>
+      </g>
+      <g class="si_dicebear_dots" style="--si_dicebear_delay:335ms" transform="translate(9.35 17.88)">
+        <g class="si_dicebear_auto"><g class="si_dicebear_replay">
+          <ellipse rx="1.15" ry="1.55" transform="rotate(-30)"/>
+        </g></g>
+      </g>
+      <g class="si_dicebear_dots" style="--si_dicebear_delay:350ms" transform="translate(14.42 18.16)">
+        <g class="si_dicebear_auto"><g class="si_dicebear_replay">
+          <ellipse rx=".96" ry="1.36" transform="rotate(30)"/>
+        </g></g>
+      </g>
+      <g class="si_dicebear_dots" style="--si_dicebear_delay:390ms" transform="translate(16.75 14.6)">
+        <g class="si_dicebear_auto"><g class="si_dicebear_replay">
+          <ellipse rx=".96" ry="1.36" transform="rotate(30)"/>
+        </g></g>
+      </g>
+      <g class="si_dicebear_dots" style="--si_dicebear_delay:430ms" transform="translate(19.08 11.04)">
+        <g class="si_dicebear_auto"><g class="si_dicebear_replay">
+          <ellipse rx=".96" ry="1.36" transform="rotate(30)"/>
+        </g></g>
+      </g>
+      <g class="si_dicebear_top si_dicebear_auto">
+        <g class="si_dicebear_replay"><ellipse cx="12" cy="6.8" rx="2.35" ry="1.52"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
