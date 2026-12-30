@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_square" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_square_turn, .mi_square_replay { transform-origin: 12px 12px }
+    .mi_square_lip, .mi_square_ripple { transform-origin: 12px 20.7px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_square_turn, svg.mi_square:hover .mi_square_replay {
+        animation: mi_square_snap .8s cubic-bezier(.36,0,.42,1)
+      }
+      .mi_square_lip, svg.mi_square:hover .mi_square_ripple {
+        animation: mi_square_wave .8s ease-in-out
+      }
+    }
+    @keyframes mi_square_snap {
+      0%   { transform: translateY(-.6px) rotate(-45deg) scale(.69) }
+      14%  { transform: translateY(.35px) rotate(-54deg) scale(.62) }
+      40%  { transform: translateY(2.2px) rotate(0deg) scale(1.13,.77) }
+      53%  { transform: translateY(-.43px) rotate(7deg) scale(.925,1.045) }
+      66%  { transform: translateY(.54px) rotate(-3.7deg) scale(1.048,.944) }
+      78%  { transform: translateY(-.12px) rotate(1.55deg) scale(.982,1.02) }
+      89%  { transform: translateY(.05px) rotate(-.55deg) scale(1.006,.994) }
+      98%, 100% { transform: none }
+    }
+    @keyframes mi_square_wave {
+      0%, 18% { transform: translateY(0) rotate(0deg) }
+      35% { transform: translateY(.4px) rotate(-4.5deg) }
+      47% { transform: translateY(-1.3px) rotate(4deg) }
+      60% { transform: translateY(.42px) rotate(-2.8deg) }
+      73% { transform: translateY(-.38px) rotate(1.6deg) }
+      86% { transform: translateY(.14px) rotate(-.7deg) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_square_outline">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="2.4"/>
+    </clipPath>
+  </defs>
+  <g class="mi_square_turn">
+    <g class="mi_square_replay">
+      <g clip-path="url(#mi_square_outline)">
+        <path fill="#FF4769" d="M2 2H22V22H2Z"/>
+        <g class="mi_square_lip">
+          <g class="mi_square_ripple">
+            <path fill="#DC3059" d="M0 17.5C2.4 20.35 4 20.7 12 20.7S21.6 20.35 24 17.5V26H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
