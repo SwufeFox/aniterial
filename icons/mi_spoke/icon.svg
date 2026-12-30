@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_spoke" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_spoke_top { --mi_spoke_move: mi_spoke_pulse }
+    .mi_spoke_right { --mi_spoke_move: mi_spoke_echo; --mi_spoke_push: .32px; --mi_spoke_hop: .82px }
+    .mi_spoke_left { --mi_spoke_move: mi_spoke_return; --mi_spoke_push: -.32px; --mi_spoke_hop: -.82px }
+    .mi_spoke_node {
+      transform-origin: 0px 0px;
+      animation: var(--mi_spoke_move) .8s cubic-bezier(.36,0,.24,1);
+    }
+    svg.mi_spoke:hover .mi_spoke_node {
+      animation-name: var(--mi_spoke_move), var(--mi_spoke_move);
+    }
+    @keyframes mi_spoke_pulse {
+      0%, 59%, 100% { transform: none }
+      11% { transform: translateY(1.45px) scale(1.14,.78) }
+      24% { transform: translateY(-.72px) scale(.89,1.09) }
+      37% { transform: translateY(.52px) scale(1.065,.91) }
+      47% { transform: translateY(-.25px) scale(.97,1.04) }
+    }
+    @keyframes mi_spoke_echo {
+      0%, 17%, 76%, 100% { transform: none }
+      28% { transform: translate(var(--mi_spoke_push),1px) scale(1.13,.78) }
+      41% { transform: translate(var(--mi_spoke_hop),-1.8px) scale(.89,1.1) }
+      54% { transform: translateY(.48px) scale(1.065,.91) }
+      64% { transform: translateY(-.34px) scale(.97,1.04) }
+    }
+    @keyframes mi_spoke_return {
+      0%, 34%, 93%, 100% { transform: none }
+      45% { transform: translate(var(--mi_spoke_push),1px) scale(1.13,.78) }
+      58% { transform: translate(var(--mi_spoke_hop),-1.8px) scale(.89,1.1) }
+      71% { transform: translateY(.48px) scale(1.065,.91) }
+      81% { transform: translateY(-.34px) scale(.97,1.04) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_spoke_node { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 6.4)">
+    <g class="mi_spoke_node mi_spoke_top">
+      <circle r="4.5"/>
+      <path fill="#734EE8" d="M-4.05 1.96C-1.9 4.08 1.9 4.08 4.05 1.96A4.5 4.5 0 0 1-4.05 1.96Z"/>
+    </g>
+  </g>
+  <g transform="translate(17.6 17.6)">
+    <g class="mi_spoke_node mi_spoke_right">
+      <circle r="4.5"/>
+      <path fill="#734EE8" d="M-4.05 1.96C-1.9 4.08 1.9 4.08 4.05 1.96A4.5 4.5 0 0 1-4.05 1.96Z"/>
+    </g>
+  </g>
+  <g transform="translate(6.4 17.6)">
+    <g class="mi_spoke_node mi_spoke_left">
+      <circle r="4.5"/>
+      <path fill="#734EE8" d="M-4.05 1.96C-1.9 4.08 1.9 4.08 4.05 1.96A4.5 4.5 0 0 1-4.05 1.96Z"/>
+    </g>
+  </g>
+</svg>
