@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_apachesuperset" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_apachesuperset_left {
+      0%,70%,100% { transform:none }
+      12% { transform:matrix(.85,.15,-.105,1.105,0,0) }
+      29% { transform:matrix(1.035,-.035,.065,.935,0,0) }
+      44% { transform:matrix(.951,.049,-.05,1.05,0,0) }
+      57% { transform:matrix(1.014,-.014,.022,.978,0,0) }
+    }
+    @keyframes si_apachesuperset_right {
+      0%,31%,97%,100% { transform:none }
+      46% { transform:matrix(.85,.15,-.105,1.105,0,0) }
+      62% { transform:matrix(1.035,-.035,.065,.935,0,0) }
+      76% { transform:matrix(.951,.049,-.05,1.05,0,0) }
+      87% { transform:matrix(1.014,-.014,.022,.978,0,0) }
+    }
+    @keyframes si_apachesuperset_shine {
+      from { stroke-dashoffset:var(--si_apachesuperset_start) }
+      to { stroke-dashoffset:var(--si_apachesuperset_end) }
+      0%,8%,92%,100% { stroke-opacity:0 }
+      15%,85% { stroke-opacity:1 }
+    }
+    .si_apachesuperset_l { --si_apachesuperset_spring:si_apachesuperset_left; --si_apachesuperset_start:8; --si_apachesuperset_end:-108 }
+    .si_apachesuperset_r { --si_apachesuperset_spring:si_apachesuperset_right; --si_apachesuperset_start:58; --si_apachesuperset_end:-58 }
+    .si_apachesuperset_bow, svg.si_apachesuperset:hover .si_apachesuperset_bow > g {
+      transform-origin:12px 12px;
+      animation:var(--si_apachesuperset_spring) .8s ease-in-out;
+    }
+    .si_apachesuperset_light, svg.si_apachesuperset:hover .si_apachesuperset_light > g {
+      animation:si_apachesuperset_shine .8s linear;
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_apachesuperset g { animation:none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_apachesuperset_fold" fill="#008DA7" d="M6.75 9.95C7.89 9.95 8.56 10.76 9.8 12L11.1 13.3 13.3 11.1 11.5 9.3C10.23 8.05 8.61 7.68 6.75 8.05Z"/>
+    <path id="si_apachesuperset_curl" fill="#2BB8F2" d="M11.5 9.3C10.12 7.96 8.74 6.8 6.75 6.8C3.7 6.8 1.55 9.05 1.55 12S3.7 17.2 6.75 17.2C8.88 17.2 10.34 15.86 12 14.2L13.3 12.9 11.1 10.7 9.8 12C8.56 13.24 7.89 14.05 6.75 14.05C5.53 14.05 4.75 13.21 4.75 12S5.53 9.95 6.75 9.95C8.43 8.54 10.16 8.43 11.5 9.3Z"/>
+    <path id="si_apachesuperset_glint" pathLength="50" fill="none" stroke="#A1FFF6" stroke-width="1.05" stroke-linecap="round" stroke-dasharray="8 120" d="M12 12L10.6 10.6C9.13 9.13 8.1 8.37 6.75 8.37C4.65 8.37 3.15 9.95 3.15 12S4.65 15.63 6.75 15.63C8.1 15.63 9.13 14.87 10.6 13.4L12 12"/>
+  </defs>
+  <g class="si_apachesuperset_bow si_apachesuperset_l">
+    <g><use href="#si_apachesuperset_fold"/></g>
+  </g>
+  <g class="si_apachesuperset_bow si_apachesuperset_r">
+    <g><use href="#si_apachesuperset_fold" transform="rotate(180 12 12)"/></g>
+  </g>
+  <g class="si_apachesuperset_bow si_apachesuperset_l">
+    <g><use href="#si_apachesuperset_curl"/></g>
+  </g>
+  <g class="si_apachesuperset_bow si_apachesuperset_r">
+    <g><use href="#si_apachesuperset_curl" transform="rotate(180 12 12)"/></g>
+  </g>
+  <g stroke-opacity="0">
+    <g class="si_apachesuperset_bow si_apachesuperset_l">
+      <g>
+        <g class="si_apachesuperset_light"><g><use href="#si_apachesuperset_glint"/></g></g>
+      </g>
+    </g>
+    <g class="si_apachesuperset_bow si_apachesuperset_r">
+      <g>
+        <g class="si_apachesuperset_light"><g><use href="#si_apachesuperset_glint" transform="translate(24 0) scale(-1 1)"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>

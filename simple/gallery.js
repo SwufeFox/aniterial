@@ -282,5 +282,6 @@ const simpleIcons = {
 "si_apacherocketmq":{"title":"Apache RocketMQ","slug":"apacherocketmq","hex":"D77310","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"},
 "si_apachesolr":{"title":"Apache Solr","slug":"apachesolr","hex":"D9411E","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Priority"},
 "si_apachespark":{"title":"Apache Spark","slug":"apachespark","hex":"E25A1C","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"},
-"si_apachestorm":{"title":"Apache Storm","slug":"apachestorm","hex":"225593","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Share"}
+"si_apachestorm":{"title":"Apache Storm","slug":"apachestorm","hex":"225593","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Share"},
+"si_apachesuperset":{"title":"Apache Superset","slug":"apachesuperset","hex":"20A6C9","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks/","license":{"type":"Apache-2.0"},"group":5,"jelly":"Link"}
 }
