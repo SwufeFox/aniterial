@@ -382,5 +382,6 @@ const simpleIcons = {
 "si_awwwards":{"title":"Awwwards","slug":"awwwards","hex":"222222","source":"https://www.awwwards.com","group":8,"jelly":"Columns"},
 "si_axios":{"title":"Axios","slug":"axios","hex":"5A29E4","source":"https://github.com/axios/axios-docs/blob/ba35d67160f94419c1b0292831cd1a4b378adb42/assets/logo.svg","group":6,"jelly":"Expand"},
 "si_axisbank":{"title":"Axis Bank","slug":"axisbank","hex":"971A4D","source":"https://www.axisbank.com/shareholders-corner/shareholders-information/annual-reports","group":7,"jelly":"Like"},
-"si_bandrautomation":{"title":"B&R Automation","slug":"bandrautomation","hex":"FF8800","source":"https://www.br-automation.com","group":2,"jelly":"Priority"}
+"si_bandrautomation":{"title":"B&R Automation","slug":"bandrautomation","hex":"FF8800","source":"https://www.br-automation.com","group":2,"jelly":"Priority"},
+"si_b4x":{"title":"B4X","slug":"b4x","hex":"14AECB","source":"https://www.b4x.com/android/forum/threads/b4x-svg-icon-for-simpleicons-library.163853/#post-1004900","group":5,"jelly":"Link"}
 }
