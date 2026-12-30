@@ -492,5 +492,6 @@ const simpleIcons = {
 "si_bosch":{"title":"Bosch","slug":"bosch","hex":"EA0016","source":"https://www.bosch.de","group":1,"jelly":"Target"},
 "si_bose":{"title":"Bose","slug":"bose","hex":"000000","source":"https://www.bose.com","guidelines":"https://www.bose.com/legal/terms-of-use","group":8,"jelly":"Views"},
 "si_botblecms":{"title":"Botble CMS","slug":"botblecms","hex":"205081","source":"https://botble.com","group":5,"jelly":"Connect"},
-"si_boulanger":{"title":"boulanger","slug":"boulanger","hex":"FD5300","source":"https://www.boulanger.com","group":2,"jelly":"Timer"}
+"si_boulanger":{"title":"boulanger","slug":"boulanger","hex":"FD5300","source":"https://www.boulanger.com","group":2,"jelly":"Timer"},
+"si_bower":{"title":"Bower","slug":"bower","hex":"EF5734","source":"https://bower.io/docs/about/#brand","group":1,"jelly":"Tools"}
 }
