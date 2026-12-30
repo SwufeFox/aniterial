@@ -117,5 +117,6 @@ const simpleIcons = {
 "si_3m":{"title":"3M","slug":"3m","hex":"FF0000","source":"https://www.3m.com","group":1,"jelly":"Stop"},
 "si_42":{"title":"42","slug":"42","hex":"000000","source":"https://www.42network.org","group":8,"jelly":"Code"},
 "si_4chan":{"title":"4chan","slug":"4chan","hex":"006600","source":"https://www.4chan.org","group":4,"jelly":"Sprout"},
-"si_4d":{"title":"4D","slug":"4d","hex":"004088","source":"https://www.4d.com","group":5,"jelly":"Monitor"}
+"si_4d":{"title":"4D","slug":"4d","hex":"004088","source":"https://www.4d.com","group":5,"jelly":"Monitor"},
+"si_500px":{"title":"500px","slug":"500px","hex":"222222","source":"https://500px.com","group":8,"jelly":"Camera"}
 }
