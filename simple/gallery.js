@@ -62,5 +62,6 @@ const simpleIcons = {
 "si_qq":{"title":"QQ","slug":"qq","hex":"1EBAFC","source":"https://en.wikipedia.org/wiki/File:Tencent_QQ.svg","guidelines":"https://qq.design/brand/BrandDesign/Logo","group":5,"jelly":"Send"},
 "si_baidu":{"title":"Baidu","slug":"baidu","hex":"2932E1","source":"https://www.baidu.com","group":5,"jelly":"Connect"},
 "si_taobao":{"title":"Taobao","slug":"taobao","hex":"E94F20","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Flame"},
-"si_kuaishou":{"title":"Kuaishou","slug":"kuaishou","hex":"FF4906","source":"https://www.kuaishou.com/official/material-lib","guidelines":"https://www.kuaishou.com/official/material-lib","group":2,"jelly":"Flame"}
+"si_kuaishou":{"title":"Kuaishou","slug":"kuaishou","hex":"FF4906","source":"https://www.kuaishou.com/official/material-lib","guidelines":"https://www.kuaishou.com/official/material-lib","group":2,"jelly":"Flame"},
+"si_alibabacloud":{"title":"Alibaba Cloud","slug":"alibabacloud","hex":"FF6A00","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Flame"}
 }
