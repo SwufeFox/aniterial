@@ -329,5 +329,6 @@ const simpleIcons = {
 "si_artstation":{"title":"ArtStation","slug":"artstation","hex":"13AFF0","source":"https://www.artstation.com/about/logo","group":5,"jelly":"Send"},
 "si_arxiv":{"title":"arXiv","slug":"arxiv","hex":"B31B1B","source":"https://arxiv.org","guidelines":"https://arxiv.org/about/brand","group":1,"jelly":"Close"},
 "si_asahilinux":{"title":"Asahi Linux","slug":"asahilinux","hex":"A61200","source":"https://github.com/AsahiLinux/artwork/blob/292637c9658c1491ddc1128fb6134aec01d904dd/logos/svg/AsahiLinux_logomark_mono.svg","group":1,"jelly":"Flame"},
-"si_asana":{"title":"Asana","slug":"asana","hex":"F06A6A","source":"https://asana.com/brand","guidelines":"https://asana.com/brand","group":1,"jelly":"Group"}
+"si_asana":{"title":"Asana","slug":"asana","hex":"F06A6A","source":"https://asana.com/brand","guidelines":"https://asana.com/brand","group":1,"jelly":"Group"},
+"si_asciidoctor":{"title":"Asciidoctor","slug":"asciidoctor","hex":"E40046","source":"https://github.com/asciidoctor/brand/blob/b9cf5e276616f4770c4f1227e646e7daee0cbf24/logo/logo-fill-bw.svg","group":7,"jelly":"Checkpoint"}
 }

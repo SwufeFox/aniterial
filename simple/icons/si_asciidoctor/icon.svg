@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_asciidoctor" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_asciidoctor_press {
+      0%, 43%, 96%, 100% { transform: scale(1) }
+      10% { transform: scale(1.035,.93) }
+      24% { transform: scale(.978,1.032) }
+      54% { transform: scale(1.023,.965) }
+      68% { transform: scale(.987,1.018) }
+      82% { transform: scale(1.006,.994) }
+    }
+    @keyframes si_asciidoctor_wave {
+      0%, 96%, 100% { transform: translate(0) rotate(0deg) }
+      17% { transform: translate(-2px,.7px) rotate(-4deg) }
+      39% { transform: translate(2.1px,-.36px) rotate(5deg) }
+      59% { transform: translate(-1.5px,.6px) rotate(-6deg) }
+      77% { transform: translate(.8px,-.25px) rotate(3deg) }
+    }
+    @keyframes si_asciidoctor_foot {
+      0% { stroke-dashoffset: 85 }
+      12%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_asciidoctor_write {
+      0%, 13% { stroke-dashoffset: 105 }
+      29% { stroke-dashoffset: 68 }
+      54%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_asciidoctor_upper {
+      0%, 49% { stroke-dashoffset: 105 }
+      65% { stroke-dashoffset: 0; transform: translateX(.31px) }
+      75%, 100% { stroke-dashoffset: 0; transform: translateX(0) }
+    }
+    @keyframes si_asciidoctor_lower {
+      0%, 61% { stroke-dashoffset: 105 }
+      78% { stroke-dashoffset: 0; transform: translateX(.45px) }
+      87% { stroke-dashoffset: 0; transform: translateX(-.11px) }
+      96%, 100% { stroke-dashoffset: 0; transform: translateX(0) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_asciidoctor_sheet, svg.si_asciidoctor:hover .si_asciidoctor_sheet > g {
+        transform-origin: 12px 12px; animation: si_asciidoctor_press .8s ease-in-out
+      }
+      .si_asciidoctor_tide, svg.si_asciidoctor:hover .si_asciidoctor_tide > g {
+        transform-origin: 12px 20px; animation: si_asciidoctor_wave .8s ease-in-out
+      }
+      .si_asciidoctor_leg, svg.si_asciidoctor:hover .si_asciidoctor_leg > g {
+        animation: si_asciidoctor_foot .8s ease-out
+      }
+      .si_asciidoctor_peak, svg.si_asciidoctor:hover .si_asciidoctor_peak > g {
+        animation: si_asciidoctor_write .8s cubic-bezier(.34,.1,.55,1)
+      }
+      .si_asciidoctor_first, svg.si_asciidoctor:hover .si_asciidoctor_first > g {
+        animation: si_asciidoctor_upper .8s ease-out
+      }
+      .si_asciidoctor_second, svg.si_asciidoctor:hover .si_asciidoctor_second > g {
+        animation: si_asciidoctor_lower .8s ease-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_asciidoctor_page"><rect x="1.5" y="1.5" width="21" height="21" rx="5.15"/></clipPath>
+  </defs>
+  <g class="si_asciidoctor_sheet"><g>
+    <g clip-path="url(#si_asciidoctor_page)">
+      <path fill="#dc0745" d="M0 0H24V24H0Z"/>
+      <g class="si_asciidoctor_tide"><g>
+        <path fill="#ff496a" d="M-5 23C-1 21 1.8 18.4 6.4 18.95S15.6 23.2 23 18.3L29 16V29H-5Z"/>
+      </g></g>
+    </g>
+    <g fill="none" stroke="#fff" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="102 110">
+      <g class="si_asciidoctor_leg"><g>
+        <path pathLength="100" d="M7.35 17.35 8.6 14.45"/>
+      </g></g>
+      <g class="si_asciidoctor_peak"><g>
+        <path pathLength="100" d="M9.9 11.45 12.6 5.1 17.85 17.35"/>
+      </g></g>
+      <g class="si_asciidoctor_first"><g>
+        <path pathLength="100" d="M6.55 11.45H11.9"/>
+      </g></g>
+      <g class="si_asciidoctor_second"><g>
+        <path pathLength="100" d="M5.35 14.45H10.7"/>
+      </g></g>
+    </g>
+  </g></g>
+</svg>
