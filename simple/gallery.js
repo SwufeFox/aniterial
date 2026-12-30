@@ -4,5 +4,6 @@ const simpleIcons = {
 "si_youtube":{"title":"YouTube","slug":"youtube","hex":"FF0000","source":"https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors","guidelines":"https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors","group":1,"jelly":"Stop"},
 "si_google":{"title":"Google","slug":"google","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com","guidelines":"https://about.google/brand-resource-center/brand-elements/","aliases":{"loc":{"ko-KR":"구글"}},"group":5,"jelly":"Connect"},
 "si_git":{"title":"Git","slug":"git","hex":"F03C2E","source":"https://git-scm.com/community/logos","license":{"type":"CC-BY-3.0"},"group":1,"jelly":"Flame"},
-"si_cloudflare":{"title":"Cloudflare","slug":"cloudflare","hex":"F38020","source":"https://www.cloudflare.com/logo/","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Coin"}
+"si_cloudflare":{"title":"Cloudflare","slug":"cloudflare","hex":"F38020","source":"https://www.cloudflare.com/logo/","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Coin"},
+"si_spotify":{"title":"Spotify","slug":"spotify","hex":"1ED760","source":"https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo","guidelines":"https://developer.spotify.com/documentation/general/design-and-branding/#using-our-logo","group":4,"jelly":"Activity"}
 }
