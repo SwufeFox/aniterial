@@ -596,5 +596,6 @@ const simpleIcons = {
 "si_checkmk":{"title":"Checkmk","slug":"checkmk","hex":"15D1A0","source":"https://checkmk.com","group":4,"jelly":"Upload"},
 "si_chedraui":{"title":"Chedraui","slug":"chedraui","hex":"E0832F","source":"https://www.chedraui.com.mx","group":2,"jelly":"Tools"},
 "si_cheerio":{"title":"Cheerio","slug":"cheerio","hex":"E88C1F","source":"https://github.com/cheeriojs/cheerio/blob/60b538772c34f2dd93e9c62e410b2751d0a69ff3/website/static/img/orange-c.svg","license":{"type":"MIT"},"group":2,"jelly":"Tag"},
-"si_chef":{"title":"Chef","slug":"chef","hex":"F09820","source":"https://www.chef.io","group":2,"jelly":"Timer"}
+"si_chef":{"title":"Chef","slug":"chef","hex":"F09820","source":"https://www.chef.io","group":2,"jelly":"Timer"},
+"si_chemex":{"title":"Chemex","slug":"chemex","hex":"4D2B1A","source":"https://vtlogo.com/chemex-coffeemaker-vector-logo-svg/","group":2,"jelly":"Code"}
 }
