@@ -1944,5 +1944,6 @@ const gallery = {
   "mi_perm_identity": [3, "perm_identity"],
   "mi_attribution": [3, "attribution"],
   "mi_add_reaction": [3, "add_reaction"],
-  "mi_recommend": [3, "recommend"]
+  "mi_recommend": [3, "recommend"],
+  "mi_handshake": [3, "handshake"]
 }
