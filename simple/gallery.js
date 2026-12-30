@@ -816,5 +816,6 @@ const simpleIcons = {
 "si_dazn":{"title":"DAZN","slug":"dazn","hex":"F8F8F5","source":"https://media.dazn.com/en/assets/","group":8,"jelly":"Monitor"},
 "si_dbeaver":{"title":"DBeaver","slug":"dbeaver","hex":"382923","source":"https://dbeaver.com","group":2,"jelly":"Database"},
 "si_dblp":{"title":"dblp","slug":"dblp","hex":"004F9F","source":"https://dblp.org","group":5,"jelly":"Knowledge"},
-"si_dcentertainment":{"title":"DC Entertainment","slug":"dcentertainment","hex":"0078F0","source":"https://www.readdc.com","group":5,"jelly":"Table"}
+"si_dcentertainment":{"title":"DC Entertainment","slug":"dcentertainment","hex":"0078F0","source":"https://www.readdc.com","group":5,"jelly":"Table"},
+"si_delonghi":{"title":"De'Longhi","slug":"delonghi","hex":"072240","source":"https://www.delonghi.com","group":5,"jelly":"Table"}
 }
