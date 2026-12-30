@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_nearby_error" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_nearby_error_frame { --motion:mi_nearby_error_wave; transform-origin:11.45px 12px }
+    .mi_nearby_error_core { --motion:mi_nearby_error_ping; transform-origin:11.45px 12px }
+    .mi_nearby_error_stem { --motion:mi_nearby_error_jump; transform-origin:21.1px 17px }
+    .mi_nearby_error_dot { --motion:mi_nearby_error_bounce; transform-origin:21.1px 20.3px }
+    .mi_nearby_error > g > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_nearby_error > g, svg.mi_nearby_error:hover > g > g {
+        animation:var(--motion) .8s cubic-bezier(.33,0,.24,1)
+      }
+    }
+    @keyframes mi_nearby_error_ping {
+      0%,75%,100% { transform:none }
+      12% { transform:scale(.65,.77) }
+      25% { transform:translateX(.28px) scale(1.13,1.08) }
+      40% { transform:scale(.85,.93) }
+      55% { transform:scale(1.04) }
+    }
+    @keyframes mi_nearby_error_wave {
+      0%,10%,87%,100% { transform:none }
+      23% { transform:scale(.945,.97) }
+      39% { transform:translateX(-.12px) scale(1.045,1.07) }
+      55% { transform:scale(.97,.95) }
+      69% { transform:scale(1.01,1.02) }
+    }
+    @keyframes mi_nearby_error_jump {
+      0%,26%,90%,100% { transform:none }
+      35% { transform:translateX(.2px) scale(1.13,.71) }
+      48% { transform:translate(.4px,-1.85px) scale(.91,1.16) }
+      64% { transform:translateY(.25px) scale(1.09,.88) }
+      76% { transform:translateY(-.38px) scale(.97,1.04) }
+    }
+    @keyframes mi_nearby_error_bounce {
+      0%,35%,96%,100% { transform:none }
+      45% { transform:translateY(.52px) scale(1.11,.82) }
+      55% { transform:translateY(-1px) scale(.91,1.1) }
+      69% { transform:translateY(.55px) scale(1.13,.84) }
+      82% { transform:translateY(-.18px) scale(.97,1.05) }
+    }
+  </style>
+  <g class="mi_nearby_error_frame">
+    <g>
+      <path fill="none" stroke="#FF4769" stroke-width="2.5" stroke-linecap="round"
+        d="M16.95 8.25 12.35 3.65Q11.45 2.75 10.55 3.65L3.1 11.1Q2.2 12 3.1 12.9L10.55 20.35Q11.45 21.25 12.35 20.35L16.95 15.75"/>
+    </g>
+  </g>
+  <g class="mi_nearby_error_core">
+    <g>
+      <path fill="#FF4769" d="M10.65 8.65C11.09 8.21 11.81 8.21 12.25 8.65L14.8 11.2C15.24 11.64 15.24 12.36 14.8 12.8L12.25 15.35C11.81 15.79 11.09 15.79 10.65 15.35L8.1 12.8C7.66 12.36 7.66 11.64 8.1 11.2Z"/>
+    </g>
+  </g>
+  <g class="mi_nearby_error_stem">
+    <g><rect fill="#977AFF" x="19.8" y="8.45" width="2.6" height="8.55" rx="1.3"/></g>
+  </g>
+  <g class="mi_nearby_error_dot">
+    <g><circle fill="#977AFF" cx="21.1" cy="20.3" r="1.42"/></g>
+  </g>
+</svg>
