@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_breaker" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_breaker_break {
+      0%,100% { transform:rotate(0deg) scale(1) }
+      18% { transform:rotate(-13deg) scale(1.025,.90) }
+      48% { transform:rotate(24deg) scale(.955,1.035) }
+      73% { transform:rotate(-5deg) scale(1.018,.98) }
+      88% { transform:rotate(1.5deg) scale(.995,1.005) }
+    }
+    @keyframes si_breaker_surge {
+      0%,100% { transform:rotate(0deg) }
+      21% { transform:rotate(-12deg) }
+      53% { transform:rotate(15deg) }
+      78% { transform:rotate(-4deg) }
+    }
+    .si_breaker_shell,.si_breaker_shell_replay { transform-origin:12px 12px }
+    .si_breaker_stream,.si_breaker_stream_replay { transform-origin:13.35px 14.9px }
+    .si_breaker_shell,svg.si_breaker:hover .si_breaker_shell_replay {
+      animation:si_breaker_break 750ms ease-in-out
+    }
+    .si_breaker_stream,svg.si_breaker:hover .si_breaker_stream_replay {
+      animation:si_breaker_surge 640ms ease-in-out var(--si_breaker_lag,0ms)
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_breaker g { animation:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_breaker_wave">
+      <path d="M12 1.55C17.73 1.55 22.32 5.25 22.32 10.27
+        C22.32 13.18 20.22 15.53 17.62 15.53
+        C16.54 15.53 15.96 15.13 15.66 14.19
+        C15.34 13.17 14.46 12.5 13.35 12.5
+        A2.4 2.4 0 0 0 10.95 14.9
+        C10.95 16.27 11.96 17.13 13.48 17.4
+        C15.4 17.74 17.47 17.69 19.35 17.28
+        C20.36 17.06 20.96 18.12 20.25 18.95
+        C18.37 21.13 15.37 22.45 12 22.45
+        C6.23 22.45 1.68 17.77 1.68 12
+        S6.23 1.55 12 1.55Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_breaker_shell">
+    <g class="si_breaker_shell_replay">
+      <g clip-path="url(#si_breaker_wave)" fill="#55CEFF">
+        <path fill="#2460ED" d="M0 0H24V24H0Z"/>
+        <g class="si_breaker_stream">
+          <g class="si_breaker_stream_replay">
+            <path d="M-3 7.57C4.98 2.95 15.49 6.05 15.49 14.9H14.2
+              C13.66 9.36 4.87 7.25 -3 14.65Z"/>
+          </g>
+        </g>
+        <g class="si_breaker_stream" style="--si_breaker_lag:80ms">
+          <g class="si_breaker_stream_replay">
+            <path d="M3.35 22.1C3.06 16.69 8.49 11.78 13.35 12.64L12.1 13.46
+              C9.1 14.62 6.8 19.38 8.83 25.2H3.35Z"/>
+          </g>
+        </g>
+        <g class="si_breaker_stream" style="--si_breaker_lag:160ms">
+          <g class="si_breaker_stream_replay">
+            <path d="M12.05 13.68C8.37 15.78 10.18 21.98 15.71 24.09
+              H22.84V19.79C17.51 21.58 11.43 18.28 11.19 14.9Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
