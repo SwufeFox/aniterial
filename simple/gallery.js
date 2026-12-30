@@ -649,5 +649,6 @@ const simpleIcons = {
 "si_clubforce":{"title":"Clubforce","slug":"clubforce","hex":"191176","source":"https://clubforce.com/media-centre","guidelines":"https://clubforce.com/media-centre","group":5,"jelly":"Approval"},
 "si_clubhouse":{"title":"Clubhouse","slug":"clubhouse","hex":"FFE450","source":"https://www.clubhouse.com/press","group":3,"jelly":"Sun"},
 "si_clyp":{"title":"Clyp","slug":"clyp","hex":"3CBDB1","source":"https://clyp.it","group":5,"jelly":"Activity"},
-"si_cmake":{"title":"CMake","slug":"cmake","hex":"064F8C","source":"https://www.kitware.com/platforms/","group":5,"jelly":"Gem"}
+"si_cmake":{"title":"CMake","slug":"cmake","hex":"064F8C","source":"https://www.kitware.com/platforms/","group":5,"jelly":"Gem"},
+"si_cncf":{"title":"CNCF","slug":"cncf","hex":"231F20","source":"https://github.com/cncf/artwork/blob/d2ed716cc0769e6c65d2e58f9a503fca02b60a56/examples/other.md#cncf-logos","guidelines":"https://www.cncf.io/brand-guidelines/","group":8,"jelly":"Expand"}
 }
