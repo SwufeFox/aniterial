@@ -921,5 +921,6 @@ const simpleIcons = {
 "si_duplicati":{"title":"Duplicati","slug":"duplicati","hex":"1E3A8A","source":"https://duplicati.com","group":5,"jelly":"Copy"},
 "si_dvc":{"title":"DVC","slug":"dvc","hex":"13ADC7","source":"https://iterative.ai/brand/","guidelines":"https://iterative.ai/brand/","aliases":{"aka":["Data Version Control"]},"group":5,"jelly":"Activity"},
 "si_dwm":{"title":"dwm","slug":"dwm","hex":"1177AA","source":"https://dwm.suckless.org","group":5,"jelly":"Monitor"},
-"si_dynatrace":{"title":"Dynatrace","slug":"dynatrace","hex":"1496FF","source":"https://www.dynatrace.com/company/press-kit/","group":5,"jelly":"Gem"}
+"si_dynatrace":{"title":"Dynatrace","slug":"dynatrace","hex":"1496FF","source":"https://www.dynatrace.com/company/press-kit/","group":5,"jelly":"Gem"},
+"si_edotleclerc":{"title":"E.Leclerc","slug":"edotleclerc","hex":"0066CC","source":"https://www.e.leclerc/assets/images/sue-logo.svg","group":5,"jelly":"Status"}
 }

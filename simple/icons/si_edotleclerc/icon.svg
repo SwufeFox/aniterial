@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_edotleclerc" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_edotleclerc_rise {
+      0% {transform:translate(-1.8px,1.7px) scale(.7,.55)}
+      23% {transform:translate(-1.5px,-.28px) scale(.78,.92)}
+      46% {transform:translate(.04px,-.11px) scale(.98,1.025)}
+      63% {transform:translate(.26px,.42px) scale(1.04,.9)}
+      81% {transform:translate(-.08px,-.08px) scale(.98,1.02)}
+      100% {transform:none}
+    }
+    @keyframes si_edotleclerc_spring {
+      0%,13% {transform:none}
+      30% {transform:translateY(.56px) rotate(-5deg) scale(1.05,.83)}
+      48% {transform:translateY(-.36px) rotate(4deg) scale(.95,1.065)}
+      66% {transform:translateY(.22px) rotate(-2deg) scale(1.02,.93)}
+      83% {transform:translateY(-.1px) rotate(1deg) scale(.99,1.02)}
+      100% {transform:none}
+    }
+    @keyframes si_edotleclerc_sweep {
+      0% {transform:rotate(-102deg)}
+      18% {transform:rotate(-91deg)}
+      61% {transform:rotate(15deg)}
+      80% {transform:rotate(-5deg)}
+      92% {transform:rotate(1.5deg)}
+      100% {transform:none}
+    }
+    .si_edotleclerc_sun {--si_edotleclerc_motion:si_edotleclerc_rise 740ms;transform-origin:13.15px 10.9px}
+    .si_edotleclerc_l {--si_edotleclerc_motion:si_edotleclerc_spring 760ms;transform-origin:12px 12px}
+    .si_edotleclerc_arc {--si_edotleclerc_motion:si_edotleclerc_sweep 800ms;transform-origin:12px 12px}
+    .si_edotleclerc_part > g {transform-origin:inherit}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_edotleclerc_part,svg.si_edotleclerc:hover .si_edotleclerc_part > g {
+        animation:var(--si_edotleclerc_motion) cubic-bezier(.35,0,.25,1)
+      }
+      svg.si_edotleclerc:hover .si_edotleclerc_part {transform:none!important}
+    }
+  </style>
+  <circle cx="12" cy="12" r="9.45" fill="#fff"/>
+  <g class="si_edotleclerc_part si_edotleclerc_sun">
+    <g><circle cx="13.15" cy="10.9" r="5.2" fill="#ff8312"/></g>
+  </g>
+  <g class="si_edotleclerc_part si_edotleclerc_l">
+    <g>
+      <path fill="#0766c9" stroke="#fff" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke"
+        d="M7.78 7.65H11.32Q12 7.65 12 8.33V8.98Q12 9.54 11.46 9.64Q10.9 9.74 10.9 10.38V15.26H12.42C13.21 15.26 13.52 14.89 13.78 14.24Q13.99 13.72 14.55 13.72H15.02Q15.7 13.72 15.7 14.4V16.64Q15.7 17.36 14.98 17.36H7.98Q7.28 17.36 7.28 16.66V16.02Q7.28 15.52 7.72 15.32Q8.16 15.12 8.16 14.52V10.38Q8.16 9.74 7.63 9.64Q7.1 9.54 7.1 8.98V8.33Q7.1 7.65 7.78 7.65Z"/>
+    </g>
+  </g>
+  <circle cx="12" cy="12" r="9.45" fill="none" stroke="#0878df" stroke-width="2.1"/>
+  <g class="si_edotleclerc_part si_edotleclerc_arc">
+    <g>
+      <path d="M2.82 9.75A9.45 9.45 0 0 1 11.52 2.56" fill="none" stroke="#1cd8c3" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
