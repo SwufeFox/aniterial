@@ -15,5 +15,6 @@ const simpleIcons = {
 "si_notion":{"title":"Notion","slug":"notion","hex":"000000","source":"https://www.notion.so","group":8,"jelly":"Board"},
 "si_tailwindcss":{"title":"Tailwind CSS","slug":"tailwindcss","hex":"06B6D4","source":"https://tailwindcss.com/brand","guidelines":"https://tailwindcss.com/brand","group":5,"jelly":"Reply"},
 "si_html5":{"title":"HTML5","slug":"html5","hex":"E34F26","source":"https://www.w3.org/html/logo/","group":1,"jelly":"Flame"},
-"si_css":{"title":"CSS","slug":"css","hex":"663399","source":"https://github.com/CSS-Next/logo.css/blob/bacc20878227204b283c68a6b935f8279e06b0cd/css.svg","guidelines":"https://github.com/CSS-Next/logo.css","group":6,"jelly":"Code"}
+"si_css":{"title":"CSS","slug":"css","hex":"663399","source":"https://github.com/CSS-Next/logo.css/blob/bacc20878227204b283c68a6b935f8279e06b0cd/css.svg","guidelines":"https://github.com/CSS-Next/logo.css","group":6,"jelly":"Code"},
+"si_npm":{"title":"npm","slug":"npm","hex":"CB3837","source":"https://www.npmjs.com","guidelines":"https://docs.npmjs.com/policies/logos-and-usage","group":1,"jelly":"Stop"}
 }
