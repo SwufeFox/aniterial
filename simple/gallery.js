@@ -497,5 +497,6 @@ const simpleIcons = {
 "si_box":{"title":"Box","slug":"box","hex":"0061D5","source":"https://www.box.com/en-gb/about-us/press","guidelines":"https://www.box.com/en-gb/about-us/press","group":5,"jelly":"Link"},
 "si_boxysvg":{"title":"Boxy SVG","slug":"boxysvg","hex":"3584E3","source":"https://boxy-svg.com/ideas/7/app-icon-redesign#comment-1953","group":5,"jelly":"Gem"},
 "si_braintree":{"title":"Braintree","slug":"braintree","hex":"000000","source":"https://www.braintreepayments.com/press","group":8,"jelly":"Sidebar"},
-"si_braintrust":{"title":"Braintrust","slug":"braintrust","hex":"000000","source":"https://github.com/simple-icons/simple-icons/issues/13497#issuecomment-2992162934","group":8,"jelly":"Reasoning"}
+"si_braintrust":{"title":"Braintrust","slug":"braintrust","hex":"000000","source":"https://github.com/simple-icons/simple-icons/issues/13497#issuecomment-2992162934","group":8,"jelly":"Reasoning"},
+"si_brandfetch":{"title":"Brandfetch","slug":"brandfetch","hex":"0084FF","source":"https://brandfetch.com/brandfetch.com","guidelines":"https://brandfetch.com/brandfetch.com","group":5,"jelly":"ArrowRight"}
 }
