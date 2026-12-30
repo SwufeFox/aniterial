@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_conveyor_belt" width="128" height="128" viewBox="0 0 24 24" fill="#007D68">
+  <style>
+    .mi_conveyor_belt_box { --mi_conveyor_belt_motion:mi_conveyor_belt_deliver; transform-origin:15.5px 13px }
+    .mi_conveyor_belt_short { --mi_conveyor_belt_motion:mi_conveyor_belt_zip; transform-origin:8.5px 6.5px }
+    .mi_conveyor_belt_long { --mi_conveyor_belt_motion:mi_conveyor_belt_trail; transform-origin:8.5px 10px }
+    .mi_conveyor_belt_track { --mi_conveyor_belt_motion:mi_conveyor_belt_catch; transform-origin:12px 21px }
+    .mi_conveyor_belt > g > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_conveyor_belt > g, svg.mi_conveyor_belt:hover > g > g {
+        animation:var(--mi_conveyor_belt_motion) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_conveyor_belt_deliver {
+      0%,95%,100% { transform:none }
+      16% { transform:translate(-2.3px,.18px) scale(.97,.91); animation-timing-function:cubic-bezier(.4,0,.3,1) }
+      40% { transform:translate(1.08px,-.9px) scale(1.05,.97) }
+      54% { transform:translate(.43px,.4px) scale(1.08,.87) }
+      68% { transform:translate(-.22px,-.32px) scale(.97,1.05) }
+      82% { transform:translate(.08px,.08px) scale(1.015,.98) }
+    }
+    @keyframes mi_conveyor_belt_zip {
+      0%,89%,100% { transform:none }
+      16% { transform:translateX(-2.35px) scaleX(.68) }
+      39% { transform:translateX(-.75px) scaleX(1.24) }
+      51% { transform:translate(.55px,-.38px) scaleX(.83) }
+      64% { transform:translate(-.28px,.25px) scaleX(1.1) }
+      77% { transform:translate(.1px,-.1px) scaleX(.96) }
+    }
+    @keyframes mi_conveyor_belt_trail {
+      0%,96%,100% { transform:none }
+      16% { transform:translateX(-2.35px) scaleX(.63) }
+      36% { transform:translateX(-1px) scaleX(.86) }
+      46% { transform:translateX(.37px) scaleX(1.09) }
+      58% { transform:translate(.48px,.42px) scaleX(.76) }
+      71% { transform:translate(-.2px,-.23px) scaleX(1.03) }
+      84% { transform:translate(.08px,.08px) scaleX(.96) }
+    }
+    @keyframes mi_conveyor_belt_catch {
+      0%,94%,100% { transform:none }
+      18% { transform:scale(1.016,.94) }
+      41% { transform:scale(.985,1.035) }
+      57% { transform:scale(1.032,.89) }
+      70% { transform:scale(.99,1.046) }
+      83% { transform:scale(1.005,.98) }
+    }
+  </style>
+  <g class="mi_conveyor_belt_short">
+    <g><rect x="4.5" y="5.5" width="4" height="2" rx="1"/></g>
+  </g>
+  <g class="mi_conveyor_belt_long">
+    <g><rect x="2" y="9" width="6.5" height="2" rx="1"/></g>
+  </g>
+  <g class="mi_conveyor_belt_box">
+    <g>
+      <rect x="10.5" y="3" width="10" height="10" rx="2.45" fill="#22CA91"/>
+      <rect x="12.75" y="5.75" width="5.5" height="1.9" rx=".95" fill="#fff"/>
+    </g>
+  </g>
+  <g class="mi_conveyor_belt_track">
+    <g>
+      <path fill-rule="evenodd" d="M4.5 15H19.5a3 3 0 0 1 0 6H4.5a3 3 0 0 1 0-6ZM4.5 17H19.5a1 1 0 0 1 0 2H4.5a1 1 0 0 1 0-2Z"/>
+    </g>
+  </g>
+</svg>
