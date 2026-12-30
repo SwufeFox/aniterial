@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_artifacthub" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_artifacthub_ring,.si_artifacthub_facet { transform-origin:12px 12px }
+    @keyframes si_artifacthub_spring {
+      0%,97%,100% { transform:none }
+      13% { transform:rotate(-5deg) scale(1.08,.86) }
+      31% { transform:rotate(6deg) scale(.94,1.055) }
+      53% { transform:rotate(2deg) scale(1.02,.97) }
+      73% { transform:rotate(-4deg) scale(1.055,.925) }
+      86% { transform:rotate(1.6deg) scale(.98,1.028) }
+    }
+    @keyframes si_artifacthub_orbit {
+      0% { transform:rotate(0deg) }
+      13% { transform:rotate(-10deg); animation-timing-function:cubic-bezier(.48,0,.24,1) }
+      74% { transform:rotate(371deg) }
+      87% { transform:rotate(357deg) }
+      97%,100% { transform:rotate(360deg) }
+    }
+    @keyframes si_artifacthub_glide {
+      0%,12% { stroke-dashoffset:0 }
+      19% { stroke-dashoffset:1.5; animation-timing-function:cubic-bezier(.48,0,.24,1) }
+      82% { stroke-dashoffset:-103 }
+      91% { stroke-dashoffset:-99.4 }
+      98%,100% { stroke-dashoffset:-100 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_artifacthub_ring,svg.si_artifacthub:hover .si_artifacthub_ring > g {
+        animation:si_artifacthub_spring .8s ease-in-out;
+        transform-origin:12px 12px
+      }
+      .si_artifacthub_facet,svg.si_artifacthub:hover .si_artifacthub_facet > g {
+        animation:si_artifacthub_orbit .8s ease-in-out;
+        transform-origin:12px 12px
+      }
+      .si_artifacthub_glint,svg.si_artifacthub:hover .si_artifacthub_glint > g {
+        animation:si_artifacthub_glide .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_artifacthub_band">
+      <path clip-rule="evenodd" d="M10.55 1.9Q12 1.08 13.45 1.9L20 5.62C20.9 6.13 21.45 7.08 21.45 8.12V15.88C21.45 16.92 20.9 17.87 20 18.38L13.45 22.1Q12 22.92 10.55 22.1L4 18.38C3.1 17.87 2.55 16.92 2.55 15.88V8.12C2.55 7.08 3.1 6.13 4 5.62Z
+        M11.5 4.48Q12 4.2 12.5 4.48L18.25 7.75Q18.75 8.03 18.75 8.61V15.39Q18.75 15.97 18.25 16.25L12.5 19.52Q12 19.8 11.5 19.52L5.75 16.25Q5.25 15.97 5.25 15.39V8.61Q5.25 8.03 5.75 7.75Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_artifacthub_ring">
+    <g>
+      <g clip-path="url(#si_artifacthub_band)">
+        <path fill="#1689f6" d="M0 0H24V24H0Z"/>
+        <g class="si_artifacthub_facet">
+          <g>
+            <path fill="#56c8ff" d="M12 12L-4 4V-4H28V4Z"/>
+          </g>
+        </g>
+        <g class="si_artifacthub_glint">
+          <g>
+            <path fill="none" stroke="#fff" stroke-width="1.04" stroke-linecap="round" pathLength="100" stroke-dasharray="5.2 94.8"
+              d="M6 6.05L11.05 3.18Q12 2.64 12.95 3.18L19.15 6.7Q20.1 7.24 20.1 8.34V15.66Q20.1 16.76 19.15 17.3L12.95 20.82Q12 21.36 11.05 20.82L4.85 17.3Q3.9 16.76 3.9 15.66V8.34Q3.9 7.24 4.85 6.7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
