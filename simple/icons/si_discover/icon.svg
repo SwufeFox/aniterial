@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_discover" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Discover">
+  <style>
+    .si_discover_orb,.si_discover_orb > g,.si_discover_dawn,.si_discover_dawn > g { transform-origin:3.95px 17.5px }
+    .si_discover_d,.si_discover_d > g { transform-origin:4px 6.5px }
+    .si_discover_v,.si_discover_v > g { transform-origin:9.75px 17.5px }
+    .si_discover_orb,svg.si_discover:hover .si_discover_orb > g { animation:si_discover_leap 760ms ease-in-out }
+    .si_discover_dawn,svg.si_discover:hover .si_discover_dawn > g { animation:si_discover_rise 800ms ease-in-out }
+    .si_discover_d,svg.si_discover:hover .si_discover_d > g { animation:si_discover_lift 640ms ease-in-out }
+    .si_discover_v,svg.si_discover:hover .si_discover_v > g { animation:si_discover_echo 750ms ease-in-out }
+    svg.si_discover:hover .si_discover_auto { transform:none!important }
+    @keyframes si_discover_leap {
+      0%,100% { transform:none }
+      12% { transform:translate(-.14px,.7px) scale(1.1,.76); animation-timing-function:ease-out }
+      39% { transform:translate(-.42px,-2.94px) scale(.86,1.06); animation-timing-function:ease-in }
+      62% { transform:translate(-.12px,.56px) scale(1.09,.81) }
+      77% { transform:translate(-.14px,-.53px) scale(.96,1.045) }
+      90% { transform:translateY(.12px) scale(1.015,.96) }
+    }
+    @keyframes si_discover_rise {
+      0%,100% { transform:none }
+      14% { transform:translateY(1.65px) rotate(-16deg) }
+      45% { transform:translateY(-1.19px) rotate(19deg) }
+      65% { transform:translateY(.73px) rotate(-11deg) }
+      81% { transform:translateY(-.28px) rotate(5deg) }
+      93% { transform:translateY(.08px) rotate(-2deg) }
+    }
+    @keyframes si_discover_lift {
+      0%,31%,100% { transform:none }
+      52% { transform:translateY(-1.46px) scale(.97,1.05) }
+      71% { transform:translateY(.32px) scale(1,.92) }
+      86% { transform:translateY(-.16px) }
+    }
+    @keyframes si_discover_echo {
+      0%,58%,100% { transform:none }
+      66% { transform:translateY(.38px) scaleY(.89) }
+      79% { transform:translateY(-1.04px) scale(.96,1.045) }
+      91% { transform:translateY(.16px) scaleY(.96) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_discover .si_discover_auto,svg.si_discover .si_discover_auto > g { animation:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_discover_disk">
+      <circle cx="3.95" cy="17.5" r="2.85"/>
+    </clipPath>
+  </defs>
+  <g fill="none" stroke="#f14219" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75">
+    <g class="si_discover_auto si_discover_d">
+      <g>
+        <path d="M2.07 3.87H3.42C5.14 3.87 5.98 4.94 5.98 6.5S5.14 9.13 3.42 9.13H2.07Z"/>
+      </g>
+    </g>
+    <path d="M9 3.87V9.13" stroke-width="1.83"/>
+    <path d="M15.32 4.21C14.21 3.4 12.04 3.58 12.04 5.04C12.04 6.94 15.46 6.05 15.46 7.99C15.46 9.55 13.16 9.68 11.99 8.75" stroke-width="1.62"/>
+    <path d="M21.94 4.38C20.64 3.16 18.35 3.98 18.35 6.5S20.64 9.84 21.94 8.62"/>
+    <g class="si_discover_auto si_discover_v">
+      <g>
+        <path d="M8.2 14.72 9.77 20.28 11.34 14.72" stroke-width="1.54"/>
+      </g>
+    </g>
+    <path d="M16.19 14.76H14.08V20.24H16.19M14.08 17.5H15.92" stroke-width="1.52"/>
+    <path d="M19.02 20.25V14.75H20.52C22.58 14.75 22.58 17.96 20.52 17.96H19.02M20.4 17.96 22.1 20.25" stroke-width="1.55"/>
+  </g>
+  <g class="si_discover_auto si_discover_orb">
+    <g>
+      <g clip-path="url(#si_discover_disk)">
+        <path fill="#ff6000" d="M.9 14.4H7V20.6H.9Z"/>
+        <g class="si_discover_auto si_discover_dawn">
+          <g>
+            <circle fill="#ffca40" cx="3.95" cy="19.55" r="2.48"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
