@@ -404,5 +404,6 @@ const simpleIcons = {
 "si_barclays":{"title":"Barclays","slug":"barclays","hex":"00AEEF","source":"https://home.barclays","group":5,"jelly":"Send"},
 "si_baremetrics":{"title":"Baremetrics","slug":"baremetrics","hex":"6078FF","source":"https://baremetrics.com","group":5,"jelly":"Views"},
 "si_barmenia":{"title":"Barmenia","slug":"barmenia","hex":"009FE3","source":"https://barmenia.de","group":5,"jelly":"Home"},
-"si_baseui":{"title":"Base UI","slug":"baseui","hex":"EDEDED","source":"https://base-ui.com","group":8,"jelly":"Model"}
+"si_baseui":{"title":"Base UI","slug":"baseui","hex":"EDEDED","source":"https://base-ui.com","group":8,"jelly":"Model"},
+"si_basecamp":{"title":"Basecamp","slug":"basecamp","hex":"1D2D35","source":"https://basecamp.com/about/press","group":5,"jelly":"Sprout"}
 }
