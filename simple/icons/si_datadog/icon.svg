@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128" class="si_datadog">
+  <style>
+    .si_datadog_tile { --si_datadog_move:si_datadog_bounce; transform-origin:12px 12px }
+    .si_datadog_trace { --si_datadog_move:si_datadog_plot }
+    .si_datadog_dot { --si_datadog_move:si_datadog_sample; transform-origin:17px 7.9px }
+    .si_datadog_halo { --si_datadog_move:si_datadog_ping; transform-origin:17px 7.9px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_datadog_auto, svg.si_datadog:hover .si_datadog_replay {
+        animation:var(--si_datadog_move) .8s cubic-bezier(.34,0,.36,1)
+      }
+      svg.si_datadog:hover .si_datadog_auto {
+        transform:none!important; stroke-dashoffset:0!important
+      }
+    }
+    @keyframes si_datadog_bounce {
+      0%,94%,100% { transform:none }
+      10% { transform:rotate(6deg) scale(1.04,.91) }
+      26% { transform:rotate(-2deg) scale(.98,1.03) }
+      39% { transform:rotate(4deg) scale(1.03,.95) }
+      60% { transform:rotate(-4deg) scale(.99,1.025) }
+      77% { transform:rotate(1.5deg) scale(1.012,.985) }
+    }
+    @keyframes si_datadog_plot {
+      0%,8% { stroke-dashoffset:20 }
+      26% { stroke-dashoffset:13.78 }
+      39% { stroke-dashoffset:9.31 }
+      60% { stroke-dashoffset:1.96 }
+      72%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_datadog_sample {
+      0%,8% { transform:translate(-12px,7.5px) scale(.79) }
+      26% { transform:translate(-7.6px,3.1px) scale(.95) }
+      39% { transform:translate(-4.2px,6px) scale(.84) }
+      60% { transform:translate(0,0) scale(1.25) }
+      74% { transform:scale(.91) }
+      88% { transform:scale(1.04) }
+      100% { transform:none }
+    }
+    @keyframes si_datadog_ping {
+      0%,55% { transform:scale(0) }
+      70% { transform:scale(1.24) }
+      84% { transform:scale(.88) }
+      100% { transform:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_datadog_bounds">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="3.2"/>
+    </clipPath>
+  </defs>
+  <g class="si_datadog_tile si_datadog_auto">
+    <g class="si_datadog_tile si_datadog_replay">
+      <g transform="rotate(-9 12 12)" clip-path="url(#si_datadog_bounds)">
+        <path fill="#9576ff" d="M1 1H23V23H1Z"/>
+        <path fill="#6e35ce" d="M1 19.4 9.4 11 12.8 13.9 17 7.9H23V23H1Z"/>
+        <g class="si_datadog_halo si_datadog_auto">
+          <g class="si_datadog_halo si_datadog_replay">
+            <circle cx="17" cy="7.9" r="3" fill="#c3a7ff"/>
+          </g>
+        </g>
+        <g fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke="#c3a7ff" d="M5 15.4 9.4 11 12.8 13.9 17 7.9"/>
+          <g class="si_datadog_trace si_datadog_auto">
+            <g class="si_datadog_trace si_datadog_replay">
+              <path stroke="white" stroke-dasharray="20 24" d="M5 15.4 9.4 11 12.8 13.9 17 7.9"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_datadog_dot si_datadog_auto">
+          <g class="si_datadog_dot si_datadog_replay">
+            <circle fill="white" cx="17" cy="7.9" r="1.62"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

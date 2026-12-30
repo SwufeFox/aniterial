@@ -802,5 +802,6 @@ const simpleIcons = {
 "si_dassaultsystemes":{"title":"Dassault Systèmes","slug":"dassaultsystemes","hex":"005386","source":"https://www.3ds.com","aliases":{"dup":[{"title":"SolidWorks","hex":"D81E1A"}]},"group":5,"jelly":"Globe"},
 "si_datadotai":{"title":"data.ai","slug":"datadotai","hex":"000000","source":"https://www.data.ai/en/about/press/","group":8,"jelly":"Gem"},
 "si_databricks":{"title":"Databricks","slug":"databricks","hex":"FF3621","source":"https://www.databricks.com","guidelines":"https://brand.databricks.com/Styleguide/Guide/","group":1,"jelly":"Priority"},
-"si_datacamp":{"title":"DataCamp","slug":"datacamp","hex":"03EF62","source":"https://www.datacamp.com","group":4,"jelly":"Repost"}
+"si_datacamp":{"title":"DataCamp","slug":"datacamp","hex":"03EF62","source":"https://www.datacamp.com","group":4,"jelly":"Repost"},
+"si_datadog":{"title":"Datadog","slug":"datadog","hex":"632CA6","source":"https://www.datadoghq.com/about/resources","guidelines":"https://www.datadoghq.com/about/resources/","group":6,"jelly":"Memory"}
 }
