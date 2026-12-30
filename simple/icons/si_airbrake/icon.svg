@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_airbrake">
+  <style>
+    .si_airbrake_left { --si_airbrake_motion: si_airbrake_clamp; transform-origin: 4px 21.8px }
+    .si_airbrake_right { --si_airbrake_motion: si_airbrake_stop; transform-origin: 20px 21.8px }
+    .si_airbrake_bar { --si_airbrake_motion: si_airbrake_flex; transform-origin: 8px 15.6px }
+    .si_airbrake_glint { --si_airbrake_motion: si_airbrake_slide; transform-origin: 8.5px 6.35px }
+    .si_airbrake_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_airbrake_part, svg.si_airbrake:hover .si_airbrake_part > g {
+        animation: var(--si_airbrake_motion) .8s cubic-bezier(.35,0,.24,1)
+      }
+    }
+    @keyframes si_airbrake_clamp {
+      0%, 88%, 100% { transform: none }
+      18% { transform: translateX(-.34px) rotate(-5deg) scaleY(.98) }
+      37% { transform: scaleY(.9) }
+      55% { transform: translateX(-.12px) rotate(-1.6deg) scaleY(1.025) }
+      71% { transform: scaleY(.985) }
+    }
+    @keyframes si_airbrake_stop {
+      0%, 90%, 100% { transform: none }
+      21% { transform: translateX(.34px) rotate(5deg) scaleY(.98) }
+      38% { transform: scaleY(.9) }
+      56% { transform: translateX(.12px) rotate(1.6deg) scaleY(1.025) }
+      72% { transform: scaleY(.985) }
+    }
+    @keyframes si_airbrake_flex {
+      0%, 9%, 94%, 100% { transform: none }
+      28% { transform: rotate(-9deg) scale(.83,1.05) }
+      44% { transform: rotate(8deg) scale(1.025,.91) }
+      62% { transform: rotate(-4deg) scale(.95,1.04) }
+      79% { transform: rotate(1.5deg) }
+    }
+    @keyframes si_airbrake_slide {
+      0%, 14%, 91%, 100% { transform: none }
+      31% { transform: translate(.2px,-.55px) scale(.92) }
+      50% { transform: translate(-.54px,1.45px) scale(1.12) }
+      69% { transform: translate(.1px,-.28px) }
+    }
+  </style>
+  <g class="si_airbrake_part si_airbrake_left">
+    <g>
+      <g class="si_airbrake_part si_airbrake_bar">
+        <g>
+          <path fill="#FFA21A" d="M6.8 13.5Q9.9 14.2 12.58 13.98Q13.1 13.94 13.28 14.47L14 16.63Q14.2 17.25 13.55 17.32Q10.14 17.65 6.3 16.94Z"/>
+        </g>
+      </g>
+      <path fill="#FFC339" d="M1.63 20.25 7.95 3.31Q8.36 2.2 9.48 2.2Q9.98 2.2 10.02 2.78C10.12 4.42 10.45 5.31 10.74 6.24Q10.93 6.86 10.69 7.55L6.6 20.72Q6.26 21.8 5.11 21.8H2.73C1.86 21.8 1.31 21.1 1.63 20.25Z"/>
+      <g class="si_airbrake_part si_airbrake_glint">
+        <g>
+          <path d="M8.98 5.16 8.09 7.55" fill="none" stroke="#FFF1A5" stroke-width="1.28" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_airbrake_part si_airbrake_right">
+    <g>
+      <path fill="#FF811D" d="M12.25 2.2H14.41Q15.58 2.2 16 3.32L22.37 20.25C22.69 21.1 22.14 21.8 21.27 21.8H18.74Q17.56 21.8 17.2 20.69L11.55 3.24Q11.22 2.2 12.25 2.2Z"/>
+    </g>
+  </g>
+</svg>
