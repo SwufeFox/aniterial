@@ -930,5 +930,6 @@ const simpleIcons = {
 "si_easyeda":{"title":"EasyEDA","slug":"easyeda","hex":"1765F6","source":"https://easyeda.com","aliases":{"loc":{"zh-CN":"嘉立创EDA"}},"group":5,"jelly":"Connect"},
 "si_easyjet":{"title":"easyJet","slug":"easyjet","hex":"FF6600","source":"https://www.easyjet.com","group":2,"jelly":"Tag"},
 "si_ebay":{"title":"eBay","slug":"ebay","hex":"E53238","source":"https://go.developer.ebay.com/logos","group":1,"jelly":"Group"},
-"si_ebox":{"title":"EBOX","slug":"ebox","hex":"BE2323","source":"https://www.ebox.ca","group":1,"jelly":"Gift"}
+"si_ebox":{"title":"EBOX","slug":"ebox","hex":"BE2323","source":"https://www.ebox.ca","group":1,"jelly":"Gift"},
+"si_eclipseadoptium":{"title":"Eclipse Adoptium","slug":"eclipseadoptium","hex":"FF1464","source":"https://www.eclipse.org/org/artwork/","guidelines":"https://www.eclipse.org/legal/logo_guidelines.php","group":7,"jelly":"Like"}
 }
