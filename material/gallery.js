@@ -2144,5 +2144,6 @@ const gallery = {
   "mi_upgrade": [1, "upgrade"],
   "mi_auto_mode": [1, "auto_mode"],
   "mi_change_circle": [1, "change_circle"],
-  "mi_restart_alt": [1, "restart_alt"]
+  "mi_restart_alt": [1, "restart_alt"],
+  "mi_mode_standby": [1, "mode_standby"]
 }
