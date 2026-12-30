@@ -2141,5 +2141,6 @@ const gallery = {
   "mi_input": [1, "input"],
   "mi_output": [1, "output"],
   "mi_read_more": [1, "read_more"],
-  "mi_upgrade": [1, "upgrade"]
+  "mi_upgrade": [1, "upgrade"],
+  "mi_auto_mode": [1, "auto_mode"]
 }
