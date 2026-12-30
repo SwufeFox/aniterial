@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_noise_aware" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_noise_aware_ripple {
+      0%,100% { transform:none; fill:#FFC544 }
+      14% { transform:translateY(.32px) scale(1.08,.84) }
+      37% { transform:translateY(-.24px) scale(1.14,1.19); fill:#F49A19 }
+      64% { transform:translateY(.12px) scale(.94,.93); fill:#FFB22B }
+      82% { transform:translateY(-.05px) scale(1.03) }
+    }
+    @keyframes mi_noise_aware_listen {
+      0%,96%,100% { transform:none }
+      12% { transform:rotate(-7deg) scale(1.07,.91) }
+      30% { transform:rotate(13deg) scale(.95,1.055) }
+      51% { transform:rotate(7deg) scale(1.02,.99) }
+      69% { transform:rotate(-5deg) scale(1.04,.96) }
+      84% { transform:rotate(2deg) scale(.99,1.015) }
+    }
+    @keyframes mi_noise_aware_pulse {
+      0%,11%,97%,100% { transform:none; fill:#FFC544 }
+      23% { transform:translateX(.66px) scale(.84,1.05) }
+      36% { transform:translateX(.15px) scale(1.13,1.03); fill:#F49A19 }
+      51% { transform:translateX(.32px) scale(.92,.93); fill:#FFC544 }
+      73% { transform:translateX(.07px) scale(1.12); fill:#F49A19 }
+      86% { transform:scale(.94) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_noise_aware_ring > g > g, svg.mi_noise_aware:hover .mi_noise_aware_ring circle {
+        transform-origin:12px 2.84px;
+        animation:mi_noise_aware_ripple 280ms ease-in-out var(--mi_noise_aware_delay);
+      }
+      .mi_noise_aware_ear, svg.mi_noise_aware:hover .mi_noise_aware_ear > g {
+        transform-origin:12px 12px;
+        animation:mi_noise_aware_listen .8s ease-in-out;
+      }
+      .mi_noise_aware_dot, svg.mi_noise_aware:hover .mi_noise_aware_dot circle {
+        transform-origin:13.6px 12.5px;
+        animation:mi_noise_aware_pulse .8s ease-in-out;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_noise_aware_ring">
+    <g transform="rotate(77.14 12 12)" style="--mi_noise_aware_delay:0ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(102.86 12 12)" style="--mi_noise_aware_delay:40ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(128.57 12 12)" style="--mi_noise_aware_delay:80ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(154.29 12 12)" style="--mi_noise_aware_delay:120ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(180 12 12)" style="--mi_noise_aware_delay:160ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(205.71 12 12)" style="--mi_noise_aware_delay:200ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(231.43 12 12)" style="--mi_noise_aware_delay:240ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(257.14 12 12)" style="--mi_noise_aware_delay:280ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(282.86 12 12)" style="--mi_noise_aware_delay:320ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(308.57 12 12)" style="--mi_noise_aware_delay:360ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(334.29 12 12)" style="--mi_noise_aware_delay:400ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g style="--mi_noise_aware_delay:440ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(25.71 12 12)" style="--mi_noise_aware_delay:480ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+    <g transform="rotate(51.43 12 12)" style="--mi_noise_aware_delay:520ms"><g><circle cx="12" cy="2.84" r="1.16"/></g></g>
+  </g>
+  <g class="mi_noise_aware_ear">
+    <g>
+      <path d="M14.99 8.62C14.39 7.35 13.09 6.62 11.51 6.62C9.35 6.62 7.84 8.37 7.84 10.43C7.84 13.05 10.39 13.65 11.1 15.66C11.78 17.61 14.06 17.96 15.02 16.23" fill="none" stroke="#F49A19" stroke-width="2.18" stroke-linecap="round"/>
+      <g class="mi_noise_aware_dot"><circle cx="13.6" cy="12.5" r="1.52"/></g>
+    </g>
+  </g>
+</svg>

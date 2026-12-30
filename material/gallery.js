@@ -2003,5 +2003,6 @@ const gallery = {
   "mi_nat": [5, "nat"],
   "mi_android": [5, "android"],
   "mi_cable": [5, "cable"],
-  "mi_cell_tower": [5, "cell_tower"]
+  "mi_cell_tower": [5, "cell_tower"],
+  "mi_noise_aware": [5, "noise_aware"]
 }
