@@ -390,5 +390,6 @@ const simpleIcons = {
 "si_backblaze":{"title":"Backblaze","slug":"backblaze","hex":"E21E29","source":"https://www.backblaze.com/company/news.html","guidelines":"https://www.backblaze.com/company/news.html","group":1,"jelly":"Flame"},
 "si_backbone":{"title":"Backbone","slug":"backbone","hex":"000000","source":"https://backbone.com/press","guidelines":"https://backbone.com/press","group":8,"jelly":"Memory"},
 "si_backbonedotjs":{"title":"Backbone.js","slug":"backbonedotjs","hex":"0071B5","source":"https://commons.wikimedia.org/wiki/File:Backbone.js_logo.svg","license":{"type":"MIT"},"group":5,"jelly":"Connect"},
-"si_backendless":{"title":"Backendless","slug":"backendless","hex":"1D77BD","source":"https://backendless.com","group":5,"jelly":"Database"}
+"si_backendless":{"title":"Backendless","slug":"backendless","hex":"1D77BD","source":"https://backendless.com","group":5,"jelly":"Database"},
+"si_backstage":{"title":"Backstage","slug":"backstage","hex":"9BF0E1","source":"https://github.com/backstage/backstage/blob/862f2517188849dd7467d059edeb8692e6933c35/microsite/static/logo_assets/svg/Icon_Teal.svg","guidelines":"https://backstage.io/logo_assets/Backstage_Identity_Assets_Overview.pdf","group":5,"jelly":"Mail"}
 }
