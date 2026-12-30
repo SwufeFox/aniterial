@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_open_with" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_open_with_reach {
+      0%, 94%, 100% { transform: none }
+      19% { transform: translateY(.42px) scale(1.045,.76) }
+      41% { transform: translateY(-.62px) scale(.93,1.01) }
+      60% { transform: translateY(.19px) scale(1.035,.935) }
+      76% { transform: translateY(-.13px) scale(.985,1.02) }
+    }
+    @keyframes mi_open_with_follow {
+      0%, 10%, 100% { transform: none }
+      25% { transform: scale(1.035,.93) }
+      37% { transform: scale(.92,1.16) }
+      51% { transform: scale(1.09,.79) }
+      68% { transform: scale(.965,1.085) }
+      84% { transform: scale(1.015,.96) }
+    }
+    .mi_open_with_arm { --mi_open_with_motion: mi_open_with_reach }
+    .mi_open_with_stem { --mi_open_with_motion: mi_open_with_follow }
+    .mi_open_with_sides { --mi_open_with_lag: 60ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_open_with_arm, .mi_open_with_stem, svg.mi_open_with:hover .mi_open_with_replay {
+        transform-origin: 12px 6.5px;
+        animation: var(--mi_open_with_motion) calc(800ms - var(--mi_open_with_lag, 0ms)) cubic-bezier(.38,0,.25,1) var(--mi_open_with_lag, 0ms);
+      }
+    }
+  </style>
+  <defs>
+    <path id="mi_open_with_head" fill="#977AFF" d="M12 1.95c.4 0 .75.15 1.02.42l2.48 2.48c.62.62.18 1.65-.69 1.65H9.19c-.87 0-1.31-1.03-.69-1.65l2.48-2.48c.27-.27.62-.42 1.02-.42Z"/>
+    <path id="mi_open_with_tail" fill="#7341DF" d="M10.5 5.8h3V8a1.5 1.5 0 0 1-3 0Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_open_with_arm">
+    <g class="mi_open_with_replay">
+      <g class="mi_open_with_stem"><g class="mi_open_with_replay"><use href="#mi_open_with_tail"/></g></g>
+      <use href="#mi_open_with_head"/>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="mi_open_with_arm">
+      <g class="mi_open_with_replay">
+        <g class="mi_open_with_stem"><g class="mi_open_with_replay"><use href="#mi_open_with_tail"/></g></g>
+        <use href="#mi_open_with_head"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_open_with_sides">
+    <g transform="rotate(90 12 12)">
+      <g class="mi_open_with_arm">
+        <g class="mi_open_with_replay">
+          <g class="mi_open_with_stem"><g class="mi_open_with_replay"><use href="#mi_open_with_tail"/></g></g>
+          <use href="#mi_open_with_head"/>
+        </g>
+      </g>
+    </g>
+    <g transform="rotate(270 12 12)">
+      <g class="mi_open_with_arm">
+        <g class="mi_open_with_replay">
+          <g class="mi_open_with_stem"><g class="mi_open_with_replay"><use href="#mi_open_with_tail"/></g></g>
+          <use href="#mi_open_with_head"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
