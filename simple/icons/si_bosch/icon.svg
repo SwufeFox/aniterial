@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bosch">
+  <style>
+    .si_bosch .si_bosch_load,.si_bosch .si_bosch_replay {
+      transform-origin:12px 12px;
+      animation-duration:800ms;
+      animation-timing-function:cubic-bezier(.36,0,.24,1)
+    }
+    .si_bosch .si_bosch_case,.si_bosch .si_bosch_case > .si_bosch_replay {animation-duration:750ms}
+    .si_bosch .si_bosch_rotor,.si_bosch .si_bosch_rotor > .si_bosch_replay {animation-duration:740ms}
+    .si_bosch .si_bosch_case,svg.si_bosch:hover .si_bosch_case > .si_bosch_replay {animation-name:si_bosch_recoil}
+    .si_bosch .si_bosch_rotor,svg.si_bosch:hover .si_bosch_rotor > .si_bosch_replay {animation-name:si_bosch_turn}
+    .si_bosch .si_bosch_bar,svg.si_bosch:hover .si_bosch_bar > .si_bosch_replay {animation-name:si_bosch_clamp}
+    @keyframes si_bosch_recoil {
+      0%,7%,100% {transform:scale(1)}
+      21% {transform:scale(.956,1.042)}
+      44% {transform:scale(1.026,.986)}
+      64% {transform:scale(1.042,.956)}
+      81% {transform:scale(.982,1.021)}
+    }
+    @keyframes si_bosch_turn {
+      0% {transform:rotate(0deg) scale(1)}
+      17% {transform:rotate(-19deg) scale(.925,1);animation-timing-function:cubic-bezier(.49,.01,.22,1)}
+      62% {transform:rotate(193deg) scale(1.008,.976)}
+      79% {transform:rotate(176deg) scale(.983,1)}
+      91% {transform:rotate(181deg) scale(1)}
+      100% {transform:rotate(180deg) scale(1)}
+    }
+    @keyframes si_bosch_clamp {
+      0%,9%,100% {transform:translateY(0)}
+      21% {transform:translateY(.44px)}
+      42% {transform:translateY(-.43px)}
+      62% {transform:translateY(.46px)}
+      78% {transform:translateY(-.21px)}
+      91% {transform:translateY(.07px)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_bosch .si_bosch_load,.si_bosch .si_bosch_replay {animation:none!important}
+    }
+  </style>
+  <g class="si_bosch_load si_bosch_case">
+    <g class="si_bosch_replay">
+      <circle cx="12" cy="12" r="9.67" fill="none" stroke="#ff3851" stroke-width="1.66"/>
+      <g class="si_bosch_load si_bosch_rotor" fill="#e80d2c" fill-rule="evenodd">
+        <g class="si_bosch_replay">
+          <path d="M9.28 6.56C9.28 5.97 8.69 5.62 8.16 5.93C6.01 7.2 4.66 9.45 4.66 12S6.01 16.8 8.16 18.07C8.69 18.38 9.28 18.03 9.28 17.44Z
+                   M7.82 8.56Q7.82 8.2 7.55 8.47C6.64 9.43 6.12 10.68 6.12 12S6.64 14.57 7.55 15.53Q7.82 15.8 7.82 15.44Z"/>
+          <path d="M14.72 6.56C14.72 5.97 15.31 5.62 15.84 5.93C17.99 7.2 19.34 9.45 19.34 12S17.99 16.8 15.84 18.07C15.31 18.38 14.72 18.03 14.72 17.44Z
+                   M16.18 8.56Q16.18 8.2 16.45 8.47C17.36 9.43 17.88 10.68 17.88 12S17.36 14.57 16.45 15.53Q16.18 15.8 16.18 15.44Z"/>
+          <g class="si_bosch_load si_bosch_bar">
+            <g class="si_bosch_replay">
+              <path d="M8.68 8.55H9.28Q9.28 9 9.73 9H14.27Q14.72 9 14.72 8.55H15.32V10.83H14.72Q14.72 10.4 14.29 10.4H9.71Q9.28 10.4 9.28 10.83H8.68Z"/>
+            </g>
+          </g>
+          <g transform="translate(0 24) scale(1 -1)">
+            <g class="si_bosch_load si_bosch_bar">
+              <g class="si_bosch_replay">
+                <path d="M8.68 8.55H9.28Q9.28 9 9.73 9H14.27Q14.72 9 14.72 8.55H15.32V10.83H14.72Q14.72 10.4 14.29 10.4H9.71Q9.28 10.4 9.28 10.83H8.68Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
