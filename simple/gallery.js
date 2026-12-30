@@ -49,5 +49,6 @@ const simpleIcons = {
 "si_facebook":{"title":"Facebook","slug":"facebook","hex":"0866FF","source":"https://about.meta.com/brand/resources/facebook/logo","guidelines":"https://about.meta.com/brand/resources/facebook/logo","group":5,"jelly":"Connect"},
 "si_pinterest":{"title":"Pinterest","slug":"pinterest","hex":"BD081C","source":"https://business.pinterest.com/en/brand-guidelines","guidelines":"https://business.pinterest.com/en/brand-guidelines","group":1,"jelly":"Pin"},
 "si_dribbble":{"title":"Dribbble","slug":"dribbble","hex":"EA4C89","source":"https://dribbble.com/branding","group":7,"jelly":"Voice"},
-"si_behance":{"title":"Behance","slug":"behance","hex":"1769FF","source":"https://www.behance.net","group":5,"jelly":"Connect"}
+"si_behance":{"title":"Behance","slug":"behance","hex":"1769FF","source":"https://www.behance.net","group":5,"jelly":"Connect"},
+"si_netlify":{"title":"Netlify","slug":"netlify","hex":"000000","source":"https://www.netlify.com/about/#brand-assets","guidelines":"https://www.netlify.com/about/#brand-assets","group":8,"jelly":"Reply"}
 }
