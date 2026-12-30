@@ -457,5 +457,6 @@ const simpleIcons = {
 "si_black":{"title":"Black","slug":"black","hex":"000000","source":"https://black.readthedocs.io","group":8,"jelly":"Prompt"},
 "si_blackberry":{"title":"Blackberry","slug":"blackberry","hex":"000000","source":"https://www.blackberry.com","group":8,"jelly":"Columns"},
 "si_blackmagicdesign":{"title":"Blackmagic Design","slug":"blackmagicdesign","hex":"FFA200","source":"https://www.blackmagicdesign.com","group":2,"jelly":"Board"},
-"si_blazemeter":{"title":"Blazemeter","slug":"blazemeter","hex":"CA2133","source":"https://www.blazemeter.com","group":1,"jelly":"Voice"}
+"si_blazemeter":{"title":"Blazemeter","slug":"blazemeter","hex":"CA2133","source":"https://www.blazemeter.com","group":1,"jelly":"Voice"},
+"si_blazor":{"title":"Blazor","slug":"blazor","hex":"512BD4","source":"https://commons.wikimedia.org/wiki/File:Blazor.png","group":5,"jelly":"Reasoning"}
 }
