@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_troubleshoot" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_troubleshoot_scan {
+      0% { stroke-dashoffset: 101 }
+      64%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_troubleshoot_beat {
+      0%, 95%, 100% { transform: none }
+      13% { transform: scale(1.045,.92) }
+      28% { transform: scale(.955,1.07) }
+      46% { transform: scale(1.055,.945) }
+      59% { transform: scale(.978,1.05) }
+      72% { transform: scale(1.022,.975) }
+      84% { transform: scale(.992,1.01) }
+    }
+    @keyframes mi_troubleshoot_grip {
+      0%, 13%, 96%, 100% { transform: none }
+      34% { transform: rotate(6deg) scale(.93) }
+      54% { transform: rotate(-5deg) scale(1.04) }
+      69% { transform: rotate(3deg) }
+      84% { transform: rotate(-1deg) }
+    }
+    @keyframes mi_troubleshoot_glint {
+      0%, 18%, 95%, 100% { transform: none; opacity: 1 }
+      37% { transform: rotate(-10deg); opacity: .48 }
+      60% { transform: rotate(2deg); opacity: 1 }
+      76% { transform: rotate(-3deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_troubleshoot_grip, .mi_troubleshoot_grip > g { transform-origin: 15.8px 15.4px }
+      .mi_troubleshoot_lens, .mi_troubleshoot_lens > g,
+      .mi_troubleshoot_shine, .mi_troubleshoot_shine > g { transform-origin: 10.55px 10.15px }
+      .mi_troubleshoot_grip, svg.mi_troubleshoot:hover .mi_troubleshoot_grip > g { animation: mi_troubleshoot_grip 800ms ease-in-out }
+      .mi_troubleshoot_lens, svg.mi_troubleshoot:hover .mi_troubleshoot_lens > g { animation: mi_troubleshoot_beat 800ms ease-in-out }
+      .mi_troubleshoot_shine, svg.mi_troubleshoot:hover .mi_troubleshoot_shine > g { animation: mi_troubleshoot_glint 800ms ease-in-out }
+      .mi_troubleshoot_wave, svg.mi_troubleshoot:hover .mi_troubleshoot_wave > g { animation: mi_troubleshoot_scan 800ms linear }
+    }
+  </style>
+  <g class="mi_troubleshoot_grip">
+    <g>
+      <path d="M15.8 15.4 20.3 19.9" stroke="#977AFF" stroke-width="4.6"/>
+    </g>
+  </g>
+  <g class="mi_troubleshoot_lens">
+    <g>
+      <circle cx="10.55" cy="10.15" r="6.4" fill="#C9BAFF"/>
+      <path fill="#977AFF" d="M2.13 8.13A8.65 8.65 0 1 1 2.57 13.5Q2.27 12.75 3.09 12.75H4.37Q4.86 12.75 5.1 13.21A6.25 6.25 0 1 0 4.57 8.33Q4.43 8.75 3.95 8.75H2.66Q1.98 8.75 2.13 8.13Z"/>
+      <g class="mi_troubleshoot_shine">
+        <g>
+          <path d="M5.83 8.14Q6.36 6.76 7.56 6" stroke="white" stroke-width="1.2"/>
+        </g>
+      </g>
+      <g class="mi_troubleshoot_wave">
+        <g>
+          <path d="M2.28 10.75H7.12L9.02 6.98 10.79 13.98 12.84 8.89 14 11.19H15.05" stroke="#5117C5" stroke-width="1.66" pathLength="100" stroke-dasharray="101 103"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
