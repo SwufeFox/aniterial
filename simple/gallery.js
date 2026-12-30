@@ -169,5 +169,6 @@ const simpleIcons = {
 "si_agora":{"title":"Agora","slug":"agora","hex":"099DFD","source":"https://github.com/AgoraIO/Docs-Source/blob/849872dd0496bada0a2dceecb3f79663e3b2d323/assets/images/others/agora-logo.svg","guidelines":"https://www.agora.io/en/terms-of-service/","group":5,"jelly":"Connect"},
 "si_aidungeon":{"title":"AI Dungeon","slug":"aidungeon","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:AI_Dungeon_Logo.png","group":8,"jelly":"Terminal"},
 "si_aisdk":{"title":"AI SDK","slug":"aisdk","hex":"000000","source":"https://vercel.com/geist/brands#ai-sdk","guidelines":"https://vercel.com/legal/terms","group":8,"jelly":"Code"},
-"si_aib":{"title":"AIB","slug":"aib","hex":"7F2B7B","source":"https://aib.ie","aliases":{"aka":["Allied Irish Banks"]},"group":7,"jelly":"Code"}
+"si_aib":{"title":"AIB","slug":"aib","hex":"7F2B7B","source":"https://aib.ie","aliases":{"aka":["Allied Irish Banks"]},"group":7,"jelly":"Code"},
+"si_aiohttp":{"title":"AIOHTTP","slug":"aiohttp","hex":"2C5BB4","source":"https://github.com/aio-libs/aiohttp/blob/fb5fe72b1bca3b899af579d376f5fe45745410e4/docs/aiohttp-plain.svg","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"}
 }
