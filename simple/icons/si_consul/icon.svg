@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_consul" width="128" height="128" viewBox="0 0 24 24" fill="#F52D60">
+  <style>
+    @keyframes si_consul_ring {
+      0%,100% { transform: none }
+      17% { transform: translateX(-.45px) scale(.84,.94) }
+      37% { transform: scale(1.035,1.062) }
+      56% { transform: scale(.965,.977) }
+      77% { transform: scale(1.012,1.008) }
+    }
+    @keyframes si_consul_send {
+      0%,100% { transform: none }
+      17% { transform: translateX(-2.15px) scale(.78,1.17) }
+      31% { transform: translateX(-.83px) scale(1.22,.84); fill: #FF7851 }
+      43% { transform: translateX(.36px) scale(.84,1.14) }
+      59% { transform: translateX(-.31px) scale(1.09,.94); fill: #F52D60 }
+      77% { transform: translateX(.08px) scale(.97,1.04) }
+    }
+    @keyframes si_consul_pulse {
+      0%,100% { transform: none }
+      12% { transform: scale(.88,1.02) }
+      32% { transform: translateX(var(--si_consul_dx)) scale(1.16,1.13); fill: #FF7951 }
+      55% { transform: scale(.91,.95); fill: #F52D60 }
+      76% { transform: scale(1.07,1.04) }
+    }
+    .si_consul_ring {
+      --si_consul_motion: si_consul_ring 720ms ease-in-out;
+      transform-origin: 11.5px 12px;
+    }
+    .si_consul_hub {
+      --si_consul_motion: si_consul_send 690ms ease-in-out;
+      transform-origin: 10.25px 12px;
+    }
+    .si_consul_nodes {
+      --si_consul_motion: si_consul_pulse 380ms ease-in-out var(--si_consul_delay);
+      transform-origin: var(--si_consul_x) 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_consul_load, svg.si_consul:hover .si_consul_load > g {
+        animation: var(--si_consul_motion);
+      }
+      svg.si_consul:hover .si_consul_load {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      svg.si_consul:hover .si_consul_load > g { transform-origin: inherit }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_consul_load si_consul_ring">
+    <g>
+      <path d="M15.95 4.35a8.85 8.85 0 1 0 0 15.3" fill="none" stroke="#FF4C61" stroke-width="2.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_consul_load si_consul_hub">
+    <g>
+      <circle cx="10.25" cy="12" r="2.3"/>
+    </g>
+  </g>
+  <g class="si_consul_load si_consul_nodes" style="--si_consul_x:15px;--si_consul_dx:.07px;--si_consul_delay:180ms">
+    <g>
+      <circle cx="15" cy="12" r=".98"/>
+    </g>
+  </g>
+  <g class="si_consul_load si_consul_nodes" style="--si_consul_x:18px;--si_consul_dx:.09px;--si_consul_delay:265ms">
+    <g>
+      <circle cx="18" cy="10.12" r=".98"/>
+      <circle cx="18" cy="13.88" r=".98"/>
+    </g>
+  </g>
+  <g class="si_consul_load si_consul_nodes" style="--si_consul_x:19.875px;--si_consul_dx:.11px;--si_consul_delay:340ms">
+    <g>
+      <circle cx="19.875" cy="7.04" r=".98"/>
+      <circle cx="19.875" cy="16.96" r=".98"/>
+    </g>
+  </g>
+  <g class="si_consul_load si_consul_nodes" style="--si_consul_x:21.75px;--si_consul_dx:.45px;--si_consul_delay:420ms">
+    <g>
+      <circle cx="21.75" cy="10.12" r=".98"/>
+      <circle cx="21.75" cy="13.88" r=".98"/>
+    </g>
+  </g>
+</svg>
