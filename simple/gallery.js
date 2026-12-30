@@ -811,5 +811,6 @@ const simpleIcons = {
 "si_datev":{"title":"DATEV","slug":"datev","hex":"9BD547","source":"https://commons.wikimedia.org/wiki/File:Datev.svg","group":4,"jelly":"Check"},
 "si_datocms":{"title":"DatoCMS","slug":"datocms","hex":"FF7751","source":"https://www.datocms.com/company/brand-assets","guidelines":"https://www.datocms.com/company/brand-assets","group":1,"jelly":"Timer"},
 "si_datto":{"title":"Datto","slug":"datto","hex":"199ED9","source":"https://www.datto.com/brand/logos","guidelines":"https://www.datto.com/brand","group":5,"jelly":"File"},
-"si_davinciresolve":{"title":"DaVinci Resolve","slug":"davinciresolve","hex":"233A51","source":"https://www.blackmagicdesign.com/media/images/davinci-resolve-logo-square","group":5,"jelly":"Workspace"}
+"si_davinciresolve":{"title":"DaVinci Resolve","slug":"davinciresolve","hex":"233A51","source":"https://www.blackmagicdesign.com/media/images/davinci-resolve-logo-square","group":5,"jelly":"Workspace"},
+"si_dazhongdianping":{"title":"Dazhong Dianping","slug":"dazhongdianping","hex":"FF6633","source":"https://www.meituan.com/media","aliases":{"loc":{"zh-CN":"大众点评"}},"group":2,"jelly":"Tools"}
 }

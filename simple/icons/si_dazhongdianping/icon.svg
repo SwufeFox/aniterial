@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dazhongdianping" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_dazhongdianping_spring {
+      0%, 90%, 100% { transform: none }
+      17% { transform: scale(1.045,.935) }
+      34% { transform: scale(.972,1.035) }
+      49% { transform: scale(1.006,.99) }
+      64% { transform: scale(1.035,.95) }
+      77% { transform: scale(.988,1.015) }
+    }
+    @keyframes si_dazhongdianping_jump {
+      0%, 94%, 100% { transform: none }
+      16% { transform: translateY(.75px) rotate(-3deg) scale(1.04,.94) }
+      40% { transform: translate(.12px,-1.12px) rotate(5deg) scale(.975,1.025) }
+      62% { transform: translateY(.62px) rotate(-3deg) scale(1.035,.955) }
+      76% { transform: translateY(-.36px) rotate(1.4deg) }
+      86% { transform: translateY(.1px) }
+    }
+    @keyframes si_dazhongdianping_kick {
+      0%, 87%, 100% { transform: none }
+      16% { transform: scale(1.055,.87) }
+      33% { transform: rotate(-4deg) scale(.94,1.07) }
+      46% { transform: rotate(7deg) scale(1.12,.92) }
+      61% { transform: rotate(-1deg) scale(1.07,.89) }
+      73% { transform: scale(.98,1.035) }
+    }
+    @keyframes si_dazhongdianping_reach {
+      0%, 6%, 95%, 100% { transform: none }
+      23% { transform: rotate(10deg) }
+      47% { transform: rotate(-7deg) }
+      67% { transform: rotate(5deg) }
+      81% { transform: rotate(-2deg) }
+    }
+    @keyframes si_dazhongdianping_bob {
+      0%, 10%, 100% { transform: none }
+      26% { transform: translate(-.18px,.14px) scale(1.04,.95) }
+      50% { transform: translate(.24px,-.43px) scale(.97,1.045) }
+      69% { transform: translateY(.15px) scale(1.045,.95) }
+      84% { transform: translateY(-.18px) }
+    }
+    .si_dazhongdianping_tile { --motion: si_dazhongdianping_spring; --pivot: 12px 18px }
+    .si_dazhongdianping_body { --motion: si_dazhongdianping_jump; --pivot: 12px 12px }
+    .si_dazhongdianping_legs { --motion: si_dazhongdianping_kick; --pivot: 12px 12px }
+    .si_dazhongdianping_arms { --motion: si_dazhongdianping_reach; --pivot: 12px 12px }
+    .si_dazhongdianping_head { --motion: si_dazhongdianping_bob; --pivot: 10.35px 6.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dazhongdianping_load, svg.si_dazhongdianping:hover .si_dazhongdianping_load > g {
+        transform-origin: var(--pivot);
+        animation: var(--motion) .8s ease-in-out;
+      }
+      svg.si_dazhongdianping:hover .si_dazhongdianping_load { transform: none !important }
+    }
+  </style>
+  <g class="si_dazhongdianping_load si_dazhongdianping_tile">
+    <g>
+      <path fill="#F34219" d="M1.7 16h20.6v1.45c0 3.05-1.8 4.85-4.85 4.85H6.55c-3.05 0-4.85-1.8-4.85-4.85Z"/>
+      <path fill="#FF6229" d="M6.55 1.7h10.9c3.05 0 4.85 1.8 4.85 4.85v10.1c0 3.05-1.8 4.85-4.85 4.85H6.55c-3.05 0-4.85-1.8-4.85-4.85V6.55c0-3.05 1.8-4.85 4.85-4.85Z"/>
+      <g class="si_dazhongdianping_load si_dazhongdianping_body" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+        <g>
+          <g class="si_dazhongdianping_load si_dazhongdianping_legs">
+            <g>
+              <path d="M7.8 18.9a5.64 5.64 0 0 1 10.91-2.75"/>
+            </g>
+          </g>
+          <g class="si_dazhongdianping_load si_dazhongdianping_arms">
+            <g>
+              <path d="M5.46 8.1a5.15 5.15 0 0 0 10.01-2.21"/>
+              <g class="si_dazhongdianping_load si_dazhongdianping_head">
+                <g>
+                  <circle cx="10.35" cy="6.5" r="2.2" fill="#fff" stroke="none"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
