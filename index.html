@@ -127,6 +127,28 @@ aside{display:none}
 #drawer{top:12px}
 header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex-basis:100%;height:46px;padding:0 7px 0 14px;gap:8px}.brand svg{width:30px;height:30px}.sort{padding-left:10px}.sort>span{display:none}.sort-btn{height:32px;padding:0 10px;font-size:13px}.sort-menu{top:calc(100% + 14px)}h1{font-size:18px;gap:6px}#count{font-size:12px}#play{padding:8px 12px;font-size:13px}main{margin:0 10px 14px;padding:12px 10px 36px;border-radius:20px}.bar{padding:0 4px;margin-bottom:10px}#grid{grid-template-columns:repeat(auto-fill,minmax(max(96px,calc(var(--size) + 28px)),1fr));gap:8px}.tile{min-height:calc(var(--size) + 68px);gap:10px;padding:16px 6px 12px;border-radius:16px}.tile span{font-size:12px;min-height:32px}dialog{margin:auto auto 8px}
 }
+/* The two libraries share tools, with separate navigation and favorites. */
+.libraries{display:flex;gap:3px;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:28px}
+.libraries a{padding:8px 18px;min-height:38px;color:var(--muted);flex:1}
+.libraries a:hover{background:var(--wash)}
+.libraries [aria-current=page]{color:var(--on);background:var(--selected);font-weight:600}
+.swatch{display:inline-block;flex:none;width:16px;height:16px;border-radius:50%;margin:0 3px;box-shadow:inset 0 0 0 1px #828b9833}
+#brandInfo:not([hidden]){display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+#brandInfo a{padding:5px 0;color:var(--blue);white-space:normal;overflow-wrap:anywhere}
+#brandInfo a:hover{text-decoration:underline}
+#brandInfo small{flex-basis:100%;font-size:12px}
+.brands #officialName{display:flex;align-items:center;gap:5px}
+.brands #grid:not(.hideNames) .tile{justify-content:flex-start}
+@media(max-width:980px) and (min-width:901px),(max-width:680px){
+ .bar{flex-wrap:wrap;row-gap:14px}
+ .libraries{order:-1;flex-basis:100%}
+ .libraries a{font-size:13px;padding:7px 6px}
+}
+@media(max-width:420px){
+ #detail{margin:auto;width:95vw;padding:18px}
+ #stage{height:min(236px,36vh)}
+ .download a{gap:4px;font-size:13px}
+}
 </style>
 <header>
 <button id="options" class="round" aria-label="筛选和显示设置" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" data-i="tune"></button>
@@ -148,19 +170,38 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <footer class="project"><a href="https://github.com/mizorewww/aniterial" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/mizorewww/aniterial#credits-and-license" target="_blank" rel="noopener">参考与许可 ↗</a></footer>
 </aside>
 <main>
-<div class="bar"><h1><span id="heading"></span><span id="count" aria-live="polite"></span></h1><button id="play" data-i="play">全部播放</button></div>
+<div class="bar"><h1><span id="heading"></span><span id="count" aria-live="polite"></span></h1>
+<div class="libraries" role="navigation" aria-label="切换图标库">
+<a id="materialLink" href="?">Material Icons</a>
+<a id="simpleLink" href="?library=simple">Simple Icons</a>
+</div>
+<button id="play" data-i="play">全部播放</button></div>
 <div id="grid"></div>
 <div id="empty" hidden><p></p><button id="clear" class="blue">查看全部图标</button></div>
 </main>
 <dialog id="detail" aria-labelledby="name"><div class="row"><h2 id="name"></h2><button class="round" id="save" data-i="heart" aria-label="收藏"></button><button class="round" id="close" data-i="close" aria-label="关闭"></button></div>
 <p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="replay">重播动画</button>
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
+<div id="brandInfo" hidden></div>
 </dialog>
 <script src="material/gallery.js"></script>
+<script src="simple/gallery.js"></script>
 <script>
-const names=Object.keys(gallery)
+const params=new URLSearchParams(location.search)
+const simpleMode=params.get('library')==='simple'||params.get('icon')?.startsWith('si_')===true
+const names=Object.keys(simpleMode?simpleIcons:gallery)
+const storageKey=simpleMode?'savedSimple':'saved'
 const $=s=>document.querySelector(s), el=id=>$('#'+id)
-const src=(n,e='svg')=>'icons/'+n+'/icon.'+e
+el(simpleMode?'simpleLink':'materialLink').setAttribute('aria-current','page')
+if(simpleMode){
+ document.documentElement.classList.add('brands')
+ document.title='Simple Icons · Aniterial'
+ el('q').placeholder='搜索品牌、别名或色号'
+ el('q').setAttribute('aria-label',el('q').placeholder)
+ $('aside h2[data-i=folder]').lastChild.textContent='品牌原色'
+ $('nav').setAttribute('aria-label','按品牌原色筛选')
+}
+const src=(n,e='svg')=>(n.startsWith('si_')?'simple/':'')+'icons/'+n+'/icon.'+e
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 const previewSrc=n=>src(n,reduced.matches?'png':'svg')
 const uiIcons={
@@ -190,7 +231,10 @@ const icon=k=>{
  return '<img class="ui-icon" src="'+previewSrc(n)+'" data-ui="'+n+'" alt="" aria-hidden="true">'
 }
 document.querySelectorAll('[data-i]').forEach(n=>n.insertAdjacentHTML('afterbegin',icon(n.dataset.i)))
-const groups=[
+const groups=simpleMode?[
+ ['全部品牌','grid',''],['红色','#FF4769',''],['橙色','#FF8B32',''],['黄色','#FFC544',''],
+ ['绿色','#22CA91',''],['蓝色','#339CFF',''],['紫色','#977AFF',''],['粉色','#ED60AD',''],['黑白灰','#818995','']
+]:[
  ['全部图标','grid',''],
  ['界面与操作','action','ArrowRight右箭头 Check勾选确认 Chevron箭头 Close关闭 More更多 Cursor光标指针 Enter回车 Expand展开 ExternalLink外链 Filter筛选 Group网格视图 Home首页 Link链接 Plus加号添加 Reply回复 Repost转发 Restore还原 Retry重试 Search搜索查找 Settings设置 Sidebar侧栏 Sort排序 Stop停止'],
  ['文件与办公','file','Archive归档 Attach附件回形针 Billing账单 Board看板 Bookmark书签 Calendar日历 Columns分栏 Copy复制 Download下载 Edit编辑铅笔 Export导出 File文件 Folder文件夹 Inbox收件箱 Knowledge知识书本 Plan计划 Priority优先级 Table表格 Tag标签'],
@@ -199,7 +243,7 @@ const groups=[
  ['开发与智能','code','Agent机器人智能体 Branch分支 Checkpoint检查点 Cloud云 Code代码 Connect连接 Context上下文 Database数据库 Diff差异对比 Memory记忆 Model模型 Prompt提示词 Queue队列 Reasoning推理 RunLog运行日志 Sources来源'],
  ['状态与安全','box','Activity活动心跳波形 Approval批准盾牌 History历史 Key钥匙 Lock锁 Status状态'],
  ['生活与符号','star','Bolt闪电 Cart购物车 Coin硬币 Flame火焰 Gem宝石 Gift礼物 Globe地球网络 GraduationCap毕业帽 Lightbulb灯泡灵感 Location位置定位 Medal奖牌 Moon月亮夜晚 PartyPopper庆祝彩带 Pin图钉 Rocket火箭 Sprout幼苗发芽 Sparkles闪光 Star星星收藏 Sun太阳']]
-const official=Object.fromEntries(names.map(n=>[n,gallery[n].slice(1)]))
+const official=Object.fromEntries(names.map(n=>[n,simpleMode?[simpleIcons[n].slug]:gallery[n].slice(1)]))
 const meta={}
 groups.forEach((g,i)=>g[2].split(' ').filter(Boolean).forEach(word=>meta[word.match(/^[A-Za-z]+/)[0]]={group:i,word}))
 const grid=el('grid'),q=el('q'),detail=el('detail'),size=el('size'),sort=el('sort')
@@ -663,7 +707,19 @@ function displayName(n){
  if(direction)return 'Format Text Direction '+direction[0]
  return !official[n].length&&officialKeys.has(normalize(n))?label+' · Jelly':label
 }
+function aliasNames(value){
+ if(typeof value==='string')return [value]
+ return Object.values(value||{}).flatMap(aliasNames)
+}
+const brandKeywords={google:'谷歌',youtube:'油管',git:'版本控制',cloudflare:'云朵',figma:'设计',vuedotjs:'vue',javascript:'js',typescript:'ts',instagram:'照片墙',spotify:'音乐',apple:'苹果',bilibili:'哔哩哔哩',wechat:'微信',alipay:'支付宝',baidu:'百度',tiktok:'抖音',telegram:'电报',weibo:'微博'}
 for(const [i,n] of names.entries()){
+ if(simpleMode){
+  const {title:label,group,hex,slug,aliases}=simpleIcons[n]
+  const exact=[slug,label,...aliasNames(aliases)].map(normalize)
+  const terms=[...exact,...[n,'#'+hex,groups[group][0],brandKeywords[slug]||''].map(normalize)]
+  meta[n]={label,group,position:i,terms,exact}
+  continue
+ }
  if(!meta[n])meta[n]={group:gallery[n][0]||7,word:''}
  meta[n].position=i
  const keys=official[n]||[]
@@ -675,7 +731,7 @@ for(const [i,n] of names.entries()){
  if(keys[0]?.endsWith('_mobiledata'))meta[n].exact.push(normalize(keys[0].replace(/_mobiledata$/,'')))
 }
 let group=0,onlySaved=false,current='',available=names.slice(),shown=[],saved=new Set()
-try{saved=new Set(JSON.parse(localStorage.saved||'[]'));document.documentElement.classList.toggle('dark',localStorage.theme==='dark')}catch{}
+try{saved=new Set(JSON.parse(localStorage[storageKey]||'[]'));document.documentElement.classList.toggle('dark',localStorage.theme==='dark')}catch{}
 const title=n=>meta[n].label
 const cache=new Map()
 const recentFiles={}
@@ -683,7 +739,7 @@ const recentFiles={}
 const retryDelays=[500,1500,3000,6000,12000,24000,40000,60000]
 function retryPreview(img){
  const previous=img.getAttribute('src')
- if(location.protocol==='file:'||!previous?.startsWith('icons/'))return
+ if(location.protocol==='file:'||!(previous?.startsWith('icons/')||previous?.startsWith('simple/icons/')))return
  const [path,attempt='0']=previous.split('?retry=')
  if(recentFiles[path]){img.src=recentFiles[path];return}
  const delay=retryDelays[Number(attempt)]
@@ -781,7 +837,8 @@ function render(){
   const b=document.createElement('button')
   b.className='tile'+(saved.has(n)?' saved':'')
   b.setAttribute('aria-label',title(n))
-  b.innerHTML='<img alt="" loading="lazy"><span>'+title(n)+'</span>'
+  b.innerHTML='<img alt="" loading="lazy"><span></span>'
+  b.lastChild.textContent=title(n)
   const img=b.firstChild
   img.onerror=()=>{
    if(location.protocol!=='file:')return retryPreview(img)
@@ -801,6 +858,7 @@ function render(){
 function updateLink(n){
  if(location.protocol==='file:')return
  const url=new URL(location.href)
+ if(simpleMode)url.searchParams.set('library','simple')
  if(q.value.trim())url.searchParams.set('q',q.value.trim())
  else url.searchParams.delete('q')
  if(batch.value!=='0')url.searchParams.set('batch',batch.value)
@@ -823,8 +881,38 @@ for(const ext of ['svg','png'])el(ext).addEventListener('click',event=>{
  download.download=link.download
  download.click()
 })
+function brandInfo({hex,slug,source,guidelines,license}){
+ const chip=document.createElement('span')
+ chip.className='swatch'
+ chip.style.backgroundColor='#'+hex
+ el('officialName').replaceChildren(chip,'#'+hex+' · '+slug)
+ const panel=el('brandInfo')
+ panel.hidden=false
+ panel.replaceChildren()
+ function addLink(label,url){
+  if(!url?.startsWith('https://'))return
+  const a=document.createElement('a')
+  a.href=url
+  a.textContent=label+' ↗'
+  a.target='_blank'
+  a.rel='noopener noreferrer'
+  panel.append(a)
+ }
+ addLink('品牌来源',source)
+ if(guidelines)addLink('使用指南',guidelines)
+ if(license){
+  if(license.url)addLink(license.type,license.url)
+  else if(/^[A-Za-z0-9.-]+$/.test(license.type))addLink(license.type,'https://spdx.org/licenses/'+license.type+'.html')
+  else panel.append(license.type)
+ }
+ addLink('权利说明','https://github.com/simple-icons/simple-icons/blob/16.42.0/DISCLAIMER.md')
+ const note=document.createElement('small')
+ note.textContent='非官方动画改绘，使用前请核对品牌规范与授权。'
+ panel.append(note)
+}
 function openDetail(n){
  el('officialName').textContent=(official[n]||[]).join(' · ');current=n;el('name').textContent=title(n)
+ if(simpleMode)brandInfo(simpleIcons[n])
  el('save').setAttribute('aria-pressed',saved.has(n))
  setUiIcon(el('save'),saved.has(n)?'heartFilled':'heart')
  for(const ext of ['svg','png']){
@@ -848,7 +936,7 @@ el('close').onclick=()=>detail.close()
 detail.onclick=e=>{const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)if(e.target===detail)detail.close()}
 el('save').onclick=()=>{
  if(saved.has(current))saved.delete(current);else saved.add(current)
- try{localStorage.saved=JSON.stringify([...saved])}catch{}
+ try{localStorage[storageKey]=JSON.stringify([...saved])}catch{}
  const isSaved=saved.has(current)
  el('save').setAttribute('aria-pressed',isSaved)
  setUiIcon(el('save'),isSaved?'heartFilled':'heart',true)
@@ -859,7 +947,8 @@ detail.onclose=()=>{if(!detail.open)updateLink();if(onlySaved&&!saved.has(curren
 function choose(i){group=i;onlySaved=false;drawer.close();render()}
 groups.forEach(([name,k],i)=>{
  const b=document.createElement('button')
- b.innerHTML=icon(k)+name+'<small></small>'
+ const glyph=k.startsWith('#')?'<span class="swatch" style="background:'+k+'" aria-hidden="true"></span>':icon(k)
+ b.innerHTML=glyph+name+'<small></small>'
  bindUiHover(b)
  b.onclick=()=>{choose(i);replayUi(b)}
  $('nav').append(b)
@@ -1008,7 +1097,6 @@ function respectMotionPreference(){
 }
 reduced.addEventListener('change',respectMotionPreference)
 respectMotionPreference()
-const params=new URLSearchParams(location.search)
 for(const field of [sort,batch]){
  const value=params.get(field.id)
  if([...field.options].some(o=>o.value===value))field.value=value

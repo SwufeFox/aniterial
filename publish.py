@@ -47,12 +47,23 @@ names = [n for n in order if n in present] + sorted(present - order.keys())
 gallery = {n: [categories.get(n,0), *mapping.get(n,[])] for n in names}
 tag = '<script src="material/gallery.js"></script>'
 assert html.count(tag) == 1
+simple_index = git('show',rev+':simple/gallery.js').decode()
+simple = json.loads(simple_index.removeprefix('const simpleIcons = '))
+simple_files = set(git('ls-tree','-r','--name-only',rev,'simple/icons').decode().splitlines())
+simple_paths = {f'simple/icons/{name}/icon.{ext}' for name in simple for ext in ('svg','png')}
+assert simple_paths == {p for p in simple_files if p.endswith(('/icon.svg','/icon.png'))}
+assert all(re.fullmatch('si_[a-z0-9_]+',n) and n == 'si_'+r['slug'] for n,r in simple.items())
+simple_total = len(json.loads(git('show',rev+':simple/brands.json')))
+simple_tag = '<script src="simple/gallery.js"></script>'
+assert html.count(simple_tag)==1
+html = html.replace(simple_tag, '<script>'+simple_index.replace('<',r'\u003c')+'</script>')
 # An edge can serve the new index before it has all the files in that wave.
-# Include the three most recent exports, with a fixed limit independent of catalog size.
+# Include recent exports in each library, with a fixed limit independent of catalog size.
 recent = {}
-for name in names[-3:]:
+for folder in (['icons/'+n for n in names[-3:]] +
+               ['simple/icons/'+n for n in list(simple)[-6:]]):
  for ext, mime in [('svg', 'image/svg+xml'), ('png', 'image/png')]:
-  path = f'icons/{name}/icon.{ext}'
+  path = f'{folder}/icon.{ext}'
   data = base64.b64encode(git('show',rev+':'+path)).decode('ascii')
   recent[path] = f'data:{mime};base64,{data}'
 assert html.count('const recentFiles={}') == 1
@@ -60,11 +71,12 @@ html = html.replace('const recentFiles={}', 'const recentFiles='+json.dumps(rece
 html = html.replace(tag, '<script>const gallery = '+json.dumps(gallery).replace('<',r'\u003c')+'</script>')
 assert 'concept.png' not in html
 (assets/'index.html').write_text(html)
-(assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names),'materialNames':sum(map(len,mapping.values()))}))
+(assets/'version.json').write_text(json.dumps({'commit':rev,'icons':len(names),'materialNames':sum(map(len,mapping.values())),
+ 'simpleIcons':len(simple),'simpleTotal':simple_total}))
 (assets/'LICENSE.txt').write_bytes(b'\n\n'.join(
- git('show',rev+':'+path) for path in ('NOTICE','LICENSE','refs/LICENSE','material/LICENSE')
+ git('show',rev+':'+path) for path in ('NOTICE','LICENSE','refs/LICENSE','material/LICENSE','simple/LICENSE.md','simple/DISCLAIMER.md')
 ))
-paths={f'icons/{name}/icon.{ext}' for name in names for ext in ['svg','png']}
+paths=simple_paths | {f'icons/{name}/icon.{ext}' for name in names for ext in ['svg','png']}
 for p in assets.rglob('*'):
  if p.is_file() and str(p.relative_to(assets)) not in paths|{'index.html','version.json','LICENSE.txt'}:
   sp.run(['trash',str(p)],check=True)
