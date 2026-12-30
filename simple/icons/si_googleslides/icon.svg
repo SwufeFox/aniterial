@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googleslides" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_googleslides_paper {
+      0%, 92%, 100% { transform: translateX(0) scale(1) }
+      15% { transform: translateX(.36px) scale(1.045,.945) }
+      39% { transform: translateX(-.55px) scale(.956,1.032) }
+      59% { transform: translateX(.24px) scale(1.035,.972) }
+      76% { transform: translateX(-.08px) scale(.989,1.012) }
+    }
+    @keyframes si_googleslides_advance {
+      0% { transform: translateX(0) }
+      15% { transform: translateX(.75px) }
+      57% { transform: translateX(-15.95px) }
+      72% { transform: translateX(-14.65px) }
+      87%, 100% { transform: translateX(-15px) }
+    }
+    @keyframes si_googleslides_turn {
+      0%, 19%, 100% { transform: scale(1) }
+      45% { transform: scale(.75) }
+      65% { transform: scale(1.13) }
+      82% { transform: scale(.965) }
+    }
+    .si_googleslides_paper, .si_googleslides_paper > g { transform-origin: 12px 12px }
+    .si_googleslides_advance, .si_googleslides_advance > g { transform-origin: 12px 13px }
+    .si_googleslides_turn, .si_googleslides_turn > g { transform-origin: 20px 1.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googleslides_paper, svg.si_googleslides:hover .si_googleslides_paper > g {
+        animation: si_googleslides_paper .8s ease-in-out;
+      }
+      .si_googleslides_advance, svg.si_googleslides:hover .si_googleslides_advance > g {
+        animation: si_googleslides_advance .8s cubic-bezier(.37,0,.25,1);
+      }
+      .si_googleslides_turn, svg.si_googleslides:hover .si_googleslides_turn > g {
+        animation: si_googleslides_turn .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_googleslides_sheet">
+      <path d="M6.4 1.5H14.55Q15.17 1.5 15.61 1.94L19.56 5.89Q20 6.33 20 6.95V20.1Q20 22.5 17.6 22.5H6.4Q4 22.5 4 20.1V3.9Q4 1.5 6.4 1.5Z"/>
+    </clipPath>
+    <clipPath id="si_googleslides_window">
+      <rect x="5.55" y="9" width="12.9" height="8"/>
+    </clipPath>
+    <rect id="si_googleslides_frame" x="7.5" y="10.25" width="9" height="5.5" rx=".75" fill="none" stroke="#fff" stroke-width="1.5"/>
+  </defs>
+  <g class="si_googleslides_paper">
+    <g>
+      <g clip-path="url(#si_googleslides_sheet)">
+        <rect width="24" height="24" fill="#FFBF14"/>
+        <g class="si_googleslides_turn">
+          <g>
+            <path fill="#FF8B1D" d="M14.65 0H22V6.85H15.95Q14.65 6.85 14.65 5.55Z"/>
+          </g>
+        </g>
+      </g>
+      <g clip-path="url(#si_googleslides_window)">
+        <g class="si_googleslides_advance">
+          <g>
+            <use href="#si_googleslides_frame"/>
+            <use href="#si_googleslides_frame" x="15"/>
+            <use href="#si_googleslides_frame" x="30"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
