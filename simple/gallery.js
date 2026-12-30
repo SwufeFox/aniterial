@@ -715,5 +715,6 @@ const simpleIcons = {
 "si_conekta":{"title":"Conekta","slug":"conekta","hex":"0A1837","source":"https://www.conekta.com","group":5,"jelly":"Gem"},
 "si_confluence":{"title":"Confluence","slug":"confluence","hex":"172B4D","source":"https://www.atlassian.com/company/news/press-kit","group":5,"jelly":"Share"},
 "si_construct3":{"title":"Construct 3","slug":"construct3","hex":"00FFDA","source":"https://www.construct.net","guidelines":"https://www.construct.net","group":5,"jelly":"Retry"},
-"si_consul":{"title":"Consul","slug":"consul","hex":"F24C53","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":1,"jelly":"Group"}
+"si_consul":{"title":"Consul","slug":"consul","hex":"F24C53","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":1,"jelly":"Group"},
+"si_contabo":{"title":"Contabo","slug":"contabo","hex":"00AAEB","source":"https://contabo.com","group":5,"jelly":"Link"}
 }
