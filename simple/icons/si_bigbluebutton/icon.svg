@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bigbluebutton" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bigbluebutton_pad, .si_bigbluebutton_pad > g { transform-origin: 12px 12px }
+    .si_bigbluebutton_face, .si_bigbluebutton_face > g { transform-origin: 12px 11px }
+    .si_bigbluebutton_letter, .si_bigbluebutton_letter > g { transform-origin: 12px 13px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bigbluebutton_pad, svg.si_bigbluebutton:hover .si_bigbluebutton_pad > g {
+        animation: si_bigbluebutton_press 740ms cubic-bezier(.34,0,.32,1);
+      }
+      .si_bigbluebutton_face, svg.si_bigbluebutton:hover .si_bigbluebutton_face > g {
+        animation: si_bigbluebutton_click 750ms cubic-bezier(.32,0,.3,1);
+      }
+      .si_bigbluebutton_letter, svg.si_bigbluebutton:hover .si_bigbluebutton_letter > g {
+        animation: si_bigbluebutton_spring 800ms cubic-bezier(.32,0,.26,1);
+      }
+    }
+    @keyframes si_bigbluebutton_press {
+      0%, 100% { transform: none }
+      26% { transform: translateY(1.45px) scale(1.042,.84) }
+      49% { transform: translateY(-.2px) scale(.954,1.024) }
+      70% { transform: translateY(.37px) scale(1.019,.96) }
+      86% { transform: translateY(-.07px) scale(.991,1.009) }
+    }
+    @keyframes si_bigbluebutton_click {
+      0%, 100% { transform: none }
+      23% { transform: translateY(1.27px) }
+      46% { transform: translateY(-.94px) }
+      69% { transform: translateY(.43px) }
+      86% { transform: translateY(-.16px) }
+    }
+    @keyframes si_bigbluebutton_spring {
+      0%, 6%, 100% { transform: none }
+      28% { transform: translateY(1.38px) rotate(-4deg) scale(1.03,.83) }
+      50% { transform: translateY(-1.02px) rotate(7deg) scale(.96,1.12) }
+      69% { transform: translateY(.43px) rotate(-3.5deg) scale(1.035,.955) }
+      85% { transform: translateY(-.19px) rotate(1.4deg) scale(.99,1.018) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bigbluebutton_disk">
+      <circle cx="12" cy="12" r="10.4"/>
+    </clipPath>
+  </defs>
+  <g class="si_bigbluebutton_pad">
+    <g>
+      <g clip-path="url(#si_bigbluebutton_disk)">
+        <path fill="#173fce" d="M0 0H24V24H0Z"/>
+        <g class="si_bigbluebutton_face">
+          <g>
+            <ellipse fill="#1765f7" cx="12" cy="9.2" rx="12.7" ry="11.8"/>
+          </g>
+        </g>
+        <g class="si_bigbluebutton_letter">
+          <g>
+            <path fill="#fff" d="M7.3 5.53
+              Q7.3 5.16 7.66 5.23
+              C8.96 5.49 9.68 6.86 9.68 8.47
+              V14.45Q9.68 15.33 10.59 15.33
+              H14.1Q15.01 15.33 15.01 14.43
+              V11.85Q15.01 10.96 14.09 10.96
+              H13.92C12.56 10.96 11.31 10.14 11.13 8.92
+              Q11.08 8.59 11.43 8.59
+              H14.13C15.97 8.59 17.39 10 17.39 11.84
+              V14.44C17.39 16.28 15.97 17.71 14.13 17.71
+              H10.57C8.73 17.71 7.3 16.28 7.3 14.44Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
