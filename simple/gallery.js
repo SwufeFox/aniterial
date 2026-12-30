@@ -240,5 +240,6 @@ const simpleIcons = {
 "si_ansible":{"title":"Ansible","slug":"ansible","hex":"EE0000","source":"https://www.ansible.com/logos","group":1,"jelly":"Stop"},
 "si_answer":{"title":"Answer","slug":"answer","hex":"0033FF","source":"https://answer.dev","group":5,"jelly":"Reply"},
 "si_ansys":{"title":"Ansys","slug":"ansys","hex":"FFB71B","source":"https://www.ansys.com/about-ansys/brand","group":2,"jelly":"Board"},
-"si_antdesign":{"title":"Ant Design","slug":"antdesign","hex":"0170FE","source":"https://ant.design","group":5,"jelly":"Gem"}
+"si_antdesign":{"title":"Ant Design","slug":"antdesign","hex":"0170FE","source":"https://ant.design","group":5,"jelly":"Gem"},
+"si_anta":{"title":"Anta","slug":"anta","hex":"D70010","source":"https://www.anta.com","group":1,"jelly":"Group"}
 }
