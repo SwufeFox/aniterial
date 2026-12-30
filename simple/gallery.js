@@ -305,5 +305,6 @@ const simpleIcons = {
 "si_appsignal":{"title":"AppSignal","slug":"appsignal","hex":"21375A","source":"https://appsignal.com","group":5,"jelly":"Filter"},
 "si_appsmith":{"title":"Appsmith","slug":"appsmith","hex":"2A2F3D","source":"https://www.appsmith.com","group":5,"jelly":"Tools"},
 "si_appveyor":{"title":"AppVeyor","slug":"appveyor","hex":"00B3E0","source":"https://www.appveyor.com","group":5,"jelly":"Globe"},
-"si_appwrite":{"title":"Appwrite","slug":"appwrite","hex":"FD366E","source":"https://appwrite.io/assets","guidelines":"https://appwrite.io/assets","group":1,"jelly":"Branch"}
+"si_appwrite":{"title":"Appwrite","slug":"appwrite","hex":"FD366E","source":"https://appwrite.io/assets","guidelines":"https://appwrite.io/assets","group":1,"jelly":"Branch"},
+"si_aqua":{"title":"Aqua","slug":"aqua","hex":"1904DA","source":"https://www.aquasec.com/brand","guidelines":"https://www.aquasec.com/brand","group":5,"jelly":"Search"}
 }
