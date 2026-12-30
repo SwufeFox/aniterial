@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_doordash" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_doordash_flight { transform-origin: 12px 12px }
+    .si_doordash_tail { transform-origin: 22.1px 14.15px }
+    @keyframes si_doordash_sprint {
+      0%, 94%, 100% { transform: none }
+      23% { transform: translate(-2.65px,.35px) scale(.8,1.12); animation-timing-function: cubic-bezier(.54,0,.8,.6) }
+      41% { transform: translate(.08px,-.24px) scale(1.047,.82); animation-timing-function: cubic-bezier(.15,.42,.32,1) }
+      54% { transform: translate(2.26px,-.12px) scale(.85,1.08) }
+      70% { transform: translate(-.5px,.08px) scale(1.017,.97) }
+      83% { transform: translate(.19px,0) scale(.991,1.012) }
+    }
+    @keyframes si_doordash_flick {
+      0%, 14%, 100% { transform: none }
+      29% { transform: scale(.93,1.13) }
+      47% { transform: scale(1.39,.85) }
+      62% { transform: scale(.85,1.18) }
+      77% { transform: scale(1.095,.92) }
+      90% { transform: scale(.969,1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_doordash_flight.si_doordash_auto,
+      svg.si_doordash:hover .si_doordash_flight.si_doordash_replay {
+        animation: si_doordash_sprint .8s ease-in-out
+      }
+      .si_doordash_tail.si_doordash_auto,
+      svg.si_doordash:hover .si_doordash_tail.si_doordash_replay {
+        animation: si_doordash_flick .8s ease-in-out
+      }
+      svg.si_doordash:hover .si_doordash_auto { transform: none !important }
+    }
+  </style>
+  <g class="si_doordash_flight si_doordash_auto">
+    <g class="si_doordash_flight si_doordash_replay">
+      <g class="si_doordash_tail si_doordash_auto">
+        <g class="si_doordash_tail si_doordash_replay">
+          <path fill="#F72A0B" d="M10.1 14.78H18.1C19.95 14.78 21.08 14.63 22.1 14.15A6 6 0 0 1 16.5 18H13.08Q12.39 18 11.9 17.51L9.8 15.41C9.57 15.18 9.68 14.78 10.1 14.78Z"/>
+        </g>
+      </g>
+      <path fill="#FF5726" d="M2.17 6H16.5A6 6 0 0 1 22.1 14.15C21.11 15.23 19.66 15.72 18.04 15.72H10.38Q10.11 15.72 9.92 15.53L8.93 14.54C8.51 14.12 8.81 13.4 9.41 13.4H16.5A1.4 1.4 0 0 0 16.5 10.6H5.84Q5.14 10.6 4.65 10.11L1.69 7.15C1.27 6.73 1.57 6 2.17 6Z"/>
+    </g>
+  </g>
+</svg>
