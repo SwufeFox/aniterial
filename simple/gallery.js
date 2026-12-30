@@ -57,5 +57,6 @@ const simpleIcons = {
 "si_anthropic":{"title":"Anthropic","slug":"anthropic","hex":"191919","source":"https://www.anthropic.com","group":8,"jelly":"Board"},
 "si_claude":{"title":"Claude","slug":"claude","hex":"D97757","source":"https://claude.ai","group":2,"jelly":"Flame"},
 "si_deno":{"title":"Deno","slug":"deno","hex":"000000","source":"https://github.com/denoland/docs/blob/5dee713844c7447f80acd4093caa9d350d80bf36/static/img/logo.svg","guidelines":"https://deno.com/brand","license":{"type":"MIT"},"group":8,"jelly":"Code"},
-"si_zhihu":{"title":"Zhihu","slug":"zhihu","hex":"0084FF","source":"https://www.zhihu.com","group":5,"jelly":"Monitor"}
+"si_zhihu":{"title":"Zhihu","slug":"zhihu","hex":"0084FF","source":"https://www.zhihu.com","group":5,"jelly":"Monitor"},
+"si_douban":{"title":"Douban","slug":"douban","hex":"2D963D","source":"https://www.douban.com/about","license":{"type":"custom","url":"https://www.douban.com/about/legal#info_data"},"group":4,"jelly":"Activity"}
 }

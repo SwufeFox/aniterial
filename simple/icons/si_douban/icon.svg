@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_douban" width="128" height="128" viewBox="0 0 24 24" fill="#22A457">
+  <style>
+    .si_douban_top { --press:si_douban_cap; transform-origin:12px 3.05px }
+    .si_douban_box { --press:si_douban_stamp; transform-origin:12px 9.55px }
+    .si_douban_left { --press:si_douban_dot; --side:-1; transform-origin:7.6px 16.45px }
+    .si_douban_right { --press:si_douban_dot; --side:1; transform-origin:16.4px 16.45px }
+    .si_douban_base { --press:si_douban_line; transform-origin:12px 21.1px }
+    .si_douban_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_douban .si_douban_part, svg.si_douban:hover .si_douban_part > g {
+        animation:var(--press) .8s cubic-bezier(.28,.05,.24,1)
+      }
+      svg.si_douban .si_douban_right, svg.si_douban:hover .si_douban_right > g {
+        animation-duration:.71s; animation-delay:.09s; animation-fill-mode:backwards
+      }
+    }
+    @keyframes si_douban_cap {
+      0% { transform:translate(-3.1px,-.55px) scale(.58,.75) }
+      19% { transform:translate(.4px,.1px) scale(1.055,.86) }
+      34% { transform:translateY(-.12px) scale(.97,1.08) }
+      49%,100% { transform:none }
+    }
+    @keyframes si_douban_stamp {
+      0%,12% { transform:translateY(-.72px) scale(.72,.65) }
+      32% { transform:translateY(.3px) scale(1.08,.85) }
+      47% { transform:scale(.96,1.04) }
+      63%,100% { transform:none }
+    }
+    @keyframes si_douban_dot {
+      0%,27% { transform:translateX(calc(var(--side) * 2px)) rotate(calc(var(--side) * 30deg)) scale(.44) }
+      49% { transform:translateX(calc(var(--side) * -.55px)) rotate(calc(var(--side) * 12deg)) scale(1.14,.89) }
+      65% { transform:translateX(calc(var(--side) * .16px)) rotate(calc(var(--side) * -5deg)) scale(.96,1.02) }
+      81%,100% { transform:none }
+    }
+    @keyframes si_douban_line {
+      0%,46% { transform:translateY(.55px) scale(.26,.65) }
+      68% { transform:translateY(.18px) scale(1.035,.81) }
+      81% { transform:scale(.96,1.08) }
+      96%,100% { transform:none }
+    }
+  </style>
+  <g class="si_douban_part si_douban_top"><g>
+    <path d="M4.45 1.75h15.1a1.3 1.3 0 0 1 0 2.6H4.45a1.3 1.3 0 0 1 0-2.6Z"/>
+  </g></g>
+  <g class="si_douban_part si_douban_box"><g>
+    <path fill-rule="evenodd" d="M6.15 6h11.7c1.38 0 2.05.7 2.05 2.05v3c0 1.35-.67 2.05-2.05 2.05H6.15c-1.38 0-2.05-.7-2.05-2.05v-3C4.1 6.7 4.77 6 6.15 6ZM7.4 8.15a.8.8 0 0 0-.8.8v1.2a.8.8 0 0 0 .8.8h9.2a.8.8 0 0 0 .8-.8v-1.2a.8.8 0 0 0-.8-.8Z"/>
+  </g></g>
+  <g stroke="#20C68D" stroke-width="2.2" stroke-linecap="round">
+    <g class="si_douban_part si_douban_left"><g>
+      <path d="m7.05 15.8 1.1 1.3"/>
+    </g></g>
+    <g class="si_douban_part si_douban_right"><g>
+      <path d="m16.95 15.8-1.1 1.3"/>
+    </g></g>
+  </g>
+  <g class="si_douban_part si_douban_base"><g>
+    <path d="M2.8 19.8h18.4a1.3 1.3 0 0 1 0 2.6H2.8a1.3 1.3 0 0 1 0-2.6Z"/>
+  </g></g>
+</svg>
