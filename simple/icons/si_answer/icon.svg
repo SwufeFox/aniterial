@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_answer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_answer_bubble,.si_answer_tail { transform-origin:12px 12px }
+    .si_answer_smile { transform-origin:12px 10.8px }
+    @keyframes si_answer_bounce {
+      0%,100% { transform:none }
+      14% { transform:translateY(.85px) scale(1.047,.86) }
+      33% { transform:translateY(-.36px) scale(.945,1.024) }
+      49% { transform:translateY(.48px) scale(1.045,.92) }
+      66% { transform:translateY(-.29px) scale(.974,1.02) }
+      82% { transform:translateY(.16px) scale(1.012,.979) }
+      94% { transform:translateY(-.04px) scale(.997,1.005) }
+    }
+    @keyframes si_answer_reply {
+      0%,100% { transform:none }
+      15% { transform:translateY(.52px) scale(.92,.39) }
+      35% { transform:translateY(-1.23px) scale(.8,1.29) }
+      51% { transform:translateY(.4px) scale(.74,.43) }
+      69% { transform:translateY(-.65px) scale(1.13,1.13) }
+      85% { transform:translateY(.15px) scale(.96,.91) }
+      95% { transform:scale(1.015,1.02) }
+    }
+    @keyframes si_answer_follow {
+      0%,10%,100% { transform:none }
+      23% { transform:scaleY(.89) }
+      42% { transform:scaleY(1.055) }
+      59% { transform:scaleY(.94) }
+      76% { transform:scaleY(1.043) }
+      91% { transform:scaleY(.986) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_answer_bubble.si_answer_start,svg.si_answer:hover .si_answer_bubble.si_answer_replay { animation:si_answer_bounce .8s ease-in-out }
+      .si_answer_smile.si_answer_start,svg.si_answer:hover .si_answer_smile.si_answer_replay { animation:si_answer_reply .8s ease-in-out }
+      .si_answer_tail.si_answer_start,svg.si_answer:hover .si_answer_tail.si_answer_replay { animation:si_answer_follow .8s ease-in-out }
+    }
+  </style>
+  <g class="si_answer_bubble si_answer_start">
+    <g class="si_answer_bubble si_answer_replay">
+      <g class="si_answer_tail si_answer_start">
+        <g class="si_answer_tail si_answer_replay">
+          <path fill="#103DFA" d="M1.65 13H12L22.35 11.8V13.7C22.35 17.25 20.95 18.77 19.18 20.33 18.44 20.98 17.78 21.74 17.02 22.08 16.42 22.35 15.98 22.06 15.98 21.38V20.15Q15.98 19.51 15.32 19.51H7.16C3.6 19.51 1.65 17.62 1.65 14.23Z"/>
+        </g>
+      </g>
+      <path fill="#0798FF" d="M1.65 7.18C1.65 3.65 3.49 1.85 7.03 1.85H16.97C20.51 1.85 22.35 3.65 22.35 7.18V12.93C20.39 15.69 15.75 17.25 10.63 17.25 6.91 17.25 3.64 16.16 1.65 14.03Z"/>
+      <g class="si_answer_smile si_answer_start">
+        <g class="si_answer_smile si_answer_replay">
+          <path fill="#FFF" d="M7.87 10.8H16.13Q16.52 10.8 16.48 11.19A4.5 4.5 0 0 1 7.52 11.19Q7.48 10.8 7.87 10.8Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

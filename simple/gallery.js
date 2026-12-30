@@ -237,5 +237,6 @@ const simpleIcons = {
 "si_animedotjs":{"title":"Anime.js","slug":"animedotjs","hex":"000000","source":"https://github.com/simple-icons/simple-icons/pull/13197#issuecomment-2900606090","group":8,"jelly":"Code"},
 "si_ankermake":{"title":"AnkerMake","slug":"ankermake","hex":"88F387","source":"https://www.ankermake.com","group":4,"jelly":"Sprout"},
 "si_anki":{"title":"Anki","slug":"anki","hex":"80C2EE","source":"https://commons.wikimedia.org/wiki/File:Anki-icon.svg","guidelines":"https://github.com/ankitects/anki/blob/4ab0db3127af8508317f84174aff9d20faedc41a/LICENSE","license":{"type":"AGPL-3.0-only"},"group":5,"jelly":"Star"},
-"si_ansible":{"title":"Ansible","slug":"ansible","hex":"EE0000","source":"https://www.ansible.com/logos","group":1,"jelly":"Stop"}
+"si_ansible":{"title":"Ansible","slug":"ansible","hex":"EE0000","source":"https://www.ansible.com/logos","group":1,"jelly":"Stop"},
+"si_answer":{"title":"Answer","slug":"answer","hex":"0033FF","source":"https://answer.dev","group":5,"jelly":"Reply"}
 }
