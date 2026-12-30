@@ -182,5 +182,6 @@ const simpleIcons = {
 "si_airbnb":{"title":"Airbnb","slug":"airbnb","hex":"FF5A5F","source":"https://www.airbnb.com","group":1,"jelly":"Like"},
 "si_airbrake":{"title":"Airbrake","slug":"airbrake","hex":"FFA500","source":"https://github.com/airbrake/slate/blob/c116f2968bcf4dfda126511de0a2d0f0dc8b6a8e/source/images/logo.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Coin"},
 "si_airbus":{"title":"Airbus","slug":"airbus","hex":"00205B","source":"https://brand.airbus.com/en/asset-library/airbus-logo","guidelines":"https://brand.airbus.com/en/asset-library/airbus-logo","group":5,"jelly":"Send"},
-"si_airbyte":{"title":"Airbyte","slug":"airbyte","hex":"615EFF","source":"https://airbyte.com","group":5,"jelly":"Rocket"}
+"si_airbyte":{"title":"Airbyte","slug":"airbyte","hex":"615EFF","source":"https://airbyte.com","group":5,"jelly":"Rocket"},
+"si_aircall":{"title":"Aircall","slug":"aircall","hex":"00B388","source":"https://aircall.io","group":4,"jelly":"Sprout"}
 }
