@@ -844,5 +844,6 @@ const simpleIcons = {
 "si_deutschebank":{"title":"Deutsche Bank","slug":"deutschebank","hex":"0018A8","source":"https://www.db.com","group":5,"jelly":"Table"},
 "si_deutschepost":{"title":"Deutsche Post","slug":"deutschepost","hex":"FFCC00","source":"https://www.deutschepost.de","guidelines":"https://www.dpdhl-brands.com/de/dp/logo","group":3,"jelly":"Coin"},
 "si_deutschetelekom":{"title":"Deutsche Telekom","slug":"deutschetelekom","hex":"E20074","source":"https://tmap.t-mobile.com/portals/pro74u7a/EXTBrandPortal","guidelines":"https://tmap.t-mobile.com/portals/pro74u7a/EXTBrandPortal","aliases":{"aka":["T-Mobile"],"loc":{"de-AT":"Magenta Telekom","mk-MK":"Македонски Телеком"}},"group":7,"jelly":"Pin"},
-"si_deutschewelle":{"title":"Deutsche Welle","slug":"deutschewelle","hex":"05B2FC","source":"https://www.dw.com","group":5,"jelly":"More"}
+"si_deutschewelle":{"title":"Deutsche Welle","slug":"deutschewelle","hex":"05B2FC","source":"https://www.dw.com","group":5,"jelly":"More"},
+"si_devdotto":{"title":"dev.to","slug":"devdotto","hex":"0A0A0A","source":"https://dev.to","group":8,"jelly":"Prompt"}
 }
