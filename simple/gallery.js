@@ -522,5 +522,6 @@ const simpleIcons = {
 "si_bugcrowd":{"title":"Bugcrowd","slug":"bugcrowd","hex":"F26822","source":"https://www.bugcrowd.com/about/press-kit","guidelines":"https://www.bugcrowd.com/about/press-kit","group":2,"jelly":"Tag"},
 "si_buhl":{"title":"Buhl","slug":"buhl","hex":"023E84","source":"https://buhl.de","group":5,"jelly":"Monitor"},
 "si_buildkite":{"title":"Buildkite","slug":"buildkite","hex":"14CC80","source":"https://buildkite.com/brand-assets","guidelines":"https://buildkite.com/brand-assets","group":4,"jelly":"Repost"},
-"si_builtbybit":{"title":"BuiltByBit","slug":"builtbybit","hex":"2D87C3","source":"https://builtbybit.com/wiki/branding","guidelines":"https://builtbybit.com/wiki/branding","group":5,"jelly":"Gem"}
+"si_builtbybit":{"title":"BuiltByBit","slug":"builtbybit","hex":"2D87C3","source":"https://builtbybit.com/wiki/branding","guidelines":"https://builtbybit.com/wiki/branding","group":5,"jelly":"Gem"},
+"si_bukalapak":{"title":"Bukalapak","slug":"bukalapak","hex":"E31E52","source":"https://www.bukalapak.com","guidelines":"https://brand.bukalapak.design/brand-elements#logo-overview","group":1,"jelly":"Diff"}
 }
