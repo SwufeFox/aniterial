@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_duo">
+  <style>
+    @keyframes mi_duo_bounce {
+      0%, 96%, 100% { transform: none }
+      15% { transform: translateY(1.35px) scale(1.055,.855) }
+      36% { transform: translateY(-.55px) scale(.966,1.008) }
+      57% { transform: translateY(.52px) scale(1.033,.953) }
+      76% { transform: translateY(-.2px) scale(.992,1.014) }
+    }
+    @keyframes mi_duo_pop {
+      0%, 96%, 100% { transform: none }
+      19% { transform: translate(1.12px,1.45px) rotate(5deg) scale(.77,.63) }
+      39% { transform: translate(.52px,-.86px) rotate(-6deg) scale(1.08,1.16) }
+      55% { transform: translate(-.38px,.4px) rotate(2.8deg) scale(.962,.934) }
+      74% { transform: translate(.12px,-.14px) rotate(-1.2deg) scale(1.018,1.03) }
+    }
+    @keyframes mi_duo_extend {
+      0%, 97%, 100% { transform: none }
+      19%, 29% { transform: scale(.18,.54) }
+      50% { transform: scale(1.17,1.06) }
+      65% { transform: scale(.898,.95) }
+      81% { transform: scale(1.038,1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_duo_badge, .mi_duo_badge > g { transform-origin: 12px 12px }
+      .mi_duo_camera, .mi_duo_camera > g { transform-origin: 10px 12px }
+      .mi_duo_lens, .mi_duo_lens > g { transform-origin: 13.7px 12px }
+      .mi_duo_badge, svg.mi_duo:hover .mi_duo_badge > g { animation: mi_duo_bounce .8s ease-in-out }
+      .mi_duo_camera, svg.mi_duo:hover .mi_duo_camera > g { animation: mi_duo_pop .8s ease-in-out }
+      .mi_duo_lens, svg.mi_duo:hover .mi_duo_lens > g { animation: mi_duo_extend .8s ease-in-out }
+    }
+  </style>
+  <g class="mi_duo_badge">
+    <g>
+      <path fill="#48B5FF" d="M12 2h7.9A2.1 2.1 0 0 1 22 4.1V12A10 10 0 1 1 12 2Z"/>
+    </g>
+  </g>
+  <g class="mi_duo_camera" fill="#fff">
+    <g>
+      <g class="mi_duo_lens">
+        <g>
+          <path d="M13 11.6 17.6 8.5C18.1 8.16 18.75 8.51 18.75 9.13v5.74c0 .62-.65 .97-1.15 .63L13 12.4Z"/>
+        </g>
+      </g>
+      <rect x="5.85" y="8.35" width="8.45" height="7.3" rx="1.65"/>
+    </g>
+  </g>
+</svg>
