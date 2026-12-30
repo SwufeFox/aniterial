@@ -104,5 +104,6 @@ const simpleIcons = {
 "si_dotnet":{"title":".NET","slug":"dotnet","hex":"512BD4","source":"https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg","guidelines":"https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/dotnet-styleGuide-2024.pdf","license":{"type":"CC0-1.0"},"group":5,"jelly":"Code"},
 "si_php":{"title":"PHP","slug":"php","hex":"777BB4","source":"https://php.net/download-logos.php","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Code"},
 "si_dotenv":{"title":".ENV","slug":"dotenv","hex":"ECD53F","source":"https://github.com/motdotla/dotenv/blob/40e75440337d1de2345dc8326d6108331f583fd8/dotenv.svg","aliases":{"aka":["Dotenv"]},"group":3,"jelly":"Coin"},
-"si_e":{"title":"/e/","slug":"e","hex":"000000","source":"https://doc.e.foundation","group":8,"jelly":"Code"}
+"si_e":{"title":"/e/","slug":"e","hex":"000000","source":"https://doc.e.foundation","group":8,"jelly":"Code"},
+"si_1dot1dot1dot1":{"title":"1.1.1.1","slug":"1dot1dot1dot1","hex":"221E68","source":"https://one.one.one.one","group":5,"jelly":"Cloud"}
 }
