@@ -189,5 +189,6 @@ const simpleIcons = {
 "si_airtable":{"title":"Airtable","slug":"airtable","hex":"18BFFF","source":"https://airtable.com/newsroom","group":5,"jelly":"Table"},
 "si_airtel":{"title":"Airtel","slug":"airtel","hex":"E40000","source":"https://www.airtel.in/logo-tune","group":1,"jelly":"Group"},
 "si_ajv":{"title":"Ajv","slug":"ajv","hex":"23C8D2","source":"https://github.com/ajv-validator/ajv/blob/95b15b683dfb60f63c5129b0426629b968d53af8/docs/.vuepress/public/img/ajv.svg","license":{"type":"MIT"},"group":5,"jelly":"Gem"},
-"si_akamai":{"title":"Akamai","slug":"akamai","hex":"0096D6","source":"https://www.akamai.com","group":5,"jelly":"Reply"}
+"si_akamai":{"title":"Akamai","slug":"akamai","hex":"0096D6","source":"https://www.akamai.com","group":5,"jelly":"Reply"},
+"si_akasaair":{"title":"Akasa Air","slug":"akasaair","hex":"FF6300","source":"https://www.akasaair.com","group":2,"jelly":"Flame"}
 }

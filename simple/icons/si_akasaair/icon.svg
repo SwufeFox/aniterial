@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_akasaair" viewBox="0 0 24 24" width="128" height="128" fill="#ff6026">
+  <style>
+    .si_akasaair_lead {
+      transform-origin: 16px 12px;
+      --si_akasaair_motion: si_akasaair_climb;
+    }
+    .si_akasaair_wing {
+      transform-origin: 5.5px 15px;
+      --si_akasaair_motion: si_akasaair_bank;
+    }
+    .si_akasaair_glint {
+      transform-origin: 3.6px 19px;
+      --si_akasaair_motion: si_akasaair_sweep;
+    }
+    .si_akasaair_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_akasaair_auto, svg.si_akasaair:hover .si_akasaair_replay {
+        animation: var(--si_akasaair_motion) .8s cubic-bezier(.32,0,.24,1);
+      }
+    }
+    @keyframes si_akasaair_climb {
+      0%   { transform: translate(2.6px,6.4px) rotate(-13deg) scale(.45,.56) }
+      43%  { transform: translate(.45px,-1px) rotate(4deg) scale(.96,1.08) }
+      62%  { transform: translate(.12px,.46px) rotate(-1deg) scale(1.04,.94) }
+      79%  { transform: translateY(-.16px) scale(.99,1.02) }
+      100% { transform: none }
+    }
+    @keyframes si_akasaair_bank {
+      0%,13% { transform: translate(-1.8px,4.6px) rotate(9deg) scale(.48) }
+      54%  { transform: translate(-.46px,-.86px) rotate(-5deg) scale(.96,1.06) }
+      71%  { transform: translate(-.12px,.36px) rotate(1deg) scale(1.04,.94) }
+      86%  { transform: translateY(-.13px) scale(.99,1.02) }
+      100% { transform: none }
+    }
+    @keyframes si_akasaair_sweep {
+      0%,27% { transform: scale(.08) }
+      66%  { transform: scale(1.06,1.08) }
+      82%  { transform: scale(.97,.94) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_akasaair_auto si_akasaair_lead">
+    <g class="si_akasaair_replay">
+      <path d="M14.35 3.15H15.7C16.1 3.15 16.25 3.45 16 3.78C14.67 5.53 15.34 7.88 16.87 10.64L22.35 19.86C22.6 20.29 22.37 20.65 21.88 20.65C18.32 20.65 16.04 19.45 14.46 16.63L10.22 8.89C9.67 7.89 9.7 7.19 10.21 6.27L10.87 5.11C11.68 3.68 12.68 3.15 14.35 3.15Z"/>
+    </g>
+  </g>
+  <g class="si_akasaair_auto si_akasaair_wing">
+    <g class="si_akasaair_replay">
+      <path d="M1.66 20.04L7.94 9.59C8.16 9.21 8.54 9.2 8.74 9.59C9.76 11.58 10.01 13.92 9.32 16.01C8.33 19.03 5.57 20.85 2.13 20.85C1.62 20.85 1.4 20.48 1.66 20.04Z"/>
+      <g class="si_akasaair_auto si_akasaair_glint" fill="#ffc446">
+        <g class="si_akasaair_replay">
+          <path d="M3.24 19.2C4.43 17.47 7.38 16.16 8 12.2C8.04 11.94 8.28 11.93 8.33 12.2C9.02 15.93 7.04 18.96 3.47 19.52C3.22 19.56 3.08 19.43 3.24 19.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
