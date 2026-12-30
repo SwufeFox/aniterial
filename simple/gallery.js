@@ -170,5 +170,6 @@ const simpleIcons = {
 "si_aidungeon":{"title":"AI Dungeon","slug":"aidungeon","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:AI_Dungeon_Logo.png","group":8,"jelly":"Terminal"},
 "si_aisdk":{"title":"AI SDK","slug":"aisdk","hex":"000000","source":"https://vercel.com/geist/brands#ai-sdk","guidelines":"https://vercel.com/legal/terms","group":8,"jelly":"Code"},
 "si_aib":{"title":"AIB","slug":"aib","hex":"7F2B7B","source":"https://aib.ie","aliases":{"aka":["Allied Irish Banks"]},"group":7,"jelly":"Code"},
-"si_aiohttp":{"title":"AIOHTTP","slug":"aiohttp","hex":"2C5BB4","source":"https://github.com/aio-libs/aiohttp/blob/fb5fe72b1bca3b899af579d376f5fe45745410e4/docs/aiohttp-plain.svg","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"}
+"si_aiohttp":{"title":"AIOHTTP","slug":"aiohttp","hex":"2C5BB4","source":"https://github.com/aio-libs/aiohttp/blob/fb5fe72b1bca3b899af579d376f5fe45745410e4/docs/aiohttp-plain.svg","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"},
+"si_aiqfome":{"title":"Aiqfome","slug":"aiqfome","hex":"7A1FA2","source":"https://github.com/aiqfome/aiq-design-system/blob/457a104c6cb1a42975908fdb05b2e0b83f3fabb4/public/logo.svg","group":6,"jelly":"Code"}
 }
