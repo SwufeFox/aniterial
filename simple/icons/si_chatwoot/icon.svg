@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_chatwoot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_chatwoot_swing {
+      0%,100% { transform: rotate(0deg) translate(0,0) }
+      22% { transform: rotate(19deg) translate(-.4px,-.5px) }
+      47% { transform: rotate(-14deg) translate(.45px,.35px) }
+      68% { transform: rotate(6deg) translate(-.18px,-.22px) }
+      84% { transform: rotate(-2deg) translate(.06px,.08px) }
+    }
+    @keyframes si_chatwoot_pop {
+      0%,9%,100% { transform: translateY(0) scale(1) }
+      25% { transform: translateY(1.55px) scale(.73,.46) }
+      43% { transform: translateY(-.68px) scale(1.07,1.21) }
+      59% { transform: translateY(.35px) scale(1.1,.89) }
+      74% { transform: translateY(-.14px) scale(.97,1.05) }
+      88% { transform: translateY(.04px) scale(1.012,.984) }
+    }
+    @keyframes si_chatwoot_snap {
+      0%,100% { transform: scale(1) skew(0deg,0deg) }
+      17%,44% { transform: scale(.6) skew(0deg,0deg) }
+      57% { transform: scale(1) skew(7deg,7deg) }
+      71% { transform: scale(.91) skew(0deg,0deg) }
+      85% { transform: scale(1) skew(2deg,2deg) }
+    }
+    .si_chatwoot_light, .si_chatwoot_light > g { transform-origin: 12px 12px }
+    .si_chatwoot_message, .si_chatwoot_message > g,
+    .si_chatwoot_corner, .si_chatwoot_corner > g { transform-origin: 11.5px 11.75px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_chatwoot_light, svg.si_chatwoot:hover .si_chatwoot_light > g {
+        animation: si_chatwoot_swing 760ms ease-in-out
+      }
+      .si_chatwoot_message, svg.si_chatwoot:hover .si_chatwoot_message > g {
+        animation: si_chatwoot_pop 800ms cubic-bezier(.34,0,.27,1)
+      }
+      .si_chatwoot_corner, svg.si_chatwoot:hover .si_chatwoot_corner > g {
+        animation: si_chatwoot_snap 800ms cubic-bezier(.35,0,.19,1)
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_chatwoot_rim">
+      <circle cx="12" cy="12" r="10.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#si_chatwoot_rim)">
+    <path fill="#087FF5" d="M0 0H24V24H0Z"/>
+    <g class="si_chatwoot_light">
+      <g>
+        <circle fill="#32B2FF" cx="9.25" cy="9.1" r="12.75"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_chatwoot_message" fill="#FFF">
+    <g>
+      <circle cx="11.5" cy="11.75" r="4.9"/>
+      <g class="si_chatwoot_corner">
+        <g>
+          <path d="M11.5 11.75h4.9v4.6q0 .3-.3 .3h-4.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

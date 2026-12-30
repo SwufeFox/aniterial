@@ -589,5 +589,6 @@ const simpleIcons = {
 "si_chartdotjs":{"title":"Chart.js","slug":"chartdotjs","hex":"FF6384","source":"https://www.chartjs.org","group":1,"jelly":"Voice"},
 "si_chartmogul":{"title":"ChartMogul","slug":"chartmogul","hex":"13324B","source":"https://chartmogul.com/company/","group":5,"jelly":"RunLog"},
 "si_chase":{"title":"Chase","slug":"chase","hex":"117ACA","source":"https://commons.wikimedia.org/wiki/File:Chase_logo_2007.svg","group":5,"jelly":"Send"},
-"si_chatbot":{"title":"ChatBot","slug":"chatbot","hex":"0066FF","source":"https://chatbot.design","guidelines":"https://chatbot.design","group":5,"jelly":"Monitor"}
+"si_chatbot":{"title":"ChatBot","slug":"chatbot","hex":"0066FF","source":"https://chatbot.design","guidelines":"https://chatbot.design","group":5,"jelly":"Monitor"},
+"si_chatwoot":{"title":"Chatwoot","slug":"chatwoot","hex":"1F93FF","source":"https://www.chatwoot.com","group":5,"jelly":"Reply"}
 }
