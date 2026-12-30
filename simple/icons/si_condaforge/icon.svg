@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_condaforge" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_condaforge_strike {
+      0%,92%,100% { transform: none }
+      10% { transform: scale(.98,1.05) }
+      22% { transform: scale(1.06,.87) }
+      40% { transform: scale(.965,1.085) }
+      56% { transform: scale(1.018,.96) }
+      74% { transform: scale(.993,1.015) }
+    }
+    @keyframes si_condaforge_ring {
+      0%,10%,96%,100% { transform: none }
+      21% { transform: skewY(2.8deg) scaleY(.94) }
+      35% { transform: skewY(-2deg) scaleY(1.07) }
+      49% { transform: skewY(1.25deg) scaleY(.97) }
+      64% { transform: skewY(-.7deg) scaleY(1.015) }
+      79% { transform: skewY(.3deg) }
+    }
+    @keyframes si_condaforge_shine {
+      0%,10%,100% { transform: none }
+      24% { transform: translateX(-6.1px) scaleX(.32) }
+      42% { transform: translateX(-2.5px) scaleX(1.6) }
+      57% { transform: translateX(1.25px) scaleX(.78) }
+      73% { transform: translateX(-.55px) scaleX(1.09) }
+      87% { transform: translateX(.18px) scaleX(.97) }
+    }
+    .si_condaforge_body { transform-origin: 12px 18px; --si_condaforge_move: si_condaforge_strike }
+    .si_condaforge_head { transform-origin: 13.6px 12.5px; --si_condaforge_move: si_condaforge_ring }
+    .si_condaforge_line { transform-origin: 17.4px 7.6px; --si_condaforge_move: si_condaforge_shine }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_condaforge_load, svg.si_condaforge:hover .si_condaforge_replay {
+        animation: var(--si_condaforge_move) .8s cubic-bezier(.35,0,.28,1)
+      }
+      svg.si_condaforge:hover .si_condaforge_load { transform: none !important }
+    }
+  </style>
+  <g class="si_condaforge_body si_condaforge_load" fill="#5956E8">
+    <g class="si_condaforge_body si_condaforge_replay">
+      <path d="M10.25 11.65H16.95V13.02Q16.95 13.53 17.38 13.88L19.3 15.46Q19.7 15.8 19.7 16.3V17.27Q19.7 18 18.97 18H16.55Q15.96 18 15.86 17.41C15.64 16.18 14.77 15.56 13.6 15.56S11.56 16.18 11.34 17.41Q11.24 18 10.65 18H8.23Q7.5 18 7.5 17.27V16.3Q7.5 15.8 7.9 15.46L9.82 13.88Q10.25 13.53 10.25 13.02Z"/>
+      <g class="si_condaforge_head si_condaforge_load">
+        <g class="si_condaforge_head si_condaforge_replay">
+          <path d="M2.28 7H7.62Q8.04 7 8.31 6.52Q8.59 6 9.13 6H21.7Q22.45 6 22.45 6.75V8.44Q22.45 9.14 21.73 9.16C18.93 9.23 16.95 10.56 16.95 12.6H10.25C10.25 11.63 9.6 11.2 8.49 11.08C5.92 10.81 3.07 9.57 1.76 8.17C1.28 7.66 1.6 7 2.28 7Z"/>
+          <g class="si_condaforge_line si_condaforge_load">
+            <g class="si_condaforge_line si_condaforge_replay">
+              <path d="M14.75 7.6H20.05" stroke="#FF9854" stroke-width="1.25" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
