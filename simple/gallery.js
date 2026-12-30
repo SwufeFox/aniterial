@@ -64,5 +64,6 @@ const simpleIcons = {
 "si_taobao":{"title":"Taobao","slug":"taobao","hex":"E94F20","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Flame"},
 "si_kuaishou":{"title":"Kuaishou","slug":"kuaishou","hex":"FF4906","source":"https://www.kuaishou.com/official/material-lib","guidelines":"https://www.kuaishou.com/official/material-lib","group":2,"jelly":"Flame"},
 "si_alibabacloud":{"title":"Alibaba Cloud","slug":"alibabacloud","hex":"FF6A00","source":"https://www.alibabagroup.com/en/ir/reports","group":2,"jelly":"Flame"},
-"si_xiaohongshu":{"title":"Xiaohongshu","slug":"xiaohongshu","hex":"FF2442","source":"https://pro.xiaohongshu.com","aliases":{"loc":{"zh-CN":"小红书"}},"group":1,"jelly":"Stop"}
+"si_xiaohongshu":{"title":"Xiaohongshu","slug":"xiaohongshu","hex":"FF2442","source":"https://pro.xiaohongshu.com","aliases":{"loc":{"zh-CN":"小红书"}},"group":1,"jelly":"Stop"},
+"si_sinaweibo":{"title":"Sina Weibo","slug":"sinaweibo","hex":"E6162D","source":"https://en.wikipedia.org/wiki/Sina_Weibo","group":1,"jelly":"Voice"}
 }
