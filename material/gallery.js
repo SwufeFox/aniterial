@@ -1994,5 +1994,6 @@ const gallery = {
   "mi_adb": [5, "adb"],
   "mi_api": [5, "api"],
   "mi_http": [5, "http"],
-  "mi_copyright": [5, "copyright"]
+  "mi_copyright": [5, "copyright"],
+  "mi_logo_dev": [5, "logo_dev"]
 }
