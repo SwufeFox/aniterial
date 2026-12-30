@@ -147,5 +147,6 @@ const simpleIcons = {
 "si_ada":{"title":"Ada","slug":"ada","hex":"000000","source":"https://ada-lang-io.github.io/ada-logo-editor/","guidelines":"https://blog.adacore.com/our-contribution-to-the-ada-logo-discussion","license":{"type":"CC0-1.0"},"group":8,"jelly":"Monitor"},
 "si_adafruit":{"title":"Adafruit","slug":"adafruit","hex":"000000","source":"https://www.adafruit.com","group":8,"jelly":"Sprout"},
 "si_adaway":{"title":"AdAway","slug":"adaway","hex":"B71C1C","source":"https://github.com/AdAway/adaway.github.io/blob/afbe891b58ab5d0207a98a4a2fac410a55710914/assets/img/logo.svg","group":1,"jelly":"Stop"},
-"si_adblock":{"title":"AdBlock","slug":"adblock","hex":"F40D12","source":"https://getadblock.com","group":1,"jelly":"Stop"}
+"si_adblock":{"title":"AdBlock","slug":"adblock","hex":"F40D12","source":"https://getadblock.com","group":1,"jelly":"Stop"},
+"si_adblockplus":{"title":"Adblock Plus","slug":"adblockplus","hex":"C70D2C","source":"https://adblockplus.org","group":1,"jelly":"Voice"}
 }
