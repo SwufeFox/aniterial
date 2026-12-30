@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_apple" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_apple_bob {
+      0%, 96%, 100% { transform: none }
+      16% { transform: translateY(.28px) rotate(-2deg) scale(1.07,.915) }
+      40% { transform: translateY(-1.48px) rotate(2.5deg) scale(.96,1.005) }
+      62% { transform: translateY(.24px) rotate(-1.5deg) scale(1.05,.935) }
+      79% { transform: translateY(-.38px) rotate(.7deg) scale(.99,1.01) }
+    }
+    @keyframes si_apple_flutter {
+      0%, 7%, 100% { transform: none }
+      19% { transform: translate(-.38px,.92px) rotate(-14deg) scale(.94,.95) }
+      39% { transform: translate(.56px,-1.44px) rotate(18deg) scale(1,.91) }
+      48% { transform: translate(.6px,-1.53px) rotate(21deg) scale(1,.93) }
+      68% { transform: translate(-.26px,.58px) rotate(-14deg) scale(.99,.95) }
+      84% { transform: translate(.1px,-.42px) rotate(7deg) }
+    }
+    .si_apple_fruit, .si_apple_fruit_replay { transform-origin: 12px 22.4px }
+    .si_apple_leaf, .si_apple_leaf_replay { transform-origin: 11.65px 5.55px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_apple_fruit, svg.si_apple:hover .si_apple_fruit_replay { animation: si_apple_bob .8s ease-in-out }
+      .si_apple_leaf, svg.si_apple:hover .si_apple_leaf_replay { animation: si_apple_flutter .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_apple_silhouette">
+      <path d="M12 7.98C11.24 7.98 10.03 7.06 8.59 7.06C5.42 7.06 3.22 9.67 3.22 13.12C3.22 15.86 4.91 19.73 7.01 21.6C7.63 22.15 8.23 22.42 8.98 22.42C10.06 22.42 10.89 21.58 12.3 21.58C13.7 21.58 14.48 22.42 15.68 22.42C17.61 22.42 19.77 19.28 20.62 17.06Q20.76 16.71 20.4 16.54C18.95 15.87 17.93 14.41 17.93 12.68C17.93 11.17 18.74 9.89 19.92 9.12Q20.23 8.92 19.99 8.64C19.02 7.55 17.64 7 15.98 7C14.34 7 12.92 7.98 12 7.98Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_apple_fruit">
+    <g class="si_apple_fruit_replay">
+      <g clip-path="url(#si_apple_silhouette)">
+        <path fill="#06AA7B" d="M2 6H22V23H2Z"/>
+        <path fill="#25CB95" d="M4.3 8C9.37 10.92 10.09 17.5 6.74 22.33H2V8Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_apple_leaf">
+    <g class="si_apple_leaf_replay">
+      <path fill="#25CB95" d="M11.5 5.36C11.53 3.39 13.42 1.54 15.73 1.48Q16.15 1.47 16.11 1.9C15.92 3.95 14.14 5.68 11.86 5.72Q11.49 5.73 11.5 5.36Z"/>
+    </g>
+  </g>
+</svg>
