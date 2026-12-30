@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_burst_mode">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_burst_mode .mi_burst_mode_photo {
+        --mi_burst_mode_action: mi_burst_mode_expose 800ms;
+        --mi_burst_mode_origin: 8.5px 12px;
+      }
+      .mi_burst_mode .mi_burst_mode_peaks {
+        --mi_burst_mode_action: mi_burst_mode_develop 800ms;
+        --mi_burst_mode_origin: 15.5px 17.1px;
+      }
+      .mi_burst_mode .mi_burst_mode_near {
+        --mi_burst_mode_action: mi_burst_mode_echo 680ms 56ms;
+        --mi_burst_mode_origin: 6px 12px;
+        --mi_burst_mode_kick: -.1px;
+      }
+      .mi_burst_mode .mi_burst_mode_far {
+        --mi_burst_mode_action: mi_burst_mode_echo 680ms 120ms;
+        --mi_burst_mode_origin: 2.5px 12px;
+        --mi_burst_mode_kick: -.65px;
+      }
+      .mi_burst_mode .mi_burst_mode_play,
+      svg.mi_burst_mode:hover .mi_burst_mode_play > g {
+        transform-origin: var(--mi_burst_mode_origin);
+        animation: var(--mi_burst_mode_action) cubic-bezier(.38,0,.22,1);
+      }
+      svg.mi_burst_mode:hover .mi_burst_mode_play { animation-duration: 0s }
+      @keyframes mi_burst_mode_expose {
+        0%, 100% { transform: none }
+        10% { transform: scale(.78,.88) }
+        18% { transform: scale(1.06,1.13) }
+        33% { transform: scale(.81,.91) }
+        41% { transform: scale(1.055,1.11) }
+        56% { transform: scale(.84,.92) }
+        64% { transform: scale(1.045,1.09) }
+        76% { transform: scale(.965,.955) }
+        87% { transform: scale(1.013,1.018) }
+      }
+      @keyframes mi_burst_mode_develop {
+        0%, 100% { transform: none; opacity: 1 }
+        11%, 34%, 57% { transform: translateX(-.4px) scale(.92,.48); opacity: .48 }
+        21%, 44%, 67% { transform: translateX(.28px) scale(1.035,1.22); opacity: 1 }
+        79% { transform: scale(1,.92) }
+        90% { transform: scale(1,1.03) }
+      }
+      @keyframes mi_burst_mode_echo {
+        0%, 100% { transform: none }
+        11%, 38%, 65% { transform: scale(1.05,.56) }
+        21%, 48%, 75% { transform: translateX(var(--mi_burst_mode_kick)) scale(.91,1.17) }
+        86% { transform: scale(1.02,.93) }
+        94% { transform: scale(1,1.025) }
+      }
+    }
+  </style>
+  <g fill="#009F70">
+    <g class="mi_burst_mode_play mi_burst_mode_far">
+      <g><rect x="1.5" y="5" width="2" height="14" rx="1"/></g>
+    </g>
+    <g class="mi_burst_mode_play mi_burst_mode_near">
+      <g><rect x="5" y="5" width="2" height="14" rx="1"/></g>
+    </g>
+  </g>
+  <g class="mi_burst_mode_play mi_burst_mode_photo">
+    <g>
+      <rect x="8.5" y="5" width="14" height="14" rx="3.3" fill="#22CA91"/>
+      <g class="mi_burst_mode_play mi_burst_mode_peaks">
+        <g>
+          <path fill="#FFF" d="M11.37 17.1C10.4 17.1 9.97 16.11 10.56 15.36L12.33 13.15Q13.08 12.22 13.86 13.15L14.86 14.34L16.64 12.04Q17.4 11.04 18.16 12.04L20.51 15.37C21.05 16.13 20.61 17.1 19.65 17.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
