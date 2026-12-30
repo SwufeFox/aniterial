@@ -313,5 +313,6 @@ const simpleIcons = {
 "si_arcgis":{"title":"ArcGIS","slug":"arcgis","hex":"2C7AC3","source":"https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview","group":5,"jelly":"Globe"},
 "si_archlinux":{"title":"Arch Linux","slug":"archlinux","hex":"1793D1","source":"https://www.archlinux.org/art","guidelines":"https://wiki.archlinux.org/index.php/DeveloperWiki:TrademarkPolicy#Logo_Usage_Guidelines","group":5,"jelly":"Send"},
 "si_archicad":{"title":"Archicad","slug":"archicad","hex":"2D50A5","source":"https://graphisoft.com/contact-us/press-relations#/documents/archicad-logo-98604","group":5,"jelly":"File"},
-"si_archiveofourown":{"title":"Archive of Our Own","slug":"archiveofourown","hex":"990000","source":"https://archiveofourown.org","group":1,"jelly":"Like"}
+"si_archiveofourown":{"title":"Archive of Our Own","slug":"archiveofourown","hex":"990000","source":"https://archiveofourown.org","group":1,"jelly":"Like"},
+"si_ardour":{"title":"Ardour","slug":"ardour","hex":"C61C3E","source":"https://github.com/Ardour/ardour/blob/c5a0c0f6e0fc1ed0b94f94af38d5b55d49882add/tools/misc_resources/ardour_bw.svg","group":1,"jelly":"Voice"}
 }
