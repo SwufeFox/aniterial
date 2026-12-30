@@ -1951,5 +1951,6 @@ const gallery = {
   "mi_rtt": [3, "rtt"],
   "mi_tty": [3, "tty"],
   "mi_sip": [3, "sip"],
-  "mi_g_translate": [3, "g_translate"]
+  "mi_g_translate": [3, "g_translate"],
+  "mi_translate": [3, "translate"]
 }

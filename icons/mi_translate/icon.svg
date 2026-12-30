@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_translate" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Translate">
+  <style>
+    .mi_translate_send, .mi_translate_send > g { transform-origin: 8.5px 9.5px }
+    .mi_translate_receive, .mi_translate_receive > g { transform-origin: 16.65px 17.6px }
+    .mi_translate_bar, .mi_translate_bar > g { transform-origin: 16.65px 17.85px }
+    @keyframes mi_translate_send {
+      0% { color: #0876EA }
+      15% { color: #0876EA; transform: translate(-.12px,-.24px) rotate(-5deg) scale(1.055,.89) }
+      31% { color: #48B5FF; transform: translate(.24px,.63px) rotate(-2deg) scale(.91,1.035) }
+      47% { transform: translate(-.18px,-.15px) rotate(2deg) scale(1.035,.96) }
+      64% { transform: rotate(-1deg) scale(.985,1.015) }
+      81%, 100% { transform: none }
+    }
+    @keyframes mi_translate_receive {
+      0%, 23% { color: #48B5FF; transform: none }
+      31% { transform: translate(.18px,.22px) scale(.96,.97) }
+      40% { color: #0876EA; transform: translate(.56px,.5px) rotate(4deg) scale(1.04,.85) }
+      57% { transform: translate(.24px,-.92px) rotate(-4deg) scale(.95,1.095) }
+      72% { transform: translate(0,.33px) rotate(1.5deg) scale(1.05,.92) }
+      86% { transform: translate(0,-.11px) rotate(-.6deg) scale(.99,1.025) }
+      100% { transform: none }
+    }
+    @keyframes mi_translate_bar {
+      0%, 30% { transform: none }
+      46% { transform: translate(.15px,.6px) rotate(4deg) scale(1.07,.94) }
+      64% { transform: translate(0,-.42px) rotate(-3deg) scale(.93,1.04) }
+      80% { transform: translate(0,.18px) rotate(1deg) scale(1.03,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_translate:not(:hover) .mi_translate_send,
+      svg.mi_translate:hover .mi_translate_send > g { animation: mi_translate_send .8s ease-in-out }
+      svg.mi_translate:not(:hover) .mi_translate_receive,
+      svg.mi_translate:hover .mi_translate_receive > g { animation: mi_translate_receive .8s ease-in-out }
+      svg.mi_translate:not(:hover) .mi_translate_bar,
+      svg.mi_translate:hover .mi_translate_bar > g { animation: mi_translate_bar .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <path id="mi_translate_sweep" d="M11.25 5.05C10.38 9.1 6.85 13 2.67 14.53C1.09 15.12 1.94 17.43 3.54 16.85C8.58 15.04 12.77 10.31 13.68 5.25Z"/>
+    <clipPath id="mi_translate_crossing"><use href="#mi_translate_sweep"/></clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" fill="none">
+    <g class="mi_translate_send" color="#48B5FF">
+      <g stroke="currentColor">
+        <use href="#mi_translate_sweep" fill="currentColor" stroke="none"/>
+        <path d="M8.7 2.65V5.15M2.85 5.15H14.55"/>
+        <path d="M5.55 8.95C6.85 10.35 8.85 12.05 10.78 13.11"/>
+        <path d="M5.55 8.95C6.85 10.35 8.85 12.05 10.78 13.11" clip-path="url(#mi_translate_crossing)" stroke="#0876EA"/>
+      </g>
+    </g>
+    <g class="mi_translate_receive" color="#0876EA">
+      <g stroke="currentColor">
+        <path d="M12 21L16.11 10.8Q16.65 9.5 17.19 10.8L21.3 21" stroke-width="2.45"/>
+        <g class="mi_translate_bar">
+          <g><path d="M13.45 17.85H19.85" stroke-width="2.2"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
