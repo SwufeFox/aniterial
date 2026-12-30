@@ -1990,5 +1990,6 @@ const gallery = {
   "mi_account_tree": [5, "account_tree"],
   "mi_schema": [5, "schema"],
   "mi_commit": [5, "commit"],
-  "mi_mediation": [5, "mediation"]
+  "mi_mediation": [5, "mediation"],
+  "mi_adb": [5, "adb"]
 }
