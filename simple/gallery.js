@@ -25,5 +25,6 @@ const simpleIcons = {
 "si_vite":{"title":"Vite","slug":"vite","hex":"9135FF","source":"https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vite/vite-icon-color-bracketless.svg","group":6,"jelly":"Code"},
 "si_angular":{"title":"Angular","slug":"angular","hex":"0F0F11","source":"https://angular.dev/press-kit","guidelines":"https://angular.dev/press-kit","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Voice"},
 "si_svelte":{"title":"Svelte","slug":"svelte","hex":"FF3E00","source":"https://github.com/sveltejs/branding/blob/c4dfca6743572087a6aef0e109ffe3d95596e86a/svelte-logo.svg","aliases":{"dup":[{"title":"Sapper","hex":"159497","source":"https://sapper.svelte.dev"}]},"group":2,"jelly":"Flame"},
-"si_nextdotjs":{"title":"Next.js","slug":"nextdotjs","hex":"000000","source":"https://vercel.com/design/brands#next-js","guidelines":"https://vercel.com/design/brands#next-js","group":8,"jelly":"Terminal"}
+"si_nextdotjs":{"title":"Next.js","slug":"nextdotjs","hex":"000000","source":"https://vercel.com/design/brands#next-js","guidelines":"https://vercel.com/design/brands#next-js","group":8,"jelly":"Terminal"},
+"si_nuxt":{"title":"Nuxt","slug":"nuxt","hex":"00DC82","source":"https://nuxt.com/design-kit","guidelines":"https://nuxt.com/design-kit","aliases":{"aka":["Nuxt.js"]},"group":4,"jelly":"Activity"}
 }
