@@ -215,5 +215,6 @@ const simpleIcons = {
 "si_alphaxiv":{"title":"alphaXiv","slug":"alphaxiv","hex":"9A2036","source":"https://alphaxiv.org","group":1,"jelly":"Group"},
 "si_alpinelinux":{"title":"Alpine Linux","slug":"alpinelinux","hex":"0D597F","source":"https://alpinelinux.org","group":5,"jelly":"Gem"},
 "si_alpinedotjs":{"title":"Alpine.js","slug":"alpinedotjs","hex":"8BC0D0","source":"https://alpinejs.dev","group":5,"jelly":"Reply"},
-"si_alternativeto":{"title":"AlternativeTo","slug":"alternativeto","hex":"0289D5","source":"https://alternativeto.net","group":5,"jelly":"Link"}
+"si_alternativeto":{"title":"AlternativeTo","slug":"alternativeto","hex":"0289D5","source":"https://alternativeto.net","group":5,"jelly":"Link"},
+"si_alwaysdata":{"title":"Alwaysdata","slug":"alwaysdata","hex":"E9568E","source":"https://www.alwaysdata.com","group":7,"jelly":"Voice"}
 }
