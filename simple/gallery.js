@@ -688,5 +688,6 @@ const simpleIcons = {
 "si_codesandbox":{"title":"CodeSandbox","slug":"codesandbox","hex":"151515","source":"https://codesandbox.io/CodeSandbox-Press-Kit.zip","group":8,"jelly":"Model"},
 "si_codeship":{"title":"Codeship","slug":"codeship","hex":"004466","source":"https://app.codeship.com","group":5,"jelly":"Send"},
 "si_codesignal":{"title":"CodeSignal","slug":"codesignal","hex":"1062FB","source":"https://codesignal.com","group":5,"jelly":"Send"},
-"si_codestream":{"title":"CodeStream","slug":"codestream","hex":"008C99","source":"https://www.codestream.com","group":5,"jelly":"Status"}
+"si_codestream":{"title":"CodeStream","slug":"codestream","hex":"008C99","source":"https://www.codestream.com","group":5,"jelly":"Status"},
+"si_codewars":{"title":"Codewars","slug":"codewars","hex":"B1361E","source":"https://github.com/codewars/branding/tree/1ff0d44db52ac4a5e3a1c43277dc35f228eb6983","group":1,"jelly":"Stop"}
 }
