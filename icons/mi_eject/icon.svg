@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_eject" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_eject_launch {
+      0%, 96%, 100% { transform: translateY(0) scale(1); }
+      16% { transform: translateY(.6px) scale(1.105,.8); animation-timing-function: cubic-bezier(.3,0,.55,.92); }
+      29% { transform: translateY(-.45px) scale(.924,1.06); animation-timing-function: ease-out; }
+      43% { transform: translateY(-2.58px) scale(1,.918); animation-timing-function: ease-in; }
+      61% { transform: translateY(.52px) scale(1.055,.91); }
+      75% { transform: translateY(-.5px) scale(.972,1.027); }
+      87% { transform: translateY(.14px) scale(1.012,.99); }
+    }
+    @keyframes mi_eject_recoil {
+      0%, 8%, 98%, 100% { transform: translateY(0) scale(1); }
+      22% { transform: translateY(.7px) scale(1.08,.73); }
+      37% { transform: translateY(1.08px) scale(1.04,.93); }
+      53% { transform: translateY(-.18px) scale(.945,1.09); }
+      68% { transform: translateY(.33px) scale(1.043,.86); }
+      83% { transform: translateY(-.11px) scale(.981,1.04); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_eject .mi_eject_head, svg.mi_eject:hover .mi_eject_head > g {
+        transform-origin: 12px 16.38px;
+        animation: mi_eject_launch .8s ease-in-out;
+      }
+      svg.mi_eject .mi_eject_bar, svg.mi_eject:hover .mi_eject_bar > g {
+        transform-origin: 12px 20.35px;
+        animation: mi_eject_recoil .8s ease-in-out;
+      }
+      svg.mi_eject:hover > g { transform: none !important; }
+    }
+  </style>
+  <g class="mi_eject_head">
+    <g>
+      <path fill="#FF4769" d="M10.56 3.06C11.24 2 12.76 2 13.44 3.06L20.54 14.01C21.2 15.03 20.46 16.38 19.26 16.38H4.74C3.54 16.38 2.8 15.03 3.46 14.01Z"/>
+    </g>
+  </g>
+  <g class="mi_eject_bar">
+    <g>
+      <rect x="1.75" y="18.8" width="20.5" height="3.1" rx="1.55" fill="#DE2053"/>
+    </g>
+  </g>
+</svg>
