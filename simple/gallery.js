@@ -45,5 +45,6 @@ const simpleIcons = {
 "si_wechat":{"title":"WeChat","slug":"wechat","hex":"07C160","source":"https://wechat.design/tool/brand","guidelines":"https://wechat.design/brand/main-brand","group":4,"jelly":"Sprout"},
 "si_bilibili":{"title":"Bilibili","slug":"bilibili","hex":"00A1D6","source":"https://www.bilibili.com","group":5,"jelly":"Reply"},
 "si_tiktok":{"title":"TikTok","slug":"tiktok","hex":"000000","source":"https://tiktok.com","group":8,"jelly":"Music"},
-"si_x":{"title":"X","slug":"x","hex":"000000","source":"https://x.com","guidelines":"https://about.x.com/en/who-we-are/brand-toolkit","aliases":{"aka":["Twitter"]},"group":8,"jelly":"Close"}
+"si_x":{"title":"X","slug":"x","hex":"000000","source":"https://x.com","guidelines":"https://about.x.com/en/who-we-are/brand-toolkit","aliases":{"aka":["Twitter"]},"group":8,"jelly":"Close"},
+"si_facebook":{"title":"Facebook","slug":"facebook","hex":"0866FF","source":"https://about.meta.com/brand/resources/facebook/logo","guidelines":"https://about.meta.com/brand/resources/facebook/logo","group":5,"jelly":"Connect"}
 }
