@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_adonisjs">
+  <style>
+    .si_adonisjs_tile,.si_adonisjs_arch { transform-origin:12px 12px }
+    .si_adonisjs_glint { transform-origin:2px 2px }
+    @keyframes si_adonisjs_inflate {
+      0%,96%,100% { transform:none }
+      18% { transform:translateY(1.4px) scale(1.1,.76) }
+      39% { transform:translateY(-.92px) scale(.93,1.11) }
+      56% { transform:translateY(.32px) scale(1.065,.93) }
+      72% { transform:translateY(-.16px) scale(.98,1.034) }
+      85% { transform:translateY(.055px) scale(1.008,.988) }
+    }
+    @keyframes si_adonisjs_spring {
+      0%,6%,100% { transform:none }
+      23% { transform:translateY(.58px) scale(1.05,.909) }
+      45% { transform:translateY(-.1px) scale(.959,1.044) }
+      62% { transform:translateY(.16px) scale(1.026,.968) }
+      78% { transform:scale(.989,1.013) }
+      90% { transform:scale(1.004,.996) }
+    }
+    @keyframes si_adonisjs_reflect {
+      0%,10%,100% { transform:none }
+      24% { transform:scale(1.07,1.04) }
+      38% { transform:scale(.76,.83) }
+      63% { transform:scale(1.06,1.08) }
+      83% { transform:scale(.97,.98) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_adonisjs_tile,.si_adonisjs_arch,.si_adonisjs_glint {
+        animation-duration:.8s;
+        animation-timing-function:cubic-bezier(.38,0,.25,1)
+      }
+      .si_adonisjs_tile.si_adonisjs_start,svg.si_adonisjs:hover .si_adonisjs_tile.si_adonisjs_replay { animation-name:si_adonisjs_spring }
+      .si_adonisjs_arch.si_adonisjs_start,svg.si_adonisjs:hover .si_adonisjs_arch.si_adonisjs_replay { animation-name:si_adonisjs_inflate }
+      .si_adonisjs_glint.si_adonisjs_start,svg.si_adonisjs:hover .si_adonisjs_glint.si_adonisjs_replay { animation-name:si_adonisjs_reflect }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_adonisjs_outline">
+      <path d="M12 1.8C20.16 1.8 22.2 3.84 22.2 12S20.16 22.2 12 22.2 1.8 20.16 1.8 12 3.84 1.8 12 1.8Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_adonisjs_tile si_adonisjs_start">
+    <g class="si_adonisjs_tile si_adonisjs_replay">
+      <g clip-path="url(#si_adonisjs_outline)">
+        <path fill="#5a45ff" d="M0 0H24V24H0Z"/>
+        <g class="si_adonisjs_glint si_adonisjs_start">
+          <g class="si_adonisjs_glint si_adonisjs_replay">
+            <path fill="#997aff" d="M-3-3H12C11.6 3.1 5.95 9.25-3 9.25Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_adonisjs_arch si_adonisjs_start">
+    <g class="si_adonisjs_arch si_adonisjs_replay">
+      <path fill="#fff" fill-rule="evenodd" d="M12 5.1C13.33 5.1 14.29 5.85 14.88 7.12L18.08 14.13C19.28 16.77 17.08 19.16 14.36 18.4 13.46 18.15 12.81 17.93 12 17.93S10.54 18.15 9.64 18.4C6.92 19.16 4.72 16.77 5.92 14.13L9.12 7.12C9.71 5.85 10.67 5.1 12 5.1ZM11.57 8.99 8.85 14.84Q8.62 15.36 9.18 15.16C10.95 14.53 13.05 14.53 14.82 15.16Q15.38 15.36 15.15 14.84L12.43 8.99Q12 8.08 11.57 8.99Z"/>
+    </g>
+  </g>
+</svg>
