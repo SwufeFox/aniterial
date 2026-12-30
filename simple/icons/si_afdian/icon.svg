@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_afdian" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_afdian_cable { transform-origin: 5.8px 11.5px; --si_afdian_motion: si_afdian_flick }
+    .si_afdian_heart { transform-origin: 13px 14px; --si_afdian_motion: si_afdian_beat }
+    .si_afdian_bolt { transform-origin: 13px 13.5px; --si_afdian_motion: si_afdian_charge }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_afdian_play, svg.si_afdian:hover .si_afdian_replay {
+        animation: var(--si_afdian_motion) .8s cubic-bezier(.35,0,.2,1);
+      }
+    }
+    @keyframes si_afdian_flick {
+      0%, 91%, 100% { transform: none }
+      11% { transform: scaleX(.75) rotate(2deg) }
+      23% { transform: scaleX(1.09) rotate(-1.9deg) }
+      34% { transform: scaleX(.95) rotate(.8deg) }
+      44% { transform: none }
+      55% { transform: scaleX(1.035) rotate(-1.2deg) }
+      65% { transform: scaleX(.965) rotate(.7deg) }
+      78% { transform: scaleX(1.02) rotate(-.6deg) }
+    }
+    @keyframes si_afdian_charge {
+      0%, 14%, 84%, 100% { transform: none; fill: #fffdf6 }
+      25% { transform: translate(.55px,-.75px) scale(.67) rotate(9deg); fill: #ffe06b }
+      34% { transform: scale(1.13,1.035) rotate(-4deg); fill: #fff }
+      44% { transform: scale(.93); fill: #ffed9b }
+      54% { transform: scale(1.035,1.02); fill: #fff }
+      65% { transform: scale(.96); fill: #fff8d6 }
+      75% { transform: scale(1.02); fill: #fff }
+    }
+    @keyframes si_afdian_beat {
+      0%, 25%, 95%, 100% { transform: none }
+      36% { transform: translateY(.48px) scale(1.025,.87) }
+      48% { transform: translateX(-.26px) scale(1.085,1.063) }
+      59% { transform: scale(.94,.965) }
+      71% { transform: scale(1.052,1.045) }
+      83% { transform: scale(.982,.99) }
+    }
+  </style>
+  <g class="si_afdian_cable si_afdian_play" fill="none" stroke-width="2.05" stroke-linecap="round">
+    <g class="si_afdian_cable si_afdian_replay">
+      <path stroke="#6a3ad8" d="M2.57 7.65C2.57 9.33 3.93 10.92 5.8 11.5"/>
+      <path stroke="#997aff" d="M2.57 7.65C2.57 4.48 6.39 2.99 9.95 2.99S16.5 4.55 19.38 2.8"/>
+    </g>
+  </g>
+  <g class="si_afdian_heart si_afdian_play" fill="#fffdf6">
+    <g class="si_afdian_heart si_afdian_replay">
+      <path fill="#906af1" d="M13 8.75C11.93 7.5 10.52 6.85 8.98 6.85 6.02 6.85 3.8 9.09 3.8 12.01 3.8 15.89 8.83 20.02 11.88 21.88 12.59 22.31 13.41 22.31 14.12 21.88 17.17 20.02 22.2 15.89 22.2 12.01 22.2 9.09 19.98 6.85 17.02 6.85 15.48 6.85 14.07 7.5 13 8.75Z"/>
+      <g class="si_afdian_bolt si_afdian_play">
+        <g class="si_afdian_bolt si_afdian_replay">
+          <path d="M15.22 8.75C15.92 8.1 16.99 8.91 16.48 9.76L14.77 12.45H16.62C17.36 12.45 17.71 13.39 17.14 13.88L10.97 18.94C10.27 19.5 9.32 18.71 9.79 17.94L11.65 14.91H9.55C8.81 14.91 8.46 14.01 9.01 13.51Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
