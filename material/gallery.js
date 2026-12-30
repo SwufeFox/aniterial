@@ -1953,5 +1953,6 @@ const gallery = {
   "mi_sip": [3, "sip"],
   "mi_g_translate": [3, "g_translate"],
   "mi_translate": [3, "translate"],
-  "mi_unsubscribe": [3, "unsubscribe"]
+  "mi_unsubscribe": [3, "unsubscribe"],
+  "mi_rsvp": [3, "rsvp"]
 }
