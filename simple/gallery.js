@@ -872,5 +872,6 @@ const simpleIcons = {
 "si_discorddotjs":{"title":"discord.js","slug":"discorddotjs","hex":"5865F2","source":"https://github.com/discordjs/discord.js/blob/8e03af6eaff15a234569c8bccdb8719a8bf282ae/apps/guide/public/logo.svg","group":5,"jelly":"Workflow"},
 "si_discourse":{"title":"Discourse","slug":"discourse","hex":"000000","source":"https://www.discourse.org","group":8,"jelly":"Reply"},
 "si_discover":{"title":"Discover","slug":"discover","hex":"FF6000","source":"https://www.discovernetwork.com/en-us/business-resources/free-signage-logos","group":2,"jelly":"Flame"},
-"si_disqus":{"title":"Disqus","slug":"disqus","hex":"2E9FFF","source":"https://disqus.com/brand","group":5,"jelly":"Reply"}
+"si_disqus":{"title":"Disqus","slug":"disqus","hex":"2E9FFF","source":"https://disqus.com/brand","group":5,"jelly":"Reply"},
+"si_disroot":{"title":"Disroot","slug":"disroot","hex":"50162D","source":"https://disroot.org/en","group":7,"jelly":"Like"}
 }

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_disroot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_disroot_flick {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.4px,.72px) rotate(-8deg) scale(.9,.84) }
+      42% { transform: translate(.38px,-.45px) rotate(6deg) scale(1.018,1.12) }
+      65% { transform: translate(-.15px,.22px) rotate(-3deg) scale(1.02,.95) }
+      83% { transform: rotate(1.15deg) scale(.99,1.02) }
+    }
+    @keyframes si_disroot_sweep {
+      0%, 12%, 100% { transform: none }
+      31% { transform: translateY(1.16px) rotate(-10deg) }
+      53% { transform: translateY(-1.05px) rotate(9deg) }
+      73% { transform: translateY(.44px) rotate(-4deg) }
+      89% { transform: translateY(-.12px) rotate(1.2deg) }
+    }
+    @keyframes si_disroot_ink {
+      0%, 11% { stroke-dashoffset: 36 }
+      82%, 100% { stroke-dashoffset: -108 }
+    }
+    .si_disroot_body { transform-origin: 12px 12px }
+    .si_disroot_heel { transform-origin: 15px 17px }
+    .si_disroot_body.si_disroot_play, svg.si_disroot:hover .si_disroot_body.si_disroot_replay {
+      animation: si_disroot_flick .75s ease-in-out
+    }
+    .si_disroot_heel.si_disroot_play, svg.si_disroot:hover .si_disroot_heel.si_disroot_replay {
+      animation: si_disroot_sweep .8s ease-in-out
+    }
+    .si_disroot_glint.si_disroot_play, svg.si_disroot:hover .si_disroot_glint.si_disroot_replay {
+      animation: si_disroot_ink .8s cubic-bezier(.42,.12,.34,.98)
+    }
+    svg.si_disroot:hover .si_disroot_play { transform: none !important }
+    svg.si_disroot:hover .si_disroot_glint.si_disroot_play { visibility: hidden }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_disroot .si_disroot_play, svg.si_disroot .si_disroot_replay { animation: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_disroot_letter">
+      <path clip-rule="evenodd" d="M1.5 6.87C1.5 5.6 4.05 3.87 5.89 3.87C9.9 3.87 14.65 5.08 17.79 7.03C20.64 8.8 22.5 10.19 22.5 12.27C22.5 16.37 13.48 19.63 8.98 20.1C8.19 20.18 7.78 19.87 7.72 19.16C7.64 18.36 9.98 17.67 9.43 16.13L6.29 8.22C6.09 7.72 5.66 7.57 4.58 7.51C3.13 7.43 1.5 8.09 1.5 6.87Z
+        M12.12 9.8C12 9.44 12.23 9.24 12.59 9.36C14.32 9.93 16.43 11.46 17.62 12.73C18.04 13.18 18.21 13.57 18.17 14.16C18.07 15.62 16.62 16.23 14.68 16.54C14.39 16.59 14.26 16.43 14.28 16.13C14.32 15.6 14.17 15.21 14.01 14.8Z"/>
+    </clipPath>
+    <path id="si_disroot_arc" pathLength="100" d="M.1 7.62Q2.62 4.49 6.08 4.6C12.1 4.79 21.82 8.6 21.68 12.37C21.56 15.64 12.75 19.21 6.66 19.27"/>
+  </defs>
+  <g class="si_disroot_body si_disroot_play">
+    <g class="si_disroot_body si_disroot_replay">
+      <g clip-path="url(#si_disroot_letter)">
+        <path fill="#eb316c" d="M0 0H24V24H0Z"/>
+        <g class="si_disroot_heel si_disroot_play">
+          <g class="si_disroot_heel si_disroot_replay">
+            <path fill="#b41d52" d="M3 16.15C9.58 21.85 21.62 15.4 22.87 10.3L27 9V27H3Z"/>
+          </g>
+        </g>
+        <g fill="none" stroke="#ff6793" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="28 124" stroke-dashoffset="36">
+          <use href="#si_disroot_arc" class="si_disroot_glint si_disroot_play"/>
+          <use href="#si_disroot_arc" class="si_disroot_glint si_disroot_replay"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
