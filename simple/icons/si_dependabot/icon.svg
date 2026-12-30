@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dependabot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dependabot_back, .si_dependabot_back > g { transform-origin: 11px 10.9px }
+    .si_dependabot_update, .si_dependabot_update > g { transform-origin: 13px 13.1px }
+    .si_dependabot_tick, .si_dependabot_tick > g { transform-origin: 13px 13px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dependabot_back, svg.si_dependabot:hover .si_dependabot_back > g {
+        animation: si_dependabot_catch 720ms ease-in-out
+      }
+      .si_dependabot_update, svg.si_dependabot:hover .si_dependabot_update > g {
+        animation: si_dependabot_snap 740ms cubic-bezier(.32,0,.28,1)
+      }
+      .si_dependabot_tick, svg.si_dependabot:hover .si_dependabot_tick > g {
+        animation: si_dependabot_verify 800ms ease-in-out
+      }
+      svg.si_dependabot:hover :is(.si_dependabot_back,.si_dependabot_update,.si_dependabot_tick) {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+    @keyframes si_dependabot_catch {
+      0% { transform: translate(.8px,1px) rotate(8deg) scale(.89) }
+      22% { transform: translate(.15px,-.25px) rotate(-3deg) scale(.99,1.02) }
+      38% { transform: translate(-.33px,.74px) rotate(-4deg) scale(1.04,.92) }
+      58% { transform: translate(0,-.2px) rotate(2deg) scale(.98,1.03) }
+      79% { transform: rotate(-.8deg) scale(1.01,.99) }
+      100% { transform: none }
+    }
+    @keyframes si_dependabot_snap {
+      0% { transform: translate(-1.3px,-5px) rotate(-16deg) scale(.55,.58); animation-timing-function: ease-in }
+      19% { transform: translate(-.5px,-2px) rotate(-7deg) scale(.82,.96); animation-timing-function: ease-out }
+      35% { transform: translate(.5px,1.3px) rotate(3deg) scale(1.045,.87) }
+      52% { transform: translate(-.2px,-.42px) rotate(-1.8deg) scale(.97,1.045) }
+      70% { transform: translate(.1px,.2px) rotate(.8deg) scale(1.018,.98) }
+      100% { transform: none }
+    }
+    @keyframes si_dependabot_verify {
+      0%,31% { opacity: 0; stroke-dashoffset: 16.3; transform: rotate(6deg) scale(.85) }
+      35% { opacity: 1; stroke-dashoffset: 15.5; animation-timing-function: linear }
+      47% { stroke-dashoffset: 11.4; transform: rotate(3deg) scale(.94,.91); animation-timing-function: cubic-bezier(.35,0,.5,1) }
+      69% { stroke-dashoffset: 0; transform: rotate(-3deg) scale(1.06,1.09) }
+      82% { transform: rotate(1.8deg) scale(.96,.93) }
+      92% { transform: rotate(-.6deg) scale(1.015,1.02) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+  </style>
+  <g class="si_dependabot_back">
+    <g>
+      <path fill="#20D5A1" d="M9.75 1.86Q11 1.14 12.25 1.86L18.75 5.6Q20 6.32 20 7.76V14.04Q20 15.48 18.75 16.2L12.25 19.94Q11 20.66 9.75 19.94L3.25 16.2Q2 15.48 2 14.04V7.76Q2 6.32 3.25 5.6Z"/>
+    </g>
+  </g>
+  <g class="si_dependabot_update">
+    <g>
+      <path fill="#0869EC" d="M11.75 4.06Q13 3.34 14.25 4.06L20.75 7.8Q22 8.52 22 9.96V16.24Q22 17.68 20.75 18.4L14.25 22.14Q13 22.86 11.75 22.14L5.25 18.4Q4 17.68 4 16.24V9.96Q4 8.52 5.25 7.8Z"/>
+      <g class="si_dependabot_tick" fill="none" stroke="#fff" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 32">
+        <g>
+          <path d="M8.3 12.95 11.55 16.2 17.6 9.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
