@@ -449,5 +449,6 @@ const simpleIcons = {
 "si_bitcomet":{"title":"BitComet","slug":"bitcomet","hex":"F49923","source":"https://en.wikipedia.org/wiki/File:BitComet_logo.svg","group":2,"jelly":"Bolt"},
 "si_bitdefender":{"title":"Bitdefender","slug":"bitdefender","hex":"ED1C24","source":"https://brand.bitdefender.com","group":1,"jelly":"Checkpoint"},
 "si_bitly":{"title":"Bitly","slug":"bitly","hex":"EE6123","source":"https://bitly.com/pages/press","group":2,"jelly":"Timer"},
-"si_bitrise":{"title":"Bitrise","slug":"bitrise","hex":"683D87","source":"https://www.bitrise.io/presskit","group":6,"jelly":"Memory"}
+"si_bitrise":{"title":"Bitrise","slug":"bitrise","hex":"683D87","source":"https://www.bitrise.io/presskit","group":6,"jelly":"Memory"},
+"si_bitsy":{"title":"Bitsy","slug":"bitsy","hex":"6767B2","source":"https://www.bitsy.org/image/cat.svg","group":5,"jelly":"Code"}
 }
