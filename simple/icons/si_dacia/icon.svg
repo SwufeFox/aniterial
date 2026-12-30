@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dacia" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dacia_d, .si_dacia_c, .si_dacia_replay { transform-origin: 12px 12px }
+    @keyframes si_dacia_drive {
+      0%   { transform: translate(-1.8px,-.6px) scale(.89,1.04) }
+      13%  { transform: translate(-2.6px,-.7px) scale(.81,1.14) }
+      32%  { transform: translateX(-.46px) scale(1.02,.95) }
+      41%  { transform: translateX(.32px) scale(.88,1.17) }
+      57%  { transform: translateX(-.1px) scale(1.05,.93) }
+      73%  { transform: translateX(.05px) scale(.98,1.035) }
+      93%,100% { transform: none }
+    }
+    @keyframes si_dacia_catch {
+      0%,6% { transform: translate(1.8px,.6px) scale(.89,1.04) }
+      18%   { transform: translate(2.6px,.7px) scale(.81,1.14) }
+      32%   { transform: translateX(.64px) scale(1,.95) }
+      46%   { transform: translateX(-.26px) scale(.88,1.16) }
+      63%   { transform: translateX(.1px) scale(1.05,.93) }
+      79%   { transform: translateX(-.05px) scale(.98,1.035) }
+      100%  { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dacia_d, svg.si_dacia:hover .si_dacia_d > .si_dacia_replay {
+        animation: si_dacia_drive .8s ease-in-out
+      }
+      .si_dacia_c, svg.si_dacia:hover .si_dacia_c > .si_dacia_replay {
+        animation: si_dacia_catch .8s ease-in-out
+      }
+      svg.si_dacia:hover .si_dacia_d, svg.si_dacia:hover .si_dacia_c { transform: none !important }
+    }
+  </style>
+  <g class="si_dacia_d">
+    <g class="si_dacia_replay">
+      <path fill="#7F9B25" d="M2.1 9H9.33Q9.7 9 9.97 9.26L12.64 11.76Q12.9 12 12.64 12.24L9.97 14.74Q9.7 15 9.33 15H2.1Q1.5 15 1.5 14.4V13.6Q1.5 13 2.1 13H8.5Q8.75 13 8.75 12.75V11.25Q8.75 11 8.5 11H2.1Q1.5 11 1.5 10.4V9.6Q1.5 9 2.1 9Z"/>
+    </g>
+  </g>
+  <g class="si_dacia_c">
+    <g class="si_dacia_replay">
+      <path fill="#12AC87" d="M21.9 9H14.67Q14.3 9 14.03 9.26L11.36 11.76Q11.1 12 11.36 12.24L14.03 14.74Q14.3 15 14.67 15H21.9Q22.5 15 22.5 14.4V13.6Q22.5 13 21.9 13H15.5Q15.25 13 15.25 12.75V11.25Q15.25 11 15.5 11H21.9Q22.5 11 22.5 10.4V9.6Q22.5 9 21.9 9Z"/>
+    </g>
+  </g>
+</svg>

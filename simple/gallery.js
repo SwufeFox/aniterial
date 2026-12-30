@@ -785,5 +785,6 @@ const simpleIcons = {
 "si_d":{"title":"D","slug":"d","hex":"B03931","source":"https://github.com/dlang/dlang.org/blob/6d0e2e5f6a8249031cfd010e389b99ff014cd320/images/dlogo.svg","group":1,"jelly":"Voice"},
 "si_dedge":{"title":"D-EDGE","slug":"dedge","hex":"432975","source":"https://github.com/d-edge/JoinUs/blob/4d8b5cf7145db26649fe9f1587194e44dbbe3565/d-edge.svg","group":6,"jelly":"Workflow"},
 "si_dwavesystems":{"title":"D-Wave Systems","slug":"dwavesystems","hex":"008CD7","source":"https://www.dwavesys.com","group":5,"jelly":"More"},
-"si_d3":{"title":"D3","slug":"d3","hex":"F9A03C","source":"https://github.com/d3/d3-logo/tree/6d9c471aa852033501d00ca63fe73d9f8be82d1d","aliases":{"aka":["D3.js"]},"group":2,"jelly":"Coin"}
+"si_d3":{"title":"D3","slug":"d3","hex":"F9A03C","source":"https://github.com/d3/d3-logo/tree/6d9c471aa852033501d00ca63fe73d9f8be82d1d","aliases":{"aka":["D3.js"]},"group":2,"jelly":"Coin"},
+"si_dacia":{"title":"Dacia","slug":"dacia","hex":"646B52","source":"https://commons.wikimedia.org/wiki/File:Dacia-Logo-2021.svg","group":4,"jelly":"Repost"}
 }
