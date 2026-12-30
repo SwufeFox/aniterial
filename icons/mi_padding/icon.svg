@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_padding" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_padding_press {
+      0%, 96%, 100% { transform: scale(1) }
+      19% { transform: scale(.967, 1.048) }
+      43% { transform: scale(1.052, .893) }
+      63% { transform: scale(.978, 1.037) }
+      80% { transform: scale(1.01, .985) }
+    }
+    @keyframes mi_padding_inset {
+      0%, 100% { transform: translate(0, 0) scale(1) }
+      20% { transform: translate(var(--mi_padding_spread), -1.6px) scale(1.11, .88) }
+      43% { transform: translate(0, 3.7px) scale(.9, 1.23) }
+      52% { transform: translate(0, 4.15px) scale(1.11, .86) }
+      73% { transform: translate(0, -.92px) scale(.96, 1.09) }
+      88% { transform: translate(0, .28px) scale(1.03, .97) }
+    }
+    .mi_padding_shell, .mi_padding_shell > g { transform-origin: 12px 12px }
+    .mi_padding_left { --mi_padding_spread: -1.65px; --mi_padding_delay: 0ms; transform-origin: 8px 7.4px }
+    .mi_padding_center { --mi_padding_spread: 0px; --mi_padding_delay: 44ms; transform-origin: 12px 7.4px }
+    .mi_padding_right { --mi_padding_spread: 1.65px; --mi_padding_delay: 88ms; transform-origin: 16px 7.4px }
+    .mi_padding_dot > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_padding_shell, svg.mi_padding:hover .mi_padding_shell > g {
+        animation: mi_padding_press .8s ease-in-out;
+      }
+      .mi_padding_dot, svg.mi_padding:hover .mi_padding_dot > g {
+        animation: mi_padding_inset 712ms ease-in-out var(--mi_padding_delay);
+      }
+    }
+  </style>
+  <g class="mi_padding_shell">
+    <g>
+      <path fill="#734EE8" d="M2 17.5H22V18.5A3.5 3.5 0 0 1 18.5 22H5.5A3.5 3.5 0 0 1 2 18.5Z"/>
+      <rect fill="#977AFF" x="2" y="2" width="20" height="19" rx="3.5"/>
+      <g fill="#fff">
+        <g class="mi_padding_dot mi_padding_left">
+          <g><circle cx="8" cy="7.4" r="1.225"/></g>
+        </g>
+        <g class="mi_padding_dot mi_padding_center">
+          <g><circle cx="12" cy="7.4" r="1.225"/></g>
+        </g>
+        <g class="mi_padding_dot mi_padding_right">
+          <g><circle cx="16" cy="7.4" r="1.225"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
