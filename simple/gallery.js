@@ -875,5 +875,6 @@ const simpleIcons = {
 "si_disqus":{"title":"Disqus","slug":"disqus","hex":"2E9FFF","source":"https://disqus.com/brand","group":5,"jelly":"Reply"},
 "si_disroot":{"title":"Disroot","slug":"disroot","hex":"50162D","source":"https://disroot.org/en","group":7,"jelly":"Like"},
 "si_distrobox":{"title":"Distrobox","slug":"distrobox","hex":"4F433C","source":"https://github.com/89luca89/distrobox/blob/71cf8295fb74bb2805904cb3fb497556331ec169/docs/assets/brand/svg/distrobox-logomark-light-mono.svg","guidelines":"https://github.com/89luca89/distrobox/blob/71cf8295fb74bb2805904cb3fb497556331ec169/docs/assets/brand/distrobox-logo-guidelines.pdf","group":2,"jelly":"Model"},
-"si_distrokid":{"title":"Distrokid","slug":"distrokid","hex":"231F20","source":"https://distrokid.com/logo","group":8,"jelly":"Voice"}
+"si_distrokid":{"title":"Distrokid","slug":"distrokid","hex":"231F20","source":"https://distrokid.com/logo","group":8,"jelly":"Voice"},
+"si_django":{"title":"Django","slug":"django","hex":"092E20","source":"https://www.djangoproject.com/community/logos/","group":4,"jelly":"Repost"}
 }
