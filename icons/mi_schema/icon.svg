@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_schema" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    .mi_schema_hub { --mi-schema-motion:mi_schema_send }
+    .mi_schema_lower { --mi-schema-lag:140ms }
+    .mi_schema_right { --mi-schema-lag:280ms }
+    .mi_schema_pulse {
+      --mi-schema-motion:mi_schema_pass;
+      stroke:#734EE8;
+      stroke-width:3.26;
+      stroke-linecap:round;
+      stroke-dasharray:.02 21;
+    }
+    .mi_schema_tip { --mi-schema-motion:mi_schema_bounce; --mi-schema-origin:7px 4.5px }
+    .mi_schema_right .mi_schema_pulse { --mi-schema-destination:-10 }
+    .mi_schema_right .mi_schema_tip { --mi-schema-motion:mi_schema_receive; --mi-schema-origin:17px 12px }
+    .mi_schema_part, svg.mi_schema:hover .mi_schema_part > g {
+      transform-origin:var(--mi-schema-origin,7px 12px);
+      animation:var(--mi-schema-motion) var(--mi-schema-length,520ms) ease-in-out var(--mi-schema-lag,0ms);
+    }
+    @keyframes mi_schema_send {
+      0%,90%,100% { transform:none; fill:#977AFF }
+      10% { transform:scale(.77,.86); fill:#734EE8 }
+      21% { transform:scale(1.1,1.13); fill:#977AFF }
+      34% { transform:scale(.96,.91) }
+      43% { transform:scale(1.05,1.08) }
+      51% { transform:translateX(-.45px) scale(.88,1.07) }
+      62% { transform:translateX(.28px) scale(1.08,.96) }
+      75% { transform:scale(.97,1.02) }
+    }
+    @keyframes mi_schema_pass {
+      0%,14% { stroke-dashoffset:0 }
+      44%,100% { stroke-dashoffset:var(--mi-schema-destination,-7.5) }
+    }
+    @keyframes mi_schema_bounce {
+      0%,21%,97%,100% { transform:none; fill:#977AFF }
+      36% { transform:translateY(1.12px) scale(1.12,.76); fill:#734EE8 }
+      53% { transform:translateY(-.47px) scale(.85,1); fill:#977AFF }
+      67% { transform:translateY(.29px) scale(1.07,.91) }
+      82% { transform:translateY(-.14px) scale(.97,1.02) }
+    }
+    @keyframes mi_schema_receive {
+      0%,21%,97%,100% { transform:none; fill:#977AFF }
+      36% { transform:translateX(-1.55px) scale(.76,1.16); fill:#734EE8 }
+      54% { transform:translateX(1.02px) scale(1.06,.82); fill:#977AFF }
+      69% { transform:translateX(-.42px) scale(.92,1.08) }
+      83% { transform:translateX(.15px) scale(1.03,.96) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_schema_part, svg.mi_schema:hover .mi_schema_part > g { animation:none }
+    }
+  </style>
+  <defs>
+    <path id="mi_schema_node" d="M-1.25-2.875h2.5c1.5 0 2.25.75 2.25 2.25v1.25c0 1.5-.75 2.25-2.25 2.25h-2.5C-2.75 2.875-3.5 2.125-3.5.625v-1.25c0-1.5.75-2.25 2.25-2.25Z"/>
+  </defs>
+  <g stroke="#734EE8" stroke-width="2" stroke-linecap="round">
+    <path d="M7 12V4.5"/>
+    <path d="M7 12v7.5"/>
+    <path d="M7 12H17"/>
+  </g>
+  <g>
+    <g class="mi_schema_part mi_schema_pulse"><g><path d="M7 12V4.5"/></g></g>
+    <g class="mi_schema_part mi_schema_tip"><g><use href="#mi_schema_node" x="7" y="4.5"/></g></g>
+  </g>
+  <g class="mi_schema_lower" transform="translate(0 24) scale(1 -1)">
+    <g class="mi_schema_part mi_schema_pulse"><g><path d="M7 12V4.5"/></g></g>
+    <g class="mi_schema_part mi_schema_tip"><g><use href="#mi_schema_node" x="7" y="4.5"/></g></g>
+  </g>
+  <g class="mi_schema_right">
+    <g class="mi_schema_part mi_schema_pulse"><g><path d="M7 12H17"/></g></g>
+    <g class="mi_schema_part mi_schema_tip"><g><use href="#mi_schema_node" x="17" y="12"/></g></g>
+  </g>
+  <g class="mi_schema_part mi_schema_hub" style="--mi-schema-length:800ms"><g><use href="#mi_schema_node" x="7" y="12"/></g></g>
+</svg>
