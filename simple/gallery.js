@@ -890,5 +890,6 @@ const simpleIcons = {
 "si_dogecoin":{"title":"Dogecoin","slug":"dogecoin","hex":"C2A633","source":"https://cryptologos.cc/dogecoin","group":3,"jelly":"Coin"},
 "si_doi":{"title":"DOI","slug":"doi","hex":"FAB70C","source":"https://www.doi.org/images/logos/header_logo_cropped.svg","guidelines":"https://www.doi.org/resources/130718-trademark-policy.pdf","group":3,"jelly":"Coin"},
 "si_dolby":{"title":"Dolby","slug":"dolby","hex":"000000","source":"https://www.dolby.com","group":8,"jelly":"Columns"},
-"si_dolibarr":{"title":"Dolibarr","slug":"dolibarr","hex":"263C5C","source":"https://github.com/Dolibarr/dolibarr-foundation/blob/39f562651f88c4c4a4cd5754c18a7a2cd3dd5e59/logo-cliparts/dolibarr_256x256_color.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Folder"}
+"si_dolibarr":{"title":"Dolibarr","slug":"dolibarr","hex":"263C5C","source":"https://github.com/Dolibarr/dolibarr-foundation/blob/39f562651f88c4c4a4cd5754c18a7a2cd3dd5e59/logo-cliparts/dolibarr_256x256_color.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Folder"},
+"si_dolphin":{"title":"Dolphin","slug":"dolphin","hex":"00AAFF","source":"https://github.com/dolphin-emu/dolphin/blob/6851ed73f41f43b9a2da23e7f4cb58f58a904fe2/Data/dolphin-emu.svg","group":5,"jelly":"Share"}
 }
