@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 24 24" class="si_paypal">
+  <title>PayPal</title>
+  <style>
+    @keyframes si_paypal_slide {
+      0%,90%,100% { transform:none }
+      19% { transform:translate(-2.1px,-1.35px) scale(.93,.89) }
+      37% { transform:translate(.78px,.82px) scale(.96,1.045) }
+      50% { transform:translate(-.47px,-.34px) scale(1.055,.94) }
+      65% { transform:translate(.19px,.23px) scale(.98,1.025) }
+      77% { transform:translate(-.07px,-.09px) scale(1.009,.993) }
+    }
+    @keyframes si_paypal_lock {
+      0%,11%,96%,100% { transform:none }
+      31% { transform:translate(2.1px,1.52px) scale(.91,.88) }
+      48% { transform:translate(-.85px,-.8px) scale(1.055,.94) }
+      62% { transform:translate(.44px,.37px) scale(.965,1.035) }
+      76% { transform:translate(-.18px,-.16px) scale(1.016,.982) }
+      87% { transform:translate(.06px,.07px) scale(.995,1.006) }
+    }
+    .si_paypal_upper,.si_paypal_upper > g { transform-origin:10.8px 9.9px }
+    .si_paypal_lower,.si_paypal_lower > g { transform-origin:14px 14.3px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_paypal_upper,svg.si_paypal:hover .si_paypal_upper > g { animation:si_paypal_slide .8s ease-in-out }
+      .si_paypal_lower,svg.si_paypal:hover .si_paypal_lower > g { animation:si_paypal_lock .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <path id="si_paypal_sky" d="M10.63 6.15H15.6C19.26 6.15 21.48 8.56 20.88 12.02C20.27 15.55 17.67 17.96 13.68 17.96H13.11Q12.42 17.96 12.29 18.69L11.84 21.24Q11.64 22.4 10.42 22.4H7.92Q6.55 22.4 6.79 21.02L9.14 7.42Q9.36 6.15 10.63 6.15Z"/>
+    <mask id="si_paypal_overlap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_paypal_upper">
+        <g>
+          <path fill="white" d="M7.02 1.6H12.63C16.77 1.6 19.13 4.1 18.48 7.83C17.85 11.45 15.02 13.86 11.42 13.86H5Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_paypal_upper">
+    <g>
+      <path fill="#1748CE" d="M7.02 1.6H12.63C16.77 1.6 19.13 4.1 18.48 7.83C17.85 11.45 15.02 13.86 11.42 13.86H9.49Q8.73 13.86 8.6 14.63L8.19 17.01Q7.99 18.16 6.79 18.16H4.19Q2.82 18.16 3.06 16.8L5.5 2.88Q5.73 1.6 7.02 1.6Z"/>
+    </g>
+  </g>
+  <g class="si_paypal_lower">
+    <g><use xlink:href="#si_paypal_sky" fill="#30A5FF"/></g>
+  </g>
+  <g mask="url(#si_paypal_overlap)">
+    <g class="si_paypal_lower">
+      <g><use xlink:href="#si_paypal_sky" fill="#092574"/></g>
+    </g>
+  </g>
+</svg>

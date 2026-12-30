@@ -51,5 +51,6 @@ const simpleIcons = {
 "si_dribbble":{"title":"Dribbble","slug":"dribbble","hex":"EA4C89","source":"https://dribbble.com/branding","group":7,"jelly":"Voice"},
 "si_behance":{"title":"Behance","slug":"behance","hex":"1769FF","source":"https://www.behance.net","group":5,"jelly":"Connect"},
 "si_netlify":{"title":"Netlify","slug":"netlify","hex":"000000","source":"https://www.netlify.com/about/#brand-assets","guidelines":"https://www.netlify.com/about/#brand-assets","group":8,"jelly":"Reply"},
-"si_stripe":{"title":"Stripe","slug":"stripe","hex":"635BFF","source":"https://stripe.com/newsroom/information","group":5,"jelly":"Code"}
+"si_stripe":{"title":"Stripe","slug":"stripe","hex":"635BFF","source":"https://stripe.com/newsroom/information","group":5,"jelly":"Code"},
+"si_paypal":{"title":"PayPal","slug":"paypal","hex":"002991","source":"https://www.paypal.com/us","guidelines":"https://newsroom.paypal-corp.com/media-resources","group":5,"jelly":"Connect"}
 }
