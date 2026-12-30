@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pattern" width="128" height="128" viewBox="0 0 24 24" fill="#E00048">
+  <style>
+    @keyframes mi_pattern_draw {
+      0%, 8% { stroke-dashoffset: 40 }
+      42%, 48% { stroke-dashoffset: 17.4 }
+      74%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_pattern_press {
+      0% { fill: #FF4769; transform: scale(1) }
+      14% { fill: #FF4769; transform: scale(.88,.73) }
+      34% { fill: #E00048; transform: scale(1.12,1.16) }
+      58% { transform: scale(1.04,.91) }
+      78% { transform: scale(.98,1.04) }
+      100% { fill: #E00048; transform: scale(1) }
+    }
+    .mi_pattern_dot > circle { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_pattern_line, svg.mi_pattern:hover .mi_pattern_line > path {
+        animation: mi_pattern_draw 800ms linear;
+      }
+      .mi_pattern_dot, svg.mi_pattern:hover .mi_pattern_dot > circle {
+        animation: mi_pattern_press 260ms ease-out var(--mi_pattern_delay) backwards;
+      }
+    }
+  </style>
+  <g fill="#FF4769">
+    <circle cx="4" cy="4" r="2.5"/>
+    <circle cx="12" cy="4" r="2.5"/>
+    <circle cx="4" cy="12" r="2.5"/>
+    <circle cx="20" cy="12" r="2.5"/>
+  </g>
+  <g class="mi_pattern_line" fill="none" stroke="#E00048" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40">
+    <path d="M20 4 4 20H20"/>
+  </g>
+  <g class="mi_pattern_dot" style="transform-origin:20px 4px;--mi_pattern_delay:0ms">
+    <circle cx="20" cy="4" r="2.5"/>
+  </g>
+  <g class="mi_pattern_dot" style="transform-origin:12px 12px;--mi_pattern_delay:155ms">
+    <circle cx="12" cy="12" r="2.5"/>
+  </g>
+  <g class="mi_pattern_dot" style="transform-origin:4px 20px;--mi_pattern_delay:290ms">
+    <circle cx="4" cy="20" r="2.5"/>
+  </g>
+  <g class="mi_pattern_dot" style="transform-origin:12px 20px;--mi_pattern_delay:435ms">
+    <circle cx="12" cy="20" r="2.5"/>
+  </g>
+  <g class="mi_pattern_dot" style="transform-origin:20px 20px;--mi_pattern_delay:540ms">
+    <circle cx="20" cy="20" r="2.5"/>
+  </g>
+</svg>
