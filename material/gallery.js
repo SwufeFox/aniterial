@@ -2224,5 +2224,6 @@ const gallery = {
   "mi_hot_tub": [7, "hot_tub"],
   "mi_mode_fan_off": [7, "mode_fan_off"],
   "mi_anchor": [7, "anchor"],
-  "mi_support": [7, "support"]
+  "mi_support": [7, "support"],
+  "mi_casino": [7, "casino"]
 }

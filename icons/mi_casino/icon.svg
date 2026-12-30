@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_casino">
+  <style>
+    .mi_casino_roll,.mi_casino_roll>g{transform-origin:12px 12px}
+    .mi_casino_pip,.mi_casino_pip g{transform-origin:0 0}
+    @keyframes mi_casino_roll{
+      0%{transform:translateY(0) scale(1) rotate(0)}
+      14%{transform:translateY(.88px) scale(1.02,.89) rotate(-8deg);animation-timing-function:ease-in}
+      29%{transform:translateY(-.35px) scale(.88,.92) rotate(12deg);animation-timing-function:linear}
+      41%{transform:translateY(-1px) scale(.82) rotate(44deg);animation-timing-function:linear}
+      53%{transform:translateY(-.25px) scale(.9,.93) rotate(78deg);animation-timing-function:ease-out}
+      61%{transform:translateY(.93px) scale(1.045,.89) rotate(96deg)}
+      72%{transform:translateY(-.35px) scale(.975,1.04) rotate(87deg)}
+      83%{transform:translateY(.18px) scale(1.013,.98) rotate(91.5deg)}
+      94%,100%{transform:translateY(0) scale(1) rotate(90deg)}
+    }
+    @keyframes mi_casino_level{
+      0%,14%{transform:rotate(0)}
+      32%{transform:rotate(-11deg)}
+      56%{transform:rotate(-81deg)}
+      65%{transform:rotate(-100deg)}
+      76%{transform:rotate(-86deg)}
+      94%,100%{transform:rotate(-90deg)}
+    }
+    @keyframes mi_casino_pop{
+      0%,41%,100%{transform:translateY(0) scale(1)}
+      67%{transform:translateY(.44px) scale(1.09,.74)}
+      79%{transform:translateY(-.65px) scale(.96,1.18)}
+      91%{transform:translateY(.12px) scale(1.04,.94)}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .mi_casino_roll,svg.mi_casino:hover .mi_casino_roll>g{animation:mi_casino_roll .8s ease-in-out}
+      .mi_casino_pip,svg.mi_casino:hover .mi_casino_pip>g{animation:mi_casino_level .8s ease-in-out}
+      .mi_casino_dot,svg.mi_casino:hover .mi_casino_dot>g{animation:mi_casino_pop .68s ease-in-out var(--mi_casino_lag)}
+    }
+  </style>
+  <g class="mi_casino_roll">
+    <g fill="#fff">
+      <rect x="2" y="2" width="20" height="20" rx="5" fill="#FF4769"/>
+      <g transform="translate(6.8 6.8)" style="--mi_casino_lag:90ms">
+        <g class="mi_casino_pip"><g>
+          <g class="mi_casino_dot"><g>
+            <circle cy="-.35" r="2.05" fill="#D71855"/>
+            <circle cy=".3" r="2.05"/>
+          </g></g>
+        </g></g>
+      </g>
+      <g transform="translate(17.2 6.8)" style="--mi_casino_lag:0ms">
+        <g class="mi_casino_pip"><g>
+          <g class="mi_casino_dot"><g>
+            <circle cy="-.35" r="2.05" fill="#D71855"/>
+            <circle cy=".3" r="2.05"/>
+          </g></g>
+        </g></g>
+      </g>
+      <g transform="translate(12 12)" style="--mi_casino_lag:60ms">
+        <g class="mi_casino_pip"><g>
+          <g class="mi_casino_dot"><g>
+            <circle cy="-.35" r="2.05" fill="#D71855"/>
+            <circle cy=".3" r="2.05"/>
+          </g></g>
+        </g></g>
+      </g>
+      <g transform="translate(6.8 17.2)" style="--mi_casino_lag:120ms">
+        <g class="mi_casino_pip"><g>
+          <g class="mi_casino_dot"><g>
+            <circle cy="-.35" r="2.05" fill="#D71855"/>
+            <circle cy=".3" r="2.05"/>
+          </g></g>
+        </g></g>
+      </g>
+      <g transform="translate(17.2 17.2)" style="--mi_casino_lag:30ms">
+        <g class="mi_casino_pip"><g>
+          <g class="mi_casino_dot"><g>
+            <circle cy="-.35" r="2.05" fill="#D71855"/>
+            <circle cy=".3" r="2.05"/>
+          </g></g>
+        </g></g>
+      </g>
+    </g>
+  </g>
+</svg>
