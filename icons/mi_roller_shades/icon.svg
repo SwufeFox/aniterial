@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_roller_shades" width="128" height="128" viewBox="0 0 24 24" fill="#F59A17">
+  <style>
+    @keyframes mi_roller_shades_roll {
+      0%,92%,100% { transform:translateY(0) }
+      13% { transform:translateY(.2px) }
+      41% { transform:translateY(-3.8px) }
+      66% { transform:translateY(.16px) }
+      79% { transform:translateY(-.38px) }
+    }
+    @keyframes mi_roller_shades_tug {
+      0%,100% { transform:rotate(0) scale(1) }
+      14% { transform:rotate(-18deg) scale(.98,1) }
+      30% { transform:rotate(5deg) scale(.95,1.1) }
+      47% { transform:rotate(23deg) scale(1.08,.86) }
+      64% { transform:rotate(-13deg) scale(1.04,.94) }
+      80% { transform:rotate(7deg) scale(.97,1.04) }
+      92% { transform:rotate(-3deg) scale(1) }
+    }
+    .mi_roller_shades_roll,svg.mi_roller_shades:hover .mi_roller_shades_rewind {
+      transform-origin:12px 3px;
+      animation:mi_roller_shades_roll .8s cubic-bezier(.38,0,.24,1)
+    }
+    .mi_roller_shades_tug,svg.mi_roller_shades:hover .mi_roller_shades_swing {
+      transform-origin:12px 13px;
+      animation:mi_roller_shades_tug .8s ease-in-out
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_roller_shades g { animation:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_roller_shades_frame">
+      <path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14Z"/>
+    </clipPath>
+  </defs>
+  <g>
+    <path d="M4 6h2v14H4zM18 6h2v14h-2z"/>
+    <rect x="2" y="19" width="20" height="2" rx="1"/>
+  </g>
+  <g clip-path="url(#mi_roller_shades_frame)">
+    <g class="mi_roller_shades_roll">
+      <g class="mi_roller_shades_rewind">
+        <g class="mi_roller_shades_tug">
+          <g class="mi_roller_shades_swing">
+            <path d="M11 12h2v4.2h-2z"/>
+            <circle cx="12" cy="16.2" r="1.75"/>
+          </g>
+        </g>
+        <rect x="3" y="1" width="18" height="12" fill="#FFC544"/>
+      </g>
+    </g>
+  </g>
+</svg>
