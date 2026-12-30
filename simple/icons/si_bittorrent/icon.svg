@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bittorrent" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bittorrent_spring {
+      0%,100% { transform: rotate(0deg) scale(1) }
+      23% { transform: rotate(-6deg) scale(1.046,.89) }
+      52% { transform: rotate(4deg) scale(.945,1.065) }
+      74% { transform: rotate(-1.5deg) scale(1.023,.97) }
+      90% { transform: rotate(.4deg) scale(.996,1.008) }
+    }
+    @keyframes si_bittorrent_transfer {
+      0%,100% { stroke-dashoffset: -2 }
+      29% { stroke-dashoffset: -10.5 }
+      65% { stroke-dashoffset: 0 }
+      84% { stroke-dashoffset: -2.65 }
+    }
+    .si_bittorrent_disc,svg.si_bittorrent:hover .si_bittorrent_bounce {
+      transform-origin: 12px 12px;
+      animation: si_bittorrent_spring 750ms ease-in-out;
+    }
+    .si_bittorrent_flow,svg.si_bittorrent:hover .si_bittorrent_replay {
+      animation: si_bittorrent_transfer 640ms ease-in-out var(--si_bittorrent_delay,0ms);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_bittorrent g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_bittorrent_channels" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <circle cx="12" cy="12" r="10.5" fill="white"/>
+      <g fill="none" stroke="black" stroke-width="1.34" stroke-linecap="round" stroke-dasharray="40 40" stroke-dashoffset="-2">
+        <g class="si_bittorrent_flow">
+          <g class="si_bittorrent_replay">
+            <path d="M15.06 13.02A3.38 3.38 0 1 0 12 17.83H24"/>
+          </g>
+        </g>
+        <g class="si_bittorrent_flow" style="--si_bittorrent_delay:80ms">
+          <g class="si_bittorrent_replay">
+            <path d="M15.19 9.31A6.05 6.05 0 1 0 12 20.5H24"/>
+          </g>
+        </g>
+        <g class="si_bittorrent_flow" style="--si_bittorrent_delay:160ms">
+          <g class="si_bittorrent_replay">
+            <path d="M13.98 5.96A8.72 8.72 0 1 0 12 23.17"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_bittorrent_disc">
+    <g class="si_bittorrent_bounce">
+      <g mask="url(#si_bittorrent_channels)">
+        <path fill="#ffab17" d="M0 0H24V24H0Z"/>
+        <g fill="none" stroke="#e9680b" stroke-width="1.52" stroke-linecap="round" stroke-dasharray="40 40" stroke-dashoffset="-2">
+          <g class="si_bittorrent_flow" style="--si_bittorrent_delay:40ms">
+            <g class="si_bittorrent_replay">
+              <path d="M14.72 10.6A4.715 4.715 0 1 0 12 19.165H24"/>
+            </g>
+          </g>
+          <g class="si_bittorrent_flow" style="--si_bittorrent_delay:120ms">
+            <g class="si_bittorrent_replay">
+              <path d="M13.98 7.335A7.385 7.385 0 1 0 12 21.835H24"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
