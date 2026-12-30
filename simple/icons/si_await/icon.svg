@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_await" width="128" height="128" viewBox="0 0 24 24" fill="#8052f5">
+  <style>
+    .si_await_press { --si_await_motion: si_await_spring 740ms ease-in-out }
+    .si_await_ring { --si_await_motion: si_await_turn 760ms ease-in-out }
+    .si_await_arc { --si_await_motion: si_await_trail 710ms ease-in-out }
+    .si_await_left { --si_await_motion: si_await_tick 610ms 95ms ease-in-out }
+    .si_await_right { --si_await_motion: si_await_tick 610ms 190ms ease-in-out }
+    .si_await_move, .si_await_replay { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_await_move, svg.si_await:hover .si_await_replay {
+        animation: var(--si_await_motion);
+      }
+    }
+    @keyframes si_await_spring {
+      0%, 100% { transform: scale(1) }
+      15% { transform: scale(1.025,.95) }
+      36% { transform: scale(.96,1.02) }
+      61% { transform: scale(1) }
+      80% { transform: scale(1.02,.97) }
+      92% { transform: scale(.99,1.01) }
+    }
+    @keyframes si_await_turn {
+      0% { transform: rotate(0deg) }
+      13% { transform: rotate(13deg) }
+      80% { transform: rotate(-371deg) }
+      92% { transform: rotate(-357deg) }
+      100% { transform: rotate(-360deg) }
+    }
+    @keyframes si_await_trail {
+      0%, 12%, 100% { stroke-dashoffset: 0 }
+      43% { stroke-dashoffset: 52 }
+      78% { stroke-dashoffset: -2 }
+    }
+    @keyframes si_await_tick {
+      0%, 100% { transform: scaleY(1) }
+      24% { transform: scaleY(.56) }
+      51% { transform: scaleY(1.13) }
+      71% { transform: scaleY(.91) }
+      88% { transform: scaleY(1.035) }
+    }
+  </style>
+  <g class="si_await_move si_await_press">
+    <g class="si_await_replay">
+      <g class="si_await_move si_await_ring">
+        <g class="si_await_replay">
+          <g class="si_await_move si_await_arc">
+            <g class="si_await_replay">
+              <path d="M21.35 12A9.35 9.35 0 1 1 12 2.65" fill="none" stroke="#aa8aff" stroke-width="2.1" stroke-linecap="round" pathLength="100" stroke-dasharray="103 105"/>
+            </g>
+          </g>
+          <circle cx="21.35" cy="12" r="1.5"/>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="6.35"/>
+      <g class="si_await_move si_await_left" fill="#fff">
+        <g class="si_await_replay">
+          <rect x="8.9" y="8.5" width="2.2" height="7" rx="1.1"/>
+        </g>
+      </g>
+      <g class="si_await_move si_await_right" fill="#fff">
+        <g class="si_await_replay">
+          <rect x="12.9" y="8.5" width="2.2" height="7" rx="1.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

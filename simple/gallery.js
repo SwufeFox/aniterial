@@ -375,5 +375,6 @@ const simpleIcons = {
 "si_avast":{"title":"Avast","slug":"avast","hex":"FF7800","source":"https://press.avast.com/media-materials#logos-and-brand-guidelines","guidelines":"https://press.avast.com/media-materials#logos-and-brand-guidelines","group":2,"jelly":"Settings"},
 "si_avianca":{"title":"avianca","slug":"avianca","hex":"FF0000","source":"https://www.avianca.com","group":1,"jelly":"Checkpoint"},
 "si_avira":{"title":"Avira","slug":"avira","hex":"E02027","source":"https://www.avira.com/en/media-library","guidelines":"https://www.avira.com/en/media-library","group":1,"jelly":"Stop"},
-"si_avm":{"title":"AVM","slug":"avm","hex":"E2001A","source":"https://en.fritz.com/about-avm/press/press-media","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Group"}
+"si_avm":{"title":"AVM","slug":"avm","hex":"E2001A","source":"https://en.fritz.com/about-avm/press/press-media","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Group"},
+"si_await":{"title":"Await","slug":"await","hex":"9973FF","source":"https://awaitwidget.com","group":6,"jelly":"Workflow"}
 }
