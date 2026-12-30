@@ -916,5 +916,6 @@ const simpleIcons = {
 "si_duckduckgo":{"title":"DuckDuckGo","slug":"duckduckgo","hex":"DE5833","source":"https://github.com/duckduckgo/duckduckgo-privacy-extension/blob/5c6ac8d6a07421adbfb97ee2ff855dd7655f8d71/shared/img/logo-small-grayscale.svg","guidelines":"https://duckduckgo.com/press#press-materials","group":1,"jelly":"Flame"},
 "si_dungeonsanddragons":{"title":"Dungeons & Dragons","slug":"dungeonsanddragons","hex":"ED1C24","source":"https://dnd.wizards.com/articles/features/basicrules","guidelines":"https://dnd.wizards.com/articles/features/fan-site-kit","aliases":{"aka":["D&D"]},"group":1,"jelly":"Group"},
 "si_dunked":{"title":"Dunked","slug":"dunked","hex":"2DA9D7","source":"https://dunked.com","group":5,"jelly":"Model"},
-"si_dunzo":{"title":"Dunzo","slug":"dunzo","hex":"00D290","source":"https://www.dunzo.com","group":4,"jelly":"Repost"}
+"si_dunzo":{"title":"Dunzo","slug":"dunzo","hex":"00D290","source":"https://www.dunzo.com","group":4,"jelly":"Repost"},
+"si_duolingo":{"title":"Duolingo","slug":"duolingo","hex":"58CC02","source":"https://design.duolingo.com","guidelines":"https://design.duolingo.com","group":4,"jelly":"Sprout"}
 }
