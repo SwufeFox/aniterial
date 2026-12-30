@@ -868,5 +868,6 @@ const simpleIcons = {
 "si_dior":{"title":"Dior","slug":"dior","hex":"000000","source":"https://www.dior.com","group":8,"jelly":"Knowledge"},
 "si_directus":{"title":"Directus","slug":"directus","hex":"263238","source":"https://directus.io","group":5,"jelly":"Send"},
 "si_discogs":{"title":"Discogs","slug":"discogs","hex":"333333","source":"https://www.discogs.com/brand","group":8,"jelly":"Context"},
-"si_discord":{"title":"Discord","slug":"discord","hex":"5865F2","source":"https://discord.com/branding","guidelines":"https://discord.com/branding","group":5,"jelly":"Prompt"}
+"si_discord":{"title":"Discord","slug":"discord","hex":"5865F2","source":"https://discord.com/branding","guidelines":"https://discord.com/branding","group":5,"jelly":"Prompt"},
+"si_discorddotjs":{"title":"discord.js","slug":"discorddotjs","hex":"5865F2","source":"https://github.com/discordjs/discord.js/blob/8e03af6eaff15a234569c8bccdb8719a8bf282ae/apps/guide/public/logo.svg","group":5,"jelly":"Workflow"}
 }
