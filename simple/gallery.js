@@ -78,5 +78,6 @@ const simpleIcons = {
 "si_gitbook":{"title":"GitBook","slug":"gitbook","hex":"BBDDE5","source":"https://www.gitbook.com","group":5,"jelly":"Code"},
 "si_googlemaps":{"title":"Google Maps","slug":"googlemaps","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Maps_icon.svg","group":5,"jelly":"Location"},
 "si_googlecloud":{"title":"Google Cloud","slug":"googlecloud","hex":"4285F4","source":"https://cloud.google.com","group":5,"jelly":"Group"},
-"si_googleanalytics":{"title":"Google Analytics","slug":"googleanalytics","hex":"E37400","source":"https://marketingplatform.google.com/intl/en_uk/about/analytics/","group":2,"jelly":"Coin"}
+"si_googleanalytics":{"title":"Google Analytics","slug":"googleanalytics","hex":"E37400","source":"https://marketingplatform.google.com/intl/en_uk/about/analytics/","group":2,"jelly":"Coin"},
+"si_googlesheets":{"title":"Google Sheets","slug":"googlesheets","hex":"34A853","source":"https://sheets.google.com","group":4,"jelly":"Activity"}
 }
