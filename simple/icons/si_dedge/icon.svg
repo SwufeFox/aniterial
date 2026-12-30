@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dedge" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_dedge_wind {
+      0% { stroke-dashoffset: 104; transform: scale(.68,.75) }
+      34% { transform: scale(1.025,.98) }
+      44% { stroke-dashoffset: 0; transform: scale(1.085,.85) }
+      60% { transform: scale(.945,1.065) }
+      76% { transform: scale(1.025,.976) }
+      92%,100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes si_dedge_rise {
+      0%,40% { transform: scaleY(0) }
+      61% { transform: scaleY(1.055) }
+      73% { transform: scaleY(.934) }
+      85% { transform: scaleY(1.018) }
+      95%,100% { transform: scaleY(1) }
+    }
+    @keyframes si_dedge_glint {
+      0%,26% { opacity: 0; transform: rotate(40deg) }
+      39% { opacity: 1 }
+      53% { transform: rotate(-28deg) }
+      72% { transform: rotate(12deg) }
+      87% { transform: rotate(-4deg) }
+      100% { opacity: 1; transform: rotate(0deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dedge_loop, .si_dedge_loop > g, .si_dedge_stem, .si_dedge_stem > g {
+        transform-origin: 20.4px 14.1px;
+      }
+      .si_dedge_shine, .si_dedge_shine > g { transform-origin: 12px 14.1px }
+      .si_dedge_loop, svg.si_dedge:hover .si_dedge_loop > g {
+        stroke-dasharray: 105 130;
+        animation: si_dedge_wind .8s cubic-bezier(.37,0,.56,1);
+      }
+      .si_dedge_stem, svg.si_dedge:hover .si_dedge_stem > g {
+        animation: si_dedge_rise .8s cubic-bezier(.24,0,.34,1);
+      }
+      .si_dedge_shine, svg.si_dedge:hover .si_dedge_shine > g {
+        animation: si_dedge_glint .8s ease-in-out;
+      }
+      svg.si_dedge:hover .si_dedge_loop, svg.si_dedge:hover .si_dedge_stem, svg.si_dedge:hover .si_dedge_shine {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <g class="si_dedge_stem">
+    <g>
+      <path fill="#9572FA" d="M16.9 14.1V3.25a1.75 1.75 0 0 1 3.5 0V14.1Z"/>
+    </g>
+  </g>
+  <g class="si_dedge_loop" fill="none" stroke-linecap="round">
+    <g>
+      <path stroke="#7943DF" stroke-width="1.9" pathLength="100" d="M17.55 14.1a5.55 5.55 0 1 0-11.1 0 5.55 5.55 0 1 0 11.1 0Z"/>
+      <path stroke="#9572FA" stroke-width="2.9" pathLength="100" d="M18.95 14.1a6.95 6.95 0 1 0-13.9 0 6.95 6.95 0 1 0 13.9 0Z"/>
+      <g class="si_dedge_shine" stroke-dasharray="none">
+        <g>
+          <path stroke="#E1D5FF" stroke-width="1.12" d="M6.65 9.68A6.95 6.95 0 0 1 9.93 7.46"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -782,5 +782,6 @@ const simpleIcons = {
 "si_cycling74":{"title":"Cycling '74","slug":"cycling74","hex":"111111","source":"https://cycling74.com","group":8,"jelly":"Repost"},
 "si_cypress":{"title":"Cypress","slug":"cypress","hex":"69D3A7","source":"https://www.cypress.io/press-kit","group":4,"jelly":"Retry"},
 "si_cytoscapedotjs":{"title":"Cytoscape.js","slug":"cytoscapedotjs","hex":"F7DF1E","source":"https://github.com/cytoscape/cytoscape.js/blob/97c27700feefe2f7b79fca248763049e9a0b38c6/documentation/img/cytoscape-logo.svg","group":3,"jelly":"Sparkles"},
-"si_d":{"title":"D","slug":"d","hex":"B03931","source":"https://github.com/dlang/dlang.org/blob/6d0e2e5f6a8249031cfd010e389b99ff014cd320/images/dlogo.svg","group":1,"jelly":"Voice"}
+"si_d":{"title":"D","slug":"d","hex":"B03931","source":"https://github.com/dlang/dlang.org/blob/6d0e2e5f6a8249031cfd010e389b99ff014cd320/images/dlogo.svg","group":1,"jelly":"Voice"},
+"si_dedge":{"title":"D-EDGE","slug":"dedge","hex":"432975","source":"https://github.com/d-edge/JoinUs/blob/4d8b5cf7145db26649fe9f1587194e44dbbe3565/d-edge.svg","group":6,"jelly":"Workflow"}
 }
