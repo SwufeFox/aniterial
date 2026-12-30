@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_request_quote" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_request_quote_arrive {
+      0% { transform: translate(-1.2px,.6px) rotate(-5deg) scale(.85,.86) }
+      23% { transform: translate(.1px,-.12px) rotate(1.6deg) scale(1.015,1.012) }
+      36% { transform: none }
+      44% { transform: translateY(.78px) scale(1.065,.916) }
+      59% { transform: translateY(-.18px) scale(.981,1.022) }
+      75% { transform: translateY(.1px) scale(1.013,.989) }
+      94%,100% { transform: none }
+    }
+    @keyframes mi_request_quote_stamp {
+      0%,8% { opacity: 0; transform: translate(-1.6px,-2px) rotate(-11deg) scale(.72) }
+      27% { opacity: 1; transform: translate(-1.4px,-1.15px) rotate(-7deg) scale(1.17) }
+      39% { transform: translateY(.36px) scale(1.13,.89) }
+      54% { transform: translateY(-.14px) scale(.97,1.035) }
+      69% { transform: scale(1.024,.983) }
+      86%,100% { opacity: 1; transform: none }
+    }
+    @keyframes mi_request_quote_flick {
+      0%,38% { transform: none }
+      51% { transform: translate(1.28px,-1.28px) }
+      66% { transform: translate(-.23px,.23px) }
+      80% { transform: translate(.12px,-.12px) }
+      98%,100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_request_quote_sheet, .mi_request_quote_sheet > g { transform-origin: 12px 12px }
+      .mi_request_quote_price, .mi_request_quote_price > g { transform-origin: 12px 14px }
+      .mi_request_quote_fold, .mi_request_quote_fold > g { transform-origin: 17.25px 4.75px }
+      .mi_request_quote_sheet, svg.mi_request_quote:hover .mi_request_quote_sheet > g {
+        animation: mi_request_quote_arrive .8s ease-in-out;
+      }
+      .mi_request_quote_price, svg.mi_request_quote:hover .mi_request_quote_price > g {
+        animation: mi_request_quote_stamp .8s ease-in-out;
+      }
+      .mi_request_quote_fold, svg.mi_request_quote:hover .mi_request_quote_fold > g {
+        animation: mi_request_quote_flick .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_request_quote_page">
+      <path d="M7.25 1.5H13.7Q15.24 1.5 16.33 2.59L19.41 5.67Q20.5 6.76 20.5 8.3V18.75Q20.5 22.5 16.75 22.5H7.25Q3.5 22.5 3.5 18.75V5.25Q3.5 1.5 7.25 1.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_request_quote_sheet">
+    <g>
+      <g clip-path="url(#mi_request_quote_page)">
+        <path fill="#339CFF" d="M3 1H21V23H3Z"/>
+        <g class="mi_request_quote_fold">
+          <g>
+            <path fill="#A3D2FF" d="M14 0H22V8H16.4Q14 8 14 5.6Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_request_quote_price">
+        <g>
+          <path fill="none" stroke="#FFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M14.5 10.65H10.63Q9.3 10.65 9.3 11.98V12.67Q9.3 14 10.63 14H13.37Q14.7 14 14.7 15.33V16.02Q14.7 17.35 13.37 17.35H9.5M12 10.65V9.35M12 17.35V18.65"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
