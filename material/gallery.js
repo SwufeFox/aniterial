@@ -2041,5 +2041,6 @@ const gallery = {
   "mi_request_quote": [2, "request_quote"],
   "mi_summarize": [2, "summarize"],
   "mi_wysiwyg": [2, "wysiwyg"],
-  "mi_auto_stories": [2, "auto_stories"]
+  "mi_auto_stories": [2, "auto_stories"],
+  "mi_pending_actions": [2, "pending_actions"]
 }
