@@ -466,5 +466,6 @@ const simpleIcons = {
 "si_blogger":{"title":"Blogger","slug":"blogger","hex":"FF5722","source":"https://www.blogger.com","group":2,"jelly":"Calendar"},
 "si_bloglovin":{"title":"Bloglovin","slug":"bloglovin","hex":"000000","source":"https://www.bloglovin.com/widgets","group":8,"jelly":"Prompt"},
 "si_blueprint":{"title":"Blueprint","slug":"blueprint","hex":"137CBD","source":"https://blueprintjs.com/docs","group":5,"jelly":"Database"},
-"si_bluesky":{"title":"Bluesky","slug":"bluesky","hex":"1185FE","source":"https://bsky.social/about/blog/press-faq","guidelines":"https://bsky.social/about/blog/press-faq","aliases":{"aka":["bsky"]},"group":5,"jelly":"Share"}
+"si_bluesky":{"title":"Bluesky","slug":"bluesky","hex":"1185FE","source":"https://bsky.social/about/blog/press-faq","guidelines":"https://bsky.social/about/blog/press-faq","aliases":{"aka":["bsky"]},"group":5,"jelly":"Share"},
+"si_bluesound":{"title":"Bluesound","slug":"bluesound","hex":"0F131E","source":"https://www.bluesound.com/products/node-x","group":8,"jelly":"Workflow"}
 }
