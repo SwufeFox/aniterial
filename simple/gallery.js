@@ -725,5 +725,6 @@ const simpleIcons = {
 "si_contentstack":{"title":"Contentstack","slug":"contentstack","hex":"E74C3D","source":"https://www.contentstack.com","license":{"type":"custom","url":"https://www.contentstack.com/legal/terms-of-service"},"group":1,"jelly":"Branch"},
 "si_continente":{"title":"Continente","slug":"continente","hex":"E31E24","source":"https://www.continente.pt","group":1,"jelly":"Mention"},
 "si_contributorcovenant":{"title":"Contributor Covenant","slug":"contributorcovenant","hex":"5E0D73","source":"https://www.contributor-covenant.org","group":6,"jelly":"Moon"},
-"si_conventionalcommits":{"title":"Conventional Commits","slug":"conventionalcommits","hex":"FE5196","source":"https://www.conventionalcommits.org","license":{"type":"MIT"},"group":7,"jelly":"Like"}
+"si_conventionalcommits":{"title":"Conventional Commits","slug":"conventionalcommits","hex":"FE5196","source":"https://www.conventionalcommits.org","license":{"type":"MIT"},"group":7,"jelly":"Like"},
+"si_convertio":{"title":"Convertio","slug":"convertio","hex":"FF3333","source":"https://convertio.co","group":1,"jelly":"Stop"}
 }
