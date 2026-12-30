@@ -2188,5 +2188,6 @@ const gallery = {
   "mi_vertical_shades": [7, "vertical_shades"],
   "mi_vertical_shades_closed": [7, "vertical_shades_closed"],
   "mi_gavel": [7, "gavel"],
-  "mi_handyman": [7, "handyman"]
+  "mi_handyman": [7, "handyman"],
+  "mi_miscellaneous_services": [7, "miscellaneous_services"]
 }
