@@ -695,5 +695,6 @@ const simpleIcons = {
 "si_codio":{"title":"Codio","slug":"codio","hex":"4574E0","source":"https://codio.com","group":5,"jelly":"Gem"},
 "si_coffeescript":{"title":"CoffeeScript","slug":"coffeescript","hex":"2F2625","source":"https://coffeescript.org","group":1,"jelly":"Moon"},
 "si_coggle":{"title":"Coggle","slug":"coggle","hex":"9ED56B","source":"https://coggle.it/press","group":4,"jelly":"Image"},
-"si_coinbase":{"title":"Coinbase","slug":"coinbase","hex":"0052FF","source":"https://www.coinbase.com/press","group":5,"jelly":"Connect"}
+"si_coinbase":{"title":"Coinbase","slug":"coinbase","hex":"0052FF","source":"https://www.coinbase.com/press","group":5,"jelly":"Connect"},
+"si_coinmarketcap":{"title":"CoinMarketCap","slug":"coinmarketcap","hex":"17181B","source":"https://www.coinmarketcap.com","group":8,"jelly":"Activity"}
 }
