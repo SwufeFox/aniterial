@@ -2164,5 +2164,6 @@ const gallery = {
   "mi_straighten": [2, "straighten"],
   "mi_looks": [4, "looks"],
   "mi_looks_3": [4, "looks_3"],
-  "mi_looks_4": [4, "looks_4"]
+  "mi_looks_4": [4, "looks_4"],
+  "mi_looks_5": [4, "looks_5"]
 }
