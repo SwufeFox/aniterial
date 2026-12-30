@@ -2091,5 +2091,6 @@ const gallery = {
   "mi_ads_click": [1, "ads_click"],
   "mi_gesture": [1, "gesture"],
   "mi_pan_tool": [1, "pan_tool"],
-  "mi_pinch": [1, "pinch"]
+  "mi_pinch": [1, "pinch"],
+  "mi_front_hand": [3, "front_hand"]
 }

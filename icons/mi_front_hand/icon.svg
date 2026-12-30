@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_front_hand" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    @keyframes mi_front_hand_reach {
+      0%, 100% { transform: none }
+      23% { transform: translateY(1.15px) scale(.92,.87) }
+      48% { transform: translateY(.1px) scale(1.085,1.025) }
+      66% { transform: translateY(.28px) scale(.978,.956) }
+      82% { transform: scale(1.014,1.01) }
+    }
+    @keyframes mi_front_hand_unfurl {
+      0%, 100% { stroke-dashoffset: 1 }
+      23% { stroke-dashoffset: 5.7 }
+      49% { stroke-dashoffset: .5 }
+      67% { stroke-dashoffset: 1.6 }
+      83% { stroke-dashoffset: .86 }
+    }
+    @keyframes mi_front_hand_flex {
+      0%, 100% { transform: none }
+      28% { transform: scaleY(.67) }
+      55% { transform: scaleY(1.15) }
+      73% { transform: scaleY(.94) }
+      88% { transform: scaleY(1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_front_hand .mi_front_hand_palm,
+      svg.mi_front_hand:hover .mi_front_hand_palm > g {
+        transform-origin: 12px 12px;
+        animation: mi_front_hand_reach .8s ease-in-out;
+      }
+      svg.mi_front_hand .mi_front_hand_digit,
+      svg.mi_front_hand:hover .mi_front_hand_digit > path {
+        animation: mi_front_hand_unfurl .66s cubic-bezier(.42,0,.24,1) var(--mi_front_hand_lag);
+      }
+      svg.mi_front_hand .mi_front_hand_crease,
+      svg.mi_front_hand:hover .mi_front_hand_crease > path {
+        transform-origin: 18.2px 12.95px;
+        animation: mi_front_hand_flex .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_front_hand_palm">
+    <g>
+      <path d="M3.05 11.7H5.7C5.7 12.57 7 12.57 7 11.7L7.8 11H9.65C9.65 11.87 10.95 11.87 10.95 11H13.6C13.6 11.87 14.9 11.87 14.9 11H17.55V12.95H21.5V13.4C21.5 18.68 17.65 22.4 12.25 22.4C6.9 22.4 3.05 18.65 3.05 13.4Z"/>
+      <g fill="none" stroke="#977AFF" stroke-width="2.65" stroke-linecap="round" stroke-dasharray="10 15" stroke-dashoffset="1">
+        <g class="mi_front_hand_digit" style="--mi_front_hand_lag:85ms">
+          <path pathLength="10" d="M4.375 11.95V6.95"/>
+        </g>
+        <g class="mi_front_hand_digit" style="--mi_front_hand_lag:50ms">
+          <path pathLength="10" d="M8.325 11.95V3.7"/>
+        </g>
+        <g class="mi_front_hand_digit" style="--mi_front_hand_lag:25ms">
+          <path pathLength="10" d="M12.275 11.35V2.05"/>
+        </g>
+        <g class="mi_front_hand_digit" style="--mi_front_hand_lag:0ms">
+          <path pathLength="10" d="M16.225 11.35V4"/>
+        </g>
+        <g class="mi_front_hand_digit" style="--mi_front_hand_lag:140ms">
+          <path pathLength="10" d="M20.175 13.15V9.15"/>
+        </g>
+      </g>
+      <g class="mi_front_hand_crease" fill="#E9DFFF">
+        <path d="M17.55 12.95H18.85C18.85 13.73 18.61 14.14 17.95 14.18C16.18 14.28 15.09 15.29 14.8 16.93C14.64 17.87 13.28 17.63 13.44 16.68C13.78 14.68 15.34 13.13 17.55 12.95Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
