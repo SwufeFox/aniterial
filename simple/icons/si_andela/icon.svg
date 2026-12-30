@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_andela" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_andela g { transform-origin: 12px 12px }
+    @keyframes si_andela_bloom {
+      0%, 90%, 100% { transform: rotate(0) scale(1) }
+      16% { transform: rotate(-18deg) scale(.74,.58) }
+      35% { transform: rotate(6deg) scale(1.07,1.17) }
+      51% { transform: rotate(-3deg) scale(.96,.88) }
+      68% { transform: rotate(2deg) scale(1.02,1.05) }
+    }
+    @keyframes si_andela_tilt {
+      0%, 17%, 96%, 100% { transform: rotate(0) scale(1) }
+      30% { transform: rotate(-3deg) scale(1.04,.93) }
+      46% { transform: rotate(11deg) scale(.99,1.05) }
+      64% { transform: rotate(-5deg) scale(1.02,.98) }
+      81% { transform: rotate(2deg) scale(1,1.01) }
+    }
+    @keyframes si_andela_wave {
+      0%, 17%, 100% { transform: translate(0,0) }
+      38% { transform: translate(-1.3px,-.85px) }
+      57% { transform: translate(.85px,.25px) }
+      75% { transform: translate(-.35px,-.3px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_andela_star, svg.si_andela:hover .si_andela_star > g { animation: si_andela_bloom .8s ease-in-out }
+      .si_andela_body, svg.si_andela:hover .si_andela_body > g { animation: si_andela_tilt .8s ease-in-out }
+      .si_andela_glint, svg.si_andela:hover .si_andela_glint > g { animation: si_andela_wave .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_andela_hex">
+      <path d="M10.25 2C11.33 1.37 12.67 1.37 13.75 2L19.75 5.46C20.83 6.09 21.5 7.24 21.5 8.49V15.51C21.5 16.76 20.83 17.91 19.75 18.54L13.75 22C12.67 22.63 11.33 22.63 10.25 22L4.25 18.54C3.17 17.91 2.5 16.76 2.5 15.51V8.49C2.5 7.24 3.17 6.09 4.25 5.46Z"/>
+    </clipPath>
+    <mask id="si_andela_cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_andela_star">
+        <g>
+          <path fill="black" d="M11.57 5.04C11.61 4.5 12.39 4.5 12.43 5.04C12.72 8.9 15.1 11.28 18.96 11.57C19.5 11.61 19.5 12.39 18.96 12.43C15.1 12.72 12.72 15.1 12.43 18.96C12.39 19.5 11.61 19.5 11.57 18.96C11.28 15.1 8.9 12.72 5.04 12.43C4.5 12.39 4.5 11.61 5.04 11.57C8.9 11.28 11.28 8.9 11.57 5.04Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g mask="url(#si_andela_cutout)">
+    <g class="si_andela_body">
+      <g>
+        <g clip-path="url(#si_andela_hex)">
+          <rect width="24" height="24" fill="#0097B2"/>
+          <g class="si_andela_glint">
+            <g>
+              <path fill="#12DACA" d="M0 0H14C14.19 1.84 13.28 2.92 11.64 3.13C9.22 3.44 8.74 5.08 7.69 7.04C6.4 9.45 3.24 8.12 2.14 11.83H0Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
