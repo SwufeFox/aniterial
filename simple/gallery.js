@@ -721,5 +721,6 @@ const simpleIcons = {
 "si_containerd":{"title":"containerd","slug":"containerd","hex":"575757","source":"https://cncf-branding.netlify.app/projects/containerd/","group":8,"jelly":"Archive"},
 "si_contao":{"title":"Contao","slug":"contao","hex":"F47C00","source":"https://contao.org","guidelines":"https://contao.org/en/media","group":2,"jelly":"Flame"},
 "si_contensis":{"title":"Contensis","slug":"contensis","hex":"37BFA7","source":"https://github.com/contensis/cli/blob/d98c9ab312de942b2417040fc51a021de39a7fd5/assets/contensis-logo.svg","group":5,"jelly":"Sprout"},
-"si_contentful":{"title":"Contentful","slug":"contentful","hex":"2478CC","source":"https://press.contentful.com/media_kits","group":5,"jelly":"Context"}
+"si_contentful":{"title":"Contentful","slug":"contentful","hex":"2478CC","source":"https://press.contentful.com/media_kits","group":5,"jelly":"Context"},
+"si_contentstack":{"title":"Contentstack","slug":"contentstack","hex":"E74C3D","source":"https://www.contentstack.com","license":{"type":"custom","url":"https://www.contentstack.com/legal/terms-of-service"},"group":1,"jelly":"Branch"}
 }
