@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_eagle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_eagle_spin,.si_eagle_spin>g{transform-origin:12px 12px}
+    .si_eagle_upper,.si_eagle_upper>g,.si_eagle_lower,.si_eagle_lower>g{transform-origin:16.8px 4.8px}
+    .si_eagle_fold,.si_eagle_fold>g{transform-origin:18.7px 5.7px}
+    .si_eagle_shaft,.si_eagle_shaft>g{transform-origin:7px 15.5px}
+    @keyframes si_eagle_turn{
+      0%,100%{transform:none}
+      17%{transform:rotate(-15deg) scale(1.025,.86)}
+      44%{transform:rotate(8deg) scale(1.02,1.055)}
+      68%{transform:rotate(-3deg) scale(1.01,.977)}
+      86%{transform:rotate(1deg) scale(.995,1.008)}
+    }
+    @keyframes si_eagle_lift{
+      0%,100%{transform:none}
+      17%{transform:rotate(-1.5deg)}
+      43%{transform:rotate(6.5deg)}
+      67%{transform:rotate(-.9deg)}
+      84%{transform:rotate(1.1deg)}
+    }
+    @keyframes si_eagle_sweep{
+      0%,100%{transform:none}
+      19%{transform:rotate(1deg)}
+      49%{transform:rotate(-4.75deg)}
+      70%{transform:rotate(.7deg)}
+      87%{transform:rotate(-.8deg)}
+    }
+    @keyframes si_eagle_unfold{
+      0%,14%,100%{transform:none}
+      34%{transform:rotate(18deg) scale(.89,.28)}
+      57%{transform:rotate(-6deg) scale(1.015,1.17)}
+      74%{transform:rotate(3deg) scale(1,.92)}
+      88%{transform:rotate(-1deg) scale(1,1.04)}
+    }
+    @keyframes si_eagle_glide{
+      0%,100%{transform:none}
+      22%{transform:translate(-.35px,.24px) rotate(6deg) scale(.58)}
+      51%{transform:translate(.55px,-.51px) rotate(-3deg) scale(1.035)}
+      72%{transform:translate(-.19px,.14px) rotate(1deg) scale(.96)}
+      87%{transform:translate(.07px,-.06px) scale(1.01)}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .si_eagle_spin,svg.si_eagle:hover .si_eagle_spin>g{animation:si_eagle_turn .74s ease-in-out}
+      .si_eagle_upper,svg.si_eagle:hover .si_eagle_upper>g{animation:si_eagle_lift .74s ease-in-out}
+      .si_eagle_lower,svg.si_eagle:hover .si_eagle_lower>g{animation:si_eagle_sweep .75s ease-in-out}
+      .si_eagle_shaft,svg.si_eagle:hover .si_eagle_shaft>g{animation:si_eagle_glide .78s ease-in-out}
+      .si_eagle_fold,svg.si_eagle:hover .si_eagle_fold>g{animation:si_eagle_unfold .8s ease-in-out}
+      svg.si_eagle:hover .si_eagle_load{transform:none!important}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_eagle_rim"><circle cx="12" cy="12" r="10.45"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_eagle_load si_eagle_spin"><g>
+    <g clip-path="url(#si_eagle_rim)" fill="#0879f2">
+      <g class="si_eagle_load si_eagle_lower"><g>
+        <path d="M14-3C14 .6 16.8 1.9 16.8 5.46C16.8 12.53 13.27 17.65 7.68 18.77L10.3 26H28V-3Z"/>
+        <path fill="#45b6ff" d="M5.69 20.81C4.63 19.75 5.06 18.65 6.53 18.61C14.46 18.39 19.72 13.36 21.14 5.99L25 1H28V28H9Z"/>
+      </g></g>
+      <g class="si_eagle_load si_eagle_upper"><g>
+        <path d="M-4-4H28V9C23.29 9 20.69 4.8 16.42 4.8C11.18 4.8 6.77 7.06 5.56 10.58Q5.4 11.07 5.98 11.24L4.36 12.2H-4Z"/>
+        <path fill="#45b6ff" d="M-4-4H8C1.64 3.23 1.58 10.85 5.87 11.11Q6.47 11.15 7 11.01C7.63 10.86 7.8 11.38 7.24 11.66C4.93 12.78 3.8 14.28 3.28 16.23Q2.96 17.4 2.1 16.45L-4 14Z"/>
+        <g class="si_eagle_load si_eagle_fold"><g>
+          <path fill="#45b6ff" d="M16.72 4.82C18.08 4.9 19.68 5.64 20.78 6.54Q21.14 6.85 20.74 7.1L19.05 8.13Q18.48 8.46 18.17 7.87Z"/>
+        </g></g>
+      </g></g>
+      <g class="si_eagle_load si_eagle_shaft"><g>
+        <path d="M6.34 15.55C8.05 13.21 10.14 11.08 12.39 9.65C13.39 9.02 14.21 10.39 13.25 11.06C10.84 12.74 8.93 14.46 7.22 16.24C6.68 16.81 5.9 16.15 6.34 15.55Z"/>
+      </g></g>
+    </g>
+  </g></g>
+</svg>
