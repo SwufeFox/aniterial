@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_density_large" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_density_large_top, .mi_density_large_top > g { transform-origin: 12px 4px }
+    .mi_density_large_bottom, .mi_density_large_bottom > g { transform-origin: 12px 20px }
+    @keyframes mi_density_large_lift {
+      0% { transform: translateY(5px) scale(.95,1.05) }
+      12% { transform: translateY(5.6px) scale(1.04,.83); animation-timing-function: ease-in }
+      26% { transform: translateY(1.5px) scale(.93,1.19); animation-timing-function: ease-out }
+      39% { transform: translateY(-1.15px) scale(1.04,.83) }
+      56% { transform: translateY(.6px) scale(.98,1.08) }
+      73% { transform: translateY(-.2px) scale(1.01,.97) }
+      92%, 100% { transform: none }
+    }
+    @keyframes mi_density_large_drop {
+      0%, 7% { transform: translateY(-5px) scale(.95,1.05) }
+      19% { transform: translateY(-5.6px) scale(1.04,.83); animation-timing-function: ease-in }
+      33% { transform: translateY(-1.5px) scale(.93,1.19); animation-timing-function: ease-out }
+      47% { transform: translateY(1.2px) scale(1.05,.82) }
+      64% { transform: translateY(-.63px) scale(.98,1.09) }
+      80% { transform: translateY(.2px) scale(1.01,.97) }
+      98%, 100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_density_large_top, svg.mi_density_large:hover .mi_density_large_top > g {
+        animation: mi_density_large_lift .8s ease-in-out;
+      }
+      .mi_density_large_bottom, svg.mi_density_large:hover .mi_density_large_bottom > g {
+        animation: mi_density_large_drop .8s ease-in-out;
+      }
+      svg.mi_density_large:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_density_large_top">
+    <g>
+      <rect x="2" y="3.1" width="20" height="2.2" rx="1.1" fill="#734EE8"/>
+      <rect x="2" y="2.7" width="20" height="2.2" rx="1.1" fill="#977AFF"/>
+    </g>
+  </g>
+  <g class="mi_density_large_bottom">
+    <g>
+      <rect x="2" y="19.1" width="20" height="2.2" rx="1.1" fill="#734EE8"/>
+      <rect x="2" y="18.7" width="20" height="2.2" rx="1.1" fill="#977AFF"/>
+    </g>
+  </g>
+</svg>
