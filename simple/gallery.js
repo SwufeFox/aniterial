@@ -362,5 +362,6 @@ const simpleIcons = {
 "si_authentik":{"title":"Authentik","slug":"authentik","hex":"FD4B2D","source":"https://github.com/goauthentik/authentik/blob/2c64f72ebc57dad9789c1fb799dd7cd39003d043/web/icons/icon.svg","group":1,"jelly":"Tools"},
 "si_autocad":{"title":"AutoCAD","slug":"autocad","hex":"E51050","source":"https://www.autodesk.com/blogs/autocad","group":7,"jelly":"Checkpoint"},
 "si_autocannon":{"title":"AutoCannon","slug":"autocannon","hex":"3BA4B7","source":"https://github.com/mcollina/autocannon/blob/feeec71a7483153bd382de1c7ce5dfc31fa3c16f/autocannon-logo-icon-1000px.png","group":5,"jelly":"Link"},
-"si_autodesk":{"title":"Autodesk","slug":"autodesk","hex":"000000","source":"https://brand.autodesk.com/brand-system/logo","guidelines":"https://brand.autodesk.com/brand-system/logo","group":8,"jelly":"Code"}
+"si_autodesk":{"title":"Autodesk","slug":"autodesk","hex":"000000","source":"https://brand.autodesk.com/brand-system/logo","guidelines":"https://brand.autodesk.com/brand-system/logo","group":8,"jelly":"Code"},
+"si_autodeskmaya":{"title":"Autodesk Maya","slug":"autodeskmaya","hex":"37A5CC","source":"https://area.autodesk.com/learn/courses/maya-intro","group":5,"jelly":"Gem"}
 }
