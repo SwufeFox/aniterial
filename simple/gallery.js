@@ -776,5 +776,6 @@ const simpleIcons = {
 "si_cultura":{"title":"Cultura","slug":"cultura","hex":"1D2C54","source":"https://www.cultura.com","group":5,"jelly":"Knowledge"},
 "si_curl":{"title":"curl","slug":"curl","hex":"073551","source":"https://curl.haxx.se/logo/","group":5,"jelly":"Terminal"},
 "si_curseforge":{"title":"CurseForge","slug":"curseforge","hex":"F16436","source":"https://www.curseforge.com","group":2,"jelly":"Tools"},
-"si_cursor":{"title":"Cursor","slug":"cursor","hex":"000000","source":"https://cursor.com/brand","group":8,"jelly":"Model"}
+"si_cursor":{"title":"Cursor","slug":"cursor","hex":"000000","source":"https://cursor.com/brand","group":8,"jelly":"Model"},
+"si_customink":{"title":"Custom Ink","slug":"customink","hex":"FA3C00","source":"https://www.customink.com","group":2,"jelly":"Flame"}
 }
