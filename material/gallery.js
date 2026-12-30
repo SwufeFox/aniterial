@@ -2175,5 +2175,6 @@ const gallery = {
   "mi_pin_invoke": [1, "pin_invoke"],
   "mi_rocket": [7, "rocket"],
   "mi_add_business": [7, "add_business"],
-  "mi_corporate_fare": [7, "corporate_fare"]
+  "mi_corporate_fare": [7, "corporate_fare"],
+  "mi_domain": [7, "domain"]
 }
