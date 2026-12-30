@@ -432,5 +432,6 @@ const simpleIcons = {
 "si_bevy":{"title":"Bevy","slug":"bevy","hex":"232326","source":"https://github.com/bevyengine/bevy/blob/371c90f6faecf318ff66e3c6efa6f9f48781f63f/assets/branding/bevy_bird_simpleicons.svg","group":8,"jelly":"Code"},
 "si_bigcartel":{"title":"Big Cartel","slug":"bigcartel","hex":"222222","source":"https://www.bigcartel.com","group":8,"jelly":"Gem"},
 "si_bigbasket":{"title":"bigbasket","slug":"bigbasket","hex":"A5CD39","source":"https://www.bigbasket.com","group":4,"jelly":"Sprout"},
-"si_bigbluebutton":{"title":"BigBlueButton","slug":"bigbluebutton","hex":"283274","source":"https://github.com/bigbluebutton/bbb-app-rooms/blob/0fcf9636a3ba683296326f46354265917c4f0ea4/app/assets/images/icon.svg","guidelines":"https://bigbluebutton.org/trademark","group":5,"jelly":"Play"}
+"si_bigbluebutton":{"title":"BigBlueButton","slug":"bigbluebutton","hex":"283274","source":"https://github.com/bigbluebutton/bbb-app-rooms/blob/0fcf9636a3ba683296326f46354265917c4f0ea4/app/assets/images/icon.svg","guidelines":"https://bigbluebutton.org/trademark","group":5,"jelly":"Play"},
+"si_bigcommerce":{"title":"BigCommerce","slug":"bigcommerce","hex":"121118","source":"https://www.bigcommerce.co.uk/press","guidelines":"https://www.elastic.co/legal/trademarks","group":8,"jelly":"Code"}
 }
