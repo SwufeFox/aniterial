@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_where_to_vote" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_where_to_vote_pin, .mi_where_to_vote_pin > g { transform-origin: 12px 22.5px }
+    .mi_where_to_vote_lip, .mi_where_to_vote_lip > g { transform-origin: 12px 15.65px }
+    .mi_where_to_vote_tick, .mi_where_to_vote_tick > g { transform-origin: 12px 9.75px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_where_to_vote_pin, svg.mi_where_to_vote:hover .mi_where_to_vote_pin > g {
+        animation: mi_where_to_vote_drop .8s ease-in-out;
+      }
+      .mi_where_to_vote_lip, svg.mi_where_to_vote:hover .mi_where_to_vote_lip > g {
+        animation: mi_where_to_vote_press .8s ease-in-out;
+      }
+      .mi_where_to_vote_tick, svg.mi_where_to_vote:hover .mi_where_to_vote_tick > g {
+        animation: mi_where_to_vote_draw .8s ease-in-out;
+      }
+    }
+    @keyframes mi_where_to_vote_drop {
+      0% { transform: translateY(-6.1px) scale(.71,.69); animation-timing-function: ease-in }
+      25% { transform: scale(.93,1.016); animation-timing-function: ease-out }
+      34% { transform: scale(1.11,.86) }
+      48% { transform: scale(.96,1.019) }
+      60% { transform: scale(1.022,.974) }
+      75%,100% { transform: none }
+    }
+    @keyframes mi_where_to_vote_press {
+      0%,20% { transform: scaleY(1.035) }
+      30% { transform: scaleY(.9) }
+      43% { transform: scaleY(1.045) }
+      54% { transform: scaleY(.974) }
+      68%,100% { transform: none }
+    }
+    @keyframes mi_where_to_vote_draw {
+      0%,33% { stroke-dashoffset: 14; opacity: 0; transform: scale(.88) }
+      38% { stroke-dashoffset: 13.9; opacity: 1; animation-timing-function: linear }
+      49% { stroke-dashoffset: 10.1; animation-timing-function: ease-out }
+      69% { stroke-dashoffset: 0; transform: scale(1.105) rotate(-3deg) }
+      83% { transform: scale(.96) rotate(1deg) }
+      96%,100% { stroke-dashoffset: 0; opacity: 1; transform: none }
+    }
+  </style>
+  <g class="mi_where_to_vote_pin">
+    <g>
+      <g class="mi_where_to_vote_lip">
+        <g>
+          <path fill="#10AD78" d="M5.85 15.65C7.64 17.91 8.86 19.65 10.3 21.57Q11.01 22.5 12 22.5T13.7 21.57C15.14 19.65 16.36 17.91 18.15 15.65Q12 12 5.85 15.65Z"/>
+        </g>
+      </g>
+      <path fill="#22CA91" d="M12 1.5A8.4 8.4 0 0 0 3.6 9.9C3.6 12.04 4.45 13.9 5.85 15.65C7.23 17.22 9.04 18.92 10.53 20.51Q11.16 21.16 12 21.16T13.47 20.51C14.96 18.92 16.77 17.22 18.15 15.65C19.55 13.9 20.4 12.04 20.4 9.9A8.4 8.4 0 0 0 12 1.5Z"/>
+      <g class="mi_where_to_vote_tick" fill="none" stroke="#fff" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 16">
+        <g>
+          <path d="M8.12 9.62 10.94 12.54 16.16 6.96"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
