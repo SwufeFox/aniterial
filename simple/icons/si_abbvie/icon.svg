@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_abbvie" role="img" aria-label="AbbVie">
+  <style>
+    .si_abbvie_bowl {
+      --si_abbvie_motion: si_abbvie_spring;
+      transform-origin: 11.25px 12px;
+    }
+    .si_abbvie_counter {
+      --si_abbvie_motion: si_abbvie_inflate;
+      transform-origin: 11.25px 12px;
+    }
+    .si_abbvie_tail {
+      --si_abbvie_motion: si_abbvie_curl;
+      transform-origin: 20.7px 10.5px;
+    }
+    .si_abbvie_sky {
+      --si_abbvie_motion: si_abbvie_sweep;
+      transform-origin: 2px 8px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_abbvie_auto, svg.si_abbvie:hover .si_abbvie_replay {
+        animation: var(--si_abbvie_motion) .8s cubic-bezier(.4,0,.25,1);
+      }
+    }
+    @keyframes si_abbvie_spring {
+      0%, 100% { transform: scale(1); }
+      15% { transform: translateY(.85px) scale(1.015,.8); }
+      36% { transform: translateY(-.6px) scale(.95,1.135); }
+      57% { transform: translateY(.2px) scale(1.015,.95); }
+      76% { transform: scale(.99,1.02); }
+    }
+    @keyframes si_abbvie_inflate {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(.92,.54); }
+      39% { transform: scale(1.09,1.19); }
+      58% { transform: scale(.97,.91); }
+      78% { transform: scale(1.012,1.035); }
+    }
+    @keyframes si_abbvie_curl {
+      0%, 7%, 100% { transform: skewX(0deg) scaleY(1); }
+      22% { transform: skewX(-2.25deg) scaleY(.88); }
+      45% { transform: skewX(8deg) scaleY(1.09); }
+      65% { transform: skewX(-2deg) scaleY(.965); }
+      83% { transform: skewX(1.75deg) scaleY(1.02); }
+    }
+    @keyframes si_abbvie_sweep {
+      0%, 100% { transform: scaleX(1); }
+      19% { transform: scaleX(.82); }
+      48% { transform: scaleX(1.22); }
+      72% { transform: scaleX(.96); }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_abbvie_outline">
+      <path d="M9.4 4.95h3.7c4.17 0 6.93 2.07 7.6 5.55.1.5.15.98.15 1.5 0 4.29-3.1 7.05-7.75 7.05H9.4c-4.65 0-7.75-2.76-7.75-7.05S4.75 4.95 9.4 4.95Z"/>
+    </clipPath>
+    <mask id="si_abbvie_opening" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_abbvie_counter si_abbvie_auto">
+        <g class="si_abbvie_counter si_abbvie_replay">
+          <path fill="black" d="M9.5 7.7H13c3.05 0 4.95 1.63 4.95 4.3S16.05 16.3 13 16.3H9.5c-3.05 0-4.95-1.63-4.95-4.3S6.45 7.7 9.5 7.7Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_abbvie_bowl si_abbvie_auto" fill="#2054d4">
+    <g class="si_abbvie_bowl si_abbvie_replay">
+      <g mask="url(#si_abbvie_opening)">
+        <g class="si_abbvie_tail si_abbvie_auto">
+          <g class="si_abbvie_tail si_abbvie_replay">
+            <path d="M20.7 10.5l1.47 7.77c.09.47-.14.78-.62.78h-.6c-1.02 0-1.53-.39-1.75-1.43l-1.51-7.12Z"/>
+          </g>
+        </g>
+        <g clip-path="url(#si_abbvie_outline)">
+          <rect width="24" height="24"/>
+          <g class="si_abbvie_sky si_abbvie_auto">
+            <g class="si_abbvie_sky si_abbvie_replay">
+              <path fill="#339eff" d="M0 0h17c-1.8 4.55-3.58 6.75-8.45 7.06C4.1 7.35 1.92 9.4 0 15Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
