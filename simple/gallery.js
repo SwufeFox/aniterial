@@ -839,5 +839,6 @@ const simpleIcons = {
 "si_denon":{"title":"Denon","slug":"denon","hex":"0B131A","source":"https://www.denon.com","guidelines":"https://www.denon.com/en-us/support/termsofuse.html","group":8,"jelly":"Views"},
 "si_dependabot":{"title":"Dependabot","slug":"dependabot","hex":"025E8C","source":"https://dependabot.com","group":5,"jelly":"Check"},
 "si_depositphotos":{"title":"Depositphotos","slug":"depositphotos","hex":"000000","source":"https://blog.depositphotos.com","group":8,"jelly":"Camera"},
-"si_derspiegel":{"title":"Der Spiegel","slug":"derspiegel","hex":"E64415","source":"https://www.spiegel.de","group":1,"jelly":"Flame"}
+"si_derspiegel":{"title":"Der Spiegel","slug":"derspiegel","hex":"E64415","source":"https://www.spiegel.de","group":1,"jelly":"Flame"},
+"si_deutschebahn":{"title":"Deutsche Bahn","slug":"deutschebahn","hex":"F01414","source":"https://www.bahn.de","group":1,"jelly":"Stop"}
 }
