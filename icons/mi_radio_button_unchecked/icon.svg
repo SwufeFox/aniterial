@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_radio_button_unchecked" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_radio_button_unchecked_sweep {
+      0% { stroke-dashoffset: 90; stroke-width: 2; }
+      32% { stroke-dashoffset: 29; stroke-width: 2.5; }
+      48% { stroke-dashoffset: 0; stroke-width: 3.1; }
+      63% { stroke-dashoffset: 0; stroke-width: 2.1; }
+      79% { stroke-dashoffset: 0; stroke-width: 2.65; }
+      94%, 100% { stroke-dashoffset: 0; stroke-width: 2.5; }
+    }
+    @keyframes mi_radio_button_unchecked_release {
+      0% { transform: scale(.85); }
+      32% { transform: scale(1); }
+      46% { transform: scale(.94,.81); }
+      59% { transform: scale(.97,1.045); }
+      72% { transform: scale(1.035,.955); }
+      84% { transform: scale(.986,1.013); }
+      96%, 100% { transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_radio_button_unchecked_press,
+      svg.mi_radio_button_unchecked:hover .mi_radio_button_unchecked_repress {
+        transform-origin: 12px 12px;
+        animation: mi_radio_button_unchecked_release .8s ease-in-out;
+      }
+      .mi_radio_button_unchecked_draw,
+      svg.mi_radio_button_unchecked:hover .mi_radio_button_unchecked_redraw {
+        stroke-dasharray: 104 110;
+        animation: mi_radio_button_unchecked_sweep .8s cubic-bezier(.3,0,.35,1);
+      }
+    }
+  </style>
+  <g class="mi_radio_button_unchecked_press" fill="none" stroke="#22CA91" stroke-width="2.5" stroke-linecap="round">
+    <g class="mi_radio_button_unchecked_repress">
+      <g class="mi_radio_button_unchecked_draw">
+        <path class="mi_radio_button_unchecked_redraw" pathLength="100" d="M12 2.95A9.05 9.05 0 1 1 2.95 12A9.05 9.05 0 0 1 12 2.95Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2104,5 +2104,6 @@ const gallery = {
   "mi_deselect": [1, "deselect"],
   "mi_indeterminate_check_box": [1, "indeterminate_check_box"],
   "mi_select_all": [1, "select_all"],
-  "mi_radio_button_checked": [1, "radio_button_checked", "radio_button_on"]
+  "mi_radio_button_checked": [1, "radio_button_checked", "radio_button_on"],
+  "mi_radio_button_unchecked": [1, "radio_button_unchecked", "radio_button_off"]
 }
