@@ -378,5 +378,6 @@ const simpleIcons = {
 "si_avm":{"title":"AVM","slug":"avm","hex":"E2001A","source":"https://en.fritz.com/about-avm/press/press-media","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Group"},
 "si_await":{"title":"Await","slug":"await","hex":"9973FF","source":"https://awaitwidget.com","group":6,"jelly":"Workflow"},
 "si_awesomelists":{"title":"Awesome Lists","slug":"awesomelists","hex":"FC60A8","source":"https://github.com/sindresorhus/awesome/tree/52b6dbacde01c2595f2133a5378cb8d2f89906fa/media/logo.svg","group":7,"jelly":"Like"},
-"si_awesomewm":{"title":"awesomeWM","slug":"awesomewm","hex":"535D6C","source":"https://awesomewm.org","group":5,"jelly":"Sidebar"}
+"si_awesomewm":{"title":"awesomeWM","slug":"awesomewm","hex":"535D6C","source":"https://awesomewm.org","group":5,"jelly":"Sidebar"},
+"si_awwwards":{"title":"Awwwards","slug":"awwwards","hex":"222222","source":"https://www.awwwards.com","group":8,"jelly":"Columns"}
 }
