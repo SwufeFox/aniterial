@@ -140,5 +140,6 @@ const simpleIcons = {
 "si_actigraph":{"title":"ActiGraph","slug":"actigraph","hex":"3A4259","source":"https://theactigraph.com","group":5,"jelly":"Activity"},
 "si_activeloop":{"title":"Activeloop","slug":"activeloop","hex":"FFB746","source":"https://github.com/simple-icons/simple-icons/issues/11387#issuecomment-2208988862","guidelines":"https://www.figma.com/design/BkHRpmCiMOqY1iJMniKC6F/Activeloop-Brandbook--final-?node-id=3-91","aliases":{"dup":[{"title":"Deep Lake"}]},"group":2,"jelly":"Coin"},
 "si_activision":{"title":"Activision","slug":"activision","hex":"000000","source":"https://www.activision.com","group":8,"jelly":"Board"},
-"si_activitypub":{"title":"ActivityPub","slug":"activitypub","hex":"F1007E","source":"https://activitypub.rocks","license":{"type":"CC0-1.0"},"group":7,"jelly":"Voice"}
+"si_activitypub":{"title":"ActivityPub","slug":"activitypub","hex":"F1007E","source":"https://activitypub.rocks","license":{"type":"CC0-1.0"},"group":7,"jelly":"Voice"},
+"si_actix":{"title":"Actix","slug":"actix","hex":"000000","source":"https://github.com/actix/actix-website/issues/18#issuecomment-393581556","group":8,"jelly":"Code"}
 }
