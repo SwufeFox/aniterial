@@ -424,5 +424,6 @@ const simpleIcons = {
 "si_bento":{"title":"Bento","slug":"bento","hex":"768CFF","source":"https://bento.me","group":5,"jelly":"Workspace"},
 "si_bentobox":{"title":"BentoBox","slug":"bentobox","hex":"F15541","source":"https://www.getbento.com","group":1,"jelly":"Calendar"},
 "si_bentoml":{"title":"BentoML","slug":"bentoml","hex":"000000","source":"https://github.com/bentoml/BentoML/blob/2169ebe9bc74e3d89ceba5dda8f8e1b85f08efa5/docs/source/_static/img/logo-light.svg","group":8,"jelly":"Model"},
-"si_bereal":{"title":"BeReal","slug":"bereal","hex":"000000","source":"https://bereal.com","group":8,"jelly":"Camera"}
+"si_bereal":{"title":"BeReal","slug":"bereal","hex":"000000","source":"https://bereal.com","group":8,"jelly":"Camera"},
+"si_betfair":{"title":"Betfair","slug":"betfair","hex":"FFB80B","source":"https://www.betfair.com","group":3,"jelly":"Archive"}
 }
