@@ -232,5 +232,6 @@ const simpleIcons = {
 "si_androidauto":{"title":"Android Auto","slug":"androidauto","hex":"3DDC84","source":"https://thepartnermarketinghub.withgoogle.com/brands/android-auto","group":4,"jelly":"Enter"},
 "si_androidstudio":{"title":"Android Studio","slug":"androidstudio","hex":"3DDC84","source":"https://developer.android.com/studio","group":4,"jelly":"Activity"},
 "si_anichart":{"title":"AniChart","slug":"anichart","hex":"41B1EA","source":"https://anichart.net","guidelines":"https://anilist.co/terms","group":5,"jelly":"Table"},
-"si_anilist":{"title":"AniList","slug":"anilist","hex":"02A9FF","source":"https://anilist.co","group":5,"jelly":"File"}
+"si_anilist":{"title":"AniList","slug":"anilist","hex":"02A9FF","source":"https://anilist.co","group":5,"jelly":"File"},
+"si_animalplanet":{"title":"Animal Planet","slug":"animalplanet","hex":"0073FF","source":"https://www.animalplanet.com","group":5,"jelly":"Globe"}
 }
