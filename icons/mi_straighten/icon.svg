@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_straighten" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_straighten_level {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      23% { transform: rotate(-19deg) scale(.94, 1.04); }
+      46% { transform: rotate(4.5deg) scale(1.02, .88); }
+      62% { transform: rotate(-2.5deg) scale(.985, 1.055); }
+      79% { transform: rotate(.85deg) scale(1.008, .984); }
+      92% { transform: rotate(-.25deg) scale(.998, 1.004); }
+    }
+    @keyframes mi_straighten_mark {
+      0%, 100% { transform: scaleY(1); }
+      23% { transform: scaleY(.44); }
+      47% { transform: scaleY(1.22); }
+      67% { transform: scaleY(.87); }
+      84% { transform: scaleY(1.045); }
+    }
+    .mi_straighten_body, .mi_straighten_body > g { transform-origin: 12px 12px; }
+    .mi_straighten_tick, .mi_straighten_tick > path { transform-origin: 12px 8px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_straighten_body, svg.mi_straighten:hover .mi_straighten_body > g {
+        animation: mi_straighten_level 800ms cubic-bezier(.36, 0, .3, 1);
+      }
+      .mi_straighten_tick, svg.mi_straighten:hover .mi_straighten_tick > path {
+        animation: mi_straighten_mark 560ms cubic-bezier(.38, 0, .26, 1) var(--mi_straighten_delay);
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_straighten_body">
+    <g>
+      <g fill="#FF982C">
+        <g class="mi_straighten_tick" style="--mi_straighten_delay:48ms">
+          <path d="M5.5 7.25h1.9v3.95a.95.95 0 0 1-1.9 0Z"/>
+        </g>
+        <g class="mi_straighten_tick" style="--mi_straighten_delay:112ms">
+          <path d="M9.2 7.25h1.9v3.95a.95.95 0 0 1-1.9 0Z"/>
+        </g>
+        <g class="mi_straighten_tick" style="--mi_straighten_delay:176ms">
+          <path d="M12.9 7.25h1.9v3.95a.95.95 0 0 1-1.9 0Z"/>
+        </g>
+        <g class="mi_straighten_tick" style="--mi_straighten_delay:240ms">
+          <path d="M16.6 7.25h1.9v3.95a.95.95 0 0 1-1.9 0Z"/>
+        </g>
+      </g>
+      <path fill="#FFC544" fill-rule="evenodd" d="M4.25 6h15.5a2.75 2.75 0 0 1 2.75 2.75v6.5A2.75 2.75 0 0 1 19.75 18H4.25a2.75 2.75 0 0 1-2.75-2.75v-6.5A2.75 2.75 0 0 1 4.25 6ZM4.5 8h15a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/>
+    </g>
+  </g>
+</svg>
