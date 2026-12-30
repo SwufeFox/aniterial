@@ -906,5 +906,6 @@ const simpleIcons = {
 "si_drizzle":{"title":"Drizzle","slug":"drizzle","hex":"C5F74F","source":"https://orm.drizzle.team","group":4,"jelly":"Sprout"},
 "si_drone":{"title":"Drone","slug":"drone","hex":"212121","source":"https://github.com/drone/brand/tree/f3ba7a1ad3c35abfe9571ea9c3ea93dff9912955","group":8,"jelly":"Context"},
 "si_drooble":{"title":"Drooble","slug":"drooble","hex":"19C4BE","source":"https://blog.drooble.com/press/","group":5,"jelly":"Mic"},
-"si_dropbox":{"title":"Dropbox","slug":"dropbox","hex":"0061FF","source":"https://www.dropbox.com/branding","group":5,"jelly":"Database"}
+"si_dropbox":{"title":"Dropbox","slug":"dropbox","hex":"0061FF","source":"https://www.dropbox.com/branding","group":5,"jelly":"Database"},
+"si_drupal":{"title":"Drupal","slug":"drupal","hex":"0678BE","source":"https://www.drupal.org/about/media-kit/logos","group":5,"jelly":"Send"}
 }

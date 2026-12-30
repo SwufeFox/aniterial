@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_drupal" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_drupal_drop,.si_drupal_drop_replay{transform-origin:12px 14.4px}
+    .si_drupal_wave,.si_drupal_wave_replay{transform-origin:12px 21px}
+    @media (prefers-reduced-motion:no-preference){
+      .si_drupal_drop,svg.si_drupal:hover .si_drupal_drop_replay{animation:si_drupal_squeeze 750ms cubic-bezier(.38,0,.25,1)}
+      .si_drupal_wave,svg.si_drupal:hover .si_drupal_wave_replay{animation:si_drupal_ripple 800ms ease-in-out}
+      svg.si_drupal:hover .si_drupal_drop,svg.si_drupal:hover .si_drupal_wave{transform:none!important}
+    }
+    @keyframes si_drupal_squeeze{
+      0%,100%{transform:none}
+      15%{transform:translateY(-.12px) skewX(-2deg) scale(.92,1.044)}
+      33%{transform:translateY(2.22px) skewX(5deg) scale(1.18,.79)}
+      54%{transform:skewX(-3.5deg) scale(.93,1.05)}
+      72%{transform:translateY(.65px) skewX(1.8deg) scale(1.06,.94)}
+      87%{transform:skewX(-.7deg) scale(.984,1.017)}
+    }
+    @keyframes si_drupal_ripple{
+      0%,12%,100%{transform:none}
+      25%{transform:translate(-.7px,.58px)}
+      42%{transform:translate(1.45px,-1.95px) rotate(5deg)}
+      61%{transform:translate(-1.32px,-.9px) rotate(-6deg)}
+      77%{transform:translate(.65px,.32px) rotate(3deg)}
+      90%{transform:translate(-.22px,-.24px) rotate(-1deg)}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_drupal_water">
+      <path clip-rule="evenodd" d="
+        M12 1.5 C12.31 1.5 12.55 1.68 12.68 1.97
+        C14.08 5.15 20.1 8.67 20.1 14.4
+        C20.1 18.95 16.5 22.5 12 22.5
+        C7.5 22.5 3.9 18.95 3.9 14.4
+        C3.9 8.67 9.92 5.15 11.32 1.97
+        C11.45 1.68 11.69 1.5 12 1.5 Z
+        M11.65 5.91 Q12 5.54 12.35 5.91
+        C14.84 8.51 17.8 11.19 17.8 14.28
+        C17.8 15.22 17.61 16.13 17.1 16.25
+        C16.8 16.32 16.59 16.13 16.36 15.86
+        L10.38 9.32 Q9.46 8.34 10.36 7.35 Z
+        M8.14 10.03 Q8.43 9.7 8.76 10.03
+        L10.52 11.92 Q10.92 12.34 10.5 12.76
+        C9.48 13.81 8.43 14.9 7.72 15.94
+        C7.44 16.35 7.04 16.36 6.77 15.97
+        C5.67 14.35 6.36 11.98 8.14 10.03 Z
+        M11.65 13.79 Q12 13.39 12.35 13.79
+        L14.06 15.73 C15.86 17.77 14.47 20.48 12 20.48
+        C9.53 20.48 8.14 17.77 9.94 15.73 Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_drupal_drop">
+    <g class="si_drupal_drop_replay">
+      <g clip-path="url(#si_drupal_water)">
+        <path fill="#229EFA" d="M3 1H21V23H3Z"/>
+        <g class="si_drupal_wave">
+          <g class="si_drupal_wave_replay">
+            <path fill="#0877DE" d="M-2 8 Q12 34.1 26 8 V30 H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
