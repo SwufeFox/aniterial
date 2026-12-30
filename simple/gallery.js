@@ -154,5 +154,6 @@ const simpleIcons = {
 "si_adidas":{"title":"Adidas","slug":"adidas","hex":"000000","source":"https://www.adidas.com","group":8,"jelly":"Columns"},
 "si_adminer":{"title":"Adminer","slug":"adminer","hex":"34567C","source":"https://www.adminer.org","group":5,"jelly":"Database"},
 "si_adonisjs":{"title":"AdonisJS","slug":"adonisjs","hex":"5A45FF","source":"https://adonisjs.com","guidelines":"https://adonisjs.notion.site/adonisjs/Welcome-to-the-AdonisJS-Brand-Assets-Guidelines-a042a6d0be7640c6bc78eb32e1bbaaa1","group":5,"jelly":"Code"},
-"si_adp":{"title":"ADP","slug":"adp","hex":"D0271D","source":"https://www.adp.com","guidelines":"https://www.adp.com/legal.aspx","group":1,"jelly":"Stop"}
+"si_adp":{"title":"ADP","slug":"adp","hex":"D0271D","source":"https://www.adp.com","guidelines":"https://www.adp.com/legal.aspx","group":1,"jelly":"Stop"},
+"si_adroll":{"title":"Adroll","slug":"adroll","hex":"0DBDFF","source":"https://www.adroll.com","group":5,"jelly":"Reply"}
 }
