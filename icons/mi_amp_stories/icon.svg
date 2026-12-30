@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_amp_stories" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_amp_stories_previous { transform-origin:3px 12px; --mi_amp_stories_motion:mi_amp_stories_recede }
+    .mi_amp_stories_current { transform-origin:12px 12px; --mi_amp_stories_motion:mi_amp_stories_swipe }
+    .mi_amp_stories_next { transform-origin:21px 12px; --mi_amp_stories_motion:mi_amp_stories_peek }
+    .mi_amp_stories_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_amp_stories > g, svg.mi_amp_stories:hover .mi_amp_stories_replay {
+        animation:var(--mi_amp_stories_motion) .8s cubic-bezier(.38,0,.22,1);
+      }
+    }
+    @keyframes mi_amp_stories_swipe {
+      0%,92%,100% { transform:none }
+      14% { transform:translateX(.45px) scale(.98,.93) }
+      40% { transform:translateX(-3.1px) scale(.6,.86) }
+      63% { transform:translateX(.43px) scale(1.035,1.055) }
+      78% { transform:translateX(-.13px) scale(.985,.978) }
+    }
+    @keyframes mi_amp_stories_recede {
+      0%,18%,97%,100% { transform:none }
+      38% { transform:translateX(-.62px) scale(.8,.67) }
+      58% { transform:translateX(-.25px) scale(1.07,1.12) }
+      77% { transform:translateX(.12px) scale(.97,.94) }
+    }
+    @keyframes mi_amp_stories_peek {
+      0%,14%,100% { transform:none; fill:#A3D2FF }
+      42% { transform:translateX(-2.2px) scale(1.82,1.24); fill:#339CFF }
+      63% { transform:translateX(.38px) scale(.86,.89); fill:#A3D2FF }
+      81% { transform:translateX(-.16px) scale(1.08,1.06) }
+    }
+  </style>
+  <g class="mi_amp_stories_previous" fill="#A3D2FF">
+    <g class="mi_amp_stories_replay">
+      <rect x="1.75" y="5" width="2.5" height="14" rx="1.25"/>
+    </g>
+  </g>
+  <g class="mi_amp_stories_current" fill="#339CFF">
+    <g class="mi_amp_stories_replay">
+      <rect x="6.25" y="2.75" width="11.5" height="18.5" rx="2.75"/>
+    </g>
+  </g>
+  <g class="mi_amp_stories_next" fill="#A3D2FF">
+    <g class="mi_amp_stories_replay">
+      <rect x="19.75" y="5" width="2.5" height="14" rx="1.25"/>
+    </g>
+  </g>
+</svg>
