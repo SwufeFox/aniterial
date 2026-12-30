@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_boardgamegeek">
+  <style>
+    @keyframes si_boardgamegeek_deal {
+      0%, 100% { transform: none }
+      14% { transform: translate(1.5px, 1.5px) rotate(-4deg) scale(1.04, .89) rotate(16deg) }
+      37% { transform: translate(8.15px, -.7px) rotate(0deg) scale(.24, 1.02) rotate(16deg) }
+      48% { transform: translate(5.4px, -.9px) rotate(14deg) scale(.76, .97) rotate(16deg) }
+      70% { transform: translate(-.45px, .15px) rotate(-22deg) scale(.98, 1.03) rotate(16deg) }
+      85% { transform: translate(.23px, .22px) rotate(-14deg) scale(1.01, .98) rotate(16deg) }
+    }
+    @keyframes si_boardgamegeek_cut {
+      0%, 100% { transform: none }
+      17% { transform: translate(-1.4px, .6px) rotate(5deg) scale(1.02, .92) rotate(-15deg) }
+      37% { transform: translate(-5.5px, .3px) rotate(-7deg) scale(.82, .97) rotate(-15deg) }
+      53% { transform: translate(-4.1px, -1.35px) rotate(-18deg) scale(.94, 1) rotate(-15deg) }
+      74% { transform: translate(.38px, .07px) rotate(20deg) scale(1, .96) rotate(-15deg) }
+      89% { transform: translate(-.25px, -.12px) rotate(13deg) scale(1) rotate(-15deg) }
+    }
+    @keyframes si_boardgamegeek_roll {
+      0%, 26%, 100% { transform: none }
+      40%, 51% { transform: scale(0) }
+      72% { transform: scale(1.09) }
+      86% { transform: scale(.93) }
+    }
+    @keyframes si_boardgamegeek_pip {
+      0%, 37%, 100% { transform: none }
+      51% { transform: scale(1.44) }
+      69% { transform: scale(.82) }
+      83% { transform: scale(1.1) }
+    }
+    .si_boardgamegeek_deal { --si_boardgamegeek_move: si_boardgamegeek_deal }
+    .si_boardgamegeek_cut { --si_boardgamegeek_move: si_boardgamegeek_cut }
+    .si_boardgamegeek_roll { --si_boardgamegeek_move: si_boardgamegeek_roll }
+    .si_boardgamegeek_pip { --si_boardgamegeek_move: si_boardgamegeek_pip }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_boardgamegeek_play, svg.si_boardgamegeek:hover .si_boardgamegeek_play > g {
+        transform-origin: 0 0;
+        animation: var(--si_boardgamegeek_move) .8s cubic-bezier(.36, 0, .24, 1);
+      }
+      svg.si_boardgamegeek:hover .si_boardgamegeek_play { transform: none !important }
+    }
+  </style>
+  <g transform="translate(13.9 12.8)" class="si_boardgamegeek_cut">
+    <g class="si_boardgamegeek_play">
+      <g>
+        <rect transform="rotate(15)" x="-7.4" y="-8.7" width="14.8" height="17.4" rx="3.8" fill="#ffa61b"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(10.1 11.2)" class="si_boardgamegeek_deal">
+    <g class="si_boardgamegeek_play">
+      <g>
+        <g transform="rotate(-16)" fill="#fff">
+          <rect x="-7.4" y="-8.7" width="14.8" height="17.4" rx="3.8" fill="#ff581f"/>
+          <g class="si_boardgamegeek_roll">
+            <g class="si_boardgamegeek_play">
+              <g>
+                <circle cx="-3.75" cy="-4.3" r="1.75"/>
+                <circle cx="3.75" cy="-4.3" r="1.75"/>
+                <circle cx="-3.75" cy="4.3" r="1.75"/>
+                <circle cx="3.75" cy="4.3" r="1.75"/>
+              </g>
+            </g>
+          </g>
+          <g class="si_boardgamegeek_pip">
+            <g class="si_boardgamegeek_play">
+              <g><circle r="1.75"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
