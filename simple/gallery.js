@@ -752,5 +752,6 @@ const simpleIcons = {
 "si_crayon":{"title":"Crayon","slug":"crayon","hex":"FF6A4C","source":"https://www.crayon.com","group":1,"jelly":"Attach"},
 "si_creality":{"title":"Creality","slug":"creality","hex":"000000","source":"https://www.creality.com","group":8,"jelly":"Gem"},
 "si_createreactapp":{"title":"Create React App","slug":"createreactapp","hex":"09D3AC","source":"https://github.com/facebook/create-react-app/blob/9d0369b1fe3260e620b08effcf85f1edefc5d1ea/docusaurus/website/static/img/logo.svg","group":5,"jelly":"Activity"},
-"si_creativecommons":{"title":"Creative Commons","slug":"creativecommons","hex":"ED592F","source":"https://creativecommons.org/mission/downloads","guidelines":"https://creativecommons.org/mission/downloads","group":1,"jelly":"Timer"}
+"si_creativecommons":{"title":"Creative Commons","slug":"creativecommons","hex":"ED592F","source":"https://creativecommons.org/mission/downloads","guidelines":"https://creativecommons.org/mission/downloads","group":1,"jelly":"Timer"},
+"si_creativetechnology":{"title":"Creative Technology","slug":"creativetechnology","hex":"000000","source":"https://creative.com","group":8,"jelly":"Play"}
 }
