@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_coursera">
+  <style>
+    .si_coursera_disc, .si_coursera_shine { transform-origin: 12px 12px }
+    .si_coursera_letter { transform-origin: 6px 12px }
+    @keyframes si_coursera_bounce {
+      0% { transform: scale(.91,.82) }
+      26% { transform: scale(.956,1.054) }
+      54% { transform: scale(1.046,.94) }
+      76% { transform: scale(.984,1.018) }
+      100% { transform: none }
+    }
+    @keyframes si_coursera_glide {
+      0%, 9% { transform: rotate(94deg) }
+      56% { transform: rotate(-22deg) }
+      76% { transform: rotate(7deg) }
+      90% { transform: rotate(-2deg) }
+      100% { transform: none }
+    }
+    @keyframes si_coursera_write {
+      0% { stroke-dashoffset: 28 }
+      100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_coursera_flex {
+      0% { transform: rotate(-12deg) scale(.92,1) }
+      47% { transform: rotate(5deg) scale(1.066,.91) }
+      65% { transform: rotate(-3deg) scale(.968,1.058) }
+      83% { transform: rotate(1deg) scale(1.014,.979) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_coursera_disc.si_coursera_load, svg.si_coursera:hover .si_coursera_disc.si_coursera_replay {
+        animation: si_coursera_bounce 730ms ease-in-out
+      }
+      .si_coursera_shine.si_coursera_load, svg.si_coursera:hover .si_coursera_shine.si_coursera_replay {
+        animation: si_coursera_glide 800ms ease-in-out
+      }
+      .si_coursera_letter.si_coursera_load, svg.si_coursera:hover .si_coursera_letter.si_coursera_replay {
+        animation: si_coursera_flex 760ms ease-in-out
+      }
+      .si_coursera_ink.si_coursera_load, svg.si_coursera:hover .si_coursera_ink.si_coursera_replay {
+        animation: si_coursera_write 375ms cubic-bezier(.34,0,.3,1)
+      }
+      svg.si_coursera:hover .si_coursera_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_coursera_cut">
+      <path d="M17.91 8.38C16.73 6.56 14.71 5.4 12.4 5.4 8.7 5.4 5.73 8.36 5.73 12S8.7 18.6 12.4 18.6C14.71 18.6 16.73 17.44 17.91 15.62Q18.17 15.22 17.75 14.98L15.74 13.81Q15.38 13.6 15.11 13.96C14.5 14.86 13.48 15.43 12.38 15.43 10.47 15.43 8.95 13.9 8.95 12S10.47 8.57 12.38 8.57C13.48 8.57 14.5 9.14 15.11 10.04Q15.38 10.4 15.74 10.19L17.75 9.02Q18.17 8.78 17.91 8.38Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_coursera_disc si_coursera_load">
+    <g class="si_coursera_disc si_coursera_replay">
+      <circle cx="12" cy="12" r="10.4" fill="#0958ed"/>
+      <g class="si_coursera_shine si_coursera_load">
+        <g class="si_coursera_shine si_coursera_replay">
+          <path fill="#40a7ff" d="M2.02 14.92A10.4 10.4 0 0 1 16.2 2.49C10.68 1.85 2.28 7.62 2.02 14.92Z"/>
+        </g>
+      </g>
+      <g class="si_coursera_letter si_coursera_load">
+        <g class="si_coursera_letter si_coursera_replay">
+          <g clip-path="url(#si_coursera_cut)">
+            <g class="si_coursera_ink si_coursera_load">
+              <g class="si_coursera_ink si_coursera_replay">
+                <path d="M16.94 9.9A5 5 0 1 0 16.94 14.1" fill="none" stroke="#fff" stroke-width="4.4" stroke-dasharray="30 36"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

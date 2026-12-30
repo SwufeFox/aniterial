@@ -741,5 +741,6 @@ const simpleIcons = {
 "si_corsair":{"title":"Corsair","slug":"corsair","hex":"231F20","source":"https://www.corsair.com/newsroom/company-logos","guidelines":"https://www.corsair.com/newsroom/company-logos","group":8,"jelly":"Send"},
 "si_couchbase":{"title":"Couchbase","slug":"couchbase","hex":"EA2328","source":"https://www.couchbase.com","group":1,"jelly":"Stop"},
 "si_counterstrike":{"title":"Counter-Strike","slug":"counterstrike","hex":"000000","source":"https://www.counter-strike.net","group":8,"jelly":"Target"},
-"si_countingworkspro":{"title":"CountingWorks PRO","slug":"countingworkspro","hex":"2E3084","source":"https://www.countingworks.com/blog","group":5,"jelly":"Workflow"}
+"si_countingworkspro":{"title":"CountingWorks PRO","slug":"countingworkspro","hex":"2E3084","source":"https://www.countingworks.com/blog","group":5,"jelly":"Workflow"},
+"si_coursera":{"title":"Coursera","slug":"coursera","hex":"0056D2","source":"https://about.coursera.org/press","group":5,"jelly":"Connect"}
 }
