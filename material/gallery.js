@@ -1937,5 +1937,6 @@ const gallery = {
   "mi_campaign": [3, "campaign"],
   "mi_feedback": [3, "feedback"],
   "mi_live_help": [3, "live_help"],
-  "mi_help_center": [3, "help_center"]
+  "mi_help_center": [3, "help_center"],
+  "mi_try": [3, "try"]
 }
