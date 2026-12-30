@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_alltrails" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="AllTrails">
+  <style>
+    .si_alltrails_range,.si_alltrails_rangeHover { transform-origin:12px 19.5px }
+    .si_alltrails_slope,.si_alltrails_slopeHover { transform-origin:4px 17.5px }
+    @keyframes si_alltrails_climb {
+      0%,96%,100% { transform:skewX(0deg) scale(1) }
+      10% { transform:skewX(1deg) scale(1.028,.9) }
+      31% { transform:skewX(2.6deg) scale(.975,1.083) }
+      42% { transform:skewX(.8deg) scale(1.009,.974) }
+      51% { transform:skewX(-3deg) scale(.986,1.057) }
+      68% { transform:skewX(-.6deg) scale(1.025,.932) }
+      83% { transform:skewX(.4deg) scale(.992,1.02) }
+    }
+    @keyframes si_alltrails_fold {
+      0%,15%,98%,100% { transform:translateX(0) rotate(0deg) }
+      32% { transform:translateX(-.28px) rotate(-4deg) }
+      49% { transform:translateX(.32px) rotate(6deg) }
+      66% { transform:translateX(.14px) rotate(-2deg) }
+      81% { transform:translateX(-.68px) rotate(3deg) }
+      91% { transform:translateX(.17px) rotate(-.8deg) }
+    }
+    @keyframes si_alltrails_hike {
+      0%,4% { stroke-dashoffset:17; stroke-opacity:0 }
+      11% { stroke-opacity:1 }
+      84% { stroke-opacity:1 }
+      94%,100% { stroke-dashoffset:-103; stroke-opacity:0 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_alltrails_range,svg.si_alltrails:hover .si_alltrails_rangeHover { animation:si_alltrails_climb .8s ease-in-out }
+      .si_alltrails_slope,svg.si_alltrails:hover .si_alltrails_slopeHover { animation:si_alltrails_fold .8s ease-in-out }
+      .si_alltrails_walk,svg.si_alltrails:hover .si_alltrails_walkHover { animation:si_alltrails_hike .8s linear }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <defs>
+    <path id="si_alltrails_loop" fill-rule="evenodd" clip-rule="evenodd" d="
+      M1.5 18.81
+      C1.5 18.25 1.81 17.7 2.2 17.09
+      L9.59 5.51
+      C10.2 4.56 10.72 3.87 11.52 3.87
+      C13.04 3.87 13.33 6.86 14.13 8.4
+      C14.4 8.91 14.75 8.98 15.15 8.51
+      C15.67 7.91 16.02 7.18 16.9 7.18
+      C17.94 7.18 18.5 8.5 19.01 9.58
+      L21.98 15.98
+      C22.32 16.71 22.5 17.33 22.5 17.94
+      C22.5 19.24 21.72 20.12 20.47 20.12
+      C17.8 20.12 16.63 16.2 12.53 16.2
+      C8.5 16.2 5.15 20.13 2.92 20.13
+      C2.05 20.13 1.5 19.61 1.5 18.81Z
+      M5.12 16.48
+      C5.88 17.25 8.74 13.53 12.55 13.53
+      C15.53 13.53 17.61 16.05 18.3 15.36
+      C18.64 15.02 18.13 14.13 17.88 13.63
+      L17.07 12.06
+      C16.7 11.35 16.37 10.88 15.86 10.88
+      C15.23 10.88 14.63 11.56 13.74 11.56
+      C11.63 11.56 12.24 7.92 10.93 7.92
+      C10.31 7.92 9.81 8.66 9.25 9.54
+      L5.62 15.16
+      C5.35 15.58 4.87 16.23 5.12 16.48Z"/>
+    <clipPath id="si_alltrails_bounds">
+      <use href="#si_alltrails_loop" clip-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g class="si_alltrails_range">
+    <g class="si_alltrails_rangeHover">
+      <use href="#si_alltrails_loop" fill="#00A574"/>
+      <g clip-path="url(#si_alltrails_bounds)">
+        <g class="si_alltrails_slope">
+          <g class="si_alltrails_slopeHover">
+            <path fill="#24CA94" d="M-4 23V-4H14C12 5 12.96 10.7 14.72 12.46H10.11C7 13.39 3.75 17.21 1.87 20.36L0 23Z"/>
+          </g>
+        </g>
+        <g class="si_alltrails_walk" stroke-opacity="0">
+          <g class="si_alltrails_walkHover">
+            <path fill="none" stroke="#A0FAD0" stroke-width="1.42" stroke-linecap="round" pathLength="100" stroke-dasharray="15 110" d="
+              M3.05 18.51L10.36 6.87
+              C11.15 5.61 11.55 5.5 12.11 7.15
+              C12.73 8.98 13.01 10.12 14.14 10.12
+              C15.22 10.12 15.73 8.98 16.54 8.98
+              C17.15 8.98 17.5 9.73 17.9 10.55
+              L20.42 15.83
+              C21.49 18.07 20.93 19.02 19.18 17.85
+              C16.96 16.36 15.09 14.87 12.55 14.87
+              C8.61 14.87 5.77 18.04 3.05 18.51"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -209,5 +209,6 @@ const simpleIcons = {
 "si_aliexpress":{"title":"AliExpress","slug":"aliexpress","hex":"FF4747","source":"https://www.alibabagroup.com/en/ir/reports","group":1,"jelly":"Like"},
 "si_alist":{"title":"AList","slug":"alist","hex":"70C6BE","source":"https://alistgo.com","group":5,"jelly":"Plan"},
 "si_allegro":{"title":"Allegro","slug":"allegro","hex":"FF5A00","source":"https://allegro.pl","group":2,"jelly":"Tag"},
-"si_alliedmodders":{"title":"AlliedModders","slug":"alliedmodders","hex":"1578D3","source":"https://forums.alliedmods.net","group":5,"jelly":"Terminal"}
+"si_alliedmodders":{"title":"AlliedModders","slug":"alliedmodders","hex":"1578D3","source":"https://forums.alliedmods.net","group":5,"jelly":"Terminal"},
+"si_alltrails":{"title":"AllTrails","slug":"alltrails","hex":"142800","source":"https://www.alltrails.com/press?section=press-page-kit","group":4,"jelly":"Sprout"}
 }
