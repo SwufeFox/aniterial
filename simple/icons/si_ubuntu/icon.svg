@@ -1,0 +1,82 @@
+<svg class="si_ubuntu" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" fill="#FF602B">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ubuntu_orbit { --si_ubuntu_motion: si_ubuntu_orbit .8s }
+      .si_ubuntu_pulse { --si_ubuntu_motion: si_ubuntu_pulse .64s var(--si_ubuntu_delay) }
+      .si_ubuntu_tilt { --si_ubuntu_motion: si_ubuntu_tilt .8s }
+      .si_ubuntu_start, svg.si_ubuntu:hover .si_ubuntu_replay {
+        transform-origin: 0px 0px;
+        animation: var(--si_ubuntu_motion) ease-in-out;
+      }
+      @keyframes si_ubuntu_orbit {
+        0% { transform: translateX(0) rotate(-120deg) scale(1) }
+        11% { transform: translateX(-.2px) rotate(-126deg) scale(.94) }
+        35% { transform: translateX(-.8px) rotate(-73deg) scale(.9) }
+        51% { transform: translateX(-.55px) rotate(-20deg) scale(.93) }
+        67% { transform: translateX(0) rotate(7deg) scale(1.015) }
+        81% { transform: translateX(0) rotate(-2.5deg) scale(.987) }
+        93% { transform: translateX(0) rotate(.7deg) scale(1.003) }
+        100% { transform: translateX(0) rotate(0) scale(1) }
+      }
+      @keyframes si_ubuntu_tilt {
+        0% { transform: rotate(120deg) }
+        11% { transform: rotate(123deg) }
+        35% { transform: rotate(84deg) }
+        51% { transform: rotate(33deg) }
+        67% { transform: rotate(-3deg) }
+        81% { transform: rotate(1deg) }
+        93%, 100% { transform: rotate(0) }
+      }
+      @keyframes si_ubuntu_pulse {
+        0%, 100% { transform: translateX(0) scale(1) }
+        22% { transform: translateX(.68px) scale(.67,.77) }
+        47% { transform: translateX(-.06px) scale(1.04,.93) }
+        64% { transform: translateX(.15px) scale(.92,1.025) }
+        81% { transform: translateX(-.04px) scale(1.018,.98) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_ubuntu_arc" d="M8.41-4.84A9.7 9.7 0 0 1 8.41 4.84Q8.16 5.27 7.86 4.86A4.44 4.44 0 0 0 6.24 3.43Q5.82 3.22 6.04 2.79A6.65 6.65 0 0 0 6.04-2.79Q5.82-3.22 6.24-3.43A4.44 4.44 0 0 0 7.86-4.86Q8.16-5.27 8.41-4.84Z"/>
+    <g id="si_ubuntu_friend">
+      <path fill="#FFC548" d="M-2.2 1.65A2.75 2.75 0 1 1 2.2 1.65L0 1.95Z"/>
+      <path d="M-2.2 1.65Q0-.65 2.2 1.65A2.75 2.75 0 0 1-2.2 1.65Z"/>
+    </g>
+  </defs>
+  <g transform="translate(12.8 12) rotate(2.5)" class="si_ubuntu_orbit">
+    <g class="si_ubuntu_start">
+      <g class="si_ubuntu_replay">
+        <use href="#si_ubuntu_arc"/>
+        <use href="#si_ubuntu_arc" transform="rotate(120)"/>
+        <use href="#si_ubuntu_arc" transform="rotate(-120)"/>
+        <g transform="translate(-8.55 0)" class="si_ubuntu_pulse" style="--si_ubuntu_delay:0s">
+          <g class="si_ubuntu_start">
+            <g class="si_ubuntu_replay">
+              <g class="si_ubuntu_tilt" transform="rotate(-2.5)">
+                <g class="si_ubuntu_start"><g class="si_ubuntu_replay"><use href="#si_ubuntu_friend"/></g></g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(120) translate(-8.55 0)" class="si_ubuntu_pulse" style="--si_ubuntu_delay:.08s">
+          <g class="si_ubuntu_start">
+            <g class="si_ubuntu_replay">
+              <g class="si_ubuntu_tilt" transform="rotate(-122.5)">
+                <g class="si_ubuntu_start"><g class="si_ubuntu_replay"><use href="#si_ubuntu_friend"/></g></g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(-120) translate(-8.55 0)" class="si_ubuntu_pulse" style="--si_ubuntu_delay:.16s">
+          <g class="si_ubuntu_start">
+            <g class="si_ubuntu_replay">
+              <g class="si_ubuntu_tilt" transform="rotate(117.5)">
+                <g class="si_ubuntu_start"><g class="si_ubuntu_replay"><use href="#si_ubuntu_friend"/></g></g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
