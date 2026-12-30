@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cockpit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cockpit_bank { --si_cockpit_motion: si_cockpit_turn 740ms }
+      .si_cockpit_wings { --si_cockpit_motion: si_cockpit_roll 760ms }
+      .si_cockpit_glint { --si_cockpit_motion: si_cockpit_sweep 800ms }
+      .si_cockpit_load, svg.si_cockpit:hover .si_cockpit_replay {
+        transform-origin: 12px 12px;
+        animation: var(--si_cockpit_motion) cubic-bezier(.4,0,.25,1);
+      }
+      svg.si_cockpit:hover .si_cockpit_load { transform: none !important }
+      @keyframes si_cockpit_turn {
+        0%, 100% { transform: rotate(0deg) translateY(0) scale(1) }
+        24% { transform: rotate(-33deg) translateY(.43px) scale(1.02,.9) }
+        61% { transform: rotate(14deg) translateY(-.22px) scale(.98,1.03) }
+        82% { transform: rotate(-4deg) translateY(.1px) scale(1,.98) }
+      }
+      @keyframes si_cockpit_roll {
+        0%, 100% { transform: scaleX(1) skewY(0deg) }
+        17% { transform: scaleX(1.03) skewY(2deg) }
+        39% { transform: scaleX(.64) skewY(-6deg) }
+        64% { transform: scaleX(1.04) skewY(2deg) }
+        82% { transform: scaleX(.96) skewY(-1deg) }
+      }
+      @keyframes si_cockpit_sweep {
+        0%, 8%, 100% { transform: rotate(0deg) }
+        32% { transform: rotate(-44deg) }
+        64% { transform: rotate(20deg) }
+        83% { transform: rotate(-5deg) }
+      }
+    }
+  </style>
+  <g fill="none" stroke-width="1.5">
+    <circle cx="12" cy="12" r="9.75" stroke="#2584F5"/>
+    <g transform="rotate(-58 12 12)">
+      <g class="si_cockpit_glint si_cockpit_load">
+        <g class="si_cockpit_glint si_cockpit_replay">
+          <circle cx="12" cy="12" r="9.75" stroke="#53C1FF" stroke-linecap="round" stroke-dasharray="4.4 70"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(45 12 12)">
+    <g class="si_cockpit_bank si_cockpit_load">
+      <g class="si_cockpit_bank si_cockpit_replay">
+        <g class="si_cockpit_wings si_cockpit_load">
+          <g class="si_cockpit_wings si_cockpit_replay" fill="#1767E7">
+            <path d="M11.5 9.4Q12 9.1 12.5 9.4L18.28 12.31C19.09 12.72 19.08 14.12 18.13 13.98L12 13.04 5.87 13.98C4.92 14.12 4.91 12.72 5.72 12.31Z"/>
+            <path d="M11.64 16Q12 15.79 12.36 16L14.48 17.28C15.07 17.63 14.99 18.63 14.33 18.55L12 18.25 9.67 18.55C9.01 18.63 8.93 17.63 9.52 17.28Z"/>
+          </g>
+        </g>
+        <path fill="#30A9FF" d="M12 4.88C12.89 4.88 13.38 6.36 13.38 7.69C13.38 11.03 13.09 15.2 12.58 18.17C12.4 19.22 11.6 19.22 11.42 18.17C10.91 15.2 10.62 11.03 10.62 7.69C10.62 6.36 11.11 4.88 12 4.88Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
