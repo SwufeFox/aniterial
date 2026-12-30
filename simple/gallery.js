@@ -343,5 +343,6 @@ const simpleIcons = {
 "si_astro":{"title":"Astro","slug":"astro","hex":"BC52EE","source":"https://astro.build/press","group":6,"jelly":"Rocket"},
 "si_asus":{"title":"ASUS","slug":"asus","hex":"000000","source":"https://www.asus.com","group":8,"jelly":"Code"},
 "si_atandt":{"title":"AT&T","slug":"atandt","hex":"009FDB","source":"https://www.att.com","group":5,"jelly":"Globe"},
-"si_atari":{"title":"Atari","slug":"atari","hex":"E4202E","source":"https://atarivcs.com","group":1,"jelly":"Stop"}
+"si_atari":{"title":"Atari","slug":"atari","hex":"E4202E","source":"https://atarivcs.com","group":1,"jelly":"Stop"},
+"si_atlasos":{"title":"AtlasOS","slug":"atlasos","hex":"1A91FF","source":"https://docs.atlasos.net/branding","guidelines":"https://docs.atlasos.net/branding","group":5,"jelly":"Share"}
 }

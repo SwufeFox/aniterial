@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_atlasos" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_atlasos_body, .si_atlasos_body > g { transform-origin:12px 17px }
+    .si_atlasos_peak, .si_atlasos_peak > g { transform-origin:20.8px 17px }
+    .si_atlasos_tab, .si_atlasos_tab > g { transform-origin:7.5px 19px }
+    @keyframes si_atlasos_open {
+      0% { transform:scale(.72,.9) }
+      10% { transform:scale(.78,.79) }
+      33% { transform:scale(1.028,.96) }
+      53% { transform:scale(.977,1.025) }
+      73% { transform:scale(1.009,.99) }
+      94%,100% { transform:scale(1) }
+    }
+    @keyframes si_atlasos_unfold {
+      0%,10% { transform:scale(.54,.59) }
+      41% { transform:scale(1.055,1.085) }
+      61% { transform:scale(.978,.95) }
+      79% { transform:scale(1.008,1.014) }
+      96%,100% { transform:scale(1) }
+    }
+    @keyframes si_atlasos_extend {
+      0%,27% { transform:translateX(4.4px) }
+      54% { transform:translateX(-.52px) }
+      72% { transform:translateX(.21px) }
+      91%,100% { transform:translateX(0) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_atlasos_body, svg.si_atlasos:hover .si_atlasos_body > g { animation:si_atlasos_open .8s ease-in-out }
+      .si_atlasos_peak, svg.si_atlasos:hover .si_atlasos_peak > g { animation:si_atlasos_unfold .8s cubic-bezier(.32,0,.28,1) }
+      .si_atlasos_tab, svg.si_atlasos:hover .si_atlasos_tab > g { animation:si_atlasos_extend .8s cubic-bezier(.35,0,.24,1) }
+    }
+  </style>
+  <g class="si_atlasos_body">
+    <g>
+      <g class="si_atlasos_peak">
+        <g>
+          <path fill="#249BFF" d="M5.9 12.21 10.86 3.62a1.32 1.32 0 0 1 2.28 0L20.8 17v.65h-4.26l-4.2-7.27a.39.39 0 0 0-.68 0l-1.3 2.25a1 1 0 0 1-.87.5H6.43a.61.61 0 0 1-.53-.92Z"/>
+        </g>
+      </g>
+      <g class="si_atlasos_tab">
+        <g>
+          <path fill="#35A9FF" d="M3.71 17H9l-2.34 4.05H2.41a.91.91 0 0 1-.79-1.37l1.25-2.16a.98.98 0 0 1 .84-.52Z"/>
+        </g>
+      </g>
+      <path fill="#147EF2" d="M8.56 17H20.8l1.53 2.68a.91.91 0 0 1-.79 1.37H6.22Z"/>
+    </g>
+  </g>
+</svg>
