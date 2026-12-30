@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_fork_left" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_fork_left_rise {
+      0% { transform: scale(1.04,.42) }
+      10% { transform: scale(1.14,.37) }
+      34% { transform: scale(.97,1.022) }
+      48% { transform: scale(1.04,.928) }
+      62% { transform: scale(.99,1.014) }
+      78%,100% { transform: none }
+    }
+    @keyframes mi_fork_left_up {
+      0%,8% { transform: scale(.58,.76) }
+      22% { transform: scale(.76,1.14) }
+      38% { transform: scale(1.13,.88) }
+      52% { transform: scale(.94,1.08) }
+      68%,100% { transform: none }
+    }
+    @keyframes mi_fork_left_split {
+      0%,21% { transform: scale(.07,.16) }
+      36% { transform: scale(.43,.82) }
+      56% { transform: scale(1.085,1.02) }
+      70% { transform: scale(.936,.965) }
+      84% { transform: scale(1.025,1.008) }
+      97%,100% { transform: none }
+    }
+    @keyframes mi_fork_left_point {
+      0%,34% { transform: scale(.36,.22) }
+      48% { transform: scale(1.14,.75) }
+      61% { transform: scale(.84,1.19) }
+      74% { transform: scale(1.1,.92) }
+      87% { transform: scale(.97,1.035) }
+      98%,100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_fork_left_stem { transform-origin: 16px 21px; --mi_fork_left_motion: mi_fork_left_rise }
+      .mi_fork_left_top { transform-origin: 16px 3px; --mi_fork_left_motion: mi_fork_left_up }
+      .mi_fork_left_branch { transform-origin: 16px 17px; --mi_fork_left_motion: mi_fork_left_split }
+      .mi_fork_left_tip { transform-origin: 4.8px 12px; --mi_fork_left_motion: mi_fork_left_point }
+      svg.mi_fork_left .mi_fork_left_play,
+      svg.mi_fork_left:hover .mi_fork_left_replay {
+        animation: var(--mi_fork_left_motion) .8s cubic-bezier(.32,0,.24,1)
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="mi_fork_left_branch mi_fork_left_play" stroke="#06AC79">
+    <g class="mi_fork_left_branch mi_fork_left_replay">
+      <path d="M16 17C15.6 13.86 13.32 12 10.1 12H5.5"/>
+      <g class="mi_fork_left_tip mi_fork_left_play">
+        <path class="mi_fork_left_tip mi_fork_left_replay" d="M8 8.8 4.8 12 8 15.2"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_fork_left_stem mi_fork_left_play" stroke="#22CA91">
+    <g class="mi_fork_left_stem mi_fork_left_replay">
+      <path d="M16 21V3.7"/>
+      <g class="mi_fork_left_top mi_fork_left_play">
+        <path class="mi_fork_left_top mi_fork_left_replay" d="M12.8 6.2 16 3 19.2 6.2"/>
+      </g>
+    </g>
+  </g>
+</svg>

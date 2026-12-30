@@ -2201,5 +2201,6 @@ const gallery = {
   "mi_rv_hookup": [7, "rv_hookup"],
   "mi_stroller": [7, "stroller"],
   "mi_time_to_leave": [7, "time_to_leave"],
-  "mi_trolley": [7, "trolley"]
+  "mi_trolley": [7, "trolley"],
+  "mi_fork_left": [7, "fork_left"]
 }
