@@ -268,5 +268,6 @@ const simpleIcons = {
 "si_apachehadoop":{"title":"Apache Hadoop","slug":"apachehadoop","hex":"66CCFF","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Cloud"},
 "si_apachehbase":{"title":"Apache HBase","slug":"apachehbase","hex":"BE160C","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Stop"},
 "si_apachehive":{"title":"Apache Hive","slug":"apachehive","hex":"FDEE21","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":3,"jelly":"Sun"},
-"si_apachejmeter":{"title":"Apache JMeter","slug":"apachejmeter","hex":"D22128","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Music"}
+"si_apachejmeter":{"title":"Apache JMeter","slug":"apachejmeter","hex":"D22128","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":1,"jelly":"Music"},
+"si_apachekafka":{"title":"Apache Kafka","slug":"apachekafka","hex":"231F20","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":8,"jelly":"Workflow"}
 }
