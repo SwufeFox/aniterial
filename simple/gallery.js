@@ -90,5 +90,6 @@ const simpleIcons = {
 "si_postman":{"title":"Postman","slug":"postman","hex":"FF6C37","source":"https://www.getpostman.com/resources/media-assets/","group":2,"jelly":"Flame"},
 "si_pnpm":{"title":"pnpm","slug":"pnpm","hex":"F69220","source":"https://pnpm.io/logos","group":2,"jelly":"Coin"},
 "si_webpack":{"title":"Webpack","slug":"webpack","hex":"8DD6F9","source":"https://webpack.js.org/branding","guidelines":"https://webpack.js.org/branding","license":{"type":"custom","url":"https://js.foundation/about/governance/trademark-policy"},"group":5,"jelly":"Connect"},
-"si_postgresql":{"title":"PostgreSQL","slug":"postgresql","hex":"4169E1","source":"https://wiki.postgresql.org/wiki/Logo","guidelines":"https://www.postgresql.org/about/policies/trademarks/","group":5,"jelly":"Monitor"}
+"si_postgresql":{"title":"PostgreSQL","slug":"postgresql","hex":"4169E1","source":"https://wiki.postgresql.org/wiki/Logo","guidelines":"https://www.postgresql.org/about/policies/trademarks/","group":5,"jelly":"Monitor"},
+"si_mysql":{"title":"MySQL","slug":"mysql","hex":"4479A1","source":"https://www.mysql.com/about/legal/logos.html","guidelines":"https://www.mysql.com/about/legal/logos.html","group":5,"jelly":"Reply"}
 }
