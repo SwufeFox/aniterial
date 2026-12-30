@@ -528,5 +528,6 @@ const simpleIcons = {
 "si_bun":{"title":"Bun","slug":"bun","hex":"000000","source":"https://bun.sh/press-kit","group":8,"jelly":"Prompt"},
 "si_bungie":{"title":"Bungie","slug":"bungie","hex":"0075BB","source":"https://www.bungie.net/7/en/Destiny","group":5,"jelly":"Send"},
 "si_bunnydotnet":{"title":"bunny.net","slug":"bunnydotnet","hex":"FFAA49","source":"https://bunny.net","group":2,"jelly":"Bolt"},
-"si_bunq":{"title":"bunq","slug":"bunq","hex":"3394D7","source":"https://press.bunq.com/media_kits","group":5,"jelly":"Activity"}
+"si_bunq":{"title":"bunq","slug":"bunq","hex":"3394D7","source":"https://press.bunq.com/media_kits","group":5,"jelly":"Activity"},
+"si_burgerking":{"title":"Burger King","slug":"burgerking","hex":"D62300","source":"https://www.bk.com","guidelines":"https://www.bk.com/trademarks","group":1,"jelly":"Flame"}
 }
