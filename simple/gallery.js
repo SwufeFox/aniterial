@@ -419,5 +419,6 @@ const simpleIcons = {
 "si_beatstars":{"title":"BeatStars","slug":"beatstars","hex":"EB0000","source":"https://beatstars.world/brand-guidelines","guidelines":"https://beatstars.world/brand-guidelines","group":1,"jelly":"Music"},
 "si_beekeeperstudio":{"title":"Beekeeper Studio","slug":"beekeeperstudio","hex":"FAD83B","source":"https://www.beekeeperstudio.io/press","guidelines":"https://www.beekeeperstudio.io/legal/trademark","group":3,"jelly":"Star"},
 "si_beijingsubway":{"title":"Beijing Subway","slug":"beijingsubway","hex":"004A9D","source":"https://zh.wikipedia.org/wiki/File:Beijing_Subway_Logo.svg","group":5,"jelly":"Share"},
-"si_bem":{"title":"BEM","slug":"bem","hex":"000000","source":"https://en.bem.info","group":8,"jelly":"Columns"}
+"si_bem":{"title":"BEM","slug":"bem","hex":"000000","source":"https://en.bem.info","group":8,"jelly":"Columns"},
+"si_bentley":{"title":"Bentley","slug":"bentley","hex":"333333","source":"https://en.wikipedia.org/wiki/File:Bentley_logo_2.svg","group":8,"jelly":"Expand"}
 }

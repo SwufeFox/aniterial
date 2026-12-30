@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bentley" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Bentley">
+  <style>
+    @keyframes si_bentley_lift {
+      0%,100% { transform:none }
+      14% { transform:rotate(-11deg) scale(.91,.96) }
+      42% { transform:rotate(11deg) scale(1.055,1.03) }
+      67% { transform:rotate(-3deg) scale(.99,1) }
+      85% { transform:rotate(1deg) }
+    }
+    @keyframes si_bentley_fan {
+      0%,100% { transform:none }
+      24% { transform:rotate(5deg) scaleX(.91) }
+      49% { transform:rotate(-8deg) scaleX(1.05) }
+      73% { transform:rotate(2deg) }
+    }
+    @keyframes si_bentley_bounce {
+      0%,100% { transform:none }
+      15% { transform:scale(1.035,.97) }
+      41% { transform:scale(.98,1.05) }
+      65% { transform:scale(1.015,.985) }
+      84% { transform:scale(.996,1.006) }
+    }
+    @keyframes si_bentley_trail {
+      0%,100% { transform:none }
+      26% { transform:scale(.86,.73) }
+      53% { transform:scale(1.12,1.18) }
+      75% { transform:scale(.97,.94) }
+      89% { transform:scale(1.01,1.025) }
+    }
+    .si_bentley_wing { transform-origin:9px 11px; --si_bentley_move:si_bentley_lift 740ms }
+    .si_bentley_feather { transform-origin:9px 12px; --si_bentley_move:si_bentley_fan 770ms }
+    .si_bentley_center { transform-origin:12px 11.4px; --si_bentley_move:si_bentley_bounce 740ms }
+    .si_bentley_tail { transform-origin:12px 14px; --si_bentley_move:si_bentley_trail 800ms }
+    .si_bentley_play > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bentley_play,svg.si_bentley:hover .si_bentley_play > g {
+        animation:var(--si_bentley_move) cubic-bezier(.37,0,.25,1)
+      }
+    }
+  </style>
+  <g class="si_bentley_tail si_bentley_play">
+    <g fill="#997BFF">
+      <path d="M10.35 13.58h3.3l.92 1.98c.45 1.05-.94 1.85-1.67 1.01a.92.92 0 0 1-1.8 0c-.73.84-2.12.04-1.67-1.01Z"/>
+    </g>
+  </g>
+  <g class="si_bentley_wing si_bentley_play">
+    <g>
+      <g class="si_bentley_feather si_bentley_play">
+        <g fill="#997BFF">
+          <path d="M5.71 10.76l4.83.74-.78 3.37c-2.72-.26-4.44-.79-5.04-2.7-.24-.76.13-1.52.99-1.41Z"/>
+        </g>
+      </g>
+      <path fill="#7852E9" d="M3.72 8.81l6.09 1.03-.26 3.31c-1.56-.47-3-.64-4.31-.94-1.42-.34-2.25-1.19-2.42-2.41-.09-.62.25-1.1.9-.99Z"/>
+      <path fill="#A084FF" d="M2.23 7.45c2.36.23 4.45-.31 6.18.44.81.35 1.45 1.07 1.62 2.1l-.89 1.09c-1.29-.75-2.49-.94-4.1-1-2.05-.08-3.15-.62-3.51-1.81-.14-.49.19-.87.7-.82Z"/>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_bentley_wing si_bentley_play">
+      <g>
+        <g class="si_bentley_feather si_bentley_play">
+          <g fill="#997BFF">
+            <path d="M5.71 10.76l4.83.74-.78 3.37c-2.72-.26-4.44-.79-5.04-2.7-.24-.76.13-1.52.99-1.41Z"/>
+          </g>
+        </g>
+        <path fill="#7852E9" d="M3.72 8.81l6.09 1.03-.26 3.31c-1.56-.47-3-.64-4.31-.94-1.42-.34-2.25-1.19-2.42-2.41-.09-.62.25-1.1.9-.99Z"/>
+        <path fill="#A084FF" d="M2.23 7.45c2.36.23 4.45-.31 6.18.44.81.35 1.45 1.07 1.62 2.1l-.89 1.09c-1.29-.75-2.49-.94-4.1-1-2.05-.08-3.15-.62-3.51-1.81-.14-.49.19-.87.7-.82Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_bentley_center si_bentley_play">
+    <g>
+      <ellipse cx="12" cy="11.4" rx="4.85" ry="4.32" fill="#5625C9"/>
+    </g>
+  </g>
+  <path fill="white" fill-rule="evenodd" d="M9.65 9.15C9.65 8.62 10.33 8.33 11.95 8.33 13.55 8.33 14.3 8.98 14.3 10c0 .57-.31 1.03-.87 1.26.72.2 1.11.69 1.11 1.4 0 1.18-.96 1.81-2.61 1.81-1.45 0-2.28-.19-2.28-.78 0-.2.21-.3.21-.61V9.78c0-.34-.21-.39-.21-.63Z M11.26 9.52v1.31h.76c.61 0 .93-.25.93-.7 0-.43-.33-.68-.98-.68-.32 0-.56.03-.71.07Z M11.26 11.86v1.42c.18.04.43.06.77.06.72 0 1.08-.26 1.08-.74 0-.49-.37-.74-1.07-.74Z"/>
+</svg>
