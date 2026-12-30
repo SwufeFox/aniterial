@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_biome" width="128" height="128" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="si_biome_base">
+      <path d="M1.5 8H15V21H2.46Q1.5 21 1.5 20.04Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    .si_biome_rise,.si_biome_peak{transform-origin:12px 21px}
+    .si_biome_sweep,.si_biome_arc{transform-origin:10.5px 21px}
+    @keyframes si_biome_lift {
+      0%,100%{transform:scale(1)}
+      18%{transform:scale(1.033,.86)}
+      43%{transform:scale(.956,1.058)}
+      65%{transform:scale(1.019,.964)}
+      83%{transform:scale(.994,1.013)}
+    }
+    @keyframes si_biome_echo {
+      0%,9%,100%{transform:rotate(0)}
+      32%{transform:rotate(-35deg)}
+      58%{transform:rotate(1.35deg)}
+      74%{transform:rotate(-6deg)}
+      89%{transform:rotate(.75deg)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_biome_rise,svg.si_biome:hover .si_biome_peak{animation:si_biome_lift 740ms ease-in-out}
+      .si_biome_sweep,svg.si_biome:hover .si_biome_arc{animation:si_biome_echo 800ms ease-in-out}
+    }
+  </style>
+  <g class="si_biome_rise">
+    <g class="si_biome_peak">
+      <path fill="#40AFFC" d="M11.38 3.53C11.8 2.8 12.83 2.8 13.26 3.53L22.36 19.44C22.76 20.13 22.26 21 21.46 21H3L3.47 18.17L6.02 19.31Q6.47 19.51 6.73 19.08A4.24 4.24 0 0 1 11.47 16.87L12.33 17.07Q12.95 17.22 13.1 16.59L14.25 11.7Q14.43 10.94 13.67 10.76L12.94 10.59A10.69 10.69 0 0 0 8.12 10.58C7.68 10.68 7.47 10.34 7.69 9.96Z"/>
+      <g clip-path="url(#si_biome_base)">
+        <g class="si_biome_sweep">
+          <g class="si_biome_arc">
+            <path fill="#1585EF" d="M10.5 30A9 9 0 1 1 11.91 12.11Q12.58 12.22 12.43 12.89L11.99 14.76Q11.84 15.38 11.2 15.3A5.75 5.75 0 1 0 10.5 26.75Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
