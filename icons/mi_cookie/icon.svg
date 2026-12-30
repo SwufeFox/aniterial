@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cookie" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Cookie">
+  <style>
+    .mi_cookie_part, .mi_cookie_part > g {
+      transform-origin: var(--mi_cookie_pivot, 12px 12px);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_cookie_part, svg.mi_cookie:hover .mi_cookie_part > g {
+        animation: var(--mi_cookie_motion) calc(800ms - var(--mi_cookie_wait, 0ms))
+          cubic-bezier(.37, 0, .24, 1) var(--mi_cookie_wait, 0ms);
+      }
+    }
+    @keyframes mi_cookie_tilt {
+      0%, 96%, 100% { transform: rotate(0deg) scale(1); }
+      17% { transform: rotate(-12deg) scale(.95, 1.03); }
+      33% { transform: rotate(14deg) scale(1.05, .87); }
+      52% { transform: rotate(-7deg) scale(.95, 1.045); }
+      69% { transform: rotate(3deg) scale(1.025, .975); }
+      84% { transform: rotate(-1deg) scale(.99, 1.01); }
+    }
+    @keyframes mi_cookie_crust {
+      0%, 94%, 100% { transform: translateY(0); }
+      21% { transform: translateY(.55px); }
+      38% { transform: translateY(-.95px); }
+      57% { transform: translateY(.42px); }
+      76% { transform: translateY(-.16px); }
+    }
+    @keyframes mi_cookie_chip {
+      0%, 96%, 100% { transform: translate(0, 0) scale(1); }
+      17% { transform: translate(.38px, .36px) scale(.94, 1.05); }
+      34% { transform: translate(-.57px, -.9px) scale(1.12, .94); }
+      53% { transform: translate(.22px, .52px) scale(.94, 1.1); }
+      70% { transform: translate(-.09px, -.23px) scale(1.05, .97); }
+      84% { transform: translateY(.09px) scale(.98, 1.02); }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_cookie_edge">
+      <path d="M12 1.75 Q12.6 1.75 13.15 1.82
+        C13.68 1.88 14.02 2.26 13.96 2.79
+        C13.67 5.16 15.56 7.06 17.93 6.78
+        C18.56 6.7 19.04 7.17 18.97 7.79
+        C18.75 9.5 19.9 11.08 21.59 11.32
+        Q22.25 11.41 22.25 12
+        A10.25 10.25 0 1 1 12 1.75Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_cookie_part" style="--mi_cookie_motion:mi_cookie_tilt">
+    <g>
+      <g clip-path="url(#mi_cookie_edge)">
+        <path fill="#FFC544" d="M0 0H24V24H0Z"/>
+        <g class="mi_cookie_part" style="--mi_cookie_motion:mi_cookie_crust">
+          <g>
+            <path fill="#FF982C" d="M0 7 C2.95 20.86 16.28 23.65 24 13 V24 H0Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#fff" style="--mi_cookie_motion:mi_cookie_chip">
+        <g class="mi_cookie_part" style="--mi_cookie_pivot:10.35px 8.35px;--mi_cookie_wait:40ms">
+          <g><circle cx="10.35" cy="8.35" r="1.55"/></g>
+        </g>
+        <g class="mi_cookie_part" style="--mi_cookie_pivot:8.25px 13.5px;--mi_cookie_wait:116ms">
+          <g><circle cx="8.25" cy="13.5" r="1.55"/></g>
+        </g>
+        <g class="mi_cookie_part" style="--mi_cookie_pivot:15.1px 15px;--mi_cookie_wait:78ms">
+          <g><circle cx="15.1" cy="15" r="1.05"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
