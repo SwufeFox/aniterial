@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_git" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_git_auto,.si_git_replay{transform-origin:var(--si_git_origin,12px 12px)}
+    @media (prefers-reduced-motion:no-preference){
+      .si_git_auto,svg.si_git:hover .si_git_replay{animation:var(--si_git_action)}
+    }
+    @keyframes si_git_spring{
+      0%{transform:translateY(.6px) rotate(-9deg) scale(.78,.86)}
+      13%{transform:translateY(.55px) rotate(-5deg) scale(1.04,.88)}
+      29%{transform:translateY(-.14px) rotate(3deg) scale(.955,1.02)}
+      48%{transform:rotate(-2deg) scale(1.025,.975)}
+      66%{transform:translateY(.12px) rotate(1.4deg) scale(1.01,.97)}
+      82%{transform:rotate(-.6deg) scale(.994,1.007)}
+      97%,100%{transform:none}
+    }
+    @keyframes si_git_rim{
+      0%,12%{transform:scaleY(.93)}
+      33%{transform:scaleY(1.014)}
+      51%{transform:scaleY(.968)}
+      71%{transform:scaleY(1.022)}
+      86%{transform:scaleY(.989)}
+      100%{transform:none}
+    }
+    @keyframes si_git_main{
+      0%,7%{stroke-dashoffset:12}
+      25%,30%{stroke-dashoffset:6.8}
+      49%,100%{stroke-dashoffset:0}
+    }
+    @keyframes si_git_fork{
+      0%,33%{stroke-dashoffset:9}
+      65%,100%{stroke-dashoffset:0}
+    }
+    @keyframes si_git_commit{
+      0%{transform:scale(0)}
+      34%{transform:scale(1.24,1.18)}
+      56%{transform:scale(.91,.87)}
+      76%{transform:scale(1.04,1.06)}
+      100%{transform:none}
+    }
+  </style>
+  <g class="si_git_auto" style="--si_git_action:si_git_spring 800ms ease-in-out">
+    <g class="si_git_replay">
+      <g class="si_git_auto" style="--si_git_action:si_git_rim 800ms ease-in-out">
+        <g class="si_git_replay">
+          <path fill="#FFC644" d="M1.7 11.85H22.3C22.3 12.95 22.1 13.6 21.35 14.35L13.9 21.7C12.85 22.74 11.15 22.74 10.1 21.7L2.65 14.35C1.9 13.6 1.7 12.95 1.7 11.85Z"/>
+        </g>
+      </g>
+      <path fill="#FF602D" d="M10.1 2.3C11.15 1.25 12.85 1.25 13.9 2.3L21.55 9.95C22.6 11 22.6 12.7 21.55 13.75L13.9 20.75C12.85 21.71 11.15 21.71 10.1 20.75L2.45 13.75C1.4 12.7 1.4 11 2.45 9.95Z"/>
+      <g stroke="#FFF" stroke-width="1.5" fill="none">
+        <g class="si_git_auto" style="--si_git_action:si_git_main 800ms ease-in-out">
+          <path class="si_git_replay" stroke-dasharray="12 14" d="M8.35 4.05L16.3 12"/>
+        </g>
+        <g class="si_git_auto" style="--si_git_action:si_git_fork 800ms ease-in-out">
+          <path class="si_git_replay" stroke-dasharray="9 11" d="M12 7.7V16.3"/>
+        </g>
+      </g>
+      <g fill="#FFF">
+        <g class="si_git_auto" style="--si_git_origin:12px 7.7px;--si_git_action:si_git_commit 320ms ease-out 144ms backwards">
+          <circle class="si_git_replay" cx="12" cy="7.7" r="1.8"/>
+        </g>
+        <g class="si_git_auto" style="--si_git_origin:16.3px 12px;--si_git_action:si_git_commit 320ms ease-out 336ms backwards">
+          <circle class="si_git_replay" cx="16.3" cy="12" r="1.8"/>
+        </g>
+        <g class="si_git_auto" style="--si_git_origin:12px 16.3px;--si_git_action:si_git_commit 320ms ease-out 456ms backwards">
+          <circle class="si_git_replay" cx="12" cy="16.3" r="1.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

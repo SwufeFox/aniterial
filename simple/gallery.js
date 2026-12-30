@@ -2,5 +2,6 @@ const simpleIcons = {
 "si_simpleicons":{"title":"Simple Icons","slug":"simpleicons","hex":"111111","source":"https://simpleicons.org","license":{"type":"CC0-1.0"},"group":8,"jelly":"Code"},
 "si_figma":{"title":"Figma","slug":"figma","hex":"F24E1E","source":"https://www.figma.com/using-the-figma-brand/","guidelines":"https://www.figma.com/using-the-figma-brand/","group":1,"jelly":"Group"},
 "si_youtube":{"title":"YouTube","slug":"youtube","hex":"FF0000","source":"https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors","guidelines":"https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors","group":1,"jelly":"Stop"},
-"si_google":{"title":"Google","slug":"google","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com","guidelines":"https://about.google/brand-resource-center/brand-elements/","aliases":{"loc":{"ko-KR":"구글"}},"group":5,"jelly":"Connect"}
+"si_google":{"title":"Google","slug":"google","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com","guidelines":"https://about.google/brand-resource-center/brand-elements/","aliases":{"loc":{"ko-KR":"구글"}},"group":5,"jelly":"Connect"},
+"si_git":{"title":"Git","slug":"git","hex":"F03C2E","source":"https://git-scm.com/community/logos","license":{"type":"CC-BY-3.0"},"group":1,"jelly":"Flame"}
 }
