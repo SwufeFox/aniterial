@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_roller_shades_closed" fill="#F59A17">
+  <style>
+    @keyframes mi_roller_shades_closed_unroll {
+      0% { transform: translateY(-5.8px) }
+      14% { transform: translateY(-6.4px); animation-timing-function: cubic-bezier(.42,0,.8,.58) }
+      47% { transform: translateY(.24px); animation-timing-function: ease-out }
+      61% { transform: translateY(-1.05px) }
+      75% { transform: translateY(.14px) }
+      86% { transform: translateY(-.2px) }
+      96%,100% { transform: translateY(0) }
+    }
+    @keyframes mi_roller_shades_closed_swing {
+      0% { transform: rotate(0) }
+      18% { transform: rotate(12deg) }
+      44% { transform: rotate(-9deg) }
+      58% { transform: rotate(17deg) }
+      73% { transform: rotate(-8deg) }
+      87% { transform: rotate(3deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes mi_roller_shades_closed_squash {
+      0%,36% { transform: scale(1) }
+      53% { transform: scale(1.2,.78) }
+      66% { transform: scale(.94,1.04) }
+      79% { transform: scale(1.08,.91) }
+      96%,100% { transform: scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_roller_shades_closed_blind, svg.mi_roller_shades_closed:hover .mi_roller_shades_closed_blind > g {
+        transform-origin: 12px 3px;
+        animation: mi_roller_shades_closed_unroll .8s ease-in-out;
+      }
+      .mi_roller_shades_closed_cord, svg.mi_roller_shades_closed:hover .mi_roller_shades_closed_cord > g {
+        transform-origin: 12px 17px;
+        animation: mi_roller_shades_closed_swing .8s ease-in-out;
+      }
+      .mi_roller_shades_closed_knob, svg.mi_roller_shades_closed:hover .mi_roller_shades_closed_knob > g {
+        transform-origin: 12px 21px;
+        animation: mi_roller_shades_closed_squash .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_roller_shades_closed_window">
+      <path d="M4 24V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v19Z"/>
+    </clipPath>
+  </defs>
+  <path d="M4 6h2v14H4ZM18 6h2v14h-2Z"/>
+  <g clip-path="url(#mi_roller_shades_closed_window)">
+    <g class="mi_roller_shades_closed_blind">
+      <g>
+        <g class="mi_roller_shades_closed_cord">
+          <g>
+            <path d="M11 16h2v5h-2Z"/>
+            <g class="mi_roller_shades_closed_knob">
+              <g>
+                <circle cx="12" cy="21" r="1.7"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <path fill="#FFC544" d="M3 2h18v15H3Z"/>
+      </g>
+    </g>
+  </g>
+  <rect x="2" y="19" width="20" height="2" rx="1"/>
+</svg>
