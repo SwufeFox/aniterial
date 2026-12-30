@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dask" width="128" height="128" viewBox="0 0 24 24" fill="#FF476B">
+  <style>
+    .si_dask .si_dask_back {
+      transform-origin: 3px 6.35px;
+      --si_dask_shift: -.76px, -.62px;
+      --si_dask_lag: 0ms;
+    }
+    .si_dask .si_dask_middle {
+      transform-origin: 7.1px 8.7px;
+      --si_dask_shift: 0px, -.28px;
+      --si_dask_lag: 100ms;
+    }
+    .si_dask .si_dask_front {
+      transform-origin: 11.2px 11.05px;
+      --si_dask_shift: .76px, -.46px;
+      --si_dask_lag: 200ms;
+    }
+    .si_dask .si_dask_replay { transform-origin: inherit }
+    @keyframes si_dask_ripple {
+      0%, 100% { transform: none }
+      13% { transform: skewY(1deg) scaleY(1.03) }
+      39% { transform: translate(var(--si_dask_shift)) skewY(-7deg) scaleY(.79) }
+      64% { transform: skewY(1.7deg) scaleY(1.052) }
+      82% { transform: skewY(-.65deg) scaleY(.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_dask .si_dask_load, svg.si_dask:hover .si_dask_replay {
+        animation: si_dask_ripple 600ms cubic-bezier(.36,0,.24,1) var(--si_dask_lag);
+      }
+      svg.si_dask:hover .si_dask_load { transform: none !important }
+    }
+  </style>
+  <g class="si_dask_load si_dask_back">
+    <g class="si_dask_replay">
+      <path d="M3 7.28Q3 6.35 3.8 5.89L10.94 1.77C11.8 1.27 12.8 1.84 12.8 2.84V2.98Q12.8 3.36 12.47 3.55L6.78 6.84Q5.4 7.64 5.4 9.23V16.37Q5.4 16.94 4.91 17.22L4.76 17.31C3.95 17.78 3 17.24 3 16.29Z"/>
+    </g>
+  </g>
+  <g class="si_dask_load si_dask_middle" fill="#FC7068">
+    <g class="si_dask_replay">
+      <path d="M7.1 9.63Q7.1 8.7 7.9 8.24L15.04 4.12C15.9 3.62 16.9 4.19 16.9 5.19V5.33Q16.9 5.71 16.57 5.9L10.88 9.19Q9.5 9.99 9.5 11.58V18.72Q9.5 19.29 9.01 19.57L8.86 19.66C8.05 20.13 7.1 19.59 7.1 18.64Z"/>
+    </g>
+  </g>
+  <g class="si_dask_load si_dask_front">
+    <g class="si_dask_replay">
+      <path d="M11.2 11.98Q11.2 11.05 12 10.59L19.14 6.47C20 5.97 21 6.54 21 7.54V16.55Q21 17.48 20.2 17.94L13.06 22.06C12.2 22.56 11.2 21.99 11.2 20.99Z"/>
+    </g>
+  </g>
+</svg>

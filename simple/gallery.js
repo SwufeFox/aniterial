@@ -797,5 +797,6 @@ const simpleIcons = {
 "si_daserste":{"title":"Das Erste","slug":"daserste","hex":"001A4B","source":"https://commons.wikimedia.org/wiki/File:Das_Erste_2014.svg","group":5,"jelly":"Play"},
 "si_dash":{"title":"Dash","slug":"dash","hex":"008DE4","source":"https://www.dash.org/brand-assets/","guidelines":"https://www.dash.org/brand-guidelines/","group":5,"jelly":"Send"},
 "si_dash0":{"title":"Dash0","slug":"dash0","hex":"EA3D3B","source":"https://www.dash0.com","group":1,"jelly":"Group"},
-"si_dashlane":{"title":"Dashlane","slug":"dashlane","hex":"0E353D","source":"https://brandfolder.com/dashlane/brandkitpartners","group":5,"jelly":"Lock"}
+"si_dashlane":{"title":"Dashlane","slug":"dashlane","hex":"0E353D","source":"https://brandfolder.com/dashlane/brandkitpartners","group":5,"jelly":"Lock"},
+"si_dask":{"title":"Dask","slug":"dask","hex":"FC6E6B","source":"https://github.com/dask/dask/blob/67e648922512615f94f8a90726423e721d0e3eb2/docs/source/images/dask_icon_black.svg","group":1,"jelly":"Group"}
 }
