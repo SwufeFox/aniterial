@@ -2032,5 +2032,6 @@ const gallery = {
   "mi_chrome_reader_mode": [2, "chrome_reader_mode"],
   "mi_class": [2, "class"],
   "mi_dynamic_feed": [2, "dynamic_feed"],
-  "mi_dynamic_form": [2, "dynamic_form"]
+  "mi_dynamic_form": [2, "dynamic_form"],
+  "mi_feed": [2, "feed"]
 }
