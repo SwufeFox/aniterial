@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_hide_source" fill="none" stroke="#22CA91" stroke-width="2.4" stroke-linecap="round">
+  <style>
+    @keyframes mi_hide_source_sweep {
+      0%,9% { stroke-dashoffset: 26 }
+      42%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_hide_source_strike {
+      0% { transform: translate(-.55px,-.55px) scale(.9) }
+      13% { transform: translate(-.32px,-.32px) rotate(45deg) scale(.91,1.045) rotate(-45deg) }
+      43% { transform: translate(.38px,.38px) rotate(45deg) scale(1.06,.91) rotate(-45deg) }
+      60% { transform: translate(-.14px,-.14px) rotate(45deg) scale(.97,1.035) rotate(-45deg) }
+      79% { transform: rotate(45deg) scale(1.012,.988) rotate(-45deg) }
+      100% { transform: none }
+    }
+    @keyframes mi_hide_source_lift {
+      0%,18% { transform: none }
+      37% { transform: translate(.64px,-.64px) rotate(4deg) scale(.955) }
+      56% { transform: translate(.38px,-.38px) rotate(-3deg) scale(1.025) }
+      74% { transform: translate(.17px,-.17px) rotate(1.15deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_hide_source_lid, svg.mi_hide_source:hover .mi_hide_source_lid > g {
+        transform-origin: 12.25px 11.75px;
+        animation: mi_hide_source_lift .8s ease-in-out;
+      }
+      .mi_hide_source_base, svg.mi_hide_source:hover .mi_hide_source_base > g {
+        transform-origin: 11.5px 12.45px;
+        animation: mi_hide_source_strike .8s ease-in-out;
+      }
+      .mi_hide_source_slash, svg.mi_hide_source:hover .mi_hide_source_slash > path {
+        animation: mi_hide_source_sweep .8s cubic-bezier(.42,0,.2,1);
+      }
+      svg.mi_hide_source:hover :is(.mi_hide_source_lid,.mi_hide_source_base) {
+        transform: none !important;
+      }
+    }
+  </style>
+  <g class="mi_hide_source_lid">
+    <g>
+      <path d="M8.38 3.625A9 9 0 0 1 20.375 15.62"/>
+    </g>
+  </g>
+  <g class="mi_hide_source_base">
+    <g>
+      <path d="M5.2 6.15A9 9 0 0 0 17.85 18.8"/>
+      <g class="mi_hide_source_slash" stroke="#009F70" stroke-width="2.55" stroke-dasharray="25 29">
+        <path d="M3 3.95 20 20.95"/>
+      </g>
+    </g>
+  </g>
+</svg>

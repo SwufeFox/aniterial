@@ -1967,5 +1967,6 @@ const gallery = {
   "mi_macro_off": [4, "macro_off"],
   "mi_vrpano": [4, "vrpano"],
   "mi_now_wallpaper": [4, "now_wallpaper", "wallpaper"],
-  "mi_perm_media": [4, "perm_media"]
+  "mi_perm_media": [4, "perm_media"],
+  "mi_hide_source": [4, "hide_source"]
 }
