@@ -2152,5 +2152,6 @@ const gallery = {
   "mi_launch": [1, "launch"],
   "mi_open_in_new_off": [1, "open_in_new_off"],
   "mi_outbound": [1, "outbound", "outbond"],
-  "mi_maximize": [1, "maximize"]
+  "mi_maximize": [1, "maximize"],
+  "mi_minimize": [1, "minimize"]
 }
