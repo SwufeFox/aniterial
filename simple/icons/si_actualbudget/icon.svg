@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_actualbudget" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_actualbudget_spread {
+      0% { transform:scale(.76,.95) }
+      13% { transform:scale(.67,.83) }
+      34% { transform:scale(1.07,1.025) }
+      49% { transform:scale(1.035,.925) }
+      65% { transform:scale(.975,1.022) }
+      81% { transform:scale(1.012,.986) }
+      96%,100% { transform:scale(1) }
+    }
+    @keyframes si_actualbudget_upper {
+      0%,21% { stroke-dashoffset:23; transform:translateX(.6px) }
+      50% { stroke-dashoffset:0; transform:translateX(-.58px) }
+      64% { transform:translateX(.32px) }
+      76% { transform:translateX(-.14px) }
+      90%,100% { stroke-dashoffset:0; transform:translateX(0) }
+    }
+    @keyframes si_actualbudget_lower {
+      0%,36% { stroke-dashoffset:23; transform:translateX(-.42px) }
+      66% { stroke-dashoffset:0; transform:translateX(.75px) }
+      79% { transform:translateX(-.32px) }
+      90% { transform:translateX(.12px) }
+      100% { stroke-dashoffset:0; transform:translateX(0) }
+    }
+    .si_actualbudget_legs, .si_actualbudget_legs > g { transform-origin:12.45px 20.6px }
+    .si_actualbudget_bar, .si_actualbudget_bar > g { transform-origin:0 0; stroke-dasharray:21 26 }
+    .si_actualbudget_legs, svg.si_actualbudget:hover .si_actualbudget_legs > g { animation:si_actualbudget_spread .8s ease-in-out }
+    .si_actualbudget_top, svg.si_actualbudget:hover .si_actualbudget_top > g { animation:si_actualbudget_upper .8s ease-in-out }
+    .si_actualbudget_base, svg.si_actualbudget:hover .si_actualbudget_base > g { animation:si_actualbudget_lower .8s ease-in-out }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_actualbudget g { animation:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_actualbudget_legs">
+      <g>
+        <path d="M3.86 20.63 12.45 3.1 20.93 20.15" stroke="#6B46C1" stroke-width="2.95"/>
+      </g>
+    </g>
+    <g stroke="#987AFF" stroke-width="2.16">
+      <g transform="translate(16.75 11.65) rotate(-20.56)">
+        <g class="si_actualbudget_bar si_actualbudget_top">
+          <g><path d="M0 0H-15.24"/></g>
+        </g>
+      </g>
+      <g transform="translate(3.45 21.15) rotate(-20.56)">
+        <g class="si_actualbudget_bar si_actualbudget_base">
+          <g><path d="M0 0H19"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
