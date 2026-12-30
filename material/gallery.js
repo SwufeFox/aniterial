@@ -2096,5 +2096,6 @@ const gallery = {
   "mi_waving_hand": [3, "waving_hand"],
   "mi_check": [1, "check"],
   "mi_beenhere": [1, "beenhere"],
-  "mi_done_all": [1, "done_all"]
+  "mi_done_all": [1, "done_all"],
+  "mi_done_outline": [1, "done_outline"]
 }
