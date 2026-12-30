@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_api">
+  <style>
+    @keyframes mi_api_request {
+      0%, 100% { transform: scale(1) }
+      13% { transform: scale(1.07,.96) }
+      29% { transform: scale(.8,.88) }
+      42% { transform: scale(1.085,.95) }
+      54% { transform: scale(.97,1) }
+      67% { transform: scale(1.055,.93) }
+      83% { transform: scale(.98,1) }
+    }
+    @keyframes mi_api_response {
+      0%, 13%, 100% { transform: scale(1) }
+      29% { transform: scale(.93,1.055) }
+      42% { transform: scale(1,.97) }
+      55% { transform: scale(.96,1.07) }
+      67% { transform: scale(.88,.8) }
+      79% { transform: scale(.95,1.085) }
+      90% { transform: scale(1,.975) }
+    }
+    @keyframes mi_api_packet {
+      0%, 100% { transform: translate(0,0) scale(1) }
+      13% { transform: translate(-2.1px,0) scale(.82,1.1) }
+      29% { transform: translate(0,0) scale(1.4,.76) }
+      42% { transform: translate(2.1px,0) scale(.82,1.1) }
+      55% { transform: translate(0,-2.1px) scale(1.1,.82) }
+      67% { transform: translate(0,0) scale(.76,1.4) }
+      79% { transform: translate(0,2.1px) scale(1.1,.82) }
+      90% { transform: translate(0,-.38px) scale(.97,1.07) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_api .mi_api_play, svg.mi_api:hover .mi_api_replay {
+        transform-origin: 12px 12px;
+        animation: var(--mi_api_motion) .8s cubic-bezier(.4,0,.26,1);
+      }
+      svg.mi_api:hover .mi_api_play { transform: none !important }
+    }
+  </style>
+  <g fill="none" stroke="#977AFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <g class="mi_api_play" style="--mi_api_motion:mi_api_request">
+      <g class="mi_api_replay">
+        <path d="M5.85 9.35 3.2 12l2.65 2.65"/>
+        <path d="M18.15 9.35 20.8 12l-2.65 2.65"/>
+      </g>
+    </g>
+    <g class="mi_api_play" style="--mi_api_motion:mi_api_response">
+      <g class="mi_api_replay">
+        <path d="M9.35 5.85 12 3.2l2.65 2.65"/>
+        <path d="M9.35 18.15 12 20.8l2.65-2.65"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_api_play" style="--mi_api_motion:mi_api_packet">
+    <g class="mi_api_replay">
+      <circle cx="12" cy="12" r="1.65" fill="#734EE8"/>
+    </g>
+  </g>
+</svg>
