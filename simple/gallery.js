@@ -72,5 +72,6 @@ const simpleIcons = {
 "si_huawei":{"title":"Huawei","slug":"huawei","hex":"FF0000","source":"https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483","guidelines":"https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483","group":1,"jelly":"Stop"},
 "si_oppo":{"title":"OPPO","slug":"oppo","hex":"2D683D","source":"https://www.figma.com/community/file/832815970641696814/OPPO-Media-Kit","guidelines":"https://www.oppo.com/en/terms/","group":4,"jelly":"Sprout"},
 "si_vivo":{"title":"vivo","slug":"vivo","hex":"415FFF","source":"https://www.vivo.com","group":5,"jelly":"Connect"},
-"si_oneplus":{"title":"OnePlus","slug":"oneplus","hex":"F5010C","source":"https://www.oneplus.com/ca_en/brand/asset","group":1,"jelly":"Stop"}
+"si_oneplus":{"title":"OnePlus","slug":"oneplus","hex":"F5010C","source":"https://www.oneplus.com/ca_en/brand/asset","group":1,"jelly":"Stop"},
+"si_dji":{"title":"DJI","slug":"dji","hex":"000000","source":"https://www.dji.com","group":8,"jelly":"Board"}
 }
