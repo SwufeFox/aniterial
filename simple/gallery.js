@@ -101,5 +101,6 @@ const simpleIcons = {
 "si_jupyter":{"title":"Jupyter","slug":"jupyter","hex":"F37626","source":"https://github.com/jupyter/design/blob/80716ee75dd7b2a6ec6abcd89922d020483589b1/logos/Logo%20Mark/logomark-whitebody-whitemoons/logomark-whitebody-whitemoons.svg","guidelines":"https://github.com/jupyter/design","group":2,"jelly":"Coin"},
 "si_c":{"title":"C","slug":"c","hex":"A8B9CC","source":"https://commons.wikimedia.org/wiki/File:The_C_Programming_Language_logo.svg","group":5,"jelly":"Connect"},
 "si_cplusplus":{"title":"C++","slug":"cplusplus","hex":"00599C","source":"https://github.com/isocpp/logos/tree/64ef037049f87ac74875dbe72695e59118b52186","group":5,"jelly":"Monitor"},
-"si_dotnet":{"title":".NET","slug":"dotnet","hex":"512BD4","source":"https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg","guidelines":"https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/dotnet-styleGuide-2024.pdf","license":{"type":"CC0-1.0"},"group":5,"jelly":"Code"}
+"si_dotnet":{"title":".NET","slug":"dotnet","hex":"512BD4","source":"https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg","guidelines":"https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/dotnet-styleGuide-2024.pdf","license":{"type":"CC0-1.0"},"group":5,"jelly":"Code"},
+"si_php":{"title":"PHP","slug":"php","hex":"777BB4","source":"https://php.net/download-logos.php","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"Code"}
 }
