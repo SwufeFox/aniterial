@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_assessment" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .mi_assessment_tile { --mi_assessment_motion: mi_assessment_press; transform-origin: 12px 17.5px }
+    .mi_assessment_left { --mi_assessment_motion: mi_assessment_measure; transform-origin: 7.65px 17.5px }
+    .mi_assessment_middle { --mi_assessment_motion: mi_assessment_peak; transform-origin: 12px 17.5px }
+    .mi_assessment_right { --mi_assessment_motion: mi_assessment_finish; transform-origin: 16.35px 17.5px }
+    .mi_assessment_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_assessment_auto, svg.mi_assessment:hover .mi_assessment_replay {
+        animation: var(--mi_assessment_motion) .8s cubic-bezier(.35,0,.24,1);
+      }
+    }
+    @keyframes mi_assessment_press {
+      0%, 89%, 100% { transform: scale(1) }
+      15% { transform: scale(1.045,.93) }
+      39% { transform: scale(.973,1.044) }
+      58% { transform: scale(1.017,.978) }
+      72% { transform: scale(.994,1.009) }
+    }
+    @keyframes mi_assessment_measure {
+      0%, 69%, 100% { transform: scale(1) }
+      13% { transform: scale(1.1,.42) }
+      32% { transform: scale(.94,1.25) }
+      46% { transform: scale(1.04,.9) }
+      58% { transform: scale(.99,1.035) }
+    }
+    @keyframes mi_assessment_peak {
+      0%, 7%, 83%, 100% { transform: scale(1) }
+      23% { transform: scale(1.1,.31) }
+      45% { transform: scale(.95,1.15) }
+      59% { transform: scale(1.045,.92) }
+      71% { transform: scale(.985,1.032) }
+    }
+    @keyframes mi_assessment_finish {
+      0%, 18%, 96%, 100% { transform: scale(1) }
+      35% { transform: scale(1.12,.56) }
+      56% { transform: scale(.93,1.48) }
+      70% { transform: scale(1.055,.87) }
+      83% { transform: scale(.985,1.055) }
+    }
+  </style>
+  <g class="mi_assessment_tile mi_assessment_auto">
+    <g class="mi_assessment_replay" fill="#fff">
+      <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="3.8" fill="#FF602D"/>
+      <g class="mi_assessment_left mi_assessment_auto">
+        <rect class="mi_assessment_replay" x="6.5" y="9.8" width="2.3" height="7.7" rx="1.15"/>
+      </g>
+      <g class="mi_assessment_middle mi_assessment_auto">
+        <rect class="mi_assessment_replay" x="10.85" y="6.5" width="2.3" height="11" rx="1.15"/>
+      </g>
+      <g class="mi_assessment_right mi_assessment_auto">
+        <rect class="mi_assessment_replay" x="15.2" y="13" width="2.3" height="4.5" rx="1.15"/>
+      </g>
+    </g>
+  </g>
+</svg>
