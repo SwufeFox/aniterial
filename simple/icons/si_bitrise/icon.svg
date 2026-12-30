@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bitrise" width="128" height="128" viewBox="0 0 24 24" fill="#8B60F5">
+  <style>
+    .si_bitrise_console { transform-origin:12px 19px; --si_bitrise_motion:si_bitrise_press 740ms }
+    .si_bitrise_first { transform-origin:6.1px 18.6px; --si_bitrise_motion:si_bitrise_run 360ms }
+    .si_bitrise_second { transform-origin:10.35px 14.95px; --si_bitrise_motion:si_bitrise_run 360ms 115ms }
+    .si_bitrise_third { transform-origin:14.6px 11.3px; --si_bitrise_motion:si_bitrise_run 360ms 230ms }
+    .si_bitrise_light { transform-origin:12px 3.8px; --si_bitrise_motion:si_bitrise_pass 800ms }
+    .si_bitrise_play > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bitrise_play, svg.si_bitrise:hover .si_bitrise_play > g {
+        animation:var(--si_bitrise_motion) ease-in-out;
+      }
+    }
+    @keyframes si_bitrise_press {
+      0%,100% { transform:none }
+      15% { transform:scale(1.04,.91) }
+      35% { transform:scale(.977,1.046) }
+      52% { transform:scale(1.012,.975) }
+      68% { transform:scale(.985,1.03) }
+      83% { transform:scale(1.006,.989) }
+    }
+    @keyframes si_bitrise_run {
+      0%,100% { transform:none; opacity:1 }
+      28% { transform:scale(.44,.92); opacity:.45 }
+      62% { transform:scale(1.12,1.04); opacity:1 }
+      81% { transform:scale(.95,.98) }
+    }
+    @keyframes si_bitrise_pass {
+      0%,44%,100% { transform:none }
+      56% { transform:translateY(.45px) scale(.75,.6) }
+      72% { transform:translateY(-.83px) scale(1.16,1.11) }
+      86% { transform:translateY(.3px) scale(1.04,.91) }
+      94% { transform:translateY(-.12px) scale(.98,1.03) }
+    }
+  </style>
+  <g class="si_bitrise_play si_bitrise_console">
+    <g>
+      <path d="M7 7.8h10c1.81 0 3.08.99 3.52 2.78l1.76 7.26c.58 2.42-.78 4.31-3.3 4.31H5.02c-2.52 0-3.88-1.89-3.3-4.31l1.76-7.26C3.92 8.79 5.19 7.8 7 7.8Z"/>
+      <g fill="#fff">
+        <g class="si_bitrise_play si_bitrise_first">
+          <g><rect x="5" y="17.5" width="5.1" height="2.2" rx="1.1"/></g>
+        </g>
+        <g class="si_bitrise_play si_bitrise_second">
+          <g><rect x="9.25" y="13.85" width="5.1" height="2.2" rx="1.1"/></g>
+        </g>
+        <g class="si_bitrise_play si_bitrise_third">
+          <g><rect x="13.5" y="10.2" width="5.1" height="2.2" rx="1.1"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bitrise_play si_bitrise_light">
+    <g><circle cx="12" cy="3.8" r="1.95"/></g>
+  </g>
+</svg>
