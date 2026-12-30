@@ -402,5 +402,6 @@ const simpleIcons = {
 "si_bandsintown":{"title":"Bandsintown","slug":"bandsintown","hex":"00CEC8","source":"https://www.company.bandsintown.com/brand-assets","group":5,"jelly":"Activity"},
 "si_bankofamerica":{"title":"Bank of America","slug":"bankofamerica","hex":"012169","source":"https://www.bankofamerica.com","group":5,"jelly":"Checkpoint"},
 "si_barclays":{"title":"Barclays","slug":"barclays","hex":"00AEEF","source":"https://home.barclays","group":5,"jelly":"Send"},
-"si_baremetrics":{"title":"Baremetrics","slug":"baremetrics","hex":"6078FF","source":"https://baremetrics.com","group":5,"jelly":"Views"}
+"si_baremetrics":{"title":"Baremetrics","slug":"baremetrics","hex":"6078FF","source":"https://baremetrics.com","group":5,"jelly":"Views"},
+"si_barmenia":{"title":"Barmenia","slug":"barmenia","hex":"009FE3","source":"https://barmenia.de","group":5,"jelly":"Home"}
 }
