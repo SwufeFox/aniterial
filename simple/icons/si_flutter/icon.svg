@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_flutter" width="128" height="128" viewBox="0 0 24 24">
+  <title>Flutter</title>
+  <style>
+    .si_flutter_lead { transform-origin: 16px 2.9px }
+    .si_flutter_turn { transform-origin: 16px 12.5px }
+    .si_flutter_flap { transform-origin: 15px 16.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_flutter_lead.si_flutter_auto, svg.si_flutter:hover .si_flutter_lead.si_flutter_replay {
+        animation: si_flutter_sweep .8s cubic-bezier(.26,.7,.31,1)
+      }
+      .si_flutter_turn.si_flutter_auto, svg.si_flutter:hover .si_flutter_turn.si_flutter_replay {
+        animation: si_flutter_follow .8s cubic-bezier(.25,.73,.3,1)
+      }
+      .si_flutter_flap.si_flutter_auto, svg.si_flutter:hover .si_flutter_flap.si_flutter_replay {
+        animation: si_flutter_unfold .8s cubic-bezier(.31,.05,.23,1)
+      }
+    }
+    @keyframes si_flutter_sweep {
+      0% { transform: rotate(-45deg) scale(.16,.67) rotate(45deg) }
+      36% { transform: rotate(-45deg) scale(1.075,.955) rotate(45deg) }
+      51% { transform: rotate(-45deg) scale(.967,1.066) rotate(45deg) }
+      66% { transform: rotate(-45deg) scale(1.012,.986) rotate(45deg) }
+      81%,100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+    }
+    @keyframes si_flutter_follow {
+      0%,13% { transform: rotate(-45deg) scale(.18,.59) rotate(45deg) }
+      46% { transform: rotate(-45deg) scale(1.09,.94) rotate(45deg) }
+      61% { transform: rotate(-45deg) scale(.95,1.06) rotate(45deg) }
+      76% { transform: rotate(-45deg) scale(1.018,.98) rotate(45deg) }
+      91%,100% { transform: rotate(-45deg) scale(1) rotate(45deg) }
+    }
+    @keyframes si_flutter_unfold {
+      0%,35% { transform: scaleY(-1) }
+      63% { transform: scaleY(1.108) }
+      76% { transform: scaleY(.933) }
+      88% { transform: scaleY(1.024) }
+      98%,100% { transform: scaleY(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_flutter_lead si_flutter_auto">
+    <g class="si_flutter_lead si_flutter_replay">
+      <path fill="#49B6FF" d="M4.32 11.28 13.33 2.27Q14 1.6 14.96 1.6H19.3C19.98 1.6 20.17 2.03 19.69 2.51L7.62 14.58Q6.9 15.3 6.18 14.58L4.32 12.72Q3.6 12 4.32 11.28Z"/>
+    </g>
+  </g>
+  <g class="si_flutter_turn si_flutter_auto">
+    <g class="si_flutter_turn si_flutter_replay">
+      <g class="si_flutter_flap si_flutter_auto">
+        <g class="si_flutter_flap si_flutter_replay">
+          <path fill="#0458AB" d="M10.7 17.6 14.25 16.05 19.69 21.49C20.17 21.97 19.98 22.4 19.3 22.4H14.96Q14 22.4 13.33 21.73L11.7 20.1Z"/>
+        </g>
+      </g>
+      <path fill="#49B6FF" d="M11.7 13.5 13.33 11.87Q14 11.2 14.96 11.2H19.3C19.98 11.2 20.17 11.63 19.69 12.11L15 16.8 12.85 18.25Z"/>
+      <path fill="#218BE8" d="M11.7 13.5 15 16.8 11.7 20.1 9.12 17.52Q8.4 16.8 9.12 16.08Z"/>
+    </g>
+  </g>
+</svg>

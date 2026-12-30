@@ -84,5 +84,6 @@ const simpleIcons = {
 "si_googleslides":{"title":"Google Slides","slug":"googleslides","hex":"FBBC04","source":"https://slides.google.com","group":3,"jelly":"Coin"},
 "si_googlephotos":{"title":"Google Photos","slug":"googlephotos","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/","group":5,"jelly":"Group"},
 "si_googletranslate":{"title":"Google Translate","slug":"googletranslate","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Translate_logo.svg","group":5,"jelly":"Connect"},
-"si_firebase":{"title":"Firebase","slug":"firebase","hex":"DD2C00","source":"https://firebase.google.com/brand-guidelines","guidelines":"https://firebase.google.com/brand-guidelines","group":1,"jelly":"Flame"}
+"si_firebase":{"title":"Firebase","slug":"firebase","hex":"DD2C00","source":"https://firebase.google.com/brand-guidelines","guidelines":"https://firebase.google.com/brand-guidelines","group":1,"jelly":"Flame"},
+"si_flutter":{"title":"Flutter","slug":"flutter","hex":"02569B","source":"https://flutter.dev/brand","guidelines":"https://flutter.dev/brand","group":5,"jelly":"Reply"}
 }
