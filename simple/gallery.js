@@ -657,5 +657,6 @@ const simpleIcons = {
 "si_coop":{"title":"Co-op","slug":"coop","hex":"00B1E7","source":"https://www.co-operative.coop/media/assets","group":5,"jelly":"More"},
 "si_cobalt":{"title":"cobalt","slug":"cobalt","hex":"FFFFFF","source":"https://cobalt.tools","group":8,"jelly":"Chevron"},
 "si_cocacola":{"title":"Coca-Cola","slug":"cocacola","hex":"D00013","source":"https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg","group":1,"jelly":"Music"},
-"si_cockpit":{"title":"Cockpit","slug":"cockpit","hex":"2A7AE2","source":"https://github.com/cockpit-project/cockpit/blob/e0e3ba3feecf4d01e6c10a4771855b1ecc57105c/src/branding/default/logo.svg","group":5,"jelly":"Send"}
+"si_cockpit":{"title":"Cockpit","slug":"cockpit","hex":"2A7AE2","source":"https://github.com/cockpit-project/cockpit/blob/e0e3ba3feecf4d01e6c10a4771855b1ecc57105c/src/branding/default/logo.svg","group":5,"jelly":"Send"},
+"si_cockroachlabs":{"title":"Cockroach Labs","slug":"cockroachlabs","hex":"6933FF","source":"https://www.cockroachlabs.com","group":6,"jelly":"Workflow"}
 }
