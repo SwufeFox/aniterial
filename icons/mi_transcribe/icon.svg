@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_transcribe" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_transcribe_head { --mi_transcribe_action:mi_transcribe_nod; transform-origin:8.5px 8.7px }
+    .mi_transcribe_bust { --mi_transcribe_action:mi_transcribe_breathe; transform-origin:8.5px 21.9px }
+    .mi_transcribe_near { --mi_transcribe_action:mi_transcribe_listen; transform-origin:15.6px 8.7px }
+    .mi_transcribe_far { --mi_transcribe_action:mi_transcribe_voice; transform-origin:20.35px 8.7px }
+    .mi_transcribe_part > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_transcribe_part, svg.mi_transcribe:hover .mi_transcribe_part > g {
+        animation:var(--mi_transcribe_action) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.mi_transcribe:hover .mi_transcribe_part { transform:none !important }
+    }
+    @keyframes mi_transcribe_voice {
+      0%,100% { transform:none }
+      10% { transform:translateX(.83px) scale(.8,.55) }
+      24% { transform:translateX(-.48px) scale(1.06,1.42) }
+      42% { transform:translateX(.82px) scale(.85,.6) }
+      58% { transform:translateX(-.36px) scale(1.04,1.29) }
+      74% { transform:translateX(.28px) scale(.95,.86) }
+      88% { transform:translateX(-.1px) scale(1,1.06) }
+    }
+    @keyframes mi_transcribe_listen {
+      0%,5%,100% { transform:none }
+      16% { transform:translateX(.46px) scale(.9,.7) }
+      33% { transform:translateX(-.65px) scale(1.04,1.18) }
+      51% { transform:translateX(.55px) scale(.94,.72) }
+      68% { transform:translateX(-.38px) scale(1.03,1.1) }
+      85% { transform:translateX(.13px) scale(1,.95) }
+    }
+    @keyframes mi_transcribe_nod {
+      0%,7%,100% { transform:none }
+      17% { transform:translate(.32px,.35px) scale(1.04,.94) }
+      34% { transform:translate(-.42px,-.85px) scale(.93,1.09) }
+      51% { transform:translate(.62px,1.22px) scale(1.09,.83) }
+      68% { transform:translate(-.2px,-.47px) scale(.96,1.06) }
+      84% { transform:translate(.12px,.21px) scale(1.03,.96) }
+    }
+    @keyframes mi_transcribe_breathe {
+      0%,12%,100% { transform:none }
+      23% { transform:scale(1.03,.96) }
+      38% { transform:translateX(-.15px) scale(.96,1.05) }
+      56% { transform:translateX(.24px) scale(1.08,.87) }
+      73% { transform:translateX(-.09px) scale(.97,1.05) }
+      88% { transform:scale(1.01,.98) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_transcribe_part mi_transcribe_head">
+    <g><circle cx="8.5" cy="8.7" r="3.85"/></g>
+  </g>
+  <g class="mi_transcribe_part mi_transcribe_bust">
+    <g>
+      <path d="M1.4 20v-.3c0-3.13 3.38-5.3 7.1-5.3s7.1 2.17 7.1 5.3v.3Z"/>
+      <path fill="#DE2053" d="M1.4 19.7h14.2v.55c0 .91-.74 1.65-1.65 1.65H3.05c-.91 0-1.65-.74-1.65-1.65Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#DE2053" stroke-width="2.4" stroke-linecap="round">
+    <g class="mi_transcribe_part mi_transcribe_near">
+      <g><path d="M17.6 3.45c-1.3 1.48-2 3.25-2 5.25s.7 3.77 2 5.25"/></g>
+    </g>
+    <g class="mi_transcribe_part mi_transcribe_far">
+      <g><path d="M21.1 6.6a3.31 3.31 0 0 0 0 4.2"/></g>
+    </g>
+  </g>
+</svg>

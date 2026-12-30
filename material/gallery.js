@@ -1946,5 +1946,6 @@ const gallery = {
   "mi_add_reaction": [3, "add_reaction"],
   "mi_recommend": [3, "recommend"],
   "mi_handshake": [3, "handshake"],
-  "mi_interpreter_mode": [3, "interpreter_mode"]
+  "mi_interpreter_mode": [3, "interpreter_mode"],
+  "mi_transcribe": [3, "transcribe"]
 }
