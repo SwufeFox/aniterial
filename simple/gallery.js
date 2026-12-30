@@ -288,5 +288,6 @@ const simpleIcons = {
 "si_aparat":{"title":"Aparat","slug":"aparat","hex":"ED145B","source":"https://www.aparat.com/logo","group":7,"jelly":"Target"},
 "si_apifox":{"title":"Apifox","slug":"apifox","hex":"F44A53","source":"https://apifox.com","group":1,"jelly":"Location"},
 "si_apmterminals":{"title":"APM Terminals","slug":"apmterminals","hex":"FF6441","source":"https://www.apmterminals.com","group":1,"jelly":"Priority"},
-"si_apollographql":{"title":"Apollo GraphQL","slug":"apollographql","hex":"311C87","source":"https://www.apollographql.com","group":5,"jelly":"Memory"}
+"si_apollographql":{"title":"Apollo GraphQL","slug":"apollographql","hex":"311C87","source":"https://www.apollographql.com","group":5,"jelly":"Memory"},
+"si_apostrophe":{"title":"Apostrophe","slug":"apostrophe","hex":"6236FF","source":"https://github.com/apostrophecms/apostrophe/blob/a7fcc6b13831302e27f79a6fcaaf58e3a40517df/logo.svg","group":5,"jelly":"Prompt"}
 }

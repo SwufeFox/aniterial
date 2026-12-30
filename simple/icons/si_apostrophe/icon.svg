@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_apostrophe">
+  <style>
+    .si_apostrophe_pad { --si_apostrophe_motion:si_apostrophe_press; transform-origin:12px 12px }
+    .si_apostrophe_square { --si_apostrophe_motion:si_apostrophe_snap; transform-origin:8.45px 7.6px }
+    .si_apostrophe_circle { --si_apostrophe_motion:si_apostrophe_bounce; transform-origin:16px 12.1px }
+    .si_apostrophe_triangle { --si_apostrophe_motion:si_apostrophe_tip; transform-origin:9.2px 16.3px }
+    .si_apostrophe_play > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_apostrophe_play, svg.si_apostrophe:hover .si_apostrophe_play > g {
+        animation:var(--si_apostrophe_motion) .8s cubic-bezier(.34,0,.24,1)
+      }
+    }
+    @keyframes si_apostrophe_press {
+      0%,96%,100% { transform:none }
+      15% { transform:translateY(.25px) rotate(-2deg) scale(1.018,.974) }
+      28% { transform:translateY(-.18px) rotate(1.4deg) scale(.99,1.012) }
+      42% { transform:translateY(.24px) rotate(2.6deg) scale(1.02,.97) }
+      55% { transform:translateY(-.14px) rotate(-1.2deg) scale(.99,1.013) }
+      67% { transform:translateY(.28px) rotate(-2deg) scale(1.015,.976) }
+      81% { transform:rotate(.65deg) scale(.997,1.006) }
+    }
+    @keyframes si_apostrophe_snap {
+      0% { transform:translate(-.64px,-.52px) rotate(-21deg) scale(.83) }
+      15% { transform:translateY(.38px) rotate(6deg) scale(1.09,.84) }
+      27% { transform:translateY(-.22px) rotate(-4deg) scale(.95,1.07) }
+      39% { transform:rotate(2deg) scale(1.02,.98) }
+      53%,100% { transform:none }
+    }
+    @keyframes si_apostrophe_bounce {
+      0%,13%,78%,100% { transform:none }
+      27% { transform:translate(.43px,-1.94px) scale(.83,.93) }
+      42% { transform:translateY(.54px) scale(1.12,.79) }
+      53% { transform:translateY(-.45px) scale(.94,1.09) }
+      64% { transform:translateY(.14px) scale(1.04,.955) }
+    }
+    @keyframes si_apostrophe_tip {
+      0%,33%,96%,100% { transform:none }
+      47% { transform:translate(-.83px,-.36px) rotate(-17deg) scale(.83) }
+      57% { transform:translate(.18px,-.05px) rotate(8deg) scale(.96,1.04) }
+      67% { transform:translateY(.36px) rotate(-4deg) scale(1.12,.84) }
+      78% { transform:translateY(-.08px) rotate(3deg) scale(.955,1.05) }
+      87% { transform:rotate(-1deg) scale(1.015,.985) }
+    }
+  </style>
+  <g transform="rotate(-9 12 12)">
+    <g class="si_apostrophe_play si_apostrophe_pad">
+      <g>
+        <rect x="2.35" y="3.35" width="19.3" height="18.3" rx="5.45" fill="#A188FF"/>
+        <rect x="2.35" y="2.35" width="19.3" height="18.3" rx="5.45" fill="#663BFA"/>
+        <g fill="none" stroke="#FFF" stroke-width="1.46" stroke-linejoin="round">
+          <g class="si_apostrophe_play si_apostrophe_square">
+            <g><rect x="6.2" y="5.35" width="4.5" height="4.5" rx=".6"/></g>
+          </g>
+          <g class="si_apostrophe_play si_apostrophe_circle">
+            <g><circle cx="16" cy="12.1" r="2.53"/></g>
+          </g>
+          <g class="si_apostrophe_play si_apostrophe_triangle">
+            <g><path d="M9.2 13.1 12.08 18H6.32Z" stroke-width="1.4"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
