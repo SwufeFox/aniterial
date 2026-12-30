@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_creativecommons" viewBox="0 0 24 24" width="128" height="128" fill="#F14C16">
+  <style>
+    .si_creativecommons_ring {
+      --pivot: 12px 12px;
+      --pulse: si_creativecommons_pulse 750ms ease-in-out;
+    }
+    .si_creativecommons_first {
+      --pivot: 8.45px 12px;
+      --pulse: si_creativecommons_echo 650ms ease-in-out;
+    }
+    .si_creativecommons_second {
+      --pivot: 15.45px 12px;
+      --pulse: si_creativecommons_echo 650ms ease-in-out 150ms;
+    }
+    @keyframes si_creativecommons_pulse {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.055, .89); }
+      34% { transform: scale(.996, 1.078); }
+      50% { transform: scale(1.054, 1.025); }
+      68% { transform: scale(.99, .955); }
+      84% { transform: scale(1.01, 1.018); }
+    }
+    @keyframes si_creativecommons_echo {
+      0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+      15% { transform: translateY(.56px) rotate(3deg) scale(1.035, .82); }
+      36% { transform: translateY(-1.32px) rotate(-7deg) scale(.9, 1.12); }
+      57% { transform: translateY(.46px) rotate(3deg) scale(1.03, .88); }
+      75% { transform: translateY(-.36px) rotate(-2deg) scale(.99, 1.046); }
+      90% { transform: translateY(.1px) rotate(0deg) scale(1, .98); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_creativecommons > g,
+      svg.si_creativecommons:hover > g > g {
+        transform-origin: var(--pivot);
+        animation: var(--pulse);
+      }
+      svg.si_creativecommons:hover > g { transform: none !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_creativecommons_ring">
+    <g>
+      <circle cx="12" cy="12" r="9.55" fill="none" stroke="#FF632F" stroke-width="1.9"/>
+    </g>
+  </g>
+  <g class="si_creativecommons_first">
+    <g>
+      <path d="M11.04 9.48C10.43 8.89 9.69 8.6 8.82 8.6C6.95 8.6 5.65 10.01 5.65 12S6.95 15.4 8.82 15.4C9.69 15.4 10.43 15.11 11.04 14.52Q11.43 14.14 11.08 13.73L10.63 13.23Q10.29 12.87 9.89 13.18C9.56 13.48 9.28 13.7 8.85 13.7C7.97 13.7 7.45 13.01 7.45 12S7.97 10.3 8.85 10.3C9.28 10.3 9.56 10.52 9.89 10.82Q10.29 11.13 10.63 10.77L11.08 10.27Q11.43 9.86 11.04 9.48Z"/>
+    </g>
+  </g>
+  <g class="si_creativecommons_second">
+    <g>
+      <path d="M18.04 9.48C17.43 8.89 16.69 8.6 15.82 8.6C13.95 8.6 12.65 10.01 12.65 12S13.95 15.4 15.82 15.4C16.69 15.4 17.43 15.11 18.04 14.52Q18.43 14.14 18.08 13.73L17.63 13.23Q17.29 12.87 16.89 13.18C16.56 13.48 16.28 13.7 15.85 13.7C14.97 13.7 14.45 13.01 14.45 12S14.97 10.3 15.85 10.3C16.28 10.3 16.56 10.52 16.89 10.82Q17.29 11.13 17.63 10.77L18.08 10.27Q18.43 9.86 18.04 9.48Z"/>
+    </g>
+  </g>
+</svg>
