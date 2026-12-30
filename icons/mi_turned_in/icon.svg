@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_turned_in" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_turned_in_slide { transform-origin: 12px 22px }
+    .mi_turned_in_hem { transform-origin: 12px 18.5px }
+    .mi_turned_in_slide.mi_turned_in_auto,
+    svg.mi_turned_in:hover .mi_turned_in_slide.mi_turned_in_replay {
+      animation: mi_turned_in_insert .8s cubic-bezier(.34,0,.24,1)
+    }
+    .mi_turned_in_hem.mi_turned_in_auto,
+    svg.mi_turned_in:hover .mi_turned_in_hem.mi_turned_in_replay {
+      animation: mi_turned_in_flex .8s ease-in-out
+    }
+    @keyframes mi_turned_in_insert {
+      0%, 96%, 100% { transform: translateY(0) scale(1) }
+      17% { transform: translateY(-5.1px) scale(.92,.78) }
+      35% { transform: translateY(.18px) scale(.97,1.009) }
+      45% { transform: translateY(.14px) scale(1.09,.865) }
+      62% { transform: translateY(-.48px) scale(.973,1.004) }
+      78% { transform: translateY(.1px) scale(1.017,.975) }
+    }
+    @keyframes mi_turned_in_flex {
+      0%, 98%, 100% { transform: scaleY(1) skewY(0deg) }
+      21% { transform: scaleY(1.13) skewY(-1.3deg) }
+      35% { transform: scaleY(.83) skewY(.85deg) }
+      48% { transform: scaleY(1.1) skewY(.7deg) }
+      68% { transform: scaleY(.895) skewY(-.55deg) }
+      83% { transform: scaleY(1.045) skewY(.25deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_turned_in .mi_turned_in_slide,
+      svg.mi_turned_in .mi_turned_in_hem { animation: none !important }
+    }
+  </style>
+  <g class="mi_turned_in_slide mi_turned_in_auto">
+    <g class="mi_turned_in_slide mi_turned_in_replay">
+      <g class="mi_turned_in_hem mi_turned_in_auto">
+        <g class="mi_turned_in_hem mi_turned_in_replay">
+          <path fill="#FF921C" d="M4.56 16H19.44V19.8C19.44 21.95 18.56 22.6 16.9 21.55L12.82 18.75Q12 18.2 11.18 18.75L7.1 21.55C5.44 22.6 4.56 21.95 4.56 19.8Z"/>
+        </g>
+      </g>
+      <path fill="#FFC544" d="M4.4 5.4Q4.4 1.9 7.9 1.9H16.1Q19.6 1.9 19.6 5.4V18.75C19.6 21 18.59 21.65 16.9 20.57L12.82 17.8Q12 17.25 11.18 17.8L7.1 20.57C5.41 21.65 4.4 21 4.4 18.75Z"/>
+    </g>
+  </g>
+</svg>
