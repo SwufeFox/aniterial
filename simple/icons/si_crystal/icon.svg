@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_crystal">
+  <style>
+    .si_crystal_gem { transform-origin:12px 12px }
+    .si_crystal_glint { transform-origin:7.6px 5.65px }
+    .si_crystal_play.si_crystal_gem, svg.si_crystal:hover .si_crystal_again.si_crystal_gem {
+      animation:si_crystal_turn 750ms cubic-bezier(.37,0,.22,1)
+    }
+    .si_crystal_play.si_crystal_light, svg.si_crystal:hover .si_crystal_again.si_crystal_light {
+      animation:si_crystal_refract 800ms linear
+    }
+    .si_crystal_play.si_crystal_glint, svg.si_crystal:hover .si_crystal_again.si_crystal_glint {
+      animation:si_crystal_twinkle 800ms ease-in-out
+    }
+    svg.si_crystal:hover .si_crystal_play { transform:none!important; opacity:1!important }
+    @keyframes si_crystal_turn {
+      0%,100% { transform:none }
+      15% { transform:rotate(-9deg) scale(1.035,.89) }
+      44% { transform:rotate(31deg) scale(.81,1.025) }
+      69% { transform:rotate(-6deg) scale(1.025,.97) }
+      86% { transform:rotate(2deg) scale(.985,1.01) }
+    }
+    @keyframes si_crystal_refract {
+      0%,27% { transform:translateX(0); opacity:0 }
+      46% { transform:translateX(10px); opacity:.68 }
+      55% { transform:translateX(15px); opacity:.43 }
+      74%,100% { transform:translateX(26px); opacity:0 }
+    }
+    @keyframes si_crystal_twinkle {
+      0%,18%,100% { transform:none; opacity:1 }
+      40% { transform:translate(-.8px,.8px) scale(.35); opacity:.2 }
+      65% { transform:translate(.55px,-.55px) scale(1.2); opacity:1 }
+      82% { transform:translate(-.16px,.16px) scale(.88) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_crystal .si_crystal_play, svg.si_crystal .si_crystal_again { animation:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_crystal_outline">
+      <path d="M8.18 2.03Q8.97 1.24 10.05 1.53L18.77 3.87Q19.85 4.16 20.14 5.24L22.47 13.95Q22.76 15.03 21.97 15.82L15.82 21.97Q15.03 22.76 13.95 22.47L5.23 20.13Q4.15 19.84 3.86 18.76L1.53 10.05Q1.24 8.97 2.03 8.18Z"/>
+    </clipPath>
+    <clipPath id="si_crystal_side">
+      <path d="M12.5 6.45 22 3.9 24 15.5 15 24 9.66 17.05 9.18 14.77 11.04 7.82Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_crystal_play si_crystal_gem">
+    <g class="si_crystal_again si_crystal_gem">
+      <g clip-path="url(#si_crystal_outline)">
+        <path fill="#249FFA" d="M0 0H24V24H0Z"/>
+        <path fill="#42CBFF" d="M0 0H8.22L12.5 6.45 10 8.47 3.54 9.77 2.17 9.22 0 9.8Z"/>
+        <g clip-path="url(#si_crystal_side)">
+          <path fill="#1769ED" d="M0 0H24V24H0Z"/>
+          <g class="si_crystal_play si_crystal_light">
+            <g class="si_crystal_again si_crystal_light">
+              <path fill="#9FEBFF" d="M4 2H8L2 24H-1Z"/>
+            </g>
+          </g>
+        </g>
+        <path fill="#CDF5FF" d="M2.69 9.08 11.98 6.59Q12.5 6.45 12.36 6.97L9.8 16.53Q9.66 17.05 9.28 16.67L2.55 9.6Q2.17 9.22 2.69 9.08Z"/>
+        <g class="si_crystal_play si_crystal_glint">
+          <g class="si_crystal_again si_crystal_glint">
+            <path d="M6.62 6.63 8.58 4.67" stroke="#FFF" stroke-width="1.45" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
