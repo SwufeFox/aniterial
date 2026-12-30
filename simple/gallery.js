@@ -879,5 +879,6 @@ const simpleIcons = {
 "si_django":{"title":"Django","slug":"django","hex":"092E20","source":"https://www.djangoproject.com/community/logos/","group":4,"jelly":"Repost"},
 "si_dlib":{"title":"Dlib","slug":"dlib","hex":"008000","source":"https://github.com/davisking/dlib/blob/8a2c7442074339ac9ffceff6ef5a49e0114222b9/docs/docs/dlib-logo-and-icons.svg","group":4,"jelly":"Settings"},
 "si_dlna":{"title":"DLNA","slug":"dlna","hex":"48A842","source":"https://commons.wikimedia.org/wiki/File:DLNA_logo.svg","group":4,"jelly":"Repost"},
-"si_dlthub":{"title":"dlthub","slug":"dlthub","hex":"59C1D5","source":"https://github.com/dlt-hub/dlt/blob/3201e053ddffd399ed060f5cc33dc72439cb5c7b/docs/website/static/img/dlt-logo.svg","group":5,"jelly":"RunLog"}
+"si_dlthub":{"title":"dlthub","slug":"dlthub","hex":"59C1D5","source":"https://github.com/dlt-hub/dlt/blob/3201e053ddffd399ed060f5cc33dc72439cb5c7b/docs/website/static/img/dlt-logo.svg","group":5,"jelly":"RunLog"},
+"si_dm":{"title":"dm","slug":"dm","hex":"002878","source":"https://www.dm.de","aliases":{"aka":["dm-drogerie markt"]},"group":5,"jelly":"Table"}
 }

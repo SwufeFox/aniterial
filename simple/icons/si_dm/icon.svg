@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_dm">
+  <style>
+    .si_dm_d { transform-origin: 6.5px 13.9px }
+    .si_dm_m { transform-origin: 15px 13.9px }
+    .si_dm_gold { transform-origin: 12px 17.6px }
+    .si_dm_red { transform-origin: 12px 17.5px }
+    @keyframes si_dm_d {
+      0%,92%,100% { transform: none }
+      12% { transform: scale(1.045,.84) }
+      32% { transform: translate(-.22px,-1.35px) rotate(-4deg) scale(.965,1.095) }
+      51% { transform: scale(1.025,.93) }
+      67% { transform: translateY(-.34px) scale(.99,1.035) }
+      81% { transform: scale(1.01,.985) }
+    }
+    @keyframes si_dm_m {
+      0%,12%,100% { transform: none }
+      25% { transform: scale(1.03,.84) }
+      45% { transform: translate(.24px,-1.65px) rotate(4deg) scale(.965,1.11) }
+      63% { transform: scale(1.025,.92) }
+      78% { transform: translateY(-.38px) scale(.985,1.04) }
+      91% { transform: scale(1.005,.985) }
+    }
+    @keyframes si_dm_gold {
+      0%,100% { transform: none }
+      13% { transform: translateY(.6px) skewY(-3deg) scale(.94,.86) }
+      32% { transform: translateY(.38px) skewY(6deg) scale(1.025,1.08) }
+      53% { transform: translateY(.45px) skewY(-3deg) scale(.975,.96) }
+      72% { transform: skewY(2deg) }
+      87% { transform: translateY(.15px) skewY(-.8deg) }
+    }
+    @keyframes si_dm_red {
+      0%,100% { transform: none }
+      16% { transform: translateY(.48px) skewY(-4deg) scale(.965,.88) }
+      33% { transform: translateY(.35px) skewY(4deg) scale(1.03,1.1) }
+      50% { transform: translateY(.35px) skewY(-5deg) scale(.99,1.02) }
+      66% { transform: translateY(.2px) skewY(2.5deg) }
+      84% { transform: skewY(-1deg) }
+    }
+    .si_dm_gold path {
+      --si_dm_lift: path("M1.85 17.85 C5 17.45 8.65 16.25 12 16 C15.1 15.8 18.25 16.55 20.62 15.85 Q21.19 15.68 21.36 16.15 L21.79 17.15 Q21.94 17.58 21.52 17.77 C18.65 18.96 15.05 17.8 12 18 C8.6 18.23 6.08 19.87 3.12 20.05 Q2.66 20.12 2.46 19.77 L1.61 18.51 Q1.26 17.98 1.85 17.85 Z");
+      --si_dm_fall: path("M1.85 17.8 C5.9 16.2 8.55 17.85 12 17.45 C15.1 17.1 17.95 15.05 20.62 15.1 Q21.19 15.1 21.36 15.57 L21.79 16.57 Q21.94 17 21.52 17.17 C18.35 17.21 15.5 19.22 12 19.45 C8.45 19.7 6.12 18.22 3.12 19.87 Q2.66 20.07 2.46 19.72 L1.61 18.46 Q1.26 18 1.85 17.8 Z");
+    }
+    .si_dm_red path {
+      --si_dm_lift: path("M2.09 16.23 C5.38 16.05 7.94 15.12 11.82 15.78 C15.18 16.35 18.08 18.79 21.86 17.49 Q22.5 17.22 22.48 17.87 L22.41 19.34 Q22.4 19.72 22.01 19.86 C18.17 20.8 14.8 18.15 11.42 17.65 C8 17.15 5.34 18.06 3.04 18.18 Q2.6 18.24 2.43 17.84 L1.81 16.85 Q1.56 16.28 2.09 16.23 Z");
+      --si_dm_fall: path("M2.09 16.14 C5.51 14.89 8.53 16.76 11.82 17.32 C15.35 17.92 18.24 16.82 21.86 16.54 Q22.5 16.43 22.48 17.05 L22.41 18.52 Q22.4 18.9 22.01 19.04 C18.57 19.16 15.24 19.92 11.42 19.19 C8.08 18.55 5.59 16.99 3.04 18.09 Q2.6 18.26 2.43 17.86 L1.81 16.87 Q1.56 16.34 2.09 16.14 Z");
+    }
+    @keyframes si_dm_wave {
+      28% { d: var(--si_dm_lift) }
+      53% { d: var(--si_dm_fall) }
+    }
+    @keyframes si_dm_replay {
+      28% { d: var(--si_dm_lift) }
+      53% { d: var(--si_dm_fall) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dm_play.si_dm_d, svg.si_dm:hover .si_dm_again.si_dm_d { animation: si_dm_d .8s ease-in-out }
+      .si_dm_play.si_dm_m, svg.si_dm:hover .si_dm_again.si_dm_m { animation: si_dm_m .8s ease-in-out }
+      .si_dm_play.si_dm_gold, svg.si_dm:hover .si_dm_again.si_dm_gold { animation: si_dm_gold .8s ease-in-out }
+      .si_dm_play.si_dm_red, svg.si_dm:hover .si_dm_again.si_dm_red { animation: si_dm_red .8s ease-in-out }
+      svg.si_dm:hover .si_dm_play { transform: none !important }
+      .si_dm_ribbon { animation: si_dm_wave .8s ease-in-out }
+      svg.si_dm:hover .si_dm_ribbon { animation-name: si_dm_wave, si_dm_replay }
+    }
+  </style>
+  <g fill="#2862e4">
+    <g class="si_dm_play si_dm_d">
+      <g class="si_dm_again si_dm_d">
+        <path fill-rule="evenodd" d="M8.18 4.02 H10.16 Q10.97 4.02 10.79 4.87 L8.94 13.13 Q8.77 13.9 8 13.9 H7.62 Q6.72 13.9 6.81 13.12 C6.26 13.67 5.63 13.98 4.87 13.98 C3.44 13.98 2.76 12.9 2.93 11.17 C3.16 8.77 4.83 6.82 7.1 6.82 C7.47 6.82 7.79 6.88 8.11 7.01 L8.42 5.58 H7.86 C6.68 5.58 7 4.02 8.18 4.02 Z M7.72 8.66 C6.45 8.2 5.26 9.39 5.03 11.01 C4.92 11.8 5.18 12.17 5.67 12.17 C6.62 12.17 7.42 10.48 7.65 9.11 Z"/>
+      </g>
+    </g>
+    <g class="si_dm_play si_dm_m">
+      <g class="si_dm_again si_dm_m">
+        <path d="M10.45 13.02 L11.6 7.69 Q11.76 6.93 12.53 6.93 H12.86 Q13.66 6.93 13.46 7.9 C14.09 7.15 14.79 6.82 15.62 6.82 C16.46 6.82 17 7.27 17.15 8.01 C17.86 7.2 18.58 6.82 19.45 6.82 C20.85 6.82 21.41 7.76 21.09 9.31 L20.29 13.11 Q20.13 13.9 19.28 13.9 H18.98 Q18.06 13.9 18.24 13.03 L18.99 9.54 Q19.18 8.63 18.57 8.63 C17.9 8.63 17.13 9.65 16.9 10.71 L16.38 13.11 Q16.22 13.9 15.38 13.9 H15.09 Q14.17 13.9 14.36 13.03 L15.11 9.54 Q15.3 8.63 14.69 8.63 C14 8.63 13.24 9.65 13.01 10.71 L12.49 13.11 Q12.32 13.9 11.48 13.9 H11.18 Q10.26 13.9 10.45 13.02 Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_dm_play si_dm_gold">
+    <g class="si_dm_again si_dm_gold">
+      <path class="si_dm_ribbon" fill="#ffbf12" d="M1.85 17.73 C5.22 16.3 8.75 16.36 12 16.19 C15.23 16.02 18.18 15.76 20.62 15.36 Q21.19 15.27 21.36 15.74 L21.79 16.74 Q21.94 17.17 21.52 17.36 C18.83 18.59 15.2 18.04 12 18.34 C8.6 18.66 6.15 18.47 3.12 19.9 Q2.66 20.1 2.46 19.75 L1.61 18.49 Q1.26 17.99 1.85 17.73 Z"/>
+    </g>
+  </g>
+  <g class="si_dm_play si_dm_red">
+    <g class="si_dm_again si_dm_red">
+      <path class="si_dm_ribbon" fill="#f52540" d="M2.09 16.13 C5.38 15.14 8.57 15.05 11.82 16.27 C15.18 17.53 18.62 18.72 21.86 16.91 Q22.5 16.55 22.48 17.2 L22.41 18.67 Q22.4 19.05 22.01 19.19 C18.47 20.42 14.91 19.53 11.42 18.14 C8 16.78 5.75 17.04 3.04 18.11 Q2.6 18.28 2.43 17.88 L1.81 16.89 Q1.56 16.32 2.09 16.13 Z"/>
+    </g>
+  </g>
+</svg>
