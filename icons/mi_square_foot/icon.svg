@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_square_foot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_square_foot_pivot {
+      0% { transform: translate(5.3px,-.9px) rotate(-19deg) scale(.7); }
+      19% { transform: translate(3px,-.5px) rotate(-10deg) scale(.845,.94); }
+      36% { transform: rotate(1.35deg) scale(1.018,.91); }
+      49% { transform: rotate(-1deg) scale(.982,1.018); }
+      63% { transform: rotate(.52deg) scale(1.009,.976); }
+      78% { transform: rotate(-.2deg) scale(.997,1.006); }
+      95%,100% { transform: none; }
+    }
+    @keyframes mi_square_foot_seat {
+      0%,19% { transform: translateY(.95px) rotate(4deg) scaleY(.58); }
+      38% { transform: translateY(-.22px) rotate(-.8deg) scaleY(1.15); }
+      55% { transform: translateY(.2px) rotate(.65deg) scaleY(.87); }
+      72% { transform: rotate(-.3deg) scaleY(1.04); }
+      89%,100% { transform: none; }
+    }
+    @keyframes mi_square_foot_measure {
+      0% { transform: translate(2px,-2px); }
+      51% { transform: translate(-.32px,.32px); }
+      75% { transform: translate(.13px,-.13px); }
+      100% { transform: none; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_square_foot_tool, svg.mi_square_foot:hover .mi_square_foot_tool > g {
+        transform-origin: 3.75px 20.25px;
+        animation: mi_square_foot_pivot .8s cubic-bezier(.35,0,.32,1);
+      }
+      .mi_square_foot_lip, svg.mi_square_foot:hover .mi_square_foot_lip > path {
+        transform-origin: 2px 22.5px;
+        animation: mi_square_foot_seat .8s ease-in-out;
+      }
+      .mi_square_foot_mark, svg.mi_square_foot:hover .mi_square_foot_mark > path {
+        animation: mi_square_foot_measure .3s ease-out var(--at) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_square_foot_cuts" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="white" fill-rule="evenodd" d="M1.5 2.95C1.5 1.68 3.02 1.04 3.92 1.94L22.06 20.08C22.96 20.98 22.32 22.5 21.05 22.5H4.3A2.8 2.8 0 0 1 1.5 19.7ZM4.8 10.3C4.8 9.7 5.54 9.39 5.97 9.82L13.96 17.81C14.39 18.24 14.08 18.98 13.48 18.98H6.25A1.45 1.45 0 0 1 4.8 17.53Z"/>
+      <g stroke="black" stroke-width="1.55" stroke-linecap="round">
+        <g class="mi_square_foot_mark" style="--at:.17s"><path d="M7.7 3.5 5.4 5.8"/></g>
+        <g class="mi_square_foot_mark" style="--at:.24s"><path d="M10.9 6.7 8.6 9"/></g>
+        <g class="mi_square_foot_mark" style="--at:.31s"><path d="M14.1 9.9 11.8 12.2"/></g>
+        <g class="mi_square_foot_mark" style="--at:.38s"><path d="M17.3 13.1 15 15.4"/></g>
+        <g class="mi_square_foot_mark" style="--at:.45s"><path d="M20.5 16.3 18.2 18.6"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="mi_square_foot_tool">
+    <g>
+      <g mask="url(#mi_square_foot_cuts)">
+        <rect width="24" height="24" fill="#FFC544"/>
+        <g class="mi_square_foot_lip">
+          <path fill="#FF982C" d="M0 18.5H1.5C1.5 20.05 2.65 21 4.3 21H20.25Q22.05 21 22.6 19.45H24V25H0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
