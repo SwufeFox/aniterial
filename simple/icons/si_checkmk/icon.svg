@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_checkmk" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_checkmk_pulse {
+      0%, 100% { transform: none }
+      19% { transform: translateY(1px) scale(1.075,.8) }
+      31% { transform: translateY(-.12px) scale(.93,1.12) }
+      42% { transform: translateY(-1.04px) scale(.97,.99) }
+      61% { transform: translateY(.49px) scale(1.04,.93) }
+      79% { transform: translateY(-.2px) scale(.988,1.015) }
+    }
+    @keyframes si_checkmk_flex {
+      0%, 100% { transform: none }
+      23% { transform: translateY(.92px) scale(1.062,.91) }
+      47% { transform: translateY(-.18px) scale(.964,1.02) }
+      66% { transform: translateY(.28px) scale(1.019,.973) }
+      83% { transform: translateY(-.06px) scale(.995,1.005) }
+    }
+    @keyframes si_checkmk_rim {
+      0%, 9%, 100% { transform: none }
+      27% { transform: translateY(-.5px) }
+      53% { transform: translateY(.29px) }
+      72% { transform: translateY(-.14px) }
+      86% { transform: translateY(.06px) }
+    }
+    .si_checkmk_shell, .si_checkmk_shell > g { transform-origin: 12px 12px }
+    .si_checkmk_base, .si_checkmk_base > g { transform-origin: 12px 15px }
+    .si_checkmk_arrow, .si_checkmk_arrow > g { transform-origin: 12px 11.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_checkmk_shell, svg.si_checkmk:hover .si_checkmk_shell > g { animation: si_checkmk_flex 760ms ease-in-out }
+      .si_checkmk_base, svg.si_checkmk:hover .si_checkmk_base > g { animation: si_checkmk_rim 800ms ease-in-out }
+      .si_checkmk_arrow, svg.si_checkmk:hover .si_checkmk_arrow > g { animation: si_checkmk_pulse 800ms ease-in-out }
+    }
+  </style>
+  <g class="si_checkmk_shell">
+    <g>
+      <g class="si_checkmk_base">
+        <g>
+          <path fill="#009A76" d="M2.8 13.35H21.2V16.22Q21.2 17.34 20.22 17.9L12.99 22.22Q12 22.78 11.01 22.22L3.78 17.9Q2.8 17.34 2.8 16.22Z"/>
+        </g>
+      </g>
+      <path fill="#13CFA0" d="M11.01 1.78Q12 1.22 12.99 1.78L20.22 6.1Q21.2 6.66 21.2 7.78V14.62Q21.2 15.74 20.22 16.3L12.99 20.62Q12 21.18 11.01 20.62L3.78 16.3Q2.8 15.74 2.8 14.62V7.78Q2.8 6.66 3.78 6.1Z"/>
+      <g class="si_checkmk_arrow">
+        <g>
+          <path fill="#FFF" d="M11.28 5.47Q12 5 12.72 5.47L17.57 8.64Q18 8.92 18 9.46V11.94Q18 12.75 17.29 12.29L13.9 10.06Q13.68 9.91 13.68 10.18V16.4Q13.68 16.72 13.4 16.88L12.3 17.52Q12 17.69 11.7 17.52L10.6 16.88Q10.32 16.72 10.32 16.4V10.18Q10.32 9.91 10.1 10.06L6.71 12.29Q6 12.75 6 11.94V9.46Q6 8.92 6.43 8.64Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
