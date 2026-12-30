@@ -885,5 +885,6 @@ const simpleIcons = {
 "si_docsdotrs":{"title":"Docs.rs","slug":"docsdotrs","hex":"000000","source":"https://docs.rs","group":8,"jelly":"Model"},
 "si_docsify":{"title":"Docsify","slug":"docsify","hex":"2ECE53","source":"https://github.com/docsifyjs/docsify/blob/d01841fd9d829adeeae6cde1d5818ce8798c7e58/docs/_media/icon.svg","group":4,"jelly":"Mail"},
 "si_doctrine":{"title":"Doctrine","slug":"doctrine","hex":"FC6A31","source":"https://www.doctrine-project.org","group":2,"jelly":"Undo"},
-"si_docusaurus":{"title":"Docusaurus","slug":"docusaurus","hex":"3ECC5F","source":"https://github.com/facebook/docusaurus/blob/67c40069d1062b5aae530b696e6f66bf9618a696/website/static/img/docusaurus.svg","group":4,"jelly":"Inbox"}
+"si_docusaurus":{"title":"Docusaurus","slug":"docusaurus","hex":"3ECC5F","source":"https://github.com/facebook/docusaurus/blob/67c40069d1062b5aae530b696e6f66bf9618a696/website/static/img/docusaurus.svg","group":4,"jelly":"Inbox"},
+"si_dodopayments":{"title":"Dodo Payments","slug":"dodopayments","hex":"C6FE1E","source":"https://dodopayments.com/brand","guidelines":"https://dodopayments.com/brand","group":4,"jelly":"Check"}
 }

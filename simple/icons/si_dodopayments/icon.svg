@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dodopayments" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_dodopayments_coin { transform-origin: 12px 12px; --flight: si_dodopayments_send 740ms; }
+    .si_dodopayments_mark { transform-origin: 14px 12px; --flight: si_dodopayments_lead 760ms; }
+    .si_dodopayments_top { transform-origin: 9.2px 9.7px; --flight: si_dodopayments_trail 730ms; }
+    .si_dodopayments_bottom { transform-origin: 9.2px 13.85px; --flight: si_dodopayments_trail 730ms 70ms; }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dodopayments_load, svg.si_dodopayments:hover .si_dodopayments_replay {
+        animation: var(--flight) cubic-bezier(.4,0,.22,1);
+      }
+      svg.si_dodopayments:hover .si_dodopayments_load { transform: none !important; }
+    }
+    @keyframes si_dodopayments_send {
+      0%, 100% { transform: none; }
+      20% { transform: translateX(-1.25px) rotate(7deg) scale(.87,1.055); }
+      41% { transform: translate(.48px,-.55px) rotate(-10deg) scale(1.038,.92); }
+      53% { transform: translateX(1.26px) rotate(-4deg) scale(.9,1.055); }
+      73% { transform: translateX(-.28px) rotate(2.5deg) scale(1.026,.975); }
+      87% { transform: translateX(.12px) rotate(-1deg) scale(.991,1.01); }
+    }
+    @keyframes si_dodopayments_lead {
+      0%, 100% { transform: none; }
+      18% { transform: translateX(-1.12px) scale(.93,1.035); }
+      37% { transform: translateX(.68px) skewX(-7deg) scale(1.036,.96); }
+      54% { transform: translateX(1.04px) skewX(4deg) scale(.91,1.055); }
+      71% { transform: translateX(-.36px) skewX(-3deg); }
+      87% { transform: translateX(.13px) skewX(1deg); }
+    }
+    @keyframes si_dodopayments_trail {
+      0%, 100% { transform: none; }
+      19% { transform: scaleX(.52); }
+      40% { transform: scaleX(1.21); }
+      58% { transform: scaleX(.65); }
+      77% { transform: scaleX(1.105); }
+      90% { transform: scaleX(.95); }
+    }
+  </style>
+  <g class="si_dodopayments_coin si_dodopayments_load">
+    <g class="si_dodopayments_coin si_dodopayments_replay">
+      <circle cx="12" cy="12" r="10.4" fill="#008454"/>
+      <g class="si_dodopayments_mark si_dodopayments_load" fill="#c6fe1e">
+        <g class="si_dodopayments_mark si_dodopayments_replay">
+          <g class="si_dodopayments_top si_dodopayments_load">
+            <g class="si_dodopayments_top si_dodopayments_replay">
+              <rect x="4.45" y="8.55" width="6.3" height="2.3" rx="1.15"/>
+            </g>
+          </g>
+          <g class="si_dodopayments_bottom si_dodopayments_load">
+            <g class="si_dodopayments_bottom si_dodopayments_replay">
+              <rect x="5.95" y="12.7" width="4.8" height="2.3" rx="1.15"/>
+            </g>
+          </g>
+          <path fill-rule="evenodd" d="M10.55 6.15H13.5C16.99 6.15 19.4 8.54 19.4 12S16.99 17.85 13.5 17.85H10.55C9.8 17.85 9.2 17.25 9.2 16.5V7.5C9.2 6.75 9.8 6.15 10.55 6.15ZM11.8 8.6V15.4H13.46C15.4 15.4 16.72 14.05 16.72 12S15.4 8.6 13.46 8.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
