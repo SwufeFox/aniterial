@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_contactless" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_contactless_bounce {
+      0%, 100% { transform: none }
+      14% { transform: translateY(.32px) scale(1.05,.925) }
+      34% { transform: translateY(-.32px) scale(.972,1.022) }
+      53% { transform: translateY(.18px) scale(1.027,.962) }
+      72% { transform: translateY(-.13px) scale(.987,1.015) }
+      87% { transform: translateY(.04px) scale(1.006,.994) }
+    }
+    @keyframes mi_contactless_pulse {
+      0%, 100% { transform: none }
+      17% { transform: translateX(-.11px) scale(.87,.61) }
+      40% { transform: translateX(.18px) scale(1.08,1.19) }
+      64% { transform: translateX(-.05px) scale(.97,.91) }
+      82% { transform: translateX(.02px) scale(1.015,1.036) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_contactless_disc, svg.mi_contactless:hover .mi_contactless_disc > g {
+        transform-origin: 12px 12px;
+        animation: mi_contactless_bounce 800ms ease-in-out;
+      }
+      .mi_contactless_wave, svg.mi_contactless:hover .mi_contactless_wave > path {
+        transform-origin: var(--mi_contactless_x) 12px;
+        animation: mi_contactless_pulse 560ms ease-in-out var(--mi_contactless_delay);
+      }
+    }
+  </style>
+  <g class="mi_contactless_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.25" fill="#339CFF"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.86" stroke-linecap="round">
+        <g class="mi_contactless_wave" style="--mi_contactless_x:7.6px;--mi_contactless_delay:0ms">
+          <path d="M6.85 10.15C7.73 11.24 7.73 12.76 6.85 13.85"/>
+        </g>
+        <g class="mi_contactless_wave" style="--mi_contactless_x:12px;--mi_contactless_delay:120ms">
+          <path d="M10.8 8.5C12.36 10.6 12.36 13.4 10.8 15.5"/>
+        </g>
+        <g class="mi_contactless_wave" style="--mi_contactless_x:16.4px;--mi_contactless_delay:240ms">
+          <path d="M14.75 6.85C17.06 10 17.06 14 14.75 17.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
