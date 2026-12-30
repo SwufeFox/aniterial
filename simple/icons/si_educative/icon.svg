@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_educative" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_educative_press {
+      0%,100% { transform: none }
+      19% { transform: translateY(.3px) scale(1.06,.85) }
+      39% { transform: translateY(-.1px) scale(.966,1.037) }
+      59% { transform: scale(1.025,.952) }
+      78% { transform: scale(.989,1.013) }
+    }
+    @keyframes si_educative_wave {
+      0%,100% { transform: none }
+      21% { transform: translate(-.8px,.35px) }
+      46% { transform: translate(2.6px,-.55px) }
+      69% { transform: translate(-.8px,.25px) }
+      85% { transform: translate(.35px,-.08px) }
+    }
+    @keyframes si_educative_command {
+      0%,100% { transform: none }
+      16% { transform: translate(-.7px,.3px) scale(.77,.91) }
+      34% { transform: translateX(1.08px) scale(1.08,.93) }
+      53% { transform: translateX(-.42px) scale(.92,1.06) }
+      73% { transform: translateX(.18px) scale(1.03,.98) }
+    }
+    @keyframes si_educative_type {
+      0%,19%,100% { transform: none }
+      39% { transform: translate(2.2px,-1.35px) scale(.4,1.14) }
+      55% { transform: translate(.1px,.7px) scale(1.14,.75) }
+      71% { transform: translate(.35px,-.32px) scale(.9,1.09) }
+      85% { transform: translate(0,.12px) scale(1.035,.95) }
+    }
+    .si_educative_key { --si_educative_action: si_educative_press 740ms; transform-origin: 12px 20px }
+    .si_educative_band { --si_educative_action: si_educative_wave 780ms; transform-origin: 12px 4px }
+    .si_educative_prompt { --si_educative_action: si_educative_command 720ms; transform-origin: 6.1px 12.65px }
+    .si_educative_cursor { --si_educative_action: si_educative_type 800ms; transform-origin: 15.7px 16.9px }
+    .si_educative_auto > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_educative_auto, svg.si_educative:hover .si_educative_auto > g {
+        animation: var(--si_educative_action) cubic-bezier(.38,0,.21,1)
+      }
+      svg.si_educative:hover .si_educative_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_educative_screen">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.6"/>
+    </clipPath>
+  </defs>
+  <g class="si_educative_auto si_educative_key">
+    <g>
+      <g clip-path="url(#si_educative_screen)">
+        <path fill="#484BF5" d="M0 0H24V24H0Z"/>
+        <g class="si_educative_auto si_educative_band">
+          <g>
+            <path fill="#2297FF" d="M-6 9C-.8 9 .9 3.85 4.5 3.85S12.4 7.45 17.1 7.45S23.7 4.45 29 4.45V-3H-6Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_educative_auto si_educative_prompt">
+          <g><path d="M6.1 8.4 10.25 12.65 6.1 16.9"/></g>
+        </g>
+        <g class="si_educative_auto si_educative_cursor">
+          <g><path d="M13.4 16.9H18"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

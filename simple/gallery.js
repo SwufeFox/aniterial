@@ -941,5 +941,6 @@ const simpleIcons = {
 "si_ecovacs":{"title":"Ecovacs","slug":"ecovacs","hex":"1E384B","source":"https://www.ecovacs.com","group":5,"jelly":"Retry"},
 "si_edeka":{"title":"EDEKA","slug":"edeka","hex":"1B66B3","source":"https://www.edeka.de","group":5,"jelly":"File"},
 "si_edgeimpulse":{"title":"Edge Impulse","slug":"edgeimpulse","hex":"3B47C2","source":"https://edgeimpulse.com/branding","guidelines":"https://edgeimpulse.com/branding","group":5,"jelly":"RunLog"},
-"si_editorconfig":{"title":"EditorConfig","slug":"editorconfig","hex":"FEFEFE","source":"https://editorconfig.org","group":8,"jelly":"Settings"}
+"si_editorconfig":{"title":"EditorConfig","slug":"editorconfig","hex":"FEFEFE","source":"https://editorconfig.org","group":8,"jelly":"Settings"},
+"si_educative":{"title":"Educative","slug":"educative","hex":"4951F5","source":"https://www.educative.io","group":5,"jelly":"Terminal"}
 }
