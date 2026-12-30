@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googlemaps" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_googlemaps_pin,.si_googlemaps_repin{transform-origin:12px 22.5px}
+    .si_googlemaps_crown,.si_googlemaps_recrown{transform-origin:12px 9.15px}
+    .si_googlemaps_wave,.si_googlemaps_rewave{opacity:0;transform-origin:12px 21.55px}
+    @media (prefers-reduced-motion:no-preference){
+      .si_googlemaps_pin,svg.si_googlemaps:hover .si_googlemaps_repin{animation:si_googlemaps_land .8s ease-in-out}
+      .si_googlemaps_crown,svg.si_googlemaps:hover .si_googlemaps_recrown{animation:si_googlemaps_turn .8s ease-in-out}
+      .si_googlemaps_wave,svg.si_googlemaps:hover .si_googlemaps_rewave{animation:si_googlemaps_ping .8s ease-out}
+    }
+    @keyframes si_googlemaps_land{
+      0%{transform:translateY(-6.8px) scale(.69,.68);animation-timing-function:ease-in}
+      27%{transform:scale(.84,1.015);animation-timing-function:ease-out}
+      38%{transform:scale(1.17,.76)}
+      55%{transform:translateY(-2.7px) scale(.94,.875);animation-timing-function:ease-in}
+      66%{transform:scale(.98,1)}
+      72%{transform:scale(1.07,.92)}
+      83%{transform:scale(.977,1.018)}
+      92%{transform:scale(1.014,.986)}
+      100%{transform:none}
+    }
+    @keyframes si_googlemaps_turn{
+      0%,23%{transform:rotate(-8deg)}
+      43%{transform:rotate(12deg)}
+      62%{transform:rotate(-6deg)}
+      79%{transform:rotate(2.5deg)}
+      96%,100%{transform:none}
+    }
+    @keyframes si_googlemaps_ping{
+      0%,26%{transform:scale(.14);opacity:0}
+      34%{transform:scale(.52,.69);opacity:.96}
+      48%{transform:scale(.88,.95);opacity:.64}
+      65%,100%{transform:scale(1.28,1);opacity:0}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_googlemaps_shape">
+      <path clip-rule="evenodd" d="M12 1.5a7.65 7.65 0 0 1 7.65 7.65c0 4.88-4.14 7.64-6.03 11.31-.64 1.24-.77 2.04-1.62 2.04s-.98-.8-1.62-2.04C8.49 16.79 4.35 14.03 4.35 9.15A7.65 7.65 0 0 1 12 1.5ZM15.2 9.15a3.2 3.2 0 1 0-6.4 0 3.2 3.2 0 1 0 6.4 0Z"/>
+    </clipPath>
+    <clipPath id="si_googlemaps_corner">
+      <path d="M-5-6H21.2L-5 24.9Z"/>
+    </clipPath>
+    <ellipse id="si_googlemaps_ring" cx="12" cy="21.55" rx="5" ry="1.17" fill="none" stroke="#20BF71" stroke-width="1.12"/>
+  </defs>
+  <g class="si_googlemaps_wave"><use href="#si_googlemaps_ring"/></g>
+  <g class="si_googlemaps_rewave"><use href="#si_googlemaps_ring"/></g>
+  <g class="si_googlemaps_pin">
+    <g class="si_googlemaps_repin">
+      <g clip-path="url(#si_googlemaps_shape)">
+        <g class="si_googlemaps_crown">
+          <g class="si_googlemaps_recrown">
+            <path fill="#43A2FF" d="M-6-6H30V30H-6Z"/>
+            <path fill="#FFC815" d="M-6-6 30 24.3V30H-6Z"/>
+            <g clip-path="url(#si_googlemaps_corner)">
+              <path fill="#226DFA" d="M-6-6H30V30H-6Z"/>
+              <path fill="#FF4668" d="M-6-6 30 24.3V-6Z"/>
+            </g>
+            <path fill="#20BF71" d="M-2 29.9 26-3.14V30H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
