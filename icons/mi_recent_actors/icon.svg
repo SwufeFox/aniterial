@@ -1,0 +1,76 @@
+<svg class="mi_recent_actors" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_recent_actors_first {
+      --hx:1.6px; --hw:13.6px; --hr:3px; --hc:#977AFF;
+      --mx:1.6px; --mw:2px; --mr:1px; --mc:#734EE8;
+      --rx:1.6px; --rw:2px; --rr:1px; --rc:#734EE8;
+    }
+    .mi_recent_actors_middle {
+      --hx:16.8px; --hw:2px; --hr:1px; --hc:#734EE8;
+      --mx:5.2px; --mw:13.6px; --mr:3px; --mc:#977AFF;
+      --rx:5.2px; --rw:2px; --rr:1px; --rc:#734EE8;
+    }
+    .mi_recent_actors_last {
+      --hx:20.4px; --hw:2px; --hr:1px; --hc:#734EE8;
+      --mx:20.4px; --mw:2px; --mr:1px; --mc:#734EE8;
+      --rx:8.8px; --rw:13.6px; --rr:3px; --rc:#977AFF;
+    }
+    .mi_recent_actors_slot > g { transform-origin:0 12px }
+    @keyframes mi_recent_actors_flick {
+      9%,87% { x:var(--hx); width:var(--hw); ry:var(--hr); fill:var(--hc); transform:var(--home,none); opacity:var(--start,1) }
+      32%,37% { x:var(--mx); width:var(--mw); ry:var(--mr); fill:var(--mc); transform:var(--middle,none); opacity:var(--mid,1) }
+      59%,66% { x:var(--rx); width:var(--rw); ry:var(--rr); fill:var(--rc); transform:var(--right,none); opacity:var(--end,1) }
+    }
+    @keyframes mi_recent_actors_replay {
+      9%,87% { x:var(--hx); width:var(--hw); ry:var(--hr); fill:var(--hc); transform:var(--home,none); opacity:var(--start,1) }
+      32%,37% { x:var(--mx); width:var(--mw); ry:var(--mr); fill:var(--mc); transform:var(--middle,none); opacity:var(--mid,1) }
+      59%,66% { x:var(--rx); width:var(--rw); ry:var(--rr); fill:var(--rc); transform:var(--right,none); opacity:var(--end,1) }
+    }
+    @keyframes mi_recent_actors_spring {
+      9% { transform:translate(-.32px,.46px) scale(.97,.92) }
+      26% { transform:translate(.17px,-.4px) scale(1.02,1.06) }
+      36% { transform:translateY(.22px) scale(.99,.96) }
+      54% { transform:translate(.36px,-.51px) scale(1.015,1.08) }
+      66% { transform:translate(.26px,.3px) scale(.98,.95) }
+      80% { transform:translate(-.24px,-.36px) scale(1.02,1.05) }
+      87% { transform:translate(-.36px,.31px) scale(1.035,.94) }
+      94% { transform:translate(.12px,-.1px) scale(.995,1.018) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_recent_actors_slot > * { animation:mi_recent_actors_flick 800ms cubic-bezier(.4,0,.22,1) }
+      svg.mi_recent_actors:hover .mi_recent_actors_slot > * { animation-name:mi_recent_actors_replay }
+      .mi_recent_actors_deck,svg.mi_recent_actors:hover .mi_recent_actors_deck > g {
+        transform-origin:12px 12px;
+        animation:mi_recent_actors_spring 800ms ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <g id="mi_recent_actors_portrait" fill="#fff">
+      <circle cy="9.4" r="2.25"/>
+      <path d="M0 12.8C2.68 12.8 4.5 14.03 4.5 15.46C4.5 16.39 3.88 16.85 2.78 16.85H-2.78C-3.88 16.85-4.5 16.39-4.5 15.46C-4.5 14.03-2.68 12.8 0 12.8Z"/>
+    </g>
+  </defs>
+  <g class="mi_recent_actors_deck">
+    <g>
+      <g class="mi_recent_actors_slot mi_recent_actors_first">
+        <rect x="1.6" y="5.2" width="13.6" height="13.6" rx="3" ry="3" fill="#977AFF"/>
+        <g transform="translate(8.4 0)" style="--home:translateX(8.4px) scale(1,1);--middle:translateX(2.6px) scale(.12,.76);--mid:0;--right:var(--middle);--end:0">
+          <use href="#mi_recent_actors_portrait"/>
+        </g>
+      </g>
+      <g class="mi_recent_actors_slot mi_recent_actors_middle">
+        <rect x="16.8" y="5.2" width="2" height="13.6" rx="3" ry="1" fill="#734EE8"/>
+        <g transform="translate(17.8 0) scale(.12 .76)" opacity="0" style="--home:translateX(17.8px) scale(.12,.76);--start:0;--middle:translateX(12px) scale(1,1);--right:translateX(6.2px) scale(.12,.76);--end:0">
+          <use href="#mi_recent_actors_portrait"/>
+        </g>
+      </g>
+      <g class="mi_recent_actors_slot mi_recent_actors_last">
+        <rect x="20.4" y="5.2" width="2" height="13.6" rx="3" ry="1" fill="#734EE8"/>
+        <g transform="translate(21.4 0) scale(.12 .76)" opacity="0" style="--home:translateX(21.4px) scale(.12,.76);--start:0;--middle:var(--home);--mid:0;--right:translateX(15.6px) scale(1,1)">
+          <use href="#mi_recent_actors_portrait"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
