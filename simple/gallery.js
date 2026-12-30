@@ -478,5 +478,6 @@ const simpleIcons = {
 "si_boeing":{"title":"Boeing","slug":"boeing","hex":"1D439C","source":"https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg","group":5,"jelly":"Share"},
 "si_bohemiainteractive":{"title":"Bohemia Interactive","slug":"bohemiainteractive","hex":"6BA539","source":"https://www.bohemia.net/press","group":4,"jelly":"Status"},
 "si_bombardier":{"title":"Bombardier","slug":"bombardier","hex":"000000","source":"https://bombardier.com","guidelines":"https://bombardier.com/en/trademarks","group":8,"jelly":"Workflow"},
-"si_bookalope":{"title":"Bookalope","slug":"bookalope","hex":"DC2829","source":"https://bookalope.net","group":1,"jelly":"Checkpoint"}
+"si_bookalope":{"title":"Bookalope","slug":"bookalope","hex":"DC2829","source":"https://bookalope.net","group":1,"jelly":"Checkpoint"},
+"si_bookbub":{"title":"BookBub","slug":"bookbub","hex":"F44336","source":"https://insights.bookbub.com/bookbub-follow-bookmark-buttons-for-authors-websites","group":1,"jelly":"Group"}
 }

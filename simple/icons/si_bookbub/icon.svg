@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bookbub">
+  <style>
+    .si_bookbub_first { --si_bookbub_pivot: 9.6px 12px; --si_bookbub_wait: 0ms }
+    .si_bookbub_second { --si_bookbub_pivot: 3px 12px; --si_bookbub_wait: 140ms }
+    .si_bookbub_letter, .si_bookbub_letter_replay { transform-origin: var(--si_bookbub_pivot) }
+    .si_bookbub_wave, .si_bookbub_wave_replay { transform-origin: 6.3px 17px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bookbub_letter, svg.si_bookbub:hover .si_bookbub_letter_replay {
+        animation: si_bookbub_pop 620ms ease-in-out var(--si_bookbub_wait);
+      }
+      .si_bookbub_wave, svg.si_bookbub:hover .si_bookbub_wave_replay {
+        animation: si_bookbub_sweep 660ms ease-in-out var(--si_bookbub_wait);
+      }
+    }
+    @keyframes si_bookbub_pop {
+      0%, 100% { transform: none }
+      13% { transform: translateY(.9px) scale(1.045,.87) }
+      27% { transform: translateY(-1.15px) scale(.935,1.115) }
+      40% { transform: translateY(-2.1px) scale(.97,1.005) }
+      56% { transform: translateY(-.35px) scale(.965,1.05) }
+      65% { transform: translateY(.77px) scale(1.045,.89) }
+      80% { transform: translateY(-.43px) scale(.985,1.04) }
+      92% { transform: translateY(.14px) scale(1.01,.98) }
+    }
+    @keyframes si_bookbub_sweep {
+      0%, 100% { transform: none }
+      16% { transform: translateY(-.45px) rotate(6deg) }
+      34% { transform: translateY(.7px) rotate(-5deg) }
+      54% { transform: translateY(-1.3px) rotate(-9deg) }
+      69% { transform: translateY(.31px) rotate(8deg) }
+      85% { transform: translateY(-.32px) rotate(-3deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bookbub_B">
+      <path clip-rule="evenodd" d="M2.75 5H6.2C8.98 5 10.52 6.38 10.52 8.5C10.52 10.06 9.71 11.12 8.33 11.52C10.14 11.89 11.1 13.06 11.1 14.94C11.1 17.48 9.34 19 6.48 19H2.75C1.97 19 1.5 18.52 1.5 17.75V6.25C1.5 5.48 1.97 5 2.75 5Z
+        M4.44 7.18Q4.06 7.18 4.06 7.56V10.28Q4.06 10.65 4.44 10.65H5.95C7.26 10.65 7.91 9.93 7.91 8.83C7.91 7.72 7.19 7.18 5.9 7.18Z
+        M4.44 12.72Q4.06 12.72 4.06 13.1V16.44Q4.06 16.82 4.44 16.82H6.15C7.67 16.82 8.38 16.01 8.38 14.7C8.38 13.39 7.56 12.72 6.13 12.72Z"/>
+    </clipPath>
+    <path id="si_bookbub_ribbon" fill="#e92159" d="M-2 19.8C1 17.18 3.01 17.02 5.74 16.81C9.17 16.54 10.21 14.38 14 14V24H-2Z"/>
+  </defs>
+  <g class="si_bookbub_first">
+    <g class="si_bookbub_letter">
+      <g class="si_bookbub_letter_replay">
+        <g clip-path="url(#si_bookbub_B)">
+          <rect width="13" height="21" fill="#fa443c"/>
+          <g class="si_bookbub_wave">
+            <g class="si_bookbub_wave_replay"><use href="#si_bookbub_ribbon"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bookbub_second" transform="translate(11.4 0)">
+    <g class="si_bookbub_letter">
+      <g class="si_bookbub_letter_replay">
+        <g clip-path="url(#si_bookbub_B)">
+          <rect width="13" height="21" fill="#fa443c"/>
+          <g class="si_bookbub_wave">
+            <g class="si_bookbub_wave_replay"><use href="#si_bookbub_ribbon"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
