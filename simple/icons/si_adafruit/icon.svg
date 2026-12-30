@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_adafruit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_adafruit_spiral {
+      0%   { transform: rotate(-29deg) scale(.86); }
+      13%  { transform: rotate(-41deg) scale(.94,.79); }
+      48%  { transform: rotate(5deg) scale(1.005,.995); }
+      67%  { transform: rotate(-2.6deg) scale(.987,1.01); }
+      83%  { transform: rotate(.65deg) scale(1.003,.997); }
+      97%,100% { transform: rotate(0) scale(1); }
+    }
+    @keyframes si_adafruit_open {
+      0%   { transform: rotate(-2deg) scale(.97,.87); }
+      18%  { transform: rotate(-9deg) scale(1,.805); }
+      51%  { transform: rotate(3deg) scale(.985,1.028); }
+      70%  { transform: rotate(-1.6deg) scale(1.01,.965); }
+      85%  { transform: rotate(.65deg) scale(1,1.008); }
+      98%,100% { transform: rotate(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_adafruit_hub, svg.si_adafruit:hover .si_adafruit_hub > g {
+        transform-origin: 0 0;
+        animation: si_adafruit_spiral .8s cubic-bezier(.36,0,.27,1);
+      }
+      .si_adafruit_lobe > g, svg.si_adafruit:hover .si_adafruit_lobe > g > g {
+        transform-origin: 0 0;
+        animation: si_adafruit_open 704ms cubic-bezier(.38,0,.3,1) var(--si_adafruit_lag,0ms) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_adafruit_petal" fill-rule="evenodd" d="
+      M0 0
+      C-1.16-1.24-2.97-3.13-2.97-5.15
+      C-2.97-5.99-2.64-6.78-2.31-7.43
+      L-.76-10.49 Q-.52-10.97 0-10.97
+      Q.52-10.97 .76-10.49 L2.31-7.43
+      C2.64-6.78 2.97-5.99 2.97-5.15
+      C2.97-3.13 1.16-1.24 0 0Z
+      M0-1.27
+      C-.47-1.27-.86-2.29-.86-3.12
+      C-.86-3.87-.49-4.48 0-4.48
+      C.49-4.48 .86-3.87 .86-3.12
+      C.86-2.29 .47-1.27 0-1.27Z"/>
+  </defs>
+  <g transform="translate(11.55 12.45)" fill="#06AA7C">
+    <g class="si_adafruit_hub">
+      <g>
+        <circle r=".88"/>
+        <g class="si_adafruit_lobe" transform="rotate(9)">
+          <g><g><use href="#si_adafruit_petal"/></g></g>
+        </g>
+        <g class="si_adafruit_lobe" transform="rotate(153)" style="--si_adafruit_lag:48ms">
+          <g><g><use href="#si_adafruit_petal"/></g></g>
+        </g>
+        <g class="si_adafruit_lobe" transform="rotate(297)" style="--si_adafruit_lag:96ms">
+          <g><g><use href="#si_adafruit_petal"/></g></g>
+        </g>
+        <g class="si_adafruit_lobe" transform="rotate(81)" style="--si_adafruit_lag:24ms" fill="#21C993">
+          <g><g><use href="#si_adafruit_petal"/></g></g>
+        </g>
+        <g class="si_adafruit_lobe" transform="rotate(225)" style="--si_adafruit_lag:72ms" fill="#21C993">
+          <g><g><use href="#si_adafruit_petal"/></g></g>
+        </g>
+        <circle r=".84"/>
+      </g>
+    </g>
+  </g>
+</svg>
