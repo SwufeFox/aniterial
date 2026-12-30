@@ -2047,5 +2047,6 @@ const gallery = {
   "mi_how_to_vote": [2, "how_to_vote"],
   "mi_inventory": [2, "inventory"],
   "mi_inventory_2": [2, "inventory_2"],
-  "mi_turned_in": [2, "turned_in"]
+  "mi_turned_in": [2, "turned_in"],
+  "mi_turned_in_not": [2, "turned_in_not"]
 }
