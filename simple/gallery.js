@@ -607,5 +607,6 @@ const simpleIcons = {
 "si_chocolatey":{"title":"Chocolatey","slug":"chocolatey","hex":"80B5E3","source":"https://chocolatey.org/media-kit","group":5,"jelly":"ExternalLink"},
 "si_chromatic":{"title":"Chromatic","slug":"chromatic","hex":"FC521F","source":"https://www.chromatic.com","group":1,"jelly":"Flame"},
 "si_chromewebstore":{"title":"Chrome Web Store","slug":"chromewebstore","hex":"4285F4","source":"https://chromewebstore.google.com","group":5,"jelly":"Home"},
-"si_chrysler":{"title":"Chrysler","slug":"chrysler","hex":"000000","source":"https://www.stellantis.com/en/brands/chrysler","group":8,"jelly":"Expand"}
+"si_chrysler":{"title":"Chrysler","slug":"chrysler","hex":"000000","source":"https://www.stellantis.com/en/brands/chrysler","group":8,"jelly":"Expand"},
+"si_chupachups":{"title":"Chupa Chups","slug":"chupachups","hex":"CF103E","source":"https://www.chupachups.co.uk","group":1,"jelly":"Like"}
 }
