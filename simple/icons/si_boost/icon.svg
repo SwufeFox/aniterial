@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_boost" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_boost_lift {
+      0%,100% { transform:none }
+      17% { transform:translateY(.69px) scale(1.04,.94) }
+      45% { transform:translateY(-1.07px) rotate(-3deg) scale(.965,1.08) }
+      69% { transform:translateY(.23px) rotate(1deg) scale(1.02,.976) }
+      86% { transform:translateY(-.09px) scale(.994,1.01) }
+    }
+    @keyframes si_boost_fold {
+      0%,100% { transform:none }
+      21% { transform:rotate(-7deg) scale(.87) }
+      49% { transform:rotate(10deg) scale(1.1) }
+      72% { transform:rotate(-4deg) scale(.975) }
+      87% { transform:rotate(1deg) }
+    }
+    @keyframes si_boost_wave {
+      0%,100% { transform:none; opacity:1 }
+      21% { transform:translateY(.17px) scale(.53,.55); opacity:.23 }
+      47% { transform:translateY(-.12px) scale(1.14,1.04); opacity:1 }
+      73% { transform:translateY(.04px) scale(.94,.97) }
+    }
+    @keyframes si_boost_launch {
+      0%,100% { transform:none }
+      16% { transform:translateY(.12px) scale(1.23,.62) }
+      39% { transform:translateY(-.34px) scale(.9,1.12) }
+      61% { transform:translateY(.06px) scale(1.11,.91) }
+      81% { transform:translateY(-.07px) scale(.97,1.04) }
+    }
+    .si_boost_motion,.si_boost_motion > g { transform-origin:var(--si_boost_pivot) }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_boost_motion,svg.si_boost:hover .si_boost_motion > g {
+        animation:var(--si_boost_action) ease-in-out;
+      }
+    }
+  </style>
+  <g class="si_boost_motion" style="--si_boost_pivot:12px 12px;--si_boost_action:si_boost_lift 740ms">
+    <g>
+      <g fill="#ff5929">
+        <g class="si_boost_motion" style="--si_boost_pivot:9px 6px;--si_boost_action:si_boost_fold 660ms 22ms">
+          <g>
+            <path d="M5.74 3.58 11.8 5.4 8.77 7.94 5.16 4.59C4.71 4.17 5.1 3.39 5.74 3.58Z"/>
+          </g>
+        </g>
+        <g class="si_boost_motion" style="--si_boost_pivot:15px 18px;--si_boost_action:si_boost_fold 660ms 82ms">
+          <g>
+            <path d="M18.26 20.42 12.2 18.6 15.23 16.06 18.84 19.41C19.29 19.83 18.9 20.61 18.26 20.42Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#fc8819" d="M8.1 5.58C8.82 4.71 9.89 4.41 11.02 4.64L20.03 6.44C22.43 6.92 23.17 9.62 21.62 11.5L15.9 18.42C15.18 19.29 14.11 19.59 12.98 19.36L3.97 17.56C1.57 17.08 .83 14.38 2.38 12.5Z"/>
+      <g fill="#fff">
+        <g class="si_boost_motion" style="--si_boost_pivot:12px 16.1px;--si_boost_action:si_boost_wave 420ms">
+          <g>
+            <path d="M9.08 14.82C10.8 16.18 13.2 16.18 14.92 14.82 15.23 14.57 15.69 14.85 15.56 15.24 15.04 16.8 13.69 17.55 12 17.55S8.96 16.8 8.44 15.24C8.31 14.85 8.77 14.57 9.08 14.82Z"/>
+          </g>
+        </g>
+        <g class="si_boost_motion" style="--si_boost_pivot:12px 13.25px;--si_boost_action:si_boost_wave 420ms 96ms">
+          <g>
+            <path d="M9.85 12.27C11.13 13.15 12.87 13.15 14.15 12.27 14.45 12.06 14.79 12.33 14.69 12.67 14.34 13.76 13.26 14.31 12 14.31S9.66 13.76 9.31 12.67C9.21 12.33 9.55 12.06 9.85 12.27Z"/>
+          </g>
+        </g>
+        <g class="si_boost_motion" style="--si_boost_pivot:12px 10.53px;--si_boost_action:si_boost_wave 420ms 192ms">
+          <g>
+            <path d="M10.65 9.69C11.5 10.2 12.5 10.2 13.35 9.69 13.57 9.54 13.88 9.76 13.81 10.04 13.59 10.9 12.87 11.42 12 11.42S10.41 10.9 10.19 10.04C10.12 9.76 10.43 9.54 10.65 9.69Z"/>
+          </g>
+        </g>
+        <g class="si_boost_motion" style="--si_boost_pivot:12px 7.34px;--si_boost_action:si_boost_launch 512ms 288ms">
+          <g>
+            <circle cx="12" cy="7.34" r="1.27"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

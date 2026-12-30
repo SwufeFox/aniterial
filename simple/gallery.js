@@ -483,5 +483,6 @@ const simpleIcons = {
 "si_bookingdotcom":{"title":"Booking.com","slug":"bookingdotcom","hex":"003A9A","source":"https://www.bookingholdings.com/media-room","guidelines":"https://www.bookingholdings.com/media-room","group":5,"jelly":"File"},
 "si_bookmeter":{"title":"Bookmeter","slug":"bookmeter","hex":"64BC4B","source":"https://bookmeter.com","group":4,"jelly":"Plan"},
 "si_bookmyshow":{"title":"BookMyShow","slug":"bookmyshow","hex":"C4242B","source":"https://in.bookmyshow.com","group":1,"jelly":"Gift"},
-"si_bookstack":{"title":"BookStack","slug":"bookstack","hex":"0288D1","source":"https://www.bookstackapp.com","group":5,"jelly":"Knowledge"}
+"si_bookstack":{"title":"BookStack","slug":"bookstack","hex":"0288D1","source":"https://www.bookstackapp.com","group":5,"jelly":"Knowledge"},
+"si_boost":{"title":"Boost","slug":"boost","hex":"F7901E","source":"https://www.boostmobile.com","group":2,"jelly":"Priority"}
 }
