@@ -678,5 +678,6 @@ const simpleIcons = {
 "si_codeigniter":{"title":"CodeIgniter","slug":"codeigniter","hex":"EF4223","source":"https://www.codeigniter.com/help/legal","group":1,"jelly":"Flame"},
 "si_codemagic":{"title":"Codemagic","slug":"codemagic","hex":"F45E3F","source":"https://codemagic.io","group":1,"jelly":"Sparkles"},
 "si_codementor":{"title":"Codementor","slug":"codementor","hex":"003648","source":"https://www.codementor.io","group":5,"jelly":"Monitor"},
-"si_codemirror":{"title":"CodeMirror","slug":"codemirror","hex":"D30707","source":"https://github.com/codemirror/CodeMirror/blob/6e7aa65a8bfb64837ae9d082b674b2f5ee056d2c/doc/logo.svg","group":1,"jelly":"Music"}
+"si_codemirror":{"title":"CodeMirror","slug":"codemirror","hex":"D30707","source":"https://github.com/codemirror/CodeMirror/blob/6e7aa65a8bfb64837ae9d082b674b2f5ee056d2c/doc/logo.svg","group":1,"jelly":"Music"},
+"si_codenewbie":{"title":"CodeNewbie","slug":"codenewbie","hex":"9013FE","source":"https://community.codenewbie.org","group":6,"jelly":"Reasoning"}
 }
