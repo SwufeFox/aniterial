@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bata" width="128" height="128" viewBox="0 0 24 24" fill="#fa3859" fill-rule="evenodd">
+  <style>
+    .si_bata_cap { --si_bata_pivot:5px 14.4px; --si_bata_delay:0ms }
+    .si_bata_first { --si_bata_pivot:10.6px 14.4px; --si_bata_delay:80ms }
+    .si_bata_tee { --si_bata_pivot:14.4px 14.4px; --si_bata_delay:160ms }
+    .si_bata_last { --si_bata_pivot:19px 14.4px; --si_bata_delay:240ms }
+    .si_bata_cross { --si_bata_pivot:15.55px 10.55px; --si_bata_delay:280ms }
+    .si_bata_flow, .si_bata_replay { transform-origin:var(--si_bata_pivot) }
+    .si_bata_flow, svg.si_bata:hover .si_bata_replay {
+      animation:si_bata_stride 560ms cubic-bezier(.38,0,.24,1) var(--si_bata_delay)
+    }
+    .si_bata_cross.si_bata_flow, svg.si_bata:hover .si_bata_cross > .si_bata_replay {
+      animation-name:si_bata_flourish; animation-duration:500ms
+    }
+    @keyframes si_bata_stride {
+      0%,100% { transform:none }
+      17% { transform:translateY(.09px) skewX(4deg) scale(1.035,.82) }
+      40% { transform:translateY(-.26px) skewX(-5deg) scale(.985,1.26) }
+      62% { transform:translateY(.06px) skewX(2.5deg) scale(1.02,.9) }
+      81% { transform:skewX(-1deg) scale(.995,1.04) }
+    }
+    @keyframes si_bata_flourish {
+      0%,100% { transform:none }
+      20% { transform:rotate(-9deg) scale(.43,1.12) }
+      46% { transform:translateX(.18px) rotate(5deg) scale(1.15,.96) }
+      69% { transform:rotate(-3deg) scale(.92,1.04) }
+      85% { transform:scaleX(1.03) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_bata_flow, svg.si_bata:hover .si_bata_replay { animation:none !important }
+    }
+  </style>
+  <g class="si_bata_flow si_bata_cap">
+    <g class="si_bata_replay">
+      <path fill="#d91c40" d="M5.06 15.48C6.35 15.48 7.78 14.92 8.9 13.89L8.88 12.43Q8.03 13.1 7.29 13.28Z"/>
+      <path d="M6.4 8.48C7.94 8.48 8.78 9.25 8.4 10.38Q8.13 11.2 7.07 11.64C7.8 11.97 8.09 12.64 7.85 13.44 7.52 14.57 6.2 15.48 5.06 15.48Q4.26 15.48 3.67 15.11C2.79 15.8 1.26 15.41 1.26 14.46 1.26 13.9 1.59 13.5 2.05 13.5 2.58 13.5 2.38 14.18 2.74 14.18Q3.02 14.18 3.32 13.46L4.61 10.22Q4.08 10.47 3.7 10.82C3.1 11.36 2.48 10.69 2.97 10.08 3.67 9.22 5.13 8.48 6.4 8.48ZM5.4 11.21C6.45 11.24 7.38 10.51 7.09 9.87Q6.92 9.43 6.03 9.65ZM4.17 14.23C5.28 14.67 6.51 13.77 6.48 12.88 6.46 12.35 5.91 12.08 4.98 12.21Z"/>
+    </g>
+  </g>
+  <g class="si_bata_flow si_bata_first">
+    <g class="si_bata_replay">
+      <path fill="#d91c40" d="M11.77 15.35Q12.85 15.35 14.13 13.99L14.16 12.45Q13.32 13.54 12.29 13.83Z"/>
+      <path d="M8.04 13.91C8.04 12.28 9.66 10.64 11.04 10.64Q11.63 10.64 11.87 11.03C12.29 10.4 13.18 10.76 12.87 11.5L12.05 13.51C11.86 14 12.02 14.27 12.52 13.99Q13 13.72 13.54 13.02C13.35 14.11 12.52 15.35 11.77 15.35Q10.97 15.35 10.83 14.54Q10.06 15.4 9.23 15.4C8.5 15.4 8.04 14.87 8.04 13.91ZM9.34 13.76C9.34 15.01 11.42 13.39 11.42 12.15 11.42 10.94 9.34 12.44 9.34 13.76Z"/>
+    </g>
+  </g>
+  <g class="si_bata_flow si_bata_tee">
+    <g class="si_bata_replay">
+      <path fill="#d91c40" d="M14.34 15.39Q15.58 15.39 17.04 13.88L17.14 12.42Q16.14 13.55 15.03 13.87Z"/>
+      <path d="M15.31 9.4C15.69 8.54 16.98 8.72 16.62 9.62L15.01 13.55C14.78 14.12 15.03 14.29 15.56 13.98Q16.1 13.66 16.54 13.06C16.14 14.4 15.26 15.39 14.34 15.39 13.53 15.39 13.17 14.7 13.56 13.72Z"/>
+      <g class="si_bata_flow si_bata_cross">
+        <g class="si_bata_replay">
+          <path d="M14.32 10H16.97C17.78 10 17.54 11.1 16.79 11.1H14.14C13.36 11.1 13.56 10 14.32 10Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_bata_flow si_bata_last">
+    <g class="si_bata_replay">
+      <path d="M16.29 13.91C16.29 12.28 17.91 10.64 19.29 10.64Q19.88 10.64 20.12 11.03C20.54 10.4 21.43 10.76 21.12 11.5L20.3 13.51C20.11 14 20.27 14.27 20.77 13.99Q21.28 13.7 21.85 12.98C22.32 12.39 23.04 12.84 22.66 13.54 22.18 14.45 20.99 15.35 20.02 15.35Q19.22 15.35 19.08 14.54Q18.31 15.4 17.48 15.4C16.75 15.4 16.29 14.87 16.29 13.91ZM17.59 13.76C17.59 15.01 19.67 13.39 19.67 12.15 19.67 10.94 17.59 12.44 17.59 13.76Z"/>
+    </g>
+  </g>
+</svg>
