@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_asana" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_asana_top { --si_asana_center: 12px 7px; --si_asana_jump: si_asana_lift }
+    .si_asana_left { --si_asana_center: 6.2px 17px; --si_asana_jump: si_asana_skip }
+    .si_asana_right { --si_asana_center: 17.8px 17px; --si_asana_jump: si_asana_hop }
+    svg.si_asana g { transform-origin: var(--si_asana_center) }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_asana > g, svg.si_asana:hover > g > g {
+        animation: var(--si_asana_jump) .8s ease-in-out;
+      }
+    }
+    @keyframes si_asana_lift {
+      0%, 95%, 100% { transform: none }
+      11% { transform: translateY(.84px) scale(1.15,.81); animation-timing-function: ease-in }
+      19% { transform: translateY(-.7px) scale(.9,1.12); animation-timing-function: ease-out }
+      32% { transform: translateY(-1.78px) scale(1.04,.96); animation-timing-function: ease-in }
+      48% { transform: translateY(-.52px) scale(.93,1.08) }
+      58% { transform: translateY(.63px) scale(1.13,.86) }
+      72% { transform: translateY(-.62px) scale(.96,1.04) }
+      84% { transform: translateY(.16px) scale(1.04,.96) }
+    }
+    @keyframes si_asana_skip {
+      0%, 5%, 86%, 100% { transform: none }
+      17% { transform: translate(-.18px,.73px) scale(1.15,.83); animation-timing-function: ease-in }
+      24% { transform: translate(-.34px,-.94px) scale(.9,1.11); animation-timing-function: ease-out }
+      34% { transform: translate(-.64px,-2.1px) scale(1.03,.97); animation-timing-function: ease-in }
+      46% { transform: translate(-.29px,-.62px) scale(.92,1.09) }
+      53% { transform: translate(-.12px,.68px) scale(1.14,.85) }
+      65% { transform: translateY(-.56px) scale(.96,1.04) }
+      75% { transform: translateY(.16px) scale(1.04,.96) }
+    }
+    @keyframes si_asana_hop {
+      0%, 11%, 98%, 100% { transform: none }
+      23% { transform: translate(.16px,.67px) scale(1.13,.85); animation-timing-function: ease-in }
+      31% { transform: translate(.36px,-.83px) scale(.92,1.09); animation-timing-function: ease-out }
+      41% { transform: translate(.66px,-1.97px) scale(1.03,.97); animation-timing-function: ease-in }
+      53% { transform: translate(.32px,-.5px) scale(.93,1.07) }
+      60% { transform: translate(.16px,.76px) scale(1.15,.83) }
+      74% { transform: translate(.12px,-.8px) scale(.95,1.05) }
+      86% { transform: translateY(.22px) scale(1.05,.95) }
+    }
+  </style>
+  <g class="si_asana_top">
+    <g><circle cx="12" cy="7" r="4.45" fill="#ff496f"/></g>
+  </g>
+  <g class="si_asana_left">
+    <g><circle cx="6.2" cy="17" r="4.45" fill="#ff504f"/></g>
+  </g>
+  <g class="si_asana_right">
+    <g><circle cx="17.8" cy="17" r="4.45" fill="#ff504f"/></g>
+  </g>
+</svg>

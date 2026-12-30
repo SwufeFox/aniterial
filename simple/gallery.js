@@ -328,5 +328,6 @@ const simpleIcons = {
 "si_artixlinux":{"title":"Artix Linux","slug":"artixlinux","hex":"10A0CC","source":"https://gitea.artixlinux.org/artix/artwork/src/commit/256432e3d06b3e9024bfd6912768e80281ea3746/icons/logo-gray.svg","group":5,"jelly":"Share"},
 "si_artstation":{"title":"ArtStation","slug":"artstation","hex":"13AFF0","source":"https://www.artstation.com/about/logo","group":5,"jelly":"Send"},
 "si_arxiv":{"title":"arXiv","slug":"arxiv","hex":"B31B1B","source":"https://arxiv.org","guidelines":"https://arxiv.org/about/brand","group":1,"jelly":"Close"},
-"si_asahilinux":{"title":"Asahi Linux","slug":"asahilinux","hex":"A61200","source":"https://github.com/AsahiLinux/artwork/blob/292637c9658c1491ddc1128fb6134aec01d904dd/logos/svg/AsahiLinux_logomark_mono.svg","group":1,"jelly":"Flame"}
+"si_asahilinux":{"title":"Asahi Linux","slug":"asahilinux","hex":"A61200","source":"https://github.com/AsahiLinux/artwork/blob/292637c9658c1491ddc1128fb6134aec01d904dd/logos/svg/AsahiLinux_logomark_mono.svg","group":1,"jelly":"Flame"},
+"si_asana":{"title":"Asana","slug":"asana","hex":"F06A6A","source":"https://asana.com/brand","guidelines":"https://asana.com/brand","group":1,"jelly":"Group"}
 }
