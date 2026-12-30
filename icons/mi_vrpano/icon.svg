@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_vrpano" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_vrpano_panel, .mi_vrpano_rim, .mi_vrpano_peaks {
+        transform-origin: 12px 12px;
+        animation: .8s cubic-bezier(.4,0,.28,1);
+      }
+      .mi_vrpano_panel { animation-name: mi_vrpano_flex }
+      .mi_vrpano_rim { animation-name: mi_vrpano_lift }
+      .mi_vrpano_peaks { animation-name: mi_vrpano_pan }
+      svg.mi_vrpano:hover .mi_vrpano_panel { animation-name: mi_vrpano_flexAgain }
+      svg.mi_vrpano:hover .mi_vrpano_rim { animation-name: mi_vrpano_liftAgain }
+      svg.mi_vrpano:hover .mi_vrpano_peaks { animation-name: mi_vrpano_panAgain }
+    }
+    @keyframes mi_vrpano_pan {
+      18% { transform: translate(-2.6px,.07px) rotate(-3deg) scale(.91,1.04) }
+      49% { transform: translate(2.8px,.09px) rotate(3deg) scale(.89,1.05) }
+      72% { transform: translateX(-.65px) scale(1.035,.96) }
+      88% { transform: translateX(.18px) }
+    }
+    @keyframes mi_vrpano_panAgain {
+      18% { transform: translate(-2.6px,.07px) rotate(-3deg) scale(.91,1.04) }
+      49% { transform: translate(2.8px,.09px) rotate(3deg) scale(.89,1.05) }
+      72% { transform: translateX(-.65px) scale(1.035,.96) }
+      88% { transform: translateX(.18px) }
+    }
+    @keyframes mi_vrpano_flex {
+      24% { transform: translateX(.32px) skewY(1.8deg) scale(.96,1.04) }
+      55% { transform: translateX(-.29px) skewY(-2deg) scale(1.05,.94) }
+      78% { transform: translateX(.09px) skewY(.5deg) scale(.985,1.02) }
+    }
+    @keyframes mi_vrpano_flexAgain {
+      24% { transform: translateX(.32px) skewY(1.8deg) scale(.96,1.04) }
+      55% { transform: translateX(-.29px) skewY(-2deg) scale(1.05,.94) }
+      78% { transform: translateX(.09px) skewY(.5deg) scale(.985,1.02) }
+    }
+    @keyframes mi_vrpano_lift {
+      30% { transform: translateY(-.34px) }
+      61% { transform: translateY(.51px) }
+      84% { transform: translateY(-.12px) }
+    }
+    @keyframes mi_vrpano_liftAgain {
+      30% { transform: translateY(-.34px) }
+      61% { transform: translateY(.51px) }
+      84% { transform: translateY(-.12px) }
+    }
+  </style>
+  <g class="mi_vrpano_panel">
+    <g class="mi_vrpano_rim" fill="#009F70">
+      <path d="M1.75 16H22.25V18.45C22.25 19.71 21.1 20.49 19.88 20.07Q12 17.36 4.12 20.07C2.9 20.49 1.75 19.71 1.75 18.45Z"/>
+    </g>
+    <path fill="#22CA91" d="M1.75 5.64C1.75 4.38 2.9 3.6 4.12 4.02Q12 6.73 19.88 4.02C21.1 3.6 22.25 4.38 22.25 5.64V17.3C22.25 18.56 21.1 19.34 19.88 18.92Q12 16.21 4.12 18.92C2.9 19.34 1.75 18.56 1.75 17.3Z"/>
+    <g class="mi_vrpano_peaks" fill="#fff">
+      <path d="M6.12 13.96 8.43 11.17Q9.12 10.31 9.84 11.15L11.16 12.7 13.3 10.04Q14.08 9.06 14.88 10.04L17.9 13.9C18.32 14.44 17.99 15.11 17.24 15.04Q12 14.47 6.76 15.04C6 15.11 5.69 14.48 6.12 13.96Z"/>
+    </g>
+  </g>
+</svg>
