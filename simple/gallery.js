@@ -476,5 +476,6 @@ const simpleIcons = {
 "si_boat":{"title":"boAt","slug":"boat","hex":"E20722","source":"https://www.boat-lifestyle.com","group":1,"jelly":"Location"},
 "si_boehringeringelheim":{"title":"Boehringer Ingelheim","slug":"boehringeringelheim","hex":"00E47C","source":"https://www.boehringer-ingelheim.com","guidelines":"https://brand.boehringer-ingelheim.com","group":4,"jelly":"Activity"},
 "si_boeing":{"title":"Boeing","slug":"boeing","hex":"1D439C","source":"https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg","group":5,"jelly":"Share"},
-"si_bohemiainteractive":{"title":"Bohemia Interactive","slug":"bohemiainteractive","hex":"6BA539","source":"https://www.bohemia.net/press","group":4,"jelly":"Status"}
+"si_bohemiainteractive":{"title":"Bohemia Interactive","slug":"bohemiainteractive","hex":"6BA539","source":"https://www.bohemia.net/press","group":4,"jelly":"Status"},
+"si_bombardier":{"title":"Bombardier","slug":"bombardier","hex":"000000","source":"https://bombardier.com","guidelines":"https://bombardier.com/en/trademarks","group":8,"jelly":"Workflow"}
 }

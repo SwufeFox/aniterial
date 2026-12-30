@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bombardier" width="128" height="128" viewBox="0 0 24 24" fill="#977CFF">
+  <style>
+    @keyframes si_bombardier_fly {
+      0%,100% { transform: none }
+      24% { transform: translateX(-.35px) scale(.77,1.04) }
+      49% { transform: translateX(3.15px) scale(.83,.8) }
+      69% { transform: translateX(.5px) scale(.94,1.03) }
+      85% { transform: translateX(.28px) scale(.99,.98) }
+    }
+    @keyframes si_bombardier_wind {
+      0%,100% { transform: none }
+      27% { transform: translate(.8px,.16px) }
+      56% { transform: translate(-2.7px,-.28px) }
+      77% { transform: translate(.5px,.1px) }
+    }
+    .si_bombardier_play,.si_bombardier_replay { transform-origin: 0px 2px }
+    .si_bombardier_foil { --si_bombardier_move: si_bombardier_wind 660ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bombardier_play,svg.si_bombardier:hover .si_bombardier_replay {
+        animation: var(--si_bombardier_move,si_bombardier_fly 620ms) var(--si_bombardier_delay) cubic-bezier(.38,0,.22,1);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bombardier_blade">
+      <path d="M.56 0H8.31C11.57 0 12.97.7 14.82 2.28L16.25 3.49C16.56 3.76 16.34 4.08 15.98 3.94C14.55 3.38 13.38 3.21 11.62 3.21H6.52C3.95 3.21 2.57 2.75 1.03 1.47L.23.78C-.15.44-.03 0 .56 0Z"/>
+    </clipPath>
+    <path id="si_bombardier_base" fill="#7049ED" d="M-1-1H18V5H-1Z"/>
+    <path id="si_bombardier_upper" d="M-5-2H23V5.4Q19 5.38 16.35 3.78C10.37-.21 5.01 3.56.23.78Q-2-.4-5-.2Z"/>
+    <path id="si_bombardier_lower" d="M-5 7H23V5.9Q19.5 5.5 16.35 3.76C10.1.32 4.77 3.32.08.51Q-2-.51-5-.21Z"/>
+  </defs>
+  <g transform="translate(1.5 1.76)" style="--si_bombardier_delay:100ms">
+    <g class="si_bombardier_play">
+      <g class="si_bombardier_replay" clip-path="url(#si_bombardier_blade)">
+        <use href="#si_bombardier_base"/>
+        <g class="si_bombardier_foil si_bombardier_play">
+          <use class="si_bombardier_replay" href="#si_bombardier_upper"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(6.1 7.23)" style="--si_bombardier_delay:0ms">
+    <g class="si_bombardier_play">
+      <g class="si_bombardier_replay" clip-path="url(#si_bombardier_blade)">
+        <use href="#si_bombardier_base"/>
+        <g class="si_bombardier_foil si_bombardier_play">
+          <use class="si_bombardier_replay" href="#si_bombardier_upper"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(6.1 16.77) scale(1 -1)" style="--si_bombardier_delay:40ms">
+    <g class="si_bombardier_play">
+      <g class="si_bombardier_replay" clip-path="url(#si_bombardier_blade)">
+        <use href="#si_bombardier_base"/>
+        <g class="si_bombardier_foil si_bombardier_play">
+          <use class="si_bombardier_replay" href="#si_bombardier_lower"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(1.5 22.24) scale(1 -1)" style="--si_bombardier_delay:140ms">
+    <g class="si_bombardier_play">
+      <g class="si_bombardier_replay" clip-path="url(#si_bombardier_blade)">
+        <use href="#si_bombardier_base"/>
+        <g class="si_bombardier_foil si_bombardier_play">
+          <use class="si_bombardier_replay" href="#si_bombardier_lower"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
