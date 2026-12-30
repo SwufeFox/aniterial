@@ -772,5 +772,6 @@ const simpleIcons = {
 "si_cssmodules":{"title":"CSS Modules","slug":"cssmodules","hex":"000000","source":"https://github.com/css-modules/logos/blob/32e4717062e4328ed861fa92d5d9cfd47859362f/css-modules-logo.svg","group":8,"jelly":"File"},
 "si_csswizardry":{"title":"CSS Wizardry","slug":"csswizardry","hex":"F43059","source":"https://csswizardry.com","group":1,"jelly":"Music"},
 "si_cts":{"title":"CTS","slug":"cts","hex":"E53236","source":"https://commons.wikimedia.org/wiki/File:Logo_Compagnie_des_transports_strasbourgeois.svg","aliases":{"aka":["Compagnie des Transports Strasbourgeois"]},"group":1,"jelly":"Like"},
-"si_cucumber":{"title":"Cucumber","slug":"cucumber","hex":"23D96C","source":"https://cucumber.io","group":4,"jelly":"Sprout"}
+"si_cucumber":{"title":"Cucumber","slug":"cucumber","hex":"23D96C","source":"https://cucumber.io","group":4,"jelly":"Sprout"},
+"si_cultura":{"title":"Cultura","slug":"cultura","hex":"1D2C54","source":"https://www.cultura.com","group":5,"jelly":"Knowledge"}
 }
