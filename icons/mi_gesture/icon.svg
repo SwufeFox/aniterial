@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_gesture" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_gesture_spring {
+      0% { transform: scale(.91,1.04) }
+      23% { transform: scale(1.04,.94) }
+      41% { transform: scale(.98,1.025) }
+      54% { transform: scale(1.035,.96) }
+      66% { transform: scale(.964,1.045) }
+      76% { transform: scale(1.033,.963) }
+      86% { transform: scale(.99,1.014) }
+      96%,100% { transform: scale(1) }
+    }
+    @keyframes mi_gesture_sweep {
+      0% { stroke-dashoffset: 100 }
+      12% { stroke-dashoffset: 79 }
+      24% { stroke-dashoffset: 45 }
+      37% { stroke-dashoffset: 14 }
+      43%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_gesture_loop {
+      0%,42% { stroke-dashoffset: 102 }
+      54% { stroke-dashoffset: 54 }
+      66%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_gesture_flick {
+      0%,65% { stroke-dashoffset: 102; transform: rotate(12deg) }
+      74% { stroke-dashoffset: 0; transform: rotate(-22deg) scaleX(1.1) }
+      83% { transform: rotate(9deg) scaleX(.94) }
+      91% { transform: rotate(-4deg) }
+      98%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes mi_gesture_overlap {
+      0%,61% { transform: scale(0) }
+      70% { transform: scale(1.08) }
+      80% { transform: scale(.91) }
+      92%,100% { transform: scale(1) }
+    }
+    .mi_gesture_paper { --mi_gesture_action: mi_gesture_spring; transform-origin: 12px 12px }
+    .mi_gesture_arch { --mi_gesture_action: mi_gesture_sweep; animation-timing-function: linear }
+    .mi_gesture_curl { --mi_gesture_action: mi_gesture_loop; animation-timing-function: linear }
+    .mi_gesture_exit { --mi_gesture_action: mi_gesture_flick; transform-origin: 17.75px 12.85px }
+    .mi_gesture_cross { --mi_gesture_action: mi_gesture_overlap; transform-origin: 17.65px 13px }
+    .mi_gesture_auto, svg.mi_gesture:hover .mi_gesture_replay {
+      animation-name: var(--mi_gesture_action);
+      animation-duration: .8s;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mi_gesture_auto, svg.mi_gesture:hover .mi_gesture_replay { animation: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_gesture_paper mi_gesture_auto">
+    <g class="mi_gesture_paper mi_gesture_replay">
+      <g fill="none" stroke="#FF4769" stroke-width="2.76" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 105">
+        <g class="mi_gesture_arch mi_gesture_auto">
+          <g class="mi_gesture_arch mi_gesture_replay">
+            <path pathLength="100" d="M3.45 4.95
+              C4.46 3.78 5.36 3.05 6.37 3.05
+              C7.54 3.05 8 4.14 7.46 5.59
+              C6.47 8.25 3.15 11.05 3.15 13.74
+              C3.15 15.08 3.92 15.9 5.15 15.9
+              C7.94 15.9 10.93 8.12 14.57 8.12
+              C17.34 8.12 17.95 10.15 17.75 12.85"/>
+          </g>
+        </g>
+        <g class="mi_gesture_curl mi_gesture_auto">
+          <g class="mi_gesture_curl mi_gesture_replay">
+            <path pathLength="100" d="M17.75 12.85
+              C17.45 16.9 15.63 20.95 12.52 20.95
+              C10.95 20.95 9.94 19.92 9.94 18.51
+              C9.94 15.86 13.85 13.42 17.75 12.85"/>
+          </g>
+        </g>
+        <g class="mi_gesture_exit mi_gesture_auto">
+          <g class="mi_gesture_exit mi_gesture_replay">
+            <path pathLength="100" d="M17.75 12.85 Q19.12 12.65 20.85 12.65"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_gesture_cross mi_gesture_auto">
+        <g class="mi_gesture_cross mi_gesture_replay">
+          <path fill="#D92355" d="M16.15 14.56 C16.34 12.71 17.26 11.74 19.13 11.35 C18.98 13.25 18.07 14.12 16.15 14.56Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

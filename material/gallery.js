@@ -2088,5 +2088,6 @@ const gallery = {
   "mi_plus_one": [1, "plus_one"],
   "mi_add_alert": [1, "add_alert"],
   "mi_add_to_drive": [2, "add_to_drive"],
-  "mi_ads_click": [1, "ads_click"]
+  "mi_ads_click": [1, "ads_click"],
+  "mi_gesture": [1, "gesture"]
 }
