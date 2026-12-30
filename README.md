@@ -23,22 +23,25 @@ Search the gallery by a Material Icons name such as [`notifications`](https://an
 
 For brand artwork, switch to [Simple Icons](https://aniterial.kfcv50.today/?library=simple). Search by name, alias, or hex color, then open a result such as [Figma](https://aniterial.kfcv50.today/?library=simple&icon=figma) to see its source and usage guidelines.
 
-To try the bell from your terminal, run this in the same directory as your HTML file.
+To try the bell, download both versions to the same directory as your HTML file.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/mizorewww/aniterial/main/icons/Bell/icon.svg -o bell.svg
+curl -fsSL https://raw.githubusercontent.com/mizorewww/aniterial/main/icons/Bell/icon.png -o bell.png
 ```
 
 ## Usage
 
-Add the file to your page like any other image. The animation runs once on load. All paths and CSS live inside the SVG, so it works without JavaScript or a framework.
+Use `<picture>` to show a still image when the viewer prefers reduced motion. Otherwise, the SVG plays once on load. All paths and CSS live inside the SVG, so it works without JavaScript or a framework.
 
 ```html
-<img src="bell.svg" width="32" height="32" alt="Notifications">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="bell.png">
+  <img src="bell.svg" width="32" height="32" alt="Notifications">
+</picture>
 ```
 
-- **Hover replay** — Paste the contents of `bell.svg` directly into your HTML so the SVG can respond to `:hover`.
-- **Reduced motion** — The SVG shows its resting pose when the viewer enables `prefers-reduced-motion`.
+- **Hover replay** — Paste the contents of `bell.svg` directly into your HTML. The inline SVG responds to `:hover` and respects `prefers-reduced-motion` through its own CSS.
 - **Static images** — Use the PNG in documents, email, or any context where you want a still image.
 
 ## Explore the collection
