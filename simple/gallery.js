@@ -292,5 +292,6 @@ const simpleIcons = {
 "si_apostrophe":{"title":"Apostrophe","slug":"apostrophe","hex":"6236FF","source":"https://github.com/apostrophecms/apostrophe/blob/a7fcc6b13831302e27f79a6fcaaf58e3a40517df/logo.svg","group":5,"jelly":"Prompt"},
 "si_appstore":{"title":"App Store","slug":"appstore","hex":"0D96F6","source":"https://developer.apple.com/app-store","group":5,"jelly":"Play"},
 "si_appgallery":{"title":"AppGallery","slug":"appgallery","hex":"FF0000","source":"https://appgallery.huawei.com","aliases":{"aka":["HUAWEI AppGallery"]},"group":1,"jelly":"Gift"},
-"si_appian":{"title":"Appian","slug":"appian","hex":"2322F0","source":"https://appian.com","guidelines":"https://assets.appian.com/uploads/assets/Appian_BrandGuidelines_Newsroom.pdf","group":5,"jelly":"Send"}
+"si_appian":{"title":"Appian","slug":"appian","hex":"2322F0","source":"https://appian.com","guidelines":"https://assets.appian.com/uploads/assets/Appian_BrandGuidelines_Newsroom.pdf","group":5,"jelly":"Send"},
+"si_appimage":{"title":"AppImage","slug":"appimage","hex":"739FB9","source":"https://appimage.org","group":5,"jelly":"Gem"}
 }
