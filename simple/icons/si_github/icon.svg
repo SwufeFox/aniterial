@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_github" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_github_hub { transform-origin:12px 12px; --si_github_move:si_github_bounce }
+    .si_github_branch { --si_github_move:si_github_fork }
+    .si_github_source { transform-origin:16.25px 7.45px; --si_github_move:si_github_pop }
+    .si_github_arc { --si_github_move:si_github_draw }
+    .si_github_tip { transform-origin:11.5px 11.05px; --si_github_move:si_github_merge }
+    .si_github_target { transform-origin:7.75px 17px; --si_github_move:si_github_catch }
+    .si_github_play, svg.si_github:hover .si_github_replay {
+      animation:var(--si_github_move) .8s ease-in-out;
+    }
+    @keyframes si_github_bounce {
+      0%,49%,100% { transform:none }
+      12% { transform:scale(1.04,.93) }
+      27% { transform:scale(.97,1.045) }
+      69% { transform:translateX(-.3px) scale(.95,1.04) }
+      83% { transform:translateX(.1px) scale(1.025,.985) }
+    }
+    @keyframes si_github_fork {
+      0%,5% { stroke-dashoffset:102 }
+      26%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_github_pop {
+      0%,16% { transform:scale(0) }
+      27% { transform:scale(1.23,.94) }
+      36% { transform:scale(.88,1.1) }
+      49%,100% { transform:none }
+    }
+    @keyframes si_github_draw {
+      0%,26% { stroke-dashoffset:103; animation-timing-function:linear }
+      64%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_github_merge {
+      0%,26% { transform:rotate(-127deg); opacity:0; animation-timing-function:linear }
+      33% { transform:rotate(-104deg); opacity:1; animation-timing-function:linear }
+      64% { transform:rotate(0deg) }
+      69% { transform:rotate(6deg) }
+      81% { transform:rotate(-3deg) }
+      96%,100% { transform:none }
+    }
+    @keyframes si_github_catch {
+      0%,60%,100% { transform:none }
+      69% { transform:translateX(-.36px) scale(.83,1.23) }
+      81% { transform:translateX(.08px) scale(1.16,.9) }
+      92% { transform:scale(.97,1.04) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_github_play, svg.si_github:hover .si_github_replay { animation:none }
+    }
+  </style>
+  <g class="si_github_hub si_github_play">
+    <g class="si_github_hub si_github_replay">
+      <circle cx="12" cy="12" r="10.45" fill="#211858"/>
+      <g fill="#fff">
+        <path d="M7.75 7V17" stroke="#fff" stroke-width="1.95"/>
+        <circle cx="7.75" cy="7" r="2.17"/>
+        <g class="si_github_target si_github_play">
+          <g class="si_github_target si_github_replay">
+            <circle cx="7.75" cy="17" r="2.17"/>
+          </g>
+        </g>
+        <g class="si_github_branch si_github_play">
+          <g class="si_github_branch si_github_replay">
+            <path d="M7.75 13.15C9.15 9.72 14.65 12.3 16.25 7.45" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" pathLength="100" stroke-dasharray="102"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#ff4669">
+        <g class="si_github_arc si_github_play">
+          <g class="si_github_arc si_github_replay">
+            <path d="M16.25 7.45A5.95 5.95 0 0 1 11.5 17" fill="none" stroke="#ff4669" stroke-width="1.88" stroke-linecap="round" pathLength="100" stroke-dasharray="102 106"/>
+          </g>
+        </g>
+        <g class="si_github_source si_github_play">
+          <g class="si_github_source si_github_replay">
+            <circle cx="16.25" cy="7.45" r="2.2"/>
+          </g>
+        </g>
+        <g class="si_github_tip si_github_play">
+          <g class="si_github_tip si_github_replay">
+            <path d="M9.16 16.46 11.61 14.84C12.06 14.54 12.65 14.84 12.65 15.39V18.61C12.65 19.16 12.06 19.46 11.61 19.16L9.16 17.54C8.77 17.28 8.77 16.72 9.16 16.46Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
