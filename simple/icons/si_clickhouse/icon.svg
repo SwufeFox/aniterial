@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_clickhouse" width="128" height="128" viewBox="0 0 24 24" fill="#FA9000">
+  <style>
+    @keyframes si_clickhouse_pulse {
+      0%, 100% { transform: scale(1) }
+      21% { transform: scale(1.07,.69) }
+      44% { transform: scale(.955,1.105) }
+      65% { transform: scale(1.02,.945) }
+      84% { transform: scale(.99,1.018) }
+    }
+    @keyframes si_clickhouse_level {
+      0%, 100% { transform: scaleY(1) }
+      26% { transform: scaleY(.555) }
+      53% { transform: scaleY(1.04) }
+      74% { transform: scaleY(.957) }
+    }
+    @keyframes si_clickhouse_strike {
+      0%, 100% { transform: translateY(0) scale(1) }
+      14% { transform: translateY(.55px) scale(1.1,.79) }
+      36% { transform: translateY(-2px) scale(.92,1.61) }
+      60% { transform: translateY(.77px) scale(1.1,.8) }
+      78% { transform: translateY(-.32px) scale(.97,1.13) }
+      91% { transform: translateY(.09px) scale(1.01,.97) }
+    }
+    .si_clickhouse_bar {
+      --si_clickhouse_motion: si_clickhouse_pulse 480ms;
+      transform-origin: 0 12px;
+    }
+    .si_clickhouse_face {
+      --si_clickhouse_motion: si_clickhouse_level 480ms;
+      transform-origin: 0 2.65px;
+      fill: #FFC805;
+    }
+    .si_clickhouse_mark {
+      --si_clickhouse_motion: si_clickhouse_strike 425ms;
+      transform-origin: 0 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_clickhouse_auto, svg.si_clickhouse:hover .si_clickhouse_replay {
+        animation: var(--si_clickhouse_motion) cubic-bezier(.35,0,.28,1) var(--si_clickhouse_delay,0ms);
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_clickhouse_base" d="M-1.4 8H1.4V20.2C1.4 20.94.99 21.35.25 21.35H-.25C-.99 21.35-1.4 20.94-1.4 20.2Z"/>
+    <path id="si_clickhouse_top" d="M-1.4 3.8C-1.4 3.06-.99 2.65-.25 2.65H.25C.99 2.65 1.4 3.06 1.4 3.8V18.9C1.12 19.26.66 19.38 0 19.38S-1.12 19.26-1.4 18.9Z"/>
+  </defs>
+  <g transform="translate(3 0)">
+    <g class="si_clickhouse_bar si_clickhouse_auto">
+      <g class="si_clickhouse_bar si_clickhouse_replay">
+        <use href="#si_clickhouse_base"/>
+        <g class="si_clickhouse_face si_clickhouse_auto">
+          <g class="si_clickhouse_face si_clickhouse_replay"><use href="#si_clickhouse_top"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(7.5 0)" style="--si_clickhouse_delay:90ms">
+    <g class="si_clickhouse_bar si_clickhouse_auto">
+      <g class="si_clickhouse_bar si_clickhouse_replay">
+        <use href="#si_clickhouse_base"/>
+        <g class="si_clickhouse_face si_clickhouse_auto">
+          <g class="si_clickhouse_face si_clickhouse_replay"><use href="#si_clickhouse_top"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(12 0)" style="--si_clickhouse_delay:180ms">
+    <g class="si_clickhouse_bar si_clickhouse_auto">
+      <g class="si_clickhouse_bar si_clickhouse_replay">
+        <use href="#si_clickhouse_base"/>
+        <g class="si_clickhouse_face si_clickhouse_auto">
+          <g class="si_clickhouse_face si_clickhouse_replay"><use href="#si_clickhouse_top"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(16.5 0)" style="--si_clickhouse_delay:270ms">
+    <g class="si_clickhouse_bar si_clickhouse_auto">
+      <g class="si_clickhouse_bar si_clickhouse_replay">
+        <use href="#si_clickhouse_base"/>
+        <g class="si_clickhouse_face si_clickhouse_auto">
+          <g class="si_clickhouse_face si_clickhouse_replay"><use href="#si_clickhouse_top"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(21 0)" style="--si_clickhouse_delay:375ms">
+    <g class="si_clickhouse_mark si_clickhouse_auto">
+      <g class="si_clickhouse_mark si_clickhouse_replay">
+        <path d="M-1.4 11.9H1.4V12.85C1.4 13.59.99 14 .25 14H-.25C-.99 14-1.4 13.59-1.4 12.85Z"/>
+        <path fill="#FFC805" d="M-1.4 11.15C-1.4 10.41-.99 10-.25 10H.25C.99 10 1.4 10.41 1.4 11.15V12.53C1.12 12.83.66 12.94 0 12.94S-1.12 12.83-1.4 12.53Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
