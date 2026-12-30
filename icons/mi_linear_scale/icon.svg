@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_linear_scale" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    @keyframes mi_linear_scale_slide {
+      0%,94%,100% { transform: translateX(0) scale(1); }
+      9% { transform: translateX(.26px) scale(1.03,.96); }
+      32% { transform: translateX(-3.65px) scale(.85,1.14); }
+      56% { transform: translateX(.88px) scale(.93,1.07); }
+      71% { transform: translateX(-.52px) scale(1.05,.96); }
+      83% { transform: translateX(.18px) scale(.98,1.02); }
+    }
+    @keyframes mi_linear_scale_extend {
+      0%,94%,100% { transform: scale(1); }
+      9% { transform: scale(1.02,.98); }
+      32% { transform: scale(.64,1.12); }
+      56% { transform: scale(1.13,.91); }
+      71% { transform: scale(.92,1.04); }
+      83% { transform: scale(1.03,.98); }
+    }
+    @keyframes mi_linear_scale_recoil {
+      0%,16%,97%,100% { transform: translateX(0) scale(1); }
+      39% { transform: translateX(-.62px) scale(.88,1.15); }
+      62% { transform: translateX(.58px) scale(1.12,.9); }
+      77% { transform: translateX(-.24px) scale(.94,1.06); }
+      88% { transform: translateX(.09px) scale(1.02,.98); }
+    }
+    .mi_linear_scale_track { --mi_linear_scale_motion: mi_linear_scale_extend; }
+    .mi_linear_scale_dot { --mi_linear_scale_motion: mi_linear_scale_recoil; }
+    .mi_linear_scale_ring { --mi_linear_scale_motion: mi_linear_scale_slide; }
+    svg.mi_linear_scale > g, svg.mi_linear_scale > g > g { transform-origin: 4.25px 12px; }
+    svg.mi_linear_scale > .mi_linear_scale_ring, svg.mi_linear_scale > .mi_linear_scale_ring > g {
+      transform-origin: 17px 12px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_linear_scale > g, svg.mi_linear_scale:hover > g > g {
+        animation: var(--mi_linear_scale_motion) .8s cubic-bezier(.38,0,.25,1);
+      }
+    }
+  </style>
+  <g class="mi_linear_scale_track">
+    <g>
+      <rect x="4.25" y="10.8" width="8.75" height="2.4" rx="1.2" fill="#734BE6"/>
+    </g>
+  </g>
+  <g class="mi_linear_scale_dot">
+    <g>
+      <circle cx="4.25" cy="12" r="2.55"/>
+    </g>
+  </g>
+  <g class="mi_linear_scale_ring">
+    <g>
+      <circle cx="17" cy="12" r="4" fill="none" stroke="#977AFF" stroke-width="2.25"/>
+    </g>
+  </g>
+</svg>
