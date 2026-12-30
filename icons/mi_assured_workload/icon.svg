@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_assured_workload" width="128" height="128" viewBox="0 0 24 24" fill="#22CA91">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_assured_workload_piece {
+        animation: var(--cue) cubic-bezier(.31,.03,.3,1) backwards;
+      }
+      svg.mi_assured_workload:hover .mi_assured_workload_piece > g {
+        transform-origin: inherit;
+        animation: inherit;
+      }
+    }
+    @keyframes mi_assured_workload_base {
+      0% { transform: scale(.24,.66); }
+      15% { transform: scale(1.055,.88); }
+      24% { transform: scale(.97,1.08); }
+      33%,100% { transform: scale(1); }
+    }
+    @keyframes mi_assured_workload_raise {
+      0% { transform: scale(.74,.08); opacity: 0; }
+      9% { opacity: 1; }
+      23% { transform: scale(.94,1.075); }
+      33% { transform: scale(1.09,.91); }
+      43% { transform: scale(.98,1.025); }
+      52%,100% { transform: scale(1); }
+    }
+    @keyframes mi_assured_workload_roof {
+      0%,13% { transform: translateY(-.42px) scale(.54,.7); opacity: 0; }
+      31% { transform: translateY(-.42px) scale(.98,1); opacity: 1; }
+      43% { transform: translateY(.3px) scale(1.037,.88); }
+      53% { transform: translateY(-.08px) scale(.99,1.04); }
+      65%,100% { transform: none; }
+    }
+    @keyframes mi_assured_workload_stamp {
+      0%,36% { transform: translateY(-.8px) rotate(-16deg) scale(.22); opacity: 0; }
+      51% { transform: translateY(0) rotate(4deg) scale(.97,.99); opacity: 1; }
+      60% { transform: translateY(.37px) rotate(0) scale(1.085,.89); }
+      70% { transform: translateY(0) scale(.965,1.02); }
+      80% { transform: scale(1.02,.98); }
+      90%,100% { transform: none; }
+    }
+    @keyframes mi_assured_workload_check {
+      0%,58% { stroke-dashoffset: 7; opacity: 0; }
+      63% { opacity: 1; }
+      72% { stroke-dashoffset: 5.1; transform: scale(.94); }
+      85% { stroke-dashoffset: 0; transform: scale(1.08); }
+      96%,100% { stroke-dashoffset: 0; transform: none; }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_base 800ms;transform-origin:7.35px 20.3px">
+    <g><rect x="1.6" y="19.1" width="11.5" height="2.4" rx="1.2"/></g>
+  </g>
+  <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_raise 750ms 50ms;transform-origin:5.45px 17.65px">
+    <g><rect x="4" y="9.4" width="2.9" height="8.25" rx="1.36"/></g>
+  </g>
+  <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_raise 710ms 90ms;transform-origin:11.3px 17.65px">
+    <g><rect x="9.85" y="9.4" width="2.9" height="8.25" rx="1.36"/></g>
+  </g>
+  <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_raise 670ms 130ms;transform-origin:17.15px 12.16px">
+    <g><rect x="15.7" y="9.4" width="2.9" height="2.76" rx="1.15"/></g>
+  </g>
+  <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_roof 800ms;transform-origin:11.3px 7.95px">
+    <g>
+      <path d="M10.17 1.86Q11.3 1.27 12.43 1.86L20.33 5.83C21.39 6.36 21.03 7.95 19.85 7.95H2.75C1.57 7.95 1.21 6.36 2.27 5.83Z"/>
+    </g>
+  </g>
+  <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_stamp 800ms;transform-origin:18.45px 18px">
+    <g>
+      <path fill="#00985D" d="M17.8 13.57Q18.45 13.28 19.1 13.57L21.78 14.72Q22.5 15.03 22.5 15.86V17.4C22.5 19.62 20.84 21.52 19 22.43Q18.45 22.7 17.9 22.43C16.06 21.52 14.4 19.62 14.4 17.4V15.86Q14.4 15.03 15.12 14.72Z"/>
+      <g class="mi_assured_workload_piece" style="--cue:mi_assured_workload_check 800ms;transform-origin:18.45px 17.85px" fill="none" stroke="#fff" stroke-width="1.52" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7">
+        <g><path d="M16.56 17.77 17.86 19.09 20.36 16.41"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
