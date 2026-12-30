@@ -2015,5 +2015,6 @@ const gallery = {
   "mi_horizontal_split": [2, "horizontal_split"],
   "mi_vertical_distribute": [2, "vertical_distribute"],
   "mi_vertical_split": [2, "vertical_split"],
-  "mi_width_full": [2, "width_full"]
+  "mi_width_full": [2, "width_full"],
+  "mi_width_normal": [2, "width_normal"]
 }
