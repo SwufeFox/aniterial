@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_commodore" width="128" height="128" viewBox="0 0 24 24" fill="#3766F5">
+  <style>
+    .si_commodore_arc {
+      transform-origin: 11.55px 12px;
+      --si_commodore_motion: si_commodore_recoil 740ms;
+    }
+    .si_commodore_glint {
+      transform-origin: 11.55px 12px;
+      --si_commodore_motion: si_commodore_sweep 800ms;
+    }
+    .si_commodore_blue {
+      transform-origin: 22.45px 11.16px;
+      --si_commodore_motion: si_commodore_snap 670ms;
+    }
+    .si_commodore_red {
+      transform-origin: 22.45px 12.84px;
+      --si_commodore_motion: si_commodore_snap 670ms 130ms backwards;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_commodore_auto, svg.si_commodore:hover .si_commodore_replay {
+        animation: var(--si_commodore_motion) cubic-bezier(.34,0,.23,1);
+      }
+      svg.si_commodore:hover .si_commodore_auto { transform: none !important }
+    }
+    @keyframes si_commodore_snap {
+      0%   { transform: translateX(.35px) scale(.52,.76) }
+      12%  { transform: translateX(.62px) scale(.42,.94) }
+      39%  { transform: translateX(-.22px) scale(1.09,.91) }
+      57%  { transform: translateX(.27px) scale(.91,1.055) }
+      74%  { transform: translateX(-.08px) scale(1.035,.98) }
+      88%  { transform: scale(.988,1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_commodore_recoil {
+      0%   { transform: translateX(.35px) scale(.92,.95) }
+      24%  { transform: scale(1.035,1.015) }
+      38%  { transform: translateX(-.8px) scale(.91,1.06) }
+      47%  { transform: translateX(-.1px) scale(1.01,1) }
+      56%  { transform: translateX(-.72px) scale(.92,1.052) }
+      74%  { transform: translateX(.13px) scale(1.02,.99) }
+      88%  { transform: scale(.992,1.006) }
+      100% { transform: none }
+    }
+    @keyframes si_commodore_sweep {
+      0%   { transform: rotate(-68deg) }
+      39%  { transform: rotate(5deg) }
+      56%  { transform: rotate(-13deg) }
+      75%  { transform: rotate(4deg) }
+      89%  { transform: rotate(-1.5deg) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_commodore_arc si_commodore_auto">
+    <g class="si_commodore_arc si_commodore_replay">
+      <path d="M13.15 2.13A10 10 0 1 0 13.15 21.87Q13.94 21.74 13.94 20.94V18.24Q13.94 17.36 13.08 17.59A5.8 5.8 0 1 1 13.08 6.41Q13.94 6.64 13.94 5.76V3.06Q13.94 2.26 13.15 2.13Z"/>
+      <g class="si_commodore_glint si_commodore_auto">
+        <g class="si_commodore_glint si_commodore_replay">
+          <path d="M3.72 10.15A8.05 8.05 0 0 1 11.18 3.96" fill="none" stroke="#A399FF" stroke-width="1.85" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_commodore_blue si_commodore_auto">
+    <g class="si_commodore_blue si_commodore_replay">
+      <path d="M14.67 8H22Q22.85 8 22.26 8.61L20.04 10.88Q19.77 11.16 19.38 11.16H14.67Q14.04 11.16 14.04 10.53V8.63Q14.04 8 14.67 8Z"/>
+    </g>
+  </g>
+  <g class="si_commodore_red si_commodore_auto" fill="#FF505D">
+    <g class="si_commodore_red si_commodore_replay">
+      <path d="M14.67 16H22Q22.85 16 22.26 15.39L20.04 13.12Q19.77 12.84 19.38 12.84H14.67Q14.04 12.84 14.04 13.47V15.37Q14.04 16 14.67 16Z"/>
+    </g>
+  </g>
+</svg>
