@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_coda">
+  <style>
+    .si_coda_page { transform-origin: 12px 12px }
+    .si_coda_cut { transform-origin: 21.75px 12px }
+    .si_coda_edge { transform-origin: 12px 18.4px }
+    @keyframes si_coda_unfold {
+      0%   { transform: translate(-5px,.55px) skewY(-15deg) scale(.29,.69) }
+      12%  { transform: translate(-5.7px,.1px) skewY(-10deg) scale(.37,.88) }
+      35%  { transform: translate(.45px,.15px) skewY(2.5deg) scale(1.07,.9) }
+      50%  { transform: translate(-.3px,0) skewY(-1deg) scale(.935,1.045) }
+      68%  { transform: translate(.12px,0) skewY(.4deg) scale(1.02,.98) }
+      84%  { transform: scale(.993,1.009) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_coda_open {
+      0%,23% { transform: scale(.19,.48) }
+      47%    { transform: scale(1.26,1.2) }
+      63%    { transform: scale(.89,.91) }
+      79%    { transform: scale(1.045,1.03) }
+      91%    { transform: scale(.987,.99) }
+      100%   { transform: none }
+    }
+    @keyframes si_coda_follow {
+      0%,19% { transform: translateY(-1.55px) }
+      37%    { transform: translateY(.62px) }
+      55%    { transform: translateY(-.88px) }
+      72%    { transform: translateY(.42px) }
+      86%    { transform: translateY(-.14px) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_coda_page.si_coda_load, svg.si_coda:hover .si_coda_page.si_coda_replay {
+        animation: si_coda_unfold .8s cubic-bezier(.35,0,.32,1)
+      }
+      .si_coda_cut.si_coda_load, svg.si_coda:hover .si_coda_cut.si_coda_replay {
+        animation: si_coda_open .8s cubic-bezier(.37,0,.32,1)
+      }
+      .si_coda_edge.si_coda_load, svg.si_coda:hover .si_coda_edge.si_coda_replay {
+        animation: si_coda_follow .8s ease-in-out
+      }
+      svg.si_coda:hover .si_coda_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_coda_notch" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="si_coda_cut si_coda_load">
+        <g class="si_coda_cut si_coda_replay">
+          <path fill="#000" d="M25 8.27H21.75C21.75 9.26 20.76 9.61 19.88 8.88C19.05 8.16 18.14 7.85 17.02 7.85C14.56 7.85 12.65 9.7 12.65 12C12.65 14.3 14.56 16.15 17.02 16.15C18.14 16.15 19.05 15.84 19.88 15.12C20.76 14.39 21.75 14.74 21.75 15.73H25Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="si_coda_page si_coda_load">
+    <g class="si_coda_page si_coda_replay">
+      <g class="si_coda_edge si_coda_load">
+        <g class="si_coda_edge si_coda_replay">
+          <path fill="#ee2954" d="M2.25 17.7H21.75V20C21.75 21.33 20.68 22.4 19.35 22.4H4.65C3.32 22.4 2.25 21.33 2.25 20Z"/>
+        </g>
+      </g>
+      <rect x="2.25" y="1.6" width="19.5" height="19.2" rx="2.4" fill="#ff5c55" mask="url(#si_coda_notch)"/>
+    </g>
+  </g>
+</svg>
