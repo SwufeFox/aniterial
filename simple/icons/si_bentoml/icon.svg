@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bentoml" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_bentoml_box { transform-origin: 12px 22.4px; --si_bentoml_move: si_bentoml_land }
+    .si_bentoml_wall { transform-origin: 2.405px 8.21px; --si_bentoml_move: si_bentoml_depth }
+    .si_bentoml_lid { transform-origin: 13.7px 10.3px; --si_bentoml_move: si_bentoml_snap }
+    .si_bentoml_left { transform-origin: 11.35px 10.3px; --si_bentoml_move: si_bentoml_left_dot }
+    .si_bentoml_right { transform-origin: 16.05px 10.3px; --si_bentoml_move: si_bentoml_right_dot }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bentoml_auto, svg.si_bentoml:hover .si_bentoml_again {
+        animation: var(--si_bentoml_move) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes si_bentoml_land {
+      0%, 27%, 92%, 100% { transform: none }
+      41% { transform: scale(1.042,.89) }
+      56% { transform: scale(.976,1.007) }
+      70% { transform: scale(1.013,.976) }
+      82% { transform: scale(.996,1.003) }
+    }
+    @keyframes si_bentoml_snap {
+      0%, 91%, 100% { transform: translate(0,0) }
+      19% { transform: translate(.51px,-.51px); animation-timing-function: cubic-bezier(.54,0,.84,.53) }
+      39% { transform: translate(-2.04px,2.04px) }
+      56% { transform: translate(.34px,-.34px) }
+      70% { transform: translate(-.204px,.204px) }
+      82% { transform: translate(.068px,-.068px) }
+    }
+    @keyframes si_bentoml_depth {
+      0%, 91%, 100% { transform: scaleX(1) }
+      19% { transform: scaleX(1.15); animation-timing-function: cubic-bezier(.54,0,.84,.53) }
+      39% { transform: scaleX(.4) }
+      56% { transform: scaleX(1.1) }
+      70% { transform: scaleX(.94) }
+      82% { transform: scaleX(1.02) }
+    }
+    @keyframes si_bentoml_left_dot {
+      0%, 29%, 88%, 100% { transform: none }
+      42% { transform: translateY(.73px) scale(1.09,.55) }
+      57% { transform: translateY(-1.03px) scale(.9,1.19) }
+      72% { transform: translateY(.3px) scale(1.05,.87) }
+    }
+    @keyframes si_bentoml_right_dot {
+      0%, 34%, 100% { transform: none }
+      47% { transform: translateY(.8px) scale(1.1,.56) }
+      64% { transform: translateY(-1.17px) scale(.88,1.21) }
+      79% { transform: translateY(.38px) scale(1.06,.86) }
+      91% { transform: translateY(-.14px) scale(.98,1.05) }
+    }
+  </style>
+  <g class="si_bentoml_box si_bentoml_auto">
+    <g class="si_bentoml_box si_bentoml_again">
+      <rect x="1.6" y="5" width="17.4" height="17.4" rx="2.75" fill="#7245e8"/>
+      <path d="M2.405 21.595A2.75 2.75 0 0 1 1.6 19.65V7.75A2.75 2.75 0 0 1 4.35 5H16L16 8Z" fill="#a58afa"/>
+      <g transform="skewY(-45)" fill="#a58afa">
+        <g class="si_bentoml_wall si_bentoml_auto">
+          <g class="si_bentoml_wall si_bentoml_again">
+            <rect x="2.405" y="8.21" width="3.4" height="15.79"/>
+          </g>
+        </g>
+      </g>
+      <g transform="matrix(0 -1 -1 0 24 24) skewY(-45)" fill="#7245e8">
+        <g class="si_bentoml_wall si_bentoml_auto">
+          <g class="si_bentoml_wall si_bentoml_again">
+            <rect x="2.405" y="8.21" width="3.4" height="15.79"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_bentoml_lid si_bentoml_auto">
+        <g class="si_bentoml_lid si_bentoml_again" fill="#8055f2">
+          <rect x="5" y="1.6" width="17.4" height="17.4" rx="2.75"/>
+          <rect x="6.25" y="2.85" width="14.9" height="14.9" rx="1.65" fill="#fff"/>
+          <g class="si_bentoml_left si_bentoml_auto">
+            <g class="si_bentoml_left si_bentoml_again">
+              <circle cx="11.35" cy="10.3" r="1.39"/>
+            </g>
+          </g>
+          <g class="si_bentoml_right si_bentoml_auto">
+            <g class="si_bentoml_right si_bentoml_again">
+              <circle cx="16.05" cy="10.3" r="1.39"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

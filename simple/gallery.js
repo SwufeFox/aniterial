@@ -422,5 +422,6 @@ const simpleIcons = {
 "si_bem":{"title":"BEM","slug":"bem","hex":"000000","source":"https://en.bem.info","group":8,"jelly":"Columns"},
 "si_bentley":{"title":"Bentley","slug":"bentley","hex":"333333","source":"https://en.wikipedia.org/wiki/File:Bentley_logo_2.svg","group":8,"jelly":"Expand"},
 "si_bento":{"title":"Bento","slug":"bento","hex":"768CFF","source":"https://bento.me","group":5,"jelly":"Workspace"},
-"si_bentobox":{"title":"BentoBox","slug":"bentobox","hex":"F15541","source":"https://www.getbento.com","group":1,"jelly":"Calendar"}
+"si_bentobox":{"title":"BentoBox","slug":"bentobox","hex":"F15541","source":"https://www.getbento.com","group":1,"jelly":"Calendar"},
+"si_bentoml":{"title":"BentoML","slug":"bentoml","hex":"000000","source":"https://github.com/bentoml/BentoML/blob/2169ebe9bc74e3d89ceba5dda8f8e1b85f08efa5/docs/source/_static/img/logo-light.svg","group":8,"jelly":"Model"}
 }
