@@ -200,5 +200,6 @@ const simpleIcons = {
 "si_alby":{"title":"Alby","slug":"alby","hex":"FFDF6F","source":"https://github.com/getAlby/media/blob/c24fee4a3f76d6cd000343a972f10590d3913b25/Alby-logo-icons/Alby-logo-head/alby.svg","guidelines":"https://github.com/getAlby/lightning-browser-extension/wiki/Open-Design/9e8ebe4d3e7707742d227554c4ee27b29983a1b6","group":3,"jelly":"Coin"},
 "si_alchemy":{"title":"Alchemy","slug":"alchemy","hex":"0C0C0E","source":"https://www.alchemy.com","group":8,"jelly":"Gem"},
 "si_aldinord":{"title":"Aldi Nord","slug":"aldinord","hex":"2490D7","source":"https://commons.wikimedia.org/wiki/File:Aldi_Nord_201x_logo.svg","group":5,"jelly":"Filter"},
-"si_aldisud":{"title":"Aldi Süd","slug":"aldisud","hex":"00005F","source":"https://www.aldi-sued.de","group":5,"jelly":"Home"}
+"si_aldisud":{"title":"Aldi Süd","slug":"aldisud","hex":"00005F","source":"https://www.aldi-sued.de","group":5,"jelly":"Home"},
+"si_alfred":{"title":"Alfred","slug":"alfred","hex":"5C1F87","source":"https://www.alfredapp.com","group":6,"jelly":"Moon"}
 }
