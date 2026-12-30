@@ -500,5 +500,6 @@ const simpleIcons = {
 "si_braintrust":{"title":"Braintrust","slug":"braintrust","hex":"000000","source":"https://github.com/simple-icons/simple-icons/issues/13497#issuecomment-2992162934","group":8,"jelly":"Reasoning"},
 "si_brandfetch":{"title":"Brandfetch","slug":"brandfetch","hex":"0084FF","source":"https://brandfetch.com/brandfetch.com","guidelines":"https://brandfetch.com/brandfetch.com","group":5,"jelly":"ArrowRight"},
 "si_brandfolder":{"title":"Brandfolder","slug":"brandfolder","hex":"40D1F5","source":"https://brandfolder.com/brandfolder","group":5,"jelly":"Export"},
-"si_brave":{"title":"Brave","slug":"brave","hex":"FB542B","source":"https://brave.com/brave-branding-assets","guidelines":"https://brave.com/brave-branding-assets","group":1,"jelly":"Tools"}
+"si_brave":{"title":"Brave","slug":"brave","hex":"FB542B","source":"https://brave.com/brave-branding-assets","guidelines":"https://brave.com/brave-branding-assets","group":1,"jelly":"Tools"},
+"si_braveorigin":{"title":"Brave Origin","slug":"braveorigin","hex":"000000","source":"https://brave.com/origin/","group":8,"jelly":"Memory"}
 }
