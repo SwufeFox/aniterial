@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_carrd" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5">
+  <style>
+    @keyframes si_carrd_open {
+      0% { transform: scale(.54,.9) }
+      12% { transform: scale(.48,.96) }
+      48% { transform: scale(1.065,.95) }
+      69% { transform: scale(.965,1.028) }
+      86% { transform: scale(1.012,.992) }
+      100% { transform: none }
+    }
+    @keyframes si_carrd_back {
+      0% { transform: skewY(-16deg) }
+      43% { transform: skewY(3deg) }
+      68% { transform: skewY(-1.5deg) }
+      100% { transform: none }
+    }
+    @keyframes si_carrd_front {
+      0%,10% { transform: skewY(18deg) }
+      50% { transform: skewY(-4deg) }
+      73% { transform: skewY(1.7deg) }
+      100% { transform: none }
+    }
+    @keyframes si_carrd_line {
+      0% { transform: scale(.05,.55); opacity: 0 }
+      22% { opacity: 1 }
+      56% { transform: scale(1.055,1.08) }
+      78% { transform: scale(.96,.96) }
+      100% { transform: none }
+    }
+    .si_carrd_book { --move: si_carrd_open; --time: 740ms; --pivot: 10.25px 12px }
+    .si_carrd_rear { --move: si_carrd_back; --time: 650ms; --pivot: 14.9px 7.45px }
+    .si_carrd_cover { --move: si_carrd_front; --time: 750ms; --pivot: 14.9px 7.45px }
+    .si_carrd_row { --move: si_carrd_line; --time: 260ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_carrd_start, svg.si_carrd:hover .si_carrd_again {
+        transform-origin: var(--pivot);
+        animation: var(--move) var(--time) cubic-bezier(.35,0,.23,1) var(--delay,0ms) backwards;
+      }
+    }
+  </style>
+  <g class="si_carrd_book si_carrd_start">
+    <g class="si_carrd_again">
+      <g class="si_carrd_rear si_carrd_start" stroke="#6076ee">
+        <g class="si_carrd_again">
+          <path stroke-width="1.74" stroke-linecap="butt" d="M14.9 7.45 3.75 2.78Q2.25 2.15 2.25 3.78V14.48Q2.25 15.35 3.05 15.68L10.25 18.68"/>
+          <g class="si_carrd_row si_carrd_start" style="--pivot:5.2px 6.68px;--delay:248ms">
+            <path class="si_carrd_again" d="M5.2 6.68 7.92 7.82"/>
+          </g>
+          <g class="si_carrd_row si_carrd_start" style="--pivot:5.2px 9.98px;--delay:300ms">
+            <path class="si_carrd_again" d="M5.2 9.98 7.28 10.85"/>
+          </g>
+          <g class="si_carrd_row si_carrd_start" style="--pivot:5.2px 13.28px;--delay:352ms">
+            <path class="si_carrd_again" d="M5.2 13.28 7.28 14.15"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_carrd_cover si_carrd_start" stroke="#8b52f4">
+        <g class="si_carrd_again">
+          <path stroke-width="1.74" d="M10.25 10.32Q10.25 9.45 11.05 9.1L20.25 5.15Q21.75 4.5 21.75 6.13V16.83Q21.75 17.7 20.95 18.05L11.75 22Q10.25 22.65 10.25 21.02Z"/>
+          <g class="si_carrd_row si_carrd_start" style="--pivot:13.28px 11.45px;--delay:404ms">
+            <path class="si_carrd_again" d="M13.28 11.45 18.72 9.1"/>
+          </g>
+          <g class="si_carrd_row si_carrd_start" style="--pivot:13.28px 14.75px;--delay:472ms">
+            <path class="si_carrd_again" d="M13.28 14.75 18.72 12.4"/>
+          </g>
+          <g class="si_carrd_row si_carrd_start" style="--pivot:13.28px 18.05px;--delay:540ms">
+            <path class="si_carrd_again" d="M13.28 18.05 18.72 15.7"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

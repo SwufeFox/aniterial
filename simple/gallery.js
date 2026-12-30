@@ -559,5 +559,6 @@ const simpleIcons = {
 "si_carthrottle":{"title":"Car Throttle","slug":"carthrottle","hex":"FF9C42","source":"https://www.carthrottle.com","group":2,"jelly":"Tools"},
 "si_cardano":{"title":"Cardano","slug":"cardano","hex":"0133AD","source":"https://cardano.org/brand-assets/","group":5,"jelly":"Connect"},
 "si_cardmarket":{"title":"Cardmarket","slug":"cardmarket","hex":"012169","source":"https://github.com/simple-icons/simple-icons/issues/13380#issuecomment-2993697122","group":5,"jelly":"Sources"},
-"si_carlsberggroup":{"title":"Carlsberg Group","slug":"carlsberggroup","hex":"00321E","source":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","guidelines":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","group":4,"jelly":"Sprout"}
+"si_carlsberggroup":{"title":"Carlsberg Group","slug":"carlsberggroup","hex":"00321E","source":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","guidelines":"https://www.carlsberggroup.com/who-we-are/about-the-carlsberg-group/design-guide","group":4,"jelly":"Sprout"},
+"si_carrd":{"title":"Carrd","slug":"carrd","hex":"596CAF","source":"https://carrd.co/docs/general/brand-assets","group":5,"jelly":"Code"}
 }
