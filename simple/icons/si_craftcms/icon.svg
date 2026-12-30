@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_craftcms">
+  <style>
+    .si_craftcms_tile, .si_craftcms_tileOver { transform-origin: 12px 12px }
+    .si_craftcms_c, .si_craftcms_cOver { transform-origin: 12px 11.35px }
+    @keyframes si_craftcms_press {
+      0%, 100% { transform: none }
+      17% { transform: translateY(.78px) rotate(4deg) scale(1.015,.89) }
+      41% { transform: translateY(-.19px) rotate(-4deg) scale(.955,1.012) }
+      66% { transform: translateY(.32px) rotate(1.8deg) scale(1.02,.96) }
+      84% { transform: translateY(-.1px) rotate(-.65deg) scale(.99,1.01) }
+    }
+    @keyframes si_craftcms_lean {
+      0%, 7%, 100% { transform: none }
+      23% { transform: translate(-.76px,.44px) rotate(-14deg) skewX(7deg) scale(.96,.93) }
+      46% { transform: translate(.95px,-.46px) rotate(14deg) skewX(-9deg) scale(1.1,1.08) }
+      68% { transform: translate(-.34px,.23px) rotate(-6deg) skewX(3deg) scale(1.03,.97) }
+      84% { transform: translate(.16px,-.08px) rotate(2deg) skewX(-1.5deg) scale(1.01) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_craftcms_tile, svg.si_craftcms:hover .si_craftcms_tileOver {
+        animation: si_craftcms_press 750ms cubic-bezier(.38,0,.28,1)
+      }
+      .si_craftcms_c, svg.si_craftcms:hover .si_craftcms_cOver {
+        animation: si_craftcms_lean 800ms cubic-bezier(.36,0,.22,1)
+      }
+      svg.si_craftcms:hover .si_craftcms_tile, svg.si_craftcms:hover .si_craftcms_c {
+        transform: none !important
+      }
+    }
+  </style>
+  <g class="si_craftcms_tile">
+    <g class="si_craftcms_tileOver">
+      <path fill="#DC303B" d="M1.65 19.25Q1.65 18.85 2.1 18.85H21.9Q22.35 18.85 22.35 19.25V19.55C22.35 21.1 21.1 22.35 19.55 22.35H4.45C2.9 22.35 1.65 21.1 1.65 19.55Z"/>
+      <path fill="#FA493A" d="M4.45 1.65H19.55C21.1 1.65 22.35 2.9 22.35 4.45V19.35C22.35 20.23 21.4 20.7 20.1 20.7H3.9C2.6 20.7 1.65 20.23 1.65 19.35V4.45C1.65 2.9 2.9 1.65 4.45 1.65Z"/>
+      <g class="si_craftcms_c">
+        <g class="si_craftcms_cOver">
+          <path fill="#FFF" d="M16.46 8.25Q16.55 8.34 16.44 8.43L14.99 9.62Q14.9 9.69 14.81 9.6C14.34 9.09 13.64 8.8 12.82 8.8C11.01 8.8 9.55 10.17 9.55 11.91C9.55 13.22 10.44 14.01 11.94 14.01C12.82 14.01 13.64 13.64 14.41 13Q14.51 12.91 14.59 13.01L15.63 14.23Q15.71 14.33 15.61 14.41C14.39 15.4 13.04 15.9 11.58 15.9C9.08 15.9 7.4 14.39 7.4 12.15C7.4 9.19 9.87 6.9 13.1 6.9C14.41 6.9 15.63 7.4 16.46 8.25Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
