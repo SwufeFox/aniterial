@@ -775,5 +775,6 @@ const simpleIcons = {
 "si_cucumber":{"title":"Cucumber","slug":"cucumber","hex":"23D96C","source":"https://cucumber.io","group":4,"jelly":"Sprout"},
 "si_cultura":{"title":"Cultura","slug":"cultura","hex":"1D2C54","source":"https://www.cultura.com","group":5,"jelly":"Knowledge"},
 "si_curl":{"title":"curl","slug":"curl","hex":"073551","source":"https://curl.haxx.se/logo/","group":5,"jelly":"Terminal"},
-"si_curseforge":{"title":"CurseForge","slug":"curseforge","hex":"F16436","source":"https://www.curseforge.com","group":2,"jelly":"Tools"}
+"si_curseforge":{"title":"CurseForge","slug":"curseforge","hex":"F16436","source":"https://www.curseforge.com","group":2,"jelly":"Tools"},
+"si_cursor":{"title":"Cursor","slug":"cursor","hex":"000000","source":"https://cursor.com/brand","group":8,"jelly":"Model"}
 }
