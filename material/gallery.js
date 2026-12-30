@@ -2168,5 +2168,6 @@ const gallery = {
   "mi_looks_5": [4, "looks_5"],
   "mi_looks_6": [4, "looks_6"],
   "mi_looks_one": [4, "looks_one"],
-  "mi_looks_two": [4, "looks_two"]
+  "mi_looks_two": [4, "looks_two"],
+  "mi_pin": [1, "pin"]
 }
