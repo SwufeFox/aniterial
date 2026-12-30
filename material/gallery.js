@@ -2049,5 +2049,6 @@ const gallery = {
   "mi_inventory_2": [2, "inventory_2"],
   "mi_turned_in": [2, "turned_in"],
   "mi_turned_in_not": [2, "turned_in_not"],
-  "mi_toc": [2, "toc"]
+  "mi_toc": [2, "toc"],
+  "mi_clear_all": [2, "clear_all"]
 }
