@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_recommend" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_recommend_press {
+      0%, 6%, 100% { transform:none }
+      21% { transform:translateY(.63px) scale(1.055,.917) }
+      41% { transform:translateY(-.2px) scale(.976,1.018) }
+      60% { transform:translateY(.21px) scale(1.022,.965) }
+      78% { transform:translateY(-.08px) scale(.993,1.009) }
+    }
+    @keyframes mi_recommend_lift {
+      0%, 100% { transform:none }
+      16% { transform:translateY(.85px) rotate(11deg) scale(1.02,.88) }
+      35% { transform:translateY(-1.14px) rotate(-12deg) scale(1.02,1.065) }
+      54% { transform:translateY(.37px) rotate(4deg) scale(1.04,.94) }
+      70% { transform:translateY(-.28px) rotate(-2.6deg) scale(.99,1.03) }
+      86% { transform:translateY(.08px) rotate(.8deg) }
+    }
+    @keyframes mi_recommend_rim {
+      0%, 9%, 100% { transform:none }
+      23% { transform:translateY(-.31px) }
+      45% { transform:translateY(.43px) }
+      64% { transform:translateY(-.16px) }
+      81% { transform:translateY(.06px) }
+    }
+    svg.mi_recommend g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_recommend_plate, svg.mi_recommend:hover .mi_recommend_plate_hover {
+        animation:mi_recommend_press .8s ease-in-out
+      }
+      .mi_recommend_hand, svg.mi_recommend:hover .mi_recommend_hand_hover {
+        animation:mi_recommend_lift .8s cubic-bezier(.34,0,.25,1)
+      }
+      .mi_recommend_back, svg.mi_recommend:hover .mi_recommend_back_hover {
+        animation:mi_recommend_rim .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_recommend_plate_hover">
+    <g class="mi_recommend_plate">
+      <g class="mi_recommend_back_hover">
+        <g class="mi_recommend_back">
+          <circle cx="12" cy="12.65" r="9.85" fill="#734EE8"/>
+        </g>
+      </g>
+      <circle cx="12" cy="11.5" r="10" fill="#977AFF"/>
+      <g class="mi_recommend_hand_hover">
+        <g class="mi_recommend_hand">
+          <path fill="#FFF" d="M5.9 12.38C5.9 11.18 6.34 10.5 7.35 9.82L9.52 8.35C10.57 7.64 11.04 6.98 11.25 5.83C11.52 4.39 13.37 4.37 13.8 5.8C14.1 6.8 13.9 8.02 13.56 9.02C13.42 9.45 13.62 9.7 14.06 9.7H16.78C18.13 9.7 18.75 10.89 18.2 12.12L16.51 15.75C16.1 16.61 15.46 17 14.46 17H9.1C7.11 17 5.9 15.7 5.9 13.84Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
