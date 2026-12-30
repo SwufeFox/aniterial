@@ -2129,5 +2129,6 @@ const gallery = {
   "mi_shape_line": [1, "shape_line"],
   "mi_linear_scale": [1, "linear_scale"],
   "mi_search_off": [1, "search_off"],
-  "mi_find_replace": [1, "find_replace"]
+  "mi_find_replace": [1, "find_replace"],
+  "mi_loupe": [1, "loupe"]
 }
