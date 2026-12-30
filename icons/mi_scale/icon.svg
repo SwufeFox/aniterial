@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_scale" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @keyframes mi_scale_drop {
+      0%,4% {visibility:visible;transform:scale(0)}
+      18% {visibility:visible;transform:scale(.68,.32)}
+      32% {visibility:visible;transform:translateY(.45px) scale(1.05,.93)}
+      44% {visibility:visible;transform:translateY(.12px) scale(.96,1.02)}
+      55% {visibility:visible;transform:translateY(.5px) scale(1,.93)}
+      68%,100% {visibility:visible;transform:translateY(2px) scale(0)}
+    }
+    @keyframes mi_scale_press {
+      0%,18%,92%,100% {transform:none}
+      31% {transform:translateY(1.72px) scale(1.054,.8)}
+      44% {transform:translateY(.68px) scale(.985,1.03)}
+      55% {transform:translateY(1.18px) scale(1.018,.945)}
+      70% {transform:translateY(-.27px) scale(.984,1.026)}
+      81% {transform:translateY(.12px) scale(1.008,.99)}
+    }
+    @keyframes mi_scale_flex {
+      0%,22%,86%,100% {transform:none}
+      34% {transform:scale(1.035,.955)}
+      47% {transform:scale(.994,1.012)}
+      58% {transform:scale(1.015,.982)}
+      72% {transform:scale(.997,1.004)}
+    }
+    @keyframes mi_scale_read {
+      0%,97%,100% {transform:none}
+      19% {transform:rotate(-55deg)}
+      39% {transform:rotate(10deg)}
+      52% {transform:rotate(-22deg)}
+      64% {transform:rotate(6deg)}
+      76% {transform:rotate(-8deg)}
+      87% {transform:rotate(2.5deg)}
+    }
+    .mi_scale_load {--mi_scale_action:mi_scale_drop;transform-origin:12px 1px;visibility:hidden}
+    .mi_scale_bowl {--mi_scale_action:mi_scale_press;transform-origin:12px 7.5px}
+    .mi_scale_base {--mi_scale_action:mi_scale_flex;transform-origin:12px 22.4px}
+    .mi_scale_needle {--mi_scale_action:mi_scale_read;transform-origin:12px 20.3px}
+    .mi_scale_part > g {transform-origin:inherit}
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_scale_part,svg.mi_scale:hover .mi_scale_part > g {
+        animation:var(--mi_scale_action) .8s cubic-bezier(.36,0,.24,1)
+      }
+    }
+  </style>
+  <path fill="#DB3C19" d="M10.15 6H13.85V11.65H10.15Z"/>
+  <g class="mi_scale_part mi_scale_load">
+    <g><rect x="9.65" y="1" width="4.7" height="4.7" rx="1.35" fill="#DB3C19"/></g>
+  </g>
+  <g class="mi_scale_part mi_scale_bowl">
+    <g><path d="M3.35 1.7H20.65A1.3 1.3 0 0 1 20.99 4.25C19.7 6.44 16.65 7.5 13.4 7.5H10.6C7.35 7.5 4.3 6.44 3.01 4.25A1.3 1.3 0 0 1 3.35 1.7Z"/></g>
+  </g>
+  <g class="mi_scale_part mi_scale_base">
+    <g><path d="M1.65 20.85C1.65 14.95 6.08 10.15 12 10.15S22.35 14.95 22.35 20.85Q22.35 22.4 20.8 22.4H17.35A1.2 1.2 0 0 1 17.35 20H19.82C19.38 15.8 16.3 12.55 12 12.55S4.62 15.8 4.18 20H6.65A1.2 1.2 0 0 1 6.65 22.4H3.2Q1.65 22.4 1.65 20.85Z"/></g>
+  </g>
+  <g class="mi_scale_part mi_scale_needle" fill="#DB3C19">
+    <g><path d="M10.52 18.81C11.22 18.11 13.34 17.1 14.95 16.47A.65.65 0 0 1 15.8 17.32C15.17 18.93 14.16 21.05 13.46 21.75A2.08 2.08 0 1 1 10.52 18.81Z"/></g>
+  </g>
+</svg>
