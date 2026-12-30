@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_amg" width="128" height="128" viewBox="0 0 24 24">
+  <title>AMG</title>
+  <style>
+    @keyframes si_amg_launch {
+      0% { transform: translateX(-.1px) scale(.9,.96) }
+      16% { transform: translateX(-.24px) scale(.84,1.13) }
+      48% { transform: translateX(.32px) scale(1.012,.89) }
+      60% { transform: translateX(.35px) scale(.953,1.11) }
+      75% { transform: translateX(.1px) scale(1.003,.98) }
+      91%,100% { transform: none }
+    }
+    @keyframes si_amg_trail {
+      0% { transform: translate(-.79px,1.5px) scale(.22); opacity: .12 }
+      38% { transform: translate(.32px,-.61px) scale(1); opacity: 1 }
+      58% { transform: translate(-.14px,.27px) scale(.94) }
+      76% { transform: translate(.05px,-.095px) scale(1) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_amg_brake {
+      0%,37% { transform: none }
+      49% { transform: translate(var(--si_amg_lead,0px),-.31px) scale(.94,1.16) }
+      63% { transform: translateY(.13px) scale(1.02,.91) }
+      78% { transform: translateY(-.05px) scale(.99,1.04) }
+      94%,100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_amg_run, .si_amg_run > g { transform-origin: var(--si_amg_x) 12px }
+      .si_amg_run, svg.si_amg:hover .si_amg_run > g {
+        animation: var(--si_amg_action) calc(800ms - var(--si_amg_delay)) cubic-bezier(.36,0,.24,1) var(--si_amg_delay) backwards
+      }
+    }
+  </style>
+  <g class="si_amg_run" style="--si_amg_action:si_amg_launch;--si_amg_x:1.4px;--si_amg_delay:0ms">
+    <g>
+      <g fill="#9879ff" style="--si_amg_action:si_amg_trail">
+        <g class="si_amg_run" style="--si_amg_x:2.5px;--si_amg_delay:200ms">
+          <g>
+            <path d="M1.32 13.6Q1.01 13.6 1.16 13.32L2.55 10.67Q2.69 10.4 2.99 10.4H3.68Q3.99 10.4 3.84 10.68L2.45 13.33Q2.31 13.6 2.01 13.6Z"/>
+          </g>
+        </g>
+        <g class="si_amg_run" style="--si_amg_x:4.27px;--si_amg_delay:150ms">
+          <g>
+            <path d="M3.28 13.6Q2.99 13.6 3.13 13.33L4.53 10.66Q4.67 10.4 4.95 10.4H5.25Q5.54 10.4 5.4 10.67L4 13.34Q3.86 13.6 3.58 13.6Z"/>
+          </g>
+        </g>
+        <g class="si_amg_run" style="--si_amg_x:5.73px;--si_amg_delay:100ms">
+          <g>
+            <path d="M4.8 13.6Q4.54 13.6 4.66 13.37L6.1 10.63Q6.22 10.4 6.48 10.4H6.65Q6.91 10.4 6.79 10.63L5.35 13.37Q5.23 13.6 4.97 13.6Z"/>
+          </g>
+        </g>
+        <g class="si_amg_run" style="--si_amg_x:7.05px;--si_amg_delay:50ms">
+          <g>
+            <path d="M6.15 13.6Q5.91 13.6 6.02 13.39L7.48 10.61Q7.59 10.4 7.83 10.4H7.94Q8.18 10.4 8.07 10.61L6.61 13.39Q6.5 13.6 6.26 13.6Z"/>
+          </g>
+        </g>
+        <g class="si_amg_run" style="--si_amg_x:8.27px;--si_amg_delay:0ms">
+          <g>
+            <path d="M7.39 13.6Q7.18 13.6 7.28 13.41L8.76 10.59Q8.86 10.4 9.07 10.4H9.14Q9.35 10.4 9.25 10.59L7.77 13.41Q7.67 13.6 7.46 13.6Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#7947e8" style="--si_amg_action:si_amg_brake">
+        <g class="si_amg_run" style="--si_amg_x:10.84px;--si_amg_delay:120ms;--si_amg_lead:.23px">
+          <g>
+            <path fill-rule="evenodd" d="M8.68 13.6Q8.35 13.6 8.5 13.31L9.85 10.74Q10.03 10.4 10.42 10.4H12.68Q13.1 10.4 13.1 10.82V13.3Q13.1 13.6 12.8 13.6H12.43Q12.13 13.6 12.13 13.3V13.1Q12.13 12.98 12.01 12.98H9.94Q9.79 12.98 9.72 13.12L9.58 13.39Q9.47 13.6 9.23 13.6ZM10.25 12.2H12Q12.13 12.2 12.13 12.07V11.31Q12.13 11.18 12 11.18H10.76Q10.59 11.18 10.51 11.34L10.14 12.04Q10.06 12.2 10.25 12.2Z"/>
+          </g>
+        </g>
+        <g class="si_amg_run" style="--si_amg_x:15.77px;--si_amg_delay:60ms">
+          <g>
+            <path d="M13.6 13.3V10.75Q13.6 10.4 13.95 10.4H14.27Q14.48 10.4 14.65 10.54L15.65 11.4Q15.77 11.5 15.89 11.4L16.89 10.54Q17.06 10.4 17.27 10.4H17.59Q17.94 10.4 17.94 10.75V13.3Q17.94 13.6 17.64 13.6H17.29Q16.99 13.6 16.99 13.3V11.94Q16.99 11.75 16.84 11.88L16.11 12.5Q15.77 12.79 15.43 12.5L14.7 11.88Q14.55 11.75 14.55 11.94V13.3Q14.55 13.6 14.25 13.6H13.9Q13.6 13.6 13.6 13.3Z"/>
+          </g>
+        </g>
+        <g class="si_amg_run" style="--si_amg_x:20.55px;--si_amg_delay:0ms">
+          <g>
+            <path d="M19.02 10.4H22.27A.36.36 0 0 1 22.27 11.12H19.63Q19.38 11.12 19.38 11.37V12.63Q19.38 12.88 19.63 12.88H21.6Q21.74 12.88 21.74 12.74V12.46Q21.74 12.32 21.6 12.32H20.55A.32.32 0 0 1 20.55 11.68H22.23Q22.65 11.68 22.65 12.1V13.15Q22.65 13.6 22.2 13.6H19.02Q18.44 13.6 18.44 13.02V10.98Q18.44 10.4 19.02 10.4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
