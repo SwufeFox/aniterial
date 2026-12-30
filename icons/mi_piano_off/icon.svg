@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_piano_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_piano_off_case {
+      0%,64%,100% { transform:none }
+      11% { transform:translateY(.42px) scale(1.04,.93) }
+      22% { transform:translateY(-.2px) scale(.974,1.04) }
+      34% { transform:translateY(.18px) scale(1.02,.965) }
+      46% { transform:scale(.988,1.02) }
+      56% { transform:scale(1.005,.992) }
+    }
+    @keyframes mi_piano_off_left {
+      0%,40%,100% { transform:none }
+      11% { transform:scale(.96,.78) }
+      23% { transform:scale(1.015,1.055) }
+      32% { transform:scaleY(.978) }
+    }
+    @keyframes mi_piano_off_low {
+      0%,6%,45%,100% { transform:none }
+      17% { transform:scale(1.08,.73) }
+      28% { transform:scale(.965,1.085) }
+      38% { transform:scaleY(.967) }
+    }
+    @keyframes mi_piano_off_middle {
+      0%,13%,50%,100% { transform:none }
+      24% { transform:scale(.96,.79) }
+      35% { transform:scale(1.015,1.05) }
+      44% { transform:scaleY(.98) }
+    }
+    @keyframes mi_piano_off_high {
+      0%,20%,55%,100% { transform:none }
+      31% { transform:scale(1.075,.75) }
+      41% { transform:scale(.97,1.075) }
+      49% { transform:scaleY(.976) }
+    }
+    @keyframes mi_piano_off_right {
+      0%,27%,61%,100% { transform:none }
+      38% { transform:scale(.965,.81) }
+      48% { transform:scale(1.01,1.047) }
+      56% { transform:scaleY(.984) }
+    }
+    @keyframes mi_piano_off_silence {
+      0%,26% { stroke-dashoffset:28; opacity:0; transform:none }
+      31% { opacity:1 }
+      76% { stroke-dashoffset:0; transform:scale(1.035) }
+      86% { transform:scale(.986) }
+      94% { transform:scale(1.004) }
+      100% { stroke-dashoffset:0; transform:none }
+    }
+    .mi_piano_off_part { transform-origin:var(--mi_piano_off_pivot,12px 12px) }
+    .mi_piano_off_part > g { transform-origin:inherit }
+    .mi_piano_off_bar {
+      --mi_piano_off_action:mi_piano_off_silence;
+      stroke-dasharray:27 30;
+      stroke-linecap:round;
+      fill:none
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_piano_off .mi_piano_off_part,
+      svg.mi_piano_off:hover .mi_piano_off_part > g {
+        animation:var(--mi_piano_off_action) .8s ease-in-out
+      }
+      svg.mi_piano_off:hover .mi_piano_off_part { animation-duration:0s }
+    }
+  </style>
+  <defs>
+    <mask id="mi_piano_off_clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="mi_piano_off_part mi_piano_off_bar" stroke="#000" stroke-width="4.4">
+        <g><path d="M2.75 2.75 21.25 21.25"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g mask="url(#mi_piano_off_clearance)">
+    <g class="mi_piano_off_part" style="--mi_piano_off_action:mi_piano_off_case">
+      <g>
+        <rect x="2" y="2" width="20" height="20" rx="3.25" fill="#FF4769"/>
+        <g fill="#fff">
+          <g class="mi_piano_off_part" style="--mi_piano_off_action:mi_piano_off_left;--mi_piano_off_pivot:6.45px 4.25px">
+            <g><path d="M5.5 4.25H8.65V19.2Q8.65 19.75 8.1 19.75H5.5Q4.25 19.75 4.25 18.5V5.5Q4.25 4.25 5.5 4.25Z"/></g>
+          </g>
+          <g class="mi_piano_off_part" style="--mi_piano_off_action:mi_piano_off_middle;--mi_piano_off_pivot:12px 4.25px">
+            <g><path d="M9.85 4.25H14.15V19.2Q14.15 19.75 13.6 19.75H10.4Q9.85 19.75 9.85 19.2Z"/></g>
+          </g>
+          <g class="mi_piano_off_part" style="--mi_piano_off_action:mi_piano_off_right;--mi_piano_off_pivot:17.55px 4.25px">
+            <g><path d="M15.35 4.25H18.5Q19.75 4.25 19.75 5.5V18.5Q19.75 19.75 18.5 19.75H15.9Q15.35 19.75 15.35 19.2Z"/></g>
+          </g>
+        </g>
+        <g fill="#DA1D53">
+          <g class="mi_piano_off_part" style="--mi_piano_off_action:mi_piano_off_low;--mi_piano_off_pivot:9.25px 4.25px">
+            <g><path d="M7.55 4.25H10.95V12.15Q10.95 13.5 9.6 13.5H8.9Q7.55 13.5 7.55 12.15Z"/></g>
+          </g>
+          <g class="mi_piano_off_part" style="--mi_piano_off_action:mi_piano_off_high;--mi_piano_off_pivot:14.75px 4.25px">
+            <g><path d="M13.05 4.25H16.45V12.15Q16.45 13.5 15.1 13.5H14.4Q13.05 13.5 13.05 12.15Z"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_piano_off_part mi_piano_off_bar" stroke="#C8174C" stroke-width="2.3">
+    <g><path d="M2.75 2.75 21.25 21.25"/></g>
+  </g>
+</svg>

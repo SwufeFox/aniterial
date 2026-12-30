@@ -1956,5 +1956,6 @@ const gallery = {
   "mi_unsubscribe": [3, "unsubscribe"],
   "mi_rsvp": [3, "rsvp"],
   "mi_lyrics": [4, "lyrics"],
-  "mi_piano": [4, "piano"]
+  "mi_piano": [4, "piano"],
+  "mi_piano_off": [4, "piano_off"]
 }
