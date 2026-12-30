@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_burpsuite" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_burpsuite_tile,.si_burpsuite_tile > g { transform-origin:12px 12px }
+    .si_burpsuite_wire,.si_burpsuite_wire > g { transform-origin:12px 11.5px }
+    .si_burpsuite_wave { stroke-opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_burpsuite_tile,svg.si_burpsuite:hover .si_burpsuite_tile > g {
+        animation:si_burpsuite_bounce 760ms ease-in-out;
+      }
+      .si_burpsuite_face,svg.si_burpsuite:hover .si_burpsuite_face > g {
+        animation:si_burpsuite_press 760ms ease-in-out;
+      }
+      .si_burpsuite_wire,svg.si_burpsuite:hover .si_burpsuite_wire > g {
+        animation:si_burpsuite_kick 800ms ease-in-out;
+      }
+      .si_burpsuite_wave,svg.si_burpsuite:hover .si_burpsuite_wave > path {
+        animation:si_burpsuite_pulse 800ms linear;
+      }
+    }
+    @keyframes si_burpsuite_bounce {
+      0%,100% { transform:none }
+      13% { transform:scale(1.045,.935) }
+      30% { transform:rotate(-2.5deg) scale(.972,1.042) }
+      50% { transform:rotate(2.5deg) scale(1.018,.99) }
+      68% { transform:translateY(.48px) scale(1.065,.909) }
+      83% { transform:translateY(-.2px) scale(.979,1.03) }
+    }
+    @keyframes si_burpsuite_press {
+      0%,100% { transform:none }
+      13% { transform:translateY(.46px) }
+      33% { transform:translateY(-.23px) }
+      56% { transform:none }
+      68% { transform:translateY(.85px) }
+      84% { transform:translateY(-.26px) }
+    }
+    @keyframes si_burpsuite_kick {
+      0%,100% { transform:none; stroke:#fff }
+      12% { transform:translateY(-.32px) scale(.95,.94); stroke:#ffdeb9 }
+      26% { transform:translateX(-.5px) scale(1.12,1.02) }
+      38% { transform:scale(.97,1.04) }
+      49% { transform:translateX(.5px) scale(1.12,1); stroke:#ffe4c7 }
+      65% { transform:translateY(.5px) scale(1.04,.92); stroke:#fff }
+      78% { transform:translateY(-.32px) scale(.97,1.058) }
+      90% { transform:translateY(.1px) scale(1.01,.985) }
+    }
+    @keyframes si_burpsuite_pulse {
+      0%,8% { stroke-dashoffset:16; stroke-opacity:0 }
+      12% { stroke-opacity:1 }
+      61% { stroke-opacity:1 }
+      67%,100% { stroke-dashoffset:-103; stroke-opacity:0 }
+    }
+  </style>
+  <g class="si_burpsuite_tile">
+    <g>
+      <rect x="1.75" y="3" width="20.5" height="19.25" rx="4.7" fill="#dd480d"/>
+      <g class="si_burpsuite_face">
+        <g>
+          <rect x="1.75" y="1.75" width="20.5" height="19.5" rx="4.7" fill="#ff6230"/>
+          <g class="si_burpsuite_wire" fill="none" stroke="#fff" stroke-width="1.88" stroke-linecap="round" stroke-linejoin="round">
+            <g>
+              <path d="M12 4.65V6.25L8.8 9.85H12V13.15H15.2L12 16.75V18.35"/>
+              <g class="si_burpsuite_wave" stroke="#fff" stroke-width="3.12">
+                <path pathLength="100" stroke-dasharray="12 160" d="M12 4.65V6.25L8.8 9.85H12V13.15H15.2L12 16.75V18.35"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

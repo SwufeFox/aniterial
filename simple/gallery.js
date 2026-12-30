@@ -529,5 +529,6 @@ const simpleIcons = {
 "si_bungie":{"title":"Bungie","slug":"bungie","hex":"0075BB","source":"https://www.bungie.net/7/en/Destiny","group":5,"jelly":"Send"},
 "si_bunnydotnet":{"title":"bunny.net","slug":"bunnydotnet","hex":"FFAA49","source":"https://bunny.net","group":2,"jelly":"Bolt"},
 "si_bunq":{"title":"bunq","slug":"bunq","hex":"3394D7","source":"https://press.bunq.com/media_kits","group":5,"jelly":"Activity"},
-"si_burgerking":{"title":"Burger King","slug":"burgerking","hex":"D62300","source":"https://www.bk.com","guidelines":"https://www.bk.com/trademarks","group":1,"jelly":"Flame"}
+"si_burgerking":{"title":"Burger King","slug":"burgerking","hex":"D62300","source":"https://www.bk.com","guidelines":"https://www.bk.com/trademarks","group":1,"jelly":"Flame"},
+"si_burpsuite":{"title":"Burp Suite","slug":"burpsuite","hex":"FF6633","source":"https://portswigger.net","group":2,"jelly":"Tools"}
 }
