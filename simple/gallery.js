@@ -456,5 +456,6 @@ const simpleIcons = {
 "si_bitwig":{"title":"Bitwig","slug":"bitwig","hex":"FF5A00","source":"https://www.bitwig.com","group":2,"jelly":"Priority"},
 "si_black":{"title":"Black","slug":"black","hex":"000000","source":"https://black.readthedocs.io","group":8,"jelly":"Prompt"},
 "si_blackberry":{"title":"Blackberry","slug":"blackberry","hex":"000000","source":"https://www.blackberry.com","group":8,"jelly":"Columns"},
-"si_blackmagicdesign":{"title":"Blackmagic Design","slug":"blackmagicdesign","hex":"FFA200","source":"https://www.blackmagicdesign.com","group":2,"jelly":"Board"}
+"si_blackmagicdesign":{"title":"Blackmagic Design","slug":"blackmagicdesign","hex":"FFA200","source":"https://www.blackmagicdesign.com","group":2,"jelly":"Board"},
+"si_blazemeter":{"title":"Blazemeter","slug":"blazemeter","hex":"CA2133","source":"https://www.blazemeter.com","group":1,"jelly":"Voice"}
 }
