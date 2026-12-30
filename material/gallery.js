@@ -2061,5 +2061,6 @@ const gallery = {
   "mi_query_stats": [2, "query_stats"],
   "mi_donut_large": [2, "donut_large"],
   "mi_donut_small": [2, "donut_small"],
-  "mi_join_full": [2, "join_full"]
+  "mi_join_full": [2, "join_full"],
+  "mi_join_inner": [2, "join_inner"]
 }
