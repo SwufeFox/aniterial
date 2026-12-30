@@ -2107,5 +2107,6 @@ const gallery = {
   "mi_radio_button_checked": [1, "radio_button_checked", "radio_button_on"],
   "mi_radio_button_unchecked": [1, "radio_button_unchecked", "radio_button_off"],
   "mi_toggle_off": [1, "toggle_off"],
-  "mi_toggle_on": [1, "toggle_on"]
+  "mi_toggle_on": [1, "toggle_on"],
+  "mi_switch_left": [1, "switch_left"]
 }
