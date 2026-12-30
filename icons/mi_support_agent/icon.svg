@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_support_agent" viewBox="0 0 24 24" width="128" height="128" fill="#734EE8">
+  <style>
+    @keyframes mi_support_agent_nod {
+      0%,100% { transform: none }
+      17% { transform: translateY(.5px) rotate(-3deg) scale(1.035,.93) }
+      40% { transform: translateY(-.35px) rotate(5deg) scale(.97,1.04) }
+      62% { transform: translateY(.2px) rotate(2deg) scale(1.02,.97) }
+      82% { transform: rotate(-1deg) scale(.995,1.01) }
+    }
+    @keyframes mi_support_agent_blink {
+      0%,9%,39%,100% { transform: none }
+      18%,22% { transform: translateY(.3px) scale(1.1,.16) }
+      31% { transform: scale(.97,1.11) }
+    }
+    @keyframes mi_support_agent_listen {
+      0%,100% { transform: none }
+      12% { transform: translateY(-.22px) rotate(1deg) }
+      27% { transform: translateY(.45px) rotate(-2deg) }
+      49% { transform: translateY(-.23px) rotate(1.5deg) }
+      70% { transform: translateY(.12px) rotate(-.6deg) }
+    }
+    @keyframes mi_support_agent_answer {
+      0%,100% { transform: none }
+      17% { transform: rotate(-3deg) }
+      43% { transform: rotate(23deg) }
+      61% { transform: rotate(17deg) }
+      82% { transform: rotate(-3deg) }
+      93% { transform: rotate(1deg) }
+    }
+    .mi_support_agent_nod, .mi_support_agent_listen { transform-origin: 12px 12px }
+    .mi_support_agent_blink { transform-origin: 12px 13.65px }
+    .mi_support_agent_answer { transform-origin: 20.5px 15.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_support_agent_nod > .mi_support_agent_nod, svg.mi_support_agent:hover .mi_support_agent_nod {
+        animation: mi_support_agent_nod .8s ease-in-out
+      }
+      .mi_support_agent_blink > .mi_support_agent_blink, svg.mi_support_agent:hover .mi_support_agent_blink {
+        animation: mi_support_agent_blink .8s ease-in-out
+      }
+      .mi_support_agent_listen > .mi_support_agent_listen, svg.mi_support_agent:hover .mi_support_agent_listen {
+        animation: mi_support_agent_listen .8s ease-in-out
+      }
+      .mi_support_agent_answer > .mi_support_agent_answer, svg.mi_support_agent:hover .mi_support_agent_answer {
+        animation: mi_support_agent_answer .8s ease-in-out
+      }
+      svg.mi_support_agent:hover .mi_support_agent_autoplay { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_support_agent_nod">
+    <g class="mi_support_agent_nod mi_support_agent_autoplay">
+      <path fill="#977AFF" d="M6.1 10.45C6.4 7.62 8.92 5.55 12 5.55S17.6 7.62 17.9 10.45Q17.97 11.1 17.31 11C15.1 10.66 13.11 9.56 11.97 7.94Q11.73 7.59 11.52 7.96C10.62 9.66 8.79 10.77 6.72 11.11Q6.01 11.23 6.1 10.45Z"/>
+      <g class="mi_support_agent_blink">
+        <g class="mi_support_agent_blink mi_support_agent_autoplay">
+          <circle cx="9.3" cy="13.65" r="1.1"/>
+          <circle cx="14.7" cy="13.65" r="1.1"/>
+        </g>
+      </g>
+      <g class="mi_support_agent_listen">
+        <g class="mi_support_agent_listen mi_support_agent_autoplay">
+          <path d="M3.4 13V11.4a8.6 8.6 0 0 1 17.2 0V13" stroke="#734EE8" stroke-width="1.9" fill="none"/>
+          <g class="mi_support_agent_answer">
+            <g class="mi_support_agent_answer mi_support_agent_autoplay">
+              <path d="M20.5 15.5C20.5 18.52 18.08 20.8 14 20.8" stroke="#734EE8" stroke-width="1.7" fill="none"/>
+              <rect x="11" y="19.45" width="4.25" height="2.7" rx="1.35"/>
+            </g>
+          </g>
+          <rect x="1.5" y="11.35" width="3.95" height="6.05" rx="1.95"/>
+          <rect x="18.55" y="11.35" width="3.95" height="6.05" rx="1.95"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

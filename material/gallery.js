@@ -1939,5 +1939,6 @@ const gallery = {
   "mi_live_help": [3, "live_help"],
   "mi_help_center": [3, "help_center"],
   "mi_try": [3, "try"],
-  "mi_recent_actors": [3, "recent_actors"]
+  "mi_recent_actors": [3, "recent_actors"],
+  "mi_support_agent": [3, "support_agent"]
 }
