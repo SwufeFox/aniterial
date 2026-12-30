@@ -913,5 +913,6 @@ const simpleIcons = {
 "si_dtube":{"title":"DTube","slug":"dtube","hex":"F01A30","source":"https://github.com/dtube/about/blob/bb688ac6588bb6e664f61c0e10f03c51f577444b/img/kit/Logo_Black_D.svg","group":1,"jelly":"Stop"},
 "si_ducati":{"title":"Ducati","slug":"ducati","hex":"CC0000","source":"https://brandlogos.net/ducati-logo-vector-svg-92931.html","group":1,"jelly":"Checkpoint"},
 "si_duckdb":{"title":"DuckDB","slug":"duckdb","hex":"FFF000","source":"https://duckdb.org","group":3,"jelly":"Coin"},
-"si_duckduckgo":{"title":"DuckDuckGo","slug":"duckduckgo","hex":"DE5833","source":"https://github.com/duckduckgo/duckduckgo-privacy-extension/blob/5c6ac8d6a07421adbfb97ee2ff855dd7655f8d71/shared/img/logo-small-grayscale.svg","guidelines":"https://duckduckgo.com/press#press-materials","group":1,"jelly":"Flame"}
+"si_duckduckgo":{"title":"DuckDuckGo","slug":"duckduckgo","hex":"DE5833","source":"https://github.com/duckduckgo/duckduckgo-privacy-extension/blob/5c6ac8d6a07421adbfb97ee2ff855dd7655f8d71/shared/img/logo-small-grayscale.svg","guidelines":"https://duckduckgo.com/press#press-materials","group":1,"jelly":"Flame"},
+"si_dungeonsanddragons":{"title":"Dungeons & Dragons","slug":"dungeonsanddragons","hex":"ED1C24","source":"https://dnd.wizards.com/articles/features/basicrules","guidelines":"https://dnd.wizards.com/articles/features/fan-site-kit","aliases":{"aka":["D&D"]},"group":1,"jelly":"Group"}
 }
