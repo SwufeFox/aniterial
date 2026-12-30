@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_oppo" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="OPPO">
+  <style>
+    .si_oppo_play, .si_oppo_replay { transform-origin: 0 2.18px }
+    .si_oppo_play, svg.si_oppo:hover .si_oppo_replay {
+      animation: var(--si_oppo_hop) .8s cubic-bezier(.4,0,.32,1);
+    }
+    .si_oppo_tail, .si_oppo_tip { transform-origin: -1.6px 0 }
+    .si_oppo_tail, svg.si_oppo:hover .si_oppo_tip {
+      animation: var(--si_oppo_kick) .8s ease-in-out;
+    }
+    @keyframes si_oppo_first {
+      0%, 66%, 100% { transform: none }
+      9% { transform: scale(1.025,.84) }
+      20% { transform: translateY(-1.63px) scale(.92,1.19) }
+      29% { transform: translateY(-2.56px) scale(.98,1.02) }
+      43% { transform: scale(1.025,.84) }
+      54% { transform: translateY(-.42px) scale(.98,1.06) }
+      61% { transform: scale(1.01,.98) }
+    }
+    @keyframes si_oppo_second {
+      0%, 11%, 77%, 100% { transform: none }
+      20% { transform: scale(1.025,.86) }
+      31% { transform: translateY(-1.18px) scale(.94,1.16) }
+      40% { transform: translateY(-1.92px) scale(.98,1.03) }
+      54% { transform: scale(1.025,.86) }
+      65% { transform: translateY(-.34px) scale(.98,1.05) }
+      72% { transform: scale(1.01,.98) }
+    }
+    @keyframes si_oppo_third {
+      0%, 22%, 88%, 100% { transform: none }
+      31% { transform: scale(1.025,.86) }
+      42% { transform: translateY(-1.18px) scale(.94,1.16) }
+      51% { transform: translateY(-1.92px) scale(.98,1.03) }
+      65% { transform: scale(1.025,.86) }
+      76% { transform: translateY(-.34px) scale(.98,1.05) }
+      83% { transform: scale(1.01,.98) }
+    }
+    @keyframes si_oppo_last {
+      0%, 33%, 99%, 100% { transform: none }
+      42% { transform: scale(1.025,.84) }
+      53% { transform: translateY(-1.63px) scale(.92,1.19) }
+      62% { transform: translateY(-2.56px) scale(.98,1.02) }
+      76% { transform: scale(1.025,.84) }
+      87% { transform: translateY(-.42px) scale(.98,1.06) }
+      94% { transform: scale(1.01,.98) }
+    }
+    @keyframes si_oppo_tail_one {
+      0%, 14%, 80%, 100% { transform: none }
+      23% { transform: scaleY(.91) }
+      35% { transform: scaleY(1.14) }
+      48% { transform: scaleY(.94) }
+      59% { transform: scaleY(1.09) }
+      70% { transform: scaleY(.97) }
+    }
+    @keyframes si_oppo_tail_two {
+      0%, 25%, 91%, 100% { transform: none }
+      34% { transform: scaleY(.91) }
+      46% { transform: scaleY(1.14) }
+      59% { transform: scaleY(.94) }
+      70% { transform: scaleY(1.09) }
+      81% { transform: scaleY(.97) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_oppo_play, .si_oppo_replay, .si_oppo_tail, .si_oppo_tip { animation: none !important }
+    }
+  </style>
+  <defs>
+    <g id="si_oppo_bowl">
+      <path fill="#00865f" fill-rule="evenodd" d="M0-2.18C1.36-2.18 2.2-1.35 2.2 0S1.36 2.18 0 2.18-2.2 1.35-2.2 0-1.36-2.18 0-2.18Z
+        M0-.92C-.64-.92-.98-.57-.98 0S-.64.92 0 .92 .98.57 .98 0 .64-.92 0-.92Z"/>
+      <path fill="#20c58f" d="M-2.13.64Q-2.2.34-2.2 0C-2.2-1.35-1.36-2.18 0-2.18Q.4-2.18.73-2.08C.12-1.24-1.46-1.16-2.13.64Z"/>
+    </g>
+    <path id="si_oppo_stem" fill="#00865f" d="M-2.2 0H-.98V3.7Q-.98 4.1-1.38 4.1H-1.8Q-2.2 4.1-2.2 3.7Z"/>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g transform="translate(3.24 11)" style="--si_oppo_hop:si_oppo_first">
+    <g class="si_oppo_play"><g class="si_oppo_replay">
+      <use href="#si_oppo_bowl"/>
+    </g></g>
+  </g>
+  <g transform="translate(9.08 11)" style="--si_oppo_hop:si_oppo_second;--si_oppo_kick:si_oppo_tail_one">
+    <g class="si_oppo_play"><g class="si_oppo_replay">
+      <g class="si_oppo_tail"><g class="si_oppo_tip"><use href="#si_oppo_stem"/></g></g>
+      <use href="#si_oppo_bowl"/>
+    </g></g>
+  </g>
+  <g transform="translate(14.92 11)" style="--si_oppo_hop:si_oppo_third;--si_oppo_kick:si_oppo_tail_two">
+    <g class="si_oppo_play"><g class="si_oppo_replay">
+      <g class="si_oppo_tail"><g class="si_oppo_tip"><use href="#si_oppo_stem"/></g></g>
+      <use href="#si_oppo_bowl"/>
+    </g></g>
+  </g>
+  <g transform="translate(20.76 11)" style="--si_oppo_hop:si_oppo_last">
+    <g class="si_oppo_play"><g class="si_oppo_replay">
+      <use href="#si_oppo_bowl"/>
+    </g></g>
+  </g>
+</svg>

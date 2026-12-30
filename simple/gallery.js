@@ -69,5 +69,6 @@ const simpleIcons = {
 "si_bytedance":{"title":"ByteDance","slug":"bytedance","hex":"3C8CFF","source":"https://www.bytedance.com","group":5,"jelly":"Reply"},
 "si_meituan":{"title":"Meituan","slug":"meituan","hex":"FFD100","source":"https://www.meituan.com/media","aliases":{"loc":{"zh-CN":"美团"}},"group":3,"jelly":"Coin"},
 "si_xiaomi":{"title":"Xiaomi","slug":"xiaomi","hex":"FF6900","source":"https://www.mi.com/global","group":2,"jelly":"Flame"},
-"si_huawei":{"title":"Huawei","slug":"huawei","hex":"FF0000","source":"https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483","guidelines":"https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483","group":1,"jelly":"Stop"}
+"si_huawei":{"title":"Huawei","slug":"huawei","hex":"FF0000","source":"https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483","guidelines":"https://e.huawei.com/ph/material/partner/0a72728b864949c48b22106454352483","group":1,"jelly":"Stop"},
+"si_oppo":{"title":"OPPO","slug":"oppo","hex":"2D683D","source":"https://www.figma.com/community/file/832815970641696814/OPPO-Media-Kit","guidelines":"https://www.oppo.com/en/terms/","group":4,"jelly":"Sprout"}
 }
