@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_how_to_vote" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_how_to_vote_tray, .mi_how_to_vote_tray > g {
+      transform-origin: 12px 22.25px;
+      --mi_how_to_vote_motion: mi_how_to_vote_catch;
+    }
+    .mi_how_to_vote_slip, .mi_how_to_vote_slip > g {
+      transform-origin: 12.85px 7.5px;
+      --mi_how_to_vote_motion: mi_how_to_vote_cast;
+    }
+    .mi_how_to_vote_slot, .mi_how_to_vote_slot > g {
+      transform-origin: 12px 17.8px;
+      --mi_how_to_vote_motion: mi_how_to_vote_open;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_how_to_vote_auto, svg.mi_how_to_vote:hover .mi_how_to_vote_replay {
+        animation: var(--mi_how_to_vote_motion) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_how_to_vote_cast {
+      0%, 96%, 100% { transform: none; opacity: 1 }
+      13% { transform: translate(.55px,-.5px) rotate(8deg) scale(.97,.92); animation-timing-function: cubic-bezier(.45,0,.8,.55) }
+      40% { transform: translate(-.85px,16.5px) rotate(-45deg) scale(.93,1); opacity: 1 }
+      41% { transform: translate(-.85px,16.5px) rotate(-45deg) scale(.93,1); opacity: 0 }
+      48% { transform: translate(1.6px,1px) rotate(20deg) scale(.52); opacity: 0 }
+      63% { opacity: 1 }
+      71% { transform: translate(-.1px,0) rotate(-2.5deg) scale(1.02,1.01) }
+      83% { transform: translate(.1px,.17px) rotate(1.5deg) scale(1.01,.965) }
+    }
+    @keyframes mi_how_to_vote_catch {
+      0%, 29%, 78%, 100% { transform: none }
+      44% { transform: scale(1.075,.82) }
+      57% { transform: scale(.966,1.065) }
+      68% { transform: scale(1.012,.982) }
+    }
+    @keyframes mi_how_to_vote_open {
+      0%, 13%, 66%, 100% { transform: none }
+      29% { transform: scale(1.1,1.25) }
+      44% { transform: scale(.92,.89) }
+      56% { transform: scale(1.04,1.07) }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_how_to_vote_mouth">
+      <rect width="24" height="17.8"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_how_to_vote_tray mi_how_to_vote_auto">
+    <g class="mi_how_to_vote_replay">
+      <path fill="#22CA91" d="M2 17.4Q2 16.38 2.62 15.63L4.8 12.95C5.32 12.31 6.39 12.31 6.91 12.95L8.87 15.31Q9.23 15.75 9.7 15.75H14.3Q14.77 15.75 15.13 15.31L17.09 12.95C17.61 12.31 18.68 12.31 19.2 12.95L21.38 15.63Q22 16.38 22 17.4V19.36C22 21.23 20.98 22.25 19.11 22.25H4.89C3.02 22.25 2 21.23 2 19.36Z"/>
+      <g class="mi_how_to_vote_slot mi_how_to_vote_auto">
+        <g class="mi_how_to_vote_replay">
+          <rect x="5.25" y="15.6" width="13.5" height="3.1" rx="1.35" fill="#089665"/>
+          <rect x="6.5" y="16.5" width="11" height="1.3" rx=".58" fill="#fff"/>
+        </g>
+      </g>
+      <g clip-path="url(#mi_how_to_vote_mouth)">
+        <g class="mi_how_to_vote_slip mi_how_to_vote_auto">
+          <g class="mi_how_to_vote_replay">
+            <rect x="9.7" y="2.45" width="6.3" height="10.1" rx="1.12" transform="rotate(45 12.85 7.5)" fill="#fff" stroke="#089665" stroke-width="2.15"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
