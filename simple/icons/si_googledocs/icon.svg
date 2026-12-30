@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googledocs" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_googledocs_kick {
+      0%,100% { transform: none }
+      12% { transform: translateY(.7px) rotate(-4deg) scale(1.06,.9) }
+      29% { transform: translateY(-.24px) rotate(2.8deg) scale(.97,1.024) }
+      46% { transform: translateY(.28px) rotate(-1.6deg) scale(1.025,.967) }
+      65% { transform: translateY(-.15px) rotate(.9deg) scale(.99,1.012) }
+      82% { transform: rotate(-.45deg) scale(1.004,.995) }
+    }
+    @keyframes si_googledocs_curl {
+      0%,9%,100% { transform: none }
+      24% { transform: translate(1.4px,-1.4px) rotate(-7deg) }
+      42% { transform: translate(-.55px,.55px) rotate(3deg) }
+      60% { transform: translate(.35px,-.35px) rotate(-1.8deg) }
+      79% { transform: translate(-.15px,.15px) rotate(.7deg) }
+    }
+    @keyframes si_googledocs_write {
+      0% { stroke-dashoffset: 12.5 }
+      66% { stroke-dashoffset: 0; transform: scaleX(1.055) }
+      85% { transform: scaleX(.985) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googledocs_page, svg.si_googledocs:hover .si_googledocs_page > g {
+        transform-origin: 12px 12px;
+        animation: si_googledocs_kick .8s ease-in-out;
+      }
+      .si_googledocs_fold, svg.si_googledocs:hover .si_googledocs_fold > g {
+        transform-origin: 17.3px 4.2px;
+        animation: si_googledocs_curl .8s ease-in-out;
+      }
+      .si_googledocs_line, svg.si_googledocs:hover .si_googledocs_line > g {
+        transform-origin: 7.6px 13.5px;
+        animation: si_googledocs_write .3s ease-in-out var(--si_googledocs_delay) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_googledocs_paper">
+      <path d="M6.7 1.5H14.05Q14.87 1.5 15.45 2.08L19.42 6.05Q20 6.63 20 7.45V19.8A2.7 2.7 0 0 1 17.3 22.5H6.7A2.7 2.7 0 0 1 4 19.8V4.2A2.7 2.7 0 0 1 6.7 1.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_googledocs_page">
+    <g>
+      <g clip-path="url(#si_googledocs_paper)">
+        <path fill="#349bff" d="M3 1H21V23H3Z"/>
+        <g class="si_googledocs_fold">
+          <g><path fill="#106be3" d="M14.6 -1V5.1A1.8 1.8 0 0 0 16.4 6.9H23V-1Z"/></g>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.65" stroke-linecap="round" stroke-dasharray="11 14">
+        <g class="si_googledocs_line" style="--si_googledocs_delay: .075s">
+          <g><path d="M7.6 10.2H16.4"/></g>
+        </g>
+        <g class="si_googledocs_line" style="--si_googledocs_delay: .265s">
+          <g><path d="M7.6 13.5H16.4"/></g>
+        </g>
+        <g class="si_googledocs_line" style="--si_googledocs_delay: .455s">
+          <g><path d="M7.6 16.8H13.5"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
