@@ -474,5 +474,6 @@ const simpleIcons = {
 "si_bnbchain":{"title":"BNB Chain","slug":"bnbchain","hex":"F0B90B","source":"https://www.bnbchain.org","group":3,"jelly":"Coin"},
 "si_boardgamegeek":{"title":"BoardGameGeek","slug":"boardgamegeek","hex":"FF5100","source":"https://boardgamegeek.com","group":2,"jelly":"Tag"},
 "si_boat":{"title":"boAt","slug":"boat","hex":"E20722","source":"https://www.boat-lifestyle.com","group":1,"jelly":"Location"},
-"si_boehringeringelheim":{"title":"Boehringer Ingelheim","slug":"boehringeringelheim","hex":"00E47C","source":"https://www.boehringer-ingelheim.com","guidelines":"https://brand.boehringer-ingelheim.com","group":4,"jelly":"Activity"}
+"si_boehringeringelheim":{"title":"Boehringer Ingelheim","slug":"boehringeringelheim","hex":"00E47C","source":"https://www.boehringer-ingelheim.com","guidelines":"https://brand.boehringer-ingelheim.com","group":4,"jelly":"Activity"},
+"si_boeing":{"title":"Boeing","slug":"boeing","hex":"1D439C","source":"https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg","group":5,"jelly":"Share"}
 }

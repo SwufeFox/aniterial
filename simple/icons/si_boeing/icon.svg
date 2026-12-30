@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_boeing" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_boeing_globe,.si_boeing_globeReplay{transform-origin:7.85px 11.1px}
+    .si_boeing_orbit,.si_boeing_orbitReplay{transform-origin:4px 17.4px}
+    .si_boeing_wing,.si_boeing_wingReplay{transform-origin:12.25px 15.4px}
+    @keyframes si_boeing_inflate{
+      0%{transform:translateY(.85px) scale(.68,.48)}
+      25%{transform:scale(1.05,1.075)}
+      44%{transform:scale(.965,.96)}
+      65%{transform:scale(1.018,.988)}
+      100%{transform:none}
+    }
+    @keyframes si_boeing_trace{
+      0%,6%{stroke-dashoffset:114;opacity:0}
+      9%{stroke-dashoffset:109;opacity:1}
+      32%{stroke-dashoffset:77}
+      68%,100%{stroke-dashoffset:0;opacity:1}
+    }
+    @keyframes si_boeing_lift{
+      0%,29%{transform:rotate(8deg) scale(.91,.87)}
+      64%{transform:rotate(-1.6deg) scale(1.025)}
+      83%{transform:rotate(.8deg) scale(.985)}
+      100%{transform:none}
+    }
+    @keyframes si_boeing_fly{
+      0%,35%{transform:translate(-2.1px,.6px) rotate(13deg) scale(.1,.34);opacity:0}
+      43%{transform:translate(-1.4px,.5px) rotate(9deg) scale(.43,1.05);opacity:1}
+      67%{transform:rotate(-8deg) scale(1.025,.9)}
+      82%{transform:rotate(3.5deg) scale(.94,1.055)}
+      92%{transform:rotate(-1deg) scale(1.009,.985)}
+      100%{transform:none;opacity:1}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .si_boeing_globe,svg.si_boeing:hover .si_boeing_globeReplay{animation:si_boeing_inflate 740ms ease-in-out}
+      .si_boeing_orbit,svg.si_boeing:hover .si_boeing_orbitReplay{animation:si_boeing_lift 760ms ease-in-out}
+      .si_boeing_trail,svg.si_boeing:hover .si_boeing_trailReplay{animation:si_boeing_trace 800ms linear}
+      .si_boeing_wing,svg.si_boeing:hover .si_boeing_wingReplay{animation:si_boeing_fly 800ms cubic-bezier(.35,0,.22,1)}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_boeing_sweep">
+      <path d="M7.48 18.58C6.4 20.07 4.55 21.26 3.19 21.04C.98 20.68 2.11 16.47 4.16 13.22C6.84 8.93 11.34 4.62 14.94 2.86C11.65 5.74 8.2 9.69 5.91 13.78C4.5 16.29 3.09 19.56 4.68 19.56C5.42 19.56 6.4 19.11 7.48 18.58Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_boeing_globe">
+    <g class="si_boeing_globeReplay">
+      <circle cx="7.85" cy="11.1" r="5.52" fill="none" stroke="#359FFF" stroke-width="1.54"/>
+    </g>
+  </g>
+  <g class="si_boeing_orbit">
+    <g class="si_boeing_orbitReplay">
+      <g class="si_boeing_trail" clip-path="url(#si_boeing_sweep)">
+        <g class="si_boeing_trailReplay">
+          <path d="M7.6 18.5C6.01 19.76 4.71 20.35 3.78 20.32C1.64 20.27 3.04 16.63 5.07 13.47C7.4 9.47 11.55 5.19 15.1 2.73" pathLength="100" fill="none" stroke="#245ADB" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="112 166"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_boeing_wing">
+    <g class="si_boeing_wingReplay">
+      <path fill="#245ADB" d="M9.57 11.38C12.62 13.94 16.73 14.37 22.42 15.15Q22.7 15.21 22.42 15.28C18.39 15.63 14.91 15.96 12.49 16.46Q11.93 16.58 11.67 16.09Z"/>
+      <path fill="#2685F5" d="M9.57 11.38C12.62 13.94 16.73 14.37 22.42 15.15C17.73 14.96 14.14 14.68 12.09 14.41Q11.6 14.34 11.27 13.89Z"/>
+    </g>
+  </g>
+</svg>
