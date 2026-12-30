@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_cucumber" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_cucumber_pop {
+      0%,100% { transform: translateY(0) scale(1) }
+      15% { transform: translateY(.65px) scale(1.052,.89) }
+      32% { transform: translateY(-.08px) scale(.972,1.058) }
+      51% { transform: translateY(.18px) scale(1.036,.961) }
+      71% { transform: translateY(-.04px) scale(.988,1.017) }
+      87% { transform: translateY(.02px) scale(1.005,.995) }
+    }
+    @keyframes si_cucumber_turn {
+      0%,100% { transform: rotate(0) }
+      20% { transform: rotate(-12deg) }
+      49% { transform: rotate(9deg) }
+      74% { transform: rotate(-2.5deg) }
+    }
+    @keyframes si_cucumber_open {
+      0%,100% { transform: translateY(0) scale(1) }
+      20% { transform: translateY(.55px) scale(.74,.68) }
+      46% { transform: translateY(-.48px) scale(.92,1.075) }
+      68% { transform: translateY(.13px) scale(.99,.91) }
+      85% { transform: translateY(-.07px) scale(.98,1.03) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cucumber_bubble, .si_cucumber_bubble > g,
+      .si_cucumber_ring, .si_cucumber_ring > g { transform-origin: 12px 11px }
+      .si_cucumber_seed, .si_cucumber_seed > g { transform-origin: 12px 6.14px }
+      .si_cucumber_bubble, svg.si_cucumber:hover .si_cucumber_bubble > g {
+        animation: si_cucumber_pop 740ms ease-in-out;
+      }
+      .si_cucumber_ring, svg.si_cucumber:hover .si_cucumber_ring > g {
+        animation: si_cucumber_turn 760ms ease-in-out;
+      }
+      .si_cucumber_seed, svg.si_cucumber:hover .si_cucumber_seed > g {
+        animation: si_cucumber_open 480ms ease-in-out var(--si_cucumber_delay);
+      }
+      svg.si_cucumber:hover .si_cucumber_bubble,
+      svg.si_cucumber:hover .si_cucumber_ring,
+      svg.si_cucumber:hover .si_cucumber_seed { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_cucumber_grain" d="M12 5.06C12.58 5.06 13.04 5.54 13.04 6.14C13.04 6.92 12.47 7.87 12.15 8.4Q12 8.6 11.85 8.4C11.53 7.87 10.96 6.92 10.96 6.14C10.96 5.54 11.42 5.06 12 5.06Z"/>
+  </defs>
+  <g class="si_cucumber_bubble">
+    <g>
+      <path d="M12 2.2A8.8 8.8 0 0 0 10.25 19.625V21.8C15.8 20.82 20.8 16.48 20.8 11A8.8 8.8 0 0 0 12 2.2Z" fill="none" stroke="#00A66E" stroke-width="1.68" stroke-linejoin="round"/>
+      <g class="si_cucumber_ring" fill="#1BC781">
+        <g>
+          <g transform="rotate(112.5 12 11)" style="--si_cucumber_delay:80ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+          <g transform="rotate(157.5 12 11)" style="--si_cucumber_delay:120ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+          <g transform="rotate(202.5 12 11)" style="--si_cucumber_delay:160ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+          <g transform="rotate(247.5 12 11)" style="--si_cucumber_delay:200ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+          <g transform="rotate(292.5 12 11)" style="--si_cucumber_delay:240ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+          <g transform="rotate(337.5 12 11)" style="--si_cucumber_delay:280ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+          <g transform="rotate(22.5 12 11)" style="--si_cucumber_delay:320ms">
+            <g class="si_cucumber_seed"><g><use xlink:href="#si_cucumber_grain"/></g></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
