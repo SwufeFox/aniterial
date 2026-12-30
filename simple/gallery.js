@@ -364,5 +364,6 @@ const simpleIcons = {
 "si_autocannon":{"title":"AutoCannon","slug":"autocannon","hex":"3BA4B7","source":"https://github.com/mcollina/autocannon/blob/feeec71a7483153bd382de1c7ce5dfc31fa3c16f/autocannon-logo-icon-1000px.png","group":5,"jelly":"Link"},
 "si_autodesk":{"title":"Autodesk","slug":"autodesk","hex":"000000","source":"https://brand.autodesk.com/brand-system/logo","guidelines":"https://brand.autodesk.com/brand-system/logo","group":8,"jelly":"Code"},
 "si_autodeskmaya":{"title":"Autodesk Maya","slug":"autodeskmaya","hex":"37A5CC","source":"https://area.autodesk.com/learn/courses/maya-intro","group":5,"jelly":"Gem"},
-"si_autodeskrevit":{"title":"Autodesk Revit","slug":"autodeskrevit","hex":"186BFF","source":"https://www.autodesk.com/products/revit","group":5,"jelly":"File"}
+"si_autodeskrevit":{"title":"Autodesk Revit","slug":"autodeskrevit","hex":"186BFF","source":"https://www.autodesk.com/products/revit","group":5,"jelly":"File"},
+"si_autohotkey":{"title":"AutoHotkey","slug":"autohotkey","hex":"334455","source":"https://www.autohotkey.com","group":5,"jelly":"Prompt"}
 }
