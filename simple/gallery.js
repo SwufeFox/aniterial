@@ -445,5 +445,6 @@ const simpleIcons = {
 "si_bitbucket":{"title":"Bitbucket","slug":"bitbucket","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos","group":5,"jelly":"File"},
 "si_bitcoin":{"title":"Bitcoin","slug":"bitcoin","hex":"F7931A","source":"https://bitcoin.org","group":2,"jelly":"Coin"},
 "si_bitcoincash":{"title":"Bitcoin Cash","slug":"bitcoincash","hex":"0AC18E","source":"https://www.bitcoincash.org/graphics","group":4,"jelly":"Check"},
-"si_bitcoinsv":{"title":"Bitcoin SV","slug":"bitcoinsv","hex":"EAB300","source":"https://bitcoinsv.com","group":3,"jelly":"Coin"}
+"si_bitcoinsv":{"title":"Bitcoin SV","slug":"bitcoinsv","hex":"EAB300","source":"https://bitcoinsv.com","group":3,"jelly":"Coin"},
+"si_bitcomet":{"title":"BitComet","slug":"bitcomet","hex":"F49923","source":"https://en.wikipedia.org/wiki/File:BitComet_logo.svg","group":2,"jelly":"Bolt"}
 }

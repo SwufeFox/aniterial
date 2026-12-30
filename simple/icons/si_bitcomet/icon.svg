@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bitcomet" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .si_bitcomet_disk,.si_bitcomet_disk > g { transform-origin:12px 12px }
+    .si_bitcomet_crown,.si_bitcomet_crown > g { transform-origin:12px 3px }
+    .si_bitcomet_sides,.si_bitcomet_sides > g,.si_bitcomet_tail,.si_bitcomet_tail > g { transform-origin:12px 5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bitcomet_disk,svg.si_bitcomet:hover .si_bitcomet_disk > g { animation:si_bitcomet_drop .75s ease-in-out }
+      .si_bitcomet_crown,svg.si_bitcomet:hover .si_bitcomet_crown > g { animation:si_bitcomet_fan .8s ease-in-out }
+      .si_bitcomet_sides,svg.si_bitcomet:hover .si_bitcomet_sides > g { animation:si_bitcomet_stream .8s ease-in-out }
+      .si_bitcomet_tail,svg.si_bitcomet:hover .si_bitcomet_tail > g { animation:si_bitcomet_dive .8s ease-in-out }
+    }
+    @keyframes si_bitcomet_drop {
+      0%,100% { transform:none }
+      20% { transform:translateY(-.64px) scale(1.035,.952) }
+      40% { transform:translateY(.08px) scale(.964,1.032) }
+      54% { transform:translateY(.58px) scale(1.04,.93) }
+      74% { transform:translateY(-.16px) scale(.988,1.018) }
+      89% { transform:translateY(.06px) scale(1.006,.992) }
+    }
+    @keyframes si_bitcomet_dive {
+      0%,100% { transform:none }
+      17% { transform:scale(1.08,.4) }
+      40% { transform:scale(.93,1.11) }
+      58% { transform:scale(1.03,.891) }
+      75% { transform:scaleY(1.035) }
+      90% { transform:scaleY(.992) }
+    }
+    @keyframes si_bitcomet_stream {
+      0%,100% { transform:none }
+      23% { transform:scale(.947,.56) }
+      48% { transform:scale(1.018,1.085) }
+      66% { transform:scale(.99,.93) }
+      83% { transform:scaleY(1.022) }
+    }
+    @keyframes si_bitcomet_fan {
+      0%,100% { transform:none }
+      30% { transform:scale(.966,.78) }
+      57% { transform:scaleY(1.105) }
+      74% { transform:scaleY(.944) }
+      89% { transform:scaleY(1.018) }
+    }
+  </style>
+  <g class="si_bitcomet_disk">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#F68F1B"/>
+      <path fill="#FFC543" d="M1.5 12a10.5 10.5 0 0 1 21 0C20.9 8.07 17 5.6 12 5.6S3.1 8.07 1.5 12Z"/>
+      <g class="si_bitcomet_crown">
+        <g>
+          <path d="M3 11.33C3.32 6.57 7.12 2.9 12 2.9S20.68 6.57 21 11.33C21.06 12.13 20.01 12.35 19.68 11.65C17.82 7.72 15.13 5.65 12 5.65S6.18 7.72 4.32 11.65C3.99 12.35 2.94 12.13 3 11.33Z"/>
+        </g>
+      </g>
+      <g class="si_bitcomet_sides">
+        <g>
+          <path d="M9.48 4.28C6.93 6.99 5.19 11.7 5.84 16.91C5.95 17.78 7.06 17.8 7.2 16.94C7.88 12.71 8.66 9.4 11.07 5.26L10.63 4.16Z
+                   M14.52 4.28C17.07 6.99 18.81 11.7 18.16 16.91C18.05 17.78 16.94 17.8 16.8 16.94C16.12 12.71 15.34 9.4 12.93 5.26L13.37 4.16Z"/>
+        </g>
+      </g>
+      <g class="si_bitcomet_tail">
+        <g>
+          <path d="M10.46 4.39C10.59 9.54 10.95 14.41 11.31 18.68C11.39 19.57 12.61 19.57 12.69 18.68C13.05 14.41 13.41 9.54 13.54 4.39Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
