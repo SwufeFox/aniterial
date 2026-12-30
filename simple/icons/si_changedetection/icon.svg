@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_changedetection" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_changedetection_ring { transform-origin:12px 12px }
+    .si_changedetection_tip { transform-origin:17.65px 15.4px }
+    .si_changedetection_follow { --si_changedetection_lag:160ms }
+    @keyframes si_changedetection_pulse {
+      0%,100% { transform:none }
+      13% { transform:scale(.966,1.032) }
+      35% { transform:scale(1.037,.963) }
+      52% { transform:scale(.98,1.035) }
+      67% { transform:scale(1.036,.995) }
+      84% { transform:scale(1.021,1.027) }
+      93% { transform:scale(.994,1.003) }
+    }
+    @keyframes si_changedetection_cross {
+      0% { stroke-dashoffset:106; opacity:0 }
+      2% { opacity:1 }
+      82%,100% { stroke-dashoffset:5 }
+    }
+    @keyframes si_changedetection_swoop {
+      0% { transform:translate(-11.3px,-6.8px) rotate(0deg) scale(0) }
+      8% { transform:translate(-9.85px,-6.8px) rotate(0deg) scale(.58) }
+      16% { transform:translate(-8.6px,-6.49px) rotate(30deg) scale(.74) }
+      24% { transform:translate(-7.6px,-5.5px) rotate(53deg) scale(.78) }
+      54% { transform:translate(-4.45px,-1.3px) rotate(53deg) scale(.78) }
+      62% { transform:translate(-3.45px,-.31px) rotate(30deg) scale(.83) }
+      70% { transform:translate(-2.2px,0) rotate(0deg) scale(.9) }
+      82% { transform:translate(.24px,0) rotate(0deg) scale(1.12,.93) }
+      92% { transform:translate(-.14px,0) rotate(0deg) scale(.93,1.04) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_changedetection_ring.si_changedetection_auto,
+      svg.si_changedetection:hover .si_changedetection_ring.si_changedetection_replay {
+        animation:si_changedetection_pulse .8s ease-in-out
+      }
+      .si_changedetection_rail.si_changedetection_auto,
+      svg.si_changedetection:hover .si_changedetection_rail.si_changedetection_replay {
+        animation:si_changedetection_cross .64s linear var(--si_changedetection_lag,0ms) backwards
+      }
+      .si_changedetection_tip.si_changedetection_auto,
+      svg.si_changedetection:hover .si_changedetection_tip.si_changedetection_replay {
+        animation:si_changedetection_swoop .64s linear var(--si_changedetection_lag,0ms) backwards
+      }
+      svg.si_changedetection:hover .si_changedetection_auto { animation-delay:-.8s }
+    }
+  </style>
+  <defs>
+    <path id="si_changedetection_route" pathLength="100" stroke-dasharray="105 110"
+      d="M6.35 8.6H7.8C8.72 8.6 9.39 9.02 10.05 9.9L13.2 14.1C13.86 14.98 14.53 15.4 15.45 15.4H17.65"/>
+    <path id="si_changedetection_head" d="M15.65 13.55 17.65 15.4 15.65 17.25"/>
+    <mask id="si_changedetection_bridge" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect fill="white" width="24" height="24"/>
+      <g class="si_changedetection_follow" stroke="black" stroke-width="4.55">
+        <g class="si_changedetection_rail si_changedetection_auto">
+          <g class="si_changedetection_rail si_changedetection_replay"><use href="#si_changedetection_route"/></g>
+        </g>
+        <g class="si_changedetection_tip si_changedetection_auto">
+          <g class="si_changedetection_tip si_changedetection_replay"><use href="#si_changedetection_head"/></g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g stroke="#3C62E9">
+    <g class="si_changedetection_ring si_changedetection_auto">
+      <g class="si_changedetection_ring si_changedetection_replay">
+        <circle cx="12" cy="12" r="9.68" stroke-width="1.65"/>
+      </g>
+    </g>
+    <g mask="url(#si_changedetection_bridge)">
+      <g transform="translate(0 24) scale(1 -1)">
+        <g class="si_changedetection_rail si_changedetection_auto" stroke-width="1.83">
+          <g class="si_changedetection_rail si_changedetection_replay"><use href="#si_changedetection_route"/></g>
+        </g>
+        <g class="si_changedetection_tip si_changedetection_auto" stroke-width="1.72">
+          <g class="si_changedetection_tip si_changedetection_replay"><use href="#si_changedetection_head"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_changedetection_follow" stroke="#10B989">
+    <g class="si_changedetection_rail si_changedetection_auto" stroke-width="1.83">
+      <g class="si_changedetection_rail si_changedetection_replay"><use href="#si_changedetection_route"/></g>
+    </g>
+    <g class="si_changedetection_tip si_changedetection_auto" stroke-width="1.72">
+      <g class="si_changedetection_tip si_changedetection_replay"><use href="#si_changedetection_head"/></g>
+    </g>
+  </g>
+</svg>
