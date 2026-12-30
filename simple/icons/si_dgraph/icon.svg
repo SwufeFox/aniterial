@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_dgraph">
+  <style>
+    .si_dgraph_field { --si_dgraph_action: si_dgraph_react; --si_dgraph_pivot: 12px 12px }
+    .si_dgraph_source { --si_dgraph_action: si_dgraph_send; --si_dgraph_pivot: 8px 19.65px }
+    .si_dgraph_target { --si_dgraph_action: si_dgraph_catch; --si_dgraph_pivot: 16px 4.35px }
+    .si_dgraph_pulse { --si_dgraph_action: si_dgraph_pass; --si_dgraph_pivot: 8px 19.65px; transform: scale(0) }
+    .si_dgraph_part, .si_dgraph_part > g { transform-origin: var(--si_dgraph_pivot) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dgraph_part, svg.si_dgraph:hover .si_dgraph_part > g {
+        animation: var(--si_dgraph_action) 800ms ease-in-out
+      }
+      svg.si_dgraph:hover .si_dgraph_part { transform: none !important }
+      svg.si_dgraph:hover .si_dgraph_pulse > g { transform: scale(0) }
+    }
+    @keyframes si_dgraph_react {
+      0%, 46%, 94%, 100% { transform: none }
+      12% { transform: translate(-.18px,.32px) rotate(-5deg) scale(1.04,.94) }
+      27% { transform: translate(.12px,-.2px) rotate(3deg) scale(.96,1.05) }
+      61% { transform: translate(.22px,-.36px) rotate(6deg) scale(.95,1.055) }
+      74% { transform: rotate(-3deg) scale(1.035,.96) }
+      85% { transform: rotate(1deg) scale(.985,1.015) }
+    }
+    @keyframes si_dgraph_send {
+      0%, 56%, 100% { transform: none }
+      10% { transform: translate(-.2px,.3px) scale(1.26,.81) }
+      19% { transform: translate(.06px,-.15px) scale(1.16,1.23) }
+      29% { transform: translate(.38px,-.68px) scale(.84,1.03) }
+      42% { transform: translate(-.08px,.14px) scale(1.09,.94) }
+    }
+    @keyframes si_dgraph_pass {
+      0%, 11%, 66%, 100% { transform: scale(0) }
+      19% { transform: scale(1.06); animation-timing-function: ease-in }
+      32% { transform: translate(3.35px,-6.15px) scale(.93,1.12) }
+      36% { transform: translate(2.25px,-5.9px) scale(1.15,.92) }
+      45% { transform: translate(5.75px,-9.4px) scale(.94,1.12) }
+      49% { transform: translate(4.65px,-9.15px) scale(1.15,.92); animation-timing-function: ease-out }
+      60% { transform: translate(8.15px,-15.48px) scale(1.12) }
+      65% { transform: translate(8px,-15.3px) scale(0) }
+    }
+    @keyframes si_dgraph_catch {
+      0%, 51%, 100% { transform: none }
+      60% { transform: translate(.15px,-.18px) scale(1.12,1.2) }
+      70% { transform: translate(-.34px,.6px) scale(1.24,.81) }
+      81% { transform: translate(.08px,-.15px) scale(.92,1.1) }
+      91% { transform: scale(1.04,.965) }
+    }
+  </style>
+  <g class="si_dgraph_part si_dgraph_field">
+    <g>
+      <circle cx="12" cy="12" r="9" fill="#E50695"/>
+      <path fill="#FF466A" d="M3.13 13.52A9 9 0 0 1 13.52 3.13C8.08 3.76 3.76 8.08 3.13 13.52Z"/>
+    </g>
+  </g>
+  <g class="si_dgraph_part si_dgraph_source">
+    <g>
+      <circle cx="8" cy="19.65" r="2.85" fill="#FF3969"/>
+      <circle cx="8" cy="19.65" r="1.66" fill="#FFF"/>
+    </g>
+  </g>
+  <g class="si_dgraph_part si_dgraph_target">
+    <g>
+      <circle cx="16" cy="4.35" r="2.85" fill="#FF3969"/>
+      <circle cx="16" cy="4.35" r="1.66" fill="#FFF"/>
+    </g>
+  </g>
+  <path fill="#FFF" d="M7.5 19.38 9.83 14.78 8.37 15.13Q7.66 15.3 8.08 14.7L10.7 11.18 9.34 11.47Q8.6 11.62 9.1 11.04L15.54 4.02 16.5 4.62 14.17 9.22 15.63 8.87Q16.34 8.7 15.92 9.3L13.3 12.82 14.66 12.53Q15.4 12.38 14.9 12.96L8.46 19.98Z"/>
+  <g class="si_dgraph_part si_dgraph_pulse">
+    <g>
+      <circle cx="8" cy="19.65" r="1.42" fill="#FF3969" stroke="#FFF" stroke-width=".78"/>
+    </g>
+  </g>
+</svg>
