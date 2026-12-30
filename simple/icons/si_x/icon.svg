@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_x" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_x .si_x_lock, .si_x .si_x_cross, .si_x .si_x_replay { transform-origin: 12px 12px }
+    @keyframes si_x_lock {
+      0% { transform: translate(-.6px,-.8px) rotate(-12deg) scale(.79,.88) }
+      22% { transform: rotate(3deg) scale(1.045,.93) }
+      41% { transform: rotate(-2deg) scale(.96,1.04) }
+      60% { transform: rotate(1deg) scale(1.025,.97) }
+      80% { transform: rotate(-.5deg) scale(.99,1.01) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_x_cross {
+      0%,12% { transform: translate(-2px,2px) rotate(-31deg) scale(.53,.61) }
+      31% { transform: translate(-1.2px,1.2px) rotate(-15deg) scale(.79,.79) }
+      51% { transform: translate(.16px,-.16px) rotate(2deg) scale(1.005,1.025) }
+      68% { transform: translate(-.2px,.2px) rotate(-2deg) scale(.97,.93) }
+      85% { transform: rotate(1deg) scale(1.015) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_x .si_x_lock, svg.si_x:hover .si_x_lock > .si_x_replay { animation: si_x_lock .8s ease-in-out }
+      .si_x .si_x_cross, svg.si_x:hover .si_x_cross > .si_x_replay { animation: si_x_cross .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_x_under">
+      <path d="M-10-8H-5.55L23.85 32H-10ZM.15-8H34V32H29.55Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_x_lock">
+    <g class="si_x_replay">
+      <g clip-path="url(#si_x_under)">
+        <g class="si_x_cross">
+          <g class="si_x_replay">
+            <path d="M3.64 20.36 20.36 3.64" fill="none" stroke="#FF476A" stroke-width="3.48" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#604BEC" fill-rule="evenodd" d="
+        M3.4 1.9H7.95C8.64 1.9 9.18 2.19 9.58 2.74L21.94 19.54C22.72 20.6 21.97 22.1 20.6 22.1H16.05C15.36 22.1 14.82 21.81 14.42 21.26L2.06 4.46C1.28 3.4 2.03 1.9 3.4 1.9Z
+        M5.7 4.16H7.04Q7.59 4.16 7.92 4.6L18.7 19.26Q19.13 19.84 18.3 19.84H16.96Q16.41 19.84 16.08 19.4L5.3 4.74Q4.87 4.16 5.7 4.16Z"/>
+    </g>
+  </g>
+</svg>
