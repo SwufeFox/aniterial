@@ -590,5 +590,6 @@ const simpleIcons = {
 "si_chartmogul":{"title":"ChartMogul","slug":"chartmogul","hex":"13324B","source":"https://chartmogul.com/company/","group":5,"jelly":"RunLog"},
 "si_chase":{"title":"Chase","slug":"chase","hex":"117ACA","source":"https://commons.wikimedia.org/wiki/File:Chase_logo_2007.svg","group":5,"jelly":"Send"},
 "si_chatbot":{"title":"ChatBot","slug":"chatbot","hex":"0066FF","source":"https://chatbot.design","guidelines":"https://chatbot.design","group":5,"jelly":"Monitor"},
-"si_chatwoot":{"title":"Chatwoot","slug":"chatwoot","hex":"1F93FF","source":"https://www.chatwoot.com","group":5,"jelly":"Reply"}
+"si_chatwoot":{"title":"Chatwoot","slug":"chatwoot","hex":"1F93FF","source":"https://www.chatwoot.com","group":5,"jelly":"Reply"},
+"si_checkio":{"title":"CheckiO","slug":"checkio","hex":"008DB6","source":"https://py.checkio.org/blog/","group":5,"jelly":"Gem"}
 }

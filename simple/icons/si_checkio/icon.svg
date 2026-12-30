@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_checkio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_checkio_press { transform-origin: 9.25px 20.03px }
+    .si_checkio_open { transform-origin: 9.25px 12.65px }
+    .si_checkio_turn { transform-origin: 22.35px 10px }
+    .si_checkio_shine { transform-origin: 4.19px 11.39px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_checkio_press:not(.si_checkio_replay),
+      svg.si_checkio:hover .si_checkio_press.si_checkio_replay { animation: si_checkio_press 800ms ease-in-out }
+      .si_checkio_open:not(.si_checkio_replay),
+      svg.si_checkio:hover .si_checkio_open.si_checkio_replay { animation: si_checkio_open 800ms cubic-bezier(.28,.05,.27,1) }
+      .si_checkio_turn:not(.si_checkio_replay),
+      svg.si_checkio:hover .si_checkio_turn.si_checkio_replay { animation: si_checkio_turn 800ms ease-in-out }
+      .si_checkio_shine:not(.si_checkio_replay),
+      svg.si_checkio:hover .si_checkio_shine.si_checkio_replay { animation: si_checkio_shine 800ms ease-in-out }
+    }
+    @keyframes si_checkio_press {
+      0% { transform: translate(4px,-2.5px) scale(.86,.9) }
+      20% { transform: translate(2.6px,.6px) scale(1,.75) }
+      44% { transform: translate(0,-.12px) scale(1,1.032) }
+      65% { transform: scale(1,.965) }
+      81% { transform: scale(1,1.012) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_checkio_open {
+      0%,14% { transform: scaleX(.14) skewY(28deg) }
+      48% { transform: scaleX(1.034) skewY(-1.8deg) }
+      66% { transform: scaleX(.957) skewY(3.3deg) }
+      81% { transform: scaleX(1.012) skewY(-1deg) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_checkio_turn {
+      0%,34% { transform: scaleX(0) }
+      62% { transform: scaleX(1.17) }
+      80% { transform: scaleX(.92) }
+      100% { transform: none }
+    }
+    @keyframes si_checkio_shine {
+      0%,42% { transform: translate(-.45px,.9px) scale(.05); opacity: 0 }
+      69% { transform: translate(.1px,-.23px) scale(1.18); opacity: 1 }
+      84% { transform: scale(.9) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_checkio_press">
+    <g class="si_checkio_press si_checkio_replay">
+      <path fill="#099FF2" d="M9.25 12.65 5.14 7.91Q3.98 6.6 3.37 8.23L1.68 12.61Q1.34 13.48 2.07 14.12L8.32 19.65Q8.75 20.03 9.25 20.03L9.7 19.55V12.65Z"/>
+      <path fill="#066CCB" d="M9.25 12.65 5.69 17.32 8.32 19.65Q8.75 20.03 9.25 20.03L9.7 19.55V12.65Z"/>
+      <g class="si_checkio_open">
+        <g class="si_checkio_open si_checkio_replay">
+          <path fill="#09A6EB" d="M9.25 12.65 20.56 4.29Q22.35 2.98 22.35 5.2V12.46Q22.35 13.5 21.42 13.99L10.2 19.8Q9.74 20.03 9.25 20.03Z"/>
+          <g class="si_checkio_turn">
+            <g class="si_checkio_turn si_checkio_replay">
+              <path fill="#147EE0" d="M22.35 7.45 16.48 13.09 22.35 12.46Z"/>
+            </g>
+          </g>
+          <path fill="#58D9F6" d="M9.25 20.03V12.65L20.56 4.29Q22.35 2.98 22.35 5.2V7.45Z"/>
+        </g>
+      </g>
+      <g class="si_checkio_shine">
+        <g class="si_checkio_shine si_checkio_replay">
+          <path d="M3.8 12.32 4.58 10.46" fill="none" stroke="white" stroke-width="1.23" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
