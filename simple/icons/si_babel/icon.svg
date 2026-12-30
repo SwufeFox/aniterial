@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_babel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_babel_down {
+      0% { stroke-dashoffset: 112 }
+      24%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_babel_loop {
+      0%, 18% { stroke-dashoffset: 125 }
+      50%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_babel_sweep {
+      0%, 45% { stroke-dashoffset: 125 }
+      73%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_babel_overlap {
+      0%, 26% { opacity: 0 }
+      33%, 100% { opacity: 1 }
+    }
+    @keyframes si_babel_press {
+      0% { transform: rotate(-2deg) scale(.95,1.03) }
+      23% { transform: rotate(1deg) scale(1.05,.935) }
+      38% { transform: rotate(-1deg) scale(.985,1.03) }
+      52% { transform: rotate(1deg) scale(1.02,.985) }
+      69% { transform: rotate(2deg) scale(1.045,.94) }
+      81% { transform: rotate(-1deg) scale(.98,1.035) }
+      90% { transform: scale(1.01,.992) }
+      100% { transform: none }
+    }
+    @keyframes si_babel_flick {
+      0%, 44% { transform: rotate(3deg) scale(.96,1) }
+      58% { transform: rotate(-5deg) scale(.98,1.03) }
+      70% { transform: rotate(3.6deg) scale(1.055,1.015) }
+      81% { transform: rotate(-1.8deg) scale(.99,1.02) }
+      91% { transform: rotate(.75deg) }
+      100% { transform: none }
+    }
+    .si_babel_ink, .si_babel_ink > g { transform-origin: 12px 12px }
+    .si_babel_tail, .si_babel_tail > g { transform-origin: 11px 11.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_babel_auto, svg.si_babel:hover .si_babel_again {
+        animation: var(--si_babel_action) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_babel_stem" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_babel_auto" style="--si_babel_action:si_babel_down">
+        <path class="si_babel_again" d="M12.45 3.4 4.03 22.2" pathLength="100" stroke-dasharray="108 140" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </mask>
+    <mask id="si_babel_upper" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_babel_auto" style="--si_babel_action:si_babel_loop">
+        <path class="si_babel_again" d="M5.16 7.15C8.1 5.44 12.2 2.5 16.15 2.5 18.42 2.5 19.48 3.35 19.48 4.8 19.48 7.48 15.8 10.02 9.34 11.95" pathLength="100" stroke-dasharray="108 140" fill="none" stroke="white" stroke-width="4.3" stroke-linecap="round"/>
+      </g>
+    </mask>
+    <mask id="si_babel_lower" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_babel_auto" style="--si_babel_action:si_babel_sweep">
+        <path class="si_babel_again" d="M9.4 11.9C13.43 10.5 17.3 9.55 17.3 12 17.3 15.07 8.33 19 3.18 20.62" pathLength="100" stroke-dasharray="108 140" fill="none" stroke="white" stroke-width="4.25" stroke-linecap="round"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_babel_auto si_babel_ink" style="--si_babel_action:si_babel_press" fill="#FFC32C">
+    <g class="si_babel_again">
+      <g mask="url(#si_babel_stem)">
+        <path d="M11.15 3.7C11.54 2.81 12.39 2.49 13.11 2.84 13.8 3.18 13.94 3.68 13.55 4.5L7.3 17.78C6.1 20.21 5.13 21.82 4.38 22.35 4.02 22.6 3.68 22.39 3.73 21.92 3.94 19.93 4.88 17.68 5.81 15.79Z"/>
+        <g class="si_babel_auto" style="--si_babel_action:si_babel_overlap">
+          <path class="si_babel_again" fill="#EF930D" d="M11.15 3.7C11.54 2.81 12.39 2.49 13.11 2.84 13.8 3.18 13.94 3.68 13.55 4.5L12.93 5.82Q11.24 6.31 9.47 7.5Z"/>
+        </g>
+      </g>
+      <g class="si_babel_auto si_babel_tail" style="--si_babel_action:si_babel_flick">
+        <g class="si_babel_again" mask="url(#si_babel_lower)">
+          <path fill="#FFB51E" d="M9.55 10.98C11.39 10.33 13.32 9.34 15.02 9.34 16.34 9.34 17.4 9.75 18.03 10.44 18.55 11.01 18.81 11.59 18.81 12.29 18.81 15.54 11.92 19.04 5.77 20.6 4.91 20.81 3.83 20.98 3.32 20.8 2.96 20.67 2.94 20.34 3.28 20.03 3.91 19.45 5.04 19.03 6.23 18.53 10.54 16.67 15.84 13.93 15.84 12.6 15.84 12.17 15.43 11.98 14.87 11.95 13.27 11.86 11.36 12.33 9.99 12.55 9.47 12.65 8.99 12.28 8.93 11.88 8.86 11.49 9.11 11.12 9.55 10.98Z"/>
+          <path fill="#EF930D" d="M9.55 10.98C11.39 10.33 13.32 9.34 15.02 9.34 16.34 9.34 17.4 9.75 18.03 10.44Q16.39 10.89 14.87 11.95C13.27 11.86 11.36 12.33 9.99 12.55 9.47 12.65 8.99 12.28 8.93 11.88 8.86 11.49 9.11 11.12 9.55 10.98Z"/>
+        </g>
+      </g>
+      <g mask="url(#si_babel_upper)">
+        <path d="M5.02 6.79C6.86 4.34 12.53 1.48 16.19 1.48 19.04 1.48 20.98 2.45 20.98 4.76 20.98 8.44 15.86 11.27 10.26 12.55 9.47 12.73 8.92 12.52 8.89 11.97 8.85 11.45 9.41 10.97 10.13 10.69 14.51 9.16 18 6.86 18 4.88 18 3.99 17.22 3.64 16.05 3.64 13.23 3.64 10.39 5.23 7.46 6.84 6.78 7.22 5.91 7.61 5.3 7.53 4.98 7.5 4.79 7.11 5.02 6.79Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
