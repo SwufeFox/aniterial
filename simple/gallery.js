@@ -142,5 +142,6 @@ const simpleIcons = {
 "si_activision":{"title":"Activision","slug":"activision","hex":"000000","source":"https://www.activision.com","group":8,"jelly":"Board"},
 "si_activitypub":{"title":"ActivityPub","slug":"activitypub","hex":"F1007E","source":"https://activitypub.rocks","license":{"type":"CC0-1.0"},"group":7,"jelly":"Voice"},
 "si_actix":{"title":"Actix","slug":"actix","hex":"000000","source":"https://github.com/actix/actix-website/issues/18#issuecomment-393581556","group":8,"jelly":"Code"},
-"si_actualbudget":{"title":"Actual Budget","slug":"actualbudget","hex":"6B46C1","source":"https://github.com/actualbudget/actual/blob/f9f6917fcdeadd138f5e21c7bd24e475778c4263/packages/component-library/src/icons/logo/logo.svg","group":6,"jelly":"Wallet"}
+"si_actualbudget":{"title":"Actual Budget","slug":"actualbudget","hex":"6B46C1","source":"https://github.com/actualbudget/actual/blob/f9f6917fcdeadd138f5e21c7bd24e475778c4263/packages/component-library/src/icons/logo/logo.svg","group":6,"jelly":"Wallet"},
+"si_acura":{"title":"Acura","slug":"acura","hex":"000000","source":"https://www.acura.com","guidelines":"https://www.honda.com/privacy/terms-and-conditions","group":8,"jelly":"Code"}
 }

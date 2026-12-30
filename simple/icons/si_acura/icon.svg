@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_acura" width="128" height="128" viewBox="0 0 24 24" fill="#5841DC">
+  <style>
+    @keyframes si_acura_pinch {
+      0%,94%,100% { transform: none }
+      27% { transform: translateY(-1.12px) rotate(-15deg) scale(.94,.88) }
+      36% { transform: translateY(-1px) rotate(-14deg) scale(.95,.89) }
+      53% { transform: translateY(.15px) rotate(1.35deg) scale(1.02,1.012) }
+      69% { transform: translateY(-.18px) rotate(-2.7deg) scale(.99,.978) }
+      82% { transform: rotate(.65deg) }
+    }
+    @keyframes si_acura_bridge {
+      0%,93%,100% { transform: none }
+      31% { transform: translateY(-1.04px) scale(.92,1.32) }
+      56% { transform: translateY(.32px) scale(1.05,.87) }
+      72% { transform: translateY(-.14px) scale(.98,1.08) }
+    }
+    @keyframes si_acura_flex {
+      0%,8%,100% { transform: none }
+      34% { transform: scale(.95,1.035) }
+      58% { transform: scale(1.04,.956) }
+      76% { transform: scale(.983,1.015) }
+      89% { transform: scale(1.006,.995) }
+    }
+    .si_acura_jaw { transform-origin: 11px 11px; --si_acura_move: si_acura_pinch }
+    .si_acura_joint { transform-origin: 12px 11.2px; --si_acura_move: si_acura_bridge }
+    .si_acura_rim { transform-origin: 12px 12px; --si_acura_move: si_acura_flex }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_acura .si_acura_start, svg.si_acura:hover .si_acura_replay {
+        animation: var(--si_acura_move) .8s cubic-bezier(.35,0,.3,1);
+      }
+    }
+  </style>
+  <g class="si_acura_joint si_acura_start">
+    <g class="si_acura_joint si_acura_replay">
+      <rect x="9.3" y="10.3" width="5.4" height="1.8" rx=".6"/>
+    </g>
+  </g>
+  <g fill="#987BFF">
+    <g class="si_acura_jaw si_acura_start">
+      <g class="si_acura_jaw si_acura_replay">
+        <path id="si_acura_blade" d="M10.96 3.46C10.96 2.34 9.54 2.11 9.1 3.2L6.71 9.14C6.15 10.53 5.94 11.94 5.78 13.44L5.24 18.58C5.08 20.03 6.93 20.48 7.55 19.2L10.64 12.7C10.87 12.23 10.96 11.78 10.96 11.25Z"/>
+      </g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_acura_jaw si_acura_start">
+        <g class="si_acura_jaw si_acura_replay">
+          <use href="#si_acura_blade"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_acura_rim si_acura_start">
+    <g class="si_acura_rim si_acura_replay">
+      <path fill-rule="evenodd" d="M12 1.5C19.43 1.5 22.5 4.76 22.5 12S19.43 22.5 12 22.5 1.5 19.24 1.5 12 4.57 1.5 12 1.5ZM12 3.4C5.85 3.4 3.6 5.85 3.6 12S5.85 20.6 12 20.6 20.4 18.15 20.4 12 18.15 3.4 12 3.4Z"/>
+    </g>
+  </g>
+</svg>
