@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_dropbox" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_dropbox_lift {
+      0%, 100% { transform: none }
+      23% { transform: translate(.52px,.58px) rotate(21deg) scale(.81,.42) }
+      44% { transform: translate(-.4px,-.93px) rotate(-6deg) scale(1.045,1.14) }
+      63% { transform: translate(.12px,.22px) rotate(3deg) scale(.96,.91) }
+      81% { transform: translate(-.08px,-.14px) rotate(-1deg) scale(1.01,1.035) }
+    }
+    @keyframes si_dropbox_spread {
+      0%, 10%, 100% { transform: none }
+      32% { transform: translate(.5px,-.45px) rotate(-20deg) scale(.82,.46) }
+      53% { transform: translate(-.43px,.54px) rotate(6deg) scale(1.045,1.12) }
+      70% { transform: translate(.11px,-.19px) rotate(-3deg) scale(.96,.91) }
+      85% { transform: translate(-.06px,.07px) rotate(1deg) scale(1.01,1.025) }
+    }
+    @keyframes si_dropbox_drop {
+      0%, 22%, 100% { transform: none }
+      36% { transform: translateY(-.76px) scale(.86,.88) }
+      53% { transform: translateY(1.18px) scale(.94,1.12) }
+      62% { transform: translateY(1.72px) scale(1.14,.76) }
+      78% { transform: translateY(-.31px) scale(.95,1.08) }
+      90% { transform: translateY(.13px) scale(1.025,.96) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_dropbox_back { --si_dropbox_motion: si_dropbox_lift }
+      .si_dropbox_front { --si_dropbox_motion: si_dropbox_spread }
+      .si_dropbox_base { --si_dropbox_motion: si_dropbox_drop }
+      .si_dropbox_play, svg.si_dropbox:hover .si_dropbox_play > g {
+        transform-origin: 0 0;
+        animation: var(--si_dropbox_motion) .8s cubic-bezier(.38,0,.24,1);
+      }
+      svg.si_dropbox:hover .si_dropbox_play { transform: none !important }
+    }
+  </style>
+  <defs>
+    <g id="si_dropbox_tile">
+      <path fill="currentColor" d="M-4.85-.3H4.85V0C4.85.24 4.72.43 4.46.58L.56 2.84Q0 3.16-.56 2.84L-4.46.58C-4.72.43-4.85.24-4.85 0Z"/>
+      <path d="M-.56-2.84Q0-3.16.56-2.84L4.46-.82Q4.85-.61 4.85-.3T4.46.22L.56 2.24Q0 2.56-.56 2.24L-4.46.22Q-4.85.01-4.85-.3T-4.46-.82Z"/>
+    </g>
+  </defs>
+  <g class="si_dropbox_back" fill="#228ff9" color="#5bbdff">
+    <g transform="translate(6.4 5.5)">
+      <g class="si_dropbox_play"><g><use xlink:href="#si_dropbox_tile"/></g></g>
+    </g>
+    <g transform="translate(17.6 5.5) scale(-1 1)">
+      <g class="si_dropbox_play"><g><use xlink:href="#si_dropbox_tile"/></g></g>
+    </g>
+  </g>
+  <g class="si_dropbox_front" fill="#0864ff" color="#39a2ff">
+    <g transform="translate(6.4 13)">
+      <g class="si_dropbox_play"><g><use xlink:href="#si_dropbox_tile"/></g></g>
+    </g>
+    <g transform="translate(17.6 13) scale(-1 1)">
+      <g class="si_dropbox_play"><g><use xlink:href="#si_dropbox_tile"/></g></g>
+    </g>
+  </g>
+  <g class="si_dropbox_base" transform="translate(12 18.5)" fill="#1258f2" color="#309bff">
+    <g class="si_dropbox_play"><g><use xlink:href="#si_dropbox_tile"/></g></g>
+  </g>
+</svg>
