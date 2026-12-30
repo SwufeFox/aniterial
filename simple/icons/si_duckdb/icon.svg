@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_duckdb" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="DuckDB">
+  <style>
+    .si_duckdb_disk, .si_duckdb_disk > g { transform-origin: 12px 12px }
+    .si_duckdb_store, .si_duckdb_store > g { transform-origin: 9.4px 12px }
+    .si_duckdb_port, .si_duckdb_port > g { transform-origin: 15.8px 12px }
+
+    @keyframes si_duckdb_bounce {
+      0%, 94%, 100% { transform: none }
+      13% { transform: translateX(.35px) scale(.96,1.035) }
+      30% { transform: translateX(-.4px) scale(1.04,.92) }
+      46% { transform: translateX(-.14px) scale(.94,1.06) }
+      60% { transform: translateX(.32px) scale(1.045,.945) }
+      73% { transform: translateX(-.12px) scale(.98,1.024) }
+      85% { transform: scale(1.008,.992) }
+    }
+    @keyframes si_duckdb_lookup {
+      0%, 13%, 94%, 100% { transform: none }
+      30% { transform: translateX(-.84px) scale(.78,1.14) }
+      46% { transform: translateX(-.44px) scale(1.09,.86) }
+      60% { transform: translateX(.42px) scale(1.05,.98) }
+      73% { transform: translateX(-.24px) scale(.96,1.055) }
+      85% { transform: translateX(.1px) scale(1.016,.98) }
+    }
+    @keyframes si_duckdb_query {
+      0%, 100% { transform: none }
+      13% { transform: translateX(.46px) scale(.76,1.1) }
+      30% { transform: translateX(-1.55px) scale(1.17,.83) }
+      46% { transform: translateX(-.04px) scale(.77,1.19) }
+      60% { transform: translateX(.58px) scale(1,.92) }
+      73% { transform: translateX(-.26px) scale(.89,1.08) }
+      85% { transform: translateX(.12px) scale(1.025,.96) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_duckdb_disk, svg.si_duckdb:hover .si_duckdb_disk > g { animation: si_duckdb_bounce .8s ease-in-out }
+      .si_duckdb_store, svg.si_duckdb:hover .si_duckdb_store > g { animation: si_duckdb_lookup .8s ease-in-out }
+      .si_duckdb_port, svg.si_duckdb:hover .si_duckdb_port > g { animation: si_duckdb_query .8s ease-in-out }
+      svg.si_duckdb:hover :is(.si_duckdb_disk,.si_duckdb_store,.si_duckdb_port) { transform: none !important }
+    }
+  </style>
+  <defs>
+    <circle id="si_duckdb_circle" cx="9.4" cy="12" r="3.85"/>
+    <path id="si_duckdb_slot" d="M16.05 10.4h1.6a1.6 1.6 0 0 1 0 3.2h-1.6a.25.25 0 0 1-.25-.25v-2.7a.25.25 0 0 1 .25-.25Z"/>
+    <mask id="si_duckdb_openings" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_duckdb_store" fill="black"><g><use href="#si_duckdb_circle"/></g></g>
+      <g class="si_duckdb_port" fill="black"><g><use href="#si_duckdb_slot"/></g></g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_duckdb_disk">
+    <g>
+      <g mask="url(#si_duckdb_openings)" fill="#D67206">
+        <circle cx="12" cy="12" r="10.5"/>
+        <circle cx="12" cy="12" r="9.7" fill="#FFDA09"/>
+        <g stroke="#D67206" stroke-width=".96">
+          <g class="si_duckdb_store"><g><use href="#si_duckdb_circle"/></g></g>
+          <g class="si_duckdb_port"><g><use href="#si_duckdb_slot"/></g></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
