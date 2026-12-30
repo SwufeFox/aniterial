@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_crewai" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_crewai_body { transform-origin: 12px 12px }
+    .si_crewai_fold { transform-origin: 11px 11px }
+    @keyframes si_crewai_turn {
+      0%, 100% { transform: none }
+      18% { transform: rotate(13deg) scale(1.06,.86) }
+      43% { transform: rotate(-17deg) scale(.93,1.015) }
+      65% { transform: rotate(6deg) scale(1.035,.96) }
+      83% { transform: rotate(-2.5deg) scale(.99,1.012) }
+    }
+    @keyframes si_crewai_curl {
+      0%, 8%, 100% { transform: none }
+      26% { transform: translate(-.35px,.8px) rotate(-8deg) scale(.91,.81) }
+      49% { transform: translate(.28px,-.32px) rotate(9deg) scale(1.04,1.075) }
+      69% { transform: translate(-.15px,.36px) rotate(-4deg) scale(.97,.93) }
+      85% { transform: translate(.08px,-.1px) rotate(2deg) scale(1.015,1.025) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_crewai_body.si_crewai_load, svg.si_crewai:hover .si_crewai_body.si_crewai_replay {
+        animation: si_crewai_turn 750ms cubic-bezier(.33,0,.24,1)
+      }
+      .si_crewai_fold.si_crewai_load, svg.si_crewai:hover .si_crewai_fold.si_crewai_replay {
+        animation: si_crewai_curl 800ms cubic-bezier(.33,0,.24,1)
+      }
+      svg.si_crewai:hover .si_crewai_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_crewai_mark" d="M13.76 1.54
+      C16.41 1.54 19.51 4.04 19.51 6.64
+      C19.51 8.09 18.66 9.9 17.81 11.27
+      C17.09 12.43 16.45 13.33 15.34 13.04
+      C14.02 12.7 13.16 11.58 13.16 10.11
+      C13.16 8.77 13.69 7.66 14.17 6.35
+      C14.34 5.89 14.1 5.63 13.71 5.92
+      C11.28 7.72 8.42 12.15 8.42 15.41
+      C8.42 17.27 9.32 17.83 10.96 17.83
+      C13.7 17.83 16.09 16.36 17.83 14.31
+      C18.68 13.31 19.12 12.92 19.8 12.92
+      C20.74 12.92 21.28 13.99 21.28 15.02
+      C21.28 18.19 15.66 22.46 10.41 22.46
+      C5.46 22.46 2.72 19.54 2.72 15.04
+      C2.72 9.39 8.51 1.54 13.76 1.54Z"/>
+    <clipPath id="si_crewai_inside"><use href="#si_crewai_mark"/></clipPath>
+  </defs>
+  <g class="si_crewai_body si_crewai_load">
+    <g class="si_crewai_body si_crewai_replay">
+      <use href="#si_crewai_mark" fill="#ff594b"/>
+      <g clip-path="url(#si_crewai_inside)">
+        <g class="si_crewai_fold si_crewai_load">
+          <g class="si_crewai_fold si_crewai_replay">
+            <path fill="#dc3037" d="M9.26 17.53
+              C7.69 16.84 6.77 15.35 6.77 13.47
+              C6.77 9.14 10.57 4.24 13.63 4.24
+              C15.27 4.24 15.42 5.62 14.7 6.98
+              C14.04 8.24 13.16 9.12 13.16 10.11
+              C11.91 11.54 10.3 14.61 9.26 17.53Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
