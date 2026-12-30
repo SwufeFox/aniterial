@@ -918,5 +918,6 @@ const simpleIcons = {
 "si_dunked":{"title":"Dunked","slug":"dunked","hex":"2DA9D7","source":"https://dunked.com","group":5,"jelly":"Model"},
 "si_dunzo":{"title":"Dunzo","slug":"dunzo","hex":"00D290","source":"https://www.dunzo.com","group":4,"jelly":"Repost"},
 "si_duolingo":{"title":"Duolingo","slug":"duolingo","hex":"58CC02","source":"https://design.duolingo.com","guidelines":"https://design.duolingo.com","group":4,"jelly":"Sprout"},
-"si_duplicati":{"title":"Duplicati","slug":"duplicati","hex":"1E3A8A","source":"https://duplicati.com","group":5,"jelly":"Copy"}
+"si_duplicati":{"title":"Duplicati","slug":"duplicati","hex":"1E3A8A","source":"https://duplicati.com","group":5,"jelly":"Copy"},
+"si_dvc":{"title":"DVC","slug":"dvc","hex":"13ADC7","source":"https://iterative.ai/brand/","guidelines":"https://iterative.ai/brand/","aliases":{"aka":["Data Version Control"]},"group":5,"jelly":"Activity"}
 }
