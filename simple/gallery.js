@@ -744,5 +744,6 @@ const simpleIcons = {
 "si_countingworkspro":{"title":"CountingWorks PRO","slug":"countingworkspro","hex":"2E3084","source":"https://www.countingworks.com/blog","group":5,"jelly":"Workflow"},
 "si_coursera":{"title":"Coursera","slug":"coursera","hex":"0056D2","source":"https://about.coursera.org/press","group":5,"jelly":"Connect"},
 "si_coveralls":{"title":"Coveralls","slug":"coveralls","hex":"3F5767","source":"https://coveralls.io","group":5,"jelly":"Star"},
-"si_coze":{"title":"Coze","slug":"coze","hex":"4D53E8","source":"https://www.coze.com/home","group":5,"jelly":"Reasoning"}
+"si_coze":{"title":"Coze","slug":"coze","hex":"4D53E8","source":"https://www.coze.com/home","group":5,"jelly":"Reasoning"},
+"si_cpanel":{"title":"cPanel","slug":"cpanel","hex":"FF6C2C","source":"https://cpanel.net/company/cpanel-brand-guide/","group":2,"jelly":"Tools"}
 }
