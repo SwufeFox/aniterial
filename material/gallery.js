@@ -1971,5 +1971,6 @@ const gallery = {
   "mi_hide_source": [4, "hide_source"],
   "mi_gif": [4, "gif"],
   "mi_gif_box": [4, "gif_box"],
-  "mi_3d_rotation": [4, "3d_rotation"]
+  "mi_3d_rotation": [4, "3d_rotation"],
+  "mi_animation": [4, "animation"]
 }

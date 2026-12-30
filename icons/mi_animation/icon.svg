@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_animation" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.3">
+  <style>
+    .mi_animation_tail { transform-origin:9.1px 14.9px; --mi_animation_roll:mi_animation_tail }
+    .mi_animation_middle { transform-origin:12px 12px; --mi_animation_roll:mi_animation_middle }
+    .mi_animation_lead { transform-origin:14.9px 9.1px; --mi_animation_roll:mi_animation_lead }
+    svg.mi_animation > g > g { transform-origin:inherit }
+    svg.mi_animation:hover > g { transform:none !important }
+    svg.mi_animation > g, svg.mi_animation:hover > g > g {
+      animation:var(--mi_animation_roll) .8s cubic-bezier(.33,0,.27,1)
+    }
+    @keyframes mi_animation_lead {
+      0% { transform:translate(-5.8px,5.8px) rotate(-72deg) scale(.94,1) }
+      12% { transform:translate(-5.92px,5.92px) rotate(-51deg) scale(.79,1.09); animation-timing-function:ease-in }
+      27% { transform:translate(-3.9px,1.85px) rotate(-53deg) scale(1.16,.86); animation-timing-function:ease-out }
+      42% { transform:translate(.53px,-.52px) rotate(-39deg) scale(.88,1.07) }
+      60% { transform:translate(-.35px,.28px) rotate(-32deg) scale(1.05,.96) }
+      75% { transform:translate(.09px,-.1px) rotate(-22deg) scale(.99,1.02) }
+      89%,100% { transform:none }
+    }
+    @keyframes mi_animation_middle {
+      0%,10% { transform:translate(-2.9px,2.9px) rotate(-72deg) scale(.94,1) }
+      24% { transform:translate(-3.12px,3.15px) rotate(-52deg) scale(.83,1.09); animation-timing-function:ease-in }
+      38% { transform:translate(-1.82px,.28px) rotate(-51deg) scale(1.13,.91); animation-timing-function:ease-out }
+      53% { transform:translate(.8px,-.74px) rotate(-38deg) scale(.91,1.07) }
+      70% { transform:translate(-.41px,.32px) rotate(-30deg) scale(1.05,.96) }
+      84% { transform:translate(.12px,-.1px) rotate(-19deg) scale(.98,1.01) }
+      95%,100% { transform:none }
+    }
+    @keyframes mi_animation_tail {
+      0%,20% { transform:rotate(-72deg) scale(.94,1) }
+      35% { transform:translate(-.43px,.48px) rotate(-49deg) scale(.85,1.09) }
+      56% { transform:translate(1.15px,-1.65px) rotate(-43deg) scale(1.12,.94) }
+      74% { transform:translate(-.36px,.38px) rotate(-36deg) scale(.93,1.06) }
+      88% { transform:translate(.15px,-.13px) rotate(-23deg) scale(1.02,.99) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.mi_animation > g, svg.mi_animation:hover > g > g { animation:none }
+    }
+  </style>
+  <g class="mi_animation_tail" stroke="#B59AFF">
+    <g><circle cx="9.1" cy="14.9" r="6.15"/></g>
+  </g>
+  <g class="mi_animation_middle" stroke="#977AFF">
+    <g><circle cx="12" cy="12" r="6.15"/></g>
+  </g>
+  <g class="mi_animation_lead" stroke="#734EE8">
+    <g><circle cx="14.9" cy="9.1" r="6.15"/></g>
+  </g>
+</svg>
