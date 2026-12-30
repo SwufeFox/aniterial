@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_d3">
+  <style>
+    .si_d3_arc { transform-origin: 8px 12px }
+    .si_d3_top, .si_d3_bottom { transform-origin: 16.5px 12px }
+    @keyframes si_d3_sweep {
+      0% { stroke-dashoffset: 27; transform: scale(.75,.79) }
+      34% { stroke-dashoffset: 0; transform: scale(1.03,.95) }
+      48% { transform: scale(.94,1.04) }
+      64% { transform: scale(1.02,.988) }
+      82%,100% { transform: none }
+    }
+    @keyframes si_d3_echo {
+      0%,15% { stroke-dashoffset: 34; transform: translateX(.8px) scale(.67,.84) }
+      46% { stroke-dashoffset: 0; transform: scale(1.055,1.075) }
+      59% { transform: scale(.935,.965) }
+      74% { transform: scale(1.025,1.015) }
+      90%,100% { transform: none }
+    }
+    @keyframes si_d3_return {
+      0%,36% { stroke-dashoffset: 34; transform: translateX(.65px) scale(.76,.88) }
+      65% { stroke-dashoffset: 0; transform: scale(1.07,1.09) }
+      78% { transform: scale(.92,.96) }
+      90% { transform: scale(1.02,1.016) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_d3_play, svg.si_d3:hover .si_d3_replay {
+        animation: var(--si_d3_motion) .8s cubic-bezier(.35,0,.25,1)
+      }
+      .si_d3_arc { --si_d3_motion: si_d3_sweep }
+      .si_d3_top { --si_d3_motion: si_d3_echo }
+      .si_d3_bottom { --si_d3_motion: si_d3_return }
+      svg.si_d3:hover .si_d3_play { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_d3_bow">
+      <path d="M2.22 2H3.08A10 10 0 0 1 3.08 22H2.22Q1.45 22 1.45 21.23V18.67Q1.45 17.9 2.22 17.9H3.08A5.9 5.9 0 0 0 3.08 6.1H2.22Q1.45 6.1 1.45 5.33V2.77Q1.45 2 2.22 2Z"/>
+    </clipPath>
+    <clipPath id="si_d3_lobe">
+      <path d="M10.99 2H16.5A6.025 6.025 0 0 1 16.5 14.05H15.29Q14.59 14.05 14.7 13.38Q14.87 12 14.7 10.62Q14.59 9.95 15.29 9.95H16.5A1.925 1.925 0 0 0 16.5 6.1H13.72Q13.28 6.1 13.02 5.69Q12.07 4.2 10.59 3.03C10.09 2.63 10.32 2 10.99 2Z"/>
+    </clipPath>
+  </defs>
+  <g fill="none" stroke-width="5.6" stroke-dasharray="34 42">
+    <g class="si_d3_play si_d3_arc">
+      <g class="si_d3_replay si_d3_arc">
+        <path stroke="#FFBD28" clip-path="url(#si_d3_bow)" d="M0 4.05H3.08A7.95 7.95 0 0 1 3.08 19.95H0"/>
+      </g>
+    </g>
+    <g stroke="#FF791A">
+      <g class="si_d3_play si_d3_top">
+        <g class="si_d3_replay si_d3_top">
+          <path clip-path="url(#si_d3_lobe)" d="M8.5 4.05H16.5A3.975 3.975 0 0 1 16.5 12H13"/>
+        </g>
+      </g>
+      <g transform="translate(0 24) scale(1 -1)">
+        <g class="si_d3_play si_d3_bottom">
+          <g class="si_d3_replay si_d3_bottom">
+            <path clip-path="url(#si_d3_lobe)" d="M13 12H16.5A3.975 3.975 0 0 0 16.5 4.05H8.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
