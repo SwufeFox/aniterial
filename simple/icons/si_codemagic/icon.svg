@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_codemagic" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_codemagic_body,.si_codemagic_window { transform-origin:12px 12px }
+    .si_codemagic_glint { transform-origin:12px 3.9px }
+    @keyframes si_codemagic_twinkle {
+      0%,100% { transform:none }
+      18% { transform:rotate(-12deg) scale(.96,.69) }
+      39% { transform:rotate(13deg) scale(.88,1.075) }
+      60% { transform:rotate(-5deg) scale(1.045,.94) }
+      81% { transform:rotate(1.7deg) scale(.985,1.015) }
+    }
+    @keyframes si_codemagic_open {
+      0%,100% { transform:none }
+      23% { transform:rotate(-31deg) scale(.5) }
+      46% { transform:rotate(19deg) scale(1.075) }
+      65% { transform:rotate(-6deg) scale(.935) }
+      83% { transform:rotate(2deg) scale(1.02) }
+    }
+    @keyframes si_codemagic_flash {
+      0%,12%,100% { transform:none; opacity:1 }
+      32% { transform:translateY(.55px) scale(.54,.27); opacity:.35 }
+      55% { transform:translateY(-.13px) scale(1.1,1.14); opacity:1 }
+      73% { transform:translateY(.12px) scale(.95,.88) }
+      88% { transform:translateY(-.06px) scale(1.02,1.045) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_codemagic_auto.si_codemagic_body,svg.si_codemagic:hover .si_codemagic_replay.si_codemagic_body {
+        animation:si_codemagic_twinkle .74s cubic-bezier(.38,0,.22,1)
+      }
+      .si_codemagic_auto.si_codemagic_window,svg.si_codemagic:hover .si_codemagic_replay.si_codemagic_window {
+        animation:si_codemagic_open .76s cubic-bezier(.38,0,.22,1)
+      }
+      .si_codemagic_auto.si_codemagic_glint,svg.si_codemagic:hover .si_codemagic_replay.si_codemagic_glint {
+        animation:si_codemagic_flash .8s cubic-bezier(.38,0,.22,1)
+      }
+      svg.si_codemagic:hover .si_codemagic_auto { transform:none!important; opacity:1!important }
+    }
+  </style>
+  <defs>
+    <mask id="si_codemagic_cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="#fff"/>
+      <g class="si_codemagic_auto si_codemagic_window">
+        <g class="si_codemagic_replay si_codemagic_window">
+          <path fill="#000" transform="rotate(-14 12 12)" d="M12 6.3
+            C12.29 6.3 12.46 6.52 12.61 6.83 L13.65 9.05 Q14.06 9.94 14.95 10.35 L17.17 11.39
+            C17.48 11.54 17.7 11.71 17.7 12 C17.7 12.29 17.48 12.46 17.17 12.61 L14.95 13.65
+            Q14.06 14.06 13.65 14.95 L12.61 17.17 C12.46 17.48 12.29 17.7 12 17.7
+            C11.71 17.7 11.54 17.48 11.39 17.17 L10.35 14.95 Q9.94 14.06 9.05 13.65 L6.83 12.61
+            C6.52 12.46 6.3 12.29 6.3 12 C6.3 11.71 6.52 11.54 6.83 11.39 L9.05 10.35
+            Q9.94 9.94 10.35 9.05 L11.39 6.83 C11.54 6.52 11.71 6.3 12 6.3Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_codemagic_auto si_codemagic_body">
+    <g class="si_codemagic_replay si_codemagic_body">
+      <path fill="#F6593C" mask="url(#si_codemagic_cutout)" d="M12 1.6
+        C13.22 1.6 13.82 2.56 14.3 3.68 L15.52 6.55 C15.91 7.48 16.52 8.09 17.45 8.48 L20.32 9.7
+        C21.44 10.18 22.4 10.78 22.4 12 C22.4 13.22 21.44 13.82 20.32 14.3 L17.45 15.52
+        C16.52 15.91 15.91 16.52 15.52 17.45 L14.3 20.32 C13.82 21.44 13.22 22.4 12 22.4
+        C10.78 22.4 10.18 21.44 9.7 20.32 L8.48 17.45 C8.09 16.52 7.48 15.91 6.55 15.52 L3.68 14.3
+        C2.56 13.82 1.6 13.22 1.6 12 C1.6 10.78 2.56 10.18 3.68 9.7 L6.55 8.48
+        C7.48 8.09 8.09 7.48 8.48 6.55 L9.7 3.68 C10.18 2.56 10.78 1.6 12 1.6Z"/>
+      <g class="si_codemagic_auto si_codemagic_glint">
+        <g class="si_codemagic_replay si_codemagic_glint">
+          <path fill="#FFCB49" d="M12 2.66 C12.66 2.66 13.11 3.5 13.47 4.55
+            C13.6 4.95 13.32 5.2 12.94 5.06 Q12 4.71 11.06 5.06
+            C10.68 5.2 10.4 4.95 10.53 4.55 C10.89 3.5 11.34 2.66 12 2.66Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
