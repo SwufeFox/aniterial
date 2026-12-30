@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_add_box" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_add_box_body { --mi-add-box: mi_add_box_bounce }
+    .mi_add_box_face { --mi-add-box: mi_add_box_press }
+    .mi_add_box_bar { --mi-add-box: mi_add_box_stretch }
+    .mi_add_box_stem { --mi-add-box: mi_add_box_turn }
+    svg.mi_add_box g { transform-origin: 12px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_add_box .mi_add_box_auto,
+      svg.mi_add_box:hover .mi_add_box_auto > g {
+        animation: var(--mi-add-box) .8s cubic-bezier(.35,0,.25,1);
+      }
+    }
+    @keyframes mi_add_box_bounce {
+      0%, 92%, 100% { transform: none }
+      18% { transform: translateY(.56px) scale(1.043,.934) }
+      39% { transform: translateY(-.52px) scale(.972,1.024) }
+      59% { transform: translateY(.34px) scale(1.029,.963) }
+      77% { transform: translateY(-.16px) scale(.994,1.009) }
+    }
+    @keyframes mi_add_box_press {
+      0%, 36%, 77%, 100% { transform: none }
+      17% { transform: translateY(.42px) }
+      60% { transform: translateY(.17px) }
+    }
+    @keyframes mi_add_box_stretch {
+      0% { transform: scale(.52,1) }
+      26% { transform: scale(1.1,.95) }
+      44% { transform: scale(.91,1.05) }
+      63% { transform: scale(1.055,.98) }
+      80% { transform: scale(.985,1) }
+      95%, 100% { transform: none }
+    }
+    @keyframes mi_add_box_turn {
+      0%, 20% { transform: rotate(-90deg) scale(.92,.47) }
+      48% { transform: rotate(9deg) scale(.96,1.11) }
+      66% { transform: rotate(-4deg) scale(1.04,.93) }
+      83% { transform: rotate(1deg) scale(.99,1.025) }
+      97%, 100% { transform: none }
+    }
+  </style>
+  <g class="mi_add_box_auto mi_add_box_body">
+    <g>
+      <path fill="#F49A19" d="M2.2 17.35H21.8V18.25A3.55 3.55 0 0 1 18.25 21.8H5.75A3.55 3.55 0 0 1 2.2 18.25Z"/>
+      <g class="mi_add_box_auto mi_add_box_face">
+        <g>
+          <rect fill="#FFC544" x="2.2" y="2.2" width="19.6" height="18.7" rx="3.55"/>
+          <g class="mi_add_box_auto mi_add_box_bar" fill="#FFF">
+            <g><rect x="6" y="10.55" width="12" height="2.9" rx="1.45"/></g>
+          </g>
+          <g class="mi_add_box_auto mi_add_box_stem" fill="#FFF">
+            <g><rect x="10.55" y="6" width="2.9" height="12" rx="1.45"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

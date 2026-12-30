@@ -2082,5 +2082,6 @@ const gallery = {
   "mi_published_with_changes": [2, "published_with_changes"],
   "mi_unpublished": [2, "unpublished"],
   "mi_auto_delete": [2, "auto_delete"],
-  "mi_assured_workload": [2, "assured_workload"]
+  "mi_assured_workload": [2, "assured_workload"],
+  "mi_add_box": [1, "add_box"]
 }
