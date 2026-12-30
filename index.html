@@ -146,6 +146,8 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 #starCopy{margin:10px auto 6px;max-width:21em;font-size:15px;line-height:1.65;text-wrap:balance;color:var(--muted)}
 .star-choice{margin:0 auto 14px;min-height:44px;width:fit-content;color:var(--muted);gap:8px;cursor:pointer}
 .star-choice input{margin:0;width:17px;height:17px;accent-color:var(--blue)}
+#starNotice{margin:0;color:var(--muted);font-size:13px;text-wrap:balance}
+#starNotice:not(:empty){margin:-10px 0 16px}
 .star-actions{display:flex;gap:10px}
 .star-actions>*{min-height:46px;font-size:15px;font-weight:550}
 #starSkip{flex:1;background:var(--wash);color:var(--on)}
@@ -216,6 +218,7 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <h2 id="starTitle" tabindex="-1" autofocus>给 Aniterial 点个 Star？</h2>
 <p id="starCopy">如果这套动画图标对你有帮助，欢迎在 GitHub 上支持我们。</p>
 <label class="star-choice"><input type="checkbox" id="starRemember">下次不再提示</label>
+<p id="starNotice" role="status"></p>
 <div class="star-actions">
 <button type="button" id="starSkip">直接进入</button>
 <a id="starLink" href="https://github.com/mizorewww/aniterial" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a>
@@ -1190,7 +1193,11 @@ function inviteStar(){
   try{
    if(e.target.checked)localStorage.setItem(hideKey,'1')
    else localStorage.removeItem(hideKey)
-  }catch{}
+   el('starNotice').textContent=''
+  }catch{
+   e.target.checked=!e.target.checked
+   el('starNotice').textContent='浏览器未能保存这次选择，已保留原设置。'
+  }
  }
  starPrompt.onclose=()=>{
   try{sessionStorage.setItem(seenKey,'1')}catch{}
