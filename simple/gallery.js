@@ -124,5 +124,6 @@ const simpleIcons = {
 "si_9gag":{"title":"9GAG","slug":"9gag","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:9gag_logo.svg","group":8,"jelly":"Code"},
 "si_aframe":{"title":"A-Frame","slug":"aframe","hex":"EF2D5E","source":"https://aframe.io/docs","group":1,"jelly":"Target"},
 "si_abdownloadmanager":{"title":"AB Download Manager","slug":"abdownloadmanager","hex":"897BFF","source":"https://abdownloadmanager.com","license":{"type":"Apache-2.0"},"aliases":{"aka":["ABDM"]},"group":5,"jelly":"Download"},
-"si_abb":{"title":"ABB","slug":"abb","hex":"FF000F","source":"https://global.abb","group":1,"jelly":"Stop"}
+"si_abb":{"title":"ABB","slug":"abb","hex":"FF000F","source":"https://global.abb","group":1,"jelly":"Stop"},
+"si_abbott":{"title":"Abbott","slug":"abbott","hex":"008FC7","source":"https://commons.wikimedia.org/wiki/File:Logo_Abbott_Laboratories.svg","group":5,"jelly":"Connect"}
 }

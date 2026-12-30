@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_abbott" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_abbott_body { transform-origin:12px 12px; --si_abbott_move:si_abbott_spring }
+    .si_abbott_loop { transform-origin:3.2px 15.2px; --si_abbott_move:si_abbott_curl }
+    .si_abbott_hook { transform-origin:3.2px 15.2px; --si_abbott_move:si_abbott_tuck }
+    .si_abbott_tip { transform-origin:20.8px 7.6px; --si_abbott_move:si_abbott_snap }
+    .si_abbott_play, svg.si_abbott:hover .si_abbott_replay {
+      animation:var(--si_abbott_move) .8s ease-in-out;
+    }
+    @keyframes si_abbott_spring {
+      0%,100% { transform:scale(1) }
+      14% { transform:scale(1.035,.89) }
+      36% { transform:scale(.955,1.085) }
+      57% { transform:scale(1.019,.95) }
+      75% { transform:scale(.984,1.025) }
+      89% { transform:scale(1.006,.99) }
+    }
+    @keyframes si_abbott_curl {
+      0%,6% { stroke-dashoffset:31.8 }
+      41%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_abbott_tuck {
+      0%,100% { transform:scaleX(1) skewY(0deg) }
+      12% { transform:scaleX(.74) skewY(7deg) }
+      31% { transform:scaleX(1.055) skewY(-4deg) }
+      47% { transform:scaleX(.965) skewY(1.8deg) }
+      62% { transform:scaleX(1.012) skewY(-.8deg) }
+      75% { transform:scaleX(1) skewY(0deg) }
+    }
+    @keyframes si_abbott_snap {
+      0%,39% { stroke-dashoffset:19.9; transform:scaleX(1) skewY(0deg) }
+      61% { stroke-dashoffset:0; transform:scaleX(1.014) skewY(4.2deg) }
+      74% { stroke-dashoffset:0; transform:scaleX(.947) skewY(-2.5deg) }
+      86% { stroke-dashoffset:0; transform:scaleX(1.011) skewY(1deg) }
+      97%,100% { stroke-dashoffset:0; transform:scaleX(1) skewY(0deg) }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .si_abbott_play, svg.si_abbott:hover .si_abbott_replay { animation:none }
+    }
+  </style>
+  <g class="si_abbott_body si_abbott_play" stroke="#269EFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_abbott_body si_abbott_replay">
+      <g class="si_abbott_loop si_abbott_play">
+        <g class="si_abbott_loop si_abbott_replay">
+          <path stroke="#007BD9" stroke-dasharray="31.4 40" d="M3.2 15.2v1.5a2 2 0 0 0 2 2h13.6a2 2 0 0 0 2-2V7.6"/>
+        </g>
+      </g>
+      <g class="si_abbott_hook si_abbott_play">
+        <g class="si_abbott_hook si_abbott_replay">
+          <path d="M15.1 10.9H5.2a2 2 0 0 0-2 2v2.3"/>
+        </g>
+      </g>
+      <g class="si_abbott_tip si_abbott_play">
+        <g class="si_abbott_tip si_abbott_replay">
+          <path stroke-dasharray="19.5 28" d="M20.8 7.6v-.3a2 2 0 0 0-2-2H3.2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
