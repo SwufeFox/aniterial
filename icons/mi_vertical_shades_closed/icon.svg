@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_vertical_shades_closed" fill="#FFC544">
+  <style>
+    @keyframes mi_vertical_shades_closed_turn {
+      0%, 100% { transform: none; fill: #FFC544 }
+      26% { transform: skewX(-4deg) scale(.65,.95); fill: #F59A17 }
+      37% { transform: skewX(-2deg) scale(.69,.94); fill: #F59A17 }
+      61% { transform: skewX(2.6deg) scale(1.17,1.018); fill: #FFC544 }
+      79% { transform: skewX(-1.15deg) scale(.92,.99) }
+      92% { transform: skewX(.35deg) scale(1.025,1) }
+    }
+    @keyframes mi_vertical_shades_closed_pull {
+      0%, 76%, 100% { transform: none }
+      17% { transform: scale(1.025,.82) }
+      35% { transform: scale(.99,1.14) }
+      55% { transform: scale(1.01,.96) }
+    }
+    @keyframes mi_vertical_shades_closed_settle {
+      0%, 40%, 100% { transform: none }
+      54% { transform: scale(1.028,.86) }
+      64% { transform: scale(.994,1.04) }
+      75% { transform: scale(1.045,.8) }
+      89% { transform: scale(.985,1.09) }
+    }
+    .mi_vertical_shades_closed_part, .mi_vertical_shades_closed_part > g {
+      transform-origin: var(--pivot) 5px;
+    }
+    .mi_vertical_shades_closed_part, svg.mi_vertical_shades_closed:hover .mi_vertical_shades_closed_part > g {
+      animation: mi_vertical_shades_closed_turn .56s ease-in-out var(--lag);
+    }
+    .mi_vertical_shades_closed_rail, svg.mi_vertical_shades_closed:hover .mi_vertical_shades_closed_rail > g {
+      transform-origin: 12px 5px;
+      animation: mi_vertical_shades_closed_pull .8s ease-in-out;
+    }
+    .mi_vertical_shades_closed_sill, svg.mi_vertical_shades_closed:hover .mi_vertical_shades_closed_sill > g {
+      transform-origin: 12px 21px;
+      animation: mi_vertical_shades_closed_settle .8s ease-in-out;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_vertical_shades_closed g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_vertical_shades_closed_part" style="--pivot:4.96px;--lag:0s">
+    <g><rect x="4" y="4.4" width="1.92" height="15.2" rx=".6"/></g>
+  </g>
+  <g class="mi_vertical_shades_closed_part" style="--pivot:8.48px;--lag:.06s">
+    <g><rect x="7.52" y="4.4" width="1.92" height="15.2" rx=".6"/></g>
+  </g>
+  <g class="mi_vertical_shades_closed_part" style="--pivot:12px;--lag:.12s">
+    <g><rect x="11.04" y="4.4" width="1.92" height="15.2" rx=".6"/></g>
+  </g>
+  <g class="mi_vertical_shades_closed_part" style="--pivot:15.52px;--lag:.18s">
+    <g><rect x="14.56" y="4.4" width="1.92" height="15.2" rx=".6"/></g>
+  </g>
+  <g class="mi_vertical_shades_closed_part" style="--pivot:19.04px;--lag:.24s">
+    <g><rect x="18.08" y="4.4" width="1.92" height="15.2" rx=".6"/></g>
+  </g>
+  <g class="mi_vertical_shades_closed_rail">
+    <g><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2Z"/></g>
+  </g>
+  <g class="mi_vertical_shades_closed_sill" fill="#F59A17">
+    <g><rect x="2" y="19" width="20" height="2" rx="1"/></g>
+  </g>
+</svg>
