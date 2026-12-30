@@ -294,5 +294,6 @@ const simpleIcons = {
 "si_appgallery":{"title":"AppGallery","slug":"appgallery","hex":"FF0000","source":"https://appgallery.huawei.com","aliases":{"aka":["HUAWEI AppGallery"]},"group":1,"jelly":"Gift"},
 "si_appian":{"title":"Appian","slug":"appian","hex":"2322F0","source":"https://appian.com","guidelines":"https://assets.appian.com/uploads/assets/Appian_BrandGuidelines_Newsroom.pdf","group":5,"jelly":"Send"},
 "si_appimage":{"title":"AppImage","slug":"appimage","hex":"739FB9","source":"https://appimage.org","group":5,"jelly":"Gem"},
-"si_appium":{"title":"Appium","slug":"appium","hex":"EE376D","source":"https://github.com/openjs-foundation/artwork/blob/270575392800eb17a02612203f6f0d5868c634a7/projects/appium/appium-icon-mono.svg","guidelines":"https://github.com/openjs-foundation/artwork/tree/270575392800eb17a02612203f6f0d5868c634a7/projects/appium","group":1,"jelly":"Target"}
+"si_appium":{"title":"Appium","slug":"appium","hex":"EE376D","source":"https://github.com/openjs-foundation/artwork/blob/270575392800eb17a02612203f6f0d5868c634a7/projects/appium/appium-icon-mono.svg","guidelines":"https://github.com/openjs-foundation/artwork/tree/270575392800eb17a02612203f6f0d5868c634a7/projects/appium","group":1,"jelly":"Target"},
+"si_applearcade":{"title":"Apple Arcade","slug":"applearcade","hex":"000000","source":"https://www.apple.com/apple-arcade","group":8,"jelly":"Model"}
 }
