@@ -2207,5 +2207,6 @@ const gallery = {
   "mi_ramp_left": [7, "ramp_left"],
   "mi_ramp_right": [7, "ramp_right"],
   "mi_roundabout_left": [7, "roundabout_left"],
-  "mi_roundabout_right": [7, "roundabout_right"]
+  "mi_roundabout_right": [7, "roundabout_right"],
+  "mi_fmd_bad": [7, "fmd_bad"]
 }
