@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_pentagon">
+  <style>
+    .mi_pentagon_body, .mi_pentagon_rock { transform-origin: 12px 12px }
+    .mi_pentagon_edge, .mi_pentagon_ripple { transform-origin: 12px 21.8px }
+    @keyframes mi_pentagon_balance {
+      0%, 96%, 100% { transform: none }
+      10% { transform: translate(0,.84px) rotate(0deg) scale(1.04,.915) }
+      27% { transform: translate(-.68px,-.91px) rotate(-13deg) scale(.946,1.012) }
+      40% { transform: translate(0,1px) rotate(0deg) scale(1.045,.898) }
+      54% { transform: translate(.56px,-.72px) rotate(9.5deg) scale(.962,1.017) }
+      65% { transform: translate(0,.55px) rotate(0deg) scale(1.029,.944) }
+      76% { transform: translate(-.28px,-.37px) rotate(-4.3deg) scale(.988,1.01) }
+      87% { transform: translate(.1px,-.12px) rotate(1.65deg) scale(1,.997) }
+    }
+    @keyframes mi_pentagon_press {
+      0%, 7%, 98%, 100% { transform: none }
+      15% { transform: skewY(0deg) scaleY(.64) }
+      31% { transform: skewY(-4.6deg) scaleY(1.26) }
+      45% { transform: skewY(.8deg) scaleY(.56) }
+      59% { transform: skewY(3.6deg) scaleY(1.19) }
+      69% { transform: skewY(0deg) scaleY(.78) }
+      81% { transform: skewY(-1.7deg) scaleY(1.1) }
+      91% { transform: skewY(.6deg) scaleY(.96) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_pentagon_body, svg.mi_pentagon:hover .mi_pentagon_rock {
+        animation: mi_pentagon_balance .8s cubic-bezier(.36,0,.34,1)
+      }
+      .mi_pentagon_edge, svg.mi_pentagon:hover .mi_pentagon_ripple {
+        animation: mi_pentagon_press .8s ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_pentagon_outline">
+      <path d="M10.59 2.46C11.43 1.86 12.57 1.86 13.41 2.46L21.28 8.15C22.12 8.76 22.48 9.84 22.16 10.83L19.11 20.13C18.79 21.12 17.87 21.8 16.83 21.8H7.17C6.13 21.8 5.21 21.12 4.89 20.13L1.84 10.83C1.52 9.84 1.88 8.76 2.72 8.15Z"/>
+    </clipPath>
+  </defs>
+  <g class="mi_pentagon_body">
+    <g class="mi_pentagon_rock">
+      <g clip-path="url(#mi_pentagon_outline)">
+        <rect width="24" height="24" fill="#FF4769"/>
+        <g class="mi_pentagon_edge">
+          <g class="mi_pentagon_ripple">
+            <path fill="#E62259" d="M1 17H3C4.67 19.65 5.46 20.79 7.45 20.79H16.55C18.54 20.79 19.33 19.65 21 17H23V26H1Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
