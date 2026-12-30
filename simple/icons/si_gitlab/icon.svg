@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gitlab" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_gitlab_press {
+      0%,96%,100% { transform:scale(1) }
+      19% { transform:scale(.82,1.04) }
+      43% { transform:scale(1.035,.89) }
+      65% { transform:scale(.966,1.037) }
+      82% { transform:scale(1.013,.986) }
+    }
+    @keyframes si_gitlab_left {
+      0%,79%,100% { transform:rotate(0) scale(1) }
+      20% { transform:rotate(-32deg) scale(.72,.87) }
+      45% { transform:rotate(6deg) scale(1.04,1.06) }
+      62% { transform:rotate(-2deg) scale(.99,.975) }
+    }
+    @keyframes si_gitlab_right {
+      0%,6%,85%,100% { transform:rotate(0) scale(1) }
+      26% { transform:rotate(32deg) scale(.72,.87) }
+      51% { transform:rotate(-6deg) scale(1.04,1.06) }
+      68% { transform:rotate(2deg) scale(.99,.975) }
+    }
+    @keyframes si_gitlab_fold {
+      0%,95%,100% { transform:scale(1) }
+      29% { transform:scale(.52,.24) }
+      58% { transform:scale(1.12,1.085) }
+      74% { transform:scale(.95,.934) }
+      87% { transform:scale(1.017,1.023) }
+    }
+    .si_gitlab_body { --si_gitlab_motion:si_gitlab_press; --si_gitlab_pivot:12px 12px }
+    .si_gitlab_panels { --si_gitlab_pivot:12px 22.2px }
+    .si_gitlab_l { --si_gitlab_motion:si_gitlab_left }
+    .si_gitlab_r { --si_gitlab_motion:si_gitlab_right }
+    .si_gitlab_c { --si_gitlab_motion:si_gitlab_fold }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_gitlab_play,svg.si_gitlab:hover .si_gitlab_play > g {
+        transform-origin:var(--si_gitlab_pivot);
+        animation:var(--si_gitlab_motion) .8s cubic-bezier(.36,0,.24,1);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_gitlab_edge">
+      <path d="M1.85 10.16 4.73 2.49C5.03 1.69 6.16 1.71 6.43 2.53L8.19 7.83Q8.36 8.34 8.9 8.34H15.1Q15.64 8.34 15.81 7.83L17.57 2.53C17.84 1.71 18.97 1.69 19.27 2.49L22.15 10.16C22.98 12.37 22.26 14.73 20.35 16.15L12.72 21.92Q12 22.46 11.28 21.92L3.65 16.15C1.74 14.73 1.02 12.37 1.85 10.16Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_gitlab_play si_gitlab_body">
+    <g>
+      <g class="si_gitlab_panels" clip-path="url(#si_gitlab_edge)">
+        <path fill="#FC6D26" d="M0 0H24V24H0Z"/>
+        <g class="si_gitlab_play si_gitlab_l">
+          <g>
+            <path fill="#FFC442" d="M7.55 9.55 3.66 13.44Q2.59 14.51 2.52 15.85L1 25H13.6L8.3 10.23Z"/>
+          </g>
+        </g>
+        <g class="si_gitlab_play si_gitlab_r">
+          <g>
+            <path fill="#FFC442" d="M16.45 9.55 20.34 13.44Q21.41 14.51 21.48 15.85L23 25H10.4L15.7 10.23Z"/>
+          </g>
+        </g>
+        <g class="si_gitlab_play si_gitlab_c">
+          <g>
+            <path fill="#ED421B" d="M7.55 9.55 9.96 11.73Q10.44 12.16 11.1 12.16H12.9Q13.56 12.16 14.04 11.73L16.45 9.55 12 23.23Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

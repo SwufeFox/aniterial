@@ -18,5 +18,6 @@ const simpleIcons = {
 "si_css":{"title":"CSS","slug":"css","hex":"663399","source":"https://github.com/CSS-Next/logo.css/blob/bacc20878227204b283c68a6b935f8279e06b0cd/css.svg","guidelines":"https://github.com/CSS-Next/logo.css","group":6,"jelly":"Code"},
 "si_npm":{"title":"npm","slug":"npm","hex":"CB3837","source":"https://www.npmjs.com","guidelines":"https://docs.npmjs.com/policies/logos-and-usage","group":1,"jelly":"Stop"},
 "si_nodedotjs":{"title":"Node.js","slug":"nodedotjs","hex":"5FA04E","source":"https://nodejs.org/en/about/branding","guidelines":"https://nodejs.org/en/about/branding","group":4,"jelly":"Sprout"},
-"si_github":{"title":"GitHub","slug":"github","hex":"181717","source":"https://github.com/logos","guidelines":"https://github.com/logos","group":8,"jelly":"Branch"}
+"si_github":{"title":"GitHub","slug":"github","hex":"181717","source":"https://github.com/logos","guidelines":"https://github.com/logos","group":8,"jelly":"Branch"},
+"si_gitlab":{"title":"GitLab","slug":"gitlab","hex":"FC6D26","source":"https://about.gitlab.com/press/press-kit/","guidelines":"https://about.gitlab.com/handbook/marketing/corporate-marketing/brand-activation/trademark-guidelines/","group":2,"jelly":"Flame"}
 }
