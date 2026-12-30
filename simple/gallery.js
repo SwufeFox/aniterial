@@ -357,5 +357,6 @@ const simpleIcons = {
 "si_audiomack":{"title":"Audiomack","slug":"audiomack","hex":"FFA200","source":"https://styleguide.audiomack.com","group":2,"jelly":"Bolt"},
 "si_aurelia":{"title":"Aurelia","slug":"aurelia","hex":"ED2B88","source":"https://aurelia.io","group":7,"jelly":"Gift"},
 "si_autentique":{"title":"Autentique","slug":"autentique","hex":"3379F2","source":"https://www.autentique.com.br","group":5,"jelly":"File"},
-"si_auth0":{"title":"Auth0","slug":"auth0","hex":"EB5424","source":"https://auth0.com","group":2,"jelly":"Flame"}
+"si_auth0":{"title":"Auth0","slug":"auth0","hex":"EB5424","source":"https://auth0.com","group":2,"jelly":"Flame"},
+"si_authelia":{"title":"Authelia","slug":"authelia","hex":"113155","source":"https://github.com/authelia/authelia/blob/8316cd4eb7a6f0778c8f480c61ad76a88416fc3a/docs/static/images/branding/logo.svg","guidelines":"https://www.authelia.com/reference/guides/branding","license":{"type":"Apache-2.0"},"group":5,"jelly":"Lock"}
 }
