@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ccc" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    @keyframes si_ccc_press {
+      0% { transform: scale(.86,1.12) }
+      19% { transform: scale(1.036,.93) }
+      36% { transform: scale(.98,1.04) }
+      52% { transform: scale(1.01,.99) }
+      66% { transform: scale(1) }
+      82% { transform: scale(1.026,.964) }
+      94% { transform: scale(.993,1.012) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_ccc_write {
+      0% { stroke-dashoffset: 112; opacity: 0; transform: scaleY(.84) }
+      7% { stroke-dashoffset: 100; opacity: 1; transform: scaleY(.91) }
+      56% { stroke-dashoffset: 0; transform: scaleY(1.05) }
+      74% { transform: scaleY(.963) }
+      89% { transform: scaleY(1.012) }
+      100% { stroke-dashoffset: 0; transform: scaleY(1) }
+    }
+    svg.si_ccc g { transform-origin: 12px 12px }
+    .si_ccc_first { --si_ccc_delay: 50ms }
+    .si_ccc_second { --si_ccc_delay: 200ms }
+    .si_ccc_third { --si_ccc_delay: 350ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ccc_rim, svg.si_ccc:hover .si_ccc_rim > g {
+        animation: si_ccc_press 750ms ease-in-out
+      }
+      .si_ccc_arc, svg.si_ccc:hover .si_ccc_arc > g {
+        animation: si_ccc_write 450ms cubic-bezier(.34,0,.26,1) var(--si_ccc_delay) backwards
+      }
+    }
+  </style>
+  <g class="si_ccc_rim">
+    <g>
+      <ellipse cx="12" cy="12" rx="9.95" ry="7.75" stroke="#7557f5" stroke-width="1.3"/>
+    </g>
+  </g>
+  <g stroke="#9376ff" stroke-width="1.68" stroke-dasharray="104 210">
+    <g class="si_ccc_arc si_ccc_first">
+      <g><path pathLength="100" d="M8.4 8.3C6.78 8.92 5.6 10.2 5.6 12S6.78 15.08 8.4 15.7"/></g>
+    </g>
+    <g class="si_ccc_arc si_ccc_second">
+      <g><path pathLength="100" d="M12.6 8.3C10.98 8.92 9.8 10.2 9.8 12S10.98 15.08 12.6 15.7"/></g>
+    </g>
+    <g class="si_ccc_arc si_ccc_third">
+      <g><path pathLength="100" d="M16.8 8.3C15.18 8.92 14 10.2 14 12S15.18 15.08 16.8 15.7"/></g>
+    </g>
+  </g>
+</svg>
