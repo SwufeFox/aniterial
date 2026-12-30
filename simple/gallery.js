@@ -831,5 +831,6 @@ const simpleIcons = {
 "si_deepseek":{"title":"DeepSeek","slug":"deepseek","hex":"5786FE","source":"https://www.deepseek.com","group":5,"jelly":"Send"},
 "si_deezer":{"title":"Deezer","slug":"deezer","hex":"A238FF","source":"https://deezerbrand.com/document/37#/-/logo","guidelines":"https://deezerbrand.com/document/37#/-/logo","group":6,"jelly":"Voice"},
 "si_deliveroo":{"title":"Deliveroo","slug":"deliveroo","hex":"00CCBC","source":"https://deliveroo.com","group":5,"jelly":"Cart"},
-"si_dell":{"title":"Dell","slug":"dell","hex":"007DB8","source":"https://www.dell.com","guidelines":"https://brand.delltechnologies.com/logos/","group":5,"jelly":"Globe"}
+"si_dell":{"title":"Dell","slug":"dell","hex":"007DB8","source":"https://www.dell.com","guidelines":"https://brand.delltechnologies.com/logos/","group":5,"jelly":"Globe"},
+"si_delphi":{"title":"Delphi","slug":"delphi","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Stop"}
 }
