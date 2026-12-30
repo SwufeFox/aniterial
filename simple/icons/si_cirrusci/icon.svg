@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cirrusci" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke-width="3.2" stroke-linecap="round">
+  <style>
+    @keyframes si_cirrusci_gust {
+      0%,100% { transform: translateX(0) scale(1) }
+      15% { transform: translateX(-.15px) scale(1.017,.93) }
+      41% { transform: translateX(1.12px) scale(.71,1.1) }
+      67% { transform: translateX(-.06px) scale(1.022,.97) }
+      84% { transform: translateX(.1px) scale(.96,1.02) }
+    }
+    @keyframes si_cirrusci_curl {
+      0%,100% { transform: skewX(0deg) scale(1) }
+      16% { transform: skewX(2deg) scale(.91,1.02) }
+      38% { transform: skewX(-1deg) scale(1.06,.96) }
+      62% { transform: skewX(3deg) scale(.87,1.035) }
+      81% { transform: skewX(-1deg) scale(1.04,.99) }
+    }
+    .si_cirrusci_streaks { --motion: si_cirrusci_gust }
+    .si_cirrusci_bends { --motion: si_cirrusci_curl }
+    .si_cirrusci_part, .si_cirrusci_part > g { transform-origin: 17px var(--y) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_cirrusci_part, svg.si_cirrusci:hover .si_cirrusci_part > g {
+        animation: var(--motion) 570ms cubic-bezier(.37,0,.26,1) var(--lag);
+      }
+    }
+  </style>
+  <g class="si_cirrusci_bends" stroke="#5262D6">
+    <g class="si_cirrusci_part" style="--y:9.2px;--lag:100ms">
+      <g><path d="M16.5 9.2H18.1a2.8 2.8 0 1 0-.92-5.445"/></g>
+    </g>
+    <g class="si_cirrusci_part" style="--y:14.8px;--lag:165ms">
+      <g><path d="M16.5 14.8H18.1a2.8 2.8 0 0 0 0-5.6H16.5"/></g>
+    </g>
+    <g class="si_cirrusci_part" style="--y:20.4px;--lag:230ms">
+      <g><path d="M16.5 20.4H18.1a2.8 2.8 0 0 0 0-5.6H16.5"/></g>
+    </g>
+  </g>
+  <g class="si_cirrusci_streaks" stroke="#9275F8">
+    <g class="si_cirrusci_part" style="--y:9.2px;--lag:0ms">
+      <g><path d="M3.1 9.2H16.2"/></g>
+    </g>
+    <g class="si_cirrusci_part" style="--y:14.8px;--lag:65ms">
+      <g><path d="M3.1 14.8H16.2"/></g>
+    </g>
+    <g class="si_cirrusci_part" style="--y:20.4px;--lag:130ms">
+      <g><path d="M3.1 20.4H16.2"/></g>
+    </g>
+  </g>
+</svg>
