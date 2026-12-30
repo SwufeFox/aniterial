@@ -435,5 +435,6 @@ const simpleIcons = {
 "si_bigbluebutton":{"title":"BigBlueButton","slug":"bigbluebutton","hex":"283274","source":"https://github.com/bigbluebutton/bbb-app-rooms/blob/0fcf9636a3ba683296326f46354265917c4f0ea4/app/assets/images/icon.svg","guidelines":"https://bigbluebutton.org/trademark","group":5,"jelly":"Play"},
 "si_bigcommerce":{"title":"BigCommerce","slug":"bigcommerce","hex":"121118","source":"https://www.bigcommerce.co.uk/press","guidelines":"https://www.elastic.co/legal/trademarks","group":8,"jelly":"Code"},
 "si_billboard":{"title":"Billboard","slug":"billboard","hex":"000000","source":"https://www.billboard.com","group":8,"jelly":"Columns"},
-"si_bim":{"title":"BIM","slug":"bim","hex":"EB1928","source":"https://commons.wikimedia.org/wiki/File:Bim_(company)_logo.svg","group":1,"jelly":"Group"}
+"si_bim":{"title":"BIM","slug":"bim","hex":"EB1928","source":"https://commons.wikimedia.org/wiki/File:Bim_(company)_logo.svg","group":1,"jelly":"Group"},
+"si_binance":{"title":"Binance","slug":"binance","hex":"F0B90B","source":"https://binance.com","group":3,"jelly":"Coin"}
 }
