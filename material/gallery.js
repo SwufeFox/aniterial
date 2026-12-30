@@ -1968,5 +1968,6 @@ const gallery = {
   "mi_vrpano": [4, "vrpano"],
   "mi_now_wallpaper": [4, "now_wallpaper", "wallpaper"],
   "mi_perm_media": [4, "perm_media"],
-  "mi_hide_source": [4, "hide_source"]
+  "mi_hide_source": [4, "hide_source"],
+  "mi_gif": [4, "gif"]
 }
