@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_alpinedotjs" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_alpinedotjs_unfold {
+      0% { transform:rotate(45deg) scale(.86,.32) rotate(-45deg) }
+      32% { transform:rotate(45deg) scale(.93,1.1) rotate(-45deg) }
+      49% { transform:rotate(45deg) scale(1.03,.94) rotate(-45deg) }
+      65% { transform:rotate(45deg) scale(.99,1.02) rotate(-45deg) }
+      80%,100% { transform:none }
+    }
+    @keyframes si_alpinedotjs_crease {
+      0%,13% { transform:translate(-2.6px,2.6px) }
+      41% { transform:translate(.44px,-.44px) }
+      58% { transform:translate(-.18px,.18px) }
+      76%,100% { transform:none }
+    }
+    @keyframes si_alpinedotjs_open {
+      0%,19% { transform:rotate(45deg) scale(.8,.22) rotate(-45deg) }
+      54% { transform:rotate(45deg) scale(.95,1.14) rotate(-45deg) }
+      70% { transform:rotate(45deg) scale(1.04,.93) rotate(-45deg) }
+      84% { transform:rotate(45deg) scale(.99,1.025) rotate(-45deg) }
+      97%,100% { transform:none }
+    }
+    .si_alpinedotjs_left { transform-origin:9px 10px }
+    .si_alpinedotjs_facet { transform-origin:5px 16px }
+    .si_alpinedotjs_right { transform-origin:15.5px 14.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_alpinedotjs_left.si_alpinedotjs_play,
+      svg.si_alpinedotjs:hover .si_alpinedotjs_left.si_alpinedotjs_again { animation:si_alpinedotjs_unfold .8s ease-in-out }
+      .si_alpinedotjs_facet.si_alpinedotjs_play,
+      svg.si_alpinedotjs:hover .si_alpinedotjs_facet.si_alpinedotjs_again { animation:si_alpinedotjs_crease .8s ease-in-out }
+      .si_alpinedotjs_right.si_alpinedotjs_play,
+      svg.si_alpinedotjs:hover .si_alpinedotjs_right.si_alpinedotjs_again { animation:si_alpinedotjs_open .8s ease-in-out }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_alpinedotjs_ridge">
+      <path d="M1.7 11.3 5.25 7.75Q6 7 6.75 7.75L15.15 16.15Q15.85 16.85 14.85 16.85H6.6Q5.85 16.85 5.32 16.32L1.7 12.7Q1 12 1.7 11.3Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_alpinedotjs_left si_alpinedotjs_play">
+    <g class="si_alpinedotjs_left si_alpinedotjs_again">
+      <g clip-path="url(#si_alpinedotjs_ridge)">
+        <path fill="#08699F" d="M0 6H17V18H0Z"/>
+        <g class="si_alpinedotjs_facet si_alpinedotjs_play">
+          <g class="si_alpinedotjs_facet si_alpinedotjs_again">
+            <path fill="#13BBD7" d="M0 14.4 4.05 10.95Q4.8 10.3 5.5 11L13.5 19H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_alpinedotjs_right si_alpinedotjs_play">
+    <g class="si_alpinedotjs_right si_alpinedotjs_again">
+      <path fill="#43C5F5" d="M13.75 11.25 17.25 7.75Q18 7 18.75 7.75L22.25 11.25Q23 12 22.25 12.75L18.75 16.25Q18 17 17.25 16.25L13.75 12.75Q13 12 13.75 11.25Z"/>
+    </g>
+  </g>
+</svg>
