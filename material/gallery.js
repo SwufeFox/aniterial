@@ -1979,5 +1979,6 @@ const gallery = {
   "mi_now_widgets": [4, "now_widgets", "widgets"],
   "mi_aspect_ratio": [4, "aspect_ratio"],
   "mi_call_to_action": [4, "call_to_action"],
-  "mi_present_to_all": [4, "present_to_all"]
+  "mi_present_to_all": [4, "present_to_all"],
+  "mi_disc_full": [4, "disc_full"]
 }
