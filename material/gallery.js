@@ -2233,5 +2233,6 @@ const gallery = {
   "mi_apple": [5, "apple"],
   "mi_wordpress": [5, "wordpress"],
   "mi_discord": [3, "discord"],
-  "mi_duo": [3, "duo"]
+  "mi_duo": [3, "duo"],
+  "mi_facebook": [3, "facebook"]
 }
