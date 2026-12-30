@@ -88,5 +88,6 @@ const simpleIcons = {
 "si_flutter":{"title":"Flutter","slug":"flutter","hex":"02569B","source":"https://flutter.dev/brand","guidelines":"https://flutter.dev/brand","group":5,"jelly":"Reply"},
 "si_dart":{"title":"Dart","slug":"dart","hex":"0175C2","source":"https://github.com/dart-lang/site-shared/tree/18458ff440afd3d06f04e5cb871c4c5eda29c9d5/src/_assets/image/dart/logo","group":5,"jelly":"Monitor"},
 "si_postman":{"title":"Postman","slug":"postman","hex":"FF6C37","source":"https://www.getpostman.com/resources/media-assets/","group":2,"jelly":"Flame"},
-"si_pnpm":{"title":"pnpm","slug":"pnpm","hex":"F69220","source":"https://pnpm.io/logos","group":2,"jelly":"Coin"}
+"si_pnpm":{"title":"pnpm","slug":"pnpm","hex":"F69220","source":"https://pnpm.io/logos","group":2,"jelly":"Coin"},
+"si_webpack":{"title":"Webpack","slug":"webpack","hex":"8DD6F9","source":"https://webpack.js.org/branding","guidelines":"https://webpack.js.org/branding","license":{"type":"custom","url":"https://js.foundation/about/governance/trademark-policy"},"group":5,"jelly":"Connect"}
 }
