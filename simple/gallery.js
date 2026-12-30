@@ -411,5 +411,6 @@ const simpleIcons = {
 "si_bastyon":{"title":"Bastyon","slug":"bastyon","hex":"00A4FF","source":"https://github.com/pocketnetteam/pocketnet.gui/blob/978201dca0d63bc87c4c66513a67f085f2f51d83/img/logo.svg","aliases":{"aka":["pocketnet"]},"group":5,"jelly":"Lock"},
 "si_bat":{"title":"bat","slug":"bat","hex":"31369E","source":"https://github.com/sharkdp/bat/blob/018a4826211b8b486883b720a5daa65eca2d4604/doc/logo-header.svg","group":5,"jelly":"Memory"},
 "si_bata":{"title":"Bata","slug":"bata","hex":"DD282E","source":"https://www.bata.com","group":1,"jelly":"Checkpoint"},
-"si_battledotnet":{"title":"Battle.net","slug":"battledotnet","hex":"4381C3","source":"https://battle.net","group":5,"jelly":"Connect"}
+"si_battledotnet":{"title":"Battle.net","slug":"battledotnet","hex":"4381C3","source":"https://battle.net","group":5,"jelly":"Connect"},
+"si_bazel":{"title":"Bazel","slug":"bazel","hex":"43A047","source":"https://bazel.build","group":4,"jelly":"Check"}
 }

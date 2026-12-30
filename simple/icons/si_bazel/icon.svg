@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bazel" width="128" height="128" viewBox="0 0 24 24" fill="#21CE89">
+  <style>
+    .si_bazel_rear {
+      --si_bazel_motion: si_bazel_drop 696ms cubic-bezier(.4,0,.25,1) var(--si_bazel_delay, 0ms) backwards;
+      --si_bazel_pivot: 6.15px 9.2px;
+    }
+    .si_bazel_front {
+      --si_bazel_motion: si_bazel_lock 800ms cubic-bezier(.4,0,.25,1);
+      --si_bazel_pivot: 12px 14.95px;
+    }
+    .si_bazel_play, .si_bazel_replay { transform-origin: var(--si_bazel_pivot) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bazel_play, svg.si_bazel:hover .si_bazel_replay { animation: var(--si_bazel_motion) }
+    }
+    @keyframes si_bazel_drop {
+      0%   { transform: translate(-1.75px,-3.3px) scale(.68) }
+      23%  { transform: translate(-.65px,-1.56px) scale(.9,.94) }
+      35%  { transform: translate(-.45px,.38px) scale(1.055,.91) }
+      49%  { transform: translate(-.3px,-.65px) scale(.975,1.036) }
+      62%  { transform: translate(-.16px,.13px) scale(1.015,.99) }
+      73%  { transform: none }
+      84%  { transform: translate(-.22px,-.32px) }
+      100% { transform: none }
+    }
+    @keyframes si_bazel_lock {
+      0%, 26% { transform: translateY(2.6px) scale(.62,.66) }
+      40%     { transform: translateY(3.36px) scale(.69,.6) }
+      59%     { transform: translateY(.45px) scale(.9,1.02) }
+      68%     { transform: translateY(-.2px) scale(1.016,.915) }
+      79%     { transform: translateY(.82px) scale(.962,1.025) }
+      90%     { transform: translateY(.03px) scale(1.008,.982) }
+      100%    { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_bazel_rear">
+    <g class="si_bazel_play">
+      <g class="si_bazel_replay">
+        <path d="M5.47 2.28Q6.15 1.6 6.83 2.28L10.32 5.77Q11 6.45 10.32 7.13L6.83 10.62Q6.15 11.3 5.47 10.62L1.98 7.13Q1.3 6.45 1.98 5.77Z"/>
+        <path fill="#079E58" d="M1.55 9.33Q1.55 8.63 2.05 9.13L5.3 12.38Q5.75 12.83 5.75 13.47V16.15Q5.75 16.85 5.25 16.35L2.08 13.18Q1.55 12.65 1.55 11.9Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_bazel_rear" transform="translate(24 0) scale(-1 1)" style="--si_bazel_delay:104ms">
+    <g class="si_bazel_play">
+      <g class="si_bazel_replay">
+        <path d="M5.47 2.28Q6.15 1.6 6.83 2.28L10.32 5.77Q11 6.45 10.32 7.13L6.83 10.62Q6.15 11.3 5.47 10.62L1.98 7.13Q1.3 6.45 1.98 5.77Z"/>
+        <path fill="#079E58" d="M1.55 9.33Q1.55 8.63 2.05 9.13L5.3 12.38Q5.75 12.83 5.75 13.47V16.15Q5.75 16.85 5.25 16.35L2.08 13.18Q1.55 12.65 1.55 11.9Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_bazel_front">
+    <g class="si_bazel_play">
+      <g class="si_bazel_replay">
+        <path d="M11.32 8.13Q12 7.45 12.68 8.13L16.17 11.62Q16.85 12.3 16.17 12.98L12.68 16.47Q12 17.15 11.32 16.47L7.83 12.98Q7.15 12.3 7.83 11.62Z"/>
+        <path fill="#079E58" d="M7.15 14.93Q7.15 14.23 7.65 14.73L10.85 17.93Q11.3 18.38 11.3 19.02V21.7Q11.3 22.4 10.8 21.9L7.68 18.78Q7.15 18.25 7.15 17.5Z"/>
+        <path fill="#079E58" transform="translate(24 0) scale(-1 1)" d="M7.15 14.93Q7.15 14.23 7.65 14.73L10.85 17.93Q11.3 18.38 11.3 19.02V21.7Q11.3 22.4 10.8 21.9L7.68 18.78Q7.15 18.25 7.15 17.5Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
