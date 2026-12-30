@@ -2026,5 +2026,6 @@ const gallery = {
   "mi_assignment_ind": [2, "assignment_ind"],
   "mi_assignment_late": [2, "assignment_late"],
   "mi_assignment_return": [2, "assignment_return"],
-  "mi_assignment_returned": [2, "assignment_returned"]
+  "mi_assignment_returned": [2, "assignment_returned"],
+  "mi_assignment_turned_in": [2, "assignment_turned_in"]
 }
