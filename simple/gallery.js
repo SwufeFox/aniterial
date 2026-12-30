@@ -801,5 +801,6 @@ const simpleIcons = {
 "si_dask":{"title":"Dask","slug":"dask","hex":"FC6E6B","source":"https://github.com/dask/dask/blob/67e648922512615f94f8a90726423e721d0e3eb2/docs/source/images/dask_icon_black.svg","group":1,"jelly":"Group"},
 "si_dassaultsystemes":{"title":"Dassault Systèmes","slug":"dassaultsystemes","hex":"005386","source":"https://www.3ds.com","aliases":{"dup":[{"title":"SolidWorks","hex":"D81E1A"}]},"group":5,"jelly":"Globe"},
 "si_datadotai":{"title":"data.ai","slug":"datadotai","hex":"000000","source":"https://www.data.ai/en/about/press/","group":8,"jelly":"Gem"},
-"si_databricks":{"title":"Databricks","slug":"databricks","hex":"FF3621","source":"https://www.databricks.com","guidelines":"https://brand.databricks.com/Styleguide/Guide/","group":1,"jelly":"Priority"}
+"si_databricks":{"title":"Databricks","slug":"databricks","hex":"FF3621","source":"https://www.databricks.com","guidelines":"https://brand.databricks.com/Styleguide/Guide/","group":1,"jelly":"Priority"},
+"si_datacamp":{"title":"DataCamp","slug":"datacamp","hex":"03EF62","source":"https://www.datacamp.com","group":4,"jelly":"Repost"}
 }
