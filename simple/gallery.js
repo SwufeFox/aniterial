@@ -898,5 +898,6 @@ const simpleIcons = {
 "si_dovecot":{"title":"Dovecot","slug":"dovecot","hex":"54BCAB","source":"https://commons.wikimedia.org/wiki/File:Dovecot_logo.svg","group":5,"jelly":"Activity"},
 "si_dovetail":{"title":"Dovetail","slug":"dovetail","hex":"190041","source":"https://dovetail.com/help/press-kit","guidelines":"https://dovetail.com/help/press-kit","group":6,"jelly":"Workflow"},
 "si_downdetector":{"title":"Downdetector","slug":"downdetector","hex":"FF160A","source":"https://downdetector.com","group":1,"jelly":"Voice"},
-"si_doxygen":{"title":"Doxygen","slug":"doxygen","hex":"2C4AA8","source":"https://github.com/doxygen/doxygen/blob/2e73e6a53abe00a57b7eb0ea5ed6474baf4ebab7/templates/html/doxygen.svg","group":5,"jelly":"File"}
+"si_doxygen":{"title":"Doxygen","slug":"doxygen","hex":"2C4AA8","source":"https://github.com/doxygen/doxygen/blob/2e73e6a53abe00a57b7eb0ea5ed6474baf4ebab7/templates/html/doxygen.svg","group":5,"jelly":"File"},
+"si_dpd":{"title":"DPD","slug":"dpd","hex":"DC0032","source":"https://www.dpd.com","group":1,"jelly":"Group"}
 }
