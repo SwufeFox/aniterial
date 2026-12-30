@@ -856,5 +856,6 @@ const simpleIcons = {
 "si_dgraph":{"title":"Dgraph","slug":"dgraph","hex":"E50695","source":"https://dgraph.io","group":7,"jelly":"Branch"},
 "si_dhl":{"title":"DHL","slug":"dhl","hex":"FFCC00","source":"https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html","guidelines":"https://www.dpdhl-brands.com/dhl/en/guides/design-basics/logo-and-claim.html","group":3,"jelly":"Board"},
 "si_diagramsdotnet":{"title":"diagrams.net","slug":"diagramsdotnet","hex":"F08705","source":"https://github.com/jgraph/drawio/blob/4743eba8d5eaa497dc003df7bf7295b695c59bea/src/main/webapp/images/drawlogo.svg","aliases":{"aka":["draw.io"]},"group":2,"jelly":"Priority"},
-"si_dialogflow":{"title":"Dialogflow","slug":"dialogflow","hex":"FF9800","source":"https://dialogflow.cloud.google.com","group":2,"jelly":"Folder"}
+"si_dialogflow":{"title":"Dialogflow","slug":"dialogflow","hex":"FF9800","source":"https://dialogflow.cloud.google.com","group":2,"jelly":"Folder"},
+"si_diaspora":{"title":"Diaspora","slug":"diaspora","hex":"000000","source":"https://wiki.diasporafoundation.org/Branding","group":8,"jelly":"Sparkles"}
 }

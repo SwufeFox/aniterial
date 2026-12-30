@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_diaspora">
+  <style>
+    @keyframes si_diaspora_spring {
+      0%,100% { transform:rotate(0deg) scale(1) }
+      18% { transform:rotate(-8deg) scale(1.09,.63) }
+      43% { transform:rotate(4deg) scale(.94,1.065) }
+      63% { transform:rotate(-2.4deg) scale(1.04,.93) }
+      82% { transform:rotate(1deg) scale(.99,1.02) }
+    }
+    .si_diaspora_ring > g:nth-child(2) { --si_diaspora_wait:60ms }
+    .si_diaspora_ring > g:nth-child(3) { --si_diaspora_wait:120ms }
+    .si_diaspora_ring > g:nth-child(4) { --si_diaspora_wait:180ms }
+    .si_diaspora_ring > g:nth-child(5) { --si_diaspora_wait:240ms }
+    .si_diaspora_ring > g g { transform-origin:12px 12.45px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_diaspora_ring > g > g,
+      svg.si_diaspora:hover .si_diaspora_ring > g > g > g {
+        animation:si_diaspora_spring 560ms cubic-bezier(.38,.02,.25,1) var(--si_diaspora_wait,0ms);
+      }
+      svg.si_diaspora:hover .si_diaspora_ring > g > g { transform:none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_diaspora_base" d="M9.45 13.6V3.05A1.1 1.1 0 0 1 10.55 1.95H13.45A1.1 1.1 0 0 1 14.55 3.05V13.6Z"/>
+    <path id="si_diaspora_face" d="M10.42 13.6V3.48Q10.42 2.92 10.98 2.92H13.02Q13.58 2.92 13.58 3.48V13.6Z"/>
+  </defs>
+  <g class="si_diaspora_ring" fill="#f5740a">
+    <g><g><g><use href="#si_diaspora_base"/></g></g></g>
+    <g transform="rotate(72 12 12.45)"><g><g><use href="#si_diaspora_base"/></g></g></g>
+    <g transform="rotate(144 12 12.45)"><g><g><use href="#si_diaspora_base"/></g></g></g>
+    <g transform="rotate(216 12 12.45)"><g><g><use href="#si_diaspora_base"/></g></g></g>
+    <g transform="rotate(288 12 12.45)"><g><g><use href="#si_diaspora_base"/></g></g></g>
+  </g>
+  <g class="si_diaspora_ring" fill="#ffc638">
+    <g><g><g><use href="#si_diaspora_face"/></g></g></g>
+    <g transform="rotate(72 12 12.45)"><g><g><use href="#si_diaspora_face"/></g></g></g>
+    <g transform="rotate(144 12 12.45)"><g><g><use href="#si_diaspora_face"/></g></g></g>
+    <g transform="rotate(216 12 12.45)"><g><g><use href="#si_diaspora_face"/></g></g></g>
+    <g transform="rotate(288 12 12.45)"><g><g><use href="#si_diaspora_face"/></g></g></g>
+  </g>
+</svg>
