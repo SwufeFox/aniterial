@@ -1949,5 +1949,6 @@ const gallery = {
   "mi_interpreter_mode": [3, "interpreter_mode"],
   "mi_transcribe": [3, "transcribe"],
   "mi_rtt": [3, "rtt"],
-  "mi_tty": [3, "tty"]
+  "mi_tty": [3, "tty"],
+  "mi_sip": [3, "sip"]
 }
