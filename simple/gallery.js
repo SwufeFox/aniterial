@@ -567,5 +567,6 @@ const simpleIcons = {
 "si_castbox":{"title":"Castbox","slug":"castbox","hex":"F55B23","source":"https://castbox.fm/newsroom/","group":2,"jelly":"Volume"},
 "si_castorama":{"title":"Castorama","slug":"castorama","hex":"0078D7","source":"https://www.castorama.fr","group":5,"jelly":"Connect"},
 "si_castro":{"title":"Castro","slug":"castro","hex":"00B265","source":"https://supertop.co/castro/press/","group":4,"jelly":"Status"},
-"si_caterpillar":{"title":"Caterpillar","slug":"caterpillar","hex":"FFCD11","source":"https://commons.wikimedia.org/wiki/File:Caterpillar_logo.svg","group":3,"jelly":"Warning"}
+"si_caterpillar":{"title":"Caterpillar","slug":"caterpillar","hex":"FFCD11","source":"https://commons.wikimedia.org/wiki/File:Caterpillar_logo.svg","group":3,"jelly":"Warning"},
+"si_cbc":{"title":"CBC","slug":"cbc","hex":"E60505","source":"https://www.cbc.ca","aliases":{"aka":["Canadian Broadcasting Company"],"dup":[{"title":"Radio Canada","hex":"FF0000","source":"https://radio-canada.ca"}],"loc":{"fr-CA":"Société Radio-Canada"}},"group":1,"jelly":"Group"}
 }
