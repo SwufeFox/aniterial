@@ -2241,5 +2241,6 @@ const gallery = {
   "mi_wechat": [3, "wechat"],
   "mi_tiktok": [3, "tiktok"],
   "mi_telegram": [3, "telegram"],
-  "mi_fitbit": [7, "fitbit"]
+  "mi_fitbit": [7, "fitbit"],
+  "mi_flutter_dash": [7, "flutter_dash"]
 }
