@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_disabled_visible" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes mi_disabled_visible_sweep {
+      0% { stroke-dashoffset: 94 }
+      56%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_disabled_visible_strike {
+      0%, 29% { stroke-dashoffset: 103; transform: scale(1) }
+      52% { stroke-dashoffset: 0; transform: scale(1.04) }
+      65% { stroke-dashoffset: 0; transform: scale(.97) }
+      79%, 100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_disabled_visible_blink {
+      0% { transform: scale(.73,.13) }
+      26% { transform: scale(.98,1.1) }
+      39% { transform: scale(1.01,.97) }
+      47% { transform: scale(1) }
+      57% { transform: scale(1.035,.14) }
+      72% { transform: scale(.98,1.085) }
+      84% { transform: scale(1.01,.97) }
+      96%, 100% { transform: scale(1) }
+    }
+    @keyframes mi_disabled_visible_glance {
+      0%, 8%, 56%, 59% { opacity: 0; transform: scale(.3) }
+      30% { opacity: 1; transform: translate(-.35px,-.22px) scale(1.05) }
+      47% { opacity: 1; transform: translate(-.72px,-.38px) }
+      75% { opacity: 1; transform: translate(.28px,.08px) scale(1.06) }
+      89% { opacity: 1; transform: translate(-.1px,0) scale(.98) }
+      100% { opacity: 1; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_disabled_visible_ring, svg.mi_disabled_visible:hover .mi_disabled_visible_ring > g {
+        animation: mi_disabled_visible_sweep .8s cubic-bezier(.32,0,.22,1);
+      }
+      .mi_disabled_visible_bar, svg.mi_disabled_visible:hover .mi_disabled_visible_bar > g {
+        transform-origin: 5.05px 5.65px;
+        animation: mi_disabled_visible_strike .8s ease-in-out;
+      }
+      .mi_disabled_visible_eye, svg.mi_disabled_visible:hover .mi_disabled_visible_eye > g {
+        transform-origin: 16.55px 17px;
+        animation: mi_disabled_visible_blink .8s ease-in-out;
+      }
+      .mi_disabled_visible_iris, svg.mi_disabled_visible:hover .mi_disabled_visible_iris > g {
+        transform-origin: 16.55px 17px;
+        animation: mi_disabled_visible_glance .8s ease-in-out;
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g fill="none" stroke="#087DF1" stroke-width="2.3" stroke-linecap="round">
+    <g class="mi_disabled_visible_ring">
+      <g><path d="M9.4 20.45A8.8 8.8 0 1 1 19.97 10.65" pathLength="100" stroke-dasharray="101 105"/></g>
+    </g>
+    <g class="mi_disabled_visible_bar">
+      <g><path d="M5.05 5.65 11.05 11.65" pathLength="100" stroke-dasharray="101 105"/></g>
+    </g>
+  </g>
+  <g class="mi_disabled_visible_eye">
+    <g>
+      <path fill="#48B5FF" d="M10.36 16.68C11.43 14.93 13.85 12.6 16.55 12.6S21.67 14.93 22.74 16.68Q22.94 17 22.74 17.32C21.67 19.07 19.25 21.4 16.55 21.4S11.43 19.07 10.36 17.32Q10.16 17 10.36 16.68Z"/>
+      <g class="mi_disabled_visible_iris">
+        <g>
+          <circle cx="16.55" cy="17" r="2.8" fill="#FFF"/>
+          <circle cx="16.55" cy="17" r="1.62" fill="#087DF1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
