@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_baserow" width="128" height="128" viewBox="0 0 24 24" fill="#4989F2">
+  <style>
+    .si_baserow_row {
+      transform-origin: 12px 4.5px;
+      --si_baserow_move: si_baserow_insert;
+    }
+    .si_baserow_middle {
+      transform-origin: 12px 12px;
+      --si_baserow_move: si_baserow_expand;
+      --si_baserow_delay: 75ms;
+    }
+    .si_baserow_last { --si_baserow_delay: 150ms }
+    .si_baserow_cell {
+      transform-origin: 7px 4.5px;
+      --si_baserow_move: si_baserow_snap;
+      --si_baserow_duration: 650ms;
+    }
+    .si_baserow_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_baserow_play, svg.si_baserow:hover .si_baserow_play > g {
+        animation: var(--si_baserow_move) var(--si_baserow_duration, 600ms)
+          cubic-bezier(.42,0,.23,1) var(--si_baserow_delay, 0ms) backwards;
+      }
+    }
+    @keyframes si_baserow_insert {
+      0%   { transform: translateX(3px) scale(.7,.93) }
+      37%  { transform: translateX(-.3px) scale(1.03,.95) }
+      57%  { transform: translateX(.3px) scale(.96,1.06) }
+      78%  { transform: translateX(-.05px) scale(1.015,.985) }
+      100% { transform: none }
+    }
+    @keyframes si_baserow_expand {
+      0%   { transform: translateX(-4px) scale(.6,.88) }
+      39%  { transform: translateX(.9px) scale(.97,1.07) }
+      60%  { transform: translateX(-.15px) scale(1.04,.95) }
+      80%  { transform: translateX(.12px) scale(.99,1.015) }
+      100% { transform: none }
+    }
+    @keyframes si_baserow_snap {
+      0%   { transform: scale(1.16,.9) }
+      34%  { transform: scale(.78,1.13) }
+      54%  { transform: scale(1.16,.87) }
+      72%  { transform: scale(.93,1.06) }
+      86%  { transform: scale(1.035,.98) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_baserow_play si_baserow_row">
+    <g>
+      <g class="si_baserow_play si_baserow_cell">
+        <g><rect x="2" y="2" width="5" height="5" rx="1.25" fill="#38B1FF"/></g>
+      </g>
+      <rect x="9" y="2" width="13" height="5" rx="1.25"/>
+    </g>
+  </g>
+  <g class="si_baserow_play si_baserow_middle">
+    <g><rect x="2" y="9" width="20" height="6" rx="1.35"/></g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_baserow_play si_baserow_row si_baserow_last">
+      <g>
+        <rect x="9" y="2" width="13" height="5" rx="1.25"/>
+        <g class="si_baserow_play si_baserow_cell">
+          <g><rect x="2" y="2" width="5" height="5" rx="1.25" fill="#38B1FF"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
