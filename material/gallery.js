@@ -2100,5 +2100,6 @@ const gallery = {
   "mi_done_outline": [1, "done_outline"],
   "mi_flaky": [1, "flaky"],
   "mi_remove_done": [1, "remove_done"],
-  "mi_where_to_vote": [1, "where_to_vote"]
+  "mi_where_to_vote": [1, "where_to_vote"],
+  "mi_deselect": [1, "deselect"]
 }
