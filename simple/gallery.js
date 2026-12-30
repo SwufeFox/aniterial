@@ -486,5 +486,6 @@ const simpleIcons = {
 "si_bookstack":{"title":"BookStack","slug":"bookstack","hex":"0288D1","source":"https://www.bookstackapp.com","group":5,"jelly":"Knowledge"},
 "si_boost":{"title":"Boost","slug":"boost","hex":"F7901E","source":"https://www.boostmobile.com","group":2,"jelly":"Priority"},
 "si_boosty":{"title":"Boosty","slug":"boosty","hex":"F15F2C","source":"https://boosty.to/app/brand","guidelines":"https://boosty.to/app/brand","group":2,"jelly":"Flame"},
-"si_boots":{"title":"Boots","slug":"boots","hex":"05054B","source":"https://www.boots-uk.com","group":5,"jelly":"Link"}
+"si_boots":{"title":"Boots","slug":"boots","hex":"05054B","source":"https://www.boots-uk.com","group":5,"jelly":"Link"},
+"si_bootstrap":{"title":"Bootstrap","slug":"bootstrap","hex":"7952B3","source":"https://getbootstrap.com/docs/5.3/about/brand","guidelines":"https://getbootstrap.com/docs/5.3/about/brand","license":{"type":"MIT"},"group":6,"jelly":"Code"}
 }
