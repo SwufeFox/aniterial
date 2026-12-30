@@ -163,5 +163,6 @@ const simpleIcons = {
 "si_aeromexico":{"title":"Aeroméxico","slug":"aeromexico","hex":"0B2343","source":"https://www.aeromexico.com","group":5,"jelly":"Send"},
 "si_afdian":{"title":"AFDIAN","slug":"afdian","hex":"946CE6","source":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","guidelines":"https://afdian.com/album/248b4bb2c9b111e9a9bb52540025c377/c3d32ae4b5f311eab4a952540025c377","aliases":{"loc":{"zh-CN":"爱发电"}},"group":6,"jelly":"Code"},
 "si_affine":{"title":"AFFiNE","slug":"affine","hex":"1E96EB","source":"https://affine.pro","group":5,"jelly":"Monitor"},
-"si_afterpay":{"title":"Afterpay","slug":"afterpay","hex":"B2FCE4","source":"https://www.afterpay.com/en-AU/business/resources/marketing/logos","guidelines":"https://www.afterpay.com/en-AU/business/resources/marketing/brand-tools/brand-guidelines","group":4,"jelly":"Repost"}
+"si_afterpay":{"title":"Afterpay","slug":"afterpay","hex":"B2FCE4","source":"https://www.afterpay.com/en-AU/business/resources/marketing/logos","guidelines":"https://www.afterpay.com/en-AU/business/resources/marketing/brand-tools/brand-guidelines","group":4,"jelly":"Repost"},
+"si_aftership":{"title":"AfterShip","slug":"aftership","hex":"FF6B2B","source":"https://www.aftership.com","group":2,"jelly":"Flame"}
 }

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_aftership" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_aftership_pin { transform-origin: 12px 22.5px }
+    .si_aftership_left { transform-origin: 8.8px 12.9px }
+    .si_aftership_right { transform-origin: 15.2px 12.9px }
+    .si_aftership_lid { transform-origin: 12px 7.3px }
+    .si_aftership_pin > g, .si_aftership_left > g, .si_aftership_right > g, .si_aftership_lid > g {
+      transform-origin: inherit
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_aftership_pin, svg.si_aftership:hover .si_aftership_pin > g { animation: si_aftership_land .8s ease-in-out }
+      .si_aftership_left, svg.si_aftership:hover .si_aftership_left > g { animation: si_aftership_foldLeft .8s ease-in-out }
+      .si_aftership_right, svg.si_aftership:hover .si_aftership_right > g { animation: si_aftership_foldRight .8s ease-in-out }
+      .si_aftership_lid, svg.si_aftership:hover .si_aftership_lid > g { animation: si_aftership_close .8s ease-in-out }
+    }
+    @keyframes si_aftership_land {
+      0% { transform: translateY(-3.3px) scale(.81) }
+      34% { transform: translateY(-2.9px) scale(.91,.88) }
+      45% { transform: translateY(-2.3px) scale(.93,.92); animation-timing-function: ease-in }
+      59% { transform: scale(.96,1.025) }
+      67% { transform: scale(1.105,.89) }
+      79% { transform: translateY(-.5px) scale(.98,1.005) }
+      88% { transform: scale(1.025,.975) }
+      97%,100% { transform: none }
+    }
+    @keyframes si_aftership_foldLeft {
+      0% { transform: translate(-1.6px,-.6px) scale(.2,.72) }
+      23% { transform: scale(1.035,1) }
+      31%,58% { transform: none }
+      66% { transform: translate(-.18px,.25px) }
+      79%,100% { transform: none }
+    }
+    @keyframes si_aftership_foldRight {
+      0%,7% { transform: translate(1.6px,-.6px) scale(.2,.72) }
+      29% { transform: scale(1.035,1) }
+      37%,58% { transform: none }
+      66% { transform: translate(.18px,.25px) }
+      79%,100% { transform: none }
+    }
+    @keyframes si_aftership_close {
+      0%,16% { transform: translateY(-2.4px) scale(.66,.3) }
+      38% { transform: translateY(.1px) scale(1.03,.96) }
+      44% { transform: translateY(-.24px) }
+      50%,59% { transform: none }
+      67% { transform: translateY(.22px) }
+      77% { transform: translateY(-.4px) }
+      90%,100% { transform: none }
+    }
+  </style>
+  <g class="si_aftership_pin">
+    <g>
+      <path fill="#FF6128" d="M9.08 19.32A9.15 9.15 0 1 1 14.92 19.32Q14.28 19.54 13.91 20.08L12.53 22.18Q12 22.92 11.47 22.18L10.09 20.08Q9.72 19.54 9.08 19.32Z"/>
+      <path fill="#FFC547" d="M20.45 7.13A9.15 9.15 0 0 1 10.64 19.7C16.78 18.37 20.96 13.53 20.45 7.13Z"/>
+      <g fill="#fff">
+        <g class="si_aftership_left">
+          <g>
+            <path d="M6.38 9.76Q6.38 8.88 7.15 9.32L10.6 11.31Q11.17 11.64 11.17 12.3V16.01Q11.17 16.9 10.4 16.46L6.95 14.47Q6.38 14.14 6.38 13.48Z"/>
+          </g>
+        </g>
+        <g class="si_aftership_right">
+          <g>
+            <path d="M17.62 9.76Q17.62 8.88 16.85 9.32L13.4 11.31Q12.83 11.64 12.83 12.3V16.01Q12.83 16.9 13.6 16.46L17.05 14.47Q17.62 14.14 17.62 13.48Z"/>
+          </g>
+        </g>
+        <g class="si_aftership_lid">
+          <g>
+            <path d="M11.45 4.62Q12 4.3 12.55 4.62L16.36 6.82Q17.17 7.29 16.36 7.76L12.55 9.96Q12 10.28 11.45 9.96L7.64 7.76Q6.83 7.29 7.64 6.82Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
