@@ -570,5 +570,6 @@ const simpleIcons = {
 "si_caterpillar":{"title":"Caterpillar","slug":"caterpillar","hex":"FFCD11","source":"https://commons.wikimedia.org/wiki/File:Caterpillar_logo.svg","group":3,"jelly":"Warning"},
 "si_cbc":{"title":"CBC","slug":"cbc","hex":"E60505","source":"https://www.cbc.ca","aliases":{"aka":["Canadian Broadcasting Company"],"dup":[{"title":"Radio Canada","hex":"FF0000","source":"https://radio-canada.ca"}],"loc":{"fr-CA":"Société Radio-Canada"}},"group":1,"jelly":"Group"},
 "si_cbs":{"title":"CBS","slug":"cbs","hex":"033963","source":"https://www.cbs.com","group":5,"jelly":"Eye"},
-"si_ccc":{"title":"CCC","slug":"ccc","hex":"000000","source":"https://www.cqc.com.cn/www/chinese/c/2018-03-20/553293.shtml","guidelines":"https://www.cqc.com.cn/www/chinese/c/2018-11-15/553292.shtml","aliases":{"aka":["China Compulsory Certificate"]},"group":8,"jelly":"Columns"}
+"si_ccc":{"title":"CCC","slug":"ccc","hex":"000000","source":"https://www.cqc.com.cn/www/chinese/c/2018-03-20/553293.shtml","guidelines":"https://www.cqc.com.cn/www/chinese/c/2018-11-15/553292.shtml","aliases":{"aka":["China Compulsory Certificate"]},"group":8,"jelly":"Columns"},
+"si_ccleaner":{"title":"CCleaner","slug":"ccleaner","hex":"CB2D29","source":"https://www.ccleaner.com","group":1,"jelly":"Stop"}
 }
