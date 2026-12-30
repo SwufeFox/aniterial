@@ -2211,5 +2211,6 @@ const gallery = {
   "mi_fmd_bad": [7, "fmd_bad"],
   "mi_fmd_good": [7, "fmd_good"],
   "mi_tour": [7, "tour"],
-  "mi_child_friendly": [7, "child_friendly"]
+  "mi_child_friendly": [7, "child_friendly"],
+  "mi_escalator": [7, "escalator"]
 }

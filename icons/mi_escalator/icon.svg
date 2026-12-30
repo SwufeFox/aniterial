@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_escalator" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_escalator_squash {
+      0%, 94%, 100% { transform: none }
+      16% { transform: translateY(.52px) scale(1.045,.918) }
+      43% { transform: translateY(-.16px) scale(.969,1.034) }
+      65% { transform: translateY(.18px) scale(1.018,.972) }
+      80% { transform: translateY(-.06px) scale(.993,1.009) }
+    }
+    @keyframes mi_escalator_ride {
+      0%, 95%, 100% { transform: none; stroke-dashoffset: 0 }
+      18% { transform: translate(-.7px,.75px) scale(.96,.9); stroke-dashoffset: 13.5 }
+      49% { transform: translate(.42px,-.74px) scale(1,1.05); stroke-dashoffset: 3.6 }
+      58% { transform: translate(.88px,-.85px) scale(1.02,1); stroke-dashoffset: -1.65 }
+      74% { transform: translate(-.26px,.25px) scale(.99,.97); stroke-dashoffset: 0 }
+      86% { transform: translate(.09px,-.1px) scale(1,1.01); stroke-dashoffset: 0 }
+    }
+    @keyframes mi_escalator_lag {
+      0%, 98%, 100% { transform: none }
+      23% { transform: translateY(-.31px) }
+      53% { transform: translateY(.28px) }
+      74% { transform: translateY(-.12px) }
+      87% { transform: translateY(.05px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_escalator_plate, svg.mi_escalator:hover .mi_escalator_plate > g {
+        transform-origin: 12px 12px;
+        animation: mi_escalator_squash .8s ease-in-out;
+      }
+      .mi_escalator_rail, svg.mi_escalator:hover .mi_escalator_rail > g {
+        transform-origin: 12px 11.55px;
+        animation: mi_escalator_ride .8s cubic-bezier(.32,0,.36,1);
+      }
+      .mi_escalator_lip, svg.mi_escalator:hover .mi_escalator_lip > g {
+        transform-origin: 12px 21px;
+        animation: mi_escalator_lag .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_escalator_plate">
+    <g>
+      <g class="mi_escalator_lip">
+        <g>
+          <path fill="#734EE8" d="M1.9 15.5h20.2v2.05c0 2.65-2.04 4.7-4.7 4.7H6.6c-2.66 0-4.7-2.05-4.7-4.7Z"/>
+        </g>
+      </g>
+      <rect x="1.75" y="1.75" width="20.5" height="19.65" rx="4.6" fill="#977AFF"/>
+      <g class="mi_escalator_rail">
+        <g>
+          <path d="M6.1 16.35h2c.67 0 1.02-.22 1.4-.85l5-7.9c.38-.63.73-.85 1.4-.85h2" fill="none" stroke="#FFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="22 22"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
