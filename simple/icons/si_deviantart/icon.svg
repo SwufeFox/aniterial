@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_deviantart">
+  <style>
+    @keyframes si_deviantart_slash {
+      0%   { transform:translate(-3.7px,7.4px) rotate(27deg) scale(.74,.2) rotate(-27deg) }
+      10%  { transform:translate(-3.95px,7.9px) rotate(27deg) scale(.98,.12) rotate(-27deg) }
+      45%  { transform:translate(.08px,-.16px) rotate(27deg) scale(.93,1.04) rotate(-27deg) }
+      62%  { transform:translate(-.32px,.62px) rotate(27deg) scale(1.1,.93) rotate(-27deg) }
+      79%  { transform:translate(.08px,-.15px) rotate(27deg) scale(.98,1.015) rotate(-27deg) }
+      100% { transform:none }
+    }
+    @keyframes si_deviantart_catch {
+      0%   { transform:rotate(-16deg) scale(.12,.58); opacity:0 }
+      9%   { opacity:1 }
+      36%  { transform:rotate(9deg) scale(1.29,.86) }
+      59%  { transform:rotate(-5deg) scale(.9,1.1) }
+      80%  { transform:rotate(2deg) scale(1.04,.98) }
+      100% { transform:none }
+    }
+    .si_deviantart_ink, .si_deviantart_ink > g { transform-origin:12px 12px }
+    .si_deviantart_tab, .si_deviantart_tab > g { transform-origin:12px 8.3px }
+    .si_deviantart_lower { --si_deviantart_lag:130ms }
+    .si_deviantart_upper { --si_deviantart_lag:250ms }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_deviantart_ink, svg.si_deviantart:hover .si_deviantart_ink > g {
+        animation:si_deviantart_slash 740ms cubic-bezier(.32,0,.26,1)
+      }
+      .si_deviantart_tab, svg.si_deviantart:hover .si_deviantart_tab > g {
+        animation:si_deviantart_catch 550ms cubic-bezier(.27,0,.25,1) var(--si_deviantart_lag) backwards
+      }
+      svg.si_deviantart:hover .si_deviantart_ink, svg.si_deviantart:hover .si_deviantart_tab {
+        transform:none!important; opacity:1!important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#0AAF85">
+    <g transform="rotate(180 12 12)">
+      <g class="si_deviantart_tab si_deviantart_lower">
+        <g><rect x="5.45" y="5.65" width="8.5" height="5.3" rx="1.18"/></g>
+      </g>
+    </g>
+    <g class="si_deviantart_tab si_deviantart_upper">
+      <g><rect x="5.45" y="5.65" width="8.5" height="5.3" rx="1.18"/></g>
+    </g>
+  </g>
+  <g class="si_deviantart_ink">
+    <g>
+      <path fill="#26D63F" d="M15.22 1.5H17.5Q18.55 1.5 18.55 2.55V4.82Q18.55 5.28 18.34 5.68L9.91 21.8Q9.54 22.5 8.78 22.5H6.5Q5.45 22.5 5.45 21.45V19.18Q5.45 18.72 5.66 18.32L14.09 2.2Q14.46 1.5 15.22 1.5Z"/>
+    </g>
+  </g>
+</svg>
