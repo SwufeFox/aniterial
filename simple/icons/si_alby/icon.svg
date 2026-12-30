@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_alby" role="img" aria-label="Alby">
+  <style>
+    .si_alby_coin { transform-origin:12px 20px; --si_alby_motion:si_alby_bounce }
+    .si_alby_bolt { transform-origin:12px 13.2px; --si_alby_motion:si_alby_flash }
+    .si_alby_ray { transform-origin:3.6px 3.3px; --si_alby_motion:si_alby_pulse }
+    .si_alby_echo .si_alby_ray { --si_alby_motion:si_alby_echo }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_alby_start, svg.si_alby:hover .si_alby_replay {
+        animation:var(--si_alby_motion) .8s cubic-bezier(.33,0,.2,1)
+      }
+    }
+    @keyframes si_alby_bounce {
+      0%,94%,100% { transform:none }
+      17% { transform:scale(1.05,.87) }
+      33% { transform:scale(.955,1.055) }
+      52% { transform:scale(1.035,.95) }
+      69% { transform:scale(.985,1.022) }
+      82% { transform:scale(1.006,.99) }
+    }
+    @keyframes si_alby_flash {
+      0%,79%,100% { transform:none; fill:#fff3b2 }
+      18% { transform:translate(.85px,-1.6px) scale(.64,.58); fill:#ffce48 }
+      29% { transform:translate(-.16px,.24px) scale(1.09,1.045); fill:white }
+      43% { transform:translate(.23px,-.4px) scale(.9,.86); fill:#ffdf6f }
+      53% { transform:scale(1.04); fill:white }
+      65% { transform:scale(.975); fill:#fff3b2 }
+    }
+    @keyframes si_alby_pulse {
+      0%,10%,88%,100% { transform:none }
+      26% { transform:translate(.48px,.48px) scale(.44) }
+      39% { transform:translate(-.48px,-.33px) scale(1.09) }
+      57% { transform:translate(.19px,.19px) scale(.84) }
+      71% { transform:translate(-.14px,-.14px) scale(1.05) }
+    }
+    @keyframes si_alby_echo {
+      0%,18%,96%,100% { transform:none }
+      34% { transform:translate(.48px,.48px) scale(.44) }
+      47% { transform:translate(-.48px,-.33px) scale(1.09) }
+      65% { transform:translate(.19px,.19px) scale(.84) }
+      79% { transform:translate(-.14px,-.14px) scale(1.05) }
+    }
+  </style>
+  <g class="si_alby_coin si_alby_start">
+    <g class="si_alby_coin si_alby_replay">
+      <path fill="#ffc743" d="M12 4C17.65 4 22.2 9.1 22.2 14.4C22.2 19.6 17.73 22.4 12 22.4S1.8 19.6 1.8 14.4C1.8 9.1 6.35 4 12 4Z"/>
+      <path fill="#ff881b" d="M12 5.9C16.53 5.9 20.3 10.13 20.3 14.4C20.3 18.4 16.56 20.5 12 20.5S3.7 18.4 3.7 14.4C3.7 10.13 7.47 5.9 12 5.9Z"/>
+      <g class="si_alby_bolt si_alby_start" fill="#fff3b2">
+        <g class="si_alby_bolt si_alby_replay">
+          <path d="M13.55 7.98C14.24 7.23 15.45 7.96 15.02 8.92L13.58 11.75Q13.41 12.09 13.8 12.09H15.57C16.37 12.09 16.76 13.05 16.19 13.63L10.45 18.57C9.69 19.26 8.55 18.54 8.98 17.58L10.42 14.75Q10.59 14.41 10.2 14.41H8.43C7.63 14.41 7.24 13.45 7.81 12.87Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g stroke="#ff9e16" stroke-width="1.9" stroke-linecap="round">
+    <g class="si_alby_ray si_alby_start">
+      <g class="si_alby_ray si_alby_replay">
+        <path d="M2.9 2.6 4.3 4"/>
+      </g>
+    </g>
+    <g class="si_alby_echo" transform="translate(24 0) scale(-1 1)">
+      <g class="si_alby_ray si_alby_start">
+        <g class="si_alby_ray si_alby_replay">
+          <path d="M2.9 2.6 4.3 4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

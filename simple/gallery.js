@@ -196,5 +196,6 @@ const simpleIcons = {
 "si_alacritty":{"title":"Alacritty","slug":"alacritty","hex":"F46D01","source":"https://github.com/alacritty/alacritty/blob/6d8db6b9dfadd6164c4be7a053f25db8ef6b7998/extra/logo/alacritty-simple.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Flame"},
 "si_alamy":{"title":"Alamy","slug":"alamy","hex":"00FF7B","source":"https://www.alamy.com","group":4,"jelly":"Sprout"},
 "si_albertheijn":{"title":"Albert Heijn","slug":"albertheijn","hex":"04ACE6","source":"https://www.ah.nl","group":5,"jelly":"Connect"},
-"si_albumoftheyear":{"title":"Album of the Year","slug":"albumoftheyear","hex":"222222","source":"https://albumoftheyear.org","group":8,"jelly":"Music"}
+"si_albumoftheyear":{"title":"Album of the Year","slug":"albumoftheyear","hex":"222222","source":"https://albumoftheyear.org","group":8,"jelly":"Music"},
+"si_alby":{"title":"Alby","slug":"alby","hex":"FFDF6F","source":"https://github.com/getAlby/media/blob/c24fee4a3f76d6cd000343a972f10590d3913b25/Alby-logo-icons/Alby-logo-head/alby.svg","guidelines":"https://github.com/getAlby/lightning-browser-extension/wiki/Open-Design/9e8ebe4d3e7707742d227554c4ee27b29983a1b6","group":3,"jelly":"Coin"}
 }
