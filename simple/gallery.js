@@ -709,5 +709,6 @@ const simpleIcons = {
 "si_composer":{"title":"Composer","slug":"composer","hex":"885630","source":"https://getcomposer.org","group":2,"jelly":"Volume"},
 "si_comptia":{"title":"CompTIA","slug":"comptia","hex":"C8202F","source":"https://www.comptia.org","guidelines":"https://www.comptia.org/newsroom/media-library","group":1,"jelly":"Close"},
 "si_comsol":{"title":"Comsol","slug":"comsol","hex":"368CCB","source":"https://cdn.comsol.com/company/comsol-brand-guide-November2019.pdf","group":5,"jelly":"Table"},
-"si_conan":{"title":"Conan","slug":"conan","hex":"6699CB","source":"https://conan.io","group":5,"jelly":"Database"}
+"si_conan":{"title":"Conan","slug":"conan","hex":"6699CB","source":"https://conan.io","group":5,"jelly":"Database"},
+"si_concourse":{"title":"Concourse","slug":"concourse","hex":"3398DC","source":"https://concourse-ci.org","group":5,"jelly":"Share"}
 }

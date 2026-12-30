@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_concourse" width="128" height="128" viewBox="0 0 24 24" fill="#168DF6">
+  <style>
+    @keyframes si_concourse_spin {
+      0% { transform:rotate(0deg) scale(1); }
+      11% { transform:rotate(14deg) scale(1.012,.93); animation-timing-function:cubic-bezier(.24,0,.42,1); }
+      75% { transform:rotate(-373deg) scale(.976,1.018); }
+      90% { transform:rotate(-357deg) scale(1.01,.988); }
+      100% { transform:rotate(-360deg) scale(1); }
+    }
+    @keyframes si_concourse_wake {
+      0%,100% { transform:rotate(0deg) scale(1); }
+      12% { transform:rotate(-3deg) scale(.973); }
+      31% { transform:rotate(5deg) scale(1.033); }
+      65% { transform:rotate(3deg) scale(1.012); }
+      81% { transform:rotate(-3.5deg) scale(.978); }
+      93% { transform:rotate(1deg) scale(1.006); }
+    }
+    @keyframes si_concourse_hub {
+      0%,100% { transform:scale(1); }
+      13% { transform:scale(.85,.96); }
+      31% { transform:scale(1.04); }
+      68% { transform:scale(.9); }
+      82% { transform:scale(1.05,.97); }
+      93% { transform:scale(.96,1.01); }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_concourse_rotor { --si_concourse_motion:si_concourse_spin 750ms ease-in-out; }
+      .si_concourse_trails { --si_concourse_motion:si_concourse_wake 800ms ease-in-out; }
+      .si_concourse_cap { --si_concourse_motion:si_concourse_hub 800ms ease-in-out; }
+      .si_concourse_load, svg.si_concourse:hover .si_concourse_replay {
+        transform-origin:12px 12px;
+        animation:var(--si_concourse_motion);
+      }
+      svg.si_concourse:hover .si_concourse_load { transform:none!important; }
+    }
+  </style>
+  <defs>
+    <path id="si_concourse_blade" d="M8.8 11.07C9.03 11.16 9.14 11.35 9.1 11.58A2.93 2.93 0 0 0 9.1 12.42C9.14 12.65 9.03 12.84 8.8 12.93C7.23 13.58 5.59 13.93 3.98 13.72C2.33 13.51 1.3 12.83 1.3 11.98C1.3 11.1 2.61 10.38 4.23 10.25C5.92 10.12 7.52 10.55 8.8 11.07Z"/>
+    <path id="si_concourse_pair" d="M2.24 12.14C2.16 6.63 6.82 1.88 12.22 2.35C12.56 2.38 12.57 2.75 12.24 2.8C7.42 3.45 3.77 7.22 3.77 12.14Z M5.27 12.14C5.25 8.51 7.95 5.61 11.26 5.33C11.6 5.3 11.67 5.68 11.36 5.78C8.53 6.68 6.69 9.05 6.7 12.14Z"/>
+  </defs>
+  <g transform="translate(.38 .22) rotate(-4 12 12)">
+    <g class="si_concourse_rotor si_concourse_load">
+      <g class="si_concourse_replay">
+        <g class="si_concourse_trails si_concourse_load" fill="#50B6FF">
+          <g class="si_concourse_replay">
+            <use href="#si_concourse_pair"/>
+            <use href="#si_concourse_pair" transform="rotate(120 12 12)"/>
+            <use href="#si_concourse_pair" transform="rotate(240 12 12)"/>
+          </g>
+        </g>
+        <use href="#si_concourse_blade"/>
+        <use href="#si_concourse_blade" transform="rotate(120 12 12)"/>
+        <use href="#si_concourse_blade" transform="rotate(240 12 12)"/>
+      </g>
+    </g>
+    <g class="si_concourse_cap si_concourse_load">
+      <g class="si_concourse_replay">
+        <circle cx="12" cy="12" r="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
