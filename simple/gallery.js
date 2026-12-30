@@ -823,5 +823,6 @@ const simpleIcons = {
 "si_decapcms":{"title":"Decap CMS","slug":"decapcms","hex":"FF0082","source":"https://github.com/decaporg/decap-cms/blob/ba158f4a56d6d79869811971bc1bb0ef15197d30/website/static/img/decap-logo.svg","group":7,"jelly":"Music"},
 "si_decentraland":{"title":"Decentraland","slug":"decentraland","hex":"FF2D55","source":"https://github.com/decentraland/catalyst/issues/1726#issuecomment-2078585173","guidelines":"https://decentraland.org/brand","group":1,"jelly":"Image"},
 "si_deepcool":{"title":"DeepCool","slug":"deepcool","hex":"068584","source":"https://www.deepcool.com","group":5,"jelly":"Activity"},
-"si_deepgram":{"title":"Deepgram","slug":"deepgram","hex":"E042FF","source":"https://deepgram.com/icon.svg","guidelines":"https://deepgram.com/company/newsroom","group":6,"jelly":"Reasoning"}
+"si_deepgram":{"title":"Deepgram","slug":"deepgram","hex":"E042FF","source":"https://deepgram.com/icon.svg","guidelines":"https://deepgram.com/company/newsroom","group":6,"jelly":"Reasoning"},
+"si_deepin":{"title":"deepin","slug":"deepin","hex":"007CFF","source":"https://commons.wikimedia.org/wiki/File:Deepin_logo.svg","group":5,"jelly":"Repost"}
 }
