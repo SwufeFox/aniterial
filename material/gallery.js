@@ -2210,5 +2210,6 @@ const gallery = {
   "mi_roundabout_right": [7, "roundabout_right"],
   "mi_fmd_bad": [7, "fmd_bad"],
   "mi_fmd_good": [7, "fmd_good"],
-  "mi_tour": [7, "tour"]
+  "mi_tour": [7, "tour"],
+  "mi_child_friendly": [7, "child_friendly"]
 }
