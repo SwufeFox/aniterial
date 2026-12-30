@@ -246,5 +246,6 @@ const simpleIcons = {
 "si_antennapod":{"title":"AntennaPod","slug":"antennapod","hex":"364FF3","source":"https://github.com/AntennaPod/Branding/blob/115dc180bb562eab4e5edc55eccfbdc11cd56873/Logo/logo-icon-white-out.svg","group":5,"jelly":"Volume"},
 "si_antv":{"title":"AntV","slug":"antv","hex":"8B5DFF","source":"https://antv.vision","group":6,"jelly":"Model"},
 "si_anycubic":{"title":"Anycubic","slug":"anycubic","hex":"476695","source":"https://store.anycubic.com/pages/firmware-software","group":5,"jelly":"Gem"},
-"si_anydesk":{"title":"AnyDesk","slug":"anydesk","hex":"EF443B","source":"https://anydesk.com","group":1,"jelly":"Group"}
+"si_anydesk":{"title":"AnyDesk","slug":"anydesk","hex":"EF443B","source":"https://anydesk.com","group":1,"jelly":"Group"},
+"si_anytype":{"title":"Anytype","slug":"anytype","hex":"FF6A7B","source":"https://github.com/anyproto/anytype-ts/blob/544498296ceb4b6ed2970414de493f7f72bd0fcf/src/img/logo/symbol.svg","group":1,"jelly":"Branch"}
 }
