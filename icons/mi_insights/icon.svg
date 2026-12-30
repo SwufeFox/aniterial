@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_insights" width="128" height="128" viewBox="0 0 24 24" fill="#977AFF">
+  <style>
+    @keyframes mi_insights_plot {
+      0%,5% {stroke-dashoffset:101}
+      59%,100% {stroke-dashoffset:0}
+    }
+    @keyframes mi_insights_pop {
+      0% {transform:scale(0)}
+      32% {transform:scale(.96,1.24)}
+      54% {transform:scale(1.15,.88)}
+      77% {transform:scale(.96,1.04)}
+      100% {transform:none}
+    }
+    @keyframes mi_insights_twinkle {
+      0% {transform:rotate(-48deg) scale(0)}
+      38% {transform:rotate(9deg) scale(1.08,1.17)}
+      62% {transform:rotate(-5deg) scale(1.04,.88)}
+      83% {transform:rotate(2deg) scale(.98,1.05)}
+      100% {transform:none}
+    }
+    .mi_insights_part,.mi_insights_part > * {transform-origin:var(--mi_insights_center,0 0)}
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_insights_part,svg.mi_insights:hover .mi_insights_part > * {
+        animation:var(--mi_insights_motion) backwards;
+      }
+    }
+  </style>
+  <g class="mi_insights_part" fill="none" stroke="#7147F5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 102" style="--mi_insights_motion:mi_insights_plot 800ms linear">
+    <path pathLength="100" d="M3.7 19.4 9.25 12.15 14.7 16.8 20.3 9.2"/>
+  </g>
+  <g class="mi_insights_part" style="--mi_insights_center:3.7px 19.4px;--mi_insights_motion:mi_insights_pop 260ms ease-out">
+    <circle cx="3.7" cy="19.4" r="2.2"/>
+  </g>
+  <g class="mi_insights_part" style="--mi_insights_center:9.25px 12.15px;--mi_insights_motion:mi_insights_pop 260ms ease-out 136ms">
+    <circle cx="9.25" cy="12.15" r="2.2"/>
+  </g>
+  <g class="mi_insights_part" style="--mi_insights_center:14.7px 16.8px;--mi_insights_motion:mi_insights_pop 260ms ease-out 256ms">
+    <circle cx="14.7" cy="16.8" r="2.2"/>
+  </g>
+  <g class="mi_insights_part" style="--mi_insights_center:20.3px 9.2px;--mi_insights_motion:mi_insights_pop 290ms ease-out 404ms">
+    <circle cx="20.3" cy="9.2" r="2.2"/>
+  </g>
+  <g class="mi_insights_part" style="--mi_insights_center:4.35px 8px;--mi_insights_motion:mi_insights_twinkle 340ms ease-out 200ms">
+    <path d="M3.96 5.88C4.06 5.42 4.64 5.42 4.74 5.88
+      C4.99 6.98 5.37 7.36 6.47 7.61C6.93 7.71 6.93 8.29 6.47 8.39
+      C5.37 8.64 4.99 9.02 4.74 10.12C4.64 10.58 4.06 10.58 3.96 10.12
+      C3.71 9.02 3.33 8.64 2.23 8.39C1.77 8.29 1.77 7.71 2.23 7.61
+      C3.33 7.36 3.71 6.98 3.96 5.88Z"/>
+  </g>
+  <g class="mi_insights_part" style="--mi_insights_center:14px 5.4px;--mi_insights_motion:mi_insights_twinkle 360ms ease-out 440ms">
+    <path d="M13.44 2.45C13.58 1.85 14.42 1.85 14.56 2.45
+      C14.92 3.95 15.45 4.48 16.95 4.84C17.55 4.98 17.55 5.82 16.95 5.96
+      C15.45 6.32 14.92 6.85 14.56 8.35C14.42 8.95 13.58 8.95 13.44 8.35
+      C13.08 6.85 12.55 6.32 11.05 5.96C10.45 5.82 10.45 4.98 11.05 4.84
+      C12.55 4.48 13.08 3.95 13.44 2.45Z"/>
+  </g>
+</svg>

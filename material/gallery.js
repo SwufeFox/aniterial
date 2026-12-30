@@ -2056,5 +2056,6 @@ const gallery = {
   "mi_assessment": [2, "assessment"],
   "mi_poll": [2, "poll"],
   "mi_legend_toggle": [2, "legend_toggle"],
-  "mi_low_priority": [2, "low_priority"]
+  "mi_low_priority": [2, "low_priority"],
+  "mi_insights": [2, "insights"]
 }
