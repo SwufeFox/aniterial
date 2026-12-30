@@ -310,5 +310,6 @@ const simpleIcons = {
 "si_aral":{"title":"ARAL","slug":"aral","hex":"0063CB","source":"https://commons.wikimedia.org/wiki/File:Aral_Logo.svg","group":5,"jelly":"Send"},
 "si_arangodb":{"title":"ArangoDB","slug":"arangodb","hex":"DDDF72","source":"https://www.arangodb.com/resources/logos","guidelines":"https://www.arangodb.com/resources/logos","group":3,"jelly":"Sprout"},
 "si_arc":{"title":"Arc","slug":"arc","hex":"FCBFBD","source":"https://arc.net","group":1,"jelly":"Like"},
-"si_arcgis":{"title":"ArcGIS","slug":"arcgis","hex":"2C7AC3","source":"https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview","group":5,"jelly":"Globe"}
+"si_arcgis":{"title":"ArcGIS","slug":"arcgis","hex":"2C7AC3","source":"https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview","group":5,"jelly":"Globe"},
+"si_archlinux":{"title":"Arch Linux","slug":"archlinux","hex":"1793D1","source":"https://www.archlinux.org/art","guidelines":"https://wiki.archlinux.org/index.php/DeveloperWiki:TrademarkPolicy#Logo_Usage_Guidelines","group":5,"jelly":"Send"}
 }
