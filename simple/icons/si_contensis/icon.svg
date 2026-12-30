@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_contensis">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_contensis_flex {
+        transform-origin: 12px 21.5px;
+        --si_contensis_move: si_contensis_frame 750ms;
+      }
+      .si_contensis_sprout {
+        transform-origin: 9.35px 16.9px;
+        --si_contensis_move: si_contensis_rise 750ms;
+      }
+      .si_contensis_blade {
+        transform-origin: 12px 13.8px;
+        --si_contensis_move: si_contensis_unfurl 800ms;
+      }
+      .si_contensis_load > g { transform-origin: inherit }
+      .si_contensis_load, svg.si_contensis:hover .si_contensis_load > g {
+        animation: var(--si_contensis_move) cubic-bezier(.36,0,.2,1);
+      }
+      svg.si_contensis:hover .si_contensis_load { transform: none !important }
+      @keyframes si_contensis_frame {
+        0%, 100% { transform: none }
+        23% { transform: scale(.95,.87) }
+        55% { transform: scale(1.065,1.025) }
+        77% { transform: scale(.984,.983) }
+      }
+      @keyframes si_contensis_rise {
+        0% { transform: rotate(-5deg) scale(.9,.74) }
+        14% { transform: rotate(-9deg) scale(.86,.65) }
+        49% { transform: rotate(1.5deg) scale(.96,1.035) }
+        71% { transform: rotate(-.8deg) scale(1.015,.976) }
+        100% { transform: none }
+      }
+      @keyframes si_contensis_unfurl {
+        0%, 14% { transform: translateY(-.32px) rotate(9deg) scale(.76,.74) }
+        35% { transform: translateY(-.15px) rotate(4deg) scale(.82,.95) }
+        56% { transform: rotate(-1deg) scale(1.07,1.005) }
+        75% { transform: rotate(.5deg) scale(.965,1) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <g class="si_contensis_load si_contensis_flex">
+    <g>
+      <path fill="none" stroke="#05A585" stroke-width="2.05" stroke-linecap="round"
+        d="M8.48 5.04 4.25 7.48Q3.15 8.11 3.15 9.38V15.56Q3.15 16.83 4.25 17.46L10.9 21.3Q12 21.93 13.1 21.3L19.75 17.46Q20.85 16.83 20.85 15.56V9.38Q20.85 8.11 19.75 7.48"/>
+    </g>
+  </g>
+  <g class="si_contensis_load si_contensis_sprout">
+    <g>
+      <path fill="#05A585" d="M8.37 16.14C10.04 14.89 11.32 13.38 12.45 11.6 12.05 13.77 11.28 15.92 10.43 17.4Q10.21 17.78 9.83 17.56L8.39 16.74Q7.96 16.48 8.37 16.14Z"/>
+      <g class="si_contensis_load si_contensis_blade">
+        <g>
+          <path fill="#22CB9B" d="M14.17 1.86Q14.77 1.01 15.39 1.97C16.67 3.95 17.51 6.87 17.51 9.43 17.51 12.58 15.53 14.92 12.98 15.42Q13.46 14.07 13.73 12.91C14.76 12.14 15.58 10.96 16.02 9.78Q14.95 10.51 14 10.87 14.5 8.23 14.53 5.73 13.46 8.01 12.3 9.63 11.76 8.6 11.43 7.1C11.03 8.14 10.88 9.48 11 10.99Q10.08 12.47 8.74 13.98C8.01 13.14 7.61 12.05 7.61 10.91 7.61 8.33 11.99 5.36 14.17 1.86Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
