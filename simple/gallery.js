@@ -553,5 +553,6 @@ const simpleIcons = {
 "si_campaignmonitor":{"title":"Campaign Monitor","slug":"campaignmonitor","hex":"111324","source":"https://www.campaignmonitor.com/company/brand/","group":8,"jelly":"Link"},
 "si_camunda":{"title":"Camunda","slug":"camunda","hex":"FC5D0D","source":"https://camunda.com/brand","guidelines":"https://camunda.com/brand","group":2,"jelly":"Priority"},
 "si_canonical":{"title":"Canonical","slug":"canonical","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand/","license":{"type":"CC-BY-SA-3.0"},"group":2,"jelly":"Flame"},
-"si_canvas":{"title":"Canvas","slug":"canvas","hex":"E72429","source":"https://www.instructure.com/about/brand-guide/media-resources","guidelines":"https://www.instructure.com/about/brand-guide/media-resources","group":1,"jelly":"Group"}
+"si_canvas":{"title":"Canvas","slug":"canvas","hex":"E72429","source":"https://www.instructure.com/about/brand-guide/media-resources","guidelines":"https://www.instructure.com/about/brand-guide/media-resources","group":1,"jelly":"Group"},
+"si_capacitor":{"title":"Capacitor","slug":"capacitor","hex":"119EFF","source":"https://github.com/ionic-team/ionicons-site/blob/b0c97018d737b763301154231b34e1b882c0c84d/docs/ionicons/svg/logo-capacitor.svg","group":5,"jelly":"Connect"}
 }
