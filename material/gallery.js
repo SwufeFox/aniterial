@@ -2021,5 +2021,6 @@ const gallery = {
   "mi_padding": [2, "padding"],
   "mi_margin": [2, "margin"],
   "mi_amp_stories": [2, "amp_stories"],
-  "mi_assignment": [2, "assignment"]
+  "mi_assignment": [2, "assignment"],
+  "mi_assignment_add": [2, "assignment_add"]
 }

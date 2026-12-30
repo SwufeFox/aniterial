@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_assignment_add" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_assignment_add_board{--mi_assignment_add_move:mi_assignment_add_yield;transform-origin:11px 12px}
+    .mi_assignment_add_tab{--mi_assignment_add_move:mi_assignment_add_press;transform-origin:11px 4px}
+    .mi_assignment_add_text{--mi_assignment_add_move:mi_assignment_add_shift;transform-origin:5px 10px}
+    .mi_assignment_add_entry{--mi_assignment_add_move:mi_assignment_add_insert;transform-origin:5px 16px}
+    .mi_assignment_add_disk{--mi_assignment_add_move:mi_assignment_add_pop;transform-origin:18px 18px}
+    .mi_assignment_add_plus{--mi_assignment_add_move:mi_assignment_add_twist;transform-origin:18px 18px}
+    .mi_assignment_add_replay{transform-origin:inherit}
+    .mi_assignment_add_play,svg.mi_assignment_add:hover .mi_assignment_add_replay{
+      animation:var(--mi_assignment_add_move) .8s cubic-bezier(.36,0,.2,1)
+    }
+    @keyframes mi_assignment_add_press{
+      0%,92%,100%{transform:none}
+      14%{transform:scale(1.12,.68)}
+      30%{transform:scale(.94,1.055)}
+      51%{transform:scale(1.045,.92)}
+      70%{transform:scale(.98,1.035)}
+    }
+    @keyframes mi_assignment_add_yield{
+      0%,100%{transform:none}
+      19%{transform:translateY(.4px) rotate(-1.5deg) scale(1.045,.9)}
+      37%{transform:translateX(-.36px) rotate(1.7deg) scale(.96,1.02)}
+      57%{transform:rotate(-1deg) scale(1.018,.969)}
+      76%{transform:rotate(.45deg) scale(.993,1.013)}
+    }
+    @keyframes mi_assignment_add_shift{
+      0%,12%,92%,100%{transform:none}
+      25%{transform:translateY(.68px) scaleX(.94)}
+      45%{transform:translateY(-.62px) scaleX(1.035)}
+      65%{transform:translateY(.17px) scaleX(.99)}
+    }
+    @keyframes mi_assignment_add_insert{
+      0%,28%{transform:translateY(.65px) scale(0,.58);opacity:0}
+      36%{opacity:1}
+      52%{transform:translateY(-.26px) scale(1.12,1.09)}
+      67%{transform:translateY(.15px) scale(.93,.92)}
+      82%{transform:scale(1.035,1.025)}
+      100%{transform:none;opacity:1}
+    }
+    @keyframes mi_assignment_add_pop{
+      0%,100%{transform:none}
+      18%{transform:translateY(.44px) scale(.9,.78)}
+      36%{transform:translateY(.26px) scale(1.058,1.025)}
+      54%{transform:translateY(.16px) scale(.982,.94)}
+      74%{transform:scale(1.027)}
+    }
+    @keyframes mi_assignment_add_twist{
+      0%,100%{transform:none}
+      20%{transform:rotate(-13deg) scale(.89)}
+      40%{transform:rotate(10deg) scale(1.085)}
+      60%{transform:rotate(-4deg) scale(.965)}
+      78%{transform:rotate(1.5deg)}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .mi_assignment_add_play,svg.mi_assignment_add:hover .mi_assignment_add_replay{animation:none}
+    }
+  </style>
+  <g class="mi_assignment_add_play mi_assignment_add_board" fill="#339CFF">
+    <g class="mi_assignment_add_replay">
+      <path d="M5.4 4h11.2C18.85 4 20 5.15 20 7.4v4.04c0 .38-.29.6-.65.51a6.2 6.2 0 0 0-7.04 8.51c.13.3-.1.54-.41.54H5.4C3.15 21 2 19.85 2 17.6V7.4C2 5.15 3.15 4 5.4 4Z"/>
+      <g class="mi_assignment_add_play mi_assignment_add_tab">
+        <g class="mi_assignment_add_replay">
+          <path d="M7.3 4c.43 0 .65-.14.82-.59C8.54 2.14 9.6 1.35 11 1.35s2.46.79 2.88 2.06c.17.45.39.59.82.59v2H7.3Z"/>
+          <circle cx="11" cy="4.1" r="1.05" fill="#fff"/>
+        </g>
+      </g>
+      <g class="mi_assignment_add_play mi_assignment_add_text" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+        <g class="mi_assignment_add_replay">
+          <path d="M6 8h10M6 12h6"/>
+        </g>
+      </g>
+      <g class="mi_assignment_add_play mi_assignment_add_entry">
+        <g class="mi_assignment_add_replay">
+          <rect x="5" y="15" width="5.15" height="2" rx="1" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_assignment_add_play mi_assignment_add_disk">
+    <g class="mi_assignment_add_replay">
+      <circle cx="18" cy="18" r="4.65" fill="#0876EA"/>
+      <g class="mi_assignment_add_play mi_assignment_add_plus">
+        <g class="mi_assignment_add_replay">
+          <path d="M15.82 18h4.36M18 15.82v4.36" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
