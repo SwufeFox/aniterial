@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_devrant" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_devrant_bubble { transform-origin:12px 12px; --si_devrant_move:si_devrant_reply 760ms }
+    .si_devrant_first { transform-origin:8.65px 8.35px; --si_devrant_move:si_devrant_pop 345ms 45ms }
+    .si_devrant_second { transform-origin:8.65px 13.3px; --si_devrant_move:si_devrant_pop 345ms 165ms }
+    .si_devrant_slash { transform-origin:12.85px 15px; --si_devrant_move:si_devrant_type 800ms }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_devrant_start, svg.si_devrant:hover .si_devrant_replay {
+        animation:var(--si_devrant_move) ease-in-out backwards
+      }
+      svg.si_devrant:hover .si_devrant_start {
+        transform:none!important; opacity:1!important; stroke-dashoffset:0!important
+      }
+    }
+    @keyframes si_devrant_reply {
+      0% { transform:translateY(.8px) scale(.82,.76) }
+      15% { transform:translateY(.35px) scale(1.08,.91) }
+      29% { transform:rotate(-2deg) scale(.95,1.045) }
+      42% { transform:translateY(.25px) scale(1.035,.96) }
+      61% { transform:translateY(-.28px) rotate(-3deg) scale(.975,1.04) }
+      74% { transform:translateY(.24px) rotate(2.5deg) scale(1.055,.925) }
+      88% { transform:rotate(-1deg) scale(.985,1.018) }
+      100% { transform:none }
+    }
+    @keyframes si_devrant_pop {
+      0% { transform:scale(0) }
+      35% { transform:scale(1.31,1.12) }
+      57% { transform:scale(.85,1.1) }
+      78% { transform:scale(1.06,.96) }
+      100% { transform:none }
+    }
+    @keyframes si_devrant_type {
+      0%,34% { opacity:0; stroke-dashoffset:14; transform:rotate(-15deg) }
+      37% { opacity:1; stroke-dashoffset:13; transform:rotate(-15deg) }
+      56% { opacity:1; stroke-dashoffset:0; transform:rotate(-6deg) }
+      67% { transform:rotate(7deg) }
+      80% { transform:rotate(-3deg) }
+      91% { transform:rotate(1.4deg) }
+      100% { opacity:1; stroke-dashoffset:0; transform:none }
+    }
+  </style>
+  <g class="si_devrant_bubble si_devrant_start">
+    <g class="si_devrant_bubble si_devrant_replay" fill="#fff">
+      <path fill="#ec501e" d="M2.38 12.6Q12 8 21.62 12.6C21 17.4 17.57 20.45 12 20.45C11.67 20.45 11.57 20.58 11.49 20.96L11.25 22.02C11.1 22.71 10.41 22.8 10.03 22.22L8.69 20.22Q8.51 19.95 8.1 19.82C4.84 18.8 2.87 16.26 2.38 12.6Z"/>
+      <path fill="#f87941" d="M12 1.5C5.53 1.5 2.25 5.02 2.25 10.8Q2.25 11.78 2.38 12.6C3.99 16.25 7.87 18.37 12 18.37S20.01 16.25 21.62 12.6Q21.75 11.78 21.75 10.8C21.75 5.02 18.47 1.5 12 1.5Z"/>
+      <g class="si_devrant_first si_devrant_start">
+        <g class="si_devrant_first si_devrant_replay">
+          <circle cx="8.65" cy="8.35" r="1.48"/>
+        </g>
+      </g>
+      <g class="si_devrant_second si_devrant_start">
+        <g class="si_devrant_second si_devrant_replay">
+          <circle cx="8.65" cy="13.3" r="1.48"/>
+        </g>
+      </g>
+      <g class="si_devrant_slash si_devrant_start">
+        <g class="si_devrant_slash si_devrant_replay">
+          <path d="M12.85 15 16.46 6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="14 20"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
