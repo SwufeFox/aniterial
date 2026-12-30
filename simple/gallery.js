@@ -541,5 +541,6 @@ const simpleIcons = {
 "si_cachet":{"title":"Cachet","slug":"cachet","hex":"7ED321","source":"https://cachethq.io/press","group":4,"jelly":"Check"},
 "si_cachyos":{"title":"CachyOS","slug":"cachyos","hex":"00AA88","source":"https://commons.wikimedia.org/wiki/File:CachyOS_Logo.svg","group":4,"jelly":"Settings"},
 "si_caddy":{"title":"Caddy","slug":"caddy","hex":"1F88C0","source":"https://caddyserver.com","group":5,"jelly":"Lock"},
-"si_cadillac":{"title":"Cadillac","slug":"cadillac","hex":"000000","source":"https://www.cadillac.com","guidelines":"https://www.gm.com/copyright-trademark","group":8,"jelly":"Approval"}
+"si_cadillac":{"title":"Cadillac","slug":"cadillac","hex":"000000","source":"https://www.cadillac.com","guidelines":"https://www.gm.com/copyright-trademark","group":8,"jelly":"Approval"},
+"si_cafepress":{"title":"CafePress","slug":"cafepress","hex":"58A616","source":"https://en.wikipedia.org/wiki/CafePress#/media/File:CafePress_logo.svg","group":4,"jelly":"Plan"}
 }
