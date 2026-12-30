@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_toggle_on">
+  <style>
+    @keyframes mi_toggle_on_slide {
+      0%, 5% { transform: translateX(-10px) }
+      16% {
+        transform: translateX(-10.28px) scale(.91, 1.08);
+        animation-timing-function: cubic-bezier(.46, 0, .76, .53);
+      }
+      34% {
+        transform: translateX(-4.5px) scale(1.32, .82);
+        animation-timing-function: cubic-bezier(.23, .42, .52, 1);
+      }
+      49% { transform: translateX(.76px) scale(.86, 1.12) }
+      64% { transform: translateX(-.5px) scale(1.075, .94) }
+      78% { transform: translateX(.16px) scale(.975, 1.03) }
+      94%, 100% { transform: none }
+    }
+    @keyframes mi_toggle_on_flex {
+      0%, 8% { transform: none }
+      19% { transform: translateX(-.36px) scale(.964, 1.045) }
+      38% { transform: none }
+      54% { transform: translateX(.34px) scale(1.048, .972) }
+      69% { transform: translateX(-.14px) scale(.977, 1.033) }
+      82% { transform: translateX(.05px) scale(1.009, .987) }
+      98%, 100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_toggle_on_track, svg.mi_toggle_on:hover .mi_toggle_on_track > rect {
+        transform-origin: 12px 12px;
+        animation: mi_toggle_on_flex .8s ease-in-out;
+      }
+      .mi_toggle_on_knob, svg.mi_toggle_on:hover .mi_toggle_on_knob > circle {
+        transform-origin: 17px 12px;
+        animation: mi_toggle_on_slide .8s ease-in-out;
+      }
+      svg.mi_toggle_on:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="mi_toggle_on_track">
+    <rect x="1.5" y="6.5" width="21" height="11" rx="5.5" fill="#22CA91"/>
+  </g>
+  <g class="mi_toggle_on_knob">
+    <circle cx="17" cy="12" r="3.35" fill="#fff"/>
+  </g>
+</svg>
