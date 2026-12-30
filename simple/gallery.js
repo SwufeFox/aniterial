@@ -304,5 +304,6 @@ const simpleIcons = {
 "si_appmanager":{"title":"AppManager","slug":"appmanager","hex":"DCAF74","source":"https://github.com/muntashirakon/AppManager/blob/1a46b0296dae1bc2cf62beedba44ed3bb5e89243/arts/icon_v2/icon.svg","license":{"type":"GPL-3.0-or-later"},"group":2,"jelly":"Archive"},
 "si_appsignal":{"title":"AppSignal","slug":"appsignal","hex":"21375A","source":"https://appsignal.com","group":5,"jelly":"Filter"},
 "si_appsmith":{"title":"Appsmith","slug":"appsmith","hex":"2A2F3D","source":"https://www.appsmith.com","group":5,"jelly":"Tools"},
-"si_appveyor":{"title":"AppVeyor","slug":"appveyor","hex":"00B3E0","source":"https://www.appveyor.com","group":5,"jelly":"Globe"}
+"si_appveyor":{"title":"AppVeyor","slug":"appveyor","hex":"00B3E0","source":"https://www.appveyor.com","group":5,"jelly":"Globe"},
+"si_appwrite":{"title":"Appwrite","slug":"appwrite","hex":"FD366E","source":"https://appwrite.io/assets","guidelines":"https://appwrite.io/assets","group":1,"jelly":"Branch"}
 }
