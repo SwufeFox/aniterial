@@ -393,5 +393,6 @@ const simpleIcons = {
 "si_backendless":{"title":"Backendless","slug":"backendless","hex":"1D77BD","source":"https://backendless.com","group":5,"jelly":"Database"},
 "si_backstage":{"title":"Backstage","slug":"backstage","hex":"9BF0E1","source":"https://github.com/backstage/backstage/blob/862f2517188849dd7467d059edeb8692e6933c35/microsite/static/logo_assets/svg/Icon_Teal.svg","guidelines":"https://backstage.io/logo_assets/Backstage_Identity_Assets_Overview.pdf","group":5,"jelly":"Mail"},
 "si_backstage_casting":{"title":"Backstage","slug":"backstage_casting","hex":"000000","source":"https://backstage.com","group":8,"jelly":"Columns"},
-"si_badoo":{"title":"Badoo","slug":"badoo","hex":"783BF9","source":"https://badoo.com","group":6,"jelly":"Moon"}
+"si_badoo":{"title":"Badoo","slug":"badoo","hex":"783BF9","source":"https://badoo.com","group":6,"jelly":"Moon"},
+"si_bakalari":{"title":"Bakaláři","slug":"bakalari","hex":"00A2E2","source":"https://konference.bakalari.cz","group":5,"jelly":"File"}
 }
