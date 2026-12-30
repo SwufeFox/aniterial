@@ -669,5 +669,6 @@ const simpleIcons = {
 "si_codebuddy":{"title":"CodeBuddy","slug":"codebuddy","hex":"6C4DFF","source":"https://www.codebuddy.cn","group":5,"jelly":"Code"},
 "si_codecademy":{"title":"Codecademy","slug":"codecademy","hex":"1F4056","source":"https://www.codecademy.com","group":5,"jelly":"Terminal"},
 "si_codeceptjs":{"title":"CodeceptJS","slug":"codeceptjs","hex":"F6E05E","source":"https://github.com/codeceptjs/codeceptjs.github.io/blob/c7917445b9a70a9daacf20986c403c3299f5c960/favicon/safari-pinned-tab.svg","group":3,"jelly":"Key"},
-"si_codechef":{"title":"CodeChef","slug":"codechef","hex":"5B4638","source":"https://www.codechef.com","group":2,"jelly":"GraduationCap"}
+"si_codechef":{"title":"CodeChef","slug":"codechef","hex":"5B4638","source":"https://www.codechef.com","group":2,"jelly":"GraduationCap"},
+"si_codecov":{"title":"Codecov","slug":"codecov","hex":"F01F7A","source":"https://codecov.io","group":7,"jelly":"Like"}
 }
