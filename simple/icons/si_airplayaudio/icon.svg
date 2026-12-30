@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_airplayaudio">
+  <style>
+    @keyframes si_airplayaudio_send {
+      0%, 74%, 100% { transform: none }
+      13% { transform: scale(1.08,.79) }
+      29% { transform: scale(.87,1.11) }
+      43% { transform: scale(1.04,.95) }
+      58% { transform: scale(.984,1.02) }
+    }
+    @keyframes si_airplayaudio_pulse {
+      0%, 100% { fill: #ff622c }
+      25% { fill: #ff821b }
+      49% { fill: #ff5b29 }
+      68% { fill: #ff6b26 }
+    }
+    @keyframes si_airplayaudio_wave {
+      0%, 100% { transform: scale(1); stroke-dasharray: 102 120; stroke-dashoffset: 1; opacity: 1 }
+      30% { transform: scale(.985); stroke-dasharray: 26 120; stroke-dashoffset: -37; opacity: .24 }
+      66% { transform: scale(var(--si_airplayaudio_peak)); stroke-dasharray: 102 120; stroke-dashoffset: 1; opacity: 1 }
+      84% { transform: scale(.987) }
+    }
+    .si_airplayaudio_sender, .si_airplayaudio_sender > g { transform-origin: 12px 22.25px }
+    .si_airplayaudio_ring, .si_airplayaudio_ring > g { transform-origin: 12px 12.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_airplayaudio_sender {
+        animation: si_airplayaudio_send .70s ease-in-out, si_airplayaudio_pulse .8s ease-in-out;
+      }
+      svg.si_airplayaudio:hover .si_airplayaudio_sender > g {
+        animation: si_airplayaudio_send .70s ease-in-out;
+      }
+      svg.si_airplayaudio:hover .si_airplayaudio_sender path {
+        animation: si_airplayaudio_pulse .8s ease-in-out;
+      }
+      .si_airplayaudio_ring, svg.si_airplayaudio:hover .si_airplayaudio_ring > g {
+        animation: si_airplayaudio_wave .54s ease-in-out var(--si_airplayaudio_delay);
+      }
+    }
+  </style>
+  <g class="si_airplayaudio_sender" fill="#ff622c">
+    <g>
+      <path d="M11.36 14.34Q12 13.56 12.64 14.34L18.22 21.04C18.66 21.57 18.31 22.25 17.65 22.25H6.35C5.69 22.25 5.34 21.57 5.78 21.04Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#ff622c" stroke-width="1.5" stroke-linecap="round">
+    <g class="si_airplayaudio_ring" style="--si_airplayaudio_peak:1.052;--si_airplayaudio_delay:0s">
+      <g><path pathLength="100" d="M8.8 13.74A3.55 3.55 0 1 1 15.2 13.74"/></g>
+    </g>
+    <g class="si_airplayaudio_ring" style="--si_airplayaudio_peak:1.038;--si_airplayaudio_delay:.1s">
+      <g><path pathLength="100" d="M6.68 16.19A6.65 6.65 0 1 1 17.32 16.19"/></g>
+    </g>
+    <g class="si_airplayaudio_ring" stroke="#ff821b" style="--si_airplayaudio_peak:1.041;--si_airplayaudio_delay:.2s">
+      <g><path pathLength="100" d="M4.59 18.54A9.75 9.75 0 1 1 19.41 18.54"/></g>
+    </g>
+  </g>
+</svg>
