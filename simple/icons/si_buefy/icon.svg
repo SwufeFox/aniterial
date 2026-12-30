@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_buefy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_buefy_press { transform-origin:12px 20px }
+    .si_buefy_curl { transform-origin:20.38px 6.6px }
+    .si_buefy_stem { --si_buefy_time:175ms; --si_buefy_delay:0ms }
+    .si_buefy_entry { --si_buefy_time:195ms; --si_buefy_delay:130ms }
+    .si_buefy_loop { --si_buefy_time:163ms; --si_buefy_delay:277ms }
+    .si_buefy_return { --si_buefy_time:215ms; --si_buefy_delay:404ms }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_buefy_auto.si_buefy_press, svg.si_buefy:hover .si_buefy_again.si_buefy_press {
+        animation:si_buefy_land 755ms ease-in-out
+      }
+      .si_buefy_auto.si_buefy_curl, svg.si_buefy:hover .si_buefy_again.si_buefy_curl {
+        animation:si_buefy_flick 800ms ease-in-out
+      }
+      .si_buefy_ink, svg.si_buefy:hover .si_buefy_ink > path {
+        animation:si_buefy_write var(--si_buefy_time) cubic-bezier(.36,.08,.55,1) var(--si_buefy_delay) backwards
+      }
+    }
+    @keyframes si_buefy_write {
+      0% { stroke-dashoffset:104; opacity:0 }
+      5% { opacity:1 }
+      100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_buefy_land {
+      0% { transform:skewX(-3deg) scale(.95,1) }
+      23% { transform:skewX(2deg) scale(1.035,.925) }
+      47% { transform:skewX(-1deg) scale(.99,1.018) }
+      72% { transform:skewX(-1.5deg) }
+      81% { transform:skewX(1.5deg) scale(1.045,.935) }
+      91% { transform:skewX(-.7deg) scale(.985,1.024) }
+      100% { transform:none }
+    }
+    @keyframes si_buefy_flick {
+      0%,16% { transform:scale(.92,.84) }
+      37% { transform:scale(1.035,1.075) }
+      53% { transform:scale(.99,.975) }
+      69% { transform:none }
+      79% { transform:scale(1.022,.89) }
+      89% { transform:scale(.98,1.06) }
+      96% { transform:scale(1.008,.985) }
+      100% { transform:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_buefy_down">
+      <path d="M10.96 4.19Q11.42 2.61 13.25 2.73L15.35 3.14 15.16 4.47Q14.53 4.4 14.31 5.16L9.69 20.37Q9.29 21.72 7.81 21.72C6.43 21.72 5.81 21.12 6.22 19.8Z"/>
+    </clipPath>
+    <clipPath id="si_buefy_top">
+      <path d="M11.5 3.65C12.88 2.1 16.73 2.28 18.74 3.72Q20.38 4.88 20.38 6.6C20.38 8.62 18.94 10.16 17.05 10.93Q16.76 11.06 17.07 11.25L15.85 12.06H10.44L11.06 10.12H12.09C14.8 10.12 16.65 8.7 16.65 6.68C16.65 5.12 15.59 4.36 13.68 4.36H11.5Z"/>
+    </clipPath>
+    <clipPath id="si_buefy_base">
+      <path d="M10.72 10.82Q14.13 10.27 16.86 11.12C19.69 11.75 21.5 13.49 21.5 16.04C21.5 20.03 17.95 22.4 12.74 22.4H6.13C5.29 22.4 4.73 21.93 4.8 21.14Q4.89 19.91 6.39 19.91H12.02C15.23 19.91 17.53 18.33 17.53 15.82C17.53 13.62 15.69 12.46 13 12.46H10.15Z"/>
+    </clipPath>
+    <clipPath id="si_buefy_arch">
+      <path d="M4.21 11.96C2.91 11.96 2.15 10.5 2.15 8.97C2.15 4.87 7.3 1.6 13.41 1.6C17.67 1.6 20.38 3.72 20.38 6.6C19.64 4.85 16.72 3.83 13.08 3.83C8.98 3.83 5.68 6.03 5.68 8.21C5.68 8.99 6.19 9.3 6.19 10.14C6.19 11.16 5.33 11.96 4.21 11.96Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_buefy_press si_buefy_auto" fill="none" stroke="#7953d7" stroke-width="5.3" stroke-linecap="round" stroke-dasharray="105 165">
+    <g class="si_buefy_press si_buefy_again">
+      <g clip-path="url(#si_buefy_down)" class="si_buefy_stem">
+        <g class="si_buefy_ink">
+          <path pathLength="100" d="M13.17 3.54 7.62 21.06"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_buefy_top)" class="si_buefy_loop">
+        <g class="si_buefy_ink">
+          <path pathLength="100" d="M12.45 3.55C15.54 2.97 18.53 4.29 18.53 6.58C18.53 9.56 15.09 11.1 10.77 11.17"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_buefy_base)" class="si_buefy_return">
+        <g class="si_buefy_ink">
+          <path pathLength="100" d="M10.24 11.56C15.28 10.82 19.5 12.45 19.5 16.03C19.5 19.33 16.65 21.15 12.24 21.15H5.61"/>
+        </g>
+      </g>
+      <g class="si_buefy_curl si_buefy_auto" stroke="#997aff">
+        <g class="si_buefy_curl si_buefy_again">
+          <g clip-path="url(#si_buefy_arch)" class="si_buefy_entry">
+            <g class="si_buefy_ink">
+              <path pathLength="100" d="M4.29 10.26C2.29 6.14 7.5 2.65 13.4 2.65C17.22 2.65 19.85 4.12 20.34 6.65"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
