@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_aircanada" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_aircanada_sway {
+      0%, 100% { transform: none }
+      22% { transform: rotate(-2.5deg) scale(1.018,.967) }
+      44% { transform: rotate(3.5deg) scale(.985,1.029) }
+      65% { transform: rotate(-1.8deg) scale(1.012,.985) }
+      83% { transform: rotate(.7deg) scale(.997,1.005) }
+    }
+    @keyframes si_aircanada_flutter {
+      0%, 100% { transform: none }
+      14% { transform: rotate(-6deg) scale(.935,.915) }
+      33% { transform: rotate(12deg) scale(.823,.96) }
+      54% { transform: rotate(-8deg) scale(.9,.976) }
+      72% { transform: rotate(4deg) scale(.956,.985) }
+      88% { transform: rotate(-1.5deg) scale(.985,1) }
+    }
+    @keyframes si_aircanada_ripple {
+      0%, 100% { transform: none }
+      21% { transform: translate(.95px,-.5px) rotate(4deg) }
+      41% { transform: translate(-1.65px,-.7px) rotate(-5deg) }
+      61% { transform: translate(.85px,.3px) rotate(2deg) }
+      79% { transform: translate(-.42px,-.14px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_aircanada_arc, svg.si_aircanada:hover .si_aircanada_arc > g {
+        transform-origin: 12px 12px;
+        animation: si_aircanada_sway .8s ease-in-out;
+      }
+      .si_aircanada_leaf, svg.si_aircanada:hover .si_aircanada_leaf > g {
+        transform-origin: 12px 16px;
+        animation: si_aircanada_flutter .8s ease-in-out;
+      }
+      .si_aircanada_wave, svg.si_aircanada:hover .si_aircanada_wave > g {
+        transform-origin: 12px 14px;
+        animation: si_aircanada_ripple .8s ease-in-out;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_aircanada_blade">
+      <path d="M11.54 4.98 Q12 4.05 12.46 4.98 L13.22 6.61
+        Q13.44 7.08 13.93 6.83 L14.56 6.51
+        C14.99 6.29 15.4 6.6 15.27 7.09 L14.6 9.61
+        C14.46 10.14 14.78 10.32 15.17 9.97 L16.15 9.05
+        Q16.75 8.5 16.93 9.29 L17 9.62 Q17.08 10.04 17.57 9.93
+        L18.46 9.73 C19.02 9.6 19.28 10.08 18.99 10.52 L18.31 11.55
+        Q17.96 12.08 18.5 12.28 L18.96 12.46
+        C19.43 12.64 19.45 13.11 18.99 13.36 L16.79 14.59
+        Q16.05 15 16.51 15.66 L16.98 16.35
+        C17.32 16.86 17.03 17.32 16.42 17.15 L13.43 16.31
+        C12.56 16.07 12.57 16.86 12 16.86
+        C11.43 16.86 11.44 16.07 10.57 16.31 L7.58 17.15
+        C6.97 17.32 6.68 16.86 7.02 16.35 L7.49 15.66
+        Q7.95 15 7.21 14.59 L5.01 13.36
+        C4.55 13.11 4.57 12.64 5.04 12.46 L5.5 12.28
+        Q6.04 12.08 5.69 11.55 L5.01 10.52
+        C4.72 10.08 4.98 9.6 5.54 9.73 L6.43 9.93
+        Q6.92 10.04 7 9.62 L7.07 9.29 Q7.25 8.5 7.85 9.05
+        L8.83 9.97 C9.22 10.32 9.54 10.14 9.4 9.61 L8.73 7.09
+        C8.6 6.6 9.01 6.29 9.44 6.51 L10.07 6.83 Q10.56 7.08 10.78 6.61 Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_aircanada_arc" fill="#ed183a">
+    <g>
+      <path d="M14.4 21.4 A9.7 9.7 0 1 0 9.6 21.4 C11.88 21.98 12 19.66 12 15.45"
+        fill="none" stroke="#ed183a" stroke-width="1.52" stroke-linecap="round"/>
+      <g class="si_aircanada_leaf">
+        <g>
+          <g clip-path="url(#si_aircanada_blade)">
+            <rect width="24" height="24" fill="#ff4966"/>
+            <g class="si_aircanada_wave">
+              <g>
+                <path d="M0 12 C4 12 6 14.78 9.82 14.78 C14 14.78 14.89 11.73 18.55 11.73 Q22 11.73 24 13 V24 H0 Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
