@@ -2066,5 +2066,6 @@ const gallery = {
   "mi_join_left": [2, "join_left"],
   "mi_join_right": [2, "join_right"],
   "mi_difference": [2, "difference"],
-  "mi_repartition": [2, "repartition"]
+  "mi_repartition": [2, "repartition"],
+  "mi_free_cancellation": [2, "free_cancellation"]
 }
