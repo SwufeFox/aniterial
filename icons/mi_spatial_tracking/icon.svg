@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_spatial_tracking" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_spatial_tracking_ping { --mi_spatial_tracking_move: mi_spatial_tracking_ping; transform-origin: 20.6px 7.75px }
+    .mi_spatial_tracking_wave { --mi_spatial_tracking_move: mi_spatial_tracking_wave; transform-origin: 16.9px 7.75px }
+    .mi_spatial_tracking_head { --mi_spatial_tracking_move: mi_spatial_tracking_head; transform-origin: 8.8px 9.55px }
+    .mi_spatial_tracking_bust { --mi_spatial_tracking_move: mi_spatial_tracking_bust; transform-origin: 8.8px 22.1px }
+    svg.mi_spatial_tracking > g > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_spatial_tracking > g, svg.mi_spatial_tracking:hover > g > g {
+        animation: var(--mi_spatial_tracking_move) .8s ease-in-out;
+      }
+    }
+    @keyframes mi_spatial_tracking_ping {
+      0%, 74%, 100% { transform: none; opacity: 1 }
+      10% { transform: translateX(.52px) scale(.9,.76); opacity: .84 }
+      23% { transform: translateX(.06px) scale(1.01,1.09); opacity: 1 }
+      38% { transform: translateX(.28px) scale(.95,.84); opacity: .89 }
+      52% { transform: translateX(.02px) scale(1,1.06); opacity: 1 }
+    }
+    @keyframes mi_spatial_tracking_wave {
+      0%, 10%, 88%, 100% { transform: none; opacity: 1 }
+      21% { transform: translateX(-.23px) scale(.85,.83); opacity: .85 }
+      36% { transform: translateX(-.45px) scale(1.04,1.09); opacity: 1 }
+      50% { transform: translateX(-.13px) scale(.9,.89); opacity: .91 }
+      66% { transform: translateX(-.21px) scale(1.02,1.06); opacity: 1 }
+    }
+    @keyframes mi_spatial_tracking_head {
+      0%, 24%, 100% { transform: none }
+      39% { transform: translate(-.92px,.33px) scale(1.1,.89) }
+      58% { transform: translate(.62px,-1.26px) scale(.9,1.12) }
+      75% { transform: translate(-.27px,.16px) scale(1.05,.94) }
+      88% { transform: translate(.12px,-.23px) scale(.98,1.03) }
+    }
+    @keyframes mi_spatial_tracking_bust {
+      0%, 31%, 100% { transform: none }
+      45% { transform: translateX(-.18px) scale(1.04,.9) }
+      63% { transform: translateX(.3px) scale(.96,1.05) }
+      79% { transform: translateX(-.11px) scale(1.02,.97) }
+      92% { transform: scale(.99,1.01) }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_spatial_tracking_head" fill="#FF4769">
+    <g><circle cx="8.8" cy="9.55" r="3.9"/></g>
+  </g>
+  <g class="mi_spatial_tracking_bust" fill="#FF4769">
+    <g><path d="M3.15 22.1C2.14 22.1 1.6 21.5 1.6 20.6C1.6 17.5 4.88 15 8.8 15S16 17.5 16 20.6C16 21.5 15.46 22.1 14.45 22.1Z"/></g>
+  </g>
+  <g class="mi_spatial_tracking_wave" fill="none" stroke="#977AFF" stroke-width="2.22" stroke-linecap="round">
+    <g><path d="M17.95 2.85C15.19 5.46 15.19 10.04 17.95 12.65"/></g>
+  </g>
+  <g class="mi_spatial_tracking_ping" fill="none" stroke="#977AFF" stroke-width="2.22" stroke-linecap="round">
+    <g><path d="M21.25 5.33C19.65 6.63 19.65 8.87 21.25 10.17"/></g>
+  </g>
+</svg>
