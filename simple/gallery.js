@@ -755,5 +755,6 @@ const simpleIcons = {
 "si_creativecommons":{"title":"Creative Commons","slug":"creativecommons","hex":"ED592F","source":"https://creativecommons.org/mission/downloads","guidelines":"https://creativecommons.org/mission/downloads","group":1,"jelly":"Timer"},
 "si_creativetechnology":{"title":"Creative Technology","slug":"creativetechnology","hex":"000000","source":"https://creative.com","group":8,"jelly":"Play"},
 "si_credly":{"title":"Credly","slug":"credly","hex":"FF6B00","source":"https://cdn.credly.com/assets/structure/logo-78b59f8114817c758ca965ed8f1a58a76a39b6fd70d031f771a9bbc581fcde65.svg","group":2,"jelly":"Flame"},
-"si_crehana":{"title":"Crehana","slug":"crehana","hex":"4B22F4","source":"https://www.crehana.com","group":5,"jelly":"Code"}
+"si_crehana":{"title":"Crehana","slug":"crehana","hex":"4B22F4","source":"https://www.crehana.com","group":5,"jelly":"Code"},
+"si_crewunited":{"title":"Crew United","slug":"crewunited","hex":"000000","source":"https://www.crew-united.com","group":8,"jelly":"Link"}
 }
