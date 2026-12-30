@@ -2077,5 +2077,6 @@ const gallery = {
   "mi_confirmation_num": [2, "confirmation_num", "confirmation_number"],
   "mi_discount": [2, "discount"],
   "mi_point_of_sale": [2, "point_of_sale"],
-  "mi_pix": [2, "pix"]
+  "mi_pix": [2, "pix"],
+  "mi_publish": [2, "publish"]
 }
