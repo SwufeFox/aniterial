@@ -2136,5 +2136,6 @@ const gallery = {
   "mi_youtube_searched_for": [1, "youtube_searched_for"],
   "mi_disabled_visible": [1, "disabled_visible"],
   "mi_start": [1, "start"],
-  "mi_straight": [1, "straight"]
+  "mi_straight": [1, "straight"],
+  "mi_import_export": [1, "import_export"]
 }
