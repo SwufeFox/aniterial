@@ -579,5 +579,6 @@ const simpleIcons = {
 "si_centos":{"title":"CentOS","slug":"centos","hex":"262577","source":"https://wiki.centos.org/ArtWork/Brand/Logo","group":5,"jelly":"Expand"},
 "si_ceph":{"title":"Ceph","slug":"ceph","hex":"EF5C55","source":"https://github.com/ceph/ceph/blob/b106a03dcddaee80493825e85bc5e399ab4d8746/src/pybind/mgr/dashboard/frontend/src/assets/Ceph_Logo.svg","group":1,"jelly":"Voice"},
 "si_cesium":{"title":"Cesium","slug":"cesium","hex":"6CADDF","source":"https://cesium.com/press/","group":5,"jelly":"Globe"},
-"si_chai":{"title":"Chai","slug":"chai","hex":"A30701","source":"https://github.com/simple-icons/simple-icons/issues/4983#issuecomment-796736373","group":1,"jelly":"Mention"}
+"si_chai":{"title":"Chai","slug":"chai","hex":"A30701","source":"https://github.com/simple-icons/simple-icons/issues/4983#issuecomment-796736373","group":1,"jelly":"Mention"},
+"si_chainguard":{"title":"Chainguard","slug":"chainguard","hex":"4445E7","source":"https://www.chainguard.dev","group":5,"jelly":"Approval"}
 }
