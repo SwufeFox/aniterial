@@ -939,5 +939,6 @@ const simpleIcons = {
 "si_eclipsevertdotx":{"title":"Eclipse Vert.x","slug":"eclipsevertdotx","hex":"782A90","source":"https://github.com/vert-x3/.github/blob/1ad6612d87f35665e50a00fc32eb9c542556385d/workflow-templates/vertx-favicon.svg","group":6,"jelly":"Prompt"},
 "si_ecosia":{"title":"Ecosia","slug":"ecosia","hex":"008009","source":"https://www.ecosia.org/imprint","guidelines":"https://www.ecosia.org/imprint","group":4,"jelly":"Sprout"},
 "si_ecovacs":{"title":"Ecovacs","slug":"ecovacs","hex":"1E384B","source":"https://www.ecovacs.com","group":5,"jelly":"Retry"},
-"si_edeka":{"title":"EDEKA","slug":"edeka","hex":"1B66B3","source":"https://www.edeka.de","group":5,"jelly":"File"}
+"si_edeka":{"title":"EDEKA","slug":"edeka","hex":"1B66B3","source":"https://www.edeka.de","group":5,"jelly":"File"},
+"si_edgeimpulse":{"title":"Edge Impulse","slug":"edgeimpulse","hex":"3B47C2","source":"https://edgeimpulse.com/branding","guidelines":"https://edgeimpulse.com/branding","group":5,"jelly":"RunLog"}
 }
