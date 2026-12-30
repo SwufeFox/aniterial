@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_looks" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round">
+  <style>
+    @keyframes mi_looks_trace {
+      0% { stroke-dashoffset: 98 }
+      44%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_looks_echo {
+      0%, 23% { stroke-dashoffset: 105; transform: scale(.88,.72) }
+      56% { stroke-dashoffset: 0; transform: scale(1,.9) }
+      67% { transform: scale(.97,.88) }
+      76% { transform: scale(1,1.05) }
+      87% { transform: scale(1,.975) }
+      97%, 100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+    @keyframes mi_looks_lift {
+      0%, 43% { transform: scale(1) }
+      55% { transform: scale(1.035,.87) }
+      68% { transform: translateY(-.8px) scale(.96,1.12) }
+      81% { transform: scale(1.02,.95) }
+      90% { transform: scale(.995,1.018) }
+      98%, 100% { transform: scale(1) }
+    }
+    .mi_looks g { transform-origin: 12px 16.65px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_looks_lift, svg.mi_looks:hover .mi_looks_lift_replay {
+        animation: mi_looks_lift .8s ease-in-out
+      }
+      .mi_looks_trace, svg.mi_looks:hover .mi_looks_trace_replay {
+        animation: mi_looks_trace .8s cubic-bezier(.28,.05,.42,1)
+      }
+      .mi_looks_echo, svg.mi_looks:hover .mi_looks_echo_replay {
+        animation: mi_looks_echo .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_looks_lift" stroke-dasharray="103 130">
+    <g class="mi_looks_lift_replay">
+      <g class="mi_looks_trace">
+        <g class="mi_looks_trace_replay">
+          <path pathLength="100" stroke="#22CA91" d="M2.75 16.65A9.25 9.25 0 0 1 21.25 16.65"/>
+        </g>
+      </g>
+      <g class="mi_looks_echo">
+        <g class="mi_looks_echo_replay">
+          <path pathLength="100" stroke="#00AF79" d="M7 16.65A5 5 0 0 1 17 16.65"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
