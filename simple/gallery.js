@@ -299,5 +299,6 @@ const simpleIcons = {
 "si_applemusic":{"title":"Apple Music","slug":"applemusic","hex":"FA243C","source":"https://www.apple.com/itunes/marketing-on-music/identity-guidelines.html#apple-music-icon","group":1,"jelly":"Music"},
 "si_applenews":{"title":"Apple News","slug":"applenews","hex":"FD415E","source":"https://www.apple.com/apple-news","group":1,"jelly":"Stop"},
 "si_applepay":{"title":"Apple Pay","slug":"applepay","hex":"000000","source":"https://developer.apple.com/apple-pay/marketing","group":8,"jelly":"Wallet"},
-"si_applepodcasts":{"title":"Apple Podcasts","slug":"applepodcasts","hex":"9933CC","source":"https://www.apple.com/itunes/marketing-on-podcasts/identity-guidelines.html#apple-podcasts-icon","group":6,"jelly":"Reasoning"}
+"si_applepodcasts":{"title":"Apple Podcasts","slug":"applepodcasts","hex":"9933CC","source":"https://www.apple.com/itunes/marketing-on-podcasts/identity-guidelines.html#apple-podcasts-icon","group":6,"jelly":"Reasoning"},
+"si_appletv":{"title":"Apple TV","slug":"appletv","hex":"000000","source":"https://en.wikipedia.org/wiki/File:Apple_TV_(logo).svg","group":8,"jelly":"Monitor"}
 }
