@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_rtt" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_rtt_key,.mi_rtt_rekey{transform-origin:13.5px 20.95px}
+    .mi_rtt_key,svg.mi_rtt:hover .mi_rtt_rekey{animation:mi_rtt_type 800ms cubic-bezier(.36,0,.25,1)}
+    .mi_rtt_dash,svg.mi_rtt:hover .mi_rtt_dash path{animation:mi_rtt_chase 650ms ease-in-out var(--mi_rtt_lag)}
+    svg.mi_rtt:hover .mi_rtt_key,svg.mi_rtt:hover .mi_rtt_dash{animation-duration:0s}
+    @keyframes mi_rtt_type{
+      0%,100%{transform:none}
+      14%{transform:translateX(-.18px) scale(1.07,.81)}
+      30%{transform:translateX(1.14px) scale(.94,1.09)}
+      45%{transform:translateX(.16px) scale(1.05,.89)}
+      59%{transform:translateX(.84px) scale(.97,1.055)}
+      74%{transform:translateX(-.1px) scale(1.015,.975)}
+      86%{transform:translateX(.12px) scale(.995,1.009)}
+    }
+    @keyframes mi_rtt_chase{
+      0%,100%{stroke-dashoffset:0;transform:none}
+      18%{stroke-dashoffset:10.8;transform:translateX(-.65px)}
+      37%{stroke-dashoffset:0;transform:translateX(.57px)}
+      56%{stroke-dashoffset:7.5;transform:translateX(-.44px)}
+      76%{stroke-dashoffset:0;transform:translateX(.32px)}
+      90%{stroke-dashoffset:1.7;transform:translateX(-.12px)}
+    }
+    @media (prefers-reduced-motion:reduce){
+      svg.mi_rtt g,svg.mi_rtt path{animation:none!important}
+    }
+  </style>
+  <g class="mi_rtt_key">
+    <g class="mi_rtt_rekey">
+      <path fill="#DE2053" d="M14.75 5.3H19.7L19.54 6.2C18.35 6.2 17.83 6.75 17.58 7.91L15.25 18.65H12Z"/>
+      <path d="M14.58 5.45H19.5C16.48 5.82 15.62 7.89 14.9 11.4C14.17 14.92 13.66 17.18 12.14 18.42H11.73Z"/>
+      <path d="M12.49 3.05H20.39C21.82 3.05 22.73 4.21 22.43 5.62L21.99 7.72A1.45 1.45 0 0 1 19.15 7.12L19.35 6.2H12.68L12.35 7.73A1.45 1.45 0 0 1 9.51 7.11L9.86 5.47C10.19 3.93 10.96 3.05 12.49 3.05Z"/>
+      <path d="M11.28 17.95H15.97A1.5 1.5 0 0 1 15.97 20.95H11.28A1.5 1.5 0 0 1 11.28 17.95Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#FF4769" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="11 14">
+    <g class="mi_rtt_dash" style="--mi_rtt_lag:0ms"><path pathLength="10" d="M4.8 5.7H6.55"/></g>
+    <g class="mi_rtt_dash" style="--mi_rtt_lag:50ms"><path pathLength="10" d="M4.05 9.55H6.75"/></g>
+    <g class="mi_rtt_dash" style="--mi_rtt_lag:100ms"><path pathLength="10" d="M3.3 13.4H8.95"/></g>
+    <g class="mi_rtt_dash" style="--mi_rtt_lag:150ms"><path pathLength="10" d="M2.6 17.25H6.85"/></g>
+  </g>
+</svg>

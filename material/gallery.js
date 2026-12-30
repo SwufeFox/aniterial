@@ -1947,5 +1947,6 @@ const gallery = {
   "mi_recommend": [3, "recommend"],
   "mi_handshake": [3, "handshake"],
   "mi_interpreter_mode": [3, "interpreter_mode"],
-  "mi_transcribe": [3, "transcribe"]
+  "mi_transcribe": [3, "transcribe"],
+  "mi_rtt": [3, "rtt"]
 }
