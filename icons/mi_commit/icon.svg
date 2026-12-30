@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_commit" fill="none">
+  <style>
+    @keyframes mi_commit_feed {
+      0%, 6% { stroke-dashoffset: 5.98; transform: scale(1); }
+      31% { stroke-dashoffset: 0; transform: scale(1,.9); }
+      40% { transform: scale(.76,1.23); }
+      54% { transform: scale(1.065,.91); }
+      70% { transform: scale(.948,1.04); }
+      84% { transform: scale(1.016,.986); }
+      96%, 100% { stroke-dashoffset: 0; transform: scale(1); }
+    }
+    @keyframes mi_commit_snap {
+      0% { transform: translateY(-3.8px) scale(.58); }
+      13% { transform: translateY(-4.5px) scale(.73,.64); }
+      33% { transform: translateY(.24px) scale(.82,1.18); }
+      47% { transform: translateY(0) scale(1.125,.88); }
+      63% { transform: scale(.936,1.072); }
+      78% { transform: scale(1.03,.972); }
+      94%, 100% { transform: scale(1); }
+    }
+    .mi_commit_left { transform-origin: 7.3px 12px; }
+    .mi_commit_right { transform-origin: 16.7px 12px; --mi_commit_lag: 42ms; }
+    .mi_commit_ring { transform-origin: 12px 12px; --mi_commit_action: mi_commit_snap; }
+    .mi_commit_replay { transform-origin: inherit; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_commit_play, svg.mi_commit:hover .mi_commit_replay {
+        animation: var(--mi_commit_action, mi_commit_feed) calc(800ms - var(--mi_commit_lag, 0ms)) cubic-bezier(.38,0,.24,1) var(--mi_commit_lag, 0ms) backwards;
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g stroke="#DE2053" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 8">
+    <g class="mi_commit_play mi_commit_left">
+      <g class="mi_commit_replay"><path d="M2.8 12H7.3"/></g>
+    </g>
+    <g class="mi_commit_play mi_commit_right">
+      <g class="mi_commit_replay"><path d="M21.2 12H16.7"/></g>
+    </g>
+  </g>
+  <g class="mi_commit_play mi_commit_ring">
+    <g class="mi_commit_replay">
+      <circle cx="12" cy="12" r="4.05" stroke="#FF4769" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>
