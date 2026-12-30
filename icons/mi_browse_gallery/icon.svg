@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_browse_gallery">
+  <style>
+    .mi_browse_gallery g {
+      transform-origin: 9.5px 12px;
+      animation-duration: .8s;
+      animation-timing-function: cubic-bezier(.38,0,.22,1);
+    }
+    .mi_browse_gallery_dial, svg.mi_browse_gallery:hover .mi_browse_gallery_dial > g { animation-name: mi_browse_gallery_bounce }
+    .mi_browse_gallery_long, svg.mi_browse_gallery:hover .mi_browse_gallery_long > g { animation-name: mi_browse_gallery_sweep }
+    .mi_browse_gallery_short, svg.mi_browse_gallery:hover .mi_browse_gallery_short > g { animation-name: mi_browse_gallery_tick }
+    .mi_browse_gallery_rim, svg.mi_browse_gallery:hover .mi_browse_gallery_rim > g { animation-name: mi_browse_gallery_echo }
+    @keyframes mi_browse_gallery_bounce {
+      0%, 100% { transform: none }
+      16% { transform: translateX(-.24px) scale(.92,1.055) }
+      40% { transform: translateX(-.16px) scale(1.028,.95) }
+      65% { transform: translateX(.14px) scale(.966,1.036) }
+      82% { transform: translateX(-.08px) scale(1.014,.988) }
+    }
+    @keyframes mi_browse_gallery_sweep {
+      0% { transform: rotate(0deg) }
+      15% { transform: rotate(-24deg); animation-timing-function: cubic-bezier(.43,0,.29,1) }
+      68% { transform: rotate(376deg) }
+      84% { transform: rotate(355deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes mi_browse_gallery_tick {
+      0%, 100% { transform: rotate(0deg) }
+      20% { transform: rotate(-32deg) }
+      72% { transform: rotate(8deg) }
+      87% { transform: rotate(-2deg) }
+    }
+    @keyframes mi_browse_gallery_echo {
+      0%, 13%, 100% { transform: none }
+      29% { transform: translateX(.15px) rotate(-7deg) }
+      56% { transform: translateX(.39px) rotate(15deg) }
+      76% { transform: translateX(.08px) rotate(-5deg) }
+      90% { transform: translateX(.14px) rotate(1.8deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_browse_gallery g { animation: none !important }
+    }
+  </style>
+  <g class="mi_browse_gallery_rim">
+    <g>
+      <path d="M18.32 5.84A7.55 7.55 0 0 1 18.32 18.16" fill="none" stroke="#009F70" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_browse_gallery_dial">
+    <g fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round">
+      <circle cx="9.5" cy="12" r="8.05" fill="#22CA91" stroke="none"/>
+      <g class="mi_browse_gallery_short">
+        <g><path d="M9.5 12l2.55 2.55"/></g>
+      </g>
+      <g class="mi_browse_gallery_long">
+        <g><path d="M9.5 12V8.15"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
