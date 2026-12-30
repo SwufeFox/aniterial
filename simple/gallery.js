@@ -307,5 +307,6 @@ const simpleIcons = {
 "si_appveyor":{"title":"AppVeyor","slug":"appveyor","hex":"00B3E0","source":"https://www.appveyor.com","group":5,"jelly":"Globe"},
 "si_appwrite":{"title":"Appwrite","slug":"appwrite","hex":"FD366E","source":"https://appwrite.io/assets","guidelines":"https://appwrite.io/assets","group":1,"jelly":"Branch"},
 "si_aqua":{"title":"Aqua","slug":"aqua","hex":"1904DA","source":"https://www.aquasec.com/brand","guidelines":"https://www.aquasec.com/brand","group":5,"jelly":"Search"},
-"si_aral":{"title":"ARAL","slug":"aral","hex":"0063CB","source":"https://commons.wikimedia.org/wiki/File:Aral_Logo.svg","group":5,"jelly":"Send"}
+"si_aral":{"title":"ARAL","slug":"aral","hex":"0063CB","source":"https://commons.wikimedia.org/wiki/File:Aral_Logo.svg","group":5,"jelly":"Send"},
+"si_arangodb":{"title":"ArangoDB","slug":"arangodb","hex":"DDDF72","source":"https://www.arangodb.com/resources/logos","guidelines":"https://www.arangodb.com/resources/logos","group":3,"jelly":"Sprout"}
 }
