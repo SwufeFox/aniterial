@@ -659,5 +659,6 @@ const simpleIcons = {
 "si_cocacola":{"title":"Coca-Cola","slug":"cocacola","hex":"D00013","source":"https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg","group":1,"jelly":"Music"},
 "si_cockpit":{"title":"Cockpit","slug":"cockpit","hex":"2A7AE2","source":"https://github.com/cockpit-project/cockpit/blob/e0e3ba3feecf4d01e6c10a4771855b1ecc57105c/src/branding/default/logo.svg","group":5,"jelly":"Send"},
 "si_cockroachlabs":{"title":"Cockroach Labs","slug":"cockroachlabs","hex":"6933FF","source":"https://www.cockroachlabs.com","group":6,"jelly":"Workflow"},
-"si_cocoapods":{"title":"CocoaPods","slug":"cocoapods","hex":"EE3322","source":"https://github.com/CocoaPods/shared_resources/tree/3125baf19976bd240c86459645f45b68d2facd10","license":{"type":"CC-BY-NC-4.0"},"group":1,"jelly":"Mention"}
+"si_cocoapods":{"title":"CocoaPods","slug":"cocoapods","hex":"EE3322","source":"https://github.com/CocoaPods/shared_resources/tree/3125baf19976bd240c86459645f45b68d2facd10","license":{"type":"CC-BY-NC-4.0"},"group":1,"jelly":"Mention"},
+"si_cocos":{"title":"Cocos","slug":"cocos","hex":"55C2E1","source":"https://www.cocos.com/en/","group":5,"jelly":"Gem"}
 }
