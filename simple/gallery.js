@@ -827,5 +827,6 @@ const simpleIcons = {
 "si_deepin":{"title":"deepin","slug":"deepin","hex":"007CFF","source":"https://commons.wikimedia.org/wiki/File:Deepin_logo.svg","group":5,"jelly":"Repost"},
 "si_deepl":{"title":"DeepL","slug":"deepl","hex":"0F2B46","source":"https://www.deepl.com/press.html","group":5,"jelly":"Share"},
 "si_deepmind":{"title":"DeepMind","slug":"deepmind","hex":"4285F4","source":"https://deepmind.google","aliases":{"aka":["Google DeepMind"]},"group":5,"jelly":"Status"},
-"si_deepnote":{"title":"Deepnote","slug":"deepnote","hex":"3793EF","source":"https://deepnote.com","group":5,"jelly":"File"}
+"si_deepnote":{"title":"Deepnote","slug":"deepnote","hex":"3793EF","source":"https://deepnote.com","group":5,"jelly":"File"},
+"si_deepseek":{"title":"DeepSeek","slug":"deepseek","hex":"5786FE","source":"https://www.deepseek.com","group":5,"jelly":"Send"}
 }

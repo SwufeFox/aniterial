@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_deepseek" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_deepseek_break {
+      0%,100% { transform: none }
+      18% { transform: skewX(6deg) scale(1.02,.82) }
+      39% { transform: skewX(1deg) scale(.95,1.14) }
+      57% { transform: skewX(-8deg) scale(1.015,.91) }
+      75% { transform: skewX(2.6deg) scale(.985,1.045) }
+      89% { transform: skewX(-1deg) scale(1.005,.985) }
+    }
+    @keyframes si_deepseek_flow {
+      0%,100% { transform: none }
+      24% { transform: translate(-3px,.6px) }
+      53% { transform: translate(4px,-.5px) }
+      74% { transform: translate(-1.6px,.35px) }
+      89% { transform: translate(.6px,-.12px) }
+    }
+    @keyframes si_deepseek_splash {
+      0%,14%,100% { transform: none }
+      31% { transform: translate(-.8px,1.7px) rotate(-18deg) scale(.62) }
+      50% { transform: translate(.55px,-2.65px) rotate(-9deg) scale(1.08) }
+      69% { transform: translate(.88px,.96px) rotate(20deg) scale(.86) }
+      84% { transform: translate(-.16px,-.45px) rotate(-6deg) scale(1.04) }
+      94% { transform: translate(.06px,.12px) rotate(2deg) scale(.98) }
+    }
+    .si_deepseek_wave { transform-origin: 12px 20.4px }
+    .si_deepseek_current { transform-origin: 12px 18px }
+    .si_deepseek_drop { transform-origin: 20px 6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_deepseek_wave.si_deepseek_auto, svg.si_deepseek:hover .si_deepseek_wave > .si_deepseek_wave {
+        animation: si_deepseek_break .75s ease-in-out
+      }
+      .si_deepseek_current.si_deepseek_auto, svg.si_deepseek:hover .si_deepseek_current > .si_deepseek_current {
+        animation: si_deepseek_flow .8s ease-in-out
+      }
+      .si_deepseek_drop.si_deepseek_auto, svg.si_deepseek:hover .si_deepseek_drop > .si_deepseek_drop {
+        animation: si_deepseek_splash .8s ease-in-out
+      }
+      svg.si_deepseek:hover .si_deepseek_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_deepseek_surf">
+      <path d="M1.55 14.2C1.55 8.4 6.08 3.45 12.35 3.45C13.02 3.45 13.25 4.15 12.76 4.56L12.38 4.88C12.21 5.02 12.28 5.26 12.5 5.32C15.02 5.89 16.61 7.58 16.44 9.86C16.36 10.91 15.16 11.16 14.63 10.33C14.1 9.52 13.37 9.15 12.4 9.15C10.57 9.15 9.26 10.48 9.26 12.15C9.26 14.16 11.07 15.5 13.38 15.5C15.9 15.5 17.12 13.86 19.17 13.86C21.13 13.86 22.45 15.15 22.45 16.93C22.45 18.99 20.57 20.4 18.12 20.4H7.65C3.86 20.4 1.55 17.96 1.55 14.2Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_deepseek_auto si_deepseek_wave">
+    <g class="si_deepseek_wave">
+      <g clip-path="url(#si_deepseek_surf)">
+        <path fill="#259FFC" d="M0 0H24V24H0Z"/>
+        <g class="si_deepseek_auto si_deepseek_current">
+          <g class="si_deepseek_current">
+            <path fill="#395FF4" d="M-5 18.2C-.8 18.2 1.35 15.34 5.16 15.34C8.96 15.34 11.84 18.53 16.08 18.53C20.66 18.53 22.94 15.76 28 15.76V24H-5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_deepseek_auto si_deepseek_drop">
+    <g class="si_deepseek_drop">
+      <path fill="#259FFC" d="M18.2 7.23C18.54 5.5 19.54 4.24 20.89 4.24C22.61 4.24 22.73 6.72 21.02 6.99C20.23 7.12 19.67 7.27 19.07 7.8C18.65 8.17 18.08 7.84 18.2 7.23Z"/>
+    </g>
+  </g>
+</svg>
