@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_start" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#339CFF" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mi_start_arrow { transform-origin: 6.4px 12px; }
+    .mi_start_shaft { transform-origin: 20px 12px; }
+    .mi_start_mark { transform-origin: 2.85px 12px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_start_intro.mi_start_arrow, svg.mi_start:hover .mi_start_again.mi_start_arrow {
+        animation: mi_start_launch .8s cubic-bezier(.38,0,.27,1);
+      }
+      .mi_start_intro.mi_start_shaft, svg.mi_start:hover .mi_start_again.mi_start_shaft {
+        animation: mi_start_snap .8s ease-in-out;
+      }
+      .mi_start_intro.mi_start_mark, svg.mi_start:hover .mi_start_again.mi_start_mark {
+        animation: mi_start_recoil .8s ease-in-out;
+      }
+    }
+    @keyframes mi_start_launch {
+      0%,96%,100% { transform: none; }
+      21% { transform: translateX(-.5px) scale(.76,1.13); animation-timing-function: cubic-bezier(.55,0,.22,1); }
+      42% { transform: translateX(.58px) scale(1,.8); }
+      53% { transform: translateX(.37px) scale(.99,1.15); }
+      65% { transform: translateX(-.4px) scale(.98,.94); }
+      79% { transform: translateX(.19px) scale(1,1.035); }
+    }
+    @keyframes mi_start_snap {
+      0%,24%,94%,100% { transform: none; }
+      38% { transform: scale(1,.92); }
+      51% { transform: scale(.76,1.13); }
+      67% { transform: scale(1.018,.97); }
+      79% { transform: scale(.958,1.02); }
+    }
+    @keyframes mi_start_recoil {
+      0%,7%,91%,100% { transform: none; }
+      22% { transform: translateX(-.24px) scale(1.08,.85); }
+      34% { transform: translateX(-.35px) scale(.89,1.2); }
+      48% { transform: translateX(.58px) scale(1.14,.76); }
+      63% { transform: translateX(-.22px) scale(.95,1.085); }
+      77% { transform: translateX(.13px) scale(1.025,.96); }
+    }
+  </style>
+  <g class="mi_start_mark mi_start_intro">
+    <g class="mi_start_mark mi_start_again">
+      <path stroke-width="2.7" d="M2.85 6.85v10.3"/>
+    </g>
+  </g>
+  <g class="mi_start_arrow mi_start_intro">
+    <g class="mi_start_arrow mi_start_again">
+      <g class="mi_start_shaft mi_start_intro">
+        <g class="mi_start_shaft mi_start_again">
+          <path stroke="#147DFF" stroke-width="3.3" d="M8.05 12h11.6"/>
+        </g>
+      </g>
+      <path stroke-width="3.4" d="M15.15 6.65 20.5 12l-5.35 5.35"/>
+    </g>
+  </g>
+</svg>
