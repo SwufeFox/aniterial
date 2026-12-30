@@ -2171,5 +2171,6 @@ const gallery = {
   "mi_looks_two": [4, "looks_two"],
   "mi_pin": [1, "pin"],
   "mi_pin_drop": [1, "pin_drop"],
-  "mi_pin_end": [1, "pin_end"]
+  "mi_pin_end": [1, "pin_end"],
+  "mi_pin_invoke": [1, "pin_invoke"]
 }

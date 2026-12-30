@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_pin_invoke" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    .mi_pin_invoke_frame { transform-origin:12px 12px; --mi_pin_invoke_action:mi_pin_invoke_flex }
+    .mi_pin_invoke_arrow { transform-origin:12px 12px; --mi_pin_invoke_action:mi_pin_invoke_launch }
+    .mi_pin_invoke_dot { transform-origin:19px 7px; --mi_pin_invoke_action:mi_pin_invoke_pop }
+    svg.mi_pin_invoke > g > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_pin_invoke > g, svg.mi_pin_invoke:hover > g > g {
+        animation:var(--mi_pin_invoke_action) .8s cubic-bezier(.4,0,.23,1);
+      }
+      svg.mi_pin_invoke:hover > g { animation-duration:0s }
+    }
+    @keyframes mi_pin_invoke_flex {
+      0%,95%,100% { transform:none }
+      19% { transform:translateY(.27px) scale(1.04,.975) }
+      36% { transform:scale(.98,1.055) }
+      55% { transform:translateY(.12px) scale(1.033,.98) }
+      74% { transform:scale(.99,1.012) }
+    }
+    @keyframes mi_pin_invoke_launch {
+      0%,90%,100% { transform:none }
+      19% { transform:translate(-1.55px,1px) scale(.87,.9) }
+      36% { transform:translate(.78px,-.75px) scale(1.03) }
+      54% { transform:translate(-.56px,.48px) scale(.96) }
+      71% { transform:translate(.14px,-.12px) scale(1.01) }
+    }
+    @keyframes mi_pin_invoke_pop {
+      0%,19%,98%,100% { transform:none }
+      36% { transform:translate(.56px,-.56px) scale(.81,.75) }
+      49% { transform:translate(.79px,-.91px) scale(1.15,1.13) }
+      65% { transform:translate(-.14px,.12px) scale(.94,.9) }
+      80% { transform:translate(.1px,-.13px) scale(1.02,1.045) }
+    }
+  </style>
+  <g class="mi_pin_invoke_frame">
+    <g>
+      <path d="M13.3 4.85H5.55a2.7 2.7 0 0 0-2.7 2.7v8.9a2.7 2.7 0 0 0 2.7 2.7h12.9a2.7 2.7 0 0 0 2.7-2.7v-3.8" fill="none" stroke="#FF4769" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_pin_invoke_arrow">
+    <g>
+      <path fill="#D51B58" d="M8.68 13.68l2.15-2.15-.85-.85c-.46-.46-.19-1.25.46-1.31l3.53-.35c.63-.06 1.07.38 1.01 1.01l-.35 3.53c-.06.65-.85.92-1.31.46l-.85-.85-2.15 2.15a1.16 1.16 0 0 1-1.64-1.64Z"/>
+    </g>
+  </g>
+  <g class="mi_pin_invoke_dot">
+    <g><circle cx="19" cy="7" r="3"/></g>
+  </g>
+</svg>
