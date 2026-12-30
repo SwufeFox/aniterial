@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cadillac" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_cadillac_snap {
+      0% { transform:scale(.62,1.15) }
+      32% { transform:scale(1.038,.88) }
+      54% { transform:scale(.965,1.07) }
+      76% { transform:scale(1.013,.976) }
+      100% { transform:scale(1) }
+    }
+    @keyframes si_cadillac_unfold {
+      0% { transform:scaleX(0) }
+      100% { transform:scaleX(1) }
+    }
+    @keyframes si_cadillac_inset {
+      0% { transform:scaleX(3) }
+      58% { transform:scaleX(.84) }
+      80% { transform:scaleX(1.055) }
+      100% { transform:scaleX(1) }
+    }
+    @keyframes si_cadillac_lock {
+      0% { transform:scaleX(0) }
+      54% { transform:scaleX(1.17) }
+      78% { transform:scaleX(.935) }
+      100% { transform:scaleX(1) }
+    }
+    .si_cadillac g,.si_cadillac g>path { transform-origin:12px 11.6px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_cadillac_frame,svg.si_cadillac:hover .si_cadillac_frame>g { animation:si_cadillac_snap 740ms ease-in-out }
+      .si_cadillac_gold,svg.si_cadillac:hover .si_cadillac_gold>path { animation:si_cadillac_unfold 310ms 45ms ease-out backwards }
+      .si_cadillac_bands,svg.si_cadillac:hover .si_cadillac_bands>path { animation:si_cadillac_unfold 355ms 155ms ease-in-out backwards }
+      .si_cadillac_blue,svg.si_cadillac:hover .si_cadillac_blue>path { animation:si_cadillac_inset 440ms 215ms ease-in-out backwards }
+      .si_cadillac_red,svg.si_cadillac:hover .si_cadillac_red>path { animation:si_cadillac_lock 455ms 345ms ease-in-out backwards }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_cadillac_enamel">
+      <path d="M3.38 8.15h17.24q.38 0 .17.33l-.78 1.21q-.18.28-.24.65l-.49 2.77q-.13.76-.94.95l-5.91 1.36q-.43.1-.86 0l-5.91-1.36q-.81-.19-.94-.95l-.49-2.77q-.06-.37-.24-.65l-.78-1.21q-.21-.33.17-.33Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_cadillac_frame">
+    <g>
+      <path fill="#147EC4" d="M2.17 7h19.66c.62 0 .94.56.59 1.09l-1.3 2.01q-.17.26-.22.6l-.48 2.69q-.28 1.44-1.78 1.78l-6.07 1.4q-.57.13-1.14 0l-6.07-1.4q-1.5-.34-1.78-1.78L3.1 10.7q-.05-.34-.22-.6l-1.3-2.01C1.23 7.56 1.55 7 2.17 7Z"/>
+      <g clip-path="url(#si_cadillac_enamel)">
+        <path fill="#fff" d="M3 8h18v8H3Z"/>
+        <g class="si_cadillac_gold">
+          <path fill="#FFCA30" d="M2 8h10v3.6H2ZM12 11.6h10V16H12Z"/>
+        </g>
+        <g class="si_cadillac_bands">
+          <path fill="#173FAB" d="M2 9.28h10v1.19H2Zm10 3.36h10v1.16H12Z"/>
+        </g>
+        <g class="si_cadillac_blue">
+          <path fill="#0AB3E5" d="M15.12 9.87H24v1.73h-8.88ZM0 11.6h8.88v1.61H0Z"/>
+        </g>
+        <g class="si_cadillac_red">
+          <path fill="#FF525F" d="M12 8h3.57v1.87H12ZM8.43 13.21H12V16H8.43Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

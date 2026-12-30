@@ -540,5 +540,6 @@ const simpleIcons = {
 "si_cplusplusbuilder":{"title":"C++ Builder","slug":"cplusplusbuilder","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Group"},
 "si_cachet":{"title":"Cachet","slug":"cachet","hex":"7ED321","source":"https://cachethq.io/press","group":4,"jelly":"Check"},
 "si_cachyos":{"title":"CachyOS","slug":"cachyos","hex":"00AA88","source":"https://commons.wikimedia.org/wiki/File:CachyOS_Logo.svg","group":4,"jelly":"Settings"},
-"si_caddy":{"title":"Caddy","slug":"caddy","hex":"1F88C0","source":"https://caddyserver.com","group":5,"jelly":"Lock"}
+"si_caddy":{"title":"Caddy","slug":"caddy","hex":"1F88C0","source":"https://caddyserver.com","group":5,"jelly":"Lock"},
+"si_cadillac":{"title":"Cadillac","slug":"cadillac","hex":"000000","source":"https://www.cadillac.com","guidelines":"https://www.gm.com/copyright-trademark","group":8,"jelly":"Approval"}
 }
