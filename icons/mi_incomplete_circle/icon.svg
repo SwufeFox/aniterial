@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_incomplete_circle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_incomplete_circle_sweep {
+      0%   {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% -25%,125% -25%,125% -25%,125% -25%) view-box}
+      20%  {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,125% 125%,125% 125%,125% 125%) view-box}
+      35%  {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,-25% 125%,-25% 125%,-25% 125%) view-box}
+      51%  {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,-25% 125%,-25% -25%,-25% -25%) view-box;animation-timing-function:ease-out}
+      59%  {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,-25% 125%,-25% -25%,19% -25%) view-box;animation-timing-function:ease-in-out}
+      73%  {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,-25% 125%,-25% -6%,-25% -6%) view-box;animation-timing-function:ease-in-out}
+      86%  {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,-25% 125%,-25% -25%,-17.5% -25%) view-box;animation-timing-function:ease-in-out}
+      97%,100% {clip-path:polygon(50% 50%,50% -25%,125% -25%,125% 125%,-25% 125%,-25% -25%,-25% -25%) view-box}
+    }
+    @keyframes mi_incomplete_circle_bounce {
+      0%   {transform:rotate(-13deg) scale(.76)}
+      21%  {transform:rotate(-5deg) scale(1.04)}
+      40%  {transform:rotate(1deg) scale(.955)}
+      59%  {transform:rotate(4deg) scale(1.05)}
+      74%  {transform:rotate(-2deg) scale(.978)}
+      87%  {transform:rotate(.7deg) scale(1.009)}
+      97%,100% {transform:none}
+    }
+    @keyframes mi_incomplete_circle_tide {
+      0%,21% {transform:rotate(-43deg) translateY(1.8px)}
+      48%    {transform:rotate(-11deg) translateY(-.7px)}
+      66%    {transform:rotate(14deg) translateY(.42px)}
+      82%    {transform:rotate(-5deg) translateY(-.16px)}
+      97%,100% {transform:none}
+    }
+    .mi_incomplete_circle_body,.mi_incomplete_circle_lip {transform-origin:12px 12px}
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_incomplete_circle_body.mi_incomplete_circle_load,
+      svg.mi_incomplete_circle:hover .mi_incomplete_circle_body.mi_incomplete_circle_replay {
+        animation:mi_incomplete_circle_bounce 800ms ease-in-out
+      }
+      .mi_incomplete_circle_cut,
+      svg.mi_incomplete_circle:hover .mi_incomplete_circle_recut {
+        animation:mi_incomplete_circle_sweep 800ms linear
+      }
+      svg.mi_incomplete_circle:hover .mi_incomplete_circle_cut {clip-path:none}
+      svg.mi_incomplete_circle:hover .mi_incomplete_circle_recut {clip-path:url(#mi_incomplete_circle_sector)}
+      .mi_incomplete_circle_lip.mi_incomplete_circle_load,
+      svg.mi_incomplete_circle:hover .mi_incomplete_circle_lip.mi_incomplete_circle_replay {
+        animation:mi_incomplete_circle_tide 800ms ease-in-out
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_incomplete_circle_sector">
+      <path d="M12 12V-6H30V30H-6V-6Z"/>
+    </clipPath>
+    <clipPath id="mi_incomplete_circle_rim">
+      <circle cx="12" cy="12" r="10.25"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="mi_incomplete_circle_body mi_incomplete_circle_load">
+    <g class="mi_incomplete_circle_body mi_incomplete_circle_replay">
+      <g class="mi_incomplete_circle_cut" clip-path="url(#mi_incomplete_circle_sector)">
+        <g class="mi_incomplete_circle_recut">
+          <g clip-path="url(#mi_incomplete_circle_rim)">
+            <path fill="#FF4769" d="M-12-12H36V36H-12Z"/>
+            <g class="mi_incomplete_circle_lip mi_incomplete_circle_load">
+              <g class="mi_incomplete_circle_lip mi_incomplete_circle_replay">
+                <path fill="#E62352" d="M-1 8C1 15 5.4 20.65 12 20.65S23 15 25 8V26H-1Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
