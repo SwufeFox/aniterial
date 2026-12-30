@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_appveyor" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_appveyor_frame,.si_appveyor_core { transform-origin:12px 12px }
+    .si_appveyor_out { transform-origin:15.4px 14.55px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_appveyor_frame.si_appveyor_run,svg.si_appveyor:hover .si_appveyor_frame.si_appveyor_again { animation:si_appveyor_spring .8s ease-in-out }
+      .si_appveyor_in.si_appveyor_run,svg.si_appveyor:hover .si_appveyor_in.si_appveyor_again { animation:si_appveyor_enter .8s linear }
+      .si_appveyor_loop.si_appveyor_run,svg.si_appveyor:hover .si_appveyor_loop.si_appveyor_again { animation:si_appveyor_build .8s linear }
+      .si_appveyor_out.si_appveyor_run,svg.si_appveyor:hover .si_appveyor_out.si_appveyor_again { animation:si_appveyor_send .8s ease-in-out }
+      .si_appveyor_core.si_appveyor_run,svg.si_appveyor:hover .si_appveyor_core.si_appveyor_again { animation:si_appveyor_lock .8s ease-in-out }
+    }
+    @keyframes si_appveyor_spring {
+      0% { transform:scale(.88,.96) }
+      14% { transform:scale(1.035,.945) }
+      32% { transform:scale(.975,1.03) }
+      47%,94%,100% { transform:scale(1) }
+      60% { transform:scale(1.04,.925) }
+      74% { transform:scale(.973,1.035) }
+      85% { transform:scale(1.012,.99) }
+    }
+    @keyframes si_appveyor_enter {
+      0% { stroke-dashoffset:104 }
+      15%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_appveyor_build {
+      0%,14% { stroke-dashoffset:106 }
+      36% { stroke-dashoffset:49 }
+      55%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_appveyor_send {
+      0%,35% { transform:scale(0) }
+      56% { transform:scale(1.07) }
+      67% { transform:scale(.94) }
+      79%,100% { transform:scale(1) }
+    }
+    @keyframes si_appveyor_lock {
+      0%,36% { transform:scale(.46) }
+      52% { transform:scale(.79,1.02) }
+      61% { transform:scale(1.18,1.06) }
+      73% { transform:scale(.84,.93) }
+      84% { transform:scale(1.06,1.04) }
+      96%,100% { transform:scale(1) }
+    }
+  </style>
+  <g class="si_appveyor_frame si_appveyor_run">
+    <g class="si_appveyor_frame si_appveyor_again">
+      <circle cx="12" cy="12" r="10.5" fill="#009DDA"/>
+      <g class="si_appveyor_core si_appveyor_run">
+        <g class="si_appveyor_core si_appveyor_again">
+          <circle cx="12" cy="12" r="3.52" fill="#43B5FA"/>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="1.95" stroke-linecap="round">
+        <g class="si_appveyor_in si_appveyor_run">
+          <g class="si_appveyor_in si_appveyor_again">
+            <path pathLength="100" stroke-dasharray="103 110" d="M4.04 13.74 9.45 8.6"/>
+          </g>
+        </g>
+        <g class="si_appveyor_loop si_appveyor_run">
+          <g class="si_appveyor_loop si_appveyor_again">
+            <path pathLength="100" stroke-dasharray="103 110" d="M9.45 8.6a4.25 4.25 0 1 1 5.1 6.8a4.25 4.25 0 1 1-5.1-6.8Z"/>
+          </g>
+        </g>
+        <g class="si_appveyor_out si_appveyor_run">
+          <g class="si_appveyor_out si_appveyor_again">
+            <path d="M15.4 14.55 10.38 19.98"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
