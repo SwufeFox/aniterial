@@ -807,5 +807,6 @@ const simpleIcons = {
 "si_datagrip":{"title":"DataGrip","slug":"datagrip","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Database"},
 "si_dataiku":{"title":"Dataiku","slug":"dataiku","hex":"2AB1AC","source":"https://www.dataiku.com/company/media-kit/","group":5,"jelly":"Send"},
 "si_datastax":{"title":"DataStax","slug":"datastax","hex":"000000","source":"https://docs.datastax.com/en/astra/astra-db-vector","guidelines":"https://www.datastax.com/brand-resources","group":8,"jelly":"Database"},
-"si_datefns":{"title":"date-fns","slug":"datefns","hex":"770C56","source":"https://date-fns.org","group":7,"jelly":"Calendar"}
+"si_datefns":{"title":"date-fns","slug":"datefns","hex":"770C56","source":"https://date-fns.org","group":7,"jelly":"Calendar"},
+"si_datev":{"title":"DATEV","slug":"datev","hex":"9BD547","source":"https://commons.wikimedia.org/wiki/File:Datev.svg","group":4,"jelly":"Check"}
 }

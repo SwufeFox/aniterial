@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_datev" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="DATEV">
+  <style>
+    .si_datev_block, .si_datev_block > g { transform-origin:12px 9px }
+    .si_datev_face, .si_datev_face > g { transform-origin:12px 1.8px }
+    @keyframes si_datev_stamp {
+      0%   { transform:translateY(-1.8px) rotate(-7deg) scale(.72,.63) }
+      19%  { transform:translateY(-1.25px) rotate(1.6deg) scale(.935,.91) }
+      37%  { transform:translateY(1.25px) scale(1.045,.86) }
+      57%  { transform:translateY(-1.15px) rotate(-.9deg) scale(.969,.985) }
+      76%  { transform:translateY(.16px) scale(1.012,.96) }
+      90%  { transform:translateY(-.16px) scale(.994,1.01) }
+      100% { transform:none }
+    }
+    @keyframes si_datev_press {
+      0%   { transform:scaleY(.84) }
+      21%  { transform:scaleY(.93) }
+      36%  { transform:scaleY(1.065) }
+      55%  { transform:scaleY(.944) }
+      73%  { transform:scaleY(1.025) }
+      88%  { transform:scaleY(.992) }
+      100% { transform:none }
+    }
+    @keyframes si_datev_hop {
+      0%,100% { transform:none }
+      13% { transform:translateY(.33px) }
+      41% { transform:translateY(-.85px) }
+      67% { transform:translateY(.22px) }
+      84% { transform:translateY(-.11px) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_datev_block, svg.si_datev:hover .si_datev_block > g { animation:si_datev_stamp 720ms ease-in-out }
+      .si_datev_face, svg.si_datev:hover .si_datev_face > g { animation:si_datev_press 760ms ease-in-out }
+      .si_datev_glyph, svg.si_datev:hover .si_datev_glyph > g { animation:si_datev_hop 400ms ease-in-out var(--si_datev_delay) }
+      svg.si_datev:hover :is(.si_datev_block,.si_datev_face,.si_datev_glyph) { transform:none !important }
+    }
+  </style>
+  <g class="si_datev_block">
+    <g>
+      <rect x="1.25" y="4" width="21.5" height="12" rx="2.1" fill="#20ca94"/>
+      <g class="si_datev_face">
+        <g><rect x="1.25" y="1.8" width="21.5" height="13.15" rx="2.1" fill="#9bd547"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#008e67" stroke-width="1.08" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_datev_glyph" style="--si_datev_delay:240ms">
+      <g><path d="M1.64 18.54H2.6C3.8 18.54 4.43 19.36 4.43 20.5S3.8 22.46 2.6 22.46H1.64Z"/></g>
+    </g>
+    <g class="si_datev_glyph" style="--si_datev_delay:280ms">
+      <g><path d="M5.87 22.46 7.55 18.54 9.23 22.46H7.98"/></g>
+    </g>
+    <g class="si_datev_glyph" style="--si_datev_delay:320ms">
+      <g><path d="M10.14 18.54H12.86M11.5 18.54V22.46"/></g>
+    </g>
+    <g class="si_datev_glyph" style="--si_datev_delay:360ms">
+      <g><path d="M16.76 18.51H14.51V22.49H16.82M14.51 20.5H16.48" stroke-width="1.02"/></g>
+    </g>
+    <g class="si_datev_glyph" style="--si_datev_delay:400ms">
+      <g><path d="M18.57 18.54 20.46 22.46 22.35 18.54H20.97"/></g>
+    </g>
+  </g>
+</svg>
