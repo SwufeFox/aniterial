@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_radio_button_checked" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.mi_radio_button_checked g { transform-origin: 12px 12px }
+    @keyframes mi_radio_button_checked_press {
+      0%, 94%, 100% { transform: scale(1) }
+      16% { transform: scale(.94,.86) }
+      39% { transform: scale(1.05,1.04) }
+      57% { transform: scale(.96,.98) }
+      76% { transform: scale(1.016,1.01) }
+    }
+    @keyframes mi_radio_button_checked_select {
+      0%, 9% { transform: scale(0) }
+      31% { transform: scale(1.21,1.1) }
+      47% { transform: scale(.87,1.03) }
+      63% { transform: scale(1.075,.955) }
+      79% { transform: scale(.979,1.02) }
+      95%, 100% { transform: scale(1) }
+    }
+    @keyframes mi_radio_button_checked_rebound {
+      0%, 22% { stroke-width: .96 }
+      43% { stroke-width: 2.16 }
+      60% { stroke-width: 1.12 }
+      77% { stroke-width: 1.55 }
+      94%, 100% { stroke-width: 1.4 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_radio_button_checked_rim, svg.mi_radio_button_checked:hover .mi_radio_button_checked_rim > g {
+        animation: mi_radio_button_checked_press .8s ease-in-out
+      }
+      .mi_radio_button_checked_dot, svg.mi_radio_button_checked:hover .mi_radio_button_checked_dot > g {
+        animation: mi_radio_button_checked_select .8s cubic-bezier(.33,0,.22,1)
+      }
+      .mi_radio_button_checked_lip, svg.mi_radio_button_checked:hover .mi_radio_button_checked_lip > circle {
+        animation: mi_radio_button_checked_rebound .8s ease-in-out
+      }
+    }
+  </style>
+  <g class="mi_radio_button_checked_rim" fill="none">
+    <g>
+      <g class="mi_radio_button_checked_lip" stroke="#0BB584" stroke-width="1.4">
+        <circle cx="12" cy="12" r="8.5"/>
+      </g>
+      <circle cx="12" cy="12" r="9.3" stroke="#22CA91" stroke-width="2"/>
+    </g>
+  </g>
+  <g class="mi_radio_button_checked_dot">
+    <g>
+      <circle cx="12" cy="12" r="5" fill="#22CA91"/>
+    </g>
+  </g>
+</svg>
