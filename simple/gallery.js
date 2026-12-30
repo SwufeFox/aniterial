@@ -820,5 +820,6 @@ const simpleIcons = {
 "si_delonghi":{"title":"De'Longhi","slug":"delonghi","hex":"072240","source":"https://www.delonghi.com","group":5,"jelly":"Table"},
 "si_debian":{"title":"Debian","slug":"debian","hex":"A81D33","source":"https://www.debian.org/logos","guidelines":"https://www.debian.org/logos/","license":{"type":"CC-BY-SA-3.0"},"group":1,"jelly":"Like"},
 "si_debridlink":{"title":"Debrid-Link","slug":"debridlink","hex":"264E70","source":"https://debrid-link.com/brand","guidelines":"https://debrid-link.com/brand","group":5,"jelly":"Link"},
-"si_decapcms":{"title":"Decap CMS","slug":"decapcms","hex":"FF0082","source":"https://github.com/decaporg/decap-cms/blob/ba158f4a56d6d79869811971bc1bb0ef15197d30/website/static/img/decap-logo.svg","group":7,"jelly":"Music"}
+"si_decapcms":{"title":"Decap CMS","slug":"decapcms","hex":"FF0082","source":"https://github.com/decaporg/decap-cms/blob/ba158f4a56d6d79869811971bc1bb0ef15197d30/website/static/img/decap-logo.svg","group":7,"jelly":"Music"},
+"si_decentraland":{"title":"Decentraland","slug":"decentraland","hex":"FF2D55","source":"https://github.com/decentraland/catalyst/issues/1726#issuecomment-2078585173","guidelines":"https://decentraland.org/brand","group":1,"jelly":"Image"}
 }
