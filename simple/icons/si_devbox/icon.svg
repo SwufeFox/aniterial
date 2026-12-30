@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_devbox" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#7545E6" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_devbox_type {
+      0%, 100% { transform: none }
+      19% { transform: scale(.72,.74) }
+      43% { transform: scale(1.12,1.1) }
+      64% { transform: scale(.94,.95) }
+      82% { transform: scale(1.025,1.02) }
+    }
+    @keyframes si_devbox_write {
+      0%, 14%, 100% { transform: none }
+      34% { transform: scale(.92,.44) rotate(-6deg) }
+      56% { transform: scale(.97,1.11) rotate(.8deg) }
+      72% { transform: scale(1,.94) rotate(-1.4deg) }
+      87% { transform: scale(.99,1.025) rotate(.3deg) }
+    }
+    .si_devbox_open { --si_devbox_pivot: 6.65px 12px }
+    .si_devbox_close { --si_devbox_pivot: 17.35px 12px; --si_devbox_delay: .28s }
+    .si_devbox_slash { --si_devbox_pivot: 13.55px 4.95px; --si_devbox_action: si_devbox_write .8s }
+    svg.si_devbox > g, svg.si_devbox > g > g { transform-origin: var(--si_devbox_pivot) }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_devbox > g, svg.si_devbox:hover > g > g {
+        animation: var(--si_devbox_action, si_devbox_type .52s) var(--si_devbox_delay, 0s) ease-in-out;
+      }
+      svg.si_devbox:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="si_devbox_open">
+    <g><path d="M6.65 8 2.85 12 6.65 16"/></g>
+  </g>
+  <g class="si_devbox_slash" stroke="#9A75FA" stroke-width="2.75">
+    <g><path d="M13.55 4.95 10.45 19.05"/></g>
+  </g>
+  <g class="si_devbox_close">
+    <g><path d="M17.35 8 21.15 12 17.35 16"/></g>
+  </g>
+</svg>
