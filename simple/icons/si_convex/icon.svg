@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_convex" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_convex_swirl {
+      0%   { transform: rotate(-106deg) scale(.93,1.01) }
+      15%  { transform: rotate(-117deg) scale(1.02,.926) }
+      55%  { transform: rotate(8deg) scale(1.012,1.05) }
+      74%  { transform: rotate(-3deg) scale(1.022,.983) }
+      89%  { transform: rotate(.8deg) scale(.996,1.008) }
+      100% { transform: rotate(0) scale(1) }
+    }
+    @keyframes si_convex_unfurl {
+      0%   { transform: rotate(8deg) scale(.64,.54) }
+      20%  { transform: rotate(6deg) scale(.72,.66) }
+      58%  { transform: rotate(-.15deg) scale(1.008,1.006) }
+      79%  { transform: rotate(1.3deg) scale(.967,.951) }
+      100% { transform: rotate(0) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_convex_turn { transform-origin: 12px 12px }
+      .si_convex_panel { transform-origin: 17.25px 6.25px }
+      .si_convex_turn.si_convex_load, svg.si_convex:hover .si_convex_turn.si_convex_replay {
+        animation: si_convex_swirl 750ms cubic-bezier(.38,0,.22,1)
+      }
+      .si_convex_panel.si_convex_load, svg.si_convex:hover .si_convex_panel.si_convex_replay {
+        animation: si_convex_unfurl 680ms cubic-bezier(.34,0,.23,1) var(--si_convex_lag,0ms) backwards
+      }
+      svg.si_convex:hover .si_convex_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_convex_turn si_convex_load">
+    <g class="si_convex_turn si_convex_replay">
+      <g class="si_convex_panel si_convex_load">
+        <g class="si_convex_panel si_convex_replay">
+          <path fill="#F94148" d="M9.33 1.845A10.5 10.5 0 0 1 22.12 9.2C22.29 9.82 22.1 10.39 21.67 10.97C20.32 12.79 18.32 14.04 16.08 14.51C15.41 14.65 14.83 14.02 15.05 13.36C15.58 11.77 15.57 10.08 14.93 8.56C13.91 6.14 11.86 4.27 9.29 3.34C8.58 3.08 8.6 2.03 9.33 1.845Z"/>
+          <path fill="#DF263A" d="M16.08 14.51C15.41 14.65 14.83 14.02 15.05 13.36C15.58 11.77 15.57 10.08 14.93 8.56C17.39 10.47 17.68 13.22 16.08 14.51Z"/>
+        </g>
+      </g>
+      <g transform="rotate(120 12 12)" style="--si_convex_lag:60ms">
+        <g class="si_convex_panel si_convex_load">
+          <g class="si_convex_panel si_convex_replay">
+            <path fill="#B84A98" d="M9.33 1.845A10.5 10.5 0 0 1 22.12 9.2C22.29 9.82 22.1 10.39 21.67 10.97C20.32 12.79 18.32 14.04 16.08 14.51C15.41 14.65 14.83 14.02 15.05 13.36C15.58 11.77 15.57 10.08 14.93 8.56C13.91 6.14 11.86 4.27 9.29 3.34C8.58 3.08 8.6 2.03 9.33 1.845Z"/>
+            <path fill="#922675" d="M16.08 14.51C15.41 14.65 14.83 14.02 15.05 13.36C15.58 11.77 15.57 10.08 14.93 8.56C17.39 10.47 17.68 13.22 16.08 14.51Z"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(240 12 12)" style="--si_convex_lag:120ms">
+        <g class="si_convex_panel si_convex_load">
+          <g class="si_convex_panel si_convex_replay">
+            <path fill="#F7AF1A" d="M9.33 1.845A10.5 10.5 0 0 1 22.12 9.2C22.29 9.82 22.1 10.39 21.67 10.97C20.32 12.79 18.32 14.04 16.08 14.51C15.41 14.65 14.83 14.02 15.05 13.36C15.58 11.77 15.57 10.08 14.93 8.56C13.91 6.14 11.86 4.27 9.29 3.34C8.58 3.08 8.6 2.03 9.33 1.845Z"/>
+            <path fill="#EC7A10" d="M16.08 14.51C15.41 14.65 14.83 14.02 15.05 13.36C15.58 11.77 15.57 10.08 14.93 8.56C17.39 10.47 17.68 13.22 16.08 14.51Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
