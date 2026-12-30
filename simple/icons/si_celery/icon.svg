@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_celery">
+  <style>
+    .si_celery_tile, .si_celery_mark { transform-origin: 12px 12px }
+    .si_celery_job { transform-origin: 13px 12px; opacity: 0 }
+    @keyframes si_celery_bounce {
+      0% { transform: translateY(.9px) scale(1.03,.89) }
+      23% { transform: translateY(-.34px) scale(.977,1.009) }
+      40%, 51% { transform: none }
+      61% { transform: translateY(.8px) scale(1.04,.905) }
+      75% { transform: translateY(-.36px) scale(.961,1.01) }
+      88% { transform: translateY(.18px) scale(1.013,.975) }
+      100% { transform: none }
+    }
+    @keyframes si_celery_wake {
+      0% { transform: translateY(1.85px) rotate(-8deg) scale(.82,.57) }
+      10% { transform: translateY(2.2px) rotate(-7deg) scale(.96,.54) }
+      28% { transform: translateY(-.23px) rotate(2deg) scale(.95,1.065) }
+      40% { transform: scale(1.04,.965) }
+      50% { transform: none }
+      59% { transform: translateX(-.9px) rotate(-4deg) scale(.84,1.036) }
+      72% { transform: translateX(.47px) rotate(2deg) scale(1.105,.92) }
+      84% { transform: translateX(-.17px) scale(.966,1.029) }
+      94% { transform: translateX(.05px) scale(1.012,.99) }
+      100% { transform: none }
+    }
+    @keyframes si_celery_enqueue {
+      0%, 21% { transform: translateX(6.6px) scale(.1); opacity: 0 }
+      31% { transform: translateX(6.6px) scale(1.08); opacity: 1 }
+      38% { transform: translateX(6.9px) scale(.85,1.1); opacity: 1 }
+      47% { transform: translateX(3.25px) scale(1.47,.8); opacity: 1 }
+      54% { transform: translateX(-.46px) scale(.83,1.19); opacity: 1 }
+      58% { transform: translateX(-.29px) scale(1.05); opacity: 1 }
+      66%, 100% { transform: scale(.08); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_celery_tile.si_celery_play, svg.si_celery:hover .si_celery_tile.si_celery_replay {
+        animation: si_celery_bounce 750ms ease-in-out
+      }
+      .si_celery_mark.si_celery_play, svg.si_celery:hover .si_celery_mark.si_celery_replay {
+        animation: si_celery_wake 800ms ease-in-out
+      }
+      .si_celery_job.si_celery_play, svg.si_celery:hover .si_celery_job.si_celery_replay {
+        animation: si_celery_enqueue 800ms linear
+      }
+    }
+  </style>
+  <g class="si_celery_tile si_celery_play">
+    <g class="si_celery_tile si_celery_replay">
+      <rect x="1.6" y="1.6" width="20.8" height="20.8" rx="3.35" fill="#19C68F"/>
+      <path d="M8.2 22.4C15.65 21.46 20.68 18.1 22.4 11.98V19.05A3.35 3.35 0 0 1 19.05 22.4Z" fill="#00A671"/>
+      <g class="si_celery_mark si_celery_play">
+        <g class="si_celery_mark si_celery_replay">
+          <path fill="#FFF" d="M17.12 5.74C15.32 4.86 13 4.3 10.73 4.3C7.97 4.3 6.58 5.86 6.58 8.4V15.6C6.58 18.14 7.97 19.7 10.73 19.7C13 19.7 15.32 19.14 17.12 18.26Q17.49 18.08 17.31 17.7L16.52 16.04Q16.34 15.68 15.96 15.83C14.48 16.43 12.72 16.97 11.4 16.97C10.26 16.97 9.57 16.37 9.57 15.31V8.69C9.57 7.63 10.26 7.03 11.4 7.03C12.72 7.03 14.48 7.57 15.96 8.17Q16.34 8.32 16.52 7.96L17.31 6.3Q17.49 5.92 17.12 5.74Z"/>
+        </g>
+      </g>
+      <g fill="#A3FFDA">
+        <circle class="si_celery_job si_celery_play" cx="13" cy="12" r="1.25"/>
+        <circle class="si_celery_job si_celery_replay" cx="13" cy="12" r="1.25"/>
+      </g>
+    </g>
+  </g>
+</svg>

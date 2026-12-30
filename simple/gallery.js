@@ -573,5 +573,6 @@ const simpleIcons = {
 "si_ccc":{"title":"CCC","slug":"ccc","hex":"000000","source":"https://www.cqc.com.cn/www/chinese/c/2018-03-20/553293.shtml","guidelines":"https://www.cqc.com.cn/www/chinese/c/2018-11-15/553292.shtml","aliases":{"aka":["China Compulsory Certificate"]},"group":8,"jelly":"Columns"},
 "si_ccleaner":{"title":"CCleaner","slug":"ccleaner","hex":"CB2D29","source":"https://www.ccleaner.com","group":1,"jelly":"Stop"},
 "si_cdprojekt":{"title":"CD Projekt","slug":"cdprojekt","hex":"DC0D15","source":"https://www.cdprojekt.com/en/media/logotypes/","group":1,"jelly":"Checkpoint"},
-"si_ce":{"title":"CE","slug":"ce","hex":"000000","source":"https://single-market-economy.ec.europa.eu/single-market/ce-marking_en","guidelines":"https://single-market-economy.ec.europa.eu/single-market/ce-marking_en","group":8,"jelly":"Code"}
+"si_ce":{"title":"CE","slug":"ce","hex":"000000","source":"https://single-market-economy.ec.europa.eu/single-market/ce-marking_en","guidelines":"https://single-market-economy.ec.europa.eu/single-market/ce-marking_en","group":8,"jelly":"Code"},
+"si_celery":{"title":"Celery","slug":"celery","hex":"37814A","source":"https://github.com/celery/celery/blob/4d77ddddb10797011dc10dd2e4e1e7a7467b8431/docs/images/favicon.ico","group":4,"jelly":"Approval"}
 }
