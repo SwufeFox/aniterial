@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_citrix" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_citrix_back {
+      0%, 100% { transform: none }
+      14% { transform: translateY(-.35px) rotate(6deg) }
+      36% { transform: translateY(1.65px) scale(1.03,.88) rotate(-15deg) }
+      51% { transform: translateY(-.5px) rotate(7deg) }
+      68% { transform: translateY(.38px) rotate(-4deg) }
+      84% { transform: translateY(-.12px) rotate(1.3deg) }
+    }
+    @keyframes si_citrix_front {
+      0%, 100% { transform: none }
+      17% { transform: translateY(-.3px) rotate(-5deg) }
+      39% { transform: translateY(1.55px) scale(1.03,.88) rotate(14deg) }
+      54% { transform: translateY(-.46px) rotate(-7deg) }
+      71% { transform: translateY(.34px) rotate(3deg) }
+      87% { transform: translateY(-.1px) rotate(-1deg) }
+    }
+    @keyframes si_citrix_bounce {
+      0%, 100% { transform: none }
+      13% { transform: translateY(-.38px) scale(1.08,.92) }
+      28% { transform: translateY(4.2px) scale(.88,1.16) }
+      34% {
+        transform: translateY(6.2px) scale(1.22,.77);
+        animation-timing-function: cubic-bezier(.36,0,.55,.66)
+      }
+      43% {
+        transform: translateY(2.3px) scale(.91,1.12);
+        animation-timing-function: cubic-bezier(.28,.61,.56,1)
+      }
+      61% { transform: translateY(-.68px) scale(1.08,.87) }
+      79% { transform: translateY(1.05px) scale(1.11,.91) }
+      90% { transform: translateY(-.19px) scale(.97,1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_citrix_back, .si_citrix_front { transform-origin: 12px 14.55px }
+      .si_citrix_dot { transform-origin: 12px 3.35px }
+      .si_citrix_back > g, .si_citrix_front > g, .si_citrix_dot > g { transform-origin: inherit }
+      .si_citrix_back, svg.si_citrix:hover .si_citrix_back > g { animation: si_citrix_back 740ms ease-in-out }
+      .si_citrix_front, svg.si_citrix:hover .si_citrix_front > g { animation: si_citrix_front 760ms ease-in-out }
+      .si_citrix_dot, svg.si_citrix:hover .si_citrix_dot > g { animation: si_citrix_bounce 800ms ease-in-out }
+    }
+  </style>
+  <g fill="none" stroke-width="2.65" stroke-linecap="round">
+    <g class="si_citrix_back">
+      <g><path stroke="#A079FA" d="M6.2 7.95C9.86 11.95 14.16 17.15 17.95 21.1"/></g>
+    </g>
+    <g class="si_citrix_front">
+      <g><path stroke="#7746F4" d="M6.05 21.1C9.84 17.15 14.14 11.95 17.8 7.95"/></g>
+    </g>
+  </g>
+  <g class="si_citrix_dot">
+    <g><circle fill="#7746F4" cx="12" cy="3.35" r="1.8"/></g>
+  </g>
+</svg>
