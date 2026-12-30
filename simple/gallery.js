@@ -646,5 +646,6 @@ const simpleIcons = {
 "si_cloudron":{"title":"Cloudron","slug":"cloudron","hex":"03A9F4","source":"https://www.cloudron.io/brand-assets.html","group":5,"jelly":"Connect"},
 "si_cloudsmith":{"title":"Cloudsmith","slug":"cloudsmith","hex":"2A6FE1","source":"https://cloudsmith.com/company/brand/","guidelines":"https://cloudsmith.com/company/brand/","group":5,"jelly":"Gem"},
 "si_cloudways":{"title":"Cloudways","slug":"cloudways","hex":"2C39BD","source":"https://www.cloudways.com/en/media-kit.php","group":5,"jelly":"Send"},
-"si_clubforce":{"title":"Clubforce","slug":"clubforce","hex":"191176","source":"https://clubforce.com/media-centre","guidelines":"https://clubforce.com/media-centre","group":5,"jelly":"Approval"}
+"si_clubforce":{"title":"Clubforce","slug":"clubforce","hex":"191176","source":"https://clubforce.com/media-centre","guidelines":"https://clubforce.com/media-centre","group":5,"jelly":"Approval"},
+"si_clubhouse":{"title":"Clubhouse","slug":"clubhouse","hex":"FFE450","source":"https://www.clubhouse.com/press","group":3,"jelly":"Sun"}
 }
