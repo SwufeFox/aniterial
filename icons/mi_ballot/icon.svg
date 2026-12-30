@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_ballot" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .mi_ballot_paper { --mi_ballot_move: mi_ballot_press; transform-origin: 12px 12px }
+    .mi_ballot_choice { --mi_ballot_move: mi_ballot_pop; transform-origin: 8px 8px }
+    .mi_ballot_box { --mi_ballot_move: mi_ballot_fill }
+    .mi_ballot_mark { --mi_ballot_move: mi_ballot_vote }
+    .mi_ballot_line { --mi_ballot_move: mi_ballot_push; transform-origin: 13px 8px }
+    .mi_ballot_other { --mi_ballot_move: mi_ballot_swing; transform-origin: 8px 16px }
+    .mi_ballot_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_ballot .mi_ballot_auto, svg.mi_ballot:hover .mi_ballot_replay {
+        animation: var(--mi_ballot_move) .8s cubic-bezier(.32,0,.22,1)
+      }
+    }
+    @keyframes mi_ballot_press {
+      0%, 84%, 100% { transform: none }
+      15% { transform: translateY(.36px) scale(1.04,.924) }
+      31% { transform: translateY(-.24px) scale(.974,1.034) }
+      47% { transform: scale(1.012,.985) }
+      67% { transform: scale(.994,1.008) }
+    }
+    @keyframes mi_ballot_pop {
+      0%, 88%, 100% { transform: none }
+      13% { transform: translateY(.32px) scale(.86,.76) }
+      26% { transform: rotate(-6deg) scale(1.115,1.15) }
+      40% { transform: rotate(2deg) scale(1.02,.985) }
+      54% { transform: scale(1.07) }
+      68% { transform: scale(.925,.88) }
+      77% { transform: scale(1.03,1.06) }
+    }
+    @keyframes mi_ballot_fill {
+      0%, 12%, 73%, 100% { fill-opacity: 0 }
+      20%, 62% { fill-opacity: 1 }
+    }
+    @keyframes mi_ballot_vote {
+      0%, 20%, 69%, 100% { stroke-dashoffset: 7 }
+      41%, 55% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_ballot_push {
+      0%, 15%, 93%, 100% { transform: none }
+      30% { transform: translateX(.95px) scale(.78,1.2) }
+      48% { transform: translateX(-.22px) scale(1.17,.89) }
+      63% { transform: translateX(.26px) scale(.93,1.06) }
+      78% { transform: scale(1.04,.98) }
+    }
+    @keyframes mi_ballot_swing {
+      0%, 21%, 96%, 100% { transform: none }
+      39% { transform: translateY(.82px) rotate(-5deg) }
+      56% { transform: translateY(-.3px) rotate(4deg) }
+      72% { transform: translateY(.16px) rotate(-1.8deg) }
+      85% { transform: rotate(.65deg) }
+    }
+  </style>
+  <g class="mi_ballot_auto mi_ballot_paper">
+    <g class="mi_ballot_replay">
+      <path fill="#339CFF" d="M7 2h10c3.3 0 5 1.7 5 5v10c0 3.3-1.7 5-5 5H7c-3.3 0-5-1.7-5-5V7c0-3.3 1.7-5 5-5Z"/>
+      <g class="mi_ballot_auto mi_ballot_choice">
+        <g class="mi_ballot_replay">
+          <g class="mi_ballot_auto mi_ballot_box" fill-opacity="0">
+            <g class="mi_ballot_replay">
+              <rect x="5.7" y="5.7" width="4.6" height="4.6" rx="1.03" stroke="#fff" stroke-width="1.4"/>
+            </g>
+          </g>
+          <g class="mi_ballot_auto mi_ballot_mark" stroke-dashoffset="7">
+            <g class="mi_ballot_replay">
+              <path d="M6.35 8.04l1.14 1.17 2.2-2.45" fill="none" stroke="#0876EA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="mi_ballot_auto mi_ballot_line">
+        <g class="mi_ballot_replay">
+          <rect x="13" y="6.85" width="6" height="2.3" rx="1.15"/>
+        </g>
+      </g>
+      <g class="mi_ballot_auto mi_ballot_other">
+        <g class="mi_ballot_replay">
+          <rect x="5.7" y="13.7" width="4.6" height="4.6" rx="1.03" fill="none" stroke="#fff" stroke-width="1.4"/>
+          <rect x="13" y="14.85" width="6" height="2.3" rx="1.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
