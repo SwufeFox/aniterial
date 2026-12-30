@@ -81,5 +81,6 @@ const simpleIcons = {
 "si_googleanalytics":{"title":"Google Analytics","slug":"googleanalytics","hex":"E37400","source":"https://marketingplatform.google.com/intl/en_uk/about/analytics/","group":2,"jelly":"Coin"},
 "si_googlesheets":{"title":"Google Sheets","slug":"googlesheets","hex":"34A853","source":"https://sheets.google.com","group":4,"jelly":"Activity"},
 "si_googledocs":{"title":"Google Docs","slug":"googledocs","hex":"4285F4","source":"https://www.google.com/docs/about","group":5,"jelly":"Connect"},
-"si_googleslides":{"title":"Google Slides","slug":"googleslides","hex":"FBBC04","source":"https://slides.google.com","group":3,"jelly":"Coin"}
+"si_googleslides":{"title":"Google Slides","slug":"googleslides","hex":"FBBC04","source":"https://slides.google.com","group":3,"jelly":"Coin"},
+"si_googlephotos":{"title":"Google Photos","slug":"googlephotos","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/","group":5,"jelly":"Group"}
 }
