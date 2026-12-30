@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_go" width="128" height="128" viewBox="0 0 24 24" fill="#40B6FF" role="img" aria-label="Go">
+  <style>
+    .si_go_stride { transform-origin:14px 12px; --si_go_motion:si_go_sprint 800ms }
+    .si_go_ring { transform-origin:14px 12px; --si_go_motion:si_go_roll 800ms }
+    .si_go_top { transform-origin:4.1px 9.4px; --si_go_motion:si_go_tumble 800ms; --si_go_spread:-.55px; --si_go_fold:.55 }
+    .si_go_middle { transform-origin:3.25px 11.95px; --si_go_motion:si_go_tumble 776ms 24ms; --si_go_spread:0px; --si_go_fold:.49 }
+    .si_go_bottom { transform-origin:3.8px 14.5px; --si_go_motion:si_go_tumble 752ms 48ms; --si_go_spread:.55px; --si_go_fold:.76 }
+    .si_go_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_go_run, svg.si_go:hover .si_go_replay {
+        animation:var(--si_go_motion) cubic-bezier(.37,0,.22,1);
+      }
+    }
+    @keyframes si_go_sprint {
+      0%,94%,100% { transform:none }
+      18% { transform:translate(-2.15px,.38px) skewX(5deg) scale(.87,1.1) }
+      39% { transform:translate(.54px,-.47px) skewX(-8deg) scale(1,.91) }
+      57% { transform:translate(-.39px,.21px) skewX(3deg) scale(.97,1.05) }
+      75% { transform:translate(.18px,-.1px) skewX(-2deg) scale(1,.98) }
+    }
+    @keyframes si_go_roll {
+      0%,9%,96%,100% { transform:none }
+      23% { transform:scale(.89,1.04) }
+      37% { transform:scale(.97,1.1) }
+      48% { transform:scale(1.025,.91) }
+      65% { transform:scale(.97,1.035) }
+      82% { transform:scale(1.01,.986) }
+    }
+    @keyframes si_go_tumble {
+      0% { transform:translate(0) rotate(-180deg) scale(1) }
+      15% { transform:translate(-.94px,var(--si_go_spread)) rotate(-157deg) scale(var(--si_go_fold),1.1) }
+      28% { transform:translate(-1.08px,var(--si_go_spread)) rotate(-90deg) scale(var(--si_go_fold),1.16) }
+      39% { transform:translate(-.89px,var(--si_go_spread)) rotate(-18deg) scale(.76,1.06) }
+      53% { transform:translate(-.09px) rotate(0deg) scale(1.12,.94) }
+      68% { transform:translate(-.36px) scale(.82,1.06) }
+      82% { transform:translate(-.03px) scale(1.05,.98) }
+      96%,100% { transform:none }
+    }
+  </style>
+  <g class="si_go_stride si_go_run">
+    <g class="si_go_replay">
+      <g class="si_go_ring si_go_run">
+        <g class="si_go_replay">
+          <path fill-rule="evenodd" d="M18.87 7.76C16.19 7.76 14 9.94 14 12.53C14 13.58 14.34 14.5 14.95 15.13C15.65 15.85 16.63 16.24 17.78 16.24C20.38 16.24 22.53 14.07 22.53 11.51C22.53 9.27 21.01 7.76 18.87 7.76ZM18.72 9.8C19.76 9.8 20.39 10.52 20.39 11.51C20.39 12.93 19.22 14.2 17.89 14.2C16.81 14.2 16.15 13.49 16.15 12.48C16.15 11.01 17.35 9.8 18.72 9.8Z"/>
+          <path fill="#089DDC" d="M14.12 11.51C15.46 11.67 15.98 13.33 14.95 15.13C14.34 14.5 14 13.58 14 12.53Q14 12 14.12 11.51Z"/>
+        </g>
+      </g>
+      <path d="M12.81 8.18C12.38 7.9 11.81 7.76 11.18 7.76C8.59 7.76 6.46 9.94 6.46 12.57C6.46 14.75 8.01 16.24 10.17 16.24C12.53 16.24 14.4 14.57 14.74 12.42C14.83 11.87 14.49 11.49 13.94 11.49H11.42C10.81 11.49 10.4 11.84 10.32 12.35C10.26 12.8 10.58 13.06 11.04 13.06H12.13C11.7 13.91 10.97 14.34 10.15 14.34C9.16 14.34 8.53 13.6 8.53 12.56C8.53 11.04 9.77 9.56 11.12 9.56C11.6 9.56 11.79 9.76 12.22 9.76C13.18 9.76 13.59 8.68 12.81 8.18Z"/>
+    </g>
+  </g>
+  <g class="si_go_top si_go_run">
+    <g class="si_go_replay"><rect x="2.5" y="8.82" width="3.2" height="1.16" rx=".58"/></g>
+  </g>
+  <g class="si_go_middle si_go_run">
+    <g class="si_go_replay"><rect x="1.4" y="11.34" width="3.7" height="1.22" rx=".61"/></g>
+  </g>
+  <g class="si_go_bottom si_go_run">
+    <g class="si_go_replay"><rect x="2.7" y="13.92" width="2.2" height="1.16" rx=".58"/></g>
+  </g>
+</svg>

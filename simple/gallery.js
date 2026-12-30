@@ -28,5 +28,6 @@ const simpleIcons = {
 "si_nextdotjs":{"title":"Next.js","slug":"nextdotjs","hex":"000000","source":"https://vercel.com/design/brands#next-js","guidelines":"https://vercel.com/design/brands#next-js","group":8,"jelly":"Terminal"},
 "si_nuxt":{"title":"Nuxt","slug":"nuxt","hex":"00DC82","source":"https://nuxt.com/design-kit","guidelines":"https://nuxt.com/design-kit","aliases":{"aka":["Nuxt.js"]},"group":4,"jelly":"Activity"},
 "si_swift":{"title":"Swift","slug":"swift","hex":"F05138","source":"https://developer.apple.com/swift/resources/","guidelines":"https://developer.apple.com/swift/resources/","group":1,"jelly":"Flame"},
-"si_rust":{"title":"Rust","slug":"rust","hex":"000000","source":"https://www.rust-lang.org","guidelines":"https://www.rust-lang.org/policies/media-guide","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Settings"}
+"si_rust":{"title":"Rust","slug":"rust","hex":"000000","source":"https://www.rust-lang.org","guidelines":"https://www.rust-lang.org/policies/media-guide","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Settings"},
+"si_go":{"title":"Go","slug":"go","hex":"00ADD8","source":"https://blog.golang.org/go-brand","guidelines":"https://blog.golang.org/go-brand","group":5,"jelly":"Reply"}
 }
