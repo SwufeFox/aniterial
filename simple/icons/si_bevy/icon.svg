@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bevy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bevy_lift {
+      0%, 100% { transform: none }
+      19% { transform: translate(1.1px,0) rotate(3.2deg) scale(.82,.94) }
+      46% { transform: translate(0,0) rotate(-2.5deg) scale(1.006,1) }
+      68% { transform: translate(.18px,0) rotate(.85deg) scale(.97,.99) }
+      85% { transform: translate(0,0) rotate(-.34deg) scale(1,1) }
+    }
+    @keyframes si_bevy_sweep {
+      0%, 9%, 100% { transform: none }
+      29% { transform: rotate(5.6deg) scale(.966,.983) }
+      57% { transform: rotate(-4deg) scale(1,1.01) }
+      78% { transform: rotate(1.3deg) scale(.995,1) }
+      91% { transform: rotate(-.42deg) }
+    }
+    @keyframes si_bevy_trail {
+      0%, 18%, 100% { transform: none }
+      40% { transform: rotate(3.1deg) scale(.98,1) }
+      65% { transform: rotate(-1.52deg) scale(1,1.008) }
+      84% { transform: rotate(.8deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_bevy .si_bevy_front { --si_bevy_move: si_bevy_lift 740ms }
+      svg.si_bevy .si_bevy_middle { --si_bevy_move: si_bevy_sweep 770ms }
+      svg.si_bevy .si_bevy_back { --si_bevy_move: si_bevy_trail 800ms }
+      svg.si_bevy > g, svg.si_bevy:hover > g > g {
+        transform-origin: 0px -2px;
+        animation: var(--si_bevy_move) cubic-bezier(.35,0,.3,1);
+      }
+    }
+  </style>
+  <g class="si_bevy_back" fill="#783BEB">
+    <g>
+      <path d="M16.04 19.74C18.16 18.33 19.9 16.48 21 14.14C21.42 13.28 22.72 13.7 22.45 14.72C21.63 17.8 19.94 20.34 17.2 21.61C16 22.17 14.95 20.46 16.04 19.74Z"/>
+    </g>
+  </g>
+  <g class="si_bevy_middle" fill="#8C5AF7">
+    <g>
+      <path d="M8.91 18.6C13.5 16.69 17.13 13.21 19.31 9.35C19.87 8.35 21.32 8.97 21 10.07C19.41 15.42 15.1 19.59 9.95 21.05C8.12 21.57 7.23 19.3 8.91 18.6Z"/>
+    </g>
+  </g>
+  <g class="si_bevy_front" fill="#997CFF">
+    <g>
+      <path d="M3.45 14.1C9.38 13.05 14.6 9.05 16.9 3.24C17.5 1.72 19.76 2.41 19.35 4.02C17.47 11.46 11.55 17.11 4.15 18.12C2.74 18.31 1.6 17.4 1.6 16.09C1.6 15.1 2.29 14.31 3.45 14.1Z"/>
+    </g>
+  </g>
+</svg>
