@@ -2039,5 +2039,6 @@ const gallery = {
   "mi_post_add": [2, "post_add"],
   "mi_quiz": [2, "quiz"],
   "mi_request_quote": [2, "request_quote"],
-  "mi_summarize": [2, "summarize"]
+  "mi_summarize": [2, "summarize"],
+  "mi_wysiwyg": [2, "wysiwyg"]
 }
