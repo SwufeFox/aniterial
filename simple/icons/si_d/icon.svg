@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_d" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="D">
+  <style>
+    .si_d_letter { --si_d_move: si_d_expand; --si_d_pivot: 3px 19.5px }
+    .si_d_orb { --si_d_move: si_d_bloom; --si_d_pivot: 16.7px 9.7px }
+    .si_d_dot { --si_d_move: si_d_hop; --si_d_pivot: 21.3px 5.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_d > g, svg.si_d:hover > g > g {
+        transform-origin: var(--si_d_pivot);
+        animation: var(--si_d_move) .8s cubic-bezier(.36,0,.25,1);
+      }
+      svg.si_d:hover > g { transform: none !important }
+    }
+    @keyframes si_d_expand {
+      0% { transform: scale(.58,.85) }
+      10% { transform: scale(.72,1.08) }
+      29% { transform: scale(1.11,.91) }
+      43% { transform: scale(.96,1.045) }
+      59% { transform: scale(1.02,.985) }
+      77%,100% { transform: scale(1) }
+    }
+    @keyframes si_d_bloom {
+      0%,26% { transform: translate(-1.25px,2px) scale(0) }
+      45% { transform: translate(.45px,-.65px) scale(1.1,1.19) }
+      58% { transform: translate(-.12px,.25px) scale(1.03,.89) }
+      71% { transform: translate(0,-.08px) scale(.99,1.035) }
+      89%,100% { transform: translate(0,0) scale(1) }
+    }
+    @keyframes si_d_hop {
+      0%,56% { transform: translate(-.7px,.6px) scale(0) }
+      72% { transform: translate(.46px,-.94px) scale(1.13,1.36) }
+      84% { transform: translate(-.08px,.13px) scale(1.08,.88) }
+      92% { transform: translate(.02px,-.08px) scale(.98,1.06) }
+      100% { transform: translate(0,0) scale(1) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_d_letter">
+    <g>
+      <path fill="#DF1831" fill-rule="evenodd" d="M3 5.25H8.15C13.64 5.25 17 8.02 17 12.38C17 16.73 13.64 19.5 8.15 19.5H3Q1.5 19.5 1.5 18V6.75Q1.5 5.25 3 5.25ZM5.25 8.2V16.55H8.1C11.36 16.55 13.35 14.96 13.35 12.38C13.35 9.8 11.36 8.2 8.1 8.2Z"/>
+    </g>
+  </g>
+  <g class="si_d_orb" fill="#FF4766">
+    <g><circle cx="16.7" cy="9.7" r="3.45"/></g>
+  </g>
+  <g class="si_d_dot" fill="#FF4766">
+    <g><circle cx="21.3" cy="5.5" r="1.2"/></g>
+  </g>
+</svg>
