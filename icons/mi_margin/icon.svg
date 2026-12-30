@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_margin" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_margin_panel { --mi_margin_move:mi_margin_press; --mi_margin_at:12px 12px }
+    .mi_margin_left { --mi_margin_move:mi_margin_sides; --mi_margin_at:8px 9.45px; --mi_margin_out:-2.15px; --mi_margin_in:.32px }
+    .mi_margin_center { --mi_margin_move:mi_margin_center; --mi_margin_at:12px 9.45px }
+    .mi_margin_right { --mi_margin_move:mi_margin_sides; --mi_margin_at:16px 9.45px; --mi_margin_out:2.15px; --mi_margin_in:-.32px }
+    .mi_margin_lower { --mi_margin_move:mi_margin_follow }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.mi_margin .mi_margin_auto, svg.mi_margin:hover .mi_margin_replay {
+        transform-origin:var(--mi_margin_at);
+        animation:var(--mi_margin_move) .8s cubic-bezier(.38,0,.24,1);
+      }
+    }
+    @keyframes mi_margin_press {
+      0%,95%,100% { transform:none }
+      21% { transform:translateY(.55px) scale(1.057,.918) }
+      42% { transform:translateY(-.16px) scale(.962,1.047) }
+      61% { transform:translateY(.2px) scale(1.022,.968) }
+      78% { transform:scale(.992,1.011) }
+    }
+    @keyframes mi_margin_sides {
+      0%,88%,100% { transform:none }
+      23% { transform:translate(var(--mi_margin_out),2.85px) scale(1.04,.98) }
+      46% { transform:translate(var(--mi_margin_in),-.78px) scale(.96,1.08) }
+      62% { transform:translate(calc(var(--mi_margin_out) * .12),.31px) scale(1.03,.98) }
+      76% { transform:translateY(-.12px) }
+    }
+    @keyframes mi_margin_center {
+      0%,6%,94%,100% { transform:none }
+      30% { transform:translateY(3.55px) scale(1.07,.98) }
+      52% { transform:translateY(-1px) scale(.94,1.1) }
+      69% { transform:translateY(.4px) scale(1.04,.97) }
+      82% { transform:translateY(-.14px) }
+    }
+    @keyframes mi_margin_follow {
+      0%,98%,100% { transform:none }
+      25% { transform:translateY(.92px) }
+      42% { transform:translateY(1.68px) }
+      60% { transform:translateY(-.36px) }
+      75% { transform:translateY(.28px) }
+      88% { transform:translateY(-.09px) }
+    }
+  </style>
+  <g class="mi_margin_panel mi_margin_auto" fill="#fff">
+    <g class="mi_margin_replay">
+      <path fill="#734EE8" d="M2 17.45H22V18.5A3.5 3.5 0 0 1 18.5 22H5.5A3.5 3.5 0 0 1 2 18.5Z"/>
+      <rect fill="#977AFF" x="2" y="2" width="20" height="18.95" rx="3.5"/>
+      <g class="mi_margin_left mi_margin_auto">
+        <g class="mi_margin_replay">
+          <circle cx="8" cy="7.4" r="1.225"/>
+          <g class="mi_margin_lower mi_margin_auto">
+            <circle class="mi_margin_replay" cx="8" cy="11.5" r="1.225"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_margin_center mi_margin_auto">
+        <g class="mi_margin_replay">
+          <circle cx="12" cy="7.4" r="1.225"/>
+          <g class="mi_margin_lower mi_margin_auto">
+            <circle class="mi_margin_replay" cx="12" cy="11.5" r="1.225"/>
+          </g>
+        </g>
+      </g>
+      <g class="mi_margin_right mi_margin_auto">
+        <g class="mi_margin_replay">
+          <circle cx="16" cy="7.4" r="1.225"/>
+          <g class="mi_margin_lower mi_margin_auto">
+            <circle class="mi_margin_replay" cx="16" cy="11.5" r="1.225"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

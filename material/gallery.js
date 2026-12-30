@@ -2018,5 +2018,6 @@ const gallery = {
   "mi_width_full": [2, "width_full"],
   "mi_width_normal": [2, "width_normal"],
   "mi_width_wide": [2, "width_wide"],
-  "mi_padding": [2, "padding"]
+  "mi_padding": [2, "padding"],
+  "mi_margin": [2, "margin"]
 }
