@@ -837,5 +837,6 @@ const simpleIcons = {
 "si_deluge":{"title":"Deluge","slug":"deluge","hex":"094491","source":"https://github.com/deluge-torrent/deluge/blob/0b5f45b486e8e974ba8a0b1d6e8edcd124fca62a/deluge/ui/data/pixmaps/deluge.svg","license":{"type":"GPL-3.0-only"},"group":5,"jelly":"Mic"},
 "si_denodeploy":{"title":"Deno Deploy","slug":"denodeploy","hex":"002633","source":"https://deno.com/logos/deploy/mark.svg","guidelines":"https://deno.com/brand","group":5,"jelly":"Rocket"},
 "si_denon":{"title":"Denon","slug":"denon","hex":"0B131A","source":"https://www.denon.com","guidelines":"https://www.denon.com/en-us/support/termsofuse.html","group":8,"jelly":"Views"},
-"si_dependabot":{"title":"Dependabot","slug":"dependabot","hex":"025E8C","source":"https://dependabot.com","group":5,"jelly":"Check"}
+"si_dependabot":{"title":"Dependabot","slug":"dependabot","hex":"025E8C","source":"https://dependabot.com","group":5,"jelly":"Check"},
+"si_depositphotos":{"title":"Depositphotos","slug":"depositphotos","hex":"000000","source":"https://blog.depositphotos.com","group":8,"jelly":"Camera"}
 }
