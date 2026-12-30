@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bohemiainteractive" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    .si_bohemiainteractive_body { --si_bohemiainteractive_motion: si_bohemiainteractive_spring; --si_bohemiainteractive_pivot: 12px 12px }
+    .si_bohemiainteractive_top { --si_bohemiainteractive_motion: si_bohemiainteractive_turn; --si_bohemiainteractive_pivot: 15.8px 12.1px }
+    .si_bohemiainteractive_bottom { --si_bohemiainteractive_motion: si_bohemiainteractive_loop; --si_bohemiainteractive_pivot: 15.8px 12.1px }
+    .si_bohemiainteractive_axis { --si_bohemiainteractive_motion: si_bohemiainteractive_slash; --si_bohemiainteractive_pivot: 10.875px 12px }
+    .si_bohemiainteractive_waist { --si_bohemiainteractive_motion: si_bohemiainteractive_flick; --si_bohemiainteractive_pivot: 16.4px 12.15px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bohemiainteractive_play, svg.si_bohemiainteractive:hover .si_bohemiainteractive_play > g {
+        animation: var(--si_bohemiainteractive_motion) .8s linear;
+        transform-origin: var(--si_bohemiainteractive_pivot);
+      }
+    }
+    @keyframes si_bohemiainteractive_spring {
+      0% { transform: scale(.87,.79) rotate(-8deg) }
+      32% { transform: scale(1.04,.94) rotate(2deg) }
+      50% { transform: scale(1.055,.91) rotate(-2deg) }
+      69% { transform: scale(.955,1.042) rotate(1deg) }
+      82% { transform: scale(1.015,.982) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_bohemiainteractive_turn {
+      0% { stroke-dashoffset: 69; transform: scale(.85,.9) }
+      19% { stroke-dashoffset: 23; transform: scale(1,.99) }
+      32% { stroke-dashoffset: 0; transform: scale(1.035,1.065) }
+      51%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_bohemiainteractive_loop {
+      0%,30% { opacity: 0; stroke-dashoffset: 100; transform: scale(.9,.82) }
+      32% { opacity: 1; stroke-dashoffset: 98 }
+      49% { stroke-dashoffset: 29; transform: scale(1,1.03) }
+      60% { stroke-dashoffset: 0; transform: scale(1.046,1.04) }
+      76%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_bohemiainteractive_slash {
+      0%,48% { opacity: 0; stroke-dashoffset: 100; transform: rotate(-8deg) }
+      51% { opacity: 1; stroke-dashoffset: 92 }
+      65% { stroke-dashoffset: 8; transform: rotate(3deg) }
+      69% { stroke-dashoffset: 0; transform: rotate(2deg) }
+      74%,100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_bohemiainteractive_flick {
+      0%,65% { opacity: 0; stroke-dashoffset: 100; transform: rotate(-12deg) scaleX(.78) }
+      67% { opacity: 1; stroke-dashoffset: 94 }
+      74% { stroke-dashoffset: 68; transform: rotate(-7deg) scaleX(.94) }
+      84% { stroke-dashoffset: 0; transform: rotate(-3deg) scaleX(1.085) }
+      92% { stroke-dashoffset: 0; transform: rotate(1.5deg) scaleX(.974) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_bohemiainteractive_crossing">
+      <path d="M10.92 9H13.83L10.83 15H7.92Z"/>
+    </clipPath>
+    <path id="si_bohemiainteractive_bar" pathLength="100" d="M16.4 12.15C12.42 12.08 8.56 11.59 5.65 12.05"/>
+  </defs>
+  <g class="si_bohemiainteractive_play si_bohemiainteractive_body" stroke="#148E49" stroke-width="2.55" stroke-dasharray="104 160">
+    <g>
+      <g class="si_bohemiainteractive_play si_bohemiainteractive_top">
+        <g><path pathLength="100" d="M4.2 7.65C5.54 5.05 9.21 3.83 12.95 3.83C17.64 3.83 20.85 5.72 20.85 8.14C20.85 10.28 18.62 12.1 15.8 12.1"/></g>
+      </g>
+      <g class="si_bohemiainteractive_play si_bohemiainteractive_bottom">
+        <g><path pathLength="100" d="M15.8 12.1C18.87 12.1 20.55 13.62 20.55 15.6C20.55 18.22 16.1 20.17 11.63 20.17C7.32 20.17 3.98 18.91 3.12 16.45"/></g>
+      </g>
+      <g class="si_bohemiainteractive_play si_bohemiainteractive_axis" stroke="#20CC8B" stroke-width="2.6">
+        <g><path pathLength="100" d="M6.25 21.25L15.5 2.75"/></g>
+      </g>
+      <g stroke-width="2.35">
+        <g class="si_bohemiainteractive_play si_bohemiainteractive_waist" stroke="#20CC8B">
+          <g><use href="#si_bohemiainteractive_bar"/></g>
+        </g>
+        <g clip-path="url(#si_bohemiainteractive_crossing)">
+          <g class="si_bohemiainteractive_play si_bohemiainteractive_waist">
+            <g><use href="#si_bohemiainteractive_bar"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
