@@ -593,5 +593,6 @@ const simpleIcons = {
 "si_chatwoot":{"title":"Chatwoot","slug":"chatwoot","hex":"1F93FF","source":"https://www.chatwoot.com","group":5,"jelly":"Reply"},
 "si_checkio":{"title":"CheckiO","slug":"checkio","hex":"008DB6","source":"https://py.checkio.org/blog/","group":5,"jelly":"Gem"},
 "si_checkmarx":{"title":"Checkmarx","slug":"checkmarx","hex":"54B848","source":"https://www.checkmarx.com/resources/datasheets/","group":4,"jelly":"Check"},
-"si_checkmk":{"title":"Checkmk","slug":"checkmk","hex":"15D1A0","source":"https://checkmk.com","group":4,"jelly":"Upload"}
+"si_checkmk":{"title":"Checkmk","slug":"checkmk","hex":"15D1A0","source":"https://checkmk.com","group":4,"jelly":"Upload"},
+"si_chedraui":{"title":"Chedraui","slug":"chedraui","hex":"E0832F","source":"https://www.chedraui.com.mx","group":2,"jelly":"Tools"}
 }
