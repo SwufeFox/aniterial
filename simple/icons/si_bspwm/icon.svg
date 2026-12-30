@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bspwm" role="img" aria-label="bspwm">
+  <style>
+    .si_bspwm_part > g { transform-origin: inherit }
+    .si_bspwm_disc { --si_bspwm_play: si_bspwm_bounce 680ms; transform-origin: 12px 12px }
+    .si_bspwm_split { --si_bspwm_play: si_bspwm_span 360ms 45ms; transform-origin: 12px 12px }
+    .si_bspwm_branch { --si_bspwm_play: si_bspwm_divide 320ms var(--si_bspwm_at); transform-origin: 12px 12px }
+    .si_bspwm_letter { --si_bspwm_play: si_bspwm_open 345ms var(--si_bspwm_at) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bspwm_part, svg.si_bspwm:hover .si_bspwm_part > g {
+        animation: var(--si_bspwm_play) cubic-bezier(.3,.05,.23,1) backwards;
+      }
+    }
+    @keyframes si_bspwm_bounce {
+      0% { transform: scale(.85,.85) }
+      19% { transform: scale(1.035,.93) }
+      42% { transform: scale(.975,1.035) }
+      68% { transform: scale(1.013,.99) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_bspwm_span {
+      0% { transform: scaleX(0) }
+      56% { transform: scaleX(1.08) }
+      78% { transform: scaleX(.975) }
+      100% { transform: scaleX(1) }
+    }
+    @keyframes si_bspwm_divide {
+      0% { transform: scaleY(0) }
+      60% { transform: scaleY(1.09) }
+      80% { transform: scaleY(.96) }
+      100% { transform: scaleY(1) }
+    }
+    @keyframes si_bspwm_open {
+      0% { transform: scale(.7,.1); opacity: 0 }
+      30% { opacity: 1 }
+      53% { transform: scale(.97,1.09) }
+      75% { transform: scale(1.025,.95) }
+      100% { transform: scale(1) }
+    }
+  </style>
+  <g class="si_bspwm_part si_bspwm_disc">
+    <g><circle cx="12" cy="12" r="10.5" fill="#8051ee"/></g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#e9deff" stroke-width=".76">
+      <g class="si_bspwm_part si_bspwm_split">
+        <g><path d="M3.9 12H20.1"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_branch" style="--si_bspwm_at:135ms">
+        <g><path d="M9 12V4.65"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_branch" style="--si_bspwm_at:195ms">
+        <g><path d="M15 12V4.65"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_branch" style="--si_bspwm_at:270ms">
+        <g><path d="M12 12V19.85"/></g>
+      </g>
+    </g>
+    <g stroke="#fff" stroke-width=".94">
+      <g class="si_bspwm_part si_bspwm_letter" style="--si_bspwm_at:235ms;transform-origin:5.96px 10.3px">
+        <g><path stroke-width=".86" d="M4.92 9.88V6.42H6c1.22 0 1.22 1.66 0 1.66H4.92M6 8.08c1.34 0 1.34 1.8 0 1.8H4.92"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_letter" style="--si_bspwm_at:290ms;transform-origin:12px 10.3px">
+        <g><path stroke-width=".89" d="M12.89 6.7c-.71-.57-1.83-.32-1.83.49 0 1.14 1.95.67 1.95 1.84 0 .95-1.27 1.15-2.02.52"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_letter" style="--si_bspwm_at:345ms;transform-origin:18.03px 10.3px">
+        <g><path d="M17.07 9.84V6.45h.98a1.08 1.08 0 0 1 0 2.16h-.98"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_letter" style="--si_bspwm_at:400ms;transform-origin:7.87px 13.7px">
+        <g><path d="M5.62 14.16 6.75 17.46 7.87 14.57 8.99 17.46 10.12 14.16"/></g>
+      </g>
+      <g class="si_bspwm_part si_bspwm_letter" style="--si_bspwm_at:455ms;transform-origin:16px 13.7px">
+        <g><path d="M14.03 17.46V14.16L16 16.7 17.97 14.16V17.46"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

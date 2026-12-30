@@ -511,5 +511,6 @@ const simpleIcons = {
 "si_broadcom":{"title":"Broadcom","slug":"broadcom","hex":"E31837","source":"https://www.broadcom.com/support","license":{"type":"custom","url":"https://logorequest.broadcom.com/Home.aspx"},"group":1,"jelly":"Voice"},
 "si_browserslist":{"title":"Browserslist","slug":"browserslist","hex":"FFD539","source":"https://github.com/browserslist/browsersl.ist/blob/067a07ccb0ed6e93b9a09746f0cc14ce04ee3fd1/client/public/logo.svg","license":{"type":"MIT"},"group":3,"jelly":"Sun"},
 "si_bruno":{"title":"Bruno","slug":"bruno","hex":"F4AA41","source":"https://www.usebruno.com","group":2,"jelly":"Key"},
-"si_bsd":{"title":"BSD","slug":"bsd","hex":"AB2B28","source":"https://freebsdfoundation.org/about-us/about-the-foundation/project","guidelines":"https://freebsdfoundation.org/about-us/about-the-foundation/project","group":1,"jelly":"Voice"}
+"si_bsd":{"title":"BSD","slug":"bsd","hex":"AB2B28","source":"https://freebsdfoundation.org/about-us/about-the-foundation/project","guidelines":"https://freebsdfoundation.org/about-us/about-the-foundation/project","group":1,"jelly":"Voice"},
+"si_bspwm":{"title":"bspwm","slug":"bspwm","hex":"2E2E2E","source":"https://github.com/baskerville/bspwm/blob/8fc2269fe0f29a785885bcd9122812eae7226d7b/artworks/bspwm_logo.svg","group":8,"jelly":"Sidebar"}
 }
