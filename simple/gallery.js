@@ -276,5 +276,6 @@ const simpleIcons = {
 "si_apachenetbeanside":{"title":"Apache NetBeans IDE","slug":"apachenetbeanside","hex":"1B6AC6","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Gem"},
 "si_apachenifi":{"title":"Apache NiFi","slug":"apachenifi","hex":"728E9B","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Connect"},
 "si_apacheopenoffice":{"title":"Apache OpenOffice","slug":"apacheopenoffice","hex":"0E85CD","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Globe"},
-"si_apacheparquet":{"title":"Apache Parquet","slug":"apacheparquet","hex":"50ABF1","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Table"}
+"si_apacheparquet":{"title":"Apache Parquet","slug":"apacheparquet","hex":"50ABF1","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Table"},
+"si_apachepdfbox":{"title":"Apache PDFBox","slug":"apachepdfbox","hex":"34A5DA","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"}
 }
