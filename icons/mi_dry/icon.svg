@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_dry" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_dry_hand { transform-origin: 8px 16px; --mi_dry_motion: mi_dry_lift }
+    .mi_dry_near { transform-origin: 15.1px 4.8px; --mi_dry_motion: mi_dry_rise }
+    .mi_dry_far { transform-origin: 19.1px 5.15px; --mi_dry_motion: mi_dry_drift }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_dry_play, svg.mi_dry:hover .mi_dry_replay {
+        animation: var(--mi_dry_motion) 800ms cubic-bezier(.36,0,.23,1);
+      }
+    }
+    @keyframes mi_dry_lift {
+      0%, 94%, 100% { transform: none }
+      15% { transform: translate(-.15px,.64px) rotate(1deg) scale(1.04,.9) }
+      37% { transform: translate(.12px,-1px) rotate(-1.4deg) scale(.975,1.04) }
+      57% { transform: translate(0,.32px) rotate(.7deg) scale(1.014,.96) }
+      75% { transform: translate(0,-.15px) rotate(-.3deg) scale(.996,1.01) }
+    }
+    @keyframes mi_dry_rise {
+      0%, 11%, 94%, 100% { transform: none }
+      22% { transform: translate(-.12px,.06px) skewX(-7deg) scale(1.09,.75) }
+      39% { transform: translate(.3px,-.9px) skewX(8deg) scale(.96,.99) }
+      58% { transform: translate(-.26px,-.28px) skewX(-8deg) scale(1,1.09) }
+      76% { transform: translate(.13px,.1px) skewX(3deg) scale(1,.965) }
+    }
+    @keyframes mi_dry_drift {
+      0%, 18%, 98%, 100% { transform: none }
+      29% { transform: translate(.06px,-.06px) skewX(-6deg) scale(1.08,.72) }
+      47% { transform: translate(.34px,-1.18px) skewX(9deg) scale(.94,1.025) }
+      65% { transform: translate(-.2px,-.45px) skewX(-6deg) scale(1,1.1) }
+      81% { transform: translate(.1px,.14px) skewX(3deg) scale(1,.96) }
+    }
+  </style>
+  <g class="mi_dry_hand mi_dry_play">
+    <g class="mi_dry_hand mi_dry_replay">
+      <path fill="#D71855" d="M2.05 13.15C1.71 13.98 1.55 14.86 1.55 15.76C1.55 19.41 4.48 22.25 8.08 22.25C9.3 22.25 10.44 21.93 11.4 21.36L10.4 17.25Z"/>
+      <path fill="#FF4769" d="M2.05 13.15C2.41 12.27 2.98 11.53 3.74 10.78L9.13 5.3A1.68 1.68 0 0 1 11.55 7.63L9.31 10H18.88A1 1 0 0 1 18.88 12H11.48A.5.5 0 0 0 11.48 13H21.35A1 1 0 0 1 21.35 15H11.48A.5.5 0 0 0 11.48 16H19.77A1 1 0 0 1 19.77 18H11.48A.5.5 0 0 0 11.48 19H17.58A1 1 0 0 1 17.58 21H12.6C12.11 21 11.83 21.1 11.4 21.36C7.19 22.28 1.7 18.49 2.05 13.15Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#D71855" stroke-width="1.8" stroke-linecap="round">
+    <g class="mi_dry_near mi_dry_play">
+      <g class="mi_dry_near mi_dry_replay">
+        <path d="M15.55 2.55Q14.07 3.78 15.08 4.81T14.61 7.07"/>
+      </g>
+    </g>
+    <g class="mi_dry_far mi_dry_play">
+      <g class="mi_dry_far mi_dry_replay">
+        <path d="M19.56 2.94Q18.08 4.17 19.09 5.2T18.62 7.46"/>
+      </g>
+    </g>
+  </g>
+</svg>
