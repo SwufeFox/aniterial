@@ -808,5 +808,6 @@ const simpleIcons = {
 "si_dataiku":{"title":"Dataiku","slug":"dataiku","hex":"2AB1AC","source":"https://www.dataiku.com/company/media-kit/","group":5,"jelly":"Send"},
 "si_datastax":{"title":"DataStax","slug":"datastax","hex":"000000","source":"https://docs.datastax.com/en/astra/astra-db-vector","guidelines":"https://www.datastax.com/brand-resources","group":8,"jelly":"Database"},
 "si_datefns":{"title":"date-fns","slug":"datefns","hex":"770C56","source":"https://date-fns.org","group":7,"jelly":"Calendar"},
-"si_datev":{"title":"DATEV","slug":"datev","hex":"9BD547","source":"https://commons.wikimedia.org/wiki/File:Datev.svg","group":4,"jelly":"Check"}
+"si_datev":{"title":"DATEV","slug":"datev","hex":"9BD547","source":"https://commons.wikimedia.org/wiki/File:Datev.svg","group":4,"jelly":"Check"},
+"si_datocms":{"title":"DatoCMS","slug":"datocms","hex":"FF7751","source":"https://www.datocms.com/company/brand-assets","guidelines":"https://www.datocms.com/company/brand-assets","group":1,"jelly":"Timer"}
 }
