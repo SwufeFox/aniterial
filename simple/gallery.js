@@ -526,5 +526,6 @@ const simpleIcons = {
 "si_bukalapak":{"title":"Bukalapak","slug":"bukalapak","hex":"E31E52","source":"https://www.bukalapak.com","guidelines":"https://brand.bukalapak.design/brand-elements#logo-overview","group":1,"jelly":"Diff"},
 "si_bulma":{"title":"Bulma","slug":"bulma","hex":"00D1B2","source":"https://bulma.io/brand","group":5,"jelly":"Status"},
 "si_bun":{"title":"Bun","slug":"bun","hex":"000000","source":"https://bun.sh/press-kit","group":8,"jelly":"Prompt"},
-"si_bungie":{"title":"Bungie","slug":"bungie","hex":"0075BB","source":"https://www.bungie.net/7/en/Destiny","group":5,"jelly":"Send"}
+"si_bungie":{"title":"Bungie","slug":"bungie","hex":"0075BB","source":"https://www.bungie.net/7/en/Destiny","group":5,"jelly":"Send"},
+"si_bunnydotnet":{"title":"bunny.net","slug":"bunnydotnet","hex":"FFAA49","source":"https://bunny.net","group":2,"jelly":"Bolt"}
 }
