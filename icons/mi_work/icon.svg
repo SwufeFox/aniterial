@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_work" width="128" height="128" viewBox="0 0 24 24" fill="#7951E8">
+  <style>
+    @keyframes mi_work_grip {
+      0%, 94%, 100% { transform: none }
+      10% { transform: translateY(.9px) scale(1.04,.92) }
+      24% { transform: translateY(-1.35px) scale(.94,1.08) }
+      41% { transform: translateY(-1.05px) rotate(-2deg) }
+      60% { transform: translateY(1.4px) scale(1.04,.94) }
+      73% { transform: translateY(-.55px) scale(.98,1.03) }
+      84% { transform: translateY(.2px) }
+    }
+    @keyframes mi_work_lift {
+      0%, 96%, 100% { transform: none }
+      13% { transform: translateY(.83px) scale(1.035,.945) }
+      25% { transform: translateY(-.7px) rotate(-1deg) scale(.965,1.046) }
+      39% { transform: translateY(-1.6px) rotate(-4deg) scale(1.015,.947) }
+      57% { transform: translateY(1.27px) rotate(1.7deg) scale(1.055,.916) }
+      71% { transform: translateY(-.56px) rotate(-.9deg) scale(.982,1.018) }
+      84% { transform: translateY(.24px) rotate(.35deg) scale(1.01,.984) }
+    }
+    @keyframes mi_work_sway {
+      0%, 13%, 98%, 100% { transform: none }
+      29% { transform: translateY(.52px) }
+      46% { transform: translateY(-.33px) }
+      62% { transform: translateY(.4px) }
+      77% { transform: translateY(-.19px) }
+      89% { transform: translateY(.07px) }
+    }
+    .mi_work_grip, .mi_work_grip > g { transform-origin: 12px 2.1px }
+    .mi_work_case, .mi_work_case > g { transform-origin: 12px 6.4px }
+    .mi_work_base, .mi_work_base > g { transform-origin: 12px 19px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_work:hover :is(.mi_work_grip, .mi_work_case, .mi_work_base) { transform: none !important }
+      .mi_work_grip, svg.mi_work:hover .mi_work_grip > g { animation: mi_work_grip .8s ease-in-out }
+      .mi_work_case, svg.mi_work:hover .mi_work_case > g { animation: mi_work_lift .8s ease-in-out }
+      .mi_work_base, svg.mi_work:hover .mi_work_base > g { animation: mi_work_sway .8s ease-in-out }
+    }
+  </style>
+  <g class="mi_work_grip">
+    <g>
+      <path d="M6.5 10V4.85A2.75 2.75 0 0 1 9.25 2.1h5.5a2.75 2.75 0 0 1 2.75 2.75V10h-2V4.95a.8.8 0 0 0-.8-.8H9.3a.8.8 0 0 0-.8.8V10Z"/>
+    </g>
+  </g>
+  <g class="mi_work_case">
+    <g>
+      <g class="mi_work_base">
+        <g>
+          <path d="M2.3 17.8h19.4v1.4a2.6 2.6 0 0 1-2.6 2.6H4.9a2.6 2.6 0 0 1-2.6-2.6Z"/>
+        </g>
+      </g>
+      <rect x="2" y="6.4" width="20" height="14.65" rx="2.6" fill="#977AFF"/>
+    </g>
+  </g>
+</svg>
