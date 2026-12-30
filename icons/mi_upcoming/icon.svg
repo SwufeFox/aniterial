@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_upcoming" width="128" height="128" viewBox="0 0 24 24" fill="#FF602D">
+  <style>
+    @keyframes mi_upcoming_catch {
+      0%,100% { transform: none }
+      19% { transform: translateY(.92px) scale(1.045,.8) }
+      37% { transform: translateY(-.5px) scale(.957,1.075) }
+      54% { transform: translateY(.23px) scale(1.021,.95) }
+      71% { transform: translateY(-.09px) scale(.99,1.019) }
+      86% { transform: scale(1.004,.993) }
+    }
+    @keyframes mi_upcoming_glint {
+      0%,100% { transform: none }
+      25% { transform: translate(1.6px,.8px) }
+      45% { transform: translate(-1.45px,-.65px) }
+      62% { transform: translate(.58px,.29px) }
+      81% { transform: translate(-.17px,-.1px) }
+    }
+    @keyframes mi_upcoming_burst {
+      0%,100% { transform: none }
+      18% { transform: var(--gather) }
+      37% { transform: var(--spring) }
+      55% { transform: var(--return) }
+      73% { transform: translateY(-.19px) scale(1.045) }
+      88% { transform: translateY(.07px) scale(.98) }
+    }
+    .mi_upcoming_tray {
+      --pivot: 12px 21.2px;
+      --motion: mi_upcoming_catch .8s;
+    }
+    .mi_upcoming_accent {
+      --pivot: 22px 21px;
+      --motion: mi_upcoming_glint .8s;
+    }
+    .mi_upcoming_middle {
+      --pivot: 12px 5.2px;
+      --motion: mi_upcoming_burst .8s;
+      --gather: translateY(3.8px) scale(.78,.37);
+      --spring: translateY(-.5px) scale(.93,1.16);
+      --return: translateY(.52px) scale(1.04,.9);
+    }
+    .mi_upcoming_left {
+      --pivot: 6.8px 6.95px;
+      --motion: mi_upcoming_burst .75s 50ms;
+      --gather: translate(1.5px,1.3px) rotate(17deg) scale(.64);
+      --spring: translate(-1.2px,-1px) rotate(-9deg) scale(1.18);
+      --return: translate(.38px,.33px) rotate(5deg) scale(.92);
+    }
+    .mi_upcoming_right {
+      --pivot: 17.2px 6.95px;
+      --motion: mi_upcoming_burst .71s 90ms;
+      --gather: translate(-1.5px,1.3px) rotate(-17deg) scale(.64);
+      --spring: translate(1.2px,-1px) rotate(9deg) scale(1.18);
+      --return: translate(-.38px,.33px) rotate(-5deg) scale(.92);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_upcoming_auto, svg.mi_upcoming:hover .mi_upcoming_replay {
+        transform-origin: var(--pivot);
+        animation: var(--motion) cubic-bezier(.34,0,.24,1);
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_upcoming_rim">
+      <path d="M1.75 14C1.75 12.4 2.8 11.35 4.4 11.35H6.95C7.65 11.35 8.03 11.76 8.24 12.4C8.77 14.04 10.15 15.15 12 15.15C13.85 15.15 15.23 14.04 15.76 12.4C15.97 11.76 16.35 11.35 17.05 11.35H19.6C21.2 11.35 22.25 12.4 22.25 14V17.8C22.25 19.86 20.91 21.2 18.85 21.2H5.15C3.09 21.2 1.75 19.86 1.75 17.8Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="mi_upcoming_auto mi_upcoming_tray">
+    <g class="mi_upcoming_replay">
+      <g clip-path="url(#mi_upcoming_rim)">
+        <rect x="1" y="11" width="22" height="11"/>
+        <g class="mi_upcoming_auto mi_upcoming_accent">
+          <g class="mi_upcoming_replay">
+            <path fill="#FF8B40" d="M7 27C10 21.4 12.6 19.13 17.6 17.95C21.3 17.08 22.45 16.66 25 10V27Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#FF602D" stroke-width="2.4" stroke-linecap="round">
+    <g class="mi_upcoming_auto mi_upcoming_left">
+      <g class="mi_upcoming_replay"><path d="M5.9 6.05 7.7 7.85"/></g>
+    </g>
+    <g class="mi_upcoming_auto mi_upcoming_middle">
+      <g class="mi_upcoming_replay"><path d="M12 4V6.4"/></g>
+    </g>
+    <g class="mi_upcoming_auto mi_upcoming_right">
+      <g class="mi_upcoming_replay"><path d="M18.1 6.05 16.3 7.85"/></g>
+    </g>
+  </g>
+</svg>
