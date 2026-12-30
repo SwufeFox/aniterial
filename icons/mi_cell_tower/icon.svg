@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_cell_tower" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_cell_tower_mast {
+      0%,89%,100% { transform:scale(1) }
+      14% { transform:scale(1.1,.9) }
+      29% { transform:scale(.95,1.04) }
+      46% { transform:scale(1.035,.967) }
+      63% { transform:scale(.987,1.015) }
+      77% { transform:scale(1.006,.994) }
+    }
+    @keyframes mi_cell_tower_head {
+      0%,89%,100% { transform:translateY(0) }
+      14% { transform:translateY(1.3px) }
+      29% { transform:translateY(-.52px) }
+      46% { transform:translateY(.43px) }
+      63% { transform:translateY(-.19px) }
+      77% { transform:translateY(.08px) }
+    }
+    @keyframes mi_cell_tower_pulse {
+      0%,86%,100% { transform:scale(1) }
+      14% { transform:scale(.91,.68) }
+      29% { transform:scale(1.13,1.18) }
+      45% { transform:scale(.94,.87) }
+      60% { transform:scale(1.06,1.08) }
+      73% { transform:scale(.98,.97) }
+    }
+    @keyframes mi_cell_tower_near {
+      0%,87%,100% { transform:scale(1); stroke-dasharray:102 110; stroke-dashoffset:1 }
+      15% { transform:scale(.86); stroke-dasharray:8 110; stroke-dashoffset:-46 }
+      39% { transform:scale(1.075); stroke-dasharray:102 110; stroke-dashoffset:1 }
+      56% { transform:scale(.98); stroke-dasharray:78 110; stroke-dashoffset:-11 }
+      71% { transform:scale(1.03); stroke-dasharray:102 110; stroke-dashoffset:1 }
+    }
+    @keyframes mi_cell_tower_far {
+      0%,7%,98%,100% { transform:scale(1); stroke-dasharray:102 110; stroke-dashoffset:1 }
+      22% { transform:scale(.96); stroke-dasharray:6 110; stroke-dashoffset:-47 }
+      49% { transform:scale(1.037); stroke-dasharray:102 110; stroke-dashoffset:1 }
+      66% { transform:scale(.987); stroke-dasharray:80 110; stroke-dashoffset:-10 }
+      83% { transform:scale(1.021); stroke-dasharray:102 110; stroke-dashoffset:1 }
+    }
+    .mi_cell_tower_frame { --mi_cell_tower_action:mi_cell_tower_mast; transform-origin:12px 22.25px }
+    .mi_cell_tower_top { --mi_cell_tower_action:mi_cell_tower_head }
+    .mi_cell_tower_core { --mi_cell_tower_action:mi_cell_tower_pulse }
+    .mi_cell_tower_inner { --mi_cell_tower_action:mi_cell_tower_near }
+    .mi_cell_tower_outer { --mi_cell_tower_action:mi_cell_tower_far }
+    .mi_cell_tower_top g { transform-origin:12px 9.25px }
+    .mi_cell_tower_frame > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .mi_cell_tower_play, svg.mi_cell_tower:hover .mi_cell_tower_play > g {
+        animation:var(--mi_cell_tower_action) .8s ease-in-out;
+      }
+    }
+  </style>
+  <g class="mi_cell_tower_play mi_cell_tower_frame">
+    <g fill="none" stroke="#F49A19" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="2.4" d="M7.45 21.05 12 9.25 16.55 21.05"/>
+      <path stroke-width="2.15" d="M8.6 18.2H15.4"/>
+    </g>
+  </g>
+  <g class="mi_cell_tower_play mi_cell_tower_top">
+    <g fill="#FFC544">
+      <g class="mi_cell_tower_play mi_cell_tower_core">
+        <g><circle cx="12" cy="9.25" r="2.83"/></g>
+      </g>
+      <g fill="none" stroke="#FFC544" stroke-width="1.9" stroke-linecap="round">
+        <g class="mi_cell_tower_play mi_cell_tower_inner">
+          <g>
+            <path pathLength="100" d="M6.98 5.94a6.45 6.45 0 0 0 0 6.62"/>
+            <path pathLength="100" d="M17.02 5.94a6.45 6.45 0 0 1 0 6.62"/>
+          </g>
+        </g>
+        <g class="mi_cell_tower_play mi_cell_tower_outer">
+          <g>
+            <path pathLength="100" d="M4.9 2.85a9.55 9.55 0 0 0 0 12.8"/>
+            <path pathLength="100" d="M19.1 2.85a9.55 9.55 0 0 1 0 12.8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

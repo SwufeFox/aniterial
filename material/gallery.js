@@ -2002,5 +2002,6 @@ const gallery = {
   "mi_spoke": [5, "spoke"],
   "mi_nat": [5, "nat"],
   "mi_android": [5, "android"],
-  "mi_cable": [5, "cable"]
+  "mi_cable": [5, "cable"],
+  "mi_cell_tower": [5, "cell_tower"]
 }
