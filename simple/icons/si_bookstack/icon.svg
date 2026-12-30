@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_bookstack">
+  <style>
+    .si_bookstack_stack { --si_bookstack_motion:si_bookstack_land 750ms; transform-origin:12px 22.4px }
+    .si_bookstack_base { --si_bookstack_motion:si_bookstack_baseDrop 510ms; transform-origin:12px 11px }
+    .si_bookstack_middle { --si_bookstack_motion:si_bookstack_middleDrop 640ms; transform-origin:12px 11px }
+    .si_bookstack_top { --si_bookstack_motion:si_bookstack_topDrop 750ms; transform-origin:12px 11px }
+    .si_bookstack_mark { --si_bookstack_motion:si_bookstack_flutter 800ms; transform-origin:0 0 }
+    @keyframes si_bookstack_land {
+      0%,100% { transform:none }
+      16% { transform:scale(1.027,.95) }
+      27% { transform:scale(1.008,.985) }
+      42% { transform:scale(1.05,.87) }
+      60% { transform:scale(.985,1.028) }
+      78% { transform:scale(1.013,.977) }
+    }
+    @keyframes si_bookstack_baseDrop {
+      0% { transform:translate(.28px,-.7px) }
+      23% { transform:translateY(.12px) }
+      42% { transform:translateY(-.22px) }
+      63%,100% { transform:none }
+    }
+    @keyframes si_bookstack_middleDrop {
+      0%,15% { transform:translate(-.37px,-.92px) }
+      32% { transform:translate(.08px,.13px) }
+      46% { transform:translateY(-.1px) }
+      54% { transform:none }
+      70% { transform:translateY(-.21px) }
+      100% { transform:none }
+    }
+    @keyframes si_bookstack_topDrop {
+      0%,15% { transform:translate(.42px,-.96px) rotate(2deg) }
+      27% { transform:translate(.25px,-1.29px) rotate(1.5deg) }
+      42% { transform:translate(-.1px,.16px) }
+      60% { transform:translateY(-.34px) rotate(-.8deg) }
+      78% { transform:translateY(.09px) }
+      100% { transform:none }
+    }
+    @keyframes si_bookstack_flutter {
+      0%,18% { transform:scaleY(.68) }
+      37% { transform:skewX(7deg) scaleY(.84) }
+      52% { transform:skewX(-5deg) scaleY(1.19) }
+      71% { transform:skewX(2deg) scaleY(.91) }
+      86% { transform:scaleY(1.04) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bookstack_play, svg.si_bookstack:hover .si_bookstack_again {
+        animation:var(--si_bookstack_motion) cubic-bezier(.35,0,.37,1);
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_bookstack_book">
+      <path fill="#329FFD" d="M12.92 2.07Q14 1.53 15.08 2.07L21.44 5.25C22.22 5.64 22.43 6.26 22.04 6.9C22.69 7.83 22.16 8.93 21.13 9.45L11.45 14.29Q10.35 14.84 9.25 14.29L2.96 11.14C1.2 10.26 1.23 7.92 2.9 7.08Z"/>
+      <path fill="#0868C9" d="M1.66 9.17C1.66 8.26 2.32 7.88 3.1 8.27L10.72 12.08C11.4 12.42 11.16 13.62 10.77 14.04C10.43 14.4 9.79 14.43 9.15 14.11L2.97 11.02C2.17 10.62 1.66 9.98 1.66 9.17Z"/>
+      <path fill="#F3FBFF" d="M10.91 11.79L20.55 6.97C21.8 6.35 21.79 8.33 20.58 8.94L10.92 13.77C9.69 14.39 9.71 12.39 10.91 11.79Z"/>
+    </g>
+  </defs>
+  <g class="si_bookstack_stack si_bookstack_play">
+    <g class="si_bookstack_stack si_bookstack_again">
+      <g transform="translate(0 7.8)">
+        <g class="si_bookstack_base si_bookstack_play">
+          <g class="si_bookstack_base si_bookstack_again">
+            <use href="#si_bookstack_book"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(0 3.9)">
+        <g class="si_bookstack_middle si_bookstack_play">
+          <g class="si_bookstack_middle si_bookstack_again">
+            <use href="#si_bookstack_book"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_bookstack_top si_bookstack_play">
+        <g class="si_bookstack_top si_bookstack_again">
+          <use href="#si_bookstack_book"/>
+          <g transform="translate(17.62 3.34) rotate(26.565) skewX(-30)">
+            <g class="si_bookstack_mark si_bookstack_play">
+              <g class="si_bookstack_mark si_bookstack_again">
+                <path fill="#0759B6" d="M-1.48 0H1.48V5.47Q1.48 5.96 1.1 5.66L0 4.73L-1.1 5.66Q-1.48 5.96-1.48 5.47Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
