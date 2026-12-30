@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bastyon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bastyon_close {
+      from { stroke-dashoffset: 53.1 }
+      to   { stroke-dashoffset: 0 }
+    }
+    @keyframes si_bastyon_seat {
+      0%   { opacity: 0; transform: translateY(-1.9px) scale(.38,.32) }
+      18%  { opacity: 1; transform: translateY(-2.4px) scale(.7,.62) }
+      45%  { transform: translateY(.55px) scale(1.14,.74) }
+      66%  { transform: translateY(-.2px) scale(.94,1.1) }
+      84%  { transform: translateY(.07px) scale(1.03,.96) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes si_bastyon_flex {
+      0%,58% { transform: scale(1) }
+      72%    { transform: scale(1.046,.941) }
+      86%    { transform: scale(.98,1.024) }
+      100%   { transform: scale(1) }
+    }
+    .si_bastyon_frame, .si_bastyon_frame > g { transform-origin: 12px 12px }
+    .si_bastyon_lug, .si_bastyon_lug > g { transform-origin: 12px 2px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_bastyon_frame, svg.si_bastyon:hover .si_bastyon_frame > g {
+        animation: si_bastyon_flex 744ms ease-in-out;
+      }
+      .si_bastyon_ring, svg.si_bastyon:hover .si_bastyon_ring > g {
+        animation: si_bastyon_close 500ms cubic-bezier(.32,.18,.65,1);
+      }
+      .si_bastyon_lug, svg.si_bastyon:hover .si_bastyon_lug > g {
+        animation: si_bastyon_seat 452ms cubic-bezier(.36,0,.35,1) var(--si_bastyon_delay) backwards;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_bastyon_tab" d="M9.78 2.18C10.08 1.92 10.24 1.52 10.24 1.03V-.22Q10.24-1.45 11.47-1.45H12.53Q13.76-1.45 13.76-.22V.73C13.76 1.6 14.27 2.05 15.07 2.4C13.32 2.22 12.83 3.27 11.55 3.27C10.83 3.27 10.15 2.88 9.78 2.18Z"/>
+  </defs>
+  <g class="si_bastyon_frame">
+    <g fill="#36afff">
+      <g transform="rotate(-135 12 12)">
+        <g class="si_bastyon_ring">
+          <g>
+            <circle cx="12" cy="12" r="8.5" stroke="#0b86f4" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="54 56" fill="none"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(-45 12 12)" style="--si_bastyon_delay:0ms">
+        <g class="si_bastyon_lug"><g><use href="#si_bastyon_tab"/></g></g>
+      </g>
+      <g transform="rotate(45 12 12)" style="--si_bastyon_delay:116ms">
+        <g class="si_bastyon_lug"><g><use href="#si_bastyon_tab"/></g></g>
+      </g>
+      <g transform="rotate(135 12 12)" style="--si_bastyon_delay:232ms">
+        <g class="si_bastyon_lug"><g><use href="#si_bastyon_tab"/></g></g>
+      </g>
+      <g transform="rotate(225 12 12)" style="--si_bastyon_delay:348ms">
+        <g class="si_bastyon_lug"><g><use href="#si_bastyon_tab"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>
