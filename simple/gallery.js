@@ -252,5 +252,6 @@ const simpleIcons = {
 "si_apacheairflow":{"title":"Apache Airflow","slug":"apacheairflow","hex":"017CEE","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Group"},
 "si_apacheant":{"title":"Apache Ant","slug":"apacheant","hex":"A81C7D","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":7,"jelly":"Like"},
 "si_apachearrow":{"title":"Apache Arrow","slug":"apachearrow","hex":"000000","source":"https://arrow.apache.org/visual_identity","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":8,"jelly":"ArrowRight"},
-"si_apacheavro":{"title":"Apache Avro","slug":"apacheavro","hex":"30638E","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"}
+"si_apacheavro":{"title":"Apache Avro","slug":"apacheavro","hex":"30638E","source":"https://apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"File"},
+"si_apachecassandra":{"title":"Apache Cassandra","slug":"apachecassandra","hex":"1287B1","source":"https://www.apache.org/logos","guidelines":"https://www.apache.org/foundation/marks","license":{"type":"Apache-2.0"},"group":5,"jelly":"Eye"}
 }
