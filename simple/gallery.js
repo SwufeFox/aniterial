@@ -92,5 +92,6 @@ const simpleIcons = {
 "si_webpack":{"title":"Webpack","slug":"webpack","hex":"8DD6F9","source":"https://webpack.js.org/branding","guidelines":"https://webpack.js.org/branding","license":{"type":"custom","url":"https://js.foundation/about/governance/trademark-policy"},"group":5,"jelly":"Connect"},
 "si_postgresql":{"title":"PostgreSQL","slug":"postgresql","hex":"4169E1","source":"https://wiki.postgresql.org/wiki/Logo","guidelines":"https://www.postgresql.org/about/policies/trademarks/","group":5,"jelly":"Monitor"},
 "si_mysql":{"title":"MySQL","slug":"mysql","hex":"4479A1","source":"https://www.mysql.com/about/legal/logos.html","guidelines":"https://www.mysql.com/about/legal/logos.html","group":5,"jelly":"Reply"},
-"si_mongodb":{"title":"MongoDB","slug":"mongodb","hex":"47A248","source":"https://www.mongodb.com/pressroom","group":4,"jelly":"Sprout"}
+"si_mongodb":{"title":"MongoDB","slug":"mongodb","hex":"47A248","source":"https://www.mongodb.com/pressroom","group":4,"jelly":"Sprout"},
+"si_redis":{"title":"Redis","slug":"redis","hex":"FF4438","source":"https://redis.io/brand-guidelines","guidelines":"https://redis.io/brand-guidelines","group":1,"jelly":"Stop"}
 }
