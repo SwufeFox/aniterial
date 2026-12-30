@@ -700,5 +700,6 @@ const simpleIcons = {
 "si_collaboraonline":{"title":"Collabora Online","slug":"collaboraonline","hex":"5C2983","source":"https://www.collaboraonline.com/branding-guidelines","guidelines":"https://www.collaboraonline.com/branding-guidelines","aliases":{"aka":["Collabora Office","Collabora Productivity"]},"group":6,"jelly":"Workflow"},
 "si_comicfury":{"title":"ComicFury","slug":"comicfury","hex":"79BD42","source":"https://comicfury.com/images/gator-icon-black.png","group":4,"jelly":"Inbox"},
 "si_comma":{"title":"comma","slug":"comma","hex":"51FF00","source":"https://comma.ai","group":4,"jelly":"Sprout"},
-"si_commerzbank":{"title":"Commerzbank","slug":"commerzbank","hex":"FFCC33","source":"https://commons.wikimedia.org/wiki/Category:Commerzbank_logos","group":3,"jelly":"Coin"}
+"si_commerzbank":{"title":"Commerzbank","slug":"commerzbank","hex":"FFCC33","source":"https://commons.wikimedia.org/wiki/Category:Commerzbank_logos","group":3,"jelly":"Coin"},
+"si_commitlint":{"title":"commitlint","slug":"commitlint","hex":"000000","source":"https://github.com/conventional-changelog/commitlint/blob/0b177635472214faac5a5800ced970bf4d2e6012/docs/assets/icon.svg","group":8,"jelly":"Prompt"}
 }
