@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_pallet">
+  <style>
+    .mi_pallet_crate { transform-origin: 12px 16px }
+    .mi_pallet_label { transform-origin: 12px 6px }
+    .mi_pallet_base { transform-origin: 12px 22px }
+    @keyframes mi_pallet_lower {
+      0%, 90%, 100% { transform: none }
+      16% { transform: translateY(-2.25px) scale(.91,.89); animation-timing-function: ease-in }
+      31% { transform: translateY(.3px) scale(.97,1.055); animation-timing-function: ease-out }
+      40% { transform: translateY(1.6px) scale(1.11,.85) }
+      55% { transform: translateY(-.55px) scale(.97,1.01) }
+      68% { transform: translateY(.42px) scale(1.035,.95) }
+      79% { transform: translateY(-.12px) scale(.992,1.014) }
+    }
+    @keyframes mi_pallet_spring {
+      0%, 30%, 89%, 100% { transform: none }
+      40% { transform: scale(1.06,.76) }
+      53% { transform: scale(.977,1.09) }
+      68% { transform: scale(1.016,.925) }
+      78% { transform: scale(.995,1.025) }
+    }
+    @keyframes mi_pallet_follow {
+      0%, 96%, 100% { transform: none }
+      18% { transform: translateY(.5px) }
+      34% { transform: translateY(-.93px) scale(.9,1.07) }
+      46% { transform: translateY(1.3px) scale(1.14,.86) }
+      60% { transform: translateY(-.48px) scale(.95,1.06) }
+      73% { transform: translateY(.3px) scale(1.05,.97) }
+      85% { transform: translateY(-.1px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_pallet > .mi_pallet_crate,
+      svg.mi_pallet:hover .mi_pallet_crate > .mi_pallet_crate { animation: mi_pallet_lower .8s ease-in-out }
+      svg.mi_pallet > .mi_pallet_base,
+      svg.mi_pallet:hover .mi_pallet_base > .mi_pallet_base { animation: mi_pallet_spring .8s ease-in-out }
+      .mi_pallet_crate > .mi_pallet_label,
+      svg.mi_pallet:hover .mi_pallet_label > .mi_pallet_label { animation: mi_pallet_follow .8s ease-in-out }
+    }
+  </style>
+  <g class="mi_pallet_base">
+    <g class="mi_pallet_base" fill="#007D68">
+      <path d="M3.2 17.5h17.6c.7 0 1.2.52 1.2 1.2 0 .55-.2.92-.6 1.18v1.22a.9.9 0 0 1-.9.9h-1.2a.9.9 0 0 1-.9-.9v-.92a.3.3 0 0 0-.3-.3h-4.3a.3.3 0 0 0-.3.3v.92a.9.9 0 0 1-.9.9h-1.2a.9.9 0 0 1-.9-.9v-.92a.3.3 0 0 0-.3-.3H5.9a.3.3 0 0 0-.3.3v.92a.9.9 0 0 1-.9.9H3.5a.9.9 0 0 1-.9-.9v-1.22c-.4-.26-.6-.63-.6-1.18 0-.68.5-1.2 1.2-1.2Z"/>
+    </g>
+  </g>
+  <g class="mi_pallet_crate">
+    <g class="mi_pallet_crate">
+      <rect x="5" y="2" width="14" height="14" rx="2.8" fill="#22CA91"/>
+      <g class="mi_pallet_label">
+        <g class="mi_pallet_label">
+          <rect x="8.75" y="5" width="6.5" height="2" rx="1" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

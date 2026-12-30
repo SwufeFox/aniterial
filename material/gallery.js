@@ -2195,5 +2195,6 @@ const gallery = {
   "mi_forklift": [7, "forklift"],
   "mi_front_loader": [7, "front_loader"],
   "mi_minor_crash": [7, "minor_crash"],
-  "mi_moped": [7, "moped"]
+  "mi_moped": [7, "moped"],
+  "mi_pallet": [7, "pallet"]
 }
