@@ -642,5 +642,6 @@ const simpleIcons = {
 "si_cloudera":{"title":"Cloudera","slug":"cloudera","hex":"F96702","source":"https://www.cloudera.com","group":2,"jelly":"Timer"},
 "si_cloudflarepages":{"title":"Cloudflare Pages","slug":"cloudflarepages","hex":"F38020","source":"https://pages.cloudflare.com","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Tools"},
 "si_cloudflareworkers":{"title":"Cloudflare Workers","slug":"cloudflareworkers","hex":"F38020","source":"https://www.cloudflare.com/developer-platform/products/","guidelines":"https://www.cloudflare.com/trademark/","group":2,"jelly":"Flame"},
-"si_cloudinary":{"title":"Cloudinary","slug":"cloudinary","hex":"3448C5","source":"https://cloudinary.com","group":5,"jelly":"Download"}
+"si_cloudinary":{"title":"Cloudinary","slug":"cloudinary","hex":"3448C5","source":"https://cloudinary.com","group":5,"jelly":"Download"},
+"si_cloudron":{"title":"Cloudron","slug":"cloudron","hex":"03A9F4","source":"https://www.cloudron.io/brand-assets.html","group":5,"jelly":"Connect"}
 }

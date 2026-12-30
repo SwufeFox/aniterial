@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_cloudron" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_cloudron_host { transform-origin:12px 12px; --si_cloudron_move:si_cloudron_press }
+    .si_cloudron_spine { transform-origin:9.05px 11.65px; --si_cloudron_move:si_cloudron_catch }
+    .si_cloudron_upper { transform-origin:12.87px 8.02px; --si_cloudron_move:si_cloudron_dock_top }
+    .si_cloudron_lower { transform-origin:12.87px 15.28px; --si_cloudron_move:si_cloudron_dock_bottom }
+    .si_cloudron_play > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_cloudron_play, svg.si_cloudron:hover .si_cloudron_play > g {
+        animation:var(--si_cloudron_move) .8s cubic-bezier(.36,0,.22,1)
+      }
+    }
+    @keyframes si_cloudron_press {
+      0%,93%,100% { transform:none }
+      12% { transform:translateY(.53px) scale(1.055,.91) }
+      31% { transform:translateY(-.42px) scale(.956,1.062) }
+      48% { transform:translateX(-.18px) scale(1.019,.982) }
+      57% { transform:scale(.987,1.013) }
+      66% { transform:translate(-.26px,.2px) scale(1.032,.963) }
+      80% { transform:translateY(-.09px) scale(.991,1.012) }
+    }
+    @keyframes si_cloudron_catch {
+      0%,97%,100% { transform:none }
+      11% { transform:translateX(.4px) scale(1.08,.95) }
+      29% { transform:translate(-1.6px,.15px) rotate(-9deg) scale(.94) }
+      43% { transform:translateX(.16px) rotate(3deg) scale(1.05,.98) }
+      49% { transform:translate(-.45px,-.14px) rotate(-6deg) scale(.92,1.07) }
+      59% { transform:translateX(.18px) rotate(2deg) }
+      67% { transform:translate(-.46px,.13px) rotate(6deg) scale(.94,1.07) }
+      81% { transform:translateX(.14px) rotate(-2deg) scale(1.04,.98) }
+    }
+    @keyframes si_cloudron_dock_top {
+      0%,82%,100% { transform:none }
+      11% { transform:translate(-.35px,.17px) scale(.98,.96) }
+      28% { transform:translate(2.55px,.09px) rotate(11deg) scale(.84) }
+      40% { transform:translateX(.67px) rotate(-3deg) scale(1.14,.9) }
+      47% { transform:translate(-.66px,-.13px) scale(.88,1.07) }
+      58% { transform:translateX(.18px) rotate(2deg) scale(1.045,.97) }
+      70% { transform:translateX(-.17px) rotate(-2deg) }
+    }
+    @keyframes si_cloudron_dock_bottom {
+      0%,10%,100% { transform:none }
+      20% { transform:translate(-.34px,-.15px) scale(.98,.96) }
+      42% { transform:translate(2.65px,-.12px) rotate(-12deg) scale(.81) }
+      57% { transform:translateX(.69px) rotate(3deg) scale(1.14,.9) }
+      65% { transform:translate(-.75px,.12px) scale(.87,1.08) }
+      78% { transform:translateX(.26px) rotate(-3deg) scale(1.05,.97) }
+      89% { transform:translateX(-.11px) rotate(1deg) scale(.985,1.015) }
+    }
+  </style>
+  <g class="si_cloudron_play si_cloudron_host">
+    <g fill="#fff">
+      <path fill="#047fe3" d="M1.5 12C1.5 11.4 4 10 5 10H19C20 10 22.5 11.4 22.5 12C22.5 12.78 21.54 14.77 20.21 17.11C19.26 18.78 17.94 20.95 16.95 21.31C16.14 21.61 14.05 21.75 12 21.75S7.86 21.61 7.05 21.31C6.06 20.95 4.74 18.78 3.79 17.11C2.46 14.77 1.5 12.78 1.5 12Z"/>
+      <path fill="#0ba4f7" d="M12 2.25C14.05 2.25 16.14 2.39 16.95 2.69C17.94 3.05 19.26 5.22 20.21 6.89C21.54 9.23 22.5 11.22 22.5 12C22.5 12.74 21.25 14.69 20.07 16.37C18.98 17.93 17.77 19.55 16.76 19.91C15.78 20.26 13.97 20.4 12 20.4S8.22 20.26 7.24 19.91C6.23 19.55 5.02 17.93 3.93 16.37C2.75 14.69 1.5 12.74 1.5 12C1.5 11.22 2.46 9.23 3.79 6.89C4.74 5.22 6.06 3.05 7.05 2.69C7.86 2.39 9.95 2.25 12 2.25Z"/>
+      <g class="si_cloudron_play si_cloudron_spine">
+        <g>
+          <path d="M7.92 9.1H10.18C11.08 9.1 11.6 9.62 11.6 10.52V12.78C11.6 13.68 11.08 14.2 10.18 14.2H7.92C7.02 14.2 6.5 13.68 6.5 12.78V10.52C6.5 9.62 7.02 9.1 7.92 9.1Z"/>
+        </g>
+      </g>
+      <g class="si_cloudron_play si_cloudron_upper">
+        <g>
+          <path d="M11.74 5.47H14C14.9 5.47 15.42 5.99 15.42 6.89V9.15C15.42 10.05 14.9 10.57 14 10.57H11.74C10.84 10.57 10.32 10.05 10.32 9.15V6.89C10.32 5.99 10.84 5.47 11.74 5.47Z"/>
+        </g>
+      </g>
+      <g class="si_cloudron_play si_cloudron_lower">
+        <g>
+          <path d="M11.74 12.73H14C14.9 12.73 15.42 13.25 15.42 14.15V16.41C15.42 17.31 14.9 17.83 14 17.83H11.74C10.84 17.83 10.32 17.31 10.32 16.41V14.15C10.32 13.25 10.84 12.73 11.74 12.73Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
