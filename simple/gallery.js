@@ -537,5 +537,6 @@ const simpleIcons = {
 "si_buzzfeed":{"title":"BuzzFeed","slug":"buzzfeed","hex":"EE3322","source":"https://www.buzzfeed.com/press/assets","group":1,"jelly":"Location"},
 "si_bvg":{"title":"BVG","slug":"bvg","hex":"F0D722","source":"https://www.bvg.de","aliases":{"aka":["Berliner Verkehrsbetriebe"]},"group":3,"jelly":"Star"},
 "si_byjus":{"title":"Byju's","slug":"byjus","hex":"813588","source":"https://byjus.com/byjus-the-learning-app","group":7,"jelly":"Copy"},
-"si_cplusplusbuilder":{"title":"C++ Builder","slug":"cplusplusbuilder","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Group"}
+"si_cplusplusbuilder":{"title":"C++ Builder","slug":"cplusplusbuilder","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Group"},
+"si_cachet":{"title":"Cachet","slug":"cachet","hex":"7ED321","source":"https://cachethq.io/press","group":4,"jelly":"Check"}
 }
