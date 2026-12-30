@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_taobao">
+  <style>
+    .si_taobao_tile { --si_taobao_move:si_taobao_press; transform-origin:12px 12px }
+    .si_taobao_wave { --si_taobao_move:si_taobao_wash; transform-origin:18px 21px }
+    .si_taobao_top { --si_taobao_move:si_taobao_drip; transform-origin:5.95px 6.32px }
+    .si_taobao_middle { --si_taobao_move:si_taobao_splash; transform-origin:5.65px 10.4px }
+    .si_taobao_bottom { --si_taobao_move:si_taobao_rise; transform-origin:5.64px 15.82px }
+    .si_taobao_bowl { --si_taobao_move:si_taobao_catch; transform-origin:12.84px 12.65px }
+    .si_taobao_hook { --si_taobao_move:si_taobao_sweep; transform-origin:15.4px 11.8px }
+    .si_taobao_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_taobao_play, svg.si_taobao:hover .si_taobao_replay {
+        animation:var(--si_taobao_move) .8s cubic-bezier(.32,.06,.24,1)
+      }
+    }
+    @keyframes si_taobao_press {
+      0% { transform:scale(.95) }
+      16% { transform:scale(1.04,.92) }
+      34% { transform:scale(.97,1.045) }
+      50% { transform:scale(1.015,.99) }
+      73% { transform:scale(1.028,.96) }
+      86% { transform:scale(.985,1.018) }
+      100% { transform:none }
+    }
+    @keyframes si_taobao_drip {
+      0% { transform:translate(-.38px,-2.25px) scale(.44,.72) }
+      14% { transform:translateY(.18px) scale(1.2,.78) }
+      22% { transform:translateY(-.24px) scale(.92,1.12) }
+      33%,100% { transform:none }
+    }
+    @keyframes si_taobao_splash {
+      0%,8% { transform:translate(-1.25px,-.78px) rotate(-22deg) scale(.28) }
+      23% { transform:translate(.1px,.12px) rotate(6deg) scale(1.08,.92) }
+      32% { transform:rotate(-5deg) scale(.96,1.05) }
+      43%,100% { transform:none }
+    }
+    @keyframes si_taobao_rise {
+      0%,17% { transform:translate(-.8px,2.3px) rotate(-15deg) scale(.28) }
+      33% { transform:translate(.18px,-.21px) rotate(5deg) scale(.92,1.08) }
+      43% { transform:translateY(.13px) scale(1.06,.92) }
+      55%,100% { transform:none }
+    }
+    @keyframes si_taobao_sweep {
+      0%,30% { stroke-dasharray:104 118; stroke-dashoffset:112 }
+      73%,100% { stroke-dasharray:104 118; stroke-dashoffset:0 }
+    }
+    @keyframes si_taobao_catch {
+      0%,26% { transform:scale(.88) }
+      42% { transform:translateY(-.12px) scale(.96,1.02) }
+      70% { transform:translateY(.18px) scale(1.035,.91) }
+      82% { transform:scale(.975,1.025) }
+      95%,100% { transform:none }
+    }
+    @keyframes si_taobao_wash {
+      0%,47% { transform:translate(1.8px,1.55px) }
+      73% { transform:translate(-.85px,-.22px) rotate(4deg) }
+      86% { transform:translate(.26px,.18px) rotate(-2deg) }
+      100% { transform:none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_taobao_rim">
+      <path d="M10 1.5h4c5.94 0 8.5 2.56 8.5 8.5v4c0 5.94-2.56 8.5-8.5 8.5h-4c-5.94 0-8.5-2.56-8.5-8.5v-4c0-5.94 2.56-8.5 8.5-8.5Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_taobao_play si_taobao_tile">
+    <g class="si_taobao_replay">
+      <g clip-path="url(#si_taobao_rim)">
+        <path fill="#ff602b" d="M1 1h22v22H1Z"/>
+        <g class="si_taobao_play si_taobao_wave">
+          <g class="si_taobao_replay">
+            <path fill="#ffc647" d="M7 25c3.75-5.36 8.35-2.76 12.04-6.04 2.36-2.1 2.03-4.1 6.96-4.93V26H7Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#fff">
+        <g class="si_taobao_play si_taobao_top">
+          <g class="si_taobao_replay">
+            <circle cx="5.95" cy="6.32" r="1.22"/>
+          </g>
+        </g>
+        <g class="si_taobao_play si_taobao_middle">
+          <g class="si_taobao_replay">
+            <path d="M4.85 9.22c1.04-.28 2.6 1.2 2.57 2.21-.02.52-.5.78-1.01.53-1.05-.54-2.22-.5-2.35-1.55-.07-.54.23-1.04.79-1.19Z"/>
+          </g>
+        </g>
+        <g class="si_taobao_play si_taobao_bottom">
+          <g class="si_taobao_replay">
+            <path d="M4.42 15.77c.98-.7 1.63-1.36 2.32-2.13.51-.57 1.08-.24.97.47-.2 1.32-1.07 3.11-1.99 3.81-1.32 1.01-2.73-1.12-1.3-2.15Z"/>
+          </g>
+        </g>
+        <path d="M10.15 4.87c.51-1.33 2.55-.61 1.92.79-.71 1.56-1.82 2.88-2.87 3.63-.81.58-1.65-.44-1.01-1.18.88-1.01 1.53-2.12 1.96-3.24Z"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="round">
+        <g class="si_taobao_play si_taobao_hook">
+          <g class="si_taobao_replay">
+            <path pathLength="100" stroke-width="1.89" d="M10.84 6.47c1.78-.37 3.64-.74 5.14-.74 2.72 0 3.54 1.5 3.54 4.82 0 6.2-.61 8.99-4.89 8.32"/>
+          </g>
+        </g>
+        <g class="si_taobao_play si_taobao_bowl">
+          <g class="si_taobao_replay">
+            <path stroke-width="1.44" d="M11.73 8.93q-.49.9-1.44 1.61m.98-.77q2.39-.23 4.51-.23M9.81 12.47q3.1-.19 6.27-.19"/>
+            <path stroke-width="1.73" d="M13.18 9.74v6.1"/>
+            <path stroke-width="1.54" d="M9.88 15.14c0 .92.42 1.13 1.58 1.13q2.49 0 4.39-.79m-.23-.59.49 1.28"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
