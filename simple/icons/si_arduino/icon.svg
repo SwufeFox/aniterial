@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_arduino" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#00898C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_arduino_loop { transform-origin: 12px 12px; --motion: si_arduino_spring }
+    .si_arduino_charge { --motion: si_arduino_pulse; --ease: linear }
+    .si_arduino_minus { transform-origin: 6.8px 12px; --motion: si_arduino_send }
+    .si_arduino_plus { transform-origin: 17.2px 12px; --motion: si_arduino_receive }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_arduino_start, svg.si_arduino:hover .si_arduino_again {
+        animation: var(--motion) .8s var(--ease, ease-in-out);
+      }
+    }
+    @keyframes si_arduino_spring {
+      0%, 97%, 100% { transform: scale(1) }
+      12% { transform: scale(.95, 1.065) }
+      30% { transform: scale(1.04, .94) }
+      48% { transform: scale(.975, 1.055) }
+      64% { transform: scale(1.025, .97) }
+      80% { transform: scale(.993, 1.014) }
+    }
+    @keyframes si_arduino_pulse {
+      0%, 6% { stroke-dashoffset: 18 }
+      69%, 100% { stroke-dashoffset: -104 }
+    }
+    @keyframes si_arduino_send {
+      0%, 10%, 60%, 100% { transform: scale(1); stroke: #00898C }
+      19% { transform: scale(.74, 1.22) rotate(-9deg) }
+      29% { transform: scale(1.115, .93) rotate(6deg); stroke: #1BC592 }
+      43% { transform: scale(.96, 1.05) rotate(-3deg) }
+    }
+    @keyframes si_arduino_receive {
+      0%, 51%, 97%, 100% { transform: scale(1); stroke: #00898C }
+      60% { transform: rotate(-14deg) scale(.84, .78) }
+      71% { transform: rotate(13deg) scale(1.11); stroke: #1BC592 }
+      83% { transform: rotate(-5deg) scale(.965) }
+    }
+  </style>
+  <g class="si_arduino_loop si_arduino_start">
+    <g class="si_arduino_loop si_arduino_again">
+      <path d="M6.8 16.35A4.35 4.35 0 0 1 6.8 7.65C9.1 7.65 10.62 9.64 12 12S14.9 16.35 17.2 16.35A4.35 4.35 0 0 0 17.2 7.65"/>
+      <path stroke="#1BC592" d="M6.8 16.35C9.1 16.35 10.62 14.36 12 12S14.9 7.65 17.2 7.65"/>
+      <g stroke="#A2FFDE" stroke-width="1.65" stroke-dashoffset="18">
+        <g class="si_arduino_charge si_arduino_start">
+          <g class="si_arduino_charge si_arduino_again">
+            <path pathLength="100" stroke-dasharray="12 130" d="M2.45 12A4.35 4.35 0 0 0 6.8 16.35C9.1 16.35 10.62 14.36 12 12S14.9 7.65 17.2 7.65A4.35 4.35 0 0 1 21.55 12"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_arduino_minus si_arduino_start" stroke-width="1.4">
+        <g class="si_arduino_minus si_arduino_again">
+          <path d="M5.75 12h2.1"/>
+        </g>
+      </g>
+      <g class="si_arduino_plus si_arduino_start" stroke-width="1.4">
+        <g class="si_arduino_plus si_arduino_again">
+          <path d="M16.15 12h2.1M17.2 10.95v2.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
