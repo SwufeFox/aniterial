@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_builtbybit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_builtbybit_lock {
+      0% { transform: translate(-1.7px,1.7px) rotate(-9deg) scale(.62,.68) }
+      13% { transform: translate(-1.82px,1.95px) rotate(-11deg) scale(.6,.61) }
+      34% { transform: translate(.12px,-.08px) scale(.965,1.055) }
+      48% { transform: translate(-.55px,.32px) rotate(-2deg) scale(1.02,.95) }
+      62% { transform: translate(.03px,0) scale(.99,1.01) }
+      76% { transform: translate(-.06px,.16px) scale(1,.984) }
+      92%,100% { transform: none }
+    }
+    @keyframes si_builtbybit_cap {
+      0% { transform: translateY(-.42px) scale(.68,.62) }
+      16% { transform: translateY(-.46px) scale(.77,.54) }
+      42% { transform: translateY(.62px) scale(1.024,.91) }
+      58% { transform: translateY(-.53px) scale(.97,1.037) }
+      74% { transform: translateY(.17px) scale(1.008,.98) }
+      88% { transform: translateY(-.08px) }
+      100% { transform: none }
+    }
+    @keyframes si_builtbybit_flash {
+      0%,54% { transform: translate(-.92px,.51px) scale(.2); opacity: 0 }
+      69% { transform: translate(.54px,-.3px) scale(1.19); opacity: 1 }
+      82% { transform: translate(-.15px,.08px) scale(.88) }
+      94%,100% { transform: none; opacity: 1 }
+    }
+    .si_builtbybit_wall { --si_builtbybit_motion: si_builtbybit_lock 680ms; transform-origin: 6.62px 15.5px }
+    .si_builtbybit_right { --si_builtbybit_motion: si_builtbybit_lock 680ms 95ms }
+    .si_builtbybit_roof { --si_builtbybit_motion: si_builtbybit_cap 540ms 210ms; transform-origin: 12px 1.4px }
+    .si_builtbybit_glint { --si_builtbybit_motion: si_builtbybit_flash 800ms; transform-origin: 7.3px 5.8px }
+    .si_builtbybit_play { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_builtbybit_start, svg.si_builtbybit:hover .si_builtbybit_play {
+        animation: var(--si_builtbybit_motion) cubic-bezier(.35,0,.25,1) backwards;
+      }
+    }
+  </style>
+  <g class="si_builtbybit_start si_builtbybit_wall">
+    <g class="si_builtbybit_play">
+      <path fill="#319FFF" d="M2.06 9.36Q2.06 8.36 2.97 8.84L6.87 10.89Q7.42 11.18 7.42 11.8V14.28Q7.42 14.94 8 15.26L10.65 16.73Q11.18 17.02 11.18 17.64V21.96Q11.18 22.96 10.28 22.46L3.16 18.53Q2.06 17.92 2.06 16.66Z"/>
+    </g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_builtbybit_start si_builtbybit_wall si_builtbybit_right">
+      <g class="si_builtbybit_play">
+        <path fill="#1679EA" d="M2.06 9.36Q2.06 8.36 2.97 8.84L6.87 10.89Q7.42 11.18 7.42 11.8V14.28Q7.42 14.94 8 15.26L10.65 16.73Q11.18 17.02 11.18 17.64V21.96Q11.18 22.96 10.28 22.46L3.16 18.53Q2.06 17.92 2.06 16.66Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_builtbybit_start si_builtbybit_roof">
+    <g class="si_builtbybit_play">
+      <path fill="#60CDFB" d="M10.95 1.69Q12 1.1 13.05 1.69L21.12 6.1Q21.96 6.56 21.11 7L17.09 9.09Q16.58 9.35 16.07 9.06L12.55 7.08Q12 6.77 11.45 7.08L7.93 9.06Q7.42 9.35 6.91 9.09L2.89 7Q2.04 6.56 2.88 6.1Z"/>
+      <g class="si_builtbybit_start si_builtbybit_glint">
+        <g class="si_builtbybit_play">
+          <path d="M6.12 6.45 8.48 5.15" stroke="white" stroke-width="1.35" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
