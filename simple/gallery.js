@@ -350,5 +350,6 @@ const simpleIcons = {
 "si_auchan":{"title":"Auchan","slug":"auchan","hex":"D6180B","source":"https://www.auchan.fr","group":1,"jelly":"Checkpoint"},
 "si_audacity":{"title":"Audacity","slug":"audacity","hex":"0000CC","source":"https://github.com/audacity/audacity/blob/c818449c69193f5311b430fbf600d8d6cbe49047/images/audacity.svg","group":5,"jelly":"Connect"},
 "si_audi":{"title":"Audi","slug":"audi","hex":"BB0A30","source":"https://www.audi.com/ci/en/intro/basics/rings.html","guidelines":"https://www.audi.com/ci/en/intro/basics/rings.html","group":1,"jelly":"Link"},
-"si_audible":{"title":"Audible","slug":"audible","hex":"F8991C","source":"https://commons.wikimedia.org/wiki/File:Audible_logo.svg","group":2,"jelly":"History"}
+"si_audible":{"title":"Audible","slug":"audible","hex":"F8991C","source":"https://commons.wikimedia.org/wiki/File:Audible_logo.svg","group":2,"jelly":"History"},
+"si_audiotechnica":{"title":"Audio-Technica","slug":"audiotechnica","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Audio-technica.svg","group":8,"jelly":"Code"}
 }

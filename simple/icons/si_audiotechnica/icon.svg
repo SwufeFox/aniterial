@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_audiotechnica" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#694FE8" stroke-linejoin="round" stroke-linecap="round">
+  <style>
+    .si_audiotechnica g { transform-origin: 12px 12px }
+    .si_audiotechnica .si_audiotechnica_needle, .si_audiotechnica_needle > g { transform-origin: 14px 10.4px }
+    .si_audiotechnica_rim, svg.si_audiotechnica:hover .si_audiotechnica_rim > g {
+      animation: si_audiotechnica_pulse .8s ease-in-out;
+    }
+    .si_audiotechnica_glint, svg.si_audiotechnica:hover .si_audiotechnica_glint > g {
+      animation: si_audiotechnica_spin .8s cubic-bezier(.4,0,.25,1);
+    }
+    .si_audiotechnica_mark, svg.si_audiotechnica:hover .si_audiotechnica_mark > g {
+      animation: si_audiotechnica_beat .8s ease-in-out;
+    }
+    .si_audiotechnica_needle, svg.si_audiotechnica:hover .si_audiotechnica_needle > g {
+      animation: si_audiotechnica_pluck .8s ease-in-out;
+    }
+    @keyframes si_audiotechnica_pulse {
+      0%, 9%, 100% { transform: scale(1) }
+      21% { transform: scale(1.025,.945) }
+      39% { transform: scale(1.04) }
+      56% { transform: scale(.985,.973) }
+      72% { transform: scale(1.016) }
+      87% { transform: scale(.995) }
+    }
+    @keyframes si_audiotechnica_spin {
+      0% { transform: rotate(0deg) }
+      14% { transform: rotate(-18deg) }
+      70% { transform: rotate(377deg) }
+      86% { transform: rotate(355deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes si_audiotechnica_beat {
+      0%, 100% { transform: scale(1) }
+      16% { transform: scale(1.05,.77) }
+      34% { transform: scale(.925,1.05) }
+      50% { transform: scale(1.025,.895) }
+      66% { transform: scale(.98,1.02) }
+      81% { transform: scale(1.01,.97) }
+    }
+    @keyframes si_audiotechnica_pluck {
+      0%, 14%, 100% { transform: skewX(0deg) }
+      29% { transform: skewX(-10deg) }
+      43% { transform: skewX(6deg) }
+      59% { transform: skewX(-4deg) }
+      75% { transform: skewX(2deg) }
+      88% { transform: skewX(-1deg) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_audiotechnica g { animation: none !important }
+    }
+  </style>
+  <rect width="24" height="24" stroke="none" fill="transparent"/>
+  <g class="si_audiotechnica_rim" stroke-width="1.7">
+    <g>
+      <circle cx="12" cy="12" r="9.65"/>
+      <g class="si_audiotechnica_glint" stroke="#987BFF">
+        <g>
+          <path d="M13.5 2.47A9.65 9.65 0 0 1 18.82 5.18"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_audiotechnica_mark" stroke-width="1.6">
+    <g>
+      <g class="si_audiotechnica_needle" stroke="#987BFF">
+        <g>
+          <path d="M14 10.4 11.23 16.75"/>
+        </g>
+      </g>
+      <path d="M12 5.5 16.55 16.75H7.45Z"/>
+    </g>
+  </g>
+</svg>
