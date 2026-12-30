@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_airserbia">
+  <style>
+    .si_airserbia_lift,.si_airserbia_lift>g {transform-origin:12px 12px}
+    .si_airserbia_wing,.si_airserbia_wing>g {transform-origin:9px 12.2px}
+    .si_airserbia_tail,.si_airserbia_tail>g {transform-origin:12px 12.2px}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_airserbia_lift,svg.si_airserbia:hover .si_airserbia_lift>g {animation:si_airserbia_lift .8s ease-in-out}
+      .si_airserbia_wing,svg.si_airserbia:hover .si_airserbia_wing>g {animation:si_airserbia_spread .8s ease-in-out}
+      .si_airserbia_tail,svg.si_airserbia:hover .si_airserbia_tail>g {animation:si_airserbia_trail .8s ease-in-out}
+    }
+    @keyframes si_airserbia_lift {
+      0%,94%,100% {transform:none}
+      19% {transform:translateY(.55px) scale(.99,.91)}
+      46% {transform:translateY(-1px) scale(1,1.05)}
+      68% {transform:translateY(.24px) scale(1,.98)}
+      82% {transform:translateY(-.1px)}
+    }
+    @keyframes si_airserbia_spread {
+      0%,91%,100% {transform:none}
+      16% {transform:rotate(-8deg) scale(.85,.96)}
+      37% {transform:rotate(13deg) scale(1.13,1.04)}
+      61% {transform:rotate(-5deg) scale(.97,.97)}
+      77% {transform:rotate(2deg) scale(1.02,1)}
+    }
+    @keyframes si_airserbia_trail {
+      0%,23%,96%,100% {transform:none}
+      42% {transform:scale(1.04,.86)}
+      61% {transform:scale(.97,1.13)}
+      80% {transform:scale(1.01,.97)}
+    }
+  </style>
+  <defs>
+    <path id="si_airserbia_loop" d="M9 12.2C7.34 10.3 5.05 7.38 2.39 10.51C3.72 12.68 6.55 13.22 9 12.2Z" fill="none" stroke="#249BFC" stroke-width="1.6" stroke-linejoin="round"/>
+    <path id="si_airserbia_eagle" d="M17.46 6.43Q17.6 5.03 16.2 4.83Q15.87 4.14 15.09 4.14H14.4C13.48 4.14 13.04 4.8 13.04 5.68V6.03C13.04 7.02 12.6 7.65 12 8.2L8.34 11.58C7.11 12.72 6.28 14.16 4.92 14.73C4.48 14.91 4.52 15.36 4.93 15.55C6.6 16.31 8.23 14.15 9.57 12.85L13.37 9.45C14.47 8.47 15.05 7.74 15.18 6.45Q15.23 5.99 15.85 6.03Q16.52 6.07 16.96 6.56Q17.38 6.94 17.46 6.43Z"/>
+    <path id="si_airserbia_streamer" d="M8.37 12.75A.84.84 0 0 1 9.63 11.65L13.78 16.4C14.64 17.39 14.54 18.68 13.95 19.65Q13.66 20.1 13.44 19.63C13.18 18.69 12.9 18.04 12.4 17.46Z"/>
+  </defs>
+  <g class="si_airserbia_lift">
+    <g>
+      <g class="si_airserbia_wing">
+        <g><use href="#si_airserbia_loop"/></g>
+      </g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <g class="si_airserbia_wing">
+          <g><use href="#si_airserbia_loop"/></g>
+        </g>
+      </g>
+      <use href="#si_airserbia_eagle" transform="translate(24 0) scale(-1 1)" fill="#2357DB"/>
+      <use href="#si_airserbia_eagle" fill="#286AF1"/>
+      <g class="si_airserbia_tail">
+        <g>
+          <use href="#si_airserbia_streamer" fill="#2786F5"/>
+          <use href="#si_airserbia_streamer" transform="translate(24 0) scale(-1 1)" fill="#249BFC"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

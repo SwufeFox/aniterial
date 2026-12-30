@@ -175,5 +175,6 @@ const simpleIcons = {
 "si_aircanada":{"title":"Air Canada","slug":"aircanada","hex":"F01428","source":"https://www.aircanada.com","group":1,"jelly":"Group"},
 "si_airchina":{"title":"Air China","slug":"airchina","hex":"E30E17","source":"https://www.airchina.com.cn/en/investor_relations","group":1,"jelly":"Voice"},
 "si_airfrance":{"title":"Air France","slug":"airfrance","hex":"002157","source":"https://www.airfrance.fr","group":5,"jelly":"Send"},
-"si_airindia":{"title":"Air India","slug":"airindia","hex":"DA0E29","source":"https://www.airindia.com","group":1,"jelly":"Flame"}
+"si_airindia":{"title":"Air India","slug":"airindia","hex":"DA0E29","source":"https://www.airindia.com","group":1,"jelly":"Flame"},
+"si_airserbia":{"title":"Air Serbia","slug":"airserbia","hex":"0E203F","source":"https://www.airserbia.com","group":5,"jelly":"Send"}
 }
