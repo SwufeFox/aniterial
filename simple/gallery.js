@@ -136,5 +136,6 @@ const simpleIcons = {
 "si_accuweather":{"title":"AccuWeather","slug":"accuweather","hex":"FF6600","source":"https://accuweather.com","group":2,"jelly":"Flame"},
 "si_acer":{"title":"Acer","slug":"acer","hex":"83B81A","source":"https://www.acer.com","group":4,"jelly":"Sprout"},
 "si_acm":{"title":"ACM","slug":"acm","hex":"0085CA","source":"https://identitystandards.acm.org","group":5,"jelly":"Connect"},
-"si_acode":{"title":"Acode","slug":"acode","hex":"3499FE","source":"https://github.com/Acode-Foundation/acode.app/blob/b54aa548716a029871249cc5c3ad9ca0657aa734/client/res/logo.svg","group":5,"jelly":"Monitor"}
+"si_acode":{"title":"Acode","slug":"acode","hex":"3499FE","source":"https://github.com/Acode-Foundation/acode.app/blob/b54aa548716a029871249cc5c3ad9ca0657aa734/client/res/logo.svg","group":5,"jelly":"Monitor"},
+"si_actigraph":{"title":"ActiGraph","slug":"actigraph","hex":"3A4259","source":"https://theactigraph.com","group":5,"jelly":"Activity"}
 }
