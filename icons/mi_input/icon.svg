@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_input" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_input_receive {
+      0%, 16%, 96%, 100% { transform: none }
+      34% { transform: translateX(-.22px) scale(.976,1.065) }
+      52% { transform: translateX(.48px) scale(1.026,.95) }
+      70% { transform: translateX(-.18px) scale(.986,1.026) }
+      84% { transform: translateX(.07px) scale(1.006,.99) }
+    }
+    @keyframes mi_input_enter {
+      0%, 94%, 100% { transform: none }
+      19% { transform: translateX(-.42px) scale(.81,1.08) }
+      42% { transform: translateX(2.36px) scale(1.026,.91) }
+      52% { transform: translateX(2.7px) scale(.95,1.05) }
+      67% { transform: translateX(-.28px) scale(.984,1.01) }
+      81% { transform: translateX(.36px) scale(.994,.99) }
+    }
+    @keyframes mi_input_follow {
+      0%, 19%, 93%, 100% { transform: none }
+      42% { transform: scaleX(1.2) }
+      52% { transform: scaleX(.87) }
+      67% { transform: scaleX(1.024) }
+      81% { transform: scaleX(.982) }
+    }
+    .mi_input_frame { transform-origin: 12px 12px; --mi_input_motion: mi_input_receive }
+    .mi_input_arrow { transform-origin: 1.5px 12px; --mi_input_motion: mi_input_enter }
+    .mi_input_shaft { transform-origin: 10.6px 12px; --mi_input_motion: mi_input_follow }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.mi_input .mi_input_start, svg.mi_input:hover .mi_input_replay {
+        animation: var(--mi_input_motion) .8s cubic-bezier(.38,0,.25,1)
+      }
+      svg.mi_input:hover .mi_input_start { animation-delay: -.8s }
+    }
+  </style>
+  <g class="mi_input_frame mi_input_start">
+    <g class="mi_input_frame mi_input_replay">
+      <path d="M2.7 7.65V6.9a2.2 2.2 0 0 1 2.2-2.2h14.2a2.2 2.2 0 0 1 2.2 2.2v10.2a2.2 2.2 0 0 1-2.2 2.2H4.9a2.2 2.2 0 0 1-2.2-2.2v-.75" fill="none" stroke="#107DF5" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="mi_input_arrow mi_input_start" fill="#339CFF">
+    <g class="mi_input_arrow mi_input_replay">
+      <g class="mi_input_shaft mi_input_start">
+        <g class="mi_input_shaft mi_input_replay">
+          <rect x="1.5" y="10.8" width="11" height="2.4" rx="1.2"/>
+        </g>
+      </g>
+      <path d="M10.6 9.35c0-.87 1.03-1.33 1.68-.75l3 2.65a1 1 0 0 1 0 1.5l-3 2.65c-.65.58-1.68.12-1.68-.75Z"/>
+    </g>
+  </g>
+</svg>

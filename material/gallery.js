@@ -2137,5 +2137,6 @@ const gallery = {
   "mi_disabled_visible": [1, "disabled_visible"],
   "mi_start": [1, "start"],
   "mi_straight": [1, "straight"],
-  "mi_import_export": [1, "import_export"]
+  "mi_import_export": [1, "import_export"],
+  "mi_input": [1, "input"]
 }
