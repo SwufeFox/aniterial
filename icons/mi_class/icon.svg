@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_class" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_class_book, .mi_class_bookReplay { transform-origin: 12px 12px }
+    .mi_class_ribbon, .mi_class_ribbonReplay { transform-origin: 8.625px 3.875px }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_class_book, svg.mi_class:hover .mi_class_bookReplay {
+        animation: mi_class_land .8s cubic-bezier(.28,.04,.24,1);
+      }
+      .mi_class_ribbon, svg.mi_class:hover .mi_class_ribbonReplay {
+        animation: mi_class_mark .8s ease-in-out;
+      }
+    }
+    @keyframes mi_class_land {
+      0%   { transform: translate(-1.1px,-1.65px) rotate(-11deg) scale(.69,.74) }
+      21%  { transform: translate(.2px,.58px) rotate(2deg) scale(1.08,.93) }
+      35%  { transform: translate(0,-.16px) rotate(-1deg) scale(.976,1.043) }
+      49%  { transform: translate(0,.3px) rotate(.65deg) scale(1.027,.97) }
+      64%  { transform: translate(0,-.08px) rotate(-.3deg) scale(.99,1.009) }
+      80%, 100% { transform: none }
+    }
+    @keyframes mi_class_mark {
+      0%, 19% { transform: translateY(-8.8px) skewX(-7deg) scale(.96,1) }
+      46% { transform: translateY(0) skewX(7deg) scale(.945,1.23) }
+      62% { transform: translateY(-.12px) skewX(-5deg) scale(1.04,.89) }
+      76% { transform: translateY(0) skewX(2.4deg) scale(.985,1.046) }
+      88% { transform: translateY(0) skewX(-.8deg) scale(1.005,.987) }
+      97%, 100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="mi_class_slot">
+      <rect x="4" y="3.75" width="16" height="16"/>
+    </clipPath>
+  </defs>
+  <g class="mi_class_book">
+    <g class="mi_class_bookReplay">
+      <path fill="#339CFF" d="M7.25 1.75h9.5c2.32 0 3.5 1.18 3.5 3.5v13.5c0 2.32-1.18 3.5-3.5 3.5h-9.5c-2.32 0-3.5-1.18-3.5-3.5V5.25c0-2.32 1.18-3.5 3.5-3.5Z"/>
+      <g clip-path="url(#mi_class_slot)">
+        <g class="mi_class_ribbon">
+          <g class="mi_class_ribbonReplay">
+            <path fill="#FFF" d="M6 4.5q0-.625.625-.625h4q.625 0 .625.625v7.21c0 .5-.54.75-.93.45l-1.35-1.03q-.345-.27-.69 0l-1.35 1.03c-.39.3-.93.05-.93-.45Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
