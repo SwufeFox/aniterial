@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_deno" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_deno_shell { transform-origin: 12px 12px }
+    .si_deno_cursor { transform-origin: 17px 15.7px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_deno > .si_deno_shell,
+      svg.si_deno:hover .si_deno_shell > .si_deno_shell {
+        animation: si_deno_press .8s ease-in-out;
+      }
+      .si_deno_ink,
+      svg.si_deno:hover .si_deno_ink > g {
+        animation: si_deno_draw .8s linear;
+      }
+      .si_deno_prompt,
+      svg.si_deno:hover .si_deno_prompt > g {
+        animation: si_deno_blink .8s ease-in-out;
+      }
+    }
+    @keyframes si_deno_press {
+      0% { transform: scale(.9,.92) }
+      13% { transform: scale(1.035,.88) }
+      31% { transform: scale(.96,1.04) }
+      54% { transform: scale(1.035,.96) }
+      71% { transform: scale(.985,1.018) }
+      91%,100% { transform: scale(1) }
+    }
+    @keyframes si_deno_draw {
+      0%,5% { stroke-dashoffset: 106; opacity: 0 }
+      11% { stroke-dashoffset: 96; opacity: 1 }
+      24% { stroke-dashoffset: 67 }
+      44% { stroke-dashoffset: 17 }
+      56%,100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_deno_blink {
+      0%,45% { transform: scale(.25,.12); opacity: 0 }
+      61% { transform: scale(1.09,1.18); opacity: 1 }
+      69% { transform: scale(1,.92); opacity: 1 }
+      78% { transform: scale(.9,.16); opacity: 0 }
+      89% { transform: scale(1.04,1.12); opacity: 1 }
+      97%,100% { transform: scale(1); opacity: 1 }
+    }
+  </style>
+  <g class="si_deno_shell">
+    <g class="si_deno_shell">
+      <circle cx="12" cy="12" r="10.4" fill="#9975ff"/>
+      <ellipse cx="12" cy="11.44" rx="10.42" ry="9.88" fill="#3019aa"/>
+      <g class="si_deno_ink">
+        <g>
+          <path d="M6.75 15.5V7.7H9.15a3.9 3.9 0 0 1 0 7.8Z" pathLength="100" fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104 110"/>
+        </g>
+      </g>
+      <g class="si_deno_prompt si_deno_cursor">
+        <g class="si_deno_cursor">
+          <path d="M15.8 15.7h2.4" stroke="#15e8f6" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

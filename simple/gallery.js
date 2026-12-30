@@ -55,5 +55,6 @@ const simpleIcons = {
 "si_paypal":{"title":"PayPal","slug":"paypal","hex":"002991","source":"https://www.paypal.com/us","guidelines":"https://newsroom.paypal-corp.com/media-resources","group":5,"jelly":"Connect"},
 "si_alipay":{"title":"Alipay","slug":"alipay","hex":"1677FF","source":"https://global.alipay.com/docs/ac/website_hk/design","guidelines":"https://global.alipay.com/docs/ac/website_hk/design","group":5,"jelly":"Monitor"},
 "si_anthropic":{"title":"Anthropic","slug":"anthropic","hex":"191919","source":"https://www.anthropic.com","group":8,"jelly":"Board"},
-"si_claude":{"title":"Claude","slug":"claude","hex":"D97757","source":"https://claude.ai","group":2,"jelly":"Flame"}
+"si_claude":{"title":"Claude","slug":"claude","hex":"D97757","source":"https://claude.ai","group":2,"jelly":"Flame"},
+"si_deno":{"title":"Deno","slug":"deno","hex":"000000","source":"https://github.com/denoland/docs/blob/5dee713844c7447f80acd4093caa9d350d80bf36/static/img/logo.svg","guidelines":"https://deno.com/brand","license":{"type":"MIT"},"group":8,"jelly":"Code"}
 }
