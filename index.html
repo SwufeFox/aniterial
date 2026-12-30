@@ -133,11 +133,11 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 #brandInfo a{padding:5px 0;color:var(--blue);white-space:normal;overflow-wrap:anywhere}
 #brandInfo a:hover{text-decoration:underline}
 #brandInfo small{flex-basis:100%;font-size:12px}
-#starPrompt{margin:auto;width:min(428px,calc(100vw - 32px));padding:30px 28px 28px;text-align:center;box-shadow:0 12px 48px #0d203429;overscroll-behavior:contain}
+#starPrompt{margin:auto;width:min(428px,calc(100vw - 32px));padding:30px 28px 28px;text-align:center;box-shadow:0 12px 48px #0d203429;overscroll-behavior:contain;overflow-wrap:anywhere}
 #starPrompt::backdrop{background:#10182959;backdrop-filter:blur(4px)}
-#starClose{position:absolute;top:12px;right:12px}
+#starClose{position:absolute;top:12px;right:12px;z-index:1}
 #starClose img{width:20px;height:20px}
-.star-art{position:relative;display:grid;place-items:center;width:176px;margin:0 auto 12px}
+.star-art{position:relative;display:grid;place-items:center;width:min(100%,176px);margin:0 auto 12px;pointer-events:none}
 .star-art img{width:88px;height:88px}
 .star-art:before,.star-art:after{position:absolute;content:"";width:10px;height:10px}
 .star-art:before{left:22px;top:15px;border-radius:50%;background:#4285ff;box-shadow:116px 50px 0 -1px #06bd8c}
@@ -148,16 +148,19 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 .star-choice input{margin:0;width:17px;height:17px;accent-color:var(--blue)}
 #starNotice{margin:0;color:var(--muted);font-size:13px;text-wrap:balance}
 #starNotice:not(:empty){margin:-10px 0 16px}
-.star-actions{display:flex;gap:10px}
-.star-actions>*{min-height:46px;font-size:15px;font-weight:550}
-#starSkip{flex:1;background:var(--wash);color:var(--on)}
+.star-actions{display:flex;flex-wrap:wrap;gap:10px}
+.star-actions>*{min-height:46px;font-size:15px;font-weight:550;white-space:normal;text-wrap:balance}
+#starSkip{flex:1;min-width:min(100%,5.8em);background:var(--wash);color:var(--on)}
 #starSkip:hover{background:var(--selected)}
-#starLink{flex:1.4;gap:6px;background:var(--blue);color:var(--bg)}
+#starLink{flex:1.4;min-width:min(100%,10.8em);gap:6px;background:var(--blue);color:var(--bg)}
 #starLink:hover{filter:brightness(1.09)}
 @media(max-width:400px){
  #starPrompt{padding:24px 18px 20px}
  #starTitle{font-size:21px}
  .star-actions>*{padding:10px 8px;font-size:14px}
+}
+@media(max-width:300px){
+ .star-art:before,.star-art:after{display:none}
 }
 @media(max-height:410px){
  #starPrompt{padding-block:16px}
