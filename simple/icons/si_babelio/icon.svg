@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_babelio" width="128" height="128" viewBox="0 0 24 24" fill="#FBB91E">
+  <style>
+    .si_babelio_base { --si_babelio_pin: 3.7px 22.45px; --si_babelio_lag: 0ms }
+    .si_babelio_middle { --si_babelio_pin: 6.6px 17.15px; --si_babelio_lag: 120ms }
+    .si_babelio_tip { --si_babelio_pin: 9.4px 10.92px; --si_babelio_lag: 240ms; --si_babelio_lift: 1.045 }
+    .si_babelio_page, .si_babelio_page > g { transform-origin: var(--si_babelio_pin) }
+    .si_babelio_rim { fill: none; stroke: #FFE69C; stroke-width: 1.14; stroke-linecap: round; stroke-dasharray: 1.1 1.1 }
+    @keyframes si_babelio_turn {
+      0%, 100% { transform: skewX(0deg) scale(1) }
+      13% { transform: skewX(-1deg) scale(1.03,.94) }
+      36% { transform: skewX(9deg) scale(.61,.48) }
+      62% { transform: skewX(-1deg) scale(1.032,var(--si_babelio_lift,1.014)) }
+      79% { transform: skewX(1deg) scale(.982,.952) }
+      91% { transform: skewX(0deg) scale(1.005,1.01) }
+    }
+    @keyframes si_babelio_glint {
+      0%, 13%, 78%, 100% { stroke-dashoffset: 0 }
+      36% { stroke-dashoffset: .92 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_babelio_page, svg.si_babelio:hover .si_babelio_page > g {
+        animation: si_babelio_turn 560ms cubic-bezier(.35,0,.25,1) var(--si_babelio_lag)
+      }
+      .si_babelio_rim, svg.si_babelio:hover .si_babelio_rim > path {
+        animation: si_babelio_glint 560ms ease-in-out var(--si_babelio_lag)
+      }
+    }
+  </style>
+  <g class="si_babelio_page si_babelio_base">
+    <g>
+      <path d="M2.8 20.13C2.8 19.55 3.14 19.19 3.72 19.16C9.69 18.92 15.28 17.42 19.98 14.82C20.58 14.49 21.2 14.82 21.2 15.53V21.41Q21.2 22.45 20.16 22.45H3.84Q2.8 22.45 2.8 21.41Z"/>
+      <g class="si_babelio_rim">
+        <path pathLength="1" d="M4.38 20.57C10.1 20.25 15.18 18.9 19.62 16.69"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_babelio_page si_babelio_middle">
+    <g>
+      <path d="M5.8 14.36C5.8 13.74 6.03 13.45 6.63 13.34C11.03 12.55 14.37 10.64 17.01 8.07C17.5 7.59 18.2 7.85 18.2 8.58V13C18.2 13.55 17.97 13.83 17.49 14.05C14.34 15.56 10.68 16.63 6.78 17.14C6.15 17.22 5.8 16.91 5.8 16.3Z"/>
+      <g class="si_babelio_rim">
+        <path pathLength="1" d="M7.35 14.72C10.8 14.02 14.13 12.53 16.63 10.59"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_babelio_page si_babelio_tip">
+    <g>
+      <path d="M8.65 7.96C8.65 7.46 8.81 7.21 9.25 6.96C11.62 5.66 13.06 3.98 14.15 1.94C14.47 1.33 15.31 1.52 15.31 2.19V7.03C15.31 7.45 15.15 7.74 14.81 8.02C13.46 9.14 11.56 10.18 9.65 10.85C9.12 11.04 8.65 10.72 8.65 10.15Z"/>
+      <g class="si_babelio_rim">
+        <path pathLength="1" d="M10.13 8.25C11.58 7.51 12.86 6.42 13.82 5.16"/>
+      </g>
+    </g>
+  </g>
+</svg>

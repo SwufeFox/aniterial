@@ -384,5 +384,6 @@ const simpleIcons = {
 "si_axisbank":{"title":"Axis Bank","slug":"axisbank","hex":"971A4D","source":"https://www.axisbank.com/shareholders-corner/shareholders-information/annual-reports","group":7,"jelly":"Like"},
 "si_bandrautomation":{"title":"B&R Automation","slug":"bandrautomation","hex":"FF8800","source":"https://www.br-automation.com","group":2,"jelly":"Priority"},
 "si_b4x":{"title":"B4X","slug":"b4x","hex":"14AECB","source":"https://www.b4x.com/android/forum/threads/b4x-svg-icon-for-simpleicons-library.163853/#post-1004900","group":5,"jelly":"Link"},
-"si_babel":{"title":"Babel","slug":"babel","hex":"F9DC3E","source":"https://github.com/babel/website/blob/93330158b6ecca1ab88d3be8dbf661f5c2da6c76/website/static/img/babel-black.svg","group":3,"jelly":"Edit"}
+"si_babel":{"title":"Babel","slug":"babel","hex":"F9DC3E","source":"https://github.com/babel/website/blob/93330158b6ecca1ab88d3be8dbf661f5c2da6c76/website/static/img/babel-black.svg","group":3,"jelly":"Edit"},
+"si_babelio":{"title":"Babelio","slug":"babelio","hex":"FBB91E","source":"https://www.babelio.com","group":3,"jelly":"Folder"}
 }
