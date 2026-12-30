@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_circuitverse" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_circuitverse_pins { --motion: si_circuitverse_launch 390ms ease-in-out }
+    .si_circuitverse_in { --motion: si_circuitverse_pulse 280ms linear 85ms }
+    .si_circuitverse_world { --motion: si_circuitverse_receive 460ms ease-in-out 285ms }
+    .si_circuitverse_out { --motion: si_circuitverse_pulse 300ms linear 270ms }
+    .si_circuitverse_bow { --motion: si_circuitverse_swing 440ms ease-in-out 360ms }
+    .si_circuitverse_in, .si_circuitverse_out {
+      stroke: #9affcf;
+      stroke-width: 1.12;
+      stroke-dasharray: 3 24;
+      stroke-dashoffset: 5;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_circuitverse_auto, svg.si_circuitverse:hover .si_circuitverse_auto > g {
+        transform-origin: 12px 12px;
+        animation: var(--motion);
+      }
+    }
+    @keyframes si_circuitverse_launch {
+      0%, 100% { transform: scale(1) }
+      23% { transform: scale(1.06, .982) }
+      53% { transform: scale(.86, 1.055) }
+      77% { transform: scale(1.032, .99) }
+    }
+    @keyframes si_circuitverse_pulse {
+      from { stroke-dashoffset: 5 }
+      to { stroke-dashoffset: -13 }
+    }
+    @keyframes si_circuitverse_receive {
+      0%, 100% { transform: scale(1) }
+      19% { transform: scale(.91, 1.05) }
+      44% { transform: scale(1.075, .948) }
+      68% { transform: scale(.971, 1.022) }
+      86% { transform: scale(1.01, .993) }
+    }
+    @keyframes si_circuitverse_swing {
+      0%, 100% { transform: scaleX(1) }
+      22% { transform: scaleX(.77) }
+      51% { transform: scaleX(1.15) }
+      76% { transform: scaleX(.948) }
+    }
+  </style>
+
+  <g class="si_circuitverse_auto si_circuitverse_pins" stroke="#18c48c" stroke-width="1.44">
+    <g>
+      <g id="si_circuitverse_wires">
+        <path pathLength="10" d="M6.85 3.95h1.34q.45 0 .77.32l1.36 1.36q.32.32.77.32H12"/>
+        <path pathLength="10" d="M4.25 7.85h3.14q.45 0 .77.32l.64.64q.32.32.77.32H12"/>
+        <path pathLength="10" d="M2.94 12H12"/>
+        <path pathLength="10" d="M4.25 16.15h3.14q.45 0 .77-.32l.64-.64q.32-.32.77-.32H12"/>
+        <path pathLength="10" d="M6.85 20.05h1.34q.45 0 .77-.32l1.36-1.36q.32-.32.77-.32H12"/>
+      </g>
+      <g fill="#18c48c" stroke="none">
+        <circle cx="6.85" cy="3.95" r="1.32"/>
+        <circle cx="4.25" cy="7.85" r="1.36"/>
+        <circle cx="2.94" cy="12" r="1.44"/>
+        <circle cx="4.25" cy="16.15" r="1.36"/>
+        <circle cx="6.85" cy="20.05" r="1.32"/>
+      </g>
+      <g class="si_circuitverse_auto si_circuitverse_in">
+        <g><use href="#si_circuitverse_wires"/></g>
+      </g>
+    </g>
+  </g>
+
+  <g class="si_circuitverse_auto si_circuitverse_world" stroke="#069f70" stroke-width="1.48">
+    <g>
+      <path d="M12 2.4a9.6 9.6 0 0 1 0 19.2" stroke-width="1.66"/>
+      <g class="si_circuitverse_auto si_circuitverse_bow">
+        <g><path d="M13.38 2.6C15.84 5.02 17.08 8.33 17.08 12s-1.24 6.98-3.7 9.4"/></g>
+      </g>
+      <g id="si_circuitverse_latitudes">
+        <path pathLength="10" d="M12 7.45h8.42"/>
+        <path pathLength="10" d="M12 12h9.6"/>
+        <path pathLength="10" d="M12 16.55h8.42"/>
+      </g>
+      <g class="si_circuitverse_auto si_circuitverse_out">
+        <g><use href="#si_circuitverse_latitudes"/></g>
+      </g>
+      <path d="M12 2.5v19" stroke="#18c48c" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

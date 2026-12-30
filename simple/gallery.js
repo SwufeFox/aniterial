@@ -614,5 +614,6 @@ const simpleIcons = {
 "si_cinnamon":{"title":"Cinnamon","slug":"cinnamon","hex":"DC682E","source":"https://projects.linuxmint.com/cinnamon","group":2,"jelly":"Send"},
 "si_cinny":{"title":"Cinny","slug":"cinny","hex":"000000","source":"https://cinny.in/assets/cinny.svg","group":8,"jelly":"Reply"},
 "si_circle":{"title":"Circle","slug":"circle","hex":"8669AE","source":"https://www.circle.com","group":6,"jelly":"Search"},
-"si_circleci":{"title":"CircleCI","slug":"circleci","hex":"343434","source":"https://circleci.com/press","group":8,"jelly":"Context"}
+"si_circleci":{"title":"CircleCI","slug":"circleci","hex":"343434","source":"https://circleci.com/press","group":8,"jelly":"Context"},
+"si_circuitverse":{"title":"CircuitVerse","slug":"circuitverse","hex":"42B883","source":"https://circuitverse.org","group":4,"jelly":"Activity"}
 }
