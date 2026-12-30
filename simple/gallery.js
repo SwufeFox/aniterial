@@ -43,5 +43,6 @@ const simpleIcons = {
 "si_telegram":{"title":"Telegram","slug":"telegram","hex":"26A5E4","source":"https://telegram.org/tour/screenshots","group":5,"jelly":"Send"},
 "si_whatsapp":{"title":"WhatsApp","slug":"whatsapp","hex":"25D366","source":"https://about.meta.com/brand/resources/whatsapp/whatsapp-brand","guidelines":"https://about.meta.com/brand/resources/whatsapp/whatsapp-brand","group":4,"jelly":"Activity"},
 "si_wechat":{"title":"WeChat","slug":"wechat","hex":"07C160","source":"https://wechat.design/tool/brand","guidelines":"https://wechat.design/brand/main-brand","group":4,"jelly":"Sprout"},
-"si_bilibili":{"title":"Bilibili","slug":"bilibili","hex":"00A1D6","source":"https://www.bilibili.com","group":5,"jelly":"Reply"}
+"si_bilibili":{"title":"Bilibili","slug":"bilibili","hex":"00A1D6","source":"https://www.bilibili.com","group":5,"jelly":"Reply"},
+"si_tiktok":{"title":"TikTok","slug":"tiktok","hex":"000000","source":"https://tiktok.com","group":8,"jelly":"Music"}
 }
