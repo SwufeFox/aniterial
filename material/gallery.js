@@ -2116,5 +2116,6 @@ const gallery = {
   "mi_change_history": [1, "change_history"],
   "mi_details": [1, "details"],
   "mi_circle": [1, "circle"],
-  "mi_hexagon": [1, "hexagon"]
+  "mi_hexagon": [1, "hexagon"],
+  "mi_hive": [1, "hive"]
 }
