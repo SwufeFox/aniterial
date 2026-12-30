@@ -316,5 +316,6 @@ const simpleIcons = {
 "si_archiveofourown":{"title":"Archive of Our Own","slug":"archiveofourown","hex":"990000","source":"https://archiveofourown.org","group":1,"jelly":"Like"},
 "si_ardour":{"title":"Ardour","slug":"ardour","hex":"C61C3E","source":"https://github.com/Ardour/ardour/blob/c5a0c0f6e0fc1ed0b94f94af38d5b55d49882add/tools/misc_resources/ardour_bw.svg","group":1,"jelly":"Voice"},
 "si_arduino":{"title":"Arduino","slug":"arduino","hex":"00878F","source":"https://www.arduino.cc","guidelines":"https://www.arduino.cc/en/trademark","group":5,"jelly":"Repost"},
-"si_argo":{"title":"Argo","slug":"argo","hex":"EF7B4D","source":"https://github.com/cncf/artwork/blob/c2e619cdf85e8bac090ceca7c0834c5cfedf9426/projects/argo/icon/black/argo-icon-black.svg","group":2,"jelly":"Flame"}
+"si_argo":{"title":"Argo","slug":"argo","hex":"EF7B4D","source":"https://github.com/cncf/artwork/blob/c2e619cdf85e8bac090ceca7c0834c5cfedf9426/projects/argo/icon/black/argo-icon-black.svg","group":2,"jelly":"Flame"},
+"si_argos":{"title":"Argos","slug":"argos","hex":"DA291C","source":"https://www.argos.co.uk","group":1,"jelly":"Checkpoint"}
 }

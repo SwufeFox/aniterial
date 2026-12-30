@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_argos" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_argos_tile, svg.si_argos:hover .si_argos_tile > g {
+        transform-origin:12px 12px;
+        animation:si_argos_bounce .8s ease-in-out;
+      }
+      .si_argos_tide, svg.si_argos:hover .si_argos_tide > g {
+        transform-origin:12px 20px;
+        animation:si_argos_roll .8s ease-in-out;
+      }
+      .si_argos_word, svg.si_argos:hover .si_argos_word > g {
+        transform-origin:12px 12.5px;
+        animation:si_argos_lift .8s ease-in-out;
+      }
+      .si_argos_arc, svg.si_argos:hover .si_argos_arc > g {
+        transform-origin:12px 16px;
+        animation:si_argos_sweep .8s ease-in-out;
+      }
+      @keyframes si_argos_bounce {
+        0%,92%,100% {transform:scale(1)}
+        15% {transform:scale(1.035,.94)}
+        38% {transform:scale(.97,1.035)}
+        64% {transform:scale(1.02,.98)}
+        79% {transform:scale(.995,1.008)}
+      }
+      @keyframes si_argos_roll {
+        0%,14%,100% {transform:translate(0)}
+        38% {transform:translate(-2px,.35px) rotate(-3deg)}
+        66% {transform:translate(2px,-.46px) rotate(3deg)}
+        85% {transform:translate(-.45px,.12px)}
+      }
+      @keyframes si_argos_lift {
+        0%,94%,100% {transform:translateY(0)}
+        17% {transform:translateY(.3px) scale(1,.94)}
+        36% {transform:translateY(-.52px) rotate(2deg)}
+        57% {transform:translateY(-.32px) rotate(-2.3deg)}
+        74% {transform:translateY(.12px) rotate(.7deg)}
+      }
+      @keyframes si_argos_sweep {
+        0%,12% {clip-path:inset(0 90% 0 0);transform:translateY(.42px) scale(1,.8)}
+        56% {clip-path:inset(0);transform:translateY(-.16px) scale(1.035,1.14)}
+        73% {clip-path:inset(0);transform:translateY(.17px) scale(.97,.91)}
+        87% {clip-path:inset(0);transform:translateY(-.06px) scale(1.01,1.04)}
+        100% {clip-path:inset(0);transform:scale(1)}
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_argos_frame">
+      <rect x="1.55" y="1.55" width="20.9" height="20.9" rx="4.75"/>
+    </clipPath>
+  </defs>
+  <g class="si_argos_tile" fill="#fff">
+    <g>
+      <g clip-path="url(#si_argos_frame)">
+        <path fill="#F92338" d="M0 0H24V24H0Z"/>
+        <g class="si_argos_tide">
+          <g>
+            <path fill="#D61031" d="M-4 21C2 17 6 19.8 12 19.8S20 15.8 28 18.5V27H-4Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_argos_word" fill-rule="evenodd">
+        <g>
+          <path d="M2.6 12.06 5.34 7.47Q5.56 7.08 5.98 7.08H6.44Q6.86 7.08 6.89 7.51L7.24 12.14Q7.27 12.49 6.92 12.49H6.43Q6.09 12.49 6.07 12.16L6.03 11.34H4.27L3.79 12.2Q3.63 12.49 3.32 12.49H2.87Q2.36 12.49 2.6 12.06ZM4.8 10.39H5.99L5.9 8.4Z"/>
+          <path d="M7.58 12.12 8.24 8.81Q8.3 8.53 8.57 8.53H8.98Q9.27 8.53 9.21 8.85L9.18 9.02Q9.64 8.47 10.25 8.47Q10.65 8.47 10.51 8.81L10.3 9.34Q10.22 9.54 9.97 9.55Q9.01 9.58 8.81 10.65L8.5 12.22Q8.45 12.49 8.17 12.49H7.85Q7.51 12.49 7.58 12.12Z"/>
+          <path d="M12.91 8.91Q12.97 8.53 13.27 8.53H13.64Q14 8.53 13.91 8.89L13.09 12.54C12.81 13.8 12.07 14.3 10.93 14.3Q10.04 14.3 9.57 13.8Q9.28 13.49 9.61 13.26L9.93 13.03Q10.12 12.91 10.32 13.09C10.88 13.62 11.87 13.37 12.08 12.18L12.11 12.05Q11.72 12.44 11.12 12.44C10.29 12.44 9.86 11.86 9.86 11.02C9.86 9.66 10.77 8.44 12.01 8.44Q12.62 8.44 12.91 8.91ZM12.02 9.37C11.4 9.37 10.95 10.18 10.95 10.9Q10.95 11.51 11.54 11.51C12.19 11.51 12.64 10.64 12.64 9.99Q12.64 9.37 12.02 9.37Z"/>
+          <path d="M16.16 8.44C17.19 8.44 17.76 9.04 17.76 9.98C17.76 11.42 16.81 12.56 15.44 12.56C14.44 12.56 13.87 11.98 13.87 11.01C13.87 9.65 14.79 8.44 16.16 8.44ZM16.09 9.37C15.39 9.37 14.96 10.2 14.96 10.98Q14.96 11.63 15.55 11.63C16.25 11.63 16.67 10.78 16.67 10.01Q16.67 9.37 16.09 9.37Z"/>
+          <path d="M21.41 9Q21.64 9.29 21.33 9.47L21.03 9.64Q20.81 9.78 20.61 9.57C20.23 9.16 19.4 9.2 19.4 9.61C19.4 10.1 21.15 9.85 21.15 11.11C21.15 12.01 20.4 12.56 19.3 12.56Q18.32 12.56 17.85 11.95Q17.64 11.68 17.93 11.48L18.22 11.29Q18.45 11.14 18.65 11.35C19.05 11.83 20.05 11.79 20.05 11.32C20.05 10.79 18.31 11.06 18.31 9.78C18.31 8.93 19.09 8.44 20.05 8.44Q20.96 8.44 21.41 9Z"/>
+        </g>
+      </g>
+      <g class="si_argos_arc">
+        <g>
+          <path d="M3.3 13.86C8.95 16.57 15.05 16.57 20.7 13.86C21.01 13.71 21.26 14.03 20.98 14.27C16.04 18.39 7.96 18.39 3.02 14.27C2.74 14.03 2.99 13.71 3.3 13.86Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
