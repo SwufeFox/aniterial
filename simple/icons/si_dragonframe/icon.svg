@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_dragonframe" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_dragonframe_gate {
+      0%,38%,92%,100% { transform:none }
+      10% { transform:translateY(.56px) scale(1.035,.92) }
+      19% { transform:translateY(-.85px) scale(.97,1.045) }
+      28% { transform:translateY(.22px) scale(1.014,.975) }
+      46% { transform:translateY(.44px) scale(1.03,.94) }
+      56% { transform:translateY(-.7px) scale(.98,1.035) }
+      67% { transform:translateY(.25px) scale(1.015,.97) }
+      79% { transform:translateY(-.1px) scale(.995,1.01) }
+    }
+    @keyframes si_dragonframe_advance {
+      0% { transform:translateY(-9px) }
+      13% { transform:translateY(-6.75px) }
+      24% { transform:translateY(-4.5px) }
+      50% { transform:translateY(-2.25px) }
+      61%,100% { transform:none }
+    }
+    @keyframes si_dragonframe_shutter {
+      0%,17% { transform:rotate(-180deg) }
+      24% { transform:rotate(-187deg) scale(.97) }
+      39% { transform:rotate(-82deg) scale(.9) }
+      50%,55% { transform:rotate(-90deg) scale(.96) }
+      63% { transform:rotate(-94deg) scale(.93) }
+      77% { transform:rotate(10deg) scale(1.015) }
+      88% { transform:rotate(-4deg) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_dragonframe_gate { --si_dragonframe_move:si_dragonframe_gate ease-in-out }
+      .si_dragonframe_feed { --si_dragonframe_move:si_dragonframe_advance step-end }
+      .si_dragonframe_blades { --si_dragonframe_move:si_dragonframe_shutter cubic-bezier(.5,0,.2,1) }
+      .si_dragonframe_load,svg.si_dragonframe:hover .si_dragonframe_replay {
+        transform-origin:12px 12px;
+        animation:var(--si_dragonframe_move) .8s
+      }
+      svg.si_dragonframe:hover .si_dragonframe_load { transform:none!important }
+    }
+  </style>
+  <defs>
+    <g id="si_dragonframe_perforations">
+      <rect x="2.7" y="6.5" width="2" height="2" rx=".6"/>
+      <rect x="19.3" y="6.5" width="2" height="2" rx=".6"/>
+    </g>
+    <mask id="si_dragonframe_strip" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_dragonframe_feed si_dragonframe_load" fill="black">
+        <g class="si_dragonframe_replay">
+          <use href="#si_dragonframe_perforations"/>
+          <use href="#si_dragonframe_perforations" y="4.5"/>
+          <use href="#si_dragonframe_perforations" y="9"/>
+          <use href="#si_dragonframe_perforations" y="13.5"/>
+          <use href="#si_dragonframe_perforations" y="18"/>
+        </g>
+      </g>
+      <path fill="white" d="M0 0H24V4.1H0ZM0 19.9H24V24H0Z"/>
+    </mask>
+  </defs>
+  <g class="si_dragonframe_gate si_dragonframe_load">
+    <g class="si_dragonframe_replay">
+      <path mask="url(#si_dragonframe_strip)" fill="#ed760d" fill-rule="evenodd" d="
+        M6 2.25H18C21 2.25 22.5 3.75 22.5 6.75V17.25C22.5 20.25 21 21.75 18 21.75H6C3 21.75 1.5 20.25 1.5 17.25V6.75C1.5 3.75 3 2.25 6 2.25Z
+        M8.5 4.75H15.5Q18.1 4.75 18.1 7.35V16.65Q18.1 19.25 15.5 19.25H8.5Q5.9 19.25 5.9 16.65V7.35Q5.9 4.75 8.5 4.75Z"/>
+      <g class="si_dragonframe_blades si_dragonframe_load" fill="#f6ab0b">
+        <g class="si_dragonframe_replay">
+          <path d="M7.35 11.14C7.48 8.98 9.49 7.15 11.94 7.15C13.55 7.15 15.05 7.9 15.89 9.04Q16.28 9.57 15.63 9.46C13.45 9.08 11.31 10.53 9.82 12.26C8.83 13.4 7.25 12.67 7.35 11.14Z"/>
+          <path d="M16.65 12.86C16.52 15.02 14.51 16.85 12.06 16.85C10.45 16.85 8.95 16.1 8.11 14.96Q7.72 14.43 8.37 14.54C10.55 14.92 12.69 13.47 14.18 11.74C15.17 10.6 16.75 11.33 16.65 12.86Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
