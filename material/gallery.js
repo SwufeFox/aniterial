@@ -1963,5 +1963,6 @@ const gallery = {
   "mi_branding_watermark": [4, "branding_watermark"],
   "mi_browse_gallery": [4, "browse_gallery"],
   "mi_burst_mode": [4, "burst_mode"],
-  "mi_compare": [4, "compare"]
+  "mi_compare": [4, "compare"],
+  "mi_macro_off": [4, "macro_off"]
 }

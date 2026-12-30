@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="mi_macro_off">
+  <style>
+    @keyframes mi_macro_off_bloom {
+      0% { transform: translateY(2.8px) rotate(-29deg) scale(.44,.58) }
+      10% { transform: translateY(3.2px) rotate(-32deg) scale(.61,.45) }
+      31% { transform: translateY(-.05px) rotate(5deg) scale(1.055,1.035) }
+      44% { transform: rotate(-2deg) scale(.975,.98) }
+      53% { transform: none }
+      65% { transform: translate(.18px,.2px) rotate(4deg) scale(.945,.91) }
+      82% { transform: rotate(-1.5deg) scale(1.015,1.01) }
+      100% { transform: none }
+    }
+    @keyframes mi_macro_off_center {
+      0%,13% { transform: scale(.17) }
+      36% { transform: scale(1.14) }
+      48% { transform: scale(.94) }
+      58%,100% { transform: none }
+    }
+    @keyframes mi_macro_off_unfold {
+      0%,8% { transform: scale(var(--mi_macro_off_bud),.58) }
+      30% { transform: scale(1.055,.88) }
+      44% { transform: scale(.975,1.015) }
+      58%,100% { transform: none }
+      77% { transform: scale(1.04,var(--mi_macro_off_dip)) }
+      89% { transform: scale(.98,1.01) }
+    }
+    @keyframes mi_macro_off_disable {
+      0%,40% { stroke-dashoffset: 27; opacity: 0 }
+      46% { opacity: 1 }
+      84% { stroke-dashoffset: 0 }
+      91% { stroke-dashoffset: 2.4 }
+      100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_macro_off .mi_macro_off_flower, svg.mi_macro_off:hover .mi_macro_off_flower > g {
+        transform-origin: 12px 8.25px;
+        animation: mi_macro_off_bloom .8s cubic-bezier(.32,0,.24,1);
+      }
+      .mi_macro_off .mi_macro_off_disc, svg.mi_macro_off:hover .mi_macro_off_disc > circle {
+        transform-origin: 12px 8.25px;
+        animation: mi_macro_off_center .8s ease-in-out;
+      }
+      .mi_macro_off .mi_macro_off_leaf, svg.mi_macro_off:hover .mi_macro_off_leaf > path {
+        transform-origin: 12px 22.45px;
+        animation: mi_macro_off_unfold .8s ease-in-out;
+      }
+      .mi_macro_off .mi_macro_off_slash, svg.mi_macro_off:hover .mi_macro_off_slash > path {
+        animation: mi_macro_off_disable .8s cubic-bezier(.42,0,.21,1);
+      }
+    }
+  </style>
+  <defs>
+    <mask id="mi_macro_off_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="mi_macro_off_slash" stroke="black" stroke-width="4.65" stroke-linecap="round" stroke-dasharray="27 35">
+        <path d="M3.02 2.83 20.98 20.79"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#mi_macro_off_cut)">
+    <g fill="#009F70">
+      <g class="mi_macro_off_leaf" style="--mi_macro_off_bud:.47;--mi_macro_off_dip:.94">
+        <path d="M12 22.45C7.53 22.45 3.95 19.29 3.34 15.02C3.25 14.34 3.75 13.85 4.44 13.96C8.61 14.61 12 17.67 12 22.45Z"/>
+      </g>
+      <g class="mi_macro_off_leaf" style="--mi_macro_off_bud:.29;--mi_macro_off_dip:.8">
+        <path d="M12 22.45C16.47 22.45 20.05 19.29 20.66 15.02C20.75 14.34 20.25 13.85 19.56 13.96C15.39 14.61 12 17.67 12 22.45Z"/>
+      </g>
+    </g>
+    <g class="mi_macro_off_flower">
+      <g>
+        <path fill="#22CA91" d="M12 1.35
+          C13.45 1.35 14.6 2.22 14.91 3.43
+          C16.19 3.02 17.6 3.51 18.28 4.74
+          C18.97 6 18.57 7.45 17.4 8.25
+          C18.57 9.05 18.97 10.5 18.28 11.76
+          C17.6 12.99 16.19 13.48 14.91 13.07
+          C14.6 14.28 13.45 15.15 12 15.15
+          C10.55 15.15 9.4 14.28 9.09 13.07
+          C7.81 13.48 6.4 12.99 5.72 11.76
+          C5.03 10.5 5.43 9.05 6.6 8.25
+          C5.43 7.45 5.03 6 5.72 4.74
+          C6.4 3.51 7.81 3.02 9.09 3.43
+          C9.4 2.22 10.55 1.35 12 1.35Z"/>
+        <g class="mi_macro_off_disc"><circle cx="12" cy="8.25" r="2.55" fill="white"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="mi_macro_off_slash" stroke="#009F70" stroke-width="1.95" stroke-linecap="round" stroke-dasharray="27 35">
+    <path d="M3.02 2.83 20.98 20.79"/>
+  </g>
+</svg>
