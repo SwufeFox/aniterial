@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_rounded_corner" width="128" height="128" viewBox="0 0 24 24" fill="#FFC544">
+  <style>
+    @keyframes mi_rounded_corner_trace {
+      0% { stroke-dashoffset: 17.8 }
+      42%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes mi_rounded_corner_bend {
+      0% { transform: scale(.96,.93) }
+      22% { transform: scale(1.045,1.025) }
+      40% { transform: scale(.955,1.06) }
+      51% { transform: scale(1.03,.96) }
+      62% { transform: scale(.99,1.012) }
+      72%, 100% { transform: none }
+    }
+    @keyframes mi_rounded_corner_rim {
+      0%, 26% { opacity: 0; transform: scale(.78) }
+      40% { opacity: 1; transform: scale(1.03) }
+      50% { transform: scale(.98) }
+      60%, 100% { opacity: 1; transform: none }
+    }
+    @keyframes mi_rounded_corner_wave {
+      0%, 100% { transform: none; fill: #FFC544 }
+      18% { transform: scale(1.06,.78) }
+      44% { transform: translateY(-.76px) scale(.86,1.18); fill: #FF9400 }
+      72% { transform: translateY(.08px) scale(1.06,.9) }
+      88% { transform: translateY(-.1px) scale(.99,1.03) }
+    }
+    .mi_rounded_corner_bend, .mi_rounded_corner_bend > g { transform-origin: 12px 12px }
+    .mi_rounded_corner_rim, .mi_rounded_corner_rim > path { transform-origin: 16.2px 7.8px }
+    .mi_rounded_corner_bend, svg.mi_rounded_corner:hover .mi_rounded_corner_bend > g {
+      animation: mi_rounded_corner_bend .8s ease-in-out
+    }
+    .mi_rounded_corner_trace, svg.mi_rounded_corner:hover .mi_rounded_corner_trace > path {
+      animation: mi_rounded_corner_trace .8s cubic-bezier(.38,0,.58,1)
+    }
+    .mi_rounded_corner_rim, svg.mi_rounded_corner:hover .mi_rounded_corner_rim > path {
+      animation: mi_rounded_corner_rim .8s ease-in-out
+    }
+    .mi_rounded_corner_dots > g > g, svg.mi_rounded_corner:hover .mi_rounded_corner_dots use {
+      transform-origin: 0 0;
+      animation: mi_rounded_corner_wave .22s ease-in-out var(--mi_rounded_corner_delay)
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.mi_rounded_corner * { animation: none !important }
+    }
+  </style>
+  <defs>
+    <rect id="mi_rounded_corner_dot" x="-1.35" y="-1.35" width="2.7" height="2.7" rx=".78"/>
+  </defs>
+  <g class="mi_rounded_corner_bend">
+    <g>
+      <g class="mi_rounded_corner_trace" fill="none" stroke="#FFC544" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="18 20">
+        <path d="M12 3.2H16.2A4.6 4.6 0 0 1 20.8 7.8V12"/>
+      </g>
+      <g class="mi_rounded_corner_rim" fill="#FF9100">
+        <path d="M15.85 1.65H16.2A6.15 6.15 0 0 1 22.35 7.8V8.15C22.04 6.16 17.84 1.96 15.85 1.65Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_rounded_corner_dots">
+    <g transform="translate(20.8 16.4) rotate(90)" style="--mi_rounded_corner_delay:290ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(20.8 20.8) rotate(180)" style="--mi_rounded_corner_delay:318ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(16.4 20.8) rotate(180)" style="--mi_rounded_corner_delay:346ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(12 20.8) rotate(180)" style="--mi_rounded_corner_delay:374ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(7.6 20.8) rotate(180)" style="--mi_rounded_corner_delay:402ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(3.2 20.8) rotate(270)" style="--mi_rounded_corner_delay:430ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(3.2 16.4) rotate(270)" style="--mi_rounded_corner_delay:458ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(3.2 12) rotate(270)" style="--mi_rounded_corner_delay:486ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(3.2 7.6) rotate(270)" style="--mi_rounded_corner_delay:514ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(3.2 3.2)" style="--mi_rounded_corner_delay:542ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+    <g transform="translate(7.6 3.2)" style="--mi_rounded_corner_delay:570ms"><g><use href="#mi_rounded_corner_dot"/></g></g>
+  </g>
+</svg>
