@@ -693,5 +693,6 @@ const simpleIcons = {
 "si_codingninjas":{"title":"Coding Ninjas","slug":"codingninjas","hex":"DD6620","source":"https://www.codingninjas.com/press-release","group":2,"jelly":"Tools"},
 "si_codingame":{"title":"CodinGame","slug":"codingame","hex":"F2BB13","source":"https://www.codingame.com/work/press/press-kit/","group":3,"jelly":"Trophy"},
 "si_codio":{"title":"Codio","slug":"codio","hex":"4574E0","source":"https://codio.com","group":5,"jelly":"Gem"},
-"si_coffeescript":{"title":"CoffeeScript","slug":"coffeescript","hex":"2F2625","source":"https://coffeescript.org","group":1,"jelly":"Moon"}
+"si_coffeescript":{"title":"CoffeeScript","slug":"coffeescript","hex":"2F2625","source":"https://coffeescript.org","group":1,"jelly":"Moon"},
+"si_coggle":{"title":"Coggle","slug":"coggle","hex":"9ED56B","source":"https://coggle.it/press","group":4,"jelly":"Image"}
 }

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_coggle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_coggle_top { transform-origin: 9px 8px }
+    .si_coggle_bottom { transform-origin: 15px 16px }
+    .si_coggle_load.si_coggle_top,
+    svg.si_coggle:hover .si_coggle_replay.si_coggle_top {
+      animation: si_coggle_fan 800ms cubic-bezier(.35,0,.22,1)
+    }
+    .si_coggle_load.si_coggle_bottom,
+    svg.si_coggle:hover .si_coggle_replay.si_coggle_bottom {
+      animation: si_coggle_unfurl 800ms cubic-bezier(.35,0,.22,1)
+    }
+    svg.si_coggle:hover .si_coggle_load { transform: none !important }
+    @keyframes si_coggle_fan {
+      0%, 94%, 100% { transform: none }
+      12% { transform: translate(-.1px,-.25px) rotate(1.5deg) scale(1.025,.91) }
+      34% { transform: translate(-.95px,-.55px) rotate(-13deg) scale(.87,.72) }
+      56% { transform: translate(0,-.15px) rotate(2.5deg) scale(1.035,1.025) }
+      73% { transform: translate(-.1px,0) rotate(-1.3deg) scale(.98,.96) }
+    }
+    @keyframes si_coggle_unfurl {
+      0%, 10%, 100% { transform: none }
+      23% { transform: translate(.2px,.08px) rotate(-1deg) scale(.92,1.03) }
+      45% { transform: translate(.7px,.75px) rotate(12deg) scale(.69,.85) }
+      66% { transform: translate(.03px,.06px) rotate(-2deg) scale(1.02,1.036) }
+      83% { transform: translate(.1px,.05px) rotate(1.3deg) scale(.96,.985) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_coggle .si_coggle_load,
+      svg.si_coggle .si_coggle_replay { animation: none !important }
+    }
+  </style>
+  <g class="si_coggle_load si_coggle_bottom">
+    <g class="si_coggle_replay si_coggle_bottom" fill="#11B77C">
+      <path d="M5.5 11.58L7.52 9.56H13.68Q14.41 9.56 14.41 10.29V15.5Q14.41 16.24 14.94 15.71L18.35 12.3C19.53 11.12 20.77 10.11 21.93 9.64Q22.5 9.41 22.5 10.02V18.95A3.55 3.55 0 0 1 18.95 22.5H6.1C5.58 22.5 5.56 22.08 6.01 21.92C8.24 21.12 10.56 19.63 12.11 18.12Q12.39 17.85 12.39 17.44V12.28Q12.39 11.58 11.69 11.58Z"/>
+    </g>
+  </g>
+  <g class="si_coggle_load si_coggle_top">
+    <g class="si_coggle_replay si_coggle_top" fill="#89C947">
+      <path d="M1.5 5.05A3.55 3.55 0 0 1 5.05 1.5H17.9C18.42 1.5 18.44 1.92 17.99 2.08C15.12 3.1 12.06 5.49 9.7 7.85L5.73 11.82C4.73 12.82 3.43 13.65 2.08 14.09Q1.5 14.28 1.5 13.67Z"/>
+    </g>
+  </g>
+</svg>
