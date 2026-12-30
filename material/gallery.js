@@ -2237,5 +2237,6 @@ const gallery = {
   "mi_facebook": [3, "facebook"],
   "mi_quora": [3, "quora"],
   "mi_reddit": [3, "reddit"],
-  "mi_snapchat": [3, "snapchat"]
+  "mi_snapchat": [3, "snapchat"],
+  "mi_wechat": [3, "wechat"]
 }
