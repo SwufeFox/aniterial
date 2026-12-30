@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_restart_alt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .mi_restart_alt_ring {
+      transform-origin: 12px 12px;
+      --mi_restart_alt_action: mi_restart_alt_sweep;
+    }
+    .mi_restart_alt_arc {
+      transform-origin: 12px 12.7px;
+      --mi_restart_alt_action: mi_restart_alt_follow;
+    }
+    .mi_restart_alt_tip {
+      transform-origin: 12.6px 4.5px;
+      --mi_restart_alt_action: mi_restart_alt_snap;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_restart_alt_load, svg.mi_restart_alt:hover .mi_restart_alt_replay {
+        animation: var(--mi_restart_alt_action) .8s cubic-bezier(.4,0,.25,1);
+      }
+    }
+    @keyframes mi_restart_alt_sweep {
+      0%   { transform: rotate(0deg) scale(1); }
+      14%  { transform: rotate(17deg) scale(1.015,.88); }
+      68%  { transform: rotate(-373deg) scale(.95,1.015); }
+      84%  { transform: rotate(-356deg) scale(1.015,.97); }
+      100% { transform: rotate(-360deg) scale(1); }
+    }
+    @keyframes mi_restart_alt_follow {
+      0%, 10%, 100% { transform: rotate(0deg); }
+      17% { transform: rotate(-1.8deg); }
+      38% { transform: rotate(11deg); }
+      66% { transform: rotate(5deg); }
+      76% { transform: rotate(-2deg); }
+      89% { transform: rotate(2deg); }
+    }
+    @keyframes mi_restart_alt_snap {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(.84,1.03); }
+      39% { transform: scale(1.09,.86); }
+      68% { transform: scale(.87,1.04); }
+      82% { transform: scale(1.05,.95); }
+    }
+  </style>
+  <g class="mi_restart_alt_ring mi_restart_alt_load">
+    <g class="mi_restart_alt_ring mi_restart_alt_replay" fill="none" stroke-width="3" stroke-linecap="round">
+      <g class="mi_restart_alt_arc mi_restart_alt_load">
+        <g class="mi_restart_alt_arc mi_restart_alt_replay">
+          <path stroke="#009D74" d="M5.14 8.2A8.2 8.2 0 0 0 9.4 20.48"/>
+        </g>
+      </g>
+      <path stroke="#22CA91" d="M14.6 20.48A8.2 8.2 0 0 0 12 4.5"/>
+      <g class="mi_restart_alt_tip mi_restart_alt_load">
+        <g class="mi_restart_alt_tip mi_restart_alt_replay">
+          <path fill="#22CA91" d="M8.91 3.86 12.18 1.45C12.72 1.05 13.45 1.43 13.45 2.09V6.91C13.45 7.57 12.72 7.95 12.18 7.55L8.91 5.14C8.48 4.82 8.48 4.18 8.91 3.86Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
