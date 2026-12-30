@@ -367,5 +367,6 @@ const simpleIcons = {
 "si_autodeskrevit":{"title":"Autodesk Revit","slug":"autodeskrevit","hex":"186BFF","source":"https://www.autodesk.com/products/revit","group":5,"jelly":"File"},
 "si_autohotkey":{"title":"AutoHotkey","slug":"autohotkey","hex":"334455","source":"https://www.autohotkey.com","group":5,"jelly":"Prompt"},
 "si_autoit":{"title":"AutoIt","slug":"autoit","hex":"5D83AC","source":"https://www.autoitscript.com","group":5,"jelly":"Monitor"},
-"si_automattic":{"title":"Automattic","slug":"automattic","hex":"3499CD","source":"https://automattic.com/press/brand-materials","group":5,"jelly":"Globe"}
+"si_automattic":{"title":"Automattic","slug":"automattic","hex":"3499CD","source":"https://automattic.com/press/brand-materials","group":5,"jelly":"Globe"},
+"si_autoprefixer":{"title":"Autoprefixer","slug":"autoprefixer","hex":"DD3735","source":"https://github.com/postcss/autoprefixer/blob/1341747bc8142a147342f55eea5ed4286a3ca318/logo.svg","group":1,"jelly":"Cursor"}
 }
