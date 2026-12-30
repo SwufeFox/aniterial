@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_ramp_right" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#22CA91" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes mi_ramp_right_merge {
+      0%, 100% { transform: translateY(0) scale(1) }
+      15% { transform: translateY(.7px) scale(1.1,1.04) }
+      41% { transform: translateY(-1.6px) scale(.64,.8) }
+      64% { transform: translateY(.35px) scale(1.04,1.03) }
+      82% { transform: translateY(-.16px) scale(.98,.99) }
+    }
+    @keyframes mi_ramp_right_rise {
+      0%, 12%, 100% { transform: scale(1) }
+      32% { transform: scale(1.11,.85) }
+      53% { transform: scale(.96,1.018) }
+      72% { transform: scale(1.035,.966) }
+      88% { transform: scale(.995,1.006) }
+    }
+    @keyframes mi_ramp_right_tip {
+      0%, 19%, 100% { transform: scale(1) }
+      37% { transform: scale(1.14,.78) }
+      56% { transform: scale(.87,1.08) }
+      76% { transform: scale(1.055,.92) }
+      91% { transform: scale(.985,1.02) }
+    }
+    .mi_ramp_right_lane { --mi_ramp_right_move: mi_ramp_right_merge; transform-origin: 12px 9px }
+    .mi_ramp_right_arrow { --mi_ramp_right_move: mi_ramp_right_rise; transform-origin: 12px 21px }
+    .mi_ramp_right_head { --mi_ramp_right_move: mi_ramp_right_tip; transform-origin: 12px 3px }
+    .mi_ramp_right_load > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_ramp_right_load, svg.mi_ramp_right:hover .mi_ramp_right_load > g {
+        animation: var(--mi_ramp_right_move) .8s cubic-bezier(.36,0,.25,1)
+      }
+    }
+  </style>
+  <g class="mi_ramp_right_lane mi_ramp_right_load" stroke="#06AC79">
+    <g>
+      <path d="M6 17.5C9.65 15.35 12 12.35 12 9"/>
+    </g>
+  </g>
+  <g class="mi_ramp_right_arrow mi_ramp_right_load">
+    <g>
+      <path d="M12 21V3.8"/>
+      <g class="mi_ramp_right_head mi_ramp_right_load">
+        <g>
+          <path d="M8.8 6.2 12 3l3.2 3.2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

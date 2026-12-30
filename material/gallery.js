@@ -2204,5 +2204,6 @@ const gallery = {
   "mi_trolley": [7, "trolley"],
   "mi_fork_left": [7, "fork_left"],
   "mi_fork_right": [7, "fork_right"],
-  "mi_ramp_left": [7, "ramp_left"]
+  "mi_ramp_left": [7, "ramp_left"],
+  "mi_ramp_right": [7, "ramp_right"]
 }
