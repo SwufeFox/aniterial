@@ -2220,5 +2220,6 @@ const gallery = {
   "mi_oil_barrel": [7, "oil_barrel"],
   "mi_propane": [7, "propane"],
   "mi_propane_tank": [7, "propane_tank"],
-  "mi_dry": [7, "dry"]
+  "mi_dry": [7, "dry"],
+  "mi_hot_tub": [7, "hot_tub"]
 }
