@@ -98,5 +98,6 @@ const simpleIcons = {
 "si_supabase":{"title":"Supabase","slug":"supabase","hex":"3FCF8E","source":"https://github.com/supabase/supabase/blob/4031a7549f5d46da7bc79c01d56be4177dc7c114/packages/common/assets/images/supabase-logo-wordmark--light.svg","group":4,"jelly":"Sprout"},
 "si_graphql":{"title":"GraphQL","slug":"graphql","hex":"E10098","source":"https://graphql.org/brand","guidelines":"https://graphql.org/brand","group":7,"jelly":"Voice"},
 "si_kubernetes":{"title":"Kubernetes","slug":"kubernetes","hex":"326CE5","source":"https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo","group":5,"jelly":"Connect"},
-"si_jupyter":{"title":"Jupyter","slug":"jupyter","hex":"F37626","source":"https://github.com/jupyter/design/blob/80716ee75dd7b2a6ec6abcd89922d020483589b1/logos/Logo%20Mark/logomark-whitebody-whitemoons/logomark-whitebody-whitemoons.svg","guidelines":"https://github.com/jupyter/design","group":2,"jelly":"Coin"}
+"si_jupyter":{"title":"Jupyter","slug":"jupyter","hex":"F37626","source":"https://github.com/jupyter/design/blob/80716ee75dd7b2a6ec6abcd89922d020483589b1/logos/Logo%20Mark/logomark-whitebody-whitemoons/logomark-whitebody-whitemoons.svg","guidelines":"https://github.com/jupyter/design","group":2,"jelly":"Coin"},
+"si_c":{"title":"C","slug":"c","hex":"A8B9CC","source":"https://commons.wikimedia.org/wiki/File:The_C_Programming_Language_logo.svg","group":5,"jelly":"Connect"}
 }
