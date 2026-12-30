@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_toggle_off" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes mi_toggle_off_slide {
+      0%   { transform: translateX(10px) scale(1); }
+      13%  { transform: translateX(10.32px) scale(.9,1.08); animation-timing-function: cubic-bezier(.43,0,.78,.56); }
+      31%  { transform: translateX(5.6px) scale(1.46,.8); animation-timing-function: cubic-bezier(.22,.43,.51,1); }
+      48%  { transform: translateX(-.59px) scale(.84,1.12); }
+      64%  { transform: translateX(.75px) scale(1.075,.946); }
+      79%  { transform: translateX(-.15px) scale(.984,1.018); }
+      94%,100% { transform: translateX(0) scale(1); }
+    }
+    @keyframes mi_toggle_off_flex {
+      0%,6% { transform: translateX(0) scale(1); }
+      18%  { transform: translateX(.18px) scale(.985,1.03); }
+      36%  { transform: translateX(0) scale(1.025,.955); }
+      52%  { transform: translateX(-.41px) scale(1.03,.978); }
+      69%  { transform: translateX(.15px) scale(.981,1.022); }
+      84%  { transform: translateX(-.05px) scale(1.007,.994); }
+      99%,100% { transform: translateX(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_toggle_off_track, .mi_toggle_off_track > rect { transform-origin: 12px 12px; }
+      .mi_toggle_off_thumb, .mi_toggle_off_thumb > circle { transform-origin: 7px 12px; }
+      .mi_toggle_off_track, svg.mi_toggle_off:hover .mi_toggle_off_track > rect {
+        animation: mi_toggle_off_flex 800ms ease-in-out;
+      }
+      .mi_toggle_off_thumb, svg.mi_toggle_off:hover .mi_toggle_off_thumb > circle {
+        animation: mi_toggle_off_slide 800ms ease-in-out;
+      }
+      svg.mi_toggle_off:hover > g { transform: none !important; }
+    }
+  </style>
+  <g class="mi_toggle_off_track">
+    <rect x="1.5" y="6.5" width="21" height="11" rx="5.5" fill="#22CA91"/>
+  </g>
+  <g class="mi_toggle_off_thumb">
+    <circle cx="7" cy="12" r="3.35" fill="#fff"/>
+  </g>
+</svg>
