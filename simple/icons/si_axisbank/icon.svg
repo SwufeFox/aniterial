@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_axisbank" role="img" aria-label="Axis Bank">
+  <style>
+    @keyframes si_axisbank_rise {
+      0% { transform: translate(-.3px,0) scale(.9,.48) skewX(14deg) }
+      11% { transform: translate(-.2px,0) scale(.98,.42) skewX(17deg) }
+      40% { transform: translate(0,-.2px) scale(.96,1.08) skewX(-2deg) }
+      58% { transform: scale(1.015,.96) skewX(1.5deg) }
+      76% { transform: scale(.995,1.014) skewX(-.35deg) }
+      93%,100% { transform: none }
+    }
+    @keyframes si_axisbank_join {
+      0%,20% { transform: translate(2.3px,1.2px) rotate(-9deg) scale(.58,.56) }
+      42% { transform: translate(1.1px,-1.4px) rotate(5deg) scale(.86,1.07) }
+      60% { transform: translate(.12px,0) scale(1.055,.86) }
+      74% { transform: translate(.13px,-.32px) rotate(-2deg) scale(.97,1.055) }
+      87% { transform: scale(1.014,.98) }
+      100% { transform: none }
+    }
+    @keyframes si_axisbank_swell {
+      0%,11% { transform: translateY(.8px) }
+      38% { transform: translateY(-.95px) }
+      57% { transform: translateY(.44px) }
+      77% { transform: translateY(-.15px) }
+      100% { transform: none }
+    }
+    .si_axisbank_riser { transform-origin: 4.9px 21px }
+    .si_axisbank_leg { transform-origin: 17.85px 21px }
+    .si_axisbank_fold { transform-origin: 5px 21px }
+    .si_axisbank_heel { transform-origin: 18px 21px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_axisbank_riser.si_axisbank_auto, svg.si_axisbank:hover .si_axisbank_riser.si_axisbank_again { animation: si_axisbank_rise .8s ease-in-out }
+      .si_axisbank_leg.si_axisbank_auto, svg.si_axisbank:hover .si_axisbank_leg.si_axisbank_again { animation: si_axisbank_join .8s ease-in-out }
+      .si_axisbank_fold.si_axisbank_auto, svg.si_axisbank:hover .si_axisbank_fold.si_axisbank_again { animation: si_axisbank_swell .74s ease-in-out }
+      .si_axisbank_heel.si_axisbank_auto, svg.si_axisbank:hover .si_axisbank_heel.si_axisbank_again { animation: si_axisbank_swell .56s .24s ease-in-out backwards }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_axisbank_diagonal">
+      <path d="M1.7 19.38 10.9 3.5C11.39 2.65 12.61 2.65 13.1 3.5L15.12 7C15.38 7.45 15.38 8.01 15.12 8.46L8.29 20.27C8.03 20.72 7.55 21 7.03 21H2.64C1.81 21 1.29 20.1 1.7 19.38Z"/>
+    </clipPath>
+    <clipPath id="si_axisbank_parallelogram">
+      <path d="M14.15 14.1H18.29C18.81 14.1 19.29 14.38 19.55 14.83L22.28 19.55C22.65 20.19 22.19 21 21.45 21H17.42C16.88 21 16.38 20.71 16.11 20.24L13.4 15.4C13.07 14.82 13.48 14.1 14.15 14.1Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#de1165">
+    <g class="si_axisbank_riser si_axisbank_auto">
+      <g class="si_axisbank_riser si_axisbank_again">
+        <g clip-path="url(#si_axisbank_diagonal)">
+          <rect width="17" height="23"/>
+          <g class="si_axisbank_fold si_axisbank_auto">
+            <g class="si_axisbank_fold si_axisbank_again">
+              <path fill="#a41150" d="M0 17.12C3.8 20.48 9.16 19.84 13.6 13.1V23H0Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_axisbank_leg si_axisbank_auto">
+      <g class="si_axisbank_leg si_axisbank_again">
+        <g clip-path="url(#si_axisbank_parallelogram)">
+          <rect x="12" y="13" width="12" height="10"/>
+          <g class="si_axisbank_heel si_axisbank_auto">
+            <g class="si_axisbank_heel si_axisbank_again">
+              <path fill="#a41150" d="M12 15.22C15.46 19.76 20.48 20.96 24 15.76V23H12Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
