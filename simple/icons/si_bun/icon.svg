@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_bun" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_bun_puff {
+      0%,100% { transform:scale(1) }
+      19% { transform:scale(1.075,.81) }
+      43% { transform:scale(.945,1.105) }
+      64% { transform:scale(1.035,.948) }
+      82% { transform:scale(.987,1.018) }
+    }
+    @keyframes si_bun_gather {
+      0%,12%,100% { transform:scale(1) }
+      25% { transform:scale(1.04,.86) }
+      50% { transform:scale(.955,1.15) }
+      72% { transform:scale(1.02,.96) }
+    }
+    @keyframes si_bun_drift {
+      0%,100% { transform:translate(0) }
+      16% { transform:translate(.2px,1.6px) rotate(6deg) scale(1,.9) }
+      41% { transform:translate(-.56px,-1.34px) rotate(-11deg) scale(1,.73) }
+      60% { transform:translate(-.9px,-.62px) rotate(-6deg) }
+      80% { transform:translate(.16px,.18px) rotate(5deg) }
+    }
+    @keyframes si_bun_curl {
+      0%,100% { transform:translate(0) }
+      19% { transform:translate(-.2px,1.54px) rotate(-8deg) scale(1,.88) }
+      43% { transform:translate(.65px,-1.56px) rotate(12deg) scale(1,.83) }
+      66% { transform:translate(.94px,-.55px) rotate(-3deg) scale(.92,1.04) }
+      85% { transform:translate(-.12px,.16px) rotate(-5deg) }
+    }
+    .si_bun_dough,.si_bun_dough > g { transform-origin:12px 22.25px }
+    .si_bun_folds,.si_bun_folds > g { transform-origin:12px 10px }
+    .si_bun_left,.si_bun_left > g { transform-origin:9.65px 3.84px }
+    .si_bun_right,.si_bun_right > g { transform-origin:14.35px 4.32px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_bun_dough,svg.si_bun:hover .si_bun_dough > g { animation:si_bun_puff .75s ease-in-out }
+      .si_bun_folds,svg.si_bun:hover .si_bun_folds > g { animation:si_bun_gather .75s ease-in-out }
+      .si_bun_left,svg.si_bun:hover .si_bun_left > g { animation:si_bun_drift .8s ease-in-out }
+      .si_bun_right,svg.si_bun:hover .si_bun_right > g { animation:si_bun_curl .8s ease-in-out }
+    }
+  </style>
+  <g fill="none" stroke="#9274fc" stroke-width="1.7" stroke-linecap="round">
+    <g class="si_bun_left"><g>
+      <path d="M9.46 5.52C11.58 3.93 7.48 3.81 9.87 2.16"/>
+    </g></g>
+    <g class="si_bun_right"><g>
+      <path d="M14.14 5.74C16.16 4.28 12.24 4.31 14.55 2.9"/>
+    </g></g>
+  </g>
+  <g class="si_bun_dough"><g>
+    <path fill="#f28a11" d="M1.85 16.4C1.85 20.37 5.02 22.25 12 22.25S22.15 20.37 22.15 16.4Q22.15 15 19 15H5Q1.85 15 1.85 16.4Z"/>
+    <path fill="#ffcd36" d="M12 8.1C13.4 8.1 13.83 9.02 15.89 9.74C19.84 11.12 22.15 13.38 22.15 16.4C22.15 19.34 18.15 20.46 12 20.46S1.85 19.34 1.85 16.4C1.85 13.38 4.16 11.12 8.11 9.74C10.17 9.02 10.6 8.1 12 8.1Z"/>
+    <g class="si_bun_folds" fill="#e57b08"><g>
+      <path d="M8.08 11.5C8.53 11.17 8.97 11.64 8.65 12.16C7.99 13.23 6.99 13.56 6.11 14.66C5.48 15.45 4.28 14.66 4.86 13.74C5.67 12.46 7.06 12.26 8.08 11.5Z"/>
+      <path d="M10.36 10.6C10.54 10.04 11.31 10.19 11.29 10.79C11.24 12.27 10.82 13.86 9.64 15.16C8.83 16.05 7.56 15.02 8.29 14.08C9.26 12.83 9.96 11.85 10.36 10.6Z"/>
+      <path d="M13.64 10.6C13.46 10.04 12.69 10.19 12.71 10.79C12.76 12.27 13.18 13.86 14.36 15.16C15.17 16.05 16.44 15.02 15.71 14.08C14.74 12.83 14.04 11.85 13.64 10.6Z"/>
+      <path d="M15.92 11.5C15.47 11.17 15.03 11.64 15.35 12.16C16.01 13.23 17.01 13.56 17.89 14.66C18.52 15.45 19.72 14.66 19.14 13.74C18.33 12.46 16.94 12.26 15.92 11.5Z"/>
+    </g></g>
+  </g></g>
+</svg>

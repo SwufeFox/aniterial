@@ -524,5 +524,6 @@ const simpleIcons = {
 "si_buildkite":{"title":"Buildkite","slug":"buildkite","hex":"14CC80","source":"https://buildkite.com/brand-assets","guidelines":"https://buildkite.com/brand-assets","group":4,"jelly":"Repost"},
 "si_builtbybit":{"title":"BuiltByBit","slug":"builtbybit","hex":"2D87C3","source":"https://builtbybit.com/wiki/branding","guidelines":"https://builtbybit.com/wiki/branding","group":5,"jelly":"Gem"},
 "si_bukalapak":{"title":"Bukalapak","slug":"bukalapak","hex":"E31E52","source":"https://www.bukalapak.com","guidelines":"https://brand.bukalapak.design/brand-elements#logo-overview","group":1,"jelly":"Diff"},
-"si_bulma":{"title":"Bulma","slug":"bulma","hex":"00D1B2","source":"https://bulma.io/brand","group":5,"jelly":"Status"}
+"si_bulma":{"title":"Bulma","slug":"bulma","hex":"00D1B2","source":"https://bulma.io/brand","group":5,"jelly":"Status"},
+"si_bun":{"title":"Bun","slug":"bun","hex":"000000","source":"https://bun.sh/press-kit","group":8,"jelly":"Prompt"}
 }
