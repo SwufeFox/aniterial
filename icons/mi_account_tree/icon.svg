@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mi_account_tree" width="128" height="128" viewBox="0 0 24 24" fill="#FF4769">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .mi_account_tree_part, svg.mi_account_tree:hover .mi_account_tree_part > * {
+        transform-origin:var(--mi_account_tree_origin,12px 6px);
+        animation:var(--mi_account_tree_motion) .8s var(--mi_account_tree_easing,ease-in-out);
+      }
+    }
+    @keyframes mi_account_tree_send {
+      0%,47%,100% {transform:none}
+      9% {transform:translateX(-.28px) scale(.76,1.1)}
+      19% {transform:translateX(.62px) scale(1.14,.83)}
+      29% {transform:translateX(-.12px) scale(.91,1.07)}
+      38% {transform:scale(1.035,.97)}
+    }
+    @keyframes mi_account_tree_across {
+      0%,9% {stroke-dashoffset:5}
+      13% {stroke-dashoffset:0}
+      41%,100% {stroke-dashoffset:-13}
+    }
+    @keyframes mi_account_tree_down {
+      0%,24% {stroke-dashoffset:5}
+      26% {stroke-dashoffset:0}
+      64%,100% {stroke-dashoffset:-18}
+    }
+    @keyframes mi_account_tree_first {
+      0%,21%,67%,100% {transform:none}
+      32% {transform:translateX(-.85px) scale(.68,.8)}
+      42% {transform:translateX(.16px) scale(1.09,.86)}
+      50% {transform:translateX(-.24px) scale(.91,1.1)}
+      59% {transform:scale(1.035,.96)}
+    }
+    @keyframes mi_account_tree_second {
+      0%,43%,97%,100% {transform:none}
+      54% {transform:translate(-.88px,-.4px) scale(.74,.62)}
+      65% {transform:translate(.14px,.1px) scale(1.08,1.09)}
+      76% {transform:translate(-.22px,-.25px) scale(.93,.89)}
+      86% {transform:scale(1.015,1.04)}
+    }
+  </style>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#DE2053" stroke-width="2.2">
+      <path d="M5.5 6H18.5"/>
+      <path d="M12 6V15.5A2.5 2.5 0 0 0 14.5 18H18.5"/>
+    </g>
+    <g stroke="#FF4769" stroke-width="2.65" stroke-dasharray="2 40" stroke-dashoffset="5" style="--mi_account_tree_easing:linear">
+      <g class="mi_account_tree_part" style="--mi_account_tree_motion:mi_account_tree_across">
+        <path d="M5.5 6H18.5"/>
+      </g>
+      <g class="mi_account_tree_part" style="--mi_account_tree_motion:mi_account_tree_down">
+        <path d="M12 6V15.5A2.5 2.5 0 0 0 14.5 18H18.5"/>
+      </g>
+    </g>
+  </g>
+  <g class="mi_account_tree_part" style="--mi_account_tree_origin:5.5px 6px;--mi_account_tree_motion:mi_account_tree_send">
+    <rect x="1.75" y="1.75" width="7.5" height="8.5" rx="2.5"/>
+  </g>
+  <g class="mi_account_tree_part" style="--mi_account_tree_origin:18.5px 6px;--mi_account_tree_motion:mi_account_tree_first">
+    <rect x="14.75" y="1.75" width="7.5" height="8.5" rx="2.5"/>
+  </g>
+  <g class="mi_account_tree_part" style="--mi_account_tree_origin:18.5px 18px;--mi_account_tree_motion:mi_account_tree_second">
+    <rect x="14.75" y="13.75" width="7.5" height="8.5" rx="2.5"/>
+  </g>
+</svg>

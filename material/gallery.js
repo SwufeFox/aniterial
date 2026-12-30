@@ -1986,5 +1986,6 @@ const gallery = {
   "mi_assistant": [4, "assistant"],
   "mi_auto_fix_high": [4, "auto_fix_high"],
   "mi_auto_fix_normal": [4, "auto_fix_normal"],
-  "mi_auto_fix_off": [4, "auto_fix_off"]
+  "mi_auto_fix_off": [4, "auto_fix_off"],
+  "mi_account_tree": [5, "account_tree"]
 }
