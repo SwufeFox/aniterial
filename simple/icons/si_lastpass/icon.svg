@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lastpass" width="128" height="128" viewBox="0 0 24 24" fill="#fa4035">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_lastpass_press {
+        0%, 100% { transform: none }
+        14% { transform: translateY(.85px) scale(1.2,.6) }
+        28% { transform: translateY(-1.2px) scale(.83,1.32) }
+        44% { transform: translateY(-2.65px) scale(1.02,1.05) }
+        67% { transform: translateY(.48px) scale(1.13,.78) }
+        82% { transform: translateY(-.33px) scale(.96,1.08) }
+      }
+      @keyframes si_lastpass_blink {
+        0%, 38% { opacity: 1; transform: none }
+        44%, 54% { opacity: 0; transform: scale(1.16,.65) }
+        63% { opacity: 1; transform: translateX(.5px) scale(.84,1.28) }
+        75% { transform: translateX(-.22px) scale(1.15,.82) }
+        87% { transform: translateX(.08px) scale(.94,1.07) }
+        100% { opacity: 1; transform: none }
+      }
+      .si_lastpass_dot, .si_lastpass_dot > g {
+        transform-origin: var(--si_lastpass_x) 12px;
+      }
+      .si_lastpass_dot, svg.si_lastpass:hover .si_lastpass_dot > g {
+        animation: si_lastpass_press .4s ease-in-out var(--si_lastpass_delay);
+      }
+      .si_lastpass_caret, .si_lastpass_caret > g { transform-origin: 21.7px 12px }
+      .si_lastpass_caret, svg.si_lastpass:hover .si_lastpass_caret > g {
+        animation: si_lastpass_blink .8s ease-in-out;
+      }
+      svg.si_lastpass:hover > .si_lastpass_dot,
+      svg.si_lastpass:hover > .si_lastpass_caret {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lastpass_dot" style="--si_lastpass_x:3.5px;--si_lastpass_delay:0s">
+    <g><circle cx="3.5" cy="12" r="2.05"/></g>
+  </g>
+  <g class="si_lastpass_dot" style="--si_lastpass_x:10px;--si_lastpass_delay:.15s">
+    <g><circle cx="10" cy="12" r="2.05"/></g>
+  </g>
+  <g class="si_lastpass_dot" style="--si_lastpass_x:16.5px;--si_lastpass_delay:.3s">
+    <g><circle cx="16.5" cy="12" r="2.05"/></g>
+  </g>
+  <g class="si_lastpass_caret" fill="#e00c39">
+    <g><rect x="20.9" y="6.75" width="1.6" height="10.5" rx=".8"/></g>
+  </g>
+</svg>

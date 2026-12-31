@@ -1693,5 +1693,6 @@ const simpleIcons = {
 "si_laravel":{"title":"Laravel","slug":"laravel","hex":"FF2D20","source":"https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211","group":1,"jelly":"Model"},
 "si_laravelhorizon":{"title":"Laravel Horizon","slug":"laravelhorizon","hex":"405263","source":"https://github.com/laravel/horizon/blob/79ed572422d0ff789e9673a6dd9579026f14233a/public/img/horizon.svg","group":5,"jelly":"Status"},
 "si_laravelnova":{"title":"Laravel Nova","slug":"laravelnova","hex":"252D37","source":"https://nova.laravel.com","group":5,"jelly":"Retry"},
-"si_lastdotfm":{"title":"Last.fm","slug":"lastdotfm","hex":"D51007","source":"https://commons.wikimedia.org/wiki/File:Lastfm_logo.svg","group":1,"jelly":"Music"}
+"si_lastdotfm":{"title":"Last.fm","slug":"lastdotfm","hex":"D51007","source":"https://commons.wikimedia.org/wiki/File:Lastfm_logo.svg","group":1,"jelly":"Music"},
+"si_lastpass":{"title":"LastPass","slug":"lastpass","hex":"D32D27","source":"https://lastpass.com/press-room/","guidelines":"https://lastpass.com/press-room/","group":1,"jelly":"More"}
 }
