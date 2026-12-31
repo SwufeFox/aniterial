@@ -1146,5 +1146,6 @@ const simpleIcons = {
 "si_freenet":{"title":"freenet","slug":"freenet","hex":"84BC34","source":"https://www.freenet.ag","group":4,"jelly":"Sprout"},
 "si_freepik":{"title":"Freepik","slug":"freepik","hex":"1273EB","source":"https://commons.wikimedia.org/wiki/File:Freepik.svg","group":5,"jelly":"Image"},
 "si_freetube":{"title":"FreeTube","slug":"freetube","hex":"F04242","source":"https://github.com/FreeTubeApp/FreeTube/blob/45053d084104e8566b8f16263cafd9df0c013e7f/_icons/iconBlackSmall.svg","group":1,"jelly":"Play"},
-"si_fresh":{"title":"Fresh","slug":"fresh","hex":"FFDB1E","source":"https://github.com/denoland/fresh/blob/7e4a22f7af55192a53d90ec6e6bfeacd213c169d/www/static/logo.svg","group":3,"jelly":"Sun"}
+"si_fresh":{"title":"Fresh","slug":"fresh","hex":"FFDB1E","source":"https://github.com/denoland/fresh/blob/7e4a22f7af55192a53d90ec6e6bfeacd213c169d/www/static/logo.svg","group":3,"jelly":"Sun"},
+"si_freshrss":{"title":"FreshRSS","slug":"freshrss","hex":"0062BE","source":"https://freshrss.org/images/icon.svg","group":5,"jelly":"Context"}
 }

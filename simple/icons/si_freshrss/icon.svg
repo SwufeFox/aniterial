@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_freshrss" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_freshrss_ping {
+      0%,100% { transform: none }
+      9% { transform: scale(1.16,.78) }
+      21% { transform: scale(.68,.84) }
+      30% { transform: scale(.91,.98) }
+      45% { transform: scale(1.1,1.21) }
+      58% { transform: scale(1.06,.89) }
+      74% { transform: scale(.96,1.05) }
+      88% { transform: scale(1.02,.98) }
+    }
+    @keyframes si_freshrss_near {
+      0%,100% { transform: none }
+      9% { transform: rotate(-3deg) scale(.94) }
+      21% { transform: rotate(-14deg) scale(.8) }
+      30% { transform: rotate(-10deg) scale(.85) }
+      45% { transform: rotate(9deg) scale(1.06) }
+      60% { transform: rotate(-4deg) scale(.95) }
+      72% { transform: rotate(-1deg) scale(.99) }
+      83% { transform: rotate(1.5deg) scale(1.013) }
+    }
+    @keyframes si_freshrss_far {
+      0%,9%,100% { transform: none }
+      21% { transform: rotate(-5deg) scale(.94) }
+      30% { transform: rotate(-12deg) scale(.87) }
+      45% { transform: rotate(1deg) scale(1.045) }
+      57% { transform: rotate(7deg) scale(1.078) }
+      72% { transform: rotate(-3deg) scale(.98) }
+      86% { transform: rotate(1deg) scale(1.015) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_freshrss > g, svg.si_freshrss:hover > g > g {
+        transform-origin: 12px 12px;
+        animation: var(--si_freshrss_wave) .8s cubic-bezier(.36,0,.36,1);
+      }
+      svg.si_freshrss:hover > g { transform: none !important }
+    }
+  </style>
+  <g style="--si_freshrss_wave:si_freshrss_ping">
+    <g>
+      <circle cx="12" cy="12" r="2.55" fill="#1267D0"/>
+    </g>
+  </g>
+  <g style="--si_freshrss_wave:si_freshrss_near" stroke-width="2.1">
+    <g>
+      <path d="M6.15 12A5.85 5.85 0 1 1 12 17.85" stroke="#149CF5" stroke-linecap="round"/>
+      <path d="M12 6.15A5.85 5.85 0 0 1 17.85 12" stroke="#096DCE"/>
+    </g>
+  </g>
+  <g style="--si_freshrss_wave:si_freshrss_far" stroke-width="2.1">
+    <g>
+      <path d="M2.55 12A9.45 9.45 0 1 1 12 21.45" stroke="#149CF5" stroke-linecap="round"/>
+      <path d="M12 2.55A9.45 9.45 0 0 1 21.45 12" stroke="#096DCE"/>
+    </g>
+  </g>
+</svg>
