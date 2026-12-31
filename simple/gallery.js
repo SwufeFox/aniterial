@@ -1192,5 +1192,6 @@ const simpleIcons = {
 "si_ghost":{"title":"Ghost","slug":"ghost","hex":"15171A","source":"https://github.com/TryGhost/Admin/blob/e3e1fa3353767c3729b1658ad42cc35f883470c5/public/assets/icons/icon.svg","guidelines":"https://ghost.org/docs/logos/","group":8,"jelly":"Copy"},
 "si_ghostery":{"title":"Ghostery","slug":"ghostery","hex":"00AEF0","source":"https://www.ghostery.com","guidelines":"https://www.ghostery.com/press/","group":5,"jelly":"Eye"},
 "si_ghostfolio":{"title":"Ghostfolio","slug":"ghostfolio","hex":"36CFCC","source":"https://github.com/ghostfolio/ghostfolio/blob/cc92ecf62a014b27146338bb7a20ed6eeb525fba/apps/client/src/assets/ghost.svg","group":5,"jelly":"Wallet"},
-"si_ghostty":{"title":"Ghostty","slug":"ghostty","hex":"3551F3","source":"https://github.com/ghostty-org/website/blob/7093f052a2f35e0247fcb828ede644ed74a749a0/public/ghostty-logo.svg","group":5,"jelly":"Terminal"}
+"si_ghostty":{"title":"Ghostty","slug":"ghostty","hex":"3551F3","source":"https://github.com/ghostty-org/website/blob/7093f052a2f35e0247fcb828ede644ed74a749a0/public/ghostty-logo.svg","group":5,"jelly":"Terminal"},
+"si_gimp":{"title":"GIMP","slug":"gimp","hex":"8C8073","source":"https://gitlab.gnome.org/GNOME/gimp-data/-/blob/e62f1905dcef7ec831ea6c052bb035eb37eaa69e/images/logo/gimp-logo-unicolor.svg","license":{"type":"CC-BY-SA-4.0"},"aliases":{"aka":["GNU Image Manipulation Program"]},"group":2,"jelly":"Edit"}
 }

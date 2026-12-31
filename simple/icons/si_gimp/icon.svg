@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gimp" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_gimp_board { transform-origin: 11px 12px; }
+    .si_gimp_color { transform-origin: var(--si_gimp_center); }
+    .si_gimp_brush { transform-origin: 12.45px 17.55px; }
+    .si_gimp_tuft { transform-origin: 15.3px 14.25px; }
+
+    @keyframes si_gimp_rock {
+      0%,100% { transform: none; }
+      22% { transform: rotate(-4deg) scale(.97,1.035); }
+      39% { transform: rotate(2deg) scale(1.045,.94); }
+      58% { transform: rotate(3.5deg) scale(.98,1.035); }
+      79% { transform: rotate(-1.4deg) scale(1.01,.99); }
+    }
+    @keyframes si_gimp_pulse {
+      0%,100% { transform: none; }
+      24% { transform: scale(1.06,.78); }
+      49% { transform: scale(1.1,1.2); }
+      75% { transform: scale(.93,.96); }
+    }
+    @keyframes si_gimp_sweep {
+      0%,100% { transform: none; }
+      16% { transform: translate(-1.95px,-.95px) rotate(9deg); }
+      31% { transform: translate(-3.28px,-.42px) rotate(13deg); }
+      39% { transform: translate(-2.7px,.52px) rotate(12deg); }
+      52% { transform: translate(-.95px,.69px) rotate(6deg); }
+      66% { transform: translate(.61px,-.32px) rotate(-5deg); }
+      80% { transform: translate(-.25px,.13px) rotate(2deg); }
+      91% { transform: translate(.06px,-.04px) rotate(-.45deg); }
+    }
+    @keyframes si_gimp_flex {
+      0%,100% { transform: none; }
+      23% { transform: rotate(-10deg) scale(.93,1.06); }
+      37% { transform: scale(1.08,.89); }
+      50% { transform: skewX(-9deg) scale(1.1,.87); }
+      65% { transform: skewX(-5deg) scale(1.02,1.03); }
+      78% { transform: rotate(-7deg) scale(.95,1.07); }
+      90% { transform: rotate(3deg) scale(1.02,.97); }
+    }
+    @keyframes si_gimp_paint {
+      0%,66%,100% { stroke-dashoffset: 0; opacity: 1; }
+      23% { stroke-dashoffset: 4.6; opacity: 1; }
+      29%,36% { stroke-dashoffset: 5; opacity: 0; }
+      40% { stroke-dashoffset: 4.5; opacity: 1; }
+      52% { stroke-dashoffset: 2.55; opacity: 1; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gimp_go.si_gimp_board, svg.si_gimp:hover .si_gimp_again.si_gimp_board { animation: si_gimp_rock .74s ease-in-out; }
+      .si_gimp_go.si_gimp_color, svg.si_gimp:hover .si_gimp_again.si_gimp_color { animation: si_gimp_pulse .44s ease-in-out var(--si_gimp_delay); }
+      .si_gimp_go.si_gimp_brush, svg.si_gimp:hover .si_gimp_again.si_gimp_brush { animation: si_gimp_sweep .75s ease-in-out; }
+      .si_gimp_go.si_gimp_tuft, svg.si_gimp:hover .si_gimp_again.si_gimp_tuft { animation: si_gimp_flex .8s ease-in-out; }
+      .si_gimp_go.si_gimp_mark, svg.si_gimp:hover .si_gimp_again.si_gimp_mark { animation: si_gimp_paint .75s linear; }
+      svg.si_gimp:hover .si_gimp_go { transform: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gimp_board si_gimp_go">
+    <g class="si_gimp_board si_gimp_again">
+      <path fill="#E6B381" fill-rule="evenodd" d="M1.45 14.2C1.45 7.68 6.48 2.14 12.31 2.14C17.51 2.14 20.82 6.64 20.82 12.13C20.82 17.71 15.55 21.93 10.5 21.93C8.02 21.93 7.76 20.19 5.29 19.77C2.57 19.3 1.45 17.37 1.45 14.2ZM7.17 15.96A1.76 1.76 0 1 0 3.65 15.96A1.76 1.76 0 1 0 7.17 15.96Z"/>
+      <path fill="#C7845A" d="M1.45 14.2C1.6 16.68 3.05 18.18 5.57 18.57C8.13 18.97 8.4 20.58 10.71 20.58C15.57 20.58 20.48 16.96 20.82 12.13C20.82 17.71 15.55 21.93 10.5 21.93C8.02 21.93 7.76 20.19 5.29 19.77C2.57 19.3 1.45 17.37 1.45 14.2Z"/>
+      <g class="si_gimp_color si_gimp_go" style="--si_gimp_center:4.62px 11.32px;--si_gimp_delay:.36s">
+        <g class="si_gimp_color si_gimp_again"><circle cx="4.62" cy="11.32" r="1.54" fill="#FC465E"/></g>
+      </g>
+      <g class="si_gimp_color si_gimp_go" style="--si_gimp_center:7.14px 7.4px;--si_gimp_delay:.27s">
+        <g class="si_gimp_color si_gimp_again"><circle cx="7.14" cy="7.4" r="1.54" fill="#FFF264"/></g>
+      </g>
+      <g class="si_gimp_color si_gimp_go" style="--si_gimp_center:11.4px 5.41px;--si_gimp_delay:.18s">
+        <g class="si_gimp_color si_gimp_again"><circle cx="11.4" cy="5.41" r="1.54" fill="#00BF95"/></g>
+      </g>
+      <g class="si_gimp_color si_gimp_go" style="--si_gimp_center:15.81px 6.74px;--si_gimp_delay:.09s">
+        <g class="si_gimp_color si_gimp_again"><circle cx="15.81" cy="6.74" r="1.54" fill="#157BFF"/></g>
+      </g>
+      <g class="si_gimp_mark si_gimp_go">
+        <g class="si_gimp_mark si_gimp_again">
+          <path d="M9.49 17.54Q11.92 18.35 13.85 17.12" stroke="#983BEB" stroke-width="2.05" stroke-dasharray="6 12" stroke-linecap="round" fill="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_gimp_brush si_gimp_go">
+    <g class="si_gimp_brush si_gimp_again">
+      <g class="si_gimp_tuft si_gimp_go">
+        <g class="si_gimp_tuft si_gimp_again">
+          <path fill="#542367" d="M14.93 13.13C13.78 13.25 13.3 14.14 13.11 15.28C12.98 16.09 12.62 16.8 12.03 17.31C11.84 17.48 11.92 17.79 12.18 17.85C14.47 18.4 16.82 16.66 16.63 14.64C16.55 13.75 15.76 13.04 14.93 13.13Z"/>
+        </g>
+      </g>
+      <path fill="#FFC442" d="M14.69 12.09L19.98 3.19A1.31 1.31 0 0 1 22.22 4.55L17.49 13.65Z"/>
+      <path fill="#F09222" d="M21.95 2.88C22.39 3.26 22.54 3.96 22.22 4.55L17.49 13.65L16.38 13.02L21.6 4.18Q22.05 3.41 21.95 2.88Z"/>
+      <path fill="#6399D6" d="M14.81 11.68Q15.1 11.18 15.6 11.47L17.7 12.65Q18.21 12.94 17.91 13.46L16.91 15.23Q16.6 15.78 16.07 15.48L14 14.29Q13.49 14.01 13.78 13.49Z"/>
+      <path stroke="#FFF" stroke-width=".95" stroke-linecap="round" d="M15.26 11.58L17.76 13.01"/>
+    </g>
+  </g>
+</svg>
