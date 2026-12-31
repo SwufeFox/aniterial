@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_greptimedb" width="128" height="128" viewBox="0 0 24 24">
+  <title>GreptimeDB</title>
+  <style>
+    @keyframes si_greptimedb_spring {
+      0%,100% { transform:none }
+      14% { transform:rotate(-6deg) scale(.92,1.06) }
+      36% { transform:rotate(5deg) scale(1.06,.95) }
+      62% { transform:rotate(-2deg) scale(.98,1.02) }
+      83% { transform:rotate(.7deg) scale(1.008,.993) }
+    }
+    @keyframes si_greptimedb_sweep {
+      from { stroke-dashoffset:-103 }
+      to { stroke-dashoffset:30 }
+    }
+    @keyframes si_greptimedb_tick {
+      0%,30%,72%,100% { transform:none; fill:#762fff }
+      7% { transform:scale(.82,1.15) }
+      16% { transform:scale(1.32,1.12); fill:#54baff }
+      83% { transform:scale(1.23,1.18); fill:#9e77ff }
+      92% { transform:scale(.91,.96) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_greptimedb_disc, svg.si_greptimedb:hover .si_greptimedb_spin {
+        transform-origin:12px 12px;
+        animation:si_greptimedb_spring 740ms ease-in-out;
+      }
+      .si_greptimedb_contact, svg.si_greptimedb:hover .si_greptimedb_echo {
+        transform-origin:13.38px 13.34px;
+        animation:si_greptimedb_tick 800ms ease-in-out;
+      }
+      svg.si_greptimedb:hover .si_greptimedb_disc,
+      svg.si_greptimedb:hover .si_greptimedb_contact { transform:none!important; fill:#762fff!important }
+      .si_greptimedb_pulses { visibility:visible }
+      .si_greptimedb_pulses > g, svg.si_greptimedb:hover .si_greptimedb_pulses > g > g {
+        animation:si_greptimedb_sweep var(--si_greptimedb_period) cubic-bezier(.3,.02,.32,1) var(--si_greptimedb_start) both;
+      }
+    }
+    @media (max-width: 32px) {
+      svg.si_greptimedb:root .si_greptimedb_disc,
+      svg.si_greptimedb:root .si_greptimedb_spin { animation:none }
+    }
+  </style>
+  <defs>
+    <path id="si_greptimedb_outer" pathLength="100" d="M21.76 10.64A9.855 9.855 0 1 0 21.764 13.34"/>
+    <path id="si_greptimedb_mid" pathLength="100" d="M19.08 10.64A7.21 7.21 0 1 0 18.015 15.98"/>
+    <path id="si_greptimedb_near" pathLength="100" d="M16.36 10.64A4.565 4.565 0 1 0 14.235 15.98"/>
+    <path id="si_greptimedb_inner" pathLength="100" d="M13.355 10.64A1.92 1.92 0 1 0 13.38 13.34"/>
+    <path id="si_greptimedb_bar" pathLength="100" d="M21.764 13.34H13.38"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_greptimedb_disc">
+    <g class="si_greptimedb_spin">
+      <g fill="none" stroke-linecap="round" stroke-width="1.34">
+        <use href="#si_greptimedb_outer" stroke="#7942fa"/>
+        <use href="#si_greptimedb_mid" stroke="#8c59fd"/>
+        <use href="#si_greptimedb_near" stroke="#9d73ff"/>
+        <use href="#si_greptimedb_inner" stroke="#9568ff"/>
+        <use href="#si_greptimedb_bar" stroke="#7942fa"/>
+        <g class="si_greptimedb_pulses" visibility="hidden" stroke="#52baff" stroke-width="1.4" stroke-dasharray="27 150" stroke-dashoffset="-103">
+          <g style="--si_greptimedb_period:170ms;--si_greptimedb_start:25ms">
+            <g><use href="#si_greptimedb_bar"/></g>
+          </g>
+          <g style="--si_greptimedb_period:380ms;--si_greptimedb_start:50ms">
+            <g><use href="#si_greptimedb_inner"/></g>
+          </g>
+          <g style="--si_greptimedb_period:440ms;--si_greptimedb_start:90ms">
+            <g><use href="#si_greptimedb_near"/></g>
+          </g>
+          <g style="--si_greptimedb_period:510ms;--si_greptimedb_start:130ms">
+            <g><use href="#si_greptimedb_mid"/></g>
+          </g>
+          <g style="--si_greptimedb_period:570ms;--si_greptimedb_start:170ms">
+            <g><use href="#si_greptimedb_outer"/></g>
+          </g>
+        </g>
+      </g>
+      <g class="si_greptimedb_contact" fill="#762fff">
+        <circle class="si_greptimedb_echo" cx="13.38" cy="13.34" r=".84"/>
+      </g>
+    </g>
+  </g>
+</svg>
