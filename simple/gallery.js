@@ -1432,5 +1432,6 @@ const simpleIcons = {
 "si_hungryjacks":{"title":"Hungry Jack's","slug":"hungryjacks","hex":"D0021B","source":"https://www.hungryjacks.com.au","group":1,"jelly":"Archive"},
 "si_husqvarna":{"title":"Husqvarna","slug":"husqvarna","hex":"273A60","source":"https://www.husqvarna.com","group":5,"jelly":"Monitor"},
 "si_hyper":{"title":"Hyper","slug":"hyper","hex":"000000","source":"https://hyper.is","group":8,"jelly":"Terminal"},
-"si_hyperskill":{"title":"Hyperskill","slug":"hyperskill","hex":"8C5AFF","source":"https://hyperskill.org","group":6,"jelly":"Views"}
+"si_hyperskill":{"title":"Hyperskill","slug":"hyperskill","hex":"8C5AFF","source":"https://hyperskill.org","group":6,"jelly":"Views"},
+"si_hyperx":{"title":"HyperX","slug":"hyperx","hex":"E21836","source":"https://ca.hyperx.com/cdn/shop/files/image_placeholder.svg","group":1,"jelly":"Checkpoint"}
 }
