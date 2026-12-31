@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_guangzhoumetro" width="128" height="128" viewBox="0 0 24 24">
+  <title>Guangzhou Metro</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_guangzhoumetro_start, .si_guangzhoumetro_replay {
+        transform-origin: 11px 22.35px;
+      }
+      .si_guangzhoumetro_start, svg.si_guangzhoumetro:hover .si_guangzhoumetro_replay {
+        animation: si_guangzhoumetro_depart var(--si_guangzhoumetro_time) cubic-bezier(.36,0,.3,1),
+                   si_guangzhoumetro_light var(--si_guangzhoumetro_time) linear;
+      }
+      svg.si_guangzhoumetro:hover .si_guangzhoumetro_start {
+        transform: none !important;
+      }
+      @keyframes si_guangzhoumetro_depart {
+        0%, 100% { transform: none }
+        18% { transform: translateX(.18px) scale(.82,.77) }
+        46% { transform: translateX(-.48px) scale(1.13,1.04) }
+        65% { transform: translateX(.1px) scale(.93,.94) }
+        83% { transform: translateX(-.08px) scale(1.03,1.012) }
+      }
+      @keyframes si_guangzhoumetro_light {
+        0%, 7% { stroke-dashoffset: 6 }
+        74%, 100% { stroke-dashoffset: -23 }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_guangzhoumetro_track">
+      <path fill="#f32e50" d="M3.55 1.65h1.84c.52 0 .88.15 1.26.47C9.5 4.54 11 8.15 11 12.15v9.2q0 1-1 1H8.65q-1 0-1-1V13.2c0-3.8-1.7-7.05-4.61-8.79-.3-.18-.39-.49-.39-.88v-.98q0-.9.9-.9Z"/>
+      <path fill="#c51935" d="M3.04 4.41C5.95 6.15 7.65 9.4 7.65 13.2v1.06c1.26-.95 1.94-2.14 1.94-3.57 0-3.48-2.96-6.28-6.55-6.28Z"/>
+      <path fill="none" stroke="#ffbdc3" stroke-width="1.55" stroke-linecap="round" stroke-dasharray="5 32" d="M9.325 21.2v-8.65C9.325 8.44 7.4 5.07 4.28 3.06"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke-dashoffset="6" style="--si_guangzhoumetro_time:730ms">
+    <g class="si_guangzhoumetro_start">
+      <g class="si_guangzhoumetro_replay">
+        <use href="#si_guangzhoumetro_track"/>
+      </g>
+    </g>
+  </g>
+  <g stroke-dashoffset="6" style="--si_guangzhoumetro_time:800ms" transform="translate(24 0) scale(-1 1)">
+    <g class="si_guangzhoumetro_start">
+      <g class="si_guangzhoumetro_replay">
+        <use href="#si_guangzhoumetro_track"/>
+      </g>
+    </g>
+  </g>
+</svg>
