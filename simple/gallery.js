@@ -1681,5 +1681,6 @@ const simpleIcons = {
 "si_lequipe":{"title":"L'Équipe","slug":"lequipe","hex":"E42829","source":"https://commons.wikimedia.org/wiki/File:L_Equipe_Logo.svg","group":1,"jelly":"Checkpoint"},
 "si_labex":{"title":"LabEx","slug":"labex","hex":"2E7EEE","source":"https://labex.io","guidelines":"https://labex.io/questions/labex-logo-guidelines-162947","group":5,"jelly":"Terminal"},
 "si_labview":{"title":"LabVIEW","slug":"labview","hex":"FFDB00","source":"https://forums.ni.com/t5/NI-Partner-Network/New-Partner-Co-Marketing-Style-Guide/ba-p/3786987","guidelines":"https://forums.ni.com/t5/NI-Partner-Network/New-Partner-Co-Marketing-Style-Guide/ba-p/3786987","group":3,"jelly":"Play"},
-"si_lada":{"title":"LADA","slug":"lada","hex":"ED6B21","source":"https://www.lada.ru","aliases":{"loc":{"ru-RU":"Лада"}},"group":2,"jelly":"History"}
+"si_lada":{"title":"LADA","slug":"lada","hex":"ED6B21","source":"https://www.lada.ru","aliases":{"loc":{"ru-RU":"Лада"}},"group":2,"jelly":"History"},
+"si_lamborghini":{"title":"Lamborghini","slug":"lamborghini","hex":"B6A272","source":"https://www.lamborghini.com","group":3,"jelly":"Medal"}
 }
