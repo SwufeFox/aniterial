@@ -2,9 +2,9 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       @keyframes si_kit_write {
-        from { stroke-dashoffset: 1.05; opacity: 0 }
+        from { stroke-dasharray: 1.04 3; stroke-dashoffset: 1.05; opacity: 0 }
         8% { opacity: 1 }
-        to { stroke-dashoffset: 0 }
+        to { stroke-dasharray: 1.04 3; stroke-dashoffset: 0 }
       }
       @keyframes si_kit_land {
         0%, 100% { transform: none }
@@ -21,7 +21,6 @@
         88% { transform: rotate(1.5deg) }
       }
       .si_kit .si_kit_pen, svg.si_kit:hover .si_kit_pen > path {
-        stroke-dasharray: 1.04 3;
         animation: si_kit_write var(--si_kit_span) var(--si_kit_start) cubic-bezier(.32,0,.48,1) backwards;
       }
       .si_kit .si_kit_letter, svg.si_kit:hover .si_kit_letter > g {
