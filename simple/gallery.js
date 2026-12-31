@@ -1177,5 +1177,6 @@ const simpleIcons = {
 "si_garudalinux":{"title":"Garuda Linux","slug":"garudalinux","hex":"8839EF","source":"https://gitlab.com/garuda-linux/themes-and-settings/artwork/garuda-icons/-/blob/aab26625fe01479ebc3a252103fca723baca9e88/usr/share/icons/garuda/distributor-logo-garuda-outline.svg","license":{"type":"GPL-3.0-only"},"group":6,"jelly":"Expand"},
 "si_gatling":{"title":"Gatling","slug":"gatling","hex":"FF9E2A","source":"https://gatling.io","group":2,"jelly":"Volume"},
 "si_gatsby":{"title":"Gatsby","slug":"gatsby","hex":"663399","source":"https://www.gatsbyjs.com/guidelines/logo","guidelines":"https://www.gatsbyjs.com/guidelines/logo","group":6,"jelly":"Moon"},
-"si_gcore":{"title":"Gcore","slug":"gcore","hex":"FF4C00","source":"https://gcore.com","group":2,"jelly":"Undo"}
+"si_gcore":{"title":"Gcore","slug":"gcore","hex":"FF4C00","source":"https://gcore.com","group":2,"jelly":"Undo"},
+"si_gdal":{"title":"GDAL","slug":"gdal","hex":"5CAE58","source":"https://www.osgeo.org/projects/gdal/","group":4,"jelly":"Status"}
 }

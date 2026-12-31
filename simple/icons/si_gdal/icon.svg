@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gdal" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="GDAL">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gdal_track { --si_gdal_action: si_gdal_trace }
+      .si_gdal_earth { --si_gdal_action: si_gdal_bounce; --si_gdal_pivot: 14.75px 12.82px }
+      .si_gdal_land { --si_gdal_action: si_gdal_turn; --si_gdal_pivot: 14.75px 12.82px }
+      .si_gdal_craft { --si_gdal_action: si_gdal_pass; --si_gdal_pivot: 6.2px 4.6px }
+      .si_gdal_beam { --si_gdal_action: si_gdal_scan; --si_gdal_pivot: 6.9px 5.8px }
+      .si_gdal_play, svg.si_gdal:hover .si_gdal_replay {
+        transform-origin: var(--si_gdal_pivot, 12px 12px);
+        animation: var(--si_gdal_action) .8s cubic-bezier(.33,0,.24,1);
+      }
+      svg.si_gdal:hover .si_gdal_play {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_gdal_trace {
+        0%, 9% { stroke-dashoffset: 16 }
+        59%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_gdal_pass {
+        0% { transform: translate(-2.1px,5.1px) rotate(-36deg) scale(.76,.91) }
+        24% { transform: translate(-1.12px,1.91px) rotate(-18deg) scale(.91,.95) }
+        48% { transform: translate(.49px,-.31px) rotate(4deg) scale(1.04,.94) }
+        67% { transform: translate(-.17px,.16px) rotate(-2deg) scale(.97,1.04) }
+        81% { transform: translate(.05px,-.06px) rotate(.8deg) }
+        94%, 100% { transform: none }
+      }
+      @keyframes si_gdal_scan {
+        0%, 27% { opacity: 0; transform: rotate(18deg) scale(.15) }
+        51% { opacity: 1; transform: rotate(-6deg) scale(1.09) }
+        68% { transform: rotate(4deg) scale(.85) }
+        85% { transform: rotate(-2deg) scale(1.04) }
+        100% { opacity: 1; transform: none }
+      }
+      @keyframes si_gdal_bounce {
+        0% { transform: scale(.85,.94) }
+        26% { transform: scale(1.045,.93) }
+        48% { transform: scale(.972,1.04) }
+        72% { transform: scale(1.014,.982) }
+        92%, 100% { transform: none }
+      }
+      @keyframes si_gdal_turn {
+        0% { transform: translateX(-4px) rotate(-16deg) }
+        54% { transform: translateX(.72px) rotate(5deg) }
+        75% { transform: translateX(-.24px) rotate(-1.6deg) }
+        95%, 100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_gdal_horizon">
+      <circle cx="14.75" cy="12.82" r="7.72"/>
+    </clipPath>
+    <clipPath id="si_gdal_clearance">
+      <path d="M0 0H24V24H21.3V16.75a1.77 1.77 0 0 0-3.54 0v.94q0 .27-.13.03l-.28-.92c-.34-1.21-1.11-1.86-2.37-1.86-1.14 0-1.96.6-2.33 1.74q-.09.24-.24.02C11.63 15.52 10.55 15 9 15H8q-1 0-1.73.65Q5.3 15 4 15H0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gdal_track si_gdal_play">
+    <g class="si_gdal_replay">
+      <path d="M4.34 13.62C2.05 12.18 3.83 8.22 7.19 6.43" fill="none" stroke="#12bb91" stroke-width="1.12" stroke-linecap="round" stroke-dasharray="14 25"/>
+    </g>
+  </g>
+  <g clip-path="url(#si_gdal_clearance)">
+    <g class="si_gdal_earth si_gdal_play">
+      <g class="si_gdal_replay">
+        <circle cx="14.75" cy="12.82" r="7.72" fill="#36e2b3"/>
+        <g clip-path="url(#si_gdal_horizon)">
+          <g class="si_gdal_land si_gdal_play">
+            <g class="si_gdal_replay" fill="#008356">
+              <path d="M8.79 9.01c.57-.97 1.76-1.85 2.8-2.09.76-.17 1.47.22 2.09-.08.49-.24 1.14-.3 1.59.01.37.26.22.62-.16.81-.63.33-.69.81-.2 1.01.47.2.78-.33 1.23-.36.57-.04 1.57.63 1.57 1.04 0 .48-.63.47-1.1.64-.61.23-.97.77-1.11 1.42-.14.66-.65.65-.95.23-.41-.57-1.44-.24-1.44.35 0 .44.38.64.92.59.76-.07.97.58 1.46.65.41.05.97-.71 1.79-.71.98 0 1.23.59 2.01.88.93.34 1.29.51 1.18 1.17-.09.54-1.02 1.17-1.24 1.81-.21.62-.87 1.04-1.16 1.71-.25.57-.84.49-1.02-.07-.27-.8.1-1.48-.54-1.98-.55-.42-.87-.89-.82-1.46.04-.41-.21-.62-.65-.75l-1.69-.46c-.73-.2-1.46-.78-1.93-1.53-.39-.61-.84-.87-.76-1.8.06-.76-.45-.94-1.12-.58-.58.31-1.05.08-.75-.45Z"/>
+              <path d="M16.77 6.44c.42-.17 1.36.11 1.92.51.44.32.46.8.08 1.24-.34.39-.68.13-.95-.2-.31-.39-.78-.54-1.08-.77-.32-.25-.32-.63.03-.78Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_gdal_craft si_gdal_play">
+    <g class="si_gdal_replay">
+      <g class="si_gdal_beam si_gdal_play">
+        <g class="si_gdal_replay">
+          <path fill="#7deac0" d="M6.58 5.54 6.13 9.98q-.03.42.26.07a8.99 8.99 0 0 1 3.98-4.9q.34-.2-.09-.22l-2.93.13Z"/>
+        </g>
+      </g>
+      <g transform="rotate(-30 6.2 4.6)">
+        <g fill="#0db68c">
+          <rect x="1.05" y="3.52" width="3.04" height="2.16" rx=".58"/>
+          <rect x="8.31" y="3.52" width="3.04" height="2.16" rx=".58"/>
+        </g>
+        <path fill="#00846f" d="M5.03 4.05a1.17 1.17 0 0 1 2.34 0v1.31l.31.52q.24.52-.38.52H5.1q-.62 0-.38-.52l.31-.52Z"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#008970" stroke-width="1.48" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5.27 17.1c-.39-.27-.79-.4-1.37-.4-1.31 0-2.01.97-2.01 2.48 0 1.53.7 2.52 2.11 2.52q.83 0 1.4-.49V19.4H4.24"/>
+    <path d="M8.03 16.75H9c1.43 0 2.15.91 2.15 2.43S10.43 21.65 9 21.65h-.97Z"/>
+    <path d="M12.9 21.65 14.26 17.27q.16-.57.72-.57t.72.57l1.36 4.38m-3.63-1.39h3.1"/>
+    <path d="M19.53 16.75v4.9h2.42"/>
+  </g>
+</svg>
