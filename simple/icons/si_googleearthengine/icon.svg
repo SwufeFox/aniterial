@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googleearthengine" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googleearthengine_shell {
+        --si_googleearthengine_motion: si_googleearthengine_turn 740ms;
+        transform-origin: 12px 12px;
+      }
+      .si_googleearthengine_panel {
+        --si_googleearthengine_motion: si_googleearthengine_light 440ms;
+      }
+      .si_googleearthengine_globe {
+        --si_googleearthengine_motion: si_googleearthengine_roll 720ms;
+        transform-origin: 12px 12px;
+      }
+      .si_googleearthengine_tide {
+        --si_googleearthengine_motion: si_googleearthengine_sweep 660ms;
+        transform-origin: 12px 12px;
+      }
+      .si_googleearthengine_replay { transform-origin: inherit }
+      .si_googleearthengine_load, svg.si_googleearthengine:hover .si_googleearthengine_replay {
+        animation: var(--si_googleearthengine_motion) var(--si_googleearthengine_lag, 0ms) cubic-bezier(.42,0,.32,1);
+      }
+      svg.si_googleearthengine:hover .si_googleearthengine_load { transform: none !important }
+      svg.si_googleearthengine:hover .si_googleearthengine_panel { fill: inherit !important }
+      @keyframes si_googleearthengine_turn {
+        0%,100% { transform: rotate(0deg) }
+        16% { transform: rotate(-10deg) }
+        50% { transform: rotate(30deg) }
+        77% { transform: rotate(-4deg) }
+        91% { transform: rotate(1deg) }
+      }
+      @keyframes si_googleearthengine_light {
+        44% { fill: currentColor }
+      }
+      @keyframes si_googleearthengine_roll {
+        0%,100% { transform: rotate(0deg) scale(1) }
+        19% { transform: rotate(9deg) scale(.9,.74) }
+        43% { transform: rotate(-16deg) scale(.99,1.04) }
+        68% { transform: rotate(4deg) scale(.98,.95) }
+        86% { transform: rotate(-1deg) scale(1,1.01) }
+      }
+      @keyframes si_googleearthengine_sweep {
+        from { transform: translateX(0) }
+        to { transform: translateX(12px) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_googleearthengine_facet" d="M3.68 17.64 5.4 16.65Q5.7 16.48 6.11 16.96A7.7 7.7 0 0 0 17.89 16.96Q18.3 16.48 18.6 16.65L20.32 17.64Q20.9 17.97 20.36 18.4Q20.14 18.58 19.8 18.78L13.87 22.2Q12 23.28 10.13 22.2L4.2 18.78Q3.86 18.58 3.64 18.4Q3.1 17.97 3.68 17.64Z"/>
+    <clipPath id="si_googleearthengine_disc"><circle cx="12" cy="12" r="6.1"/></clipPath>
+    <path id="si_googleearthengine_wave" d="M-9 11.08C-6.2 11.08-5.8 7.76-3 7.76S.2 11.08 3 11.08 6.2 7.76 9 7.76 12.2 11.08 15 11.08 18.2 7.76 21 7.76V21H-9Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googleearthengine_shell si_googleearthengine_load">
+    <g class="si_googleearthengine_replay">
+      <g transform="rotate(120 12 12)" fill="#6066F5" color="#97A7FF">
+        <g class="si_googleearthengine_panel si_googleearthengine_load">
+          <g class="si_googleearthengine_replay"><use href="#si_googleearthengine_facet"/></g>
+        </g>
+      </g>
+      <g transform="rotate(-120 12 12)" fill="#3CA9FA" color="#79E1FF">
+        <g class="si_googleearthengine_panel si_googleearthengine_load" style="--si_googleearthengine_lag:150ms">
+          <g class="si_googleearthengine_replay"><use href="#si_googleearthengine_facet"/></g>
+        </g>
+      </g>
+      <g fill="#4DDBDA" color="#91F5E4">
+        <g class="si_googleearthengine_panel si_googleearthengine_load" style="--si_googleearthengine_lag:300ms">
+          <g class="si_googleearthengine_replay"><use href="#si_googleearthengine_facet"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_googleearthengine_globe si_googleearthengine_load">
+    <g class="si_googleearthengine_replay">
+      <g clip-path="url(#si_googleearthengine_disc)">
+        <path fill="#8AECF1" d="M5 5H19V19H5Z"/>
+        <g class="si_googleearthengine_tide si_googleearthengine_load" style="--si_googleearthengine_lag:60ms">
+          <g class="si_googleearthengine_replay"><use href="#si_googleearthengine_wave" fill="#54BDFB"/></g>
+        </g>
+        <g class="si_googleearthengine_tide si_googleearthengine_load" style="--si_googleearthengine_lag:100ms">
+          <g class="si_googleearthengine_replay"><use href="#si_googleearthengine_wave" y="2.58" fill="#2A84F5"/></g>
+        </g>
+        <g class="si_googleearthengine_tide si_googleearthengine_load" style="--si_googleearthengine_lag:140ms">
+          <g class="si_googleearthengine_replay"><use href="#si_googleearthengine_wave" y="5.16" fill="#184FCD"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
