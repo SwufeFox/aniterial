@@ -968,5 +968,6 @@ const simpleIcons = {
 "si_elixir":{"title":"Elixir","slug":"elixir","hex":"8847B9","source":"https://github.com/elixir-lang/elixir-lang.github.com/tree/031746384ee23b9be19298c92a9699c56cc05845/images/logo","guidelines":"https://elixir-lang.org/trademarks/","group":6,"jelly":"Model"},
 "si_elk":{"title":"Elk","slug":"elk","hex":"EA9E44","source":"https://github.com/elk-zone/elk/blob/d601a117c049458bc032258cc86df76387d51b43/public/logo.svg","group":2,"jelly":"Trophy"},
 "si_elm":{"title":"Elm","slug":"elm","hex":"1293D8","source":"https://github.com/elm/foundation.elm-lang.org/blob/2d097b317d8af2aaeab49284830260a32d817305/assets/elm_logo.svg","group":5,"jelly":"Gem"},
-"si_elsevier":{"title":"Elsevier","slug":"elsevier","hex":"FF6C00","source":"https://www.elsevier.com","group":2,"jelly":"Sprout"}
+"si_elsevier":{"title":"Elsevier","slug":"elsevier","hex":"FF6C00","source":"https://www.elsevier.com","group":2,"jelly":"Sprout"},
+"si_embarcadero":{"title":"Embarcadero","slug":"embarcadero","hex":"ED1F35","source":"https://www.embarcadero.com/news/logo","group":1,"jelly":"Stop"}
 }
