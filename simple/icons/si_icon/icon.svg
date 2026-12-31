@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_icon" width="128" height="128" viewBox="0 0 24 24" fill="#1bc891">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_icon_relay {
+        0%   { transform: rotate(-180deg) scale(1) }
+        15%  { transform: rotate(-192deg) scale(.94, .9) }
+        33%  { transform: rotate(-132deg) scale(.84, .94) }
+        59%  { transform: rotate(12deg) scale(1.025, 1.035) }
+        77%  { transform: rotate(-5deg) scale(.98) }
+        90%  { transform: rotate(1.5deg) scale(1.008) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_icon_pulse {
+        0%, 18%, 100% { transform: none }
+        37% { transform: translate(-.56px, .56px) rotate(-45deg) scale(.8, 1.12) rotate(45deg) }
+        55% { transform: translate(.55px, -.55px) rotate(-45deg) scale(1.12, .9) rotate(45deg) }
+        71% { transform: translate(-.17px, .17px) rotate(-45deg) scale(.9, 1.08) rotate(45deg) }
+        86% { transform: translate(.13px, -.13px) scale(1.045) }
+      }
+      .si_icon_rotor, .si_icon_rotor > g { transform-origin: 12px 12px }
+      .si_icon_node, .si_icon_node > g { transform-origin: 20.4px 3.6px }
+      .si_icon_rotor, svg.si_icon:hover .si_icon_rotor > g {
+        animation: si_icon_relay 740ms cubic-bezier(.36, 0, .33, 1)
+      }
+      .si_icon_node, svg.si_icon:hover .si_icon_node > g {
+        animation: si_icon_pulse 700ms var(--si_icon_delay, 0ms) ease-in-out
+      }
+      svg.si_icon:hover .si_icon_rotor, svg.si_icon:hover .si_icon_node {
+        transform: none !important
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_icon_arc">
+      <path fill="#0aafb6" d="M5.18 16.18A8 8 0 0 1 16.18 5.18C16.62 5.45 16.68 6.06 16.31 6.43L15.29 7.45C15.04 7.7 14.66 7.75 14.34 7.59A5 5 0 0 0 7.59 14.34C7.75 14.66 7.7 15.04 7.45 15.29L6.43 16.31C6.06 16.68 5.45 16.62 5.18 16.18Z"/>
+      <path d="M12.5 4.02A8 8 0 0 1 16.18 5.18C16.62 5.45 16.68 6.06 16.31 6.43L15.8 6.94C14.19 6.7 12.87 5.57 12.5 4.02Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_icon_rotor">
+    <g>
+      <use href="#si_icon_arc"/>
+      <use href="#si_icon_arc" transform="rotate(180 12 12)"/>
+    </g>
+  </g>
+  <g class="si_icon_node">
+    <g><circle cx="20.4" cy="3.6" r="2"/></g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_icon_node" style="--si_icon_delay: 100ms">
+      <g><circle cx="20.4" cy="3.6" r="2"/></g>
+    </g>
+  </g>
+</svg>
