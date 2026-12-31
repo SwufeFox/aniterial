@@ -1111,5 +1111,6 @@ const simpleIcons = {
 "si_fonoma":{"title":"Fonoma","slug":"fonoma","hex":"02B78F","source":"https://en.fonoma.com","group":4,"jelly":"Workflow"},
 "si_fontawesome":{"title":"Font Awesome","slug":"fontawesome","hex":"538DD7","source":"https://fontawesome.com","group":5,"jelly":"Checkpoint"},
 "si_fontbase":{"title":"FontBase","slug":"fontbase","hex":"3D03A7","source":"https://fontba.se","group":6,"jelly":"Chevron"},
-"si_fontforge":{"title":"FontForge","slug":"fontforge","hex":"F2712B","source":"https://fontforge.org","group":2,"jelly":"Edit"}
+"si_fontforge":{"title":"FontForge","slug":"fontforge","hex":"F2712B","source":"https://fontforge.org","group":2,"jelly":"Edit"},
+"si_foobar2000":{"title":"foobar2000","slug":"foobar2000","hex":"000000","source":"https://hydrogenaud.io/index.php?topic=55604.0","group":8,"jelly":"Music"}
 }
