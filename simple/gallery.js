@@ -1349,5 +1349,6 @@ const simpleIcons = {
 "si_harmonyos":{"title":"HarmonyOS","slug":"harmonyos","hex":"000000","source":"https://www.harmonyos.com","aliases":{"aka":["HMOS"]},"group":8,"jelly":"More"},
 "si_hashcat":{"title":"Hashcat","slug":"hashcat","hex":"FFFFFF","source":"https://hashcat.net/s/i/hashcat-icon.png","license":{"type":"CC0-1.0"},"group":8,"jelly":"Trophy"},
 "si_hashicorp":{"title":"HashiCorp","slug":"hashicorp","hex":"000000","source":"https://www.hashicorp.com","guidelines":"https://www.hashicorp.com/brand","group":8,"jelly":"Model"},
-"si_hashnode":{"title":"Hashnode","slug":"hashnode","hex":"2962FF","source":"https://hashnode.com/media","group":5,"jelly":"Send"}
+"si_hashnode":{"title":"Hashnode","slug":"hashnode","hex":"2962FF","source":"https://hashnode.com/media","group":5,"jelly":"Send"},
+"si_haskell":{"title":"Haskell","slug":"haskell","hex":"5D4F85","source":"https://wiki.haskell.org/Thompson-Wheeler_logo","group":6,"jelly":"Code"}
 }
