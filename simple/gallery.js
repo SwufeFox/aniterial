@@ -1084,5 +1084,6 @@ const simpleIcons = {
 "si_fitbit":{"title":"Fitbit","slug":"fitbit","hex":"00B0B9","source":"https://www.fitbit.com/uk/home","group":5,"jelly":"Status"},
 "si_fivem":{"title":"FiveM","slug":"fivem","hex":"F40552","source":"https://fivem.net","group":7,"jelly":"Expand"},
 "si_fiverr":{"title":"Fiverr","slug":"fiverr","hex":"1DBF73","source":"https://www.fiverr.com/press-kit","group":4,"jelly":"Plan"},
-"si_fizz":{"title":"Fizz","slug":"fizz","hex":"00D672","source":"https://fizz.ca","group":4,"jelly":"Activity"}
+"si_fizz":{"title":"Fizz","slug":"fizz","hex":"00D672","source":"https://fizz.ca","group":4,"jelly":"Activity"},
+"si_flashforge":{"title":"Flashforge","slug":"flashforge","hex":"000000","source":"https://www.flashforge.com","group":8,"jelly":"Gem"}
 }
