@@ -1122,5 +1122,6 @@ const simpleIcons = {
 "si_formstack":{"title":"Formstack","slug":"formstack","hex":"21B573","source":"https://www.formstack.com/brand/guidelines","group":4,"jelly":"Copy"},
 "si_fortinet":{"title":"Fortinet","slug":"fortinet","hex":"EE3124","source":"https://www.fortinet.com","group":1,"jelly":"Lock"},
 "si_fortnite":{"title":"Fortnite","slug":"fortnite","hex":"000000","source":"https://www.fortnite.com","group":8,"jelly":"Play"},
-"si_fortran":{"title":"Fortran","slug":"fortran","hex":"734F96","source":"https://github.com/fortran-lang/fortran-lang.org/blob/5469465d08d3fcbf16d048e651ca5c9ba050839c/assets/img/fortran-logo.svg","group":6,"jelly":"Prompt"}
+"si_fortran":{"title":"Fortran","slug":"fortran","hex":"734F96","source":"https://github.com/fortran-lang/fortran-lang.org/blob/5469465d08d3fcbf16d048e651ca5c9ba050839c/assets/img/fortran-logo.svg","group":6,"jelly":"Prompt"},
+"si_fossa":{"title":"Fossa","slug":"fossa","hex":"289E6D","source":"https://fossa.com/press/","group":4,"jelly":"Code"}
 }
