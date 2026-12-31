@@ -1504,5 +1504,6 @@ const simpleIcons = {
 "si_instatus":{"title":"Instatus","slug":"instatus","hex":"4EE3C2","source":"https://www.instatus.com","group":4,"jelly":"Status"},
 "si_instructables":{"title":"Instructables","slug":"instructables","hex":"FABF15","source":"https://www.instructables.com/community/Official-Instructables-Logos-1/","group":3,"jelly":"Tools"},
 "si_instructure":{"title":"Instructure","slug":"instructure","hex":"2A7BA0","source":"https://www.instructure.com/about/brand-guide/download-logos","guidelines":"https://www.instructure.com/canvas/resources/noram-guides/instructure-brand-guide-2022","group":5,"jelly":"Model"},
-"si_intel":{"title":"Intel","slug":"intel","hex":"0071C5","source":"https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-intel-overview.html","group":5,"jelly":"File"}
+"si_intel":{"title":"Intel","slug":"intel","hex":"0071C5","source":"https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-intel-overview.html","group":5,"jelly":"File"},
+"si_intellijidea":{"title":"IntelliJ IDEA","slug":"intellijidea","hex":"000000","source":"https://www.jetbrains.com/idea/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"}
 }
