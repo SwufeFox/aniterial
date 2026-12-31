@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_glass" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_glass_left  { --si_glass_motion: si_glass_open; transform-origin: 6.25px 12px }
+    .si_glass_blade { --si_glass_motion: si_glass_lock; transform-origin: 17.75px 17.75px }
+    .si_glass_lens  { --si_glass_motion: si_glass_focus; transform-origin: 17.75px 6.25px }
+    .si_glass_glint { --si_glass_motion: si_glass_turn; transform-origin: 17.75px 6.25px }
+    .si_glass_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_glass_load, svg.si_glass:hover .si_glass_replay {
+        animation: var(--si_glass_motion) 800ms cubic-bezier(.42,0,.24,1);
+      }
+      svg.si_glass:hover .si_glass_load { transform: none !important }
+    }
+    @keyframes si_glass_open {
+      0%, 90%, 100% { transform: none }
+      12% { transform: scale(1.035,.95) }
+      34% { transform: translateX(-1.58px) rotate(-7deg) scale(.7,1.025) }
+      54% { transform: translateX(.1px) scale(1.02,.93) }
+      69% { transform: translateX(-.35px) scale(.94,1.025) }
+    }
+    @keyframes si_glass_lock {
+      0%, 93%, 100% { transform: none }
+      14% { transform: scale(1.02) }
+      39% { transform: translate(1.38px,1.38px) rotate(-17deg) scale(.69) }
+      58% { transform: translate(-.05px,-.05px) scale(1.018) }
+      73% { transform: translate(.25px,.25px) rotate(2deg) scale(.935) }
+    }
+    @keyframes si_glass_focus {
+      0%, 9%, 95%, 100% { transform: none }
+      21% { transform: scale(1.03,.83) }
+      42% { transform: translate(1.16px,-1.16px) scale(.63,.68) }
+      57% { transform: translate(.08px,-.22px) scale(.98,1.086) }
+      66% { transform: translate(.06px,.08px) scale(1.046,.952) }
+      80% { transform: scale(.98,1.02) }
+    }
+    @keyframes si_glass_turn {
+      0%, 14%, 100% { transform: rotate(0) }
+      44% { transform: rotate(-96deg) }
+      69% { transform: rotate(17deg) }
+      84% { transform: rotate(-6deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_glass_load si_glass_left">
+    <g class="si_glass_replay">
+      <path fill="#ff7914" d="M11 2.48C11 1.92 10.54 1.5 9.98 1.61 5.1 2.56 1.5 6.86 1.5 12S5.1 21.44 9.98 22.39C10.54 22.5 11 22.08 11 21.52Z"/>
+      <path fill="#ffb716" d="M11 3.31C6.73 3.84 3.33 7.42 3.33 12S6.73 20.16 11 20.69Z"/>
+    </g>
+  </g>
+  <g class="si_glass_load si_glass_blade">
+    <g class="si_glass_replay">
+      <path fill="#ffb716" d="M14 13H21.48C22.08 13 22.49 13.52 22.39 14.07A10.6 10.6 0 0 1 14.07 22.39C13.52 22.49 13 22.08 13 21.48V14A1 1 0 0 1 14 13Z"/>
+    </g>
+  </g>
+  <g class="si_glass_load si_glass_lens">
+    <g class="si_glass_replay">
+      <circle cx="17.75" cy="6.25" r="4.75" fill="#ff7914"/>
+      <g class="si_glass_load si_glass_glint">
+        <g class="si_glass_replay">
+          <path d="M18.57 3.53A2.84 2.84 0 0 1 20.37 5.15" stroke="#fff4b6" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
