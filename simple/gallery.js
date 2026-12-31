@@ -1453,5 +1453,6 @@ const simpleIcons = {
 "si_iconfinder":{"title":"Iconfinder","slug":"iconfinder","hex":"1A1B1F","source":"https://www.iconfinder.com/p/about","group":8,"jelly":"Eye"},
 "si_iconify":{"title":"Iconify","slug":"iconify","hex":"026C9C","source":"https://iconify.design","license":{"type":"MIT"},"group":5,"jelly":"Home"},
 "si_iconjar":{"title":"IconJar","slug":"iconjar","hex":"16A5F3","source":"https://geticonjar.com","group":5,"jelly":"File"},
-"si_icons8":{"title":"Icons8","slug":"icons8","hex":"1FB141","source":"https://icons8.com","group":4,"jelly":"Context"}
+"si_icons8":{"title":"Icons8","slug":"icons8","hex":"1FB141","source":"https://icons8.com","group":4,"jelly":"Context"},
+"si_icq":{"title":"ICQ","slug":"icq","hex":"24FF00","source":"https://commons.wikimedia.org/wiki/File:ICQNewlogo.svg","group":4,"jelly":"Sprout"}
 }
