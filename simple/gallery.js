@@ -1597,5 +1597,6 @@ const simpleIcons = {
 "si_kamailio":{"title":"Kamailio","slug":"kamailio","hex":"506365","source":"https://www.kamailio.org/pub/kamailio-logos/current","group":5,"jelly":"Retry"},
 "si_kando":{"title":"Kando","slug":"kando","hex":"EACFCF","source":"https://github.com/kando-menu/design/blob/6506e2656f791b710b49a4774e7ebeaf419a1236/icons/source/blossom_tiny.svg","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Sprout"},
 "si_kaniko":{"title":"Kaniko","slug":"kaniko","hex":"FFA600","source":"https://github.com/GoogleContainerTools/kaniko/blob/cf5ca26aa4e2f7bf0de56efdf3b4e86b0ff74ed0/logo/Kaniko-Logo-Monochrome.svg","group":2,"jelly":"Sparkles"},
-"si_karakeep":{"title":"Karakeep","slug":"karakeep","hex":"000000","source":"https://karakeep.app/icons/karakeep-full.svg","group":8,"jelly":"Bookmark"}
+"si_karakeep":{"title":"Karakeep","slug":"karakeep","hex":"000000","source":"https://karakeep.app/icons/karakeep-full.svg","group":8,"jelly":"Bookmark"},
+"si_karlsruherverkehrsverbund":{"title":"Karlsruher Verkehrsverbund","slug":"karlsruherverkehrsverbund","hex":"9B2321","source":"https://commons.wikimedia.org/wiki/File:KVV_2010.svg","group":1,"jelly":"Checkpoint"}
 }
