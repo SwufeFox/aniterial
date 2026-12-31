@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_geode" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_geode_rise {
+      0% { transform: translateY(1.3px) rotate(-14deg) scale(.73,.82) }
+      15% { transform: translateY(2px) rotate(-6deg) scale(1.01,.79) }
+      39% { transform: translateY(-.12px) rotate(3.5deg) scale(.95,1.045) }
+      60% { transform: translateY(.3px) rotate(-1.7deg) scale(1.025,.967) }
+      81% { transform: rotate(.6deg) scale(.994,1.009) }
+      100% { transform: none }
+    }
+    @keyframes si_geode_cut {
+      0%,9% { transform: rotate(-16deg) scale(1.52) }
+      44% { transform: rotate(5deg) scale(.84) }
+      65% { transform: rotate(-2deg) scale(1.035) }
+      83% { transform: rotate(.6deg) scale(.99) }
+      100% { transform: none }
+    }
+    @keyframes si_geode_glint {
+      0%,27% { transform: none }
+      100% { transform: translateX(40px) }
+    }
+    @keyframes si_geode_etch {
+      0%,27% { opacity: 0; stroke-dashoffset: 105; transform: scale(.87) }
+      32% { opacity: 1; stroke-dashoffset: 99 }
+      76% { stroke-dashoffset: 0; transform: scale(.98) }
+      85% { transform: scale(1.048) }
+      94% { transform: scale(.988) }
+      100% { transform: none; stroke-dashoffset: 0 }
+    }
+    .si_geode_gem { --si_geode_motion: si_geode_rise 750ms; transform-origin: 12px 12px }
+    .si_geode_face { --si_geode_motion: si_geode_cut 690ms; transform-origin: 12px 12.6px }
+    .si_geode_light { --si_geode_motion: si_geode_glint 720ms; transform-origin: 12px 12px }
+    .si_geode_letter { --si_geode_motion: si_geode_etch 800ms; transform-origin: 12px 12.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_geode_load, svg.si_geode:hover .si_geode_replay {
+        animation: var(--si_geode_motion) cubic-bezier(.32,0,.25,1)
+      }
+      svg.si_geode:hover .si_geode_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_geode_outline">
+      <path d="M10.54 2.02Q12 .88 13.46 2.02L21.57 8.35Q22.94 9.42 22.4 11.13L19.39 20.61Q18.83 22.35 17.01 22.35H6.99Q5.17 22.35 4.61 20.61L1.6 11.13Q1.06 9.42 2.43 8.35Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_geode_gem si_geode_load">
+    <g class="si_geode_gem si_geode_replay">
+      <g clip-path="url(#si_geode_outline)">
+        <path fill="#9556f7" d="M0 0H24V24H0Z"/>
+        <path fill="#7d43e7" d="M12 12L24 9.25V24H12Z"/>
+        <path fill="#ac7aff" d="M0 0H24V9.5L12 12 0 9.5Z"/>
+        <path fill="#cca0ff" d="M0 0H12V12L0 9.5Z"/>
+        <path fill="#b482ff" d="M12 12L21 24H3Z"/>
+        <g class="si_geode_light si_geode_load">
+          <g class="si_geode_light si_geode_replay">
+            <path fill="#fff" opacity=".52" d="M-7 0H-1L-9 24H-15Z"/>
+          </g>
+        </g>
+        <g class="si_geode_face si_geode_load">
+          <g class="si_geode_face si_geode_replay">
+            <path fill="#652acf" d="M12 3.65L20.48 10.27 17.26 20.34H6.74L3.52 10.27Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_geode_letter si_geode_load">
+        <g class="si_geode_letter si_geode_replay">
+          <path fill="none" stroke="#f7eeff" stroke-width="2.38" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="101 120" d="M14.7 8.72L12 6.62 6.25 11.1 8.42 17.94H15.58L17.15 13H12.93"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
