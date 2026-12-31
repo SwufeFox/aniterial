@@ -1506,5 +1506,6 @@ const simpleIcons = {
 "si_instructure":{"title":"Instructure","slug":"instructure","hex":"2A7BA0","source":"https://www.instructure.com/about/brand-guide/download-logos","guidelines":"https://www.instructure.com/canvas/resources/noram-guides/instructure-brand-guide-2022","group":5,"jelly":"Model"},
 "si_intel":{"title":"Intel","slug":"intel","hex":"0071C5","source":"https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-intel-overview.html","group":5,"jelly":"File"},
 "si_intellijidea":{"title":"IntelliJ IDEA","slug":"intellijidea","hex":"000000","source":"https://www.jetbrains.com/idea/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Terminal"},
-"si_interactiondesignfoundation":{"title":"Interaction Design Foundation","slug":"interactiondesignfoundation","hex":"2B2B2B","source":"https://www.interaction-design.org","group":8,"jelly":"Sprout"}
+"si_interactiondesignfoundation":{"title":"Interaction Design Foundation","slug":"interactiondesignfoundation","hex":"2B2B2B","source":"https://www.interaction-design.org","group":8,"jelly":"Sprout"},
+"si_interactjs":{"title":"InteractJS","slug":"interactjs","hex":"2599ED","source":"https://github.com/taye/interact.js/blob/603c34d4b34dece8a260381e2e5991b810d6d739/img/ijs-icon.svg","group":5,"jelly":"Send"}
 }
