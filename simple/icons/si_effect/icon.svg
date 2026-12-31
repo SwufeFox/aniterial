@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_effect" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_effect_nest {
+      0%,94%,100% { transform:none }
+      17% { transform:translateY(-.75px) scale(.96,1.03) }
+      39% { transform:translateY(1.76px) scale(1.055,.84) }
+      62% { transform:translateY(-.67px) scale(.97,1.02) }
+      79% { transform:translateY(.29px) scale(1.013,.97) }
+    }
+    @keyframes si_effect_catch {
+      0%,7%,97%,100% { transform:none }
+      22% { transform:translateY(-.54px) scale(.96,.98) }
+      44% { transform:translateY(1.05px) scale(1.045,.865) }
+      67% { transform:translateY(-.46px) scale(.973,1.01) }
+      83% { transform:translateY(.17px) scale(1.012,.98) }
+    }
+    @keyframes si_effect_flex {
+      0%,13%,100% { transform:none }
+      28% { transform:scale(.89,.88) }
+      51% { transform:translateY(.82px) scale(1.07,.91) }
+      73% { transform:translateY(-.2px) scale(.954,.95) }
+      87% { transform:translateY(.1px) scale(1.025,.99) }
+    }
+    .si_effect_tile, .si_effect_tile > g { transform-origin:12px 8px }
+    .si_effect_ring, .si_effect_ring > g { transform-origin:12px 12.45px }
+    .si_effect_base, .si_effect_base > g { transform-origin:12px 21.38px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_effect_tile, svg.si_effect:hover .si_effect_tile > g { animation:si_effect_nest .8s ease-in-out }
+      .si_effect_ring, svg.si_effect:hover .si_effect_ring > g { animation:si_effect_catch .8s ease-in-out }
+      .si_effect_base, svg.si_effect:hover .si_effect_base > g { animation:si_effect_flex .8s ease-in-out }
+      svg.si_effect:hover > g { transform:none !important }
+    }
+  </style>
+  <g class="si_effect_base">
+    <g>
+      <path d="M3.37 17.01 11.38 21.22Q12 21.54 12.62 21.22L20.63 17.01" fill="none" stroke="#7454F9" stroke-width="1.9" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_effect_ring">
+    <g>
+      <path d="M11.38 7.71Q12 7.39 12.62 7.71L20.53 11.86Q21.65 12.45 20.53 13.04L12.62 17.19Q12 17.51 11.38 17.19L3.47 13.04Q2.35 12.45 3.47 11.86Z" fill="none" stroke="#6847EF" stroke-width="1.84" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g class="si_effect_tile">
+    <g>
+      <path fill="#7957FA" d="M1.54 6.8 12 3 22.46 6.8V7.69C22.46 8.49 22.13 9.02 21.27 9.43L13.22 13.15Q12 13.72 10.78 13.15L2.73 9.43C1.87 9.02 1.54 8.49 1.54 7.69Z"/>
+      <path fill="#B8BBFF" d="M10.69 1.95Q12 1.35 13.31 1.95L21.54 5.72C22.77 6.28 22.77 7.32 21.54 7.88L13.31 11.65Q12 12.25 10.69 11.65L2.46 7.88C1.23 7.32 1.23 6.28 2.46 5.72Z"/>
+    </g>
+  </g>
+</svg>
