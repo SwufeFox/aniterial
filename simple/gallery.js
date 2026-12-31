@@ -1582,5 +1582,6 @@ const simpleIcons = {
 "si_julia":{"title":"Julia","slug":"julia","hex":"9558B2","source":"https://github.com/JuliaLang/julia-logo-graphics/blob/b5551ca7946b4a25746c045c15fbb8806610f8d0/images/julia-dots.svg","group":6,"jelly":"Workspace"},
 "si_junipernetworks":{"title":"Juniper Networks","slug":"junipernetworks","hex":"84B135","source":"https://www.juniper.net/us/en/company/press-center/images/image-library/logos/","guidelines":"https://www.juniper.net/us/en/company/press-center/images/image-library/logos/","group":4,"jelly":"Views"},
 "si_junit5":{"title":"JUnit5","slug":"junit5","hex":"25A162","source":"https://github.com/junit-team/junit5/blob/86465f4f491219ad0c0cf9c64eddca7b0edeb86f/assets/img/junit5-logo.svg","group":4,"jelly":"Status"},
-"si_just":{"title":"Just","slug":"just","hex":"000000","source":"https://just.systems","group":8,"jelly":"Pause"}
+"si_just":{"title":"Just","slug":"just","hex":"000000","source":"https://just.systems","group":8,"jelly":"Pause"},
+"si_justeat":{"title":"Just Eat","slug":"justeat","hex":"FF8000","source":"https://brand-box.marketing.just-eat.com","guidelines":"https://brand-box.marketing.just-eat.com","aliases":{"aka":["Just Eat Takeaway.com"],"loc":{"bg-BG":"Takeaway.com","de-AT":"Lieferando.at","de-DE":"Lieferando.de","en-AU":"Menulog","en-US":"Grubhub","fr-CA":"Skip","he-IL":"10bis","nl-NL":"Thuisbezorgd.nl","pl-PL":"Pyszne.pl","sk-SK":"Bistro.sk"}},"group":2,"jelly":"Home"}
 }
