@@ -1160,5 +1160,6 @@ const simpleIcons = {
 "si_furaffinity":{"title":"Fur Affinity","slug":"furaffinity","hex":"36566F","source":"https://www.furaffinity.net","group":5,"jelly":"Image"},
 "si_furrynetwork":{"title":"Furry Network","slug":"furrynetwork","hex":"2E75B4","source":"https://furrynetwork.com","group":5,"jelly":"Group"},
 "si_fusionauth":{"title":"FusionAuth","slug":"fusionauth","hex":"F58320","source":"https://fusionauth.io/brand-logo-guidelines","guidelines":"https://fusionauth.io/brand-logo-guidelines","group":2,"jelly":"Lock"},
-"si_futurelearn":{"title":"FutureLearn","slug":"futurelearn","hex":"DE00A5","source":"https://www.futurelearn.com","group":7,"jelly":"Sort"}
+"si_futurelearn":{"title":"FutureLearn","slug":"futurelearn","hex":"DE00A5","source":"https://www.futurelearn.com","group":7,"jelly":"Sort"},
+"si_fyle":{"title":"Fyle","slug":"fyle","hex":"FF2E63","source":"https://www.fylehq.com","group":1,"jelly":"Billing"}
 }

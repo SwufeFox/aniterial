@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_fyle">
+  <style>
+    @keyframes si_fyle_press {
+      0%,100% { transform: none }
+      15% { transform: rotate(-2.6deg) scale(.963,1.04) }
+      35% { transform: translateY(.42px) rotate(2.3deg) scale(1.043,.914) }
+      56% { transform: translateY(-.26px) rotate(-1.6deg) scale(.981,1.041) }
+      76% { transform: rotate(.65deg) scale(1.016,.986) }
+    }
+    @keyframes si_fyle_curl {
+      0%,100% { transform: none }
+      24% { transform: scale(.67,.82) }
+      48% { transform: scale(1.13,1.22) }
+      69% { transform: scale(.96,.89) }
+      85% { transform: scale(1.02,1.04) }
+    }
+    @keyframes si_fyle_thread {
+      0% { stroke-dashoffset: 105 }
+      28% { stroke-dashoffset: 62 }
+      53% { stroke-dashoffset: 21 }
+      66%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_fyle_flex {
+      0%,100% { transform: none }
+      33% { transform: scaleY(1.085) }
+      50% { transform: scaleY(.94) }
+      66% { transform: scaleY(1.035) }
+      82% { transform: scaleY(.986) }
+    }
+    @keyframes si_fyle_latch {
+      0%,54% { transform: rotate(28deg) scaleX(0) }
+      68% { transform: rotate(-12deg) scaleX(1.18) }
+      81% { transform: rotate(5deg) scaleX(.93) }
+      92% { transform: rotate(-2deg) scaleX(1.035) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fyle_tile { transform-origin: 12px 12px; --si_fyle_motion: si_fyle_press 740ms ease-in-out }
+      .si_fyle_corner { transform-origin: 22.25px 22.25px; --si_fyle_motion: si_fyle_curl 800ms ease-in-out }
+      .si_fyle_wire { transform-origin: 11.25px 1.75px; --si_fyle_motion: si_fyle_thread 800ms linear, si_fyle_flex 800ms ease-in-out }
+      .si_fyle_arm { transform-origin: 4.25px 9px; --si_fyle_motion: si_fyle_latch 800ms ease-in-out }
+      .si_fyle_auto, svg.si_fyle:hover .si_fyle_replay { animation: var(--si_fyle_motion) }
+      svg.si_fyle:hover .si_fyle_auto { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fyle_paper">
+      <rect x="1.75" y="1.75" width="20.5" height="20.5" rx="3.35"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fyle_tile si_fyle_auto">
+    <g class="si_fyle_tile si_fyle_replay">
+      <g clip-path="url(#si_fyle_paper)">
+        <rect width="24" height="24" fill="#ff2e63"/>
+        <g class="si_fyle_corner si_fyle_auto">
+          <g class="si_fyle_corner si_fyle_replay">
+            <path fill="#c91751" d="M8.5 22.25C17.3 21.92 21.8 18.66 22.25 11H24V24H8.5Z"/>
+          </g>
+        </g>
+        <g fill="none" stroke="#fff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <g class="si_fyle_wire si_fyle_auto">
+            <g class="si_fyle_wire si_fyle_replay">
+              <path pathLength="100" stroke-dasharray="105 160" d="M11.25 .55V14.25C11.25 16.47 9.92 17.3 7.75 17.3S4.25 16.47 4.25 14.25V5.8Q4.25 4.35 5.7 4.35H8.1"/>
+              <g class="si_fyle_arm si_fyle_auto">
+                <g class="si_fyle_arm si_fyle_replay">
+                  <path d="M4.25 9H7.05"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
