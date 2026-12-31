@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_iata" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="IATA">
+  <style>
+    @keyframes si_iata_takeoff {
+      0%,100% { transform:none }
+      14% { transform:skewY(-6deg) scale(1.035,.94) }
+      38% { transform:skewY(24deg) scale(.92,1.04) }
+      61% { transform:skewY(-5deg) scale(1.025,.97) }
+      79% { transform:skewY(4deg) scale(.99,1.01) }
+    }
+    @keyframes si_iata_lift {
+      0%,100% { transform:none }
+      19% { transform:translateY(.32px) scale(1.06,.9) }
+      46% { transform:translateY(-1.28px) scale(.94,1.08) }
+      68% { transform:translateY(.24px) scale(1.04,.95) }
+      85% { transform:translateY(-.2px) scale(.985,1.02) }
+    }
+    .si_iata_wing,.si_iata_wingAgain { transform-origin:10.35px 13px }
+    .si_iata_globe,.si_iata_globeAgain { transform-origin:12px 6.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_iata_wing,svg.si_iata:hover .si_iata_wingAgain { animation:si_iata_takeoff .74s ease-in-out }
+      .si_iata_globe,svg.si_iata:hover .si_iata_globeAgain { animation:si_iata_lift .8s ease-in-out }
+      svg.si_iata:hover .si_iata_wing,svg.si_iata:hover .si_iata_globe { transform:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_iata_disc"><circle cx="12" cy="6.5" r="4"/></clipPath>
+    <path id="si_iata_feathers" d="M1.71 7H6.4Q6.94 7 7.1 7.56C7.78 9.98 9.14 11.65 10.9 12.57C11.67 12.97 11.31 14 10.52 14H5.65C4.87 14 4.29 13.68 4 13.19Q3.78 12.79 4.28 12.79H8.06C8.49 12.79 8.49 12.04 8.06 12.04H4.68C3.9 12.04 3.35 11.74 3.07 11.22Q2.85 10.82 3.35 10.82H6.73C7.17 10.82 7.17 10.07 6.73 10.07H3.73C2.97 10.07 2.4 9.79 2.13 9.26Q1.93 8.86 2.42 8.86H5.61C6.03 8.86 6.03 8.14 5.61 8.14H2.86C2.19 8.14 1.64 7.91 1.41 7.46Q1.19 7 1.71 7Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#21A7F5">
+    <g class="si_iata_wing">
+      <g class="si_iata_wingAgain"><use href="#si_iata_feathers"/></g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)">
+      <g class="si_iata_wing">
+        <g class="si_iata_wingAgain"><use href="#si_iata_feathers"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_iata_globe">
+    <g class="si_iata_globeAgain">
+      <circle cx="12" cy="6.5" r="4" fill="#46B5FF"/>
+      <g clip-path="url(#si_iata_disc)" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width=".9">
+        <path d="M12 2.5C9.59 4.17 9.59 8.83 12 10.5C14.41 8.83 14.41 4.17 12 2.5Z"/>
+        <path d="M7.7 6.5H16.3"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#2676ED" fill-rule="evenodd">
+    <path d="M4.58 15.5H5.93Q6.14 15.5 6.09 15.71L5 20.81Q4.96 21 4.77 21H3.4Q3.19 21 3.24 20.79L4.33 15.69Q4.37 15.5 4.58 15.5Z"/>
+    <path d="M5.82 20.76L8.42 15.69Q8.52 15.5 8.73 15.5H10.16Q10.35 15.5 10.39 15.69L11.52 20.79Q11.57 21 11.36 21H10.18Q9.98 21 9.94 20.79L9.8 20.08H7.87L7.53 20.82Q7.45 21 7.24 21H5.96Q5.7 21 5.82 20.76ZM8.28 18.92H9.67L9.35 16.89Z"/>
+    <path d="M11.9 15.5H16.04Q16.25 15.5 16.2 15.71L15.99 16.73Q15.95 16.91 15.76 16.91H14.6L13.77 20.81Q13.73 21 13.53 21H12.28Q12.06 21 12.11 20.79L12.94 16.91H11.59Q11.38 16.91 11.43 16.7L11.65 15.69Q11.69 15.5 11.9 15.5Z"/>
+    <path d="M14.82 20.76L17.42 15.69Q17.52 15.5 17.73 15.5H19.16Q19.35 15.5 19.39 15.69L20.52 20.79Q20.57 21 20.36 21H19.18Q18.98 21 18.94 20.79L18.8 20.08H16.87L16.53 20.82Q16.45 21 16.24 21H14.96Q14.7 21 14.82 20.76ZM17.28 18.92H18.67L18.35 16.89Z"/>
+  </g>
+</svg>
