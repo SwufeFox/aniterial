@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hibob" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Hi Bob">
+  <style>
+    @keyframes si_hibob_bob {
+      0%,100% { transform: none }
+      13% { transform: scale(1.045,.84); animation-timing-function: ease-out }
+      26% { transform: translateY(-1.45px) scale(.95,1.12); animation-timing-function: ease-out }
+      42% { transform: translateY(var(--si_hibob_lift)) scale(.99,1.02); animation-timing-function: ease-in }
+      62% { transform: scale(.98,1.055) }
+      69% { transform: scale(1.055,.83) }
+      83% { transform: translateY(-.45px) scale(.99,1.04) }
+      94% { transform: scale(1.01,.978) }
+    }
+    @keyframes si_hibob_glint {
+      0%,100% { transform: none }
+      17% { transform: rotate(18deg) }
+      46% { transform: rotate(-70deg) }
+      70% { transform: rotate(22deg) }
+      86% { transform: rotate(-9deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hibob_letter, .si_hibob_letter > g { transform-origin: var(--si_hibob_x) var(--si_hibob_base) }
+      .si_hibob_shine, .si_hibob_shine > path { transform-origin: var(--si_hibob_x) 13.5px }
+      .si_hibob_letter, svg.si_hibob:hover .si_hibob_letter > g {
+        animation: si_hibob_bob 520ms ease-in-out var(--si_hibob_delay)
+      }
+      .si_hibob_shine, svg.si_hibob:hover .si_hibob_shine > path {
+        animation: si_hibob_glint 560ms ease-in-out var(--si_hibob_delay)
+      }
+      svg.si_hibob:hover .si_hibob_letter, svg.si_hibob:hover .si_hibob_shine { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#F53558" fill-rule="evenodd" stroke-linecap="round">
+    <g class="si_hibob_letter" style="--si_hibob_x:4.7px;--si_hibob_base:16.75px;--si_hibob_delay:0ms;--si_hibob_lift:-2.7px">
+      <g>
+        <path d="M1.45 13.5V7.95a.85 .85 0 0 1 1.7 0v2.694A3.25 3.25 0 1 1 1.45 13.5Z
+                 M3.15 13.5a1.55 1.55 0 1 0 3.1 0 1.55 1.55 0 1 0-3.1 0Z"/>
+        <g class="si_hibob_shine" fill="none" stroke="#FF7589" stroke-width=".82">
+          <path d="M3.39 15.51A2.4 2.4 0 0 0 6.41 15.18"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_hibob_letter" style="--si_hibob_x:12.45px;--si_hibob_base:16.5px;--si_hibob_delay:120ms;--si_hibob_lift:-3.85px">
+      <g>
+        <path d="M9.45 13.5a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z
+                 M10.85 13.5a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0Z"/>
+        <g class="si_hibob_shine" fill="none" stroke="#FF7589" stroke-width=".68">
+          <path d="M11.22 15.44A2.3 2.3 0 0 0 14.05 15.15"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_hibob_letter" style="--si_hibob_x:19.85px;--si_hibob_base:16.4px;--si_hibob_delay:240ms;--si_hibob_lift:-3.15px">
+      <g>
+        <path d="M16.95 13.5V7.675a.575 .575 0 0 1 1.15 0v3.513A2.9 2.9 0 1 1 16.95 13.5Z
+                 M18.1 13.5a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 1 0-3.5 0Z"/>
+        <g class="si_hibob_shine" fill="none" stroke="#FF7589" stroke-width=".56">
+          <path d="M18.66 15.5A2.325 2.325 0 0 0 21.45 15.19"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
