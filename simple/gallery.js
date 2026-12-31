@@ -1352,5 +1352,6 @@ const simpleIcons = {
 "si_hashnode":{"title":"Hashnode","slug":"hashnode","hex":"2962FF","source":"https://hashnode.com/media","group":5,"jelly":"Send"},
 "si_haskell":{"title":"Haskell","slug":"haskell","hex":"5D4F85","source":"https://wiki.haskell.org/Thompson-Wheeler_logo","group":6,"jelly":"Code"},
 "si_hasura":{"title":"Hasura","slug":"hasura","hex":"1EB4D4","source":"https://github.com/hasura/graphql-engine/blob/5e2f5d470cdc2a7e59db7a3d5e94475a00bb2ac6/docs/static/img/logo.svg","group":5,"jelly":"Globe"},
-"si_hatenabookmark":{"title":"Hatena Bookmark","slug":"hatenabookmark","hex":"00A4DE","source":"https://hatenacorp.jp/press/resource","group":5,"jelly":"Monitor"}
+"si_hatenabookmark":{"title":"Hatena Bookmark","slug":"hatenabookmark","hex":"00A4DE","source":"https://hatenacorp.jp/press/resource","group":5,"jelly":"Monitor"},
+"si_haveibeenpwned":{"title":"Have I Been Pwned","slug":"haveibeenpwned","hex":"030304","source":"https://github.com/HaveIBeenPwned/Branding/blob/d5a5d3c252a461c6c7e2ae60942fc80e50d2755d/Logos/Icon/Icon.svg","license":{"type":"BSD-3-Clause"},"aliases":{"aka":["HIBP"]},"group":8,"jelly":"Activity"}
 }

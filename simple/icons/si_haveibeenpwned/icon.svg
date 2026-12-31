@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_haveibeenpwned" width="128" height="128" viewBox="0 0 24 24" fill="#526FC1">
+  <style>
+    .si_haveibeenpwned_tile {
+      transform-origin: var(--pivot);
+      --motion: si_haveibeenpwned_scan 540ms cubic-bezier(.35,0,.22,1) var(--delay);
+    }
+    .si_haveibeenpwned_tile > g { transform-origin: inherit }
+    .si_haveibeenpwned_echo {
+      --motion: si_haveibeenpwned_drop 570ms cubic-bezier(.32,0,.2,1) 230ms;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_haveibeenpwned_tile,
+      svg.si_haveibeenpwned:hover .si_haveibeenpwned_tile > g { animation: var(--motion) }
+      svg.si_haveibeenpwned:hover .si_haveibeenpwned_tile {
+        transform: none !important;
+        fill: var(--ink,#526FC1) !important;
+      }
+    }
+    @keyframes si_haveibeenpwned_scan {
+      0%,100% { transform: none; fill: #526FC1 }
+      15% { transform: matrix(1.03,0,.062,.72,0,0) }
+      38% { transform: var(--lift) matrix(.93,0,-.058,1.22,0,0); fill: #299FBA }
+      63% { transform: matrix(1.03,0,.034,.86,0,0); fill: #526FC1 }
+      81% { transform: matrix(.99,0,-.014,1.06,0,0) }
+    }
+    @keyframes si_haveibeenpwned_drop {
+      0%,100% { transform: none }
+      15% { transform: matrix(1.03,0,.07,.68,0,0) }
+      39% { transform: matrix(.92,0,-.068,1.26,-.47,2.35) }
+      65% { transform: matrix(1.03,0,.042,.82,0,0) }
+      82% { transform: matrix(.98,0,-.02,1.08,-.075,.375) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_haveibeenpwned_tile" style="--pivot:3.35px 13.4px;--delay:0ms;--lift:translate(.12px,-.6px)">
+    <g>
+      <path d="M3.91 4.9H6.3C6.82 4.9 6.97 5.27 6.87 5.8L5.49 12.7Q5.35 13.4 4.49 13.4H2.1C1.58 13.4 1.43 13.03 1.53 12.5L2.91 5.6Q3.05 4.9 3.91 4.9Z"/>
+    </g>
+  </g>
+  <g class="si_haveibeenpwned_tile" style="--pivot:8.85px 13.4px;--delay:85ms;--lift:translate(.52px,-2.6px)">
+    <g>
+      <path d="M8.59 9H10.98C11.5 9 11.65 9.37 11.55 9.9L10.99 12.7Q10.85 13.4 9.99 13.4H7.6C7.08 13.4 6.93 13.03 7.03 12.5L7.59 9.7Q7.73 9 8.59 9Z"/>
+    </g>
+  </g>
+  <g class="si_haveibeenpwned_tile" style="--pivot:14.35px 13.4px;--delay:170ms;--lift:translate(.43px,-2.15px)">
+    <g>
+      <path d="M13.86 10.15H16.25C16.77 10.15 16.92 10.52 16.82 11.05L16.49 12.7Q16.35 13.4 15.49 13.4H13.1C12.58 13.4 12.43 13.03 12.53 12.5L12.86 10.85Q13 10.15 13.86 10.15Z"/>
+    </g>
+  </g>
+  <g class="si_haveibeenpwned_tile" style="--pivot:19.85px 13.4px;--delay:260ms;--lift:translate(.34px,-1.7px)">
+    <g>
+      <path d="M19.36 10.15H21.75C22.27 10.15 22.42 10.52 22.32 11.05L21.99 12.7Q21.85 13.4 20.99 13.4H18.6C18.08 13.4 17.93 13.03 18.03 12.5L18.36 10.85Q18.5 10.15 19.36 10.15Z"/>
+    </g>
+  </g>
+  <g class="si_haveibeenpwned_tile si_haveibeenpwned_echo" fill="#328FBA" style="--pivot:8.55px 14.9px;--ink:#328FBA">
+    <g>
+      <path d="M7.41 14.9H9.8C10.32 14.9 10.47 15.27 10.37 15.8L9.81 18.6Q9.67 19.3 8.81 19.3H6.42C5.9 19.3 5.75 18.93 5.85 18.4L6.41 15.6Q6.55 14.9 7.41 14.9Z"/>
+    </g>
+  </g>
+</svg>
