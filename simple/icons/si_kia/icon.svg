@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kia" width="128" height="128" viewBox="0 0 24 24" fill="#427bb2">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kia_leg { transform-origin: 7.25px 12.1px; --si_kia_move: si_kia_kick }
+      .si_kia_fold { transform-origin: 3.64px 14.35px; --si_kia_move: si_kia_slide }
+      .si_kia_play, svg.si_kia:hover .si_kia_replay { animation: var(--si_kia_move) 800ms ease-in-out }
+      svg.si_kia:hover .si_kia_play { transform: none !important; opacity: 1 !important }
+      .si_kia_pen, svg.si_kia:hover .si_kia_retrace { animation: si_kia_write 800ms linear; opacity: 1 }
+      svg.si_kia:hover .si_kia_pen { opacity: 0 }
+      @keyframes si_kia_write {
+        0% { stroke-dashoffset: 38 }
+        16% { stroke-dashoffset: 32 }
+        31% { stroke-dashoffset: 24 }
+        41% { stroke-dashoffset: 20 }
+        57% { stroke-dashoffset: 10 }
+        69%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_kia_kick {
+        0%, 21% { transform: rotate(-33deg) scale(.06); opacity: 0 }
+        24% { opacity: 1 }
+        38% { transform: rotate(8deg) scale(1.05,1.12) }
+        48% { transform: rotate(-4deg) scale(.97,.91) }
+        59%, 100% { transform: none }
+      }
+      @keyframes si_kia_slide {
+        0%, 13% { transform: scale(.15) }
+        29% { transform: scale(1.17) }
+        47% { transform: scale(.93) }
+        72% { transform: scale(1.12) }
+        87% { transform: scale(.97) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_kia_ink" maskUnits="userSpaceOnUse" x="0" y="7" width="24" height="10">
+      <g fill="none" stroke="white" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="40 50">
+        <path class="si_kia_pen" d="M2.6 9.1V13.72H3.85L10.1 9.96H12.59V14.02H14.48L20.63 10.04H21.39V15.1"/>
+        <path class="si_kia_retrace" opacity="0" d="M2.6 9.1V13.72H3.85L10.1 9.96H12.59V14.02H14.48L20.63 10.04H21.39V15.1"/>
+      </g>
+    </mask>
+    <clipPath id="si_kia_ribbon"><use href="#si_kia_letters"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kia_leg si_kia_play">
+    <g class="si_kia_leg si_kia_replay">
+      <path d="M6.36 12.56L7.88 11.64L10.32 14.1Q10.56 14.37 10.2 14.37H8.44Q8.2 14.37 8.02 14.19Z"/>
+    </g>
+  </g>
+  <g mask="url(#si_kia_ink)">
+    <path id="si_kia_letters" d="M1.5 11.22Q1.5 10.83 1.84 10.63L3.48 9.59Q3.72 9.44 3.72 9.72V12.92Q3.72 13.11 3.9 13L9.39 9.69Q9.58 9.58 9.82 9.58H13.23Q13.69 9.58 13.69 10.04V13.58Q13.69 13.79 13.87 13.67L19.94 9.73Q20.17 9.58 20.43 9.58H22.04Q22.5 9.58 22.5 10.04V12.81Q22.5 13.16 22.19 13.36L20.51 14.43Q20.28 14.57 20.28 14.3V11.53Q20.28 11.3 20.09 11.43L15.77 14.24Q15.57 14.37 15.3 14.37H11.97Q11.51 14.37 11.51 13.91V10.35Q11.51 10.16 11.34 10.26L4.73 14.25Q4.53 14.37 4.33 14.37H1.96Q1.5 14.37 1.5 13.91Z"/>
+    <g clip-path="url(#si_kia_ribbon)">
+      <g class="si_kia_fold si_kia_play">
+        <g class="si_kia_fold si_kia_replay">
+          <path fill="#18b397" d="M2.5 14.69C3.38 14.24 3.29 13.47 4.04 12.87L5.2 12.08C6.21 11.4 7.06 12.87 6.13 13.56L4.37 14.79Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
