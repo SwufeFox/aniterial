@@ -1073,5 +1073,6 @@ const simpleIcons = {
 "si_fineco":{"title":"Fineco","slug":"fineco","hex":"00549F","source":"https://finecobank.com","group":5,"jelly":"Table"},
 "si_fing":{"title":"Fing","slug":"fing","hex":"009AEE","source":"https://www.fing.com","group":5,"jelly":"Status"},
 "si_firefish":{"title":"Firefish","slug":"firefish","hex":"F07A5B","source":"https://joinfirefish.org/about/#brand","guidelines":"https://joinfirefish.org/about/#brand","group":1,"jelly":"Group"},
-"si_fireflyiii":{"title":"Firefly III","slug":"fireflyiii","hex":"CD5029","source":"https://docs.firefly-iii.org/explanation/more-information/logo","group":2,"jelly":"Flame"}
+"si_fireflyiii":{"title":"Firefly III","slug":"fireflyiii","hex":"CD5029","source":"https://docs.firefly-iii.org/explanation/more-information/logo","group":2,"jelly":"Flame"},
+"si_firefox":{"title":"Firefox","slug":"firefox","hex":"FF7139","source":"https://mozilla.design/firefox/logos-usage/","guidelines":"https://mozilla.design/firefox/logos-usage/","group":2,"jelly":"Flame"}
 }
