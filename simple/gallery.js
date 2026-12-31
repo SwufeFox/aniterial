@@ -1489,5 +1489,6 @@ const simpleIcons = {
 "si_infomaniak":{"title":"Infomaniak","slug":"infomaniak","hex":"0098FF","source":"https://www.infomaniak.com/en/about/press","group":5,"jelly":"File"},
 "si_infoq":{"title":"InfoQ","slug":"infoq","hex":"2C6CAF","source":"https://www.infoq.com","group":5,"jelly":"Sources"},
 "si_infosys":{"title":"Infosys","slug":"infosys","hex":"007CC3","source":"https://www.infosys.com/newsroom/journalist-resources/infosyslogo.html","group":5,"jelly":"Knowledge"},
-"si_infracost":{"title":"Infracost","slug":"infracost","hex":"DB44B8","source":"https://www.infracost.io/img/logo.svg","group":7,"jelly":"Gift"}
+"si_infracost":{"title":"Infracost","slug":"infracost","hex":"DB44B8","source":"https://www.infracost.io/img/logo.svg","group":7,"jelly":"Gift"},
+"si_infuse":{"title":"Infuse","slug":"infuse","hex":"FF8000","source":"https://static.firecore.com/images/icons/infuse-mono.svg","guidelines":"https://firecore.com/terms","group":2,"jelly":"Play"}
 }
