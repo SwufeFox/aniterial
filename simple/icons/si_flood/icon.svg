@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_flood" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="1.85" stroke-linecap="round">
+  <style>
+    .si_flood_replay { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_flood:hover .si_flood_load { visibility: hidden }
+      svg.si_flood:hover .si_flood_replay { display: inline }
+      svg.si_flood .si_flood_load .si_flood_rim,
+      svg.si_flood:hover .si_flood_replay .si_flood_rim {
+        transform-origin: 12px 12px;
+        animation: si_flood_bounce 800ms ease-in-out;
+      }
+      svg.si_flood .si_flood_load .si_flood_wave,
+      svg.si_flood:hover .si_flood_replay .si_flood_wave {
+        transform-origin: 12px 14px;
+        animation: si_flood_ripple 800ms ease-in-out;
+      }
+    }
+    @keyframes si_flood_ripple {
+      10% {
+        transform: scale(1,.89);
+        d: path("M6.1 13.9 C7.35 13.9 7.6 12.3 8.8 12.3 C10.1 12.3 10.3 13.9 11.65 13.9 C13.15 13.9 13.3 10.3 14.85 10.3 C16.4 10.3 16.45 13.9 17.9 13.9");
+      }
+      29% {
+        transform: scale(.98,1.04);
+        d: path("M6.1 13.2 C7.25 13.2 7.25 8.7 8.85 8.7 C10.5 8.7 10.3 13.9 11.95 13.9 C13.2 13.9 13.5 11.35 14.8 11.35 C16.1 11.35 16.5 13.9 17.9 13.9");
+      }
+      45% {
+        transform: scale(.98,1);
+        d: path("M6.1 13.9 C7.45 13.9 8 10.9 9.45 10.9 C10.55 10.9 10.8 12.6 11.85 12.6 C13.1 12.6 13.15 8 14.7 8 C16.35 8 16.4 13.6 17.9 13.6");
+      }
+      60% {
+        transform: scale(1,.94);
+        d: path("M6.1 13.9 C7.35 13.9 7.6 11.95 8.85 11.95 C10.1 11.95 10.6 14.2 11.95 14.2 C13.65 14.2 13.7 9.95 15.2 9.95 C16.55 9.95 16.65 12.95 17.9 12.95");
+      }
+      76% {
+        transform: scale(1,1.02);
+        d: path("M6.1 13.9 C7.3 13.9 7.55 11.25 8.85 11.25 C10.2 11.25 10.25 13.55 11.65 13.55 C13.2 13.55 13.35 9 14.85 9 C16.45 9 16.45 14 17.9 14");
+      }
+      94%,100% { transform: none; d: path("M6.1 13.9 C7.3 13.9 7.55 11.55 8.85 11.55 C10.2 11.55 10.3 13.65 11.7 13.65 C13.25 13.65 13.35 9.35 14.9 9.35 C16.45 9.35 16.45 13.9 17.9 13.9") }
+    }
+    @keyframes si_flood_bounce {
+      0%,12%,100% { transform: none }
+      23% { transform: scale(1.043,.954) }
+      40% { transform: scale(.982,1.056) }
+      57% { transform: scale(1.048,.963) }
+      72% { transform: scale(.987,1.023) }
+      86% { transform: scale(1.009,.993) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g class="si_flood_load">
+    <circle class="si_flood_rim" cx="12" cy="12" r="9.6" stroke="#347EF6"/>
+    <path class="si_flood_wave" stroke="#10B391" d="M6.1 13.9 C7.3 13.9 7.55 11.55 8.85 11.55 C10.2 11.55 10.3 13.65 11.7 13.65 C13.25 13.65 13.35 9.35 14.9 9.35 C16.45 9.35 16.45 13.9 17.9 13.9"/>
+  </g>
+  <g class="si_flood_replay" display="none">
+    <circle class="si_flood_rim" cx="12" cy="12" r="9.6" stroke="#347EF6"/>
+    <path class="si_flood_wave" stroke="#10B391" d="M6.1 13.9 C7.3 13.9 7.55 11.55 8.85 11.55 C10.2 11.55 10.3 13.65 11.7 13.65 C13.25 13.65 13.35 9.35 14.9 9.35 C16.45 9.35 16.45 13.9 17.9 13.9"/>
+  </g>
+</svg>

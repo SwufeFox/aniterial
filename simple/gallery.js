@@ -1093,5 +1093,6 @@ const simpleIcons = {
 "si_flickr":{"title":"Flickr","slug":"flickr","hex":"0063DC","source":"https://www.flickr.com","group":5,"jelly":"More"},
 "si_flightaware":{"title":"Flightaware","slug":"flightaware","hex":"19315B","source":"https://flightaware.com/about/logo","group":5,"jelly":"Share"},
 "si_flipboard":{"title":"Flipboard","slug":"flipboard","hex":"E12828","source":"https://about.flipboard.com/brand-guidelines","group":1,"jelly":"Group"},
-"si_floatplane":{"title":"Floatplane","slug":"floatplane","hex":"00AEEF","source":"https://www.floatplane.com","group":5,"jelly":"Send"}
+"si_floatplane":{"title":"Floatplane","slug":"floatplane","hex":"00AEEF","source":"https://www.floatplane.com","group":5,"jelly":"Send"},
+"si_flood":{"title":"Flood","slug":"flood","hex":"4285F4","source":"https://flood.io","group":5,"jelly":"Activity"}
 }
