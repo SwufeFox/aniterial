@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_farfetch" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="FARFETCH">
+  <style>
+    @keyframes si_farfetch_draw {
+      0% { stroke-dashoffset:105; opacity:0 }
+      6% { opacity:1 }
+      100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_farfetch_rise {
+      0% { transform:scale(.78,.8) }
+      56% { transform:scale(1.04,1.035) }
+      74% { transform:scale(.976,.975) }
+      90% { transform:scale(1.008,1.012) }
+      100% { transform:scale(1) }
+    }
+    @keyframes si_farfetch_follow {
+      0% { transform:scale(.74,.82) }
+      55% { transform:scale(1.065,1.026) }
+      75% { transform:scale(.96,.96) }
+      90% { transform:scale(1.017,1.013) }
+      100% { transform:scale(1) }
+    }
+    @keyframes si_farfetch_link {
+      0% { transform:scale(.72,.93) }
+      54% { transform:scale(1.05,.91) }
+      72% { transform:scale(.955,1.12) }
+      88% { transform:scale(1.014,.97) }
+      100% { transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_farfetch g.si_farfetch_outer, svg.si_farfetch:hover path.si_farfetch_outer {
+        transform-origin:3.5px 20.5px;
+        animation:si_farfetch_draw 412ms cubic-bezier(.45,.06,.38,1) backwards,
+                  si_farfetch_rise 728ms ease-in-out backwards
+      }
+      .si_farfetch g.si_farfetch_inner, svg.si_farfetch:hover path.si_farfetch_inner {
+        transform-origin:10.9px 20.5px;
+        animation:si_farfetch_draw 350ms cubic-bezier(.45,.06,.38,1) 125ms backwards,
+                  si_farfetch_follow 635ms ease-in-out 125ms backwards
+      }
+      .si_farfetch g.si_farfetch_bar, svg.si_farfetch:hover path.si_farfetch_bar {
+        transform-origin:3.75px 14.7px;
+        animation:si_farfetch_draw 245ms cubic-bezier(.45,.06,.38,1) 330ms backwards,
+                  si_farfetch_link 470ms ease-in-out 330ms backwards
+      }
+      svg.si_farfetch:hover g {
+        transform:none!important;
+        opacity:1!important;
+        stroke-dashoffset:0!important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#6953E8" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="104 212">
+    <g class="si_farfetch_outer">
+      <path class="si_farfetch_outer" pathLength="100" d="M3.5 20.5V8.1C3.5 4.95 5 3.5 8.15 3.5H20.5"/>
+    </g>
+    <g class="si_farfetch_inner" stroke="#9978FA">
+      <path class="si_farfetch_inner" pathLength="100" d="M10.9 20.5V12.4C10.9 10.15 12.08 9.1 14.3 9.1H20.5"/>
+    </g>
+    <g class="si_farfetch_bar" stroke-width="3.2">
+      <path class="si_farfetch_bar" pathLength="100" d="M3.75 14.7H20.6"/>
+    </g>
+  </g>
+</svg>
