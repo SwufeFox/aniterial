@@ -1106,5 +1106,6 @@ const simpleIcons = {
 "si_flyway":{"title":"Flyway","slug":"flyway","hex":"CC0200","source":"https://github.com/flyway/flywaydb.org/blob/8a7923cb9ead016442d4c5caf2e8ba5a9bfad5cf/assets/logo/flyway-logo.png","group":1,"jelly":"File"},
 "si_fmod":{"title":"FMOD","slug":"fmod","hex":"000000","source":"https://www.fmod.com/attribution","guidelines":"https://www.fmod.com/attribution","group":8,"jelly":"Mic"},
 "si_fnac":{"title":"Fnac","slug":"fnac","hex":"E1A925","source":"https://www.fnac.com","group":3,"jelly":"Board"},
-"si_folium":{"title":"Folium","slug":"folium","hex":"77B829","source":"https://python-visualization.github.io/folium/","group":4,"jelly":"Sprout"}
+"si_folium":{"title":"Folium","slug":"folium","hex":"77B829","source":"https://python-visualization.github.io/folium/","group":4,"jelly":"Sprout"},
+"si_folo":{"title":"Folo","slug":"folo","hex":"FF5C00","source":"https://app.follow.is/icon.svg","group":2,"jelly":"Filter"}
 }
