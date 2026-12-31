@@ -1441,5 +1441,6 @@ const simpleIcons = {
 "si_i18next":{"title":"i18next","slug":"i18next","hex":"26A69A","source":"https://github.com/i18next/i18next-gitbook/blob/32efcfd9c59ae55cc63a60e633dbc1651c7950ad/assets/img/logo.svg","group":5,"jelly":"Sprout"},
 "si_i3":{"title":"i3","slug":"i3","hex":"52C0FF","source":"https://github.com/i3/i3/blob/d6e2a38b5cdf200c0fb82fc4cf7fff7dbcdeb605/logo.svg","group":5,"jelly":"Attach"},
 "si_iata":{"title":"IATA","slug":"iata","hex":"004E81","source":"https://commons.wikimedia.org/wiki/File:IATAlogo.svg","group":5,"jelly":"Globe"},
-"si_ibeacon":{"title":"iBeacon","slug":"ibeacon","hex":"3D7EBB","source":"https://developer.apple.com/ibeacon/","group":5,"jelly":"Mic"}
+"si_ibeacon":{"title":"iBeacon","slug":"ibeacon","hex":"3D7EBB","source":"https://developer.apple.com/ibeacon/","group":5,"jelly":"Mic"},
+"si_iberia":{"title":"Iberia","slug":"iberia","hex":"D7192D","source":"https://iberia.com","group":1,"jelly":"Checkpoint"}
 }

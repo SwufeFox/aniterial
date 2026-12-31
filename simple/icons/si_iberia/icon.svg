@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_iberia" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_iberia_takeoff {
+      0%,100% { transform:none }
+      21% { transform:translate(-1.26px,1.53px) rotate(6deg) scale(.86,.88) }
+      48% { transform:translate(1.42px,-1.39px) rotate(-7deg) scale(1.01,.98) }
+      69% { transform:translate(-.33px,.36px) rotate(2deg) scale(.98,1.03) }
+      86% { transform:translate(.13px,-.15px) rotate(-.7deg) }
+    }
+    @keyframes si_iberia_slipstream {
+      0%,10%,100% { transform:none }
+      26% { transform:translate(-1.56px,.25px) scale(.89,.93) }
+      43% { transform:translate(-.75px,-.42px) scale(1.09,1.02) }
+      60% { transform:translate(.2px,-.61px) scale(.87,.84) }
+      78% { transform:translate(-.18px,.1px) scale(1.04,1.02) }
+      91% { transform:translate(.06px,-.09px) scale(.985,.99) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_iberia_wings { transform-origin:12px 12px }
+      .si_iberia_gold { transform-origin:22px 5px }
+      .si_iberia_wings.si_iberia_auto,svg.si_iberia:hover .si_iberia_wings.si_iberia_replay {
+        animation:si_iberia_takeoff 760ms cubic-bezier(.37,0,.27,1)
+      }
+      .si_iberia_gold.si_iberia_auto,svg.si_iberia:hover .si_iberia_gold.si_iberia_replay {
+        animation:si_iberia_slipstream 800ms cubic-bezier(.4,0,.24,1)
+      }
+      svg.si_iberia:hover .si_iberia_auto { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_iberia_wings si_iberia_auto">
+    <g class="si_iberia_wings si_iberia_replay">
+      <path fill="#fa304e" d="M1.78 18.67 4.32 16.11C8.37 12.08 14.6 8.98 19.85 8.53 20.62 8.46 21.14 9.18 20.85 9.9L19.6 13C17.44 18.22 12.44 20.24 2.43 20.24 1.6 20.24 1.18 19.28 1.78 18.67Z"/>
+      <g class="si_iberia_gold si_iberia_auto">
+        <g class="si_iberia_gold si_iberia_replay">
+          <path fill="#ffbc08" d="M9.96 9.03 13.4 5.91C15.23 4.25 17.83 3.8 21.65 3.8 22.31 3.8 22.73 4.42 22.49 5.04L22.26 5.63C22.07 6.13 21.65 6.41 21.04 6.46 17.3 6.78 13.9 7.95 10.57 9.82 10.02 10.13 9.49 9.46 9.96 9.03Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
