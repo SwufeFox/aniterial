@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_laravelhorizon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_laravelhorizon_auto, .si_laravelhorizon_replay {
+        transform-origin: 12px 12px;
+      }
+      .si_laravelhorizon_roll.si_laravelhorizon_auto,
+      svg.si_laravelhorizon:hover .si_laravelhorizon_roll.si_laravelhorizon_replay {
+        animation: si_laravelhorizon_roll .8s cubic-bezier(.38,0,.29,1);
+      }
+      .si_laravelhorizon_swell.si_laravelhorizon_auto,
+      svg.si_laravelhorizon:hover .si_laravelhorizon_swell.si_laravelhorizon_replay {
+        animation: si_laravelhorizon_swell .8s ease-in-out;
+      }
+      .si_laravelhorizon_rim.si_laravelhorizon_auto,
+      svg.si_laravelhorizon:hover .si_laravelhorizon_rim.si_laravelhorizon_replay {
+        animation: si_laravelhorizon_bounce .76s ease-in-out;
+      }
+      svg.si_laravelhorizon:hover .si_laravelhorizon_auto { transform: none !important }
+      @keyframes si_laravelhorizon_roll {
+        0% { transform: translateX(-14px) }
+        66% { transform: translateX(1.08px) }
+        84% { transform: translateX(-.34px) }
+        100% { transform: translateX(0) }
+      }
+      @keyframes si_laravelhorizon_swell {
+        0%, 100% { transform: translateY(0) scaleY(1) }
+        13% { transform: translateY(.24px) scaleY(.85) }
+        36% { transform: translateY(-.64px) scaleY(1.36) }
+        61% { transform: translateY(.31px) scaleY(.8) }
+        80% { transform: translateY(-.1px) scaleY(1.1) }
+      }
+      @keyframes si_laravelhorizon_bounce {
+        0%, 14%, 100% { transform: translateY(0) scale(1) }
+        32% { transform: translateY(.32px) scale(1.048,.935) }
+        52% { transform: translateY(-.36px) scale(.962,1.043) }
+        71% { transform: translateY(.15px) scale(1.02,.977) }
+        87% { transform: translateY(-.05px) scale(.994,1.007) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_laravelhorizon_pool">
+      <circle cx="12" cy="12" r="9"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_laravelhorizon_rim si_laravelhorizon_auto">
+    <g class="si_laravelhorizon_rim si_laravelhorizon_replay">
+      <g clip-path="url(#si_laravelhorizon_pool)">
+        <g class="si_laravelhorizon_swell si_laravelhorizon_auto">
+          <g class="si_laravelhorizon_swell si_laravelhorizon_replay">
+            <g class="si_laravelhorizon_roll si_laravelhorizon_auto">
+              <g class="si_laravelhorizon_roll si_laravelhorizon_replay">
+                <path fill="#1dc89d" d="M1.5 13.75c3.5 0 3.5-3.5 7-3.5s3.5 3.5 7 3.5 3.5-3.5 7-3.5 3.5 3.5 7 3.5 3.5-3.5 7-3.5V26h-35Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="9.1" fill="none" stroke="#506ca6" stroke-width="2.8"/>
+    </g>
+  </g>
+</svg>
