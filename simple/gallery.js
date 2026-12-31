@@ -1617,5 +1617,6 @@ const simpleIcons = {
 "si_kenmei":{"title":"Kenmei","slug":"kenmei","hex":"545C64","source":"https://www.kenmei.co","group":5,"jelly":"Knowledge"},
 "si_kentico":{"title":"Kentico","slug":"kentico","hex":"F05A22","source":"https://www.kentico.com","group":2,"jelly":"Lightbulb"},
 "si_keploy":{"title":"Keploy","slug":"keploy","hex":"FF914D","source":"https://keploy.io/docs","group":2,"jelly":"Bolt"},
-"si_keras":{"title":"Keras","slug":"keras","hex":"D00000","source":"https://keras.io","group":1,"jelly":"Stop"}
+"si_keras":{"title":"Keras","slug":"keras","hex":"D00000","source":"https://keras.io","group":1,"jelly":"Stop"},
+"si_keybase":{"title":"Keybase","slug":"keybase","hex":"33A0FF","source":"https://github.com/keybase/client/tree/a144e0ce38ee9e495cc5acbcd4ef859f5534d820/media/logos","group":5,"jelly":"Key"}
 }
