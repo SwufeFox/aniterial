@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_joplin" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Joplin">
+  <style>
+    @keyframes si_joplin_roll {
+      0% { stroke-dashoffset: 62 }
+      13% { stroke-dashoffset: 72 }
+      64%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_joplin_spring {
+      0%,100% { transform: none }
+      14% { transform: skewX(4deg) scale(.9,.82) }
+      40% { transform: skewX(-3deg) scale(1.04,1.046) }
+      60% { transform: skewX(1.8deg) scale(1.055,.914) }
+      79% { transform: skewX(-.9deg) scale(.978,1.023) }
+      91% { transform: scale(1.01,.99) }
+    }
+    @keyframes si_joplin_serif {
+      0%,9%,100% { transform: none }
+      24% { transform: translateY(.45px) rotate(-6deg) scale(1.08,.88) }
+      47% { transform: translateY(-.23px) rotate(7deg) scale(.94,1.05) }
+      66% { transform: translateY(.21px) rotate(-4deg) scale(1.05,.94) }
+      84% { transform: rotate(1.6deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_joplin_body { transform-origin: 16px 3.6px }
+      .si_joplin_cap { transform-origin: 16px 4px }
+      .si_joplin_load.si_joplin_body, svg.si_joplin:hover .si_joplin_again.si_joplin_body {
+        animation: si_joplin_spring 752ms ease-in-out }
+      .si_joplin_load.si_joplin_cap, svg.si_joplin:hover .si_joplin_again.si_joplin_cap {
+        animation: si_joplin_serif 800ms ease-in-out }
+      .si_joplin_ink, svg.si_joplin:hover .si_joplin_ink_again {
+        animation: si_joplin_roll 800ms cubic-bezier(.28,.07,.25,1) }
+      svg.si_joplin:hover .si_joplin_load { transform: none !important }
+      svg.si_joplin:hover .si_joplin_ink { stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_joplin_curl" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="#fff" d="M13 2H19V14H13Z"/>
+      <g class="si_joplin_ink">
+        <path class="si_joplin_ink_again" fill="none" stroke="#fff" stroke-width="5.6"
+              stroke-linecap="round" pathLength="100" stroke-dasharray="105 210"
+              d="M16 12.8V16.13C16 18.87 14.18 20.44 11.44 20.44C8 20.44 5.18 18.1 5.18 15.09C5.18 12.54 7.52 10.65 10.35 11L12.25 11.35"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_joplin_load si_joplin_body">
+    <g class="si_joplin_again si_joplin_body">
+      <g mask="url(#si_joplin_curl)">
+        <path fill="#1071D3" d="M13.65 3.4H18.3V16.18C18.3 19.79 15.55 21.45 11.55 21.45C6.92 21.45 3.06 18.92 3.06 15.09C3.06 11.64 5.84 9.06 9.46 9.06Q10.52 9.06 11.22 9.22Q11.81 9.34 11.81 9.93V12.44Q11.81 13.36 10.98 13.16C8.9 12.61 7.3 13.54 7.3 15.09C7.3 16.94 9.26 18.45 11.35 18.45C12.86 18.45 13.65 17.57 13.65 16.13Z"/>
+        <path fill="#20AEFA" d="M18.3 16.18C18.3 20.02 15.46 22.4 11.55 22.4C6.92 22.4 3.06 19.26 3.06 15.09C3.06 17.58 7.2 20.48 12.05 20.48C15.13 20.48 18.3 19.28 18.3 16.18Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_joplin_load si_joplin_cap">
+    <g class="si_joplin_again si_joplin_cap">
+      <rect x="11" y="1.6" width="10" height="3.4" rx="1.17" fill="#20AEFA"/>
+    </g>
+  </g>
+</svg>
