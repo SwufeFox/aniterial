@@ -1205,5 +1205,6 @@ const simpleIcons = {
 "si_githubactions":{"title":"GitHub Actions","slug":"githubactions","hex":"2088FF","source":"https://github.com/features/actions","group":5,"jelly":"Connect"},
 "si_githubcopilot":{"title":"GitHub Copilot","slug":"githubcopilot","hex":"000000","source":"https://primer.style/foundations/icons/copilot-24","license":{"type":"MIT"},"group":8,"jelly":"Code"},
 "si_githubpages":{"title":"GitHub Pages","slug":"githubpages","hex":"222222","source":"https://pages.github.com","group":8,"jelly":"Knowledge"},
-"si_githubsponsors":{"title":"GitHub Sponsors","slug":"githubsponsors","hex":"EA4AAA","source":"https://github.com/sponsors","group":7,"jelly":"Like"}
+"si_githubsponsors":{"title":"GitHub Sponsors","slug":"githubsponsors","hex":"EA4AAA","source":"https://github.com/sponsors","group":7,"jelly":"Like"},
+"si_gitignoredotio":{"title":"gitignore.io","slug":"gitignoredotio","hex":"204ECF","source":"https://docs.gitignore.io/design/logo","group":5,"jelly":"Terminal"}
 }
