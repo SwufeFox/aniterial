@@ -1019,5 +1019,6 @@ const simpleIcons = {
 "si_expo":{"title":"Expo","slug":"expo","hex":"1C2024","source":"https://expo.dev/brand/","guidelines":"https://expo.dev/brand/","group":8,"jelly":"Chevron"},
 "si_express":{"title":"Express","slug":"express","hex":"0A0A0A","source":"https://github.com/openjs-foundation/artwork/blob/3816245ebbf4707bdafde748350ac8476b6b5b62/projects/express/express-icon-black.svg","aliases":{"aka":["Express.js"]},"group":8,"jelly":"Code"},
 "si_expressdotcom":{"title":"Express.com","slug":"expressdotcom","hex":"000000","source":"https://www.express.com","group":8,"jelly":"Sort"},
-"si_expressvpn":{"title":"ExpressVPN","slug":"expressvpn","hex":"DA3940","source":"https://www.expressvpn.com/press","guidelines":"https://www.expressvpn.com/press","group":1,"jelly":"Like"}
+"si_expressvpn":{"title":"ExpressVPN","slug":"expressvpn","hex":"DA3940","source":"https://www.expressvpn.com/press","guidelines":"https://www.expressvpn.com/press","group":1,"jelly":"Like"},
+"si_eyeem":{"title":"EyeEm","slug":"eyeem","hex":"000000","source":"https://www.eyeem.com","group":8,"jelly":"Camera"}
 }
