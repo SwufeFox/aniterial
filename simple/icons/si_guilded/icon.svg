@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_guilded" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_guilded_arrive {
+      0% { transform: translate(-1.25px,-1.8px) rotate(-13deg) scale(.43,.81) }
+      24% { transform: translate(-.18px,-.52px) rotate(-3deg) scale(.88,1.04) }
+      42% { transform: translateY(1.18px) rotate(1.25deg) scale(1.065,.87) }
+      62% { transform: translateY(-.38px) rotate(-1deg) scale(.967,1.048) }
+      81% { transform: translateY(.16px) rotate(.3deg) scale(1.014,.982) }
+      100% { transform: none }
+    }
+    @keyframes si_guilded_return {
+      0% { transform: scaleX(.57) }
+      26% { transform: scaleX(.45) }
+      61% { transform: scaleX(1.07) }
+      78% { transform: scaleX(.955) }
+      91% { transform: scaleX(1.012) }
+      100% { transform: none }
+    }
+    @keyframes si_guilded_glint {
+      0% { transform: translateX(10.8px) scaleX(.35) }
+      27% { transform: translateX(9.6px) scaleX(.84) }
+      49% { transform: translateX(4.4px) scaleX(1.63) }
+      68% { transform: translateX(-.68px) scaleX(.83) }
+      83% { transform: translateX(.29px) scaleX(1.09) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_guilded_shield { transform-origin: 12px 12px }
+      .si_guilded_bar { transform-origin: 20.3px 13.5px }
+      .si_guilded_light { transform-origin: 6.65px 4.8px }
+      .si_guilded_shield.si_guilded_load, svg.si_guilded:hover .si_guilded_shield.si_guilded_replay { animation: si_guilded_arrive .74s ease-in-out }
+      .si_guilded_bar.si_guilded_load, svg.si_guilded:hover .si_guilded_bar.si_guilded_replay { animation: si_guilded_return .72s ease-in-out }
+      .si_guilded_light.si_guilded_load, svg.si_guilded:hover .si_guilded_light.si_guilded_replay { animation: si_guilded_glint .8s ease-in-out }
+      svg.si_guilded:hover .si_guilded_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_guilded_shield si_guilded_load">
+    <g class="si_guilded_shield si_guilded_replay">
+      <path fill="#FFBF32" d="M3.18 2.75H20.7C21.8 2.75 22.47 3.4 22.4 4.46L22.31 5.55Q22.19 6.85 20.88 6.85H7.27Q6.14 6.85 6.39 8C7.06 11.78 8.78 14.92 11.51 16.52Q12 16.81 12.49 16.52C13.87 15.75 14.98 14.65 15.8 13.5L16.67 12.8H20.3V13.5C18.43 17.03 15.88 19.59 12.65 21.04Q12 21.34 11.35 21.04C5.25 18.33 1.95 12.89 1.6 4.45Q1.53 2.75 3.18 2.75Z"/>
+      <g class="si_guilded_bar si_guilded_load">
+        <g class="si_guilded_bar si_guilded_replay">
+          <path fill="#FF8E26" d="M10.48 9.14H20.5C21.4 9.14 21.91 9.74 21.66 10.61Q21.23 12.06 20.3 13.5H12.16Q11.55 13.5 11.12 13.04C10.44 12.3 9.88 11.24 9.64 10.19Q9.4 9.14 10.48 9.14Z"/>
+        </g>
+      </g>
+      <g class="si_guilded_light si_guilded_load">
+        <g class="si_guilded_light si_guilded_replay">
+          <rect x="4.02" y="4.06" width="5.26" height="1.48" rx=".74" fill="#FFF1AE"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
