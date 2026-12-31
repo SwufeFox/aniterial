@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kitty" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kitty_window { --si_kitty_motion: si_kitty_press; transform-origin: 12px 20.75px }
+      .si_kitty_lights { --si_kitty_motion: si_kitty_lift; transform-origin: 7.4px 5.6px }
+      .si_kitty_prompt { --si_kitty_motion: si_kitty_type; transform-origin: 8.2px 14px }
+      .si_kitty_cursor { --si_kitty_motion: si_kitty_advance; transform-origin: 15.6px 17px }
+      .si_kitty_replay { transform-origin: inherit }
+      .si_kitty_auto, svg.si_kitty:hover .si_kitty_replay {
+        animation: var(--si_kitty_motion) 800ms ease-in-out;
+      }
+      svg.si_kitty:hover .si_kitty_auto { transform: none !important; opacity: 1 !important }
+      @keyframes si_kitty_press {
+        0%, 89%, 100% { transform: none }
+        13% { transform: scale(1.045,.89) }
+        30% { transform: translateY(-.55px) scale(.955,1.055) }
+        48% { transform: scale(1.035,.935) }
+        63% { transform: scale(.986,1.027) }
+        76% { transform: scale(1.007,.988) }
+      }
+      @keyframes si_kitty_lift {
+        0%, 12%, 78%, 100% { transform: none }
+        27% { transform: translateY(.42px) scale(1.03,.83) }
+        43% { transform: translateY(-.43px) scale(1,1.16) }
+        55% { transform: translateY(.32px) scale(1.03,.87) }
+        67% { transform: translateY(-.13px) }
+      }
+      @keyframes si_kitty_type {
+        0%, 65%, 100% { transform: none; opacity: 1 }
+        12% { transform: scale(.48,.62); opacity: 0 }
+        35% { transform: scale(.32,.44); opacity: 0 }
+        40% { opacity: 1 }
+        46% { transform: scale(1.16,.93) }
+        55% { transform: scale(.93,1.065) }
+      }
+      @keyframes si_kitty_advance {
+        0%, 59%, 100% { transform: none; opacity: 1 }
+        10% { transform: translateX(0) scale(.7,.08); opacity: 0 }
+        14% { transform: translateX(-7.5px) scale(.7,.08); opacity: 0 }
+        22% { transform: translateX(-7.5px) scale(.93,1.13); opacity: 1 }
+        29% { transform: translateX(-7.5px) scale(.8,1); opacity: 1 }
+        37% { transform: translate(-2.4px,-1.5px) scale(1.08,.87) }
+        45% { transform: translateX(.96px) scale(.96,1.14) }
+        52% { transform: translateX(-.28px) scale(1.05,.94) }
+        68%, 75% { transform: scale(.95,.06); opacity: 0 }
+        85% { transform: scale(.89,1.22); opacity: 1 }
+        93% { transform: scale(1.045,.91) }
+      }
+    }
+  </style>
+  <g class="si_kitty_auto si_kitty_window">
+    <g class="si_kitty_replay">
+      <path fill="#5652B7" d="M1.5 7.4h21v8.6c0 2.95-1.8 4.75-4.8 4.75H6.3c-3 0-4.8-1.8-4.8-4.75Z"/>
+      <path fill="#6089FA" d="M1.5 7.75c0-2.7 1.85-4.5 4.8-4.5h11.4c2.95 0 4.8 1.8 4.8 4.5Z"/>
+      <g class="si_kitty_auto si_kitty_lights" fill="#fff">
+        <g class="si_kitty_replay">
+          <circle cx="5.8" cy="5.6" r=".84"/>
+          <circle cx="9" cy="5.6" r=".84"/>
+        </g>
+      </g>
+      <g class="si_kitty_auto si_kitty_prompt">
+        <g class="si_kitty_replay">
+          <path d="M6.55 10.9 9.85 14l-3.3 3.1" fill="none" stroke="#fff" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <g class="si_kitty_auto si_kitty_cursor">
+        <g class="si_kitty_replay">
+          <rect x="12.25" y="15.9" width="6.7" height="2.35" rx="1.175" fill="#80FFD0"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
