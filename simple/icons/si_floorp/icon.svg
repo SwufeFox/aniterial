@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_floorp" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_floorp_shell { transform-origin: 12px 12px; --si_floorp_motion: si_floorp_spring 740ms }
+    .si_floorp_mark { transform-origin: 9.25px 12px; --si_floorp_motion: si_floorp_seat 720ms }
+    .si_floorp_top { transform-origin: 9.25px 6.5px; --si_floorp_motion: si_floorp_extend 700ms }
+    .si_floorp_middle { transform-origin: 9.25px 12.5px; --si_floorp_motion: si_floorp_reach 800ms }
+    .si_floorp_glint { --si_floorp_motion: si_floorp_sweep 760ms }
+    @keyframes si_floorp_spring {
+      0%   { transform: rotate(-14deg) scale(.81,.87) }
+      16%  { transform: rotate(-9deg) scale(.95,.79) }
+      42%  { transform: rotate(4deg) scale(1.015,1.073) }
+      65%  { transform: rotate(-1.8deg) scale(1.034,.962) }
+      84%  { transform: rotate(.6deg) scale(.99,1.013) }
+      100% { transform: none }
+    }
+    @keyframes si_floorp_seat {
+      0%,12% { transform: translateX(1.35px) scale(.9,.83) }
+      40%    { transform: translateX(-.32px) scale(1.02,1.025) }
+      66%    { transform: translateX(.12px) scale(.98,.985) }
+      100%   { transform: none }
+    }
+    @keyframes si_floorp_extend {
+      0%,17% { transform: scaleX(.45) }
+      48%    { transform: scaleX(1.055) }
+      70%    { transform: scaleX(.951) }
+      100%   { transform: none }
+    }
+    @keyframes si_floorp_reach {
+      0%,29% { transform: scaleX(.29) }
+      58%    { transform: scaleX(1.045) }
+      75%    { transform: scaleX(.942) }
+      89%    { transform: scaleX(1.013) }
+      100%   { transform: none }
+    }
+    @keyframes si_floorp_sweep {
+      0%,22% { stroke-dashoffset: 9 }
+      68%    { stroke-dashoffset: -.95 }
+      100%   { stroke-dashoffset: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_floorp .si_floorp_auto, svg.si_floorp:hover .si_floorp_replay {
+        animation: var(--si_floorp_motion) cubic-bezier(.38,0,.25,1);
+      }
+      svg.si_floorp:hover .si_floorp_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <g class="si_floorp_shell si_floorp_auto">
+    <g class="si_floorp_shell si_floorp_replay">
+      <path fill="#7239ED" d="M8.68 2.5h6.64Q17.2 2.5 18.22 4.17L22.04 10.35Q22.96 12 22.04 13.65L18.22 19.83Q17.2 21.5 15.32 21.5H8.68Q6.8 21.5 5.78 19.83L1.96 13.65Q1.04 12 1.96 10.35L5.78 4.17Q6.8 2.5 8.68 2.5Z"/>
+      <g class="si_floorp_glint si_floorp_auto">
+        <g class="si_floorp_glint si_floorp_replay">
+          <path fill="none" stroke="#A58BFF" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="11 14" d="M3.35 9.72L6.5 4.62Q7.26 3.35 8.68 3.35H10.63"/>
+        </g>
+      </g>
+      <g class="si_floorp_mark si_floorp_auto" fill="white">
+        <g class="si_floorp_mark si_floorp_replay">
+          <path d="M8.65 5H9.25V18.34C9.25 19.36 7.97 19.2 7.42 18.25L4.28 12.84Q3.8 12 4.28 11.16L7.42 5.75Q7.86 5 8.65 5Z"/>
+          <g class="si_floorp_top si_floorp_auto">
+            <g class="si_floorp_top si_floorp_replay">
+              <path d="M8.7 5H15.18Q16.1 5 16.56 5.8L17.26 7Q17.84 8 16.7 8H9.75Q9.25 8 9.25 8.5H8.7Z"/>
+            </g>
+          </g>
+          <g class="si_floorp_middle si_floorp_auto">
+            <g class="si_floorp_middle si_floorp_replay">
+              <path d="M8.45 10.5H9.25Q9.25 11 9.75 11H19C19.97 11 20.33 11.79 19.92 12.51L19.38 13.43Q19.04 14 18.35 14H9.75Q9.25 14 9.25 14.5H8.45Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
