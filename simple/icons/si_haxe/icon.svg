@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_haxe">
+  <style>
+    @keyframes si_haxe_spring {
+      0%   { transform: scale(.82,.86) }
+      14%  { transform: scale(.98,.74) }
+      34%  { transform: scale(.95,1.04) }
+      53%  { transform: scale(1.024,.977) }
+      72%  { transform: scale(.987,1.012) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_haxe_open {
+      0%   { transform: rotate(45deg) scaleX(.16) rotate(-45deg) }
+      11%  { transform: rotate(45deg) scaleX(.09) rotate(-45deg) }
+      48%  { transform: rotate(45deg) scaleX(1.085) rotate(-45deg) }
+      68%  { transform: rotate(45deg) scaleX(.94) rotate(-45deg) }
+      85%  { transform: rotate(45deg) scaleX(1.02) rotate(-45deg) }
+      100% { transform: rotate(45deg) scaleX(1) rotate(-45deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_haxe_body, .si_haxe_body > g { transform-origin: 12px 12px }
+      .si_haxe_fold, .si_haxe_fold > g { transform-origin: 8.05px 8.05px }
+      .si_haxe_body, svg.si_haxe:hover .si_haxe_body > g {
+        animation: si_haxe_spring 740ms ease-in-out
+      }
+      .si_haxe_fold, svg.si_haxe:hover .si_haxe_fold > g {
+        animation: si_haxe_open 650ms cubic-bezier(.34,0,.28,1) var(--si_haxe_delay,0ms) backwards
+      }
+      svg.si_haxe:hover .si_haxe_body, svg.si_haxe:hover .si_haxe_fold {
+        transform: none !important
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_haxe_paper">
+      <path fill="#FF9846" d="M2 2Q2.5 1.5 3.5 1.5H6.14Q6.8 1.5 7.4 1.8L12 4.1V6.1L8.4 8.4Z"/>
+      <path d="M2 2Q1.5 2.5 1.5 3.5V6.14Q1.5 6.8 1.8 7.4L4.1 12H6.1L8.4 8.4Z"/>
+      <path fill="currentColor" d="M1.9 2.12Q2 2 2.12 1.9L12 5.38L5.38 12Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_haxe_body"><g>
+    <g class="si_haxe_fold"><g>
+      <use href="#si_haxe_paper" color="#FFCD34" fill="#FFAB12"/>
+    </g></g>
+    <g transform="translate(24 0) scale(-1 1)" style="--si_haxe_delay:50ms">
+      <g class="si_haxe_fold"><g>
+        <use href="#si_haxe_paper" color="#F64427" fill="#FF6938"/>
+      </g></g>
+    </g>
+    <g transform="translate(24 24) scale(-1 -1)" style="--si_haxe_delay:100ms">
+      <g class="si_haxe_fold"><g>
+        <use href="#si_haxe_paper" color="#EF4029" fill="#FF653C"/>
+      </g></g>
+    </g>
+    <g transform="translate(0 24) scale(1 -1)" style="--si_haxe_delay:150ms">
+      <g class="si_haxe_fold"><g>
+        <use href="#si_haxe_paper" color="#FFB313" fill="#FFCB45"/>
+      </g></g>
+    </g>
+    <path fill="#FF7314" d="M12 4.1 19.9 12 12 19.9 4.1 12Z"/>
+  </g></g>
+</svg>
