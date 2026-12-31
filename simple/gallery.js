@@ -1499,5 +1499,6 @@ const simpleIcons = {
 "si_insomnia":{"title":"Insomnia","slug":"insomnia","hex":"4000BF","source":"https://insomnia.rest","group":6,"jelly":"Moon"},
 "si_inspire":{"title":"INSPIRE","slug":"inspire","hex":"00E5FF","source":"https://inspirehep.net","group":5,"jelly":"Monitor"},
 "si_insta360":{"title":"Insta360","slug":"insta360","hex":"FFEE00","source":"https://www.insta360.com/press/logo","guidelines":"https://www.insta360.com/press/logo","group":3,"jelly":"Camera"},
-"si_instacart":{"title":"Instacart","slug":"instacart","hex":"43B02A","source":"https://www.instacart.com/press","group":4,"jelly":"Sprout"}
+"si_instacart":{"title":"Instacart","slug":"instacart","hex":"43B02A","source":"https://www.instacart.com/press","group":4,"jelly":"Sprout"},
+"si_instapaper":{"title":"Instapaper","slug":"instapaper","hex":"1F1F1F","source":"https://www.instapaper.com","group":8,"jelly":"Knowledge"}
 }
