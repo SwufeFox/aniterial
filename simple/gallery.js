@@ -1322,5 +1322,6 @@ const simpleIcons = {
 "si_gulp":{"title":"gulp","slug":"gulp","hex":"CF4647","source":"https://github.com/gulpjs/artwork/blob/4e14158817ac88e9a5c02b3b307e6f630fe222fb/gulp-white-text.svg","guidelines":"https://github.com/gulpjs/artwork","license":{"type":"CC0-1.0"},"group":1,"jelly":"Music"},
 "si_gumroad":{"title":"Gumroad","slug":"gumroad","hex":"FF90E8","source":"https://gumroad.com","group":7,"jelly":"Like"},
 "si_gumtree":{"title":"Gumtree","slug":"gumtree","hex":"72EF36","source":"https://www.gumtree.com","group":4,"jelly":"Sprout"},
-"si_gunicorn":{"title":"Gunicorn","slug":"gunicorn","hex":"499848","source":"https://github.com/benoitc/gunicorn/blob/ff58e0c6da83d5520916bc4cc109a529258d76e1/docs/logo/gunicorn.svg","group":4,"jelly":"Activity"}
+"si_gunicorn":{"title":"Gunicorn","slug":"gunicorn","hex":"499848","source":"https://github.com/benoitc/gunicorn/blob/ff58e0c6da83d5520916bc4cc109a529258d76e1/docs/logo/gunicorn.svg","group":4,"jelly":"Activity"},
+"si_gurobi":{"title":"Gurobi","slug":"gurobi","hex":"EE3524","source":"https://cdn.gurobi.com/wp-content/uploads/2021/02/Gurobi-Optimization_Corporate-Brochure.pdf","group":1,"jelly":"Tag"}
 }
