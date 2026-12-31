@@ -1672,5 +1672,6 @@ const simpleIcons = {
 "si_kubespray":{"title":"Kubespray","slug":"kubespray","hex":"3D647F","source":"https://github.com/kubernetes-sigs/kubespray/blob/1b2e66cd305d1349daed85c8e356a5a8de5cc1f3/logo/logo-dark.svg","group":5,"jelly":"Workflow"},
 "si_kubuntu":{"title":"Kubuntu","slug":"kubuntu","hex":"0079C1","source":"https://kubuntu.org","group":5,"jelly":"Settings"},
 "si_kucoin":{"title":"KuCoin","slug":"kucoin","hex":"01BC8D","source":"https://www.kucoin.com/news/en-kucoin-media-kit","group":4,"jelly":"Status"},
-"si_kueski":{"title":"Kueski","slug":"kueski","hex":"0075FF","source":"https://www.kueski.com","group":5,"jelly":"Sprout"}
+"si_kueski":{"title":"Kueski","slug":"kueski","hex":"0075FF","source":"https://www.kueski.com","group":5,"jelly":"Sprout"},
+"si_kuma":{"title":"Kuma","slug":"kuma","hex":"290B53","source":"https://cncf-branding.netlify.app/projects/kuma/","group":6,"jelly":"Approval"}
 }
