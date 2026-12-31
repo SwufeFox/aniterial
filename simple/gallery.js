@@ -1025,5 +1025,6 @@ const simpleIcons = {
 "si_fsharp":{"title":"F#","slug":"fsharp","hex":"378BBA","source":"https://foundation.fsharp.org/logo","guidelines":"https://foundation.fsharp.org/logo","aliases":{"aka":["F sharp"]},"group":5,"jelly":"Chevron"},
 "si_f1":{"title":"F1","slug":"f1","hex":"E10600","source":"https://www.formula1.com","group":1,"jelly":"Voice"},
 "si_f5":{"title":"F5","slug":"f5","hex":"E4002B","source":"https://www.f5.com/company/news/press-kit","group":1,"jelly":"Stop"},
-"si_facebookgaming":{"title":"Facebook Gaming","slug":"facebookgaming","hex":"005FED","source":"https://www.facebook.com/fbgaminghome/","group":5,"jelly":"Sidebar"}
+"si_facebookgaming":{"title":"Facebook Gaming","slug":"facebookgaming","hex":"005FED","source":"https://www.facebook.com/fbgaminghome/","group":5,"jelly":"Sidebar"},
+"si_facebooklive":{"title":"Facebook Live","slug":"facebooklive","hex":"ED4242","source":"https://en.facebookbrand.com","group":1,"jelly":"Play"}
 }
