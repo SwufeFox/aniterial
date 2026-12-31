@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_globus" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Globus">
+  <style>
+    @keyframes si_globus_bounce {
+      0% { transform: scale(.93,.81) rotate(-8deg) }
+      29% { transform: scale(.98,1.1) rotate(4deg) }
+      56% { transform: scale(1.045,.955) rotate(-2deg) }
+      80% { transform: scale(.99,1.018) rotate(.6deg) }
+      100% { transform: none }
+    }
+    @keyframes si_globus_spin {
+      0% { transform: skewX(-30deg) }
+      54% { transform: skewX(23deg) }
+      79% { transform: skewX(-5deg) }
+      100% { transform: none }
+    }
+    @keyframes si_globus_sun {
+      0%,100% { fill: #ff9224 }
+      38% { fill: #fff6ab }
+      65% { fill: #ffba37 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_globus_world, svg.si_globus:hover .si_globus_world > g {
+        transform-origin: 12px 12px;
+        animation: si_globus_bounce 740ms ease-in-out;
+      }
+      .si_globus_grid, svg.si_globus:hover .si_globus_grid > g {
+        transform-origin: 12px 4px;
+        animation: si_globus_spin 710ms cubic-bezier(.35,0,.24,1) 70ms backwards;
+      }
+      .si_globus_letter, svg.si_globus:hover .si_globus_letter > g {
+        animation: si_globus_sun 320ms ease-in-out var(--si_globus_delay);
+      }
+      svg.si_globus:hover .si_globus_world,
+      svg.si_globus:hover .si_globus_grid { transform: none !important }
+      svg.si_globus:hover .si_globus_letter { fill: #ff9224 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_globus_rim">
+      <ellipse cx="12" cy="12" rx="9.1" ry="7.75"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_globus_world">
+    <g>
+      <ellipse cx="12" cy="12" rx="9.65" ry="8.3" fill="#34afff"/>
+      <g clip-path="url(#si_globus_rim)" stroke="#f5fdff" stroke-width=".73" fill="none" stroke-linecap="round">
+        <path d="M4 4.86Q12 7.93 20 4.86M4 19.14Q12 16.07 20 19.14"/>
+        <g class="si_globus_grid">
+          <g>
+            <path d="M9.63 3.48C7 5.21 5.92 8.57 5.92 12M12 3.48V12M14.37 3.48C17 5.21 18.08 8.57 18.08 12"/>
+          </g>
+        </g>
+        <g transform="translate(0 24) scale(1 -1)">
+          <g class="si_globus_grid">
+            <g>
+              <path d="M9.63 3.48C7 5.21 5.92 8.57 5.92 12M12 3.48V12M14.37 3.48C17 5.21 18.08 8.57 18.08 12"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <path fill="#133687" d="M.66 13.55 1.15 10.24Q1.45 8.31 3.51 8.31H4.94Q5.55 8.31 5.96 8.65 6.24 7.55 7.28 7.55 8.46 7.55 8.25 8.96L8.17 9.48Q8.64 9.2 9.4 9.2H10.39Q11.13 9.2 11.55 9.63L11.68 8.78Q11.87 7.55 13 7.55 14.23 7.55 14.02 9.03L14 9.2H14.45Q15.25 9.2 15.7 9.72 16.46 8.79 17.84 9.5 18.88 8.82 19.74 9.65 20.22 9.2 21.17 9.2H22.19Q23.48 9.2 23.25 10.62L22.8 13.7Q22.51 15.55 20.49 15.55H19.59Q18.91 15.55 18.55 15.2 18.17 15.55 17.46 15.55H16.23Q15.34 15.55 14.92 15.05 14.38 15.55 13.45 15.55H11.88Q11.07 15.55 10.79 15.06 10.22 15.55 9.37 15.55H8.18Q7.27 15.55 6.88 15.08 6.45 15.55 5.89 15.55 5.19 15.55 4.94 15.02 4.33 15.55 3.41 15.55H2.18Q.39 15.55 .66 13.55Z"/>
+  <g fill="#ff9224" fill-rule="evenodd">
+    <g class="si_globus_letter" style="--si_globus_delay:170ms">
+      <g>
+        <path d="M1.35 13.43 1.8 10.46Q2.02 9 3.56 9H4.9Q5.6 9 5.49 9.63 5.41 10.12 4.9 10.12H3.57Q2.98 10.12 2.89 10.74L2.52 13.23Q2.44 13.73 2.93 13.73H3.39Q3.84 13.73 3.91 13.23L4.04 12.38H3.65Q3.06 12.38 3.14 11.83 3.23 11.29 3.79 11.29H4.82Q5.37 11.29 5.28 11.89L5.02 13.62Q4.83 14.86 3.47 14.86H2.51Q1.14 14.86 1.35 13.43Z"/>
+      </g>
+    </g>
+    <g class="si_globus_letter" style="--si_globus_delay:232ms">
+      <g>
+        <path d="M5.62 14.24 6.44 8.84Q6.53 8.23 7.17 8.23 7.71 8.23 7.61 8.86L6.8 14.24Q6.7 14.86 6.07 14.86 5.53 14.86 5.62 14.24Z"/>
+      </g>
+    </g>
+    <g class="si_globus_letter" style="--si_globus_delay:294ms">
+      <g>
+        <path d="M7.56 13.55 7.92 11.14Q8.11 9.88 9.41 9.88H10.33Q11.55 9.88 11.35 11.19L10.99 13.61Q10.8 14.86 9.51 14.86H8.57Q7.36 14.86 7.56 13.55ZM8.65 13.43Q8.59 13.83 8.98 13.83H9.42Q9.84 13.83 9.9 13.41L10.22 11.34Q10.28 10.91 9.88 10.91H9.46Q9.03 10.91 8.97 11.34Z"/>
+      </g>
+    </g>
+    <g class="si_globus_letter" style="--si_globus_delay:356ms">
+      <g>
+        <path d="M11.46 14.14 12.26 8.82Q12.35 8.23 12.95 8.23 13.49 8.23 13.4 8.82L13.24 9.88H14.29Q15.51 9.88 15.3 11.22L14.95 13.55Q14.75 14.86 13.41 14.86H12.07Q11.35 14.86 11.46 14.14ZM12.63 13.83H13.37Q13.8 13.83 13.87 13.38L14.17 11.35Q14.24 10.91 13.81 10.91H13.07Z"/>
+      </g>
+    </g>
+    <g class="si_globus_letter" style="--si_globus_delay:418ms">
+      <g>
+        <path d="M15.59 13.56 16.05 10.47Q16.14 9.88 16.71 9.88 17.25 9.88 17.16 10.47L16.72 13.39Q16.65 13.82 17.06 13.82H17.68L18.19 10.47Q18.28 9.88 18.84 9.88 19.38 9.88 19.29 10.47L18.75 14.14Q18.64 14.86 17.9 14.86H16.68Q15.39 14.86 15.59 13.56Z"/>
+      </g>
+    </g>
+    <g class="si_globus_letter" style="--si_globus_delay:480ms">
+      <g>
+        <path d="M19.32 14.34Q19.4 13.82 19.94 13.82H20.68Q21.04 13.82 21.1 13.44 21.16 13.12 20.84 12.99L20.33 12.77Q19.57 12.45 19.7 11.55L19.76 11.16Q19.95 9.88 21.23 9.88H22.09Q22.68 9.88 22.59 10.42 22.51 10.93 21.98 10.93H21.28Q20.9 10.93 20.84 11.32 20.79 11.64 21.1 11.77L21.59 11.98Q22.37 12.3 22.23 13.22L22.17 13.61Q21.98 14.86 20.69 14.86H19.8Q19.24 14.86 19.32 14.34Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
