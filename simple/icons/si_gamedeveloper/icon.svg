@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gamedeveloper" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_gamedeveloper_press {
+      0%   { transform: rotate(16deg) scale(.87,.94) }
+      18%  { transform: rotate(5deg) scale(1.035,.92) }
+      44%  { transform: rotate(-8deg) scale(.955,1.045) }
+      67%  { transform: rotate(3deg) scale(1.025,.97) }
+      86%  { transform: rotate(-1deg) scale(.99,1.012) }
+      100% { transform: none }
+    }
+    @keyframes si_gamedeveloper_circle {
+      0%       { stroke-dashoffset: 50 }
+      38%      { stroke-dashoffset: 16 }
+      49%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_gamedeveloper_curl {
+      0%,47%   { opacity: 0; stroke-dashoffset: 24 }
+      48%      { opacity: 1; stroke-dashoffset: 23.7 }
+      73%,100% { opacity: 1; stroke-dashoffset: 0 }
+    }
+    @keyframes si_gamedeveloper_strike {
+      0%,63% { opacity: 0; stroke-dashoffset: 12; transform: none }
+      64%    { opacity: 1; stroke-dashoffset: 11.8 }
+      79%    { stroke-dashoffset: 0; transform: scale(1.043,1.14) }
+      89%    { transform: scale(.967,.94) }
+      96%    { transform: scale(1.009,1.025) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gamedeveloper_press, .si_gamedeveloper_strike { transform-origin: 12px 12px }
+      .si_gamedeveloper_press { --si_gamedeveloper_ink: si_gamedeveloper_press ease-in-out }
+      .si_gamedeveloper_circle { --si_gamedeveloper_ink: si_gamedeveloper_circle cubic-bezier(.34,.16,.62,.92) }
+      .si_gamedeveloper_curl { --si_gamedeveloper_ink: si_gamedeveloper_curl ease-in-out }
+      .si_gamedeveloper_strike { --si_gamedeveloper_ink: si_gamedeveloper_strike ease-in-out }
+      .si_gamedeveloper_load, svg.si_gamedeveloper:hover .si_gamedeveloper_replay {
+        animation: var(--si_gamedeveloper_ink) .8s
+      }
+      svg.si_gamedeveloper:hover .si_gamedeveloper_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gamedeveloper_press si_gamedeveloper_load" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+    <g class="si_gamedeveloper_press si_gamedeveloper_replay">
+      <g class="si_gamedeveloper_circle si_gamedeveloper_load" stroke="#f30b35" stroke-dasharray="64 96">
+        <g class="si_gamedeveloper_replay">
+          <path d="M21.15 12A9.15 9.15 0 1 1 15.95 3.75V12"/>
+        </g>
+      </g>
+      <g class="si_gamedeveloper_curl si_gamedeveloper_load" stroke="#ff4465" stroke-dasharray="24 48">
+        <g class="si_gamedeveloper_replay">
+          <path d="M15.95 12A3.95 3.95 0 1 1 12 8.05"/>
+        </g>
+      </g>
+      <g class="si_gamedeveloper_strike si_gamedeveloper_load" stroke="#ff4465" stroke-dasharray="12 32">
+        <g class="si_gamedeveloper_strike si_gamedeveloper_replay">
+          <path d="M12 12H21.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
