@@ -364,8 +364,9 @@ for(let i=0;i<names.length;i+=batchSize){
 const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'})
 function normalize(s){
  const key=s.toLowerCase().replace(/[+＋]/g,'plus').replace(/[ _-]/g,'')
- // Accept mixed spellings such as "Ile-de-France Mobilités" in a brand search.
- return simpleMode?key.normalize('NFD').replace(/([a-z])[\u0300-\u036f]+/g,'$1'):key
+ if(!simpleMode)return key
+ // Match keyboard variants such as L'Équipe and L’Équipe without changing the displayed query.
+ return key.replace(/[‘’ʼ＇]/g,"'").normalize('NFD').replace(/([a-z])[\u0300-\u036f]+/g,'$1')
 }
 const keywords={
  accessibility_new:'无障碍伸展',account_circle:'用户头像账户',add_circle:'添加加号',airplane_ticket:'机票航班',alarm:'闹钟',arrow_back:'返回左箭头',beach_access:'沙滩伞海滩',cake:'生日蛋糕',chat:'聊天消息',coffee:'咖啡杯',delete:'删除垃圾桶',directions_car:'汽车交通',done:'完成对勾',face:'人脸笑脸',favorite_border:'爱心收藏',flight:'飞机航班',headphones:'耳机',help:'帮助问号',info:'信息提示',language:'语言地球',local_florist:'鲜花花店',map:'地图',menu:'菜单',person:'人物用户',pets:'宠物爪印',phone:'电话',public:'地球全球',remove_circle:'减号移除',restaurant:'餐厅刀叉',shopping_bag:'购物袋',thumb_up:'点赞',thumb_down:'点踩',upload:'上传',warning:'警告注意',arrow_forward_ios:'向右箭头',send:'发送纸飞机',timer:'计时器秒表',build:'扳手工具',emoji_events:'奖杯',undo:'撤销',group:'用户群组',volume_up:'音量扬声器',account_balance_wallet:'钱包',gps_fixed:'定位目标',record_voice_over:'语音朗读',
