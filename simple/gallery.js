@@ -1358,5 +1358,6 @@ const simpleIcons = {
 "si_haxe":{"title":"Haxe","slug":"haxe","hex":"EA8220","source":"https://haxe.org/foundation/branding.html","guidelines":"https://haxe.org/foundation/branding.html","group":2,"jelly":"Flame"},
 "si_haystack":{"title":"Haystack","slug":"haystack","hex":"0EAF9C","source":"https://github.com/simple-icons/simple-icons/issues/12288#issuecomment-2567870921","group":5,"jelly":"Inbox"},
 "si_hbo":{"title":"HBO","slug":"hbo","hex":"000000","source":"https://www.hbo.com","group":8,"jelly":"Play"},
-"si_hbomax":{"title":"HBO Max","slug":"hbomax","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Max_2025_logo.svg","group":8,"jelly":"Prompt"}
+"si_hbomax":{"title":"HBO Max","slug":"hbomax","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Max_2025_logo.svg","group":8,"jelly":"Prompt"},
+"si_hcl":{"title":"HCL","slug":"hcl","hex":"006BB6","source":"https://www.hcl.com/brand-guidelines","guidelines":"https://www.hcl.com/brand-guidelines","group":5,"jelly":"Share"}
 }
