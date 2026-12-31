@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kitsu" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kitsu_arc, .si_kitsu_arcReplay { transform-origin: 12.7px 12px }
+      .si_kitsu_play, .si_kitsu_playReplay { transform-origin: 12.7px 12px }
+      .si_kitsu_arc, svg.si_kitsu:hover .si_kitsu_arcReplay {
+        animation: si_kitsu_swipe 740ms cubic-bezier(.3,0,.2,1);
+      }
+      .si_kitsu_play, svg.si_kitsu:hover .si_kitsu_playReplay {
+        animation: si_kitsu_launch 800ms cubic-bezier(.37,0,.19,1);
+      }
+      svg.si_kitsu:hover .si_kitsu_arc, svg.si_kitsu:hover .si_kitsu_play {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_kitsu_swipe {
+        0% { transform: rotate(-14deg); stroke-dashoffset: 83; animation-timing-function: cubic-bezier(.4,0,.18,1) }
+        56% { transform: rotate(8deg); stroke-dashoffset: 0 }
+        78% { transform: rotate(-3deg) }
+        100% { transform: rotate(0); stroke-dashoffset: 0 }
+      }
+      @keyframes si_kitsu_launch {
+        0%, 10% { transform: none }
+        32% { transform: translateX(-.46px) scale(.73,.9) }
+        54% { transform: translateX(1.18px) scale(1.12,.9) }
+        71% { transform: translateX(.06px) scale(.93,1.02) }
+        86% { transform: translateX(.28px) scale(1.035,.98) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kitsu_arc" fill="none" stroke="#EF4336" stroke-width="2.35" stroke-linecap="round" stroke-dasharray="101 120">
+    <g class="si_kitsu_arcReplay">
+      <path pathLength="100" d="M20.2 17.5A9.3 9.3 0 1 1 20.2 6.5"/>
+    </g>
+  </g>
+  <g class="si_kitsu_play" fill="#FD7058">
+    <g class="si_kitsu_playReplay">
+      <path d="M8.45 7.7C8.45 6.16 9.8 5.43 11.14 6.21L18.94 10.65C20.27 11.41 20.27 12.59 18.94 13.35L11.14 17.79C9.8 18.57 8.45 17.84 8.45 16.3Z"/>
+    </g>
+  </g>
+</svg>

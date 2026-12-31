@@ -1636,5 +1636,6 @@ const simpleIcons = {
 "si_kinopoisk":{"title":"Kinopoisk","slug":"kinopoisk","hex":"FF5500","source":"https://www.kinopoisk.ru/special/branding","guidelines":"https://www.kinopoisk.ru/special/branding","aliases":{"loc":{"ru-RU":"КиноПоиск"}},"group":2,"jelly":"Flame"},
 "si_kinsta":{"title":"Kinsta","slug":"kinsta","hex":"5333ED","source":"https://kinsta.com/press","group":5,"jelly":"Code"},
 "si_kirby":{"title":"Kirby","slug":"kirby","hex":"000000","source":"https://getkirby.com/press","group":8,"jelly":"Gem"},
-"si_kit":{"title":"Kit","slug":"kit","hex":"000000","source":"https://kit.co","group":8,"jelly":"Columns"}
+"si_kit":{"title":"Kit","slug":"kit","hex":"000000","source":"https://kit.co","group":8,"jelly":"Columns"},
+"si_kitsu":{"title":"Kitsu","slug":"kitsu","hex":"FD755C","source":"https://kitsu.io","group":1,"jelly":"Play"}
 }
