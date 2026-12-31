@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_eight" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_eight_bounce {
+      0%   { transform: translate(-.46px,-2.7px) scale(.79,.86) }
+      15%  { transform: translate(-.3px,-1.25px) scale(.89,1.06) }
+      29%  { transform: translate(-.31px,.87px) scale(1.08,.82) }
+      48%  { transform: translate(0,-.69px) scale(.95,1.07) }
+      68%  { transform: translate(0,.24px) scale(1.025,.95) }
+      84%  { transform: translate(0,-.1px) scale(.99,1.015) }
+      100% { transform: none }
+    }
+    @keyframes si_eight_snap {
+      0%   { transform: translateY(var(--si_eight_lift)) scale(.55,.91) }
+      45%  { transform: translateY(.14px) scale(.95,1.04) }
+      66%  { transform: translateY(-.29px) scale(1.055,.94) }
+      84%  { transform: translateY(.07px) scale(.985,1.02) }
+      100% { transform: none }
+    }
+    .si_eight_ring {
+      --si_eight_motion: si_eight_bounce 720ms ease-in-out;
+      transform-origin: 6.25px 12px;
+    }
+    .si_eight_bar {
+      --si_eight_motion: si_eight_snap 600ms ease-in-out var(--si_eight_delay) backwards;
+      transform-origin: 17.75px 8.175px;
+    }
+    .si_eight_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_eight_play, svg.si_eight:hover .si_eight_play > g { animation: var(--si_eight_motion) }
+      svg.si_eight:hover .si_eight_play { transform: none !important }
+    }
+  </style>
+  <g class="si_eight_play si_eight_ring">
+    <g>
+      <circle cx="6.25" cy="12" r="3.65" fill="none" stroke="#23A7F3" stroke-width="2.44"/>
+    </g>
+  </g>
+  <g fill="#1766FA">
+    <g transform="rotate(-90 17.75 12)" style="--si_eight_delay:40ms;--si_eight_lift:-.47px">
+      <g class="si_eight_play si_eight_bar">
+        <g><rect x="15.75" y="7.1" width="4" height="2.15" rx=".65"/></g>
+      </g>
+    </g>
+    <g style="--si_eight_delay:90ms;--si_eight_lift:-2.5px">
+      <g class="si_eight_play si_eight_bar">
+        <g><rect x="15.75" y="7.1" width="4" height="2.15" rx=".65"/></g>
+      </g>
+    </g>
+    <g transform="rotate(180 17.75 12)" style="--si_eight_delay:135ms;--si_eight_lift:-2.5px">
+      <g class="si_eight_play si_eight_bar">
+        <g><rect x="15.75" y="7.1" width="4" height="2.15" rx=".65"/></g>
+      </g>
+    </g>
+    <g transform="rotate(90 17.75 12)" style="--si_eight_delay:200ms;--si_eight_lift:-.66px">
+      <g class="si_eight_play si_eight_bar">
+        <g><rect x="15.75" y="7.1" width="4" height="2.15" rx=".65"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

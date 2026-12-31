@@ -946,5 +946,6 @@ const simpleIcons = {
 "si_edx":{"title":"edX","slug":"edx","hex":"02262B","source":"https://www.edx.org","group":5,"jelly":"Knowledge"},
 "si_effect":{"title":"Effect","slug":"effect","hex":"FFFFFF","source":"https://effect.website","license":{"type":"custom","url":"https://effectful.co/terms-conditions"},"group":8,"jelly":"Model"},
 "si_egghead":{"title":"egghead","slug":"egghead","hex":"FCFBFA","source":"https://egghead.io","group":8,"jelly":"GraduationCap"},
-"si_egnyte":{"title":"Egnyte","slug":"egnyte","hex":"00968F","source":"https://www.egnyte.com/presskit.html","group":5,"jelly":"Activity"}
+"si_egnyte":{"title":"Egnyte","slug":"egnyte","hex":"00968F","source":"https://www.egnyte.com/presskit.html","group":5,"jelly":"Activity"},
+"si_eight":{"title":"Eight","slug":"eight","hex":"0054FF","source":"https://8card.net/en","group":5,"jelly":"More"}
 }
