@@ -1663,5 +1663,6 @@ const simpleIcons = {
 "si_kong":{"title":"Kong","slug":"kong","hex":"003459","source":"https://konghq.com/brand-assets/","guidelines":"https://konghq.com/brand/","group":5,"jelly":"Workflow"},
 "si_kongregate":{"title":"Kongregate","slug":"kongregate","hex":"F04438","source":"https://www.kongregate.com","group":1,"jelly":"Stop"},
 "si_konva":{"title":"Konva","slug":"konva","hex":"0D83CD","source":"https://github.com/konvajs/konvajs.github.io/blob/2cfe67461dfe32076ba56c88a75fe8e99d068130/icon.png","group":5,"jelly":"Play"},
-"si_koreader":{"title":"KOReader","slug":"koreader","hex":"00A89C","source":"https://github.com/koreader/koreader/blob/58860f65ddd7c6e14807fde55a445953a46754d5/resources/koreader.svg","group":5,"jelly":"Knowledge"}
+"si_koreader":{"title":"KOReader","slug":"koreader","hex":"00A89C","source":"https://github.com/koreader/koreader/blob/58860f65ddd7c6e14807fde55a445953a46754d5/resources/koreader.svg","group":5,"jelly":"Knowledge"},
+"si_koyeb":{"title":"Koyeb","slug":"koyeb","hex":"121212","source":"https://www.koyeb.com","group":8,"jelly":"Model"}
 }
