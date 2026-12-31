@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elixir" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_elixir_weight { transform-origin: 12px 22.5px }
+    .si_elixir_curl { transform-origin: 12px 15.6px }
+    .si_elixir_current, .si_elixir_pool { transform-origin: 12px 14px }
+    @keyframes si_elixir_land {
+      0%, 100% { transform: none }
+      10% { transform: translateX(-.24px) scale(.966,1.022) }
+      27% { transform: translate(1px,.28px) scale(1.19,.79) }
+      47% { transform: translateX(-.56px) scale(.936,1.035) }
+      65% { transform: translateX(.24px) scale(1.052,.94) }
+      83% { transform: translateX(-.08px) scale(.985,1.015) }
+    }
+    @keyframes si_elixir_bend {
+      0%, 100% { transform: none }
+      22% { transform: skewX(8deg) }
+      38% { transform: skewX(-12deg) }
+      56% { transform: skewX(7deg) }
+      73% { transform: skewX(-3deg) }
+      88% { transform: skewX(1deg) }
+    }
+    @keyframes si_elixir_slosh {
+      0%, 9%, 100% { transform: none }
+      31% { transform: translateY(.75px) skewY(18deg) }
+      53% { transform: translateY(-.62px) skewY(-13deg) }
+      72% { transform: translateY(.24px) skewY(6deg) }
+      89% { transform: translateY(-.1px) skewY(-2deg) }
+    }
+    @keyframes si_elixir_swell {
+      0%, 16%, 100% { transform: none }
+      37% { transform: translateY(.88px) rotate(7deg) }
+      59% { transform: translateY(-.52px) rotate(-5deg) }
+      76% { transform: translateY(.3px) rotate(2deg) }
+      91% { transform: translateY(-.12px) rotate(-1deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_elixir_weight.si_elixir_start, svg.si_elixir:hover .si_elixir_weight.si_elixir_again { animation: si_elixir_land 740ms ease-in-out }
+      .si_elixir_curl.si_elixir_start, svg.si_elixir:hover .si_elixir_curl.si_elixir_again { animation: si_elixir_bend 760ms ease-in-out }
+      .si_elixir_current.si_elixir_start, svg.si_elixir:hover .si_elixir_current.si_elixir_again { animation: si_elixir_slosh 800ms ease-in-out }
+      .si_elixir_pool.si_elixir_start, svg.si_elixir:hover .si_elixir_pool.si_elixir_again { animation: si_elixir_swell 800ms ease-in-out }
+      svg.si_elixir:hover .si_elixir_start { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_elixir_outline">
+      <path d="M12.24 1.72C12.83 1.26 13.59 1.64 13.36 2.34C11.92 6.83 18.9 9.87 18.9 15.82C18.9 19.57 15.88 22.5 12 22.5C7.73 22.5 5.1 19.5 5.1 15.32C5.1 10.34 8.76 4.42 12.24 1.72Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_elixir_weight si_elixir_start">
+    <g class="si_elixir_weight si_elixir_again">
+      <g class="si_elixir_curl si_elixir_start">
+        <g class="si_elixir_curl si_elixir_again">
+          <g clip-path="url(#si_elixir_outline)">
+            <path fill="#9471F7" d="M2 0H22V24H2Z"/>
+            <g class="si_elixir_current si_elixir_start">
+              <g class="si_elixir_current si_elixir_again">
+                <path fill="#CFABFF" d="M14.7 1.7C9.65 7.07 14.08 8 14.08 10.33C14.08 13.79 5.12 12.38 5 18.95L1 28H27V-2Z"/>
+                <g class="si_elixir_pool si_elixir_start">
+                  <g class="si_elixir_pool si_elixir_again">
+                    <path fill="#793AD0" d="M16.08 6.4C19.4 15.89 6.1 13.44 6.08 20.35L2 28H28V3Z"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
