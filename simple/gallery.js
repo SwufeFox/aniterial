@@ -1658,5 +1658,6 @@ const simpleIcons = {
 "si_kodular":{"title":"Kodular","slug":"kodular","hex":"4527A0","source":"https://www.kodular.io","group":6,"jelly":"Workflow"},
 "si_koenigsegg":{"title":"Koenigsegg","slug":"koenigsegg","hex":"000000","source":"https://www.koenigsegg.com","group":8,"jelly":"Approval"},
 "si_kofax":{"title":"Kofax","slug":"kofax","hex":"00558C","source":"https://www.kofax.com","group":5,"jelly":"Edit"},
-"si_komoot":{"title":"Komoot","slug":"komoot","hex":"6AA127","source":"https://newsroom.komoot.com/media_kits/219423/","guidelines":"https://newsroom.komoot.com/media_kits/219423/","group":4,"jelly":"Upload"}
+"si_komoot":{"title":"Komoot","slug":"komoot","hex":"6AA127","source":"https://newsroom.komoot.com/media_kits/219423/","guidelines":"https://newsroom.komoot.com/media_kits/219423/","group":4,"jelly":"Upload"},
+"si_konami":{"title":"Konami","slug":"konami","hex":"B60014","source":"https://commons.wikimedia.org/wiki/File:Konami_4th_logo_2.svg","group":1,"jelly":"Checkpoint"}
 }
