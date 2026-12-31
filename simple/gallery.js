@@ -1042,5 +1042,6 @@ const simpleIcons = {
 "si_fareharbor":{"title":"FareHarbor","slug":"fareharbor","hex":"0A6ECE","source":"https://help.fareharbor.com/about/logo","guidelines":"https://help.fareharbor.com/about/logo","group":5,"jelly":"Location"},
 "si_farfetch":{"title":"FARFETCH","slug":"farfetch","hex":"000000","source":"https://www.farfetch.com","group":8,"jelly":"Columns"},
 "si_fastapi":{"title":"FastAPI","slug":"fastapi","hex":"009688","source":"https://github.com/tiangolo/fastapi/blob/ffb4f77a11f83132b521ba0aac6c95792c19e797/docs/en/docs/img/icon-white.svg","group":5,"jelly":"Bolt"},
-"si_fastify":{"title":"Fastify","slug":"fastify","hex":"000000","source":"https://github.com/fastify/graphics/blob/91e8a3d4754807de3b69440f66c72a737a5fde94/fastify-1000px-square-02.svg","group":8,"jelly":"ArrowRight"}
+"si_fastify":{"title":"Fastify","slug":"fastify","hex":"000000","source":"https://github.com/fastify/graphics/blob/91e8a3d4754807de3b69440f66c72a737a5fde94/fastify-1000px-square-02.svg","group":8,"jelly":"ArrowRight"},
+"si_fastlane":{"title":"Fastlane","slug":"fastlane","hex":"00F200","source":"https://github.com/fastlane/fastlane.tools/blob/19ff41a6c0f27510a7a7879e6944809d40ab382e/assets/img/logo-mobile.svg","group":4,"jelly":"Workflow"}
 }
