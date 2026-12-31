@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_grammarly" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_grammarly_bounce {
+      0% { transform: translateY(.7px) rotate(-6deg) scale(.88,.8) }
+      19% { transform: translateY(-.2px) rotate(2deg) scale(.96,1.045) }
+      40% { transform: rotate(-1deg) scale(1.018,.98) }
+      59% { transform: rotate(1.5deg) scale(.976,1.022) }
+      74% { transform: rotate(-1deg) scale(1.04,.946) }
+      89% { transform: scale(.992,1.014) }
+      100% { transform: none }
+    }
+    @keyframes si_grammarly_fold {
+      0%,18% { transform: scale(.28) }
+      49% { transform: scale(1.105,1.09) }
+      68% { transform: scale(.92,.86) }
+      84% { transform: scale(1.04,1.055) }
+      100% { transform: none }
+    }
+    @keyframes si_grammarly_write {
+      0% { stroke-dashoffset: 104; opacity: 0 }
+      4% { stroke-dashoffset: 103; opacity: 1 }
+      55%,100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_grammarly_finish {
+      0%,50% { transform: scale(.28,.15); opacity: 0 }
+      55% { transform: scale(.34,1); opacity: 1 }
+      69% { transform: scaleX(1.17) }
+      81% { transform: scaleX(.947) }
+      91% { transform: scaleX(1.017) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_grammarly_body, svg.si_grammarly:hover .si_grammarly_body > g {
+        transform-origin: 12px 12px;
+        animation: si_grammarly_bounce .74s ease-in-out;
+      }
+      .si_grammarly_corner, svg.si_grammarly:hover .si_grammarly_corner > g {
+        transform-origin: 1.65px 22.35px;
+        animation: si_grammarly_fold .8s ease-in-out;
+      }
+      .si_grammarly_ink, svg.si_grammarly:hover .si_grammarly_ink > path {
+        animation: si_grammarly_write .8s cubic-bezier(.38,.05,.57,.83);
+      }
+      .si_grammarly_bar, svg.si_grammarly:hover .si_grammarly_bar > g {
+        transform-origin: 19.05px 12px;
+        animation: si_grammarly_finish .8s ease-in-out;
+      }
+      svg.si_grammarly:hover :is(.si_grammarly_body,.si_grammarly_corner,.si_grammarly_bar,.si_grammarly_ink) {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_grammarly_bubble">
+      <path d="M1.65 12A10.35 10.35 0 1 1 12 22.35H2.6Q1.65 22.35 1.65 21.4Z"/>
+    </clipPath>
+    <mask id="si_grammarly_pen" maskUnits="userSpaceOnUse" x="4" y="4" width="16" height="16">
+      <g class="si_grammarly_ink" stroke="#fff" fill="none" stroke-width="3.1" stroke-linecap="round">
+        <path pathLength="100" stroke-dasharray="104 128" d="M16.6 7.93C15.42 6.7 13.81 6 12 6A6 6 0 1 0 18 12V11.8"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_grammarly_body">
+    <g>
+      <g clip-path="url(#si_grammarly_bubble)">
+        <rect width="24" height="24" fill="#1AC695"/>
+        <g class="si_grammarly_corner">
+          <g>
+            <path fill="#027E6F" d="M1 16.9C4.7 16.9 7.62 19.15 7.74 23H1Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#fff">
+        <path mask="url(#si_grammarly_pen)" d="M16.76 6.78C15.5 5.62 13.84 4.95 12 4.95A7.05 7.05 0 1 0 19.05 12V11.82H16.95V12A4.95 4.95 0 1 1 12 7.05C13.38 7.05 14.62 7.61 15.52 8.53Q15.87 8.88 16.12 8.47L16.86 7.35Q17.06 7.07 16.76 6.78Z"/>
+        <g class="si_grammarly_bar">
+          <g>
+            <path d="M18.52 11H13.73Q13.46 11 13.32 11.24L12.41 12.76Q12.2 13.1 12.6 13.1H18.56L19.05 12V11.53Q19.05 11 18.52 11Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
