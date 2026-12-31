@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_folium">
+  <style>
+    .si_folium_shoot { --si_folium_action: si_folium_sprout 740ms ease-in-out }
+    .si_folium_edge { --si_folium_action: si_folium_open 410ms 55ms cubic-bezier(.38,.04,.32,1) backwards }
+    .si_folium_pair { --si_folium_action: si_folium_unfold 350ms var(--si_folium_delay) ease-in-out backwards }
+    .si_folium_load, .si_folium_replay { transform-origin: 12px var(--si_folium_y,21.8px) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_folium_load, svg.si_folium:hover .si_folium_replay { animation: var(--si_folium_action) }
+      svg.si_folium:hover .si_folium_load { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+    @keyframes si_folium_sprout {
+      0% { transform: scale(.81,.22) }
+      11% { transform: scale(1.12,.16) }
+      35% { transform: scale(.68,.87) }
+      52% { transform: scale(.94,1.036) }
+      70% { transform: scale(1.11,.964) }
+      86% { transform: scale(.973,1.011) }
+      100% { transform: none }
+    }
+    @keyframes si_folium_open {
+      from { stroke-dashoffset: 26 }
+      to { stroke-dashoffset: 0 }
+    }
+    @keyframes si_folium_unfold {
+      0% { transform: scale(.04,.14) }
+      35% { transform: scale(.49,.86) }
+      63% { transform: scale(1.03,1.025) }
+      81% { transform: scale(.98,.956) }
+      100% { transform: none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_folium_shoot si_folium_load" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#7BC226" stroke-width="1.28">
+    <g class="si_folium_replay">
+      <g class="si_folium_edge si_folium_load" stroke="#09A86D" stroke-width="1.46" stroke-dasharray="26 54">
+        <g class="si_folium_replay">
+          <path d="M12 21.8 7.45 18.6Q6.8 18.14 6.8 17.32V6.68Q6.8 5.86 7.45 5.4L12 2.2M12 21.8 16.55 18.6Q17.2 18.14 17.2 17.32V6.68Q17.2 5.86 16.55 5.4L12 2.2"/>
+        </g>
+      </g>
+      <path d="M12 21.8V2.2" stroke-width="1.52"/>
+      <g class="si_folium_pair si_folium_load" style="--si_folium_y:18.2px;--si_folium_delay:180ms">
+        <g class="si_folium_replay"><path d="M7.06 14.84 12 18.2 16.94 14.84"/></g>
+      </g>
+      <g class="si_folium_pair si_folium_load" style="--si_folium_y:14.6px;--si_folium_delay:270ms">
+        <g class="si_folium_replay"><path d="M7.06 11.24 12 14.6 16.94 11.24"/></g>
+      </g>
+      <g class="si_folium_pair si_folium_load" style="--si_folium_y:11px;--si_folium_delay:360ms">
+        <g class="si_folium_replay"><path d="M7.06 7.64 12 11 16.94 7.64"/></g>
+      </g>
+      <g class="si_folium_pair si_folium_load" style="--si_folium_y:7.4px;--si_folium_delay:450ms">
+        <g class="si_folium_replay"><path d="M8.46 5.02 12 7.4 15.54 5.02"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
