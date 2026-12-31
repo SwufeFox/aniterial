@@ -1229,5 +1229,6 @@ const simpleIcons = {
 "si_gnuicecat":{"title":"GNU IceCat","slug":"gnuicecat","hex":"002F5B","source":"https://git.savannah.gnu.org/cgit/gnuzilla.git/plain/artwork/simple.svg","group":5,"jelly":"Globe"},
 "si_gnuprivacyguard":{"title":"GNU Privacy Guard","slug":"gnuprivacyguard","hex":"0093DD","source":"https://git.gnupg.org/cgi-bin/gitweb.cgi?p=gnupg.git;a=tree;f=artwork/icons","license":{"type":"GPL-3.0-or-later"},"group":5,"jelly":"Lock"},
 "si_gnusocial":{"title":"GNU social","slug":"gnusocial","hex":"A22430","source":"https://www.gnu.org/graphics/social.html","license":{"type":"CC0-1.0"},"group":1,"jelly":"Mention"},
-"si_gocd":{"title":"GoCD","slug":"gocd","hex":"94399E","source":"https://www.gocd.org","guidelines":"https://www.gocd.org","group":7,"jelly":"Prompt"}
+"si_gocd":{"title":"GoCD","slug":"gocd","hex":"94399E","source":"https://www.gocd.org","guidelines":"https://www.gocd.org","group":7,"jelly":"Prompt"},
+"si_godaddy":{"title":"GoDaddy","slug":"godaddy","hex":"1BDBDB","source":"https://aboutus.godaddy.net/newsroom/media-resources/","guidelines":"https://aboutus.godaddy.net/newsroom/media-resources/","group":5,"jelly":"Link"}
 }
