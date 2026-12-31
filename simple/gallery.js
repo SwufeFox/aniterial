@@ -1293,5 +1293,6 @@ const simpleIcons = {
 "si_grafana":{"title":"Grafana","slug":"grafana","hex":"F46800","source":"https://grafana.com","group":2,"jelly":"Flame"},
 "si_grammarly":{"title":"Grammarly","slug":"grammarly","hex":"027E6F","source":"https://www.grammarly.com/media-assets","group":5,"jelly":"Restore"},
 "si_grandfrais":{"title":"Grand Frais","slug":"grandfrais","hex":"ED2D2F","source":"https://www.grandfrais.com","group":1,"jelly":"Like"},
-"si_grapheneos":{"title":"GrapheneOS","slug":"grapheneos","hex":"0053A3","source":"https://github.com/GrapheneOS/branding-extra/blob/5cc2e4b781345b89457d8ef814bd1aae56af289f/simple.svg","guidelines":"https://github.com/GrapheneOS/branding-extra","group":5,"jelly":"Share"}
+"si_grapheneos":{"title":"GrapheneOS","slug":"grapheneos","hex":"0053A3","source":"https://github.com/GrapheneOS/branding-extra/blob/5cc2e4b781345b89457d8ef814bd1aae56af289f/simple.svg","guidelines":"https://github.com/GrapheneOS/branding-extra","group":5,"jelly":"Share"},
+"si_graphite":{"title":"Graphite","slug":"graphite","hex":"000000","source":"https://graphite.dev","group":8,"jelly":"Gem"}
 }
