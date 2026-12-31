@@ -1149,5 +1149,6 @@ const simpleIcons = {
 "si_fresh":{"title":"Fresh","slug":"fresh","hex":"FFDB1E","source":"https://github.com/denoland/fresh/blob/7e4a22f7af55192a53d90ec6e6bfeacd213c169d/www/static/logo.svg","group":3,"jelly":"Sun"},
 "si_freshrss":{"title":"FreshRSS","slug":"freshrss","hex":"0062BE","source":"https://freshrss.org/images/icon.svg","group":5,"jelly":"Context"},
 "si_frigate":{"title":"Frigate","slug":"frigate","hex":"000000","source":"https://frigate.video","group":8,"jelly":"Send"},
-"si_fritz":{"title":"FRITZ!","slug":"fritz","hex":"E2001A","source":"https://fritz.com","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Warning"}
+"si_fritz":{"title":"FRITZ!","slug":"fritz","hex":"E2001A","source":"https://fritz.com","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Warning"},
+"si_frontendmentor":{"title":"Frontend Mentor","slug":"frontendmentor","hex":"3F54A3","source":"https://www.frontendmentor.io","group":5,"jelly":"Code"}
 }
