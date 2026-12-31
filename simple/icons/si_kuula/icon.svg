@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kuula" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_kuula_focus {
+      0%, 100% { transform: scale(1) }
+      15% { transform: scale(1.055,.96) }
+      33% { transform: scale(.87,.9) }
+      54% { transform: scale(1.025,1.064) }
+      71% { transform: scale(1.014,.965) }
+      86% { transform: scale(.991,1.011) }
+    }
+    @keyframes si_kuula_glint {
+      0%, 100% { transform: rotate(0deg) }
+      12% { transform: rotate(-13deg) }
+      39% { transform: rotate(87deg) }
+      63% { transform: rotate(-16deg) }
+      80% { transform: rotate(5deg) }
+    }
+    @keyframes si_kuula_aperture {
+      0%, 6%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+      19% { transform: translate(.15px,-.1px) rotate(12deg) scale(1.12,.93) }
+      35% { transform: translate(-1.8px,1.2px) rotate(-54deg) scale(.54,.47) }
+      54% { transform: translate(-.3px,.25px) rotate(19deg) scale(1.31,1.22) }
+      69% { transform: translate(.14px,-.1px) rotate(-8deg) scale(.9,.96) }
+      84% { transform: translate(-.05px,.04px) rotate(3deg) scale(1.045,1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kuula_lens, .si_kuula_shine, .si_kuula_lens > g, .si_kuula_shine > g { transform-origin: 12px 12px }
+      .si_kuula_iris, .si_kuula_iris > g { transform-origin: 13.8px 10.8px }
+      .si_kuula_lens, svg.si_kuula:hover .si_kuula_lens > g { animation: si_kuula_focus 740ms ease-in-out }
+      .si_kuula_shine, svg.si_kuula:hover .si_kuula_shine > g { animation: si_kuula_glint 800ms ease-in-out }
+      .si_kuula_iris, svg.si_kuula:hover .si_kuula_iris > g { animation: si_kuula_aperture 800ms ease-in-out }
+      svg.si_kuula:hover .si_kuula_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kuula_lens si_kuula_auto" fill="none">
+    <g>
+      <circle cx="12" cy="12" r="9.22" stroke="#387FF7" stroke-width="2.36"/>
+      <g class="si_kuula_shine si_kuula_auto">
+        <g>
+          <path d="M4.78 6.27A9.22 9.22 0 0 1 10.07 2.98" stroke="#99DAFF" stroke-width="1.02" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_kuula_iris si_kuula_auto">
+    <g>
+      <path fill="#387FF7" d="M12.02 8.32 14.78 7.88Q15.3 7.8 15.54 8.27L16.82 10.84Q17.05 11.3 16.68 11.67L14.68 13.68Q14.31 14.05 13.84 13.82L11.3 12.55Q10.83 12.32 10.91 11.8L11.37 8.97Q11.46 8.41 12.02 8.32Z"/>
+    </g>
+  </g>
+</svg>
