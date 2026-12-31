@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_fandango">
+  <style>
+    .si_fandango_stamp { transform-origin: 12px 12px }
+    .si_fandango_punch { transform-origin: 10px 12px }
+    .si_fandango_flex { transform-origin: 16.1px 12px }
+    @keyframes si_fandango_stamp {
+      0%, 100% { transform: none }
+      22% { transform: translateY(-1.45px) rotate(12deg) scale(.94,1.03); animation-timing-function: ease-in }
+      39% { transform: translateY(2.15px) rotate(8deg) scale(1.09,.8) }
+      55% { transform: translateY(-.24px) rotate(-1.5deg) scale(.95,1.04) }
+      71% { transform: translateY(.45px) rotate(2deg) scale(1.025,.965) }
+      86% { transform: translateY(-.12px) rotate(-.6deg) scale(.99,1.01) }
+    }
+    @keyframes si_fandango_punch {
+      0%, 100% { transform: none }
+      32% { transform: scale(.85,.82); animation-timing-function: ease-in }
+      44% { transform: scale(1.04,1.02) }
+      61% { transform: scale(.96,.94) }
+      78% { transform: scale(1.015,1.01) }
+    }
+    @keyframes si_fandango_flex {
+      0%, 100% { transform: none }
+      24% { transform: skewY(-4deg) scaleX(1.04) }
+      42% { transform: skewY(12deg) scaleX(.78) }
+      56% { transform: skewY(-2deg) scaleX(1.05) }
+      71% { transform: skewY(4deg) scaleX(.94) }
+      86% { transform: skewY(-1.5deg) scaleX(1.02) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fandango_start.si_fandango_stamp, svg.si_fandango:hover .si_fandango_replay.si_fandango_stamp {
+        animation: si_fandango_stamp 740ms cubic-bezier(.28,.03,.28,1)
+      }
+      .si_fandango_start.si_fandango_punch, svg.si_fandango:hover .si_fandango_replay.si_fandango_punch {
+        animation: si_fandango_punch 680ms ease-out
+      }
+      .si_fandango_start.si_fandango_flex, svg.si_fandango:hover .si_fandango_replay.si_fandango_flex {
+        animation: si_fandango_flex 800ms ease-in-out
+      }
+      svg.si_fandango:hover .si_fandango_start { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_fandango_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_fandango_start si_fandango_punch">
+        <g class="si_fandango_replay si_fandango_punch">
+          <path fill="black" d="M5.45 4.85H14.7Q15.3 4.85 15.3 5.45V7.85Q15.3 8.45 14.7 8.45H9.95Q9.55 8.45 9.55 8.85V10.65Q9.55 11.05 9.95 11.05H14.7Q15.3 11.05 15.3 11.65V14.05Q15.3 14.65 14.7 14.65H9.95Q9.55 14.65 9.55 15.05V18.55Q9.55 19.15 8.95 19.15H5.45Q4.85 19.15 4.85 18.55V15.6Q4.85 15.25 5.1 15.05C7.15 13.47 7.15 10.53 5.1 8.95Q4.85 8.75 4.85 8.4V5.45Q4.85 4.85 5.45 4.85Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fandango_start si_fandango_stamp">
+    <g class="si_fandango_replay si_fandango_stamp">
+      <g transform="rotate(-15 12 12)">
+        <g class="si_fandango_start si_fandango_flex">
+          <g class="si_fandango_replay si_fandango_flex">
+            <path fill="#ec490a" d="M16.1 3.1H18.7A2.2 2.2 0 0 1 20.9 5.3V8.9Q20.9 9.34 20.47 9.54A2.7 2.7 0 0 0 20.47 14.46Q20.9 14.66 20.9 15.1V18.7A2.2 2.2 0 0 1 18.7 20.9H16.1Z"/>
+          </g>
+        </g>
+        <path fill="#ff691f" mask="url(#si_fandango_cut)" d="M5.3 3.1H17A2.2 2.2 0 0 1 19.2 5.3V8.9Q19.2 9.34 18.77 9.54A2.7 2.7 0 0 0 18.77 14.46Q19.2 14.66 19.2 15.1V18.7A2.2 2.2 0 0 1 17 20.9H5.3A2.2 2.2 0 0 1 3.1 18.7V15.1Q3.1 14.66 3.53 14.46A2.7 2.7 0 0 0 3.53 9.54Q3.1 9.34 3.1 8.9V5.3A2.2 2.2 0 0 1 5.3 3.1Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

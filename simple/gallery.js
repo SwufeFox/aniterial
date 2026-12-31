@@ -1033,5 +1033,6 @@ const simpleIcons = {
 "si_faker":{"title":"Faker","slug":"faker","hex":"779B2E","source":"https://github.com/faker-js/faker/blob/b4acc285d6e0323802926a8f9d3134ce06114a63/docs/public/favicon.svg","group":4,"jelly":"Sprout"},
 "si_falco":{"title":"Falco","slug":"falco","hex":"00AEC7","source":"https://falco.org/community/falco-brand","guidelines":"https://falco.org/community/falco-brand","group":5,"jelly":"Activity"},
 "si_falcon":{"title":"Falcon","slug":"falcon","hex":"F0AD4E","source":"https://falconframework.org","group":2,"jelly":"Trophy"},
-"si_fampay":{"title":"FamPay","slug":"fampay","hex":"FFAD00","source":"https://fampay.in","group":2,"jelly":"Wallet"}
+"si_fampay":{"title":"FamPay","slug":"fampay","hex":"FFAD00","source":"https://fampay.in","group":2,"jelly":"Wallet"},
+"si_fandango":{"title":"Fandango","slug":"fandango","hex":"FF7300","source":"https://www.fandango.com","group":2,"jelly":"Tag"}
 }
