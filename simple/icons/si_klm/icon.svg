@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_klm" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_klm_crown { --si_klm_action: si_klm_fly; --si_klm_pivot: 12px 12.5px }
+      .si_klm_cross { --si_klm_action: si_klm_tip; --si_klm_pivot: 12px 4.05px }
+      .si_klm_dot { --si_klm_action: si_klm_skip; --si_klm_time: 560ms }
+      .si_klm_band { --si_klm_action: si_klm_flex; --si_klm_pivot: 12px 12.5px }
+      .si_klm_letter { --si_klm_action: si_klm_touchdown; --si_klm_time: 680ms }
+      .si_klm_move, .si_klm_move > g { transform-origin: var(--si_klm_pivot) }
+      .si_klm_move, svg.si_klm:hover .si_klm_move > g {
+        animation: var(--si_klm_action) var(--si_klm_time,800ms) cubic-bezier(.42,0,.32,1) var(--si_klm_delay,0ms);
+      }
+      svg.si_klm:hover .si_klm_move { transform: none !important }
+      @keyframes si_klm_fly {
+        0%, 100% { transform: none }
+        10% { transform: translate(-.8px,.24px) rotate(1deg) }
+        32% { transform: translate(1.15px,-1.4px) rotate(-6deg) }
+        56% { transform: translate(.35px,.52px) rotate(1.8deg) }
+        72% { transform: translate(-.15px,-.32px) rotate(-1deg) }
+        87% { transform: translateY(.07px) }
+      }
+      @keyframes si_klm_tip {
+        0%, 100% { transform: none }
+        19% { transform: rotate(-12deg) scale(.91) }
+        42% { transform: rotate(12deg) scale(.96) }
+        62% { transform: rotate(-6deg) scale(1.06,.9) }
+        80% { transform: rotate(3deg) scale(.98,1.03) }
+      }
+      @keyframes si_klm_skip {
+        0%, 100% { transform: none }
+        14% { transform: scale(1.06,.84) }
+        37% { transform: translateY(var(--si_klm_hop)) scale(.96,1.03) }
+        59% { transform: translateY(.19px) scale(1.07,.86) }
+        77% { transform: translateY(-.23px) scale(.97,1.04) }
+      }
+      @keyframes si_klm_flex {
+        0%, 100% { transform: none }
+        13% { transform: scale(1.06,.87) }
+        34% { transform: scale(.83,1.11) }
+        57% { transform: scale(1.12,.81) }
+        74% { transform: scale(.96,1.07) }
+      }
+      @keyframes si_klm_touchdown {
+        0%, 100% { transform: none }
+        11% { transform: scale(1.02,.93) }
+        30% { transform: translateY(-.66px) scale(.97,1.03) }
+        54% { transform: scale(1.025,.79) }
+        75% { transform: scale(.99,1.04) }
+        89% { transform: scale(1,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_klm_move si_klm_crown" fill="#32B3FA">
+    <g>
+      <g class="si_klm_move si_klm_cross">
+        <g><path d="M12 2.85V5.25M10.8 4.05H13.2" stroke="#32B3FA" stroke-width="1.4" stroke-linecap="round"/></g>
+      </g>
+      <g class="si_klm_move si_klm_dot" style="--si_klm_pivot:5.7px 8.6px;--si_klm_hop:-1.85px">
+        <g><circle cx="5.7" cy="8.6" r="1.34"/></g>
+      </g>
+      <g class="si_klm_move si_klm_dot" style="--si_klm_pivot:9.9px 8.6px;--si_klm_hop:-.54px;--si_klm_delay:80ms">
+        <g><circle cx="9.9" cy="8.6" r="1.34"/></g>
+      </g>
+      <g class="si_klm_move si_klm_dot" style="--si_klm_pivot:14.1px 8.6px;--si_klm_hop:-.54px;--si_klm_delay:160ms">
+        <g><circle cx="14.1" cy="8.6" r="1.34"/></g>
+      </g>
+      <g class="si_klm_move si_klm_dot" style="--si_klm_pivot:18.3px 8.6px;--si_klm_hop:-1.85px;--si_klm_delay:240ms">
+        <g><circle cx="18.3" cy="8.6" r="1.34"/></g>
+      </g>
+      <g class="si_klm_move si_klm_band">
+        <g><rect x="5.7" y="11.55" width="12.6" height="1.9" rx=".95" fill="#0097E5"/></g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#0097E5" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.04">
+    <g class="si_klm_move si_klm_letter" style="--si_klm_pivot:4.3px 22px">
+      <g><path d="M2.5 16.5V21M6.04 16.5 3.17 18.67 6.12 21"/></g>
+    </g>
+    <g class="si_klm_move si_klm_letter" style="--si_klm_pivot:11px 22px;--si_klm_delay:60ms">
+      <g><path d="M9.64 16.5V21H12.32"/></g>
+    </g>
+    <g class="si_klm_move si_klm_letter" style="--si_klm_pivot:18.68px 22px;--si_klm_delay:120ms">
+      <g><path d="M15.86 21V16.5L18.68 19.47 21.5 16.5V21"/></g>
+    </g>
+  </g>
+</svg>
