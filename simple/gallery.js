@@ -1612,5 +1612,6 @@ const simpleIcons = {
 "si_keenetic":{"title":"Keenetic","slug":"keenetic","hex":"009EE2","source":"https://keenetic.com","guidelines":"https://keenetic.com/en/legal","group":5,"jelly":"Link"},
 "si_keepachangelog":{"title":"Keep a Changelog","slug":"keepachangelog","hex":"E05735","source":"https://keepachangelog.com","group":1,"jelly":"History"},
 "si_keepassxc":{"title":"KeePassXC","slug":"keepassxc","hex":"6CAC4D","source":"https://github.com/keepassxreboot/keepassxc/tree/3fdafc6d25e85050976e0cc645db579086db3f45","group":4,"jelly":"Lock"},
-"si_keeper":{"title":"Keeper","slug":"keeper","hex":"FFC700","source":"https://docs.keeper.io/en/sso-connect-cloud/graphic-assets","guidelines":"https://www.keepersecurity.com/assets/pdf/brand-guidelines.pdf","group":3,"jelly":"Key"}
+"si_keeper":{"title":"Keeper","slug":"keeper","hex":"FFC700","source":"https://docs.keeper.io/en/sso-connect-cloud/graphic-assets","guidelines":"https://www.keepersecurity.com/assets/pdf/brand-guidelines.pdf","group":3,"jelly":"Key"},
+"si_keeweb":{"title":"KeeWeb","slug":"keeweb","hex":"528BFF","source":"https://github.com/keeweb/keeweb/blob/44432eb66d5b771d5867cdd74f2500d00e006783/graphics/svg/keeweb.svg","group":5,"jelly":"Key"}
 }
