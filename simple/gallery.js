@@ -1085,5 +1085,6 @@ const simpleIcons = {
 "si_fivem":{"title":"FiveM","slug":"fivem","hex":"F40552","source":"https://fivem.net","group":7,"jelly":"Expand"},
 "si_fiverr":{"title":"Fiverr","slug":"fiverr","hex":"1DBF73","source":"https://www.fiverr.com/press-kit","group":4,"jelly":"Plan"},
 "si_fizz":{"title":"Fizz","slug":"fizz","hex":"00D672","source":"https://fizz.ca","group":4,"jelly":"Activity"},
-"si_flashforge":{"title":"Flashforge","slug":"flashforge","hex":"000000","source":"https://www.flashforge.com","group":8,"jelly":"Gem"}
+"si_flashforge":{"title":"Flashforge","slug":"flashforge","hex":"000000","source":"https://www.flashforge.com","group":8,"jelly":"Gem"},
+"si_flask":{"title":"Flask","slug":"flask","hex":"3BABC3","source":"https://github.com/pallets/flask/blob/85c5d93cbd049c4bd0679c36fd1ddcae8c37b642/docs/_static/flask-icon.svg","group":5,"jelly":"Edit"}
 }
