@@ -1234,5 +1234,6 @@ const simpleIcons = {
 "si_godotengine":{"title":"Godot Engine","slug":"godotengine","hex":"478CBF","source":"https://godotengine.org/press","guidelines":"https://godotengine.org/press","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Memory"},
 "si_godox":{"title":"Godox","slug":"godox","hex":"FF6600","source":"https://www.godox.com","group":2,"jelly":"Flame"},
 "si_gofundme":{"title":"GoFundMe","slug":"gofundme","hex":"00B964","source":"https://www.gofundme.com","group":4,"jelly":"Sprout"},
-"si_gogdotcom":{"title":"GOG.com","slug":"gogdotcom","hex":"86328A","source":"https://www.cdprojekt.com/en/media/logotypes/","group":7,"jelly":"Code"}
+"si_gogdotcom":{"title":"GOG.com","slug":"gogdotcom","hex":"86328A","source":"https://www.cdprojekt.com/en/media/logotypes/","group":7,"jelly":"Code"},
+"si_gojek":{"title":"Gojek","slug":"gojek","hex":"00AA13","source":"https://gojek.com","guidelines":"https://gojek.design","group":4,"jelly":"Status"}
 }
