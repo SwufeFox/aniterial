@@ -1626,5 +1626,6 @@ const simpleIcons = {
 "si_khanacademy":{"title":"Khan Academy","slug":"khanacademy","hex":"14BF96","source":"https://khanacademy.zendesk.com/hc/en-us/articles/202483630-Press-room","guidelines":"https://support.khanacademy.org/hc/en-us/articles/202263034-Trademark-and-Brand-Usage-Policy","group":4,"jelly":"Sprout"},
 "si_khronosgroup":{"title":"Khronos Group","slug":"khronosgroup","hex":"CC3333","source":"https://www.khronos.org/legal/trademarks","guidelines":"https://www.khronos.org/files/legal/Khronos-Logo-Usage-Guide.pdf","group":1,"jelly":"Target"},
 "si_kia":{"title":"Kia","slug":"kia","hex":"05141F","source":"https://www.kia.com","group":8,"jelly":"Activity"},
-"si_kibana":{"title":"Kibana","slug":"kibana","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Expand"}
+"si_kibana":{"title":"Kibana","slug":"kibana","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Expand"},
+"si_kicad":{"title":"KiCad","slug":"kicad","hex":"314CB0","source":"https://www.kicad.org/about/kicad/","license":{"type":"GPL-3.0-or-later"},"group":5,"jelly":"Monitor"}
 }
