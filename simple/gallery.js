@@ -1167,5 +1167,6 @@ const simpleIcons = {
 "si_g2g":{"title":"G2G","slug":"g2g","hex":"ED1C24","source":"https://hydron.holdings/media/media_kit","group":1,"jelly":"Stop"},
 "si_galaxus":{"title":"Galaxus","slug":"galaxus","hex":"000000","source":"https://www.galaxus.de","group":8,"jelly":"Coin"},
 "si_gamedeveloper":{"title":"Game Developer","slug":"gamedeveloper","hex":"E60012","source":"https://www.gamedeveloper.com","aliases":{"aka":["Gamasutra"]},"group":1,"jelly":"Checkpoint"},
-"si_gamejolt":{"title":"Game Jolt","slug":"gamejolt","hex":"CCFF00","source":"https://gamejolt.com/about","guidelines":"https://gamejolt.com/about","group":4,"jelly":"Bolt"}
+"si_gamejolt":{"title":"Game Jolt","slug":"gamejolt","hex":"CCFF00","source":"https://gamejolt.com/about","guidelines":"https://gamejolt.com/about","group":4,"jelly":"Bolt"},
+"si_gamescience":{"title":"Game Science","slug":"gamescience","hex":"000000","source":"https://gamesci.cn","group":8,"jelly":"Send"}
 }
