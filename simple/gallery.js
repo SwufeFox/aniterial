@@ -981,5 +981,6 @@ const simpleIcons = {
 "si_ente":{"title":"Ente","slug":"ente","hex":"00BC45","source":"https://ente.io","group":4,"jelly":"Sprout"},
 "si_enterprisedb":{"title":"EnterpriseDB","slug":"enterprisedb","hex":"FF3E00","source":"https://www.enterprisedb.com","group":2,"jelly":"Database"},
 "si_envato":{"title":"Envato","slug":"envato","hex":"87E64B","source":"https://envato.com","group":4,"jelly":"Activity"},
-"si_envoyproxy":{"title":"Envoy Proxy","slug":"envoyproxy","hex":"AC6199","source":"https://d33wubrfki0l68.cloudfront.net/6f16455dae972425b77c7e31642269b375ec250e/3bd11/img/envoy-logo.svg","group":7,"jelly":"Workflow"}
+"si_envoyproxy":{"title":"Envoy Proxy","slug":"envoyproxy","hex":"AC6199","source":"https://d33wubrfki0l68.cloudfront.net/6f16455dae972425b77c7e31642269b375ec250e/3bd11/img/envoy-logo.svg","group":7,"jelly":"Workflow"},
+"si_epel":{"title":"EPEL","slug":"epel","hex":"FC0000","source":"https://fedoraproject.org/wiki/EPEL","group":1,"jelly":"Share"}
 }

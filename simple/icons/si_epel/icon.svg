@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_epel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_epel_draw {
+      from { stroke-dashoffset: 104 }
+      to   { stroke-dashoffset: 0 }
+    }
+    @keyframes si_epel_retrace {
+      from { stroke-dashoffset: 104 }
+      to   { stroke-dashoffset: 0 }
+    }
+    @keyframes si_epel_press {
+      0%   { transform: rotate(-2deg) scale(.86,.91) }
+      41%  { transform: rotate(1deg) scale(1.032,.945) }
+      67%  { transform: rotate(-1deg) scale(.969,1.055) }
+      85%  { transform: scale(1.012,.982) }
+      100% { transform: none }
+    }
+    @keyframes si_epel_flick {
+      0%,53% { transform: rotate(-4deg) scale(.88,.94) }
+      77%    { transform: rotate(2deg) scale(1.04,1.03) }
+      89%    { transform: rotate(-.8deg) scale(.987,1) }
+      100%   { transform: none }
+    }
+    .si_epel_pen {
+      fill: none;
+      stroke: white;
+      stroke-dasharray: 104 125;
+      stroke-linejoin: round;
+      animation: si_epel_draw var(--si_epel_time) cubic-bezier(.33,.19,.49,.96) var(--si_epel_delay,0s) backwards;
+    }
+    svg.si_epel:hover .si_epel_pen { animation-name: si_epel_draw, si_epel_retrace }
+    .si_epel_body, .si_epel_bodyReplay { transform-origin: 14px 9px }
+    .si_epel_tail, .si_epel_tailReplay { transform-origin: 21.5px 8.7px }
+    .si_epel_body, svg.si_epel:hover .si_epel_bodyReplay { animation: si_epel_press .75s ease-in-out }
+    .si_epel_tail, svg.si_epel:hover .si_epel_tailReplay { animation: si_epel_flick .8s ease-in-out }
+    svg.si_epel:hover .si_epel_body, svg.si_epel:hover .si_epel_tail { transform: none !important }
+    @media (prefers-reduced-motion: reduce) {
+      svg.si_epel .si_epel_pen, svg.si_epel g { animation: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_epel_bow" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path class="si_epel_pen" style="--si_epel_time:.39s" pathLength="100" stroke-width="4.5"
+            d="M.7 3.69C9.2 3.36 15.98 5.32 15.98 10.23S7.74 19.37 .6 20.7"/>
+    </mask>
+    <mask id="si_epel_loop" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path class="si_epel_pen" style="--si_epel_time:.19s;--si_epel_delay:.26s" pathLength="100" stroke-width="4"
+            d="M11.25 6.12C13.39 2.78 20.72 5.94 21.36 8.32Q21.6 9.17 18.52 9.27"/>
+    </mask>
+    <mask id="si_epel_swash" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path class="si_epel_pen" style="--si_epel_time:.24s;--si_epel_delay:.405s" pathLength="100" stroke-width="3.8"
+            d="M23.6 8.3Q12.1 10.58 1.4 12.46"/>
+    </mask>
+  </defs>
+  <g class="si_epel_body" fill="#D7133C">
+    <g class="si_epel_bodyReplay">
+      <path mask="url(#si_epel_loop)"
+            d="M12.03 5.33C13.86 2.09 22.44 5.83 22.44 8.58C22.44 9.04 21.88 9.4 21.46 9.42L19.68 9.25Q20.6 8.28 20.13 7.85C18.72 6.52 14.75 5.35 13.49 6.15Z"/>
+      <path mask="url(#si_epel_bow)" fill="#FF3825"
+            d="M1.95 3.32C5.68 2.9 10.3 3.47 13.5 5.04C15.79 6.17 17.12 7.94 17.12 10.24C17.12 15.06 9.45 19.84 2.05 20.73C1.54 20.8 1.38 20.1 1.88 19.95C8.75 17.86 14.82 13.93 14.82 10.22C14.82 6.23 8.13 4.26 1.98 4.09C1.48 4.08 1.43 3.38 1.95 3.32Z"/>
+      <g class="si_epel_tail">
+        <g class="si_epel_tailReplay">
+          <path mask="url(#si_epel_swash)"
+                d="M2.83 11.84C8.21 10.52 15.33 9.07 20.31 7.96Q22.39 7.5 22.44 8.58C22.44 9.29 21.62 9.62 20.64 9.79C14.91 10.84 8.88 11.72 2.96 12.64C2.45 12.7 2.32 11.97 2.83 11.84Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
