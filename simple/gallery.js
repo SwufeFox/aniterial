@@ -1178,5 +1178,6 @@ const simpleIcons = {
 "si_gatling":{"title":"Gatling","slug":"gatling","hex":"FF9E2A","source":"https://gatling.io","group":2,"jelly":"Volume"},
 "si_gatsby":{"title":"Gatsby","slug":"gatsby","hex":"663399","source":"https://www.gatsbyjs.com/guidelines/logo","guidelines":"https://www.gatsbyjs.com/guidelines/logo","group":6,"jelly":"Moon"},
 "si_gcore":{"title":"Gcore","slug":"gcore","hex":"FF4C00","source":"https://gcore.com","group":2,"jelly":"Undo"},
-"si_gdal":{"title":"GDAL","slug":"gdal","hex":"5CAE58","source":"https://www.osgeo.org/projects/gdal/","group":4,"jelly":"Status"}
+"si_gdal":{"title":"GDAL","slug":"gdal","hex":"5CAE58","source":"https://www.osgeo.org/projects/gdal/","group":4,"jelly":"Status"},
+"si_geeksforgeeks":{"title":"GeeksforGeeks","slug":"geeksforgeeks","hex":"2F8D46","source":"https://www.geeksforgeeks.org","group":4,"jelly":"Repost"}
 }
