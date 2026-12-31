@@ -1398,5 +1398,6 @@ const simpleIcons = {
 "si_homeassistant":{"title":"Home Assistant","slug":"homeassistant","hex":"18BCF2","source":"https://github.com/home-assistant/assets/blob/0f69676da79c3881e7dfca6d6c0a5739f88273d8/logo/home-assistant-logo.zip","guidelines":"https://design.home-assistant.io/#brand/logo","group":5,"jelly":"Home"},
 "si_homeassistantcommunitystore":{"title":"Home Assistant Community Store","slug":"homeassistantcommunitystore","hex":"41BDF5","source":"https://hacs.xyz","group":5,"jelly":"Table"},
 "si_homeadvisor":{"title":"HomeAdvisor","slug":"homeadvisor","hex":"F68315","source":"https://www.homeadvisor.com","group":2,"jelly":"Folder"},
-"si_homebrew":{"title":"Homebrew","slug":"homebrew","hex":"FBB040","source":"https://github.com/Homebrew/brew.sh/blob/2e576aaca83e62dda41a188597bb4bd20e75e385/assets/img/homebrew.svg","group":2,"jelly":"Archive"}
+"si_homebrew":{"title":"Homebrew","slug":"homebrew","hex":"FBB040","source":"https://github.com/Homebrew/brew.sh/blob/2e576aaca83e62dda41a188597bb4bd20e75e385/assets/img/homebrew.svg","group":2,"jelly":"Archive"},
+"si_homebridge":{"title":"Homebridge","slug":"homebridge","hex":"491F59","source":"https://github.com/homebridge/branding/blob/6ef3a1685e79f79a2ecdcc83824e53775ec0475d/logos/homebridge-silhouette-round-black.svg","group":6,"jelly":"Prompt"}
 }

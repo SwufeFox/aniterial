@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_homebridge" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_homebridge_press {
+      0%,100% { transform:scale(1) }
+      14% { transform:scale(1.055,.94) }
+      32% { transform:scale(.962,1.056) }
+      53% { transform:scale(1.022,.983) }
+      73% { transform:scale(.993,1.01) }
+      86% { transform:scale(1.014,1.025) }
+    }
+    @keyframes si_homebridge_send {
+      0%,40%,100% { transform:scale(1) }
+      7% { transform:scale(.77) }
+      16% { transform:scale(1.55) }
+      29% { transform:scale(.91) }
+    }
+    @keyframes si_homebridge_link {
+      0%,8% { stroke-dashoffset:103 }
+      73%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_homebridge_receive {
+      0%,67% { transform:scale(.85); fill:#c5a5ff }
+      73% { transform:scale(1); fill:white }
+      81% { transform:scale(1.47,1.57) }
+      90% { transform:scale(1.03,.85) }
+      96% { transform:scale(1.05,1.08) }
+      100% { transform:scale(1); fill:white }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_homebridge_disc, svg.si_homebridge:hover .si_homebridge_disc > g {
+        transform-origin:12px 12px;
+        animation:si_homebridge_press .74s ease-in-out
+      }
+      .si_homebridge_in, svg.si_homebridge:hover .si_homebridge_in > g {
+        transform-origin:19.55px 11.49px;
+        animation:si_homebridge_send .8s ease-in-out
+      }
+      .si_homebridge_wire, svg.si_homebridge:hover .si_homebridge_wire > g {
+        animation:si_homebridge_link .8s cubic-bezier(.28,.13,.68,.93)
+      }
+      .si_homebridge_out, svg.si_homebridge:hover .si_homebridge_out > g {
+        transform-origin:12px 19.99px;
+        animation:si_homebridge_receive .8s ease-in-out
+      }
+      svg.si_homebridge:hover .si_homebridge_auto { transform:none!important }
+    }
+  </style>
+  <g class="si_homebridge_auto si_homebridge_disc">
+    <g><circle cx="12" cy="12" r="10.5" fill="#8040ef"/></g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#bf9dff" stroke-width="1">
+      <path id="si_homebridge_trace" pathLength="100" d="
+        M19.55 11.49 18.04 10.04 Q17.8 9.81 17.8 9.45
+        V6.27 Q17.8 5.64 17.17 5.64 H15.88 Q15.25 5.64 15.25 6.27 V7.37
+        L12.52 4.75 Q12 4.25 11.48 4.75 L4.9 11.07
+        C3.7 12.22 5.44 14.02 6.64 12.87
+        L11.48 8.23 Q12 7.73 12.52 8.23 L17.47 12.98
+        C18.67 14.13 16.93 15.94 15.73 14.79
+        L12.52 11.71 Q12 11.21 11.48 11.71 L8.27 14.79
+        C7.07 15.94 8.81 17.75 10.01 16.6
+        L11.48 15.19 Q12 14.69 12.52 15.19 L14.17 16.77
+        Q14.76 17.34 14.17 17.91 L12 19.99"/>
+    </g>
+    <g class="si_homebridge_wire" stroke="white" stroke-width="1.14" stroke-dasharray="103 120">
+      <g><use href="#si_homebridge_trace"/></g>
+    </g>
+  </g>
+  <g fill="white">
+    <g class="si_homebridge_auto si_homebridge_in">
+      <g><circle cx="19.55" cy="11.49" r=".87"/></g>
+    </g>
+    <g class="si_homebridge_auto si_homebridge_out">
+      <g><circle cx="12" cy="19.99" r=".87"/></g>
+    </g>
+  </g>
+</svg>
