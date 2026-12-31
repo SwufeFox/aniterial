@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_langchain">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_langchain_pair, .si_langchain_sky, .si_langchain_azure {
+        transform-origin: 12px 12px;
+      }
+      .si_langchain_pair.si_langchain_load, svg.si_langchain:hover .si_langchain_pair.si_langchain_replay {
+        animation: si_langchain_tug 800ms ease-in-out;
+      }
+      .si_langchain_sky.si_langchain_load, svg.si_langchain:hover .si_langchain_sky.si_langchain_replay {
+        animation: si_langchain_hook 800ms cubic-bezier(.38,0,.25,1);
+      }
+      .si_langchain_azure.si_langchain_load, svg.si_langchain:hover .si_langchain_azure.si_langchain_replay {
+        animation: si_langchain_follow 800ms cubic-bezier(.38,0,.25,1);
+      }
+      svg.si_langchain:hover .si_langchain_load { transform: none !important }
+      @keyframes si_langchain_tug {
+        0%, 18%, 96%, 100% { transform: none }
+        31% { transform: translate(-.55px,.28px) rotate(-8deg) }
+        46% { transform: translate(.95px,-.4px) rotate(10deg) }
+        57% { transform: translate(.44px,-.16px) rotate(7deg) }
+        72% { transform: translate(-.3px,.15px) rotate(-4deg) }
+        86% { transform: translate(.1px,-.05px) rotate(1.2deg) }
+      }
+      @keyframes si_langchain_hook {
+        0% { transform: translate(1.8px,-3.2px) rotate(14deg) scale(.89,.81) }
+        19% { transform: translate(0,-.65px) rotate(0deg) scale(1,1) }
+        27% { transform: translateY(.2px) scaleY(.74) }
+        44% { transform: scaleY(1.1) }
+        63% { transform: scaleY(.915) }
+        80% { transform: scaleY(1.025) }
+        94%, 100% { transform: none }
+      }
+      @keyframes si_langchain_follow {
+        0%, 9% { transform: translate(-1.9px,3.3px) rotate(-12deg) scale(.85,.74) }
+        25% { transform: translate(0,0) rotate(0deg) scale(1,.96) }
+        35% { transform: scaleY(.76) }
+        54% { transform: scaleY(1.12) }
+        71% { transform: scaleY(.925) }
+        86% { transform: scaleY(1.025) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_langchain_link" d="M3.9 11.38V7.75a6.1 6.1 0 0 1 12.2 0v4.02q0 .65-.65.65h-2.97q-.62 0-.62-.62V7.75a1.86 1.86 0 0 0-3.72 0v4.05q0 .62-.62.62H4.94q-1.04 0-1.04-1.04Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_langchain_pair si_langchain_load">
+    <g class="si_langchain_pair si_langchain_replay">
+      <g transform="rotate(45 12 12)">
+        <g class="si_langchain_azure si_langchain_load">
+          <g class="si_langchain_azure si_langchain_replay">
+            <use href="#si_langchain_link" fill="#106FFA" transform="rotate(180 12 12)"/>
+          </g>
+        </g>
+        <g class="si_langchain_sky si_langchain_load">
+          <g class="si_langchain_sky si_langchain_replay">
+            <use href="#si_langchain_link" fill="#44B4FF"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
