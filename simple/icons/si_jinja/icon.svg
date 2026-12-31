@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_jinja" fill="#E62330">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_jinja_left  { --si_jinja_move: si_jinja_raiseLeft; transform-origin: 7px 21.5px }
+      .si_jinja_right { --si_jinja_move: si_jinja_raiseRight; transform-origin: 17px 21.5px }
+      .si_jinja_beam  { --si_jinja_move: si_jinja_fit; transform-origin: 12px 12.3px }
+      .si_jinja_joint { --si_jinja_move: si_jinja_lock; transform-origin: 12px 11.3px }
+      .si_jinja_roof  { --si_jinja_move: si_jinja_land; transform-origin: 12px 8.85px }
+      .si_jinja_piece > g { transform-origin: inherit }
+      .si_jinja_piece, svg.si_jinja:hover .si_jinja_piece > g {
+        animation: var(--si_jinja_move) .8s cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_jinja:hover .si_jinja_piece { transform: none !important }
+      @keyframes si_jinja_raiseLeft {
+        0% { transform: translateX(-1.2px) rotate(13deg) scale(1.18,.52) }
+        25% { transform: rotate(-2deg) scale(.94,1.045) }
+        38% { transform: rotate(.7deg) scale(1.03,.98) }
+        48%, 88%, 100% { transform: none }
+        56% { transform: scale(1.08,.954) }
+        69% { transform: scale(.98,1.018) }
+      }
+      @keyframes si_jinja_raiseRight {
+        0%, 6% { transform: translateX(1.2px) rotate(-13deg) scale(1.18,.52) }
+        31% { transform: rotate(2deg) scale(.94,1.045) }
+        43% { transform: rotate(-.7deg) scale(1.03,.98) }
+        50%, 91%, 100% { transform: none }
+        58% { transform: scale(1.08,.954) }
+        71% { transform: scale(.98,1.018) }
+      }
+      @keyframes si_jinja_fit {
+        0%, 10% { transform: translateY(3.1px) scale(.46,.8) }
+        36% { transform: translateY(-.32px) scale(1.06,.94) }
+        47% { transform: scale(.98,1.04) }
+        57% { transform: translateY(.48px) scale(1.035,.91) }
+        70% { transform: translateY(-.16px) scale(.99,1.04) }
+        86%, 100% { transform: none }
+      }
+      @keyframes si_jinja_lock {
+        0%, 23% { transform: scale(1.3,.08) }
+        46% { transform: scale(.89,1.21) }
+        56% { transform: scale(1.18,.92) }
+        70% { transform: scale(.94,1.09) }
+        85% { transform: scale(1.025,.98) }
+        100% { transform: none }
+      }
+      @keyframes si_jinja_land {
+        0% { transform: translateY(-1.6px) rotate(-7deg) scale(.77,.8) }
+        37% { transform: translateY(-2.28px) rotate(-2.6deg) scale(.92,.88); animation-timing-function: cubic-bezier(.5,0,.8,.42) }
+        55% { transform: translateY(.56px) rotate(.65deg) scale(1.046,.84) }
+        70% { transform: translateY(-.28px) rotate(-.65deg) scale(.984,1.06) }
+        83% { transform: translateY(.09px) scale(1.008,.98) }
+        96%, 100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_jinja_piece si_jinja_left">
+    <g>
+      <rect x="5.6" y="7.6" width="2.8" height="13.9" rx="1.08"/>
+    </g>
+  </g>
+  <g class="si_jinja_piece si_jinja_right">
+    <g>
+      <rect x="15.6" y="7.6" width="2.8" height="13.9" rx="1.08"/>
+    </g>
+  </g>
+  <g class="si_jinja_piece si_jinja_beam">
+    <g>
+      <g class="si_jinja_piece si_jinja_joint">
+        <g>
+          <rect x="10.94" y="7.7" width="2.12" height="3.85" rx=".6"/>
+        </g>
+      </g>
+      <rect x="3.78" y="11.95" width="16.44" height="1.86" rx=".81"/>
+      <path fill="#FF4556" d="M4.49 10.75H19.51a.98.98 0 0 1 0 1.96h-.67q-.44 0-.6.27-.17.28-.63.28H6.39q-.46 0-.63-.28-.16-.27-.6-.27h-.67a.98.98 0 0 1 0-1.96Z"/>
+    </g>
+  </g>
+  <g class="si_jinja_piece si_jinja_roof">
+    <g>
+      <rect x="4.83" y="7.39" width="14.34" height="1.46" rx=".72"/>
+      <path fill="#FF4556" d="M1.47 3.69C1.36 2.71 2.11 2.22 2.94 2.66 6.67 4.63 8.43 5.23 12.28 5.23 15.96 5.23 19.1 4.91 21.17 4.17 22.05 3.86 22.79 4.54 22.48 5.46 21.87 7.25 20.41 8.29 18.29 8.29H5.84C3.21 8.29 1.8 6.61 1.47 3.69Z"/>
+    </g>
+  </g>
+</svg>

@@ -1554,5 +1554,6 @@ const simpleIcons = {
 "si_jetpackcompose":{"title":"Jetpack Compose","slug":"jetpackcompose","hex":"4285F4","source":"https://developer.android.com/jetpack/compose/","group":5,"jelly":"Gem"},
 "si_jfrog":{"title":"JFrog","slug":"jfrog","hex":"40BE46","source":"https://jfrog.com/brand-guidelines","guidelines":"https://jfrog.com/brand-guidelines","group":4,"jelly":"Sprout"},
 "si_jfrogpipelines":{"title":"JFrog Pipelines","slug":"jfrogpipelines","hex":"40BE46","source":"https://jfrog.com/pipelines/","guidelines":"https://jfrog.com/brand-guidelines/","group":4,"jelly":"Settings"},
-"si_jhipster":{"title":"JHipster","slug":"jhipster","hex":"3E8ACC","source":"https://github.com/jhipster/jhipster-artwork/blob/1085d85ab6d819b9ef7f6cc710ec8a4977b95e90/logos/JHipster%20bowtie.svg","guidelines":"https://www.jhipster.tech/artwork","license":{"type":"Apache-2.0"},"group":5,"jelly":"Code"}
+"si_jhipster":{"title":"JHipster","slug":"jhipster","hex":"3E8ACC","source":"https://github.com/jhipster/jhipster-artwork/blob/1085d85ab6d819b9ef7f6cc710ec8a4977b95e90/logos/JHipster%20bowtie.svg","guidelines":"https://www.jhipster.tech/artwork","license":{"type":"Apache-2.0"},"group":5,"jelly":"Code"},
+"si_jinja":{"title":"Jinja","slug":"jinja","hex":"7E0C1B","source":"https://jinja.palletsprojects.com","group":1,"jelly":"Checkpoint"}
 }
