@@ -1297,5 +1297,6 @@ const simpleIcons = {
 "si_graphite":{"title":"Graphite","slug":"graphite","hex":"000000","source":"https://graphite.dev","group":8,"jelly":"Gem"},
 "si_graphite_editor":{"title":"Graphite","slug":"graphite_editor","hex":"473A3A","source":"https://graphite.art/logo","guidelines":"https://graphite.art/logo","license":{"type":"custom","url":"https://graphite.art/license/#branding"},"group":1,"jelly":"Edit"},
 "si_grav":{"title":"Grav","slug":"grav","hex":"221E1F","source":"https://getgrav.org/media","group":8,"jelly":"Rocket"},
-"si_gravatar":{"title":"Gravatar","slug":"gravatar","hex":"1E8CBE","source":"https://automattic.com/press/brand-materials/","group":5,"jelly":"Retry"}
+"si_gravatar":{"title":"Gravatar","slug":"gravatar","hex":"1E8CBE","source":"https://automattic.com/press/brand-materials/","group":5,"jelly":"Retry"},
+"si_graylog":{"title":"Graylog","slug":"graylog","hex":"FF3633","source":"https://www.graylog.org","group":1,"jelly":"Voice"}
 }

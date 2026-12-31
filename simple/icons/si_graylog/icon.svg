@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_graylog" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_graylog_ring, .si_graylog_ring > g {
+        transform-origin: 12px 12px;
+      }
+      .si_graylog_trace, .si_graylog_trace > g {
+        transform-origin: 12px 12.2px;
+      }
+      .si_graylog_dot, .si_graylog_dot > g {
+        transform-origin: 7.05px 12.2px;
+      }
+      .si_graylog_ring, svg.si_graylog:hover .si_graylog_ring > g {
+        animation: si_graylog_respond 760ms ease-in-out;
+      }
+      .si_graylog_trace, svg.si_graylog:hover .si_graylog_trace > g {
+        animation: si_graylog_scan 800ms linear, si_graylog_beat 800ms ease-in-out;
+      }
+      .si_graylog_dot, svg.si_graylog:hover .si_graylog_dot > g {
+        animation: si_graylog_send 800ms ease-in-out;
+      }
+      .si_graylog_echo, svg.si_graylog:hover .si_graylog_echo > g {
+        animation: si_graylog_ripple 800ms ease-out;
+      }
+      svg.si_graylog:hover .si_graylog_ring,
+      svg.si_graylog:hover .si_graylog_dot,
+      svg.si_graylog:hover .si_graylog_trace {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      svg.si_graylog:hover .si_graylog_echo {
+        stroke-opacity: 0 !important;
+        stroke-dashoffset: 8 !important;
+      }
+      @keyframes si_graylog_send {
+        0% { transform: scale(.74); }
+        13% { transform: scale(1.22,1.37); }
+        24% { transform: scale(.95,.86); }
+        35% { transform: scale(1.06); }
+        47%,100% { transform: scale(1); }
+      }
+      @keyframes si_graylog_scan {
+        0%,10% { stroke-dashoffset: 33; }
+        21% { stroke-dashoffset: 28.5; }
+        34% { stroke-dashoffset: 21.6; }
+        48% { stroke-dashoffset: 13.2; }
+        60% { stroke-dashoffset: 6.85; }
+        72%,100% { stroke-dashoffset: 0; }
+      }
+      @keyframes si_graylog_beat {
+        0%,13% { transform: scaleY(.62); }
+        26% { transform: scaleY(1.08); }
+        35% { transform: scaleY(.85); }
+        49% { transform: scaleY(1.23); }
+        62% { transform: scaleY(.89); }
+        75% { transform: scaleY(1.055); }
+        88% { transform: scaleY(.982); }
+        100% { transform: scaleY(1); }
+      }
+      @keyframes si_graylog_respond {
+        0%,100% { transform: scale(1); }
+        13% { transform: scale(1.04,.912); }
+        29% { transform: scale(.975,1.035); }
+        41% { transform: scale(1.02,.955); }
+        55% { transform: scale(.96,1.077); }
+        76% { transform: scale(1.07,.949); }
+        89% { transform: scale(.982,1.019); }
+      }
+      @keyframes si_graylog_ripple {
+        0%,68% { stroke-dashoffset: 8; stroke-opacity: 0; }
+        73% { stroke-dashoffset: 5; stroke-opacity: 1; }
+        84% { stroke-dashoffset: -6; stroke-opacity: .95; }
+        100% { stroke-dashoffset: -18; stroke-opacity: 0; }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_graylog_ring" stroke-width="2.7">
+    <g>
+      <circle cx="12" cy="12" r="9.15" stroke="#ff3633"/>
+      <g class="si_graylog_echo" stroke="#ff7893" stroke-opacity="0" stroke-dasharray="7 34" stroke-dashoffset="8">
+        <g>
+          <path d="M21.15 12a9.15 9.15 0 0 0-18.3 0M21.15 12a9.15 9.15 0 0 1-18.3 0"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_graylog_trace" stroke="#ff4063" stroke-width="1.38" stroke-dasharray="33 42">
+    <g>
+      <path d="M7.05 12.2H8.76L9.91 9.52 11.54 16.06 13.29 7.93 14.93 14.06 16.19 11.18 17.54 12.42"/>
+    </g>
+  </g>
+  <g class="si_graylog_dot" fill="#ff4063">
+    <g>
+      <circle cx="7.05" cy="12.2" r="1.12"/>
+    </g>
+  </g>
+</svg>
