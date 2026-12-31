@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gnuemacs" width="128" height="128" viewBox="0 0 24 24" fill="none" role="img" aria-label="GNU Emacs">
+  <style>
+    .si_gnuemacs_first,.si_gnuemacs_retry{stroke:white;stroke-linecap:round;stroke-linejoin:round}
+    .si_gnuemacs_retry{display:none}
+    .si_gnuemacs_frame,.si_gnuemacs_frame2,.si_gnuemacs_ink,.si_gnuemacs_ink2{transform-origin:12px 12px}
+    @keyframes si_gnuemacs_pop{
+      0%{transform:scale(.72,.59)}
+      18%{transform:scale(.965,1.072)}
+      33%{transform:scale(1.046,.974)}
+      50%{transform:scale(.986,1.012)}
+      75%{transform:scale(1.009,.982)}
+      88%{transform:scale(.994,1.008)}
+      100%{transform:none}
+    }
+    @keyframes si_gnuemacs_sway{
+      0%{transform:rotate(7deg) scale(.92)}
+      34%{transform:rotate(-4deg) scale(1.01,.965)}
+      56%{transform:rotate(3deg) scale(.98,1.025)}
+      77%{transform:rotate(-2deg) scale(1.035,.965)}
+      89%{transform:rotate(.8deg) scale(.986,1.015)}
+      100%{transform:none}
+    }
+    @keyframes si_gnuemacs_write{
+      0%{opacity:0;stroke-dashoffset:104}
+      1%{opacity:1}
+      100%{opacity:1;stroke-dashoffset:0}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .si_gnuemacs_frame,svg.si_gnuemacs:hover .si_gnuemacs_frame2{animation:si_gnuemacs_pop 750ms ease-in-out}
+      .si_gnuemacs_ink,svg.si_gnuemacs:hover .si_gnuemacs_ink2{animation:si_gnuemacs_sway 800ms ease-in-out}
+      svg.si_gnuemacs:hover .si_gnuemacs_frame,svg.si_gnuemacs:hover .si_gnuemacs_ink{transform:none!important}
+      .si_gnuemacs_first,svg.si_gnuemacs:hover .si_gnuemacs_retry{
+        display:inline;stroke-dasharray:104 210;
+        animation:si_gnuemacs_write var(--si_gnuemacs_time) linear var(--si_gnuemacs_wait) backwards
+      }
+      svg.si_gnuemacs:hover .si_gnuemacs_first{visibility:hidden}
+    }
+  </style>
+  <defs>
+    <g>
+      <path id="si_gnuemacs_flick" pathLength="100" stroke-width="3" d="M9.9 5.55Q15.21 4.5 15.21 6.25Q15.21 7.24 12.8 7.26"/>
+      <path id="si_gnuemacs_top" pathLength="100" stroke-width="3.65" d="M14.4 7.2C11.2 7.45 8.55 7.36 8.55 8.36S11.53 10.5 15.4 11.71"/>
+      <path id="si_gnuemacs_bottom" pathLength="100" stroke-width="4.25" d="M15.42 11.75C11.54 12.1 7.25 12.72 7.25 14.58C7.25 16.15 11.97 16.38 14.75 16.29"/>
+      <path id="si_gnuemacs_tail" pathLength="100" stroke-width="3" d="M13.6 16.3Q16.97 16.03 16.97 16.66Q16.97 18.05 8.78 18.97"/>
+    </g>
+    <mask id="si_gnuemacs_entry" style="--si_gnuemacs_time:114ms;--si_gnuemacs_wait:60ms">
+      <use class="si_gnuemacs_first" href="#si_gnuemacs_flick"/>
+      <use class="si_gnuemacs_retry" href="#si_gnuemacs_flick"/>
+    </mask>
+    <mask id="si_gnuemacs_upper" style="--si_gnuemacs_time:188ms;--si_gnuemacs_wait:154ms">
+      <use class="si_gnuemacs_first" href="#si_gnuemacs_top"/>
+      <use class="si_gnuemacs_retry" href="#si_gnuemacs_top"/>
+    </mask>
+    <mask id="si_gnuemacs_lower" style="--si_gnuemacs_time:228ms;--si_gnuemacs_wait:335ms">
+      <use class="si_gnuemacs_first" href="#si_gnuemacs_bottom"/>
+      <use class="si_gnuemacs_retry" href="#si_gnuemacs_bottom"/>
+    </mask>
+    <mask id="si_gnuemacs_exit" style="--si_gnuemacs_time:143ms;--si_gnuemacs_wait:544ms">
+      <use class="si_gnuemacs_first" href="#si_gnuemacs_tail"/>
+      <use class="si_gnuemacs_retry" href="#si_gnuemacs_tail"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gnuemacs_frame">
+    <g class="si_gnuemacs_frame2">
+      <circle cx="12" cy="12" r="9.76" stroke="#A084FA" stroke-width="1.52"/>
+    </g>
+  </g>
+  <g class="si_gnuemacs_ink" fill="#8250D9">
+    <g class="si_gnuemacs_ink2">
+      <path mask="url(#si_gnuemacs_entry)" d="M10.18 5.18C11.48 4.83 13.2 4.55 14.05 4.55C15.54 4.55 16.42 5.39 16.42 6.38C16.42 7.39 15.59 7.81 14.25 7.86L13.54 7.88L13.03 6.5C13.7 6.41 14.1 6.28 14.1 6.02C14.1 5.63 12.09 5.67 10.23 5.69C9.88 5.69 9.86 5.27 10.18 5.18Z"/>
+      <path mask="url(#si_gnuemacs_upper)" d="M14.28 7.86C12.21 7.95 10.23 8.21 10.23 8.84C10.23 9.47 12.85 10.09 15.22 11.32C15.65 11.54 15.59 11.91 15.14 12.01L14.33 12.18C11.34 11.4 7.05 9.64 7.05 7.98C7.05 6.88 8.52 6.77 10.12 6.68C11.47 6.61 12.56 6.56 13.15 6.48L13.73 6.64Z"/>
+      <path mask="url(#si_gnuemacs_lower)" d="M15.14 12.01C12.74 12.53 9.13 13.29 9.13 14.5C9.13 15.47 11.92 15.55 14.3 15.55L14.54 17.06C13.14 17.15 12.23 17.3 10.55 17.15C8.04 16.93 5.49 15.95 5.49 14.55C5.49 12.65 8.77 11.02 12.25 11.39L14.84 11.61Z"/>
+      <path mask="url(#si_gnuemacs_exit)" d="M13.83 15.55C16.24 15.55 17.97 15.61 17.97 16.48C17.97 17.93 12.89 19.06 9.07 19.06C8.68 19.06 8.66 18.66 9.01 18.57C10.88 18.11 13.74 17.58 14.45 17.06L13.89 17.08Z"/>
+    </g>
+  </g>
+</svg>

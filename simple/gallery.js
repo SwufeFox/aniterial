@@ -1224,5 +1224,6 @@ const simpleIcons = {
 "si_gnome":{"title":"GNOME","slug":"gnome","hex":"4A86CF","source":"https://wiki.gnome.org/Engagement/BrandGuidelines","guidelines":"https://gitlab.gnome.org/Teams/Design/brand/-/blob/master/brand-book.pdf","group":5,"jelly":"Mic"},
 "si_gnometerminal":{"title":"GNOME Terminal","slug":"gnometerminal","hex":"241F31","source":"https://gitlab.gnome.org/GNOME/gnome-terminal/-/blob/9c32e039bfb7902c136dc7aed3308e027325776c/data/icons/hicolor_apps_scalable_org.gnome.Terminal.svg","guidelines":"https://gitlab.gnome.org/Teams/Design/brand/-/blob/master/brand-book.pdf","group":6,"jelly":"Terminal"},
 "si_gnu":{"title":"GNU","slug":"gnu","hex":"A42E2B","source":"https://gnu.org","license":{"type":"CC-BY-SA-2.0"},"group":1,"jelly":"Music"},
-"si_gnubash":{"title":"GNU Bash","slug":"gnubash","hex":"4EAA25","source":"https://github.com/odb/official-bash-logo/tree/61eff022f2dad3c7468f5deb4f06652d15f2c143","guidelines":"https://github.com/odb/official-bash-logo","license":{"type":"MIT"},"group":4,"jelly":"Enter"}
+"si_gnubash":{"title":"GNU Bash","slug":"gnubash","hex":"4EAA25","source":"https://github.com/odb/official-bash-logo/tree/61eff022f2dad3c7468f5deb4f06652d15f2c143","guidelines":"https://github.com/odb/official-bash-logo","license":{"type":"MIT"},"group":4,"jelly":"Enter"},
+"si_gnuemacs":{"title":"GNU Emacs","slug":"gnuemacs","hex":"7F5AB6","source":"https://git.savannah.gnu.org/cgit/emacs.git/tree/etc/images/icons/hicolor/scalable/apps/emacs.svg","license":{"type":"GPL-2.0-or-later"},"group":6,"jelly":"Reasoning"}
 }
