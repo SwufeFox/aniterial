@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_emby" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_emby_auto, .si_emby_replay { transform-origin: 12px 12px }
+    .si_emby_back { --si_emby_move: si_emby_fold 720ms ease-in-out }
+    .si_emby_front { --si_emby_move: si_emby_open 750ms ease-in-out }
+    .si_emby_play { --si_emby_move: si_emby_press 800ms ease-in-out }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_emby_auto, svg.si_emby:hover .si_emby_replay { animation: var(--si_emby_move) }
+      svg.si_emby:hover .si_emby_auto { transform: none !important }
+    }
+    @keyframes si_emby_fold {
+      0%, 100% { transform: none }
+      23% { transform: rotate(-18deg) scale(.93,.73) }
+      46% { transform: rotate(6deg) scale(.96,1.06) }
+      68% { transform: rotate(-3deg) scale(1.01,.95) }
+      85% { transform: rotate(1deg) scale(1,1.012) }
+    }
+    @keyframes si_emby_open {
+      0%, 100% { transform: none }
+      27% { transform: rotate(-12deg) scale(.79,1.02) }
+      51% { transform: rotate(8deg) scale(1.055,.95) }
+      72% { transform: rotate(-2deg) scale(.96,1.02) }
+      88% { transform: rotate(.6deg) scale(1.012,1) }
+    }
+    @keyframes si_emby_press {
+      0%, 100% { transform: none }
+      19% { transform: scale(.71,.83) }
+      39% { transform: scale(1.27,.94) }
+      57% { transform: scale(.95,1.13) }
+      75% { transform: scale(1.06,.96) }
+      89% { transform: scale(.985,1.02) }
+    }
+  </style>
+  <g class="si_emby_back si_emby_auto" fill="#008F70">
+    <g class="si_emby_replay">
+      <path d="M9.95 2.02Q11.15.82 12.35 2.02L16.36 6.03Q17.16 6.83 16.36 7.63L11.95 12.04Q11.15 12.84 10.35 12.04L5.94 7.63Q5.14 6.83 5.94 6.03Z"/>
+      <path d="M14.05 21.98Q12.85 23.18 11.65 21.98L7.64 17.97Q6.84 17.17 7.64 16.37L12.05 11.96Q12.85 11.16 13.65 11.96L18.06 16.37Q18.86 17.17 18.06 17.97Z"/>
+    </g>
+  </g>
+  <g class="si_emby_front si_emby_auto" fill="#6BCC42">
+    <g class="si_emby_replay">
+      <path d="M21.98 9.95Q23.18 11.15 21.98 12.35L17.97 16.36Q17.17 17.16 16.37 16.36L11.96 11.95Q11.16 11.15 11.96 10.35L16.37 5.94Q17.17 5.14 17.97 5.94Z"/>
+      <path d="M2.02 14.05Q.82 12.85 2.02 11.65L6.03 7.64Q6.83 6.84 7.63 7.64L12.04 12.05Q12.84 12.85 12.04 13.65L7.63 18.06Q6.83 18.86 6.03 18.06Z"/>
+    </g>
+  </g>
+  <path fill="#3AB548" d="M10.97 4.68Q12 3.65 13.03 4.68L19.32 10.97Q20.35 12 19.32 13.03L13.03 19.32Q12 20.35 10.97 19.32L4.68 13.03Q3.65 12 4.68 10.97Z"/>
+  <g class="si_emby_play si_emby_auto">
+    <g class="si_emby_replay">
+      <path fill="#FFF" d="M9.35 9.05C9.35 7.89 10.01 7.54 11.02 8.12L15.89 10.95C17.01 11.6 17.01 12.4 15.89 13.05L11.02 15.88C10.01 16.46 9.35 16.11 9.35 14.95Z"/>
+    </g>
+  </g>
+</svg>
