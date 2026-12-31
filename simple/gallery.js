@@ -1484,5 +1484,6 @@ const simpleIcons = {
 "si_inductiveautomation":{"title":"Inductive Automation","slug":"inductiveautomation","hex":"445C6D","source":"https://brand.inductiveautomation.com","guidelines":"https://brand.inductiveautomation.com","group":5,"jelly":"Settings"},
 "si_inertia":{"title":"Inertia","slug":"inertia","hex":"9553E9","source":"https://inertiajs.com","group":6,"jelly":"Expand"},
 "si_infiniti":{"title":"INFINITI","slug":"infiniti","hex":"020B24","source":"https://www.infiniti.com","group":8,"jelly":"Gem"},
-"si_infinityfree":{"title":"InfinityFree","slug":"infinityfree","hex":"7738C8","source":"https://dash.infinityfree.com/login","group":6,"jelly":"Workflow"}
+"si_infinityfree":{"title":"InfinityFree","slug":"infinityfree","hex":"7738C8","source":"https://dash.infinityfree.com/login","group":6,"jelly":"Workflow"},
+"si_influxdb":{"title":"InfluxDB","slug":"influxdb","hex":"22ADF6","source":"https://influxdata.github.io/branding/logo/downloads/","guidelines":"https://influxdata.github.io/branding/logo/usage/","group":5,"jelly":"Gem"}
 }
