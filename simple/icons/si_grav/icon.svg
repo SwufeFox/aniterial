@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_grav" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_grav_ship { transform-origin: 12px 12px }
+    .si_grav_fire { transform-origin: 12px 16.7px }
+    .si_grav_star { transform-origin: 8px 6px }
+    @keyframes si_grav_liftoff {
+      0%,100% { transform: translateY(0) scale(1) }
+      22% { transform: translateY(1.28px) scale(1.07,.9) }
+      49% { transform: translateY(-1px) scale(.95,1.035) }
+      70% { transform: translateY(.29px) scale(1.03,.97) }
+      86% { transform: translateY(-.12px) scale(.99,1.01) }
+    }
+    @keyframes si_grav_burn {
+      0%,100% { transform: scale(1) }
+      18% { transform: scale(.8,.48) }
+      32% { transform: scale(.93,1.13) }
+      46% { transform: scale(1.09,1.29) }
+      58% { transform: scale(.9,.76) }
+      73% { transform: scale(1.02,1.09) }
+      87% { transform: scale(.95,.9) }
+    }
+    @keyframes si_grav_twinkle {
+      0%,18% { transform: rotate(0) scale(1) }
+      37% { transform: rotate(20deg) scale(.56) }
+      61% { transform: rotate(81deg) scale(1.23) }
+      80% { transform: rotate(95deg) scale(.9) }
+      100% { transform: rotate(90deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_grav_auto.si_grav_ship, svg.si_grav:hover .si_grav_replay.si_grav_ship { animation: si_grav_liftoff .76s ease-in-out }
+      .si_grav_auto.si_grav_fire, svg.si_grav:hover .si_grav_replay.si_grav_fire { animation: si_grav_burn .8s ease-in-out }
+      .si_grav_auto.si_grav_star, svg.si_grav:hover .si_grav_replay.si_grav_star { animation: si_grav_twinkle .8s ease-in-out }
+      svg.si_grav:hover .si_grav_auto { transform: none !important }
+    }
+  </style>
+  <circle cx="12" cy="12" r="10.5" fill="#5426D8"/>
+  <g class="si_grav_auto si_grav_star">
+    <g class="si_grav_replay si_grav_star">
+      <path fill="#FFF" d="M7.8 4.7Q8 4.22 8.2 4.7C8.42 5.4 8.6 5.58 9.3 5.8Q9.78 6 9.3 6.2C8.6 6.42 8.42 6.6 8.2 7.3Q8 7.78 7.8 7.3C7.58 6.6 7.4 6.42 6.7 6.2Q6.22 6 6.7 5.8C7.4 5.58 7.58 5.4 7.8 4.7Z"/>
+    </g>
+  </g>
+  <g transform="rotate(45 12 12)">
+    <g class="si_grav_auto si_grav_ship">
+      <g class="si_grav_replay si_grav_ship">
+        <g class="si_grav_auto si_grav_fire">
+          <g class="si_grav_replay si_grav_fire">
+            <path fill="#FFCB43" d="M11.26 16.7H12.74C13.43 16.7 13.75 17.34 13.75 17.97C13.75 18.87 13.1 19.87 12.35 20.54Q12 20.86 11.65 20.54C10.9 19.87 10.25 18.87 10.25 17.97C10.25 17.34 10.57 16.7 11.26 16.7Z"/>
+          </g>
+        </g>
+        <path fill="#829BFF" d="M8.7 11.65L6.64 13.71C6 14.35 5.75 15.02 5.75 15.88V17.12C5.75 17.9 6.69 18.26 7.24 17.71L10.35 14.6ZM15.3 11.65L17.36 13.71C18 14.35 18.25 15.02 18.25 15.88V17.12C18.25 17.9 17.31 18.26 16.76 17.71L13.65 14.6Z"/>
+        <path fill="#FFF" d="M11.29 4.35Q12 3.75 12.71 4.35C15.36 6.65 16.45 10.6 15.82 14C15.68 14.76 15.18 15.14 14.42 15.14H9.58C8.82 15.14 8.32 14.76 8.18 14C7.55 10.6 8.64 6.65 11.29 4.35Z"/>
+        <circle cx="12" cy="9.57" r="1.87" fill="#403BDB"/>
+      </g>
+    </g>
+  </g>
+</svg>
