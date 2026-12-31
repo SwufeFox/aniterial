@@ -1670,5 +1670,6 @@ const simpleIcons = {
 "si_ktm":{"title":"KTM","slug":"ktm","hex":"FF6600","source":"https://ktm.com","group":2,"jelly":"Bolt"},
 "si_ktor":{"title":"Ktor","slug":"ktor","hex":"087CFA","source":"https://www.jetbrains.com/company/brand/#logos-and-icons-product-icons","guidelines":"https://www.jetbrains.com/company/brand/#brand-guidelines","group":5,"jelly":"Gem"},
 "si_kubespray":{"title":"Kubespray","slug":"kubespray","hex":"3D647F","source":"https://github.com/kubernetes-sigs/kubespray/blob/1b2e66cd305d1349daed85c8e356a5a8de5cc1f3/logo/logo-dark.svg","group":5,"jelly":"Workflow"},
-"si_kubuntu":{"title":"Kubuntu","slug":"kubuntu","hex":"0079C1","source":"https://kubuntu.org","group":5,"jelly":"Settings"}
+"si_kubuntu":{"title":"Kubuntu","slug":"kubuntu","hex":"0079C1","source":"https://kubuntu.org","group":5,"jelly":"Settings"},
+"si_kucoin":{"title":"KuCoin","slug":"kucoin","hex":"01BC8D","source":"https://www.kucoin.com/news/en-kucoin-media-kit","group":4,"jelly":"Status"}
 }
