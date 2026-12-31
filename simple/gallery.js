@@ -1534,5 +1534,6 @@ const simpleIcons = {
 "si_itunes":{"title":"iTunes","slug":"itunes","hex":"FB5BC5","source":"https://commons.wikimedia.org/wiki/File:ITunes_logo.svg","group":7,"jelly":"Music"},
 "si_itvx":{"title":"ITVx","slug":"itvx","hex":"DEEB52","source":"https://www.itvmedia.co.uk","group":3,"jelly":"Lightbulb"},
 "si_iveco":{"title":"IVECO","slug":"iveco","hex":"1554FF","source":"https://www.iveco.com/global/welcome","group":5,"jelly":"Monitor"},
-"si_jabber":{"title":"Jabber","slug":"jabber","hex":"CC0000","source":"https://commons.wikimedia.org/wiki/File:Jabber-bulb.svg","guidelines":"https://www.jabber.org/faq.html#logo","license":{"type":"CC-BY-2.5"},"group":1,"jelly":"Lightbulb"}
+"si_jabber":{"title":"Jabber","slug":"jabber","hex":"CC0000","source":"https://commons.wikimedia.org/wiki/File:Jabber-bulb.svg","guidelines":"https://www.jabber.org/faq.html#logo","license":{"type":"CC-BY-2.5"},"group":1,"jelly":"Lightbulb"},
+"si_jaeger":{"title":"Jaeger","slug":"jaeger","hex":"66CFE3","source":"https://github.com/cncf/artwork/blob/e7e09686c20db6ddac06e482cf3338b0c8b2e22d/projects/jaeger/icon/black/jaeger-icon-black.svg","guidelines":"https://github.com/cncf/artwork/blob/e7e09686c20db6ddac06e482cf3338b0c8b2e22d/projects/jaeger/jaeger-logo-guide.pdf","group":5,"jelly":"Search"}
 }
