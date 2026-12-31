@@ -998,5 +998,6 @@ const simpleIcons = {
 "si_esphome":{"title":"ESPHome","slug":"esphome","hex":"18BCF2","source":"https://github.com/esphome/developers.esphome.io/blob/7c0304aa36536c63c93b1f19ba18969f96df0e08/docs/images/logo.svg","group":5,"jelly":"Home"},
 "si_espressif":{"title":"Espressif","slug":"espressif","hex":"E7352C","source":"https://www.espressif.com","group":1,"jelly":"Volume"},
 "si_esri":{"title":"ESRI","slug":"esri","hex":"000000","source":"https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview","group":8,"jelly":"Globe"},
-"si_etcd":{"title":"etcd","slug":"etcd","hex":"419EDA","source":"https://cncf-branding.netlify.app/projects/etcd/","group":5,"jelly":"Settings"}
+"si_etcd":{"title":"etcd","slug":"etcd","hex":"419EDA","source":"https://cncf-branding.netlify.app/projects/etcd/","group":5,"jelly":"Settings"},
+"si_ethereum":{"title":"Ethereum","slug":"ethereum","hex":"3C3C3D","source":"https://ethereum.org/en/assets/","group":8,"jelly":"Gem"}
 }
