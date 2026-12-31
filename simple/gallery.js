@@ -1573,5 +1573,6 @@ const simpleIcons = {
 "si_jsdelivr":{"title":"jsDelivr","slug":"jsdelivr","hex":"E84D3D","source":"https://github.com/jsdelivr/www.jsdelivr.com/blob/eff02f3a8879cf7c7296840584e1293fe04e3a76/src/public/img/logo_horizontal.svg","group":1,"jelly":"Connect"},
 "si_jsfiddle":{"title":"JSFiddle","slug":"jsfiddle","hex":"0084FF","source":"https://jsfiddle.net","group":5,"jelly":"Cloud"},
 "si_json":{"title":"JSON","slug":"json","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:JSON_vector_logo.svg","group":8,"jelly":"Context"},
-"si_jsonwebtokens":{"title":"JSON Web Tokens","slug":"jsonwebtokens","hex":"000000","source":"https://jwt.io","group":8,"jelly":"Sparkles"}
+"si_jsonwebtokens":{"title":"JSON Web Tokens","slug":"jsonwebtokens","hex":"000000","source":"https://jwt.io","group":8,"jelly":"Sparkles"},
+"si_jsr":{"title":"JSR","slug":"jsr","hex":"F7DF1E","source":"https://github.com/jsr-io/jsr/blob/98c4448c64b1dddd1fc7cc54af961284f4262e82/frontend/static/logo.svg","group":3,"jelly":"Board"}
 }
