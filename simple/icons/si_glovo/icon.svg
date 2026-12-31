@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_glovo" width="128" height="128" viewBox="0 0 24 24" fill="#FFC426">
+  <style>
+    @keyframes si_glovo_drop {
+      0%,100% { transform: none }
+      12% { transform: translateY(.05px) rotate(-9deg) scale(1.09,.91) }
+      31% { transform: translateY(-2.25px) rotate(10deg) scale(.98,.89) }
+      43% { transform: translateY(-.22px) rotate(3deg) scale(.92,1.025) }
+      51% { transform: translateY(.14px) rotate(-4deg) scale(1.17,.79) }
+      66% { transform: translateY(-.49px) rotate(2.5deg) scale(.96,1.01) }
+      79% { transform: translateY(.04px) rotate(-1deg) scale(1.05,.94) }
+      90% { transform: translateY(-.13px) rotate(.5deg) scale(.99,1.008) }
+    }
+    @keyframes si_glovo_swell {
+      0%,100% { transform: none }
+      19% { transform: translateY(-.65px) rotate(7deg) }
+      40% { transform: translateY(.95px) rotate(-4deg) }
+      57% { transform: translateY(-1.35px) rotate(-7deg) }
+      72% { transform: translateY(.38px) rotate(3deg) }
+      86% { transform: translateY(-.25px) rotate(-1deg) }
+    }
+    @keyframes si_glovo_land {
+      0%,100% { transform: none; fill: #FFC426 }
+      16% { transform: scale(1.12,.87) }
+      34% { transform: scale(.8) }
+      43% { transform: scale(1); fill: #FFC426 }
+      55% { transform: translateY(.3px) scale(1.48,.72); fill: #FF8B16 }
+      68% { transform: translateY(.15px) scale(.92,1.15) }
+      81% { transform: translateY(.1px) scale(1.19,.88); fill: #FFC426 }
+      92% { transform: scale(.96,1.06) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_glovo_pin, svg.si_glovo:hover .si_glovo_pin > g {
+        transform-origin: 12px 17.15px;
+        animation: si_glovo_drop 750ms ease-in-out;
+      }
+      .si_glovo_amber, svg.si_glovo:hover .si_glovo_amber > g {
+        transform-origin: 12px 14px;
+        animation: si_glovo_swell 800ms ease-in-out;
+      }
+      .si_glovo_dot, svg.si_glovo:hover .si_glovo_dot > g {
+        transform-origin: 12px 20.7px;
+        animation: si_glovo_land 800ms ease-in-out;
+      }
+      svg.si_glovo:hover .si_glovo_pin, svg.si_glovo:hover .si_glovo_amber,
+      svg.si_glovo:hover .si_glovo_dot { transform: none !important }
+      svg.si_glovo:hover .si_glovo_dot { fill: #FFC426 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_glovo_outline">
+      <path clip-rule="evenodd" d="M6.67 11.77a6.5 6.5 0 1 1 10.66 0l-3.27 4.68q-.49.7-1.45.7h-1.22q-.96 0-1.45-.7ZM9.3 9.95a3.3 3.3 0 1 1 5.4 0l-2.49 3.53q-.21.3-.42 0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_glovo_pin">
+    <g>
+      <g clip-path="url(#si_glovo_outline)">
+        <path d="M5 1H19V18H5Z"/>
+        <g class="si_glovo_amber" fill="#FF9019">
+          <g>
+            <path d="M2 16.6C11 16.6 18.85 10.9 18.1 3H24V22H2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_glovo_dot">
+    <g><circle cx="12" cy="20.7" r="1.8"/></g>
+  </g>
+</svg>

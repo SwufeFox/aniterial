@@ -1217,5 +1217,6 @@ const simpleIcons = {
 "si_gleam":{"title":"Gleam","slug":"gleam","hex":"FFAFF3","source":"https://gleam.run","guidelines":"https://gleam.run/branding","license":{"type":"Apache-2.0"},"group":7,"jelly":"Star"},
 "si_glide":{"title":"Glide","slug":"glide","hex":"18BED4","source":"https://brand.glide.page/dl/brand-assets","guidelines":"https://brand.glide.page/dl/brand-assets","group":5,"jelly":"Repost"},
 "si_glitch":{"title":"Glitch","slug":"glitch","hex":"3333FF","source":"https://glitch.com/about/press/","group":5,"jelly":"Diff"},
-"si_globus":{"title":"Globus","slug":"globus","hex":"CA6201","source":"https://www.globus.de","group":2,"jelly":"Globe"}
+"si_globus":{"title":"Globus","slug":"globus","hex":"CA6201","source":"https://www.globus.de","group":2,"jelly":"Globe"},
+"si_glovo":{"title":"Glovo","slug":"glovo","hex":"F2CC38","source":"https://about.glovoapp.com/press","group":3,"jelly":"Medal"}
 }
