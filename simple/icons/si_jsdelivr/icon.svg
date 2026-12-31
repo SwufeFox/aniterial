@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_jsdelivr" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_jsdelivr_shield { transform-origin:12px 12px }
+      .si_jsdelivr_globe { transform-origin:11.8px 11.35px }
+      .si_jsdelivr_top { transform-origin:11.4px 8.4px }
+      .si_jsdelivr_east { transform-origin:15px 12.25px }
+      .si_jsdelivr_west { transform-origin:9px 14.2px }
+      .si_jsdelivr_shield.si_jsdelivr_auto, svg.si_jsdelivr:hover .si_jsdelivr_shield.si_jsdelivr_replay { animation:si_jsdelivr_bounce 740ms ease-in-out }
+      .si_jsdelivr_globe.si_jsdelivr_auto, svg.si_jsdelivr:hover .si_jsdelivr_globe.si_jsdelivr_replay { animation:si_jsdelivr_turn 780ms ease-in-out }
+      .si_jsdelivr_top.si_jsdelivr_auto, svg.si_jsdelivr:hover .si_jsdelivr_top.si_jsdelivr_replay { animation:si_jsdelivr_send 800ms ease-in-out }
+      .si_jsdelivr_east.si_jsdelivr_auto, svg.si_jsdelivr:hover .si_jsdelivr_east.si_jsdelivr_replay { animation:si_jsdelivr_receive 240ms 188ms ease-in-out }
+      .si_jsdelivr_west.si_jsdelivr_auto, svg.si_jsdelivr:hover .si_jsdelivr_west.si_jsdelivr_replay { animation:si_jsdelivr_receive 240ms 382ms ease-in-out }
+      .si_jsdelivr_packet, svg.si_jsdelivr:hover .si_jsdelivr_echo { animation:si_jsdelivr_relay 800ms linear }
+      svg.si_jsdelivr:hover .si_jsdelivr_auto { transform:none!important; fill:inherit!important }
+      svg.si_jsdelivr:hover .si_jsdelivr_packet { opacity:0!important }
+      @keyframes si_jsdelivr_bounce {
+        0%,100% { transform:none }
+        13% { transform:translateY(.55px) scale(1.055,.895) }
+        32% { transform:translateY(-.27px) scale(.965,1.048) }
+        51% { transform:translateY(.16px) scale(1.024,.966) }
+        72% { transform:scale(.993,1.013) }
+      }
+      @keyframes si_jsdelivr_turn {
+        0%,100% { transform:none }
+        14% { transform:rotate(-12deg) scale(.9) }
+        38% { transform:rotate(8deg) scale(1.045) }
+        63% { transform:rotate(-5deg) scale(.98) }
+        83% { transform:rotate(2deg) scale(1.015) }
+      }
+      @keyframes si_jsdelivr_send {
+        0%,29%,69%,100% { transform:none; fill:#fff0a2 }
+        12%,80% { transform:scale(1.39); fill:#fff }
+        22%,91% { transform:scale(.91); fill:#ffe474 }
+      }
+      @keyframes si_jsdelivr_receive {
+        0%,100% { transform:none; fill:#fff0a2 }
+        35% { transform:scale(1.38); fill:#fff }
+        69% { transform:scale(.9); fill:#ffe474 }
+      }
+      @keyframes si_jsdelivr_relay {
+        0%,9% { stroke-dashoffset:10; opacity:0 }
+        12% { stroke-dashoffset:5; opacity:1 }
+        79% { stroke-dashoffset:-95; opacity:1 }
+        83%,100% { stroke-dashoffset:-100; opacity:0 }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_jsdelivr_disc">
+      <circle cx="11.8" cy="11.35" r="6.25"/>
+    </clipPath>
+    <path id="si_jsdelivr_route" pathLength="100" d="M11.4 8.4Q12.74 10.73 15 12.25Q12.24 14.31 9 14.2Q9.19 11.12 11.4 8.4"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_jsdelivr_shield si_jsdelivr_auto">
+    <g class="si_jsdelivr_shield si_jsdelivr_replay">
+      <path fill="#f44732" d="M10.98 1.77Q12 1.39 13.02 1.77L20.36 4.47Q21.99 5.07 21.79 6.86L20.72 16.04Q20.55 17.49 19.21 18.26L13.18 21.99Q12 22.75 10.82 21.99L4.79 18.26Q3.45 17.49 3.28 16.04L2.21 6.86Q2.01 5.07 3.64 4.47Z"/>
+      <path fill="#ca1730" d="M21.78 6.11Q21.84 6.46 21.79 6.86L20.72 16.04Q20.55 17.49 19.21 18.26L13.18 21.99Q12 22.75 10.82 21.99L8.02 20.26Q10.41 21.48 12.33 20.25L17.81 16.96Q19.03 16.2 19.33 14.74L20.59 8.54Q20.87 7.22 21.78 6.11Z"/>
+      <g class="si_jsdelivr_globe si_jsdelivr_auto">
+        <g class="si_jsdelivr_globe si_jsdelivr_replay">
+          <circle cx="11.8" cy="11.35" r="6.25" fill="#ffd023"/>
+          <g clip-path="url(#si_jsdelivr_disc)" fill="none" stroke="#e73529" stroke-width=".85">
+            <path d="M10.12 4.75Q10.41 6.77 11.4 8.4Q12.74 10.73 15 12.25Q16.41 13.1 18.52 13.52M15.47 5.3Q13.01 6.5 11.4 8.4Q9.19 11.12 9 14.2Q9.18 16.49 11.85 18.05M5.05 11.44Q6.75 14.03 9 14.2Q12.24 14.31 15 12.25Q17.04 10.66 18.09 8.03"/>
+          </g>
+          <g stroke="#fff" stroke-linecap="round" stroke-width="1.16" stroke-dasharray="10 120" fill="none">
+            <use href="#si_jsdelivr_route" class="si_jsdelivr_packet" opacity="0"/>
+            <use href="#si_jsdelivr_route" class="si_jsdelivr_echo" opacity="0"/>
+          </g>
+          <g fill="#fff0a2" stroke="#e73529" stroke-width=".65">
+            <g class="si_jsdelivr_top si_jsdelivr_auto">
+              <g class="si_jsdelivr_top si_jsdelivr_replay">
+                <circle cx="11.4" cy="8.4" r="1.15"/>
+              </g>
+            </g>
+            <g class="si_jsdelivr_east si_jsdelivr_auto">
+              <g class="si_jsdelivr_east si_jsdelivr_replay">
+                <circle cx="15" cy="12.25" r="1.15"/>
+              </g>
+            </g>
+            <g class="si_jsdelivr_west si_jsdelivr_auto">
+              <g class="si_jsdelivr_west si_jsdelivr_replay">
+                <circle cx="9" cy="14.2" r="1.15"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
