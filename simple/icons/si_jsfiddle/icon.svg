@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_jsfiddle" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_jsfiddle_puff {
+        0% { transform: scale(.82,.67) }
+        16% { transform: scale(1.05,.9) }
+        35% { transform: scale(.976,1.077) }
+        54% { transform: scale(1.019,.976) }
+        73% { transform: scale(.995,1.014) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_jsfiddle_flow {
+        0%,10% { opacity: 0; stroke-dashoffset: 103 }
+        13% { opacity: 1; stroke-dashoffset: 100 }
+        75%,100% { opacity: 1; stroke-dashoffset: 0 }
+      }
+      @keyframes si_jsfiddle_follow {
+        0%,18% { opacity: 0; stroke-dashoffset: 103 }
+        21% { opacity: 1; stroke-dashoffset: 100 }
+        83%,100% { opacity: 1; stroke-dashoffset: 0 }
+      }
+      @keyframes si_jsfiddle_flex {
+        0%,12% { transform: scale(.85,.8) }
+        40% { transform: scale(.97,1.02) }
+        64% { transform: scale(1,.94) }
+        81% { transform: scale(1.018,1.028) }
+        91% { transform: scale(.986,.98) }
+        100% { transform: none }
+      }
+      .si_jsfiddle_cloud, svg.si_jsfiddle:hover .si_jsfiddle_cloud > g {
+        transform-origin: 12px 14px;
+        animation: si_jsfiddle_puff .8s ease-in-out;
+      }
+      .si_jsfiddle_loop, svg.si_jsfiddle:hover .si_jsfiddle_loop > g {
+        transform-origin: 12px 13.8px;
+        animation: si_jsfiddle_flex .8s ease-in-out;
+      }
+      .si_jsfiddle_tip, svg.si_jsfiddle:hover .si_jsfiddle_tip > g {
+        animation: si_jsfiddle_flow .8s linear;
+      }
+      .si_jsfiddle_ink, svg.si_jsfiddle:hover .si_jsfiddle_ink > g {
+        animation: si_jsfiddle_follow .8s linear;
+      }
+      svg.si_jsfiddle:hover .si_jsfiddle_cloud, svg.si_jsfiddle:hover .si_jsfiddle_loop {
+        transform: none !important;
+      }
+      svg.si_jsfiddle:hover .si_jsfiddle_tip, svg.si_jsfiddle:hover .si_jsfiddle_ink {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_jsfiddle_line" pathLength="100" d="M10.05 15.86C9.67 16.05 9.3 16.13 8.88 16.13C7.54 16.13 6.48 15.1 6.48 13.8S7.54 11.47 8.88 11.47C11.2 11.47 12.8 16.13 15.12 16.13C16.46 16.13 17.52 15.1 17.52 13.8S16.46 11.47 15.12 11.47C14.7 11.47 14.33 11.55 13.95 11.74"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_jsfiddle_cloud">
+    <g>
+      <path stroke="#0CA5F6" stroke-width="1.8" d="M6.95 19.64C4.28 19.64 2.2 17.51 2.2 14.85C2.2 13.03 2.82 11.58 3.94 10.53C3.81 8.2 5.94 6.66 8.03 7.53C9.14 5.55 11.29 4.36 13.82 4.36C17.56 4.36 20.31 7.35 20.06 10.71C21.22 11.72 21.8 13.15 21.8 14.85C21.8 17.51 19.72 19.64 17.05 19.64Z"/>
+    </g>
+  </g>
+  <g class="si_jsfiddle_loop" stroke-dasharray="102 130">
+    <g>
+      <g class="si_jsfiddle_tip" stroke="#0CA5F6" stroke-width="1.32">
+        <g><use href="#si_jsfiddle_line"/></g>
+      </g>
+      <g class="si_jsfiddle_ink" stroke="#2163F3" stroke-width="1.52">
+        <g><use href="#si_jsfiddle_line"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

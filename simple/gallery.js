@@ -1570,5 +1570,6 @@ const simpleIcons = {
 "si_jpeg":{"title":"JPEG","slug":"jpeg","hex":"8A8A8A","source":"https://jpeg.org/contact.html","license":{"type":"CC-BY-ND-4.0"},"group":8,"jelly":"File"},
 "si_jquery":{"title":"jQuery","slug":"jquery","hex":"0769AD","source":"https://brand.jquery.org/logos/","guidelines":"https://brand.jquery.org/logos/","group":5,"jelly":"Undo"},
 "si_jrgroup":{"title":"JR Group","slug":"jrgroup","hex":"44AF35","source":"https://www.jrhokkaido.co.jp","group":4,"jelly":"Enter"},
-"si_jsdelivr":{"title":"jsDelivr","slug":"jsdelivr","hex":"E84D3D","source":"https://github.com/jsdelivr/www.jsdelivr.com/blob/eff02f3a8879cf7c7296840584e1293fe04e3a76/src/public/img/logo_horizontal.svg","group":1,"jelly":"Connect"}
+"si_jsdelivr":{"title":"jsDelivr","slug":"jsdelivr","hex":"E84D3D","source":"https://github.com/jsdelivr/www.jsdelivr.com/blob/eff02f3a8879cf7c7296840584e1293fe04e3a76/src/public/img/logo_horizontal.svg","group":1,"jelly":"Connect"},
+"si_jsfiddle":{"title":"JSFiddle","slug":"jsfiddle","hex":"0084FF","source":"https://jsfiddle.net","group":5,"jelly":"Cloud"}
 }
