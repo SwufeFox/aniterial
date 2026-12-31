@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_grapheneos">
+  <style>
+    @keyframes si_grapheneos_connect {
+      0%, 2% { stroke-dashoffset: 21 }
+      60%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_grapheneos_pulse {
+      0% { transform: scale(.76) }
+      12% { transform: scale(1.02,.66) }
+      32% { transform: scale(.94,1.22) }
+      52% { transform: scale(1.12,.93) }
+      74% { transform: scale(.975,1.045) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_grapheneos_sprout {
+      0%, 18% { transform: scaleY(.22) }
+      51% { transform: scaleY(1.16) }
+      71% { transform: scaleY(.93) }
+      87% { transform: scaleY(1.025) }
+      100% { transform: scaleY(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_grapheneos_ring, svg.si_grapheneos:hover .si_grapheneos_ring > path {
+        animation: si_grapheneos_connect 800ms linear;
+      }
+      .si_grapheneos_atom, svg.si_grapheneos:hover .si_grapheneos_atom > circle {
+        transform-origin: 12px 5.5px;
+        animation: si_grapheneos_pulse 400ms ease-in-out var(--si_grapheneos_delay,0ms) backwards;
+      }
+      .si_grapheneos_tip, svg.si_grapheneos:hover .si_grapheneos_tip > path {
+        transform-origin: 12px 5.5px;
+        animation: si_grapheneos_sprout 400ms ease-in-out var(--si_grapheneos_delay,0ms) backwards;
+      }
+      svg.si_grapheneos:hover .si_grapheneos_ring { stroke-dashoffset: 0 !important }
+      svg.si_grapheneos:hover .si_grapheneos_atom,
+      svg.si_grapheneos:hover .si_grapheneos_tip { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_grapheneos_ring" fill="none" stroke="#1564D6" stroke-width="1.32" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="21 42">
+    <path d="M12 5.5 17.63 8.75V15.25L12 18.5M12 5.5 6.37 8.75V15.25L12 18.5"/>
+  </g>
+  <g fill="#1996F5" stroke-linecap="round" stroke-width="1.4">
+    <g class="si_grapheneos_tip"><path stroke="#1996F5" d="M12 5.5V2.2"/></g>
+    <g class="si_grapheneos_atom"><circle cx="12" cy="5.5" r="1.9"/></g>
+    <g style="--si_grapheneos_delay:130ms">
+      <g transform="rotate(60 12 12)">
+        <g class="si_grapheneos_tip"><path stroke="#1996F5" d="M12 5.5V2.2"/></g>
+        <g class="si_grapheneos_atom"><circle cx="12" cy="5.5" r="1.9"/></g>
+      </g>
+      <g transform="rotate(-60 12 12)">
+        <g class="si_grapheneos_tip"><path stroke="#1996F5" d="M12 5.5V2.2"/></g>
+        <g class="si_grapheneos_atom"><circle cx="12" cy="5.5" r="1.9"/></g>
+      </g>
+    </g>
+    <g style="--si_grapheneos_delay:265ms">
+      <g transform="rotate(120 12 12)">
+        <g class="si_grapheneos_tip"><path stroke="#1996F5" d="M12 5.5V2.2"/></g>
+        <g class="si_grapheneos_atom"><circle cx="12" cy="5.5" r="1.9"/></g>
+      </g>
+      <g transform="rotate(-120 12 12)">
+        <g class="si_grapheneos_tip"><path stroke="#1996F5" d="M12 5.5V2.2"/></g>
+        <g class="si_grapheneos_atom"><circle cx="12" cy="5.5" r="1.9"/></g>
+      </g>
+    </g>
+    <g transform="rotate(180 12 12)" style="--si_grapheneos_delay:400ms">
+      <g class="si_grapheneos_tip"><path stroke="#1996F5" d="M12 5.5V2.2"/></g>
+      <g class="si_grapheneos_atom"><circle cx="12" cy="5.5" r="1.9"/></g>
+    </g>
+  </g>
+</svg>
