@@ -1649,5 +1649,6 @@ const simpleIcons = {
 "si_knime":{"title":"KNIME","slug":"knime","hex":"FDD800","source":"https://www.knime.com","group":3,"jelly":"Warning"},
 "si_knip":{"title":"Knip","slug":"knip","hex":"F56E0F","source":"https://knip.dev","group":2,"jelly":"Tools"},
 "si_knowledgebase":{"title":"KnowledgeBase","slug":"knowledgebase","hex":"9146FF","source":"https://www.knowledgebase.com/design","guidelines":"https://www.knowledgebase.com/design","group":6,"jelly":"Knowledge"},
-"si_known":{"title":"Known","slug":"known","hex":"333333","source":"https://github.com/idno/known/tree/22c4935b57a61d94d2508651128b4f828f864989/gfx/logos","group":8,"jelly":"Stop"}
+"si_known":{"title":"Known","slug":"known","hex":"333333","source":"https://github.com/idno/known/tree/22c4935b57a61d94d2508651128b4f828f864989/gfx/logos","group":8,"jelly":"Stop"},
+"si_kofi":{"title":"Ko-fi","slug":"kofi","hex":"FF6433","source":"https://more.ko-fi.com/brand-assets","guidelines":"https://more.ko-fi.com/brand-assets","group":2,"jelly":"Like"}
 }
