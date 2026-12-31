@@ -1622,5 +1622,6 @@ const simpleIcons = {
 "si_keycdn":{"title":"KeyCDN","slug":"keycdn","hex":"047AED","source":"https://www.keycdn.com/logos","group":5,"jelly":"Lock"},
 "si_keycloak":{"title":"Keycloak","slug":"keycloak","hex":"4D4D4D","source":"https://github.com/keycloak/keycloak-misc/blob/dee033f2d6d6b5c3a6ce8eb84e285f7e5626dbf6/logo/icon-black.svg","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":8,"jelly":"Gem"},
 "si_keystone":{"title":"Keystone","slug":"keystone","hex":"166BFF","source":"https://keystonejs.com","group":5,"jelly":"Terminal"},
-"si_kfc":{"title":"KFC","slug":"kfc","hex":"F40027","source":"https://global.kfc.com/asset-library/","aliases":{"aka":["Kentucky Fried Chicken"]},"group":1,"jelly":"Checkpoint"}
+"si_kfc":{"title":"KFC","slug":"kfc","hex":"F40027","source":"https://global.kfc.com/asset-library/","aliases":{"aka":["Kentucky Fried Chicken"]},"group":1,"jelly":"Checkpoint"},
+"si_khanacademy":{"title":"Khan Academy","slug":"khanacademy","hex":"14BF96","source":"https://khanacademy.zendesk.com/hc/en-us/articles/202483630-Press-room","guidelines":"https://support.khanacademy.org/hc/en-us/articles/202263034-Trademark-and-Brand-Usage-Policy","group":4,"jelly":"Sprout"}
 }
