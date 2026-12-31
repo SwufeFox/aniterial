@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gin" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_gin_rock {
+      0%,100% {transform:none}
+      16% {transform:rotate(-4.4deg) scale(1.045,.91)}
+      36% {transform:rotate(4deg) scale(.965,1.026)}
+      56% {transform:rotate(-2deg) scale(1.016,.971)}
+      74% {transform:rotate(.9deg) scale(.992,1.009)}
+      89% {transform:rotate(-.3deg) scale(1.003,.997)}
+    }
+    @keyframes si_gin_slosh {
+      0%,100% {transform:none}
+      14% {transform:translate(1.45px,-.15px) rotate(-6deg)}
+      38% {transform:translate(-8px,.45px) rotate(5deg)}
+      62% {transform:translate(1px,-.1px) rotate(-7deg)}
+      79% {transform:translate(-2.2px,.12px) rotate(3deg)}
+      92% {transform:translate(.45px,0) rotate(-1deg)}
+    }
+    @keyframes si_gin_twist {
+      0%,12%,100% {transform:none}
+      27% {transform:translateY(.32px) rotate(12deg)}
+      49% {transform:translateY(-.62px) rotate(-14deg)}
+      68% {transform:translateY(.18px) rotate(7deg)}
+      84% {transform:translateY(-.12px) rotate(-3deg)}
+      94% {transform:rotate(1deg)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_gin_glass,svg.si_gin:hover .si_gin_glass>g {
+        transform-origin:11.3px 21.8px;
+        animation:si_gin_rock 740ms ease-in-out
+      }
+      .si_gin_drink,svg.si_gin:hover .si_gin_drink>g {
+        transform-origin:11.3px 13px;
+        animation:si_gin_slosh 800ms ease-in-out
+      }
+      .si_gin_lemon,svg.si_gin:hover .si_gin_lemon>g {
+        transform-origin:16.2px 6.45px;
+        animation:si_gin_twist 800ms ease-in-out
+      }
+      svg.si_gin:hover .si_gin_auto {transform:none!important}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_gin_inside">
+      <path d="M5.15 8.4h12.3l-1.94 10.89c-.17.94-.78 1.46-1.74 1.46H8.83c-.96 0-1.57-.52-1.74-1.46Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gin_glass si_gin_auto">
+    <g>
+      <path fill="#078FDC" d="M3.4 6.95h15.8l-2.32 13.08c-.26 1.46-1.16 2.32-2.7 2.32H8.42c-1.54 0-2.44-.86-2.7-2.32Z"/>
+      <g clip-path="url(#si_gin_inside)">
+        <g class="si_gin_drink si_gin_auto">
+          <g>
+            <path fill="#13EFDF" d="M-9 14.4C-6 14.4-4 11.55-1 11.55S4 14.4 7 14.4s5-2.85 8-2.85 5 2.85 8 2.85 5-2.85 8-2.85V26H-9Z"/>
+          </g>
+        </g>
+      </g>
+      <rect fill="#FFF" x="5.5" y="9.15" width="3.85" height="1.35" rx=".675"/>
+      <g class="si_gin_lemon si_gin_auto">
+        <g>
+          <path fill="#FFB708" d="M12.88 2.8A5.74 5.74 0 0 1 21.59 9.36c-.2.55-.77.74-1.26.44l-4.71-2.87a1.7 1.7 0 0 1-.56-.56l-2.4-2.43c-.33-.41-.23-.84.22-1.14Z"/>
+          <path fill="#FFF6C2" d="M13.83 3.48a4.61 4.61 0 0 1 6.87 5.1l-4.33-1.86Z"/>
+          <path fill="#FFD016" d="M14.87 3.99c-.15-.22-.09-.46.16-.54.85-.29 1.8-.25 2.52.06.19.08.24.3.13.48l-1.17 1.87c-.14.21-.39.21-.53 0Zm2.72 2.22c-.26 0-.39-.25-.24-.46l1.23-1.67c.12-.16.33-.17.49-.03.53.47.93 1.13 1.08 1.81.05.21-.1.35-.31.35Z"/>
+        </g>
+      </g>
+      <rect x="2.45" y="6.15" width="17.7" height="2.1" rx="1.05" fill="#49B8FF"/>
+    </g>
+  </g>
+</svg>
