@@ -1359,5 +1359,6 @@ const simpleIcons = {
 "si_haystack":{"title":"Haystack","slug":"haystack","hex":"0EAF9C","source":"https://github.com/simple-icons/simple-icons/issues/12288#issuecomment-2567870921","group":5,"jelly":"Inbox"},
 "si_hbo":{"title":"HBO","slug":"hbo","hex":"000000","source":"https://www.hbo.com","group":8,"jelly":"Play"},
 "si_hbomax":{"title":"HBO Max","slug":"hbomax","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Max_2025_logo.svg","group":8,"jelly":"Prompt"},
-"si_hcl":{"title":"HCL","slug":"hcl","hex":"006BB6","source":"https://www.hcl.com/brand-guidelines","guidelines":"https://www.hcl.com/brand-guidelines","group":5,"jelly":"Share"}
+"si_hcl":{"title":"HCL","slug":"hcl","hex":"006BB6","source":"https://www.hcl.com/brand-guidelines","guidelines":"https://www.hcl.com/brand-guidelines","group":5,"jelly":"Share"},
+"si_hdfcbank":{"title":"HDFC Bank","slug":"hdfcbank","hex":"004B8D","source":"https://www.hdfcsales.com","aliases":{"aka":["HDB"]},"group":5,"jelly":"Group"}
 }

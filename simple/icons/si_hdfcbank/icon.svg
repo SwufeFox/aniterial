@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hdfcbank" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_hdfcbank_clasp, .si_hdfcbank_clasp > g { transform-origin: 1.7px 1.7px }
+    .si_hdfcbank_lock, .si_hdfcbank_lock > g { transform-origin: 12px 12px }
+    @keyframes si_hdfcbank_latch {
+      0%, 100% { transform: none }
+      28% { transform: translate(-.76px,-.62px) scale(.68,.77) }
+      53% { transform: translate(.24px,.19px) scale(1,1.008) }
+      68% { transform: translate(-.3px,-.24px) scale(.954,.976) }
+      84% { transform: translate(.08px,.05px) scale(1.009,1) }
+    }
+    @keyframes si_hdfcbank_turn {
+      0%, 12% { transform: rotate(-90deg) }
+      30% { transform: rotate(-104deg) scale(.87,.93) }
+      52% { transform: rotate(-33deg) scale(1.1,1.06) }
+      64% { transform: rotate(7deg) scale(1.17,.84) }
+      77% { transform: rotate(-3deg) scale(.93,1.09) }
+      89% { transform: rotate(1deg) scale(1.03,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hdfcbank_clasp, svg.si_hdfcbank:hover .si_hdfcbank_clasp > g {
+        animation: si_hdfcbank_latch 600ms cubic-bezier(.42,0,.22,1) var(--si_hdfcbank_delay,0ms)
+      }
+      .si_hdfcbank_lock, svg.si_hdfcbank:hover .si_hdfcbank_lock > g {
+        animation: si_hdfcbank_turn 800ms cubic-bezier(.42,0,.24,1)
+      }
+      svg.si_hdfcbank:hover .si_hdfcbank_clasp, svg.si_hdfcbank:hover .si_hdfcbank_lock {
+        transform: none !important
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_hdfcbank_corner">
+      <path fill="#FF4359" d="M4.7 1.7H10Q11 1.7 11 2.7V4.7Q11 5.7 10 5.7H6.35Q5.7 5.7 5.7 6.35V10Q5.7 11 4.7 11H2.7Q1.7 11 1.7 10V4.7A3 3 0 0 1 4.7 1.7Z"/>
+      <path fill="#DB183F" d="M11 4.5V4.7Q11 5.7 10 5.7H6.35Q5.7 5.7 5.7 6.35V10Q5.7 11 4.7 11H4.5V5.95Q4.5 4.5 5.95 4.5Z"/>
+    </g>
+  </defs>
+  <rect x="2" y="2" width="20" height="20" rx="3" fill="#FFF"/>
+  <g class="si_hdfcbank_clasp">
+    <g><use href="#si_hdfcbank_corner"/></g>
+  </g>
+  <g transform="rotate(90 12 12)">
+    <g class="si_hdfcbank_clasp" style="--si_hdfcbank_delay:50ms">
+      <g><use href="#si_hdfcbank_corner"/></g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g class="si_hdfcbank_clasp" style="--si_hdfcbank_delay:100ms">
+      <g><use href="#si_hdfcbank_corner"/></g>
+    </g>
+  </g>
+  <g transform="rotate(270 12 12)">
+    <g class="si_hdfcbank_clasp" style="--si_hdfcbank_delay:150ms">
+      <g><use href="#si_hdfcbank_corner"/></g>
+    </g>
+  </g>
+  <g class="si_hdfcbank_lock">
+    <g><rect x="8.9" y="8.9" width="6.2" height="6.2" rx="1.35" fill="#13489A"/></g>
+  </g>
+</svg>
