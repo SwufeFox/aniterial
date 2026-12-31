@@ -19,6 +19,33 @@
       svg.si_fluxer:hover .si_fluxer_replay .si_fluxer_waves .si_fluxer_echo { animation-delay: 280ms }
       svg.si_fluxer:hover .si_fluxer_load { visibility: hidden }
       svg.si_fluxer:hover .si_fluxer_replay { display: inline }
+      @supports not (d: path("M0 0L1 1")) {
+        .si_fluxer_load .si_fluxer_waves path,
+        svg.si_fluxer:hover .si_fluxer_replay .si_fluxer_waves path {
+          transform-origin: 12px 12px;
+          animation-name: si_fluxer_roll;
+          animation-timing-function: ease-in-out
+        }
+        .si_fluxer_load .si_fluxer_waves .si_fluxer_echo,
+        svg.si_fluxer:hover .si_fluxer_replay .si_fluxer_waves .si_fluxer_echo {
+          transform: rotate(180deg);
+          animation-name: si_fluxer_return
+        }
+        @keyframes si_fluxer_roll {
+          0%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+          18% { transform: translate(-.15px,-1.06px) rotate(9deg) scale(.98,.86) }
+          40% { transform: translate(.12px,-.4px) rotate(1deg) scale(.91,1.16) }
+          65% { transform: translate(.15px,-1.1px) rotate(-8deg) scale(.99,.91) }
+          84% { transform: translate(0,.11px) rotate(2deg) scale(1.02,1.03) }
+        }
+        @keyframes si_fluxer_return {
+          0%, 100% { transform: translate(0,0) rotate(180deg) scale(1) }
+          16% { transform: translate(.14px,1.08px) rotate(189deg) scale(.98,.87) }
+          39% { transform: translate(-.1px,.46px) rotate(180deg) scale(.93,1.15) }
+          63% { transform: translate(-.2px,1.04px) rotate(172deg) scale(.99,.92) }
+          83% { transform: translate(0,-.1px) rotate(182deg) scale(1.02,1.03) }
+        }
+      }
     }
     @keyframes si_fluxer_spring {
       0%, 100% { transform: none }
