@@ -1049,5 +1049,6 @@ const simpleIcons = {
 "si_fauna":{"title":"Fauna","slug":"fauna","hex":"3A1AB6","source":"https://fauna.com","group":5,"jelly":"Share"},
 "si_favro":{"title":"Favro","slug":"favro","hex":"512DA8","source":"https://favro.com/login","group":6,"jelly":"Branch"},
 "si_fawry":{"title":"Fawry","slug":"fawry","hex":"FFD300","source":"https://www.fawry.com/financials-and-earning-releases","group":3,"jelly":"Coin"},
-"si_fcc":{"title":"FCC","slug":"fcc","hex":"1C3664","source":"https://www.fcc.gov/logos","guidelines":"https://apps.fcc.gov/oetcf/kdb/forms/FTSSearchResultPage.cfm?id=27980&switch=P","license":{"type":"custom","url":"https://www.fcc.gov/licensing"},"aliases":{"aka":["Federal Communications Commission"]},"group":5,"jelly":"Connect"}
+"si_fcc":{"title":"FCC","slug":"fcc","hex":"1C3664","source":"https://www.fcc.gov/logos","guidelines":"https://apps.fcc.gov/oetcf/kdb/forms/FTSSearchResultPage.cfm?id=27980&switch=P","license":{"type":"custom","url":"https://www.fcc.gov/licensing"},"aliases":{"aka":["Federal Communications Commission"]},"group":5,"jelly":"Connect"},
+"si_fedex":{"title":"FedEx","slug":"fedex","hex":"4D148C","source":"https://newsroom.fedex.com","group":6,"jelly":"Export"}
 }

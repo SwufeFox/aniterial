@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fedex" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_fedex_f { --si_fedex_move:si_fedex_first }
+    .si_fedex_e { --si_fedex_move:si_fedex_second }
+    .si_fedex_d { --si_fedex_move:si_fedex_third }
+    .si_fedex_ex { --si_fedex_move:si_fedex_express }
+    .si_fedex_arrow { --si_fedex_move:si_fedex_send; transform-origin:17.6px 12.93px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_fedex_auto, svg.si_fedex:hover .si_fedex_replay {
+        animation:var(--si_fedex_move) .8s cubic-bezier(.36,0,.27,1)
+      }
+      svg.si_fedex:hover .si_fedex_auto { transform:none!important; fill:inherit!important }
+    }
+    @keyframes si_fedex_first {
+      0%,25%,100% { fill:#7949E9 }
+      9%,14% { fill:#F55C1B }
+    }
+    @keyframes si_fedex_second {
+      0%,10%,35%,100% { fill:#7949E9 }
+      19%,24% { fill:#F55C1B }
+    }
+    @keyframes si_fedex_third {
+      0%,20%,45%,100% { fill:#7949E9 }
+      29%,34% { fill:#F55C1B }
+    }
+    @keyframes si_fedex_express {
+      0%,32%,65%,100% { fill:#F56213 }
+      45%,50% { fill:#EA365D }
+    }
+    @keyframes si_fedex_send {
+      0%,36%,100% { transform:none }
+      50% { transform:translateX(-.67px) scale(.81,1.03) }
+      64% { transform:translateX(.78px) scale(1.13,1.1) }
+      78% { transform:translateX(-.3px) scale(.94,.98) }
+      90% { transform:translateX(.13px) scale(1.03,1.02) }
+    }
+  </style>
+  <defs>
+    <mask id="si_fedex_cut" maskUnits="userSpaceOnUse" x="13" y="8" width="10.4" height="8">
+      <rect x="13" y="8" width="10.4" height="8" fill="white"/>
+      <g class="si_fedex_auto si_fedex_arrow">
+        <g class="si_fedex_replay si_fedex_arrow">
+          <path fill="black" d="M15.94 12.27H17.58V11.57Q17.58 11.36 17.74 11.5L19.23 12.78Q19.4 12.93 19.23 13.08L17.74 14.36Q17.58 14.5 17.58 14.29V13.59H15.94C15.06 13.59 15.06 12.27 15.94 12.27Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g fill="#7949E9" fill-rule="evenodd">
+    <g class="si_fedex_auto si_fedex_f">
+      <path class="si_fedex_replay" d="M1.5 9.67Q1.5 9 2.17 9H5.73C6.57 9 6.57 10.28 5.73 10.28H3.35Q3.17 10.28 3.17 10.46V11.31H4.83Q5.4 11.31 5.4 11.88V12.58H3.17V14.36Q3.17 15 2.53 15H2.14Q1.5 15 1.5 14.36Z"/>
+    </g>
+    <g class="si_fedex_auto si_fedex_e">
+      <path class="si_fedex_replay" d="M5.94 12.98C6 13.67 6.39 14.02 6.99 14.02C7.66 14.02 7.63 13.62 8.18 13.62H8.64Q8.96 13.62 8.8 13.92C8.49 14.68 7.77 15.13 6.84 15.13C5.39 15.13 4.45 14.2 4.45 12.86C4.45 11.51 5.42 10.56 6.77 10.56C8.08 10.56 8.99 11.45 8.99 12.74Q8.99 12.98 8.76 12.98ZM5.96 12.16H7.58C7.53 11.69 7.23 11.43 6.78 11.43C6.32 11.43 6.04 11.7 5.96 12.16Z"/>
+    </g>
+    <g class="si_fedex_auto si_fedex_d">
+      <path class="si_fedex_replay" d="M12.25 11.08V9.65Q12.25 9 12.9 9H13.68Q14.34 9 14.34 9.65V14.35Q14.34 15 13.68 15H12.93Q12.39 15 12.3 14.57C12.04 14.91 11.5 15.13 10.96 15.13C9.62 15.13 8.72 14.14 8.72 12.85C8.72 11.55 9.62 10.56 10.93 10.56C11.5 10.56 11.96 10.75 12.25 11.08ZM11.25 11.67C10.61 11.67 10.23 12.17 10.23 12.85C10.23 13.54 10.61 14.02 11.25 14.02C11.88 14.02 12.26 13.53 12.26 12.85C12.26 12.18 11.88 11.67 11.25 11.67Z"/>
+    </g>
+  </g>
+  <g fill="#F56213">
+    <g class="si_fedex_auto si_fedex_ex">
+      <path class="si_fedex_replay" mask="url(#si_fedex_cut)" d="M14 9.64Q14 9 14.64 9H17.32C18.15 9 18.15 10.24 17.32 10.24H15.77Q15.58 10.24 15.58 10.43V11.22H17.03Q17.17 11.22 17.25 11.26Q17.42 10.72 17.97 10.72H18.88Q19.23 10.72 19.45 11L20.04 11.74L20.66 10.99Q20.88 10.72 21.23 10.72H21.98C22.48 10.72 22.64 11.21 22.32 11.56L21.12 12.86L22.35 14.16C22.68 14.52 22.48 15 22 15H21.18Q20.85 15 20.63 14.72L20.01 13.94L19.38 14.72Q19.16 15 18.82 15H18.21Q17.75 15 17.57 14.81Q17.39 15 16.97 15H14.64Q14 15 14 14.36Z"/>
+    </g>
+  </g>
+</svg>
