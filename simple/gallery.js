@@ -1558,5 +1558,6 @@ const simpleIcons = {
 "si_jinja":{"title":"Jinja","slug":"jinja","hex":"7E0C1B","source":"https://jinja.palletsprojects.com","group":1,"jelly":"Checkpoint"},
 "si_jio":{"title":"Jio","slug":"jio","hex":"0A2885","source":"https://commons.wikimedia.org/wiki/File:Reliance_Jio_Logo.svg","group":5,"jelly":"Play"},
 "si_jira":{"title":"Jira","slug":"jira","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Copy"},
-"si_jirasoftware":{"title":"Jira Software","slug":"jirasoftware","hex":"0052CC","source":"https://www.atlassian.com/company/news/press-kit","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Gem"}
+"si_jirasoftware":{"title":"Jira Software","slug":"jirasoftware","hex":"0052CC","source":"https://www.atlassian.com/company/news/press-kit","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Gem"},
+"si_jitpack":{"title":"JitPack","slug":"jitpack","hex":"000000","source":"https://docs.jitpack.io","group":8,"jelly":"Rocket"}
 }
