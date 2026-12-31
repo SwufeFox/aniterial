@@ -1579,5 +1579,6 @@ const simpleIcons = {
 "si_juce":{"title":"JUCE","slug":"juce","hex":"8DC63F","source":"https://juce.com","group":4,"jelly":"Settings"},
 "si_juejin":{"title":"Juejin","slug":"juejin","hex":"007FFF","source":"https://juejin.cn","group":5,"jelly":"Memory"},
 "si_juke":{"title":"JUKE","slug":"juke","hex":"6CD74A","source":"https://juke.nl","group":4,"jelly":"Plan"},
-"si_julia":{"title":"Julia","slug":"julia","hex":"9558B2","source":"https://github.com/JuliaLang/julia-logo-graphics/blob/b5551ca7946b4a25746c045c15fbb8806610f8d0/images/julia-dots.svg","group":6,"jelly":"Workspace"}
+"si_julia":{"title":"Julia","slug":"julia","hex":"9558B2","source":"https://github.com/JuliaLang/julia-logo-graphics/blob/b5551ca7946b4a25746c045c15fbb8806610f8d0/images/julia-dots.svg","group":6,"jelly":"Workspace"},
+"si_junipernetworks":{"title":"Juniper Networks","slug":"junipernetworks","hex":"84B135","source":"https://www.juniper.net/us/en/company/press-center/images/image-library/logos/","guidelines":"https://www.juniper.net/us/en/company/press-center/images/image-library/logos/","group":4,"jelly":"Views"}
 }
