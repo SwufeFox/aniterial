@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_gotomeeting" width="128" height="128" viewBox="0 0 24 24" fill="#ff9229">
+  <style>
+    @keyframes si_gotomeeting_gather {
+      0%, 100% { transform: none }
+      38% { transform: rotate(-6deg) scale(.92) }
+      66% { transform: rotate(3deg) scale(1.024) }
+      84% { transform: rotate(-1deg) scale(.988) }
+    }
+    @keyframes si_gotomeeting_join {
+      0%, 100% { transform: none; fill: #ff9229 }
+      24% { transform: scale(.81,.75); fill: #ffc04b }
+      47% { transform: scale(.97,1.052); fill: #ffa42b }
+      68% { transform: scale(1.02,.959); fill: #ff9229 }
+      85% { transform: scale(.993,1.013) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gotomeeting_group, svg.si_gotomeeting:hover .si_gotomeeting_group > g {
+        transform-origin: 0 0;
+        animation: si_gotomeeting_gather 750ms ease-in-out;
+      }
+      .si_gotomeeting_guest, svg.si_gotomeeting:hover .si_gotomeeting_guest > g {
+        transform-origin: 0 0;
+        animation: si_gotomeeting_join 500ms ease-in-out var(--si_gotomeeting_delay, 0ms);
+      }
+      svg.si_gotomeeting:hover .si_gotomeeting_group,
+      svg.si_gotomeeting:hover .si_gotomeeting_guest {
+        transform: none !important;
+        fill: inherit !important;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_gotomeeting_neck" fill="#fc5f24" d="M-.84-4.66Q-.84-5.18-1.29-5.43L-1-6H1L1.29-5.43Q.84-5.18.84-4.66Z"/>
+    <g id="si_gotomeeting_tip">
+      <circle r="2.7" fill="#fc5f24"/>
+      <path d="M-2.7 0a2.7 2.7 0 0 1 5.4 0C2.47 1.02 1.29 1.8 0 1.8S-2.47 1.02-2.7 0Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 12)">
+    <g class="si_gotomeeting_group">
+      <g>
+        <path fill="#fc5f24" d="M-.84-6.4V-1.8Q-.84-1.46-1.14-1.63L-5.12-3.93-5.96-2.47-1.98-.17Q-1.68 0-1.98.17L-5.96 2.47-5.12 3.93-1.14 1.63Q-.84 1.46-.84 1.8V6.4H.84V1.8Q.84 1.46 1.14 1.63L5.12 3.93 5.96 2.47 1.98.17Q1.68 0 1.98-.17L5.96-2.47 5.12-3.93 1.14-1.63Q.84-1.46.84-1.8V-6.4Z"/>
+        <g class="si_gotomeeting_guest">
+          <g>
+            <use xlink:href="#si_gotomeeting_neck"/>
+            <use xlink:href="#si_gotomeeting_tip" transform="translate(0 -7.8)"/>
+          </g>
+        </g>
+        <g transform="rotate(60)" style="--si_gotomeeting_delay:60ms">
+          <g class="si_gotomeeting_guest">
+            <g>
+              <use xlink:href="#si_gotomeeting_neck"/>
+              <use xlink:href="#si_gotomeeting_tip" transform="translate(0 -7.8) rotate(-60)"/>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(120)" style="--si_gotomeeting_delay:120ms">
+          <g class="si_gotomeeting_guest">
+            <g>
+              <use xlink:href="#si_gotomeeting_neck"/>
+              <use xlink:href="#si_gotomeeting_tip" transform="translate(0 -7.8) rotate(-120)"/>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(180)" style="--si_gotomeeting_delay:180ms">
+          <g class="si_gotomeeting_guest">
+            <g>
+              <use xlink:href="#si_gotomeeting_neck"/>
+              <use xlink:href="#si_gotomeeting_tip" transform="translate(0 -7.8) rotate(-180)"/>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(240)" style="--si_gotomeeting_delay:240ms">
+          <g class="si_gotomeeting_guest">
+            <g>
+              <use xlink:href="#si_gotomeeting_neck"/>
+              <use xlink:href="#si_gotomeeting_tip" transform="translate(0 -7.8) rotate(-240)"/>
+            </g>
+          </g>
+        </g>
+        <g transform="rotate(300)" style="--si_gotomeeting_delay:300ms">
+          <g class="si_gotomeeting_guest">
+            <g>
+              <use xlink:href="#si_gotomeeting_neck"/>
+              <use xlink:href="#si_gotomeeting_tip" transform="translate(0 -7.8) rotate(-300)"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

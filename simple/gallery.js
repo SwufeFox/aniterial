@@ -1283,5 +1283,6 @@ const simpleIcons = {
 "si_googlesummerofcode":{"title":"Google Summer of Code","slug":"googlesummerofcode","hex":"F9AB00","source":"https://summerofcode.withgoogle.com","aliases":{"aka":["GSoC"]},"group":2,"jelly":"Sun"},
 "si_googletagmanager":{"title":"Google Tag Manager","slug":"googletagmanager","hex":"246FDB","source":"https://tagmanager.google.com/#/home","group":5,"jelly":"Tag"},
 "si_googletasks":{"title":"Google Tasks","slug":"googletasks","hex":"2684FC","source":"https://assistant.google.com/tasks","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Status"},
-"si_googletv":{"title":"Google TV","slug":"googletv","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-tv/visual-identity/visual-identity/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-tv/visual-identity/visual-identity/","group":5,"jelly":"Monitor"}
+"si_googletv":{"title":"Google TV","slug":"googletv","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-tv/visual-identity/visual-identity/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-tv/visual-identity/visual-identity/","group":5,"jelly":"Monitor"},
+"si_gotomeeting":{"title":"GoToMeeting","slug":"gotomeeting","hex":"F68D2E","source":"https://www.gotomeeting.com","aliases":{"dup":[{"title":"GoToWebinar","hex":"00C0F3","source":"https://www.gotomeeting.com/en-ie/webinar"}]},"group":2,"jelly":"Volume"}
 }
