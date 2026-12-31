@@ -1631,5 +1631,6 @@ const simpleIcons = {
 "si_kick":{"title":"Kick","slug":"kick","hex":"53FC19","source":"https://kick.com","group":4,"jelly":"Group"},
 "si_kickstarter":{"title":"Kickstarter","slug":"kickstarter","hex":"05CE78","source":"https://www.kickstarter.com/help/brand_assets","group":4,"jelly":"Workspace"},
 "si_kik":{"title":"Kik","slug":"kik","hex":"82BC23","source":"https://www.kik.com/news/","group":4,"jelly":"More"},
-"si_kimi":{"title":"Kimi","slug":"kimi","hex":"000000","source":"https://moonshotai.github.io/Branding-Guide","guidelines":"https://moonshotai.github.io/Branding-Guide","group":8,"jelly":"Branch"}
+"si_kimi":{"title":"Kimi","slug":"kimi","hex":"000000","source":"https://moonshotai.github.io/Branding-Guide","guidelines":"https://moonshotai.github.io/Branding-Guide","group":8,"jelly":"Branch"},
+"si_kingstontechnology":{"title":"Kingston Technology","slug":"kingstontechnology","hex":"000000","source":"https://www.kingston.com","aliases":{"aka":["Kingston"]},"group":8,"jelly":"Memory"}
 }
