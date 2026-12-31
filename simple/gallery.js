@@ -1610,5 +1610,6 @@ const simpleIcons = {
 "si_kdenlive":{"title":"Kdenlive","slug":"kdenlive","hex":"527EB2","source":"https://kdenlive.org/trademark-logo/","guidelines":"https://kdenlive.org/trademark-logo/","group":5,"jelly":"Play"},
 "si_kedro":{"title":"Kedro","slug":"kedro","hex":"FFC900","source":"https://github.com/kedro-org/kedro-brand-identity/blob/7f7b380cb1a2951c06ca292f0d2b442db895f804/icon/black/kedro-icon-svgo-black.svg","guidelines":"https://github.com/kedro-org/kedro-brand-identity/blob/7f7b380cb1a2951c06ca292f0d2b442db895f804/Kedro_Brand_Guidelines.pdf","license":{"type":"custom","url":"https://www.linuxfoundation.org/trademark-usage"},"group":3,"jelly":"Gem"},
 "si_keenetic":{"title":"Keenetic","slug":"keenetic","hex":"009EE2","source":"https://keenetic.com","guidelines":"https://keenetic.com/en/legal","group":5,"jelly":"Link"},
-"si_keepachangelog":{"title":"Keep a Changelog","slug":"keepachangelog","hex":"E05735","source":"https://keepachangelog.com","group":1,"jelly":"History"}
+"si_keepachangelog":{"title":"Keep a Changelog","slug":"keepachangelog","hex":"E05735","source":"https://keepachangelog.com","group":1,"jelly":"History"},
+"si_keepassxc":{"title":"KeePassXC","slug":"keepassxc","hex":"6CAC4D","source":"https://github.com/keepassxreboot/keepassxc/tree/3fdafc6d25e85050976e0cc645db579086db3f45","group":4,"jelly":"Lock"}
 }
