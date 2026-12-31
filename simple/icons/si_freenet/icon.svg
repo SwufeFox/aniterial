@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_freenet">
+  <style>
+    .si_freenet_turn,.si_freenet_hub{transform-origin:12px 10.4px}
+    @media (prefers-reduced-motion:no-preference){
+      .si_freenet_start.si_freenet_turn,svg.si_freenet:hover .si_freenet_again.si_freenet_turn{
+        animation:si_freenet_spin 750ms cubic-bezier(.36,0,.25,1)
+      }
+      .si_freenet_start.si_freenet_hub,svg.si_freenet:hover .si_freenet_again.si_freenet_hub{
+        animation:si_freenet_follow 800ms ease-in-out
+      }
+      .si_freenet_start.si_freenet_leaf,svg.si_freenet:hover .si_freenet_again.si_freenet_leaf{
+        animation:si_freenet_flash 380ms ease-out var(--si_freenet_wait)
+      }
+      svg.si_freenet:hover .si_freenet_start{transform:none!important;fill:inherit!important}
+      @keyframes si_freenet_spin{
+        0%{transform:translateY(0) rotate(0) scale(1)}
+        18%{transform:translateY(1px) rotate(-14deg) scale(.98,.81);animation-timing-function:cubic-bezier(.43,0,.65,.5)}
+        49%{transform:translateY(1.45px) rotate(182deg) scale(.84);animation-timing-function:linear}
+        62%{transform:translateY(1.4px) rotate(292deg) scale(.85);animation-timing-function:cubic-bezier(.32,.51,.58,1)}
+        77%{transform:translateY(.25px) rotate(371deg) scale(.95,.99)}
+        90%{transform:translateY(0) rotate(357deg) scale(1,.98)}
+        100%{transform:translateY(0) rotate(360deg) scale(1)}
+      }
+      @keyframes si_freenet_follow{
+        18%{transform:rotate(-16deg) scale(.76)}
+        50%{transform:rotate(-42deg) scale(1.18)}
+        77%{transform:rotate(15deg) scale(.92)}
+        91%{transform:rotate(-6deg) scale(1.05)}
+        100%{transform:rotate(0) scale(1)}
+      }
+      @keyframes si_freenet_flash{
+        40%{fill:#94d939}
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_freenet_sweep" d="M15.1 6.4
+      C17.34 5.11 11.49 4.6 7.39 4.05
+      C6.65 3.95 6.68 2.91 7.42 2.86
+      C12.8 2.5 19.72 2.95 21.69 4.13
+      C22.3 4.49 22.54 4.92 22.3 5.53
+      C21.75 6.93 17.54 8.49 16 9.93
+      C14.74 11.11 13.914 13.62 13.914 15.085
+      C12.43 14.03 11.14 12.16 11.37 10.03
+      C13.14 9.34 14.55 8.05 15.1 6.4Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_freenet_start si_freenet_turn">
+    <g class="si_freenet_again si_freenet_turn">
+      <g fill="#0aab70" style="--si_freenet_wait:40ms">
+        <g class="si_freenet_start si_freenet_leaf">
+          <use class="si_freenet_again si_freenet_leaf" href="#si_freenet_sweep"/>
+        </g>
+      </g>
+      <g transform="rotate(120 12 10.4)" fill="#74bb2d" style="--si_freenet_wait:170ms">
+        <g class="si_freenet_start si_freenet_leaf">
+          <use class="si_freenet_again si_freenet_leaf" href="#si_freenet_sweep"/>
+        </g>
+      </g>
+      <g transform="rotate(240 12 10.4)" fill="#23c58b" style="--si_freenet_wait:300ms">
+        <g class="si_freenet_start si_freenet_leaf">
+          <use class="si_freenet_again si_freenet_leaf" href="#si_freenet_sweep"/>
+        </g>
+      </g>
+      <g class="si_freenet_start si_freenet_hub">
+        <g class="si_freenet_again si_freenet_hub">
+          <path fill="#098b50" d="M9.46 9.13C11.32 8.78 12.37 9.71 14.37 8.83C13.75 10.61 12.41 11.06 12.17 13.23C10.93 11.8 11.2 10.43 9.46 9.13Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
