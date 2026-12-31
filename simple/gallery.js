@@ -1010,5 +1010,6 @@ const simpleIcons = {
 "si_evernote":{"title":"Evernote","slug":"evernote","hex":"00A82D","source":"https://evernote.com/about-us","guidelines":"https://evernote.com/about-us","group":4,"jelly":"Billing"},
 "si_everydotorg":{"title":"Every.org","slug":"everydotorg","hex":"2BD7B0","source":"https://www.every.org/brand","guidelines":"https://www.every.org/brand","group":4,"jelly":"Retry"},
 "si_excalidraw":{"title":"Excalidraw","slug":"excalidraw","hex":"6965DB","source":"https://excalidraw.com","group":5,"jelly":"Edit"},
-"si_exercism":{"title":"Exercism","slug":"exercism","hex":"009CAB","source":"https://github.com/exercism/website-icons/blob/2ad12baa465acfaa74efc5da27a6a12f8b05e3d0/exercism/logo-icon.svg","license":{"type":"CC-BY-3.0"},"group":5,"jelly":"Code"}
+"si_exercism":{"title":"Exercism","slug":"exercism","hex":"009CAB","source":"https://github.com/exercism/website-icons/blob/2ad12baa465acfaa74efc5da27a6a12f8b05e3d0/exercism/logo-icon.svg","license":{"type":"CC-BY-3.0"},"group":5,"jelly":"Code"},
+"si_exordo":{"title":"Exordo","slug":"exordo","hex":"DAA449","source":"https://www.exordo.com","group":2,"jelly":"Sparkles"}
 }
