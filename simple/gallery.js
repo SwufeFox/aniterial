@@ -1003,5 +1003,6 @@ const simpleIcons = {
 "si_ethers":{"title":"Ethers","slug":"ethers","hex":"2535A0","source":"https://docs.ethers.org/v6","group":5,"jelly":"Cloud"},
 "si_ethiopianairlines":{"title":"Ethiopian Airlines","slug":"ethiopianairlines","hex":"648B1A","source":"https://corporate.ethiopianairlines.com/media/Ethiopian-Factsheet","group":4,"jelly":"Sprout"},
 "si_etihadairways":{"title":"Etihad Airways","slug":"etihadairways","hex":"BD8B13","source":"https://www.etihad.com/en-ie/manage/duty-free","group":3,"jelly":"Medal"},
-"si_etsy":{"title":"Etsy","slug":"etsy","hex":"F16521","source":"https://www.etsy.com/uk/press","group":2,"jelly":"Tag"}
+"si_etsy":{"title":"Etsy","slug":"etsy","hex":"F16521","source":"https://www.etsy.com/uk/press","group":2,"jelly":"Tag"},
+"si_europeanunion":{"title":"European Union","slug":"europeanunion","hex":"003399","source":"https://europa.eu","aliases":{"aka":["EU"]},"group":5,"jelly":"Star"}
 }
