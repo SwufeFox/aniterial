@@ -1528,5 +1528,6 @@ const simpleIcons = {
 "si_isc2":{"title":"ISC2","slug":"isc2","hex":"468145","source":"https://www.isc2.org","aliases":{"aka":["(ISC)²"]},"group":4,"jelly":"Check"},
 "si_isro":{"title":"ISRO","slug":"isro","hex":"F58220","source":"https://www.isro.gov.in/publications.html","aliases":{"aka":["Indian Space Research Organization"]},"group":2,"jelly":"Rocket"},
 "si_issuu":{"title":"Issuu","slug":"issuu","hex":"F36D5D","source":"https://issuu.com/press","guidelines":"https://issuu.com/press","group":1,"jelly":"Target"},
-"si_istio":{"title":"Istio","slug":"istio","hex":"466BB0","source":"https://github.com/istio/istio/blob/5a047251817eb2523af297607b7614120812e47a/logo/istio-bluelogo-whitebackground-unframed.svg","group":5,"jelly":"Share"}
+"si_istio":{"title":"Istio","slug":"istio","hex":"466BB0","source":"https://github.com/istio/istio/blob/5a047251817eb2523af297607b7614120812e47a/logo/istio-bluelogo-whitebackground-unframed.svg","group":5,"jelly":"Share"},
+"si_itchdotio":{"title":"Itch.io","slug":"itchdotio","hex":"FA5C5C","source":"https://itch.io/press-kit","guidelines":"https://itch.io/press-kit","group":1,"jelly":"Stop"}
 }
