@@ -1449,5 +1449,6 @@ const simpleIcons = {
 "si_icinga":{"title":"Icinga","slug":"icinga","hex":"06062C","source":"https://github.com/Icinga/icingaweb2/blob/293021b2000e9d459387153ca5690f97e0184aaa/public/img/icinga-logo-compact.svg","group":5,"jelly":"Connect"},
 "si_icloud":{"title":"iCloud","slug":"icloud","hex":"3693F3","source":"https://commons.wikimedia.org/wiki/File:ICloud_logo.svg","group":5,"jelly":"Cloud"},
 "si_icomoon":{"title":"IcoMoon","slug":"icomoon","hex":"825794","source":"https://icomoon.io","group":6,"jelly":"Moon"},
-"si_icon":{"title":"ICON","slug":"icon","hex":"31B8BB","source":"https://icon.foundation/contents/resrce/media","group":5,"jelly":"Status"}
+"si_icon":{"title":"ICON","slug":"icon","hex":"31B8BB","source":"https://icon.foundation/contents/resrce/media","group":5,"jelly":"Status"},
+"si_iconfinder":{"title":"Iconfinder","slug":"iconfinder","hex":"1A1B1F","source":"https://www.iconfinder.com/p/about","group":8,"jelly":"Eye"}
 }
