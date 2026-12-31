@@ -1150,5 +1150,6 @@ const simpleIcons = {
 "si_freshrss":{"title":"FreshRSS","slug":"freshrss","hex":"0062BE","source":"https://freshrss.org/images/icon.svg","group":5,"jelly":"Context"},
 "si_frigate":{"title":"Frigate","slug":"frigate","hex":"000000","source":"https://frigate.video","group":8,"jelly":"Send"},
 "si_fritz":{"title":"FRITZ!","slug":"fritz","hex":"E2001A","source":"https://fritz.com","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Warning"},
-"si_frontendmentor":{"title":"Frontend Mentor","slug":"frontendmentor","hex":"3F54A3","source":"https://www.frontendmentor.io","group":5,"jelly":"Code"}
+"si_frontendmentor":{"title":"Frontend Mentor","slug":"frontendmentor","hex":"3F54A3","source":"https://www.frontendmentor.io","group":5,"jelly":"Code"},
+"si_frontify":{"title":"Frontify","slug":"frontify","hex":"2D3232","source":"https://brand.frontify.com","guidelines":"https://brand.frontify.com","group":8,"jelly":"Branch"}
 }

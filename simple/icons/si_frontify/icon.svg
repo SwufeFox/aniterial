@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_frontify" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_frontify_frame { --si_frontify_cue: si_frontify_snap 744ms ease-in-out }
+      .si_frontify_left { --si_frontify_cue: si_frontify_trace 344ms ease-in-out 184ms backwards }
+      .si_frontify_right { --si_frontify_cue: si_frontify_trace 344ms ease-in-out 232ms backwards }
+      .si_frontify_base { --si_frontify_cue: si_frontify_trace 328ms ease-in-out 280ms backwards }
+      .si_frontify_joint { --si_frontify_cue: si_frontify_unfold 800ms cubic-bezier(.35,0,.22,1) }
+      .si_frontify_auto, svg.si_frontify:hover .si_frontify_auto > g {
+        transform-origin: 12px 14.05px;
+        animation: var(--si_frontify_cue);
+      }
+      svg.si_frontify:hover .si_frontify_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_frontify_trace {
+        0% { stroke-dashoffset: 24; opacity: 0 }
+        2% { opacity: 1 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_frontify_snap {
+        0%, 67% { transform: scale(1) }
+        81% { transform: scale(1.045,.928) }
+        92% { transform: scale(.982,1.025) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_frontify_unfold {
+        0% { transform: rotate(-22deg) scale(.38) }
+        9% { transform: rotate(-26deg) scale(.42,.27) }
+        26% { transform: rotate(0deg) scale(1.06) }
+        37% { transform: scale(.972) }
+        46%, 71% { transform: scale(1) }
+        80% { transform: scale(.973,1.047) }
+        90% { transform: scale(1.021,.981) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_frontify_auto si_frontify_frame" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g stroke="#6555FF" stroke-width="1.7" stroke-dasharray="24 56">
+        <g class="si_frontify_auto si_frontify_left">
+          <g>
+            <path d="M2.4 19.6V16.68Q2.4 15.89 3.08 15.5L4.92 14.44Q5.6 14.05 5.6 13.26V11.11Q5.6 10.33 6.28 9.94L8.12 8.88Q8.8 8.49 8.8 7.7V5.55Q8.8 4.76 9.48 4.37L12 2.91"/>
+          </g>
+        </g>
+        <g class="si_frontify_auto si_frontify_right">
+          <g>
+            <path d="M12 2.91L14.52 4.37Q15.2 4.76 15.2 5.55V7.7Q15.2 8.49 15.88 8.88L17.72 9.94Q18.4 10.33 18.4 11.11V13.26Q18.4 14.05 19.08 14.44L20.92 15.5Q21.6 15.89 21.6 16.68V19.6"/>
+          </g>
+        </g>
+        <g class="si_frontify_auto si_frontify_base">
+          <g>
+            <path d="M21.6 19.6L19.1 21.04Q18.4 21.44 17.7 21.04L15.9 20Q15.2 19.6 14.5 20L12.7 21.04Q12 21.44 11.3 21.04L9.5 20Q8.8 19.6 8.1 20L6.3 21.04Q5.6 21.44 4.9 21.04L2.4 19.6"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_frontify_auto si_frontify_joint" stroke="#FF4675" stroke-width="1.84">
+        <g>
+          <path d="M3.05 19.22 12 14.05 20.95 19.22M12 14.05V3.66"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
