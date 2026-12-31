@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fritz" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_fritz_stamp {
+      0%,96%,100% { transform: none }
+      17% { transform: translate(.32px,-2.9px) rotate(3deg) scale(.96,.82) }
+      31% { transform: translate(-.12px,1.25px) rotate(-3deg) scale(1.12,.76) }
+      49% { transform: translate(.19px,-1.82px) rotate(2deg) scale(.94,.92) }
+      66% { transform: translateY(.36px) rotate(-1deg) scale(1.04,.94) }
+      81% { transform: translateY(-.28px) scale(.99,1.01) }
+    }
+    @keyframes si_fritz_diamond {
+      0%,21%,100% { transform: none }
+      33% { transform: translate(-.17px,1.3px) scale(1.22,.68) rotate(-9deg) }
+      51% { transform: translate(.13px,-1.26px) scale(.93,1.08) rotate(14deg) }
+      67% { transform: translateY(.38px) scale(1.08,.9) rotate(-7deg) }
+      83% { transform: translateY(-.21px) rotate(3deg) }
+    }
+    @keyframes si_fritz_react {
+      0%,28%,95%,100% { transform: none }
+      39% { transform: rotate(-3.4deg) scale(1.04,.86) }
+      55% { transform: translateY(-.72px) rotate(1.3deg) scale(.97,1.01) }
+      69% { transform: rotate(-.9deg) scale(1.02,.96) }
+      82% { transform: rotate(.35deg) scale(.99,1.015) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fritz_f { --si_fritz_motion: si_fritz_react; transform-origin: 4.5px 21.6px }
+      .si_fritz_bang { --si_fritz_motion: si_fritz_stamp; transform-origin: 17.3px 14px }
+      .si_fritz_dot { --si_fritz_motion: si_fritz_diamond; transform-origin: 16.9px 19px }
+      svg.si_fritz > g > g { transform-origin: inherit }
+      svg.si_fritz > g, svg.si_fritz:hover > g > g {
+        animation: var(--si_fritz_motion) .8s cubic-bezier(.36,0,.29,1)
+      }
+      svg.si_fritz:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fritz_f">
+    <g>
+      <path fill="#EC1735" d="M1.85 3.77Q1.85 2.12 3.52 2.1L11.58 2Q13.2 1.98 13.2 3.6V5.08Q13.2 6.71 11.58 6.71H7.68Q7.16 6.71 7.16 7.23V9.25Q7.16 9.75 7.68 9.75H10.99Q12.52 9.75 12.52 11.27V12.82Q12.52 14.36 10.99 14.36H7.68Q7.16 14.36 7.16 14.88V19.94Q7.16 21.6 5.48 21.6H3.52Q1.85 21.6 1.85 19.94Z"/>
+    </g>
+  </g>
+  <g class="si_fritz_bang">
+    <g>
+      <path fill="#FF481C" d="M15.82 3.42Q16 1.87 17.55 1.99L20.93 2.25Q22.66 2.38 22.3 4.07L20.44 12.62Q20.11 14.12 18.59 14.04L16.04 13.91Q14.48 13.83 14.65 12.27Z"/>
+    </g>
+  </g>
+  <g class="si_fritz_dot">
+    <g>
+      <path fill="#FFBF27" d="M16.49 15.98Q17.36 15.3 18.04 16.16L19.92 18.58Q20.6 19.45 19.74 20.13L17.31 22.02Q16.44 22.7 15.76 21.84L13.88 19.42Q13.2 18.55 14.06 17.87Z"/>
+    </g>
+  </g>
+</svg>

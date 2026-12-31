@@ -1148,5 +1148,6 @@ const simpleIcons = {
 "si_freetube":{"title":"FreeTube","slug":"freetube","hex":"F04242","source":"https://github.com/FreeTubeApp/FreeTube/blob/45053d084104e8566b8f16263cafd9df0c013e7f/_icons/iconBlackSmall.svg","group":1,"jelly":"Play"},
 "si_fresh":{"title":"Fresh","slug":"fresh","hex":"FFDB1E","source":"https://github.com/denoland/fresh/blob/7e4a22f7af55192a53d90ec6e6bfeacd213c169d/www/static/logo.svg","group":3,"jelly":"Sun"},
 "si_freshrss":{"title":"FreshRSS","slug":"freshrss","hex":"0062BE","source":"https://freshrss.org/images/icon.svg","group":5,"jelly":"Context"},
-"si_frigate":{"title":"Frigate","slug":"frigate","hex":"000000","source":"https://frigate.video","group":8,"jelly":"Send"}
+"si_frigate":{"title":"Frigate","slug":"frigate","hex":"000000","source":"https://frigate.video","group":8,"jelly":"Send"},
+"si_fritz":{"title":"FRITZ!","slug":"fritz","hex":"E2001A","source":"https://fritz.com","guidelines":"https://business.avm.de/de/data/allgemeine-nutzungsbedingungen-business-portal","group":1,"jelly":"Warning"}
 }
