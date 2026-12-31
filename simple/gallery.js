@@ -1421,5 +1421,6 @@ const simpleIcons = {
 "si_htc":{"title":"HTC","slug":"htc","hex":"A5CF4C","source":"https://htc.com","group":4,"jelly":"Plan"},
 "si_htcvive":{"title":"HTC Vive","slug":"htcvive","hex":"00B2E3","source":"https://www.vive.com","group":5,"jelly":"Gem"},
 "si_htmlacademy":{"title":"HTML Academy","slug":"htmlacademy","hex":"302683","source":"https://htmlacademy.ru","group":5,"jelly":"Code"},
-"si_htmx":{"title":"htmx","slug":"htmx","hex":"3366CC","source":"https://github.com/bigskysoftware/htmx/blob/f690d928342b6334fa539cfbd4be515748d2ba0f/www/static/img/htmx_logo.2.png","group":5,"jelly":"Code"}
+"si_htmx":{"title":"htmx","slug":"htmx","hex":"3366CC","source":"https://github.com/bigskysoftware/htmx/blob/f690d928342b6334fa539cfbd4be515748d2ba0f/www/static/img/htmx_logo.2.png","group":5,"jelly":"Code"},
+"si_htop":{"title":"htop","slug":"htop","hex":"009020","source":"https://github.com/htop-dev/htop/blob/03d5e4746f53bd07daf68638d714a7fec336297b/htop.svg","group":4,"jelly":"RunLog"}
 }
