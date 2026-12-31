@@ -1365,5 +1365,6 @@ const simpleIcons = {
 "si_headphonezone":{"title":"Headphone Zone","slug":"headphonezone","hex":"3C07FF","source":"https://www.headphonezone.in","group":5,"jelly":"Play"},
 "si_headspace":{"title":"Headspace","slug":"headspace","hex":"F47D31","source":"https://www.headspace.com/press-and-media","group":2,"jelly":"Flame"},
 "si_hearth":{"title":"Hearth","slug":"hearth","hex":"A33035","source":"https://www.gethearth.com","group":1,"jelly":"Checkpoint"},
-"si_hearthisdotat":{"title":"hearthis.at","slug":"hearthisdotat","hex":"000000","source":"https://hearthis.at","group":8,"jelly":"Volume"}
+"si_hearthisdotat":{"title":"hearthis.at","slug":"hearthisdotat","hex":"000000","source":"https://hearthis.at","group":8,"jelly":"Volume"},
+"si_hedera":{"title":"Hedera","slug":"hedera","hex":"222222","source":"https://brand.hedera.com","guidelines":"https://brand.hedera.com","group":8,"jelly":"Pause"}
 }
