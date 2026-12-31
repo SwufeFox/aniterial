@@ -1096,5 +1096,6 @@ const simpleIcons = {
 "si_floatplane":{"title":"Floatplane","slug":"floatplane","hex":"00AEEF","source":"https://www.floatplane.com","group":5,"jelly":"Send"},
 "si_flood":{"title":"Flood","slug":"flood","hex":"4285F4","source":"https://flood.io","group":5,"jelly":"Activity"},
 "si_floorp":{"title":"Floorp","slug":"floorp","hex":"5309E8","source":"https://github.com/Floorp-Projects/Floorp/discussions/1676#discussioncomment-12697472","license":{"type":"CC-BY-SA-4.0"},"group":6,"jelly":"Code"},
-"si_flower":{"title":"Flower","slug":"flower","hex":"F2B705","source":"https://flower.ai/visuals","guidelines":"https://flower.ai/visuals","group":3,"jelly":"Sun"}
+"si_flower":{"title":"Flower","slug":"flower","hex":"F2B705","source":"https://flower.ai/visuals","guidelines":"https://flower.ai/visuals","group":3,"jelly":"Sun"},
+"si_fluentbit":{"title":"Fluent Bit","slug":"fluentbit","hex":"49BDA5","source":"https://github.com/fluent/fluent-bit/blob/cdb35721d06242d66a729656282831ccd1589ca2/snap/fluent-bit.svg","group":4,"jelly":"Sprout"}
 }
