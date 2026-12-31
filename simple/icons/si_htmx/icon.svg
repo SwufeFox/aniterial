@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_htmx" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_htmx_angle, .si_htmx_angle > g { transform-origin: 4.8px 12px }
+    .si_htmx_slash, .si_htmx_slash > g { transform-origin: 12px 12px }
+    @keyframes si_htmx_open {
+      0%   { transform: translateX(4.65px) scale(.46,.35) }
+      28%  { transform: translateX(-.55px) scale(1.06,.89) }
+      44%  { transform: translateX(.1px) scale(.94,1.1) }
+      63%  { transform: translateX(-.38px) scale(1.03,.96) }
+      81%  { transform: translateX(.06px) scale(.99,1.02) }
+      100% { transform: none }
+    }
+    @keyframes si_htmx_write {
+      0%, 23% { stroke-dashoffset: 15; opacity: 0; transform: translate(.34px,-1px) scale(.88) }
+      27% { opacity: 1 }
+      58% { stroke-dashoffset: 0; transform: translate(-.38px,1.1px) scale(1.045) }
+      74% { transform: translate(.14px,-.4px) scale(.97) }
+      89% { transform: translate(-.05px,.15px) scale(1.012) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_htmx_angle, svg.si_htmx:hover .si_htmx_angle > g {
+        animation: si_htmx_open 700ms ease-in-out var(--si_htmx_delay,0ms) backwards;
+      }
+      .si_htmx_slash, svg.si_htmx:hover .si_htmx_slash > g {
+        animation: si_htmx_write 800ms ease-in-out;
+      }
+      svg.si_htmx:hover .si_htmx_angle, svg.si_htmx:hover .si_htmx_slash {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#8088A5" stroke-width="2.32">
+    <g class="si_htmx_angle">
+      <g><path d="M6.95 9.4 2.66 12l4.29 2.6"/></g>
+    </g>
+    <g transform="translate(24 0) scale(-1 1)" style="--si_htmx_delay: 44ms">
+      <g class="si_htmx_angle">
+        <g><path d="M6.95 9.4 2.66 12l4.29 2.6"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_htmx_slash" stroke="#336AFF" stroke-width="2.6" stroke-dasharray="15 32">
+    <g><path d="M14.21 5.6 9.79 18.4"/></g>
+  </g>
+</svg>
