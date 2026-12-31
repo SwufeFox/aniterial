@@ -1215,5 +1215,6 @@ const simpleIcons = {
 "si_glass":{"title":"Glass","slug":"glass","hex":"FFCC00","source":"https://glass.photo/brand","guidelines":"https://glass.photo/brand","group":3,"jelly":"Coin"},
 "si_glassdoor":{"title":"Glassdoor","slug":"glassdoor","hex":"00A162","source":"https://www.glassdoor.com/about/newsroom","guidelines":"https://www.glassdoor.com/about/newsroom","group":4,"jelly":"Restore"},
 "si_gleam":{"title":"Gleam","slug":"gleam","hex":"FFAFF3","source":"https://gleam.run","guidelines":"https://gleam.run/branding","license":{"type":"Apache-2.0"},"group":7,"jelly":"Star"},
-"si_glide":{"title":"Glide","slug":"glide","hex":"18BED4","source":"https://brand.glide.page/dl/brand-assets","guidelines":"https://brand.glide.page/dl/brand-assets","group":5,"jelly":"Repost"}
+"si_glide":{"title":"Glide","slug":"glide","hex":"18BED4","source":"https://brand.glide.page/dl/brand-assets","guidelines":"https://brand.glide.page/dl/brand-assets","group":5,"jelly":"Repost"},
+"si_glitch":{"title":"Glitch","slug":"glitch","hex":"3333FF","source":"https://glitch.com/about/press/","group":5,"jelly":"Diff"}
 }

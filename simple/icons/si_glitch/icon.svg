@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_glitch" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_glitch_lower { --si_glitch_delay: 48ms }
+      .si_glitch_strip { --si_glitch_action: si_glitch_squash }
+      .si_glitch_color { --si_glitch_action: si_glitch_split }
+      .si_glitch_panel { --si_glitch_action: si_glitch_shift }
+      .si_glitch_code { --si_glitch_action: si_glitch_catch; --si_glitch_time: 752ms }
+      .si_glitch_load, svg.si_glitch:hover .si_glitch_replay {
+        transform-origin: 12px 7px;
+        animation: var(--si_glitch_action) var(--si_glitch_time, 696ms) cubic-bezier(.33,0,.19,1) var(--si_glitch_delay, 0ms);
+      }
+      svg.si_glitch:hover .si_glitch_load { transform: none !important }
+      @keyframes si_glitch_squash {
+        0%, 100% { transform: scaleY(1) }
+        15% { transform: scaleY(1.06) }
+        28% { transform: scaleY(.91) }
+        43% { transform: scaleY(1.06) }
+        63% { transform: scaleY(.97) }
+        80% { transform: scaleY(1.012) }
+      }
+      @keyframes si_glitch_split {
+        0%, 100% { transform: translateX(0) }
+        17% { transform: translateX(.45px) }
+        31% { transform: translateX(-.65px) }
+        48% { transform: translateX(-.48px) }
+        66% { transform: translateX(.36px) }
+        82% { transform: translateX(-.14px) }
+      }
+      @keyframes si_glitch_shift {
+        0%, 100% { transform: translateX(0) scaleX(1) }
+        14% { transform: translateX(-.48px) scaleX(.94) }
+        27% { transform: translateX(2.25px) scaleX(1.04) }
+        42% { transform: translateX(-1.45px) scaleX(.96) }
+        58% { transform: translateX(.72px) scaleX(1.02) }
+        76% { transform: translateX(-.26px) scaleX(.99) }
+      }
+      @keyframes si_glitch_catch {
+        0%, 12%, 100% { transform: translateX(0) }
+        30% { transform: translateX(-1.3px) }
+        47% { transform: translateX(.95px) }
+        63% { transform: translateX(-.46px) }
+        80% { transform: translateX(.17px) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#4B48FA" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">
+    <g class="si_glitch_strip si_glitch_load">
+      <g class="si_glitch_replay">
+        <g class="si_glitch_color si_glitch_load">
+          <g class="si_glitch_replay">
+            <rect x="1.5" y="3.05" width="12" height="7.9" rx="3.95" fill="#10D9C0"/>
+          </g>
+        </g>
+        <g class="si_glitch_panel si_glitch_load">
+          <g class="si_glitch_replay">
+            <rect x="3.5" y="3" width="17" height="8" rx="4"/>
+            <g class="si_glitch_code si_glitch_load">
+              <g class="si_glitch_replay" fill="none" stroke="#fff">
+                <path d="M9.7 5.2 7 7l2.7 1.8M13 7h4"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_glitch_lower" transform="rotate(180 12 12)">
+      <g class="si_glitch_strip si_glitch_load">
+        <g class="si_glitch_replay">
+          <g class="si_glitch_color si_glitch_load">
+            <g class="si_glitch_replay">
+              <rect x="1.5" y="3.05" width="12" height="7.9" rx="3.95" fill="#FF4073"/>
+            </g>
+          </g>
+          <g class="si_glitch_panel si_glitch_load">
+            <g class="si_glitch_replay">
+              <rect x="3.5" y="3" width="17" height="8" rx="4"/>
+              <g class="si_glitch_code si_glitch_load">
+                <g class="si_glitch_replay" fill="none" stroke="#fff">
+                  <path d="M9.7 5.2 7 7l2.7 1.8M13 7h4"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
