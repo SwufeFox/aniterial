@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_invoiceninja" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_invoiceninja_bounce {
+        0%, 100% { transform: none }
+        16% { transform: translateY(.34px) scale(1.055,.92) }
+        39% { transform: translateY(-.22px) scale(.954,1.052) }
+        60% { transform: scale(1.022,.976) }
+        79% { transform: scale(.993,1.008) }
+      }
+      @keyframes si_invoiceninja_lift {
+        0% { transform: translateY(5.2px) rotate(3deg) }
+        15% { transform: translateY(6.45px) rotate(5deg) }
+        42% { transform: translateY(-1.04px) rotate(-4deg) }
+        62% { transform: translateY(.52px) rotate(2deg) }
+        80% { transform: translateY(-.14px) rotate(-.6deg) }
+        100% { transform: none }
+      }
+      @keyframes si_invoiceninja_fold {
+        0%, 100% { transform: none }
+        27% { transform: scale(1.024,.87) }
+        51% { transform: scale(.992,1.04) }
+        72% { transform: scale(1.006,.974) }
+      }
+      @keyframes si_invoiceninja_write {
+        0% { transform: scaleX(0) }
+        68% { transform: scaleX(1.06) }
+        85% { transform: scaleX(.975) }
+        100% { transform: none }
+      }
+      .si_invoiceninja_body, .si_invoiceninja_body > g {
+        transform-origin: 12px 12px;
+        --si_invoiceninja_motion: si_invoiceninja_bounce 740ms ease-in-out;
+      }
+      .si_invoiceninja_paper, .si_invoiceninja_paper > g {
+        transform-origin: 12px 13px;
+        --si_invoiceninja_motion: si_invoiceninja_lift 760ms ease-in-out;
+      }
+      .si_invoiceninja_front, .si_invoiceninja_front > g {
+        transform-origin: 12px 18.55px;
+        --si_invoiceninja_motion: si_invoiceninja_fold 710ms ease-in-out;
+      }
+      .si_invoiceninja_line, .si_invoiceninja_line > g {
+        transform-origin: 8.35px 0;
+        --si_invoiceninja_motion: si_invoiceninja_write 380ms var(--si_invoiceninja_delay) ease-in-out backwards;
+      }
+      .si_invoiceninja_auto, svg.si_invoiceninja:hover .si_invoiceninja_replay {
+        animation: var(--si_invoiceninja_motion);
+      }
+      svg.si_invoiceninja:hover .si_invoiceninja_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_invoiceninja_opening">
+      <path d="M4.65 2H19.35V10.05L12.95 13.86Q12 14.43 11.05 13.86L4.65 10.05Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_invoiceninja_auto si_invoiceninja_body">
+    <g class="si_invoiceninja_replay">
+      <circle cx="12" cy="12" r="10.5" fill="#2B5089"/>
+      <g clip-path="url(#si_invoiceninja_opening)">
+        <path fill="#21C795" d="M4.65 10.55Q4.65 9.85 5.48 9.38L10.83 6.26Q12 5.58 13.17 6.26L18.52 9.38Q19.35 9.85 19.35 10.55V15H4.65Z"/>
+        <g class="si_invoiceninja_auto si_invoiceninja_paper">
+          <g class="si_invoiceninja_replay">
+            <rect x="7" y="5.1" width="10" height="11.8" rx="1.7" fill="#FFF"/>
+            <g fill="#0ABB8C">
+              <g class="si_invoiceninja_auto si_invoiceninja_line" style="--si_invoiceninja_delay: 280ms">
+                <g class="si_invoiceninja_replay">
+                  <rect x="8.35" y="6.5" width="7.3" height="1.5" rx=".75"/>
+                </g>
+              </g>
+              <g class="si_invoiceninja_auto si_invoiceninja_line" style="--si_invoiceninja_delay: 420ms">
+                <g class="si_invoiceninja_replay">
+                  <rect x="8.35" y="9.3" width="4.95" height="1.5" rx=".75"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_invoiceninja_auto si_invoiceninja_front">
+        <g class="si_invoiceninja_replay">
+          <path fill="#FFF" d="M4.65 12.03Q4.65 11.47 5.15 11.77L10.96 15.46Q12 16.12 13.04 15.46L18.85 11.77Q19.35 11.47 19.35 12.03V16.15Q19.35 18.55 16.95 18.55H7.05Q4.65 18.55 4.65 16.15Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

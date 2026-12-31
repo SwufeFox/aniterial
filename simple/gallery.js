@@ -1515,5 +1515,6 @@ const simpleIcons = {
 "si_internetcomputer":{"title":"Internet Computer","slug":"internetcomputer","hex":"3B00B9","source":"https://dfinity.frontify.com/d/pD7yZhsmpqos/internet-computer#/internet-computer/logo","guidelines":"https://dfinity.frontify.com/d/pD7yZhsmpqos","aliases":{"aka":["Internet Computer Protocol"]},"group":6,"jelly":"Workflow"},
 "si_intigriti":{"title":"Intigriti","slug":"intigriti","hex":"161A36","source":"https://www.intigriti.com","group":5,"jelly":"Approval"},
 "si_intuit":{"title":"Intuit","slug":"intuit","hex":"236CFF","source":"https://www.intuit.com","guidelines":"https://www.intuit.com/company/press-room/logos","group":5,"jelly":"Monitor"},
-"si_invidious":{"title":"Invidious","slug":"invidious","hex":"00B6F0","source":"https://github.com/iv-org/invidious-redirect/blob/d5e4d97f4f998b8c2512c51ed9961a8d989a7ce0/src/assets/img/invidious-logo-light.svg","group":5,"jelly":"Share"}
+"si_invidious":{"title":"Invidious","slug":"invidious","hex":"00B6F0","source":"https://github.com/iv-org/invidious-redirect/blob/d5e4d97f4f998b8c2512c51ed9961a8d989a7ce0/src/assets/img/invidious-logo-light.svg","group":5,"jelly":"Share"},
+"si_invoiceninja":{"title":"Invoice Ninja","slug":"invoiceninja","hex":"000000","source":"https://github.com/invoiceninja/invoiceninja/blob/2bdb26dd06123a0426cc7a8da77fc8fce7e5a222/public/images/round_logo.png","group":8,"jelly":"Mail"}
 }
