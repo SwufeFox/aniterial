@@ -1378,5 +1378,6 @@ const simpleIcons = {
 "si_helpdesk":{"title":"HelpDesk","slug":"helpdesk","hex":"2FC774","source":"https://helpdesk.design","guidelines":"https://helpdesk.design","group":4,"jelly":"Check"},
 "si_hepsiemlak":{"title":"Hepsiemlak","slug":"hepsiemlak","hex":"E1251B","source":"https://www.hepsiemlak.com","group":1,"jelly":"Checkpoint"},
 "si_here":{"title":"HERE","slug":"here","hex":"00AFAA","source":"https://www.here.com/company/media-assets","group":5,"jelly":"Enter"},
-"si_hermes":{"title":"Hermes","slug":"hermes","hex":"0091CD","source":"https://www.myhermes.de/assets/touchicons/favicon.svg","group":5,"jelly":"Send"}
+"si_hermes":{"title":"Hermes","slug":"hermes","hex":"0091CD","source":"https://www.myhermes.de/assets/touchicons/favicon.svg","group":5,"jelly":"Send"},
+"si_heroicgameslauncher":{"title":"Heroic Games Launcher","slug":"heroicgameslauncher","hex":"4B93FF","source":"https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/aefe212367acbce1964491c8e254826b124e34cb/src/frontend/assets/heroic-icon.svg","group":5,"jelly":"Approval"}
 }
