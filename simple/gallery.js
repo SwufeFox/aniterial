@@ -1037,5 +1037,6 @@ const simpleIcons = {
 "si_fandango":{"title":"Fandango","slug":"fandango","hex":"FF7300","source":"https://www.fandango.com","group":2,"jelly":"Tag"},
 "si_fandom":{"title":"Fandom","slug":"fandom","hex":"FA005A","source":"https://fandomdesignsystem.com","group":7,"jelly":"Like"},
 "si_fanfou":{"title":"Fanfou","slug":"fanfou","hex":"00CCFF","source":"https://fanfou.com","group":5,"jelly":"File"},
-"si_fantom":{"title":"Fantom","slug":"fantom","hex":"0928FF","source":"https://fantom.foundation","group":5,"jelly":"Database"}
+"si_fantom":{"title":"Fantom","slug":"fantom","hex":"0928FF","source":"https://fantom.foundation","group":5,"jelly":"Database"},
+"si_farcaster":{"title":"Farcaster","slug":"farcaster","hex":"855DCD","source":"https://www.farcaster.xyz","group":6,"jelly":"Home"}
 }
