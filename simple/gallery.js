@@ -1501,5 +1501,6 @@ const simpleIcons = {
 "si_insta360":{"title":"Insta360","slug":"insta360","hex":"FFEE00","source":"https://www.insta360.com/press/logo","guidelines":"https://www.insta360.com/press/logo","group":3,"jelly":"Camera"},
 "si_instacart":{"title":"Instacart","slug":"instacart","hex":"43B02A","source":"https://www.instacart.com/press","group":4,"jelly":"Sprout"},
 "si_instapaper":{"title":"Instapaper","slug":"instapaper","hex":"1F1F1F","source":"https://www.instapaper.com","group":8,"jelly":"Knowledge"},
-"si_instatus":{"title":"Instatus","slug":"instatus","hex":"4EE3C2","source":"https://www.instatus.com","group":4,"jelly":"Status"}
+"si_instatus":{"title":"Instatus","slug":"instatus","hex":"4EE3C2","source":"https://www.instatus.com","group":4,"jelly":"Status"},
+"si_instructables":{"title":"Instructables","slug":"instructables","hex":"FABF15","source":"https://www.instructables.com/community/Official-Instructables-Logos-1/","group":3,"jelly":"Tools"}
 }
