@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googlecloudspanner" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_googlecloudspanner_turn {
+      0%   { transform:translateY(0) rotate(-120deg) scale(1) }
+      16%  { transform:translateY(-.5px) rotate(-132deg) scale(.99,.93); animation-timing-function:cubic-bezier(.48,0,.74,.53) }
+      32%  { transform:translateY(-1.42px) rotate(-95deg) scale(.94); animation-timing-function:linear }
+      48%  { transform:translateY(-1.42px) rotate(-28deg) scale(.94); animation-timing-function:cubic-bezier(.25,.5,.48,1) }
+      65%  { transform:translateY(-.56px) rotate(7deg) scale(.99,.95) }
+      80%  { transform:translateY(-.08px) rotate(-3deg) scale(.99,1.008) }
+      92%  { transform:translateY(0) rotate(1deg) scale(1) }
+      100% { transform:none }
+    }
+    @keyframes si_googlecloudspanner_grip {
+      0%,100% { transform:none }
+      13% { transform:rotate(-3deg) scale(1.09,.93) }
+      36% { transform:rotate(-7deg) scale(.83,.96) }
+      56% { transform:rotate(-4deg) scale(.89,.93) }
+      69% { transform:rotate(6deg) scale(1.07,.97) }
+      81% { transform:rotate(-3deg) scale(.94,1.014) }
+      92% { transform:rotate(1deg) scale(1.025,.985) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_googlecloudspanner_drive {
+        transform-origin:12px 13.65px;
+        --si_googlecloudspanner_action:si_googlecloudspanner_turn
+      }
+      .si_googlecloudspanner_head {
+        transform-origin:12px 9.1px;
+        --si_googlecloudspanner_action:si_googlecloudspanner_grip
+      }
+      .si_googlecloudspanner_load,
+      svg.si_googlecloudspanner:hover .si_googlecloudspanner_replay {
+        animation:var(--si_googlecloudspanner_action) 720ms cubic-bezier(.35,0,.45,1) var(--si_googlecloudspanner_lag,0ms)
+      }
+      svg.si_googlecloudspanner:hover .si_googlecloudspanner_load { transform:none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_googlecloudspanner_jaw" d="M10.71 3.25C10.76 2.73 10.2 2.4 9.76 2.68L9.01 3.17Q8.35 3.61 8.35 4.4V6.38Q8.35 7.12 9 7.49L11.54 8.96Q12 9.23 12.46 8.96L15 7.49Q15.65 7.12 15.65 6.38V4.4Q15.65 3.61 14.99 3.17L14.24 2.68C13.8 2.4 13.24 2.73 13.29 3.25L13.49 5.39Q13.51 5.55 13.36 5.64L12.23 6.3Q12 6.43 11.77 6.3L10.64 5.64Q10.49 5.55 10.51 5.39Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googlecloudspanner_drive si_googlecloudspanner_load" fill="#4285f4">
+    <g class="si_googlecloudspanner_drive si_googlecloudspanner_replay">
+      <path fill="#2058d8" d="M10.56 10.51Q10.56 10.1 10.93 10.31L11.69 10.74Q12 10.92 12.31 10.74L13.07 10.31Q13.44 10.1 13.44 10.51V12.46Q13.44 12.82 13.75 13L15.44 13.97Q15.79 14.18 15.43 14.39L14.68 14.84Q14.36 15.02 14.36 15.37V16.25Q14.36 16.67 14 16.47L12.31 15.49Q12 15.31 11.69 15.49L10 16.47Q9.64 16.67 9.64 16.25V15.37Q9.64 15.02 9.32 14.84L8.57 14.39Q8.21 14.18 8.56 13.97L10.25 13Q10.56 12.82 10.56 12.46Z"/>
+      <g class="si_googlecloudspanner_head si_googlecloudspanner_load">
+        <g class="si_googlecloudspanner_head si_googlecloudspanner_replay">
+          <use href="#si_googlecloudspanner_jaw"/>
+        </g>
+      </g>
+      <g transform="rotate(120 12 13.65)" style="--si_googlecloudspanner_lag:40ms">
+        <g class="si_googlecloudspanner_head si_googlecloudspanner_load">
+          <g class="si_googlecloudspanner_head si_googlecloudspanner_replay">
+            <use href="#si_googlecloudspanner_jaw"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(240 12 13.65)" style="--si_googlecloudspanner_lag:80ms">
+        <g class="si_googlecloudspanner_head si_googlecloudspanner_load">
+          <g class="si_googlecloudspanner_head si_googlecloudspanner_replay">
+            <use href="#si_googlecloudspanner_jaw"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
