@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kdenlive" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Kdenlive">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_kdenlive_tracks { --si_kdenlive_move:si_kdenlive_trim; transform-origin:1.5px 13.3px }
+      .si_kdenlive_marker { --si_kdenlive_move:si_kdenlive_scrub; transform-origin:12px 12px }
+      .si_kdenlive_button { --si_kdenlive_move:si_kdenlive_play; transform-origin:14.2px 13.3px }
+      .si_kdenlive_top { --si_kdenlive_move:si_kdenlive_clip; transform-origin:9.8px 8.6px }
+      .si_kdenlive_middle { --si_kdenlive_move:si_kdenlive_clip; transform-origin:9.8px 13.3px; --si_kdenlive_lag:45ms }
+      .si_kdenlive_bottom { --si_kdenlive_move:si_kdenlive_clip; transform-origin:9.8px 18px; --si_kdenlive_lag:90ms }
+      .si_kdenlive_run, svg.si_kdenlive:hover .si_kdenlive_replay {
+        animation:var(--si_kdenlive_move) calc(800ms - var(--si_kdenlive_lag,0ms)) cubic-bezier(.42,0,.24,1) var(--si_kdenlive_lag,0ms)
+      }
+      .si_kdenlive_replay { transform-origin:inherit }
+      svg.si_kdenlive:hover .si_kdenlive_run { transform:none!important }
+      @keyframes si_kdenlive_trim {
+        0%,90%,100% { transform:none }
+        27% { transform:scaleX(.6) }
+        61% { transform:scaleX(1.06) }
+        76% { transform:scaleX(.976) }
+      }
+      @keyframes si_kdenlive_scrub {
+        0%,90%,100% { transform:none }
+        27% { transform:translateX(-2.75px) scale(1.025,.965) }
+        61% { transform:translateX(.5px) scale(.97,1.06) }
+        76% { transform:translateX(-.2px) scale(1.03,.975) }
+      }
+      @keyframes si_kdenlive_clip {
+        0%,94%,100% { transform:none }
+        17% { transform:scale(1.055,.91) }
+        41% { transform:scale(.83,1.09) }
+        65% { transform:scale(1.065,.94) }
+        80% { transform:scale(.97,1.035) }
+      }
+      @keyframes si_kdenlive_play {
+        0%,100% { transform:none }
+        12% { transform:translateX(.38px) scale(.78,.88) }
+        27% { transform:translateX(-1.7px) scale(.96,1.085) }
+        61% { transform:translateX(.65px) scale(1.01,.84) }
+        76% { transform:translateX(-.17px) scale(.92,1.075) }
+        89% { transform:translateX(.09px) scale(1.025,.978) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kdenlive_run si_kdenlive_tracks" fill="#63BFFF">
+    <g class="si_kdenlive_replay">
+      <g class="si_kdenlive_run si_kdenlive_top">
+        <g class="si_kdenlive_replay"><rect x="3.8" y="7.1" width="6" height="3" rx=".9"/></g>
+      </g>
+      <g class="si_kdenlive_run si_kdenlive_middle" fill="#44ABFA">
+        <g class="si_kdenlive_replay"><rect x="1.5" y="11.8" width="8.3" height="3" rx=".9"/></g>
+      </g>
+      <g class="si_kdenlive_run si_kdenlive_bottom">
+        <g class="si_kdenlive_replay"><rect x="5.05" y="16.5" width="4.75" height="3" rx=".9"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_kdenlive_run si_kdenlive_marker">
+    <g class="si_kdenlive_replay">
+      <path fill="#FF504F" d="M9.9 2.7h4.2c.6 0 .93.65.6 1.15l-2 2.99V20.6a.7.7 0 0 1-1.4 0V6.84l-2-2.99c-.33-.5 0-1.15.6-1.15Z"/>
+    </g>
+  </g>
+  <g class="si_kdenlive_run si_kdenlive_button">
+    <g class="si_kdenlive_replay">
+      <path fill="#447FC7" d="M14.2 8.2c0-1 1.01-1.43 1.8-.85l5.93 4.8c.76.61.76 1.69 0 2.3L16 19.25c-.79.58-1.8.15-1.8-.85Z"/>
+    </g>
+  </g>
+</svg>

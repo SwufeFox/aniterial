@@ -1606,5 +1606,6 @@ const simpleIcons = {
 "si_kaufland":{"title":"Kaufland","slug":"kaufland","hex":"E10915","source":"https://www.kaufland.com","group":1,"jelly":"Stop"},
 "si_kde":{"title":"KDE","slug":"kde","hex":"1D99F3","source":"https://kde.org/stuff/clipart","guidelines":"https://kde.org/stuff/clipart","aliases":{"old":["K Desktop Environment"]},"group":5,"jelly":"Settings"},
 "si_kdeneon":{"title":"KDE neon","slug":"kdeneon","hex":"3DC08D","source":"https://community.kde.org/Neon","group":4,"jelly":"Status"},
-"si_kdeplasma":{"title":"KDE Plasma","slug":"kdeplasma","hex":"1D99F3","source":"https://kde.org/stuff/clipart/","guidelines":"https://kde.org/stuff/clipart/","group":5,"jelly":"Chevron"}
+"si_kdeplasma":{"title":"KDE Plasma","slug":"kdeplasma","hex":"1D99F3","source":"https://kde.org/stuff/clipart/","guidelines":"https://kde.org/stuff/clipart/","group":5,"jelly":"Chevron"},
+"si_kdenlive":{"title":"Kdenlive","slug":"kdenlive","hex":"527EB2","source":"https://kdenlive.org/trademark-logo/","guidelines":"https://kdenlive.org/trademark-logo/","group":5,"jelly":"Play"}
 }
