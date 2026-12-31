@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fueler" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_fueler_recoil {
+      0%,100% { transform:none }
+      17% { transform:translateY(1.15px) scale(1.07,.83) }
+      39% { transform:translateY(-.35px) scale(.935,1.045) }
+      56% { transform:translateY(.4px) scale(1.032,.955) }
+      72% { transform:translateY(-.12px) scale(.988,1.018) }
+      86% { transform:scale(1.006,.994) }
+    }
+    @keyframes si_fueler_strike {
+      0%,100% { transform:none }
+      21% { transform:translate(-.15px,.48px) scale(.9,.92) }
+      36% { transform:translate(.18px,-.58px) scale(1.07,1.1) }
+      52% { transform:translateY(.33px) scale(.97,.94) }
+      67% { transform:translateY(-.12px) scale(1.02,1.03) }
+      82% { transform:scale(.99,.99) }
+    }
+    @keyframes si_fueler_charge {
+      0%,11% { transform:translateY(17px) }
+      44%,100% { transform:none }
+    }
+    @keyframes si_fueler_ripple {
+      0%,12%,100% { transform:none }
+      28% { transform:translateY(-1.15px) rotate(-5deg) }
+      49% { transform:translateY(.74px) rotate(4deg) }
+      67% { transform:translateY(-.36px) rotate(-2deg) }
+      83% { transform:translateY(.15px) rotate(.7deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_fueler_seal, .si_fueler_bolt, .si_fueler_fill { transform-origin:12px 12px }
+      .si_fueler_wave { transform-origin:12px 19px }
+      .si_fueler_auto.si_fueler_seal, svg.si_fueler:hover .si_fueler_replay.si_fueler_seal { animation:si_fueler_recoil .75s ease-in-out }
+      .si_fueler_auto.si_fueler_bolt, svg.si_fueler:hover .si_fueler_replay.si_fueler_bolt { animation:si_fueler_strike .77s ease-in-out }
+      .si_fueler_auto.si_fueler_fill, svg.si_fueler:hover .si_fueler_replay.si_fueler_fill { animation:si_fueler_charge .8s cubic-bezier(.35,0,.35,1) }
+      .si_fueler_auto.si_fueler_wave, svg.si_fueler:hover .si_fueler_replay.si_fueler_wave { animation:si_fueler_ripple .8s ease-in-out }
+      svg.si_fueler:hover .si_fueler_auto { transform:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fueler_scallops">
+      <path d="M12 1.5
+        C13.38 1.5 13.78 3.35 15.08 3.35
+        C15.74 3.35 16.43 3.12 17.12 3.19
+        C19.33 3.41 18.51 5.85 19.47 6.8
+        C20.23 7.55 21.79 7.52 22.06 8.87
+        C22.31 10.09 21.1 10.92 21.1 12
+        C21.1 13.08 22.31 13.91 22.06 15.13
+        C21.79 16.48 20.23 16.45 19.47 17.2
+        C18.51 18.15 19.33 20.59 17.12 20.81
+        C16.43 20.88 15.74 20.65 15.08 20.65
+        C13.78 20.65 13.38 22.5 12 22.5
+        C10.62 22.5 10.22 20.65 8.92 20.65
+        C8.26 20.65 7.57 20.88 6.88 20.81
+        C4.67 20.59 5.49 18.15 4.53 17.2
+        C3.77 16.45 2.21 16.48 1.94 15.13
+        C1.69 13.91 2.9 13.08 2.9 12
+        C2.9 10.92 1.69 10.09 1.94 8.87
+        C2.21 7.52 3.77 7.55 4.53 6.8
+        C5.49 5.85 4.67 3.41 6.88 3.19
+        C7.57 3.12 8.26 3.35 8.92 3.35
+        C10.22 3.35 10.62 1.5 12 1.5Z"/>
+    </clipPath>
+    <path id="si_fueler_socket" d="M12 6.45
+      C12.35 5.88 13.25 6.12 13.25 6.8V10.1
+      Q13.25 10.6 13.75 10.6H15.25
+      C15.78 10.6 16.1 11.19 15.82 11.64L12 17.55
+      C11.65 18.12 10.75 17.88 10.75 17.2V13.9
+      Q10.75 13.4 10.25 13.4H8.75
+      C8.22 13.4 7.9 12.81 8.18 12.36Z"/>
+    <clipPath id="si_fueler_window">
+      <use href="#si_fueler_socket"/>
+    </clipPath>
+  </defs>
+  <g class="si_fueler_auto si_fueler_seal">
+    <g class="si_fueler_replay si_fueler_seal">
+      <g clip-path="url(#si_fueler_scallops)">
+        <path fill="#09C9E3" d="M0 0H24V24H0Z"/>
+        <g class="si_fueler_auto si_fueler_wave">
+          <g class="si_fueler_replay si_fueler_wave">
+            <path fill="#00A6BE" d="M-2 18C.8 18 2.3 16.74 4.46 16.92
+              C7.3 17.16 7.53 19.72 12 19.72
+              C16.47 19.72 16.7 17.16 19.54 16.92
+              C21.7 16.74 23.2 18 26 18V27H-2Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_fueler_auto si_fueler_bolt">
+        <g class="si_fueler_replay si_fueler_bolt">
+          <use href="#si_fueler_socket" fill="#00788E" stroke="#00788E" stroke-width="1.7" stroke-linejoin="round"/>
+          <g clip-path="url(#si_fueler_window)">
+            <g class="si_fueler_auto si_fueler_fill">
+              <g class="si_fueler_replay si_fueler_fill">
+                <path fill="#FFC649" d="M5 3H19V21H5Z"/>
+                <path fill="#FFF5B4" d="M5 2.3L19 .3V3.4L5 5.4Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
