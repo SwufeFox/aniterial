@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gitcode" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="GitCode">
+  <style>
+    @keyframes si_gitcode_flow {
+      0% { opacity:0; stroke-dashoffset:103 }
+      5% { opacity:1 }
+      100% { opacity:1; stroke-dashoffset:0 }
+    }
+    @keyframes si_gitcode_spring {
+      0% { transform:rotate(19deg) scale(.78,.85) }
+      37% { transform:rotate(-6deg) scale(1.038,.94) }
+      59% { transform:rotate(2deg) scale(.971,1.056) }
+      75% { transform:rotate(-1.4deg) scale(1.029,.97) }
+      89% { transform:scale(.992,1.012) }
+      100% { transform:none }
+    }
+    @keyframes si_gitcode_commit {
+      0% { transform:scale(0) }
+      42% { transform:scale(1.11,1.16) }
+      68% { transform:scale(1.035,.88) }
+      85% { transform:scale(.98,1.04) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_gitcode_letter { --si_gitcode_action:si_gitcode_spring 740ms ease-in-out }
+      .si_gitcode_sweep { --si_gitcode_action:si_gitcode_flow 449ms cubic-bezier(.38,.04,.44,1) backwards }
+      .si_gitcode_stem { --si_gitcode_action:si_gitcode_flow 130ms ease-out 401ms backwards }
+      .si_gitcode_branch { --si_gitcode_action:si_gitcode_flow 151ms ease-in-out 477ms backwards }
+      .si_gitcode_base {
+        --si_gitcode_action:si_gitcode_commit 198ms ease-in-out 492ms backwards;
+        --si_gitcode_pivot:10.46px 8.08px
+      }
+      .si_gitcode_tip {
+        --si_gitcode_action:si_gitcode_commit 207ms ease-in-out 593ms backwards;
+        --si_gitcode_pivot:14.6px 8.61px
+      }
+      .si_gitcode_auto, svg.si_gitcode:hover .si_gitcode_auto > g {
+        transform-origin:var(--si_gitcode_pivot,12px 12px);
+        animation:var(--si_gitcode_action)
+      }
+      svg.si_gitcode:hover .si_gitcode_auto {
+        transform:none!important;
+        opacity:1!important;
+        stroke-dashoffset:0!important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gitcode_auto si_gitcode_letter">
+    <g>
+      <g fill="none" stroke="#FF365D" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="102 125">
+        <g class="si_gitcode_auto si_gitcode_sweep">
+          <g>
+            <path pathLength="100" stroke-width="3.35" d="M18.52 6.1C16.91 4.34 14.62 3.25 12.08 3.25C7.21 3.25 3.32 7.16 3.32 12S7.21 20.75 12.08 20.75C16.01 20.75 19.29 18.39 20.39 15.03C20.61 14.36 20.27 13.96 19.59 13.96H11.47"/>
+          </g>
+        </g>
+        <g class="si_gitcode_auto si_gitcode_stem">
+          <g><path pathLength="100" d="M11.47 13.96Q10.46 13.96 10.46 12.95V8.08"/></g>
+        </g>
+        <g class="si_gitcode_auto si_gitcode_branch">
+          <g><path pathLength="100" d="M10.46 12.27C10.46 9.92 14.6 11.26 14.6 8.61"/></g>
+        </g>
+      </g>
+      <g fill="#DF143B">
+        <g class="si_gitcode_auto si_gitcode_base">
+          <g><circle cx="10.46" cy="8.08" r="1.23"/></g>
+        </g>
+        <g class="si_gitcode_auto si_gitcode_tip">
+          <g><circle cx="14.6" cy="8.61" r="1.23"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
