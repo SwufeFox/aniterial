@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_formbricks" width="128" height="128" viewBox="0 0 24 24" fill="#0AC5A6">
+  <style>
+    .si_formbricks_foot { transform-origin:7px 22.5px; --si_formbricks_action:si_formbricks_set }
+    .si_formbricks_bar { transform-origin:12px 14.875px; --si_formbricks_action:si_formbricks_lay }
+    .si_formbricks_top { transform-origin:12px 7.25px; --si_formbricks_action:si_formbricks_cap }
+    .si_formbricks_lower { transform-origin:4px 14.875px; --si_formbricks_action:si_formbricks_press }
+    .si_formbricks_upper { transform-origin:4px 7.25px; --si_formbricks_action:si_formbricks_spring }
+    @keyframes si_formbricks_set {
+      0% { transform:translate(10px,-3.8px) rotate(-24deg) scale(.64,.7); animation-timing-function:ease-out }
+      10% { transform:translate(2.6px,-2.1px) rotate(-12deg) scale(.92,1.08); animation-timing-function:ease-in }
+      19% { transform:translateY(.3px) scale(1.26,.72) }
+      28% { transform:scale(.93,1.055) }
+      33%,51%,76%,100% { transform:none }
+      40% { transform:scale(1.14,.88) }
+      65% { transform:scale(1.08,.93) }
+    }
+    @keyframes si_formbricks_lay {
+      0%,12% { opacity:0; transform:translate(6px,-3.2px) rotate(7deg) scale(.55,.62) }
+      23% { opacity:1; transform:translate(3px,-2.3px) rotate(3deg) scale(.84,.9); animation-timing-function:ease-in }
+      38% { transform:translateY(.24px) scale(1.12,.76) }
+      47% { transform:translateY(-.23px) scale(.96,1.035) }
+      55%,80%,100% { transform:none }
+      63% { transform:translateY(.18px) scale(1.055,.89) }
+      71% { transform:scale(.98,1.025) }
+    }
+    @keyframes si_formbricks_cap {
+      0%,34% { opacity:0; transform:translate(-5.9px,-2.3px) scale(.54,.5) }
+      47% { opacity:1; transform:translate(-1.7px,-1.48px) scale(.88,.82) }
+      55% { transform:translate(-.5px,-.52px) scale(.99,1.035); animation-timing-function:ease-in }
+      61% { transform:translateY(.24px) scale(1.1,.78) }
+      73% { transform:translateY(-.39px) scale(.95,1.06) }
+      83% { transform:translateY(.1px) scale(1.03,.96) }
+      94%,100% { transform:none }
+    }
+    @keyframes si_formbricks_press {
+      0%,30% { transform:scale(.53,.38) }
+      42% { transform:scale(1.29,.88) }
+      52% { transform:scale(.91,1.06) }
+      61%,83%,100% { transform:none }
+      67% { transform:scale(1.13,.92) }
+    }
+    @keyframes si_formbricks_spring {
+      0%,53% { transform:scale(.48,.42) }
+      66% { transform:scale(1.3,.8) }
+      77% { transform:scale(.84,1) }
+      88% { transform:scale(1.08,.95) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_formbricks_load, svg.si_formbricks:hover .si_formbricks_replay {
+        animation:var(--si_formbricks_action) .8s cubic-bezier(.35,0,.26,1)
+      }
+      svg.si_formbricks:hover .si_formbricks_load { transform:none!important; opacity:1!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_formbricks_foot si_formbricks_load">
+    <g class="si_formbricks_foot si_formbricks_replay">
+      <path d="M4 16.75H10V19.5A3 3 0 0 1 4 19.5Z"/>
+    </g>
+  </g>
+  <g class="si_formbricks_bar si_formbricks_load">
+    <g class="si_formbricks_bar si_formbricks_replay">
+      <path d="M4 9.125H17.125A2.875 2.875 0 0 1 17.125 14.875H4Z"/>
+      <g class="si_formbricks_lower si_formbricks_load">
+        <g class="si_formbricks_lower si_formbricks_replay">
+          <path fill="#00968C" d="M4 12.2C6.13 12.2 7.81 13.14 8.65 14.875H4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_formbricks_top si_formbricks_load">
+    <g class="si_formbricks_top si_formbricks_replay">
+      <path d="M4 5.3C4 3.13 5.88 1.5 8.25 1.5H17.125A2.875 2.875 0 0 1 17.125 7.25H4Z"/>
+      <g class="si_formbricks_upper si_formbricks_load">
+        <g class="si_formbricks_upper si_formbricks_replay">
+          <path fill="#00968C" d="M4 5.3C5.93 5.3 7.47 5.96 8.45 7.25H4Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
