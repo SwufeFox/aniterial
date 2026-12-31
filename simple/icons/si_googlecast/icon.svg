@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googlecast" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googlecast_part { transform-origin: 2.5px 19.65px }
+      .si_googlecast_part.si_googlecast_display { transform-origin: 12px 12px }
+      .si_googlecast_part > g { transform-origin: inherit }
+      .si_googlecast_part, svg.si_googlecast:hover .si_googlecast_part > g {
+        animation: var(--si_googlecast_motion) 800ms cubic-bezier(.36,0,.25,1);
+      }
+      svg.si_googlecast:hover .si_googlecast_part {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dasharray: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_googlecast_send {
+        0%, 63%, 100% { transform: none }
+        10% { transform: translate(-.18px,.45px) scale(1.18,.66) }
+        22% { transform: scale(1.11,1.13) }
+        34% { transform: translate(-.08px,.14px) scale(.94,.91) }
+        48% { transform: scale(1.04,1.03) }
+      }
+      @keyframes si_googlecast_near {
+        0%, 12% { opacity: .58; stroke-dasharray: 36 200; stroke-dashoffset: -32; transform: none }
+        31% { opacity: 1; stroke-dasharray: 104 200; stroke-dashoffset: 2; transform: scale(1.095) }
+        46% { transform: scale(.96) }
+        59% { transform: scale(1.022) }
+        72%, 100% { opacity: 1; stroke-dasharray: 104 200; stroke-dashoffset: 2; transform: none }
+      }
+      @keyframes si_googlecast_far {
+        0%, 25% { opacity: .45; stroke-dasharray: 23 200; stroke-dashoffset: -38.5; transform: none }
+        46% { opacity: 1; stroke-dasharray: 104 200; stroke-dashoffset: 2; transform: scale(1.078) }
+        61% { transform: scale(.972) }
+        75% { transform: scale(1.016) }
+        89%, 100% { opacity: 1; stroke-dasharray: 104 200; stroke-dashoffset: 2; transform: none }
+      }
+      @keyframes si_googlecast_receive {
+        0%, 32%, 100% { transform: none }
+        43% { transform: translate(.32px,-.4px) scale(1.034,.965) }
+        56% { transform: translate(.5px,-1.12px) scale(.982,1.06) }
+        72% { transform: translate(-.08px,.22px) scale(1.028,.958) }
+        86% { transform: translate(.13px,-.18px) scale(.993,1.013) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googlecast_part si_googlecast_display" style="--si_googlecast_motion:si_googlecast_receive">
+    <g>
+      <path stroke="#1269EF" stroke-width="2.48" d="M2.74 6.84V6.6A2.01 2.01 0 0 1 4.75 4.59H19.25A2.01 2.01 0 0 1 21.26 6.6V17.4A2.01 2.01 0 0 1 19.25 19.41H15.1"/>
+      <path stroke="#309CFA" stroke-width="1.72" d="M2.36 7V6.6A2.39 2.39 0 0 1 4.75 4.21H19.25A2.39 2.39 0 0 1 21.64 6.6V16.64A2.39 2.39 0 0 1 19.25 19.03H14.95"/>
+    </g>
+  </g>
+  <g stroke="#2399FA" stroke-width="2">
+    <g class="si_googlecast_part" style="--si_googlecast_motion:si_googlecast_far">
+      <g><path pathLength="100" d="M2.5 11.2A8.45 8.45 0 0 1 10.95 19.65"/></g>
+    </g>
+    <g class="si_googlecast_part" style="--si_googlecast_motion:si_googlecast_near">
+      <g><path pathLength="100" d="M2.5 15.08A4.57 4.57 0 0 1 7.07 19.65"/></g>
+    </g>
+  </g>
+  <g class="si_googlecast_part" style="--si_googlecast_motion:si_googlecast_send">
+    <g><path fill="#2399FA" d="M1.5 18.23Q1.5 17.57 2.15 17.67C3.37 17.85 4.3 18.78 4.48 20Q4.58 20.65 3.92 20.65H2.18Q1.5 20.65 1.5 19.97Z"/></g>
+  </g>
+</svg>
