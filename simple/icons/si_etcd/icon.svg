@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_etcd" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_etcd_gear { --si_etcd_motion:si_etcd_turn 740ms cubic-bezier(.45,0,.22,1); --si_etcd_y:12px }
+    .si_etcd_disk { --si_etcd_motion:si_etcd_sync 310ms ease-in-out var(--si_etcd_delay) }
+    .si_etcd_play,.si_etcd_replay { transform-origin:12px var(--si_etcd_y) }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_etcd_play,svg.si_etcd:hover .si_etcd_replay { animation:var(--si_etcd_motion) }
+      svg.si_etcd:hover .si_etcd_play { transform:none!important; fill:inherit!important }
+    }
+    @keyframes si_etcd_turn {
+      0% { transform:rotate(0) scale(1) }
+      14% { transform:rotate(-10deg) scale(1.025,.97) }
+      57% { transform:rotate(81deg) scale(.98,1.012) }
+      75% { transform:rotate(69deg) scale(1.012,.987) }
+      90% { transform:rotate(73deg) scale(1) }
+      100% { transform:rotate(72deg) scale(1) }
+    }
+    @keyframes si_etcd_sync {
+      0%,100% { transform:scale(1) }
+      31% { transform:scale(.56,.61); fill:#319ee8 }
+      59% { transform:scale(1.035,.95); fill:#1ac99a }
+      82% { transform:scale(.94,.95) }
+    }
+  </style>
+  <defs>
+    <path id="si_etcd_tooth" d="M9.12 19.48 9.12 20.08Q9.58 20.24 9.58 20.72V20.98C9.58 21.89 10.16 22.5 11.08 22.56Q12 22.65 12.92 22.56C13.84 22.5 14.42 21.89 14.42 20.98V20.72Q14.42 20.24 14.88 20.08V19.48Z"/>
+    <g id="si_etcd_wheel">
+      <path fill-rule="evenodd" d="M12 3.42a8.58 8.58 0 1 0 0 17.16a8.58 8.58 0 1 0 0-17.16M12 5.52a6.48 6.48 0 1 0 0 12.96a6.48 6.48 0 1 0 0-12.96"/>
+      <use href="#si_etcd_tooth"/>
+      <use href="#si_etcd_tooth" transform="rotate(72 12 12)"/>
+      <use href="#si_etcd_tooth" transform="rotate(144 12 12)"/>
+      <use href="#si_etcd_tooth" transform="rotate(216 12 12)"/>
+      <use href="#si_etcd_tooth" transform="rotate(288 12 12)"/>
+    </g>
+  </defs>
+  <g class="si_etcd_gear">
+    <g transform="translate(0 -.06)" fill="#126ebc">
+      <g class="si_etcd_play"><g class="si_etcd_replay">
+        <use href="#si_etcd_wheel"/>
+      </g></g>
+    </g>
+    <g transform="translate(0 -.64)" fill="#379fe2">
+      <g class="si_etcd_play"><g class="si_etcd_replay">
+        <use href="#si_etcd_wheel"/>
+      </g></g>
+    </g>
+  </g>
+  <g class="si_etcd_disk" fill="#15bd91" style="--si_etcd_y:8.84px;--si_etcd_delay:270ms">
+    <g class="si_etcd_play"><g class="si_etcd_replay">
+      <ellipse cx="12" cy="8.84" rx="3.58" ry="1.16"/>
+    </g></g>
+  </g>
+  <g class="si_etcd_disk" fill="#0bb391" style="--si_etcd_y:11.93px;--si_etcd_delay:380ms">
+    <g class="si_etcd_play"><g class="si_etcd_replay">
+      <path d="M8.42 10.93Q8.42 10.56 8.79 10.72C10.49 11.59 13.51 11.59 15.21 10.72Q15.58 10.56 15.58 10.93V11.66C15.58 12.4 14 12.97 12 12.97S8.42 12.4 8.42 11.66Z"/>
+    </g></g>
+  </g>
+  <g class="si_etcd_disk" fill="#00a28c" style="--si_etcd_y:14.91px;--si_etcd_delay:490ms">
+    <g class="si_etcd_play"><g class="si_etcd_replay">
+      <path d="M8.42 13.91Q8.42 13.54 8.79 13.7C10.49 14.57 13.51 14.57 15.21 13.7Q15.58 13.54 15.58 13.91V14.64C15.58 15.38 14 15.95 12 15.95S8.42 15.38 8.42 14.64Z"/>
+    </g></g>
+  </g>
+</svg>
