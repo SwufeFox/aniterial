@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elgato" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_elgato_click {
+      0%, 94%, 100% { transform: none }
+      17% { transform: rotate(-5deg) scale(.925,1.035) }
+      36% { transform: rotate(4deg) scale(1.055,.945) }
+      60% { transform: rotate(-1.7deg) scale(.977,1.02) }
+      80% { transform: rotate(.6deg) scale(1.008,.995) }
+    }
+    @keyframes si_elgato_play {
+      0%, 93%, 100% { transform: none }
+      12% { transform: scale(1.018) }
+      29% { transform: scale(.855,.9) }
+      50% { transform: scale(1.024,1.012) }
+      72% { transform: scale(.982,.975) }
+    }
+    @keyframes si_elgato_capture {
+      0%, 100% { stroke-dashoffset: 44 }
+      16% { stroke-dashoffset: 68 }
+      56% { stroke-dashoffset: 8 }
+      78% { stroke-dashoffset: 50 }
+      91% { stroke-dashoffset: 42 }
+    }
+    @keyframes si_elgato_tip {
+      0%, 16%, 100% { transform: none }
+      36% { transform: rotate(14deg) scale(.72) }
+      57% { transform: rotate(-1deg) scale(1.015) }
+      74% { transform: rotate(5deg) scale(.91) }
+      91% { transform: rotate(-1deg) }
+    }
+    .si_elgato_shell { --si_elgato_action: si_elgato_click; transform-origin: 12px 12px }
+    .si_elgato_key { --si_elgato_action: si_elgato_play; transform-origin: 21px 14.35px }
+    .si_elgato_ring { --si_elgato_action: si_elgato_capture }
+    .si_elgato_return { --si_elgato_action: si_elgato_tip; transform-origin: 9.12px 16.48px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_elgato_auto, svg.si_elgato:hover .si_elgato_replay {
+        animation: var(--si_elgato_action) 800ms cubic-bezier(.35,0,.3,1)
+      }
+      svg.si_elgato:hover .si_elgato_auto { transform: none !important }
+      svg.si_elgato:hover .si_elgato_ring.si_elgato_auto { stroke-dashoffset: 44 !important }
+    }
+  </style>
+  <g class="si_elgato_shell si_elgato_auto">
+    <g class="si_elgato_shell si_elgato_replay">
+      <path d="M21 14.35A9.3 9.3 0 1 1 20.75 8.85" stroke="#1589fa" stroke-width="2.32"/>
+      <g class="si_elgato_ring si_elgato_auto" stroke-dasharray="100 110" stroke-dashoffset="44">
+        <g class="si_elgato_ring si_elgato_replay">
+          <path d="M21 14.35A9.3 9.3 0 1 1 20.75 8.85" pathLength="100" stroke="#4253e8" stroke-width="2.35"/>
+        </g>
+      </g>
+      <g class="si_elgato_key si_elgato_auto" stroke-width="2.08" stroke="#4253e8">
+        <g class="si_elgato_key si_elgato_replay">
+          <path d="M21 14.35 9.12 7.42V9.95" stroke="#1589fa"/>
+          <path d="M9.12 9.62V16.48"/>
+          <g class="si_elgato_return si_elgato_auto">
+            <g class="si_elgato_return si_elgato_replay">
+              <path d="M9.12 16.48 13.32 14.03"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

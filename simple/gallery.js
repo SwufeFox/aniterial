@@ -963,5 +963,6 @@ const simpleIcons = {
 "si_elementary":{"title":"elementary","slug":"elementary","hex":"64BAFF","source":"https://elementary.io/brand","group":5,"jelly":"Eye"},
 "si_elementor":{"title":"Elementor","slug":"elementor","hex":"92003B","source":"https://elementor.com/logos/","guidelines":"https://elementor.com/logos/","group":7,"jelly":"Mention"},
 "si_elevenlabs":{"title":"ElevenLabs","slug":"elevenlabs","hex":"000000","source":"https://elevenlabs.io/brand","guidelines":"https://elevenlabs.io/brand","group":8,"jelly":"Pause"},
-"si_eleventy":{"title":"Eleventy","slug":"eleventy","hex":"222222","source":"https://www.11ty.dev","aliases":{"aka":["11ty"]},"group":8,"jelly":"Prompt"}
+"si_eleventy":{"title":"Eleventy","slug":"eleventy","hex":"222222","source":"https://www.11ty.dev","aliases":{"aka":["11ty"]},"group":8,"jelly":"Prompt"},
+"si_elgato":{"title":"Elgato","slug":"elgato","hex":"101010","source":"https://www.elgato.com/en/media-room","group":8,"jelly":"Play"}
 }
