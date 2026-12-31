@@ -1640,5 +1640,6 @@ const simpleIcons = {
 "si_kitsu":{"title":"Kitsu","slug":"kitsu","hex":"FD755C","source":"https://kitsu.io","group":1,"jelly":"Play"},
 "si_kitty":{"title":"kitty","slug":"kitty","hex":"000000","source":"https://sw.kovidgoyal.net/kitty","license":{"type":"GPL-3.0-only"},"group":8,"jelly":"Terminal"},
 "si_kiwix":{"title":"Kiwix","slug":"kiwix","hex":"000000","source":"https://wiki.kiwix.org/wiki/Logo","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Knowledge"},
-"si_klarna":{"title":"Klarna","slug":"klarna","hex":"FFB3C7","source":"https://klarna.design","group":1,"jelly":"More"}
+"si_klarna":{"title":"Klarna","slug":"klarna","hex":"FFB3C7","source":"https://klarna.design","group":1,"jelly":"More"},
+"si_kleinanzeigen":{"title":"Kleinanzeigen","slug":"kleinanzeigen","hex":"1D4B00","source":"https://www.kleinanzeigen.de","aliases":{"aka":["eBay Kleinanzeigen"]},"group":4,"jelly":"Link"}
 }

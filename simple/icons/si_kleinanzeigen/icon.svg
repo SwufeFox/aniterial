@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kleinanzeigen" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="2.04" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kleinanzeigen_arch {
+        --si_kleinanzeigen_motion: si_kleinanzeigen_rise;
+        transform-origin: 3.7px 17.25px;
+      }
+      .si_kleinanzeigen_hook {
+        --si_kleinanzeigen_motion: si_kleinanzeigen_curl;
+        transform-origin: 11.58px 14.5px;
+      }
+      .si_kleinanzeigen_loop {
+        --si_kleinanzeigen_motion: si_kleinanzeigen_weave;
+        transform-origin: 3.7px 17.25px;
+      }
+      .si_kleinanzeigen_load { stroke-dasharray: 36 44 }
+      .si_kleinanzeigen_play { transform-origin: inherit }
+      .si_kleinanzeigen_load, svg.si_kleinanzeigen:hover .si_kleinanzeigen_play {
+        animation: var(--si_kleinanzeigen_motion) .8s cubic-bezier(.37,0,.28,1);
+      }
+      svg.si_kleinanzeigen:hover .si_kleinanzeigen_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_kleinanzeigen_rise {
+        0% { stroke-dashoffset: 21; transform: scale(1.09,.6) }
+        34% { stroke-dashoffset: 0; transform: scale(.97,1.048) }
+        50% { transform: scale(1.015,.98) }
+        66%,100% { transform: none }
+      }
+      @keyframes si_kleinanzeigen_curl {
+        0%,26% { opacity: 0; stroke-dashoffset: 36; transform: rotate(15deg) scale(.79,.72) }
+        29% { opacity: 1 }
+        62% { stroke-dashoffset: 0; transform: rotate(-3deg) scale(1.06,1.07) }
+        76% { transform: rotate(1.4deg) scale(.98,.96) }
+        91%,100% { transform: none }
+      }
+      @keyframes si_kleinanzeigen_weave {
+        0%,39% { opacity: 0; stroke-dashoffset: 36; transform: rotate(-9deg) scale(.76,.9) }
+        43% { opacity: 1 }
+        64% { stroke-dashoffset: 18; transform: rotate(2deg) scale(1.035,.96) }
+        81% { stroke-dashoffset: 0; transform: rotate(-1.6deg) scale(.998,1.025) }
+        91% { transform: rotate(.7deg) scale(1.004,.99) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kleinanzeigen_load si_kleinanzeigen_arch" stroke="#16943C">
+    <g class="si_kleinanzeigen_play">
+      <path d="M3.7 17.25V6.64C3.7 4.24 5.32 2.56 7.64 2.56S11.58 4.24 11.58 6.64V15.7"/>
+    </g>
+  </g>
+  <g class="si_kleinanzeigen_load si_kleinanzeigen_hook" stroke="#16943C">
+    <g class="si_kleinanzeigen_play">
+      <path d="M11.58 14.5V15.96C11.58 19.43 13.34 21.44 16.32 21.44C18.55 21.44 20.3 19.67 20.3 17.49C20.3 15.64 19 13.98 17.03 13.58"/>
+    </g>
+  </g>
+  <g class="si_kleinanzeigen_load si_kleinanzeigen_loop" stroke="#54BC23">
+    <g class="si_kleinanzeigen_play">
+      <path d="M3.7 17.25C3.7 19.77 5.39 21.44 7.64 21.44C9.12 21.44 10.03 20.8 11.08 19.75L16.55 14.28C17.52 13.31 17.97 12.37 17.97 11.17C17.97 8.96 16.2 7.25 13.99 7.25C13.1 7.25 12.32 7.51 11.58 8.04"/>
+    </g>
+  </g>
+</svg>
