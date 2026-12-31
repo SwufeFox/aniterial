@@ -17,6 +17,34 @@
       :is(.si_fontawesome_load,svg.si_fontawesome:hover .si_fontawesome_play) .si_fontawesome_ball {
         animation:si_fontawesome_bob 800ms ease-in-out
       }
+      @supports not (d: path("M0 0L1 1")) {
+        :is(.si_fontawesome_load,svg.si_fontawesome:hover .si_fontawesome_play) .si_fontawesome_sail {
+          animation:si_fontawesome_flutter 760ms ease-in-out
+        }
+        :is(.si_fontawesome_load,svg.si_fontawesome:hover .si_fontawesome_play) .si_fontawesome_cloth {
+          animation:none
+        }
+        :is(.si_fontawesome_load,svg.si_fontawesome:hover .si_fontawesome_play) .si_fontawesome_hem {
+          transform-origin:13px 16.5px;
+          animation:si_fontawesome_swell 800ms ease-in-out
+        }
+        @keyframes si_fontawesome_flutter {
+          0%,100% { transform:none }
+          16% { transform:scale(.84,1.045) skewY(6deg) }
+          36% { transform:scale(1.035,.96) skewY(-9.5deg) }
+          53% { transform:scale(.953,1.03) skewY(7.6deg) }
+          71% { transform:scale(1.018,.99) skewY(-4.1deg) }
+          86% { transform:scale(.993,1.006) skewY(1.6deg) }
+        }
+        @keyframes si_fontawesome_swell {
+          0%,5%,100% { transform:none }
+          21% { transform:translate(-1.9px,-.22px) skewY(-3.2deg) scale(1.24,1.05) }
+          40% { transform:translate(2.2px,-.44px) skewY(3.4deg) scale(1.25,.86) }
+          56% { transform:translate(-1.6px,.1px) skewY(-3.5deg) scale(1.18,1.15) }
+          73% { transform:translate(.95px,-.19px) skewY(2deg) scale(1.1,.94) }
+          87% { transform:translate(-.42px,.04px) skewY(-.8deg) scale(1.05,1.03) }
+        }
+      }
     }
     @keyframes si_fontawesome_stretch {
       0%,100% { transform:none }
