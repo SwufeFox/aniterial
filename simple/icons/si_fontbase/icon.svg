@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fontbase" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_fontbase_lift { --si_fontbase_motion: si_fontbase_spring; transform-origin: 12px 18.25px }
+    .si_fontbase_left { --si_fontbase_motion: si_fontbase_rise; transform-origin: 12px 7.9px }
+    .si_fontbase_right { --si_fontbase_motion: si_fontbase_fall; transform-origin: 12px 7.9px }
+    .si_fontbase_tab { --si_fontbase_motion: si_fontbase_flip; transform-origin: 7.9px 12px }
+    .si_fontbase_again { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_fontbase .si_fontbase_start,
+      svg.si_fontbase:hover .si_fontbase_again {
+        animation: var(--si_fontbase_motion) .8s cubic-bezier(.36,0,.26,1)
+      }
+      svg.si_fontbase:hover .si_fontbase_start { transform: none !important }
+    }
+    @keyframes si_fontbase_spring {
+      0%, 94%, 100% { transform: none }
+      21% { transform: translateY(-.65px) scale(1.05,.73) }
+      44% { transform: translateY(-2.35px) scale(.96,1.06) }
+      62% { transform: scale(1.035,.91) }
+      78% { transform: translateY(-.32px) scale(.99,1.025) }
+    }
+    @keyframes si_fontbase_rise {
+      0%, 6%, 85%, 100% { transform: none }
+      23% { transform: rotate(-19deg) }
+      42% { transform: rotate(5deg) }
+      57% { transform: rotate(-2deg) }
+      71% { transform: rotate(.8deg) }
+    }
+    @keyframes si_fontbase_fall {
+      0%, 8%, 91%, 100% { transform: none }
+      27% { transform: rotate(23deg) }
+      47% { transform: rotate(-5deg) }
+      61% { transform: rotate(1.4deg) }
+      76% { transform: rotate(-1deg) }
+    }
+    @keyframes si_fontbase_flip {
+      0%, 100% { transform: none }
+      20%, 38% { transform: rotate(88deg) scale(.46) }
+      55% { transform: rotate(24deg) scale(.92) }
+      69% { transform: rotate(-1deg) scale(1.025) }
+      82% { transform: rotate(8deg) scale(.97) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fontbase_start si_fontbase_lift" fill="none" stroke="#722CF4" stroke-width="4.4" stroke-linecap="round">
+    <g class="si_fontbase_again">
+      <g class="si_fontbase_start si_fontbase_right">
+        <g class="si_fontbase_again">
+          <path d="M12 7.9 20.2 16.1"/>
+        </g>
+      </g>
+      <g class="si_fontbase_start si_fontbase_left">
+        <g class="si_fontbase_again">
+          <g class="si_fontbase_start si_fontbase_tab">
+            <g class="si_fontbase_again">
+              <path stroke-width="4" d="M7.9 12 12 16.1"/>
+            </g>
+          </g>
+          <path stroke="#9950FF" d="M3.8 16.1 12 7.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
