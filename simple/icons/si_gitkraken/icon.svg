@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gitkraken" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_gitkraken_split {
+      0% { stroke-dashoffset: 17.2; opacity: 0 }
+      4% { opacity: 1 }
+      100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_gitkraken_launch {
+      0% { transform: scale(.8) }
+      24% { transform: scale(1.2,.75) }
+      50% { transform: scale(.89,1.18) }
+      74% { transform: scale(1.06,.94) }
+      100% { transform: none }
+    }
+    @keyframes si_gitkraken_commit {
+      0% { transform: translateY(.45px) scale(.26,.15); opacity: 0 }
+      12% { opacity: 1 }
+      34% { transform: translateY(-.23px) scale(1.06,1.2) }
+      57% { transform: translateY(.12px) scale(1.1,.88) }
+      79% { transform: scale(.96,1.05) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gitkraken_part, svg.si_gitkraken:hover .si_gitkraken_part > * {
+        transform-origin: var(--si_gitkraken_pivot, 12px 16.75px);
+        animation: var(--si_gitkraken_play) cubic-bezier(.38,.06,.52,1) backwards;
+      }
+      svg.si_gitkraken:hover .si_gitkraken_part {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#119489" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="17 48">
+    <g class="si_gitkraken_part" style="--si_gitkraken_play:si_gitkraken_split 335ms 50ms">
+      <path d="M12 19.75V4"/>
+    </g>
+    <g class="si_gitkraken_part" style="--si_gitkraken_play:si_gitkraken_split 340ms 155ms">
+      <path d="M12 16.75Q12 14.5 9.7 14.5H8.5A4 4 0 0 1 4.5 10.5V7.5"/>
+    </g>
+    <g class="si_gitkraken_part" style="--si_gitkraken_play:si_gitkraken_split 340ms 235ms">
+      <path d="M12 16.75Q12 14.5 14.3 14.5H15.5A4 4 0 0 0 19.5 10.5V7.5"/>
+    </g>
+  </g>
+  <g fill="#1DC99B">
+    <g class="si_gitkraken_part" style="--si_gitkraken_pivot:12px 19.75px;--si_gitkraken_play:si_gitkraken_launch 380ms">
+      <circle cx="12" cy="19.75" r="2.75"/>
+    </g>
+    <g class="si_gitkraken_part" style="--si_gitkraken_pivot:12px 4px;--si_gitkraken_play:si_gitkraken_commit 310ms 316ms">
+      <circle cx="12" cy="4" r="2.5"/>
+    </g>
+    <g class="si_gitkraken_part" style="--si_gitkraken_pivot:4.5px 7.5px;--si_gitkraken_play:si_gitkraken_commit 310ms 410ms">
+      <circle cx="4.5" cy="7.5" r="2.5"/>
+    </g>
+    <g class="si_gitkraken_part" style="--si_gitkraken_pivot:19.5px 7.5px;--si_gitkraken_play:si_gitkraken_commit 310ms 490ms">
+      <circle cx="19.5" cy="7.5" r="2.5"/>
+    </g>
+  </g>
+</svg>
