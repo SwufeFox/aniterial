@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_homeadvisor">
+  <style>
+    .si_homeadvisor_roof { --si_homeadvisor_move: si_homeadvisor_lift; transform-origin: 12px 11px }
+    .si_homeadvisor_home { --si_homeadvisor_move: si_homeadvisor_answer; transform-origin: 10px 17.6px }
+    .si_homeadvisor_tail { --si_homeadvisor_move: si_homeadvisor_flick; transform-origin: 15.7px 17.6px }
+    .si_homeadvisor_note { --si_homeadvisor_move: si_homeadvisor_speak; transform-origin: 7px 15px }
+    .si_homeadvisor_part > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_homeadvisor_part, svg.si_homeadvisor:hover .si_homeadvisor_part > g {
+        animation: var(--si_homeadvisor_move) .8s cubic-bezier(.38,0,.28,1)
+      }
+      svg.si_homeadvisor:hover .si_homeadvisor_part { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+    @keyframes si_homeadvisor_lift {
+      0%,100% { transform: none }
+      15% { transform: translateY(.55px) scale(1.04,.85) }
+      34% { transform: translateY(-2px) rotate(-3deg) scale(.965,1.01) }
+      46% { transform: translateY(-1.38px) rotate(1.7deg) scale(1,.99) }
+      61% { transform: translateY(.34px) scale(1.045,.9) }
+      76% { transform: translateY(-.56px) rotate(-.8deg) scale(.985,1.02) }
+      89% { transform: translateY(.08px) scale(1.01,.98) }
+    }
+    @keyframes si_homeadvisor_answer {
+      0%,100% { transform: none }
+      15% { transform: scale(1.05,.79) }
+      34% { transform: translateY(-.25px) scale(.965,1.04) }
+      46% { transform: translateY(-.35px) scale(.97,1.09) }
+      61% { transform: scale(1.075,.866) }
+      76% { transform: scale(.98,1.04) }
+      89% { transform: scale(1.01,.978) }
+    }
+    @keyframes si_homeadvisor_flick {
+      0%,100% { transform: none }
+      25% { transform: skewX(-24deg) scale(.85,.38) }
+      49% { transform: skewX(13deg) scale(1.05,1.32) }
+      68% { transform: skewX(-9deg) scale(.96,.79) }
+      84% { transform: skewX(4deg) scale(1,1.09) }
+    }
+    @keyframes si_homeadvisor_speak {
+      0%,65%,100% { stroke-dashoffset: 0 }
+      25% { stroke-dashoffset: 9.5 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_homeadvisor_part si_homeadvisor_roof">
+    <g>
+      <path fill="#FF911F" d="M9.04 3.25H14.96Q15.86 3.25 16.5 3.89L22.35 9.74C22.85 10.24 22.51 11 21.8 11H15.8Q15.22 11 14.81 10.59L9.97 5.75Q9.42 5.2 8.87 5.75L4.03 10.59Q3.62 11 3.04 11H2.2C1.49 11 1.15 10.24 1.65 9.74L7.5 3.89Q8.14 3.25 9.04 3.25Z"/>
+    </g>
+  </g>
+  <g class="si_homeadvisor_part si_homeadvisor_home" fill="#FA7416">
+    <g>
+      <g class="si_homeadvisor_part si_homeadvisor_tail">
+        <g>
+          <path d="M10.4 16.55H15.8V20.72C15.8 21.27 15.24 21.49 14.85 21.1Z"/>
+        </g>
+      </g>
+      <path d="M4.85 12.76Q4.85 11.97 5.41 11.41L8.64 8.18Q9.42 7.4 10.2 8.18L14.22 12.2Q14.62 12.6 15.2 12.6H18.28Q19.15 12.6 19.15 13.47V15.73Q19.15 17.6 17.28 17.6H6.72Q4.85 17.6 4.85 15.73Z"/>
+      <g class="si_homeadvisor_part si_homeadvisor_note">
+        <g>
+          <path d="M7 15H17" fill="none" stroke="#FFCF87" stroke-width="1.45" stroke-linecap="round" stroke-dasharray="10.2 20"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
