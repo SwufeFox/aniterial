@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kx" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kx_stem { --si_kx_motion: si_kx_brace; transform-origin: 2.9px 12px }
+      .si_kx_elbow { --si_kx_motion: si_kx_fold; transform-origin: 7.2px 12px }
+      .si_kx_up { --si_kx_motion: si_kx_rise; transform-origin: 14.5px 15.75px }
+      .si_kx_down { --si_kx_motion: si_kx_cross; transform-origin: 14.5px 8.25px }
+      .si_kx_load, svg.si_kx:hover .si_kx_replay {
+        animation: var(--si_kx_motion) 800ms cubic-bezier(.3,0,.25,1);
+      }
+      svg.si_kx:hover .si_kx_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_kx_brace {
+        0% { transform: scale(1.12,.34) }
+        14% { transform: scale(.93,1.13) }
+        23% { transform: translateX(-.42px) scale(1.13,.89) }
+        36% { transform: scale(.96,1.05) }
+        49% { transform: scale(1.02,.98) }
+        63%,100% { transform: none }
+      }
+      @keyframes si_kx_fold {
+        0%,5% { opacity: 0; stroke-dashoffset: 10.5; transform: translateX(.65px) scale(.9,1.1) }
+        8% { opacity: 1 }
+        20% { stroke-dashoffset: 5.75; transform: scale(1.04,.94) }
+        34% { stroke-dashoffset: 0; transform: translateX(.13px) scale(.93,1.11) }
+        47% { transform: scale(1.025,.96) }
+        60% { transform: scale(.99,1.02) }
+        73%,100% { transform: none }
+      }
+      @keyframes si_kx_rise {
+        0%,28% { opacity: 0; stroke-dashoffset: 10.5; transform: scale(.88) }
+        31% { opacity: 1 }
+        51% { stroke-dashoffset: 0; transform: scale(1.067) }
+        62% { transform: scale(.96) }
+        75% { transform: scale(1.018) }
+        90%,100% { transform: none }
+      }
+      @keyframes si_kx_cross {
+        0%,41% { opacity: 0; stroke-dashoffset: 10.5; transform: scale(.87) }
+        44% { opacity: 1 }
+        65% { stroke-dashoffset: 0; transform: scale(1.075) }
+        76% { transform: scale(.951) }
+        87% { transform: scale(1.02) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g stroke="#515CF0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_kx_stem si_kx_load">
+      <g class="si_kx_stem si_kx_replay">
+        <path d="M2.9 8.25V15.75"/>
+      </g>
+    </g>
+    <g class="si_kx_elbow si_kx_load" stroke="#8778FA" stroke-dasharray="10.5 24">
+      <g class="si_kx_elbow si_kx_replay">
+        <path d="M10.05 8.25 7.2 12l2.85 3.75"/>
+      </g>
+    </g>
+    <g class="si_kx_up si_kx_load" stroke-dasharray="10.5 24">
+      <g class="si_kx_up si_kx_replay">
+        <path d="M14.5 15.75 21.1 8.25"/>
+      </g>
+    </g>
+    <g class="si_kx_down si_kx_load" stroke="#8778FA" stroke-dasharray="10.5 24">
+      <g class="si_kx_down si_kx_replay">
+        <path d="M14.5 8.25 21.1 15.75"/>
+      </g>
+    </g>
+  </g>
+</svg>
