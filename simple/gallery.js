@@ -1619,5 +1619,6 @@ const simpleIcons = {
 "si_keploy":{"title":"Keploy","slug":"keploy","hex":"FF914D","source":"https://keploy.io/docs","group":2,"jelly":"Bolt"},
 "si_keras":{"title":"Keras","slug":"keras","hex":"D00000","source":"https://keras.io","group":1,"jelly":"Stop"},
 "si_keybase":{"title":"Keybase","slug":"keybase","hex":"33A0FF","source":"https://github.com/keybase/client/tree/a144e0ce38ee9e495cc5acbcd4ef859f5534d820/media/logos","group":5,"jelly":"Key"},
-"si_keycdn":{"title":"KeyCDN","slug":"keycdn","hex":"047AED","source":"https://www.keycdn.com/logos","group":5,"jelly":"Lock"}
+"si_keycdn":{"title":"KeyCDN","slug":"keycdn","hex":"047AED","source":"https://www.keycdn.com/logos","group":5,"jelly":"Lock"},
+"si_keycloak":{"title":"Keycloak","slug":"keycloak","hex":"4D4D4D","source":"https://github.com/keycloak/keycloak-misc/blob/dee033f2d6d6b5c3a6ce8eb84e285f7e5626dbf6/logo/icon-black.svg","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":8,"jelly":"Gem"}
 }
