@@ -1561,5 +1561,6 @@ const simpleIcons = {
 "si_jirasoftware":{"title":"Jira Software","slug":"jirasoftware","hex":"0052CC","source":"https://www.atlassian.com/company/news/press-kit","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Gem"},
 "si_jitpack":{"title":"JitPack","slug":"jitpack","hex":"000000","source":"https://docs.jitpack.io","group":8,"jelly":"Rocket"},
 "si_jitsi":{"title":"Jitsi","slug":"jitsi","hex":"97979A","source":"https://github.com/jitsi/jitsi-meet/blob/767101497c9a52abf8cef7893e8d6e7e4283bbfc/images/watermark.svg","group":8,"jelly":"Link"},
-"si_johndeere":{"title":"John Deere","slug":"johndeere","hex":"367C2B","source":"https://en.wikipedia.org/wiki/File:John_Deere_logo.svg","guidelines":"https://johndeere.widencollective.com/portals/arrshkzc/MyPortalFeb23,2021","group":4,"jelly":"Approval"}
+"si_johndeere":{"title":"John Deere","slug":"johndeere","hex":"367C2B","source":"https://en.wikipedia.org/wiki/File:John_Deere_logo.svg","guidelines":"https://johndeere.widencollective.com/portals/arrshkzc/MyPortalFeb23,2021","group":4,"jelly":"Approval"},
+"si_joomla":{"title":"Joomla","slug":"joomla","hex":"5091CD","source":"https://docs.joomla.org/Joomla:Brand_Identity_Elements/Official_Logo","guidelines":"https://docs.joomla.org/Joomla:Brand_Identity_Elements","group":5,"jelly":"Workspace"}
 }
