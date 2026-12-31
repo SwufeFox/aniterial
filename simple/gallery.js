@@ -1669,5 +1669,6 @@ const simpleIcons = {
 "si_krita":{"title":"Krita","slug":"krita","hex":"3BABFF","source":"https://krita.org/en/about/press/","group":5,"jelly":"Edit"},
 "si_ktm":{"title":"KTM","slug":"ktm","hex":"FF6600","source":"https://ktm.com","group":2,"jelly":"Bolt"},
 "si_ktor":{"title":"Ktor","slug":"ktor","hex":"087CFA","source":"https://www.jetbrains.com/company/brand/#logos-and-icons-product-icons","guidelines":"https://www.jetbrains.com/company/brand/#brand-guidelines","group":5,"jelly":"Gem"},
-"si_kubespray":{"title":"Kubespray","slug":"kubespray","hex":"3D647F","source":"https://github.com/kubernetes-sigs/kubespray/blob/1b2e66cd305d1349daed85c8e356a5a8de5cc1f3/logo/logo-dark.svg","group":5,"jelly":"Workflow"}
+"si_kubespray":{"title":"Kubespray","slug":"kubespray","hex":"3D647F","source":"https://github.com/kubernetes-sigs/kubespray/blob/1b2e66cd305d1349daed85c8e356a5a8de5cc1f3/logo/logo-dark.svg","group":5,"jelly":"Workflow"},
+"si_kubuntu":{"title":"Kubuntu","slug":"kubuntu","hex":"0079C1","source":"https://kubuntu.org","group":5,"jelly":"Settings"}
 }
