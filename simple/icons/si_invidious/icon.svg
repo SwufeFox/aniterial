@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_invidious" width="128" height="128" viewBox="0 0 24 24" fill="#5F7FA3">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_invidious_ring { --si_invidious_action: si_invidious_buffer; transform-origin: 12px 12px }
+      .si_invidious_mark { --si_invidious_action: si_invidious_spring; transform-origin: 12px 17.6px }
+      .si_invidious_dot { --si_invidious_action: si_invidious_seek; transform-origin: 12px 12px }
+      svg.si_invidious > g > g { transform-origin: inherit }
+      svg.si_invidious > g, svg.si_invidious:hover > g > g {
+        animation: var(--si_invidious_action) .8s ease-in-out;
+      }
+      svg.si_invidious:hover > g { transform: none !important; stroke-dasharray: none !important }
+      @keyframes si_invidious_buffer {
+        0% { stroke-dasharray: 44.9 65; animation-timing-function: cubic-bezier(.4,0,.68,.81) }
+        36% { stroke-dasharray: 61.6 65; transform: scale(1) }
+        49% { transform: scale(1.056) }
+        70% { transform: scale(.993) }
+        92%, 100% { stroke-dasharray: 61.6 65; transform: scale(1) }
+      }
+      @keyframes si_invidious_spring {
+        0% { transform: scale(.92,.91) }
+        29% { transform: scale(1.064,.79) }
+        51% { transform: scale(.964,1.035) }
+        69% { transform: scale(1.027,.931) }
+        85% { transform: scale(.99,1.012) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_invidious_seek {
+        0% { transform: rotate(-97deg); animation-timing-function: cubic-bezier(.4,0,.68,.81) }
+        36% { transform: rotate(0deg); animation-timing-function: ease-out }
+        49% { transform: rotate(17deg) }
+        69% { transform: rotate(-6deg) }
+        85% { transform: rotate(2deg) }
+        100% { transform: rotate(0deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_invidious_ring">
+    <g>
+      <circle cx="12" cy="12" r="9.78" transform="rotate(-96 12 12)" fill="none" stroke="#5F7FA3" stroke-width="1.44" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_invidious_mark">
+    <g>
+      <path d="M7.45 16.26h.41l2.19-6.74c.21-.66.64-.97 1.23-.97.57 0 .97.27 1.29.85l4.49 7.15c.35.57.06 1.05-.59 1.05h-1.53c-.58 0-.88-.23-1.13-.72l-2.79-5.42q-.14-.27-.23.02l-1.44 4.78h.26a.67.67 0 0 1 0 1.34H7.45a.67.67 0 0 1 0-1.34Z"/>
+    </g>
+  </g>
+  <g class="si_invidious_dot">
+    <g>
+      <circle cx="11.3" cy="5.67" r="1.32" fill="#00B6F0"/>
+    </g>
+  </g>
+</svg>
