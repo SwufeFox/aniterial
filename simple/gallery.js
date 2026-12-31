@@ -1642,5 +1642,6 @@ const simpleIcons = {
 "si_kiwix":{"title":"Kiwix","slug":"kiwix","hex":"000000","source":"https://wiki.kiwix.org/wiki/Logo","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Knowledge"},
 "si_klarna":{"title":"Klarna","slug":"klarna","hex":"FFB3C7","source":"https://klarna.design","group":1,"jelly":"More"},
 "si_kleinanzeigen":{"title":"Kleinanzeigen","slug":"kleinanzeigen","hex":"1D4B00","source":"https://www.kleinanzeigen.de","aliases":{"aka":["eBay Kleinanzeigen"]},"group":4,"jelly":"Link"},
-"si_klm":{"title":"KLM","slug":"klm","hex":"00A1DE","source":"https://www.klm.com","group":5,"jelly":"Users"}
+"si_klm":{"title":"KLM","slug":"klm","hex":"00A1DE","source":"https://www.klm.com","group":5,"jelly":"Users"},
+"si_klook":{"title":"Klook","slug":"klook","hex":"FF5722","source":"https://www.klook.com/en-GB/newsroom/","group":2,"jelly":"Location"}
 }

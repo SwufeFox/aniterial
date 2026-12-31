@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_klook" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_klook_tile { transform-origin: 12px 22.5px; }
+      .si_klook_pin { transform-origin: 12px 19.7px; }
+      .si_klook_stem, .si_klook_arms { transform-origin: 12px 10.6px; }
+      .si_klook_auto.si_klook_tile, svg.si_klook:hover .si_klook_replay.si_klook_tile {
+        animation: si_klook_land 740ms ease-in-out;
+      }
+      .si_klook_auto.si_klook_pin, svg.si_klook:hover .si_klook_replay.si_klook_pin {
+        animation: si_klook_drop 760ms ease-in-out;
+      }
+      .si_klook_auto.si_klook_stem, svg.si_klook:hover .si_klook_replay.si_klook_stem {
+        animation: si_klook_spring 760ms ease-in-out;
+      }
+      .si_klook_auto.si_klook_arms, svg.si_klook:hover .si_klook_replay.si_klook_arms {
+        animation: si_klook_spring 760ms 40ms ease-in-out;
+      }
+      svg.si_klook:hover .si_klook_auto { transform: none !important; }
+      @keyframes si_klook_land {
+        0%, 40%, 100% { transform: scale(1); }
+        49% { transform: scale(1.055,.957); }
+        65% { transform: scale(.987,1.012); }
+        79% { transform: scale(1.014,.989); }
+      }
+      @keyframes si_klook_drop {
+        0%, 100% { transform: translateY(0) scale(1); }
+        8% { transform: translateY(.2px) scale(1.05,.91); }
+        25% { transform: translateY(-5.25px) scale(.89,.73); animation-timing-function: ease-in; }
+        40% { transform: translateY(.35px) scale(.94,1.08); animation-timing-function: ease-out; }
+        47% { transform: translateY(.95px) scale(1.16,.77); }
+        63% { transform: translateY(-.78px) scale(.974,1.024); }
+        77% { transform: translateY(.23px) scale(1.042,.945); }
+        90% { transform: translateY(-.12px) scale(.993,1.012); }
+      }
+      @keyframes si_klook_spring {
+        0%, 9%, 100% { transform: translateY(0) scaleY(1); }
+        25% { transform: translateY(.55px) scaleY(.95); }
+        41% { transform: translateY(-.55px) scaleY(.96); }
+        53% { transform: translateY(.85px) scaleY(.82); }
+        68% { transform: translateY(-.28px) scaleY(1.07); }
+        82% { transform: translateY(.16px) scaleY(.965); }
+      }
+    }
+  </style>
+  <g class="si_klook_auto si_klook_tile">
+    <g class="si_klook_replay si_klook_tile">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.55" fill="#ff5722"/>
+    </g>
+  </g>
+  <g class="si_klook_auto si_klook_pin">
+    <g class="si_klook_replay si_klook_pin" fill="#f74430">
+      <path fill="#fff" d="M12 4.3C7.88 4.3 4.85 6.68 4.85 10.13C4.85 12.88 8.01 16.81 10.65 19.13C11.44 19.89 12.56 19.89 13.35 19.13C15.99 16.81 19.15 12.88 19.15 10.13C19.15 6.68 16.12 4.3 12 4.3Z"/>
+      <g class="si_klook_auto si_klook_stem">
+        <g class="si_klook_replay si_klook_stem">
+          <path d="M8.64 7.04C9.56 7.04 10.18 7.76 10.18 8.63V12.57C10.18 13.44 9.56 14.16 8.64 14.16Q8.2 14.16 8.2 13.71V7.49Q8.2 7.04 8.64 7.04Z"/>
+        </g>
+      </g>
+      <g class="si_klook_auto si_klook_arms">
+        <g class="si_klook_replay si_klook_arms">
+          <path d="M11.97 10.01L14.77 7.22C15.09 6.9 15.39 6.96 15.6 7.31C15.99 7.98 15.88 8.74 15.3 9.32L14.02 10.6L15.3 11.88C15.88 12.46 15.99 13.22 15.6 13.89C15.39 14.24 15.09 14.3 14.77 13.98L11.97 11.19Q11.38 10.6 11.97 10.01Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
