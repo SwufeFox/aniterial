@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_groupme" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_groupme_message {
+      0%,100% { transform: none }
+      16% { transform: translateY(1.55px) scale(1.04,.8) }
+      36% { transform: translateY(-.48px) scale(.93,1.035) }
+      54% { transform: translateY(.64px) scale(1.055,.92) }
+      73% { transform: translateY(-.18px) scale(.982,1.02) }
+      88% { transform: translateY(.06px) scale(1.006,.993) }
+    }
+    @keyframes si_groupme_tail {
+      0%,100% { transform: none }
+      24% { transform: scaleY(.87) }
+      45% { transform: scaleY(1.073) }
+      62% { transform: scaleY(.93) }
+      78% { transform: scaleY(1.033) }
+      90% { transform: scaleY(.989) }
+    }
+    @keyframes si_groupme_snap {
+      0%,100% { transform: none }
+      21% { transform: translate(-.6px,-3px) scale(.55,.8) }
+      45% { transform: translate(.24px,.24px) scale(1.115,.98) }
+      62% { transform: translate(-.13px,-.42px) scale(.91,1.05) }
+      79% { transform: translateY(.1px) scale(1.035,.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_groupme_body, svg.si_groupme:hover .si_groupme_body > g {
+        transform-origin: 12px 12px;
+        animation: si_groupme_message .74s ease-in-out;
+      }
+      .si_groupme_base, svg.si_groupme:hover .si_groupme_base > path {
+        transform-origin: 12px 12px;
+        animation: si_groupme_tail .8s ease-in-out;
+      }
+      .si_groupme_bar, svg.si_groupme:hover .si_groupme_bar > path {
+        transform-origin: 12px 8.25px;
+        animation: si_groupme_snap .66s ease-in-out var(--si_groupme_delay,0ms);
+      }
+      svg.si_groupme:hover .si_groupme_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_groupme_body si_groupme_auto">
+    <g>
+      <g class="si_groupme_base si_groupme_auto">
+        <path fill="#0089e6" d="M2.08 12H21.92C21.71 17.58 19.01 20.03 14.97 20.16C13.97 20.19 13.86 20.71 12.77 22.02Q12 22.98 11.23 22.02C10.14 20.71 10.03 20.19 9.03 20.16C4.99 20.03 2.29 17.58 2.08 12Z"/>
+      </g>
+      <path fill="#08aaf0" d="M12 1.5C19.72 1.5 22 3.54 22 10.52C22 17.29 19.46 19.37 12 19.37C4.54 19.37 2 17.29 2 10.52C2 3.54 4.28 1.5 12 1.5Z"/>
+      <g stroke="#fff" stroke-width="2.25" stroke-linecap="round">
+        <g class="si_groupme_bar si_groupme_auto">
+          <path d="M7.12 8.25H16.88"/>
+        </g>
+        <g transform="rotate(90 12 10.5)" style="--si_groupme_delay:35ms">
+          <g class="si_groupme_bar si_groupme_auto">
+            <path d="M7.12 8.25H16.88"/>
+          </g>
+        </g>
+        <g transform="rotate(180 12 10.5)" style="--si_groupme_delay:70ms">
+          <g class="si_groupme_bar si_groupme_auto">
+            <path d="M7.12 8.25H16.88"/>
+          </g>
+        </g>
+        <g transform="rotate(270 12 10.5)" style="--si_groupme_delay:105ms">
+          <g class="si_groupme_bar si_groupme_auto">
+            <path d="M7.12 8.25H16.88"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

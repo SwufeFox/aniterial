@@ -1306,5 +1306,6 @@ const simpleIcons = {
 "si_greptimedb":{"title":"GreptimeDB","slug":"greptimedb","hex":"8322FF","source":"https://github.com/GreptimeTeam/greptimedb-grafana-datasource/blob/ead7c1dd1a589c313fb9e3635bd0a9fee93ee795/src/img/greptimedb_logo.svg","group":6,"jelly":"Model"},
 "si_griddotai":{"title":"Grid.ai","slug":"griddotai","hex":"78FF96","source":"https://github.com/gridai/logos/blob/1e12c83b77abdc22a41566cab232f4db40223895/GridAI-icons/icon-white-48.svg","group":4,"jelly":"Plan"},
 "si_gridsome":{"title":"Gridsome","slug":"gridsome","hex":"00A672","source":"https://gridsome.org/logo/","group":4,"jelly":"Restore"},
-"si_grocy":{"title":"Grocy","slug":"grocy","hex":"337AB7","source":"https://github.com/grocy/grocy/blob/9e1020b7f8994e2d3e3e890da64ceba9903b2fb2/public/img/icon.svg","group":5,"jelly":"Cart"}
+"si_grocy":{"title":"Grocy","slug":"grocy","hex":"337AB7","source":"https://github.com/grocy/grocy/blob/9e1020b7f8994e2d3e3e890da64ceba9903b2fb2/public/img/icon.svg","group":5,"jelly":"Cart"},
+"si_groupme":{"title":"GroupMe","slug":"groupme","hex":"00AFF0","source":"https://groupme.com","group":5,"jelly":"Reply"}
 }
