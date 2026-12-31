@@ -1054,5 +1054,6 @@ const simpleIcons = {
 "si_fedora":{"title":"Fedora","slug":"fedora","hex":"51A2DA","source":"https://docs.fedoraproject.org/en-US/project/brand/","guidelines":"https://fedoraproject.org/wiki/Legal:Trademark_guidelines","license":{"type":"custom","url":"https://docs.fedoraproject.org/en-US/project/brand/"},"group":5,"jelly":"Link"},
 "si_feedly":{"title":"Feedly","slug":"feedly","hex":"2BB24C","source":"https://blog.feedly.com","group":4,"jelly":"Plan"},
 "si_ferrari":{"title":"Ferrari","slug":"ferrari","hex":"D40000","source":"https://www.ferrari.com","group":1,"jelly":"Checkpoint"},
-"si_ferrarinv":{"title":"Ferrari N.V.","slug":"ferrarinv","hex":"EB2E2C","source":"https://corporate.ferrari.com","group":1,"jelly":"Voice"}
+"si_ferrarinv":{"title":"Ferrari N.V.","slug":"ferrarinv","hex":"EB2E2C","source":"https://corporate.ferrari.com","group":1,"jelly":"Voice"},
+"si_ferretdb":{"title":"FerretDB","slug":"ferretdb","hex":"042133","source":"https://github.com/FerretDB/FerretDB/blob/1176606075dfe52225ce0cd1bbd0cd06128f8599/website/static/img/logo.svg","group":5,"jelly":"Database"}
 }

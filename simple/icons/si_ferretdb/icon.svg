@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ferretdb" width="128" height="128" viewBox="0 0 24 24" fill="#06baca">
+  <style>
+    .si_ferretdb_lid { --si_ferretdb_action: si_ferretdb_press; transform-origin: 12px 5.05px }
+    .si_ferretdb_middle { --si_ferretdb_action: si_ferretdb_write; transform-origin: 12px 12.4px }
+    .si_ferretdb_base { --si_ferretdb_action: si_ferretdb_save; transform-origin: 12px 12.4px }
+    .si_ferretdb_first { --si_ferretdb_action: si_ferretdb_turn; transform-origin: 12px 13px }
+    .si_ferretdb_last { --si_ferretdb_action: si_ferretdb_turn; --si_ferretdb_delay: 120ms; transform-origin: 12px 13px }
+    .si_ferretdb_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ferretdb_auto, svg.si_ferretdb:hover .si_ferretdb_replay {
+        animation: var(--si_ferretdb_action) var(--si_ferretdb_time, 740ms) cubic-bezier(.38,0,.22,1) var(--si_ferretdb_delay, 0ms);
+      }
+      .si_ferretdb_first, .si_ferretdb_last { --si_ferretdb_time: 680ms }
+      svg.si_ferretdb:hover .si_ferretdb_auto { transform: none !important }
+    }
+    @keyframes si_ferretdb_press {
+      0%, 100% { transform: none }
+      17% { transform: translate(-.58px,-.47px) rotate(-8deg) scale(.94,1.02) }
+      35% { transform: translate(.18px,1px) scale(1.1,.71) }
+      54% { transform: translate(.38px,-.38px) rotate(-3deg) scale(.96,1.07) }
+      73% { transform: translate(-.13px,.19px) scale(1.025,.94) }
+      87% { transform: translateY(-.08px) scale(.99,1.02) }
+    }
+    @keyframes si_ferretdb_write {
+      0%, 23%, 100% { transform: none }
+      45% { transform: translate(.25px,.4px) scale(1.08,.76) }
+      63% { transform: translate(-.22px,-.25px) scale(.96,1.045) }
+      81% { transform: translateY(.13px) scale(1.025,.95) }
+    }
+    @keyframes si_ferretdb_save {
+      0%, 35%, 100% { transform: none }
+      57% { transform: translateY(.76px) scale(1.11,.77) }
+      74% { transform: translateY(-.12px) scale(.985,1.04) }
+      89% { transform: translateY(.1px) scale(1.015,.97) }
+    }
+    @keyframes si_ferretdb_turn {
+      0%, 16%, 100% { transform: none }
+      37% { transform: translate(10px,1.1px) }
+      63% { transform: translate(-4px,-.38px) }
+      82% { transform: translate(1.4px,.15px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_ferretdb_rim">
+      <path d="M2.5 9.86Q2.5 8.74 3.48 9.28C5.38 10.32 8.17 10.67 11.04 10.67C15.02 10.67 18.54 9.81 20.51 8.63Q21.5 8 21.5 9.2V12.26C21.5 14.22 17.36 15.45 12 15.45S2.5 14.22 2.5 12.26Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_ferretdb_auto si_ferretdb_lid">
+    <g class="si_ferretdb_replay">
+      <ellipse cx="12" cy="5.05" rx="9.4" ry="3.42"/>
+    </g>
+  </g>
+  <g class="si_ferretdb_auto si_ferretdb_middle">
+    <g class="si_ferretdb_replay">
+      <g clip-path="url(#si_ferretdb_rim)">
+        <path fill="#1864a9" d="M1 7H23V17H1Z"/>
+        <g class="si_ferretdb_auto si_ferretdb_first">
+          <g class="si_ferretdb_replay">
+            <path d="M-10 16C2 14.28 18.8 14.36 21.5 9.87Q24 6 30 5V19H-10Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(0 6.95)">
+    <g class="si_ferretdb_auto si_ferretdb_base">
+      <g class="si_ferretdb_replay">
+        <g clip-path="url(#si_ferretdb_rim)">
+          <path fill="#1864a9" d="M1 7H23V17H1Z"/>
+          <g class="si_ferretdb_auto si_ferretdb_last">
+            <g class="si_ferretdb_replay">
+              <path d="M-10 16C2 14.28 18.8 14.36 21.5 9.87Q24 6 30 5V19H-10Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
