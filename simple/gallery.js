@@ -1075,5 +1075,6 @@ const simpleIcons = {
 "si_firefish":{"title":"Firefish","slug":"firefish","hex":"F07A5B","source":"https://joinfirefish.org/about/#brand","guidelines":"https://joinfirefish.org/about/#brand","group":1,"jelly":"Group"},
 "si_fireflyiii":{"title":"Firefly III","slug":"fireflyiii","hex":"CD5029","source":"https://docs.firefly-iii.org/explanation/more-information/logo","group":2,"jelly":"Flame"},
 "si_firefox":{"title":"Firefox","slug":"firefox","hex":"FF7139","source":"https://mozilla.design/firefox/logos-usage/","guidelines":"https://mozilla.design/firefox/logos-usage/","group":2,"jelly":"Flame"},
-"si_firefoxbrowser":{"title":"Firefox Browser","slug":"firefoxbrowser","hex":"FF7139","source":"https://mozilla.design/firefox/logos-usage/","group":2,"jelly":"Globe"}
+"si_firefoxbrowser":{"title":"Firefox Browser","slug":"firefoxbrowser","hex":"FF7139","source":"https://mozilla.design/firefox/logos-usage/","group":2,"jelly":"Globe"},
+"si_fireship":{"title":"Fireship","slug":"fireship","hex":"EB844E","source":"https://github.com/fireship-io/fireship.io/blob/987da97305a5968b99347aa748f928a4667336f8/hugo/layouts/partials/svg/logo.svg","group":2,"jelly":"Flame"}
 }
