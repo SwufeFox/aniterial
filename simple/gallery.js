@@ -995,5 +995,6 @@ const simpleIcons = {
 "si_eslgaming":{"title":"ESLGaming","slug":"eslgaming","hex":"FFFF09","source":"https://brand.eslgaming.com","guidelines":"https://brand.eslgaming.com","group":3,"jelly":"Coin"},
 "si_eslint":{"title":"ESLint","slug":"eslint","hex":"4B32C3","source":"https://eslint.org","group":5,"jelly":"Memory"},
 "si_esotericsoftware":{"title":"Esoteric Software","slug":"esotericsoftware","hex":"3FA9F5","source":"https://esotericsoftware.com/forum/d/25405-sheildsio-branding","guidelines":"https://esotericsoftware.com/branding","group":5,"jelly":"ExternalLink"},
-"si_esphome":{"title":"ESPHome","slug":"esphome","hex":"18BCF2","source":"https://github.com/esphome/developers.esphome.io/blob/7c0304aa36536c63c93b1f19ba18969f96df0e08/docs/images/logo.svg","group":5,"jelly":"Home"}
+"si_esphome":{"title":"ESPHome","slug":"esphome","hex":"18BCF2","source":"https://github.com/esphome/developers.esphome.io/blob/7c0304aa36536c63c93b1f19ba18969f96df0e08/docs/images/logo.svg","group":5,"jelly":"Home"},
+"si_espressif":{"title":"Espressif","slug":"espressif","hex":"E7352C","source":"https://www.espressif.com","group":1,"jelly":"Volume"}
 }
