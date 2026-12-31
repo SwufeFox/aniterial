@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_griddotai">
+  <style>
+    @keyframes si_griddotai_frame {
+      0%   { transform: translate(-.6px,-.7px) scale(.87,.92) }
+      18%  { transform: translate(-.5px,.1px) scale(.94,1.055) }
+      36%  { transform: translate(.35px,-.55px) scale(1.035,.94) }
+      54%  { transform: translate(-.4px,.4px) scale(.96,1.035) }
+      69%  { transform: translate(.14px,-.15px) scale(1.018,.988) }
+      84%  { transform: translate(-.08px,.06px) scale(.995,1.006) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_griddotai_snap {
+      0%,9% { transform: translate(-3px,-2.75px) scale(.55,.54) }
+      24%  { transform: translate(-2.65px,-.75px) scale(.55,.45) }
+      39%  { transform: translate(.9px,-.45px) scale(1.02,.52) }
+      55%  { transform: translate(1.05px,0) scale(.865,1.11) }
+      68%  { transform: translate(-.22px,-.12px) scale(1.055,.932) }
+      81%  { transform: translate(.24px,.03px) scale(.966,1.032) }
+      91%  { transform: translate(-.08px,-.03px) scale(1.01,.99) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_griddotai_body, .si_griddotai_body > g { transform-origin: 12px 12px }
+      .si_griddotai_elbow, .si_griddotai_elbow > g { transform-origin: 12.25px 12px }
+      .si_griddotai_body, svg.si_griddotai:hover .si_griddotai_body > g {
+        animation: si_griddotai_frame 800ms cubic-bezier(.35,0,.25,1)
+      }
+      .si_griddotai_elbow, svg.si_griddotai:hover .si_griddotai_elbow > g {
+        animation: si_griddotai_snap 800ms cubic-bezier(.42,0,.2,1)
+      }
+      svg.si_griddotai:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_griddotai_body">
+    <g>
+      <path fill="#18CB8A" d="M8 2H16C19.31 2 22 4.69 22 8V8.4Q22 9.75 20.65 9.75H18.35Q17 9.75 17 8.4V8.2Q17 7 15.8 7H8.35Q7 7 7 8.35V15.65Q7 17 8.35 17H10.2C11 17 11.65 17.65 11.65 18.45V20.55C11.65 21.35 11 22 10.2 22H8C4.69 22 2 19.31 2 16V8C2 4.69 4.69 2 8 2Z"/>
+    </g>
+  </g>
+  <g class="si_griddotai_elbow">
+    <g>
+      <path fill="#00945E" d="M13.7 12H20.55C21.35 12 22 12.65 22 13.45V19.8C22 21.02 21.02 22 19.8 22H18.2Q17 22 17 20.8V17.15Q17 16.5 16.35 16.5H13.7C12.9 16.5 12.25 15.85 12.25 15.05V13.45C12.25 12.65 12.9 12 13.7 12Z"/>
+    </g>
+  </g>
+</svg>
