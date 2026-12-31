@@ -1395,5 +1395,6 @@ const simpleIcons = {
 "si_hive_blockchain":{"title":"Hive","slug":"hive_blockchain","hex":"E31337","source":"https://hive.io/brand","group":1,"jelly":"Branch"},
 "si_hivemq":{"title":"HiveMQ","slug":"hivemq","hex":"FFC000","source":"https://www.hivemq.com","guidelines":"https://www.hivemq.com/company/hivemq-brand-resources","group":3,"jelly":"Coin"},
 "si_homarr":{"title":"Homarr","slug":"homarr","hex":"FA5252","source":"https://github.com/ajnart/homarr/blob/2bf423132d9077d371d254e577fc57037a31ac4b/public/imgs/favicon/favicon.svg","group":1,"jelly":"Home"},
-"si_homeassistant":{"title":"Home Assistant","slug":"homeassistant","hex":"18BCF2","source":"https://github.com/home-assistant/assets/blob/0f69676da79c3881e7dfca6d6c0a5739f88273d8/logo/home-assistant-logo.zip","guidelines":"https://design.home-assistant.io/#brand/logo","group":5,"jelly":"Home"}
+"si_homeassistant":{"title":"Home Assistant","slug":"homeassistant","hex":"18BCF2","source":"https://github.com/home-assistant/assets/blob/0f69676da79c3881e7dfca6d6c0a5739f88273d8/logo/home-assistant-logo.zip","guidelines":"https://design.home-assistant.io/#brand/logo","group":5,"jelly":"Home"},
+"si_homeassistantcommunitystore":{"title":"Home Assistant Community Store","slug":"homeassistantcommunitystore","hex":"41BDF5","source":"https://hacs.xyz","group":5,"jelly":"Table"}
 }
