@@ -1643,5 +1643,6 @@ const simpleIcons = {
 "si_klarna":{"title":"Klarna","slug":"klarna","hex":"FFB3C7","source":"https://klarna.design","group":1,"jelly":"More"},
 "si_kleinanzeigen":{"title":"Kleinanzeigen","slug":"kleinanzeigen","hex":"1D4B00","source":"https://www.kleinanzeigen.de","aliases":{"aka":["eBay Kleinanzeigen"]},"group":4,"jelly":"Link"},
 "si_klm":{"title":"KLM","slug":"klm","hex":"00A1DE","source":"https://www.klm.com","group":5,"jelly":"Users"},
-"si_klook":{"title":"Klook","slug":"klook","hex":"FF5722","source":"https://www.klook.com/en-GB/newsroom/","group":2,"jelly":"Location"}
+"si_klook":{"title":"Klook","slug":"klook","hex":"FF5722","source":"https://www.klook.com/en-GB/newsroom/","group":2,"jelly":"Location"},
+"si_knative":{"title":"Knative","slug":"knative","hex":"0865AD","source":"https://github.com/knative/community/blob/fb49068c9b7619685248247d29e48eb3d96f3ac2/icons/logo.svg","guidelines":"https://github.com/knative/community/blob/main/BRANDING.MD","group":5,"jelly":"Model"}
 }
