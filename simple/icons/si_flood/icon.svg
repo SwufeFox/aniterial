@@ -14,6 +14,20 @@
         transform-origin: 12px 14px;
         animation: si_flood_ripple 800ms ease-in-out;
       }
+      @supports not (d: path("M0 0L1 1")) {
+        svg.si_flood .si_flood_load .si_flood_wave,
+        svg.si_flood:hover .si_flood_replay .si_flood_wave {
+          animation-name: si_flood_swell;
+        }
+      }
+    }
+    @keyframes si_flood_swell {
+      0%,94%,100% { transform: none }
+      10% { transform: translateY(0px) skewY(0deg) scale(1,.73) }
+      29% { transform: translateY(-1.35px) skewY(15deg) scale(.95,.86) }
+      45% { transform: translateY(-.85px) skewY(-9deg) scale(.94,1.2) }
+      60% { transform: translateY(-.47px) skewY(-9deg) scale(.97,.8) }
+      76% { transform: translateY(-.24px) skewY(4deg) scale(.97,1.09) }
     }
     @keyframes si_flood_ripple {
       10% {
