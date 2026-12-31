@@ -1182,5 +1182,6 @@ const simpleIcons = {
 "si_geeksforgeeks":{"title":"GeeksforGeeks","slug":"geeksforgeeks","hex":"2F8D46","source":"https://www.geeksforgeeks.org","group":4,"jelly":"Repost"},
 "si_generalelectric":{"title":"General Electric","slug":"generalelectric","hex":"0870D8","source":"https://www.ge.com/brand/","group":5,"jelly":"Globe"},
 "si_generalmotors":{"title":"General Motors","slug":"generalmotors","hex":"0170CE","source":"https://www.gm.com","group":5,"jelly":"Monitor"},
-"si_genius":{"title":"Genius","slug":"genius","hex":"FFFF64","source":"https://genius.com","group":3,"jelly":"Coin"}
+"si_genius":{"title":"Genius","slug":"genius","hex":"FFFF64","source":"https://genius.com","group":3,"jelly":"Coin"},
+"si_gentoo":{"title":"Gentoo","slug":"gentoo","hex":"54487A","source":"https://wiki.gentoo.org/wiki/Project:Artwork/Artwork#Variations_of_the_.22g.22_logo","guidelines":"https://www.gentoo.org/inside-gentoo/foundation/name-logo-guidelines.html","license":{"type":"CC-BY-SA-2.5"},"group":6,"jelly":"Model"}
 }
