@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fozzy" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_fozzy_wheel { transform-origin:12px 12px; --si_fozzy_motion:si_fozzy_roll }
+    .si_fozzy_stem { transform-origin:13.05px 20.35px; --si_fozzy_motion:si_fozzy_rise }
+    .si_fozzy_fork { transform-origin:11.78px 17.53px; --si_fozzy_motion:si_fozzy_open }
+    .si_fozzy_tip { transform-origin:9.45px 10.75px; --si_fozzy_motion:si_fozzy_sprout }
+    .si_fozzy_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_fozzy_auto, svg.si_fozzy:hover .si_fozzy_replay {
+        animation:var(--si_fozzy_motion) 800ms cubic-bezier(.32,0,.24,1)
+      }
+      svg.si_fozzy:hover .si_fozzy_auto { transform:none !important }
+    }
+    @keyframes si_fozzy_roll {
+      0% { transform:translate(-1.1px,1px) scale(.82,.84) rotate(-40deg) }
+      12% { transform:translate(-1.3px,2px) scale(.9,.78) rotate(-48deg) }
+      40% { transform:translate(.32px,-.7px) scale(.96,1.01) rotate(5deg) }
+      55% { transform:translate(.3px,.7px) scale(1.04,.92) rotate(9deg) }
+      72% { transform:translate(-.15px,-.2px) scale(.98,1.02) rotate(-3deg) }
+      85% { transform:translate(.04px,.07px) scale(1.01,.99) rotate(1deg) }
+      94%,100% { transform:none }
+    }
+    @keyframes si_fozzy_rise {
+      0% { transform:scale(.34) }
+      12% { transform:scale(.25) }
+      39% { transform:scale(1.025) }
+      51% { transform:scale(.974) }
+      65%,100% { transform:none }
+    }
+    @keyframes si_fozzy_open {
+      0%,17% { transform:rotate(-31deg) scale(0) }
+      50% { transform:rotate(5deg) scale(1.015) }
+      64% { transform:rotate(-3deg) scale(.965) }
+      80%,100% { transform:none }
+    }
+    @keyframes si_fozzy_sprout {
+      0%,36% { transform:rotate(-21deg) scale(0) }
+      62% { transform:rotate(9deg) scale(1.07) }
+      76% { transform:rotate(-5deg) scale(.94) }
+      90% { transform:rotate(2deg) scale(1.02) }
+      100% { transform:none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fozzy_auto si_fozzy_wheel" stroke="#f45b22" stroke-width="2.7" stroke-linecap="round">
+    <g class="si_fozzy_replay">
+      <g class="si_fozzy_auto si_fozzy_stem">
+        <g class="si_fozzy_replay"><path d="M13.05 20.35 6.2 5.85"/></g>
+      </g>
+      <g class="si_fozzy_auto si_fozzy_fork">
+        <g class="si_fozzy_replay"><path d="M11.78 17.53 17.77 5.9"/></g>
+      </g>
+      <g class="si_fozzy_auto si_fozzy_tip">
+        <g class="si_fozzy_replay"><path d="M9.45 10.75 12.95 3.95" stroke="#20c597"/></g>
+      </g>
+      <circle cx="12" cy="12" r="9.1" stroke-width="2.8"/>
+    </g>
+  </g>
+</svg>

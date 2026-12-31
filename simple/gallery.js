@@ -1128,5 +1128,6 @@ const simpleIcons = {
 "si_foundryvirtualtabletop":{"title":"Foundry Virtual Tabletop","slug":"foundryvirtualtabletop","hex":"FE6A1F","source":"https://github.com/simple-icons/simple-icons/issues/5828#issuecomment-1977557112","group":2,"jelly":"Gem"},
 "si_foursquare":{"title":"Foursquare","slug":"foursquare","hex":"3333FF","source":"https://foursquare.com/brand/","guidelines":"https://foursquare.com/brand/","group":5,"jelly":"Sidebar"},
 "si_fox":{"title":"FOX","slug":"fox","hex":"000000","source":"https://www.fox.com","group":8,"jelly":"Columns"},
-"si_foxtel":{"title":"Foxtel","slug":"foxtel","hex":"EB5205","source":"https://www.foxtel.com.au","group":2,"jelly":"Voice"}
+"si_foxtel":{"title":"Foxtel","slug":"foxtel","hex":"EB5205","source":"https://www.foxtel.com.au","group":2,"jelly":"Voice"},
+"si_fozzy":{"title":"Fozzy","slug":"fozzy","hex":"F15B29","source":"https://fozzy.com/partners.shtml?tab=materials","group":2,"jelly":"Status"}
 }
