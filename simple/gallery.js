@@ -1656,5 +1656,6 @@ const simpleIcons = {
 "si_kodak":{"title":"Kodak","slug":"kodak","hex":"ED0000","source":"https://www.kodak.com","guidelines":"https://www.kodak.com/en/company/page/site-terms","group":1,"jelly":"Checkpoint"},
 "si_kodi":{"title":"Kodi","slug":"kodi","hex":"17B2E7","source":"https://kodi.tv","group":5,"jelly":"Expand"},
 "si_kodular":{"title":"Kodular","slug":"kodular","hex":"4527A0","source":"https://www.kodular.io","group":6,"jelly":"Workflow"},
-"si_koenigsegg":{"title":"Koenigsegg","slug":"koenigsegg","hex":"000000","source":"https://www.koenigsegg.com","group":8,"jelly":"Approval"}
+"si_koenigsegg":{"title":"Koenigsegg","slug":"koenigsegg","hex":"000000","source":"https://www.koenigsegg.com","group":8,"jelly":"Approval"},
+"si_kofax":{"title":"Kofax","slug":"kofax","hex":"00558C","source":"https://www.kofax.com","group":5,"jelly":"Edit"}
 }
