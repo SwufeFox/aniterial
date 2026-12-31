@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hotjar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_hotjar_rise {
+        0%, 100% { transform: none }
+        16% { transform: translate(-.32px,.91px) skewX(-5deg) scale(1.05,.73) }
+        43% { transform: translate(.21px,-.26px) skewX(4deg) scale(.96,1.08) }
+        64% { transform: translate(-.12px,.28px) skewX(-2deg) scale(1.02,.94) }
+        83% { transform: translate(.04px,-.11px) scale(.99,1.025) }
+      }
+      @keyframes si_hotjar_flux {
+        0%, 100% { transform: none }
+        15% {
+          transform: translate(-.67px,1px) rotate(-12deg) scale(.67,.88);
+          animation-timing-function: cubic-bezier(.4,0,.76,.55)
+        }
+        41% {
+          transform: translate(2.42px,-1.15px) rotate(3deg) scale(1.05,.9);
+          animation-timing-function: cubic-bezier(.22,.46,.55,1)
+        }
+        60% { transform: translate(6.38px,-6.6px) rotate(-40deg) scale(0) }
+        61% { transform: translate(-3.1px,3.68px) rotate(-40deg) scale(0) }
+        81% { transform: translate(.35px,-.19px) rotate(3deg) scale(1.08,1.06) }
+        91% { transform: translate(-.14px,.1px) scale(.96) }
+      }
+      .si_hotjar_wave { transform-origin: 9.35px 8.25px }
+      .si_hotjar_ember { transform-origin: 7.65px 9.65px }
+      .si_hotjar_second { --si_hotjar_lag: 100ms }
+      .si_hotjar_wave.si_hotjar_load, svg.si_hotjar:hover .si_hotjar_wave.si_hotjar_replay {
+        animation: si_hotjar_rise 650ms cubic-bezier(.37,0,.28,1) var(--si_hotjar_lag,0ms)
+      }
+      .si_hotjar_ember.si_hotjar_load, svg.si_hotjar:hover .si_hotjar_ember.si_hotjar_replay {
+        animation: si_hotjar_flux 700ms cubic-bezier(.32,0,.28,1) var(--si_hotjar_lag,0ms)
+      }
+      svg.si_hotjar:hover .si_hotjar_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_hotjar_stream" fill="#FF5128" d="M2.7 13.32C2.82 9.17 5.32 7.72 8.52 6.4C10.83 5.43 11.96 4.62 12.16 2.97C12.27 2.07 12.78 1.6 13.68 1.6H14.46C15.46 1.6 16.03 2.2 16 3.18C15.88 7.33 13.38 8.78 10.18 10.1C7.87 11.07 6.74 11.88 6.54 13.53C6.43 14.43 5.92 14.9 5.02 14.9H4.24C3.24 14.9 2.67 14.3 2.7 13.32Z"/>
+    <path id="si_hotjar_core" fill="#FFCC48" d="M4.22 11.35C4.71 9.57 6.51 8.8 8.36 8.32C9.36 8.06 10.03 7.7 10.78 7.14C11.09 6.91 11.35 7.17 11.14 7.47C10.27 8.69 8.55 9.28 7.2 10.19C6.5 10.66 6.04 11.25 5.69 11.94C5.15 13.01 3.89 12.54 4.22 11.35Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hotjar_wave si_hotjar_load">
+    <g class="si_hotjar_wave si_hotjar_replay">
+      <use href="#si_hotjar_stream"/>
+      <g class="si_hotjar_ember si_hotjar_load">
+        <g class="si_hotjar_ember si_hotjar_replay">
+          <use href="#si_hotjar_core"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_hotjar_second" transform="translate(5.3 7.5)">
+    <g class="si_hotjar_wave si_hotjar_load">
+      <g class="si_hotjar_wave si_hotjar_replay">
+        <use href="#si_hotjar_stream"/>
+        <g class="si_hotjar_ember si_hotjar_load">
+          <g class="si_hotjar_ember si_hotjar_replay">
+            <use href="#si_hotjar_core"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
