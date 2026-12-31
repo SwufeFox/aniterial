@@ -1533,5 +1533,6 @@ const simpleIcons = {
 "si_iterm2":{"title":"iTerm2","slug":"iterm2","hex":"000000","source":"https://github.com/gnachman/iTerm2/blob/6a857f3f5872eb1465ddc0dd83412015991e79ae/images/AppIcon/iTermIcon.sketch","group":8,"jelly":"Terminal"},
 "si_itunes":{"title":"iTunes","slug":"itunes","hex":"FB5BC5","source":"https://commons.wikimedia.org/wiki/File:ITunes_logo.svg","group":7,"jelly":"Music"},
 "si_itvx":{"title":"ITVx","slug":"itvx","hex":"DEEB52","source":"https://www.itvmedia.co.uk","group":3,"jelly":"Lightbulb"},
-"si_iveco":{"title":"IVECO","slug":"iveco","hex":"1554FF","source":"https://www.iveco.com/global/welcome","group":5,"jelly":"Monitor"}
+"si_iveco":{"title":"IVECO","slug":"iveco","hex":"1554FF","source":"https://www.iveco.com/global/welcome","group":5,"jelly":"Monitor"},
+"si_jabber":{"title":"Jabber","slug":"jabber","hex":"CC0000","source":"https://commons.wikimedia.org/wiki/File:Jabber-bulb.svg","guidelines":"https://www.jabber.org/faq.html#logo","license":{"type":"CC-BY-2.5"},"group":1,"jelly":"Lightbulb"}
 }

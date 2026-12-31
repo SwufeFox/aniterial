@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_jabber" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#F32240" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_jabber_body, svg.si_jabber:hover .si_jabber_body > g {
+        transform-origin: 13px 16px;
+        animation: si_jabber_bounce 730ms ease-in-out;
+      }
+      .si_jabber_glass, svg.si_jabber:hover .si_jabber_glass > g {
+        animation: si_jabber_draw 580ms ease-in-out;
+      }
+      .si_jabber_thread, svg.si_jabber:hover .si_jabber_thread > g {
+        animation: si_jabber_current 340ms ease-in-out var(--si_jabber_delay);
+      }
+      .si_jabber_wire, svg.si_jabber:hover .si_jabber_wire > g {
+        transform-origin: 10.2px 10.4px;
+        animation: si_jabber_ignite 800ms ease-in-out;
+      }
+      svg.si_jabber:hover .si_jabber_body,
+      svg.si_jabber:hover .si_jabber_thread,
+      svg.si_jabber:hover .si_jabber_glass,
+      svg.si_jabber:hover .si_jabber_wire {
+        transform: none !important;
+        stroke: inherit !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_jabber_bounce {
+        0%, 100% { transform: none }
+        21% { transform: rotate(4deg) scale(1.04,.91) }
+        57% { transform: rotate(-3deg) scale(.98,1.035) }
+        78% { transform: rotate(1deg) scale(1.01,.985) }
+      }
+      @keyframes si_jabber_draw {
+        0%, 12% { stroke-dashoffset: 83 }
+        43% { stroke: #FF5333 }
+        78%, 100% { stroke-dashoffset: 0; stroke: #F32240 }
+      }
+      @keyframes si_jabber_current {
+        0%, 100% { stroke: #F32240; transform: none }
+        40% { stroke: #FF8726; transform: translateX(-.45px) }
+        73% { transform: translateX(.14px) }
+      }
+      @keyframes si_jabber_ignite {
+        0%, 36% { stroke: #EF5033; transform: scale(.76) }
+        47% { stroke: #FF8121; transform: translateY(.1px) scale(.94,.61) }
+        61% { stroke: #FFC337; transform: translateY(-.95px) rotate(8deg) scale(1.15,1.26) }
+        75% { transform: rotate(-5deg) scale(1.03,.92) }
+        88% { transform: translateY(-.16px) rotate(2deg) scale(.99,1.045) }
+        100% { stroke: #F7A30A; transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent" stroke="none"/>
+  <g class="si_jabber_body">
+    <g>
+      <g class="si_jabber_glass" stroke-width="1.95">
+        <g>
+          <path pathLength="100" stroke-dasharray="104 110" d="M14.17 19.51C13.96 17.92 14.12 16.17 15.61 15.08C17.28 13.88 18.99 12.28 18.99 9.62C18.99 5.48 15.64 2.35 10.49 2.35C7.77 2.35 5.5 3.01 5.12 4.88"/>
+        </g>
+      </g>
+      <g stroke-width="1.46">
+        <g class="si_jabber_thread" style="--si_jabber_delay: 120ms">
+          <g><path d="M6.65 14.05C7.88 15.45 9.58 16.1 11.5 15.61"/></g>
+        </g>
+        <g class="si_jabber_thread" style="--si_jabber_delay: 60ms">
+          <g><path d="M5.68 16.84C7.14 18.29 8.96 18.86 10.94 18.57"/></g>
+        </g>
+        <g class="si_jabber_thread" style="--si_jabber_delay: 0ms">
+          <g><path d="M4.88 19.65C6.51 21.14 8.49 21.87 10.41 21.33"/></g>
+        </g>
+      </g>
+      <g stroke="#F7A30A" stroke-width="1.65">
+        <g class="si_jabber_wire">
+          <g><path d="M7.62 11.47C7.39 10.12 7.24 8.17 8.68 8.17C9.71 8.17 9.95 9.12 10.03 10.07C10.82 9.17 11.79 8.67 12.47 9.25C13.4 10.03 12.38 11.44 11.39 12.5"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
