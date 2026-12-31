@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fantom" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#1877FA" stroke-width="1.62" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_fantom_settle {
+      0%,100% { stroke-width: 1.62 }
+      34%     { stroke-width: 1.85 }
+      69%     { stroke-width: 1.54 }
+    }
+    @keyframes si_fantom_draw {
+      0%   { stroke-dashoffset: 105; opacity: 0 }
+      5%   { stroke-dashoffset: 103; opacity: 1 }
+      100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_fantom_snap {
+      0%   { transform: translate(-.38px,.34px) scale(0) }
+      39%  { transform: translate(.51px,-.47px) scale(1.19,.96) }
+      62%  { transform: translate(-.04px,.04px) scale(.91,1.015) }
+      82%  { transform: translate(.12px,-.1px) scale(1.04,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fantom .si_fantom_load, svg.si_fantom:hover .si_fantom_replay {
+        transform-origin: var(--si_fantom_pivot,12px 12px);
+        animation: var(--si_fantom_cue) backwards;
+      }
+      svg.si_fantom:hover .si_fantom_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_settle 220ms 469ms ease-in-out">
+    <g class="si_fantom_replay" stroke-dasharray="102 120">
+      <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_draw 390ms cubic-bezier(.34,.08,.38,1)">
+        <g class="si_fantom_replay">
+          <path pathLength="100" d="M12 2.26Q12.38 2.26 12.76 2.46L17.54 5.08Q18 5.33 18 5.88V18.12Q18 18.67 17.54 18.92L12.76 21.54Q12.38 21.74 12 21.74"/>
+          <path pathLength="100" d="M12 2.26Q11.62 2.26 11.24 2.46L6.46 5.08Q6 5.33 6 5.88V18.12Q6 18.67 6.46 18.92L11.24 21.54Q11.62 21.74 12 21.74"/>
+        </g>
+      </g>
+      <g stroke-width="1.5">
+        <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_draw 232ms 116ms ease-in-out">
+          <path class="si_fantom_replay" pathLength="100" d="M6.12 5.47 17.88 11.93"/>
+        </g>
+        <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_draw 232ms 156ms ease-in-out">
+          <path class="si_fantom_replay" pathLength="100" d="M17.88 5.47 6.12 11.93"/>
+        </g>
+        <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_draw 142ms 265ms ease-out">
+          <path class="si_fantom_replay" pathLength="100" d="M12 8.7V15.12"/>
+        </g>
+        <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_draw 174ms 370ms ease-out">
+          <g class="si_fantom_replay">
+            <path pathLength="100" d="M12 15.12Q11.62 15.12 11.24 14.91L6 12"/>
+            <path pathLength="100" d="M12 15.12Q12.38 15.12 12.76 14.91L18 12"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g stroke="#3655FF" stroke-width="1.66" style="--si_fantom_pivot:20.2px 3.58px">
+    <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_snap 336ms 406ms ease-in-out">
+      <path class="si_fantom_replay" d="M18.76 2.27 19.7 2.78Q21.24 3.61 21.24 5.3"/>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_fantom_load" style="--si_fantom_cue:si_fantom_snap 336ms 464ms ease-in-out">
+        <path class="si_fantom_replay" d="M18.76 2.27 19.7 2.78Q21.24 3.61 21.24 5.3"/>
+      </g>
+    </g>
+  </g>
+</svg>
