@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_inkdrop" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_inkdrop_rim, .si_inkdrop_rim_replay { transform-origin: 12px 22.5px }
+      .si_inkdrop_ink, .si_inkdrop_ink_replay { transform-origin: 12px 18px }
+      .si_inkdrop_rim, svg.si_inkdrop:hover .si_inkdrop_rim_replay {
+        animation: si_inkdrop_ripple 750ms ease-in-out;
+      }
+      .si_inkdrop_ink, svg.si_inkdrop:hover .si_inkdrop_ink_replay {
+        animation: si_inkdrop_drip 800ms ease-in-out;
+      }
+      svg.si_inkdrop:hover .si_inkdrop_rim, svg.si_inkdrop:hover .si_inkdrop_ink {
+        transform: none !important;
+      }
+      @keyframes si_inkdrop_ripple {
+        0%, 100% { transform: none }
+        15% { transform: scale(1.035,.955) }
+        31% { transform: scale(.962,1.034) }
+        46% { transform: scale(1.12,.867) }
+        62% { transform: scale(.957,1.036) }
+        77% { transform: scale(1.035,.966) }
+        90% { transform: scale(.989,1.012) }
+      }
+      @keyframes si_inkdrop_drip {
+        0%, 100% { transform: none }
+        8% { transform: scale(1.13,.78); animation-timing-function: ease-out }
+        23% { transform: translateY(-3.65px) scale(.65,.85); animation-timing-function: ease-in }
+        36% { transform: translateY(-.9px) scale(.8,1.2); animation-timing-function: linear }
+        41% { transform: translateY(.56px) scale(1.25,.61); animation-timing-function: ease-out }
+        57% { transform: translateY(-1.42px) scale(.87,1.09); animation-timing-function: ease-in }
+        70% { transform: translateY(.32px) scale(1.12,.87) }
+        82% { transform: translateY(-.38px) scale(.95,1.04) }
+        92% { transform: translateY(.08px) scale(1.024,.97) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_inkdrop_rim">
+    <g class="si_inkdrop_rim_replay">
+      <path fill="none" stroke="#7A78D7" stroke-width="2.3" stroke-linejoin="round"
+        d="M12 2.65C12.73 2.65 13.4 3.04 13.77 3.68L19.37 13.37C19.74 14.01 19.74 14.79 19.37 15.43L16.55 20.32C16.18 20.96 15.51 21.35 14.77 21.35H9.23C8.49 21.35 7.82 20.96 7.45 20.32L4.63 15.43C4.26 14.79 4.26 14.01 4.63 13.37L10.23 3.68C10.6 3.04 11.27 2.65 12 2.65Z"/>
+    </g>
+  </g>
+  <g class="si_inkdrop_ink">
+    <g class="si_inkdrop_ink_replay">
+      <path fill="#9041E4" d="M10.15 12.5H13.85C14.73 12.5 15.27 13.46 14.83 14.22L12.98 17.43C12.54 18.19 11.46 18.19 11.02 17.43L9.17 14.22C8.73 13.46 9.27 12.5 10.15 12.5Z"/>
+    </g>
+  </g>
+</svg>

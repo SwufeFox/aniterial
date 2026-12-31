@@ -1491,5 +1491,6 @@ const simpleIcons = {
 "si_infosys":{"title":"Infosys","slug":"infosys","hex":"007CC3","source":"https://www.infosys.com/newsroom/journalist-resources/infosyslogo.html","group":5,"jelly":"Knowledge"},
 "si_infracost":{"title":"Infracost","slug":"infracost","hex":"DB44B8","source":"https://www.infracost.io/img/logo.svg","group":7,"jelly":"Gift"},
 "si_infuse":{"title":"Infuse","slug":"infuse","hex":"FF8000","source":"https://static.firecore.com/images/icons/infuse-mono.svg","guidelines":"https://firecore.com/terms","group":2,"jelly":"Play"},
-"si_ingress":{"title":"Ingress","slug":"ingress","hex":"783CBD","source":"https://ingress.com","guidelines":"https://niantic.helpshift.com/a/ingress/?s=ingress-events&f=brand-and-fan-site-guidelines&p=web","group":6,"jelly":"Model"}
+"si_ingress":{"title":"Ingress","slug":"ingress","hex":"783CBD","source":"https://ingress.com","guidelines":"https://niantic.helpshift.com/a/ingress/?s=ingress-events&f=brand-and-fan-site-guidelines&p=web","group":6,"jelly":"Model"},
+"si_inkdrop":{"title":"Inkdrop","slug":"inkdrop","hex":"7A78D7","source":"https://site-cdn.inkdrop.app/site/icons/inkdrop-icon.svg","group":5,"jelly":"Pin"}
 }
