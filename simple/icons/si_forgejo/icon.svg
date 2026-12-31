@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_forgejo" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <style>
+    @keyframes si_forgejo_root {
+      0% { transform:scale(.84) }
+      11% { transform:scale(1.2,.74) }
+      22% { transform:scale(.88,1.13) }
+      32% { transform:scale(1.06,.95) }
+      44%,100% { transform:none }
+    }
+    @keyframes si_forgejo_trunk {
+      0%,10% { stroke-dashoffset:102; opacity:0 }
+      13% { opacity:1 }
+      54%,100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_forgejo_fork {
+      0%,36% { stroke-dashoffset:102; opacity:0 }
+      39% { opacity:1 }
+      69%,100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_forgejo_top {
+      0%,49% { transform:scale(0) }
+      63% { transform:scale(1.24,1.02) }
+      73% { transform:scale(.92,1.05) }
+      82% { transform:scale(1.04,.97) }
+      91%,100% { transform:none }
+    }
+    @keyframes si_forgejo_tip {
+      0%,64% { transform:scale(0) }
+      77% { transform:scale(1.23,1.04) }
+      87% { transform:scale(.91,1.05) }
+      94% { transform:scale(1.04,.97) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_forgejo .si_forgejo_auto, svg.si_forgejo:hover .si_forgejo_auto > g {
+        transform-origin:var(--si_forgejo_pivot, 0 0);
+        animation:var(--si_forgejo_motion) .8s ease-in-out;
+      }
+      svg.si_forgejo:hover .si_forgejo_auto {
+        transform:none!important;
+        stroke-dashoffset:0!important;
+        opacity:1!important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#FB842C" stroke-width="1.5" stroke-linecap="round">
+    <g class="si_forgejo_auto" style="--si_forgejo_motion:si_forgejo_fork">
+      <g>
+        <path d="M7.55 16.75C7.55 13.93 9.83 11.65 12.65 11.65H13.5"
+              pathLength="100" stroke-dasharray="101 105" stroke-width="2.42" stroke="#FF4769"/>
+      </g>
+    </g>
+    <g class="si_forgejo_auto" style="--si_forgejo_motion:si_forgejo_trunk">
+      <g>
+        <path d="M7.55 16.8V9.45C7.55 6.63 9.83 4.35 12.65 4.35H13.5"
+              pathLength="100" stroke-dasharray="101 105" stroke-width="2.6"/>
+      </g>
+    </g>
+    <g class="si_forgejo_auto" style="--si_forgejo_motion:si_forgejo_root;--si_forgejo_pivot:7.55px 19.65px">
+      <g><circle cx="7.55" cy="19.65" r="2.1"/></g>
+    </g>
+    <g class="si_forgejo_auto" style="--si_forgejo_motion:si_forgejo_top;--si_forgejo_pivot:14.8px 4.35px">
+      <g><circle cx="16.45" cy="4.35" r="2.1"/></g>
+    </g>
+    <g class="si_forgejo_auto" style="--si_forgejo_motion:si_forgejo_tip;--si_forgejo_pivot:14.71px 11.65px">
+      <g><circle cx="16.45" cy="11.65" r="2.1" stroke="#FF4769"/></g>
+    </g>
+  </g>
+</svg>

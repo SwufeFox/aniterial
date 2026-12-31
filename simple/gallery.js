@@ -1114,5 +1114,6 @@ const simpleIcons = {
 "si_fontforge":{"title":"FontForge","slug":"fontforge","hex":"F2712B","source":"https://fontforge.org","group":2,"jelly":"Edit"},
 "si_foobar2000":{"title":"foobar2000","slug":"foobar2000","hex":"000000","source":"https://hydrogenaud.io/index.php?topic=55604.0","group":8,"jelly":"Music"},
 "si_foodpanda":{"title":"foodpanda","slug":"foodpanda","hex":"D70F64","source":"https://www.foodpanda.com","group":7,"jelly":"Like"},
-"si_ford":{"title":"Ford","slug":"ford","hex":"00274E","source":"https://secure.ford.com/brochures/","group":5,"jelly":"Globe"}
+"si_ford":{"title":"Ford","slug":"ford","hex":"00274E","source":"https://secure.ford.com/brochures/","group":5,"jelly":"Globe"},
+"si_forgejo":{"title":"Forgejo","slug":"forgejo","hex":"FB923C","source":"https://codeberg.org/forgejo/meta/raw/branch/readme/branding/logo/forgejo-monochrome.svg","guidelines":"https://codeberg.org/forgejo/meta/src/branch/readme/branding/README.md#logo","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Branch"}
 }
