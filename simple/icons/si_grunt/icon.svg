@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_grunt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_grunt_turn {
+      0%   { transform: rotate(-90deg) scale(1); }
+      18%  { transform: rotate(-106deg) scale(1.045,.875); animation-timing-function: cubic-bezier(.42,0,.23,1); }
+      64%  { transform: rotate(9deg) scale(.975,1.055); }
+      81%  { transform: rotate(-3deg) scale(1.02,.97); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    @keyframes si_grunt_hub {
+      0%,100% { transform: scale(1); }
+      23% { transform: scale(.74,.61); }
+      50% { transform: scale(1.03,1.09); }
+      64% { transform: scale(.98,.96); }
+      77% { transform: scale(1.075); }
+      90% { transform: scale(.985); }
+    }
+    @keyframes si_grunt_complete {
+      0%,34% { stroke-dashoffset: 10.2; opacity: 0; transform: rotate(-8deg) scale(.86); }
+      40% { opacity: 1; }
+      49% { stroke-dashoffset: 7.5; transform: rotate(-4deg) scale(.92); }
+      70% { stroke-dashoffset: 0; transform: rotate(3deg) scale(1.06); }
+      85% { transform: rotate(-2deg) scale(.96); }
+      100% { stroke-dashoffset: 0; opacity: 1; transform: rotate(0deg) scale(1); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_grunt_auto, .si_grunt_auto > g { transform-origin: 12px 12px; }
+      .si_grunt_cog, svg.si_grunt:hover .si_grunt_cog > g { animation: si_grunt_turn 750ms ease-in-out; }
+      .si_grunt_center, svg.si_grunt:hover .si_grunt_center > g { animation: si_grunt_hub 800ms ease-in-out; }
+      .si_grunt_tick, svg.si_grunt:hover .si_grunt_tick > g { animation: si_grunt_complete 800ms ease-out; }
+      svg.si_grunt:hover .si_grunt_auto {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_grunt_auto si_grunt_cog" fill="#F76308">
+    <g>
+      <circle cx="12" cy="12" r="8"/>
+      <rect x="9.75" y="1.5" width="4.5" height="21" rx="2"/>
+      <rect x="9.75" y="1.5" width="4.5" height="21" rx="2" transform="rotate(45 12 12)"/>
+      <rect x="1.5" y="9.75" width="21" height="4.5" rx="2"/>
+      <rect x="9.75" y="1.5" width="4.5" height="21" rx="2" transform="rotate(-45 12 12)"/>
+    </g>
+  </g>
+  <g class="si_grunt_auto si_grunt_center">
+    <g>
+      <circle cx="12" cy="12" r="5.6" fill="#FAA918"/>
+      <g class="si_grunt_auto si_grunt_tick">
+        <g>
+          <path d="M9.3 12.1 11.05 13.85 14.7 10.2" fill="none" stroke="white"
+                stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 20"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
