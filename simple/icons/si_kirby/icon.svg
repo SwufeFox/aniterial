@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kirby" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kirby_frame, .si_kirby_frame > path { transform-origin: 12px 12px }
+      .si_kirby_foot, .si_kirby_foot > path { transform-origin: 12px 15.8px }
+      .si_kirby_fork, .si_kirby_fork > path { transform-origin: 12px 13.6px }
+      .si_kirby_frame, svg.si_kirby:hover .si_kirby_frame > path { animation: si_kirby_draw .8s ease-in-out }
+      .si_kirby_foot, svg.si_kirby:hover .si_kirby_foot > path { animation: si_kirby_seat .8s ease-in-out }
+      .si_kirby_fork, svg.si_kirby:hover .si_kirby_fork > path { animation: si_kirby_fit .8s ease-in-out }
+      svg.si_kirby:hover > g { transform: none !important; opacity: 1 !important; stroke-dasharray: none !important; stroke-dashoffset: 0 !important }
+      @keyframes si_kirby_draw {
+        0% { stroke-dasharray: 0 120; stroke-dashoffset: -50; transform: scale(.83,.91) }
+        54% { stroke-dasharray: 102 120; stroke-dashoffset: 1; transform: scale(.99,1.03) }
+        63% { transform: scale(1.045,.957) }
+        78% { transform: scale(.99,1.01) }
+        92%,100% { stroke-dasharray: 102 120; stroke-dashoffset: 1; transform: none }
+      }
+      @keyframes si_kirby_seat {
+        0%,16% { opacity: 0; transform: scale(.09,.35) }
+        24% { opacity: 1 }
+        41% { transform: scale(1.08,.91) }
+        53% { transform: scale(.96,1.07) }
+        62% { transform: scale(1.065,.855) }
+        77% { transform: scale(.98,1.04) }
+        91%,100% { transform: none }
+      }
+      @keyframes si_kirby_fit {
+        0%,25% { opacity: 0; transform: translateY(-4.2px) scale(.35,.48) }
+        41% { opacity: 1; transform: translateY(-3px) scale(.74,.82); animation-timing-function: ease-in }
+        60% { transform: translateY(.28px) scale(1.075,.84) }
+        75% { transform: translateY(-.21px) scale(.97,1.08) }
+        88% { transform: translateY(.07px) scale(1.014,.974) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kirby_frame" fill="none" stroke="#3976d7" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path pathLength="100" d="M12 21.75Q11.54 21.75 11.08 21.49L4.32 17.59Q3.4 17.06 3.4 16V8Q3.4 6.94 4.32 6.41L11.08 2.51Q12 1.99 12.92 2.51L19.68 6.41Q20.6 6.94 20.6 8V16Q20.6 17.06 19.68 17.59L12.92 21.49Q12.46 21.75 12 21.75Z"/>
+  </g>
+  <g class="si_kirby_foot" fill="#3976d7">
+    <path d="M10.52 12.7Q10.52 12.15 11.07 12.15H12.93Q13.48 12.15 13.48 12.7V13.2Q13.48 13.56 13.84 13.56H15.88Q16.55 13.56 16.55 14.23V15.13Q16.55 15.8 15.88 15.8H8.12Q7.45 15.8 7.45 15.13V14.23Q7.45 13.56 8.12 13.56H10.16Q10.52 13.56 10.52 13.2Z"/>
+  </g>
+  <g class="si_kirby_fork" fill="#269ff5">
+    <path d="M7.45 9.06Q7.45 8.26 8.16 8.64L11.69 10.55Q12 10.72 12.31 10.55L15.84 8.64Q16.55 8.26 16.55 9.06V10.75Q16.55 11.23 16.13 11.47L12.4 13.63Q12 13.86 11.6 13.63L7.87 11.47Q7.45 11.23 7.45 10.75Z"/>
+  </g>
+</svg>
