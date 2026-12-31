@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_esea" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_esea_flight { transform-origin: 10px 13px }
+    .si_esea_tail { transform-origin: 10px 14.5px }
+    @keyframes si_esea_dash {
+      0%,100% { transform: none }
+      21% { transform: translate(-2.1px,1.2px) rotate(8deg) scale(.75,1.04) }
+      43% { transform: translate(.54px,-1.04px) rotate(-9deg) scale(1.045,.9) }
+      61% { transform: translate(-.36px,.37px) rotate(3deg) scale(.944,1.06) }
+      80% { transform: translate(.14px,-.13px) rotate(-1.4deg) scale(1.018,.984) }
+    }
+    @keyframes si_esea_trail {
+      0%,12%,100% { transform: none }
+      30% { transform: skewX(10deg) scaleY(.83) }
+      51% { transform: skewX(-14deg) scaleY(1.18) }
+      69% { transform: skewX(6deg) scaleY(.91) }
+      85% { transform: skewX(-2deg) scaleY(1.035) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_esea_flight.si_esea_load, svg.si_esea:hover .si_esea_flight.si_esea_play {
+        animation: si_esea_dash 748ms cubic-bezier(.39,0,.25,1)
+      }
+      .si_esea_tail.si_esea_load, svg.si_esea:hover .si_esea_tail.si_esea_play {
+        animation: si_esea_trail 800ms ease-in-out
+      }
+      svg.si_esea:hover .si_esea_load { transform: none !important }
+    }
+  </style>
+  <g class="si_esea_flight si_esea_load">
+    <g class="si_esea_flight si_esea_play">
+      <g class="si_esea_tail si_esea_load">
+        <g class="si_esea_tail si_esea_play">
+          <path fill="#09984B" d="M5.63 14.35 Q10.5 13.52 15.01 14.43 L15.23 19.15 C15.29 20.42 14.46 20.86 13.42 20.1 L10.5 17.99 Q9.86 17.52 9.13 17.87 L4.21 20.23 C2.97 20.82 2.23 20.05 3.02 18.83Z"/>
+        </g>
+      </g>
+      <path fill="#40C52C" d="M1.95 10.71 C.93 9.94 1.35 8.82 2.63 8.8 L8.38 8.71 Q9.04 8.7 9.43 8.17 L12.35 4.2 C13.14 3.12 14.08 3.42 14.18 4.69 L14.48 8.68 Q14.54 9.4 13.8 9.42 L10.72 9.51 C9.21 9.55 9.1 10.86 8.03 12.08 Q7.46 12.76 8.4 12.53 L21.77 9.13 C22.61 8.92 22.87 9.58 22.09 10 L15.83 13.42 Q15 13.88 15.04 14.79 L15.12 16.38 C15.23 19.12 11.66 15.38 9.59 15.47 C7.52 15.56 3.15 18.4 4.91 15.39 L5.58 14.25 Q5.99 13.55 5.35 13.08Z"/>
+    </g>
+  </g>
+</svg>
