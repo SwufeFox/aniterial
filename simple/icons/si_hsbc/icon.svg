@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_hsbc">
+  <style>
+    @keyframes si_hsbc_press {
+      0%   { transform: scale(.93,.87) }
+      16%  { transform: scale(.88,.97) }
+      42%  { transform: scale(1.04,.88) }
+      61%  { transform: scale(.96,1.09) }
+      76%  { transform: scale(1.018,.955) }
+      89%  { transform: scale(.994,1.014) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_hsbc_tuck {
+      0%   { transform: scaleY(-.8) }
+      15%  { transform: scaleY(-.92) }
+      53%  { transform: scaleY(1.13) }
+      74%  { transform: scaleY(.94) }
+      88%  { transform: scaleY(1.025) }
+      100% { transform: scaleY(1) }
+    }
+    @keyframes si_hsbc_unfold {
+      0%   { transform: scaleX(-.93) }
+      13%  { transform: scaleX(-.98) }
+      56%  { transform: scaleX(1.1) }
+      75%  { transform: scaleX(.94) }
+      90%  { transform: scaleX(1.02) }
+      100% { transform: scaleX(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hsbc_sheet { transform-origin: 12px 12px; --si_hsbc_motion: si_hsbc_press 800ms }
+      .si_hsbc_top { transform-origin: 12px 7.05px; --si_hsbc_motion: si_hsbc_tuck 520ms }
+      .si_hsbc_bottom { transform-origin: 12px 16.95px; --si_hsbc_motion: si_hsbc_tuck 520ms 65ms }
+      .si_hsbc_left { transform-origin: 6.8px 12px; --si_hsbc_motion: si_hsbc_unfold 515ms 155ms }
+      .si_hsbc_right { transform-origin: 17.2px 12px; --si_hsbc_motion: si_hsbc_unfold 515ms 225ms }
+      .si_hsbc_replay { transform-origin: inherit }
+      svg.si_hsbc .si_hsbc_auto, svg.si_hsbc:hover .si_hsbc_replay {
+        animation: var(--si_hsbc_motion) cubic-bezier(.38,0,.3,1) backwards;
+      }
+      svg.si_hsbc:hover .si_hsbc_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hsbc_auto si_hsbc_sheet">
+    <g class="si_hsbc_replay" fill="#ff425e">
+      <rect x="6.55" y="6.86" width="10.9" height="10.28" rx=".42" fill="#fff"/>
+      <g class="si_hsbc_auto si_hsbc_left">
+        <g class="si_hsbc_replay">
+          <path d="M7 6.76Q6.64 6.87 6.38 7.14L1.91 11.22Q1.08 12 1.91 12.78L6.38 16.86Q6.64 17.13 7 17.24Z"/>
+        </g>
+      </g>
+      <g class="si_hsbc_auto si_hsbc_right">
+        <g class="si_hsbc_replay">
+          <path d="M17 6.76Q17.36 6.87 17.62 7.14L22.09 11.22Q22.92 12 22.09 12.78L17.62 16.86Q17.36 17.13 17 17.24Z"/>
+        </g>
+      </g>
+      <g class="si_hsbc_auto si_hsbc_top" fill="#e60032">
+        <g class="si_hsbc_replay">
+          <path d="M6.47 7.05Q6.9 6.68 7.56 6.68H16.44Q17.1 6.68 17.53 7.05L12 12.16Z"/>
+        </g>
+      </g>
+      <g class="si_hsbc_auto si_hsbc_bottom" fill="#e60032">
+        <g class="si_hsbc_replay">
+          <path d="M6.47 16.95Q6.9 17.32 7.56 17.32H16.44Q17.1 17.32 17.53 16.95L12 11.84Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
