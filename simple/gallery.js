@@ -1261,5 +1261,6 @@ const simpleIcons = {
 "si_googlecontaineroptimizedos":{"title":"Google Container Optimized OS","slug":"googlecontaineroptimizedos","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://cloud.google.com/terms/","group":5,"jelly":"Model"},
 "si_googledataflow":{"title":"Google Dataflow","slug":"googledataflow","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Share"},
 "si_googledataproc":{"title":"Google Dataproc","slug":"googledataproc","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Connect"},
-"si_googledisplayandvideo360":{"title":"Google Display & Video 360","slug":"googledisplayandvideo360","hex":"34A853","source":"https://marketingplatform.google.com/about","group":4,"jelly":"Repost"}
+"si_googledisplayandvideo360":{"title":"Google Display & Video 360","slug":"googledisplayandvideo360","hex":"34A853","source":"https://marketingplatform.google.com/about","group":4,"jelly":"Repost"},
+"si_googleearth":{"title":"Google Earth","slug":"googleearth","hex":"4285F4","source":"https://earth.google.com/web/","group":5,"jelly":"Globe"}
 }

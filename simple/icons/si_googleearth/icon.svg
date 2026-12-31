@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googleearth" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googleearth_roll, .si_googleearth_roll > g,
+      .si_googleearth_glint, .si_googleearth_glint > g { transform-origin: 12px 12px }
+      .si_googleearth_drop, .si_googleearth_drop > g { transform-origin: 18.95px 7.4px }
+      .si_googleearth_roll, svg.si_googleearth:hover .si_googleearth_roll > g {
+        animation: si_googleearth_roll 750ms ease-in-out
+      }
+      .si_googleearth_sky, svg.si_googleearth:hover .si_googleearth_sky > g {
+        animation: si_googleearth_sweep 760ms cubic-bezier(.45,0,.32,1)
+      }
+      .si_googleearth_sea, svg.si_googleearth:hover .si_googleearth_sea > g {
+        animation: si_googleearth_sweep 732ms cubic-bezier(.45,0,.32,1)
+      }
+      .si_googleearth_glint, svg.si_googleearth:hover .si_googleearth_glint > g {
+        animation: si_googleearth_glint 780ms ease-in-out
+      }
+      .si_googleearth_drop, svg.si_googleearth:hover .si_googleearth_drop > g {
+        animation: si_googleearth_drop 800ms ease-in-out
+      }
+      svg.si_googleearth:hover .si_googleearth_auto { transform: none !important; opacity: 1 !important }
+      @keyframes si_googleearth_roll {
+        0%,100% { transform: none }
+        15% { transform: translateY(.53px) scale(1.052,.92) rotate(-10deg) }
+        43% { transform: translateY(-.25px) scale(.954,1.052) rotate(19deg) }
+        70% { transform: translateY(.24px) scale(1.025,.97) rotate(-5deg) }
+        87% { transform: scale(.994,1.008) rotate(1.4deg) }
+      }
+      @keyframes si_googleearth_sweep {
+        0% { transform: translateX(0) }
+        15% { transform: translateX(-1.45px) }
+        71% { transform: translateX(27.35px) }
+        88% { transform: translateX(25.77px) }
+        100% { transform: translateX(26px) }
+      }
+      @keyframes si_googleearth_glint {
+        0%,100% { transform: none; opacity: 1 }
+        16% { transform: rotate(6deg); opacity: 1 }
+        31% { transform: rotate(16deg); opacity: 0 }
+        47% { transform: rotate(-26deg); opacity: 0 }
+        69% { transform: rotate(8deg); opacity: 1 }
+        85% { transform: rotate(-2deg) }
+      }
+      @keyframes si_googleearth_drop {
+        0%,20%,100% { transform: scale(1) }
+        34%,55% { transform: scale(0) }
+        74% { transform: scale(1.32) }
+        88% { transform: scale(.84) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_googleearth_disc">
+      <circle cx="12" cy="12" r="10.5"/>
+    </clipPath>
+  </defs>
+  <g class="si_googleearth_auto si_googleearth_roll">
+    <g>
+      <g clip-path="url(#si_googleearth_disc)">
+        <rect width="24" height="24" fill="#76caff"/>
+        <g class="si_googleearth_auto si_googleearth_sky">
+          <g>
+            <path fill="#12a2f9" stroke="#ccf8ff" stroke-width="1.68"
+              d="M-32.4 12.25c5.8 0 7.2-8.15 13-8.15s7.2 8.15 13 8.15 7.2-8.15 13-8.15 7.2 8.15 13 8.15 7.2-8.15 13-8.15V30h-65Z"/>
+          </g>
+        </g>
+        <g class="si_googleearth_auto si_googleearth_sea">
+          <g>
+            <path fill="#2165ef" stroke="#ccf8ff" stroke-width="1.8"
+              d="M-34.85 19.65c5.9 0 7.1-7.8 13-7.8s7.1 7.8 13 7.8 7.1-7.8 13-7.8 7.1 7.8 13 7.8 7.1-7.8 13-7.8V30h-65Z"/>
+          </g>
+        </g>
+        <g class="si_googleearth_auto si_googleearth_glint">
+          <g>
+            <path d="M14.35 4a8.35 8.35 0 0 1 2.78 1.42" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/>
+            <g class="si_googleearth_auto si_googleearth_drop">
+              <g><circle cx="18.95" cy="7.4" r=".68" fill="#fff"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
