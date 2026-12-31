@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_fnac">
+  <style>
+    @keyframes si_fnac_tip {
+      0%,100% { transform: none }
+      16% { transform: translateY(.42px) rotate(-4deg) scale(1.035,.923) }
+      40% { transform: translateY(-.44px) rotate(-17deg) scale(1.018,1.015) }
+      61% { transform: translateY(.18px) rotate(6deg) scale(1.01,.954) }
+      80% { transform: translateY(-.08px) rotate(-2.2deg) scale(.999,1.013) }
+    }
+    @keyframes si_fnac_sweep {
+      0%,13%,100% { transform: none }
+      32% { transform: translateY(.55px) rotate(-5deg) }
+      52% { transform: translateY(-.88px) rotate(14deg) }
+      71% { transform: translateY(-.24px) rotate(-9deg) }
+      87% { transform: rotate(3deg) }
+    }
+    .si_fnac_card,.si_fnac_card_replay { transform-origin: 12px 12px }
+    .si_fnac_edge,.si_fnac_edge_replay { transform-origin: 12px 20px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fnac_card,svg.si_fnac:hover .si_fnac_card_replay {
+        animation: si_fnac_tip 760ms cubic-bezier(.4,0,.25,1)
+      }
+      .si_fnac_edge,svg.si_fnac:hover .si_fnac_edge_replay {
+        animation: si_fnac_sweep 800ms ease-in-out
+      }
+      svg.si_fnac:hover .si_fnac_card,svg.si_fnac:hover .si_fnac_edge {
+        transform: none !important
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fnac_outline">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="2.25"/>
+    </clipPath>
+  </defs>
+  <g class="si_fnac_card">
+    <g class="si_fnac_card_replay">
+      <g transform="rotate(8 12 12)" clip-path="url(#si_fnac_outline)">
+        <path fill="#E99408" d="M2 2H22V22H2Z"/>
+        <g class="si_fnac_edge">
+          <g class="si_fnac_edge_replay">
+            <path fill="#FFC744" d="M-4 19Q8 22.2 27 15.9V29H-4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#FFF" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.45 11.38V7.76C5.45 6.32 6.1 5.66 7.21 6.02M4.89 8.05H7.99V11.38M7.99 9.61C7.99 7.26 10.62 7.07 10.62 9.39V11.38"/>
+    <path d="M19.46 8.35C18.58 7.37 17.24 8.05 17.24 9.62S18.58 11.91 19.46 10.94"/>
+  </g>
+  <path fill="#FFF" fill-rule="evenodd" d="M12.36 7.88C12.79 7.46 13.35 7.23 14.03 7.23C15.31 7.23 15.91 7.97 15.91 9.23V11.43C15.91 12.22 14.9 12.3 14.79 11.62C14.45 11.97 14.05 12.12 13.51 12.12C12.59 12.12 11.95 11.56 11.95 10.63C11.95 9.57 12.7 9.1 13.89 9.1H14.75C14.75 8.52 14.44 8.28 13.93 8.28C13.53 8.28 13.26 8.4 13 8.67C12.46 9.15 11.87 8.37 12.36 7.88ZM14.76 9.96H13.93C13.35 9.96 13.08 10.13 13.08 10.55C13.08 10.94 13.33 11.12 13.73 11.12C14.31 11.12 14.76 10.72 14.76 9.96Z"/>
+</svg>

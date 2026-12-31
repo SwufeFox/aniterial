@@ -1104,5 +1104,6 @@ const simpleIcons = {
 "si_fluxer":{"title":"Fluxer","slug":"fluxer","hex":"4641D9","source":"https://fluxer.app/press","guidelines":"https://fluxer.app/press","group":5,"jelly":"Repost"},
 "si_flydotio":{"title":"Fly.io","slug":"flydotio","hex":"24175B","source":"https://fly.io/docs/about/brand","guidelines":"https://fly.io/docs/about/brand","group":5,"jelly":"Location"},
 "si_flyway":{"title":"Flyway","slug":"flyway","hex":"CC0200","source":"https://github.com/flyway/flywaydb.org/blob/8a7923cb9ead016442d4c5caf2e8ba5a9bfad5cf/assets/logo/flyway-logo.png","group":1,"jelly":"File"},
-"si_fmod":{"title":"FMOD","slug":"fmod","hex":"000000","source":"https://www.fmod.com/attribution","guidelines":"https://www.fmod.com/attribution","group":8,"jelly":"Mic"}
+"si_fmod":{"title":"FMOD","slug":"fmod","hex":"000000","source":"https://www.fmod.com/attribution","guidelines":"https://www.fmod.com/attribution","group":8,"jelly":"Mic"},
+"si_fnac":{"title":"Fnac","slug":"fnac","hex":"E1A925","source":"https://www.fnac.com","group":3,"jelly":"Board"}
 }
