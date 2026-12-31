@@ -1591,5 +1591,6 @@ const simpleIcons = {
 "si_kagi":{"title":"Kagi","slug":"kagi","hex":"FFB319","source":"https://kagi.com","group":2,"jelly":"Key"},
 "si_kahoot":{"title":"Kahoot!","slug":"kahoot","hex":"46178F","source":"https://kahoot.com/library/kahoot-logo/","guidelines":"https://kahoot.com/library/kahoot-logo/","group":6,"jelly":"Code"},
 "si_kaios":{"title":"KaiOS","slug":"kaios","hex":"6F02B5","source":"https://www.kaiostech.com/company/press-room","group":6,"jelly":"User"},
-"si_kakao":{"title":"Kakao","slug":"kakao","hex":"FFCD00","source":"https://www.kakaocorp.com/kakao/introduce/ci","aliases":{"loc":{"ko-KR":"카카오"}},"group":3,"jelly":"More"}
+"si_kakao":{"title":"Kakao","slug":"kakao","hex":"FFCD00","source":"https://www.kakaocorp.com/kakao/introduce/ci","aliases":{"loc":{"ko-KR":"카카오"}},"group":3,"jelly":"More"},
+"si_kakaotalk":{"title":"KakaoTalk","slug":"kakaotalk","hex":"FFCD00","source":"https://commons.wikimedia.org/wiki/File:KakaoTalk_logo.svg","aliases":{"loc":{"ko-KR":"카카오톡"}},"group":3,"jelly":"Reasoning"}
 }
