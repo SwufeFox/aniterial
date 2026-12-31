@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_gnometerminal" role="img" aria-label="GNOME Terminal">
+  <style>
+    .si_gnometerminal_case { --motion: si_gnometerminal_press; --pivot: 12px 20px; --time: 730ms }
+    .si_gnometerminal_foot { --motion: si_gnometerminal_recoil; --pivot: 12px 21px; --time: 750ms }
+    .si_gnometerminal_arrow { --motion: si_gnometerminal_return; --pivot: 8px 8.75px }
+    .si_gnometerminal_dot { --motion: si_gnometerminal_type; --pivot: 12.65px 10.6px; opacity: 0 }
+    .si_gnometerminal_cursor { --motion: si_gnometerminal_advance; --pivot: 13.35px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gnometerminal_auto, svg.si_gnometerminal:hover .si_gnometerminal_auto > g {
+        transform-origin: var(--pivot);
+        animation: var(--motion) var(--time, 800ms) ease-in-out
+      }
+      svg.si_gnometerminal:hover .si_gnometerminal_auto {
+        transform: none !important;
+        opacity: 1 !important
+      }
+      svg.si_gnometerminal:hover .si_gnometerminal_dot > g { opacity: 0 }
+    }
+    @keyframes si_gnometerminal_press {
+      0%, 23%, 100% { transform: none }
+      40% { transform: scale(1.055,.905) }
+      57% { transform: scale(.965,1.04) }
+      75% { transform: scale(1.017,.979) }
+    }
+    @keyframes si_gnometerminal_recoil {
+      0%, 29%, 100% { transform: none }
+      44% { transform: translateY(.3px) scale(1.065,.85) }
+      62% { transform: translateY(-.22px) scale(.94,1.16) }
+      81% { transform: scale(1.024,.94) }
+    }
+    @keyframes si_gnometerminal_return {
+      0%, 26%, 92%, 100% { transform: none; opacity: 1 }
+      13% { transform: translateX(.32px) scale(1.04,.9) }
+      37% { transform: translateY(.42px) scale(1.08,.81); opacity: 1 }
+      49% { transform: translateY(-2.65px) scale(.87,.57); opacity: 0 }
+      50% { transform: translateY(4.8px) scale(.77,.74); opacity: 0 }
+      58% { opacity: 1 }
+      69% { transform: translateY(-.34px) scale(.96,1.085) }
+      80% { transform: translateY(.16px) scale(1.04,.96) }
+    }
+    @keyframes si_gnometerminal_type {
+      0%, 12%, 49%, 100% { opacity: 0 }
+      12% { transform: scale(.3) }
+      20% { transform: scale(1.13); opacity: 1 }
+      27%, 37% { transform: none; opacity: 1 }
+      49% { transform: translateY(-3.5px) scale(.6) }
+    }
+    @keyframes si_gnometerminal_advance {
+      0%, 100% { transform: none; opacity: 1 }
+      8% { transform: scale(.8,1.14) }
+      20% { transform: translateX(3.45px) scale(.84,.88) }
+      27% { transform: translateX(3.2px) scale(.75,1) }
+      37% { transform: translate(3.2px,.4px) scale(.79,.65); opacity: 1 }
+      48% { transform: translate(3.2px,-3px) scale(.54,.5); opacity: 0 }
+      57% { transform: translateY(4.2px) scale(.46,.68); opacity: 0 }
+      65% { opacity: 1 }
+      76% { transform: translateY(-.26px) scale(1.14,.87) }
+      87% { transform: translateY(.17px) scale(.92,1.12) }
+    }
+  </style>
+  <g class="si_gnometerminal_auto si_gnometerminal_foot">
+    <g><rect x="2.65" y="17" width="18.7" height="5.5" rx="2.75" fill="#6738cb"/></g>
+  </g>
+  <g class="si_gnometerminal_auto si_gnometerminal_case">
+    <g>
+      <rect x="1.5" y="1.5" width="21" height="19.2" rx="4.4" fill="#536cff"/>
+      <rect x="3" y="3" width="18" height="16.2" rx="3" fill="#d4dfff"/>
+      <rect x="4" y="4" width="16" height="14.2" rx="2.05" fill="#5421cb"/>
+      <g fill="#fcfcff" style="--time: 800ms">
+        <g class="si_gnometerminal_auto si_gnometerminal_arrow">
+          <g>
+            <path d="M6.8 6.7 9.4 8.75 6.8 10.8" fill="none" stroke="#fcfcff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="si_gnometerminal_auto si_gnometerminal_dot">
+          <g><circle cx="12.65" cy="10.6" r=".93"/></g>
+        </g>
+        <g class="si_gnometerminal_auto si_gnometerminal_cursor">
+          <g><rect x="11.15" y="11" width="4.4" height="2" rx="1"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
