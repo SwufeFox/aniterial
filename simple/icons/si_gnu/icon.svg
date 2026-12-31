@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_gnu">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gnu_type, .si_gnu_retap { transform-origin: 12px 22.5px }
+      .si_gnu_ink, .si_gnu_rewrite { transform-origin: 7.85px 10.45px }
+      .si_gnu_type, svg.si_gnu:hover .si_gnu_retap {
+        animation: si_gnu_bounce 740ms ease-in-out
+      }
+      .si_gnu_ink, svg.si_gnu:hover .si_gnu_rewrite {
+        animation: si_gnu_unfurl 690ms ease-in-out var(--si_gnu_lag,45ms) backwards
+      }
+      svg.si_gnu:hover .si_gnu_type, svg.si_gnu:hover .si_gnu_ink {
+        transform: none !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_gnu_bounce {
+        0%,100% { transform: scale(1) }
+        15% { transform: scale(1.09,.84) }
+        38% { transform: scale(.93,1.03) }
+        55% { transform: scale(1.055,.947) }
+        73% { transform: scale(.98,1.015) }
+        87% { transform: scale(1.009,.99) }
+      }
+      @keyframes si_gnu_unfurl {
+        0% { transform: rotate(22deg) scale(.7); stroke-dashoffset: 74 }
+        35% { transform: rotate(-6deg) scale(.98); stroke-dashoffset: 25 }
+        56% { transform: rotate(5deg) scale(1.015); stroke-dashoffset: 0 }
+        73% { transform: rotate(-3deg) scale(.98) }
+        87% { transform: rotate(1.5deg) scale(1.01) }
+        100% { transform: rotate(0deg) scale(1); stroke-dashoffset: 0 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gnu_type">
+    <g class="si_gnu_retap">
+      <g fill="none" stroke="#ff514d" stroke-width="2.15" stroke-linecap="round">
+        <g class="si_gnu_ink">
+          <path class="si_gnu_rewrite" pathLength="100" stroke-dasharray="102 135"
+            d="M7.85 10.45C7.79 7.33 2.72 9.06 2.72 5.13C2.72 3.6 3.95 2.57 5.53 2.57C6.87 2.57 7.99 3.25 7.85 4.41"/>
+        </g>
+        <g transform="translate(24 0) scale(-1 1)" style="--si_gnu_lag:110ms">
+          <g class="si_gnu_ink">
+            <path class="si_gnu_rewrite" pathLength="100" stroke-dasharray="102 135"
+              d="M7.85 10.45C7.79 7.33 2.72 9.06 2.72 5.13C2.72 3.6 3.95 2.57 5.53 2.57C6.87 2.57 7.99 3.25 7.85 4.41"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#ed263c" d="M12 7.05C14.06 7.05 15.91 7.78 17.25 9A1.62 1.62 0 0 1 15.09 11.42C14.29 10.7 13.19 10.3 12 10.3C9.47 10.3 7.48 12.29 7.48 14.75C7.48 17.26 9.47 19.24 12 19.24C13.88 19.24 15.56 18.21 16.12 16.59H12.36A1.6 1.6 0 0 1 12.36 13.39H18.12C19.2 13.39 19.82 14.06 19.82 15.12C19.82 19.2 16.37 22.5 12 22.5C7.65 22.5 4.15 19.05 4.15 14.75C4.15 10.49 7.65 7.05 12 7.05Z"/>
+    </g>
+  </g>
+</svg>
