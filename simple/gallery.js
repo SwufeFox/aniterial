@@ -1599,5 +1599,6 @@ const simpleIcons = {
 "si_kaniko":{"title":"Kaniko","slug":"kaniko","hex":"FFA600","source":"https://github.com/GoogleContainerTools/kaniko/blob/cf5ca26aa4e2f7bf0de56efdf3b4e86b0ff74ed0/logo/Kaniko-Logo-Monochrome.svg","group":2,"jelly":"Sparkles"},
 "si_karakeep":{"title":"Karakeep","slug":"karakeep","hex":"000000","source":"https://karakeep.app/icons/karakeep-full.svg","group":8,"jelly":"Bookmark"},
 "si_karlsruherverkehrsverbund":{"title":"Karlsruher Verkehrsverbund","slug":"karlsruherverkehrsverbund","hex":"9B2321","source":"https://commons.wikimedia.org/wiki/File:KVV_2010.svg","group":1,"jelly":"Checkpoint"},
-"si_kasasmart":{"title":"Kasa Smart","slug":"kasasmart","hex":"4ACBD6","source":"https://www.tp-link.com/us/support/download/hs200/","group":5,"jelly":"Home"}
+"si_kasasmart":{"title":"Kasa Smart","slug":"kasasmart","hex":"4ACBD6","source":"https://www.tp-link.com/us/support/download/hs200/","group":5,"jelly":"Home"},
+"si_kashflow":{"title":"KashFlow","slug":"kashflow","hex":"E5426E","source":"https://www.kashflow.com","group":1,"jelly":"Repost"}
 }

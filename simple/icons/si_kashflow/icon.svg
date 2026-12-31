@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_kashflow">
+  <style>
+    @keyframes si_kashflow_lead {
+      0% { transform:rotate(0deg) }
+      13% { transform:rotate(-10deg) scale(1.035,.87) }
+      18% { transform:rotate(-7deg) scale(1.02,.9) }
+      70% { transform:rotate(188deg) scale(.965,1.035) }
+      85% { transform:rotate(177deg) scale(1.018,.98) }
+      96%,100% { transform:rotate(180deg) }
+    }
+    @keyframes si_kashflow_follow {
+      0%,5% { transform:rotate(0deg) }
+      18% { transform:rotate(-12deg) scale(1.025,.88) }
+      70% { transform:rotate(183deg) scale(.98,1.02) }
+      76% { transform:rotate(185deg) scale(.965,1.035) }
+      90% { transform:rotate(178deg) scale(1.01,.98) }
+      100% { transform:rotate(180deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_kashflow .si_kashflow_load,.si_kashflow .si_kashflow_repeat {
+        transform-origin:12px 12px
+      }
+      .si_kashflow .si_kashflow_leader,.si_kashflow:hover .si_kashflow_leader > .si_kashflow_repeat {
+        animation:si_kashflow_lead .8s cubic-bezier(.45,0,.3,1)
+      }
+      .si_kashflow .si_kashflow_follower,.si_kashflow:hover .si_kashflow_follower > .si_kashflow_repeat {
+        animation:si_kashflow_follow .8s cubic-bezier(.45,0,.3,1)
+      }
+      svg.si_kashflow:hover .si_kashflow_load { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <defs>
+    <g id="si_kashflow_arrow">
+      <path fill="#FF629D" d="M1.55 11.08C1.96 6.31 5.24 3.74 9.83 3.74C12.29 3.74 14.51 4.44 16.97 5.76L15.17 8.58C12.8 7.27 10.85 6.82 9.06 6.82C6.12 6.82 4.02 8.52 3.26 11.39C2.99 12.42 1.46 12.19 1.55 11.08Z"/>
+      <path fill="#E5426E" d="M15.59 3.48C15.64 2.34 17.07 1.95 17.75 2.92L20.93 7.52C21.43 8.25 21.02 9.22 20.18 9.39L14.81 10.48C13.7 10.71 13.04 9.42 13.76 8.56C15.09 6.97 15.48 5.84 15.59 3.48Z"/>
+    </g>
+  </defs>
+  <g class="si_kashflow_load si_kashflow_leader">
+    <g class="si_kashflow_repeat">
+      <use href="#si_kashflow_arrow"/>
+    </g>
+  </g>
+  <g class="si_kashflow_load si_kashflow_follower">
+    <g class="si_kashflow_repeat">
+      <use href="#si_kashflow_arrow" transform="rotate(180 12 12)"/>
+    </g>
+  </g>
+</svg>
