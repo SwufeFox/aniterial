@@ -1494,5 +1494,6 @@ const simpleIcons = {
 "si_ingress":{"title":"Ingress","slug":"ingress","hex":"783CBD","source":"https://ingress.com","guidelines":"https://niantic.helpshift.com/a/ingress/?s=ingress-events&f=brand-and-fan-site-guidelines&p=web","group":6,"jelly":"Model"},
 "si_inkdrop":{"title":"Inkdrop","slug":"inkdrop","hex":"7A78D7","source":"https://site-cdn.inkdrop.app/site/icons/inkdrop-icon.svg","group":5,"jelly":"Pin"},
 "si_inkscape":{"title":"Inkscape","slug":"inkscape","hex":"000000","source":"https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/","license":{"type":"CC-BY-SA-3.0"},"group":8,"jelly":"Edit"},
-"si_inoreader":{"title":"Inoreader","slug":"inoreader","hex":"1875F3","source":"https://www.inoreader.com/brand-portal","guidelines":"https://www.inoreader.com/brand-portal","group":5,"jelly":"Play"}
+"si_inoreader":{"title":"Inoreader","slug":"inoreader","hex":"1875F3","source":"https://www.inoreader.com/brand-portal","guidelines":"https://www.inoreader.com/brand-portal","group":5,"jelly":"Play"},
+"si_inquirer":{"title":"Inquirer","slug":"inquirer","hex":"F0DB4F","source":"https://github.com/SBoudrias/Inquirer.js/blob/c73953e9f8d7f5cc91f07b80ddcef67d09ba380e/assets/inquirer_readme.svg","group":3,"jelly":"Warning"}
 }

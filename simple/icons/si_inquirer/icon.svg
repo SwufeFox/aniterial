@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_inquirer" width="128" height="128" viewBox="0 0 24 24" fill="#ffb313">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_inquirer_left { --motion:si_inquirer_open; --pivot:3.8px 12px; --in:.56px; --out:-.83px }
+      .si_inquirer_right { --motion:si_inquirer_open; --pivot:20.2px 12px; --in:-.56px; --out:.83px }
+      .si_inquirer_hook { --motion:si_inquirer_ask; --pivot:12px 14px }
+      .si_inquirer_dot { --motion:si_inquirer_tap; --pivot:12px 16.8px }
+      .si_inquirer_part, svg.si_inquirer:hover .si_inquirer_part > g {
+        transform-origin:var(--pivot);
+        animation:var(--motion) .8s cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_inquirer:hover .si_inquirer_part { transform:none !important }
+      @keyframes si_inquirer_open {
+        0%,91%,100% { transform:none }
+        16% { transform:translateX(var(--in)) scale(.9,.81) }
+        34% { transform:translateX(var(--out)) scale(.96,1.14) }
+        56% { transform:translateX(calc(.1 * var(--in))) scale(.99,.94) }
+        73% { transform:translateX(calc(.2 * var(--out))) scale(.99,1.025) }
+      }
+      @keyframes si_inquirer_ask {
+        0%,92%,100% { transform:none }
+        16% { transform:scale(.8,.73) }
+        36% { transform:translateY(-2.45px) rotate(-8deg) scale(.96,1.12) }
+        56% { transform:translateY(.26px) rotate(2deg) scale(.99,.9) }
+        73% { transform:translateY(-.46px) rotate(-1.5deg) scale(.99,1.045) }
+      }
+      @keyframes si_inquirer_tap {
+        0%,12%,100% { transform:none }
+        25% { transform:translateY(.54px) scale(1.35,.55) }
+        42% { transform:translateY(-1.19px) scale(.93,1.12) }
+        57% { transform:translateY(.62px) scale(1.23,.77) }
+        74% { transform:translateY(-.22px) scale(.94,1.09) }
+        86% { transform:translateY(.1px) scale(1.06,.95) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_inquirer_part si_inquirer_left">
+    <g>
+      <path d="M2.7 6H5.5Q6.15 6 6.15 6.65V7.5Q6.15 8.15 5.5 8.15H4.3Q4 8.15 4 8.45V15.55Q4 15.85 4.3 15.85H5.5Q6.15 15.85 6.15 16.5V17.35Q6.15 18 5.5 18H2.7Q1.5 18 1.5 16.8V7.2Q1.5 6 2.7 6Z"/>
+    </g>
+  </g>
+  <g class="si_inquirer_part si_inquirer_right">
+    <g>
+      <path d="M21.3 6H18.5Q17.85 6 17.85 6.65V7.5Q17.85 8.15 18.5 8.15H19.7Q20 8.15 20 8.45V15.55Q20 15.85 19.7 15.85H18.5Q17.85 15.85 17.85 16.5V17.35Q17.85 18 18.5 18H21.3Q22.5 18 22.5 16.8V7.2Q22.5 6 21.3 6Z"/>
+    </g>
+  </g>
+  <g fill="#e68a00">
+    <g class="si_inquirer_part si_inquirer_hook">
+      <g>
+        <path d="M9.36 6H14.64Q15.15 6 15.15 6.51V7.1H15.76Q16.25 7.1 16.25 7.59V10.66Q16.25 11.06 15.85 11.06H15.2V11.74Q15.2 12.09 14.85 12.09H14.15V12.75Q14.15 13.1 13.8 13.1H13.15V13.6Q13.15 14.05 12.7 14.05H11.3Q10.85 14.05 10.85 13.6V12.18Q10.85 11.8 11.23 11.8H11.92V11.12Q11.92 10.77 12.27 10.77H13V10.09Q13 9.74 13.35 9.74H14.2V9H13.5Q13.15 9 13.15 8.65V8H10.85V8.65Q10.85 9 10.5 9H9.8V9.84Q9.8 10.3 9.34 10.3H8.21Q7.75 10.3 7.75 9.84V7.59Q7.75 7.1 8.24 7.1H8.85V6.51Q8.85 6 9.36 6Z"/>
+      </g>
+    </g>
+    <g class="si_inquirer_part si_inquirer_dot">
+      <g>
+        <rect x="10.8" y="15.6" width="2.4" height="2.4" rx=".5"/>
+      </g>
+    </g>
+  </g>
+</svg>
