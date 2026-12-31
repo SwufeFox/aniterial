@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_flightaware" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_flightaware_takeoff {
+      0%   { transform: translate(-5px,1px) rotate(-21deg) scale(.72,.74) }
+      12%  { transform: translate(-5.48px,1.21px) rotate(-25deg) scale(.62,.69); animation-timing-function: cubic-bezier(.32,0,.66,.53) }
+      32%  { transform: translate(-3.54px,.22px) rotate(-13deg) scale(1.05,.82); animation-timing-function: linear }
+      49%  { transform: translate(-.86px,-.46px) rotate(-2deg) scale(1.13,.91); animation-timing-function: cubic-bezier(.32,.68,.64,1) }
+      63%  { transform: translate(.47px,-.34px) rotate(5deg) scale(1.04,1.02) }
+      77%  { transform: translate(-.16px,.12px) rotate(2deg) scale(.94,1.08) }
+      90%  { transform: translate(.06px,-.055px) rotate(-2deg) scale(1.02,.97) }
+      100% { transform: none }
+    }
+    @keyframes si_flightaware_trail {
+      0%   { opacity: 0; transform: translate(-.31px,.15px) scale(.1) }
+      30%  { opacity: 1; transform: translate(.055px,-.13px) scale(1.16,1.4) }
+      60%  { transform: translate(0,.06px) scale(.85,.77) }
+      82%  { transform: translate(0,-.03px) scale(1.04,1.08) }
+      100% { opacity: 1; transform: none }
+    }
+    .si_flightaware_auto, .si_flightaware_replay {
+      transform-origin: var(--si_flightaware_pivot,20.1px 9.6px);
+    }
+    .si_flightaware_auto, svg.si_flightaware:hover .si_flightaware_replay {
+      animation: si_flightaware_takeoff 760ms ease-in-out;
+    }
+    .si_flightaware_wake .si_flightaware_auto, svg.si_flightaware:hover .si_flightaware_wake .si_flightaware_replay {
+      animation: si_flightaware_trail 350ms ease-in-out var(--si_flightaware_delay) backwards;
+    }
+    svg.si_flightaware:hover .si_flightaware_auto {
+      transform: none !important;
+      opacity: 1 !important;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_flightaware_auto, .si_flightaware_replay { animation: none !important }
+    }
+  </style>
+  <g fill="none" stroke="#3469C1" stroke-width=".6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1.55 15.5V12.36H2.82M1.55 13.76H2.58M3.57 12.36V15.5M4.48 13.44V15.5"/>
+    <circle cx="4.48" cy="12.38" r=".34" fill="#3469C1" stroke="none"/>
+    <path d="M6.86 14.37C6.86 13.8 6.53 13.4 6.08 13.4C5.59 13.4 5.31 13.82 5.31 14.37C5.31 14.92 5.6 15.34 6.08 15.34C6.53 15.34 6.86 14.94 6.86 14.37ZM6.86 13.45V15.52C6.86 16.42 6.16 16.81 5.42 16.29"/>
+    <path d="M7.77 12.36V15.5M7.77 14.3C7.77 13.82 8.12 13.4 8.53 13.4C8.98 13.4 9.16 13.75 9.16 14.2V15.5M10.27 12.77V14.9Q10.27 15.63 10.87 15.48M9.8 13.46H10.83"/>
+    <path d="M11.45 15.5L12.53 12.33L13.64 15.5M13.79 13.46L14.39 15.5L15 13.71L15.62 15.5L16.24 13.46"/>
+    <path d="M18.19 14.46C18.19 13.83 17.87 13.4 17.42 13.4C16.93 13.4 16.65 13.84 16.65 14.46C16.65 15.09 16.93 15.53 17.42 15.53C17.87 15.53 18.19 15.09 18.19 14.46ZM18.19 13.45V15.5M19.1 13.45V15.5M19.1 14.48Q19.1 13.4 19.98 13.4"/>
+    <path d="M20.4 14.39H21.99C21.99 13.83 21.72 13.4 21.23 13.4C20.72 13.4 20.39 13.83 20.39 14.46C20.39 15.41 21.16 15.83 21.91 15.29" stroke-width=".56"/>
+    <path d="M11.85 14.41L12.98 13.52" stroke="#249AF6" stroke-width=".54"/>
+  </g>
+  <g class="si_flightaware_wake" fill="none" stroke="#249AF6" stroke-linecap="round" stroke-width=".54">
+    <g class="si_flightaware_auto" style="--si_flightaware_pivot:13.62px 12.23px;--si_flightaware_delay:210ms">
+      <g class="si_flightaware_replay"><path d="M13.45 12.39L13.79 12.07"/></g>
+    </g>
+    <g class="si_flightaware_auto" style="--si_flightaware_pivot:14.58px 11.43px;--si_flightaware_delay:290ms">
+      <g class="si_flightaware_replay"><path d="M14.39 11.56L14.77 11.3"/></g>
+    </g>
+    <g class="si_flightaware_auto" style="--si_flightaware_pivot:15.62px 10.84px;--si_flightaware_delay:370ms">
+      <g class="si_flightaware_replay"><path d="M15.42 10.94L15.82 10.74"/></g>
+    </g>
+    <g class="si_flightaware_auto" style="--si_flightaware_pivot:16.75px 10.42px;--si_flightaware_delay:450ms">
+      <g class="si_flightaware_replay"><path d="M16.53 10.49L16.97 10.35"/></g>
+    </g>
+  </g>
+  <g class="si_flightaware_auto">
+    <g class="si_flightaware_replay">
+      <path fill="#249AF6" d="M18.21 9.89L17.65 9.28C17.45 9.06 17.73 8.79 17.98 8.94L18.73 9.45L19.66 9.16L18.91 7.64C18.75 7.29 19.16 7.07 19.4 7.3L20.97 8.84L21.82 8.68C22.27 8.6 22.57 8.74 22.6 8.96C22.64 9.19 22.41 9.42 22.01 9.53L21.18 9.76L20.45 11.81C20.33 12.13 19.87 12.08 19.89 11.71L19.95 10.01L18.93 10.17L18.45 10.96C18.31 11.21 17.95 11.08 18.02 10.77Z"/>
+    </g>
+  </g>
+</svg>

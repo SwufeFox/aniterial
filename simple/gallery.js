@@ -1090,5 +1090,6 @@ const simpleIcons = {
 "si_flat":{"title":"Flat","slug":"flat","hex":"3481FE","source":"https://github.com/netless-io/flat/blob/525b2247f36e96ae2f9e6a39b4fe0967152305f2/desktop/renderer-app/src/assets/image/logo.svg","group":5,"jelly":"Filter"},
 "si_flathub":{"title":"Flathub","slug":"flathub","hex":"000000","source":"https://flathub.org","group":8,"jelly":"Workspace"},
 "si_flatpak":{"title":"Flatpak","slug":"flatpak","hex":"4A90D9","source":"https://flatpak.org/press","guidelines":"https://flatpak.org/press","license":{"type":"CC-BY-3.0"},"group":5,"jelly":"Archive"},
-"si_flickr":{"title":"Flickr","slug":"flickr","hex":"0063DC","source":"https://www.flickr.com","group":5,"jelly":"More"}
+"si_flickr":{"title":"Flickr","slug":"flickr","hex":"0063DC","source":"https://www.flickr.com","group":5,"jelly":"More"},
+"si_flightaware":{"title":"Flightaware","slug":"flightaware","hex":"19315B","source":"https://flightaware.com/about/logo","group":5,"jelly":"Share"}
 }
