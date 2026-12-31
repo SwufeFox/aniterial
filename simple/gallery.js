@@ -1404,5 +1404,6 @@ const simpleIcons = {
 "si_homify":{"title":"homify","slug":"homify","hex":"7DCDA3","source":"https://www.homify.com","group":4,"jelly":"Mail"},
 "si_honda":{"title":"Honda","slug":"honda","hex":"E40521","source":"https://www.honda.ie","group":1,"jelly":"Stop"},
 "si_honey":{"title":"Honey","slug":"honey","hex":"FF6801","source":"https://www.joinhoney.com","group":2,"jelly":"Flame"},
-"si_honeybadger":{"title":"Honeybadger","slug":"honeybadger","hex":"EA5937","source":"https://www.honeybadger.io/assets","group":1,"jelly":"Bolt"}
+"si_honeybadger":{"title":"Honeybadger","slug":"honeybadger","hex":"EA5937","source":"https://www.honeybadger.io/assets","group":1,"jelly":"Bolt"},
+"si_honeygain":{"title":"Honeygain","slug":"honeygain","hex":"F9C900","source":"https://www.honeygain.com","guidelines":"https://www.honeygain.com/brand-assets","group":3,"jelly":"Coin"}
 }
