@@ -993,5 +993,6 @@ const simpleIcons = {
 "si_esbuild":{"title":"esbuild","slug":"esbuild","hex":"FFCF00","source":"https://github.com/evanw/esbuild/blob/ac542f913908d7326b65eb2e01f0559ed135a40e/images/logo.svg","group":3,"jelly":"Bolt"},
 "si_esea":{"title":"ESEA","slug":"esea","hex":"0E9648","source":"https://play.esea.net","group":4,"jelly":"Star"},
 "si_eslgaming":{"title":"ESLGaming","slug":"eslgaming","hex":"FFFF09","source":"https://brand.eslgaming.com","guidelines":"https://brand.eslgaming.com","group":3,"jelly":"Coin"},
-"si_eslint":{"title":"ESLint","slug":"eslint","hex":"4B32C3","source":"https://eslint.org","group":5,"jelly":"Memory"}
+"si_eslint":{"title":"ESLint","slug":"eslint","hex":"4B32C3","source":"https://eslint.org","group":5,"jelly":"Memory"},
+"si_esotericsoftware":{"title":"Esoteric Software","slug":"esotericsoftware","hex":"3FA9F5","source":"https://esotericsoftware.com/forum/d/25405-sheildsio-branding","guidelines":"https://esotericsoftware.com/branding","group":5,"jelly":"ExternalLink"}
 }
