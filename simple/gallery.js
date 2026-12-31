@@ -1087,5 +1087,6 @@ const simpleIcons = {
 "si_fizz":{"title":"Fizz","slug":"fizz","hex":"00D672","source":"https://fizz.ca","group":4,"jelly":"Activity"},
 "si_flashforge":{"title":"Flashforge","slug":"flashforge","hex":"000000","source":"https://www.flashforge.com","group":8,"jelly":"Gem"},
 "si_flask":{"title":"Flask","slug":"flask","hex":"3BABC3","source":"https://github.com/pallets/flask/blob/85c5d93cbd049c4bd0679c36fd1ddcae8c37b642/docs/_static/flask-icon.svg","group":5,"jelly":"Edit"},
-"si_flat":{"title":"Flat","slug":"flat","hex":"3481FE","source":"https://github.com/netless-io/flat/blob/525b2247f36e96ae2f9e6a39b4fe0967152305f2/desktop/renderer-app/src/assets/image/logo.svg","group":5,"jelly":"Filter"}
+"si_flat":{"title":"Flat","slug":"flat","hex":"3481FE","source":"https://github.com/netless-io/flat/blob/525b2247f36e96ae2f9e6a39b4fe0967152305f2/desktop/renderer-app/src/assets/image/logo.svg","group":5,"jelly":"Filter"},
+"si_flathub":{"title":"Flathub","slug":"flathub","hex":"000000","source":"https://flathub.org","group":8,"jelly":"Workspace"}
 }
