@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_k3s" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_k3s_frame, .si_k3s_face { transform-origin: 12px 12px }
+      .si_k3s_frame, svg.si_k3s:hover .si_k3s_face {
+        animation: si_k3s_spring 745ms ease-in-out;
+      }
+      .si_k3s_ray, svg.si_k3s:hover .si_k3s_ray path {
+        animation: si_k3s_send 700ms cubic-bezier(.38,0,.24,1) var(--si_k3s_delay, 0ms);
+      }
+      svg.si_k3s:hover .si_k3s_frame { transform: none !important }
+      svg.si_k3s:hover .si_k3s_ray {
+        stroke-dashoffset: 0 !important;
+        stroke-width: 2.4 !important;
+      }
+      @keyframes si_k3s_spring {
+        0%, 100% { transform: scale(1) }
+        20% { transform: scale(1.045,.915) }
+        41% { transform: scale(.955,1.083) }
+        58% { transform: scale(1.047,.976) }
+        78% { transform: scale(.987,1.015) }
+      }
+      @keyframes si_k3s_send {
+        0%, 100% { stroke-dashoffset: 0; stroke-width: 2.4 }
+        19% { stroke-dashoffset: 3.8; stroke-width: 2.68 }
+        43% { stroke-dashoffset: -2.45; stroke-width: 2.22 }
+        65% { stroke-dashoffset: .74; stroke-width: 2.5 }
+        83% { stroke-dashoffset: -.34; stroke-width: 2.36 }
+      }
+    }
+  </style>
+  <g class="si_k3s_frame">
+    <g class="si_k3s_face">
+      <rect x="1.5" y="4.25" width="21" height="16.5" rx="3.25" fill="#F1A008"/>
+      <rect x="1.5" y="3.25" width="21" height="16.5" rx="3.25" fill="#FFC02C"/>
+      <g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4.6 18">
+        <g class="si_k3s_ray">
+          <path d="M12 10.65V6.05"/>
+        </g>
+        <g class="si_k3s_ray" transform="rotate(120 12 13.25)" style="--si_k3s_delay:50ms">
+          <path d="M12 10.65V6.05"/>
+        </g>
+        <g class="si_k3s_ray" transform="rotate(-120 12 13.25)" style="--si_k3s_delay:100ms">
+          <path d="M12 10.65V6.05"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

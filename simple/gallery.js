@@ -1584,5 +1584,6 @@ const simpleIcons = {
 "si_junit5":{"title":"JUnit5","slug":"junit5","hex":"25A162","source":"https://github.com/junit-team/junit5/blob/86465f4f491219ad0c0cf9c64eddca7b0edeb86f/assets/img/junit5-logo.svg","group":4,"jelly":"Status"},
 "si_just":{"title":"Just","slug":"just","hex":"000000","source":"https://just.systems","group":8,"jelly":"Pause"},
 "si_justeat":{"title":"Just Eat","slug":"justeat","hex":"FF8000","source":"https://brand-box.marketing.just-eat.com","guidelines":"https://brand-box.marketing.just-eat.com","aliases":{"aka":["Just Eat Takeaway.com"],"loc":{"bg-BG":"Takeaway.com","de-AT":"Lieferando.at","de-DE":"Lieferando.de","en-AU":"Menulog","en-US":"Grubhub","fr-CA":"Skip","he-IL":"10bis","nl-NL":"Thuisbezorgd.nl","pl-PL":"Pyszne.pl","sk-SK":"Bistro.sk"}},"group":2,"jelly":"Home"},
-"si_justgiving":{"title":"JustGiving","slug":"justgiving","hex":"AD29B6","source":"https://justgiving.com","group":7,"jelly":"Retry"}
+"si_justgiving":{"title":"JustGiving","slug":"justgiving","hex":"AD29B6","source":"https://justgiving.com","group":7,"jelly":"Retry"},
+"si_k3s":{"title":"K3s","slug":"k3s","hex":"FFC61C","source":"https://k3s.io","group":3,"jelly":"Plus"}
 }
