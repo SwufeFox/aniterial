@@ -1250,5 +1250,6 @@ const simpleIcons = {
 "si_googlecalendar":{"title":"Google Calendar","slug":"googlecalendar","hex":"4285F4","source":"https://fonts.gstatic.com/s/i/productlogos/calendar_2020q4/v8/192px.svg","group":5,"jelly":"Calendar"},
 "si_googlecampaignmanager360":{"title":"Google Campaign Manager 360","slug":"googlecampaignmanager360","hex":"1E8E3E","source":"https://developers.google.com/doubleclick-advertisers","group":4,"jelly":"Repost"},
 "si_googlecardboard":{"title":"Google Cardboard","slug":"googlecardboard","hex":"FF7143","source":"https://arvr.google.com/cardboard/images/header/vr-home.svg","group":2,"jelly":"Tag"},
-"si_googlecast":{"title":"Google Cast","slug":"googlecast","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-cast/visual-identity/visual-identity","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-cast","aliases":{"old":["Chromecast"]},"group":5,"jelly":"Monitor"}
+"si_googlecast":{"title":"Google Cast","slug":"googlecast","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-cast/visual-identity/visual-identity","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-cast","aliases":{"old":["Chromecast"]},"group":5,"jelly":"Monitor"},
+"si_googlechat":{"title":"Google Chat","slug":"googlechat","hex":"34A853","source":"https://support.google.com/chat/answer/9455386","group":4,"jelly":"Mail"}
 }
