@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_homeassistant" viewBox="0 0 24 24" width="128" height="128" fill="#fff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_homeassistant_lift {
+        0%,100% { transform:none }
+        13% { transform:scale(1.076,.867) }
+        33% { transform:scale(.943,1.047) }
+        52% { transform:scale(1.038,.959) }
+        71% { transform:scale(.983,1.019) }
+        87% { transform:scale(1.007,.993) }
+      }
+      @keyframes si_homeassistant_connect {
+        from { stroke-dashoffset:var(--run) }
+        to { stroke-dashoffset:0 }
+      }
+      @keyframes si_homeassistant_wake {
+        0% { transform:translate(var(--in)) scale(.74); fill:#82defb }
+        31% { transform:translate(var(--out)) scale(1.29,1.24); fill:#fff }
+        54% { transform:scale(.9,.92) }
+        77% { transform:scale(1.065,1.045) }
+        100% { transform:none; fill:#fff }
+      }
+      .si_homeassistant_part > g { transform-origin:inherit }
+      .si_homeassistant_part,svg.si_homeassistant:hover .si_homeassistant_part > g {
+        animation:var(--motion) backwards;
+      }
+      svg.si_homeassistant:hover .si_homeassistant_part { transform:none!important }
+      .si_homeassistant_wire {
+        --motion:si_homeassistant_connect var(--time,218ms) linear var(--wait);
+        stroke-dasharray:var(--run) 24;
+      }
+      .si_homeassistant_node { --motion:si_homeassistant_wake 380ms ease-in-out var(--wait) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_homeassistant_part" style="transform-origin:12px 22.35px;--motion:si_homeassistant_lift 750ms ease-in-out">
+    <g>
+      <path fill="#0bb6ef" d="M12 1.65c1.29 0 2.24.56 3.3 1.47l4.94 4.24c1.48 1.27 2.01 2.6 2.01 4.5v5.85c0 3.05-1.59 4.64-4.64 4.64H6.39c-3.05 0-4.64-1.59-4.64-4.64v-5.85c0-1.9.53-3.23 2.01-4.5L8.7 3.12C9.76 2.21 10.71 1.65 12 1.65Z"/>
+      <g fill="none" stroke="#fff" stroke-width="1.72">
+        <path stroke="#82defb" stroke-width="1.44" d="M12 22.35V8.45M12 21.72l-5.1-5.1M12 18.95l5.1-5.1"/>
+        <g class="si_homeassistant_part si_homeassistant_wire" style="--run:14;--time:440ms;--wait:60ms">
+          <g><path d="M12 22.35V8.45"/></g>
+        </g>
+        <g class="si_homeassistant_part si_homeassistant_wire" style="--run:7.3;--wait:80ms">
+          <g><path d="M12 21.72l-5.1-5.1"/></g>
+        </g>
+        <g class="si_homeassistant_part si_homeassistant_wire" style="--run:7.3;--wait:166ms">
+          <g><path d="M12 18.95l5.1-5.1"/></g>
+        </g>
+      </g>
+      <g class="si_homeassistant_part si_homeassistant_node" style="transform-origin:6.9px 16.62px;--in:.6px,.6px;--out:-.34px,-.34px;--wait:250ms">
+        <g><circle cx="6.9" cy="16.62" r="1.9"/></g>
+      </g>
+      <g class="si_homeassistant_part si_homeassistant_node" style="transform-origin:17.1px 13.85px;--in:-.6px,.6px;--out:.34px,-.34px;--wait:334ms">
+        <g><circle cx="17.1" cy="13.85" r="1.9"/></g>
+      </g>
+      <g class="si_homeassistant_part si_homeassistant_node" style="transform-origin:12px 8.45px;--in:0px,.85px;--out:0px,-.48px;--wait:420ms">
+        <g><circle cx="12" cy="8.45" r="1.95"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
