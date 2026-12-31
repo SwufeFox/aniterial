@@ -1382,5 +1382,6 @@ const simpleIcons = {
 "si_heroicgameslauncher":{"title":"Heroic Games Launcher","slug":"heroicgameslauncher","hex":"4B93FF","source":"https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/blob/aefe212367acbce1964491c8e254826b124e34cb/src/frontend/assets/heroic-icon.svg","group":5,"jelly":"Approval"},
 "si_heroui":{"title":"HeroUI","slug":"heroui","hex":"000000","source":"https://www.heroui.com","aliases":{"old":["NextUI"]},"group":8,"jelly":"Monitor"},
 "si_hetzner":{"title":"Hetzner","slug":"hetzner","hex":"D50C2D","source":"https://www.hetzner.com","group":1,"jelly":"Stop"},
-"si_hevy":{"title":"Hevy","slug":"hevy","hex":"000000","source":"https://www.hevyapp.com","group":8,"jelly":"Link"}
+"si_hevy":{"title":"Hevy","slug":"hevy","hex":"000000","source":"https://www.hevyapp.com","group":8,"jelly":"Link"},
+"si_hexlet":{"title":"Hexlet","slug":"hexlet","hex":"116EF5","source":"https://hexlet.io","aliases":{"loc":{"ru-RU":"Хекслет"}},"group":5,"jelly":"GraduationCap"}
 }
