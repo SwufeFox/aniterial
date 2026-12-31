@@ -1,0 +1,84 @@
+<svg class="si_kiwix" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Offline knowledge">
+  <style>
+    .si_kiwix_leaf { opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_kiwix_book, .si_kiwix_book > g { transform-origin:12px 22px }
+      .si_kiwix_world, .si_kiwix_world > g, .si_kiwix_land, .si_kiwix_land > g { transform-origin:12px 8.15px }
+      .si_kiwix_leaf, .si_kiwix_leaf > g { transform-origin:12px 17.5px }
+      .si_kiwix_book, svg.si_kiwix:hover .si_kiwix_book > g { animation:si_kiwix_flex .74s ease-in-out }
+      .si_kiwix_leaf, svg.si_kiwix:hover .si_kiwix_leaf > g { animation:si_kiwix_turn .64s linear }
+      .si_kiwix_world, svg.si_kiwix:hover .si_kiwix_world > g { animation:si_kiwix_rise .75s ease-in-out }
+      .si_kiwix_land, svg.si_kiwix:hover .si_kiwix_land > g { animation:si_kiwix_spin .8s ease-in-out }
+      svg.si_kiwix:hover .si_kiwix_auto { transform:none !important }
+      svg.si_kiwix:hover .si_kiwix_leaf { opacity:1 !important }
+      svg.si_kiwix:hover .si_kiwix_leaf > g { opacity:0 }
+      @keyframes si_kiwix_flex {
+        0%,100% { transform:none }
+        15% { transform:scale(1.04,.91) }
+        39% { transform:scale(.978,1.025) }
+        66% { transform:scale(1.02,.955) }
+        83% { transform:scale(.996,1.01) }
+      }
+      @keyframes si_kiwix_turn {
+        0% { opacity:0; transform:none }
+        15% { opacity:1; transform:scaleX(.94) skewY(-7deg) }
+        29% { opacity:1; transform:scaleX(.62) skewY(-15deg) }
+        43% { opacity:1; transform:scaleX(0) skewY(-20deg) }
+        57% { opacity:1; transform:scaleX(-.62) skewY(-15deg) }
+        74% { opacity:1; transform:scaleX(-.97) skewY(-3deg) }
+        81% { opacity:.86; transform:scaleX(-1) }
+        100% { opacity:0; transform:scaleX(-1) }
+      }
+      @keyframes si_kiwix_rise {
+        0% { transform:translateY(2.3px) scale(.83) }
+        17% { transform:translateY(3.15px) scale(.96,.72); animation-timing-function:cubic-bezier(.25,.02,.18,1) }
+        49% { transform:translateY(-.36px) scale(.965,1.065) }
+        69% { transform:translateY(.52px) scale(1.05,.93) }
+        85% { transform:translateY(-.12px) scale(.99,1.02) }
+        100% { transform:none }
+      }
+      @keyframes si_kiwix_spin {
+        0%,18% { transform:translateX(1.9px) rotate(9deg) }
+        53% { transform:translateX(-.85px) rotate(-6deg) }
+        76% { transform:translateX(.2px) rotate(2deg) }
+        100% { transform:none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_kiwix_horizon">
+      <path d="M0 0H24V10.35H20C17.1 10.35 14 11.42 12 12.95C10 11.42 6.9 10.35 4 10.35H0Z"/>
+    </clipPath>
+    <clipPath id="si_kiwix_globe">
+      <circle cx="12" cy="8.15" r="6.6"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g clip-path="url(#si_kiwix_horizon)">
+    <g class="si_kiwix_world si_kiwix_auto">
+      <g>
+        <g clip-path="url(#si_kiwix_globe)">
+          <path fill="#1764B8" d="M5 1H19V15H5Z"/>
+          <g class="si_kiwix_land si_kiwix_auto">
+            <g>
+              <path fill="#00D4B6" d="M1-3H10.9C10.35-.45 10.7 1.23 12.14 2.05C13.55 2.84 13.15 4.43 11.64 4.58C9.35 4.79 10.58 6.62 8.39 6.62C6.93 6.62 7.03 8.02 8.39 8.18C10.96 8.46 12.1 9.38 11.78 10.92C11.55 12.02 10.14 12.45 10.04 13.9C9.97 14.72 8.97 14.49 8.93 13.69C8.84 11.79 7.04 11.69 7.04 9.98C7.04 8.22 4.68 8.72 4.08 6.38L1 6Z"/>
+              <path fill="#83F4C9" d="M23 2.9C19 3.19 16.33 3.16 15.82 4.93C15.45 6.21 14.04 5.76 13.24 7.14C12.43 8.55 13.46 9.66 14.56 9.74C16.21 9.87 15.19 11.7 16.45 12.01C17.79 12.34 18.55 9.43 19.22 9.09L23 8Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_kiwix_book si_kiwix_auto">
+    <g>
+      <path fill="#305BA5" d="M1.82 16.4H6.2L12 20.55L17.8 16.4H22.18V19.02C22.18 20.08 21.45 20.78 20.34 20.78C16.98 20.78 14.78 21.21 12.79 22.22Q12 22.63 11.21 22.22C9.22 21.21 7.02 20.78 3.66 20.78C2.55 20.78 1.82 20.08 1.82 19.02Z"/>
+      <path fill="#239AF1" d="M1.6 13.78C1.6 12.53 2.33 11.82 3.64 11.82C6.32 11.82 8.98 12.78 10.67 14.04Q11.24 14.46 11.24 15.2V20.66Q11.24 21.11 10.84 20.88C8.88 19.72 6.66 19.28 3.61 19.28C2.36 19.28 1.6 18.56 1.6 17.32Z"/>
+      <path fill="#239AF1" d="M22.4 13.78C22.4 12.53 21.67 11.82 20.36 11.82C17.68 11.82 15.02 12.78 13.33 14.04Q12.76 14.46 12.76 15.2V20.66Q12.76 21.11 13.16 20.88C15.12 19.72 17.34 19.28 20.39 19.28C21.64 19.28 22.4 18.56 22.4 17.32Z"/>
+      <g class="si_kiwix_leaf si_kiwix_auto">
+        <g>
+          <path fill="#66D6FF" d="M22.4 13.78C22.4 12.53 21.67 11.82 20.36 11.82C17.68 11.82 15.02 12.78 13.33 14.04Q12.76 14.46 12.76 15.2V20.66Q12.76 21.11 13.16 20.88C15.12 19.72 17.34 19.28 20.39 19.28C21.64 19.28 22.4 18.56 22.4 17.32Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
