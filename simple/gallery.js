@@ -1604,5 +1604,6 @@ const simpleIcons = {
 "si_kaspersky":{"title":"Kaspersky","slug":"kaspersky","hex":"006D5C","source":"https://www.kaspersky.com","group":5,"jelly":"Enter"},
 "si_katana":{"title":"Katana","slug":"katana","hex":"000000","source":"https://www.foundry.com/products/katana","group":8,"jelly":"Context"},
 "si_kaufland":{"title":"Kaufland","slug":"kaufland","hex":"E10915","source":"https://www.kaufland.com","group":1,"jelly":"Stop"},
-"si_kde":{"title":"KDE","slug":"kde","hex":"1D99F3","source":"https://kde.org/stuff/clipart","guidelines":"https://kde.org/stuff/clipart","aliases":{"old":["K Desktop Environment"]},"group":5,"jelly":"Settings"}
+"si_kde":{"title":"KDE","slug":"kde","hex":"1D99F3","source":"https://kde.org/stuff/clipart","guidelines":"https://kde.org/stuff/clipart","aliases":{"old":["K Desktop Environment"]},"group":5,"jelly":"Settings"},
+"si_kdeneon":{"title":"KDE neon","slug":"kdeneon","hex":"3DC08D","source":"https://community.kde.org/Neon","group":4,"jelly":"Status"}
 }
