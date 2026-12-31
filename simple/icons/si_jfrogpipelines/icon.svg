@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_jfrogpipelines" fill="#38B647">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_jfrogpipelines_rotor, .si_jfrogpipelines_rotor > g,
+      .si_jfrogpipelines_hub, .si_jfrogpipelines_hub > g { transform-origin: 11.55px 10.55px }
+      .si_jfrogpipelines_pipe, .si_jfrogpipelines_pipe > g { transform-origin: 12px 21.5px }
+      .si_jfrogpipelines_rotor, svg.si_jfrogpipelines:hover .si_jfrogpipelines_rotor > g {
+        animation: si_jfrogpipelines_turn 750ms ease-in-out
+      }
+      .si_jfrogpipelines_hub, svg.si_jfrogpipelines:hover .si_jfrogpipelines_hub > g {
+        animation: si_jfrogpipelines_click 780ms ease-in-out
+      }
+      .si_jfrogpipelines_pipe, svg.si_jfrogpipelines:hover .si_jfrogpipelines_pipe > g {
+        animation: si_jfrogpipelines_pop 800ms ease-in-out
+      }
+      .si_jfrogpipelines_flow, svg.si_jfrogpipelines:hover .si_jfrogpipelines_flow > path {
+        animation: si_jfrogpipelines_fill 800ms cubic-bezier(.4,0,.25,1)
+      }
+      svg.si_jfrogpipelines:hover :is(.si_jfrogpipelines_rotor,.si_jfrogpipelines_hub,.si_jfrogpipelines_pipe) {
+        transform: none !important
+      }
+      @keyframes si_jfrogpipelines_turn {
+        0% { transform: translateY(0) scale(1) rotate(0deg) }
+        16% { transform: translateY(-.24px) scale(1.045,.92) rotate(-17deg); animation-timing-function: cubic-bezier(.52,.04,.25,1) }
+        76% { transform: translateY(-.42px) scale(.96,.925) rotate(373deg) }
+        89% { transform: translateY(0) scale(.985,1.022) rotate(356deg) }
+        100% { transform: translateY(0) scale(1) rotate(360deg) }
+      }
+      @keyframes si_jfrogpipelines_click {
+        0%,10%,100% { transform: none }
+        25% { transform: translateY(-.3px) scale(.77,.83) }
+        53% { transform: translateY(-.42px) scale(1.04,.94) }
+        74% { transform: translateY(-.4px) scale(.9,.84) }
+        88% { transform: scale(1.06,1.03) }
+      }
+      @keyframes si_jfrogpipelines_fill {
+        0%,16% { stroke-dashoffset: 17.2 }
+        76%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_jfrogpipelines_pop {
+        0%,65%,100% { transform: none }
+        76% { transform: scale(1.07,.8) }
+        87% { transform: scale(.97,1.14) }
+        95% { transform: scale(1.012,.96) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_jfrogpipelines_rotor">
+    <g>
+      <path fill="#13C392" d="M11.96 18.39A7.85 7.85 0 0 1 10.08 2.84V2.07Q10.08 1.11 10.88 1.64L13.24 3.26Q13.89 3.73 13.25 4.23L10.91 5.89Q10.08 6.43 10.08 5.48V5.2A5.55 5.55 0 0 0 11.96 16.09Z"/>
+      <path d="M11.55 16.1A5.55 5.55 0 0 0 14.79 6.04Q14.2 5.62 14.74 4.97L16.05 3.39Q16.72 2.6 17.55 3.27L18.85 4.42Q19.63 5.09 18.98 5.91L18.25 6.8Q18.77 7.72 19 8.71L20.13 8.78Q21.13 8.84 21.07 9.86L20.95 11.68Q20.87 12.7 19.86 12.62L18.89 12.55Q18.6 13.63 17.96 14.54L18.59 15.42Q19.13 16.24 18.33 16.84L16.85 17.95Q15.99 18.59 15.36 17.78L14.87 17.13Q13.39 18.4 11.55 18.4Z"/>
+    </g>
+  </g>
+  <g class="si_jfrogpipelines_hub">
+    <g>
+      <circle cx="11.55" cy="10.55" r="2.2" fill="none" stroke="#38B647" stroke-width="1.6"/>
+    </g>
+  </g>
+  <g class="si_jfrogpipelines_pipe" fill="none" stroke="#38B647" stroke-width="2.1" stroke-linecap="round">
+    <g>
+      <path opacity=".27" d="M3.4 21.5H20.6"/>
+      <g class="si_jfrogpipelines_flow">
+        <path stroke-dasharray="17.2 36" d="M3.4 21.5H20.6"/>
+      </g>
+    </g>
+  </g>
+</svg>

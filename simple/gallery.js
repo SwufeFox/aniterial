@@ -1552,5 +1552,6 @@ const simpleIcons = {
 "si_jetblue":{"title":"JetBlue","slug":"jetblue","hex":"001E59","source":"https://www.jetblue.com","group":5,"jelly":"Share"},
 "si_jetbrains":{"title":"JetBrains","slug":"jetbrains","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Workspace"},
 "si_jetpackcompose":{"title":"Jetpack Compose","slug":"jetpackcompose","hex":"4285F4","source":"https://developer.android.com/jetpack/compose/","group":5,"jelly":"Gem"},
-"si_jfrog":{"title":"JFrog","slug":"jfrog","hex":"40BE46","source":"https://jfrog.com/brand-guidelines","guidelines":"https://jfrog.com/brand-guidelines","group":4,"jelly":"Sprout"}
+"si_jfrog":{"title":"JFrog","slug":"jfrog","hex":"40BE46","source":"https://jfrog.com/brand-guidelines","guidelines":"https://jfrog.com/brand-guidelines","group":4,"jelly":"Sprout"},
+"si_jfrogpipelines":{"title":"JFrog Pipelines","slug":"jfrogpipelines","hex":"40BE46","source":"https://jfrog.com/pipelines/","guidelines":"https://jfrog.com/brand-guidelines/","group":4,"jelly":"Settings"}
 }
