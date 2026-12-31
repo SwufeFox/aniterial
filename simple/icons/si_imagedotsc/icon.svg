@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_imagedotsc" width="128" height="128" viewBox="0 0 24 24">
+  <title>Image.sc</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_imagedotsc_iris {
+        --si_imagedotsc_motion: si_imagedotsc_focus 740ms;
+        transform-origin: 12px 12px;
+      }
+      .si_imagedotsc_blade {
+        --si_imagedotsc_motion: si_imagedotsc_open 740ms;
+        transform-origin: 12px 6.4px;
+      }
+      .si_imagedotsc_glint {
+        --si_imagedotsc_motion: si_imagedotsc_sweep 340ms var(--si_imagedotsc_delay);
+        transform-origin: 9.5px 3.5px;
+      }
+      .si_imagedotsc_replay { transform-origin: inherit }
+      .si_imagedotsc_iris, .si_imagedotsc_blade, .si_imagedotsc_glint,
+      svg.si_imagedotsc:hover .si_imagedotsc_replay {
+        animation: var(--si_imagedotsc_motion) cubic-bezier(.35,0,.24,1);
+      }
+      svg.si_imagedotsc:hover :is(.si_imagedotsc_iris,.si_imagedotsc_blade,.si_imagedotsc_glint) {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_imagedotsc_focus {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        15% { transform: rotate(-8deg) scale(.95,.87) }
+        43% { transform: rotate(32deg) scale(.99) }
+        69% { transform: rotate(-6deg) scale(1.035,.97) }
+        86% { transform: rotate(2deg) scale(.99,1.01) }
+      }
+      @keyframes si_imagedotsc_open {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        15% { transform: translate(0,.16px) scale(1,.98) }
+        40%, 46% { transform: translate(-.14px,-1.79px) scale(.81) }
+        66% { transform: translate(0,.18px) scale(1.01) }
+        84% { transform: translate(0,-.15px) scale(.986) }
+      }
+      @keyframes si_imagedotsc_sweep {
+        0%, 100% { transform: scale(1); opacity: 1 }
+        23% { transform: scale(.48); opacity: .2 }
+        58% { transform: translate(.1px,-.05px) scale(1.32); opacity: 1 }
+        80% { transform: scale(.92); opacity: .9 }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_imagedotsc_ends" fill="currentColor"
+          d="M14.2 4.46 16.19 3.31Q16.3 3.4 16.3 3.53V5.14L14.2 6.36Z
+             M10.34 8.55H12.03L13.24 10.65H10.34Z"/>
+    <path id="si_imagedotsc_face"
+          d="M9.13 2.1H14.87Q16.3 2.1 16.3 3.53L14.2 4.74Q14.2 4.2 13.66 4.2H10.34
+             Q9.8 4.2 9.8 4.74V8.01Q9.8 8.55 10.34 8.55H10.58L11.79 10.65H9.13
+             Q7.7 10.65 7.7 9.22V3.53Q7.7 2.1 9.13 2.1Z"/>
+    <g id="si_imagedotsc_link">
+      <use href="#si_imagedotsc_ends"/>
+      <use href="#si_imagedotsc_face"/>
+    </g>
+    <path id="si_imagedotsc_light" fill="none" stroke="white" stroke-opacity=".54"
+          stroke-width=".62" stroke-linecap="round" d="M8.72 4.09Q8.72 3.08 9.76 3.08H10.3"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_imagedotsc_iris">
+    <g class="si_imagedotsc_replay">
+      <!-- The top link threads behind the coral link and over the lavender one. -->
+      <g class="si_imagedotsc_blade" color="#007997">
+        <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_ends"/></g>
+      </g>
+      <g transform="rotate(60 12 12)" fill="#ff6964" color="#d63e4d">
+        <g class="si_imagedotsc_blade">
+          <g class="si_imagedotsc_replay">
+            <use href="#si_imagedotsc_link"/>
+            <g class="si_imagedotsc_glint" style="--si_imagedotsc_delay:260ms">
+              <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_light"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(120 12 12)" fill="#9876fa" color="#704bce">
+        <g class="si_imagedotsc_blade">
+          <g class="si_imagedotsc_replay">
+            <use href="#si_imagedotsc_link"/>
+            <g class="si_imagedotsc_glint" style="--si_imagedotsc_delay:310ms">
+              <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_light"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)" fill="#04a3b6" color="#007997">
+        <g class="si_imagedotsc_blade">
+          <g class="si_imagedotsc_replay">
+            <use href="#si_imagedotsc_link"/>
+            <g class="si_imagedotsc_glint" style="--si_imagedotsc_delay:360ms">
+              <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_light"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(240 12 12)" fill="#ff6964" color="#d63e4d">
+        <g class="si_imagedotsc_blade">
+          <g class="si_imagedotsc_replay">
+            <use href="#si_imagedotsc_link"/>
+            <g class="si_imagedotsc_glint" style="--si_imagedotsc_delay:410ms">
+              <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_light"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(300 12 12)" fill="#9876fa" color="#704bce">
+        <g class="si_imagedotsc_blade">
+          <g class="si_imagedotsc_replay">
+            <use href="#si_imagedotsc_link"/>
+            <g class="si_imagedotsc_glint" style="--si_imagedotsc_delay:460ms">
+              <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_light"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_imagedotsc_blade" fill="#04a3b6">
+        <g class="si_imagedotsc_replay">
+          <use href="#si_imagedotsc_face"/>
+          <g class="si_imagedotsc_glint" style="--si_imagedotsc_delay:210ms">
+            <g class="si_imagedotsc_replay"><use href="#si_imagedotsc_light"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
