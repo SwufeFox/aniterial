@@ -1678,5 +1678,6 @@ const simpleIcons = {
 "si_kuula":{"title":"Kuula","slug":"kuula","hex":"4092B4","source":"https://kuula.co","group":5,"jelly":"Camera"},
 "si_kx":{"title":"KX","slug":"kx","hex":"101820","source":"https://kx.com/news-room","guidelines":"https://kx.com/news-room","group":8,"jelly":"Code"},
 "si_kyocera":{"title":"Kyocera","slug":"kyocera","hex":"DF0522","source":"https://uk.kyocera.com","group":1,"jelly":"Group"},
-"si_lequipe":{"title":"L'Équipe","slug":"lequipe","hex":"E42829","source":"https://commons.wikimedia.org/wiki/File:L_Equipe_Logo.svg","group":1,"jelly":"Checkpoint"}
+"si_lequipe":{"title":"L'Équipe","slug":"lequipe","hex":"E42829","source":"https://commons.wikimedia.org/wiki/File:L_Equipe_Logo.svg","group":1,"jelly":"Checkpoint"},
+"si_labex":{"title":"LabEx","slug":"labex","hex":"2E7EEE","source":"https://labex.io","guidelines":"https://labex.io/questions/labex-logo-guidelines-162947","group":5,"jelly":"Terminal"}
 }

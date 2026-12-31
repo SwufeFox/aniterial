@@ -1,0 +1,61 @@
+<svg class="si_labex" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_labex_flask, .si_labex_flask > g { transform-origin: 12px 21.45px }
+      .si_labex_lip, .si_labex_lip > g { transform-origin: 12px 7.1px }
+      .si_labex_cursor, .si_labex_cursor > g { transform-origin: 14.3px 17.5px }
+      .si_labex_flask, svg.si_labex:hover .si_labex_flask > g { animation: si_labex_bounce 740ms ease-in-out }
+      .si_labex_lip, svg.si_labex:hover .si_labex_lip > g { animation: si_labex_flex 760ms ease-in-out }
+      .si_labex_prompt, svg.si_labex:hover .si_labex_prompt > g { animation: si_labex_type 800ms linear }
+      .si_labex_cursor, svg.si_labex:hover .si_labex_cursor > g { animation: si_labex_blink 800ms ease-in-out }
+      svg.si_labex:hover .si_labex_auto { transform: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important }
+      @keyframes si_labex_bounce {
+        0%, 100% { transform: scale(1) }
+        17% { transform: scale(1.062,.85) }
+        37% { transform: scale(.943,1.03) }
+        56% { transform: scale(1.028,.953) }
+        74% { transform: scale(.989,1.013) }
+        88% { transform: scale(1.005,.993) }
+      }
+      @keyframes si_labex_flex {
+        0%, 100% { transform: scaleY(1) }
+        21% { transform: scaleY(.88) }
+        43% { transform: scaleY(1.035) }
+        62% { transform: scaleY(.942) }
+        80% { transform: scaleY(1.02) }
+      }
+      @keyframes si_labex_type {
+        0%, 13% { opacity: 0; stroke-dashoffset: 6 }
+        16% { opacity: 1; stroke-dashoffset: 5.9 }
+        29% { stroke-dashoffset: 3.45 }
+        43%, 100% { opacity: 1; stroke-dashoffset: 0 }
+      }
+      @keyframes si_labex_blink {
+        0%, 40% { opacity: 0; transform: scale(.15,.65) }
+        46% { opacity: 1 }
+        54% { transform: scale(1.14,1.05) }
+        63%, 68% { opacity: 1; transform: scale(1) }
+        71%, 81% { opacity: 0; transform: scaleY(.72) }
+        86% { opacity: 1; transform: scaleY(1.14) }
+        97%, 100% { opacity: 1; transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_labex_auto si_labex_flask" fill="none" stroke="#2479F1" stroke-width="2.1" stroke-linejoin="round">
+    <g>
+      <path d="M8.85 6.1V8.5L2.55 17.25V21.45H21.45V17.25L15.15 8.5V6.1"/>
+      <g class="si_labex_auto si_labex_lip" fill="#329EFF" stroke="none">
+        <g>
+          <path d="M9.9 7.1H7.55Q6.4 7.1 6.4 5.95V2.65Q6.4 1.5 7.55 1.5H16.45Q17.6 1.5 17.6 2.65V5.95Q17.6 7.1 16.45 7.1H14.1V6.05Q14.1 5 15.15 5H15.5V3.6H8.5V5H8.85Q9.9 5 9.9 6.05Z"/>
+        </g>
+      </g>
+      <g class="si_labex_auto si_labex_prompt" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 12">
+        <g><path d="M9.65 13.9L11.05 15.4L9.35 17.2"/></g>
+      </g>
+      <g class="si_labex_auto si_labex_cursor" stroke-width="2" stroke-linecap="round">
+        <g><path d="M14.3 17.5H16.75"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
