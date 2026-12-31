@@ -1549,5 +1549,6 @@ const simpleIcons = {
 "si_jenkins":{"title":"Jenkins","slug":"jenkins","hex":"D24939","source":"https://get.jenkins.io/art/","guidelines":"https://www.jenkins.io/press/","license":{"type":"CC-BY-SA-3.0"},"group":1,"jelly":"Tools"},
 "si_jest":{"title":"Jest","slug":"jest","hex":"C21325","source":"https://jestjs.io","group":1,"jelly":"Branch"},
 "si_jet":{"title":"JET","slug":"jet","hex":"FBBA00","source":"https://de.wikipedia.org/wiki/Datei:JET.svg","group":3,"jelly":"Bolt"},
-"si_jetblue":{"title":"JetBlue","slug":"jetblue","hex":"001E59","source":"https://www.jetblue.com","group":5,"jelly":"Share"}
+"si_jetblue":{"title":"JetBlue","slug":"jetblue","hex":"001E59","source":"https://www.jetblue.com","group":5,"jelly":"Share"},
+"si_jetbrains":{"title":"JetBrains","slug":"jetbrains","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Workspace"}
 }
