@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hearthisdotat" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_hearthisdotat_beat {
+      0%, 100% { transform: none }
+      17% { transform: rotate(-45deg) scale(.86,1.055) rotate(45deg) }
+      39% { transform: rotate(-45deg) scale(1.075,.975) rotate(45deg) }
+      60% { transform: rotate(-45deg) scale(.958,1.018) rotate(45deg) }
+      80% { transform: rotate(-45deg) scale(1.018,.994) rotate(45deg) }
+    }
+    @keyframes si_hearthisdotat_pulse {
+      0%, 100% { transform: scale(1) }
+      15% { transform: scale(.79) }
+      38% { transform: scale(1.085) }
+      55% { transform: scale(.88) }
+      73% { transform: scale(1.035) }
+    }
+    @keyframes si_hearthisdotat_echo {
+      0%, 11%, 100% { transform: scale(1) }
+      24% { transform: scale(.95) }
+      44% { transform: scale(1.08) }
+      63% { transform: scale(.96) }
+      81% { transform: scale(1.024) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hearthisdotat_disc { transform-origin: 12px 12px }
+      .si_hearthisdotat_near, .si_hearthisdotat_far { transform-origin: 7.25px 16.75px }
+      .si_hearthisdotat_disc.si_hearthisdotat_load,
+      svg.si_hearthisdotat:hover .si_hearthisdotat_disc.si_hearthisdotat_again {
+        animation: si_hearthisdotat_beat 740ms ease-in-out
+      }
+      .si_hearthisdotat_near.si_hearthisdotat_load,
+      svg.si_hearthisdotat:hover .si_hearthisdotat_near.si_hearthisdotat_again {
+        animation: si_hearthisdotat_pulse 780ms ease-in-out
+      }
+      .si_hearthisdotat_far.si_hearthisdotat_load,
+      svg.si_hearthisdotat:hover .si_hearthisdotat_far.si_hearthisdotat_again {
+        animation: si_hearthisdotat_echo 800ms ease-in-out
+      }
+      svg.si_hearthisdotat:hover .si_hearthisdotat_load { transform: none !important }
+    }
+  </style>
+  <g class="si_hearthisdotat_disc si_hearthisdotat_load">
+    <g class="si_hearthisdotat_disc si_hearthisdotat_again" fill="none" stroke-linecap="round">
+      <circle cx="12" cy="12" r="10.5" fill="#5544E8"/>
+      <g class="si_hearthisdotat_near si_hearthisdotat_load">
+        <g class="si_hearthisdotat_near si_hearthisdotat_again">
+          <path d="M7.25 10.85 C10.55 10.85 13.15 13.45 13.15 16.75" stroke="#FFE8D8" stroke-width="1.9"/>
+        </g>
+      </g>
+      <g class="si_hearthisdotat_far si_hearthisdotat_load">
+        <g class="si_hearthisdotat_far si_hearthisdotat_again">
+          <path d="M7.25 6.85 C12.85 6.85 17.15 11.15 17.15 16.75" stroke="#FFFBF9" stroke-width="2.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

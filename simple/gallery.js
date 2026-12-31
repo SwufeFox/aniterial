@@ -1364,5 +1364,6 @@ const simpleIcons = {
 "si_headlessui":{"title":"Headless UI","slug":"headlessui","hex":"66E3FF","source":"https://headlessui.dev","group":5,"jelly":"Gem"},
 "si_headphonezone":{"title":"Headphone Zone","slug":"headphonezone","hex":"3C07FF","source":"https://www.headphonezone.in","group":5,"jelly":"Play"},
 "si_headspace":{"title":"Headspace","slug":"headspace","hex":"F47D31","source":"https://www.headspace.com/press-and-media","group":2,"jelly":"Flame"},
-"si_hearth":{"title":"Hearth","slug":"hearth","hex":"A33035","source":"https://www.gethearth.com","group":1,"jelly":"Checkpoint"}
+"si_hearth":{"title":"Hearth","slug":"hearth","hex":"A33035","source":"https://www.gethearth.com","group":1,"jelly":"Checkpoint"},
+"si_hearthisdotat":{"title":"hearthis.at","slug":"hearthisdotat","hex":"000000","source":"https://hearthis.at","group":8,"jelly":"Volume"}
 }
