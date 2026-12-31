@@ -1057,5 +1057,6 @@ const simpleIcons = {
 "si_ferrarinv":{"title":"Ferrari N.V.","slug":"ferrarinv","hex":"EB2E2C","source":"https://corporate.ferrari.com","group":1,"jelly":"Voice"},
 "si_ferretdb":{"title":"FerretDB","slug":"ferretdb","hex":"042133","source":"https://github.com/FerretDB/FerretDB/blob/1176606075dfe52225ce0cd1bbd0cd06128f8599/website/static/img/logo.svg","group":5,"jelly":"Database"},
 "si_ffmpeg":{"title":"FFmpeg","slug":"ffmpeg","hex":"007808","source":"https://commons.wikimedia.org/wiki/File:FFmpeg_Logo_new.svg","group":4,"jelly":"Repost"},
-"si_fi":{"title":"Fi","slug":"fi","hex":"00B899","source":"https://fi.money","aliases":{"aka":["epiFi","Fi.Money"]},"group":5,"jelly":"Enter"}
+"si_fi":{"title":"Fi","slug":"fi","hex":"00B899","source":"https://fi.money","aliases":{"aka":["epiFi","Fi.Money"]},"group":5,"jelly":"Enter"},
+"si_fiat":{"title":"Fiat","slug":"fiat","hex":"941711","source":"https://www.fcaci.com/x/FIATv15","group":1,"jelly":"Stop"}
 }
