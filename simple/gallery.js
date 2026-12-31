@@ -1008,5 +1008,6 @@ const simpleIcons = {
 "si_eve":{"title":"eve","slug":"eve","hex":"000000","source":"https://vercel.com/geist/brands#eve","guidelines":"https://vercel.com/legal/terms","group":8,"jelly":"Queue"},
 "si_eventstore":{"title":"Event Store","slug":"eventstore","hex":"5AB552","source":"https://github.com/EventStore/Brand/tree/319d6f8dadc2881062917ea5a6dafa675775ea85","group":4,"jelly":"Status"},
 "si_evernote":{"title":"Evernote","slug":"evernote","hex":"00A82D","source":"https://evernote.com/about-us","guidelines":"https://evernote.com/about-us","group":4,"jelly":"Billing"},
-"si_everydotorg":{"title":"Every.org","slug":"everydotorg","hex":"2BD7B0","source":"https://www.every.org/brand","guidelines":"https://www.every.org/brand","group":4,"jelly":"Retry"}
+"si_everydotorg":{"title":"Every.org","slug":"everydotorg","hex":"2BD7B0","source":"https://www.every.org/brand","guidelines":"https://www.every.org/brand","group":4,"jelly":"Retry"},
+"si_excalidraw":{"title":"Excalidraw","slug":"excalidraw","hex":"6965DB","source":"https://excalidraw.com","group":5,"jelly":"Edit"}
 }
