@@ -1277,5 +1277,6 @@ const simpleIcons = {
 "si_googlenews":{"title":"Google News","slug":"googlenews","hex":"174EA6","source":"https://partnermarketinghub.withgoogle.com/brands/google-news/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-news/legal-and-trademarks/legal-requirements/","group":5,"jelly":"Knowledge"},
 "si_googlepay":{"title":"Google Pay","slug":"googlepay","hex":"4285F4","source":"https://pay.google.com/intl/en_us/about/","group":5,"jelly":"Wallet"},
 "si_googlepubsub":{"title":"Google Pub/Sub","slug":"googlepubsub","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Share"},
-"si_googlescholar":{"title":"Google Scholar","slug":"googlescholar","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg","group":5,"jelly":"GraduationCap"}
+"si_googlescholar":{"title":"Google Scholar","slug":"googlescholar","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg","group":5,"jelly":"GraduationCap"},
+"si_googlesearchconsole":{"title":"Google Search Console","slug":"googlesearchconsole","hex":"458CF5","source":"https://search.google.com/search-console","group":5,"jelly":"Monitor"}
 }
