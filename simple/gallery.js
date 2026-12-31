@@ -1124,5 +1124,6 @@ const simpleIcons = {
 "si_fortnite":{"title":"Fortnite","slug":"fortnite","hex":"000000","source":"https://www.fortnite.com","group":8,"jelly":"Play"},
 "si_fortran":{"title":"Fortran","slug":"fortran","hex":"734F96","source":"https://github.com/fortran-lang/fortran-lang.org/blob/5469465d08d3fcbf16d048e651ca5c9ba050839c/assets/img/fortran-logo.svg","group":6,"jelly":"Prompt"},
 "si_fossa":{"title":"Fossa","slug":"fossa","hex":"289E6D","source":"https://fossa.com/press/","group":4,"jelly":"Code"},
-"si_fossilscm":{"title":"Fossil SCM","slug":"fossilscm","hex":"548294","source":"https://fossil-scm.org","group":5,"jelly":"Branch"}
+"si_fossilscm":{"title":"Fossil SCM","slug":"fossilscm","hex":"548294","source":"https://fossil-scm.org","group":5,"jelly":"Branch"},
+"si_foundryvirtualtabletop":{"title":"Foundry Virtual Tabletop","slug":"foundryvirtualtabletop","hex":"FE6A1F","source":"https://github.com/simple-icons/simple-icons/issues/5828#issuecomment-1977557112","group":2,"jelly":"Gem"}
 }
