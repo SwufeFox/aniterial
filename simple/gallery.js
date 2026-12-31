@@ -1384,5 +1384,6 @@ const simpleIcons = {
 "si_hetzner":{"title":"Hetzner","slug":"hetzner","hex":"D50C2D","source":"https://www.hetzner.com","group":1,"jelly":"Stop"},
 "si_hevy":{"title":"Hevy","slug":"hevy","hex":"000000","source":"https://www.hevyapp.com","group":8,"jelly":"Link"},
 "si_hexlet":{"title":"Hexlet","slug":"hexlet","hex":"116EF5","source":"https://hexlet.io","aliases":{"loc":{"ru-RU":"Хекслет"}},"group":5,"jelly":"GraduationCap"},
-"si_hexo":{"title":"Hexo","slug":"hexo","hex":"0E83CD","source":"https://hexo.io","group":5,"jelly":"Connect"}
+"si_hexo":{"title":"Hexo","slug":"hexo","hex":"0E83CD","source":"https://hexo.io","group":5,"jelly":"Connect"},
+"si_hey":{"title":"HEY","slug":"hey","hex":"5522FA","source":"https://hey.com","group":6,"jelly":"ThumbsUp"}
 }
