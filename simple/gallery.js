@@ -1170,5 +1170,6 @@ const simpleIcons = {
 "si_gamejolt":{"title":"Game Jolt","slug":"gamejolt","hex":"CCFF00","source":"https://gamejolt.com/about","guidelines":"https://gamejolt.com/about","group":4,"jelly":"Bolt"},
 "si_gamescience":{"title":"Game Science","slug":"gamescience","hex":"000000","source":"https://gamesci.cn","group":8,"jelly":"Send"},
 "si_gamebanana":{"title":"GameBanana","slug":"gamebanana","hex":"FCEF40","source":"https://gamebanana.com/tools/3474","license":{"type":"CC-BY-NC-ND-4.0"},"group":3,"jelly":"Coin"},
-"si_gameloft":{"title":"Gameloft","slug":"gameloft","hex":"000000","source":"https://www.gameloft.com","group":8,"jelly":"Monitor"}
+"si_gameloft":{"title":"Gameloft","slug":"gameloft","hex":"000000","source":"https://www.gameloft.com","group":8,"jelly":"Monitor"},
+"si_gamemaker":{"title":"Gamemaker","slug":"gamemaker","hex":"000000","source":"https://gamemaker.io/en/legal/brand","guidelines":"https://gamemaker.io/en/legal/brand","group":8,"jelly":"Gem"}
 }
