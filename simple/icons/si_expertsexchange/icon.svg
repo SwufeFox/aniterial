@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_expertsexchange">
+  <style>
+    .si_expertsexchange_chevron { transform-origin: 2.5px 12px }
+    .si_expertsexchange_wing { transform-origin: 18px 5.25px }
+    @keyframes si_expertsexchange_send {
+      0%, 100% { transform: none }
+      17% { transform: translateX(-.82px) scale(.81, 1.105) }
+      39% { transform: translateX(1.16px) scale(1.016, .83) }
+      58% { transform: translateX(-.53px) scale(.958, 1.058) }
+      76% { transform: translateX(.24px) scale(1.008, .977) }
+      90% { transform: translateX(-.07px) scale(.995, 1.007) }
+    }
+    @keyframes si_expertsexchange_reply {
+      0%, 100% { transform: none }
+      17% { transform: translate(.2px, 2.08px) rotate(-9deg) scale(.9, .87) }
+      36% { transform: translate(.28px, -.93px) rotate(6deg) scale(1.045, .97) }
+      53% { transform: translate(-.32px, .96px) rotate(-5deg) scale(.955, 1.035) }
+      71% { transform: translate(.18px, -.39px) rotate(2deg) scale(1.018, .982) }
+      86% { transform: translate(-.08px, .14px) rotate(-1deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_expertsexchange_load.si_expertsexchange_chevron,
+      svg.si_expertsexchange:hover .si_expertsexchange_chevron > .si_expertsexchange_chevron {
+        animation: si_expertsexchange_send 750ms ease-in-out;
+      }
+      .si_expertsexchange_load.si_expertsexchange_wing,
+      svg.si_expertsexchange:hover .si_expertsexchange_wing > .si_expertsexchange_wing {
+        animation: si_expertsexchange_reply 720ms ease-in-out var(--si_expertsexchange_lag, 20ms);
+      }
+      svg.si_expertsexchange:hover .si_expertsexchange_load { transform: none !important }
+    }
+  </style>
+  <g class="si_expertsexchange_load si_expertsexchange_chevron">
+    <g class="si_expertsexchange_chevron">
+      <path fill="#00A8E7" d="M2.77 2.2H7.07Q8.22 2.2 8.94 3.1L15.53 11.08Q16.28 12 15.53 12.92L8.94 20.9Q8.22 21.8 7.07 21.8H2.77C1.66 21.8 1.19 20.62 1.89 19.77L7.81 12.56Q8.27 12 7.81 11.44L1.89 4.23C1.19 3.38 1.66 2.2 2.77 2.2Z"/>
+      <path fill="#0087D6" d="M5.97 9.2L9.62 11.38Q10.73 12.07 9.76 12.86L3.79 17.46L7.81 12.56Q8.27 12 7.81 11.44Z"/>
+    </g>
+  </g>
+  <g fill="#00C4E9">
+    <g class="si_expertsexchange_load si_expertsexchange_wing">
+      <g class="si_expertsexchange_wing">
+        <path d="M16.81 2.2H21.23C22.34 2.2 22.81 3.38 22.11 4.23L18.42 8.72Q17.58 9.74 16.74 8.72L14 5.4Q13.42 4.69 14 3.98L14.74 3.08Q15.46 2.2 16.81 2.2Z"/>
+      </g>
+    </g>
+    <g transform="translate(0 24) scale(1 -1)" style="--si_expertsexchange_lag: 80ms">
+      <g class="si_expertsexchange_load si_expertsexchange_wing">
+        <g class="si_expertsexchange_wing">
+          <path d="M16.81 2.2H21.23C22.34 2.2 22.81 3.38 22.11 4.23L18.42 8.72Q17.58 9.74 16.74 8.72L14 5.4Q13.42 4.69 14 3.98L14.74 3.08Q15.46 2.2 16.81 2.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
