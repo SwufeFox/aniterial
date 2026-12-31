@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hashnode" width="128" height="128" viewBox="0 0 24 24">
+  <title>Hashnode</title>
+  <style>
+    @keyframes si_hashnode_twist {
+      0%, 100% { transform: rotate(0) scale(1) }
+      27% { transform: rotate(-46deg) scale(1.055,.83) }
+      58% { transform: rotate(14deg) scale(.96,1.065) }
+      78% { transform: rotate(-5deg) scale(1.025,.975) }
+      91% { transform: rotate(1.5deg) scale(.992,1.008) }
+    }
+    @keyframes si_hashnode_orbit {
+      0% { transform: rotate(0) }
+      24% { transform: rotate(13deg) }
+      80% { transform: rotate(372deg) }
+      92% { transform: rotate(357deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hashnode_auto, .si_hashnode_replay { transform-origin: 12px 12px }
+      .si_hashnode_auto.si_hashnode_tile, svg.si_hashnode:hover .si_hashnode_replay.si_hashnode_tile {
+        animation: si_hashnode_twist 750ms cubic-bezier(.36,0,.23,1)
+      }
+      .si_hashnode_auto.si_hashnode_accent, svg.si_hashnode:hover .si_hashnode_replay.si_hashnode_accent {
+        animation: si_hashnode_orbit 800ms cubic-bezier(.48,0,.32,1)
+      }
+      svg.si_hashnode:hover .si_hashnode_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_hashnode_counter">
+      <path clip-rule="evenodd" d="M0 0H24V24H0Z M8.55 12a3.45 3.45 0 1 0 6.9 0a3.45 3.45 0 1 0-6.9 0Z"/>
+    </clipPath>
+    <clipPath id="si_hashnode_rim">
+      <path d="M8.5 2.95a4.95 4.95 0 0 1 7 0l5.55 5.55a4.95 4.95 0 0 1 0 7l-5.55 5.55a4.95 4.95 0 0 1-7 0L2.95 15.5a4.95 4.95 0 0 1 0-7Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g clip-path="url(#si_hashnode_counter)">
+    <g class="si_hashnode_auto si_hashnode_tile">
+      <g class="si_hashnode_replay si_hashnode_tile">
+        <g clip-path="url(#si_hashnode_rim)">
+          <path fill="#2962ff" d="M0 0H24V24H0Z"/>
+          <g class="si_hashnode_auto si_hashnode_accent">
+            <g class="si_hashnode_replay si_hashnode_accent">
+              <path fill="#39abff" d="M-3 17C.3 17 1.4 16.4 1.86 13.8 2.65 9.35 6.52 8.36 9.46 6.73 11.67 5.51 13.32 3.41 13.32 2.06Q13.32 1.64 12.9 1.38L10-3H-3Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

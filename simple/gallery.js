@@ -1348,5 +1348,6 @@ const simpleIcons = {
 "si_harbor":{"title":"Harbor","slug":"harbor","hex":"60B932","source":"https://github.com/cncf/artwork/blob/ff2b2b5216e22f001ddd444ca580c484dd10302e/projects/harbor/icon/black/harbor-icon-black.svg","guidelines":"https://github.com/cncf/artwork/blob/ff2b2b5216e22f001ddd444ca580c484dd10302e/README.md","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":4,"jelly":"Status"},
 "si_harmonyos":{"title":"HarmonyOS","slug":"harmonyos","hex":"000000","source":"https://www.harmonyos.com","aliases":{"aka":["HMOS"]},"group":8,"jelly":"More"},
 "si_hashcat":{"title":"Hashcat","slug":"hashcat","hex":"FFFFFF","source":"https://hashcat.net/s/i/hashcat-icon.png","license":{"type":"CC0-1.0"},"group":8,"jelly":"Trophy"},
-"si_hashicorp":{"title":"HashiCorp","slug":"hashicorp","hex":"000000","source":"https://www.hashicorp.com","guidelines":"https://www.hashicorp.com/brand","group":8,"jelly":"Model"}
+"si_hashicorp":{"title":"HashiCorp","slug":"hashicorp","hex":"000000","source":"https://www.hashicorp.com","guidelines":"https://www.hashicorp.com/brand","group":8,"jelly":"Model"},
+"si_hashnode":{"title":"Hashnode","slug":"hashnode","hex":"2962FF","source":"https://hashnode.com/media","group":5,"jelly":"Send"}
 }
