@@ -1542,5 +1542,6 @@ const simpleIcons = {
 "si_jasmine":{"title":"Jasmine","slug":"jasmine","hex":"8A4182","source":"https://github.com/jasmine/jasmine/blob/8991b1bba39b5b7e89fc5eeb07ae271a684cb1a4/images/jasmine-horizontal.svg","group":7,"jelly":"Settings"},
 "si_jbl":{"title":"JBL","slug":"jbl","hex":"FF3300","source":"https://www.jbl.com","group":1,"jelly":"Volume"},
 "si_jcb":{"title":"JCB","slug":"jcb","hex":"0B4EA2","source":"https://www.global.jcb/en/about-us/brand-concept/","group":5,"jelly":"Wallet"},
-"si_jdoodle":{"title":"JDoodle","slug":"jdoodle","hex":"FD5200","source":"https://www.jdoodle.com/online-java-compiler","group":2,"jelly":"Lightbulb"}
+"si_jdoodle":{"title":"JDoodle","slug":"jdoodle","hex":"FD5200","source":"https://www.jdoodle.com/online-java-compiler","group":2,"jelly":"Lightbulb"},
+"si_jeep":{"title":"Jeep","slug":"jeep","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Jeep_logo.svg","group":8,"jelly":"Repost"}
 }
