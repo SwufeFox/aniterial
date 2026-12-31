@@ -1126,5 +1126,6 @@ const simpleIcons = {
 "si_fossa":{"title":"Fossa","slug":"fossa","hex":"289E6D","source":"https://fossa.com/press/","group":4,"jelly":"Code"},
 "si_fossilscm":{"title":"Fossil SCM","slug":"fossilscm","hex":"548294","source":"https://fossil-scm.org","group":5,"jelly":"Branch"},
 "si_foundryvirtualtabletop":{"title":"Foundry Virtual Tabletop","slug":"foundryvirtualtabletop","hex":"FE6A1F","source":"https://github.com/simple-icons/simple-icons/issues/5828#issuecomment-1977557112","group":2,"jelly":"Gem"},
-"si_foursquare":{"title":"Foursquare","slug":"foursquare","hex":"3333FF","source":"https://foursquare.com/brand/","guidelines":"https://foursquare.com/brand/","group":5,"jelly":"Sidebar"}
+"si_foursquare":{"title":"Foursquare","slug":"foursquare","hex":"3333FF","source":"https://foursquare.com/brand/","guidelines":"https://foursquare.com/brand/","group":5,"jelly":"Sidebar"},
+"si_fox":{"title":"FOX","slug":"fox","hex":"000000","source":"https://www.fox.com","group":8,"jelly":"Columns"}
 }

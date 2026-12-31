@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fox" width="128" height="128" viewBox="0 0 24 24" fill="currentColor">
+  <style>
+    .si_fox_f { --si_fox_pivot:4.4px 12px; --si_fox_delay:0ms }
+    .si_fox_o { --si_fox_pivot:11.1px 12px; --si_fox_delay:105ms }
+    .si_fox_x { --si_fox_pivot:19.15px 12px; --si_fox_delay:200ms }
+    .si_fox_ribbon { --si_fox_delay:240ms; --si_fox_ink:#996ff6; --si_fox_light:#b68bff }
+    .si_fox_load { color:var(--si_fox_ink,#7445e8) }
+    @keyframes si_fox_pulse {
+      0%,100% { transform:none }
+      12% { transform:scale(1.045,.81) }
+      36% { transform:scale(.9,1.51); color:var(--si_fox_light,#996ff6) }
+      60% { transform:scale(1.035,.88) }
+      79% { transform:scale(.987,1.056) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_fox_load,svg.si_fox:hover .si_fox_replay {
+        transform-origin:var(--si_fox_pivot);
+        animation:si_fox_pulse 560ms cubic-bezier(.38,0,.23,1) var(--si_fox_delay);
+      }
+      svg.si_fox:hover .si_fox_load {
+        transform:none!important;
+        color:var(--si_fox_ink,#7445e8)!important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fox_f si_fox_load">
+    <g class="si_fox_replay">
+      <path d="M1.45 9.1H6.56V9.32Q6.56 10.27 5.61 10.27H4.18Q3.94 10.27 3.94 10.51V11.33Q3.94 11.56 4.18 11.56H5.18Q5.95 11.56 5.95 12.33V12.87Q5.95 13.64 5.18 13.64H4.18Q3.94 13.64 3.94 13.88V15.17Q3.94 16 3.11 16H2.28Q1.45 16 1.45 15.17Z"/>
+      <path fill="#996ff6" d="M1.45 8.95Q1.45 8 2.4 8H5.73Q6.6 8 6.6 8.87V9.12Q6.6 9.9 5.79 9.9H1.98Q1.45 9.9 1.45 9.37Z"/>
+    </g>
+  </g>
+  <g class="si_fox_o si_fox_load">
+    <g class="si_fox_replay">
+      <path fill-rule="evenodd" d="M11.1 7.88C13.28 7.88 14.88 9.67 14.88 12S13.28 16.12 11.1 16.12 7.32 14.33 7.32 12 8.92 7.88 11.1 7.88ZM11.1 9.64A.86.86 0 0 1 11.96 10.5V13.5A.86.86 0 0 1 10.24 13.5V10.5A.86.86 0 0 1 11.1 9.64Z"/>
+    </g>
+  </g>
+  <g class="si_fox_x">
+    <g class="si_fox_load">
+      <g class="si_fox_replay">
+        <path d="M16.48 16C15.86 16 15.56 15.43 15.9 14.86L19.68 8.6Q20.04 8 20.7 8H21.82C22.44 8 22.74 8.57 22.4 9.14L18.62 15.4Q18.26 16 17.6 16Z"/>
+      </g>
+    </g>
+    <g class="si_fox_ribbon si_fox_load">
+      <g class="si_fox_replay">
+        <path d="M16.48 8C15.86 8 15.56 8.57 15.9 9.14L19.68 15.4Q20.04 16 20.7 16H21.82C22.44 16 22.74 15.43 22.4 14.86L18.62 8.6Q18.26 8 17.6 8Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
