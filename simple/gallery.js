@@ -1156,5 +1156,6 @@ const simpleIcons = {
 "si_fueler":{"title":"Fueler","slug":"fueler","hex":"09C9E3","source":"https://fueler.io","group":5,"jelly":"Bolt"},
 "si_fugacloud":{"title":"Fuga Cloud","slug":"fugacloud","hex":"242F4B","source":"https://fuga.cloud","guidelines":"https://fuga.cloud/media/","group":5,"jelly":"Archive"},
 "si_fujifilm":{"title":"Fujifilm","slug":"fujifilm","hex":"FB0020","source":"https://www.fujifilm.com","guidelines":"https://www.fujifilm.com/us/en/terms","group":1,"jelly":"Checkpoint"},
-"si_fujitsu":{"title":"Fujitsu","slug":"fujitsu","hex":"FF0000","source":"https://www.fujitsu.com/global/about/brandmanagement/logo/","group":1,"jelly":"Repost"}
+"si_fujitsu":{"title":"Fujitsu","slug":"fujitsu","hex":"FF0000","source":"https://www.fujitsu.com/global/about/brandmanagement/logo/","group":1,"jelly":"Repost"},
+"si_furaffinity":{"title":"Fur Affinity","slug":"furaffinity","hex":"36566F","source":"https://www.furaffinity.net","group":5,"jelly":"Image"}
 }
