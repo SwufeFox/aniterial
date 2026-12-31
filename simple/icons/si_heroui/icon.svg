@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_heroui" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_heroui_tile { --si_heroui_action: si_heroui_recoil; transform-origin: 12px 14px }
+      .si_heroui_face { --si_heroui_action: si_heroui_press; transform-origin: 12px 2px }
+      .si_heroui_u { --si_heroui_action: si_heroui_bounce; transform-origin: 10.3px 16.7px }
+      .si_heroui_i { --si_heroui_action: si_heroui_tap; transform-origin: 16.75px 16.6px }
+      .si_heroui_play, svg.si_heroui:hover .si_heroui_play > g {
+        animation: var(--si_heroui_action) 800ms cubic-bezier(.34,0,.22,1)
+      }
+      .si_heroui_play > g { transform-origin: inherit }
+      svg.si_heroui:hover .si_heroui_play { transform: none !important }
+      @keyframes si_heroui_tap {
+        0%, 84%, 100% { transform: none }
+        9% { transform: translateY(-.45px) scale(.96,1.04) }
+        23% { transform: translateY(.8px) scale(1.24,.43) }
+        42% { transform: translateY(-.75px) scale(.93,1.12) }
+        58% { transform: translateY(.24px) scale(1.06,.91) }
+        72% { transform: scale(.99,1.03) }
+      }
+      @keyframes si_heroui_bounce {
+        0%, 17%, 100% { transform: none }
+        31% { transform: translateY(.62px) scale(1.06,.77) }
+        51% { transform: translateY(-1px) scale(.95,1.1) }
+        67% { transform: translateY(.25px) scale(1.04,.92) }
+        82% { transform: translateY(-.14px) scale(.99,1.03) }
+      }
+      @keyframes si_heroui_press {
+        0%, 13%, 92%, 100% { transform: none }
+        27% { transform: scaleY(1.066) }
+        45% { transform: scaleY(.93) }
+        62% { transform: scaleY(1.025) }
+        77% { transform: scaleY(.989) }
+      }
+      @keyframes si_heroui_recoil {
+        0%, 15%, 91%, 100% { transform: none }
+        28% { transform: translateY(.58px) scale(1.045,.93) }
+        47% { transform: translateY(-.24px) scale(.97,1.04) }
+        64% { transform: scale(1.018,.982) }
+        77% { transform: scale(.994,1.008) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_heroui_outline">
+      <rect x="1.6" y="1.6" width="20.8" height="20.8" rx="5.5"/>
+    </clipPath>
+  </defs>
+  <g class="si_heroui_play si_heroui_tile">
+    <g>
+      <g clip-path="url(#si_heroui_outline)">
+        <path fill="#1985ff" d="M0 0H24V24H0Z"/>
+        <g class="si_heroui_play si_heroui_face">
+          <g>
+            <path fill="#4434da" d="M0 0H24V17.65C20.65 19.52 17.35 20.45 12 20.45S3.35 19.52 0 17.65Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round">
+        <g class="si_heroui_play si_heroui_u">
+          <g>
+            <path d="M7.35 7.9V13C7.35 14.77 8.48 15.9 10.3 15.9S13.25 14.77 13.25 13V7.9"/>
+          </g>
+        </g>
+        <g class="si_heroui_play si_heroui_i">
+          <g>
+            <path d="M16.75 7.9V15.8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
