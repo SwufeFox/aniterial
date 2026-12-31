@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_houzz" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_houzz_facade { transform-origin:4.5px 22px }
+    .si_houzz_pier { transform-origin:5.25px 22px }
+    @keyframes si_houzz_raise {
+      0% { transform:scale(1.15,.42) }
+      28% { transform:scale(.95,1.044) }
+      42% { transform:scale(1.02,.975) }
+      51% { transform:scale(1,1) }
+      61% { transform:scale(1.07,.91) }
+      75% { transform:scale(.98,1.025) }
+      88% { transform:scale(1.01,.992) }
+      100% { transform:scale(1,1) }
+    }
+    @keyframes si_houzz_build {
+      0%,12% { transform:skewY(0deg) scale(.76,.36) }
+      42% { transform:skewY(-14deg) scale(.96,1.05) }
+      57% { transform:skewY(3deg) scale(1.045,.91) }
+      72% { transform:skewY(-3.5deg) scale(.985,1.028) }
+      85% { transform:skewY(1deg) scale(1.008,.99) }
+      100% { transform:skewY(0deg) scale(1,1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_houzz_start.si_houzz_facade, svg.si_houzz:hover .si_houzz_replay.si_houzz_facade {
+        animation:si_houzz_build 760ms cubic-bezier(.37,0,.23,1)
+      }
+      .si_houzz_start.si_houzz_pier, svg.si_houzz:hover .si_houzz_replay.si_houzz_pier {
+        animation:si_houzz_raise 800ms cubic-bezier(.32,0,.24,1)
+      }
+      svg.si_houzz:hover .si_houzz_start { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_houzz_start si_houzz_facade">
+    <g class="si_houzz_replay si_houzz_facade">
+      <path fill="#50BE1B" d="M4.5 5.65 20.04 10.1Q21 10.38 21 11.38V20.8Q21 22 19.8 22H15.4Q14.3 22 14.3 20.9V16.27Q14.3 15.55 13.58 15.55H10.42Q9.7 15.55 9.7 16.27V20.9Q9.7 22 8.6 22H4.5Z"/>
+    </g>
+  </g>
+  <g class="si_houzz_start si_houzz_pier">
+    <g class="si_houzz_replay si_houzz_pier">
+      <path fill="#069F59" d="M3 2.8Q3 1.65 4.15 1.65H6.35Q7.5 1.65 7.5 2.8V7.05C7.5 9.13 5.4 8.9 5.4 11.78V22H4.2Q3 22 3 20.8Z"/>
+    </g>
+  </g>
+</svg>
