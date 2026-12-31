@@ -1181,5 +1181,6 @@ const simpleIcons = {
 "si_gdal":{"title":"GDAL","slug":"gdal","hex":"5CAE58","source":"https://www.osgeo.org/projects/gdal/","group":4,"jelly":"Status"},
 "si_geeksforgeeks":{"title":"GeeksforGeeks","slug":"geeksforgeeks","hex":"2F8D46","source":"https://www.geeksforgeeks.org","group":4,"jelly":"Repost"},
 "si_generalelectric":{"title":"General Electric","slug":"generalelectric","hex":"0870D8","source":"https://www.ge.com/brand/","group":5,"jelly":"Globe"},
-"si_generalmotors":{"title":"General Motors","slug":"generalmotors","hex":"0170CE","source":"https://www.gm.com","group":5,"jelly":"Monitor"}
+"si_generalmotors":{"title":"General Motors","slug":"generalmotors","hex":"0170CE","source":"https://www.gm.com","group":5,"jelly":"Monitor"},
+"si_genius":{"title":"Genius","slug":"genius","hex":"FFFF64","source":"https://genius.com","group":3,"jelly":"Coin"}
 }
