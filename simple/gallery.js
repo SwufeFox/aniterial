@@ -1443,5 +1443,6 @@ const simpleIcons = {
 "si_iata":{"title":"IATA","slug":"iata","hex":"004E81","source":"https://commons.wikimedia.org/wiki/File:IATAlogo.svg","group":5,"jelly":"Globe"},
 "si_ibeacon":{"title":"iBeacon","slug":"ibeacon","hex":"3D7EBB","source":"https://developer.apple.com/ibeacon/","group":5,"jelly":"Mic"},
 "si_iberia":{"title":"Iberia","slug":"iberia","hex":"D7192D","source":"https://iberia.com","group":1,"jelly":"Checkpoint"},
-"si_iced":{"title":"Iced","slug":"iced","hex":"3645FF","source":"https://iced.rs","group":5,"jelly":"Gem"}
+"si_iced":{"title":"Iced","slug":"iced","hex":"3645FF","source":"https://iced.rs","group":5,"jelly":"Gem"},
+"si_iceland":{"title":"Iceland","slug":"iceland","hex":"CC092F","source":"https://www.iceland.co.uk","group":1,"jelly":"Stop"}
 }
