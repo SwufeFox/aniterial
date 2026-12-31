@@ -1402,5 +1402,6 @@ const simpleIcons = {
 "si_homebridge":{"title":"Homebridge","slug":"homebridge","hex":"491F59","source":"https://github.com/homebridge/branding/blob/6ef3a1685e79f79a2ecdcc83824e53775ec0475d/logos/homebridge-silhouette-round-black.svg","group":6,"jelly":"Prompt"},
 "si_homepage":{"title":"Homepage","slug":"homepage","hex":"009BD5","source":"https://github.com/gethomepage/homepage/blob/e56dccc7f17144a53b97a315c2e4f622fa07e58d/public/safari-pinned-tab.svg","group":5,"jelly":"File"},
 "si_homify":{"title":"homify","slug":"homify","hex":"7DCDA3","source":"https://www.homify.com","group":4,"jelly":"Mail"},
-"si_honda":{"title":"Honda","slug":"honda","hex":"E40521","source":"https://www.honda.ie","group":1,"jelly":"Stop"}
+"si_honda":{"title":"Honda","slug":"honda","hex":"E40521","source":"https://www.honda.ie","group":1,"jelly":"Stop"},
+"si_honey":{"title":"Honey","slug":"honey","hex":"FF6801","source":"https://www.joinhoney.com","group":2,"jelly":"Flame"}
 }

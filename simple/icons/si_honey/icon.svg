@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_honey" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_honey_write {
+      0% { stroke-dashoffset: 104 }
+      15% { stroke-dashoffset: 77 }
+      33% { stroke-dashoffset: 44 }
+      50%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_honey_curl {
+      0%,46% { stroke-dashoffset: 104 }
+      54% { stroke-dashoffset: 84 }
+      73% { stroke-dashoffset: 26 }
+      84%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_honey_press {
+      0% { transform: scale(.93,.96) }
+      33% { transform: scale(.985,1.026) }
+      51% { transform: scale(1.06,.91) }
+      65% { transform: scale(.972,1.034) }
+      79% { transform: scale(1.014,.987) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_honey_flick {
+      0%,72% { transform: scale(0) }
+      87% { transform: rotate(-8deg) scale(1.13,1.16) }
+      95% { transform: rotate(3deg) scale(.96,.93) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_honey .si_honey_body { --si_honey_move: si_honey_press 800ms ease-in-out; transform-origin: 8.05px 20.56px }
+      svg.si_honey .si_honey_loop { --si_honey_move: si_honey_write 800ms linear }
+      svg.si_honey .si_honey_arch { --si_honey_move: si_honey_curl 800ms linear }
+      svg.si_honey .si_honey_tip { --si_honey_move: si_honey_flick 800ms ease-in-out; transform-origin: 17.43px 20.92px }
+      svg.si_honey .si_honey_load, svg.si_honey:hover .si_honey_load > g { animation: var(--si_honey_move) }
+      svg.si_honey:hover .si_honey_load { transform: none !important; stroke-dashoffset: 0 !important }
+      svg.si_honey .si_honey_load > g { transform-origin: inherit }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_honey_load si_honey_body">
+    <g>
+      <g fill="none" stroke="#ff611c" stroke-width="2.96" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="102 220">
+        <g class="si_honey_load si_honey_loop">
+          <g>
+            <path pathLength="100" d="M3.03 6.9C3.46 8.63 5.14 9.48 7.64 9.48C11.31 9.48 14.53 7.51 14.53 5.13C14.53 3.66 13.51 2.94 12.04 2.94C9.51 2.94 8.05 4.86 8.05 7.69V20.56"/>
+          </g>
+        </g>
+        <g class="si_honey_load si_honey_arch">
+          <g>
+            <path pathLength="100" d="M8.05 20.56C8.57 17.52 10.64 12.76 13.59 12.76C15.32 12.76 16 13.82 16 15.42V18.68C16 20.16 16.55 20.97 17.88 20.97C19.08 20.97 20.21 20.05 20.79 18.99"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_honey_load si_honey_tip">
+        <g>
+          <path fill="#ffc444" d="M17.43 20.92C18.51 20.55 19.07 19.48 19.49 18.43C19.78 17.72 20.26 17.37 20.91 17.37C21.8 17.37 22.48 18.07 22.48 18.94C22.48 20.11 19.77 21.18 17.43 20.92Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
