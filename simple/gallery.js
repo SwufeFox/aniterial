@@ -1083,5 +1083,6 @@ const simpleIcons = {
 "si_fishshell":{"title":"fish shell","slug":"fishshell","hex":"34C534","source":"https://github.com/fish-shell/fish-site/blob/1364b2e794c9aba7492c8962bae0f7fbe4886317/artwork/ascii%20fish.eps","license":{"type":"GPL-2.0-only"},"group":4,"jelly":"Terminal"},
 "si_fitbit":{"title":"Fitbit","slug":"fitbit","hex":"00B0B9","source":"https://www.fitbit.com/uk/home","group":5,"jelly":"Status"},
 "si_fivem":{"title":"FiveM","slug":"fivem","hex":"F40552","source":"https://fivem.net","group":7,"jelly":"Expand"},
-"si_fiverr":{"title":"Fiverr","slug":"fiverr","hex":"1DBF73","source":"https://www.fiverr.com/press-kit","group":4,"jelly":"Plan"}
+"si_fiverr":{"title":"Fiverr","slug":"fiverr","hex":"1DBF73","source":"https://www.fiverr.com/press-kit","group":4,"jelly":"Plan"},
+"si_fizz":{"title":"Fizz","slug":"fizz","hex":"00D672","source":"https://fizz.ca","group":4,"jelly":"Activity"}
 }
