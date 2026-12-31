@@ -1263,5 +1263,6 @@ const simpleIcons = {
 "si_googledataproc":{"title":"Google Dataproc","slug":"googledataproc","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Connect"},
 "si_googledisplayandvideo360":{"title":"Google Display & Video 360","slug":"googledisplayandvideo360","hex":"34A853","source":"https://marketingplatform.google.com/about","group":4,"jelly":"Repost"},
 "si_googleearth":{"title":"Google Earth","slug":"googleearth","hex":"4285F4","source":"https://earth.google.com/web/","group":5,"jelly":"Globe"},
-"si_googleearthengine":{"title":"Google Earth Engine","slug":"googleearthengine","hex":"4285F4","source":"https://github.com/simple-icons/simple-icons/issues/8912#issuecomment-1638850020","group":5,"jelly":"Status"}
+"si_googleearthengine":{"title":"Google Earth Engine","slug":"googleearthengine","hex":"4285F4","source":"https://github.com/simple-icons/simple-icons/issues/8912#issuecomment-1638850020","group":5,"jelly":"Status"},
+"si_googlefonts":{"title":"Google Fonts","slug":"googlefonts","hex":"4285F4","source":"https://fonts.google.com","group":5,"jelly":"Workspace"}
 }
