@@ -952,5 +952,6 @@ const simpleIcons = {
 "si_ejs":{"title":"EJS","slug":"ejs","hex":"B4CA65","source":"https://github.com/mde/ejs-site/blob/dd845093a46b373df42108b888a0ad80085a5c94/ejs.svg","group":4,"jelly":"Sprout"},
 "si_elastic":{"title":"Elastic","slug":"elastic","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Workspace"},
 "si_elasticcloud":{"title":"Elastic Cloud","slug":"elasticcloud","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Cloud"},
-"si_elasticstack":{"title":"Elastic Stack","slug":"elasticstack","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Model"}
+"si_elasticstack":{"title":"Elastic Stack","slug":"elasticstack","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Model"},
+"si_elasticsearch":{"title":"Elasticsearch","slug":"elasticsearch","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Search"}
 }
