@@ -1231,5 +1231,6 @@ const simpleIcons = {
 "si_gnusocial":{"title":"GNU social","slug":"gnusocial","hex":"A22430","source":"https://www.gnu.org/graphics/social.html","license":{"type":"CC0-1.0"},"group":1,"jelly":"Mention"},
 "si_gocd":{"title":"GoCD","slug":"gocd","hex":"94399E","source":"https://www.gocd.org","guidelines":"https://www.gocd.org","group":7,"jelly":"Prompt"},
 "si_godaddy":{"title":"GoDaddy","slug":"godaddy","hex":"1BDBDB","source":"https://aboutus.godaddy.net/newsroom/media-resources/","guidelines":"https://aboutus.godaddy.net/newsroom/media-resources/","group":5,"jelly":"Link"},
-"si_godotengine":{"title":"Godot Engine","slug":"godotengine","hex":"478CBF","source":"https://godotengine.org/press","guidelines":"https://godotengine.org/press","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Memory"}
+"si_godotengine":{"title":"Godot Engine","slug":"godotengine","hex":"478CBF","source":"https://godotengine.org/press","guidelines":"https://godotengine.org/press","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Memory"},
+"si_godox":{"title":"Godox","slug":"godox","hex":"FF6600","source":"https://www.godox.com","group":2,"jelly":"Flame"}
 }
