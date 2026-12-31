@@ -1509,5 +1509,6 @@ const simpleIcons = {
 "si_interactiondesignfoundation":{"title":"Interaction Design Foundation","slug":"interactiondesignfoundation","hex":"2B2B2B","source":"https://www.interaction-design.org","group":8,"jelly":"Sprout"},
 "si_interactjs":{"title":"InteractJS","slug":"interactjs","hex":"2599ED","source":"https://github.com/taye/interact.js/blob/603c34d4b34dece8a260381e2e5991b810d6d739/img/ijs-icon.svg","group":5,"jelly":"Send"},
 "si_interbase":{"title":"Interbase","slug":"interbase","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Checkpoint"},
-"si_intercom":{"title":"Intercom","slug":"intercom","hex":"6AFDEF","source":"https://www.intercom.com/press","guidelines":"https://www.intercom.com/press","group":5,"jelly":"Reply"}
+"si_intercom":{"title":"Intercom","slug":"intercom","hex":"6AFDEF","source":"https://www.intercom.com/press","guidelines":"https://www.intercom.com/press","group":5,"jelly":"Reply"},
+"si_intermarche":{"title":"Intermarche","slug":"intermarche","hex":"E2001A","source":"https://www.intermarche.com","group":1,"jelly":"Stop"}
 }
