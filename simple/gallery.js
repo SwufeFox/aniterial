@@ -1696,5 +1696,6 @@ const simpleIcons = {
 "si_lastdotfm":{"title":"Last.fm","slug":"lastdotfm","hex":"D51007","source":"https://commons.wikimedia.org/wiki/File:Lastfm_logo.svg","group":1,"jelly":"Music"},
 "si_lastpass":{"title":"LastPass","slug":"lastpass","hex":"D32D27","source":"https://lastpass.com/press-room/","guidelines":"https://lastpass.com/press-room/","group":1,"jelly":"More"},
 "si_latex":{"title":"LaTeX","slug":"latex","hex":"008080","source":"https://github.com/latex3/branding/tree/9def6b5f6075567d62b67424e11dbe6d4d5245b4","group":5,"jelly":"Share"},
-"si_launchpad":{"title":"Launchpad","slug":"launchpad","hex":"E95420","source":"https://launchpad.net","guidelines":"https://design.ubuntu.com/brand","group":2,"jelly":"Expand"}
+"si_launchpad":{"title":"Launchpad","slug":"launchpad","hex":"E95420","source":"https://launchpad.net","guidelines":"https://design.ubuntu.com/brand","group":2,"jelly":"Expand"},
+"si_lazarus":{"title":"Lazarus","slug":"lazarus","hex":"000000","source":"https://sourceforge.net/projects/lazarus/","group":8,"jelly":"Search"}
 }
