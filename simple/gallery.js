@@ -1450,5 +1450,6 @@ const simpleIcons = {
 "si_icloud":{"title":"iCloud","slug":"icloud","hex":"3693F3","source":"https://commons.wikimedia.org/wiki/File:ICloud_logo.svg","group":5,"jelly":"Cloud"},
 "si_icomoon":{"title":"IcoMoon","slug":"icomoon","hex":"825794","source":"https://icomoon.io","group":6,"jelly":"Moon"},
 "si_icon":{"title":"ICON","slug":"icon","hex":"31B8BB","source":"https://icon.foundation/contents/resrce/media","group":5,"jelly":"Status"},
-"si_iconfinder":{"title":"Iconfinder","slug":"iconfinder","hex":"1A1B1F","source":"https://www.iconfinder.com/p/about","group":8,"jelly":"Eye"}
+"si_iconfinder":{"title":"Iconfinder","slug":"iconfinder","hex":"1A1B1F","source":"https://www.iconfinder.com/p/about","group":8,"jelly":"Eye"},
+"si_iconify":{"title":"Iconify","slug":"iconify","hex":"026C9C","source":"https://iconify.design","license":{"type":"MIT"},"group":5,"jelly":"Home"}
 }
