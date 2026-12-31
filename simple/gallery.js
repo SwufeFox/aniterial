@@ -1060,5 +1060,6 @@ const simpleIcons = {
 "si_fi":{"title":"Fi","slug":"fi","hex":"00B899","source":"https://fi.money","aliases":{"aka":["epiFi","Fi.Money"]},"group":5,"jelly":"Enter"},
 "si_fiat":{"title":"Fiat","slug":"fiat","hex":"941711","source":"https://www.fcaci.com/x/FIATv15","group":1,"jelly":"Stop"},
 "si_fidoalliance":{"title":"Fido Alliance","slug":"fidoalliance","hex":"FFBF3B","source":"https://fidoalliance.org/overview/legal/logo-usage/","guidelines":"https://fidoalliance.org/overview/legal/fido-trademark-and-service-mark-usage-agreement-for-websites/","group":2,"jelly":"Lock"},
-"si_fifa":{"title":"FIFA","slug":"fifa","hex":"326295","source":"https://en.wikipedia.org/wiki/FIFA","group":5,"jelly":"Globe"}
+"si_fifa":{"title":"FIFA","slug":"fifa","hex":"326295","source":"https://en.wikipedia.org/wiki/FIFA","group":5,"jelly":"Globe"},
+"si_fig":{"title":"Fig","slug":"fig","hex":"000000","source":"https://fig.io/icons/fig.svg","group":8,"jelly":"Sidebar"}
 }
