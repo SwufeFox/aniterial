@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_endeavouros" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_endeavouros_rig { transform-origin: 12px 20.7px; --si_endeavouros_motion: si_endeavouros_hoist }
+    .si_endeavouros_sail { transform-origin: 13.58px 3.24px; --si_endeavouros_motion: si_endeavouros_unfurl }
+    .si_endeavouros_fold { transform-origin: 13.58px 3.24px; --si_endeavouros_motion: si_endeavouros_billow }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_endeavouros_load, svg.si_endeavouros:hover .si_endeavouros_replay {
+        animation: var(--si_endeavouros_motion) 800ms cubic-bezier(.36,0,.32,1);
+      }
+      svg.si_endeavouros:hover .si_endeavouros_load { transform: none !important }
+    }
+    @keyframes si_endeavouros_hoist {
+      0% { transform: scale(.92,.76) skewX(-7deg) }
+      13% { transform: scale(.96,.64) skewX(-11deg) }
+      43% { transform: scale(.97,1.105) skewX(5deg) }
+      63% { transform: scale(1.01,.956) skewX(-2.3deg) }
+      81% { transform: scale(.997,1.018) skewX(.7deg) }
+      94%,100% { transform: none }
+    }
+    @keyframes si_endeavouros_unfurl {
+      0% { transform: scale(.84,.91) }
+      21% { transform: scale(.79,.855) }
+      50% { transform: scale(1.045,1.032) }
+      70% { transform: scale(.98,.985) }
+      85% { transform: scale(1.008,1.005) }
+      97%,100% { transform: none }
+    }
+    @keyframes si_endeavouros_billow {
+      0% { transform: skewX(-2deg) }
+      28% { transform: skewX(-4.5deg) }
+      57% { transform: skewX(4deg) }
+      76% { transform: skewX(-1.6deg) }
+      89% { transform: skewX(.55deg) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_endeavouros_canvas">
+      <path d="M13.58 3.24C13.01 3.24 12.64 3.55 12.17 4.03C8.49 7.83 5.02 12.09 1.74 16.39C1.18 17.13 1.41 17.63 2.26 17.77C6.09 18.39 11.54 18.8 15.24 18.65C18.43 18.52 19.8 17.37 19.8 15.06C19.8 12.22 16.88 7.45 14.37 3.74C14.15 3.42 13.93 3.24 13.58 3.24Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_endeavouros_rig si_endeavouros_load">
+    <g class="si_endeavouros_rig si_endeavouros_replay">
+      <path fill="#4750EF" d="M13.58 3.24C14.02 3.24 14.44 3.54 14.89 4C19.18 8.46 22.55 13.52 22.55 16.67C22.55 19.26 20.39 20.02 17.49 20.32C13.22 20.77 7.16 20.89 3.83 20.78C3.07 20.76 2.76 20.18 3.16 19.62C7.16 13.97 10.68 8.04 13.58 3.24Z"/>
+      <g class="si_endeavouros_sail si_endeavouros_load">
+        <g class="si_endeavouros_sail si_endeavouros_replay">
+          <g clip-path="url(#si_endeavouros_canvas)">
+            <path fill="#A083FF" d="M0 0H24V24H0Z"/>
+            <g class="si_endeavouros_fold si_endeavouros_load">
+              <g class="si_endeavouros_fold si_endeavouros_replay">
+                <path fill="#FF6682" d="M-4 0H15.54L13.58 3.24C10.68 8.04 7.16 13.97 3.16 19.62L0 24H-4Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

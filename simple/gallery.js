@@ -974,5 +974,6 @@ const simpleIcons = {
 "si_emberdotjs":{"title":"Ember.js","slug":"emberdotjs","hex":"E04E39","source":"https://emberjs.com/logos/","guidelines":"https://emberjs.com/logos/","group":1,"jelly":"Flame"},
 "si_emby":{"title":"Emby","slug":"emby","hex":"52B54B","source":"https://emby.media","group":4,"jelly":"Play"},
 "si_emirates":{"title":"Emirates","slug":"emirates","hex":"D71921","source":"https://www.emirates.com/ie/english/","group":1,"jelly":"Like"},
-"si_emlakjet":{"title":"Emlakjet","slug":"emlakjet","hex":"0AE524","source":"https://www.emlakjet.com/kurumsal-materyaller/","group":4,"jelly":"Home"}
+"si_emlakjet":{"title":"Emlakjet","slug":"emlakjet","hex":"0AE524","source":"https://www.emlakjet.com/kurumsal-materyaller/","group":4,"jelly":"Home"},
+"si_endeavouros":{"title":"EndeavourOS","slug":"endeavouros","hex":"7F7FFF","source":"https://github.com/endeavouros-team/endeavouros-theming/blob/135f642c980ed8d8fc212783eb478f96226f6c72/endeavouros-logo-text.svg","group":5,"jelly":"Model"}
 }
