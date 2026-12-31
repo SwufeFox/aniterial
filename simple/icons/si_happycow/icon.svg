@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_happycow" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_happycow_beat {
+      0%,100% { transform: none }
+      11% { transform: translateY(.64px) scale(.96,.84) }
+      23% { transform: translateY(-.08px) scale(1.105,1.08) }
+      38% { transform: translateY(.4px) scale(.9,.91) }
+      51% { transform: translateY(-.08px) scale(1.07,1.05) }
+      69% { transform: translateY(.12px) scale(.975,.96) }
+      85% { transform: scale(1.008,1.015) }
+    }
+    @keyframes si_happycow_sprout {
+      0%,100% { transform: none }
+      13% { transform: translateY(.85px) rotate(-23deg) scale(.38,.56) }
+      24% { transform: translateY(-.54px) rotate(-12deg) scale(.72,.81) }
+      38% { transform: translateY(.23px) rotate(5deg) scale(1.12,1.09) }
+      51% { transform: translateY(-.3px) rotate(-7deg) scale(.94,.935) }
+      68% { transform: translateY(.17px) rotate(4deg) scale(1.035,1.04) }
+      84% { transform: rotate(-2deg) scale(.99) }
+    }
+    .si_happycow_heart,.si_happycow_heart > g { transform-origin: 12px 14px }
+    .si_happycow_leaf,.si_happycow_leaf > g { transform-origin: 10.55px 7.24px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_happycow_heart,svg.si_happycow:hover .si_happycow_heart > g {
+        animation: si_happycow_beat 800ms cubic-bezier(.35,0,.26,1)
+      }
+      .si_happycow_leaf,svg.si_happycow:hover .si_happycow_leaf > g {
+        animation: si_happycow_sprout 800ms cubic-bezier(.35,0,.26,1)
+      }
+      svg.si_happycow:hover .si_happycow_heart,svg.si_happycow:hover .si_happycow_leaf {
+        transform: none !important
+      }
+    }
+  </style>
+  <g class="si_happycow_heart">
+    <g>
+      <path fill="#B34AE4" d="M10.74 10.13C11.98 8.04 13.87 6.81 16.25 6.81C19.66 6.81 22 9.32 22 12.54C22 16.98 15.99 22.26 12.7 22.26C9.69 22.26 2 17.25 2 12.83C2 9.88 4.06 7.69 6.83 7.69C8.59 7.69 9.94 8.74 10.74 10.13Z"/>
+      <path fill="#7C4EC4" d="M2 12.83C3.52 16.62 8.72 19.18 12.61 19.18C16.49 19.18 20.8 16.12 22 12.54C22 16.98 15.99 22.26 12.7 22.26C9.69 22.26 2 17.25 2 12.83Z"/>
+    </g>
+  </g>
+  <g class="si_happycow_leaf">
+    <g>
+      <path fill="#7AD737" d="M10.55 7.24C8.55 4.31 10.88 1.38 15.89 1.65C15.36 5.48 11.99 5.18 10.55 7.24Z"/>
+      <path fill="#38A634" d="M10.55 7.24C10.04 3.66 15 4.51 15.89 1.65C15.36 5.48 11.99 5.18 10.55 7.24Z"/>
+    </g>
+  </g>
+</svg>
