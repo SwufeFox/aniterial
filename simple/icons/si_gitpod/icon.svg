@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gitpod" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_gitpod_spring {
+      0% { transform: translateY(.8px) scale(.84,.8) }
+      28% { transform: scale(.97,1.02) }
+      49% { transform: translateY(.45px) scale(1.075,.916) }
+      68% { transform: translateY(-.14px) scale(.967,1.051) }
+      85% { transform: scale(1.019,.983) }
+      100% { transform: none }
+    }
+    @keyframes si_gitpod_wrap {
+      0% { stroke-dashoffset: 104; opacity: 0 }
+      6% { opacity: 1 }
+      100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_gitpod_connect {
+      0% { stroke-dashoffset: 104; opacity: 0; transform: rotate(14deg) }
+      4% { opacity: 1 }
+      30% { stroke-dashoffset: 0; transform: rotate(-5.5deg) }
+      56% { transform: rotate(3.5deg) }
+      78% { transform: rotate(-1.2deg) }
+      100% { stroke-dashoffset: 0; opacity: 1; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gitpod_body, svg.si_gitpod:hover .si_gitpod_bounce {
+        transform-origin: 12px 12px;
+        animation: si_gitpod_spring 740ms ease-in-out;
+      }
+      .si_gitpod_shell, svg.si_gitpod:hover .si_gitpod_line {
+        animation: si_gitpod_wrap 450ms cubic-bezier(.35,0,.73,.66);
+      }
+      .si_gitpod_arm, svg.si_gitpod:hover .si_gitpod_tip {
+        transform-origin: 19.4px 7.93px;
+        animation: si_gitpod_connect 368ms ease-out 432ms backwards;
+      }
+      svg.si_gitpod:hover .si_gitpod_body,
+      svg.si_gitpod:hover .si_gitpod_shell,
+      svg.si_gitpod:hover .si_gitpod_arm {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gitpod_body" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="104 210">
+    <g class="si_gitpod_bounce">
+      <g class="si_gitpod_shell">
+        <path class="si_gitpod_line" pathLength="100" stroke="#FF8C0A" d="M12 3.55 5.88 7.08C5.09 7.54 4.6 8.38 4.6 9.3V15.07C4.6 15.99 5.09 16.83 5.88 17.29L10.72 20.08C11.51 20.54 12.49 20.54 13.28 20.08L18.12 17.29C18.91 16.83 19.4 15.99 19.4 15.07V8.28"/>
+      </g>
+      <g class="si_gitpod_arm">
+        <path class="si_gitpod_tip" pathLength="100" stroke="#FFC33C" d="M19.4 7.93 12 12.2"/>
+      </g>
+    </g>
+  </g>
+</svg>
