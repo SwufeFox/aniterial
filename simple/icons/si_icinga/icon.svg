@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_icinga" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_icinga_send {
+      0%,100% { transform:scale(1); fill:#414bfa }
+      11% { transform:scale(1.08,.78) }
+      25% { transform:scale(1.17,1.22); fill:#546bff }
+      45% { transform:scale(.88,.9); fill:#3536e8 }
+      67% { transform:scale(1.06,1.03) }
+      85% { transform:scale(.98,.99) }
+    }
+    @keyframes si_icinga_travel {
+      from { stroke-dashoffset:2 }
+      to { stroke-dashoffset:-13.5 }
+    }
+    @keyframes si_icinga_receive {
+      0%,100% { transform:translate(0,0) scale(1); fill:#339cff }
+      11% { transform:translate(0,0) scale(.86,1.02); fill:#5257ff }
+      28% { transform:translate(var(--si_icinga_push)) scale(1.22,1.18); fill:#414bfa }
+      49% { transform:translate(0,0) scale(.89,.94); fill:#2685ff }
+      70% { transform:translate(0,0) scale(1.06,1.04) }
+      86% { transform:translate(0,0) scale(.98,.97) }
+    }
+    .si_icinga_hub, .si_icinga_hub > g { transform-origin:9.9px 12px }
+    .si_icinga_node, .si_icinga_node > g { transform-origin:var(--si_icinga_at) }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_icinga_hub, svg.si_icinga:hover .si_icinga_hub > g {
+        animation:si_icinga_send .52s ease-in-out;
+      }
+      .si_icinga_signal, svg.si_icinga:hover .si_icinga_echo {
+        animation:si_icinga_travel .42s linear .03s;
+      }
+      .si_icinga_node, svg.si_icinga:hover .si_icinga_node > g {
+        animation:si_icinga_receive .52s ease-in-out var(--si_icinga_arrival);
+      }
+      svg.si_icinga:hover .si_icinga_hub, svg.si_icinga:hover .si_icinga_node {
+        transform:none !important;
+        fill:inherit !important;
+      }
+      svg.si_icinga:hover .si_icinga_signal { visibility:hidden }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#2383f2" stroke-width="1.1">
+      <path id="si_icinga_links" d="M9.9 12 4.55 7.5 M9.9 12 13.75 3.55 M9.9 12 20.7 9.45 M9.9 12 13.25 17.72 M9.9 12 4.4 19.86"/>
+    </g>
+    <g stroke="#383bea" stroke-width="1.7" stroke-dasharray="1.75 25" stroke-dashoffset="3">
+      <use href="#si_icinga_links" class="si_icinga_signal"/>
+      <use href="#si_icinga_links" class="si_icinga_echo"/>
+    </g>
+  </g>
+  <g fill="#414bfa">
+    <g class="si_icinga_hub"><g><circle cx="9.9" cy="12" r="3.65"/></g></g>
+  </g>
+  <g fill="#339cff">
+    <g class="si_icinga_node" style="--si_icinga_at:4.55px 7.5px;--si_icinga_push:-.48px,-.4px;--si_icinga_arrival:.18s">
+      <g><circle cx="4.55" cy="7.5" r="1.25"/></g>
+    </g>
+    <g class="si_icinga_node" style="--si_icinga_at:13.75px 3.55px;--si_icinga_push:.18px,-.39px;--si_icinga_arrival:.23s">
+      <g><circle cx="13.75" cy="3.55" r="1.95"/></g>
+    </g>
+    <g class="si_icinga_node" style="--si_icinga_at:20.7px 9.45px;--si_icinga_push:.5px,-.12px;--si_icinga_arrival:.28s">
+      <g><circle cx="20.7" cy="9.45" r="1.6"/></g>
+    </g>
+    <g class="si_icinga_node" style="--si_icinga_at:13.25px 17.72px;--si_icinga_push:.27px,.46px;--si_icinga_arrival:.17s">
+      <g><circle cx="13.25" cy="17.72" r="1.02"/></g>
+    </g>
+    <g class="si_icinga_node" style="--si_icinga_at:4.4px 19.86px;--si_icinga_push:-.25px,.36px;--si_icinga_arrival:.22s">
+      <g><circle cx="4.4" cy="19.86" r="2.5"/></g>
+    </g>
+  </g>
+</svg>
