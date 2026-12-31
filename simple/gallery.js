@@ -978,5 +978,6 @@ const simpleIcons = {
 "si_endeavouros":{"title":"EndeavourOS","slug":"endeavouros","hex":"7F7FFF","source":"https://github.com/endeavouros-team/endeavouros-theming/blob/135f642c980ed8d8fc212783eb478f96226f6c72/endeavouros-logo-text.svg","group":5,"jelly":"Model"},
 "si_enpass":{"title":"Enpass","slug":"enpass","hex":"0D47A1","source":"https://www.enpass.io/press/","group":5,"jelly":"Lock"},
 "si_ens":{"title":"ENS","slug":"ens","hex":"0080BC","source":"https://ens.domains/brand","guidelines":"https://ens.domains/brand","group":5,"jelly":"Gem"},
-"si_ente":{"title":"Ente","slug":"ente","hex":"00BC45","source":"https://ente.io","group":4,"jelly":"Sprout"}
+"si_ente":{"title":"Ente","slug":"ente","hex":"00BC45","source":"https://ente.io","group":4,"jelly":"Sprout"},
+"si_enterprisedb":{"title":"EnterpriseDB","slug":"enterprisedb","hex":"FF3E00","source":"https://www.enterprisedb.com","group":2,"jelly":"Database"}
 }
