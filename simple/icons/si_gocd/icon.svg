@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gocd" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="GoCD">
+  <style>
+    .si_gocd_disc, .si_gocd_rim, .si_gocd_prompt { transform-origin: 12px 12px }
+    @keyframes si_gocd_spring {
+      0%, 100% { transform: none }
+      19% { transform: translateX(-.48px) scale(.91,1.055) }
+      43% { transform: translateX(.28px) scale(1.065,.93) }
+      65% { transform: translateX(-.16px) scale(.972,1.03) }
+      83% { transform: scale(1.012,.99) }
+    }
+    @keyframes si_gocd_send {
+      0%, 100% { transform: none }
+      21% { transform: translateX(-1.35px) scale(.9,1.035) }
+      44% { transform: translateX(1.65px) scale(1.1,.945) }
+      64% { transform: translateX(-.53px) scale(.956,1.025) }
+      82% { transform: translateX(.17px) scale(1.02,.99) }
+    }
+    @keyframes si_gocd_cycle {
+      0% { transform: rotate(0deg) }
+      15% { transform: rotate(-22deg) }
+      73% { transform: rotate(378deg) }
+      88% { transform: rotate(355deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes si_gocd_flow {
+      0% { stroke-dashoffset: 0 }
+      23% { stroke-dashoffset: -27 }
+      25% { stroke-dashoffset: -36 }
+      78%, 100% { stroke-dashoffset: -63 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gocd_load.si_gocd_disc, svg.si_gocd:hover .si_gocd_replay.si_gocd_disc { animation: si_gocd_spring .74s ease-in-out }
+      .si_gocd_load.si_gocd_prompt, svg.si_gocd:hover .si_gocd_replay.si_gocd_prompt { animation: si_gocd_send .76s ease-in-out }
+      .si_gocd_load.si_gocd_rim, svg.si_gocd:hover .si_gocd_replay.si_gocd_rim { animation: si_gocd_cycle .8s ease-in-out }
+      .si_gocd_load.si_gocd_signal, svg.si_gocd:hover .si_gocd_replay.si_gocd_signal { animation: si_gocd_flow .8s linear }
+      svg.si_gocd:hover .si_gocd_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_gocd_edge"><circle cx="12" cy="12" r="10.35"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gocd_load si_gocd_disc">
+    <g class="si_gocd_replay si_gocd_disc">
+      <g clip-path="url(#si_gocd_edge)">
+        <path fill="#9272fa" d="M1 1H23V23H1Z"/>
+        <g class="si_gocd_load si_gocd_rim">
+          <g class="si_gocd_replay si_gocd_rim">
+            <path fill="#723cd4" d="M6 21.9C13.9 22.2 21.5 16.4 22.9 9L24 9V24H6Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_gocd_load si_gocd_prompt" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <g class="si_gocd_replay si_gocd_prompt">
+          <path d="M8.8 6.9 16.55 12 8.8 17.1V11.95" stroke="#d6caff" stroke-width="2.4"/>
+          <g class="si_gocd_load si_gocd_signal">
+            <g class="si_gocd_replay si_gocd_signal">
+              <path d="M8.8 6.9 16.55 12 8.8 17.1V11.95" stroke="#fff" stroke-width="2.55" stroke-dasharray="26 37"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
