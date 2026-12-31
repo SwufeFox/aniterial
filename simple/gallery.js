@@ -958,5 +958,6 @@ const simpleIcons = {
 "si_electron":{"title":"Electron","slug":"electron","hex":"47848F","source":"https://www.electronjs.org","group":5,"jelly":"Globe"},
 "si_electronfiddle":{"title":"Electron Fiddle","slug":"electronfiddle","hex":"E79537","source":"https://github.com/electron/fiddle/blob/19360ade76354240630e5660469b082128e1e57e/assets/icons/fiddle.svg","group":2,"jelly":"Key"},
 "si_electronbuilder":{"title":"electron-builder","slug":"electronbuilder","hex":"000000","source":"https://www.electron.build","group":8,"jelly":"Knowledge"},
-"si_elegoo":{"title":"Elegoo","slug":"elegoo","hex":"2C3A83","source":"https://www.elegoo.com/pages/download","group":5,"jelly":"Link"}
+"si_elegoo":{"title":"Elegoo","slug":"elegoo","hex":"2C3A83","source":"https://www.elegoo.com/pages/download","group":5,"jelly":"Link"},
+"si_element":{"title":"Element","slug":"element","hex":"0DBD8B","source":"https://element.io","group":4,"jelly":"Repost"}
 }
