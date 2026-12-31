@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fujitsu" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_fujitsu_replay { display:none }
+    .si_fujitsu_glint { opacity:0; stroke:#ff9e93; stroke-width:.86; stroke-dasharray:10 120 }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_fujitsu:hover .si_fujitsu_auto { opacity:0 }
+      svg.si_fujitsu:hover .si_fujitsu_replay { display:inline }
+      .si_fujitsu_auto, svg.si_fujitsu:hover .si_fujitsu_replay {
+        transform-origin:11.6px 12.6px;
+        animation:si_fujitsu_flex .74s ease-in-out
+      }
+      .si_fujitsu_auto .si_fujitsu_draw, svg.si_fujitsu:hover .si_fujitsu_replay .si_fujitsu_draw {
+        stroke-dasharray:110 140;
+        animation:si_fujitsu_sweep .8s cubic-bezier(.3,.06,.36,1)
+      }
+      .si_fujitsu_auto .si_fujitsu_glint, svg.si_fujitsu:hover .si_fujitsu_replay .si_fujitsu_glint {
+        animation:si_fujitsu_sheen .8s cubic-bezier(.32,.04,.46,.96)
+      }
+      @keyframes si_fujitsu_flex {
+        0% { transform:rotate(-9deg) scale(.78,.65) }
+        39% { transform:rotate(3deg) scale(1.032,1.09) }
+        63% { transform:rotate(-2deg) scale(.966,.92) }
+        82% { transform:rotate(.7deg) scale(1.024,1.036) }
+        100% { transform:none }
+      }
+      @keyframes si_fujitsu_sweep {
+        0% { stroke-dashoffset:115 }
+        78%,100% { stroke-dashoffset:0 }
+      }
+      @keyframes si_fujitsu_sheen {
+        0%,14% { stroke-dashoffset:13; opacity:0 }
+        27%,82% { opacity:.95 }
+        100% { stroke-dashoffset:-101; opacity:0 }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fujitsu_contour">
+      <path d="M10.88 8.92V7.04Q10.88 6.65 11.15 6.34
+        C12.35 4.88 14.04 4.04 16.05 4.04
+        C19.65 4.04 22.5 6.84 22.5 10.34
+        C22.5 13.85 19.62 16.65 16.03 16.65
+        C13.86 16.65 12.28 15.84 10.89 14.4L9.08 12.53
+        C8.47 11.9 7.69 11.58 6.73 11.58
+        C5.01 11.58 3.66 12.94 3.66 14.66
+        C3.66 16.39 5.06 17.76 6.79 17.76
+        C8.25 17.76 9.4 17.1 10.13 15.96
+        C10.27 15.74 10.55 15.8 10.55 16.08V17.87
+        Q10.55 18.26 10.27 18.52
+        C9.34 19.45 8.04 19.96 6.74 19.96
+        C3.81 19.96 1.5 17.63 1.5 14.66
+        C1.5 11.76 3.83 9.42 6.73 9.42
+        C8.36 9.42 9.65 9.99 10.76 11.14L12.5 12.94
+        C13.48 13.96 14.54 14.47 16.03 14.47
+        C18.42 14.47 20.29 12.64 20.29 10.34
+        C20.29 8.05 18.43 6.19 16.05 6.19
+        C13.87 6.19 12.25 7.43 11.32 9.02
+        C11.19 9.26 10.88 9.2 10.88 8.92Z"/>
+    </clipPath>
+    <clipPath id="si_fujitsu_fold">
+      <path d="M3.64 14.4C4.12 10.69 7.89 9.19 11.55 11.68
+        C14.14 13.45 16.57 15.72 19.66 12.51
+        C17.4 16.44 12.9 16.26 9.2 13.67
+        C6.92 12.07 4.87 10.93 3.64 14.4Z"/>
+    </clipPath>
+    <path id="si_fujitsu_flow" pathLength="100" d="M11.04 9.1
+      C11.44 6.82 13.42 5.12 16.05 5.12
+      C19.04 5.12 21.4 7.44 21.4 10.34
+      C21.4 13.25 19.02 15.56 16.03 15.56
+      C14.19 15.56 12.87 14.9 11.7 13.68L9.92 11.84
+      C9.05 10.94 8.01 10.5 6.73 10.5
+      C4.42 10.5 2.58 12.35 2.58 14.66
+      C2.58 17.01 4.43 18.86 6.77 18.86
+      C8.54 18.86 10.05 17.79 10.4 15.94"/>
+    <g id="si_fujitsu_ink" stroke-width="3.36">
+      <use href="#si_fujitsu_flow" stroke="#ff192b"/>
+      <g clip-path="url(#si_fujitsu_fold)">
+        <use href="#si_fujitsu_flow" stroke="#d20942"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round">
+    <g class="si_fujitsu_auto">
+      <g clip-path="url(#si_fujitsu_contour)">
+        <use class="si_fujitsu_draw" href="#si_fujitsu_ink"/>
+        <use class="si_fujitsu_glint" href="#si_fujitsu_flow"/>
+      </g>
+    </g>
+    <g class="si_fujitsu_replay">
+      <g clip-path="url(#si_fujitsu_contour)">
+        <use class="si_fujitsu_draw" href="#si_fujitsu_ink"/>
+        <use class="si_fujitsu_glint" href="#si_fujitsu_flow"/>
+      </g>
+    </g>
+  </g>
+</svg>

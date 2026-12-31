@@ -1155,5 +1155,6 @@ const simpleIcons = {
 "si_fubo":{"title":"Fubo","slug":"fubo","hex":"C83D1E","source":"https://www.fubo.tv","guidelines":"https://www.fubo.tv/press-inquiries","group":1,"jelly":"Priority"},
 "si_fueler":{"title":"Fueler","slug":"fueler","hex":"09C9E3","source":"https://fueler.io","group":5,"jelly":"Bolt"},
 "si_fugacloud":{"title":"Fuga Cloud","slug":"fugacloud","hex":"242F4B","source":"https://fuga.cloud","guidelines":"https://fuga.cloud/media/","group":5,"jelly":"Archive"},
-"si_fujifilm":{"title":"Fujifilm","slug":"fujifilm","hex":"FB0020","source":"https://www.fujifilm.com","guidelines":"https://www.fujifilm.com/us/en/terms","group":1,"jelly":"Checkpoint"}
+"si_fujifilm":{"title":"Fujifilm","slug":"fujifilm","hex":"FB0020","source":"https://www.fujifilm.com","guidelines":"https://www.fujifilm.com/us/en/terms","group":1,"jelly":"Checkpoint"},
+"si_fujitsu":{"title":"Fujitsu","slug":"fujitsu","hex":"FF0000","source":"https://www.fujitsu.com/global/about/brandmanagement/logo/","group":1,"jelly":"Repost"}
 }
