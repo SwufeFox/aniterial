@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hackaday" width="128" height="128" viewBox="0 0 24 24">
+  <title>Crossed spanners and hex nut</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hackaday_first { --si_hackaday_turn: si_hackaday_drive }
+      .si_hackaday_second { --si_hackaday_turn: si_hackaday_return }
+      .si_hackaday_nut { --si_hackaday_turn: si_hackaday_tighten }
+      .si_hackaday_load, svg.si_hackaday:hover .si_hackaday_replay {
+        transform-origin: 12px 12px;
+        animation: var(--si_hackaday_turn) .8s cubic-bezier(.37,0,.28,1);
+      }
+      svg.si_hackaday:hover .si_hackaday_load { transform: none !important }
+      @keyframes si_hackaday_drive {
+        0%, 90%, 100% { transform: rotate(0deg) scale(1) }
+        19% { transform: rotate(-17deg) scale(.89) }
+        41% { transform: rotate(5deg) scale(1.015) }
+        57% { transform: rotate(-2.8deg) scale(.98) }
+        73% { transform: rotate(1.1deg) scale(1.008) }
+      }
+      @keyframes si_hackaday_return {
+        0%, 5%, 94%, 100% { transform: rotate(0deg) scale(1) }
+        24% { transform: rotate(16deg) scale(.9) }
+        46% { transform: rotate(-5.5deg) scale(1.01) }
+        62% { transform: rotate(3deg) scale(.98) }
+        78% { transform: rotate(-1deg) scale(1.008) }
+      }
+      @keyframes si_hackaday_tighten {
+        0%, 9% { transform: rotate(-60deg) scale(1) }
+        25% { transform: rotate(-73deg) scale(1.04,.89) }
+        49% { transform: rotate(11deg) scale(1.06,1.13) }
+        64% { transform: rotate(-5deg) scale(1.04,.94) }
+        80% { transform: rotate(2deg) scale(.99,1.025) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_hackaday_jaw" d="M4.79 1.56
+      A3.45 3.45 0 0 1 8.36 5.78 Q8.31 6 8.48 6.17
+      L10.95 8.64 8.64 10.95 6.17 8.48 Q6 8.31 5.78 8.36
+      A3.45 3.45 0 0 1 1.56 4.79
+      C1.59 4.27 2.16 4.14 2.51 4.49
+      L4.06 6.04 Q4.2 6.18 4.41 6.12 L5.57 5.8
+      Q5.75 5.75 5.8 5.57 L6.12 4.41 Q6.18 4.2 6.04 4.06
+      L4.49 2.51 C4.14 2.16 4.27 1.59 4.79 1.56Z"/>
+    <g id="si_hackaday_spanner" fill="#5961DE">
+      <use href="#si_hackaday_jaw"/>
+      <use href="#si_hackaday_jaw" transform="rotate(180 12 12)"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hackaday_load si_hackaday_first">
+    <g class="si_hackaday_replay">
+      <use href="#si_hackaday_spanner"/>
+    </g>
+  </g>
+  <g class="si_hackaday_load si_hackaday_second">
+    <g class="si_hackaday_replay">
+      <use href="#si_hackaday_spanner" transform="rotate(90 12 12)"/>
+    </g>
+  </g>
+  <g class="si_hackaday_load si_hackaday_nut">
+    <g class="si_hackaday_replay">
+      <path fill="#FB6328" fill-rule="evenodd" d="M9.96 7.5H14.04
+        Q14.6 7.5 14.88 7.98L16.92 11.52 Q17.2 12 16.92 12.48
+        L14.88 16.02 Q14.6 16.5 14.04 16.5H9.96
+        Q9.4 16.5 9.12 16.02L7.08 12.48 Q6.8 12 7.08 11.52
+        L9.12 7.98 Q9.4 7.5 9.96 7.5Z
+        M14.2 12A2.2 2.2 0 1 1 9.8 12A2.2 2.2 0 1 1 14.2 12Z"/>
+    </g>
+  </g>
+</svg>

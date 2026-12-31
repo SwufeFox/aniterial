@@ -1331,5 +1331,6 @@ const simpleIcons = {
 "si_h3":{"title":"H3","slug":"h3","hex":"1E54B7","source":"https://github.com/uber/h3/blob/71e09dc002b211887c6db525609a449058233a71/website/static/images/h3Logo-color.svg","group":5,"jelly":"Connect"},
 "si_habr":{"title":"Habr","slug":"habr","hex":"65A3BE","source":"https://kiosk.habr.com","group":5,"jelly":"Context"},
 "si_hackclub":{"title":"Hack Club","slug":"hackclub","hex":"EC3750","source":"https://hackclub.com/brand","guidelines":"https://hackclub.com/brand","group":1,"jelly":"Stop"},
-"si_hackthebox":{"title":"Hack The Box","slug":"hackthebox","hex":"9FEF00","source":"https://www.hackthebox.com/contact-us","guidelines":"https://www.hackthebox.com/contact-us","group":4,"jelly":"Approval"}
+"si_hackthebox":{"title":"Hack The Box","slug":"hackthebox","hex":"9FEF00","source":"https://www.hackthebox.com/contact-us","guidelines":"https://www.hackthebox.com/contact-us","group":4,"jelly":"Approval"},
+"si_hackaday":{"title":"Hackaday","slug":"hackaday","hex":"1A1A1A","source":"https://hackaday.com","group":8,"jelly":"Tools"}
 }
