@@ -1518,5 +1518,6 @@ const simpleIcons = {
 "si_invidious":{"title":"Invidious","slug":"invidious","hex":"00B6F0","source":"https://github.com/iv-org/invidious-redirect/blob/d5e4d97f4f998b8c2512c51ed9961a8d989a7ce0/src/assets/img/invidious-logo-light.svg","group":5,"jelly":"Share"},
 "si_invoiceninja":{"title":"Invoice Ninja","slug":"invoiceninja","hex":"000000","source":"https://github.com/invoiceninja/invoiceninja/blob/2bdb26dd06123a0426cc7a8da77fc8fce7e5a222/public/images/round_logo.png","group":8,"jelly":"Mail"},
 "si_iobroker":{"title":"ioBroker","slug":"iobroker","hex":"3399CC","source":"https://github.com/ioBroker/awesome-iobroker/blob/6ba42e9fcda7c88356e2f8c98f435ce7b02d4e37/images/awesome-iobroker.svg","group":5,"jelly":"Filter"},
-"si_ionic":{"title":"Ionic","slug":"ionic","hex":"3880FF","source":"https://ionicframework.com/press","group":5,"jelly":"Globe"}
+"si_ionic":{"title":"Ionic","slug":"ionic","hex":"3880FF","source":"https://ionicframework.com/press","group":5,"jelly":"Globe"},
+"si_ionos":{"title":"Ionos","slug":"ionos","hex":"003D8F","source":"https://www.ionos.de","group":5,"jelly":"Columns"}
 }
