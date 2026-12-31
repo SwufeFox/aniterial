@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_immer" width="128" height="128" viewBox="0 0 24 24" fill="#00D4AF">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_immer_band, .si_immer_band > g { transform-origin: 12px 12px }
+      .si_immer_left, .si_immer_left > g { transform-origin: 3.12px 12px }
+      .si_immer_right, .si_immer_right > g { transform-origin: 20.88px 12px }
+      .si_immer_band, svg.si_immer:hover .si_immer_band > g { animation: si_immer_swing 750ms ease-in-out }
+      .si_immer_left, svg.si_immer:hover .si_immer_left > g { animation: si_immer_send 800ms ease-in-out }
+      .si_immer_right, svg.si_immer:hover .si_immer_right > g { animation: si_immer_return 800ms ease-in-out }
+      .si_immer_out, svg.si_immer:hover .si_immer_out > path { animation: si_immer_flow 280ms linear 60ms }
+      .si_immer_back, svg.si_immer:hover .si_immer_back > path { animation: si_immer_flow 280ms linear 390ms }
+      svg.si_immer:hover :is(.si_immer_band,.si_immer_left,.si_immer_right) { transform: none !important; fill: inherit !important }
+      svg.si_immer:hover :is(.si_immer_out,.si_immer_back) { stroke-dashoffset: 5 !important }
+      @keyframes si_immer_swing {
+        0%, 100% { transform: rotate(0) scale(1) }
+        12% { transform: rotate(6deg) scale(.92,1.12) }
+        30% { transform: rotate(2deg) scale(1.04,.955) }
+        48% { transform: rotate(-7deg) scale(.92,1.12) }
+        68% { transform: rotate(-2deg) scale(1.035,.965) }
+        85% { transform: rotate(3deg) scale(.975,1.045) }
+      }
+      @keyframes si_immer_send {
+        0%, 25%, 69%, 100% { transform: none; fill: #00D4AF }
+        9% { transform: translateX(-.25px) scale(1.18,.94); fill: #00A98D }
+        17% { transform: scale(.81,1.08) }
+        81% { transform: translateX(-.3px) scale(1.16,1.1); fill: #00A98D }
+        91% { transform: scale(.91,1.04) }
+      }
+      @keyframes si_immer_return {
+        0%, 31%, 70%, 100% { transform: none; fill: #00D4AF }
+        43% { transform: translateX(.28px) scale(1.18,1.07); fill: #00A98D }
+        51% { transform: scale(.8,1.1) }
+        60% { transform: scale(1.06,.95) }
+      }
+      @keyframes si_immer_flow {
+        from { stroke-dashoffset: 5 }
+        to { stroke-dashoffset: -22 }
+      }
+    }
+  </style>
+  <g class="si_immer_band">
+    <g>
+      <g transform="translate(24 0) scale(-1 1)">
+        <path fill="#00A98D" d="M3 7.82C3.99 6.56 5.41 5.87 7.09 5.87C11.65 5.87 13.7 15.57 16.91 15.57C17.54 15.57 18.02 15.31 18.38 14.96Q18.67 14.67 19.01 14.87C19.5 15.17 20.05 15.34 20.64 15.37C21.1 15.4 21.32 15.79 21 16.18C20.01 17.44 18.59 18.13 16.91 18.13C12.35 18.13 10.3 8.43 7.09 8.43C6.46 8.43 5.98 8.69 5.62 9.04Q5.33 9.33 4.99 9.13C4.5 8.83 3.95 8.66 3.36 8.63C2.9 8.6 2.68 8.21 3 7.82Z"/>
+        <g class="si_immer_back" stroke="#65F9CC" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3.8 32" stroke-dashoffset="5">
+          <path d="M4.64 8.04C5.3 7.45 6.08 7.15 7.09 7.15C10.97 7.15 13.03 16.85 16.91 16.85C17.92 16.85 18.7 16.55 19.36 15.96"/>
+        </g>
+      </g>
+      <path d="M3 7.82C3.99 6.56 5.41 5.87 7.09 5.87C11.65 5.87 13.7 15.57 16.91 15.57C17.54 15.57 18.02 15.31 18.38 14.96Q18.67 14.67 19.01 14.87C19.5 15.17 20.05 15.34 20.64 15.37C21.1 15.4 21.32 15.79 21 16.18C20.01 17.44 18.59 18.13 16.91 18.13C12.35 18.13 10.3 8.43 7.09 8.43C6.46 8.43 5.98 8.69 5.62 9.04Q5.33 9.33 4.99 9.13C4.5 8.83 3.95 8.66 3.36 8.63C2.9 8.6 2.68 8.21 3 7.82Z"/>
+      <g class="si_immer_out" stroke="#94FFE1" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3.8 32" stroke-dashoffset="5">
+        <path d="M4.64 8.04C5.3 7.45 6.08 7.15 7.09 7.15C10.97 7.15 13.03 16.85 16.91 16.85C17.92 16.85 18.7 16.55 19.36 15.96"/>
+      </g>
+      <g class="si_immer_left"><g><circle cx="3.12" cy="12" r="1.63"/></g></g>
+      <g class="si_immer_right"><g><circle cx="20.88" cy="12" r="1.63"/></g></g>
+    </g>
+  </g>
+</svg>

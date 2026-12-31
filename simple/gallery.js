@@ -1470,5 +1470,6 @@ const simpleIcons = {
 "si_imagej":{"title":"ImageJ","slug":"imagej","hex":"00D8E0","source":"https://github.com/imagej/imagej/blob/0667395bcac20e5d7a371ac9f468522c74367d59/logo/inkscape_image_logo_src.svg","group":5,"jelly":"Link"},
 "si_imdb":{"title":"IMDb","slug":"imdb","hex":"F5C518","source":"https://brand.imdb.com/imdb","guidelines":"https://brand.imdb.com/imdb","group":3,"jelly":"Board"},
 "si_imessage":{"title":"iMessage","slug":"imessage","hex":"34DA50","source":"https://commons.wikimedia.org/wiki/File:IMessage_logo.svg","group":4,"jelly":"Mail"},
-"si_imgur":{"title":"Imgur","slug":"imgur","hex":"1BB76E","source":"https://imgurinc.com/press","guidelines":"https://help.imgur.com/hc/en-us/articles/202062878-Trademark-Use-Policy","group":4,"jelly":"Upload"}
+"si_imgur":{"title":"Imgur","slug":"imgur","hex":"1BB76E","source":"https://imgurinc.com/press","guidelines":"https://help.imgur.com/hc/en-us/articles/202062878-Trademark-Use-Policy","group":4,"jelly":"Upload"},
+"si_immer":{"title":"Immer","slug":"immer","hex":"00E7C3","source":"https://github.com/immerjs/immer/blob/7a5382899bc8b0bf5e21972a1c7db63f53e1d697/website/static/img/immer-logo.svg","group":5,"jelly":"Repost"}
 }
