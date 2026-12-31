@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_freelancermap" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_freelancermap_orbit {
+      0%   { transform:scale(1) rotate(0deg) }
+      14%  { transform:scale(1.045,.96) rotate(-17deg) }
+      69%  { transform:scale(.968,1.042) rotate(379deg) }
+      86%  { transform:scale(1.015,.991) rotate(356deg) }
+      100% { transform:scale(1) rotate(360deg) }
+    }
+    @keyframes si_freelancermap_turn {
+      0%,8% { transform:scale(1) rotate(0deg) }
+      21%   { transform:scale(1.01,.92) rotate(11deg) }
+      54%   { transform:scale(.93,1.01) rotate(-69deg) }
+      78%   { transform:scale(.985,1.018) rotate(12deg) }
+      90%   { transform:scale(1.006,.991) rotate(-3deg) }
+      100%  { transform:scale(1) rotate(0deg) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_freelancermap g { transform-origin:12px 12px }
+      .si_freelancermap_rim, svg.si_freelancermap:hover .si_freelancermap_rim > g {
+        animation:si_freelancermap_orbit 750ms cubic-bezier(.4,0,.28,1)
+      }
+      .si_freelancermap_globe, svg.si_freelancermap:hover .si_freelancermap_globe > g {
+        animation:si_freelancermap_turn 800ms cubic-bezier(.4,0,.28,1)
+      }
+      svg.si_freelancermap:hover > g { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_freelancermap_rim">
+    <g fill="#00B9EB">
+      <path d="M12 22.6A10.6 10.6 0 0 1 12 1.4C17.86 1.4 22.55 6.14 22.55 12C22.55 16.3 19.88 19.93 15.95 21.28C14.76 21.69 14.1 20.02 15.27 19.52A8.2 8.2 0 1 0 12 20.2A1.2 1.2 0 0 1 12 22.6Z"/>
+    </g>
+  </g>
+  <g class="si_freelancermap_globe">
+    <g fill="#00849A">
+      <path d="M8.04 6.47A6.8 6.8 0 0 1 13.18 5.3Q13.54 5.37 13.24 5.56C11.36 6.74 9.89 8.53 9.06 10.65Q8.95 10.92 8.82 10.66C8.26 9.53 7.94 8.17 7.91 6.78Q7.91 6.57 8.04 6.47Z"/>
+      <path d="M6.34 8.23Q6.52 7.96 6.57 8.29C6.8 9.81 7.35 11.14 8.09 12.23Q8.2 12.38 8.16 12.57C7.87 13.93 7.93 15.58 8.24 17.3Q8.31 17.71 7.97 17.48A6.8 6.8 0 0 1 6.34 8.23Z"/>
+      <path d="M9.58 14.32Q9.6 14.03 9.82 14.21C11.65 15.8 14 16.57 16.54 16.59Q16.91 16.59 16.65 16.96A6.8 6.8 0 0 1 10.33 18.59Q10.11 18.54 10.02 18.29C9.59 17.05 9.45 15.69 9.58 14.32Z"/>
+      <path d="M15.15 6.08Q15.37 5.98 15.58 6.22A6.8 6.8 0 0 1 18.11 15Q18.01 15.18 17.79 15.19C14.56 15.4 11.77 14.37 9.92 12.34Q9.79 12.19 9.86 11.98C10.7 9.29 12.57 7.16 15.15 6.08Z"/>
+    </g>
+  </g>
+</svg>
