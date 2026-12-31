@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fanfou" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_fanfou_write {
+      0%   { stroke-dashoffset:106; stroke-width:1.45; stroke:#5dc9ff; opacity:0 }
+      8%   { opacity:1 }
+      58%  { stroke-width:2.48 }
+      84%  { stroke-dashoffset:0; stroke-width:2.16; stroke:#1594f5 }
+      100% { stroke-dashoffset:0; stroke-width:2.28; stroke:#1594f5; opacity:1 }
+    }
+    @keyframes si_fanfou_flick {
+      0%   { transform:scale(.08,.36); opacity:0 }
+      27%  { transform:scale(.52,1.14); opacity:1 }
+      56%  { transform:scale(1.16,.92) }
+      79%  { transform:scale(.94,1.04) }
+      100% { transform:scale(1); opacity:1 }
+    }
+    svg.si_fanfou .si_fanfou_cap, svg.si_fanfou .si_fanfou_cap > g {
+      transform-origin:21px 2.85px
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_fanfou .si_fanfou_ink path { stroke-dasharray:102 220 }
+      svg.si_fanfou .si_fanfou_ink, svg.si_fanfou:hover .si_fanfou_ink > g {
+        animation:si_fanfou_write var(--si_fanfou_timing) cubic-bezier(.35,0,.26,1) backwards
+      }
+      svg.si_fanfou .si_fanfou_cap, svg.si_fanfou:hover .si_fanfou_cap > g {
+        animation:si_fanfou_flick 240ms 560ms ease-in-out backwards
+      }
+      svg.si_fanfou:hover .si_fanfou_ink, svg.si_fanfou:hover .si_fanfou_cap {
+        opacity:1 !important; transform:none !important
+      }
+    }
+  </style>
+  <g stroke="#1594f5" stroke-width="2.28" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:155ms 0ms">
+      <g><path pathLength="100" d="M5.24 2.69C4.66 4.9 3.68 7.15 2.5 8.94"/></g>
+    </g>
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:160ms 65ms">
+      <g><path pathLength="100" d="M4.26 6.33L8.3 5.94Q8.13 7.72 7.45 9.58"/></g>
+    </g>
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:200ms 140ms">
+      <g><path pathLength="100" d="M4.8 11.86L4.5 20.33Q5.93 19.3 7.1 17.82"/></g>
+    </g>
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:160ms 230ms">
+      <g><path pathLength="100" d="M21 2.85Q17.06 4 11.98 4.4"/></g>
+    </g>
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:218ms 302ms">
+      <g><path pathLength="100" d="M11.98 4.4C11.94 11.67 11.91 16.53 9.29 21.17"/></g>
+    </g>
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:280ms 390ms">
+      <g><path pathLength="100" d="M11.88 10.02Q16.22 9.85 20.61 9.26C19.91 14.64 17.66 18.24 12.94 21.26"/></g>
+    </g>
+    <g class="si_fanfou_ink" style="--si_fanfou_timing:228ms 515ms">
+      <g><path pathLength="100" d="M15.41 9.96C16.02 14.62 17.69 18.34 21.55 21.07"/></g>
+    </g>
+  </g>
+  <g class="si_fanfou_cap" fill="#65c9ff">
+    <g><path d="M17.69 2.5Q19.24 2.18 20.68 1.75A1.145 1.145 0 0 1 21.32 3.95Q19.91 4.36 18.44 4.67C17.83 4.43 17.55 3.52 17.69 2.5Z"/></g>
+  </g>
+</svg>
