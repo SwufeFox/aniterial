@@ -1200,5 +1200,6 @@ const simpleIcons = {
 "si_gitforwindows":{"title":"Git for Windows","slug":"gitforwindows","hex":"80B3FF","source":"https://github.com/git-for-windows/git-for-windows.github.io/blob/db9a134ed0fd484568124c1f79cb011eddb9a21d/img/gwindows_logo.svg","group":5,"jelly":"Connect"},
 "si_gitlfs":{"title":"Git LFS","slug":"gitlfs","hex":"F64935","source":"https://git-lfs.github.com","group":1,"jelly":"Tag"},
 "si_gitcode":{"title":"GitCode","slug":"gitcode","hex":"DA203E","source":"https://cdn-static.gitcode.com/doc/logo.svg","group":1,"jelly":"Branch"},
-"si_gitconnected":{"title":"Gitconnected","slug":"gitconnected","hex":"2E69AE","source":"https://gitconnected.com/richard-hendricks-demo/resume","group":5,"jelly":"Link"}
+"si_gitconnected":{"title":"Gitconnected","slug":"gitconnected","hex":"2E69AE","source":"https://gitconnected.com/richard-hendricks-demo/resume","group":5,"jelly":"Link"},
+"si_gitea":{"title":"Gitea","slug":"gitea","hex":"609926","source":"https://github.com/go-gitea/gitea/blob/e0c753e770a64cda5e3900aa1da3d7e1f3263c9a/assets/logo.svg","group":4,"jelly":"Sprout"}
 }
