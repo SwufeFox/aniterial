@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_flyway" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_flyway_body { transform-origin: 12px 22.5px; --si_flyway_move: si_flyway_lift 750ms }
+    .si_flyway_wing { transform-origin: 4px 9.2px; --si_flyway_move: si_flyway_spread 760ms }
+    .si_flyway_middle { transform-origin: 14.21px 10.48px; --si_flyway_move: si_flyway_flex 690ms 40ms }
+    .si_flyway_tip { transform-origin: 10.68px 14.56px; --si_flyway_move: si_flyway_flex 690ms 110ms }
+    .si_flyway_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_flyway_load, svg.si_flyway:hover .si_flyway_replay {
+        animation: var(--si_flyway_move) cubic-bezier(.37,0,.22,1)
+      }
+      svg.si_flyway:hover .si_flyway_load { transform: none !important }
+    }
+    @keyframes si_flyway_lift {
+      0%, 100% { transform: none }
+      16% { transform: scale(1.09,.86) }
+      45% { transform: scale(.965,1.035) }
+      65% { transform: scale(1.032,.96) }
+      84% { transform: scale(.99,1.012) }
+    }
+    @keyframes si_flyway_spread {
+      0% { transform: scaleX(.92) skewY(3deg) }
+      18% { transform: scaleX(.66) skewY(10deg) }
+      47% { transform: scaleX(1.024) skewY(-1.2deg) }
+      68% { transform: scaleX(.95) skewY(1.5deg) }
+      86% { transform: scaleX(1.008) skewY(-.3deg) }
+      100% { transform: none }
+    }
+    @keyframes si_flyway_flex {
+      0%, 100% { transform: none }
+      29% { transform: skewY(-1.8deg) }
+      51% { transform: skewY(5.5deg) }
+      72% { transform: skewY(-2deg) }
+      89% { transform: skewY(.65deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_flyway_cylinder">
+      <path d="M4 5.8C4 2.55 6.7 1.5 12 1.5S20 2.55 20 5.8V18.7C20 21.45 17.3 22.5 12 22.5S4 21.45 4 18.7Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_flyway_load si_flyway_body">
+    <g class="si_flyway_replay">
+      <g clip-path="url(#si_flyway_cylinder)">
+        <path fill="#f21631" d="M3 1H21V23H3Z"/>
+        <path fill="#ff6075" d="M4.65 1H19.35V3C19.35 5.28 4.65 5.28 4.65 3Z"/>
+        <g class="si_flyway_load si_flyway_wing" fill="none" stroke="#fff" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round">
+          <g class="si_flyway_replay">
+            <path d="M2 9.6 17.46 6.38C17.68 8.45 16.33 10.04 14.54 10.41L10.65 11.22"/>
+            <g class="si_flyway_load si_flyway_middle">
+              <g class="si_flyway_replay">
+                <path d="M14.21 10.48C14.3 12.47 13.09 14.05 11.05 14.48L7.4 15.24"/>
+                <g class="si_flyway_load si_flyway_tip">
+                  <g class="si_flyway_replay">
+                    <path d="M10.68 14.56C10.7 16.61 9.45 18.02 7.56 18.42L2 19.58"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

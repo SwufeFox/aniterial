@@ -1102,5 +1102,6 @@ const simpleIcons = {
 "si_fluke":{"title":"Fluke","slug":"fluke","hex":"FFC20E","source":"https://www.fluke.com","guidelines":"https://www.fluke.com/en-us/fluke/fluke-terms-of-use","group":3,"jelly":"Warning"},
 "si_flux":{"title":"Flux","slug":"flux","hex":"5468FF","source":"https://github.com/cncf/artwork/blob/c2e619cdf85e8bac090ceca7c0834c5cfedf9426/projects/flux/icon/black/flux-icon-black.svg","guidelines":"https://www.cncf.io/brand-guidelines/","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":5,"jelly":"Upload"},
 "si_fluxer":{"title":"Fluxer","slug":"fluxer","hex":"4641D9","source":"https://fluxer.app/press","guidelines":"https://fluxer.app/press","group":5,"jelly":"Repost"},
-"si_flydotio":{"title":"Fly.io","slug":"flydotio","hex":"24175B","source":"https://fly.io/docs/about/brand","guidelines":"https://fly.io/docs/about/brand","group":5,"jelly":"Location"}
+"si_flydotio":{"title":"Fly.io","slug":"flydotio","hex":"24175B","source":"https://fly.io/docs/about/brand","guidelines":"https://fly.io/docs/about/brand","group":5,"jelly":"Location"},
+"si_flyway":{"title":"Flyway","slug":"flyway","hex":"CC0200","source":"https://github.com/flyway/flywaydb.org/blob/8a7923cb9ead016442d4c5caf2e8ba5a9bfad5cf/assets/logo/flyway-logo.png","group":1,"jelly":"File"}
 }
