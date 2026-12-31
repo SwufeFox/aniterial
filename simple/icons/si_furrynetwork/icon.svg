@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_furrynetwork" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_furrynetwork_turn {
+      0% { transform:rotate(-120deg) }
+      13% { transform:rotate(-130deg) scale(1.01) }
+      56% { transform:rotate(9deg) scale(1.04) }
+      79% { transform:rotate(-3deg) scale(1.007) }
+      100% { transform:none }
+    }
+    @keyframes si_furrynetwork_stamp {
+      0%,100% { transform:none }
+      18% { transform:translateY(.24px) rotate(-13deg) scale(.94,.84) }
+      43% { transform:rotate(7deg) scale(1.015,1.025) }
+      66% { transform:translateY(.09px) rotate(-3deg) scale(1,.96) }
+      84% { transform:rotate(.9deg) scale(1,1.01) }
+    }
+    @keyframes si_furrynetwork_press {
+      0%,100% { transform:none }
+      23% { transform:translateY(.45px) scale(1.08,.78) }
+      48% { transform:scale(.94,1.07) }
+      73% { transform:scale(1.03,.96) }
+    }
+    @keyframes si_furrynetwork_tap {
+      0%,100% { transform:none }
+      18% { transform:translateY(.57px) scale(1.06,.66) }
+      39% { transform:translateY(-.12px) scale(.9,1.08) }
+      60% { transform:translateY(.17px) scale(1.04,.9) }
+      80% { transform:scale(.98,1.035) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_furrynetwork_start,.si_furrynetwork_replay { transform-origin:var(--pivot) }
+      .si_furrynetwork_start,svg.si_furrynetwork:hover .si_furrynetwork_replay {
+        animation:var(--action) cubic-bezier(.34,0,.26,1)
+      }
+      svg.si_furrynetwork:hover .si_furrynetwork_start { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_furrynetwork_start" style="--pivot:12px 12px;--action:si_furrynetwork_turn 750ms">
+    <g class="si_furrynetwork_replay">
+      <g id="si_furrynetwork_ribbon">
+        <path fill="#287FC5" d="M1.5 12A10.5 10.5 0 0 1 17.25 2.91Q14.4 2 11.8 3.25A8.75 8.75 0 0 0 4.2 15.96C3.55 14.45 2.8 13.22 1.5 12Z"/>
+        <path fill="#1059A7" d="M1.5 12Q2.56 11.36 3.41 10.34A8.75 8.75 0 0 0 4.2 15.96C3.55 14.45 2.8 13.22 1.5 12Z"/>
+      </g>
+      <use href="#si_furrynetwork_ribbon" transform="rotate(120 12 12)"/>
+      <use href="#si_furrynetwork_ribbon" transform="rotate(240 12 12)"/>
+    </g>
+  </g>
+  <g fill="#FF4066" transform="rotate(13 12 12)">
+    <g class="si_furrynetwork_start" style="--pivot:12px 12px;--action:si_furrynetwork_stamp 740ms">
+      <g class="si_furrynetwork_replay">
+        <g class="si_furrynetwork_start" style="--pivot:12px 14.4px;--action:si_furrynetwork_press 660ms">
+          <g class="si_furrynetwork_replay">
+            <path d="M12.04 10.58C13.63 10.58 14.52 11.95 15.7 14.14C16.96 16.49 16.08 18.44 13.99 17.99C13.17 17.81 12.75 17.39 11.75 17.39C10.78 17.39 9.96 17.84 9.12 17.78C7.32 17.65 7.17 15.86 8.18 14.12C9.38 12.04 10.4 10.58 12.04 10.58Z"/>
+          </g>
+        </g>
+        <g class="si_furrynetwork_start" style="--pivot:6.45px 10.85px;--action:si_furrynetwork_tap 545ms">
+          <g class="si_furrynetwork_replay">
+            <ellipse cx="6.45" cy="10.85" rx="1.38" ry="1.82" transform="rotate(-25 6.45 10.85)"/>
+          </g>
+        </g>
+        <g class="si_furrynetwork_start" style="--pivot:9.825px 7.08px;--action:si_furrynetwork_tap 545ms 85ms">
+          <g class="si_furrynetwork_replay">
+            <ellipse cx="9.825" cy="7.08" rx="1.47" ry="1.96" transform="rotate(-10 9.825 7.08)"/>
+          </g>
+        </g>
+        <g class="si_furrynetwork_start" style="--pivot:14.175px 7.08px;--action:si_furrynetwork_tap 545ms 170ms">
+          <g class="si_furrynetwork_replay">
+            <ellipse cx="14.175" cy="7.08" rx="1.47" ry="1.96" transform="rotate(10 14.175 7.08)"/>
+          </g>
+        </g>
+        <g class="si_furrynetwork_start" style="--pivot:17.55px 10.85px;--action:si_furrynetwork_tap 545ms 255ms">
+          <g class="si_furrynetwork_replay">
+            <ellipse cx="17.55" cy="10.85" rx="1.38" ry="1.82" transform="rotate(25 17.55 10.85)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
