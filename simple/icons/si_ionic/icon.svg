@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ionic" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_ionic_orbit {
+      0% { transform: rotate(0deg) }
+      13% { transform: rotate(-19deg); animation-timing-function: cubic-bezier(.42,0,.39,1) }
+      77% { transform: rotate(378deg) }
+      90% { transform: rotate(356deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes si_ionic_satellite {
+      0%,100% { transform: scale(1) }
+      12% { transform: scale(1.13,.83) }
+      37% { transform: scale(.78,1.21) }
+      63% { transform: scale(.94,1.08) }
+      74% { transform: scale(1.14,.84) }
+      87% { transform: scale(.94,1.07) }
+    }
+    @keyframes si_ionic_core {
+      0%,8%,100% { transform: translate(0,0) scale(1) }
+      21% { transform: translate(.52px,-.36px) scale(1.08,.86) }
+      43% { transform: translate(-.98px,-.52px) scale(1.14,.87) }
+      62% { transform: translate(-.3px,.34px) scale(.96,1.04) }
+      77% { transform: translate(.79px,.28px) scale(.84,1.15) }
+      89% { transform: translate(-.28px,-.12px) scale(1.06,.95) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_ionic .si_ionic_load, svg.si_ionic .si_ionic_replay { transform-origin: 12px 12px }
+      svg.si_ionic .si_ionic_spin.si_ionic_load, svg.si_ionic:hover .si_ionic_spin.si_ionic_replay {
+        animation: si_ionic_orbit 760ms ease-in-out
+      }
+      svg.si_ionic .si_ionic_dot.si_ionic_load, svg.si_ionic:hover .si_ionic_dot.si_ionic_replay {
+        transform-origin: 21.35px 12px;
+        animation: si_ionic_satellite 760ms ease-in-out
+      }
+      svg.si_ionic .si_ionic_disk.si_ionic_load, svg.si_ionic:hover .si_ionic_disk.si_ionic_replay {
+        animation: si_ionic_core 800ms ease-in-out
+      }
+      svg.si_ionic:hover .si_ionic_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(-45 12 12)">
+    <g class="si_ionic_spin si_ionic_load">
+      <g class="si_ionic_spin si_ionic_replay">
+        <path d="M20.2 16.8A9.5 9.5 0 1 1 20.2 7.2" fill="none" stroke="#42B0FF" stroke-width="2" stroke-linecap="round"/>
+        <g class="si_ionic_dot si_ionic_load">
+          <g class="si_ionic_dot si_ionic_replay">
+            <circle cx="21.35" cy="12" r="2" fill="#42B0FF"/>
+          </g>
+        </g>
+        <g class="si_ionic_disk si_ionic_load">
+          <g class="si_ionic_disk si_ionic_replay">
+            <circle cx="12" cy="12" r="4.8" fill="#3880FF"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
