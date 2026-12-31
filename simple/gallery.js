@@ -1032,5 +1032,6 @@ const simpleIcons = {
 "si_fairphone":{"title":"Fairphone","slug":"fairphone","hex":"4495D1","source":"https://www.fairphone.com","group":5,"jelly":"Smartphone"},
 "si_faker":{"title":"Faker","slug":"faker","hex":"779B2E","source":"https://github.com/faker-js/faker/blob/b4acc285d6e0323802926a8f9d3134ce06114a63/docs/public/favicon.svg","group":4,"jelly":"Sprout"},
 "si_falco":{"title":"Falco","slug":"falco","hex":"00AEC7","source":"https://falco.org/community/falco-brand","guidelines":"https://falco.org/community/falco-brand","group":5,"jelly":"Activity"},
-"si_falcon":{"title":"Falcon","slug":"falcon","hex":"F0AD4E","source":"https://falconframework.org","group":2,"jelly":"Trophy"}
+"si_falcon":{"title":"Falcon","slug":"falcon","hex":"F0AD4E","source":"https://falconframework.org","group":2,"jelly":"Trophy"},
+"si_fampay":{"title":"FamPay","slug":"fampay","hex":"FFAD00","source":"https://fampay.in","group":2,"jelly":"Wallet"}
 }
