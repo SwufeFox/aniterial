@@ -1434,5 +1434,6 @@ const simpleIcons = {
 "si_hyper":{"title":"Hyper","slug":"hyper","hex":"000000","source":"https://hyper.is","group":8,"jelly":"Terminal"},
 "si_hyperskill":{"title":"Hyperskill","slug":"hyperskill","hex":"8C5AFF","source":"https://hyperskill.org","group":6,"jelly":"Views"},
 "si_hyperx":{"title":"HyperX","slug":"hyperx","hex":"E21836","source":"https://ca.hyperx.com/cdn/shop/files/image_placeholder.svg","group":1,"jelly":"Checkpoint"},
-"si_hypit":{"title":"Hypit","slug":"hypit","hex":"DF3C68","source":"https://github.com/hypit-ai/hypit/blob/2c320059c1260d0f6f8101472395f91f2f9c8243/docs/public/hypit-logo-dark.svg","group":1,"jelly":"Copy"}
+"si_hypit":{"title":"Hypit","slug":"hypit","hex":"DF3C68","source":"https://github.com/hypit-ai/hypit/blob/2c320059c1260d0f6f8101472395f91f2f9c8243/docs/public/hypit-logo-dark.svg","group":1,"jelly":"Copy"},
+"si_hypothesis":{"title":"Hypothesis","slug":"hypothesis","hex":"BD1C2B","source":"https://web.hypothes.is/brand/","group":1,"jelly":"Reasoning"}
 }
