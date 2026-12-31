@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_keystone" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_keystone_tile { transform-origin: 12px 12px; --si_keystone_motion: si_keystone_bounce }
+    .si_keystone_face { transform-origin: 12px 21.5px; --si_keystone_motion: si_keystone_press }
+    .si_keystone_post { transform-origin: 8.65px 11.55px; --si_keystone_motion: si_keystone_brace }
+    .si_keystone_leg { transform-origin: 11.5px 11.5px; --si_keystone_motion: si_keystone_prop }
+    .si_keystone_arm { transform-origin: 11.5px 11.5px; --si_keystone_motion: si_keystone_lock }
+    .si_keystone_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_keystone .si_keystone_play,
+      svg.si_keystone:hover .si_keystone_play > g {
+        animation: var(--si_keystone_motion) .8s cubic-bezier(.36,0,.22,1)
+      }
+      svg.si_keystone:hover .si_keystone_play { transform: none !important }
+    }
+    @keyframes si_keystone_bounce {
+      0% { transform: scale(.92,1.025) }
+      17% { transform: scale(1.035,.956) }
+      29% { transform: scale(.986,1.018) }
+      39% { transform: scale(1.018,.974) }
+      52% { transform: scale(.975,1.028) }
+      61% { transform: translateY(.42px) scale(1.063,.904) }
+      75% { transform: scale(.978,1.038) }
+      87% { transform: scale(1.012,.986) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_keystone_press {
+      0% { transform: translateY(-.27px) }
+      17% { transform: translateY(.33px) }
+      33% { transform: none }
+      50% { transform: translateY(-.27px) }
+      60% { transform: translateY(.83px) }
+      74% { transform: translateY(-.23px) }
+      87% { transform: translateY(.08px) }
+      96%,100% { transform: none }
+    }
+    @keyframes si_keystone_brace {
+      0% { transform: translateX(-1.55px) scale(1.15,.69) }
+      17% { transform: translateX(.28px) scale(.9,1.13) }
+      28% { transform: scale(1.04,.97) }
+      38% { transform: translateX(-.38px) scale(.93,1.055) }
+      49% { transform: none }
+      60% { transform: translateX(-.3px) scale(1.12,.93) }
+      74% { transform: translateX(.1px) scale(.96,1.04) }
+      91%,100% { transform: none }
+    }
+    @keyframes si_keystone_prop {
+      0% { transform: translate(2.56px,2.1px) rotate(9deg) scale(.82) }
+      15% { transform: translate(3.03px,2.62px) rotate(4deg) scale(.87) }
+      37% { transform: translate(-.43px,-.42px) rotate(-5deg) }
+      47% { transform: translate(.11px,.12px) rotate(2deg) }
+      55% { transform: none }
+      62% { transform: rotate(-6deg) scale(1.07,1) }
+      76% { transform: rotate(3deg) }
+      90% { transform: rotate(-1deg) }
+      100% { transform: none }
+    }
+    @keyframes si_keystone_lock {
+      0% { transform: translate(2.6px,-2px) rotate(11deg) scale(.78) }
+      25% { transform: translate(3.25px,-2.8px) rotate(5deg) scale(.8) }
+      39% { transform: translate(3.6px,-3.64px) rotate(8deg) scale(.8) }
+      59% { transform: translate(-.43px,.45px) rotate(4deg) scale(.97) }
+      72% { transform: translate(.12px,-.12px) rotate(-4deg) scale(1.045) }
+      85% { transform: rotate(1.6deg) scale(.99) }
+      100% { transform: none }
+    }
+  </style>
+  <g class="si_keystone_play si_keystone_tile">
+    <g>
+      <rect fill="#1549E6" x="1.5" y="2.5" width="21" height="20" rx="4.75"/>
+      <g class="si_keystone_play si_keystone_face">
+        <g fill="#fff">
+          <rect fill="#1675FF" x="1.5" y="1.5" width="21" height="20" rx="4.75"/>
+          <g class="si_keystone_play si_keystone_post">
+            <g>
+              <path d="M7.92 6H9.4Q10.16 6 10.16 6.78V16.32Q10.16 17.1 9.4 17.1H7.92Q7.15 17.1 7.15 16.32V6.78Q7.15 6 7.92 6Z"/>
+            </g>
+          </g>
+          <g class="si_keystone_play si_keystone_leg">
+            <g>
+              <path d="M9.38 12.36 11.5 10.02Q11.94 9.56 12.31 10.06L17.17 16.18C17.52 16.64 17.28 17.1 16.74 17.1H14.52Q13.96 17.1 13.64 16.61L11 12.68 10.04 13.82Q9.38 14.32 9.38 13.57Z"/>
+            </g>
+          </g>
+          <g class="si_keystone_play si_keystone_arm">
+            <g>
+              <path d="M9.3 12.05 13.76 6.4Q14.08 6 14.62 6H16.56C17.13 6 17.35 6.49 16.99 6.93L10.05 14.71Q9.3 15.5 9.3 14.42Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
