@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_floatplane" width="128" height="128" viewBox="0 0 24 24" fill="#168FF2">
+  <style>
+    @keyframes si_floatplane_bank {
+      0%,100% { transform:rotate(0deg) }
+      16% { transform:rotate(6deg) }
+      43% { transform:rotate(-12deg) }
+      68% { transform:rotate(3.5deg) }
+      85% { transform:rotate(-1deg) }
+    }
+    @keyframes si_floatplane_lift {
+      0%,100% { transform:translateY(0) scale(1) }
+      16% { transform:translateY(.65px) scale(1.035,.88) }
+      42% { transform:translateY(-1.15px) scale(.95,1.025) }
+      67% { transform:translateY(.32px) scale(1.014,.967) }
+      84% { transform:translateY(-.11px) scale(.995,1.012) }
+    }
+    @keyframes si_floatplane_floats {
+      0%,10%,100% { transform:translateY(0) }
+      29% { transform:translateY(.37px) }
+      54% { transform:translateY(-.46px) }
+      73% { transform:translateY(.16px) }
+      89% { transform:translateY(-.05px) }
+    }
+    @keyframes si_floatplane_wake {
+      0%,9%,100% { transform:translateY(0) scale(1) }
+      22% { transform:translateY(.21px) scale(1.012,.963) }
+      46% { transform:translateY(-.47px) scale(.964,1.052) }
+      68% { transform:translateY(.21px) scale(1.018,.973) }
+      85% { transform:translateY(-.09px) scale(.995,1.01) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_floatplane_bank { --si_floatplane_move:si_floatplane_bank .74s }
+      .si_floatplane_lift { --si_floatplane_move:si_floatplane_lift .74s }
+      .si_floatplane_floats { --si_floatplane_move:si_floatplane_floats .78s }
+      .si_floatplane_wake { --si_floatplane_move:si_floatplane_wake .8s }
+      .si_floatplane_auto, svg.si_floatplane:hover .si_floatplane_play {
+        transform-origin:0 0;
+        animation:var(--si_floatplane_move) ease-in-out;
+      }
+      svg.si_floatplane:hover .si_floatplane_auto { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 12) rotate(45)">
+    <g class="si_floatplane_bank si_floatplane_auto">
+      <g class="si_floatplane_play">
+        <g class="si_floatplane_wake si_floatplane_auto">
+          <g class="si_floatplane_play" fill="none" stroke="#168FF2" stroke-width="1.8" stroke-linecap="round">
+            <path d="M-8.07-5.2a9.6 9.6 0 0 1 16.14 0"/>
+            <path d="M-8.25 4.9a9.6 9.6 0 0 0 16.5 0"/>
+          </g>
+        </g>
+        <g class="si_floatplane_lift si_floatplane_auto">
+          <g class="si_floatplane_play">
+            <path d="M-6.72-1.9h-4.81a1.2 1.2 0 0 0-.31 2.36l4.98 1.35c.47.13.81-.16.81-.61v-2.43a.67.67 0 0 0-.67-.67Z"/>
+            <path d="M6.72-1.9h4.81a1.2 1.2 0 0 1 .31 2.36L6.86 1.81c-.47.13-.81-.16-.81-.61v-2.43a.67.67 0 0 1 .67-.67Z"/>
+            <path d="M0-6.58c-.9 0-1.47 1.74-1.47 4.15 0 2.48.2 4.49.53 6.47l-1.38.39a.91.91 0 0 0 .24 1.79h1.37c.2.69 1.22.69 1.42 0h1.37a.91.91 0 0 0 .24-1.79L.94 4.04c.33-1.98.53-3.99.53-6.47C1.47-4.84.9-6.58 0-6.58Z"/>
+            <g class="si_floatplane_floats si_floatplane_auto">
+              <g class="si_floatplane_play" fill="#00B7EA">
+                <path d="M-3.79-4.24c-.65 0-.98 1.42-.98 3.08 0 1.22.07 2.35.2 3.26.13.97 1.43.97 1.56 0 .13-.91.2-2.04.2-3.26 0-1.66-.33-3.08-.98-3.08Z"/>
+                <path d="M3.79-4.24c-.65 0-.98 1.42-.98 3.08 0 1.22.07 2.35.2 3.26.13.97 1.43.97 1.56 0 .13-.91.2-2.04.2-3.26 0-1.66-.33-3.08-.98-3.08Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
