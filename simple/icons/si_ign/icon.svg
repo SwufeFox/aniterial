@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ign" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ign_tile, .si_ign_tile > g { transform-origin: 12px 5.4px }
+      .si_ign_ring, .si_ign_ring > g { transform-origin: 18.6px 5.4px }
+      .si_ign_tile, svg.si_ign:hover .si_ign_tile > g {
+        animation: si_ign_press 420ms cubic-bezier(.37,0,.22,1) var(--si_ign_delay)
+      }
+      .si_ign_ring, svg.si_ign:hover .si_ign_ring > g {
+        animation: si_ign_echo 500ms cubic-bezier(.37,0,.22,1) var(--si_ign_delay)
+      }
+      svg.si_ign:hover .si_ign_tile, svg.si_ign:hover .si_ign_ring {
+        transform: none !important
+      }
+      @keyframes si_ign_press {
+        0%, 100% { transform: none }
+        18% { transform: translateY(-1.25px) scale(1.065,.78) }
+        41% { transform: translateY(.72px) scale(.85,1.12) }
+        63% { transform: translateY(-.43px) scale(1.035,.95) }
+        82% { transform: translateY(.13px) scale(.98,1.025) }
+      }
+      @keyframes si_ign_echo {
+        0%, 16%, 100% { transform: none }
+        33% { transform: translate(-.36px,.36px) scale(.71) }
+        53% { transform: translate(.82px,-.82px) scale(1.1) }
+        72% { transform: translate(-.12px,.12px) scale(.95) }
+        87% { transform: translate(.12px,-.12px) scale(1.02) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_ign_point" fill="#FA4054" d="M10.45 1.6H13.55C14.24 1.6 14.65 2 14.84 2.65C15.1 3.56 15.24 4.81 15.24 5.86Q15.24 6.74 14.62 7.34L12.64 9.24Q12 9.86 11.36 9.24L9.38 7.34Q8.76 6.74 8.76 5.86C8.76 4.81 8.9 3.56 9.16 2.65C9.35 2 9.76 1.6 10.45 1.6Z"/>
+    <path id="si_ign_arc" fill="#DC1439" d="M17.8 3.42A10.4 10.4 0 0 1 20.58 6.2C20.84 6.59 20.6 7.04 20.13 7.04H18.69Q18.38 7.04 18.18 6.8Q17.73 6.27 17.2 5.82Q16.96 5.62 16.96 5.31V3.87C16.96 3.4 17.41 3.16 17.8 3.42Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g style="--si_ign_delay:0ms">
+    <g class="si_ign_tile"><g><use href="#si_ign_point"/></g></g>
+    <g class="si_ign_ring"><g><use href="#si_ign_arc"/></g></g>
+  </g>
+  <g transform="rotate(90 12 12)" style="--si_ign_delay:100ms">
+    <g class="si_ign_tile"><g><use href="#si_ign_point"/></g></g>
+    <g class="si_ign_ring"><g><use href="#si_ign_arc"/></g></g>
+  </g>
+  <g transform="rotate(180 12 12)" style="--si_ign_delay:200ms">
+    <g class="si_ign_tile"><g><use href="#si_ign_point"/></g></g>
+    <g class="si_ign_ring"><g><use href="#si_ign_arc"/></g></g>
+  </g>
+  <g transform="rotate(270 12 12)" style="--si_ign_delay:300ms">
+    <g class="si_ign_tile"><g><use href="#si_ign_point"/></g></g>
+    <g class="si_ign_ring"><g><use href="#si_ign_arc"/></g></g>
+  </g>
+</svg>

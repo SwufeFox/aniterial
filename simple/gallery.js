@@ -1459,5 +1459,6 @@ const simpleIcons = {
 "si_ifixit":{"title":"iFixit","slug":"ifixit","hex":"0071CE","source":"https://www.ifixit.com","guidelines":"https://www.ifixit.com/Info/Media","group":5,"jelly":"Connect"},
 "si_ifood":{"title":"iFood","slug":"ifood","hex":"EA1D2C","source":"https://ifood.com.br","group":1,"jelly":"Like"},
 "si_ifttt":{"title":"IFTTT","slug":"ifttt","hex":"000000","source":"https://ifttt.com/discover/brand-guidelines","guidelines":"https://ifttt.com/discover/brand-guidelines","group":8,"jelly":"Columns"},
-"si_igdb":{"title":"IGDB","slug":"igdb","hex":"9147FF","source":"https://commons.wikimedia.org/wiki/File:IGDB_logo.svg","group":6,"jelly":"Prompt"}
+"si_igdb":{"title":"IGDB","slug":"igdb","hex":"9147FF","source":"https://commons.wikimedia.org/wiki/File:IGDB_logo.svg","group":6,"jelly":"Prompt"},
+"si_ign":{"title":"IGN","slug":"ign","hex":"BF1313","source":"https://www.ign.com","group":1,"jelly":"Group"}
 }
