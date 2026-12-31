@@ -1275,5 +1275,6 @@ const simpleIcons = {
 "si_googlemessages":{"title":"Google Messages","slug":"googlemessages","hex":"1A73E8","source":"https://messages.google.com","group":5,"jelly":"Reply"},
 "si_googlenearby":{"title":"Google Nearby","slug":"googlenearby","hex":"4285F4","source":"https://developers.google.com/nearby/developer-guidelines","group":5,"jelly":"Gem"},
 "si_googlenews":{"title":"Google News","slug":"googlenews","hex":"174EA6","source":"https://partnermarketinghub.withgoogle.com/brands/google-news/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-news/legal-and-trademarks/legal-requirements/","group":5,"jelly":"Knowledge"},
-"si_googlepay":{"title":"Google Pay","slug":"googlepay","hex":"4285F4","source":"https://pay.google.com/intl/en_us/about/","group":5,"jelly":"Wallet"}
+"si_googlepay":{"title":"Google Pay","slug":"googlepay","hex":"4285F4","source":"https://pay.google.com/intl/en_us/about/","group":5,"jelly":"Wallet"},
+"si_googlepubsub":{"title":"Google Pub/Sub","slug":"googlepubsub","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Share"}
 }

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googlepubsub" width="128" height="128" viewBox="0 0 24 24" fill="#218FF7">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googlepubsub_hub {
+        transform-origin: 12px 12.25px;
+        --si_googlepubsub_action: si_googlepubsub_publish 530ms ease-in-out;
+      }
+      .si_googlepubsub_packet {
+        --si_googlepubsub_action: si_googlepubsub_send 200ms linear calc(95ms + var(--si_googlepubsub_lag));
+      }
+      .si_googlepubsub_node {
+        transform-origin: 12px 4px;
+        --si_googlepubsub_action: si_googlepubsub_receive 360ms ease-in-out calc(172ms + var(--si_googlepubsub_lag));
+      }
+      .si_googlepubsub_satellite {
+        transform-origin: 12px 4px;
+        --si_googlepubsub_action: si_googlepubsub_echo 322ms ease-in-out calc(318ms + var(--si_googlepubsub_lag));
+      }
+      .si_googlepubsub_motion, svg.si_googlepubsub:hover .si_googlepubsub_motion > * {
+        animation: var(--si_googlepubsub_action);
+      }
+      svg.si_googlepubsub:hover .si_googlepubsub_motion {
+        transform: none !important;
+        fill: inherit !important;
+        stroke-dashoffset: 1.2 !important;
+      }
+      .si_googlepubsub_motion > * { transform-origin: inherit }
+      @keyframes si_googlepubsub_publish {
+        0%, 100% { transform: scale(1); fill: #225FF3 }
+        14% { transform: scale(1.12,.71); fill: #1649CE }
+        32% { transform: scale(1.18,1.26); fill: #49B9FF }
+        51% { transform: scale(.87,.92); fill: #1B59EC }
+        71% { transform: scale(1.08,1.04); fill: #2788FF }
+        88% { transform: scale(.98,.97) }
+      }
+      @keyframes si_googlepubsub_send {
+        from { stroke-dashoffset: 1.2 }
+        to { stroke-dashoffset: -8.25 }
+      }
+      @keyframes si_googlepubsub_receive {
+        0%, 100% { transform: translateY(0) scale(1); fill: #218FF7 }
+        18% { transform: translateY(.72px) scale(1.08,.74); fill: #225FF3 }
+        37% { transform: translateY(-.51px) scale(1.22,1.13); fill: #4BBAFF }
+        61% { transform: translateY(.25px) scale(.93,.87); fill: #207AF4 }
+        81% { transform: translateY(-.09px) scale(1.03,1.06) }
+      }
+      @keyframes si_googlepubsub_echo {
+        0%, 100% { transform: translate(0,0) scale(1); fill: #218FF7 }
+        18% { transform: translate(-.48px,.88px) scale(.76,.8); fill: #225FF3 }
+        40% { transform: translate(.36px,-.59px) scale(1.26,1.16); fill: #43B8FF }
+        64% { transform: translate(-.18px,.27px) scale(.94,.87) }
+        82% { transform: translate(.05px,-.07px) scale(1.04,1.06) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <path d="M12 4V12.25L19.15 16.375M12 12.25L4.85 16.375" fill="none" stroke="#225FF3" stroke-width="1.85" stroke-linecap="round"/>
+  <g fill="none" stroke="#81D7FF" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="1.2 14" stroke-dashoffset="1.2">
+    <g class="si_googlepubsub_motion si_googlepubsub_packet" style="--si_googlepubsub_lag:0ms">
+      <path d="M12 12.25V4"/>
+    </g>
+    <g class="si_googlepubsub_motion si_googlepubsub_packet" style="--si_googlepubsub_lag:80ms">
+      <path d="M12 12.25L19.15 16.375"/>
+    </g>
+    <g class="si_googlepubsub_motion si_googlepubsub_packet" style="--si_googlepubsub_lag:160ms">
+      <path d="M12 12.25L4.85 16.375"/>
+    </g>
+  </g>
+  <g fill="#225FF3">
+    <g class="si_googlepubsub_motion si_googlepubsub_hub">
+      <circle cx="12" cy="12.25" r="3"/>
+    </g>
+  </g>
+  <g style="--si_googlepubsub_lag:0ms">
+    <g class="si_googlepubsub_motion si_googlepubsub_node">
+      <circle cx="12" cy="4" r="2.35"/>
+    </g>
+    <g transform="rotate(60 12 12.25)">
+      <g class="si_googlepubsub_motion si_googlepubsub_satellite">
+        <circle cx="12" cy="4" r="1.8"/>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(120 12 12.25)" style="--si_googlepubsub_lag:80ms">
+    <g class="si_googlepubsub_motion si_googlepubsub_node">
+      <circle cx="12" cy="4" r="2.35"/>
+    </g>
+    <g transform="rotate(60 12 12.25)">
+      <g class="si_googlepubsub_motion si_googlepubsub_satellite">
+        <circle cx="12" cy="4" r="1.8"/>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(240 12 12.25)" style="--si_googlepubsub_lag:160ms">
+    <g class="si_googlepubsub_motion si_googlepubsub_node">
+      <circle cx="12" cy="4" r="2.35"/>
+    </g>
+    <g transform="rotate(60 12 12.25)">
+      <g class="si_googlepubsub_motion si_googlepubsub_satellite">
+        <circle cx="12" cy="4" r="1.8"/>
+      </g>
+    </g>
+  </g>
+</svg>
