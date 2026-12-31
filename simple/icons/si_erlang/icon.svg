@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_erlang" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_erlang_plate { transform-origin:12px 12px; --si_erlang_motion:si_erlang_press }
+    .si_erlang_letter { transform-origin:7px 11.55px; --si_erlang_motion:si_erlang_open }
+    .si_erlang_counter { transform-origin:12px 9px; --si_erlang_motion:si_erlang_pop }
+    .si_erlang_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_erlang_auto, svg.si_erlang:hover .si_erlang_replay {
+        animation:var(--si_erlang_motion) 800ms cubic-bezier(.35,0,.27,1);
+      }
+      svg.si_erlang:hover .si_erlang_auto { transform:none !important }
+    }
+    @keyframes si_erlang_press {
+      0% { transform:scale(.65,.86) }
+      17% { transform:scale(.84,1.12) }
+      39% { transform:scale(1.052,.92) }
+      60% { transform:scale(.976,1.04) }
+      77% { transform:scale(1.01,.99) }
+      93%,100% { transform:scale(1) }
+    }
+    @keyframes si_erlang_open {
+      0% { transform:scale(.12,1.18) }
+      12% { transform:scale(.22,1.09) }
+      39% { transform:scale(1.045,.94) }
+      58% { transform:scale(.96,1.04) }
+      77% { transform:scale(1.014,.99) }
+      92%,100% { transform:scale(1) }
+    }
+    @keyframes si_erlang_pop {
+      0%,23% { transform:translateY(2px) scale(0) }
+      35% { transform:translateY(1px) scale(1.08,.35) }
+      51% { transform:translateY(-.08px) scale(.9,1.13) }
+      65% { transform:translateY(.18px) scale(1.12,.79) }
+      80% { transform:scale(.96,1.065) }
+      91% { transform:scale(1.02,.98) }
+      100% { transform:scale(1) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_erlang_frame">
+      <rect x="1.5" y="5.75" width="21" height="12.5" rx="1.15"/>
+    </clipPath>
+  </defs>
+  <g class="si_erlang_auto si_erlang_plate">
+    <g class="si_erlang_replay">
+      <g clip-path="url(#si_erlang_frame)">
+        <rect x="1" y="5" width="22" height="14" fill="#C41345"/>
+        <g class="si_erlang_auto si_erlang_letter">
+          <g class="si_erlang_replay">
+            <path fill="#FFF" d="M7.4 3H16.4C18.68 4.94 20.03 7.52 20.03 10.98V11.06Q20.03 11.55 19.55 11.55H9.62Q9.21 11.55 9.23 11.98C9.35 15.52 10.74 17.28 13.39 17.28C15.08 17.28 16.53 16.07 17.53 14.5Q17.75 14.17 18.1 14.35L20.23 15.4Q20.63 15.6 20.4 16.01Q19.27 18.15 16.6 20.8H7.85C4.9 18.5 3.4 15.7 3.4 11.75C3.4 8.3 4.7 5.25 7.4 3Z"/>
+            <g class="si_erlang_auto si_erlang_counter">
+              <g class="si_erlang_replay">
+                <path fill="#FF4265" d="M9.67 9Q9.28 9 9.36 8.62C9.57 7.29 10.62 6.53 12.07 6.53C13.49 6.53 14.48 7.37 14.65 8.63Q14.7 9 14.33 9Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
