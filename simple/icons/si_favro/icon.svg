@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_favro" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_favro_draw {
+      0% { stroke-dashoffset: 1.06; opacity: 0 }
+      8% { opacity: 1 }
+      100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_favro_sprout {
+      0% { transform: scale(.76,.6) }
+      40% { transform: scale(1.05,1.035) }
+      62% { transform: scale(1.02,.91) }
+      82% { transform: scale(.99,1.02) }
+      100% { transform: none }
+    }
+    @keyframes si_favro_unfurl {
+      0% { opacity: 0; transform: rotate(25deg) scale(.32,.1) }
+      15% { opacity: 1 }
+      40% { transform: rotate(-5deg) scale(1.08,1.12) }
+      63% { transform: rotate(4deg) scale(.95,.92) }
+      84% { transform: rotate(-1deg) scale(1.02,1.03) }
+      100% { transform: none }
+    }
+    @keyframes si_favro_loop {
+      0% { transform: scale(.7,.74) }
+      45% { transform: scale(.96,1.09) }
+      66% { transform: scale(1.09,.91) }
+      84% { transform: scale(.97,1.04) }
+      100% { transform: none }
+    }
+    @keyframes si_favro_finish {
+      0% { transform: scaleY(.08) }
+      37% { transform: scaleY(1.18) }
+      63% { transform: scaleY(.92) }
+      83% { transform: scaleY(1.035) }
+      100% { transform: none }
+    }
+    .si_favro_stem { transform-origin: 7.25px 19.7px }
+    .si_favro_hook { transform-origin: 7.6px 9px }
+    .si_favro_bowl { transform-origin: 16.7px 15.35px }
+    .si_favro_post { transform-origin: 21.05px 15.35px }
+    .si_favro_auto > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_favro_stem, svg.si_favro:hover .si_favro_stem > g {
+        animation: si_favro_draw .24s ease-out, si_favro_sprout .56s ease-in-out
+      }
+      .si_favro_hook, svg.si_favro:hover .si_favro_hook > g {
+        animation: si_favro_unfurl .55s .12s ease-in-out backwards
+      }
+      .si_favro_bowl, svg.si_favro:hover .si_favro_bowl > g {
+        animation: si_favro_draw .37s .16s ease-in-out backwards, si_favro_loop .58s .16s ease-in-out backwards
+      }
+      .si_favro_post, svg.si_favro:hover .si_favro_post > g {
+        animation: si_favro_finish .36s .44s ease-in-out backwards
+      }
+      svg.si_favro:hover .si_favro_auto {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <g fill="none" stroke-width="2.9" stroke-linecap="round">
+    <g class="si_favro_auto si_favro_stem" stroke="#AF3FE4">
+      <g>
+        <path pathLength="1" stroke-dasharray="1.04 3" d="M7.25 19.7v-4.35a4.3 4.3 0 0 0-4.3-4.3"/>
+      </g>
+    </g>
+    <g class="si_favro_auto si_favro_hook" fill="#7851E7">
+      <g>
+        <path d="M6 8.03C6 5.02 8.56 2.6 11.72 2.6a1.45 1.45 0 1 1 0 2.9A2.82 2.82 0 0 0 8.9 8.32v1.5q0 .62-.47.19a8.38 8.38 0 0 0-2-1.31Q6 8.52 6 8.03Z"/>
+      </g>
+    </g>
+    <g class="si_favro_auto si_favro_bowl" stroke="#7851E7">
+      <g>
+        <path pathLength="1" stroke-dasharray="1.04 3" d="M21.05 15.35a4.35 4.35 0 1 0-8.7 0 4.35 4.35 0 1 0 8.7 0Z"/>
+        <g class="si_favro_auto si_favro_post">
+          <g>
+            <path d="M21.05 11v8.7"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

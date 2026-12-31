@@ -1046,5 +1046,6 @@ const simpleIcons = {
 "si_fastlane":{"title":"Fastlane","slug":"fastlane","hex":"00F200","source":"https://github.com/fastlane/fastlane.tools/blob/19ff41a6c0f27510a7a7879e6944809d40ab382e/assets/img/logo-mobile.svg","group":4,"jelly":"Workflow"},
 "si_fastly":{"title":"Fastly","slug":"fastly","hex":"FF282D","source":"https://assets.fastly.com/style-guide/docs/","group":1,"jelly":"Timer"},
 "si_fathom":{"title":"Fathom","slug":"fathom","hex":"9187FF","source":"https://usefathom.com/brand","group":5,"jelly":"Code"},
-"si_fauna":{"title":"Fauna","slug":"fauna","hex":"3A1AB6","source":"https://fauna.com","group":5,"jelly":"Share"}
+"si_fauna":{"title":"Fauna","slug":"fauna","hex":"3A1AB6","source":"https://fauna.com","group":5,"jelly":"Share"},
+"si_favro":{"title":"Favro","slug":"favro","hex":"512DA8","source":"https://favro.com/login","group":6,"jelly":"Branch"}
 }
