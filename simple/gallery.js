@@ -1673,5 +1673,6 @@ const simpleIcons = {
 "si_kubuntu":{"title":"Kubuntu","slug":"kubuntu","hex":"0079C1","source":"https://kubuntu.org","group":5,"jelly":"Settings"},
 "si_kucoin":{"title":"KuCoin","slug":"kucoin","hex":"01BC8D","source":"https://www.kucoin.com/news/en-kucoin-media-kit","group":4,"jelly":"Status"},
 "si_kueski":{"title":"Kueski","slug":"kueski","hex":"0075FF","source":"https://www.kueski.com","group":5,"jelly":"Sprout"},
-"si_kuma":{"title":"Kuma","slug":"kuma","hex":"290B53","source":"https://cncf-branding.netlify.app/projects/kuma/","group":6,"jelly":"Approval"}
+"si_kuma":{"title":"Kuma","slug":"kuma","hex":"290B53","source":"https://cncf-branding.netlify.app/projects/kuma/","group":6,"jelly":"Approval"},
+"si_kununu":{"title":"Kununu","slug":"kununu","hex":"FFC62E","source":"https://www.kununu.com","group":3,"jelly":"Voice"}
 }
