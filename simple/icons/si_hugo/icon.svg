@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hugo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hugo_shell { --si_hugo_motion: si_hugo_raise; --si_hugo_pivot: 12px 12px }
+      .si_hugo_rim { --si_hugo_motion: si_hugo_trace }
+      .si_hugo_left { --si_hugo_motion: si_hugo_rise; --si_hugo_pivot: 8.7px 17.3px }
+      .si_hugo_right { --si_hugo_motion: si_hugo_drop; --si_hugo_pivot: 15.3px 6.7px }
+      .si_hugo_bar { --si_hugo_motion: si_hugo_join; --si_hugo_pivot: 8.7px 12px }
+      .si_hugo_part, .si_hugo_part > g { transform-origin: var(--si_hugo_pivot) }
+      .si_hugo_part, svg.si_hugo:hover .si_hugo_part > g {
+        animation: var(--si_hugo_motion) .8s cubic-bezier(.3,0,.24,1)
+      }
+      svg.si_hugo:hover .si_hugo_part {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_hugo_raise {
+        0% { transform: translateY(2px) rotate(-24deg) scale(.46,.29) }
+        24% { transform: rotate(4deg) scale(1.09,.91) }
+        42% { transform: rotate(-2deg) scale(.97,1.05) }
+        58% { transform: rotate(1deg) scale(1.025,.97) }
+        71% { transform: scale(.99,1.012) }
+        91%,100% { transform: none }
+      }
+      @keyframes si_hugo_trace {
+        0% { stroke-dashoffset: 64; opacity: 0 }
+        5% { opacity: 1 }
+        56%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_hugo_rise {
+        0%,13% { transform: scale(1.25,0); opacity: 0 }
+        18% { opacity: 1 }
+        38% { transform: scale(.96,1.055) }
+        51% { transform: scale(1.05,.95) }
+        64% { transform: translateX(-.22px) scale(.98,1.018) }
+        85%,100% { transform: none }
+      }
+      @keyframes si_hugo_drop {
+        0%,24% { transform: scale(1.25,0); opacity: 0 }
+        29% { opacity: 1 }
+        48% { transform: scale(.96,1.055) }
+        61% { transform: translateX(.45px) scale(1.07,.93) }
+        77% { transform: translateX(-.12px) scale(.98,1.025) }
+        96%,100% { transform: none }
+      }
+      @keyframes si_hugo_join {
+        0%,39% { transform: scale(0,.72) }
+        60% { transform: scale(1.14,1.19) }
+        74% { transform: scale(.93,.87) }
+        87% { transform: scale(1.03,1.05) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_hugo_hex" d="M12 2.15C12.5 2.15 12.99 2.28 13.42 2.53L19.42 6.02C20.28 6.51 20.8 7.44 20.8 8.44V15.56C20.8 16.56 20.28 17.49 19.42 17.98L13.42 21.47C12.54 21.98 11.46 21.98 10.58 21.47L4.58 17.98C3.72 17.49 3.2 16.56 3.2 15.56V8.44C3.2 7.44 3.72 6.51 4.58 6.02L10.58 2.53C11.01 2.28 11.5 2.15 12 2.15Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hugo_part si_hugo_shell">
+    <g fill="#fff">
+      <use href="#si_hugo_hex" fill="#ff397f"/>
+      <g class="si_hugo_part si_hugo_rim" fill="none" stroke="#ce0051" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="64 70">
+        <g><use href="#si_hugo_hex"/></g>
+      </g>
+      <g class="si_hugo_part si_hugo_left">
+        <g><path d="M7.3 8.1Q7.3 6.7 8.7 6.7T10.1 8.1V15.9Q10.1 17.3 8.7 17.3T7.3 15.9Z"/></g>
+      </g>
+      <g class="si_hugo_part si_hugo_right">
+        <g><path d="M13.9 8.1Q13.9 6.7 15.3 6.7T16.7 8.1V15.9Q16.7 17.3 15.3 17.3T13.9 15.9Z"/></g>
+      </g>
+      <g class="si_hugo_part si_hugo_bar">
+        <g><path d="M9.3 10.65H14.7Q15.3 10.65 15.3 11.25V12.75Q15.3 13.35 14.7 13.35H9.3Q8.7 13.35 8.7 12.75V11.25Q8.7 10.65 9.3 10.65Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

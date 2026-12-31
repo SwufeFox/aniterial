@@ -1425,5 +1425,6 @@ const simpleIcons = {
 "si_htop":{"title":"htop","slug":"htop","hex":"009020","source":"https://github.com/htop-dev/htop/blob/03d5e4746f53bd07daf68638d714a7fec336297b/htop.svg","group":4,"jelly":"RunLog"},
 "si_httpie":{"title":"HTTPie","slug":"httpie","hex":"73DC8C","source":"https://github.com/httpie/httpie/blob/d262181bede5241a6b692c3245a77e2eb02bc262/docs/httpie-logo.svg","group":4,"jelly":"Status"},
 "si_hubspot":{"title":"HubSpot","slug":"hubspot","hex":"FF7A59","source":"https://www.hubspot.com/style-guide","guidelines":"https://www.hubspot.com/style-guide","group":1,"jelly":"Branch"},
-"si_huggingface":{"title":"Hugging Face","slug":"huggingface","hex":"FFD21E","source":"https://huggingface.co/brand","guidelines":"https://huggingface.co/brand","group":3,"jelly":"Like"}
+"si_huggingface":{"title":"Hugging Face","slug":"huggingface","hex":"FFD21E","source":"https://huggingface.co/brand","guidelines":"https://huggingface.co/brand","group":3,"jelly":"Like"},
+"si_hugo":{"title":"Hugo","slug":"hugo","hex":"FF4088","source":"https://gohugo.io","group":7,"jelly":"Stop"}
 }
