@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_filen" role="img" aria-label="Filen">
+  <style>
+    .si_filen_packet{stroke-opacity:0;stroke-dasharray:var(--tail) 150}
+    .si_filen_pad,.si_filen_pad circle{transform-origin:var(--pad)}
+    @keyframes si_filen_charge{
+      0%,100%{stroke:#7853ed}
+      18%{stroke:#a47bff}
+      45%{stroke:#7552eb}
+      68%{stroke:#926bfc}
+    }
+    @keyframes si_filen_send{
+      from{stroke-dashoffset:var(--tail);stroke-opacity:0}
+      8%,92%{stroke-opacity:1}
+      to{stroke-dashoffset:-100;stroke-opacity:0}
+    }
+    @keyframes si_filen_receive{
+      0%,100%{transform:none;fill:#a47bff}
+      16%{transform:scale(.89,.9)}
+      38%{transform:scale(1.23,1.14);fill:#dbcbff}
+      65%{transform:scale(.94,1.045);fill:#b68eff}
+      83%{transform:scale(1.035,.98)}
+    }
+    @media (prefers-reduced-motion:no-preference){
+      .si_filen_rim,svg.si_filen:hover .si_filen_rim circle{animation:si_filen_charge 740ms ease-in-out}
+      .si_filen_packet,svg.si_filen:hover .si_filen_packet path{animation:si_filen_send var(--flight) linear var(--start) backwards}
+      .si_filen_pad,svg.si_filen:hover .si_filen_pad circle{animation:si_filen_receive 250ms ease-out var(--hit) backwards}
+      svg.si_filen:hover .si_filen_pad{transform:none!important}
+    }
+  </style>
+  <g fill="none" stroke="#7853ed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.44">
+    <g class="si_filen_rim">
+      <circle cx="12" cy="12" r="9.75" stroke-width="1.54"/>
+    </g>
+    <path d="M5.05 18.8V5.35M5.05 5.55H13.9
+             M18.5 4.85V8.2Q18.5 9 17.7 9H9.35Q8.55 9 8.55 9.8V12
+             M8.55 21V16.15Q8.55 15.35 9.35 15.35H11.8
+             M15.1 21.15V12.85
+             M21.6 12.85H19.3Q18.5 12.85 18.5 13.65V19.15"/>
+    <g stroke="#ddcfff" stroke-width="1.36">
+      <g class="si_filen_packet" style="--tail:24;--flight:340ms;--start:0ms">
+        <path pathLength="100" d="M5.05 18.8V5.55H13.9"/>
+      </g>
+      <g class="si_filen_packet" style="--tail:31;--flight:310ms;--start:135ms">
+        <path pathLength="100" d="M18.5 4.85V8.2Q18.5 9 17.7 9H9.35Q8.55 9 8.55 9.8V12"/>
+      </g>
+      <g class="si_filen_packet" style="--tail:35;--flight:225ms;--start:235ms">
+        <path pathLength="100" d="M21.6 12.85H19.3Q18.5 12.85 18.5 13.65V19.15A9.75 9.75 0 0 1 15.1 21.15"/>
+      </g>
+      <g class="si_filen_packet" style="--tail:45;--flight:190ms;--start:390ms">
+        <path pathLength="100" d="M15.1 21.15V12.85"/>
+      </g>
+      <g class="si_filen_packet" style="--tail:32;--flight:245ms;--start:460ms">
+        <path pathLength="100" d="M13 21.7A9.75 9.75 0 0 1 8.55 21V16.15Q8.55 15.35 9.35 15.35H11.8"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#a47bff">
+    <g class="si_filen_pad" style="--pad:13.9px 5.55px;--hit:235ms">
+      <circle cx="13.9" cy="5.55" r="1.26"/>
+    </g>
+    <g class="si_filen_pad" style="--pad:8.55px 12px;--hit:320ms">
+      <circle cx="8.55" cy="12" r="1.26"/>
+    </g>
+    <g class="si_filen_pad" style="--pad:15.1px 12.85px;--hit:445ms">
+      <circle cx="15.1" cy="12.85" r="1.26"/>
+    </g>
+    <g class="si_filen_pad" style="--pad:11.8px 15.35px;--hit:550ms">
+      <circle cx="11.8" cy="15.35" r="1.26"/>
+    </g>
+  </g>
+</svg>
