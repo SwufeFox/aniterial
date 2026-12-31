@@ -1341,5 +1341,6 @@ const simpleIcons = {
 "si_hackster":{"title":"Hackster","slug":"hackster","hex":"2E9FE6","source":"https://www.hackster.io/branding#logos","guidelines":"https://www.hackster.io/branding","group":5,"jelly":"Bolt"},
 "si_hal":{"title":"HAL","slug":"hal","hex":"B03532","source":"https://www.ccsd.cnrs.fr/en/brand-guidelines","guidelines":"https://www.ccsd.cnrs.fr/en/brand-guidelines/","group":1,"jelly":"Voice"},
 "si_handlebarsdotjs":{"title":"Handlebars.js","slug":"handlebarsdotjs","hex":"000000","source":"https://github.com/handlebars-lang/docs/blob/13a2e2d9e31ebff4295924ea366abf3062e47ede/src/.vuepress/public/icons/handlebarsjs-icon.svg","group":8,"jelly":"Branch"},
-"si_handshake":{"title":"Handshake","slug":"handshake","hex":"D3FB52","source":"https://joinhandshake.com/career-centers/marketing-toolkit","guidelines":"https://joinhandshake.com/career-centers/marketing-toolkit","group":4,"jelly":"Sprout"}
+"si_handshake":{"title":"Handshake","slug":"handshake","hex":"D3FB52","source":"https://joinhandshake.com/career-centers/marketing-toolkit","guidelines":"https://joinhandshake.com/career-centers/marketing-toolkit","group":4,"jelly":"Sprout"},
+"si_handshake_protocol":{"title":"Handshake","slug":"handshake_protocol","hex":"000000","source":"https://handshake.org","group":8,"jelly":"Workflow"}
 }
