@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_jrgroup" viewBox="0 0 24 24" width="128" height="128" fill="#16BC84">
+  <style>
+    .si_jrgroup_ride, .si_jrgroup_rideAgain { transform-origin: 12px 16px }
+    .si_jrgroup_switch, .si_jrgroup_switchAgain { transform-origin: 15.04px 12.14px }
+    @keyframes si_jrgroup_depart {
+      0%,100% { transform: none }
+      17% { transform: translate(-.85px,.2px) scale(.94,.87) }
+      42% { transform: translate(.35px,-1.15px) scale(1.03,1.08) }
+      65% { transform: translate(.16px,.12px) scale(.99,.94) }
+      83% { transform: translate(-.12px,-.15px) scale(1.01,1.03) }
+    }
+    @keyframes si_jrgroup_junction {
+      0%,20%,100% { transform: none }
+      48% { transform: rotate(24deg) }
+      70% { transform: rotate(-5deg) }
+      85% { transform: rotate(2.5deg) }
+    }
+    @keyframes si_jrgroup_pass {
+      0%,5% { stroke-dashoffset: 24 }
+      75%,100% { stroke-dashoffset: -104 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_jrgroup_ride, svg.si_jrgroup:hover .si_jrgroup_rideAgain { animation: si_jrgroup_depart .8s ease-in-out }
+      .si_jrgroup_switch, svg.si_jrgroup:hover .si_jrgroup_switchAgain { animation: si_jrgroup_junction .8s ease-in-out }
+      .si_jrgroup_track, svg.si_jrgroup:hover .si_jrgroup_train { animation: si_jrgroup_pass .8s linear }
+      svg.si_jrgroup:hover .si_jrgroup_ride, svg.si_jrgroup:hover .si_jrgroup_switch { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_jrgroup_rail">
+      <path d="M1.55 12.17a1.34 1.34 0 0 1 2.68 0v1.67c0 1.05 1.12 1.43 2.63 1.43s2.64-.38 2.64-1.43V7.55c0-.87.52-1.4 1.42-1.4h7.85c2.2 0 3.48 1.39 3.48 3.64s-1.26 3.67-3.48 3.67h-3.73a1.32 1.32 0 0 1 0-2.64h3.54c.68 0 .98-.38.98-1.03s-.3-1.01-.98-1.01H12.6q-.42 0-.42.42v4.98c0 2.62-2.27 3.76-5.32 3.76s-5.31-1.14-5.31-3.76Z"/>
+    </clipPath>
+    <clipPath id="si_jrgroup_branch">
+      <path d="M14.06 13.02 17.96 17.28Q18.41 17.78 19.15 17.78H21.6C22.34 17.78 22.68 16.91 22.18 16.4L17.49 11.5H15.04Q14.15 11.5 14.06 13.02Z"/>
+    </clipPath>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_jrgroup_ride">
+    <g class="si_jrgroup_rideAgain">
+      <g class="si_jrgroup_switch">
+        <g class="si_jrgroup_switchAgain" clip-path="url(#si_jrgroup_branch)">
+          <path d="M13 11H23V18H13Z"/>
+          <path fill="#47AD33" d="M15 14.6C18.3 14.4 20.08 16.85 23 16V19H15Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_jrgroup_rail)">
+        <path d="M1 5H23V19H1Z"/>
+        <path fill="#47AD33" d="M1 12.75C3.38 17.9 8.55 16.4 13 14.56V19H1ZM10.8 6C14.58 6.13 15.14 8.24 18.5 7.97Q21.69 7.72 22.4 11.43L23 11V5H10.8Z"/>
+        <g class="si_jrgroup_track" stroke-dashoffset="24">
+          <path class="si_jrgroup_train" fill="none" stroke="#BEF99F" stroke-width="1.12" stroke-linecap="round" stroke-dasharray="4 7 9 140" pathLength="100" d="M2.89 12.17V14C2.89 15.76 4.62 16.6 6.86 16.6S10.84 15.76 10.84 14V8.36Q10.84 7.47 11.71 7.47H18.63C20.11 7.47 20.9 8.29 20.9 9.79S20.11 12.14 18.63 12.14H15.04"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1568,5 +1568,6 @@ const simpleIcons = {
 "si_jouav":{"title":"JOUAV","slug":"jouav","hex":"E1B133","source":"https://www.jouav.com","group":3,"jelly":"Send"},
 "si_jovian":{"title":"Jovian","slug":"jovian","hex":"0D61FF","source":"https://jovian.com","group":5,"jelly":"Monitor"},
 "si_jpeg":{"title":"JPEG","slug":"jpeg","hex":"8A8A8A","source":"https://jpeg.org/contact.html","license":{"type":"CC-BY-ND-4.0"},"group":8,"jelly":"File"},
-"si_jquery":{"title":"jQuery","slug":"jquery","hex":"0769AD","source":"https://brand.jquery.org/logos/","guidelines":"https://brand.jquery.org/logos/","group":5,"jelly":"Undo"}
+"si_jquery":{"title":"jQuery","slug":"jquery","hex":"0769AD","source":"https://brand.jquery.org/logos/","guidelines":"https://brand.jquery.org/logos/","group":5,"jelly":"Undo"},
+"si_jrgroup":{"title":"JR Group","slug":"jrgroup","hex":"44AF35","source":"https://www.jrhokkaido.co.jp","group":4,"jelly":"Enter"}
 }
