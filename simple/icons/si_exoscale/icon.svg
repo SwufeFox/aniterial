@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_exoscale" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_exoscale_climb {
+      0%,61%,100% { stroke-dashoffset:0 }
+      36% { stroke-dashoffset:var(--si_exoscale_lift) }
+      77% { stroke-dashoffset:calc(var(--si_exoscale_lift) * .28) }
+    }
+    @keyframes si_exoscale_crest {
+      0%,100% { stroke-dashoffset:0; stroke-width:1.34 }
+      21% { stroke-dashoffset:94; stroke-width:.88 }
+      56% { stroke-dashoffset:0; stroke-width:1.72 }
+      71% { stroke-dashoffset:14; stroke-width:1.14 }
+      86% { stroke-dashoffset:0; stroke-width:1.46 }
+    }
+    .si_exoscale_long { --si_exoscale_action:si_exoscale_climb .62s; --si_exoscale_lift:-22 }
+    .si_exoscale_middle { --si_exoscale_action:si_exoscale_climb .62s .09s; --si_exoscale_lift:-33 }
+    .si_exoscale_short { --si_exoscale_action:si_exoscale_climb .62s .18s; --si_exoscale_lift:-46 }
+    .si_exoscale_ridge { --si_exoscale_action:si_exoscale_crest .72s }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_exoscale_load, svg.si_exoscale:hover .si_exoscale_load > g {
+        animation:var(--si_exoscale_action) cubic-bezier(.36,0,.26,1)
+      }
+      svg.si_exoscale:hover .si_exoscale_load {
+        stroke-dashoffset:0!important;
+        stroke-width:1.34!important
+      }
+    }
+  </style>
+  <path fill="#F5273D" d="M12 2.83V18.02Q12 18.26 11.88 18.47L10.7 20.5Q10.41 21 11 21H21.79C22.31 21 22.63 20.44 22.37 19.99L12.58 3.16Q12.39 2.83 12 2.83Z"/>
+  <g fill="none" stroke="#F5273D" stroke-width="1.34" stroke-linecap="round" stroke-dasharray="102 150">
+    <g class="si_exoscale_load si_exoscale_long">
+      <g><path pathLength="100" d="M2.21 20.33 12 3.5"/></g>
+    </g>
+    <g class="si_exoscale_load si_exoscale_middle">
+      <g><path pathLength="100" d="M5.29 20.33 12.2 8.45"/></g>
+    </g>
+    <g class="si_exoscale_load si_exoscale_short">
+      <g><path pathLength="100" d="M8.37 20.33 12.2 13.75"/></g>
+    </g>
+    <g class="si_exoscale_load si_exoscale_ridge" stroke="#FF586F">
+      <g><path pathLength="100" d="M21.79 20.33 12 3.5"/></g>
+    </g>
+  </g>
+</svg>
