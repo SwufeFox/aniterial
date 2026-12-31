@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_garudalinux" viewBox="0 0 24 24" width="128" height="128" fill="#8839ef">
+  <title>Garuda Linux</title>
+  <style>
+    @keyframes si_garudalinux_upper {
+      0%,100% { transform:none }
+      23% { transform:rotate(-6deg) scale(.79,1.08) }
+      47% { transform:rotate(.4deg) scale(1.032,.97) }
+      68% { transform:rotate(-1.5deg) scale(.966,1.012) }
+      84% { transform:rotate(.22deg) scale(1.007,.995) }
+    }
+    @keyframes si_garudalinux_lower {
+      0%,8%,100% { transform:none }
+      30% { transform:rotate(7deg) scale(.8,1.09) }
+      54% { transform:rotate(-.4deg) scale(1.018,.98) }
+      73% { transform:rotate(1.4deg) scale(.974,1.012) }
+      88% { transform:rotate(-.22deg) scale(1.005,.996) }
+    }
+    @keyframes si_garudalinux_return {
+      0%,14%,100% { transform:none }
+      35% { transform:scaleX(.53) }
+      57% { transform:scaleX(1.16) }
+      74% { transform:scaleX(.93) }
+      88% { transform:scaleX(1.025) }
+    }
+    .si_garudalinux_top, .si_garudalinux_base {
+      transform-origin:2.5px 13.2px;
+      --si_garudalinux_fold:si_garudalinux_upper 735ms;
+    }
+    .si_garudalinux_base { --si_garudalinux_fold:si_garudalinux_lower 765ms }
+    .si_garudalinux_tip {
+      transform-origin:20.7px 11.2px;
+      --si_garudalinux_fold:si_garudalinux_return 800ms;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_garudalinux_auto, svg.si_garudalinux:hover .si_garudalinux_replay {
+        animation:var(--si_garudalinux_fold) cubic-bezier(.35,0,.25,1);
+      }
+      svg.si_garudalinux:hover .si_garudalinux_auto { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_garudalinux_base si_garudalinux_auto">
+    <g class="si_garudalinux_base si_garudalinux_replay">
+      <path d="M1.8 13.9a.99.99 0 0 1 1.4-1.4l5.2 5.2q.3.3.73.3h4.32q.43 0 .73-.3l1.94-1.94H8.74c-.5 0-.73-.56-.38-.92l.62-.62q.36-.36.87-.36h8.98c.8 0 1.2.97.64 1.53l-4.16 4.16q-.45.45-1.1.45H8.37q-.64 0-1.09-.45Z"/>
+    </g>
+  </g>
+  <g class="si_garudalinux_top si_garudalinux_auto">
+    <g class="si_garudalinux_top si_garudalinux_replay">
+      <path fill="#2454ec" d="m19.9 6.7 2.18 2.18q.42.42.42 1.02v.95q0 .52-.37.89l-.86.86c-.28.28-.73.08-.73-.3V11.2h-1.68V9.3h.84l-1.2-1.2Z"/>
+      <path fill="#977aff" d="M1.8 13.9a.99.99 0 0 1 0-1.4l8.04-8.04Q10.3 4 10.95 4h5.68q.57 0 .97.4l3.32 3.32-1.4 1.4-2.82-2.82Q16.4 6 15.98 6h-4.46q-.42 0-.72.3l-8.3 8.3Z"/>
+      <g class="si_garudalinux_tip si_garudalinux_auto">
+        <g class="si_garudalinux_tip si_garudalinux_replay">
+          <path d="M19.75 9.3a.95.95 0 0 1 0 1.9h-8.7c-.44 0-.66-.54-.35-.85l2.64-2.64c.33-.33.91-.1.91.38V9.3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

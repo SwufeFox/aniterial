@@ -1173,5 +1173,6 @@ const simpleIcons = {
 "si_gameloft":{"title":"Gameloft","slug":"gameloft","hex":"000000","source":"https://www.gameloft.com","group":8,"jelly":"Monitor"},
 "si_gamemaker":{"title":"Gamemaker","slug":"gamemaker","hex":"000000","source":"https://gamemaker.io/en/legal/brand","guidelines":"https://gamemaker.io/en/legal/brand","group":8,"jelly":"Gem"},
 "si_gandi":{"title":"Gandi","slug":"gandi","hex":"6640FE","source":"https://news.gandi.net/en/presskit/","group":5,"jelly":"Workflow"},
-"si_garmin":{"title":"Garmin","slug":"garmin","hex":"000000","source":"https://creative.garmin.com/styleguide/logo/","guidelines":"https://creative.garmin.com/styleguide/brand/","group":8,"jelly":"Send"}
+"si_garmin":{"title":"Garmin","slug":"garmin","hex":"000000","source":"https://creative.garmin.com/styleguide/logo/","guidelines":"https://creative.garmin.com/styleguide/brand/","group":8,"jelly":"Send"},
+"si_garudalinux":{"title":"Garuda Linux","slug":"garudalinux","hex":"8839EF","source":"https://gitlab.com/garuda-linux/themes-and-settings/artwork/garuda-icons/-/blob/aab26625fe01479ebc3a252103fca723baca9e88/usr/share/icons/garuda/distributor-logo-garuda-outline.svg","license":{"type":"GPL-3.0-only"},"group":6,"jelly":"Expand"}
 }
