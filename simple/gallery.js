@@ -1676,5 +1676,6 @@ const simpleIcons = {
 "si_kuma":{"title":"Kuma","slug":"kuma","hex":"290B53","source":"https://cncf-branding.netlify.app/projects/kuma/","group":6,"jelly":"Approval"},
 "si_kununu":{"title":"Kununu","slug":"kununu","hex":"FFC62E","source":"https://www.kununu.com","group":3,"jelly":"Voice"},
 "si_kuula":{"title":"Kuula","slug":"kuula","hex":"4092B4","source":"https://kuula.co","group":5,"jelly":"Camera"},
-"si_kx":{"title":"KX","slug":"kx","hex":"101820","source":"https://kx.com/news-room","guidelines":"https://kx.com/news-room","group":8,"jelly":"Code"}
+"si_kx":{"title":"KX","slug":"kx","hex":"101820","source":"https://kx.com/news-room","guidelines":"https://kx.com/news-room","group":8,"jelly":"Code"},
+"si_kyocera":{"title":"Kyocera","slug":"kyocera","hex":"DF0522","source":"https://uk.kyocera.com","group":1,"jelly":"Group"}
 }
