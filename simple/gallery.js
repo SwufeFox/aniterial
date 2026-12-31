@@ -1291,5 +1291,6 @@ const simpleIcons = {
 "si_gradle":{"title":"Gradle","slug":"gradle","hex":"02303A","source":"https://gradle.com/brand","guidelines":"https://gradle.com/brand","group":5,"jelly":"Approval"},
 "si_gradleplaypublisher":{"title":"Gradle Play Publisher","slug":"gradleplaypublisher","hex":"82B816","source":"https://github.com/Triple-T/gradle-play-publisher/blob/df4eadf1ca6b5bad50e21be0b21816722ed50342/assets/logo.svg","license":{"type":"MIT"},"aliases":{"aka":["gpp","Triple-T"]},"group":4,"jelly":"Check"},
 "si_grafana":{"title":"Grafana","slug":"grafana","hex":"F46800","source":"https://grafana.com","group":2,"jelly":"Flame"},
-"si_grammarly":{"title":"Grammarly","slug":"grammarly","hex":"027E6F","source":"https://www.grammarly.com/media-assets","group":5,"jelly":"Restore"}
+"si_grammarly":{"title":"Grammarly","slug":"grammarly","hex":"027E6F","source":"https://www.grammarly.com/media-assets","group":5,"jelly":"Restore"},
+"si_grandfrais":{"title":"Grand Frais","slug":"grandfrais","hex":"ED2D2F","source":"https://www.grandfrais.com","group":1,"jelly":"Like"}
 }
