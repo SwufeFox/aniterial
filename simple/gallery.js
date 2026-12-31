@@ -1479,5 +1479,6 @@ const simpleIcons = {
 "si_indeed":{"title":"Indeed","slug":"indeed","hex":"003A9B","source":"https://indeed.design/resources","group":5,"jelly":"Assign"},
 "si_indiansuperleague":{"title":"Indian Super League","slug":"indiansuperleague","hex":"ED2F21","source":"https://indiansuperleague.com","group":1,"jelly":"Group"},
 "si_indiehackers":{"title":"Indie Hackers","slug":"indiehackers","hex":"0E2439","source":"https://www.indiehackers.com","group":5,"jelly":"Terminal"},
-"si_indieweb":{"title":"IndieWeb","slug":"indieweb","hex":"FF0000","source":"https://indieweb.org/images/d/d4/IWC_Vector.svg","guidelines":"https://indieweb.org/logo","group":1,"jelly":"Stop"}
+"si_indieweb":{"title":"IndieWeb","slug":"indieweb","hex":"FF0000","source":"https://indieweb.org/images/d/d4/IWC_Vector.svg","guidelines":"https://indieweb.org/logo","group":1,"jelly":"Stop"},
+"si_indigo":{"title":"IndiGo","slug":"indigo","hex":"09009B","source":"https://www.goindigo.in","group":5,"jelly":"Share"}
 }

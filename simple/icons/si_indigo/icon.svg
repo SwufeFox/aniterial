@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_indigo" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="IndiGo">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_indigo_flight {
+        --si_indigo_action: si_indigo_takeoff;
+        transform-origin: 12px 12px;
+      }
+      .si_indigo_port, .si_indigo_starboard {
+        --si_indigo_action: si_indigo_sweep;
+      }
+      .si_indigo_port { transform-origin: 15px 6.25px }
+      .si_indigo_starboard { transform-origin: 17.75px 9px }
+      .si_indigo_fin {
+        --si_indigo_action: si_indigo_trim;
+        transform-origin: 7.5px 16.5px;
+      }
+      .si_indigo_left { --si_indigo_side: 1 }
+      .si_indigo_right { --si_indigo_side: -1 }
+      .si_indigo_replay { transform-origin: inherit }
+      .si_indigo_auto, svg.si_indigo:hover .si_indigo_replay {
+        animation: var(--si_indigo_action) .8s cubic-bezier(.38,0,.24,1);
+      }
+      svg.si_indigo:hover .si_indigo_auto { transform: none !important }
+
+      @keyframes si_indigo_takeoff {
+        0%, 94%, 100% { transform: translate(0,0) rotate(-45deg) scale(1) rotate(45deg) }
+        21% { transform: translate(-.82px,.82px) rotate(-48deg) scale(.955,1.01) rotate(45deg) }
+        51% { transform: translate(.6px,-.6px) rotate(-43.7deg) scale(1,.98) rotate(45deg) }
+        72% { transform: translate(-.18px,.18px) rotate(-46.2deg) scale(.99,1.01) rotate(45deg) }
+      }
+      @keyframes si_indigo_sweep {
+        0%, 94%, 100% { transform: rotate(0) }
+        24% { transform: rotate(calc(var(--si_indigo_side) * 10deg)) }
+        48% { transform: rotate(calc(var(--si_indigo_side) * -16deg)) }
+        70% { transform: rotate(calc(var(--si_indigo_side) * 5deg)) }
+        84% { transform: rotate(calc(var(--si_indigo_side) * -1.5deg)) }
+      }
+      @keyframes si_indigo_trim {
+        0%, 12%, 100% { transform: rotate(0) }
+        32% { transform: rotate(calc(var(--si_indigo_side) * 9deg)) }
+        58% { transform: rotate(calc(var(--si_indigo_side) * -15deg)) }
+        78% { transform: rotate(calc(var(--si_indigo_side) * 5deg)) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_indigo_auto si_indigo_flight">
+    <g class="si_indigo_replay" fill="#269DFF">
+      <g fill="#3975FB">
+        <circle cx="21.7" cy="2.3" r=".88"/>
+        <circle cx="19.72" cy="4.28" r=".88"/>
+        <circle cx="17.75" cy="6.25" r=".88"/>
+        <circle cx="15" cy="9" r=".87"/>
+        <circle cx="13.13" cy="10.87" r=".87"/>
+        <circle cx="11.25" cy="12.75" r=".87"/>
+        <circle cx="9.37" cy="14.63" r=".87"/>
+        <circle cx="7.5" cy="16.5" r=".87"/>
+      </g>
+      <g class="si_indigo_auto si_indigo_port si_indigo_left">
+        <g class="si_indigo_replay">
+          <circle cx="15" cy="6.25" r=".86"/>
+          <circle cx="12.25" cy="6.25" r=".86"/>
+          <circle cx="9.5" cy="6.25" r=".86"/>
+          <circle cx="6.75" cy="6.25" r=".86"/>
+        </g>
+      </g>
+      <g class="si_indigo_auto si_indigo_starboard si_indigo_right">
+        <g class="si_indigo_replay">
+          <circle cx="17.75" cy="9" r=".86"/>
+          <circle cx="17.75" cy="11.75" r=".86"/>
+          <circle cx="17.75" cy="14.5" r=".86"/>
+          <circle cx="17.75" cy="17.25" r=".86"/>
+        </g>
+      </g>
+      <g class="si_indigo_auto si_indigo_fin si_indigo_left">
+        <g class="si_indigo_replay">
+          <circle cx="4.9" cy="16.5" r=".85"/>
+          <circle cx="2.3" cy="16.5" r=".85"/>
+        </g>
+      </g>
+      <g class="si_indigo_auto si_indigo_fin si_indigo_right">
+        <g class="si_indigo_replay">
+          <circle cx="7.5" cy="19.1" r=".85"/>
+          <circle cx="7.5" cy="21.7" r=".85"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
