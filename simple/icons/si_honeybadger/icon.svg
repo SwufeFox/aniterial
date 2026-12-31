@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_honeybadger" fill="#fa5828">
+  <style>
+    @keyframes si_honeybadger_strike {
+      0%, 100% { transform: none; fill: #fa5828 }
+      19% { transform: translate(.32px,-.75px) scale(.75,.62); fill: #ff8025; animation-timing-function: cubic-bezier(.62,0,.86,.38) }
+      32% { transform: translate(-.47px,.88px) scale(1.05,1.09); fill: #ffce45 }
+      47% { transform: translate(.19px,-.39px) scale(.94,.86); fill: #ff6521 }
+      61% { transform: translate(-.09px,.17px) scale(1.02,1.025); fill: #ff8323 }
+      76% { transform: scale(.99,.976); fill: #fa5828 }
+      91% { transform: scale(1,1.006) }
+    }
+    @keyframes si_honeybadger_recoil {
+      0%, 22%, 100% { transform: none }
+      38% { transform: translate(-.82px,-.82px) }
+      58% { transform: translate(-.04px,-.04px) }
+      73% { transform: translate(-.25px,-.25px) }
+    }
+    @keyframes si_honeybadger_flash {
+      0%, 22%, 100% { fill: #ffb924 }
+      37% { fill: #fff2a4 }
+      52% { fill: #ff9820 }
+      69% { fill: #ffd64c }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_honeybadger_bolt, svg.si_honeybadger:hover .si_honeybadger_bolt > g {
+        transform-origin: 12px 12px;
+        animation: si_honeybadger_strike .8s cubic-bezier(.25,.72,.36,1)
+      }
+      .si_honeybadger_rim, svg.si_honeybadger:hover .si_honeybadger_rim > g {
+        transform-origin: 12px 12px;
+        animation: si_honeybadger_recoil .74s cubic-bezier(.28,.66,.36,1)
+      }
+      .si_honeybadger_lag, svg.si_honeybadger:hover .si_honeybadger_lag > g { animation-delay: .04s }
+      .si_honeybadger_edge, svg.si_honeybadger:hover .si_honeybadger_edge > g { animation: si_honeybadger_flash .8s ease-out }
+      svg.si_honeybadger:hover .si_honeybadger_bolt, svg.si_honeybadger:hover .si_honeybadger_rim { transform: none !important; fill: inherit !important }
+      svg.si_honeybadger:hover .si_honeybadger_edge { fill: #ffb924 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#f35432" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_honeybadger_rim">
+      <g><path d="M12.82 3.1l-.35-.35Q12 2.28 11.53 2.75L2.75 11.53Q2.28 12 2.75 12.47l3.49 3.49"/></g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_honeybadger_rim si_honeybadger_lag">
+        <g><path d="M12.82 3.1l-.35-.35Q12 2.28 11.53 2.75L2.75 11.53Q2.28 12 2.75 12.47l3.49 3.49"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_honeybadger_bolt">
+    <g>
+      <path d="M16.04 3.48C16.58 2.94 17.28 3.53 16.95 4.19L13.92 10.1Q13.74 10.46 14.15 10.46H16.32C17.07 10.46 17.3 11.18 16.77 11.71L7.96 20.52C7.42 21.06 6.72 20.47 7.05 19.81L10.08 13.9Q10.26 13.54 9.85 13.54H7.68C6.93 13.54 6.7 12.82 7.23 12.29Z"/>
+      <g class="si_honeybadger_edge" fill="#ffb924">
+        <g><path d="M16.73 10.55C17.13 10.76 17.18 11.3 16.77 11.71L7.96 20.52C7.52 20.96 6.97 20.65 6.97 20.16Q7.01 19.85 7.38 19.48L15.95 10.91Q16.31 10.55 16.73 10.55Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
