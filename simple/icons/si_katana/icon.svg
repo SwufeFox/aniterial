@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_katana" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_katana_frame, .si_katana_rotor { transform-origin: 12px 12px }
+      .si_katana_leaf { transform-origin: 11px 5.9px }
+      .si_katana_frame.si_katana_load, svg.si_katana:hover .si_katana_frame.si_katana_replay {
+        animation: si_katana_snap 740ms ease-in-out
+      }
+      .si_katana_rotor.si_katana_load, svg.si_katana:hover .si_katana_rotor.si_katana_replay {
+        animation: si_katana_turn 740ms cubic-bezier(.44,0,.22,1)
+      }
+      .si_katana_leaf.si_katana_load, svg.si_katana:hover .si_katana_leaf.si_katana_replay {
+        animation: si_katana_aperture 760ms ease-in-out
+      }
+      .si_katana_rim.si_katana_load, svg.si_katana:hover .si_katana_rim.si_katana_replay {
+        animation: si_katana_light 800ms ease-in-out
+      }
+      svg.si_katana:hover .si_katana_load { transform: none !important }
+      svg.si_katana:hover .si_katana_rim.si_katana_load { stroke: #526980 !important; stroke-width: 1.45 !important }
+      @keyframes si_katana_snap {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.02,.925) }
+        40% { transform: scale(.99,1.055) }
+        64% { transform: scale(1.026,.982) }
+        82% { transform: scale(.992,1.009) }
+      }
+      @keyframes si_katana_turn {
+        0% { transform: rotate(0deg) scale(1) }
+        16% { transform: rotate(-14deg) scale(.88) }
+        66% { transform: rotate(129deg) scale(1) }
+        85% { transform: rotate(117deg) scale(.975) }
+        100% { transform: rotate(120deg) scale(1) }
+      }
+      @keyframes si_katana_aperture {
+        0%, 100% { transform: rotate(0deg) }
+        17% { transform: rotate(7deg) }
+        48% { transform: rotate(-18deg) }
+        72% { transform: rotate(5deg) }
+        88% { transform: rotate(-1.8deg) }
+      }
+      @keyframes si_katana_light {
+        0%, 23%, 100% { stroke: #526980; stroke-width: 1.45 }
+        53% { stroke: #21bf98; stroke-width: 1.68 }
+        77% { stroke: #48667b; stroke-width: 1.28 }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_katana_blade">
+      <path fill="#526980" d="M8.04 5.43C10.44 4.41 13.17 4.75 14.87 6.71C16.07 8.09 16.35 10.26 16 11.91C15.1 13.86 13.18 15.07 11.02 15.07C10.02 15.07 9.15 14.83 8.47 14.44C8.12 14.24 8.26 13.76 8.67 13.81C11.66 14.21 14.18 12.23 14.18 9.67C14.18 7.09 11.73 5.17 8.37 6.05C7.97 6.15 7.76 5.64 8.04 5.43Z"/>
+      <path fill="#20c69a" d="M8.04 5.43C8.96 4.76 10.05 4.43 11.17 4.43C14.15 4.43 16.52 6.69 16.52 9.61C16.52 10.44 16.33 11.22 16 11.91C16.15 8.18 13.69 5.33 10.51 5.33C9.56 5.33 8.76 5.54 7.91 5.82Q7.84 5.58 8.04 5.43Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_katana_frame si_katana_load">
+    <g class="si_katana_frame si_katana_replay">
+      <g class="si_katana_rim si_katana_load" fill="none" stroke="#526980" stroke-width="1.45">
+        <g class="si_katana_rim si_katana_replay">
+          <circle cx="12" cy="12" r="9.8"/>
+        </g>
+      </g>
+      <g class="si_katana_rotor si_katana_load">
+        <g class="si_katana_rotor si_katana_replay">
+          <g class="si_katana_leaf si_katana_load">
+            <g class="si_katana_leaf si_katana_replay"><use xlink:href="#si_katana_blade"/></g>
+          </g>
+          <g transform="rotate(120 12 12)">
+            <g class="si_katana_leaf si_katana_load">
+              <g class="si_katana_leaf si_katana_replay"><use xlink:href="#si_katana_blade"/></g>
+            </g>
+          </g>
+          <g transform="rotate(240 12 12)">
+            <g class="si_katana_leaf si_katana_load">
+              <g class="si_katana_leaf si_katana_replay"><use xlink:href="#si_katana_blade"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1601,5 +1601,6 @@ const simpleIcons = {
 "si_karlsruherverkehrsverbund":{"title":"Karlsruher Verkehrsverbund","slug":"karlsruherverkehrsverbund","hex":"9B2321","source":"https://commons.wikimedia.org/wiki/File:KVV_2010.svg","group":1,"jelly":"Checkpoint"},
 "si_kasasmart":{"title":"Kasa Smart","slug":"kasasmart","hex":"4ACBD6","source":"https://www.tp-link.com/us/support/download/hs200/","group":5,"jelly":"Home"},
 "si_kashflow":{"title":"KashFlow","slug":"kashflow","hex":"E5426E","source":"https://www.kashflow.com","group":1,"jelly":"Repost"},
-"si_kaspersky":{"title":"Kaspersky","slug":"kaspersky","hex":"006D5C","source":"https://www.kaspersky.com","group":5,"jelly":"Enter"}
+"si_kaspersky":{"title":"Kaspersky","slug":"kaspersky","hex":"006D5C","source":"https://www.kaspersky.com","group":5,"jelly":"Enter"},
+"si_katana":{"title":"Katana","slug":"katana","hex":"000000","source":"https://www.foundry.com/products/katana","group":8,"jelly":"Context"}
 }
