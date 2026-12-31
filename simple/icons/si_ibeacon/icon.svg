@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ibeacon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_ibeacon_emit {
+      0%, 100% { transform:scale(1) }
+      10% { transform:scale(1.13,.7) }
+      22% { transform:scale(.93,1.19) }
+      32% { transform:scale(1.1,.96) }
+      45% { transform:scale(.93) }
+      64% { transform:scale(1.06) }
+      81% { transform:scale(.98,1.01) }
+    }
+    @keyframes si_ibeacon_broadcast {
+      0%, 100% {
+        stroke:#26a5fa; stroke-width:.74; stroke-opacity:1;
+        stroke-dasharray:102 110; stroke-dashoffset:1
+      }
+      20% {
+        stroke:#44b8ff; stroke-width:.59; stroke-opacity:.52;
+        stroke-dasharray:60 110; stroke-dashoffset:-20
+      }
+      48% {
+        stroke:#057bf2; stroke-width:1; stroke-opacity:1;
+        stroke-dasharray:102 110; stroke-dashoffset:1
+      }
+      68% {
+        stroke:#3ab5ff; stroke-width:.67; stroke-opacity:1;
+        stroke-dasharray:95 110; stroke-dashoffset:-2.5
+      }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_ibeacon_core, svg.si_ibeacon:hover .si_ibeacon_core > circle {
+        transform-origin:12px 12px;
+        animation:si_ibeacon_emit .8s ease-in-out
+      }
+      svg.si_ibeacon:hover .si_ibeacon_core { transform:none !important }
+      .si_ibeacon_wave, svg.si_ibeacon:hover .si_ibeacon_wave > path {
+        animation:si_ibeacon_broadcast .4s ease-in-out var(--si_ibeacon_delay) backwards
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ibeacon_core">
+    <circle cx="12" cy="12" r="1.4" fill="#0084f5"/>
+  </g>
+  <g stroke="#26a5fa" stroke-width=".74" stroke-linecap="round" fill="none">
+    <g class="si_ibeacon_wave" style="--si_ibeacon_delay:50ms">
+      <path pathLength="100" d="M10.28 14.146A2.75 2.75 0 1 1 13.72 14.146"/>
+    </g>
+    <g class="si_ibeacon_wave" style="--si_ibeacon_delay:120ms">
+      <path pathLength="100" d="M10.28 15.886A4.25 4.25 0 1 1 13.72 15.886"/>
+    </g>
+    <g class="si_ibeacon_wave" style="--si_ibeacon_delay:190ms">
+      <path pathLength="100" d="M10.28 17.487A5.75 5.75 0 1 1 13.72 17.487"/>
+    </g>
+    <g class="si_ibeacon_wave" style="--si_ibeacon_delay:260ms">
+      <path pathLength="100" d="M10.28 19.043A7.25 7.25 0 1 1 13.72 19.043"/>
+    </g>
+    <g class="si_ibeacon_wave" style="--si_ibeacon_delay:330ms">
+      <path pathLength="100" d="M10.28 20.58A8.75 8.75 0 1 1 13.72 20.58"/>
+    </g>
+    <g class="si_ibeacon_wave" style="--si_ibeacon_delay:400ms">
+      <path pathLength="100" d="M10.28 22.105A10.25 10.25 0 1 1 13.72 22.105"/>
+    </g>
+  </g>
+</svg>
