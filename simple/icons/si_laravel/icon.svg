@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_laravel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_laravel_base, svg.si_laravel:hover .si_laravel_base > g {
+        transform-origin: 12px 21.6px;
+        animation: si_laravel_press .8s cubic-bezier(.45,0,.24,1);
+      }
+      .si_laravel_tower, svg.si_laravel:hover .si_laravel_tower > g {
+        transform-origin: 6.3px 15.24px;
+        animation: si_laravel_build .8s cubic-bezier(.45,0,.24,1);
+      }
+      .si_laravel_cube, svg.si_laravel:hover .si_laravel_cube > g {
+        transform-origin: 17.7px 13.08px;
+        animation: si_laravel_lift .8s cubic-bezier(.45,0,.24,1);
+      }
+      svg.si_laravel:hover :is(.si_laravel_base,.si_laravel_tower,.si_laravel_cube) {
+        transform: none !important;
+      }
+      svg.si_laravel:hover .si_laravel_tower { stroke-dashoffset: .7 !important }
+      svg.si_laravel:hover .si_laravel_cube { stroke-dashoffset: 2.8 !important }
+      @keyframes si_laravel_press {
+        0%, 34%, 75%, 100% { transform: scale(1) }
+        18% { transform: scale(1.045,.94) }
+        54% { transform: scale(1.023,.974) }
+      }
+      @keyframes si_laravel_build {
+        0%, 88%, 100% { transform: translateY(0); stroke-dashoffset: .7 }
+        20% { transform: translateY(4.85px); stroke-dashoffset: 5.55 }
+        45% { transform: translateY(-.7px); stroke-dashoffset: 0 }
+        62% { transform: translateY(.62px); stroke-dashoffset: 1.32 }
+        76% { transform: translateY(-.15px); stroke-dashoffset: .55 }
+      }
+      @keyframes si_laravel_lift {
+        0%, 100% { transform: translateY(0); stroke-dashoffset: 2.8 }
+        12% { transform: translateY(.54px); stroke-dashoffset: 3.34 }
+        32% { transform: translateY(-2.8px); stroke-dashoffset: 0 }
+        54% { transform: translateY(.72px); stroke-dashoffset: 3.52 }
+        72% { transform: translateY(-.65px); stroke-dashoffset: 2.15 }
+        86% { transform: translateY(.21px); stroke-dashoffset: 3.01 }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_laravel_cap" stroke="#ff5b50"
+      d="M2.5 4.44Q2.5 4.18 2.91 3.95L5.66 2.4Q6.3 2.04 6.94 2.4L9.69 3.95Q10.1 4.18 10.1 4.44T9.69 4.93L6.94 6.48Q6.3 6.84 5.66 6.48L2.91 4.93Q2.5 4.7 2.5 4.44Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_laravel_base" fill="none" stroke="#f52f45" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M2.5 17.4L9.51 21.38Q10.1 21.72 10.69 21.38L17.17 17.7Q17.7 17.4 17.7 16.79V13.08L21.5 10.92M10.1 17.4V21.55"/>
+      <g class="si_laravel_tower" stroke-dashoffset=".7">
+        <g>
+          <path stroke-dasharray="13.66 24" d="M2.5 4.44V18.1"/>
+          <path stroke-dasharray="9.34 24" d="M6.3 6.6V15.94M10.1 4.44V13.78"/>
+          <use href="#si_laravel_cap"/>
+        </g>
+      </g>
+      <g class="si_laravel_cube" stroke-dashoffset="2.8">
+        <g>
+          <path stroke-dasharray="7.12 24" d="M13.9 6.6V13.72M17.7 8.76V15.88M21.5 6.6V13.72"/>
+          <use href="#si_laravel_cap" x="11.4" y="2.16"/>
+        </g>
+      </g>
+      <path stroke="#ff443b" d="M6.3 15.24L13.9 10.92L17.7 13.08L10.1 17.4Z"/>
+    </g>
+  </g>
+</svg>

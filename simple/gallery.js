@@ -1689,5 +1689,6 @@ const simpleIcons = {
 "si_langgraph":{"title":"LangGraph","slug":"langgraph","hex":"7FC8FF","source":"https://www.langchain.com/langgraph","group":5,"jelly":"Group"},
 "si_languagetool":{"title":"LanguageTool","slug":"languagetool","hex":"45A1FC","source":"https://languagetool.org","group":5,"jelly":"Voice"},
 "si_lapce":{"title":"Lapce","slug":"lapce","hex":"3B82F6","source":"https://github.com/lapce/lapce/blob/95c4cf2d87083e348c0b621d0be0ea17f79ed703/extra/images/logo.svg","group":5,"jelly":"Play"},
-"si_laragon":{"title":"Laragon","slug":"laragon","hex":"0E83CD","source":"https://laragon.org","group":5,"jelly":"Home"}
+"si_laragon":{"title":"Laragon","slug":"laragon","hex":"0E83CD","source":"https://laragon.org","group":5,"jelly":"Home"},
+"si_laravel":{"title":"Laravel","slug":"laravel","hex":"FF2D20","source":"https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211","group":1,"jelly":"Model"}
 }
