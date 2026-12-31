@@ -1386,5 +1386,6 @@ const simpleIcons = {
 "si_hexlet":{"title":"Hexlet","slug":"hexlet","hex":"116EF5","source":"https://hexlet.io","aliases":{"loc":{"ru-RU":"Хекслет"}},"group":5,"jelly":"GraduationCap"},
 "si_hexo":{"title":"Hexo","slug":"hexo","hex":"0E83CD","source":"https://hexo.io","group":5,"jelly":"Connect"},
 "si_hey":{"title":"HEY","slug":"hey","hex":"5522FA","source":"https://hey.com","group":6,"jelly":"ThumbsUp"},
-"si_hibob":{"title":"Hi Bob","slug":"hibob","hex":"E42C51","source":"https://www.hibob.com","aliases":{"aka":["Bob"]},"group":1,"jelly":"Mention"}
+"si_hibob":{"title":"Hi Bob","slug":"hibob","hex":"E42C51","source":"https://www.hibob.com","aliases":{"aka":["Bob"]},"group":1,"jelly":"Mention"},
+"si_hibernate":{"title":"Hibernate","slug":"hibernate","hex":"59666C","source":"https://hibernate.org","group":5,"jelly":"Model"}
 }
