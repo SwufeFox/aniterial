@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_helium" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_helium_play, .si_helium_repeat { transform-origin: 12px 12px }
+      .si_helium_play, svg.si_helium:hover .si_helium_repeat {
+        animation: var(--si_helium_action) 800ms ease-in-out;
+      }
+      svg.si_helium:hover .si_helium_play { transform: none !important }
+      .si_helium_edge { --si_helium_action: si_helium_swing }
+      .si_helium_dot { --si_helium_action: si_helium_relay }
+      @keyframes si_helium_relay {
+        0%, 100% { transform: translateX(0) scale(1) }
+        7% { transform: translateX(.36px) scale(.9,1.1) }
+        24% { transform: translateX(-1.9px) scale(.54,.63) }
+        29% { transform: translateX(-1.72px) scale(.73,.56); animation-timing-function: ease-in }
+        42% { transform: translateX(0) scale(1.23,.8); animation-timing-function: ease-out }
+        55% { transform: translateX(1.9px) scale(.54,.63) }
+        60% { transform: translateX(1.72px) scale(.73,.56) }
+        79% { transform: translateX(-.53px) scale(1.09,.88) }
+        88% { transform: translateX(.17px) scale(.93,1.06) }
+      }
+      @keyframes si_helium_swing {
+        0%, 15%, 100% { transform: rotate(0deg) }
+        32% { transform: rotate(24deg) }
+        63% { transform: rotate(-23deg) }
+        82% { transform: rotate(6deg) }
+      }
+    }
+  </style>
+  <circle cx="12" cy="12" r="10.5" fill="#03C67E"/>
+  <g class="si_helium_play si_helium_edge">
+    <g class="si_helium_repeat">
+      <path fill="#48B6FF" d="M22.5 12A10.5 10.5 0 0 1 12 22.5C13.53 20.7 19.73 20.6 22.5 12Z"/>
+    </g>
+  </g>
+  <g transform="rotate(-45 12 12)" fill="#F2FFFB">
+    <path fill-rule="evenodd" d="
+      M7.94 8.9A5.11 5.11 0 0 1 16.06 8.9
+      Q16.25 9.18 16.57 9.06A3.16 3.16 0 1 1 16.57 14.94
+      Q16.25 14.82 16.06 15.1A5.11 5.11 0 0 1 7.94 15.1
+      Q7.75 14.82 7.43 14.94A3.16 3.16 0 1 1 7.43 9.06
+      Q7.75 9.18 7.94 8.9Z
+      M9.23 9.97A3.43 3.43 0 0 1 14.77 9.97
+      C15.4 10.82 16.3 10.75 17.22 10.45
+      A1.63 1.63 0 1 1 17.22 13.55
+      C16.3 13.25 15.4 13.18 14.77 14.03
+      A3.43 3.43 0 0 1 9.23 14.03
+      C8.6 13.18 7.7 13.25 6.78 13.55
+      A1.63 1.63 0 1 1 6.78 10.45
+      C7.7 10.75 8.6 10.82 9.23 9.97Z"/>
+    <g class="si_helium_play si_helium_dot">
+      <g class="si_helium_repeat">
+        <circle cx="12" cy="12" r="1.55"/>
+      </g>
+    </g>
+  </g>
+</svg>
