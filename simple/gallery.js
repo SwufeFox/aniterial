@@ -1333,5 +1333,6 @@ const simpleIcons = {
 "si_hackclub":{"title":"Hack Club","slug":"hackclub","hex":"EC3750","source":"https://hackclub.com/brand","guidelines":"https://hackclub.com/brand","group":1,"jelly":"Stop"},
 "si_hackthebox":{"title":"Hack The Box","slug":"hackthebox","hex":"9FEF00","source":"https://www.hackthebox.com/contact-us","guidelines":"https://www.hackthebox.com/contact-us","group":4,"jelly":"Approval"},
 "si_hackaday":{"title":"Hackaday","slug":"hackaday","hex":"1A1A1A","source":"https://hackaday.com","group":8,"jelly":"Tools"},
-"si_hackernoon":{"title":"Hacker Noon","slug":"hackernoon","hex":"00FE00","source":"https://sponsor.hackernoon.com/#brandasauthor","group":4,"jelly":"Activity"}
+"si_hackernoon":{"title":"Hacker Noon","slug":"hackernoon","hex":"00FE00","source":"https://sponsor.hackernoon.com/#brandasauthor","group":4,"jelly":"Activity"},
+"si_hackerearth":{"title":"HackerEarth","slug":"hackerearth","hex":"2C3454","source":"https://www.hackerearth.com/logo/","group":5,"jelly":"Terminal"}
 }
