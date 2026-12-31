@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elm" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_elm_left {
+      --si_elm_pivot:4.8px 12px;
+      --si_elm_delay:0ms;
+      --si_elm_start:translate(-1.5px,0) rotate(-5deg) scale(.57,.71);
+      --si_elm_land:translate(.15px,0) scale(1,.94);
+      --si_elm_lift:translate(-.42px,0) scale(.94,1.01)
+    }
+    .si_elm_base {
+      --si_elm_pivot:12px 19.2px;
+      --si_elm_delay:44ms;
+      --si_elm_start:translate(0,1.5px) rotate(5deg) scale(.71,.57);
+      --si_elm_land:translate(0,-.15px) scale(.94,1);
+      --si_elm_lift:translate(0,.42px) scale(1.01,.94)
+    }
+    .si_elm_band {
+      --si_elm_pivot:9.5px 3.7px;
+      --si_elm_delay:90ms;
+      --si_elm_start:translate(-1.7px,-.9px) rotate(5deg) scale(.59,.68);
+      --si_elm_land:translate(.04px,.14px) scale(1,.91);
+      --si_elm_lift:translate(-.26px,-.32px) scale(.96,1.02)
+    }
+    .si_elm_corner {
+      --si_elm_pivot:19.7px 4.3px;
+      --si_elm_delay:138ms;
+      --si_elm_start:translate(1.58px,-1.58px) rotate(-11deg) scale(.55);
+      --si_elm_land:translate(-.13px,.13px) scale(.98);
+      --si_elm_lift:translate(.38px,-.38px) scale(.95)
+    }
+    .si_elm_wedge {
+      --si_elm_pivot:21.15px 17.75px;
+      --si_elm_delay:185ms;
+      --si_elm_start:translate(1.14px,.78px) rotate(13deg) scale(.5);
+      --si_elm_land:translate(-.15px,0) scale(1,.91);
+      --si_elm_lift:translate(.3px,.1px) scale(.87,1)
+    }
+    .si_elm_tip {
+      --si_elm_pivot:12px 8.6px;
+      --si_elm_delay:228ms;
+      --si_elm_start:translate(0,-.32px) rotate(-16deg) scale(.44);
+      --si_elm_land:translate(0,.15px) scale(.96,1);
+      --si_elm_lift:translate(0,-.12px) scale(.92,.83)
+    }
+    .si_elm_diamond {
+      --si_elm_pivot:17.75px 12px;
+      --si_elm_delay:295ms;
+      --si_elm_start:translate(.9px,0) rotate(32deg) scale(.45);
+      --si_elm_land:translate(-.11px,0) scale(.96,1.035);
+      --si_elm_lift:translate(.23px,0) rotate(-2deg) scale(.92)
+    }
+    .si_elm_tile,.si_elm_tile > g {transform-origin:var(--si_elm_pivot)}
+    .si_elm_tile,svg.si_elm:hover .si_elm_tile > g {
+      animation:si_elm_snap 460ms cubic-bezier(.28,.08,.23,1) var(--si_elm_delay) backwards
+    }
+    .si_elm_glint,.si_elm_glint > g {transform-origin:4.12px 8.54px}
+    .si_elm_glint,svg.si_elm:hover .si_elm_glint > g {
+      animation:si_elm_shine 800ms ease-in-out
+    }
+    svg.si_elm:hover .si_elm_tile,svg.si_elm:hover .si_elm_glint {transform:none!important}
+    @keyframes si_elm_snap {
+      0% {transform:var(--si_elm_start)}
+      43% {transform:var(--si_elm_land)}
+      66% {transform:var(--si_elm_lift)}
+      86% {transform:scale(1.012,.99)}
+      100% {transform:none}
+    }
+    @keyframes si_elm_shine {
+      0%,53% {transform:scale(.7)}
+      63% {transform:translate(-.23px,.47px) scale(.52)}
+      79% {transform:translate(.12px,-.19px) scale(1.22)}
+      91% {transform:scale(.9)}
+      100% {transform:none}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_elm .si_elm_tile,svg.si_elm .si_elm_glint,
+      svg.si_elm:hover .si_elm_tile > g,svg.si_elm:hover .si_elm_glint > g {animation:none}
+    }
+  </style>
+  <g class="si_elm_tile si_elm_left"><g>
+    <path fill="#4b75a2" d="M1.5 3.94Q1.5 2.5 2.52 3.52L10.4 11.4Q11 12 10.4 12.6L2.52 20.48Q1.5 21.5 1.5 20.06Z"/>
+    <path fill="#699acf" d="M1.5 12V3.94Q1.5 2.5 2.52 3.52L10.4 11.4Q10.7 11.7 10.7 12Z"/>
+    <g class="si_elm_glint"><g>
+      <path fill="none" stroke="white" stroke-width="1.22" stroke-linecap="round" d="M3.34 9.48 4.9 7.6"/>
+    </g></g>
+  </g></g>
+  <g class="si_elm_tile si_elm_base"><g>
+    <path fill="#168ff0" d="M3.94 22.5Q2.5 22.5 3.52 21.48L11.4 13.6Q12 13 12.6 13.6L20.48 21.48Q21.5 22.5 20.06 22.5Z"/>
+    <path fill="#39b5ff" d="M5.75 19.25 11.4 13.6Q12 13 12.6 13.6L18.25 19.25Z"/>
+  </g></g>
+  <g class="si_elm_tile si_elm_band"><g>
+    <path fill="#ff7d09" d="M3.94 1.5H11.3Q12 1.5 12.5 2L15.33 4.83Q16.35 5.85 14.91 5.85H7.55Q6.85 5.85 6.35 5.35L3.52 2.52Q2.5 1.5 3.94 1.5Z"/>
+    <path fill="#ffaa11" d="M3.94 1.5H11.3Q12 1.5 12.5 2L14.15 3.65H4.65L3.52 2.52Q2.5 1.5 3.94 1.5Z"/>
+  </g></g>
+  <g class="si_elm_tile si_elm_corner"><g>
+    <path fill="#1ba3f6" d="M15.44 1.5H21.1Q22.5 1.5 22.5 2.9V8.56Q22.5 10 21.48 8.98L15.02 2.52Q14 1.5 15.44 1.5Z"/>
+    <path fill="#4ac1ff" d="M15.44 1.5H21.1Q21.8 1.5 22.15 1.85L18.25 5.75 15.02 2.52Q14 1.5 15.44 1.5Z"/>
+  </g></g>
+  <g class="si_elm_tile si_elm_wedge"><g>
+    <path fill="#ff9707" d="M22.5 15.18V20.32Q22.5 21.5 21.67 20.67L19.23 18.23Q18.75 17.75 19.23 17.27L21.67 14.83Q22.5 14 22.5 15.18Z"/>
+    <path fill="#ffbf1b" d="M22.5 17.75H18.99Q18.99 17.51 19.23 17.27L21.67 14.83Q22.5 14 22.5 15.18Z"/>
+  </g></g>
+  <g class="si_elm_tile si_elm_tip"><g>
+    <path fill="#72c914" d="M9.43 7.25H14.57Q15.75 7.25 14.92 8.08L12.48 10.52Q12 11 11.52 10.52L9.08 8.08Q8.25 7.25 9.43 7.25Z"/>
+    <path fill="#a0e832" d="M9.43 7.25H14.57Q15.75 7.25 14.92 8.08L14.45 8.55H9.55L9.08 8.08Q8.25 7.25 9.43 7.25Z"/>
+  </g></g>
+  <g class="si_elm_tile si_elm_diamond"><g>
+    <path fill="#70c914" d="M17.1 7.9Q17.75 7.25 18.4 7.9L21.85 11.35Q22.5 12 21.85 12.65L18.4 16.1Q17.75 16.75 17.1 16.1L13.65 12.65Q13 12 13.65 11.35Z"/>
+    <path fill="#a2e92e" d="M13.325 12Q13.325 11.675 13.65 11.35L17.1 7.9Q17.75 7.25 18.4 7.9L21.85 11.35Q22.175 11.675 22.175 12Z"/>
+  </g></g>
+</svg>

@@ -966,5 +966,6 @@ const simpleIcons = {
 "si_eleventy":{"title":"Eleventy","slug":"eleventy","hex":"222222","source":"https://www.11ty.dev","aliases":{"aka":["11ty"]},"group":8,"jelly":"Prompt"},
 "si_elgato":{"title":"Elgato","slug":"elgato","hex":"101010","source":"https://www.elgato.com/en/media-room","group":8,"jelly":"Play"},
 "si_elixir":{"title":"Elixir","slug":"elixir","hex":"8847B9","source":"https://github.com/elixir-lang/elixir-lang.github.com/tree/031746384ee23b9be19298c92a9699c56cc05845/images/logo","guidelines":"https://elixir-lang.org/trademarks/","group":6,"jelly":"Model"},
-"si_elk":{"title":"Elk","slug":"elk","hex":"EA9E44","source":"https://github.com/elk-zone/elk/blob/d601a117c049458bc032258cc86df76387d51b43/public/logo.svg","group":2,"jelly":"Trophy"}
+"si_elk":{"title":"Elk","slug":"elk","hex":"EA9E44","source":"https://github.com/elk-zone/elk/blob/d601a117c049458bc032258cc86df76387d51b43/public/logo.svg","group":2,"jelly":"Trophy"},
+"si_elm":{"title":"Elm","slug":"elm","hex":"1293D8","source":"https://github.com/elm/foundation.elm-lang.org/blob/2d097b317d8af2aaeab49284830260a32d817305/assets/elm_logo.svg","group":5,"jelly":"Gem"}
 }
