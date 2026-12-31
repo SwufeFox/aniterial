@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fishaudio" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-width=".92">
+  <style>
+    @keyframes si_fishaudio_pulse {
+      0%,100% {transform:none;stroke:var(--ink)}
+      13% {transform:scaleY(.78);stroke:var(--ink)}
+      34% {transform:translateY(var(--lift)) scaleY(1.42);stroke:var(--flash)}
+      59% {transform:translateY(var(--back)) scaleY(.88);stroke:var(--ink)}
+      79% {transform:scaleY(1.08)}
+    }
+    .si_fishaudio_lead {--ink:#8265e5;--flash:#b45eff;--lift:-1.25px;--back:.19px}
+    .si_fishaudio_echo {--ink:#fa426e;--flash:#ff8a47;--lift:1.1px;--back:-.12px}
+    .si_fishaudio_track > g, .si_fishaudio_track > g > g {transform-origin:12px var(--pivot)}
+    .si_fishaudio_track > g, svg.si_fishaudio:hover .si_fishaudio_track > g > g {
+      animation:si_fishaudio_pulse 425ms cubic-bezier(.38,0,.23,1) var(--delay)
+    }
+    svg.si_fishaudio:hover .si_fishaudio_track > g {transform:none!important;stroke:var(--ink)!important}
+    @media (prefers-reduced-motion:reduce) {
+      svg.si_fishaudio .si_fishaudio_track g {animation:none!important}
+    }
+  </style>
+  <g class="si_fishaudio_track si_fishaudio_lead" stroke="#8265e5">
+    <g style="--delay:0ms;--pivot:9.8px"><g><path d="M1.86 9.72v.16"/></g></g>
+    <g style="--delay:25ms;--pivot:10.16px"><g><path d="M3.42 9.82v.68"/></g></g>
+    <g style="--delay:50ms;--pivot:11.12px"><g><path d="M4.98 9.66v2.92"/></g></g>
+    <g style="--delay:75ms;--pivot:9.97px"><g><path d="M6.54 9.39v.12"/></g></g>
+    <g style="--delay:100ms;--pivot:13.54px"><g><path d="M8.1 11.48v4.12"/></g></g>
+    <g style="--delay:125ms;--pivot:12.95px"><g><path d="M9.66 10.87v4.16"/></g></g>
+    <g style="--delay:150ms;--pivot:12.31px"><g><path d="M11.22 9.94v4.74"/></g></g>
+    <g style="--delay:175ms;--pivot:11.74px"><g><path d="M12.78 9.28v4.92"/></g></g>
+    <g style="--delay:200ms;--pivot:13.05px"><g><path d="M14.34 8.84v3.75"/></g></g>
+    <g style="--delay:225ms;--pivot:12.12px"><g><path d="M15.9 8.56v3.1"/></g></g>
+    <g style="--delay:250ms;--pivot:11.88px"><g><path d="M17.46 8.42v3"/></g></g>
+    <g style="--delay:275ms;--pivot:11.5px"><g><path d="M19.02 8.56v2.48"/></g></g>
+    <g style="--delay:300ms;--pivot:11.1px"><g><path d="M20.58 8.91v1.73"/></g></g>
+    <g style="--delay:325ms;--pivot:10.89px"><g><path d="M22.14 9.76v.67"/></g></g>
+  </g>
+  <g class="si_fishaudio_track si_fishaudio_echo" stroke="#fa426e">
+    <g style="--delay:125ms;--pivot:11.55px"><g><path d="M6.54 12.01v1.9"/></g></g>
+    <g style="--delay:250ms;--pivot:14.42px"><g><path d="M14.34 14.88v.21"/></g></g>
+    <g style="--delay:275ms;--pivot:13.49px"><g><path d="M15.9 13.95v1.16"/></g></g>
+    <g style="--delay:300ms;--pivot:13.25px"><g><path d="M17.46 13.71v1.4"/></g></g>
+    <g style="--delay:325ms;--pivot:12.87px"><g><path d="M19.02 13.33v1.47"/></g></g>
+    <g style="--delay:350ms;--pivot:12.47px"><g><path d="M20.58 12.93v1.23"/></g></g>
+    <g style="--delay:375ms;--pivot:12.26px"><g><path d="M22.14 12.72v.27"/></g></g>
+  </g>
+</svg>

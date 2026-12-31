@@ -1078,5 +1078,6 @@ const simpleIcons = {
 "si_firefoxbrowser":{"title":"Firefox Browser","slug":"firefoxbrowser","hex":"FF7139","source":"https://mozilla.design/firefox/logos-usage/","group":2,"jelly":"Globe"},
 "si_fireship":{"title":"Fireship","slug":"fireship","hex":"EB844E","source":"https://github.com/fireship-io/fireship.io/blob/987da97305a5968b99347aa748f928a4667336f8/hugo/layouts/partials/svg/logo.svg","group":2,"jelly":"Flame"},
 "si_firewalla":{"title":"Firewalla","slug":"firewalla","hex":"C8332D","source":"https://github.com/firewalla/firewalla/blob/97f7463fe07b85b979a8f0738fdf14c1af0249a8/extension/diag/static/firewalla.svg","group":1,"jelly":"Flame"},
-"si_first":{"title":"FIRST","slug":"first","hex":"0066B3","source":"https://www.firstinspires.org/brand","guidelines":"https://www.firstinspires.org/brand","group":5,"jelly":"Link"}
+"si_first":{"title":"FIRST","slug":"first","hex":"0066B3","source":"https://www.firstinspires.org/brand","guidelines":"https://www.firstinspires.org/brand","group":5,"jelly":"Link"},
+"si_fishaudio":{"title":"Fish Audio","slug":"fishaudio","hex":"9B90E8","source":"https://docs.fish.audio/brand","guidelines":"https://docs.fish.audio/brand","group":5,"jelly":"Voice"}
 }
