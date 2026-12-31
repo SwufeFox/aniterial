@@ -1188,5 +1188,6 @@ const simpleIcons = {
 "si_geode":{"title":"Geode","slug":"geode","hex":"8D7ACF","source":"https://github.com/geode-sdk/website/blob/a6a6aa7eaad8ce699d0e050b2b0c1c0119f3624a/media/geode_logos.zip","group":5,"jelly":"Code"},
 "si_geopandas":{"title":"GeoPandas","slug":"geopandas","hex":"139C5A","source":"https://geopandas.org","guidelines":"https://geopandas.org/en/stable/about/logo.html","group":4,"jelly":"Activity"},
 "si_gerrit":{"title":"Gerrit","slug":"gerrit","hex":"EEEEEE","source":"https://gerrit-review.googlesource.com/c/75842/","group":8,"jelly":"Branch"},
-"si_getx":{"title":"GetX","slug":"getx","hex":"8A2BE2","source":"https://github.com/simple-icons/simple-icons/issues/5940#issuecomment-1821561714","group":6,"jelly":"Reasoning"}
+"si_getx":{"title":"GetX","slug":"getx","hex":"8A2BE2","source":"https://github.com/simple-icons/simple-icons/issues/5940#issuecomment-1821561714","group":6,"jelly":"Reasoning"},
+"si_ghost":{"title":"Ghost","slug":"ghost","hex":"15171A","source":"https://github.com/TryGhost/Admin/blob/e3e1fa3353767c3729b1658ad42cc35f883470c5/public/assets/icons/icon.svg","guidelines":"https://ghost.org/docs/logos/","group":8,"jelly":"Copy"}
 }
