@@ -1317,5 +1317,6 @@ const simpleIcons = {
 "si_gstreamer":{"title":"GStreamer","slug":"gstreamer","hex":"FF3131","source":"https://gstreamer.freedesktop.org/artwork","group":1,"jelly":"Music"},
 "si_gtk":{"title":"GTK","slug":"gtk","hex":"7FE719","source":"https://commons.wikimedia.org/wiki/File:GTK_logo.svg","guidelines":"https://foundation.gnome.org/logo-and-trademarks","license":{"type":"CC-BY-SA-3.0"},"group":4,"jelly":"Workspace"},
 "si_guangzhoumetro":{"title":"Guangzhou Metro","slug":"guangzhoumetro","hex":"C51935","source":"https://commons.wikimedia.org/wiki/File:Guangzhou_Metro_logo.svg","group":1,"jelly":"Checkpoint"},
-"si_guilded":{"title":"Guilded","slug":"guilded","hex":"F5C400","source":"https://www.guilded.gg/brand","guidelines":"https://www.guilded.gg/brand","group":3,"jelly":"Coin"}
+"si_guilded":{"title":"Guilded","slug":"guilded","hex":"F5C400","source":"https://www.guilded.gg/brand","guidelines":"https://www.guilded.gg/brand","group":3,"jelly":"Coin"},
+"si_guitarpro":{"title":"Guitar Pro","slug":"guitarpro","hex":"569FFF","source":"https://www.guitar-pro.com/c/12-visual-resources","guidelines":"https://www.guitar-pro.com/c/12-visual-resources","group":5,"jelly":"Location"}
 }
