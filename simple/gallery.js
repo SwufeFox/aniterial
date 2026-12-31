@@ -1351,5 +1351,6 @@ const simpleIcons = {
 "si_hashicorp":{"title":"HashiCorp","slug":"hashicorp","hex":"000000","source":"https://www.hashicorp.com","guidelines":"https://www.hashicorp.com/brand","group":8,"jelly":"Model"},
 "si_hashnode":{"title":"Hashnode","slug":"hashnode","hex":"2962FF","source":"https://hashnode.com/media","group":5,"jelly":"Send"},
 "si_haskell":{"title":"Haskell","slug":"haskell","hex":"5D4F85","source":"https://wiki.haskell.org/Thompson-Wheeler_logo","group":6,"jelly":"Code"},
-"si_hasura":{"title":"Hasura","slug":"hasura","hex":"1EB4D4","source":"https://github.com/hasura/graphql-engine/blob/5e2f5d470cdc2a7e59db7a3d5e94475a00bb2ac6/docs/static/img/logo.svg","group":5,"jelly":"Globe"}
+"si_hasura":{"title":"Hasura","slug":"hasura","hex":"1EB4D4","source":"https://github.com/hasura/graphql-engine/blob/5e2f5d470cdc2a7e59db7a3d5e94475a00bb2ac6/docs/static/img/logo.svg","group":5,"jelly":"Globe"},
+"si_hatenabookmark":{"title":"Hatena Bookmark","slug":"hatenabookmark","hex":"00A4DE","source":"https://hatenacorp.jp/press/resource","group":5,"jelly":"Monitor"}
 }
