@@ -1153,5 +1153,6 @@ const simpleIcons = {
 "si_frontendmentor":{"title":"Frontend Mentor","slug":"frontendmentor","hex":"3F54A3","source":"https://www.frontendmentor.io","group":5,"jelly":"Code"},
 "si_frontify":{"title":"Frontify","slug":"frontify","hex":"2D3232","source":"https://brand.frontify.com","guidelines":"https://brand.frontify.com","group":8,"jelly":"Branch"},
 "si_fubo":{"title":"Fubo","slug":"fubo","hex":"C83D1E","source":"https://www.fubo.tv","guidelines":"https://www.fubo.tv/press-inquiries","group":1,"jelly":"Priority"},
-"si_fueler":{"title":"Fueler","slug":"fueler","hex":"09C9E3","source":"https://fueler.io","group":5,"jelly":"Bolt"}
+"si_fueler":{"title":"Fueler","slug":"fueler","hex":"09C9E3","source":"https://fueler.io","group":5,"jelly":"Bolt"},
+"si_fugacloud":{"title":"Fuga Cloud","slug":"fugacloud","hex":"242F4B","source":"https://fuga.cloud","guidelines":"https://fuga.cloud/media/","group":5,"jelly":"Archive"}
 }
