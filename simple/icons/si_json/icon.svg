@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_json" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_json_turn, .si_json_in, .si_json_out {
+        transform-origin: 12px 12px;
+      }
+      .si_json_auto.si_json_turn, svg.si_json:hover .si_json_replay.si_json_turn {
+        animation: si_json_wind 750ms cubic-bezier(.32,0,.25,1);
+      }
+      .si_json_auto.si_json_in, svg.si_json:hover .si_json_replay.si_json_in {
+        animation: si_json_curl 720ms ease-in-out;
+      }
+      .si_json_auto.si_json_out, svg.si_json:hover .si_json_replay.si_json_out {
+        animation: si_json_follow 800ms ease-in-out;
+      }
+      svg.si_json:hover .si_json_auto { transform: none !important }
+      @keyframes si_json_wind {
+        0%   { transform: rotate(-117deg) scale(.82,.85) }
+        14%  { transform: rotate(-133deg) scale(.92,.79) }
+        56%  { transform: rotate(13deg) scale(1.055,.95) }
+        76%  { transform: rotate(-5deg) scale(.979,1.033) }
+        90%  { transform: rotate(1.4deg) scale(1.009,.994) }
+        100% { transform: rotate(0) scale(1) }
+      }
+      @keyframes si_json_curl {
+        0%   { transform: scaleX(.77) }
+        36%  { transform: scaleX(1.16) }
+        61%  { transform: scaleX(.86) }
+        82%  { transform: scaleX(1.05) }
+        100% { transform: scaleX(1) }
+      }
+      @keyframes si_json_follow {
+        0%, 12% { transform: scaleX(1.09) }
+        39%  { transform: scaleX(.74) }
+        62%  { transform: scaleX(1.15) }
+        81%  { transform: scaleX(.94) }
+        100% { transform: scaleX(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_json_ring">
+      <path clip-rule="evenodd" d="M12 1.65a10.35 10.35 0 1 1 0 20.7a10.35 10.35 0 1 1 0-20.7ZM12 6.75a3.35 5.25 0 1 0 0 10.5a3.35 5.25 0 1 0 0-10.5Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_json_auto si_json_turn">
+    <g class="si_json_replay si_json_turn">
+      <g clip-path="url(#si_json_ring)" fill="#2253DF">
+        <rect width="24" height="24" fill="#29C9E6"/>
+        <g class="si_json_auto si_json_in">
+          <g class="si_json_replay si_json_in">
+            <path d="M12 6.75C8.12 6.75 5.05 9.55 5.05 13.55C5.05 17.95 6.4 21.07 9.6 22.35L14 26H-4V-2H13.25V10L12 12Z"/>
+          </g>
+        </g>
+        <g class="si_json_auto si_json_out">
+          <g class="si_json_replay si_json_out">
+            <path d="M12 17.25C15.88 17.25 18.95 14.45 18.95 10.45C18.95 6.05 17.6 2.93 14.4 1.65L10-2V10L12 12Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
