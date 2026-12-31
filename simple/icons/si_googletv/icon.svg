@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googletv" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_googletv_screen { transform-origin: 12px 12px }
+    .si_googletv_blue { transform-origin: 1.5px 6px; --si_googletv_delay: 0ms }
+    .si_googletv_red { transform-origin: 20.75px 4.25px; --si_googletv_delay: 75ms }
+    .si_googletv_gold { transform-origin: 22.5px 18px; --si_googletv_delay: 150ms }
+    .si_googletv_green { transform-origin: 3.25px 19.75px; --si_googletv_delay: 225ms }
+    .si_googletv_replay { transform-origin: inherit }
+    @keyframes si_googletv_power {
+      0% { transform: scale(.36,.16) }
+      17% { transform: scale(1.04,.2) }
+      43% { transform: scale(.965,1.18) }
+      65% { transform: scale(1.034,.915) }
+      84% { transform: scale(.99,1.025) }
+      100% { transform: none }
+    }
+    @keyframes si_googletv_horizontal {
+      0% { transform: scaleX(.25) }
+      55% { transform: scaleX(1.07) }
+      78% { transform: scaleX(.964) }
+      100% { transform: none }
+    }
+    @keyframes si_googletv_vertical {
+      0% { transform: scaleY(.26) }
+      55% { transform: scaleY(1.105) }
+      78% { transform: scaleY(.95) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googletv_screen, svg.si_googletv:hover .si_googletv_screen > .si_googletv_replay {
+        animation: si_googletv_power 750ms ease-in-out;
+      }
+      .si_googletv_row, svg.si_googletv:hover .si_googletv_row > .si_googletv_replay {
+        animation: si_googletv_horizontal 575ms ease-in-out var(--si_googletv_delay) backwards;
+      }
+      .si_googletv_side, svg.si_googletv:hover .si_googletv_side > .si_googletv_replay {
+        animation: si_googletv_vertical 575ms ease-in-out var(--si_googletv_delay) backwards;
+      }
+      svg.si_googletv:hover .si_googletv_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_googletv_frame">
+      <path clip-rule="evenodd" d="M6.5 4.25H17.5A5 5 0 0 1 22.5 9.25V14.75A5 5 0 0 1 17.5 19.75H6.5A5 5 0 0 1 1.5 14.75V9.25A5 5 0 0 1 6.5 4.25ZM6.5 7.75A1.5 1.5 0 0 0 5 9.25V14.75A1.5 1.5 0 0 0 6.5 16.25H17.5A1.5 1.5 0 0 0 19 14.75V9.25A1.5 1.5 0 0 0 17.5 7.75Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googletv_screen si_googletv_auto">
+    <g class="si_googletv_replay">
+      <g clip-path="url(#si_googletv_frame)">
+        <path fill="#00885D" d="M1 4H7V16H1Z"/>
+        <path fill="#156FCE" d="M6.5 4H23V10H6.5Z"/>
+        <path fill="#D42B43" d="M17 9.25H23V20H17Z"/>
+        <path fill="#F18C0B" d="M1 14.75H17.5V20H1Z"/>
+        <g class="si_googletv_row si_googletv_blue si_googletv_auto">
+          <g class="si_googletv_replay">
+            <path fill="#349BFF" d="M1.5 9.25C1.5 6.55 4.44 6.15 6.5 7.75H17.5A1.75 1.75 0 0 0 17.5 4.25V3H1.5Z"/>
+          </g>
+        </g>
+        <g class="si_googletv_side si_googletv_red si_googletv_auto">
+          <g class="si_googletv_replay">
+            <path fill="#FF5049" d="M17.5 4.25C20.2 4.25 20.6 7.19 19 9.25V14.75A1.75 1.75 0 0 0 22.5 14.75H23.5V4.25Z"/>
+          </g>
+        </g>
+        <g class="si_googletv_row si_googletv_gold si_googletv_auto">
+          <g class="si_googletv_replay">
+            <path fill="#FFC319" d="M22.5 14.75C22.5 17.45 19.56 17.85 17.5 16.25H6.5A1.75 1.75 0 0 0 6.5 19.75V21H22.5Z"/>
+          </g>
+        </g>
+        <g class="si_googletv_side si_googletv_green si_googletv_auto">
+          <g class="si_googletv_replay">
+            <path fill="#0CB879" d="M6.5 19.75C3.8 19.75 3.4 16.81 5 14.75V9.25A1.75 1.75 0 0 0 1.5 9.25H.5V19.75Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

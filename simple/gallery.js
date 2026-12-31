@@ -1282,5 +1282,6 @@ const simpleIcons = {
 "si_googlestreetview":{"title":"Google Street View","slug":"googlestreetview","hex":"FEC111","source":"https://developers.google.com/streetview/ready/branding","guidelines":"https://developers.google.com/streetview/ready/branding","group":3,"jelly":"Medal"},
 "si_googlesummerofcode":{"title":"Google Summer of Code","slug":"googlesummerofcode","hex":"F9AB00","source":"https://summerofcode.withgoogle.com","aliases":{"aka":["GSoC"]},"group":2,"jelly":"Sun"},
 "si_googletagmanager":{"title":"Google Tag Manager","slug":"googletagmanager","hex":"246FDB","source":"https://tagmanager.google.com/#/home","group":5,"jelly":"Tag"},
-"si_googletasks":{"title":"Google Tasks","slug":"googletasks","hex":"2684FC","source":"https://assistant.google.com/tasks","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Status"}
+"si_googletasks":{"title":"Google Tasks","slug":"googletasks","hex":"2684FC","source":"https://assistant.google.com/tasks","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Status"},
+"si_googletv":{"title":"Google TV","slug":"googletv","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-tv/visual-identity/visual-identity/","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-tv/visual-identity/visual-identity/","group":5,"jelly":"Monitor"}
 }
