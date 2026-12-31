@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ghostery" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_ghostery_brace {
+      0%,100% { transform: none }
+      17% { transform: translateY(.75px) rotate(-4deg) scale(1.055,.88) }
+      39% { transform: translateY(-.25px) rotate(3deg) scale(.96,1.05) }
+      64% { transform: translateY(.18px) rotate(-1.8deg) scale(1.024,.97) }
+      82% { transform: rotate(.65deg) scale(.99,1.013) }
+    }
+    @keyframes si_ghostery_scan {
+      0%,8%,100% { transform: none }
+      25% { transform: translate(-1.44px,.15px) scale(.7) }
+      49% { transform: translate(1.28px,-.27px) scale(.78) }
+      71% { transform: translateX(-.14px) scale(1.11) }
+      87% { transform: translateX(.08px) scale(.95) }
+    }
+    @keyframes si_ghostery_glint {
+      0%,16%,100% { transform: none }
+      33% { transform: translate(-2.23px,.78px) scale(.72) }
+      53% { transform: translate(-.85px,1.14px) scale(2.35,1.96) }
+      70% { transform: translate(.4px,.42px) scale(.75) }
+      86% { transform: translate(-.24px,.12px) scale(1.16) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ghostery_shell { transform-origin: 12px 12px; animation: si_ghostery_brace .74s ease-in-out }
+      .si_ghostery_iris { transform-origin: 12px 11.45px; animation: si_ghostery_scan .78s ease-in-out }
+      .si_ghostery_light { transform-origin: 12.85px 10.31px; animation: si_ghostery_glint .8s ease-in-out }
+      .si_ghostery_auto > g { transform-origin: inherit }
+      svg.si_ghostery:hover .si_ghostery_auto { transform: none !important }
+      svg.si_ghostery:hover .si_ghostery_auto > g { animation: inherit }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ghostery_auto si_ghostery_shell">
+    <g>
+      <path fill="#0865DD" d="M12 1.5C12.55 1.5 13.02 1.65 13.54 1.93C15.36 2.94 17.32 3.59 19.48 4.04C20.9 4.34 21.84 5.43 21.84 6.94V7.9C21.84 14.81 19.25 19.01 13.24 22.18C12.81 22.4 12.42 22.5 12 22.5C11.58 22.5 11.19 22.4 10.76 22.18C4.75 19.01 2.16 14.81 2.16 7.9V6.94C2.16 5.43 3.1 4.34 4.52 4.04C6.68 3.59 8.64 2.94 10.46 1.93C10.98 1.65 11.45 1.5 12 1.5Z"/>
+      <path fill="#00AEF0" d="M12 3.2C12.24 3.2 12.48 3.28 12.75 3.43C14.64 4.48 16.84 5.23 19.11 5.69C19.82 5.84 20.15 6.27 20.15 6.98V7.9C20.15 14.08 17.94 17.8 12.48 20.67Q12 20.93 11.52 20.67C6.06 17.8 3.85 14.08 3.85 7.9V6.98C3.85 6.27 4.18 5.84 4.89 5.69C7.16 5.23 9.36 4.48 11.25 3.43C11.52 3.28 11.76 3.2 12 3.2Z"/>
+      <circle fill="#FFF" cx="12" cy="11.45" r="5.45"/>
+      <g class="si_ghostery_auto si_ghostery_iris">
+        <g>
+          <circle fill="#0865DD" cx="12" cy="11.45" r="3.38"/>
+          <g class="si_ghostery_auto si_ghostery_light">
+            <g>
+              <path d="M12.26 10.9 13.44 9.72" fill="none" stroke="#C5F2FF" stroke-width="1.14" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
