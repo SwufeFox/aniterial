@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elementary" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_elementary_press {
+      0%, 100% { transform: none }
+      11% { transform: scale(1.05,.9) }
+      27% { transform: scale(.965,1.055) }
+      46% { transform: scale(1.012,.99) }
+      63% { transform: none }
+      73% { transform: scale(1.056,.945) }
+      86% { transform: scale(.982,1.023) }
+    }
+    @keyframes si_elementary_write {
+      0%, 6% { stroke-dashoffset: 105; opacity: 0 }
+      9% { stroke-dashoffset: 100; opacity: 1 }
+      29% { stroke-dashoffset: 67 }
+      46% { stroke-dashoffset: 46 }
+      68%, 100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_elementary_swing {
+      0%, 9% { transform: rotate(-10deg) }
+      39% { transform: rotate(3deg) }
+      58% { transform: rotate(0) }
+      71% { transform: rotate(-6deg) }
+      84% { transform: rotate(2.5deg) }
+      94% { transform: rotate(-.7deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_elementary g { transform-origin: 12px 12px }
+      .si_elementary_press, svg.si_elementary:hover .si_elementary_pressAgain {
+        animation: si_elementary_press .8s ease-in-out
+      }
+      .si_elementary_ink, svg.si_elementary:hover .si_elementary_inkAgain {
+        animation: si_elementary_write .8s linear, si_elementary_swing .8s ease-in-out
+      }
+      svg.si_elementary:hover .si_elementary_press, svg.si_elementary:hover .si_elementary_ink {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <g class="si_elementary_press">
+    <g class="si_elementary_pressAgain">
+      <g class="si_elementary_ink">
+        <g class="si_elementary_inkAgain">
+          <path d="M4.32 17.08C9.8 16.28 15.66 11.59 15.66 8.54C15.66 7.09 14.58 6.18 13.2 6.18C9.78 6.18 6.29 9.48 6.29 12.66C6.29 15.68 8.69 17.46 11.49 17.46C15.41 17.46 19.13 13.87 20.93 9.7" pathLength="100" stroke="#219DF3" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="104 125"/>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="9.48" stroke="#087CE4" stroke-width="1.88"/>
+    </g>
+  </g>
+</svg>
