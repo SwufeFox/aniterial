@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_foodpanda" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_foodpanda_drop {
+      0% { transform:translate(-2px,-4.8px) rotate(-8deg) scale(.77,.78); animation-timing-function:ease-in }
+      26% { transform:translate(.1px,0) rotate(0deg) scale(.96,1.012); animation-timing-function:ease-out }
+      36% { transform:scale(1.12,.81) }
+      55% { transform:translateY(-.65px) rotate(2deg) scale(.965,1.005) }
+      68% { transform:scale(1.045,.937) }
+      83% { transform:rotate(-.6deg) scale(.99,1.012) }
+      100% { transform:none }
+    }
+    @keyframes si_foodpanda_swing {
+      0% { transform:skewX(13deg) scaleY(.91) }
+      24% { transform:skewX(8deg) scaleY(.98) }
+      32% { transform:skewX(-6deg) scaleY(1.13) }
+      43% { transform:skewX(-12deg) scaleY(.68) }
+      54% { transform:skewX(3deg) scaleY(.96) }
+      63% { transform:skewX(5deg) scaleY(1.14) }
+      75% { transform:skewX(-3deg) scaleY(.93) }
+      88% { transform:skewX(1deg) scaleY(1.035) }
+      100% { transform:none }
+    }
+    @keyframes si_foodpanda_lid {
+      0%,24% { transform:none }
+      34% { transform:translateY(-.4px) rotate(-3deg) scaleY(.94) }
+      47% { transform:translate(.25px,-1.48px) rotate(12deg) scaleY(.87) }
+      61% { transform:scale(1.04,.92) }
+      73% { transform:translateY(-.63px) rotate(-5deg) }
+      86% { transform:scale(1.012,.977) }
+      100% { transform:none }
+    }
+    @keyframes si_foodpanda_tray {
+      0%,24% { transform:none }
+      36% { transform:translateY(.4px) scaleX(1.07) }
+      50% { transform:scaleX(.95) }
+      62% { transform:translateY(.32px) scaleX(1.055) }
+      78% { transform:scaleX(.985) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_foodpanda_bag,svg.si_foodpanda:hover .si_foodpanda_bag > g {
+        transform-origin:12px 22.5px;
+        animation:si_foodpanda_drop 760ms ease-in-out
+      }
+      .si_foodpanda_handle,svg.si_foodpanda:hover .si_foodpanda_handle > g {
+        transform-origin:12px 7px;
+        animation:si_foodpanda_swing 800ms ease-in-out
+      }
+      .si_foodpanda_dome,svg.si_foodpanda:hover .si_foodpanda_dome > g {
+        transform-origin:12px 15.45px;
+        animation:si_foodpanda_lid 800ms ease-in-out
+      }
+      .si_foodpanda_plate,svg.si_foodpanda:hover .si_foodpanda_plate > g {
+        transform-origin:12px 18px;
+        animation:si_foodpanda_tray 800ms ease-in-out
+      }
+      svg.si_foodpanda:hover .si_foodpanda_load { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_foodpanda_load si_foodpanda_bag" fill="#d70f64">
+    <g>
+      <g class="si_foodpanda_load si_foodpanda_handle">
+        <g>
+          <path d="M6.7 8V6.95a5.3 5.3 0 0 1 10.6 0V8h-2.05V6.95a3.25 3.25 0 0 0-6.5 0V8Z"/>
+        </g>
+      </g>
+      <path d="M3.4 18.5h17.2v1.55a2.45 2.45 0 0 1-2.45 2.45H5.85a2.45 2.45 0 0 1-2.45-2.45Z"/>
+      <path fill="#f73878" d="M6.7 7h10.6c1.22 0 2.07.78 2.31 1.96l1.84 9.03c.38 1.85-.82 3.01-2.68 3.01H5.23c-1.86 0-3.06-1.16-2.68-3.01l1.84-9.03C4.63 7.78 5.48 7 6.7 7Z"/>
+      <g class="si_foodpanda_load si_foodpanda_dome" fill="#fff">
+        <g>
+          <path d="M10.95 10.39a1.08 1.08 0 1 1 2.1 0c2.25.46 3.94 2.13 4.26 4.26.07.48-.22.8-.71.8H7.4c-.49 0-.78-.32-.71-.8.32-2.13 2.01-3.8 4.26-4.26Z"/>
+        </g>
+      </g>
+      <g class="si_foodpanda_load si_foodpanda_plate" fill="#fff">
+        <g>
+          <path d="M6.5 17h11c.57 0 .89.48.65 1.02-.25.56-.74.88-1.4.88h-9.5c-.66 0-1.15-.32-1.4-.88C5.61 17.48 5.93 17 6.5 17Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
