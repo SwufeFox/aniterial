@@ -1371,5 +1371,6 @@ const simpleIcons = {
 "si_helium":{"title":"Helium","slug":"helium","hex":"0ACF83","source":"https://www.helium.com","group":4,"jelly":"Link"},
 "si_heliumbrowser":{"title":"Helium Browser","slug":"heliumbrowser","hex":"3450D1","source":"https://github.com/imputnet/helium-macos/blob/0567a6078847e7dd11ce3c4f2eedcf49aa327dfe/resources/assets/AppIcon.icon/Assets/logo.svg","group":5,"jelly":"Sparkles"},
 "si_helix":{"title":"Helix","slug":"helix","hex":"281733","source":"https://helix-editor.com","group":6,"jelly":"Workflow"},
-"si_hellofresh":{"title":"HelloFresh","slug":"hellofresh","hex":"99CC33","source":"https://www.hellofreshgroup.com/en/newsroom/press-material/brand","group":4,"jelly":"Sprout"}
+"si_hellofresh":{"title":"HelloFresh","slug":"hellofresh","hex":"99CC33","source":"https://www.hellofreshgroup.com/en/newsroom/press-material/brand","group":4,"jelly":"Sprout"},
+"si_hellyhansen":{"title":"Helly Hansen","slug":"hellyhansen","hex":"DA2128","source":"https://www.hellyhansen.com","group":1,"jelly":"Stop"}
 }
