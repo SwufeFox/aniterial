@@ -1247,5 +1247,6 @@ const simpleIcons = {
 "si_googleauthenticator":{"title":"Google Authenticator","slug":"googleauthenticator","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Authenticator_(April_2023).svg","group":5,"jelly":"Settings"},
 "si_googlebigquery":{"title":"Google BigQuery","slug":"googlebigquery","hex":"669DF6","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Search"},
 "si_googlebigtable":{"title":"Google Bigtable","slug":"googlebigtable","hex":"669DF6","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Database"},
-"si_googlecalendar":{"title":"Google Calendar","slug":"googlecalendar","hex":"4285F4","source":"https://fonts.gstatic.com/s/i/productlogos/calendar_2020q4/v8/192px.svg","group":5,"jelly":"Calendar"}
+"si_googlecalendar":{"title":"Google Calendar","slug":"googlecalendar","hex":"4285F4","source":"https://fonts.gstatic.com/s/i/productlogos/calendar_2020q4/v8/192px.svg","group":5,"jelly":"Calendar"},
+"si_googlecampaignmanager360":{"title":"Google Campaign Manager 360","slug":"googlecampaignmanager360","hex":"1E8E3E","source":"https://developers.google.com/doubleclick-advertisers","group":4,"jelly":"Repost"}
 }
