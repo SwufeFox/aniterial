@@ -1487,5 +1487,6 @@ const simpleIcons = {
 "si_infinityfree":{"title":"InfinityFree","slug":"infinityfree","hex":"7738C8","source":"https://dash.infinityfree.com/login","group":6,"jelly":"Workflow"},
 "si_influxdb":{"title":"InfluxDB","slug":"influxdb","hex":"22ADF6","source":"https://influxdata.github.io/branding/logo/downloads/","guidelines":"https://influxdata.github.io/branding/logo/usage/","group":5,"jelly":"Gem"},
 "si_infomaniak":{"title":"Infomaniak","slug":"infomaniak","hex":"0098FF","source":"https://www.infomaniak.com/en/about/press","group":5,"jelly":"File"},
-"si_infoq":{"title":"InfoQ","slug":"infoq","hex":"2C6CAF","source":"https://www.infoq.com","group":5,"jelly":"Sources"}
+"si_infoq":{"title":"InfoQ","slug":"infoq","hex":"2C6CAF","source":"https://www.infoq.com","group":5,"jelly":"Sources"},
+"si_infosys":{"title":"Infosys","slug":"infosys","hex":"007CC3","source":"https://www.infosys.com/newsroom/journalist-resources/infosyslogo.html","group":5,"jelly":"Knowledge"}
 }
