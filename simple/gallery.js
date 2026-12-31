@@ -1139,5 +1139,6 @@ const simpleIcons = {
 "si_freebsd":{"title":"FreeBSD","slug":"freebsd","hex":"AB2B28","source":"https://www.freebsdfoundation.org/about/project/","group":1,"jelly":"Terminal"},
 "si_freecad":{"title":"FreeCAD","slug":"freecad","hex":"418FDE","source":"https://fpa.freecad.org/handbook/process/logo.html","guidelines":"https://fpa.freecad.org/handbook/process/logo.html","group":5,"jelly":"Tools"},
 "si_freecodecamp":{"title":"freeCodeCamp","slug":"freecodecamp","hex":"0A0A23","source":"https://design-style-guide.freecodecamp.org","guidelines":"https://design-style-guide.freecodecamp.org","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Flame"},
-"si_freedesktopdotorg":{"title":"freedesktop.org","slug":"freedesktopdotorg","hex":"3B80AE","source":"https://commons.wikimedia.org/wiki/File:Freedesktop-logo.svg","license":{"type":"GPL-2.0-or-later"},"group":5,"jelly":"Workflow"}
+"si_freedesktopdotorg":{"title":"freedesktop.org","slug":"freedesktopdotorg","hex":"3B80AE","source":"https://commons.wikimedia.org/wiki/File:Freedesktop-logo.svg","license":{"type":"GPL-2.0-or-later"},"group":5,"jelly":"Workflow"},
+"si_freelancer":{"title":"Freelancer","slug":"freelancer","hex":"29B2FE","source":"https://www.freelancer.com","group":5,"jelly":"Share"}
 }
