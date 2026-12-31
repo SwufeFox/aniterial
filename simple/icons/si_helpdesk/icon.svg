@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_helpdesk" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_helpdesk_confirm {
+      0%, 9% { opacity: 0; stroke-dashoffset: 20; transform: rotate(2deg) }
+      14% { opacity: 1; stroke-dashoffset: 18.8 }
+      28% { stroke-dashoffset: 14.5; transform: rotate(-5deg) }
+      32% { stroke-dashoffset: 14.2; transform: rotate(-5deg); animation-timing-function: cubic-bezier(.45,0,.22,1) }
+      52% { stroke-dashoffset: 0; transform: rotate(3deg) scale(.94) }
+      66% { transform: rotate(-2.2deg) scale(1.025) }
+      82% { transform: rotate(1deg) scale(.99) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_helpdesk_spring {
+      0%, 19% { transform: none }
+      36% { transform: translateY(.55px) rotate(1.5deg) scale(1.04,.91) }
+      48% { transform: translateY(.35px) scale(1.025,.95) }
+      61% { transform: translate(.3px,-.55px) rotate(-2.8deg) scale(.965,1.075) }
+      76% { transform: translateY(.16px) rotate(1.4deg) scale(1.02,.97) }
+      90% { transform: rotate(-.45deg) scale(.995,1.01) }
+      100% { transform: none }
+    }
+    .si_helpdesk_frame, .si_helpdesk_frame_again { transform-origin: 12px 12px }
+    .si_helpdesk_tick, .si_helpdesk_tick_again { transform-origin: 20.75px 4.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_helpdesk_frame, svg.si_helpdesk:hover .si_helpdesk_frame_again {
+        animation: si_helpdesk_spring 750ms ease-in-out
+      }
+      .si_helpdesk_tick, svg.si_helpdesk:hover .si_helpdesk_tick_again {
+        animation: si_helpdesk_confirm 800ms ease-in-out
+      }
+      svg.si_helpdesk:hover .si_helpdesk_frame,
+      svg.si_helpdesk:hover .si_helpdesk_tick {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_helpdesk_frame">
+    <g class="si_helpdesk_frame_again">
+      <path fill="#0CAE6C" d="M20.75 2.85H12C9.93 2.85 8.13 2.9 6.43 3.03 3.67 3.24 1.89 5.07 1.69 7.75 1.56 9.14 1.5 10.55 1.5 12S1.56 14.86 1.69 16.25C1.89 18.93 3.67 20.76 6.43 20.97 8.13 21.1 9.93 21.15 12 21.15S15.87 21.1 17.57 20.97C20.33 20.76 22.11 18.93 22.31 16.25 22.46 14.31 22.5 12.06 22.46 9.62 22.45 9.18 22.04 9.04 21.73 9.35L19.72 11.41Q19.26 11.87 19.24 12.54C19.21 13.68 19.17 14.72 19.08 15.88 18.99 17.05 18.39 17.64 17.21 17.73 15.61 17.86 13.9 17.91 12 17.91S8.39 17.86 6.79 17.73C5.61 17.64 5.01 17.05 4.92 15.88 4.8 14.5 4.74 13.26 4.74 12S4.8 9.5 4.92 8.12C5.01 6.95 5.61 6.36 6.79 6.27 8.39 6.14 10.1 6.09 12 6.09H20.43C21.39 6.09 22.09 5.44 22.09 4.49 22.09 3.56 21.49 2.85 20.75 2.85Z"/>
+      <g class="si_helpdesk_tick">
+        <g class="si_helpdesk_tick_again">
+          <path d="M8.55 10.75 11.9 13.8 20.75 4.6" fill="none" stroke="#24CE89" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="19 38"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
