@@ -944,5 +944,6 @@ const simpleIcons = {
 "si_editorconfig":{"title":"EditorConfig","slug":"editorconfig","hex":"FEFEFE","source":"https://editorconfig.org","group":8,"jelly":"Settings"},
 "si_educative":{"title":"Educative","slug":"educative","hex":"4951F5","source":"https://www.educative.io","group":5,"jelly":"Terminal"},
 "si_edx":{"title":"edX","slug":"edx","hex":"02262B","source":"https://www.edx.org","group":5,"jelly":"Knowledge"},
-"si_effect":{"title":"Effect","slug":"effect","hex":"FFFFFF","source":"https://effect.website","license":{"type":"custom","url":"https://effectful.co/terms-conditions"},"group":8,"jelly":"Model"}
+"si_effect":{"title":"Effect","slug":"effect","hex":"FFFFFF","source":"https://effect.website","license":{"type":"custom","url":"https://effectful.co/terms-conditions"},"group":8,"jelly":"Model"},
+"si_egghead":{"title":"egghead","slug":"egghead","hex":"FCFBFA","source":"https://egghead.io","group":8,"jelly":"GraduationCap"}
 }
