@@ -1525,5 +1525,6 @@ const simpleIcons = {
 "si_ipfs":{"title":"IPFS","slug":"ipfs","hex":"65C2CB","source":"https://github.com/ipfs-inactive/logo/tree/73169b495332415b174ac2f37ec27c4b2ee8da83","license":{"type":"CC-BY-SA-3.0"},"group":5,"jelly":"Gem"},
 "si_iris":{"title":"IRIS","slug":"iris","hex":"25313C","source":"https://www.iris.co.uk","group":5,"jelly":"Views"},
 "si_irobot":{"title":"iRobot","slug":"irobot","hex":"6CB86A","source":"https://www.irobot.com","group":4,"jelly":"Restore"},
-"si_isc2":{"title":"ISC2","slug":"isc2","hex":"468145","source":"https://www.isc2.org","aliases":{"aka":["(ISC)²"]},"group":4,"jelly":"Check"}
+"si_isc2":{"title":"ISC2","slug":"isc2","hex":"468145","source":"https://www.isc2.org","aliases":{"aka":["(ISC)²"]},"group":4,"jelly":"Check"},
+"si_isro":{"title":"ISRO","slug":"isro","hex":"F58220","source":"https://www.isro.gov.in/publications.html","aliases":{"aka":["Indian Space Research Organization"]},"group":2,"jelly":"Rocket"}
 }
