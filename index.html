@@ -86,6 +86,7 @@ h1{font-size:23px;font-weight:550;display:flex;align-items:center;gap:12px}
 #count{font-size:14px;color:var(--muted);font-weight:400}
 #play{background:var(--bg);color:var(--blue);padding:10px 19px}
 #play:hover{background:var(--selected)}
+.loading{grid-column:1/-1;margin:28px auto;color:var(--muted)}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(120px,calc(var(--size) + 56px)),1fr));gap:12px}
 .tile{flex-direction:column;justify-content:center;gap:14px;min-height:calc(var(--size) + 84px);border-radius:20px;padding:20px 8px 16px;white-space:normal;position:relative;background:var(--bg);transition:transform .16s,box-shadow .16s}
 .tile img{width:var(--size);height:var(--size)}
@@ -184,6 +185,9 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 }
 @media(prefers-reduced-motion:reduce){.search,.search>[data-i=search],.sort-btn svg,.settings-toggle .chev,.tile{transition:none}.tile:hover,.tile:focus-visible{transform:none}}
 </style>
+<script>
+try{document.documentElement.classList.toggle('dark',localStorage.theme==='dark')}catch{}
+</script>
 <dialog id="starPrompt" aria-labelledby="starTitle" aria-describedby="starCopy">
 <button type="button" class="round" id="starClose" data-i="close" aria-label="关闭并进入图标库"><span class="star-glyph" aria-hidden="true">×</span></button>
 <div class="star-art" aria-hidden="true"><span class="star-glyph">★</span></div>
@@ -222,7 +226,7 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <a id="simpleLink" href="?library=simple">Simple Icons</a>
 </div>
 <button id="play" data-i="play">全部播放</button></div>
-<div id="grid"></div>
+<div id="grid"><p class="loading" role="status">正在加载图标…</p></div>
 <div id="empty" hidden><p></p><button id="clear" class="blue">查看全部图标</button></div>
 </main>
 <dialog id="detail" aria-labelledby="name"><div class="row"><h2 id="name"></h2><button class="round" id="save" data-i="heart" aria-label="收藏"></button><button class="round" id="close" data-i="close" aria-label="关闭"></button></div>
@@ -230,12 +234,9 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
 <div id="brandInfo" hidden></div>
 </dialog>
-<script src="material/gallery.js"></script>
-<script src="simple/gallery.js"></script>
 <script>
 const params=new URLSearchParams(location.search)
 const simpleMode=params.get('library')==='simple'||params.get('icon')?.startsWith('si_')===true
-const names=Object.keys(simpleMode?simpleIcons:gallery)
 const storageKey=simpleMode?'savedSimple':'saved'
 const $=s=>document.querySelector(s), el=id=>$('#'+id)
 el(simpleMode?'simpleLink':'materialLink').setAttribute('aria-current','page')
@@ -277,7 +278,69 @@ const icon=k=>{
  const n=uiIcons[k]
  return '<img class="ui-icon" src="'+previewSrc(n)+'" data-ui="'+n+'" alt="" aria-hidden="true">'
 }
+const q=el('q'),sort=el('sort')
+function restoreSelection(field){
+ const value=params.get(field.id)
+ if([...field.options].some(o=>o.value===value))field.value=value
+}
+q.value=params.get('q')||''
+restoreSelection(sort)
+el('sortText').textContent=sort.selectedOptions[0].textContent
+const themeIcon=()=>document.documentElement.classList.contains('dark')?'sun':'moon'
+el('theme').insertAdjacentHTML('afterbegin',icon(themeIcon()))
 document.querySelectorAll('[data-i]').forEach(n=>n.insertAdjacentHTML('afterbegin',icon(n.dataset.i)))
+// The invitation and its controls are usable before either catalog arrives.
+const libraryControls=document.querySelectorAll('header,aside,.bar')
+libraryControls.forEach(node=>node.inert=true)
+reduced.addEventListener('change',()=>{
+ document.querySelectorAll('.ui-icon').forEach(img=>{
+  delete img.dataset.replay
+  const next=previewSrc(img.dataset.ui)
+  if(img.getAttribute('src')!==next)img.src=next
+ })
+})
+const starPrompt=el('starPrompt')
+function inviteStar(){
+ const hideKey='aniterial.hideStarPrompt',seenKey='aniterial.starPromptSeen'
+ try{if(localStorage.getItem(hideKey)==='1')return}catch{}
+ try{if(sessionStorage.getItem(seenKey)==='1')return}catch{}
+ if(typeof starPrompt.showModal!=='function')return
+ $('.star-art').insertAdjacentHTML('afterbegin',icon('star'))
+ for(const img of starPrompt.querySelectorAll('.ui-icon')){
+  img.onerror=()=>{
+   img.hidden=true
+   const still=src(img.dataset.ui,'png')
+   if(img.getAttribute('src')!==still)img.src=still
+  }
+  img.onload=()=>{img.hidden=false}
+ }
+ el('starRemember').onchange=e=>{
+  try{
+   if(e.target.checked)localStorage.setItem(hideKey,'1')
+   else localStorage.removeItem(hideKey)
+   el('starNotice').textContent=''
+  }catch{
+   e.target.checked=!e.target.checked
+   el('starNotice').textContent='浏览器未能保存这次选择，已保留原设置。'
+  }
+ }
+ starPrompt.onclose=()=>{
+  try{sessionStorage.setItem(seenKey,'1')}catch{}
+ }
+ el('starClose').onclick=el('starSkip').onclick=el('starLink').onclick=()=>starPrompt.close()
+ starPrompt.onclick=e=>{
+  if(e.target!==starPrompt)return
+  const r=starPrompt.getBoundingClientRect()
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)starPrompt.close()
+ }
+ starPrompt.showModal()
+}
+inviteStar()
+</script>
+<script src="material/gallery.js"></script>
+<script src="simple/gallery.js"></script>
+<script>
+const names=Object.keys(simpleMode?simpleIcons:gallery)
 const groups=simpleMode?[
  ['全部品牌','grid',''],['红色','#FF4769',''],['橙色','#FF8B32',''],['黄色','#FFC544',''],
  ['绿色','#22CA91',''],['蓝色','#339CFF',''],['紫色','#977AFF',''],['粉色','#ED60AD',''],['黑白灰','#818995','']
@@ -293,7 +356,7 @@ const groups=simpleMode?[
 const official=Object.fromEntries(names.map(n=>[n,simpleMode?[simpleIcons[n].slug]:gallery[n].slice(1)]))
 const meta={}
 groups.forEach((g,i)=>g[2].split(' ').filter(Boolean).forEach(word=>meta[word.match(/^[A-Za-z]+/)[0]]={group:i,word}))
-const grid=el('grid'),q=el('q'),detail=el('detail'),size=el('size'),sort=el('sort')
+const grid=el('grid'),detail=el('detail'),size=el('size')
 const batch=el('batch'), batchSize=100
 for(let i=0;i<names.length;i+=batchSize){
  batch.add(new Option((i+1)+'–'+Math.min(i+batchSize,names.length),String(1+i/batchSize)))
@@ -860,7 +923,7 @@ for(const [i,n] of names.entries()){
  if(keys[0]?.endsWith('_mobiledata'))meta[n].exact.push(normalize(keys[0].replace(/_mobiledata$/,'')))
 }
 let group=0,onlySaved=false,current='',available=names.slice(),shown=[],saved=new Set()
-try{saved=new Set(JSON.parse(localStorage[storageKey]||'[]'));document.documentElement.classList.toggle('dark',localStorage.theme==='dark')}catch{}
+try{saved=new Set(JSON.parse(localStorage[storageKey]||'[]'))}catch{}
 const title=n=>meta[n].label
 const cache=new Map()
 const recentFiles={}
@@ -921,9 +984,7 @@ function bindUiHover(node){
   if(e.pointerType==='mouse'&&!reduced.matches&&el('motion').checked)replayUi(node)
  })
 }
-const setTheme=(animate=false)=>setUiIcon(el('theme'),document.documentElement.classList.contains('dark')?'sun':'moon',animate)
-setTheme()
-el('theme').onclick=()=>{document.documentElement.classList.toggle('dark');setTheme(true);try{localStorage.theme=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
+el('theme').onclick=()=>{document.documentElement.classList.toggle('dark');setUiIcon(el('theme'),themeIcon(),true);try{localStorage.theme=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
 document.querySelectorAll('button[data-i],a[data-i],#theme,.search').forEach(bindUiHover)
 q.addEventListener('focus',()=>replayUi($('.search')))
 function inBatch(n){
@@ -1220,11 +1281,6 @@ function respectMotionPreference(){
   button.title=reduced.matches?'已按系统设置减少动态效果':''
  }
  el('repeat').lastChild.textContent=reduced.matches?'已按系统设置显示静态图':'重播动画'
- document.querySelectorAll('.ui-icon').forEach(img=>{
-  delete img.dataset.replay
-  const next=previewSrc(img.dataset.ui)
-  if(img.getAttribute('src')!==next)img.src=next
- })
  grid.querySelectorAll('img').forEach((img,i)=>{
   delete img.dataset.replay
   img.src=previewSrc(shown[i])
@@ -1233,56 +1289,17 @@ function respectMotionPreference(){
 }
 reduced.addEventListener('change',respectMotionPreference)
 respectMotionPreference()
-for(const field of [sort,batch]){
- const value=params.get(field.id)
- if([...field.options].some(o=>o.value===value))field.value=value
-}
+restoreSelection(batch)
 syncSort()
-q.value=params.get('q')||''
 render()
+libraryControls.forEach(node=>node.inert=false)
 function openRequestedIcon(){
  const requested=params.get('icon')
  if(!requested)return
  const selected=names.find(n=>official[n].includes(requested))||names.find(n=>n===requested)
  if(selected)openDetail(selected)
 }
-const starPrompt=el('starPrompt')
-function inviteStar(){
- const hideKey='aniterial.hideStarPrompt',seenKey='aniterial.starPromptSeen'
- try{if(localStorage.getItem(hideKey)==='1')return false}catch{}
- try{if(sessionStorage.getItem(seenKey)==='1')return false}catch{}
- if(typeof starPrompt.showModal!=='function')return false
- setUiIcon($('.star-art'),'star')
- for(const img of starPrompt.querySelectorAll('.ui-icon')){
-  img.onerror=()=>{
-   img.hidden=true
-   const still=src(img.dataset.ui,'png')
-   if(img.getAttribute('src')!==still)img.src=still
-  }
-  img.onload=()=>{img.hidden=false}
- }
- el('starRemember').onchange=e=>{
-  try{
-   if(e.target.checked)localStorage.setItem(hideKey,'1')
-   else localStorage.removeItem(hideKey)
-   el('starNotice').textContent=''
-  }catch{
-   e.target.checked=!e.target.checked
-   el('starNotice').textContent='浏览器未能保存这次选择，已保留原设置。'
-  }
- }
- starPrompt.onclose=()=>{
-  try{sessionStorage.setItem(seenKey,'1')}catch{}
-  openRequestedIcon()
- }
- el('starClose').onclick=el('starSkip').onclick=el('starLink').onclick=()=>starPrompt.close()
- starPrompt.onclick=e=>{
-  if(e.target!==starPrompt)return
-  const r=starPrompt.getBoundingClientRect()
-  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)starPrompt.close()
- }
- starPrompt.showModal()
- return true
-}
-if(!inviteStar())openRequestedIcon()
+// A visitor may already have dismissed the prompt while the catalogs were loading.
+if(starPrompt.open)starPrompt.addEventListener('close',openRequestedIcon,{once:true})
+else openRequestedIcon()
 </script></html>
