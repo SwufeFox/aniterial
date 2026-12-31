@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fineco" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Fineco">
+  <style>
+    .si_fineco_plate,.si_fineco_plateReplay { transform-origin:12px 12px }
+    .si_fineco_tip,.si_fineco_tipReplay { transform-origin:1.5px 8.65px }
+    @keyframes si_fineco_bounce {
+      0%,100% { transform:none }
+      16% { transform:translateY(-.32px) scale(.934,1.31) }
+      36% { transform:translateY(.2px) scale(1.063,.87) }
+      54% { transform:scale(.986,1.06) }
+      73% { transform:translateY(-.13px) scale(1.028,.95) }
+      87% { transform:scale(.993,1.02) }
+    }
+    @keyframes si_fineco_glide {
+      0%,10% { transform:translateX(0) }
+      87%,100% { transform:translateX(36px) }
+    }
+    @keyframes si_fineco_flick {
+      0%,100% { transform:none }
+      19% { transform:scale(1.55,.72) }
+      43% { transform:scale(.38,.54) }
+      70% { transform:scale(1.25,.94) }
+      86% { transform:scale(.9,1.07) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_fineco_plate,svg.si_fineco:hover .si_fineco_plateReplay { animation:si_fineco_bounce 750ms ease-in-out }
+      .si_fineco_band,svg.si_fineco:hover .si_fineco_bandReplay { animation:si_fineco_glide 800ms cubic-bezier(.33,0,.58,1) }
+      .si_fineco_tip,svg.si_fineco:hover .si_fineco_tipReplay { animation:si_fineco_flick 800ms ease-in-out }
+      svg.si_fineco:hover .si_fineco_auto { transform:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fineco_edge">
+      <rect x="1.5" y="8.65" width="21" height="6.7" rx="1.8"/>
+    </clipPath>
+  </defs>
+  <g class="si_fineco_plate si_fineco_auto">
+    <g class="si_fineco_plateReplay">
+      <g clip-path="url(#si_fineco_edge)">
+        <path fill="#0658B1" d="M1 8H23V16H1Z"/>
+        <g class="si_fineco_tip si_fineco_auto">
+          <g class="si_fineco_tipReplay">
+            <path fill="#49B6FF" d="M0 7H13L7.65 8.65C3.34 9.48 1.94 9.78 1.5 11.97L0 14Z"/>
+          </g>
+        </g>
+        <g class="si_fineco_band si_fineco_auto">
+          <g class="si_fineco_bandReplay">
+            <path fill="#49B6FF" opacity=".6" d="M-8 8H-3.6L-7.6 16H-12ZM-2.4 8H-1.2L-5.2 16H-6.4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#FFF">
+    <path d="M3.09 10.12H5.21Q5.35 10.12 5.35 10.26V10.72Q5.35 10.86 5.21 10.86H3.8V11.73H5.08Q5.22 11.73 5.22 11.87V12.32Q5.22 12.46 5.08 12.46H3.8V13.74Q3.8 13.88 3.66 13.88H3.09Q2.95 13.88 2.95 13.74V10.26Q2.95 10.12 3.09 10.12Z"/>
+    <path d="M6.12 10.12H6.7Q6.84 10.12 6.84 10.26V13.74Q6.84 13.88 6.7 13.88H6.12Q5.98 13.88 5.98 13.74V10.26Q5.98 10.12 6.12 10.12Z"/>
+    <path d="M7.66 10.12H8.16Q8.31 10.12 8.39 10.25L9.77 12.44V10.26Q9.77 10.12 9.91 10.12H10.44Q10.58 10.12 10.58 10.26V13.74Q10.58 13.88 10.44 13.88H9.94Q9.79 13.88 9.71 13.75L8.33 11.56V13.74Q8.33 13.88 8.19 13.88H7.66Q7.52 13.88 7.52 13.74V10.26Q7.52 10.12 7.66 10.12Z"/>
+    <path d="M11.36 10.12H13.53Q13.67 10.12 13.67 10.26V10.7Q13.67 10.84 13.53 10.84H12.06V11.64H13.39Q13.53 11.64 13.53 11.78V12.2Q13.53 12.34 13.39 12.34H12.06V13.16H13.55Q13.69 13.16 13.69 13.3V13.74Q13.69 13.88 13.55 13.88H11.36Q11.22 13.88 11.22 13.74V10.26Q11.22 10.12 11.36 10.12Z"/>
+    <path d="M16.95 10.28Q17.09 10.36 17.02 10.51L16.82 10.91Q16.76 11.04 16.62 10.98C16.42 10.88 16.22 10.83 15.98 10.83C15.33 10.83 14.9 11.3 14.9 12C14.9 12.7 15.33 13.17 15.98 13.17C16.22 13.17 16.45 13.11 16.65 13.01Q16.79 12.94 16.85 13.08L17.04 13.49Q17.11 13.64 16.97 13.72C16.71 13.86 16.37 13.95 15.96 13.95C14.83 13.95 14.04 13.16 14.04 12C14.04 10.84 14.83 10.05 15.96 10.05C16.36 10.05 16.7 10.14 16.95 10.28Z"/>
+    <path fill-rule="evenodd" d="M19.29 10.05C20.42 10.05 21.22 10.9 21.22 12C21.22 13.1 20.42 13.95 19.29 13.95C18.16 13.95 17.36 13.1 17.36 12C17.36 10.9 18.16 10.05 19.29 10.05ZM19.29 10.83C18.65 10.83 18.22 11.34 18.22 12C18.22 12.66 18.65 13.17 19.29 13.17C19.93 13.17 20.36 12.66 20.36 12C20.36 11.34 19.93 10.83 19.29 10.83Z"/>
+  </g>
+</svg>
