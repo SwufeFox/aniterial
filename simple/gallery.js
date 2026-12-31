@@ -989,5 +989,6 @@ const simpleIcons = {
 "si_eraser":{"title":"Eraser","slug":"eraser","hex":"EC2C40","source":"https://www.eraser.io","group":1,"jelly":"Tag"},
 "si_ericsson":{"title":"Ericsson","slug":"ericsson","hex":"0082F0","source":"https://www.ericsson.com/en/newsroom/media-kits/logo","guidelines":"https://mediabank.ericsson.net/admin/mb/?h=dbeb87a1bcb16fa379c0020bdf713872","group":5,"jelly":"Filter"},
 "si_erlang":{"title":"Erlang","slug":"erlang","hex":"A90533","source":"https://github.com/erlang/erlide_eclipse/blob/99d1d61fde8e32ef1630ca0e1b05a6822b3d6489/meta/media/erlang-logo.svg","group":1,"jelly":"Mention"},
-"si_erpnext":{"title":"ERPNext","slug":"erpnext","hex":"0089FF","source":"https://github.com/frappe/erpnext/blob/924911e74317f95a59f29e9410d4f141020a0411/erpnext/public/images/erpnext-logo.svg","group":5,"jelly":"File"}
+"si_erpnext":{"title":"ERPNext","slug":"erpnext","hex":"0089FF","source":"https://github.com/frappe/erpnext/blob/924911e74317f95a59f29e9410d4f141020a0411/erpnext/public/images/erpnext-logo.svg","group":5,"jelly":"File"},
+"si_esbuild":{"title":"esbuild","slug":"esbuild","hex":"FFCF00","source":"https://github.com/evanw/esbuild/blob/ac542f913908d7326b65eb2e01f0559ed135a40e/images/logo.svg","group":3,"jelly":"Bolt"}
 }
