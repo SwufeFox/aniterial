@@ -1564,5 +1564,6 @@ const simpleIcons = {
 "si_johndeere":{"title":"John Deere","slug":"johndeere","hex":"367C2B","source":"https://en.wikipedia.org/wiki/File:John_Deere_logo.svg","guidelines":"https://johndeere.widencollective.com/portals/arrshkzc/MyPortalFeb23,2021","group":4,"jelly":"Approval"},
 "si_joomla":{"title":"Joomla","slug":"joomla","hex":"5091CD","source":"https://docs.joomla.org/Joomla:Brand_Identity_Elements/Official_Logo","guidelines":"https://docs.joomla.org/Joomla:Brand_Identity_Elements","group":5,"jelly":"Workspace"},
 "si_joplin":{"title":"Joplin","slug":"joplin","hex":"1071D3","source":"https://github.com/laurent22/joplin/blob/45e35576bd8b1bb0ffe958309cc1ab3736cc266b/Assets/JoplinLetter.svg","group":5,"jelly":"Music"},
-"si_jordan":{"title":"Jordan","slug":"jordan","hex":"000000","source":"https://www.nike.com/jordan","group":8,"jelly":"History"}
+"si_jordan":{"title":"Jordan","slug":"jordan","hex":"000000","source":"https://www.nike.com/jordan","group":8,"jelly":"History"},
+"si_jouav":{"title":"JOUAV","slug":"jouav","hex":"E1B133","source":"https://www.jouav.com","group":3,"jelly":"Send"}
 }
