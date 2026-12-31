@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_inoreader" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_inoreader_load, .si_inoreader_replay { transform-origin: 12px 12px }
+      .si_inoreader_load, svg.si_inoreader:hover .si_inoreader_replay {
+        animation: var(--si_inoreader_motion) 800ms ease-in-out;
+      }
+      svg.si_inoreader:hover .si_inoreader_load { transform: none !important }
+      .si_inoreader_disc { --si_inoreader_motion: si_inoreader_spring }
+      .si_inoreader_aperture { --si_inoreader_motion: si_inoreader_scan }
+      .si_inoreader_rim { --si_inoreader_motion: si_inoreader_swell }
+      @keyframes si_inoreader_spring {
+        0%, 91%, 100% { transform: none }
+        15% { transform: translateY(1.1px) scale(1.065,.88) }
+        34% { transform: translateY(-.38px) scale(.947,1.048) }
+        57% { transform: translateY(.48px) scale(1.035,.949) }
+        74% { transform: translateY(-.13px) scale(.99,1.015) }
+      }
+      @keyframes si_inoreader_scan {
+        0%, 90%, 100% { transform: none }
+        12% { transform: translateY(.4px) rotate(8deg) }
+        34% { transform: translateY(-.32px) rotate(-90deg) }
+        40% { transform: translateY(.62px) rotate(-87deg) }
+        62% { transform: translateY(.86px) rotate(13deg) }
+        78% { transform: translateY(-.16px) rotate(-4deg) }
+      }
+      @keyframes si_inoreader_swell {
+        0%, 7%, 100% { transform: none }
+        23% { transform: translateY(-.85px) rotate(7deg) }
+        44% { transform: translateY(.95px) rotate(-17deg) }
+        67% { transform: translateY(-.65px) rotate(12deg) }
+        83% { transform: translateY(.21px) rotate(-4deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_inoreader_circle">
+      <circle cx="12" cy="12" r="10.4"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_inoreader_disc si_inoreader_load">
+    <g class="si_inoreader_replay">
+      <g clip-path="url(#si_inoreader_circle)">
+        <g class="si_inoreader_aperture si_inoreader_load">
+          <g class="si_inoreader_replay">
+            <path fill="#309EFA" fill-rule="evenodd" d="M0 0H24V24H0Z M12 8.88a3.12 3.12 0 1 0 6.24 0a3.12 3.12 0 1 0-6.24 0Z"/>
+          </g>
+        </g>
+        <g class="si_inoreader_rim si_inoreader_load">
+          <g class="si_inoreader_replay">
+            <path fill="#1068F5" d="M-2 10Q12 28.6 26 10V27H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
