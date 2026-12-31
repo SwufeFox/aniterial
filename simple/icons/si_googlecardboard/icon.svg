@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googlecardboard" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_googlecardboard_shell { transform-origin:12px 12px; --si_googlecardboard_action:si_googlecardboard_snap }
+    .si_googlecardboard_lip { transform-origin:12px 5.5px; --si_googlecardboard_action:si_googlecardboard_fold }
+    .si_googlecardboard_lenses { transform-origin:12px 12.5px; --si_googlecardboard_action:si_googlecardboard_focus }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_googlecardboard_load, svg.si_googlecardboard:hover .si_googlecardboard_replay {
+        animation:var(--si_googlecardboard_action) 800ms cubic-bezier(.34,0,.24,1);
+      }
+      svg.si_googlecardboard:hover .si_googlecardboard_load { transform:none !important }
+    }
+    @keyframes si_googlecardboard_snap {
+      0%,94%,100% { transform:none }
+      11% { transform:translateY(.72px) scale(1.035,.91) }
+      31% { transform:translateY(-1.05px) scale(.97,1.07) }
+      52% { transform:translateY(.65px) scale(1.05,.9) }
+      70% { transform:translateY(-.3px) scale(.99,1.04) }
+      82% { transform:translateY(.08px) scale(1.006,.99) }
+    }
+    @keyframes si_googlecardboard_fold {
+      0%,7%,87%,100% { transform:none }
+      17% { transform:scale(.73,.03) }
+      29% { transform:scale(.91,-1.14) }
+      36% { transform:scale(.89,-1.05) }
+      44% { transform:scale(.73,.03) }
+      52% { transform:scale(1,1.2) }
+      65% { transform:scale(.97,.8) }
+      76% { transform:scale(1,1.05) }
+    }
+    @keyframes si_googlecardboard_focus {
+      0%,16%,100% { transform:none }
+      34% { transform:scale(1.1) }
+      53% { transform:scale(.73) }
+      69% { transform:scale(1.16) }
+      82% { transform:scale(.94) }
+      92% { transform:scale(1.025) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googlecardboard_shell si_googlecardboard_load">
+    <g class="si_googlecardboard_shell si_googlecardboard_replay">
+      <path fill="#FF6331" d="M4.35 5.25H19.65C21.23 5.25 22.5 6.52 22.5 8.1V15.9C22.5 17.48 21.23 18.75 19.65 18.75H16C15.02 18.75 14.13 18.2 13.69 17.33L12.72 15.43C12.42 14.84 11.58 14.84 11.28 15.43L10.31 17.33C9.87 18.2 8.98 18.75 8 18.75H4.35C2.77 18.75 1.5 17.48 1.5 15.9V8.1C1.5 6.52 2.77 5.25 4.35 5.25Z"/>
+      <g class="si_googlecardboard_lip si_googlecardboard_load">
+        <g class="si_googlecardboard_lip si_googlecardboard_replay">
+          <path fill="#E84B10" d="M4.35 5.25H19.65C20.82 5.25 21.83 5.95 22.26 6.96C21.98 7.51 21.47 7.78 20.6 7.78H3.4C2.53 7.78 2.02 7.51 1.74 6.96C2.17 5.95 3.18 5.25 4.35 5.25Z"/>
+        </g>
+      </g>
+      <g class="si_googlecardboard_lenses si_googlecardboard_load">
+        <g class="si_googlecardboard_lenses si_googlecardboard_replay" fill="#FFF">
+          <circle cx="7.25" cy="12.5" r="2.1"/>
+          <circle cx="16.75" cy="12.5" r="2.1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
