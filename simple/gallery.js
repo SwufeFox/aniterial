@@ -1237,5 +1237,6 @@ const simpleIcons = {
 "si_gogdotcom":{"title":"GOG.com","slug":"gogdotcom","hex":"86328A","source":"https://www.cdprojekt.com/en/media/logotypes/","group":7,"jelly":"Code"},
 "si_gojek":{"title":"Gojek","slug":"gojek","hex":"00AA13","source":"https://gojek.com","guidelines":"https://gojek.design","group":4,"jelly":"Status"},
 "si_goland":{"title":"GoLand","slug":"goland","hex":"000000","source":"https://www.jetbrains.com/company/brand/#logos-and-icons-jetbrains-logos","guidelines":"https://www.jetbrains.com/company/brand/#brand-guidelines","group":8,"jelly":"Prompt"},
-"si_goldmansachs":{"title":"Goldman Sachs","slug":"goldmansachs","hex":"7399C6","source":"https://design.gs.com/brand/goldman-sachs-logo","guidelines":"https://design.gs.com/brand/goldman-sachs-logo","group":5,"jelly":"Knowledge"}
+"si_goldmansachs":{"title":"Goldman Sachs","slug":"goldmansachs","hex":"7399C6","source":"https://design.gs.com/brand/goldman-sachs-logo","guidelines":"https://design.gs.com/brand/goldman-sachs-logo","group":5,"jelly":"Knowledge"},
+"si_goodreads":{"title":"Goodreads","slug":"goodreads","hex":"1E1914","source":"https://www.goodreads.com/about/press","group":8,"jelly":"Edit"}
 }
