@@ -1137,5 +1137,6 @@ const simpleIcons = {
 "si_frappe":{"title":"Frappe","slug":"frappe","hex":"0089FF","source":"https://github.com/frappe/frappe/blob/1331fa6f721122805d15894fa3bd9eb90dccdca2/frappe/public/images/frappe-framework-logo.svg","group":5,"jelly":"Filter"},
 "si_fraunhofergesellschaft":{"title":"Fraunhofer-Gesellschaft","slug":"fraunhofergesellschaft","hex":"179C7D","source":"https://www.fraunhofer.de","group":4,"jelly":"Activity"},
 "si_freebsd":{"title":"FreeBSD","slug":"freebsd","hex":"AB2B28","source":"https://www.freebsdfoundation.org/about/project/","group":1,"jelly":"Terminal"},
-"si_freecad":{"title":"FreeCAD","slug":"freecad","hex":"418FDE","source":"https://fpa.freecad.org/handbook/process/logo.html","guidelines":"https://fpa.freecad.org/handbook/process/logo.html","group":5,"jelly":"Tools"}
+"si_freecad":{"title":"FreeCAD","slug":"freecad","hex":"418FDE","source":"https://fpa.freecad.org/handbook/process/logo.html","guidelines":"https://fpa.freecad.org/handbook/process/logo.html","group":5,"jelly":"Tools"},
+"si_freecodecamp":{"title":"freeCodeCamp","slug":"freecodecamp","hex":"0A0A23","source":"https://design-style-guide.freecodecamp.org","guidelines":"https://design-style-guide.freecodecamp.org","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Flame"}
 }
