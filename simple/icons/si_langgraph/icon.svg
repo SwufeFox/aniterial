@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_langgraph" width="128" height="128" viewBox="0 0 24 24" fill="#6BBFFF">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_langgraph_start, svg.si_langgraph:hover .si_langgraph_replay {
+        transform-origin: 0 0;
+        animation: si_langgraph_relay 400ms cubic-bezier(.38,0,.26,1) var(--si_langgraph_delay);
+      }
+      .si_langgraph_wash, svg.si_langgraph:hover .si_langgraph_echo {
+        transform-origin: 0 0;
+        animation: si_langgraph_wave 440ms ease-in-out var(--si_langgraph_delay);
+      }
+      svg.si_langgraph:hover .si_langgraph_start, svg.si_langgraph:hover .si_langgraph_wash {
+        transform: none !important;
+        fill: #6BBFFF !important;
+      }
+      @keyframes si_langgraph_relay {
+        0%, 100% { transform: none; fill: #6BBFFF }
+        15% { transform: translate(.1px,-.68px) rotate(-8deg) scale(1.09,.78); fill: #8EDAFF }
+        33% { transform: translate(.84px,-.22px) rotate(7deg) scale(1.22,.96); fill: #ACEDFF }
+        52% { transform: translate(-.48px,.24px) rotate(-4deg) scale(.87,1.13); fill: #79CFFF }
+        71% { transform: translate(.18px,-.09px) rotate(2deg) scale(1.06,.96); fill: #6BBFFF }
+        87% { transform: translate(-.06px,.03px) scale(.98,1.02) }
+      }
+      @keyframes si_langgraph_wave {
+        0%, 100% { transform: none }
+        14% { transform: rotate(-25deg) }
+        38% { transform: rotate(25deg) }
+        58% { transform: rotate(-11deg) }
+        76% { transform: rotate(5deg) }
+        89% { transform: rotate(-2deg) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_langgraph_node" d="M0 .5V3.74C0 4.08-.3 4.35-.65 4.301A4.35 4.35 0 1 1 4.301-.65C4.35-.3 4.08 0 3.74 0H.5Q0 0 0 .5Z"/>
+    <path id="si_langgraph_crescent" fill="#2389EF" d="M-2.61 3.48A4.35 4.35 0 1 1 3.48-2.61A4.35 4.35 0 0 0-2.61 3.48Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent" pointer-events="all"/>
+  <g transform="translate(5.9 5.9)" style="--si_langgraph_delay:0ms">
+    <g class="si_langgraph_start">
+      <g class="si_langgraph_replay">
+        <use href="#si_langgraph_node"/>
+        <g class="si_langgraph_wash">
+          <g class="si_langgraph_echo"><use href="#si_langgraph_crescent"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(18.1 5.9) rotate(90)" style="--si_langgraph_delay:120ms">
+    <g class="si_langgraph_start">
+      <g class="si_langgraph_replay">
+        <use href="#si_langgraph_node"/>
+        <g class="si_langgraph_wash">
+          <g class="si_langgraph_echo"><use href="#si_langgraph_crescent"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(18.1 18.1) rotate(180)" style="--si_langgraph_delay:240ms">
+    <g class="si_langgraph_start">
+      <g class="si_langgraph_replay">
+        <use href="#si_langgraph_node"/>
+        <g class="si_langgraph_wash">
+          <g class="si_langgraph_echo"><use href="#si_langgraph_crescent"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(5.9 18.1) rotate(270)" style="--si_langgraph_delay:360ms">
+    <g class="si_langgraph_start">
+      <g class="si_langgraph_replay">
+        <use href="#si_langgraph_node"/>
+        <g class="si_langgraph_wash">
+          <g class="si_langgraph_echo"><use href="#si_langgraph_crescent"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

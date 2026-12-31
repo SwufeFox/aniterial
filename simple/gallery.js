@@ -1685,5 +1685,6 @@ const simpleIcons = {
 "si_lamborghini":{"title":"Lamborghini","slug":"lamborghini","hex":"B6A272","source":"https://www.lamborghini.com","group":3,"jelly":"Medal"},
 "si_langchain":{"title":"LangChain","slug":"langchain","hex":"7FC8FF","source":"https://www.langchain.com/langchain","group":5,"jelly":"Link"},
 "si_langchaincorporate":{"title":"LangChain Corporate","slug":"langchaincorporate","hex":"7FC8FF","source":"https://www.langchain.com","group":5,"jelly":"Sprout"},
-"si_langflow":{"title":"Langflow","slug":"langflow","hex":"000000","source":"https://github.com/langflow-ai/langflow/blob/a5f5f3e3e30ee1740b696e3ad1823287ba27870c/docs/static/img/langflow-icon-black-transparent.svg","group":8,"jelly":"Workflow"}
+"si_langflow":{"title":"Langflow","slug":"langflow","hex":"000000","source":"https://github.com/langflow-ai/langflow/blob/a5f5f3e3e30ee1740b696e3ad1823287ba27870c/docs/static/img/langflow-icon-black-transparent.svg","group":8,"jelly":"Workflow"},
+"si_langgraph":{"title":"LangGraph","slug":"langgraph","hex":"7FC8FF","source":"https://www.langchain.com/langgraph","group":5,"jelly":"Group"}
 }
