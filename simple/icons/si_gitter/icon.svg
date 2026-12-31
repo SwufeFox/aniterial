@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gitter" width="128" height="128" viewBox="0 0 24 24" fill="#E30D5B" role="img" aria-label="Gitter">
+  <style>
+    @keyframes si_gitter_wave {
+      0%,100% { transform: none }
+      13% { transform: scale(1.06,.8) }
+      31% { transform: scale(.94,1.19) }
+      51% { transform: scale(1.09,.68) }
+      70% { transform: scale(.97,1.08) }
+      85% { transform: scale(1.02,.95) }
+    }
+    @keyframes si_gitter_flash {
+      0%,22%,62%,100% { fill: #E30D5B }
+      39% { fill: #FF9391 }
+      78% { fill: #FF517B }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gitter_echo { transform-origin: inherit }
+      .si_gitter_bar, svg.si_gitter:hover .si_gitter_echo {
+        animation: si_gitter_wave 560ms cubic-bezier(.36,0,.32,1) var(--si_gitter_delay),
+                   si_gitter_flash 560ms ease-in-out var(--si_gitter_delay);
+      }
+      svg.si_gitter:hover .si_gitter_bar {
+        transform: none !important;
+        fill: #E30D5B !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gitter_bar" style="transform-origin:4.5px 4.6px;--si_gitter_delay:0ms">
+    <g class="si_gitter_echo">
+      <path fill="#FF4069" d="M2.9 13V3.2a1.6 1.6 0 0 1 3.2 0V13Z"/>
+      <path d="M2.9 12.6h3.2v.4a1.6 1.6 0 0 1-3.2 0Z"/>
+    </g>
+  </g>
+  <g class="si_gitter_bar" style="transform-origin:9.5px 19.4px;--si_gitter_delay:80ms">
+    <g class="si_gitter_echo">
+      <path fill="#FF4069" d="M7.9 20.8V6.6a1.6 1.6 0 0 1 3.2 0v14.2Z"/>
+      <path d="M7.9 20.4h3.2v.4a1.6 1.6 0 0 1-3.2 0Z"/>
+    </g>
+  </g>
+  <g class="si_gitter_bar" style="transform-origin:14.5px 19.4px;--si_gitter_delay:160ms">
+    <g class="si_gitter_echo">
+      <path fill="#FF4069" d="M12.9 20.8V6.6a1.6 1.6 0 0 1 3.2 0v14.2Z"/>
+      <path d="M12.9 20.4h3.2v.4a1.6 1.6 0 0 1-3.2 0Z"/>
+    </g>
+  </g>
+  <g class="si_gitter_bar" style="transform-origin:19.5px 8px;--si_gitter_delay:240ms">
+    <g class="si_gitter_echo">
+      <path fill="#FF4069" d="M17.9 13V6.6a1.6 1.6 0 0 1 3.2 0V13Z"/>
+      <path d="M17.9 12.6h3.2v.4a1.6 1.6 0 0 1-3.2 0Z"/>
+    </g>
+  </g>
+</svg>
