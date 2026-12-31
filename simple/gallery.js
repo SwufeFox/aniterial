@@ -1141,5 +1141,6 @@ const simpleIcons = {
 "si_freecodecamp":{"title":"freeCodeCamp","slug":"freecodecamp","hex":"0A0A23","source":"https://design-style-guide.freecodecamp.org","guidelines":"https://design-style-guide.freecodecamp.org","license":{"type":"CC-BY-SA-4.0"},"group":8,"jelly":"Flame"},
 "si_freedesktopdotorg":{"title":"freedesktop.org","slug":"freedesktopdotorg","hex":"3B80AE","source":"https://commons.wikimedia.org/wiki/File:Freedesktop-logo.svg","license":{"type":"GPL-2.0-or-later"},"group":5,"jelly":"Workflow"},
 "si_freelancer":{"title":"Freelancer","slug":"freelancer","hex":"29B2FE","source":"https://www.freelancer.com","group":5,"jelly":"Share"},
-"si_freelancermap":{"title":"freelancermap","slug":"freelancermap","hex":"00CFD6","source":"https://freelancermap.de","group":5,"jelly":"Link"}
+"si_freelancermap":{"title":"freelancermap","slug":"freelancermap","hex":"00CFD6","source":"https://freelancermap.de","group":5,"jelly":"Link"},
+"si_freenas":{"title":"FreeNAS","slug":"freenas","hex":"343434","source":"https://github.com/freenas/webui/blob/fd668f4c5920fe864fd98fa98e20fd333336c609/src/assets/images/logo.svg","group":8,"jelly":"Database"}
 }

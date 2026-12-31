@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_freenas" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_freenas_cap, svg.si_freenas:hover .si_freenas_cap > g {
+        transform-origin: 12px 7.2px;
+        animation: si_freenas_press 660ms ease-in-out;
+      }
+      .si_freenas_drive, svg.si_freenas:hover .si_freenas_drive > g {
+        transform-origin: 12px 10.4px;
+        animation: si_freenas_write 440ms ease-in-out var(--si_freenas_delay);
+      }
+      .si_freenas_led, svg.si_freenas:hover .si_freenas_led > g {
+        transform-origin: 16.9px 10px;
+        animation: si_freenas_scan 460ms ease-in-out calc(var(--si_freenas_delay) + 30ms);
+      }
+      svg.si_freenas:hover :is(.si_freenas_cap,.si_freenas_drive,.si_freenas_led) {
+        transform: none !important;
+      }
+      svg.si_freenas:hover .si_freenas_led { fill: #65e6ff !important }
+      @keyframes si_freenas_press {
+        0%, 100% { transform: none }
+        16% { transform: scale(1.08,.69) }
+        36% { transform: translateY(-.55px) scale(.935,1.045) }
+        57% { transform: scale(1.04,.91) }
+        76% { transform: translateY(-.14px) scale(.985,1.018) }
+      }
+      @keyframes si_freenas_write {
+        0%, 100% { transform: none }
+        24% { transform: scale(1.085,.78) }
+        49% { transform: scale(.96,1.055) }
+        72% { transform: scale(1.025,.95) }
+        87% { transform: scale(.995,1.012) }
+      }
+      @keyframes si_freenas_scan {
+        0%, 100% { transform: none; fill: #65e6ff }
+        12% { transform: translateX(.35px) scale(.78,1); fill: #bef7ff }
+        42% { transform: translateX(-10.1px) scale(1.18,.92); fill: #edffff }
+        69% { transform: translateX(.42px) scale(.82,1.12); fill: #a2fbff }
+        83% { transform: translateX(-.4px) scale(1.09,.94); fill: #e5fcff }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_freenas_cap">
+    <g><ellipse cx="12" cy="4.35" rx="10" ry="2.85" fill="#219bff"/></g>
+  </g>
+  <g fill="#5367aa">
+    <g class="si_freenas_drive" style="--si_freenas_delay:50ms">
+      <g>
+        <path d="M2 7.24Q2 6.48 2.66 6.84C4.85 8.03 8.15 8.65 12 8.65S19.15 8.03 21.34 6.84Q22 6.48 22 7.24V9.18C22 10.96 17.56 12.18 12 12.18S2 10.96 2 9.18Z"/>
+        <g class="si_freenas_led" fill="#65e6ff">
+          <g><rect x="15.35" y="9.25" width="3.1" height="1.5" rx=".75"/></g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(0 5.1)" style="--si_freenas_delay:180ms">
+      <g class="si_freenas_drive">
+        <g>
+          <path d="M2 7.24Q2 6.48 2.66 6.84C4.85 8.03 8.15 8.65 12 8.65S19.15 8.03 21.34 6.84Q22 6.48 22 7.24V9.18C22 10.96 17.56 12.18 12 12.18S2 10.96 2 9.18Z"/>
+          <g class="si_freenas_led" fill="#65e6ff">
+            <g><rect x="15.35" y="9.25" width="3.1" height="1.5" rx=".75"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(0 10.2)" style="--si_freenas_delay:310ms">
+      <g class="si_freenas_drive">
+        <g>
+          <path d="M2 7.24Q2 6.48 2.66 6.84C4.85 8.03 8.15 8.65 12 8.65S19.15 8.03 21.34 6.84Q22 6.48 22 7.24V9.18C22 10.96 17.56 12.18 12 12.18S2 10.96 2 9.18Z"/>
+          <g class="si_freenas_led" fill="#65e6ff">
+            <g><rect x="15.35" y="9.25" width="3.1" height="1.5" rx=".75"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
