@@ -1635,5 +1635,6 @@ const simpleIcons = {
 "si_kingstontechnology":{"title":"Kingston Technology","slug":"kingstontechnology","hex":"000000","source":"https://www.kingston.com","aliases":{"aka":["Kingston"]},"group":8,"jelly":"Memory"},
 "si_kinopoisk":{"title":"Kinopoisk","slug":"kinopoisk","hex":"FF5500","source":"https://www.kinopoisk.ru/special/branding","guidelines":"https://www.kinopoisk.ru/special/branding","aliases":{"loc":{"ru-RU":"КиноПоиск"}},"group":2,"jelly":"Flame"},
 "si_kinsta":{"title":"Kinsta","slug":"kinsta","hex":"5333ED","source":"https://kinsta.com/press","group":5,"jelly":"Code"},
-"si_kirby":{"title":"Kirby","slug":"kirby","hex":"000000","source":"https://getkirby.com/press","group":8,"jelly":"Gem"}
+"si_kirby":{"title":"Kirby","slug":"kirby","hex":"000000","source":"https://getkirby.com/press","group":8,"jelly":"Gem"},
+"si_kit":{"title":"Kit","slug":"kit","hex":"000000","source":"https://kit.co","group":8,"jelly":"Columns"}
 }

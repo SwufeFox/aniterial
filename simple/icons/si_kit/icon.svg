@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kit" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_kit_write {
+        from { stroke-dashoffset: 1.05; opacity: 0 }
+        8% { opacity: 1 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_kit_land {
+        0%, 100% { transform: none }
+        17% { transform: scale(1.08,.8) }
+        45% { transform: translateY(-.75px) scale(.94,1.14) }
+        70% { transform: scale(1.03,.93) }
+        86% { transform: scale(.99,1.025) }
+      }
+      @keyframes si_kit_cross {
+        0%, 100% { transform: none }
+        29% { transform: rotate(-12deg) scaleX(1.12) }
+        51% { transform: rotate(8deg) scaleX(.96) }
+        72% { transform: rotate(-4deg) scaleX(1.03) }
+        88% { transform: rotate(1.5deg) }
+      }
+      .si_kit .si_kit_pen, svg.si_kit:hover .si_kit_pen > path {
+        stroke-dasharray: 1.04 3;
+        animation: si_kit_write var(--si_kit_span) var(--si_kit_start) cubic-bezier(.32,0,.48,1) backwards;
+      }
+      .si_kit .si_kit_letter, svg.si_kit:hover .si_kit_letter > g {
+        transform-origin: var(--si_kit_axis) 14.9px;
+        animation: si_kit_land 300ms var(--si_kit_beat) ease-in-out;
+      }
+      .si_kit .si_kit_bar, svg.si_kit:hover .si_kit_bar > g {
+        transform-origin: 18.95px 9.1px;
+        animation: si_kit_cross 330ms 470ms ease-in-out;
+      }
+      svg.si_kit:hover .si_kit_letter, svg.si_kit:hover .si_kit_bar { transform: none !important }
+      svg.si_kit:hover .si_kit_pen { opacity: 1 !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#6165DB" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_kit_letter" style="--si_kit_axis:5.05px; --si_kit_beat:246ms">
+      <g>
+        <g class="si_kit_pen" style="--si_kit_start:0ms; --si_kit_span:106ms">
+          <path pathLength="1" d="M2.15 9.1V14.9"/>
+        </g>
+        <g class="si_kit_pen" stroke="#876AF0" style="--si_kit_start:99ms; --si_kit_span:126ms">
+          <path pathLength="1" d="M2.15 14.9 7.95 9.1"/>
+        </g>
+        <g class="si_kit_pen" stroke="#876AF0" style="--si_kit_start:189ms; --si_kit_span:72ms">
+          <path pathLength="1" d="M5.05 12 7.95 14.9"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_kit_letter" style="--si_kit_axis:12.3px; --si_kit_beat:348ms">
+      <g>
+        <g class="si_kit_pen" style="--si_kit_start:255ms; --si_kit_span:105ms">
+          <path pathLength="1" d="M12.3 9.1V14.9"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_kit_letter" style="--si_kit_axis:18.95px; --si_kit_beat:445ms">
+      <g>
+        <g class="si_kit_pen" style="--si_kit_start:353ms; --si_kit_span:105ms">
+          <path pathLength="1" d="M18.95 9.1V14.9"/>
+        </g>
+        <g class="si_kit_bar">
+          <g>
+            <g class="si_kit_pen" stroke="#876AF0" style="--si_kit_start:452ms; --si_kit_span:118ms">
+              <path pathLength="1" d="M16.05 9.1H21.85"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
