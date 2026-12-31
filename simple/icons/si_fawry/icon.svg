@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fawry" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_fawry_coin {
+      0% { transform: rotate(-8deg) scale(.93,.96) }
+      16% { transform: rotate(-12deg) scale(1.03,.86) }
+      43% { transform: rotate(4deg) scale(.96,1.055) }
+      64% { transform: rotate(-2deg) scale(1.025,.975) }
+      82% { transform: rotate(.6deg) scale(.994,1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_fawry_send {
+      0% { transform: translate(-5px,3.7px) rotate(16deg) scale(.88) }
+      16% { transform: translate(-7.2px,4.9px) rotate(24deg) scale(.74,.89) }
+      45% { transform: translate(.78px,-.7px) rotate(-4deg) scale(1.07,.97) }
+      63% { transform: translate(-.46px,.38px) rotate(2deg) scale(.97,1.03) }
+      82% { transform: translate(.08px,-.08px) rotate(-.5deg) scale(1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_fawry_tail {
+      0%,24% { transform: translate(1.55px,-3.8px) rotate(-18deg) }
+      45% { transform: translate(1.95px,-4.8px) rotate(-24deg) }
+      64% { transform: translate(-.39px,.39px) rotate(3deg) }
+      81% { transform: translate(.17px,-.22px) rotate(-1.5deg) }
+      100% { transform: none }
+    }
+    .si_fawry_coin,.si_fawry_coin > g { transform-origin: 12px 12px }
+    .si_fawry_send,.si_fawry_send > g { transform-origin: 16.4px 11.3px }
+    .si_fawry_tail,.si_fawry_tail > g { transform-origin: 18px 9.65px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fawry_coin,svg.si_fawry:hover .si_fawry_coin > g { animation: si_fawry_coin 740ms ease-in-out }
+      .si_fawry_send,svg.si_fawry:hover .si_fawry_send > g { animation: si_fawry_send 760ms cubic-bezier(.42,0,.23,1) }
+      .si_fawry_tail,svg.si_fawry:hover .si_fawry_tail > g { animation: si_fawry_tail 800ms ease-in-out }
+      svg.si_fawry:hover .si_fawry_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_fawry_cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <g class="si_fawry_send si_fawry_load" fill="black">
+        <g>
+          <path d="M.5 17.3C3.38 18 6.18 18.3 11.28 13.8Q11.55 13.57 11.31 13.32L10.48 12.49Q9.89 11.87 10.76 11.75L15.96 11.29Q16.65 11.22 16.56 11.93L15.95 17.2Q15.83 18.08 15.18 17.46L14.42 16.68Q14.17 16.42 13.89 16.66C9.48 20.38 6.28 21.26 .5 21.67Z"/>
+        </g>
+      </g>
+      <g class="si_fawry_tail si_fawry_load" fill="black">
+        <g>
+          <path d="M17.42 .6C18.67 3.42 17.83 5.78 15.42 9.08Q14.84 9.99 15.88 9.9L17.65 9.74Q18.11 9.69 18.06 10.14L17.88 11.6Q17.79 12.66 18.57 11.84C20.99 8.59 21.53 6.26 21.93 .6Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_fawry_coin si_fawry_load">
+    <g>
+      <g mask="url(#si_fawry_cut)">
+        <circle cx="12" cy="12" r="10.45" fill="#ffc91a"/>
+        <circle cx="12" cy="12" r="8.2" fill="#ff9916"/>
+      </g>
+    </g>
+  </g>
+</svg>
