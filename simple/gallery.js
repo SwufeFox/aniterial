@@ -1399,5 +1399,6 @@ const simpleIcons = {
 "si_homeassistantcommunitystore":{"title":"Home Assistant Community Store","slug":"homeassistantcommunitystore","hex":"41BDF5","source":"https://hacs.xyz","group":5,"jelly":"Table"},
 "si_homeadvisor":{"title":"HomeAdvisor","slug":"homeadvisor","hex":"F68315","source":"https://www.homeadvisor.com","group":2,"jelly":"Folder"},
 "si_homebrew":{"title":"Homebrew","slug":"homebrew","hex":"FBB040","source":"https://github.com/Homebrew/brew.sh/blob/2e576aaca83e62dda41a188597bb4bd20e75e385/assets/img/homebrew.svg","group":2,"jelly":"Archive"},
-"si_homebridge":{"title":"Homebridge","slug":"homebridge","hex":"491F59","source":"https://github.com/homebridge/branding/blob/6ef3a1685e79f79a2ecdcc83824e53775ec0475d/logos/homebridge-silhouette-round-black.svg","group":6,"jelly":"Prompt"}
+"si_homebridge":{"title":"Homebridge","slug":"homebridge","hex":"491F59","source":"https://github.com/homebridge/branding/blob/6ef3a1685e79f79a2ecdcc83824e53775ec0475d/logos/homebridge-silhouette-round-black.svg","group":6,"jelly":"Prompt"},
+"si_homepage":{"title":"Homepage","slug":"homepage","hex":"009BD5","source":"https://github.com/gethomepage/homepage/blob/e56dccc7f17144a53b97a315c2e4f622fa07e58d/public/safari-pinned-tab.svg","group":5,"jelly":"File"}
 }

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_homepage" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_homepage_paper {
+      0%,100% { transform: none }
+      8% { transform: skewX(-1deg) scale(.995,1.017) }
+      36% { transform: skewX(4deg) scale(1.04,.83) }
+      60% { transform: skewX(-1.6deg) scale(.978,1.038) }
+      74% { transform: skewX(.7deg) scale(1.01,.974) }
+      88% { transform: skewX(-.25deg) scale(.997,1.007) }
+    }
+    @keyframes si_homepage_fold {
+      0%,8%,60%,100% { transform: scaleY(1) }
+      36% { transform: scaleY(-1) }
+      74% { transform: scaleY(.91) }
+      88% { transform: scaleY(1.02) }
+    }
+    @keyframes si_homepage_side {
+      0%,48%,100% { fill: #138ff1 }
+      22% { fill: #87ccff }
+    }
+    @keyframes si_homepage_curl {
+      0%,12%,100% { transform: none }
+      24% { transform: skewX(3deg) scaleY(1.08) }
+      43% { transform: skewX(-12deg) scaleY(.55) }
+      64% { transform: skewX(4deg) scaleY(1.22) }
+      80% { transform: skewX(-2deg) scaleY(.91) }
+      91% { transform: skewX(.7deg) scaleY(1.04) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_homepage_sheet, .si_homepage_sheet > g { transform-origin: 10.4px 1.5px }
+      .si_homepage_flap, .si_homepage_flap > g { transform-origin: 10.4px 14px }
+      .si_homepage_tab, .si_homepage_tab > g { transform-origin: 18.9px 1.5px }
+      .si_homepage_sheet, svg.si_homepage:hover .si_homepage_sheet > g {
+        animation: si_homepage_paper .75s ease-in-out
+      }
+      .si_homepage_flap, svg.si_homepage:hover .si_homepage_flap > g {
+        animation: si_homepage_fold .75s cubic-bezier(.45,0,.55,1), si_homepage_side .75s steps(1,end)
+      }
+      .si_homepage_tab, svg.si_homepage:hover .si_homepage_tab > g {
+        animation: si_homepage_curl .8s ease-in-out
+      }
+      svg.si_homepage:hover .si_homepage_tab,
+      svg.si_homepage:hover .si_homepage_sheet,
+      svg.si_homepage:hover .si_homepage_flap { transform: none !important }
+      svg.si_homepage:hover .si_homepage_flap { fill: #138ff1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_homepage_tab" fill="#87ccff">
+    <g>
+      <path d="M15 1.5H19.5C21.12 1.5 22.1 2.51 22.1 4.15V8.38Q22.1 9.65 20.83 9.65H15Z"/>
+    </g>
+  </g>
+  <g class="si_homepage_sheet" fill="#138ff1">
+    <g>
+      <path d="M1.9 14.35V4.48C1.9 2.58 2.98 1.5 4.88 1.5H16.72C18.08 1.5 18.9 2.32 18.9 3.68V14.35Z"/>
+      <g class="si_homepage_flap">
+        <g>
+          <path d="M1.9 13.65H18.9V21.64C18.9 22.32 18.13 22.63 17.63 22.18L11.02 15.92Q10.4 15.34 9.76 15.92L7.62 17.83V16.29Q7.62 15.78 7.11 15.78H5.36Q4.85 15.78 4.85 16.29V20.52L3.16 22.18C2.67 22.64 1.9 22.32 1.9 21.64Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
