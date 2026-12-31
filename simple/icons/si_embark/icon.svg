@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_embark" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_embark_arc { --si_embark_motion: si_embark_lift; transform-origin: 4.35px 16.1px }
+    .si_embark_pad { --si_embark_motion: si_embark_recoil; transform-origin: 12px 20.1px }
+    .si_embark_gold { --si_embark_motion: si_embark_thrust; transform-origin: 4.35px 20.1px }
+    .si_embark_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_embark_load, svg.si_embark:hover .si_embark_replay {
+        animation: var(--si_embark_motion) 800ms cubic-bezier(.34,0,.28,1)
+      }
+      svg.si_embark:hover .si_embark_load { transform: none !important }
+    }
+    @keyframes si_embark_lift {
+      0%, 94%, 100% { transform: none }
+      22% { transform: translate(-.7px,.37px) scale(1.055,.69); animation-timing-function: cubic-bezier(.56,0,.78,.62) }
+      43% { transform: translate(1.15px,-1.15px) scale(.973,.977); animation-timing-function: ease-out }
+      51% { transform: translate(1.65px,-2.62px) scale(.92,.855) }
+      69% { transform: translate(-.32px,.28px) scale(1.032,.965) }
+      82% { transform: translate(.14px,-.31px) scale(.989,1.008) }
+    }
+    @keyframes si_embark_recoil {
+      0%, 13%, 100% { transform: none }
+      28% { transform: translateY(.35px) scale(1.027,.92) }
+      46% { transform: translateY(.98px) scale(1.115,.79) }
+      60% { transform: translateY(-.16px) scale(.967,1.027) }
+      74% { transform: translateY(.22px) scale(1.032,.953) }
+      88% { transform: translateY(-.065px) scale(.991,1.012) }
+    }
+    @keyframes si_embark_thrust {
+      0%, 7%, 100% { transform: none }
+      24% { transform: scaleX(.77) }
+      43% { transform: scaleX(1.75) }
+      58% { transform: scaleX(.88) }
+      72% { transform: scaleX(1.12) }
+      86% { transform: scaleX(.966) }
+    }
+  </style>
+  <g class="si_embark_arc si_embark_load">
+    <g class="si_embark_replay">
+      <path fill="#1378F8" d="M4.35 11.42Q4.35 10.56 5.25 10.48C9.84 10.11 13.49 6.92 13.94 2.62Q14.03 1.75 14.89 1.75H18.68Q19.72 1.75 19.65 2.78C19.58 3.78 19.42 4.74 19.15 5.66C17.5 11.41 12.1 15.71 5.38 16.1Q4.35 16.16 4.35 15.14Z"/>
+      <path fill="#53C5FF" d="M15.5 1.75H18.68Q19.72 1.75 19.65 2.78C19.58 3.78 19.42 4.74 19.15 5.66C17.24 5.23 15.76 3.76 15.5 1.75Z"/>
+    </g>
+  </g>
+  <g class="si_embark_pad si_embark_load">
+    <g class="si_embark_replay">
+      <rect x="5.75" y="18" width="13.9" height="4.2" rx="1.32" fill="#7858ED"/>
+      <g class="si_embark_gold si_embark_load">
+        <g class="si_embark_replay">
+          <rect x="4.35" y="18" width="5.22" height="4.2" rx="1.32" fill="#FFBC36"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
