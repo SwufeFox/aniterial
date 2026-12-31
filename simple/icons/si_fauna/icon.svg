@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fauna" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_fauna_flight {
+      0%,100% { transform: none }
+      12% { transform: translate(-.22px,.49px) scale(1.015,.93) }
+      29% { transform: translate(.49px,-.59px) scale(.99,1.008) }
+      40% { transform: translate(.35px,-.3px) scale(1.01,.975) }
+      51% { transform: translate(.72px,-.68px) scale(.992,1.01) }
+      61% { transform: translate(.39px,-.36px) scale(1.01,.98) }
+      73% { transform: translate(.5px,-.6px) }
+      89% { transform: translate(-.08px,.15px) scale(1.005,.99) }
+    }
+    @keyframes si_fauna_sweep {
+      0%,100% { transform: none }
+      10%,31%,52% { transform: rotate(5deg) scale(.99,.93) }
+      21%,42% { transform: rotate(-16deg) scale(.88,.76) }
+      63% { transform: rotate(-12deg) scale(.91,.81) }
+      75% { transform: rotate(3deg) scale(1,.96) }
+      87% { transform: rotate(-2deg) scale(.99,.98) }
+    }
+    @keyframes si_fauna_fan {
+      0%,100% { transform: none }
+      10%,32%,53% { transform: rotate(4deg) }
+      22%,43% { transform: rotate(-20deg) scale(.92,.82) }
+      64% { transform: rotate(-15deg) scale(.95,.86) }
+      77% { transform: rotate(3deg) }
+      90% { transform: rotate(-2deg) }
+    }
+    @keyframes si_fauna_trail {
+      0%,100% { transform: none }
+      17% { transform: skewX(10deg) }
+      35% { transform: skewX(-12deg) }
+      47% { transform: skewX(5deg) }
+      58% { transform: skewX(-9deg) }
+      70% { transform: skewX(4deg) }
+      81% { transform: skewX(-6deg) }
+      92% { transform: skewX(2deg) }
+    }
+    .si_fauna_body { transform-origin: 13px 12px; --si_fauna_move: si_fauna_flight 750ms }
+    .si_fauna_wing { transform-origin: 12.6px 11.8px; --si_fauna_move: si_fauna_sweep 760ms }
+    .si_fauna_far { transform-origin: 11.6px 12.8px; --si_fauna_move: si_fauna_fan 760ms }
+    .si_fauna_tail { transform-origin: 11.8px 16.5px; --si_fauna_move: si_fauna_trail 800ms }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fauna_auto, svg.si_fauna:hover .si_fauna_replay {
+        animation: var(--si_fauna_move) ease-in-out;
+      }
+      svg.si_fauna:hover .si_fauna_auto { transform: none !important }
+    }
+  </style>
+  <g class="si_fauna_body si_fauna_auto">
+    <g class="si_fauna_body si_fauna_replay">
+      <g class="si_fauna_far si_fauna_auto">
+        <g class="si_fauna_far si_fauna_replay">
+          <path fill="#9164F5" d="M5.16 12.06Q4.87 11.04 5.93 11.32L12.86 13.1L10.71 14.87L8.72 15.43Q8.16 15.58 7.61 15.37L6.93 15.12Q6.14 14.84 5.9 14.15Z"/>
+        </g>
+      </g>
+      <g fill="#5941E6">
+        <g class="si_fauna_tail si_fauna_auto">
+          <g class="si_fauna_tail si_fauna_replay">
+            <path d="M3.15 21.69L9.66 13.61L13.81 15.55L12.6 16.86C9.12 18.25 6.7 19.62 3.62 22.19Q3.27 22.49 3.04 22.27Q2.86 22.06 3.15 21.69Z"/>
+          </g>
+        </g>
+        <path d="M7.96 15.73L11.65 10.48C13.38 9.8 14.15 9.06 14.74 7.8C15.42 6.34 16.36 5.88 18.24 5.4L21.54 4.52Q22.69 4.21 21.96 5.2L20.64 6.98C18.56 9.76 19.27 14.19 12.6 16.86L11.55 17.28Q9.36 17.31 7.96 15.73Z"/>
+      </g>
+      <g class="si_fauna_wing si_fauna_auto">
+        <g class="si_fauna_wing si_fauna_replay">
+          <path fill="#B69AFF" d="M8.15 15.63Q9.61 13.24 10.54 11.38L13.59 9.36Q15.52 9.28 15.52 10.48C15.52 13.37 10.8 14.05 8.15 15.63Z"/>
+          <path fill="#487AF9" d="M1.99 2.67Q1.72 .98 3.24 1.94L14.56 9.08Q15.52 9.69 15.52 10.48C15.52 11.97 11.82 12.13 9.99 13.41Q10.67 12.58 9.66 12.02L4.59 9.26Q3.07 8.43 2.84 7.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
