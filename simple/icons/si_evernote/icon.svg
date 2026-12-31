@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_evernote">
+  <style>
+    .si_evernote_sheet { --si_evernote_move: si_evernote_spring; transform-origin: 12px 12px }
+    .si_evernote_flap { --si_evernote_move: si_evernote_fold; transform-origin: 6.5px 4.4px }
+    .si_evernote_first { --si_evernote_move: si_evernote_write; transform-origin: 5.5px 12px }
+    .si_evernote_next { --si_evernote_move: si_evernote_finish; transform-origin: 5.5px 16px }
+    .si_evernote_hem { --si_evernote_move: si_evernote_curl; transform-origin: 21px 22.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_evernote_auto, svg.si_evernote:hover .si_evernote_again {
+        animation: var(--si_evernote_move) 800ms cubic-bezier(.35,0,.22,1)
+      }
+      svg.si_evernote:hover .si_evernote_auto { transform: none !important }
+    }
+    @keyframes si_evernote_spring {
+      0% { transform: translateY(.6px) rotate(-2deg) scale(.91,.95) }
+      15% { transform: translateY(.55px) rotate(-4deg) scale(1.06,.9) }
+      35% { transform: translateY(-.25px) rotate(2.5deg) scale(.967,1.043) }
+      54% { transform: translateY(.15px) rotate(-1.3deg) scale(1.023,.973) }
+      73% { transform: rotate(.6deg) scale(.992,1.009) }
+      92%,100% { transform: none }
+    }
+    @keyframes si_evernote_fold {
+      0% { transform: rotate(-45deg) scaleY(.94) rotate(45deg) }
+      14% { transform: rotate(-45deg) scaleY(-.65) rotate(45deg) }
+      33% { transform: rotate(-45deg) scaleY(1.17) rotate(45deg) }
+      46% { transform: rotate(-45deg) scaleY(.89) rotate(45deg) }
+      57% { transform: rotate(-45deg) scaleY(1.035) rotate(45deg) }
+      70%,100% { transform: rotate(-45deg) scaleY(1) rotate(45deg) }
+    }
+    @keyframes si_evernote_write {
+      0%,13% { transform: scale(.26,.89) }
+      41% { transform: scale(1.055,1.04) }
+      56%,100% { transform: none }
+    }
+    @keyframes si_evernote_finish {
+      0%,28% { transform: scale(.32,.89) }
+      54% { transform: scale(1.08,1.05) }
+      69%,100% { transform: none }
+    }
+    @keyframes si_evernote_curl {
+      0%,25% { transform: scale(.88,.53) }
+      47% { transform: scale(.81,.42) }
+      66% { transform: scale(1.075,1.24) }
+      79% { transform: scale(.98,.91) }
+      90% { transform: scale(1.01,1.04) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_evernote_paper">
+      <path d="M3 8.75Q3 7.75 3.75 7L8.25 2.5Q9 1.75 10 1.75H17.45C19.68 1.75 21 3.07 21 5.3V16.65C21 19.94 18.69 22.25 15.4 22.25H6.55C4.32 22.25 3 20.93 3 18.7Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_evernote_sheet si_evernote_auto">
+    <g class="si_evernote_sheet si_evernote_again">
+      <g clip-path="url(#si_evernote_paper)">
+        <path fill="#00a84c" d="M2 1H22V23H2Z"/>
+        <g class="si_evernote_hem si_evernote_auto">
+          <g class="si_evernote_hem si_evernote_again">
+            <path fill="#8af1b4" d="M5 23C5 21.46 6 20.35 7.5 20.35H15.6C15.4 19.99 15.3 19.62 15.3 19.2C15.3 17.83 16.35 16.8 17.75 16.8H18.6C20 16.8 21 15.8 21 14.4H23V24H5Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_evernote_flap si_evernote_auto">
+        <g class="si_evernote_flap si_evernote_again">
+          <path fill="#8af1b4" d="M3 8.75Q3 7.75 3.75 7L8.25 2.5Q9 1.75 10 1.75V6.4C10 7.9 9.15 8.75 7.65 8.75Z"/>
+        </g>
+      </g>
+      <g fill="#fff">
+        <g class="si_evernote_first si_evernote_auto">
+          <g class="si_evernote_first si_evernote_again">
+            <rect x="5.5" y="10.95" width="12.7" height="2.1" rx="1.05"/>
+          </g>
+        </g>
+        <g class="si_evernote_next si_evernote_auto">
+          <g class="si_evernote_next si_evernote_again">
+            <rect x="5.5" y="14.95" width="7.7" height="2.1" rx="1.05"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

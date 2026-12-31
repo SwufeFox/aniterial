@@ -1006,5 +1006,6 @@ const simpleIcons = {
 "si_etsy":{"title":"Etsy","slug":"etsy","hex":"F16521","source":"https://www.etsy.com/uk/press","group":2,"jelly":"Tag"},
 "si_europeanunion":{"title":"European Union","slug":"europeanunion","hex":"003399","source":"https://europa.eu","aliases":{"aka":["EU"]},"group":5,"jelly":"Star"},
 "si_eve":{"title":"eve","slug":"eve","hex":"000000","source":"https://vercel.com/geist/brands#eve","guidelines":"https://vercel.com/legal/terms","group":8,"jelly":"Queue"},
-"si_eventstore":{"title":"Event Store","slug":"eventstore","hex":"5AB552","source":"https://github.com/EventStore/Brand/tree/319d6f8dadc2881062917ea5a6dafa675775ea85","group":4,"jelly":"Status"}
+"si_eventstore":{"title":"Event Store","slug":"eventstore","hex":"5AB552","source":"https://github.com/EventStore/Brand/tree/319d6f8dadc2881062917ea5a6dafa675775ea85","group":4,"jelly":"Status"},
+"si_evernote":{"title":"Evernote","slug":"evernote","hex":"00A82D","source":"https://evernote.com/about-us","guidelines":"https://evernote.com/about-us","group":4,"jelly":"Billing"}
 }
