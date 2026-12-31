@@ -1143,5 +1143,6 @@ const simpleIcons = {
 "si_freelancer":{"title":"Freelancer","slug":"freelancer","hex":"29B2FE","source":"https://www.freelancer.com","group":5,"jelly":"Share"},
 "si_freelancermap":{"title":"freelancermap","slug":"freelancermap","hex":"00CFD6","source":"https://freelancermap.de","group":5,"jelly":"Link"},
 "si_freenas":{"title":"FreeNAS","slug":"freenas","hex":"343434","source":"https://github.com/freenas/webui/blob/fd668f4c5920fe864fd98fa98e20fd333336c609/src/assets/images/logo.svg","group":8,"jelly":"Database"},
-"si_freenet":{"title":"freenet","slug":"freenet","hex":"84BC34","source":"https://www.freenet.ag","group":4,"jelly":"Sprout"}
+"si_freenet":{"title":"freenet","slug":"freenet","hex":"84BC34","source":"https://www.freenet.ag","group":4,"jelly":"Sprout"},
+"si_freepik":{"title":"Freepik","slug":"freepik","hex":"1273EB","source":"https://commons.wikimedia.org/wiki/File:Freepik.svg","group":5,"jelly":"Image"}
 }
