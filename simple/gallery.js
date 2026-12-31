@@ -1502,5 +1502,6 @@ const simpleIcons = {
 "si_instacart":{"title":"Instacart","slug":"instacart","hex":"43B02A","source":"https://www.instacart.com/press","group":4,"jelly":"Sprout"},
 "si_instapaper":{"title":"Instapaper","slug":"instapaper","hex":"1F1F1F","source":"https://www.instapaper.com","group":8,"jelly":"Knowledge"},
 "si_instatus":{"title":"Instatus","slug":"instatus","hex":"4EE3C2","source":"https://www.instatus.com","group":4,"jelly":"Status"},
-"si_instructables":{"title":"Instructables","slug":"instructables","hex":"FABF15","source":"https://www.instructables.com/community/Official-Instructables-Logos-1/","group":3,"jelly":"Tools"}
+"si_instructables":{"title":"Instructables","slug":"instructables","hex":"FABF15","source":"https://www.instructables.com/community/Official-Instructables-Logos-1/","group":3,"jelly":"Tools"},
+"si_instructure":{"title":"Instructure","slug":"instructure","hex":"2A7BA0","source":"https://www.instructure.com/about/brand-guide/download-logos","guidelines":"https://www.instructure.com/canvas/resources/noram-guides/instructure-brand-guide-2022","group":5,"jelly":"Model"}
 }
