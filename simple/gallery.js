@@ -1212,5 +1212,6 @@ const simpleIcons = {
 "si_gitter":{"title":"Gitter","slug":"gitter","hex":"ED1965","source":"https://gitter.im","group":7,"jelly":"Voice"},
 "si_gldotinet":{"title":"GL.iNet","slug":"gldotinet","hex":"636363","source":"https://www.gl-inet.com/press/","group":8,"jelly":"Connect"},
 "si_glance":{"title":"Glance","slug":"glance","hex":"D9C38C","source":"https://github.com/glanceapp/glance/blob/c88fd526e55117445c7f4440c83b661faa402047/internal/glance/static/favicon.svg","group":3,"jelly":"Workspace"},
-"si_glass":{"title":"Glass","slug":"glass","hex":"FFCC00","source":"https://glass.photo/brand","guidelines":"https://glass.photo/brand","group":3,"jelly":"Coin"}
+"si_glass":{"title":"Glass","slug":"glass","hex":"FFCC00","source":"https://glass.photo/brand","guidelines":"https://glass.photo/brand","group":3,"jelly":"Coin"},
+"si_glassdoor":{"title":"Glassdoor","slug":"glassdoor","hex":"00A162","source":"https://www.glassdoor.com/about/newsroom","guidelines":"https://www.glassdoor.com/about/newsroom","group":4,"jelly":"Restore"}
 }
