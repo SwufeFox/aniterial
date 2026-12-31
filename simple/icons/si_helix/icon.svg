@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_helix">
+  <style>
+    .si_helix_back, .si_helix_back > g { transform-origin: 12px 7.5px }
+    .si_helix_band, .si_helix_band > g { transform-origin: 12px 8.5px }
+    @keyframes si_helix_thread {
+      0%, 100% { transform: none }
+      15% { transform: translate(-.95px,.48px) scale(1.04,.93) }
+      41% { transform: translate(2.95px,-1.65px) scale(.83,.82) }
+      65% { transform: translate(-1.25px,.65px) scale(1.05,1.025) }
+      83% { transform: translate(.43px,-.24px) scale(.98,.975) }
+    }
+    @keyframes si_helix_tuck {
+      0%, 10%, 100% { transform: none }
+      25% { transform: rotate(3deg) scale(.83,.84) }
+      49% { transform: rotate(-7deg) scale(1.16,.87) }
+      71% { transform: rotate(3deg) scale(.94,1.03) }
+      87% { transform: rotate(-1.5deg) scale(1.035,.97) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_helix_band, svg.si_helix:hover .si_helix_band > g {
+        animation: si_helix_thread 740ms cubic-bezier(.37,0,.25,1) var(--si_helix_lag,0ms);
+      }
+      .si_helix_back, svg.si_helix:hover .si_helix_back > g {
+        animation: si_helix_tuck 760ms cubic-bezier(.37,0,.25,1) var(--si_helix_lag,0ms);
+      }
+      svg.si_helix:hover .si_helix_band, svg.si_helix:hover .si_helix_back {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_helix_tail" fill="#794CE3" d="M5.1 2.64C5.1 1.68 5.97 1.19 6.81 1.66L14.42 5.89Q14.89 6.15 14.57 6.56L12.88 8.77Q12.48 9.28 11.94 8.98L6.06 5.72C5.43 5.37 5.1 4.85 5.1 4.13Z"/>
+    <g id="si_helix_slat">
+      <path fill="#7446D9" d="M5.1 13.3V12.44L6.67 11.22 9.34 12.7Q9.71 12.91 9.34 13.12L7 14.42C6.1 14.92 5.1 14.32 5.1 13.3Z"/>
+      <path fill="#9B7BFF" d="M5.1 13.3V11.61C5.1 10.8 5.46 10.14 6.16 9.75L17.15 3.65C18.02 3.17 18.9 3.69 18.9 4.67V5.69C18.9 6.4 18.57 6.94 17.9 7.31L6.34 13.73Q5.77 14.04 5.49 14.26C5.23 14.03 5.1 13.71 5.1 13.3Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_helix_back"><g><use href="#si_helix_tail"/></g></g>
+  <g transform="rotate(180 12 12)" style="--si_helix_lag:40ms">
+    <g class="si_helix_back"><g><use href="#si_helix_tail"/></g></g>
+    <g class="si_helix_band"><g><use href="#si_helix_slat"/></g></g>
+  </g>
+  <g class="si_helix_band"><g><use href="#si_helix_slat"/></g></g>
+</svg>
