@@ -1064,5 +1064,6 @@ const simpleIcons = {
 "si_fig":{"title":"Fig","slug":"fig","hex":"000000","source":"https://fig.io/icons/fig.svg","group":8,"jelly":"Sidebar"},
 "si_figshare":{"title":"figshare","slug":"figshare","hex":"556472","source":"https://en.wikipedia.org/wiki/Figshare","group":5,"jelly":"Context"},
 "si_fila":{"title":"Fila","slug":"fila","hex":"002D62","source":"https://www.fila.com","group":5,"jelly":"Board"},
-"si_filament":{"title":"Filament","slug":"filament","hex":"FDAE4B","source":"https://filamentphp.com","group":2,"jelly":"Edit"}
+"si_filament":{"title":"Filament","slug":"filament","hex":"FDAE4B","source":"https://filamentphp.com","group":2,"jelly":"Edit"},
+"si_filedotio":{"title":"File.io","slug":"filedotio","hex":"3D3C9D","source":"https://www.file.io","group":5,"jelly":"Copy"}
 }
