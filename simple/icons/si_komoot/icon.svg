@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_komoot" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_komoot_disk { transform-origin: 12px 12px }
+    .si_komoot_peak { transform-origin: 12px 22.5px }
+    .si_komoot_dot, .si_komoot_ping { transform-origin: 12px 11.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_komoot_load.si_komoot_disk, svg.si_komoot:hover .si_komoot_replay.si_komoot_disk {
+        animation: si_komoot_tilt 740ms ease-in-out
+      }
+      .si_komoot_load.si_komoot_peak, svg.si_komoot:hover .si_komoot_replay.si_komoot_peak {
+        animation: si_komoot_climb 800ms cubic-bezier(.38,0,.22,1)
+      }
+      .si_komoot_load.si_komoot_dot, svg.si_komoot:hover .si_komoot_replay.si_komoot_dot {
+        animation: si_komoot_arrive 460ms ease-in-out
+      }
+      .si_komoot_load.si_komoot_ping, svg.si_komoot:hover .si_komoot_replay.si_komoot_ping {
+        animation: si_komoot_signal 520ms ease-out
+      }
+      svg.si_komoot:hover .si_komoot_load { transform: none !important; opacity: 1 !important }
+      svg.si_komoot:hover .si_komoot_replay.si_komoot_dot,
+      svg.si_komoot:hover .si_komoot_replay.si_komoot_ping { opacity: 0 }
+      @keyframes si_komoot_tilt {
+        0%   { transform: rotate(2deg) scale(.92,.94) }
+        21%  { transform: rotate(6deg) scale(1.05,.86) }
+        41%  { transform: translateY(-.2px) rotate(-3deg) scale(.975,1.045) }
+        62%  { transform: scale(1.046,.935) }
+        81%  { transform: scale(.985,1.018) }
+        100% { transform: none }
+      }
+      @keyframes si_komoot_arrive {
+        0%   { opacity: 0; transform: translate(-7.65px,7.85px) scale(.38); animation-timing-function: ease-in }
+        12%  { opacity: 1; transform: translate(-7.2px,7.4px) scale(.97); animation-timing-function: linear }
+        45%  { opacity: 1; transform: translate(-3.25px,3.45px); animation-timing-function: ease-out }
+        66%  { opacity: 1; transform: scale(1.4,.94) }
+        78%  { opacity: 1; transform: scale(1.08,1.28) }
+        100% { opacity: 0; transform: translateY(.7px) scale(.25) }
+      }
+      @keyframes si_komoot_signal {
+        0%,55% { opacity: 0; transform: scale(.22) }
+        63%    { opacity: 1; transform: scale(.54) }
+        100%   { opacity: 0; transform: scale(1.15) }
+      }
+      @keyframes si_komoot_climb {
+        0%   { transform: translateY(.3px) scale(.86,.78) }
+        36%  { transform: translateY(.4px) scale(.98,.59) }
+        57%  { transform: scale(.89,1.095) }
+        73%  { transform: scale(1.05,.90) }
+        87%  { transform: scale(.975,1.026) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_komoot_load si_komoot_disk">
+    <g class="si_komoot_replay si_komoot_disk">
+      <path fill="#78d425" d="M3.21 17.75A10.5 10.5 0 1 1 20.79 17.75Q20.41 18.33 19.91 17.83L15.58 13.5Q15.25 13.17 15.4 12.82A3.5 3.5 0 1 0 8.6 12.82Q8.75 13.17 8.42 13.5L4.09 17.83Q3.59 18.33 3.21 17.75Z"/>
+    </g>
+  </g>
+  <g class="si_komoot_load si_komoot_ping" opacity="0">
+    <g class="si_komoot_replay si_komoot_ping">
+      <circle cx="12" cy="11.8" r="2.55" fill="none" stroke="#78d425" stroke-width=".85"/>
+    </g>
+  </g>
+  <g fill="#1cbb77">
+    <g class="si_komoot_load si_komoot_dot" opacity="0">
+      <g class="si_komoot_replay si_komoot_dot">
+        <circle cx="12" cy="11.8" r=".98"/>
+      </g>
+    </g>
+    <g class="si_komoot_load si_komoot_peak">
+      <g class="si_komoot_replay si_komoot_peak">
+        <path d="M11.33 12.31Q12 11.28 12.67 12.31L13.94 14.27Q14.05 14.44 14.2 14.59L18.79 19.18Q19.24 19.64 18.73 20.06A10.5 10.5 0 0 1 5.27 20.06Q4.76 19.64 5.21 19.18L9.8 14.59Q9.95 14.44 10.06 14.27Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
