@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_imagetoolbox" width="128" height="128" viewBox="0 0 24 24" fill="#00b37f">
+  <style>
+    @keyframes si_imagetoolbox_draw {
+      0%   { transform: translate(-2.4px,3.3px) rotate(-4deg) scale(.95) }
+      14%  { transform: translate(-2.55px,6.95px) rotate(-12deg) scale(.91) }
+      32%  { transform: translate(-.8px,5.5px) rotate(-18deg) scale(.97) }
+      48%  { transform: translate(1.1px,2.85px) rotate(-23deg) scale(.95) }
+      61%  { transform: translate(.75px,1px) rotate(-12deg) }
+      73%  { transform: translate(.38px,-.37px) rotate(1deg) scale(.99) }
+      87%  { transform: translate(-.15px,.18px) rotate(-2deg) }
+      100% { transform: none }
+    }
+    @keyframes si_imagetoolbox_reveal {
+      0%   { transform: scaleY(.22) }
+      14%  { transform: scaleY(.68) }
+      32%  { transform: scaleY(.91) }
+      48%  { transform: scaleY(1.08) }
+      68%  { transform: scaleY(.957) }
+      84%  { transform: scaleY(1.018) }
+      100% { transform: none }
+    }
+    @keyframes si_imagetoolbox_rise {
+      0%, 24% { transform: translateY(1.7px) scale(.74) }
+      39%  { transform: translateY(2px) scale(.94,.65) }
+      64%  { transform: translateY(-.55px) scale(.97,1.13) }
+      79%  { transform: translateY(.25px) scale(1.08,.9) }
+      91%  { transform: translateY(-.09px) scale(.98,1.03) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_imagetoolbox_pen, .si_imagetoolbox_pen > g { transform-origin: 12.8px 11.2px }
+      .si_imagetoolbox_hills, .si_imagetoolbox_hills > g { transform-origin: 11px 20.7px }
+      .si_imagetoolbox_sun, .si_imagetoolbox_sun > g { transform-origin: 7.95px 9.3px }
+      .si_imagetoolbox_pen, svg.si_imagetoolbox:hover .si_imagetoolbox_pen > g {
+        animation: si_imagetoolbox_draw 760ms cubic-bezier(.35,.08,.4,1)
+      }
+      .si_imagetoolbox_hills, svg.si_imagetoolbox:hover .si_imagetoolbox_hills > g {
+        animation: si_imagetoolbox_reveal 760ms cubic-bezier(.35,.08,.4,1)
+      }
+      .si_imagetoolbox_sun, svg.si_imagetoolbox:hover .si_imagetoolbox_sun > g {
+        animation: si_imagetoolbox_rise 800ms ease-in-out
+      }
+      svg.si_imagetoolbox:hover .si_imagetoolbox_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_imagetoolbox_crop">
+      <rect x="2.5" y="4.1" width="17.4" height="17.4" rx="5.65"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#49df6d" clip-path="url(#si_imagetoolbox_crop)">
+    <g class="si_imagetoolbox_hills si_imagetoolbox_auto">
+      <g>
+        <path d="M2 18.3C4 16.55 5.48 15.3 6.94 15.3C8.27 15.3 8.98 16.8 10.25 16.8C12.28 16.8 14.43 13 16.75 13C18.08 13 19.1 13.97 20.4 15V22H2Z"/>
+      </g>
+    </g>
+    <g class="si_imagetoolbox_sun si_imagetoolbox_auto">
+      <g>
+        <circle cx="7.95" cy="9.3" r="2.05"/>
+      </g>
+    </g>
+  </g>
+  <path d="M13.25 4.1H8.4C4.35 4.1 2.5 5.95 2.5 10V15.6C2.5 19.65 4.35 21.5 8.4 21.5H14C18.05 21.5 19.9 19.65 19.9 15.6V10.75" fill="none" stroke="#00b37f" stroke-width="2" stroke-linecap="round"/>
+  <g class="si_imagetoolbox_pen si_imagetoolbox_auto">
+    <g>
+      <path fill-rule="evenodd" d="M12.66 10.49Q12.6 11.4 13.51 11.34L15.08 11.24Q15.86 11.19 16.36 10.69L21.93 5.12A2.16 2.16 0 0 0 18.88 2.07L13.31 7.64Q12.81 8.14 12.76 8.92ZM14.63 8.35L18.87 4.11A.72.72 0 0 1 19.89 5.13L15.65 9.37A.72.72 0 0 1 14.63 8.35Z"/>
+      <path fill="#49df6d" d="M18.65 2.3L18.88 2.07A2.16 2.16 0 0 1 21.93 5.12L21.7 5.35Z"/>
+    </g>
+  </g>
+</svg>

@@ -1464,5 +1464,6 @@ const simpleIcons = {
 "si_iheartradio":{"title":"iHeartRadio","slug":"iheartradio","hex":"C6002B","source":"https://brand.iheart.com/logo","guidelines":"https://brand.iheart.com/logo","group":1,"jelly":"Like"},
 "si_ikea":{"title":"IKEA","slug":"ikea","hex":"0058A3","source":"https://www.ikea.com","group":5,"jelly":"Archive"},
 "si_iledefrancemobilites":{"title":"Île-de-France Mobilités","slug":"iledefrancemobilites","hex":"67B4E7","source":"https://www.iledefrance-mobilites.fr","group":5,"jelly":"Share"},
-"si_ilovepdf":{"title":"iLovePDF","slug":"ilovepdf","hex":"E5322D","source":"https://www.ilovepdf.com/press","aliases":{"dup":[{"title":"iLoveAPI","hex":"26AEBA","source":"https://www.iloveapi.com"},{"title":"iLoveIMG","hex":"4D90FE","source":"https://www.iloveimg.com/press"}]},"group":1,"jelly":"Like"}
+"si_ilovepdf":{"title":"iLovePDF","slug":"ilovepdf","hex":"E5322D","source":"https://www.ilovepdf.com/press","aliases":{"dup":[{"title":"iLoveAPI","hex":"26AEBA","source":"https://www.iloveapi.com"},{"title":"iLoveIMG","hex":"4D90FE","source":"https://www.iloveimg.com/press"}]},"group":1,"jelly":"Like"},
+"si_imagetoolbox":{"title":"Image Toolbox","slug":"imagetoolbox","hex":"60EA78","source":"https://github.com/T8RIN/ImageToolbox/blob/d60ab01ea8e76235eee1b6ea5fe80d7cb34d9c50/fastlane/metadata/android/en-US/images/icon.svg","group":4,"jelly":"Image"}
 }
