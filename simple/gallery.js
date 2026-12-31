@@ -1362,5 +1362,6 @@ const simpleIcons = {
 "si_hcl":{"title":"HCL","slug":"hcl","hex":"006BB6","source":"https://www.hcl.com/brand-guidelines","guidelines":"https://www.hcl.com/brand-guidelines","group":5,"jelly":"Share"},
 "si_hdfcbank":{"title":"HDFC Bank","slug":"hdfcbank","hex":"004B8D","source":"https://www.hdfcsales.com","aliases":{"aka":["HDB"]},"group":5,"jelly":"Group"},
 "si_headlessui":{"title":"Headless UI","slug":"headlessui","hex":"66E3FF","source":"https://headlessui.dev","group":5,"jelly":"Gem"},
-"si_headphonezone":{"title":"Headphone Zone","slug":"headphonezone","hex":"3C07FF","source":"https://www.headphonezone.in","group":5,"jelly":"Play"}
+"si_headphonezone":{"title":"Headphone Zone","slug":"headphonezone","hex":"3C07FF","source":"https://www.headphonezone.in","group":5,"jelly":"Play"},
+"si_headspace":{"title":"Headspace","slug":"headspace","hex":"F47D31","source":"https://www.headspace.com/press-and-media","group":2,"jelly":"Flame"}
 }
