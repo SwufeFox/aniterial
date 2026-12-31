@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_juce" width="128" height="128" viewBox="0 0 24 24">
+  <defs>
+    <path id="si_juce_wedge" d="M10.77 4.54a7.56 7.56 0 0 1 2.46 0C13.85 4.64 14.12 5.15 13.87 5.75L12.35 9.45Q12 10.2 11.65 9.45L10.13 5.75C9.88 5.15 10.15 4.64 10.77 4.54Z"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_juce_squeeze {
+        0%,100% { transform: rotate(0) scale(1) }
+        19% { transform: rotate(-10deg) scale(1.065,.85) }
+        44% { transform: rotate(8deg) scale(.93,1.06) }
+        67% { transform: rotate(-3deg) scale(1.03,.97) }
+        85% { transform: rotate(1deg) scale(.99,1.01) }
+      }
+      @keyframes si_juce_pulse {
+        0%,100% { transform: scale(1); fill: #80c529 }
+        29% { transform: scale(.78,.49); fill: #20c16c }
+        55% { transform: scale(.94,1.055); fill: #a3d829 }
+        77% { transform: scale(1,.93); fill: #75c733 }
+      }
+      @keyframes si_juce_glint {
+        0%,100% { transform: rotate(0) }
+        23% { transform: rotate(-19deg) }
+        57% { transform: rotate(33deg) }
+        83% { transform: rotate(-5deg) }
+      }
+      .si_juce_slice {
+        --si_juce_motion: si_juce_squeeze 740ms;
+        --si_juce_pivot: 12px 12px;
+      }
+      .si_juce_pulp {
+        --si_juce_motion: si_juce_pulse 492ms;
+        --si_juce_pivot: 12px 4.44px;
+      }
+      .si_juce_rind {
+        --si_juce_motion: si_juce_glint 800ms;
+      }
+      .si_juce_load, svg.si_juce:hover .si_juce_replay {
+        transform-origin: var(--si_juce_pivot);
+        animation: var(--si_juce_motion) cubic-bezier(.36,0,.25,1) var(--si_juce_delay,0ms);
+      }
+      svg.si_juce:hover .si_juce_load {
+        transform: none !important;
+        fill: inherit !important;
+      }
+    }
+  </style>
+  <g class="si_juce_slice si_juce_load">
+    <g class="si_juce_replay">
+      <circle cx="12" cy="12" r="10.5" fill="#00bd79"/>
+      <circle cx="12" cy="12" r="8.91" fill="#fff"/>
+      <g class="si_juce_rind si_juce_load">
+        <g class="si_juce_replay" stroke="#79f4cb" stroke-width=".68" fill="none" stroke-linecap="round">
+          <path d="M4.17 6.27A9.7 9.7 0 0 1 9.46 2.64M19.76 17.82A9.7 9.7 0 0 1 15.22 21.15"/>
+        </g>
+      </g>
+      <g class="si_juce_pulp" fill="#80c529">
+        <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        <g transform="rotate(45 12 12)" style="--si_juce_delay:44ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+        <g transform="rotate(90 12 12)" style="--si_juce_delay:88ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+        <g transform="rotate(135 12 12)" style="--si_juce_delay:132ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+        <g transform="rotate(180 12 12)" style="--si_juce_delay:176ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+        <g transform="rotate(225 12 12)" style="--si_juce_delay:220ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+        <g transform="rotate(270 12 12)" style="--si_juce_delay:264ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+        <g transform="rotate(315 12 12)" style="--si_juce_delay:308ms">
+          <g class="si_juce_load"><g class="si_juce_replay"><use href="#si_juce_wedge"/></g></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

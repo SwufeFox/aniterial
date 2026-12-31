@@ -1575,5 +1575,6 @@ const simpleIcons = {
 "si_json":{"title":"JSON","slug":"json","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:JSON_vector_logo.svg","group":8,"jelly":"Context"},
 "si_jsonwebtokens":{"title":"JSON Web Tokens","slug":"jsonwebtokens","hex":"000000","source":"https://jwt.io","group":8,"jelly":"Sparkles"},
 "si_jsr":{"title":"JSR","slug":"jsr","hex":"F7DF1E","source":"https://github.com/jsr-io/jsr/blob/98c4448c64b1dddd1fc7cc54af961284f4262e82/frontend/static/logo.svg","group":3,"jelly":"Board"},
-"si_jss":{"title":"JSS","slug":"jss","hex":"F7DF1E","source":"https://cssinjs.org","group":3,"jelly":"Bookmark"}
+"si_jss":{"title":"JSS","slug":"jss","hex":"F7DF1E","source":"https://cssinjs.org","group":3,"jelly":"Bookmark"},
+"si_juce":{"title":"JUCE","slug":"juce","hex":"8DC63F","source":"https://juce.com","group":4,"jelly":"Settings"}
 }
