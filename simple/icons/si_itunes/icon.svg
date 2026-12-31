@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_itunes" viewBox="0 0 24 24" width="128" height="128" fill="#ff4269">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_itunes_rim { --si_itunes_motion: si_itunes_pulse; transform-origin: 12px 12px }
+      .si_itunes_pair { --si_itunes_motion: si_itunes_swing; transform-origin: 12px 12px }
+      .si_itunes_left { --si_itunes_motion: si_itunes_first; transform-origin: 10.35px 15.4px }
+      .si_itunes_right { --si_itunes_motion: si_itunes_second; transform-origin: 10.35px 15.4px }
+      .si_itunes_play, svg.si_itunes:hover .si_itunes_replay {
+        animation: var(--si_itunes_motion) .8s cubic-bezier(.38,0,.32,1)
+      }
+      svg.si_itunes:hover .si_itunes_play { transform: none !important }
+      @keyframes si_itunes_pulse {
+        0%, 100% { transform: none }
+        13% { transform: rotate(-8deg) scale(1.02,.97) }
+        34% { transform: rotate(33deg) scale(1.038) }
+        55% { transform: rotate(-16deg) scale(1.025,.985) }
+        75% { transform: rotate(7deg) scale(1.017) }
+        89% { transform: rotate(-2deg) }
+      }
+      @keyframes si_itunes_swing {
+        0%, 94%, 100% { transform: none }
+        13% { transform: translateY(.25px) rotate(-7deg) scale(1,.83) }
+        31% { transform: translateY(-.35px) rotate(13deg) scale(.97,1) }
+        50% { transform: translateY(.32px) rotate(-9deg) scale(1,.9) }
+        68% { transform: translateY(-.12px) rotate(4deg) }
+        82% { transform: rotate(-1.5deg) }
+      }
+      @keyframes si_itunes_first {
+        0%, 87%, 100% { transform: none }
+        17% { transform: translateY(-1.35px) scaleY(.8) }
+        36% { transform: translateY(.26px) scaleY(1.045) }
+        54% { transform: translateY(-.65px) scaleY(.9) }
+        71% { transform: translateY(.1px) scaleY(1.02) }
+      }
+      @keyframes si_itunes_second {
+        0%, 12%, 97%, 100% { transform: none }
+        23% { transform: translateY(.35px) scaleY(1.07) }
+        40% { transform: translateY(-1.15px) scaleY(.79) }
+        59% { transform: translateY(.46px) scaleY(1.09) }
+        76% { transform: translateY(-.32px) scaleY(.945) }
+        89% { transform: translateY(.1px) scaleY(1.02) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_itunes_ring">
+      <path clip-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 1 0 21a10.5 10.5 0 1 1 0-21Zm0 1.6a8.9 8.9 0 1 1 0 17.8a8.9 8.9 0 1 1 0-17.8Z"/>
+    </clipPath>
+    <clipPath id="si_itunes_stem">
+      <path d="M8.5 9.25h1.85v5.9c0 1.58-1.16 2.52-2.75 2.52-1.2 0-2.02-.8-2.02-1.96 0-1.53 1.23-2.3 2.55-2.51.27-.04.37-.19.37-.47Z"/>
+    </clipPath>
+    <g id="si_itunes_note" clip-path="url(#si_itunes_stem)">
+      <path d="M5 9h6v9H5Z"/>
+      <path fill="#cf08af" d="M5 15.64c2.65.27 3.55-1.22 6-1.24V18H5Z"/>
+      <path fill="#1084ff" d="M5 16.84c2.82.18 3.54-1.17 6-1.19V18H5Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_itunes_rim si_itunes_play">
+    <g class="si_itunes_rim si_itunes_replay">
+      <g clip-path="url(#si_itunes_ring)">
+        <path d="M1 1h22v22H1Z"/>
+        <path fill="#cf08af" d="M1 14c4.7 4.5 9 5 14 4l8-1v6H1Z"/>
+        <path fill="#1084ff" d="M10.6 23c6.55-2 9.3-7.25 12.4-12.7V23Z"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(12.1 12) scale(.93) translate(-12 -12)">
+    <g class="si_itunes_pair si_itunes_play">
+      <g class="si_itunes_pair si_itunes_replay">
+        <path d="M8.5 10.7V8.95q0-1.35 1.34-1.64l5.57-1.19c1.02-.22 1.74.3 1.74 1.35v1.78H15.3v-.03q0-.46-.48-.36l-4.03.86q-.44.09-.44.57v.41Z"/>
+        <g class="si_itunes_left si_itunes_play">
+          <g class="si_itunes_left si_itunes_replay">
+            <use href="#si_itunes_note"/>
+          </g>
+        </g>
+        <g transform="translate(6.8 -1.45)">
+          <g class="si_itunes_right si_itunes_play">
+            <g class="si_itunes_right si_itunes_replay">
+              <use href="#si_itunes_note"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

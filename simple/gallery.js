@@ -1530,5 +1530,6 @@ const simpleIcons = {
 "si_issuu":{"title":"Issuu","slug":"issuu","hex":"F36D5D","source":"https://issuu.com/press","guidelines":"https://issuu.com/press","group":1,"jelly":"Target"},
 "si_istio":{"title":"Istio","slug":"istio","hex":"466BB0","source":"https://github.com/istio/istio/blob/5a047251817eb2523af297607b7614120812e47a/logo/istio-bluelogo-whitebackground-unframed.svg","group":5,"jelly":"Share"},
 "si_itchdotio":{"title":"Itch.io","slug":"itchdotio","hex":"FA5C5C","source":"https://itch.io/press-kit","guidelines":"https://itch.io/press-kit","group":1,"jelly":"Stop"},
-"si_iterm2":{"title":"iTerm2","slug":"iterm2","hex":"000000","source":"https://github.com/gnachman/iTerm2/blob/6a857f3f5872eb1465ddc0dd83412015991e79ae/images/AppIcon/iTermIcon.sketch","group":8,"jelly":"Terminal"}
+"si_iterm2":{"title":"iTerm2","slug":"iterm2","hex":"000000","source":"https://github.com/gnachman/iTerm2/blob/6a857f3f5872eb1465ddc0dd83412015991e79ae/images/AppIcon/iTermIcon.sketch","group":8,"jelly":"Terminal"},
+"si_itunes":{"title":"iTunes","slug":"itunes","hex":"FB5BC5","source":"https://commons.wikimedia.org/wiki/File:ITunes_logo.svg","group":7,"jelly":"Music"}
 }
