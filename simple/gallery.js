@@ -1164,5 +1164,6 @@ const simpleIcons = {
 "si_fyle":{"title":"Fyle","slug":"fyle","hex":"FF2E63","source":"https://www.fylehq.com","group":1,"jelly":"Billing"},
 "si_g2":{"title":"G2","slug":"g2","hex":"FF492C","source":"https://www.g2.com","guidelines":"https://company.g2.com/brand-resources","group":1,"jelly":"Timer"},
 "si_g2a":{"title":"G2A","slug":"g2a","hex":"F05F00","source":"https://www.g2a.co/documents/","guidelines":"https://www.g2a.co/documents/","group":2,"jelly":"Priority"},
-"si_g2g":{"title":"G2G","slug":"g2g","hex":"ED1C24","source":"https://hydron.holdings/media/media_kit","group":1,"jelly":"Stop"}
+"si_g2g":{"title":"G2G","slug":"g2g","hex":"ED1C24","source":"https://hydron.holdings/media/media_kit","group":1,"jelly":"Stop"},
+"si_galaxus":{"title":"Galaxus","slug":"galaxus","hex":"000000","source":"https://www.galaxus.de","group":8,"jelly":"Coin"}
 }
