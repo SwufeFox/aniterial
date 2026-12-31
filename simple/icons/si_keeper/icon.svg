@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_keeper">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_keeper_turn {
+        0%, 100% { transform: rotate(0) scale(1) }
+        17% { transform: rotate(8deg) scale(1.045,.948) }
+        43% { transform: rotate(-19deg) scale(.954,1.046) }
+        69% { transform: rotate(5deg) scale(1.037,.965) }
+        85% { transform: rotate(-1.7deg) scale(.99,1.012) }
+      }
+      @keyframes si_keeper_pins {
+        0%, 66%, 100% { stroke-dasharray: 102 120; stroke-dashoffset: 0 }
+        34% { stroke-dasharray: 28 120; stroke-dashoffset: -36 }
+        82% { stroke-dasharray: 91 120; stroke-dashoffset: -4.5 }
+      }
+      @keyframes si_keeper_lock {
+        0%, 100% { transform: translateX(0) scale(1) }
+        30% { transform: translateX(.56px) scale(.62,.67) }
+        57% { transform: translateX(-.13px) scale(1.038,1.02) }
+        76% { transform: translateX(.19px) scale(.91,.965) }
+        91% { transform: translateX(-.04px) scale(1.015,1) }
+      }
+      .si_keeper_dial { --si_keeper_play: si_keeper_turn 744ms }
+      .si_keeper_dial, .si_keeper_dial > .si_keeper_again { transform-origin: 12px 12px }
+      .si_keeper_outer { --si_keeper_play: si_keeper_pins 420ms }
+      .si_keeper_inner { --si_keeper_play: si_keeper_pins 462ms 52ms }
+      .si_keeper_arms { --si_keeper_play: si_keeper_pins 480ms 122ms }
+      .si_keeper_tips { --si_keeper_play: si_keeper_pins 458ms 217ms }
+      .si_keeper_bolt { --si_keeper_play: si_keeper_lock 444ms 356ms }
+      .si_keeper_bolt, .si_keeper_bolt > .si_keeper_again { transform-origin: 19.9px 12px }
+      .si_keeper_start, svg.si_keeper:hover .si_keeper_again {
+        animation: var(--si_keeper_play) cubic-bezier(.38,0,.22,1);
+      }
+      svg.si_keeper:hover .si_keeper_start {
+        transform: none !important;
+        stroke-dasharray: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <g class="si_keeper_dial si_keeper_start">
+    <g class="si_keeper_again">
+      <circle cx="12" cy="12" r="10.5" fill="#ffc526"/>
+      <g fill="none" stroke="#121117" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_keeper_outer si_keeper_start">
+          <g class="si_keeper_again">
+            <path pathLength="100" d="M4.35 8.95V15.05"/>
+          </g>
+        </g>
+        <g class="si_keeper_inner si_keeper_start">
+          <g class="si_keeper_again">
+            <path pathLength="100" d="M7.35 5.35V18.65"/>
+          </g>
+        </g>
+        <g class="si_keeper_arms si_keeper_start">
+          <g class="si_keeper_again">
+            <path pathLength="100" d="M10.35 3.95V10.4H14.2L18.7 6.75"/>
+            <path pathLength="100" d="M10.35 20.05V13.6H14.2L18.7 17.25"/>
+          </g>
+        </g>
+        <g class="si_keeper_tips si_keeper_start">
+          <g class="si_keeper_again">
+            <path pathLength="100" d="M13.35 4.08V7.24L16.23 4.9"/>
+            <path pathLength="100" d="M13.35 19.92V16.76L16.23 19.1"/>
+          </g>
+        </g>
+        <g class="si_keeper_bolt si_keeper_start">
+          <g class="si_keeper_again">
+            <path d="M19.9 9.86 17.26 12l2.64 2.14"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
