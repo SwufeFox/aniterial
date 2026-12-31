@@ -1000,5 +1000,6 @@ const simpleIcons = {
 "si_esri":{"title":"ESRI","slug":"esri","hex":"000000","source":"https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview","group":8,"jelly":"Globe"},
 "si_etcd":{"title":"etcd","slug":"etcd","hex":"419EDA","source":"https://cncf-branding.netlify.app/projects/etcd/","group":5,"jelly":"Settings"},
 "si_ethereum":{"title":"Ethereum","slug":"ethereum","hex":"3C3C3D","source":"https://ethereum.org/en/assets/","group":8,"jelly":"Gem"},
-"si_ethers":{"title":"Ethers","slug":"ethers","hex":"2535A0","source":"https://docs.ethers.org/v6","group":5,"jelly":"Cloud"}
+"si_ethers":{"title":"Ethers","slug":"ethers","hex":"2535A0","source":"https://docs.ethers.org/v6","group":5,"jelly":"Cloud"},
+"si_ethiopianairlines":{"title":"Ethiopian Airlines","slug":"ethiopianairlines","hex":"648B1A","source":"https://corporate.ethiopianairlines.com/media/Ethiopian-Factsheet","group":4,"jelly":"Sprout"}
 }
