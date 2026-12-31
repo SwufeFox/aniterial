@@ -1544,5 +1544,6 @@ const simpleIcons = {
 "si_jcb":{"title":"JCB","slug":"jcb","hex":"0B4EA2","source":"https://www.global.jcb/en/about-us/brand-concept/","group":5,"jelly":"Wallet"},
 "si_jdoodle":{"title":"JDoodle","slug":"jdoodle","hex":"FD5200","source":"https://www.jdoodle.com/online-java-compiler","group":2,"jelly":"Lightbulb"},
 "si_jeep":{"title":"Jeep","slug":"jeep","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Jeep_logo.svg","group":8,"jelly":"Repost"},
-"si_jekyll":{"title":"Jekyll","slug":"jekyll","hex":"CC0000","source":"https://github.com/jekyll/brand/blob/8302ad3ecf045054a095020729a8d2cc7005faf8/jekyll-logo-black.svg","guidelines":"https://github.com/jekyll/brand","license":{"type":"CC-BY-4.0"},"group":1,"jelly":"Flame"}
+"si_jekyll":{"title":"Jekyll","slug":"jekyll","hex":"CC0000","source":"https://github.com/jekyll/brand/blob/8302ad3ecf045054a095020729a8d2cc7005faf8/jekyll-logo-black.svg","guidelines":"https://github.com/jekyll/brand","license":{"type":"CC-BY-4.0"},"group":1,"jelly":"Flame"},
+"si_jellyfin":{"title":"Jellyfin","slug":"jellyfin","hex":"00A4DC","source":"https://jellyfin.org/docs/general/contributing/branding.html","guidelines":"https://jellyfin.org/docs/general/contributing/branding.html","group":5,"jelly":"Gem"}
 }
