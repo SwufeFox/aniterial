@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_grab" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_grab_ride {
+      0%, 100% { transform: none }
+      13% { transform: translateY(.18px) scale(1.025,.87) }
+      40% { transform: translateY(-1.48px) scale(.97,1.08) }
+      67% { transform: translateY(.09px) scale(1.025,.91) }
+      84% { transform: translateY(-.23px) scale(.995,1.025) }
+    }
+    @keyframes si_grab_route {
+      0% { stroke-dashoffset: 103; opacity: 0 }
+      4% { opacity: 1 }
+      73%, 100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_grab_stem {
+      0%, 100% { transform: none }
+      25% { transform: scaleY(.75) }
+      51% { transform: scaleY(1.23) }
+      74% { transform: scaleY(.94) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_grab_auto, .si_grab_replay { transform-origin: var(--si_grab_x) 15.7px }
+      .si_grab_auto, svg.si_grab:hover .si_grab_replay {
+        animation: si_grab_ride .48s ease-in-out var(--si_grab_delay);
+      }
+      .si_grab_lane, svg.si_grab:hover .si_grab_lane_replay {
+        stroke-dasharray: 103 110;
+        animation: si_grab_route .48s ease-in-out var(--si_grab_delay) backwards;
+      }
+      .si_grab_post, svg.si_grab:hover .si_grab_post_replay {
+        transform-origin: 18px 10.94px;
+        animation: si_grab_stem .34s ease-in-out .46s;
+      }
+      svg.si_grab:hover .si_grab_auto, svg.si_grab:hover .si_grab_post { transform: none !important }
+      svg.si_grab:hover .si_grab_lane { stroke-dashoffset: 0 !important; opacity: 1 !important }
+    }
+    @media (max-width: 32px) {
+      svg.si_grab:root .si_grab_auto, svg.si_grab:root .si_grab_replay { animation: none }
+      svg.si_grab:root .si_grab_replay > path,
+      svg.si_grab:root .si_grab_post_replay > path:first-child { stroke-width: .74 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#00AB51" stroke-width=".59" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_grab_auto" style="--si_grab_x:4.26px; --si_grab_delay:0s">
+      <g class="si_grab_replay">
+        <path d="M6.4 9.65C5.95 9.43 5.48 9.34 4.91 9.34C3.02 9.34 1.58 10.72 1.58 12.59C1.58 14.4 2.95 15.85 4.76 15.85C5.66 15.85 6.42 15.56 6.95 15.04V12.42H4.77"/>
+        <g class="si_grab_lane" stroke="#13C28B">
+          <g class="si_grab_lane_replay">
+            <path pathLength="100" d="M6.32 10.69C5.94 10.43 5.48 10.3 4.91 10.3C3.6 10.3 2.54 11.27 2.54 12.59C2.54 13.88 3.51 14.89 4.79 14.89C5.3 14.89 5.73 14.77 5.99 14.58V13.38H4.77"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_grab_auto" style="--si_grab_x:9.6px; --si_grab_delay:.127s">
+      <g class="si_grab_replay">
+        <path d="M8.1 15.69V12.92C8.1 11.51 9.14 10.45 10.54 10.45Q10.88 10.45 11.14 10.54"/>
+        <g class="si_grab_lane" stroke="#13C28B" style="--si_grab_delay:.09s">
+          <g class="si_grab_lane_replay">
+            <path pathLength="100" d="M9.06 15.69V12.92C9.06 12.04 9.69 11.41 10.54 11.41Q10.68 11.41 10.79 11.44"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_grab_auto" style="--si_grab_x:13.79px; --si_grab_delay:.143s">
+      <g class="si_grab_replay">
+        <path d="M14.26 15.64Q14.03 15.7 13.78 15.7C12.47 15.7 11.42 14.65 11.42 13.29V12.89C11.42 11.53 12.46 10.45 13.79 10.45C15.12 10.45 16.16 11.53 16.16 12.89V15.69"/>
+        <g class="si_grab_lane" stroke="#13C28B" style="--si_grab_delay:.18s">
+          <g class="si_grab_lane_replay">
+            <path pathLength="100" d="M14.21 14.66Q14.01 14.74 13.78 14.74C12.98 14.74 12.38 14.1 12.38 13.29V12.89C12.38 12.07 12.99 11.41 13.79 11.41C14.59 11.41 15.2 12.07 15.2 12.89V15.69"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_grab_auto" style="--si_grab_x:19.8px; --si_grab_delay:.27s">
+      <g class="si_grab_replay">
+        <g class="si_grab_post">
+          <g class="si_grab_post_replay">
+            <path d="M17.54 8.25V10.94"/>
+            <path stroke="#13C28B" d="M18.5 8.25V10.08"/>
+          </g>
+        </g>
+        <path d="M17.19 12.76C18.38 11.28 19.05 10.45 19.99 10.45C21.36 10.45 22.42 11.54 22.42 12.93V13.26C22.42 14.63 21.34 15.7 19.99 15.7C19.17 15.7 18.45 15.28 18.02 14.62"/>
+        <g class="si_grab_lane" stroke="#13C28B">
+          <g class="si_grab_lane_replay">
+            <path pathLength="100" d="M17.19 14.29C18.82 12.24 19.34 11.41 19.99 11.41C20.81 11.41 21.46 12.07 21.46 12.93V13.26C21.46 14.1 20.81 14.74 19.99 14.74C19.38 14.74 18.89 14.29 18.76 13.69"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
