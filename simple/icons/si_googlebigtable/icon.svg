@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_googlebigtable">
+  <style>
+    @keyframes si_googlebigtable_turn {
+      0% { transform: rotate(-60deg) scale(.96) }
+      48% { transform: rotate(5deg) scale(1.044) }
+      72% { transform: rotate(-2deg) scale(.99) }
+      100% { transform: none }
+    }
+    @keyframes si_googlebigtable_stack {
+      0% { transform: translateY(-1.2px) scale(.38,.5) }
+      30% { transform: translateY(-.55px) scale(.84,1.01) }
+      50% { transform: translateY(.14px) scale(1.04,.84) }
+      71% { transform: translateY(-.09px) scale(.96,1.04) }
+      87% { transform: translateY(.04px) scale(1.01,.97) }
+      100% { transform: none }
+    }
+    @keyframes si_googlebigtable_cap {
+      0% { transform: translateY(-.48px) scale(.52,.61) }
+      24% { transform: translateY(-.77px) scale(.73,.78) }
+      47% { transform: translateY(.33px) scale(1.045,.83) }
+      68% { transform: translateY(-.15px) scale(.95,1.045) }
+      84% { transform: translateY(.06px) scale(1.016,.96) }
+      100% { transform: none }
+    }
+    .si_googlebigtable_frame { --si_googlebigtable_motion: si_googlebigtable_turn 740ms; --si_googlebigtable_pivot: 12px 12px }
+    .si_googlebigtable_base { --si_googlebigtable_motion: si_googlebigtable_stack 535ms; --si_googlebigtable_pivot: 12px 15.15px }
+    .si_googlebigtable_row { --si_googlebigtable_motion: si_googlebigtable_stack 555ms 100ms; --si_googlebigtable_pivot: 12px 12.39px }
+    .si_googlebigtable_lid { --si_googlebigtable_motion: si_googlebigtable_cap 610ms 190ms; --si_googlebigtable_pivot: 12px 9.27px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_googlebigtable > g, svg.si_googlebigtable:hover > g > g {
+        transform-origin: var(--si_googlebigtable_pivot);
+        animation: var(--si_googlebigtable_motion) cubic-bezier(.3,.03,.32,1) backwards;
+      }
+      svg.si_googlebigtable:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googlebigtable_frame" fill="#2394FF">
+    <g>
+      <path id="si_googlebigtable_fold" d="M3.19 6.54 8.38 3.43Q9.32 2.87 10.28 3.43L13.65 5.24C14.4 5.64 13.92 6.64 13.1 6.32L9.94 5.08Q9.32 4.81 8.69 5.08L4.47 7.22C3.94 7.49 3.48 7.6 2.99 7.5C2.53 7.4 2.65 6.86 3.19 6.54Z"/>
+      <use href="#si_googlebigtable_fold" transform="rotate(60 12 12)"/>
+      <use href="#si_googlebigtable_fold" transform="rotate(120 12 12)"/>
+      <use href="#si_googlebigtable_fold" transform="rotate(180 12 12)"/>
+      <use href="#si_googlebigtable_fold" transform="rotate(240 12 12)"/>
+      <use href="#si_googlebigtable_fold" transform="rotate(300 12 12)"/>
+    </g>
+  </g>
+  <g class="si_googlebigtable_base" fill="#356FEF">
+    <g>
+      <path id="si_googlebigtable_band" d="M8.31 14Q8.31 13.54 8.74 13.75L11.52 15.09Q12 15.32 12.48 15.09L15.26 13.75Q15.69 13.54 15.69 14V14.62Q15.69 15.1 15.23 15.32L12.63 16.6Q12 16.9 11.37 16.6L8.77 15.32Q8.31 15.1 8.31 14.62Z"/>
+    </g>
+  </g>
+  <g class="si_googlebigtable_row" fill="#356FEF">
+    <g><use href="#si_googlebigtable_band" y="-2.76"/></g>
+  </g>
+  <g class="si_googlebigtable_lid" fill="#2394FF">
+    <g>
+      <path d="M11.33 7.47Q12 7.16 12.67 7.47L15.29 8.68C15.89 8.96 15.89 9.58 15.29 9.86L12.67 11.07Q12 11.38 11.33 11.07L8.71 9.86C8.11 9.58 8.11 8.96 8.71 8.68Z"/>
+    </g>
+  </g>
+</svg>
