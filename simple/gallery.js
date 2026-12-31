@@ -1279,5 +1279,6 @@ const simpleIcons = {
 "si_googlepubsub":{"title":"Google Pub/Sub","slug":"googlepubsub","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Share"},
 "si_googlescholar":{"title":"Google Scholar","slug":"googlescholar","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg","group":5,"jelly":"GraduationCap"},
 "si_googlesearchconsole":{"title":"Google Search Console","slug":"googlesearchconsole","hex":"458CF5","source":"https://search.google.com/search-console","group":5,"jelly":"Monitor"},
-"si_googlestreetview":{"title":"Google Street View","slug":"googlestreetview","hex":"FEC111","source":"https://developers.google.com/streetview/ready/branding","guidelines":"https://developers.google.com/streetview/ready/branding","group":3,"jelly":"Medal"}
+"si_googlestreetview":{"title":"Google Street View","slug":"googlestreetview","hex":"FEC111","source":"https://developers.google.com/streetview/ready/branding","guidelines":"https://developers.google.com/streetview/ready/branding","group":3,"jelly":"Medal"},
+"si_googlesummerofcode":{"title":"Google Summer of Code","slug":"googlesummerofcode","hex":"F9AB00","source":"https://summerofcode.withgoogle.com","aliases":{"aka":["GSoC"]},"group":2,"jelly":"Sun"}
 }
