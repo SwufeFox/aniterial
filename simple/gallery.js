@@ -1526,5 +1526,6 @@ const simpleIcons = {
 "si_iris":{"title":"IRIS","slug":"iris","hex":"25313C","source":"https://www.iris.co.uk","group":5,"jelly":"Views"},
 "si_irobot":{"title":"iRobot","slug":"irobot","hex":"6CB86A","source":"https://www.irobot.com","group":4,"jelly":"Restore"},
 "si_isc2":{"title":"ISC2","slug":"isc2","hex":"468145","source":"https://www.isc2.org","aliases":{"aka":["(ISC)²"]},"group":4,"jelly":"Check"},
-"si_isro":{"title":"ISRO","slug":"isro","hex":"F58220","source":"https://www.isro.gov.in/publications.html","aliases":{"aka":["Indian Space Research Organization"]},"group":2,"jelly":"Rocket"}
+"si_isro":{"title":"ISRO","slug":"isro","hex":"F58220","source":"https://www.isro.gov.in/publications.html","aliases":{"aka":["Indian Space Research Organization"]},"group":2,"jelly":"Rocket"},
+"si_issuu":{"title":"Issuu","slug":"issuu","hex":"F36D5D","source":"https://issuu.com/press","guidelines":"https://issuu.com/press","group":1,"jelly":"Target"}
 }
