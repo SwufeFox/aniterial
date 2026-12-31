@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_fathom">
+  <style>
+    .si_fathom_pebble { transform-origin: 12px 12px }
+    .si_fathom_slash { transform-origin: 17px 12px }
+    @keyframes si_fathom_bounce {
+      0%, 100% { transform: none }
+      18% { transform: translateY(.86px) rotate(6deg) scale(1.045,.825) }
+      41% { transform: translateY(-.18px) rotate(-5.5deg) scale(.915,1.027) }
+      63% { transform: translateY(.27px) rotate(3deg) scale(1.026,.944) }
+      82% { transform: rotate(-1.6deg) scale(.985,1.014) }
+    }
+    @keyframes si_fathom_flick {
+      0%, 15%, 100% { transform: none }
+      34% { transform: translate(-.32px,.88px) rotate(-6deg) scale(1.09,.57) }
+      53% { transform: translateY(-.54px) rotate(-2deg) scale(.97,1.055) }
+      70% { transform: translate(.14px,.25px) rotate(1.5deg) scale(1.04,.94) }
+      86% { transform: translateY(-.1px) scale(.985,1.022) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_fathom > .si_fathom_pebble,
+      svg.si_fathom:hover .si_fathom_pebble > .si_fathom_pebble {
+        animation: si_fathom_bounce 750ms ease-in-out;
+      }
+      svg.si_fathom > .si_fathom_slash,
+      svg.si_fathom:hover .si_fathom_slash > .si_fathom_slash {
+        animation: si_fathom_flick 800ms ease-in-out;
+      }
+      svg.si_fathom:hover > .si_fathom_pebble,
+      svg.si_fathom:hover > .si_fathom_slash { transform: none !important }
+    }
+  </style>
+  <g class="si_fathom_pebble">
+    <g class="si_fathom_pebble">
+      <path fill="#AC94FF" d="M1.9 12.23C1.11 8.19 1.85 5.52 6.12 3.79C9.77 2.31 14.05 .91 16.66 2.02L14 8L1.9 12.23Z"/>
+      <path fill="#7660EC" d="M1.9 12.23C1.59 9.24 3.58 6.75 7.03 5.2C10.44 3.67 14.65 1.28 16.66 2.02C19.27 3.11 20.62 6.32 21.68 10.07C23.05 14.9 22.43 18 18.04 19.99C14.13 21.76 10.14 22.98 7.45 21.93C4.28 20.69 2.66 16.12 1.9 12.23Z"/>
+    </g>
+  </g>
+  <g fill="#fff">
+    <path d="M5.16 15.67V9.49C5.16 8.17 5.84 7.54 7.12 7.54H7.55Q7.92 7.54 7.92 7.91V8.57Q7.92 8.94 7.55 8.94H7.21Q6.7 8.94 6.7 9.51V10.03H7.49Q7.86 10.03 7.86 10.4V11.03Q7.86 11.4 7.49 11.4H6.7V15.67Q6.7 16.03 6.34 16.03H5.52Q5.16 16.03 5.16 15.67Z"/>
+    <path fill-rule="evenodd" d="M9.25 11.72C9.36 10.55 10.37 9.78 11.74 9.78C13.25 9.78 14.13 10.63 14.13 11.98V13.49L13.54 15.84Q13.49 16.03 13.29 16.03H12.99Q12.65 16.03 12.65 15.66V15.59C12.29 15.92 11.74 16.13 11.06 16.13C9.74 16.13 8.94 15.37 8.94 14.23C8.94 12.98 9.88 12.52 11.16 12.34L12.64 12.14V11.99C12.64 11.37 12.29 11.04 11.68 11.04C11.13 11.04 10.79 11.31 10.67 11.76Q10.61 12 10.35 12H9.53Q9.22 12 9.25 11.72ZM12.64 13.3L11.43 13.49C10.74 13.6 10.41 13.79 10.41 14.21C10.41 14.64 10.74 14.87 11.3 14.87C12.08 14.87 12.64 14.45 12.64 13.66Z"/>
+  </g>
+  <g class="si_fathom_slash">
+    <g class="si_fathom_slash">
+      <path fill="#fff" d="M17.38 7.24Q17.45 6.96 17.77 6.96H18.81Q19.24 6.96 19.13 7.38L16.6 16.88Q16.52 17.16 16.21 17.16H15.17Q14.74 17.16 14.85 16.74Z"/>
+    </g>
+  </g>
+</svg>
