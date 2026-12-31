@@ -1144,5 +1144,6 @@ const simpleIcons = {
 "si_freelancermap":{"title":"freelancermap","slug":"freelancermap","hex":"00CFD6","source":"https://freelancermap.de","group":5,"jelly":"Link"},
 "si_freenas":{"title":"FreeNAS","slug":"freenas","hex":"343434","source":"https://github.com/freenas/webui/blob/fd668f4c5920fe864fd98fa98e20fd333336c609/src/assets/images/logo.svg","group":8,"jelly":"Database"},
 "si_freenet":{"title":"freenet","slug":"freenet","hex":"84BC34","source":"https://www.freenet.ag","group":4,"jelly":"Sprout"},
-"si_freepik":{"title":"Freepik","slug":"freepik","hex":"1273EB","source":"https://commons.wikimedia.org/wiki/File:Freepik.svg","group":5,"jelly":"Image"}
+"si_freepik":{"title":"Freepik","slug":"freepik","hex":"1273EB","source":"https://commons.wikimedia.org/wiki/File:Freepik.svg","group":5,"jelly":"Image"},
+"si_freetube":{"title":"FreeTube","slug":"freetube","hex":"F04242","source":"https://github.com/FreeTubeApp/FreeTube/blob/45053d084104e8566b8f16263cafd9df0c013e7f/_icons/iconBlackSmall.svg","group":1,"jelly":"Play"}
 }
