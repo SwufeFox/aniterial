@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_express" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="#1089ED" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_express_route {
+      0%   { stroke-dashoffset: 96; transform: scale(.94,.84) }
+      38%  { stroke-dashoffset: 9; transform: scale(1.02,1.07) }
+      49%  { stroke-dashoffset: 0; transform: scale(1.04,.985) }
+      66%  { transform: scale(.995,1.04) }
+      82%  { transform: scale(1.005,.995) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_express_letter {
+      0%,13% { opacity: 0; stroke-dashoffset: 103; transform: rotate(-19deg) scale(.84,.74) }
+      17%  { opacity: 1; stroke-dashoffset: 94 }
+      40%  { stroke-dashoffset: 19; transform: rotate(4deg) scale(.965,1.035) }
+      51%  { stroke-dashoffset: 0; transform: rotate(-3deg) scale(1.035,.91) }
+      67%  { transform: rotate(2deg) scale(.965,1.055) }
+      82%  { transform: rotate(-1deg) scale(1.015,.98) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_express_cross {
+      0%,42% { opacity: 0; stroke-dashoffset: 104; transform: scale(.85) }
+      46%  { opacity: 1; stroke-dashoffset: 91 }
+      62%  { stroke-dashoffset: 0; transform: translate(.63px,-.86px) scale(1.085) }
+      76%  { transform: translate(-.08px,.11px) scale(.95) }
+      88%  { transform: translate(.13px,-.18px) scale(1.02) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_express_route { transform-origin: 12px 12px; animation: si_express_route 750ms ease-in-out }
+      .si_express_letter { transform-origin: 8.25px 12px; animation: si_express_letter 780ms ease-in-out }
+      .si_express_cross { transform-origin: 13.9px 15.72px; animation: si_express_cross 800ms ease-in-out }
+      svg.si_express:hover > g {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      svg.si_express:hover > g > g { transform-origin: inherit; animation: inherit }
+    }
+  </style>
+  <g class="si_express_route" stroke="#795BF0" stroke-width="1.68">
+    <g>
+      <path pathLength="100" stroke-dasharray="101 120" d="M14.6 9.22 11.96 5.63Q11.46 4.92 10.51 4.92H4.06Q2.26 4.92 2.26 6.72V17.28Q2.26 19.08 4.06 19.08H21.01Q22.11 19.08 21.47 18.22L18.72 14.78"/>
+    </g>
+  </g>
+  <g class="si_express_letter" stroke-width="1.72">
+    <g>
+      <path pathLength="100" stroke-dasharray="101 120" d="M5.55 12.42 10.74 11.52Q11.18 11.44 11.09 10.94C10.85 9.27 9.88 8.22 8.41 8.22 6.5 8.22 5.52 9.91 5.52 12.09 5.52 14.38 6.65 15.78 8.34 15.78 9.31 15.78 10.06 15.38 10.58 14.68"/>
+    </g>
+  </g>
+  <g class="si_express_cross" stroke-width="1.87">
+    <g>
+      <path pathLength="100" stroke-dasharray="101 120" d="m13.9 15.72 5.94-8.07"/>
+    </g>
+  </g>
+</svg>

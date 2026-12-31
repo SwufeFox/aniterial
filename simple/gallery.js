@@ -1016,5 +1016,6 @@ const simpleIcons = {
 "si_expedia":{"title":"Expedia","slug":"expedia","hex":"191E3B","source":"https://brandfolder.com/portals/brand-expedia","guidelines":"https://brandfolder.com/portals/brand-expedia","group":5,"jelly":"ExternalLink"},
 "si_expensify":{"title":"Expensify","slug":"expensify","hex":"0185FF","source":"https://use.expensify.com/press-kit","guidelines":"https://use.expensify.com/press-kit","group":5,"jelly":"Context"},
 "si_expertsexchange":{"title":"Experts Exchange","slug":"expertsexchange","hex":"00AAE7","source":"https://www.experts-exchange.com","group":5,"jelly":"Close"},
-"si_expo":{"title":"Expo","slug":"expo","hex":"1C2024","source":"https://expo.dev/brand/","guidelines":"https://expo.dev/brand/","group":8,"jelly":"Chevron"}
+"si_expo":{"title":"Expo","slug":"expo","hex":"1C2024","source":"https://expo.dev/brand/","guidelines":"https://expo.dev/brand/","group":8,"jelly":"Chevron"},
+"si_express":{"title":"Express","slug":"express","hex":"0A0A0A","source":"https://github.com/openjs-foundation/artwork/blob/3816245ebbf4707bdafde748350ac8476b6b5b62/projects/express/express-icon-black.svg","aliases":{"aka":["Express.js"]},"group":8,"jelly":"Code"}
 }
