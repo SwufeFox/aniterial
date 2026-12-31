@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_headphonezone" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Headphone Zone">
+  <style>
+    .si_headphonezone_cone,.si_headphonezone_coneReplay { transform-origin:11px 10.8px }
+    .si_headphonezone_tabs,.si_headphonezone_tabsReplay { transform-origin:12px 10.8px }
+    .si_headphonezone_wave,.si_headphonezone_waveReplay { transform-origin:10.6px 13.45px }
+    @keyframes si_headphonezone_beat {
+      0%,94%,100% { transform:none }
+      11% { transform:scale(1.036,.86) }
+      24% { transform:scale(.947,1.06) }
+      36% { transform:scale(1.025,.966) }
+      45% { transform:scale(1) }
+      54% { transform:scale(1.023,.905) }
+      66% { transform:scale(.967,1.042) }
+      79% { transform:scale(1.013,.979) }
+    }
+    @keyframes si_headphonezone_rebound {
+      0%,6%,100% { transform:none }
+      17% { transform:scale(1.03,.81) }
+      31% { transform:scale(.97,1.08) }
+      42% { transform:scale(1.014,.956) }
+      50% { transform:scale(1) }
+      60% { transform:scale(1.023,.875) }
+      73% { transform:scale(.98,1.055) }
+      86% { transform:scale(1.009,.978) }
+    }
+    @keyframes si_headphonezone_echo {
+      0%,10%,53% { transform:scale(.89); opacity:0 }
+      20% { transform:scale(1.01); opacity:.87 }
+      42%,83%,100% { transform:scale(1.33); opacity:0 }
+      63% { transform:scale(1.01); opacity:.68 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_headphonezone_cone,svg.si_headphonezone:hover .si_headphonezone_coneReplay {
+        animation:si_headphonezone_beat .8s ease-in-out
+      }
+      .si_headphonezone_tabs,svg.si_headphonezone:hover .si_headphonezone_tabsReplay {
+        animation:si_headphonezone_rebound .8s ease-in-out
+      }
+      .si_headphonezone_wave,svg.si_headphonezone:hover .si_headphonezone_waveReplay {
+        animation:si_headphonezone_echo .8s ease-out
+      }
+      svg.si_headphonezone:hover .si_headphonezone_auto { transform:none!important }
+      svg.si_headphonezone:hover .si_headphonezone_wave { opacity:1!important }
+      svg.si_headphonezone:hover .si_headphonezone_waveReplay { opacity:0 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_headphonezone_auto si_headphonezone_tabs">
+    <g class="si_headphonezone_tabsReplay">
+      <path fill="#289FFF" d="M9.78 8.54C8.96 7.86 9.09 5.88 9.47 4.33Q9.59 3.83 10.13 3.68L16.2 1.89Q17.36 1.55 17.28 2.72L17.09 5.17Q17.06 5.53 17.31 5.83L22.02 11.46Q22.66 12.23 21.89 12.8L18.48 15.29C17.58 10.88 14.71 8.06 9.78 8.54Z"/>
+    </g>
+  </g>
+  <g class="si_headphonezone_auto si_headphonezone_cone">
+    <g class="si_headphonezone_coneReplay">
+      <path fill="#5639FA" d="M9.29 7.76C13.96 6.84 19.02 9.1 20.36 13.51C20.15 18.44 16.1 22.32 11.08 22.32C5.9 22.32 1.71 18.16 1.71 13C1.71 10.14 3.03 7.47 5.02 5.81C5.65 5.28 6.03 5.48 6.08 6.23C6.16 7.5 6.62 8.77 7.37 10.02Q7.62 10.44 7.29 10.91A4.17 4.17 0 1 0 10.02 9.32Q9.26 9.36 9.29 7.76Z"/>
+      <g class="si_headphonezone_auto si_headphonezone_wave" opacity="0">
+        <g class="si_headphonezone_waveReplay">
+          <path d="M6.16 10.1A5.56 5.56 0 1 0 15.7 11.23" fill="none" stroke="#289FFF" stroke-width="1.32" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
