@@ -1476,5 +1476,6 @@ const simpleIcons = {
 "si_immich":{"title":"Immich","slug":"immich","hex":"4250AF","source":"https://github.com/immich-app/immich/blob/25c9b779e4d19bc34551f8b137266a459e0d70e1/design/immich-logo.svg","group":5,"jelly":"Camera"},
 "si_imou":{"title":"Imou","slug":"imou","hex":"E89313","source":"https://www.imoulife.com/support/download/userManual","group":2,"jelly":"History"},
 "si_improvmx":{"title":"ImprovMX","slug":"improvmx","hex":"2FBEFF","source":"https://improvmx.com","group":5,"jelly":"Send"},
-"si_indeed":{"title":"Indeed","slug":"indeed","hex":"003A9B","source":"https://indeed.design/resources","group":5,"jelly":"Assign"}
+"si_indeed":{"title":"Indeed","slug":"indeed","hex":"003A9B","source":"https://indeed.design/resources","group":5,"jelly":"Assign"},
+"si_indiansuperleague":{"title":"Indian Super League","slug":"indiansuperleague","hex":"ED2F21","source":"https://indiansuperleague.com","group":1,"jelly":"Group"}
 }
