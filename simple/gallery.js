@@ -1244,5 +1244,6 @@ const simpleIcons = {
 "si_googleadsense":{"title":"Google AdSense","slug":"googleadsense","hex":"4285F4","source":"https://www.google.com/adsense/","group":5,"jelly":"Columns"},
 "si_googleappsscript":{"title":"Google Apps Script","slug":"googleappsscript","hex":"4285F4","source":"https://github.com/simple-icons/simple-icons/issues/3556#issuecomment-800482267","group":5,"jelly":"Workspace"},
 "si_googleassistant":{"title":"Google Assistant","slug":"googleassistant","hex":"4285F4","source":"https://assistant.google.com","group":5,"jelly":"More"},
-"si_googleauthenticator":{"title":"Google Authenticator","slug":"googleauthenticator","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Authenticator_(April_2023).svg","group":5,"jelly":"Settings"}
+"si_googleauthenticator":{"title":"Google Authenticator","slug":"googleauthenticator","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Authenticator_(April_2023).svg","group":5,"jelly":"Settings"},
+"si_googlebigquery":{"title":"Google BigQuery","slug":"googlebigquery","hex":"669DF6","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Search"}
 }
