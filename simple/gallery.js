@@ -1161,5 +1161,6 @@ const simpleIcons = {
 "si_furrynetwork":{"title":"Furry Network","slug":"furrynetwork","hex":"2E75B4","source":"https://furrynetwork.com","group":5,"jelly":"Group"},
 "si_fusionauth":{"title":"FusionAuth","slug":"fusionauth","hex":"F58320","source":"https://fusionauth.io/brand-logo-guidelines","guidelines":"https://fusionauth.io/brand-logo-guidelines","group":2,"jelly":"Lock"},
 "si_futurelearn":{"title":"FutureLearn","slug":"futurelearn","hex":"DE00A5","source":"https://www.futurelearn.com","group":7,"jelly":"Sort"},
-"si_fyle":{"title":"Fyle","slug":"fyle","hex":"FF2E63","source":"https://www.fylehq.com","group":1,"jelly":"Billing"}
+"si_fyle":{"title":"Fyle","slug":"fyle","hex":"FF2E63","source":"https://www.fylehq.com","group":1,"jelly":"Billing"},
+"si_g2":{"title":"G2","slug":"g2","hex":"FF492C","source":"https://www.g2.com","guidelines":"https://company.g2.com/brand-resources","group":1,"jelly":"Timer"}
 }
