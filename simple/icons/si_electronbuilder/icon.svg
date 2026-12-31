@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_electronbuilder">
+  <style>
+    @keyframes si_electronbuilder_unfoldLeft {
+      0%, 100% { transform: scaleX(1) skewY(0deg) }
+      21% { transform: scaleX(.46) skewY(-7deg) }
+      47% { transform: scaleX(1.15) skewY(-9deg) }
+      67% { transform: scaleX(.94) skewY(5deg) }
+      85% { transform: scaleX(1.025) skewY(-1.8deg) }
+    }
+    @keyframes si_electronbuilder_unfoldRight {
+      0%, 5%, 100% { transform: scaleX(1) skewY(0deg) }
+      27% { transform: scaleX(.49) skewY(7deg) }
+      54% { transform: scaleX(1.14) skewY(9deg) }
+      73% { transform: scaleX(.95) skewY(-4.5deg) }
+      89% { transform: scaleX(1.02) skewY(1.5deg) }
+    }
+    @keyframes si_electronbuilder_bounce {
+      0%, 12%, 100% { transform: translateY(0) scale(1) }
+      28% { transform: translateY(.62px) scale(1.14,.81) }
+      44% { transform: translateY(-.55px) scale(.92,1.04) }
+      55% { transform: translateY(-.76px) scale(1.04,.96) }
+      72% { transform: translateY(.42px) scale(1.1,.9) }
+      86% { transform: translateY(-.24px) scale(.97,1.03) }
+      95% { transform: translateY(.08px) scale(1.02,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_electronbuilder_left { --si_electronbuilder_motion: si_electronbuilder_unfoldLeft 740ms ease-in-out }
+      .si_electronbuilder_right { --si_electronbuilder_motion: si_electronbuilder_unfoldRight 750ms ease-in-out }
+      .si_electronbuilder_dot {
+        --si_electronbuilder_motion: si_electronbuilder_bounce 800ms ease-in-out;
+        --si_electronbuilder_origin: 12px 4.45px;
+      }
+      svg.si_electronbuilder > g, svg.si_electronbuilder:hover > g > g {
+        transform-origin: var(--si_electronbuilder_origin, 12px 11.28px);
+        animation: var(--si_electronbuilder_motion);
+      }
+      svg.si_electronbuilder:hover > g { transform: none !important }
+    }
+  </style>
+  <g class="si_electronbuilder_left">
+    <g>
+      <path fill="#2F9CFF" d="M12 11.28C10.03 9.25 7.24 7.75 4.43 7.6C3.38 7.54 2.6 8.31 2.6 9.38V17.34C2.6 18.36 3.39 19.08 4.38 19.15C7.06 19.34 9.53 20.36 11.4 22.19Q11.67 22.46 12 22.46L12.66 21.72V11.9Z"/>
+    </g>
+  </g>
+  <g class="si_electronbuilder_right">
+    <g>
+      <path fill="#475FF6" d="M12 11.28C13.97 9.25 16.76 7.75 19.57 7.6C20.62 7.54 21.4 8.31 21.4 9.38V17.34C21.4 18.36 20.61 19.08 19.62 19.15C16.94 19.34 14.47 20.36 12.6 22.19Q12.33 22.46 12 22.46Z"/>
+    </g>
+  </g>
+  <g class="si_electronbuilder_dot">
+    <g>
+      <circle fill="#475FF6" cx="12" cy="4.45" r="3"/>
+    </g>
+  </g>
+</svg>

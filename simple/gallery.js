@@ -956,5 +956,6 @@ const simpleIcons = {
 "si_elasticsearch":{"title":"Elasticsearch","slug":"elasticsearch","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Search"},
 "si_elavon":{"title":"Elavon","slug":"elavon","hex":"0C2074","source":"https://www.elavon.com","group":5,"jelly":"Share"},
 "si_electron":{"title":"Electron","slug":"electron","hex":"47848F","source":"https://www.electronjs.org","group":5,"jelly":"Globe"},
-"si_electronfiddle":{"title":"Electron Fiddle","slug":"electronfiddle","hex":"E79537","source":"https://github.com/electron/fiddle/blob/19360ade76354240630e5660469b082128e1e57e/assets/icons/fiddle.svg","group":2,"jelly":"Key"}
+"si_electronfiddle":{"title":"Electron Fiddle","slug":"electronfiddle","hex":"E79537","source":"https://github.com/electron/fiddle/blob/19360ade76354240630e5660469b082128e1e57e/assets/icons/fiddle.svg","group":2,"jelly":"Key"},
+"si_electronbuilder":{"title":"electron-builder","slug":"electronbuilder","hex":"000000","source":"https://www.electron.build","group":8,"jelly":"Knowledge"}
 }
