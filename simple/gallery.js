@@ -1338,5 +1338,6 @@ const simpleIcons = {
 "si_hackerone":{"title":"HackerOne","slug":"hackerone","hex":"494649","source":"https://www.hackerone.com/branding","guidelines":"https://www.hackerone.com/branding/pages#logo_usage","group":8,"jelly":"Columns"},
 "si_hackerrank":{"title":"HackerRank","slug":"hackerrank","hex":"00EA64","source":"https://www.hackerrank.com/about-us/","group":4,"jelly":"Approval"},
 "si_hackmd":{"title":"HackMD","slug":"hackmd","hex":"453AFF","source":"https://hackmd.io/logo.svg","guidelines":"https://hackmd.io/s/press-kit","group":5,"jelly":"Model"},
-"si_hackster":{"title":"Hackster","slug":"hackster","hex":"2E9FE6","source":"https://www.hackster.io/branding#logos","guidelines":"https://www.hackster.io/branding","group":5,"jelly":"Bolt"}
+"si_hackster":{"title":"Hackster","slug":"hackster","hex":"2E9FE6","source":"https://www.hackster.io/branding#logos","guidelines":"https://www.hackster.io/branding","group":5,"jelly":"Bolt"},
+"si_hal":{"title":"HAL","slug":"hal","hex":"B03532","source":"https://www.ccsd.cnrs.fr/en/brand-guidelines","guidelines":"https://www.ccsd.cnrs.fr/en/brand-guidelines/","group":1,"jelly":"Voice"}
 }

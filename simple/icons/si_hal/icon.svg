@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hal" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_hal_axis { --beat: si_hal_pulse 610ms; --pivot: 0px 0px }
+    .si_hal_wave { --beat: si_hal_spread 660ms 30ms; --pivot: 0px -3.2px }
+    .si_hal_echo { --beat: si_hal_roll 685ms 55ms; --pivot: 0px -6.3px }
+    .si_hal_tip  { --beat: si_hal_pop 710ms 90ms; --pivot: 0px -9.6px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hal_play, .si_hal_play > g { transform-origin: var(--pivot) }
+      .si_hal_play, svg.si_hal:hover .si_hal_play > g { animation: var(--beat) ease-in-out }
+      svg.si_hal:hover .si_hal_play { transform: none !important }
+    }
+    @keyframes si_hal_pulse {
+      0%, 100% { transform: scale(1) }
+      17% { transform: scale(.6,1.08) }
+      38% { transform: scale(1.14,.86) }
+      60% { transform: scale(.91,1.04) }
+      80% { transform: scale(1.035,.97) }
+    }
+    @keyframes si_hal_spread {
+      0%, 100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(-.15px) scale(.79,.9) }
+      38% { transform: translateY(-.56px) scale(1.035,1) }
+      60% { transform: translateY(0) scale(.95,.97) }
+      79% { transform: translateY(-.14px) scale(1.012,1) }
+    }
+    @keyframes si_hal_roll {
+      0%, 100% { transform: translateY(0) scale(1) }
+      16% { transform: translateY(-.28px) scale(.75,.89) }
+      38% { transform: translateY(-1.08px) scale(1.025,1) }
+      60% { transform: translateY(0) scale(.94,.96) }
+      79% { transform: translateY(-.28px) scale(1.02,1) }
+    }
+    @keyframes si_hal_pop {
+      0%, 100% { transform: translateY(0) scale(1) }
+      15% { transform: translateY(-.48px) scale(.77,.82) }
+      38% { transform: translateY(-2.14px) scale(1.2,1.1) }
+      60% { transform: translateY(0) scale(.9,.97) }
+      79% { transform: translateY(-.48px) scale(1.055,1.04) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12 12) rotate(45)">
+    <g class="si_hal_play si_hal_axis"><g>
+      <rect x="-10.65" y="-.98" width="21.3" height="1.96" rx=".89" fill="#f42e50"/>
+    </g></g>
+    <g class="si_hal_play si_hal_wave"><g>
+      <path fill="#ff5241" d="M-8.76-5.65 Q0 .93 8.76-5.65 Q9.03-5.86 8.82-6.18 Q8.57-6.57 8.21-6.95 Q7.97-7.2 7.66-6.95 Q0-1.09-7.66-6.95 Q-7.97-7.2-8.21-6.95 Q-8.57-6.57-8.82-6.18 Q-9.03-5.86-8.76-5.65Z"/>
+    </g></g>
+    <g class="si_hal_play si_hal_echo"><g>
+      <path fill="#ff7625" d="M-5.24-8.97 A5.66 5.66 0 0 0 5.24-8.97 Q5.37-9.3 5.04-9.48 Q4.61-9.72 4.16-9.89 Q3.83-10.02 3.7-9.56 A4.02 4.02 0 0 1-3.7-9.56 Q-3.83-10.02-4.16-9.89 Q-4.61-9.72-5.04-9.48 Q-5.37-9.3-5.24-8.97Z"/>
+    </g></g>
+    <g class="si_hal_play si_hal_tip"><g>
+      <path fill="#ff981c" d="M-2.24-9.85 Q-2.46-10.42-1.9-10.52 Q0-10.86 1.9-10.52 Q2.46-10.42 2.24-9.85 C1.32-8.03-1.32-8.03-2.24-9.85Z"/>
+    </g></g>
+    <g transform="scale(1 -1)">
+      <g class="si_hal_play si_hal_wave"><g>
+        <path fill="#e53683" d="M-8.76-5.65 Q0 .93 8.76-5.65 Q9.03-5.86 8.82-6.18 Q8.57-6.57 8.21-6.95 Q7.97-7.2 7.66-6.95 Q0-1.09-7.66-6.95 Q-7.97-7.2-8.21-6.95 Q-8.57-6.57-8.82-6.18 Q-9.03-5.86-8.76-5.65Z"/>
+      </g></g>
+      <g class="si_hal_play si_hal_echo"><g>
+        <path fill="#b03edf" d="M-5.24-8.97 A5.66 5.66 0 0 0 5.24-8.97 Q5.37-9.3 5.04-9.48 Q4.61-9.72 4.16-9.89 Q3.83-10.02 3.7-9.56 A4.02 4.02 0 0 1-3.7-9.56 Q-3.83-10.02-4.16-9.89 Q-4.61-9.72-5.04-9.48 Q-5.37-9.3-5.24-8.97Z"/>
+      </g></g>
+      <g class="si_hal_play si_hal_tip"><g>
+        <path fill="#8151ff" d="M-2.24-9.85 Q-2.46-10.42-1.9-10.52 Q0-10.86 1.9-10.52 Q2.46-10.42 2.24-9.85 C1.32-8.03-1.32-8.03-2.24-9.85Z"/>
+      </g></g>
+    </g>
+  </g>
+</svg>
