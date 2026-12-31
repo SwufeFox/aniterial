@@ -1117,5 +1117,6 @@ const simpleIcons = {
 "si_ford":{"title":"Ford","slug":"ford","hex":"00274E","source":"https://secure.ford.com/brochures/","group":5,"jelly":"Globe"},
 "si_forgejo":{"title":"Forgejo","slug":"forgejo","hex":"FB923C","source":"https://codeberg.org/forgejo/meta/raw/branch/readme/branding/logo/forgejo-monochrome.svg","guidelines":"https://codeberg.org/forgejo/meta/src/branch/readme/branding/README.md#logo","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Branch"},
 "si_formbricks":{"title":"Formbricks","slug":"formbricks","hex":"00C4B8","source":"https://formbricks.com","group":5,"jelly":"Billing"},
-"si_formik":{"title":"Formik","slug":"formik","hex":"2563EB","source":"https://formik.org","group":5,"jelly":"Archive"}
+"si_formik":{"title":"Formik","slug":"formik","hex":"2563EB","source":"https://formik.org","group":5,"jelly":"Archive"},
+"si_formspree":{"title":"Formspree","slug":"formspree","hex":"E5122E","source":"https://formspree.io","group":1,"jelly":"Priority"}
 }

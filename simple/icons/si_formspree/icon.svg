@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_formspree" width="128" height="128" viewBox="0 0 24 24" fill="#ff582f">
+  <style>
+    .si_formspree_first {
+      transform-origin: 3px 4.375px;
+      --si_formspree_motion: si_formspree_fill 440ms ease-in-out;
+    }
+    .si_formspree_second {
+      transform-origin: 3px 12px;
+      --si_formspree_motion: si_formspree_fill 440ms ease-in-out 160ms;
+    }
+    .si_formspree_button {
+      transform-origin: 8px 19.625px;
+      --si_formspree_motion: si_formspree_send 800ms ease-in-out;
+    }
+    .si_formspree_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_formspree_load, svg.si_formspree:hover .si_formspree_replay {
+        animation: var(--si_formspree_motion);
+      }
+      svg.si_formspree:hover .si_formspree_load {
+        transform: none !important;
+        fill: inherit !important;
+      }
+    }
+    @keyframes si_formspree_fill {
+      0%, 100% { transform: scale(1); fill: #ff582f }
+      22% { transform: scale(.49,1.09); fill: #fa2645 }
+      51% { transform: scale(1.1,.86); fill: #ff4034 }
+      73% { transform: scale(.94,1.05); fill: #ff582f }
+      88% { transform: scale(1.02,.98) }
+    }
+    @keyframes si_formspree_send {
+      0%, 39%, 100% { transform: translate(0,0) scale(1); fill: #fa2645 }
+      52% { transform: translate(-.4px,1.25px) scale(1.13,.67); fill: #de1434 }
+      66% { transform: translate(5.8px,0) scale(1.32,.92); fill: #ff4934 }
+      79% { transform: translate(-.95px,0) scale(.86,1.13); fill: #fa2645 }
+      90% { transform: translate(.46px,0) scale(1.05,.96) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_formspree_first si_formspree_load">
+    <g class="si_formspree_replay">
+      <rect x="3" y="1.5" width="18" height="5.75" rx="1.85"/>
+    </g>
+  </g>
+  <g class="si_formspree_second si_formspree_load">
+    <g class="si_formspree_replay">
+      <rect x="3" y="9.125" width="18" height="5.75" rx="1.85"/>
+    </g>
+  </g>
+  <g fill="#fa2645">
+    <g class="si_formspree_button si_formspree_load">
+      <g class="si_formspree_replay">
+        <rect x="3" y="16.75" width="10.125" height="5.75" rx="1.85"/>
+      </g>
+    </g>
+  </g>
+</svg>
