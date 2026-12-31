@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_frappe" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_frappe_snap {
+      0%, 100% { transform: none }
+      25% { transform: translate(3.25px,-1.15px) rotate(-8deg) scale(.79,1.15) }
+      37% { transform: translate(.75px,-.65px) rotate(-3deg) scale(1.18,.9) }
+      46% { transform: translate(-.95px,.38px) scale(.9,1.06) }
+      62% { transform: translate(.42px,-.32px) rotate(2deg) scale(1.07,.95) }
+      79% { transform: translate(-.16px,.12px) scale(.98,1.02) }
+    }
+    @keyframes si_frappe_lock {
+      0%, 85%, 100% { transform: none }
+      16% { transform: translate(-2.85px,.75px) rotate(-5deg) scale(.91,1.05) }
+      34% { transform: translate(.95px,-.18px) rotate(3deg) scale(1.08,.95) }
+      48% { transform: translate(-.36px,.32px) scale(.96,1.04) }
+      66% { transform: translate(.16px,-.11px) scale(1.02,.99) }
+    }
+    @keyframes si_frappe_press {
+      0%, 10%, 93%, 100% { transform: none }
+      28% { transform: scale(.956,1.032) }
+      49% { transform: scale(1.068,.89) }
+      64% { transform: scale(.965,1.046) }
+      78% { transform: scale(1.016,.977) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_frappe_plaque { --si_frappe_motion: si_frappe_press; --si_frappe_origin: 12px 17px }
+      .si_frappe_bar { --si_frappe_motion: si_frappe_snap; --si_frappe_origin: 12.3px 7.6px }
+      .si_frappe_elbow { --si_frappe_motion: si_frappe_lock; --si_frappe_origin: 9.2px 12.3px }
+      svg.si_frappe .si_frappe_load, svg.si_frappe:hover .si_frappe_replay {
+        transform-origin: var(--si_frappe_origin);
+        animation: var(--si_frappe_motion) .8s cubic-bezier(.35,0,.26,1);
+      }
+      svg.si_frappe:hover .si_frappe_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_frappe_plaque si_frappe_load">
+    <g class="si_frappe_replay">
+      <rect x="1.75" y="1.75" width="20.5" height="20.5" rx="3.6" fill="#088BFF"/>
+      <path fill="#0668EC" d="M1.75 18.65C2.06 19.8 3.46 20.4 5.35 20.4H18.65C20.54 20.4 21.94 19.8 22.25 18.65A3.6 3.6 0 0 1 18.65 22.25H5.35A3.6 3.6 0 0 1 1.75 18.65Z"/>
+      <g class="si_frappe_bar si_frappe_load" fill="#FFF">
+        <g class="si_frappe_replay">
+          <path d="M9.15 6.45H15.45A1.15 1.15 0 0 1 15.45 8.75H9.15A1.15 1.15 0 0 1 9.15 6.45Z"/>
+        </g>
+      </g>
+      <g class="si_frappe_elbow si_frappe_load" fill="#FFF">
+        <g class="si_frappe_replay">
+          <path d="M9.2 11.15H14.55A1.15 1.15 0 0 1 14.55 13.45H10.4V16.05A1.2 1.2 0 0 1 8 16.05V12.35A1.2 1.2 0 0 1 9.2 11.15Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

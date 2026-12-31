@@ -1133,5 +1133,6 @@ const simpleIcons = {
 "si_framer":{"title":"Framer","slug":"framer","hex":"0055FF","source":"https://framer.com","group":5,"jelly":"File"},
 "si_framework":{"title":"Framework","slug":"framework","hex":"000000","source":"https://frame.work","group":8,"jelly":"Settings"},
 "si_framework7":{"title":"Framework7","slug":"framework7","hex":"EE350F","source":"https://github.com/framework7io/framework7-website/blob/2a1e32290c795c2070ffc7019ba7276614e00de0/public/i/logo.svg","group":1,"jelly":"Stop"},
-"si_franprix":{"title":"Franprix","slug":"franprix","hex":"EC6237","source":"https://www.franprix.fr","group":2,"jelly":"Sprout"}
+"si_franprix":{"title":"Franprix","slug":"franprix","hex":"EC6237","source":"https://www.franprix.fr","group":2,"jelly":"Sprout"},
+"si_frappe":{"title":"Frappe","slug":"frappe","hex":"0089FF","source":"https://github.com/frappe/frappe/blob/1331fa6f721122805d15894fa3bd9eb90dccdca2/frappe/public/images/frappe-framework-logo.svg","group":5,"jelly":"Filter"}
 }
