@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_htcvive" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_htcvive_tilt {
+      0%   { transform: rotate(-5deg) skewX(7deg) scale(.89,.78) }
+      21%  { transform: rotate(2deg) skewX(-11deg) scale(.92,1.09) }
+      43%  { transform: rotate(3.5deg) skewX(-3deg) scale(1.015,.91) }
+      67%  { transform: rotate(-2deg) skewX(6deg) scale(.97,1.035) }
+      84%  { transform: rotate(.8deg) skewX(-2deg) scale(1.01,.985) }
+      100% { transform: none }
+    }
+    @keyframes si_htcvive_refract {
+      0%   { transform: rotate(-8deg) }
+      30%  { transform: rotate(6deg) }
+      56%  { transform: rotate(-4deg) }
+      78%  { transform: rotate(1.5deg) }
+      100% { transform: none }
+    }
+    @keyframes si_htcvive_track {
+      0%   { stroke-dashoffset: 0 }
+      14%  { stroke-dashoffset: -9 }
+      37%  { stroke-dashoffset: -37 }
+      63%  { stroke-dashoffset: -72 }
+      82%  { stroke-dashoffset: -96 }
+      91%  { stroke-dashoffset: -101.8 }
+      100% { stroke-dashoffset: -100 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_htcvive_frame { transform-origin: 12px 13px }
+      .si_htcvive_facet { transform-origin: 13.2px 7.5px }
+      .si_htcvive_frame.si_htcvive_auto, svg.si_htcvive:hover .si_htcvive_frame.si_htcvive_again {
+        animation: si_htcvive_tilt 740ms ease-in-out
+      }
+      .si_htcvive_facet.si_htcvive_auto, svg.si_htcvive:hover .si_htcvive_facet.si_htcvive_again {
+        animation: si_htcvive_refract 760ms ease-in-out
+      }
+      .si_htcvive_scan.si_htcvive_auto, svg.si_htcvive:hover .si_htcvive_scan.si_htcvive_again {
+        animation: si_htcvive_track 800ms linear
+      }
+      svg.si_htcvive:hover .si_htcvive_auto { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_htcvive_loop">
+      <path clip-rule="evenodd" d="M10.68 2.75H13.32Q14.13 2.75 14.55 3.46L22.29 16.81Q22.7 17.52 22.29 18.24L20.98 20.52Q20.56 21.25 19.72 21.25H4.28Q3.44 21.25 3.02 20.52L1.71 18.24Q1.3 17.52 1.71 16.81L9.45 3.46Q9.87 2.75 10.68 2.75Z
+        M12 7.6C11.25 7.6 10.58 7.87 10.02 8.4C8.2 10.11 6.93 12.37 6.39 14.82C6.06 16.31 6.9 17.75 8.29 18.16C10.69 18.88 13.31 18.88 15.71 18.16C17.1 17.75 17.94 16.31 17.61 14.82C17.07 12.37 15.8 10.11 13.98 8.4C13.42 7.87 12.75 7.6 12 7.6Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_htcvive_frame si_htcvive_auto">
+    <g class="si_htcvive_frame si_htcvive_again">
+      <g clip-path="url(#si_htcvive_loop)">
+        <path fill="#00b3e3" d="M0 0H24V24H0Z"/>
+        <g class="si_htcvive_facet si_htcvive_auto">
+          <g class="si_htcvive_facet si_htcvive_again">
+            <path fill="#65dff8" d="M16-1 13.2 7.5 21.6 21H27V-1Z"/>
+          </g>
+        </g>
+        <path fill="#259aff" d="M0 20.45 7.6 15.8H16.4L24 20.45V24H0Z"/>
+        <g class="si_htcvive_scan si_htcvive_auto">
+          <g class="si_htcvive_scan si_htcvive_again">
+            <path fill="none" stroke="#fff" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="5.2 94.8" pathLength="100"
+              d="M8.94 7.81 10.1 5.8Q10.74 4.72 12 4.72T13.9 5.8L19.95 16.3Q20.48 17.21 19.96 18.06Q19.47 18.88 18.42 19Q12 20.96 5.58 19Q4.53 18.88 4.04 18.06Q3.52 17.21 4.05 16.3Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
