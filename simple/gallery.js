@@ -1289,5 +1289,6 @@ const simpleIcons = {
 "si_grab":{"title":"Grab","slug":"grab","hex":"00B14F","source":"https://en.wikipedia.org/wiki/File:Grab_(application)_logo.svg","group":4,"jelly":"Repost"},
 "si_gradio":{"title":"Gradio","slug":"gradio","hex":"F97316","source":"https://www.gradio.app","group":2,"jelly":"Flame"},
 "si_gradle":{"title":"Gradle","slug":"gradle","hex":"02303A","source":"https://gradle.com/brand","guidelines":"https://gradle.com/brand","group":5,"jelly":"Approval"},
-"si_gradleplaypublisher":{"title":"Gradle Play Publisher","slug":"gradleplaypublisher","hex":"82B816","source":"https://github.com/Triple-T/gradle-play-publisher/blob/df4eadf1ca6b5bad50e21be0b21816722ed50342/assets/logo.svg","license":{"type":"MIT"},"aliases":{"aka":["gpp","Triple-T"]},"group":4,"jelly":"Check"}
+"si_gradleplaypublisher":{"title":"Gradle Play Publisher","slug":"gradleplaypublisher","hex":"82B816","source":"https://github.com/Triple-T/gradle-play-publisher/blob/df4eadf1ca6b5bad50e21be0b21816722ed50342/assets/logo.svg","license":{"type":"MIT"},"aliases":{"aka":["gpp","Triple-T"]},"group":4,"jelly":"Check"},
+"si_grafana":{"title":"Grafana","slug":"grafana","hex":"F46800","source":"https://grafana.com","group":2,"jelly":"Flame"}
 }

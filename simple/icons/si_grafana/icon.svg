@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_grafana" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_grafana_coil {
+      0%   { transform: rotate(8deg) scale(.8,.84) }
+      17%  { transform: rotate(36deg) scale(.94,.79) }
+      46%  { transform: rotate(-23deg) scale(.96,1.005) }
+      71%  { transform: rotate(8deg) scale(1,.97) }
+      89%  { transform: rotate(-2.5deg) scale(.99,1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_grafana_flare {
+      0%   { transform: scale(.92,.86) }
+      23%  { transform: rotate(24deg) scale(1.04,.63) }
+      54%  { transform: rotate(-15deg) scale(.95,1.12) }
+      76%  { transform: rotate(7deg) scale(1.01,.93) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_grafana_spin, svg.si_grafana:hover .si_grafana_replay {
+        transform-origin: 12px 12px;
+        animation: si_grafana_coil 740ms ease-in-out;
+      }
+      .si_grafana_petal, svg.si_grafana:hover .si_grafana_petal > use {
+        transform-origin: 0 0;
+        animation: si_grafana_flare 470ms ease-in-out var(--si_grafana_delay,0ms) backwards;
+      }
+      svg.si_grafana:hover .si_grafana_spin, svg.si_grafana:hover .si_grafana_petal {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_grafana_flame">
+      <path fill="#ff602c" d="M-2.26-.12C-2.04-1.12-1.72-1.87-.98-2.4L.84-2.73C1.62-2.25 2.06-1.27 2.22-.16Q2.27.13 1.94.16Q0 .4-2.03.16Q-2.33.13-2.26-.12Z"/>
+      <path fill="#ffc444" d="M-.98-2.4C-.53-2.73-.38-3.03-.31-3.35Q-.22-3.82.24-3.56Q.64-3.33.91-2.98C1.93-1.67.3-.52-.76-.57C-1.76-.61-1.72-1.87-.98-2.4Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_grafana_spin">
+    <g class="si_grafana_replay">
+      <path fill="#ff602c" d="M21.64 11.08C21.17 6.74 17.66 3.57 12.95 3.57C8.04 3.57 4.26 7.4 4.26 12.34C4.26 17.16 8.13 20.84 12.93 20.84C16.96 20.84 19.83 17.98 19.83 14.1C19.83 11.08 17.5 8.78 14.34 8.78C12 8.78 10.34 10.61 10.34 12.99C10.34 15.44 12.93 16.82 15.07 15.7C15.82 15.31 15.46 14.37 14.65 14.58C13.26 14.93 12.15 14.14 12.15 12.97C12.15 11.8 13.08 10.89 14.31 10.89C16 10.89 17.2 12.29 17.2 14.1C17.2 16.27 15.46 18.05 13.12 18.05C10.19 18.05 7.78 15.69 7.78 12.48C7.78 8.99 10.39 6.33 14.03 6.33C17.16 6.33 19.6 8.26 20.52 11.35C20.72 12.01 21.72 11.83 21.64 11.08Z"/>
+      <g transform="translate(17.22 5.97) rotate(34) scale(.77)">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+      <g transform="translate(12.75 5.11) scale(1 1.01)" style="--si_grafana_delay:55ms">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+      <g transform="translate(7.13 7.78) rotate(-45) scale(1.14 1.1)" style="--si_grafana_delay:110ms">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+      <g transform="translate(5.65 13.51) rotate(-108) scale(1.02 1.03)" style="--si_grafana_delay:165ms">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+      <g transform="translate(8.56 18.1) rotate(-150) scale(1 .99)" style="--si_grafana_delay:220ms">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+      <g transform="translate(15.04 19.24) rotate(162) scale(.91 .83)" style="--si_grafana_delay:275ms">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+      <g transform="translate(18.66 15.74) rotate(113) scale(.75 .8)" style="--si_grafana_delay:330ms">
+        <g class="si_grafana_petal"><use href="#si_grafana_flame"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
