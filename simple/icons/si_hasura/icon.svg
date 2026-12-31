@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hasura" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_hasura_ring {
+      0%,100% { transform: scale(1) }
+      16% { transform: scale(1.045,.945) }
+      34% { transform: scale(.985,1.045) }
+      55% { transform: scale(1) }
+      80% { transform: scale(1.055) }
+    }
+    @keyframes si_hasura_signal {
+      0% { transform: rotate(0deg) }
+      13% { transform: rotate(-18deg) }
+      82% { transform: rotate(371deg) }
+      100% { transform: rotate(360deg) }
+    }
+    @keyframes si_hasura_reply {
+      0%,100% { transform: none }
+      15% { transform: translateY(.42px) rotate(-9deg) scale(.99,.75) }
+      33% { transform: translateY(-.32px) rotate(6deg) scale(.82,1.04) }
+      52% { transform: rotate(-3deg) scale(.89) }
+      74% { transform: rotate(5deg) scale(1.055) }
+      87% { transform: rotate(-2deg) scale(.99,.94) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hasura_ring { --si_hasura_motion: si_hasura_ring 750ms ease-in-out }
+      .si_hasura_signal { --si_hasura_motion: si_hasura_signal 750ms cubic-bezier(.42,0,.3,1) }
+      .si_hasura_reply { --si_hasura_motion: si_hasura_reply 800ms ease-in-out }
+      .si_hasura_run, svg.si_hasura:hover .si_hasura_run > g {
+        transform-origin: 12px 12px;
+        animation: var(--si_hasura_motion);
+      }
+      svg.si_hasura:hover .si_hasura_run { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hasura_run si_hasura_ring" stroke="#00A5C0" stroke-width="2.25">
+    <g>
+      <circle cx="12" cy="12" r="9.35"/>
+      <g class="si_hasura_run si_hasura_signal">
+        <g>
+          <path d="M12 2.65A9.35 9.35 0 0 1 20.21 16.47" stroke="#4BB8FF" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_hasura_run si_hasura_reply" stroke="#00A5C0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path d="M9.35 7.5H10.4Q10.8 7.5 11 7.95L14.35 14.75Q14.9 15.95 15.75 15.95M12.2 10.4L8.35 15.95"/>
+    </g>
+  </g>
+</svg>
