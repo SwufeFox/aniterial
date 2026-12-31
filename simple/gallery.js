@@ -1269,5 +1269,6 @@ const simpleIcons = {
 "si_googlehome":{"title":"Google Home","slug":"googlehome","hex":"4285F4","source":"https://home.google.com/welcome/","group":5,"jelly":"Home"},
 "si_googlejules":{"title":"Google Jules","slug":"googlejules","hex":"715CD7","source":"https://jules.google","group":5,"jelly":"Code"},
 "si_googlekeep":{"title":"Google Keep","slug":"googlekeep","hex":"FFBB00","source":"https://about.google/brand-resource-center/logos-list/","group":3,"jelly":"Lightbulb"},
-"si_googlelens":{"title":"Google Lens","slug":"googlelens","hex":"4285F4","source":"https://www.google.com","group":5,"jelly":"Camera"}
+"si_googlelens":{"title":"Google Lens","slug":"googlelens","hex":"4285F4","source":"https://www.google.com","group":5,"jelly":"Camera"},
+"si_googlemarketingplatform":{"title":"Google Marketing Platform","slug":"googlemarketingplatform","hex":"4285F4","source":"https://about.google/brand-resource-center/logos-list/","group":5,"jelly":"Retry"}
 }
