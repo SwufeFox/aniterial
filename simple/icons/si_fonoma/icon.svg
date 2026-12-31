@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fonoma" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_fonoma_dot {
+      --si_fonoma_motion: si_fonoma_send;
+      --si_fonoma_pivot: 5.25px 7.1px;
+      stroke-dasharray: .01 12;
+      stroke: #09CDA4;
+    }
+    .si_fonoma_pill {
+      --si_fonoma_motion: si_fonoma_receive;
+      --si_fonoma_pivot: 18.75px 7.1px;
+      stroke-dasharray: 4.5 12;
+      stroke: #00A58A;
+    }
+    .si_fonoma_part, .si_fonoma_part > g {
+      transform-origin: var(--si_fonoma_pivot);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fonoma_part, svg.si_fonoma:hover .si_fonoma_part > g {
+        animation: var(--si_fonoma_motion) .6s cubic-bezier(.42,0,.24,1) var(--si_fonoma_delay,0s) backwards;
+      }
+      svg.si_fonoma:hover .si_fonoma_part {
+        transform: none !important;
+      }
+    }
+    @keyframes si_fonoma_send {
+      0%, 100% { transform: none; stroke-dasharray: .01 12 }
+      15% { transform: translate(-.62px,-.4px) scale(.87,1.1); stroke-dasharray: .01 12 }
+      39% { transform: translate(.3px,-.15px) scale(1.02,.91); stroke-dasharray: 4.4 12 }
+      54% { transform: translate(.1px,-.18px) scale(.97,1.05); stroke-dasharray: 4.4 12 }
+      75% { transform: translate(-.68px,-.2px) scale(.98,1.02); stroke-dasharray: .01 12 }
+      85% { transform: translate(-.2px,-.15px) scale(.91,1.08) }
+      94% { transform: translateX(.04px) scale(1.02,.985) }
+    }
+    @keyframes si_fonoma_receive {
+      0%, 95%, 100% { transform: none; stroke-dasharray: 4.5 12 }
+      15% { transform: translateX(.2px) scale(.98,1.01); stroke-dasharray: 3.8 12 }
+      39% { transform: translate(.6px,-.2px) scale(1,.94); stroke-dasharray: .01 12 }
+      47% { transform: translate(.4px,-.55px) scale(.85,1.13); stroke-dasharray: .01 12 }
+      54% { transform: translate(.1px,-.15px) scale(1.01,.99); stroke-dasharray: .01 12 }
+      75% { transform: translate(-.15px,-.1px) scale(1.03,.96); stroke-dasharray: 4.4 12 }
+      88% { transform: translateX(.18px) scale(.98,1.015); stroke-dasharray: 4.4 12 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="7.5" stroke-linecap="round">
+    <g class="si_fonoma_part si_fonoma_dot">
+      <g><path d="M5.25 7.1h4.4"/></g>
+    </g>
+    <g class="si_fonoma_part si_fonoma_pill">
+      <g><path d="M18.75 7.1h-4.4"/></g>
+    </g>
+    <g transform="rotate(180 12 12)" style="--si_fonoma_delay:.2s">
+      <g class="si_fonoma_part si_fonoma_dot">
+        <g><path d="M5.25 7.1h4.4"/></g>
+      </g>
+      <g class="si_fonoma_part si_fonoma_pill">
+        <g><path d="M18.75 7.1h-4.4"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
