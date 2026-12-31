@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_knexdotjs" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_knexdotjs .si_knexdotjs_load, .si_knexdotjs .si_knexdotjs_replay {
+        transform-origin: 12px 12px;
+      }
+      .si_knexdotjs .si_knexdotjs_load, svg.si_knexdotjs:hover .si_knexdotjs_replay {
+        animation: var(--si_knexdotjs_motion) cubic-bezier(.4,0,.3,1);
+      }
+      svg.si_knexdotjs:hover .si_knexdotjs_load { transform: none !important }
+      .si_knexdotjs_wheel { --si_knexdotjs_motion: si_knexdotjs_turn 740ms }
+      .si_knexdotjs_axial { --si_knexdotjs_motion: si_knexdotjs_lock 720ms }
+      .si_knexdotjs_diagonal { --si_knexdotjs_motion: si_knexdotjs_lock 720ms 48ms }
+      .si_knexdotjs_hub { --si_knexdotjs_motion: si_knexdotjs_snap 800ms }
+      @keyframes si_knexdotjs_turn {
+        0%   { transform: rotate(-90deg) scale(1) }
+        19%  { transform: rotate(-104deg) scale(1.01,.94) }
+        62%  { transform: rotate(10deg) scale(.985,1.015) }
+        78%  { transform: rotate(-4deg) scale(1.01,.99) }
+        90%  { transform: rotate(1.4deg) scale(1) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_knexdotjs_lock {
+        0%,100% { transform: rotate(0deg) scale(1) }
+        20% { transform: rotate(3deg) scale(.91) }
+        42% { transform: rotate(-7deg) scale(.96) }
+        66% { transform: rotate(4deg) scale(1.045) }
+        82% { transform: rotate(-1.5deg) scale(.975) }
+      }
+      @keyframes si_knexdotjs_snap {
+        0%,100% { transform: scale(1) }
+        17% { transform: scale(1.045) }
+        41% { transform: scale(.87) }
+        65% { transform: scale(1.055) }
+        81% { transform: scale(.945) }
+        92% { transform: scale(1.018) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_knexdotjs_fork" d="M9.78 2.75a.82.82 0 0 1 1.4-.86l.66 1.08q.16.26.32 0l.66-1.08a.82.82 0 0 1 1.4.86l-1.24 1.97q-.13.2-.13.44v.43q0 .48-.48.48h-.74q-.48 0-.48-.48v-.43q0-.24-.13-.44Z"/>
+    <g id="si_knexdotjs_cross" fill="#FA821C">
+      <use href="#si_knexdotjs_fork"/>
+      <use href="#si_knexdotjs_fork" transform="rotate(90 12 12)"/>
+      <use href="#si_knexdotjs_fork" transform="rotate(180 12 12)"/>
+      <use href="#si_knexdotjs_fork" transform="rotate(270 12 12)"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_knexdotjs_wheel si_knexdotjs_load">
+    <g class="si_knexdotjs_replay">
+      <g stroke="#D46129">
+        <path id="si_knexdotjs_spokes" stroke-width="1.21" d="M12 6V9.8M12 14.2V18M6 12H9.8M14.2 12H18"/>
+        <use href="#si_knexdotjs_spokes" transform="rotate(45 12 12)"/>
+        <circle cx="12" cy="12" r="6.13" stroke-width="1.46"/>
+      </g>
+      <g class="si_knexdotjs_axial si_knexdotjs_load">
+        <g class="si_knexdotjs_replay">
+          <use href="#si_knexdotjs_cross"/>
+        </g>
+      </g>
+      <g class="si_knexdotjs_diagonal si_knexdotjs_load">
+        <g class="si_knexdotjs_replay">
+          <use href="#si_knexdotjs_cross" transform="rotate(45 12 12)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_knexdotjs_hub si_knexdotjs_load">
+    <g class="si_knexdotjs_replay">
+      <circle cx="12" cy="12" r="2.22" stroke="#FA821C" stroke-width="1.42"/>
+    </g>
+  </g>
+</svg>
