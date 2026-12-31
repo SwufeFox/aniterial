@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hive_blockchain" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_hive_blockchain_block { --si_hive_blockchain_action:si_hive_blockchain_press; transform-origin:6.7px 12px }
+    .si_hive_blockchain_facet { --si_hive_blockchain_action:si_hive_blockchain_sweep; transform-origin:6.7px 12px }
+    .si_hive_blockchain_link { --si_hive_blockchain_action:si_hive_blockchain_slide; transform-origin:13px 7.2px }
+    .si_hive_blockchain_tip { --si_hive_blockchain_action:si_hive_blockchain_send; transform-origin:22.46px 12px }
+    .si_hive_blockchain_auto > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_hive_blockchain_auto,
+      svg.si_hive_blockchain:hover .si_hive_blockchain_auto > g {
+        animation:var(--si_hive_blockchain_action) .8s cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_hive_blockchain:hover .si_hive_blockchain_auto { transform:none !important }
+    }
+    @keyframes si_hive_blockchain_press {
+      0%,87%,100% { transform:none }
+      17% { transform:translateX(-.52px) scale(1.035,.73) }
+      36% { transform:translateX(.06px) scale(.87,1.045) }
+      55% { transform:translateX(-.18px) scale(1.026,.93) }
+      71% { transform:scale(.987,1.013) }
+    }
+    @keyframes si_hive_blockchain_sweep {
+      0%,89%,100% { transform:none }
+      17% { transform:translateX(-3.6px) rotate(-12deg) }
+      40% { transform:translateX(3.9px) rotate(8deg) }
+      60% { transform:translateX(-.95px) rotate(-3deg) }
+      75% { transform:translateX(.28px) }
+    }
+    @keyframes si_hive_blockchain_slide {
+      0%,14%,93%,100% { transform:none }
+      34% { transform:translate(-1.05px,-1.82px) scale(.89) }
+      50% { transform:translate(.13px,.22px) scale(1.014) }
+      66% { transform:translate(-.29px,-.5px) scale(.973) }
+      81% { transform:translate(.05px,.09px) }
+    }
+    @keyframes si_hive_blockchain_send {
+      0%,32%,100% { transform:none }
+      47% { transform:translateX(-.29px) scale(.99,1.025) }
+      61% { transform:translateX(.83px) scale(.86,.79) }
+      76% { transform:translateX(-.24px) scale(1.012,1.04) }
+      88% { transform:translateX(.12px) scale(.985,.97) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_hive_blockchain_gem">
+      <path d="M5.88 3.86C6.25 3.21 7.15 3.21 7.52 3.86L11.84 11.37Q12.2 12 11.84 12.63L7.52 20.14C7.15 20.79 6.25 20.79 5.88 20.14L1.56 12.63Q1.2 12 1.56 11.37Z"/>
+    </clipPath>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_hive_blockchain_auto si_hive_blockchain_block">
+    <g>
+      <g clip-path="url(#si_hive_blockchain_gem)">
+        <path fill="#E50732" d="M1 3H12.5V21H1Z"/>
+        <g class="si_hive_blockchain_auto si_hive_blockchain_facet">
+          <g><path fill="#FF3B60" d="M-18-18H31L-17 42H-18Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#FF3B60">
+    <g class="si_hive_blockchain_auto si_hive_blockchain_link">
+      <g><path d="M10.13 3.37H11.8Q12.38 3.37 12.67 3.87L16.31 10.19Q16.75 10.98 15.86 10.98H14.19Q13.63 10.98 13.33 10.46L9.7 4.16Q9.23 3.37 10.13 3.37Z"/></g>
+    </g>
+    <g transform="translate(0 24) scale(1 -1)">
+      <g class="si_hive_blockchain_auto si_hive_blockchain_link">
+        <g><path d="M10.13 3.37H11.8Q12.38 3.37 12.67 3.87L16.31 10.19Q16.75 10.98 15.86 10.98H14.19Q13.63 10.98 13.33 10.46L9.7 4.16Q9.23 3.37 10.13 3.37Z"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_hive_blockchain_auto si_hive_blockchain_tip">
+    <g>
+      <path fill="#E50732" d="M15.43 3.37H17.09Q17.67 3.37 17.98 3.89L22.28 11.36Q22.65 12 22.28 12.64L17.98 20.11Q17.67 20.63 17.09 20.63H15.43Q14.53 20.63 14.99 19.84L19.19 12.55Q19.5 12 19.19 11.45L14.99 4.16Q14.53 3.37 15.43 3.37Z"/>
+    </g>
+  </g>
+</svg>

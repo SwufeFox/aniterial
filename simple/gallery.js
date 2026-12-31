@@ -1391,5 +1391,6 @@ const simpleIcons = {
 "si_hilton":{"title":"Hilton","slug":"hilton","hex":"231F20","source":"https://www.hilton.com","guidelines":"https://stories.hilton.com/media-kit-hilton-corporate","group":8,"jelly":"Bookmark"},
 "si_hiltonhotelsandresorts":{"title":"Hilton Hotels & Resorts","slug":"hiltonhotelsandresorts","hex":"1E4380","source":"https://www.hilton.com/en/brands/hilton-hotels","group":5,"jelly":"Globe"},
 "si_hitachi":{"title":"Hitachi","slug":"hitachi","hex":"E60027","source":"https://commons.wikimedia.org/wiki/File:Hitachi_inspire_the_next-Logo.svg","group":1,"jelly":"Checkpoint"},
-"si_hive":{"title":"Hive","slug":"hive","hex":"FF7A00","source":"https://www.hivehome.com","group":2,"jelly":"Priority"}
+"si_hive":{"title":"Hive","slug":"hive","hex":"FF7A00","source":"https://www.hivehome.com","group":2,"jelly":"Priority"},
+"si_hive_blockchain":{"title":"Hive","slug":"hive_blockchain","hex":"E31337","source":"https://hive.io/brand","group":1,"jelly":"Branch"}
 }
