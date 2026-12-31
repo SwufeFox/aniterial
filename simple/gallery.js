@@ -1691,5 +1691,6 @@ const simpleIcons = {
 "si_lapce":{"title":"Lapce","slug":"lapce","hex":"3B82F6","source":"https://github.com/lapce/lapce/blob/95c4cf2d87083e348c0b621d0be0ea17f79ed703/extra/images/logo.svg","group":5,"jelly":"Play"},
 "si_laragon":{"title":"Laragon","slug":"laragon","hex":"0E83CD","source":"https://laragon.org","group":5,"jelly":"Home"},
 "si_laravel":{"title":"Laravel","slug":"laravel","hex":"FF2D20","source":"https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211","group":1,"jelly":"Model"},
-"si_laravelhorizon":{"title":"Laravel Horizon","slug":"laravelhorizon","hex":"405263","source":"https://github.com/laravel/horizon/blob/79ed572422d0ff789e9673a6dd9579026f14233a/public/img/horizon.svg","group":5,"jelly":"Status"}
+"si_laravelhorizon":{"title":"Laravel Horizon","slug":"laravelhorizon","hex":"405263","source":"https://github.com/laravel/horizon/blob/79ed572422d0ff789e9673a6dd9579026f14233a/public/img/horizon.svg","group":5,"jelly":"Status"},
+"si_laravelnova":{"title":"Laravel Nova","slug":"laravelnova","hex":"252D37","source":"https://nova.laravel.com","group":5,"jelly":"Retry"}
 }

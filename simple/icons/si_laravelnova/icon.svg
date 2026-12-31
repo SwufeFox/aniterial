@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_laravelnova">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_laravelnova_spin, .si_laravelnova_turn { transform-origin: 12px 12px }
+      .si_laravelnova_spin, svg.si_laravelnova:hover .si_laravelnova_turn {
+        animation: si_laravelnova_unwind 750ms ease-in-out;
+      }
+      svg.si_laravelnova:hover .si_laravelnova_spin { transform: none !important }
+      .si_laravelnova_flow, svg.si_laravelnova:hover .si_laravelnova_glide {
+        animation: si_laravelnova_glint 800ms linear;
+      }
+      @keyframes si_laravelnova_unwind {
+        0% { transform: rotate(0deg) scale(1) }
+        14% { transform: rotate(12deg) scale(.955,1.02) }
+        67% { transform: rotate(-192deg) scale(1.035,.98) }
+        84% { transform: rotate(-176deg) scale(.99,1.01) }
+        100% { transform: rotate(-180deg) scale(1) }
+      }
+      @keyframes si_laravelnova_glint {
+        0%, 10% { stroke-dashoffset: 0 }
+        24% { stroke-dashoffset: -3 }
+        40% { stroke-dashoffset: -15 }
+        62% { stroke-dashoffset: -36 }
+        78% { stroke-dashoffset: -46 }
+        87% { stroke-dashoffset: -49.5 }
+        100% { stroke-dashoffset: -48.3 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_laravelnova_spin">
+    <g class="si_laravelnova_turn" fill="#3F6BA4">
+      <path id="si_laravelnova_arm" d="M17.48 2.36C15.95 1.52 14.19 1.14 12.46 1.14C9.33 1.14 6.44 2.25 4.29 4.43C2.71 6.05 1.86 8.23 1.86 10.55C1.86 15.37 5.75 19.24 10.55 19.24C12.96 19.24 15.32 18.62 16.97 16.97C18.91 15.03 18.91 11.87 16.97 9.93C15.03 7.99 11.85 7.97 9.9 9.9A.92.92 0 0 0 11.2 11.2C12.44 9.98 14.44 9.99 15.67 11.23C16.89 12.45 16.89 14.45 15.67 15.67C14.41 16.93 12.5 17.4 10.55 17.4C6.77 17.4 3.7 14.34 3.7 10.55C3.7 8.74 4.37 7.02 5.61 5.75C7.39 3.88 9.84 2.83 12.46 2.83C13.96 2.83 15.41 3.1 16.66 3.74A.8.8 0 0 0 17.48 2.36Z"/>
+      <use href="#si_laravelnova_arm" transform="rotate(180 12 12)"/>
+      <g class="si_laravelnova_flow" fill="none" stroke="#26E0AA" stroke-linecap="round" stroke-width=".89" stroke-dasharray="4.15 7 4.15 33">
+        <g class="si_laravelnova_glide">
+          <path id="si_laravelnova_arc" d="M12.46 1.985C9.58 1.985 6.92 3.07 4.95 5.09C3.54 6.54 2.78 8.48 2.78 10.55C2.78 14.85 6.26 18.32 10.55 18.32C12.73 18.32 14.86 17.78 16.32 16.32C17.9 14.74 17.9 12.16 16.32 10.58C14.74 9 12.15 8.98 10.55 10.55"/>
+          <use href="#si_laravelnova_arc" transform="rotate(180 12 12)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
