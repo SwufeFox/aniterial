@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_geopandas" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_geopandas_frame { transform-origin:12px 12px; --motion:si_geopandas_bounce; --time:760ms; --delay:0ms }
+    .si_geopandas_bars { --motion:si_geopandas_plot; --time:640ms; --drop:0px; --lift:0px; --start:.52; --squat:.39 }
+    .si_geopandas_mid { --delay:80ms; --fall:1.48px }
+    .si_geopandas_right { --delay:160ms; --fall:.73px }
+    .si_geopandas_foot { --start:.76; --squat:.7 }
+    .si_geopandas_dot { --drop:var(--fall); --lift:-.4px; --start:.89; --squat:.81 }
+    .si_geopandas_top { --drop:calc(var(--fall) + .13px); --lift:-.82px }
+    .si_geopandas_replay { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_geopandas_auto, svg.si_geopandas:hover .si_geopandas_replay {
+        animation:var(--motion) var(--time) cubic-bezier(.34,0,.28,1) var(--delay) backwards
+      }
+      svg.si_geopandas:hover .si_geopandas_auto { transform:none!important }
+      .si_geopandas_trace, svg.si_geopandas:hover .si_geopandas_echo {
+        animation:si_geopandas_sweep 800ms ease-in-out
+      }
+      svg.si_geopandas:hover .si_geopandas_trace { visibility:hidden }
+    }
+    @keyframes si_geopandas_plot {
+      0% { transform:translateY(var(--drop)) scaleY(var(--start)) }
+      12% { transform:translateY(var(--drop)) scaleY(var(--squat)) }
+      44% { transform:translateY(var(--lift)) scaleY(1.085) }
+      64% { transform:translateY(0) scaleY(.934) }
+      81% { transform:translateY(0) scaleY(1.015) }
+      100% { transform:none }
+    }
+    @keyframes si_geopandas_bounce {
+      0%,12%,100% { transform:none }
+      27% { transform:scale(1.023,.948) }
+      48% { transform:scale(.987,1.057) }
+      65% { transform:scale(1.043,.97) }
+      81% { transform:scale(.997,1.016) }
+    }
+    @keyframes si_geopandas_sweep {
+      0%,32% { opacity:0; stroke-dasharray:0 105; stroke-dashoffset:0 }
+      45% { opacity:1 }
+      59% { stroke-dasharray:22 105; stroke-dashoffset:-16 }
+      72% { opacity:1 }
+      92%,100% { opacity:0; stroke-dasharray:0 105; stroke-dashoffset:-58 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_geopandas_frame si_geopandas_auto">
+    <g class="si_geopandas_replay">
+      <g fill="#17BE88" class="si_geopandas_bars">
+        <g class="si_geopandas_auto" style="transform-origin:9.65px 21.4px">
+          <g class="si_geopandas_replay">
+            <rect x="8.82" y="9.2" width="1.66" height="12.2" rx=".74"/>
+          </g>
+        </g>
+        <g class="si_geopandas_mid">
+          <g class="si_geopandas_top si_geopandas_auto" style="transform-origin:12.65px 9.8px">
+            <g class="si_geopandas_replay">
+              <rect x="11.82" y="6.2" width="1.66" height="3.6" rx=".69"/>
+            </g>
+          </g>
+          <g class="si_geopandas_dot si_geopandas_auto" style="transform-origin:12.65px 12.9px">
+            <g class="si_geopandas_replay">
+              <rect x="11.82" y="11.2" width="1.66" height="1.7" rx=".56"/>
+            </g>
+          </g>
+          <g class="si_geopandas_auto" style="transform-origin:12.65px 17.9px">
+            <g class="si_geopandas_replay">
+              <rect x="11.82" y="14.3" width="1.66" height="3.6" rx=".69"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_geopandas_right">
+          <g class="si_geopandas_top si_geopandas_auto" style="transform-origin:15.65px 12.8px">
+            <g class="si_geopandas_replay">
+              <rect x="14.82" y="9.2" width="1.66" height="3.6" rx=".69"/>
+            </g>
+          </g>
+          <g class="si_geopandas_dot si_geopandas_auto" style="transform-origin:15.65px 15.9px">
+            <g class="si_geopandas_replay">
+              <rect x="14.82" y="14.2" width="1.66" height="1.7" rx=".56"/>
+            </g>
+          </g>
+          <g class="si_geopandas_foot si_geopandas_auto" style="transform-origin:15.65px 20.65px">
+            <g class="si_geopandas_replay">
+              <rect x="14.82" y="17.3" width="1.66" height="3.35" rx=".69"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path fill="#07985B" d="M17.82 4.92h1.66v14.16h-1.66z"/>
+      <g fill="none" stroke-width="1.68">
+        <circle cx="12" cy="12" r="9.66" stroke="#07985B"/>
+        <g transform="rotate(104 12 12)" stroke="#17BE88" stroke-linecap="round">
+          <circle class="si_geopandas_trace" cx="12" cy="12" r="9.66" pathLength="100" opacity="0"/>
+          <circle class="si_geopandas_echo" cx="12" cy="12" r="9.66" pathLength="100" opacity="0"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

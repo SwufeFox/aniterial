@@ -1185,5 +1185,6 @@ const simpleIcons = {
 "si_genius":{"title":"Genius","slug":"genius","hex":"FFFF64","source":"https://genius.com","group":3,"jelly":"Coin"},
 "si_gentoo":{"title":"Gentoo","slug":"gentoo","hex":"54487A","source":"https://wiki.gentoo.org/wiki/Project:Artwork/Artwork#Variations_of_the_.22g.22_logo","guidelines":"https://www.gentoo.org/inside-gentoo/foundation/name-logo-guidelines.html","license":{"type":"CC-BY-SA-2.5"},"group":6,"jelly":"Model"},
 "si_geocaching":{"title":"Geocaching","slug":"geocaching","hex":"00874D","source":"https://www.geocaching.com/about/logousage.aspx","guidelines":"https://www.geocaching.com/about/logousage.aspx","group":4,"jelly":"Location"},
-"si_geode":{"title":"Geode","slug":"geode","hex":"8D7ACF","source":"https://github.com/geode-sdk/website/blob/a6a6aa7eaad8ce699d0e050b2b0c1c0119f3624a/media/geode_logos.zip","group":5,"jelly":"Code"}
+"si_geode":{"title":"Geode","slug":"geode","hex":"8D7ACF","source":"https://github.com/geode-sdk/website/blob/a6a6aa7eaad8ce699d0e050b2b0c1c0119f3624a/media/geode_logos.zip","group":5,"jelly":"Code"},
+"si_geopandas":{"title":"GeoPandas","slug":"geopandas","hex":"139C5A","source":"https://geopandas.org","guidelines":"https://geopandas.org/en/stable/about/logo.html","group":4,"jelly":"Activity"}
 }
