@@ -1523,5 +1523,6 @@ const simpleIcons = {
 "si_ios":{"title":"iOS","slug":"ios","hex":"000000","source":"https://en.wikipedia.org/wiki/IOS","group":8,"jelly":"Smartphone"},
 "si_iota":{"title":"IOTA","slug":"iota","hex":"131F37","source":"https://www.iota.org/connect/brand","guidelines":"https://www.iota.org/connect/brand","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"More"},
 "si_ipfs":{"title":"IPFS","slug":"ipfs","hex":"65C2CB","source":"https://github.com/ipfs-inactive/logo/tree/73169b495332415b174ac2f37ec27c4b2ee8da83","license":{"type":"CC-BY-SA-3.0"},"group":5,"jelly":"Gem"},
-"si_iris":{"title":"IRIS","slug":"iris","hex":"25313C","source":"https://www.iris.co.uk","group":5,"jelly":"Views"}
+"si_iris":{"title":"IRIS","slug":"iris","hex":"25313C","source":"https://www.iris.co.uk","group":5,"jelly":"Views"},
+"si_irobot":{"title":"iRobot","slug":"irobot","hex":"6CB86A","source":"https://www.irobot.com","group":4,"jelly":"Restore"}
 }
