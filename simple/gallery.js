@@ -1070,5 +1070,6 @@ const simpleIcons = {
 "si_files":{"title":"Files","slug":"files","hex":"4285F4","source":"https://files.google.com","group":5,"jelly":"File"},
 "si_filezilla":{"title":"FileZilla","slug":"filezilla","hex":"BF0000","source":"https://commons.wikimedia.org/wiki/File:FileZilla_logo.svg","group":1,"jelly":"Tag"},
 "si_fillout":{"title":"Fillout","slug":"fillout","hex":"FFC738","source":"https://www.fillout.com/brand","group":3,"jelly":"Billing"},
-"si_fineco":{"title":"Fineco","slug":"fineco","hex":"00549F","source":"https://finecobank.com","group":5,"jelly":"Table"}
+"si_fineco":{"title":"Fineco","slug":"fineco","hex":"00549F","source":"https://finecobank.com","group":5,"jelly":"Table"},
+"si_fing":{"title":"Fing","slug":"fing","hex":"009AEE","source":"https://www.fing.com","group":5,"jelly":"Status"}
 }
