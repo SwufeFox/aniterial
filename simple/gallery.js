@@ -1328,5 +1328,6 @@ const simpleIcons = {
 "si_gutenberg":{"title":"Gutenberg","slug":"gutenberg","hex":"000000","source":"https://github.com/WordPress/gutenberg/blob/7829913ae117dfb561d14c600eea7b281afd6556/docs/final-g-wapuu-black.svg","group":8,"jelly":"Knowledge"},
 "si_handm":{"title":"H&M","slug":"handm","hex":"E50010","source":"https://www2.hm.com/en_gb/index.html","group":1,"jelly":"Music"},
 "si_h2database":{"title":"H2 Database","slug":"h2database","hex":"09476B","source":"https://github.com/h2database/h2database/blob/4472d76fc6a77cb079a8a0c24d80dc05dade56e1/h2/src/docsrc/images/h2_v2_3_7.svg","group":5,"jelly":"Database"},
-"si_h3":{"title":"H3","slug":"h3","hex":"1E54B7","source":"https://github.com/uber/h3/blob/71e09dc002b211887c6db525609a449058233a71/website/static/images/h3Logo-color.svg","group":5,"jelly":"Connect"}
+"si_h3":{"title":"H3","slug":"h3","hex":"1E54B7","source":"https://github.com/uber/h3/blob/71e09dc002b211887c6db525609a449058233a71/website/static/images/h3Logo-color.svg","group":5,"jelly":"Connect"},
+"si_habr":{"title":"Habr","slug":"habr","hex":"65A3BE","source":"https://kiosk.habr.com","group":5,"jelly":"Context"}
 }

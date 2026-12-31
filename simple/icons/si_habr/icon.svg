@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_habr" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_habr_ball, .si_habr_ball > g { transform-origin: 11px 11.7px }
+      .si_habr_curls, .si_habr_curls > g { transform-origin: 9.2px 10.7px }
+      .si_habr_loop, .si_habr_loop > g { transform-origin: 12px 14px }
+      .si_habr_ball, svg.si_habr:hover .si_habr_ball > g {
+        animation: si_habr_wind 740ms ease-in-out
+      }
+      .si_habr_curls, svg.si_habr:hover .si_habr_curls > g {
+        animation: si_habr_tug 770ms ease-in-out
+      }
+      .si_habr_loop, svg.si_habr:hover .si_habr_loop > g {
+        animation: si_habr_release 800ms ease-in-out
+      }
+      .si_habr_pen, svg.si_habr:hover .si_habr_pen > g {
+        animation: si_habr_write 620ms linear
+      }
+      svg.si_habr:hover :is(.si_habr_ball,.si_habr_curls,.si_habr_loop) { transform: none !important }
+      svg.si_habr:hover .si_habr_pen { stroke-dashoffset: 0 !important }
+      @keyframes si_habr_wind {
+        0% { transform: rotate(9deg) scale(.8,.87) }
+        23% { transform: rotate(-5deg) scale(1.045,.916) }
+        45% { transform: rotate(4deg) scale(.957,1.034) }
+        68% { transform: rotate(-2deg) scale(1.016,.98) }
+        84% { transform: rotate(.8deg) scale(.995,1.006) }
+        100% { transform: none }
+      }
+      @keyframes si_habr_tug {
+        0%,12% { transform: rotate(-16deg) scale(.73) }
+        34% { transform: rotate(6deg) scale(1.04,1.01) }
+        54% { transform: rotate(-5deg) scale(.93,.95) }
+        76% { transform: rotate(2deg) scale(1.026,1) }
+        100% { transform: none }
+      }
+      @keyframes si_habr_release {
+        0%,26% { transform: rotate(14deg) scale(.6,.82) }
+        49% { transform: rotate(-6deg) scale(1.055,1.025) }
+        68% { transform: rotate(4deg) scale(.95,.96) }
+        84% { transform: rotate(-1.7deg) scale(1.018,1) }
+        100% { transform: none }
+      }
+      @keyframes si_habr_write {
+        0% { stroke-dashoffset: 104 }
+        17% { stroke-dashoffset: 83 }
+        55% { stroke-dashoffset: 45 }
+        82% { stroke-dashoffset: 19 }
+        100% { stroke-dashoffset: 0 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_habr_ball" fill="none" stroke="#0D85C9" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_habr_curls" stroke="#1BC4B7" stroke-width="1.34">
+        <g>
+          <path d="M8.72 10.34C7.23 5.89 10.34 2.07 12.46 2.07C15.08 2.07 13.59 6.12 10.45 9.04"/>
+          <path d="M7.35 11.13C5.02 9.13 2.12 9.38 2.12 11.38C2.12 13.28 5.58 13.75 8.33 12.68"/>
+        </g>
+      </g>
+      <path d="M11.84 13.68C7.14 13.28 3.09 10.18 4.25 7.66C5.49 4.97 10.92 3.77 13.74 5.32C17.62 7.46 14.59 12.9 10.38 14.18C6.01 15.51 4.75 12.42 7.42 9.58C11.75 4.98 19.46 5.52 18.68 9.73C17.86 14.13 9.15 18.78 5.12 17.8C1.55 16.93 4.31 12.61 8.14 10.82C11.73 9.14 16.76 9.55 17.61 13.39C18.6 17.91 12.73 20.83 9.04 19.13C6.21 17.83 7.35 13.13 10.6 11.56"/>
+      <path fill="#0D85C9" stroke="none" d="M6.86 11.97C6.67 9.27 9.25 7.59 11.59 7.97C14.81 8.49 15.88 11.88 13.49 14.04C10.97 16.33 7.05 14.79 6.86 11.97Z"/>
+      <g class="si_habr_loop" stroke="#1BC4B7" stroke-width="1.43">
+        <g>
+          <path d="M10.78 15.05C12.76 11.6 21.88 6.34 21.88 10.61C21.88 14.21 16.29 17.28 12.29 16.09Q10.93 15.69 10.78 15.05Z"/>
+        </g>
+      </g>
+      <g class="si_habr_pen" stroke-width="1.66" stroke-dasharray="104 130">
+        <g>
+          <path pathLength="100" d="M4.32 21.66C7.4 17.7 16.4 15.43 14.57 10.38C13.21 6.63 6.18 7.28 5.83 12.68C5.5 17.78 13.89 14.36 13.23 10.57C12.68 7.41 7.07 10.13 8.18 13.14C9.4 16.44 13.46 8.86 19.91 3.26"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
