@@ -1594,5 +1594,6 @@ const simpleIcons = {
 "si_kakao":{"title":"Kakao","slug":"kakao","hex":"FFCD00","source":"https://www.kakaocorp.com/kakao/introduce/ci","aliases":{"loc":{"ko-KR":"카카오"}},"group":3,"jelly":"More"},
 "si_kakaotalk":{"title":"KakaoTalk","slug":"kakaotalk","hex":"FFCD00","source":"https://commons.wikimedia.org/wiki/File:KakaoTalk_logo.svg","aliases":{"loc":{"ko-KR":"카카오톡"}},"group":3,"jelly":"Reasoning"},
 "si_kalilinux":{"title":"Kali Linux","slug":"kalilinux","hex":"557C94","source":"https://www.kali.org/docs/policy/trademark/","guidelines":"https://www.kali.org/docs/policy/trademark/","group":5,"jelly":"Undo"},
-"si_kamailio":{"title":"Kamailio","slug":"kamailio","hex":"506365","source":"https://www.kamailio.org/pub/kamailio-logos/current","group":5,"jelly":"Retry"}
+"si_kamailio":{"title":"Kamailio","slug":"kamailio","hex":"506365","source":"https://www.kamailio.org/pub/kamailio-logos/current","group":5,"jelly":"Retry"},
+"si_kando":{"title":"Kando","slug":"kando","hex":"EACFCF","source":"https://github.com/kando-menu/design/blob/6506e2656f791b710b49a4774e7ebeaf419a1236/icons/source/blossom_tiny.svg","license":{"type":"CC-BY-4.0"},"group":8,"jelly":"Sprout"}
 }

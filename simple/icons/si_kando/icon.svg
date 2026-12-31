@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_kando" fill="#ff91b5" color="#ae2568">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kando .si_kando_auto, svg.si_kando:hover .si_kando_replay {
+        transform-origin: 12px 4.6px;
+        animation: var(--si_kando_move,si_kando_open) var(--si_kando_time,620ms) cubic-bezier(.34,0,.32,1) var(--si_kando_lag,0ms) backwards;
+      }
+      svg.si_kando:hover .si_kando_auto {
+        transform: none !important;
+        fill: inherit !important;
+        color: inherit !important;
+      }
+      @keyframes si_kando_open {
+        0%   { transform: translateY(4.25px) scale(.33,.29); }
+        35%  { transform: translateY(-.36px) scale(.92,1.07); }
+        54%  { transform: translateY(.31px) scale(1.06,.9); }
+        70%  { transform: translateY(-.1px) scale(.98,1.03); }
+        84%  { transform: translateY(.12px) scale(1.025,.97); }
+        100% { transform: none; }
+      }
+      @keyframes si_kando_pick {
+        0%,10% { transform: translateY(6.79px) scale(.33,.29); fill: #ff91b5; color: #ae2568; }
+        35%    { transform: translateY(2.23px) scale(.93,1.06); }
+        47%    { transform: translateY(2.96px) scale(1.08,.86); fill: #ff76a7; color: #ae2568; }
+        64%    { transform: translateY(-.54px) scale(.97,1.13); fill: #ffd1da; color: #e03b78; }
+        77%    { transform: translateY(.24px) scale(1.06,.94); }
+        89%    { transform: translateY(-.08px) scale(.98,1.02); }
+        100%   { transform: none; fill: #ffb2c8; color: #c32c70; }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_kando_drop" d="M8.7 4.6a3.3 3.3 0 0 1 6.6 0C15.3 6.58 13.14 9.57 12 9.57S8.7 6.58 8.7 4.6Z"/>
+    <path id="si_kando_rim" fill="currentColor" d="M8.7 4.6a3.3 3.3 0 0 1 6.6 0C14.22 2.07 10.04 1.99 8.7 4.6Z"/>
+    <g id="si_kando_petal">
+      <use href="#si_kando_drop"/>
+      <use href="#si_kando_rim" transform="rotate(15 12 4.6)"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(117 12 12)">
+    <g class="si_kando_auto"><g class="si_kando_replay">
+      <use href="#si_kando_petal"/>
+    </g></g>
+  </g>
+  <g transform="rotate(189 12 12)" style="--si_kando_lag:30ms">
+    <g class="si_kando_auto"><g class="si_kando_replay">
+      <use href="#si_kando_petal"/>
+    </g></g>
+  </g>
+  <g transform="rotate(261 12 12)" style="--si_kando_lag:60ms">
+    <g class="si_kando_auto"><g class="si_kando_replay">
+      <use href="#si_kando_petal"/>
+    </g></g>
+  </g>
+  <g transform="rotate(-27 12 12)" style="--si_kando_lag:90ms">
+    <g class="si_kando_auto"><g class="si_kando_replay">
+      <use href="#si_kando_petal"/>
+    </g></g>
+  </g>
+  <g transform="rotate(45 12 12) translate(0 -2.54)" fill="#ffb2c8" color="#c32c70" style="--si_kando_move:si_kando_pick;--si_kando_time:800ms">
+    <g class="si_kando_auto"><g class="si_kando_replay">
+      <use href="#si_kando_drop"/>
+      <use href="#si_kando_rim" transform="rotate(42 12 4.6)"/>
+    </g></g>
+  </g>
+</svg>
