@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fortnite" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_fortnite_body {
+      transform-origin: 12px 12px;
+      --si_fortnite_motion: si_fortnite_dash 750ms;
+    }
+    .si_fortnite_bar {
+      transform-origin: 10.2px 12px;
+      --si_fortnite_motion: si_fortnite_punch 780ms;
+    }
+    .si_fortnite_tip {
+      transform-origin: 15.4px 4.6px;
+      --si_fortnite_motion: si_fortnite_flick 800ms;
+    }
+    @keyframes si_fortnite_dash {
+      0%, 100% { transform: none }
+      23% { transform: translate(-1.75px,1.52px) skewX(7deg) scale(.92,.84) }
+      40% { transform: translate(.44px,-.15px) skewX(-2.1deg) scale(.982,1.065) }
+      60% { transform: translate(-.64px,.45px) skewX(2.1deg) scale(.98,.953) }
+      78% { transform: translate(.19px,-.1px) skewX(-.7deg) scale(1,1.015) }
+    }
+    @keyframes si_fortnite_punch {
+      0%, 8%, 100% { transform: none }
+      29% { transform: scaleX(.74) }
+      46% { transform: scaleX(1.19) }
+      65% { transform: scaleX(.92) }
+      82% { transform: scaleX(1.035) }
+    }
+    @keyframes si_fortnite_flick {
+      0%, 12%, 100% { transform: none }
+      33% { transform: scaleX(.66) }
+      53% { transform: scaleX(1.08) }
+      71% { transform: scaleX(.9) }
+      86% { transform: scaleX(1.035) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fortnite_load, svg.si_fortnite:hover .si_fortnite_replay {
+        animation: var(--si_fortnite_motion) cubic-bezier(.37,0,.24,1);
+      }
+      svg.si_fortnite:hover .si_fortnite_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fortnite_body si_fortnite_load" fill="#2960F5">
+    <g class="si_fortnite_body si_fortnite_replay">
+      <g class="si_fortnite_tip si_fortnite_load" fill="#10C3F4">
+        <g class="si_fortnite_tip si_fortnite_replay">
+          <path d="M14.6 2.2H21.34C22.3 2.2 22.62 3.17 21.68 3.94L18.81 6.08Q17.62 7 15.6 7H14.6Z"/>
+        </g>
+      </g>
+      <path d="M3.05 21.8C1.97 21.8 1.56 21.09 1.96 19.93L6.95 5.02C7.56 3.2 8.89 2.2 10.83 2.2H16.17C17.42 2.2 18.4 2.6 18.9 3.23Q19.43 3.89 18.8 4.61L17.14 6.41C16.75 6.89 16.2 7 15.4 7H12.98Q11.98 7 11.66 7.95L7.76 19.66C7.25 21.12 6.45 21.8 4.96 21.8Z"/>
+      <g class="si_fortnite_bar si_fortnite_load">
+        <g class="si_fortnite_bar si_fortnite_replay">
+          <path d="M8.5 9.4H11Q10.92 10 11.68 10H18C18.87 10 19.08 10.83 18.48 11.41L16.13 13.62Q15.42 14.3 14.25 14.3H10.45C9.5 14.3 9.15 14.7 8.76 15.4H6.6Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
