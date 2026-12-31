@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_karakeep" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_karakeep_book { --si_karakeep_move: si_karakeep_press; transform-origin: 12px 12px }
+      .si_karakeep_spine { --si_karakeep_move: si_karakeep_tap; transform-origin: 7.5px 19.75px }
+      .si_karakeep_fold { --si_karakeep_move: si_karakeep_curl; transform-origin: 13.55px 9px }
+      .si_karakeep_ribbon { --si_karakeep_move: si_karakeep_drop; transform-origin: 16.5px 8.25px }
+      .si_karakeep_play, svg.si_karakeep:hover .si_karakeep_again {
+        animation: var(--si_karakeep_move) .8s cubic-bezier(.35,0,.23,1);
+      }
+      .si_karakeep_again { transform-origin: inherit }
+      svg.si_karakeep:hover .si_karakeep_play { transform: none !important }
+      @keyframes si_karakeep_press {
+        0%, 91%, 100% { transform: none }
+        14% { transform: scale(1.025,.953) }
+        32% { transform: rotate(-2deg) scale(.97,1.035) }
+        54% { transform: rotate(1deg) scale(1.05,.918) }
+        69% { transform: scale(.986,1.024) }
+        81% { transform: scale(1.006,.99) }
+      }
+      @keyframes si_karakeep_tap {
+        0%, 10%, 94%, 100% { transform: none }
+        26% { transform: scale(.965,1.07) }
+        45% { transform: scale(1.025,.96) }
+        59% { transform: scale(1.075,.81) }
+        74% { transform: scale(.974,1.045) }
+        85% { transform: scale(1.01,.985) }
+      }
+      @keyframes si_karakeep_drop {
+        0%, 96%, 100% { transform: none }
+        10% { transform: scale(.97,1.055) }
+        32% { transform: skewX(-7deg) scale(1.035,.46) }
+        50% { transform: skewX(2deg) scale(.965,1.11) }
+        63% { transform: skewX(-2deg) scale(1.045,.86) }
+        77% { transform: scale(.99,1.045) }
+        87% { transform: scale(1.007,.985) }
+      }
+      @keyframes si_karakeep_curl {
+        0%, 11%, 100% { transform: none }
+        23% { transform: rotate(8deg) }
+        39% { transform: rotate(-26deg) scale(1.08,1.12) }
+        56% { transform: rotate(13deg) scale(.95,.86) }
+        71% { transform: rotate(-9deg) }
+        84% { transform: rotate(3deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_karakeep_play si_karakeep_book">
+    <g class="si_karakeep_again">
+      <path fill="#2D54D4" d="M6.5 1.5h11c3.5 0 5 1.5 5 5v11c0 3.5-1.5 5-5 5h-11c-3.5 0-5-1.5-5-5v-11c0-3.5 1.5-5 5-5Z"/>
+      <g class="si_karakeep_play si_karakeep_spine">
+        <g class="si_karakeep_again">
+          <rect x="4.35" y="4.25" width="6.3" height="15.5" rx=".94" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="si_karakeep_play si_karakeep_fold">
+        <g class="si_karakeep_again">
+          <path fill="#FFC64A" d="M13.55 9C14.3 7.74 15.89 7 17.22 7c2.15 0 3 1.68 2.38 5.35L16 11Z"/>
+        </g>
+      </g>
+      <g class="si_karakeep_play si_karakeep_ribbon">
+        <g class="si_karakeep_again">
+          <path fill="#FFF" d="M13.3 9.05c0-.61.31-.95.96-.95h.52c2.76 0 4.87 1.67 4.87 4.33v6.49c0 .76-.68 1.06-1.27.63l-1.45-1.04q-.46-.33-.92 0l-1.44 1.04c-.59.43-1.27.13-1.27-.63Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
