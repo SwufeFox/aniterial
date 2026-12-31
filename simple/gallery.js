@@ -961,5 +961,6 @@ const simpleIcons = {
 "si_elegoo":{"title":"Elegoo","slug":"elegoo","hex":"2C3A83","source":"https://www.elegoo.com/pages/download","group":5,"jelly":"Link"},
 "si_element":{"title":"Element","slug":"element","hex":"0DBD8B","source":"https://element.io","group":4,"jelly":"Repost"},
 "si_elementary":{"title":"elementary","slug":"elementary","hex":"64BAFF","source":"https://elementary.io/brand","group":5,"jelly":"Eye"},
-"si_elementor":{"title":"Elementor","slug":"elementor","hex":"92003B","source":"https://elementor.com/logos/","guidelines":"https://elementor.com/logos/","group":7,"jelly":"Mention"}
+"si_elementor":{"title":"Elementor","slug":"elementor","hex":"92003B","source":"https://elementor.com/logos/","guidelines":"https://elementor.com/logos/","group":7,"jelly":"Mention"},
+"si_elevenlabs":{"title":"ElevenLabs","slug":"elevenlabs","hex":"000000","source":"https://elevenlabs.io/brand","guidelines":"https://elevenlabs.io/brand","group":8,"jelly":"Pause"}
 }

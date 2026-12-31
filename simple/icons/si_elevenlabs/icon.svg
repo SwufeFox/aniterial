@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elevenlabs" width="128" height="128" viewBox="0 0 24 24" fill="#215CF4">
+  <style>
+    @keyframes si_elevenlabs_left {
+      0%, 91%, 100% { transform: scale(1) }
+      11% { transform: scale(1.18,.43) }
+      23% { transform: scale(.93,1.105) }
+      37% { transform: scale(1.13,.59) }
+      49% { transform: scale(.98,.96) }
+      60% { transform: scale(1.08,.73) }
+      73% { transform: scale(.96,1.063) }
+      83% { transform: scale(1.02,.96) }
+    }
+    @keyframes si_elevenlabs_right {
+      0%, 6%, 100% { transform: scale(1) }
+      20% { transform: scale(1.12,.6) }
+      32% { transform: scale(.97,1.03) }
+      46% { transform: scale(1.2,.38) }
+      58% { transform: scale(.93,1.105) }
+      71% { transform: scale(1.08,.7) }
+      82% { transform: scale(.96,1.06) }
+      91% { transform: scale(1.02,.955) }
+    }
+    @keyframes si_elevenlabs_wave {
+      0%, 100% { transform: translateY(0) }
+      16% { transform: translateY(4px) }
+      29% { transform: translateY(-2px) }
+      46% { transform: translateY(5px) }
+      60% { transform: translateY(-1.7px) }
+      73% { transform: translateY(2px) }
+      88% { transform: translateY(-.6px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_elevenlabs_lead { --si_elevenlabs_motion: si_elevenlabs_left 800ms; --si_elevenlabs_lag: 0ms }
+      .si_elevenlabs_echo { --si_elevenlabs_motion: si_elevenlabs_right 800ms; --si_elevenlabs_lag: 72ms }
+      .si_elevenlabs_cap { --si_elevenlabs_motion: si_elevenlabs_wave 728ms var(--si_elevenlabs_lag) }
+      .si_elevenlabs_load, svg.si_elevenlabs:hover .si_elevenlabs_replay {
+        transform-origin: 8px 12px;
+        animation: var(--si_elevenlabs_motion) cubic-bezier(.36,0,.3,1);
+      }
+      svg.si_elevenlabs:hover .si_elevenlabs_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_elevenlabs_bar">
+      <rect x="6" y="2" width="4" height="20" rx="1.35"/>
+    </clipPath>
+  </defs>
+  <g class="si_elevenlabs_lead si_elevenlabs_load">
+    <g class="si_elevenlabs_replay">
+      <g clip-path="url(#si_elevenlabs_bar)">
+        <path d="M5 1h6v22H5z"/>
+        <g class="si_elevenlabs_cap si_elevenlabs_load">
+          <g class="si_elevenlabs_replay" fill="#38A4FF">
+            <path d="M5-4h6V6.2C9 8.3 7 7.7 5 9.8Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(8 0)">
+    <g class="si_elevenlabs_echo si_elevenlabs_load">
+      <g class="si_elevenlabs_replay">
+        <g clip-path="url(#si_elevenlabs_bar)">
+          <path d="M5 1h6v22H5z"/>
+          <g class="si_elevenlabs_cap si_elevenlabs_load">
+            <g class="si_elevenlabs_replay" fill="#38A4FF">
+              <path d="M5-4h6V6.2C9 8.3 7 7.7 5 9.8Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
