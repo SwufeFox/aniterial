@@ -1646,5 +1646,6 @@ const simpleIcons = {
 "si_klook":{"title":"Klook","slug":"klook","hex":"FF5722","source":"https://www.klook.com/en-GB/newsroom/","group":2,"jelly":"Location"},
 "si_knative":{"title":"Knative","slug":"knative","hex":"0865AD","source":"https://github.com/knative/community/blob/fb49068c9b7619685248247d29e48eb3d96f3ac2/icons/logo.svg","guidelines":"https://github.com/knative/community/blob/main/BRANDING.MD","group":5,"jelly":"Model"},
 "si_knexdotjs":{"title":"Knex.js","slug":"knexdotjs","hex":"D26B38","source":"https://github.com/knex/documentation/blob/a9c4ce47dbc6001bb1c6aa0649bb668edc78fea7/src/public/knex-logo.png","group":2,"jelly":"Settings"},
-"si_knime":{"title":"KNIME","slug":"knime","hex":"FDD800","source":"https://www.knime.com","group":3,"jelly":"Warning"}
+"si_knime":{"title":"KNIME","slug":"knime","hex":"FDD800","source":"https://www.knime.com","group":3,"jelly":"Warning"},
+"si_knip":{"title":"Knip","slug":"knip","hex":"F56E0F","source":"https://knip.dev","group":2,"jelly":"Tools"}
 }
