@@ -1195,5 +1195,6 @@ const simpleIcons = {
 "si_ghostty":{"title":"Ghostty","slug":"ghostty","hex":"3551F3","source":"https://github.com/ghostty-org/website/blob/7093f052a2f35e0247fcb828ede644ed74a749a0/public/ghostty-logo.svg","group":5,"jelly":"Terminal"},
 "si_gimp":{"title":"GIMP","slug":"gimp","hex":"8C8073","source":"https://gitlab.gnome.org/GNOME/gimp-data/-/blob/e62f1905dcef7ec831ea6c052bb035eb37eaa69e/images/logo/gimp-logo-unicolor.svg","license":{"type":"CC-BY-SA-4.0"},"aliases":{"aka":["GNU Image Manipulation Program"]},"group":2,"jelly":"Edit"},
 "si_gin":{"title":"Gin","slug":"gin","hex":"008ECF","source":"https://github.com/gin-gonic/logo/blob/eecb3150aa7ce5a77b97fd834276b2b6958eaa9d/wb.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Mic"},
-"si_giphy":{"title":"GIPHY","slug":"giphy","hex":"FF6666","source":"https://support.giphy.com/hc/en-us/articles/360022283772-GIPHY-Brand-Guidelines","guidelines":"https://support.giphy.com/hc/en-us/articles/360022283772-GIPHY-Brand-Guidelines","group":1,"jelly":"Gift"}
+"si_giphy":{"title":"GIPHY","slug":"giphy","hex":"FF6666","source":"https://support.giphy.com/hc/en-us/articles/360022283772-GIPHY-Brand-Guidelines","guidelines":"https://support.giphy.com/hc/en-us/articles/360022283772-GIPHY-Brand-Guidelines","group":1,"jelly":"Gift"},
+"si_gitextensions":{"title":"Git Extensions","slug":"gitextensions","hex":"212121","source":"https://github.com/gitextensions/gitextensions/blob/273a0f6fd3e07858f837cdc19d50827871e32319/Logo/Artwork/git-extensions-logo.svg","group":8,"jelly":"Workflow"}
 }
