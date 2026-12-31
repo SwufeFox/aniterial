@@ -1430,5 +1430,6 @@ const simpleIcons = {
 "si_humblebundle":{"title":"Humble Bundle","slug":"humblebundle","hex":"CC2929","source":"https://support.humblebundle.com/hc/en-us/articles/202742060-Bundle-Logos","group":1,"jelly":"Checkpoint"},
 "si_humhub":{"title":"HumHub","slug":"humhub","hex":"1B8291","source":"https://github.com/humhub/documentation/blob/e7844d7373ddf351cc7603fe9b7449009fa7c3b0/static/img/logo.svg","group":5,"jelly":"Link"},
 "si_hungryjacks":{"title":"Hungry Jack's","slug":"hungryjacks","hex":"D0021B","source":"https://www.hungryjacks.com.au","group":1,"jelly":"Archive"},
-"si_husqvarna":{"title":"Husqvarna","slug":"husqvarna","hex":"273A60","source":"https://www.husqvarna.com","group":5,"jelly":"Monitor"}
+"si_husqvarna":{"title":"Husqvarna","slug":"husqvarna","hex":"273A60","source":"https://www.husqvarna.com","group":5,"jelly":"Monitor"},
+"si_hyper":{"title":"Hyper","slug":"hyper","hex":"000000","source":"https://hyper.is","group":8,"jelly":"Terminal"}
 }
