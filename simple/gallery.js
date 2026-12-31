@@ -1108,5 +1108,6 @@ const simpleIcons = {
 "si_fnac":{"title":"Fnac","slug":"fnac","hex":"E1A925","source":"https://www.fnac.com","group":3,"jelly":"Board"},
 "si_folium":{"title":"Folium","slug":"folium","hex":"77B829","source":"https://python-visualization.github.io/folium/","group":4,"jelly":"Sprout"},
 "si_folo":{"title":"Folo","slug":"folo","hex":"FF5C00","source":"https://app.follow.is/icon.svg","group":2,"jelly":"Filter"},
-"si_fonoma":{"title":"Fonoma","slug":"fonoma","hex":"02B78F","source":"https://en.fonoma.com","group":4,"jelly":"Workflow"}
+"si_fonoma":{"title":"Fonoma","slug":"fonoma","hex":"02B78F","source":"https://en.fonoma.com","group":4,"jelly":"Workflow"},
+"si_fontawesome":{"title":"Font Awesome","slug":"fontawesome","hex":"538DD7","source":"https://fontawesome.com","group":5,"jelly":"Checkpoint"}
 }
