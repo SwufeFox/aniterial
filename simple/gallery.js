@@ -1477,5 +1477,6 @@ const simpleIcons = {
 "si_imou":{"title":"Imou","slug":"imou","hex":"E89313","source":"https://www.imoulife.com/support/download/userManual","group":2,"jelly":"History"},
 "si_improvmx":{"title":"ImprovMX","slug":"improvmx","hex":"2FBEFF","source":"https://improvmx.com","group":5,"jelly":"Send"},
 "si_indeed":{"title":"Indeed","slug":"indeed","hex":"003A9B","source":"https://indeed.design/resources","group":5,"jelly":"Assign"},
-"si_indiansuperleague":{"title":"Indian Super League","slug":"indiansuperleague","hex":"ED2F21","source":"https://indiansuperleague.com","group":1,"jelly":"Group"}
+"si_indiansuperleague":{"title":"Indian Super League","slug":"indiansuperleague","hex":"ED2F21","source":"https://indiansuperleague.com","group":1,"jelly":"Group"},
+"si_indiehackers":{"title":"Indie Hackers","slug":"indiehackers","hex":"0E2439","source":"https://www.indiehackers.com","group":5,"jelly":"Terminal"}
 }
