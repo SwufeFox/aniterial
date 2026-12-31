@@ -1482,5 +1482,6 @@ const simpleIcons = {
 "si_indieweb":{"title":"IndieWeb","slug":"indieweb","hex":"FF0000","source":"https://indieweb.org/images/d/d4/IWC_Vector.svg","guidelines":"https://indieweb.org/logo","group":1,"jelly":"Stop"},
 "si_indigo":{"title":"IndiGo","slug":"indigo","hex":"09009B","source":"https://www.goindigo.in","group":5,"jelly":"Share"},
 "si_inductiveautomation":{"title":"Inductive Automation","slug":"inductiveautomation","hex":"445C6D","source":"https://brand.inductiveautomation.com","guidelines":"https://brand.inductiveautomation.com","group":5,"jelly":"Settings"},
-"si_inertia":{"title":"Inertia","slug":"inertia","hex":"9553E9","source":"https://inertiajs.com","group":6,"jelly":"Expand"}
+"si_inertia":{"title":"Inertia","slug":"inertia","hex":"9553E9","source":"https://inertiajs.com","group":6,"jelly":"Expand"},
+"si_infiniti":{"title":"INFINITI","slug":"infiniti","hex":"020B24","source":"https://www.infiniti.com","group":8,"jelly":"Gem"}
 }
