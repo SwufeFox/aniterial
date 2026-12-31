@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elavon" width="128" height="128" viewBox="0 0 24 24" fill="#249FFF">
+  <style>
+    @keyframes si_elavon_fold {
+      0%   { transform: rotate(4deg) scale(.93,.91) }
+      15%  { transform: rotate(7deg) scale(1.04,.77) }
+      37%  { transform: rotate(-3deg) scale(.98,1.1) }
+      57%  { transform: rotate(4deg) scale(1.035,.94) }
+      79%  { transform: rotate(-1.4deg) scale(.99,1.025) }
+      100% { transform: none }
+    }
+    @keyframes si_elavon_sweep {
+      0%   { stroke-dashoffset: 118; opacity: 0 }
+      6%   { stroke-dashoffset: 112; opacity: 1 }
+      67%, 100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_elavon_curl {
+      0%, 30% { transform: rotate(4deg) scale(.94,.9) }
+      54%  { transform: rotate(-4deg) scale(1.012,1.11) }
+      69%  { transform: rotate(2deg) scale(.988,.94) }
+      85%  { transform: rotate(-.85deg) scale(1.004,1.023) }
+      100% { transform: none }
+    }
+    .si_elavon_fold, .si_elavon_curl, .si_elavon_replay { transform-origin: 17.55px 10.55px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_elavon_fold, svg.si_elavon:hover .si_elavon_fold > .si_elavon_replay {
+        animation: si_elavon_fold 750ms ease-in-out
+      }
+      .si_elavon_curl, svg.si_elavon:hover .si_elavon_curl > .si_elavon_replay {
+        animation: si_elavon_curl 800ms ease-in-out
+      }
+      .si_elavon_ink, svg.si_elavon:hover .si_elavon_ink > path {
+        animation: si_elavon_sweep 800ms cubic-bezier(.36,.03,.46,1)
+      }
+      svg.si_elavon:hover .si_elavon_fold, svg.si_elavon:hover .si_elavon_curl {
+        transform: none !important
+      }
+      svg.si_elavon:hover .si_elavon_ink { opacity: 1 !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_elavon_draw" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_elavon_ink" fill="none" stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="112 160">
+        <path pathLength="100" d="M1.94 17.36C6.38 14.13 12.28 10.55 17.55 10.55C22 10.55 22.68 14.03 20.68 17.45"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="si_elavon_curl">
+    <g class="si_elavon_replay" mask="url(#si_elavon_draw)">
+      <path d="M17.45 9.57C20.65 9.57 22.55 11.15 22.55 13.74C22.55 15.08 22.05 16.55 21.25 17.63C20.79 18.25 19.95 17.79 20.23 17.06C20.6 16.09 20.79 15.23 20.79 14.34C20.79 12.55 19.45 11.54 17.45 11.54Z"/>
+    </g>
+  </g>
+  <g class="si_elavon_fold" fill="#4355EE">
+    <g class="si_elavon_replay">
+      <path d="M9.25 16.94C10.85 11.47 13.66 5.44 16.82 5.44C18.83 5.44 19.25 7.85 19.09 11.28C18.97 13.89 18.58 16.19 18.19 17.88C18.07 18.46 17.77 18.63 17.19 18.5L16.06 18.25C15.59 18.15 15.39 17.82 15.52 17.3C16.43 13.57 17.59 7.22 16.31 7.22C14.96 7.22 12.42 11.2 10.6 17.36C10.33 18.26 8.99 17.83 9.25 16.94Z"/>
+    </g>
+  </g>
+  <g class="si_elavon_curl">
+    <g class="si_elavon_replay" mask="url(#si_elavon_draw)">
+      <path d="M1.72 16.82C5.95 13.5 12.23 9.57 17.6 9.57V11.54C12.47 11.54 6.72 14.83 2.4 17.72C1.72 18.19 1.07 17.33 1.72 16.82Z"/>
+    </g>
+  </g>
+</svg>
