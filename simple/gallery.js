@@ -1012,5 +1012,6 @@ const simpleIcons = {
 "si_excalidraw":{"title":"Excalidraw","slug":"excalidraw","hex":"6965DB","source":"https://excalidraw.com","group":5,"jelly":"Edit"},
 "si_exercism":{"title":"Exercism","slug":"exercism","hex":"009CAB","source":"https://github.com/exercism/website-icons/blob/2ad12baa465acfaa74efc5da27a6a12f8b05e3d0/exercism/logo-icon.svg","license":{"type":"CC-BY-3.0"},"group":5,"jelly":"Code"},
 "si_exordo":{"title":"Exordo","slug":"exordo","hex":"DAA449","source":"https://www.exordo.com","group":2,"jelly":"Sparkles"},
-"si_exoscale":{"title":"Exoscale","slug":"exoscale","hex":"DA291C","source":"https://www.exoscale.com/press/","guidelines":"https://www.exoscale.com/press/","group":1,"jelly":"Checkpoint"}
+"si_exoscale":{"title":"Exoscale","slug":"exoscale","hex":"DA291C","source":"https://www.exoscale.com/press/","guidelines":"https://www.exoscale.com/press/","group":1,"jelly":"Checkpoint"},
+"si_expedia":{"title":"Expedia","slug":"expedia","hex":"191E3B","source":"https://brandfolder.com/portals/brand-expedia","guidelines":"https://brandfolder.com/portals/brand-expedia","group":5,"jelly":"ExternalLink"}
 }

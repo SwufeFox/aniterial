@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_expedia" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_expedia_arrow { transform-origin:9px 15px }
+    .si_expedia_square { transform-origin:6.5px 17.5px }
+    @keyframes si_expedia_takeoff {
+      0%,100% { transform:translate(0,0) rotate(-45deg) scale(1) rotate(45deg) }
+      21% { transform:translate(-.64px,.64px) rotate(-45deg) scale(.74,.94) rotate(45deg) }
+      46% { transform:translate(1.43px,-1.43px) rotate(-45deg) scale(1.03,.92) rotate(45deg) }
+      68% { transform:translate(-.17px,.17px) rotate(-45deg) scale(.96,1.03) rotate(45deg) }
+      84% { transform:translate(.14px,-.14px) rotate(-45deg) scale(1.01,.99) rotate(45deg) }
+    }
+    @keyframes si_expedia_follow {
+      0%,100% { transform:none }
+      20% { transform:translate(-.83px,.83px) rotate(-9deg) scale(.95,.84) }
+      31% { transform:translate(-.93px,.93px) rotate(4deg) scale(.82,1.08) }
+      47% { transform:translate(1px,-1px) rotate(16deg) scale(.96) }
+      64% { transform:translate(-.38px,.38px) rotate(-7deg) scale(1.08,.94) }
+      80% { transform:translate(.1px,-.1px) rotate(3deg) scale(.97,1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_expedia_auto.si_expedia_arrow,svg.si_expedia:hover .si_expedia_arrow > .si_expedia_arrow { animation:si_expedia_takeoff 750ms cubic-bezier(.38,0,.25,1) }
+      .si_expedia_auto.si_expedia_square,svg.si_expedia:hover .si_expedia_square > .si_expedia_square { animation:si_expedia_follow 800ms ease-in-out }
+      svg.si_expedia:hover .si_expedia_auto { transform:none!important }
+    }
+  </style>
+  <rect x="2" y="2" width="20" height="20" rx="4.4" fill="#2285f9"/>
+  <rect x="2" y="2" width="20" height="19.2" rx="4.4" fill="#2346a8"/>
+  <g class="si_expedia_auto si_expedia_arrow">
+    <g class="si_expedia_arrow">
+      <path fill="#ffda29" d="M7.96 5.2h9.22c1 0 1.62.62 1.62 1.62v9.22q0 .42-.3.72l-1.78 1.78c-.28.28-.72.09-.72-.31V10.2l-4.65 4.65q-.25.25-.61.25H9.42q-.52 0-.52-.52v-1.32q0-.36.25-.61L13.8 8H5.77c-.4 0-.59-.44-.31-.72L7.24 5.5q.3-.3.72-.3Z"/>
+      <path fill="#ffb319" d="M8.9 14.57Q12 12.94 16 9.02v1.18l-4.65 4.65q-.25.25-.61.25H9.42q-.52 0-.52-.53ZM16 13.15q1.82-1.48 2.8-3.55v6.44q0 .42-.3.72l-1.78 1.78c-.28.28-.72.09-.72-.31Z"/>
+    </g>
+  </g>
+  <g class="si_expedia_auto si_expedia_square">
+    <g class="si_expedia_square">
+      <rect x="5" y="16" width="3" height="3" rx=".76" fill="#ffda29"/>
+      <path fill="#ffb319" d="M5.1 18.62Q7 18.01 8 16.88v1.36a.76.76 0 0 1-.76.76H5.76a.76.76 0 0 1-.66-.38Z"/>
+    </g>
+  </g>
+</svg>
