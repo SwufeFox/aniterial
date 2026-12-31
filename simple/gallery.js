@@ -1201,5 +1201,6 @@ const simpleIcons = {
 "si_gitlfs":{"title":"Git LFS","slug":"gitlfs","hex":"F64935","source":"https://git-lfs.github.com","group":1,"jelly":"Tag"},
 "si_gitcode":{"title":"GitCode","slug":"gitcode","hex":"DA203E","source":"https://cdn-static.gitcode.com/doc/logo.svg","group":1,"jelly":"Branch"},
 "si_gitconnected":{"title":"Gitconnected","slug":"gitconnected","hex":"2E69AE","source":"https://gitconnected.com/richard-hendricks-demo/resume","group":5,"jelly":"Link"},
-"si_gitea":{"title":"Gitea","slug":"gitea","hex":"609926","source":"https://github.com/go-gitea/gitea/blob/e0c753e770a64cda5e3900aa1da3d7e1f3263c9a/assets/logo.svg","group":4,"jelly":"Sprout"}
+"si_gitea":{"title":"Gitea","slug":"gitea","hex":"609926","source":"https://github.com/go-gitea/gitea/blob/e0c753e770a64cda5e3900aa1da3d7e1f3263c9a/assets/logo.svg","group":4,"jelly":"Sprout"},
+"si_githubactions":{"title":"GitHub Actions","slug":"githubactions","hex":"2088FF","source":"https://github.com/features/actions","group":5,"jelly":"Connect"}
 }
