@@ -1666,5 +1666,6 @@ const simpleIcons = {
 "si_koreader":{"title":"KOReader","slug":"koreader","hex":"00A89C","source":"https://github.com/koreader/koreader/blob/58860f65ddd7c6e14807fde55a445953a46754d5/resources/koreader.svg","group":5,"jelly":"Knowledge"},
 "si_koyeb":{"title":"Koyeb","slug":"koyeb","hex":"121212","source":"https://www.koyeb.com","group":8,"jelly":"Model"},
 "si_kred":{"title":"Kred","slug":"kred","hex":"72BE50","source":"https://www.home.kred","group":4,"jelly":"Approval"},
-"si_krita":{"title":"Krita","slug":"krita","hex":"3BABFF","source":"https://krita.org/en/about/press/","group":5,"jelly":"Edit"}
+"si_krita":{"title":"Krita","slug":"krita","hex":"3BABFF","source":"https://krita.org/en/about/press/","group":5,"jelly":"Edit"},
+"si_ktm":{"title":"KTM","slug":"ktm","hex":"FF6600","source":"https://ktm.com","group":2,"jelly":"Bolt"}
 }
