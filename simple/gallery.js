@@ -1242,5 +1242,6 @@ const simpleIcons = {
 "si_googleadmob":{"title":"Google AdMob","slug":"googleadmob","hex":"EA4335","source":"https://commons.wikimedia.org/wiki/File:Google_AdMob_logo.svg","group":1,"jelly":"Group"},
 "si_googleads":{"title":"Google Ads","slug":"googleads","hex":"4285F4","source":"https://ads.google.com/home/","group":5,"jelly":"Share"},
 "si_googleadsense":{"title":"Google AdSense","slug":"googleadsense","hex":"4285F4","source":"https://www.google.com/adsense/","group":5,"jelly":"Columns"},
-"si_googleappsscript":{"title":"Google Apps Script","slug":"googleappsscript","hex":"4285F4","source":"https://github.com/simple-icons/simple-icons/issues/3556#issuecomment-800482267","group":5,"jelly":"Workspace"}
+"si_googleappsscript":{"title":"Google Apps Script","slug":"googleappsscript","hex":"4285F4","source":"https://github.com/simple-icons/simple-icons/issues/3556#issuecomment-800482267","group":5,"jelly":"Workspace"},
+"si_googleassistant":{"title":"Google Assistant","slug":"googleassistant","hex":"4285F4","source":"https://assistant.google.com","group":5,"jelly":"More"}
 }
