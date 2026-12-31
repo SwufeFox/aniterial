@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_framer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_framer_sheet { transform-origin: 12px 12px; --si_framer_move: si_framer_press }
+    .si_framer_top { transform-origin: 12px 8.9px; --si_framer_move: si_framer_lift }
+    .si_framer_tip { transform-origin: 8.4px 15.8px; --si_framer_move: si_framer_flip }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_framer_load, svg.si_framer:hover .si_framer_replay {
+        animation: var(--si_framer_move) .8s cubic-bezier(.37,0,.24,1);
+      }
+      svg.si_framer:hover .si_framer_load { transform: none !important }
+    }
+    @keyframes si_framer_press {
+      0%,92%,100% { transform: none }
+      24% { transform: translateY(.35px) scale(1.09,.77) skewX(8deg) }
+      45% { transform: scale(.97,1.025) skewX(-2deg) }
+      62% { transform: scale(1.025,.965) skewX(1deg) }
+      78% { transform: scale(.993,1.01) }
+    }
+    @keyframes si_framer_lift {
+      0%,88%,100% { transform: none }
+      19% { transform: scaleY(.27) skewX(-15deg) }
+      42% { transform: scaleY(1.075) skewX(4deg) }
+      58% { transform: scaleY(.92) skewX(-2.5deg) }
+      73% { transform: scaleY(1.025) skewX(1deg) }
+    }
+    @keyframes si_framer_flip {
+      0%,11%,100% { transform: none }
+      33% { transform: scaleY(.32) skewX(-24deg) }
+      56% { transform: scaleY(1.12) skewX(10deg) }
+      73% { transform: scaleY(.92) skewX(-5deg) }
+      87% { transform: scaleY(1.03) skewX(2deg) }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_framer_sheet si_framer_load">
+    <g class="si_framer_sheet si_framer_replay">
+      <g class="si_framer_tip si_framer_load">
+        <g class="si_framer_tip si_framer_replay">
+          <path fill="#155BFF" d="M4.7 15H12.1V21.56C12.1 22.34 11.19 22.73 10.62 22.17L5.1 16.65Q4.7 16.25 4.7 15.68Z"/>
+        </g>
+      </g>
+      <path fill="#1286F9" d="M4.65 9.77Q4.65 8.38 6.04 8.38H12.03L18.78 14.32C19.38 14.86 19.04 15.8 18.23 15.8H4.65Z"/>
+      <g class="si_framer_top si_framer_load">
+        <g class="si_framer_top si_framer_replay">
+          <path fill="#56B1FF" d="M5.9 1.65H17.88Q19.35 1.65 19.35 3.12V7.63Q19.35 9.03 17.95 9.03H11.75L5.28 3.21C4.65 2.66 5.02 1.65 5.9 1.65Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
