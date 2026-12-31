@@ -979,5 +979,6 @@ const simpleIcons = {
 "si_enpass":{"title":"Enpass","slug":"enpass","hex":"0D47A1","source":"https://www.enpass.io/press/","group":5,"jelly":"Lock"},
 "si_ens":{"title":"ENS","slug":"ens","hex":"0080BC","source":"https://ens.domains/brand","guidelines":"https://ens.domains/brand","group":5,"jelly":"Gem"},
 "si_ente":{"title":"Ente","slug":"ente","hex":"00BC45","source":"https://ente.io","group":4,"jelly":"Sprout"},
-"si_enterprisedb":{"title":"EnterpriseDB","slug":"enterprisedb","hex":"FF3E00","source":"https://www.enterprisedb.com","group":2,"jelly":"Database"}
+"si_enterprisedb":{"title":"EnterpriseDB","slug":"enterprisedb","hex":"FF3E00","source":"https://www.enterprisedb.com","group":2,"jelly":"Database"},
+"si_envato":{"title":"Envato","slug":"envato","hex":"87E64B","source":"https://envato.com","group":4,"jelly":"Activity"}
 }
