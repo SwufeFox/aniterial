@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_falcon" width="128" height="128" viewBox="0 0 24 24" fill="#ffba32">
+  <style>
+    .si_falcon_flight { --si_falcon_move:si_falcon_swoop; --si_falcon_at:11.5px 13.5px }
+    .si_falcon_far { --si_falcon_move:si_falcon_lift; --si_falcon_at:7.4px 10.8px }
+    .si_falcon_near { --si_falcon_move:si_falcon_beat; --si_falcon_at:10.8px 13.4px }
+    .si_falcon_tail { --si_falcon_move:si_falcon_steer; --si_falcon_at:13px 15.6px }
+    .si_falcon_feet { --si_falcon_move:si_falcon_tuck; --si_falcon_at:10.3px 17.5px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_falcon_load, svg.si_falcon:hover .si_falcon_replay {
+        transform-origin:var(--si_falcon_at);
+        animation:var(--si_falcon_move) 800ms cubic-bezier(.36,0,.28,1);
+      }
+      svg.si_falcon:hover .si_falcon_load { transform:none!important }
+    }
+    @keyframes si_falcon_swoop {
+      0% { transform:translate(1.72px,-1.4px) rotate(-2deg) scale(.76) }
+      35% { transform:translate(-1.15px,1.25px) rotate(-6deg) scale(.92,.88) }
+      62% { transform:translate(.12px,-.56px) rotate(2deg) scale(.98) }
+      80% { transform:translate(-.1px,.18px) rotate(-.6deg) }
+      93%,100% { transform:none }
+    }
+    @keyframes si_falcon_lift {
+      0% { transform:rotate(7deg) scale(.94,1.04) }
+      31% { transform:rotate(-8deg) scale(.78,.51) }
+      55% { transform:rotate(3deg) scale(.96,1.01) }
+      73% { transform:rotate(-2deg) scale(.99,.87) }
+      93%,100% { transform:none }
+    }
+    @keyframes si_falcon_beat {
+      0% { transform:rotate(-6deg) scale(.93,1.03) }
+      11% { transform:rotate(-3deg) }
+      39% { transform:rotate(10deg) scale(.95,.52) }
+      64% { transform:rotate(-2deg) scale(.98,1.04) }
+      81% { transform:rotate(2deg) scale(1,.88) }
+      100% { transform:none }
+    }
+    @keyframes si_falcon_steer {
+      0% { transform:rotate(6deg) scale(.87) }
+      32% { transform:rotate(-15deg) }
+      56% { transform:rotate(6deg) }
+      74% { transform:rotate(-4deg) }
+      90% { transform:rotate(1deg) }
+      100% { transform:none }
+    }
+    @keyframes si_falcon_tuck {
+      0%,20% { transform:rotate(-18deg) scale(1,.76) }
+      49% { transform:rotate(9deg) }
+      67% { transform:rotate(-7deg) scale(1,.9) }
+      89%,100% { transform:none }
+    }
+  </style>
+  <g class="si_falcon_load si_falcon_flight">
+    <g class="si_falcon_replay">
+      <g class="si_falcon_load si_falcon_far">
+        <g class="si_falcon_replay">
+          <path fill="#f68a21" d="M5.74 11.43C5.16 10.39 3.13 9.67 2.32 8.15Q1.9 7.36 2.51 7.59L3.62 7.99C.13 5.98 2.95 2.63 4.32 1.71C4.85 1.35 5.22 1.72 4.93 2.2C3.02 5.48 6.07 7.09 8.33 8.59C9.81 9.57 9.55 10.36 8.32 10.61Q6.83 10.9 5.74 11.43Z"/>
+        </g>
+      </g>
+      <g class="si_falcon_load si_falcon_tail">
+        <g class="si_falcon_replay">
+          <path fill="#f5851c" d="M12 16.9L14.54 14.6C16.42 17.52 18.36 18.49 20.36 20.63C21.23 21.57 20.6 22.46 19.38 22.36C15.98 22.09 14.66 19.05 12 16.9Z"/>
+          <path d="M11.82 16.1L13.88 13.61C15.96 14.51 16.35 17.54 21.55 20.02C22.79 20.61 22.31 21.57 21.24 21.48C19.11 21.31 17.45 19.94 15.65 18.7Q17.24 20.86 19.5 22.37C16.67 22.39 14.5 19.86 11.82 16.1Z"/>
+        </g>
+      </g>
+      <g class="si_falcon_load si_falcon_feet" fill="#ec791a">
+        <g class="si_falcon_replay">
+          <path d="M8.69 16.6Q8.53 17.99 6.65 18.35C5.36 18.59 5.17 20.11 6.11 20.7Q6.58 20.98 6.6 20.46C6.66 19.09 7.55 19.82 8.32 19.56C9.24 19.25 9.95 18.35 10.04 17.6Z"/>
+          <path d="M11.06 17.23C10.98 18.52 10.48 19.08 9.6 19.66C8.57 20.35 8.93 21.93 9.88 22.22Q10.27 22.34 10.19 21.81C10.01 20.71 11.12 20.82 11.77 20.15Q12.8 19.11 12.62 17.31Z"/>
+        </g>
+      </g>
+      <path fill="#f68a21" d="M4.75 15.7L7.11 13.5L12.85 15.27L13.43 17.19C12.99 18.24 11.55 18.79 10.21 18.44C7.62 17.77 6.54 15.66 4.75 15.7Z"/>
+      <path d="M3.82 16.88C2.95 16.53 3.1 15.46 3.46 14.94C3.81 12.79 6.39 12.84 8.54 12.29C9.94 11.93 10.84 10.68 12.23 11.33C14.48 12.37 14.56 15.74 13.42 17.45Q12.63 18.66 10.72 18.53C9.02 18.18 8.78 14.66 6.09 15.43C5.3 15.65 4.31 15.55 4.12 16.65Q4.07 16.99 3.82 16.88Z"/>
+      <path fill="#602f0b" d="M4.54 14.73C4.9 14.22 5.47 13.99 6.19 13.88Q5.86 15.43 4.57 14.98Q4.42 14.93 4.54 14.73Z"/>
+      <g class="si_falcon_load si_falcon_near">
+        <g class="si_falcon_replay">
+          <path fill="#f68a21" d="M10.15 13.28L17.49 8.1L20.12 8.27C20.67 9.05 19.96 10.04 18.66 10.51L16.54 11.36C17.07 12.3 16.25 13.35 14.89 13.55C15.43 14.78 13.71 15.68 12.22 15.27Z"/>
+          <path d="M7.98 13.18C11.04 11.58 10.48 7.7 14.51 6.21C17.46 5.12 20.05 4.91 21.57 2.45C21.88 1.95 22.47 2.11 22.37 2.87C22.14 4.58 21.17 6.12 19.82 7.25L21.47 6.38C22.06 6.07 22.35 6.5 22.09 7.14C21.26 9.14 18.83 9.6 16.02 9.62Q17.96 10.22 19.21 10.03C19.81 9.93 20.08 10.41 19.56 10.93C18.3 12.2 15.86 12.2 13.77 11.89Q15.12 12.87 16.24 12.95C16.87 13 16.84 13.59 16.09 13.99C14.85 14.66 12.91 14.17 11.37 13.49Q12.21 14.66 13.48 15.32L11.37 15.91Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
