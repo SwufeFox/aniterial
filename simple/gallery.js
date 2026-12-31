@@ -1023,5 +1023,6 @@ const simpleIcons = {
 "si_eyeem":{"title":"EyeEm","slug":"eyeem","hex":"000000","source":"https://www.eyeem.com","group":8,"jelly":"Camera"},
 "si_fdroid":{"title":"F-Droid","slug":"fdroid","hex":"1976D2","source":"https://f-droid.org","license":{"type":"CC-BY-SA-3.0"},"group":5,"jelly":"Download"},
 "si_fsharp":{"title":"F#","slug":"fsharp","hex":"378BBA","source":"https://foundation.fsharp.org/logo","guidelines":"https://foundation.fsharp.org/logo","aliases":{"aka":["F sharp"]},"group":5,"jelly":"Chevron"},
-"si_f1":{"title":"F1","slug":"f1","hex":"E10600","source":"https://www.formula1.com","group":1,"jelly":"Voice"}
+"si_f1":{"title":"F1","slug":"f1","hex":"E10600","source":"https://www.formula1.com","group":1,"jelly":"Voice"},
+"si_f5":{"title":"F5","slug":"f5","hex":"E4002B","source":"https://www.f5.com/company/news/press-kit","group":1,"jelly":"Stop"}
 }
