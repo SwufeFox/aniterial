@@ -1412,5 +1412,6 @@ const simpleIcons = {
 "si_hoppscotch":{"title":"Hoppscotch","slug":"hoppscotch","hex":"09090B","source":"https://hoppscotch.com","group":8,"jelly":"Rocket"},
 "si_hostinger":{"title":"Hostinger","slug":"hostinger","hex":"673DE6","source":"https://www.hostinger.com/newsroom","guidelines":"https://www.hostinger.com/newsroom","group":6,"jelly":"Columns"},
 "si_hotelsdotcom":{"title":"Hotels.com","slug":"hotelsdotcom","hex":"EF3346","source":"https://www.hotels.com","group":1,"jelly":"Calendar"},
-"si_hotjar":{"title":"Hotjar","slug":"hotjar","hex":"FF3C00","source":"https://www.hotjar.com","group":2,"jelly":"Flame"}
+"si_hotjar":{"title":"Hotjar","slug":"hotjar","hex":"FF3C00","source":"https://www.hotjar.com","group":2,"jelly":"Flame"},
+"si_hotwire":{"title":"Hotwire","slug":"hotwire","hex":"FFE801","source":"https://hotwired.dev","group":3,"jelly":"Bolt"}
 }
