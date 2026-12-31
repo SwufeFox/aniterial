@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gutenberg" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_gutenberg_open {
+      0%   { transform: scale(.38,.91) }
+      24%  { transform: scale(.99,1.028) }
+      36%  { transform: scale(1.038,.91) }
+      54%  { transform: scale(.975,1.022) }
+      74%  { transform: scale(1.006,.994) }
+      100% { transform: none }
+    }
+    @keyframes si_gutenberg_press {
+      0%,12% { transform: translateY(-2px) rotate(-14deg) scale(.25); opacity: 0 }
+      26%    { transform: translateY(-.5px) rotate(-3deg) scale(.92,1.04); opacity: 1 }
+      36%    { transform: scale(1.035,.94) }
+      53%    { transform: rotate(2deg) scale(.97,1.025) }
+      73%    { transform: rotate(-.6deg) scale(1.008,.99) }
+      100%   { transform: none }
+    }
+    @keyframes si_gutenberg_bloom {
+      0%,31% { transform: translateY(.7px) scale(.83,.08); opacity: 0 }
+      44%    { opacity: 1 }
+      58%    { transform: translateY(-.15px) scale(1.048,1.13) }
+      78%    { transform: scale(.984,.91) }
+      100%   { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gutenberg_open { --si_gutenberg_motion: si_gutenberg_open 740ms }
+      .si_gutenberg_ink { --si_gutenberg_motion: si_gutenberg_press 720ms }
+      .si_gutenberg_top { --si_gutenberg_motion: si_gutenberg_bloom 730ms }
+      .si_gutenberg_base { --si_gutenberg_motion: si_gutenberg_bloom 730ms 70ms backwards }
+      .si_gutenberg_play, .si_gutenberg_play > g { transform-origin: 12px 12px }
+      .si_gutenberg_top, .si_gutenberg_top > g,
+      .si_gutenberg_base, .si_gutenberg_base > g { transform-origin: 12px 2.5px }
+      .si_gutenberg_play, svg.si_gutenberg:hover .si_gutenberg_play > g {
+        animation: var(--si_gutenberg_motion) ease-in-out
+      }
+      svg.si_gutenberg:hover .si_gutenberg_play { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gutenberg_play si_gutenberg_open">
+    <g>
+      <path fill="#329FFF" d="M9.5 4.08C7.4 5.35 6.47 5.24 4.12 4.89C2.38 4.63 1.5 5.33 1.5 6.92V17.02C1.5 18.3 2.22 18.95 3.42 18.95C6.02 18.95 7.88 19.5 9.5 20.43L2.66 12ZM14.5 4.08C16.6 5.35 17.53 5.24 19.88 4.89C21.62 4.63 22.5 5.33 22.5 6.92V17.02C22.5 18.3 21.78 18.95 20.58 18.95C17.98 18.95 16.12 19.5 14.5 20.43L21.34 12Z"/>
+      <path fill="#565CEE" fill-rule="evenodd" d="M12 1.52C13.38 1.52 14.21 2.78 16.58 4.24C19.57 6.08 22.5 8.04 22.5 11.74V12.26C22.5 15.93 19.64 17.98 16.45 19.8C13.99 21.21 13.05 22.48 12 22.48C10.95 22.48 10.01 21.21 7.55 19.8C4.36 17.98 1.5 15.93 1.5 12.26V11.74C1.5 8.04 4.43 6.08 7.42 4.24C9.79 2.78 10.62 1.52 12 1.52ZM10.6 4.01Q12 2.62 13.4 4.01L19.99 10.6Q21.38 12 19.99 13.4L13.4 19.99Q12 21.38 10.6 19.99L4.01 13.4Q2.62 12 4.01 10.6Z"/>
+      <g class="si_gutenberg_play si_gutenberg_ink">
+        <g>
+          <path fill="#7943EC" d="M15.09 9.05C15.15 7.88 14.13 7.13 12.71 7.13C9.76 7.13 7.04 9.96 7.04 13.05C7.04 15.48 8.74 16.92 11.02 16.92C12.17 16.92 13.15 16.48 13.73 15.86C14.07 16.64 15.65 16.12 15.51 15.25C15.37 14.4 15.41 13.78 15.5 12.9C16.53 12.73 17.46 12.11 17.51 11.35C17.55 10.69 16.79 10.37 16.31 10.84C15.53 11.59 14.97 11.49 13.78 11.49C12.5 11.49 11.47 11.73 11.19 12.56C10.99 13.16 11.58 13.61 12.05 13.22C12.44 12.9 12.88 12.94 13.36 12.94C13.23 14.55 12.71 15.43 11.47 15.43C10.16 15.43 9.5 14.31 9.5 12.94C9.5 10.75 10.86 8.52 12.48 8.52C12.98 8.52 13.2 8.82 12.97 9.21C12.22 10.46 15.01 10.64 15.09 9.05Z"/>
+        </g>
+      </g>
+      <g fill="#FF9828">
+        <g class="si_gutenberg_play si_gutenberg_top">
+          <g>
+            <path d="M2.04 2.43C2.04 1.75 2.59 1.35 3.34 1.4C4.58 1.49 5.57 2.2 6.03 3.22C6.14 3.47 5.93 3.69 5.68 3.62C4.75 3.35 3.88 3.53 3.12 3.46C2.47 3.4 2.04 3.03 2.04 2.43ZM21.96 2.43C21.96 1.75 21.41 1.35 20.66 1.4C19.42 1.49 18.43 2.2 17.97 3.22C17.86 3.47 18.07 3.69 18.32 3.62C19.25 3.35 20.12 3.53 20.88 3.46C21.53 3.4 21.96 3.03 21.96 2.43Z"/>
+          </g>
+        </g>
+        <g transform="translate(0 24) scale(1 -1)">
+          <g class="si_gutenberg_play si_gutenberg_base">
+            <g>
+              <path d="M2.04 2.43C2.04 1.75 2.59 1.35 3.34 1.4C4.58 1.49 5.57 2.2 6.03 3.22C6.14 3.47 5.93 3.69 5.68 3.62C4.75 3.35 3.88 3.53 3.12 3.46C2.47 3.4 2.04 3.03 2.04 2.43ZM21.96 2.43C21.96 1.75 21.41 1.35 20.66 1.4C19.42 1.49 18.43 2.2 17.97 3.22C17.86 3.47 18.07 3.69 18.32 3.62C19.25 3.35 20.12 3.53 20.88 3.46C21.53 3.4 21.96 3.03 21.96 2.43Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
