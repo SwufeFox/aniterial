@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_inertia" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_inertia_rear { transform-origin: 1.65px 12px; --si_inertia_motion: si_inertia_push }
+      .si_inertia_front { transform-origin: 12.23px 12px; --si_inertia_motion: si_inertia_coast }
+      .si_inertia_fold { transform-origin: 5.8px 12px; --si_inertia_motion: si_inertia_flick }
+      .si_inertia_front .si_inertia_fold { --si_inertia_motion: si_inertia_follow }
+      .si_inertia_replay { transform-origin: inherit }
+      .si_inertia_play, svg.si_inertia:hover .si_inertia_replay {
+        animation: var(--si_inertia_motion) 800ms cubic-bezier(.42,0,.24,1);
+      }
+      svg.si_inertia:hover .si_inertia_play { transform: none !important }
+
+      @keyframes si_inertia_push {
+        0%, 100% { transform: none }
+        16% { transform: translateX(-.85px) scale(.72,1.16); animation-timing-function: cubic-bezier(.55,0,.3,1) }
+        30% { transform: translateX(1.65px) scale(.91,.87) }
+        42% { transform: translateX(1.35px) scale(.8,1.12) }
+        55% { transform: translateX(3.5px) scale(.9,.9) }
+        68% { transform: translateX(.9px) scale(.88,1.04) }
+        80% { transform: translateX(-.3px) scale(1.04,.97) }
+        92% { transform: translateX(.12px) scale(.99,1.01) }
+      }
+      @keyframes si_inertia_coast {
+        0%, 12%, 100% { transform: none }
+        30% { transform: translateX(-2px) scale(.73,1.1) }
+        42% { transform: translateX(.8px) scale(1,.88) }
+        55% { transform: translateX(.84px) scale(.74,1.16) }
+        68% { transform: translateX(-.37px) scale(.94,.99) }
+        80% { transform: translateX(.1px) scale(1.01,.99) }
+        90% { transform: translateX(-.09px) scale(.99,1.01) }
+      }
+      @keyframes si_inertia_flick {
+        0%, 100% { transform: none }
+        18% { transform: translateX(1.2px) }
+        31% { transform: translateX(-.22px) }
+        44% { transform: translateX(1.1px) }
+        57% { transform: translateX(-.18px) }
+        72% { transform: translateX(.76px) }
+        86% { transform: translateX(-.12px) }
+      }
+      @keyframes si_inertia_follow {
+        0%, 16%, 100% { transform: none }
+        34% { transform: translateX(1.25px) }
+        46% { transform: translateX(-.2px) }
+        62% { transform: translateX(1.35px) }
+        79% { transform: translateX(-.16px) }
+        90% { transform: translateX(.35px) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_inertia_inset" fill="#8041E3" d="M2.75 8.65H6.4L9.75 12L6.4 15.35H2.75L5.55 12.55Q6.1 12 5.55 11.45Z"/>
+    <path id="si_inertia_ribbon" fill="#A074FA" d="M3.1 6.2H6.1C6.78 6.2 7.42 6.47 7.9 6.95L11.72 10.77C12.4 11.45 12.4 12.55 11.72 13.23L7.9 17.05C7.42 17.53 6.78 17.8 6.1 17.8H3.1A1.45 1.45 0 0 1 3.1 14.9H5.3Q6.09 14.9 6.66 14.33L8.07 12.92C8.58 12.41 8.58 11.59 8.07 11.08L6.66 9.67Q6.09 9.1 5.3 9.1H3.1A1.45 1.45 0 0 1 3.1 6.2Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_inertia_play si_inertia_rear">
+    <g class="si_inertia_replay">
+      <g class="si_inertia_play si_inertia_fold">
+        <g class="si_inertia_replay"><use href="#si_inertia_inset"/></g>
+      </g>
+      <use href="#si_inertia_ribbon"/>
+    </g>
+  </g>
+  <g transform="translate(10.15 0)">
+    <g class="si_inertia_play si_inertia_front">
+      <g class="si_inertia_replay">
+        <g class="si_inertia_play si_inertia_fold">
+          <g class="si_inertia_replay"><use href="#si_inertia_inset"/></g>
+        </g>
+        <use href="#si_inertia_ribbon"/>
+      </g>
+    </g>
+  </g>
+</svg>
