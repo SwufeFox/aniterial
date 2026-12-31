@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_jbl">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_jbl_j { --beat: si_jbl_bass 470ms 80ms; transform-origin: 5.7px 17.5px }
+      .si_jbl_b { --beat: si_jbl_bass 470ms 180ms; transform-origin: 12.2px 17.5px }
+      .si_jbl_l { --beat: si_jbl_bass 470ms 280ms; transform-origin: 18.6px 17.5px }
+      .si_jbl_bang { --beat: si_jbl_strike 390ms; transform-origin: 4px 12.3px }
+      .si_jbl_wave { --beat: si_jbl_echo 440ms 360ms; transform-origin: 22.5px 22.5px }
+      .si_jbl_play, svg.si_jbl:hover .si_jbl_replay {
+        animation: var(--beat) ease-in-out
+      }
+      .si_jbl_replay { transform-origin: inherit }
+      svg.si_jbl:hover .si_jbl_play { transform: none !important }
+      @keyframes si_jbl_strike {
+        0%, 100% { transform: none }
+        23% { transform: translateY(-1.4px) scale(1.04,1.07) }
+        43% { transform: translateY(.08px) scale(1.08,.98) }
+        65% { transform: translateY(-.48px) scale(.99,1.02) }
+      }
+      @keyframes si_jbl_bass {
+        0%, 100% { transform: none }
+        15% { transform: translateY(.38px) scale(1.015,.9) }
+        39% { transform: translateY(-1.45px) scale(.98,1.095) }
+        60% { transform: translateY(.32px) scale(1.015,.94) }
+        78% { transform: translateY(-.35px) scale(.997,1.02) }
+      }
+      @keyframes si_jbl_echo {
+        0%, 100% { transform: none }
+        29% { transform: scale(1.14,1.23) }
+        54% { transform: scale(.95,.87) }
+        78% { transform: scale(1.025,1.06) }
+      }
+    }
+  </style>
+  <clipPath id="si_jbl_curve">
+    <rect x="1.5" y="1.5" width="21" height="21" rx="4.25"/>
+  </clipPath>
+  <rect x="1.5" y="1.5" width="21" height="21" rx="4.25" fill="#ff3e0b"/>
+  <g clip-path="url(#si_jbl_curve)">
+    <g class="si_jbl_wave si_jbl_play">
+      <g class="si_jbl_replay">
+        <path fill="#ff732b" d="M8.95 23.5C13.55 16.85 18.1 21.52 23 15.32V23.5Z"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#fff">
+    <g class="si_jbl_j si_jbl_play">
+      <g class="si_jbl_replay">
+        <g class="si_jbl_bang si_jbl_play">
+          <g class="si_jbl_replay">
+            <path d="M3.12 6.5H4.88Q5.42 6.5 5.18 7L4.32 8.75Q4 9.36 3.68 8.75L2.82 7Q2.58 6.5 3.12 6.5Z"/>
+            <circle cx="4" cy="11.42" r=".94"/>
+          </g>
+        </g>
+        <path d="M6.5 7.34a.85.85 0 0 1 1.7 0v7.58c0 1.68-.93 2.68-2.53 2.68-1.53 0-2.52-.95-2.52-2.52v-.31a.85.85 0 0 1 1.7 0v.31c0 .62.32.96.82.96.53 0 .83-.35.83-1Z"/>
+      </g>
+    </g>
+    <g class="si_jbl_b si_jbl_play">
+      <g class="si_jbl_replay">
+        <path fill-rule="evenodd" d="M10.43 6.5h1.75c1.63 0 2.51.94 2.51 2.55v.92c0 .88-.29 1.51-.96 1.92.76.36 1.06 1.04 1.06 2v1.02c0 1.69-.94 2.59-2.58 2.59h-1.78a.83.83 0 0 1-.83-.83V7.33c0-.46.37-.83.83-.83Zm.87 1.52v3.14h.83c.6 0 .88-.34.88-.98V9c0-.64-.28-.98-.88-.98Zm0 4.63v3.33h.86c.64 0 .93-.35.93-1.03v-1.3c0-.66-.31-1-.93-1Z"/>
+      </g>
+    </g>
+    <g class="si_jbl_l si_jbl_play">
+      <g class="si_jbl_replay">
+        <path d="M16.2 7.35a.85.85 0 0 1 1.7 0v7.7c0 .61.29.96.8.96s.8-.35.8-.96v-.32a.8.8 0 0 1 1.6 0v.57c0 1.41-.86 2.2-2.3 2.2h-1.74c-.54 0-.86-.32-.86-.86Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

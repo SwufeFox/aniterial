@@ -1539,5 +1539,6 @@ const simpleIcons = {
 "si_jameson":{"title":"Jameson","slug":"jameson","hex":"004027","source":"https://www.jamesonwhiskey.com","group":4,"jelly":"Sprout"},
 "si_jamstack":{"title":"Jamstack","slug":"jamstack","hex":"F0047F","source":"https://github.com/jamstack/jamstack.org/blob/a7de230798f98bdde78f0a0eeb5ebfc488c563aa/src/site/img/logo/svg/Jamstack_Icon_Original.svg","group":7,"jelly":"Group"},
 "si_japanairlines":{"title":"Japan Airlines","slug":"japanairlines","hex":"C00000","source":"https://www.jal.co.jp","group":1,"jelly":"Location"},
-"si_jasmine":{"title":"Jasmine","slug":"jasmine","hex":"8A4182","source":"https://github.com/jasmine/jasmine/blob/8991b1bba39b5b7e89fc5eeb07ae271a684cb1a4/images/jasmine-horizontal.svg","group":7,"jelly":"Settings"}
+"si_jasmine":{"title":"Jasmine","slug":"jasmine","hex":"8A4182","source":"https://github.com/jasmine/jasmine/blob/8991b1bba39b5b7e89fc5eeb07ae271a684cb1a4/images/jasmine-horizontal.svg","group":7,"jelly":"Settings"},
+"si_jbl":{"title":"JBL","slug":"jbl","hex":"FF3300","source":"https://www.jbl.com","group":1,"jelly":"Volume"}
 }
