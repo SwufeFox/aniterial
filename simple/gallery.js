@@ -1300,5 +1300,6 @@ const simpleIcons = {
 "si_gravatar":{"title":"Gravatar","slug":"gravatar","hex":"1E8CBE","source":"https://automattic.com/press/brand-materials/","group":5,"jelly":"Retry"},
 "si_graylog":{"title":"Graylog","slug":"graylog","hex":"FF3633","source":"https://www.graylog.org","group":1,"jelly":"Voice"},
 "si_greasyfork":{"title":"Greasy Fork","slug":"greasyfork","hex":"670000","source":"https://github.com/JasonBarnabe/greasyfork/blob/bfeb5f405e03fb32ebc86df7e11c83ca1cb79ddb/misc/logos/logo512.xcf","license":{"type":"GPL-3.0-only"},"group":1,"jelly":"Pin"},
-"si_greatlearning":{"title":"Great Learning","slug":"greatlearning","hex":"0E39A9","source":"https://www.mygreatlearning.com","group":5,"jelly":"Knowledge"}
+"si_greatlearning":{"title":"Great Learning","slug":"greatlearning","hex":"0E39A9","source":"https://www.mygreatlearning.com","group":5,"jelly":"Knowledge"},
+"si_greenhouse":{"title":"Greenhouse","slug":"greenhouse","hex":"24A47F","source":"https://brand.greenhouse.io/brand-portal/p/6","guidelines":"https://brand.greenhouse.io/brand-portal/p/5","group":4,"jelly":"Sprout"}
 }
