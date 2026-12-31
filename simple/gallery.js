@@ -1438,5 +1438,6 @@ const simpleIcons = {
 "si_hypothesis":{"title":"Hypothesis","slug":"hypothesis","hex":"BD1C2B","source":"https://web.hypothes.is/brand/","group":1,"jelly":"Reasoning"},
 "si_hyprland":{"title":"Hyprland","slug":"hyprland","hex":"58E1FF","source":"https://hyprland.org","group":5,"jelly":"Globe"},
 "si_hyundai":{"title":"Hyundai","slug":"hyundai","hex":"002C5E","source":"https://www.hyundai.com","group":5,"jelly":"Eye"},
-"si_i18next":{"title":"i18next","slug":"i18next","hex":"26A69A","source":"https://github.com/i18next/i18next-gitbook/blob/32efcfd9c59ae55cc63a60e633dbc1651c7950ad/assets/img/logo.svg","group":5,"jelly":"Sprout"}
+"si_i18next":{"title":"i18next","slug":"i18next","hex":"26A69A","source":"https://github.com/i18next/i18next-gitbook/blob/32efcfd9c59ae55cc63a60e633dbc1651c7950ad/assets/img/logo.svg","group":5,"jelly":"Sprout"},
+"si_i3":{"title":"i3","slug":"i3","hex":"52C0FF","source":"https://github.com/i3/i3/blob/d6e2a38b5cdf200c0fb82fc4cf7fff7dbcdeb605/logo.svg","group":5,"jelly":"Attach"}
 }
