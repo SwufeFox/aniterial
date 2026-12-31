@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_figshare" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_figshare_wave {
+      0%,100% { font-size: 10px; fill: var(--si_figshare_base) }
+      19%     { font-size: 7.8px; fill: var(--si_figshare_pull) }
+      47%     { font-size: 10px; fill: #32ecad }
+      76%     { font-size: 9.35px; fill: var(--si_figshare_echo) }
+    }
+    .si_figshare_start, svg.si_figshare:hover .si_figshare_replay {
+      animation: si_figshare_wave 465ms ease-in-out var(--si_figshare_delay,0ms);
+    }
+    svg.si_figshare:hover .si_figshare_start {
+      font-size: inherit !important;
+      fill: inherit !important;
+    }
+    .si_figshare_rings {
+      --si_figshare_base: #0fbd89;
+      --si_figshare_pull: #045d95;
+      --si_figshare_echo: #079f8c;
+      fill: var(--si_figshare_base);
+    }
+    .si_figshare_core {
+      --si_figshare_base: #05828e;
+      --si_figshare_pull: #0351a0;
+      --si_figshare_echo: #07699b;
+      fill: var(--si_figshare_base);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .si_figshare_start, svg.si_figshare:hover .si_figshare_replay { animation: none }
+    }
+  </style>
+  <defs>
+    <!-- Only the radius follows the ring's font size. The centers remain fixed. -->
+    <circle id="si_figshare_dot" cy="-9.6" r=".89" style="r:.089em"/>
+    <g id="si_figshare_quarter">
+      <use href="#si_figshare_dot"/>
+      <use href="#si_figshare_dot" transform="rotate(18)"/>
+      <use href="#si_figshare_dot" transform="rotate(36)"/>
+      <use href="#si_figshare_dot" transform="rotate(54)"/>
+      <use href="#si_figshare_dot" transform="rotate(72)"/>
+    </g>
+    <g id="si_figshare_ring">
+      <use href="#si_figshare_quarter"/>
+      <use href="#si_figshare_quarter" transform="rotate(90)"/>
+      <use href="#si_figshare_quarter" transform="rotate(180)"/>
+      <use href="#si_figshare_quarter" transform="rotate(270)"/>
+    </g>
+  </defs>
+  <g class="si_figshare_rings" transform="translate(12 12)" font-size="10">
+    <g class="si_figshare_core">
+      <g class="si_figshare_start">
+        <g class="si_figshare_replay">
+          <use href="#si_figshare_ring" transform="rotate(9) scale(.4)"/>
+        </g>
+      </g>
+      <g class="si_figshare_start" style="--si_figshare_delay:67ms">
+        <g class="si_figshare_replay">
+          <use href="#si_figshare_ring" transform="scale(.486)"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_figshare_start" style="--si_figshare_delay:134ms">
+      <g class="si_figshare_replay">
+        <use href="#si_figshare_ring" transform="rotate(9) scale(.585)"/>
+      </g>
+    </g>
+    <g class="si_figshare_start" style="--si_figshare_delay:201ms">
+      <g class="si_figshare_replay">
+        <use href="#si_figshare_ring" transform="scale(.7)"/>
+      </g>
+    </g>
+    <g class="si_figshare_start" style="--si_figshare_delay:268ms">
+      <g class="si_figshare_replay">
+        <use href="#si_figshare_ring" transform="rotate(9) scale(.84)"/>
+      </g>
+    </g>
+    <g class="si_figshare_start" style="--si_figshare_delay:335ms">
+      <g class="si_figshare_replay">
+        <use href="#si_figshare_ring"/>
+      </g>
+    </g>
+  </g>
+</svg>
