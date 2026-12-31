@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hackerone" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_hackerone_press {
+      0%, 84%, 100% { transform: none }
+      18% { transform: scale(1.16,.68) }
+      34% { transform: scale(.93,1.048) }
+      49% { transform: scale(1.055,.945) }
+      65% { transform: scale(.985,1.014) }
+    }
+    @keyframes si_hackerone_lift {
+      0%, 16%, 94%, 100% { transform: none }
+      31% { transform: scale(1.09,.83); animation-timing-function: cubic-bezier(.3,0,.7,.48) }
+      43% { transform: translateY(-1.65px) scale(.93,1.12); animation-timing-function: cubic-bezier(.25,.42,.46,1) }
+      54% { transform: translateY(-4px) scale(.985,1.035); animation-timing-function: cubic-bezier(.46,0,.8,.45) }
+      68% { transform: scale(1.105,.855) }
+      81% { transform: scale(.967,1.045) }
+    }
+    @keyframes si_hackerone_flick {
+      0%, 22%, 100% { transform: none }
+      33% { transform: rotate(4deg) }
+      46% { transform: rotate(-24deg) }
+      60% { transform: rotate(12deg) }
+      72% { transform: rotate(-13deg) }
+      85% { transform: rotate(5deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hackerone_stem { --si_hackerone_action: si_hackerone_press; transform-origin: 7.5px 22.25px }
+      .si_hackerone_one { --si_hackerone_action: si_hackerone_lift; transform-origin: 16.5px 22.25px }
+      .si_hackerone_flag { --si_hackerone_action: si_hackerone_flick; transform-origin: 16.5px 10.75px }
+      .si_hackerone_part > g { transform-origin: inherit }
+      .si_hackerone_part, svg.si_hackerone:hover .si_hackerone_part > g {
+        animation: var(--si_hackerone_action) .8s cubic-bezier(.35,0,.25,1);
+      }
+      svg.si_hackerone:hover .si_hackerone_part { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#7754E9" stroke-width="3.25" stroke-linecap="round">
+    <g class="si_hackerone_part si_hackerone_stem">
+      <g><path d="M7.5 3.375V20.625"/></g>
+    </g>
+    <g class="si_hackerone_part si_hackerone_one">
+      <g>
+        <path d="M16.5 10.95V20.625"/>
+        <g class="si_hackerone_part si_hackerone_flag">
+          <g><path d="M12.9 13.05 16.5 10.75" stroke="#996DF7"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
