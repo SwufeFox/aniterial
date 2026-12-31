@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fontforge" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @keyframes si_fontforge_press {
+      0% { transform: scale(.83,.69) }
+      23% { transform: scale(.95,1.06) }
+      44% { transform: scale(1.04,.955) }
+      64% { transform: scale(.985,1.02) }
+      82% { transform: scale(1.007,.994) }
+      100% { transform: none }
+    }
+    @keyframes si_fontforge_write {
+      from { stroke-dashoffset: 25 }
+      to { stroke-dashoffset: 0 }
+    }
+    @keyframes si_fontforge_cross {
+      from { stroke-dashoffset: 14 }
+      to { stroke-dashoffset: 0 }
+    }
+    @keyframes si_fontforge_adjust {
+      0% { transform: rotate(-24deg) scale(0) }
+      44% { transform: rotate(8deg) scale(1.05) }
+      69% { transform: rotate(-4deg) scale(.97) }
+      86% { transform: rotate(1.5deg) scale(1.01) }
+      100% { transform: none }
+    }
+    @keyframes si_fontforge_node {
+      0% { transform: scale(0) rotate(-45deg) }
+      45% { transform: scale(1.24,.95) rotate(11deg) }
+      72% { transform: scale(.91,1.12) rotate(-5deg) }
+      100% { transform: none }
+    }
+    .si_fontforge_seal { --si_fontforge_origin: 12px 12px; --si_fontforge_motion: si_fontforge_press .72s ease-in-out }
+    .si_fontforge_left { --si_fontforge_motion: si_fontforge_write .33s cubic-bezier(.28,.06,.35,1) }
+    .si_fontforge_right { --si_fontforge_motion: si_fontforge_write .33s .105s cubic-bezier(.28,.06,.35,1) }
+    .si_fontforge_bar { --si_fontforge_motion: si_fontforge_cross .2s .245s ease-out }
+    .si_fontforge_handle { --si_fontforge_origin: 13.76px 16.62px; --si_fontforge_motion: si_fontforge_adjust .415s .385s ease-in-out }
+    .si_fontforge_low { --si_fontforge_origin: 10.5px 19.65px; --si_fontforge_motion: si_fontforge_node .25s .475s ease-out }
+    .si_fontforge_high { --si_fontforge_origin: 17.02px 13.59px; --si_fontforge_motion: si_fontforge_node .26s .54s ease-out }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fontforge_load, svg.si_fontforge:hover .si_fontforge_replay {
+        animation: var(--si_fontforge_motion) backwards;
+        transform-origin: var(--si_fontforge_origin);
+      }
+      svg.si_fontforge:hover .si_fontforge_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_fontforge_seal si_fontforge_load">
+    <g class="si_fontforge_replay">
+      <circle cx="12" cy="12" r="10.45" fill="#ef6421"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.94">
+        <g class="si_fontforge_left si_fontforge_load">
+          <g class="si_fontforge_replay">
+            <path stroke-dasharray="23 36" d="M12.06 6.26C11.18 5.1 9.98 5.87 9.4 8.09L7.58 14.78C7.13 16.45 6.25 17.1 5.23 16.52"/>
+          </g>
+        </g>
+        <g class="si_fontforge_right si_fontforge_load">
+          <g class="si_fontforge_replay">
+            <path stroke-dasharray="23 36" d="M17.59 6.26C16.71 5.1 15.51 5.87 14.93 8.09L13.11 14.78C12.66 16.45 11.78 17.1 10.76 16.52"/>
+          </g>
+        </g>
+        <g class="si_fontforge_bar si_fontforge_load">
+          <g class="si_fontforge_replay">
+            <path stroke-width="1.64" stroke-dasharray="12 25" d="M6.97 9.6H16.68"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_fontforge_handle si_fontforge_load" stroke-linecap="round">
+        <g class="si_fontforge_replay">
+          <path d="M10.5 19.65L17.02 13.59" stroke="#ffdc68" stroke-width=".65"/>
+          <circle cx="13.76" cy="16.62" r=".83" fill="#ffdc68"/>
+          <g class="si_fontforge_low si_fontforge_load">
+            <g class="si_fontforge_replay">
+              <path d="M9.68 19.65h1.64m-.82-.82v1.64" stroke="#fff" stroke-width=".82"/>
+            </g>
+          </g>
+          <g class="si_fontforge_high si_fontforge_load">
+            <g class="si_fontforge_replay">
+              <path d="M16.2 13.59h1.64m-.82-.82v1.64" stroke="#ffdc68" stroke-width=".82"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

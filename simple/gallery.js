@@ -1110,5 +1110,6 @@ const simpleIcons = {
 "si_folo":{"title":"Folo","slug":"folo","hex":"FF5C00","source":"https://app.follow.is/icon.svg","group":2,"jelly":"Filter"},
 "si_fonoma":{"title":"Fonoma","slug":"fonoma","hex":"02B78F","source":"https://en.fonoma.com","group":4,"jelly":"Workflow"},
 "si_fontawesome":{"title":"Font Awesome","slug":"fontawesome","hex":"538DD7","source":"https://fontawesome.com","group":5,"jelly":"Checkpoint"},
-"si_fontbase":{"title":"FontBase","slug":"fontbase","hex":"3D03A7","source":"https://fontba.se","group":6,"jelly":"Chevron"}
+"si_fontbase":{"title":"FontBase","slug":"fontbase","hex":"3D03A7","source":"https://fontba.se","group":6,"jelly":"Chevron"},
+"si_fontforge":{"title":"FontForge","slug":"fontforge","hex":"F2712B","source":"https://fontforge.org","group":2,"jelly":"Edit"}
 }
