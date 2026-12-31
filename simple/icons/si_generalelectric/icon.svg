@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_generalelectric">
+  <style>
+    @keyframes si_generalelectric_press {
+      0% { transform:scale(.85,.76) }
+      22% { transform:scale(1.025,1.07) }
+      42% { transform:scale(1.025,.966) }
+      63% { transform:scale(.985,1.018) }
+      82% { transform:scale(1.007,.993) }
+      100% { transform:none }
+    }
+    @keyframes si_generalelectric_sign {
+      0% { stroke-dashoffset:102; opacity:0 }
+      2% { opacity:1 }
+      100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_generalelectric_swirl {
+      0% { transform:rotate(90deg) scale(1) }
+      14% { transform:rotate(94deg) scale(1.095) }
+      38% { transform:rotate(46deg) scale(1.155) }
+      67% { transform:rotate(-8deg) scale(1.015) }
+      84% { transform:rotate(3deg) scale(.986) }
+      100% { transform:rotate(0) scale(1) }
+    }
+    .si_generalelectric_disc, .si_generalelectric_disc > g,
+    .si_generalelectric_curls, .si_generalelectric_curls > g { transform-origin:12px 12px }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_generalelectric_disc, svg.si_generalelectric:hover .si_generalelectric_disc > g {
+        animation:si_generalelectric_press 740ms ease-in-out
+      }
+      .si_generalelectric_script, svg.si_generalelectric:hover .si_generalelectric_script > g {
+        animation:si_generalelectric_sign 540ms 30ms cubic-bezier(.25,.13,.65,1) backwards
+      }
+      .si_generalelectric_curls, svg.si_generalelectric:hover .si_generalelectric_curls > g {
+        animation:si_generalelectric_swirl 450ms 350ms ease-in-out backwards
+      }
+      svg.si_generalelectric:hover .si_generalelectric_disc,
+      svg.si_generalelectric:hover .si_generalelectric_curls { transform:none !important }
+      svg.si_generalelectric:hover .si_generalelectric_script { opacity:1 !important; stroke-dashoffset:0 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_generalelectric_rim"><circle cx="12" cy="12" r="9.38"/></clipPath>
+    <path id="si_generalelectric_wave" d="M10.68 3.67C11.43 2.3 15.58 1.33 18.55 5.84C16.13 3.83 13.36 3.29 11.91 4.47C11.21 5.03 10.25 4.46 10.68 3.67Z"/>
+  </defs>
+  <g class="si_generalelectric_disc" fill="#fff">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#0759db"/>
+      <circle cx="12" cy="12" r="9.77"/>
+      <circle cx="12" cy="12" r="8.91" fill="#0a8cf2"/>
+      <g clip-path="url(#si_generalelectric_rim)">
+        <g class="si_generalelectric_curls">
+          <g>
+            <use href="#si_generalelectric_wave"/>
+            <use href="#si_generalelectric_wave" transform="rotate(90 12 12)"/>
+            <use href="#si_generalelectric_wave" transform="rotate(180 12 12)"/>
+            <use href="#si_generalelectric_wave" transform="rotate(270 12 12)"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_generalelectric_script">
+        <g>
+          <path fill="none" stroke="#fff" stroke-width="1.06" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="101 110"
+            d="M6.85 8.36
+               C6.04 11.19 9.41 10.72 10.91 8.15
+               C12.43 5.54 9.72 5.54 8.57 8.24
+               C7 11.92 10.05 11.98 11.54 9.42
+               C10.31 10.55 11.62 16.51 8.15 17
+               C5.66 17.35 5.85 14.67 8.34 13.32
+               C10.74 12.02 14.67 10.32 16.08 8.24
+               C17.89 5.56 14.44 5.41 13.65 8.09
+               C13.15 9.79 13.97 11.32 15.93 10.94
+               C13.8 10.55 12.29 12.34 12.47 14.57
+               C12.76 18.08 17.45 17.65 17.45 14.55
+               C17.45 12.04 14.02 12.47 14.95 14.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
