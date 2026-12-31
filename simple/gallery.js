@@ -1320,5 +1320,6 @@ const simpleIcons = {
 "si_guilded":{"title":"Guilded","slug":"guilded","hex":"F5C400","source":"https://www.guilded.gg/brand","guidelines":"https://www.guilded.gg/brand","group":3,"jelly":"Coin"},
 "si_guitarpro":{"title":"Guitar Pro","slug":"guitarpro","hex":"569FFF","source":"https://www.guitar-pro.com/c/12-visual-resources","guidelines":"https://www.guitar-pro.com/c/12-visual-resources","group":5,"jelly":"Location"},
 "si_gulp":{"title":"gulp","slug":"gulp","hex":"CF4647","source":"https://github.com/gulpjs/artwork/blob/4e14158817ac88e9a5c02b3b307e6f630fe222fb/gulp-white-text.svg","guidelines":"https://github.com/gulpjs/artwork","license":{"type":"CC0-1.0"},"group":1,"jelly":"Music"},
-"si_gumroad":{"title":"Gumroad","slug":"gumroad","hex":"FF90E8","source":"https://gumroad.com","group":7,"jelly":"Like"}
+"si_gumroad":{"title":"Gumroad","slug":"gumroad","hex":"FF90E8","source":"https://gumroad.com","group":7,"jelly":"Like"},
+"si_gumtree":{"title":"Gumtree","slug":"gumtree","hex":"72EF36","source":"https://www.gumtree.com","group":4,"jelly":"Sprout"}
 }
