@@ -1298,5 +1298,6 @@ const simpleIcons = {
 "si_graphite_editor":{"title":"Graphite","slug":"graphite_editor","hex":"473A3A","source":"https://graphite.art/logo","guidelines":"https://graphite.art/logo","license":{"type":"custom","url":"https://graphite.art/license/#branding"},"group":1,"jelly":"Edit"},
 "si_grav":{"title":"Grav","slug":"grav","hex":"221E1F","source":"https://getgrav.org/media","group":8,"jelly":"Rocket"},
 "si_gravatar":{"title":"Gravatar","slug":"gravatar","hex":"1E8CBE","source":"https://automattic.com/press/brand-materials/","group":5,"jelly":"Retry"},
-"si_graylog":{"title":"Graylog","slug":"graylog","hex":"FF3633","source":"https://www.graylog.org","group":1,"jelly":"Voice"}
+"si_graylog":{"title":"Graylog","slug":"graylog","hex":"FF3633","source":"https://www.graylog.org","group":1,"jelly":"Voice"},
+"si_greasyfork":{"title":"Greasy Fork","slug":"greasyfork","hex":"670000","source":"https://github.com/JasonBarnabe/greasyfork/blob/bfeb5f405e03fb32ebc86df7e11c83ca1cb79ddb/misc/logos/logo512.xcf","license":{"type":"GPL-3.0-only"},"group":1,"jelly":"Pin"}
 }

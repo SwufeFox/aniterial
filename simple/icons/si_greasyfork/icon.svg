@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_greasyfork" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_greasyfork_tap {
+      0%,100% { transform: none }
+      12% { transform: translateY(.35px) rotate(-7deg) scale(.98) }
+      32% { transform: translateY(-.6px) rotate(24deg) scale(1.02) }
+      48% { transform: translateY(.5px) rotate(-11deg) scale(.98) }
+      62% { transform: translateY(-.3px) rotate(9deg) }
+      75% { transform: translateY(.17px) rotate(-4deg) }
+      87% { transform: rotate(1.5deg) }
+    }
+    @keyframes si_greasyfork_bounce {
+      0%,100% { transform: none }
+      14% { transform: translateY(.2px) scale(1.025,.96) }
+      34% { transform: translateY(-.3px) scale(.97,1.045) }
+      51% { transform: translateY(.65px) scale(1.07,.88) }
+      65% { transform: translateY(-.23px) scale(.96,1.05) }
+      79% { transform: translateY(.13px) scale(1.02,.97) }
+    }
+    @keyframes si_greasyfork_rim {
+      0%,100% { transform: none }
+      14% { transform: rotate(-9deg) }
+      33% { transform: rotate(21deg) }
+      50% { transform: rotate(-16deg) }
+      65% { transform: rotate(13deg) }
+      79% { transform: rotate(-6deg) }
+      91% { transform: rotate(2deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_greasyfork g { transform-origin: 12px 12px }
+      .si_greasyfork_plate, svg.si_greasyfork:hover .si_greasyfork_plateReplay { animation: si_greasyfork_bounce 740ms ease-in-out }
+      .si_greasyfork_fork, svg.si_greasyfork:hover .si_greasyfork_forkReplay { animation: si_greasyfork_tap 760ms ease-in-out }
+      .si_greasyfork_glint, svg.si_greasyfork:hover .si_greasyfork_glintReplay { animation: si_greasyfork_rim 800ms ease-in-out }
+      svg.si_greasyfork:hover .si_greasyfork_auto { transform: none !important }
+    }
+  </style>
+  <g class="si_greasyfork_plate si_greasyfork_auto">
+    <g class="si_greasyfork_plateReplay">
+      <circle cx="12" cy="12" r="10.45" fill="#C80E33"/>
+      <g class="si_greasyfork_glint si_greasyfork_auto">
+        <g class="si_greasyfork_glintReplay">
+          <path fill="#FF486A" d="M10.3 2.35A9.8 9.8 0 0 1 20.4 17.05C22.45 10.2 17.35 3.8 10.3 2.35Z"/>
+        </g>
+      </g>
+      <g class="si_greasyfork_fork si_greasyfork_auto">
+        <g class="si_greasyfork_forkReplay">
+          <path fill="#FFF" transform="rotate(-45 12 12)" d="M8.4 5.07a.72.72 0 0 1 1.44 0V9.3a.72.72 0 0 0 1.44 0V5.07a.72.72 0 0 1 1.44 0V9.3a.72.72 0 0 0 1.44 0V5.07a.72.72 0 0 1 1.44 0v4.5c0 1.38-.8 2.39-2.08 2.76-.23.07-.34.24-.34.48v6.12a1.18 1.18 0 0 1-2.36 0v-6.12c0-.24-.11-.41-.34-.48C9.2 11.96 8.4 10.95 8.4 9.57Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
