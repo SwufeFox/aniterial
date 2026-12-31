@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_infracost" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_infracost_part, svg.si_infracost:hover .si_infracost_part > g {
+        transform-origin: var(--si_infracost_pivot);
+        animation: var(--si_infracost_motion) var(--si_infracost_time, 550ms) cubic-bezier(.38,0,.25,1) var(--si_infracost_delay, 0ms);
+      }
+      svg.si_infracost:hover .si_infracost_part { transform: none !important }
+      @keyframes si_infracost_estimate {
+        0%, 100% { transform: scaleY(1) }
+        22% { transform: scaleY(.32) }
+        48% { transform: scaleY(var(--si_infracost_peak)) }
+        71% { transform: scaleY(.94) }
+        87% { transform: scaleY(1.012) }
+      }
+      @keyframes si_infracost_cap {
+        0%, 100% { transform: scaleY(1) }
+        22% { transform: scaleY(1.18) }
+        49% { transform: scaleY(.57) }
+        73% { transform: scaleY(1.05) }
+        88% { transform: scaleY(.98) }
+      }
+      @keyframes si_infracost_arch {
+        0%, 100% { transform: scale(1) }
+        21% { transform: scale(1.053,.8) }
+        46% { transform: scale(.93,1.043) }
+        70% { transform: scale(1.025,.965) }
+        86% { transform: scale(.99,1.012) }
+      }
+      @keyframes si_infracost_fold {
+        0%, 100% { transform: translateX(0) }
+        22% { transform: translateX(-1.32px) }
+        49% { transform: translateX(2.35px) }
+        74% { transform: translateX(-.52px) }
+        89% { transform: translateX(.14px) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_infracost_shoulder">
+      <path d="M11.2 7.52 15.49 2.3Q16.19 1.43 17.26 1.66C20.35 2.32 22.5 5.11 22.5 8.51V21.2Q22.5 22.4 21.3 22.4H17.22Q16.02 22.4 16.02 21.2V12.07A3.61 3.61 0 0 0 12.41 8.46H11.66C11.1 8.46 10.85 7.95 11.2 7.52Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#2868FF" style="--si_infracost_motion:si_infracost_cap;--si_infracost_pivot:0 1.6px">
+    <g class="si_infracost_part"><g>
+      <rect x="1.5" y="1.6" width="1.84" height="6.35" rx=".73"/>
+    </g></g>
+    <g class="si_infracost_part" style="--si_infracost_delay:75ms"><g>
+      <rect x="4.68" y="1.6" width="1.84" height="6.35" rx=".73"/>
+    </g></g>
+    <g class="si_infracost_part" style="--si_infracost_delay:150ms"><g>
+      <rect x="7.86" y="1.6" width="1.84" height="6.35" rx=".73"/>
+    </g></g>
+  </g>
+  <g fill="#2255EE" style="--si_infracost_motion:si_infracost_estimate;--si_infracost_pivot:0 22.4px">
+    <g class="si_infracost_part" style="--si_infracost_peak:1.34"><g>
+      <path d="M1.5 17.76Q1.5 17.24 1.87 16.87L2.86 15.88Q3.34 15.4 3.34 16.08V21.67Q3.34 22.4 2.61 22.4H2.23Q1.5 22.4 1.5 21.67Z"/>
+    </g></g>
+    <g class="si_infracost_part" style="--si_infracost_delay:75ms;--si_infracost_peak:1.21"><g>
+      <path d="M4.68 14.58Q4.68 14.06 5.05 13.69L6.04 12.7Q6.52 12.22 6.52 12.9V21.67Q6.52 22.4 5.79 22.4H5.41Q4.68 22.4 4.68 21.67Z"/>
+    </g></g>
+    <g class="si_infracost_part" style="--si_infracost_delay:150ms;--si_infracost_peak:1.075"><g>
+      <path d="M7.86 11.4Q7.86 10.88 8.23 10.51L9.22 9.52Q9.7 9.04 9.7 9.72V21.67Q9.7 22.4 8.97 22.4H8.59Q7.86 22.4 7.86 21.67Z"/>
+    </g></g>
+  </g>
+  <g class="si_infracost_part" style="--si_infracost_motion:si_infracost_arch;--si_infracost_pivot:11px 22.4px;--si_infracost_delay:205ms;--si_infracost_time:555ms"><g>
+    <g clip-path="url(#si_infracost_shoulder)">
+      <path fill="#FF456F" d="M10 1H23V23H10Z"/>
+      <g class="si_infracost_part" style="--si_infracost_motion:si_infracost_fold;--si_infracost_pivot:11px 8.46px;--si_infracost_delay:305ms;--si_infracost_time:495ms"><g>
+        <path fill="#7639F4" d="M6 0H20.9L6 14.9Z"/>
+      </g></g>
+    </g>
+  </g></g>
+</svg>
