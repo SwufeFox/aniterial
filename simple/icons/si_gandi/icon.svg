@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gandi" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+  <style>
+    @keyframes si_gandi_write {
+      from { stroke-dashoffset: 103 }
+      to { stroke-dashoffset: 0 }
+    }
+    @keyframes si_gandi_coil {
+      0% { transform: scale(.83,.86) }
+      42% { transform: scale(1.08,.95) }
+      66% { transform: scale(.965,1.045) }
+      83% { transform: scale(1.018,.983) }
+      100% { transform: none }
+    }
+    @keyframes si_gandi_lift {
+      0%,100% { transform: none }
+      18% { transform: rotate(-7deg) scale(.94,1.07) }
+      39% { transform: rotate(3.5deg) scale(1.04,.97) }
+      62% { transform: rotate(-4deg) scale(.99,1.03) }
+      82% { transform: rotate(1deg) }
+    }
+    @keyframes si_gandi_bob {
+      0%,9%,100% { transform: none }
+      23% { transform: translate(-.36px,.86px) scale(1.14,.8) }
+      37% { transform: translate(.12px,-.44px) scale(.9,1.12) }
+      46% { transform: translate(.3px,-.86px) scale(1.04,.97) }
+      63% { transform: translate(-.16px,.59px) scale(1.11,.86) }
+      79% { transform: translate(.04px,-.28px) scale(.97,1.035) }
+      91% { transform: translateY(.09px) scale(1.014,.98) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gandi_curl, .si_gandi_arm { transform-origin: 17.3px 7.45px }
+      .si_gandi_ring { transform-origin: 12px 4.5px }
+      .si_gandi_auto.si_gandi_curl, svg.si_gandi:hover .si_gandi_curl > .si_gandi_curl {
+        animation: si_gandi_write .58s cubic-bezier(.38,.03,.3,1), si_gandi_coil .75s ease-in-out
+      }
+      .si_gandi_auto.si_gandi_arm, svg.si_gandi:hover .si_gandi_arm > .si_gandi_arm {
+        animation: si_gandi_lift .75s ease-in-out
+      }
+      .si_gandi_auto.si_gandi_ring, svg.si_gandi:hover .si_gandi_ring > .si_gandi_ring {
+        animation: si_gandi_bob .8s ease-in-out
+      }
+      svg.si_gandi:hover .si_gandi_auto { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gandi_auto si_gandi_curl">
+    <g class="si_gandi_curl">
+      <path stroke="#7047ff" stroke-width="2.36" pathLength="100" stroke-dasharray="102 140"
+        d="M17.3 7.45C14.85 11.08 7.35 11.16 7.35 16.65C7.35 19.26 9.37 21.22 12 21.22C14.45 21.22 16.45 19.64 16.45 17.77C16.45 15.6 14.02 14.32 12.25 16.48"/>
+    </g>
+  </g>
+  <g class="si_gandi_auto si_gandi_arm">
+    <g class="si_gandi_arm">
+      <path stroke="#9677ff" stroke-width="2.65" d="M6.7 7.45C7.96 9.33 9.81 10.4 12 10.4S16.04 9.33 17.3 7.45"/>
+    </g>
+  </g>
+  <g class="si_gandi_auto si_gandi_ring">
+    <g class="si_gandi_ring">
+      <circle stroke="#9677ff" stroke-width="1.7" cx="12" cy="4.5" r="2.05"/>
+    </g>
+  </g>
+</svg>
