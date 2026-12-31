@@ -1408,5 +1408,6 @@ const simpleIcons = {
 "si_honeygain":{"title":"Honeygain","slug":"honeygain","hex":"F9C900","source":"https://www.honeygain.com","guidelines":"https://www.honeygain.com/brand-assets","group":3,"jelly":"Coin"},
 "si_hono":{"title":"Hono","slug":"hono","hex":"E36002","source":"https://github.com/honojs/hono/blob/76dbc74407329c46870af6aa4fab0c04036d8ae2/docs/images/hono-logo.svg","group":2,"jelly":"Flame"},
 "si_honor":{"title":"Honor","slug":"honor","hex":"000000","source":"https://www.hihonor.com","guidelines":"https://www.hihonor.com/global/brand-guideline11/basics/logo","group":8,"jelly":"More"},
-"si_hootsuite":{"title":"Hootsuite","slug":"hootsuite","hex":"FF4C46","source":"https://hootsuite.widencollective.com/portals/bafpk5oo/bafpk5oo/MediaKitAssets/c/b9e3a7bb-aca7-48d7-90ed-cff5898aafd0","guidelines":"https://hootsuite.widencollective.com/portals/bafpk5oo/MediaKitAssets","group":1,"jelly":"Activity"}
+"si_hootsuite":{"title":"Hootsuite","slug":"hootsuite","hex":"FF4C46","source":"https://hootsuite.widencollective.com/portals/bafpk5oo/bafpk5oo/MediaKitAssets/c/b9e3a7bb-aca7-48d7-90ed-cff5898aafd0","guidelines":"https://hootsuite.widencollective.com/portals/bafpk5oo/MediaKitAssets","group":1,"jelly":"Activity"},
+"si_hoppscotch":{"title":"Hoppscotch","slug":"hoppscotch","hex":"09090B","source":"https://hoppscotch.com","group":8,"jelly":"Rocket"}
 }
