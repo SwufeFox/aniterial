@@ -1383,5 +1383,6 @@ const simpleIcons = {
 "si_heroui":{"title":"HeroUI","slug":"heroui","hex":"000000","source":"https://www.heroui.com","aliases":{"old":["NextUI"]},"group":8,"jelly":"Monitor"},
 "si_hetzner":{"title":"Hetzner","slug":"hetzner","hex":"D50C2D","source":"https://www.hetzner.com","group":1,"jelly":"Stop"},
 "si_hevy":{"title":"Hevy","slug":"hevy","hex":"000000","source":"https://www.hevyapp.com","group":8,"jelly":"Link"},
-"si_hexlet":{"title":"Hexlet","slug":"hexlet","hex":"116EF5","source":"https://hexlet.io","aliases":{"loc":{"ru-RU":"Хекслет"}},"group":5,"jelly":"GraduationCap"}
+"si_hexlet":{"title":"Hexlet","slug":"hexlet","hex":"116EF5","source":"https://hexlet.io","aliases":{"loc":{"ru-RU":"Хекслет"}},"group":5,"jelly":"GraduationCap"},
+"si_hexo":{"title":"Hexo","slug":"hexo","hex":"0E83CD","source":"https://hexo.io","group":5,"jelly":"Connect"}
 }
