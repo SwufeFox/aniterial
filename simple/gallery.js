@@ -1389,5 +1389,6 @@ const simpleIcons = {
 "si_hibob":{"title":"Hi Bob","slug":"hibob","hex":"E42C51","source":"https://www.hibob.com","aliases":{"aka":["Bob"]},"group":1,"jelly":"Mention"},
 "si_hibernate":{"title":"Hibernate","slug":"hibernate","hex":"59666C","source":"https://hibernate.org","group":5,"jelly":"Model"},
 "si_hilton":{"title":"Hilton","slug":"hilton","hex":"231F20","source":"https://www.hilton.com","guidelines":"https://stories.hilton.com/media-kit-hilton-corporate","group":8,"jelly":"Bookmark"},
-"si_hiltonhotelsandresorts":{"title":"Hilton Hotels & Resorts","slug":"hiltonhotelsandresorts","hex":"1E4380","source":"https://www.hilton.com/en/brands/hilton-hotels","group":5,"jelly":"Globe"}
+"si_hiltonhotelsandresorts":{"title":"Hilton Hotels & Resorts","slug":"hiltonhotelsandresorts","hex":"1E4380","source":"https://www.hilton.com/en/brands/hilton-hotels","group":5,"jelly":"Globe"},
+"si_hitachi":{"title":"Hitachi","slug":"hitachi","hex":"E60027","source":"https://commons.wikimedia.org/wiki/File:Hitachi_inspire_the_next-Logo.svg","group":1,"jelly":"Checkpoint"}
 }
