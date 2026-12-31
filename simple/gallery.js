@@ -1593,5 +1593,6 @@ const simpleIcons = {
 "si_kaios":{"title":"KaiOS","slug":"kaios","hex":"6F02B5","source":"https://www.kaiostech.com/company/press-room","group":6,"jelly":"User"},
 "si_kakao":{"title":"Kakao","slug":"kakao","hex":"FFCD00","source":"https://www.kakaocorp.com/kakao/introduce/ci","aliases":{"loc":{"ko-KR":"카카오"}},"group":3,"jelly":"More"},
 "si_kakaotalk":{"title":"KakaoTalk","slug":"kakaotalk","hex":"FFCD00","source":"https://commons.wikimedia.org/wiki/File:KakaoTalk_logo.svg","aliases":{"loc":{"ko-KR":"카카오톡"}},"group":3,"jelly":"Reasoning"},
-"si_kalilinux":{"title":"Kali Linux","slug":"kalilinux","hex":"557C94","source":"https://www.kali.org/docs/policy/trademark/","guidelines":"https://www.kali.org/docs/policy/trademark/","group":5,"jelly":"Undo"}
+"si_kalilinux":{"title":"Kali Linux","slug":"kalilinux","hex":"557C94","source":"https://www.kali.org/docs/policy/trademark/","guidelines":"https://www.kali.org/docs/policy/trademark/","group":5,"jelly":"Undo"},
+"si_kamailio":{"title":"Kamailio","slug":"kamailio","hex":"506365","source":"https://www.kamailio.org/pub/kamailio-logos/current","group":5,"jelly":"Retry"}
 }
