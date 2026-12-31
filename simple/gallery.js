@@ -1020,5 +1020,6 @@ const simpleIcons = {
 "si_express":{"title":"Express","slug":"express","hex":"0A0A0A","source":"https://github.com/openjs-foundation/artwork/blob/3816245ebbf4707bdafde748350ac8476b6b5b62/projects/express/express-icon-black.svg","aliases":{"aka":["Express.js"]},"group":8,"jelly":"Code"},
 "si_expressdotcom":{"title":"Express.com","slug":"expressdotcom","hex":"000000","source":"https://www.express.com","group":8,"jelly":"Sort"},
 "si_expressvpn":{"title":"ExpressVPN","slug":"expressvpn","hex":"DA3940","source":"https://www.expressvpn.com/press","guidelines":"https://www.expressvpn.com/press","group":1,"jelly":"Like"},
-"si_eyeem":{"title":"EyeEm","slug":"eyeem","hex":"000000","source":"https://www.eyeem.com","group":8,"jelly":"Camera"}
+"si_eyeem":{"title":"EyeEm","slug":"eyeem","hex":"000000","source":"https://www.eyeem.com","group":8,"jelly":"Camera"},
+"si_fdroid":{"title":"F-Droid","slug":"fdroid","hex":"1976D2","source":"https://f-droid.org","license":{"type":"CC-BY-SA-3.0"},"group":5,"jelly":"Download"}
 }
