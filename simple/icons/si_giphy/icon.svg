@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_giphy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_giphy_draw {
+      0%   { stroke-dashoffset: 53 }
+      85%  { stroke-dashoffset: 7 }
+      100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_giphy_bounce {
+      0%   { transform: translateY(1.1px) scale(.82,.86) }
+      52%  { transform: scale(.97,1.045) }
+      69%  { transform: translateY(.5px) scale(1.06,.91) }
+      85%  { transform: translateY(-.12px) scale(.98,1.03) }
+      100% { transform: none }
+    }
+    @keyframes si_giphy_flip {
+      0%,43% { transform: rotate(45deg) scale(0,0) rotate(-45deg) }
+      54%    { transform: rotate(45deg) scale(.82,-.59) rotate(-45deg) }
+      60%    { transform: rotate(45deg) scale(.94,.04) rotate(-45deg) }
+      72%    { transform: rotate(45deg) scale(1,1.19) rotate(-45deg) }
+      83%    { transform: rotate(45deg) scale(.96,.89) rotate(-45deg) }
+      92%    { transform: rotate(45deg) scale(1,1.035) rotate(-45deg) }
+      100%   { transform: rotate(45deg) scale(1,1) rotate(-45deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_giphy_sheet { transform-origin: 12px 12px }
+      .si_giphy_fold { transform-origin: 16.7px 5.3px }
+      .si_giphy_auto.si_giphy_sheet, svg.si_giphy:hover .si_giphy_play.si_giphy_sheet {
+        animation: si_giphy_bounce 740ms ease-in-out
+      }
+      .si_giphy_auto.si_giphy_fold, svg.si_giphy:hover .si_giphy_play.si_giphy_fold {
+        animation: si_giphy_flip 800ms ease-in-out
+      }
+      .si_giphy_line, svg.si_giphy:hover .si_giphy_retrace {
+        animation: si_giphy_draw 480ms linear
+      }
+      svg.si_giphy:hover .si_giphy_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_giphy_outline">
+      <path d="M7.25 2H11.73Q12.28 2 11.89 2.39L9.89 4.39Q9.68 4.6 9.37 4.6H7.25Q6.6 4.6 6.6 5.25V18.75Q6.6 19.4 7.25 19.4H16.75Q17.4 19.4 17.4 18.75V12.63Q17.4 12.32 17.61 12.11L19.61 10.11Q20 9.72 20 10.27V18.75C20 20.55 18.55 22 16.75 22H7.25C5.45 22 4 20.55 4 18.75V5.25C4 3.45 5.45 2 7.25 2Z"/>
+    </clipPath>
+    <mask id="si_giphy_reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_giphy_line">
+        <g class="si_giphy_retrace">
+          <path d="M14.5 3.3H7.25A1.95 1.95 0 0 0 5.3 5.25V18.75A1.95 1.95 0 0 0 7.25 20.7H16.75A1.95 1.95 0 0 0 18.7 18.75V7.5" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="round" stroke-dasharray="54 64"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_giphy_auto si_giphy_sheet">
+    <g class="si_giphy_play si_giphy_sheet">
+      <g mask="url(#si_giphy_reveal)">
+        <g clip-path="url(#si_giphy_outline)">
+          <path fill="#19b9f7" d="M3 1H21V23H3Z"/>
+          <path fill="#17ce94" d="M3 1H13V9H8V18L6.6 19.4Q6.6 21.4 4.1 21.4H3Z"/>
+          <path fill="#ffbf23" d="M3 1H13V6H8L6.6 4.6Q4.5 4.6 3 6Z"/>
+          <path fill="#9357f6" d="M16 9H21V21.4H19.9Q17.4 21.4 17.4 19.4L16 18Z"/>
+        </g>
+      </g>
+      <g class="si_giphy_auto si_giphy_fold">
+        <g class="si_giphy_play si_giphy_fold">
+          <path fill="#ff4869" d="M14 2H15.1Q15.6 2 15.6 2.5V3.8Q15.6 4.2 16 4.2H17.3Q17.8 4.2 17.8 4.7V6Q17.8 6.4 18.2 6.4H19.5Q20 6.4 20 6.9V8Q20 8.6 19.4 8.6H14Q13.4 8.6 13.4 8V2.6Q13.4 2 14 2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
