@@ -1537,5 +1537,6 @@ const simpleIcons = {
 "si_jabber":{"title":"Jabber","slug":"jabber","hex":"CC0000","source":"https://commons.wikimedia.org/wiki/File:Jabber-bulb.svg","guidelines":"https://www.jabber.org/faq.html#logo","license":{"type":"CC-BY-2.5"},"group":1,"jelly":"Lightbulb"},
 "si_jaeger":{"title":"Jaeger","slug":"jaeger","hex":"66CFE3","source":"https://github.com/cncf/artwork/blob/e7e09686c20db6ddac06e482cf3338b0c8b2e22d/projects/jaeger/icon/black/jaeger-icon-black.svg","guidelines":"https://github.com/cncf/artwork/blob/e7e09686c20db6ddac06e482cf3338b0c8b2e22d/projects/jaeger/jaeger-logo-guide.pdf","group":5,"jelly":"Search"},
 "si_jameson":{"title":"Jameson","slug":"jameson","hex":"004027","source":"https://www.jamesonwhiskey.com","group":4,"jelly":"Sprout"},
-"si_jamstack":{"title":"Jamstack","slug":"jamstack","hex":"F0047F","source":"https://github.com/jamstack/jamstack.org/blob/a7de230798f98bdde78f0a0eeb5ebfc488c563aa/src/site/img/logo/svg/Jamstack_Icon_Original.svg","group":7,"jelly":"Group"}
+"si_jamstack":{"title":"Jamstack","slug":"jamstack","hex":"F0047F","source":"https://github.com/jamstack/jamstack.org/blob/a7de230798f98bdde78f0a0eeb5ebfc488c563aa/src/site/img/logo/svg/Jamstack_Icon_Original.svg","group":7,"jelly":"Group"},
+"si_japanairlines":{"title":"Japan Airlines","slug":"japanairlines","hex":"C00000","source":"https://www.jal.co.jp","group":1,"jelly":"Location"}
 }
