@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_launchpad" width="128" height="128" viewBox="0 0 24 24" fill="#ef571e">
+  <title>Launchpad</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_launchpad_orbit, .si_launchpad_core { transform-origin:12.2px 12px }
+      .si_launchpad_orbit { --si_launchpad_action:si_launchpad_spin 760ms ease-in-out }
+      .si_launchpad_core { --si_launchpad_action:si_launchpad_pulse 800ms ease-in-out }
+      .si_launchpad_arm {
+        transform-origin:17.1px 12.5px;
+        --si_launchpad_action:si_launchpad_fire 660ms ease-in-out var(--si_launchpad_lag,0ms);
+      }
+      .si_launchpad_load, svg.si_launchpad:hover .si_launchpad_replay { animation:var(--si_launchpad_action) }
+      svg.si_launchpad:hover .si_launchpad_load { transform:none!important; fill:#ef571e!important }
+      @keyframes si_launchpad_pulse {
+        0%,100% { transform:scale(1); fill:#ef571e }
+        14% { transform:scale(1.09,.61); fill:#ff9f17 }
+        26% { transform:scale(1.12,1.25); fill:#ffad21 }
+        41% { transform:scale(.71,.81); fill:#ef571e }
+        62% { transform:scale(1.1,1.04) }
+        78% { transform:scale(.95,.91) }
+        90% { transform:scale(1.035,1.06) }
+      }
+      @keyframes si_launchpad_spin {
+        0% { transform:rotate(-120deg) }
+        22% { transform:rotate(-133deg); animation-timing-function:cubic-bezier(.42,0,.17,1) }
+        71% { transform:rotate(8deg) }
+        86% { transform:rotate(-3deg) }
+        100% { transform:rotate(0deg) }
+      }
+      @keyframes si_launchpad_fire {
+        0%,12%,100% { transform:translateX(0) scale(1); fill:#ef571e }
+        27% { transform:translateX(.46px) scale(1.09,.76); fill:#ff821b }
+        48% { transform:translateX(.08px) scale(.94,1.035); fill:#ef571e }
+        72% { transform:translateX(.21px) scale(1.03,.92) }
+        87% { transform:translateX(0) scale(.99,1.015) }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_launchpad_blade">
+      <path d="M19.48 5.85C15.2 8.63 14.56 15.83 17.85 19.66A1.32 1.32 0 0 0 19.85 17.94C17.43 15.12 17.95 9.98 20.92 8.07A1.33 1.33 0 0 0 19.48 5.85Z"/>
+      <path fill="#ffa019" d="M19.48 5.85C15.2 8.63 14.56 15.83 17.85 19.66C15.48 15.12 16.11 9.31 19.48 5.85Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_launchpad_core si_launchpad_load">
+    <g class="si_launchpad_core si_launchpad_replay">
+      <circle cx="12.2" cy="12" r="1.59"/>
+    </g>
+  </g>
+  <g class="si_launchpad_orbit si_launchpad_load">
+    <g class="si_launchpad_orbit si_launchpad_replay">
+      <g class="si_launchpad_arm si_launchpad_load">
+        <g class="si_launchpad_arm si_launchpad_replay">
+          <use href="#si_launchpad_blade"/>
+        </g>
+      </g>
+      <g transform="rotate(120 12.2 12)" style="--si_launchpad_lag:45ms">
+        <g class="si_launchpad_arm si_launchpad_load">
+          <g class="si_launchpad_arm si_launchpad_replay">
+            <use href="#si_launchpad_blade"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(-120 12.2 12)" style="--si_launchpad_lag:90ms">
+        <g class="si_launchpad_arm si_launchpad_load">
+          <g class="si_launchpad_arm si_launchpad_replay">
+            <use href="#si_launchpad_blade"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
