@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_insomnia" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Insomnia">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_insomnia_shell, .si_insomnia_shell > g { transform-origin: 12px 12px }
+      .si_insomnia_moon, .si_insomnia_moon > g,
+      .si_insomnia_arc, .si_insomnia_arc > g { transform-origin: 12.1px 12px }
+      .si_insomnia_shell, svg.si_insomnia:hover .si_insomnia_shell > g {
+        animation: si_insomnia_bounce 740ms ease-in-out
+      }
+      .si_insomnia_moon, svg.si_insomnia:hover .si_insomnia_moon > g {
+        animation: si_insomnia_orbit 760ms ease-in-out
+      }
+      .si_insomnia_arc, svg.si_insomnia:hover .si_insomnia_arc > g {
+        animation: si_insomnia_follow 800ms ease-in-out
+      }
+      svg.si_insomnia:hover :is(.si_insomnia_shell, .si_insomnia_moon, .si_insomnia_arc) {
+        transform: none !important
+      }
+      @keyframes si_insomnia_bounce {
+        0%, 46%, 100% { transform: none }
+        13% { transform: translateY(.6px) scale(1.055,.9) }
+        29% { transform: translateY(-.38px) scale(.94,1.042) }
+        66% { transform: translateY(.48px) scale(1.047,.923) }
+        82% { transform: translateY(-.15px) scale(.98,1.025) }
+      }
+      @keyframes si_insomnia_orbit {
+        0% { transform: rotate(-360deg) }
+        13% { transform: rotate(-374deg); animation-timing-function: cubic-bezier(.43,0,.26,1) }
+        65% { transform: rotate(16deg) }
+        82% { transform: rotate(-5deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_insomnia_follow {
+        0%, 100% { transform: rotate(0deg) }
+        15% { transform: rotate(9deg) }
+        36% { transform: rotate(-42deg) }
+        63% { transform: rotate(-12deg) }
+        75% { transform: rotate(13deg) }
+        89% { transform: rotate(-3deg) }
+      }
+    }
+  </style>
+  <g class="si_insomnia_shell">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#6035D4"/>
+      <circle cx="12" cy="12" r="9.2" fill="#FFF"/>
+      <g class="si_insomnia_moon">
+        <g>
+          <path fill="#8657F6" d="M9.65 4.96A7.45 7.45 0 1 1 5.06 9.55Q5.2 9.15 5.47 9.44A2.9 2.9 0 1 0 9.57 5.34Q9.3 5.08 9.65 4.96Z"/>
+          <g class="si_insomnia_arc">
+            <g>
+              <path fill="none" stroke="#5125BE" stroke-width="2.6" stroke-linecap="round" d="M18.17 13.07A6.16 6.16 0 0 1 11.03 18.07"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
