@@ -976,5 +976,6 @@ const simpleIcons = {
 "si_emirates":{"title":"Emirates","slug":"emirates","hex":"D71921","source":"https://www.emirates.com/ie/english/","group":1,"jelly":"Like"},
 "si_emlakjet":{"title":"Emlakjet","slug":"emlakjet","hex":"0AE524","source":"https://www.emlakjet.com/kurumsal-materyaller/","group":4,"jelly":"Home"},
 "si_endeavouros":{"title":"EndeavourOS","slug":"endeavouros","hex":"7F7FFF","source":"https://github.com/endeavouros-team/endeavouros-theming/blob/135f642c980ed8d8fc212783eb478f96226f6c72/endeavouros-logo-text.svg","group":5,"jelly":"Model"},
-"si_enpass":{"title":"Enpass","slug":"enpass","hex":"0D47A1","source":"https://www.enpass.io/press/","group":5,"jelly":"Lock"}
+"si_enpass":{"title":"Enpass","slug":"enpass","hex":"0D47A1","source":"https://www.enpass.io/press/","group":5,"jelly":"Lock"},
+"si_ens":{"title":"ENS","slug":"ens","hex":"0080BC","source":"https://ens.domains/brand","guidelines":"https://ens.domains/brand","group":5,"jelly":"Gem"}
 }
