@@ -1463,5 +1463,6 @@ const simpleIcons = {
 "si_ign":{"title":"IGN","slug":"ign","hex":"BF1313","source":"https://www.ign.com","group":1,"jelly":"Group"},
 "si_iheartradio":{"title":"iHeartRadio","slug":"iheartradio","hex":"C6002B","source":"https://brand.iheart.com/logo","guidelines":"https://brand.iheart.com/logo","group":1,"jelly":"Like"},
 "si_ikea":{"title":"IKEA","slug":"ikea","hex":"0058A3","source":"https://www.ikea.com","group":5,"jelly":"Archive"},
-"si_iledefrancemobilites":{"title":"Île-de-France Mobilités","slug":"iledefrancemobilites","hex":"67B4E7","source":"https://www.iledefrance-mobilites.fr","group":5,"jelly":"Share"}
+"si_iledefrancemobilites":{"title":"Île-de-France Mobilités","slug":"iledefrancemobilites","hex":"67B4E7","source":"https://www.iledefrance-mobilites.fr","group":5,"jelly":"Share"},
+"si_ilovepdf":{"title":"iLovePDF","slug":"ilovepdf","hex":"E5322D","source":"https://www.ilovepdf.com/press","aliases":{"dup":[{"title":"iLoveAPI","hex":"26AEBA","source":"https://www.iloveapi.com"},{"title":"iLoveIMG","hex":"4D90FE","source":"https://www.iloveimg.com/press"}]},"group":1,"jelly":"Like"}
 }
