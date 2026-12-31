@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fluxer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_fluxer_replay { display: none }
+    .si_fluxer_waves {
+      fill: none;
+      stroke: #fff;
+      stroke-width: 2.12;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fluxer_face {
+        transform-origin: 12px 12px;
+        animation: si_fluxer_spring 740ms ease-in-out
+      }
+      .si_fluxer_load .si_fluxer_waves path,
+      svg.si_fluxer:hover .si_fluxer_replay .si_fluxer_waves path { animation: si_fluxer_pulse 520ms linear }
+      .si_fluxer_load .si_fluxer_waves .si_fluxer_echo,
+      svg.si_fluxer:hover .si_fluxer_replay .si_fluxer_waves .si_fluxer_echo { animation-delay: 280ms }
+      svg.si_fluxer:hover .si_fluxer_load { visibility: hidden }
+      svg.si_fluxer:hover .si_fluxer_replay { display: inline }
+    }
+    @keyframes si_fluxer_spring {
+      0%, 100% { transform: none }
+      12% { transform: rotate(-4deg) scale(1.06,.89) }
+      30% { transform: rotate(4deg) scale(.94,1.066) }
+      49% { transform: rotate(-3deg) scale(1.046,.932) }
+      69% { transform: rotate(1.7deg) scale(.976,1.03) }
+      86% { transform: rotate(-.6deg) scale(1.009,.986) }
+    }
+    @keyframes si_fluxer_pulse {
+      0%, 100% { d: path("M6.5 10.2 C6.8 8.74 7.82 7.9 9.25 7.9 C10.37 7.9 11.14 8.55 12 9.2 C12.86 9.85 13.63 10.5 14.75 10.5 C16.18 10.5 17.2 9.66 17.5 8.2") }
+      15% { d: path("M6.5 8.4 C6.95 7.18 7.72 6.56 8.65 6.56 C10.25 6.56 10.88 8.38 12 9.26 C12.82 9.9 13.65 10.5 14.75 10.5 C16.18 10.5 17.2 9.66 17.5 8.2") }
+      32% { d: path("M6.5 10.47 C7.48 8.6 8.2 6.35 10.26 6.35 C11.35 6.35 12.03 7.3 12.7 8.45 C13.34 9.55 13.85 10.48 15 10.48 C16.3 10.48 17.2 9.66 17.5 8.2") }
+      49% { d: path("M6.5 10.2 C7.1 8.15 8.28 8.54 9.65 7.78 C10.62 7.24 11.26 6.61 12.25 6.61 C13.94 6.61 14.05 10.04 15.6 10.04 C16.7 10.04 17.25 9.16 17.5 8.2") }
+      63% { d: path("M6.5 10.2 C6.8 8.74 7.82 7.9 9.25 7.9 C10.45 7.9 10.8 8.65 11.81 8.65 C13.02 8.65 13.65 7.04 14.85 7.04 C16.1 7.04 16.6 8.64 17.5 8.25") }
+      77% { d: path("M6.5 10.2 C6.8 8.74 7.82 7.9 9.25 7.9 C10.37 7.9 11.14 8.55 12 9.2 C12.84 9.84 13.51 10.21 14.37 10.21 C16.14 10.21 16.24 7.22 17.36 6.62") }
+      91% { d: path("M6.5 10.2 C6.8 8.74 7.82 7.9 9.25 7.9 C10.37 7.9 11.14 8.55 12 9.2 C12.86 9.85 13.63 10.5 14.75 10.5 C16.18 10.5 17.2 9.94 17.5 8.64") }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fluxer_rim">
+      <circle cx="12" cy="12" r="10.5"/>
+    </clipPath>
+    <g id="si_fluxer_disc" clip-path="url(#si_fluxer_rim)">
+      <path fill="#5148e7" d="M0 0H24V24H0Z"/>
+      <path fill="#8986ff" d="M0 0H20C15.5 5.66 10.8 2.49 5.22 6.17Q2.43 8.01 0 11.98Z"/>
+    </g>
+  </defs>
+  <g class="si_fluxer_face si_fluxer_load">
+    <use href="#si_fluxer_disc"/>
+    <g class="si_fluxer_waves">
+      <path d="M6.5 10.2C6.8 8.74 7.82 7.9 9.25 7.9C10.37 7.9 11.14 8.55 12 9.2C12.86 9.85 13.63 10.5 14.75 10.5C16.18 10.5 17.2 9.66 17.5 8.2"/>
+      <path class="si_fluxer_echo" transform="rotate(180 12 12)" d="M6.5 10.2C6.8 8.74 7.82 7.9 9.25 7.9C10.37 7.9 11.14 8.55 12 9.2C12.86 9.85 13.63 10.5 14.75 10.5C16.18 10.5 17.2 9.66 17.5 8.2"/>
+    </g>
+  </g>
+  <g class="si_fluxer_face si_fluxer_replay">
+    <use href="#si_fluxer_disc"/>
+    <g class="si_fluxer_waves">
+      <path d="M6.5 10.2C6.8 8.74 7.82 7.9 9.25 7.9C10.37 7.9 11.14 8.55 12 9.2C12.86 9.85 13.63 10.5 14.75 10.5C16.18 10.5 17.2 9.66 17.5 8.2"/>
+      <path class="si_fluxer_echo" transform="rotate(180 12 12)" d="M6.5 10.2C6.8 8.74 7.82 7.9 9.25 7.9C10.37 7.9 11.14 8.55 12 9.2C12.86 9.85 13.63 10.5 14.75 10.5C16.18 10.5 17.2 9.66 17.5 8.2"/>
+    </g>
+  </g>
+</svg>

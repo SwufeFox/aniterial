@@ -1100,5 +1100,6 @@ const simpleIcons = {
 "si_fluentbit":{"title":"Fluent Bit","slug":"fluentbit","hex":"49BDA5","source":"https://github.com/fluent/fluent-bit/blob/cdb35721d06242d66a729656282831ccd1589ca2/snap/fluent-bit.svg","group":4,"jelly":"Sprout"},
 "si_fluentd":{"title":"Fluentd","slug":"fluentd","hex":"0E83C8","source":"https://docs.fluentd.org/quickstart/logo","license":{"type":"Apache-2.0"},"group":5,"jelly":"Share"},
 "si_fluke":{"title":"Fluke","slug":"fluke","hex":"FFC20E","source":"https://www.fluke.com","guidelines":"https://www.fluke.com/en-us/fluke/fluke-terms-of-use","group":3,"jelly":"Warning"},
-"si_flux":{"title":"Flux","slug":"flux","hex":"5468FF","source":"https://github.com/cncf/artwork/blob/c2e619cdf85e8bac090ceca7c0834c5cfedf9426/projects/flux/icon/black/flux-icon-black.svg","guidelines":"https://www.cncf.io/brand-guidelines/","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":5,"jelly":"Upload"}
+"si_flux":{"title":"Flux","slug":"flux","hex":"5468FF","source":"https://github.com/cncf/artwork/blob/c2e619cdf85e8bac090ceca7c0834c5cfedf9426/projects/flux/icon/black/flux-icon-black.svg","guidelines":"https://www.cncf.io/brand-guidelines/","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":5,"jelly":"Upload"},
+"si_fluxer":{"title":"Fluxer","slug":"fluxer","hex":"4641D9","source":"https://fluxer.app/press","guidelines":"https://fluxer.app/press","group":5,"jelly":"Repost"}
 }
