@@ -1521,5 +1521,6 @@ const simpleIcons = {
 "si_ionic":{"title":"Ionic","slug":"ionic","hex":"3880FF","source":"https://ionicframework.com/press","group":5,"jelly":"Globe"},
 "si_ionos":{"title":"Ionos","slug":"ionos","hex":"003D8F","source":"https://www.ionos.de","group":5,"jelly":"Columns"},
 "si_ios":{"title":"iOS","slug":"ios","hex":"000000","source":"https://en.wikipedia.org/wiki/IOS","group":8,"jelly":"Smartphone"},
-"si_iota":{"title":"IOTA","slug":"iota","hex":"131F37","source":"https://www.iota.org/connect/brand","guidelines":"https://www.iota.org/connect/brand","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"More"}
+"si_iota":{"title":"IOTA","slug":"iota","hex":"131F37","source":"https://www.iota.org/connect/brand","guidelines":"https://www.iota.org/connect/brand","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"More"},
+"si_ipfs":{"title":"IPFS","slug":"ipfs","hex":"65C2CB","source":"https://github.com/ipfs-inactive/logo/tree/73169b495332415b174ac2f37ec27c4b2ee8da83","license":{"type":"CC-BY-SA-3.0"},"group":5,"jelly":"Gem"}
 }
