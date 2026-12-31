@@ -949,5 +949,6 @@ const simpleIcons = {
 "si_egnyte":{"title":"Egnyte","slug":"egnyte","hex":"00968F","source":"https://www.egnyte.com/presskit.html","group":5,"jelly":"Activity"},
 "si_eight":{"title":"Eight","slug":"eight","hex":"0054FF","source":"https://8card.net/en","group":5,"jelly":"More"},
 "si_eightsleep":{"title":"Eight Sleep","slug":"eightsleep","hex":"262729","source":"https://www.eightsleep.com/press/","group":8,"jelly":"Moon"},
-"si_ejs":{"title":"EJS","slug":"ejs","hex":"B4CA65","source":"https://github.com/mde/ejs-site/blob/dd845093a46b373df42108b888a0ad80085a5c94/ejs.svg","group":4,"jelly":"Sprout"}
+"si_ejs":{"title":"EJS","slug":"ejs","hex":"B4CA65","source":"https://github.com/mde/ejs-site/blob/dd845093a46b373df42108b888a0ad80085a5c94/ejs.svg","group":4,"jelly":"Sprout"},
+"si_elastic":{"title":"Elastic","slug":"elastic","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Workspace"}
 }
