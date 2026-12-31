@@ -1565,5 +1565,6 @@ const simpleIcons = {
 "si_joomla":{"title":"Joomla","slug":"joomla","hex":"5091CD","source":"https://docs.joomla.org/Joomla:Brand_Identity_Elements/Official_Logo","guidelines":"https://docs.joomla.org/Joomla:Brand_Identity_Elements","group":5,"jelly":"Workspace"},
 "si_joplin":{"title":"Joplin","slug":"joplin","hex":"1071D3","source":"https://github.com/laurent22/joplin/blob/45e35576bd8b1bb0ffe958309cc1ab3736cc266b/Assets/JoplinLetter.svg","group":5,"jelly":"Music"},
 "si_jordan":{"title":"Jordan","slug":"jordan","hex":"000000","source":"https://www.nike.com/jordan","group":8,"jelly":"History"},
-"si_jouav":{"title":"JOUAV","slug":"jouav","hex":"E1B133","source":"https://www.jouav.com","group":3,"jelly":"Send"}
+"si_jouav":{"title":"JOUAV","slug":"jouav","hex":"E1B133","source":"https://www.jouav.com","group":3,"jelly":"Send"},
+"si_jovian":{"title":"Jovian","slug":"jovian","hex":"0D61FF","source":"https://jovian.com","group":5,"jelly":"Monitor"}
 }
