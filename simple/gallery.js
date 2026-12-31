@@ -1253,5 +1253,6 @@ const simpleIcons = {
 "si_googlecast":{"title":"Google Cast","slug":"googlecast","hex":"4285F4","source":"https://partnermarketinghub.withgoogle.com/brands/google-cast/visual-identity/visual-identity","guidelines":"https://partnermarketinghub.withgoogle.com/brands/google-cast","aliases":{"old":["Chromecast"]},"group":5,"jelly":"Monitor"},
 "si_googlechat":{"title":"Google Chat","slug":"googlechat","hex":"34A853","source":"https://support.google.com/chat/answer/9455386","group":4,"jelly":"Mail"},
 "si_googlechronicle":{"title":"Google Chronicle","slug":"googlechronicle","hex":"4285F4","source":"https://chronicle.security","group":5,"jelly":"Connect"},
-"si_googleclassroom":{"title":"Google Classroom","slug":"googleclassroom","hex":"0F9D58","source":"https://classroom.google.com","group":4,"jelly":"Invite"}
+"si_googleclassroom":{"title":"Google Classroom","slug":"googleclassroom","hex":"0F9D58","source":"https://classroom.google.com","group":4,"jelly":"Invite"},
+"si_googlecloudcomposer":{"title":"Google Cloud Composer","slug":"googlecloudcomposer","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Table"}
 }
