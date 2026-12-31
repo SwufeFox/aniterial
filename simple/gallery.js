@@ -1066,5 +1066,6 @@ const simpleIcons = {
 "si_fila":{"title":"Fila","slug":"fila","hex":"002D62","source":"https://www.fila.com","group":5,"jelly":"Board"},
 "si_filament":{"title":"Filament","slug":"filament","hex":"FDAE4B","source":"https://filamentphp.com","group":2,"jelly":"Edit"},
 "si_filedotio":{"title":"File.io","slug":"filedotio","hex":"3D3C9D","source":"https://www.file.io","group":5,"jelly":"Copy"},
-"si_filen":{"title":"Filen","slug":"filen","hex":"000000","source":"https://github.com/FilenCloudDienste/filen-drive-legacy/issues/166#issue-2139393162","group":8,"jelly":"Memory"}
+"si_filen":{"title":"Filen","slug":"filen","hex":"000000","source":"https://github.com/FilenCloudDienste/filen-drive-legacy/issues/166#issue-2139393162","group":8,"jelly":"Memory"},
+"si_files":{"title":"Files","slug":"files","hex":"4285F4","source":"https://files.google.com","group":5,"jelly":"File"}
 }
