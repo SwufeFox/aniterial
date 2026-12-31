@@ -1589,5 +1589,6 @@ const simpleIcons = {
 "si_k6":{"title":"k6","slug":"k6","hex":"7D64FF","source":"https://commons.wikimedia.org/wiki/File:K6-logo.svg","aliases":{"aka":["Grafana k6"]},"group":5,"jelly":"Rocket"},
 "si_kaggle":{"title":"Kaggle","slug":"kaggle","hex":"20BEFF","source":"https://www.kaggle.com/brand-guidelines","guidelines":"https://www.kaggle.com/brand-guidelines","group":5,"jelly":"Sort"},
 "si_kagi":{"title":"Kagi","slug":"kagi","hex":"FFB319","source":"https://kagi.com","group":2,"jelly":"Key"},
-"si_kahoot":{"title":"Kahoot!","slug":"kahoot","hex":"46178F","source":"https://kahoot.com/library/kahoot-logo/","guidelines":"https://kahoot.com/library/kahoot-logo/","group":6,"jelly":"Code"}
+"si_kahoot":{"title":"Kahoot!","slug":"kahoot","hex":"46178F","source":"https://kahoot.com/library/kahoot-logo/","guidelines":"https://kahoot.com/library/kahoot-logo/","group":6,"jelly":"Code"},
+"si_kaios":{"title":"KaiOS","slug":"kaios","hex":"6F02B5","source":"https://www.kaiostech.com/company/press-room","group":6,"jelly":"User"}
 }
