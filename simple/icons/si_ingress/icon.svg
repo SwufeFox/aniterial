@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ingress" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_ingress_wave { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ingress_load, .si_ingress_replay { transform-origin: 12px 10px }
+      .si_ingress_pin, .si_ingress_pin > .si_ingress_replay { transform-origin: 12px 22.4px }
+      .si_ingress_pin, svg.si_ingress:hover .si_ingress_pin > .si_ingress_replay {
+        animation: si_ingress_land 740ms ease-in-out
+      }
+      .si_ingress_needle, svg.si_ingress:hover .si_ingress_needle > .si_ingress_replay {
+        animation: si_ingress_seek 760ms cubic-bezier(.4,0,.24,1)
+      }
+      .si_ingress_dot, svg.si_ingress:hover .si_ingress_dot > .si_ingress_replay {
+        animation: si_ingress_lock 800ms ease-in-out
+      }
+      .si_ingress_wave, svg.si_ingress:hover .si_ingress_wave > .si_ingress_replay {
+        opacity: 0;
+        animation: si_ingress_ping 800ms linear
+      }
+      svg.si_ingress:hover .si_ingress_load { transform: none !important; opacity: 1 !important }
+      @keyframes si_ingress_land {
+        0%, 100% { transform: none }
+        16% { transform: scale(1.12,.84) }
+        38% { transform: scale(.93,1.035) }
+        59% { transform: scale(1.055,.93) }
+        79% { transform: scale(.98,1.016) }
+      }
+      @keyframes si_ingress_seek {
+        0%, 100% { transform: none }
+        25% { transform: rotate(-116deg) scale(.87) }
+        53% { transform: rotate(31deg) scale(1.075) }
+        71% { transform: rotate(-12deg) }
+        87% { transform: rotate(4deg) }
+      }
+      @keyframes si_ingress_lock {
+        0%, 36%, 100% { transform: none }
+        48% { transform: scale(.7) }
+        61% { transform: scale(1.57) }
+        77% { transform: scale(.86) }
+        89% { transform: scale(1.08) }
+      }
+      @keyframes si_ingress_ping {
+        0%, 55% { transform: scale(.13); opacity: 0 }
+        63% { transform: scale(.29); opacity: .95 }
+        81% { transform: scale(.74); opacity: .62 }
+        100% { transform: scale(1); opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ingress_pin si_ingress_load">
+    <g class="si_ingress_replay">
+      <path fill="#906DFF" d="M12 1.6C7.23 1.6 3.4 5.38 3.4 10C3.4 11.75 4 13.41 4.94 14.94C6.5 17.48 8.52 19.96 10.48 21.72Q12 23.08 13.52 21.72C15.48 19.96 17.5 17.48 19.06 14.94C20 13.41 20.6 11.75 20.6 10C20.6 5.38 16.77 1.6 12 1.6Z"/>
+      <path fill="#7246E7" d="M4.94 14.94C6.5 17.48 8.52 19.96 10.48 21.72Q12 23.08 13.52 21.72C15.48 19.96 17.5 17.48 19.06 14.94Q12 20.55 4.94 14.94Z"/>
+      <g class="si_ingress_needle si_ingress_load">
+        <g class="si_ingress_replay">
+          <path fill="#49EDB4" d="M10.4 8.4C11.23 7.57 13.79 6.06 15.1 5.54C16.25 5.08 16.92 5.75 16.46 6.9C15.94 8.21 14.43 10.77 13.6 11.6C12.77 12.43 10.21 13.94 8.9 14.46C7.75 14.92 7.08 14.25 7.54 13.1C8.06 11.79 9.57 9.23 10.4 8.4Z"/>
+          <path fill="#B5FFE0" d="M10.4 8.4C11.23 7.57 13.79 6.06 15.1 5.54C16.25 5.08 16.92 5.75 16.46 6.9C15.94 8.21 14.43 10.77 13.6 11.6Z"/>
+        </g>
+      </g>
+      <g class="si_ingress_wave si_ingress_load">
+        <g class="si_ingress_replay">
+          <circle cx="12" cy="10" r="7.5" stroke="white" stroke-width="1.15"/>
+        </g>
+      </g>
+      <g class="si_ingress_dot si_ingress_load">
+        <g class="si_ingress_replay">
+          <circle cx="12" cy="10" r="1.16" fill="white"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
