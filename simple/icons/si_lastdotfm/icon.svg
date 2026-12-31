@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lastdotfm" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    .si_lastdotfm_spring { transform-origin:12px 12px }
+    .si_lastdotfm_tip { transform-origin:18.15px 7.2px }
+    @keyframes si_lastdotfm_bounce {
+      0% { transform:scale(.88,.75) }
+      14% { transform:scale(1.025,.9) }
+      29% { transform:scale(.955,1.12) }
+      48% { transform:scale(1.04,.92) }
+      65% { transform:scale(.98,1.08) }
+      82% { transform:scale(1.012,.97) }
+      100% { transform:none }
+    }
+    @keyframes si_lastdotfm_write {
+      0% { stroke-dashoffset:99 }
+      62% { stroke-dashoffset:4 }
+      66%,100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_lastdotfm_travel {
+      0% { stroke-dashoffset:0; animation-timing-function:linear }
+      36% { stroke-dashoffset:-55 }
+      46% { stroke-dashoffset:-61 }
+      59% { stroke-dashoffset:-47 }
+      71% { stroke-dashoffset:-52 }
+      86%,100% { stroke-dashoffset:-50 }
+    }
+    @keyframes si_lastdotfm_flick {
+      0%,62% { opacity:0; stroke-dashoffset:12; transform:rotate(-9deg) }
+      63% { opacity:1; stroke-dashoffset:12; transform:rotate(-9deg) }
+      72% { stroke-dashoffset:0; transform:rotate(-22deg) }
+      83% { transform:rotate(7deg) }
+      92% { transform:rotate(-3deg) }
+      100% { opacity:1; stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_lastdotfm_auto.si_lastdotfm_spring, .si_lastdotfm:hover .si_lastdotfm_spring > g {
+        animation:si_lastdotfm_bounce 740ms ease-in-out
+      }
+      .si_lastdotfm_auto.si_lastdotfm_stroke, .si_lastdotfm:hover .si_lastdotfm_stroke > g {
+        animation:si_lastdotfm_write 800ms linear
+      }
+      .si_lastdotfm_auto.si_lastdotfm_pulse, .si_lastdotfm:hover .si_lastdotfm_pulse > g {
+        animation:si_lastdotfm_travel 800ms ease-in-out
+      }
+      .si_lastdotfm_auto.si_lastdotfm_tip, .si_lastdotfm:hover .si_lastdotfm_tip > g {
+        transform-origin:18.15px 7.2px;
+        animation:si_lastdotfm_flick 800ms ease-in-out
+      }
+      .si_lastdotfm:hover .si_lastdotfm_spring > g { transform-origin:12px 12px }
+      .si_lastdotfm:hover .si_lastdotfm_auto { transform:none!important; opacity:1!important; stroke-dashoffset:0!important }
+      .si_lastdotfm:hover .si_lastdotfm_pulse { stroke-dashoffset:-50!important }
+    }
+  </style>
+  <defs>
+    <path id="si_lastdotfm_thread" pathLength="100" d="M9.18 15.85C8.55 16.41 7.63 16.8 6.68 16.8C4.09 16.8 2.65 14.92 2.65 12.04C2.65 9.04 4.16 7.2 6.87 7.2C9.73 7.2 10.76 8.94 11.97 12C13.25 15.24 14.27 16.8 17.7 16.8C20.07 16.8 21.35 15.99 21.35 14.49C21.35 11.12 15.18 13.18 15.18 9.48C15.18 8.09 16.37 7.2 18.15 7.2"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lastdotfm_auto si_lastdotfm_spring" stroke="#FC2949" stroke-width="2.3" stroke-linecap="round">
+    <g>
+      <g class="si_lastdotfm_auto si_lastdotfm_stroke" stroke-dasharray="104 160">
+        <g><use href="#si_lastdotfm_thread"/></g>
+      </g>
+      <g class="si_lastdotfm_auto si_lastdotfm_pulse" stroke="#D80A32" stroke-width="2.32" stroke-dasharray="4 150" stroke-dashoffset="-50">
+        <g><use href="#si_lastdotfm_thread"/></g>
+      </g>
+      <g class="si_lastdotfm_auto si_lastdotfm_tip" stroke-dasharray="12 24">
+        <g><path pathLength="10" d="M18.15 7.2C19.77 7.2 20.79 7.64 21.1 8.72"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
