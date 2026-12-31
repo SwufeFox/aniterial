@@ -184,6 +184,18 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 }
 @media(prefers-reduced-motion:reduce){.search,.search>[data-i=search],.sort-btn svg,.settings-toggle .chev,.tile{transition:none}.tile:hover,.tile:focus-visible{transform:none}}
 </style>
+<dialog id="starPrompt" aria-labelledby="starTitle" aria-describedby="starCopy">
+<button type="button" class="round" id="starClose" data-i="close" aria-label="关闭并进入图标库"><span class="star-glyph" aria-hidden="true">×</span></button>
+<div class="star-art" aria-hidden="true"><span class="star-glyph">★</span></div>
+<h2 id="starTitle" tabindex="-1" autofocus>给 Aniterial 点个 Star？</h2>
+<p id="starCopy">如果这套动画图标对你有帮助，欢迎在 GitHub 上支持我们。</p>
+<label class="star-choice"><input type="checkbox" id="starRemember">下次不再提示</label>
+<p id="starNotice" role="status"></p>
+<div class="star-actions">
+<button type="button" id="starSkip">直接进入</button>
+<a id="starLink" href="https://github.com/mizorewww/aniterial" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a>
+</div>
+</dialog>
 <header>
 <button id="options" class="round" aria-label="筛选和显示设置" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" data-i="tune"></button>
 <button class="brand" id="home" aria-label="Aniterial 首页"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="7" fill="#4285ff"/><path d="M19 10a7 7 0 1 1 14 0v7H19Z" fill="#ff6758"/><path d="M3 26a7 7 0 0 1 7-7h7v14h-7a7 7 0 0 1-7-7" fill="#ffbc12"/><rect x="19" y="19" width="14" height="14" rx="4" fill="#06bd8c"/></svg>Aniterial</button>
@@ -217,18 +229,6 @@ header{height:124px;flex-wrap:wrap;gap:4px;padding:8px 14px}.search{order:3;flex
 <p id="officialName" style="overflow-wrap:anywhere;color:var(--muted);margin-bottom:12px"></p><button id="stage" aria-label="重播动画"><img alt=""></button><button id="repeat" class="blue" data-i="replay">重播动画</button>
 <div class="download"><a id="svg" data-i="download">下载 SVG</a><a id="png" data-i="download">下载 PNG</a></div>
 <div id="brandInfo" hidden></div>
-</dialog>
-<dialog id="starPrompt" aria-labelledby="starTitle" aria-describedby="starCopy">
-<button type="button" class="round" id="starClose" data-i="close" aria-label="关闭并进入图标库"><span class="star-glyph" aria-hidden="true">×</span></button>
-<div class="star-art" aria-hidden="true"><span class="star-glyph">★</span></div>
-<h2 id="starTitle" tabindex="-1" autofocus>给 Aniterial 点个 Star？</h2>
-<p id="starCopy">如果这套动画图标对你有帮助，欢迎在 GitHub 上支持我们。</p>
-<label class="star-choice"><input type="checkbox" id="starRemember">下次不再提示</label>
-<p id="starNotice" role="status"></p>
-<div class="star-actions">
-<button type="button" id="starSkip">直接进入</button>
-<a id="starLink" href="https://github.com/mizorewww/aniterial" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star <span aria-hidden="true">↗</span></a>
-</div>
 </dialog>
 <script src="material/gallery.js"></script>
 <script src="simple/gallery.js"></script>
