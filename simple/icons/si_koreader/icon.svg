@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_koreader" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_koreader_book { transform-origin: 12px 12px }
+      .si_koreader_leaf, .si_koreader_cover { transform-origin: 2.85px 12px }
+      .si_koreader_ribbon { transform-origin: 6.5px 1.55px }
+      svg.si_koreader:hover .si_koreader_load { transform: none !important }
+      .si_koreader_book.si_koreader_load, svg.si_koreader:hover .si_koreader_book.si_koreader_play {
+        animation: si_koreader_press 740ms ease-in-out
+      }
+      .si_koreader_leaf.si_koreader_load, svg.si_koreader:hover .si_koreader_leaf.si_koreader_play {
+        animation: si_koreader_flip 750ms cubic-bezier(.4,0,.24,1)
+      }
+      .si_koreader_cover.si_koreader_load, svg.si_koreader:hover .si_koreader_cover.si_koreader_play {
+        animation: si_koreader_open 750ms cubic-bezier(.36,0,.24,1)
+      }
+      .si_koreader_ribbon.si_koreader_load, svg.si_koreader:hover .si_koreader_ribbon.si_koreader_play {
+        animation: si_koreader_mark 800ms cubic-bezier(.38,0,.26,1)
+      }
+      @keyframes si_koreader_press {
+        0%, 100% { transform: none }
+        11% { transform: translateY(.45px) scale(1.044,.95) }
+        37% { transform: translateX(.28px) scale(1.02,.992) }
+        64% { transform: translateY(.46px) scale(1.047,.948) }
+        80% { transform: translateY(-.18px) scale(.99,1.022) }
+      }
+      @keyframes si_koreader_open {
+        0%, 9%, 100% { transform: none }
+        32% { transform: skewY(-3.5deg) scaleX(.69) }
+        45% { transform: skewY(-2.7deg) scaleX(.715) }
+        64% { transform: skewY(.65deg) scaleX(1.018) }
+        78% { transform: skewY(-.7deg) scaleX(.962) }
+      }
+      @keyframes si_koreader_flip {
+        0%, 25%, 100% { transform: none }
+        44% { transform: skewY(-3deg) scaleX(.63) }
+        60% { transform: skewY(.75deg) scaleX(1.019) }
+        74% { transform: skewY(-.6deg) scaleX(.98) }
+      }
+      @keyframes si_koreader_mark {
+        0%, 16%, 100% { transform: none }
+        39% { transform: translateX(-.32px) skewX(-2deg) scale(.94,.57) }
+        64% { transform: skewX(1deg) scale(1,1.039) }
+        78% { transform: skewX(-.6deg) scale(1,.91) }
+        90% { transform: scaleY(1.018) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_koreader_book si_koreader_load">
+    <g class="si_koreader_book si_koreader_play">
+      <path fill="#269EFF" d="M7 1.55h11.4a2.75 2.75 0 0 1 2.75 2.75v15.4a2.75 2.75 0 0 1-2.75 2.75H7Z"/>
+      <rect x="6.3" y="2.7" width="13.54" height="18.6" rx="1.7" fill="#90E0FF"/>
+      <g class="si_koreader_leaf si_koreader_load">
+        <g class="si_koreader_leaf si_koreader_play">
+          <rect x="6" y="2.55" width="14" height="18.9" rx="1.75" fill="#FFF"/>
+        </g>
+      </g>
+      <g class="si_koreader_cover si_koreader_load">
+        <g class="si_koreader_cover si_koreader_play" fill="#FFF">
+          <rect x="2.85" y="1.55" width="16" height="20.9" rx="2.2" fill="#00A89C"/>
+          <path d="M14.1 1.55h2.15c1.04 0 1.54 1.05.78 1.84l-3.99 4.03a.22.22 0 0 0 .01.32l3.9 3.57c1.34 1.24-.51 3.25-1.87 2.01l-5.19-4.8a1.62 1.62 0 0 1-.05-2.32Z"/>
+          <path d="M5.07 22.45a6.15 6.15 0 1 1 11.56 0h-2.8a3.65 3.65 0 1 0-5.96 0Z"/>
+          <g class="si_koreader_ribbon si_koreader_load">
+            <g class="si_koreader_ribbon si_koreader_play">
+              <path d="M5.05 1.55h2.9v11.17c0 .19-.2.3-.35.18l-.95-.8a.23.23 0 0 0-.3 0l-.95.8c-.15.12-.35.01-.35-.18Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
