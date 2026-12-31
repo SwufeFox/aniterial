@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gravatar" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_gravatar_sweep {
+      0% { stroke-dashoffset: 47; transform: rotate(18deg) scale(.83,.74) }
+      18% { stroke-dashoffset: 37; transform: rotate(9deg) scale(.96,1.03) }
+      54% { stroke-dashoffset: 0; transform: rotate(-5deg) scale(.97,1.035) }
+      70% { stroke-dashoffset: 0; transform: rotate(2deg) scale(1.056,.92) }
+      85% { transform: rotate(-.8deg) scale(.988,1.018) }
+      100% { stroke-dashoffset: 0; transform: none }
+    }
+    @keyframes si_gravatar_press {
+      0%,50% { opacity: 0; stroke-dashoffset: 11; transform: scale(1,1) }
+      54% { opacity: 1; stroke-dashoffset: 10.9; transform: scale(1,1) }
+      69% { opacity: 1; stroke-dashoffset: 0; transform: scale(.95,1.22) }
+      81% { transform: scale(1.05,.91) }
+      91% { transform: scale(.99,1.035) }
+      100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gravatar_arc, svg.si_gravatar:hover .si_gravatar_arcAgain {
+        transform-origin: 12px 12px;
+        animation: si_gravatar_sweep 750ms cubic-bezier(.4,0,.3,1);
+      }
+      .si_gravatar_stem, svg.si_gravatar:hover .si_gravatar_stemAgain {
+        transform-origin: 12px 1.5px;
+        animation: si_gravatar_press 800ms ease-in-out;
+      }
+      svg.si_gravatar:hover .si_gravatar_arc,
+      svg.si_gravatar:hover .si_gravatar_stem {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round" class="si_gravatar_arc">
+    <g class="si_gravatar_arcAgain">
+      <path d="M6 6A8.5 8.5 0 1 0 12 3.5" stroke="#09B2D7" stroke-dasharray="49 60"/>
+      <g class="si_gravatar_stem">
+        <g class="si_gravatar_stemAgain">
+          <path d="M12 3.5V11" stroke="#0C89E8" stroke-dasharray="11 20"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

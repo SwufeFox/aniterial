@@ -1296,5 +1296,6 @@ const simpleIcons = {
 "si_grapheneos":{"title":"GrapheneOS","slug":"grapheneos","hex":"0053A3","source":"https://github.com/GrapheneOS/branding-extra/blob/5cc2e4b781345b89457d8ef814bd1aae56af289f/simple.svg","guidelines":"https://github.com/GrapheneOS/branding-extra","group":5,"jelly":"Share"},
 "si_graphite":{"title":"Graphite","slug":"graphite","hex":"000000","source":"https://graphite.dev","group":8,"jelly":"Gem"},
 "si_graphite_editor":{"title":"Graphite","slug":"graphite_editor","hex":"473A3A","source":"https://graphite.art/logo","guidelines":"https://graphite.art/logo","license":{"type":"custom","url":"https://graphite.art/license/#branding"},"group":1,"jelly":"Edit"},
-"si_grav":{"title":"Grav","slug":"grav","hex":"221E1F","source":"https://getgrav.org/media","group":8,"jelly":"Rocket"}
+"si_grav":{"title":"Grav","slug":"grav","hex":"221E1F","source":"https://getgrav.org/media","group":8,"jelly":"Rocket"},
+"si_gravatar":{"title":"Gravatar","slug":"gravatar","hex":"1E8CBE","source":"https://automattic.com/press/brand-materials/","group":5,"jelly":"Retry"}
 }
