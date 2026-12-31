@@ -1468,5 +1468,6 @@ const simpleIcons = {
 "si_imagetoolbox":{"title":"Image Toolbox","slug":"imagetoolbox","hex":"60EA78","source":"https://github.com/T8RIN/ImageToolbox/blob/d60ab01ea8e76235eee1b6ea5fe80d7cb34d9c50/fastlane/metadata/android/en-US/images/icon.svg","group":4,"jelly":"Image"},
 "si_imagedotsc":{"title":"Image.sc","slug":"imagedotsc","hex":"039CB2","source":"https://forum.image.sc","group":5,"jelly":"Camera"},
 "si_imagej":{"title":"ImageJ","slug":"imagej","hex":"00D8E0","source":"https://github.com/imagej/imagej/blob/0667395bcac20e5d7a371ac9f468522c74367d59/logo/inkscape_image_logo_src.svg","group":5,"jelly":"Link"},
-"si_imdb":{"title":"IMDb","slug":"imdb","hex":"F5C518","source":"https://brand.imdb.com/imdb","guidelines":"https://brand.imdb.com/imdb","group":3,"jelly":"Board"}
+"si_imdb":{"title":"IMDb","slug":"imdb","hex":"F5C518","source":"https://brand.imdb.com/imdb","guidelines":"https://brand.imdb.com/imdb","group":3,"jelly":"Board"},
+"si_imessage":{"title":"iMessage","slug":"imessage","hex":"34DA50","source":"https://commons.wikimedia.org/wiki/File:IMessage_logo.svg","group":4,"jelly":"Mail"}
 }
