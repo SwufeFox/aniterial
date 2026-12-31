@@ -1314,5 +1314,6 @@ const simpleIcons = {
 "si_gsk":{"title":"GSK","slug":"gsk","hex":"F36633","source":"https://www.gskbrandhub.com","aliases":{"aka":["GlaxoSmithKline"]},"group":2,"jelly":"Flame"},
 "si_gsma":{"title":"GSMA","slug":"gsma","hex":"DC002B","source":"https://www.gsma.com","group":1,"jelly":"Voice"},
 "si_gsmarenadotcom":{"title":"GSMArena.com","slug":"gsmarenadotcom","hex":"D50000","source":"https://www.gsmarena.com","group":1,"jelly":"Stop"},
-"si_gstreamer":{"title":"GStreamer","slug":"gstreamer","hex":"FF3131","source":"https://gstreamer.freedesktop.org/artwork","group":1,"jelly":"Music"}
+"si_gstreamer":{"title":"GStreamer","slug":"gstreamer","hex":"FF3131","source":"https://gstreamer.freedesktop.org/artwork","group":1,"jelly":"Music"},
+"si_gtk":{"title":"GTK","slug":"gtk","hex":"7FE719","source":"https://commons.wikimedia.org/wiki/File:GTK_logo.svg","guidelines":"https://foundation.gnome.org/logo-and-trademarks","license":{"type":"CC-BY-SA-3.0"},"group":4,"jelly":"Workspace"}
 }
