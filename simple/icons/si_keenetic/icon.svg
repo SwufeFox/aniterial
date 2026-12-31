@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_keenetic" viewBox="0 0 24 24" width="128" height="128" fill="#3BB4FB">
+  <style>
+    .si_keenetic_stem, .si_keenetic_stem > g { transform-origin: 3.6px 12px }
+    .si_keenetic_rise, .si_keenetic_rise > g,
+    .si_keenetic_turn, .si_keenetic_turn > g { transform-origin: 11.6px 12px }
+    .si_keenetic_signal { opacity: 0; fill: none; stroke: #DAFAFF; stroke-width: 1.75; stroke-linecap: round; stroke-dasharray: 1.6 32 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_keenetic_stem, svg.si_keenetic:hover .si_keenetic_stem > g { animation: si_keenetic_send .8s ease-in-out }
+      .si_keenetic_rise, svg.si_keenetic:hover .si_keenetic_rise > g { animation: si_keenetic_lift .8s ease-in-out }
+      .si_keenetic_turn, svg.si_keenetic:hover .si_keenetic_turn > g { animation: si_keenetic_bend .8s ease-in-out }
+      svg.si_keenetic:hover :is(.si_keenetic_stem,.si_keenetic_rise,.si_keenetic_turn) { transform: none !important }
+      .si_keenetic_in, svg.si_keenetic:hover .si_keenetic_in > g { animation: si_keenetic_feed .8s linear }
+      .si_keenetic_up, svg.si_keenetic:hover .si_keenetic_up > g { animation: si_keenetic_direct .8s linear }
+      .si_keenetic_down, svg.si_keenetic:hover .si_keenetic_down > g { animation: si_keenetic_route .8s linear }
+      svg.si_keenetic:hover .si_keenetic_signal { opacity: 1 !important }
+      svg.si_keenetic:hover .si_keenetic_signal > g { opacity: 0 }
+    }
+    @keyframes si_keenetic_send {
+      0%, 65%, 100% { transform: scale(1) }
+      13% { transform: scale(1.18,.79) }
+      28% { transform: scale(.91,1.105) }
+      43% { transform: scale(1.05,.956) }
+      55% { transform: scale(.99,1.013) }
+    }
+    @keyframes si_keenetic_lift {
+      0%, 19%, 91%, 100% { transform: rotate(0) scale(1) }
+      34% { transform: rotate(8deg) scale(.85,.94) }
+      55% { transform: rotate(-7deg) scale(1.09,1.07) }
+      70% { transform: rotate(3deg) scale(.97,.96) }
+      82% { transform: rotate(-1deg) scale(1.014) }
+    }
+    @keyframes si_keenetic_bend {
+      0%, 31%, 100% { transform: scale(1) }
+      49% { transform: scale(.94,.8) }
+      70% { transform: scale(1.055,1.18) }
+      84% { transform: scale(.98,.94) }
+      94% { transform: scale(1.007,1.02) }
+    }
+    @keyframes si_keenetic_feed {
+      0%, 9% { stroke-dashoffset: 1.6; opacity: 0 }
+      14% { opacity: 1 }
+      34% { stroke-dashoffset: -6.4; opacity: 1 }
+      40%, 100% { stroke-dashoffset: -8.1; opacity: 0 }
+    }
+    @keyframes si_keenetic_direct {
+      0%, 34% { stroke-dashoffset: 1.6; opacity: 0 }
+      38%, 58% { opacity: 1 }
+      65%, 100% { stroke-dashoffset: -10.85; opacity: 0 }
+    }
+    @keyframes si_keenetic_route {
+      0%, 34% { stroke-dashoffset: 1.6; opacity: 0 }
+      38%, 66% { opacity: 1 }
+      75%, 100% { stroke-dashoffset: -12.75; opacity: 0 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_keenetic_rise">
+    <g>
+      <path d="M9.6 10.61 16.1 4.3Q16.73 3.7 17.57 3.7H20.84C22.01 3.7 22.45 5.05 21.64 5.81L14.27 12.69H10.32Q9 12.69 9 11.76Q9 11.19 9.6 10.61Z"/>
+      <g class="si_keenetic_signal si_keenetic_up">
+        <g><path d="M11.6 12 19.56 5.34"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_keenetic_turn">
+    <g>
+      <path fill="#0396EB" d="M3.6 10.1H12.05C18.47 10.1 22.3 13.13 22.3 18.48V19.02Q22.3 20.3 21.02 20.3H19.8Q18.52 20.3 18.52 19.02V18.48C18.52 15.34 16.39 13.9 12.05 13.9H3.6Z"/>
+      <g class="si_keenetic_signal si_keenetic_down">
+        <g><path d="M11.6 12H12.05C17.43 12 20.41 14.21 20.41 18.48"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_keenetic_stem">
+    <g>
+      <path d="M3.02 3.7H4.18Q5.5 3.7 5.5 5.02V18.98Q5.5 20.3 4.18 20.3H3.02Q1.7 20.3 1.7 18.98V5.02Q1.7 3.7 3.02 3.7Z"/>
+    </g>
+  </g>
+  <g class="si_keenetic_signal si_keenetic_in">
+    <g><path d="M3.6 12H11.6"/></g>
+  </g>
+</svg>
