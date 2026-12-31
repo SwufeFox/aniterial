@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hostinger" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_hostinger_lock {
+      0%   { transform: translate(-1.4px,-1.4px) scale(.68,.75) }
+      13%  { transform: translate(-2px,-1.9px) scale(.6,.64) }
+      44%  { transform: translate(.17px,0) scale(1.018,1.063) }
+      61%  { transform: translate(-.43px,-.28px) scale(.957,.938) }
+      79%  { transform: translate(.08px,0) scale(1.009,1.019) }
+      100% { transform: none }
+    }
+    @keyframes si_hostinger_seat {
+      0%   { transform: translate(2px,-1.1px) rotate(16deg) scale(.53,.65) }
+      30%  { transform: translate(2.25px,-1.33px) rotate(21deg) scale(.46,.54) }
+      55%  { transform: translate(.48px,-.06px) rotate(-7deg) scale(1.12,.88) }
+      72%  { transform: translate(.22px,-.29px) rotate(4deg) scale(.94,1.05) }
+      87%  { transform: translate(-.03px,.04px) rotate(-1.5deg) scale(1.035,.975) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_hostinger { --si_hostinger_lag: 0ms }
+      .si_hostinger_back { --si_hostinger_lag: 72ms }
+      .si_hostinger_arm {
+        --si_hostinger_pivot: 3px 11.2px;
+        --si_hostinger_move: si_hostinger_lock 675ms;
+      }
+      .si_hostinger_tab {
+        --si_hostinger_pivot: 18.425px 5.5px;
+        --si_hostinger_move: si_hostinger_seat 728ms;
+      }
+      .si_hostinger_piece, svg.si_hostinger:hover .si_hostinger_piece > g {
+        transform-origin: var(--si_hostinger_pivot);
+        animation: var(--si_hostinger_move) cubic-bezier(.35,0,.27,1) var(--si_hostinger_lag) backwards;
+      }
+      svg.si_hostinger:hover .si_hostinger_piece { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hostinger_piece si_hostinger_arm" fill="#7544F4">
+    <g>
+      <path d="M3 2.51C3 1.75 3.76 1.31 4.43 1.66L7.52 3.3Q8.15 3.63 8.15 4.34V7.65Q8.15 8.4 8.9 8.4H14.07Q14.46 8.4 14.81 8.6L18.46 10.64C18.73 10.79 18.62 11.2 18.31 11.2H4.05Q3 11.2 3 10.15Z"/>
+    </g>
+  </g>
+  <g class="si_hostinger_piece si_hostinger_tab" fill="#9C80FF">
+    <g>
+      <path d="M15.85 2.51C15.85 1.75 16.61 1.31 17.28 1.66L20.37 3.3Q21 3.63 21 4.34V8.56C21 9.32 20.21 9.76 19.55 9.39L16.46 7.66Q15.85 7.32 15.85 6.62Z"/>
+    </g>
+  </g>
+  <g class="si_hostinger_back" transform="rotate(180 12 12)">
+    <g class="si_hostinger_piece si_hostinger_arm" fill="#7544F4">
+      <g>
+        <path d="M3 2.51C3 1.75 3.76 1.31 4.43 1.66L7.52 3.3Q8.15 3.63 8.15 4.34V7.65Q8.15 8.4 8.9 8.4H14.07Q14.46 8.4 14.81 8.6L18.46 10.64C18.73 10.79 18.62 11.2 18.31 11.2H4.05Q3 11.2 3 10.15Z"/>
+      </g>
+    </g>
+    <g class="si_hostinger_piece si_hostinger_tab" fill="#9C80FF">
+      <g>
+        <path d="M15.85 2.51C15.85 1.75 16.61 1.31 17.28 1.66L20.37 3.3Q21 3.63 21 4.34V8.56C21 9.32 20.21 9.76 19.55 9.39L16.46 7.66Q15.85 7.32 15.85 6.62Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
