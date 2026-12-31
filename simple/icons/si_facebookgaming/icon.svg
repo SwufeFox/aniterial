@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_facebookgaming">
+  <style>
+    .si_facebookgaming_body, .si_facebookgaming_body > g { transform-origin: 12px 12px }
+    .si_facebookgaming_hook, .si_facebookgaming_hook > g { transform-origin: 16.8px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_facebookgaming_body, svg.si_facebookgaming:hover .si_facebookgaming_body > g {
+        animation: si_facebookgaming_bounce 750ms ease-in-out
+      }
+      .si_facebookgaming_rim, svg.si_facebookgaming:hover .si_facebookgaming_rim > g {
+        animation: si_facebookgaming_turn 460ms cubic-bezier(.3,0,.52,1)
+      }
+      .si_facebookgaming_hook, svg.si_facebookgaming:hover .si_facebookgaming_hook > g {
+        animation: si_facebookgaming_lock 800ms ease-in-out
+      }
+      svg.si_facebookgaming:hover .si_facebookgaming_body,
+      svg.si_facebookgaming:hover .si_facebookgaming_hook { transform: none !important }
+    }
+    @keyframes si_facebookgaming_turn {
+      from { stroke-dashoffset: 55 }
+      to { stroke-dashoffset: 0 }
+    }
+    @keyframes si_facebookgaming_bounce {
+      0% { transform: scale(.85,.94) }
+      24% { transform: scale(1.04,.92) }
+      44% { transform: scale(.945,1.05) }
+      62% { transform: scale(1.04,.96) }
+      80% { transform: scale(.985,1.015) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_facebookgaming_lock {
+      0%,38% { stroke-dashoffset: 30; transform: scale(.76,.7) }
+      58% { stroke-dashoffset: 13; transform: scale(.91,1.065) }
+      72% { stroke-dashoffset: 0; transform: scale(1.045,.91) }
+      83% { transform: scale(.962,1.045) }
+      92% { transform: scale(1.014,.99) }
+      100% { stroke-dashoffset: 0; transform: scale(1) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_facebookgaming_outer">
+      <path d="M5.4 1.5H18.6C20.85 1.5 22.5 3.15 22.5 5.4V6C22.5 6.7 22 7.2 21.3 7.2H9.2Q7.2 7.2 7.2 9.2V14.8Q7.2 16.8 9.2 16.8H13.7C14.4 16.8 14.9 17.3 14.9 18V21.3C14.9 22 14.4 22.5 13.7 22.5H5.4C3.15 22.5 1.5 20.85 1.5 18.6V5.4C1.5 3.15 3.15 1.5 5.4 1.5Z"/>
+    </clipPath>
+    <clipPath id="si_facebookgaming_inner">
+      <path d="M10.4 9.1H21.2C21.95 9.1 22.5 9.65 22.5 10.4V18.6C22.5 20.85 20.85 22.5 18.6 22.5H18C17.3 22.5 16.8 22 16.8 21.3V16.2Q16.8 14.9 15.5 14.9H10.4C9.65 14.9 9.1 14.35 9.1 13.6V10.4C9.1 9.65 9.65 9.1 10.4 9.1Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_facebookgaming_body" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_facebookgaming_rim" clip-path="url(#si_facebookgaming_outer)">
+        <g>
+          <path d="M28 4.4H4.4V19.6H15.5" stroke="#1295FF" stroke-dasharray="55 72"/>
+        </g>
+      </g>
+      <g class="si_facebookgaming_hook">
+        <g>
+          <path d="M19.6 28V12H8" clip-path="url(#si_facebookgaming_inner)" stroke="#3556F6" stroke-dasharray="30 50"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
