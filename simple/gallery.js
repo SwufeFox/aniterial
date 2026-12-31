@@ -972,5 +972,6 @@ const simpleIcons = {
 "si_embarcadero":{"title":"Embarcadero","slug":"embarcadero","hex":"ED1F35","source":"https://www.embarcadero.com/news/logo","group":1,"jelly":"Stop"},
 "si_embark":{"title":"Embark","slug":"embark","hex":"000000","source":"https://www.embark-studios.com/press","group":8,"jelly":"Rocket"},
 "si_emberdotjs":{"title":"Ember.js","slug":"emberdotjs","hex":"E04E39","source":"https://emberjs.com/logos/","guidelines":"https://emberjs.com/logos/","group":1,"jelly":"Flame"},
-"si_emby":{"title":"Emby","slug":"emby","hex":"52B54B","source":"https://emby.media","group":4,"jelly":"Play"}
+"si_emby":{"title":"Emby","slug":"emby","hex":"52B54B","source":"https://emby.media","group":4,"jelly":"Play"},
+"si_emirates":{"title":"Emirates","slug":"emirates","hex":"D71921","source":"https://www.emirates.com/ie/english/","group":1,"jelly":"Like"}
 }
