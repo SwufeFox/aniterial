@@ -1406,5 +1406,6 @@ const simpleIcons = {
 "si_honey":{"title":"Honey","slug":"honey","hex":"FF6801","source":"https://www.joinhoney.com","group":2,"jelly":"Flame"},
 "si_honeybadger":{"title":"Honeybadger","slug":"honeybadger","hex":"EA5937","source":"https://www.honeybadger.io/assets","group":1,"jelly":"Bolt"},
 "si_honeygain":{"title":"Honeygain","slug":"honeygain","hex":"F9C900","source":"https://www.honeygain.com","guidelines":"https://www.honeygain.com/brand-assets","group":3,"jelly":"Coin"},
-"si_hono":{"title":"Hono","slug":"hono","hex":"E36002","source":"https://github.com/honojs/hono/blob/76dbc74407329c46870af6aa4fab0c04036d8ae2/docs/images/hono-logo.svg","group":2,"jelly":"Flame"}
+"si_hono":{"title":"Hono","slug":"hono","hex":"E36002","source":"https://github.com/honojs/hono/blob/76dbc74407329c46870af6aa4fab0c04036d8ae2/docs/images/hono-logo.svg","group":2,"jelly":"Flame"},
+"si_honor":{"title":"Honor","slug":"honor","hex":"000000","source":"https://www.hihonor.com","guidelines":"https://www.hihonor.com/global/brand-guideline11/basics/logo","group":8,"jelly":"More"}
 }

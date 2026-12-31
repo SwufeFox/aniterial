@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_honor" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="HONOR">
+  <style>
+    @keyframes si_honor_light {
+      0%,100% { stroke:#1688F4 }
+      32% { stroke:#49BCFF }
+      68% { stroke:#107DF1 }
+    }
+    @keyframes si_honor_bar {
+      0%,100% { transform:none }
+      14% { transform:translateY(.28px) scaleY(.86) }
+      39% { transform:translateY(-.78px) scaleY(1.12) }
+      66% { transform:translateY(.34px) scaleY(.89) }
+      83% { transform:translateY(-.12px) }
+    }
+    @keyframes si_honor_roll {
+      0% { stroke-dashoffset:-1 }
+      13% { stroke-dashoffset:6 }
+      41% { stroke-dasharray:32 68 }
+      62% { stroke-dashoffset:-109; stroke-dasharray:15 85 }
+      81% { stroke-dashoffset:-98; stroke-dasharray:21 79 }
+      100% { stroke-dashoffset:-101; stroke-dasharray:19 81 }
+    }
+    @keyframes si_honor_kick {
+      0%,100% { transform:none }
+      16% { transform:rotate(8deg) }
+      44% { transform:rotate(-12deg) }
+      66% { transform:rotate(6deg) }
+      84% { transform:rotate(-3deg) }
+    }
+    .si_honor_play > g { transform-origin:inherit }
+    .si_honor_glint {
+      stroke:#53C2FF;
+      stroke-width:.9;
+      stroke-dasharray:19 81;
+      stroke-dashoffset:-1;
+      --si_honor_action:si_honor_roll;
+      --si_honor_time:605ms;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_honor_play, svg.si_honor:hover .si_honor_play > g {
+        animation:var(--si_honor_action,si_honor_light) var(--si_honor_time,520ms) ease-in-out var(--si_honor_lag,0ms);
+      }
+      svg.si_honor:hover .si_honor_play { transform:none !important }
+      svg.si_honor:hover .si_honor_letter { stroke:#1688F4 !important }
+      svg.si_honor:hover .si_honor_glint { stroke-dasharray:19 81 !important; stroke-dashoffset:-1 !important }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g fill="none" stroke="#1688F4" stroke-width="1.08" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_honor_play si_honor_letter">
+      <g>
+        <path d="M1.53 10V14M3.64 10V14"/>
+        <g class="si_honor_play" style="transform-origin:2.58px 12px;--si_honor_action:si_honor_bar">
+          <g><path d="M1.53 12H3.64"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_honor_play si_honor_letter" style="--si_honor_lag:65ms">
+      <g>
+        <path d="M7.13 9.95a1.64 2.05 0 1 1 0 4.1 1.64 2.05 0 1 1 0-4.1Z"/>
+        <g class="si_honor_play si_honor_glint">
+          <g><path pathLength="100" d="M7.13 9.95a1.64 2.05 0 1 1 0 4.1 1.64 2.05 0 1 1 0-4.1Z"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_honor_play si_honor_letter" style="--si_honor_lag:130ms">
+      <g><path d="M10.64 14V10L13.36 14V10"/></g>
+    </g>
+    <g class="si_honor_play si_honor_letter" style="--si_honor_lag:195ms">
+      <g>
+        <path d="M16.87 9.95a1.64 2.05 0 1 1 0 4.1 1.64 2.05 0 1 1 0-4.1Z"/>
+        <g class="si_honor_play si_honor_glint">
+          <g><path pathLength="100" d="M16.87 9.95a1.64 2.05 0 1 1 0 4.1 1.64 2.05 0 1 1 0-4.1Z"/></g>
+        </g>
+      </g>
+    </g>
+    <g class="si_honor_play si_honor_letter" style="--si_honor_lag:260ms">
+      <g>
+        <path d="M20.36 14V10H21.36a1.08 1.16 0 0 1 0 2.32H20.36"/>
+        <g class="si_honor_play" style="transform-origin:20.94px 12.32px;--si_honor_action:si_honor_kick;--si_honor_lag:280ms">
+          <g><path d="M20.94 12.32L22.47 14"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
