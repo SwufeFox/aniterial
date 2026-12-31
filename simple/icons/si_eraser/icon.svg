@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_eraser" width="128" height="128" viewBox="0 0 24 24" fill="#EC2C40">
+  <style>
+    @keyframes si_eraser_rub {
+      0%,100% { transform: none }
+      14% { transform: translate(1.7px,-.8px) rotate(-8deg) scale(.91,1.02) }
+      34% { transform: translate(-3px,1.6px) rotate(-13deg) scale(.86,.94) }
+      51% { transform: translate(2.6px,1.95px) rotate(-7deg) scale(.82,.89) }
+      66% { transform: translate(-1.65px,1.05px) rotate(-9deg) scale(.91,.96) }
+      81% { transform: translate(.33px,-.6px) rotate(1.5deg) scale(1.015,1.035) }
+      92% { transform: translate(-.09px,.2px) rotate(-.55deg) scale(.998,.987) }
+    }
+    @keyframes si_eraser_press {
+      0%,100% { transform: none }
+      14% { transform: scale(1.035,1) }
+      32% { transform: scale(.91,.83) }
+      49% { transform: scale(1.09,.97) }
+      65% { transform: scale(.94,.9) }
+      80% { transform: scale(1,1.05) }
+      91% { transform: scale(1.01,.98) }
+    }
+    @keyframes si_eraser_flex {
+      0%,100% { transform: none }
+      18% { transform: scale(.95,.96) }
+      38% { transform: scale(1.08,1.06) }
+      55% { transform: scale(.9,.88) }
+      71% { transform: scale(1.04,1) }
+      84% { transform: scale(.98,1.04) }
+      94% { transform: scale(1.01,.98) }
+    }
+    .si_eraser_body { transform-origin: 12px 12px; --si_eraser_motion: si_eraser_rub }
+    .si_eraser_left { transform-origin: 11px 16px; --si_eraser_motion: si_eraser_press }
+    .si_eraser_right { transform-origin: 13px 16px; --si_eraser_motion: si_eraser_flex }
+    .si_eraser_load > g { transform-origin: inherit }
+    .si_eraser_load, svg.si_eraser:hover .si_eraser_load > g {
+      animation: var(--si_eraser_motion) .8s cubic-bezier(.45,0,.32,1)
+    }
+    svg.si_eraser:hover .si_eraser_load { transform: none !important }
+    @media (prefers-reduced-motion: reduce) {
+      .si_eraser_load, svg.si_eraser:hover .si_eraser_load > g { animation: none }
+    }
+  </style>
+  <g class="si_eraser_load si_eraser_body">
+    <g>
+      <g class="si_eraser_load si_eraser_left">
+        <g>
+          <path d="M6 8H10.65Q11 8 11 8.35V15.65Q11 16 10.65 16H2.68C1.8 16 1.4 15.24 1.78 14.45L4.43 9C4.77 8.3 5.21 8 6 8Z"/>
+          <path fill="#FF626F" d="M1.86 14.28C3.34 14.99 7.8 14.51 11 13.55V15.65Q11 16 10.65 16H2.68C1.8 16 1.4 15.24 1.78 14.45Z"/>
+        </g>
+      </g>
+      <g class="si_eraser_load si_eraser_right">
+        <g>
+          <path d="M18 16H13.35Q13 16 13 15.65V8.35Q13 8 13.35 8H21.32C22.2 8 22.6 8.76 22.22 9.55L19.57 15C19.23 15.7 18.79 16 18 16Z"/>
+          <path fill="#FF626F" d="M13 14.55C15.56 14.3 18.99 13.56 21.07 11.91L19.57 15C19.23 15.7 18.79 16 18 16H13.35Q13 16 13 15.65Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
