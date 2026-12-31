@@ -1607,5 +1607,6 @@ const simpleIcons = {
 "si_kde":{"title":"KDE","slug":"kde","hex":"1D99F3","source":"https://kde.org/stuff/clipart","guidelines":"https://kde.org/stuff/clipart","aliases":{"old":["K Desktop Environment"]},"group":5,"jelly":"Settings"},
 "si_kdeneon":{"title":"KDE neon","slug":"kdeneon","hex":"3DC08D","source":"https://community.kde.org/Neon","group":4,"jelly":"Status"},
 "si_kdeplasma":{"title":"KDE Plasma","slug":"kdeplasma","hex":"1D99F3","source":"https://kde.org/stuff/clipart/","guidelines":"https://kde.org/stuff/clipart/","group":5,"jelly":"Chevron"},
-"si_kdenlive":{"title":"Kdenlive","slug":"kdenlive","hex":"527EB2","source":"https://kdenlive.org/trademark-logo/","guidelines":"https://kdenlive.org/trademark-logo/","group":5,"jelly":"Play"}
+"si_kdenlive":{"title":"Kdenlive","slug":"kdenlive","hex":"527EB2","source":"https://kdenlive.org/trademark-logo/","guidelines":"https://kdenlive.org/trademark-logo/","group":5,"jelly":"Play"},
+"si_kedro":{"title":"Kedro","slug":"kedro","hex":"FFC900","source":"https://github.com/kedro-org/kedro-brand-identity/blob/7f7b380cb1a2951c06ca292f0d2b442db895f804/icon/black/kedro-icon-svgo-black.svg","guidelines":"https://github.com/kedro-org/kedro-brand-identity/blob/7f7b380cb1a2951c06ca292f0d2b442db895f804/Kedro_Brand_Guidelines.pdf","license":{"type":"custom","url":"https://www.linuxfoundation.org/trademark-usage"},"group":3,"jelly":"Gem"}
 }
