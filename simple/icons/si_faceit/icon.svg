@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_faceit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_faceit_flick {
+      0%, 100% { transform: none }
+      19% { transform: skewY(-9deg) scale(.79, 1.07) }
+      40% { transform: skewY(12deg) scale(1.036, .93) }
+      60% { transform: skewY(-5deg) scale(.95, 1.04) }
+      79% { transform: skewY(2deg) scale(1.012, .99) }
+    }
+    @keyframes si_faceit_open {
+      0%, 10%, 100% { transform: none }
+      32% { transform: scaleY(.65) }
+      53% { transform: scaleY(1.17) }
+      70% { transform: scaleY(.925) }
+      86% { transform: scaleY(1.035) }
+    }
+    .si_faceit_tail, .si_faceit_tailReplay { transform-origin: 22.45px 11.62px }
+    .si_faceit_fold, .si_faceit_foldReplay { transform-origin: 15.4px 11.62px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_faceit_tail, svg.si_faceit:hover .si_faceit_tailReplay {
+        animation: si_faceit_flick .75s cubic-bezier(.4, 0, .26, 1)
+      }
+      .si_faceit_fold, svg.si_faceit:hover .si_faceit_foldReplay {
+        animation: si_faceit_open .8s cubic-bezier(.4, 0, .26, 1)
+      }
+      svg.si_faceit:hover .si_faceit_tail, svg.si_faceit:hover .si_faceit_fold {
+        transform: none !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_faceit_tail">
+    <g class="si_faceit_tailReplay">
+      <g class="si_faceit_fold">
+        <g class="si_faceit_foldReplay">
+          <path fill="#ff9000" d="M15.4 11.62C15.96 11.62 16.32 11.33 16.61 10.88L21 4.02C21.43 3.36 22.45 3.64 22.45 4.45V14.5H17Z"/>
+        </g>
+      </g>
+      <path fill="#ff5b25" d="M2.23 11.62H15.4C16.19 11.62 16.57 12.43 18.04 11.92L22.45 10.39V19.48C22.45 20.17 21.77 20.62 21.14 20.38L1.98 12.92C1.29 12.65 1.51 11.62 2.23 11.62Z"/>
+    </g>
+  </g>
+</svg>
