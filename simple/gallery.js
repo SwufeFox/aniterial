@@ -1307,5 +1307,6 @@ const simpleIcons = {
 "si_griddotai":{"title":"Grid.ai","slug":"griddotai","hex":"78FF96","source":"https://github.com/gridai/logos/blob/1e12c83b77abdc22a41566cab232f4db40223895/GridAI-icons/icon-white-48.svg","group":4,"jelly":"Plan"},
 "si_gridsome":{"title":"Gridsome","slug":"gridsome","hex":"00A672","source":"https://gridsome.org/logo/","group":4,"jelly":"Restore"},
 "si_grocy":{"title":"Grocy","slug":"grocy","hex":"337AB7","source":"https://github.com/grocy/grocy/blob/9e1020b7f8994e2d3e3e890da64ceba9903b2fb2/public/img/icon.svg","group":5,"jelly":"Cart"},
-"si_groupme":{"title":"GroupMe","slug":"groupme","hex":"00AFF0","source":"https://groupme.com","group":5,"jelly":"Reply"}
+"si_groupme":{"title":"GroupMe","slug":"groupme","hex":"00AFF0","source":"https://groupme.com","group":5,"jelly":"Reply"},
+"si_groupon":{"title":"Groupon","slug":"groupon","hex":"53A318","source":"https://about.groupon.com/press/","guidelines":"https://about.groupon.com/press/","group":4,"jelly":"Approval"}
 }

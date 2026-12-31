@@ -1,0 +1,51 @@
+<svg class="si_groupon" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_groupon_press {
+      0%,100% { transform:none }
+      19% { transform:translate(0,-.46px) rotate(-10deg) scale(.91,1.01) }
+      34% { transform:translate(.14px,.9px) rotate(-4deg) scale(1.064,.84) }
+      52% { transform:translate(-.18px,-.32px) rotate(5deg) scale(.94,1.052) }
+      71% { transform:translate(0,.18px) rotate(-2deg) scale(1.025,.954) }
+      87% { transform:rotate(.65deg) scale(.99,1.012) }
+    }
+    @keyframes si_groupon_pull {
+      0%,100% { transform:none }
+      25% { transform:skewY(-12deg) scale(.52,.94) }
+      46% { transform:skewY(4deg) scale(1.155,1.04) }
+      63% { transform:skewY(-3deg) scale(.92,.97) }
+      80% { transform:skewY(1deg) scale(1.035,1) }
+    }
+    @keyframes si_groupon_peel {
+      0%,7%,100% { transform:none }
+      31% { transform:skewX(-19deg) scaleY(.94) }
+      53% { transform:skewX(23deg) scaleY(1.08) }
+      70% { transform:skewX(-9deg) scaleY(.97) }
+      86% { transform:skewX(4deg) scaleY(1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_groupon_stamp, .si_groupon_stamp > g { transform-origin:12px 12px }
+      .si_groupon_tab, .si_groupon_tab > g { transform-origin:20.5px 10.85px }
+      .si_groupon_fold, .si_groupon_fold > g { transform-origin:12px 18px }
+      .si_groupon_stamp, svg.si_groupon:hover .si_groupon_stamp > g { animation:si_groupon_press .74s ease-in-out }
+      .si_groupon_tab, svg.si_groupon:hover .si_groupon_tab > g { animation:si_groupon_pull .76s ease-in-out }
+      .si_groupon_fold, svg.si_groupon:hover .si_groupon_fold > g { animation:si_groupon_peel .8s ease-in-out }
+      svg.si_groupon:hover .si_groupon_load { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_groupon_load si_groupon_stamp" fill="#61B409">
+    <g>
+      <g class="si_groupon_load si_groupon_fold" fill="#16BE91">
+        <g>
+          <path d="M15.45 13.5C15.16 15.93 12.98 17.54 10.36 17.92L12 20.1C16.31 20.1 19.75 17.57 20.05 13.5Z"/>
+        </g>
+      </g>
+      <path d="M20.89 8.65C21.43 8.65 21.72 8.19 21.47 7.65C19.82 4 16.22 1.6 12 1.6C6.26 1.6 1.6 6.26 1.6 12S6.26 22.4 12 22.4S22.4 17.74 22.4 12Q22.4 10.85 21.25 10.85H20.14L18.99 11.05Q18.43 11.16 18.43 11.95C18.43 15.52 15.61 18 12 18C8.67 18 6.15 15.32 6.15 12S8.67 6 12 6C13.77 6 15.38 6.78 16.48 8.17Q16.86 8.65 17.48 8.65Z"/>
+      <g class="si_groupon_load si_groupon_tab">
+        <g>
+          <path d="M20.5 10.85V14.7H11.94Q10.25 14.7 10.25 13.01V12.54Q10.25 10.85 11.94 10.85Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
