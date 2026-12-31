@@ -1444,5 +1444,6 @@ const simpleIcons = {
 "si_ibeacon":{"title":"iBeacon","slug":"ibeacon","hex":"3D7EBB","source":"https://developer.apple.com/ibeacon/","group":5,"jelly":"Mic"},
 "si_iberia":{"title":"Iberia","slug":"iberia","hex":"D7192D","source":"https://iberia.com","group":1,"jelly":"Checkpoint"},
 "si_iced":{"title":"Iced","slug":"iced","hex":"3645FF","source":"https://iced.rs","group":5,"jelly":"Gem"},
-"si_iceland":{"title":"Iceland","slug":"iceland","hex":"CC092F","source":"https://www.iceland.co.uk","group":1,"jelly":"Stop"}
+"si_iceland":{"title":"Iceland","slug":"iceland","hex":"CC092F","source":"https://www.iceland.co.uk","group":1,"jelly":"Stop"},
+"si_icicibank":{"title":"ICICI Bank","slug":"icicibank","hex":"AE282E","source":"https://www.icicibank.com/ms/aboutus/annual-reports/2022-23/icici/assets/images/home-page/logo.svg","group":1,"jelly":"Flame"}
 }
