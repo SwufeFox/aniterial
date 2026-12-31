@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ghostfolio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_ghostfolio_bounce {
+      0%,100% {transform:none}
+      14% {transform:scale(1.04,.91)}
+      37% {transform:translateY(-.24px) scale(.97,1.047)}
+      60% {transform:scale(1.018,.975)}
+      80% {transform:scale(.996,1.008)}
+    }
+    @keyframes si_ghostfolio_peek {
+      0%,100% {transform:none}
+      17% {transform:translateY(.65px)}
+      46% {transform:translateY(-.9px) rotate(-2deg)}
+      71% {transform:translateY(.24px)}
+    }
+    @keyframes si_ghostfolio_price {
+      0%,8% {stroke-dashoffset:23;opacity:0}
+      12% {opacity:1}
+      72% {stroke-dashoffset:0;transform:translateY(-.32px)}
+      86% {transform:translateY(.1px)}
+      100% {stroke-dashoffset:0;transform:none}
+    }
+    @keyframes si_ghostfolio_gain {
+      0%,100% {fill:#37e3dc}
+      0% {transform:scale(1.02,.32)}
+      12% {transform:scale(1.06,.23)}
+      46% {transform:scale(.96,1.09)}
+      54% {fill:#acfff3}
+      68% {transform:scale(1.03,.94)}
+      85% {transform:scale(.99,1.02)}
+      100% {transform:none}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_ghostfolio_folder {--si_ghostfolio_play:si_ghostfolio_bounce 730ms ease-in-out;transform-origin:12px 21.75px}
+      .si_ghostfolio_card {--si_ghostfolio_play:si_ghostfolio_peek 670ms ease-in-out;transform-origin:12px 6px}
+      .si_ghostfolio_line {--si_ghostfolio_play:si_ghostfolio_price 690ms ease-in-out;transform-origin:5px 13.35px}
+      .si_ghostfolio_low {--si_ghostfolio_play:si_ghostfolio_gain 530ms ease-in-out 30ms backwards;transform-origin:6.15px 19.6px}
+      .si_ghostfolio_mid {--si_ghostfolio_play:si_ghostfolio_gain 530ms ease-in-out 150ms backwards;transform-origin:12px 19.6px}
+      .si_ghostfolio_high {--si_ghostfolio_play:si_ghostfolio_gain 530ms ease-in-out 270ms backwards;transform-origin:17.85px 19.6px}
+      .si_ghostfolio_auto > g {transform-origin:inherit}
+      .si_ghostfolio_auto, svg.si_ghostfolio:hover .si_ghostfolio_auto > g {animation:var(--si_ghostfolio_play)}
+      svg.si_ghostfolio:hover .si_ghostfolio_auto {transform:none!important;opacity:1!important;stroke-dashoffset:0!important}
+    }
+  </style>
+  <g class="si_ghostfolio_auto si_ghostfolio_folder">
+    <g>
+      <g class="si_ghostfolio_auto si_ghostfolio_card">
+        <g><rect x="5.5" y="3.45" width="15.8" height="12" rx="2.25" fill="#36cfcc"/></g>
+      </g>
+      <path fill="#007d89" d="M1.55 5.8C1.55 3.55 2.9 2.25 5.15 2.25H7.45C8.88 2.25 9.48 2.81 10 3.97C10.42 4.91 10.94 5.22 12.08 5.22H18.95C21.17 5.22 22.45 6.56 22.45 8.78V18.12C22.45 20.39 21.11 21.75 18.84 21.75H5.16C2.89 21.75 1.55 20.39 1.55 18.12Z"/>
+      <g class="si_ghostfolio_auto si_ghostfolio_line" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="22 30">
+        <g><path d="M5.05 13.35L10.23 9.1 13.36 11.28 18.95 7.75"/></g>
+      </g>
+      <g fill="#37e3dc">
+        <g class="si_ghostfolio_auto si_ghostfolio_low">
+          <g><rect x="4.2" y="16.25" width="3.9" height="3.35" rx="1.1"/></g>
+        </g>
+        <g class="si_ghostfolio_auto si_ghostfolio_mid">
+          <g><rect x="10.05" y="14.42" width="3.9" height="5.18" rx="1.1"/></g>
+        </g>
+        <g class="si_ghostfolio_auto si_ghostfolio_high">
+          <g><rect x="15.9" y="12.75" width="3.9" height="6.85" rx="1.1"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
