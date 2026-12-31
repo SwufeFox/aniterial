@@ -984,5 +984,6 @@ const simpleIcons = {
 "si_envoyproxy":{"title":"Envoy Proxy","slug":"envoyproxy","hex":"AC6199","source":"https://d33wubrfki0l68.cloudfront.net/6f16455dae972425b77c7e31642269b375ec250e/3bd11/img/envoy-logo.svg","group":7,"jelly":"Workflow"},
 "si_epel":{"title":"EPEL","slug":"epel","hex":"FC0000","source":"https://fedoraproject.org/wiki/EPEL","group":1,"jelly":"Share"},
 "si_epicgames":{"title":"Epic Games","slug":"epicgames","hex":"313131","source":"https://dev.epicgames.com/docs/services/en-US/EpicAccountServices/DesignGuidelines/index.html#epicgamesbrandguidelines","guidelines":"https://dev.epicgames.com/docs/services/en-US/EpicAccountServices/DesignGuidelines/index.html#epicgamesbrandguidelines","group":8,"jelly":"Approval"},
-"si_epson":{"title":"Epson","slug":"epson","hex":"003399","source":"https://global.epson.com/IR/library/","group":5,"jelly":"File"}
+"si_epson":{"title":"Epson","slug":"epson","hex":"003399","source":"https://global.epson.com/IR/library/","group":5,"jelly":"File"},
+"si_equinixmetal":{"title":"Equinix Metal","slug":"equinixmetal","hex":"ED2224","source":"https://metal.equinix.com","group":1,"jelly":"Branch"}
 }
