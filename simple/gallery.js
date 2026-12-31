@@ -1209,5 +1209,6 @@ const simpleIcons = {
 "si_gitignoredotio":{"title":"gitignore.io","slug":"gitignoredotio","hex":"204ECF","source":"https://docs.gitignore.io/design/logo","group":5,"jelly":"Terminal"},
 "si_gitkraken":{"title":"GitKraken","slug":"gitkraken","hex":"179287","source":"https://www.gitkraken.com","group":5,"jelly":"Status"},
 "si_gitpod":{"title":"Gitpod","slug":"gitpod","hex":"FFAE33","source":"https://www.gitpod.io","group":2,"jelly":"Archive"},
-"si_gitter":{"title":"Gitter","slug":"gitter","hex":"ED1965","source":"https://gitter.im","group":7,"jelly":"Voice"}
+"si_gitter":{"title":"Gitter","slug":"gitter","hex":"ED1965","source":"https://gitter.im","group":7,"jelly":"Voice"},
+"si_gldotinet":{"title":"GL.iNet","slug":"gldotinet","hex":"636363","source":"https://www.gl-inet.com/press/","group":8,"jelly":"Connect"}
 }
