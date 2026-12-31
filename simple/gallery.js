@@ -1053,5 +1053,6 @@ const simpleIcons = {
 "si_fedex":{"title":"FedEx","slug":"fedex","hex":"4D148C","source":"https://newsroom.fedex.com","group":6,"jelly":"Export"},
 "si_fedora":{"title":"Fedora","slug":"fedora","hex":"51A2DA","source":"https://docs.fedoraproject.org/en-US/project/brand/","guidelines":"https://fedoraproject.org/wiki/Legal:Trademark_guidelines","license":{"type":"custom","url":"https://docs.fedoraproject.org/en-US/project/brand/"},"group":5,"jelly":"Link"},
 "si_feedly":{"title":"Feedly","slug":"feedly","hex":"2BB24C","source":"https://blog.feedly.com","group":4,"jelly":"Plan"},
-"si_ferrari":{"title":"Ferrari","slug":"ferrari","hex":"D40000","source":"https://www.ferrari.com","group":1,"jelly":"Checkpoint"}
+"si_ferrari":{"title":"Ferrari","slug":"ferrari","hex":"D40000","source":"https://www.ferrari.com","group":1,"jelly":"Checkpoint"},
+"si_ferrarinv":{"title":"Ferrari N.V.","slug":"ferrarinv","hex":"EB2E2C","source":"https://corporate.ferrari.com","group":1,"jelly":"Voice"}
 }
