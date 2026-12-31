@@ -1511,5 +1511,6 @@ const simpleIcons = {
 "si_interbase":{"title":"Interbase","slug":"interbase","hex":"E62431","source":"https://www.embarcadero.com/news/logo","guidelines":"https://www.ideracorp.com/legal/embarcadero","group":1,"jelly":"Checkpoint"},
 "si_intercom":{"title":"Intercom","slug":"intercom","hex":"6AFDEF","source":"https://www.intercom.com/press","guidelines":"https://www.intercom.com/press","group":5,"jelly":"Reply"},
 "si_intermarche":{"title":"Intermarche","slug":"intermarche","hex":"E2001A","source":"https://www.intermarche.com","group":1,"jelly":"Stop"},
-"si_internetarchive":{"title":"Internet Archive","slug":"internetarchive","hex":"666666","source":"https://archive.org","group":8,"jelly":"Columns"}
+"si_internetarchive":{"title":"Internet Archive","slug":"internetarchive","hex":"666666","source":"https://archive.org","group":8,"jelly":"Columns"},
+"si_internetcomputer":{"title":"Internet Computer","slug":"internetcomputer","hex":"3B00B9","source":"https://dfinity.frontify.com/d/pD7yZhsmpqos/internet-computer#/internet-computer/logo","guidelines":"https://dfinity.frontify.com/d/pD7yZhsmpqos","aliases":{"aka":["Internet Computer Protocol"]},"group":6,"jelly":"Workflow"}
 }

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_internetcomputer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_internetcomputer_flex, .si_internetcomputer_flex > g {
+      transform-origin: 12px 12px;
+    }
+    .si_internetcomputer_band {
+      stroke-dashoffset: var(--phase);
+    }
+    @keyframes si_internetcomputer_spring {
+      0%, 100% { transform: none }
+      13% { transform: rotate(5deg) scale(.86, 1.14) }
+      33% { transform: rotate(-5deg) scale(1.055, .87) }
+      55% { transform: rotate(4deg) scale(.92, 1.1) }
+      75% { transform: rotate(-2deg) scale(1.032, .96) }
+      90% { transform: rotate(.7deg) scale(.989, 1.015) }
+    }
+    @keyframes si_internetcomputer_flow {
+      0% { stroke-dashoffset: var(--phase) }
+      10% {
+        stroke-dashoffset: calc(var(--phase) + 3px);
+        animation-timing-function: cubic-bezier(.38, 0, .43, 1);
+      }
+      82% { stroke-dashoffset: calc(var(--phase) - 103px) }
+      93% { stroke-dashoffset: calc(var(--phase) - 99px) }
+      100% { stroke-dashoffset: calc(var(--phase) - 100px) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_internetcomputer_flex, svg.si_internetcomputer:hover .si_internetcomputer_flex > g {
+        animation: si_internetcomputer_spring 750ms ease-in-out;
+      }
+      .si_internetcomputer_band, svg.si_internetcomputer:hover .si_internetcomputer_band > g {
+        animation: si_internetcomputer_flow var(--time) ease-in-out var(--delay) backwards;
+      }
+      svg.si_internetcomputer:hover .si_internetcomputer_flex { transform: none !important }
+      svg.si_internetcomputer:hover .si_internetcomputer_band { stroke-dashoffset: var(--phase) !important }
+    }
+  </style>
+  <defs>
+    <path id="si_internetcomputer_under" pathLength="50"
+      d="M2.8 12a3.8 3.8 0 0 0 3.8 3.8C9.6 15.8 14.4 8.2 17.4 8.2a3.8 3.8 0 0 1 3.8 3.8"/>
+    <path id="si_internetcomputer_over" pathLength="50"
+      d="M21.2 12a3.8 3.8 0 0 1-3.8 3.8C14.4 15.8 9.6 8.2 6.6 8.2A3.8 3.8 0 0 0 2.8 12"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_internetcomputer_flex" fill="none" stroke-linecap="round" stroke-width="2.55">
+    <g>
+      <g>
+        <use href="#si_internetcomputer_under" stroke="#702CCB" stroke-width="2.48"/>
+        <g class="si_internetcomputer_band" stroke="#2186FC" stroke-dasharray="28 72"
+          style="--phase:12px;--time:760ms;--delay:0ms">
+          <g><use href="#si_internetcomputer_under"/></g>
+        </g>
+        <g class="si_internetcomputer_band" stroke="#FF7042" stroke-dasharray="37 63"
+          style="--phase:-25px;--time:780ms;--delay:10ms">
+          <g><use href="#si_internetcomputer_under"/></g>
+        </g>
+        <g class="si_internetcomputer_band" stroke="#9864FA" stroke-dasharray="30 70"
+          style="--phase:-60px;--time:780ms;--delay:20ms">
+          <g><use href="#si_internetcomputer_under"/></g>
+        </g>
+      </g>
+      <g>
+        <use href="#si_internetcomputer_over" stroke="#702CCB" stroke-width="2.48"/>
+        <g class="si_internetcomputer_band" stroke="#2186FC" stroke-dasharray="28 72"
+          style="--phase:-38px;--time:760ms;--delay:0ms">
+          <g><use href="#si_internetcomputer_over"/></g>
+        </g>
+        <g class="si_internetcomputer_band" stroke="#FF7042" stroke-dasharray="37 63"
+          style="--phase:25px;--time:780ms;--delay:10ms">
+          <g><use href="#si_internetcomputer_over"/></g>
+        </g>
+        <g class="si_internetcomputer_band" stroke="#9864FA" stroke-dasharray="30 70"
+          style="--phase:-10px;--time:780ms;--delay:20ms">
+          <g><use href="#si_internetcomputer_over"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
