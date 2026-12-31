@@ -1557,5 +1557,6 @@ const simpleIcons = {
 "si_jhipster":{"title":"JHipster","slug":"jhipster","hex":"3E8ACC","source":"https://github.com/jhipster/jhipster-artwork/blob/1085d85ab6d819b9ef7f6cc710ec8a4977b95e90/logos/JHipster%20bowtie.svg","guidelines":"https://www.jhipster.tech/artwork","license":{"type":"Apache-2.0"},"group":5,"jelly":"Code"},
 "si_jinja":{"title":"Jinja","slug":"jinja","hex":"7E0C1B","source":"https://jinja.palletsprojects.com","group":1,"jelly":"Checkpoint"},
 "si_jio":{"title":"Jio","slug":"jio","hex":"0A2885","source":"https://commons.wikimedia.org/wiki/File:Reliance_Jio_Logo.svg","group":5,"jelly":"Play"},
-"si_jira":{"title":"Jira","slug":"jira","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Copy"}
+"si_jira":{"title":"Jira","slug":"jira","hex":"0052CC","source":"https://atlassian.design/resources/logo-library","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Copy"},
+"si_jirasoftware":{"title":"Jira Software","slug":"jirasoftware","hex":"0052CC","source":"https://www.atlassian.com/company/news/press-kit","guidelines":"https://atlassian.design/foundations/logos/","group":5,"jelly":"Gem"}
 }
