@@ -1366,5 +1366,6 @@ const simpleIcons = {
 "si_headspace":{"title":"Headspace","slug":"headspace","hex":"F47D31","source":"https://www.headspace.com/press-and-media","group":2,"jelly":"Flame"},
 "si_hearth":{"title":"Hearth","slug":"hearth","hex":"A33035","source":"https://www.gethearth.com","group":1,"jelly":"Checkpoint"},
 "si_hearthisdotat":{"title":"hearthis.at","slug":"hearthisdotat","hex":"000000","source":"https://hearthis.at","group":8,"jelly":"Volume"},
-"si_hedera":{"title":"Hedera","slug":"hedera","hex":"222222","source":"https://brand.hedera.com","guidelines":"https://brand.hedera.com","group":8,"jelly":"Pause"}
+"si_hedera":{"title":"Hedera","slug":"hedera","hex":"222222","source":"https://brand.hedera.com","guidelines":"https://brand.hedera.com","group":8,"jelly":"Pause"},
+"si_hedgedoc":{"title":"HedgeDoc","slug":"hedgedoc","hex":"B51F08","source":"https://github.com/hedgedoc/hedgedoc-logo/blob/ddc01f74e0260340fa7c2a9d59cf4f21d08aa2c4/LOGOTYPE/SVG/HedgeDoc-Logo%20Small%20size.svg","guidelines":"https://github.com/hedgedoc/hedgedoc-logo","license":{"type":"AGPL-3.0-or-later"},"group":1,"jelly":"File"}
 }
