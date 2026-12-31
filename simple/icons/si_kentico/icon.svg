@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kentico" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kentico_tile, .si_kentico:hover .si_kentico_tile > g {
+        transform-origin: 12px 12px;
+        animation: si_kentico_bounce 690ms ease-in-out;
+      }
+      .si_kentico_core, .si_kentico:hover .si_kentico_core > g {
+        transform-origin: 12px 12px;
+        animation: si_kentico_pulse 800ms ease-in-out;
+      }
+      .si_kentico_ray, .si_kentico:hover .si_kentico_ray > g {
+        transform-origin: 12px 8.7px;
+        animation: si_kentico_ripple 420ms cubic-bezier(.32,0,.24,1) var(--si_kentico_wait);
+      }
+      .si_kentico:hover .si_kentico_tile,
+      .si_kentico:hover .si_kentico_core,
+      .si_kentico:hover .si_kentico_ray { transform: none !important }
+      @keyframes si_kentico_bounce {
+        0%,100% { transform: scale(1) }
+        13% { transform: translateY(.36px) scale(1.045,.94) }
+        32% { transform: translateY(-.23px) scale(.978,1.041) }
+        56% { transform: scale(1.015,.979) }
+        77% { transform: scale(.995,1.007) }
+      }
+      @keyframes si_kentico_pulse {
+        0%,100% { transform: scale(1) }
+        9% { transform: scale(1.06,.76) }
+        21% { transform: scale(1.22,1.29) }
+        40% { transform: scale(.93) }
+        58% { transform: scale(1.04) }
+        75% { transform: scale(.94,1.03) }
+        88% { transform: scale(1.09,1.06) }
+      }
+      @keyframes si_kentico_ripple {
+        0%,100% { transform: translateY(0) scale(1) }
+        19% { transform: translateY(-.2px) scale(1.03,.62) }
+        42% { transform: translateY(-.56px) scale(.93,1.18) }
+        66% { transform: translateY(0) scale(1,.916) }
+        84% { transform: translateY(-.09px) scale(.99,1.032) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_kentico_short" d="M11.04 5.36Q11.04 5.2 11.2 5.17C12.28 5 12.96 5.23 12.96 6.13V7.74C12.96 9.02 11.04 9.02 11.04 7.74Z"/>
+    <path id="si_kentico_long" d="M11.04 3.94Q11.04 3.78 11.2 3.75C12.28 3.58 12.96 3.81 12.96 4.71V7.74C12.96 9.02 11.04 9.02 11.04 7.74Z"/>
+  </defs>
+  <g class="si_kentico_tile">
+    <g fill="#fff">
+      <path fill="#FFA51D" d="M1.5 15H22.5V17.8C22.5 20.62 20.62 22.5 17.8 22.5H6.2C3.38 22.5 1.5 20.62 1.5 17.8Z"/>
+      <rect fill="#F65B18" x="1.5" y="1.5" width="21" height="20" rx="4.7"/>
+      <g class="si_kentico_core"><g><circle cx="12" cy="12" r="1.4"/></g></g>
+      <g class="si_kentico_ray" style="--si_kentico_wait:44ms">
+        <g><use href="#si_kentico_short"/></g>
+      </g>
+      <g transform="rotate(45 12 12)" style="--si_kentico_wait:92ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_long"/></g></g>
+      </g>
+      <g transform="rotate(90 12 12)" style="--si_kentico_wait:140ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_short"/></g></g>
+      </g>
+      <g transform="rotate(135 12 12)" style="--si_kentico_wait:188ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_long"/></g></g>
+      </g>
+      <g transform="rotate(180 12 12)" style="--si_kentico_wait:236ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_short"/></g></g>
+      </g>
+      <g transform="rotate(225 12 12)" style="--si_kentico_wait:284ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_long"/></g></g>
+      </g>
+      <g transform="rotate(270 12 12)" style="--si_kentico_wait:332ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_short"/></g></g>
+      </g>
+      <g transform="rotate(315 12 12)" style="--si_kentico_wait:380ms">
+        <g class="si_kentico_ray"><g><use href="#si_kentico_long"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>
