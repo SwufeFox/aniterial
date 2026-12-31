@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kik" width="128" height="128" viewBox="0 0 24 24" fill="#7DBB20">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_kik_type {
+        0%   { transform: translateY(3px) scale(.76,.53); opacity: 0 }
+        18%  { opacity: 1 }
+        36%  { transform: translateY(-1.8px) scale(.94,1.13) }
+        59%  { transform: scale(1.025,.84) }
+        79%  { transform: translateY(-.36px) scale(.99,1.035) }
+        100% { transform: none }
+      }
+      @keyframes si_kik_deliver {
+        0%   { transform: translate(.85px,-5.6px) scale(.32); opacity: 0 }
+        20%  { transform: translate(.55px,-4.35px) scale(.86,1.18); opacity: 1; animation-timing-function: ease-in }
+        42%  { transform: translate(.25px,.45px) scale(1.24,.73) }
+        64%  { transform: translate(.05px,-1.35px) scale(.93,1.09) }
+        82%  { transform: translateY(.15px) scale(1.08,.91) }
+        100% { transform: none }
+      }
+      .si_kik_part { --si_kik_motion: si_kik_type 440ms var(--si_kik_wait, 0ms) }
+      .si_kik_first { transform-origin: 4.5px 17.2px }
+      .si_kik_mid { transform-origin: 10.15px 17.2px; --si_kik_wait: 125ms }
+      .si_kik_last { transform-origin: 15.8px 17.2px; --si_kik_wait: 250ms }
+      .si_kik_dot { transform-origin: 21.5px 13.1px; --si_kik_motion: si_kik_deliver 440ms 360ms }
+      .si_kik_part > g { transform-origin: inherit }
+      .si_kik_part, svg.si_kik:hover .si_kik_part > g {
+        animation: var(--si_kik_motion) cubic-bezier(.34,0,.22,1) backwards
+      }
+      svg.si_kik:hover .si_kik_part { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kik_part si_kik_first">
+    <g>
+      <path d="M1.4 7.9a1.1 1.1 0 0 1 2.2 0v3.93l1.81-1.78a1.1 1.1 0 0 1 1.54 1.57l-1.27 1.24 1.72 2.6a1.1 1.1 0 0 1-1.8 1.28l-1.52-2.3-.48.47v1.19a1.1 1.1 0 0 1-2.2 0Z"/>
+      <path fill="#569916" d="M5.68 12.86q-.53-.63-1.2-.01l-.37.35q-.53.52-.03 1.24l.46.7Z"/>
+    </g>
+  </g>
+  <g class="si_kik_part si_kik_mid">
+    <g>
+      <path d="M9.05 10.84a1.1 1.1 0 0 1 2.2 0v5.26a1.1 1.1 0 0 1-2.2 0Z"/>
+    </g>
+  </g>
+  <g class="si_kik_part si_kik_last">
+    <g>
+      <path d="M12.7 7.9a1.1 1.1 0 0 1 2.2 0v3.93l1.81-1.78a1.1 1.1 0 0 1 1.54 1.57l-1.27 1.24 1.72 2.6a1.1 1.1 0 0 1-1.8 1.28l-1.52-2.3-.48.47v1.19a1.1 1.1 0 0 1-2.2 0Z"/>
+      <path fill="#569916" d="M16.98 12.86q-.53-.63-1.2-.01l-.37.35q-.53.52-.03 1.24l.46.7Z"/>
+    </g>
+  </g>
+  <g class="si_kik_part si_kik_dot">
+    <g>
+      <circle cx="21.5" cy="13.1" r="1.22" fill="#49B4FA"/>
+    </g>
+  </g>
+</svg>

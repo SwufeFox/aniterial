@@ -1629,5 +1629,6 @@ const simpleIcons = {
 "si_kibana":{"title":"Kibana","slug":"kibana","hex":"005571","source":"https://www.elastic.co/brand","group":5,"jelly":"Expand"},
 "si_kicad":{"title":"KiCad","slug":"kicad","hex":"314CB0","source":"https://www.kicad.org/about/kicad/","license":{"type":"GPL-3.0-or-later"},"group":5,"jelly":"Monitor"},
 "si_kick":{"title":"Kick","slug":"kick","hex":"53FC19","source":"https://kick.com","group":4,"jelly":"Group"},
-"si_kickstarter":{"title":"Kickstarter","slug":"kickstarter","hex":"05CE78","source":"https://www.kickstarter.com/help/brand_assets","group":4,"jelly":"Workspace"}
+"si_kickstarter":{"title":"Kickstarter","slug":"kickstarter","hex":"05CE78","source":"https://www.kickstarter.com/help/brand_assets","group":4,"jelly":"Workspace"},
+"si_kik":{"title":"Kik","slug":"kik","hex":"82BC23","source":"https://www.kik.com/news/","group":4,"jelly":"More"}
 }
