@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_fishshell" fill="none" stroke="#27B838" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @keyframes si_fishshell_swim {
+      0%, 94%, 100% { transform: none }
+      15% { transform: translateY(.72px) scale(.94,1.06) }
+      37% { transform: translate(-.47px,-1.18px) scale(1.008,.97) }
+      60% { transform: translateY(.64px) scale(.985,1.025) }
+      79% { transform: translate(-.09px,-.2px) }
+    }
+    @keyframes si_fishshell_type {
+      0%, 81%, 100% { transform: none }
+      11% { transform: scale(.39,1.32) }
+      26% { transform: scale(1.18,.94) }
+      43% { transform: scale(.53,1.22) }
+      62% { transform: scale(1.08,.97) }
+    }
+    @keyframes si_fishshell_caret {
+      0%, 13%, 90%, 100% { transform: none }
+      35% { transform: translate(.48px,-.88px) rotate(15deg) }
+      58% { transform: translateX(-.38px) rotate(-7deg) }
+      74% { transform: translate(.12px,-.2px) rotate(3deg) }
+    }
+    @keyframes si_fishshell_tick {
+      0%, 21%, 92%, 100% { transform: none }
+      44% { transform: rotate(-33deg) }
+      65% { transform: rotate(22deg) }
+      79% { transform: rotate(-9deg) }
+    }
+    @keyframes si_fishshell_beat {
+      0%, 12%, 100% { transform: none }
+      29% { transform: rotate(-19deg) }
+      48% { transform: rotate(21deg) }
+      67% { transform: rotate(-12deg) }
+      84% { transform: rotate(5deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_fishshell .si_fishshell_load, svg.si_fishshell:hover .si_fishshell_replay {
+        transform-origin: var(--si_fishshell_pivot);
+        animation: var(--si_fishshell_action) .8s ease-in-out;
+      }
+      svg.si_fishshell:hover .si_fishshell_load { transform: none !important }
+    }
+  </style>
+  <g class="si_fishshell_load" style="--si_fishshell_action:si_fishshell_swim;--si_fishshell_pivot:13.2px 12px">
+    <g class="si_fishshell_replay">
+      <path d="M3.62 10.24 1.98 12l1.64 1.76"/>
+      <path d="M6 8.78Q7.62 7.62 9.24 8.78M6 15.22Q7.62 16.38 9.24 15.22"/>
+      <path d="M11.62 10.24 13.26 12l-1.64 1.76"/>
+      <g stroke="#208AF6">
+        <g class="si_fishshell_load" style="--si_fishshell_action:si_fishshell_type;--si_fishshell_pivot:6px 12px">
+          <g class="si_fishshell_replay">
+            <path d="M6 12h3.15"/>
+          </g>
+        </g>
+        <g class="si_fishshell_load" style="--si_fishshell_action:si_fishshell_caret;--si_fishshell_pivot:9px 5px">
+          <g class="si_fishshell_replay">
+            <path d="m7.62 5.14 1.38-1.35 1.38 1.35"/>
+          </g>
+        </g>
+        <g class="si_fishshell_load" style="--si_fishshell_action:si_fishshell_tick;--si_fishshell_pivot:6.86px 18.74px">
+          <g class="si_fishshell_replay">
+            <path d="m6.86 18.74.78 1.49"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_fishshell_load" style="--si_fishshell_action:si_fishshell_beat;--si_fishshell_pivot:16.1px 12px">
+    <g class="si_fishshell_replay">
+      <path d="M17.66 10.37 16.1 12l1.56 1.63"/>
+      <path stroke-width="1.38" d="M20.08 9c2.46-1.08 2.86 2.9.48 2.95 2.62.06 2.06 4.21-.51 3.05"/>
+    </g>
+  </g>
+</svg>
