@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fareharbor" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="FareHarbor">
+  <style>
+    .si_fareharbor_ticket { --si_fareharbor_move: si_fareharbor_bob 740ms; transform-origin: 12px 12px }
+    .si_fareharbor_lamp { --si_fareharbor_move: si_fareharbor_turn 660ms 60ms; transform-origin: 12px 10.75px }
+    .si_fareharbor_west { --si_fareharbor_move: si_fareharbor_sweep 580ms 50ms; transform-origin: 6px 10.75px }
+    .si_fareharbor_east { --si_fareharbor_move: si_fareharbor_sweep 580ms 220ms; transform-origin: 18px 10.75px }
+    .si_fareharbor_sea { --si_fareharbor_move: si_fareharbor_roll 720ms 80ms }
+    .si_fareharbor_play > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fareharbor_play, svg.si_fareharbor:hover .si_fareharbor_play > g {
+        animation: var(--si_fareharbor_move) ease-in-out;
+      }
+      svg.si_fareharbor:hover .si_fareharbor_play {
+        transform: none !important;
+        opacity: 1 !important;
+        fill: inherit !important;
+      }
+    }
+    @keyframes si_fareharbor_bob {
+      0%, 100% { transform: none }
+      15% { transform: translateY(1px) rotate(-3deg) scale(1.035,.86) }
+      40% { transform: translateY(-1.55px) rotate(5deg) scale(.97,1.09) }
+      63% { transform: translateY(.5px) rotate(-2.5deg) scale(1.018,.95) }
+      83% { transform: translateY(-.2px) rotate(.8deg) scale(.995,1.018) }
+    }
+    @keyframes si_fareharbor_turn {
+      0%, 100% { transform: none; fill: #ff5472 }
+      17% { transform: translateX(-.18px) scale(.78,1); fill: #ff5472 }
+      36% { transform: translateX(-.15px) scale(1.1); fill: #ffad81 }
+      51% { transform: scale(1.24); fill: #ffea87 }
+      68% { transform: translateX(.2px) scale(.93,1.05); fill: #ffad81 }
+      83% { transform: translateX(-.08px) scale(1.07); fill: #ff5472 }
+    }
+    @keyframes si_fareharbor_sweep {
+      0%, 100% { transform: none; opacity: 1 }
+      17% { transform: rotate(9deg) scale(.28,.85); opacity: .16 }
+      36% { transform: rotate(-7deg) scale(1.16,1.09); opacity: 1 }
+      62% { transform: rotate(4deg) scale(.62,.94); opacity: .52 }
+      83% { transform: rotate(-1deg) scale(1.07,1.02); opacity: 1 }
+    }
+    @keyframes si_fareharbor_roll {
+      0%, 100% { transform: none }
+      19% { transform: translateX(-2.5px) }
+      55% { transform: translateX(2.9px) }
+      79% { transform: translateX(-.8px) }
+    }
+  </style>
+  <g class="si_fareharbor_play si_fareharbor_ticket">
+    <g>
+      <path fill="#0a70d2" d="M3.75 5h16.5a2.25 2.25 0 0 1 2.25 2.25v2.38c0 .34-.21.59-.55.7a1.75 1.75 0 0 0 0 3.34c.34.11.55.36.55.7v2.38A2.25 2.25 0 0 1 20.25 19H3.75a2.25 2.25 0 0 1-2.25-2.25v-2.38c0-.34.21-.59.55-.7a1.75 1.75 0 0 0 0-3.34c-.34-.11-.55-.36-.55-.7V7.25A2.25 2.25 0 0 1 3.75 5Z"/>
+      <path fill="#fff" fill-rule="evenodd" d="M11.5 6.36a1 1 0 0 1 1 0l2.94 1.66c.48.27.25.98-.28.98h-.37v3.5h.28a.6.6 0 0 1 0 1.2h-.71l.65 3.37a.58.58 0 0 1-.57.69H9.56a.58.58 0 0 1-.57-.69l.65-3.37h-.71a.6.6 0 0 1 0-1.2h.28V9h-.37c-.53 0-.76-.71-.28-.98ZM10.38 9v3.5h3.24V9Z"/>
+      <g class="si_fareharbor_play si_fareharbor_sea">
+        <g><path fill="none" stroke="#0a70d2" stroke-width="1.27" d="M5.8 15.1c2.6 0 2.8 1.09 4.4 1.09s2-1.09 3.6-1.09 1.8 1.09 4.4 1.09"/></g>
+      </g>
+      <g fill="#ff5472">
+        <g class="si_fareharbor_play si_fareharbor_lamp">
+          <g><circle cx="12" cy="10.75" r="1.03"/></g>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.18" stroke-linecap="round">
+        <g class="si_fareharbor_play si_fareharbor_west">
+          <g><path d="m6.48 8.23-2.06-.97M7 10.75H4.92m1.56 2.52-2.06.97"/></g>
+        </g>
+        <g class="si_fareharbor_play si_fareharbor_east">
+          <g><path d="m17.52 8.23 2.06-.97M17 10.75h2.08m-1.56 2.52 2.06.97"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
