@@ -1496,5 +1496,6 @@ const simpleIcons = {
 "si_inkscape":{"title":"Inkscape","slug":"inkscape","hex":"000000","source":"https://inkscape.org/gallery/=inkscape-branding/inkscape-brand-assets/","license":{"type":"CC-BY-SA-3.0"},"group":8,"jelly":"Edit"},
 "si_inoreader":{"title":"Inoreader","slug":"inoreader","hex":"1875F3","source":"https://www.inoreader.com/brand-portal","guidelines":"https://www.inoreader.com/brand-portal","group":5,"jelly":"Play"},
 "si_inquirer":{"title":"Inquirer","slug":"inquirer","hex":"F0DB4F","source":"https://github.com/SBoudrias/Inquirer.js/blob/c73953e9f8d7f5cc91f07b80ddcef67d09ba380e/assets/inquirer_readme.svg","group":3,"jelly":"Warning"},
-"si_insomnia":{"title":"Insomnia","slug":"insomnia","hex":"4000BF","source":"https://insomnia.rest","group":6,"jelly":"Moon"}
+"si_insomnia":{"title":"Insomnia","slug":"insomnia","hex":"4000BF","source":"https://insomnia.rest","group":6,"jelly":"Moon"},
+"si_inspire":{"title":"INSPIRE","slug":"inspire","hex":"00E5FF","source":"https://inspirehep.net","group":5,"jelly":"Monitor"}
 }
