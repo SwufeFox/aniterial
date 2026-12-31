@@ -1376,5 +1376,6 @@ const simpleIcons = {
 "si_helm":{"title":"Helm","slug":"helm","hex":"0F1689","source":"https://helm.sh","group":5,"jelly":"Settings"},
 "si_helpscout":{"title":"Help Scout","slug":"helpscout","hex":"1292EE","source":"https://www.helpscout.com","group":5,"jelly":"Reply"},
 "si_helpdesk":{"title":"HelpDesk","slug":"helpdesk","hex":"2FC774","source":"https://helpdesk.design","guidelines":"https://helpdesk.design","group":4,"jelly":"Check"},
-"si_hepsiemlak":{"title":"Hepsiemlak","slug":"hepsiemlak","hex":"E1251B","source":"https://www.hepsiemlak.com","group":1,"jelly":"Checkpoint"}
+"si_hepsiemlak":{"title":"Hepsiemlak","slug":"hepsiemlak","hex":"E1251B","source":"https://www.hepsiemlak.com","group":1,"jelly":"Checkpoint"},
+"si_here":{"title":"HERE","slug":"here","hex":"00AFAA","source":"https://www.here.com/company/media-assets","group":5,"jelly":"Enter"}
 }
