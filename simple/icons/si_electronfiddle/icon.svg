@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_electronfiddle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_electronfiddle_loop { transform-origin: 9.25px 18.35px }
+    .si_electronfiddle_stem { transform-origin: 9.25px 15.75px }
+    .si_electronfiddle_treble { transform-origin: 10.3px 2.9px }
+    .si_electronfiddle_bass { transform-origin: 10.3px 9.45px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_electronfiddle:hover .si_electronfiddle_start { transform: none !important }
+      .si_electronfiddle_start.si_electronfiddle_loop,
+      svg.si_electronfiddle:hover .si_electronfiddle_start > .si_electronfiddle_loop {
+        animation: si_electronfiddle_pulse .8s ease-in-out
+      }
+      .si_electronfiddle_start.si_electronfiddle_stem,
+      svg.si_electronfiddle:hover .si_electronfiddle_start > .si_electronfiddle_stem {
+        animation: si_electronfiddle_lift .8s ease-in-out
+      }
+      .si_electronfiddle_start.si_electronfiddle_treble,
+      svg.si_electronfiddle:hover .si_electronfiddle_start > .si_electronfiddle_treble {
+        animation: si_electronfiddle_high .8s ease-in-out
+      }
+      .si_electronfiddle_start.si_electronfiddle_bass,
+      svg.si_electronfiddle:hover .si_electronfiddle_start > .si_electronfiddle_bass {
+        animation: si_electronfiddle_low .8s ease-in-out
+      }
+    }
+    @keyframes si_electronfiddle_lift {
+      0%, 92%, 100% { transform: none }
+      14% { transform: scale(1.055,.88) }
+      32% { transform: scale(.985,1.035) }
+      50% { transform: scale(1.03,.944) }
+      68% { transform: scale(.992,1.018) }
+      81% { transform: scale(1.004,.994) }
+    }
+    @keyframes si_electronfiddle_high {
+      0%, 88%, 100% { transform: none }
+      13% { transform: skewY(5deg) scaleX(.62) }
+      32% { transform: skewY(1deg) scaleX(1.17) }
+      48% { transform: skewY(-4deg) scaleX(.91) }
+      64% { transform: skewY(1.8deg) scaleX(1.04) }
+      77% { transform: skewY(-.7deg) scaleX(.986) }
+    }
+    @keyframes si_electronfiddle_low {
+      0%, 13%, 96%, 100% { transform: none }
+      30% { transform: rotate(-9deg) scale(.64,1.06) }
+      50% { transform: rotate(7deg) scale(1.28,.93) }
+      66% { transform: rotate(-4deg) scale(.92,1.04) }
+      81% { transform: rotate(1.6deg) scale(1.04,.985) }
+    }
+    @keyframes si_electronfiddle_pulse {
+      0%, 100% { transform: none }
+      18% { transform: scale(1.14,.89) }
+      37% { transform: scale(.94,1.07) }
+      55% { transform: scale(1.1,.92) }
+      72% { transform: scale(.96,1.04) }
+      87% { transform: scale(1.02,.982) }
+    }
+  </style>
+  <g class="si_electronfiddle_start si_electronfiddle_loop">
+    <g class="si_electronfiddle_loop">
+      <path fill="#f77b13" fill-rule="evenodd" d="M9.25 14.2a4.15 4.15 0 1 1 0 8.3 4.15 4.15 0 1 1 0-8.3ZM9.25 16.3a2.05 2.05 0 1 1 0 4.1 2.05 2.05 0 1 1 0-4.1Z"/>
+    </g>
+  </g>
+  <g class="si_electronfiddle_start si_electronfiddle_stem" fill="#ffb319">
+    <g class="si_electronfiddle_stem">
+      <path d="M7.85 2.9a1.4 1.4 0 0 1 1.4-1.4h1.4v12.85a1.4 1.4 0 0 1-2.8 0Z"/>
+      <g class="si_electronfiddle_start si_electronfiddle_treble">
+        <g class="si_electronfiddle_treble">
+          <path d="M9.5 1.5h9.2a1.4 1.4 0 0 1 0 2.8H9.5Z"/>
+        </g>
+      </g>
+      <g class="si_electronfiddle_start si_electronfiddle_bass">
+        <g class="si_electronfiddle_bass">
+          <path d="M9.2 8.05h4.9a1.4 1.4 0 0 1 0 2.8H9.2Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
