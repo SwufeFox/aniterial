@@ -1454,5 +1454,6 @@ const simpleIcons = {
 "si_iconify":{"title":"Iconify","slug":"iconify","hex":"026C9C","source":"https://iconify.design","license":{"type":"MIT"},"group":5,"jelly":"Home"},
 "si_iconjar":{"title":"IconJar","slug":"iconjar","hex":"16A5F3","source":"https://geticonjar.com","group":5,"jelly":"File"},
 "si_icons8":{"title":"Icons8","slug":"icons8","hex":"1FB141","source":"https://icons8.com","group":4,"jelly":"Context"},
-"si_icq":{"title":"ICQ","slug":"icq","hex":"24FF00","source":"https://commons.wikimedia.org/wiki/File:ICQNewlogo.svg","group":4,"jelly":"Sprout"}
+"si_icq":{"title":"ICQ","slug":"icq","hex":"24FF00","source":"https://commons.wikimedia.org/wiki/File:ICQNewlogo.svg","group":4,"jelly":"Sprout"},
+"si_ieee":{"title":"IEEE","slug":"ieee","hex":"00629B","source":"https://brand-experience.ieee.org/templates-tools-resources/resources/master-brand-and-logos/","guidelines":"https://brand-experience.ieee.org/guidelines/brand-identity/","group":5,"jelly":"Knowledge"}
 }
