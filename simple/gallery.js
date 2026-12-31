@@ -1015,5 +1015,6 @@ const simpleIcons = {
 "si_exoscale":{"title":"Exoscale","slug":"exoscale","hex":"DA291C","source":"https://www.exoscale.com/press/","guidelines":"https://www.exoscale.com/press/","group":1,"jelly":"Checkpoint"},
 "si_expedia":{"title":"Expedia","slug":"expedia","hex":"191E3B","source":"https://brandfolder.com/portals/brand-expedia","guidelines":"https://brandfolder.com/portals/brand-expedia","group":5,"jelly":"ExternalLink"},
 "si_expensify":{"title":"Expensify","slug":"expensify","hex":"0185FF","source":"https://use.expensify.com/press-kit","guidelines":"https://use.expensify.com/press-kit","group":5,"jelly":"Context"},
-"si_expertsexchange":{"title":"Experts Exchange","slug":"expertsexchange","hex":"00AAE7","source":"https://www.experts-exchange.com","group":5,"jelly":"Close"}
+"si_expertsexchange":{"title":"Experts Exchange","slug":"expertsexchange","hex":"00AAE7","source":"https://www.experts-exchange.com","group":5,"jelly":"Close"},
+"si_expo":{"title":"Expo","slug":"expo","hex":"1C2024","source":"https://expo.dev/brand/","guidelines":"https://expo.dev/brand/","group":8,"jelly":"Chevron"}
 }
