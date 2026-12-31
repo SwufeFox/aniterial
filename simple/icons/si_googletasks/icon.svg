@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googletasks" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_googletasks_body,.si_googletasks_ring { transform-origin:11.6px 12px }
+    .si_googletasks_tick { transform-origin:11.6px 14.9px }
+    @keyframes si_googletasks_bounce {
+      0% { transform:scale(.8,.76) }
+      27% { transform:scale(1.02,1.04) }
+      44% { transform:scale(1.045,.93) }
+      65% { transform:scale(1.01,1.055) }
+      82% { transform:scale(1.012,.978) }
+      94%,100% { transform:none }
+    }
+    @keyframes si_googletasks_sweep {
+      0% { transform:rotate(-92deg); stroke-dashoffset:74 }
+      48%,100% { transform:none; stroke-dashoffset:0 }
+    }
+    @keyframes si_googletasks_complete {
+      0%,22% { opacity:0; stroke-dashoffset:102; transform:scale(.72) }
+      26% { opacity:1 }
+      44% { stroke-dashoffset:75; transform:scale(.9); animation-timing-function:cubic-bezier(.4,0,.25,1) }
+      64% { stroke-dashoffset:0; transform:translate(.18px,-.18px) scale(1.04) }
+      78% { transform:translate(-.18px,.18px) scale(.956) }
+      90% { transform:scale(1.014) }
+      100% { opacity:1; stroke-dashoffset:0; transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_googletasks_body.si_googletasks_load,
+      svg.si_googletasks:hover .si_googletasks_body.si_googletasks_replay {
+        animation:si_googletasks_bounce .8s ease-in-out
+      }
+      .si_googletasks_ring.si_googletasks_load,
+      svg.si_googletasks:hover .si_googletasks_ring.si_googletasks_replay {
+        animation:si_googletasks_sweep .8s cubic-bezier(.32,.02,.24,1)
+      }
+      .si_googletasks_tick.si_googletasks_load,
+      svg.si_googletasks:hover .si_googletasks_tick.si_googletasks_replay {
+        animation:si_googletasks_complete .8s ease-in-out
+      }
+      svg.si_googletasks:hover .si_googletasks_load {
+        transform:none!important; stroke-dashoffset:0!important; opacity:1!important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_googletasks_body si_googletasks_load">
+    <g class="si_googletasks_body si_googletasks_replay" stroke-dasharray="102 130">
+      <g class="si_googletasks_ring si_googletasks_load">
+        <path class="si_googletasks_ring si_googletasks_replay" pathLength="100" stroke="#149FF6" stroke-width="3.2" d="M20 13.85A8.6 8.6 0 1 1 15.1 4.15"/>
+      </g>
+      <g class="si_googletasks_tick si_googletasks_load">
+        <path class="si_googletasks_tick si_googletasks_replay" pathLength="100" stroke="#305FF8" stroke-width="3.6" d="M8.2 11.5 11.6 14.9 20.75 5.75"/>
+      </g>
+    </g>
+  </g>
+</svg>
