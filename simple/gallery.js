@@ -1304,5 +1304,6 @@ const simpleIcons = {
 "si_greenhouse":{"title":"Greenhouse","slug":"greenhouse","hex":"24A47F","source":"https://brand.greenhouse.io/brand-portal/p/6","guidelines":"https://brand.greenhouse.io/brand-portal/p/5","group":4,"jelly":"Sprout"},
 "si_greensock":{"title":"GreenSock","slug":"greensock","hex":"88CE02","source":"https://greensock.com","group":4,"jelly":"Activity"},
 "si_greptimedb":{"title":"GreptimeDB","slug":"greptimedb","hex":"8322FF","source":"https://github.com/GreptimeTeam/greptimedb-grafana-datasource/blob/ead7c1dd1a589c313fb9e3635bd0a9fee93ee795/src/img/greptimedb_logo.svg","group":6,"jelly":"Model"},
-"si_griddotai":{"title":"Grid.ai","slug":"griddotai","hex":"78FF96","source":"https://github.com/gridai/logos/blob/1e12c83b77abdc22a41566cab232f4db40223895/GridAI-icons/icon-white-48.svg","group":4,"jelly":"Plan"}
+"si_griddotai":{"title":"Grid.ai","slug":"griddotai","hex":"78FF96","source":"https://github.com/gridai/logos/blob/1e12c83b77abdc22a41566cab232f4db40223895/GridAI-icons/icon-white-48.svg","group":4,"jelly":"Plan"},
+"si_gridsome":{"title":"Gridsome","slug":"gridsome","hex":"00A672","source":"https://gridsome.org/logo/","group":4,"jelly":"Restore"}
 }
