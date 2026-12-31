@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_ericsson" role="img" aria-label="Ericsson">
+  <style>
+    .si_ericsson_launch, .si_ericsson_repeat, .si_ericsson_wave, .si_ericsson_echo {
+      transform-origin: 0 0;
+    }
+    .si_ericsson_wave, .si_ericsson_echo { opacity: 0 }
+    @keyframes si_ericsson_send {
+      0%, 100% { transform: translateX(0) scale(1) }
+      19% { transform: translateX(-2.25px) scale(.68,1.13) }
+      43% { transform: translateX(2px) scale(1.12,.87) }
+      62% { transform: translateX(-.76px) scale(.92,1.07) }
+      79% { transform: translateX(.34px) scale(1.035,.975) }
+      91% { transform: translateX(-.1px) scale(.99,1.01) }
+    }
+    @keyframes si_ericsson_signal {
+      0%, 17% { transform: translateX(-5.7px) scaleX(.42); opacity: 0 }
+      30% { opacity: .92 }
+      41% { transform: translateX(-.3px) scaleX(1.65); opacity: .84 }
+      56% { transform: translateX(5.6px) scaleX(.63); opacity: .75 }
+      72%, 100% { transform: translateX(5.85px) scaleX(.36); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ericsson_launch, svg.si_ericsson:hover .si_ericsson_repeat {
+        animation: si_ericsson_send 600ms ease-in-out var(--si_ericsson_lag);
+      }
+      .si_ericsson_wave, svg.si_ericsson:hover .si_ericsson_echo {
+        animation: si_ericsson_signal 600ms linear var(--si_ericsson_lag);
+      }
+      svg.si_ericsson:hover .si_ericsson_launch { transform: none !important }
+      svg.si_ericsson:hover .si_ericsson_wave { opacity: 0 !important }
+    }
+  </style>
+  <defs>
+    <g id="si_ericsson_bar">
+      <rect x="-8" y="-2" width="16" height="4" rx="2" fill="#309fff"/>
+      <path fill="#1558eb" d="M-7.96 .4Q-7.31 1.08-6.06 1.08H5.18C6.57 1.08 7.55 .21 7.6-1.2A2 2 0 0 1 6 2H-6A2 2 0 0 1-7.96 .4Z"/>
+    </g>
+    <path id="si_ericsson_light" d="M-1.25-.46h2.5" stroke="#92eaff" stroke-width="2.6" stroke-linecap="round"/>
+  </defs>
+  <g transform="translate(12 5.5) rotate(-18.4)" style="--si_ericsson_lag:200ms">
+    <g class="si_ericsson_launch">
+      <g class="si_ericsson_repeat">
+        <use href="#si_ericsson_bar"/>
+        <use href="#si_ericsson_light" class="si_ericsson_wave"/>
+        <use href="#si_ericsson_light" class="si_ericsson_echo"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(12 12) rotate(-18.4)" style="--si_ericsson_lag:100ms">
+    <g class="si_ericsson_launch">
+      <g class="si_ericsson_repeat">
+        <use href="#si_ericsson_bar"/>
+        <use href="#si_ericsson_light" class="si_ericsson_wave"/>
+        <use href="#si_ericsson_light" class="si_ericsson_echo"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(12 18.5) rotate(-18.4)" style="--si_ericsson_lag:0ms">
+    <g class="si_ericsson_launch">
+      <g class="si_ericsson_repeat">
+        <use href="#si_ericsson_bar"/>
+        <use href="#si_ericsson_light" class="si_ericsson_wave"/>
+        <use href="#si_ericsson_light" class="si_ericsson_echo"/>
+      </g>
+    </g>
+  </g>
+</svg>
