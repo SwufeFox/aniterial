@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_icloud" width="128" height="128" viewBox="0 0 24 24" fill="#48b5ff">
+  <style>
+    .si_icloud_drift { --si_icloud_motion: si_icloud_drift; transform-origin: 12px 16px }
+    .si_icloud_shoulder { --si_icloud_motion: si_icloud_shoulder; transform-origin: 4.1px 11px }
+    .si_icloud_dome { --si_icloud_motion: si_icloud_dome; transform-origin: 19.2px 11px }
+    .si_icloud_bank { --si_icloud_motion: si_icloud_bank; transform-origin: 12px 12px; fill: #3693f3 }
+    .si_icloud_replay { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_icloud_auto, svg.si_icloud:hover .si_icloud_replay {
+        animation: var(--si_icloud_motion) .8s cubic-bezier(.42,0,.26,1)
+      }
+      svg.si_icloud:hover .si_icloud_auto { transform: none !important }
+      svg.si_icloud:hover .si_icloud_bank { fill: #3693f3 !important }
+    }
+    @keyframes si_icloud_drift {
+      0%,94%,100% { transform: none }
+      15% { transform: translate(-.18px,.52px) scale(1.035,.9) }
+      39% { transform: translate(.22px,-1.35px) rotate(3deg) scale(.965,1.04) }
+      62% { transform: translate(.36px,-.56px) rotate(-2deg) }
+      78% { transform: translate(0,.2px) scale(1.013,.975) }
+    }
+    @keyframes si_icloud_shoulder {
+      0%,84%,100% { transform: none }
+      9% { transform: scale(1.04,.89) }
+      27% { transform: scale(1.07,1.38) }
+      48% { transform: scale(.98,.89) }
+      66% { transform: scale(1.015,1.06) }
+    }
+    @keyframes si_icloud_dome {
+      0%,9%,95%,100% { transform: none }
+      23% { transform: scale(.98,.93) }
+      45% { transform: scale(.96,1.21) }
+      65% { transform: scale(1.01,.94) }
+      81% { transform: scale(.996,1.035) }
+    }
+    @keyframes si_icloud_bank {
+      0%,100% { transform: none; fill: #3693f3 }
+      18% { transform: translate(-1.65px,.42px) rotate(4deg) }
+      53% { transform: translate(4.6px,.18px) rotate(-9deg); fill: #2789f6 }
+      75% { transform: translate(-1px,.15px) rotate(3deg); fill: #409df9 }
+      89% { transform: translate(.32px,0) rotate(-1deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_icloud_base">
+      <path d="M5.8 18.75a4.3 4.3 0 0 1 0-8.6l12.67.54a4.03 4.03 0 0 1 0 8.06Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_icloud_auto si_icloud_drift">
+    <g class="si_icloud_replay">
+      <g class="si_icloud_auto si_icloud_shoulder">
+        <g class="si_icloud_replay">
+          <circle cx="7.22" cy="11.01" r="3.15"/>
+        </g>
+      </g>
+      <g class="si_icloud_auto si_icloud_dome">
+        <g class="si_icloud_replay">
+          <circle cx="13.54" cy="10.94" r="5.69"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_icloud_base)">
+        <path d="M1 10h22v9H1z"/>
+        <g class="si_icloud_auto si_icloud_bank">
+          <g class="si_icloud_replay">
+            <path d="M-6 14C.4 14 2.8 10.68 6.8 10.68S13 14.1 17.1 14.1 23 10.9 28 10.9V24H-6Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
