@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_keploy" fill="#ff7026">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_keploy .si_keploy_node { transform-origin: 5.15px 18.85px; --si_keploy_move: si_keploy_press }
+      .si_keploy .si_keploy_up { transform-origin: 11.1px 7.5px; --si_keploy_move: si_keploy_rise }
+      .si_keploy .si_keploy_right { transform-origin: 16.5px 12.9px; --si_keploy_move: si_keploy_send }
+      .si_keploy .si_keploy_signal { --si_keploy_move: si_keploy_split }
+      .si_keploy .si_keploy_part > * { transform-origin: inherit }
+      .si_keploy .si_keploy_part, svg.si_keploy:hover .si_keploy_part > * {
+        animation: var(--si_keploy_move) .8s ease-in-out
+      }
+      svg.si_keploy:hover .si_keploy_part {
+        transform: none !important;
+        stroke-dashoffset: 3 !important;
+        fill: inherit !important
+      }
+      @keyframes si_keploy_press {
+        0%, 48%, 100% { transform: scale(1) }
+        12% { transform: scale(.89,.81) }
+        22% { transform: scale(1.13,1.16) }
+        35% { transform: scale(.97,.95) }
+      }
+      @keyframes si_keploy_split {
+        0%, 8% { stroke-dashoffset: 3; animation-timing-function: linear }
+        35% { stroke-dashoffset: -7.95; animation-timing-function: linear }
+        63%, 100% { stroke-dashoffset: -20 }
+      }
+      @keyframes si_keploy_rise {
+        0%, 33%, 91%, 100% { transform: scale(1); fill: #ff7026 }
+        45% { transform: scale(1.07,.83); fill: #ff7026 }
+        57% { transform: scale(.94,1.13); fill: #ffab30 }
+        70% { transform: scale(1.03,.94); fill: #ff7026 }
+        81% { transform: scale(.99,1.025) }
+      }
+      @keyframes si_keploy_send {
+        0%, 39%, 100% { transform: scale(1); fill: #ff7026 }
+        51% { transform: scale(.83,1.07); fill: #ff7026 }
+        64% { transform: scale(1.13,.94); fill: #ffab30 }
+        77% { transform: scale(.94,1.03); fill: #ff7026 }
+        89% { transform: scale(1.025,.99) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <path d="M5.7 16.1 9.22 12.58Q9.6 12.2 9.6 11.66V6h3v4.75q0 .65.65.65H18v3h-5.66q-.54 0-.92.38L7.9 18.3Z"/>
+  <g class="si_keploy_part si_keploy_node">
+    <circle cx="5.15" cy="18.85" r="2.75" fill="none" stroke="#ff7026" stroke-width="1.85"/>
+  </g>
+  <g class="si_keploy_part si_keploy_up">
+    <path d="M7.99 7.5C7.1 7.5 6.78 6.68 7.28 5.98L10.1 2.1C10.62 1.38 11.58 1.38 12.1 2.1L14.92 5.98C15.42 6.68 15.1 7.5 14.21 7.5Z"/>
+  </g>
+  <g class="si_keploy_part si_keploy_right">
+    <path d="M16.5 9.79C16.5 8.9 17.32 8.58 18.02 9.08L21.9 11.9C22.62 12.42 22.62 13.38 21.9 13.9L18.02 16.72C17.32 17.22 16.5 16.9 16.5 16.01Z"/>
+  </g>
+  <path d="M11.1 9.3V11.9Q11.1 12.9 12.1 12.9H14.7" stroke="#ffc240" stroke-width="1.45" stroke-linecap="round" fill="none"/>
+  <g fill="none" stroke="#ffed86" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="1 30" stroke-dashoffset="3">
+    <g class="si_keploy_part si_keploy_signal">
+      <path d="M5.15 18.85 11.1 12.9V4M5.15 18.85 11.1 12.9H20"/>
+    </g>
+  </g>
+</svg>

@@ -1615,5 +1615,6 @@ const simpleIcons = {
 "si_keeper":{"title":"Keeper","slug":"keeper","hex":"FFC700","source":"https://docs.keeper.io/en/sso-connect-cloud/graphic-assets","guidelines":"https://www.keepersecurity.com/assets/pdf/brand-guidelines.pdf","group":3,"jelly":"Key"},
 "si_keeweb":{"title":"KeeWeb","slug":"keeweb","hex":"528BFF","source":"https://github.com/keeweb/keeweb/blob/44432eb66d5b771d5867cdd74f2500d00e006783/graphics/svg/keeweb.svg","group":5,"jelly":"Key"},
 "si_kenmei":{"title":"Kenmei","slug":"kenmei","hex":"545C64","source":"https://www.kenmei.co","group":5,"jelly":"Knowledge"},
-"si_kentico":{"title":"Kentico","slug":"kentico","hex":"F05A22","source":"https://www.kentico.com","group":2,"jelly":"Lightbulb"}
+"si_kentico":{"title":"Kentico","slug":"kentico","hex":"F05A22","source":"https://www.kentico.com","group":2,"jelly":"Lightbulb"},
+"si_keploy":{"title":"Keploy","slug":"keploy","hex":"FF914D","source":"https://keploy.io/docs","group":2,"jelly":"Bolt"}
 }
