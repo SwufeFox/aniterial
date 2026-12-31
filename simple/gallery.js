@@ -1520,5 +1520,6 @@ const simpleIcons = {
 "si_iobroker":{"title":"ioBroker","slug":"iobroker","hex":"3399CC","source":"https://github.com/ioBroker/awesome-iobroker/blob/6ba42e9fcda7c88356e2f8c98f435ce7b02d4e37/images/awesome-iobroker.svg","group":5,"jelly":"Filter"},
 "si_ionic":{"title":"Ionic","slug":"ionic","hex":"3880FF","source":"https://ionicframework.com/press","group":5,"jelly":"Globe"},
 "si_ionos":{"title":"Ionos","slug":"ionos","hex":"003D8F","source":"https://www.ionos.de","group":5,"jelly":"Columns"},
-"si_ios":{"title":"iOS","slug":"ios","hex":"000000","source":"https://en.wikipedia.org/wiki/IOS","group":8,"jelly":"Smartphone"}
+"si_ios":{"title":"iOS","slug":"ios","hex":"000000","source":"https://en.wikipedia.org/wiki/IOS","group":8,"jelly":"Smartphone"},
+"si_iota":{"title":"IOTA","slug":"iota","hex":"131F37","source":"https://www.iota.org/connect/brand","guidelines":"https://www.iota.org/connect/brand","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"More"}
 }

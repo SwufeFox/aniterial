@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_iota" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="IOTA">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_iota_vortex {
+        0%   { transform: rotate(-37deg) scale(.95,.99) }
+        14%  { transform: rotate(-46deg) scale(.99,.93) }
+        60%  { transform: rotate(8deg) scale(1.025,.99) }
+        81%  { transform: rotate(-2.5deg) scale(.985,1.01) }
+        100% { transform: rotate(0) scale(1) }
+      }
+      @keyframes si_iota_ripple {
+        0%, 100% { transform: scale(1) }
+        24% { transform: scale(.76,.82) }
+        51% { transform: scale(1.06,1.035); fill: #36baf9 }
+        76% { transform: scale(.96,.94) }
+      }
+      @keyframes si_iota_glint {
+        24% { fill: #585bee }
+        51% { fill: #31c2ff }
+      }
+      .si_iota_spin, .si_iota_replay { transform-origin: 12px 12px }
+      .si_iota_spin, svg.si_iota:hover .si_iota_replay {
+        animation: si_iota_vortex 740ms cubic-bezier(.38,0,.28,1);
+      }
+      .si_iota_arm { --si_iota_start: 0ms }
+      .si_iota_arm:nth-child(2) { --si_iota_start: 40ms }
+      .si_iota_arm:nth-child(3) { --si_iota_start: 80ms }
+      .si_iota_arc { --si_iota_lag: 0ms }
+      .si_iota_arc:nth-child(2) { --si_iota_lag: 50ms }
+      .si_iota_arc:nth-child(3) { --si_iota_lag: 100ms }
+      .si_iota_arc > g:nth-child(2) { --si_iota_beat: 60ms }
+      .si_iota_arc > g:nth-child(3) { --si_iota_beat: 120ms }
+      .si_iota_arc > g:nth-child(4) { --si_iota_beat: 180ms }
+      .si_iota_arc > g:nth-child(5) { --si_iota_beat: 240ms }
+      .si_iota_arc > g:nth-child(6) { --si_iota_beat: 300ms }
+      .si_iota_arc > g, svg.si_iota:hover .si_iota_arc circle {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: si_iota_ripple 320ms ease-in-out;
+        animation-delay: calc(var(--si_iota_start) + var(--si_iota_lag) + var(--si_iota_beat, 0ms));
+      }
+      .si_iota_arc > g:nth-child(n+4),
+      svg.si_iota:hover .si_iota_arc > g:nth-child(n+4) circle {
+        animation-name: si_iota_glint;
+      }
+      svg.si_iota:hover .si_iota_spin, svg.si_iota:hover .si_iota_arc > g {
+        transform: none !important;
+        fill: inherit !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_iota_spin">
+    <g class="si_iota_replay">
+      <g class="si_iota_arm">
+        <g class="si_iota_arc" fill="#378df3">
+          <g><circle cx="2.7" cy="12.85" r="1.2"/></g>
+          <g><circle cx="5.3" cy="10.96" r="1.01"/></g>
+          <g><circle cx="7.8" cy="9.9" r=".86"/></g>
+          <g><circle cx="10.1" cy="9.48" r=".75"/></g>
+          <g><circle cx="12.06" cy="9.59" r=".64"/></g>
+          <g><circle cx="13.69" cy="10.04" r=".54"/></g>
+        </g>
+        <g class="si_iota_arc" fill="#625ff2">
+          <g><circle cx="4.29" cy="8.45" r="1.01"/></g>
+          <g><circle cx="6.8" cy="7.38" r=".86"/></g>
+          <g><circle cx="9.09" cy="6.98" r=".75"/></g>
+          <g><circle cx="11.06" cy="7.08" r=".64"/></g>
+          <g><circle cx="12.68" cy="7.53" r=".54"/></g>
+          <g><circle cx="13.94" cy="8.21" r=".47"/></g>
+        </g>
+        <g class="si_iota_arc" fill="#32a3f4">
+          <g><circle cx="6.42" cy="5.08" r=".86"/></g>
+          <g><circle cx="8.72" cy="4.67" r=".75"/></g>
+          <g><circle cx="10.69" cy="4.78" r=".64"/></g>
+          <g><circle cx="12.31" cy="5.23" r=".54"/></g>
+          <g><circle cx="13.55" cy="5.93" r=".47"/></g>
+          <g><circle cx="14.45" cy="6.74" r=".39"/></g>
+        </g>
+      </g>
+      <g class="si_iota_arm">
+        <g class="si_iota_arc" fill="#378df3">
+          <g><circle cx="16.78" cy="3.15" r="1.2"/></g>
+          <g><circle cx="17.13" cy="6.36" r="1.01"/></g>
+          <g><circle cx="16.78" cy="9.07" r=".86"/></g>
+          <g><circle cx="15.98" cy="11.25" r=".75"/></g>
+          <g><circle cx="14.92" cy="12.91" r=".64"/></g>
+          <g><circle cx="13.71" cy="14.09" r=".54"/></g>
+        </g>
+        <g class="si_iota_arc" fill="#625ff2">
+          <g><circle cx="19.82" cy="6.74" r="1.01"/></g>
+          <g><circle cx="19.48" cy="9.44" r=".86"/></g>
+          <g><circle cx="18.68" cy="11.62" r=".75"/></g>
+          <g><circle cx="17.6" cy="13.3" r=".64"/></g>
+          <g><circle cx="16.41" cy="14.46" r=".54"/></g>
+          <g><circle cx="15.18" cy="15.2" r=".47"/></g>
+        </g>
+        <g class="si_iota_arc" fill="#32a3f4">
+          <g><circle cx="21.64" cy="10.27" r=".86"/></g>
+          <g><circle cx="20.86" cy="12.46" r=".75"/></g>
+          <g><circle cx="19.78" cy="14.12" r=".64"/></g>
+          <g><circle cx="18.58" cy="15.29" r=".54"/></g>
+          <g><circle cx="17.34" cy="16.01" r=".47"/></g>
+          <g><circle cx="16.19" cy="16.41" r=".39"/></g>
+        </g>
+      </g>
+      <g class="si_iota_arm">
+        <g class="si_iota_arc" fill="#378df3">
+          <g><circle cx="18.14" cy="20.18" r="1.2"/></g>
+          <g><circle cx="15.17" cy="18.91" r="1.01"/></g>
+          <g><circle cx="13.02" cy="17.24" r=".86"/></g>
+          <g><circle cx="11.51" cy="15.47" r=".75"/></g>
+          <g><circle cx="10.63" cy="13.71" r=".64"/></g>
+          <g><circle cx="10.21" cy="12.09" r=".54"/></g>
+        </g>
+        <g class="si_iota_arc" fill="#625ff2">
+          <g><circle cx="13.51" cy="21.05" r="1.01"/></g>
+          <g><circle cx="11.33" cy="19.4" r=".86"/></g>
+          <g><circle cx="9.84" cy="17.62" r=".75"/></g>
+          <g><circle cx="8.94" cy="15.86" r=".64"/></g>
+          <g><circle cx="8.55" cy="14.21" r=".54"/></g>
+          <g><circle cx="8.5" cy="12.8" r=".47"/></g>
+        </g>
+        <g class="si_iota_arc" fill="#32a3f4">
+          <g><circle cx="9.54" cy="20.85" r=".86"/></g>
+          <g><circle cx="8.04" cy="19.08" r=".75"/></g>
+          <g><circle cx="7.14" cy="17.33" r=".64"/></g>
+          <g><circle cx="6.72" cy="15.69" r=".54"/></g>
+          <g><circle cx="6.7" cy="14.26" r=".47"/></g>
+          <g><circle cx="6.94" cy="13.09" r=".39"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
