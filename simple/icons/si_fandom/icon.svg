@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fandom" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_fandom_flame { transform-origin: 12px 22.4px }
+    .si_fandom_heart { transform-origin: 12px 15.3px }
+    @keyframes si_fandom_flare {
+      0%, 100% { transform: none }
+      15% { transform: skewX(6deg) scale(1.09,.81) }
+      34% { transform: skewX(-7deg) scale(.96,1.04) }
+      54% { transform: skewX(3.5deg) scale(1.035,.935) }
+      73% { transform: skewX(-1.8deg) scale(.985,1.018) }
+      87% { transform: skewX(.6deg) scale(1.008,.986) }
+    }
+    @keyframes si_fandom_beat {
+      0%, 22%, 100% { transform: none }
+      32% { transform: scale(.83,.87) }
+      46% { transform: scale(1.17,1.12) }
+      57% { transform: scale(.93,.92) }
+      70% { transform: scale(1.09,1.08) }
+      85% { transform: scale(.97,.96) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fandom_flame.si_fandom_auto, svg.si_fandom:hover .si_fandom_flame.si_fandom_replay {
+        animation: si_fandom_flare 740ms ease-in-out;
+      }
+      .si_fandom_heart.si_fandom_auto, svg.si_fandom:hover .si_fandom_heart.si_fandom_replay {
+        animation: si_fandom_beat 800ms ease-in-out;
+      }
+      svg.si_fandom:hover .si_fandom_auto { transform: none !important }
+    }
+  </style>
+  <g class="si_fandom_flame si_fandom_auto">
+    <g class="si_fandom_flame si_fandom_replay">
+      <path fill="#D32260" d="M4.35 15.8H19.65V17.1Q19.65 18.02 19 18.67L15.94 21.73Q15.27 22.4 14.32 22.4H9.68Q8.73 22.4 8.06 21.73L5 18.67Q4.35 18.02 4.35 17.1Z"/>
+      <path fill="#FC2E70" d="M4.35 16V8.25C4.35 7.5 5.23 7.15 5.76 7.68L7.82 9.74Q8.34 10.26 8.34 9.52V2.58C8.34 1.71 9.38 1.27 10 1.89L18.94 10.83Q19.65 11.54 19.65 12.54V16C17.94 18.61 14.95 20.35 12 20.35S6.06 18.61 4.35 16Z"/>
+      <g class="si_fandom_heart si_fandom_auto">
+        <g class="si_fandom_heart si_fandom_replay">
+          <path fill="#FFF" d="M12 13.48L10.85 12.33C10.33 11.81 9.49 11.81 8.97 12.33L8.44 12.86Q8.05 13.25 8.05 13.8V14.67Q8.05 15.2 8.43 15.58L11.29 18.14Q12 18.8 12.71 18.14L15.57 15.58Q15.95 15.2 15.95 14.67V13.8Q15.95 13.25 15.56 12.86L15.03 12.33C14.51 11.81 13.67 11.81 13.15 12.33Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
