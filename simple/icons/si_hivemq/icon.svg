@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hivemq" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_hivemq_disc { --si_hivemq_timing:si_hivemq_bounce 720ms; --si_hivemq_pivot:12px 12px }
+      .si_hivemq_left { --si_hivemq_timing:si_hivemq_relay 360ms; --si_hivemq_pivot:0px 0px }
+      .si_hivemq_lower { --si_hivemq_timing:si_hivemq_relay 360ms 85ms; --si_hivemq_pivot:0px 0px }
+      .si_hivemq_hub { --si_hivemq_timing:si_hivemq_relay 360ms 170ms; --si_hivemq_pivot:0px 0px }
+      .si_hivemq_near { --si_hivemq_timing:si_hivemq_broadcast 680ms; --si_hivemq_span:6.4px; --si_hivemq_mid:-3.2px }
+      .si_hivemq_far { --si_hivemq_timing:si_hivemq_broadcast 700ms 100ms; --si_hivemq_span:11px; --si_hivemq_mid:-5.5px }
+      svg.si_hivemq .si_hivemq_load, svg.si_hivemq:hover .si_hivemq_replay {
+        transform-origin:var(--si_hivemq_pivot,12px 12px);
+        animation:var(--si_hivemq_timing) ease-in-out;
+      }
+      svg.si_hivemq:hover .si_hivemq_load {
+        transform:none !important; opacity:1 !important;
+        stroke-dasharray:none !important; stroke-dashoffset:0 !important;
+      }
+      @keyframes si_hivemq_bounce {
+        0%,100% { transform:none }
+        15% { transform:scale(1.06,.9) }
+        37% { transform:scale(.945,1.067) }
+        57% { transform:scale(1.034,.969) }
+        77% { transform:scale(.989,1.014) }
+      }
+      @keyframes si_hivemq_relay {
+        0%,100% { transform:none }
+        28% { transform:scale(.81,.72) }
+        55% { transform:scale(1.07,1.1) }
+        78% { transform:scale(.95,.93) }
+      }
+      @keyframes si_hivemq_broadcast {
+        0%,68%,100% { opacity:1; stroke-dasharray:var(--si_hivemq_span) 20; stroke-dashoffset:0 }
+        20%,41% { opacity:0; stroke-dasharray:0 20; stroke-dashoffset:var(--si_hivemq_mid) }
+        55% { opacity:1 }
+        82% { stroke-dasharray:calc(var(--si_hivemq_span) * .88) 20; stroke-dashoffset:calc(var(--si_hivemq_mid) * .12) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hivemq_disc si_hivemq_load">
+    <g class="si_hivemq_replay">
+      <circle cx="12" cy="12" r="10.45" fill="#FFC536"/>
+      <circle cx="12" cy="12" r="8.7" fill="#E86409"/>
+    </g>
+  </g>
+  <g fill="#FFF8CC" transform="translate(11.65 12.35) rotate(-15)">
+    <g transform="translate(-4.75 0)">
+      <g class="si_hivemq_left si_hivemq_load">
+        <g class="si_hivemq_replay">
+          <path d="M-.31-1.69Q0-1.87.31-1.69L1.31-1.11Q1.62-.93 1.62-.57V.57Q1.62.93 1.31 1.11L.31 1.69Q0 1.87-.31 1.69L-1.31 1.11Q-1.62.93-1.62.57V-.57Q-1.62-.93-1.31-1.11Z"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(-2.375 4.11)">
+      <g class="si_hivemq_lower si_hivemq_load">
+        <g class="si_hivemq_replay">
+          <path d="M-.31-1.69Q0-1.87.31-1.69L1.31-1.11Q1.62-.93 1.62-.57V.57Q1.62.93 1.31 1.11L.31 1.69Q0 1.87-.31 1.69L-1.31 1.11Q-1.62.93-1.62.57V-.57Q-1.62-.93-1.31-1.11Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_hivemq_hub si_hivemq_load">
+      <g class="si_hivemq_replay">
+        <path d="M-.31-1.69Q0-1.87.31-1.69L1.31-1.11Q1.62-.93 1.62-.57V.57Q1.62.93 1.31 1.11L.31 1.69Q0 1.87-.31 1.69L-1.31 1.11Q-1.62.93-1.62.57V-.57Q-1.62-.93-1.31-1.11Z"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#FFF8CC" stroke-width="1.5" stroke-linecap="round">
+    <g class="si_hivemq_near si_hivemq_load">
+      <g class="si_hivemq_replay">
+        <path d="M11.65 8.3A4.05 4.05 0 0 1 15.7 12.35"/>
+      </g>
+    </g>
+    <g class="si_hivemq_far si_hivemq_load">
+      <g class="si_hivemq_replay">
+        <path d="M11.65 5.35A7 7 0 0 1 18.65 12.35"/>
+      </g>
+    </g>
+  </g>
+</svg>
