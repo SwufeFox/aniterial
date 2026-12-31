@@ -1119,5 +1119,6 @@ const simpleIcons = {
 "si_formbricks":{"title":"Formbricks","slug":"formbricks","hex":"00C4B8","source":"https://formbricks.com","group":5,"jelly":"Billing"},
 "si_formik":{"title":"Formik","slug":"formik","hex":"2563EB","source":"https://formik.org","group":5,"jelly":"Archive"},
 "si_formspree":{"title":"Formspree","slug":"formspree","hex":"E5122E","source":"https://formspree.io","group":1,"jelly":"Priority"},
-"si_formstack":{"title":"Formstack","slug":"formstack","hex":"21B573","source":"https://www.formstack.com/brand/guidelines","group":4,"jelly":"Copy"}
+"si_formstack":{"title":"Formstack","slug":"formstack","hex":"21B573","source":"https://www.formstack.com/brand/guidelines","group":4,"jelly":"Copy"},
+"si_fortinet":{"title":"Fortinet","slug":"fortinet","hex":"EE3124","source":"https://www.fortinet.com","group":1,"jelly":"Lock"}
 }
