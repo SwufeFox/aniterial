@@ -1219,5 +1219,6 @@ const simpleIcons = {
 "si_glitch":{"title":"Glitch","slug":"glitch","hex":"3333FF","source":"https://glitch.com/about/press/","group":5,"jelly":"Diff"},
 "si_globus":{"title":"Globus","slug":"globus","hex":"CA6201","source":"https://www.globus.de","group":2,"jelly":"Globe"},
 "si_glovo":{"title":"Glovo","slug":"glovo","hex":"F2CC38","source":"https://about.glovoapp.com/press","group":3,"jelly":"Medal"},
-"si_gltf":{"title":"glTF","slug":"gltf","hex":"87C540","source":"https://www.khronos.org/legal/trademarks","guidelines":"https://www.khronos.org/files/legal/Khronos-Logo-Usage-Guide.pdf","group":4,"jelly":"Status"}
+"si_gltf":{"title":"glTF","slug":"gltf","hex":"87C540","source":"https://www.khronos.org/legal/trademarks","guidelines":"https://www.khronos.org/files/legal/Khronos-Logo-Usage-Guide.pdf","group":4,"jelly":"Status"},
+"si_gmx":{"title":"GMX","slug":"gmx","hex":"1C449B","source":"https://www.united-internet.de/en/newsroom/media-center/logos.html","group":5,"jelly":"Mail"}
 }
