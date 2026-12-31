@@ -1368,5 +1368,6 @@ const simpleIcons = {
 "si_hearthisdotat":{"title":"hearthis.at","slug":"hearthisdotat","hex":"000000","source":"https://hearthis.at","group":8,"jelly":"Volume"},
 "si_hedera":{"title":"Hedera","slug":"hedera","hex":"222222","source":"https://brand.hedera.com","guidelines":"https://brand.hedera.com","group":8,"jelly":"Pause"},
 "si_hedgedoc":{"title":"HedgeDoc","slug":"hedgedoc","hex":"B51F08","source":"https://github.com/hedgedoc/hedgedoc-logo/blob/ddc01f74e0260340fa7c2a9d59cf4f21d08aa2c4/LOGOTYPE/SVG/HedgeDoc-Logo%20Small%20size.svg","guidelines":"https://github.com/hedgedoc/hedgedoc-logo","license":{"type":"AGPL-3.0-or-later"},"group":1,"jelly":"File"},
-"si_helium":{"title":"Helium","slug":"helium","hex":"0ACF83","source":"https://www.helium.com","group":4,"jelly":"Link"}
+"si_helium":{"title":"Helium","slug":"helium","hex":"0ACF83","source":"https://www.helium.com","group":4,"jelly":"Link"},
+"si_heliumbrowser":{"title":"Helium Browser","slug":"heliumbrowser","hex":"3450D1","source":"https://github.com/imputnet/helium-macos/blob/0567a6078847e7dd11ce3c4f2eedcf49aa327dfe/resources/assets/AppIcon.icon/Assets/logo.svg","group":5,"jelly":"Sparkles"}
 }

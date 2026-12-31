@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_heliumbrowser" viewBox="0 0 24 24" width="128" height="128" fill="#3450d1">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_heliumbrowser_auto, svg.si_heliumbrowser:hover .si_heliumbrowser_replay {
+        transform-origin: 12px 12px;
+        animation: var(--si_heliumbrowser_motion, si_heliumbrowser_turn 800ms) ease-in-out;
+      }
+      svg.si_heliumbrowser:hover .si_heliumbrowser_auto {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      @keyframes si_heliumbrowser_turn {
+        0%, 100% { transform: rotate(0); }
+        11% { transform: rotate(-8deg); }
+        63% { transform: rotate(10deg); }
+        83% { transform: rotate(-2.5deg); }
+      }
+      @keyframes si_heliumbrowser_ray {
+        0%, 100% { transform: scale(1); }
+        19% { transform: scale(1.1,.61); fill: #3549c8; }
+        43% { transform: scale(.94,1.075); fill: #50bcff; }
+        64% { transform: scale(1.04,.91); }
+        83% { transform: scale(.98,1.025); }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_heliumbrowser_arm" d="M11.1 12 9.82 3.46Q9.73 2.91 10.18 2.57L11.73 1.59Q12.12 1.34 12.52 1.64L13.87 2.68Q14.26 2.99 14.17 3.48L12.9 12Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_heliumbrowser_auto">
+    <g class="si_heliumbrowser_replay">
+      <g fill="#4b80f8">
+        <g transform="rotate(60 12 12)" style="--si_heliumbrowser_motion:si_heliumbrowser_ray 400ms 80ms">
+          <g class="si_heliumbrowser_auto"><g class="si_heliumbrowser_replay"><use href="#si_heliumbrowser_arm"/></g></g>
+        </g>
+        <g transform="rotate(120 12 12)" style="--si_heliumbrowser_motion:si_heliumbrowser_ray 400ms 160ms">
+          <g class="si_heliumbrowser_auto"><g class="si_heliumbrowser_replay"><use href="#si_heliumbrowser_arm"/></g></g>
+        </g>
+        <g transform="rotate(240 12 12)" style="--si_heliumbrowser_motion:si_heliumbrowser_ray 400ms 320ms">
+          <g class="si_heliumbrowser_auto"><g class="si_heliumbrowser_replay"><use href="#si_heliumbrowser_arm"/></g></g>
+        </g>
+        <g transform="rotate(300 12 12)" style="--si_heliumbrowser_motion:si_heliumbrowser_ray 400ms 400ms">
+          <g class="si_heliumbrowser_auto"><g class="si_heliumbrowser_replay"><use href="#si_heliumbrowser_arm"/></g></g>
+        </g>
+      </g>
+      <g style="--si_heliumbrowser_motion:si_heliumbrowser_ray 400ms">
+        <g class="si_heliumbrowser_auto"><g class="si_heliumbrowser_replay"><use href="#si_heliumbrowser_arm"/></g></g>
+      </g>
+      <g transform="rotate(180 12 12)" style="--si_heliumbrowser_motion:si_heliumbrowser_ray 400ms 240ms">
+        <g class="si_heliumbrowser_auto"><g class="si_heliumbrowser_replay"><use href="#si_heliumbrowser_arm"/></g></g>
+      </g>
+      <circle cx="12" cy="12" r="2.22"/>
+    </g>
+  </g>
+</svg>
