@@ -1081,5 +1081,6 @@ const simpleIcons = {
 "si_first":{"title":"FIRST","slug":"first","hex":"0066B3","source":"https://www.firstinspires.org/brand","guidelines":"https://www.firstinspires.org/brand","group":5,"jelly":"Link"},
 "si_fishaudio":{"title":"Fish Audio","slug":"fishaudio","hex":"9B90E8","source":"https://docs.fish.audio/brand","guidelines":"https://docs.fish.audio/brand","group":5,"jelly":"Voice"},
 "si_fishshell":{"title":"fish shell","slug":"fishshell","hex":"34C534","source":"https://github.com/fish-shell/fish-site/blob/1364b2e794c9aba7492c8962bae0f7fbe4886317/artwork/ascii%20fish.eps","license":{"type":"GPL-2.0-only"},"group":4,"jelly":"Terminal"},
-"si_fitbit":{"title":"Fitbit","slug":"fitbit","hex":"00B0B9","source":"https://www.fitbit.com/uk/home","group":5,"jelly":"Status"}
+"si_fitbit":{"title":"Fitbit","slug":"fitbit","hex":"00B0B9","source":"https://www.fitbit.com/uk/home","group":5,"jelly":"Status"},
+"si_fivem":{"title":"FiveM","slug":"fivem","hex":"F40552","source":"https://fivem.net","group":7,"jelly":"Expand"}
 }
