@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_enpass" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_enpass_case {transform-origin:12px 12px}
+    .si_enpass_plate {transform-origin:12px 19.75px}
+    .si_enpass_lock {transform-origin:12px 9.75px}
+    @keyframes si_enpass_brace {
+      0%,100% {transform:none}
+      15% {transform:translateY(.56px) scale(1.045,.925)}
+      35% {transform:rotate(-3.5deg) scale(.978,1.018)}
+      47% {transform:translateY(-.72px) rotate(2deg) scale(.953,1.072)}
+      69% {transform:translateY(.53px) rotate(-1.2deg) scale(1.035,.94)}
+      84% {transform:translateY(-.17px) scale(.985,1.021)}
+    }
+    @keyframes si_enpass_lift {
+      0%,21%,100% {transform:none}
+      34% {transform:translateY(.54px)}
+      44% {transform:translateY(-1.18px)}
+      55% {transform:translateY(-.68px)}
+      63% {transform:translateY(-.82px)}
+      74% {transform:translateY(.38px)}
+      86% {transform:translateY(-.16px)}
+    }
+    @keyframes si_enpass_turn {
+      0%,100% {transform:none}
+      14% {transform:rotate(-12deg) scale(.96)}
+      34% {transform:rotate(97deg) scale(.92)}
+      41%,54% {transform:rotate(90deg) scale(.935)}
+      69% {transform:rotate(-13deg) scale(.98)}
+      80% {transform:rotate(6deg)}
+      91% {transform:rotate(-2deg)}
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_enpass_case.si_enpass_auto, svg.si_enpass:hover .si_enpass_case.si_enpass_replay {
+        animation:si_enpass_brace 750ms ease-in-out
+      }
+      .si_enpass_plate.si_enpass_auto, svg.si_enpass:hover .si_enpass_plate.si_enpass_replay {
+        animation:si_enpass_lift 800ms ease-in-out
+      }
+      .si_enpass_lock.si_enpass_auto, svg.si_enpass:hover .si_enpass_lock.si_enpass_replay {
+        animation:si_enpass_turn 800ms cubic-bezier(.35,0,.18,1)
+      }
+      svg.si_enpass:hover .si_enpass_auto {transform:none!important}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_enpass_shell">
+      <path d="M5.32 2.7H18.68C21.16 2.7 22.85 4.66 22.39 7.14L20.51 17.22C20.02 19.85 18.25 21.3 15.72 21.3H8.28C5.75 21.3 3.98 19.85 3.49 17.22L1.61 7.14C1.15 4.66 2.84 2.7 5.32 2.7Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_enpass_case si_enpass_auto">
+    <g class="si_enpass_case si_enpass_replay">
+      <g clip-path="url(#si_enpass_shell)">
+        <path fill="#0D47AD" d="M0 0H24V24H0Z"/>
+        <g class="si_enpass_plate si_enpass_auto">
+          <g class="si_enpass_plate si_enpass_replay">
+            <path fill="#196DE3" d="M0 0H24V11.5C21.66 17.64 20 19.75 15.72 19.75H8.28C4 19.75 2.34 17.64 0 11.5Z"/>
+            <g class="si_enpass_lock si_enpass_auto">
+              <g class="si_enpass_lock si_enpass_replay">
+                <path fill="white" d="M12 5.9A3.85 3.85 0 0 1 14.04 13.02Q13.82 13.16 13.82 13.44V16.7Q13.82 17.87 12.65 17.87H11.35Q10.18 17.87 10.18 16.7V13.44Q10.18 13.16 9.96 13.02A3.85 3.85 0 0 1 12 5.9Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
