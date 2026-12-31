@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_koenigsegg" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_koenigsegg_body, svg.si_koenigsegg:hover .si_koenigsegg_body > g {
+        transform-origin: 12px 12px;
+        animation: si_koenigsegg_spring 740ms ease-in-out;
+      }
+      .si_koenigsegg_row, svg.si_koenigsegg:hover .si_koenigsegg_row > g {
+        transform-origin: 12px var(--si_koenigsegg_y);
+        animation: si_koenigsegg_flash 300ms ease-in-out var(--si_koenigsegg_delay);
+      }
+      .si_koenigsegg_mark, svg.si_koenigsegg:hover .si_koenigsegg_mark > g {
+        transform-origin: 12px 4.27px;
+        animation: si_koenigsegg_snap 340ms ease-in-out 460ms;
+      }
+      svg.si_koenigsegg:hover :is(.si_koenigsegg_body, .si_koenigsegg_row, .si_koenigsegg_mark) {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      @keyframes si_koenigsegg_spring {
+        0%, 100% { transform: none }
+        17% { transform: translateY(.59px) scale(1.09,.86) }
+        40% { transform: translateY(-.32px) scale(.935,1.048) }
+        62% { transform: translateY(.17px) scale(1.033,.954) }
+        82% { transform: scale(.991,1.013) }
+      }
+      @keyframes si_koenigsegg_flash {
+        0%, 100% { transform: none; fill: #ef3046 }
+        28% { transform: scaleY(.24); fill: #fff5c1 }
+        53% { transform: scaleY(1.06); fill: #ff7646 }
+        77% { transform: scaleY(.92); fill: #d92049 }
+      }
+      @keyframes si_koenigsegg_snap {
+        0%, 100% { transform: none }
+        24% { transform: scale(1.15,.7) }
+        49% { transform: scale(.88,1.12) rotate(-6deg) }
+        73% { transform: scale(1.06,.95) rotate(4deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_koenigsegg_field">
+      <path d="M5.02 8.23C7.04 7.39 10.33 6.84 12 6.84S16.96 7.39 18.98 8.23C18.46 13.64 15.58 18.94 12.35 21.27Q12 21.54 11.65 21.27C8.42 18.94 5.54 13.64 5.02 8.23Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_koenigsegg_body">
+    <g>
+      <path fill="#304865" d="M12 1.5C13.36 1.5 17.52 3.57 19.06 4.88Q20.16 5.8 20.02 7.52C19.65 13.59 16.66 19.57 12.92 22.18Q12 22.82 11.08 22.18C7.34 19.57 4.35 13.59 3.98 7.52Q3.84 5.8 4.94 4.88C6.48 3.57 10.64 1.5 12 1.5Z"/>
+      <path fill="#37dfb1" d="M4.91 7.32Q4.84 6.25 5.6 5.6C7.16 4.3 10.96 2.46 12 2.46S16.84 4.3 18.4 5.6Q19.16 6.25 19.09 7.32C16.7 6.4 13.76 6.03 12 6.03S7.3 6.4 4.91 7.32Z"/>
+      <g class="si_koenigsegg_mark">
+        <g>
+          <path fill="none" stroke="#213b56" stroke-width=".65" stroke-linecap="round" d="M12 3.33V5.21M10.27 3.64C11.03 3.23 11.88 3.65 11.88 4.27S11.03 5.31 10.27 4.9M13.73 3.64C12.97 3.23 12.12 3.65 12.12 4.27S12.97 5.31 13.73 4.9"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_koenigsegg_field)" fill="#ef3046">
+        <path fill="#ffcd38" d="M4 6H20V22H4Z"/>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:7.51px;--si_koenigsegg_delay:420ms">
+          <g><path d="M12 6.49 15 7.51 12 8.34 9 7.51Z"/></g>
+        </g>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:9.42px;--si_koenigsegg_delay:360ms">
+          <g><path d="M12 8.34 16.48 9.42 12 10.5 7.52 9.42ZM7.52 9.42 4 8.56V10.28ZM16.48 9.42 20 8.56V10.28Z"/></g>
+        </g>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:11.58px;--si_koenigsegg_delay:300ms">
+          <g><path d="M12 10.5 16.12 11.58 12 12.66 7.88 11.58ZM7.88 11.58 4 10.56V12.6ZM16.12 11.58 20 10.56V12.6Z"/></g>
+        </g>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:13.74px;--si_koenigsegg_delay:240ms">
+          <g><path d="M12 12.66 15.58 13.74 12 14.82 8.42 13.74ZM8.42 13.74 5 12.71V14.77ZM15.58 13.74 19 12.71V14.77Z"/></g>
+        </g>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:15.9px;--si_koenigsegg_delay:180ms">
+          <g><path d="M12 14.82 14.88 15.9 12 16.98 9.12 15.9ZM9.12 15.9 6 14.73V17.07ZM14.88 15.9 18 14.73V17.07Z"/></g>
+        </g>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:18.06px;--si_koenigsegg_delay:120ms">
+          <g><path d="M12 16.98 14.14 18.06 12 19.14 9.86 18.06ZM9.86 18.06 7.6 16.92V19.2ZM14.14 18.06 16.4 16.92V19.2Z"/></g>
+        </g>
+        <g class="si_koenigsegg_row" style="--si_koenigsegg_y:20.17px;--si_koenigsegg_delay:60ms">
+          <g><path d="M12 19.14 13.79 20.17 12 21.82 10.21 20.17Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
