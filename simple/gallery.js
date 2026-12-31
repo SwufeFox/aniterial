@@ -1497,5 +1497,6 @@ const simpleIcons = {
 "si_inoreader":{"title":"Inoreader","slug":"inoreader","hex":"1875F3","source":"https://www.inoreader.com/brand-portal","guidelines":"https://www.inoreader.com/brand-portal","group":5,"jelly":"Play"},
 "si_inquirer":{"title":"Inquirer","slug":"inquirer","hex":"F0DB4F","source":"https://github.com/SBoudrias/Inquirer.js/blob/c73953e9f8d7f5cc91f07b80ddcef67d09ba380e/assets/inquirer_readme.svg","group":3,"jelly":"Warning"},
 "si_insomnia":{"title":"Insomnia","slug":"insomnia","hex":"4000BF","source":"https://insomnia.rest","group":6,"jelly":"Moon"},
-"si_inspire":{"title":"INSPIRE","slug":"inspire","hex":"00E5FF","source":"https://inspirehep.net","group":5,"jelly":"Monitor"}
+"si_inspire":{"title":"INSPIRE","slug":"inspire","hex":"00E5FF","source":"https://inspirehep.net","group":5,"jelly":"Monitor"},
+"si_insta360":{"title":"Insta360","slug":"insta360","hex":"FFEE00","source":"https://www.insta360.com/press/logo","guidelines":"https://www.insta360.com/press/logo","group":3,"jelly":"Camera"}
 }
