@@ -1313,5 +1313,6 @@ const simpleIcons = {
 "si_gsap":{"title":"GSAP","slug":"gsap","hex":"0AE448","source":"https://gsap.com/brand/","guidelines":"https://gsap.com/brand/","aliases":{"aka":["GreenSock Animation Platform"]},"group":4,"jelly":"Repost"},
 "si_gsk":{"title":"GSK","slug":"gsk","hex":"F36633","source":"https://www.gskbrandhub.com","aliases":{"aka":["GlaxoSmithKline"]},"group":2,"jelly":"Flame"},
 "si_gsma":{"title":"GSMA","slug":"gsma","hex":"DC002B","source":"https://www.gsma.com","group":1,"jelly":"Voice"},
-"si_gsmarenadotcom":{"title":"GSMArena.com","slug":"gsmarenadotcom","hex":"D50000","source":"https://www.gsmarena.com","group":1,"jelly":"Stop"}
+"si_gsmarenadotcom":{"title":"GSMArena.com","slug":"gsmarenadotcom","hex":"D50000","source":"https://www.gsmarena.com","group":1,"jelly":"Stop"},
+"si_gstreamer":{"title":"GStreamer","slug":"gstreamer","hex":"FF3131","source":"https://gstreamer.freedesktop.org/artwork","group":1,"jelly":"Music"}
 }
