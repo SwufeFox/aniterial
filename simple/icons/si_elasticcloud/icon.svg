@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_elasticcloud" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_elasticcloud_sky, .si_elasticcloud_sky > g { transform-origin: 6.5px 13.2px }
+    .si_elasticcloud_fold, .si_elasticcloud_fold > g { transform-origin: 5.5px 12px }
+    .si_elasticcloud_base, .si_elasticcloud_base > g { transform-origin: 6.3px 17.2px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_elasticcloud_sky, svg.si_elasticcloud:hover .si_elasticcloud_sky > g {
+        animation: si_elasticcloud_open 750ms cubic-bezier(.4,0,.25,1)
+      }
+      .si_elasticcloud_base, svg.si_elasticcloud:hover .si_elasticcloud_base > g {
+        animation: si_elasticcloud_lift 760ms cubic-bezier(.4,0,.25,1)
+      }
+      .si_elasticcloud_fold, svg.si_elasticcloud:hover .si_elasticcloud_fold > g {
+        animation: si_elasticcloud_roll 800ms cubic-bezier(.4,0,.25,1)
+      }
+      svg.si_elasticcloud:hover .si_elasticcloud_load { transform: none !important }
+    }
+    @keyframes si_elasticcloud_open {
+      0%,100% { transform: none }
+      18% { transform: rotate(7deg) scale(1.025,.87) }
+      46% { transform: translateY(-.38px) rotate(-9.5deg) scale(.97,.91) }
+      69% { transform: rotate(2.8deg) scale(1.016,.964) }
+      86% { transform: rotate(-1.2deg) scale(.998,1.01) }
+    }
+    @keyframes si_elasticcloud_lift {
+      0%,6%,100% { transform: none }
+      23% { transform: rotate(-6deg) scale(1.025,.92) }
+      52% { transform: rotate(10deg) scale(.95,.88) }
+      73% { transform: rotate(-3deg) scale(1.015,1.03) }
+      89% { transform: rotate(1.2deg) scale(.99,.98) }
+    }
+    @keyframes si_elasticcloud_roll {
+      0%,10%,100% { transform: none }
+      26% { transform: translateY(1.35px) rotate(9deg) }
+      54% { transform: translateY(-1.85px) rotate(-13deg) }
+      75% { transform: translateY(.58px) rotate(4deg) }
+      89% { transform: translateY(-.2px) rotate(-1deg) }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_elasticcloud_crown">
+      <path d="M2.45 12C2.45 6.2 7.15 1.5 12.95 1.5C16.31 1.5 19.3 3.08 21.23 5.53C21.76 6.2 21.61 6.91 20.98 7.42C20.18 8.07 19.2 8.62 18.18 8.96C17.16 9.3 16.36 9.1 15.45 8.48C14.73 7.99 13.88 7.69 12.95 7.69C10.54 7.69 8.56 9.6 8.56 12C8.56 12.47 8.63 12.83 8.73 13.19C8.83 13.54 8.71 13.75 8.36 13.87C6.89 14.38 5.51 15.25 4.4 16.3C3.99 16.69 3.57 16.6 3.35 16.12C2.77 14.86 2.45 13.47 2.45 12Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_elasticcloud_sky si_elasticcloud_load">
+    <g>
+      <g clip-path="url(#si_elasticcloud_crown)">
+        <path fill="#43B3FA" d="M1 1H23V18H1Z"/>
+        <g class="si_elasticcloud_fold si_elasticcloud_load">
+          <g>
+            <path fill="#5148B9" d="M1 16.1C1.35 11.91 4.56 7.49 7.63 7.49C10 7.49 10.49 10.34 12.73 13.3L14 15V23H-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_elasticcloud_base si_elasticcloud_load">
+    <g>
+      <path fill="#00BFA9" d="M5.28 19.15C4.86 18.67 4.94 18.19 5.45 17.74C6.44 16.87 7.67 16.11 8.98 15.66C9.69 15.41 10.35 15.47 11 15.83C12.34 16.58 14.03 16.49 15.45 15.52C16.36 14.9 17.16 14.7 18.18 15.04C19.2 15.38 20.18 15.93 20.98 16.58C21.61 17.09 21.76 17.8 21.23 18.47C19.3 20.92 16.31 22.5 12.95 22.5C9.92 22.5 7.2 21.23 5.28 19.15Z"/>
+    </g>
+  </g>
+</svg>
