@@ -1577,5 +1577,6 @@ const simpleIcons = {
 "si_jsr":{"title":"JSR","slug":"jsr","hex":"F7DF1E","source":"https://github.com/jsr-io/jsr/blob/98c4448c64b1dddd1fc7cc54af961284f4262e82/frontend/static/logo.svg","group":3,"jelly":"Board"},
 "si_jss":{"title":"JSS","slug":"jss","hex":"F7DF1E","source":"https://cssinjs.org","group":3,"jelly":"Bookmark"},
 "si_juce":{"title":"JUCE","slug":"juce","hex":"8DC63F","source":"https://juce.com","group":4,"jelly":"Settings"},
-"si_juejin":{"title":"Juejin","slug":"juejin","hex":"007FFF","source":"https://juejin.cn","group":5,"jelly":"Memory"}
+"si_juejin":{"title":"Juejin","slug":"juejin","hex":"007FFF","source":"https://juejin.cn","group":5,"jelly":"Memory"},
+"si_juke":{"title":"JUKE","slug":"juke","hex":"6CD74A","source":"https://juke.nl","group":4,"jelly":"Plan"}
 }
