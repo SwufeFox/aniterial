@@ -1356,5 +1356,6 @@ const simpleIcons = {
 "si_haveibeenpwned":{"title":"Have I Been Pwned","slug":"haveibeenpwned","hex":"030304","source":"https://github.com/HaveIBeenPwned/Branding/blob/d5a5d3c252a461c6c7e2ae60942fc80e50d2755d/Logos/Icon/Icon.svg","license":{"type":"BSD-3-Clause"},"aliases":{"aka":["HIBP"]},"group":8,"jelly":"Activity"},
 "si_havells":{"title":"Havells","slug":"havells","hex":"ED1C24","source":"https://havells.com","group":1,"jelly":"Stop"},
 "si_haxe":{"title":"Haxe","slug":"haxe","hex":"EA8220","source":"https://haxe.org/foundation/branding.html","guidelines":"https://haxe.org/foundation/branding.html","group":2,"jelly":"Flame"},
-"si_haystack":{"title":"Haystack","slug":"haystack","hex":"0EAF9C","source":"https://github.com/simple-icons/simple-icons/issues/12288#issuecomment-2567870921","group":5,"jelly":"Inbox"}
+"si_haystack":{"title":"Haystack","slug":"haystack","hex":"0EAF9C","source":"https://github.com/simple-icons/simple-icons/issues/12288#issuecomment-2567870921","group":5,"jelly":"Inbox"},
+"si_hbo":{"title":"HBO","slug":"hbo","hex":"000000","source":"https://www.hbo.com","group":8,"jelly":"Play"}
 }
