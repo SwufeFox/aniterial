@@ -1456,5 +1456,6 @@ const simpleIcons = {
 "si_icons8":{"title":"Icons8","slug":"icons8","hex":"1FB141","source":"https://icons8.com","group":4,"jelly":"Context"},
 "si_icq":{"title":"ICQ","slug":"icq","hex":"24FF00","source":"https://commons.wikimedia.org/wiki/File:ICQNewlogo.svg","group":4,"jelly":"Sprout"},
 "si_ieee":{"title":"IEEE","slug":"ieee","hex":"00629B","source":"https://brand-experience.ieee.org/templates-tools-resources/resources/master-brand-and-logos/","guidelines":"https://brand-experience.ieee.org/guidelines/brand-identity/","group":5,"jelly":"Knowledge"},
-"si_ifixit":{"title":"iFixit","slug":"ifixit","hex":"0071CE","source":"https://www.ifixit.com","guidelines":"https://www.ifixit.com/Info/Media","group":5,"jelly":"Connect"}
+"si_ifixit":{"title":"iFixit","slug":"ifixit","hex":"0071CE","source":"https://www.ifixit.com","guidelines":"https://www.ifixit.com/Info/Media","group":5,"jelly":"Connect"},
+"si_ifood":{"title":"iFood","slug":"ifood","hex":"EA1D2C","source":"https://ifood.com.br","group":1,"jelly":"Like"}
 }

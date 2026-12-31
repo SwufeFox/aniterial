@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ifood" width="128" height="128" viewBox="0 0 24 24" fill="#fa213d">
+  <style>
+    @keyframes si_ifood_deliver {
+      0%,94%,100% { transform:none }
+      19% { transform:translate(-.3px,.5px) rotate(11deg) scale(.61,.84) }
+      34% { transform:translate(.65px,1.35px) rotate(4deg) scale(.81,.79) }
+      53% { transform:translate(.32px,.72px) rotate(-4deg) scale(1.1,1.07) }
+      69% { transform:translate(-.1px,.05px) rotate(1.5deg) scale(.96,.95) }
+      83% { transform:rotate(-.6deg) scale(1.015,1.02) }
+    }
+    @keyframes si_ifood_lift {
+      0%,100% { transform:none }
+      15% { transform:translate(-.2px,.18px) scale(1.04,.82) }
+      40% { transform:translate(.08px,-1.27px) scale(.92,1.08) }
+      63% { transform:translate(0,.2px) scale(1.035,.9) }
+      81% { transform:translate(0,-.24px) scale(.99,1.025) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_ifood_arrow { transform-origin:1.6px 14px; --si_ifood_play:si_ifood_deliver .8s }
+      .si_ifood_one { transform-origin:7px 11.8px; --si_ifood_play:si_ifood_lift .64s }
+      .si_ifood_two { transform-origin:17.7px 11.8px; --si_ifood_play:si_ifood_lift .64s .16s }
+      .si_ifood_auto > g { transform-origin:inherit }
+      .si_ifood_auto, svg.si_ifood:hover .si_ifood_auto > g {
+        animation:var(--si_ifood_play) cubic-bezier(.35,0,.3,1)
+      }
+      svg.si_ifood:hover .si_ifood_auto { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_ifood_auto si_ifood_one">
+    <g>
+      <g id="si_ifood_oval">
+        <path d="M2.35 9.05C2.35 6.26 5.07 2.95 8.27 2.95C10.4 2.95 11.62 4.16 11.62 5.78C11.62 8.58 8.89 11.8 5.68 11.8C3.58 11.8 2.35 10.68 2.35 9.05Z"/>
+        <path fill="#cf1240" d="M2.35 9.05C2.35 8.77 2.38 8.48 2.43 8.19C2.58 9.47 3.94 10.18 5.59 10.18C7.71 10.18 10.26 8.66 11.48 6.86C10.89 9.34 8.43 11.8 5.68 11.8C3.58 11.8 2.35 10.68 2.35 9.05Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_ifood_auto si_ifood_two">
+    <g>
+      <use href="#si_ifood_oval" x="10.75"/>
+    </g>
+  </g>
+  <g class="si_ifood_auto si_ifood_arrow">
+    <g>
+      <path d="M1.55 14.38C1.45 14.04 1.86 13.9 2.05 14.18C3.65 16.78 6.32 18.32 9.25 18.32C12.01 18.32 14.78 17.17 16.43 15.78L14.98 14.69Q14.33 14.02 15.23 14.02H19.55Q20.32 14.02 20.15 14.81L19.04 20.11Q18.79 21.05 18.29 20.17L17.64 18.69C15.39 20.32 12.79 21.05 9.85 21.05C5.78 21.05 2.6 18.37 1.55 14.38Z"/>
+      <path fill="#cf1240" d="M1.55 14.38C3.27 17.83 6.27 19.5 9.77 19.5C13.12 19.5 16.65 18.39 19.86 16.2L19.04 20.11Q18.79 21.05 18.29 20.17L17.64 18.69C15.39 20.32 12.79 21.05 9.85 21.05C5.78 21.05 2.6 18.37 1.55 14.38Z"/>
+    </g>
+  </g>
+</svg>
