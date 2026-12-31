@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hp" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="HP">
+  <style>
+    .si_hp_disc,.si_hp_rim { transform-origin:12px 12px }
+    @keyframes si_hp_press {
+      0% { transform:scale(.86,.94) }
+      16% { transform:scale(1.055,.82) }
+      38% { transform:scale(.955,1.06) }
+      62% { transform:scale(1.025,.97) }
+      82% { transform:scale(.994,1.007) }
+      100% { transform:none }
+    }
+    @keyframes si_hp_print {
+      from { clip-path:inset(0 0 100% 0) }
+      to { clip-path:inset(0) }
+    }
+    @keyframes si_hp_swing {
+      0%,20% { transform:rotate(-68deg) }
+      62% { transform:rotate(16deg) }
+      83% { transform:rotate(-5deg) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_hp_start.si_hp_disc,svg.si_hp:hover .si_hp_again.si_hp_disc {
+        animation:si_hp_press 730ms ease-in-out
+      }
+      .si_hp_start.si_hp_rim,svg.si_hp:hover .si_hp_again.si_hp_rim {
+        animation:si_hp_swing 800ms ease-in-out
+      }
+      .si_hp_start.si_hp_h,svg.si_hp:hover .si_hp_again.si_hp_h {
+        animation:si_hp_print 460ms cubic-bezier(.42,0,.44,1) 30ms backwards
+      }
+      .si_hp_start.si_hp_p,svg.si_hp:hover .si_hp_again.si_hp_p {
+        animation:si_hp_print 460ms cubic-bezier(.42,0,.44,1) 156ms backwards
+      }
+      svg.si_hp:hover .si_hp_start { transform:none!important;clip-path:none!important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_hp_round"><circle cx="12" cy="12" r="10.5"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hp_start si_hp_disc">
+    <g class="si_hp_again si_hp_disc">
+      <g clip-path="url(#si_hp_round)">
+        <path fill="#279BF8" d="M0 0H24V24H0Z"/>
+        <g class="si_hp_start si_hp_rim">
+          <g class="si_hp_again si_hp_rim">
+            <path fill="#0583DA" d="M22.6 10.6C22.1 16.05 16.6 21.7 10.7 22.6V24H24V10.6Z"/>
+          </g>
+        </g>
+        <g class="si_hp_start si_hp_h">
+          <g class="si_hp_again si_hp_h">
+            <path fill="#fff" d="M9.81 0H12.03L9.34 7.4H11.24C12.39 7.4 12.93 8.22 12.55 9.28L10.04 16.19Q9.9 16.6 9.46 16.6H8.24Q7.72 16.6 7.89 16.12L10.43 9.12Q10.53 8.84 10.24 8.84H9.04Q8.82 8.84 8.74 9.06L6.15 16.19Q6.01 16.6 5.57 16.6H4.35Q3.83 16.6 4 16.12Z"/>
+          </g>
+        </g>
+        <g class="si_hp_start si_hp_p">
+          <g class="si_hp_again si_hp_p">
+            <path fill="#fff" fill-rule="evenodd" d="M15.39 7.4H19.13C20.32 7.4 20.79 8.25 20.42 9.28L18.23 15.31Q17.76 16.6 16.47 16.6H13.97Q13.75 16.6 13.67 16.82L11.06 24H8.84L14.72 7.83Q14.88 7.4 15.39 7.4ZM16.82 8.84Q16.57 8.84 16.49 9.07L14.39 14.86Q14.28 15.16 14.57 15.16H15.76Q16 15.16 16.09 14.91L18.19 9.12Q18.29 8.84 18 8.84Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1415,5 +1415,6 @@ const simpleIcons = {
 "si_hotjar":{"title":"Hotjar","slug":"hotjar","hex":"FF3C00","source":"https://www.hotjar.com","group":2,"jelly":"Flame"},
 "si_hotwire":{"title":"Hotwire","slug":"hotwire","hex":"FFE801","source":"https://hotwired.dev","group":3,"jelly":"Bolt"},
 "si_houdini":{"title":"Houdini","slug":"houdini","hex":"FF4713","source":"https://www.sidefx.com/products/houdini/","group":1,"jelly":"Undo"},
-"si_houzz":{"title":"Houzz","slug":"houzz","hex":"4DBC15","source":"https://www.houzz.com/logoGuidelines","guidelines":"https://www.houzz.com/logoGuidelines","group":4,"jelly":"Sprout"}
+"si_houzz":{"title":"Houzz","slug":"houzz","hex":"4DBC15","source":"https://www.houzz.com/logoGuidelines","guidelines":"https://www.houzz.com/logoGuidelines","group":4,"jelly":"Sprout"},
+"si_hp":{"title":"HP","slug":"hp","hex":"0096D6","source":"https://brandcentral.hp.com/us/en/elements/hp-logo.html","guidelines":"https://brandcentral.hp.com/us/en/elements/hp-logo.html","group":5,"jelly":"Send"}
 }
