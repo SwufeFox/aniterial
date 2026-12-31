@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_julia">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_julia_red { --si_julia_move: si_julia_skip; transform-origin: 6.4px 16.8px }
+      .si_julia_violet { --si_julia_move: si_julia_drop; transform-origin: 17.6px 16.8px }
+      .si_julia_green { --si_julia_move: si_julia_spring; transform-origin: 12px 7px }
+      svg.si_julia > g, svg.si_julia:hover > g > g {
+        animation: var(--si_julia_move) .8s cubic-bezier(.36,0,.32,1)
+      }
+      svg.si_julia:hover > g { transform: none !important }
+      svg.si_julia > g > g { transform-origin: inherit }
+      @keyframes si_julia_skip {
+        0% { transform: translate(-2.6px,-10.4px) scale(.58) rotate(-42deg) }
+        9% { transform: translate(-2.6px,-11.8px) scale(.6,.56) rotate(-42deg); animation-timing-function: ease-in }
+        24% { transform: translate(-1.6px,-3.2px) scale(.76,1.11) rotate(-23deg); animation-timing-function: linear }
+        30% { transform: translate(-.1px,1.2px) scale(1.13,.74) rotate(9deg); animation-timing-function: ease-out }
+        44% { transform: translate(-.9px,-2.35px) scale(.88,.94) rotate(-13deg); animation-timing-function: ease-in }
+        56% { transform: translate(-.1px,.46px) scale(1.07,.9) rotate(6deg) }
+        65% { transform: translate(-.12px,-.44px) scale(.98,1.03) rotate(-3deg) }
+        74%,100% { transform: none }
+      }
+      @keyframes si_julia_drop {
+        0%,11% { transform: translate(2.6px,-10.4px) scale(.58) rotate(48deg) }
+        22% { transform: translate(2.6px,-11.8px) scale(.59,.68) rotate(43deg); animation-timing-function: ease-in }
+        37% { transform: translate(1.35px,-2.9px) scale(.8,1.11) rotate(20deg); animation-timing-function: linear }
+        44% { transform: translate(.05px,1.28px) scale(1.14,.73) rotate(-12deg); animation-timing-function: ease-out }
+        57% { transform: translate(.8px,-1.4px) scale(.9,.94) rotate(12deg); animation-timing-function: ease-in }
+        68% { transform: translate(.1px,.43px) scale(1.06,.91) rotate(-5deg) }
+        77% { transform: translate(.08px,-.21px) scale(.98,1.02) rotate(2deg) }
+        86%,100% { transform: none }
+      }
+      @keyframes si_julia_spring {
+        0% { transform: translateY(-.6px) scale(.58) rotate(28deg) }
+        12% { transform: scale(.69,.49) rotate(24deg) }
+        30% { transform: translateY(-2px) scale(.78) rotate(-9deg) }
+        44% { transform: translateY(-2.4px) scale(.76,.78) rotate(-21deg); animation-timing-function: ease-in }
+        54% { transform: translateY(-1px) scale(.83,1.05) rotate(-11deg); animation-timing-function: linear }
+        62% { transform: translateY(.35px) scale(1.13,.8) rotate(9deg) }
+        75% { transform: translateY(-.8px) scale(.93,1.1) rotate(-5deg); animation-timing-function: ease-in }
+        85% { transform: translateY(.23px) scale(1.05,.95) rotate(3deg) }
+        93% { transform: translateY(-.11px) scale(.99,1.01) rotate(-1deg) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_julia_green">
+    <g>
+      <circle cx="12" cy="7" r="4.7" fill="#47b425"/>
+      <path fill="#a7e57b" d="M10.4 10.44C13 10.55 15.27 8.71 15.7 6.27Q15.78 5.9 15.92 6.3C16.68 9.37 13.17 12.21 10.32 10.69Q9.93 10.44 10.4 10.44Z"/>
+    </g>
+  </g>
+  <g class="si_julia_red">
+    <g>
+      <circle cx="6.4" cy="16.8" r="4.7" fill="#f44340"/>
+      <path fill="#ff9994" d="M4.8 20.24C7.4 20.35 9.67 18.51 10.1 16.07Q10.18 15.7 10.32 16.1C11.08 19.17 7.57 22.01 4.72 20.49Q4.33 20.24 4.8 20.24Z"/>
+    </g>
+  </g>
+  <g class="si_julia_violet">
+    <g>
+      <circle cx="17.6" cy="16.8" r="4.7" fill="#946cf0"/>
+      <path fill="#cbb0ff" d="M16 20.24C18.6 20.35 20.87 18.51 21.3 16.07Q21.38 15.7 21.52 16.1C22.28 19.17 18.77 22.01 15.92 20.49Q15.53 20.24 16 20.24Z"/>
+    </g>
+  </g>
+</svg>
