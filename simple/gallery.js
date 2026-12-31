@@ -1326,5 +1326,6 @@ const simpleIcons = {
 "si_gurobi":{"title":"Gurobi","slug":"gurobi","hex":"EE3524","source":"https://cdn.gurobi.com/wp-content/uploads/2021/02/Gurobi-Optimization_Corporate-Brochure.pdf","group":1,"jelly":"Tag"},
 "si_gusto":{"title":"Gusto","slug":"gusto","hex":"F45D48","source":"https://gusto.com","group":1,"jelly":"Group"},
 "si_gutenberg":{"title":"Gutenberg","slug":"gutenberg","hex":"000000","source":"https://github.com/WordPress/gutenberg/blob/7829913ae117dfb561d14c600eea7b281afd6556/docs/final-g-wapuu-black.svg","group":8,"jelly":"Knowledge"},
-"si_handm":{"title":"H&M","slug":"handm","hex":"E50010","source":"https://www2.hm.com/en_gb/index.html","group":1,"jelly":"Music"}
+"si_handm":{"title":"H&M","slug":"handm","hex":"E50010","source":"https://www2.hm.com/en_gb/index.html","group":1,"jelly":"Music"},
+"si_h2database":{"title":"H2 Database","slug":"h2database","hex":"09476B","source":"https://github.com/h2database/h2database/blob/4472d76fc6a77cb079a8a0c24d80dc05dade56e1/h2/src/docsrc/images/h2_v2_3_7.svg","group":5,"jelly":"Database"}
 }
