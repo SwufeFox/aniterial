@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kagi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kagi_scan, .si_kagi_scan > g { transform-origin: 12px 9.3px }
+      .si_kagi_hook, .si_kagi_hook > g { transform-origin: 8px 12.7px }
+      .si_kagi_flick, .si_kagi_flick > g { transform-origin: 14.7px 5.3px }
+      .si_kagi_scan, svg.si_kagi:hover .si_kagi_scan > g { animation: si_kagi_search .76s cubic-bezier(.42,0,.22,1) }
+      .si_kagi_hook, svg.si_kagi:hover .si_kagi_hook > g { animation: si_kagi_trail .8s ease-in-out }
+      .si_kagi_flick, svg.si_kagi:hover .si_kagi_flick > g { animation: si_kagi_spring .8s ease-in-out }
+      svg.si_kagi:hover :is(.si_kagi_scan,.si_kagi_hook,.si_kagi_flick) { transform: none !important }
+      @keyframes si_kagi_search {
+        0%,100% { transform: none }
+        20% { transform: translate(-2.8px,.7px) rotate(-5deg) scale(.94,.87) }
+        46% { transform: translate(2.55px,-.22px) rotate(3deg) scale(1.05,.94) }
+        67% { transform: translate(-.35px,0) rotate(-1deg) scale(1.12,1.04) }
+        84% { transform: translate(.12px,.22px) scale(.97,.96) }
+      }
+      @keyframes si_kagi_trail {
+        0%,98%,100% { transform: none }
+        16% { transform: rotate(-2deg) scaleX(1.14) }
+        41% { transform: rotate(3deg) scaleX(.8) }
+        61% { transform: rotate(-2deg) scaleX(1.095) }
+        78% { transform: rotate(1deg) scaleX(.95) }
+        90% { transform: scaleX(1.02) }
+      }
+      @keyframes si_kagi_spring {
+        0%,100% { transform: none }
+        23% { transform: rotate(28deg) }
+        45% { transform: rotate(-14deg) }
+        64% { transform: rotate(21deg) }
+        79% { transform: rotate(-8deg) }
+        91% { transform: rotate(4deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kagi_scan">
+    <g fill="none" stroke-linecap="round">
+      <g class="si_kagi_hook">
+        <g>
+          <path stroke="#F1770C" stroke-width="3.1" d="M8 12.7C6.58 13.66 5.8 14.8 5.8 16.14C5.8 18.08 7.09 19.07 9.1 19.07L14.04 18.89C16.34 18.8 17.45 19.25 18.08 20.91"/>
+        </g>
+      </g>
+      <g class="si_kagi_flick">
+        <g>
+          <path stroke="#FF8A0A" stroke-width="2.85" d="M14.7 5.3Q15.61 2.97 18 2.97"/>
+        </g>
+      </g>
+      <path stroke="#FFB91C" stroke-width="3.2" d="M12 4.75a4.55 4.55 0 1 1 0 9.1a4.55 4.55 0 1 1 0-9.1Z"/>
+    </g>
+  </g>
+</svg>

@@ -1587,5 +1587,6 @@ const simpleIcons = {
 "si_justgiving":{"title":"JustGiving","slug":"justgiving","hex":"AD29B6","source":"https://justgiving.com","group":7,"jelly":"Retry"},
 "si_k3s":{"title":"K3s","slug":"k3s","hex":"FFC61C","source":"https://k3s.io","group":3,"jelly":"Plus"},
 "si_k6":{"title":"k6","slug":"k6","hex":"7D64FF","source":"https://commons.wikimedia.org/wiki/File:K6-logo.svg","aliases":{"aka":["Grafana k6"]},"group":5,"jelly":"Rocket"},
-"si_kaggle":{"title":"Kaggle","slug":"kaggle","hex":"20BEFF","source":"https://www.kaggle.com/brand-guidelines","guidelines":"https://www.kaggle.com/brand-guidelines","group":5,"jelly":"Sort"}
+"si_kaggle":{"title":"Kaggle","slug":"kaggle","hex":"20BEFF","source":"https://www.kaggle.com/brand-guidelines","guidelines":"https://www.kaggle.com/brand-guidelines","group":5,"jelly":"Sort"},
+"si_kagi":{"title":"Kagi","slug":"kagi","hex":"FFB319","source":"https://kagi.com","group":2,"jelly":"Key"}
 }
