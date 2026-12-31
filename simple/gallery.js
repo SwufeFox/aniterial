@@ -1648,5 +1648,6 @@ const simpleIcons = {
 "si_knexdotjs":{"title":"Knex.js","slug":"knexdotjs","hex":"D26B38","source":"https://github.com/knex/documentation/blob/a9c4ce47dbc6001bb1c6aa0649bb668edc78fea7/src/public/knex-logo.png","group":2,"jelly":"Settings"},
 "si_knime":{"title":"KNIME","slug":"knime","hex":"FDD800","source":"https://www.knime.com","group":3,"jelly":"Warning"},
 "si_knip":{"title":"Knip","slug":"knip","hex":"F56E0F","source":"https://knip.dev","group":2,"jelly":"Tools"},
-"si_knowledgebase":{"title":"KnowledgeBase","slug":"knowledgebase","hex":"9146FF","source":"https://www.knowledgebase.com/design","guidelines":"https://www.knowledgebase.com/design","group":6,"jelly":"Knowledge"}
+"si_knowledgebase":{"title":"KnowledgeBase","slug":"knowledgebase","hex":"9146FF","source":"https://www.knowledgebase.com/design","guidelines":"https://www.knowledgebase.com/design","group":6,"jelly":"Knowledge"},
+"si_known":{"title":"Known","slug":"known","hex":"333333","source":"https://github.com/idno/known/tree/22c4935b57a61d94d2508651128b4f828f864989/gfx/logos","group":8,"jelly":"Stop"}
 }
