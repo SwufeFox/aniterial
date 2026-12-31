@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_interbase" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_interbase_disk { transform-origin: 12px 12px; --si_interbase_move: si_interbase_pulse }
+      .si_interbase_bird { transform-origin: 11.5px 12.5px; --si_interbase_move: si_interbase_hover }
+      .si_interbase_wing { transform-origin: 11.5px 12.5px; --si_interbase_move: si_interbase_beat }
+      .si_interbase_far { transform-origin: 11.5px 12.5px; --si_interbase_move: si_interbase_sweep }
+      .si_interbase_tail { transform-origin: 11.9px 14.6px; --si_interbase_move: si_interbase_flick }
+      .si_interbase_auto, svg.si_interbase:hover .si_interbase_replay {
+        animation: var(--si_interbase_move) .8s cubic-bezier(.42,0,.28,1);
+      }
+      svg.si_interbase:hover .si_interbase_auto { transform: none !important }
+      @keyframes si_interbase_pulse {
+        0%,75%,100% { transform: scale(1) }
+        12% { transform: scale(1.028,.955) }
+        33% { transform: scale(.986,1.032) }
+        51% { transform: scale(1.012,.988) }
+      }
+      @keyframes si_interbase_hover {
+        0%,96%,100% { transform: translate(0,0) }
+        11% { transform: translate(.08px,.55px) scale(1.02,.94) }
+        30% { transform: translate(-.22px,-.52px) }
+        43% { transform: translate(-.24px,-.2px) }
+        55% { transform: translate(-.09px,-.67px) }
+        67% { transform: translate(.12px,-.08px) }
+        77% { transform: translate(.06px,-.32px) }
+        88% { transform: translate(0,.12px) }
+      }
+      @keyframes si_interbase_beat {
+        0%,95%,100% { transform: rotate(0) }
+        9%,31%,53% { transform: rotate(36deg) scale(.87,.65) }
+        20%,42%,64% { transform: rotate(-7deg) scale(.96,.94) }
+        74% { transform: rotate(21deg) scale(.95,.8) }
+        84% { transform: rotate(-4deg) }
+      }
+      @keyframes si_interbase_sweep {
+        0%,96%,100% { transform: rotate(0) }
+        9%,31%,53% { transform: rotate(32deg) scale(.88,.87) }
+        20%,42%,64% { transform: rotate(-6deg) scale(.98,.97) }
+        74% { transform: rotate(17deg) scale(.97,.91) }
+        84% { transform: rotate(-3deg) }
+      }
+      @keyframes si_interbase_flick {
+        0%,7%,100% { transform: rotate(0) }
+        20% { transform: rotate(-11deg) }
+        38% { transform: rotate(12deg) }
+        50% { transform: rotate(-6deg) }
+        63% { transform: rotate(9deg) }
+        76% { transform: rotate(-6deg) }
+        89% { transform: rotate(3deg) }
+      }
+    }
+  </style>
+  <g class="si_interbase_disk si_interbase_auto">
+    <g class="si_interbase_disk si_interbase_replay">
+      <circle cx="12" cy="12" r="10.5" fill="#f52b46"/>
+    </g>
+  </g>
+  <g class="si_interbase_bird si_interbase_auto" fill="#fff">
+    <g class="si_interbase_bird si_interbase_replay">
+      <g class="si_interbase_far si_interbase_auto">
+        <g class="si_interbase_far si_interbase_replay">
+          <path d="M11.95 8.32C12.31 7.08 13.71 5.28 14.89 4.85C15.65 4.57 16.14 5.17 15.8 5.88C15.58 6.34 15.2 6.63 14.69 6.93L12.26 8.54Q11.82 8.83 11.95 8.32Z"/>
+        </g>
+      </g>
+      <g class="si_interbase_tail si_interbase_auto">
+        <g class="si_interbase_tail si_interbase_replay">
+          <path d="M10.23 14.75L12.26 13.99C12.88 15.4 14.57 16.3 15.08 19.39C15.18 20.01 14.68 20.2 14.24 19.78L13.03 18.59C12.45 18.02 12.59 17.03 11.44 15.97Z"/>
+        </g>
+      </g>
+      <path d="M4.19 7.88C5.55 8.07 6.98 8.44 8.17 8.76C9.69 8.17 11.23 9.17 11.48 10.65C11.7 11.95 12.04 13.35 12.78 14.63C13.18 15.33 12.35 16.39 11.46 15.98C9.81 14.71 9.06 13.44 9.06 11.87C9.06 10.9 8.65 10.57 7.7 10.22L3.95 8.81C3.4 8.6 3.58 7.79 4.19 7.88Z"/>
+      <g class="si_interbase_wing si_interbase_auto">
+        <g class="si_interbase_wing si_interbase_replay">
+          <path d="M10.21 12.17C12.88 10.29 16.59 7.54 19 7.18C19.58 7.09 19.89 7.54 19.62 8.09C18.78 9.86 14.9 13.56 12.38 15.21C11.28 15.03 10.19 13.78 10.21 12.17Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
