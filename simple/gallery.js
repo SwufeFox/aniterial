@@ -1256,5 +1256,6 @@ const simpleIcons = {
 "si_googleclassroom":{"title":"Google Classroom","slug":"googleclassroom","hex":"0F9D58","source":"https://classroom.google.com","group":4,"jelly":"Invite"},
 "si_googlecloudcomposer":{"title":"Google Cloud Composer","slug":"googlecloudcomposer","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Table"},
 "si_googlecloudspanner":{"title":"Google Cloud Spanner","slug":"googlecloudspanner","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Tools"},
-"si_googlecloudstorage":{"title":"Google Cloud Storage","slug":"googlecloudstorage","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Database"}
+"si_googlecloudstorage":{"title":"Google Cloud Storage","slug":"googlecloudstorage","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Database"},
+"si_googlecolab":{"title":"Google Colab","slug":"googlecolab","hex":"F9AB00","source":"https://colab.research.google.com","group":2,"jelly":"Plus"}
 }
