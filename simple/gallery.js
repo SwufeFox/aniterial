@@ -1363,5 +1363,6 @@ const simpleIcons = {
 "si_hdfcbank":{"title":"HDFC Bank","slug":"hdfcbank","hex":"004B8D","source":"https://www.hdfcsales.com","aliases":{"aka":["HDB"]},"group":5,"jelly":"Group"},
 "si_headlessui":{"title":"Headless UI","slug":"headlessui","hex":"66E3FF","source":"https://headlessui.dev","group":5,"jelly":"Gem"},
 "si_headphonezone":{"title":"Headphone Zone","slug":"headphonezone","hex":"3C07FF","source":"https://www.headphonezone.in","group":5,"jelly":"Play"},
-"si_headspace":{"title":"Headspace","slug":"headspace","hex":"F47D31","source":"https://www.headspace.com/press-and-media","group":2,"jelly":"Flame"}
+"si_headspace":{"title":"Headspace","slug":"headspace","hex":"F47D31","source":"https://www.headspace.com/press-and-media","group":2,"jelly":"Flame"},
+"si_hearth":{"title":"Hearth","slug":"hearth","hex":"A33035","source":"https://www.gethearth.com","group":1,"jelly":"Checkpoint"}
 }

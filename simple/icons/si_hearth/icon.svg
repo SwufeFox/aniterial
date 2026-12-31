@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_hearth" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Hearth">
+  <style>
+    .si_hearth_top { --si_hearth_motion:si_hearth_lift; transform-origin:8.65px 9.25px }
+    .si_hearth_base { --si_hearth_motion:si_hearth_plant; transform-origin:8.65px 11.15px }
+    .si_hearth_arch { --si_hearth_motion:si_hearth_open; transform-origin:8.65px 11.15px }
+    .si_hearth_leg { --si_hearth_motion:si_hearth_drop; transform-origin:15.35px 14.81px }
+    .si_hearth_run > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_hearth_run, svg.si_hearth:hover .si_hearth_run > g {
+        animation:var(--si_hearth_motion) 800ms cubic-bezier(.32,.04,.24,1)
+      }
+      svg.si_hearth:hover .si_hearth_run { transform:none !important }
+    }
+    @keyframes si_hearth_plant {
+      0% { transform:skewY(-17deg) scaleY(.44) }
+      26% { transform:skewY(2.5deg) scaleY(1.08) }
+      44% { transform:skewY(-1.2deg) scaleY(.96) }
+      65%,100% { transform:none }
+    }
+    @keyframes si_hearth_lift {
+      0%,7% { transform:skewY(-19deg) scale(.84,.31) }
+      36% { transform:skewY(3.4deg) scale(.98,1.085) }
+      53% { transform:skewY(-2deg) scale(1.025,.96) }
+      72% { transform:skewY(.5deg) scaleY(1.016) }
+      88%,100% { transform:none }
+    }
+    @keyframes si_hearth_open {
+      0%,17% { transform:skewY(-12deg) scale(.38,.86) }
+      48% { transform:skewY(2deg) scale(1.058,.97) }
+      65% { transform:skewY(-1.5deg) scale(.975,1.02) }
+      79% { transform:skewY(.5deg) scaleX(1.008) }
+      94%,100% { transform:none }
+    }
+    @keyframes si_hearth_drop {
+      0%,35% { transform:skewY(-23.5deg) scaleY(.21) }
+      62% { transform:skewY(2.8deg) scaleY(1.09) }
+      77% { transform:skewY(-1.7deg) scaleY(.946) }
+      90% { transform:skewY(.6deg) scaleY(1.019) }
+      100% { transform:none }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#ff455a">
+    <g class="si_hearth_run si_hearth_arch">
+      <g>
+        <path fill="#d91e39" d="M7.82 11.61 14.66 7.83Q15.33 7.46 16 7.83L21.42 10.82Q21.98 11.13 21.98 11.81V12.2L15.35 15.86V15.38Q15.35 14.82 14.84 14.54L10.87 12.35Q10.4 12.09 9.93 12.35L7.82 13.51Z"/>
+        <g class="si_hearth_run si_hearth_leg">
+          <g>
+            <path d="M15.35 14.81 21.88 11.21Q22 11.42 22 11.81V18.55Q22 19.13 21.48 19.42L16.47 22.18C15.91 22.49 15.35 22.17 15.35 21.51Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_hearth_run si_hearth_base">
+      <g>
+        <path d="M2 15.37Q2 14.82 2.5 14.54L8.65 11.15V18.55Q8.65 19.13 8.13 19.42L3.12 22.18C2.56 22.49 2 22.17 2 21.51Z"/>
+      </g>
+    </g>
+    <g class="si_hearth_run si_hearth_top">
+      <g>
+        <path d="M2 5.65Q2 5.04 2.54 4.74L7.53 1.98C8.09 1.67 8.65 1.99 8.65 2.65V8.68Q8.65 9.25 8.13 9.54L3.08 12.33C2.5 12.65 2 12.35 2 11.68Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
