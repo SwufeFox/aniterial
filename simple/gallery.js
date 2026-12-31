@@ -1278,5 +1278,6 @@ const simpleIcons = {
 "si_googlepay":{"title":"Google Pay","slug":"googlepay","hex":"4285F4","source":"https://pay.google.com/intl/en_us/about/","group":5,"jelly":"Wallet"},
 "si_googlepubsub":{"title":"Google Pub/Sub","slug":"googlepubsub","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Share"},
 "si_googlescholar":{"title":"Google Scholar","slug":"googlescholar","hex":"4285F4","source":"https://commons.wikimedia.org/wiki/File:Google_Scholar_logo.svg","group":5,"jelly":"GraduationCap"},
-"si_googlesearchconsole":{"title":"Google Search Console","slug":"googlesearchconsole","hex":"458CF5","source":"https://search.google.com/search-console","group":5,"jelly":"Monitor"}
+"si_googlesearchconsole":{"title":"Google Search Console","slug":"googlesearchconsole","hex":"458CF5","source":"https://search.google.com/search-console","group":5,"jelly":"Monitor"},
+"si_googlestreetview":{"title":"Google Street View","slug":"googlestreetview","hex":"FEC111","source":"https://developers.google.com/streetview/ready/branding","guidelines":"https://developers.google.com/streetview/ready/branding","group":3,"jelly":"Medal"}
 }
