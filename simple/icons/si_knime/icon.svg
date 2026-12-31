@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_knime" width="128" height="128" viewBox="0 0 24 24">
+  <title>KNIME</title>
+  <style>
+    .si_knime_plate { transform-origin: 12px 20px }
+    .si_knime_core { transform-origin: 12px 14.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_knime_press {
+        0%, 100% { transform: none }
+        13% { transform: scale(1.05,.86) }
+        32% { transform: translateY(-.32px) scale(.95,1.066) }
+        52% { transform: scale(1.026,.956) }
+        72% { transform: scale(.99,1.018) }
+        87% { transform: scale(1.004,.994) }
+      }
+      @keyframes si_knime_route {
+        0% { stroke-dashoffset: 108; opacity: 0 }
+        4% { opacity: 1 }
+        34% { stroke-dashoffset: 72 }
+        68% { stroke-dashoffset: 36 }
+        100% { stroke-dashoffset: 2 }
+      }
+      @keyframes si_knime_process {
+        0%, 100% { transform: none }
+        15% { transform: rotate(-19deg) scale(.74,.83) }
+        34% { transform: rotate(6deg) scale(1.04,.98) }
+        54% { transform: rotate(-3deg) scale(.93) }
+        71% { transform: scale(.86,.94) }
+        82% { transform: scale(1.095,1.04) }
+        91% { transform: scale(.967,.984) }
+      }
+      .si_knime_plate { --si_knime_motion: si_knime_press 740ms ease-in-out }
+      .si_knime_route { --si_knime_motion: si_knime_route var(--si_knime_time) linear var(--si_knime_wait) backwards }
+      .si_knime_core { --si_knime_motion: si_knime_process 800ms ease-in-out }
+      .si_knime_play, svg.si_knime:hover .si_knime_again { animation: var(--si_knime_motion) }
+      svg.si_knime:hover .si_knime_play { transform: none !important; stroke-dashoffset: 2 !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_knime_plate si_knime_play" stroke="#292831" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_knime_plate si_knime_again">
+      <path id="si_knime_frame" d="M11.31 4.49Q12 3.3 12.69 4.49L20.78 18.5Q21.7 20.1 19.85 20.1H4.15Q2.3 20.1 3.22 18.5Z" fill="#FFD319" stroke="#FFD319" stroke-width="3.12"/>
+      <path d="M11.31 4.49Q12 3.3 12.69 4.49L20.78 18.5Q21.7 20.1 19.85 20.1H4.15Q2.3 20.1 3.22 18.5Z" fill="none" stroke-width=".84"/>
+      <g fill="none" stroke-width=".64" stroke-dasharray="106 120" stroke-dashoffset="2">
+        <g class="si_knime_route si_knime_play" style="--si_knime_time:492ms;--si_knime_wait:36ms">
+          <g class="si_knime_again">
+            <path id="si_knime_outer" pathLength="100" d="M4.12 20.09 11.1 4.88 20.78 18.53Z"/>
+            <use href="#si_knime_outer" stroke-dasharray=".1 106" stroke-width="1.46"/>
+          </g>
+        </g>
+        <g class="si_knime_route si_knime_play" style="--si_knime_time:466ms;--si_knime_wait:103ms">
+          <g class="si_knime_again">
+            <path id="si_knime_second" pathLength="100" d="M5.82 19.82 10.48 6.49 19.69 17.19Z"/>
+            <use href="#si_knime_second" stroke-dasharray=".1 106" stroke-width="1.39"/>
+          </g>
+        </g>
+        <g class="si_knime_route si_knime_play" style="--si_knime_time:443ms;--si_knime_wait:168ms">
+          <g class="si_knime_again">
+            <path id="si_knime_third" pathLength="100" d="M7.32 19.48 10.03 7.96 18.65 16.06Z"/>
+            <use href="#si_knime_third" stroke-dasharray=".1 106" stroke-width="1.33"/>
+          </g>
+        </g>
+        <g class="si_knime_route si_knime_play" style="--si_knime_time:408ms;--si_knime_wait:225ms">
+          <g class="si_knime_again">
+            <path id="si_knime_inner" pathLength="100" d="M8.69 19.01 9.74 9.38 17.56 15.1Z"/>
+            <use href="#si_knime_inner" stroke-dasharray=".1 106" stroke-width="1.27"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_knime_core si_knime_play">
+        <g class="si_knime_core si_knime_again">
+          <path d="M9.62 10.38 16.76 14.5 9.62 18.62Z" fill="#FFD319" stroke-width=".76"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
