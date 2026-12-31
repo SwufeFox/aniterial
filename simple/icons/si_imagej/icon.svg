@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_imagej" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_imagej_lens, .si_imagej_lens > g { transform-origin: 8.65px 13px }
+    .si_imagej_slide, .si_imagej_slide > g { transform-origin: 8.65px 15.15px }
+    .si_imagej_frame, .si_imagej_frame > g { transform-origin: 12.75px 17.3px }
+    @keyframes si_imagej_focus {
+      0%, 100% { transform: none }
+      19% { transform: translateY(-2.8px) scale(1.1,.8) }
+      34% { transform: translateY(-.28px) scale(.94,1.035) }
+      43% { transform: translateY(.08px) scale(1.11,.82) }
+      58% { transform: translateY(-.48px) scale(.96,1.02) }
+      73% { transform: scale(1.035,.955) }
+      87% { transform: translateY(-.08px) scale(.99,1.01) }
+    }
+    @keyframes si_imagej_scan {
+      0%, 6%, 100% { transform: none }
+      24% { transform: translateX(-3.6px) scaleX(.9) }
+      41% { transform: translateX(.83px) scaleX(1.04) }
+      56% { transform: translateX(-1.25px) }
+      72% { transform: translateX(.4px) }
+      86% { transform: translateX(-.18px) }
+    }
+    @keyframes si_imagej_flex {
+      0%, 23%, 100% { transform: none }
+      47% { transform: scale(1.055,.865) }
+      63% { transform: scale(.975,1.065) }
+      79% { transform: scale(1.012,.975) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_imagej_lens, svg.si_imagej:hover .si_imagej_lens > g { animation: si_imagej_focus 760ms ease-in-out }
+      .si_imagej_slide, svg.si_imagej:hover .si_imagej_slide > g { animation: si_imagej_scan 800ms ease-in-out }
+      .si_imagej_frame, svg.si_imagej:hover .si_imagej_frame > g { animation: si_imagej_flex 760ms ease-in-out }
+      svg.si_imagej:hover > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_imagej_frame">
+    <g>
+      <path fill="#10A5E5" d="M13.88 5.9H17.4Q18.9 5.9 18.9 7.4V16.6C18.9 20.08 16.23 22.5 12.7 22.5C9.6 22.5 7.15 20.71 6.65 18.29Q6.45 17.3 7.51 17.3H9.65Q10.36 17.3 10.72 17.98C11.08 18.68 11.78 19.02 12.67 19.02C14.05 19.02 14.9 18.09 14.9 16.65V9.9H13.88Q12.45 9.9 12.45 8.47V7.33Q12.45 5.9 13.88 5.9Z"/>
+    </g>
+  </g>
+  <g class="si_imagej_lens">
+    <g>
+      <path fill="#00C9D8" d="M8.25 1.5H9.05Q10.75 1.5 10.75 3.2V11.3Q10.75 13 9.05 13H8.25Q6.55 13 6.55 11.3V3.2Q6.55 1.5 8.25 1.5Z"/>
+    </g>
+  </g>
+  <g class="si_imagej_slide">
+    <g>
+      <path fill="#FFB400" d="M5.8 14.45H11.5a.7.7 0 0 1 0 1.4H5.8a.7.7 0 0 1 0-1.4Z"/>
+    </g>
+  </g>
+</svg>

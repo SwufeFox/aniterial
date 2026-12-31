@@ -1466,5 +1466,6 @@ const simpleIcons = {
 "si_iledefrancemobilites":{"title":"Île-de-France Mobilités","slug":"iledefrancemobilites","hex":"67B4E7","source":"https://www.iledefrance-mobilites.fr","group":5,"jelly":"Share"},
 "si_ilovepdf":{"title":"iLovePDF","slug":"ilovepdf","hex":"E5322D","source":"https://www.ilovepdf.com/press","aliases":{"dup":[{"title":"iLoveAPI","hex":"26AEBA","source":"https://www.iloveapi.com"},{"title":"iLoveIMG","hex":"4D90FE","source":"https://www.iloveimg.com/press"}]},"group":1,"jelly":"Like"},
 "si_imagetoolbox":{"title":"Image Toolbox","slug":"imagetoolbox","hex":"60EA78","source":"https://github.com/T8RIN/ImageToolbox/blob/d60ab01ea8e76235eee1b6ea5fe80d7cb34d9c50/fastlane/metadata/android/en-US/images/icon.svg","group":4,"jelly":"Image"},
-"si_imagedotsc":{"title":"Image.sc","slug":"imagedotsc","hex":"039CB2","source":"https://forum.image.sc","group":5,"jelly":"Camera"}
+"si_imagedotsc":{"title":"Image.sc","slug":"imagedotsc","hex":"039CB2","source":"https://forum.image.sc","group":5,"jelly":"Camera"},
+"si_imagej":{"title":"ImageJ","slug":"imagej","hex":"00D8E0","source":"https://github.com/imagej/imagej/blob/0667395bcac20e5d7a371ac9f468522c74367d59/logo/inkscape_image_logo_src.svg","group":5,"jelly":"Link"}
 }
