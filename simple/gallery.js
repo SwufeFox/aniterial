@@ -1336,5 +1336,6 @@ const simpleIcons = {
 "si_hackernoon":{"title":"Hacker Noon","slug":"hackernoon","hex":"00FE00","source":"https://sponsor.hackernoon.com/#brandasauthor","group":4,"jelly":"Activity"},
 "si_hackerearth":{"title":"HackerEarth","slug":"hackerearth","hex":"2C3454","source":"https://www.hackerearth.com/logo/","group":5,"jelly":"Terminal"},
 "si_hackerone":{"title":"HackerOne","slug":"hackerone","hex":"494649","source":"https://www.hackerone.com/branding","guidelines":"https://www.hackerone.com/branding/pages#logo_usage","group":8,"jelly":"Columns"},
-"si_hackerrank":{"title":"HackerRank","slug":"hackerrank","hex":"00EA64","source":"https://www.hackerrank.com/about-us/","group":4,"jelly":"Approval"}
+"si_hackerrank":{"title":"HackerRank","slug":"hackerrank","hex":"00EA64","source":"https://www.hackerrank.com/about-us/","group":4,"jelly":"Approval"},
+"si_hackmd":{"title":"HackMD","slug":"hackmd","hex":"453AFF","source":"https://hackmd.io/logo.svg","guidelines":"https://hackmd.io/s/press-kit","group":5,"jelly":"Model"}
 }

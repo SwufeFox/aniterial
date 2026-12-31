@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_hackmd">
+  <style>
+    @keyframes si_hackmd_slide {
+      0% { transform: translate(2.35px,3.15px) scale(.85,.82) }
+      24% { transform: translate(-.4px,-1px) scale(.98,1.04) }
+      38% { transform: translate(0,.9px) scale(1.065,.84) }
+      54% { transform: translate(0,-.45px) scale(.98,1.04) }
+      69% { transform: translate(0,.16px) scale(1.012,.975) }
+      85%,100% { transform: none }
+    }
+    @keyframes si_hackmd_land {
+      0% { transform: translate(-2.45px,-2.1px) scale(.87,.87) }
+      21% { transform: translate(-2.85px,-2.9px) scale(.95,.96) }
+      45% { transform: translate(.29px,.88px) scale(1.06,.84) }
+      62% { transform: translate(-.22px,-.75px) scale(.97,1.07) }
+      76% { transform: translate(.08px,.26px) scale(1.024,.96) }
+      87% { transform: translate(0,-.1px) scale(.996,1.013) }
+      95%,100% { transform: none }
+    }
+    @keyframes si_hackmd_press {
+      0%,36% { transform: none }
+      51% { transform: translateY(.82px) scale(.96,.9) }
+      68% { transform: translateY(-.23px) scale(1.01,1.04) }
+      82% { transform: translateY(.17px) scale(.995,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_hackmd_back { --si_hackmd_move: si_hackmd_slide }
+      .si_hackmd_front { --si_hackmd_move: si_hackmd_land }
+      .si_hackmd_top { --si_hackmd_move: si_hackmd_press }
+      .si_hackmd_auto, .si_hackmd_auto > g { transform-origin: 9.25px 8.6px }
+      .si_hackmd_top, .si_hackmd_top > g { transform-origin: 9.25px 6.5px }
+      .si_hackmd_auto, svg.si_hackmd:hover .si_hackmd_auto > g {
+        animation: var(--si_hackmd_move) .8s cubic-bezier(.34,0,.27,1);
+      }
+      svg.si_hackmd:hover .si_hackmd_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_hackmd_auto si_hackmd_back">
+    <g>
+      <path fill="#4934DD" d="M1.5 10.83 1.68 7.1Q1.73 5.99 2.74 5.47L7.92 2.76Q9.92 1.64 11.96 2.66L15.91 4.62Q16.97 5.14 16.98 6.25L17 10.05Q17.01 10.91 16.27 11.34L10.86 14.51Q8.63 15.8 6.42 14.5L2.2 12Q1.46 11.58 1.5 10.83Z"/>
+      <path fill="#997FFF" d="M3.44 6.26 8.27 3.75Q9.89 2.87 11.54 3.68L15.16 5.47C16.06 5.91 16.05 6.65 15.18 7.13L10.48 9.68Q8.63 10.66 6.82 9.71L3.44 7.96C2.51 7.47 2.5 6.75 3.44 6.26Z"/>
+    </g>
+  </g>
+  <g transform="translate(5.5 6.7)">
+    <g class="si_hackmd_auto si_hackmd_front">
+      <g>
+        <path fill="#5741F5" d="M1.5 10.83 1.68 7.1Q1.73 5.99 2.74 5.47L7.92 2.76Q9.92 1.64 11.96 2.66L15.91 4.62Q16.97 5.14 16.98 6.25L17 10.05Q17.01 10.91 16.27 11.34L10.86 14.51Q8.63 15.8 6.42 14.5L2.2 12Q1.46 11.58 1.5 10.83Z"/>
+        <g class="si_hackmd_auto si_hackmd_top">
+          <g>
+            <path fill="#B69AFF" d="M3.44 6.26 8.27 3.75Q9.89 2.87 11.54 3.68L15.16 5.47C16.06 5.91 16.05 6.65 15.18 7.13L10.48 9.68Q8.63 10.66 6.82 9.71L3.44 7.96C2.51 7.47 2.5 6.75 3.44 6.26Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
