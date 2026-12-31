@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gusto" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gusto_beat, .si_gusto_beat > g {
+        transform-origin: var(--si_gusto_x) 13.9px;
+      }
+      .si_gusto_beat, svg.si_gusto:hover .si_gusto_beat > g {
+        animation: si_gusto_bounce 540ms ease-in-out var(--si_gusto_delay);
+      }
+      .si_gusto_roll, .si_gusto_roll > g {
+        transform-origin: 20.6px 11.45px;
+      }
+      .si_gusto_roll, svg.si_gusto:hover .si_gusto_roll > g {
+        animation: si_gusto_turn 425ms cubic-bezier(.36,.03,.2,1) 350ms;
+      }
+      svg.si_gusto:hover .si_gusto_beat, svg.si_gusto:hover .si_gusto_roll {
+        transform: none !important;
+      }
+      @keyframes si_gusto_bounce {
+        0%, 100% { transform: none }
+        13% { transform: scale(1.04,.86) }
+        27% { transform: translateY(-1.05px) scale(.95,1.11) }
+        42% { transform: translateY(var(--si_gusto_jump)) rotate(var(--si_gusto_tilt)) }
+        63% { transform: scale(1.055,.87) }
+        78% { transform: translateY(-.46px) scale(.98,1.04) }
+        90% { transform: scale(1.01,.97) }
+      }
+      @keyframes si_gusto_turn {
+        0% { transform: rotate(0) }
+        78% { transform: rotate(375deg) }
+        100% { transform: rotate(360deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#F45647" stroke-width="1.14" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_gusto_beat" style="--si_gusto_x:3.42px;--si_gusto_delay:0ms;--si_gusto_jump:-1.9px;--si_gusto_tilt:-4.5deg">
+      <g>
+        <path stroke="#FA4161" d="M5.27 11.45V13.85C5.27 15 4.5 15.67 3.41 15.67C2.98 15.67 2.6 15.58 2.25 15.39"/>
+        <path d="M5.27 9.65V11.45M5.27 11.45A1.85 1.85 0 1 1 1.57 11.45A1.85 1.85 0 1 1 5.27 11.45Z"/>
+      </g>
+    </g>
+    <g class="si_gusto_beat" style="--si_gusto_x:8.53px;--si_gusto_delay:65ms;--si_gusto_jump:-2.18px;--si_gusto_tilt:-1.5deg">
+      <g stroke-width="1.08">
+        <path stroke="#FA4161" d="M7.33 11.75V11.93C7.33 12.85 7.79 13.34 8.53 13.34C9.27 13.34 9.73 12.85 9.73 11.93V11.75"/>
+        <path d="M7.33 9.62V11.92M9.73 9.62V11.92"/>
+      </g>
+    </g>
+    <g class="si_gusto_beat" style="--si_gusto_x:12.77px;--si_gusto_delay:130ms;--si_gusto_jump:-2.45px;--si_gusto_tilt:-.5deg">
+      <g stroke-width="1.02">
+        <path stroke="#FA4161" d="M12.77 11.43C13.28 11.68 13.71 11.85 13.71 12.46C13.71 13.4 12.61 13.74 11.83 12.98"/>
+        <path d="M13.63 9.86C13.05 9.29 11.88 9.48 11.88 10.4C11.88 10.94 12.28 11.19 12.77 11.43"/>
+      </g>
+    </g>
+    <g class="si_gusto_beat" style="--si_gusto_x:16.32px;--si_gusto_delay:195ms;--si_gusto_jump:-2.02px;--si_gusto_tilt:.5deg">
+      <g stroke-width="1.1">
+        <path stroke="#FA4161" d="M15.76 11.83V12.12C15.76 13.13 16.17 13.57 16.9 13.18"/>
+        <path d="M15.76 8.3V12.03M15.76 9.63H16.89"/>
+      </g>
+    </g>
+    <g class="si_gusto_beat" style="--si_gusto_x:20.6px;--si_gusto_delay:260ms;--si_gusto_jump:-2.85px;--si_gusto_tilt:0deg">
+      <g>
+        <g class="si_gusto_roll">
+          <g>
+            <path stroke="#FA4161" d="M18.75 11.45A1.85 1.85 0 0 0 22.45 11.45"/>
+            <path d="M18.85 12.05A1.85 1.85 0 1 1 22.35 12.05"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

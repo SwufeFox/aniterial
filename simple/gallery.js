@@ -1323,5 +1323,6 @@ const simpleIcons = {
 "si_gumroad":{"title":"Gumroad","slug":"gumroad","hex":"FF90E8","source":"https://gumroad.com","group":7,"jelly":"Like"},
 "si_gumtree":{"title":"Gumtree","slug":"gumtree","hex":"72EF36","source":"https://www.gumtree.com","group":4,"jelly":"Sprout"},
 "si_gunicorn":{"title":"Gunicorn","slug":"gunicorn","hex":"499848","source":"https://github.com/benoitc/gunicorn/blob/ff58e0c6da83d5520916bc4cc109a529258d76e1/docs/logo/gunicorn.svg","group":4,"jelly":"Activity"},
-"si_gurobi":{"title":"Gurobi","slug":"gurobi","hex":"EE3524","source":"https://cdn.gurobi.com/wp-content/uploads/2021/02/Gurobi-Optimization_Corporate-Brochure.pdf","group":1,"jelly":"Tag"}
+"si_gurobi":{"title":"Gurobi","slug":"gurobi","hex":"EE3524","source":"https://cdn.gurobi.com/wp-content/uploads/2021/02/Gurobi-Optimization_Corporate-Brochure.pdf","group":1,"jelly":"Tag"},
+"si_gusto":{"title":"Gusto","slug":"gusto","hex":"F45D48","source":"https://gusto.com","group":1,"jelly":"Group"}
 }
