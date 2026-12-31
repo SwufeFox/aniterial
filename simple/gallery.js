@@ -1055,5 +1055,6 @@ const simpleIcons = {
 "si_feedly":{"title":"Feedly","slug":"feedly","hex":"2BB24C","source":"https://blog.feedly.com","group":4,"jelly":"Plan"},
 "si_ferrari":{"title":"Ferrari","slug":"ferrari","hex":"D40000","source":"https://www.ferrari.com","group":1,"jelly":"Checkpoint"},
 "si_ferrarinv":{"title":"Ferrari N.V.","slug":"ferrarinv","hex":"EB2E2C","source":"https://corporate.ferrari.com","group":1,"jelly":"Voice"},
-"si_ferretdb":{"title":"FerretDB","slug":"ferretdb","hex":"042133","source":"https://github.com/FerretDB/FerretDB/blob/1176606075dfe52225ce0cd1bbd0cd06128f8599/website/static/img/logo.svg","group":5,"jelly":"Database"}
+"si_ferretdb":{"title":"FerretDB","slug":"ferretdb","hex":"042133","source":"https://github.com/FerretDB/FerretDB/blob/1176606075dfe52225ce0cd1bbd0cd06128f8599/website/static/img/logo.svg","group":5,"jelly":"Database"},
+"si_ffmpeg":{"title":"FFmpeg","slug":"ffmpeg","hex":"007808","source":"https://commons.wikimedia.org/wiki/File:FFmpeg_Logo_new.svg","group":4,"jelly":"Repost"}
 }

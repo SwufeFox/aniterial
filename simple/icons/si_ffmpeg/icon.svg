@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_ffmpeg">
+  <style>
+    .si_ffmpeg_reel { transform-origin: 12px 12px }
+    .si_ffmpeg_left { transform-origin: 1.65px 6.5px }
+    .si_ffmpeg_right { transform-origin: 22.35px 18.5px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ffmpeg_reel.si_ffmpeg_auto, svg.si_ffmpeg:hover .si_ffmpeg_reel.si_ffmpeg_again {
+        animation: si_ffmpeg_settle 740ms ease-in-out
+      }
+      .si_ffmpeg_left.si_ffmpeg_auto, svg.si_ffmpeg:hover .si_ffmpeg_left.si_ffmpeg_again {
+        animation: si_ffmpeg_unfold 570ms ease-in-out
+      }
+      .si_ffmpeg_right.si_ffmpeg_auto, svg.si_ffmpeg:hover .si_ffmpeg_right.si_ffmpeg_again {
+        animation: si_ffmpeg_unfold 590ms 210ms ease-in-out backwards
+      }
+      .si_ffmpeg_scan.si_ffmpeg_auto, svg.si_ffmpeg:hover .si_ffmpeg_scan.si_ffmpeg_again {
+        animation: si_ffmpeg_encode 610ms 60ms linear
+      }
+      svg.si_ffmpeg:hover .si_ffmpeg_auto { transform: none !important; stroke-dashoffset: 10 !important }
+    }
+    @keyframes si_ffmpeg_settle {
+      0% { transform: rotate(-5deg) scale(.97,.93) }
+      22% { transform: rotate(-2deg) scale(1.035,.9) }
+      48% { transform: rotate(2.7deg) scale(.965,1.04) }
+      74% { transform: rotate(-1deg) scale(1.012,.986) }
+      100% { transform: none }
+    }
+    @keyframes si_ffmpeg_unfold {
+      0%, 12% { transform: scale(.77) }
+      53% { transform: scale(1.015) }
+      74% { transform: scale(.957) }
+      100% { transform: none }
+    }
+    @keyframes si_ffmpeg_encode {
+      0% { stroke-dashoffset: 10 }
+      100% { stroke-dashoffset: -72 }
+    }
+  </style>
+  <defs>
+    <path id="si_ffmpeg_ribbon" d="M1.65 8.42V5.86Q1.65 3.5 4.06 3.3L20.1 1.96C22.03 1.8 23.16 4.16 21.67 5.56L8.81 17.65L19.92 18.55Q22.35 18.75 22.35 16.48V19.73Q22.35 22.32 19.79 22.11L3.02 20.72C1.57 20.6 1.06 19.36 2.12 18.36L15.9 5.42L4.1 6.36Q1.65 6.56 1.65 8.42Z"/>
+    <clipPath id="si_ffmpeg_window">
+      <use href="#si_ffmpeg_ribbon"/>
+    </clipPath>
+  </defs>
+  <g class="si_ffmpeg_reel si_ffmpeg_auto">
+    <g class="si_ffmpeg_reel si_ffmpeg_again">
+      <g class="si_ffmpeg_left si_ffmpeg_auto">
+        <g class="si_ffmpeg_left si_ffmpeg_again">
+          <path fill="#007e55" d="M1.65 13.2V5.86Q1.65 4.8 3 4.8H4.6V11Z"/>
+          <path fill="#05a35e" d="M1.65 12.73L11.25 3.71L14.8 3.45V4.28L4.03 14.42C3.12 15.27 1.65 14.63 1.65 13.39Z"/>
+        </g>
+      </g>
+      <g class="si_ffmpeg_right si_ffmpeg_auto">
+        <g class="si_ffmpeg_right si_ffmpeg_again">
+          <path fill="#007e55" d="M22.35 10.65V19.73Q22.35 20.8 21 20.8H19.4V13Z"/>
+          <path fill="#05a35e" d="M22.35 11.08L12.78 20.1L8.7 19.98V19.83L19.93 9.25C20.84 8.39 22.35 9.03 22.35 10.33Z"/>
+        </g>
+      </g>
+      <use href="#si_ffmpeg_ribbon" fill="#19c87d"/>
+      <g clip-path="url(#si_ffmpeg_window)" fill="none" stroke="#58eea1" stroke-width="4.5" stroke-linejoin="round" stroke-dasharray="9 92" stroke-dashoffset="10">
+        <g class="si_ffmpeg_scan si_ffmpeg_auto">
+          <path class="si_ffmpeg_scan si_ffmpeg_again" d="M-2 5.3L20.3 3.6L3.3 19.5L26 20.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
