@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_flipboard">
+  <style>
+    .si_flipboard_cover {
+      --si_flipboard_motion: si_flipboard_press;
+      transform-origin: 12px 12px;
+    }
+    .si_flipboard_middle {
+      --si_flipboard_motion: si_flipboard_turn;
+      transform-origin: 10px 9.5px;
+    }
+    .si_flipboard_tip {
+      --si_flipboard_motion: si_flipboard_unfold;
+      transform-origin: 8px 13.5px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_flipboard_load, svg.si_flipboard:hover .si_flipboard_replay {
+        animation: var(--si_flipboard_motion) 800ms ease-in-out;
+      }
+      svg.si_flipboard:hover .si_flipboard_load {
+        transform: none !important;
+        fill: #fff !important;
+      }
+    }
+    @keyframes si_flipboard_press {
+      0%, 94%, 100% { transform: none }
+      13% { transform: translateY(.52px) scale(1.05,.92) }
+      36% { transform: translateY(-.66px) scale(.96,1.035) }
+      55% { transform: translateY(.32px) scale(1.028,.963) }
+      67% { transform: translateY(.55px) scale(1.052,.923) }
+      80% { transform: translateY(-.14px) scale(.985,1.017) }
+    }
+    @keyframes si_flipboard_turn {
+      0%, 13%, 77%, 100% { transform: none }
+      35% { transform: skewX(-6deg) scale(1.035,-.78) }
+      54% { transform: skewX(1.5deg) scale(1,1.09) }
+      65% { transform: scaleY(.965) }
+      0%, 15%, 53%, 100% { fill: #fff }
+      30%, 41% { fill: #ffbac7 }
+    }
+    @keyframes si_flipboard_unfold {
+      0%, 100% { transform: none }
+      18%, 43% { transform: skewX(-5deg) scale(1.04,-.8) }
+      67% { transform: skewX(2deg) scale(.98,1.14) }
+      79% { transform: scale(1.025,.92) }
+      90% { transform: scaleY(1.025) }
+      0%, 65%, 100% { fill: #fff }
+      15%, 50% { fill: #ffdae3 }
+    }
+  </style>
+  <g class="si_flipboard_cover si_flipboard_load" fill="#fff">
+    <g class="si_flipboard_cover si_flipboard_replay">
+      <rect x="1.75" y="2.65" width="20.5" height="19.6" rx="5.9" fill="#d8103c"/>
+      <rect x="1.75" y="1.75" width="20.5" height="19.6" rx="5.9" fill="#fa354e"/>
+      <path d="M6 10V6.75Q6 6 6.75 6H17.25Q18 6 18 6.75V9.25Q18 10 17.25 10Z"/>
+      <g class="si_flipboard_middle si_flipboard_load">
+        <g class="si_flipboard_middle si_flipboard_replay">
+          <path d="M6 9H14V13.25Q14 14 13.25 14H6Z"/>
+          <g class="si_flipboard_tip si_flipboard_load">
+            <g class="si_flipboard_tip si_flipboard_replay">
+              <path d="M6 13H10V17.25Q10 18 9.25 18H6.75Q6 18 6 17.25Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

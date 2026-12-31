@@ -1091,5 +1091,6 @@ const simpleIcons = {
 "si_flathub":{"title":"Flathub","slug":"flathub","hex":"000000","source":"https://flathub.org","group":8,"jelly":"Workspace"},
 "si_flatpak":{"title":"Flatpak","slug":"flatpak","hex":"4A90D9","source":"https://flatpak.org/press","guidelines":"https://flatpak.org/press","license":{"type":"CC-BY-3.0"},"group":5,"jelly":"Archive"},
 "si_flickr":{"title":"Flickr","slug":"flickr","hex":"0063DC","source":"https://www.flickr.com","group":5,"jelly":"More"},
-"si_flightaware":{"title":"Flightaware","slug":"flightaware","hex":"19315B","source":"https://flightaware.com/about/logo","group":5,"jelly":"Share"}
+"si_flightaware":{"title":"Flightaware","slug":"flightaware","hex":"19315B","source":"https://flightaware.com/about/logo","group":5,"jelly":"Share"},
+"si_flipboard":{"title":"Flipboard","slug":"flipboard","hex":"E12828","source":"https://about.flipboard.com/brand-guidelines","group":1,"jelly":"Group"}
 }
