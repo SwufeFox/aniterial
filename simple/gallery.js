@@ -1651,5 +1651,6 @@ const simpleIcons = {
 "si_knowledgebase":{"title":"KnowledgeBase","slug":"knowledgebase","hex":"9146FF","source":"https://www.knowledgebase.com/design","guidelines":"https://www.knowledgebase.com/design","group":6,"jelly":"Knowledge"},
 "si_known":{"title":"Known","slug":"known","hex":"333333","source":"https://github.com/idno/known/tree/22c4935b57a61d94d2508651128b4f828f864989/gfx/logos","group":8,"jelly":"Stop"},
 "si_kofi":{"title":"Ko-fi","slug":"kofi","hex":"FF6433","source":"https://more.ko-fi.com/brand-assets","guidelines":"https://more.ko-fi.com/brand-assets","group":2,"jelly":"Like"},
-"si_koa":{"title":"Koa","slug":"koa","hex":"33333D","source":"https://koajs.com","group":5,"jelly":"Branch"}
+"si_koa":{"title":"Koa","slug":"koa","hex":"33333D","source":"https://koajs.com","group":5,"jelly":"Branch"},
+"si_koc":{"title":"Koc","slug":"koc","hex":"F9423A","source":"https://www.koc.com.tr/en","group":1,"jelly":"Attach"}
 }

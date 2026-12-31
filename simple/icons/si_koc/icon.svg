@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_koc" width="128" height="128" viewBox="0 0 24 24" fill="none" role="img" aria-label="Koç">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_koc_bow, .si_koc_bow > g { transform-origin: 12px 12px }
+      .si_koc_return, .si_koc_return > g { transform-origin: 12px 11px }
+      .si_koc_bow, svg.si_koc:hover .si_koc_bow > g {
+        animation: si_koc_spring 750ms ease-in-out
+      }
+      .si_koc_arch, svg.si_koc:hover .si_koc_arch > g {
+        animation: si_koc_wind 610ms cubic-bezier(.36,0,.22,1)
+      }
+      .si_koc_return, svg.si_koc:hover .si_koc_return > g {
+        animation: si_koc_wind 545ms cubic-bezier(.36,0,.22,1) 115ms backwards,
+                   si_koc_recoil 800ms ease-in-out
+      }
+      svg.si_koc:hover .si_koc_bow, svg.si_koc:hover .si_koc_return {
+        transform: none !important
+      }
+      @keyframes si_koc_wind {
+        0%   { stroke-dasharray: 14 200; stroke-dashoffset: -43 }
+        100% { stroke-dasharray: 102 200; stroke-dashoffset: 1 }
+      }
+      @keyframes si_koc_spring {
+        0%   { transform: scale(.9,.97) }
+        17%  { transform: scale(.8,1.15) }
+        48%  { transform: scale(1.065,.91) }
+        70%  { transform: scale(.975,1.045) }
+        87%  { transform: scale(1.012,.984) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_koc_recoil {
+        0%, 14% { transform: scale(1,.64) }
+        39%  { transform: scale(1,1.16) }
+        60%  { transform: scale(1,.94) }
+        81%  { transform: scale(1,1.036) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_koc_bow" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_koc_return">
+        <g>
+          <path pathLength="100" stroke="#DF183A" stroke-width="1.44"
+            d="M7.45 12.67
+               C7.15 12.98 6.81 13.12 6.41 13.12
+               C5.65 13.12 5.1 12.53 5.1 11.74
+               C5.1 10.79 5.82 10.1 6.79 10.1
+               C8.87 10.1 9.48 11.87 10.03 13.82
+               C10.51 15.54 10.73 16.77 12 16.77
+               C13.27 16.77 13.49 15.54 13.97 13.82
+               C14.52 11.87 15.13 10.1 17.21 10.1
+               C18.18 10.1 18.9 10.79 18.9 11.74
+               C18.9 12.53 18.35 13.12 17.59 13.12
+               C17.19 13.12 16.85 12.98 16.55 12.67"/>
+        </g>
+      </g>
+      <g class="si_koc_arch">
+        <g>
+          <path pathLength="100" stroke="#FA4039" stroke-width="1.52"
+            d="M7.45 12.67
+               C7.79 14.48 6.93 16.06 5.35 16.06
+               C3.57 16.06 2.26 14.01 2.26 11.73
+               C2.26 9.23 4.16 7.27 6.66 7.27
+               C8.56 7.27 10.16 8.21 11.13 9.82
+               Q11.46 10.37 12 10.37
+               Q12.54 10.37 12.87 9.82
+               C13.84 8.21 15.44 7.27 17.34 7.27
+               C19.84 7.27 21.74 9.23 21.74 11.73
+               C21.74 14.01 20.43 16.06 18.65 16.06
+               C17.07 16.06 16.21 14.48 16.55 12.67"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
