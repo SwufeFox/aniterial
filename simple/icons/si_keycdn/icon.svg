@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_keycdn" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_keycdn_once, svg.si_keycdn:hover .si_keycdn_again {
+        animation: var(--si_keycdn_motion);
+        transform-origin: var(--si_keycdn_pivot,12px 12px);
+      }
+      svg.si_keycdn:hover .si_keycdn_once {
+        transform: none !important;
+        stroke-dashoffset: 6 !important;
+        color: inherit !important;
+      }
+      @keyframes si_keycdn_press {
+        0%,100% { transform: scale(1) }
+        18% { transform: scale(1.025,.84) }
+        38% { transform: scale(.93,1.025) }
+        62% { transform: scale(1.018,.964) }
+        82% { transform: scale(.99,1.01) }
+      }
+      @keyframes si_keycdn_turn {
+        0%,100% { transform: rotate(0deg) }
+        14% { transform: rotate(-17deg) }
+        36% { transform: rotate(41deg) }
+        63% { transform: rotate(-9deg) }
+        82% { transform: rotate(4deg) }
+      }
+      @keyframes si_keycdn_signal {
+        from { stroke-dashoffset: 6 }
+        to { stroke-dashoffset: -15 }
+      }
+      @keyframes si_keycdn_receive {
+        0%,100% { transform: scale(1) }
+        16% { transform: scale(.82,.91) }
+        39% { transform: scale(1.25); color: #55d8ff }
+        66% { transform: scale(.94,1.04) }
+        84% { transform: scale(1.045,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#198cf4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+    <path id="si_keycdn_north" d="M9.19 4.89A7.65 7.65 0 0 1 17.56 6.74L20.35 4.06"/>
+    <path id="si_keycdn_east" d="M19.1 9.16A7.65 7.65 0 0 1 17.22 17.59L18.94 19.44"/>
+    <path id="si_keycdn_south" d="M14.81 19.11A7.65 7.65 0 0 1 6.44 17.26L3.65 19.94"/>
+    <path id="si_keycdn_west" d="M4.9 14.84A7.65 7.65 0 0 1 6.78 6.41L5.06 4.56"/>
+    <path stroke="#0969ef" stroke-width="1.65" d="M17.56 6.74L20.35 4.06M6.44 17.26L3.65 19.94"/>
+    <g stroke="#55d8ff" stroke-dasharray="4.5 28" stroke-dashoffset="6">
+      <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_signal 180ms linear 72ms">
+        <use class="si_keycdn_again" href="#si_keycdn_north"/>
+      </g>
+      <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_signal 180ms linear 192ms">
+        <use class="si_keycdn_again" href="#si_keycdn_east"/>
+      </g>
+      <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_signal 180ms linear 312ms">
+        <use class="si_keycdn_again" href="#si_keycdn_south"/>
+      </g>
+      <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_signal 180ms linear 432ms">
+        <use class="si_keycdn_again" href="#si_keycdn_west"/>
+      </g>
+    </g>
+  </g>
+  <g color="#0859e3">
+    <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_receive 270ms ease-in-out 170ms;--si_keycdn_pivot:18.96px 5.4px">
+      <circle class="si_keycdn_again" cx="20.35" cy="4.06" r="2" fill="currentColor"/>
+    </g>
+    <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_receive 270ms ease-in-out 410ms;--si_keycdn_pivot:5.04px 18.6px">
+      <circle class="si_keycdn_again" cx="3.65" cy="19.94" r="2" fill="currentColor"/>
+    </g>
+  </g>
+  <g color="#2299ff">
+    <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_receive 270ms ease-in-out 290ms;--si_keycdn_pivot:17.7px 18.1px">
+      <circle class="si_keycdn_again" cx="18.94" cy="19.44" r="1.3" fill="currentColor"/>
+    </g>
+    <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_receive 270ms ease-in-out 530ms;--si_keycdn_pivot:6.3px 5.9px">
+      <circle class="si_keycdn_again" cx="5.06" cy="4.56" r="1.3" fill="currentColor"/>
+    </g>
+  </g>
+  <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_press 620ms ease-in-out">
+    <g class="si_keycdn_again">
+      <circle cx="12" cy="12" r="5.14" fill="#2299ff"/>
+      <g class="si_keycdn_once" style="--si_keycdn_motion:si_keycdn_turn 760ms ease-in-out">
+        <path class="si_keycdn_again" fill="#fff" d="M12 8.83a2.21 2.21 0 0 1 1 4.18l.36 1.6c.1.46-.15.73-.64.73h-1.44c-.49 0-.74-.27-.64-.73l.36-1.6a2.21 2.21 0 0 1 1-4.18Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
