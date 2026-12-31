@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_falco" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_falco_sweep {
+      0%,100% { stroke-dashoffset:0; stroke-width:1.44 }
+      26% { stroke-dashoffset:67; stroke-width:1.51 }
+      59% { stroke-dashoffset:-6; stroke-width:1.36 }
+      79% { stroke-dashoffset:6; stroke-width:1.46 }
+    }
+    @keyframes si_falco_dart {
+      0%,100% { transform:translate(0,0); stroke-dashoffset:0 }
+      20% { transform:translate(-.56px,.56px); stroke-dashoffset:29 }
+      49% { transform:translate(1.58px,-1.58px); stroke-dashoffset:11 }
+      73% { transform:translate(-.25px,.25px); stroke-dashoffset:0 }
+      89% { transform:translate(.08px,-.08px); stroke-dashoffset:0 }
+    }
+    @keyframes si_falco_tuck {
+      0%,100% { transform:translate(0,0) rotate(0deg) scale(1); stroke-dashoffset:0 }
+      26% { transform:translate(1.3px,-1.3px) rotate(-11deg) scale(.76); stroke-dashoffset:28 }
+      58% { transform:translate(0,0) rotate(0deg) scale(1.08); stroke-dashoffset:0 }
+      79% { transform:translate(.16px,-.16px) rotate(-2deg) scale(.97); stroke-dashoffset:0 }
+    }
+    .si_falco_load,.si_falco_replay { transform-origin:var(--si_falco_pivot,12px 12px) }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_falco_load,svg.si_falco:hover .si_falco_replay { animation:var(--si_falco_move) cubic-bezier(.37,0,.22,1) }
+      svg.si_falco:hover .si_falco_load { transform:none!important; stroke-dashoffset:0!important; stroke-width:1.44!important }
+    }
+  </style>
+  <g stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100 150" fill="none">
+    <g stroke="#0AA889">
+      <g class="si_falco_load" style="--si_falco_move:si_falco_sweep 590ms">
+        <g class="si_falco_replay"><path pathLength="106" d="M12.3 11.1 2.92 1.72"/></g>
+      </g>
+      <g class="si_falco_load" style="--si_falco_move:si_falco_sweep 590ms 65ms">
+        <g class="si_falco_replay"><path pathLength="106" d="M10.3 13.1 3.78 6.58"/></g>
+      </g>
+      <g class="si_falco_load" style="--si_falco_move:si_falco_sweep 590ms 130ms">
+        <g class="si_falco_replay"><path pathLength="106" d="M8.3 15.1 4.64 11.44"/></g>
+      </g>
+      <g class="si_falco_load" style="--si_falco_move:si_falco_tuck 620ms 180ms;--si_falco_pivot:19.4px 16px">
+        <g class="si_falco_replay">
+          <path pathLength="100" d="M19.4 16 16.28 19.12Q16 19.4 16.28 19.68L18.07 21.47Q18.35 21.75 18.76 21.75H19.4"/>
+        </g>
+      </g>
+    </g>
+    <g stroke="#008FD7">
+      <g class="si_falco_load" style="--si_falco_move:si_falco_dart 690ms;--si_falco_pivot:18.65px 8.75px">
+        <g class="si_falco_replay">
+          <path pathLength="100" d="M18.65 8.75 5.65 21.75"/>
+          <path fill="#008FD7" stroke="none" d="M18.14 8.24Q18.58 7.8 19.2 8.02Q20.1 8.33 21.16 9.14Q21.44 9.38 21.07 9.45L19.12 9.76Q18.74 9.82 18.46 10.1L17.84 9.35Z"/>
+        </g>
+      </g>
+      <g class="si_falco_load" style="--si_falco_move:si_falco_sweep 630ms 100ms">
+        <g class="si_falco_replay"><path pathLength="102" d="M9.65 21.75 19.442 11.958"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
