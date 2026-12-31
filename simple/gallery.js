@@ -1461,5 +1461,6 @@ const simpleIcons = {
 "si_ifttt":{"title":"IFTTT","slug":"ifttt","hex":"000000","source":"https://ifttt.com/discover/brand-guidelines","guidelines":"https://ifttt.com/discover/brand-guidelines","group":8,"jelly":"Columns"},
 "si_igdb":{"title":"IGDB","slug":"igdb","hex":"9147FF","source":"https://commons.wikimedia.org/wiki/File:IGDB_logo.svg","group":6,"jelly":"Prompt"},
 "si_ign":{"title":"IGN","slug":"ign","hex":"BF1313","source":"https://www.ign.com","group":1,"jelly":"Group"},
-"si_iheartradio":{"title":"iHeartRadio","slug":"iheartradio","hex":"C6002B","source":"https://brand.iheart.com/logo","guidelines":"https://brand.iheart.com/logo","group":1,"jelly":"Like"}
+"si_iheartradio":{"title":"iHeartRadio","slug":"iheartradio","hex":"C6002B","source":"https://brand.iheart.com/logo","guidelines":"https://brand.iheart.com/logo","group":1,"jelly":"Like"},
+"si_ikea":{"title":"IKEA","slug":"ikea","hex":"0058A3","source":"https://www.ikea.com","group":5,"jelly":"Archive"}
 }
