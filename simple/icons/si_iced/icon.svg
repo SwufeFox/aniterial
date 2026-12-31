@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_iced" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_iced_flight, .si_iced_flight > g { transform-origin: 7.36px 16.64px }
+      .si_iced_flight, svg.si_iced:hover .si_iced_flight > g { animation: si_iced_slide 740ms ease-in-out }
+      .si_iced_edges, svg.si_iced:hover .si_iced_edges > g { animation: si_iced_extend 650ms ease-in-out }
+      .si_iced_trail, svg.si_iced:hover .si_iced_trail > g {
+        animation: si_iced_streak 400ms ease-in-out var(--si_iced_delay) backwards;
+      }
+      svg.si_iced:hover .si_iced_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_iced_slide {
+        0%   { transform: translate(5.7px,-5.7px) scale(.78) }
+        15%  { transform: translate(6.65px,-6.65px) scale(.91,.76) }
+        41%  { transform: translate(-.48px,.48px) scale(1.045,.93) }
+        55%  { transform: translate(.32px,-.32px) scale(.97,1.026) }
+        76%  { transform: translate(-.1px,.1px) scale(1.009,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_iced_extend {
+        0%, 17% { stroke-dashoffset: 15 }
+        53%     { stroke-dashoffset: 0 }
+        72%     { stroke-dashoffset: 3.65 }
+        100%    { stroke-dashoffset: 0 }
+      }
+      @keyframes si_iced_streak {
+        0%   { opacity: 0; stroke-dashoffset: 11 }
+        12%  { opacity: 1 }
+        55%  { transform: translate(.55px,-.55px); stroke-dashoffset: 0 }
+        77%  { transform: none; stroke-dashoffset: 6.55 }
+        100% { transform: none; stroke-dashoffset: 0 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_iced_auto si_iced_flight" stroke="#4054ff" stroke-width="2.08">
+    <g>
+      <g class="si_iced_auto si_iced_edges" stroke-dasharray="15 24">
+        <g>
+          <path d="M2.48 11.75 10.45 3.78"/>
+          <path d="M10.36 13.64 15.26 8.74"/>
+          <path d="M12.25 21.52 21.15 12.62"/>
+        </g>
+      </g>
+      <path d="M2.48 11.75 10.36 13.64 12.25 21.52 4.37 19.63Z"/>
+    </g>
+  </g>
+  <g stroke="#249bff" stroke-width="1.94" stroke-dasharray="11 24">
+    <g class="si_iced_auto si_iced_trail" style="--si_iced_delay:320ms">
+      <g><path d="M9.56 9.55 16.62 2.49"/></g>
+    </g>
+    <g class="si_iced_auto si_iced_trail" style="--si_iced_delay:360ms">
+      <g><path d="M14.45 14.44 20.55 8.34"/></g>
+    </g>
+    <g class="si_iced_auto si_iced_trail" style="--si_iced_delay:400ms">
+      <g><path d="M17.95 6.05 21.51 2.49"/></g>
+    </g>
+  </g>
+</svg>

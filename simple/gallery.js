@@ -1442,5 +1442,6 @@ const simpleIcons = {
 "si_i3":{"title":"i3","slug":"i3","hex":"52C0FF","source":"https://github.com/i3/i3/blob/d6e2a38b5cdf200c0fb82fc4cf7fff7dbcdeb605/logo.svg","group":5,"jelly":"Attach"},
 "si_iata":{"title":"IATA","slug":"iata","hex":"004E81","source":"https://commons.wikimedia.org/wiki/File:IATAlogo.svg","group":5,"jelly":"Globe"},
 "si_ibeacon":{"title":"iBeacon","slug":"ibeacon","hex":"3D7EBB","source":"https://developer.apple.com/ibeacon/","group":5,"jelly":"Mic"},
-"si_iberia":{"title":"Iberia","slug":"iberia","hex":"D7192D","source":"https://iberia.com","group":1,"jelly":"Checkpoint"}
+"si_iberia":{"title":"Iberia","slug":"iberia","hex":"D7192D","source":"https://iberia.com","group":1,"jelly":"Checkpoint"},
+"si_iced":{"title":"Iced","slug":"iced","hex":"3645FF","source":"https://iced.rs","group":5,"jelly":"Gem"}
 }
