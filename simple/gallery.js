@@ -1309,5 +1309,6 @@ const simpleIcons = {
 "si_grocy":{"title":"Grocy","slug":"grocy","hex":"337AB7","source":"https://github.com/grocy/grocy/blob/9e1020b7f8994e2d3e3e890da64ceba9903b2fb2/public/img/icon.svg","group":5,"jelly":"Cart"},
 "si_groupme":{"title":"GroupMe","slug":"groupme","hex":"00AFF0","source":"https://groupme.com","group":5,"jelly":"Reply"},
 "si_groupon":{"title":"Groupon","slug":"groupon","hex":"53A318","source":"https://about.groupon.com/press/","guidelines":"https://about.groupon.com/press/","group":4,"jelly":"Approval"},
-"si_grunt":{"title":"Grunt","slug":"grunt","hex":"FAA918","source":"https://github.com/gruntjs/gruntjs.com/blob/70f43898d9ce8e6cc862ad72bf8a7aee5ca199a9/src/media/grunt-logo-no-wordmark.svg","guidelines":"https://github.com/gruntjs/grunt-docs/blob/main/Grunt-Brand-Guide.md","group":2,"jelly":"Settings"}
+"si_grunt":{"title":"Grunt","slug":"grunt","hex":"FAA918","source":"https://github.com/gruntjs/gruntjs.com/blob/70f43898d9ce8e6cc862ad72bf8a7aee5ca199a9/src/media/grunt-logo-no-wordmark.svg","guidelines":"https://github.com/gruntjs/grunt-docs/blob/main/Grunt-Brand-Guide.md","group":2,"jelly":"Settings"},
+"si_gsap":{"title":"GSAP","slug":"gsap","hex":"0AE448","source":"https://gsap.com/brand/","guidelines":"https://gsap.com/brand/","aliases":{"aka":["GreenSock Animation Platform"]},"group":4,"jelly":"Repost"}
 }
