@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_homarr" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Homarr">
+  <style>
+    .si_homarr_home {transform-origin:12px 22px; --si_homarr_play:si_homarr_build 720ms}
+    .si_homarr_roof {transform-origin:12px 10px; --si_homarr_play:si_homarr_land 720ms}
+    .si_homarr_column {transform-origin:8px 20px; --si_homarr_play:si_homarr_expand 490ms 170ms}
+    .si_homarr_upper {transform-origin:12.5px 12.8px; --si_homarr_play:si_homarr_add 455ms 270ms}
+    .si_homarr_lower {transform-origin:12.5px 18.2px; --si_homarr_play:si_homarr_add 445ms 355ms}
+    .si_homarr_auto > g {transform-origin:inherit}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_homarr_auto, svg.si_homarr:hover .si_homarr_auto > g {
+        animation:var(--si_homarr_play) cubic-bezier(.34,0,.22,1) backwards
+      }
+      svg.si_homarr:hover .si_homarr_auto {transform:none !important}
+    }
+    @keyframes si_homarr_build {
+      0% {transform:scale(.94,.79)}
+      15% {transform:scale(.98,.89)}
+      30% {transform:scale(1.042,.84)}
+      52% {transform:scale(.98,1.017)}
+      72% {transform:scale(1.009,.98)}
+      100% {transform:none}
+    }
+    @keyframes si_homarr_land {
+      0% {transform:translateY(-5.95px) scaleX(.78)}
+      15% {transform:translateY(-2.85px) scaleX(.94)}
+      30% {transform:translateY(.3px) scale(1.026,.925)}
+      52% {transform:translateY(-.38px) scaleX(.995)}
+      72% {transform:translateY(.12px) scale(1.008,.98)}
+      100% {transform:none}
+    }
+    @keyframes si_homarr_expand {
+      0% {transform:scale(.75,0)}
+      47% {transform:scale(.96,1.056)}
+      70% {transform:scale(1.025,.95)}
+      100% {transform:none}
+    }
+    @keyframes si_homarr_add {
+      0% {transform:scale(0,.68)}
+      49% {transform:scale(1.063,.94)}
+      73% {transform:scale(.955,1.045)}
+      100% {transform:none}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_homarr_auto si_homarr_home" fill="#fff">
+    <g>
+      <path fill="#fa5252" d="M3 11.15Q3 9.42 4.42 8.32L10.25 3.8Q12 2.45 13.75 3.8L19.58 8.32Q21 9.42 21 11.15V17.45C21 20.45 19.45 22 16.45 22H7.55C4.55 22 3 20.45 3 17.45Z"/>
+      <g class="si_homarr_auto si_homarr_roof">
+        <g>
+          <path fill="#da1038" d="M2.18 8.58L9.82 2.38C11.12 1.32 12.88 1.32 14.18 2.38L21.82 8.58C22.65 9.25 22.7 10.33 22.09 11.04C21.48 11.76 20.48 11.83 19.72 11.22L13.06 5.77Q12 4.9 10.94 5.77L4.28 11.22C3.52 11.83 2.52 11.76 1.91 11.04C1.3 10.33 1.35 9.25 2.18 8.58Z"/>
+        </g>
+      </g>
+      <g class="si_homarr_auto si_homarr_column">
+        <g><rect x="5.25" y="11" width="5.55" height="9" rx="1.55"/></g>
+      </g>
+      <g class="si_homarr_auto si_homarr_upper">
+        <g><rect x="12.5" y="11" width="6.25" height="3.65" rx="1.25"/></g>
+      </g>
+      <g class="si_homarr_auto si_homarr_lower">
+        <g><rect x="12.5" y="16.35" width="6.25" height="3.65" rx="1.25"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

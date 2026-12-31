@@ -1393,5 +1393,6 @@ const simpleIcons = {
 "si_hitachi":{"title":"Hitachi","slug":"hitachi","hex":"E60027","source":"https://commons.wikimedia.org/wiki/File:Hitachi_inspire_the_next-Logo.svg","group":1,"jelly":"Checkpoint"},
 "si_hive":{"title":"Hive","slug":"hive","hex":"FF7A00","source":"https://www.hivehome.com","group":2,"jelly":"Priority"},
 "si_hive_blockchain":{"title":"Hive","slug":"hive_blockchain","hex":"E31337","source":"https://hive.io/brand","group":1,"jelly":"Branch"},
-"si_hivemq":{"title":"HiveMQ","slug":"hivemq","hex":"FFC000","source":"https://www.hivemq.com","guidelines":"https://www.hivemq.com/company/hivemq-brand-resources","group":3,"jelly":"Coin"}
+"si_hivemq":{"title":"HiveMQ","slug":"hivemq","hex":"FFC000","source":"https://www.hivemq.com","guidelines":"https://www.hivemq.com/company/hivemq-brand-resources","group":3,"jelly":"Coin"},
+"si_homarr":{"title":"Homarr","slug":"homarr","hex":"FA5252","source":"https://github.com/ajnart/homarr/blob/2bf423132d9077d371d254e577fc57037a31ac4b/public/imgs/favicon/favicon.svg","group":1,"jelly":"Home"}
 }
