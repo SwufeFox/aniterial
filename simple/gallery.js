@@ -1427,5 +1427,6 @@ const simpleIcons = {
 "si_hubspot":{"title":"HubSpot","slug":"hubspot","hex":"FF7A59","source":"https://www.hubspot.com/style-guide","guidelines":"https://www.hubspot.com/style-guide","group":1,"jelly":"Branch"},
 "si_huggingface":{"title":"Hugging Face","slug":"huggingface","hex":"FFD21E","source":"https://huggingface.co/brand","guidelines":"https://huggingface.co/brand","group":3,"jelly":"Like"},
 "si_hugo":{"title":"Hugo","slug":"hugo","hex":"FF4088","source":"https://gohugo.io","group":7,"jelly":"Stop"},
-"si_humblebundle":{"title":"Humble Bundle","slug":"humblebundle","hex":"CC2929","source":"https://support.humblebundle.com/hc/en-us/articles/202742060-Bundle-Logos","group":1,"jelly":"Checkpoint"}
+"si_humblebundle":{"title":"Humble Bundle","slug":"humblebundle","hex":"CC2929","source":"https://support.humblebundle.com/hc/en-us/articles/202742060-Bundle-Logos","group":1,"jelly":"Checkpoint"},
+"si_humhub":{"title":"HumHub","slug":"humhub","hex":"1B8291","source":"https://github.com/humhub/documentation/blob/e7844d7373ddf351cc7603fe9b7449009fa7c3b0/static/img/logo.svg","group":5,"jelly":"Link"}
 }
