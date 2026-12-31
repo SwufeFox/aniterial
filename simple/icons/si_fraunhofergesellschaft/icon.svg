@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_fraunhofergesellschaft" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_fraunhofergesellschaft_spring {
+      0%,100% { transform: none }
+      15% { transform: translateY(.65px) scale(1.045,.87) }
+      42% { transform: translateY(-.28px) scale(.946,1.052) }
+      65% { transform: translateY(.17px) scale(1.025,.971) }
+      84% { transform: scale(.994,1.009) }
+    }
+    @keyframes si_fraunhofergesellschaft_sweep {
+      0% { transform: translate(-25px,var(--si_fraunhofergesellschaft_rise)) skewY(5deg) }
+      59% { transform: translate(.74px,-.32px) skewY(-1.8deg) }
+      80% { transform: translate(-.28px,.12px) skewY(.75deg) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fraunhofergesellschaft_tile {
+        transform-origin: 12px 12px;
+        --si_fraunhofergesellschaft_play: si_fraunhofergesellschaft_spring 740ms ease-in-out;
+      }
+      .si_fraunhofergesellschaft_ray {
+        transform-origin: 1.5px 12px;
+        --si_fraunhofergesellschaft_play: si_fraunhofergesellschaft_sweep 620ms cubic-bezier(.28,.05,.22,1) var(--si_fraunhofergesellschaft_delay) backwards;
+      }
+      .si_fraunhofergesellschaft_auto, svg.si_fraunhofergesellschaft:hover .si_fraunhofergesellschaft_replay {
+        animation: var(--si_fraunhofergesellschaft_play);
+      }
+      svg.si_fraunhofergesellschaft:hover .si_fraunhofergesellschaft_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fraunhofergesellschaft_square">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="2.65"/>
+    </clipPath>
+  </defs>
+  <g class="si_fraunhofergesellschaft_tile si_fraunhofergesellschaft_auto">
+    <g class="si_fraunhofergesellschaft_tile si_fraunhofergesellschaft_replay">
+      <g clip-path="url(#si_fraunhofergesellschaft_square)" fill="#fff">
+        <rect width="24" height="24" fill="#009B79"/>
+        <g class="si_fraunhofergesellschaft_ray si_fraunhofergesellschaft_auto" style="--si_fraunhofergesellschaft_rise:5.7px;--si_fraunhofergesellschaft_delay:16ms">
+          <g class="si_fraunhofergesellschaft_ray si_fraunhofergesellschaft_replay">
+            <path d="M0 7.2Q13 6.96 24 2.05Q24.6 1.8 24.6 2.44V4.97Q24.6 5.36 24 5.65Q12.5 10.3 0 12.3Z"/>
+            <path fill="#20C998" d="M0 8.55Q12.85 8 24.7 2.65V4.22Q12.5 9 0 10.65Z"/>
+          </g>
+        </g>
+        <g class="si_fraunhofergesellschaft_ray si_fraunhofergesellschaft_auto" style="--si_fraunhofergesellschaft_rise:10px;--si_fraunhofergesellschaft_delay:84ms">
+          <g class="si_fraunhofergesellschaft_ray si_fraunhofergesellschaft_replay">
+            <path d="M0 15.98Q12.4 12.47 24 7.1C25.1 6.59 25.08 8.28 24 8.86Q12.6 14.94 0 19.05Z"/>
+          </g>
+        </g>
+        <g class="si_fraunhofergesellschaft_ray si_fraunhofergesellschaft_auto" style="--si_fraunhofergesellschaft_rise:13px;--si_fraunhofergesellschaft_delay:180ms">
+          <g class="si_fraunhofergesellschaft_ray si_fraunhofergesellschaft_replay">
+            <path d="M0 21.36Q12 17.02 24 10.54Q24.6 10.21 24.6 10.85V13.98Q24.6 14.46 24 14.83Q12.5 22.27 0 27.63Z"/>
+            <path fill="#20C998" d="M0 22.98Q12 18.19 24.7 11.41V13.03Q12.5 20.3 0 25.7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
