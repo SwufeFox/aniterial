@@ -1258,5 +1258,6 @@ const simpleIcons = {
 "si_googlecloudspanner":{"title":"Google Cloud Spanner","slug":"googlecloudspanner","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Tools"},
 "si_googlecloudstorage":{"title":"Google Cloud Storage","slug":"googlecloudstorage","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Database"},
 "si_googlecolab":{"title":"Google Colab","slug":"googlecolab","hex":"F9AB00","source":"https://colab.research.google.com","group":2,"jelly":"Plus"},
-"si_googlecontaineroptimizedos":{"title":"Google Container Optimized OS","slug":"googlecontaineroptimizedos","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://cloud.google.com/terms/","group":5,"jelly":"Model"}
+"si_googlecontaineroptimizedos":{"title":"Google Container Optimized OS","slug":"googlecontaineroptimizedos","hex":"4285F4","source":"https://cloud.google.com/icons","guidelines":"https://cloud.google.com/terms/","group":5,"jelly":"Model"},
+"si_googledataflow":{"title":"Google Dataflow","slug":"googledataflow","hex":"AECBFA","source":"https://cloud.google.com/icons","guidelines":"https://about.google/brand-resource-center","group":5,"jelly":"Share"}
 }

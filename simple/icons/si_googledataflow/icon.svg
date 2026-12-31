@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_googledataflow" viewBox="0 0 24 24" width="128" height="128" fill="none">
+  <title>Google Dataflow</title>
+  <style>
+    .si_googledataflow_part, .si_googledataflow_part > g {
+      transform-origin: var(--si_googledataflow_pivot, 12px 12px);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_googledataflow_part, svg.si_googledataflow:hover .si_googledataflow_part > g {
+        animation: var(--si_googledataflow_motion) 800ms cubic-bezier(.37,0,.24,1);
+      }
+      svg.si_googledataflow:hover .si_googledataflow_part {
+        transform: none !important;
+        fill: inherit !important;
+        stroke-dashoffset: 6 !important;
+      }
+    }
+    @keyframes si_googledataflow_split {
+      0%, 63%, 100% { transform: none }
+      10% { transform: translateY(-.15px) scale(.89,1.025) }
+      28% { transform: translateY(-.43px) scale(1.14,.82) }
+      43% { transform: translateY(-.12px) scale(.96,1.025) }
+      53% { transform: scale(1.02,.98) }
+    }
+    @keyframes si_googledataflow_merge {
+      0%, 34%, 100% { transform: none }
+      52% { transform: translateY(.42px) scale(1.11,.82) }
+      70% { transform: translateY(.28px) scale(.89,1.055) }
+      84% { transform: translateY(.06px) scale(1.045,.957) }
+      93% { transform: scale(.988,1.01) }
+    }
+    @keyframes si_googledataflow_out {
+      0% { stroke-dashoffset: 6; animation-timing-function: linear }
+      39%, 100% { stroke-dashoffset: -14 }
+    }
+    @keyframes si_googledataflow_in {
+      0%, 46% { stroke-dashoffset: 6; animation-timing-function: linear }
+      88%, 100% { stroke-dashoffset: -14 }
+    }
+    @keyframes si_googledataflow_packet {
+      0%, 20%, 76%, 100% { transform: none; fill: #2094fa }
+      32% { transform: translateX(var(--si_googledataflow_reach)) scale(1.27,.84); fill: #0763e7 }
+      48% { transform: translateX(var(--si_googledataflow_return)) scale(1.46,.91); fill: #0763e7 }
+      61% { transform: translateX(var(--si_googledataflow_bounce)) scale(.86,1.08); fill: #2094fa }
+    }
+    @keyframes si_googledataflow_first {
+      0%, 11%, 55%, 100% { transform: none; fill: #2094fa }
+      24% { transform: translateY(-.77px) scale(1.33,.91); fill: #0763e7 }
+      36% { transform: translateY(.23px) scale(.93,1.18); fill: #0763e7 }
+      45% { transform: translateY(-.11px) scale(1.1,.93); fill: #2094fa }
+    }
+    @keyframes si_googledataflow_second {
+      0%, 29%, 76%, 100% { transform: none; fill: #2094fa }
+      39% { transform: translateY(.27px) scale(1.32,.86); fill: #0763e7 }
+      51% { transform: translateY(.9px) scale(.95,1.23); fill: #0763e7 }
+      64% { transform: translateY(-.24px) scale(1.14,.92); fill: #2094fa }
+    }
+  </style>
+  <defs>
+    <path id="si_googledataflow_upper" d="M9.1 2.3 17.85 7.24Q18.5 7.61 18.5 8.25V8.55M14.9 2.3 6.15 7.24Q5.5 7.61 5.5 8.25V8.55M12 3.94V6.35"/>
+    <path id="si_googledataflow_lower" d="M5.5 15.45V15.75Q5.5 16.39 6.15 16.76L14.9 21.7M18.5 15.45V15.75Q18.5 16.39 17.85 16.76L9.1 21.7M12 17.65V20.06"/>
+    <path id="si_googledataflow_join" fill="#0763e7" stroke="none" d="M12 2.9 13.83 3.94 12 4.98 10.17 3.94Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#2094fa" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_googledataflow_part" style="--si_googledataflow_pivot:12px 2.3px;--si_googledataflow_motion:si_googledataflow_split">
+      <g>
+        <use href="#si_googledataflow_upper"/>
+        <g class="si_googledataflow_part" style="--si_googledataflow_motion:si_googledataflow_out" stroke="#0763e7" stroke-dasharray="3.6 24" stroke-dashoffset="6">
+          <g><use href="#si_googledataflow_upper"/></g>
+        </g>
+        <use href="#si_googledataflow_join"/>
+      </g>
+    </g>
+    <g class="si_googledataflow_part" style="--si_googledataflow_pivot:12px 21.7px;--si_googledataflow_motion:si_googledataflow_merge">
+      <g>
+        <use href="#si_googledataflow_lower"/>
+        <g class="si_googledataflow_part" style="--si_googledataflow_motion:si_googledataflow_in" stroke="#0763e7" stroke-dasharray="3.6 24" stroke-dashoffset="6">
+          <g><use href="#si_googledataflow_lower"/></g>
+        </g>
+        <use href="#si_googledataflow_join" transform="translate(0 24) scale(1 -1)"/>
+      </g>
+    </g>
+  </g>
+  <g fill="#2094fa">
+    <g class="si_googledataflow_part" style="--si_googledataflow_pivot:12px 9.95px;--si_googledataflow_motion:si_googledataflow_first">
+      <g><circle cx="12" cy="9.95" r="1.14"/></g>
+    </g>
+    <g class="si_googledataflow_part" style="--si_googledataflow_pivot:5.5px 12px;--si_googledataflow_motion:si_googledataflow_packet;--si_googledataflow_reach:-1px;--si_googledataflow_return:1.62px;--si_googledataflow_bounce:-.45px">
+      <g><circle cx="5.5" cy="12" r="1.14"/></g>
+    </g>
+    <g class="si_googledataflow_part" style="--si_googledataflow_pivot:18.5px 12px;--si_googledataflow_motion:si_googledataflow_packet;--si_googledataflow_reach:1px;--si_googledataflow_return:-1.62px;--si_googledataflow_bounce:.45px">
+      <g><circle cx="18.5" cy="12" r="1.14"/></g>
+    </g>
+    <g class="si_googledataflow_part" style="--si_googledataflow_pivot:12px 14.05px;--si_googledataflow_motion:si_googledataflow_second">
+      <g><circle cx="12" cy="14.05" r="1.14"/></g>
+    </g>
+  </g>
+</svg>
