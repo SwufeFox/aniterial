@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_fedora">
+  <style>
+    .si_fedora_drop { transform-origin: 12px 12px }
+    .si_fedora_rim { transform-origin: 18px 18px }
+    .si_fedora_bar { transform-origin: 11.7px 12.35px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_fedora_drop.si_fedora_load, svg.si_fedora:hover .si_fedora_drop.si_fedora_replay {
+        animation: si_fedora_spring 740ms ease-in-out;
+      }
+      .si_fedora_rim.si_fedora_load, svg.si_fedora:hover .si_fedora_rim.si_fedora_replay {
+        animation: si_fedora_roll 800ms ease-in-out;
+      }
+      .si_fedora_pen.si_fedora_load, svg.si_fedora:hover .si_fedora_pen.si_fedora_replay {
+        animation: si_fedora_write 800ms linear;
+      }
+      .si_fedora_bar.si_fedora_load, svg.si_fedora:hover .si_fedora_bar.si_fedora_replay {
+        animation: si_fedora_cross 800ms ease-in-out;
+      }
+      svg.si_fedora:hover .si_fedora_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+    @keyframes si_fedora_spring {
+      0% { transform: translateY(1.8px) rotate(-5deg) scale(.86,.74) }
+      13% { transform: translateY(.85px) scale(1.05,.9) }
+      32% { transform: translateY(-.42px) scale(.966,1.04) }
+      51% { transform: translateY(.22px) scale(1.026,.975) }
+      72% { transform: translateY(-.11px) scale(.992,1.013) }
+      100% { transform: none }
+    }
+    @keyframes si_fedora_roll {
+      0%, 10% { transform: translate(1.2px,1.2px) }
+      37% { transform: translate(-.45px,-.45px) }
+      57% { transform: translate(.22px,.22px) }
+      78% { transform: translate(-.12px,-.12px) }
+      100% { transform: none }
+    }
+    @keyframes si_fedora_write {
+      0%, 6% { stroke-dashoffset: 106; opacity: 0 }
+      10% { stroke-dashoffset: 101; opacity: 1 }
+      40% { stroke-dashoffset: 54 }
+      51% { stroke-dashoffset: 32 }
+      72%, 100% { stroke-dashoffset: 0; opacity: 1 }
+    }
+    @keyframes si_fedora_cross {
+      0%, 65% { transform: scale(0,.7) }
+      79% { transform: scale(1.22,.91) }
+      90% { transform: scale(.91,1.05) }
+      100% { transform: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_fedora_shell">
+      <path d="M12 1.6a10.4 10.4 0 0 1 0 20.8H4a2.4 2.4 0 0 1-2.4-2.4v-8A10.4 10.4 0 0 1 12 1.6Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_fedora_drop si_fedora_load">
+    <g class="si_fedora_drop si_fedora_replay">
+      <g clip-path="url(#si_fedora_shell)">
+        <path fill="#1AA4EE" d="M0 0h24v24H0Z"/>
+        <g class="si_fedora_rim si_fedora_load">
+          <g class="si_fedora_rim si_fedora_replay">
+            <path fill="#0876E5" d="M4 22.7C14.2 22.7 22.2 16.1 22.2 6V1H25V25H4Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="2.06" stroke-linecap="round">
+        <g class="si_fedora_pen si_fedora_load">
+          <g class="si_fedora_pen si_fedora_replay">
+            <path pathLength="100" stroke-dasharray="105 155" d="M8.2 12.35a3.5 3.5 0 1 0 3.5 3.5v-7a2.8 2.8 0 0 1 5.6 0v.35"/>
+          </g>
+        </g>
+        <g class="si_fedora_bar si_fedora_load">
+          <g class="si_fedora_bar si_fedora_replay">
+            <path d="M11.7 12.35h2.85"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
