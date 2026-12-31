@@ -1345,5 +1345,6 @@ const simpleIcons = {
 "si_handshake_protocol":{"title":"Handshake","slug":"handshake_protocol","hex":"000000","source":"https://handshake.org","group":8,"jelly":"Workflow"},
 "si_happycow":{"title":"HappyCow","slug":"happycow","hex":"7C4EC4","source":"https://www.happycow.net/press-kits","group":6,"jelly":"Like"},
 "si_haproxy":{"title":"HAProxy","slug":"haproxy","hex":"169BD6","source":"https://github.com/simple-icons/simple-icons/pull/15025#issuecomment-5835041111","group":5,"jelly":"RunLog"},
-"si_harbor":{"title":"Harbor","slug":"harbor","hex":"60B932","source":"https://github.com/cncf/artwork/blob/ff2b2b5216e22f001ddd444ca580c484dd10302e/projects/harbor/icon/black/harbor-icon-black.svg","guidelines":"https://github.com/cncf/artwork/blob/ff2b2b5216e22f001ddd444ca580c484dd10302e/README.md","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":4,"jelly":"Status"}
+"si_harbor":{"title":"Harbor","slug":"harbor","hex":"60B932","source":"https://github.com/cncf/artwork/blob/ff2b2b5216e22f001ddd444ca580c484dd10302e/projects/harbor/icon/black/harbor-icon-black.svg","guidelines":"https://github.com/cncf/artwork/blob/ff2b2b5216e22f001ddd444ca580c484dd10302e/README.md","license":{"type":"custom","url":"https://www.linuxfoundation.org/legal/trademark-usage"},"group":4,"jelly":"Status"},
+"si_harmonyos":{"title":"HarmonyOS","slug":"harmonyos","hex":"000000","source":"https://www.harmonyos.com","aliases":{"aka":["HMOS"]},"group":8,"jelly":"More"}
 }
