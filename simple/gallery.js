@@ -1029,5 +1029,6 @@ const simpleIcons = {
 "si_facebooklive":{"title":"Facebook Live","slug":"facebooklive","hex":"ED4242","source":"https://en.facebookbrand.com","group":1,"jelly":"Play"},
 "si_faceit":{"title":"FACEIT","slug":"faceit","hex":"FF5500","source":"https://corporate.faceit.com/branding/","group":2,"jelly":"Priority"},
 "si_facepunch":{"title":"Facepunch","slug":"facepunch","hex":"EC1C24","source":"https://sbox.facepunch.com/news","group":1,"jelly":"Close"},
-"si_fairphone":{"title":"Fairphone","slug":"fairphone","hex":"4495D1","source":"https://www.fairphone.com","group":5,"jelly":"Smartphone"}
+"si_fairphone":{"title":"Fairphone","slug":"fairphone","hex":"4495D1","source":"https://www.fairphone.com","group":5,"jelly":"Smartphone"},
+"si_faker":{"title":"Faker","slug":"faker","hex":"779B2E","source":"https://github.com/faker-js/faker/blob/b4acc285d6e0323802926a8f9d3134ce06114a63/docs/public/favicon.svg","group":4,"jelly":"Sprout"}
 }
