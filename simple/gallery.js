@@ -1694,5 +1694,6 @@ const simpleIcons = {
 "si_laravelhorizon":{"title":"Laravel Horizon","slug":"laravelhorizon","hex":"405263","source":"https://github.com/laravel/horizon/blob/79ed572422d0ff789e9673a6dd9579026f14233a/public/img/horizon.svg","group":5,"jelly":"Status"},
 "si_laravelnova":{"title":"Laravel Nova","slug":"laravelnova","hex":"252D37","source":"https://nova.laravel.com","group":5,"jelly":"Retry"},
 "si_lastdotfm":{"title":"Last.fm","slug":"lastdotfm","hex":"D51007","source":"https://commons.wikimedia.org/wiki/File:Lastfm_logo.svg","group":1,"jelly":"Music"},
-"si_lastpass":{"title":"LastPass","slug":"lastpass","hex":"D32D27","source":"https://lastpass.com/press-room/","guidelines":"https://lastpass.com/press-room/","group":1,"jelly":"More"}
+"si_lastpass":{"title":"LastPass","slug":"lastpass","hex":"D32D27","source":"https://lastpass.com/press-room/","guidelines":"https://lastpass.com/press-room/","group":1,"jelly":"More"},
+"si_latex":{"title":"LaTeX","slug":"latex","hex":"008080","source":"https://github.com/latex3/branding/tree/9def6b5f6075567d62b67424e11dbe6d4d5245b4","group":5,"jelly":"Share"}
 }
