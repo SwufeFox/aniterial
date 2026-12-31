@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_gitlfs" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_gitlfs_drop {
+      0%   { transform: translateY(-4.25px) rotate(-6deg) scale(.63); animation-timing-function: ease-in }
+      35%  { transform: translateY(.1px) rotate(1deg) scale(.97,1.01) }
+      44%  { transform: translateY(2.65px) scale(1.085,.765) }
+      62%  { transform: translateY(-.48px) rotate(-1deg) scale(.95,1.014) }
+      78%  { transform: translateY(.55px) scale(1.03,.951) }
+      91%  { transform: translateY(-.11px) scale(.995,1.009) }
+      100% { transform: none }
+    }
+    @keyframes si_gitlfs_close {
+      0%   { transform: translate(1.8px,.65px) scaleX(.71) }
+      36%  { transform: translate(.31px,.32px) scaleX(.93) }
+      45%  { transform: translateY(.28px) }
+      63%  { transform: translate(.29px,.08px) scaleX(.988) }
+      83%,100% { transform: none }
+    }
+    @keyframes si_gitlfs_wrap {
+      0%,12% { transform: scaleY(.16) }
+      50%,100% { transform: none }
+    }
+    @keyframes si_gitlfs_fold {
+      0%,49% { transform: scaleY(0) }
+      68%    { transform: scaleY(1.21) }
+      81%    { transform: scaleY(.91) }
+      92%    { transform: scaleY(1.04) }
+      100%   { transform: none }
+    }
+    .si_gitlfs_box { transform-origin: 12px 12px }
+    .si_gitlfs_side { transform-origin: 12.64px 12.55px }
+    .si_gitlfs_roll, .si_gitlfs_tab { transform-origin: 0 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_gitlfs_auto.si_gitlfs_box, svg.si_gitlfs:hover .si_gitlfs_replay.si_gitlfs_box {
+        animation: si_gitlfs_drop 755ms ease-in-out
+      }
+      .si_gitlfs_auto.si_gitlfs_side, svg.si_gitlfs:hover .si_gitlfs_replay.si_gitlfs_side {
+        animation: si_gitlfs_close 755ms ease-in-out
+      }
+      .si_gitlfs_auto.si_gitlfs_roll, svg.si_gitlfs:hover .si_gitlfs_replay.si_gitlfs_roll {
+        animation: si_gitlfs_wrap 800ms cubic-bezier(.46,0,.69,1)
+      }
+      .si_gitlfs_auto.si_gitlfs_tab, svg.si_gitlfs:hover .si_gitlfs_replay.si_gitlfs_tab {
+        animation: si_gitlfs_fold 800ms ease-in-out
+      }
+      svg.si_gitlfs:hover .si_gitlfs_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_gitlfs_shell">
+      <path d="M10.66 1.89Q12 1.15 13.34 1.89L20.89 6.04Q21.53 6.39 20.89 6.74L11.88 11.7Q11.36 11.99 11.36 12.58V21.8Q11.36 22.77 10.51 22.3L3.29 18.33Q1.9 17.56 1.9 15.96V8.23Q1.9 6.71 3.24 5.97Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_gitlfs_box si_gitlfs_auto">
+    <g class="si_gitlfs_box si_gitlfs_replay">
+      <g class="si_gitlfs_side si_gitlfs_auto">
+        <g class="si_gitlfs_side si_gitlfs_replay">
+          <path fill="#DF3028" d="M13.16 12.25 21.25 7.8Q22.1 7.33 22.1 8.3V15.96Q22.1 17.56 20.71 18.33L13.49 22.3Q12.64 22.77 12.64 21.8V13.14Q12.64 12.54 13.16 12.25Z"/>
+        </g>
+      </g>
+      <g clip-path="url(#si_gitlfs_shell)">
+        <path fill="#FF672F" d="M1 1H22V23H1Z"/>
+        <path fill="#F64935" d="M1.5 5.66Q1.82 6.66 3.14 7.39L11.95 12.24V23H1.5Z"/>
+        <g transform="matrix(1 .55 -1 .55 15.6 3.13)" fill="#FFF">
+          <g class="si_gitlfs_roll si_gitlfs_auto">
+            <g class="si_gitlfs_roll si_gitlfs_replay">
+              <path d="M0 -.3H2.7V10.1H0Z"/>
+            </g>
+          </g>
+        </g>
+        <g transform="matrix(1 .55 0 1 5.5 8.685)" fill="#FFF4ED">
+          <g class="si_gitlfs_tab si_gitlfs_auto">
+            <g class="si_gitlfs_tab si_gitlfs_replay">
+              <path d="M0 0 .24 -.26H2.7V3.55Q2.7 3.98 2.27 3.98H.43Q0 3.98 0 3.55Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

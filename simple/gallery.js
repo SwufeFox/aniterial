@@ -1197,5 +1197,6 @@ const simpleIcons = {
 "si_gin":{"title":"Gin","slug":"gin","hex":"008ECF","source":"https://github.com/gin-gonic/logo/blob/eecb3150aa7ce5a77b97fd834276b2b6958eaa9d/wb.svg","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Mic"},
 "si_giphy":{"title":"GIPHY","slug":"giphy","hex":"FF6666","source":"https://support.giphy.com/hc/en-us/articles/360022283772-GIPHY-Brand-Guidelines","guidelines":"https://support.giphy.com/hc/en-us/articles/360022283772-GIPHY-Brand-Guidelines","group":1,"jelly":"Gift"},
 "si_gitextensions":{"title":"Git Extensions","slug":"gitextensions","hex":"212121","source":"https://github.com/gitextensions/gitextensions/blob/273a0f6fd3e07858f837cdc19d50827871e32319/Logo/Artwork/git-extensions-logo.svg","group":8,"jelly":"Workflow"},
-"si_gitforwindows":{"title":"Git for Windows","slug":"gitforwindows","hex":"80B3FF","source":"https://github.com/git-for-windows/git-for-windows.github.io/blob/db9a134ed0fd484568124c1f79cb011eddb9a21d/img/gwindows_logo.svg","group":5,"jelly":"Connect"}
+"si_gitforwindows":{"title":"Git for Windows","slug":"gitforwindows","hex":"80B3FF","source":"https://github.com/git-for-windows/git-for-windows.github.io/blob/db9a134ed0fd484568124c1f79cb011eddb9a21d/img/gwindows_logo.svg","group":5,"jelly":"Connect"},
+"si_gitlfs":{"title":"Git LFS","slug":"gitlfs","hex":"F64935","source":"https://git-lfs.github.com","group":1,"jelly":"Tag"}
 }
