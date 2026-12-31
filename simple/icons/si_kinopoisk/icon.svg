@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_kinopoisk" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <title>Kinopoisk</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_kinopoisk_move { transform-origin: 11.2px 12px }
+      .si_kinopoisk_move > g { transform-origin: inherit }
+      .si_kinopoisk_move, svg.si_kinopoisk:hover .si_kinopoisk_move > g {
+        animation: var(--si_kinopoisk_action) cubic-bezier(.32,0,.25,1) backwards;
+      }
+      svg.si_kinopoisk:hover .si_kinopoisk_move { transform: none !important }
+      .si_kinopoisk_disk { --si_kinopoisk_action: si_kinopoisk_kick 740ms; transform-origin: 12px 12px }
+      .si_kinopoisk_letter { --si_kinopoisk_action: si_kinopoisk_press 670ms }
+      .si_kinopoisk_center { --si_kinopoisk_action: si_kinopoisk_flash 560ms 120ms }
+      .si_kinopoisk_above { --si_kinopoisk_action: si_kinopoisk_fan 560ms 180ms }
+      .si_kinopoisk_below { --si_kinopoisk_action: si_kinopoisk_fan 560ms 240ms }
+      .si_kinopoisk_lamp { --si_kinopoisk_action: si_kinopoisk_light 760ms }
+      @keyframes si_kinopoisk_kick {
+        0% { transform: scale(.91) }
+        19% { transform: translateX(.28px) scale(.86,1.05) }
+        41% { transform: translateX(-.3px) scale(1.05,.94) }
+        65% { transform: scale(.98,1.026) }
+        83% { transform: scale(1.01,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_kinopoisk_press {
+        0% { transform: scale(.94) }
+        22% { transform: translateX(.35px) scale(.9,.84) }
+        44% { transform: translateX(-.45px) scale(1,1.09) }
+        70% { transform: scale(1.02,.97) }
+        100% { transform: none }
+      }
+      @keyframes si_kinopoisk_flash {
+        0% { transform: scale(.035) }
+        30% { transform: scale(1.02,1.33) }
+        55% { transform: scale(1,.85) }
+        78% { transform: scaleY(1.06) }
+        100% { transform: none }
+      }
+      @keyframes si_kinopoisk_fan {
+        0% { transform: rotate(17deg) scale(.035) }
+        33% { transform: rotate(-3deg) scale(1.035) }
+        57% { transform: rotate(2deg) }
+        80% { transform: rotate(-.8deg) }
+        100% { transform: none }
+      }
+      @keyframes si_kinopoisk_light {
+        0% { transform: scale(.34) }
+        21% { transform: scale(1.75) }
+        38% { transform: scale(.82,1.02) }
+        57% { transform: scale(1.32,1.14) }
+        78% { transform: scale(.91) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_kinopoisk_rim">
+      <circle cx="12" cy="12" r="10.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kinopoisk_move si_kinopoisk_disk">
+    <g>
+      <g clip-path="url(#si_kinopoisk_rim)">
+        <rect width="24" height="24" fill="#ff5b20"/>
+        <g class="si_kinopoisk_move si_kinopoisk_letter">
+          <g>
+            <path d="M7.5 5.63Q7.5 4.75 8.38 4.75H9.35Q10.24 4.75 10.24 5.63V10L13.83 5.3Q14.24 4.75 14.94 4.75H16.41C17.12 4.75 17.42 5.54 16.94 6.05L11.63 11.62Q11.27 12 11.63 12.38L16.94 17.95C17.42 18.46 17.12 19.25 16.41 19.25H14.94Q14.24 19.25 13.83 18.7L10.24 14V18.37Q10.24 19.25 9.35 19.25H8.38Q7.5 19.25 7.5 18.37Z"/>
+          </g>
+        </g>
+        <g class="si_kinopoisk_move si_kinopoisk_center">
+          <g>
+            <path d="M10.7 11.44L22.8 10.58Q23.15 10.55 23.15 10.95V13.05Q23.15 13.45 22.8 13.42L10.7 12.56Z"/>
+          </g>
+        </g>
+        <g class="si_kinopoisk_move si_kinopoisk_above">
+          <g>
+            <path d="M10.5 11.2L21.26 5.22Q21.68 4.99 21.87 5.44L22.43 6.83Q22.59 7.22 22.18 7.38L10.75 11.98Z"/>
+          </g>
+        </g>
+        <g transform="translate(0 24) scale(1 -1)">
+          <g class="si_kinopoisk_move si_kinopoisk_below">
+            <g>
+              <path d="M10.5 11.2L21.26 5.22Q21.68 4.99 21.87 5.44L22.43 6.83Q22.59 7.22 22.18 7.38L10.75 11.98Z"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_kinopoisk_move si_kinopoisk_lamp">
+          <g>
+            <circle cx="11.2" cy="12" r=".85" fill="#ffc547"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
