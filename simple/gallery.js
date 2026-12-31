@@ -1130,5 +1130,6 @@ const simpleIcons = {
 "si_fox":{"title":"FOX","slug":"fox","hex":"000000","source":"https://www.fox.com","group":8,"jelly":"Columns"},
 "si_foxtel":{"title":"Foxtel","slug":"foxtel","hex":"EB5205","source":"https://www.foxtel.com.au","group":2,"jelly":"Voice"},
 "si_fozzy":{"title":"Fozzy","slug":"fozzy","hex":"F15B29","source":"https://fozzy.com/partners.shtml?tab=materials","group":2,"jelly":"Status"},
-"si_framer":{"title":"Framer","slug":"framer","hex":"0055FF","source":"https://framer.com","group":5,"jelly":"File"}
+"si_framer":{"title":"Framer","slug":"framer","hex":"0055FF","source":"https://framer.com","group":5,"jelly":"File"},
+"si_framework":{"title":"Framework","slug":"framework","hex":"000000","source":"https://frame.work","group":8,"jelly":"Settings"}
 }
