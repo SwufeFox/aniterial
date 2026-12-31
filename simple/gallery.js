@@ -1687,5 +1687,6 @@ const simpleIcons = {
 "si_langchaincorporate":{"title":"LangChain Corporate","slug":"langchaincorporate","hex":"7FC8FF","source":"https://www.langchain.com","group":5,"jelly":"Sprout"},
 "si_langflow":{"title":"Langflow","slug":"langflow","hex":"000000","source":"https://github.com/langflow-ai/langflow/blob/a5f5f3e3e30ee1740b696e3ad1823287ba27870c/docs/static/img/langflow-icon-black-transparent.svg","group":8,"jelly":"Workflow"},
 "si_langgraph":{"title":"LangGraph","slug":"langgraph","hex":"7FC8FF","source":"https://www.langchain.com/langgraph","group":5,"jelly":"Group"},
-"si_languagetool":{"title":"LanguageTool","slug":"languagetool","hex":"45A1FC","source":"https://languagetool.org","group":5,"jelly":"Voice"}
+"si_languagetool":{"title":"LanguageTool","slug":"languagetool","hex":"45A1FC","source":"https://languagetool.org","group":5,"jelly":"Voice"},
+"si_lapce":{"title":"Lapce","slug":"lapce","hex":"3B82F6","source":"https://github.com/lapce/lapce/blob/95c4cf2d87083e348c0b621d0be0ea17f79ed703/extra/images/logo.svg","group":5,"jelly":"Play"}
 }
