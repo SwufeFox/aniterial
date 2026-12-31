@@ -1360,5 +1360,6 @@ const simpleIcons = {
 "si_hbo":{"title":"HBO","slug":"hbo","hex":"000000","source":"https://www.hbo.com","group":8,"jelly":"Play"},
 "si_hbomax":{"title":"HBO Max","slug":"hbomax","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:Max_2025_logo.svg","group":8,"jelly":"Prompt"},
 "si_hcl":{"title":"HCL","slug":"hcl","hex":"006BB6","source":"https://www.hcl.com/brand-guidelines","guidelines":"https://www.hcl.com/brand-guidelines","group":5,"jelly":"Share"},
-"si_hdfcbank":{"title":"HDFC Bank","slug":"hdfcbank","hex":"004B8D","source":"https://www.hdfcsales.com","aliases":{"aka":["HDB"]},"group":5,"jelly":"Group"}
+"si_hdfcbank":{"title":"HDFC Bank","slug":"hdfcbank","hex":"004B8D","source":"https://www.hdfcsales.com","aliases":{"aka":["HDB"]},"group":5,"jelly":"Group"},
+"si_headlessui":{"title":"Headless UI","slug":"headlessui","hex":"66E3FF","source":"https://headlessui.dev","group":5,"jelly":"Gem"}
 }

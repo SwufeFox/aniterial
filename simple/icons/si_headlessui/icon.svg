@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_headlessui" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_headlessui_press {
+      0%, 100% { transform: none }
+      15% { transform: translateY(.44px) rotate(4deg) scale(1.035,.91) }
+      40% { transform: translateY(-.24px) rotate(11deg) scale(.96,1.05) }
+      63% { transform: rotate(-4.6deg) scale(1.024,.98) }
+      82% { transform: rotate(1.7deg) scale(.99,1.012) }
+    }
+    @keyframes si_headlessui_slide {
+      0%, 9%, 100% { transform: none }
+      27% { transform: translateY(1.45px) scale(.95,1.21) }
+      45% { transform: translateY(4.95px) scale(.92,.91) }
+      63% { transform: translateY(.1px) scale(.97,1.09) }
+      69% { transform: scale(1.018,.84) }
+      81% { transform: translateY(.72px) scale(.99,1.028) }
+      92% { transform: scale(1,.97) }
+    }
+    @keyframes si_headlessui_glint {
+      0%, 16%, 100% { transform: none }
+      47% { transform: translate(5.4px,.45px) scale(.78) }
+      68% { transform: translateX(1.5px) scale(1.1) }
+      80% { transform: translateX(-.31px) scale(.93) }
+      91% { transform: translateX(.18px) }
+    }
+    .si_headlessui_frame, .si_headlessui_frame > g { transform-origin: 12px 12px }
+    .si_headlessui_panel, .si_headlessui_panel > g { transform-origin: 12px 5.8px }
+    .si_headlessui_light, .si_headlessui_light > g { transform-origin: 8.65px 8.45px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_headlessui_frame, svg.si_headlessui:hover .si_headlessui_frame > g {
+        animation: si_headlessui_press 750ms ease-in-out
+      }
+      .si_headlessui_panel, svg.si_headlessui:hover .si_headlessui_panel > g {
+        animation: si_headlessui_slide 800ms ease-in-out
+      }
+      .si_headlessui_light, svg.si_headlessui:hover .si_headlessui_light > g {
+        animation: si_headlessui_glint 800ms ease-in-out
+      }
+      svg.si_headlessui:hover :is(.si_headlessui_frame,.si_headlessui_panel,.si_headlessui_light) {
+        transform: none !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(-9 12 12)">
+    <g class="si_headlessui_frame">
+      <g>
+        <rect x="3.15" y="3.15" width="17.7" height="17.7" rx="4.85" fill="none" stroke="#198FF8" stroke-width="2.06"/>
+        <g class="si_headlessui_panel">
+          <g>
+            <path fill="#28C6F7" d="M5.8 8a2.2 2.2 0 0 1 2.2-2.2h8A2.2 2.2 0 0 1 18.2 8v2.6q0 .4-.4.47L6.36 13.08q-.56.1-.56-.48Z"/>
+            <g class="si_headlessui_light">
+              <g>
+                <path d="m7.8 9.1 1.7-1.3" fill="none" stroke="#EEFDFE" stroke-linecap="round" stroke-width="1.45"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
