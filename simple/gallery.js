@@ -1726,5 +1726,6 @@ const simpleIcons = {
 "si_liberapay":{"title":"Liberapay","slug":"liberapay","hex":"F6C915","source":"https://en.liberapay.com/about/logos","guidelines":"https://en.liberapay.com/about/logos","license":{"type":"CC0-1.0"},"group":3,"jelly":"Wallet"},
 "si_librariesdotio":{"title":"Libraries.io","slug":"librariesdotio","hex":"337AB7","source":"https://github.com/librariesio/libraries.io/blob/9ab0f659bb7fe137c15cf676612b6811f501a0bd/public/safari-pinned-tab.svg","group":5,"jelly":"Columns"},
 "si_librarything":{"title":"LibraryThing","slug":"librarything","hex":"251A15","source":"https://twitter.com/LibraryThing/status/1054466649271656448","group":8,"jelly":"Knowledge"},
-"si_libreoffice":{"title":"LibreOffice","slug":"libreoffice","hex":"18A303","source":"https://wiki.documentfoundation.org/Marketing/Branding","guidelines":"https://wiki.documentfoundation.org/Marketing/Branding","group":4,"jelly":"File"}
+"si_libreoffice":{"title":"LibreOffice","slug":"libreoffice","hex":"18A303","source":"https://wiki.documentfoundation.org/Marketing/Branding","guidelines":"https://wiki.documentfoundation.org/Marketing/Branding","group":4,"jelly":"File"},
+"si_libreofficebase":{"title":"LibreOffice Base","slug":"libreofficebase","hex":"7324A9","source":"https://github.com/LibreOffice/help/blob/e3b1cce7dde7e964c7670dd24a167e750654685a/source/media/navigation/libo-base.svg","guidelines":"https://wiki.documentfoundation.org/Design/Branding","license":{"type":"MPL-2.0"},"group":6,"jelly":"Database"}
 }
