@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_manjaro" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_manjaro .si_manjaro_auto,
+      svg.si_manjaro:hover .si_manjaro_auto > g {
+        transform-origin:var(--si_manjaro_pivot,12px 22.5px);
+        animation:var(--si_manjaro_action) 800ms cubic-bezier(.34,0,.18,1)
+      }
+      svg.si_manjaro:hover .si_manjaro_auto {transform:none!important}
+      @keyframes si_manjaro_corner {
+        0% {transform:translate(-.45px,-.3px) scale(.58,.71)}
+        19% {transform:scale(.73,1.031)}
+        34% {transform:scale(1.025,.947)}
+        46% {transform:scale(.962,1.015)}
+        60% {transform:scale(1.009,.995)}
+        76%,100% {transform:none}
+      }
+      @keyframes si_manjaro_drop {
+        0%,12% {transform:translate(.64px,-.34px) scale(.84,.36)}
+        28% {transform:translate(.44px,3px) scale(.86,.61)}
+        44% {transform:scale(.91,1.032)}
+        54% {transform:translate(-.08px,1.25px) scale(1.08,.94)}
+        66% {transform:translate(0,-.3px) scale(.97,1.015)}
+        82%,100% {transform:none}
+      }
+      @keyframes si_manjaro_insert {
+        0%,29% {transform:translateY(.6px) scale(1.08,.4)}
+        40% {transform:translateY(.72px) scale(1.12,.33)}
+        59% {transform:scale(.9,1.037)}
+        69% {transform:translateY(-1px) scale(1.1,.92)}
+        81% {transform:scale(.97,1.018)}
+        94%,100% {transform:none}
+      }
+      @keyframes si_manjaro_ripple {
+        0%,20% {transform:translateY(2.6px)}
+        45% {transform:translateY(-1.6px)}
+        66% {transform:translateY(.75px)}
+        83% {transform:translateY(-.24px)}
+        100% {transform:none}
+      }
+      svg.si_manjaro .si_manjaro_wave {--si_manjaro_action:si_manjaro_ripple}
+      svg.si_manjaro .si_manjaro_wave,
+      svg.si_manjaro:hover .si_manjaro_wave > g {
+        animation-duration:490ms;
+        animation-delay:var(--si_manjaro_delay);
+        animation-fill-mode:backwards
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_manjaro_left">
+      <path d="M4 1.5h9.55q1.25 0 1.25 1.25v3.1q0 1.25-1.25 1.25H8.1q-1 0-1 1v13.15q0 1.25-1.25 1.25H4A2.5 2.5 0 0 1 1.5 20V4A2.5 2.5 0 0 1 4 1.5Z"/>
+    </clipPath>
+    <clipPath id="si_manjaro_middle">
+      <rect x="9.2" y="9.2" width="5.6" height="13.3" rx="1.25"/>
+    </clipPath>
+    <clipPath id="si_manjaro_right">
+      <path d="M18.15 1.5H20A2.5 2.5 0 0 1 22.5 4v16a2.5 2.5 0 0 1-2.5 2.5h-1.85q-1.25 0-1.25-1.25V2.75q0-1.25 1.25-1.25Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#10b794">
+    <g class="si_manjaro_auto" style="--si_manjaro_action:si_manjaro_corner;--si_manjaro_pivot:1.5px 1.5px">
+      <g>
+        <g clip-path="url(#si_manjaro_left)">
+          <path d="M1 1h14v22H1Z"/>
+          <g class="si_manjaro_auto si_manjaro_wave" style="--si_manjaro_delay:60ms">
+            <g><path fill="#5ceab4" d="M1 19Q3 15.35 8 14.65V26H1Z"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_manjaro_auto" style="--si_manjaro_action:si_manjaro_insert">
+      <g>
+        <g clip-path="url(#si_manjaro_middle)">
+          <path d="M8 8h8v15H8Z"/>
+          <g class="si_manjaro_auto si_manjaro_wave" style="--si_manjaro_delay:310ms">
+            <g><path fill="#5ceab4" d="M9 20.1Q11.3 16.8 15.2 17.15V26H9Z"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_manjaro_auto" style="--si_manjaro_action:si_manjaro_drop;--si_manjaro_pivot:19.7px 1.5px">
+      <g>
+        <g clip-path="url(#si_manjaro_right)">
+          <path d="M16 1h7v22h-7Z"/>
+          <g class="si_manjaro_auto si_manjaro_wave" style="--si_manjaro_delay:200ms">
+            <g><path fill="#54e3dc" d="M16 19Q18.85 14.6 23 14V26H16Z"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
