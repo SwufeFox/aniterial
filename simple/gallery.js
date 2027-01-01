@@ -1936,5 +1936,6 @@ const simpleIcons = {
 "si_misskey":{"title":"Misskey","slug":"misskey","hex":"A1CA03","source":"https://misskey-hub.net/appendix/assets.html","license":{"type":"CC-BY-NC-SA-4.0"},"group":4,"jelly":"Reply"},
 "si_mistralai":{"title":"Mistral AI","slug":"mistralai","hex":"FA520F","source":"https://chat.mistral.ai","group":2,"jelly":"Memory"},
 "si_mitsubishi":{"title":"Mitsubishi","slug":"mitsubishi","hex":"E60012","source":"https://www.mitsubishi.com","group":1,"jelly":"Gem"},
-"si_mix":{"title":"Mix","slug":"mix","hex":"FF8126","source":"https://mix.com","group":2,"jelly":"Mic"}
+"si_mix":{"title":"Mix","slug":"mix","hex":"FF8126","source":"https://mix.com","group":2,"jelly":"Mic"},
+"si_mixcloud":{"title":"Mixcloud","slug":"mixcloud","hex":"5000FF","source":"https://www.mixcloud.com/about","guidelines":"https://www.mixcloud.com/about","group":6,"jelly":"Cloud"}
 }
