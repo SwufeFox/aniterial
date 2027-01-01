@@ -1746,5 +1746,6 @@ const simpleIcons = {
 "si_limesurvey":{"title":"LimeSurvey","slug":"limesurvey","hex":"14AE5C","source":"https://www.limesurvey.org","group":4,"jelly":"Check"},
 "si_line":{"title":"LINE","slug":"line","hex":"00C300","source":"https://line.me/en/logo","guidelines":"https://line.me/en/logo","aliases":{"loc":{"ja-JP":"ライン","ko-KR":"라인"}},"group":4,"jelly":"Reply"},
 "si_lineageos":{"title":"LineageOS","slug":"lineageos","hex":"167C80","source":"https://www.lineageos.org","guidelines":"https://docs.google.com/presentation/d/1VmxFrVqkjtNMjZbAcrC4egp8C_So7gjJR3KuxdJfJDo/edit?usp=sharing","group":5,"jelly":"Workflow"},
-"si_linear":{"title":"Linear","slug":"linear","hex":"5E6AD2","source":"https://linear.app","group":5,"jelly":"Filter"}
+"si_linear":{"title":"Linear","slug":"linear","hex":"5E6AD2","source":"https://linear.app","group":5,"jelly":"Filter"},
+"si_linkerd":{"title":"Linkerd","slug":"linkerd","hex":"2BEDA7","source":"https://cncf-branding.netlify.app/projects/linkerd/","group":4,"jelly":"Model"}
 }

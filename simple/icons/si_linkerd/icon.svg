@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_linkerd" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_linkerd .si_linkerd_once, svg.si_linkerd:hover .si_linkerd_replay {
+        animation: var(--si_linkerd_action) cubic-bezier(.32,0,.24,1) var(--si_linkerd_lag,0ms) backwards;
+        transform-origin: 12px 12px;
+      }
+      svg.si_linkerd:hover .si_linkerd_once {
+        transform: none !important;
+        stroke-dasharray: inherit !important;
+        stroke-dashoffset: 0 !important;
+        stroke-width: inherit !important;
+      }
+      @keyframes si_linkerd_lock {
+        0% { transform: scale(.92,.98) }
+        38%,57% { transform: scale(.985,1.045) }
+        73% { transform: scale(1.054,.92) }
+        88% { transform: scale(.986,1.026) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_linkerd_under {
+        0% { stroke-dasharray: 5 32 0 32 }
+        46%,77% { stroke-dasharray: 22.5 0 0 32 }
+        100% { stroke-dasharray: 11 7.4 5 32 }
+      }
+      @keyframes si_linkerd_over {
+        0% { stroke-dashoffset: 24 }
+        58% { stroke-dashoffset: 10 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_linkerd_stitch {
+        0% { stroke-dashoffset: 12 }
+        78% { stroke-dashoffset: 0 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_linkerd_snap {
+        0% { stroke-dashoffset: 12; stroke-width: 1.3 }
+        55% { stroke-dashoffset: 0; stroke-width: 1.46 }
+        72% { stroke-dashoffset: 0; stroke-width: 1.91 }
+        89% { stroke-dashoffset: 0; stroke-width: 1.35 }
+        100% { stroke-dashoffset: 0; stroke-width: 1.46 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.72">
+    <g class="si_linkerd_once" style="--si_linkerd_action:si_linkerd_lock 750ms">
+      <g class="si_linkerd_replay">
+        <g stroke="#078ACB" stroke-dasharray="11 7.4 5 32" style="--si_linkerd_action:si_linkerd_under 550ms">
+          <g class="si_linkerd_once">
+            <g class="si_linkerd_replay">
+              <path d="M2.4 17.55V11.1Q2.4 10.15 3.22 9.68L15.2 2.75"/>
+            </g>
+          </g>
+          <g class="si_linkerd_once" style="--si_linkerd_lag:32ms">
+            <g class="si_linkerd_replay">
+              <path d="M5.6 19.4V12.95Q5.6 12 6.42 11.53L18.4 4.6"/>
+            </g>
+          </g>
+          <g class="si_linkerd_once" style="--si_linkerd_lag:64ms">
+            <g class="si_linkerd_replay">
+              <path d="M8.8 21.25V14.8Q8.8 13.85 9.62 13.38L21.6 6.45"/>
+            </g>
+          </g>
+        </g>
+        <g stroke="#078ACB" stroke-width="1.46" stroke-dasharray="10 20">
+          <g class="si_linkerd_once" style="--si_linkerd_action:si_linkerd_stitch 200ms;--si_linkerd_lag:260ms">
+            <g class="si_linkerd_replay">
+              <path d="M2.35 10.35L2.3 6.45M21.7 6.45L21.65 10.35"/>
+            </g>
+          </g>
+          <g class="si_linkerd_once" style="--si_linkerd_action:si_linkerd_snap 270ms;--si_linkerd_lag:530ms">
+            <g class="si_linkerd_replay">
+              <path d="M8.8 21.25L12 19.4"/>
+            </g>
+          </g>
+        </g>
+        <g stroke="#0AD59F" stroke-dasharray="10 20" stroke-width="1.55" style="--si_linkerd_action:si_linkerd_stitch 225ms">
+          <g class="si_linkerd_once" style="--si_linkerd_lag:350ms">
+            <g class="si_linkerd_replay">
+              <path d="M8.8 13.85L15.2 17.55"/>
+            </g>
+          </g>
+          <g class="si_linkerd_once" style="--si_linkerd_lag:425ms">
+            <g class="si_linkerd_replay">
+              <path d="M15.2 21.25L8.8 17.55"/>
+            </g>
+          </g>
+        </g>
+        <g stroke="#0AD59F" stroke-dasharray="27 36" style="--si_linkerd_action:si_linkerd_over 390ms">
+          <g class="si_linkerd_once" style="--si_linkerd_lag:46ms">
+            <g class="si_linkerd_replay">
+              <path d="M8.8 2.75L20.78 9.68Q21.6 10.15 21.6 11.1V17.55"/>
+            </g>
+          </g>
+          <g class="si_linkerd_once" style="--si_linkerd_lag:96ms">
+            <g class="si_linkerd_replay">
+              <path d="M5.6 4.6L17.58 11.53Q18.4 12 18.4 12.95V19.4"/>
+            </g>
+          </g>
+          <g class="si_linkerd_once" style="--si_linkerd_lag:146ms">
+            <g class="si_linkerd_replay">
+              <path d="M2.4 6.45L14.38 13.38Q15.2 13.85 15.2 14.8V21.25"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
