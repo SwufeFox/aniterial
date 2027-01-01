@@ -1878,5 +1878,6 @@ const simpleIcons = {
 "si_mdnwebdocs":{"title":"MDN Web Docs","slug":"mdnwebdocs","hex":"000000","source":"https://github.com/mdn/yari/blob/77e6cda02f7013219e9da27a00b9424085e60fdb/client/src/assets/mdn-logo.svg","group":8,"jelly":"Code"},
 "si_mdx":{"title":"MDX","slug":"mdx","hex":"1B1F24","source":"https://github.com/mdx-js/mdx/blob/b8a76c95deb14f7297bafdac1aa3eddd2b0fbb8f/docs/_static/icon.svg","group":8,"jelly":"Download"},
 "si_mealie":{"title":"Mealie","slug":"mealie","hex":"E58325","source":"https://github.com/mealie-recipes/mealie.io/blob/5519cac801c116a5688c63d8126c3bf1ce568c58/components/App/Toolbar.vue","group":2,"jelly":"Tools"},
-"si_mediafire":{"title":"MediaFire","slug":"mediafire","hex":"1299F3","source":"https://www.mediafire.com/developers/brand_assets/mediafire_brand_assets/","guidelines":"https://www.mediafire.com/developers/brand_assets/mediafire_brand_assets/","group":5,"jelly":"Flame"}
+"si_mediafire":{"title":"MediaFire","slug":"mediafire","hex":"1299F3","source":"https://www.mediafire.com/developers/brand_assets/mediafire_brand_assets/","guidelines":"https://www.mediafire.com/developers/brand_assets/mediafire_brand_assets/","group":5,"jelly":"Flame"},
+"si_mediamarkt":{"title":"MediaMarkt","slug":"mediamarkt","hex":"DF0000","source":"https://www.mediamarkt.de","group":1,"jelly":"Retry"}
 }

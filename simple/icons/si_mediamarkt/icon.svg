@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_mediamarkt" width="128" height="128" viewBox="0 0 24 24" color="#ff5750">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mediamarkt_turn, .si_mediamarkt_again, .si_mediamarkt_fan, .si_mediamarkt_echo {
+        transform-origin: 12px 12px;
+      }
+      .si_mediamarkt_turn, svg.si_mediamarkt:hover .si_mediamarkt_again {
+        animation: si_mediamarkt_spin 750ms cubic-bezier(.4,0,.23,1);
+      }
+      .si_mediamarkt_fan, svg.si_mediamarkt:hover .si_mediamarkt_echo {
+        animation: si_mediamarkt_flare 680ms ease-in-out var(--si_mediamarkt_lag, 0ms);
+      }
+      svg.si_mediamarkt:hover .si_mediamarkt_turn, svg.si_mediamarkt:hover .si_mediamarkt_fan {
+        transform: none !important;
+        color: #ff5750 !important;
+      }
+      @keyframes si_mediamarkt_spin {
+        0%   { transform: rotate(-90deg) scale(.83); }
+        15%  { transform: rotate(-102deg) scale(.99,.82); }
+        63%  { transform: rotate(9deg) scale(1.035); }
+        82%  { transform: rotate(-3deg) scale(.989,1.01); }
+        100% { transform: rotate(0) scale(1); }
+      }
+      @keyframes si_mediamarkt_flare {
+        0%,100% { transform: rotate(0) scale(1); color: #ff5750; }
+        23% { transform: rotate(-2deg) scale(.945); color: #f52f32; }
+        58% { transform: rotate(2.2deg) scale(1.032); color: #ff8b72; }
+        79% { transform: rotate(-.9deg) scale(.982); color: #ff463f; }
+        92% { transform: rotate(.25deg) scale(1.004); color: #ff6358; }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_mediamarkt_vane">
+      <path fill="#e70822" d="M9.88 10.49C8.1 8.1 8.21 4.43 10.82 2.21Q11.55 1.59 12.53 1.59Q13.45 1.61 14.36 1.88C14.7 1.98 14.69 2.41 14.38 2.53C11.65 3.53 9.99 6 10.12 8.72Q10.15 9.56 10.34 10.26C10.42 10.57 10.08 10.76 9.88 10.49Z"/>
+      <path fill="currentColor" d="M10.12 8.72C9.32 5.26 11.47 2.03 14.36 1.88C14.7 1.98 14.69 2.41 14.38 2.53C11.65 3.53 9.99 6 10.12 8.72Z"/>
+    </g>
+    <g id="si_mediamarkt_trio">
+      <use xlink:href="#si_mediamarkt_vane"/>
+      <use xlink:href="#si_mediamarkt_vane" transform="rotate(120 12 12)"/>
+      <use xlink:href="#si_mediamarkt_vane" transform="rotate(240 12 12)"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mediamarkt_turn">
+    <g class="si_mediamarkt_again">
+      <g class="si_mediamarkt_fan">
+        <g class="si_mediamarkt_echo"><use xlink:href="#si_mediamarkt_trio"/></g>
+      </g>
+      <g class="si_mediamarkt_fan" style="--si_mediamarkt_lag:40ms">
+        <g class="si_mediamarkt_echo"><use xlink:href="#si_mediamarkt_trio" transform="rotate(30 12 12)"/></g>
+      </g>
+      <g class="si_mediamarkt_fan" style="--si_mediamarkt_lag:80ms">
+        <g class="si_mediamarkt_echo"><use xlink:href="#si_mediamarkt_trio" transform="rotate(60 12 12)"/></g>
+      </g>
+      <g class="si_mediamarkt_fan" style="--si_mediamarkt_lag:120ms">
+        <g class="si_mediamarkt_echo"><use xlink:href="#si_mediamarkt_trio" transform="rotate(90 12 12)"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
