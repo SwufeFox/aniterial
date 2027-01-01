@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_metabase" width="128" height="128" viewBox="0 0 24 24" color="#1E87DF">
+  <style>
+    .si_metabase_point circle { fill: currentColor }
+    .si_metabase_ring { fill: none; stroke: #1E87DF; stroke-width: .7 }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_metabase_pulse {
+        0%, 100% { transform: scale(1); color: var(--si_metabase_ink,#1E87DF) }
+        18% { transform: scale(.8,.54); color: var(--si_metabase_ink,#1E87DF) }
+        42% { transform: scale(1.06,1.12); color: #FFB82C }
+        65% { transform: scale(.96,.79); color: var(--si_metabase_ink,#1E87DF) }
+        84% { transform: scale(.98,1.04) }
+      }
+      @keyframes si_metabase_signal {
+        0%, 18%, 100% { stroke: #1E87DF; stroke-width: .7 }
+        42% { stroke: #FFB82C; stroke-width: .82 }
+        67% { stroke: #1677DA; stroke-width: .67 }
+        84% { stroke: #2797EC; stroke-width: .73 }
+      }
+      .si_metabase_point, svg.si_metabase:hover .si_metabase_point > circle {
+        transform-origin: 0 0;
+        animation: si_metabase_pulse 400ms ease-in-out var(--si_metabase_lag);
+      }
+      .si_metabase_ring, svg.si_metabase:hover .si_metabase_ring > circle {
+        animation: si_metabase_signal 400ms ease-in-out var(--si_metabase_lag);
+      }
+      svg.si_metabase:hover .si_metabase_point {
+        transform: none !important;
+        color: inherit !important;
+      }
+      svg.si_metabase:hover .si_metabase_ring {
+        stroke: #1E87DF !important;
+        stroke-width: .7 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(12.5 13.75)" color="#FFB82C" style="--si_metabase_ink:#FFB82C;--si_metabase_lag:0ms">
+    <g class="si_metabase_point"><circle r="1.25"/></g>
+  </g>
+  <g style="--si_metabase_lag:105ms">
+    <g class="si_metabase_ring"><circle cx="12.5" cy="10.25" r="1.04"/></g>
+    <g class="si_metabase_ring"><circle cx="8.5" cy="13.75" r="1.04"/></g>
+    <g class="si_metabase_ring"><circle cx="16.5" cy="13.75" r="1.04"/></g>
+    <g class="si_metabase_ring"><circle cx="12.5" cy="17.5" r="1.04"/></g>
+  </g>
+  <g style="--si_metabase_lag:165ms">
+    <g transform="translate(8.5 10.25)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g transform="translate(16.5 10.25)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g class="si_metabase_ring"><circle cx="8.5" cy="17.5" r="1.04"/></g>
+    <g class="si_metabase_ring"><circle cx="16.5" cy="17.5" r="1.04"/></g>
+  </g>
+  <g style="--si_metabase_lag:240ms">
+    <g class="si_metabase_ring"><circle cx="12.5" cy="6.5" r="1.04"/></g>
+    <g transform="translate(4.5 13.75)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g transform="translate(20.5 13.75)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g class="si_metabase_ring"><circle cx="12.5" cy="21.5" r="1.04"/></g>
+  </g>
+  <g style="--si_metabase_lag:285ms">
+    <g class="si_metabase_ring"><circle cx="8.5" cy="6.5" r="1.04"/></g>
+    <g class="si_metabase_ring"><circle cx="16.5" cy="6.5" r="1.04"/></g>
+    <g transform="translate(4.5 10.25)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g transform="translate(20.5 10.25)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g transform="translate(4.5 17.5)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g transform="translate(20.5 17.5)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+  </g>
+  <g style="--si_metabase_lag:355ms">
+    <g transform="translate(4.5 6.5)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+    <g transform="translate(20.5 6.5)"><g class="si_metabase_point"><circle r="1.25"/></g></g>
+  </g>
+  <g class="si_metabase_ring" style="--si_metabase_lag:400ms"><circle cx="12.5" cy="2.5" r="1.04"/></g>
+</svg>
