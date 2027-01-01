@@ -1789,5 +1789,6 @@ const simpleIcons = {
 "si_loom":{"title":"Loom","slug":"loom","hex":"625DF5","source":"https://www.loom.com/press","group":5,"jelly":"Sun"},
 "si_loop":{"title":"Loop","slug":"loop","hex":"F29400","source":"https://loop.frontiersin.org","group":2,"jelly":"Retry"},
 "si_loopback":{"title":"LoopBack","slug":"loopback","hex":"3F5DFF","source":"https://loopback.io/resources","group":5,"jelly":"Link"},
-"si_loops":{"title":"Loops","slug":"loops","hex":"FC5200","source":"https://app.loops.so/loops.svg","group":2,"jelly":"Attach"}
+"si_loops":{"title":"Loops","slug":"loops","hex":"FC5200","source":"https://app.loops.so/loops.svg","group":2,"jelly":"Attach"},
+"si_lootcrate":{"title":"Loot Crate","slug":"lootcrate","hex":"1E1E1E","source":"https://lootcrate.com","group":8,"jelly":"Archive"}
 }
