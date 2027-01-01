@@ -1827,5 +1827,6 @@ const simpleIcons = {
 "si_mailchimp":{"title":"MailChimp","slug":"mailchimp","hex":"FFE01B","source":"https://mailchimp.com/about/brand-assets","guidelines":"https://mailchimp.com/about/brand-assets","group":3,"jelly":"Mail"},
 "si_mailgun":{"title":"Mailgun","slug":"mailgun","hex":"F06B66","source":"https://mailgun.com","group":1,"jelly":"Mention"},
 "si_mailtrap":{"title":"Mailtrap","slug":"mailtrap","hex":"22D172","source":"https://mailtrap.io","group":4,"jelly":"Mail"},
-"si_mainwp":{"title":"MainWP","slug":"mainwp","hex":"7FB100","source":"https://mainwp.com","group":4,"jelly":"Key"}
+"si_mainwp":{"title":"MainWP","slug":"mainwp","hex":"7FB100","source":"https://mainwp.com","group":4,"jelly":"Key"},
+"si_majorleaguehacking":{"title":"Major League Hacking","slug":"majorleaguehacking","hex":"265A8F","source":"https://mlh.io/brand-guidelines","guidelines":"https://mlh.io/brand-guidelines","group":5,"jelly":"Code"}
 }
