@@ -1862,5 +1862,6 @@ const simpleIcons = {
 "si_matomo":{"title":"Matomo","slug":"matomo","hex":"3152A0","source":"https://matomo.org/media/","group":5,"jelly":"Activity"},
 "si_matrix":{"title":"Matrix","slug":"matrix","hex":"000000","source":"https://matrix.org","group":8,"jelly":"Code"},
 "si_matterdotjs":{"title":"Matter.js","slug":"matterdotjs","hex":"4B5562","source":"https://brm.io/matter-js","group":5,"jelly":"Code"},
-"si_mattermost":{"title":"Mattermost","slug":"mattermost","hex":"0058CC","source":"https://www.mattermost.org/brand-guidelines/","guidelines":"https://www.mattermost.org/brand-guidelines/","group":5,"jelly":"Status"}
+"si_mattermost":{"title":"Mattermost","slug":"mattermost","hex":"0058CC","source":"https://www.mattermost.org/brand-guidelines/","guidelines":"https://www.mattermost.org/brand-guidelines/","group":5,"jelly":"Status"},
+"si_matternet":{"title":"Matternet","slug":"matternet","hex":"261C29","source":"https://mttr.net","group":6,"jelly":"Model"}
 }
