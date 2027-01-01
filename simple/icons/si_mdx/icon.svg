@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mdx" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="MDX">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mdx_tile { --si_mdx_motion: si_mdx_press; transform-origin: 12px 16.5px }
+      .si_mdx_arrow { --si_mdx_motion: si_mdx_drop; transform-origin: 12.25px 11.65px }
+      .si_mdx_m { --si_mdx_motion: si_mdx_bump; transform-origin: 5.85px 11.65px }
+      .si_mdx_x { --si_mdx_motion: si_mdx_turn; transform-origin: 18.45px 11.65px }
+      .si_mdx_play > g { transform-origin: inherit }
+      .si_mdx_play, svg.si_mdx:hover .si_mdx_play > g {
+        animation: var(--si_mdx_motion) .8s cubic-bezier(.37,0,.28,1);
+      }
+      svg.si_mdx:hover .si_mdx_play { transform: none !important }
+      @keyframes si_mdx_press {
+        0%, 92%, 100% { transform: none }
+        20% { transform: translateY(-.28px) scale(.99,1.025) }
+        34% { transform: none }
+        43% { transform: translateY(.74px) scale(1.045,.90) }
+        58% { transform: translateY(-.36px) scale(.98,1.045) }
+        74% { transform: translateY(.14px) scale(1.01,.98) }
+      }
+      @keyframes si_mdx_drop {
+        0%, 91%, 100% { transform: none }
+        18% { transform: translateY(-1.03px) scale(1.06,.87); animation-timing-function: ease-in }
+        34% { transform: translateY(.72px) scale(.93,1.14) }
+        40% { transform: translateY(1.46px) scale(1.08,.72) }
+        56% { transform: translateY(-.58px) scale(.97,1.08) }
+        70% { transform: translateY(.25px) scale(1.03,.92) }
+        81% { transform: translateY(-.1px) scale(1,1.025) }
+      }
+      @keyframes si_mdx_bump {
+        0%, 35%, 93%, 100% { transform: none }
+        44% { transform: translate(-.18px,.32px) scale(1.03,.87) }
+        57% { transform: translate(-.28px,-.74px) rotate(-7deg) }
+        71% { transform: translateY(.23px) rotate(3deg) scale(1,.96) }
+        82% { transform: translateY(-.13px) rotate(-1deg) }
+      }
+      @keyframes si_mdx_turn {
+        0%, 39%, 100% { transform: none }
+        47% { transform: translate(.16px,.34px) scale(1.03,.88) }
+        62% { transform: translate(.27px,-.7px) rotate(13deg) }
+        76% { transform: translateY(.22px) rotate(-5deg) }
+        88% { transform: translateY(-.11px) rotate(2deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mdx_play si_mdx_tile">
+    <g>
+      <rect x="1.5" y="8.25" width="21" height="8.25" rx="2.1" fill="#49B7FF"/>
+      <rect x="1.5" y="7.5" width="21" height="8.25" rx="2.1" fill="#2C6692"/>
+      <g fill="none" stroke="#FFF" stroke-width="1.32" stroke-linejoin="round" stroke-linecap="round">
+        <g class="si_mdx_play si_mdx_m">
+          <g><path d="M3.95 13.5V9.8l1.9 1.94 1.9-1.94v3.7"/></g>
+        </g>
+        <g class="si_mdx_play si_mdx_arrow">
+          <g><path d="M12.25 9.65v4m-1.58-1.58 1.58 1.58 1.58-1.58"/></g>
+        </g>
+        <g class="si_mdx_play si_mdx_x">
+          <g><path d="M16.75 9.85l3.4 3.6m0-3.6-3.4 3.6"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
