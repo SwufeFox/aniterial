@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_lbry">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_lbry_book, svg.si_lbry:hover .si_lbry_book > g {
+        transform-origin: 12px 12px;
+        animation: si_lbry_unfold 740ms ease-in-out;
+      }
+      .si_lbry_trace, svg.si_lbry:hover .si_lbry_trace > path {
+        animation: si_lbry_draw var(--si_lbry_span) linear var(--si_lbry_start) backwards;
+      }
+      .si_lbry_head, svg.si_lbry:hover .si_lbry_head > g {
+        transform-origin: 21.95px 13.68px;
+        animation: si_lbry_flick 152ms ease-out 648ms backwards;
+      }
+      svg.si_lbry:hover .si_lbry_book, svg.si_lbry:hover .si_lbry_head {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      svg.si_lbry:hover .si_lbry_trace {
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_lbry_unfold {
+        0% { transform: scale(.9,.78) }
+        29% { transform: scale(.99,1.06) }
+        51% { transform: scale(1.03,.935) }
+        73% { transform: scale(.98,1.04) }
+        89% { transform: scale(1.012,.984) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_lbry_draw {
+        0% { opacity: 0; stroke-dashoffset: 1.02 }
+        5% { opacity: 1 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_lbry_flick {
+        0% { opacity: 0; transform: rotate(-34deg) scale(.16) }
+        16% { opacity: 1 }
+        45% { transform: rotate(3deg) scale(1.1) }
+        72% { transform: rotate(-5deg) scale(.93) }
+        100% { transform: rotate(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lbry_book" fill="none" stroke-width="1.76" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g stroke-dasharray="1.02 2">
+        <g class="si_lbry_trace" style="--si_lbry_start:0ms;--si_lbry_span:84ms">
+          <path pathLength="1" d="M5.55 11.8 11.75 14.86" stroke="#FFB526"/>
+        </g>
+        <g class="si_lbry_trace" style="--si_lbry_start:80ms;--si_lbry_span:218ms">
+          <path pathLength="1" d="M11.75 14.86 20.83 9.04V8.32L12.3 4.15" stroke="#11BDE8"/>
+        </g>
+        <g class="si_lbry_trace" style="--si_lbry_start:294ms;--si_lbry_span:116ms">
+          <path pathLength="1" d="M12.3 4.15 2.25 10.42" stroke="#FB4188"/>
+        </g>
+        <g class="si_lbry_trace" style="--si_lbry_start:406ms;--si_lbry_span:142ms">
+          <path pathLength="1" d="M2.25 10.42V14.73L11.75 19.44" stroke="#FFB526"/>
+        </g>
+        <g class="si_lbry_trace" style="--si_lbry_start:544ms;--si_lbry_span:104ms">
+          <path pathLength="1" d="M11.75 19.44 21.95 13.68" stroke="#08B48D"/>
+        </g>
+      </g>
+      <g class="si_lbry_head">
+        <g>
+          <path d="M19.98 13.43 21.95 13.68 21.64 15.74" stroke="#08B48D" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
