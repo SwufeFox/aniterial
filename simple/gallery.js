@@ -1745,5 +1745,6 @@ const simpleIcons = {
 "si_lightning":{"title":"Lightning","slug":"lightning","hex":"792EE5","source":"https://github.com/Lightning-AI/lightning/blob/a584196abf820179adb0758ef67ddae91c44e7bc/docs/source/_static/images/icon.svg","group":6,"jelly":"Bolt"},
 "si_limesurvey":{"title":"LimeSurvey","slug":"limesurvey","hex":"14AE5C","source":"https://www.limesurvey.org","group":4,"jelly":"Check"},
 "si_line":{"title":"LINE","slug":"line","hex":"00C300","source":"https://line.me/en/logo","guidelines":"https://line.me/en/logo","aliases":{"loc":{"ja-JP":"ライン","ko-KR":"라인"}},"group":4,"jelly":"Reply"},
-"si_lineageos":{"title":"LineageOS","slug":"lineageos","hex":"167C80","source":"https://www.lineageos.org","guidelines":"https://docs.google.com/presentation/d/1VmxFrVqkjtNMjZbAcrC4egp8C_So7gjJR3KuxdJfJDo/edit?usp=sharing","group":5,"jelly":"Workflow"}
+"si_lineageos":{"title":"LineageOS","slug":"lineageos","hex":"167C80","source":"https://www.lineageos.org","guidelines":"https://docs.google.com/presentation/d/1VmxFrVqkjtNMjZbAcrC4egp8C_So7gjJR3KuxdJfJDo/edit?usp=sharing","group":5,"jelly":"Workflow"},
+"si_linear":{"title":"Linear","slug":"linear","hex":"5E6AD2","source":"https://linear.app","group":5,"jelly":"Filter"}
 }
