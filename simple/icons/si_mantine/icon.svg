@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_mantine">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mantine_bounce {
+        0%,100% { transform:none }
+        14% { transform:scale(1.05,.91) }
+        32% { transform:scale(.95,1.06) }
+        57% { transform:scale(1.035,.975) }
+        77% { transform:scale(.986,1.016) }
+      }
+      @keyframes si_mantine_pulse {
+        0%,8% { stroke-dashoffset:10; opacity:0 }
+        14% { opacity:1 }
+        64% { opacity:1 }
+        70%,100% { stroke-dashoffset:-102; opacity:0 }
+      }
+      @keyframes si_mantine_extend {
+        0%,100% { transform:none }
+        17% { transform:scale(.8,1.08) }
+        39% { transform:scale(1.51,.9) }
+        64% { transform:scale(.9,1.04) }
+        83% { transform:scale(1.06,.98) }
+      }
+      @keyframes si_mantine_react {
+        0%,100% { transform:none }
+        23% { transform:translate(-.18px,-.65px) scale(1.05,.9) }
+        40% { transform:translate(-.92px,0) scale(.84,1.21) }
+        58% { transform:translate(-.3px,.74px) scale(1.2,.89) }
+        78% { transform:translate(0,-.22px) scale(.95,1.05) }
+      }
+      .si_mantine_disk { --motion:si_mantine_bounce 740ms; transform-origin:12px 12px }
+      .si_mantine_dot { --motion:si_mantine_react 730ms 25ms; transform-origin:9px 11.9px }
+      .si_mantine_top { --motion:si_mantine_extend 420ms 70ms; transform-origin:11.8px 8.64px }
+      .si_mantine_bottom { --motion:si_mantine_extend 420ms 380ms; transform-origin:11.8px 15.16px }
+      .si_mantine_load, svg.si_mantine:hover .si_mantine_replay { animation:var(--motion) ease-in-out }
+      .si_mantine_replay { transform-origin:inherit }
+      svg.si_mantine:hover .si_mantine_load { transform:none!important }
+      .si_mantine_spark, svg.si_mantine:hover .si_mantine_echo { animation:si_mantine_pulse 800ms linear }
+      svg.si_mantine:hover .si_mantine_spark { visibility:hidden }
+    }
+  </style>
+  <g class="si_mantine_disk si_mantine_load">
+    <g class="si_mantine_replay">
+      <circle cx="12" cy="12" r="10.5" fill="#2498f3"/>
+      <path d="M2.1 15.5a10.5 10.5 0 0 0 19.8 0C18.25 23.12 5.75 23.12 2.1 15.5Z" fill="#0878e6"/>
+    </g>
+  </g>
+  <g fill="#fff">
+    <g class="si_mantine_dot si_mantine_load">
+      <g class="si_mantine_replay">
+        <circle cx="9" cy="11.9" r="1.4"/>
+      </g>
+    </g>
+    <g class="si_mantine_top si_mantine_load">
+      <g class="si_mantine_replay">
+        <path d="M11.8 7.72h3.81a.92.92 0 0 1 0 1.84H11.8Z"/>
+      </g>
+    </g>
+    <g class="si_mantine_bottom si_mantine_load">
+      <g class="si_mantine_replay">
+        <path d="M11.8 14.24h3.81a.92.92 0 0 1 0 1.84H11.8Z"/>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M10.52 7.45C13.8 9.48 13.8 14.32 10.52 16.35" stroke="#fff" stroke-width="1.84"/>
+    <g stroke="#b3f8ff" stroke-width="2.8" stroke-dasharray="9 150">
+      <path class="si_mantine_spark" opacity="0" pathLength="100" d="M10.52 7.45C13.8 9.48 13.8 14.32 10.52 16.35"/>
+      <path class="si_mantine_echo" opacity="0" pathLength="100" d="M10.52 7.45C13.8 9.48 13.8 14.32 10.52 16.35"/>
+    </g>
+  </g>
+</svg>
