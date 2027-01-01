@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_loop" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_loop_wind {
+        0% { stroke-dashoffset: 116 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_loop_spring {
+        0% { transform: scale(.65,.75) rotate(-55deg) }
+        39% { transform: scale(1.064,.91) rotate(10deg) }
+        62% { transform: scale(.957,1.056) rotate(-5deg) }
+        82% { transform: scale(1.022,.978) rotate(2deg) }
+        100% { transform: none }
+      }
+      @keyframes si_loop_echo {
+        0%,26% { transform: scale(.46) rotate(-95deg) }
+        60% { transform: scale(.84,.96) rotate(-16deg) }
+        76% { transform: scale(1.04,1.02) rotate(18deg) }
+        89% { transform: scale(.958,.95) rotate(-7deg) }
+        100% { transform: none }
+      }
+      .si_loop_wind, svg.si_loop:hover .si_loop_wind > path {
+        animation: si_loop_wind 440ms cubic-bezier(.32,.04,.25,1) var(--si_loop_delay) backwards
+      }
+      .si_loop_spring, svg.si_loop:hover .si_loop_spring > g {
+        transform-origin: 12px 12px;
+        animation: si_loop_spring 740ms ease-in-out
+      }
+      .si_loop_echo, svg.si_loop:hover .si_loop_echo > g {
+        transform-origin: 12px 12px;
+        animation: si_loop_echo 800ms ease-in-out
+      }
+      svg.si_loop:hover .si_loop_spring, svg.si_loop:hover .si_loop_echo { transform: none !important }
+      svg.si_loop:hover .si_loop_wind { stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_loop_outer">
+      <path clip-rule="evenodd" d="M1.32 12a10.68 10.68 0 1 1 21.36 0a10.68 10.68 0 1 1-21.36 0Z
+        M2.94 12a9.4 9.4 0 1 1 18.8 0a9.4 9.4 0 1 1-18.8 0Z"/>
+    </clipPath>
+    <clipPath id="si_loop_second">
+      <path clip-rule="evenodd" d="M3.64 12a8.36 8.36 0 1 1 16.72 0a8.36 8.36 0 1 1-16.72 0Z
+        M5.13 11.92a7.14 7.14 0 1 1 14.28 0a7.14 7.14 0 1 1-14.28 0Z"/>
+    </clipPath>
+    <clipPath id="si_loop_third">
+      <path clip-rule="evenodd" d="M5.85 12a6.15 6.15 0 1 1 12.3 0a6.15 6.15 0 1 1-12.3 0Z
+        M7.18 11.79a4.97 4.97 0 1 1 9.94 0a4.97 4.97 0 1 1-9.94 0Z"/>
+    </clipPath>
+    <clipPath id="si_loop_core">
+      <path clip-rule="evenodd" d="M8 12a4 4 0 1 1 8 0a4 4 0 1 1-8 0Z
+        M9.2 11.77a2.84 2.84 0 1 1 5.68 0a2.84 2.84 0 1 1-5.68 0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_loop_spring" fill="none" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="106 140">
+    <g>
+      <g class="si_loop_wind" style="--si_loop_delay:0ms" clip-path="url(#si_loop_outer)">
+        <path stroke="#F37804" pathLength="100" d="M2.13 12a10.04 10.04 0 1 1 20.08 0a10.04 10.04 0 1 1-20.08 0Z"/>
+      </g>
+      <g class="si_loop_wind" style="--si_loop_delay:75ms" clip-path="url(#si_loop_second)">
+        <path stroke="#FFA90A" pathLength="100" d="M4.38 11.96a7.75 7.75 0 1 1 15.5 0a7.75 7.75 0 1 1-15.5 0Z"/>
+      </g>
+      <g class="si_loop_wind" style="--si_loop_delay:155ms" clip-path="url(#si_loop_third)">
+        <path stroke="#F37804" pathLength="100" d="M6.52 11.9a5.56 5.56 0 1 1 11.12 0a5.56 5.56 0 1 1-11.12 0Z"/>
+      </g>
+      <g class="si_loop_echo">
+        <g>
+          <g class="si_loop_wind" style="--si_loop_delay:235ms" clip-path="url(#si_loop_core)">
+            <path stroke="#FFA90A" pathLength="100" d="M8.6 11.88a3.42 3.42 0 1 1 6.84 0a3.42 3.42 0 1 1-6.84 0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

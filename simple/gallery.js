@@ -1786,5 +1786,6 @@ const simpleIcons = {
 "si_logstash":{"title":"Logstash","slug":"logstash","hex":"005571","source":"https://www.elastic.co/brand","guidelines":"https://www.elastic.co/brand","group":5,"jelly":"Database"},
 "si_longhorn":{"title":"Longhorn","slug":"longhorn","hex":"5F224B","source":"https://github.com/longhorn/website/blob/9da045e3527e6f4655dea456837baf656763e92e/static/img/icon-longhorn.svg","guidelines":"https://www.linuxfoundation.org/legal/trademark-usage","group":7,"jelly":"Settings"},
 "si_looker":{"title":"Looker","slug":"looker","hex":"4285F4","source":"https://looker.com","group":5,"jelly":"Search"},
-"si_loom":{"title":"Loom","slug":"loom","hex":"625DF5","source":"https://www.loom.com/press","group":5,"jelly":"Sun"}
+"si_loom":{"title":"Loom","slug":"loom","hex":"625DF5","source":"https://www.loom.com/press","group":5,"jelly":"Sun"},
+"si_loop":{"title":"Loop","slug":"loop","hex":"F29400","source":"https://loop.frontiersin.org","group":2,"jelly":"Retry"}
 }
