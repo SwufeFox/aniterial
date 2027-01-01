@@ -1766,5 +1766,6 @@ const simpleIcons = {
 "si_listmonk":{"title":"listmonk","slug":"listmonk","hex":"0055D4","source":"https://listmonk.app","group":5,"jelly":"Status"},
 "si_lit":{"title":"Lit","slug":"lit","hex":"324FFF","source":"https://github.com/lit/lit.dev/blob/5e59bdb00b7a261d6fdcd6a4ae529e17f6146ed3/packages/lit-dev-content/site/images/flame-favicon.svg","group":5,"jelly":"Gem"},
 "si_litecoin":{"title":"Litecoin","slug":"litecoin","hex":"A6A9AA","source":"https://litecoin-foundation.org/litecoin-branding-guidelines/","guidelines":"https://litecoin-foundation.org/litecoin-branding-guidelines/","group":8,"jelly":"Coin"},
-"si_literal":{"title":"Literal","slug":"literal","hex":"000000","source":"https://literal.club/pages/press","group":8,"jelly":"Sparkles"}
+"si_literal":{"title":"Literal","slug":"literal","hex":"000000","source":"https://literal.club/pages/press","group":8,"jelly":"Sparkles"},
+"si_litiengine":{"title":"LITIENGINE","slug":"litiengine","hex":"00A5BC","source":"https://litiengine.com","group":5,"jelly":"Workflow"}
 }

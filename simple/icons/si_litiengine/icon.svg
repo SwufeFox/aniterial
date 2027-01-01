@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_litiengine" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_litiengine_loom {
+        0%   { transform: rotate(-12deg) scale(.78,.91) }
+        34%  { transform: rotate(3deg) scale(1.01,1.045) }
+        56%  { transform: rotate(-1.7deg) scale(1.055,.94) }
+        74%  { transform: rotate(.7deg) scale(.975,1.034) }
+        89%  { transform: rotate(-.25deg) scale(1.012,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_litiengine_thread {
+        0%   { stroke-dashoffset: 104; stroke-width: 1.04; opacity: 0 }
+        9%   { opacity: 1 }
+        58%  { stroke-dashoffset: 0; stroke-width: 2.48 }
+        73%  { stroke-dashoffset: 10; stroke-width: 2.18 }
+        87%  { stroke-dashoffset: 0; stroke-width: 2.45 }
+        100% { stroke-dashoffset: 0; stroke-width: 2.36 }
+      }
+      .si_litiengine_frame,
+      svg.si_litiengine:hover .si_litiengine_frame > g {
+        transform-origin: 12px 12px;
+        animation: si_litiengine_loom 740ms ease-in-out;
+      }
+      .si_litiengine_strand,
+      svg.si_litiengine:hover .si_litiengine_strand > g {
+        animation: si_litiengine_thread var(--si_litiengine_timing) cubic-bezier(.32,.06,.27,1) backwards;
+      }
+      svg.si_litiengine:hover .si_litiengine_frame { transform: none !important }
+      svg.si_litiengine:hover .si_litiengine_strand {
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        stroke-width: 2.36 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_litiengine_frame" stroke="#00A7BA" stroke-width="2.36" stroke-dasharray="104 200" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_litiengine_strand" style="--si_litiengine_timing:620ms 0ms">
+        <g><path pathLength="100" d="M9 6 3 12 12 21"/></g>
+      </g>
+      <g class="si_litiengine_strand" style="--si_litiengine_timing:480ms 70ms">
+        <g><path pathLength="100" d="M21 12 12 3"/></g>
+      </g>
+      <g class="si_litiengine_strand" style="--si_litiengine_timing:480ms 180ms">
+        <g><path pathLength="100" d="M18 9 12 15"/></g>
+      </g>
+      <g stroke="#9376FF">
+        <g class="si_litiengine_strand" style="--si_litiengine_timing:410ms 285ms">
+          <g><path pathLength="100" d="M9 12 12 9"/></g>
+        </g>
+        <g class="si_litiengine_strand" style="--si_litiengine_timing:410ms 390ms">
+          <g><path pathLength="100" d="M18 15 15 18"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
