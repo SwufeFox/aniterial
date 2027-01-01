@@ -1809,5 +1809,6 @@ const simpleIcons = {
 "si_luogu":{"title":"Luogu","slug":"luogu","hex":"5B9BD5","source":"https://fecdn.luogu.com.cn/columba/static.325908fec383795b.logo-single-color.svg","group":5,"jelly":"Code"},
 "si_lutris":{"title":"Lutris","slug":"lutris","hex":"FF9900","source":"https://github.com/lutris/lutris/blob/f62feaef063868cb39afddefbb9ba7a5928bd978/share/icons/hicolor/scalable/apps/lutris.svg","group":2,"jelly":"Restore"},
 "si_lvgl":{"title":"LVGL","slug":"lvgl","hex":"343839","source":"https://lvgl.io/safari-pinned-tab.svg","aliases":{"aka":["Light and Versatile Graphics Library"]},"group":8,"jelly":"Workspace"},
-"si_lydia":{"title":"Lydia","slug":"lydia","hex":"0180FF","source":"https://lydia-app.com/en/info/press.html","guidelines":"https://lydia-app.com/en/info/press.html","group":5,"jelly":"Wallet"}
+"si_lydia":{"title":"Lydia","slug":"lydia","hex":"0180FF","source":"https://lydia-app.com/en/info/press.html","guidelines":"https://lydia-app.com/en/info/press.html","group":5,"jelly":"Wallet"},
+"si_lyft":{"title":"Lyft","slug":"lyft","hex":"FF00BF","source":"https://www.lyft.com/press","group":7,"jelly":"Invite"}
 }
