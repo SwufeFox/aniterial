@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lining" width="128" height="128" viewBox="0 0 24 24" fill="#ff405e">
+  <defs>
+    <clipPath id="si_lining_wing">
+      <path d="M4.06 14.72C5.99 12.86 8.12 11.12 10.09 10.78C12.64 10.34 17.59 10.66 22.13 11.72C22.61 11.83 22.64 12.24 22.2 12.52C20.35 13.7 17.91 15.51 16.06 15.51C13.88 15.51 11.89 13.13 9.06 13.13C7.14 13.13 5.93 14.95 4.45 15.48C3.91 15.67 3.64 15.12 4.06 14.72Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_lining_arc, .si_lining_arc > g { transform-origin: 1.9px 13.3px }
+      .si_lining_drive, .si_lining_drive > g { transform-origin: 4.2px 15px }
+      .si_lining_fold, .si_lining_fold > g { transform-origin: 12px 13px }
+      .si_lining_arc, svg.si_lining:hover .si_lining_arc > g { animation: si_lining_leap .8s cubic-bezier(.34,0,.25,1) }
+      .si_lining_drive, svg.si_lining:hover .si_lining_drive > g { animation: si_lining_sprint .76s cubic-bezier(.35,0,.22,1) }
+      .si_lining_fold, svg.si_lining:hover .si_lining_fold > g { animation: si_lining_ripple .8s cubic-bezier(.4,0,.2,1) }
+      svg.si_lining:hover :is(.si_lining_arc,.si_lining_drive,.si_lining_fold) { transform: none !important }
+      @keyframes si_lining_leap {
+        0%, 100% { transform: none }
+        12% { transform: translate(-.42px,-.22px) scale(.8,.88) }
+        32% { transform: translate(-.22px,-.52px) scale(1.04,1.24) }
+        50% { transform: translate(.12px,-.29px) scale(1.03,1.05) }
+        67% { transform: translate(-.1px,0) scale(.97,.98) }
+        83% { transform: scale(1,1.035) }
+      }
+      @keyframes si_lining_sprint {
+        0%, 100% { transform: none }
+        21% { transform: translate(0,.34px) rotate(4deg) scale(.68,.8) }
+        45% { transform: translate(.06px,0) rotate(-5deg) scale(1.036,1.1) }
+        65% { transform: rotate(2.3deg) scale(.94,.94) }
+        84% { transform: rotate(-.8deg) scale(1.013,1.02) }
+      }
+      @keyframes si_lining_ripple {
+        0%, 100% { transform: none }
+        19% { transform: translate(-7px,1.95px) scale(1,.72) }
+        37% { transform: translate(-3.8px,-.93px) scale(1,1.12) }
+        56% { transform: translate(3px,-.32px) scale(1,1.18) }
+        74% { transform: translate(-1px,.42px) scale(1,.9) }
+        88% { transform: translate(.25px,-.13px) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lining_arc">
+    <g>
+      <path d="M1.49 12.83C2.53 11.1 4.12 8.94 5.61 7.97C6.53 7.37 7.81 7.18 8.97 7.36C9.58 7.45 9.62 8.16 9.08 8.41C6.5 9.58 4.14 11.58 2.27 13.56C1.78 14.08 1.09 13.49 1.49 12.83Z"/>
+    </g>
+  </g>
+  <g class="si_lining_drive">
+    <g>
+      <g clip-path="url(#si_lining_wing)">
+        <rect x="3" y="10" width="20" height="6"/>
+        <g class="si_lining_fold">
+          <g>
+            <path fill="#dc123e" d="M-4 20C2 17 6.88 12.02 11.02 12.02C13.23 12.02 15.16 13.54 17.65 13.54C20.12 13.54 23.1 11.58 26 10.9L32 10V21H-4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
