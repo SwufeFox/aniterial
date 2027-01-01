@@ -1751,5 +1751,6 @@ const simpleIcons = {
 "si_linkfire":{"title":"Linkfire","slug":"linkfire","hex":"FF3850","source":"https://www.linkfire.com","group":1,"jelly":"Link"},
 "si_linksys":{"title":"Linksys","slug":"linksys","hex":"000000","source":"https://www.linksys.com","group":8,"jelly":"Columns"},
 "si_linktree":{"title":"Linktree","slug":"linktree","hex":"43E55E","source":"https://linktr.ee","group":4,"jelly":"Sprout"},
-"si_linkvertise":{"title":"Linkvertise","slug":"linkvertise","hex":"FF8114","source":"https://linkvertise.com/assets/img/linkvertise_logo_big.svg","group":2,"jelly":"Expand"}
+"si_linkvertise":{"title":"Linkvertise","slug":"linkvertise","hex":"FF8114","source":"https://linkvertise.com/assets/img/linkvertise_logo_big.svg","group":2,"jelly":"Expand"},
+"si_linphone":{"title":"Linphone","slug":"linphone","hex":"FF5E00","source":"https://gitlab.linphone.org/BC/public/linphone-desktop/-/blob/90dff93a24cafb6a0144b345233ca53bf8c3d92e/Linphone/data/image/logo.svg","group":2,"jelly":"Repost"}
 }
