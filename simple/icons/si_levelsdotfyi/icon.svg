@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_levelsdotfyi" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Levels.fyi">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_levelsdotfyi_rise {
+        0%   { transform: scaleY(.025); opacity: 0 }
+        8%   { opacity: 1 }
+        49%  { transform: scaleY(var(--si_levelsdotfyi_peak)) }
+        70%  { transform: scaleY(.96) }
+        87%  { transform: scaleY(1.012) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_levelsdotfyi_climb {
+        0%, 31% { stroke-dashoffset: 18; opacity: 0 }
+        36%     { opacity: 1 }
+        74%     { stroke-dashoffset: 0; transform: scale(1.044) }
+        86%     { transform: scale(.972) }
+        94%     { transform: scale(1.009) }
+        100%    { stroke-dashoffset: 0; transform: scale(1) }
+      }
+      .si_levelsdotfyi_step,
+      svg.si_levelsdotfyi:hover .si_levelsdotfyi_step > path {
+        transform-origin: 12px 22px;
+        animation: si_levelsdotfyi_rise 370ms var(--si_levelsdotfyi_delay) cubic-bezier(.25,.05,.27,1) backwards;
+      }
+      .si_levelsdotfyi_rail,
+      svg.si_levelsdotfyi:hover .si_levelsdotfyi_rail > path {
+        transform-origin: 2.5px 14.3px;
+        animation: si_levelsdotfyi_climb 800ms cubic-bezier(.42,0,.25,1);
+      }
+      svg.si_levelsdotfyi:hover .si_levelsdotfyi_step,
+      svg.si_levelsdotfyi:hover .si_levelsdotfyi_rail {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#397BEC">
+    <g class="si_levelsdotfyi_step" style="--si_levelsdotfyi_delay:0ms;--si_levelsdotfyi_peak:1.21">
+      <path d="M2.8 19.1Q2.8 17.8 4.1 17.8H6.6Q7.8 17.8 7.8 19V22H4.15Q2.8 22 2.8 20.65Z"/>
+    </g>
+    <g class="si_levelsdotfyi_step" style="--si_levelsdotfyi_delay:94ms;--si_levelsdotfyi_peak:1.11">
+      <path d="M6.55 15.25Q6.55 14.05 7.75 14.05H10.35Q11.55 14.05 11.55 15.25V22H6.55Z"/>
+    </g>
+    <g class="si_levelsdotfyi_step" style="--si_levelsdotfyi_delay:188ms;--si_levelsdotfyi_peak:1.076">
+      <path d="M10.3 11.5Q10.3 10.3 11.5 10.3H14.1Q15.3 10.3 15.3 11.5V22H10.3Z"/>
+    </g>
+    <g class="si_levelsdotfyi_step" style="--si_levelsdotfyi_delay:282ms;--si_levelsdotfyi_peak:1.057">
+      <path d="M14.05 7.75Q14.05 6.55 15.25 6.55H17.85Q19.05 6.55 19.05 7.75V22H14.05Z"/>
+    </g>
+    <g class="si_levelsdotfyi_step" style="--si_levelsdotfyi_delay:376ms;--si_levelsdotfyi_peak:1.046">
+      <path d="M17.8 4Q17.8 2.8 19 2.8H20.65Q22 2.8 22 4.15V20.65Q22 22 20.65 22H17.8Z"/>
+    </g>
+  </g>
+  <g class="si_levelsdotfyi_rail" stroke="#0DB598" stroke-width="2" stroke-linecap="round" stroke-dasharray="18 36">
+    <path d="M2.5 14.3L14.3 2.5"/>
+  </g>
+</svg>
