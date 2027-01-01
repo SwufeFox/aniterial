@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_meta" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_meta_bend {
+      0%   { transform: scale(.86,.64) }
+      22%  { transform: scale(.955,1.115) }
+      48%  { transform: scale(1.045,.89) }
+      67%  { transform: scale(.97,1.075) }
+      88%  { transform: scale(1.027,.945) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_meta_over {
+      from { stroke-dashoffset: 101; stroke-width: 1.6 }
+      to   { stroke-dashoffset: 0; stroke-width: 2.4 }
+    }
+    @keyframes si_meta_under {
+      0%   { stroke-dashoffset: 104; stroke-width: 2.35 }
+      74%  { stroke-dashoffset: 0; stroke-width: 2.55 }
+      88%  { stroke-dashoffset: 0; stroke-width: 2.29 }
+      100% { stroke-dashoffset: 0; stroke-width: 2.4 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_meta_flex, svg.si_meta:hover .si_meta_replay {
+        transform-origin: 12px 17.8px;
+        animation: si_meta_bend 750ms ease-in-out;
+      }
+      svg.si_meta:hover .si_meta_flex { transform: none !important }
+      .si_meta_cobalt, svg.si_meta:hover .si_meta_cobalt path {
+        animation: si_meta_over 365ms cubic-bezier(.37,.06,.4,1);
+      }
+      .si_meta_sky, svg.si_meta:hover .si_meta_sky path {
+        animation: si_meta_under 455ms cubic-bezier(.35,.04,.42,1) 345ms backwards;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_meta_flex" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_meta_replay">
+      <g class="si_meta_sky" stroke="#41B2FF">
+        <path pathLength="100" stroke-dasharray="103 130"
+          d="M21.3 14.2C21.3 10.31 19.17 6.2 16.49 6.2
+             C14.21 6.2 12.72 8.87 10.9 11.87
+             C8.42 15.96 7.38 17.8 5.4 17.8
+             C3.54 17.8 2.7 16.34 2.7 14.2"/>
+      </g>
+      <g class="si_meta_cobalt" stroke="#155AF1">
+        <path pathLength="100" stroke-dasharray="103 130"
+          d="M2.7 14.2C2.7 10.32 4.76 6.2 7.61 6.2
+             C9.64 6.2 11.07 8.06 12.4 10.1
+             C15.03 14.14 16.33 17.8 18.84 17.8
+             C20.58 17.8 21.3 16.31 21.3 14.2"/>
+      </g>
+    </g>
+  </g>
+</svg>
