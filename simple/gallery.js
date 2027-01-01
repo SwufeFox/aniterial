@@ -1740,5 +1740,6 @@ const simpleIcons = {
 "si_lichess":{"title":"Lichess","slug":"lichess","hex":"000000","source":"https://lichess.org/about","group":8,"jelly":"Search"},
 "si_lidl":{"title":"Lidl","slug":"lidl","hex":"0050AA","source":"https://www.lidl.de","group":5,"jelly":"History"},
 "si_lifx":{"title":"LIFX","slug":"lifx","hex":"000000","source":"https://www.lifx.com/pages/press-enquiries","guidelines":"https://www.dropbox.com/sh/i9khucz3ucy0q5v/AACrbtcpEIS0PdP84RdkhoAFa/Guides","group":8,"jelly":"Lightbulb"},
-"si_lightburn":{"title":"LightBurn","slug":"lightburn","hex":"57182D","source":"https://lightburnsoftware.com","group":7,"jelly":"Flame"}
+"si_lightburn":{"title":"LightBurn","slug":"lightburn","hex":"57182D","source":"https://lightburnsoftware.com","group":7,"jelly":"Flame"},
+"si_lighthouse":{"title":"Lighthouse","slug":"lighthouse","hex":"F44B21","source":"https://github.com/GoogleChrome/lighthouse/blob/80d2e6c1948f232ec4f1bdeabc8bc632fc5d0bfd/assets/lh_favicon.svg","group":1,"jelly":"Home"}
 }
