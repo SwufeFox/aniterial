@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_milvus" fill="#0CAEEB">
+  <style>
+    .si_milvus_eye, .si_milvus_eye > g,
+    .si_milvus_iris, .si_milvus_iris > g { transform-origin: 11.5px 12px }
+    .si_milvus_tip, .si_milvus_tip > g { transform-origin: 21px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_milvus_eye, svg.si_milvus:hover .si_milvus_eye > g {
+        animation: si_milvus_squint 800ms ease-in-out;
+      }
+      .si_milvus_iris, svg.si_milvus:hover .si_milvus_iris > g {
+        animation: si_milvus_look 800ms ease-in-out;
+      }
+      .si_milvus_tip, svg.si_milvus:hover .si_milvus_tip > g {
+        animation: si_milvus_point 800ms ease-in-out;
+      }
+      svg.si_milvus:hover .si_milvus_auto { transform: none !important }
+      @keyframes si_milvus_squint {
+        0%, 92%, 100% { transform: none }
+        20% { transform: translateX(-.35px) scale(1.03,.65) }
+        39% { transform: translateX(.35px) scale(.96,1.13) }
+        58% { transform: translateX(.18px) scale(1.01,.96) }
+        75% { transform: translateX(-.09px) scale(.99,1.035) }
+      }
+      @keyframes si_milvus_look {
+        0%, 95%, 100% { transform: none }
+        20% { transform: translateX(-1.65px) scale(.76,.48) }
+        39% { transform: translateX(1.4px) scale(.7,1.1) }
+        58% { transform: translateX(1.05px) scale(.8,.92) }
+        75% { transform: translateX(-.28px) scale(.99,1.04) }
+      }
+      @keyframes si_milvus_point {
+        0%, 24%, 100% { transform: none }
+        34% { transform: translateX(-.26px) scale(.88,1.17) }
+        49% { transform: translateX(.49px) scale(1.2,.86) }
+        65% { transform: translateX(-.17px) scale(.92,1.1) }
+        81% { transform: translateX(.24px) scale(1.06,.97) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_milvus_auto si_milvus_eye">
+    <g>
+      <path fill-rule="evenodd" d="M1.77 11.36 6.23 7A7.1 7.1 0 1 1 6.23 17L1.77 12.64Q1.12 12 1.77 11.36ZM4.51 11.57 7.85 8.35A5.15 5.15 0 1 1 7.85 15.65L4.51 12.43Q4.06 12 4.51 11.57Z"/>
+    </g>
+  </g>
+  <g class="si_milvus_auto si_milvus_iris">
+    <g>
+      <circle fill="#088BF2" cx="11.5" cy="12" r="3.35"/>
+    </g>
+  </g>
+  <g class="si_milvus_auto si_milvus_tip">
+    <g>
+      <path d="M19.84 9.8C19.77 9.45 20.16 9.28 20.4 9.51L22.26 11.38Q22.87 12 22.26 12.62L20.4 14.49C20.16 14.72 19.77 14.55 19.84 14.2Q20.41 12 19.84 9.8Z"/>
+    </g>
+  </g>
+</svg>
