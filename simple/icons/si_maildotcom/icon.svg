@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_maildotcom" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_maildotcom_arrive {
+        0%   { transform: translate(-3.6px,-2.4px) rotate(-16deg) scale(.58,.4) }
+        23%  { transform: translate(.28px,1.6px) rotate(3deg) scale(1.024,.72) }
+        44%  { transform: translate(.06px,-.12px) rotate(-1.6deg) scale(.96,1.053) }
+        64%  { transform: translate(-.1px,.21px) rotate(.72deg) scale(1.018,.962) }
+        83%  { transform: rotate(-.22deg) scale(.994,1.012) }
+        100% { transform: none }
+      }
+      @keyframes si_maildotcom_unfold {
+        0%, 16% { transform: rotate(-13deg) }
+        49%  { transform: rotate(1.6deg) }
+        68%  { transform: rotate(-2deg) }
+        86%  { transform: rotate(.5deg) }
+        100% { transform: none }
+      }
+      @keyframes si_maildotcom_arch {
+        0%   { transform: scaleY(.75) }
+        18%  { transform: scaleY(.55) }
+        44%  { transform: scaleY(1.138) }
+        65%  { transform: scaleY(.925) }
+        83%  { transform: scaleY(1.033) }
+        100% { transform: none }
+      }
+      .si_maildotcom_letter, svg.si_maildotcom:hover .si_maildotcom_letter > g {
+        transform-origin: 12px 12px;
+        animation: si_maildotcom_arrive 740ms cubic-bezier(.32,.04,.27,1);
+      }
+      .si_maildotcom_fold, svg.si_maildotcom:hover .si_maildotcom_fold > g {
+        transform-origin: 21.5px 22px;
+        animation: si_maildotcom_unfold 700ms ease-in-out;
+      }
+      .si_maildotcom_lobe, svg.si_maildotcom:hover .si_maildotcom_lobe > g {
+        transform-origin: 12px 14.9px;
+        animation: si_maildotcom_arch 620ms ease-in-out 80ms backwards;
+      }
+      .si_maildotcom_late, svg.si_maildotcom:hover .si_maildotcom_late > g {
+        animation-delay: 180ms;
+      }
+      svg.si_maildotcom:hover .si_maildotcom_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_maildotcom_edge">
+      <path d="M3.1 1.75H16.8C20.2 1.75 22.4 3.96 22.4 7.4V21.12C22.4 21.94 21.81 22.43 20.99 22.24L3.78 18.18C2.32 17.83 1.6 16.9 1.6 15.4V3.25Q1.6 1.75 3.1 1.75Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_maildotcom_load si_maildotcom_letter">
+    <g>
+      <g clip-path="url(#si_maildotcom_edge)">
+        <path fill="#0857A6" d="M1 1H23V23H1Z"/>
+        <g class="si_maildotcom_load si_maildotcom_fold">
+          <g>
+            <path fill="#00C6AD" d="M0 15.15 24 22.45V25H0Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#fff">
+        <g class="si_maildotcom_load si_maildotcom_lobe">
+          <g>
+            <path d="M4.2 5.96Q4.2 4.94 5.22 4.94H8.78C11.52 4.94 13.34 6.72 13.34 9.45V14.06Q13.34 14.9 12.5 14.9H11.5Q10.66 14.9 10.66 14.06V9.45C10.66 8.17 9.94 7.48 8.78 7.48S6.88 8.17 6.88 9.45V14.06Q6.88 14.9 6.04 14.9H5.04Q4.2 14.9 4.2 14.06Z"/>
+          </g>
+        </g>
+        <g class="si_maildotcom_load si_maildotcom_lobe si_maildotcom_late">
+          <g>
+            <path d="M10.72 13.75V9.45C10.72 6.72 12.48 4.94 15.22 4.94S19.8 6.72 19.8 9.45V14.06Q19.8 14.9 18.96 14.9H17.96Q17.12 14.9 17.12 14.06V9.45C17.12 8.17 16.38 7.48 15.22 7.48S13.28 8.17 13.28 9.45V13.75Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
