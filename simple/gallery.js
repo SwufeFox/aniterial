@@ -1907,5 +1907,6 @@ const simpleIcons = {
 "si_metro":{"title":"Metro","slug":"metro","hex":"EF4242","source":"https://facebook.github.io/metro/","group":1,"jelly":"Model"},
 "si_metrodelaciudaddemexico":{"title":"Metro de la Ciudad de México","slug":"metrodelaciudaddemexico","hex":"F77E1C","source":"https://es.wikipedia.org/wiki/Archivo:Metro_de_la_Ciudad_de_M%C3%A9xico_(logo)_version_2019.svg","group":2,"jelly":"Columns"},
 "si_metrodemadrid":{"title":"Metro de Madrid","slug":"metrodemadrid","hex":"255E9C","source":"https://commons.wikimedia.org/wiki/File:MetroMadridLogo.svg","group":5,"jelly":"Location"},
-"si_metrodeparis":{"title":"Métro de Paris","slug":"metrodeparis","hex":"003E95","source":"https://www.ratp.fr","group":5,"jelly":"Status"}
+"si_metrodeparis":{"title":"Métro de Paris","slug":"metrodeparis","hex":"003E95","source":"https://www.ratp.fr","group":5,"jelly":"Status"},
+"si_mewe":{"title":"MeWe","slug":"mewe","hex":"17377F","source":"https://mewe.com","group":5,"jelly":"Users"}
 }
