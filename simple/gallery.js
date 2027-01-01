@@ -1918,5 +1918,6 @@ const simpleIcons = {
 "si_microstation":{"title":"Microstation","slug":"microstation","hex":"62BB47","source":"https://www.bentley.com/software/microstation","group":4,"jelly":"Upload"},
 "si_microstrategy":{"title":"MicroStrategy","slug":"microstrategy","hex":"D9232E","source":"https://www.microstrategy.com/en/company/press-kit","guidelines":"https://www.microstrategy.com/en/company/press-kit","group":1,"jelly":"Columns"},
 "si_midi":{"title":"MIDI","slug":"midi","hex":"000000","source":"https://en.wikipedia.org/wiki/MIDI","group":8,"jelly":"Voice"},
-"si_migadu":{"title":"Migadu","slug":"migadu","hex":"0043CE","source":"https://migadu.com","group":5,"jelly":"Mail"}
+"si_migadu":{"title":"Migadu","slug":"migadu","hex":"0043CE","source":"https://migadu.com","group":5,"jelly":"Mail"},
+"si_mihon":{"title":"Mihon","slug":"mihon","hex":"0058A0","source":"https://github.com/mihonapp/mihon/blob/0cb1925cf158155665f3173bccb93f39d84b71e0/app/src/main/res/drawable/ic_mihon.xml","group":5,"jelly":"Knowledge"}
 }
