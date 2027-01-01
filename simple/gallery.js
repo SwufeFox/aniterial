@@ -1717,5 +1717,6 @@ const simpleIcons = {
 "si_leroymerlin":{"title":"Leroy Merlin","slug":"leroymerlin","hex":"78BE20","source":"https://www.leroymerlin.fr","group":4,"jelly":"Home"},
 "si_leslibraires":{"title":"Les libraires","slug":"leslibraires","hex":"CF4A0C","source":"https://www.leslibraires.ca","group":2,"jelly":"Reasoning"},
 "si_less":{"title":"Less","slug":"less","hex":"1D365D","source":"https://github.com/less/logo/blob/c9c10c328cfc00071e92443934b35e389310abf8/less_logo.ai","group":5,"jelly":"Code"},
-"si_letsencrypt":{"title":"Let's Encrypt","slug":"letsencrypt","hex":"003A70","source":"https://letsencrypt.org/trademarks/","guidelines":"https://letsencrypt.org/trademarks/","license":{"type":"CC-BY-NC-4.0"},"group":5,"jelly":"Lock"}
+"si_letsencrypt":{"title":"Let's Encrypt","slug":"letsencrypt","hex":"003A70","source":"https://letsencrypt.org/trademarks/","guidelines":"https://letsencrypt.org/trademarks/","license":{"type":"CC-BY-NC-4.0"},"group":5,"jelly":"Lock"},
+"si_letterboxd":{"title":"Letterboxd","slug":"letterboxd","hex":"202830","source":"https://letterboxd.com/about/brand/","guidelines":"https://letterboxd.com/about/brand/","group":5,"jelly":"More"}
 }
