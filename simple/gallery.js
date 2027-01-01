@@ -1925,5 +1925,6 @@ const simpleIcons = {
 "si_milanote":{"title":"Milanote","slug":"milanote","hex":"31303A","source":"https://milanote.com","group":5,"jelly":"File"},
 "si_milvus":{"title":"Milvus","slug":"milvus","hex":"00A1EA","source":"https://github.com/milvus-io/artwork/blob/e30bffa2b0632b0d4cefcdd4e1a2c09fee5b0d28/icon/black/milvus-icon-black.svg","group":5,"jelly":"Eye"},
 "si_minds":{"title":"Minds","slug":"minds","hex":"FED12F","source":"https://www.minds.com/branding","license":{"type":"CC-BY-SA-4.0"},"group":3,"jelly":"Lightbulb"},
-"si_mingww64":{"title":"MinGW-w64","slug":"mingww64","hex":"000000","source":"https://www.mingw-w64.org","group":8,"jelly":"Group"}
+"si_mingww64":{"title":"MinGW-w64","slug":"mingww64","hex":"000000","source":"https://www.mingw-w64.org","group":8,"jelly":"Group"},
+"si_mini":{"title":"Mini","slug":"mini","hex":"000000","source":"https://mini.com","group":8,"jelly":"Expand"}
 }

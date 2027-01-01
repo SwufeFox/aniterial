@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mini" viewBox="0 0 24 24" width="128" height="128" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_mini_wing {
+      stroke-dasharray: var(--si_mini_span) 16;
+      stroke-dashoffset: .67;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mini_lift, svg.si_mini:hover .si_mini_lift_replay {
+        transform-origin: 12px 12px;
+        animation: si_mini_takeoff 750ms cubic-bezier(.35,0,.25,1);
+      }
+      .si_mini_wing, svg.si_mini:hover .si_mini_wing_replay {
+        animation: si_mini_extend 495ms cubic-bezier(.25,.03,.28,1) var(--si_mini_lag) backwards;
+      }
+      svg.si_mini:hover .si_mini_lift { transform: none !important }
+      svg.si_mini:hover .si_mini_wing { stroke-dashoffset: .67 !important }
+      @keyframes si_mini_takeoff {
+        0% { transform: translateY(-1.15px) scale(1.09,1.13) }
+        18% { transform: translateY(.7px) scale(1.1,.875) }
+        39% { transform: translateY(-.64px) scale(1,1.1) }
+        62% { transform: translateY(.27px) scale(1,.97) }
+        82% { transform: translateY(-.1px) scale(1,1.01) }
+        100% { transform: none }
+      }
+      @keyframes si_mini_extend {
+        0% { stroke-dashoffset: calc(var(--si_mini_span) + .1px) }
+        52% { stroke-dashoffset: .02 }
+        75% { stroke-dashoffset: .87 }
+        89% { stroke-dashoffset: .6 }
+        100% { stroke-dashoffset: .67 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" pointer-events="all"/>
+  <g class="si_mini_lift">
+    <g class="si_mini_lift_replay">
+      <g stroke="#9579ff" stroke-width="1.18">
+        <g class="si_mini_wing" style="--si_mini_span:6.76px;--si_mini_lag:80ms">
+          <path class="si_mini_wing_replay" d="M8.04 8.25H1.28M15.96 8.25H22.72"/>
+        </g>
+        <g class="si_mini_wing" style="--si_mini_span:4.06px;--si_mini_lag:155ms">
+          <path class="si_mini_wing_replay" d="M6.64 10.75H2.58M17.36 10.75H21.42"/>
+        </g>
+        <g class="si_mini_wing" style="--si_mini_span:2.76px;--si_mini_lag:230ms">
+          <path class="si_mini_wing_replay" d="M6.64 13.25H3.88M17.36 13.25H20.12"/>
+        </g>
+        <g class="si_mini_wing" style="--si_mini_span:2.65px;--si_mini_lag:305ms">
+          <path class="si_mini_wing_replay" d="M8.04 15.75H5.39M15.96 15.75H18.61"/>
+        </g>
+      </g>
+      <circle cx="12" cy="12" r="5.48" stroke="#7651f1" stroke-width="1.22"/>
+    </g>
+  </g>
+  <path stroke="#7651f1" stroke-width=".7" d="M8.25 13.25V10.75L9 12.05 9.75 10.75V13.25M11.25 10.75V13.25M12.75 13.25V10.75L14.25 13.25V10.75M15.75 10.75V13.25"/>
+</svg>
