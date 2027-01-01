@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_monero">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_monero_disc, .si_monero_disc > g,
+      .si_monero_crown, .si_monero_crown > g { transform-origin: 12px 12px }
+      .si_monero_panel, .si_monero_panel > g { transform-origin: 12px 22.5px }
+      .si_monero_line, .si_monero_line > g { transform-origin: 12px 16.4px }
+
+      .si_monero_disc, svg.si_monero:hover .si_monero_disc > g { animation: si_monero_spring 750ms ease-in-out }
+      .si_monero_crown, svg.si_monero:hover .si_monero_crown > g { animation: si_monero_roll 690ms ease-in-out }
+      .si_monero_panel, svg.si_monero:hover .si_monero_panel > g { animation: si_monero_rise 750ms ease-in-out }
+      .si_monero_rim, svg.si_monero:hover .si_monero_rim > g { animation: si_monero_echo 800ms ease-in-out }
+      .si_monero_line, svg.si_monero:hover .si_monero_line > g { animation: si_monero_write 750ms cubic-bezier(.3,0,.65,1) }
+      svg.si_monero:hover .si_monero_load { transform: none !important }
+      svg.si_monero:hover .si_monero_line { stroke-dashoffset: 0 !important }
+
+      @keyframes si_monero_spring {
+        0% { transform: translateY(1.1px) rotate(-11deg) scale(.88,.72) }
+        23% { transform: translateY(-.27px) rotate(-3deg) scale(.96,1.05) }
+        44% { transform: rotate(2deg) scale(1.02,.985) }
+        63% { transform: translateY(.45px) rotate(3deg) scale(1.056,.9) }
+        80% { transform: translateY(-.15px) rotate(-1deg) scale(.985,1.025) }
+        100% { transform: none }
+      }
+      @keyframes si_monero_roll {
+        0% { transform: rotate(-39deg) }
+        43% { transform: rotate(11deg) }
+        73% { transform: rotate(-4deg) }
+        100% { transform: none }
+      }
+      @keyframes si_monero_write {
+        0% { stroke-dashoffset: 46; transform: scaleY(.6) }
+        38% { transform: scaleY(1.09) }
+        63% { stroke-dashoffset: 0; transform: scaleY(.91) }
+        81% { transform: scaleY(1.04) }
+        100% { stroke-dashoffset: 0; transform: none }
+      }
+      @keyframes si_monero_rise {
+        0%, 23% { transform: scaleY(.11) }
+        45% { transform: scaleY(.36) }
+        65% { transform: scaleY(.94) }
+        79% { transform: scaleY(1.046) }
+        91% { transform: scaleY(.989) }
+        100% { transform: none }
+      }
+      @keyframes si_monero_echo {
+        0%, 52% { transform: translateY(1.5px) }
+        74% { transform: translateY(-.55px) }
+        87% { transform: translateY(.22px) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_monero_round">
+      <circle cx="12" cy="12" r="10.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_monero_disc si_monero_load">
+    <g>
+      <g clip-path="url(#si_monero_round)">
+        <rect width="24" height="24" fill="#ff7212"/>
+        <g class="si_monero_crown si_monero_load">
+          <g>
+            <path fill="#ffbf38" d="M0 0H24V9.2Q22.45 11.6 21.5 9.9C19.98 5.86 16.35 3.2 12 3.2S4.02 5.86 2.5 9.9Q1.55 11.6 0 9.2Z"/>
+          </g>
+        </g>
+        <g class="si_monero_panel si_monero_load">
+          <g>
+            <path fill="#59738a" d="M0 16.4H6.35V9.05L12 14.7 17.65 9.05V16.4H24V24H0Z"/>
+            <g class="si_monero_rim si_monero_load">
+              <g>
+                <path fill="#3a5369" d="M0 16.4H4.1A9.04 9.04 0 0 0 19.9 16.4H24V24H0Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="si_monero_line si_monero_load" fill="none" stroke="#fff" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="46 54">
+          <g>
+            <path d="M0 16.4H6.35V9.05L12 14.7 17.65 9.05V16.4H24"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
