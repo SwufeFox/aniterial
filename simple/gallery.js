@@ -1791,5 +1791,6 @@ const simpleIcons = {
 "si_loopback":{"title":"LoopBack","slug":"loopback","hex":"3F5DFF","source":"https://loopback.io/resources","group":5,"jelly":"Link"},
 "si_loops":{"title":"Loops","slug":"loops","hex":"FC5200","source":"https://app.loops.so/loops.svg","group":2,"jelly":"Attach"},
 "si_lootcrate":{"title":"Loot Crate","slug":"lootcrate","hex":"1E1E1E","source":"https://lootcrate.com","group":8,"jelly":"Archive"},
-"si_lospec":{"title":"Lospec","slug":"lospec","hex":"EAEAEA","source":"https://lospec.com/brand","guidelines":"https://lospec.com/brand","group":8,"jelly":"Image"}
+"si_lospec":{"title":"Lospec","slug":"lospec","hex":"EAEAEA","source":"https://lospec.com/brand","guidelines":"https://lospec.com/brand","group":8,"jelly":"Image"},
+"si_lotpolishairlines":{"title":"LOT Polish Airlines","slug":"lotpolishairlines","hex":"11397E","source":"https://www.lot.com/us/en/kaleidoscope-inflight-magazine","group":5,"jelly":"Share"}
 }
