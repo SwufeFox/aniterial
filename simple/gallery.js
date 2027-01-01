@@ -1715,5 +1715,6 @@ const simpleIcons = {
 "si_leptos":{"title":"Leptos","slug":"leptos","hex":"EF3939","source":"https://github.com/leptos-rs/leptos/blob/6fac92cb6298f1bfa72464de47e33e47b5e5857d/logos/Simple_Icon.svg","group":1,"jelly":"Context"},
 "si_lerna":{"title":"Lerna","slug":"lerna","hex":"C084FC","source":"https://user-images.githubusercontent.com/900523/173044458-fd0b57f6-6374-4265-98b5-eb8f55fe1fb3.svg","group":6,"jelly":"File"},
 "si_leroymerlin":{"title":"Leroy Merlin","slug":"leroymerlin","hex":"78BE20","source":"https://www.leroymerlin.fr","group":4,"jelly":"Home"},
-"si_leslibraires":{"title":"Les libraires","slug":"leslibraires","hex":"CF4A0C","source":"https://www.leslibraires.ca","group":2,"jelly":"Reasoning"}
+"si_leslibraires":{"title":"Les libraires","slug":"leslibraires","hex":"CF4A0C","source":"https://www.leslibraires.ca","group":2,"jelly":"Reasoning"},
+"si_less":{"title":"Less","slug":"less","hex":"1D365D","source":"https://github.com/less/logo/blob/c9c10c328cfc00071e92443934b35e389310abf8/less_logo.ai","group":5,"jelly":"Code"}
 }
