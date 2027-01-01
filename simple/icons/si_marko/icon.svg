@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_marko" fill="#bd0a5b" role="img" aria-label="Marko">
+  <style>
+    .si_marko_left { --spread: -.88px; --lag: 0ms; --pivot: 4.3px 12px }
+    .si_marko_v { --spread: -.34px; --lag: 50ms; --pivot: 8.6px 9.2px }
+    .si_marko_first { --spread: .29px; --lag: 100ms; --pivot: 14.8px 12px }
+    .si_marko_last { --spread: 1px; --lag: 150ms; --pivot: 19.6px 12px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_marko_wave, svg.si_marko:hover .si_marko_wave > g {
+        transform-origin: var(--pivot);
+        animation: si_marko_ripple 650ms ease-in-out var(--lag);
+      }
+      svg.si_marko:hover .si_marko_wave { transform: none !important }
+      @keyframes si_marko_ripple {
+        0%, 100% { transform: none }
+        13% { transform: translate(calc(var(--spread) * .63), .44px) scale(1,.9) }
+        39% { transform: translate(var(--spread), -2.12px) scale(.91,1.08) }
+        68% { transform: translate(calc(var(--spread) * .66), .5px) scale(.99,.94) }
+        87% { transform: translate(calc(var(--spread) * .16), -.16px) scale(1,1.02) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_marko_wave si_marko_left">
+    <g>
+      <path d="M1.67 12.53 2.35 11.53 4.73 11.25 4.4 11.81Q4.29 12 4.4 12.19L7.16 16.95Q7.59 17.7 6.74 17.7H5.23Q4.75 17.7 4.49 17.26Z"/>
+      <path fill="#fa2076" d="M1.67 12.53Q1.36 12 1.67 11.47L3.61 8.1Q4.02 7.39 4.43 8.1L5.28 9.57Q5.5 9.94 5.28 10.31L4.73 11.25Z"/>
+    </g>
+  </g>
+  <g class="si_marko_wave si_marko_v">
+    <g>
+      <path fill="#fa2076" d="M9.44 9.01Q9.59 9.26 9.73 9.01L10.11 8.35Q10.51 7.65 10.92 8.35L11.74 9.77Q11.95 10.13 11.74 10.49L10.99 11.78 9.18 11.11Z"/>
+      <path d="M9.44 9.01 10.99 11.78Q10.79 12.1 10.34 12.1H8.94Q8.44 12.1 8.18 11.65L5.54 7.05Q5.11 6.3 5.99 6.3H7.41Q7.9 6.3 8.16 6.75Z"/>
+    </g>
+  </g>
+  <g class="si_marko_wave si_marko_first">
+    <g>
+      <g id="si_marko_fold">
+        <path d="M14.68 11.74 16.35 11.87 16.25 14.42 14.59 17.27Q14.34 17.7 13.86 17.7H12.42Q11.52 17.7 11.97 16.94L14.68 12.26Q14.83 12 14.68 11.74Z"/>
+        <path fill="#fa2076" d="M14.68 11.74 11.97 7.06Q11.52 6.3 12.42 6.3H13.86Q14.34 6.3 14.59 6.73L17.36 11.5Q17.66 12 17.36 12.5L16.25 14.42Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_marko_wave si_marko_last">
+    <g>
+      <use href="#si_marko_fold" x="4.8"/>
+    </g>
+  </g>
+</svg>
