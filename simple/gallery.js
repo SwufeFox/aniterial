@@ -1768,5 +1768,6 @@ const simpleIcons = {
 "si_litecoin":{"title":"Litecoin","slug":"litecoin","hex":"A6A9AA","source":"https://litecoin-foundation.org/litecoin-branding-guidelines/","guidelines":"https://litecoin-foundation.org/litecoin-branding-guidelines/","group":8,"jelly":"Coin"},
 "si_literal":{"title":"Literal","slug":"literal","hex":"000000","source":"https://literal.club/pages/press","group":8,"jelly":"Sparkles"},
 "si_litiengine":{"title":"LITIENGINE","slug":"litiengine","hex":"00A5BC","source":"https://litiengine.com","group":5,"jelly":"Workflow"},
-"si_livechat":{"title":"LiveChat","slug":"livechat","hex":"FF5100","source":"https://livechat.design","guidelines":"https://livechat.design","group":2,"jelly":"Reasoning"}
+"si_livechat":{"title":"LiveChat","slug":"livechat","hex":"FF5100","source":"https://livechat.design","guidelines":"https://livechat.design","group":2,"jelly":"Reasoning"},
+"si_livejournal":{"title":"LiveJournal","slug":"livejournal","hex":"00B0EA","source":"https://www.livejournal.com","group":5,"jelly":"Edit"}
 }
