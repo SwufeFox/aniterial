@@ -1763,5 +1763,6 @@ const simpleIcons = {
 "si_lionair":{"title":"Lion Air","slug":"lionair","hex":"ED3237","source":"https://lionairthai.com/en/","group":1,"jelly":"Share"},
 "si_liquibase":{"title":"Liquibase","slug":"liquibase","hex":"2962FF","source":"https://www.liquibase.com/brand","guidelines":"https://www.liquibase.com/brand","group":5,"jelly":"Database"},
 "si_listenhub":{"title":"ListenHub","slug":"listenhub","hex":"000000","source":"https://listenhub.ai","group":8,"jelly":"Activity"},
-"si_listmonk":{"title":"listmonk","slug":"listmonk","hex":"0055D4","source":"https://listmonk.app","group":5,"jelly":"Status"}
+"si_listmonk":{"title":"listmonk","slug":"listmonk","hex":"0055D4","source":"https://listmonk.app","group":5,"jelly":"Status"},
+"si_lit":{"title":"Lit","slug":"lit","hex":"324FFF","source":"https://github.com/lit/lit.dev/blob/5e59bdb00b7a261d6fdcd6a4ae529e17f6146ed3/packages/lit-dev-content/site/images/flame-favicon.svg","group":5,"jelly":"Gem"}
 }

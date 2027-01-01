@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lit" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_lit_right {
+      --si_lit_pin:16.35px 14.2px;
+      --si_lit_press:scale(.68,.77) skewX(-6deg);
+      --si_lit_flare:scale(1.16,1.08) skewX(3deg);
+      --si_lit_light:#688dff;
+      --si_lit_wait:0ms;
+    }
+    .si_lit_center {
+      --si_lit_pin:12px 10px;
+      --si_lit_press:scale(1,.83);
+      --si_lit_flare:scale(1.04,1.17);
+      --si_lit_light:#36c6ff;
+      --si_lit_wait:80ms;
+    }
+    .si_lit_left {
+      --si_lit_pin:7.65px 14.2px;
+      --si_lit_press:scale(.68,.77) skewX(6deg);
+      --si_lit_flare:scale(1.16,1.08) skewX(-3deg);
+      --si_lit_light:#68eaff;
+      --si_lit_wait:160ms;
+    }
+    .si_lit_tip {
+      --si_lit_pin:12px 12px;
+      --si_lit_press:scale(1,.8);
+      --si_lit_flare:scale(1.04,1.075);
+      --si_lit_light:#a4f7ff;
+      --si_lit_wait:240ms;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_lit_fold,.si_lit_fold > g {transform-origin:var(--si_lit_pin)}
+      .si_lit_fold,svg.si_lit:hover .si_lit_fold > g {
+        animation:si_lit_ignite 500ms cubic-bezier(.35,0,.22,1) var(--si_lit_wait);
+      }
+      .si_lit_shine,.si_lit_shine > g {transform-origin:9.65px 5.4px}
+      .si_lit_shine,svg.si_lit:hover .si_lit_shine > g {
+        animation:si_lit_glint 800ms ease-in-out;
+      }
+      svg.si_lit:hover .si_lit_fold,svg.si_lit:hover .si_lit_shine {
+        transform:none!important;
+        fill:currentColor!important;
+        opacity:1!important;
+      }
+      @keyframes si_lit_ignite {
+        0%,100% {transform:none;fill:currentColor}
+        18% {transform:var(--si_lit_press);fill:currentColor}
+        43% {transform:var(--si_lit_flare);fill:var(--si_lit_light)}
+        67% {transform:scale(.98,.95);fill:currentColor}
+        84% {transform:scale(1.01,1.022)}
+      }
+      @keyframes si_lit_glint {
+        0%,100% {transform:none;opacity:1}
+        37% {transform:translateY(.45px) scale(.85);opacity:1}
+        49% {transform:translateY(2.2px) scale(.28);opacity:0}
+        69% {transform:translateY(-.5px) scale(1.15);opacity:1}
+        85% {transform:translateY(.23px) scale(.9)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lit_fold si_lit_tip" color="#59d7fc" fill="currentColor">
+    <g>
+      <path d="M7.34 5.94Q7.34 5.28 7.81 4.81L10.62 2C11.2 1.42 12.17 1.82 12.17 2.65V10.32L7.94 14.55Q7.34 15.15 7.34 14.31Z"/>
+      <g class="si_lit_shine">
+        <g>
+          <path d="M8.85 6.2 10.45 4.6" stroke="#fff" stroke-width="1.19" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_lit_fold si_lit_left" color="#158dff" fill="currentColor">
+    <g>
+      <path d="M3 11.36C3 10.54 3.96 10.12 4.55 10.71L7.67 13.83V21.51C7.67 22.33 6.72 22.74 6.13 22.15L3.51 19.53Q3 19.02 3 18.29Z"/>
+    </g>
+  </g>
+  <g class="si_lit_fold si_lit_center" color="#215cff" fill="currentColor">
+    <g>
+      <path d="M11.83 9.41 15.11 6.13C15.69 5.55 16.66 5.96 16.66 6.78V14.56L13.38 17.84C12.79 18.43 11.83 18.02 11.83 17.19Z"/>
+    </g>
+  </g>
+  <g class="si_lit_fold si_lit_right" color="#453ce4" fill="currentColor">
+    <g>
+      <path d="M16.33 13.83 19.45 10.71C20.04 10.12 21 10.54 21 11.36V18.29Q21 19.02 20.49 19.53L17.87 22.15C17.28 22.74 16.33 22.33 16.33 21.51Z"/>
+    </g>
+  </g>
+</svg>
