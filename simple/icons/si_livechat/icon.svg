@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_livechat" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @keyframes si_livechat_pop {
+      0% { transform: translateY(1.4px) scale(.57,.43) }
+      32% { transform: scale(.93,1.055) }
+      51% { transform: scale(1.06,.91) }
+      69% { transform: scale(.978,1.032) }
+      84% { transform: scale(1.009,.986) }
+      100% { transform: scale(1) }
+    }
+    @keyframes si_livechat_write {
+      from { stroke-dashoffset: 97 }
+      to { stroke-dashoffset: 0 }
+    }
+    @keyframes si_livechat_flick {
+      0%,45% { opacity: 0; transform: rotate(32deg) scale(.05,.6) }
+      51% { opacity: 1 }
+      67% { transform: rotate(-5deg) scale(1.08,1.035) }
+      80% { transform: rotate(4deg) scale(.95,.985) }
+      91% { transform: rotate(-1.6deg) scale(1.015,1) }
+      100% { opacity: 1; transform: rotate(0deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_livechat_body, svg.si_livechat:hover .si_livechat_body_replay {
+        transform-origin: 12px 13.5px;
+        animation: si_livechat_pop 744ms ease-in-out;
+      }
+      .si_livechat_frame, svg.si_livechat:hover .si_livechat_frame_replay {
+        animation: si_livechat_write 425ms cubic-bezier(.33,.06,.46,1);
+      }
+      .si_livechat_tail, svg.si_livechat:hover .si_livechat_tail_replay {
+        transform-origin: 14.85px 17.35px;
+        animation: si_livechat_flick 800ms ease-in-out;
+      }
+      svg.si_livechat:hover .si_livechat_body, svg.si_livechat:hover .si_livechat_tail {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      svg.si_livechat:hover .si_livechat_frame { stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_livechat_body">
+    <g class="si_livechat_body_replay">
+      <g class="si_livechat_frame">
+        <g class="si_livechat_frame_replay">
+          <path stroke="#ff580d" stroke-width="3.36" stroke-linejoin="round" pathLength="100" stroke-dasharray="102 104"
+            d="M9.62 17.35H6.91C4.76 17.35 3.34 15.96 3.22 13.8Q3.02 10.36 3.28 7C3.44 4.87 4.86 3.46 6.98 3.32Q12 2.98 17.02 3.32C19.14 3.46 20.56 4.87 20.72 7Q20.98 10.36 20.78 13.8C20.66 15.96 19.24 17.35 17.09 17.35H14.36"/>
+        </g>
+      </g>
+      <g class="si_livechat_tail">
+        <g class="si_livechat_tail_replay">
+          <path fill="#7152e5" d="M9.25 18.97 14 15.93Q14.4 15.67 14.87 15.67H15.25V18.1Q15.25 18.75 14.7 19.1L9.97 22.13Q9.25 22.59 9.25 21.74Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
