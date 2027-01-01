@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_lmstudio">
+  <title>LM Studio</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_lmstudio_tile, .si_lmstudio_tile > g { transform-origin: 12px 12px }
+      .si_lmstudio_line, .si_lmstudio_line > g { transform-origin: 0 0 }
+      .si_lmstudio_tile, svg.si_lmstudio:hover .si_lmstudio_tile > g {
+        animation: si_lmstudio_bounce 740ms ease-in-out;
+      }
+      .si_lmstudio_line, svg.si_lmstudio:hover .si_lmstudio_line > g {
+        animation: si_lmstudio_reply 500ms cubic-bezier(.32,0,.26,1) var(--si_lmstudio_wait, 0ms);
+      }
+      svg.si_lmstudio:hover .si_lmstudio_tile,
+      svg.si_lmstudio:hover .si_lmstudio_line { transform: none !important }
+      @keyframes si_lmstudio_bounce {
+        0%, 100% { transform: scale(1) }
+        18% { transform: translateY(.28px) scale(1.035,.94) }
+        40% { transform: translateY(-.22px) scale(.974,1.04) }
+        65% { transform: scale(1.018,.98) }
+        84% { transform: scale(.994,1.008) }
+      }
+      @keyframes si_lmstudio_reply {
+        0%, 100% { transform: translateX(0) scale(1) }
+        28% { transform: translateX(3.4px) scale(.58,1.1) }
+        58% { transform: translateX(-.65px) scale(1.09,.93) }
+        78% { transform: translateX(.28px) scale(.96,1.04) }
+      }
+    }
+  </style>
+  <g class="si_lmstudio_tile">
+    <g>
+      <path fill="#6118cf" d="M1.7 13H22.3V16.2C22.3 19.8 19.8 22.3 16.2 22.3H7.8C4.2 22.3 1.7 19.8 1.7 16.2Z"/>
+      <path fill="#8535f5" d="M7.8 1.7H16.2C19.8 1.7 22.3 4.2 22.3 7.8V15.65C22.3 19.25 19.8 21.75 16.2 21.75H7.8C4.2 21.75 1.7 19.25 1.7 15.65V7.8C1.7 4.2 4.2 1.7 7.8 1.7Z"/>
+    </g>
+  </g>
+  <g fill="#f3fff9">
+    <g transform="translate(10.7 6.75)">
+      <g class="si_lmstudio_line"><g><rect x="-6.05" y="-1" width="12.1" height="2" rx="1"/></g></g>
+    </g>
+    <g transform="translate(13.3 10.25) scale(-1 1)" style="--si_lmstudio_wait:100ms">
+      <g class="si_lmstudio_line"><g><rect x="-6.05" y="-1" width="12.1" height="2" rx="1"/></g></g>
+    </g>
+    <g transform="translate(10.7 13.75)" style="--si_lmstudio_wait:200ms">
+      <g class="si_lmstudio_line"><g><rect x="-6.05" y="-1" width="12.1" height="2" rx="1"/></g></g>
+    </g>
+    <g transform="translate(13.3 17.25) scale(-1 1)" style="--si_lmstudio_wait:300ms">
+      <g class="si_lmstudio_line"><g><rect x="-6.05" y="-1" width="12.1" height="2" rx="1"/></g></g>
+    </g>
+  </g>
+</svg>
