@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_max" width="128" height="128" viewBox="0 0 24 24" fill="#fff">
+  <style>
+    .si_max_back { --si_max_part: si_max_echo; transform-origin: 11.6px 12.4px }
+    .si_max_lower { --si_max_part: si_max_send; transform-origin: 13.26px 10.25px }
+    .si_max_upper { --si_max_part: si_max_receive; transform-origin: 13.26px 10.25px }
+    .si_max_dot { --si_max_part: si_max_pulse; transform-origin: 11.8px 14.3px }
+    .si_max_motion > g { transform-origin: inherit }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_max_motion, svg.si_max:hover .si_max_motion > g {
+        animation: var(--si_max_part) .8s cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_max:hover .si_max_motion { transform: none !important; fill: #fff !important }
+    }
+    @keyframes si_max_echo {
+      0%, 100% { transform: none }
+      18% { transform: translate(-.45px,.45px) scale(1.02) }
+      43% { transform: translate(.45px,-.45px) }
+      72% { transform: translate(-.35px,.35px) scale(1.02) }
+      88% { transform: translate(.12px,-.12px) }
+    }
+    @keyframes si_max_send {
+      0%, 48%, 100% { transform: none }
+      13% { transform: scale(1.12,.94) }
+      25% { transform: scale(.92,1.09) }
+      36% { transform: scale(1.04,.96) }
+      58% { transform: scale(.96,.94) }
+      72% { transform: scale(1.17,1.11) }
+      84% { transform: scale(.97,.94) }
+      93% { transform: scale(1.035,1.02) }
+    }
+    @keyframes si_max_receive {
+      0%, 19%, 93%, 100% { transform: none }
+      26% { transform: scale(1.09,.86) }
+      40% { transform: scale(1.27,1.21) }
+      49% { transform: scale(1.19,1.15) }
+      61% { transform: scale(.87,1.05) }
+      73% { transform: scale(1.06,.94) }
+      84% { transform: scale(.98,1.02) }
+    }
+    @keyframes si_max_pulse {
+      0%, 100% { transform: none; fill: #fff }
+      13% { transform: translate(-.08px,.13px) scale(1.2,.84); fill: #ff4869 }
+      24% { transform: translate(1.46px,-4.05px) rotate(20deg) scale(.69,1.2); fill: #ff4869 }
+      40% { transform: translate(2.72px,-7.26px) scale(.65); fill: #fff }
+      49% { transform: translate(2.61px,-7.1px) scale(.59); fill: #fff }
+      59% { transform: translate(1.46px,-4.05px) rotate(20deg) scale(.69,1.2); fill: #ff4869 }
+      72% { transform: translate(-.25px,.59px) scale(1.22,.94); fill: #ff4869 }
+      84% { transform: translate(.08px,-.25px) scale(.91,1.08); fill: #fff }
+      93% { transform: translate(-.04px,.1px) scale(1.05,.98) }
+    }
+  </style>
+  <g class="si_max_motion si_max_back">
+    <g><rect x="1.55" y="2.35" width="20.1" height="20.1" rx="4.9" fill="#ff4869"/></g>
+  </g>
+  <rect x="2.35" y="1.55" width="20.1" height="20.1" rx="4.9" fill="#50617c"/>
+  <g fill="none" stroke="#fff" stroke-width="1.68">
+    <g class="si_max_motion si_max_upper">
+      <g><circle cx="14.23" cy="7.6" r="2.81" fill="none"/></g>
+    </g>
+    <g class="si_max_motion si_max_lower">
+      <g><circle cx="11.8" cy="14.3" r="4.31" fill="none"/></g>
+    </g>
+  </g>
+  <g class="si_max_motion si_max_dot">
+    <g><circle cx="11.8" cy="14.3" r="1.4"/></g>
+  </g>
+</svg>

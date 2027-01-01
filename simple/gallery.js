@@ -1864,5 +1864,6 @@ const simpleIcons = {
 "si_matterdotjs":{"title":"Matter.js","slug":"matterdotjs","hex":"4B5562","source":"https://brm.io/matter-js","group":5,"jelly":"Code"},
 "si_mattermost":{"title":"Mattermost","slug":"mattermost","hex":"0058CC","source":"https://www.mattermost.org/brand-guidelines/","guidelines":"https://www.mattermost.org/brand-guidelines/","group":5,"jelly":"Status"},
 "si_matternet":{"title":"Matternet","slug":"matternet","hex":"261C29","source":"https://mttr.net","group":6,"jelly":"Model"},
-"si_mautic":{"title":"Mautic","slug":"mautic","hex":"4E5E9E","source":"https://www.mautic.org/about/logos-and-graphics","group":5,"jelly":"ArrowRight"}
+"si_mautic":{"title":"Mautic","slug":"mautic","hex":"4E5E9E","source":"https://www.mautic.org/about/logos-and-graphics","group":5,"jelly":"ArrowRight"},
+"si_max":{"title":"Max","slug":"max","hex":"525252","source":"https://cycling74.com","group":8,"jelly":"Group"}
 }
