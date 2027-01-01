@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mobx" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mobx_flex {
+        0%,100% { transform: none }
+        15% { transform: scale(1.035,.966) }
+        36% { transform: scale(.94,1.064) }
+        54% { transform: scale(1.055,.945) }
+        70% { transform: scale(.984,1.022) }
+        85% { transform: scale(1.009,.992) }
+      }
+      @keyframes si_mobx_press {
+        0%,100% { transform: none }
+        14% { transform: scale(1.095,.875) }
+        35% { transform: scale(.86,1.135) }
+        52% { transform: scale(1.125,.92) }
+        68% { transform: scale(.971,1.04) }
+        83% { transform: scale(1.019,.985) }
+      }
+      @keyframes si_mobx_bounce {
+        0%,7%,100% { transform: none }
+        16% { transform: translateY(.25px) scale(1.07,.9) }
+        33% { transform: translateY(.9px) scale(.765,1.19) }
+        40% { transform: translateY(.25px) scale(.78,1.21) }
+        55% { transform: translateY(-2.45px) scale(1.095,.95) }
+        71% { transform: translateY(.8px) scale(1.018,.87) }
+        84% { transform: translateY(-.44px) scale(.97,1.06) }
+        94% { transform: translateY(.11px) scale(1.008,.986) }
+      }
+      .si_mobx_tile { --si_mobx_motion: si_mobx_flex 740ms }
+      .si_mobx_pair { --si_mobx_motion: si_mobx_press 760ms }
+      .si_mobx_v { --si_mobx_motion: si_mobx_bounce 800ms }
+      .si_mobx_auto, .si_mobx_replay { transform-origin: 12px 12px }
+      .si_mobx_auto, svg.si_mobx:hover .si_mobx_replay {
+        animation: var(--si_mobx_motion) cubic-bezier(.42,0,.3,1);
+      }
+      svg.si_mobx:hover .si_mobx_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_mobx_frame">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="3.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mobx_auto si_mobx_tile">
+    <g class="si_mobx_replay">
+      <g clip-path="url(#si_mobx_frame)">
+        <path fill="#EF611D" d="M0 0H24V24H0Z"/>
+        <path fill="#505BF2" d="M0 0H24V2.7L0 21.3Z"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <g class="si_mobx_auto si_mobx_pair">
+          <g class="si_mobx_replay">
+            <path d="M4.85 6.9H6.25Q6.75 6.9 6.75 7.4V16.6Q6.75 17.1 6.25 17.1H4.85"/>
+            <path d="M19.15 6.9H17.75Q17.25 6.9 17.25 7.4V16.6Q17.25 17.1 17.75 17.1H19.15"/>
+          </g>
+        </g>
+        <g class="si_mobx_auto si_mobx_v">
+          <g class="si_mobx_replay">
+            <path d="M10.15 10.05Q10.88 12.52 11.84 14.56Q12 14.9 12.16 14.56Q13.12 12.52 13.85 10.05"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

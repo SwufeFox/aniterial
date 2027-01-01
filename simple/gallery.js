@@ -1940,5 +1940,6 @@ const simpleIcons = {
 "si_mixcloud":{"title":"Mixcloud","slug":"mixcloud","hex":"5000FF","source":"https://www.mixcloud.com/about","guidelines":"https://www.mixcloud.com/about","group":6,"jelly":"Cloud"},
 "si_mixpanel":{"title":"Mixpanel","slug":"mixpanel","hex":"7856FF","source":"https://mixpanel.com","guidelines":"https://brand.mixpanel.com","group":5,"jelly":"Workflow"},
 "si_mlb":{"title":"MLB","slug":"mlb","hex":"041E42","source":"https://www.mlb.com","aliases":{"aka":["Major League Baseball"]},"group":5,"jelly":"Trophy"},
-"si_mlflow":{"title":"MLflow","slug":"mlflow","hex":"0194E2","source":"https://github.com/mlflow/mlflow/blob/855881f93703b15ffe643003fb4d7c84f0ec2502/assets/icon.svg","group":5,"jelly":"Retry"}
+"si_mlflow":{"title":"MLflow","slug":"mlflow","hex":"0194E2","source":"https://github.com/mlflow/mlflow/blob/855881f93703b15ffe643003fb4d7c84f0ec2502/assets/icon.svg","group":5,"jelly":"Retry"},
+"si_mobx":{"title":"MobX","slug":"mobx","hex":"FF9955","source":"https://github.com/mobxjs/mobx/blob/248e25e37af31c2e71ff452bc662a85816fa40d8/docs/assets/mobservable.svg","group":2,"jelly":"Code"}
 }
