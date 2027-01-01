@@ -1826,5 +1826,6 @@ const simpleIcons = {
 "si_mailbox":{"title":"mailbox","slug":"mailbox","hex":"ABE659","source":"https://mailbox.org/en/press","group":4,"jelly":"Repost"},
 "si_mailchimp":{"title":"MailChimp","slug":"mailchimp","hex":"FFE01B","source":"https://mailchimp.com/about/brand-assets","guidelines":"https://mailchimp.com/about/brand-assets","group":3,"jelly":"Mail"},
 "si_mailgun":{"title":"Mailgun","slug":"mailgun","hex":"F06B66","source":"https://mailgun.com","group":1,"jelly":"Mention"},
-"si_mailtrap":{"title":"Mailtrap","slug":"mailtrap","hex":"22D172","source":"https://mailtrap.io","group":4,"jelly":"Mail"}
+"si_mailtrap":{"title":"Mailtrap","slug":"mailtrap","hex":"22D172","source":"https://mailtrap.io","group":4,"jelly":"Mail"},
+"si_mainwp":{"title":"MainWP","slug":"mainwp","hex":"7FB100","source":"https://mainwp.com","group":4,"jelly":"Key"}
 }

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mainwp" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mainwp_swing {
+        0%, 100% { transform: rotate(0deg) }
+        18% { transform: rotate(-22deg) }
+        46% { transform: rotate(14deg) }
+        69% { transform: rotate(-6deg) }
+        86% { transform: rotate(2.2deg) }
+      }
+      @keyframes si_mainwp_stretch {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.1,.87) }
+        32% { transform: scale(.93,1.055) }
+        47% { transform: scale(1.06,.945) }
+        58% { transform: scale(.97,1.032) }
+        70% { transform: scale(1.024,.98) }
+        83% { transform: scale(.99,1.009) }
+      }
+      @keyframes si_mainwp_tug {
+        0%, 9%, 100% { transform: scale(1) }
+        22% { transform: scale(1.13,.88) }
+        36% { transform: scale(.9,1.12) }
+        52% { transform: scale(1.07,.94) }
+        63% { transform: scale(.96,1.05) }
+        79% { transform: scale(1.025,.98) }
+      }
+      @keyframes si_mainwp_glint {
+        0%, 7%, 100% { transform: rotate(0deg) }
+        26% { transform: rotate(-14deg) }
+        54% { transform: rotate(5deg) }
+        77% { transform: rotate(-2deg) }
+      }
+      .si_mainwp_tie, .si_mainwp_tie > g { transform-origin: 12px 6.25px }
+      .si_mainwp_light, .si_mainwp_light > g { transform-origin: 12px 12px }
+      .si_mainwp_blade, svg.si_mainwp:hover .si_mainwp_blade > g {
+        animation: si_mainwp_swing .8s ease-in-out;
+      }
+      .si_mainwp_fabric, svg.si_mainwp:hover .si_mainwp_fabric > g {
+        animation: si_mainwp_stretch .8s ease-in-out;
+      }
+      .si_mainwp_knot, svg.si_mainwp:hover .si_mainwp_knot > g {
+        animation: si_mainwp_tug .8s ease-in-out;
+      }
+      .si_mainwp_light, svg.si_mainwp:hover .si_mainwp_light > g {
+        animation: si_mainwp_glint .8s ease-in-out;
+      }
+      svg.si_mainwp:hover .si_mainwp_tie, svg.si_mainwp:hover .si_mainwp_light {
+        transform: none !important;
+      }
+    }
+  </style>
+  <circle cx="12" cy="12" r="10.4" fill="#7faf00"/>
+  <g class="si_mainwp_light">
+    <g>
+      <path fill="#d1e93c" d="M2.12 8.75A10.4 10.4 0 0 1 9.4 1.93C10.44 1.66 10.87 3.04 9.78 3.43C7.25 4.33 5.78 5.86 4.57 8.46C3.79 10.15 1.69 10.06 2.12 8.75Z"/>
+    </g>
+  </g>
+  <g fill="white">
+    <g class="si_mainwp_tie si_mainwp_blade">
+      <g>
+        <g class="si_mainwp_tie si_mainwp_fabric">
+          <g>
+            <path d="M11.38 6.25H12.62L15.4 17.08Q15.61 17.91 14.88 18.36L12.51 19.89Q12 20.22 11.49 19.89L9.12 18.36Q8.39 17.91 8.6 17.08Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_mainwp_tie si_mainwp_knot">
+      <g>
+        <circle cx="12" cy="6.25" r="2.2"/>
+      </g>
+    </g>
+  </g>
+</svg>
