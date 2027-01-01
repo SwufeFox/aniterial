@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lydia" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_lydia_disc { transform-origin: 12px 12px; --si_lydia_action: si_lydia_bounce }
+      .si_lydia_wave { transform-origin: 12px 19px; --si_lydia_action: si_lydia_ripple }
+      .si_lydia_left, .si_lydia_right { transform-origin: 12px 7px }
+      .si_lydia_left { --si_lydia_action: si_lydia_openLeft }
+      .si_lydia_right { --si_lydia_action: si_lydia_openRight }
+      .si_lydia_play, svg.si_lydia:hover .si_lydia_replay {
+        animation: var(--si_lydia_action) .8s cubic-bezier(.33,0,.28,1)
+      }
+      svg.si_lydia:hover .si_lydia_play { transform: none !important }
+      @keyframes si_lydia_bounce {
+        0%, 92%, 100% { transform: none }
+        14% { transform: translateY(.52px) scale(1.065,.90) }
+        35% { transform: translateY(-.31px) scale(.955,1.048) }
+        55% { transform: translateY(.18px) scale(1.027,.965) }
+        74% { transform: scale(.99,1.012) }
+      }
+      @keyframes si_lydia_openLeft {
+        0% { transform: rotate(-10deg) scale(1,.92) }
+        12% { transform: translateY(.8px) rotate(-14deg) scale(1,.82) }
+        34% { transform: translateY(-.65px) rotate(9deg) scale(1,1.025) }
+        54% { transform: translateY(.13px) rotate(-3deg) scale(1,.985) }
+        72% { transform: translateY(-.12px) rotate(1.4deg) }
+        91%, 100% { transform: none }
+      }
+      @keyframes si_lydia_openRight {
+        0% { transform: rotate(10deg) scale(1,.92) }
+        14% { transform: translateY(.8px) rotate(14deg) scale(1,.82) }
+        39% { transform: translateY(-.65px) rotate(-8deg) scale(1,1.025) }
+        59% { transform: translateY(.13px) rotate(2.8deg) scale(1,.985) }
+        77% { transform: translateY(-.12px) rotate(-1.2deg) }
+        95%, 100% { transform: none }
+      }
+      @keyframes si_lydia_ripple {
+        0%, 100% { transform: none }
+        20% { transform: translate(-3.5px,.52px) rotate(-3deg) }
+        42% { transform: translate(4.3px,-.85px) rotate(5deg) }
+        63% { transform: translate(-2.3px,.48px) rotate(-2deg) }
+        82% { transform: translate(1px,-.12px) rotate(1deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_lydia_edge"><circle cx="12" cy="12" r="10.35"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lydia_disc si_lydia_play">
+    <g class="si_lydia_disc si_lydia_replay">
+      <g clip-path="url(#si_lydia_edge)">
+        <rect width="24" height="24" fill="#088BFA"/>
+        <g class="si_lydia_wave si_lydia_play">
+          <g class="si_lydia_wave si_lydia_replay">
+            <path fill="#7166F9" d="M-9 19C-3 16 2 19.8 6.8 19.8S12.9 18.1 16.1 18.1 22.2 20 26 20 31 18 35 18V29H-9Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#fff">
+        <g class="si_lydia_left si_lydia_play">
+          <g class="si_lydia_left si_lydia_replay">
+            <path d="M6.54 15.94 10.95 6.57Q11.24 5.95 12 5.95C12.82 5.95 13.26 6.67 12.89 7.46L8.76 16.26Q8.55 16.7 8.08 16.7H6.99C6.56 16.7 6.36 16.34 6.54 15.94Z"/>
+          </g>
+        </g>
+        <g class="si_lydia_right si_lydia_play">
+          <g class="si_lydia_right si_lydia_replay">
+            <path d="M17.46 15.94 13.05 6.57Q12.76 5.95 12 5.95C11.18 5.95 10.74 6.67 11.11 7.46L15.24 16.26Q15.45 16.7 15.92 16.7H17.01C17.44 16.7 17.64 16.34 17.46 15.94Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
