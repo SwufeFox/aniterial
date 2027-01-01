@@ -1884,5 +1884,6 @@ const simpleIcons = {
 "si_mediatek":{"title":"MediaTek","slug":"mediatek","hex":"EC9430","source":"https://corp.mediatek.com/news-events/press-library","group":2,"jelly":"Memory"},
 "si_medibangpaint":{"title":"MediBang Paint","slug":"medibangpaint","hex":"00DBDE","source":"https://medibangpaint.com","group":5,"jelly":"Edit"},
 "si_medium":{"title":"Medium","slug":"medium","hex":"000000","source":"https://medium.design/logos-and-brand-guidelines-f1a01a733592","guidelines":"https://medium.design/logos-and-brand-guidelines-f1a01a733592","group":8,"jelly":"File"},
-"si_medusa":{"title":"Medusa","slug":"medusa","hex":"000000","source":"https://github.com/medusajs/medusa/blob/5b91a3503af41b94697a5c27c35268c29e9bd135/www/docs/static/img/logo.svg","group":8,"jelly":"Model"}
+"si_medusa":{"title":"Medusa","slug":"medusa","hex":"000000","source":"https://github.com/medusajs/medusa/blob/5b91a3503af41b94697a5c27c35268c29e9bd135/www/docs/static/img/logo.svg","group":8,"jelly":"Model"},
+"si_meetup":{"title":"Meetup","slug":"meetup","hex":"ED1C40","source":"https://www.meetup.com/media/","group":1,"jelly":"Reasoning"}
 }
