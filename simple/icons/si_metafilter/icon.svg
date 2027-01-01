@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_metafilter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_metafilter_m { transform-origin: 11.3px 20.4px; --si_metafilter_step: si_metafilter_press }
+      .si_metafilter_f { transform-origin: 12.75px 20.4px; --si_metafilter_step: si_metafilter_lift }
+      .si_metafilter_fold { transform-origin: 7px 13px; --si_metafilter_step: si_metafilter_fold }
+      .si_metafilter_bar { transform-origin: 16px 12px; --si_metafilter_step: si_metafilter_pass }
+      .si_metafilter_auto, svg.si_metafilter:hover .si_metafilter_replay {
+        animation: var(--si_metafilter_step) .8s ease-in-out
+      }
+      svg.si_metafilter:hover .si_metafilter_auto { transform: none !important }
+      @keyframes si_metafilter_press {
+        0%, 90%, 100% { transform: none }
+        14% { transform: translateX(-.12px) skewX(3deg) scale(1.04,.81) }
+        34% { transform: translate(-.17px,-.55px) skewX(-1.5deg) scale(.96,1.11) }
+        54% { transform: skewX(1deg) scale(1.02,.94) }
+        72% { transform: skewX(-.3deg) scale(.99,1.025) }
+      }
+      @keyframes si_metafilter_lift {
+        0%, 13%, 94%, 100% { transform: none }
+        30% { transform: translateX(.32px) skewX(1.6deg) scale(1.035,.85) }
+        50% { transform: translate(.4px,-1.25px) skewX(-1.6deg) scale(.96,1.07) }
+        68% { transform: translateX(.12px) skewX(.75deg) scale(1.02,.93) }
+        82% { transform: translate(.1px,-.22px) scale(.99,1.018) }
+      }
+      @keyframes si_metafilter_fold {
+        0%, 92%, 100% { transform: none }
+        18% { transform: translateY(3px) scaleY(.8) }
+        40% { transform: translateY(-3.8px) scaleY(1.18) }
+        61% { transform: translateY(1.15px) }
+        77% { transform: translateY(-.38px) }
+      }
+      @keyframes si_metafilter_pass {
+        0%, 15%, 100% { transform: none }
+        34% { transform: translateY(4.8px) scaleY(.76) }
+        55% { transform: translateY(-4.65px) scaleY(1.1) }
+        74% { transform: translateY(1.4px) }
+        88% { transform: translateY(-.45px) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_metafilter_M">
+      <path d="M1.53 19.49 4.32 4.53Q4.49 3.6 5.41 3.6H7.02Q7.77 3.6 7.77 4.38L7.8 13.13 11.01 4.31Q11.27 3.6 12.04 3.6H13.64Q14.53 3.6 14.36 4.5L11.57 19.49Q11.4 20.4 10.45 20.4H10.11Q9.12 20.4 9.31 19.43L11.25 9.03 7.46 19.73Q7.21 20.4 6.58 20.4 5.8 20.4 5.81 19.57L5.96 9.04 3.97 19.49Q3.8 20.4 2.89 20.4H2.3Q1.36 20.4 1.53 19.49Z"/>
+    </clipPath>
+    <clipPath id="si_metafilter_F">
+      <path d="M12.73 19.46 15.5 4.57Q15.68 3.6 16.69 3.6H21.4Q22.65 3.6 22.43 4.82 22.19 6.17 20.96 6.17H18.14Q17.74 6.17 17.66 6.6L16.97 10.35H19.05Q20.3 10.35 20.06 11.59 19.82 12.89 18.64 12.89H16.5L15.28 19.46Q15.11 20.4 14.16 20.4H13.55Q12.56 20.4 12.73 19.46Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_metafilter_m si_metafilter_auto">
+    <g class="si_metafilter_m si_metafilter_replay">
+      <g clip-path="url(#si_metafilter_M)">
+        <path fill="#04769B" d="M0 3H15V21H0Z"/>
+        <g class="si_metafilter_fold si_metafilter_auto">
+          <g class="si_metafilter_fold si_metafilter_replay">
+            <path fill="#00C4B6" d="M0 16Q2.24 11.36 4.48 10.55L5.42 10.21Q6.57 9.8 6.64 10.98L6.89 16.38 9.29 10.33Q9.72 9.18 11.33 8.63 13.64 7.88 15 5V10.6Q13.51 12.79 11.92 13.36L9.25 14.35 7.61 27H5.07L5.37 13.73Q5.1 14.81 4.08 15.21 1.51 16.19 0 20Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_metafilter_f si_metafilter_auto">
+    <g class="si_metafilter_f si_metafilter_replay">
+      <g clip-path="url(#si_metafilter_F)">
+        <path fill="#04769B" d="M12 3H23V21H12Z"/>
+        <g class="si_metafilter_bar si_metafilter_auto">
+          <g class="si_metafilter_bar si_metafilter_replay">
+            <path fill="#00C4B6" d="M11 16Q13.32 11.17 15.39 10.45L23 7.73V13.21H17.79Q16.53 13.21 16.06 13.74C15.07 14.85 13.42 13.98 11 18Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

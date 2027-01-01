@@ -1899,5 +1899,6 @@ const simpleIcons = {
 "si_meta":{"title":"Meta","slug":"meta","hex":"0467DF","source":"https://www.meta.com","guidelines":"https://www.facebook.com/brand/resources/meta/company-brand","group":5,"jelly":"Link"},
 "si_metaai":{"title":"Meta AI","slug":"metaai","hex":"9844FF","source":"https://meta.ai/images/meta-ai-orbit-logo-gradient-3d_light.svg","group":6,"jelly":"Status"},
 "si_metabase":{"title":"Metabase","slug":"metabase","hex":"509EE3","source":"https://www.metabase.com","group":5,"jelly":"Board"},
-"si_metacritic":{"title":"Metacritic","slug":"metacritic","hex":"000000","source":"https://www.metacritic.com","guidelines":"https://developer.iva-api.com/docs/v2/metacritic-brand-guidelines","group":8,"jelly":"Status"}
+"si_metacritic":{"title":"Metacritic","slug":"metacritic","hex":"000000","source":"https://www.metacritic.com","guidelines":"https://developer.iva-api.com/docs/v2/metacritic-brand-guidelines","group":8,"jelly":"Status"},
+"si_metafilter":{"title":"MetaFilter","slug":"metafilter","hex":"065A8F","source":"https://www.metafilter.com","group":5,"jelly":"Filter"}
 }
