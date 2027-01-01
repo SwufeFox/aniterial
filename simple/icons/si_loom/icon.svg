@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_loom" width="128" height="128" viewBox="0 0 24 24" fill="#625df5">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_loom_squeeze {
+        0%,100% { transform: none }
+        16% { transform: rotate(-5deg) scale(1.035,.82) }
+        36% { transform: rotate(3deg) scale(.95,1.023) }
+        56% { transform: rotate(-1.4deg) scale(1.012,.973) }
+        77% { transform: rotate(.45deg) scale(.995,1.008) }
+      }
+      @keyframes si_loom_wave {
+        0%,100% { transform: none }
+        24% { transform: scale(1.015,.76); fill: var(--si_loom_tip,#625df5) }
+        38%,57% { fill: #ffc13b }
+        49% { transform: scale(.955,1.105) }
+        73% { transform: scale(1.015,.944); fill: var(--si_loom_tip,#625df5) }
+        89% { transform: scale(.99,1.018) }
+      }
+      .si_loom_body, svg.si_loom:hover .si_loom_body > g {
+        transform-origin: 12px 12px;
+        animation: si_loom_squeeze 560ms ease-in-out;
+      }
+      .si_loom_ray, svg.si_loom:hover .si_loom_ray > g {
+        transform-origin: 12px 8.35px;
+        animation: si_loom_wave 270ms ease-in-out var(--si_loom_delay);
+      }
+      svg.si_loom:hover .si_loom_body, svg.si_loom:hover .si_loom_ray {
+        transform: none !important;
+        fill: inherit !important;
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_loom_spoke">
+      <path fill="#625df5" d="M10.82 8.35V2.83h2.36v5.52Z"/>
+      <circle cx="12" cy="2.83" r="1.18"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_loom_body">
+    <g>
+      <circle cx="12" cy="12" r="3.94" stroke="#625df5" stroke-width="1.62" fill="none"/>
+      <g fill="#ffc13b" style="--si_loom_tip:#ffc13b">
+        <g style="--si_loom_delay:35ms">
+          <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+        </g>
+        <g transform="rotate(30 12 12)" style="--si_loom_delay:80ms">
+          <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+        </g>
+        <g transform="rotate(330 12 12)" style="--si_loom_delay:530ms">
+          <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+        </g>
+      </g>
+      <g transform="rotate(60 12 12)" style="--si_loom_delay:125ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(90 12 12)" style="--si_loom_delay:170ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(120 12 12)" style="--si_loom_delay:215ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(150 12 12)" style="--si_loom_delay:260ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(180 12 12)" style="--si_loom_delay:305ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(210 12 12)" style="--si_loom_delay:350ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(240 12 12)" style="--si_loom_delay:395ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(270 12 12)" style="--si_loom_delay:440ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+      <g transform="rotate(300 12 12)" style="--si_loom_delay:485ms">
+        <g class="si_loom_ray"><g><use xlink:href="#si_loom_spoke"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>

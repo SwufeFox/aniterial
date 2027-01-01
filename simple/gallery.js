@@ -1785,5 +1785,6 @@ const simpleIcons = {
 "si_logseq":{"title":"Logseq","slug":"logseq","hex":"85C8C8","source":"https://github.com/logseq/logseq/blob/c4d15ec8487c9fb6b6f41780fc1abddab89491e4/resources/icon.png","group":5,"jelly":"Branch"},
 "si_logstash":{"title":"Logstash","slug":"logstash","hex":"005571","source":"https://www.elastic.co/brand","guidelines":"https://www.elastic.co/brand","group":5,"jelly":"Database"},
 "si_longhorn":{"title":"Longhorn","slug":"longhorn","hex":"5F224B","source":"https://github.com/longhorn/website/blob/9da045e3527e6f4655dea456837baf656763e92e/static/img/icon-longhorn.svg","guidelines":"https://www.linuxfoundation.org/legal/trademark-usage","group":7,"jelly":"Settings"},
-"si_looker":{"title":"Looker","slug":"looker","hex":"4285F4","source":"https://looker.com","group":5,"jelly":"Search"}
+"si_looker":{"title":"Looker","slug":"looker","hex":"4285F4","source":"https://looker.com","group":5,"jelly":"Search"},
+"si_loom":{"title":"Loom","slug":"loom","hex":"625DF5","source":"https://www.loom.com/press","group":5,"jelly":"Sun"}
 }
