@@ -1813,5 +1813,6 @@ const simpleIcons = {
 "si_lyft":{"title":"Lyft","slug":"lyft","hex":"FF00BF","source":"https://www.lyft.com/press","group":7,"jelly":"Invite"},
 "si_m5stack":{"title":"M5Stack","slug":"m5stack","hex":"0077C8","source":"https://static-cdn.m5stack.com/resource/public/assets/m5logo2022.svg","group":5,"jelly":"Model"},
 "si_maas":{"title":"MAAS","slug":"maas","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand/","license":{"type":"CC-BY-SA-3.0"},"group":2,"jelly":"Board"},
-"si_macos":{"title":"macOS","slug":"macos","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:MacOS_wordmark_(2017).svg","group":8,"jelly":"Monitor"}
+"si_macos":{"title":"macOS","slug":"macos","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:MacOS_wordmark_(2017).svg","group":8,"jelly":"Monitor"},
+"si_macpaw":{"title":"MacPaw","slug":"macpaw","hex":"000000","source":"https://macpaw.com","group":8,"jelly":"Retry"}
 }
