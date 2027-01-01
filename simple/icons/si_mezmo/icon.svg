@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mezmo" width="128" height="128" viewBox="0 0 24 24" fill="#079461">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mezmo_wave {
+        0%, 100% { transform: none }
+        16% { transform: scale(1.055, .55) }
+        39% { transform: scale(.955, 1.23) }
+        60% { transform: scale(1.017, .915) }
+        80% { transform: scale(.993, 1.032) }
+      }
+      @keyframes si_mezmo_rise {
+        0% { transform: scale(0) }
+        57% { transform: scale(1.018) }
+        77% { transform: scale(.964) }
+        100% { transform: none }
+      }
+      .si_mezmo_fold { transform-origin: 12px 12px }
+      .si_mezmo_lime { transform-origin: 3.7px 18.15px }
+      .si_mezmo_fold.si_mezmo_load, svg.si_mezmo:hover .si_mezmo_fold.si_mezmo_replay {
+        animation: si_mezmo_wave 660ms ease-in-out var(--si_mezmo_lag, 0ms);
+      }
+      .si_mezmo_lime.si_mezmo_load, svg.si_mezmo:hover .si_mezmo_lime.si_mezmo_replay {
+        animation: si_mezmo_rise 550ms cubic-bezier(.27, .12, .31, 1) calc(110ms + var(--si_mezmo_lag, 0ms)) backwards;
+      }
+      svg.si_mezmo:hover .si_mezmo_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mezmo_fold si_mezmo_load">
+    <g class="si_mezmo_fold si_mezmo_replay">
+      <path d="M1.56 6.28a1.38 1.38 0 0 1 2.76 0v5.66c0 .28.37.36.46.08L6.4 7.32C6.98 5.63 8.25 4.8 10 4.8c1.96 0 3.38 1.48 3.38 3.52v4.26h-2.76V8.4c0-.98-1.27-1.18-1.59-.25L5.91 17.2c-.46 1.33-1.1 2-2.23 2-1.33 0-2.12-.89-2.12-2.2Z"/>
+      <g class="si_mezmo_lime si_mezmo_load">
+        <g class="si_mezmo_lime si_mezmo_replay">
+          <path fill="#D9FB78" d="M2.63 18.22c.57-.32.89-.77 1.17-1.55L6.99 7.5c.58-1.69 2.22-2.5 3.76-1.88-1.17.29-1.88 1.03-2.3 2.23l-3.09 9.06c-.34 1.04-1.22 2.17-2.73 1.31Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_mezmo_fold si_mezmo_load" style="--si_mezmo_lag:140ms">
+    <g class="si_mezmo_fold si_mezmo_replay">
+      <g transform="translate(9.06 0)">
+        <path d="M1.56 11.42h2.76v.52c0 .28.37.36.46.08L6.4 7.32C6.98 5.63 8.25 4.8 10 4.8c1.96 0 3.38 1.48 3.38 3.52v9.4a1.38 1.38 0 0 1-2.76 0V8.4c0-.98-1.27-1.18-1.59-.25L5.91 17.2c-.46 1.33-1.1 2-2.23 2-1.33 0-2.12-.89-2.12-2.2Z"/>
+        <g class="si_mezmo_lime si_mezmo_load">
+          <g class="si_mezmo_lime si_mezmo_replay">
+            <path fill="#D9FB78" d="M2.63 18.22c.57-.32.89-.77 1.17-1.55L6.99 7.5c.58-1.69 2.22-2.5 3.76-1.88-1.17.29-1.88 1.03-2.3 2.23l-3.09 9.06c-.34 1.04-1.22 2.17-2.73 1.31Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
