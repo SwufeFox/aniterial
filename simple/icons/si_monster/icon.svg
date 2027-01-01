@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_monster" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Monster">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_monster_left  { --si_monster_move:si_monster_closeLeft;  --si_monster_pivot:1.55px 4.5px }
+      .si_monster_right { --si_monster_move:si_monster_closeRight; --si_monster_pivot:22.45px 4.5px }
+      .si_monster_legL  { --si_monster_move:si_monster_dropLeft;   --si_monster_pivot:4px 4.5px }
+      .si_monster_legR  { --si_monster_move:si_monster_dropRight;  --si_monster_pivot:20px 4.5px }
+      .si_monster_arm   { --si_monster_move:si_monster_fold;       --si_monster_pivot:12px 4.5px }
+      .si_monster_shine { --si_monster_move:si_monster_glint;      --si_monster_pivot:3.7px 4.8px }
+      .si_monster_load, svg.si_monster:hover .si_monster_replay {
+        transform-origin:var(--si_monster_pivot);
+        animation:var(--si_monster_move) .8s cubic-bezier(.38,0,.25,1)
+      }
+      svg.si_monster:hover .si_monster_load { transform:none!important }
+      @keyframes si_monster_closeLeft {
+        0% { transform:scaleX(.76) }
+        9% { transform:scaleX(.65) }
+        33%,100% { transform:scaleX(1) }
+      }
+      @keyframes si_monster_closeRight {
+        0%,7% { transform:scaleX(.76) }
+        18% { transform:scaleX(.65) }
+        42%,100% { transform:scaleX(1) }
+      }
+      @keyframes si_monster_dropLeft {
+        0% { transform:scaleY(.67) }
+        26% { transform:scaleY(1.04) }
+        44% { transform:scaleY(.91) }
+        62% { transform:scaleY(1.022) }
+        83%,100% { transform:scaleY(1) }
+      }
+      @keyframes si_monster_dropRight {
+        0%,8% { transform:scaleY(.67) }
+        35% { transform:scaleY(1.04) }
+        52% { transform:scaleY(.91) }
+        70% { transform:scaleY(1.022) }
+        90%,100% { transform:scaleY(1) }
+      }
+      @keyframes si_monster_fold {
+        0% { transform:scaleY(.83) }
+        19% { transform:scaleY(.65) }
+        41% { transform:scaleY(.91); animation-timing-function:ease-out }
+        54% { transform:scaleY(1.18) }
+        70% { transform:scaleY(.931) }
+        82% { transform:scaleY(1.024) }
+        94%,100% { transform:scaleY(1) }
+      }
+      @keyframes si_monster_glint {
+        0%,44% { transform:translateY(.8px) scale(0) }
+        65% { transform:translateY(-.18px) scale(1.2) }
+        81% { transform:scale(.88) }
+        100% { transform:scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_monster_load si_monster_left">
+    <g class="si_monster_replay">
+      <g class="si_monster_load si_monster_legL">
+        <g class="si_monster_replay">
+          <path fill="#7650B1" d="M1.55 4.5 6.35 8.5V21.18Q6.35 22.4 5.13 22.4H2.77Q1.55 22.4 1.55 21.18Z"/>
+        </g>
+      </g>
+      <g class="si_monster_load si_monster_arm">
+        <g class="si_monster_replay">
+          <path fill="#9676FA" d="M1.55 3.36C1.55 1.66 3.04 1.04 4.18 2.28L12 11.5Q12.44 12.02 12.44 12.62V16.88Q12.44 17.49 11.9 17.49Q11.5 17.49 11.16 17.15L2.06 7.99Q1.55 7.47 1.55 6.72Z"/>
+          <g class="si_monster_load si_monster_shine">
+            <g class="si_monster_replay">
+              <path d="M3.12 5.51Q3.18 4.36 4.29 4.1" stroke="#FFF" stroke-width="1.07" stroke-linecap="round" fill="none"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_monster_load si_monster_right">
+    <g class="si_monster_replay">
+      <g class="si_monster_load si_monster_legR">
+        <g class="si_monster_replay">
+          <path fill="#7650B1" d="M22.45 4.5 17.65 8.5V21.18Q17.65 22.4 18.87 22.4H21.23Q22.45 22.4 22.45 21.18Z"/>
+        </g>
+      </g>
+      <g class="si_monster_load si_monster_arm">
+        <g class="si_monster_replay">
+          <path fill="#9676FA" d="M22.45 3.36C22.45 1.66 20.96 1.04 19.82 2.28L12 11.5Q11.56 12.02 11.56 12.62V16.88Q11.56 17.49 12.1 17.49Q12.5 17.49 12.84 17.15L21.94 7.99Q22.45 7.47 22.45 6.72Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

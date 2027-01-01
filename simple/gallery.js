@@ -1962,5 +1962,6 @@ const simpleIcons = {
 "si_monkeytie":{"title":"monkey tie","slug":"monkeytie","hex":"1A52C2","source":"https://www.monkey-tie.com","group":5,"jelly":"Context"},
 "si_monkeytype":{"title":"Monkeytype","slug":"monkeytype","hex":"E2B714","source":"https://github.com/monkeytypegame/monkeytype/blob/20a08d27ead851bbfd5ac557b4ea444ea8bddd79/frontend/static/html/top.html","license":{"type":"GPL-3.0-only"},"group":3,"jelly":"Terminal"},
 "si_monogame":{"title":"MonoGame","slug":"monogame","hex":"E73C00","source":"https://www.monogame.net","group":2,"jelly":"Code"},
-"si_monoprix":{"title":"Monoprix","slug":"monoprix","hex":"FB1911","source":"https://www.monoprix.fr","group":1,"jelly":"Reply"}
+"si_monoprix":{"title":"Monoprix","slug":"monoprix","hex":"FB1911","source":"https://www.monoprix.fr","group":1,"jelly":"Reply"},
+"si_monster":{"title":"Monster","slug":"monster","hex":"6D4C9F","source":"https://www.monster.com/press/","group":6,"jelly":"Search"}
 }
