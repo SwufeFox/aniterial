@@ -1951,5 +1951,6 @@ const simpleIcons = {
 "si_modin":{"title":"Modin","slug":"modin","hex":"001729","source":"https://modin.org","group":5,"jelly":"Queue"},
 "si_modrinth":{"title":"Modrinth","slug":"modrinth","hex":"00AF5C","source":"https://github.com/modrinth/art/blob/d5ab4f965b0b4cea7201967483885ecd8d04a562/Branding/Favicon/favicon.svg","group":4,"jelly":"Settings"},
 "si_modx":{"title":"MODX","slug":"modx","hex":"102C53","source":"https://docs.modx.com","group":5,"jelly":"Share"},
-"si_mojeek":{"title":"Mojeek","slug":"mojeek","hex":"7AB93C","source":"https://www.mojeek.com/logos","guidelines":"https://www.mojeek.com/logos","group":4,"jelly":"Search"}
+"si_mojeek":{"title":"Mojeek","slug":"mojeek","hex":"7AB93C","source":"https://www.mojeek.com/logos","guidelines":"https://www.mojeek.com/logos","group":4,"jelly":"Search"},
+"si_moleculer":{"title":"Moleculer","slug":"moleculer","hex":"3CAFCE","source":"https://moleculer.services","group":5,"jelly":"Branch"}
 }

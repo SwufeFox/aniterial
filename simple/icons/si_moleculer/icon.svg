@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_moleculer" width="128" height="128" viewBox="0 0 24 24" fill="#30B1CD">
+  <style>
+    @keyframes si_moleculer_hub {
+      0%, 100% { transform: none }
+      9%  { transform: scale(1.08,.8) }
+      19% { transform: translate(.13px,-.3px) scale(.94,1.14) }
+      29% { transform: scale(1.02,.96) }
+      40% { transform: translate(-.29px,.11px) scale(1.12,.94) }
+      50% { transform: scale(.95,1.04) }
+      60% { transform: translate(.23px,.21px) scale(1.07) }
+      77% { transform: translate(-.09px,-.08px) scale(.96,1.02) }
+    }
+    @keyframes si_moleculer_connect {
+      from { transform: scale(.2) }
+      to   { transform: scale(1) }
+    }
+    @keyframes si_moleculer_bloom {
+      0%   { transform: translateX(-1.7px) scale(0) }
+      32%  { transform: translateX(.34px) scale(1.16,1.02) }
+      55%  { transform: translateX(-.18px) scale(.9,1.06) }
+      77%  { transform: translateX(.08px) scale(1.04,.98) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_moleculer_link {
+        transform-origin: 11.75px 11.65px;
+        --si_moleculer_play: si_moleculer_connect 140ms linear;
+      }
+      .si_moleculer_core {
+        transform-origin: 11.75px 11.65px;
+        --si_moleculer_play: si_moleculer_hub 720ms ease-in-out;
+      }
+      .si_moleculer_node {
+        transform-origin: 0 0;
+        --si_moleculer_play: si_moleculer_bloom 380ms cubic-bezier(.29,.04,.35,1);
+      }
+      .si_moleculer_auto > g { transform-origin: inherit }
+      .si_moleculer_auto, svg.si_moleculer:hover .si_moleculer_auto > g {
+        animation: var(--si_moleculer_play) var(--si_moleculer_delay,0ms) backwards;
+      }
+      svg.si_moleculer:hover .si_moleculer_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#0785AB" stroke-linecap="round" fill="none">
+    <g class="si_moleculer_link si_moleculer_auto" style="--si_moleculer_delay:35ms">
+      <g><path stroke-width="1.1" d="M11.75 11.65 15 4.4"/></g>
+    </g>
+    <g class="si_moleculer_link si_moleculer_auto" style="--si_moleculer_delay:175ms">
+      <g><path stroke-width="1.2" d="M11.75 11.65 4.1 14.6"/></g>
+    </g>
+    <g class="si_moleculer_link si_moleculer_auto" style="--si_moleculer_delay:315ms">
+      <g><path stroke-width="1.35" d="M11.75 11.65 18.7 18.1"/></g>
+    </g>
+  </g>
+  <g class="si_moleculer_core si_moleculer_auto">
+    <g><circle cx="11.75" cy="11.65" r="3.08"/></g>
+  </g>
+  <g transform="translate(15 4.4) rotate(-66)">
+    <g class="si_moleculer_node si_moleculer_auto" style="--si_moleculer_delay:140ms">
+      <g><circle r="2.26"/></g>
+    </g>
+  </g>
+  <g transform="translate(4.1 14.6) rotate(159)">
+    <g class="si_moleculer_node si_moleculer_auto" style="--si_moleculer_delay:280ms">
+      <g><circle r="2.59"/></g>
+    </g>
+  </g>
+  <g transform="translate(18.7 18.1) rotate(43)">
+    <g class="si_moleculer_node si_moleculer_auto" style="--si_moleculer_delay:420ms">
+      <g><circle r="3.78"/></g>
+    </g>
+  </g>
+</svg>
