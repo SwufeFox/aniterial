@@ -1859,5 +1859,6 @@ const simpleIcons = {
 "si_materialdesignicons":{"title":"Material Design Icons","slug":"materialdesignicons","hex":"2196F3","source":"https://materialdesignicons.com/icon/vector-square","license":{"type":"Apache-2.0"},"group":5,"jelly":"Expand"},
 "si_materialformkdocs":{"title":"Material for MkDocs","slug":"materialformkdocs","hex":"526CFE","source":"https://github.com/squidfunk/mkdocs-material/blob/9ff75d11838cc01615697884c0eb9eb55f4652ad/src/templates/.icons/logo-monochrome.svg","group":5,"jelly":"Knowledge"},
 "si_matillion":{"title":"Matillion","slug":"matillion","hex":"19E57F","source":"https://www.matillion.com","group":4,"jelly":"Upload"},
-"si_matomo":{"title":"Matomo","slug":"matomo","hex":"3152A0","source":"https://matomo.org/media/","group":5,"jelly":"Activity"}
+"si_matomo":{"title":"Matomo","slug":"matomo","hex":"3152A0","source":"https://matomo.org/media/","group":5,"jelly":"Activity"},
+"si_matrix":{"title":"Matrix","slug":"matrix","hex":"000000","source":"https://matrix.org","group":8,"jelly":"Code"}
 }
