@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_microeditor" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_microeditor_disk {
+        transform-origin: 12px 12px;
+        --si_microeditor_motion: si_microeditor_press 740ms ease-in-out;
+      }
+      .si_microeditor_letter {
+        transform-origin: 12px 13px;
+        --si_microeditor_motion: si_microeditor_bounce 740ms ease-in-out;
+      }
+      .si_microeditor_stem { --si_microeditor_motion: si_microeditor_write 185ms cubic-bezier(.36,0,.34,1) backwards }
+      .si_microeditor_bowl { --si_microeditor_motion: si_microeditor_write 235ms 180ms cubic-bezier(.3,0,.35,1) backwards }
+      .si_microeditor_hook {
+        transform-origin: 14.32px 11.18px;
+        --si_microeditor_motion: si_microeditor_write 150ms 410ms ease-out backwards, si_microeditor_flick 390ms 410ms ease-in-out;
+      }
+      .si_microeditor_play { transform-origin: inherit }
+      .si_microeditor_load, svg.si_microeditor:hover .si_microeditor_play {
+        animation: var(--si_microeditor_motion);
+      }
+      svg.si_microeditor:hover .si_microeditor_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_microeditor_press {
+        0%, 100% { transform: none }
+        24% { transform: translate(-.23px,.76px) scale(1.065,.87) }
+        48% { transform: translate(.06px,-.28px) scale(.95,1.058) }
+        70% { transform: translate(.2px,.3px) scale(1.054,.934) }
+        87% { transform: scale(.985,1.018) }
+      }
+      @keyframes si_microeditor_bounce {
+        0%, 100% { transform: none }
+        24% { transform: translate(-.23px,.69px) scale(1.02,.89) }
+        54% { transform: translate(0,-.26px) scale(.98,1.065) }
+        73% { transform: translate(.25px,.36px) scale(1.035,.92) }
+        89% { transform: translate(0,-.09px) scale(.99,1.023) }
+      }
+      @keyframes si_microeditor_write {
+        from { stroke-dashoffset: 101; opacity: 0 }
+        6% { opacity: 1 }
+        to { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_microeditor_flick {
+        0%, 100% { transform: none }
+        24% { transform: rotate(12deg) scale(.93,1.04) }
+        49% { transform: rotate(-14deg) scale(1.09,.97) }
+        74% { transform: rotate(5deg) }
+        91% { transform: rotate(-1.5deg) }
+      }
+    }
+  </style>
+  <g class="si_microeditor_load si_microeditor_disk">
+    <g class="si_microeditor_play">
+      <circle cx="12" cy="12" r="10.4" fill="#354CF5"/>
+    </g>
+  </g>
+  <g class="si_microeditor_load si_microeditor_letter" fill="none" stroke="#fff" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 120">
+    <g class="si_microeditor_play">
+      <g class="si_microeditor_load si_microeditor_stem">
+        <path class="si_microeditor_play" pathLength="100" d="M10.1 7.7 9 11.92C8.46 13.96 7.78 16.22 7.5 17.96"/>
+      </g>
+      <g class="si_microeditor_load si_microeditor_bowl">
+        <path class="si_microeditor_play" pathLength="100" d="M9 11.92C8.57 13.57 9.52 14.48 10.76 14.48C12.22 14.48 13.84 12.98 14.32 11.18L15.25 7.7"/>
+      </g>
+      <g class="si_microeditor_load si_microeditor_hook">
+        <path class="si_microeditor_play" pathLength="100" d="M14.32 11.18C13.77 13.24 14.23 14.39 15.67 14.39C16.83 14.39 17.65 13.39 18.05 12.24"/>
+      </g>
+    </g>
+  </g>
+</svg>

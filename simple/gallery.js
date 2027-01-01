@@ -1910,5 +1910,6 @@ const simpleIcons = {
 "si_metrodeparis":{"title":"Métro de Paris","slug":"metrodeparis","hex":"003E95","source":"https://www.ratp.fr","group":5,"jelly":"Status"},
 "si_mewe":{"title":"MeWe","slug":"mewe","hex":"17377F","source":"https://mewe.com","group":5,"jelly":"Users"},
 "si_mezmo":{"title":"Mezmo","slug":"mezmo","hex":"E9FF92","source":"https://www.mezmo.com","group":4,"jelly":"Activity"},
-"si_mg":{"title":"MG","slug":"mg","hex":"FF0000","source":"https://www.mg.co.uk/themes/custom/mg/assets/images/svg/mg-logo-desktop.svg","guidelines":"https://www.mg.co.uk/terms-and-conditions","aliases":{"aka":["Morris Garages"]},"group":1,"jelly":"Stop"}
+"si_mg":{"title":"MG","slug":"mg","hex":"FF0000","source":"https://www.mg.co.uk/themes/custom/mg/assets/images/svg/mg-logo-desktop.svg","guidelines":"https://www.mg.co.uk/terms-and-conditions","aliases":{"aka":["Morris Garages"]},"group":1,"jelly":"Stop"},
+"si_microeditor":{"title":"Micro Editor","slug":"microeditor","hex":"2E3192","source":"https://github.com/zyedidia/micro/blob/48645907ec55798b75723019dad75dba51bd97d7/assets/micro-logo-mark.svg","group":5,"jelly":"Edit"}
 }
