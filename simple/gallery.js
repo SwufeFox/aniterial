@@ -1793,5 +1793,6 @@ const simpleIcons = {
 "si_lootcrate":{"title":"Loot Crate","slug":"lootcrate","hex":"1E1E1E","source":"https://lootcrate.com","group":8,"jelly":"Archive"},
 "si_lospec":{"title":"Lospec","slug":"lospec","hex":"EAEAEA","source":"https://lospec.com/brand","guidelines":"https://lospec.com/brand","group":8,"jelly":"Image"},
 "si_lotpolishairlines":{"title":"LOT Polish Airlines","slug":"lotpolishairlines","hex":"11397E","source":"https://www.lot.com/us/en/kaleidoscope-inflight-magazine","group":5,"jelly":"Share"},
-"si_lottiefiles":{"title":"LottieFiles","slug":"lottiefiles","hex":"00DDB3","source":"https://lottiefiles.github.io/lottie-docs/","group":5,"jelly":"Activity"}
+"si_lottiefiles":{"title":"LottieFiles","slug":"lottiefiles","hex":"00DDB3","source":"https://lottiefiles.github.io/lottie-docs/","group":5,"jelly":"Activity"},
+"si_ltspice":{"title":"LTspice","slug":"ltspice","hex":"900028","source":"https://www.analog.com/media/en/news-marketing-collateral/solutions-bulletins-brochures/ltspice-keyboard-shortcuts.pdf","guidelines":"https://www.analog.com/en/about-adi/legal-and-risk-oversight/intellectual-property/trademark-notice.html","group":1,"jelly":"Tools"}
 }

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_ltspice" role="img" aria-label="LTspice">
+  <style>
+    @keyframes si_ltspice_write {
+      0% { stroke-dashoffset: 28 }
+      27% { stroke-dashoffset: 13 }
+      45%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_ltspice_rise {
+      0%, 25% { stroke-dashoffset: 20 }
+      57%, 100% { stroke-dashoffset: 0 }
+    }
+    @keyframes si_ltspice_plant {
+      0%, 24% { transform: scale(1) }
+      33% { transform: scale(1.026,.935) }
+      43% { transform: scale(.986,1.04) }
+      54% { transform: scale(1.005,.99) }
+      66%, 100% { transform: scale(1) }
+    }
+    @keyframes si_ltspice_cross {
+      0%, 42% { transform: translate(3.1px,-1.5px) scale(.54,.72); opacity: 0 }
+      49% { opacity: 1 }
+      60% { transform: translate(-.12px,.05px) scale(1.012,.97) }
+      70% { transform: translate(.12px,0) scale(.99,1.02) }
+      81%, 100% { transform: none; opacity: 1 }
+    }
+    @keyframes si_ltspice_catch {
+      0%, 51% { transform: scale(1) }
+      61% { transform: scale(1.022,.938) }
+      72% { transform: scale(.988,1.034) }
+      82% { transform: scale(1.006,.989) }
+      93%, 100% { transform: scale(1) }
+    }
+    @keyframes si_ltspice_tip {
+      0%, 55% { transform: translate(.4px,-2.65px) rotate(-24deg) scale(.35); opacity: 0 }
+      63% { opacity: 1 }
+      73% { transform: translate(.18px,.32px) rotate(5deg) scale(1.1,.8) }
+      84% { transform: translate(.08px,-.24px) rotate(-5deg) scale(.94,1.1) }
+      92% { transform: translate(0,.07px) scale(1.02,.97) }
+      100% { transform: none; opacity: 1 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ltspice_l { --si_ltspice_motion: si_ltspice_plant; transform-origin: 5px 19.5px }
+      .si_ltspice_ink { --si_ltspice_motion: si_ltspice_write }
+      .si_ltspice_t { --si_ltspice_motion: si_ltspice_catch; transform-origin: 14.5px 19.5px }
+      .si_ltspice_stem { --si_ltspice_motion: si_ltspice_rise }
+      .si_ltspice_bar { --si_ltspice_motion: si_ltspice_cross; transform-origin: 18px 7.3px }
+      .si_ltspice_cap { --si_ltspice_motion: si_ltspice_tip; transform-origin: 21px 6px }
+      .si_ltspice_play, svg.si_ltspice:hover .si_ltspice_replay {
+        animation: var(--si_ltspice_motion) 800ms ease-in-out;
+      }
+      .si_ltspice_ink, svg.si_ltspice:hover .si_ltspice_ink > .si_ltspice_replay {
+        animation-timing-function: linear;
+      }
+      .si_ltspice_replay { transform-origin: inherit }
+      svg.si_ltspice:hover .si_ltspice_play {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_ltspice_letter">
+      <path d="M7.48 4.5H8.32Q8.99 4.5 8.85 5.22L7.1 15.22C6.92 16.26 7.33 16.7 8.52 16.7H11.17Q11.85 16.7 11.72 17.4L11.58 18.18Q11.35 19.5 10.1 19.5H2.04C1.44 19.5 1.28 18.95 1.84 18.6Q3.29 17.71 3.59 16.03L5.24 6.6C5.45 5.39 6.26 4.5 7.48 4.5Z"/>
+    </clipPath>
+    <clipPath id="si_ltspice_upright">
+      <path d="M13.34 7.3C14.57 7.3 15.1 7.69 14.9 8.81L13.38 17.47Q13.23 18.34 12.89 18.88Q12.51 19.5 13.18 19.5H14.01C15.19 19.5 16.02 18.61 16.23 17.39L17.98 7.3C18.04 6.17 17.58 5.65 16.37 5.65Q14.2 5.65 13.34 7.3Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#CF1748">
+    <g class="si_ltspice_play si_ltspice_l">
+      <g class="si_ltspice_replay">
+        <g clip-path="url(#si_ltspice_letter)">
+          <g class="si_ltspice_play si_ltspice_ink">
+            <g class="si_ltspice_replay">
+              <path d="M7.24 3.65 4.63 18.1H12.6" fill="none" stroke="#CF1748" stroke-width="7.4" stroke-linejoin="round" stroke-dasharray="28 70"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_ltspice_play si_ltspice_t">
+      <g class="si_ltspice_replay">
+        <g clip-path="url(#si_ltspice_upright)">
+          <g class="si_ltspice_play si_ltspice_stem">
+            <g class="si_ltspice_replay">
+              <path d="M14.31 20.35 17.1 4.57" fill="none" stroke="#CF1748" stroke-width="6.8" stroke-dasharray="20 50"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_ltspice_play si_ltspice_bar">
+          <g class="si_ltspice_replay">
+            <path d="M11.88 4.5H19.05C19.47 4.5 19.52 4.79 19.21 5.04Q18.23 5.84 17.98 7.3H10.73Q10.06 7.3 10.18 6.61L10.32 5.82Q10.55 4.5 11.88 4.5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_ltspice_play si_ltspice_cap">
+      <g class="si_ltspice_replay">
+        <path fill="#FF612A" d="M19.56 6.76C19.87 5.55 20.8 4.5 21.86 4.5H21.96Q22.63 4.5 22.5 5.24L22.26 6.59Q22.14 7.3 21.43 7.3H19.99Q19.42 7.3 19.56 6.76Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
