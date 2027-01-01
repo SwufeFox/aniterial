@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_linkfire" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_linkfire_drop, .si_linkfire_drop > g { transform-origin: 11.5px 12px }
+      .si_linkfire_tip, .si_linkfire_tip > g { transform-origin: 19px 6px }
+      .si_linkfire_chain, .si_linkfire_chain > g { transform-origin: 11px 11.7px }
+      .si_linkfire_drop, svg.si_linkfire:hover .si_linkfire_drop > g {
+        animation: si_linkfire_bounce 740ms ease-in-out
+      }
+      .si_linkfire_tip, svg.si_linkfire:hover .si_linkfire_tip > g {
+        animation: si_linkfire_flick 800ms ease-in-out
+      }
+      .si_linkfire_chain, svg.si_linkfire:hover .si_linkfire_chain > g {
+        animation: si_linkfire_latch 740ms ease-in-out
+      }
+      .si_linkfire_first, svg.si_linkfire:hover .si_linkfire_first > g {
+        animation: si_linkfire_join 390ms cubic-bezier(.32,0,.3,1) -80ms
+      }
+      .si_linkfire_second, svg.si_linkfire:hover .si_linkfire_second > g {
+        animation: si_linkfire_join 360ms cubic-bezier(.32,0,.3,1) 130ms backwards
+      }
+      svg.si_linkfire:hover .si_linkfire_drop, svg.si_linkfire:hover .si_linkfire_tip,
+      svg.si_linkfire:hover .si_linkfire_chain { transform: none !important }
+      svg.si_linkfire:hover .si_linkfire_first, svg.si_linkfire:hover .si_linkfire_second {
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_linkfire_join {
+        from { stroke-dashoffset: 102 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_linkfire_bounce {
+        0% { transform: scale(.92,1.015) }
+        16% { transform: scale(1.035,.91) }
+        37% { transform: scale(.972,1.049) }
+        55% { transform: scale(1.05,.954) }
+        70% { transform: scale(.973,1.04) }
+        85% { transform: scale(1.014,.984) }
+        100% { transform: none }
+      }
+      @keyframes si_linkfire_flick {
+        0% { transform: skewX(31deg) }
+        17% { transform: skewX(19deg) }
+        34% { transform: skewX(-9deg) }
+        51% { transform: skewX(32deg) }
+        65% { transform: skewX(-14deg) }
+        78% { transform: skewX(9deg) }
+        89% { transform: skewX(-4deg) }
+        100% { transform: none }
+      }
+      @keyframes si_linkfire_latch {
+        0%,52% { transform: none }
+        65% { transform: scale(1.062) }
+        80% { transform: scale(.972) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_linkfire_drop" fill="#ff3850">
+    <g>
+      <g class="si_linkfire_tip">
+        <g>
+          <path d="M12.9 3H22c.47 0 .64.52.3.83l-1.91 1.68c-.24.21-.13.49.2.49L19 7.2h-5Z"/>
+        </g>
+      </g>
+      <path d="M10.5 3h5.1C17.44 3 17.6 6 19 6h2.06c.55 0 .77.31.63.84-.69 2.63-1.51 5.24-2.76 7.47C16.9 18.03 14.26 21 10.5 21a9 9 0 0 1-7.2-3.6A9 9 0 0 1 10.5 3Z"/>
+      <path fill="#df1c36" d="M18.93 14.31C16.9 18.03 14.26 21 10.5 21a9 9 0 0 1-7.2-3.6c1.73 1.24 3.81 1.97 6.07 1.97 4.09 0 7.54-2.26 9.56-5.06Z"/>
+      <g class="si_linkfire_chain" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="102 106">
+        <g>
+          <g class="si_linkfire_first">
+            <g>
+              <path pathLength="100" d="M12.8 15.65c0 .69-.56 1.25-1.25 1.25H7.2a1.4 1.4 0 0 1-1.4-1.4v-4.2a1.4 1.4 0 0 1 1.4-1.4h4.2a1.4 1.4 0 0 1 1.4 1.4v.05"/>
+            </g>
+          </g>
+          <g class="si_linkfire_second">
+            <g>
+              <path pathLength="100" d="M9.2 7.75c0-.69.56-1.25 1.25-1.25h4.35a1.4 1.4 0 0 1 1.4 1.4v4.2a1.4 1.4 0 0 1-1.4 1.4h-4.2a1.4 1.4 0 0 1-1.4-1.4v-.05"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
