@@ -1909,5 +1909,6 @@ const simpleIcons = {
 "si_metrodemadrid":{"title":"Metro de Madrid","slug":"metrodemadrid","hex":"255E9C","source":"https://commons.wikimedia.org/wiki/File:MetroMadridLogo.svg","group":5,"jelly":"Location"},
 "si_metrodeparis":{"title":"Métro de Paris","slug":"metrodeparis","hex":"003E95","source":"https://www.ratp.fr","group":5,"jelly":"Status"},
 "si_mewe":{"title":"MeWe","slug":"mewe","hex":"17377F","source":"https://mewe.com","group":5,"jelly":"Users"},
-"si_mezmo":{"title":"Mezmo","slug":"mezmo","hex":"E9FF92","source":"https://www.mezmo.com","group":4,"jelly":"Activity"}
+"si_mezmo":{"title":"Mezmo","slug":"mezmo","hex":"E9FF92","source":"https://www.mezmo.com","group":4,"jelly":"Activity"},
+"si_mg":{"title":"MG","slug":"mg","hex":"FF0000","source":"https://www.mg.co.uk/themes/custom/mg/assets/images/svg/mg-logo-desktop.svg","guidelines":"https://www.mg.co.uk/terms-and-conditions","aliases":{"aka":["Morris Garages"]},"group":1,"jelly":"Stop"}
 }
