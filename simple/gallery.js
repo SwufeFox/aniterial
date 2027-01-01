@@ -1796,5 +1796,6 @@ const simpleIcons = {
 "si_lottiefiles":{"title":"LottieFiles","slug":"lottiefiles","hex":"00DDB3","source":"https://lottiefiles.github.io/lottie-docs/","group":5,"jelly":"Activity"},
 "si_ltspice":{"title":"LTspice","slug":"ltspice","hex":"900028","source":"https://www.analog.com/media/en/news-marketing-collateral/solutions-bulletins-brochures/ltspice-keyboard-shortcuts.pdf","guidelines":"https://www.analog.com/en/about-adi/legal-and-risk-oversight/intellectual-property/trademark-notice.html","group":1,"jelly":"Tools"},
 "si_lua":{"title":"Lua","slug":"lua","hex":"000080","source":"https://www.lua.org/images/","guidelines":"https://www.lua.org/images/","group":5,"jelly":"Moon"},
-"si_luanti":{"title":"Luanti","slug":"luanti","hex":"53AC56","source":"https://www.luanti.org/press","license":{"type":"CC-BY-SA-3.0"},"aliases":{"old":["Minetest"]},"group":4,"jelly":"Sprout"}
+"si_luanti":{"title":"Luanti","slug":"luanti","hex":"53AC56","source":"https://www.luanti.org/press","license":{"type":"CC-BY-SA-3.0"},"aliases":{"old":["Minetest"]},"group":4,"jelly":"Sprout"},
+"si_luau":{"title":"Luau","slug":"luau","hex":"00A2FF","source":"https://github.com/luau-lang/site/blob/96af82d9c8a22f337908676facf999310f4d87ba/logo.svg","group":5,"jelly":"Code"}
 }
