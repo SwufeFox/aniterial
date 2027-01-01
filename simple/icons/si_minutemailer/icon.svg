@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_minutemailer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_minutemailer_fly {
+      0%,100% { transform:none }
+      19% { transform:translate(-1.95px,1.7px) rotate(7deg) scale(.74,.83) }
+      46% { transform:translate(1.8px,-2.1px) rotate(-10deg) scale(.94,.91) }
+      58% { transform:translate(2.15px,-2.8px) rotate(-5deg) scale(.9,.96) }
+      79% { transform:translate(-.22px,.65px) rotate(3deg) scale(.99,.92) }
+      91% { transform:translate(.12px,-.18px) rotate(-1deg) scale(1,1.02) }
+    }
+    @keyframes si_minutemailer_lift {
+      0%,100% { transform:none }
+      20% { transform:scaleY(.37) }
+      49% { transform:scaleY(1.23) }
+      72% { transform:scaleY(.81) }
+      87% { transform:scaleY(1.045) }
+    }
+    @keyframes si_minutemailer_open {
+      0%,100% { transform:none }
+      24% { transform:scaleY(.47) }
+      55% { transform:scaleY(1.17) }
+      78% { transform:scaleY(.87) }
+      90% { transform:scaleY(1.035) }
+    }
+    @keyframes si_minutemailer_trail {
+      0%,13%,100% { transform:none }
+      29% { transform:rotate(10deg) scaleY(.76) }
+      48% { transform:rotate(27deg) scaleY(.93) }
+      68% { transform:rotate(2deg) scaleY(1.12) }
+      83% { transform:rotate(10deg) scaleY(.96) }
+      93% { transform:rotate(-1deg) scaleY(1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_minutemailer_auto,.si_minutemailer_replay { transform-origin:0 0 }
+      .si_minutemailer_airframe { transform-origin:9.35px 14.1px }
+      .si_minutemailer_auto,.si_minutemailer:hover .si_minutemailer_replay {
+        animation:var(--si_minutemailer_action) cubic-bezier(.36,0,.26,1) 800ms;
+      }
+      .si_minutemailer_airframe.si_minutemailer_auto,
+      .si_minutemailer:hover .si_minutemailer_airframe.si_minutemailer_replay { animation-duration:750ms }
+      .si_minutemailer:hover .si_minutemailer_auto { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_minutemailer_auto si_minutemailer_airframe" style="--si_minutemailer_action:si_minutemailer_fly">
+    <g class="si_minutemailer_replay si_minutemailer_airframe">
+      <g transform="translate(9.35 14.1) rotate(-33)">
+        <g class="si_minutemailer_auto" style="--si_minutemailer_action:si_minutemailer_trail">
+          <g class="si_minutemailer_replay">
+            <path fill="#009FC3" d="M0-.12 .22 3.56Q.27 4.14-.38 4.25L-2.31 4.6Q-3.35 4.8-2.81 3.89Z"/>
+          </g>
+        </g>
+        <g class="si_minutemailer_auto" style="--si_minutemailer_action:si_minutemailer_lift">
+          <g class="si_minutemailer_replay">
+            <path fill="#2BD497" d="M0 0-5.12-4.72C-6.5-6-5.83-6.47-4.25-6.05L14.36-1.05Q15.68-.7 15.68 0L14.3 .25H1Z"/>
+          </g>
+        </g>
+        <g class="si_minutemailer_auto" style="--si_minutemailer_action:si_minutemailer_open">
+          <g class="si_minutemailer_replay">
+            <path fill="#0BB37C" d="M0 0H15.68Q15.68 .64 14.5 1.36L5.13 7.1Q3.68 7.99 3 6.51Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
