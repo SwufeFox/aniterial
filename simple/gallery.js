@@ -1946,5 +1946,6 @@ const simpleIcons = {
 "si_mocha":{"title":"Mocha","slug":"mocha","hex":"8D6748","source":"https://mochajs.org","group":2,"jelly":"Flame"},
 "si_mockserviceworker":{"title":"Mock Service Worker","slug":"mockserviceworker","hex":"FF6A33","source":"https://github.com/mswjs/msw/blob/9c53bd23040307d41b5b0b7cec1bf3a05950dbc8/media/msw-logo-black.svg","group":2,"jelly":"Link"},
 "si_modal":{"title":"Modal","slug":"modal","hex":"7FEE64","source":"https://modal.com","group":4,"jelly":"Model"},
-"si_modelcontextprotocol":{"title":"Model Context Protocol","slug":"modelcontextprotocol","hex":"000000","source":"https://github.com/modelcontextprotocol/docs/blob/573dc60c2e7aab2605b29d0bf27194aa7b02e4fb/logo/light.svg","aliases":{"aka":["MCP"]},"group":8,"jelly":"Attach"}
+"si_modelcontextprotocol":{"title":"Model Context Protocol","slug":"modelcontextprotocol","hex":"000000","source":"https://github.com/modelcontextprotocol/docs/blob/573dc60c2e7aab2605b29d0bf27194aa7b02e4fb/logo/light.svg","aliases":{"aka":["MCP"]},"group":8,"jelly":"Attach"},
+"si_modelscope":{"title":"ModelScope","slug":"modelscope","hex":"624AFF","source":"https://modelscope.cn/models/modelscope/logos/resolve/master/svg/modelscope-simple.svg","group":5,"jelly":"Memory"}
 }
