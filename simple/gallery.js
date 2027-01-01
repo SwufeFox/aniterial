@@ -1775,5 +1775,6 @@ const simpleIcons = {
 "si_llvm":{"title":"LLVM","slug":"llvm","hex":"262D3A","source":"https://llvm.org/Logo.html","group":5,"jelly":"Expand"},
 "si_lmstudio":{"title":"LM Studio","slug":"lmstudio","hex":"000000","source":"https://files.lmstudio.ai/lmstudio_icon2.svg","aliases":{"aka":["Bionic","LM Studio Bionic","lmstudio"]},"group":8,"jelly":"Plan"},
 "si_lmms":{"title":"LMMS","slug":"lmms","hex":"10B146","source":"https://lmms.io/branding","group":4,"jelly":"Music"},
-"si_lobsters":{"title":"Lobsters","slug":"lobsters","hex":"AC130D","source":"https://github.com/lobsters/lobsters/blob/dcd56c1d3f7190e33a73b86b77e7feb2665ddc50/app/assets/images/logo-color.svg","license":{"type":"BSD-3-Clause"},"group":1,"jelly":"File"}
+"si_lobsters":{"title":"Lobsters","slug":"lobsters","hex":"AC130D","source":"https://github.com/lobsters/lobsters/blob/dcd56c1d3f7190e33a73b86b77e7feb2665ddc50/app/assets/images/logo-color.svg","license":{"type":"BSD-3-Clause"},"group":1,"jelly":"File"},
+"si_local":{"title":"Local","slug":"local","hex":"51BB7B","source":"https://localwp.com","group":4,"jelly":"Code"}
 }
