@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_maze" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_maze_flow, .si_maze_flowReplay { transform-origin:12px 12px }
+    .si_maze_start, .si_maze_startReplay { transform-origin:7.75px 14.45px }
+    .si_maze_finish, .si_maze_finishReplay { transform-origin:19px 16.015px }
+    .si_maze_light { stroke:#9beaff; stroke-width:1.34; stroke-dasharray:4.7 65; stroke-dashoffset:8 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_maze_flow, svg.si_maze:hover .si_maze_flowReplay { animation:si_maze_wave .8s ease-in-out }
+      .si_maze_start, svg.si_maze:hover .si_maze_startReplay { animation:si_maze_wind .8s ease-in-out }
+      .si_maze_finish, svg.si_maze:hover .si_maze_finishReplay { animation:si_maze_kick .8s ease-in-out }
+      .si_maze_light, svg.si_maze:hover .si_maze_lightReplay { animation:si_maze_pass .8s cubic-bezier(.28,.08,.65,.98) }
+      svg.si_maze:hover .si_maze_lightReplay { stroke-dashoffset:8 }
+      svg.si_maze:hover .si_maze_flow, svg.si_maze:hover .si_maze_start, svg.si_maze:hover .si_maze_finish { transform:none !important }
+      @keyframes si_maze_wind {
+        0%,54%,100% { transform:none }
+        13% { transform:rotate(-15deg) scale(.86,1.12) }
+        28% { transform:rotate(1.5deg) scale(1.048,.97) }
+        40% { transform:rotate(-4deg) scale(.97,1.025) }
+      }
+      @keyframes si_maze_wave {
+        0%,92%,100% { transform:none }
+        26% { transform:translate(-.17px,.54px) rotate(-3deg) scale(1.018,.9) }
+        46% { transform:translate(.06px,-.46px) rotate(3deg) scale(.965,1.115) }
+        61% { transform:translate(.18px,.34px) rotate(2deg) scale(1.032,.924) }
+        76% { transform:translate(0,-.16px) rotate(-1deg) scale(.988,1.035) }
+      }
+      @keyframes si_maze_kick {
+        0%,52%,100% { transform:none }
+        65% { transform:rotate(-14deg) scale(.91,1.12) }
+        79% { transform:rotate(1.5deg) scale(1.01,.97) }
+        89% { transform:rotate(-3deg) scale(.985,1.025) }
+      }
+      @keyframes si_maze_pass {
+        0% { stroke-dashoffset:calc(var(--si_maze_at) + 7px) }
+        86%,100% { stroke-dashoffset:calc(var(--si_maze_at) - 52px) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_maze_flow" fill="none" stroke="#38adff" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_maze_flowReplay">
+      <g class="si_maze_start" style="--si_maze_at:0px">
+        <g class="si_maze_startReplay">
+          <path id="si_maze_hook" d="M9.1 7.74C8.25 7.43 7.4 7.8 6.75 8.45L3.25 11.95A2.475 2.475 0 0 0 6.75 15.45L7.75 14.45"/>
+          <g class="si_maze_light"><g class="si_maze_lightReplay"><use href="#si_maze_hook"/></g></g>
+        </g>
+      </g>
+      <g class="si_maze_finish" style="--si_maze_at:40px">
+        <g class="si_maze_finishReplay">
+          <path id="si_maze_turn" d="M19 16.015A2.475 2.475 0 0 1 17.25 15.29L16.1 14.14Q15.58 13.62 15.06 14.14L13.44 15.76C12.81 16.39 11.99 16.71 11.15 16.44"/>
+          <g class="si_maze_light"><g class="si_maze_lightReplay"><use href="#si_maze_turn"/></g></g>
+        </g>
+      </g>
+      <g stroke="#147ff5" style="--si_maze_at:17px">
+        <path id="si_maze_bridge" d="M7.75 14.45L13.83 8.37A2.475 2.475 0 0 1 17.33 8.37L20.75 11.79A2.475 2.475 0 0 1 19 16.015"/>
+        <g class="si_maze_light"><g class="si_maze_lightReplay"><use href="#si_maze_bridge"/></g></g>
+      </g>
+    </g>
+  </g>
+</svg>

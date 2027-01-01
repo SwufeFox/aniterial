@@ -1868,5 +1868,6 @@ const simpleIcons = {
 "si_max":{"title":"Max","slug":"max","hex":"525252","source":"https://cycling74.com","group":8,"jelly":"Group"},
 "si_maxplanckgesellschaft":{"title":"Max-Planck-Gesellschaft","slug":"maxplanckgesellschaft","hex":"006C66","source":"https://www.mpg.de","group":5,"jelly":"Medal"},
 "si_maytag":{"title":"Maytag","slug":"maytag","hex":"002E5F","source":"https://www.maytagcommerciallaundry.com/mclstorefront/c/-/p/MYR40PD","group":5,"jelly":"Monitor"},
-"si_mazda":{"title":"Mazda","slug":"mazda","hex":"101010","source":"https://www.mazda.com/en/about/profile/library/","group":8,"jelly":"Chevron"}
+"si_mazda":{"title":"Mazda","slug":"mazda","hex":"101010","source":"https://www.mazda.com/en/about/profile/library/","group":8,"jelly":"Chevron"},
+"si_maze":{"title":"Maze","slug":"maze","hex":"000000","source":"https://mazedesign.notion.site/Press-Kit-421d405e76154662a547ce9ef2a3f018","group":8,"jelly":"Link"}
 }
