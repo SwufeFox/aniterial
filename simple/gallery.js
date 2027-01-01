@@ -1783,5 +1783,6 @@ const simpleIcons = {
 "si_lodash":{"title":"Lodash","slug":"lodash","hex":"3492FF","source":"https://github.com/lodash/lodash.com/blob/c8d41c62b446f08905fd94802db4da8da05d3e92/assets/img/lodash.svg","group":5,"jelly":"Terminal"},
 "si_logmein":{"title":"LogMeIn","slug":"logmein","hex":"45B6F2","source":"https://www.logmein.com/legal/trademark","guidelines":"https://www.logmein.com/legal/trademark","group":5,"jelly":"Enter"},
 "si_logseq":{"title":"Logseq","slug":"logseq","hex":"85C8C8","source":"https://github.com/logseq/logseq/blob/c4d15ec8487c9fb6b6f41780fc1abddab89491e4/resources/icon.png","group":5,"jelly":"Branch"},
-"si_logstash":{"title":"Logstash","slug":"logstash","hex":"005571","source":"https://www.elastic.co/brand","guidelines":"https://www.elastic.co/brand","group":5,"jelly":"Database"}
+"si_logstash":{"title":"Logstash","slug":"logstash","hex":"005571","source":"https://www.elastic.co/brand","guidelines":"https://www.elastic.co/brand","group":5,"jelly":"Database"},
+"si_longhorn":{"title":"Longhorn","slug":"longhorn","hex":"5F224B","source":"https://github.com/longhorn/website/blob/9da045e3527e6f4655dea456837baf656763e92e/static/img/icon-longhorn.svg","guidelines":"https://www.linuxfoundation.org/legal/trademark-usage","group":7,"jelly":"Settings"}
 }
