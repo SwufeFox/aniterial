@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mazda" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_mazda_case,.si_mazda_case>g { transform-origin:12px 12px }
+    .si_mazda_flight,.si_mazda_flight>g { transform-origin:12px 9.65px }
+    .si_mazda_glint,.si_mazda_glint>g { transform-origin:12px 4.55px }
+    @keyframes si_mazda_bounce {
+      0% { transform:scale(.92,1.05) }
+      21% { transform:scale(1.055,.86) }
+      47% { transform:scale(.945,1.105) }
+      70% { transform:scale(1.025,.97) }
+      86% { transform:scale(.994,1.012) }
+      100% { transform:none }
+    }
+    @keyframes si_mazda_sweep {
+      0% { stroke-dashoffset:16 }
+      100% { stroke-dashoffset:0 }
+    }
+    @keyframes si_mazda_dip {
+      0%,18% { transform:scaleY(.56) }
+      45% { transform:scaleY(1.175) }
+      64% { transform:scaleY(.87) }
+      83% { transform:scaleY(1.055) }
+      100% { transform:none }
+    }
+    @keyframes si_mazda_flash {
+      0%,34% { transform:scaleX(.28); opacity:.28 }
+      63% { transform:scaleX(1.15); opacity:1 }
+      82% { transform:scaleX(.85) }
+      100% { transform:none; opacity:1 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_mazda_case,svg.si_mazda:hover .si_mazda_case>g { animation:si_mazda_bounce 740ms ease-in-out }
+      .si_mazda_draw,svg.si_mazda:hover .si_mazda_draw>g { animation:si_mazda_sweep 370ms cubic-bezier(.42,0,.6,1) }
+      .si_mazda_flight,svg.si_mazda:hover .si_mazda_flight>g { animation:si_mazda_dip 760ms ease-in-out }
+      .si_mazda_glint,svg.si_mazda:hover .si_mazda_glint>g { animation:si_mazda_flash 800ms ease-in-out }
+      svg.si_mazda:hover .si_mazda_case,svg.si_mazda:hover .si_mazda_flight,svg.si_mazda:hover .si_mazda_glint { transform:none!important; opacity:1!important }
+      svg.si_mazda:hover .si_mazda_draw { stroke-dashoffset:0!important }
+    }
+  </style>
+  <defs>
+    <mask id="si_mazda_reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <g class="si_mazda_draw" fill="none" stroke="white" stroke-width="5" stroke-dasharray="16 32">
+        <g>
+          <path d="M1 8.6C4.7 10 9.65 10.42 13.4 16.5M23 8.6C19.3 10 14.35 10.42 10.6 16.5"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mazda_case">
+    <g>
+      <g class="si_mazda_flight">
+        <g>
+          <g mask="url(#si_mazda_reveal)">
+            <path fill="#319BFA" d="M3.28 9.52C3.28 8.32 4.1 7.74 5.2 8.21C7.41 9.17 10.18 9.38 11.9 12.62Q12 12.81 12.1 12.62C13.82 9.38 16.59 9.17 18.8 8.21C19.9 7.74 20.72 8.32 20.72 9.52C20.72 10.39 20.21 10.88 19.36 11.08C15.92 11.89 13.57 12.46 12.23 15.68Q12 16.24 11.77 15.68C10.43 12.46 8.08 11.89 4.64 11.08C3.79 10.88 3.28 10.39 3.28 9.52Z"/>
+            <path fill="#81CAFF" d="M5.3 8.89C5.6 8.4 8.85 9.76 9.57 10.78C8.37 10.09 4.9 9.66 5.3 8.89ZM18.7 8.89C18.4 8.4 15.15 9.76 14.43 10.78C15.63 10.09 19.1 9.66 18.7 8.89Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#4876A4" fill-rule="evenodd" d="M12 3.6C5.04 3.6 1.5 6.65 1.5 11.94C1.5 17.2 5.04 20.4 12 20.4C18.96 20.4 22.5 17.2 22.5 11.94C22.5 6.65 18.96 3.6 12 3.6ZM12 5.12C17.72 5.12 20.02 7.92 20.02 11.94C20.02 16.04 17.66 18.79 12 18.79C6.34 18.79 3.98 16.04 3.98 11.94C3.98 7.92 6.28 5.12 12 5.12Z"/>
+      <g class="si_mazda_glint">
+        <g>
+          <path fill="#95BCE2" d="M7.01 4.92C8.7 3.76 15.3 3.76 16.99 4.92Q17.35 5.23 16.74 5.09C13.92 4.49 10.08 4.49 7.26 5.09Q6.65 5.23 7.01 4.92Z"/>
+        </g>
+      </g>
+      <path fill="#82AED5" d="M2.97 9.34C1.82 10.98 2.02 13.81 3.37 15.11C2.98 13.39 3.07 11.27 3.31 9.49Q3.41 8.73 2.97 9.34ZM21.03 9.34C22.18 10.98 21.98 13.81 20.63 15.11C21.02 13.39 20.93 11.27 20.69 9.49Q20.59 8.73 21.03 9.34Z"/>
+    </g>
+  </g>
+</svg>
