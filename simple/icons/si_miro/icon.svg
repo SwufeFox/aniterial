@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_miro" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Miro">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_miro_board, .si_miro_board > g { transform-origin: 12px 12px }
+      .si_miro_mark, .si_miro_mark > g { transform-origin: 12px 8.8px }
+      .si_miro_left, .si_miro_left > g { transform-origin: 10.5px 9.1px }
+      .si_miro_mid, .si_miro_mid > g { transform-origin: 14.7px 8.2px }
+      .si_miro_right, .si_miro_right > g { transform-origin: 19px 7.4px }
+      .si_miro_board, svg.si_miro:hover .si_miro_board > g {
+        animation: si_miro_press 740ms ease-in-out
+      }
+      .si_miro_mark, svg.si_miro:hover .si_miro_mark > g {
+        animation: si_miro_lean 730ms ease-in-out
+      }
+      .si_miro_left, svg.si_miro:hover .si_miro_left > g {
+        animation: si_miro_flick 660ms ease-in-out 40ms
+      }
+      .si_miro_mid, svg.si_miro:hover .si_miro_mid > g {
+        animation: si_miro_flick 660ms ease-in-out 90ms
+      }
+      .si_miro_right, svg.si_miro:hover .si_miro_right > g {
+        animation: si_miro_flick 660ms ease-in-out 140ms
+      }
+      svg.si_miro:hover .si_miro_auto { transform: none !important }
+      @keyframes si_miro_press {
+        0%, 100% { transform: translateY(0) scale(1) }
+        19% { transform: translateY(.78px) scale(1.048,.89) }
+        42% { transform: translateY(-.24px) scale(.954,1.05) }
+        64% { transform: translateY(.2px) scale(1.025,.968) }
+        83% { transform: translateY(-.05px) scale(.992,1.01) }
+      }
+      @keyframes si_miro_lean {
+        0%, 100% { transform: translateX(0) skewX(0deg) }
+        20% { transform: translateX(-.65px) skewX(6deg) }
+        44% { transform: translateX(.65px) skewX(-6deg) }
+        66% { transform: translateX(-.25px) skewX(2.5deg) }
+        83% { transform: translateX(.09px) skewX(-.8deg) }
+      }
+      @keyframes si_miro_flick {
+        0%, 100% { transform: skewX(0deg) scaleY(1) }
+        19% { transform: skewX(3.5deg) scaleY(.82) }
+        43% { transform: skewX(-2.6deg) scaleY(1.135) }
+        65% { transform: skewX(1deg) scaleY(.948) }
+        83% { transform: skewX(-.4deg) scaleY(1.02) }
+      }
+    }
+  </style>
+  <g class="si_miro_auto si_miro_board">
+    <g>
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.7" fill="#ffdc25"/>
+      <g class="si_miro_auto si_miro_mark" fill="#24189c">
+        <g>
+          <g class="si_miro_auto si_miro_left">
+            <g>
+              <path d="M5.14 5H6.5Q6.91 5 7.2 5.29L10.85 8.7Q11.23 9.05 11.02 9.55L6.98 18.53Q6.77 19 6.27 19H5.05Q4.4 19 4.54 18.36L6.25 10.22Q6.34 9.8 6.18 9.41L4.63 5.77Q4.31 5 5.14 5Z"/>
+            </g>
+          </g>
+          <g class="si_miro_auto si_miro_mid">
+            <g>
+              <path d="M9.38 5H10.77Q11.14 5 11.45 5.23L15.06 7.78Q15.49 8.09 15.29 8.59L11.22 18.52Q11.02 19 10.51 19H9.27Q8.62 19 8.75 18.37L10.45 9.46Q10.53 9.04 10.34 8.65L8.87 5.8Q8.46 5 9.38 5Z"/>
+            </g>
+          </g>
+          <g class="si_miro_auto si_miro_right">
+            <g>
+              <path d="M13.64 5H15.02Q15.37 5 15.67 5.17L19.09 7.01Q19.65 7.31 19.44 7.91L15.45 18.5Q15.27 19 14.74 19H13.48Q12.85 19 12.96 18.38L14.66 8.57Q14.73 8.17 14.51 7.82L13.16 5.85Q12.61 5 13.64 5Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
