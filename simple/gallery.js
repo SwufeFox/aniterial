@@ -1703,5 +1703,6 @@ const simpleIcons = {
 "si_leaderprice":{"title":"Leader Price","slug":"leaderprice","hex":"E50005","source":"https://www.leaderprice.fr","group":1,"jelly":"Tag"},
 "si_leaflet":{"title":"Leaflet","slug":"leaflet","hex":"199900","source":"https://github.com/Leaflet/Leaflet/blob/d843c3b88486713827d7e860b58bdba75bfbd5a2/src/images/logo.svg","group":4,"jelly":"Sprout"},
 "si_leagueoflegends":{"title":"League of Legends","slug":"leagueoflegends","hex":"C28F2C","source":"https://www.leagueoflegends.com","group":2,"jelly":"Trophy"},
-"si_leanpub":{"title":"Leanpub","slug":"leanpub","hex":"262425","source":"https://leanpub.com/press","guidelines":"https://leanpub.com/press","group":8,"jelly":"Knowledge"}
+"si_leanpub":{"title":"Leanpub","slug":"leanpub","hex":"262425","source":"https://leanpub.com/press","guidelines":"https://leanpub.com/press","group":8,"jelly":"Knowledge"},
+"si_leetcode":{"title":"LeetCode","slug":"leetcode","hex":"FFA116","source":"https://leetcode.com/store","group":2,"jelly":"Code"}
 }
