@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mediapipe" width="128" height="128" viewBox="0 0 24 24" fill="#0097A7" role="img" aria-label="MediaPipe">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mediapipe_wave {
+        0%, 100% { transform: none }
+        28% { transform: scale(1.11, .54) }
+        50% { transform: scale(.96, 1.055) }
+        68% { transform: scale(1.04, .895) }
+        85% { transform: scale(.985, 1.018) }
+      }
+      @keyframes si_mediapipe_echo {
+        0%, 9%, 100% { transform: none }
+        33% { transform: translateY(-2.55px) scale(.935, 1.1) }
+        48% { transform: translateY(.72px) scale(1.11, .86) }
+        71% { transform: translateY(-.58px) scale(.96, 1.05) }
+        88% { transform: translateY(.2px) scale(1.03, .97) }
+      }
+      .si_mediapipe_part, .si_mediapipe_part > g {
+        transform-origin: var(--si_mediapipe_pivot);
+      }
+      .si_mediapipe_part, svg.si_mediapipe:hover .si_mediapipe_part > g {
+        animation: var(--si_mediapipe_move, si_mediapipe_wave) 500ms ease-in-out var(--si_mediapipe_delay, 0ms);
+      }
+      svg.si_mediapipe:hover .si_mediapipe_part { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mediapipe_part" style="--si_mediapipe_pivot:3.45px 8.8px">
+    <g><rect x="1.55" y="1.55" width="3.8" height="9.5" rx="1.9" fill="#0DCCBC"/></g>
+  </g>
+  <g class="si_mediapipe_part" style="--si_mediapipe_pivot:3.45px 15.2px;--si_mediapipe_delay:38ms">
+    <g><rect x="1.55" y="12.95" width="3.8" height="9.5" rx="1.9"/></g>
+  </g>
+  <g style="--si_mediapipe_delay:100ms">
+    <g class="si_mediapipe_part" style="--si_mediapipe_pivot:9.15px 8px">
+      <g><rect x="7.25" y="1.55" width="3.8" height="15.2" rx="1.9"/></g>
+    </g>
+    <g class="si_mediapipe_part" style="--si_mediapipe_pivot:9.15px 20.55px;--si_mediapipe_move:si_mediapipe_echo">
+      <g><circle cx="9.15" cy="20.55" r="1.9" fill="#0DCCBC"/></g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)" style="--si_mediapipe_delay:200ms">
+    <g class="si_mediapipe_part" style="--si_mediapipe_pivot:9.15px 8px">
+      <g><rect x="7.25" y="1.55" width="3.8" height="15.2" rx="1.9"/></g>
+    </g>
+    <g class="si_mediapipe_part" style="--si_mediapipe_pivot:9.15px 20.55px;--si_mediapipe_move:si_mediapipe_echo">
+      <g><circle cx="9.15" cy="20.55" r="1.9" fill="#0DCCBC"/></g>
+    </g>
+  </g>
+  <g class="si_mediapipe_part" style="--si_mediapipe_pivot:20.55px 12px;--si_mediapipe_delay:300ms">
+    <g><rect x="18.65" y="1.55" width="3.8" height="20.9" rx="1.9"/></g>
+  </g>
+</svg>
