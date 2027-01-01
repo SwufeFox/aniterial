@@ -1782,5 +1782,6 @@ const simpleIcons = {
 "si_locust":{"title":"Locust","slug":"locust","hex":"B8EE4B","source":"https://github.com/locustio/locust/blob/2c8f587a60a0c5b0bb27ee395b0d1ca5149ca6f2/locust/webui/src/assets/Logo.tsx","group":4,"jelly":"Activity"},
 "si_lodash":{"title":"Lodash","slug":"lodash","hex":"3492FF","source":"https://github.com/lodash/lodash.com/blob/c8d41c62b446f08905fd94802db4da8da05d3e92/assets/img/lodash.svg","group":5,"jelly":"Terminal"},
 "si_logmein":{"title":"LogMeIn","slug":"logmein","hex":"45B6F2","source":"https://www.logmein.com/legal/trademark","guidelines":"https://www.logmein.com/legal/trademark","group":5,"jelly":"Enter"},
-"si_logseq":{"title":"Logseq","slug":"logseq","hex":"85C8C8","source":"https://github.com/logseq/logseq/blob/c4d15ec8487c9fb6b6f41780fc1abddab89491e4/resources/icon.png","group":5,"jelly":"Branch"}
+"si_logseq":{"title":"Logseq","slug":"logseq","hex":"85C8C8","source":"https://github.com/logseq/logseq/blob/c4d15ec8487c9fb6b6f41780fc1abddab89491e4/resources/icon.png","group":5,"jelly":"Branch"},
+"si_logstash":{"title":"Logstash","slug":"logstash","hex":"005571","source":"https://www.elastic.co/brand","guidelines":"https://www.elastic.co/brand","group":5,"jelly":"Database"}
 }
