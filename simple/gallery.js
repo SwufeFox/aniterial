@@ -1817,5 +1817,6 @@ const simpleIcons = {
 "si_macpaw":{"title":"MacPaw","slug":"macpaw","hex":"000000","source":"https://macpaw.com","group":8,"jelly":"Retry"},
 "si_macports":{"title":"MacPorts","slug":"macports","hex":"1E79E9","source":"https://github.com/macports/macports-www/blob/8de17ad57e97d5ff87b16c084cef36059fa6c2f4/img/macports-avatar.svg","group":5,"jelly":"Terminal"},
 "si_macys":{"title":"Macy's","slug":"macys","hex":"E21A2C","source":"https://www.macysinc.com/news-media/media-assets","group":1,"jelly":"Star"},
-"si_magasinsu":{"title":"Magasins U","slug":"magasinsu","hex":"E71B34","source":"https://www.magasins-u.com","group":1,"jelly":"Stop"}
+"si_magasinsu":{"title":"Magasins U","slug":"magasinsu","hex":"E71B34","source":"https://www.magasins-u.com","group":1,"jelly":"Stop"},
+"si_magic":{"title":"Magic","slug":"magic","hex":"6851FF","source":"https://magic.link/brand-assets","guidelines":"https://magic.link/brand-assets","group":5,"jelly":"Sparkles"}
 }
