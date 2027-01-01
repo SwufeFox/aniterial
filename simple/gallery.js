@@ -1739,5 +1739,6 @@ const simpleIcons = {
 "si_libuv":{"title":"libuv","slug":"libuv","hex":"403C3D","source":"https://github.com/libuv/libuv/blob/e4087dedf837f415056a45a838f639a3d9dc3ced/img/logos.svg","group":8,"jelly":"Connect"},
 "si_lichess":{"title":"Lichess","slug":"lichess","hex":"000000","source":"https://lichess.org/about","group":8,"jelly":"Search"},
 "si_lidl":{"title":"Lidl","slug":"lidl","hex":"0050AA","source":"https://www.lidl.de","group":5,"jelly":"History"},
-"si_lifx":{"title":"LIFX","slug":"lifx","hex":"000000","source":"https://www.lifx.com/pages/press-enquiries","guidelines":"https://www.dropbox.com/sh/i9khucz3ucy0q5v/AACrbtcpEIS0PdP84RdkhoAFa/Guides","group":8,"jelly":"Lightbulb"}
+"si_lifx":{"title":"LIFX","slug":"lifx","hex":"000000","source":"https://www.lifx.com/pages/press-enquiries","guidelines":"https://www.dropbox.com/sh/i9khucz3ucy0q5v/AACrbtcpEIS0PdP84RdkhoAFa/Guides","group":8,"jelly":"Lightbulb"},
+"si_lightburn":{"title":"LightBurn","slug":"lightburn","hex":"57182D","source":"https://lightburnsoftware.com","group":7,"jelly":"Flame"}
 }
