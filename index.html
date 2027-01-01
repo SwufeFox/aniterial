@@ -1168,7 +1168,13 @@ el('save').onclick=()=>{
  const tile=grid.children[shown.indexOf(current)]
  if(tile)tile.classList.toggle('saved',isSaved)
 }
-detail.onclose=()=>{if(!detail.open)updateLink();if(onlySaved&&!saved.has(current))render()}
+// The native close event can arrive a frame after the dialog disappears.
+// Clear the shared icon link before an immediate reload can reopen it.
+new MutationObserver(()=>{
+ if(detail.open)return
+ updateLink()
+ if(onlySaved&&!saved.has(current))render()
+}).observe(detail,{attributes:true,attributeFilter:['open']})
 function choose(i){group=i;onlySaved=false;drawer.close();render()}
 groups.forEach(([name,k],i)=>{
  const b=document.createElement('button')
