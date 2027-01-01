@@ -1921,5 +1921,6 @@ const simpleIcons = {
 "si_migadu":{"title":"Migadu","slug":"migadu","hex":"0043CE","source":"https://migadu.com","group":5,"jelly":"Mail"},
 "si_mihon":{"title":"Mihon","slug":"mihon","hex":"0058A0","source":"https://github.com/mihonapp/mihon/blob/0cb1925cf158155665f3173bccb93f39d84b71e0/app/src/main/res/drawable/ic_mihon.xml","group":5,"jelly":"Knowledge"},
 "si_mihoyo":{"title":"miHoYo","slug":"mihoyo","hex":"4EA4DD","source":"https://en.wikipedia.org/wiki/File:MiHoYo.svg","group":5,"jelly":"Sparkles"},
-"si_mikrotik":{"title":"MikroTik","slug":"mikrotik","hex":"293239","source":"https://mikrotik.com/aboutus","group":5,"jelly":"Model"}
+"si_mikrotik":{"title":"MikroTik","slug":"mikrotik","hex":"293239","source":"https://mikrotik.com/aboutus","group":5,"jelly":"Model"},
+"si_milanote":{"title":"Milanote","slug":"milanote","hex":"31303A","source":"https://milanote.com","group":5,"jelly":"File"}
 }

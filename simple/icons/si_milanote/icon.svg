@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_milanote" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_milanote_disc, svg.si_milanote:hover .si_milanote_disc > g {
+        transform-origin: 12px 12px;
+        animation: si_milanote_bounce 740ms ease-in-out;
+      }
+      .si_milanote_rim, svg.si_milanote:hover .si_milanote_rim > g {
+        transform-origin: 12px 12px;
+        animation: si_milanote_swing 800ms ease-in-out;
+      }
+      svg.si_milanote:hover .si_milanote_disc, svg.si_milanote:hover .si_milanote_rim {
+        transform: none !important;
+      }
+      .si_milanote_left, svg.si_milanote:hover .si_milanote_left > g {
+        animation: si_milanote_draw 410ms cubic-bezier(.35,0,.64,1);
+      }
+      .si_milanote_right, svg.si_milanote:hover .si_milanote_right > g {
+        animation: si_milanote_draw 440ms cubic-bezier(.35,0,.64,1) 66ms backwards;
+      }
+      @keyframes si_milanote_draw {
+        from { stroke-dashoffset: 28.5 }
+        to { stroke-dashoffset: 3 }
+      }
+      @keyframes si_milanote_bounce {
+        0%, 100% { transform: none }
+        12% { transform: translateY(1px) scale(1.055,.85) }
+        34% { transform: translateY(-.32px) scale(.945,1.05) }
+        49% { transform: translateY(-.42px) scale(.99,1.01) }
+        67% { transform: translateY(.54px) scale(1.05,.91) }
+        84% { transform: translateY(-.12px) scale(.98,1.026) }
+      }
+      @keyframes si_milanote_swing {
+        0%, 100% { transform: none }
+        17% { transform: rotate(26deg) }
+        47% { transform: rotate(-61deg) }
+        72% { transform: rotate(15deg) }
+        88% { transform: rotate(-4deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_milanote_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#38547B"/>
+      <g class="si_milanote_rim">
+        <g>
+          <path fill="#2187FF" d="M21.093 6.75A10.5 10.5 0 0 1 6.75 21.093A11.8 11.8 0 0 0 21.093 6.75Z"/>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="30 48">
+        <g class="si_milanote_left">
+          <g><path d="M12 16.45H7.55V7.55L16.45 16.45"/></g>
+        </g>
+        <g class="si_milanote_right">
+          <g><path d="M12 16.45H16.45V7.55L7.55 16.45"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
