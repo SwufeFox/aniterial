@@ -1721,5 +1721,6 @@ const simpleIcons = {
 "si_letterboxd":{"title":"Letterboxd","slug":"letterboxd","hex":"202830","source":"https://letterboxd.com/about/brand/","guidelines":"https://letterboxd.com/about/brand/","group":5,"jelly":"More"},
 "si_levelsdotfyi":{"title":"levels.fyi","slug":"levelsdotfyi","hex":"788B95","source":"https://www.levels.fyi/press/","group":5,"jelly":"Priority"},
 "si_lg":{"title":"LG","slug":"lg","hex":"A50034","source":"https://www.lg.com/global/our-brand/brand-expression/elements/logo/index.jsp","guidelines":"https://www.lg.com/global/our-brand/brand-expression/elements/logo/index.jsp","group":7,"jelly":"Like"},
-"si_lining":{"title":"Li-Ning","slug":"lining","hex":"C5242C","source":"https://www.lining.com","group":1,"jelly":"Checkpoint"}
+"si_lining":{"title":"Li-Ning","slug":"lining","hex":"C5242C","source":"https://www.lining.com","group":1,"jelly":"Checkpoint"},
+"si_liberadotchat":{"title":"Libera.Chat","slug":"liberadotchat","hex":"FF55DD","source":"https://libera.chat","group":7,"jelly":"Sparkles"}
 }
