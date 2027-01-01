@@ -1914,5 +1914,6 @@ const simpleIcons = {
 "si_microeditor":{"title":"Micro Editor","slug":"microeditor","hex":"2E3192","source":"https://github.com/zyedidia/micro/blob/48645907ec55798b75723019dad75dba51bd97d7/assets/micro-logo-mark.svg","group":5,"jelly":"Edit"},
 "si_microbit":{"title":"micro:bit","slug":"microbit","hex":"00ED00","source":"https://microbit.org","group":4,"jelly":"Memory"},
 "si_microdotblog":{"title":"Micro.blog","slug":"microdotblog","hex":"FF8800","source":"https://help.micro.blog","group":2,"jelly":"Reasoning"},
-"si_micropython":{"title":"MicroPython","slug":"micropython","hex":"2B2728","source":"https://commons.wikimedia.org/wiki/File:MicroPython_new_logo.svg","group":8,"jelly":"Memory"}
+"si_micropython":{"title":"MicroPython","slug":"micropython","hex":"2B2728","source":"https://commons.wikimedia.org/wiki/File:MicroPython_new_logo.svg","group":8,"jelly":"Memory"},
+"si_microstation":{"title":"Microstation","slug":"microstation","hex":"62BB47","source":"https://www.bentley.com/software/microstation","group":4,"jelly":"Upload"}
 }
