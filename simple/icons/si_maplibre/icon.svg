@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_maplibre">
+  <style>
+    @keyframes si_maplibre_drop {
+      0%,100% { transform: none }
+      11% { transform: translateY(.12px) scale(1.09,.88) }
+      30% { transform: translateY(-2.28px) rotate(-7deg) scale(1.02,.9); animation-timing-function: cubic-bezier(.52,0,.83,.58) }
+      45% { transform: translateY(.09px) scale(.94,1.065) }
+      53% { transform: translateY(.38px) scale(1.16,.78) }
+      68% { transform: translateY(-1px) rotate(4deg) scale(.97,1.01) }
+      79% { transform: translateY(.08px) scale(1.055,.94) }
+      90% { transform: translateY(-.22px) rotate(-1deg) scale(.99,1.01) }
+    }
+    @keyframes si_maplibre_land {
+      0%,100% { transform: none }
+      33% { transform: scale(.83,1) }
+      45% { transform: scale(.97,1) }
+      56% { transform: translateY(.33px) scale(1.19,.91) }
+      69% { transform: translateY(-.13px) scale(.92,1.035) }
+      82% { transform: translateY(.09px) scale(1.07,.97) }
+      93% { transform: scale(.98,1.01) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_maplibre_pin, .si_maplibre_pin > g { transform-origin: 12px 14.9px }
+      .si_maplibre_base, .si_maplibre_base > g { transform-origin: 12px 18.4px }
+      .si_maplibre_pin, svg.si_maplibre:hover .si_maplibre_pin > g { animation: si_maplibre_drop .8s ease-in-out }
+      .si_maplibre_base, svg.si_maplibre:hover .si_maplibre_base > g { animation: si_maplibre_land .8s ease-in-out }
+      svg.si_maplibre:hover .si_maplibre_pin, svg.si_maplibre:hover .si_maplibre_base { transform: none !important }
+    }
+  </style>
+  <circle cx="12" cy="12" r="10.5" fill="#197FED"/>
+  <path fill="#115BD1" d="M2.91 17.25C7.54 22.23 16.46 22.23 21.09 17.25A10.5 10.5 0 0 1 2.91 17.25Z"/>
+  <g class="si_maplibre_pin">
+    <g>
+      <path fill="white" fill-rule="evenodd" d="M12 4a4.65 4.65 0 0 1 4.65 4.65c0 2.23-2.27 4.75-4.13 6.08a.88.88 0 0 1-1.04 0C9.62 13.4 7.35 10.88 7.35 8.65A4.65 4.65 0 0 1 12 4ZM12 6.4a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 1 0 0-4.5Z"/>
+    </g>
+  </g>
+  <g class="si_maplibre_base">
+    <g>
+      <path fill="white" fill-rule="evenodd" d="M9.1 16.4h5.8a1.1 1.1 0 0 1 1.1 1.1v1.8a1.1 1.1 0 0 1-1.1 1.1H9.1A1.1 1.1 0 0 1 8 19.3v-1.8a1.1 1.1 0 0 1 1.1-1.1ZM10 17.82h4q.2 0 .2.2V19q0 .2-.2.2h-4q-.2 0-.2-.2V18.02q0-.2.2-.2Z"/>
+    </g>
+  </g>
+</svg>

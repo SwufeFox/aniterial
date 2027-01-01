@@ -1842,5 +1842,6 @@ const simpleIcons = {
 "si_manjaro":{"title":"Manjaro","slug":"manjaro","hex":"35BFA4","source":"https://manjaro.org","group":5,"jelly":"Table"},
 "si_mantine":{"title":"Mantine","slug":"mantine","hex":"339AF0","source":"https://github.com/mantinedev/mantine/blob/f2da0287bfcda19dcf7866f4d03a05d1ee7b49f7/docs/src/images/logo.svg","license":{"type":"MIT"},"group":5,"jelly":"Branch"},
 "si_mapbox":{"title":"Mapbox","slug":"mapbox","hex":"000000","source":"https://www.mapbox.com/about/press/brand-guidelines","guidelines":"https://www.mapbox.com/about/press/brand-guidelines","group":8,"jelly":"Location"},
-"si_mapillary":{"title":"Mapillary","slug":"mapillary","hex":"00AF66","source":"https://www.mapillary.com/press-kit","guidelines":"https://www.mapillary.com/press-kit","group":4,"jelly":"Share"}
+"si_mapillary":{"title":"Mapillary","slug":"mapillary","hex":"00AF66","source":"https://www.mapillary.com/press-kit","guidelines":"https://www.mapillary.com/press-kit","group":4,"jelly":"Share"},
+"si_maplibre":{"title":"MapLibre","slug":"maplibre","hex":"396CB2","source":"https://github.com/maplibre/maplibre-gl-js-docs/blob/e916a4cdd671890126f88b26b2b16c04220dc4b0/docs/pages/assets/favicon/maplibregl-favicon.svg","group":5,"jelly":"Location"}
 }
