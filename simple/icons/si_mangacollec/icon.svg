@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 24 24" class="si_mangacollec" fill="#ed321c">
+  <style>
+    @keyframes si_mangacollec_frame {
+      0% { transform: rotate(-10deg) scale(.87,.92) }
+      24% { transform: rotate(2deg) scale(1.055,.95) }
+      46% { transform: rotate(-1deg) scale(1.021,1.044) }
+      66% { transform: scale(1.018,.985) }
+      84% { transform: scale(.997,1.009) }
+      100% { transform: none }
+    }
+    @keyframes si_mangacollec_bloom {
+      0% { transform: rotate(-14deg) scale(.33,.18) }
+      14% { transform: rotate(-10deg) scale(.57,.27) }
+      48% { transform: rotate(3deg) scale(.91,1.067) }
+      68% { transform: rotate(-2deg) scale(1.07,.9) }
+      86% { transform: scale(.98,1.022) }
+      100% { transform: none }
+    }
+    @keyframes si_mangacollec_heart {
+      0% { transform: scale(.43) }
+      18% { transform: scale(1.03,.96) }
+      38% { transform: scale(.77) }
+      56% { transform: scale(.96,1.03) }
+      72% { transform: scale(1,.82) }
+      88% { transform: scale(1.025,1.04) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mangacollec_rim { --si_mangacollec_motion: si_mangacollec_frame 740ms }
+      .si_mangacollec_flower {
+        --si_mangacollec_motion: si_mangacollec_bloom 550ms;
+        --si_mangacollec_pivot: 12px 9.65px
+      }
+      .si_mangacollec_bead { --si_mangacollec_motion: si_mangacollec_heart 800ms }
+      .si_mangacollec_load, svg.si_mangacollec:hover .si_mangacollec_replay {
+        transform-origin: var(--si_mangacollec_pivot,12px 12px);
+        animation: var(--si_mangacollec_motion) var(--si_mangacollec_delay,0ms) ease-in-out backwards
+      }
+      svg.si_mangacollec:hover .si_mangacollec_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <path id="si_mangacollec_short" d="M10.97 7.62C11.21 6.5 12.79 6.5 13.03 7.62C14.22 7.28 14.72 8.69 13.63 9.25C13.17 9.48 12.79 9.74 12.52 9.7Q12 9.59 11.48 9.7C11.21 9.74 10.83 9.48 10.37 9.25C9.28 8.69 9.78 7.28 10.97 7.62Z"/>
+    <path id="si_mangacollec_long" d="M10.97 7.15C11.02 5.73 12.98 5.73 13.03 7.15C14.28 7.22 14.45 8.52 13.51 9.1C13.09 9.36 12.81 9.75 12.49 9.7Q12 9.59 11.51 9.7C11.19 9.75 10.91 9.36 10.49 9.1C9.55 8.52 9.72 7.22 10.97 7.15Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mangacollec_rim" fill="none" stroke-linejoin="round">
+    <g class="si_mangacollec_load">
+      <g class="si_mangacollec_replay">
+        <path stroke="#ed321c" stroke-width="2.05" d="M10.97 2.8Q12 2.2 13.03 2.8L19.49 6.52Q20.5 7.1 20.5 8.27V15.73Q20.5 16.9 19.49 17.48L13.03 21.2Q12 21.8 10.97 21.2L4.51 17.48Q3.5 16.9 3.5 15.73V8.27Q3.5 7.1 4.51 6.52Z"/>
+        <path stroke="#ff7059" stroke-width=".85" d="M11.19 3.47Q12 3 12.81 3.47L18.98 7.02Q19.8 7.5 19.8 8.44V15.56Q19.8 16.5 18.98 16.98L12.81 20.53Q12 21 11.19 20.53L5.02 16.98Q4.2 16.5 4.2 15.56V8.44Q4.2 7.5 5.02 7.02Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_mangacollec_flower">
+    <g style="--si_mangacollec_delay:50ms">
+      <g class="si_mangacollec_load"><g class="si_mangacollec_replay"><use xlink:href="#si_mangacollec_short"/></g></g>
+    </g>
+    <g transform="rotate(90 12 12)" style="--si_mangacollec_delay:100ms">
+      <g class="si_mangacollec_load"><g class="si_mangacollec_replay"><use xlink:href="#si_mangacollec_long"/></g></g>
+    </g>
+    <g transform="rotate(180 12 12)" style="--si_mangacollec_delay:150ms">
+      <g class="si_mangacollec_load"><g class="si_mangacollec_replay"><use xlink:href="#si_mangacollec_short"/></g></g>
+    </g>
+    <g transform="rotate(270 12 12)" style="--si_mangacollec_delay:200ms">
+      <g class="si_mangacollec_load"><g class="si_mangacollec_replay"><use xlink:href="#si_mangacollec_long"/></g></g>
+    </g>
+  </g>
+  <g class="si_mangacollec_bead" fill="#ff7059">
+    <g class="si_mangacollec_load"><g class="si_mangacollec_replay"><circle cx="12" cy="12" r="1"/></g></g>
+  </g>
+</svg>
