@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_luogu" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_luogu_head, svg.si_luogu:hover .si_luogu_head > g {
+        transform-origin: 9.3px 12px;
+        animation: si_luogu_hook 570ms ease-in-out;
+      }
+      .si_luogu_sweep, svg.si_luogu:hover .si_luogu_sweep > g {
+        transform-origin: 13px 9px;
+        animation: si_luogu_cross 570ms 170ms ease-in-out backwards;
+      }
+      .si_luogu_tail, svg.si_luogu:hover .si_luogu_tail > g {
+        transform-origin: 12.3px 15.9px;
+        animation: si_luogu_flick 370ms 430ms ease-out backwards;
+      }
+      svg.si_luogu:hover .si_luogu_ink > g {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_luogu_hook {
+        0% { opacity: 0; stroke-dashoffset: 105; transform: translateX(.8px) scale(.7,.82) }
+        6% { opacity: 1; stroke-dashoffset: 96 }
+        34% { stroke-dashoffset: 31; transform: translateX(-.48px) scale(1.1,.95) }
+        52% { stroke-dashoffset: 0; transform: translate(-.1px,-.14px) scale(.96,1.045) }
+        72% { transform: scale(1.025,.98) }
+        100% { transform: none; stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_luogu_cross {
+        0% { opacity: 0; stroke-dashoffset: 105; transform: translateX(.45px) scale(.75,.9) }
+        5% { opacity: 1; stroke-dashoffset: 98 }
+        24% { stroke-dashoffset: 71; transform: translateX(.55px) scale(1.045,.96) }
+        58% { stroke-dashoffset: 0; transform: translateY(.17px) scale(1.045,1.035) }
+        77% { transform: scale(.98,.975) }
+        100% { transform: none; stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_luogu_flick {
+        0% { opacity: 0; stroke-dashoffset: 105; transform: rotate(-32deg) scale(.35) }
+        8% { opacity: 1; stroke-dashoffset: 89 }
+        48% { stroke-dashoffset: 0; transform: rotate(-7deg) scale(1.15,.93) }
+        70% { transform: rotate(4deg) scale(.94,1.01) }
+        87% { transform: rotate(-1.5deg) scale(1.02,.99) }
+        100% { transform: none; stroke-dashoffset: 0; opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_luogu_ink" stroke="#438FDE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="104 130">
+    <g class="si_luogu_head">
+      <g><path pathLength="100" d="M12.55 3.05C11 5.12 9.55 6.8 7.4 8.63Q6.38 9.54 7.45 10.47L9.3 12.02"/></g>
+    </g>
+    <g class="si_luogu_tail" stroke="#9C80FF">
+      <g><path pathLength="100" d="M12.3 15.9C14.47 17.05 15.81 19.36 17.65 20.95"/></g>
+    </g>
+    <g class="si_luogu_sweep">
+      <g><path pathLength="100" d="M12.95 8.78Q14.65 9.2 16.23 10.02Q17.42 10.7 16.39 11.72C13.2 14.84 9.43 17.89 6.35 20.95"/></g>
+    </g>
+  </g>
+</svg>
