@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_moneygram">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_moneygram_disc, .si_moneygram_wake { transform-origin: 12px 12px }
+      .si_moneygram_head { transform-origin: 17.45px 9.45px }
+      .si_moneygram_disc { --si_moneygram_motion: si_moneygram_roll 750ms ease-in-out }
+      .si_moneygram_wake { --si_moneygram_motion: si_moneygram_follow 800ms ease-in-out }
+      .si_moneygram_tail { --si_moneygram_motion: si_moneygram_sweep 800ms linear }
+      .si_moneygram_head { --si_moneygram_motion: si_moneygram_catch 800ms linear }
+      .si_moneygram_start, svg.si_moneygram:hover .si_moneygram_replay {
+        animation: var(--si_moneygram_motion)
+      }
+      svg.si_moneygram:hover .si_moneygram_start {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_moneygram_roll {
+        0% { transform: rotate(7deg) scale(.95,1.01) }
+        25% { transform: translateY(.6px) rotate(-6deg) scale(1.05,.9) }
+        55% { transform: translateY(-.28px) rotate(-3deg) scale(.97,1.035) }
+        74% { transform: rotate(2deg) scale(1.025,.98) }
+        100% { transform: none }
+      }
+      @keyframes si_moneygram_sweep {
+        0% { stroke-dashoffset: 19.8 }
+        12% { stroke-dashoffset: 18.3 }
+        24% { stroke-dashoffset: 14.4 }
+        34% { stroke-dashoffset: 10.6 }
+        44% { stroke-dashoffset: 6 }
+        51% { stroke-dashoffset: 2.1 }
+        56%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_moneygram_catch {
+        0%, 34% { opacity: 0; transform: translate(-5.8px,4.95px) rotate(19deg) scale(.22) }
+        40% { opacity: 1; transform: translate(-3.6px,3.65px) rotate(9deg) scale(.68) }
+        45% { transform: translate(-1.8px,2px) rotate(3deg) scale(.92) }
+        51% { transform: scale(1.05) }
+        56% { transform: translate(.68px,-.62px) rotate(-4deg) scale(1.08); animation-timing-function: ease-in-out }
+        70% { transform: translate(-.25px,.2px) rotate(2deg) scale(.95,1.02); animation-timing-function: ease-in-out }
+        84% { transform: translate(.08px,-.07px) scale(1.015) }
+        95%, 100% { transform: none }
+      }
+      @keyframes si_moneygram_follow {
+        0% { transform: rotate(8deg) }
+        37% { transform: translateY(-.8px) rotate(13deg) }
+        63% { transform: rotate(-10deg) }
+        81% { transform: rotate(4deg) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_moneygram_rim"><circle cx="12" cy="12" r="10.45"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_moneygram_disc si_moneygram_start">
+    <g class="si_moneygram_disc si_moneygram_replay">
+      <g clip-path="url(#si_moneygram_rim)">
+        <rect width="24" height="24" fill="#ff3c19"/>
+        <g class="si_moneygram_wake si_moneygram_start">
+          <g class="si_moneygram_wake si_moneygram_replay">
+            <path fill="#d82533" d="M-3 17.1C4.7 21.5 18.5 19.2 25 9V27H-3Z"/>
+          </g>
+        </g>
+        <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round">
+          <g class="si_moneygram_tail si_moneygram_start">
+            <g class="si_moneygram_tail si_moneygram_replay">
+              <path stroke-width="2.36" stroke-dasharray="26 32" d="M4.05 5.9C3.68 7.1 3.45 8.4 3.63 9.94C4 13.27 5.73 15.2 8.47 15.2C11.44 15.2 14.71 12.99 17.28 9.64"/>
+            </g>
+          </g>
+          <g class="si_moneygram_head si_moneygram_start">
+            <g class="si_moneygram_head si_moneygram_replay">
+              <path stroke-width="2.28" d="M11.96 9.45H17.45L16.53 14.79"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

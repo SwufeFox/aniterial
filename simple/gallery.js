@@ -1954,5 +1954,6 @@ const simpleIcons = {
 "si_mojeek":{"title":"Mojeek","slug":"mojeek","hex":"7AB93C","source":"https://www.mojeek.com/logos","guidelines":"https://www.mojeek.com/logos","group":4,"jelly":"Search"},
 "si_moleculer":{"title":"Moleculer","slug":"moleculer","hex":"3CAFCE","source":"https://moleculer.services","group":5,"jelly":"Branch"},
 "si_momenteo":{"title":"Momenteo","slug":"momenteo","hex":"5A6AB1","source":"https://www.momenteo.com/media","group":5,"jelly":"History"},
-"si_monero":{"title":"Monero","slug":"monero","hex":"FF6600","source":"https://www.getmonero.org/press-kit","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Coin"}
+"si_monero":{"title":"Monero","slug":"monero","hex":"FF6600","source":"https://www.getmonero.org/press-kit","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Coin"},
+"si_moneygram":{"title":"MoneyGram","slug":"moneygram","hex":"DA291C","source":"https://moneygram.com","group":1,"jelly":"ArrowRight"}
 }
