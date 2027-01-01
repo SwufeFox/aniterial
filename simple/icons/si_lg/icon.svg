@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lg" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_lg_turn {
+        0%, 100% { transform: none }
+        14% { transform: scale(1.056,.934) rotate(14deg) }
+        42% { transform: scale(.96,1.05) rotate(-38deg) }
+        69% { transform: scale(1.024,.98) rotate(11deg) }
+        86% { transform: scale(.994,1.006) rotate(-3deg) }
+      }
+      @keyframes si_lg_arc {
+        0% { stroke-dashoffset: 42; opacity: 0 }
+        4% { opacity: 1 }
+        69%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_lg_stem {
+        0%, 24% { stroke-dashoffset: 11; opacity: 0 }
+        28% { opacity: 1 }
+        60%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_lg_point {
+        0%, 50% { transform: translateY(1.85px) scale(.1); opacity: 0 }
+        57% { opacity: 1 }
+        68% { transform: scale(1.12) }
+        79% { transform: translateY(.32px) scale(.9) }
+        90% { transform: scale(1.04) }
+        100% { transform: none }
+      }
+      .si_lg_disk, .si_lg_disk > g { transform-origin: 12px 12px }
+      .si_lg_dot, .si_lg_dot > g { transform-origin: 8.65px 9.18px }
+      .si_lg_disk, svg.si_lg:hover .si_lg_disk > g { animation: si_lg_turn .74s ease-in-out }
+      .si_lg_g, svg.si_lg:hover .si_lg_g > g { animation: si_lg_arc .8s cubic-bezier(.37,0,.4,1) }
+      .si_lg_l, svg.si_lg:hover .si_lg_l > g { animation: si_lg_stem .8s ease-in-out }
+      .si_lg_dot, svg.si_lg:hover .si_lg_dot > g { animation: si_lg_point .8s ease-in-out }
+      svg.si_lg:hover > g { transform: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <g class="si_lg_disk">
+    <g>
+      <circle cx="12" cy="12" r="10.45" fill="#c80f51"/>
+      <path fill="#ef2868" d="M1.55 12a10.45 10.45 0 0 1 20.9 0C20.3 20.8 7.15 23.1 1.55 12Z"/>
+    </g>
+  </g>
+  <g class="si_lg_g" fill="none" stroke="#fff" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42 52">
+    <g><path d="M12 4.28a7.72 7.72 0 1 0 7.72 7.72h-4.56"/></g>
+  </g>
+  <g class="si_lg_l" fill="none" stroke="#fff" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 18">
+    <g><path d="M12 7.96v7.78h2.12"/></g>
+  </g>
+  <g class="si_lg_dot">
+    <g><circle cx="8.65" cy="9.18" r="1.13" fill="#fff"/></g>
+  </g>
+</svg>
