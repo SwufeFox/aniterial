@@ -1934,5 +1934,6 @@ const simpleIcons = {
 "si_miraheze":{"title":"Miraheze","slug":"miraheze","hex":"FFFC00","source":"https://miraheze.org","group":3,"jelly":"Group"},
 "si_miro":{"title":"Miro","slug":"miro","hex":"050038","source":"https://miro.com","group":5,"jelly":"ArrowRight"},
 "si_misskey":{"title":"Misskey","slug":"misskey","hex":"A1CA03","source":"https://misskey-hub.net/appendix/assets.html","license":{"type":"CC-BY-NC-SA-4.0"},"group":4,"jelly":"Reply"},
-"si_mistralai":{"title":"Mistral AI","slug":"mistralai","hex":"FA520F","source":"https://chat.mistral.ai","group":2,"jelly":"Memory"}
+"si_mistralai":{"title":"Mistral AI","slug":"mistralai","hex":"FA520F","source":"https://chat.mistral.ai","group":2,"jelly":"Memory"},
+"si_mitsubishi":{"title":"Mitsubishi","slug":"mitsubishi","hex":"E60012","source":"https://www.mitsubishi.com","group":1,"jelly":"Gem"}
 }

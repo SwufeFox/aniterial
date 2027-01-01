@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mitsubishi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mitsubishi_load, .si_mitsubishi_replay { transform-origin: 12px 15px }
+      .si_mitsubishi_load, svg.si_mitsubishi:hover .si_mitsubishi_replay {
+        animation: si_mitsubishi_join 640ms var(--si_mitsubishi_delay, 0ms) ease-in-out backwards
+      }
+      .si_mitsubishi_shine, .si_mitsubishi_flash { transform-origin: 10.43px 6.5px }
+      .si_mitsubishi_shine, svg.si_mitsubishi:hover .si_mitsubishi_flash {
+        animation: si_mitsubishi_glint 390ms 410ms ease-in-out backwards
+      }
+      svg.si_mitsubishi:hover .si_mitsubishi_load, svg.si_mitsubishi:hover .si_mitsubishi_shine {
+        transform: none !important
+      }
+      @keyframes si_mitsubishi_join {
+        0% { transform: rotate(-12deg) translateY(-5.25px) scale(.63,.47) }
+        13% { transform: rotate(-9deg) translateY(-6px) scale(.82,.45) }
+        36% { transform: rotate(0deg) translateY(0) scale(.87,1.01) }
+        47% { transform: scale(1.15,.81) }
+        66% { transform: scale(.94,1.055) }
+        82% { transform: scale(1.024,.973) }
+        100% { transform: none }
+      }
+      @keyframes si_mitsubishi_glint {
+        0% { transform: translate(-.5px,.87px) scale(0) }
+        49% { transform: translate(.15px,-.26px) scale(1.22) }
+        73% { transform: translate(-.06px,.1px) scale(.89) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_mitsubishi_gem">
+      <path fill="#e90019" d="M12 15.24 8.637 9.415a1.05 1.05 0 0 1 0-1.05L11.55 3.32a.52.52 0 0 1 .9 0l2.913 5.045a1.05 1.05 0 0 1 0 1.05Z"/>
+      <path fill="#ff464d" d="M12 4.72 14.17 8.94 12 14.66 9.83 8.94Z"/>
+    </g>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g transform="rotate(-120 12 15)">
+    <g class="si_mitsubishi_load">
+      <g class="si_mitsubishi_replay"><use href="#si_mitsubishi_gem"/></g>
+    </g>
+  </g>
+  <g transform="rotate(120 12 15)" style="--si_mitsubishi_delay: 75ms">
+    <g class="si_mitsubishi_load">
+      <g class="si_mitsubishi_replay"><use href="#si_mitsubishi_gem"/></g>
+    </g>
+  </g>
+  <g class="si_mitsubishi_load" style="--si_mitsubishi_delay: 150ms">
+    <g class="si_mitsubishi_replay">
+      <use href="#si_mitsubishi_gem"/>
+      <g class="si_mitsubishi_shine">
+        <g class="si_mitsubishi_flash">
+          <path d="M10.03 7.2l.8-1.4" stroke="#fff" stroke-width=".79" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
