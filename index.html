@@ -940,7 +940,9 @@ for(const [i,n] of names.entries()){
  meta[n].label=displayName(n)
  const synonyms=directionTerms[keys[0]]||[]
  const terms=[n.replace(/^mi_/,''),meta[n].label,meta[n].word,...keys.map(k=>keywords[k])]
- meta[n].exact=[...keys,...synonyms].map(normalize)
+ // The original Jelly designs without a Material name use their displayed title.
+ const exact=keys.length?keys:[meta[n].label]
+ meta[n].exact=[...exact,...synonyms].map(normalize)
  meta[n].terms=[...meta[n].exact,...terms.filter(Boolean).map(normalize)]
  if(keys[0]?.endsWith('_mobiledata'))meta[n].exact.push(normalize(keys[0].replace(/_mobiledata$/,'')))
 }
