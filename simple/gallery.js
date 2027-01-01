@@ -1777,5 +1777,6 @@ const simpleIcons = {
 "si_lmms":{"title":"LMMS","slug":"lmms","hex":"10B146","source":"https://lmms.io/branding","group":4,"jelly":"Music"},
 "si_lobsters":{"title":"Lobsters","slug":"lobsters","hex":"AC130D","source":"https://github.com/lobsters/lobsters/blob/dcd56c1d3f7190e33a73b86b77e7feb2665ddc50/app/assets/images/logo-color.svg","license":{"type":"BSD-3-Clause"},"group":1,"jelly":"File"},
 "si_local":{"title":"Local","slug":"local","hex":"51BB7B","source":"https://localwp.com","group":4,"jelly":"Code"},
-"si_localsend":{"title":"LocalSend","slug":"localsend","hex":"008080","source":"https://github.com/localsend/localsend/blob/f57cae55616e6d2f0ab20cad41e0697cba7885e5/app/assets/img/logo-512.png","group":5,"jelly":"Send"}
+"si_localsend":{"title":"LocalSend","slug":"localsend","hex":"008080","source":"https://github.com/localsend/localsend/blob/f57cae55616e6d2f0ab20cad41e0697cba7885e5/app/assets/img/logo-512.png","group":5,"jelly":"Send"},
+"si_localxpose":{"title":"LocalXpose","slug":"localxpose","hex":"6023C0","source":"https://localxpose.io","group":6,"jelly":"Workflow"}
 }

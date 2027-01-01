@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_localxpose" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_localxpose_open {
+      0% { transform:scale(.88,.94) }
+      19% { transform:scale(1.04,.91) }
+      43% { transform:scale(.99,1.047) }
+      62% { transform:scale(1.034,1.012) }
+      81% { transform:scale(.996,1.005) }
+      100% { transform:scale(1) }
+    }
+    @keyframes si_localxpose_link {
+      0% { stroke-dashoffset:var(--reach); opacity:0 }
+      4% { opacity:1 }
+      100% { stroke-dashoffset:0; opacity:1 }
+    }
+    @keyframes si_localxpose_pop {
+      0% { transform:scale(.08); opacity:0 }
+      10% { opacity:1 }
+      33% { transform:scale(1.16,1.07) }
+      52% { transform:scale(.92,1.05) }
+      69% { transform:scale(1.045,.975) }
+      85% { transform:scale(.99,1.012) }
+      100% { transform:scale(1) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_localxpose_part, svg.si_localxpose:hover .si_localxpose_part > * {
+        transform-origin:var(--pivot,12px 12px);
+        animation:var(--motion,si_localxpose_pop) var(--duration,360ms) var(--ease,ease-in-out) var(--lag,0ms) backwards;
+      }
+      svg.si_localxpose:hover .si_localxpose_part {
+        transform:none!important;
+        opacity:1!important;
+        stroke-dashoffset:0!important;
+      }
+      .si_localxpose_wire {
+        --motion:si_localxpose_link;
+        --ease:linear;
+        stroke-dasharray:var(--reach) 20;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_localxpose_part" style="--motion:si_localxpose_open;--duration:660ms">
+    <path fill="none" stroke="#763EE0" stroke-width="1.55" stroke-linejoin="round"
+      d="M10.22 2.55Q12 1.57 13.78 2.55L19.38 5.69Q21.15 6.68 21.15 8.7V15.3Q21.15 17.32 19.38 18.31L13.78 21.45Q12 22.43 10.22 21.45L4.62 18.31Q2.85 17.32 2.85 15.3V8.7Q2.85 6.68 4.62 5.69Z"/>
+  </g>
+  <g fill="#9875FF">
+    <g class="si_localxpose_part si_localxpose_wire" style="--lag:82ms;--duration:248ms;--reach:6.3">
+      <path fill="none" stroke="#9875FF" stroke-linecap="round" stroke-width="1.24" d="M12 12L7.66 16.34M12 12L16.34 7.66"/>
+    </g>
+    <g class="si_localxpose_part">
+      <circle cx="12" cy="12" r="1.16"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:9.83px 14.17px;--lag:146ms">
+      <circle cx="9.83" cy="14.17" r="1.16"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:14.17px 9.83px;--lag:146ms">
+      <circle cx="14.17" cy="9.83" r="1.16"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:7.66px 16.34px;--lag:264ms">
+      <circle cx="7.66" cy="16.34" r="1.16"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:16.34px 7.66px;--lag:264ms">
+      <circle cx="16.34" cy="7.66" r="1.16"/>
+    </g>
+  </g>
+  <g fill="#763EE0">
+    <g class="si_localxpose_part si_localxpose_wire" style="--lag:302ms;--duration:184ms;--reach:3.15">
+      <path fill="none" stroke="#763EE0" stroke-linecap="round" stroke-width="1.1"
+        d="M9.5 9.5L7.62 7.62M9.5 9.5L11.7 7.32M14.5 14.5L16.38 16.38M14.5 14.5L12.3 16.68"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:9.5px 9.5px;--lag:224ms">
+      <circle cx="9.5" cy="9.5" r="1"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:14.5px 14.5px;--lag:224ms">
+      <circle cx="14.5" cy="14.5" r="1"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:7.62px 7.62px;--lag:380ms">
+      <circle cx="7.62" cy="7.62" r="1"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:16.38px 16.38px;--lag:380ms">
+      <circle cx="16.38" cy="16.38" r="1"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:11.7px 7.32px;--lag:440ms">
+      <circle cx="11.7" cy="7.32" r="1"/>
+    </g>
+    <g class="si_localxpose_part" style="--pivot:12.3px 16.68px;--lag:440ms">
+      <circle cx="12.3" cy="16.68" r="1"/>
+    </g>
+  </g>
+</svg>
