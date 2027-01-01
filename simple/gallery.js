@@ -1701,5 +1701,6 @@ const simpleIcons = {
 "si_lazyvim":{"title":"LazyVim","slug":"lazyvim","hex":"2E7DE9","source":"https://github.com/LazyVim/lazyvim.github.io/blob/db7f1bd035de3f41a75a29f65f36819f6ac152af/static/img/icon.svg","group":5,"jelly":"Moon"},
 "si_lbry":{"title":"LBRY","slug":"lbry","hex":"2F9176","source":"https://lbry.com/press-kit","guidelines":"https://lbry.com/faq/acceptable-use-policy","group":4,"jelly":"Model"},
 "si_leaderprice":{"title":"Leader Price","slug":"leaderprice","hex":"E50005","source":"https://www.leaderprice.fr","group":1,"jelly":"Tag"},
-"si_leaflet":{"title":"Leaflet","slug":"leaflet","hex":"199900","source":"https://github.com/Leaflet/Leaflet/blob/d843c3b88486713827d7e860b58bdba75bfbd5a2/src/images/logo.svg","group":4,"jelly":"Sprout"}
+"si_leaflet":{"title":"Leaflet","slug":"leaflet","hex":"199900","source":"https://github.com/Leaflet/Leaflet/blob/d843c3b88486713827d7e860b58bdba75bfbd5a2/src/images/logo.svg","group":4,"jelly":"Sprout"},
+"si_leagueoflegends":{"title":"League of Legends","slug":"leagueoflegends","hex":"C28F2C","source":"https://www.leagueoflegends.com","group":2,"jelly":"Trophy"}
 }
