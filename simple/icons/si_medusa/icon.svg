@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_medusa" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_medusa .si_medusa_load, svg.si_medusa .si_medusa_replay {
+        transform-origin: 12px 12px;
+      }
+      svg.si_medusa:hover .si_medusa_load { transform: none !important }
+      svg.si_medusa .si_medusa_body, svg.si_medusa:hover .si_medusa_body > .si_medusa_replay {
+        animation: si_medusa_bounce 750ms ease-in-out;
+      }
+      svg.si_medusa .si_medusa_core, svg.si_medusa:hover .si_medusa_core > .si_medusa_replay {
+        animation: si_medusa_float 800ms ease-in-out;
+      }
+      svg.si_medusa .si_medusa_fold, svg.si_medusa:hover .si_medusa_fold > .si_medusa_replay {
+        animation: si_medusa_curl 800ms ease-in-out;
+      }
+      @keyframes si_medusa_bounce {
+        0%, 100% { transform: none }
+        17% { transform: translate(-.4px,.64px) rotate(-9deg) scale(1.06,.85) }
+        43% { transform: translate(.5px,-.12px) rotate(10deg) scale(.91,1.065) }
+        65% { transform: translate(-.22px,.2px) rotate(-4deg) scale(1.035,.955) }
+        83% { transform: rotate(1.3deg) scale(.985,1.016) }
+      }
+      @keyframes si_medusa_float {
+        0%, 5%, 100% { transform: none }
+        21% { transform: translate(1.32px,-1.06px) scale(.92,1.09) }
+        46% { transform: translate(-1.16px,.86px) scale(1.13,.92) }
+        66% { transform: translate(.54px,-.32px) scale(.965,1.04) }
+        83% { transform: translate(-.17px,.1px) scale(1.012,.984) }
+      }
+      @keyframes si_medusa_curl {
+        0%, 7%, 100% { transform: none }
+        26% { transform: rotate(27deg) }
+        51% { transform: rotate(-23deg) }
+        71% { transform: rotate(9deg) }
+        87% { transform: rotate(-3deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_medusa_ring" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <path fill="white" d="M9.55 2.16a4.9 4.9 0 0 1 4.9 0l4.85 2.8a4.9 4.9 0 0 1 2.45 4.24v5.6a4.9 4.9 0 0 1-2.45 4.24l-4.85 2.8a4.9 4.9 0 0 1-4.9 0l-4.85-2.8a4.9 4.9 0 0 1-2.45-4.24V9.2a4.9 4.9 0 0 1 2.45-4.24Z"/>
+      <g class="si_medusa_load si_medusa_core">
+        <g class="si_medusa_replay">
+          <circle cx="12" cy="12" r="4.88" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_medusa_load si_medusa_body">
+    <g class="si_medusa_replay">
+      <g mask="url(#si_medusa_ring)">
+        <rect width="24" height="24" fill="#987BFA"/>
+        <g class="si_medusa_load si_medusa_core">
+          <g class="si_medusa_replay">
+            <g class="si_medusa_load si_medusa_fold">
+              <g class="si_medusa_replay">
+                <path fill="#7242ED" d="M7.78 14.44C10.9 19.03 20.6 18.12 21.8 9.4Q22.5 4 27 4V19.3C19.4 20.3 11.81 21.69 7.78 14.44Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
