@@ -1762,5 +1762,6 @@ const simpleIcons = {
 "si_linuxserver":{"title":"LinuxServer","slug":"linuxserver","hex":"DA3B8A","source":"https://github.com/linuxserver/docker-documentation/blob/be0a78849bc87dec372721ffd6f267527d07815d/docs/assets/icon.svg","group":7,"jelly":"Database"},
 "si_lionair":{"title":"Lion Air","slug":"lionair","hex":"ED3237","source":"https://lionairthai.com/en/","group":1,"jelly":"Share"},
 "si_liquibase":{"title":"Liquibase","slug":"liquibase","hex":"2962FF","source":"https://www.liquibase.com/brand","guidelines":"https://www.liquibase.com/brand","group":5,"jelly":"Database"},
-"si_listenhub":{"title":"ListenHub","slug":"listenhub","hex":"000000","source":"https://listenhub.ai","group":8,"jelly":"Activity"}
+"si_listenhub":{"title":"ListenHub","slug":"listenhub","hex":"000000","source":"https://listenhub.ai","group":8,"jelly":"Activity"},
+"si_listmonk":{"title":"listmonk","slug":"listmonk","hex":"0055D4","source":"https://listmonk.app","group":5,"jelly":"Status"}
 }

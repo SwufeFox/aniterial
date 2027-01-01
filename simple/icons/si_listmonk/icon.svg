@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_listmonk" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_listmonk g { transform-origin: 12px 12px }
+      .si_listmonk_body, svg.si_listmonk:hover .si_listmonk_bodyReplay {
+        animation: si_listmonk_recoil 750ms ease-in-out;
+      }
+      .si_listmonk_mail, svg.si_listmonk:hover .si_listmonk_mailReplay {
+        animation: si_listmonk_send 800ms ease-in-out;
+      }
+      svg.si_listmonk:hover .si_listmonk_body,
+      svg.si_listmonk:hover .si_listmonk_mail {
+        transform: none !important;
+      }
+      svg.si_listmonk:hover .si_listmonk_mail { stroke-dasharray: 12.96 60 !important }
+      @keyframes si_listmonk_recoil {
+        0%, 100% { transform: scale(1) }
+        16% { transform: scale(1.055, .86) }
+        32% { transform: scale(.93, 1.055) }
+        53% { transform: scale(1.03, .97) }
+        71% { transform: scale(.95, 1.035) }
+        84% { transform: scale(1.025, .98) }
+      }
+      @keyframes si_listmonk_send {
+        0% { transform: rotate(0deg); stroke-dasharray: 12.96 60 }
+        14% {
+          transform: rotate(18deg); stroke-dasharray: 5.2 60;
+          animation-timing-function: cubic-bezier(.42, 0, .8, .75);
+        }
+        44% {
+          transform: rotate(123deg); stroke-dasharray: 22 60;
+          animation-timing-function: cubic-bezier(.2, .29, .27, 1);
+        }
+        74% { transform: rotate(375deg); stroke-dasharray: 13.4 60 }
+        85% { transform: rotate(354deg); stroke-dasharray: 13.2 60 }
+        94% { transform: rotate(362deg); stroke-dasharray: 12.8 60 }
+        100% { transform: rotate(360deg); stroke-dasharray: 12.96 60 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_listmonk_body">
+    <g class="si_listmonk_bodyReplay">
+      <circle cx="12" cy="12" r="8.25" stroke="#1063E6" stroke-width="4.5"/>
+      <g class="si_listmonk_mail" stroke-dasharray="12.96 60">
+        <g class="si_listmonk_mailReplay">
+          <path d="M12 3.75a8.25 8.25 0 0 1 0 16.5" stroke="#20E1F2" stroke-width="2.65" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
