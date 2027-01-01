@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lightning" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_lightning_load,.si_lightning_replay { transform-origin:12px 12px }
+    .si_lightning_charge,svg.si_lightning:hover .si_lightning_charge>g { opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_lightning_load,svg.si_lightning:hover .si_lightning_replay {
+        animation:var(--si_lightning_motion) cubic-bezier(.34,0,.26,1);
+      }
+      svg.si_lightning:hover .si_lightning_load { transform:none!important }
+      svg.si_lightning:hover .si_lightning_charge { opacity:1!important }
+      @keyframes si_lightning_hex {
+        0%,100% { transform:none }
+        32% { transform:translateY(.36px) rotate(2deg) scale(1.055,.9) }
+        44% { transform:scale(.94,1.068) }
+        56% { transform:translateY(.92px) rotate(-2deg) scale(1.095,.875) }
+        72% { transform:translateY(-.18px) scale(.973,1.04) }
+        87% { transform:scale(1.012,.986) }
+      }
+      @keyframes si_lightning_facet {
+        0%,100% { transform:none }
+        34% { transform:translateY(1.95px) }
+        53% { transform:translateY(-1.4px) }
+        74% { transform:translateY(.48px) }
+        89% { transform:translateY(-.14px) }
+      }
+      @keyframes si_lightning_strike {
+        0%,100% { transform:none }
+        30% {
+          transform:translate(.76px,-1.55px) rotate(-5deg) scale(.94,.77);
+          animation-timing-function:cubic-bezier(.7,0,.64,1);
+        }
+        41% { transform:translate(-.35px,.78px) scale(1.02,1.145) }
+        54% { transform:translate(-.2px,.96px) rotate(3deg) scale(1.1,.88) }
+        68% { transform:translate(.12px,-.36px) rotate(-1deg) scale(.95,1.06) }
+        83% { transform:translateY(.14px) scale(1.022,.974) }
+      }
+      @keyframes si_lightning_tail {
+        0%,86%,100% { transform:none; opacity:0 }
+        29% { transform:translate(.26px,1.96px); opacity:1 }
+        42% { transform:translate(.43px,-1.58px); opacity:1 }
+        59% { transform:translate(.14px,.94px); opacity:1 }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_lightning_outline">
+      <path d="M10.9 1.94Q12 1.31 13.1 1.94L20.05 5.96Q21.15 6.59 21.15 7.86V16.14Q21.15 17.41 20.05 18.04L13.1 22.06Q12 22.69 10.9 22.06L3.95 18.04Q2.85 17.41 2.85 16.14V7.86Q2.85 6.59 3.95 5.96Z"/>
+    </clipPath>
+    <path id="si_lightning_bolt" d="M13.34 6.07C13.72 5.69 14.36 6.03 14.21 6.55L13.2 10.14Q13.13 10.4 13.32 10.58L15.15 12.33Q15.69 12.86 15.15 13.4L10.66 17.93C10.28 18.31 9.64 17.97 9.79 17.45L10.8 13.86Q10.87 13.6 10.68 13.42L8.85 11.67Q8.31 11.14 8.85 10.6Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lightning_load" style="--si_lightning_motion:si_lightning_hex 750ms">
+    <g class="si_lightning_replay">
+      <g clip-path="url(#si_lightning_outline)">
+        <path fill="#792ee5" d="M0 0H24V24H0Z"/>
+        <g class="si_lightning_load" style="--si_lightning_motion:si_lightning_facet 800ms">
+          <g class="si_lightning_replay">
+            <path fill="#a158f6" d="M0-3H21.75L0 14.5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_lightning_load" style="--si_lightning_motion:si_lightning_strike 800ms">
+    <g class="si_lightning_replay">
+      <g class="si_lightning_load si_lightning_charge" style="--si_lightning_motion:si_lightning_tail 800ms">
+        <g class="si_lightning_replay">
+          <use href="#si_lightning_bolt" fill="#ffc746"/>
+        </g>
+      </g>
+      <use href="#si_lightning_bolt" fill="#fff"/>
+    </g>
+  </g>
+</svg>
