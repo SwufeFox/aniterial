@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_momenteo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_momenteo_peak, .si_momenteo_echo { transform-origin: 12px 13.68px }
+      .si_momenteo_peak, svg.si_momenteo:hover .si_momenteo_echo {
+        animation: si_momenteo_spring 620ms cubic-bezier(.37,0,.24,1);
+      }
+      .si_momenteo_second .si_momenteo_peak, svg.si_momenteo:hover .si_momenteo_second .si_momenteo_echo {
+        animation-delay: 125ms;
+      }
+      .si_momenteo_link, svg.si_momenteo:hover .si_momenteo_relay {
+        animation: si_momenteo_pass 800ms cubic-bezier(.4,0,.22,1);
+      }
+      svg.si_momenteo:hover .si_momenteo_peak { transform: none !important }
+      svg.si_momenteo:hover .si_momenteo_link { stroke-dasharray: 1.46 10 !important }
+      @keyframes si_momenteo_spring {
+        0%, 100% { transform: scale(1) }
+        15% { transform: scale(1.045,.79) }
+        37% { transform: scale(.945,1.4) }
+        59% { transform: scale(1.022,.9) }
+        79% { transform: scale(.987,1.055) }
+      }
+      @keyframes si_momenteo_pass {
+        0%, 100% { stroke-dasharray: 1.46 10 }
+        24% { stroke-dasharray: .16 10 }
+        46% { stroke-dasharray: 3.84 10 }
+        68% { stroke-dasharray: .94 10 }
+        84% { stroke-dasharray: 1.72 10 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#5C69C4" stroke-width="1.56" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_momenteo_peak">
+      <g class="si_momenteo_echo">
+        <path d="M12 13.68 8.08 8.53Q7.04 7.17 6 8.53L2.9 12.54C1.9 13.83 2.02 14.86 3.23 16.02Q3.57 16.35 3.89 15.95L6.64 12.66Q7.04 12.18 7.44 12.66L9.8 15.74Q10.12 16.15 10.43 15.74Z"/>
+        <path d="M12 13.68 10.43 15.74" stroke="#16CEB3" stroke-width="1.62" stroke-dasharray="1.46 10"/>
+      </g>
+    </g>
+    <g class="si_momenteo_second">
+      <g class="si_momenteo_peak">
+        <g class="si_momenteo_echo">
+          <path d="M12 13.68 15.92 8.53Q16.96 7.17 18 8.53L21.1 12.54C22.1 13.83 21.98 14.86 20.77 16.02Q20.43 16.35 20.11 15.95L17.36 12.66Q16.96 12.18 16.56 12.66L14.2 15.74Q13.88 16.15 13.57 15.74Z"/>
+          <g class="si_momenteo_link" stroke="#16CEB3" stroke-width="1.62" stroke-dasharray="1.46 10">
+            <g class="si_momenteo_relay">
+              <path d="M12 13.68 15.92 8.53"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
