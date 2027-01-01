@@ -1956,5 +1956,6 @@ const simpleIcons = {
 "si_momenteo":{"title":"Momenteo","slug":"momenteo","hex":"5A6AB1","source":"https://www.momenteo.com/media","group":5,"jelly":"History"},
 "si_monero":{"title":"Monero","slug":"monero","hex":"FF6600","source":"https://www.getmonero.org/press-kit","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Coin"},
 "si_moneygram":{"title":"MoneyGram","slug":"moneygram","hex":"DA291C","source":"https://moneygram.com","group":1,"jelly":"ArrowRight"},
-"si_mongoose":{"title":"Mongoose","slug":"mongoose","hex":"880000","source":"https://github.com/Automattic/mongoose/blob/7971a4dbd55888f0b005e65b06024109af8352f7/docs/images/mongoose.svg","group":1,"jelly":"Memory"}
+"si_mongoose":{"title":"Mongoose","slug":"mongoose","hex":"880000","source":"https://github.com/Automattic/mongoose/blob/7971a4dbd55888f0b005e65b06024109af8352f7/docs/images/mongoose.svg","group":1,"jelly":"Memory"},
+"si_mongoosedotws":{"title":"Mongoose","slug":"mongoosedotws","hex":"F04D35","source":"https://mongoose.ws","group":1,"jelly":"Branch"}
 }
