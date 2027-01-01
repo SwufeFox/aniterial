@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_materialdesign" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_materialdesign_ring { --si_materialdesign_motion: si_materialdesign_compass .73s }
+      .si_materialdesign_square { --si_materialdesign_motion: si_materialdesign_inscribe .76s }
+      .si_materialdesign_v { --si_materialdesign_motion: si_materialdesign_join .8s }
+      .si_materialdesign_load, .si_materialdesign_replay { transform-origin: 12px 12px }
+      .si_materialdesign_v, .si_materialdesign_v > g { transform-origin: 12px 6px }
+      .si_materialdesign_load, svg.si_materialdesign:hover .si_materialdesign_replay {
+        animation: var(--si_materialdesign_motion) cubic-bezier(.35,0,.25,1)
+      }
+      svg.si_materialdesign:hover .si_materialdesign_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_materialdesign_compass {
+        0% { stroke-dashoffset: 53; transform: rotate(-45deg) scale(.62,.52) }
+        31% { transform: rotate(4deg) scale(1.04,.97) }
+        43% { stroke-dashoffset: 0; transform: scale(.985,1.025) }
+        56% { transform: none }
+        69% { transform: scale(1.027,.966) }
+        81% { transform: scale(.992,1.014) }
+        94%,100% { transform: none; stroke-dashoffset: 0 }
+      }
+      @keyframes si_materialdesign_inscribe {
+        0%,13% { opacity: 0; transform: rotate(-45deg) scale(.26) }
+        24% { opacity: 1 }
+        43% { transform: rotate(5deg) scale(1.045) }
+        54% { transform: rotate(-1deg) scale(.984,1.01) }
+        61% { transform: none }
+        68% { transform: translateY(.27px) scale(1.04,.94) }
+        80% { transform: translateY(-.1px) scale(.985,1.024) }
+        93%,100% { transform: none }
+      }
+      @keyframes si_materialdesign_join {
+        0%,36% { opacity: 0; stroke-dashoffset: 14; transform: scaleY(.72) }
+        40% { opacity: 1 }
+        63% { stroke-dashoffset: 0; transform: scaleY(1.052) }
+        76% { transform: scaleY(.942) }
+        89% { transform: scaleY(1.018) }
+        100% { stroke-dashoffset: 0; transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_materialdesign_load si_materialdesign_ring">
+    <g class="si_materialdesign_replay">
+      <path stroke="#9B7BFF" stroke-dasharray="61 64" d="M12 2.4a9.6 9.6 0 1 1 0 19.2a9.6 9.6 0 1 1 0-19.2Z"/>
+    </g>
+  </g>
+  <g class="si_materialdesign_load si_materialdesign_square">
+    <g class="si_materialdesign_replay">
+      <path stroke="#8051EB" d="M6 6H18V18H6Z"/>
+      <g class="si_materialdesign_load si_materialdesign_v">
+        <g class="si_materialdesign_replay">
+          <path stroke="#6935DE" stroke-width="1.95" stroke-dasharray="14 16" d="M6.22 6.2 12 17.9M17.78 6.2 12 17.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

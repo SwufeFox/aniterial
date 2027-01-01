@@ -1854,5 +1854,6 @@ const simpleIcons = {
 "si_maserati":{"title":"Maserati","slug":"maserati","hex":"0C2340","source":"https://www.stellantis.com/en/brands/maserati","group":5,"jelly":"Trophy"},
 "si_mastercard":{"title":"MasterCard","slug":"mastercard","hex":"EB001B","source":"https://www.mastercard.com/brandcenter/us/en/download-artwork.html","guidelines":"https://www.mastercard.com/brandcenter/us/en/brand-requirements/mastercard.html","group":1,"jelly":"Coin"},
 "si_mastercomfig":{"title":"mastercomfig","slug":"mastercomfig","hex":"009688","source":"https://github.com/mastercomfig/mastercomfig.github.io/blob/d910ce7e868a6ef32106e36996c3473d78da2ce3/img/mastercomfig_logo.svg","group":5,"jelly":"Settings"},
-"si_mastodon":{"title":"Mastodon","slug":"mastodon","hex":"6364FF","source":"https://github.com/mastodon/mastodon/blob/7ccf7a73f1c47a8c03712c39f7c591e837cf6d08/app/javascript/images/logo-symbol-icon.svg","guidelines":"https://joinmastodon.org/branding","group":5,"jelly":"Reasoning"}
+"si_mastodon":{"title":"Mastodon","slug":"mastodon","hex":"6364FF","source":"https://github.com/mastodon/mastodon/blob/7ccf7a73f1c47a8c03712c39f7c591e837cf6d08/app/javascript/images/logo-symbol-icon.svg","guidelines":"https://joinmastodon.org/branding","group":5,"jelly":"Reasoning"},
+"si_materialdesign":{"title":"Material Design","slug":"materialdesign","hex":"6750A4","source":"https://m3.material.io","group":6,"jelly":"Model"}
 }
