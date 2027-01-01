@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lospec" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_lospec_run,svg.si_lospec:hover .si_lospec_run>g {
+        transform-origin:var(--si_lospec_pivot);
+        animation:var(--si_lospec_motion) ease-out backwards;
+      }
+      svg.si_lospec:hover .si_lospec_run {
+        transform:none!important;
+        opacity:1!important;
+        color:inherit!important;
+      }
+      svg.si_lospec:hover .si_lospec_burst>g {opacity:0}
+      @keyframes si_lospec_press {
+        0% {transform:scale(.86,.89)}
+        14% {transform:scale(1.05,.94)}
+        26% {transform:scale(.98,1.035)}
+        40%,62% {transform:none}
+        69% {transform:scale(1.055,.92)}
+        78% {transform:scale(.97,1.04)}
+        85% {transform:scale(1.015,.985)}
+        91%,100% {transform:none}
+      }
+      @keyframes si_lospec_floor {
+        0% {transform:translateY(-3px) scale(.38,.78)}
+        52% {transform:scale(1.13,.7)}
+        78% {transform:scale(.97,1.1)}
+        100% {transform:none}
+      }
+      @keyframes si_lospec_snap {
+        0% {opacity:0;transform:var(--si_lospec_offset) scale(.5);color:#bda3e2}
+        16% {opacity:1;transform:var(--si_lospec_offset) scale(.94);color:#cdb8ef;animation-timing-function:steps(3,end)}
+        55% {transform:translate(0,0) scale(.96,1.04);color:#efedf4}
+        66% {transform:scale(1.1,.77)}
+        84% {transform:scale(.97,1.09)}
+        100% {transform:none}
+      }
+      @keyframes si_lospec_pixels {
+        0% {opacity:0;transform:translateY(4px) scale(.4)}
+        12% {opacity:1;transform:translateY(3px) scale(.8);animation-timing-function:steps(3,end)}
+        52% {opacity:1;transform:scale(1.1)}
+        72% {opacity:1;transform:scale(.88)}
+        100% {opacity:0;transform:translateY(-1px) scale(.35)}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lospec_run" style="--si_lospec_motion:si_lospec_press 800ms;--si_lospec_pivot:12px 14px">
+    <g color="#efedf4" fill="currentColor">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="5.35" fill="#4e3c63"/>
+      <g class="si_lospec_run" style="--si_lospec_motion:si_lospec_floor 188ms;--si_lospec_pivot:12px 20px">
+        <g>
+          <path fill="#2ad4a4" d="M6 17.5H18V18.7Q18 20.15 16.55 20.15H7.45Q6 20.15 6 18.7Z"/>
+          <path d="M6 16H18V17.85Q18 19.2 16.65 19.2H7.35Q6 19.2 6 17.85Z"/>
+        </g>
+      </g>
+      <g class="si_lospec_run" style="--si_lospec_motion:si_lospec_snap 220ms 40ms;--si_lospec_pivot:8.5px 16px;--si_lospec_offset:translate(0,-8px)">
+        <g><path d="M6 12H11V16.5H6Z"/></g>
+      </g>
+      <g class="si_lospec_run" style="--si_lospec_motion:si_lospec_snap 210ms 168ms;--si_lospec_pivot:8.5px 12px;--si_lospec_offset:translate(0,-5px)">
+        <g><path d="M6 8H11V12.55H6Z"/></g>
+      </g>
+      <g class="si_lospec_run" style="--si_lospec_motion:si_lospec_snap 216ms 288ms;--si_lospec_pivot:8.5px 8px;--si_lospec_offset:translate(7px,0)">
+        <g><path d="M6 8.55V5Q6 4 7 4H10Q11 4 11 5V8.55Z"/></g>
+      </g>
+      <g class="si_lospec_run" style="--si_lospec_motion:si_lospec_snap 246ms 414ms;--si_lospec_pivot:15.5px 16px;--si_lospec_offset:translate(0,-8px)">
+        <g><path d="M13 16.5V14Q13 13 14 13H17Q18 13 18 14V16.5Z"/></g>
+      </g>
+      <g opacity="0" class="si_lospec_run si_lospec_burst" style="--si_lospec_motion:si_lospec_pixels 184ms 540ms;--si_lospec_pivot:15.5px 7px">
+        <g fill="#cbb4ea">
+          <rect x="13.4" y="5" width="1.9" height="1.9" rx=".4"/>
+          <rect x="15.7" y="5" width="1.9" height="1.9" rx=".4"/>
+          <rect x="15.7" y="7.3" width="1.9" height="1.9" rx=".4"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
