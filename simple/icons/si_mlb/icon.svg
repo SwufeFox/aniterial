@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mlb" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_mlb_field,.si_mlb_field2 {transform-origin:12px 12px}
+    .si_mlb_grip,.si_mlb_grip2 {transform-origin:17.35px 12.85px}
+    .si_mlb_head,.si_mlb_head2 {transform-origin:11px 14.7px}
+    .si_mlb_ball,.si_mlb_ball2 {transform-origin:4.6px 14.45px}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_mlb_field,svg.si_mlb:hover .si_mlb_field2 {animation:si_mlb_spring .74s ease-in-out}
+      .si_mlb_grip,svg.si_mlb:hover .si_mlb_grip2 {animation:si_mlb_swing .8s ease-in-out}
+      .si_mlb_head,svg.si_mlb:hover .si_mlb_head2 {animation:si_mlb_track .76s ease-in-out}
+      .si_mlb_ball,svg.si_mlb:hover .si_mlb_ball2 {animation:si_mlb_pitch .8s ease-in-out}
+      svg.si_mlb:hover .si_mlb_auto {transform:none!important}
+    }
+    @keyframes si_mlb_spring {
+      0%,100% {transform:none}
+      18% {transform:scale(.94,1.07)}
+      43% {transform:scale(1.055,.89)}
+      66% {transform:scale(.976,1.04)}
+      85% {transform:scale(1.009,.983)}
+    }
+    @keyframes si_mlb_swing {
+      0%,9%,100% {transform:none}
+      34% {transform:rotate(28deg)}
+      56% {transform:rotate(-4deg)}
+      74% {transform:rotate(6deg)}
+      89% {transform:rotate(-1deg)}
+    }
+    @keyframes si_mlb_track {
+      0%,100% {transform:none}
+      20% {transform:rotate(6deg) translateY(-.14px)}
+      49% {transform:rotate(-9deg) translateY(.28px)}
+      73% {transform:rotate(2deg) translateY(-.08px)}
+    }
+    @keyframes si_mlb_pitch {
+      0% {transform:translate(-.95px,-5.1px) scale(.67);animation-timing-function:ease-in}
+      29% {transform:translate(-.17px,-2.32px) rotate(-17deg) scale(.78,1.35);animation-timing-function:linear}
+      42% {transform:translate(.61px,.48px) scale(1.22,.81);animation-timing-function:ease-out}
+      61% {transform:translate(.35px,-.57px) scale(.94,1.08)}
+      78% {transform:translate(.08px,.13px) scale(1.06,.95)}
+      91% {transform:translateY(-.07px)}
+      100% {transform:none}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_mlb_border">
+      <rect x="1.5" y="6.25" width="21" height="11.5" rx="2.85"/>
+    </clipPath>
+  </defs>
+  <g class="si_mlb_field si_mlb_auto">
+    <g class="si_mlb_field2">
+      <g clip-path="url(#si_mlb_border)" fill="#fff">
+        <path fill="#21499F" d="M1 6H23V18H1Z"/>
+        <g class="si_mlb_grip si_mlb_auto">
+          <g class="si_mlb_grip2">
+            <path fill="#FF4948" d="M17.35 12.85 9 0H34V28H15.6Z"/>
+            <path d="M16.85 13.22 12.16 6.83C11.25 5.58 13.24 4.27 14 5.62L17.96 12.49Q18.2 12.98 17.71 13.3T16.85 13.22Z"/>
+          </g>
+        </g>
+        <g class="si_mlb_head si_mlb_auto">
+          <g class="si_mlb_head2">
+            <path d="M8.22 10.57C8.57 9.13 9.53 8.46 10.7 8.46 12.23 8.46 13.2 9.66 13.2 11.29 13.2 12.28 12.86 13.1 12.07 13.64V15.52H9.86V14.04C8.96 13.85 8.4 13.13 8.49 12.06H7.1C6.27 12.06 6.22 11.52 6.8 11.16Q7.31 10.81 8.22 10.57Z"/>
+          </g>
+        </g>
+        <path d="M6.54 18.13C6.83 16.03 8.52 14.41 10.92 14.41Q12.63 14.41 13.76 14.93L16.11 13.01A1.27 1.27 0 0 1 18.59 12.47C19.43 12.83 19.54 13.92 18.9 14.47Q19.09 17.12 18.01 18.13Z"/>
+        <path fill="#FF4948" d="M14.68 16.38 17.18 13.99Q17.38 14.32 17.77 14.51L17.01 16Q16.83 16.38 16.36 16.38Z"/>
+        <g class="si_mlb_ball si_mlb_auto">
+          <g class="si_mlb_ball2">
+            <circle cx="4.6" cy="14.45" r="1.02"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

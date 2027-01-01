@@ -1938,5 +1938,6 @@ const simpleIcons = {
 "si_mitsubishi":{"title":"Mitsubishi","slug":"mitsubishi","hex":"E60012","source":"https://www.mitsubishi.com","group":1,"jelly":"Gem"},
 "si_mix":{"title":"Mix","slug":"mix","hex":"FF8126","source":"https://mix.com","group":2,"jelly":"Mic"},
 "si_mixcloud":{"title":"Mixcloud","slug":"mixcloud","hex":"5000FF","source":"https://www.mixcloud.com/about","guidelines":"https://www.mixcloud.com/about","group":6,"jelly":"Cloud"},
-"si_mixpanel":{"title":"Mixpanel","slug":"mixpanel","hex":"7856FF","source":"https://mixpanel.com","guidelines":"https://brand.mixpanel.com","group":5,"jelly":"Workflow"}
+"si_mixpanel":{"title":"Mixpanel","slug":"mixpanel","hex":"7856FF","source":"https://mixpanel.com","guidelines":"https://brand.mixpanel.com","group":5,"jelly":"Workflow"},
+"si_mlb":{"title":"MLB","slug":"mlb","hex":"041E42","source":"https://www.mlb.com","aliases":{"aka":["Major League Baseball"]},"group":5,"jelly":"Trophy"}
 }
