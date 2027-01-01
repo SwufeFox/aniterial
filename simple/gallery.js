@@ -1707,5 +1707,6 @@ const simpleIcons = {
 "si_leetcode":{"title":"LeetCode","slug":"leetcode","hex":"FFA116","source":"https://leetcode.com/store","group":2,"jelly":"Code"},
 "si_lefthook":{"title":"Lefthook","slug":"lefthook","hex":"FF1E1E","source":"https://github.com/evilmartians/lefthook/blob/c44511f070ef2785fecb215862c4f2ff1ed8dccb/logo_sign.svg","group":1,"jelly":"ThumbsUp"},
 "si_legacygames":{"title":"Legacy Games","slug":"legacygames","hex":"144B9E","source":"https://legacygames.com","group":5,"jelly":"Branch"},
-"si_leica":{"title":"Leica","slug":"leica","hex":"E20612","source":"https://leica-camera.com","guidelines":"https://leica-camera.com/en-US/legal-notices","group":1,"jelly":"Camera"}
+"si_leica":{"title":"Leica","slug":"leica","hex":"E20612","source":"https://leica-camera.com","guidelines":"https://leica-camera.com/en-US/legal-notices","group":1,"jelly":"Camera"},
+"si_lemmy":{"title":"Lemmy","slug":"lemmy","hex":"000000","source":"https://join-lemmy.org","license":{"type":"custom","url":"https://github.com/LemmyNet/lemmy/blob/main/LICENSE"},"group":8,"jelly":"Reply"}
 }
