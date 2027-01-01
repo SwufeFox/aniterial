@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mealie" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_mealie_neck { transform:scaleY(0) }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_mealie_knife, .si_mealie_fork, .si_mealie_neck,
+      .si_mealie_knife > g, .si_mealie_fork > g, .si_mealie_neck > g { transform-origin:12px 12px }
+      .si_mealie_knife, svg.si_mealie:hover .si_mealie_knife > g { animation:si_mealie_knife 800ms ease-in-out }
+      .si_mealie_fork, svg.si_mealie:hover .si_mealie_fork > g { animation:si_mealie_fork 800ms ease-in-out }
+      .si_mealie_neck, svg.si_mealie:hover .si_mealie_neck > g { animation:si_mealie_neck 800ms ease-in-out; transform:scaleY(0) }
+      svg.si_mealie:hover .si_mealie_knife, svg.si_mealie:hover .si_mealie_fork,
+      svg.si_mealie:hover .si_mealie_neck { transform:none !important }
+
+      @keyframes si_mealie_knife {
+        0%   { transform:translate(-5px,-1px) scale(.96,.74) rotate(45deg) }
+        15%  { transform:translate(-5px,.65px) scale(1.08,.71) rotate(45deg); animation-timing-function:ease-in }
+        32%  { transform:translate(-1.5px,0) scale(.97,.79) rotate(20deg); animation-timing-function:ease-out }
+        48%  { transform:translate(0,0) scale(.99,.94) rotate(-5deg) }
+        63%  { transform:translate(0,0) scale(.99,1.015) rotate(2deg) }
+        77%  { transform:translate(0,0) scale(1.006,.99) rotate(-.7deg) }
+        92%,100% { transform:none }
+      }
+      @keyframes si_mealie_fork {
+        0%,9% { transform:translate(5px,-1.3px) scale(.96,.74) rotate(-45deg) }
+        24%   { transform:translate(5px,.65px) scale(1.08,.71) rotate(-45deg); animation-timing-function:ease-in }
+        41%   { transform:translate(1.5px,0) scale(.96,.79) rotate(-20deg); animation-timing-function:ease-out }
+        57%   { transform:translate(0,0) scale(.985,.94) rotate(5deg) }
+        72%   { transform:translate(0,0) scale(.99,1.015) rotate(-2.5deg) }
+        86%   { transform:translate(0,0) scale(1.008,.99) rotate(.9deg) }
+        100%  { transform:none }
+      }
+      @keyframes si_mealie_neck {
+        0%,51% { transform:scaleY(1) }
+        68%,100% { transform:scaleY(0) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mealie_knife" fill="#FF9B10">
+    <g>
+      <g transform="rotate(-45 12 12)">
+        <g class="si_mealie_neck">
+          <g><path d="M10.7 8.5h2.6V12h-2.6z"/></g>
+        </g>
+        <path d="M13.98-.27V8.3Q13.98 9 13.28 9H8.87Q8.17 9 8.17 8.3V5.6C8.17 2.1 10.07-.25 12.95-1.04C13.51-1.2 13.98-.85 13.98-.27Z"/>
+        <path fill-rule="evenodd" d="M10.7 11.5H13.3C13.3 15.4 14.05 21.22 14.05 23.65A2.05 2.05 0 0 1 9.95 23.65C9.95 21.22 10.7 15.4 10.7 11.5ZM12 22.55a.83.83 0 1 0 0 1.66.83.83 0 1 0 0-1.66Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_mealie_fork" fill="#FF602B">
+    <g>
+      <g transform="rotate(45 12 12)">
+        <path fill-rule="evenodd" d="M8.1 1.52a.84.84 0 0 1 1.68 0V6.1a.69.69 0 0 0 1.38 0V1.52a.84.84 0 0 1 1.68 0V6.1a.69.69 0 0 0 1.38 0V1.52a.84.84 0 0 1 1.68 0V6.6C15.9 8.13 15.18 9.08 13.81 9.78Q13.3 10.04 13.3 10.67C13.3 15.38 14.05 21.22 14.05 23.65A2.05 2.05 0 0 1 9.95 23.65C9.95 21.22 10.7 15.38 10.7 10.67Q10.7 10.04 10.19 9.78C8.82 9.08 8.1 8.13 8.1 6.6ZM12 22.55a.83.83 0 1 0 0 1.66.83.83 0 1 0 0-1.66Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

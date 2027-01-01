@@ -1876,5 +1876,6 @@ const simpleIcons = {
 "si_mdblist":{"title":"MDBList","slug":"mdblist","hex":"4284CA","source":"https://mdblist.com/static/safari-pinned-tab.svg","group":5,"jelly":"Monitor"},
 "si_mdbook":{"title":"mdBook","slug":"mdbook","hex":"000000","source":"https://github.com/rust-lang/mdBook/blob/cdfa5ad9909e2cba8390688f3f0686fb70cb4bef/src/theme/favicon.svg","group":8,"jelly":"Knowledge"},
 "si_mdnwebdocs":{"title":"MDN Web Docs","slug":"mdnwebdocs","hex":"000000","source":"https://github.com/mdn/yari/blob/77e6cda02f7013219e9da27a00b9424085e60fdb/client/src/assets/mdn-logo.svg","group":8,"jelly":"Code"},
-"si_mdx":{"title":"MDX","slug":"mdx","hex":"1B1F24","source":"https://github.com/mdx-js/mdx/blob/b8a76c95deb14f7297bafdac1aa3eddd2b0fbb8f/docs/_static/icon.svg","group":8,"jelly":"Download"}
+"si_mdx":{"title":"MDX","slug":"mdx","hex":"1B1F24","source":"https://github.com/mdx-js/mdx/blob/b8a76c95deb14f7297bafdac1aa3eddd2b0fbb8f/docs/_static/icon.svg","group":8,"jelly":"Download"},
+"si_mealie":{"title":"Mealie","slug":"mealie","hex":"E58325","source":"https://github.com/mealie-recipes/mealie.io/blob/5519cac801c116a5688c63d8126c3bf1ce568c58/components/App/Toolbar.vue","group":2,"jelly":"Tools"}
 }
