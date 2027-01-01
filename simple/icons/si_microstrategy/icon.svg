@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_microstrategy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_microstrategy_rise {
+      0% { transform: translateY(var(--si_microstrategy_low)) }
+      13% { transform: translateY(calc(var(--si_microstrategy_low) + 1px)) }
+      47% { transform: translateY(-2.2px) }
+      70% { transform: translateY(.85px) }
+      87% { transform: translateY(-.3px) }
+      100% { transform: translateY(0) }
+    }
+    @keyframes si_microstrategy_foot {
+      0%, 100% { transform: scaleY(1) }
+      17% { transform: scaleY(.82) }
+      53% { transform: scaleY(1.43) }
+      72% { transform: scaleY(.88) }
+      88% { transform: scaleY(1.09) }
+    }
+    .si_microstrategy_face {
+      fill: #f63844;
+      --si_microstrategy_action: si_microstrategy_rise 540ms;
+    }
+    .si_microstrategy_base {
+      fill: #bc1246;
+      --si_microstrategy_action: si_microstrategy_foot 580ms;
+    }
+    .si_microstrategy_auto, .si_microstrategy_replay {
+      transform-origin: var(--si_microstrategy_x) 20.25px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_microstrategy .si_microstrategy_auto,
+      svg.si_microstrategy:hover .si_microstrategy_replay {
+        animation: var(--si_microstrategy_action) cubic-bezier(.32,0,.26,1) var(--si_microstrategy_delay) backwards;
+      }
+      svg.si_microstrategy:hover .si_microstrategy_auto { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_microstrategy_line">
+      <rect width="24" height="19.05"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g style="--si_microstrategy_x:4px;--si_microstrategy_delay:0ms;--si_microstrategy_low:8px">
+    <g class="si_microstrategy_face" clip-path="url(#si_microstrategy_line)">
+      <g class="si_microstrategy_auto">
+        <g class="si_microstrategy_replay">
+          <path d="M1.5 22V5a1.25 1.25 0 0 1 1.25-1.25h2.5A1.25 1.25 0 0 1 6.5 5v17Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_microstrategy_base si_microstrategy_auto">
+      <g class="si_microstrategy_replay">
+        <path d="M1.5 17.95q0 .55 1 .55h3q1 0 1-.55v1.3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1Z"/>
+      </g>
+    </g>
+  </g>
+  <g style="--si_microstrategy_x:12px;--si_microstrategy_delay:110ms;--si_microstrategy_low:6.25px">
+    <g class="si_microstrategy_face" clip-path="url(#si_microstrategy_line)">
+      <g class="si_microstrategy_auto">
+        <g class="si_microstrategy_replay">
+          <path d="M9.5 22V5a1.25 1.25 0 0 1 1.25-1.25h2.5A1.25 1.25 0 0 1 14.5 5v17Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_microstrategy_base si_microstrategy_auto">
+      <g class="si_microstrategy_replay">
+        <path d="M9.5 17.95q0 .55 1 .55h3q1 0 1-.55v1.3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1Z"/>
+      </g>
+    </g>
+  </g>
+  <g style="--si_microstrategy_x:20px;--si_microstrategy_delay:220ms;--si_microstrategy_low:4.5px">
+    <g class="si_microstrategy_face" clip-path="url(#si_microstrategy_line)">
+      <g class="si_microstrategy_auto">
+        <g class="si_microstrategy_replay">
+          <path d="M17.5 22V4.47c0-.64.77-.96 1.22-.51l3.42 3.42q.36.36.36.87V22Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_microstrategy_base si_microstrategy_auto">
+      <g class="si_microstrategy_replay">
+        <path d="M17.5 17.95q0 .55 1 .55h3q1 0 1-.55v1.3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

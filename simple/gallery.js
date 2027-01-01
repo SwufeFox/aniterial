@@ -1915,5 +1915,6 @@ const simpleIcons = {
 "si_microbit":{"title":"micro:bit","slug":"microbit","hex":"00ED00","source":"https://microbit.org","group":4,"jelly":"Memory"},
 "si_microdotblog":{"title":"Micro.blog","slug":"microdotblog","hex":"FF8800","source":"https://help.micro.blog","group":2,"jelly":"Reasoning"},
 "si_micropython":{"title":"MicroPython","slug":"micropython","hex":"2B2728","source":"https://commons.wikimedia.org/wiki/File:MicroPython_new_logo.svg","group":8,"jelly":"Memory"},
-"si_microstation":{"title":"Microstation","slug":"microstation","hex":"62BB47","source":"https://www.bentley.com/software/microstation","group":4,"jelly":"Upload"}
+"si_microstation":{"title":"Microstation","slug":"microstation","hex":"62BB47","source":"https://www.bentley.com/software/microstation","group":4,"jelly":"Upload"},
+"si_microstrategy":{"title":"MicroStrategy","slug":"microstrategy","hex":"D9232E","source":"https://www.microstrategy.com/en/company/press-kit","guidelines":"https://www.microstrategy.com/en/company/press-kit","group":1,"jelly":"Columns"}
 }
