@@ -1844,5 +1844,6 @@ const simpleIcons = {
 "si_mapbox":{"title":"Mapbox","slug":"mapbox","hex":"000000","source":"https://www.mapbox.com/about/press/brand-guidelines","guidelines":"https://www.mapbox.com/about/press/brand-guidelines","group":8,"jelly":"Location"},
 "si_mapillary":{"title":"Mapillary","slug":"mapillary","hex":"00AF66","source":"https://www.mapillary.com/press-kit","guidelines":"https://www.mapillary.com/press-kit","group":4,"jelly":"Share"},
 "si_maplibre":{"title":"MapLibre","slug":"maplibre","hex":"396CB2","source":"https://github.com/maplibre/maplibre-gl-js-docs/blob/e916a4cdd671890126f88b26b2b16c04220dc4b0/docs/pages/assets/favicon/maplibregl-favicon.svg","group":5,"jelly":"Location"},
-"si_maptiler":{"title":"MapTiler","slug":"maptiler","hex":"323357","source":"https://www.maptiler.com/press/#logo","guidelines":"https://www.maptiler.com/press/#logo","group":5,"jelly":"Gem"}
+"si_maptiler":{"title":"MapTiler","slug":"maptiler","hex":"323357","source":"https://www.maptiler.com/press/#logo","guidelines":"https://www.maptiler.com/press/#logo","group":5,"jelly":"Gem"},
+"si_mariadb":{"title":"MariaDB","slug":"mariadb","hex":"003545","source":"https://mariadb.com/about-us/logos/","guidelines":"https://mariadb.com/about-us/logos/","group":5,"jelly":"Database"}
 }
