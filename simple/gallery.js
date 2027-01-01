@@ -1837,5 +1837,6 @@ const simpleIcons = {
 "si_mamp":{"title":"MAMP","slug":"mamp","hex":"02749C","source":"https://www.mamp.info/en/mamp/mac/","group":5,"jelly":"Database"},
 "si_man":{"title":"MAN","slug":"man","hex":"E40045","source":"https://man.eu/corporate/en/homepage.html","group":7,"jelly":"Checkpoint"},
 "si_manageiq":{"title":"ManageIQ","slug":"manageiq","hex":"EF2929","source":"https://www.manageiq.org/logo/","group":1,"jelly":"Search"},
-"si_mangacollec":{"title":"Mangacollec","slug":"mangacollec","hex":"DA1F05","source":"https://www.mangacollec.com","group":1,"jelly":"Knowledge"}
+"si_mangacollec":{"title":"Mangacollec","slug":"mangacollec","hex":"DA1F05","source":"https://www.mangacollec.com","group":1,"jelly":"Knowledge"},
+"si_mangaupdates":{"title":"MangaUpdates","slug":"mangaupdates","hex":"FF8C15","source":"https://www.mangaupdates.com","aliases":{"aka":["Baka-Updates Manga"]},"group":2,"jelly":"File"}
 }
