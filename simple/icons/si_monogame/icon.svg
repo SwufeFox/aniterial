@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_monogame" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="MonoGame">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_monogame_load, .si_monogame_replay { transform-origin: 12px 12px }
+      .si_monogame_load, svg.si_monogame:hover .si_monogame_replay {
+        animation: si_monogame_spring 740ms ease-in-out;
+      }
+      svg.si_monogame:hover .si_monogame_load { transform: none !important }
+      svg.si_monogame:hover .si_monogame_ink > g {
+        stroke-dashoffset: 0 !important;
+        transform: none !important;
+      }
+      .si_monogame_arch, svg.si_monogame:hover .si_monogame_arch path {
+        animation: si_monogame_write 800ms linear;
+      }
+      .si_monogame_bowl, svg.si_monogame:hover .si_monogame_bowl path {
+        animation: si_monogame_sweep 800ms linear;
+      }
+      .si_monogame_tip, .si_monogame_tip path { transform-origin: 20.75px 14.6px }
+      .si_monogame_tip, svg.si_monogame:hover .si_monogame_tip path {
+        animation: si_monogame_flick 800ms ease-in-out;
+      }
+      @keyframes si_monogame_spring {
+        0% { transform: scale(.84,.73) }
+        29% { transform: scale(.97,1.057) }
+        57% { transform: scale(1.05,.892) }
+        74% { transform: scale(.96,1.06) }
+        88% { transform: scale(1.017,.981) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_monogame_write {
+        0% { stroke-dashoffset: 98 }
+        16% { stroke-dashoffset: 59 }
+        39%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_monogame_sweep {
+        0%, 38% { stroke-dashoffset: 105 }
+        52% { stroke-dashoffset: 46 }
+        68%, 100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_monogame_flick {
+        0%, 68% { stroke-dashoffset: 105; transform: scale(1) }
+        80% { stroke-dashoffset: 0; transform: scale(1.16,.98) }
+        90% { stroke-dashoffset: 0; transform: scale(.94,1.035) }
+        100% { stroke-dashoffset: 0; transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_monogame_load">
+    <g class="si_monogame_replay">
+      <g class="si_monogame_ink" fill="none" stroke="#FF7911" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="101 200">
+        <g class="si_monogame_arch">
+          <path pathLength="100" d="M19.55 9.2C19.76 6.65 20.22 3.25 16.64 3.25C13.81 3.25 11.9 6.35 11.3 9.52C11.64 6.87 12.37 3.25 8.93 3.25C5.54 3.25 3.25 7.52 3.25 12.2"/>
+        </g>
+        <g class="si_monogame_bowl">
+          <path pathLength="100" d="M3.25 12.2C3.25 17.32 7.02 20.75 12.14 20.75C17.07 20.75 20.75 18.18 20.75 14.6"/>
+        </g>
+        <g class="si_monogame_tip" stroke="#F1480A">
+          <path pathLength="100" d="M20.75 14.6H13.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
