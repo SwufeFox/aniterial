@@ -1755,5 +1755,6 @@ const simpleIcons = {
 "si_linphone":{"title":"Linphone","slug":"linphone","hex":"FF5E00","source":"https://gitlab.linphone.org/BC/public/linphone-desktop/-/blob/90dff93a24cafb6a0144b345233ca53bf8c3d92e/Linphone/data/image/logo.svg","group":2,"jelly":"Repost"},
 "si_lintcode":{"title":"LintCode","slug":"lintcode","hex":"13B4FF","source":"https://www.lintcode.com","group":5,"jelly":"Code"},
 "si_linux":{"title":"Linux","slug":"linux","hex":"FCC624","source":"https://www.linuxfoundation.org/the-linux-mark/","group":3,"jelly":"Terminal"},
-"si_linuxcontainers":{"title":"Linux Containers","slug":"linuxcontainers","hex":"333333","source":"https://github.com/lxc/linuxcontainers.org/blob/29d3299ddf8718099b6de1464570fbbadbaabecb/static/img/containers.svg","group":8,"jelly":"Model"}
+"si_linuxcontainers":{"title":"Linux Containers","slug":"linuxcontainers","hex":"333333","source":"https://github.com/lxc/linuxcontainers.org/blob/29d3299ddf8718099b6de1464570fbbadbaabecb/static/img/containers.svg","group":8,"jelly":"Model"},
+"si_linuxfoundation":{"title":"Linux Foundation","slug":"linuxfoundation","hex":"003778","source":"https://www.linuxfoundation.org/brand-guidelines","guidelines":"https://www.linuxfoundation.org/brand-guidelines","group":5,"jelly":"Sidebar"}
 }
