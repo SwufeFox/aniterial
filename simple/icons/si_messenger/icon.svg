@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_messenger" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_messenger_speech { --si_messenger_motion: si_messenger_speak 750ms; transform-origin: 12px 12px }
+      .si_messenger_blue { --si_messenger_motion: si_messenger_swell 800ms; transform-origin: 8px 21.5px }
+      .si_messenger_bolt { --si_messenger_motion: si_messenger_echo 800ms; transform-origin: 12px 11.7px }
+      .si_messenger_replay { transform-origin: inherit }
+      .si_messenger_auto, svg.si_messenger:hover .si_messenger_replay {
+        animation: var(--si_messenger_motion) cubic-bezier(.34,0,.24,1);
+      }
+      svg.si_messenger:hover .si_messenger_auto { transform: none !important }
+      @keyframes si_messenger_speak {
+        0%,100% { transform: none }
+        15% { transform: translateY(1.6px) rotate(-3deg) scale(1.065,.82) }
+        32% { transform: translateY(-.45px) rotate(3deg) scale(.94,1.04) }
+        47% { transform: translateY(.92px) rotate(-1.8deg) scale(1.04,.9) }
+        62% { transform: translateY(-.36px) rotate(1.5deg) scale(.97,1.028) }
+        77% { transform: translateY(.36px) scale(1.016,.96) }
+        89% { transform: translateY(-.1px) scale(.994,1.012) }
+      }
+      @keyframes si_messenger_swell {
+        0%,9%,100% { transform: none }
+        23% { transform: rotate(6deg) }
+        41% { transform: rotate(-5deg) }
+        56% { transform: rotate(3.5deg) }
+        72% { transform: rotate(-2.5deg) }
+        86% { transform: rotate(1deg) }
+      }
+      @keyframes si_messenger_echo {
+        0%,7%,100% { transform: none }
+        21% { transform: translate(-.85px,.6px) rotate(8deg) scale(.76,.67) }
+        35% { transform: translate(.52px,-.34px) rotate(-5deg) scale(1.06,1.12) }
+        50% { transform: translate(-.42px,.34px) rotate(4deg) scale(.88,.8) }
+        64% { transform: translate(.31px,-.22px) rotate(-3deg) scale(1.04,1.08) }
+        79% { transform: translate(-.14px,.12px) scale(.965,.92) }
+        90% { transform: scale(1.01,1.035) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_messenger_outline">
+      <path d="M12 1.65C6.13 1.65 1.65 5.94 1.65 11.68c0 2.96 1.16 5.56 3.27 7.43.19.17.29.38.3.63l.05 1.77c.02.64.65 1.02 1.22.77l2.11-.94c.21-.09.43-.11.66-.05.86.23 1.8.35 2.74.35 5.96 0 10.35-4.2 10.35-9.96S17.92 1.65 12 1.65Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_messenger_auto si_messenger_speech">
+    <g class="si_messenger_replay">
+      <g clip-path="url(#si_messenger_outline)">
+        <path fill="#35AEFF" d="M0 0H24V24H0Z"/>
+        <g class="si_messenger_auto si_messenger_blue">
+          <g class="si_messenger_replay">
+            <path fill="#0866FF" d="M6 25c2.3-5.8 4.86-6.46 8.82-7.76 4.71-1.55 7.19-4.35 8.38-10.74H26V26H6Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_messenger_auto si_messenger_bolt">
+        <g class="si_messenger_replay">
+          <path fill="#FFF" d="M5.63 14.2 9.01 9c.35-.55 1.03-.68 1.58-.33l2.7 1.76c.19.12.4.11.58-.01l3.5-2.35c.69-.46 1.46.31 1 1.03l-3.38 5.2c-.35.55-1.03.68-1.58.33l-2.7-1.76a.51.51 0 0 0-.58.01l-3.5 2.35c-.69.46-1.46-.31-1-1.03Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
