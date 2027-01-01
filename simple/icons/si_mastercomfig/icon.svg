@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mastercomfig" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mastercomfig_orbit { --si_mastercomfig_action: si_mastercomfig_turn 750ms; }
+      .si_mastercomfig_ring { --si_mastercomfig_action: si_mastercomfig_spin 770ms; }
+      .si_mastercomfig_left { --si_mastercomfig_action: si_mastercomfig_extend 510ms 200ms; }
+      .si_mastercomfig_right { --si_mastercomfig_action: si_mastercomfig_extend 360ms 440ms; }
+      .si_mastercomfig_tracks > g, .si_mastercomfig_tracks > g > g {
+        transform-origin: 12px 11.7px;
+      }
+      .si_mastercomfig_tracks > g, svg.si_mastercomfig:hover .si_mastercomfig_tracks > g > g {
+        animation: var(--si_mastercomfig_action) cubic-bezier(.32,0,.25,1) backwards;
+      }
+      svg.si_mastercomfig:hover .si_mastercomfig_tracks > g {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_mastercomfig_turn {
+        0% { transform: rotate(72deg); stroke-dashoffset: 76; }
+        58% { transform: rotate(-13deg); stroke-dashoffset: 0; }
+        80% { transform: rotate(3deg); }
+        100% { transform: rotate(0deg); stroke-dashoffset: 0; }
+      }
+      @keyframes si_mastercomfig_spin {
+        0% { transform: rotate(-135deg) scale(.63,.48); stroke-dashoffset: 83; }
+        45% { transform: rotate(-10deg) scale(.94,1.06); stroke-dashoffset: 23; }
+        65% { transform: rotate(18deg) scale(1.06,.89); stroke-dashoffset: 0; }
+        82% { transform: rotate(-4deg) scale(.975,1.035); }
+        100% { transform: rotate(0deg) scale(1); stroke-dashoffset: 0; }
+      }
+      @keyframes si_mastercomfig_extend {
+        0% { transform: scaleY(0); }
+        47% { transform: scaleY(1.075); }
+        71% { transform: scaleY(.91); }
+        88% { transform: scaleY(1.025); }
+        100% { transform: scaleY(1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="none" pointer-events="all"/>
+  <g class="si_mastercomfig_tracks" fill="none" stroke="#009688" stroke-width="2.1" stroke-linecap="round">
+    <g class="si_mastercomfig_left">
+      <g><path d="M2.8 11.7V21.3"/></g>
+    </g>
+    <g class="si_mastercomfig_right">
+      <g><path d="M21.2 11.7V21.3"/></g>
+    </g>
+    <g class="si_mastercomfig_orbit">
+      <g><path pathLength="100" stroke-dasharray="102 120" d="M12 2.5A9.2 9.2 0 1 0 21.2 11.7"/></g>
+    </g>
+    <g class="si_mastercomfig_ring" stroke="#19C69A">
+      <g><path pathLength="100" stroke-dasharray="102 120" d="M12 6.45a5.25 5.25 0 1 1 0 10.5a5.25 5.25 0 1 1 0-10.5Z"/></g>
+    </g>
+  </g>
+</svg>
