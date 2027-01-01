@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_mocha" fill="#BA602D">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mocha_glass {
+        --si_mocha_origin: 12px 22.5px;
+        --si_mocha_motion: si_mocha_land 580ms ease-in-out;
+      }
+      .si_mocha_brew {
+        --si_mocha_origin: 12px 19.25px;
+        --si_mocha_motion: si_mocha_slosh 730ms ease-in-out;
+      }
+      .si_mocha_small {
+        --si_mocha_origin: 9.8px 7.36px;
+        --si_mocha_motion: si_mocha_curl 460ms 240ms ease-in-out backwards;
+        --si_mocha_lean: -14deg;
+      }
+      .si_mocha_large {
+        --si_mocha_origin: 13.95px 7.36px;
+        --si_mocha_motion: si_mocha_curl 480ms 320ms ease-in-out backwards;
+        --si_mocha_lean: 11deg;
+      }
+      .si_mocha_auto, svg.si_mocha:hover .si_mocha_replay {
+        transform-origin: var(--si_mocha_origin);
+        animation: var(--si_mocha_motion);
+      }
+      svg.si_mocha:hover .si_mocha_auto { transform: none !important; opacity: 1 !important }
+      @keyframes si_mocha_land {
+        0% { transform: translate(-.65px,-3.15px) rotate(-8deg) scale(.93,1.04) }
+        29% { transform: translate(.24px,0) rotate(2deg) scale(1.12,.84) }
+        52% { transform: translate(-.12px,-.15px) rotate(-1.5deg) scale(.96,1.055) }
+        75% { transform: scale(1.022,.976) }
+        100% { transform: none }
+      }
+      @keyframes si_mocha_slosh {
+        0% { transform: translate(-4.7px,4.85px) }
+        19% { transform: translate(-1.8px,3.42px) }
+        39% { transform: translate(5.8px,-1.1px) }
+        62% { transform: translate(-1.45px,.52px) }
+        82% { transform: translate(.75px,-.17px) }
+        100% { transform: none }
+      }
+      @keyframes si_mocha_curl {
+        0% { opacity: 0; transform: scale(.4,.08) }
+        23% { opacity: 1 }
+        53% { transform: rotate(var(--si_mocha_lean)) scale(1.08,1.085) }
+        78% { transform: rotate(0deg) scale(.94,.945) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_mocha_pool">
+      <path d="M8.47 12.26H15.53C15.32 14.98 14.49 17.52 13.65 18.88Q13.42 19.25 12.96 19.25H11.04Q10.58 19.25 10.35 18.88C9.51 17.52 8.68 14.98 8.47 12.26Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mocha_auto si_mocha_glass">
+    <g class="si_mocha_replay">
+      <path fill-rule="evenodd" d="M6.32 9H17.68C18.5 9 19 9.55 18.94 10.36C18.61 15.28 17.5 19.6 15.65 21.87Q15.13 22.5 14.37 22.5H9.63Q8.87 22.5 8.35 21.87C6.5 19.6 5.39 15.28 5.06 10.36C5 9.55 5.5 9 6.32 9ZM7.59 10.8C7.16 10.8 6.9 11.06 6.95 11.53C7.29 15.39 8.36 18.94 9.66 20.45Q9.89 20.7 10.31 20.7H13.69Q14.11 20.7 14.34 20.45C15.64 18.94 16.71 15.39 17.05 11.53C17.1 11.06 16.84 10.8 16.41 10.8Z"/>
+      <g clip-path="url(#si_mocha_pool)">
+        <g class="si_mocha_auto si_mocha_brew">
+          <g class="si_mocha_replay">
+            <path fill="#F39529" d="M-4 15.45C-1.6 15.45-.4 14 2 14S5.6 15.45 8 15.45S11.6 14 14 14S17.6 15.45 20 15.45S23.6 14 26 14V22H-4Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_mocha_auto si_mocha_small">
+    <g class="si_mocha_replay">
+      <path d="M9.43 3.49C9.68 3.28 9.92 3.36 9.92 3.66C9.92 4.61 10.88 4.83 10.88 5.92C10.88 6.52 10.47 7.04 9.98 7.33C9.75 7.46 9.51 7.35 9.54 7.1C9.62 6.08 8.69 5.8 8.69 4.87C8.69 4.32 8.98 3.85 9.43 3.49Z"/>
+    </g>
+  </g>
+  <g class="si_mocha_auto si_mocha_large">
+    <g class="si_mocha_replay">
+      <path d="M13.56 1.59C13.87 1.37 14.16 1.51 14.09 1.88C13.8 3.43 15.45 3.83 15.45 5.28C15.45 6.14 14.84 6.9 14.16 7.3C13.86 7.47 13.57 7.32 13.66 6.98C14.04 5.52 12.28 4.83 12.28 3.52C12.28 2.79 12.81 2.12 13.56 1.59Z"/>
+    </g>
+  </g>
+</svg>
