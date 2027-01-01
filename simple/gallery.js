@@ -1815,5 +1815,6 @@ const simpleIcons = {
 "si_maas":{"title":"MAAS","slug":"maas","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand/","license":{"type":"CC-BY-SA-3.0"},"group":2,"jelly":"Board"},
 "si_macos":{"title":"macOS","slug":"macos","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:MacOS_wordmark_(2017).svg","group":8,"jelly":"Monitor"},
 "si_macpaw":{"title":"MacPaw","slug":"macpaw","hex":"000000","source":"https://macpaw.com","group":8,"jelly":"Retry"},
-"si_macports":{"title":"MacPorts","slug":"macports","hex":"1E79E9","source":"https://github.com/macports/macports-www/blob/8de17ad57e97d5ff87b16c084cef36059fa6c2f4/img/macports-avatar.svg","group":5,"jelly":"Terminal"}
+"si_macports":{"title":"MacPorts","slug":"macports","hex":"1E79E9","source":"https://github.com/macports/macports-www/blob/8de17ad57e97d5ff87b16c084cef36059fa6c2f4/img/macports-avatar.svg","group":5,"jelly":"Terminal"},
+"si_macys":{"title":"Macy's","slug":"macys","hex":"E21A2C","source":"https://www.macysinc.com/news-media/media-assets","group":1,"jelly":"Star"}
 }

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_macys" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_macys_glint { transform: scale(0) }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_macys_roll, svg.si_macys:hover .si_macys_roll_again {
+        transform-origin: 12px 12.5px;
+        animation: si_macys_roll 760ms cubic-bezier(.36,0,.36,1);
+      }
+      .si_macys_wave, svg.si_macys:hover .si_macys_wave_again {
+        transform-origin: 12px 16px;
+        animation: si_macys_wave 800ms ease-in-out;
+      }
+      .si_macys_glint, svg.si_macys:hover .si_macys_glint_again {
+        transform-origin: 12px 11px;
+        transform: scale(0);
+        animation: si_macys_glint 800ms ease-in-out;
+      }
+      svg.si_macys:hover .si_macys_auto { transform: none !important }
+      @keyframes si_macys_roll {
+        0% { transform: translateY(0) scale(1) rotate(0deg) }
+        16% { transform: translateY(1px) scale(1.025,.83) rotate(-15deg); animation-timing-function: cubic-bezier(.44,0,.18,1) }
+        66% { transform: translateY(-.42px) scale(.91,.96) rotate(375deg) }
+        76% { transform: translateY(.85px) scale(1.045,.87) rotate(357deg) }
+        88% { transform: translateY(-.2px) scale(.985,1.03) rotate(362deg) }
+        100% { transform: translateY(0) scale(1) rotate(360deg) }
+      }
+      @keyframes si_macys_wave {
+        0%, 8% { transform: none }
+        23% { transform: translate(1px,.65px) rotate(10deg) }
+        48% { transform: translate(-3px,-2.25px) rotate(-13deg) }
+        69% { transform: translate(2px,.85px) rotate(7deg) }
+        84% { transform: translate(-.75px,-.55px) rotate(-4deg) }
+        100% { transform: none }
+      }
+      @keyframes si_macys_glint {
+        0%, 52% { transform: translate(-5px,1px) rotate(-45deg) scale(0) }
+        72% { transform: translate(.5px,-.45px) rotate(4deg) scale(1.1) }
+        94%, 100% { transform: translate(5px,-1.5px) rotate(50deg) scale(0) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_macys_star">
+      <path d="M11.06 2.42C11.36 1.52 12.64 1.52 12.94 2.42L14.86 8.07Q15.05 8.63 15.64 8.63H21.46C22.48 8.63 22.88 9.91 22.06 10.51L17.37 13.99Q16.9 14.34 17.08 14.9L18.91 20.53C19.23 21.52 18.14 22.21 17.33 21.63L12.5 18.17Q12 17.81 11.5 18.17L6.67 21.63C5.86 22.21 4.77 21.52 5.09 20.53L6.92 14.9Q7.1 14.34 6.63 13.99L1.94 10.51C1.12 9.91 1.52 8.63 2.54 8.63H8.36Q8.95 8.63 9.14 8.07Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_macys_auto si_macys_roll">
+    <g class="si_macys_roll_again">
+      <g clip-path="url(#si_macys_star)">
+        <rect width="24" height="24" fill="#FA1830"/>
+        <g class="si_macys_auto si_macys_wave">
+          <g class="si_macys_wave_again">
+            <path fill="#C9092C" d="M-5 15C1 12 3.9 16.75 7.12 16.75C8.65 16.75 9.5 15.46 11.37 15.46C13.83 15.46 14.41 17.65 17 17.65C19.88 17.65 21.7 13.8 29 15V30H-5Z"/>
+          </g>
+        </g>
+        <g class="si_macys_auto si_macys_glint">
+          <g class="si_macys_glint_again">
+            <path fill="#FFAA9B" d="M12 8.18C12.3 10.12 12.88 10.7 14.82 11C12.88 11.3 12.3 11.88 12 13.82C11.7 11.88 11.12 11.3 9.18 11C11.12 10.7 11.7 10.12 12 8.18Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
