@@ -1948,5 +1948,6 @@ const simpleIcons = {
 "si_modal":{"title":"Modal","slug":"modal","hex":"7FEE64","source":"https://modal.com","group":4,"jelly":"Model"},
 "si_modelcontextprotocol":{"title":"Model Context Protocol","slug":"modelcontextprotocol","hex":"000000","source":"https://github.com/modelcontextprotocol/docs/blob/573dc60c2e7aab2605b29d0bf27194aa7b02e4fb/logo/light.svg","aliases":{"aka":["MCP"]},"group":8,"jelly":"Attach"},
 "si_modelscope":{"title":"ModelScope","slug":"modelscope","hex":"624AFF","source":"https://modelscope.cn/models/modelscope/logos/resolve/master/svg/modelscope-simple.svg","group":5,"jelly":"Memory"},
-"si_modin":{"title":"Modin","slug":"modin","hex":"001729","source":"https://modin.org","group":5,"jelly":"Queue"}
+"si_modin":{"title":"Modin","slug":"modin","hex":"001729","source":"https://modin.org","group":5,"jelly":"Queue"},
+"si_modrinth":{"title":"Modrinth","slug":"modrinth","hex":"00AF5C","source":"https://github.com/modrinth/art/blob/d5ab4f965b0b4cea7201967483885ecd8d04a562/Branding/Favicon/favicon.svg","group":4,"jelly":"Settings"}
 }
