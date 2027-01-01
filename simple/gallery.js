@@ -1761,5 +1761,6 @@ const simpleIcons = {
 "si_linuxprofessionalinstitute":{"title":"Linux Professional Institute","slug":"linuxprofessionalinstitute","hex":"FDC300","source":"https://lpi.org/logos","guidelines":"https://lpi.org/logos","group":3,"jelly":"Lightbulb"},
 "si_linuxserver":{"title":"LinuxServer","slug":"linuxserver","hex":"DA3B8A","source":"https://github.com/linuxserver/docker-documentation/blob/be0a78849bc87dec372721ffd6f267527d07815d/docs/assets/icon.svg","group":7,"jelly":"Database"},
 "si_lionair":{"title":"Lion Air","slug":"lionair","hex":"ED3237","source":"https://lionairthai.com/en/","group":1,"jelly":"Share"},
-"si_liquibase":{"title":"Liquibase","slug":"liquibase","hex":"2962FF","source":"https://www.liquibase.com/brand","guidelines":"https://www.liquibase.com/brand","group":5,"jelly":"Database"}
+"si_liquibase":{"title":"Liquibase","slug":"liquibase","hex":"2962FF","source":"https://www.liquibase.com/brand","guidelines":"https://www.liquibase.com/brand","group":5,"jelly":"Database"},
+"si_listenhub":{"title":"ListenHub","slug":"listenhub","hex":"000000","source":"https://listenhub.ai","group":8,"jelly":"Activity"}
 }
