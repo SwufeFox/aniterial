@@ -1737,5 +1737,6 @@ const simpleIcons = {
 "si_libretube":{"title":"LibreTube","slug":"libretube","hex":"FF9699","source":"https://github.com/libre-tube/libre-tube.github.io/blob/e5e10090cab71ee7c0abdfbf2789977025733eb7/assets/icons/icon.svg","group":1,"jelly":"Play"},
 "si_librewolf":{"title":"LibreWolf","slug":"librewolf","hex":"00ACFF","source":"https://librewolf.net","group":5,"jelly":"Moon"},
 "si_libuv":{"title":"libuv","slug":"libuv","hex":"403C3D","source":"https://github.com/libuv/libuv/blob/e4087dedf837f415056a45a838f639a3d9dc3ced/img/logos.svg","group":8,"jelly":"Connect"},
-"si_lichess":{"title":"Lichess","slug":"lichess","hex":"000000","source":"https://lichess.org/about","group":8,"jelly":"Search"}
+"si_lichess":{"title":"Lichess","slug":"lichess","hex":"000000","source":"https://lichess.org/about","group":8,"jelly":"Search"},
+"si_lidl":{"title":"Lidl","slug":"lidl","hex":"0050AA","source":"https://www.lidl.de","group":5,"jelly":"History"}
 }
