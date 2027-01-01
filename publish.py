@@ -100,13 +100,21 @@ for path,data in blobs(sorted(paths)):
  target=assets/path
  if not target.parent.exists(): target.parent.mkdir(exist_ok=True,parents=True)
  if not target.exists() or target.read_bytes()!=data: target.write_bytes(data)
-for attempt in range(3):
+attempts=3 if '--dry-run' in sys.argv else 5
+for attempt in range(attempts):
  cmd=['cf','deploy','--prebuilt','--message',rev]
  if '--dry-run' in sys.argv:cmd.append('--dry-run')
  result=sp.run(cmd,cwd=base,stdin=sp.DEVNULL)
  if result.returncode==0:break
- if attempt==2:sys.exit(result.returncode)
- time.sleep(10*(attempt+1))
+ if attempt+1==attempts:sys.exit(result.returncode)
+ delay=10*(attempt+1)
+ print(f'cf deploy failed for {rev}, retrying in {delay}s',flush=True)
+ # Release the deployment lock promptly when a newer commit is waiting.
+ for _ in range(delay//5):
+  time.sleep(5)
+  if git('rev-parse','HEAD').decode().strip()!=rev:
+   print('Superseded',rev,flush=True)
+   sys.exit()
 if '--dry-run' not in sys.argv:
  state.write_text(rev)
  print('Published',rev,len(names),flush=True)
