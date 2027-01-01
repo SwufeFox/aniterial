@@ -1830,5 +1830,6 @@ const simpleIcons = {
 "si_mainwp":{"title":"MainWP","slug":"mainwp","hex":"7FB100","source":"https://mainwp.com","group":4,"jelly":"Key"},
 "si_majorleaguehacking":{"title":"Major League Hacking","slug":"majorleaguehacking","hex":"265A8F","source":"https://mlh.io/brand-guidelines","guidelines":"https://mlh.io/brand-guidelines","group":5,"jelly":"Code"},
 "si_make":{"title":"Make","slug":"make","hex":"6D00CC","source":"https://www.make.com/en/press","guidelines":"https://www.make.com/en/press","group":6,"jelly":"Columns"},
-"si_makerbot":{"title":"MakerBot","slug":"makerbot","hex":"FF1E0D","source":"https://www.makerbot.com/makerbot-press-assets","group":1,"jelly":"Stop"}
+"si_makerbot":{"title":"MakerBot","slug":"makerbot","hex":"FF1E0D","source":"https://www.makerbot.com/makerbot-press-assets","group":1,"jelly":"Stop"},
+"si_malt":{"title":"Malt","slug":"malt","hex":"FC5757","source":"https://newsroom.malt.com/media-kit-uk","guidelines":"https://newsroom.malt.com/media-kit-uk","group":1,"jelly":"Group"}
 }
