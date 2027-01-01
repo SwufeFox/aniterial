@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mdblist" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="MDBList">
+  <style>
+    @keyframes si_mdblist_fold {
+      0%, 100% { transform: none }
+      23% { transform: translate(-.65px,.55px) skewY(-13deg) scale(.72,.91) }
+      46% { transform: translate(-.2px,-.18px) skewY(8deg) scale(1.04,1.06) }
+      66% { transform: translate(-.14px,.07px) skewY(-4deg) scale(.93,.97) }
+      84% { transform: skewY(1.6deg) scale(1.012,1.01) }
+    }
+    @keyframes si_mdblist_press {
+      0%, 100% { transform: none }
+      23% { transform: translateY(-.43px) }
+      47% { transform: translateY(1.13px) }
+      66% { transform: translateY(-.32px) }
+      84% { transform: translateY(.13px) }
+    }
+    @keyframes si_mdblist_squash {
+      0%, 100% { transform: none }
+      25% { transform: scale(.978,1.02) }
+      51% { transform: scale(1.048,.93) }
+      70% { transform: scale(.982,1.028) }
+      86% { transform: scale(1.009,.99) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mdblist_body, .si_mdblist_body > g { transform-origin: 12px 12px }
+      .si_mdblist_face, .si_mdblist_face > g { transform-origin: 12px 11px }
+      .si_mdblist_half, .si_mdblist_half > g { transform-origin: 5.1px 11.3px }
+      .si_mdblist_auto.si_mdblist_body, svg.si_mdblist:hover .si_mdblist_body > g {
+        animation: si_mdblist_squash 750ms ease-in-out
+      }
+      .si_mdblist_auto.si_mdblist_face, svg.si_mdblist:hover .si_mdblist_face > g {
+        animation: si_mdblist_press 760ms ease-in-out
+      }
+      .si_mdblist_auto.si_mdblist_half, svg.si_mdblist:hover .si_mdblist_half > g {
+        animation: si_mdblist_fold 710ms cubic-bezier(.39,0,.34,1) var(--si_mdblist_delay,0ms)
+      }
+      .si_mdblist_right { --si_mdblist_delay: 90ms }
+      svg.si_mdblist:hover .si_mdblist_auto { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mdblist_auto si_mdblist_body">
+    <g>
+      <rect x="1.6" y="3.15" width="20.8" height="19.25" rx="4.8" fill="#1564DF"/>
+      <g class="si_mdblist_auto si_mdblist_face">
+        <g fill="#fff">
+          <rect x="1.6" y="1.6" width="20.8" height="19.25" rx="4.8" fill="#2396F7"/>
+          <g class="si_mdblist_auto si_mdblist_half">
+            <g>
+              <path d="M5.1 7.13C5.1 6.46 5.58 6 6.22 6H6.7Q7.16 6 7.54 6.36L11.06 9.69Q11.2 9.82 11.2 10.04V12.84Q11.2 13.36 10.77 13.01L7.65 10.16V15.52C7.65 16.2 7.21 16.65 6.52 16.65H6.23C5.54 16.65 5.1 16.2 5.1 15.52Z"/>
+            </g>
+          </g>
+          <g class="si_mdblist_right" transform="translate(24 0) scale(-1 1)">
+            <g class="si_mdblist_auto si_mdblist_half">
+              <g>
+                <path d="M5.1 7.13C5.1 6.46 5.58 6 6.22 6H6.7Q7.16 6 7.54 6.36L11.06 9.69Q11.2 9.82 11.2 10.04V12.84Q11.2 13.36 10.77 13.01L7.65 10.16V15.52C7.65 16.2 7.21 16.65 6.52 16.65H6.23C5.54 16.65 5.1 16.2 5.1 15.52Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
