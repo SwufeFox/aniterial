@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_leaflet" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_leaflet_breeze {
+        0%   { transform: rotate(-18deg) scale(.77,.45) }
+        11%  { transform: rotate(-22deg) scale(.91,.4) }
+        40%  { transform: rotate(9deg) scale(.98,1.035) }
+        64%  { transform: rotate(-4deg) scale(1.035,.98) }
+        83%  { transform: rotate(1.65deg) scale(.99,1.006) }
+        100% { transform: none }
+      }
+      @keyframes si_leaflet_unfold_left {
+        0%,9% { transform: scaleX(.23) }
+        40%   { transform: scaleX(1.13) }
+        63%   { transform: scaleX(.94) }
+        84%   { transform: scaleX(1.025) }
+        100%  { transform: none }
+      }
+      @keyframes si_leaflet_unfold_right {
+        0%,18% { transform: scaleX(.17) }
+        51%    { transform: scaleX(1.12) }
+        73%    { transform: scaleX(.955) }
+        100%   { transform: none }
+      }
+      @keyframes si_leaflet_rib {
+        0%,12% { transform: scale(.27,.16) }
+        46%    { transform: scale(.78,.97) }
+        60%    { transform: scale(1.16,1.018) }
+        80%    { transform: scale(.95,.99) }
+        100%   { transform: none }
+      }
+      .si_leaflet_grow { --si_leaflet_motion: si_leaflet_breeze }
+      .si_leaflet_mint { --si_leaflet_motion: si_leaflet_unfold_left }
+      .si_leaflet_jade { --si_leaflet_motion: si_leaflet_unfold_right }
+      .si_leaflet_vein { --si_leaflet_motion: si_leaflet_rib }
+      .si_leaflet_start, svg.si_leaflet:hover .si_leaflet_replay {
+        transform-origin: 0 0;
+        animation: var(--si_leaflet_motion) 800ms cubic-bezier(.36,0,.26,1);
+      }
+      svg.si_leaflet:hover .si_leaflet_start { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="translate(7.6 20.6) rotate(27)">
+    <g class="si_leaflet_grow si_leaflet_start">
+      <g class="si_leaflet_replay">
+        <path stroke="#00ad73" stroke-width="1.7" stroke-linecap="round" d="M0 1.1V-1.45"/>
+        <g class="si_leaflet_jade si_leaflet_start">
+          <g class="si_leaflet_replay">
+            <path fill="#00ad73" d="M0-21.4C.48-21.4 .83-20.91 1.24-20.37 4.57-16.02 7.16-11.76 7.16-7.43 7.16-3.18 4.2.23.26.23H-.19V-20.36Z"/>
+          </g>
+        </g>
+        <g class="si_leaflet_mint si_leaflet_start">
+          <g class="si_leaflet_replay">
+            <path fill="#35db97" d="M0-21.4C-.46-21.4-.88-20.91-1.32-20.37-4.36-16.66-7.14-12.89-7.14-8.04-7.14-3.56-4.42.23-.18.23H.17V-20.36Z"/>
+          </g>
+        </g>
+        <g class="si_leaflet_vein si_leaflet_start">
+          <g class="si_leaflet_replay">
+            <path fill="#f5fff8" d="M-.2-.38C-1.72-4.04-.83-7.2-.41-10.59.04-14.19.08-17.42-.04-20.46.96-16.92 1.43-13.86 1.13-10.5.8-6.77-.19-4.25.18-.43.2-.19-.1-.15-.2-.38Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
