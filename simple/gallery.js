@@ -1822,5 +1822,6 @@ const simpleIcons = {
 "si_magisk":{"title":"Magisk","slug":"magisk","hex":"00AF9C","source":"https://github.com/topjohnwu/Magisk/blob/23ad611566b557f26d268920692b25aa89fc0070/app/src/main/res/drawable/ic_magisk.xml","group":5,"jelly":"Approval"},
 "si_mahindra":{"title":"Mahindra","slug":"mahindra","hex":"DD052B","source":"https://www.mahindra.com","guidelines":"https://www.mahindra.com/newsroom/logos","group":1,"jelly":"Checkpoint"},
 "si_maildotcom":{"title":"mail.com","slug":"maildotcom","hex":"004788","source":"https://www.mail.com","guidelines":"https://www.mail.com/company/terms/","group":5,"jelly":"Mail"},
-"si_maildotru":{"title":"Mail.Ru","slug":"maildotru","hex":"005FF9","source":"https://my.mail.ru","group":5,"jelly":"Mention"}
+"si_maildotru":{"title":"Mail.Ru","slug":"maildotru","hex":"005FF9","source":"https://my.mail.ru","group":5,"jelly":"Mention"},
+"si_mailbox":{"title":"mailbox","slug":"mailbox","hex":"ABE659","source":"https://mailbox.org/en/press","group":4,"jelly":"Repost"}
 }
