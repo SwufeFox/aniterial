@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_leptos" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_leptos_load, .si_leptos_replay {
+        transform-origin: 11.9px 12.45px;
+      }
+      .si_leptos_dot, .si_leptos_dot > g {
+        transform-origin: 15.9px 4.16px;
+      }
+      .si_leptos_planet, svg.si_leptos:hover .si_leptos_planet > g {
+        animation: si_leptos_tug 750ms ease-in-out;
+      }
+      .si_leptos_orbit, svg.si_leptos:hover .si_leptos_orbit > g {
+        animation: si_leptos_swing 760ms cubic-bezier(.42,0,.24,1);
+      }
+      .si_leptos_tail, svg.si_leptos:hover .si_leptos_tail > g {
+        animation: si_leptos_follow 800ms ease-in-out;
+      }
+      .si_leptos_dot, svg.si_leptos:hover .si_leptos_dot > g {
+        animation: si_leptos_pulse 800ms ease-in-out;
+      }
+      svg.si_leptos:hover .si_leptos_load { transform: none !important }
+      @keyframes si_leptos_tug {
+        0%, 100% { transform: none }
+        18% { transform: translate(-.32px,.24px) scale(.94,1.025) }
+        46% { transform: translate(.42px,-.28px) scale(1.028,.932) }
+        67% { transform: translate(-.12px,.07px) scale(.982,1.025) }
+        84% { transform: translate(.06px,-.03px) scale(1.009,.991) }
+      }
+      @keyframes si_leptos_swing {
+        0%, 100% { transform: rotate(0) }
+        13% { transform: rotate(-5deg) }
+        37% { transform: rotate(34deg) }
+        62% { transform: rotate(-5deg) }
+        81% { transform: rotate(3deg) }
+      }
+      @keyframes si_leptos_follow {
+        0%, 13%, 100% { transform: rotate(0) }
+        24% { transform: rotate(-4deg) }
+        48% { transform: rotate(21deg) }
+        71% { transform: rotate(-6deg) }
+        86% { transform: rotate(2deg) }
+      }
+      @keyframes si_leptos_pulse {
+        0%, 100% { transform: scale(1) }
+        12% { transform: scale(.84,1.03) }
+        29% { transform: scale(1.05,.88) }
+        41% { transform: scale(.89,1.03) }
+        62% { transform: scale(1.04,.94) }
+        79% { transform: scale(.92) }
+        90% { transform: scale(1.05) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_leptos_rim">
+      <circle cx="11.9" cy="12.45" r="10.15"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_leptos_load si_leptos_planet">
+    <g class="si_leptos_replay">
+      <circle cx="11.9" cy="12.45" r="10.15" fill="#5346ed"/>
+      <g fill="none" stroke="#fff" stroke-width="1.52" stroke-linecap="round">
+        <g clip-path="url(#si_leptos_rim)">
+          <g class="si_leptos_load si_leptos_tail">
+            <g class="si_leptos_replay">
+              <path d="M11.1 16.85C10.12 20.13 8 20.85 5.45 22.14"/>
+            </g>
+          </g>
+        </g>
+        <circle cx="11.9" cy="12.45" r="4.47"/>
+        <g class="si_leptos_load si_leptos_orbit">
+          <g class="si_leptos_replay">
+            <path d="M13.08 8.14Q13.97 5.83 15.9 4.16"/>
+            <circle cx="15.9" cy="4.16" r="2.78" fill="#fff" stroke="none"/>
+            <g class="si_leptos_load si_leptos_dot">
+              <g class="si_leptos_replay">
+                <circle cx="15.9" cy="4.16" r="1.4" fill="#fa304c" stroke="none"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

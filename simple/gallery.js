@@ -1711,5 +1711,6 @@ const simpleIcons = {
 "si_lemmy":{"title":"Lemmy","slug":"lemmy","hex":"000000","source":"https://join-lemmy.org","license":{"type":"custom","url":"https://github.com/LemmyNet/lemmy/blob/main/LICENSE"},"group":8,"jelly":"Reply"},
 "si_lemonsqueezy":{"title":"Lemon Squeezy","slug":"lemonsqueezy","hex":"FFC233","source":"https://www.lemonsqueezy.com","group":3,"jelly":"Sun"},
 "si_lenovo":{"title":"Lenovo","slug":"lenovo","hex":"E2231A","source":"https://news.lenovo.com/press-kits/","group":1,"jelly":"Monitor"},
-"si_lens":{"title":"Lens","slug":"lens","hex":"3D90CE","source":"https://github.com/lensapp/lens/blob/3cc12d9599b655a366e7a34c356d2a84654b2466/docs/img/lens-logo-icon.svg","group":5,"jelly":"Camera"}
+"si_lens":{"title":"Lens","slug":"lens","hex":"3D90CE","source":"https://github.com/lensapp/lens/blob/3cc12d9599b655a366e7a34c356d2a84654b2466/docs/img/lens-logo-icon.svg","group":5,"jelly":"Camera"},
+"si_leptos":{"title":"Leptos","slug":"leptos","hex":"EF3939","source":"https://github.com/leptos-rs/leptos/blob/6fac92cb6298f1bfa72464de47e33e47b5e5857d/logos/Simple_Icon.svg","group":1,"jelly":"Context"}
 }
