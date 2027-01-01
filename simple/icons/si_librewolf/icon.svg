@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_librewolf" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_librewolf_spring {
+      0% { transform:scale(.88,.91) }
+      13% { transform:scale(1.035,.91) }
+      34% { transform:scale(.975,1.04) }
+      58% { transform:scale(1.014,.984) }
+      78% { transform:scale(.996,1.005) }
+      100% { transform:none }
+    }
+    @keyframes si_librewolf_moonrise {
+      0% { transform:translate(-3.1px,-1.4px) rotate(-64deg) scale(.48) }
+      38% { transform:translate(.24px,.19px) rotate(14deg) scale(1.04) }
+      62% { transform:translate(-.14px,-.07px) rotate(-6deg) scale(.965) }
+      82% { transform:rotate(2deg) }
+      100% { transform:none }
+    }
+    @keyframes si_librewolf_climb {
+      0% { transform:scale(1.06,.72) }
+      10% { transform:scale(1.08,.65) }
+      35% { transform:scale(.965,1.095) }
+      57% { transform:scale(1.015,.96) }
+      78% { transform:scale(.996,1.012) }
+      100% { transform:none }
+    }
+    @keyframes si_librewolf_foothill {
+      0%,14% { transform:scale(1.08,.65) }
+      23% { transform:scale(1.1,.56) }
+      48% { transform:scale(.97,1.072) }
+      69% { transform:scale(1.018,.955) }
+      88% { transform:scale(.995,1.012) }
+      100% { transform:none }
+    }
+    @keyframes si_librewolf_sweep {
+      0% { transform:rotate(-245deg) }
+      73% { transform:rotate(10deg) }
+      89% { transform:rotate(-3deg) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_librewolf_disk { transform-origin:12px 12px; --si_librewolf_move:si_librewolf_spring .74s }
+      .si_librewolf_moon { transform-origin:15.3px 8px; --si_librewolf_move:si_librewolf_moonrise .8s }
+      .si_librewolf_peak { transform-origin:8.7px 21px; --si_librewolf_move:si_librewolf_climb .74s }
+      .si_librewolf_ridge { transform-origin:15.8px 21px; --si_librewolf_move:si_librewolf_foothill .8s }
+      .si_librewolf_glint { transform-origin:12px 12px; --si_librewolf_move:si_librewolf_sweep .8s }
+      .si_librewolf_auto > g { transform-origin:inherit }
+      .si_librewolf_auto,svg.si_librewolf:hover .si_librewolf_auto > g { animation:var(--si_librewolf_move) ease-in-out }
+      svg.si_librewolf:hover .si_librewolf_auto { transform:none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_librewolf_sky">
+      <circle cx="12" cy="12" r="8.95"/>
+    </clipPath>
+  </defs>
+  <g class="si_librewolf_disk si_librewolf_auto"><g>
+    <circle cx="12" cy="12" r="10.5" fill="#00BBF9"/>
+    <g clip-path="url(#si_librewolf_sky)">
+      <path fill="#301CA8" d="M2 2H22V22H2Z"/>
+      <g class="si_librewolf_moon si_librewolf_auto"><g>
+        <path fill="#FFBE27" d="M15.02 5.25C13.62 5.44 12.58 6.61 12.58 8.03C12.58 9.58 13.85 10.82 15.4 10.82C16.36 10.82 17.24 10.32 17.74 9.56C17.91 9.29 17.72 9.03 17.43 9.1C15.1 9.6 13.88 7.23 15.29 5.72C15.48 5.5 15.34 5.21 15.02 5.25Z"/>
+      </g></g>
+      <g class="si_librewolf_peak si_librewolf_auto"><g>
+        <path fill="#008FF3" d="M1 17.92L5.37 12.44L6.13 11.92H11.35L12.11 12.44L21 23.6H1Z"/>
+        <path fill="#FFF" d="M5.37 12.44L7.29 10.03Q8.74 8.21 10.19 10.03L12.11 12.44C12.67 13.14 11.86 13.74 11.13 13.25L10.47 12.79C10.06 12.49 9.83 12.57 9.57 13.01C9.21 13.75 8.29 13.75 7.91 13.01C7.69 12.56 7.38 12.5 6.98 12.79L6.31 13.25C5.59 13.73 4.82 13.12 5.37 12.44Z"/>
+      </g></g>
+      <g class="si_librewolf_ridge si_librewolf_auto"><g>
+        <path fill="#5155F6" d="M4 23.8L12.8 15.07L13.52 14.68H18.16L18.78 15.07L23 19.54V24H4Z"/>
+        <path fill="#F7FAFF" d="M12.8 15.07L14.49 13.39Q15.87 12.02 17.23 13.43L18.78 15.07C19.34 15.66 18.71 16.22 18.02 15.93L17.26 15.58Q16.87 15.4 16.61 15.86C16.25 16.52 15.41 16.54 15.03 15.86Q14.76 15.36 14.27 15.6L13.6 15.95C12.91 16.32 12.16 15.71 12.8 15.07Z"/>
+      </g></g>
+    </g>
+    <g class="si_librewolf_glint si_librewolf_auto"><g>
+      <path d="M4.68 5.6A9.73 9.73 0 0 1 8.03 3.12" fill="none" stroke="#93FAFF" stroke-width="1.07" stroke-linecap="round"/>
+    </g></g>
+  </g></g>
+</svg>
