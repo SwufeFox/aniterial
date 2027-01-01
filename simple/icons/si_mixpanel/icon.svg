@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mixpanel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_mixpanel_join {
+      0%   { transform: translate(.45px,.55px) rotate(9deg) scale(.47,.49) }
+      14%  { transform: translate(-.34px,-.84px) rotate(-7deg) scale(.42,.38) }
+      44%  { transform: translate(.48px,.62px) rotate(0deg) scale(1.046,.944) }
+      62%  { transform: translate(-.37px,-.49px) rotate(-.5deg) scale(.993,1.046) }
+      80%  { transform: translate(.15px,.19px) rotate(.3deg) scale(1.008,.983) }
+      100% { transform: none }
+    }
+    @keyframes si_mixpanel_lock {
+      0%   { transform: rotate(-45deg) scale(.65) }
+      22%  { transform: rotate(-55deg) scale(.94) }
+      32%  { transform: rotate(-22deg) scale(.8) }
+      42%  { transform: rotate(-8deg) scale(1.28,.92) }
+      52%  { transform: rotate(7deg) scale(.93,1.23) }
+      67%  { transform: rotate(-4deg) scale(1.1,.94) }
+      82%  { transform: rotate(1.5deg) scale(.97,1.036) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mixpanel_late { --si_mixpanel_delay: 80ms }
+      .si_mixpanel_arm, svg.si_mixpanel:hover .si_mixpanel_arm > g {
+        transform-origin: 2.35px 3.2px;
+        animation: si_mixpanel_join 670ms cubic-bezier(.36,0,.24,1) var(--si_mixpanel_delay,0ms) backwards;
+      }
+      .si_mixpanel_center, svg.si_mixpanel:hover .si_mixpanel_center > g {
+        transform-origin: 12px 12px;
+        animation: si_mixpanel_lock 800ms ease-in-out;
+      }
+      svg.si_mixpanel:hover .si_mixpanel_arm, svg.si_mixpanel:hover .si_mixpanel_center {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_mixpanel_ribbon">
+      <path fill="#7449FA" d="M3.96 4.95C5.86 6.68 7.49 8.52 10.25 9.89L11.17 10.12Q11.46 11.05 10.42 11.05H8.43C5.92 11.05 5.22 9.94 4.63 7.57L4.27 6.08C4.16 5.62 4.09 5.23 3.96 4.95Z"/>
+      <path fill="#9979FF" d="M2.35 2.4H5.02C7.18 2.4 7.68 3.82 8.33 6.19C8.92 8.34 9.57 9.62 11.17 10.12C7.67 9.87 5.16 6.96 3.96 4.95C3.66 4.31 3.29 4 2.7 4H2.35A.8.8 0 0 1 2.35 2.4Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mixpanel_arm"><g><use href="#si_mixpanel_ribbon"/></g></g>
+  <g transform="translate(24 24) scale(-1 -1)">
+    <g class="si_mixpanel_arm"><g><use href="#si_mixpanel_ribbon"/></g></g>
+  </g>
+  <g class="si_mixpanel_late" transform="translate(24 0) scale(-1 1)">
+    <g class="si_mixpanel_arm"><g><use href="#si_mixpanel_ribbon"/></g></g>
+  </g>
+  <g class="si_mixpanel_late" transform="translate(0 24) scale(1 -1)">
+    <g class="si_mixpanel_arm"><g><use href="#si_mixpanel_ribbon"/></g></g>
+  </g>
+  <g class="si_mixpanel_center">
+    <g><rect x="10" y="10" width="4" height="4" rx=".87" fill="#552BE6"/></g>
+  </g>
+</svg>
