@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lua" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Lua">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .si_lua_turn, .si_lua_world, .si_lua_gloss { transform-origin:12px 12px }
+      .si_lua_moon, .si_lua_spark { transform-origin:20px 4px }
+      .si_lua_turn.si_lua_load, svg.si_lua:hover .si_lua_turn.si_lua_replay { animation:si_lua_orbit .8s ease-in-out }
+      .si_lua_moon.si_lua_load, svg.si_lua:hover .si_lua_moon.si_lua_replay { animation:si_lua_launch .8s ease-in-out }
+      .si_lua_world.si_lua_load, svg.si_lua:hover .si_lua_world.si_lua_replay { animation:si_lua_bounce .8s ease-in-out }
+      .si_lua_gloss.si_lua_load, svg.si_lua:hover .si_lua_gloss.si_lua_replay { animation:si_lua_sweep .8s ease-in-out }
+      .si_lua_spark.si_lua_load, svg.si_lua:hover .si_lua_spark.si_lua_replay { animation:si_lua_glint .8s ease-in-out }
+      svg.si_lua:hover .si_lua_load { transform:none!important }
+      @keyframes si_lua_orbit {
+        0% { transform:rotate(0deg) }
+        11% { transform:rotate(-10deg); animation-timing-function:cubic-bezier(.5,0,.86,.37) }
+        22% { transform:rotate(10deg); animation-timing-function:cubic-bezier(.28,.15,.68,.92) }
+        73% { transform:rotate(350deg); animation-timing-function:cubic-bezier(.23,.58,.52,1) }
+        86% { transform:rotate(370deg) }
+        95% { transform:rotate(358deg) }
+        100% { transform:rotate(360deg) }
+      }
+      @keyframes si_lua_launch {
+        0%,11%,86%,100% { transform:translate(0,0) rotate(45deg) scale(1) rotate(-45deg) }
+        22%,73% { transform:translate(-.9px,.9px) rotate(45deg) scale(1.09,.7) rotate(-45deg) }
+        94% { transform:translate(0,0) rotate(45deg) scale(.92,1.07) rotate(-45deg) }
+      }
+      @keyframes si_lua_bounce {
+        0%,100% { transform:scale(1) }
+        11% { transform:scale(1.015,.96) }
+        22%,73% { transform:scale(.92,.93) }
+        48% { transform:scale(.93,.91) }
+        86% { transform:scale(.975,1.025) }
+        94% { transform:scale(1.01,.99) }
+      }
+      @keyframes si_lua_sweep {
+        0%,12%,100% { transform:rotate(0deg) }
+        51% { transform:rotate(18deg) }
+        82% { transform:rotate(-3deg) }
+        93% { transform:rotate(2deg) }
+      }
+      @keyframes si_lua_glint {
+        0%,10%,100% { transform:rotate(0deg) }
+        45% { transform:rotate(-85deg) }
+        77% { transform:rotate(35deg) }
+        91% { transform:rotate(-14deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lua_world si_lua_load">
+    <g class="si_lua_world si_lua_replay">
+      <path fill="#263FD4" fill-rule="evenodd" d="M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0ZM13.18 8.32a1.86 1.86 0 1 0 3.72 0 1.86 1.86 0 1 0-3.72 0Z"/>
+      <g class="si_lua_gloss si_lua_load">
+        <g class="si_lua_gloss si_lua_replay">
+          <path d="M6.85 8.36A6.31 6.31 0 0 1 10.48 5.88" fill="none" stroke="#9E7AFF" stroke-width="1.23" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.02" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6.52 10.56v4.89h2.17"/>
+        <path d="M10.43 11.73v2.57c0 .74.35 1.17.98 1.17.72 0 1.18-.63 1.18-1.36M12.59 11.73v3.72"/>
+      </g>
+      <path fill="#fff" fill-rule="evenodd" d="M14.49 11.71C14.86 11.35 15.42 11.14 16.07 11.14 17.28 11.14 17.97 11.84 17.97 13.04V15.47A.51.51 0 0 1 16.95 15.49C16.61 15.84 16.14 16 15.55 16 14.62 16 14.03 15.42 14.03 14.52 14.03 13.56 14.74 13 16.03 13H16.95C16.93 12.39 16.61 12.04 16 12.04 15.61 12.04 15.34 12.17 15.06 12.39 14.61 12.75 14.07 12.12 14.49 11.71ZM16.95 13.82H16.01C15.32 13.82 15.01 14.07 15.01 14.51 15.01 14.92 15.3 15.14 15.79 15.14 16.47 15.14 16.95 14.72 16.95 14.08Z"/>
+    </g>
+  </g>
+  <g class="si_lua_turn si_lua_load">
+    <g class="si_lua_turn si_lua_replay">
+      <path d="M21.53 8.32A10.22 10.22 0 1 1 15.68 2.47" pathLength="55" fill="none" stroke="#677FF4" stroke-width="1.12" stroke-linecap="round" stroke-dasharray=".6 2.6"/>
+      <g class="si_lua_moon si_lua_load">
+        <g class="si_lua_moon si_lua_replay">
+          <circle cx="20" cy="4" r="1.74" fill="#3744BD"/>
+          <g class="si_lua_spark si_lua_load">
+            <g class="si_lua_spark si_lua_replay">
+              <path d="M19.06 3.69A1 1 0 0 1 19.8 3.02" fill="none" stroke="#FFBC31" stroke-width=".63" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
