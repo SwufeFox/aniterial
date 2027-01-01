@@ -1928,5 +1928,6 @@ const simpleIcons = {
 "si_mingww64":{"title":"MinGW-w64","slug":"mingww64","hex":"000000","source":"https://www.mingw-w64.org","group":8,"jelly":"Group"},
 "si_mini":{"title":"Mini","slug":"mini","hex":"000000","source":"https://mini.com","group":8,"jelly":"Expand"},
 "si_minimax":{"title":"MiniMax","slug":"minimax","hex":"E73562","source":"https://github.com/MiniMax-AI/MiniMax-01/blob/57cf223b177e99636c7711a0f179e9fdc9c38e8a/figures/minimax.svg","license":{"type":"custom","url":"https://github.com/simple-icons/simple-icons/pull/13982#issuecomment-3531627803"},"group":1,"jelly":"Voice"},
-"si_minio":{"title":"MinIO","slug":"minio","hex":"C72E49","source":"https://min.io","guidelines":"https://min.io/logo","group":1,"jelly":"Pin"}
+"si_minio":{"title":"MinIO","slug":"minio","hex":"C72E49","source":"https://min.io","guidelines":"https://min.io/logo","group":1,"jelly":"Pin"},
+"si_mintlify":{"title":"Mintlify","slug":"mintlify","hex":"18E299","source":"https://mintlify.com","group":4,"jelly":"Sprout"}
 }
