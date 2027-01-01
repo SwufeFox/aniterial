@@ -1742,5 +1742,6 @@ const simpleIcons = {
 "si_lifx":{"title":"LIFX","slug":"lifx","hex":"000000","source":"https://www.lifx.com/pages/press-enquiries","guidelines":"https://www.dropbox.com/sh/i9khucz3ucy0q5v/AACrbtcpEIS0PdP84RdkhoAFa/Guides","group":8,"jelly":"Lightbulb"},
 "si_lightburn":{"title":"LightBurn","slug":"lightburn","hex":"57182D","source":"https://lightburnsoftware.com","group":7,"jelly":"Flame"},
 "si_lighthouse":{"title":"Lighthouse","slug":"lighthouse","hex":"F44B21","source":"https://github.com/GoogleChrome/lighthouse/blob/80d2e6c1948f232ec4f1bdeabc8bc632fc5d0bfd/assets/lh_favicon.svg","group":1,"jelly":"Home"},
-"si_lightning":{"title":"Lightning","slug":"lightning","hex":"792EE5","source":"https://github.com/Lightning-AI/lightning/blob/a584196abf820179adb0758ef67ddae91c44e7bc/docs/source/_static/images/icon.svg","group":6,"jelly":"Bolt"}
+"si_lightning":{"title":"Lightning","slug":"lightning","hex":"792EE5","source":"https://github.com/Lightning-AI/lightning/blob/a584196abf820179adb0758ef67ddae91c44e7bc/docs/source/_static/images/icon.svg","group":6,"jelly":"Bolt"},
+"si_limesurvey":{"title":"LimeSurvey","slug":"limesurvey","hex":"14AE5C","source":"https://www.limesurvey.org","group":4,"jelly":"Check"}
 }

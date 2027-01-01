@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_limesurvey" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_limesurvey_ring, .si_limesurvey_ring > g { transform-origin: 10.5px 13.62px }
+      .si_limesurvey_part, .si_limesurvey_part > g { transform-origin: var(--si_limesurvey_pivot) }
+      .si_limesurvey_mark, .si_limesurvey_mark > g { transform-origin: 10.28px 8px }
+      .si_limesurvey_ring, svg.si_limesurvey:hover .si_limesurvey_ring > g {
+        animation: si_limesurvey_spin 740ms ease-in-out
+      }
+      .si_limesurvey_part, svg.si_limesurvey:hover .si_limesurvey_part > g {
+        animation: si_limesurvey_join 390ms cubic-bezier(.25,.7,.32,1) var(--si_limesurvey_delay) backwards
+      }
+      .si_limesurvey_mark, svg.si_limesurvey:hover .si_limesurvey_mark > g {
+        animation: si_limesurvey_tick 800ms ease-in-out
+      }
+      svg.si_limesurvey:hover .si_limesurvey_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_limesurvey_spin {
+        0% { transform: rotate(26deg) scale(.68) }
+        49% { transform: rotate(-2deg) scale(1.045,.92) }
+        72% { transform: rotate(.8deg) scale(.985,1.023) }
+        100% { transform: none }
+      }
+      @keyframes si_limesurvey_join {
+        0% { opacity: 0; transform: scale(.18) }
+        31% { opacity: 1 }
+        68% { transform: scale(1.017) }
+        100% { opacity: 1; transform: none }
+      }
+      @keyframes si_limesurvey_tick {
+        0%,26% { opacity: 0; stroke-dashoffset: 20; transform: scale(.86,.92) }
+        30% { opacity: 1 }
+        44% { stroke-dashoffset: 13.9; transform: translateY(.18px) scale(1,.95) }
+        65% { stroke-dashoffset: 0; transform: scale(1.052,1.054) }
+        80% { transform: scale(.978,.964) }
+        100% { opacity: 1; stroke-dashoffset: 0; transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_limesurvey_ring si_limesurvey_load" fill="#1ac787">
+    <g>
+      <g class="si_limesurvey_part si_limesurvey_load" style="--si_limesurvey_pivot:3.92px 12px;--si_limesurvey_delay:0ms">
+        <g>
+          <path d="M4.02 7.45Q4.46 6.98 4.92 7.46L6.52 9.13Q6.91 9.54 6.53 9.9A5.45 5.45 0 0 0 5.13 14.54Q5.23 15.05 4.76 15.25L2.63 16.14Q2 16.4 1.85 15.74A8.95 8.95 0 0 1 4.02 7.45Z"/>
+        </g>
+      </g>
+      <g class="si_limesurvey_part si_limesurvey_load" fill="#78d735" style="--si_limesurvey_pivot:8.3px 20px;--si_limesurvey_delay:70ms">
+        <g>
+          <path d="M3.13 17.62L5.25 16.72Q5.72 16.52 6.03 16.94A5.45 5.45 0 0 0 11.74 18.93Q12.23 18.82 12.46 19.31L13.44 21.38Q13.72 21.98 13.08 22.19A8.95 8.95 0 0 1 2.83 18.24Q2.58 17.85 3.13 17.62Z"/>
+        </g>
+      </g>
+      <g class="si_limesurvey_part si_limesurvey_load" style="--si_limesurvey_pivot:17px 16.8px;--si_limesurvey_delay:140ms">
+        <g>
+          <path d="M13.83 18.61Q13.61 18.14 14.04 17.8A5.45 5.45 0 0 0 15.9 12.94Q15.83 12.48 16.32 12.31L18.51 11.55Q19.13 11.33 19.25 11.99A8.95 8.95 0 0 1 15.65 20.94Q15.1 21.32 14.82 20.72Z"/>
+        </g>
+      </g>
+      <g class="si_limesurvey_part si_limesurvey_load" fill="#78d735" style="--si_limesurvey_pivot:16.3px 9.1px;--si_limesurvey_delay:225ms">
+        <g>
+          <path d="M14.34 9.04L16.02 7.4Q16.47 6.96 16.93 7.4A8.95 8.95 0 0 1 18.32 9.26Q18.64 9.84 18.02 10.06L15.89 10.8Q15.41 10.97 15.12 10.54Q14.8 10.08 14.36 9.79Q13.93 9.47 14.34 9.04Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_limesurvey_mark si_limesurvey_load" stroke="#0aae56" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.08">
+    <g>
+      <path d="M5.75 4.05Q8.04 5.35 10.28 8Q14.62 3.12 20.8 2.9" stroke-dasharray="20 32"/>
+    </g>
+  </g>
+</svg>
