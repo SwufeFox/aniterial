@@ -1926,5 +1926,6 @@ const simpleIcons = {
 "si_milvus":{"title":"Milvus","slug":"milvus","hex":"00A1EA","source":"https://github.com/milvus-io/artwork/blob/e30bffa2b0632b0d4cefcdd4e1a2c09fee5b0d28/icon/black/milvus-icon-black.svg","group":5,"jelly":"Eye"},
 "si_minds":{"title":"Minds","slug":"minds","hex":"FED12F","source":"https://www.minds.com/branding","license":{"type":"CC-BY-SA-4.0"},"group":3,"jelly":"Lightbulb"},
 "si_mingww64":{"title":"MinGW-w64","slug":"mingww64","hex":"000000","source":"https://www.mingw-w64.org","group":8,"jelly":"Group"},
-"si_mini":{"title":"Mini","slug":"mini","hex":"000000","source":"https://mini.com","group":8,"jelly":"Expand"}
+"si_mini":{"title":"Mini","slug":"mini","hex":"000000","source":"https://mini.com","group":8,"jelly":"Expand"},
+"si_minimax":{"title":"MiniMax","slug":"minimax","hex":"E73562","source":"https://github.com/MiniMax-AI/MiniMax-01/blob/57cf223b177e99636c7711a0f179e9fdc9c38e8a/figures/minimax.svg","license":{"type":"custom","url":"https://github.com/simple-icons/simple-icons/pull/13982#issuecomment-3531627803"},"group":1,"jelly":"Voice"}
 }
