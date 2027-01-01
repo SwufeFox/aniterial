@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_mastercard">
+  <style>
+    @keyframes si_mastercard_join {
+      0%   { transform: translateX(-2.1px) scale(.72,.8) }
+      33%  { transform: translateX(1.25px) scale(1.015,.97) }
+      44%  { transform: translateX(1.12px) scale(.9,1.1) }
+      59%  { transform: translateX(-.46px) scale(1.025,.98) }
+      74%  { transform: translateX(.16px) scale(.99,1.012) }
+      90%, 100% { transform: none }
+    }
+    @keyframes si_mastercard_follow {
+      0%   { transform: translateX(8.8px) }
+      33%  { transform: translateX(-2.85px) }
+      44%  { transform: translateX(-1.38px) }
+      62%  { transform: translateX(.63px) }
+      78%  { transform: translateX(-.32px) }
+      90%  { transform: translateX(.12px) }
+      100% { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mastercard_left { transform-origin: 8px 12px }
+      .si_mastercard_right { transform-origin: 16px 12px }
+      .si_mastercard_left.si_mastercard_load,
+      svg.si_mastercard:hover .si_mastercard_left.si_mastercard_replay {
+        animation: si_mastercard_join .8s cubic-bezier(.4,0,.32,1)
+      }
+      .si_mastercard_right.si_mastercard_load,
+      svg.si_mastercard:hover .si_mastercard_right.si_mastercard_replay {
+        animation: si_mastercard_follow .8s cubic-bezier(.4,0,.32,1)
+      }
+      svg.si_mastercard:hover .si_mastercard_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_mastercard_intersection">
+      <circle cx="8" cy="12" r="6.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mastercard_left si_mastercard_load">
+    <g class="si_mastercard_left si_mastercard_replay">
+      <circle cx="8" cy="12" r="6.5" fill="#fa303e"/>
+      <g class="si_mastercard_right si_mastercard_load">
+        <circle class="si_mastercard_right si_mastercard_replay" cx="16" cy="12" r="6.5" fill="#ffc63d"/>
+      </g>
+      <g clip-path="url(#si_mastercard_intersection)">
+        <g class="si_mastercard_right si_mastercard_load">
+          <circle class="si_mastercard_right si_mastercard_replay" cx="16" cy="12" r="6.5" fill="#ff8012"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

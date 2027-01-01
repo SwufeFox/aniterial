@@ -1851,5 +1851,6 @@ const simpleIcons = {
 "si_marko":{"title":"Marko","slug":"marko","hex":"CC0067","source":"https://github.com/marko-js/website/blob/c6f06d9dcda664895c4699023d30dfa54816f87b/public/assets/logomark-black.svg","group":7,"jelly":"Code"},
 "si_marriott":{"title":"Marriott","slug":"marriott","hex":"A70023","source":"https://marriott-hotels.marriott.com","group":1,"jelly":"Checkpoint"},
 "si_marvelapp":{"title":"MarvelApp","slug":"marvelapp","hex":"1FB6FF","source":"https://marvelapp.com","group":5,"jelly":"Edit"},
-"si_maserati":{"title":"Maserati","slug":"maserati","hex":"0C2340","source":"https://www.stellantis.com/en/brands/maserati","group":5,"jelly":"Trophy"}
+"si_maserati":{"title":"Maserati","slug":"maserati","hex":"0C2340","source":"https://www.stellantis.com/en/brands/maserati","group":5,"jelly":"Trophy"},
+"si_mastercard":{"title":"MasterCard","slug":"mastercard","hex":"EB001B","source":"https://www.mastercard.com/brandcenter/us/en/download-artwork.html","guidelines":"https://www.mastercard.com/brandcenter/us/en/brand-requirements/mastercard.html","group":1,"jelly":"Coin"}
 }
