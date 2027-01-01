@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_leica" role="img" aria-label="Leica">
+  <style>
+    @keyframes si_leica_press {
+      0%,48%,100% {transform:scale(1)}
+      10% {transform:scale(1.055,.91)}
+      24% {transform:scale(.975,1.052)}
+      36% {transform:scale(1.016,.983)}
+      69% {transform:scale(1.028,.968)}
+      82% {transform:scale(.99,1.015)}
+    }
+    @keyframes si_leica_sign {
+      0%,8% {stroke-dashoffset:17}
+      49%,100% {stroke-dashoffset:0}
+    }
+    @keyframes si_leica_sweep {
+      0%,39% {stroke-dashoffset:17}
+      80%,100% {stroke-dashoffset:0}
+    }
+    @keyframes si_leica_dot {
+      0%,44% {transform:translate(1.5px,-2.4px) scale(0)}
+      55% {transform:translate(.58px,-2.08px) scale(.86,1.18)}
+      69% {transform:translate(0,.24px) scale(1.36,.72)}
+      81% {transform:translate(0,-.48px) scale(.91,1.13)}
+      91% {transform:translate(0,.06px) scale(1.07,.94)}
+      100% {transform:none}
+    }
+    .si_leica_disc, .si_leica_disc > g {transform-origin:12px 12px}
+    .si_leica_dot, .si_leica_dot > g {transform-origin:12.82px 9.1px}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_leica_disc, svg.si_leica:hover .si_leica_disc > g {animation:si_leica_press .74s ease-in-out}
+      .si_leica_script, svg.si_leica:hover .si_leica_script > g {animation:si_leica_sign .8s cubic-bezier(.4,.04,.4,1)}
+      .si_leica_swash, svg.si_leica:hover .si_leica_swash > g {animation:si_leica_sweep .8s cubic-bezier(.47,0,.32,1)}
+      .si_leica_dot, svg.si_leica:hover .si_leica_dot > g {animation:si_leica_dot .8s ease-in-out}
+      svg.si_leica:hover .si_leica_disc, svg.si_leica:hover .si_leica_dot {transform:none!important}
+      svg.si_leica:hover .si_leica_script, svg.si_leica:hover .si_leica_swash {stroke-dashoffset:0!important}
+    }
+  </style>
+  <defs>
+    <mask id="si_leica_ink" maskUnits="userSpaceOnUse" x="2" y="6" width="20" height="11">
+      <path fill="white" d="M2 6H11V13H6.74C7.15 13.69 6.53 14.78 5.84 14.55V15.6H2Z"/>
+      <g class="si_leica_swash"><g>
+        <path fill="none" stroke="white" stroke-width="2.2" stroke-dasharray="17 35" d="M5.34 13.67C10.66 16.38 15.82 15.83 21.22 14.83"/>
+      </g></g>
+    </mask>
+    <mask id="si_leica_flow" maskUnits="userSpaceOnUse" x="7" y="10" width="15" height="5">
+      <g class="si_leica_script"><g>
+        <path fill="none" stroke="white" stroke-width="6" stroke-dasharray="17 35" d="M6 11L22 13.2"/>
+      </g></g>
+    </mask>
+  </defs>
+  <g class="si_leica_disc"><g>
+    <circle cx="12" cy="12" r="10.5" fill="#F21F34"/>
+  </g></g>
+  <g fill="white" fill-rule="evenodd">
+    <path mask="url(#si_leica_ink)" d="
+      M5.05 10.64C4.69 10.49 4.9 9.92 5.25 10.02Q5.61 10.13 5.98 10.15
+      C6.51 7.95 7.36 6.64 8.78 6.64C9.64 6.64 10.14 7.16 10.14 7.98
+      C10.14 9.36 8.82 10.56 7.22 10.88C6.99 11.83 6.78 12.73 6.42 13.47
+      C11.25 15.8 15.54 15.11 20.33 14.56C20.87 14.5 20.98 15.11 20.51 15.21
+      C15.84 16.16 10.9 16.92 5.89 14.32C5.39 14.87 4.75 15.13 4.07 15.13
+      C3.33 15.13 2.81 14.66 2.81 13.99C2.81 12.98 3.89 12.52 5.15 12.98
+      Q5.5 12.09 5.82 10.84Q5.4 10.79 5.05 10.64Z
+      M7.39 10.06C8.51 9.69 9.28 8.75 9.28 7.99C9.28 7.66 9.1 7.48 8.83 7.48
+      C8.14 7.48 7.68 8.86 7.39 10.06Z
+      M4.83 13.72C4.21 13.46 3.58 13.58 3.58 14.01C3.58 14.23 3.74 14.38 4 14.38
+      C4.35 14.38 4.64 14.11 4.83 13.72Z"/>
+    <path mask="url(#si_leica_flow)" d="
+      M7.46 12.5C7.46 11.31 8.62 10.34 9.92 10.34C10.74 10.34 11.14 10.72 11.14 11.29
+      C11.14 12.18 10.08 12.78 8.8 12.78C8.85 13.09 9.08 13.21 9.46 13.21
+      C10.17 13.21 10.92 12.8 11.37 12.22L11.86 10.79
+      C11.97 10.47 12.18 10.36 12.61 10.36C13.06 10.36 13.28 10.53 13.16 10.91
+      L12.61 12.59C12.4 13.25 12.98 13.3 13.46 12.56
+      C13.49 11.32 14.47 10.29 15.69 10.29C16.38 10.29 16.76 10.71 16.56 11.27
+      C16.4 11.74 15.88 11.66 15.9 11.33C15.92 11.14 15.84 11.03 15.66 11.03
+      C15.11 11.03 14.72 11.9 14.72 12.46C14.72 13.32 15.68 13.21 16.43 12.34
+      C16.64 11.2 17.61 10.28 18.64 10.28C19 10.28 19.32 10.4 19.48 10.59
+      Q19.68 10.33 20.1 10.33C20.55 10.33 20.76 10.53 20.63 10.95L20.13 12.52
+      C19.94 13.11 20.36 13.12 20.71 12.79C21.03 12.48 21.48 12.91 21.13 13.33
+      C20.79 13.73 20.29 13.94 19.79 13.94C19.32 13.94 18.97 13.73 18.83 13.37
+      C18.5 13.74 18.08 13.97 17.62 13.97C17.05 13.97 16.62 13.71 16.46 13.28
+      C15.96 13.74 15.36 14 14.78 14C14.15 14 13.72 13.71 13.52 13.26
+      C13.08 13.73 12.6 13.99 12.06 13.99C11.54 13.99 11.22 13.7 11.14 13.25
+      C10.61 13.7 9.87 14.01 9.1 14.01C8.08 14.01 7.46 13.43 7.46 12.5Z
+      M8.82 12.17C9.6 12.15 10.28 11.63 10.28 11.22C10.28 11.04 10.16 10.96 9.97 10.96
+      C9.49 10.96 8.98 11.58 8.82 12.17Z
+      M17.68 12.66C17.68 12.94 17.8 13.1 18.04 13.1C18.62 13.1 19.21 12.01 19.21 11.44
+      C19.21 11.17 19.09 11.01 18.85 11.01C18.27 11.01 17.68 12.03 17.68 12.66Z"/>
+    <g class="si_leica_dot"><g>
+      <circle cx="12.82" cy="9.1" r=".69"/>
+    </g></g>
+  </g>
+</svg>
