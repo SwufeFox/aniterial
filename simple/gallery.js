@@ -1958,5 +1958,6 @@ const simpleIcons = {
 "si_moneygram":{"title":"MoneyGram","slug":"moneygram","hex":"DA291C","source":"https://moneygram.com","group":1,"jelly":"ArrowRight"},
 "si_mongoose":{"title":"Mongoose","slug":"mongoose","hex":"880000","source":"https://github.com/Automattic/mongoose/blob/7971a4dbd55888f0b005e65b06024109af8352f7/docs/images/mongoose.svg","group":1,"jelly":"Memory"},
 "si_mongoosedotws":{"title":"Mongoose","slug":"mongoosedotws","hex":"F04D35","source":"https://mongoose.ws","group":1,"jelly":"Branch"},
-"si_monica":{"title":"Monica","slug":"monica","hex":"2C2B29","source":"https://github.com/monicahq/monica/blob/d7886cc6fd11388a95b7504e1a5363ecc7ad9a59/public/img/monica.svg","group":8,"jelly":"Users"}
+"si_monica":{"title":"Monica","slug":"monica","hex":"2C2B29","source":"https://github.com/monicahq/monica/blob/d7886cc6fd11388a95b7504e1a5363ecc7ad9a59/public/img/monica.svg","group":8,"jelly":"Users"},
+"si_monkeytie":{"title":"monkey tie","slug":"monkeytie","hex":"1A52C2","source":"https://www.monkey-tie.com","group":5,"jelly":"Context"}
 }
