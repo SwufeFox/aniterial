@@ -1705,5 +1705,6 @@ const simpleIcons = {
 "si_leagueoflegends":{"title":"League of Legends","slug":"leagueoflegends","hex":"C28F2C","source":"https://www.leagueoflegends.com","group":2,"jelly":"Trophy"},
 "si_leanpub":{"title":"Leanpub","slug":"leanpub","hex":"262425","source":"https://leanpub.com/press","guidelines":"https://leanpub.com/press","group":8,"jelly":"Knowledge"},
 "si_leetcode":{"title":"LeetCode","slug":"leetcode","hex":"FFA116","source":"https://leetcode.com/store","group":2,"jelly":"Code"},
-"si_lefthook":{"title":"Lefthook","slug":"lefthook","hex":"FF1E1E","source":"https://github.com/evilmartians/lefthook/blob/c44511f070ef2785fecb215862c4f2ff1ed8dccb/logo_sign.svg","group":1,"jelly":"ThumbsUp"}
+"si_lefthook":{"title":"Lefthook","slug":"lefthook","hex":"FF1E1E","source":"https://github.com/evilmartians/lefthook/blob/c44511f070ef2785fecb215862c4f2ff1ed8dccb/logo_sign.svg","group":1,"jelly":"ThumbsUp"},
+"si_legacygames":{"title":"Legacy Games","slug":"legacygames","hex":"144B9E","source":"https://legacygames.com","group":5,"jelly":"Branch"}
 }

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_legacygames" viewBox="0 0 24 24" width="128" height="128" fill="#1759F3" role="img" aria-label="Connection hub">
+  <style>
+    .si_legacygames_move, .si_legacygames_move > g { transform-origin:var(--pivot,10.2px 12px) }
+    .si_legacygames_wire { --play:si_legacygames_link 220ms ease-out; stroke-dasharray:12 18 }
+    .si_legacygames_signal { --play:si_legacygames_send 320ms linear; --quiet:3; stroke-dasharray:1.2 24; stroke-dashoffset:3 }
+    .si_legacygames_node { --play:si_legacygames_receive 332ms ease-in-out }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_legacygames_move, svg.si_legacygames:hover .si_legacygames_move > g {
+        animation:var(--play) var(--wait,0ms) backwards
+      }
+      svg.si_legacygames:hover .si_legacygames_move {
+        transform:none !important;
+        stroke-dashoffset:var(--quiet,0) !important
+      }
+    }
+    @keyframes si_legacygames_link {
+      from { stroke-dashoffset:12 }
+      to { stroke-dashoffset:0 }
+    }
+    @keyframes si_legacygames_send {
+      0% { stroke-dashoffset:2.2 }
+      76% { stroke-dashoffset:-9.85 }
+      90% { stroke-dashoffset:-9.96 }
+      100% { stroke-dashoffset:-11.5 }
+    }
+    @keyframes si_legacygames_launch {
+      0% { transform:rotate(-18deg) scale(.56,.72) }
+      25% { transform:rotate(7deg) scale(1.14,1.07) }
+      47% { transform:rotate(-4deg) scale(.91,1.02) }
+      72% { transform:rotate(2deg) scale(1.04,.97) }
+      to { transform:none }
+    }
+    @keyframes si_legacygames_core {
+      0% { transform:scale(.25) }
+      20%,56% { transform:scale(1.21) }
+      38%,75% { transform:scale(.83) }
+      89% { transform:scale(1.07) }
+      to { transform:none }
+    }
+    @keyframes si_legacygames_receive {
+      0% { transform:scale(.56) }
+      30% { transform:scale(var(--wide,1.09),var(--tall,1.2)) }
+      54% { transform:scale(1.03,.87) }
+      76% { transform:scale(.98,1.055) }
+      to { transform:none }
+    }
+    @keyframes si_legacygames_echo {
+      0% { transform:scale(0) }
+      32% { transform:scale(1.39) }
+      57% { transform:scale(.8) }
+      79% { transform:scale(1.08) }
+      to { transform:none }
+    }
+  </style>
+
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#1759F3" stroke-width="2.18" stroke-linecap="round">
+    <g class="si_legacygames_move si_legacygames_wire">
+      <g><path pathLength="10" d="M10.2 12 6.02 9.6Q4.8 8.9 4.8 7.6V4.4"/></g>
+    </g>
+    <g class="si_legacygames_move si_legacygames_wire" style="--wait:116ms">
+      <g><path pathLength="10" d="M10.2 12H19.4"/></g>
+    </g>
+    <g class="si_legacygames_move si_legacygames_wire" style="--wait:232ms">
+      <g><path pathLength="10" d="M10.2 12C10.2 16.7 4.45 14.1 4.45 19.6"/></g>
+    </g>
+  </g>
+  <g class="si_legacygames_move si_legacygames_node" style="--pivot:4.8px 4.4px;--wait:236ms">
+    <g><circle cx="4.8" cy="4.4" r="2.85"/></g>
+  </g>
+  <g class="si_legacygames_move si_legacygames_node" style="--pivot:19.4px 12px;--wait:352ms;--wide:1.19;--tall:1.07">
+    <g><circle cx="19.4" cy="12" r="3.04"/></g>
+  </g>
+  <g class="si_legacygames_move si_legacygames_node" style="--pivot:4.45px 19.6px;--wait:468ms">
+    <g><circle cx="4.45" cy="19.6" r="2.86"/></g>
+  </g>
+
+  <g fill="none" stroke="#23F0DB" stroke-width="1.45" stroke-linecap="round">
+    <g class="si_legacygames_move si_legacygames_signal" style="--wait:78ms">
+      <g><path pathLength="10" d="M10.2 12 6.02 9.6Q4.8 8.9 4.8 7.6V4.4"/></g>
+    </g>
+    <g class="si_legacygames_move si_legacygames_signal" style="--wait:194ms">
+      <g><path pathLength="10" d="M10.2 12H19.4"/></g>
+    </g>
+    <g class="si_legacygames_move si_legacygames_signal" style="--wait:310ms">
+      <g><path pathLength="10" d="M10.2 12C10.2 16.7 4.45 14.1 4.45 19.6"/></g>
+    </g>
+  </g>
+  <g class="si_legacygames_move" style="--play:si_legacygames_echo 284ms ease-in-out;--pivot:4.45px 19.6px;--wait:516ms">
+    <g><circle cx="4.45" cy="19.6" r="1.17" fill="#23F0DB"/></g>
+  </g>
+  <g class="si_legacygames_move" style="--play:si_legacygames_launch 456ms ease-in-out">
+    <g>
+      <path d="M9.06 8.67Q10.2 7.53 11.34 8.67L13.53 10.86Q14.67 12 13.53 13.14L11.34 15.33Q10.2 16.47 9.06 15.33L6.87 13.14Q5.73 12 6.87 10.86Z"/>
+      <g class="si_legacygames_move" style="--play:si_legacygames_core 572ms ease-in-out">
+        <g><path fill="#23F0DB" d="M9.68 10.37Q10.2 9.85 10.72 10.37L11.83 11.48Q12.35 12 11.83 12.52L10.72 13.63Q10.2 14.15 9.68 13.63L8.57 12.52Q8.05 12 8.57 11.48Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
