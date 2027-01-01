@@ -1932,5 +1932,6 @@ const simpleIcons = {
 "si_mintlify":{"title":"Mintlify","slug":"mintlify","hex":"18E299","source":"https://mintlify.com","group":4,"jelly":"Sprout"},
 "si_minutemailer":{"title":"Minutemailer","slug":"minutemailer","hex":"30B980","source":"https://minutemailer.com","group":4,"jelly":"Share"},
 "si_miraheze":{"title":"Miraheze","slug":"miraheze","hex":"FFFC00","source":"https://miraheze.org","group":3,"jelly":"Group"},
-"si_miro":{"title":"Miro","slug":"miro","hex":"050038","source":"https://miro.com","group":5,"jelly":"ArrowRight"}
+"si_miro":{"title":"Miro","slug":"miro","hex":"050038","source":"https://miro.com","group":5,"jelly":"ArrowRight"},
+"si_misskey":{"title":"Misskey","slug":"misskey","hex":"A1CA03","source":"https://misskey-hub.net/appendix/assets.html","license":{"type":"CC-BY-NC-SA-4.0"},"group":4,"jelly":"Reply"}
 }
