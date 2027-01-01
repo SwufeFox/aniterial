@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_mapbox" fill="#4b60ad">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mapbox_base, .si_mapbox_pointer { transform-origin: 12px 12px }
+      .si_mapbox_rim { transform-origin: 13px 13px }
+      .si_mapbox_star { transform-origin: 13.25px 10.5px }
+      .si_mapbox_in.si_mapbox_base, svg.si_mapbox:hover .si_mapbox_again.si_mapbox_base {
+        animation: si_mapbox_bounce .74s ease-in-out
+      }
+      .si_mapbox_in.si_mapbox_pointer, svg.si_mapbox:hover .si_mapbox_again.si_mapbox_pointer {
+        animation: si_mapbox_bearing .75s cubic-bezier(.36,0,.25,1)
+      }
+      .si_mapbox_in.si_mapbox_rim, svg.si_mapbox:hover .si_mapbox_again.si_mapbox_rim {
+        animation: si_mapbox_trail .77s ease-in-out
+      }
+      .si_mapbox_in.si_mapbox_star, svg.si_mapbox:hover .si_mapbox_again.si_mapbox_star {
+        animation: si_mapbox_north .8s ease-in-out
+      }
+      svg.si_mapbox:hover .si_mapbox_in { transform: none !important }
+      @keyframes si_mapbox_bounce {
+        0%, 100% { transform: scale(1) }
+        21% { transform: scale(1.035,.933) }
+        45% { transform: scale(.973,1.044) }
+        64% { transform: scale(1.022,.977) }
+        82% { transform: scale(.995,1.009) }
+      }
+      @keyframes si_mapbox_bearing {
+        0%, 100% { transform: rotate(0) scale(1) }
+        26% { transform: rotate(-78deg) scale(.94,.96) }
+        53% { transform: rotate(20deg) scale(1.045,1.02) }
+        72% { transform: rotate(-8deg) scale(.984,1.01) }
+        87% { transform: rotate(2.5deg) scale(1) }
+      }
+      @keyframes si_mapbox_trail {
+        0%, 100% { transform: translate(0,0) }
+        30% { transform: translate(.18px,-.43px) }
+        51% { transform: translate(.25px,.54px) }
+        71% { transform: translate(0,-.2px) }
+        86% { transform: translate(0,.09px) }
+      }
+      @keyframes si_mapbox_north {
+        0%, 8% { transform: rotate(0) scale(1) }
+        32% { transform: rotate(64deg) scale(.92) }
+        49% { transform: rotate(78deg) scale(1) }
+        64% { transform: rotate(104deg) scale(1.12) }
+        82% { transform: rotate(85deg) scale(.965) }
+        100% { transform: rotate(90deg) scale(1) }
+      }
+    }
+  </style>
+  <g class="si_mapbox_in si_mapbox_base">
+    <g class="si_mapbox_again si_mapbox_base">
+      <circle cx="12" cy="12" r="10.5"/>
+    </g>
+  </g>
+  <g class="si_mapbox_in si_mapbox_pointer">
+    <g class="si_mapbox_again si_mapbox_pointer">
+      <g class="si_mapbox_in si_mapbox_rim">
+        <g class="si_mapbox_again si_mapbox_rim">
+          <path fill="#ff506e" d="M6.49 15.7C6.49 17.55 7.19 18.47 8.84 18.47C13.56 18.47 17.96 15.84 18.03 10.83L14.32 9.5L7.38 13.52Z"/>
+        </g>
+      </g>
+      <path fill="#fff" d="M13.18 5.23C16.1 5.23 18.47 7.58 18.47 10.49C18.47 11.95 17.89 13.26 16.89 14.25C14.57 16.54 10.7 17.27 7.68 17.11C6.87 17.07 6.47 16.66 6.43 15.86C6.28 12.9 7.04 9.07 9.44 6.77C10.43 5.8 11.72 5.23 13.18 5.23Z"/>
+      <g class="si_mapbox_in si_mapbox_star">
+        <g class="si_mapbox_again si_mapbox_star">
+          <path stroke="#4b60ad" stroke-width=".32" stroke-linejoin="round" d="M13.25 7.4L14.22 9.53L16.35 10.5L14.22 11.47L13.25 13.6L12.28 11.47L10.15 10.5L12.28 9.53Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

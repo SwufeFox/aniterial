@@ -1840,5 +1840,6 @@ const simpleIcons = {
 "si_mangacollec":{"title":"Mangacollec","slug":"mangacollec","hex":"DA1F05","source":"https://www.mangacollec.com","group":1,"jelly":"Knowledge"},
 "si_mangaupdates":{"title":"MangaUpdates","slug":"mangaupdates","hex":"FF8C15","source":"https://www.mangaupdates.com","aliases":{"aka":["Baka-Updates Manga"]},"group":2,"jelly":"File"},
 "si_manjaro":{"title":"Manjaro","slug":"manjaro","hex":"35BFA4","source":"https://manjaro.org","group":5,"jelly":"Table"},
-"si_mantine":{"title":"Mantine","slug":"mantine","hex":"339AF0","source":"https://github.com/mantinedev/mantine/blob/f2da0287bfcda19dcf7866f4d03a05d1ee7b49f7/docs/src/images/logo.svg","license":{"type":"MIT"},"group":5,"jelly":"Branch"}
+"si_mantine":{"title":"Mantine","slug":"mantine","hex":"339AF0","source":"https://github.com/mantinedev/mantine/blob/f2da0287bfcda19dcf7866f4d03a05d1ee7b49f7/docs/src/images/logo.svg","license":{"type":"MIT"},"group":5,"jelly":"Branch"},
+"si_mapbox":{"title":"Mapbox","slug":"mapbox","hex":"000000","source":"https://www.mapbox.com/about/press/brand-guidelines","guidelines":"https://www.mapbox.com/about/press/brand-guidelines","group":8,"jelly":"Location"}
 }
