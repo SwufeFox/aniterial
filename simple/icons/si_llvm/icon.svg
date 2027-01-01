@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_llvm" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_llvm_top,.si_llvm_top > g { transform-origin:6.2px 8.1px; --si_llvm_lag:90ms }
+      .si_llvm_mid,.si_llvm_mid > g { transform-origin:6px 12px; --si_llvm_lag:160ms }
+      .si_llvm_low,.si_llvm_low > g { transform-origin:6.6px 15.2px; --si_llvm_lag:230ms }
+      .si_llvm_plume,svg.si_llvm:hover .si_llvm_plume > g {
+        animation:si_llvm_open 570ms cubic-bezier(.28,0,.23,1) var(--si_llvm_lag) backwards;
+      }
+      .si_llvm_curl,svg.si_llvm:hover .si_llvm_curl > g {
+        transform-origin:12px 11.55px;
+        animation:si_llvm_unwind 800ms cubic-bezier(.28,0,.35,1);
+      }
+      svg.si_llvm:hover .si_llvm_plume,svg.si_llvm:hover .si_llvm_curl {
+        transform:none!important; opacity:1!important; stroke-dashoffset:0!important;
+      }
+      @keyframes si_llvm_open {
+        0% { transform:rotate(-23deg) scale(.18,.47); opacity:0 }
+        20% { opacity:1 }
+        48% { transform:rotate(5deg) scale(1.075,1.04) }
+        72% { transform:rotate(-2deg) scale(.95,1.015) }
+        88% { transform:rotate(.7deg) scale(1.012,.994) }
+        100% { transform:none; opacity:1 }
+      }
+      @keyframes si_llvm_unwind {
+        0% { stroke-dashoffset:106; transform:rotate(65deg) scale(.58); opacity:0 }
+        7% { opacity:1 }
+        39% { stroke-dashoffset:31; transform:rotate(-10deg) scale(.96,1.025) }
+        64% { stroke-dashoffset:0; transform:rotate(4deg) scale(.965,1.055) }
+        81% { transform:rotate(-2deg) scale(1.01,.977) }
+        100% { stroke-dashoffset:0; transform:none; opacity:1 }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_llvm_primary" fill="#526BBC" d="M6.36 8.88C6.5 8.39 6.74 7.84 7.04 7.37Q7.3 6.96 6.9 6.67C5.68 5.79 4.73 4.66 4.02 3.59C3.28 2.47 1.68 2.94 1.68 4.43C1.68 6.16 4.04 8.27 5.9 9.11Q6.26 9.28 6.36 8.88Z"/>
+    <path id="si_llvm_accent" fill="#947BFA" d="M6.04 11.51Q6.03 11.23 5.74 11.15C4.62 10.79 3.64 10.18 2.98 9.66C2.11 8.98 1.22 9.63 1.44 10.72C1.84 12.52 4.1 13.28 5.94 13.22Q6.31 13.2 6.23 12.84Q6.05 12.19 6.04 11.51Z"/>
+    <path id="si_llvm_tip" fill="#526BBC" d="M6.75 15Q6.62 14.7 6.31 14.76C5.47 14.91 4.47 14.81 3.64 14.6C2.5 14.33 2.08 15.8 3.02 16.51C4.3 17.49 6.27 17.27 7.54 16.39Q7.82 16.19 7.57 15.93Q7.08 15.47 6.75 15Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_llvm_curl">
+    <g>
+      <path d="M11.88 10.63C11.37 11.57 11.74 13.52 13.14 13.52C14.61 13.52 15.54 12.14 15.54 10.56C15.54 8.72 14.04 7.16 12.13 7.16C9.98 7.16 8.44 9.03 8.44 11.5C8.44 16.24 12.59 16.44 13.31 19.18" fill="none" stroke="#00B6D9" stroke-width="1.67" stroke-linecap="round" pathLength="100" stroke-dasharray="104 120"/>
+    </g>
+  </g>
+  <g>
+    <g class="si_llvm_plume si_llvm_top"><g><use href="#si_llvm_primary"/></g></g>
+    <g class="si_llvm_plume si_llvm_mid"><g><use href="#si_llvm_accent"/></g></g>
+    <g class="si_llvm_plume si_llvm_low"><g><use href="#si_llvm_tip"/></g></g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_llvm_plume si_llvm_top"><g><use href="#si_llvm_primary"/></g></g>
+    <g class="si_llvm_plume si_llvm_mid"><g><use href="#si_llvm_accent"/></g></g>
+    <g class="si_llvm_plume si_llvm_low"><g><use href="#si_llvm_tip"/></g></g>
+  </g>
+</svg>
