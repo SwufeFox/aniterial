@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_man" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="MAN">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_man_arch, svg.si_man:hover .si_man_arch > g {
+        transform-origin: 12px 18px;
+        animation: si_man_drop 660ms ease-in-out;
+      }
+      .si_man_m { --si_man_x: 6.66px; --si_man_lag: 120ms; --si_man_rise: -.66px }
+      .si_man_a { --si_man_x: 12.1px; --si_man_lag: 225ms; --si_man_rise: -2.65px }
+      .si_man_n { --si_man_x: 17.42px; --si_man_lag: 330ms; --si_man_rise: -.66px }
+      .si_man_glyph, svg.si_man:hover .si_man_glyph > g {
+        transform-origin: var(--si_man_x) 18px;
+        animation: si_man_stamp 470ms ease-in-out var(--si_man_lag) backwards;
+      }
+      svg.si_man:hover .si_man_arch, svg.si_man:hover .si_man_glyph {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      @keyframes si_man_drop {
+        0%   { transform: translateY(-4px) scale(.56,.58); opacity: 0 }
+        16%  { transform: translateY(-3px) scale(.91,1.09); opacity: 1; animation-timing-function: ease-in }
+        31%  { transform: scale(1,1); animation-timing-function: ease-out }
+        37%  { transform: scale(1.054,.81) }
+        50%  { transform: scale(.992,1.068) }
+        66%  { transform: scale(1.014,.965) }
+        83%  { transform: scale(.998,1.012) }
+        100% { transform: none }
+      }
+      @keyframes si_man_stamp {
+        0%   { transform: translateY(4.5px) scale(.54,.59); opacity: 0; animation-timing-function: ease-out }
+        17%  { transform: translateY(2.4px) scale(.84,.99); opacity: 1; animation-timing-function: ease-out }
+        39%  { transform: translateY(var(--si_man_rise)) scale(.82,1.02); animation-timing-function: ease-in }
+        55%  { transform: scale(1.018,.73) }
+        71%  { transform: translateY(-.21px) scale(.94,1.055) }
+        86%  { transform: scale(1.006,.96) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_man_arch">
+    <g>
+      <path fill="#ff4065" d="M1.25 17.22v-.47a10.75 10.75 0 0 1 21.5 0v.47a.78.78 0 0 1-1.56 0v-.47a9.19 9.19 0 0 0-18.38 0v.47a.78.78 0 0 1-1.56 0Z"/>
+      <path fill="#ff6b72" d="M3.4 10.3A10.75 10.75 0 0 1 15.01 6.43C11.58 6.21 6.17 7.78 3.4 10.3Z"/>
+    </g>
+  </g>
+  <g fill="#ed124d">
+    <g class="si_man_glyph si_man_m">
+      <g>
+        <path d="M4.6 17.42v-3.43c0-.41.23-.66.64-.66h.16c.25 0 .42.08.58.3l.68.96.69-.96c.15-.22.32-.3.57-.3h.16c.41 0 .64.25.64.66v3.43a.58.58 0 0 1-1.16 0v-2.06l-.51.7q-.39.51-.78 0l-.51-.7v2.06a.58.58 0 0 1-1.16 0Z"/>
+      </g>
+    </g>
+    <g class="si_man_glyph si_man_a">
+      <g>
+        <path fill-rule="evenodd" d="M9.99 17.18l1.17-3.33q.18-.52.73-.52h.42q.55 0 .73.52l1.17 3.33c.15.44-.08.82-.55.82q-.42 0-.55-.43l-.16-.48h-1.7l-.16.48q-.13.43-.55.43c-.47 0-.7-.38-.55-.82ZM11.48 16.06h1.24l-.55-1.54q-.07-.2-.14 0Z"/>
+      </g>
+    </g>
+    <g class="si_man_glyph si_man_n">
+      <g>
+        <path d="M15.44 17.42v-3.46c0-.39.24-.63.62-.63h.09q.36 0 .58.32l1.51 2.16v-1.9a.58.58 0 0 1 1.16 0v3.46c0 .39-.24.63-.62.63h-.09q-.36 0-.58-.32l-1.51-2.16v1.9a.58.58 0 0 1-1.16 0Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1834,5 +1834,6 @@ const simpleIcons = {
 "si_malt":{"title":"Malt","slug":"malt","hex":"FC5757","source":"https://newsroom.malt.com/media-kit-uk","guidelines":"https://newsroom.malt.com/media-kit-uk","group":1,"jelly":"Group"},
 "si_malwarebytes":{"title":"Malwarebytes","slug":"malwarebytes","hex":"0D3ECC","source":"https://www.malwarebytes.com","group":5,"jelly":"Approval"},
 "si_mambaui":{"title":"Mamba UI","slug":"mambaui","hex":"6D28D9","source":"https://github.com/Microwawe/mamba-ui/blob/b4ca2eba570c451886e5822d7ba12a8d78015bba/src/assets/svg/logo.svg","group":6,"jelly":"Code"},
-"si_mamp":{"title":"MAMP","slug":"mamp","hex":"02749C","source":"https://www.mamp.info/en/mamp/mac/","group":5,"jelly":"Database"}
+"si_mamp":{"title":"MAMP","slug":"mamp","hex":"02749C","source":"https://www.mamp.info/en/mamp/mac/","group":5,"jelly":"Database"},
+"si_man":{"title":"MAN","slug":"man","hex":"E40045","source":"https://man.eu/corporate/en/homepage.html","group":7,"jelly":"Checkpoint"}
 }
