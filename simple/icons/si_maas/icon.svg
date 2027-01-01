@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_maas" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_maas_start {
+      0%,100% { transform:none }
+      15% { transform:scale(1.085,.91) }
+      34% { transform:scale(.967,1.038) }
+      53% { transform:scale(1.023,.98) }
+      72% { transform:scale(.992,1.008) }
+    }
+    @keyframes si_maas_recoil {
+      0%,100% { transform:none }
+      21% { transform:translate(.55px,.45px) }
+      43% { transform:translate(-.32px,-.28px) }
+      65% { transform:translate(.16px,.12px) }
+    }
+    @keyframes si_maas_pulse {
+      0% { transform:scale(.76); opacity:.27 }
+      26% { transform:scale(1.19,1.09); opacity:1 }
+      48% { transform:scale(.92,.88); opacity:.68 }
+      72% { transform:scale(1.05,1.02); opacity:1 }
+      100% { transform:none; opacity:1 }
+    }
+    @keyframes si_maas_power {
+      0%,15% { transform:scale(.32,.84); opacity:.24 }
+      56% { transform:scale(1.095,1.07); opacity:1 }
+      77% { transform:scale(.96,.97); opacity:1 }
+      100% { transform:none; opacity:1 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_maas_case { transform-origin:12px 22.5px; --si_maas_motion:si_maas_start 640ms ease-in-out }
+      .si_maas_back { transform-origin:12px 22.5px; --si_maas_motion:si_maas_recoil 710ms ease-in-out }
+      .si_maas_led { transform-origin:8px 0; --si_maas_motion:si_maas_pulse 340ms ease-in-out var(--si_maas_delay) backwards }
+      .si_maas_bar { transform-origin:10.5px 0; --si_maas_motion:si_maas_power 380ms ease-in-out var(--si_maas_delay) backwards }
+      .si_maas_run > g { transform-origin:inherit }
+      .si_maas_run, svg.si_maas:hover .si_maas_run > g { animation:var(--si_maas_motion) }
+      svg.si_maas:hover .si_maas_run { transform:none!important; opacity:1!important }
+    }
+  </style>
+  <g class="si_maas_case si_maas_run"><g>
+    <g class="si_maas_back si_maas_run"><g>
+      <rect x="6.25" y="2.3" width="12.5" height="20.2" rx="2.9" fill="#ffb823"/>
+    </g></g>
+    <rect x="5.25" y="1.5" width="12.5" height="20.2" rx="2.9" fill="#e95420"/>
+    <g fill="#fff">
+      <g transform="translate(0 10.5)" style="--si_maas_delay:60ms">
+        <g class="si_maas_led si_maas_run"><g><circle cx="8" r=".8"/></g></g>
+        <g class="si_maas_bar si_maas_run"><g><rect x="10.5" y="-.65" width="5.5" height="1.3" rx=".65"/></g></g>
+      </g>
+      <g transform="translate(0 13.5)" style="--si_maas_delay:180ms">
+        <g class="si_maas_led si_maas_run"><g><circle cx="8" r=".8"/></g></g>
+        <g class="si_maas_bar si_maas_run"><g><rect x="10.5" y="-.65" width="5.5" height="1.3" rx=".65"/></g></g>
+      </g>
+      <g transform="translate(0 16.5)" style="--si_maas_delay:300ms">
+        <g class="si_maas_led si_maas_run"><g><circle cx="8" r=".8"/></g></g>
+        <g class="si_maas_bar si_maas_run"><g><rect x="10.5" y="-.65" width="5.5" height="1.3" rx=".65"/></g></g>
+      </g>
+      <g transform="translate(0 19.5)" style="--si_maas_delay:420ms">
+        <g class="si_maas_led si_maas_run"><g><circle cx="8" r=".8"/></g></g>
+        <g class="si_maas_bar si_maas_run"><g><rect x="10.5" y="-.65" width="5.5" height="1.3" rx=".65"/></g></g>
+      </g>
+    </g>
+  </g></g>
+</svg>

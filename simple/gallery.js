@@ -1811,5 +1811,6 @@ const simpleIcons = {
 "si_lvgl":{"title":"LVGL","slug":"lvgl","hex":"343839","source":"https://lvgl.io/safari-pinned-tab.svg","aliases":{"aka":["Light and Versatile Graphics Library"]},"group":8,"jelly":"Workspace"},
 "si_lydia":{"title":"Lydia","slug":"lydia","hex":"0180FF","source":"https://lydia-app.com/en/info/press.html","guidelines":"https://lydia-app.com/en/info/press.html","group":5,"jelly":"Wallet"},
 "si_lyft":{"title":"Lyft","slug":"lyft","hex":"FF00BF","source":"https://www.lyft.com/press","group":7,"jelly":"Invite"},
-"si_m5stack":{"title":"M5Stack","slug":"m5stack","hex":"0077C8","source":"https://static-cdn.m5stack.com/resource/public/assets/m5logo2022.svg","group":5,"jelly":"Model"}
+"si_m5stack":{"title":"M5Stack","slug":"m5stack","hex":"0077C8","source":"https://static-cdn.m5stack.com/resource/public/assets/m5logo2022.svg","group":5,"jelly":"Model"},
+"si_maas":{"title":"MAAS","slug":"maas","hex":"E95420","source":"https://design.ubuntu.com/resources","guidelines":"https://design.ubuntu.com/brand/","license":{"type":"CC-BY-SA-3.0"},"group":2,"jelly":"Board"}
 }
