@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lichess" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_lichess_hop { transform-origin: 11.25px 22.4px }
+      .si_lichess_neck { transform-origin: 11.25px 18.65px }
+      .si_lichess_glint { transform-origin: 12.6px 11.25px }
+      .si_lichess_hop.si_lichess_auto, svg.si_lichess:hover .si_lichess_hop.si_lichess_replay {
+        animation: si_lichess_jump .8s cubic-bezier(.36,0,.32,1)
+      }
+      .si_lichess_neck.si_lichess_auto, svg.si_lichess:hover .si_lichess_neck.si_lichess_replay {
+        animation: si_lichess_nod .8s ease-in-out
+      }
+      .si_lichess_glint.si_lichess_auto, svg.si_lichess:hover .si_lichess_glint.si_lichess_replay {
+        animation: si_lichess_sweep .8s ease-in-out
+      }
+      svg.si_lichess:hover .si_lichess_auto { transform: none !important }
+      @keyframes si_lichess_jump {
+        0% { transform: translate(-1.6px,.3px) scale(.93) }
+        14% { transform: translate(-1.6px,.3px) scale(.99,.81) }
+        35% { transform: translate(-1.6px,-2.9px) scale(.86,.87) }
+        49% { transform: translate(.22px,-2.9px) scale(.89,.87); animation-timing-function: ease-in }
+        64% { transform: translate(0,0) scale(1) }
+        71% { transform: scale(1.065,.93) }
+        84% { transform: scale(.985,1.018) }
+        95%,100% { transform: none }
+      }
+      @keyframes si_lichess_nod {
+        0%,100% { transform: none }
+        12% { transform: rotate(3deg) }
+        29% { transform: rotate(-4deg) }
+        46% { transform: rotate(-2deg) }
+        63% { transform: rotate(1.5deg) }
+        74% { transform: rotate(4deg) scaleY(.95) }
+        86% { transform: rotate(-1.25deg) scaleY(1.015) }
+      }
+      @keyframes si_lichess_sweep {
+        0%,16%,100% { transform: none }
+        39% { transform: rotate(-12deg) }
+        62% { transform: rotate(12deg) }
+        80% { transform: rotate(-5deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lichess_hop si_lichess_auto">
+    <g class="si_lichess_hop si_lichess_replay" fill="#7061ed">
+      <g class="si_lichess_neck si_lichess_auto">
+        <g class="si_lichess_neck si_lichess_replay">
+          <path d="M6.18 19.1C6.18 15.97 4.27 14.39 4.27 10.96C4.27 6.4 7.97 3.19 12.68 3.35C13.34 2.83 14.16 2.39 14.89 2.39C15.32 2.39 15.52 2.68 15.52 3.1V4.72L19.55 8.96C20.27 9.72 20.18 10.57 19.58 11.36L18.96 12.17C18.36 12.96 17.35 13.05 16.55 12.49L15.5 11.77C14.62 11.57 13.41 11.65 12.32 11.14C11.48 13.83 16.23 14.63 16.23 19.1Z" fill="#cbc1ff" stroke="#7061ed" stroke-width="1.65" stroke-linejoin="round"/>
+          <g class="si_lichess_glint si_lichess_auto">
+            <g class="si_lichess_glint si_lichess_replay">
+              <path d="M7.2 9.24Q7.98 7 10.38 6.35" fill="none" stroke="#fff" stroke-width="1.45" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <rect x="3.5" y="17.65" width="15.5" height="4.75" rx="2.375"/>
+      <rect x="5.12" y="19.13" width="12.26" height="1.79" rx=".895" fill="#cbc1ff"/>
+    </g>
+  </g>
+</svg>
