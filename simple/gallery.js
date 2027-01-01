@@ -1846,5 +1846,6 @@ const simpleIcons = {
 "si_maplibre":{"title":"MapLibre","slug":"maplibre","hex":"396CB2","source":"https://github.com/maplibre/maplibre-gl-js-docs/blob/e916a4cdd671890126f88b26b2b16c04220dc4b0/docs/pages/assets/favicon/maplibregl-favicon.svg","group":5,"jelly":"Location"},
 "si_maptiler":{"title":"MapTiler","slug":"maptiler","hex":"323357","source":"https://www.maptiler.com/press/#logo","guidelines":"https://www.maptiler.com/press/#logo","group":5,"jelly":"Gem"},
 "si_mariadb":{"title":"MariaDB","slug":"mariadb","hex":"003545","source":"https://mariadb.com/about-us/logos/","guidelines":"https://mariadb.com/about-us/logos/","group":5,"jelly":"Database"},
-"si_mariadbfoundation":{"title":"MariaDB Foundation","slug":"mariadbfoundation","hex":"1F305F","source":"https://mariadb.org","group":5,"jelly":"Globe"}
+"si_mariadbfoundation":{"title":"MariaDB Foundation","slug":"mariadbfoundation","hex":"1F305F","source":"https://mariadb.org","group":5,"jelly":"Globe"},
+"si_markdown":{"title":"Markdown","slug":"markdown","hex":"000000","source":"https://github.com/dcurtis/markdown-mark/tree/360a3657fef7f6ad0b303296a95ad52985caa0d3","guidelines":"https://github.com/dcurtis/markdown-mark","license":{"type":"CC0-1.0"},"group":8,"jelly":"Download"}
 }
