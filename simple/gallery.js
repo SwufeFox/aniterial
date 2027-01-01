@@ -1801,5 +1801,6 @@ const simpleIcons = {
 "si_lubuntu":{"title":"Lubuntu","slug":"lubuntu","hex":"0068C8","source":"https://lubuntu.net","group":5,"jelly":"Send"},
 "si_lucia":{"title":"Lucia","slug":"lucia","hex":"5F57FF","source":"https://v2.lucia-auth.com","group":5,"jelly":"Expand"},
 "si_lucid":{"title":"Lucid","slug":"lucid","hex":"282C33","source":"https://lucid.co/brand","guidelines":"https://lucid.co/brand","group":5,"jelly":"Copy"},
-"si_lucide":{"title":"Lucide","slug":"lucide","hex":"F56565","source":"https://lucide.dev","group":1,"jelly":"Context"}
+"si_lucide":{"title":"Lucide","slug":"lucide","hex":"F56565","source":"https://lucide.dev","group":1,"jelly":"Context"},
+"si_ludwig":{"title":"Ludwig","slug":"ludwig","hex":"FFFFFF","source":"https://github.com/ludwig-ai/ludwig-docs/blob/8d8abb2117a93af2622a6545943c773b27153e1b/docs/images/ludwig_icon.svg","group":8,"jelly":"Sidebar"}
 }
