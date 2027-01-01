@@ -1757,5 +1757,6 @@ const simpleIcons = {
 "si_linux":{"title":"Linux","slug":"linux","hex":"FCC624","source":"https://www.linuxfoundation.org/the-linux-mark/","group":3,"jelly":"Terminal"},
 "si_linuxcontainers":{"title":"Linux Containers","slug":"linuxcontainers","hex":"333333","source":"https://github.com/lxc/linuxcontainers.org/blob/29d3299ddf8718099b6de1464570fbbadbaabecb/static/img/containers.svg","group":8,"jelly":"Model"},
 "si_linuxfoundation":{"title":"Linux Foundation","slug":"linuxfoundation","hex":"003778","source":"https://www.linuxfoundation.org/brand-guidelines","guidelines":"https://www.linuxfoundation.org/brand-guidelines","group":5,"jelly":"Sidebar"},
-"si_linuxmint":{"title":"Linux Mint","slug":"linuxmint","hex":"86BE43","source":"https://github.com/linuxmint/brand-logo/blob/540ac3b08e987866d77a340f557f994c988ac2ae/ring-mono-green.svg","group":4,"jelly":"Status"}
+"si_linuxmint":{"title":"Linux Mint","slug":"linuxmint","hex":"86BE43","source":"https://github.com/linuxmint/brand-logo/blob/540ac3b08e987866d77a340f557f994c988ac2ae/ring-mono-green.svg","group":4,"jelly":"Status"},
+"si_linuxprofessionalinstitute":{"title":"Linux Professional Institute","slug":"linuxprofessionalinstitute","hex":"FDC300","source":"https://lpi.org/logos","guidelines":"https://lpi.org/logos","group":3,"jelly":"Lightbulb"}
 }
