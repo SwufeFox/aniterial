@@ -1866,5 +1866,6 @@ const simpleIcons = {
 "si_matternet":{"title":"Matternet","slug":"matternet","hex":"261C29","source":"https://mttr.net","group":6,"jelly":"Model"},
 "si_mautic":{"title":"Mautic","slug":"mautic","hex":"4E5E9E","source":"https://www.mautic.org/about/logos-and-graphics","group":5,"jelly":"ArrowRight"},
 "si_max":{"title":"Max","slug":"max","hex":"525252","source":"https://cycling74.com","group":8,"jelly":"Group"},
-"si_maxplanckgesellschaft":{"title":"Max-Planck-Gesellschaft","slug":"maxplanckgesellschaft","hex":"006C66","source":"https://www.mpg.de","group":5,"jelly":"Medal"}
+"si_maxplanckgesellschaft":{"title":"Max-Planck-Gesellschaft","slug":"maxplanckgesellschaft","hex":"006C66","source":"https://www.mpg.de","group":5,"jelly":"Medal"},
+"si_maytag":{"title":"Maytag","slug":"maytag","hex":"002E5F","source":"https://www.maytagcommerciallaundry.com/mclstorefront/c/-/p/MYR40PD","group":5,"jelly":"Monitor"}
 }
