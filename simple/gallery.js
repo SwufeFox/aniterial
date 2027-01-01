@@ -1873,5 +1873,6 @@ const simpleIcons = {
 "si_mcafee":{"title":"McAfee","slug":"mcafee","hex":"C01818","source":"https://www.mcafee.com/enterprise/en-us/about/newsroom/product-images.html","group":1,"jelly":"Approval"},
 "si_mcdonalds":{"title":"McDonald's","slug":"mcdonalds","hex":"FBC817","source":"https://www.mcdonalds.com/gb/en-gb/newsroom.html","group":3,"jelly":"Home"},
 "si_mclaren":{"title":"McLaren","slug":"mclaren","hex":"FF0000","source":"https://cars.mclaren.com","group":1,"jelly":"Rocket"},
-"si_mdblist":{"title":"MDBList","slug":"mdblist","hex":"4284CA","source":"https://mdblist.com/static/safari-pinned-tab.svg","group":5,"jelly":"Monitor"}
+"si_mdblist":{"title":"MDBList","slug":"mdblist","hex":"4284CA","source":"https://mdblist.com/static/safari-pinned-tab.svg","group":5,"jelly":"Monitor"},
+"si_mdbook":{"title":"mdBook","slug":"mdbook","hex":"000000","source":"https://github.com/rust-lang/mdBook/blob/cdfa5ad9909e2cba8390688f3f0686fb70cb4bef/src/theme/favicon.svg","group":8,"jelly":"Knowledge"}
 }
