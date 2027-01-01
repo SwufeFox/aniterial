@@ -1849,5 +1849,6 @@ const simpleIcons = {
 "si_mariadbfoundation":{"title":"MariaDB Foundation","slug":"mariadbfoundation","hex":"1F305F","source":"https://mariadb.org","group":5,"jelly":"Globe"},
 "si_markdown":{"title":"Markdown","slug":"markdown","hex":"000000","source":"https://github.com/dcurtis/markdown-mark/tree/360a3657fef7f6ad0b303296a95ad52985caa0d3","guidelines":"https://github.com/dcurtis/markdown-mark","license":{"type":"CC0-1.0"},"group":8,"jelly":"Download"},
 "si_marko":{"title":"Marko","slug":"marko","hex":"CC0067","source":"https://github.com/marko-js/website/blob/c6f06d9dcda664895c4699023d30dfa54816f87b/public/assets/logomark-black.svg","group":7,"jelly":"Code"},
-"si_marriott":{"title":"Marriott","slug":"marriott","hex":"A70023","source":"https://marriott-hotels.marriott.com","group":1,"jelly":"Checkpoint"}
+"si_marriott":{"title":"Marriott","slug":"marriott","hex":"A70023","source":"https://marriott-hotels.marriott.com","group":1,"jelly":"Checkpoint"},
+"si_marvelapp":{"title":"MarvelApp","slug":"marvelapp","hex":"1FB6FF","source":"https://marvelapp.com","group":5,"jelly":"Edit"}
 }
