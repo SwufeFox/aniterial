@@ -1869,5 +1869,6 @@ const simpleIcons = {
 "si_maxplanckgesellschaft":{"title":"Max-Planck-Gesellschaft","slug":"maxplanckgesellschaft","hex":"006C66","source":"https://www.mpg.de","group":5,"jelly":"Medal"},
 "si_maytag":{"title":"Maytag","slug":"maytag","hex":"002E5F","source":"https://www.maytagcommerciallaundry.com/mclstorefront/c/-/p/MYR40PD","group":5,"jelly":"Monitor"},
 "si_mazda":{"title":"Mazda","slug":"mazda","hex":"101010","source":"https://www.mazda.com/en/about/profile/library/","group":8,"jelly":"Chevron"},
-"si_maze":{"title":"Maze","slug":"maze","hex":"000000","source":"https://mazedesign.notion.site/Press-Kit-421d405e76154662a547ce9ef2a3f018","group":8,"jelly":"Link"}
+"si_maze":{"title":"Maze","slug":"maze","hex":"000000","source":"https://mazedesign.notion.site/Press-Kit-421d405e76154662a547ce9ef2a3f018","group":8,"jelly":"Link"},
+"si_mcafee":{"title":"McAfee","slug":"mcafee","hex":"C01818","source":"https://www.mcafee.com/enterprise/en-us/about/newsroom/product-images.html","group":1,"jelly":"Approval"}
 }
