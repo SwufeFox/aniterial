@@ -1699,5 +1699,6 @@ const simpleIcons = {
 "si_launchpad":{"title":"Launchpad","slug":"launchpad","hex":"E95420","source":"https://launchpad.net","guidelines":"https://design.ubuntu.com/brand","group":2,"jelly":"Expand"},
 "si_lazarus":{"title":"Lazarus","slug":"lazarus","hex":"000000","source":"https://sourceforge.net/projects/lazarus/","group":8,"jelly":"Search"},
 "si_lazyvim":{"title":"LazyVim","slug":"lazyvim","hex":"2E7DE9","source":"https://github.com/LazyVim/lazyvim.github.io/blob/db7f1bd035de3f41a75a29f65f36819f6ac152af/static/img/icon.svg","group":5,"jelly":"Moon"},
-"si_lbry":{"title":"LBRY","slug":"lbry","hex":"2F9176","source":"https://lbry.com/press-kit","guidelines":"https://lbry.com/faq/acceptable-use-policy","group":4,"jelly":"Model"}
+"si_lbry":{"title":"LBRY","slug":"lbry","hex":"2F9176","source":"https://lbry.com/press-kit","guidelines":"https://lbry.com/faq/acceptable-use-policy","group":4,"jelly":"Model"},
+"si_leaderprice":{"title":"Leader Price","slug":"leaderprice","hex":"E50005","source":"https://www.leaderprice.fr","group":1,"jelly":"Tag"}
 }
