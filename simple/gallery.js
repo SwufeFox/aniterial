@@ -1753,5 +1753,6 @@ const simpleIcons = {
 "si_linktree":{"title":"Linktree","slug":"linktree","hex":"43E55E","source":"https://linktr.ee","group":4,"jelly":"Sprout"},
 "si_linkvertise":{"title":"Linkvertise","slug":"linkvertise","hex":"FF8114","source":"https://linkvertise.com/assets/img/linkvertise_logo_big.svg","group":2,"jelly":"Expand"},
 "si_linphone":{"title":"Linphone","slug":"linphone","hex":"FF5E00","source":"https://gitlab.linphone.org/BC/public/linphone-desktop/-/blob/90dff93a24cafb6a0144b345233ca53bf8c3d92e/Linphone/data/image/logo.svg","group":2,"jelly":"Repost"},
-"si_lintcode":{"title":"LintCode","slug":"lintcode","hex":"13B4FF","source":"https://www.lintcode.com","group":5,"jelly":"Code"}
+"si_lintcode":{"title":"LintCode","slug":"lintcode","hex":"13B4FF","source":"https://www.lintcode.com","group":5,"jelly":"Code"},
+"si_linux":{"title":"Linux","slug":"linux","hex":"FCC624","source":"https://www.linuxfoundation.org/the-linux-mark/","group":3,"jelly":"Terminal"}
 }

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_linux" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Linux terminal">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_linux_screen { transform-origin: 12px 12px }
+      .si_linux_prompt { transform-origin: 8px 11.3px; stroke-dasharray: 11 24 }
+      .si_linux_cursor { transform-origin: 12.1px 14.6px }
+      .si_linux_screen.si_linux_load, svg.si_linux:hover .si_linux_screen.si_linux_replay {
+        animation: si_linux_boot 800ms cubic-bezier(.32,0,.28,1);
+      }
+      .si_linux_prompt.si_linux_load, svg.si_linux:hover .si_linux_prompt.si_linux_replay {
+        animation: si_linux_type 800ms ease-in-out;
+      }
+      .si_linux_cursor.si_linux_load, svg.si_linux:hover .si_linux_cursor.si_linux_replay {
+        animation: si_linux_blink 800ms ease-in-out;
+      }
+      svg.si_linux:hover .si_linux_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_linux_boot {
+        0% { transform: translateY(.6px) scale(.78,.19) }
+        10% { transform: translateY(.6px) scale(1.045,.42) }
+        26% { transform: translateY(-.36px) scale(.976,1.105) }
+        41% { transform: translateY(.1px) scale(1.022,.953) }
+        57%, 100% { transform: none }
+      }
+      @keyframes si_linux_type {
+        0%, 17% { stroke-dashoffset: 12; opacity: 0; transform: translateX(-.8px) scale(.84,.9) }
+        21% { opacity: 1 }
+        46% { stroke-dashoffset: 0; transform: translateX(.39px) scale(1.07,1.035) }
+        55% { transform: translateX(-.1px) scale(.98,1) }
+        66%, 100% { stroke-dashoffset: 0; opacity: 1; transform: none }
+      }
+      @keyframes si_linux_blink {
+        0%, 46% { transform: scale(.12,.6); opacity: 0 }
+        54% { opacity: 1 }
+        64% { transform: scale(1.11,.91) }
+        73% { transform: none; opacity: 1 }
+        84% { transform: scale(1,.8); opacity: .23 }
+        100% { transform: none; opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_linux_screen si_linux_load">
+    <g class="si_linux_screen si_linux_replay">
+      <rect x="1.54" y="7.8" width="20.92" height="12.2" rx="4.6" fill="#309AFF"/>
+      <rect x="1.5" y="4" width="21" height="14.6" rx="4.6" fill="#4651A8"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_linux_prompt si_linux_load">
+          <g class="si_linux_prompt si_linux_replay">
+            <path d="M6.4 8 9.95 11.3 6.4 14.6" stroke="#FCC624" stroke-width="2.45"/>
+          </g>
+        </g>
+        <g class="si_linux_cursor si_linux_load">
+          <g class="si_linux_cursor si_linux_replay">
+            <path d="M13.3 14.6h4.35" stroke="white" stroke-width="2.35"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
