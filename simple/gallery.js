@@ -1709,5 +1709,6 @@ const simpleIcons = {
 "si_legacygames":{"title":"Legacy Games","slug":"legacygames","hex":"144B9E","source":"https://legacygames.com","group":5,"jelly":"Branch"},
 "si_leica":{"title":"Leica","slug":"leica","hex":"E20612","source":"https://leica-camera.com","guidelines":"https://leica-camera.com/en-US/legal-notices","group":1,"jelly":"Camera"},
 "si_lemmy":{"title":"Lemmy","slug":"lemmy","hex":"000000","source":"https://join-lemmy.org","license":{"type":"custom","url":"https://github.com/LemmyNet/lemmy/blob/main/LICENSE"},"group":8,"jelly":"Reply"},
-"si_lemonsqueezy":{"title":"Lemon Squeezy","slug":"lemonsqueezy","hex":"FFC233","source":"https://www.lemonsqueezy.com","group":3,"jelly":"Sun"}
+"si_lemonsqueezy":{"title":"Lemon Squeezy","slug":"lemonsqueezy","hex":"FFC233","source":"https://www.lemonsqueezy.com","group":3,"jelly":"Sun"},
+"si_lenovo":{"title":"Lenovo","slug":"lenovo","hex":"E2231A","source":"https://news.lenovo.com/press-kits/","group":1,"jelly":"Monitor"}
 }
