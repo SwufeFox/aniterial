@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_microbit" fill="#9373fa">
+  <style>
+    .si_microbit_rim { --si_microbit_motion:si_microbit_flex; transform-origin:12px 12px }
+    .si_microbit_tx { --si_microbit_motion:si_microbit_send; transform-origin:7.5px 12px }
+    .si_microbit_rx { --si_microbit_motion:si_microbit_receive; transform-origin:16.5px 12px }
+    .si_microbit_wave { --si_microbit_motion:si_microbit_transmit }
+    svg.si_microbit > g > g { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      svg.si_microbit > g, svg.si_microbit:hover > g > g {
+        animation:var(--si_microbit_motion) 800ms ease-in-out
+      }
+      svg.si_microbit:hover > g { transform:none!important; stroke-dashoffset:6!important }
+      @keyframes si_microbit_flex {
+        0%,94%,100% { transform:none }
+        16% { transform:translateX(-.2px) scale(.94,1.11) }
+        31% { transform:scale(1.035,.94) }
+        48% { transform:scale(.98,1.04) }
+        62% { transform:translateX(.27px) scale(1.05,.94) }
+        77% { transform:translateX(-.1px) scale(.976,1.05) }
+        87% { transform:scale(1.008,.99) }
+      }
+      @keyframes si_microbit_send {
+        0%,60%,100% { transform:none }
+        14% { transform:translateX(-.35px) scale(.82,1.42) }
+        24% { transform:translateX(.75px) scale(1.38,.79) }
+        37% { transform:translateX(-.18px) scale(.89,1.14) }
+        48% { transform:translateX(.09px) scale(1.05,.96) }
+      }
+      @keyframes si_microbit_transmit {
+        0%,17% { stroke-dashoffset:6; animation-timing-function:linear }
+        63%,100% { stroke-dashoffset:-13 }
+      }
+      @keyframes si_microbit_receive {
+        0%,45%,100% { transform:none }
+        54% { transform:translateX(.55px) scale(1.36,.84) }
+        64% { transform:translateX(.68px) scale(.85,1.43) }
+        78% { transform:translateX(-.28px) scale(1.17,.92) }
+        89% { transform:translateX(.11px) scale(.96,1.07) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_microbit_rim">
+    <g><rect x="2.7" y="7.2" width="18.6" height="9.6" rx="4.8" fill="none" stroke="#00cfa0" stroke-width="2.4"/></g>
+  </g>
+  <g class="si_microbit_wave" fill="none" stroke="#00cfa0" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5.6 25" stroke-dashoffset="6">
+    <g><path d="M7.5 12H10.5L11.45 10.65 12.55 13.35 13.5 12H16.5"/></g>
+  </g>
+  <g class="si_microbit_tx">
+    <g><circle cx="7.5" cy="12" r="1.35"/></g>
+  </g>
+  <g class="si_microbit_rx">
+    <g><circle cx="16.5" cy="12" r="1.35"/></g>
+  </g>
+</svg>
