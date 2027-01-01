@@ -1724,5 +1724,6 @@ const simpleIcons = {
 "si_lining":{"title":"Li-Ning","slug":"lining","hex":"C5242C","source":"https://www.lining.com","group":1,"jelly":"Checkpoint"},
 "si_liberadotchat":{"title":"Libera.Chat","slug":"liberadotchat","hex":"FF55DD","source":"https://libera.chat","group":7,"jelly":"Sparkles"},
 "si_liberapay":{"title":"Liberapay","slug":"liberapay","hex":"F6C915","source":"https://en.liberapay.com/about/logos","guidelines":"https://en.liberapay.com/about/logos","license":{"type":"CC0-1.0"},"group":3,"jelly":"Wallet"},
-"si_librariesdotio":{"title":"Libraries.io","slug":"librariesdotio","hex":"337AB7","source":"https://github.com/librariesio/libraries.io/blob/9ab0f659bb7fe137c15cf676612b6811f501a0bd/public/safari-pinned-tab.svg","group":5,"jelly":"Columns"}
+"si_librariesdotio":{"title":"Libraries.io","slug":"librariesdotio","hex":"337AB7","source":"https://github.com/librariesio/libraries.io/blob/9ab0f659bb7fe137c15cf676612b6811f501a0bd/public/safari-pinned-tab.svg","group":5,"jelly":"Columns"},
+"si_librarything":{"title":"LibraryThing","slug":"librarything","hex":"251A15","source":"https://twitter.com/LibraryThing/status/1054466649271656448","group":8,"jelly":"Knowledge"}
 }
