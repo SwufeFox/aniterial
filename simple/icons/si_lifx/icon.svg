@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_lifx" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="LIFX">
+  <style>
+    .si_lifx_flash {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_lifx_play, svg.si_lifx:hover .si_lifx_play > g {
+        transform-origin:var(--si_lifx_pivot,0 0);
+        animation:var(--si_lifx_effect) ease-in-out
+      }
+      svg.si_lifx:hover .si_lifx_play {
+        transform:none!important;
+        opacity:1!important;
+        fill:var(--si_lifx_ink,#6255ee)!important
+      }
+      svg.si_lifx:hover .si_lifx_flash > g {opacity:0}
+      @keyframes si_lifx_ping {
+        0%,72%,100% {transform:none}
+        14% {transform:translateY(.8px) scale(1.48,.82)}
+        29% {transform:translateY(.18px) scale(.88,1.33)}
+        45% {transform:translateY(.46px) scale(1.18,.94)}
+      }
+      @keyframes si_lifx_signal {
+        0%,8%,89%,100% {transform:none}
+        18% {transform:translateY(.4px) scale(.72,.83)}
+        36% {transform:translateY(-.42px) scale(1.45,1.14)}
+        53% {transform:translateY(.21px) scale(.92,.92)}
+        70% {transform:translateY(-.1px) scale(1.08,1.04)}
+      }
+      @keyframes si_lifx_lamp {
+        0%,11%,91%,100% {transform:none}
+        21% {transform:scale(1.1,.77)}
+        37% {transform:translateY(-1.17px) scale(1.14,1.24)}
+        55% {transform:translateY(.12px) scale(1.08,.92)}
+        71% {transform:translateY(-.23px) scale(.97,1.06)}
+      }
+      @keyframes si_lifx_light {
+        0%,19% {fill:#b4a7fc}
+        32% {fill:#41edf2}
+        44% {fill:#ff74bb}
+        59% {fill:#ffe45d}
+        79%,100% {fill:#ffc748}
+      }
+      @keyframes si_lifx_rays {
+        0%,27% {opacity:0;transform:scale(.85)}
+        36% {opacity:1;transform:scale(1)}
+        44% {opacity:1;transform:scale(1.04)}
+        60%,100% {opacity:0;transform:scale(1.05)}
+      }
+      @keyframes si_lifx_echo {
+        0%,100% {fill:#6255ee}
+        43% {fill:#168fef}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_lifx_play si_lifx_flash" style="--si_lifx_effect:si_lifx_rays .8s;--si_lifx_pivot:4.2px 9.5px">
+    <g>
+      <path d="M1.3 5.1 2 5.92M4.2 3.35V4.46M7.1 5.1 6.4 5.92" fill="none" stroke="#ff9228" stroke-linecap="round" stroke-width=".78"/>
+    </g>
+  </g>
+  <g class="si_lifx_play" style="--si_lifx_effect:si_lifx_lamp .8s;--si_lifx_pivot:4.2px 12.8px">
+    <g>
+      <path fill="#5943d8" d="M4.2 8a2.86 2.86 0 0 1 2.03 4.88q-.25.25-.54.06a2.63 2.63 0 0 0-2.98 0q-.29.19-.54-.06A2.86 2.86 0 0 1 4.2 8Z"/>
+      <g class="si_lifx_play" fill="#ffc748" style="--si_lifx_effect:si_lifx_light .8s;--si_lifx_ink:#ffc748">
+        <g>
+          <path d="M4.2 8.84a2.02 2.02 0 0 1 1.63 3.21 3.48 3.48 0 0 0-3.26 0A2.02 2.02 0 0 1 4.2 8.84Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_lifx_play" style="--si_lifx_effect:si_lifx_signal .8s;--si_lifx_pivot:4.2px 13.96px">
+    <g>
+      <path d="M3.13 14.22a1.66 1.66 0 0 1 2.14 0" stroke="#8960f7" stroke-width=".85" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <g class="si_lifx_play" style="--si_lifx_effect:si_lifx_ping .8s;--si_lifx_pivot:4.2px 15.58px">
+    <g>
+      <path fill="#8960f7" d="M3.64 15.33q.56-.31 1.12 0 .21.12.04.31l-.42.44q-.18.19-.36 0l-.42-.44q-.17-.19.04-.31Z"/>
+    </g>
+  </g>
+  <g fill="#6255ee">
+    <g class="si_lifx_play" style="--si_lifx_effect:si_lifx_echo .31s .33s">
+      <g>
+        <path d="M8.76 9.66q0-.38.38-.38h.63q.38 0 .38.38v3.69h1.07q.38 0 .38.38v.61q0 .38-.38.38H9.17q-.41 0-.41-.41Z"/>
+      </g>
+    </g>
+    <g class="si_lifx_play" style="--si_lifx_effect:si_lifx_echo .31s .41s">
+      <g>
+        <path d="M12.62 9.66q0-.38.38-.38h.63q.38 0 .38.38v4.68q0 .38-.38.38H13q-.38 0-.38-.38Z"/>
+      </g>
+    </g>
+    <g class="si_lifx_play" style="--si_lifx_effect:si_lifx_echo .31s .49s">
+      <g>
+        <path d="M15.03 9.69q0-.41.41-.41h3.57v1.36h-2.59v1.09h1.37q.36 0 .36.36v.57q0 .36-.36.36h-1.37v1.32q0 .38-.38.38h-.63q-.38 0-.38-.38Z"/>
+        <path d="M18.37 9.28h1.13q.29 0 .42.28l.51 1.14.53-1.14q.13-.28.43-.28h.89q.47 0 .24.42L21.17 12l1.34 2.29q.24.43-.23.43h-.9q-.3 0-.43-.28l-.52-1.14-.53 1.14q-.13.28-.42.28h-.9q-.47 0-.23-.43L19.67 12l-1.3-2.29Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
