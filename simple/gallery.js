@@ -1770,5 +1770,6 @@ const simpleIcons = {
 "si_litiengine":{"title":"LITIENGINE","slug":"litiengine","hex":"00A5BC","source":"https://litiengine.com","group":5,"jelly":"Workflow"},
 "si_livechat":{"title":"LiveChat","slug":"livechat","hex":"FF5100","source":"https://livechat.design","guidelines":"https://livechat.design","group":2,"jelly":"Reasoning"},
 "si_livejournal":{"title":"LiveJournal","slug":"livejournal","hex":"00B0EA","source":"https://www.livejournal.com","group":5,"jelly":"Edit"},
-"si_livekit":{"title":"LiveKit","slug":"livekit","hex":"FFFFFF","source":"https://livekit.io/brand","guidelines":"https://livekit.io/brand","group":8,"jelly":"Branch"}
+"si_livekit":{"title":"LiveKit","slug":"livekit","hex":"FFFFFF","source":"https://livekit.io/brand","guidelines":"https://livekit.io/brand","group":8,"jelly":"Branch"},
+"si_livewire":{"title":"Livewire","slug":"livewire","hex":"4E56A6","source":"https://laravel-livewire.com","group":5,"jelly":"Bolt"}
 }
