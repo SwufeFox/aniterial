@@ -1888,5 +1888,6 @@ const simpleIcons = {
 "si_meetup":{"title":"Meetup","slug":"meetup","hex":"ED1C40","source":"https://www.meetup.com/media/","group":1,"jelly":"Reasoning"},
 "si_mega":{"title":"MEGA","slug":"mega","hex":"D9272E","source":"https://mega.io/media","group":1,"jelly":"Mail"},
 "si_meilisearch":{"title":"Meilisearch","slug":"meilisearch","hex":"FF5CAA","source":"https://www.meilisearch.com","group":7,"jelly":"Search"},
-"si_meizu":{"title":"Meizu","slug":"meizu","hex":"FF4132","source":"https://commons.wikimedia.org/wiki/File:Meizu.svg","aliases":{"loc":{"zh-CN":"魅族"}},"group":1,"jelly":"Smartphone"}
+"si_meizu":{"title":"Meizu","slug":"meizu","hex":"FF4132","source":"https://commons.wikimedia.org/wiki/File:Meizu.svg","aliases":{"loc":{"zh-CN":"魅族"}},"group":1,"jelly":"Smartphone"},
+"si_mendeley":{"title":"Mendeley","slug":"mendeley","hex":"9D1620","source":"https://www.mendeley.com","group":1,"jelly":"Group"}
 }
