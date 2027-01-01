@@ -1807,5 +1807,6 @@ const simpleIcons = {
 "si_lumen":{"title":"Lumen","slug":"lumen","hex":"E74430","source":"https://lumen.laravel.com","group":1,"jelly":"Lightbulb"},
 "si_lunacy":{"title":"Lunacy","slug":"lunacy","hex":"179DE3","source":"https://icons8.com/lunacy","group":5,"jelly":"Sparkles"},
 "si_luogu":{"title":"Luogu","slug":"luogu","hex":"5B9BD5","source":"https://fecdn.luogu.com.cn/columba/static.325908fec383795b.logo-single-color.svg","group":5,"jelly":"Code"},
-"si_lutris":{"title":"Lutris","slug":"lutris","hex":"FF9900","source":"https://github.com/lutris/lutris/blob/f62feaef063868cb39afddefbb9ba7a5928bd978/share/icons/hicolor/scalable/apps/lutris.svg","group":2,"jelly":"Restore"}
+"si_lutris":{"title":"Lutris","slug":"lutris","hex":"FF9900","source":"https://github.com/lutris/lutris/blob/f62feaef063868cb39afddefbb9ba7a5928bd978/share/icons/hicolor/scalable/apps/lutris.svg","group":2,"jelly":"Restore"},
+"si_lvgl":{"title":"LVGL","slug":"lvgl","hex":"343839","source":"https://lvgl.io/safari-pinned-tab.svg","aliases":{"aka":["Light and Versatile Graphics Library"]},"group":8,"jelly":"Workspace"}
 }
