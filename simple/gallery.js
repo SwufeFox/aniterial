@@ -1748,5 +1748,6 @@ const simpleIcons = {
 "si_lineageos":{"title":"LineageOS","slug":"lineageos","hex":"167C80","source":"https://www.lineageos.org","guidelines":"https://docs.google.com/presentation/d/1VmxFrVqkjtNMjZbAcrC4egp8C_So7gjJR3KuxdJfJDo/edit?usp=sharing","group":5,"jelly":"Workflow"},
 "si_linear":{"title":"Linear","slug":"linear","hex":"5E6AD2","source":"https://linear.app","group":5,"jelly":"Filter"},
 "si_linkerd":{"title":"Linkerd","slug":"linkerd","hex":"2BEDA7","source":"https://cncf-branding.netlify.app/projects/linkerd/","group":4,"jelly":"Model"},
-"si_linkfire":{"title":"Linkfire","slug":"linkfire","hex":"FF3850","source":"https://www.linkfire.com","group":1,"jelly":"Link"}
+"si_linkfire":{"title":"Linkfire","slug":"linkfire","hex":"FF3850","source":"https://www.linkfire.com","group":1,"jelly":"Link"},
+"si_linksys":{"title":"Linksys","slug":"linksys","hex":"000000","source":"https://www.linksys.com","group":8,"jelly":"Columns"}
 }

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_linksys" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_linksys_outer, svg.si_linksys:hover .si_linksys_outer > g {
+        transform-origin: 3.75px 20.25px;
+        animation: si_linksys_send 800ms ease-in-out;
+      }
+      .si_linksys_inner, svg.si_linksys:hover .si_linksys_inner > g {
+        transform-origin: 10px 14px;
+        animation: si_linksys_relay 800ms ease-in-out;
+      }
+      .si_linksys_dot, svg.si_linksys:hover .si_linksys_dot > g {
+        transform-origin: 19px 4.95px;
+        animation: si_linksys_receive 800ms ease-in-out;
+      }
+      .si_linksys_signal, svg.si_linksys:hover .si_linksys_signal > path {
+        animation: si_linksys_travel 340ms linear backwards;
+      }
+      .si_linksys_inner .si_linksys_signal, svg.si_linksys:hover .si_linksys_inner .si_linksys_signal > path {
+        animation-delay: 170ms;
+      }
+      svg.si_linksys:hover .si_linksys_auto { transform: none !important }
+      @keyframes si_linksys_send {
+        0%, 73%, 100% { transform: none }
+        13% { transform: translate(-.42px,.42px) scale(.77,.81) }
+        29% { transform: scale(1.05) }
+        43% { transform: scale(.94,.96) }
+        58% { transform: scale(1.018,1.012) }
+      }
+      @keyframes si_linksys_relay {
+        0%, 15%, 87%, 100% { transform: none }
+        29% { transform: translate(-.36px,.36px) scale(.76,.72) }
+        45% { transform: scale(1.075) }
+        59% { transform: scale(.93,.91) }
+        73% { transform: scale(1.02,1.028) }
+      }
+      @keyframes si_linksys_travel {
+        from { stroke-dashoffset: 12 }
+        to { stroke-dashoffset: -36 }
+      }
+      @keyframes si_linksys_receive {
+        0%, 35%, 100% { transform: none; fill: #08a9ee }
+        49% { transform: translate(-1.12px,1.8px) scale(1.1,.7) }
+        63% { transform: translate(.21px,-.25px) scale(1.13,1.2); fill: #34cffb }
+        76% { transform: translate(-.22px,.44px) scale(.95,.88) }
+        88% { transform: translate(.06px,-.09px) scale(1.02,1.045) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="4.2" stroke-linecap="round">
+    <g class="si_linksys_auto si_linksys_outer">
+      <g>
+        <path stroke="#4956f5" d="M3.75 3.75V16.85a3.4 3.4 0 0 0 3.4 3.4h13.1"/>
+        <g class="si_linksys_signal" stroke="#35bdf8" stroke-dasharray="7.5 50" stroke-dashoffset="12">
+          <path d="M3.75 3.75V16.85a3.4 3.4 0 0 0 3.4 3.4h13.1"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_linksys_auto si_linksys_inner">
+      <g>
+        <path stroke="#9475fa" d="M10 3.75V10.9A3.1 3.1 0 0 0 13.1 14H20.25"/>
+        <g class="si_linksys_signal" stroke="#35bdf8" stroke-dasharray="7.5 50" stroke-dashoffset="12">
+          <path d="M10 3.75V10.9A3.1 3.1 0 0 0 13.1 14H20.25"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_linksys_auto si_linksys_dot" fill="#08a9ee">
+    <g><circle cx="19" cy="4.95" r="3.3"/></g>
+  </g>
+</svg>
