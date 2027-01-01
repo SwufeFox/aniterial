@@ -1780,5 +1780,6 @@ const simpleIcons = {
 "si_localsend":{"title":"LocalSend","slug":"localsend","hex":"008080","source":"https://github.com/localsend/localsend/blob/f57cae55616e6d2f0ab20cad41e0697cba7885e5/app/assets/img/logo-512.png","group":5,"jelly":"Send"},
 "si_localxpose":{"title":"LocalXpose","slug":"localxpose","hex":"6023C0","source":"https://localxpose.io","group":6,"jelly":"Workflow"},
 "si_locust":{"title":"Locust","slug":"locust","hex":"B8EE4B","source":"https://github.com/locustio/locust/blob/2c8f587a60a0c5b0bb27ee395b0d1ca5149ca6f2/locust/webui/src/assets/Logo.tsx","group":4,"jelly":"Activity"},
-"si_lodash":{"title":"Lodash","slug":"lodash","hex":"3492FF","source":"https://github.com/lodash/lodash.com/blob/c8d41c62b446f08905fd94802db4da8da05d3e92/assets/img/lodash.svg","group":5,"jelly":"Terminal"}
+"si_lodash":{"title":"Lodash","slug":"lodash","hex":"3492FF","source":"https://github.com/lodash/lodash.com/blob/c8d41c62b446f08905fd94802db4da8da05d3e92/assets/img/lodash.svg","group":5,"jelly":"Terminal"},
+"si_logmein":{"title":"LogMeIn","slug":"logmein","hex":"45B6F2","source":"https://www.logmein.com/legal/trademark","guidelines":"https://www.logmein.com/legal/trademark","group":5,"jelly":"Enter"}
 }

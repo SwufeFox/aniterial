@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_logmein" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="LogMeIn">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_logmein_disc, .si_logmein_edge { transform-origin: 12px 12px }
+      .si_logmein_cursor { transform-origin: 7.14px 12px }
+      .si_logmein_stem { transform-origin: 11.55px 18px }
+      .si_logmein_arch { transform-origin: 11.55px 10.2px }
+      .si_logmein_disc.si_logmein_load, svg.si_logmein:hover .si_logmein_disc.si_logmein_play { animation: si_logmein_land 750ms ease-in-out }
+      .si_logmein_edge.si_logmein_load, svg.si_logmein:hover .si_logmein_edge.si_logmein_play { animation: si_logmein_roll 800ms ease-in-out }
+      .si_logmein_cursor.si_logmein_load, svg.si_logmein:hover .si_logmein_cursor.si_logmein_play { animation: si_logmein_type 800ms ease-in-out }
+      .si_logmein_stem.si_logmein_load, svg.si_logmein:hover .si_logmein_stem.si_logmein_play { animation: si_logmein_rise 800ms ease-in-out }
+      .si_logmein_arch.si_logmein_load, svg.si_logmein:hover .si_logmein_arch.si_logmein_play { animation: si_logmein_write 800ms linear }
+      svg.si_logmein:hover .si_logmein_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_logmein_type {
+        0% { transform: translateX(4.86px) scale(.43,.72) }
+        10% { transform: translateX(4.86px) scale(.43,1.02) }
+        15% { transform: translateX(4.86px) scale(.48,.94) }
+        29% { transform: translateX(-.29px) scale(1.05,1.04) }
+        37% { transform: scale(.98,.97) }
+        45%,100% { transform: none }
+      }
+      @keyframes si_logmein_rise {
+        0%,29% { opacity: 0; transform: scale(1,.08) }
+        32% { opacity: 1; transform: scale(1,.22) }
+        44% { transform: scale(1,1.06) }
+        51% { transform: scale(1,.98) }
+        57%,100% { transform: none }
+      }
+      @keyframes si_logmein_write {
+        0%,42% { opacity: 0; stroke-dashoffset: 14 }
+        45% { opacity: 1; stroke-dashoffset: 13 }
+        56% { stroke-dashoffset: 7.4 }
+        68% { stroke-dashoffset: 0; transform: scaleY(1.055) }
+        76% { transform: scaleY(.97) }
+        84%,100% { transform: none; stroke-dashoffset: 0 }
+      }
+      @keyframes si_logmein_land {
+        0% { transform: scale(.93,.93) }
+        14% { transform: scale(.98,1.045) }
+        31% { transform: scale(1.045,.96) }
+        49% { transform: scale(1) }
+        72% { transform: translateY(.25px) scale(1.055,.935) }
+        86% { transform: translateY(-.1px) scale(.985,1.02) }
+        100% { transform: none }
+      }
+      @keyframes si_logmein_roll {
+        0% { transform: rotate(-19deg) }
+        37% { transform: rotate(8deg) }
+        66% { transform: rotate(-6deg) }
+        83% { transform: rotate(2.5deg) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_logmein_disc si_logmein_load">
+    <g class="si_logmein_disc si_logmein_play">
+      <circle cx="12" cy="12" r="10.5" fill="#38B2F2"/>
+      <g class="si_logmein_edge si_logmein_load">
+        <g class="si_logmein_edge si_logmein_play">
+          <path fill="#0796E1" d="M22.5 12A10.5 10.5 0 0 1 12 22.5C16.96 21.31 21.31 16.96 22.5 12Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.6">
+    <g class="si_logmein_cursor si_logmein_load">
+      <g class="si_logmein_cursor si_logmein_play">
+        <path stroke-width="2.8" d="M7.14 7.4V16.6"/>
+      </g>
+    </g>
+    <g class="si_logmein_stem si_logmein_load">
+      <g class="si_logmein_stem si_logmein_play">
+        <path d="M11.55 16.7V10.45"/>
+      </g>
+    </g>
+    <g class="si_logmein_arch si_logmein_load" stroke-dasharray="14 28">
+      <g class="si_logmein_arch si_logmein_play">
+        <path d="M11.59 13.2C11.71 11.39 12.87 10.2 14.59 10.2C16.3 10.2 17.22 11.36 17.22 13.19V16.7"/>
+      </g>
+    </g>
+  </g>
+</svg>
