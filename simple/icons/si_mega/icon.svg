@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_mega">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mega_disc, .si_mega_mark { transform-origin: 12px 12px }
+      .si_mega_rim { transform-origin: 12px 21.6px }
+      .si_mega_play.si_mega_mark, svg.si_mega:hover .si_mega_repeat.si_mega_mark {
+        animation: si_mega_land 800ms ease-in-out;
+      }
+      .si_mega_play.si_mega_disc, svg.si_mega:hover .si_mega_repeat.si_mega_disc {
+        animation: si_mega_catch 760ms ease-in-out;
+      }
+      .si_mega_play.si_mega_rim, svg.si_mega:hover .si_mega_repeat.si_mega_rim {
+        animation: si_mega_flex 800ms ease-in-out;
+      }
+      svg.si_mega:hover .si_mega_play { transform: none !important }
+      @keyframes si_mega_land {
+        0%   { transform: translateY(-2.1px) rotate(-9deg) scale(.64,.72) }
+        10%  { transform: translateY(-3.15px) rotate(-5deg) scale(.8,.86); animation-timing-function: ease-in }
+        26%  { transform: translateY(.5px) rotate(0deg) scale(.93,1.1); animation-timing-function: ease-out }
+        35%  { transform: translateY(1.5px) rotate(0deg) scale(1.12,.71) }
+        52%  { transform: translateY(-1px) rotate(2deg) scale(.96,1.08) }
+        68%  { transform: translateY(.38px) rotate(-1deg) scale(1.035,.95) }
+        82%  { transform: translateY(-.14px) rotate(0deg) scale(.99,1.02) }
+        96%, 100% { transform: none }
+      }
+      @keyframes si_mega_catch {
+        0%, 25% { transform: none }
+        39% { transform: translateY(1.05px) scale(1.077,.866) }
+        57% { transform: translateY(-.28px) scale(.955,1.052) }
+        73% { transform: translateY(.22px) scale(1.022,.974) }
+        87% { transform: translateY(-.05px) scale(.994,1.009) }
+        100% { transform: none }
+      }
+      @keyframes si_mega_flex {
+        0%, 27% { transform: none }
+        41% { transform: scale(.82,.61) }
+        58% { transform: scale(1.025,1.16) }
+        74% { transform: scale(.96,.91) }
+        88% { transform: scale(1,1.035) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mega_play si_mega_disc">
+    <g class="si_mega_repeat si_mega_disc">
+      <circle cx="12" cy="12" r="10.4" fill="#ed1c32"/>
+      <g class="si_mega_play si_mega_rim">
+        <g class="si_mega_repeat si_mega_rim">
+          <path fill="#bf0d25" d="M4.4 17.1C8.15 21.68 15.85 21.68 19.6 17.1C16.4 23.12 7.6 23.12 4.4 17.1Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_mega_play si_mega_mark">
+    <g class="si_mega_repeat si_mega_mark">
+      <path fill="#fff" d="M6.3 8.48Q6.3 7.85 6.93 7.85H7.82Q8.23 7.85 8.52 8.14L11.87 11.49Q12 11.62 12.13 11.49L15.48 8.14Q15.77 7.85 16.18 7.85H17.07Q17.7 7.85 17.7 8.48V15.47Q17.7 16.1 17.07 16.1H16.03Q15.4 16.1 15.4 15.47V11.48L12.46 14.42Q12 14.88 11.54 14.42L8.6 11.48V15.47Q8.6 16.1 7.97 16.1H6.93Q6.3 16.1 6.3 15.47Z"/>
+    </g>
+  </g>
+</svg>
