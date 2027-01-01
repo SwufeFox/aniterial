@@ -1892,5 +1892,6 @@ const simpleIcons = {
 "si_mendeley":{"title":"Mendeley","slug":"mendeley","hex":"9D1620","source":"https://www.mendeley.com","group":1,"jelly":"Group"},
 "si_mentorcruise":{"title":"MentorCruise","slug":"mentorcruise","hex":"172E59","source":"https://mentorcruise.com","group":5,"jelly":"Share"},
 "si_mercadopago":{"title":"Mercado Pago","slug":"mercadopago","hex":"00B1EA","source":"https://www.mercadopago.com","group":5,"jelly":"Assign"},
-"si_merck":{"title":"Merck","slug":"merck","hex":"007A73","source":"https://www.merck.com","group":5,"jelly":"Group"}
+"si_merck":{"title":"Merck","slug":"merck","hex":"007A73","source":"https://www.merck.com","group":5,"jelly":"Group"},
+"si_mercurial":{"title":"Mercurial","slug":"mercurial","hex":"999999","source":"https://www.mercurial-scm.org/hg-logo/","guidelines":"https://www.mercurial-scm.org/hg-logo/","license":{"type":"GPL-2.0-or-later"},"group":8,"jelly":"Context"}
 }
