@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mamp" width="128" height="128" viewBox="0 0 24 24" fill="#1285f6" color="#72f6ff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mamp_tx, .si_mamp_tx > g { transform-origin: 5px 18.5px }
+      .si_mamp_rx, .si_mamp_rx > g { transform-origin: 19px 18.5px }
+      .si_mamp_arch, .si_mamp_arch > g { transform-origin: 12px 18.5px }
+      .si_mamp_tx, svg.si_mamp:hover .si_mamp_tx > g { animation: si_mamp_send .8s ease-in-out }
+      .si_mamp_rx, svg.si_mamp:hover .si_mamp_rx > g { animation: si_mamp_receive .8s ease-in-out }
+      .si_mamp_arch, svg.si_mamp:hover .si_mamp_arch > g { animation: si_mamp_flex .8s ease-in-out }
+      .si_mamp_packet, svg.si_mamp:hover .si_mamp_packet > g { animation: si_mamp_transmit .8s linear }
+      svg.si_mamp:hover .si_mamp_auto { transform: none !important; color: #72f6ff !important }
+      svg.si_mamp:hover .si_mamp_packet { stroke-dashoffset: 16 !important }
+      @keyframes si_mamp_send {
+        0%, 39%, 100% { transform: scale(1); color: #72f6ff }
+        10% { transform: scale(1.16,.78); color: white }
+        18% { transform: scale(.91,1.19); color: white }
+        29% { transform: scale(1.05,.94); color: #72f6ff }
+      }
+      @keyframes si_mamp_flex {
+        0%, 94%, 100% { transform: scaleY(1) }
+        14% { transform: scaleY(.86) }
+        41% { transform: scaleY(1.075) }
+        66% { transform: scaleY(.93) }
+        82% { transform: scaleY(1.025) }
+      }
+      @keyframes si_mamp_transmit {
+        0%, 10% { stroke-dashoffset: 16 }
+        73%, 100% { stroke-dashoffset: -106 }
+      }
+      @keyframes si_mamp_receive {
+        0%, 58%, 100% { transform: scale(1); color: #72f6ff }
+        67% { transform: scale(1.17,.8); color: white }
+        76% { transform: scale(.94,1.24); color: white }
+        87% { transform: scale(1.07,.94); color: #72f6ff }
+        95% { transform: scale(.98,1.025) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mamp_auto si_mamp_tx">
+    <g><rect x="1.65" y="15.4" width="6.7" height="6.2" rx="1.9"/></g>
+  </g>
+  <g class="si_mamp_auto si_mamp_rx">
+    <g><rect x="15.65" y="15.4" width="6.7" height="6.2" rx="1.9"/></g>
+  </g>
+  <g class="si_mamp_auto si_mamp_arch" fill="none">
+    <g>
+      <path d="M5 18.5v-7a7 7 0 0 1 14 0v7" stroke="#1285f6" stroke-width="4.5"/>
+      <path d="M5 18.5v-7a7 7 0 0 1 14 0v7" stroke="#72f6ff" stroke-width="1.5"/>
+      <g class="si_mamp_packet" stroke-dashoffset="16">
+        <g>
+          <path d="M5 18.5v-7a7 7 0 0 1 14 0v7" pathLength="100" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 130"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_mamp_auto si_mamp_tx">
+    <g><circle cx="5" cy="18.5" r="1.55" fill="currentColor"/></g>
+  </g>
+  <g class="si_mamp_auto si_mamp_rx">
+    <g><circle cx="19" cy="18.5" r="1.55" fill="currentColor"/></g>
+  </g>
+</svg>
