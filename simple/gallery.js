@@ -1893,5 +1893,6 @@ const simpleIcons = {
 "si_mentorcruise":{"title":"MentorCruise","slug":"mentorcruise","hex":"172E59","source":"https://mentorcruise.com","group":5,"jelly":"Share"},
 "si_mercadopago":{"title":"Mercado Pago","slug":"mercadopago","hex":"00B1EA","source":"https://www.mercadopago.com","group":5,"jelly":"Assign"},
 "si_merck":{"title":"Merck","slug":"merck","hex":"007A73","source":"https://www.merck.com","group":5,"jelly":"Group"},
-"si_mercurial":{"title":"Mercurial","slug":"mercurial","hex":"999999","source":"https://www.mercurial-scm.org/hg-logo/","guidelines":"https://www.mercurial-scm.org/hg-logo/","license":{"type":"GPL-2.0-or-later"},"group":8,"jelly":"Context"}
+"si_mercurial":{"title":"Mercurial","slug":"mercurial","hex":"999999","source":"https://www.mercurial-scm.org/hg-logo/","guidelines":"https://www.mercurial-scm.org/hg-logo/","license":{"type":"GPL-2.0-or-later"},"group":8,"jelly":"Context"},
+"si_mermaid":{"title":"Mermaid","slug":"mermaid","hex":"FF3670","source":"https://github.com/mermaid-js/mermaid/blob/f5bd1e08098fa688ef889e73c8b06696e75e62d8/docs/public/mermaid-logo.svg","group":1,"jelly":"Branch"}
 }

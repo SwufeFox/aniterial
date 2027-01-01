@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mermaid" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mermaid_body, .si_mermaid_left, .si_mermaid_right, .si_mermaid_fold {
+        transform-origin: 12px 20.5px;
+      }
+      .si_mermaid_body.si_mermaid_load, svg.si_mermaid:hover .si_mermaid_body.si_mermaid_replay {
+        animation: si_mermaid_rise 760ms ease-in-out;
+      }
+      .si_mermaid_left.si_mermaid_load, svg.si_mermaid:hover .si_mermaid_left.si_mermaid_replay {
+        animation: si_mermaid_fanLeft 740ms ease-in-out;
+      }
+      .si_mermaid_right.si_mermaid_load, svg.si_mermaid:hover .si_mermaid_right.si_mermaid_replay {
+        animation: si_mermaid_fanRight 780ms ease-in-out;
+      }
+      .si_mermaid_fold.si_mermaid_load, svg.si_mermaid:hover .si_mermaid_fold.si_mermaid_replay {
+        animation: si_mermaid_wave 800ms ease-in-out;
+      }
+      svg.si_mermaid:hover .si_mermaid_load { transform: none !important }
+      @keyframes si_mermaid_rise {
+        0% { transform: scale(.78,.82) }
+        15% { transform: scale(.84,.65) }
+        40% { transform: scale(.945,1.125) }
+        64% { transform: scale(1.012,.946) }
+        83% { transform: scale(.992,1.018) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_mermaid_fanLeft {
+        0% { transform: skewX(-9deg) }
+        18% { transform: skewX(-12deg) }
+        47% { transform: skewX(2.55deg) }
+        69% { transform: skewX(-2.5deg) }
+        86% { transform: skewX(.68deg) }
+        100% { transform: skewX(0deg) }
+      }
+      @keyframes si_mermaid_fanRight {
+        0% { transform: skewX(9deg) }
+        23% { transform: skewX(12deg) }
+        55% { transform: skewX(-2.55deg) }
+        74% { transform: skewX(2.25deg) }
+        89% { transform: skewX(-.55deg) }
+        100% { transform: skewX(0deg) }
+      }
+      @keyframes si_mermaid_wave {
+        0%, 20% { transform: translateX(-2.65px) }
+        41% { transform: translateX(-1.7px) }
+        61% { transform: translateX(.62px) }
+        81% { transform: translateX(-.23px) }
+        100% { transform: translateX(0) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_mermaid_fluke">
+      <path d="M13 20.5H9.65Q8.75 20.5 8.75 19.6V17.4C8.75 15.38 7.86 13.79 6.22 12.62C3.48 10.67 1.77 7.76 1.65 4.52Q1.61 3.39 2.76 3.46C6.95 3.72 10.5 6.21 12 10.36C12.8 12.58 13 14.28 13 17.4Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mermaid_body si_mermaid_load" fill="#ff3e70">
+    <g class="si_mermaid_body si_mermaid_replay">
+      <g class="si_mermaid_right si_mermaid_load">
+        <g class="si_mermaid_right si_mermaid_replay">
+          <path d="M11 20.5H14.35Q15.25 20.5 15.25 19.6V17.4C15.25 15.38 16.14 13.79 17.78 12.62C20.52 10.67 22.23 7.76 22.35 4.52Q22.39 3.39 21.24 3.46C17.05 3.72 13.5 6.21 12 10.36C11.2 12.58 11 14.28 11 17.4Z"/>
+        </g>
+      </g>
+      <g class="si_mermaid_left si_mermaid_load">
+        <g class="si_mermaid_left si_mermaid_replay">
+          <g clip-path="url(#si_mermaid_fluke)">
+            <path d="M1.5 3.3H13.2V20.7H1.5Z"/>
+            <g class="si_mermaid_fold si_mermaid_load">
+              <g class="si_mermaid_fold si_mermaid_replay">
+                <path fill="#d91c59" d="M1 2.5H1.58C2.48 6.23 5.37 8.23 8.06 9.36C10.68 10.46 12 12.6 12 14.77C12 17.67 9.52 19.04 9.52 21.2H1Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
