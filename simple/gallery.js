@@ -1880,5 +1880,6 @@ const simpleIcons = {
 "si_mealie":{"title":"Mealie","slug":"mealie","hex":"E58325","source":"https://github.com/mealie-recipes/mealie.io/blob/5519cac801c116a5688c63d8126c3bf1ce568c58/components/App/Toolbar.vue","group":2,"jelly":"Tools"},
 "si_mediafire":{"title":"MediaFire","slug":"mediafire","hex":"1299F3","source":"https://www.mediafire.com/developers/brand_assets/mediafire_brand_assets/","guidelines":"https://www.mediafire.com/developers/brand_assets/mediafire_brand_assets/","group":5,"jelly":"Flame"},
 "si_mediamarkt":{"title":"MediaMarkt","slug":"mediamarkt","hex":"DF0000","source":"https://www.mediamarkt.de","group":1,"jelly":"Retry"},
-"si_mediapipe":{"title":"MediaPipe","slug":"mediapipe","hex":"0097A7","source":"https://developers.google.com/static/mediapipe/images/mediapipe_icon.svg","group":5,"jelly":"Voice"}
+"si_mediapipe":{"title":"MediaPipe","slug":"mediapipe","hex":"0097A7","source":"https://developers.google.com/static/mediapipe/images/mediapipe_icon.svg","group":5,"jelly":"Voice"},
+"si_mediatek":{"title":"MediaTek","slug":"mediatek","hex":"EC9430","source":"https://corp.mediatek.com/news-events/press-library","group":2,"jelly":"Memory"}
 }
