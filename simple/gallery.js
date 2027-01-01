@@ -1902,5 +1902,6 @@ const simpleIcons = {
 "si_metacritic":{"title":"Metacritic","slug":"metacritic","hex":"000000","source":"https://www.metacritic.com","guidelines":"https://developer.iva-api.com/docs/v2/metacritic-brand-guidelines","group":8,"jelly":"Status"},
 "si_metafilter":{"title":"MetaFilter","slug":"metafilter","hex":"065A8F","source":"https://www.metafilter.com","group":5,"jelly":"Filter"},
 "si_metager":{"title":"MetaGer","slug":"metager","hex":"F47216","source":"https://metager.de","group":2,"jelly":"Search"},
-"si_metasploit":{"title":"Metasploit","slug":"metasploit","hex":"2596CD","source":"https://github.com/rapid7/metasploit-framework/blob/f8bd7dfd834354c9a2e2c03e1d9f5d53f8881954/docs/assets/images/favicon.png","group":5,"jelly":"Approval"}
+"si_metasploit":{"title":"Metasploit","slug":"metasploit","hex":"2596CD","source":"https://github.com/rapid7/metasploit-framework/blob/f8bd7dfd834354c9a2e2c03e1d9f5d53f8881954/docs/assets/images/favicon.png","group":5,"jelly":"Approval"},
+"si_meteor":{"title":"Meteor","slug":"meteor","hex":"DE4F4F","source":"https://meteor.com/brand-assets","group":1,"jelly":"Rocket"}
 }
