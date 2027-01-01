@@ -1804,5 +1804,6 @@ const simpleIcons = {
 "si_lucide":{"title":"Lucide","slug":"lucide","hex":"F56565","source":"https://lucide.dev","group":1,"jelly":"Context"},
 "si_ludwig":{"title":"Ludwig","slug":"ludwig","hex":"FFFFFF","source":"https://github.com/ludwig-ai/ludwig-docs/blob/8d8abb2117a93af2622a6545943c773b27153e1b/docs/images/ludwig_icon.svg","group":8,"jelly":"Sidebar"},
 "si_lufthansa":{"title":"Lufthansa","slug":"lufthansa","hex":"05164D","source":"https://www.lufthansa.com","group":5,"jelly":"Share"},
-"si_lumen":{"title":"Lumen","slug":"lumen","hex":"E74430","source":"https://lumen.laravel.com","group":1,"jelly":"Lightbulb"}
+"si_lumen":{"title":"Lumen","slug":"lumen","hex":"E74430","source":"https://lumen.laravel.com","group":1,"jelly":"Lightbulb"},
+"si_lunacy":{"title":"Lunacy","slug":"lunacy","hex":"179DE3","source":"https://icons8.com/lunacy","group":5,"jelly":"Sparkles"}
 }
