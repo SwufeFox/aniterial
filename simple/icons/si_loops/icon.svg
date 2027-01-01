@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_loops">
+  <title>Loops</title>
+  <style>
+    @keyframes si_loops_thread {
+      0%   { transform: translate(-3.8px,-1.9px) scale(.61,.65); animation-timing-function: cubic-bezier(.4,0,.68,.54) }
+      21%  { transform: translate(-1.8px,-1.25px) scale(.85,.79); animation-timing-function: cubic-bezier(.22,.4,.52,1) }
+      41%  { transform: translate(.2px,.52px) scale(.85,1.14) }
+      63%  { transform: translate(-.56px,-.28px) scale(1.02,.93) }
+      81%  { transform: translate(.08px,.1px) scale(.97,1.035) }
+      100% { transform: none }
+    }
+    @keyframes si_loops_catch {
+      0%,5% { transform: translate(3.8px,1.9px) scale(.61,.65); animation-timing-function: cubic-bezier(.4,0,.68,.54) }
+      23%   { transform: translate(1.8px,1.25px) scale(.85,.79); animation-timing-function: cubic-bezier(.22,.4,.52,1) }
+      42%   { transform: translate(-.2px,-.52px) scale(.85,1.14) }
+      63%   { transform: translate(.56px,.28px) scale(1.02,.93) }
+      81%   { transform: translate(-.08px,-.1px) scale(.97,1.035) }
+      100%  { transform: none }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_loops_left, .si_loops_left > g { transform-origin: 10px 12px }
+      .si_loops_right, .si_loops_right > g { transform-origin: 14px 12px }
+      .si_loops_left, svg.si_loops:hover .si_loops_left > g { animation: si_loops_thread .75s ease-in-out }
+      .si_loops_right, svg.si_loops:hover .si_loops_right > g { animation: si_loops_catch .8s ease-in-out }
+      svg.si_loops:hover .si_loops_left, svg.si_loops:hover .si_loops_right { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#ff991c" stroke-width="2.6" stroke-linecap="round">
+    <g class="si_loops_right">
+      <g><path d="M6.8 12a7.2 7.2 0 0 1 14.4 0"/></g>
+    </g>
+    <g class="si_loops_left">
+      <g><circle cx="10" cy="12" r="7.2" stroke="#fc5200"/></g>
+    </g>
+    <g class="si_loops_right">
+      <g><path d="M6.8 12a7.2 7.2 0 0 0 14.4 0"/></g>
+    </g>
+  </g>
+</svg>
