@@ -1735,5 +1735,6 @@ const simpleIcons = {
 "si_libreofficewriter":{"title":"LibreOffice Writer","slug":"libreofficewriter","hex":"083FA6","source":"https://github.com/LibreOffice/help/blob/02faeab6e7b014ca97a8c452e829af4522dadfc8/source/media/navigation/libo-writer.svg","guidelines":"https://wiki.documentfoundation.org/Design/Branding","license":{"type":"MPL-2.0"},"group":5,"jelly":"Billing"},
 "si_libretranslate":{"title":"LibreTranslate","slug":"libretranslate","hex":"1565C0","source":"https://libretranslate.com","group":5,"jelly":"Users"},
 "si_libretube":{"title":"LibreTube","slug":"libretube","hex":"FF9699","source":"https://github.com/libre-tube/libre-tube.github.io/blob/e5e10090cab71ee7c0abdfbf2789977025733eb7/assets/icons/icon.svg","group":1,"jelly":"Play"},
-"si_librewolf":{"title":"LibreWolf","slug":"librewolf","hex":"00ACFF","source":"https://librewolf.net","group":5,"jelly":"Moon"}
+"si_librewolf":{"title":"LibreWolf","slug":"librewolf","hex":"00ACFF","source":"https://librewolf.net","group":5,"jelly":"Moon"},
+"si_libuv":{"title":"libuv","slug":"libuv","hex":"403C3D","source":"https://github.com/libuv/libuv/blob/e4087dedf837f415056a45a838f639a3d9dc3ced/img/logos.svg","group":8,"jelly":"Connect"}
 }
