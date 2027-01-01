@@ -1819,5 +1819,6 @@ const simpleIcons = {
 "si_macys":{"title":"Macy's","slug":"macys","hex":"E21A2C","source":"https://www.macysinc.com/news-media/media-assets","group":1,"jelly":"Star"},
 "si_magasinsu":{"title":"Magasins U","slug":"magasinsu","hex":"E71B34","source":"https://www.magasins-u.com","group":1,"jelly":"Stop"},
 "si_magic":{"title":"Magic","slug":"magic","hex":"6851FF","source":"https://magic.link/brand-assets","guidelines":"https://magic.link/brand-assets","group":5,"jelly":"Sparkles"},
-"si_magisk":{"title":"Magisk","slug":"magisk","hex":"00AF9C","source":"https://github.com/topjohnwu/Magisk/blob/23ad611566b557f26d268920692b25aa89fc0070/app/src/main/res/drawable/ic_magisk.xml","group":5,"jelly":"Approval"}
+"si_magisk":{"title":"Magisk","slug":"magisk","hex":"00AF9C","source":"https://github.com/topjohnwu/Magisk/blob/23ad611566b557f26d268920692b25aa89fc0070/app/src/main/res/drawable/ic_magisk.xml","group":5,"jelly":"Approval"},
+"si_mahindra":{"title":"Mahindra","slug":"mahindra","hex":"DD052B","source":"https://www.mahindra.com","guidelines":"https://www.mahindra.com/newsroom/logos","group":1,"jelly":"Checkpoint"}
 }
