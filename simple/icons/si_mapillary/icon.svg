@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mapillary" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mapillary_bearing, .si_mapillary_tail,
+      .si_mapillary_bearing > g, .si_mapillary_tail > g { transform-origin: 12px 12px }
+      .si_mapillary_tip, .si_mapillary_tip > g { transform-origin: 13px 13px }
+
+      .si_mapillary_bearing, svg.si_mapillary:hover .si_mapillary_bearing > g {
+        animation: si_mapillary_seek 800ms cubic-bezier(.38,0,.25,1)
+      }
+      .si_mapillary_tail, svg.si_mapillary:hover .si_mapillary_tail > g {
+        animation: si_mapillary_trail 800ms ease-in-out
+      }
+      .si_mapillary_tip, svg.si_mapillary:hover .si_mapillary_tip > g {
+        animation: si_mapillary_lock 800ms ease-in-out
+      }
+      svg.si_mapillary:hover .si_mapillary_bearing,
+      svg.si_mapillary:hover .si_mapillary_tail,
+      svg.si_mapillary:hover .si_mapillary_tip { transform: none !important }
+
+      @keyframes si_mapillary_seek {
+        0%   { transform: rotate(-31deg) scale(.78) }
+        13%  { transform: rotate(-43deg) scale(.76) }
+        34%  { transform: rotate(24deg) scale(.8) }
+        50%  { transform: rotate(-9deg) scale(.92) }
+        65%  { transform: rotate(0deg) scale(1) }
+        78%  { transform: scale(.98) }
+        92%, 100% { transform: none }
+      }
+      @keyframes si_mapillary_trail {
+        0%   { transform: translate(-.52px,-.52px) rotate(2deg) }
+        16%  { transform: translate(-.94px,-.94px) rotate(5deg) }
+        31%  { transform: translate(-1.22px,-1.22px) rotate(-7deg) }
+        47%  { transform: translate(-.75px,-.75px) rotate(5deg) }
+        60%  { transform: translate(-.48px,-.48px) rotate(-3deg) }
+        72%  { transform: translate(.16px,.16px) rotate(0deg) }
+        85%  { transform: translate(-.26px,-.26px) }
+        100% { transform: none }
+      }
+      @keyframes si_mapillary_lock {
+        0%, 35% { transform: rotate(45deg) scale(1,1) rotate(-45deg) }
+        49% { transform: rotate(45deg) scale(.87,1.065) rotate(-45deg) }
+        65% { transform: rotate(45deg) scale(1.06,.95) rotate(-45deg) }
+        78% { transform: rotate(45deg) scale(.96,1.025) rotate(-45deg) }
+        93%, 100% { transform: rotate(45deg) scale(1,1) rotate(-45deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mapillary_bearing">
+    <g>
+      <g class="si_mapillary_tail">
+        <g>
+          <path fill="#31D886" d="M2.21 10.66 7.95 8.69Q8.5 8.5 8.69 7.95L10.66 2.21C10.96 1.33 12.02 1.27 12.46 2.07L15.98 8.65Q16.29 9.24 15.71 9.56L14.27 10.34Q13.68 10.66 13.36 10.07L12.16 7.83C11.93 7.4 11.39 7.46 11.24 7.91L10.65 9.79Q10.44 10.44 9.79 10.65L7.91 11.24C7.46 11.39 7.4 11.93 7.83 12.16L10.07 13.36Q10.66 13.68 10.34 14.27L9.56 15.71Q9.24 16.29 8.65 15.98L2.07 12.46C1.27 12.02 1.33 10.96 2.21 10.66Z"/>
+        </g>
+      </g>
+      <g class="si_mapillary_tip">
+        <g>
+          <path fill="#00AF66" d="M16.5 11.04Q17.09 10.72 17.41 11.31L22.24 20.47C23.02 21.94 21.94 23.02 20.47 22.24L11.31 17.41Q10.72 17.09 11.04 16.5L11.82 15.06Q12.14 14.47 12.73 14.79L16.05 16.55C16.59 16.84 16.84 16.59 16.55 16.05L14.79 12.73Q14.47 12.14 15.06 11.82Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
