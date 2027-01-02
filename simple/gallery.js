@@ -1965,5 +1965,6 @@ const simpleIcons = {
 "si_monoprix":{"title":"Monoprix","slug":"monoprix","hex":"FB1911","source":"https://www.monoprix.fr","group":1,"jelly":"Reply"},
 "si_monster":{"title":"Monster","slug":"monster","hex":"6D4C9F","source":"https://www.monster.com/press/","group":6,"jelly":"Search"},
 "si_monzo":{"title":"Monzo","slug":"monzo","hex":"14233C","source":"https://monzo.com/press/","group":5,"jelly":"Wallet"},
-"si_moo":{"title":"Moo","slug":"moo","hex":"00945E","source":"https://www.moo.com/uk/about/press","group":4,"jelly":"Sprout"}
+"si_moo":{"title":"Moo","slug":"moo","hex":"00945E","source":"https://www.moo.com/uk/about/press","group":4,"jelly":"Sprout"},
+"si_moodle":{"title":"Moodle","slug":"moodle","hex":"F98012","source":"https://moodle.com/trademarks","guidelines":"https://moodle.com/trademarks","group":2,"jelly":"GraduationCap"}
 }
