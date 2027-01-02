@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_osf" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_osf_outer, .si_osf_inner, .si_osf_replay { transform-origin: 12px 12px }
+      .si_osf_outer, svg.si_osf:hover .si_osf_outer > .si_osf_replay {
+        animation: si_osf_exchange 740ms;
+      }
+      .si_osf_inner, svg.si_osf:hover .si_osf_inner > .si_osf_replay {
+        animation: si_osf_gather 800ms;
+      }
+      svg.si_osf:hover > .si_osf_outer, svg.si_osf:hover > .si_osf_inner { transform: none !important }
+      @keyframes si_osf_exchange {
+        0% { transform: rotate(0deg) scale(1) }
+        16% { transform: rotate(-8deg) scale(.96,1.02); animation-timing-function: cubic-bezier(.42,0,.24,1) }
+        71% { transform: rotate(96deg) scale(1.045,1.025) }
+        87% { transform: rotate(89deg) scale(.987,1) }
+        100% { transform: rotate(90deg) scale(1) }
+      }
+      @keyframes si_osf_gather {
+        0% { transform: rotate(0deg) scale(1) }
+        16% { transform: rotate(-7deg) scale(.85,.9) }
+        36% { transform: rotate(10deg) scale(.64,.59); animation-timing-function: cubic-bezier(.28,0,.25,1) }
+        68% { transform: rotate(88deg) scale(.87,.82) }
+        80% { transform: rotate(94deg) scale(.99,1.035) }
+        91% { transform: rotate(89deg) scale(.986,.98) }
+        100% { transform: rotate(90deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_osf_outer" fill="#12B4EF">
+    <g class="si_osf_replay">
+      <g id="si_osf_lobes">
+        <path d="M9.9 5.06a2.4 2.4 0 1 1 4.2 0 2.58 2.58 0 0 0-4.2 0Z"/>
+        <circle cx="12" cy="3.9" r="2.4" transform="rotate(45 12 12)"/>
+      </g>
+      <use href="#si_osf_lobes" transform="rotate(90 12 12)"/>
+      <use href="#si_osf_lobes" transform="rotate(180 12 12)"/>
+      <use href="#si_osf_lobes" transform="rotate(270 12 12)"/>
+    </g>
+  </g>
+  <g class="si_osf_inner" fill="#FF4564">
+    <g class="si_osf_replay">
+      <g id="si_osf_discs">
+        <circle cx="12" cy="6.55" r="1.67"/>
+        <path transform="rotate(45 12 12)" d="M10.22 6.54a3.18 3.18 0 0 0 3.56 0 1.78 1.78 0 0 1-3.56 0Z"/>
+      </g>
+      <use href="#si_osf_discs" transform="rotate(90 12 12)"/>
+      <use href="#si_osf_discs" transform="rotate(180 12 12)"/>
+      <use href="#si_osf_discs" transform="rotate(270 12 12)"/>
+    </g>
+  </g>
+</svg>
