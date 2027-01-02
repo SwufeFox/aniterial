@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nobaralinux" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Nobara Linux">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nobaralinux_body, .si_nobaralinux_bounce { transform-origin: 12px 22.25px }
+      .si_nobaralinux_arch, .si_nobaralinux_draw { transform-origin: 12px 7.65px }
+      .si_nobaralinux_body, svg.si_nobaralinux:hover .si_nobaralinux_bounce {
+        animation: si_nobaralinux_boot 740ms cubic-bezier(.4,0,.25,1)
+      }
+      .si_nobaralinux_arch, svg.si_nobaralinux:hover .si_nobaralinux_draw {
+        animation: si_nobaralinux_load 800ms cubic-bezier(.34,0,.26,1)
+      }
+      svg.si_nobaralinux:hover .si_nobaralinux_body, svg.si_nobaralinux:hover .si_nobaralinux_arch {
+        transform: none !important
+      }
+      svg.si_nobaralinux:hover .si_nobaralinux_arch {
+        stroke-dashoffset: 0 !important;
+        stroke-width: 3.5 !important;
+        opacity: 1 !important
+      }
+      @keyframes si_nobaralinux_boot {
+        0%, 100% { transform: scale(1) }
+        17% { transform: scale(1.075,.8) }
+        40% { transform: scale(.935,1.047) }
+        63% { transform: scale(1.042,.92) }
+        81% { transform: scale(.988,1.017) }
+      }
+      @keyframes si_nobaralinux_load {
+        0%, 12% { stroke-dashoffset: 35; stroke-width: .5; opacity: 0; transform: scaleY(1) }
+        21% { opacity: 1; stroke-width: 3.5 }
+        63% { stroke-dashoffset: 0; stroke-width: 3.5; transform: scaleY(1.032) }
+        77% { stroke-dashoffset: 0; stroke-width: 3.7; transform: scaleY(.89) }
+        91% { transform: scaleY(1.014) }
+        100% { stroke-dashoffset: 0; stroke-width: 3.5; opacity: 1; transform: scaleY(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nobaralinux_body">
+    <g class="si_nobaralinux_bounce">
+      <path fill="#4A53D8" d="M1.75 5.1C1.75 3.18 3.14 1.75 5.02 1.75C6.15 1.75 7.08 2.27 7.7 3.02Q7.94 3.3 8.29 3.15C9.66 2.52 11.07 2.18 12.61 2.18C18.24 2.18 22.25 6.34 22.25 12.11V18.3C22.25 20.53 20.55 22.25 18.3 22.25C16.04 22.25 14.35 20.53 14.35 18.3V15.81C14.35 14.43 13.39 13.45 12 13.45C10.61 13.45 9.65 14.43 9.65 15.81V18.3C9.65 20.53 7.96 22.25 5.7 22.25C3.45 22.25 1.75 20.53 1.75 18.3Z"/>
+      <g class="si_nobaralinux_arch" fill="none" stroke="#4CC4FF" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="35 40">
+        <g class="si_nobaralinux_draw">
+          <path d="M6.1 15.4V13.55C6.1 10.14 8.54 7.65 12 7.65S17.9 10.14 17.9 13.55V18.55"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2069,5 +2069,6 @@ const simpleIcons = {
 "si_nim":{"title":"Nim","slug":"nim","hex":"FFE953","source":"https://nim-lang.org","group":3,"jelly":"Star"},
 "si_niri":{"title":"niri","slug":"niri","hex":"D55C44","source":"https://yalter.github.io/niri/logo/niri-icon-smol.svg","guidelines":"https://yalter.github.io/niri/Name-and-Logo.html","license":{"type":"CC-BY-SA-4.0"},"group":1,"jelly":"Flame"},
 "si_nissan":{"title":"Nissan","slug":"nissan","hex":"C3002F","source":"https://www.nissan.ie","group":1,"jelly":"Location"},
-"si_nixos":{"title":"NixOS","slug":"nixos","hex":"5277C3","source":"https://brand.nixos.org/logos/nixos-logomark-black-flat-minimal.svg","guidelines":"https://brand.nixos.org/documents/nixos-branding-guide.pdf","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Workflow"}
+"si_nixos":{"title":"NixOS","slug":"nixos","hex":"5277C3","source":"https://brand.nixos.org/logos/nixos-logomark-black-flat-minimal.svg","guidelines":"https://brand.nixos.org/documents/nixos-branding-guide.pdf","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Workflow"},
+"si_nobaralinux":{"title":"Nobara Linux","slug":"nobaralinux","hex":"000000","source":"https://wiki.nobaraproject.org","group":8,"jelly":"Reply"}
 }
