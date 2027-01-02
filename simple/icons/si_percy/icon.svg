@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_percy">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_percy_draw, svg.si_percy:hover .si_percy_redraw {
+        animation: si_percy_write 430ms cubic-bezier(.38,.08,.25,1);
+      }
+      .si_percy_tick, .si_percy_retick { transform-origin: 8.8px 19.8px }
+      .si_percy_tick, svg.si_percy:hover .si_percy_retick {
+        animation: si_percy_press 720ms ease-in-out;
+      }
+      .si_percy_tip1 { --pivot: 5.97px 15.33px; --lag: 120ms }
+      .si_percy_tip2 { --pivot: 7.25px 13.91px; --lag: 190ms }
+      .si_percy_tip3 { --pivot: 8.58px 12.69px; --lag: 260ms }
+      .si_percy_tip4 { --pivot: 10.55px 11.88px; --lag: 330ms }
+      .si_percy_quill, .si_percy_requill { transform-origin: var(--pivot) }
+      .si_percy_quill, svg.si_percy:hover .si_percy_requill {
+        animation: si_percy_fan 470ms ease-in-out var(--lag) backwards;
+      }
+      svg.si_percy:hover .si_percy_quill, svg.si_percy:hover .si_percy_tick {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      svg.si_percy:hover .si_percy_draw { stroke-dasharray: none !important }
+      @keyframes si_percy_write {
+        from { stroke-dasharray: 31 36; stroke-dashoffset: 31 }
+        to { stroke-dasharray: 31 36; stroke-dashoffset: 0 }
+      }
+      @keyframes si_percy_press {
+        0% { transform: translateY(0) scale(1) }
+        23% { transform: translateY(.48px) scale(1.045,.82) }
+        52% { transform: translateY(-.09px) scale(1.027,1.055) }
+        76% { transform: translateY(.06px) scale(.991,.982) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_percy_fan {
+        0% { opacity: 0; transform: rotate(-16deg) scale(.12,.16) }
+        17% { opacity: 1 }
+        48% { transform: rotate(2deg) scale(1.055,1.07) }
+        74% { transform: rotate(-1deg) scale(.972,.959) }
+        100% { opacity: 1; transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_percy_ink" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_percy_draw">
+        <g class="si_percy_redraw">
+          <path d="M.7 16.6 Q5.1 16.71 8.14 19.46 Q8.98 20.18 9.49 19.05 C12.32 12.84 16.64 8.96 23.92 6.61"
+                stroke="#fff" stroke-width="5.7" fill="none"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_percy_tick">
+    <g class="si_percy_retick">
+      <path fill="#863DEB" mask="url(#si_percy_ink)" d="M3.45 18.46 C2.54 17.94 2.89 16.6 4.01 16.6 C5.54 16.6 7.34 17.14 8.55 17.98 C10.9 12.73 15.25 8.16 19.96 5.94 C21.22 5.34 22.56 6.12 22.56 7.44 C22.56 8.4 22.01 9.09 21.12 9.4 C16.56 11.02 12.96 14.99 11.03 19.6 C10.22 21.52 8.44 21.94 6.94 20.7 Q5.35 19.39 3.45 18.46Z"/>
+    </g>
+  </g>
+  <g fill="#997BFF">
+    <g class="si_percy_quill si_percy_tip1">
+      <g class="si_percy_requill">
+        <path d="M1.45 14.39 L1.69 13.67 Q1.96 12.87 2.79 13.11 Q4.48 13.68 6.04 15.17 C6.24 15.36 6.1 15.6 5.83 15.52 Q3.74 14.98 1.87 14.98 Q1.25 14.98 1.45 14.39Z"/>
+      </g>
+    </g>
+    <g class="si_percy_quill si_percy_tip2">
+      <g class="si_percy_requill">
+        <path d="M2.12 9.85 L2.55 9.07 Q2.8 8.63 3.35 8.6 L3.89 8.58 Q4.41 8.55 4.64 9.05 C5.37 10.69 6.24 12.03 7.4 13.74 Q7.66 14.18 7.12 14.01 C5.72 13.33 3.6 11.91 2.31 10.88 Q1.8 10.46 2.12 9.85Z"/>
+      </g>
+    </g>
+    <g class="si_percy_quill si_percy_tip3">
+      <g class="si_percy_requill">
+        <path d="M5.6 6.06 L6.1 5.29 Q6.43 4.8 7.04 4.8 H8.11 Q8.71 4.8 8.53 5.39 C7.78 7.84 8 10.45 8.8 12.59 Q8.94 13.05 8.45 12.82 C7.16 11.63 5.86 9.23 5.44 7.23 Q5.29 6.58 5.6 6.06Z"/>
+      </g>
+    </g>
+    <g class="si_percy_quill si_percy_tip4">
+      <g class="si_percy_requill">
+        <path d="M11.72 3.34 Q12.19 2.69 12.94 2.69 H16.4 C17.2 2.69 17.46 3.57 16.81 4.01 C13.39 6.34 11.52 8.85 10.81 11.91 Q10.67 12.44 10.38 11.99 C9.06 9.59 9.61 6.21 11.72 3.34Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

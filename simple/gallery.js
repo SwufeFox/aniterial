@@ -2272,5 +2272,6 @@ const simpleIcons = {
 "si_pelican":{"title":"Pelican","slug":"pelican","hex":"14A0C4","source":"https://blog.getpelican.com/pages/gratitude.html","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Share"},
 "si_peloton":{"title":"Peloton","slug":"peloton","hex":"181A1D","source":"https://press.onepeloton.com/#logos","group":8,"jelly":"Activity"},
 "si_penny":{"title":"Penny","slug":"penny","hex":"CD1414","source":"https://www.penny.de","group":1,"jelly":"Stop"},
-"si_penpot":{"title":"Penpot","slug":"penpot","hex":"000000","source":"https://penpot.app","group":8,"jelly":"Edit"}
+"si_penpot":{"title":"Penpot","slug":"penpot","hex":"000000","source":"https://penpot.app","group":8,"jelly":"Edit"},
+"si_percy":{"title":"Percy","slug":"percy","hex":"9E66BF","source":"https://percy.io","group":6,"jelly":"Reasoning"}
 }
