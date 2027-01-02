@@ -2020,5 +2020,6 @@ const simpleIcons = {
 "si_ndr":{"title":"NDR","slug":"ndr","hex":"0C1754","source":"https://www.ndr.de","group":5,"jelly":"Download"},
 "si_near":{"title":"NEAR","slug":"near","hex":"000000","source":"https://near.org/brand","group":8,"jelly":"Connect"},
 "si_nebula":{"title":"Nebula","slug":"nebula","hex":"2CADFE","source":"https://nebula.tv","group":5,"jelly":"Star"},
-"si_nec":{"title":"NEC","slug":"nec","hex":"1414A0","source":"https://commons.wikimedia.org/wiki/File:NEC_logo.svg","group":5,"jelly":"Terminal"}
+"si_nec":{"title":"NEC","slug":"nec","hex":"1414A0","source":"https://commons.wikimedia.org/wiki/File:NEC_logo.svg","group":5,"jelly":"Terminal"},
+"si_nederlandsespoorwegen":{"title":"Nederlandse Spoorwegen","slug":"nederlandsespoorwegen","hex":"003082","source":"https://www.ns.nl/platform/fundamentals/icons.html","guidelines":"https://www.ns.nl/platform/fundamentals","group":5,"jelly":"Restore"}
 }

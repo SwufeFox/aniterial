@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nederlandsespoorwegen" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_nederlandsespoorwegen_depart {
+      0%,100% { transform:scale(1) }
+      17% { transform:scale(.84,1.13) }
+      54% { transform:scale(1.016,.96) }
+      74% { transform:scale(.975,1.025) }
+      89% { transform:scale(1.006,.995) }
+    }
+    @keyframes si_nederlandsespoorwegen_pass {
+      0%,8% { stroke-dashoffset:6 }
+      61%,100% { stroke-dashoffset:-19 }
+    }
+    @keyframes si_nederlandsespoorwegen_arrive {
+      0%,31%,100% { transform:scale(1) }
+      45% { transform:scale(.8,1.075) }
+      59% { transform:scale(1.155,.895) }
+      75% { transform:scale(.935,1.055) }
+      89% { transform:scale(1.025,.98) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_nederlandsespoorwegen_body { --ns-motion:si_nederlandsespoorwegen_depart 750ms ease-in-out; --ns-pivot:12px 12px }
+      .si_nederlandsespoorwegen_train { --ns-motion:si_nederlandsespoorwegen_pass 720ms cubic-bezier(.38,0,.57,1) }
+      .si_nederlandsespoorwegen_arrow { --ns-motion:si_nederlandsespoorwegen_arrive 720ms ease-in-out }
+      .si_nederlandsespoorwegen_west { --ns-pivot:5.7px 12px; --ns-delay:80ms }
+      .si_nederlandsespoorwegen_east { --ns-pivot:18.3px 12px }
+      .si_nederlandsespoorwegen_auto, svg.si_nederlandsespoorwegen:hover .si_nederlandsespoorwegen_replay {
+        transform-origin:var(--ns-pivot);
+        animation:var(--ns-motion) var(--ns-delay,0ms) backwards;
+      }
+      svg.si_nederlandsespoorwegen:hover .si_nederlandsespoorwegen_auto { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <defs>
+    <path id="si_nederlandsespoorwegen_out" d="M5.84 8.7H10.34Q11.1 8.7 11.64 9.24L13.86 11.46Q14.4 12 15.16 12H20.7"/>
+    <path id="si_nederlandsespoorwegen_back" d="M18.16 15.3H13.66Q12.9 15.3 12.36 14.76L10.14 12.54Q9.6 12 8.84 12H3.3"/>
+  </defs>
+  <g class="si_nederlandsespoorwegen_body si_nederlandsespoorwegen_auto" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#15c69b" stroke-width="1.68">
+    <g class="si_nederlandsespoorwegen_replay">
+      <g stroke="#2154c9">
+        <use href="#si_nederlandsespoorwegen_out"/>
+        <use href="#si_nederlandsespoorwegen_back"/>
+      </g>
+      <g stroke-dasharray="4.3 32" stroke-dashoffset="6">
+        <g class="si_nederlandsespoorwegen_train si_nederlandsespoorwegen_auto">
+          <g class="si_nederlandsespoorwegen_replay"><use href="#si_nederlandsespoorwegen_out"/></g>
+        </g>
+        <g class="si_nederlandsespoorwegen_train si_nederlandsespoorwegen_west si_nederlandsespoorwegen_auto">
+          <g class="si_nederlandsespoorwegen_replay"><use href="#si_nederlandsespoorwegen_back"/></g>
+        </g>
+      </g>
+      <g stroke-width="1.8">
+        <g class="si_nederlandsespoorwegen_arrow si_nederlandsespoorwegen_east si_nederlandsespoorwegen_auto">
+          <g class="si_nederlandsespoorwegen_replay"><path d="M18.3 8.7 21.6 12 18.3 15.3"/></g>
+        </g>
+        <g class="si_nederlandsespoorwegen_arrow si_nederlandsespoorwegen_west si_nederlandsespoorwegen_auto">
+          <g class="si_nederlandsespoorwegen_replay"><path d="M5.7 8.7 2.4 12 5.7 15.3"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
