@@ -2053,5 +2053,6 @@ const simpleIcons = {
 "si_nextdns":{"title":"NextDNS","slug":"nextdns","hex":"007BFF","source":"https://github.com/simple-icons/simple-icons/pull/9150#issuecomment-1856317201","group":5,"jelly":"Approval"},
 "si_nextdoor":{"title":"Nextdoor","slug":"nextdoor","hex":"8ED500","source":"https://about.nextdoor.com/us-media/","group":4,"jelly":"Home"},
 "si_nextflow":{"title":"Nextflow","slug":"nextflow","hex":"0DC09D","source":"https://github.com/seqeralabs/logos/blob/a8d4906b8fa7359541e520882f93a4bf029af44c/nextflow/nextflow_icon_color.svg","group":5,"jelly":"Repost"},
-"si_nextra":{"title":"Nextra","slug":"nextra","hex":"000000","source":"https://nextra.site","guidelines":"https://nextra.site/about#design-assets","group":8,"jelly":"Expand"}
+"si_nextra":{"title":"Nextra","slug":"nextra","hex":"000000","source":"https://nextra.site","guidelines":"https://nextra.site/about#design-assets","group":8,"jelly":"Expand"},
+"si_nfcore":{"title":"nf-core","slug":"nfcore","hex":"24B064","source":"https://github.com/nf-core/logos/blob/c9c0e328d2a1b2b584a017d97cae0921ab998299/nf-core-logos/nf-core-logo-square-mono.svg","guidelines":"https://nf-co.re/docs/guidelines/graphic_design/logo","group":4,"jelly":"Sprout"}
 }
