@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_packagist">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_packagist_landing { transform-origin: 12px 21.7px }
+      .si_packagist_rim { transform-origin: 12px 10.45px }
+      .si_packagist_flap { transform-origin: 6.3px 10.45px }
+      .si_packagist_code { transform-origin: 9px 16px }
+      .si_packagist_auto, svg.si_packagist:hover .si_packagist_replay {
+        animation: var(--si_packagist_motion) var(--si_packagist_time, 720ms) cubic-bezier(.36,0,.22,1);
+      }
+      svg.si_packagist:hover .si_packagist_auto { transform: none !important }
+      .si_packagist_landing { --si_packagist_motion: si_packagist_deliver }
+      .si_packagist_rim { --si_packagist_motion: si_packagist_unseal }
+      .si_packagist_flap { --si_packagist_motion: si_packagist_unfold }
+      .si_packagist_right { --si_packagist_time: 760ms }
+      .si_packagist_code { --si_packagist_motion: si_packagist_expand; --si_packagist_time: 800ms }
+      @keyframes si_packagist_deliver {
+        0%, 100% { transform: scale(1) }
+        21% { transform: scale(1.045,.85) }
+        45% { transform: scale(.95,1.045) }
+        68% { transform: scale(1.018,.962) }
+        85% { transform: scale(.995,1.012) }
+      }
+      @keyframes si_packagist_unseal {
+        0%, 100% { transform: scaleY(1) }
+        20% { transform: scaleY(.24) }
+        48% { transform: scaleY(1.035) }
+        69% { transform: scaleY(.91) }
+        86% { transform: scaleY(1.015) }
+      }
+      @keyframes si_packagist_unfold {
+        0%, 100% { transform: skewX(0deg) scale(1) }
+        21% { transform: skewX(-36deg) scale(.88,.49) }
+        47% { transform: skewX(15deg) scale(.97,1.015) }
+        69% { transform: skewX(-9deg) scale(.97,.92) }
+        85% { transform: skewX(4deg) scale(1,1.015) }
+      }
+      @keyframes si_packagist_expand {
+        0%, 15%, 100% { transform: translateX(0) scale(1) }
+        29% { transform: translateX(.2px) scale(.84,.77) }
+        51% { transform: translateX(-1.6px) scale(1.06,1.09) }
+        72% { transform: translateX(.12px) scale(.96) }
+        86% { transform: translateX(-.29px) scale(1.02) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_packagist_landing si_packagist_auto">
+    <g class="si_packagist_landing si_packagist_replay">
+      <g class="si_packagist_rim si_packagist_auto">
+        <g class="si_packagist_rim si_packagist_replay">
+          <path fill="#D55508" d="M3 10.9V9C3 7.8 3.23 6.87 3.66 5.72L4.11 4.51C4.69 2.98 5.82 2.3 7.55 2.3H16.45C18.18 2.3 19.31 2.98 19.89 4.51L20.34 5.72C20.77 6.87 21 7.8 21 9V10.9Z"/>
+        </g>
+      </g>
+      <path fill="#F58515" d="M3 9.05 6.15 10.45H17.85L21 9.05V17.65C21 20.26 19.56 21.7 16.95 21.7H7.05C4.44 21.7 3 20.26 3 17.65Z"/>
+      <g fill="#FFC542">
+        <g class="si_packagist_flap si_packagist_auto">
+          <g class="si_packagist_flap si_packagist_replay">
+            <path d="M1.8 6.92 4.08 4.02C4.54 3.44 5.16 3.39 5.74 3.86L10.79 8.56C11.56 9.26 11.11 10.45 10.08 10.45H6.68C6.04 10.45 5.66 10.37 5.11 10.11L2.21 8.75C1.46 8.4 1.29 7.57 1.8 6.92Z"/>
+          </g>
+        </g>
+        <g class="si_packagist_right" transform="translate(24 0) scale(-1 1)">
+          <g class="si_packagist_flap si_packagist_auto">
+            <g class="si_packagist_flap si_packagist_replay">
+              <path d="M1.8 6.92 4.08 4.02C4.54 3.44 5.16 3.39 5.74 3.86L10.79 8.56C11.56 9.26 11.11 10.45 10.08 10.45H6.68C6.04 10.45 5.66 10.37 5.11 10.11L2.21 8.75C1.46 8.4 1.29 7.57 1.8 6.92Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <g class="si_packagist_code si_packagist_auto">
+          <g class="si_packagist_code si_packagist_replay">
+            <path d="M10.07 13.8 7.72 16 10.07 18.2"/>
+          </g>
+        </g>
+        <g transform="translate(24 0) scale(-1 1)">
+          <g class="si_packagist_code si_packagist_auto">
+            <g class="si_packagist_code si_packagist_replay">
+              <path d="M10.07 13.8 7.72 16 10.07 18.2"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
