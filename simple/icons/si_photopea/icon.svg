@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_photopea" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_photopea_bounce {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        13% { transform: translateY(.85px) rotate(-1deg) scale(1.045,.89) }
+        33% { transform: translateY(-.23px) rotate(-1.8deg) scale(.955,1.04) }
+        61% { transform: translateY(.3px) rotate(1.65deg) scale(1.035,.954) }
+        82% { transform: translateY(-.1px) rotate(-.65deg) scale(.989,1.016) }
+      }
+      @keyframes si_photopea_wind {
+        0% { stroke-dashoffset: 101; transform: rotate(-5deg) scale(.94,.88) }
+        31% { transform: rotate(-2deg) scale(.98,1.055) }
+        62% { transform: rotate(3.8deg) scale(.985,.94) }
+        69% { stroke-dashoffset: 0 }
+        80% { stroke-dashoffset: 5; transform: rotate(-1.8deg) scale(1.045,1.035) }
+        92% { transform: rotate(.65deg) scale(.99,.987) }
+        100% { stroke-dashoffset: 0; transform: rotate(0deg) scale(1) }
+      }
+      .si_photopea_tile, svg.si_photopea:hover .si_photopea_tile_replay {
+        transform-origin: 12px 12px;
+        animation: si_photopea_bounce .75s ease-in-out;
+      }
+      .si_photopea_curl, svg.si_photopea:hover .si_photopea_curl_replay {
+        transform-origin: 6px 22.5px;
+        animation: si_photopea_wind .8s cubic-bezier(.4,0,.34,1);
+      }
+      svg.si_photopea:hover .si_photopea_tile,
+      svg.si_photopea:hover .si_photopea_curl { transform: none !important; stroke-dashoffset: 0 !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_photopea_frame" maskUnits="userSpaceOnUse" x="-24" y="-24" width="72" height="72" style="mask-type:alpha">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.55" fill="#fff"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_photopea_tile">
+    <g class="si_photopea_tile_replay">
+      <g mask="url(#si_photopea_frame)">
+        <rect width="24" height="24" fill="#0bb49e"/>
+        <g class="si_photopea_curl">
+          <g class="si_photopea_curl_replay">
+            <path fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"
+                  pathLength="100" stroke-dasharray="101 160"
+                  d="M6 25.5V13.25A7.25 7.25 0 0 1 13.25 6A5 5 0 0 1 13.25 16A2.5 2.5 0 0 1 13.25 11"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
