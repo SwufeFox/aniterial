@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_netflix" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_netflix_press,.si_netflix_fold { transform-origin:12px 12px }
+    .si_netflix_left { transform-origin:7.9px 3.55px }
+    .si_netflix_right { transform-origin:16.1px 20.45px }
+    .si_netflix_glint { transform-origin:12px 0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_netflix_start,.si_netflix:hover .si_netflix_replay {
+        animation:var(--si_netflix_action) .8s cubic-bezier(.35,0,.25,1)
+      }
+      svg.si_netflix:hover .si_netflix_start { transform:none!important }
+      .si_netflix_press { --si_netflix_action:si_netflix_press }
+      .si_netflix_fold { --si_netflix_action:si_netflix_fold }
+      .si_netflix_left { --si_netflix_action:si_netflix_left }
+      .si_netflix_right { --si_netflix_action:si_netflix_right }
+      .si_netflix_glint { --si_netflix_action:si_netflix_glint }
+      @keyframes si_netflix_press {
+        0% { transform:scale(.95,.88) }
+        12% { transform:scale(1.1,.72) }
+        48% { transform:scale(.995,1.031) }
+        66% { transform:scale(1.04,.966) }
+        80% { transform:scale(.99,1.011) }
+        93%,100% { transform:none }
+      }
+      @keyframes si_netflix_fold {
+        0% { transform:skewX(-20deg) }
+        12% { transform:skewX(-22deg) }
+        48% { transform:skewX(5deg) }
+        66% { transform:skewX(-2deg) }
+        80% { transform:skewX(.75deg) }
+        93%,100% { transform:none }
+      }
+      @keyframes si_netflix_left {
+        0% { transform:translateX(3.08px) scaleY(.43) }
+        12% { transform:translateX(3.42px) scaleY(.51) }
+        48% { transform:translateX(-.74px) scaleY(1.023) }
+        66% { transform:translateX(.29px) scaleY(.954) }
+        80% { transform:translateX(-.11px) scaleY(1.01) }
+        93%,100% { transform:none }
+      }
+      @keyframes si_netflix_right {
+        0% { transform:translateX(-3.08px) scaleY(.43) }
+        12% { transform:translateX(-3.42px) scaleY(.31) }
+        48% { transform:translateX(.74px) scaleY(.86) }
+        61% { transform:translateX(-.19px) scaleY(1.036) }
+        76% { transform:translateX(.05px) scaleY(.974) }
+        88% { transform:translateX(-.03px) scaleY(1.009) }
+        100% { transform:none }
+      }
+      @keyframes si_netflix_glint {
+        0%,28% { transform:translateY(0) }
+        86%,100% { transform:translateY(37px) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_netflix_ribbon" d="M5.6 3.15A1.5 1.5 0 0 1 7.1 1.65H9.05Q10.02 1.65 10.38 2.57L18.19 19.15Q18.4 19.59 18.4 20.14V21.31C18.4 22.04 17.8 22.53 17.1 22.34Q15.95 22.02 14.47 21.88Q13.93 21.83 13.68 21.29L5.81 4.58Q5.6 4.12 5.6 3.64Z"/>
+    <clipPath id="si_netflix_face"><use href="#si_netflix_ribbon"/></clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_netflix_press si_netflix_start" fill="#C70E30">
+    <g class="si_netflix_press si_netflix_replay">
+      <g class="si_netflix_left si_netflix_start">
+        <g class="si_netflix_left si_netflix_replay">
+          <path d="M5.6 3.5H10.15V21.13Q10.15 21.8 9.48 21.89Q8.06 22.02 6.9 22.34C6.2 22.53 5.6 22.04 5.6 21.31Z"/>
+        </g>
+      </g>
+      <g class="si_netflix_right si_netflix_start">
+        <g class="si_netflix_right si_netflix_replay">
+          <path d="M13.85 3.15A1.5 1.5 0 0 1 15.35 1.65H16.9A1.5 1.5 0 0 1 18.4 3.15V20.35H13.85Z"/>
+        </g>
+      </g>
+      <g class="si_netflix_fold si_netflix_start">
+        <g class="si_netflix_fold si_netflix_replay">
+          <use href="#si_netflix_ribbon" fill="#FF2947"/>
+          <g clip-path="url(#si_netflix_face)">
+            <g class="si_netflix_glint si_netflix_start">
+              <g class="si_netflix_glint si_netflix_replay">
+                <path fill="#FF7581" d="M1-3 23-11V-7L1 1ZM1 2 23-6V-5L1 3Z" transform="translate(0 -3)"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
