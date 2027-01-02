@@ -2321,5 +2321,6 @@ const simpleIcons = {
 "si_piwigo":{"title":"Piwigo","slug":"piwigo","hex":"FF7700","source":"https://github.com/Piwigo/piwigodotorg/blob/6edb840c16257314caec770a9a51f67ef81836e4/images/piwigo.org.svg","group":2,"jelly":"Camera"},
 "si_pix":{"title":"Pix","slug":"pix","hex":"77B6A8","source":"https://www.bcb.gov.br/estabilidadefinanceira/pix","guidelines":"https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf","group":4,"jelly":"Gem"},
 "si_pixabay":{"title":"Pixabay","slug":"pixabay","hex":"191B26","source":"https://pixabay.com","group":8,"jelly":"Image"},
-"si_pixelfed":{"title":"Pixelfed","slug":"pixelfed","hex":"6366F1","source":"https://pixelfed.org","group":5,"jelly":"Reply"}
+"si_pixelfed":{"title":"Pixelfed","slug":"pixelfed","hex":"6366F1","source":"https://pixelfed.org","group":5,"jelly":"Reply"},
+"si_pixiv":{"title":"pixiv","slug":"pixiv","hex":"0096FA","source":"https://policies.pixiv.net/en.html#brand","guidelines":"https://policies.pixiv.net/en.html#brand","group":5,"jelly":"Image"}
 }
