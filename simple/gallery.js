@@ -2027,5 +2027,6 @@ const simpleIcons = {
 "si_neovim":{"title":"Neovim","slug":"neovim","hex":"57A143","source":"https://neovim.io","license":{"type":"CC-BY-SA-3.0"},"group":4,"jelly":"Enter"},
 "si_neptune":{"title":"Neptune","slug":"neptune","hex":"5B69C2","source":"https://neptune.ai","group":5,"jelly":"Activity"},
 "si_nestjs":{"title":"NestJS","slug":"nestjs","hex":"E0234E","source":"https://nestjs.com","group":1,"jelly":"Flame"},
-"si_netapp":{"title":"NetApp","slug":"netapp","hex":"0067C5","source":"https://www.netapp.com","guidelines":"https://www.netapp.com/company/legal/trademark-guidelines/","group":5,"jelly":"Sidebar"}
+"si_netapp":{"title":"NetApp","slug":"netapp","hex":"0067C5","source":"https://www.netapp.com","guidelines":"https://www.netapp.com/company/legal/trademark-guidelines/","group":5,"jelly":"Sidebar"},
+"si_netbsd":{"title":"NetBSD","slug":"netbsd","hex":"FF6600","source":"https://www.netbsd.org","guidelines":"https://www.netbsd.org/about/disclaimer.html","group":2,"jelly":"Checkpoint"}
 }
