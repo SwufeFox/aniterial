@@ -2336,5 +2336,6 @@ const simpleIcons = {
 "si_playcanvas":{"title":"PlayCanvas","slug":"playcanvas","hex":"E05F2C","source":"https://playcanvas.com","group":2,"jelly":"Chevron"},
 "si_playerfm":{"title":"Player FM","slug":"playerfm","hex":"C8122A","source":"https://player.fm","group":1,"jelly":"Volume"},
 "si_playerdotme":{"title":"Player.me","slug":"playerdotme","hex":"C0379A","source":"https://player.me/p/about-us","group":7,"jelly":"Location"},
-"si_playstation":{"title":"PlayStation","slug":"playstation","hex":"0070D1","source":"https://www.playstation.com/en-us/","group":5,"jelly":"Play"}
+"si_playstation":{"title":"PlayStation","slug":"playstation","hex":"0070D1","source":"https://www.playstation.com/en-us/","group":5,"jelly":"Play"},
+"si_playstation2":{"title":"PlayStation 2","slug":"playstation2","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_2_logo.svg","group":5,"jelly":"Link"}
 }

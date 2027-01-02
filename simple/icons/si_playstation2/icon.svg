@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_playstation2" role="img" aria-label="PlayStation 2">
+  <style>
+    .si_playstation2_p {
+      --si_playstation2_start: 0ms;
+      --si_playstation2_time: 245ms;
+      --si_playstation2_length: 17px;
+      --si_playstation2_entry: -1.7px;
+      --si_playstation2_pivot: 2.1px 12px;
+    }
+    .si_playstation2_s {
+      --si_playstation2_start: 155ms;
+      --si_playstation2_time: 180ms;
+      --si_playstation2_length: 13px;
+      --si_playstation2_entry: 1.8px;
+      --si_playstation2_pivot: 11.5px 15.28px;
+    }
+    .si_playstation2_two {
+      --si_playstation2_start: 285ms;
+      --si_playstation2_time: 280ms;
+      --si_playstation2_length: 22px;
+      --si_playstation2_entry: -1.9px;
+      --si_playstation2_pivot: 16.85px 12px;
+    }
+    .si_playstation2_line {
+      stroke-dasharray: var(--si_playstation2_length) 36px;
+      --si_playstation2_trail: 0ms;
+    }
+    .si_playstation2_line.si_playstation2_blue {
+      stroke: #2463f5;
+      --si_playstation2_trail: 62ms;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_playstation2_write {
+        0% { opacity: 0; stroke-dashoffset: var(--si_playstation2_length); }
+        6% { opacity: 1; }
+        100% { opacity: 1; stroke-dashoffset: 0; }
+      }
+      @keyframes si_playstation2_flex {
+        0% { transform: translateY(var(--si_playstation2_entry)) scale(.78,.65); }
+        30% { transform: translateY(0) scale(.965,1.18); }
+        56% { transform: translateY(0) scale(1.035,.94); }
+        75% { transform: translateY(0) scale(.986,1.07); }
+        90% { transform: translateY(0) scale(1.004,.986); }
+        100% { transform: translateY(0) scale(1,1); }
+      }
+      .si_playstation2_glyph, svg.si_playstation2:hover .si_playstation2_replay {
+        transform-origin: var(--si_playstation2_pivot);
+        animation: si_playstation2_flex 515ms ease-in-out var(--si_playstation2_start) backwards;
+      }
+      .si_playstation2_line, svg.si_playstation2:hover .si_playstation2_line > path {
+        animation: si_playstation2_write var(--si_playstation2_time) linear calc(var(--si_playstation2_start) + var(--si_playstation2_trail)) backwards;
+      }
+      svg.si_playstation2:hover .si_playstation2_glyph { transform: none !important; }
+      svg.si_playstation2:hover .si_playstation2_line {
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#40baff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_playstation2_glyph si_playstation2_p">
+      <g class="si_playstation2_replay">
+        <g class="si_playstation2_line">
+          <path d="M2.1 8.72H7.55Q8.2 8.72 8.2 9.37V11.17Q8.2 11.82 7.55 11.82H4.15Q3.5 11.82 3.5 12.47V14.92"/>
+        </g>
+        <g class="si_playstation2_line si_playstation2_blue">
+          <path d="M2.1 9.08H7.55Q8.2 9.08 8.2 9.73V11.53Q8.2 12.18 7.55 12.18H4.15Q3.5 12.18 3.5 12.83V15.28"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_playstation2_glyph si_playstation2_s">
+      <g class="si_playstation2_replay">
+        <g class="si_playstation2_line">
+          <path d="M8.2 14.92H10.85Q11.5 14.92 11.5 14.27V9.37Q11.5 8.72 12.15 8.72H14.05"/>
+        </g>
+        <g class="si_playstation2_line si_playstation2_blue">
+          <path d="M8.2 15.28H10.85Q11.5 15.28 11.5 14.63V9.73Q11.5 9.08 12.15 9.08H14.05"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_playstation2_glyph si_playstation2_two">
+      <g class="si_playstation2_replay">
+        <g class="si_playstation2_line">
+          <path d="M16.85 8.72H21.25Q21.9 8.72 21.9 9.37V11.17Q21.9 11.82 21.25 11.82H17.5Q16.85 11.82 16.85 12.47V14.27Q16.85 14.92 17.5 14.92H21.9"/>
+        </g>
+        <g class="si_playstation2_line si_playstation2_blue">
+          <path d="M16.85 9.08H21.25Q21.9 9.08 21.9 9.73V11.53Q21.9 12.18 21.25 12.18H17.5Q16.85 12.18 16.85 12.83V14.63Q16.85 15.28 17.5 15.28H21.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
