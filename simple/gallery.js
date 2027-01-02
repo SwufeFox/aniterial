@@ -2079,5 +2079,6 @@ const simpleIcons = {
 "si_nomad":{"title":"Nomad","slug":"nomad","hex":"00CA8E","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":4,"jelly":"Model"},
 "si_norco":{"title":"Norco","slug":"norco","hex":"00FF00","source":"https://www.norco.com","group":4,"jelly":"Activity"},
 "si_nordicsemiconductor":{"title":"Nordic Semiconductor","slug":"nordicsemiconductor","hex":"00A9CE","source":"https://www.nordicsemi.com","group":5,"jelly":"Model"},
-"si_nordvpn":{"title":"NordVPN","slug":"nordvpn","hex":"4687FF","source":"https://nordvpn.com/press-area/","guidelines":"https://nordvpn.com/press-area/","group":5,"jelly":"Cloud"}
+"si_nordvpn":{"title":"NordVPN","slug":"nordvpn","hex":"4687FF","source":"https://nordvpn.com/press-area/","guidelines":"https://nordvpn.com/press-area/","group":5,"jelly":"Cloud"},
+"si_normalizedotcss":{"title":"Normalize.css","slug":"normalizedotcss","hex":"E3695F","source":"https://github.com/necolas/normalize.css/blob/3a60304f90870c6087d226f53e02a7523c907a35/logo.svg","group":1,"jelly":"Bolt"}
 }
