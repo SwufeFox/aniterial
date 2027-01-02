@@ -2246,5 +2246,6 @@ const simpleIcons = {
 "si_paperswithcode":{"title":"Papers With Code","slug":"paperswithcode","hex":"21CBCE","source":"https://paperswithcode.com","group":5,"jelly":"Code"},
 "si_paperspace":{"title":"Paperspace","slug":"paperspace","hex":"000000","source":"https://docs.paperspace.com/img/ps-logo-light.svg","group":8,"jelly":"Context"},
 "si_paradoxinteractive":{"title":"Paradox Interactive","slug":"paradoxinteractive","hex":"101010","source":"https://www.paradoxinteractive.com","group":8,"jelly":"Settings"},
-"si_paramountplus":{"title":"Paramount+","slug":"paramountplus","hex":"0064FF","source":"https://www.paramount.com/brand/paramount-plus","group":5,"jelly":"Star"}
+"si_paramountplus":{"title":"Paramount+","slug":"paramountplus","hex":"0064FF","source":"https://www.paramount.com/brand/paramount-plus","group":5,"jelly":"Star"},
+"si_paritysubstrate":{"title":"Parity Substrate","slug":"paritysubstrate","hex":"282828","source":"https://substrate.dev","group":8,"jelly":"Sort"}
 }
