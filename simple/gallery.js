@@ -2216,5 +2216,6 @@ const simpleIcons = {
 "si_overleaf":{"title":"Overleaf","slug":"overleaf","hex":"47A141","source":"https://www.overleaf.com/for/press/media-resources","group":4,"jelly":"Sprout"},
 "si_ovh":{"title":"OVH","slug":"ovh","hex":"123F6D","source":"https://www.ovh.com/ca/en/newsroom/","group":5,"jelly":"Chevron"},
 "si_owasp":{"title":"OWASP","slug":"owasp","hex":"000000","source":"https://github.com/OWASP/www-event-2020-07-virtual/blob/eefbef6c1afdd1dee2af11e7f44ad005b25ad48c/assets/images/logo.svg","group":8,"jelly":"Approval"},
-"si_dependencycheck":{"title":"OWASP Dependency-Check","slug":"dependencycheck","hex":"F78D0A","source":"https://github.com/jeremylong/DependencyCheck/blob/8ee82149179c6faeca78727e57039e987c387e26/src/site/resources/images/logo.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Context"}
+"si_dependencycheck":{"title":"OWASP Dependency-Check","slug":"dependencycheck","hex":"F78D0A","source":"https://github.com/jeremylong/DependencyCheck/blob/8ee82149179c6faeca78727e57039e987c387e26/src/site/resources/images/logo.svg","license":{"type":"Apache-2.0"},"group":2,"jelly":"Context"},
+"si_owncloud":{"title":"ownCloud","slug":"owncloud","hex":"041E42","source":"https://owncloud.com","group":5,"jelly":"Cloud"}
 }
