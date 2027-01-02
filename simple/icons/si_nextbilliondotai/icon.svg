@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nextbilliondotai" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    .si_nextbilliondotai_pin {
+      stroke: #ffbd33;
+      stroke-width: 2.42;
+      stroke-dasharray: .02 150;
+      stroke-dashoffset: 8;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nextbilliondotai_arch { --si_nextbilliondotai_action: si_nextbilliondotai_depart }
+      .si_nextbilliondotai_turn { --si_nextbilliondotai_action: si_nextbilliondotai_arrive }
+      .si_nextbilliondotai_hub { --si_nextbilliondotai_action: si_nextbilliondotai_cross }
+      .si_nextbilliondotai_first { --si_nextbilliondotai_action: si_nextbilliondotai_out }
+      .si_nextbilliondotai_last { --si_nextbilliondotai_action: si_nextbilliondotai_back }
+      .si_nextbilliondotai_play, svg.si_nextbilliondotai:hover .si_nextbilliondotai_again {
+        transform-origin: 12px 12px;
+        animation: var(--si_nextbilliondotai_action) .8s ease-in-out;
+      }
+      svg.si_nextbilliondotai:hover .si_nextbilliondotai_play { transform: none !important }
+      @keyframes si_nextbilliondotai_depart {
+        0%, 65%, 100% { transform: scale(1) }
+        7% { transform: scale(1.04,.8) }
+        17% { transform: scale(.92,1.054) }
+        29% { transform: scale(1.047,.93) }
+        43% { transform: scale(.945,1.03) }
+        54% { transform: scale(1.018,.99) }
+      }
+      @keyframes si_nextbilliondotai_arrive {
+        0%, 35%, 96%, 100% { transform: scale(1) }
+        44% { transform: scale(.82,1.035) }
+        58% { transform: scale(1.053,.91) }
+        68% { transform: scale(.926,1.052) }
+        80% { transform: scale(1.035,.935) }
+        89% { transform: scale(.985,1.023) }
+      }
+      @keyframes si_nextbilliondotai_out {
+        0% { stroke-dashoffset: 0; stroke-width: 0 }
+        6% { stroke-dashoffset: -6; stroke-width: 2.42; animation-timing-function: linear }
+        45% { stroke-dashoffset: -99.98; stroke-width: 2.42 }
+        45.1%,100% { stroke-dashoffset: -100; stroke-width: 0 }
+      }
+      @keyframes si_nextbilliondotai_back {
+        0%,44.9% { stroke-dashoffset: 0; stroke-width: 0 }
+        45% { stroke-dashoffset: 0; stroke-width: 2.42; animation-timing-function: linear }
+        82% { stroke-dashoffset: -94; stroke-width: 2.42 }
+        89%,100% { stroke-dashoffset: -99.98; stroke-width: 0 }
+      }
+      @keyframes si_nextbilliondotai_cross {
+        0%, 25%, 37%, 68%, 78%, 100% { transform: scale(1) }
+        5%, 45%, 86% { transform: scale(.08) }
+        14%, 55% { transform: scale(1.22) }
+        93% { transform: scale(1.33,.87) }
+        97% { transform: scale(.95,1.08) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_nextbilliondotai_north" pathLength="100" d="M12 12V7.3a4.7 4.7 0 0 0-9.4 0v3.55Q2.6 12 3.75 12H12"/>
+    <path id="si_nextbilliondotai_south" pathLength="100" d="M12 12h4.7a4.7 4.7 0 1 1-4.7 4.7Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#9374fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_nextbilliondotai_arch si_nextbilliondotai_play">
+      <g class="si_nextbilliondotai_again">
+        <use href="#si_nextbilliondotai_north"/>
+        <g class="si_nextbilliondotai_pin si_nextbilliondotai_first si_nextbilliondotai_play">
+          <use class="si_nextbilliondotai_again" href="#si_nextbilliondotai_north"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_nextbilliondotai_turn si_nextbilliondotai_play">
+      <g class="si_nextbilliondotai_again">
+        <use href="#si_nextbilliondotai_south"/>
+        <g class="si_nextbilliondotai_pin si_nextbilliondotai_last si_nextbilliondotai_play">
+          <use class="si_nextbilliondotai_again" href="#si_nextbilliondotai_south"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_nextbilliondotai_hub si_nextbilliondotai_play">
+    <rect class="si_nextbilliondotai_again" x="11" y="11" width="2" height="2" fill="#602bd4"/>
+  </g>
+</svg>
