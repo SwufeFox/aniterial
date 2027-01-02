@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_octoprint" width="128" height="128" viewBox="0 0 24 24" fill="#14BA1D">
+  <title>OctoPrint</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes si_octoprint_feed {
+        0%,12% { stroke-dashoffset:100 }
+        42% { stroke-dashoffset:54.2 }
+        58% { stroke-dashoffset:22 }
+        66% { stroke-dashoffset:11.8 }
+        74%,100% { stroke-dashoffset:0 }
+      }
+      @keyframes si_octoprint_slide {
+        0%,12% { transform:translateX(-4.65px) }
+        42% { transform:translateX(2.95px); animation-timing-function:cubic-bezier(.33,.52,.66,1) }
+        50% { transform:translateX(4.65px); animation-timing-function:cubic-bezier(.34,0,.67,.48) }
+        58% { transform:translateX(2.95px) }
+        66% { transform:translateX(1.25px); animation-timing-function:cubic-bezier(.33,.52,.66,1) }
+        74%,100% { transform:translateX(0) }
+      }
+      @keyframes si_octoprint_lift {
+        0%,42% { transform:translateY(4.65px); animation-timing-function:cubic-bezier(.34,0,.67,.48) }
+        50% { transform:translateY(2.95px); animation-timing-function:cubic-bezier(.33,.52,.66,1) }
+        58%,66% { transform:translateY(1.25px); animation-timing-function:cubic-bezier(.34,0,.67,.48) }
+        74% { transform:translateY(0) }
+        80% { transform:translateY(-.27px) }
+        87% { transform:translateY(.1px) }
+        94%,100% { transform:translateY(0) }
+      }
+      @keyframes si_octoprint_pressure {
+        0%,33%,57%,94%,100% { transform:scale(1) }
+        11% { transform:scale(1.055,.84) }
+        22% { transform:scale(.95,1.06) }
+        47% { transform:scale(.93,1.04) }
+        69% { transform:scale(1.07,.92) }
+        79% { transform:scale(.98,1.025) }
+        86% { transform:scale(1.015,.98) }
+      }
+      @keyframes si_octoprint_fins {
+        0%,36%,65%,100% { transform:scaleY(1) }
+        15% { transform:scaleY(.64) }
+        25% { transform:scaleY(1.18) }
+        49% { transform:scaleY(.74) }
+        74% { transform:scaleY(.72) }
+        84% { transform:scaleY(1.1) }
+        92% { transform:scaleY(.96) }
+      }
+      .si_octoprint_feed,svg.si_octoprint:hover .si_octoprint_feed > g { animation:si_octoprint_feed .8s linear }
+      .si_octoprint_slide,svg.si_octoprint:hover .si_octoprint_slide > g { animation:si_octoprint_slide .8s linear }
+      .si_octoprint_lift,svg.si_octoprint:hover .si_octoprint_lift > g { animation:si_octoprint_lift .8s linear }
+      .si_octoprint_pressure,svg.si_octoprint:hover .si_octoprint_pressure > g { transform-origin:12px 16.9px; animation:si_octoprint_pressure .8s ease-in-out }
+      .si_octoprint_fins,svg.si_octoprint:hover .si_octoprint_fins > g { transform-origin:12px 5.1px; animation:si_octoprint_fins .8s ease-in-out }
+      svg.si_octoprint:hover .si_octoprint_feed { stroke-dashoffset:0!important }
+      svg.si_octoprint:hover :is(.si_octoprint_lift,.si_octoprint_slide,.si_octoprint_pressure,.si_octoprint_fins) { transform:none!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_octoprint_feed"><g>
+    <path d="M7.35 21.55H14.95a1.7 1.7 0 0 0 0-3.4h-1.7A1.25 1.25 0 0 1 12 16.9"
+      pathLength="100" stroke-dasharray="101 120" stroke="#14BA1D" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+  </g></g>
+  <g class="si_octoprint_lift"><g>
+    <rect x="2.45" y="7.7" width="19.1" height="2.4" rx="1.2"/>
+    <g class="si_octoprint_slide"><g>
+      <g class="si_octoprint_pressure"><g>
+        <rect x="10.85" y="14.6" width="2.3" height="3.45" rx="1.15"/>
+        <path fill="#4CD429" d="M8.7 12.6h6.6v.55q0 .36-.2 .65l-1.24 1.77q-.2 .28-.58 .28h-2.56q-.38 0-.58-.28L8.9 13.8q-.2-.29-.2-.65Z"/>
+        <rect x="5.65" y="4" width="12.7" height="9.3" rx="2.2"/>
+        <rect x="8.85" y="5.85" width="6.3" height="6.3" rx="1.85" fill="#fff"/>
+        <rect x="10.2" y="7.2" width="3.6" height="3.6" rx="1.05"/>
+        <g class="si_octoprint_fins"><g>
+          <path fill="#977CFF" d="M7.3 4.6v-2a1.05 1.05 0 0 1 2.1 0v.95h1.55V2.6a1.05 1.05 0 0 1 2.1 0v.95h1.55V2.6a1.05 1.05 0 0 1 2.1 0v2q0 .5-.5 .5H7.8q-.5 0-.5-.5Z"/>
+        </g></g>
+      </g></g>
+    </g></g>
+  </g></g>
+</svg>

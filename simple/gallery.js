@@ -2121,5 +2121,6 @@ const simpleIcons = {
 "si_oclif":{"title":"oclif","slug":"oclif","hex":"000000","source":"https://github.com/oclif/oclif.github.io/blob/2356a96dbaf0d3791ec2ddce3b08ccd78408e0a0/website/static/img/oclif.svg","group":8,"jelly":"Terminal"},
 "si_octanerender":{"title":"Octane Render","slug":"octanerender","hex":"000000","source":"https://render.otoy.com/forum/viewtopic.php?f=9&t=359","aliases":{"aka":["otoy"]},"group":8,"jelly":"Camera"},
 "si_octave":{"title":"Octave","slug":"octave","hex":"0790C0","source":"https://www.gnu.org/software/octave/","group":5,"jelly":"Workflow"},
-"si_octobercms":{"title":"October CMS","slug":"octobercms","hex":"DB6A26","source":"https://octobercms.com","group":2,"jelly":"Sprout"}
+"si_octobercms":{"title":"October CMS","slug":"octobercms","hex":"DB6A26","source":"https://octobercms.com","group":2,"jelly":"Sprout"},
+"si_octoprint":{"title":"OctoPrint","slug":"octoprint","hex":"13C100","source":"https://github.com/OctoPrint/OctoPrint/blob/53b9b6185781c07e8c4744a6e28462e96448f249/src/octoprint/static/img/mask.svg","group":4,"jelly":"Memory"}
 }
