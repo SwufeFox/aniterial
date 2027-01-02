@@ -2025,5 +2025,6 @@ const simpleIcons = {
 "si_neo4j":{"title":"Neo4j","slug":"neo4j","hex":"4581C3","source":"https://neo4j.com/brand/#logo","guidelines":"https://neo4j.com/brand/#logo","group":5,"jelly":"Branch"},
 "si_neon":{"title":"Neon","slug":"neon","hex":"34D59A","source":"https://neon.com/brand","guidelines":"https://neon.com/brand","group":4,"jelly":"Bookmark"},
 "si_neovim":{"title":"Neovim","slug":"neovim","hex":"57A143","source":"https://neovim.io","license":{"type":"CC-BY-SA-3.0"},"group":4,"jelly":"Enter"},
-"si_neptune":{"title":"Neptune","slug":"neptune","hex":"5B69C2","source":"https://neptune.ai","group":5,"jelly":"Activity"}
+"si_neptune":{"title":"Neptune","slug":"neptune","hex":"5B69C2","source":"https://neptune.ai","group":5,"jelly":"Activity"},
+"si_nestjs":{"title":"NestJS","slug":"nestjs","hex":"E0234E","source":"https://nestjs.com","group":1,"jelly":"Flame"}
 }
