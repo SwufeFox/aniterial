@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_playerdotme" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_playerdotme_drop {
+        0%   { transform: translateY(-5px) rotate(-7deg) scale(.82,.76) }
+        19%  { transform: translateY(-3.45px) rotate(-4deg) scale(.86,.85) }
+        33%  { transform: translateY(.1px) rotate(2deg) scale(.94,1.01) }
+        43%  { transform: translateY(.1px) rotate(4deg) scale(1.17,.79) }
+        62%  { transform: translateY(-.18px) rotate(-2deg) scale(.95,1.025) }
+        79%  { transform: translateY(0) rotate(1deg) scale(1.04,.96) }
+        100% { transform: translateY(0) rotate(0deg) scale(1) }
+      }
+      @keyframes si_playerdotme_fold {
+        0%   { transform: scaleY(.64) }
+        32%  { transform: scaleY(.85) }
+        48%  { transform: scaleY(1.26) }
+        66%  { transform: scaleY(.89) }
+        83%  { transform: scaleY(1.04) }
+        100% { transform: scaleY(1) }
+      }
+      @keyframes si_playerdotme_curl {
+        0%, 23% { transform: skewX(-12deg) scaleY(.6) }
+        43%     { transform: skewX(-7deg) scaleY(.78) }
+        57%     { transform: skewX(8deg) scaleY(1.25) }
+        75%     { transform: skewX(-4deg) scaleY(.91) }
+        89%     { transform: skewX(2deg) scaleY(1.04) }
+        100%    { transform: skewX(0deg) scaleY(1) }
+      }
+      .si_playerdotme_pin, svg.si_playerdotme:hover .si_playerdotme_pin > g {
+        transform-origin: 10px 22.45px;
+        animation: si_playerdotme_drop .75s cubic-bezier(.34,0,.42,1);
+      }
+      .si_playerdotme_left, svg.si_playerdotme:hover .si_playerdotme_left > g {
+        transform-origin: 10px 8.5px;
+        animation: si_playerdotme_fold .78s ease-in-out;
+      }
+      .si_playerdotme_right, svg.si_playerdotme:hover .si_playerdotme_right > g {
+        transform-origin: 15.6px 9.5px;
+        animation: si_playerdotme_curl .8s ease-in-out;
+      }
+      svg.si_playerdotme:hover .si_playerdotme_pin,
+      svg.si_playerdotme:hover .si_playerdotme_left,
+      svg.si_playerdotme:hover .si_playerdotme_right { transform: none !important }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_playerdotme_outline">
+      <path d="M4 9.5a8 8 0 1 1 16 0c0 3.68-2.48 6.8-5.87 7.72-.51.14-.85-.12-.85-.64v-2.72c0-.35.14-.53.46-.68A4.1 4.1 0 1 0 9.95 13c.29.17.41.36.41.68v8.2c0 .69-.75.88-1.14.33C6.8 18.85 4 13.49 4 9.5Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_playerdotme_pin">
+    <g>
+      <g clip-path="url(#si_playerdotme_outline)">
+        <path fill="#F34383" d="M2 0H22V24H2Z"/>
+        <g fill="#BE3299">
+          <g class="si_playerdotme_left">
+            <g>
+              <path d="M3.94 7.52C4.5 10.53 7.6 13.12 11.8 13.25v4.32C7.47 17.38 3.94 12.71 3.94 7.52Z"/>
+            </g>
+          </g>
+          <g class="si_playerdotme_right">
+            <g>
+              <path d="M12 9.5h3.6v4.32c0 1.38 1.56 1.88 2.65.89L21 21H12Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
