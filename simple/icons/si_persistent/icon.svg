@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_persistent">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_persistent_flex { transform-origin:12.2px 11.7px; --si_persistent_motion:si_persistent_flexure }
+      .si_persistent_low { transform-origin:7.55px 16.35px; --si_persistent_motion:si_persistent_curl }
+      .si_persistent_high { transform-origin:16.55px 6.9px; --si_persistent_motion:si_persistent_return }
+      .si_persistent_flow { --si_persistent_motion:si_persistent_travel }
+      .si_persistent_auto, svg.si_persistent:hover .si_persistent_again {
+        animation:var(--si_persistent_motion) .8s cubic-bezier(.36,0,.28,1)
+      }
+      .si_persistent_flow.si_persistent_auto, svg.si_persistent:hover .si_persistent_flow.si_persistent_again {
+        animation-timing-function:linear
+      }
+      svg.si_persistent:hover .si_persistent_auto { transform:none!important }
+      svg.si_persistent:hover .si_persistent_flow.si_persistent_auto { stroke-dashoffset:22!important }
+    }
+    @keyframes si_persistent_flexure {
+      0% { transform:rotate(3deg) scale(.91,.89) }
+      24% { transform:rotate(-4deg) scale(1.055,.93) }
+      45% { transform:rotate(3deg) scale(.93,1.06) }
+      66% { transform:rotate(-2deg) scale(1.04,.95) }
+      82% { transform:rotate(1deg) scale(.985,1.016) }
+      95%,100% { transform:none }
+    }
+    @keyframes si_persistent_curl {
+      0%,7% { transform:rotate(31deg) }
+      33% { transform:rotate(-21deg) }
+      49% { transform:rotate(7deg) }
+      63% { transform:rotate(-2deg) }
+      76%,100% { transform:none }
+    }
+    @keyframes si_persistent_return {
+      0%,40% { transform:none }
+      55% { transform:rotate(-29deg) }
+      74% { transform:rotate(21deg) }
+      86% { transform:rotate(-6deg) }
+      94% { transform:rotate(2deg) }
+      100% { transform:none }
+    }
+    @keyframes si_persistent_travel {
+      0% { stroke-dashoffset:22 }
+      14% { stroke-dashoffset:7 }
+      43% { stroke-dashoffset:-35 }
+      75% { stroke-dashoffset:-85 }
+      96%,100% { stroke-dashoffset:-107 }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_persistent_ribbon">
+      <path d="M8.4 10.1a1.09 1.09 0 0 1 0 2.18H8c-2.68 0-4.7 1.69-4.7 4.15 0 2.24 1.81 3.96 4.13 3.96 2.1 0 3.56-1.7 3.56-4.17V7.07c0-3.11 2.4-5.57 5.5-5.57 3.23 0 5.61 2.44 5.61 5.42 0 3.04-2.4 5.36-5.41 5.36h-.65a1.09 1.09 0 0 1 0-2.18h.46c1.9 0 3.03-1.43 3.03-3.13 0-1.63-1.31-2.89-3.03-2.89-1.69 0-3.05 1.29-3.05 3.15v8.98c0 3.61-2.52 6.29-5.89 6.29-3.21 0-5.66-2.64-5.66-5.92 0-3.65 2.6-6.48 6.1-6.48Z"/>
+    </clipPath>
+    <path id="si_persistent_course" pathLength="100" d="M8.4 11.19H8c-3.12 0-5.41 2.28-5.41 5.31 0 2.79 2.11 4.92 4.9 4.92 2.75 0 4.73-2.19 4.73-5.21V7.1c0-2.53 1.88-4.32 4.28-4.32s4.32 1.83 4.32 4.17c0 2.38-1.82 4.24-4.32 4.24h-.46"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_persistent_flex si_persistent_auto">
+    <g class="si_persistent_flex si_persistent_again">
+      <g clip-path="url(#si_persistent_ribbon)">
+        <path fill="#fc5e0a" d="M0 0h24v24H0z"/>
+        <g fill="#ff9a2c">
+          <g class="si_persistent_low si_persistent_auto">
+            <g class="si_persistent_low si_persistent_again">
+              <path d="M4.3 13.6C.75 17.34 2.65 23.6 7.6 23.6c3.97 0 6.09-2.82 5.84-8.45-.45 3.62-2.9 5.76-5.7 5.65-3.12-.12-5.57-3.36-3.44-7.2Z"/>
+            </g>
+          </g>
+          <g class="si_persistent_high si_persistent_auto">
+            <g class="si_persistent_high si_persistent_again">
+              <path d="M14.5 4.95c3.28-2.94 6.72-1.19 6.72 2.02 0 2.75-2.39 5.02-5.25 5.02 1.03-.38.97-1.63-.07-2.06l2.76-3.9Z"/>
+            </g>
+          </g>
+        </g>
+        <g fill="none" stroke="#ffdc78" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="17 135" stroke-dashoffset="22">
+          <use href="#si_persistent_course" class="si_persistent_flow si_persistent_auto"/>
+          <use href="#si_persistent_course" class="si_persistent_flow si_persistent_again"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
