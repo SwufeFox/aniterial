@@ -2076,5 +2076,6 @@ const simpleIcons = {
 "si_nodegui":{"title":"NodeGui","slug":"nodegui","hex":"000000","source":"https://github.com/nodegui/nodegui/blob/740a371981b555e94d4e7aaa734a80532cecfb16/extras/logo/nodegui.svg","group":8,"jelly":"Code"},
 "si_nodemon":{"title":"Nodemon","slug":"nodemon","hex":"76D04B","source":"https://nodemon.io","group":4,"jelly":"Approval"},
 "si_nokia":{"title":"Nokia","slug":"nokia","hex":"005AFF","source":"https://www.nokia.com","group":5,"jelly":"Share"},
-"si_nomad":{"title":"Nomad","slug":"nomad","hex":"00CA8E","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":4,"jelly":"Model"}
+"si_nomad":{"title":"Nomad","slug":"nomad","hex":"00CA8E","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":4,"jelly":"Model"},
+"si_norco":{"title":"Norco","slug":"norco","hex":"00FF00","source":"https://www.norco.com","group":4,"jelly":"Activity"}
 }
