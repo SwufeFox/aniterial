@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_onestream" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_onestream_body, svg.si_onestream:hover .si_onestream_body_replay {
+        transform-origin: 12px 12px;
+        animation: si_onestream_spring 750ms ease-in-out;
+      }
+      .si_onestream_in, svg.si_onestream:hover .si_onestream_in_replay {
+        animation: si_onestream_gather 205ms ease-in-out;
+      }
+      .si_onestream_out, svg.si_onestream:hover .si_onestream_out_replay {
+        animation: si_onestream_release 800ms ease-in-out;
+      }
+      .si_onestream_wave, svg.si_onestream:hover .si_onestream_wave_replay {
+        animation: si_onestream_flow 800ms linear;
+      }
+      svg.si_onestream:hover .si_onestream_body { transform: none !important }
+      svg.si_onestream:hover .si_onestream_in,
+      svg.si_onestream:hover .si_onestream_out { stroke-dashoffset: 0 !important }
+      svg.si_onestream:hover .si_onestream_wave { stroke-dashoffset: 10 !important }
+      @keyframes si_onestream_spring {
+        0%, 100% { transform: rotate(0deg) scale(1,1) }
+        21% { transform: rotate(-10deg) scale(1.045,.87) }
+        48% { transform: rotate(6deg) scale(.94,1.065) }
+        69% { transform: rotate(-2.5deg) scale(1.028,.966) }
+        86% { transform: rotate(.7deg) scale(.993,1.009) }
+      }
+      @keyframes si_onestream_gather {
+        0%, 100% { stroke-dashoffset: 0 }
+        46% { stroke-dashoffset: -5 }
+      }
+      @keyframes si_onestream_release {
+        0%, 34%, 100% { stroke-dashoffset: 0 }
+        63% { stroke-dashoffset: 7 }
+        77%, 92% { stroke-dashoffset: 0 }
+        83% { stroke-dashoffset: 1.45 }
+      }
+      @keyframes si_onestream_flow {
+        0%, 24% { stroke-dashoffset: 10 }
+        100% { stroke-dashoffset: -74 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_onestream_body" fill="none" stroke="#704FF0" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_onestream_body_replay">
+      <g class="si_onestream_in" stroke-dasharray="28 60">
+        <g class="si_onestream_in_replay">
+          <path d="M21.22 10.8A9.3 9.3 0 0 1 4.31 17.23"/>
+        </g>
+      </g>
+      <g class="si_onestream_out" stroke-dasharray="25 60">
+        <g class="si_onestream_out_replay">
+          <path d="M19.69 6.77A9.3 9.3 0 0 0 2.78 13.2"/>
+        </g>
+      </g>
+      <path stroke="#A17AFF" stroke-width="2.32" d="M4.31 17.23H5.08C8.72 17.23 11.14 15.36 12 12S15.28 6.77 18.92 6.77H19.69"/>
+      <g class="si_onestream_wave" stroke="#D7C4FF" stroke-width="1.15" stroke-dasharray="8 110" stroke-dashoffset="10">
+        <g class="si_onestream_wave_replay">
+          <path d="M21.22 10.8A9.3 9.3 0 0 1 4.31 17.23H5.08C8.72 17.23 11.14 15.36 12 12S15.28 6.77 18.92 6.77H19.69A9.3 9.3 0 0 0 2.78 13.2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
