@@ -2201,5 +2201,6 @@ const simpleIcons = {
 "si_orcid":{"title":"ORCID","slug":"orcid","hex":"A6CE39","source":"https://orcid.figshare.com/articles/figure/ORCID_iD_icon_graphics/5008697","guidelines":"https://info.orcid.org/brand-guidelines/","group":4,"jelly":"User"},
 "si_org":{"title":"Org","slug":"org","hex":"77AA99","source":"https://orgmode.org","group":4,"jelly":"Upload"},
 "si_organicmaps":{"title":"Organic Maps","slug":"organicmaps","hex":"006C35","source":"https://organicmaps.app","group":4,"jelly":"Location"},
-"si_origin":{"title":"Origin","slug":"origin","hex":"F56C2D","source":"https://www.origin.com/gbr/en-us/store","group":2,"jelly":"Flame"}
+"si_origin":{"title":"Origin","slug":"origin","hex":"F56C2D","source":"https://www.origin.com/gbr/en-us/store","group":2,"jelly":"Flame"},
+"si_ory":{"title":"Ory","slug":"ory","hex":"4F46E5","source":"https://www.ory.com/brand","guidelines":"https://www.ory.com/brand","group":5,"jelly":"Sort"}
 }
