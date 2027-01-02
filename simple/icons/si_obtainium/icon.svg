@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_obtainium" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_obtainium_tray, .si_obtainium_tray > g { transform-origin: 12px 13.5px }
+      .si_obtainium_drop, .si_obtainium_drop > g { transform-origin: 12px 10px }
+      .si_obtainium_fold, .si_obtainium_fold > g { transform-origin: 23px 10px }
+      .si_obtainium_tray, svg.si_obtainium:hover .si_obtainium_tray > g {
+        animation: si_obtainium_catch 800ms ease-in-out;
+      }
+      .si_obtainium_drop, svg.si_obtainium:hover .si_obtainium_drop > g {
+        animation: si_obtainium_download 800ms ease-in-out;
+      }
+      .si_obtainium_fold, svg.si_obtainium:hover .si_obtainium_fold > g {
+        animation: si_obtainium_flex 800ms ease-in-out;
+      }
+      svg.si_obtainium:hover .si_obtainium_auto { transform: none !important }
+      @keyframes si_obtainium_download {
+        0%, 94%, 100% { transform: translateY(0) }
+        19% { transform: translateY(-1.55px); animation-timing-function: cubic-bezier(.4,0,.78,.65) }
+        42% { transform: translateY(2.9px); animation-timing-function: ease-out }
+        62% { transform: translateY(-.68px) }
+        79% { transform: translateY(.27px) }
+      }
+      @keyframes si_obtainium_catch {
+        0%, 93%, 100% { transform: translateY(0) scale(1) }
+        23% { transform: translateY(-.31px) scale(.968,1.035) }
+        37% { transform: translateY(-.16px) scale(.985,1.02) }
+        49% { transform: translateY(.56px) scale(1.044,.9) }
+        67% { transform: translateY(-.24px) scale(.977,1.04) }
+        81% { transform: translateY(.1px) scale(1.011,.982) }
+      }
+      @keyframes si_obtainium_flex {
+        0%, 11%, 100% { transform: rotate(0deg) }
+        29% { transform: rotate(6deg) }
+        52% { transform: rotate(-11deg) }
+        71% { transform: rotate(4.5deg) }
+        86% { transform: rotate(-1.7deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_obtainium_cut" maskUnits="userSpaceOnUse" x="-5" y="-5" width="35" height="36">
+      <path fill="white" d="M6.32 4.12H9.8Q10.8 4.12 10.8 5.12V6.25H13.2V5.12Q13.2 4.12 14.2 4.12H17.68Q18.68 4.12 19.29 4.86L22.86 9.19Q23.55 10.03 22.83 10.88L12.84 22.32Q12 23.28 11.16 22.32L1.17 10.88Q.45 10.03 1.14 9.19L4.71 4.86Q5.32 4.12 6.32 4.12Z"/>
+      <g class="si_obtainium_drop si_obtainium_auto">
+        <g>
+          <path fill="black" d="M10.8 0V9.07Q10.8 9.85 10.02 9.85H8.32C7.67 9.85 7.5 10.35 7.93 10.85L11.47 14.9Q12 15.5 12.53 14.9L16.07 10.85C16.5 10.35 16.33 9.85 15.68 9.85H13.98Q13.2 9.85 13.2 9.07V0Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(-20 12 10)">
+    <g class="si_obtainium_tray si_obtainium_auto">
+      <g>
+        <g mask="url(#si_obtainium_cut)">
+          <path fill="#7542F4" d="M-3-3H27V27H-3Z"/>
+          <g class="si_obtainium_fold si_obtainium_auto">
+            <g>
+              <path fill="#BF96FF" d="M12.35-2H26V13H24C23.45 10.85 22.71 9.85 20.95 9.85H12.35Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

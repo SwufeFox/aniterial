@@ -2113,5 +2113,6 @@ const simpleIcons = {
 "si_obb":{"title":"ÖBB","slug":"obb","hex":"E40327","source":"https://presse.oebb.at/de/fotos-videos/oebb-logos","aliases":{"aka":["Österreichische Bundesbahnen"]},"group":1,"jelly":"Checkpoint"},
 "si_obsstudio":{"title":"OBS Studio","slug":"obsstudio","hex":"302E31","source":"https://commons.wikimedia.org/wiki/File:OBS.svg","group":8,"jelly":"Repost"},
 "si_observable":{"title":"Observable","slug":"observable","hex":"353E58","source":"https://observablehq.com","group":5,"jelly":"Eye"},
-"si_obsidian":{"title":"Obsidian","slug":"obsidian","hex":"7C3AED","source":"https://obsidian.md","guidelines":"https://obsidian.md/brand","group":6,"jelly":"Model"}
+"si_obsidian":{"title":"Obsidian","slug":"obsidian","hex":"7C3AED","source":"https://obsidian.md","guidelines":"https://obsidian.md/brand","group":6,"jelly":"Model"},
+"si_obtainium":{"title":"Obtainium","slug":"obtainium","hex":"D2BCFD","source":"https://github.com/ImranR98/Obtainium/blob/e5afe7521347c73382534a013c070b9c1da716c5/assets/graphics/icon.svg","group":6,"jelly":"Download"}
 }
