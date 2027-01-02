@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nodegui" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nodegui_window { --si_nodegui_motion: si_nodegui_open 740ms; transform-origin: 12px 12px }
+      .si_nodegui_first { --si_nodegui_motion: si_nodegui_tap 380ms 105ms; transform-origin: 4.75px 4.5px }
+      .si_nodegui_second { --si_nodegui_motion: si_nodegui_tap 380ms 190ms; transform-origin: 8.25px 4.5px }
+      .si_nodegui_code { --si_nodegui_motion: si_nodegui_pair 660ms; transform-origin: 12px 14.5px }
+      .si_nodegui_cursor { --si_nodegui_motion: si_nodegui_insert 800ms; transform-origin: 12px 14.5px }
+      .si_nodegui_play, svg.si_nodegui:hover .si_nodegui_repeat {
+        animation: var(--si_nodegui_motion) cubic-bezier(.35,0,.25,1);
+      }
+      svg.si_nodegui:hover .si_nodegui_play { transform: none !important; opacity: 1 !important }
+      .si_nodegui_repeat { transform-origin: inherit }
+      @keyframes si_nodegui_open {
+        0% { transform: translateY(1px) scale(.86,.64) }
+        28% { transform: translateY(-.45px) scale(.97,1.075) }
+        50% { transform: translateY(.28px) scale(1.048,.93) }
+        74% { transform: translateY(-.12px) scale(.985,1.02) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_nodegui_tap {
+        0%,100% { transform: translateY(0) scale(1) }
+        27% { transform: translateY(.48px) scale(1.12,.7) }
+        54% { transform: translateY(-.52px) scale(.92,1.17) }
+        80% { transform: translateY(.12px) scale(1.04,.94) }
+      }
+      @keyframes si_nodegui_pair {
+        0% { transform: scale(.86,.9) }
+        18% { transform: scale(.57,.77) }
+        43% { transform: scale(1.075,1.08) }
+        64% { transform: scale(.955,.96) }
+        83% { transform: scale(1.02,1.015) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_nodegui_insert {
+        0%,22% { transform: scale(1.25,.05); opacity: 0 }
+        29% { transform: scale(1.12,.3); opacity: 1 }
+        40% { transform: scale(.9,1.14) }
+        52% { transform: scale(1.08,.92) }
+        61% { transform: scale(1); opacity: 1 }
+        66%,77% { transform: scale(1); opacity: 0 }
+        82% { transform: scale(1.14,.86); opacity: 1 }
+        90% { transform: scale(.96,1.06) }
+        100% { transform: scale(1); opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nodegui_play si_nodegui_window">
+    <g class="si_nodegui_repeat">
+      <path fill="#B290FF" d="M1.5 7.5V6a4 4 0 0 1 4-4h13a4 4 0 0 1 4 4v1.5Z"/>
+      <path fill="#7134E8" d="M1.5 7h21v11a4 4 0 0 1-4 4h-13a4 4 0 0 1-4-4Z"/>
+      <g fill="#5821CA">
+        <g class="si_nodegui_play si_nodegui_first">
+          <g class="si_nodegui_repeat"><circle cx="4.75" cy="4.5" r="1"/></g>
+        </g>
+        <g class="si_nodegui_play si_nodegui_second">
+          <g class="si_nodegui_repeat"><circle cx="8.25" cy="4.5" r="1"/></g>
+        </g>
+      </g>
+      <g class="si_nodegui_play si_nodegui_code">
+        <g class="si_nodegui_repeat">
+          <path d="M8 11l-3.3 3.5L8 18m8-7 3.3 3.5L16 18" fill="none" stroke="#E4D6FF" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="si_nodegui_play si_nodegui_cursor">
+        <g class="si_nodegui_repeat"><rect x="11.05" y="9.15" width="1.9" height="10.7" rx=".95" fill="#FFF"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
