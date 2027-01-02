@@ -2137,5 +2137,6 @@ const simpleIcons = {
 "si_ollama":{"title":"Ollama","slug":"ollama","hex":"000000","source":"https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922","group":8,"jelly":"Voice"},
 "si_omadacloud":{"title":"Omada Cloud","slug":"omadacloud","hex":"10C1D0","source":"https://omada.tplinkcloud.com","group":5,"jelly":"Cloud"},
 "si_omarchy":{"title":"Omarchy","slug":"omarchy","hex":"9ECE6A","source":"https://omarchy.org","license":{"type":"MIT"},"group":4,"jelly":"Expand"},
-"si_onestream":{"title":"OneStream","slug":"onestream","hex":"000000","source":"https://brand.onestream.com/logo","guidelines":"https://brand.onestream.com/logo","group":8,"jelly":"Workflow"}
+"si_onestream":{"title":"OneStream","slug":"onestream","hex":"000000","source":"https://brand.onestream.com/logo","guidelines":"https://brand.onestream.com/logo","group":8,"jelly":"Workflow"},
+"si_onlyfans":{"title":"OnlyFans","slug":"onlyfans","hex":"00AFF0","source":"https://onlyfans.com/brand","guidelines":"https://onlyfans.com/brand","group":5,"jelly":"Key"}
 }
