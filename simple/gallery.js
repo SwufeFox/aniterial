@@ -2302,5 +2302,6 @@ const simpleIcons = {
 "si_piapro":{"title":"Piapro","slug":"piapro","hex":"E4007B","source":"https://magicalmirai.com","group":7,"jelly":"Mic"},
 "si_picardsurgeles":{"title":"Picard Surgelés","slug":"picardsurgeles","hex":"2D4999","source":"https://www.picard.fr","group":5,"jelly":"Context"},
 "si_picartodottv":{"title":"Picarto.TV","slug":"picartodottv","hex":"1DA456","source":"https://picarto.tv/site/press","group":4,"jelly":"Play"},
-"si_picnic":{"title":"Picnic","slug":"picnic","hex":"E1171E","source":"https://picnic.app/nl/feestdagen/","group":1,"jelly":"Cart"}
+"si_picnic":{"title":"Picnic","slug":"picnic","hex":"E1171E","source":"https://picnic.app/nl/feestdagen/","group":1,"jelly":"Cart"},
+"si_picpay":{"title":"PicPay","slug":"picpay","hex":"21C25E","source":"https://www.picpay.com/site/sobre-nos","group":4,"jelly":"Wallet"}
 }
