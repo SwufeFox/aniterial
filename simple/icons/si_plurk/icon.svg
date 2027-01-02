@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_plurk" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_plurk .si_plurk_load,
+      svg.si_plurk:hover .si_plurk_replay {
+        transform-origin: var(--si_plurk_pivot);
+        animation: var(--si_plurk_action) cubic-bezier(.3,0,.24,1) backwards;
+      }
+      svg.si_plurk:hover .si_plurk_load {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_plurk_receive {
+        0%, 100% { transform: translateY(0) scale(1); }
+        17% { transform: translateY(.85px) scale(1.043,.885); }
+        39% { transform: translateY(-.36px) scale(.948,1.063); }
+        61% { transform: translateY(.24px) scale(1.034,.962); }
+        82% { transform: translateY(-.08px) scale(.99,1.014); }
+      }
+      @keyframes si_plurk_post {
+        0% { opacity: 0; transform: translate(-.9px,2.2px) scale(.18,.18); }
+        20% { opacity: 1; }
+        38% { transform: translate(0,-1.42px) scale(.94,1.19); }
+        62% { transform: translate(0,.46px) scale(1.1,.86); }
+        81% { transform: translate(0,-.17px) scale(.98,1.04); }
+        100% { transform: translate(0,0) scale(1,1); }
+      }
+      @keyframes si_plurk_signal {
+        0% { opacity: 0; transform: translateX(0) scale(1,.62); }
+        24% { opacity: 1; }
+        46% { transform: translateX(.24px) scale(1.055,1.085); }
+        72% { transform: translateX(-.05px) scale(.995,.963); }
+        100% { transform: translateX(0) scale(1,1); }
+      }
+      @keyframes si_plurk_echo {
+        0% { opacity: 0; transform: translateX(0) scale(1,.73); }
+        24% { opacity: 1; }
+        43% { transform: translateX(1.1px) scale(1.122,1.023); }
+        69% { transform: translateX(-.1px) scale(.99,.975); }
+        86% { transform: translateX(.24px) scale(1.015,1.009); }
+        100% { transform: translateX(0) scale(1,1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_plurk_load" style="--si_plurk_pivot:12px 11.8px;--si_plurk_action:si_plurk_receive 740ms">
+    <g class="si_plurk_replay">
+      <path fill="#DE3541" d="M2.18 14.7C3.72 18.39 7.72 20.88 12 20.88C13.03 20.88 13.88 20.67 14.57 20.67C16.31 20.67 16.95 22.01 18.34 22.01C18.93 22.01 19.34 21.85 19.59 21.4L17.8 16 11 10Z"/>
+      <path fill="#FF574D" d="M2.18 14.7C1.73 13.63 1.5 12.49 1.5 11.28C1.5 5.95 6.1 1.95 12 1.95S22.5 5.95 22.5 11.28C22.5 14.07 21.21 16.56 19.61 17.9C18.64 18.72 19.35 19.29 19.64 20.13Q19.9 20.84 19.59 21.4C17.84 21.63 17.37 18.63 14.27 18.92C9.96 19.55 4.89 18.45 2.18 14.7Z"/>
+      <g fill="#91EFFF">
+        <g class="si_plurk_load" style="--si_plurk_pivot:3.95px 11.25px;--si_plurk_action:si_plurk_post 390ms">
+          <g class="si_plurk_replay"><circle cx="3.95" cy="11.25" r=".95"/></g>
+        </g>
+        <g class="si_plurk_load" style="--si_plurk_pivot:7.25px 11.25px;--si_plurk_action:si_plurk_post 390ms 80ms">
+          <g class="si_plurk_replay"><circle cx="7.25" cy="11.25" r=".95"/></g>
+        </g>
+        <g class="si_plurk_load" style="--si_plurk_pivot:10.55px 11.25px;--si_plurk_action:si_plurk_post 390ms 160ms">
+          <g class="si_plurk_replay"><circle cx="10.55" cy="11.25" r=".95"/></g>
+        </g>
+      </g>
+      <g fill="none" stroke="#FFF" stroke-width="1.85" stroke-linecap="round" style="--si_plurk_pivot:9.75px 11.25px">
+        <g class="si_plurk_load" style="--si_plurk_action:si_plurk_signal 440ms 295ms">
+          <g class="si_plurk_replay"><path d="M11.85 7.61A4.2 4.2 0 0 1 11.85 14.89"/></g>
+        </g>
+        <g class="si_plurk_load" style="--si_plurk_action:si_plurk_echo 440ms 360ms">
+          <g class="si_plurk_replay"><path d="M13.55 4.67A7.6 7.6 0 0 1 13.55 17.83"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
