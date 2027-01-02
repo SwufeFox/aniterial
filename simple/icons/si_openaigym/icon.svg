@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openaigym" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_openaigym_frame {
+        transform-origin: 12px 15.75px;
+        --si_openaigym_motion: si_openaigym_lift 740ms ease-in-out;
+      }
+      .si_openaigym_hub {
+        transform-origin: 12px 12px;
+        --si_openaigym_motion: si_openaigym_turn 800ms ease-in-out;
+      }
+      .si_openaigym_spokes {
+        --si_openaigym_motion: si_openaigym_extend 215ms 100ms ease-in backwards;
+      }
+      .si_openaigym_forks {
+        --si_openaigym_motion: si_openaigym_extend 205ms 300ms ease-out backwards;
+      }
+      .si_openaigym_start, svg.si_openaigym:hover .si_openaigym_repeat {
+        animation: var(--si_openaigym_motion);
+      }
+      svg.si_openaigym:hover .si_openaigym_start {
+        transform: none !important;
+        stroke-dasharray: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_openaigym_lift {
+        0%, 100% { transform: translateY(0) scale(1); }
+        21% { transform: translateY(.96px) scale(1.053,.835); }
+        49% { transform: translateY(-.4px) scale(.957,1.048); }
+        69% { transform: translateY(.18px) scale(1.018,.95); }
+        85% { transform: translateY(-.08px) scale(.994,1.013); }
+      }
+      @keyframes si_openaigym_turn {
+        0% { transform: rotate(-60deg) scale(.72); }
+        36% { transform: rotate(6deg) scale(1.07); }
+        54% { transform: rotate(-2deg) scale(.97); }
+        73% { transform: rotate(0deg) scale(1.045); }
+        87% { transform: rotate(0deg) scale(.983); }
+        100% { transform: rotate(0deg) scale(1); }
+      }
+      @keyframes si_openaigym_extend {
+        0% { stroke-dasharray: 4.2 9; stroke-dashoffset: 4.2; opacity: 0; }
+        9% { opacity: 1; }
+        100% { stroke-dasharray: 4.2 9; stroke-dashoffset: 0; opacity: 1; }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openaigym_frame si_openaigym_start" stroke="#0084a5" stroke-width="1.48" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_openaigym_frame si_openaigym_repeat">
+      <g class="si_openaigym_hub si_openaigym_start">
+        <g class="si_openaigym_hub si_openaigym_repeat">
+          <path d="M12 8.25 15.25 10.125V13.875L12 15.75 8.75 13.875V10.125Z"/>
+        </g>
+      </g>
+      <g class="si_openaigym_spokes si_openaigym_start">
+        <g class="si_openaigym_spokes si_openaigym_repeat">
+          <path d="M8.75 10.125V6.375M15.25 10.125V6.375M8.75 10.125 5.5 12M15.25 10.125 18.5 12M12 15.75 8.75 17.625M12 15.75 15.25 17.625"/>
+        </g>
+      </g>
+      <g class="si_openaigym_forks si_openaigym_start">
+        <g class="si_openaigym_forks si_openaigym_repeat">
+          <path d="M8.75 6.375 5.78 4.66M8.75 6.375 12 4.5M15.25 6.375 12 4.5M15.25 6.375 18.22 4.66
+                   M5.5 12 2.53 10.285M5.5 12V15.75M18.5 12 21.47 10.285M18.5 12V15.75
+                   M8.75 17.625 5.5 15.75M8.75 17.625V21.06M15.25 17.625 18.5 15.75M15.25 17.625V21.06"/>
+        </g>
+      </g>
+      <path stroke="#00bed9" stroke-width="1.54" d="M12 4.5 9.18 2.87Q8.75 2.62 8.32 2.87L5.93 4.25Q5.5 4.5 5.5 5V8.25L2.68 9.875Q2.25 10.125 2.25 10.625V13.375Q2.25 13.875 2.68 14.125L5.5 15.75V19Q5.5 19.5 5.93 19.75L8.32 21.13Q8.75 21.38 9.18 21.13L12 19.5 14.82 21.13Q15.25 21.38 15.68 21.13L18.07 19.75Q18.5 19.5 18.5 19V15.75L21.32 14.125Q21.75 13.875 21.75 13.375V10.625Q21.75 10.125 21.32 9.875L18.5 8.25V5Q18.5 4.5 18.07 4.25L15.68 2.87Q15.25 2.62 14.82 2.87Z"/>
+    </g>
+  </g>
+</svg>
