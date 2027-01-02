@@ -1964,5 +1964,6 @@ const simpleIcons = {
 "si_monogame":{"title":"MonoGame","slug":"monogame","hex":"E73C00","source":"https://www.monogame.net","group":2,"jelly":"Code"},
 "si_monoprix":{"title":"Monoprix","slug":"monoprix","hex":"FB1911","source":"https://www.monoprix.fr","group":1,"jelly":"Reply"},
 "si_monster":{"title":"Monster","slug":"monster","hex":"6D4C9F","source":"https://www.monster.com/press/","group":6,"jelly":"Search"},
-"si_monzo":{"title":"Monzo","slug":"monzo","hex":"14233C","source":"https://monzo.com/press/","group":5,"jelly":"Wallet"}
+"si_monzo":{"title":"Monzo","slug":"monzo","hex":"14233C","source":"https://monzo.com/press/","group":5,"jelly":"Wallet"},
+"si_moo":{"title":"Moo","slug":"moo","hex":"00945E","source":"https://www.moo.com/uk/about/press","group":4,"jelly":"Sprout"}
 }

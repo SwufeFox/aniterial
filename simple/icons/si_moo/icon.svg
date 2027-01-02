@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_moo" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="MOO">
+  <style>
+    @keyframes si_moo_land {
+      0%   { transform: translateY(-7px) scale(.7,.69); animation-timing-function: cubic-bezier(.46,0,.82,.56) }
+      25%  { transform: scale(.87,1.03); animation-timing-function: cubic-bezier(.18,.58,.36,1) }
+      38%  { transform: scale(1.32,.71) }
+      54%  { transform: scale(.92,1.03) }
+      64%  { transform: translateY(-1.9px) scale(.97,.93) }
+      76%  { transform: scale(1.09,.924) }
+      89%  { transform: scale(.978,1.018) }
+      100% { transform: none }
+    }
+    @keyframes si_moo_surge {
+      0%,16% { stroke-dashoffset: -3; stroke-dasharray: 5 60 }
+      34%    { stroke-dashoffset: -13; stroke-dasharray: 12 60 }
+      47%    { stroke-dashoffset: -23; stroke-dasharray: 8 60 }
+      69%    { stroke-dashoffset: -11.5; stroke-dasharray: 10.5 60 }
+      85%    { stroke-dashoffset: -15.6; stroke-dasharray: 9 60 }
+      100%   { stroke-dashoffset: -14.3; stroke-dasharray: 9.6 60 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_moo_drop, svg.si_moo:hover .si_moo_rebound {
+        transform-origin: 12px 22.4px;
+        animation: si_moo_land 760ms ease-in-out;
+      }
+      .si_moo_arc, svg.si_moo:hover .si_moo_ripple {
+        animation: si_moo_surge 800ms ease-in-out;
+      }
+      svg.si_moo:hover .si_moo_drop { transform: none !important }
+      svg.si_moo:hover .si_moo_arc {
+        stroke-dashoffset: -14.3 !important;
+        stroke-dasharray: 9.6 60 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_moo_drop" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_moo_rebound">
+      <path stroke="#00A574" d="M12 2.65C10.3 5.26 5.9 12.04 5.9 15.25a6.1 6.1 0 0 0 12.2 0C18.1 12.04 13.7 5.26 12 2.65Z"/>
+      <g class="si_moo_arc" stroke-dasharray="9.6 60" stroke-dashoffset="-14.3">
+        <path class="si_moo_ripple" stroke="#28D19D" d="M12 2.65C10.3 5.26 5.9 12.04 5.9 15.25a6.1 6.1 0 0 0 12.2 0C18.1 12.04 13.7 5.26 12 2.65Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
