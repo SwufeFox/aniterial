@@ -2037,5 +2037,6 @@ const simpleIcons = {
 "si_netim":{"title":"Netim","slug":"netim","hex":"FE8427","source":"https://www.netim.com","group":2,"jelly":"Workflow"},
 "si_nette":{"title":"Nette","slug":"nette","hex":"3484D2","source":"https://nette.org/en/logo","guidelines":"https://nette.org/en/logo","group":5,"jelly":"Share"},
 "si_netto":{"title":"Netto","slug":"netto","hex":"FFE500","source":"https://www.netto-online.de/INTERSHOP/static/WFS/Plus-NettoDE-Site/-/-/de_DE/css/images/netto-logo.svg","group":3,"jelly":"Tag"},
-"si_neutralinojs":{"title":"Neutralinojs","slug":"neutralinojs","hex":"F89901","source":"https://github.com/neutralinojs/design-guide/blob/52a7232598ff22cddd810a3079e09a2cc2892609/logo/neutralinojs_logo_vector.svg","group":2,"jelly":"Sparkles"}
+"si_neutralinojs":{"title":"Neutralinojs","slug":"neutralinojs","hex":"F89901","source":"https://github.com/neutralinojs/design-guide/blob/52a7232598ff22cddd810a3079e09a2cc2892609/logo/neutralinojs_logo_vector.svg","group":2,"jelly":"Sparkles"},
+"si_newapi":{"title":"New API","slug":"newapi","hex":"A39AE6","source":"https://www.newapi.ai","group":5,"jelly":"Moon"}
 }
