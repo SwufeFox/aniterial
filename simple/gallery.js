@@ -2177,5 +2177,6 @@ const simpleIcons = {
 "si_opensearch":{"title":"OpenSearch","slug":"opensearch","hex":"005EB8","source":"https://opensearch.org/trademark-brand-policy.html","guidelines":"https://opensearch.org/trademark-brand-policy.html","group":5,"jelly":"Search"},
 "si_openssl":{"title":"OpenSSL","slug":"openssl","hex":"721412","source":"https://www.openssl.org","group":1,"jelly":"Lock"},
 "si_openstack":{"title":"OpenStack","slug":"openstack","hex":"ED1944","source":"https://www.openstack.org/brand/openstack-logo/","guidelines":"https://www.openstack.org/brand/openstack-logo/","group":1,"jelly":"Stop"},
-"si_openstreetmap":{"title":"OpenStreetMap","slug":"openstreetmap","hex":"7EBC6F","source":"https://www.openstreetmap.org","guidelines":"https://wiki.osmfoundation.org/wiki/Trademark_Policy","group":4,"jelly":"Search"}
+"si_openstreetmap":{"title":"OpenStreetMap","slug":"openstreetmap","hex":"7EBC6F","source":"https://www.openstreetmap.org","guidelines":"https://wiki.osmfoundation.org/wiki/Trademark_Policy","group":4,"jelly":"Search"},
+"si_opensuse":{"title":"openSUSE","slug":"opensuse","hex":"73BA25","source":"https://github.com/openSUSE/artwork/blob/33e94aa76837c09f03d1712705949b71a246a53b/logos/buttons/button-colour.svg","guidelines":"https://en.opensuse.org/Portal:Artwork","group":4,"jelly":"Sprout"}
 }
