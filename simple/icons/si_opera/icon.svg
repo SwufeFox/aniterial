@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_opera" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_opera .si_opera_load, .si_opera .si_opera_replay {
+        transform-origin: 12px 12px;
+      }
+      .si_opera .si_opera_load, svg.si_opera:hover .si_opera_replay {
+        animation: var(--si_opera_action) ease-in-out;
+      }
+      svg.si_opera:hover .si_opera_load { transform: none !important }
+      .si_opera .si_opera_body { --si_opera_action: si_opera_spring 740ms }
+      .si_opera .si_opera_eye { --si_opera_action: si_opera_open 770ms }
+      .si_opera .si_opera_fold { --si_opera_action: si_opera_turn 800ms }
+      @keyframes si_opera_spring {
+        0%, 100% { transform: scale(1,1) }
+        17% { transform: scale(1.07,.86) }
+        40% { transform: scale(.91,1.07) }
+        64% { transform: scale(1.04,.96) }
+        84% { transform: scale(.985,1.015) }
+      }
+      @keyframes si_opera_open {
+        0%, 100% { transform: rotate(0deg) scale(1,1) }
+        21% { transform: rotate(-15deg) scale(.52,.94) }
+        52% { transform: rotate(21deg) scale(1.31,1.05) }
+        75% { transform: rotate(-7deg) scale(.91,.98) }
+        90% { transform: rotate(2deg) scale(1.025,1) }
+      }
+      @keyframes si_opera_turn {
+        0% { transform: rotate(0deg) }
+        15% { transform: rotate(-21deg); animation-timing-function: cubic-bezier(.42,0,.24,1) }
+        73% { transform: rotate(377deg) }
+        89% { transform: rotate(356deg) }
+        100% { transform: rotate(360deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_opera_aperture" maskUnits="userSpaceOnUse" x="-8" y="-8" width="40" height="40">
+      <circle cx="12" cy="12" r="10.4" fill="white"/>
+      <g class="si_opera_eye si_opera_load">
+        <g class="si_opera_replay">
+          <path fill="black" d="M12.1 4.42C15.06 4.42 17.4 7.68 17.4 12S15.06 19.58 12.1 19.58C9.18 19.58 6.78 16.22 6.78 12S9.18 4.42 12.1 4.42Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_opera_body si_opera_load">
+    <g class="si_opera_replay">
+      <g mask="url(#si_opera_aperture)">
+        <rect width="24" height="24" fill="#ff405c"/>
+        <g class="si_opera_fold si_opera_load">
+          <g class="si_opera_replay">
+            <path fill="#cf063c" d="M16.1 3.54C20.56 3.54 24.12 7.22 24.12 12S20.56 20.46 16.1 20.46C11.88 20.46 9.5 16.46 9.5 12S11.88 3.54 16.1 3.54Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2188,5 +2188,6 @@ const simpleIcons = {
 "si_openvsx":{"title":"OpenVSX","slug":"openvsx","hex":"8B1FD6","source":"https://open-vsx.org","group":6,"jelly":"Model"},
 "si_openwrt":{"title":"OpenWrt","slug":"openwrt","hex":"00B5E2","source":"https://openwrt.org/docs/guide-graphic-designer/openwrt-logo","guidelines":"https://openwrt.org/docs/guide-graphic-designer/openwrt-logo","group":5,"jelly":"Voice"},
 "si_openzeppelin":{"title":"OpenZeppelin","slug":"openzeppelin","hex":"4E5EE4","source":"https://openzeppelin.com","group":5,"jelly":"Expand"},
-"si_openzfs":{"title":"OpenZFS","slug":"openzfs","hex":"2A667F","source":"https://commons.wikimedia.org/wiki/File:OpenZFS_logo.svg","group":5,"jelly":"Database"}
+"si_openzfs":{"title":"OpenZFS","slug":"openzfs","hex":"2A667F","source":"https://commons.wikimedia.org/wiki/File:OpenZFS_logo.svg","group":5,"jelly":"Database"},
+"si_opera":{"title":"Opera","slug":"opera","hex":"FF1B2D","source":"https://brand.opera.com/1472-2/opera-logos/","guidelines":"https://brand.opera.com","group":1,"jelly":"Stop"}
 }
