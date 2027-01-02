@@ -2045,5 +2045,6 @@ const simpleIcons = {
 "si_newyorktimes":{"title":"New York Times","slug":"newyorktimes","hex":"000000","source":"https://www.nytimes.com","group":8,"jelly":"Knowledge"},
 "si_newegg":{"title":"Newegg","slug":"newegg","hex":"E05E00","source":"https://www.newegg.com","group":2,"jelly":"Coin"},
 "si_newgrounds":{"title":"Newgrounds","slug":"newgrounds","hex":"FDA238","source":"https://www.newgrounds.com/wiki/creator-resources/ng-design-assets","guidelines":"https://www.newgrounds.com/wiki/creator-resources/ng-design-assets","group":2,"jelly":"Memory"},
-"si_newpipe":{"title":"NewPipe","slug":"newpipe","hex":"CD201F","source":"https://github.com/TeamNewPipe/NewPipe/blob/f3858e70a3af90b0ad3c6731482924567ec807f9/.idea/icon.svg","group":1,"jelly":"Play"}
+"si_newpipe":{"title":"NewPipe","slug":"newpipe","hex":"CD201F","source":"https://github.com/TeamNewPipe/NewPipe/blob/f3858e70a3af90b0ad3c6731482924567ec807f9/.idea/icon.svg","group":1,"jelly":"Play"},
+"si_nexon":{"title":"NEXON","slug":"nexon","hex":"000000","source":"https://brand.nexon.com/en/ci-brand-guidelines/primary-identity","guidelines":"https://brand.nexon.com","group":8,"jelly":"Sidebar"}
 }
