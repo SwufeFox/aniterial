@@ -2222,5 +2222,6 @@ const simpleIcons = {
 "si_oxygen":{"title":"Oxygen","slug":"oxygen","hex":"3A209E","source":"https://oxygenbuilder.com","guidelines":"https://oxygenbuilder.com/trademark-policy/","group":5,"jelly":"Model"},
 "si_oyo":{"title":"OYO","slug":"oyo","hex":"EE2E24","source":"https://www.oyorooms.com","group":1,"jelly":"Location"},
 "si_p5dotjs":{"title":"p5.js","slug":"p5dotjs","hex":"ED225D","source":"https://p5js.org","group":1,"jelly":"Mention"},
-"si_packagist":{"title":"Packagist","slug":"packagist","hex":"F28D1A","source":"https://github.com/composer/packagist/issues/1147#issuecomment-747951608","license":{"type":"MIT"},"group":2,"jelly":"Archive"}
+"si_packagist":{"title":"Packagist","slug":"packagist","hex":"F28D1A","source":"https://github.com/composer/packagist/issues/1147#issuecomment-747951608","license":{"type":"MIT"},"group":2,"jelly":"Archive"},
+"si_packer":{"title":"Packer","slug":"packer","hex":"02A8EF","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":5,"jelly":"Knowledge"}
 }
