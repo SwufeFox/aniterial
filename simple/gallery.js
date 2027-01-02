@@ -2279,5 +2279,6 @@ const simpleIcons = {
 "si_perplexity":{"title":"Perplexity","slug":"perplexity","hex":"1FB8CD","source":"https://www.perplexity.ai","group":5,"jelly":"Expand"},
 "si_persistent":{"title":"Persistent","slug":"persistent","hex":"FD5F07","source":"https://www.persistent.com/company-overview/branding-guidelines/#nav-persistent-logo","guidelines":"https://www.persistent.com/company-overview/branding-guidelines/#nav-persistent-logo","group":2,"jelly":"Link"},
 "si_personio":{"title":"Personio","slug":"personio","hex":"000000","source":"https://www.personio.com","group":8,"jelly":"Edit"},
-"si_petsathome":{"title":"Pets at Home","slug":"petsathome","hex":"00AA28","source":"https://petsathome.com","group":4,"jelly":"Users"}
+"si_petsathome":{"title":"Pets at Home","slug":"petsathome","hex":"00AA28","source":"https://petsathome.com","group":4,"jelly":"Users"},
+"si_peugeot":{"title":"Peugeot","slug":"peugeot","hex":"000000","source":"https://www.peugeot.co.uk","group":8,"jelly":"Approval"}
 }
