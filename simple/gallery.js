@@ -1971,5 +1971,6 @@ const simpleIcons = {
 "si_moonshotai":{"title":"Moonshot AI","slug":"moonshotai","hex":"000000","source":"https://www.moonshot.cn","group":8,"jelly":"Globe"},
 "si_moq":{"title":"Moq","slug":"moq","hex":"F4BE00","source":"https://github.com/devlooped/moq/blob/1f31df466bf5513b32ef0a0338e242bc51180c7f/assets/img/moq-icon.png","group":3,"jelly":"Reasoning"},
 "si_moqups":{"title":"Moqups","slug":"moqups","hex":"006BE5","source":"https://app.moqups.com","group":5,"jelly":"Edit"},
-"si_morrisons":{"title":"Morrisons","slug":"morrisons","hex":"007531","source":"https://groceries.morrisons.com","group":4,"jelly":"Cart"}
+"si_morrisons":{"title":"Morrisons","slug":"morrisons","hex":"007531","source":"https://groceries.morrisons.com","group":4,"jelly":"Cart"},
+"si_moscowmetro":{"title":"Moscow Metro","slug":"moscowmetro","hex":"D9232E","source":"https://mosmetro.ru","group":1,"jelly":"Location"}
 }

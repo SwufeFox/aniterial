@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_moscowmetro" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_moscowmetro_trace {
+        from { stroke-dashoffset: 39; stroke-width: 1.3; }
+        to { stroke-dashoffset: 0; stroke-width: 1.85; }
+      }
+      @keyframes si_moscowmetro_extend {
+        0%, 49% { opacity: 0; stroke-dashoffset: 9; transform: scale(1); }
+        51% { opacity: 1; stroke-dashoffset: 8; transform: scale(1); }
+        66% { stroke-dashoffset: 0; transform: scale(1.09); }
+        76% { transform: scale(.97); }
+        88%, 100% { opacity: 1; stroke-dashoffset: 0; transform: scale(1); }
+      }
+      @keyframes si_moscowmetro_arrive {
+        0%, 26% { opacity: 0; transform: translateY(-2.5px) scale(.48,.4); }
+        44% { opacity: 1; transform: translateY(-1.55px) scale(.88,1.12); }
+        60% { transform: translateY(.71px) scale(1.05,.76); }
+        74% { transform: translateY(-.62px) scale(.95,1.09); }
+        87% { transform: translateY(.15px) scale(1.02,.95); }
+        100% { opacity: 1; transform: translateY(0) scale(1); }
+      }
+      .si_moscowmetro_arc, svg.si_moscowmetro:hover .si_moscowmetro_arc_again {
+        animation: si_moscowmetro_trace 400ms cubic-bezier(.39,0,.69,.59);
+      }
+      .si_moscowmetro_tip, svg.si_moscowmetro:hover .si_moscowmetro_tip_again {
+        transform-origin: 17.62px 15.92px;
+        animation: si_moscowmetro_extend 800ms ease-out;
+      }
+      .si_moscowmetro_m, svg.si_moscowmetro:hover .si_moscowmetro_m_again {
+        transform-origin: 12px 10.15px;
+        animation: si_moscowmetro_arrive 800ms cubic-bezier(.35,0,.3,1);
+      }
+      svg.si_moscowmetro:hover .si_moscowmetro_arc {
+        stroke-dashoffset: 0 !important;
+        stroke-width: 1.85 !important;
+      }
+      svg.si_moscowmetro:hover .si_moscowmetro_tip,
+      svg.si_moscowmetro:hover .si_moscowmetro_m {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round" stroke-width="1.85">
+    <g class="si_moscowmetro_tip">
+      <g class="si_moscowmetro_tip_again">
+        <path d="M17.62 15.92 12 21.54" stroke="#EB193C" stroke-dasharray="9 24"/>
+      </g>
+    </g>
+    <g class="si_moscowmetro_arc">
+      <g class="si_moscowmetro_arc_again">
+        <path d="M6.38 15.92A7.95 7.95 0 1 1 17.62 15.92" stroke="#FF4262" stroke-dasharray="39 80"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_moscowmetro_m">
+    <g class="si_moscowmetro_m_again">
+      <path fill="#EB193C" d="M7.56 11.8H7.75L9.7 6.92C9.86 6.51 10.39 6.48 10.61 6.86L12 9.35 13.39 6.86C13.61 6.48 14.14 6.51 14.3 6.92L16.25 11.8H16.44A.6.6 0 0 1 16.44 13H14.26A.6.6 0 0 1 14.26 11.8H14.43L13.77 10.18 12.4 12.71Q12 13.35 11.6 12.71L10.23 10.18 9.57 11.8H9.74A.6.6 0 0 1 9.74 13H7.56A.6.6 0 0 1 7.56 11.8Z"/>
+    </g>
+  </g>
+</svg>
