@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_obsstudio" role="img" aria-label="OBS Studio">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_obsstudio_stage, .si_obsstudio_replay {
+        transform-origin: 12px 12px;
+      }
+      .si_obsstudio_stage,
+      svg.si_obsstudio:hover .si_obsstudio_replay {
+        animation: var(--si_obsstudio_motion);
+      }
+      svg.si_obsstudio:hover .si_obsstudio_stage {
+        transform: none !important;
+      }
+      .si_obsstudio_rotor {
+        --si_obsstudio_motion: si_obsstudio_spin 745ms ease-in-out;
+      }
+      .si_obsstudio_rim {
+        --si_obsstudio_motion: si_obsstudio_pulse 800ms ease-in-out;
+      }
+      @keyframes si_obsstudio_spin {
+        0%   { transform: rotate(-120deg) scale(1, 1) }
+        16%  { transform: rotate(-137deg) scale(.92, .79); animation-timing-function: cubic-bezier(.37, 0, .23, 1) }
+        65%  { transform: rotate(12deg) scale(1.035, 1.035) }
+        83%  { transform: rotate(-4deg) scale(.96, .99) }
+        100% { transform: rotate(0deg) scale(1, 1) }
+      }
+      @keyframes si_obsstudio_pulse {
+        0%, 8% { transform: scale(1, 1) }
+        22%    { transform: scale(1.03, .92) }
+        42%    { transform: scale(.98, 1.045) }
+        64%    { transform: scale(1.068, 1.056) }
+        82%    { transform: scale(.979, .989) }
+        100%   { transform: scale(1, 1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_obsstudio_rim si_obsstudio_stage">
+    <g class="si_obsstudio_replay">
+      <circle cx="12" cy="12" r="9.7" fill="none" stroke="#089582" stroke-width="1.55"/>
+    </g>
+  </g>
+  <g class="si_obsstudio_rotor si_obsstudio_stage">
+    <g class="si_obsstudio_replay">
+      <path fill="#1CC596" d="M12 10.63
+        C13.15 10.63 13.68 9.56 15.07 9.4
+        C17.45 9.13 19.53 11.02 19.17 13.21
+        C19.05 13.96 18.16 14 17.91 13.33
+        C17.11 11.14 14.27 10.83 13.19 12.69
+        C12.62 13.69 13.27 14.67 12.72 15.97
+        C11.77 18.16 9.09 19.03 7.37 17.61
+        C6.79 17.13 7.2 16.33 7.91 16.45
+        C10.2 16.85 11.88 14.55 10.81 12.69
+        C10.24 11.7 9.05 11.79 8.21 10.67
+        C6.79 8.75 7.38 6 9.46 5.18
+        C10.17 4.91 10.64 5.65 10.2 6.22
+        C8.7 8.06 9.85 10.63 12 10.63Z"/>
+    </g>
+  </g>
+</svg>
