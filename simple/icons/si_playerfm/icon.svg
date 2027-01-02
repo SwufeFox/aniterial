@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_playerfm" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_playerfm_disc { --si_playerfm_motion: si_playerfm_pulse 740ms; }
+      .si_playerfm_ring { --si_playerfm_motion: si_playerfm_wind 560ms; }
+      .si_playerfm_waves { --si_playerfm_motion: si_playerfm_send 570ms 150ms backwards; }
+      .si_playerfm_near { --si_playerfm_motion: si_playerfm_rise 400ms 150ms backwards; --si_playerfm_pivot: 14.2px 9.8px; }
+      .si_playerfm_mid { --si_playerfm_motion: si_playerfm_rise 400ms 275ms backwards; --si_playerfm_pivot: 16.1px 7.9px; }
+      .si_playerfm_far { --si_playerfm_motion: si_playerfm_rise 400ms 400ms backwards; --si_playerfm_pivot: 18px 6px; }
+      svg.si_playerfm .si_playerfm_auto, svg.si_playerfm:hover .si_playerfm_auto > g {
+        transform-origin: var(--si_playerfm_pivot, 12px 12px);
+        animation: var(--si_playerfm_motion);
+        animation-timing-function: cubic-bezier(.34,0,.24,1);
+      }
+      svg.si_playerfm:hover .si_playerfm_auto { transform: none !important; opacity: 1 !important; }
+      @keyframes si_playerfm_pulse {
+        0%,100% { transform: translate(0,0) rotate(-45deg) scale(1) rotate(45deg); }
+        17% { transform: translate(-.3px,.3px) rotate(-45deg) scale(.86,1.055) rotate(45deg); }
+        35% { transform: translate(.18px,-.18px) rotate(-45deg) scale(1.08,.965) rotate(45deg); }
+        55% { transform: translate(-.08px,.08px) rotate(-45deg) scale(.965,1.025) rotate(45deg); }
+        75% { transform: translate(0,0) rotate(-45deg) scale(1.015,.99) rotate(45deg); }
+      }
+      @keyframes si_playerfm_wind {
+        0%,100% { transform: rotate(0) scale(1); }
+        21% { transform: rotate(-19deg) scale(.83); }
+        45% { transform: rotate(2deg) scale(1.055); }
+        71% { transform: rotate(-1deg) scale(.985); }
+      }
+      @keyframes si_playerfm_send {
+        0% { transform: translate(-1.55px,1.55px); }
+        55% { transform: translate(.13px,-.13px); }
+        78% { transform: translate(-.06px,.06px); }
+        100% { transform: translate(0,0); }
+      }
+      @keyframes si_playerfm_rise {
+        0% { transform: scale(.12); opacity: 0; }
+        24% { opacity: 1; }
+        48% { transform: scale(1.075); }
+        74% { transform: scale(.95); }
+        100% { transform: scale(1); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_playerfm_auto si_playerfm_disc">
+    <g>
+      <circle cx="12" cy="12" r="10.5" fill="#d61031"/>
+      <path fill="#ff632c" d="M4.575 4.575A10.5 10.5 0 0 0 19.425 19.425A10.59 10.59 0 0 1 4.575 4.575Z"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round">
+        <g class="si_playerfm_auto si_playerfm_ring">
+          <g><path stroke-width="2.82" d="M10.33 7.02A5.35 5.35 0 1 0 16.98 13.67"/></g>
+        </g>
+        <g class="si_playerfm_auto si_playerfm_waves" stroke-width="1.32">
+          <g>
+            <g class="si_playerfm_auto si_playerfm_near">
+              <g><path d="M13.18 9.13A3.1 3.1 0 0 1 14.87 10.82"/></g>
+            </g>
+            <g class="si_playerfm_auto si_playerfm_mid">
+              <g><path d="M13.86 6.5A5.8 5.8 0 0 1 17.5 10.14"/></g>
+            </g>
+            <g class="si_playerfm_auto si_playerfm_far">
+              <g><path d="M14.24 3.8A8.5 8.5 0 0 1 20.2 9.76"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
