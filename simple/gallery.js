@@ -2263,5 +2263,6 @@ const simpleIcons = {
 "si_paytm":{"title":"Paytm","slug":"paytm","hex":"20336B","source":"https://paytm.com","group":5,"jelly":"Wallet"},
 "si_pcgamingwiki":{"title":"PCGamingWiki","slug":"pcgamingwiki","hex":"556DB3","source":"https://www.pcgamingwiki.com/wiki/Home","group":5,"jelly":"Monitor"},
 "si_pdm":{"title":"PDM","slug":"pdm","hex":"AC75D7","source":"https://github.com/pdm-project/pdm/blob/68abaae63e8d8fc8eb0c101285fd7dcb5cd9798a/docs/docs/assets/logo.svg","group":6,"jelly":"Model"},
-"si_pdq":{"title":"PDQ","slug":"pdq","hex":"231F20","source":"https://pdq.com","group":8,"jelly":"Columns"}
+"si_pdq":{"title":"PDQ","slug":"pdq","hex":"231F20","source":"https://pdq.com","group":8,"jelly":"Columns"},
+"si_peakdesign":{"title":"Peak Design","slug":"peakdesign","hex":"1C1B1C","source":"https://www.peakdesign.com","group":8,"jelly":"Link"}
 }
