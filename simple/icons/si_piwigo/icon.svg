@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_piwigo" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_piwigo_body { transform-origin: 12px 12px; --si_piwigo_action: si_piwigo_snap }
+      .si_piwigo_lens { transform-origin: 12px 12.7px; --si_piwigo_action: si_piwigo_focus }
+      .si_piwigo_glass { transform-origin: 12px 12.7px; --si_piwigo_action: si_piwigo_iris }
+      .si_piwigo_glint { transform-origin: 12px 12.7px; --si_piwigo_action: si_piwigo_sweep }
+      .si_piwigo_lamp { transform-origin: 18.25px 5px; --si_piwigo_action: si_piwigo_flash }
+      .si_piwigo_load > g { transform-origin: inherit }
+      .si_piwigo_load, svg.si_piwigo:hover .si_piwigo_load > g {
+        animation: var(--si_piwigo_action) .8s cubic-bezier(.42,0,.22,1);
+      }
+      svg.si_piwigo:hover .si_piwigo_load { transform: none !important }
+      @keyframes si_piwigo_snap {
+        0%, 42%, 92%, 100% { transform: none }
+        15% { transform: translateY(.65px) rotate(2deg) scale(1.06,.9) }
+        30% { transform: translateY(-.14px) rotate(-1.8deg) scale(.965,1.035) }
+        51% { transform: translateY(.48px) rotate(2.6deg) scale(1.07,.905) }
+        65% { transform: translateY(-.12px) rotate(-1deg) scale(.97,1.043) }
+        79% { transform: translateY(.11px) scale(1.017,.984) }
+      }
+      @keyframes si_piwigo_focus {
+        0%, 91%, 100% { transform: scale(1) }
+        13% { transform: scale(.84) }
+        31% { transform: scale(1.19) }
+        43% { transform: scale(1.08) }
+        53% { transform: scale(.91) }
+        67% { transform: scale(1.09) }
+        80% { transform: scale(.974) }
+      }
+      @keyframes si_piwigo_iris {
+        0%, 39%, 85%, 100% { transform: scale(1) }
+        17% { transform: scale(.79) }
+        30% { transform: scale(1.07) }
+        50% { transform: scale(.16) }
+        64% { transform: scale(1.1) }
+        75% { transform: scale(.945) }
+      }
+      @keyframes si_piwigo_sweep {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        21% { transform: rotate(-87deg) scale(.84) }
+        39% { transform: rotate(17deg) scale(1) }
+        50% { transform: rotate(48deg) scale(.2) }
+        68% { transform: rotate(-31deg) scale(1.04) }
+        84% { transform: rotate(9deg) scale(.96) }
+      }
+      @keyframes si_piwigo_flash {
+        0%, 32%, 83%, 100% { transform: scale(1) }
+        42% { transform: scale(.6) }
+        51% { transform: scale(1.77) }
+        62% { transform: scale(.78) }
+        73% { transform: scale(1.1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_piwigo_load si_piwigo_body">
+    <g>
+      <path fill="#ff7700" d="M2.15 8.25C2.15 4.93 4.18 2.91 7.51 2.91H11C15.54 2.91 16.12 1.5 18.25 1.5C20.37 1.5 21.85 3.04 21.85 5.2V17.16C21.85 20.48 19.82 22.5 16.49 22.5H7.51C4.18 22.5 2.15 20.48 2.15 17.16Z"/>
+      <g class="si_piwigo_load si_piwigo_lens">
+        <g>
+          <circle cx="12" cy="12.7" r="5.9" fill="#fff"/>
+          <g class="si_piwigo_load si_piwigo_glass">
+            <g>
+              <circle cx="12" cy="12.7" r="4.1" fill="#e75a03"/>
+              <g class="si_piwigo_load si_piwigo_glint">
+                <g><circle cx="13.24" cy="11.4" r=".97" fill="#ffe9d6"/></g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_piwigo_load si_piwigo_lamp">
+        <g><circle cx="18.25" cy="5" r="1.24" fill="#fff"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

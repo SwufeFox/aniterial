@@ -2317,5 +2317,6 @@ const simpleIcons = {
 "si_pipecat":{"title":"Pipecat","slug":"pipecat","hex":"000000","source":"https://www.pipecat.ai","group":8,"jelly":"Mic"},
 "si_piped":{"title":"Piped","slug":"piped","hex":"F84330","source":"https://github.com/TeamPiped/Piped/blob/71a3742f18893b87cad15e832855bd2bd7c2b557/public/img/icons/logo.svg","group":1,"jelly":"Play"},
 "si_pipx":{"title":"pipx","slug":"pipx","hex":"2CFFAA","source":"https://github.com/pypa/pipx/blob/fc9c95349cfcec1d886c26b70329257de53e10cb/logo.svg","group":4,"jelly":"Close"},
-"si_pivotaltracker":{"title":"Pivotal Tracker","slug":"pivotaltracker","hex":"517A9E","source":"https://www.pivotaltracker.com/branding-guidelines","guidelines":"https://www.pivotaltracker.com/branding-guidelines","group":5,"jelly":"Settings"}
+"si_pivotaltracker":{"title":"Pivotal Tracker","slug":"pivotaltracker","hex":"517A9E","source":"https://www.pivotaltracker.com/branding-guidelines","guidelines":"https://www.pivotaltracker.com/branding-guidelines","group":5,"jelly":"Settings"},
+"si_piwigo":{"title":"Piwigo","slug":"piwigo","hex":"FF7700","source":"https://github.com/Piwigo/piwigodotorg/blob/6edb840c16257314caec770a9a51f67ef81836e4/images/piwigo.org.svg","group":2,"jelly":"Camera"}
 }
