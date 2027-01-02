@@ -2036,5 +2036,6 @@ const simpleIcons = {
 "si_netgear":{"title":"NETGEAR","slug":"netgear","hex":"2C262D","source":"https://www.powershift.netgear.de/images/powershift/collateral/logos-visio-icons/brandguideline_partner_2018.pdf","guidelines":"https://www.netgear.com/about/trademarks","group":6,"jelly":"Board"},
 "si_netim":{"title":"Netim","slug":"netim","hex":"FE8427","source":"https://www.netim.com","group":2,"jelly":"Workflow"},
 "si_nette":{"title":"Nette","slug":"nette","hex":"3484D2","source":"https://nette.org/en/logo","guidelines":"https://nette.org/en/logo","group":5,"jelly":"Share"},
-"si_netto":{"title":"Netto","slug":"netto","hex":"FFE500","source":"https://www.netto-online.de/INTERSHOP/static/WFS/Plus-NettoDE-Site/-/-/de_DE/css/images/netto-logo.svg","group":3,"jelly":"Tag"}
+"si_netto":{"title":"Netto","slug":"netto","hex":"FFE500","source":"https://www.netto-online.de/INTERSHOP/static/WFS/Plus-NettoDE-Site/-/-/de_DE/css/images/netto-logo.svg","group":3,"jelly":"Tag"},
+"si_neutralinojs":{"title":"Neutralinojs","slug":"neutralinojs","hex":"F89901","source":"https://github.com/neutralinojs/design-guide/blob/52a7232598ff22cddd810a3079e09a2cc2892609/logo/neutralinojs_logo_vector.svg","group":2,"jelly":"Sparkles"}
 }
