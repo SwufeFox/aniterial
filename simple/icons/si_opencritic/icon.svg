@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_opencritic" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_opencritic_meter {
+        transform-origin: 12px 12px;
+        --si_opencritic_play: si_opencritic_sweep 720ms cubic-bezier(.32,.07,.38,1);
+      }
+      .si_opencritic_score {
+        transform-origin: 21.2px 12px;
+        --si_opencritic_play: si_opencritic_lock 800ms ease-in-out;
+      }
+      .si_opencritic_pad {
+        transform-origin: 12px 8px;
+        --si_opencritic_play: si_opencritic_vote 350ms ease-in-out var(--si_opencritic_delay);
+      }
+      .si_opencritic_load > g { transform-origin: inherit }
+      .si_opencritic_load, svg.si_opencritic:hover .si_opencritic_load > g {
+        animation: var(--si_opencritic_play);
+      }
+      svg.si_opencritic:hover .si_opencritic_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      svg.si_opencritic:hover .si_opencritic_pad { fill: #ff4329 !important }
+      @keyframes si_opencritic_sweep {
+        0% { stroke-dashoffset: 38; transform: scale(1) }
+        71% { stroke-dashoffset: 0; transform: scale(1.045) }
+        86% { stroke-dashoffset: 0; transform: scale(.989) }
+        100% { stroke-dashoffset: 0; transform: scale(1) }
+      }
+      @keyframes si_opencritic_lock {
+        0%, 48% { opacity: .35; transform: translateX(.54px) scale(.68,.72) }
+        71% { opacity: 1; transform: translateX(.42px) scale(1.2,1.04) }
+        84% { opacity: 1; transform: translateX(0) scale(.92,.94) }
+        93% { opacity: 1; transform: translateX(.12px) scale(1.045,1.01) }
+        100% { opacity: 1; transform: translateX(0) scale(1) }
+      }
+      @keyframes si_opencritic_vote {
+        0%, 100% { transform: scale(1); fill: #ff4329 }
+        29% { transform: scale(1.035,.59); fill: #ff8b12 }
+        56% { transform: scale(.91,1.105); fill: #ff8b12 }
+        78% { transform: scale(1.02,.91); fill: #ff5323 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="2.65" stroke-linecap="round">
+    <g class="si_opencritic_load si_opencritic_meter" stroke="#ff4329" stroke-dasharray="44 60">
+      <g><path d="M16.88 19.8A9.2 9.2 0 1 1 16.88 4.2"/></g>
+    </g>
+    <g class="si_opencritic_load si_opencritic_score" stroke="#ff8b12">
+      <g><path d="M19.8 7.12A9.2 9.2 0 0 1 19.8 16.88"/></g>
+    </g>
+  </g>
+  <g fill="#ff4329">
+    <g transform="rotate(180 12 12)">
+      <g class="si_opencritic_load si_opencritic_pad" style="--si_opencritic_delay:0ms">
+        <g><path d="M10.03 6.08A6.24 6.24 0 0 1 13.97 6.08Q14.62 6.3 14.62 6.98V7.79Q14.62 8.29 14.26 8.65L12.52 10.39Q12 10.91 11.48 10.39L9.74 8.65Q9.38 8.29 9.38 7.79V6.98Q9.38 6.3 10.03 6.08Z"/></g>
+      </g>
+    </g>
+    <g transform="rotate(-90 12 12)">
+      <g class="si_opencritic_load si_opencritic_pad" style="--si_opencritic_delay:145ms">
+        <g><path d="M10.03 6.08A6.24 6.24 0 0 1 13.97 6.08Q14.62 6.3 14.62 6.98V7.79Q14.62 8.29 14.26 8.65L12.52 10.39Q12 10.91 11.48 10.39L9.74 8.65Q9.38 8.29 9.38 7.79V6.98Q9.38 6.3 10.03 6.08Z"/></g>
+      </g>
+    </g>
+    <g class="si_opencritic_load si_opencritic_pad" style="--si_opencritic_delay:284ms">
+      <g><path d="M10.03 6.08A6.24 6.24 0 0 1 13.97 6.08Q14.62 6.3 14.62 6.98V7.79Q14.62 8.29 14.26 8.65L12.52 10.39Q12 10.91 11.48 10.39L9.74 8.65Q9.38 8.29 9.38 7.79V6.98Q9.38 6.3 10.03 6.08Z"/></g>
+    </g>
+    <g transform="rotate(90 12 12)">
+      <g class="si_opencritic_load si_opencritic_pad" style="--si_opencritic_delay:450ms">
+        <g><path d="M10.03 6.08A6.24 6.24 0 0 1 13.97 6.08Q14.62 6.3 14.62 6.98V7.79Q14.62 8.29 14.26 8.65L12.52 10.39Q12 10.91 11.48 10.39L9.74 8.65Q9.38 8.29 9.38 7.79V6.98Q9.38 6.3 10.03 6.08Z"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
