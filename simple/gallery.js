@@ -2307,5 +2307,6 @@ const simpleIcons = {
 "si_picrew":{"title":"Picrew","slug":"picrew","hex":"FFBD16","source":"https://picrew.me","group":3,"jelly":"User"},
 "si_picsart":{"title":"Picsart","slug":"picsart","hex":"C209C1","source":"https://picsart.com","guidelines":"https://picsart.com/press-kit","group":7,"jelly":"Camera"},
 "si_picxy":{"title":"Picxy","slug":"picxy","hex":"2E3192","source":"https://www.picxy.com","group":5,"jelly":"Location"},
-"si_pimcore":{"title":"Pimcore","slug":"pimcore","hex":"6428B4","source":"https://pimcore.com/en/media-kit","guidelines":"https://pimcore.com/en/media-kit","group":6,"jelly":"Link"}
+"si_pimcore":{"title":"Pimcore","slug":"pimcore","hex":"6428B4","source":"https://pimcore.com/en/media-kit","guidelines":"https://pimcore.com/en/media-kit","group":6,"jelly":"Link"},
+"si_pinboard":{"title":"Pinboard","slug":"pinboard","hex":"0000FF","source":"https://commons.wikimedia.org/wiki/File:Feedbin-Icon-share-pinboard.svg","group":5,"jelly":"Pin"}
 }
