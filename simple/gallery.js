@@ -2174,5 +2174,6 @@ const simpleIcons = {
 "si_openrouter":{"title":"OpenRouter","slug":"openrouter","hex":"94A3B8","source":"https://openrouter.ai","group":5,"jelly":"Branch"},
 "si_openscad":{"title":"OpenSCAD","slug":"openscad","hex":"F9D72C","source":"https://commons.wikimedia.org/wiki/File:Openscad.svg","group":3,"jelly":"Coin"},
 "si_opensea":{"title":"OpenSea","slug":"opensea","hex":"2081E2","source":"https://docs.opensea.io","group":5,"jelly":"Send"},
-"si_opensearch":{"title":"OpenSearch","slug":"opensearch","hex":"005EB8","source":"https://opensearch.org/trademark-brand-policy.html","guidelines":"https://opensearch.org/trademark-brand-policy.html","group":5,"jelly":"Search"}
+"si_opensearch":{"title":"OpenSearch","slug":"opensearch","hex":"005EB8","source":"https://opensearch.org/trademark-brand-policy.html","guidelines":"https://opensearch.org/trademark-brand-policy.html","group":5,"jelly":"Search"},
+"si_openssl":{"title":"OpenSSL","slug":"openssl","hex":"721412","source":"https://www.openssl.org","group":1,"jelly":"Lock"}
 }
