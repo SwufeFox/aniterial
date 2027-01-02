@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_origin" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_origin g { transform-origin: 12px 12px }
+      .si_origin_turn, svg.si_origin:hover .si_origin_turn_replay {
+        animation: si_origin_spin 750ms cubic-bezier(.4,0,.22,1);
+      }
+      .si_origin_lead, svg.si_origin:hover .si_origin_lead_replay {
+        animation: si_origin_ignite 740ms ease-in-out;
+      }
+      .si_origin_trail, svg.si_origin:hover .si_origin_trail_replay {
+        animation: si_origin_ignite 740ms ease-in-out 60ms backwards;
+      }
+      svg.si_origin:hover :is(.si_origin_turn,.si_origin_lead,.si_origin_trail) {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_origin_spin {
+        0%   { transform: rotate(-180deg) scale(1) }
+        17%  { transform: rotate(-202deg) scale(1.06,.82) }
+        64%  { transform: rotate(16deg) scale(.95,1.05) }
+        83%  { transform: rotate(-5deg) scale(1.03,.96) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_origin_ignite {
+        0%   { transform: rotate(0deg) scale(1); opacity: 1 }
+        20%  { transform: rotate(-48deg) scale(.88); opacity: .16 }
+        44%  { opacity: 1 }
+        63%  { transform: rotate(37deg) scale(1.03) }
+        84%  { transform: rotate(-9deg) scale(.97) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_origin_turn">
+    <g class="si_origin_turn_replay" fill="#ffc647">
+      <path fill="#ff602d" fill-rule="evenodd" d="M4 12
+        C4 7.95 7.35 3.73 11.19 1.62
+        C11.7 1.34 12.25 1.83 11.98 2.34
+        Q11.6 3.02 11.43 3.66 Q11.31 4.05 11.8 4.03
+        C16.36 3.92 20 7.55 20 12
+        C20 16.05 16.65 20.27 12.81 22.38
+        C12.3 22.66 11.75 22.17 12.02 21.66
+        Q12.4 20.98 12.57 20.34 Q12.69 19.95 12.2 19.97
+        C7.64 20.08 4 16.45 4 12Z
+        M8.75 12a3.25 3.25 0 1 0 6.5 0a3.25 3.25 0 1 0-6.5 0Z"/>
+      <g class="si_origin_lead">
+        <g class="si_origin_lead_replay">
+          <path d="M5.62 11.31C5.4 7.96 8.53 4.95 11.94 5.79C12.46 5.92 12.45 6.62 11.92 6.75C9.51 7.34 7.39 9.28 6.63 11.5C6.45 12.03 5.66 11.9 5.62 11.31Z"/>
+        </g>
+      </g>
+      <g class="si_origin_trail">
+        <g class="si_origin_trail_replay">
+          <path d="M18.38 12.69C18.6 16.04 15.47 19.05 12.06 18.21C11.54 18.08 11.55 17.38 12.08 17.25C14.49 16.66 16.61 14.72 17.37 12.5C17.55 11.97 18.34 12.1 18.38 12.69Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
