@@ -2093,5 +2093,6 @@ const simpleIcons = {
 "si_now":{"title":"NOW","slug":"now","hex":"001211","source":"https://www.nowtv.com","group":8,"jelly":"Activity"},
 "si_nrwl":{"title":"Nrwl","slug":"nrwl","hex":"96D7E8","source":"https://nrwl.io","group":5,"jelly":"RunLog"},
 "si_nsis":{"title":"NSIS","slug":"nsis","hex":"01B0F0","source":"https://github.com/idleberg/nsis-logo/blob/885ba2fd08a6ff450c6f7cbd675563b5df728d38/src/Logo/below%2024x24/mono-flat.svg","aliases":{"aka":["Nullsoft Scriptable Install System"]},"group":5,"jelly":"Workspace"},
-"si_ntfy":{"title":"ntfy","slug":"ntfy","hex":"317F6F","source":"https://ntfy.sh","group":4,"jelly":"Terminal"}
+"si_ntfy":{"title":"ntfy","slug":"ntfy","hex":"317F6F","source":"https://ntfy.sh","group":4,"jelly":"Terminal"},
+"si_nubank":{"title":"Nubank","slug":"nubank","hex":"820AD1","source":"https://nubank.com.br/en/press/","group":6,"jelly":"Workflow"}
 }
