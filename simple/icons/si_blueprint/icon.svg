@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="si_blueprint" width="128" height="128" viewBox="0 0 24 24" fill="none">
   <style>
     @keyframes si_blueprint_draft {
-      0% {stroke-dashoffset:104; opacity:0}
+      0% {stroke-dasharray:104 120; stroke-dashoffset:104; opacity:0}
       3% {opacity:1}
-      100% {stroke-dashoffset:0}
+      100% {stroke-dasharray:104 120; stroke-dashoffset:0}
     }
     @keyframes si_blueprint_dock {
       0% {transform:translate(1.7px,1px) scale(.18); opacity:0}
@@ -35,18 +35,15 @@
         animation:si_blueprint_press 740ms ease-in-out
       }
       .si_blueprint_frame, svg.si_blueprint:hover .si_blueprint_frame > g {
-        stroke-dasharray:104 120;
         animation:si_blueprint_draft 360ms cubic-bezier(.32,0,.32,1) backwards
       }
       .si_blueprint_inset, svg.si_blueprint:hover .si_blueprint_inset > g {
-        stroke-dasharray:104 120;
         animation:si_blueprint_draft 270ms ease-out 130ms backwards
       }
       .si_blueprint_wall, svg.si_blueprint:hover .si_blueprint_wall > g {
         animation:si_blueprint_dock 340ms ease-in-out 205ms backwards
       }
       .si_blueprint_seams, svg.si_blueprint:hover .si_blueprint_seams > g {
-        stroke-dasharray:104 120;
         animation:si_blueprint_draft 205ms ease-out 315ms backwards
       }
       .si_blueprint_tile, svg.si_blueprint:hover .si_blueprint_tile > g {
