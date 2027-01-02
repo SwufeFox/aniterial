@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pinetwork" width="128" height="128" viewBox="0 0 24 24" fill="#F8AE21">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pinetwork_ring { --si_pinetwork_motion: si_pinetwork_loop 666ms cubic-bezier(.33,.03,.2,1) }
+      .si_pinetwork_bar { --si_pinetwork_motion: si_pinetwork_write 305ms 43ms ease-in-out }
+      .si_pinetwork_left { --si_pinetwork_motion: si_pinetwork_stamp 390ms 175ms ease-in-out; --si_pinetwork_pivot: 10px 10.5px }
+      .si_pinetwork_right { --si_pinetwork_motion: si_pinetwork_stamp 390ms 261ms ease-in-out; --si_pinetwork_pivot: 14px 10.32px }
+      .si_pinetwork_first { --si_pinetwork_motion: si_pinetwork_pop 338ms 366ms ease-in-out; --si_pinetwork_pivot: 10px 6.9px }
+      .si_pinetwork_last { --si_pinetwork_motion: si_pinetwork_pop 338ms 462ms ease-in-out; --si_pinetwork_pivot: 14px 6.9px }
+      .si_pinetwork_load, svg.si_pinetwork:hover .si_pinetwork_replay {
+        transform-origin: var(--si_pinetwork_pivot,12px 12px);
+        animation: var(--si_pinetwork_motion) backwards;
+      }
+      svg.si_pinetwork:hover .si_pinetwork_load {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_pinetwork_loop {
+        from { stroke-dashoffset: 58; transform: scale(.96,1.03) }
+        63% { stroke-dashoffset: 7; transform: scale(1.023,.973) }
+        83% { stroke-dashoffset: 0; transform: scale(.99,1.012) }
+        to { stroke-dashoffset: 0; transform: scale(1) }
+      }
+      @keyframes si_pinetwork_write {
+        from { stroke-dashoffset: 15; opacity: 0 }
+        6% { opacity: 1 }
+        to { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_pinetwork_stamp {
+        from { transform: scale(1.16,.02); opacity: 0 }
+        10% { opacity: 1 }
+        48% { transform: scale(.94,1.085) }
+        74% { transform: scale(1.07,.937) }
+        to { transform: scale(1,1) }
+      }
+      @keyframes si_pinetwork_pop {
+        from { transform: translateY(.67px) scale(.08,.08); opacity: 0 }
+        10% { opacity: 1 }
+        43% { transform: translateY(-.38px) scale(1.09,1.14) }
+        69% { transform: translateY(.06px) scale(1.12,.82) }
+        86% { transform: translateY(-.08px) scale(.96,1.05) }
+        to { transform: translateY(0) scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pinetwork_ring si_pinetwork_load" fill="none" stroke="#F8AE21" stroke-width="1.76" stroke-linecap="round" stroke-dasharray="62 70">
+    <g class="si_pinetwork_replay">
+      <path d="M12 2.38a9.62 9.62 0 1 1 0 19.24a9.62 9.62 0 1 1 0-19.24Z"/>
+    </g>
+  </g>
+  <g fill="#F8861B">
+    <g class="si_pinetwork_left si_pinetwork_load">
+      <g class="si_pinetwork_replay">
+        <path d="M9 10.5h2v6.38q0 .32-.31.44l-1.18.48Q9 18 9 17.49Z"/>
+      </g>
+    </g>
+    <g class="si_pinetwork_right si_pinetwork_load">
+      <g class="si_pinetwork_replay">
+        <path d="M13 10.32h2v6.56q0 .32-.31.44l-1.18.48q-.51.2-.51-.31Z"/>
+      </g>
+    </g>
+    <g class="si_pinetwork_bar si_pinetwork_load" fill="none" stroke="#F8861B" stroke-width="1.94" stroke-linecap="round" stroke-dasharray="15 18">
+      <g class="si_pinetwork_replay">
+        <path d="M6.64 11.97v-.29q0-1.04 1.16-1.09l8.23-.37q1.04-.05 1.04-1.15v-.11"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_pinetwork_first si_pinetwork_load">
+    <g class="si_pinetwork_replay">
+      <rect x="9" y="6" width="2" height="1.8" rx=".38"/>
+    </g>
+  </g>
+  <g class="si_pinetwork_last si_pinetwork_load">
+    <g class="si_pinetwork_replay">
+      <rect x="13" y="6" width="2" height="1.8" rx=".38"/>
+    </g>
+  </g>
+</svg>
