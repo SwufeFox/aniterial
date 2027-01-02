@@ -2257,5 +2257,6 @@ const simpleIcons = {
 "si_payback":{"title":"PAYBACK","slug":"payback","hex":"003EB0","source":"https://www.payback.de/filialen-prospekte","group":5,"jelly":"Group"},
 "si_paychex":{"title":"Paychex","slug":"paychex","hex":"004B8D","source":"https://www.paychex.com","group":5,"jelly":"Enter"},
 "si_payhip":{"title":"Payhip","slug":"payhip","hex":"5C6AC4","source":"https://payhip.com","group":5,"jelly":"Tag"},
-"si_payloadcms":{"title":"Payload CMS","slug":"payloadcms","hex":"000000","source":"https://payloadcms.com","group":8,"jelly":"Gem"}
+"si_payloadcms":{"title":"Payload CMS","slug":"payloadcms","hex":"000000","source":"https://payloadcms.com","group":8,"jelly":"Gem"},
+"si_payoneer":{"title":"Payoneer","slug":"payoneer","hex":"FF4800","source":"https://www.payoneer.com","group":2,"jelly":"Check"}
 }

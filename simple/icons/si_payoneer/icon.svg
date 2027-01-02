@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_payoneer" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_payoneer_bow { transform-origin: 2.2px 21.3px }
+      .si_payoneer_glint { transform-origin: 18.6px 3.9px }
+      .si_payoneer_flick { transform-origin: 4.5px 10.7px }
+      .si_payoneer_auto.si_payoneer_bow, svg.si_payoneer:hover .si_payoneer_replay.si_payoneer_bow {
+        animation: si_payoneer_spring .74s ease-in-out
+      }
+      .si_payoneer_auto.si_payoneer_ink, svg.si_payoneer:hover .si_payoneer_replay.si_payoneer_ink {
+        animation: si_payoneer_draw .5s cubic-bezier(.55,0,.42,1)
+      }
+      .si_payoneer_auto.si_payoneer_glint, svg.si_payoneer:hover .si_payoneer_replay.si_payoneer_glint {
+        animation: si_payoneer_transfer .8s ease-in-out
+      }
+      .si_payoneer_auto.si_payoneer_flick, svg.si_payoneer:hover .si_payoneer_replay.si_payoneer_flick {
+        animation: si_payoneer_kick .77s ease-in-out
+      }
+      svg.si_payoneer:hover .si_payoneer_auto {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_payoneer_draw {
+        0%, 16% { stroke-dashoffset: 41 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_payoneer_spring {
+        0%, 20% { transform: scale(.96,.76) }
+        48% { transform: scale(1,.94) }
+        65% { transform: scale(1.035,1.04) }
+        82% { transform: scale(.991,.98) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_payoneer_transfer {
+        0%, 30% { transform: translate(-13px,12px) rotate(-41deg); opacity: 0 }
+        36% { opacity: 1 }
+        63% { transform: translate(1px,-.22px) rotate(5deg) }
+        81% { transform: translate(-.55px,.14px) rotate(-3deg) }
+        100% { transform: translate(0,0) rotate(0deg); opacity: 1 }
+      }
+      @keyframes si_payoneer_kick {
+        0% { transform: translateY(-1px) rotate(12deg) scale(.72,.55) }
+        24% { transform: translateY(0) rotate(3deg) scale(.93,1.09) }
+        38% { transform: translateY(0) rotate(-3deg) scale(1.13,.83) }
+        59% { transform: translateY(-.75px) rotate(-9deg) scale(.94,1.06) }
+        78% { transform: translateY(0) rotate(4deg) scale(1.02,.98) }
+        100% { transform: translateY(0) rotate(0deg) scale(1,1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_payoneer_arc" maskUnits="userSpaceOnUse" x="-9" y="-9" width="42" height="42">
+      <path fill="white" d="M1.58 20.65C3.2 14.94 9.12 7.42 14.66 4.05C17.28 2.46 20.21 1.55 22.04 3.12C22.92 3.88 22.52 5.14 21.36 5.26C13.94 6.02 6.27 14.51 2.91 21.23C2.49 22.07 1.32 21.58 1.58 20.65Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_payoneer_auto si_payoneer_flick">
+    <g class="si_payoneer_replay si_payoneer_flick">
+      <path fill="#1dc693" d="M2.56 5.08C2.01 3.87 3.48 2.89 4.45 3.87C6.03 5.47 6.04 8.22 5.22 10.47C4.95 11.23 4.07 11.16 3.92 10.39C3.56 8.56 3.22 6.53 2.56 5.08Z"/>
+    </g>
+  </g>
+  <g class="si_payoneer_auto si_payoneer_bow">
+    <g class="si_payoneer_replay si_payoneer_bow">
+      <g mask="url(#si_payoneer_arc)">
+        <g class="si_payoneer_auto si_payoneer_ink">
+          <g class="si_payoneer_replay si_payoneer_ink">
+            <path fill="none" stroke="#ff510d" stroke-width="6" stroke-linecap="round" stroke-dasharray="37 75" d="M1.9 21.5C5.42 13.3 15 2.88 22.41 4.06"/>
+          </g>
+        </g>
+        <g class="si_payoneer_auto si_payoneer_glint">
+          <g class="si_payoneer_replay si_payoneer_glint">
+            <path fill="#ff9c38" d="M14.77 5.08C15.61 2.99 18.2 1.51 20.26 1.6C21.4 1.65 22.09 2.28 22.09 3.03C22.09 3.74 21.57 4.11 20.79 4.11C18.86 4.1 17.39 5.22 15.83 5.91C15.06 6.25 14.48 5.82 14.77 5.08Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
