@@ -2335,5 +2335,6 @@ const simpleIcons = {
 "si_plausibleanalytics":{"title":"Plausible Analytics","slug":"plausibleanalytics","hex":"5850EC","source":"https://github.com/plausible/docs/blob/be5c935484e075f1e0caf3c9b3351ddd62348139/static/img/logo.svg","group":5,"jelly":"Activity"},
 "si_playcanvas":{"title":"PlayCanvas","slug":"playcanvas","hex":"E05F2C","source":"https://playcanvas.com","group":2,"jelly":"Chevron"},
 "si_playerfm":{"title":"Player FM","slug":"playerfm","hex":"C8122A","source":"https://player.fm","group":1,"jelly":"Volume"},
-"si_playerdotme":{"title":"Player.me","slug":"playerdotme","hex":"C0379A","source":"https://player.me/p/about-us","group":7,"jelly":"Location"}
+"si_playerdotme":{"title":"Player.me","slug":"playerdotme","hex":"C0379A","source":"https://player.me/p/about-us","group":7,"jelly":"Location"},
+"si_playstation":{"title":"PlayStation","slug":"playstation","hex":"0070D1","source":"https://www.playstation.com/en-us/","group":5,"jelly":"Play"}
 }
