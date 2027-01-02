@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_peloton" width="128" height="128" viewBox="0 0 24 24" fill="#0DBF90">
+  <style>
+    .si_peloton_press, .si_peloton_turn, .si_peloton_hub { transform-origin: 12px 12px }
+    .si_peloton_pedal { transform-origin: 12px 5.8px }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_peloton_press { --si_peloton_move: si_peloton_load }
+      .si_peloton_turn { --si_peloton_move: si_peloton_cycle }
+      .si_peloton_pedal { --si_peloton_move: si_peloton_kick }
+      .si_peloton_hub { --si_peloton_move: si_peloton_pulse }
+      .si_peloton_auto, svg.si_peloton:hover .si_peloton_again {
+        animation: var(--si_peloton_move) .8s ease-in-out
+      }
+      svg.si_peloton:hover .si_peloton_auto { transform: none !important }
+      @keyframes si_peloton_cycle {
+        0% { transform: rotate(0deg) }
+        13% { transform: rotate(-12deg); animation-timing-function: cubic-bezier(.43,0,.38,1) }
+        79% { transform: rotate(369deg) }
+        89% { transform: rotate(357deg) }
+        95%, 100% { transform: rotate(360deg) }
+      }
+      @keyframes si_peloton_load {
+        0%, 95%, 100% { transform: scale(1) }
+        13% { transform: scale(1.065,.89) }
+        24% { transform: scale(.95,.96) }
+        39% { transform: scale(.96,.908) }
+        51% { transform: scale(.93,.96) }
+        65% { transform: scale(.96,.913) }
+        79% { transform: scale(.98,1.045) }
+        89% { transform: scale(1.018,.98) }
+      }
+      @keyframes si_peloton_kick {
+        0%, 100% { transform: scaleY(1) }
+        15% { transform: scaleY(.75) }
+        31% { transform: scaleY(1.02) }
+        49% { transform: scaleY(.8) }
+        69% { transform: scaleY(1.015) }
+        81% { transform: scaleY(.76) }
+        92% { transform: scaleY(1.075) }
+      }
+      @keyframes si_peloton_pulse {
+        0%, 96%, 100% { transform: scale(1) }
+        16%, 59% { transform: scale(1.27) }
+        37%, 74% { transform: scale(.97) }
+        85% { transform: scale(1.15) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_peloton_auto si_peloton_press">
+    <g class="si_peloton_again si_peloton_press">
+      <g class="si_peloton_auto si_peloton_turn">
+        <g class="si_peloton_again si_peloton_turn">
+          <g transform="rotate(30 12 12)">
+            <g class="si_peloton_auto si_peloton_pedal">
+              <g class="si_peloton_again si_peloton_pedal">
+                <path d="M10.4 5.9V2a1.6 1.6 0 0 1 3.2 0v3.9Z"/>
+              </g>
+            </g>
+            <path d="M6.83 17.36A7.45 7.45 0 1 1 11.18 19.4V16.77A4.84 4.84 0 1 0 7.16 12v5.2q0 .47-.33.16Z"/>
+            <path d="M10.4 12v10a1.6 1.6 0 0 0 3.2 0v-3.6h-1.37V12Z"/>
+            <path fill="#008B75" d="M10.4 16.57a4.84 4.84 0 0 0 3.2 0v2.71a7.45 7.45 0 0 1-3.2 0Z"/>
+            <g class="si_peloton_auto si_peloton_hub">
+              <g class="si_peloton_again si_peloton_hub">
+                <circle cx="12" cy="12" r="1.72"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
