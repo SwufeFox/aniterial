@@ -2048,5 +2048,6 @@ const simpleIcons = {
 "si_newpipe":{"title":"NewPipe","slug":"newpipe","hex":"CD201F","source":"https://github.com/TeamNewPipe/NewPipe/blob/f3858e70a3af90b0ad3c6731482924567ec807f9/.idea/icon.svg","group":1,"jelly":"Play"},
 "si_nexon":{"title":"NEXON","slug":"nexon","hex":"000000","source":"https://brand.nexon.com/en/ci-brand-guidelines/primary-identity","guidelines":"https://brand.nexon.com","group":8,"jelly":"Sidebar"},
 "si_nextbike":{"title":"nextbike","slug":"nextbike","hex":"0046D7","source":"https://www.nextbike.net/en/press","guidelines":"https://www.nextbike.net/style-guide","group":5,"jelly":"Sprout"},
-"si_nextbilliondotai":{"title":"NextBillion.ai","slug":"nextbilliondotai","hex":"8D5A9E","source":"https://nextbillion.ai","group":6,"jelly":"Workflow"}
+"si_nextbilliondotai":{"title":"NextBillion.ai","slug":"nextbilliondotai","hex":"8D5A9E","source":"https://nextbillion.ai","group":6,"jelly":"Workflow"},
+"si_nextcloud":{"title":"Nextcloud","slug":"nextcloud","hex":"0082C9","source":"https://nextcloud.com/press/","guidelines":"https://nextcloud.com/trademarks/","group":5,"jelly":"Link"}
 }
