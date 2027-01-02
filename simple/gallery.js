@@ -2001,5 +2001,6 @@ const simpleIcons = {
 "si_n8n":{"title":"n8n","slug":"n8n","hex":"FF91AC","source":"https://guidelines.n8n.design/logo","guidelines":"https://guidelines.n8n.design","group":1,"jelly":"Voice"},
 "si_namebase":{"title":"Namebase","slug":"namebase","hex":"0068FF","source":"https://www.namebase.io","group":5,"jelly":"Home"},
 "si_namecheap":{"title":"Namecheap","slug":"namecheap","hex":"DE3723","source":"https://www.namecheap.com","group":1,"jelly":"Chevron"},
-"si_namemc":{"title":"NameMC","slug":"namemc","hex":"12161A","source":"https://namemc.com","group":8,"jelly":"Table"}
+"si_namemc":{"title":"NameMC","slug":"namemc","hex":"12161A","source":"https://namemc.com","group":8,"jelly":"Table"},
+"si_namesilo":{"title":"NameSilo","slug":"namesilo","hex":"031B4E","source":"https://www.namesilo.com/support/v2","group":5,"jelly":"Database"}
 }
