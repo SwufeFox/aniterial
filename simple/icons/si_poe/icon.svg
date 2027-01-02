@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_poe" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_poe_bubble { transform-origin: 12px 11px; --si_poe_motion: si_poe_send 750ms }
+      .si_poe_left { transform-origin: 3.5px 10.75px; --si_poe_motion: si_poe_tap 500ms 60ms }
+      .si_poe_right { transform-origin: 20.5px 10.75px; --si_poe_motion: si_poe_tap 540ms 260ms }
+      .si_poe_first { transform-origin: 9.55px 12.5px; --si_poe_motion: si_poe_type 440ms 80ms }
+      .si_poe_second { transform-origin: 13px 12.5px; --si_poe_motion: si_poe_type 500ms 260ms }
+      .si_poe_play, svg.si_poe:hover .si_poe_replay {
+        animation: var(--si_poe_motion) cubic-bezier(.36,0,.24,1) backwards;
+      }
+      svg.si_poe:hover .si_poe_play { transform: none !important; opacity: 1 !important }
+      @keyframes si_poe_send {
+        0%,100% { transform: translateY(0) scale(1) }
+        14% { transform: translateY(.7px) scale(1.04,.86) }
+        34% { transform: translateY(-.65px) scale(.956,1.09) }
+        51% { transform: translateY(.36px) scale(1.025,.935) }
+        69% { transform: translateY(-.31px) scale(.986,1.042) }
+        85% { transform: translateY(.1px) scale(1.008,.983) }
+      }
+      @keyframes si_poe_type {
+        0% { transform: scale(.08); opacity: 0 }
+        12% { opacity: 1 }
+        38% { transform: scale(1.09) }
+        61% { transform: scale(.9) }
+        81% { transform: scale(1.04) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_poe_tap {
+        0%,100% { transform: scale(1) }
+        24% { transform: scale(.47,.81) }
+        48% { transform: scale(1.2,1.14) }
+        70% { transform: scale(.88,.93) }
+        86% { transform: scale(1.045,1.025) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_poe_bubble si_poe_play">
+    <g class="si_poe_bubble si_poe_replay" fill="#6054E6">
+      <g class="si_poe_left si_poe_play">
+        <g class="si_poe_left si_poe_replay">
+          <path d="M5 8H3.1Q1.5 8 1.5 9.6V11.9Q1.5 13.5 3.1 13.5H5Z"/>
+        </g>
+      </g>
+      <g class="si_poe_right si_poe_play">
+        <g class="si_poe_right si_poe_replay">
+          <path d="M19 8H20.9Q22.5 8 22.5 9.6V11.9Q22.5 13.5 20.9 13.5H19Z"/>
+        </g>
+      </g>
+      <path fill="#9476FB" d="M7.5 4H16.5Q20.5 4 20.5 8V13.5Q20.5 17.5 16.5 17.5H9.7C9.12 17.5 8.84 17.63 8.44 17.97L5.99 20.08C5.4 20.59 4.55 20.18 4.65 19.37L4.91 17.29C4.96 16.92 4.9 16.74 4.63 16.48Q3.5 15.45 3.5 13.5V8Q3.5 4 7.5 4Z"/>
+      <rect x="5.65" y="6.3" width="12.7" height="8.9" rx="2.55" fill="#FFF"/>
+      <g fill="none" stroke="#7861F3" stroke-width="1.75" stroke-linecap="round">
+        <g class="si_poe_first si_poe_play">
+          <g class="si_poe_first si_poe_replay">
+            <path d="M9.55 12.5 11 9"/>
+          </g>
+        </g>
+        <g class="si_poe_second si_poe_play">
+          <g class="si_poe_second si_poe_replay">
+            <path d="M13 12.5 14.45 9"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

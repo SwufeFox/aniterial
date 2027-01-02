@@ -2355,5 +2355,6 @@ const simpleIcons = {
 "si_pocketbase":{"title":"PocketBase","slug":"pocketbase","hex":"B8DBE4","source":"https://github.com/pocketbase/pocketbase/blob/4b64e0910b7dc527ff3de8cdacec074e40449e2e/ui/dist/images/logo.svg","group":5,"jelly":"Database"},
 "si_podcastaddict":{"title":"Podcast Addict","slug":"podcastaddict","hex":"F4842D","source":"https://podcastaddict.com","group":2,"jelly":"Volume"},
 "si_podcastindex":{"title":"Podcast Index","slug":"podcastindex","hex":"F90000","source":"https://podcastindex.org","group":1,"jelly":"Mic"},
-"si_podman":{"title":"Podman","slug":"podman","hex":"892CA0","source":"https://podman.io","group":6,"jelly":"Model"}
+"si_podman":{"title":"Podman","slug":"podman","hex":"892CA0","source":"https://podman.io","group":6,"jelly":"Model"},
+"si_poe":{"title":"Poe","slug":"poe","hex":"5D5CDE","source":"https://poe.com","group":5,"jelly":"Reasoning"}
 }
