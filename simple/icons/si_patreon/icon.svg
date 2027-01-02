@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_patreon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_patreon_wave, .si_patreon_wave_replay { transform-origin: 14.5px 13px }
+      .si_patreon_wave, svg.si_patreon:hover .si_patreon_wave_replay {
+        animation: si_patreon_swell 800ms ease-in-out;
+      }
+      svg.si_patreon:hover .si_patreon_wave { transform: none !important }
+      @keyframes si_patreon_swell {
+        0%, 100% { transform: translate(0,0) rotate(0deg) }
+        19% { transform: translate(.55px,1.95px) rotate(9deg) }
+        41% { transform: translate(-.25px,-.7px) rotate(-13deg) }
+        60% { transform: translate(.35px,.15px) rotate(7deg) }
+        76% { transform: translate(-.12px,-.16px) rotate(-3deg) }
+        89% { transform: translate(.04px,.06px) rotate(1deg) }
+      }
+      @supports (d: path("M0 0L1 1")) {
+        #si_patreon_form path, svg.si_patreon:hover #si_patreon_replay path {
+          animation: si_patreon_flow 750ms cubic-bezier(.38,0,.55,1);
+        }
+        svg.si_patreon:hover .si_patreon_body { clip-path: url(#si_patreon_replay) }
+        @keyframes si_patreon_flow {
+          17% { d: path("M11.2 5 C17.5 5 22.55 6.78 22.55 10.8 C22.55 14.15 20 15.73 16.46 16.2 C13.7 16.56 13.36 17.52 12.25 19.14 C10.98 21 10.16 22.55 7.78 22.55 C3.48 22.55 1.32 19.15 1.32 14.24 C1.32 8.7 4.66 5 11.2 5Z") }
+          38% { d: path("M14.84 1.1 C19.52 1.1 22.66 3.35 22.66 6.73 C22.66 9.72 20.42 11.65 16.76 12.73 C13.51 13.68 12.42 14.03 10.9 17.67 C9.77 20.38 8.91 22.95 6.23 22.95 C3.63 22.95 2.67 19.7 2.67 14.88 C2.67 5.85 6.96 1.1 14.84 1.1Z") }
+          59% { d: path("M11.63 2.38 C17.82 2.38 21.14 5.78 21.14 8.94 C21.14 12.57 18.65 14.24 15.58 14.83 C12.85 15.35 12.5 16.03 11.5 18.32 C10.4 20.83 9.9 22.61 7.86 22.61 C3.98 22.61 1.94 17.98 1.94 11.1 C1.94 5.48 5.36 2.38 11.63 2.38Z") }
+          78% { d: path("M13.17 1.23 C19.1 1.23 21.87 4.3 21.87 7.53 C21.87 10.7 19.65 12.85 16.63 13.66 C13.75 14.43 12.6 15.1 11.26 17.96 C10.12 20.4 9.46 22.47 6.91 22.47 C3.68 22.47 2.5 18.85 2.5 12.47 C2.5 4.82 6.02 1.23 13.17 1.23Z") }
+        }
+      }
+      @supports not (d: path("M0 0L1 1")) {
+        .si_patreon_press, .si_patreon_press_replay { transform-origin: 12px 12px }
+        .si_patreon_press, svg.si_patreon:hover .si_patreon_press_replay {
+          animation: si_patreon_flex 750ms ease-in-out;
+        }
+        svg.si_patreon:hover .si_patreon_press { transform: none !important }
+        @keyframes si_patreon_flex {
+          17% { transform: translateY(1.55px) rotate(-5deg) scale(1.09,.8) }
+          38% { transform: translateY(-.18px) rotate(8deg) scale(.96,1.03) }
+          59% { transform: translateY(.41px) rotate(-4deg) scale(1.04,.94) }
+          78% { transform: translateY(-.1px) rotate(2deg) scale(.99,1.02) }
+        }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_patreon_form">
+      <path d="M12.7 1.5C18.8 1.5 21.6 4.6 21.6 7.86C21.6 11.01 19.57 13.23 16.5 13.95C13.64 14.62 12.68 15.33 11.48 18.05C10.42 20.45 9.72 22.5 7.12 22.5C3.68 22.5 2.4 18.4 2.4 11.95C2.4 4.63 5.84 1.5 12.7 1.5Z"/>
+    </clipPath>
+    <clipPath id="si_patreon_replay">
+      <path d="M12.7 1.5C18.8 1.5 21.6 4.6 21.6 7.86C21.6 11.01 19.57 13.23 16.5 13.95C13.64 14.62 12.68 15.33 11.48 18.05C10.42 20.45 9.72 22.5 7.12 22.5C3.68 22.5 2.4 18.4 2.4 11.95C2.4 4.63 5.84 1.5 12.7 1.5Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_patreon_press">
+    <g class="si_patreon_press_replay">
+      <g class="si_patreon_body" clip-path="url(#si_patreon_form)">
+        <rect width="24" height="24" fill="#ff405f"/>
+        <g class="si_patreon_wave">
+          <g class="si_patreon_wave_replay">
+            <path fill="#d52556" d="M0 4C1.9 12.7 2.4 18.42 6.03 18.42C9.75 18.42 10.22 14.03 15.6 12.65C20.48 11.4 21.68 9.1 22.75 .6L32-8V32H-8V-5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
