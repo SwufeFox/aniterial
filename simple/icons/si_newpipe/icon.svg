@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_newpipe" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_newpipe_button { --si_newpipe_move: si_newpipe_press; --si_newpipe_pivot: 12px 12px }
+      .si_newpipe_face { --si_newpipe_move: si_newpipe_click; --si_newpipe_pivot: 12px 11.32px }
+      .si_newpipe_stem { --si_newpipe_move: si_newpipe_stretch; --si_newpipe_pivot: 9.08px 11.97px }
+      .si_newpipe_arm { --si_newpipe_move: si_newpipe_turn; --si_newpipe_pivot: 13.39px 9.395px }
+      .si_newpipe_tip { --si_newpipe_move: si_newpipe_fold; --si_newpipe_pivot: 17.7px 11.93px }
+      .si_newpipe_part, svg.si_newpipe:hover .si_newpipe_part > g {
+        transform-origin: var(--si_newpipe_pivot);
+        animation: var(--si_newpipe_move) .8s cubic-bezier(.4,0,.26,1);
+      }
+      svg.si_newpipe:hover .si_newpipe_part { transform: none !important }
+      @keyframes si_newpipe_press {
+        0%,94%,100% { transform: none }
+        18% { transform: translateY(.88px) scale(1.063,.865) }
+        39% { transform: translateY(-.26px) scale(.957,1.057) }
+        59% { transform: translateY(.14px) scale(1.02,.979) }
+        78% { transform: scale(.993,1.008) }
+      }
+      @keyframes si_newpipe_click {
+        0%,84%,100% { transform: none }
+        19% { transform: translateY(.93px) scaleY(1.024) }
+        42% { transform: translateY(-.16px) scaleY(.979) }
+        62% { transform: translateY(.1px) }
+      }
+      @keyframes si_newpipe_stretch {
+        0%,16% { transform: translateX(.68px) scale(1.09,.9) }
+        33% { transform: translateX(-.16px) scale(.96,1.066) }
+        47% { transform: scale(1.035,.976) }
+        62%,100% { transform: none }
+      }
+      @keyframes si_newpipe_turn {
+        0%,21% { transform: translate(.85px,2.575px) rotate(59.54deg) scale(.93,1.145) }
+        46% { transform: translate(-.05px,.09px) rotate(-2.6deg) }
+        58% { transform: rotate(1deg) }
+        72%,100% { transform: none }
+      }
+      @keyframes si_newpipe_fold {
+        0%,39% { transform: scale(0) }
+        63% { transform: scale(1.01,1.08) }
+        77% { transform: scale(.946,.955) }
+        89% { transform: scale(1.008,1.014) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <g class="si_newpipe_part si_newpipe_button"><g>
+    <circle cx="12" cy="12" r="10.4" fill="#cf1930"/>
+    <g class="si_newpipe_part si_newpipe_face"><g fill="#fff">
+      <ellipse cx="12" cy="11.32" rx="10.4" ry="9.72" fill="#f73136"/>
+      <g class="si_newpipe_part si_newpipe_stem"><g>
+        <rect x="8" y="5.78" width="2.16" height="12.38" rx="1.08"/>
+      </g></g>
+      <g class="si_newpipe_part si_newpipe_arm"><g>
+        <path d="M9.08 6.86 17.7 11.93" stroke="#fff" stroke-width="2.16" stroke-linecap="round"/>
+        <g class="si_newpipe_part si_newpipe_tip"><g>
+          <path d="M17.16 11 11.9 14.09Q11.58 14.28 11.58 14.67V16.23Q11.58 16.76 12.05 16.49L18.25 12.86Z"/>
+        </g></g>
+      </g></g>
+    </g></g>
+  </g></g>
+</svg>
