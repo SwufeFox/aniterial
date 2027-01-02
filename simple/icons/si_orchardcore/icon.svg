@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_orchardcore" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_orchardcore_hoop {
+        --si_orchardcore_motion: si_orchardcore_breathe 720ms ease-in-out;
+        transform-origin: 12px 12px;
+      }
+      .si_orchardcore_side {
+        --si_orchardcore_motion: si_orchardcore_fan 555ms ease-in-out 90ms backwards;
+        transform-origin: 16.9px 16.9px;
+      }
+      .si_orchardcore_upright { --si_orchardcore_motion: si_orchardcore_fan 555ms ease-in-out 165ms backwards }
+      .si_orchardcore_bud {
+        --si_orchardcore_motion: si_orchardcore_sprout 540ms ease-in-out 260ms backwards;
+        transform-origin: 13.25px 13.25px;
+      }
+      .si_orchardcore_auto > g { transform-origin: inherit }
+      .si_orchardcore_auto, svg.si_orchardcore:hover .si_orchardcore_auto > g {
+        animation: var(--si_orchardcore_motion);
+      }
+      svg.si_orchardcore:hover .si_orchardcore_auto { transform: none !important }
+      @keyframes si_orchardcore_breathe {
+        0% { transform: scale(.88,.96) }
+        15% { transform: scale(1.02,.96) }
+        38% { transform: scale(1.03,1.055) }
+        62% { transform: scale(1.05,1.02) }
+        82% { transform: scale(.997,1.01) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_orchardcore_fan {
+        0% { transform: rotate(38deg) scale(0,0) }
+        22% { transform: rotate(26deg) scale(.35,.54) }
+        49% { transform: rotate(-2deg) scale(1.055,.91) }
+        69% { transform: rotate(1deg) scale(.96,1.04) }
+        86% { transform: rotate(-.4deg) scale(1.012,.99) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_orchardcore_sprout {
+        0% { transform: rotate(-18deg) scale(0,0) }
+        20% { transform: rotate(-12deg) scale(.31,.45) }
+        52% { transform: rotate(4deg) scale(1.07,1.035) }
+        73% { transform: rotate(-2deg) scale(.96,.99) }
+        89% { transform: rotate(.6deg) scale(1.012,1.005) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_orchardcore_auto si_orchardcore_hoop">
+    <g>
+      <circle cx="12" cy="12" r="9.55" fill="none" stroke="#049870" stroke-width="1.9"/>
+    </g>
+  </g>
+  <g transform="matrix(0 1 1 0 0 0)">
+    <g class="si_orchardcore_auto si_orchardcore_side si_orchardcore_upright">
+      <g>
+        <path fill="#00AB76" d="M7.35 16.28C9.93 14 14.26 14.16 16.86 16.22Q17.45 16.7 16.92 17.24C14.57 19.72 9.96 19.78 7.35 17.48Q6.68 16.88 7.35 16.28Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_orchardcore_auto si_orchardcore_side">
+    <g>
+      <path fill="#12C882" d="M7.35 16.28C9.93 14 14.26 14.16 16.86 16.22Q17.45 16.7 16.92 17.24C14.57 19.72 9.96 19.78 7.35 17.48Q6.68 16.88 7.35 16.28Z"/>
+    </g>
+  </g>
+  <g class="si_orchardcore_auto si_orchardcore_bud">
+    <g>
+      <path fill="#42DD8C" d="M7.76 6.95C10.78 7.14 13.06 9.52 13.27 12.44Q13.34 13.34 12.44 13.27C9.52 13.06 7.14 10.78 6.95 7.76Q6.89 6.89 7.76 6.95Z"/>
+    </g>
+  </g>
+</svg>
