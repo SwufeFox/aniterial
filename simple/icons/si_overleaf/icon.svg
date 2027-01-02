@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_overleaf" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_overleaf_ink, svg.si_overleaf:hover .si_overleaf_ink > g {
+        animation: si_overleaf_wrap 360ms cubic-bezier(.4,0,.62,1);
+      }
+      .si_overleaf_ring, svg.si_overleaf:hover .si_overleaf_ring > g {
+        transform-origin: 10.3px 15.25px;
+        animation: si_overleaf_spring 680ms ease-in-out;
+      }
+      .si_overleaf_leaf, svg.si_overleaf:hover .si_overleaf_leaf > g {
+        transform-origin: 4.31px 15.25px;
+        animation: si_overleaf_sprout 800ms ease-in-out;
+      }
+      svg.si_overleaf:hover .si_overleaf_ink { stroke-dashoffset: 0 !important }
+      svg.si_overleaf:hover .si_overleaf_ring, svg.si_overleaf:hover .si_overleaf_leaf {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_overleaf_wrap {
+        from { stroke-dashoffset: 33 }
+        to { stroke-dashoffset: 0 }
+      }
+      @keyframes si_overleaf_spring {
+        0% { transform: rotate(-14deg) scale(.79,.7) }
+        30% { transform: rotate(3deg) scale(.96,1.052) }
+        51% { transform: rotate(0deg) scale(1.054,.91) }
+        72% { transform: rotate(0deg) scale(.978,1.025) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_overleaf_sprout {
+        0%,36% { opacity: 0; transform: rotate(-22deg) scale(.03,.03) }
+        42% { opacity: 1; transform: rotate(-18deg) scale(.11,.18); animation-timing-function: cubic-bezier(.23,.45,.3,1) }
+        69% { transform: rotate(-1.6deg) scale(1.068,1.01) }
+        83% { transform: rotate(1.4deg) scale(.973,.99) }
+        93% { transform: rotate(-.4deg) scale(1.009,1.002) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_overleaf_reveal" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <g class="si_overleaf_ink">
+        <g>
+          <path d="M6.6 12.05C8.1 10.27 8.89 9.26 10.3 9.26A5.99 5.99 0 1 1 4.31 15.25V14"
+                fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" stroke-dasharray="36 46"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_overleaf_ring">
+    <g>
+      <path fill="#04A66C" mask="url(#si_overleaf_reveal)"
+            d="M3 15.25A7.3 7.3 0 1 0 10.3 7.95C10.07 7.95 9.89 8.02 9.7 8.18C8.46 9.18 7.46 10.41 6.85 11.69C6.75 11.9 6.94 12 7.1 11.84A4.68 4.68 0 1 1 5.62 15.25A1.31 1.31 0 0 0 3 15.25Z"/>
+    </g>
+  </g>
+  <g class="si_overleaf_leaf">
+    <g>
+      <path fill="#26CB8E"
+            d="M3 15.25C3 11.94 4.93 8.75 7.83 6.7C8.07 3.26 11.42 1.45 16.35 1.45C18.04 1.45 19.52 1.6 20.8 1.94C21.2 2.05 21.29 2.43 21.01 2.73C18.81 5.09 17.72 7.13 14.28 7.13C13.41 7.13 12.47 6.99 11.77 6.78C11.53 6.71 11.49 6.53 11.73 6.37C13.45 5.21 15.64 4.14 18.02 3.21C11.91 4.5 5.62 8.52 5.62 15.25C5.62 15.78 5.71 16.31 5.88 16.8C4.45 16.48 3 16.01 3 15.25Z"/>
+    </g>
+  </g>
+</svg>

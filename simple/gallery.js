@@ -2212,5 +2212,6 @@ const simpleIcons = {
 "si_osu":{"title":"osu!","slug":"osu","hex":"FF66AA","source":"https://osu.ppy.sh/wiki/Brand_identity_guidelines","guidelines":"https://osu.ppy.sh/wiki/Brand_identity_guidelines","group":7,"jelly":"Voice"},
 "si_otto":{"title":"Otto","slug":"otto","hex":"D4021D","source":"https://www.ottogroup.com/en/presse/material.php","group":1,"jelly":"Group"},
 "si_outline":{"title":"Outline","slug":"outline","hex":"000000","source":"https://www.getoutline.com","group":8,"jelly":"Copy"},
-"si_overcast":{"title":"Overcast","slug":"overcast","hex":"FC7E0F","source":"https://overcast.fm","group":2,"jelly":"Mic"}
+"si_overcast":{"title":"Overcast","slug":"overcast","hex":"FC7E0F","source":"https://overcast.fm","group":2,"jelly":"Mic"},
+"si_overleaf":{"title":"Overleaf","slug":"overleaf","hex":"47A141","source":"https://www.overleaf.com/for/press/media-resources","group":4,"jelly":"Sprout"}
 }
