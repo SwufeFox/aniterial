@@ -2138,5 +2138,6 @@ const simpleIcons = {
 "si_omadacloud":{"title":"Omada Cloud","slug":"omadacloud","hex":"10C1D0","source":"https://omada.tplinkcloud.com","group":5,"jelly":"Cloud"},
 "si_omarchy":{"title":"Omarchy","slug":"omarchy","hex":"9ECE6A","source":"https://omarchy.org","license":{"type":"MIT"},"group":4,"jelly":"Expand"},
 "si_onestream":{"title":"OneStream","slug":"onestream","hex":"000000","source":"https://brand.onestream.com/logo","guidelines":"https://brand.onestream.com/logo","group":8,"jelly":"Workflow"},
-"si_onlyfans":{"title":"OnlyFans","slug":"onlyfans","hex":"00AFF0","source":"https://onlyfans.com/brand","guidelines":"https://onlyfans.com/brand","group":5,"jelly":"Key"}
+"si_onlyfans":{"title":"OnlyFans","slug":"onlyfans","hex":"00AFF0","source":"https://onlyfans.com/brand","guidelines":"https://onlyfans.com/brand","group":5,"jelly":"Key"},
+"si_onlyoffice":{"title":"ONLYOFFICE","slug":"onlyoffice","hex":"444444","source":"https://www.onlyoffice.com/en/press-downloads.aspx","group":8,"jelly":"Model"}
 }
