@@ -1994,5 +1994,6 @@ const simpleIcons = {
 "si_mxlinux":{"title":"MX Linux","slug":"mxlinux","hex":"000000","source":"https://mxlinux.org/art/","license":{"type":"GPL-3.0-only"},"group":8,"jelly":"Monitor"},
 "si_myanimelist":{"title":"MyAnimeList","slug":"myanimelist","hex":"2E51A2","source":"https://myanimelist.net/wrap-up/anime-logo-mobile.svg","aliases":{"aka":["MAL"]},"group":5,"jelly":"Knowledge"},
 "si_myget":{"title":"MyGet","slug":"myget","hex":"0C79CE","source":"https://docs.myget.org","group":5,"jelly":"Model"},
-"si_myob":{"title":"MYOB","slug":"myob","hex":"7B14EF","source":"https://www.myob.com","group":6,"jelly":"Wallet"}
+"si_myob":{"title":"MYOB","slug":"myob","hex":"7B14EF","source":"https://www.myob.com","group":6,"jelly":"Wallet"},
+"si_myshows":{"title":"MyShows","slug":"myshows","hex":"CC0000","source":"https://myshows.me","group":1,"jelly":"Monitor"}
 }
