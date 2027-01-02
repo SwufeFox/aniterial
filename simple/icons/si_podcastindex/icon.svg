@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_podcastindex" width="128" height="128" viewBox="0 0 24 24" fill="#fa2028">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_podcastindex_mast { --si_podcastindex_fx: si_podcastindex_lift }
+      .si_podcastindex_node { --si_podcastindex_fx: si_podcastindex_pulse }
+      .si_podcastindex_inner { --si_podcastindex_fx: si_podcastindex_send }
+      .si_podcastindex_outer { --si_podcastindex_fx: si_podcastindex_echo }
+      .si_podcastindex_play, svg.si_podcastindex:hover .si_podcastindex_replay {
+        transform-origin: 12px 9px;
+        animation: var(--si_podcastindex_fx) 800ms ease-in-out;
+      }
+      .si_podcastindex_mast, svg.si_podcastindex:hover .si_podcastindex_mast > .si_podcastindex_replay {
+        transform-origin: 9.25px 22.45px;
+      }
+      svg.si_podcastindex:hover .si_podcastindex_play {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_podcastindex_lift {
+        0%, 66%, 100% { transform: scale(1) }
+        11% { transform: scale(1.02,.91) }
+        24% { transform: scale(.985,1.045) }
+        39% { transform: scale(1,.98) }
+        52% { transform: scale(1,1.007) }
+      }
+      @keyframes si_podcastindex_pulse {
+        0%, 68%, 100% { transform: scale(1) }
+        11% { transform: scale(1.19,.82) }
+        23% { transform: scale(.91,1.24) }
+        34% { transform: scale(1.11,.96) }
+        46% { transform: scale(.96,1.05) }
+        57% { transform: scale(1.02,.99) }
+      }
+      @keyframes si_podcastindex_send {
+        0%, 22% { opacity: 0; transform: scale(.83,.32) }
+        35% { opacity: 1; transform: scale(.89,.64) }
+        47% { transform: scale(.965,.95) }
+        57% { transform: scale(1.033,1.06) }
+        72% { transform: scale(.975,.955) }
+        87%, 100% { transform: scale(1) }
+      }
+      @keyframes si_podcastindex_echo {
+        0%, 35% { opacity: 0; transform: scale(.94,.86) }
+        50% { opacity: 1; transform: scale(1.02,1) }
+        64% { transform: scale(1.057,1.088) }
+        81% { transform: scale(.986,.975) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_podcastindex_play si_podcastindex_mast">
+    <g class="si_podcastindex_replay">
+      <path d="M10.94 8.78 13.06 9.22 10.44 21.86Q10.32 22.45 9.7 22.45H8.86Q8.1 22.45 8.26 21.68Z"/>
+      <g class="si_podcastindex_play si_podcastindex_node">
+        <g class="si_podcastindex_replay">
+          <circle cx="12" cy="9" r="2.6"/>
+          <path d="M12.1 7.51Q13.13 7.59 13.44 8.57" fill="none" stroke="#ff9185" stroke-linecap="round" stroke-width=".91"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g stroke="#fa2028" fill="none" stroke-linecap="round">
+    <g class="si_podcastindex_play si_podcastindex_inner">
+      <g class="si_podcastindex_replay">
+        <path stroke-width="2.04" d="M7.72 5.78C6.73 6.66 6.2 7.76 6.2 9S6.73 11.34 7.72 12.22M16.28 5.78C17.27 6.66 17.8 7.76 17.8 9S17.27 11.34 16.28 12.22"/>
+      </g>
+    </g>
+    <g class="si_podcastindex_play si_podcastindex_outer">
+      <g class="si_podcastindex_replay">
+        <path stroke-width="2.14" d="M6.02 2.56C3.86 4.12 2.56 6.4 2.56 9S3.86 13.88 6.02 15.44M17.98 2.56C20.14 4.12 21.44 6.4 21.44 9S20.14 13.88 17.98 15.44"/>
+      </g>
+    </g>
+  </g>
+</svg>

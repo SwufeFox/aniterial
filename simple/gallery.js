@@ -2353,5 +2353,6 @@ const simpleIcons = {
 "si_pm2":{"title":"PM2","slug":"pm2","hex":"2B037A","source":"https://pm2.keymetrics.io","group":6,"jelly":"Model"},
 "si_pocketcasts":{"title":"Pocket Casts","slug":"pocketcasts","hex":"F43E37","source":"https://blog.pocketcasts.com/press/","group":1,"jelly":"Voice"},
 "si_pocketbase":{"title":"PocketBase","slug":"pocketbase","hex":"B8DBE4","source":"https://github.com/pocketbase/pocketbase/blob/4b64e0910b7dc527ff3de8cdacec074e40449e2e/ui/dist/images/logo.svg","group":5,"jelly":"Database"},
-"si_podcastaddict":{"title":"Podcast Addict","slug":"podcastaddict","hex":"F4842D","source":"https://podcastaddict.com","group":2,"jelly":"Volume"}
+"si_podcastaddict":{"title":"Podcast Addict","slug":"podcastaddict","hex":"F4842D","source":"https://podcastaddict.com","group":2,"jelly":"Volume"},
+"si_podcastindex":{"title":"Podcast Index","slug":"podcastindex","hex":"F90000","source":"https://podcastindex.org","group":1,"jelly":"Mic"}
 }
