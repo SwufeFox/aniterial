@@ -2060,5 +2060,6 @@ const simpleIcons = {
 "si_nginxproxymanager":{"title":"Nginx Proxy Manager","slug":"nginxproxymanager","hex":"F15833","source":"https://github.com/NginxProxyManager/nginx-proxy-manager/blob/2a06384a4aa597777931d38cef49cf89540392e6/docs/.vuepress/public/logo.svg","group":1,"jelly":"Settings"},
 "si_ngrok":{"title":"ngrok","slug":"ngrok","hex":"1F1E37","source":"https://ngrok.com","group":5,"jelly":"Terminal"},
 "si_ngrx":{"title":"NgRx","slug":"ngrx","hex":"BA2BD2","source":"https://ngrx.io","license":{"type":"CC-BY-4.0"},"group":6,"jelly":"Status"},
-"si_nhl":{"title":"NHL","slug":"nhl","hex":"000000","source":"https://www.nhl.com","aliases":{"aka":["National Hockey League"]},"group":8,"jelly":"Medal"}
+"si_nhl":{"title":"NHL","slug":"nhl","hex":"000000","source":"https://www.nhl.com","aliases":{"aka":["National Hockey League"]},"group":8,"jelly":"Medal"},
+"si_nhost":{"title":"Nhost","slug":"nhost","hex":"0052CD","source":"https://nhost.io","group":5,"jelly":"Knowledge"}
 }
