@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pm2" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_pm2_frame,.si_pm2_recoil { transform-origin: 10px 12px }
+    .si_pm2_tails,.si_pm2_follow { transform-origin: 9.5px 12px }
+    .si_pm2_signal { stroke-dasharray: 2.4 36; stroke-dashoffset: 4 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pm2_frame,svg.si_pm2:hover .si_pm2_recoil { animation: si_pm2_dispatch 740ms ease-in-out }
+      .si_pm2_tails,svg.si_pm2:hover .si_pm2_follow { animation: si_pm2_queue 800ms ease-in-out }
+      svg.si_pm2:hover .si_pm2_frame,svg.si_pm2:hover .si_pm2_tails { transform: none !important }
+      .si_pm2_main,svg.si_pm2:hover .si_pm2_mainReplay { animation: si_pm2_fork 540ms ease-in-out }
+      .si_pm2_lanes,svg.si_pm2:hover .si_pm2_lanesReplay { animation: si_pm2_route 555ms 115ms ease-in-out }
+      svg.si_pm2:hover .si_pm2_signal { stroke-dashoffset: 4 !important }
+      @keyframes si_pm2_dispatch {
+        0%,100% { transform: scale(1) }
+        18% { transform: scale(.86,1.055) }
+        51% { transform: scale(1.053,.93) }
+        72% { transform: scale(.969,1.04) }
+        89% { transform: scale(1.01,.993) }
+      }
+      @keyframes si_pm2_queue {
+        0%,100% { transform: scale(1) }
+        21% { transform: scale(1.31,1.025) }
+        49% { transform: scale(.55,1.09) }
+        73% { transform: scale(1.13,.985) }
+        88% { transform: scale(.945,1.014) }
+      }
+      @keyframes si_pm2_fork {
+        from { stroke-dashoffset: 4 }
+        to { stroke-dashoffset: -22 }
+      }
+      @keyframes si_pm2_route {
+        from { stroke-dashoffset: 4 }
+        to { stroke-dashoffset: -26 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pm2_frame" fill="none" stroke="#7341ec" stroke-linejoin="round" stroke-linecap="round">
+    <g class="si_pm2_recoil">
+      <g class="si_pm2_tails" stroke-width="1.65">
+        <g class="si_pm2_follow">
+          <path d="M4.85 5.66H6.36Q7.96 5.66 8.81 4.43L9.53 3.4
+                   M4.85 18.34H6.36Q7.96 18.34 8.81 19.57L9.53 20.6"/>
+        </g>
+      </g>
+      <g stroke-width="1.78">
+        <path d="M14.65 3.24C15.43 3.24 16.19 3.59 16.7 4.3L21.12 10.56Q22.14 12 21.12 13.44L16.7 19.7C16.19 20.41 15.43 20.76 14.65 20.76"/>
+        <path stroke="#967aff" d="M3.58 8.65H7.72Q9.52 8.65 10.59 7.13L12.6 4.3C13.11 3.59 13.87 3.24 14.65 3.24
+                                  M3.58 15.35H7.72Q9.52 15.35 10.59 16.87L12.6 19.7C13.11 20.41 13.87 20.76 14.65 20.76"/>
+      </g>
+      <g stroke-width="2.16">
+        <path d="M2.62 12H11.04M14.65 7.55Q14.18 7.55 13.82 8.06L11.04 12 13.82 15.94Q14.18 16.45 14.65 16.45"/>
+        <path stroke="#967aff" d="M14.65 7.55Q15.12 7.55 15.48 8.06L17.49 10.94Q18.24 12 17.49 13.06L15.48 15.94Q15.12 16.45 14.65 16.45"/>
+      </g>
+      <g class="si_pm2_signal si_pm2_main" stroke="#d9caff" stroke-width="1.42">
+        <g class="si_pm2_mainReplay">
+          <path d="M2.62 12H11.04L13.82 8.06Q14.18 7.55 14.65 7.55T15.48 8.06L17.49 10.94Q17.87 11.47 17.87 12
+                   M2.62 12H11.04L13.82 15.94Q14.18 16.45 14.65 16.45T15.48 15.94L17.49 13.06Q17.87 12.53 17.87 12"/>
+        </g>
+      </g>
+      <g class="si_pm2_signal si_pm2_lanes" stroke="#e4daff" stroke-width="1.18">
+        <g class="si_pm2_lanesReplay">
+          <path d="M3.58 8.65H7.72Q9.52 8.65 10.59 7.13L12.6 4.3C13.11 3.59 13.87 3.24 14.65 3.24S16.19 3.59 16.7 4.3L21.12 10.56Q21.63 11.28 21.63 12
+                   M3.58 15.35H7.72Q9.52 15.35 10.59 16.87L12.6 19.7C13.11 20.41 13.87 20.76 14.65 20.76S16.19 20.41 16.7 19.7L21.12 13.44Q21.63 12.72 21.63 12"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
