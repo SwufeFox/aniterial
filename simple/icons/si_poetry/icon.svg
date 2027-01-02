@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_poetry">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_poetry_leaf { transform-origin: 4.31px 3.26px }
+      .si_poetry_fold { transform-origin: 5.36px 2.21px }
+      .si_poetry_edge { transform-origin: 3.58px 1.48px }
+      .si_poetry_leaf.si_poetry_start, svg.si_poetry:hover .si_poetry_leaf.si_poetry_play {
+        animation: si_poetry_unfold .72s cubic-bezier(.36,0,.21,1)
+      }
+      .si_poetry_fold.si_poetry_start, svg.si_poetry:hover .si_poetry_fold.si_poetry_play {
+        animation: si_poetry_turn .76s cubic-bezier(.35,0,.22,1)
+      }
+      .si_poetry_edge.si_poetry_start, svg.si_poetry:hover .si_poetry_edge.si_poetry_play {
+        animation: si_poetry_sweep .8s cubic-bezier(.38,0,.24,1)
+      }
+      svg.si_poetry:hover .si_poetry_start { transform: none !important }
+      @keyframes si_poetry_unfold {
+        0%   { transform: rotate(45deg) scale(.92,.62) rotate(-45deg) }
+        14%  { transform: rotate(45deg) scale(.88,.46) rotate(-45deg) }
+        48%  { transform: rotate(45deg) scale(.99,1.037) rotate(-45deg) }
+        70%  { transform: rotate(45deg) scale(1,.956) rotate(-45deg) }
+        86%  { transform: rotate(45deg) scale(1,1.012) rotate(-45deg) }
+        100% { transform: rotate(45deg) scale(1,1) rotate(-45deg) }
+      }
+      @keyframes si_poetry_turn {
+        0%,15% { transform: rotate(45deg) scale(.87,.13) rotate(-45deg) }
+        52%    { transform: rotate(45deg) scale(.98,1.087) rotate(-45deg) }
+        72%    { transform: rotate(45deg) scale(1,.93) rotate(-45deg) }
+        87%    { transform: rotate(45deg) scale(1,1.022) rotate(-45deg) }
+        100%   { transform: rotate(45deg) scale(1,1) rotate(-45deg) }
+      }
+      @keyframes si_poetry_sweep {
+        0%,21% { transform: rotate(-15deg) scale(1) }
+        32%    { transform: rotate(-17deg) scale(1) }
+        60%    { transform: rotate(6.5deg) scale(1.012) }
+        78%    { transform: rotate(-2.4deg) scale(1) }
+        91%    { transform: rotate(.65deg) scale(1) }
+        100%   { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_poetry_leaf si_poetry_start">
+    <g class="si_poetry_leaf si_poetry_play">
+      <path fill="#279AFB" d="M4.31 3.26 14.35 13.3Q14.93 13.88 14.28 14.42A16.8 16.8 0 0 1 5.11 18.21Q3.58 18.35 3.58 16.82V3.57Q3.58 2.53 4.31 3.26Z"/>
+    </g>
+  </g>
+  <g class="si_poetry_fold si_poetry_start">
+    <g class="si_poetry_fold si_poetry_play">
+      <path fill="#86C8FF" d="M5.36 2.21 15.4 12.25Q15.98 12.83 16.52 12.18A16.8 16.8 0 0 0 20.31 3.01Q20.45 1.48 18.92 1.48H5.67Q4.63 1.48 5.36 2.21Z"/>
+    </g>
+  </g>
+  <g class="si_poetry_edge si_poetry_start">
+    <g class="si_poetry_edge si_poetry_play">
+      <path fill="#2587F9" d="M5.25 19.73A18.33 18.33 0 0 0 15.85 15.1Q16.45 14.56 17.02 15.13L18.61 16.72Q19.23 17.34 18.57 17.91C15.66 20.52 11.81 21.99 7.64 22.51Q7.03 22.59 6.65 22.21L4.95 20.51Q4.23 19.82 5.25 19.73Z"/>
+    </g>
+  </g>
+</svg>
