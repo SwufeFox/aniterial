@@ -2140,5 +2140,6 @@ const simpleIcons = {
 "si_onestream":{"title":"OneStream","slug":"onestream","hex":"000000","source":"https://brand.onestream.com/logo","guidelines":"https://brand.onestream.com/logo","group":8,"jelly":"Workflow"},
 "si_onlyfans":{"title":"OnlyFans","slug":"onlyfans","hex":"00AFF0","source":"https://onlyfans.com/brand","guidelines":"https://onlyfans.com/brand","group":5,"jelly":"Key"},
 "si_onlyoffice":{"title":"ONLYOFFICE","slug":"onlyoffice","hex":"444444","source":"https://www.onlyoffice.com/en/press-downloads.aspx","group":8,"jelly":"Model"},
-"si_onnx":{"title":"ONNX","slug":"onnx","hex":"005CED","source":"https://github.com/onnx/onnx.github.io/blob/382e7036b616ce1555499ac41730245a2478513c/images/ONNX-ICON.svg","group":5,"jelly":"Connect"}
+"si_onnx":{"title":"ONNX","slug":"onnx","hex":"005CED","source":"https://github.com/onnx/onnx.github.io/blob/382e7036b616ce1555499ac41730245a2478513c/images/ONNX-ICON.svg","group":5,"jelly":"Connect"},
+"si_onstar":{"title":"OnStar","slug":"onstar","hex":"003D7D","source":"https://www.onstar.com","group":5,"jelly":"Star"}
 }
