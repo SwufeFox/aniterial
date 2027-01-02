@@ -2111,5 +2111,6 @@ const simpleIcons = {
 "si_oreilly":{"title":"O'Reilly","slug":"oreilly","hex":"D3002D","source":"https://www.oreilly.com/about/logos/","guidelines":"https://www.oreilly.com/about/logos/","group":1,"jelly":"Mention"},
 "si_o2":{"title":"O2","slug":"o2","hex":"0050FF","source":"https://www.telefonica.de/presse/fotos/logos.html","guidelines":"https://www.telefonica.de/presse/fotos/logos.html","group":5,"jelly":"Globe"},
 "si_obb":{"title":"ÖBB","slug":"obb","hex":"E40327","source":"https://presse.oebb.at/de/fotos-videos/oebb-logos","aliases":{"aka":["Österreichische Bundesbahnen"]},"group":1,"jelly":"Checkpoint"},
-"si_obsstudio":{"title":"OBS Studio","slug":"obsstudio","hex":"302E31","source":"https://commons.wikimedia.org/wiki/File:OBS.svg","group":8,"jelly":"Repost"}
+"si_obsstudio":{"title":"OBS Studio","slug":"obsstudio","hex":"302E31","source":"https://commons.wikimedia.org/wiki/File:OBS.svg","group":8,"jelly":"Repost"},
+"si_observable":{"title":"Observable","slug":"observable","hex":"353E58","source":"https://observablehq.com","group":5,"jelly":"Eye"}
 }
