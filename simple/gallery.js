@@ -2315,5 +2315,6 @@ const simpleIcons = {
 "si_pino":{"title":"pino","slug":"pino","hex":"687634","source":"https://github.com/pinojs/pino/blob/bb31ed77568959670cce62ca2847234b3f2cb87f/pino-tree.png","group":4,"jelly":"Sprout"},
 "si_pioneerdj":{"title":"Pioneer DJ","slug":"pioneerdj","hex":"1A1928","source":"https://www.pioneerdj.com","group":5,"jelly":"Voice"},
 "si_pipecat":{"title":"Pipecat","slug":"pipecat","hex":"000000","source":"https://www.pipecat.ai","group":8,"jelly":"Mic"},
-"si_piped":{"title":"Piped","slug":"piped","hex":"F84330","source":"https://github.com/TeamPiped/Piped/blob/71a3742f18893b87cad15e832855bd2bd7c2b557/public/img/icons/logo.svg","group":1,"jelly":"Play"}
+"si_piped":{"title":"Piped","slug":"piped","hex":"F84330","source":"https://github.com/TeamPiped/Piped/blob/71a3742f18893b87cad15e832855bd2bd7c2b557/public/img/icons/logo.svg","group":1,"jelly":"Play"},
+"si_pipx":{"title":"pipx","slug":"pipx","hex":"2CFFAA","source":"https://github.com/pypa/pipx/blob/fc9c95349cfcec1d886c26b70329257de53e10cb/logo.svg","group":4,"jelly":"Close"}
 }

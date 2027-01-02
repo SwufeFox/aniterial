@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pipx" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_pipx_ink {
+        0% { stroke-dashoffset: 27; opacity: 0 }
+        5% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_pipx_drop {
+        0% { transform: rotate(-7deg) scale(1.12,.85) }
+        35% { transform: rotate(-1deg) scale(1,1.055) }
+        46% { transform: rotate(4deg) scale(1.08,.92) }
+        64% { transform: rotate(-2deg) scale(.97,1.04) }
+        80% { transform: rotate(1deg) scale(1.02,.985) }
+        94%,100% { transform: none }
+      }
+      @keyframes si_pipx_flick {
+        0%,28% { transform: rotate(8deg) scale(.92,.86) }
+        68% { transform: rotate(-1deg) scale(1.08,1.04) }
+        81% { transform: rotate(4deg) scale(1.025,.925) }
+        92% { transform: rotate(-1deg) scale(.99,1.02) }
+        100% { transform: none }
+      }
+      .si_pipx_down, .si_pipx_up { transform-origin: 11px 13px }
+      .si_pipx_down.si_pipx_auto, svg.si_pipx:hover .si_pipx_down.si_pipx_play {
+        animation: si_pipx_drop 800ms ease-in-out;
+      }
+      .si_pipx_up.si_pipx_auto, svg.si_pipx:hover .si_pipx_up.si_pipx_play {
+        animation: si_pipx_flick 800ms ease-in-out;
+      }
+      .si_pipx_first.si_pipx_auto, svg.si_pipx:hover .si_pipx_first.si_pipx_play {
+        animation: si_pipx_ink 280ms cubic-bezier(.35,.05,.53,1);
+      }
+      .si_pipx_second.si_pipx_auto, svg.si_pipx:hover .si_pipx_second.si_pipx_play {
+        animation: si_pipx_ink 320ms cubic-bezier(.35,.05,.53,1) 224ms backwards;
+      }
+      svg.si_pipx:hover .si_pipx_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_pipx_falling">
+      <path d="M6.39 8.27C5.28 6.38 6.91 5.18 8.29 6.54C9.55 7.77 10.93 11.56 13.06 14.7C14.66 17.13 16.15 18.29 17.25 19.03C18.61 19.96 17.95 20.97 16.73 20.39L14.93 19.39Q15.55 20.36 16.62 21.33C17.56 22.35 16.47 22.96 15.16 21.97C11.29 19.03 8.83 11.48 6.39 8.27Z"/>
+    </clipPath>
+    <clipPath id="si_pipx_rising">
+      <path d="M6.17 16.27C10.11 11.68 12.79 3.48 16.44 1.76C17.53 1.24 18.11 1.82 17.29 2.91L15.62 5.27C16.61 4.52 17.19 3.96 17.86 3.75C18.81 3.45 19.2 4.27 18.3 5.3C14.28 9.94 11.37 15.95 8.66 18.51C6.56 20.51 4.51 18.19 6.17 16.27Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-width="5.2" stroke-linecap="round" stroke-dasharray="26 60">
+    <g class="si_pipx_down si_pipx_auto">
+      <g class="si_pipx_down si_pipx_play" clip-path="url(#si_pipx_falling)">
+        <g class="si_pipx_first si_pipx_auto">
+          <path class="si_pipx_first si_pipx_play" stroke="#00837E" d="M5.6 4.6C9.9 10 11.15 17.16 18.08 22.45"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_pipx_up si_pipx_auto">
+      <g class="si_pipx_up si_pipx_play" clip-path="url(#si_pipx_rising)">
+        <g class="si_pipx_second si_pipx_auto">
+          <path class="si_pipx_second si_pipx_play" stroke="#00CBA0" d="M4.95 20.56C10.52 14.23 13.42 6.07 19.1 1.05"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
