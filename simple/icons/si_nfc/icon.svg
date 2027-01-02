@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_nfc" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_nfc_tap,.si_nfc_send,.si_nfc_receive { transform-origin:12px 12px }
+    .si_nfc_pulse { opacity:0 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_nfc_tap { --si_nfc_move:si_nfc_touch }
+      .si_nfc_send { --si_nfc_move:si_nfc_transmit }
+      .si_nfc_receive { --si_nfc_move:si_nfc_reply }
+      .si_nfc_pulse { --si_nfc_move:si_nfc_signal }
+      .si_nfc_once,svg.si_nfc:hover .si_nfc_again {
+        animation:var(--si_nfc_move) .8s ease-in-out
+      }
+      .si_nfc_pulse.si_nfc_once,svg.si_nfc:hover .si_nfc_pulse.si_nfc_again { animation-timing-function:linear }
+      svg.si_nfc:hover .si_nfc_once { transform:none!important; fill:inherit!important }
+      svg.si_nfc:hover .si_nfc_pulse.si_nfc_once { opacity:0!important }
+      @keyframes si_nfc_touch {
+        0%,94%,100% { transform:translateY(0) scale(1) }
+        13% { transform:translateY(-.72px) scale(.93,.95) }
+        29% { transform:translateY(1.85px) scale(1.07,.835) }
+        45% { transform:translateY(-.26px) scale(.96,1.056) }
+        63% { transform:translateY(.2px) scale(1.025,.97) }
+        80% { transform:translateY(-.06px) scale(.99,1.008) }
+      }
+      @keyframes si_nfc_transmit {
+        0%,27%,66%,100% { fill:#2056df }
+        42% { fill:#248aff }
+        0%,67%,100% { transform:translate(0) }
+        13% { transform:translate(-.58px,-.522px) }
+        28% { transform:translate(.16px,.144px) }
+        43% { transform:translate(-.13px,-.117px) }
+      }
+      @keyframes si_nfc_reply {
+        0%,55%,100% { fill:#2495f5 }
+        76% { fill:#28c5ff }
+        0%,78%,100% { transform:translate(0) }
+        16% { transform:translate(-.59px,-.531px) }
+        32% { transform:translate(.15px,.135px) }
+        48% { transform:translate(-.16px,-.144px) }
+        63% { transform:translate(.07px,.063px) }
+      }
+      @keyframes si_nfc_signal {
+        0%,25% { opacity:0; stroke-dashoffset:10 }
+        34%,84% { opacity:1 }
+        95%,100% { opacity:0; stroke-dashoffset:-102 }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_nfc_ribbon" d="M4.65 1.75H11.1C15.6 1.75 16.2 4.4 16.2 10V16.03Q16.2 17.18 15.35 16.415L10.35 11.915 11.65 10.285 13.95 12.355Q14.5 12.85 14.5 12.11V11.09Q14.5 10.65 14.17 10.353L7.25 4.125Q6.05 3.045 6.05 4.66V13.6C6.05 17.8 6.3 19.9 7.28 21.32Q7.92 22.25 6.88 22.25H4.65Q1.75 22.25 1.75 19.35V4.65Q1.75 1.75 4.65 1.75Z"/>
+    <path id="si_nfc_route" pathLength="100" d="M3.9 18.6V5.05Q3.9 2.93 6 2.93H11Q15.35 2.93 15.35 8.6V14.1Q15.35 15.015 14.67 14.403L9.33 9.597Q8.65 8.985 8.65 9.9V15.4Q8.65 21.07 13 21.07H18Q20.1 21.07 20.1 18.95V5.4"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nfc_tap si_nfc_once">
+    <g class="si_nfc_tap si_nfc_again">
+      <g fill="#2056df">
+        <g class="si_nfc_send si_nfc_once">
+          <g class="si_nfc_send si_nfc_again">
+            <use xlink:href="#si_nfc_ribbon"/>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)" fill="#2495f5">
+        <g class="si_nfc_receive si_nfc_once">
+          <g class="si_nfc_receive si_nfc_again">
+            <use xlink:href="#si_nfc_ribbon"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#aff7ff" stroke-width="1.13" stroke-linecap="round" stroke-dasharray="9 125">
+        <use class="si_nfc_pulse si_nfc_once" xlink:href="#si_nfc_route"/>
+        <use class="si_nfc_pulse si_nfc_again" xlink:href="#si_nfc_route"/>
+      </g>
+    </g>
+  </g>
+</svg>
