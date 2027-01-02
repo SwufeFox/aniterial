@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_planetscale" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="PlanetScale">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_planetscale_spin, .si_planetscale_orbit { transform-origin: 12px 12px }
+      .si_planetscale_slide { transform-origin: 15.35px 12.53px }
+      .si_planetscale_load.si_planetscale_spin, svg.si_planetscale:hover .si_planetscale_replay.si_planetscale_spin {
+        animation: si_planetscale_spin 750ms cubic-bezier(.37,0,.24,1)
+      }
+      .si_planetscale_load.si_planetscale_orbit, svg.si_planetscale:hover .si_planetscale_replay.si_planetscale_orbit {
+        animation: si_planetscale_orbit 800ms cubic-bezier(.33,0,.24,1)
+      }
+      .si_planetscale_load.si_planetscale_slide, svg.si_planetscale:hover .si_planetscale_replay.si_planetscale_slide {
+        animation: si_planetscale_slide 800ms cubic-bezier(.38,0,.23,1)
+      }
+      svg.si_planetscale:hover .si_planetscale_load { transform: none !important }
+      @keyframes si_planetscale_spin {
+        0%, 100% { transform: rotate(0deg) scale(1,1) }
+        22% { transform: rotate(-25deg) scale(.91,.8) }
+        52% { transform: rotate(11deg) scale(1.036,.976) }
+        76% { transform: rotate(-3deg) scale(.985,1.02) }
+      }
+      @keyframes si_planetscale_orbit {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        24% { transform: rotate(19deg) scale(1.12) }
+        53% { transform: rotate(-14deg) scale(1.028) }
+        75% { transform: rotate(5deg) scale(.97) }
+        90% { transform: rotate(-1.5deg) scale(1.008) }
+      }
+      @keyframes si_planetscale_slide {
+        0%, 11%, 100% { transform: rotate(-45deg) scaleX(1) rotate(45deg) }
+        36% { transform: rotate(-45deg) scaleX(.45) rotate(45deg) }
+        59% { transform: rotate(-45deg) scaleX(1.065) rotate(45deg) }
+        78% { transform: rotate(-45deg) scaleX(.94) rotate(45deg) }
+        91% { transform: rotate(-45deg) scaleX(1.012) rotate(45deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_planetscale_load si_planetscale_spin">
+    <g class="si_planetscale_replay si_planetscale_spin" fill="#7041F5">
+      <path fill="#9879FF" d="M4.25 18.94A10.4 10.4 0 1 1 21.29 7.33Q21.51 7.75 21.15 8.11L16.14 13.12Q15.9 13.36 15.55 13.24L13.92 12.8Q13.65 12.72 13.92 12.45Q14.37 12 13.68 12H12.34Q12 12 11.73 12.27L5.12 18.88Q4.65 19.35 4.25 18.94Z"/>
+      <g class="si_planetscale_load si_planetscale_slide">
+        <g class="si_planetscale_replay si_planetscale_slide">
+          <path d="M14.66 11.84A.976 .976 0 0 1 16.04 13.22L8.26 21Q7.92 21.34 7.48 21.12Q7.06 20.91 6.64 20.65Q6.18 20.36 6.58 19.92Z"/>
+        </g>
+      </g>
+      <g class="si_planetscale_load si_planetscale_orbit">
+        <g class="si_planetscale_replay si_planetscale_orbit">
+          <path d="M22.32 13.26A10.4 10.4 0 0 1 13.26 22.32C12.71 22.39 12.45 21.95 12.83 21.57L21.57 12.83C21.95 12.45 22.39 12.71 22.32 13.26Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
