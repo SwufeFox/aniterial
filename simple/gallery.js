@@ -1986,5 +1986,6 @@ const simpleIcons = {
 "si_mui":{"title":"MUI","slug":"mui","hex":"007FFF","source":"https://github.com/mui-org/material-ui/blob/353cecb5391571163eb6bd8cbf36d2dd299aaf56/docs/src/icons/SvgMuiLogo.tsx","aliases":{"aka":["Material-UI"]},"group":5,"jelly":"Model"},
 "si_muller":{"title":"Müller","slug":"muller","hex":"F46519","source":"https://www.mueller.de","group":2,"jelly":"Gift"},
 "si_mullvad":{"title":"Mullvad","slug":"mullvad","hex":"294D73","source":"https://mullvad.net/press#logos","guidelines":"https://mullvad.net/press","aliases":{"aka":["Mullvad VPN"]},"group":5,"jelly":"Lock"},
-"si_multisim":{"title":"Multisim","slug":"multisim","hex":"57B685","source":"https://www.multisim.com","guidelines":"https://www.ni.com/en-us/about-ni/legal.html","group":4,"jelly":"Memory"}
+"si_multisim":{"title":"Multisim","slug":"multisim","hex":"57B685","source":"https://www.multisim.com","guidelines":"https://www.ni.com/en-us/about-ni/legal.html","group":4,"jelly":"Memory"},
+"si_mumble":{"title":"Mumble","slug":"mumble","hex":"000000","source":"https://github.com/mumble-voip/mumble/blob/d40a19eb88cda61084da245a1b6cb8f32ef1b6e4/icons/mumble_small.svg","guidelines":"https://github.com/mumble-voip/mumble/blob/d40a19eb88cda61084da245a1b6cb8f32ef1b6e4/LICENSE","group":8,"jelly":"Mic"}
 }
