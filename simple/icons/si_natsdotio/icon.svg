@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_natsdotio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_natsdotio_bubble, svg.si_natsdotio:hover .si_natsdotio_bubble > g {
+        transform-origin: 12px 10.25px;
+        animation: si_natsdotio_pop 740ms ease-in-out;
+      }
+      .si_natsdotio_tail, svg.si_natsdotio:hover .si_natsdotio_tail > g {
+        transform-origin: 13px 18.75px;
+        animation: si_natsdotio_flick 800ms ease-in-out;
+      }
+      .si_natsdotio_ink, svg.si_natsdotio:hover .si_natsdotio_ink > g {
+        transform-origin: 12px 9.6px;
+        animation: si_natsdotio_write 800ms linear;
+      }
+      svg.si_natsdotio:hover :is(.si_natsdotio_bubble,.si_natsdotio_tail,.si_natsdotio_ink) {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_natsdotio_pop {
+        0% {transform: translateY(1.5px) rotate(-5deg) scale(.76,.65)}
+        14% {transform: translateY(.8px) scale(1.065,.81)}
+        31% {transform: translateY(-.28px) scale(.95,1.085)}
+        55% {transform: translateY(.25px) scale(1.045,.94)}
+        74% {transform: translateY(-.28px) scale(.98,1.03)}
+        88% {transform: scale(1.01,.987)}
+        100% {transform: none}
+      }
+      @keyframes si_natsdotio_write {
+        0%,9% {stroke-dashoffset: 33; opacity: 0}
+        12% {stroke-dashoffset: 31.85; opacity: 1}
+        26% {stroke-dashoffset: 23.9}
+        49% {stroke-dashoffset: 11.7}
+        63% {stroke-dashoffset: 3; transform: scale(1)}
+        70% {stroke-dashoffset: 0; transform: scale(1.055,1.09)}
+        81% {transform: scale(.98,.955)}
+        93%,100% {stroke-dashoffset: 0; transform: none}
+      }
+      @keyframes si_natsdotio_flick {
+        0%,40% {transform: skewX(-18deg) scale(.83,.26)}
+        53% {transform: skewX(-24deg) scale(1.05,.54)}
+        68% {transform: skewX(24deg) scale(.96,1.2)}
+        81% {transform: skewX(-12deg) scale(1.03,.86)}
+        91% {transform: skewX(5deg) scale(.99,1.045)}
+        100% {transform: none}
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_natsdotio_bubble">
+    <g>
+      <g class="si_natsdotio_tail">
+        <g>
+          <path fill="#0788D2" d="M9.6 17H16.8V18.75Q16 18.75 16 19.55V21.24C16 22.23 15.14 22.58 14.37 21.98L10.76 19.12Q10.28 18.75 9.6 18.75Z"/>
+        </g>
+      </g>
+      <path fill="#0788D2" d="M1.75 12.5H22.25V14.1C22.25 17.02 20.48 18.75 17.45 18.75H6.55C3.52 18.75 1.75 17.02 1.75 14.1Z"/>
+      <path fill="#1EACE6" d="M6.55 1.85H17.45C20.48 1.85 22.25 3.55 22.25 6.48V13.15C22.25 15.91 20.68 17.2 17.7 17.2H6.3C3.32 17.2 1.75 15.91 1.75 13.15V6.48C1.75 3.55 3.52 1.85 6.55 1.85Z"/>
+      <g class="si_natsdotio_ink">
+        <g>
+          <path d="M7.15 13.35V5.85H7.68L16.32 13.35H16.85V5.85" fill="none" stroke="#FFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" stroke-dasharray="32 52"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
