@@ -2178,5 +2178,6 @@ const simpleIcons = {
 "si_openssl":{"title":"OpenSSL","slug":"openssl","hex":"721412","source":"https://www.openssl.org","group":1,"jelly":"Lock"},
 "si_openstack":{"title":"OpenStack","slug":"openstack","hex":"ED1944","source":"https://www.openstack.org/brand/openstack-logo/","guidelines":"https://www.openstack.org/brand/openstack-logo/","group":1,"jelly":"Stop"},
 "si_openstreetmap":{"title":"OpenStreetMap","slug":"openstreetmap","hex":"7EBC6F","source":"https://www.openstreetmap.org","guidelines":"https://wiki.osmfoundation.org/wiki/Trademark_Policy","group":4,"jelly":"Search"},
-"si_opensuse":{"title":"openSUSE","slug":"opensuse","hex":"73BA25","source":"https://github.com/openSUSE/artwork/blob/33e94aa76837c09f03d1712705949b71a246a53b/logos/buttons/button-colour.svg","guidelines":"https://en.opensuse.org/Portal:Artwork","group":4,"jelly":"Sprout"}
+"si_opensuse":{"title":"openSUSE","slug":"opensuse","hex":"73BA25","source":"https://github.com/openSUSE/artwork/blob/33e94aa76837c09f03d1712705949b71a246a53b/logos/buttons/button-colour.svg","guidelines":"https://en.opensuse.org/Portal:Artwork","group":4,"jelly":"Sprout"},
+"si_opentelemetry":{"title":"OpenTelemetry","slug":"opentelemetry","hex":"000000","source":"https://cncf-branding.netlify.app/projects/opentelemetry/","guidelines":"https://cncf-branding.netlify.app/projects/opentelemetry/","license":{"type":"CC-BY-4.0"},"aliases":{"aka":["OTel"]},"group":8,"jelly":"Connect"}
 }
