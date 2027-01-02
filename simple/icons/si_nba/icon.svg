@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nba" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nba_field { transform-origin: 12px 22.5px }
+      .si_nba_ball, .si_nba_seams { transform-origin: 12px 12px }
+      .si_nba_field.si_nba_load, svg.si_nba:hover .si_nba_field.si_nba_replay { animation: si_nba_recoil 740ms ease-in-out }
+      .si_nba_ball.si_nba_load, svg.si_nba:hover .si_nba_ball.si_nba_replay { animation: si_nba_dribble 760ms linear }
+      .si_nba_seams.si_nba_load, svg.si_nba:hover .si_nba_seams.si_nba_replay { animation: si_nba_spin 800ms ease-in-out }
+      svg.si_nba:hover .si_nba_load { transform: none !important }
+      @keyframes si_nba_recoil {
+        0%, 19%, 100% { transform: none }
+        27% { transform: scale(1.095,.88) }
+        43% { transform: scale(.965,1.032) }
+        59% { transform: scale(1.015,.983) }
+        76% { transform: scale(1.055,.94) }
+        89% { transform: scale(.99,1.014) }
+      }
+      @keyframes si_nba_dribble {
+        0%, 100% { transform: none }
+        7% { transform: translateY(-.65px) scale(1.03,.97); animation-timing-function: ease-in }
+        19% { transform: translateY(2.14px) scale(.92,1.1) }
+        25% { transform: translateY(4.5px) scale(1.18,.79) }
+        31% { transform: translateY(1.05px) scale(.93,1.09); animation-timing-function: cubic-bezier(.25,.58,.55,1) }
+        51% { transform: translateY(-3.25px) scale(1.02,.98); animation-timing-function: ease-in }
+        69% { transform: translateY(2.45px) scale(.955,1.055) }
+        74% { transform: translateY(3.7px) scale(1.09,.895); animation-timing-function: ease-out }
+        88% { transform: translateY(-.48px) scale(.985,1.025); animation-timing-function: ease-in-out }
+      }
+      @keyframes si_nba_spin {
+        0%, 100% { transform: none }
+        8% { transform: rotate(-12deg) }
+        48% { transform: rotate(94deg) }
+        78% { transform: rotate(-14deg) }
+        91% { transform: rotate(4deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_nba_disc"><circle cx="12" cy="12" r="6.85"/></clipPath>
+  </defs>
+  <g class="si_nba_field si_nba_load">
+    <g class="si_nba_field si_nba_replay">
+      <path fill="#2446E8" d="M12.2 1.5v21H9.5a3 3 0 0 1-3-3v-15a3 3 0 0 1 3-3Z"/>
+      <path fill="#FF4056" d="M12 1.5h2.5a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H12Z"/>
+      <path d="M7.65 4.3a1.8 1.8 0 0 1 1.8-1.7" fill="none" stroke="#9984FF" stroke-width="1" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_nba_ball si_nba_load">
+    <g class="si_nba_ball si_nba_replay">
+      <circle cx="12" cy="12" r="7.6" fill="#FFF9E8"/>
+      <g clip-path="url(#si_nba_disc)">
+        <path fill="#FF8512" d="M5 5h14v14H5Z"/>
+        <path fill="#FF5916" d="M6.65 7.25C4.6 14.1 12 19.6 18.2 15.95V20H4V7.25Z"/>
+        <g class="si_nba_seams si_nba_load">
+          <g class="si_nba_seams si_nba_replay">
+            <path fill="none" stroke="#341375" stroke-width="1.08" d="M10.5 4Q17.7 10.3 12.6 20M4 14.75C8 11.4 15.5 9.7 20 12.15M5 7.45C10.7 6.1 13.25 11.55 18.75 7.1M7.5 18.9C8.8 14.45 15.6 12.1 19.5 15.75"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2012,5 +2012,6 @@ const simpleIcons = {
 "si_nationalrail":{"title":"National Rail","slug":"nationalrail","hex":"003366","source":"https://www.nationalrailguidelines.co.uk","guidelines":"https://www.nationalrailguidelines.co.uk","group":5,"jelly":"Repost"},
 "si_nativescript":{"title":"NativeScript","slug":"nativescript","hex":"65ADF1","source":"https://docs.nativescript.org","group":5,"jelly":"Code"},
 "si_natsdotio":{"title":"NATS.io","slug":"natsdotio","hex":"27AAE1","source":"https://github.com/cncf/artwork/blob/88bc5e7a0cc7f3770ba6edddc92e1ab8a6006171/projects/nats/icon/black/nats-icon-black.svg","group":5,"jelly":"Reply"},
-"si_naver":{"title":"Naver","slug":"naver","hex":"03C75A","source":"https://developers.naver.com/docs/login/bi/bi.md","guidelines":"https://developers.naver.com/docs/login/bi/bi.md","aliases":{"loc":{"ja-JP":"ネイバー","ko-KR":"네이버"}},"group":4,"jelly":"Approval"}
+"si_naver":{"title":"Naver","slug":"naver","hex":"03C75A","source":"https://developers.naver.com/docs/login/bi/bi.md","guidelines":"https://developers.naver.com/docs/login/bi/bi.md","aliases":{"loc":{"ja-JP":"ネイバー","ko-KR":"네이버"}},"group":4,"jelly":"Approval"},
+"si_nba":{"title":"NBA","slug":"nba","hex":"253B73","source":"https://nba.com","group":5,"jelly":"User"}
 }
