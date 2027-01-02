@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_near" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_near_unfold {
+        0% { transform: scale(.5,.62) }
+        13% { transform: scale(.45,.58) }
+        42% { transform: scale(.81,1.034) }
+        64% { transform: scale(1.016,1.004) }
+        79% { transform: scale(.953,.982) }
+        94%,100% { transform: scale(1) }
+      }
+      @keyframes si_near_pull {
+        0% { transform: scale(.84,.91) skewY(-9deg) }
+        19% { transform: scale(.81,.86) skewY(-12deg) }
+        41% { transform: scale(.91,.94) skewY(-3deg) }
+        61% { transform: scale(1.044,1.023) skewY(1.6deg) }
+        79% { transform: scale(.98,.994) skewY(-.8deg) }
+        100% { transform: scale(1) skewY(0deg) }
+      }
+      .si_near_pull { transform-origin: 12px 12px }
+      .si_near_fold { transform-origin: 1.55px 5.5px }
+      .si_near_pull.si_near_load, svg.si_near:hover .si_near_pull.si_near_again {
+        animation: si_near_pull .76s ease-in-out
+      }
+      .si_near_fold.si_near_load, svg.si_near:hover .si_near_fold.si_near_again {
+        animation: si_near_unfold .72s ease-in-out backwards
+      }
+      .si_near_far .si_near_fold.si_near_load, svg.si_near:hover .si_near_far .si_near_fold.si_near_again {
+        animation-delay: .08s
+      }
+      svg.si_near:hover .si_near_load { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_near_pull si_near_load">
+    <g class="si_near_pull si_near_again" fill="#2059EC">
+      <g class="si_near_fold si_near_load">
+        <g class="si_near_fold si_near_again">
+          <path d="M1.55 4.4C1.55 3.6 2.25 2.94 3.1 2.94H4.95V17.38Q4.95 17.94 5.41 17.55L9.08 14.39C9.69 13.87 10.5 14.53 10.05 15.22L6.1 21.33C5.64 22.04 4.93 22.45 4.03 22.45C2.66 22.45 1.55 21.34 1.55 19.97Z"/>
+        </g>
+      </g>
+      <g class="si_near_far" transform="rotate(180 12 12)">
+        <g class="si_near_fold si_near_load">
+          <g class="si_near_fold si_near_again">
+            <path d="M1.55 4.4C1.55 3.6 2.25 2.94 3.1 2.94H4.95V17.38Q4.95 17.94 5.41 17.55L9.08 14.39C9.69 13.87 10.5 14.53 10.05 15.22L6.1 21.33C5.64 22.04 4.93 22.45 4.03 22.45C2.66 22.45 1.55 21.34 1.55 19.97Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#2B9BFA" d="M1.55 5.5V4.03C1.55 2.66 2.66 1.55 4.03 1.55H4.31C5.13 1.55 5.8 1.85 6.34 2.49L20.15 18.79C21.1 19.91 22.45 19.62 22.45 18.5V19.97C22.45 21.34 21.34 22.45 19.97 22.45H19.69C18.87 22.45 18.2 22.15 17.66 21.51L3.85 5.21C2.9 4.09 1.55 4.38 1.55 5.5Z"/>
+    </g>
+  </g>
+</svg>
