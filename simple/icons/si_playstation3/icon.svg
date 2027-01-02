@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_playstation3" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_playstation3_p { transform-origin: 4.7px 14.8px; --si_playstation3_lag: 0ms }
+    .si_playstation3_s { transform-origin: 11.5px 14.8px; --si_playstation3_lag: 115ms }
+    .si_playstation3_3 { transform-origin: 19.5px 14.8px; --si_playstation3_lag: 230ms }
+    .si_playstation3_arm { transform-origin: 20.65px 12px }
+    .si_playstation3_replay { transform-origin: inherit }
+    .si_playstation3_key { stroke-dashoffset: -3.4 }
+    .si_playstation3_glint { stroke: #9987ff; stroke-width: .63; stroke-dasharray: 4.5 15.5 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_playstation3_key, svg.si_playstation3:hover .si_playstation3_key > .si_playstation3_replay {
+        animation: si_playstation3_press 570ms cubic-bezier(.35,0,.24,1) var(--si_playstation3_lag),
+                   si_playstation3_signal 570ms ease-in-out var(--si_playstation3_lag)
+      }
+      .si_playstation3_arm, svg.si_playstation3:hover .si_playstation3_arm > .si_playstation3_replay {
+        animation: si_playstation3_return 350ms ease-in-out 450ms
+      }
+      svg.si_playstation3:hover .si_playstation3_key,
+      svg.si_playstation3:hover .si_playstation3_arm {
+        transform: none !important;
+        stroke-dashoffset: -3.4 !important
+      }
+      @keyframes si_playstation3_press {
+        0%, 100% { transform: translateY(0) scale(1,1) }
+        16% { transform: translateY(0) scale(1.035,.89) }
+        41% { transform: translateY(-.9px) scale(.94,1.19) }
+        62% { transform: translateY(0) scale(1.03,.94) }
+        81% { transform: translateY(-.15px) scale(.99,1.035) }
+      }
+      @keyframes si_playstation3_signal {
+        0% { stroke-dashoffset: 16.6 }
+        100% { stroke-dashoffset: -3.4 }
+      }
+      @keyframes si_playstation3_return {
+        0%, 100% { transform: scaleX(1) }
+        30% { transform: scaleX(.54) }
+        61% { transform: scaleX(1.04) }
+        82% { transform: scaleX(.96) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#2e65ee" stroke-width="1.36" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_playstation3_key si_playstation3_p">
+      <g class="si_playstation3_replay">
+        <path id="si_playstation3_p" d="M2 9.2H6.05C7 9.2 7.5 9.73 7.5 10.6S7 12 6.05 12H3.42C2.5 12 2 12.48 2 13.42V14.8"/>
+        <use class="si_playstation3_glint" href="#si_playstation3_p"/>
+      </g>
+    </g>
+    <g class="si_playstation3_key si_playstation3_s">
+      <g class="si_playstation3_replay">
+        <path id="si_playstation3_s" d="M8.4 14.8H10.05C11 14.8 11.5 14.28 11.5 13.35V10.65C11.5 9.72 12 9.2 12.95 9.2H13.95"/>
+        <use class="si_playstation3_glint" href="#si_playstation3_s"/>
+      </g>
+    </g>
+    <g class="si_playstation3_key si_playstation3_3">
+      <g class="si_playstation3_replay">
+        <g class="si_playstation3_arm">
+          <g class="si_playstation3_replay">
+            <path d="M20.65 12H16.9"/>
+          </g>
+        </g>
+        <path id="si_playstation3_bows" d="M16.9 9.2H20.6C21.54 9.2 22 9.72 22 10.6S21.54 12 20.65 12C21.54 12 22 12.52 22 13.4S21.54 14.8 20.6 14.8H16.9"/>
+        <use class="si_playstation3_glint" href="#si_playstation3_bows"/>
+      </g>
+    </g>
+  </g>
+</svg>
