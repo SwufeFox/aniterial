@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_netim" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_netim_start,.si_netim_start > g,.si_netim_rise,.si_netim_rise > g { transform-origin: 8.05px 16.75px }
+      .si_netim_fall,.si_netim_fall > g { transform-origin: 12.15px 7.25px }
+      .si_netim_tip,.si_netim_tip > g { transform-origin: 16.7px 14.15px }
+      .si_netim_start,svg.si_netim:hover .si_netim_start > g { animation: si_netim_launch .8s ease-in-out }
+      .si_netim_rise,svg.si_netim:hover .si_netim_rise > g { animation: si_netim_peak .8s ease-in-out }
+      .si_netim_fall,svg.si_netim:hover .si_netim_fall > g { animation: si_netim_dip .8s ease-in-out }
+      .si_netim_tip,svg.si_netim:hover .si_netim_tip > g { animation: si_netim_flick .8s ease-in-out }
+      svg.si_netim:hover .si_netim_auto { transform: none !important }
+      @keyframes si_netim_launch {
+        0%,54%,100% { transform: none }
+        11% { transform: rotate(5deg) scale(1.06,.78) }
+        24% { transform: rotate(-3deg) scale(.98,1.16) }
+        39% { transform: rotate(1deg) scale(1.01,.96) }
+      }
+      @keyframes si_netim_peak {
+        0%,12%,67%,100% { transform: none }
+        25% { transform: scaleY(.82) }
+        38% { transform: scaleY(1.15) }
+        52% { transform: scaleY(.96) }
+      }
+      @keyframes si_netim_dip {
+        0%,24%,80%,100% { transform: none }
+        37% { transform: scaleY(.85) }
+        51% { transform: scaleY(1.17) }
+        66% { transform: scaleY(.957) }
+      }
+      @keyframes si_netim_flick {
+        0%,39%,100% { transform: none }
+        55% { transform: rotate(23deg) }
+        71% { transform: rotate(-5deg) }
+        84% { transform: rotate(3deg) }
+        94% { transform: rotate(-.8deg) }
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_netim_start si_netim_auto">
+    <g>
+      <path d="M3.95 7.25 8.05 16.75" fill="none" stroke="#f86914" stroke-width="4.9" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_netim_rise si_netim_auto">
+    <g>
+      <g class="si_netim_fall si_netim_auto">
+        <g>
+          <g class="si_netim_tip si_netim_auto">
+            <g>
+              <path fill="#ff8925" d="M18.44 11.9 18.58 11.78a2.38 2.38 0 0 1 3.06 3.64l-3.82 3.2q-.84.7-2.08-.63l-.64-2.41a2.15 2.15 0 0 0 3.3-2.75q-.41-.54.04-.93Z"/>
+            </g>
+          </g>
+          <path fill="#ed580d" d="M9.94 8.2a2.4 2.4 0 0 1 4.42-1.9l2.22 5.15q.19.47-.31.59a2.15 2.15 0 1 0 2.33 3.12l.08 1.39a2.44 2.44 0 0 1-4.68 1.16Z"/>
+        </g>
+      </g>
+      <path d="M8.05 16.75 12.15 7.25" fill="none" stroke="#ff8925" stroke-width="4.9" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
