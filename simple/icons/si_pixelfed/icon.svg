@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pixelfed" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    svg.si_pixelfed g, .si_pixelfed_flash { transform-origin: 12px 12px }
+    .si_pixelfed_flash { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pixelfed_disc, svg.si_pixelfed:hover .si_pixelfed_disc_replay { animation: si_pixelfed_press 750ms ease-in-out }
+      .si_pixelfed_iris, svg.si_pixelfed:hover .si_pixelfed_iris_replay { animation: si_pixelfed_snap 750ms ease-in-out }
+      .si_pixelfed_post, svg.si_pixelfed:hover .si_pixelfed_post_replay { animation: si_pixelfed_publish 800ms ease-in-out }
+      .si_pixelfed_pulse, svg.si_pixelfed:hover .si_pixelfed_pulse_replay { animation: si_pixelfed_expose 800ms ease-out }
+      svg.si_pixelfed:hover .si_pixelfed_load { transform: none !important }
+      svg.si_pixelfed:hover .si_pixelfed_pulse { opacity: 0 !important }
+      @keyframes si_pixelfed_press {
+        0%, 100% { transform: scale(1) }
+        20% { transform: scale(1.05,.88) }
+        34% { transform: scale(.93,1.04) }
+        53% { transform: scale(1.045,.98) }
+        72% { transform: scale(.985,1.015) }
+      }
+      @keyframes si_pixelfed_snap {
+        0%, 100% { transform: rotate(0deg) }
+        15% { transform: rotate(-11deg) }
+        36% { transform: rotate(68deg) }
+        69% { transform: rotate(-9deg) }
+        86% { transform: rotate(2deg) }
+      }
+      @keyframes si_pixelfed_publish {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        12% { transform: translateY(.15px) rotate(-6deg) scale(1.06,.96) }
+        28% { transform: translateY(0) rotate(15deg) scale(.32) }
+        49% { transform: translateY(-.57px) rotate(-8deg) scale(1.12,1.18) }
+        66% { transform: translateY(.27px) rotate(4deg) scale(1.04,.9) }
+        82% { transform: translateY(-.1px) rotate(-1.5deg) scale(.98,1.045) }
+      }
+      @keyframes si_pixelfed_expose {
+        0%, 27% { opacity: 0; transform: scale(.2); stroke-width: 2.6 }
+        32% { opacity: .94; transform: scale(.42); stroke-width: 2.4 }
+        48% { opacity: .62; transform: scale(.87); stroke-width: .86 }
+        62%, 100% { opacity: 0; transform: scale(1); stroke-width: .35 }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_pixelfed_frame" maskUnits="userSpaceOnUse" x="-24" y="-24" width="72" height="72">
+      <circle cx="12" cy="12" r="10.45" fill="#fff"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pixelfed_load si_pixelfed_disc">
+    <g class="si_pixelfed_disc_replay">
+      <g mask="url(#si_pixelfed_frame)">
+        <g class="si_pixelfed_load si_pixelfed_iris">
+          <g class="si_pixelfed_iris_replay">
+            <rect x="-5" y="-5" width="34" height="34" fill="#6366f1"/>
+            <path fill="#ffbe54" d="M-6-6H20.5C23 7.2 21 11.4 12 11.65H-6Z"/>
+            <path fill="#ff5776" d="M-6-6H7C17-1.5 18 6.6 12 11.65L-6 23Z"/>
+            <path fill="#4bb6fc" d="M-6 28V26C1 12 6 7 12 11.65C5.58 17.1 11.7 22.64 20 21.2L25 28Z"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#fff">
+        <circle class="si_pixelfed_flash si_pixelfed_pulse" cx="12" cy="12" r="9.65"/>
+        <circle class="si_pixelfed_flash si_pixelfed_pulse_replay" cx="12" cy="12" r="9.65"/>
+      </g>
+      <g class="si_pixelfed_load si_pixelfed_post">
+        <g class="si_pixelfed_post_replay">
+          <path fill="#fff" d="M8.15 16.3V9.85A2.1 2.1 0 0 1 10.25 7.75H13.1A3.38 3.38 0 0 1 13.1 14.51H11.37Q11.1 14.51 10.91 14.7L8.98 16.65C8.67 16.96 8.15 16.75 8.15 16.3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
