@@ -2186,5 +2186,6 @@ const simpleIcons = {
 "si_openverse":{"title":"Openverse","slug":"openverse","hex":"FFE033","source":"https://github.com/WordPress/openverse/blob/5db2545d6b73ec4aa5e908822683ee9d18af301d/brand/icon.svg","guidelines":"https://www.figma.com/file/GIIQ4sDbaToCfFQyKMvzr8/Openverse-Design-Library?node-id=312%3A487","group":3,"jelly":"Board"},
 "si_openvpn":{"title":"OpenVPN","slug":"openvpn","hex":"EA7E20","source":"https://openvpn.net","guidelines":"https://openvpn.net/legal","group":2,"jelly":"Key"},
 "si_openvsx":{"title":"OpenVSX","slug":"openvsx","hex":"8B1FD6","source":"https://open-vsx.org","group":6,"jelly":"Model"},
-"si_openwrt":{"title":"OpenWrt","slug":"openwrt","hex":"00B5E2","source":"https://openwrt.org/docs/guide-graphic-designer/openwrt-logo","guidelines":"https://openwrt.org/docs/guide-graphic-designer/openwrt-logo","group":5,"jelly":"Voice"}
+"si_openwrt":{"title":"OpenWrt","slug":"openwrt","hex":"00B5E2","source":"https://openwrt.org/docs/guide-graphic-designer/openwrt-logo","guidelines":"https://openwrt.org/docs/guide-graphic-designer/openwrt-logo","group":5,"jelly":"Voice"},
+"si_openzeppelin":{"title":"OpenZeppelin","slug":"openzeppelin","hex":"4E5EE4","source":"https://openzeppelin.com","group":5,"jelly":"Expand"}
 }
