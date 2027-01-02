@@ -2108,5 +2108,6 @@ const simpleIcons = {
 "si_nx":{"title":"Nx","slug":"nx","hex":"0C0C0D","source":"https://nx.dev/brands","guidelines":"https://nx.dev/brands","group":8,"jelly":"Expand"},
 "si_nxp":{"title":"NXP","slug":"nxp","hex":"000000","source":"https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM","guidelines":"https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM","group":8,"jelly":"Workspace"},
 "si_nzxt":{"title":"NZXT","slug":"nzxt","hex":"000000","source":"https://nzxt.com","guidelines":"https://nzxt.com/about/brand-guidelines","group":8,"jelly":"Board"},
-"si_oreilly":{"title":"O'Reilly","slug":"oreilly","hex":"D3002D","source":"https://www.oreilly.com/about/logos/","guidelines":"https://www.oreilly.com/about/logos/","group":1,"jelly":"Mention"}
+"si_oreilly":{"title":"O'Reilly","slug":"oreilly","hex":"D3002D","source":"https://www.oreilly.com/about/logos/","guidelines":"https://www.oreilly.com/about/logos/","group":1,"jelly":"Mention"},
+"si_o2":{"title":"O2","slug":"o2","hex":"0050FF","source":"https://www.telefonica.de/presse/fotos/logos.html","guidelines":"https://www.telefonica.de/presse/fotos/logos.html","group":5,"jelly":"Globe"}
 }

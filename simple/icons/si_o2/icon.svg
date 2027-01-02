@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_o2" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="O₂">
+  <style>
+    @keyframes si_o2_inflate {
+      0%,100% { transform:translate(0,0) scale(1) }
+      16% { transform:translate(-.1px,1.65px) scale(1.06,.76) }
+      32% { transform:translate(-.25px,.1px) scale(.87,1.085) }
+      48% { transform:translate(-.16px,-.94px) scale(1.045,.955) }
+      65% { transform:translate(0,.52px) scale(1.035,.935) }
+      82% { transform:translate(0,-.15px) scale(.982,1.025) }
+    }
+    @keyframes si_o2_glint {
+      0%,100% { stroke-dashoffset:-25 }
+      24% { stroke-dashoffset:-4 }
+      50% { stroke-dashoffset:-30 }
+      72% { stroke-dashoffset:-22.5 }
+    }
+    @keyframes si_o2_bob {
+      0%,16%,100% { transform:translate(0,0) rotate(0deg) scale(1) }
+      32% { transform:translate(0,.24px) rotate(0deg) scale(1.09,.835) }
+      50% { transform:translate(.42px,-1.7px) rotate(6deg) scale(.91,1.035) }
+      67% { transform:translate(0,.32px) rotate(0deg) scale(1.12,.82) }
+      83% { transform:translate(.12px,-.45px) rotate(-2deg) scale(.97,1.02) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_o2_ring { transform-origin:8.8px 10.26px }
+      .si_o2_two { transform-origin:19.6px 22.5px }
+      .si_o2_ring.si_o2_load,svg.si_o2:hover .si_o2_ring.si_o2_replay { animation:si_o2_inflate .74s ease-in-out }
+      .si_o2_two.si_o2_load,svg.si_o2:hover .si_o2_two.si_o2_replay { animation:si_o2_bob .8s ease-in-out }
+      .si_o2_arc,svg.si_o2:hover .si_o2_arc > g { animation:si_o2_glint .78s ease-in-out }
+      svg.si_o2:hover .si_o2_load { transform:none !important }
+      svg.si_o2:hover .si_o2_arc { stroke-dashoffset:-25 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_o2_ring si_o2_load">
+    <g class="si_o2_ring si_o2_replay">
+      <path fill="#1055EF" fill-rule="evenodd" d="M8.8 1.52C4.27 1.52 1.42 5.33 1.42 10.26S4.27 19 8.8 19s7.38-3.81 7.38-8.74S13.33 1.52 8.8 1.52ZM8.8 4.19C11.28 4.19 12.65 6.98 12.65 10.26S11.28 16.33 8.8 16.33 4.95 13.54 4.95 10.26 6.32 4.19 8.8 4.19Z"/>
+      <g class="si_o2_arc" stroke-dashoffset="-25">
+        <g>
+          <path d="M2.5 10.26C2.5 5.71 5.08 2.54 8.8 2.54S15.1 5.71 15.1 10.26" pathLength="50" fill="none" stroke="#48BAFF" stroke-width="2.16" stroke-linecap="round" stroke-dasharray="19 60"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_o2_two si_o2_load">
+    <g class="si_o2_two si_o2_replay">
+      <path d="M17.75 16.18C18.35 14.24 21.62 14.38 21.62 16.66C21.62 18.04 20.11 19.18 17.48 21.55H21.72" fill="none" stroke="#1055EF" stroke-width="1.94" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
