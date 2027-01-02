@@ -1981,5 +1981,6 @@ const simpleIcons = {
 "si_msi":{"title":"MSI","slug":"msi","hex":"FF0000","source":"https://www.msi.com/page/brochure","aliases":{"aka":["Micro-Star International"]},"group":1,"jelly":"Memory"},
 "si_msibusiness":{"title":"MSI Business","slug":"msibusiness","hex":"9A8555","source":"https://www.msi.com/Business-Productivity","group":2,"jelly":"Monitor"},
 "si_mta":{"title":"MTA","slug":"mta","hex":"0039A6","source":"https://mta.info","group":5,"jelly":"Send"},
-"si_mtr":{"title":"MTR","slug":"mtr","hex":"AC2E45","source":"https://commons.wikimedia.org/wiki/File:MTR_(logo_with_text).svg","group":1,"jelly":"Connect"}
+"si_mtr":{"title":"MTR","slug":"mtr","hex":"AC2E45","source":"https://commons.wikimedia.org/wiki/File:MTR_(logo_with_text).svg","group":1,"jelly":"Connect"},
+"si_mubi":{"title":"MUBI","slug":"mubi","hex":"000000","source":"https://mubi.com","group":8,"jelly":"Group"}
 }

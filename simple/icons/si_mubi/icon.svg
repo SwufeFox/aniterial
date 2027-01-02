@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mubi" width="128" height="128" viewBox="0 0 24 24" fill="#2854ff">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_mubi .si_mubi_dot,
+      svg.si_mubi:hover .si_mubi_dot > g {
+        animation: var(--si_mubi_action, si_mubi_pass) 500ms ease-in-out var(--si_mubi_delay, 0ms);
+      }
+      svg.si_mubi .si_mubi_dot > g { transform-origin: inherit }
+      svg.si_mubi:hover .si_mubi_dot {
+        transform: none !important;
+        fill: var(--si_mubi_base, #2854ff) !important;
+      }
+      @keyframes si_mubi_pass {
+        0%, 100% { transform: none; fill: #2854ff }
+        20% { transform: translateX(var(--si_mubi_pull, -.46px)) scale(.7, 1.07); fill: #2854ff }
+        40% { transform: translateX(.37px) scale(1.09, .76); fill: #00a8fa }
+        60% { transform: translateX(-.18px) scale(.94, 1.06); fill: #2854ff }
+        80% { transform: translateX(.08px) scale(1.02, .97) }
+      }
+      @keyframes si_mubi_launch {
+        0%, 100% { transform: none; fill: #00a8fa }
+        20% { transform: translateX(-.46px) scale(.7, 1.08); fill: #2854ff; animation-timing-function: ease-in }
+        36% { transform: translateX(.46px) scale(1.14, .73); fill: #00a8fa; animation-timing-function: ease-out }
+        50% { transform: translateX(1.5px) scale(.79, 1.18) }
+        73% { transform: translateX(-.19px) scale(1.05, .93) }
+        89% { transform: translateX(.11px) scale(.97, 1.03) }
+      }
+    }
+  </style>
+  <g style="--si_mubi_pull:-1.36px">
+    <g class="si_mubi_dot" style="transform-origin:4.45px 4.45px">
+      <g><circle cx="4.45" cy="4.45" r="2.875"/></g>
+    </g>
+    <g class="si_mubi_dot" style="transform-origin:4.45px 19.55px">
+      <g><circle cx="4.45" cy="19.55" r="2.875"/></g>
+    </g>
+  </g>
+  <g style="--si_mubi_delay:100ms">
+    <g class="si_mubi_dot" style="transform-origin:4.45px 12px">
+      <g><circle cx="4.45" cy="12" r="2.875"/></g>
+    </g>
+    <g class="si_mubi_dot" style="transform-origin:12px 4.45px">
+      <g><circle cx="12" cy="4.45" r="2.875"/></g>
+    </g>
+    <g class="si_mubi_dot" style="transform-origin:12px 19.55px">
+      <g><circle cx="12" cy="19.55" r="2.875"/></g>
+    </g>
+  </g>
+  <g class="si_mubi_dot" style="transform-origin:12px 12px;--si_mubi_delay:200ms">
+    <g><circle cx="12" cy="12" r="2.875"/></g>
+  </g>
+  <g class="si_mubi_dot" fill="#00a8fa" style="transform-origin:19.55px 12px;--si_mubi_action:si_mubi_launch;--si_mubi_delay:300ms;--si_mubi_base:#00a8fa">
+    <g><circle cx="19.55" cy="12" r="2.875"/></g>
+  </g>
+</svg>
