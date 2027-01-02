@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_paddlepaddle" width="128" height="128" viewBox="0 0 24 24" fill="#209AFF" role="img" aria-label="PaddlePaddle">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_paddlepaddle_bound {
+        --si_paddlepaddle_motion: si_paddlepaddle_stride 640ms;
+        --si_paddlepaddle_pivot: 7.4px 12px;
+      }
+      .si_paddlepaddle_leg {
+        --si_paddlepaddle_motion: si_paddlepaddle_kick 640ms;
+        --si_paddlepaddle_pivot: 7.4px 9.3px;
+      }
+      .si_paddlepaddle_tail {
+        --si_paddlepaddle_motion: si_paddlepaddle_flick 660ms;
+        --si_paddlepaddle_pivot: 5.55px 13.3px;
+      }
+      .si_paddlepaddle_head {
+        --si_paddlepaddle_motion: si_paddlepaddle_nod 680ms;
+        --si_paddlepaddle_pivot: 11.5px 6.05px;
+      }
+      .si_paddlepaddle_play, .si_paddlepaddle_play > g {
+        transform-origin: var(--si_paddlepaddle_pivot);
+      }
+      .si_paddlepaddle_play, svg.si_paddlepaddle:hover .si_paddlepaddle_play > g {
+        animation: var(--si_paddlepaddle_motion) cubic-bezier(.4,0,.32,1) var(--si_paddlepaddle_delay, 0ms);
+      }
+      svg.si_paddlepaddle:hover .si_paddlepaddle_play { transform: none !important }
+      @keyframes si_paddlepaddle_stride {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        16% { transform: translate(-.34px,.8px) scale(.98,.88) }
+        43% { transform: translate(.78px,-1.8px) scale(.97,1.05) }
+        68% { transform: translate(-.27px,.56px) scale(1,.92) }
+        84% { transform: translate(.13px,-.31px) scale(.99,1.025) }
+      }
+      @keyframes si_paddlepaddle_kick {
+        0%, 100% { transform: scale(1) }
+        17% { transform: scale(.9) }
+        32% { transform: scale(1.17) }
+        53% { transform: scale(.77) }
+        68% { transform: scale(1.045) }
+        85% { transform: scale(.97) }
+      }
+      @keyframes si_paddlepaddle_flick {
+        0%, 100% { transform: rotate(0deg) scaleX(1) }
+        16% { transform: rotate(-9deg) scaleX(.65) }
+        37% { transform: rotate(11deg) scaleX(1.24) }
+        61% { transform: rotate(-12deg) scaleX(.78) }
+        79% { transform: rotate(5deg) scaleX(1.1) }
+      }
+      @keyframes si_paddlepaddle_nod {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        21% { transform: translate(.2px,.14px) scale(1.13,.86) }
+        49% { transform: translate(.28px,-.84px) scale(.93,1.08) }
+        72% { transform: translate(.09px,.17px) scale(1.12,.87) }
+        86% { transform: translate(-.06px,-.23px) scale(.97,1.04) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_paddlepaddle_play si_paddlepaddle_bound" style="--si_paddlepaddle_delay:120ms">
+    <g>
+      <g class="si_paddlepaddle_play si_paddlepaddle_tail">
+        <g><path d="M2.25 13.3h3.3" stroke="#209AFF" stroke-width="1.5" stroke-linecap="round"/></g>
+      </g>
+      <g class="si_paddlepaddle_play si_paddlepaddle_leg">
+        <g><path d="M3.33 18.15 7.4 9.3" stroke="#209AFF" stroke-width="1.6" stroke-linecap="round"/></g>
+      </g>
+      <path d="M10.5 8.53h.06a2.77 2.77 0 0 1 0 5.54H8.65a.77.77 0 0 1 0-1.54h1.91a1.23 1.23 0 0 0 0-2.46h-.06a.77.77 0 0 1 0-1.54Z"/>
+      <path d="M8.65 14.07h1.91a2.77 2.77 0 0 0 2.77-2.77c-.56 1.55-2.17 2.52-4.68 2.77Z" fill="#1655EE"/>
+      <g class="si_paddlepaddle_play si_paddlepaddle_head">
+        <g><circle cx="11.5" cy="6.05" r="1.07"/></g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(9.2 0)">
+    <g class="si_paddlepaddle_play si_paddlepaddle_bound">
+      <g>
+        <g class="si_paddlepaddle_play si_paddlepaddle_leg">
+          <g><path d="M3.33 18.15 7.4 9.3" stroke="#209AFF" stroke-width="1.6" stroke-linecap="round"/></g>
+        </g>
+        <path d="M10.5 8.53h.06a2.77 2.77 0 0 1 0 5.54H8.65a.77.77 0 0 1 0-1.54h1.91a1.23 1.23 0 0 0 0-2.46h-.06a.77.77 0 0 1 0-1.54Z"/>
+        <path d="M8.65 14.07h1.91a2.77 2.77 0 0 0 2.77-2.77c-.56 1.55-2.17 2.52-4.68 2.77Z" fill="#1655EE"/>
+        <g class="si_paddlepaddle_play si_paddlepaddle_head">
+          <g><circle cx="11.5" cy="6.05" r="1.07"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
