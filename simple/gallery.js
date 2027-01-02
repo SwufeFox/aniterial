@@ -1968,5 +1968,6 @@ const simpleIcons = {
 "si_moo":{"title":"Moo","slug":"moo","hex":"00945E","source":"https://www.moo.com/uk/about/press","group":4,"jelly":"Sprout"},
 "si_moodle":{"title":"Moodle","slug":"moodle","hex":"F98012","source":"https://moodle.com/trademarks","guidelines":"https://moodle.com/trademarks","group":2,"jelly":"GraduationCap"},
 "si_moonrepo":{"title":"Moonrepo","slug":"moonrepo","hex":"6F53F3","source":"https://moonrepo.dev","group":5,"jelly":"Moon"},
-"si_moonshotai":{"title":"Moonshot AI","slug":"moonshotai","hex":"000000","source":"https://www.moonshot.cn","group":8,"jelly":"Globe"}
+"si_moonshotai":{"title":"Moonshot AI","slug":"moonshotai","hex":"000000","source":"https://www.moonshot.cn","group":8,"jelly":"Globe"},
+"si_moq":{"title":"Moq","slug":"moq","hex":"F4BE00","source":"https://github.com/devlooped/moq/blob/1f31df466bf5513b32ef0a0338e242bc51180c7f/assets/img/moq-icon.png","group":3,"jelly":"Reasoning"}
 }
