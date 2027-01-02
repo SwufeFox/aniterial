@@ -2081,5 +2081,6 @@ const simpleIcons = {
 "si_nordicsemiconductor":{"title":"Nordic Semiconductor","slug":"nordicsemiconductor","hex":"00A9CE","source":"https://www.nordicsemi.com","group":5,"jelly":"Model"},
 "si_nordvpn":{"title":"NordVPN","slug":"nordvpn","hex":"4687FF","source":"https://nordvpn.com/press-area/","guidelines":"https://nordvpn.com/press-area/","group":5,"jelly":"Cloud"},
 "si_normalizedotcss":{"title":"Normalize.css","slug":"normalizedotcss","hex":"E3695F","source":"https://github.com/necolas/normalize.css/blob/3a60304f90870c6087d226f53e02a7523c907a35/logo.svg","group":1,"jelly":"Bolt"},
-"si_norton":{"title":"Norton","slug":"norton","hex":"FFE01A","source":"https://us.norton.com","group":3,"jelly":"Check"}
+"si_norton":{"title":"Norton","slug":"norton","hex":"FFE01A","source":"https://us.norton.com","group":3,"jelly":"Check"},
+"si_norwegian":{"title":"Norwegian","slug":"norwegian","hex":"D81939","source":"https://www.norwegian.com/ie/travel-info/on-board/in-flight-entertainment/magazine/","group":1,"jelly":"Share"}
 }
