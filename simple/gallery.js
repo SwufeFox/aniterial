@@ -1990,5 +1990,6 @@ const simpleIcons = {
 "si_mumble":{"title":"Mumble","slug":"mumble","hex":"000000","source":"https://github.com/mumble-voip/mumble/blob/d40a19eb88cda61084da245a1b6cb8f32ef1b6e4/icons/mumble_small.svg","guidelines":"https://github.com/mumble-voip/mumble/blob/d40a19eb88cda61084da245a1b6cb8f32ef1b6e4/LICENSE","group":8,"jelly":"Mic"},
 "si_muo":{"title":"MUO","slug":"muo","hex":"C60D0D","source":"https://www.makeuseof.com","aliases":{"aka":["MakeUseOf"]},"group":1,"jelly":"Tag"},
 "si_mural":{"title":"Mural","slug":"mural","hex":"FF4B4B","source":"https://www.mural.co/brand-assets","guidelines":"https://www.mural.co/brand-assets","group":1,"jelly":"Board"},
-"si_musicbrainz":{"title":"MusicBrainz","slug":"musicbrainz","hex":"BA478F","source":"https://metabrainz.org/projects","group":7,"jelly":"Music"}
+"si_musicbrainz":{"title":"MusicBrainz","slug":"musicbrainz","hex":"BA478F","source":"https://metabrainz.org/projects","group":7,"jelly":"Music"},
+"si_mxlinux":{"title":"MX Linux","slug":"mxlinux","hex":"000000","source":"https://mxlinux.org/art/","license":{"type":"GPL-3.0-only"},"group":8,"jelly":"Monitor"}
 }
