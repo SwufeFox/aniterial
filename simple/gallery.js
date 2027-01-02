@@ -2347,5 +2347,6 @@ const simpleIcons = {
 "si_plesk":{"title":"Plesk","slug":"plesk","hex":"52BBE6","source":"https://www.plesk.com/brand/","guidelines":"https://www.plesk.com/brand/","group":5,"jelly":"Terminal"},
 "si_plex":{"title":"Plex","slug":"plex","hex":"EBAF00","source":"https://brand.plex.tv","guidelines":"https://brand.plex.tv","group":3,"jelly":"Chevron"},
 "si_plotly":{"title":"Plotly","slug":"plotly","hex":"7A76FF","source":"https://plotly.com/brand-guidelines","guidelines":"https://plotly.com/brand-guidelines","group":5,"jelly":"Views"},
-"si_plume":{"title":"Plume","slug":"plume","hex":"7C5CDF","source":"https://www.plume.com","guidelines":"https://www.plume.com/legal/trademarks","group":6,"jelly":"Repost"}
+"si_plume":{"title":"Plume","slug":"plume","hex":"7C5CDF","source":"https://www.plume.com","guidelines":"https://www.plume.com/legal/trademarks","group":6,"jelly":"Repost"},
+"si_pluralsight":{"title":"Pluralsight","slug":"pluralsight","hex":"F15B2A","source":"https://www.pluralsight.com/newsroom/brand-assets","group":2,"jelly":"Play"}
 }
