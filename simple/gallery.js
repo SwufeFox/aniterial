@@ -2184,5 +2184,6 @@ const simpleIcons = {
 "si_opentofu":{"title":"OpenTofu","slug":"opentofu","hex":"FFDA18","source":"https://github.com/opentofu/brand-artifacts/blob/0d4d0d6050ca0ff06471400bc3249a64c145f659/symbol-only/transparent/SVG/on-light-mono.svg","aliases":{"aka":["OpenTF","Terraform"]},"group":3,"jelly":"Archive"},
 "si_opentui":{"title":"OpenTUI","slug":"opentui","hex":"000000","source":"https://github.com/anomalyco/opentui/blob/5969eee9b44b16a64a77ffa917e98daf08bb44f9/packages/web/public/favicon.svg","group":8,"jelly":"Terminal"},
 "si_openverse":{"title":"Openverse","slug":"openverse","hex":"FFE033","source":"https://github.com/WordPress/openverse/blob/5db2545d6b73ec4aa5e908822683ee9d18af301d/brand/icon.svg","guidelines":"https://www.figma.com/file/GIIQ4sDbaToCfFQyKMvzr8/Openverse-Design-Library?node-id=312%3A487","group":3,"jelly":"Board"},
-"si_openvpn":{"title":"OpenVPN","slug":"openvpn","hex":"EA7E20","source":"https://openvpn.net","guidelines":"https://openvpn.net/legal","group":2,"jelly":"Key"}
+"si_openvpn":{"title":"OpenVPN","slug":"openvpn","hex":"EA7E20","source":"https://openvpn.net","guidelines":"https://openvpn.net/legal","group":2,"jelly":"Key"},
+"si_openvsx":{"title":"OpenVSX","slug":"openvsx","hex":"8B1FD6","source":"https://open-vsx.org","group":6,"jelly":"Model"}
 }
