@@ -2245,5 +2245,6 @@ const simpleIcons = {
 "si_paperlessngx":{"title":"Paperless-ngx","slug":"paperlessngx","hex":"17541F","source":"https://github.com/paperless-ngx/paperless-ngx/blob/e16645b146da24f07004eb772a455450354a37a7/resources/logo/web/svg/square.svg","group":4,"jelly":"Sprout"},
 "si_paperswithcode":{"title":"Papers With Code","slug":"paperswithcode","hex":"21CBCE","source":"https://paperswithcode.com","group":5,"jelly":"Code"},
 "si_paperspace":{"title":"Paperspace","slug":"paperspace","hex":"000000","source":"https://docs.paperspace.com/img/ps-logo-light.svg","group":8,"jelly":"Context"},
-"si_paradoxinteractive":{"title":"Paradox Interactive","slug":"paradoxinteractive","hex":"101010","source":"https://www.paradoxinteractive.com","group":8,"jelly":"Settings"}
+"si_paradoxinteractive":{"title":"Paradox Interactive","slug":"paradoxinteractive","hex":"101010","source":"https://www.paradoxinteractive.com","group":8,"jelly":"Settings"},
+"si_paramountplus":{"title":"Paramount+","slug":"paramountplus","hex":"0064FF","source":"https://www.paramount.com/brand/paramount-plus","group":5,"jelly":"Star"}
 }
