@@ -2146,5 +2146,6 @@ const simpleIcons = {
 "si_opel":{"title":"Opel","slug":"opel","hex":"F7FF14","source":"https://www.stellantis.com/en/brands/opel","group":3,"jelly":"Bolt"},
 "si_openaccess":{"title":"Open Access","slug":"openaccess","hex":"F68212","source":"https://commons.wikimedia.org/wiki/File:Open_Access_logo_PLoS_white.svg","group":2,"jelly":"Lock"},
 "si_openbadges":{"title":"Open Badges","slug":"openbadges","hex":"073B5A","source":"https://backpack.openbadges.org","group":5,"jelly":"Gem"},
-"si_openbugbounty":{"title":"Open Bug Bounty","slug":"openbugbounty","hex":"F67909","source":"https://www.openbugbounty.org","group":2,"jelly":"Tools"}
+"si_openbugbounty":{"title":"Open Bug Bounty","slug":"openbugbounty","hex":"F67909","source":"https://www.openbugbounty.org","group":2,"jelly":"Tools"},
+"si_opencollective":{"title":"Open Collective","slug":"opencollective","hex":"7FADF2","source":"https://docs.opencollective.com/help/about#media-logo","group":5,"jelly":"Context"}
 }
