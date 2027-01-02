@@ -1982,5 +1982,6 @@ const simpleIcons = {
 "si_msibusiness":{"title":"MSI Business","slug":"msibusiness","hex":"9A8555","source":"https://www.msi.com/Business-Productivity","group":2,"jelly":"Monitor"},
 "si_mta":{"title":"MTA","slug":"mta","hex":"0039A6","source":"https://mta.info","group":5,"jelly":"Send"},
 "si_mtr":{"title":"MTR","slug":"mtr","hex":"AC2E45","source":"https://commons.wikimedia.org/wiki/File:MTR_(logo_with_text).svg","group":1,"jelly":"Connect"},
-"si_mubi":{"title":"MUBI","slug":"mubi","hex":"000000","source":"https://mubi.com","group":8,"jelly":"Group"}
+"si_mubi":{"title":"MUBI","slug":"mubi","hex":"000000","source":"https://mubi.com","group":8,"jelly":"Group"},
+"si_mui":{"title":"MUI","slug":"mui","hex":"007FFF","source":"https://github.com/mui-org/material-ui/blob/353cecb5391571163eb6bd8cbf36d2dd299aaf56/docs/src/icons/SvgMuiLogo.tsx","aliases":{"aka":["Material-UI"]},"group":5,"jelly":"Model"}
 }
