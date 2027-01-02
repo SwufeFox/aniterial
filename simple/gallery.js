@@ -1975,5 +1975,6 @@ const simpleIcons = {
 "si_moscowmetro":{"title":"Moscow Metro","slug":"moscowmetro","hex":"D9232E","source":"https://mosmetro.ru","group":1,"jelly":"Location"},
 "si_motorola":{"title":"Motorola","slug":"motorola","hex":"E1140A","source":"https://motorola-global-portal-de.custhelp.com","group":1,"jelly":"Smartphone"},
 "si_movistar":{"title":"Movistar","slug":"movistar","hex":"019DF4","source":"https://www.movistar.com.co","guidelines":"https://brandfactory.telefonica.com/document/4201#/movistar/mision-y-valores","group":5,"jelly":"Activity"},
-"si_mozilla":{"title":"Mozilla","slug":"mozilla","hex":"161616","source":"https://brand.mozilla.com/document/36","guidelines":"https://brand.mozilla.com","group":8,"jelly":"Checkpoint"}
+"si_mozilla":{"title":"Mozilla","slug":"mozilla","hex":"161616","source":"https://brand.mozilla.com/document/36","guidelines":"https://brand.mozilla.com","group":8,"jelly":"Checkpoint"},
+"si_mpv":{"title":"mpv","slug":"mpv","hex":"691F69","source":"https://github.com/mpv-player/mpv/blob/da400ed3a9b54408d1b5112855a7281380a1ef52/etc/mpv.svg","group":7,"jelly":"Play"}
 }

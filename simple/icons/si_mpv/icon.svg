@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mpv" width="128" height="128" viewBox="0 0 24 24" fill="#258BFC">
+  <style>
+    @keyframes si_mpv_roll {
+      0%   { transform:scale(1) rotate(0deg) }
+      14%  { transform:scale(.94,1.045) rotate(-24deg) }
+      58%  { transform:scale(1.055,.965) rotate(382deg) }
+      79%  { transform:scale(.982,1.016) rotate(353deg) }
+      100% { transform:scale(1) rotate(360deg) }
+    }
+    @keyframes si_mpv_spin {
+      0%   { transform:rotate(0deg) scale(1) }
+      13%  { transform:rotate(17deg) scale(.94) }
+      35%  { transform:rotate(-139deg) scale(.77) }
+      61%  { transform:rotate(16deg) scale(1) }
+      80%  { transform:rotate(-8deg) scale(.98) }
+      100% { transform:rotate(0deg) scale(1) }
+    }
+    @keyframes si_mpv_press {
+      0%   { transform:none }
+      12%  { transform:translateX(-.12px) scale(.9,.98) }
+      31%  { transform:translateX(-.48px) scale(.48,.6) }
+      43%  { transform:translateX(-.4px) scale(.56,.68) }
+      54%  { transform:translateX(.24px) scale(1.02,.81) }
+      63%  { transform:translateX(.79px) scale(.84,1.01) }
+      77%  { transform:translateX(-.23px) scale(1.05,.94) }
+      89%  { transform:translateX(.13px) scale(.97,1.03) }
+      100% { transform:none }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_mpv g { transform-origin:12px 12px }
+      .si_mpv .si_mpv_rim, svg.si_mpv:hover .si_mpv_rim_replay {
+        animation:si_mpv_roll .75s cubic-bezier(.38,0,.26,1)
+      }
+      .si_mpv .si_mpv_disc, svg.si_mpv:hover .si_mpv_disc_replay {
+        animation:si_mpv_spin .75s cubic-bezier(.4,0,.25,1)
+      }
+      .si_mpv .si_mpv_play, svg.si_mpv:hover .si_mpv_play_replay {
+        animation:si_mpv_press .8s ease-in-out
+      }
+      svg.si_mpv:hover .si_mpv_auto { transform:none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mpv_rim si_mpv_auto" fill-rule="evenodd">
+    <g class="si_mpv_rim_replay">
+      <path d="M1.5 12a10.5 10.5 0 1 0 21 0a10.5 10.5 0 1 0-21 0ZM3.21 11.72a9.06 9.06 0 1 0 18.12 0a9.06 9.06 0 1 0-18.12 0Z"/>
+      <g class="si_mpv_disc si_mpv_auto">
+        <g class="si_mpv_disc_replay">
+          <path fill="#A236C2" d="M5.34 11.43a7.18 7.18 0 1 0 14.36 0a7.18 7.18 0 1 0-14.36 0ZM7.34 12a4.58 4.58 0 1 0 9.16 0a4.58 4.58 0 1 0-9.16 0Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_mpv_play si_mpv_auto">
+    <g class="si_mpv_play_replay">
+      <path d="M10.4 10.28C10.4 9.58 10.84 9.36 11.43 9.71L14.1 11.31C14.82 11.73 14.82 12.27 14.1 12.69L11.43 14.29C10.84 14.64 10.4 14.42 10.4 13.72Z"/>
+    </g>
+  </g>
+</svg>
