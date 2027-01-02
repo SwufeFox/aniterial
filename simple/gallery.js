@@ -2041,5 +2041,6 @@ const simpleIcons = {
 "si_newapi":{"title":"New API","slug":"newapi","hex":"A39AE6","source":"https://www.newapi.ai","group":5,"jelly":"Moon"},
 "si_newbalance":{"title":"New Balance","slug":"newbalance","hex":"CF0A2C","source":"https://www.newbalance.com","group":1,"jelly":"Filter"},
 "si_newjapanprowrestling":{"title":"New Japan Pro-Wrestling","slug":"newjapanprowrestling","hex":"FF160B","source":"https://en.wikipedia.org/wiki/File:NJPW_World_Logo.svg","aliases":{"aka":["NJPW"],"dup":[{"title":"NJPW World","hex":"B79C65","source":"https://njpwworld.com"}],"loc":{"ja-JP":"新日本プロレスリング"}},"group":1,"jelly":"Medal"},
-"si_newrelic":{"title":"New Relic","slug":"newrelic","hex":"1CE783","source":"https://newrelic.com/about/media-assets","guidelines":"https://newrelic.com/about/media-assets#guidelines","group":4,"jelly":"Model"}
+"si_newrelic":{"title":"New Relic","slug":"newrelic","hex":"1CE783","source":"https://newrelic.com/about/media-assets","guidelines":"https://newrelic.com/about/media-assets#guidelines","group":4,"jelly":"Model"},
+"si_newyorktimes":{"title":"New York Times","slug":"newyorktimes","hex":"000000","source":"https://www.nytimes.com","group":8,"jelly":"Knowledge"}
 }
