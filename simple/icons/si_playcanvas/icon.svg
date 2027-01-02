@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_playcanvas" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="PlayCanvas">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_playcanvas_arrow, .si_playcanvas_arrow > g { transform-origin: 12px 7.05px }
+      .si_playcanvas_fold, .si_playcanvas_fold > g { transform-origin: 16.3px 7.05px }
+      .si_playcanvas_arrow, svg.si_playcanvas:hover .si_playcanvas_arrow > g {
+        animation: si_playcanvas_launch 720ms cubic-bezier(.36,0,.27,1) var(--si_playcanvas_lag, 0ms);
+      }
+      .si_playcanvas_fold, svg.si_playcanvas:hover .si_playcanvas_fold > g {
+        animation: si_playcanvas_flex 720ms ease-in-out var(--si_playcanvas_lag, 0ms);
+      }
+      svg.si_playcanvas:hover .si_playcanvas_arrow,
+      svg.si_playcanvas:hover .si_playcanvas_fold { transform: none !important }
+      @keyframes si_playcanvas_launch {
+        0%, 100% { transform: translate(0,0) scale(1,1) }
+        18% { transform: translate(-1.55px,.12px) scale(.83,1.065) }
+        40% { transform: translate(3.65px,-1.48px) scale(1.13,.79) }
+        51% { transform: translate(2.68px,-1.07px) scale(.95,.897) }
+        66% { transform: translate(-.72px,.08px) scale(.956,1.04) }
+        81% { transform: translate(.49px,-.21px) scale(1.04,.98) }
+        92% { transform: translate(-.1px,.03px) scale(.993,1.008) }
+      }
+      @keyframes si_playcanvas_flex {
+        0%, 36%, 70%, 100% { transform: scaleX(1) }
+        16% { transform: scaleX(.56) }
+        49% { transform: scaleX(.66) }
+        84% { transform: scaleX(.9) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_playcanvas_arrow">
+    <g>
+      <path fill="#ff7907" d="M7.7 4.11a1.4 1.4 0 0 1 1.4-2.42l7.2 4.15q.45 1.21 0 2.42l-7.2 4.15a1.4 1.4 0 0 1-1.4-2.42l5.1-2.94Z"/>
+      <g class="si_playcanvas_fold">
+        <g>
+          <path fill="#ef4807" d="M12.8 7.05 16.3 5.84a1.4 1.4 0 0 1 0 2.42Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="rotate(180 12 12)" style="--si_playcanvas_lag:80ms">
+    <g class="si_playcanvas_arrow">
+      <g>
+        <path fill="#ff7907" d="M7.7 4.11a1.4 1.4 0 0 1 1.4-2.42l7.2 4.15q.45 1.21 0 2.42l-7.2 4.15a1.4 1.4 0 0 1-1.4-2.42l5.1-2.94Z"/>
+        <g class="si_playcanvas_fold">
+          <g>
+            <path fill="#ef4807" d="M12.8 7.05 16.3 5.84a1.4 1.4 0 0 1 0 2.42Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
