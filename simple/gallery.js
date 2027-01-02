@@ -2254,5 +2254,6 @@ const simpleIcons = {
 "si_passport":{"title":"Passport","slug":"passport","hex":"34E27A","source":"https://www.passportjs.org","group":4,"jelly":"Context"},
 "si_pastebin":{"title":"Pastebin","slug":"pastebin","hex":"02456C","source":"https://pastebin.com","group":5,"jelly":"File"},
 "si_patreon":{"title":"Patreon","slug":"patreon","hex":"000000","source":"https://www.patreon.com/brand","guidelines":"https://www.patreon.com/brand","group":8,"jelly":"Like"},
-"si_payback":{"title":"PAYBACK","slug":"payback","hex":"003EB0","source":"https://www.payback.de/filialen-prospekte","group":5,"jelly":"Group"}
+"si_payback":{"title":"PAYBACK","slug":"payback","hex":"003EB0","source":"https://www.payback.de/filialen-prospekte","group":5,"jelly":"Group"},
+"si_paychex":{"title":"Paychex","slug":"paychex","hex":"004B8D","source":"https://www.paychex.com","group":5,"jelly":"Enter"}
 }
