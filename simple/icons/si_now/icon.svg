@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_now" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_now_n { transform-origin: 6.7px 12px; --si_now_move: si_now_launch 420ms; --si_now_time: 270ms 0ms }
+      .si_now_o { transform-origin: 10.7px 12px; --si_now_move: si_now_beat 430ms 125ms; --si_now_time: 240ms 190ms }
+      .si_now_w { transform-origin: 14.65px 12px; --si_now_move: si_now_echo 480ms 320ms; --si_now_time: 350ms 360ms }
+      .si_now_load, svg.si_now:hover .si_now_replay { animation: var(--si_now_move) ease-in-out }
+      svg.si_now:hover .si_now_load { transform: none !important }
+      .si_now_send, svg.si_now:hover .si_now_send > path { animation: si_now_pulse var(--si_now_time) linear }
+      svg.si_now:hover .si_now_send { stroke-dashoffset: 42 !important }
+      @keyframes si_now_launch {
+        0%, 100% { transform: scale(1) }
+        13% { transform: scale(1.06,.81) }
+        32% { transform: scale(.97,1.4) }
+        55% { transform: scale(1.035,.88) }
+        77% { transform: scale(.99,1.055) }
+      }
+      @keyframes si_now_beat {
+        0%, 100% { transform: scale(1) }
+        14% { transform: scale(.96,1.08) }
+        37% { transform: scale(1.12,1.34) }
+        60% { transform: scale(1.07,.86) }
+        80% { transform: scale(.99,1.055) }
+      }
+      @keyframes si_now_echo {
+        0%, 100% { transform: scale(1) }
+        17% { transform: scale(1.055,.78) }
+        43% { transform: scale(.94,1.42) }
+        65% { transform: scale(1.044,.86) }
+        83% { transform: scale(.985,1.075) }
+      }
+      @keyframes si_now_pulse {
+        from { stroke-dashoffset: 42 }
+        to { stroke-dashoffset: -106 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#17c693" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_now_n si_now_load">
+      <g class="si_now_n si_now_replay">
+        <path d="M2.38 14.24 3.3 9.76 6.22 14.24 7.16 9.76"/>
+        <g class="si_now_send" stroke="#9bffbe" stroke-width="1.47" stroke-dasharray="36 200" stroke-dashoffset="42">
+          <path pathLength="100" d="M2.38 14.24 3.3 9.76 6.22 14.24 7.16 9.76"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_now_o si_now_load">
+      <g class="si_now_o si_now_replay">
+        <path stroke="#00957f" stroke-width="1.83" d="M8.27 12a2.43 2.43 0 1 1 4.86 0 2.43 2.43 0 1 1-4.86 0Z"/>
+        <g class="si_now_send" stroke="#9bffbe" stroke-width="1.47" stroke-dasharray="36 200" stroke-dashoffset="42">
+          <path pathLength="200" d="M8.27 12a2.43 2.43 0 0 1 4.86 0M8.27 12a2.43 2.43 0 0 0 4.86 0"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_now_w si_now_load">
+      <g class="si_now_w si_now_replay">
+        <path d="M14.35 9.76 15.03 14.24 17.96 9.76 19.45 14.24 21.63 9.76"/>
+        <g class="si_now_send" stroke="#9bffbe" stroke-width="1.47" stroke-dasharray="36 200" stroke-dashoffset="42">
+          <path pathLength="100" d="M14.35 9.76 15.03 14.24 17.96 9.76 19.45 14.24 21.63 9.76"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

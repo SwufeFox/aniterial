@@ -2089,5 +2089,6 @@ const simpleIcons = {
 "si_notesnook":{"title":"Notesnook","slug":"notesnook","hex":"000000","source":"https://github.com/streetwriters/notesnook/blob/20bbb6dd5b8d9fa0b3924f20d315babe0e3f6173/apps/web/public/favicon.svg","group":8,"jelly":"Bookmark"},
 "si_notist":{"title":"Notist","slug":"notist","hex":"333333","source":"https://noti.st","group":8,"jelly":"Knowledge"},
 "si_nounproject":{"title":"Noun Project","slug":"nounproject","hex":"000000","source":"https://thenounproject.com","group":8,"jelly":"Group"},
-"si_novu":{"title":"Novu","slug":"novu","hex":"000000","source":"https://handbook.novu.co/logos-assets","group":8,"jelly":"Repost"}
+"si_novu":{"title":"Novu","slug":"novu","hex":"000000","source":"https://handbook.novu.co/logos-assets","group":8,"jelly":"Repost"},
+"si_now":{"title":"NOW","slug":"now","hex":"001211","source":"https://www.nowtv.com","group":8,"jelly":"Activity"}
 }
