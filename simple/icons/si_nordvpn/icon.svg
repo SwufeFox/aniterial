@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nordvpn" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nordvpn_sky, svg.si_nordvpn:hover .si_nordvpn_sky > g {
+        transform-origin: 12px 12.65px;
+        animation: si_nordvpn_lift .74s ease-in-out;
+      }
+      .si_nordvpn_light, svg.si_nordvpn:hover .si_nordvpn_light > g {
+        transform-origin: 12px 12.65px;
+        animation: si_nordvpn_sweep .8s ease-in-out;
+      }
+      .si_nordvpn_peak, svg.si_nordvpn:hover .si_nordvpn_peak > g {
+        transform-origin: 12px 18.6px;
+        animation: si_nordvpn_rise .6s cubic-bezier(.33,0,.25,1) var(--si_nordvpn_delay) backwards;
+      }
+      svg.si_nordvpn:hover .si_nordvpn_auto { transform: none !important }
+      @keyframes si_nordvpn_lift {
+        0%   { transform: translateY(2.1px) scale(.81,.74) }
+        15%  { transform: translateY(2.3px) scale(1.04,.72) }
+        43%  { transform: translateY(-.65px) scale(.965,1.08) }
+        63%  { transform: translateY(.24px) scale(1.033,.956) }
+        82%  { transform: translateY(-.09px) scale(.992,1.014) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_nordvpn_rise {
+        0%   { transform: translateY(5.8px) scaleY(.55) }
+        46%  { transform: translateY(-.12px) scaleY(1.1) }
+        68%  { transform: translateY(.16px) scaleY(.953) }
+        86%  { transform: translateY(-.04px) scaleY(1.013) }
+        100% { transform: translateY(0) scaleY(1) }
+      }
+      @keyframes si_nordvpn_sweep {
+        0%, 12% { transform: rotate(-58deg) }
+        54%     { transform: rotate(14deg) }
+        75%     { transform: rotate(-4deg) }
+        90%     { transform: rotate(1deg) }
+        100%    { transform: rotate(0deg) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_nordvpn_disc" maskUnits="userSpaceOnUse" x="-12" y="-12" width="48" height="60" mask-type="alpha">
+      <circle cx="12" cy="12.65" r="10.25" fill="#fff"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nordvpn_sky si_nordvpn_auto">
+    <g>
+      <g mask="url(#si_nordvpn_disc)">
+        <path fill="#377BFF" d="M0 0H24V24H0Z"/>
+        <g class="si_nordvpn_light si_nordvpn_auto">
+          <g>
+            <path fill="#5DBAFF" d="M1 11.9C2.34 11.98 2.92 11.27 3.53 9.87C5.21 6.01 8.48 4.34 12.85 3.94C14.28 3.81 14.83 3.22 14.91 1.78L10 1L3 3L1 8Z"/>
+          </g>
+        </g>
+        <g fill="#fff">
+          <g class="si_nordvpn_peak si_nordvpn_auto" style="--si_nordvpn_delay:0s">
+            <g>
+              <path d="M-1 27.5L7.46 11.15C7.71 10.66 8.39 10.65 8.67 11.12L12.3 17.17V32H-1Z"/>
+            </g>
+          </g>
+          <g class="si_nordvpn_peak si_nordvpn_auto" style="--si_nordvpn_delay:.09s">
+            <g>
+              <path d="M9.2 32L10.42 14.09L9.82 11.6Q9.77 11.38 9.89 11.18L11.4 8.48C11.67 8 12.33 8 12.6 8.48L17.9 17.87V32Z"/>
+            </g>
+          </g>
+          <g class="si_nordvpn_peak si_nordvpn_auto" style="--si_nordvpn_delay:.2s">
+            <g>
+              <path d="M14.7 32L15.62 13.97L15.11 11.85Q15.06 11.63 15.18 11.43L15.36 11.12C15.64 10.65 16.32 10.66 16.57 11.15L25 27.5V32Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
