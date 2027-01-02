@@ -2197,5 +2197,6 @@ const simpleIcons = {
 "si_optimism":{"title":"Optimism","slug":"optimism","hex":"FF0420","source":"https://github.com/ethereum-optimism/brand-kit/blob/71ea3bb1ea24e87968804b388e99bed0b52e2a4b/assets/svg/Profile-Logo.svg","group":1,"jelly":"Stop"},
 "si_optuna":{"title":"Optuna","slug":"optuna","hex":"002C76","source":"https://github.com/optuna/optuna-dashboard/blob/b45523d328ef4796306dd64a93f27ff37c9a36b7/jupyterlab/img/optuna_logo.svg","guidelines":"https://optuna.org","group":5,"jelly":"Target"},
 "si_orange":{"title":"Orange","slug":"orange","hex":"FF7900","source":"https://brand.orange.com","guidelines":"https://system.design.orange.com/0c1af118d/p/494474-guidelines","group":2,"jelly":"Tag"},
-"si_orchardcore":{"title":"Orchard Core","slug":"orchardcore","hex":"41B670","source":"https://docs.orchardcore.net/en/latest/reference/branding/assets/logo/symbol/color/orchard-core-symbol-logo-color.svg","guidelines":"https://docs.orchardcore.net/en/latest/reference/branding/","group":4,"jelly":"Sprout"}
+"si_orchardcore":{"title":"Orchard Core","slug":"orchardcore","hex":"41B670","source":"https://docs.orchardcore.net/en/latest/reference/branding/assets/logo/symbol/color/orchard-core-symbol-logo-color.svg","guidelines":"https://docs.orchardcore.net/en/latest/reference/branding/","group":4,"jelly":"Sprout"},
+"si_orcid":{"title":"ORCID","slug":"orcid","hex":"A6CE39","source":"https://orcid.figshare.com/articles/figure/ORCID_iD_icon_graphics/5008697","guidelines":"https://info.orcid.org/brand-guidelines/","group":4,"jelly":"User"}
 }
