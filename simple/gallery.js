@@ -2003,5 +2003,6 @@ const simpleIcons = {
 "si_namecheap":{"title":"Namecheap","slug":"namecheap","hex":"DE3723","source":"https://www.namecheap.com","group":1,"jelly":"Chevron"},
 "si_namemc":{"title":"NameMC","slug":"namemc","hex":"12161A","source":"https://namemc.com","group":8,"jelly":"Table"},
 "si_namesilo":{"title":"NameSilo","slug":"namesilo","hex":"031B4E","source":"https://www.namesilo.com/support/v2","group":5,"jelly":"Database"},
-"si_namuwiki":{"title":"Namu Wiki","slug":"namuwiki","hex":"008275","source":"https://namu.wiki/w/%ED%8C%8C%EC%9D%BC:%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4%20%EC%95%84%EC%9D%B4%EC%BD%98.svg","aliases":{"loc":{"ko-KR":"나무위키"}},"group":5,"jelly":"Invite"}
+"si_namuwiki":{"title":"Namu Wiki","slug":"namuwiki","hex":"008275","source":"https://namu.wiki/w/%ED%8C%8C%EC%9D%BC:%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4%20%EC%95%84%EC%9D%B4%EC%BD%98.svg","aliases":{"loc":{"ko-KR":"나무위키"}},"group":5,"jelly":"Invite"},
+"si_nano":{"title":"Nano","slug":"nano","hex":"209CE9","source":"https://nano.org/en/currency","group":5,"jelly":"Close"}
 }

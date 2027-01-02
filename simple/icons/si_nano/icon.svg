@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_nano">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nano_arm { --si_nano_motion: si_nano_pivot; --si_nano_delay: 0ms; --si_nano_time: 720ms; transform-origin: 12px 11.5px }
+      .si_nano_left { --si_nano_side: 1 }
+      .si_nano_right { --si_nano_side: -1 }
+      .si_nano_bar { --si_nano_motion: si_nano_lock; --si_nano_time: 520ms }
+      .si_nano_upper { --si_nano_delay: 168ms; transform-origin: 12px 11.5px }
+      .si_nano_lower { --si_nano_delay: 280ms; transform-origin: 12px 16px }
+      .si_nano_part > g { transform-origin: inherit }
+      .si_nano_part, svg.si_nano:hover .si_nano_part > g {
+        animation: var(--si_nano_motion) var(--si_nano_time) cubic-bezier(.28,.05,.25,1) var(--si_nano_delay) backwards;
+      }
+      svg.si_nano:hover .si_nano_part { transform: none !important; opacity: 1 !important }
+      @keyframes si_nano_pivot {
+        0%   { transform: rotate(calc(24deg * var(--si_nano_side))) scale(.76,.7) }
+        10%  { transform: rotate(calc(29deg * var(--si_nano_side))) scale(.94,.62) }
+        39%  { transform: rotate(calc(-9deg * var(--si_nano_side))) scale(1.08,1.02) }
+        59%  { transform: rotate(calc(2deg * var(--si_nano_side))) scale(.96,1.018) }
+        78%  { transform: rotate(calc(-1.8deg * var(--si_nano_side))) scale(1.025,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_nano_lock {
+        0%   { transform: translateX(calc(-4.5px * var(--si_nano_side))) scale(.12,1.24); opacity: 0 }
+        12%  { opacity: 1 }
+        39%  { transform: translateX(calc(.8px * var(--si_nano_side))) scale(1.16,.88) }
+        62%  { transform: translateX(calc(-.32px * var(--si_nano_side))) scale(.9,1.12) }
+        82%  { transform: translateX(calc(.08px * var(--si_nano_side))) scale(1.04,.97) }
+        100% { transform: none; opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#1CA6F1" stroke-width="2.1">
+      <g class="si_nano_part si_nano_arm si_nano_left">
+        <g><path d="M5.7 2.5 19 21.5"/></g>
+      </g>
+      <g class="si_nano_part si_nano_arm si_nano_right">
+        <g><path d="M18.3 2.5 5 21.5"/></g>
+      </g>
+    </g>
+    <g stroke="#066DEA" stroke-width="1.8">
+      <g class="si_nano_part si_nano_bar si_nano_upper si_nano_left">
+        <g><path d="M5.9 11.5H18.1"/></g>
+      </g>
+      <g class="si_nano_part si_nano_bar si_nano_lower si_nano_right">
+        <g><path d="M5.9 16H18.1"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
