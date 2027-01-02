@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_platzi" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_platzi_spring { --si_platzi_motion: si_platzi_bounce; transform-origin: 12px 12px }
+      .si_platzi_loop { --si_platzi_motion: si_platzi_wrap }
+      .si_platzi_tip { --si_platzi_motion: si_platzi_flick; transform-origin: 12.7px 20.95px }
+      .si_platzi_load, svg.si_platzi:hover .si_platzi_replay {
+        animation: var(--si_platzi_motion) 800ms cubic-bezier(.3,.05,.28,1)
+      }
+      svg.si_platzi:hover .si_platzi_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important
+      }
+      @keyframes si_platzi_bounce {
+        0% { transform: rotate(12deg) scale(.74,.57) }
+        27% { transform: rotate(-8deg) scale(.9,1.03) }
+        46% { transform: rotate(-3deg) scale(.98,1.05) }
+        64% { transform: rotate(5deg) scale(1.08,.92) }
+        81% { transform: rotate(-2deg) scale(.97,1.03) }
+        94%,100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_platzi_wrap {
+        0% { opacity: 0; stroke-dashoffset: 120 }
+        5% { opacity: 1 }
+        60% { stroke-dashoffset: 18 }
+        74% { stroke-dashoffset: 23 }
+        91%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_platzi_flick {
+        0%,43% { opacity: 0; transform: rotate(-85deg) scale(.35) }
+        49% { opacity: 1 }
+        64% { transform: rotate(17deg) scale(1.02) }
+        79% { transform: rotate(-4deg) scale(.96) }
+        90% { transform: rotate(2deg) scale(1) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_platzi_load si_platzi_spring" fill="none" stroke-width="3.3" stroke-linecap="round">
+    <g class="si_platzi_replay si_platzi_spring">
+      <g class="si_platzi_load si_platzi_loop">
+        <g class="si_platzi_replay si_platzi_loop">
+          <path stroke="#94cb32" pathLength="100" stroke-dasharray="120 220"
+            d="M12.7 20.95 5.45 13.7Q3.75 12 5.45 10.3L11.7 4.05Q13.4 2.35 15.1 4.05L18.55 7.5Q20.25 9.2 18.55 10.9L15.9 13.55"/>
+        </g>
+      </g>
+      <g class="si_platzi_load si_platzi_tip">
+        <g class="si_platzi_replay si_platzi_tip">
+          <path stroke="#00ae5a" d="M12.7 20.95 15.15 18.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
