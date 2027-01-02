@@ -2156,5 +2156,6 @@ const simpleIcons = {
 "si_openapiinitiative":{"title":"OpenAPI Initiative","slug":"openapiinitiative","hex":"6BA539","source":"https://www.openapis.org/faq/style-guide","guidelines":"https://www.openapis.org/faq/style-guide","group":4,"jelly":"Target"},
 "si_openbao":{"title":"OpenBao","slug":"openbao","hex":"336D5C","source":"https://github.com/openbao/artwork/blob/8f75904040f9ca4fcba2b7a46581ecee536315b5/black/openbao-single-black.svg","guidelines":"https://openbao.org/docs/policies/brand/","license":{"type":"CC-BY-SA-4.0"},"group":4,"jelly":"Inbox"},
 "si_openbsd":{"title":"OpenBSD","slug":"openbsd","hex":"F2CA30","source":"https://en.wikipedia.org/wiki/OpenBSD","group":3,"jelly":"Sun"},
-"si_opencage":{"title":"OpenCage","slug":"opencage","hex":"1A8865","source":"https://opencagedata.com/branding","guidelines":"https://opencagedata.com/branding","group":4,"jelly":"Globe"}
+"si_opencage":{"title":"OpenCage","slug":"opencage","hex":"1A8865","source":"https://opencagedata.com/branding","guidelines":"https://opencagedata.com/branding","group":4,"jelly":"Globe"},
+"si_opencode":{"title":"OpenCode","slug":"opencode","hex":"000000","source":"https://github.com/anomalyco/opencode/blob/1251a870cb384543c150c4a72fb101b55eec971b/packages/identity/mark.svg","group":8,"jelly":"File"}
 }
