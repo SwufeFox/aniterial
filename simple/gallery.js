@@ -2283,5 +2283,6 @@ const simpleIcons = {
 "si_peugeot":{"title":"Peugeot","slug":"peugeot","hex":"000000","source":"https://www.peugeot.co.uk","group":8,"jelly":"Approval"},
 "si_pexels":{"title":"Pexels","slug":"pexels","hex":"05A081","source":"https://www.pexels.com","group":4,"jelly":"Image"},
 "si_pfsense":{"title":"pfSense","slug":"pfsense","hex":"212121","source":"https://www.pfsense.org","group":8,"jelly":"Terminal"},
-"si_phabricator":{"title":"Phabricator","slug":"phabricator","hex":"4A5F88","source":"https://github.com/phacility/phabricator/blob/0a3093ef9c1898913196564435346e4daa9d2538/webroot/rsrc/image/logo/light-eye.png","guidelines":"https://phacility.com/trademarks/","group":5,"jelly":"Settings"}
+"si_phabricator":{"title":"Phabricator","slug":"phabricator","hex":"4A5F88","source":"https://github.com/phacility/phabricator/blob/0a3093ef9c1898913196564435346e4daa9d2538/webroot/rsrc/image/logo/light-eye.png","guidelines":"https://phacility.com/trademarks/","group":5,"jelly":"Settings"},
+"si_philipshue":{"title":"Philips Hue","slug":"philipshue","hex":"0065D3","source":"https://www.philips-hue.com/en-us/support/faq","group":5,"jelly":"Lightbulb"}
 }
