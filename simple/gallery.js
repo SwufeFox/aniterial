@@ -2071,5 +2071,6 @@ const simpleIcons = {
 "si_nissan":{"title":"Nissan","slug":"nissan","hex":"C3002F","source":"https://www.nissan.ie","group":1,"jelly":"Location"},
 "si_nixos":{"title":"NixOS","slug":"nixos","hex":"5277C3","source":"https://brand.nixos.org/logos/nixos-logomark-black-flat-minimal.svg","guidelines":"https://brand.nixos.org/documents/nixos-branding-guide.pdf","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Workflow"},
 "si_nobaralinux":{"title":"Nobara Linux","slug":"nobaralinux","hex":"000000","source":"https://wiki.nobaraproject.org","group":8,"jelly":"Reply"},
-"si_nodered":{"title":"Node-RED","slug":"nodered","hex":"8F0000","source":"https://nodered.org/about/resources/","group":1,"jelly":"Branch"}
+"si_nodered":{"title":"Node-RED","slug":"nodered","hex":"8F0000","source":"https://nodered.org/about/resources/","group":1,"jelly":"Branch"},
+"si_nodebb":{"title":"NodeBB","slug":"nodebb","hex":"1E5EBC","source":"https://github.com/NodeBB/assets/blob/c59a6d8db0d1be9b2666419e49b330d7b780f2b3/bb-svg/bb.svg","license":{"type":"CC-BY-NC-4.0"},"group":5,"jelly":"Columns"}
 }
