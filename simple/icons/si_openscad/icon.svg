@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openscad" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_openscad_stock { --si_openscad_action: si_openscad_press 740ms; --si_openscad_pivot: 12px 12px }
+      .si_openscad_top { --si_openscad_delay: 0ms }
+      .si_openscad_side { --si_openscad_delay: 190ms }
+      .si_openscad_mouth { --si_openscad_action: si_openscad_bore 375ms var(--si_openscad_delay); --si_openscad_pivot: 0 0 }
+      .si_openscad_wall { --si_openscad_action: si_openscad_mill 470ms var(--si_openscad_delay) }
+      .si_openscad_back { --si_openscad_action: si_openscad_fit 455ms 300ms; --si_openscad_pivot: -2.8px 0 }
+      .si_openscad_front { --si_openscad_action: si_openscad_fit 455ms 345ms; --si_openscad_pivot: 2.8px 0 }
+      .si_openscad_run, svg.si_openscad:hover .si_openscad_run > g {
+        transform-origin: var(--si_openscad_pivot);
+        animation: var(--si_openscad_action) cubic-bezier(.3,0,.22,1) backwards;
+      }
+      svg.si_openscad:hover .si_openscad_run { transform: none !important }
+      @keyframes si_openscad_press {
+        0% { transform: scale(.96,1.04) }
+        18% { transform: translateY(.34px) scale(1.045,.89) }
+        33% { transform: translateY(-.15px) scale(.99,1.035) }
+        45% { transform: translate(-.3px,-.15px) scale(.91,1.04) }
+        61% { transform: translate(.14px,.06px) scale(1.025,.975) }
+        79% { transform: scale(.985,1.012) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_openscad_bore {
+        0% { transform: scale(.001) }
+        56% { transform: scale(1.045) }
+        79% { transform: scale(.965) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_openscad_mill {
+        0% { transform: rotate(-300deg) }
+        72% { transform: rotate(15deg) }
+        88% { transform: rotate(-5deg) }
+        100% { transform: rotate(0) }
+      }
+      @keyframes si_openscad_fit {
+        0% { transform: scale(.47,.92) }
+        35% { transform: scale(1.105,1.02) }
+        60% { transform: scale(.93,1.025) }
+        81% { transform: scale(1.026,.99) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_openscad_round">
+      <circle cx="12" cy="12" r="8.62"/>
+    </clipPath>
+    <clipPath id="si_openscad_cut">
+      <circle r="1"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openscad_run si_openscad_stock"><g>
+    <g transform="translate(19.68 8.04) rotate(-27)">
+      <g class="si_openscad_run si_openscad_back"><g>
+        <path fill="#ff8c1f" d="M-4-4.25H0A2.1 4.25 0 0 1 0 4.25H-4Z"/>
+      </g></g>
+    </g>
+    <g clip-path="url(#si_openscad_round)">
+      <path fill="#ffd234" d="M2 2H22V22H2Z"/>
+      <path fill="#ff881e" opacity=".43" d="M18.05 4.8C20.4 9.8 9.33 8.66 8.59 16.96Q8.34 19.85 11.15 21.5H22V4.8Z"/>
+      <path fill="#fff6bc" opacity=".64" d="M5.65 5.5L10 3.05Q11.2 5.36 10.08 7.87C9.32 9.6 6.45 12.35 5.52 11.76C3.92 10.73 4.5 7.28 5.65 5.5Z"/>
+    </g>
+    <g class="si_openscad_top" transform="translate(12 5.89) scale(4.36 2.24)">
+      <g class="si_openscad_run si_openscad_mouth"><g>
+        <g clip-path="url(#si_openscad_cut)">
+          <path fill="#ed6715" d="M-1.2-1.2H1.2V1.2H-1.2Z"/>
+          <g class="si_openscad_run si_openscad_wall"><g>
+            <path fill="#ff9a28" d="M-1.2 1.2C-.75 .08 .42 -.46 1.3 .65V1.3H-1.2Z"/>
+            <path fill="#fff0a0" d="M-.69 1.2C-.36 .25 .39 -.02 1.12 .81V1.2Z"/>
+          </g></g>
+        </g>
+      </g></g>
+    </g>
+    <g class="si_openscad_side" transform="translate(16.93 15.14) rotate(-57) scale(4.5 2.48)">
+      <g class="si_openscad_run si_openscad_mouth"><g>
+        <g clip-path="url(#si_openscad_cut)">
+          <path fill="#e86117" d="M-1.2-1.2H1.2V1.2H-1.2Z"/>
+          <g transform="rotate(135)">
+            <g class="si_openscad_run si_openscad_wall"><g>
+              <path fill="#ff9224" d="M-1.4 1.18C-.86 -.31 .4 -.25 1.31 .5V1.32H-1.4Z"/>
+              <path fill="#ffed97" d="M-.6 1.15C-.45 .28 .38 -.12 1.12 .62V1.2Z"/>
+            </g></g>
+          </g>
+        </g>
+      </g></g>
+    </g>
+    <g transform="translate(4.32 15.96) rotate(-27)">
+      <g class="si_openscad_run si_openscad_front"><g>
+        <path fill="#ff8d1d" d="M0-4.25H2.8A2.1 4.25 0 0 1 2.8 4.25H0Z"/>
+        <ellipse rx="2.1" ry="4.25" fill="#ffe780"/>
+      </g></g>
+    </g>
+  </g></g>
+</svg>

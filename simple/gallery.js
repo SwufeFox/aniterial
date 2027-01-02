@@ -2171,5 +2171,6 @@ const simpleIcons = {
 "si_openmined":{"title":"OpenMined","slug":"openmined","hex":"ED986C","source":"https://www.openmined.org","guidelines":"https://www.openmined.org","group":2,"jelly":"Sparkles"},
 "si_opennebula":{"title":"OpenNebula","slug":"opennebula","hex":"0097C2","source":"https://opennebula.io/docs/","group":5,"jelly":"Cloud"},
 "si_openproject":{"title":"OpenProject","slug":"openproject","hex":"0770B8","source":"https://www.openproject.org/press/","group":5,"jelly":"Link"},
-"si_openrouter":{"title":"OpenRouter","slug":"openrouter","hex":"94A3B8","source":"https://openrouter.ai","group":5,"jelly":"Branch"}
+"si_openrouter":{"title":"OpenRouter","slug":"openrouter","hex":"94A3B8","source":"https://openrouter.ai","group":5,"jelly":"Branch"},
+"si_openscad":{"title":"OpenSCAD","slug":"openscad","hex":"F9D72C","source":"https://commons.wikimedia.org/wiki/File:Openscad.svg","group":3,"jelly":"Coin"}
 }
