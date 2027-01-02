@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_overcast" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_overcast_shell { --si_overcast_move: si_overcast_resonate 750ms }
+      .si_overcast_mast { --si_overcast_move: si_overcast_spring 690ms }
+      .si_overcast_beacon { --si_overcast_move: si_overcast_emit 710ms }
+      .si_overcast_near { --si_overcast_move: si_overcast_signal 620ms }
+      .si_overcast_far { --si_overcast_move: si_overcast_signal 680ms 120ms }
+      .si_overcast_auto, .si_overcast_auto > g { transform-origin: 12px 12px }
+      .si_overcast_mast, .si_overcast_mast > g { transform-origin: 12px 21.1px }
+      .si_overcast_auto, svg.si_overcast:hover .si_overcast_auto > g {
+        animation: var(--si_overcast_move) cubic-bezier(.38,0,.24,1)
+      }
+      svg.si_overcast:hover .si_overcast_auto {
+        transform: none !important;
+        opacity: 1 !important
+      }
+      @keyframes si_overcast_resonate {
+        0%, 100% { transform: scale(1) }
+        14% { transform: scale(1.045,.94) }
+        31% { transform: scale(.965,1.044) }
+        54% { transform: scale(1.038,.985) }
+        72% { transform: scale(.99,1.015) }
+        88% { transform: scale(1.006,.996) }
+      }
+      @keyframes si_overcast_spring {
+        0%, 100% { transform: scaleY(1) }
+        14% { transform: scaleY(.89) }
+        31% { transform: scaleY(1.1) }
+        50% { transform: scaleY(.966) }
+        72% { transform: scaleY(1.014) }
+      }
+      @keyframes si_overcast_emit {
+        0%, 100% { transform: scale(1) }
+        13% { transform: scale(.78,.68) }
+        30% { transform: scale(1.21,1.08) }
+        46% { transform: scale(.87,.96) }
+        64% { transform: scale(1.08,1.03) }
+        82% { transform: scale(.98,.975) }
+      }
+      @keyframes si_overcast_signal {
+        0%, 100% { transform: scale(1); opacity: 1 }
+        14% { transform: scale(1.04,.76); opacity: 0 }
+        28% { transform: scale(.82,.22); opacity: 0 }
+        48% { transform: scale(1.045,1.18); opacity: 1 }
+        65% { transform: scale(.978,.905) }
+        83% { transform: scale(1.012,1.048) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_overcast_auto si_overcast_shell">
+    <g>
+      <circle cx="12" cy="12" r="9.72" stroke="#ff7814" stroke-width="1.56"/>
+      <g class="si_overcast_auto si_overcast_mast">
+        <g>
+          <path d="M10.05 17.56 14.64 21.2M13.95 17.56 9.36 21.2" stroke="#ff7814" stroke-width=".91"/>
+          <path d="M8.85 21.1 12 12 15.15 21.1" stroke="#ff7814" stroke-width="1.46"/>
+          <g class="si_overcast_auto si_overcast_beacon">
+            <g>
+              <circle cx="12" cy="12" r="1.8" fill="#f34c18"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_overcast_auto si_overcast_near">
+        <g>
+          <path d="M8.58 9.66a4.14 4.14 0 0 0 0 4.68m6.84-4.68a4.14 4.14 0 0 1 0 4.68" stroke="#ff8e0a" stroke-width="1.44"/>
+        </g>
+      </g>
+      <g class="si_overcast_auto si_overcast_far">
+        <g>
+          <path d="M6.42 7.94a6.9 6.9 0 0 0 0 8.12m11.16-8.12a6.9 6.9 0 0 1 0 8.12" stroke="#ff8e0a" stroke-width="1.44"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
