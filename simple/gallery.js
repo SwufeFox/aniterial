@@ -2055,5 +2055,6 @@ const simpleIcons = {
 "si_nextflow":{"title":"Nextflow","slug":"nextflow","hex":"0DC09D","source":"https://github.com/seqeralabs/logos/blob/a8d4906b8fa7359541e520882f93a4bf029af44c/nextflow/nextflow_icon_color.svg","group":5,"jelly":"Repost"},
 "si_nextra":{"title":"Nextra","slug":"nextra","hex":"000000","source":"https://nextra.site","guidelines":"https://nextra.site/about#design-assets","group":8,"jelly":"Expand"},
 "si_nfcore":{"title":"nf-core","slug":"nfcore","hex":"24B064","source":"https://github.com/nf-core/logos/blob/c9c0e328d2a1b2b584a017d97cae0921ab998299/nf-core-logos/nf-core-logo-square-mono.svg","guidelines":"https://nf-co.re/docs/guidelines/graphic_design/logo","group":4,"jelly":"Sprout"},
-"si_nfc":{"title":"NFC","slug":"nfc","hex":"002E5F","source":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","guidelines":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","group":5,"jelly":"Connect"}
+"si_nfc":{"title":"NFC","slug":"nfc","hex":"002E5F","source":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","guidelines":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","group":5,"jelly":"Connect"},
+"si_nginx":{"title":"NGINX","slug":"nginx","hex":"009639","source":"https://www.nginx.com/press/","guidelines":"https://www.nginx.com/press/","group":4,"jelly":"Approval"}
 }
