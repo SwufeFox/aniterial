@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_organicmaps" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_organicmaps_pin { transform-origin: 12px 22.35px }
+      .si_organicmaps_loop { transform-origin: 12px 10.45px }
+      .si_organicmaps_pin.si_organicmaps_load, svg.si_organicmaps:hover .si_organicmaps_pin.si_organicmaps_play {
+        animation: si_organicmaps_drop 740ms ease-in-out
+      }
+      .si_organicmaps_loop.si_organicmaps_load, svg.si_organicmaps:hover .si_organicmaps_loop.si_organicmaps_play {
+        animation: si_organicmaps_swing 800ms ease-in-out
+      }
+      .si_organicmaps_start { --si_organicmaps_time: 117ms linear 160ms }
+      .si_organicmaps_cross { --si_organicmaps_time: 323ms cubic-bezier(.32,.26,.58,.82) 273ms }
+      .si_organicmaps_finish { --si_organicmaps_time: 117ms ease-out 592ms }
+      .si_organicmaps_draw.si_organicmaps_load, svg.si_organicmaps:hover .si_organicmaps_draw.si_organicmaps_play {
+        animation: si_organicmaps_wrap var(--si_organicmaps_time) backwards
+      }
+      svg.si_organicmaps:hover .si_organicmaps_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important
+      }
+      @keyframes si_organicmaps_drop {
+        0% { transform: translateY(-3.8px) scale(.88,.83) }
+        21% { transform: translateY(-.35px) scale(.91,1.01) }
+        34% { transform: translateY(.38px) scale(1.13,.8) }
+        54% { transform: translateY(-1.55px) scale(.965,.95) }
+        70% { transform: translateY(.12px) scale(1.045,.937) }
+        85% { transform: translateY(-.22px) scale(.99,1.01) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_organicmaps_swing {
+        0%, 25% { transform: rotate(-10deg) }
+        48% { transform: rotate(3deg) }
+        72% { transform: rotate(-3.5deg) }
+        86% { transform: rotate(1.3deg) }
+        100% { transform: rotate(0) }
+      }
+      @keyframes si_organicmaps_wrap {
+        0% { stroke-dashoffset: 104; opacity: 0 }
+        4% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#71da41" stroke-width="1.34" stroke-linecap="round">
+    <g class="si_organicmaps_loop si_organicmaps_load">
+      <g class="si_organicmaps_loop si_organicmaps_play">
+        <g class="si_organicmaps_start si_organicmaps_draw si_organicmaps_load">
+          <g class="si_organicmaps_draw si_organicmaps_play">
+            <path pathLength="100" stroke-dasharray="104 210" d="M5.65 9.98C3.12 11.57 1.61 13.32 2.05 14.24"/>
+          </g>
+        </g>
+        <g class="si_organicmaps_finish si_organicmaps_draw si_organicmaps_load">
+          <g class="si_organicmaps_draw si_organicmaps_play">
+            <path pathLength="100" stroke-dasharray="104 210" d="M21.9 4.25C21.48 3.37 19.12 4.01 16.89 4.93"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_organicmaps_pin si_organicmaps_load">
+      <g class="si_organicmaps_pin si_organicmaps_play">
+        <path fill="#00a557" stroke="none" fill-rule="evenodd" d="
+          M12 1.65C7.68 1.65 4.15 5.08 4.15 9.5
+          C4.15 13.89 7.68 18.58 11.18 22Q12 22.77 12.82 22
+          C16.32 18.58 19.85 13.89 19.85 9.5C19.85 5.08 16.32 1.65 12 1.65Z
+          M6.14 9.52C6.35 4.64 10.68 2.42 15.65 4.42
+          C13.4 5.72 12.59 9.72 7.36 10.54
+          C8.21 8.65 10.15 6.74 13.03 5.27C10.29 5.76 7.82 7.19 6.14 9.52Z
+          M17.86 11.22C17.65 16.1 13.32 18.32 8.35 16.32
+          C10.6 15.02 11.41 11.02 16.64 10.2
+          C15.79 12.09 13.85 14 10.97 15.47C13.71 14.98 16.18 13.55 17.86 11.22Z"/>
+      </g>
+    </g>
+    <g class="si_organicmaps_loop si_organicmaps_load">
+      <g class="si_organicmaps_loop si_organicmaps_play">
+        <g class="si_organicmaps_cross si_organicmaps_draw si_organicmaps_load">
+          <g class="si_organicmaps_draw si_organicmaps_play">
+            <path pathLength="100" stroke-dasharray="104 210" d="M2.05 14.24C2.69 15.58 7.8 12.49 12 10.45S22.54 5.59 21.9 4.25"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
