@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pipecat" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_pipecat_replay { display: none }
+    .si_pipecat_wave { stroke: #3bb1fa; stroke-width: 2.5; transform-origin: 12px 12.25px }
+    .si_pipecat_in { transform-origin: 4px 16.25px }
+    .si_pipecat_out { transform-origin: 20px 16.25px }
+    @media (prefers-reduced-motion: no-preference) {
+      svg.si_pipecat:hover .si_pipecat_auto { visibility: hidden }
+      svg.si_pipecat:hover .si_pipecat_replay { display: inline }
+      .si_pipecat_auto .si_pipecat_wave, svg.si_pipecat:hover .si_pipecat_replay .si_pipecat_wave {
+        animation: si_pipecat_level 750ms ease-in-out;
+      }
+      .si_pipecat_auto .si_pipecat_in, svg.si_pipecat:hover .si_pipecat_replay .si_pipecat_in {
+        animation: si_pipecat_port 510ms ease-in-out;
+      }
+      .si_pipecat_auto .si_pipecat_out, svg.si_pipecat:hover .si_pipecat_replay .si_pipecat_out {
+        animation: si_pipecat_port 510ms 290ms ease-in-out;
+      }
+      @keyframes si_pipecat_port {
+        0%, 100% { transform: translateY(0) scale(1) }
+        18% { transform: translateY(.15px) scale(.65,1.22) }
+        40% { transform: translateY(.85px) scale(1.2,.87) }
+        66% { transform: translateY(0) scale(.91,1.08) }
+        84% { transform: translateY(.15px) scale(1.04,.97) }
+      }
+      @keyframes si_pipecat_level {
+        0%, 100% { transform: scaleY(1) }
+        13% { transform: scaleY(.45) }
+        30% { transform: scaleY(1.26) }
+        50% { transform: scaleY(.73) }
+        66% { transform: scaleY(1.12) }
+        83% { transform: scaleY(.94) }
+      }
+      @supports (d: path("M0 0L1 1")) {
+        .si_pipecat_auto .si_pipecat_wave, svg.si_pipecat:hover .si_pipecat_replay .si_pipecat_wave {
+          animation-name: si_pipecat_voice;
+        }
+        @keyframes si_pipecat_voice {
+          0%, 100% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.55 11.5L7.95 5L12.35 19L16.05 7.35L18.2 11.55Q18.55 12.25 19.3 12.25H21.25") }
+          12% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.8 11.65L7.95 9.2L12.35 15.95L16.05 9L18.1 11.65Q18.55 12.25 19.3 12.25H21.25") }
+          29% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.5 11.45L7.95 2.85L12.35 18.3L16.05 9.8L18 11.75Q18.55 12.25 19.3 12.25H21.25") }
+          42% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.65 11.55L7.95 7.1L12.35 21L16.05 6.15L18.25 11.55Q18.55 12.25 19.3 12.25H21.25") }
+          55% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.75 11.65L7.95 8.6L12.35 17L16.05 3.95L18.35 11.5Q18.55 12.25 19.3 12.25H21.25") }
+          71% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.5 11.5L7.95 4.1L12.35 19.7L16.05 8.45L18.15 11.65Q18.55 12.25 19.3 12.25H21.25") }
+          86% { d: path("M2.75 12.25H4.6Q5.3 12.25 5.6 11.5L7.95 5.45L12.35 18.65L16.05 6.9L18.25 11.55Q18.55 12.25 19.3 12.25H21.25") }
+        }
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g stroke="#0877f5" stroke-width="2">
+    <g class="si_pipecat_auto">
+      <path class="si_pipecat_wave" d="M2.75 12.25H4.6Q5.3 12.25 5.55 11.5L7.95 5L12.35 19L16.05 7.35L18.2 11.55Q18.55 12.25 19.3 12.25H21.25"/>
+      <g class="si_pipecat_in"><path d="M2.5 16.25H5.5"/></g>
+      <g class="si_pipecat_out"><path d="M18.5 16.25H21.5"/></g>
+    </g>
+    <g class="si_pipecat_replay">
+      <path class="si_pipecat_wave" d="M2.75 12.25H4.6Q5.3 12.25 5.55 11.5L7.95 5L12.35 19L16.05 7.35L18.2 11.55Q18.55 12.25 19.3 12.25H21.25"/>
+      <g class="si_pipecat_in"><path d="M2.5 16.25H5.5"/></g>
+      <g class="si_pipecat_out"><path d="M18.5 16.25H21.5"/></g>
+    </g>
+  </g>
+</svg>

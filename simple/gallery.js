@@ -2313,5 +2313,6 @@ const simpleIcons = {
 "si_pingdom":{"title":"Pingdom","slug":"pingdom","hex":"FFF000","source":"https://www.pingdom.com/resources/brand-assets/","guidelines":"https://www.pingdom.com/resources/brand-assets/","group":3,"jelly":"Bolt"},
 "si_pinia":{"title":"Pinia","slug":"pinia","hex":"FFD859","source":"https://www.figma.com/design/0GQLuLctSsqYOVJZGEf7WR/Pinia-tests","group":3,"jelly":"Sprout"},
 "si_pino":{"title":"pino","slug":"pino","hex":"687634","source":"https://github.com/pinojs/pino/blob/bb31ed77568959670cce62ca2847234b3f2cb87f/pino-tree.png","group":4,"jelly":"Sprout"},
-"si_pioneerdj":{"title":"Pioneer DJ","slug":"pioneerdj","hex":"1A1928","source":"https://www.pioneerdj.com","group":5,"jelly":"Voice"}
+"si_pioneerdj":{"title":"Pioneer DJ","slug":"pioneerdj","hex":"1A1928","source":"https://www.pioneerdj.com","group":5,"jelly":"Voice"},
+"si_pipecat":{"title":"Pipecat","slug":"pipecat","hex":"000000","source":"https://www.pipecat.ai","group":8,"jelly":"Mic"}
 }
