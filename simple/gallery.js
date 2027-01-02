@@ -2058,5 +2058,6 @@ const simpleIcons = {
 "si_nfc":{"title":"NFC","slug":"nfc","hex":"002E5F","source":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","guidelines":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","group":5,"jelly":"Connect"},
 "si_nginx":{"title":"NGINX","slug":"nginx","hex":"009639","source":"https://www.nginx.com/press/","guidelines":"https://www.nginx.com/press/","group":4,"jelly":"Approval"},
 "si_nginxproxymanager":{"title":"Nginx Proxy Manager","slug":"nginxproxymanager","hex":"F15833","source":"https://github.com/NginxProxyManager/nginx-proxy-manager/blob/2a06384a4aa597777931d38cef49cf89540392e6/docs/.vuepress/public/logo.svg","group":1,"jelly":"Settings"},
-"si_ngrok":{"title":"ngrok","slug":"ngrok","hex":"1F1E37","source":"https://ngrok.com","group":5,"jelly":"Terminal"}
+"si_ngrok":{"title":"ngrok","slug":"ngrok","hex":"1F1E37","source":"https://ngrok.com","group":5,"jelly":"Terminal"},
+"si_ngrx":{"title":"NgRx","slug":"ngrx","hex":"BA2BD2","source":"https://ngrx.io","license":{"type":"CC-BY-4.0"},"group":6,"jelly":"Status"}
 }
