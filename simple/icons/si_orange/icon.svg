@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_orange" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_orange_tile {
+        transform-origin:12px 12px;
+        --si_orange_action:si_orange_squash .8s ease-in-out;
+      }
+      .si_orange_bar {
+        transform-origin:12px 17.8px;
+        --si_orange_action:si_orange_flex .8s ease-in-out;
+      }
+      .si_orange_wave {
+        transform-origin:12px 17.8px;
+        --si_orange_action:si_orange_signal .8s linear;
+      }
+      .si_orange_auto, svg.si_orange:hover .si_orange_replay {
+        animation:var(--si_orange_action);
+      }
+      svg.si_orange:hover .si_orange_auto { transform:none !important }
+      @keyframes si_orange_squash {
+        0%,94%,100% { transform:translate(0,0) scale(1) }
+        13% { transform:translate(-.32px,1.2px) scale(1.055,.88) }
+        31% { transform:translate(0,-.32px) scale(.945,1.065) }
+        46% { transform:translate(.42px,0) scale(.983,1.012) }
+        59% { transform:translate(.2px,1.43px) scale(1.065,.86) }
+        74% { transform:translate(0,-.24px) scale(.964,1.048) }
+        85% { transform:translate(0,.29px) scale(1.018,.972) }
+      }
+      @keyframes si_orange_flex {
+        0%,100% { transform:translateY(0) rotate(0deg) scale(1) }
+        16% { transform:translateY(.36px) rotate(3deg) scale(.87,1.08) }
+        33% { transform:translateY(-.64px) rotate(0deg) scale(1.06,.97) }
+        50% { transform:translateY(.08px) rotate(-4deg) scale(.94,1.05) }
+        63% { transform:translateY(.61px) rotate(1deg) scale(1.089,.83) }
+        78% { transform:translateY(-.59px) rotate(-1deg) scale(.93,1.1) }
+        90% { transform:translateY(.18px) rotate(0deg) scale(1.023,.96) }
+      }
+      @keyframes si_orange_signal {
+        0%,9% { transform:translateX(-5.2px) scale(.42,1) }
+        16% { transform:translateX(-4.72px) scale(.55,2.65) }
+        24% { transform:translateX(-3.15px) scale(.8,4.9) }
+        33% { transform:translateX(-.6px) scale(1,5.95) }
+        39% { transform:translateX(1.36px) scale(.97,5.54) }
+        47% { transform:translateX(3.72px) scale(.74,4.1) }
+        54% { transform:translateX(5.1px) scale(.48,1) }
+        59% { transform:translateX(4.84px) scale(.51,1) }
+        66% { transform:translateX(3.15px) scale(.7,2.48) }
+        75% { transform:translateX(.3px) scale(.86,2.05) }
+        84%,100% { transform:translateX(-2px) scale(1,1) }
+      }
+    }
+  </style>
+  <g class="si_orange_tile si_orange_auto">
+    <g class="si_orange_tile si_orange_replay">
+      <path fill="#FF5426" d="M1.75 17.8h20.5v1.85q0 2.6-2.6 2.6H4.35q-2.6 0-2.6-2.6Z"/>
+      <rect x="1.75" y="1.75" width="20.5" height="19.6" rx="2.45" fill="#FF7900"/>
+      <g class="si_orange_bar si_orange_auto" fill="#FFF">
+        <g class="si_orange_bar si_orange_replay">
+          <g class="si_orange_wave si_orange_auto">
+            <g class="si_orange_wave si_orange_replay">
+              <path d="M7.5 17.8C10.25 17.8 10 16.45 12 16.45S13.75 17.8 16.5 17.8Z"/>
+            </g>
+          </g>
+          <rect x="4.5" y="16.3" width="15" height="3" rx="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
