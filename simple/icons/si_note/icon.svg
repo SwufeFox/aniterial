@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_note" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_note_sheet, .si_note_sheet > g { transform-origin: 12px 22.2px }
+      .si_note_fold, .si_note_fold > g { transform-origin: 22.4px 1.8px }
+      .si_note_sheet, svg.si_note:hover .si_note_sheet > g {
+        animation: si_note_flex 800ms ease-in-out;
+      }
+      .si_note_fold, svg.si_note:hover .si_note_fold > g {
+        animation: si_note_turn 800ms ease-in-out;
+      }
+      svg.si_note:hover .si_note_sheet, svg.si_note:hover .si_note_fold {
+        transform: none !important;
+      }
+      @keyframes si_note_flex {
+        0%, 92%, 100% { transform: skewX(0deg) scale(1) }
+        16% { transform: skewX(-1deg) scale(1.04,.91) }
+        35% { transform: skewX(2deg) scale(.955,1.045) }
+        54% { transform: skewX(-1.4deg) scale(1.038,.935) }
+        71% { transform: skewX(.55deg) scale(.983,1.018) }
+        83% { transform: skewX(-.2deg) scale(1.005,.994) }
+      }
+      @keyframes si_note_turn {
+        0%, 4%, 100% { transform: rotate(0deg) scale(1) }
+        23% { transform: rotate(-11deg) scale(.19,.24) }
+        46% { transform: rotate(7deg) scale(1.55,1.42) }
+        66% { transform: rotate(-4deg) scale(.83,.85) }
+        82% { transform: rotate(1.6deg) scale(1.065,1.05) }
+        93% { transform: rotate(-.5deg) scale(.985,.99) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_note_form">
+      <path d="M2.35 1.91C6.1 1.86 10.35 1.8 14.2 1.8C20.65 1.8 22.4 4.05 22.4 10.28V21.28Q22.4 22.2 21.48 22.2H17.53Q16.61 22.2 16.61 21.28V10.68C16.61 7.61 15.77 6.89 12.82 6.89L7.93 6.95Q7.39 6.96 7.39 7.5V21.28Q7.39 22.2 6.47 22.2H2.52Q1.6 22.2 1.6 21.28V2.67Q1.6 1.92 2.35 1.91Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_note_sheet">
+    <g>
+      <g clip-path="url(#si_note_form)">
+        <rect width="24" height="24" fill="#278EFF"/>
+        <g class="si_note_fold">
+          <g>
+            <path fill="#99D2FF" d="M15.5-2V4.48C15.5 6.48 16.54 7.48 18.58 7.48H26V-2Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
