@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openstreetmap" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="OpenStreetMap">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_openstreetmap_paper {
+        transform-origin: 11.4px 12px;
+        --si_openstreetmap_motion: si_openstreetmap_unfold;
+      }
+      .si_openstreetmap_glass, .si_openstreetmap_grip, .si_openstreetmap_glint {
+        transform-origin: 15.65px 8.35px;
+        --si_openstreetmap_motion: si_openstreetmap_inspect;
+      }
+      .si_openstreetmap_grip { --si_openstreetmap_motion: si_openstreetmap_swing }
+      .si_openstreetmap_glint {
+        --si_openstreetmap_motion: si_openstreetmap_reflect;
+        --si_openstreetmap_time: 800ms;
+      }
+      .si_openstreetmap_auto, svg.si_openstreetmap:hover .si_openstreetmap_replay {
+        animation: var(--si_openstreetmap_motion) var(--si_openstreetmap_time, 750ms) cubic-bezier(.38,0,.29,1);
+      }
+      svg.si_openstreetmap:hover .si_openstreetmap_auto { transform: none !important }
+      @keyframes si_openstreetmap_unfold {
+        0%, 100% { transform: translateX(0) scale(1) }
+        16% { transform: translateX(.28px) scale(.91,1.035) }
+        42% { transform: translateX(.36px) scale(1.04,.985) }
+        63% { transform: translateX(-.34px) scale(.98,1.038) }
+        84% { transform: translateX(.08px) scale(1.015,.985) }
+      }
+      @keyframes si_openstreetmap_inspect {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        14% { transform: translate(.14px,.4px) scale(1.04,.93) }
+        38% { transform: translate(-5.3px,1.84px) scale(.95,1.025) }
+        56% { transform: translate(-2.1px,4.48px) scale(1.025,.93) }
+        79% { transform: translate(.4px,-.34px) scale(1.036) }
+        91% { transform: translate(-.24px,.22px) scale(.99,.97) }
+      }
+      @keyframes si_openstreetmap_swing {
+        0%, 100% { transform: rotate(0deg) scale(1) }
+        14% { transform: rotate(-1deg) scale(.99) }
+        38% { transform: rotate(-11deg) scale(.74) }
+        56% { transform: rotate(12deg) scale(.73) }
+        79% { transform: rotate(0deg) scale(1) }
+        91% { transform: rotate(-1deg) scale(.98) }
+      }
+      @keyframes si_openstreetmap_reflect {
+        0%, 11%, 100% { transform: rotate(0deg) }
+        39% { transform: rotate(-65deg) }
+        59% { transform: rotate(38deg) }
+        80% { transform: rotate(-19deg) }
+        91% { transform: rotate(6deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_openstreetmap_folds">
+      <path d="M1.8 5.06Q1.8 4 2.81 3.62L6.02 2.39Q6.7 2.13 7.38 2.39L10.84 3.76Q11.48 4.02 12.14 3.76L15.59 2.39Q16.27 2.13 16.95 2.39L20 3.61Q20.95 3.99 20.95 5.03V19.68Q20.95 21.83 19 21.14L16.95 20.4Q16.27 20.16 15.59 20.4L12.14 21.63Q11.48 21.87 10.82 21.63L6.7 20.14L2.25 16.91Q1.8 16.58 1.8 15.93Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openstreetmap_paper si_openstreetmap_auto">
+    <g class="si_openstreetmap_paper si_openstreetmap_replay">
+      <g clip-path="url(#si_openstreetmap_folds)">
+        <path fill="#6DCE48" d="M1 2H22V22H1Z"/>
+        <path fill="#B4F477" d="M6.7 2H11.48V22H6.7ZM16.27 2H22V22H16.27Z"/>
+        <path fill="none" stroke="#FFF9E5" stroke-width="1.45" d="M1 5.95C6.7 7.6 4.2 14.68 11.55 17.49C15.25 18.91 18.65 15.66 22 16.45M1 14.24Q5.16 10.75 10.55 10.71C15 10.68 16.85 6.21 22 6.32"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_openstreetmap_glass si_openstreetmap_auto" fill="#9171FA">
+    <g class="si_openstreetmap_glass si_openstreetmap_replay">
+      <g class="si_openstreetmap_grip si_openstreetmap_auto">
+        <g class="si_openstreetmap_grip si_openstreetmap_replay" fill="none" stroke="#9171FA" stroke-linecap="round">
+          <path stroke-width="2.35" d="M12.4 11.6 8.1 15.9"/>
+          <path stroke-width="4.25" d="M8.15 15.85 3.75 20.25"/>
+        </g>
+      </g>
+      <circle cx="15.65" cy="8.35" r="6.85"/>
+      <circle cx="15.65" cy="8.35" r="4.64" fill="#CEBEFF"/>
+      <g class="si_openstreetmap_glint si_openstreetmap_auto">
+        <g class="si_openstreetmap_glint si_openstreetmap_replay">
+          <path d="M15.89 5.62A2.76 2.76 0 0 1 18.38 8.11" fill="none" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

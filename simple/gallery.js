@@ -2176,5 +2176,6 @@ const simpleIcons = {
 "si_opensea":{"title":"OpenSea","slug":"opensea","hex":"2081E2","source":"https://docs.opensea.io","group":5,"jelly":"Send"},
 "si_opensearch":{"title":"OpenSearch","slug":"opensearch","hex":"005EB8","source":"https://opensearch.org/trademark-brand-policy.html","guidelines":"https://opensearch.org/trademark-brand-policy.html","group":5,"jelly":"Search"},
 "si_openssl":{"title":"OpenSSL","slug":"openssl","hex":"721412","source":"https://www.openssl.org","group":1,"jelly":"Lock"},
-"si_openstack":{"title":"OpenStack","slug":"openstack","hex":"ED1944","source":"https://www.openstack.org/brand/openstack-logo/","guidelines":"https://www.openstack.org/brand/openstack-logo/","group":1,"jelly":"Stop"}
+"si_openstack":{"title":"OpenStack","slug":"openstack","hex":"ED1944","source":"https://www.openstack.org/brand/openstack-logo/","guidelines":"https://www.openstack.org/brand/openstack-logo/","group":1,"jelly":"Stop"},
+"si_openstreetmap":{"title":"OpenStreetMap","slug":"openstreetmap","hex":"7EBC6F","source":"https://www.openstreetmap.org","guidelines":"https://wiki.osmfoundation.org/wiki/Trademark_Policy","group":4,"jelly":"Search"}
 }
