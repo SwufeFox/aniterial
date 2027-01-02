@@ -2243,5 +2243,6 @@ const simpleIcons = {
 "si_pangolin":{"title":"Pangolin","slug":"pangolin","hex":"F36118","source":"https://github.com/fosrl/pangolin/blob/b4c01349d19c65c60b189c735a3e3f7e9ab8f9f0/public/logo/pangolin_orange.svg","group":2,"jelly":"Flame"},
 "si_pantheon":{"title":"Pantheon","slug":"pantheon","hex":"FFDC28","source":"https://projects.invisionapp.com/boards/8UOJQWW2J3G5#/1145336","guidelines":"https://projects.invisionapp.com/boards/8UOJQWW2J3G5#/1145336","group":3,"jelly":"Bolt"},
 "si_paperlessngx":{"title":"Paperless-ngx","slug":"paperlessngx","hex":"17541F","source":"https://github.com/paperless-ngx/paperless-ngx/blob/e16645b146da24f07004eb772a455450354a37a7/resources/logo/web/svg/square.svg","group":4,"jelly":"Sprout"},
-"si_paperswithcode":{"title":"Papers With Code","slug":"paperswithcode","hex":"21CBCE","source":"https://paperswithcode.com","group":5,"jelly":"Code"}
+"si_paperswithcode":{"title":"Papers With Code","slug":"paperswithcode","hex":"21CBCE","source":"https://paperswithcode.com","group":5,"jelly":"Code"},
+"si_paperspace":{"title":"Paperspace","slug":"paperspace","hex":"000000","source":"https://docs.paperspace.com/img/ps-logo-light.svg","group":8,"jelly":"Context"}
 }
