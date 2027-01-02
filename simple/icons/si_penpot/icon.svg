@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_penpot">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_penpot_box { transform-origin: 12px 22.5px; --si_penpot_move: si_penpot_land 740ms }
+      .si_penpot_left { transform-origin: 6.94px 9.4px; --si_penpot_move: si_penpot_left 700ms }
+      .si_penpot_right { transform-origin: 17.06px 9.4px; --si_penpot_move: si_penpot_right 760ms }
+      .si_penpot_middle { transform-origin: 12px 11px; --si_penpot_move: si_penpot_middle 800ms }
+      .si_penpot_load, svg.si_penpot:hover .si_penpot_replay {
+        animation: var(--si_penpot_move) cubic-bezier(.38,0,.25,1)
+      }
+      svg.si_penpot:hover .si_penpot_load { transform: none !important }
+      @keyframes si_penpot_land {
+        0%, 100% { transform: translateY(0) scale(1) }
+        14% { transform: translateY(-.68px) scale(.965,1); animation-timing-function: ease-in }
+        29% { transform: translateY(0) scale(1.09,.88) }
+        46% { transform: translateY(0) scale(.975,1.018) }
+        62% { transform: translateY(0) scale(1.035,.96) }
+        81% { transform: translateY(0) scale(.993,1.008) }
+      }
+      @keyframes si_penpot_left {
+        0%, 100% { transform: translateY(0) rotate(0deg) }
+        22% { transform: translateY(.35px) rotate(-14deg) }
+        36% { transform: translateY(1.6px) rotate(-3deg) }
+        59% { transform: translateY(-.56px) rotate(-7deg) }
+        78% { transform: translateY(.28px) rotate(0deg) }
+        90% { transform: translateY(-.08px) rotate(-1.4deg) }
+      }
+      @keyframes si_penpot_right {
+        0%, 100% { transform: translateY(0) rotate(0deg) }
+        27% { transform: translateY(-.35px) rotate(15deg) }
+        43% { transform: translateY(1.65px) rotate(2deg) }
+        63% { transform: translateY(-.52px) rotate(6deg) }
+        81% { transform: translateY(.23px) rotate(0deg) }
+        92% { transform: translateY(-.06px) rotate(1deg) }
+      }
+      @keyframes si_penpot_middle {
+        0%, 100% { transform: translateY(0) }
+        16% { transform: translateY(.65px) }
+        37% { transform: translateY(-1.35px); animation-timing-function: ease-in }
+        55% { transform: translateY(1.93px) }
+        73% { transform: translateY(-.8px) }
+        88% { transform: translateY(.24px) }
+      }
+    }
+  </style>
+  <defs>
+    <g id="si_penpot_pencil">
+      <path fill="#ffbe28" d="M10.14 5.03Q10.14 4.59 10.38 4.2L11.52 2.27H12.48L13.62 4.2Q13.86 4.59 13.86 5.03V14H10.14Z"/>
+      <path fill="#ffdf9e" d="M10.31 4.32L11.55 2.19H12.45L13.69 4.32Q13.81 4.54 13.59 4.7Q13.3 4.94 12.76 4.94H11.24Q10.7 4.94 10.41 4.7Q10.19 4.54 10.31 4.32Z"/>
+      <path fill="#f47815" d="M11.52 1.84Q11.71 1.52 12 1.52Q12.29 1.52 12.48 1.84L13.04 2.81Q13.2 3.12 12.76 3.12H11.24Q10.8 3.12 10.96 2.81Z"/>
+      <path d="M11.53 6.12V7.84" stroke="#fff" stroke-width="1.08" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_penpot_box si_penpot_load">
+    <g class="si_penpot_box si_penpot_replay">
+      <path fill="#ffdb83" d="M3.2 8.47Q3.2 7.59 4.12 7.16L11.23 3.8Q12 3.44 12.77 3.8L19.88 7.16Q20.8 7.59 20.8 8.47V14H3.2Z"/>
+      <path fill="#df6418" d="M3.77 8.41L12 4.53L20.23 8.41V14H3.77Z"/>
+      <g class="si_penpot_left si_penpot_load">
+        <g class="si_penpot_left si_penpot_replay">
+          <use href="#si_penpot_pencil" x="-5.06"/>
+        </g>
+      </g>
+      <g class="si_penpot_right si_penpot_load">
+        <g class="si_penpot_right si_penpot_replay">
+          <use href="#si_penpot_pencil" x="5.06"/>
+        </g>
+      </g>
+      <g class="si_penpot_middle si_penpot_load">
+        <g class="si_penpot_middle si_penpot_replay">
+          <use href="#si_penpot_pencil" y="1.04"/>
+        </g>
+      </g>
+      <path fill="#fff8e9" d="M3.2 8.47Q3.2 7.63 3.99 7.23Q3.8 7.84 4.46 8.15L12 11.7L19.54 8.15Q20.2 7.84 20.01 7.23Q20.8 7.63 20.8 8.47V15H3.2Z"/>
+      <path fill="#ffc544" d="M3.2 8.47Q3.2 8.99 4.1 9.42L11.3 12.81Q11.67 12.99 12 12.99H12.4V22.4L12 22.5Q11.63 22.5 11.26 22.32L4.16 18.97Q3.2 18.51 3.2 17.45Z"/>
+      <path fill="#ff9414" d="M12 12.99Q12.33 12.99 12.7 12.81L19.9 9.42Q20.8 8.99 20.8 8.47V17.45Q20.8 18.51 19.84 18.97L12.74 22.32Q12.37 22.5 12 22.5Z"/>
+    </g>
+  </g>
+</svg>
