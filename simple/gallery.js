@@ -2039,5 +2039,6 @@ const simpleIcons = {
 "si_netto":{"title":"Netto","slug":"netto","hex":"FFE500","source":"https://www.netto-online.de/INTERSHOP/static/WFS/Plus-NettoDE-Site/-/-/de_DE/css/images/netto-logo.svg","group":3,"jelly":"Tag"},
 "si_neutralinojs":{"title":"Neutralinojs","slug":"neutralinojs","hex":"F89901","source":"https://github.com/neutralinojs/design-guide/blob/52a7232598ff22cddd810a3079e09a2cc2892609/logo/neutralinojs_logo_vector.svg","group":2,"jelly":"Sparkles"},
 "si_newapi":{"title":"New API","slug":"newapi","hex":"A39AE6","source":"https://www.newapi.ai","group":5,"jelly":"Moon"},
-"si_newbalance":{"title":"New Balance","slug":"newbalance","hex":"CF0A2C","source":"https://www.newbalance.com","group":1,"jelly":"Filter"}
+"si_newbalance":{"title":"New Balance","slug":"newbalance","hex":"CF0A2C","source":"https://www.newbalance.com","group":1,"jelly":"Filter"},
+"si_newjapanprowrestling":{"title":"New Japan Pro-Wrestling","slug":"newjapanprowrestling","hex":"FF160B","source":"https://en.wikipedia.org/wiki/File:NJPW_World_Logo.svg","aliases":{"aka":["NJPW"],"dup":[{"title":"NJPW World","hex":"B79C65","source":"https://njpwworld.com"}],"loc":{"ja-JP":"新日本プロレスリング"}},"group":1,"jelly":"Medal"}
 }
