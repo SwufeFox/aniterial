@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_nodemon" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_nodemon_restart {
+      0%,100% { transform:translateY(0) scale(1) }
+      15% { transform:translateY(.4px) scale(1.055,.84) }
+      35% { transform:translateY(0) scale(.953,1.034) }
+      60% { transform:translateY(.16px) scale(1.027,.947) }
+      80% { transform:translateY(0) scale(.989,1.013) }
+    }
+    @keyframes si_nodemon_fold {
+      0%,100% { transform:rotate(0deg) scale(1) }
+      21% { transform:rotate(18deg) scale(.76,.27) }
+      41% { transform:rotate(-6deg) scale(1.04,1.065) }
+      59% { transform:rotate(5deg) scale(.984,.866) }
+      78% { transform:rotate(-2deg) scale(1,1.038) }
+    }
+    @keyframes si_nodemon_reload {
+      from { stroke-dashoffset:9 }
+      to { stroke-dashoffset:-51 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_nodemon_arch { transform-origin:12px 20px }
+      .si_nodemon_tip { transform-origin:5.45px 8.1px }
+      .si_nodemon_arch.si_nodemon_start,svg.si_nodemon:hover .si_nodemon_arch.si_nodemon_again {
+        animation:si_nodemon_restart 750ms ease-in-out
+      }
+      .si_nodemon_tip.si_nodemon_start,svg.si_nodemon:hover .si_nodemon_tip.si_nodemon_again {
+        animation:si_nodemon_fold 650ms ease-in-out var(--si_nodemon_delay,0ms)
+      }
+      .si_nodemon_pulse.si_nodemon_start,svg.si_nodemon:hover .si_nodemon_pulse.si_nodemon_again {
+        animation:si_nodemon_reload 600ms cubic-bezier(.32,.08,.68,.92) 40ms
+      }
+      svg.si_nodemon:hover .si_nodemon_start { transform:none !important; stroke-dashoffset:9 !important }
+    }
+  </style>
+  <defs>
+    <path id="si_nodemon_letter" d="M2.15 9.5Q2.15 8.77 2.8 8.4L11.17 3.72Q12 3.25 12.83 3.72L21.2 8.4Q21.85 8.77 21.85 9.5V21.66C21.85 22.32 21.26 22.62 20.7 22.31L15.99 19.69Q15.3 19.31 15.3 18.53V12.99Q15.3 12.29 14.69 11.94L12.65 10.8Q12 10.44 11.35 10.8L9.31 11.94Q8.7 12.29 8.7 12.99V18.53Q8.7 19.31 8.01 19.69L3.3 22.31C2.74 22.62 2.15 22.32 2.15 21.66Z"/>
+    <path id="si_nodemon_corner" d="M3.8 9.56C2.32 7.38 2.01 4.97 2.31 2.17C2.39 1.42 3.06 1.33 3.42 1.96C4.76 4.34 6.18 5.72 8.72 5.73L8.32 8.73Z"/>
+    <clipPath id="si_nodemon_track"><use xlink:href="#si_nodemon_letter"/></clipPath>
+    <path id="si_nodemon_wave" d="M5.42 28.5V10.92L12 7.21L18.58 10.92V28.5"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nodemon_arch si_nodemon_start">
+    <g class="si_nodemon_arch si_nodemon_again">
+      <g fill="#009F65">
+        <g class="si_nodemon_tip si_nodemon_start">
+          <g class="si_nodemon_tip si_nodemon_again"><use xlink:href="#si_nodemon_corner"/></g>
+        </g>
+        <g transform="translate(24 0) scale(-1 1)" style="--si_nodemon_delay:150ms">
+          <g class="si_nodemon_tip si_nodemon_start">
+            <g class="si_nodemon_tip si_nodemon_again"><use xlink:href="#si_nodemon_corner"/></g>
+          </g>
+        </g>
+      </g>
+      <use xlink:href="#si_nodemon_letter" fill="#48D565"/>
+      <g clip-path="url(#si_nodemon_track)" fill="none" stroke="#009F65" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 72" stroke-dashoffset="9">
+        <use class="si_nodemon_pulse si_nodemon_start" xlink:href="#si_nodemon_wave"/>
+        <use class="si_nodemon_pulse si_nodemon_again" xlink:href="#si_nodemon_wave"/>
+      </g>
+    </g>
+  </g>
+</svg>
