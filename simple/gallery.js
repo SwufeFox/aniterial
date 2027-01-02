@@ -2208,5 +2208,6 @@ const simpleIcons = {
 "si_osgeo":{"title":"OSGeo","slug":"osgeo","hex":"4CB05B","source":"https://www.osgeo.org","guidelines":"https://www.osgeo.org/about/branding-material/","group":4,"jelly":"Globe"},
 "si_oshkosh":{"title":"Oshkosh","slug":"oshkosh","hex":"E6830F","source":"https://oshkoshdefense.com/media/photos/","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Priority"},
 "si_osmand":{"title":"OsmAnd","slug":"osmand","hex":"FF8800","source":"https://github.com/osmandapp/OsmAnd-misc/blob/9ec3bacebf580d0862ded5813a4aa934d0862302/logo/osmand/symbol_osmand.svg","group":2,"jelly":"Location"},
-"si_osmc":{"title":"OSMC","slug":"osmc","hex":"17394A","source":"https://github.com/osmc/website/tree/e7d0d8002660c979ae5119e28d1c69c893ac9f76/content/themes/osmc/assets/img/logo","group":5,"jelly":"Monitor"}
+"si_osmc":{"title":"OSMC","slug":"osmc","hex":"17394A","source":"https://github.com/osmc/website/tree/e7d0d8002660c979ae5119e28d1c69c893ac9f76/content/themes/osmc/assets/img/logo","group":5,"jelly":"Monitor"},
+"si_osu":{"title":"osu!","slug":"osu","hex":"FF66AA","source":"https://osu.ppy.sh/wiki/Brand_identity_guidelines","guidelines":"https://osu.ppy.sh/wiki/Brand_identity_guidelines","group":7,"jelly":"Voice"}
 }
