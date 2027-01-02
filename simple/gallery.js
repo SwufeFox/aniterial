@@ -2107,5 +2107,6 @@ const simpleIcons = {
 "si_nvm":{"title":"nvm","slug":"nvm","hex":"F4DD4B","source":"https://github.com/nvm-sh/logos/blob/bf1f9618e83e5098024b18c73ada1b0f542db5f8/nvm-logo-black.svg","group":3,"jelly":"Views"},
 "si_nx":{"title":"Nx","slug":"nx","hex":"0C0C0D","source":"https://nx.dev/brands","guidelines":"https://nx.dev/brands","group":8,"jelly":"Expand"},
 "si_nxp":{"title":"NXP","slug":"nxp","hex":"000000","source":"https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM","guidelines":"https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM","group":8,"jelly":"Workspace"},
-"si_nzxt":{"title":"NZXT","slug":"nzxt","hex":"000000","source":"https://nzxt.com","guidelines":"https://nzxt.com/about/brand-guidelines","group":8,"jelly":"Board"}
+"si_nzxt":{"title":"NZXT","slug":"nzxt","hex":"000000","source":"https://nzxt.com","guidelines":"https://nzxt.com/about/brand-guidelines","group":8,"jelly":"Board"},
+"si_oreilly":{"title":"O'Reilly","slug":"oreilly","hex":"D3002D","source":"https://www.oreilly.com/about/logos/","guidelines":"https://www.oreilly.com/about/logos/","group":1,"jelly":"Mention"}
 }
