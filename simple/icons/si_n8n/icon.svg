@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_n8n" width="128" height="128" viewBox="0 0 24 24" fill="#ff4266">
+  <style>
+    .si_n8n_top { --si_n8n_root: 11.25px; --si_n8n_follow: 0ms }
+    .si_n8n_bottom { --si_n8n_root: 12.75px; --si_n8n_follow: 60ms }
+    .si_n8n_auto, .si_n8n_replay { transform-origin: 0px var(--si_n8n_root) }
+    .si_n8n_signal, .si_n8n_echo { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_n8n_auto, svg.si_n8n:hover .si_n8n_replay {
+        animation: si_n8n_branch 460ms cubic-bezier(.34,0,.28,1) calc(var(--si_n8n_lag) + var(--si_n8n_follow));
+      }
+      .si_n8n_signal, svg.si_n8n:hover .si_n8n_echo {
+        animation: si_n8n_send 500ms linear;
+      }
+      svg.si_n8n:hover .si_n8n_auto { transform: none !important }
+      svg.si_n8n:hover .si_n8n_signal { opacity: 0 !important }
+    }
+    @keyframes si_n8n_branch {
+      0%, 100% { transform: skewX(0deg) scale(1) }
+      13% { transform: skewX(5deg) scale(1.16,.61) }
+      30% { transform: skewX(-5deg) scale(.92,1.85) }
+      53% { transform: skewX(2deg) scale(1.08,.79) }
+      72% { transform: skewX(-1deg) scale(.98,1.11) }
+      87% { transform: skewX(0deg) scale(1.01,.97) }
+    }
+    @keyframes si_n8n_send {
+      0% { stroke-dashoffset: 3; opacity: 0 }
+      5%, 94% { opacity: 1 }
+      100% { stroke-dashoffset: -19.5; opacity: 0 }
+    }
+  </style>
+  <defs>
+    <g id="si_n8n_in">
+      <path d="M-2.4 11.29C-1.11 11.25-.75 10.83-.75 9.59V9.06H.75V9.59C.75 10.83 1.11 11.25 2.4 11.29V11.86H-2.4Z"/>
+      <path fill="#ff8eaa" d="M-.75 9.26V8.55A.75.75 0 0 1 .75 8.55V9.26Q0 9.43-.75 9.26Z"/>
+    </g>
+    <path id="si_n8n_out" d="M-2.4 12.71C-1.11 12.75-.75 13.17-.75 14.41V15.45A.75.75 0 0 0 .75 15.45V14.41C.75 13.17 1.11 12.75 2.4 12.71V12.14H-2.4Z"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <path d="M2.25 12H21.75" stroke="#ff4266" stroke-width="1.5" stroke-linecap="round"/>
+  <g transform="translate(5.7 0)" style="--si_n8n_lag: 0ms">
+    <g class="si_n8n_auto si_n8n_top"><g class="si_n8n_replay"><use href="#si_n8n_in"/></g></g>
+    <g class="si_n8n_auto si_n8n_bottom"><g class="si_n8n_replay"><use href="#si_n8n_out"/></g></g>
+  </g>
+  <g transform="translate(12 0)" style="--si_n8n_lag: 140ms">
+    <g class="si_n8n_auto si_n8n_top"><g class="si_n8n_replay"><use href="#si_n8n_in"/></g></g>
+    <g class="si_n8n_auto si_n8n_bottom"><g class="si_n8n_replay"><use href="#si_n8n_out"/></g></g>
+  </g>
+  <g transform="translate(18.3 0)" style="--si_n8n_lag: 280ms">
+    <g class="si_n8n_auto si_n8n_top"><g class="si_n8n_replay"><use href="#si_n8n_in"/></g></g>
+    <g class="si_n8n_auto si_n8n_bottom"><g class="si_n8n_replay"><use href="#si_n8n_out"/></g></g>
+  </g>
+  <g stroke="#ff97b1" stroke-linecap="round" stroke-width="1.5" stroke-dasharray="3 25">
+    <path class="si_n8n_signal" d="M2.25 12H21.75"/>
+    <path class="si_n8n_echo" d="M2.25 12H21.75"/>
+  </g>
+</svg>
