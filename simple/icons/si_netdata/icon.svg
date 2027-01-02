@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_netdata" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_netdata_pulse, .si_netdata_pulse_replay { transform-origin: 12px 12px }
+      .si_netdata_meter, .si_netdata_meter_replay { transform-origin: 13.95px 12px }
+      .si_netdata_pulse, svg.si_netdata:hover .si_netdata_pulse_replay {
+        animation: si_netdata_pulse 750ms ease-in-out;
+      }
+      .si_netdata_meter, svg.si_netdata:hover .si_netdata_meter_replay {
+        animation: si_netdata_measure 800ms ease-in-out;
+      }
+      svg.si_netdata:hover .si_netdata_pulse, svg.si_netdata:hover .si_netdata_meter {
+        transform: none !important;
+      }
+      svg.si_netdata:hover .si_netdata_meter {
+        stroke-dashoffset: 0 !important;
+        stroke-width: 1.85 !important;
+      }
+      @keyframes si_netdata_pulse {
+        0%, 100% { transform: none }
+        20% { transform: translateX(-1px) rotate(-4deg) scale(.84,1.08) }
+        44% { transform: rotate(1deg) scale(1.055,.88) }
+        63% { transform: rotate(-1.6deg) scale(.96,1.065) }
+        82% { transform: rotate(.5deg) scale(1.018,.98) }
+      }
+      @keyframes si_netdata_measure {
+        0%, 100% { transform: none; stroke-dashoffset: 0; stroke-width: 1.85 }
+        25% { transform: rotate(-18deg); stroke-dashoffset: 19.95; stroke-width: 2.35 }
+        60% { transform: rotate(14deg); stroke-dashoffset: 0; stroke-width: 1.85 }
+        78% { transform: rotate(-6deg) }
+        90% { transform: rotate(2deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_netdata_pulse">
+    <g class="si_netdata_pulse_replay">
+      <path fill="#08C47D" d="M2.45 3.4H13.95a8.6 8.6 0 0 1 0 17.2h-3.48c-.5 0-.94-.28-1.16-.72L1.6 4.79a.96.96 0 0 1 .85-1.39Z"/>
+      <g class="si_netdata_meter" fill="none" stroke="#A7FFE1" stroke-width="1.85" stroke-linecap="round" stroke-dasharray="20 40">
+        <g class="si_netdata_meter_replay">
+          <path d="M14.44 6.02A6 6 0 0 1 16 17.64"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
