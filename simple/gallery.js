@@ -2130,5 +2130,6 @@ const simpleIcons = {
 "si_odnoklassniki":{"title":"Odnoklassniki","slug":"odnoklassniki","hex":"EE8208","source":"https://insideok.ru/brandbook","group":2,"jelly":"User"},
 "si_odoo":{"title":"Odoo","slug":"odoo","hex":"714B67","source":"https://www.odoo.com/page/brand-assets","guidelines":"https://www.odoo.com/page/brand-assets","group":7,"jelly":"Columns"},
 "si_odysee":{"title":"Odysee","slug":"odysee","hex":"EF1970","source":"https://odysee.com/@OdyseeHelp:b/odyseepresskit:b","group":7,"jelly":"Rocket"},
-"si_ohdear":{"title":"Oh Dear","slug":"ohdear","hex":"FF3900","source":"https://ohdear.app/logos","group":1,"jelly":"Connect"}
+"si_ohdear":{"title":"Oh Dear","slug":"ohdear","hex":"FF3900","source":"https://ohdear.app/logos","group":1,"jelly":"Connect"},
+"si_okcupid":{"title":"okcupid","slug":"okcupid","hex":"0500BE","source":"https://okcupid.com/press","group":5,"jelly":"Like"}
 }
