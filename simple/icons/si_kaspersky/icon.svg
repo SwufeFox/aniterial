@@ -1,6 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="si_kaspersky" width="128" height="128" viewBox="0 0 24 24" fill="#008F79">
   <style>
     .si_kaspersky_flight { opacity: 0 }
+    @media (max-width: 32px) {
+      svg.si_kaspersky:root > .si_kaspersky_wordmark {
+        transform-origin: 12px 12px;
+        transform: scaleY(1.56);
+      }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .si_kaspersky_ink, svg.si_kaspersky:hover .si_kaspersky_ink > g {
         animation: si_kaspersky_check 280ms ease-in-out var(--si_kaspersky_delay);
@@ -46,6 +52,7 @@
     }
   </style>
   <rect width="24" height="24" fill="transparent"/>
+  <g class="si_kaspersky_wordmark">
   <g class="si_kaspersky_ink" style="--si_kaspersky_delay:520ms"><g>
     <path d="M1.45 10.26a.3.3 0 0 1 .6 0v2.66a.3.3 0 0 1-.6 0Z"/>
   </g></g>
@@ -81,5 +88,6 @@
         <g class="si_kaspersky_arm"><g><path d="M18.59 12 19.33 11.08"/></g></g>
       </g>
     </g></g>
+  </g>
   </g>
 </svg>
