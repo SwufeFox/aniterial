@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mural" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mural_write {
+        0% { stroke-dashoffset: var(--si_mural_length); opacity: 0 }
+        4% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_mural_arch {
+        0% { transform: scale(1.06,.79) }
+        29% { transform: scale(.96,1.12) }
+        54% { transform: scale(1.055,.9) }
+        73% { transform: scale(.984,1.045) }
+        89% { transform: scale(1.008,.986) }
+        100% { transform: none }
+      }
+      @keyframes si_mural_turn {
+        0% { transform: scaleY(.84) }
+        18% { transform: scaleY(1.35) }
+        36% { transform: scaleY(.9) }
+        48% { transform: scaleY(1.05) }
+        61% { transform: scaleY(1) }
+        72% { transform: scaleY(1.19) }
+        86% { transform: scaleY(.935) }
+        100% { transform: none }
+      }
+      .si_mural_left { --si_mural_start: 0ms; --si_mural_pivot: 9.6px 16.25px }
+      .si_mural_right { --si_mural_start: 320ms; --si_mural_pivot: 14.4px 16.25px }
+      .si_mural_bow, svg.si_mural:hover .si_mural_bow > g {
+        --si_mural_length: 28.4;
+        transform-origin: var(--si_mural_pivot);
+        animation: si_mural_write 250ms cubic-bezier(.31,.06,.64,1) var(--si_mural_start) backwards,
+                   si_mural_arch 460ms ease-in-out var(--si_mural_start) backwards;
+      }
+      .si_mural_bridge, svg.si_mural:hover .si_mural_bridge > g {
+        --si_mural_length: 7.8;
+        transform-origin: 12px 16.25px;
+        animation: si_mural_write 90ms linear 240ms backwards,
+                   si_mural_turn 560ms ease-in-out 240ms backwards;
+      }
+      svg.si_mural:hover .si_mural_bow, svg.si_mural:hover .si_mural_bridge {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#ff4b52" stroke-width="3.1" stroke-linecap="round">
+    <g class="si_mural_bridge" stroke="#dd1159">
+      <g><path stroke-dasharray="7.8 20" d="M9.6 16.25a2.4 2.4 0 0 0 4.8 0"/></g>
+    </g>
+    <g class="si_mural_bow si_mural_left">
+      <g><path stroke-dasharray="28.4 60" d="M3.1 18.65V8.55a3.25 3.25 0 0 1 6.5 0v7.7"/></g>
+    </g>
+    <g class="si_mural_bow si_mural_right">
+      <g><path stroke-dasharray="28.4 60" d="M14.4 16.25v-7.7a3.25 3.25 0 0 1 6.5 0v10.1"/></g>
+    </g>
+  </g>
+</svg>
