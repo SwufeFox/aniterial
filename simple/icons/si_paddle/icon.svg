@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_paddle" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_paddle_flex, .si_paddle_flexAgain { transform-origin: 10px 9.2px }
+      .si_paddle_spark, .si_paddle_sparkAgain { transform-origin: 6.2px 9.2px }
+      .si_paddle_flex, svg.si_paddle:hover .si_paddle_flexAgain {
+        animation: si_paddle_recoil 800ms ease-in-out;
+      }
+      .si_paddle_spark, svg.si_paddle:hover .si_paddle_sparkAgain {
+        animation: si_paddle_ricochet 800ms ease-in-out;
+      }
+      svg.si_paddle:hover .si_paddle_flex, svg.si_paddle:hover .si_paddle_spark {
+        transform: none !important;
+      }
+      @keyframes si_paddle_recoil {
+        0%, 92%, 100% { transform: translateX(0) scale(1) }
+        13% { transform: translateX(-.25px) scale(.96,1.035) }
+        34% { transform: translateX(.36px) scale(1.11,.89) }
+        53% { transform: translateX(-.2px) scale(.91,1.06) }
+        69% { transform: translateX(.1px) scale(1.04,.975) }
+        82% { transform: translateX(0) scale(.99,1.01) }
+      }
+      @keyframes si_paddle_ricochet {
+        0% { transform: translateX(0) scale(1) rotate(90deg) }
+        10% { transform: translateX(-.7px) scale(.85,.96) rotate(68deg) }
+        29% { transform: translateX(8.55px) scale(.48,.65) rotate(180deg) }
+        34% { transform: translateX(8.9px) scale(.36,.71) rotate(184deg) }
+        57% { transform: translateX(-1.5px) scale(1.13,.94) rotate(-14deg) }
+        73% { transform: translateX(.55px) scale(.89,.95) rotate(12deg) }
+        87% { transform: translateX(-.17px) scale(1.04,.99) rotate(-4deg) }
+        100% { transform: translateX(0) scale(1) rotate(0deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_paddle_flex">
+    <g class="si_paddle_flexAgain">
+      <path fill="#FFC51A" d="M7.6 1.6H13.55C18.02 1.6 21.25 4.83 21.25 9.2S18.02 16.8 13.55 16.8H10.05Q9.3 16.8 9.3 17.55V20.75A1.65 1.65 0 0 1 6 20.75V15.45Q6 13.85 7.6 13.85H13.5C16.22 13.85 18 11.94 18 9.2S16.22 4.55 13.5 4.55H7.6C5.47 4.55 5.47 1.6 7.6 1.6Z"/>
+      <g class="si_paddle_spark">
+        <g class="si_paddle_sparkAgain">
+          <path fill="#FF8916" d="M6.2 5.9C6.69 5.9 6.87 6.52 6.99 7.08C7.17 8 7.4 8.23 8.32 8.41C8.88 8.53 9.5 8.71 9.5 9.2S8.88 9.87 8.32 9.99C7.4 10.17 7.17 10.4 6.99 11.32C6.87 11.88 6.69 12.5 6.2 12.5S5.53 11.88 5.41 11.32C5.23 10.4 5 10.17 4.08 9.99C3.52 9.87 2.9 9.69 2.9 9.2S3.52 8.53 4.08 8.41C5 8.23 5.23 8 5.41 7.08C5.53 6.52 5.71 5.9 6.2 5.9Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
