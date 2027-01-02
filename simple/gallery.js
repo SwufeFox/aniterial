@@ -2118,5 +2118,6 @@ const simpleIcons = {
 "si_ocaml":{"title":"OCaml","slug":"ocaml","hex":"EC6813","source":"https://ocaml.org/logo","guidelines":"https://ocaml.org/logo","license":{"type":"Unlicense"},"group":2,"jelly":"Tag"},
 "si_oceanbase":{"title":"OceanBase","slug":"oceanbase","hex":"0181FD","source":"https://github.com/oceanbase/oceanbase/blob/9098aa6be373240e180ec628a886f39ad0047b7c/images/logo.svg","guidelines":"https://en.oceanbase.com/legal/service-agreement","group":5,"jelly":"Table"},
 "si_oclc":{"title":"OCLC","slug":"oclc","hex":"007DBA","source":"https://oclc.org","guidelines":"https://oclc.org/en/news/media-kit.html","group":5,"jelly":"Context"},
-"si_oclif":{"title":"oclif","slug":"oclif","hex":"000000","source":"https://github.com/oclif/oclif.github.io/blob/2356a96dbaf0d3791ec2ddce3b08ccd78408e0a0/website/static/img/oclif.svg","group":8,"jelly":"Terminal"}
+"si_oclif":{"title":"oclif","slug":"oclif","hex":"000000","source":"https://github.com/oclif/oclif.github.io/blob/2356a96dbaf0d3791ec2ddce3b08ccd78408e0a0/website/static/img/oclif.svg","group":8,"jelly":"Terminal"},
+"si_octanerender":{"title":"Octane Render","slug":"octanerender","hex":"000000","source":"https://render.otoy.com/forum/viewtopic.php?f=9&t=359","aliases":{"aka":["otoy"]},"group":8,"jelly":"Camera"}
 }
