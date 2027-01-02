@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openwrt" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="OpenWrt">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_openwrt_recoil {
+        0%,100% {transform:translateY(0) scale(1,1)}
+        16% {transform:translateY(1.1px) scale(1.11,.79)}
+        32% {transform:translateY(-.15px) scale(.965,1.065)}
+        52% {transform:translateY(.34px) scale(1.035,.945)}
+        73% {transform:translateY(-.06px) scale(.99,1.015)}
+      }
+      @keyframes si_openwrt_pulse {
+        0%,100% {transform:translateY(0) scale(1,1)}
+        14% {transform:translateY(2.25px) scale(1.42,.7)}
+        24% {transform:translateY(.6px) scale(.83,1.38)}
+        33% {transform:translateY(-.35px) scale(1.08,.95)}
+        49% {transform:translateY(.65px) scale(1.14,.9)}
+        68% {transform:translateY(-.12px) scale(.96,1.04)}
+        83% {transform:translateY(.13px) scale(1.03,.98)}
+      }
+      @keyframes si_openwrt_broadcast {
+        0% {opacity:0;transform:translateY(.78px) scale(.19,.28)}
+        22% {opacity:1}
+        38% {transform:translateY(var(--si_openwrt_lift)) scale(1.075,1.02)}
+        61% {transform:translateY(.1px) scale(.96,.96)}
+        80% {transform:translateY(-.05px) scale(1.014,1.01)}
+        100% {opacity:1;transform:translateY(0) scale(1,1)}
+      }
+      .si_openwrt_ring {--si_openwrt_play:si_openwrt_recoil 730ms ease-in-out}
+      .si_openwrt_dot {--si_openwrt_play:si_openwrt_pulse 670ms ease-in-out}
+      .si_openwrt_near {--si_openwrt_lift:-.33px;--si_openwrt_delay:115ms;--si_openwrt_y:10px}
+      .si_openwrt_mid {--si_openwrt_lift:-.48px;--si_openwrt_delay:225ms;--si_openwrt_y:6.3px}
+      .si_openwrt_far {--si_openwrt_lift:-.72px;--si_openwrt_delay:335ms;--si_openwrt_y:2.55px}
+      .si_openwrt_waves > .si_openwrt_part {--si_openwrt_play:si_openwrt_broadcast 465ms cubic-bezier(.22,.62,.34,1) var(--si_openwrt_delay) backwards}
+      .si_openwrt_part,.si_openwrt_part > g {transform-origin:12px var(--si_openwrt_y,14px)}
+      .si_openwrt_part,svg.si_openwrt:hover .si_openwrt_part > g {animation:var(--si_openwrt_play)}
+      svg.si_openwrt:hover .si_openwrt_part {transform:none!important;opacity:1!important}
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openwrt_part si_openwrt_ring">
+    <g>
+      <path d="M5.2 11.08A7.4 7.4 0 1 0 18.8 11.08" fill="none" stroke="#305FF5" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g class="si_openwrt_part si_openwrt_dot">
+    <g><circle cx="12" cy="14" r="1.5" fill="#305FF5"/></g>
+  </g>
+  <g class="si_openwrt_waves" fill="none" stroke="#00B5E2" stroke-width="2.05" stroke-linecap="round">
+    <g class="si_openwrt_part si_openwrt_near">
+      <g><path d="M9.57 10.82A4 4 0 0 1 14.43 10.82"/></g>
+    </g>
+    <g class="si_openwrt_part si_openwrt_mid">
+      <g><path d="M7.18 8A7.7 7.7 0 0 1 16.82 8"/></g>
+    </g>
+    <g class="si_openwrt_part si_openwrt_far">
+      <g><path d="M4.08 5.74A11.45 11.45 0 0 1 19.92 5.74"/></g>
+    </g>
+  </g>
+</svg>
