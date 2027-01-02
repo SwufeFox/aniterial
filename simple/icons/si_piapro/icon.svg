@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_piapro" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_piapro_pulse {
+        0%,100% { transform:scale(1) }
+        14% { transform:scale(1.07,.87) }
+        34% { transform:scale(.94,1.06) }
+        56% { transform:scale(1.075,.94) }
+        77% { transform:scale(.98,1.025) }
+      }
+      @keyframes si_piapro_sweep {
+        0% { stroke-dashoffset:8 }
+        62% { stroke-dashoffset:-27.2 }
+        78% { stroke-dashoffset:-24.8 }
+        91% { stroke-dashoffset:-26.35 }
+        100% { stroke-dashoffset:-26 }
+      }
+      @keyframes si_piapro_glint {
+        0%,42% { transform:scale(0,0) }
+        60% { transform:scale(1.18,1.1) }
+        73% { transform:scale(.85,.93) }
+        88% { transform:scale(1.05,1.03) }
+        100% { transform:scale(1,1) }
+      }
+      .si_piapro_body, .si_piapro_body > g { transform-origin:12px 12px }
+      .si_piapro_shine, .si_piapro_shine > g { transform-origin:7.75px 5.65px }
+      .si_piapro_body, svg.si_piapro:hover .si_piapro_body > g {
+        animation:si_piapro_pulse .75s ease-in-out
+      }
+      .si_piapro_band, svg.si_piapro:hover .si_piapro_band > g {
+        animation:si_piapro_sweep .8s cubic-bezier(.4,0,.35,1)
+      }
+      .si_piapro_shine, svg.si_piapro:hover .si_piapro_shine > g {
+        animation:si_piapro_glint .8s ease-in-out
+      }
+      svg.si_piapro:hover .si_piapro_body, svg.si_piapro:hover .si_piapro_shine {
+        transform:none !important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_piapro_body">
+    <g>
+      <path fill="#e6007b" d="M3.7 9.85A8.3 8.3 0 1 1 10.65 18.04Q10.05 17.94 10.05 17.29V13.76Q10.05 13.14 10.66 13.36A3.75 3.75 0 1 0 8.25 9.85V19.26Q8.25 19.81 7.79 20.11L4.74 22.12Q3.7 22.8 3.7 21.56Z"/>
+      <g class="si_piapro_band" fill="none" stroke="#ff70b8" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="11 68" stroke-dashoffset="-26">
+        <g>
+          <path d="M6 19.25V9.85A6 6 0 0 1 18 9.85A6 6 0 0 1 11.38 15.82"/>
+        </g>
+      </g>
+      <g class="si_piapro_shine">
+        <g>
+          <path d="M6.75 5.65H8.75" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

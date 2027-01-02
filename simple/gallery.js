@@ -2298,5 +2298,6 @@ const simpleIcons = {
 "si_pi":{"title":"Pi","slug":"pi","hex":"000000","source":"https://pi.dev/favicon.svg","group":8,"jelly":"Board"},
 "si_pinetwork":{"title":"Pi Network","slug":"pinetwork","hex":"F4AF47","source":"https://blockexplorer.minepi.com","group":2,"jelly":"Coin"},
 "si_pihole":{"title":"Pi-hole","slug":"pihole","hex":"96060C","source":"https://docs.pi-hole.net","guidelines":"https://pi-hole.net/trademark-rules-and-brand-guidelines/","group":1,"jelly":"Sprout"},
-"si_piaggiogroup":{"title":"Piaggio Group","slug":"piaggiogroup","hex":"000000","source":"https://www.piaggiogroup.com","guidelines":"https://www.piaggiogroup.com/en/archive/document/logo-guide","group":8,"jelly":"Sidebar"}
+"si_piaggiogroup":{"title":"Piaggio Group","slug":"piaggiogroup","hex":"000000","source":"https://www.piaggiogroup.com","guidelines":"https://www.piaggiogroup.com/en/archive/document/logo-guide","group":8,"jelly":"Sidebar"},
+"si_piapro":{"title":"Piapro","slug":"piapro","hex":"E4007B","source":"https://magicalmirai.com","group":7,"jelly":"Mic"}
 }
