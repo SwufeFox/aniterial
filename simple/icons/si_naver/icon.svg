@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_naver" width="128" height="128" viewBox="0 0 24 24" fill="#00AA60">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_naver_rise {
+        0% { transform: scale(1.05,.42) }
+        7% { transform: scale(1.16,.31) }
+        25% { transform: scale(.96,1.075) }
+        36% { transform: scale(1.04,.965) }
+        47% { transform: scale(.985,1.013) }
+        57%,100% { transform: none }
+      }
+      @keyframes si_naver_fold {
+        0%,21% { transform: scale(.22,.12); opacity: 0 }
+        25% { transform: scale(.33,.23); opacity: 1 }
+        36% { transform: scale(.73,.56) }
+        51% { transform: scale(1.025,1.04) }
+        62% { transform: scale(.985,.965) }
+        73% { transform: scale(1.006,1.014) }
+        84%,100% { transform: none }
+      }
+      @keyframes si_naver_finish {
+        0%,45% { transform: scale(.9,.12); opacity: 0 }
+        50% { transform: scale(1.17,.23); opacity: 1 }
+        55% { transform: scale(1.14,.18) }
+        72% { transform: scale(.95,1.046) }
+        83% { transform: scale(1.035,.955) }
+        92% { transform: scale(.99,1.015) }
+        100% { transform: none }
+      }
+      .si_naver_left { transform-origin: 5.05px 22.25px; --si_naver_action: si_naver_rise }
+      .si_naver_right { transform-origin: 18.95px 21.3px; --si_naver_action: si_naver_finish }
+      .si_naver_band { transform-origin: 1.75px 1.75px; --si_naver_action: si_naver_fold }
+      .si_naver_load, svg.si_naver:hover .si_naver_again {
+        animation: var(--si_naver_action) .8s cubic-bezier(.38,0,.28,1);
+      }
+      .si_naver_again { transform-origin: inherit }
+      svg.si_naver:hover .si_naver_load { transform: none !important; opacity: 1 !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_naver_load si_naver_left">
+    <g class="si_naver_again">
+      <path d="M1.75 3.36Q1.75 2.73 2.47 2.73H6.85Q8.35 2.73 8.35 4.23V20.75Q8.35 22.25 6.85 22.25H3.25Q1.75 22.25 1.75 20.75Z"/>
+    </g>
+  </g>
+  <g class="si_naver_load si_naver_right">
+    <g class="si_naver_again">
+      <path d="M22.25 20.64Q22.25 21.27 21.53 21.27H17.15Q15.65 21.27 15.65 19.77V3.25Q15.65 1.75 17.15 1.75H20.75Q22.25 1.75 22.25 3.25Z"/>
+    </g>
+  </g>
+  <g class="si_naver_load si_naver_band" fill="#03CC59">
+    <g class="si_naver_again">
+      <path d="M1.75 3.5V3.25Q1.75 1.75 3.25 1.75H7.05Q8 1.75 8.55 2.47L22.25 20.5V20.75Q22.25 22.25 20.75 22.25H16.95Q16 22.25 15.45 21.53Z"/>
+    </g>
+  </g>
+</svg>
