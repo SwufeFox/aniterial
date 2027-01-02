@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openhab" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_openhab_connect {
+      0% {stroke-dashoffset:56}
+      60%,100% {stroke-dashoffset:0}
+    }
+    @keyframes si_openhab_wake {
+      0% {transform:translate(4.4px,-2.6px) scale(.42,.37);fill:#ffb229}
+      25% {transform:translate(3.1px,-2px) scale(.62,.27);fill:#ff9820}
+      60% {transform:translate(0,0) scale(.98,1.18);fill:#ff591e}
+      76% {transform:translate(0,0) scale(1,.92);fill:#ff8311}
+      89% {transform:translate(0,0) scale(1,1.035)}
+      100% {transform:translate(0,0) scale(1,1);fill:#ff7014}
+    }
+    @keyframes si_openhab_spring {
+      0%,26% {transform:scale(.87,.87)}
+      47% {transform:scale(1.04,.92)}
+      66% {transform:scale(.984,1.06)}
+      83% {transform:scale(1.016,.982)}
+      100% {transform:scale(1,1)}
+    }
+    .si_openhab_frame,.si_openhab_frame_in {transform-origin:12px 12px}
+    .si_openhab_roof,.si_openhab_roof_in {transform-origin:5px 16.5px}
+    .si_openhab_ring_in {visibility:hidden}
+    @media (prefers-reduced-motion:no-preference) {
+      .si_openhab_frame,svg.si_openhab:hover .si_openhab_frame_in {animation:si_openhab_spring 740ms ease-in-out}
+      .si_openhab_roof,svg.si_openhab:hover .si_openhab_roof_in {animation:si_openhab_wake 800ms ease-in-out}
+      .si_openhab_ring,svg.si_openhab:hover .si_openhab_ring_in {animation:si_openhab_connect 800ms cubic-bezier(.4,0,.25,1)}
+      svg.si_openhab:hover .si_openhab_frame {transform:none!important}
+      svg.si_openhab:hover .si_openhab_roof {transform:none!important;fill:#ff7014!important}
+      svg.si_openhab:hover .si_openhab_ring {visibility:hidden}
+      svg.si_openhab:hover .si_openhab_ring_in {visibility:visible}
+    }
+  </style>
+  <defs>
+    <clipPath id="si_openhab_cut">
+      <path d="M1.68 13.94A10.5 10.5 0 1 1 5.14 19.95Q4.7 19.57 5.11 19.16L5.85 18.42Q6.22 18.05 6.65 18.54A8.45 8.45 0 1 0 3.61 13Q3.66 13.43 3.36 13.73L2.41 14.68Q1.85 15.24 1.68 13.94Z"/>
+    </clipPath>
+    <path id="si_openhab_circuit" d="M4.35 17.58A9.47 9.47 0 1 0 3.35 15.86"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openhab_frame">
+    <g class="si_openhab_frame_in">
+      <g clip-path="url(#si_openhab_cut)" fill="none" stroke="#209aff" stroke-width="3.3" stroke-linecap="round" stroke-dasharray="56 64">
+        <use href="#si_openhab_circuit" class="si_openhab_ring"/>
+        <use href="#si_openhab_circuit" class="si_openhab_ring_in"/>
+      </g>
+      <g class="si_openhab_roof" fill="#ff7014">
+        <g class="si_openhab_roof_in">
+          <path d="M2.84 16.21L11.16 7.89C11.62 7.43 12.38 7.43 12.84 7.89L18.28 13.33Q18.83 13.88 18.49 14.58L18.22 15.13Q17.82 15.84 17.18 15.2L12.45 10.47Q12 10.02 11.55 10.47L4.08 17.94Q3.59 18.43 3.21 17.86Q2.88 17.36 2.66 17.04Q2.47 16.58 2.84 16.21Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
