@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mtr" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_mtr_plate,.si_mtr_link{transform-origin:12px 12px}
+    .si_mtr_north{transform-origin:12px 10.3px}
+    .si_mtr_south{transform-origin:12px 13.7px}
+    @media (prefers-reduced-motion:no-preference){
+      .si_mtr_plate{--si_mtr_action:si_mtr_arrival}
+      .si_mtr_north,.si_mtr_south{--si_mtr_action:si_mtr_routes;stroke-dasharray:7 16}
+      .si_mtr_link{--si_mtr_action:si_mtr_transfer}
+      .si_mtr_auto,svg.si_mtr:hover .si_mtr_replay{
+        animation:var(--si_mtr_action) 800ms cubic-bezier(.4,0,.23,1)
+      }
+      svg.si_mtr:hover .si_mtr_auto{
+        transform:none!important;stroke-dashoffset:0!important;stroke:#fff!important
+      }
+      @keyframes si_mtr_arrival{
+        0%{transform:scale(.91,1.04)}
+        18%{transform:scale(.965,1.07)}
+        39%{transform:scale(1.07,.875)}
+        59%{transform:scale(.958,1.068)}
+        77%{transform:scale(1.018,.978)}
+        94%,100%{transform:none}
+      }
+      @keyframes si_mtr_routes{
+        0%{stroke-dashoffset:6.6;transform:scale(.84,1.16)}
+        36%{stroke-dashoffset:0;transform:scale(1.1,.76)}
+        57%{transform:scale(.93,1.15)}
+        73%{transform:scale(1.038,.935)}
+        87%{transform:scale(.986,1.025)}
+        100%{transform:none;stroke-dashoffset:0}
+      }
+      @keyframes si_mtr_transfer{
+        0%,18%{transform:scale(.94,.17);stroke:#329cff}
+        36%{transform:scale(1.22,.52);stroke:#fff}
+        53%{transform:scale(.94,1.155)}
+        70%{transform:scale(1.06,.91)}
+        86%{transform:scale(.985,1.035)}
+        100%{transform:none;stroke:#fff}
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_mtr_oval">
+      <ellipse cx="12" cy="12" rx="10.5" ry="8.85"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mtr_plate si_mtr_auto">
+    <g class="si_mtr_plate si_mtr_replay">
+      <g clip-path="url(#si_mtr_oval)" stroke="none">
+        <path fill="#a81039" d="M0 2H24V22H0Z"/>
+        <path fill="#d50c41" d="M0 2H24V13C20.4 13.5 19.4 17 14.7 18.55C9.9 20.13 4.4 19.15 0 16Z"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-width="1.95" stroke-linecap="round">
+        <g class="si_mtr_north si_mtr_auto">
+          <g class="si_mtr_north si_mtr_replay">
+            <path d="M7.65 7.45C7.9 9.23 9.68 10.3 12 10.3M16.35 7.45C16.1 9.23 14.32 10.3 12 10.3"/>
+          </g>
+        </g>
+        <g class="si_mtr_south si_mtr_auto">
+          <g class="si_mtr_south si_mtr_replay">
+            <path d="M7.65 16.55C7.9 14.77 9.68 13.7 12 13.7M16.35 16.55C16.1 14.77 14.32 13.7 12 13.7"/>
+          </g>
+        </g>
+        <g class="si_mtr_link si_mtr_auto">
+          <g class="si_mtr_link si_mtr_replay">
+            <path d="M12 6.95V17.05"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
