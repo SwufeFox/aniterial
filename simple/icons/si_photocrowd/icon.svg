@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_photocrowd">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_photocrowd_play,
+      svg.si_photocrowd:hover .si_photocrowd_play > g {
+        transform-origin: 12px 12px;
+        animation: var(--si_photocrowd_motion) .8s cubic-bezier(.4,0,.32,1);
+      }
+      svg.si_photocrowd:hover .si_photocrowd_play { transform: none !important }
+      @keyframes si_photocrowd_press {
+        0%,94%,100% { transform: scale(1,1) }
+        14% { transform: scale(1.04,.92) }
+        37% { transform: scale(.98,1.045) }
+        59% { transform: scale(1.019,.975) }
+        78% { transform: scale(.994,1.009) }
+      }
+      @keyframes si_photocrowd_sweep {
+        0%,100% { transform: translateY(0) }
+        18% { transform: translateY(-.65px) }
+        43% { transform: translateY(1.35px) }
+        66% { transform: translateY(-.48px) }
+        84% { transform: translateY(.17px) }
+      }
+      @keyframes si_photocrowd_focus {
+        0%,93%,100% { transform: scale(1) }
+        11% { transform: scale(.9) }
+        35% { transform: scale(1.52) }
+        55% { transform: scale(.94) }
+        73% { transform: scale(1.08) }
+      }
+      @keyframes si_photocrowd_inner {
+        0%,96%,100% { transform: rotate(0deg) scale(1) }
+        14% { transform: rotate(6deg) scale(.95) }
+        39% { transform: rotate(-33deg) scale(1.19) }
+        62% { transform: rotate(7deg) scale(.965) }
+        80% { transform: rotate(-2deg) scale(1.025) }
+      }
+      @keyframes si_photocrowd_outer {
+        0%,100% { transform: rotate(0deg) scale(1) }
+        16% { transform: rotate(-5deg) scale(.966) }
+        43% { transform: rotate(19deg) scale(1.17) }
+        66% { transform: rotate(-4deg) scale(.975) }
+        84% { transform: rotate(1.2deg) scale(1.018) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_photocrowd_tile">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.55"/>
+    </clipPath>
+  </defs>
+  <g class="si_photocrowd_play" style="--si_photocrowd_motion:si_photocrowd_press">
+    <g>
+      <g clip-path="url(#si_photocrowd_tile)">
+        <path fill="#32A944" d="M0 0H24V24H0Z"/>
+        <g class="si_photocrowd_play" style="--si_photocrowd_motion:si_photocrowd_sweep">
+          <g>
+            <path fill="#79E967" d="M1 23C13 22.2 21.3 19.9 22.7 12.2H24V26H1Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#fff">
+    <g class="si_photocrowd_play" style="--si_photocrowd_motion:si_photocrowd_focus">
+      <g>
+        <circle cx="12" cy="12" r=".88"/>
+      </g>
+    </g>
+    <g class="si_photocrowd_play" style="--si_photocrowd_motion:si_photocrowd_inner">
+      <g>
+        <circle cx="11.23" cy="8.83" r=".88"/>
+        <circle cx="14.4" cy="9.6" r=".88"/>
+        <circle cx="15.17" cy="12.77" r=".88"/>
+        <circle cx="12.77" cy="15.17" r=".88"/>
+        <circle cx="9.6" cy="14.4" r=".88"/>
+        <circle cx="8.83" cy="11.23" r=".88"/>
+      </g>
+    </g>
+    <g class="si_photocrowd_play" style="--si_photocrowd_motion:si_photocrowd_outer">
+      <g>
+        <circle cx="12" cy="5.45" r=".88"/>
+        <circle cx="15.27" cy="6.32" r=".88"/>
+        <circle cx="17.68" cy="8.73" r=".88"/>
+        <circle cx="18.55" cy="12" r=".88"/>
+        <circle cx="17.68" cy="15.27" r=".88"/>
+        <circle cx="15.27" cy="17.68" r=".88"/>
+        <circle cx="12" cy="18.55" r=".88"/>
+        <circle cx="8.73" cy="17.68" r=".88"/>
+        <circle cx="6.32" cy="15.27" r=".88"/>
+        <circle cx="5.45" cy="12" r=".88"/>
+        <circle cx="6.32" cy="8.73" r=".88"/>
+        <circle cx="8.73" cy="6.32" r=".88"/>
+      </g>
+    </g>
+  </g>
+</svg>

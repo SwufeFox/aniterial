@@ -2288,5 +2288,6 @@ const simpleIcons = {
 "si_phoenixframework":{"title":"Phoenix Framework","slug":"phoenixframework","hex":"FD4F00","source":"https://github.com/phoenixframework/phoenix/blob/e9f1975d5aa15bee22bab6a4acae8f543886b17a/installer/templates/phx_assets/logo.svg","group":2,"jelly":"Flame"},
 "si_phonepe":{"title":"PhonePe","slug":"phonepe","hex":"5F259F","source":"https://www.phonepe.com/press/","group":6,"jelly":"Wallet"},
 "si_phosphoricons":{"title":"Phosphor Icons","slug":"phosphoricons","hex":"3C402B","source":"https://phosphoricons.com","license":{"type":"MIT"},"group":4,"jelly":"Model"},
-"si_photobucket":{"title":"Photobucket","slug":"photobucket","hex":"1C47CB","source":"https://photobucket.com","group":5,"jelly":"Camera"}
+"si_photobucket":{"title":"Photobucket","slug":"photobucket","hex":"1C47CB","source":"https://photobucket.com","group":5,"jelly":"Camera"},
+"si_photocrowd":{"title":"Photocrowd","slug":"photocrowd","hex":"3DAD4B","source":"https://www.photocrowd.com","group":4,"jelly":"Group"}
 }
