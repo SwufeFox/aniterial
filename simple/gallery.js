@@ -2331,5 +2331,6 @@ const simpleIcons = {
 "si_plangrid":{"title":"PlanGrid","slug":"plangrid","hex":"0085DE","source":"https://app.plangrid.com","group":5,"jelly":"Board"},
 "si_platformdotsh":{"title":"Platform.sh","slug":"platformdotsh","hex":"1A182A","source":"https://platform.sh/logos/","group":5,"jelly":"Sort"},
 "si_platformio":{"title":"PlatformIO","slug":"platformio","hex":"F5822A","source":"https://piolabs.com","guidelines":"https://piolabs.com/legal/trademarks.html#use-of-logos","group":2,"jelly":"Memory"},
-"si_platzi":{"title":"Platzi","slug":"platzi","hex":"98CA3F","source":"https://github.com/PlatziDev/oss/blob/932bd83d43e061e1c38fbc116db31aa6d0145be6/static/logo.svg","group":4,"jelly":"Link"}
+"si_platzi":{"title":"Platzi","slug":"platzi","hex":"98CA3F","source":"https://github.com/PlatziDev/oss/blob/932bd83d43e061e1c38fbc116db31aa6d0145be6/static/logo.svg","group":4,"jelly":"Link"},
+"si_plausibleanalytics":{"title":"Plausible Analytics","slug":"plausibleanalytics","hex":"5850EC","source":"https://github.com/plausible/docs/blob/be5c935484e075f1e0caf3c9b3351ddd62348139/static/img/logo.svg","group":5,"jelly":"Activity"}
 }
