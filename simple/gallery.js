@@ -1998,5 +1998,6 @@ const simpleIcons = {
 "si_myshows":{"title":"MyShows","slug":"myshows","hex":"CC0000","source":"https://myshows.me","group":1,"jelly":"Monitor"},
 "si_myspace":{"title":"Myspace","slug":"myspace","hex":"030303","source":"https://myspace.com","group":8,"jelly":"Users"},
 "si_n26":{"title":"N26","slug":"n26","hex":"48AC98","source":"https://n26.com","group":4,"jelly":"Plan"},
-"si_n8n":{"title":"n8n","slug":"n8n","hex":"FF91AC","source":"https://guidelines.n8n.design/logo","guidelines":"https://guidelines.n8n.design","group":1,"jelly":"Voice"}
+"si_n8n":{"title":"n8n","slug":"n8n","hex":"FF91AC","source":"https://guidelines.n8n.design/logo","guidelines":"https://guidelines.n8n.design","group":1,"jelly":"Voice"},
+"si_namebase":{"title":"Namebase","slug":"namebase","hex":"0068FF","source":"https://www.namebase.io","group":5,"jelly":"Home"}
 }
