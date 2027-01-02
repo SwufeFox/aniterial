@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_picxy" fill="#FF406A">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_picxy_pin { --si_picxy_action:si_picxy_drop; transform-origin:3.5px 14.5px }
+      .si_picxy_lens { --si_picxy_action:si_picxy_snap; transform-origin:3.5px 10px }
+      .si_picxy_ring { --si_picxy_action:si_picxy_land; transform-origin:2.95px 15.8px }
+      .si_picxy_dot { --si_picxy_action:si_picxy_hop; transform-origin:7.5px 8.08px }
+      .si_picxy_play, svg.si_picxy:hover .si_picxy_play > g {
+        animation:var(--si_picxy_action) .8s ease-in-out
+      }
+      svg.si_picxy:hover .si_picxy_play { transform:none !important; opacity:1 !important }
+      svg.si_picxy:hover .si_picxy_play > g { transform-origin:inherit }
+      svg.si_picxy:hover .si_picxy_ring > g { opacity:0 }
+      @keyframes si_picxy_drop {
+        0%, 91%, 100% { transform:translateY(0) rotate(0deg) scale(1) }
+        9% { transform:translateY(0) rotate(0deg) scale(1.07,.84); animation-timing-function:ease-out }
+        25% { transform:translateY(-3.35px) rotate(-3deg) scale(.96,1.07); animation-timing-function:ease-in }
+        40% { transform:translateY(.15px) rotate(0deg) scale(.9,1.14); animation-timing-function:ease-out }
+        46% { transform:translateY(.22px) rotate(0deg) scale(1.1,.76) }
+        61% { transform:translateY(-.76px) rotate(1deg) scale(.97,1.05); animation-timing-function:ease-in }
+        73% { transform:translateY(0) rotate(0deg) scale(1.04,.95) }
+        82% { transform:translateY(-.1px) rotate(0deg) scale(.99,1.015) }
+      }
+      @keyframes si_picxy_snap {
+        0%, 12%, 73%, 100% { transform:scale(1) }
+        29% { transform:scale(1.07) }
+        40%, 45% { transform:scale(1,.035) }
+        56% { transform:scale(1.04,1.14) }
+        65% { transform:scale(1,.94) }
+      }
+      @keyframes si_picxy_land {
+        0%, 40% { transform:scale(.24); opacity:0 }
+        48% { transform:scale(.68,.83); opacity:1 }
+        79%, 100% { transform:scale(1.02,1.2); opacity:0 }
+      }
+      @keyframes si_picxy_hop {
+        0%, 43%, 100% { transform:translate(0,0) scale(1) }
+        49% { transform:translate(0,.24px) scale(1.15,.76); animation-timing-function:ease-out }
+        65% { transform:translate(.32px,-2.35px) scale(.95,1.08); animation-timing-function:ease-in }
+        80% { transform:translate(0,.19px) scale(1.16,.79) }
+        90% { transform:translate(0,-.32px) scale(.94,1.09) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_picxy_play si_picxy_ring" opacity="0">
+    <g>
+      <ellipse cx="2.95" cy="15.8" rx="1.96" ry=".65" fill="none" stroke="#FF406A" stroke-width=".5"/>
+    </g>
+  </g>
+  <g class="si_picxy_play si_picxy_pin">
+    <g>
+      <path d="M1.04 13.88V8.81C1.04 7.98 1.58 7.53 2.4 7.53H3.48C4.92 7.53 5.96 8.6 5.96 10C5.96 11.48 4.9 12.49 3.47 12.49H2.33V13.88C2.33 14.73 1.04 14.73 1.04 13.88Z"/>
+      <g class="si_picxy_play si_picxy_lens">
+        <g>
+          <circle cx="3.5" cy="10" r="1.44" fill="white"/>
+          <circle cx="3.5" cy="10" r=".63"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_picxy_play si_picxy_dot">
+    <g>
+      <circle cx="7.5" cy="8.08" r=".73"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#525AED" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.33 10.23H7.5V13.92"/>
+    <path d="M12.08 10.54C11.1 9.74 9.54 10.41 9.54 12.03C9.54 13.68 11.05 14.48 12.18 13.54"/>
+    <path d="M13.98 10.22L16.71 13.92M16.68 10.22L13.95 13.92"/>
+    <path d="M18.62 10.22L20.42 14.02M22.31 10.22L20.29 14.91Q19.63 16.49 18.22 15.98"/>
+  </g>
+</svg>
