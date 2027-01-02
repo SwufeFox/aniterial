@@ -2051,5 +2051,6 @@ const simpleIcons = {
 "si_nextbilliondotai":{"title":"NextBillion.ai","slug":"nextbilliondotai","hex":"8D5A9E","source":"https://nextbillion.ai","group":6,"jelly":"Workflow"},
 "si_nextcloud":{"title":"Nextcloud","slug":"nextcloud","hex":"0082C9","source":"https://nextcloud.com/press/","guidelines":"https://nextcloud.com/trademarks/","group":5,"jelly":"Link"},
 "si_nextdns":{"title":"NextDNS","slug":"nextdns","hex":"007BFF","source":"https://github.com/simple-icons/simple-icons/pull/9150#issuecomment-1856317201","group":5,"jelly":"Approval"},
-"si_nextdoor":{"title":"Nextdoor","slug":"nextdoor","hex":"8ED500","source":"https://about.nextdoor.com/us-media/","group":4,"jelly":"Home"}
+"si_nextdoor":{"title":"Nextdoor","slug":"nextdoor","hex":"8ED500","source":"https://about.nextdoor.com/us-media/","group":4,"jelly":"Home"},
+"si_nextflow":{"title":"Nextflow","slug":"nextflow","hex":"0DC09D","source":"https://github.com/seqeralabs/logos/blob/a8d4906b8fa7359541e520882f93a4bf029af44c/nextflow/nextflow_icon_color.svg","group":5,"jelly":"Repost"}
 }
