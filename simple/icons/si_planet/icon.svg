@@ -1,0 +1,54 @@
+<svg class="si_planet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_planet g { transform-origin: 12px 12px }
+      .si_planet_ring, svg.si_planet:hover .si_planet_ring > g {
+        animation: si_planet_flex 740ms ease-in-out;
+      }
+      .si_planet_glint, svg.si_planet:hover .si_planet_glint > g {
+        animation: si_planet_orbit 760ms ease-in-out;
+      }
+      .si_planet_letter, svg.si_planet:hover .si_planet_letter > g {
+        animation: si_planet_drift 800ms ease-in-out;
+      }
+      svg.si_planet:hover .si_planet_auto { transform: none !important }
+      @keyframes si_planet_flex {
+        0%, 100% { transform: scale(1) }
+        15% { transform: scale(.96,1.03) }
+        36% { transform: scale(1.05,.98) }
+        57% { transform: scale(1.01,1.055) }
+        78% { transform: scale(1.02,.985) }
+      }
+      @keyframes si_planet_orbit {
+        0% { transform: rotate(0deg) }
+        12% { transform: rotate(-16deg); animation-timing-function: cubic-bezier(.38,0,.34,1) }
+        82% { transform: rotate(371deg) }
+        100% { transform: rotate(360deg) }
+      }
+      @keyframes si_planet_drift {
+        0%, 7%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        22% { transform: translate(-.55px,-.34px) rotate(-11deg) scale(.91,1.04) }
+        34% { transform: translate(.7px,-.62px) rotate(8deg) scale(1.07,.94) }
+        50% { transform: translate(.5px,.83px) rotate(15deg) scale(1.07,.91) }
+        66% { transform: translate(-.58px,.04px) rotate(-7deg) scale(.96,1.025) }
+        83% { transform: translate(.13px,-.14px) rotate(3deg) scale(1.02,.98) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_planet_ring si_planet_auto" fill="none">
+    <g>
+      <circle cx="12" cy="12" r="9.6" stroke="#13AAE1" stroke-width="1.7"/>
+      <g class="si_planet_glint si_planet_auto">
+        <g>
+          <path d="M3 9.02A9.48 9.48 0 0 1 10.35 2.665" stroke="#84E8FA" stroke-width="1.25" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_planet_letter si_planet_auto">
+    <g>
+      <path fill="#009DAB" fill-rule="evenodd" d="M8 7.55Q8 6.68 8.75 6.8C9.38 6.9 9.81 7.3 9.94 7.94C10.65 7.17 11.63 6.75 12.81 6.75C15.32 6.75 17.25 8.73 17.25 11.25C17.25 13.79 15.32 15.77 12.81 15.77C11.65 15.77 10.72 15.38 10 14.61V17.4Q10 18.1 9.36 18.03C8.55 17.96 8 17.36 8 16.57ZM10 11.25C10 12.76 11.14 13.9 12.64 13.9C14.14 13.9 15.26 12.76 15.26 11.25C15.26 9.75 14.14 8.61 12.64 8.61C11.14 8.61 10 9.75 10 11.25Z"/>
+    </g>
+  </g>
+</svg>
