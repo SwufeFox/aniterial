@@ -2134,5 +2134,6 @@ const simpleIcons = {
 "si_okcupid":{"title":"okcupid","slug":"okcupid","hex":"0500BE","source":"https://okcupid.com/press","group":5,"jelly":"Like"},
 "si_okta":{"title":"Okta","slug":"okta","hex":"007DC1","source":"https://www.okta.com/press-room/media-assets/","guidelines":"https://www.okta.com/terms-of-use-for-okta-content/","group":5,"jelly":"Location"},
 "si_okx":{"title":"OKX","slug":"okx","hex":"000000","source":"https://commons.wikimedia.org/wiki/File:OKX_logo.svg","group":8,"jelly":"Board"},
-"si_ollama":{"title":"Ollama","slug":"ollama","hex":"000000","source":"https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922","group":8,"jelly":"Voice"}
+"si_ollama":{"title":"Ollama","slug":"ollama","hex":"000000","source":"https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922","group":8,"jelly":"Voice"},
+"si_omadacloud":{"title":"Omada Cloud","slug":"omadacloud","hex":"10C1D0","source":"https://omada.tplinkcloud.com","group":5,"jelly":"Cloud"}
 }
