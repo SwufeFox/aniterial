@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_niconico" width="128" height="128" viewBox="0 0 24 24" fill="#345AD0">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_niconico_set {
+        transform-origin: 12px 22.5px;
+        --si_niconico_motion: si_niconico_switch;
+      }
+      .si_niconico_left, .si_niconico_right { transform-origin: 12px 6.85px }
+      .si_niconico_left { --si_niconico_motion: si_niconico_tune_left }
+      .si_niconico_right { --si_niconico_motion: si_niconico_tune_right }
+      .si_niconico_glass {
+        transform-origin: 12px 13.5px;
+        --si_niconico_motion: si_niconico_power;
+      }
+      .si_niconico_start, svg.si_niconico:hover .si_niconico_replay {
+        animation: var(--si_niconico_motion) .8s cubic-bezier(.36,0,.23,1);
+      }
+      svg.si_niconico:hover .si_niconico_start { transform: none !important }
+      svg.si_niconico:hover .si_niconico_glass.si_niconico_start { fill: #3298F7 !important }
+      @keyframes si_niconico_switch {
+        0%, 90%, 100% { transform: scale(1) }
+        19% { transform: scale(1.075,.89) }
+        41% { transform: scale(.965,1.035) }
+        57% { transform: scale(1.025,.973) }
+        74% { transform: scale(.992,1.009) }
+      }
+      @keyframes si_niconico_power {
+        0%, 5% { transform: scale(.085,.14); fill: #BDEFFF }
+        20% { transform: scale(.96,.125); fill: #BDEFFF }
+        42% { transform: scale(1.035,1.095); fill: #52BBFF }
+        56% { transform: scale(.985,.945); fill: #298DEA }
+        71% { transform: scale(1.005,1.015); fill: #369FFE }
+        85%, 100% { transform: scale(1); fill: #3298F7 }
+      }
+      @keyframes si_niconico_tune_left {
+        0%, 7%, 97%, 100% { transform: rotate(0deg) }
+        22% { transform: rotate(14deg) }
+        43% { transform: rotate(-19deg) }
+        59% { transform: rotate(8deg) }
+        74% { transform: rotate(-4deg) }
+        86% { transform: rotate(1.5deg) }
+      }
+      @keyframes si_niconico_tune_right {
+        0%, 10%, 100% { transform: rotate(0deg) }
+        25% { transform: rotate(-13deg) }
+        47% { transform: rotate(17deg) }
+        63% { transform: rotate(-7deg) }
+        78% { transform: rotate(3deg) }
+        90% { transform: rotate(-1.25deg) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_niconico_set si_niconico_start">
+    <g class="si_niconico_set si_niconico_replay">
+      <g stroke="#345AD0" stroke-width="1.7" stroke-linecap="round">
+        <g class="si_niconico_left si_niconico_start">
+          <g class="si_niconico_left si_niconico_replay">
+            <path d="M7.35 2.35 12.7 7.53"/>
+          </g>
+        </g>
+        <g class="si_niconico_right si_niconico_start">
+          <g class="si_niconico_right si_niconico_replay">
+            <path d="M16.65 2.35 11.3 7.53"/>
+          </g>
+        </g>
+      </g>
+      <path d="M5.5 20h3.6l-1.34 2.23a.54.54 0 0 1-.92 0Z"/>
+      <path d="M14.9 20h3.6l-1.34 2.23a.54.54 0 0 1-.92 0Z"/>
+      <rect x="2" y="6.5" width="20" height="14" rx="2.75"/>
+      <g class="si_niconico_glass si_niconico_start" fill="#3298F7">
+        <g class="si_niconico_glass si_niconico_replay">
+          <rect x="4" y="8.5" width="16" height="10" rx="1.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
