@@ -2214,5 +2214,6 @@ const simpleIcons = {
 "si_outline":{"title":"Outline","slug":"outline","hex":"000000","source":"https://www.getoutline.com","group":8,"jelly":"Copy"},
 "si_overcast":{"title":"Overcast","slug":"overcast","hex":"FC7E0F","source":"https://overcast.fm","group":2,"jelly":"Mic"},
 "si_overleaf":{"title":"Overleaf","slug":"overleaf","hex":"47A141","source":"https://www.overleaf.com/for/press/media-resources","group":4,"jelly":"Sprout"},
-"si_ovh":{"title":"OVH","slug":"ovh","hex":"123F6D","source":"https://www.ovh.com/ca/en/newsroom/","group":5,"jelly":"Chevron"}
+"si_ovh":{"title":"OVH","slug":"ovh","hex":"123F6D","source":"https://www.ovh.com/ca/en/newsroom/","group":5,"jelly":"Chevron"},
+"si_owasp":{"title":"OWASP","slug":"owasp","hex":"000000","source":"https://github.com/OWASP/www-event-2020-07-virtual/blob/eefbef6c1afdd1dee2af11e7f44ad005b25ad48c/assets/images/logo.svg","group":8,"jelly":"Approval"}
 }
