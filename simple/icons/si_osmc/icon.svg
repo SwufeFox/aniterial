@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_osmc" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_osmc g { transform-origin: 12px 12px }
+      .si_osmc_ring, svg.si_osmc:hover .si_osmc_ring > g { animation: si_osmc_bounce 760ms ease-in-out }
+      .si_osmc_leg, svg.si_osmc:hover .si_osmc_leg > g { animation: si_osmc_join 800ms ease-in-out }
+      .si_osmc_play, svg.si_osmc:hover .si_osmc_play > g { animation: si_osmc_close 800ms ease-in-out }
+      svg.si_osmc:hover > g { transform: none !important; stroke-dashoffset: 0 !important }
+      @keyframes si_osmc_bounce {
+        0%, 46%, 100% { transform: scale(1) }
+        14% { transform: scale(1.035,.89) }
+        31% { transform: scale(.977,1.055) }
+        62% { transform: scale(.965,1.02) }
+        76% { transform: scale(1.064,.978) }
+        90% { transform: scale(.987,1.012) }
+      }
+      @keyframes si_osmc_join {
+        0% { transform: translateX(-2.1px) scale(1,1); stroke-dashoffset: 6.6 }
+        13% { transform: translateX(-2.35px) scale(1.12,.76) }
+        29% { transform: translateX(0) scale(1.085,.96); stroke-dashoffset: 6.6 }
+        49% { transform: translateX(0) scale(1,1); stroke-dashoffset: 0 }
+        65% { transform: scale(.89,1.05) }
+        80% { transform: scale(1.09,.95) }
+        91% { transform: scale(.975,1.015) }
+        100% { transform: scale(1); stroke-dashoffset: 0 }
+      }
+      @keyframes si_osmc_close {
+        0% { transform: translateX(2.1px) scale(1,1); stroke-dashoffset: 12.6 }
+        13% { transform: translateX(2.35px) scale(1.12,.76) }
+        29% { transform: translateX(0) scale(1.085,.96); stroke-dashoffset: 12.6 }
+        49% { transform: translateX(0) scale(1,1); stroke-dashoffset: 6.66 }
+        65% { transform: scale(.89,1.05); stroke-dashoffset: 0 }
+        74% { transform: scale(1.12,.925) }
+        87% { transform: scale(.973,1.023) }
+        100% { transform: scale(1); stroke-dashoffset: 0 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_osmc_ring">
+    <g><circle cx="12" cy="12" r="9.55" stroke="#329BFA" stroke-width="1.9"/></g>
+  </g>
+  <g class="si_osmc_leg">
+    <g><path d="M16.2 16.2V7.8L12 12" stroke="#2068F5" stroke-width="1.9" stroke-dasharray="15 24"/></g>
+  </g>
+  <g class="si_osmc_play">
+    <g><path d="M7.8 7.8V16.2L12 12Z" stroke="#329BFA" stroke-width="1.9" stroke-dasharray="21 28"/></g>
+  </g>
+</svg>
