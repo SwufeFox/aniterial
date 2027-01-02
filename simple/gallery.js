@@ -2270,5 +2270,6 @@ const simpleIcons = {
 "si_peertube":{"title":"PeerTube","slug":"peertube","hex":"F1680D","source":"https://joinpeertube.org","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Play"},
 "si_pegasusairlines":{"title":"Pegasus Airlines","slug":"pegasusairlines","hex":"FDC43E","source":"https://www.flypgs.com/en/about-pegasus/flypgscom-magazine","group":3,"jelly":"Share"},
 "si_pelican":{"title":"Pelican","slug":"pelican","hex":"14A0C4","source":"https://blog.getpelican.com/pages/gratitude.html","license":{"type":"CC-BY-4.0"},"group":5,"jelly":"Share"},
-"si_peloton":{"title":"Peloton","slug":"peloton","hex":"181A1D","source":"https://press.onepeloton.com/#logos","group":8,"jelly":"Activity"}
+"si_peloton":{"title":"Peloton","slug":"peloton","hex":"181A1D","source":"https://press.onepeloton.com/#logos","group":8,"jelly":"Activity"},
+"si_penny":{"title":"Penny","slug":"penny","hex":"CD1414","source":"https://www.penny.de","group":1,"jelly":"Stop"}
 }
