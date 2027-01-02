@@ -2259,5 +2259,6 @@ const simpleIcons = {
 "si_payhip":{"title":"Payhip","slug":"payhip","hex":"5C6AC4","source":"https://payhip.com","group":5,"jelly":"Tag"},
 "si_payloadcms":{"title":"Payload CMS","slug":"payloadcms","hex":"000000","source":"https://payloadcms.com","group":8,"jelly":"Gem"},
 "si_payoneer":{"title":"Payoneer","slug":"payoneer","hex":"FF4800","source":"https://www.payoneer.com","group":2,"jelly":"Check"},
-"si_paysafe":{"title":"Paysafe","slug":"paysafe","hex":"5A28FF","source":"https://brand.paysafe.com","guidelines":"https://brand.paysafe.com","aliases":{"dup":[{"title":"PaysafeCard","hex":"0036C2","guidelines":"https://brand.paysafe.com/paysafecard"}]},"group":5,"jelly":"Play"}
+"si_paysafe":{"title":"Paysafe","slug":"paysafe","hex":"5A28FF","source":"https://brand.paysafe.com","guidelines":"https://brand.paysafe.com","aliases":{"dup":[{"title":"PaysafeCard","hex":"0036C2","guidelines":"https://brand.paysafe.com/paysafecard"}]},"group":5,"jelly":"Play"},
+"si_paytm":{"title":"Paytm","slug":"paytm","hex":"20336B","source":"https://paytm.com","group":5,"jelly":"Wallet"}
 }
