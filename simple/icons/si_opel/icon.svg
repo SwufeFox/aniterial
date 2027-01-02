@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="si_opel" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_opel .si_opel_move, .si_opel .si_opel_move > g { transform-origin:12px 12px }
+      .si_opel .si_opel_move, svg.si_opel:hover .si_opel_move > g {
+        animation:var(--si_opel_motion) .8s cubic-bezier(.36,0,.28,1)
+      }
+      svg.si_opel:hover .si_opel_move { transform:none !important }
+      .si_opel .si_opel_charge, svg.si_opel:hover .si_opel_charge > g {
+        animation:si_opel_charge .8s linear
+      }
+      @keyframes si_opel_left {
+        0%,100% { transform:scale(1) }
+        15% { transform:scale(.48,1.15) }
+        26% { transform:scale(1.067,.9) }
+        38% { transform:scale(.88,1.03) }
+        53% { transform:scale(1.032,.97) }
+        68% { transform:scale(.988,1.01) }
+        84% { transform:scale(1) }
+      }
+      @keyframes si_opel_right {
+        0%,100% { transform:scale(1) }
+        21% { transform:scale(.5,1.15) }
+        33% { transform:scale(1.067,.9) }
+        46% { transform:scale(.87,1.05) }
+        61% { transform:scale(1.032,.97) }
+        76% { transform:scale(.985,1.01) }
+        91% { transform:scale(1) }
+      }
+      @keyframes si_opel_field {
+        0%,100% { transform:scale(1) }
+        16% { transform:scale(.9,1.16) }
+        30% { transform:scale(1.12,1.04) }
+        44% { transform:scale(1,1.26) }
+        63% { transform:scale(1.052,1) }
+        80% { transform:scale(.994,1.045) }
+      }
+      @keyframes si_opel_charge {
+        0%,28% { stroke-dashoffset:5.5 }
+        88%,100% { stroke-dashoffset:-19 }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_opel_arcs" d="M7 7.5A6.73 6.73 0 0 1 18.53 10.36M17 16.5A6.73 6.73 0 0 1 5.47 13.64"/>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_opel_move" style="--si_opel_motion:si_opel_field" fill="none" stroke-width="1.8" stroke-linecap="round">
+    <g>
+      <use xlink:href="#si_opel_arcs" stroke="#5360F5"/>
+      <g class="si_opel_charge" stroke="#20C4EC" stroke-dasharray="4 25" stroke-dashoffset="5.5">
+        <g><use xlink:href="#si_opel_arcs"/></g>
+      </g>
+    </g>
+  </g>
+  <g class="si_opel_move" style="--si_opel_motion:si_opel_right">
+    <g>
+      <path fill="#FF8717" d="M10.64 11.68Q10.88 11.52 11.22 11.58L13.65 12.05L22.04 13.01C22.51 13.06 22.62 13.59 22.23 13.81L21.94 13.98Q21.65 14.16 21.25 14.16H8.37C7.9 14.16 7.78 13.61 8.18 13.36Z"/>
+    </g>
+  </g>
+  <g class="si_opel_move" style="--si_opel_motion:si_opel_left">
+    <g>
+      <path fill="#FFB915" d="M2.75 9.84H15.63C16.1 9.84 16.22 10.39 15.82 10.64L13.58 12.13Q13.36 12.28 13.04 12.24L1.96 10.99C1.49 10.94 1.38 10.41 1.77 10.19L2.06 10.02Q2.35 9.84 2.75 9.84Z"/>
+    </g>
+  </g>
+</svg>
