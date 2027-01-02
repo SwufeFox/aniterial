@@ -2131,5 +2131,6 @@ const simpleIcons = {
 "si_odoo":{"title":"Odoo","slug":"odoo","hex":"714B67","source":"https://www.odoo.com/page/brand-assets","guidelines":"https://www.odoo.com/page/brand-assets","group":7,"jelly":"Columns"},
 "si_odysee":{"title":"Odysee","slug":"odysee","hex":"EF1970","source":"https://odysee.com/@OdyseeHelp:b/odyseepresskit:b","group":7,"jelly":"Rocket"},
 "si_ohdear":{"title":"Oh Dear","slug":"ohdear","hex":"FF3900","source":"https://ohdear.app/logos","group":1,"jelly":"Connect"},
-"si_okcupid":{"title":"okcupid","slug":"okcupid","hex":"0500BE","source":"https://okcupid.com/press","group":5,"jelly":"Like"}
+"si_okcupid":{"title":"okcupid","slug":"okcupid","hex":"0500BE","source":"https://okcupid.com/press","group":5,"jelly":"Like"},
+"si_okta":{"title":"Okta","slug":"okta","hex":"007DC1","source":"https://www.okta.com/press-room/media-assets/","guidelines":"https://www.okta.com/terms-of-use-for-okta-content/","group":5,"jelly":"Location"}
 }
