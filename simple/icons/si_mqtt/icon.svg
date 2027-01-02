@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mqtt" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_mqtt .si_mqtt_emit { --si_mqtt_motion: si_mqtt_publish 620ms }
+      .si_mqtt .si_mqtt_near { --si_mqtt_motion: si_mqtt_first 680ms }
+      .si_mqtt .si_mqtt_far { --si_mqtt_motion: si_mqtt_second 750ms }
+      .si_mqtt .si_mqtt_tip { --si_mqtt_motion: si_mqtt_receive 800ms }
+      .si_mqtt .si_mqtt_part, .si_mqtt .si_mqtt_part > g {
+        transform-origin: 1.8px 22.2px;
+      }
+      .si_mqtt .si_mqtt_tip, .si_mqtt .si_mqtt_tip > g {
+        transform-origin: 20px 4px;
+      }
+      .si_mqtt .si_mqtt_part, svg.si_mqtt:hover .si_mqtt_part > g {
+        animation: var(--si_mqtt_motion) cubic-bezier(.4,0,.28,1);
+      }
+      svg.si_mqtt:hover .si_mqtt_part {
+        transform: none !important;
+        fill: inherit !important;
+      }
+      @keyframes si_mqtt_publish {
+        0%,100% { transform: scale(1) }
+        15% { transform: scale(.88,.66) }
+        34% { transform: scale(1.09,1.15) }
+        53% { transform: scale(.93,.96) }
+        74% { transform: scale(1.035,1.02) }
+      }
+      @keyframes si_mqtt_first {
+        0%,15%,100% { transform: scale(1); fill: #9935de }
+        23% { transform: scale(.955); fill: #9935de }
+        41% { transform: scale(1.09); fill: #ff4771 }
+        60% { transform: scale(.96); fill: #ad38cf }
+        79% { transform: scale(1.018); fill: #9935de }
+      }
+      @keyframes si_mqtt_second {
+        0%,30%,100% { transform: scale(1); fill: #9935de }
+        37% { transform: scale(.99); fill: #9935de }
+        54% { transform: scale(1.052); fill: #ff4771 }
+        71% { transform: scale(.978); fill: #ad38cf }
+        86% { transform: scale(1.009); fill: #9935de }
+      }
+      @keyframes si_mqtt_receive {
+        0%,45%,100% { transform: translate(0,0) scale(1) }
+        52% { transform: translate(.12px,-.12px) scale(.81,.92) }
+        65% { transform: translate(.96px,-.96px) scale(1.08,1.05) }
+        78% { transform: translate(-.28px,.28px) scale(.94,.89) }
+        90% { transform: translate(.12px,-.12px) scale(1.03) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#ff4771">
+    <g class="si_mqtt_part si_mqtt_emit"><g>
+      <path d="M1.8 14.33Q1.8 13.6 2.52 13.65A8.58 8.58 0 0 1 10.35 21.48Q10.4 22.2 9.67 22.2H3.66Q1.8 22.2 1.8 20.34Z"/>
+    </g></g>
+    <g class="si_mqtt_part si_mqtt_tip"><g>
+      <path d="M16.91 1.8H20.34Q22.2 1.8 22.2 3.66V7.09C22.2 7.54 21.66 7.73 21.38 7.37A24.56 24.56 0 0 0 16.63 2.62C16.27 2.34 16.46 1.8 16.91 1.8Z"/>
+    </g></g>
+  </g>
+  <g fill="#9935de">
+    <g class="si_mqtt_part si_mqtt_near"><g>
+      <path d="M1.8 7.84Q1.8 7.13 2.52 7.17A15.05 15.05 0 0 1 16.83 21.48Q16.87 22.2 16.16 22.2H14.03Q13.38 22.2 13.34 21.54A11.56 11.56 0 0 0 2.46 10.66Q1.8 10.62 1.8 9.97Z"/>
+    </g></g>
+    <g class="si_mqtt_part si_mqtt_far"><g>
+      <path d="M1.8 3.58Q1.8 1.8 3.58 1.8H9.28Q9.63 1.8 9.98 1.94A21.85 21.85 0 0 1 22.06 14.02Q22.2 14.37 22.2 14.72V20.42Q22.2 22.2 20.42 22.2Q19.86 22.2 19.84 21.64A18.05 18.05 0 0 0 2.36 4.16Q1.8 4.14 1.8 3.58Z"/>
+    </g></g>
+  </g>
+</svg>
