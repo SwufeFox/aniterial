@@ -2063,5 +2063,6 @@ const simpleIcons = {
 "si_nhl":{"title":"NHL","slug":"nhl","hex":"000000","source":"https://www.nhl.com","aliases":{"aka":["National Hockey League"]},"group":8,"jelly":"Medal"},
 "si_nhost":{"title":"Nhost","slug":"nhost","hex":"0052CD","source":"https://nhost.io","group":5,"jelly":"Knowledge"},
 "si_nicehash":{"title":"NiceHash","slug":"nicehash","hex":"FBC342","source":"https://www.nicehash.com/nicehash-media","guidelines":"https://www.nicehash.com/nicehash-media","group":2,"jelly":"Coin"},
-"si_niconico":{"title":"niconico","slug":"niconico","hex":"231815","source":"https://www.nicovideo.jp","group":8,"jelly":"Monitor"}
+"si_niconico":{"title":"niconico","slug":"niconico","hex":"231815","source":"https://www.nicovideo.jp","group":8,"jelly":"Monitor"},
+"si_nike":{"title":"Nike","slug":"nike","hex":"111111","source":"https://www.nike.com","group":8,"jelly":"Check"}
 }
