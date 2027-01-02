@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nuget" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nuget_box, .si_nuget_box > g,
+      .si_nuget_sash, .si_nuget_sash > g { transform-origin: 14.15px 13.85px }
+      .si_nuget_dot, .si_nuget_dot > g { transform-origin: 3.32px 3.62px }
+      .si_nuget_box, svg.si_nuget:hover .si_nuget_box > g {
+        animation: si_nuget_catch 750ms ease-in-out
+      }
+      .si_nuget_sash, svg.si_nuget:hover .si_nuget_sash > g {
+        animation: si_nuget_ripple 800ms ease-in-out
+      }
+      .si_nuget_dot, svg.si_nuget:hover .si_nuget_dot > g {
+        animation: si_nuget_bounce 800ms ease-in-out
+      }
+      svg.si_nuget:hover .si_nuget_box, svg.si_nuget:hover .si_nuget_sash,
+      svg.si_nuget:hover .si_nuget_dot { transform: none !important }
+      @keyframes si_nuget_bounce {
+        0%, 100% { transform: translate(0,0) rotate(45deg) scale(1) }
+        12% { transform: translate(-.65px,-.82px) rotate(45deg) scale(.86,1.1); animation-timing-function: ease-in }
+        22% { transform: translate(1.45px,1.42px) rotate(45deg) scale(1.14,.9) }
+        28% { transform: translate(2.08px,2.02px) rotate(45deg) scale(.72,1.24); animation-timing-function: ease-out }
+        43% { transform: translate(-.59px,1.32px) rotate(20deg) scale(1.1,.94) }
+        58% { transform: translate(-.12px,-.82px) rotate(45deg) scale(.97,1.04) }
+        73% { transform: translate(.35px,.24px) rotate(45deg) scale(1.04,.96) }
+        87% { transform: translate(-.11px,-.09px) rotate(45deg) scale(.98,1.02) }
+      }
+      @keyframes si_nuget_catch {
+        0%, 24%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        38% { transform: translate(.94px,.9px) rotate(6deg) scale(.89,.95) }
+        56% { transform: translate(-.7px,-.8px) rotate(-5deg) scale(1.056,1.032) }
+        73% { transform: translate(.28px,.26px) rotate(2.2deg) scale(.97,.986) }
+        88% { transform: translate(-.09px,-.1px) rotate(-.65deg) scale(1.009) }
+      }
+      @keyframes si_nuget_ripple {
+        0%, 27%, 100% { transform: translate(0,0) rotate(0deg) }
+        44% { transform: translate(.38px,.35px) rotate(-10deg) }
+        62% { transform: translate(-.24px,-.23px) rotate(7deg) }
+        79% { transform: translate(.1px,.11px) rotate(-2.8deg) }
+        91% { transform: translate(-.03px,-.04px) rotate(.9deg) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_nuget_package">
+      <path clip-rule="evenodd" d="M11.3 5.6H17A5.4 5.4 0 0 1 22.4 11V16.7A5.4 5.4 0 0 1 17 22.1H11.3A5.4 5.4 0 0 1 5.9 16.7V11A5.4 5.4 0 0 1 11.3 5.6Z
+        M12.18 10.22A2.18 2.18 0 1 0 7.82 10.22A2.18 2.18 0 1 0 12.18 10.22Z
+        M20.4 16.88A3.5 3.5 0 1 0 13.4 16.88A3.5 3.5 0 1 0 20.4 16.88Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nuget_box" fill="#1462E8">
+    <g>
+      <g clip-path="url(#si_nuget_package)">
+        <rect width="24" height="24"/>
+        <g class="si_nuget_sash" fill="#9D85FF">
+          <g>
+            <path d="M5 20C6.2 13.1 10.5 14.6 15.2 10.2C17.6 7.96 18.15 5.85 18.7 2L25 5C23.2 13.6 18.17 9.1 13.55 13.46C10.55 16.3 9.04 20.48 12.6 24L5 25Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_nuget_dot" fill="#1462E8">
+    <g>
+      <circle cx="3.32" cy="3.62" r="1.72"/>
+    </g>
+  </g>
+</svg>
