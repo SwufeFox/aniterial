@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pihole" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pihole_berry { --si_pihole_move: si_pihole_bounce; transform-origin: 12px 15.25px }
+      .si_pihole_iris { --si_pihole_move: si_pihole_open; transform-origin: 12px 15.25px }
+      .si_pihole_left { --si_pihole_move: si_pihole_sprout; transform-origin: 11.1px 6.3px }
+      .si_pihole_right { --si_pihole_move: si_pihole_flick; transform-origin: 12.75px 6.3px }
+      .si_pihole_auto, svg.si_pihole:hover .si_pihole_auto > g {
+        animation: var(--si_pihole_move) 800ms cubic-bezier(.32,0,.25,1)
+      }
+      .si_pihole_auto > g { transform-origin: inherit }
+      svg.si_pihole:hover .si_pihole_auto { transform: none !important }
+      @keyframes si_pihole_bounce {
+        0% { transform: translateY(.5px) rotate(-9deg) scale(.92,.86) }
+        15% { transform: translateY(.85px) rotate(-5deg) scale(1.13,.8) }
+        41% { transform: translateY(-.06px) rotate(5deg) scale(.94,1.035) }
+        62% { transform: translateY(.3px) rotate(-2deg) scale(1.04,.95) }
+        79% { transform: translateY(0) rotate(1deg) scale(.98,1.01) }
+        93%,100% { transform: none }
+      }
+      @keyframes si_pihole_open {
+        0% { transform: rotate(-95deg) scale(.78) }
+        13% { transform: rotate(-108deg) scale(.62) }
+        53% { transform: rotate(10deg) scale(1.04) }
+        72% { transform: rotate(-4deg) scale(.95) }
+        94%,100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_pihole_sprout {
+        0%,9% { transform: rotate(24deg) scale(.28,.36) }
+        40% { transform: rotate(-13deg) scale(1.09,.97) }
+        60% { transform: rotate(5deg) scale(.95,1.02) }
+        79% { transform: rotate(-3deg) scale(1.02,.98) }
+        97%,100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_pihole_flick {
+        0%,21% { transform: rotate(-31deg) scale(.25,.32) }
+        51% { transform: rotate(17deg) scale(1.12,.94) }
+        70% { transform: rotate(-8deg) scale(.95,1.04) }
+        86% { transform: rotate(4deg) scale(1.03,.98) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_pihole_fruit">
+      <path d="M9.58 8.95a3.46 3.46 0 0 1 4.84 0l4.1 3.88a3.33 3.33 0 0 1 0 4.84l-4.1 3.88a3.46 3.46 0 0 1-4.84 0l-4.1-3.88a3.33 3.33 0 0 1 0-4.84Z"/>
+    </clipPath>
+    <clipPath id="si_pihole_aperture">
+      <path clip-rule="evenodd" d="M-6-3H30V34H-6Z
+        M7.91 12.35
+        C9.42 12.29 10.58 13.2 12 13.2
+        C13.37 13.2 13.98 12.12 14.13 11.16
+        C14.22 10.64 14.84 10.65 14.9 11.16
+        C14.96 12.67 14.05 13.83 14.05 15.25
+        C14.05 16.62 15.13 17.23 16.09 17.38
+        C16.61 17.47 16.6 18.09 16.09 18.15
+        C14.58 18.21 13.42 17.3 12 17.3
+        C10.63 17.3 10.02 18.38 9.87 19.34
+        C9.78 19.86 9.16 19.85 9.1 19.34
+        C9.04 17.83 9.95 16.67 9.95 15.25
+        C9.95 13.88 8.87 13.27 7.91 13.12
+        C7.39 13.03 7.4 12.41 7.91 12.35Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pihole_auto si_pihole_berry">
+    <g clip-path="url(#si_pihole_fruit)">
+      <g class="si_pihole_auto si_pihole_iris">
+        <g clip-path="url(#si_pihole_aperture)">
+          <path fill="#f4244b" d="M-7-4H31V35H-7Z"/>
+          <path fill="#c71138" d="M12 15.25 14.52 11.05C14.85 8.48 11 6.8 7-3H30V12C23 13.2 20 17.97 16.19 17.77Z
+            M12 15.25 9.48 19.45C9.15 22.02 13 23.7 17 33H-6V18.5C1 17.3 4 12.53 7.81 12.73Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_pihole_auto si_pihole_left">
+    <g><path fill="#20c894" d="M11.13 5.82C10.97 3.03 8.65 1.49 5.67 1.49C4.92 1.49 4.61 1.79 4.73 2.53C5.09 4.94 7.26 6.55 10.63 6.32Q11.16 6.29 11.13 5.82Z"/></g>
+  </g>
+  <g class="si_pihole_auto si_pihole_right">
+    <g><path fill="#05a678" d="M12.73 5.83C12.97 3.77 14.8 2.55 17.21 2.59C17.87 2.6 18.12 2.87 17.98 3.51C17.59 5.42 15.82 6.61 13.19 6.33Q12.68 6.28 12.73 5.83Z"/></g>
+  </g>
+</svg>

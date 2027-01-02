@@ -2296,5 +2296,6 @@ const simpleIcons = {
 "si_phpmyadmin":{"title":"phpMyAdmin","slug":"phpmyadmin","hex":"6C78AF","source":"https://github.com/phpmyadmin/data/blob/b7d3bdb9bb973beff4726541b87d3a4c8a950b4b/brand/phpMyAdmin-Logo-Symbol.svg","group":5,"jelly":"Share"},
 "si_phpstorm":{"title":"PhpStorm","slug":"phpstorm","hex":"000000","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/","group":8,"jelly":"Code"},
 "si_pi":{"title":"Pi","slug":"pi","hex":"000000","source":"https://pi.dev/favicon.svg","group":8,"jelly":"Board"},
-"si_pinetwork":{"title":"Pi Network","slug":"pinetwork","hex":"F4AF47","source":"https://blockexplorer.minepi.com","group":2,"jelly":"Coin"}
+"si_pinetwork":{"title":"Pi Network","slug":"pinetwork","hex":"F4AF47","source":"https://blockexplorer.minepi.com","group":2,"jelly":"Coin"},
+"si_pihole":{"title":"Pi-hole","slug":"pihole","hex":"96060C","source":"https://docs.pi-hole.net","guidelines":"https://pi-hole.net/trademark-rules-and-brand-guidelines/","group":1,"jelly":"Sprout"}
 }
