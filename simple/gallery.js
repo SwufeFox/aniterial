@@ -2124,5 +2124,6 @@ const simpleIcons = {
 "si_octobercms":{"title":"October CMS","slug":"octobercms","hex":"DB6A26","source":"https://octobercms.com","group":2,"jelly":"Sprout"},
 "si_octoprint":{"title":"OctoPrint","slug":"octoprint","hex":"13C100","source":"https://github.com/OctoPrint/OctoPrint/blob/53b9b6185781c07e8c4744a6e28462e96448f249/src/octoprint/static/img/mask.svg","group":4,"jelly":"Memory"},
 "si_octopusdeploy":{"title":"Octopus Deploy","slug":"octopusdeploy","hex":"2F93E0","source":"https://octopus.com/company/brand","guidelines":"https://octopus.com/company/brand","group":5,"jelly":"Upload"},
-"si_oculus":{"title":"Oculus","slug":"oculus","hex":"1C1E20","source":"https://en.facebookbrand.com/oculus/assets/oculus?audience=oculus-landing","guidelines":"https://en.facebookbrand.com/oculus/","group":8,"jelly":"Monitor"}
+"si_oculus":{"title":"Oculus","slug":"oculus","hex":"1C1E20","source":"https://en.facebookbrand.com/oculus/assets/oculus?audience=oculus-landing","guidelines":"https://en.facebookbrand.com/oculus/","group":8,"jelly":"Monitor"},
+"si_odido":{"title":"Odido","slug":"odido","hex":"2C72FF","source":"https://www.odido.nl","guidelines":"https://merk.odido.nl/en/logo","group":5,"jelly":"More"}
 }
