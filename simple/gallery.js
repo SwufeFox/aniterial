@@ -2104,5 +2104,6 @@ const simpleIcons = {
 "si_nushell":{"title":"Nushell","slug":"nushell","hex":"4E9A06","source":"https://github.com/nushell/nushell/blob/3016d7a64ccb2c2eac9f735f6144fc896ea724a5/assets/icons/nushell-original.png","group":4,"jelly":"Prompt"},
 "si_nutanix":{"title":"Nutanix","slug":"nutanix","hex":"024DA1","source":"https://www.nutanix.com/content/dam/nutanix/en/cmn/documents/nutanix-brandbook.pdf","group":5,"jelly":"Close"},
 "si_nvidia":{"title":"NVIDIA","slug":"nvidia","hex":"76B900","source":"https://www.nvidia.com/en-us","group":4,"jelly":"Eye"},
-"si_nvm":{"title":"nvm","slug":"nvm","hex":"F4DD4B","source":"https://github.com/nvm-sh/logos/blob/bf1f9618e83e5098024b18c73ada1b0f542db5f8/nvm-logo-black.svg","group":3,"jelly":"Views"}
+"si_nvm":{"title":"nvm","slug":"nvm","hex":"F4DD4B","source":"https://github.com/nvm-sh/logos/blob/bf1f9618e83e5098024b18c73ada1b0f542db5f8/nvm-logo-black.svg","group":3,"jelly":"Views"},
+"si_nx":{"title":"Nx","slug":"nx","hex":"0C0C0D","source":"https://nx.dev/brands","guidelines":"https://nx.dev/brands","group":8,"jelly":"Expand"}
 }
