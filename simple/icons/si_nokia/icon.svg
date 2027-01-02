@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nokia" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_nokia_signal {
+        0%,100% { transform: translateY(0) scaleY(1); color: #155bff }
+        13% { transform: translateY(0) scaleY(.78) }
+        35% { transform: translateY(var(--si_nokia_lift)) scaleY(1.18); color: #26a4ff }
+        47% { transform: translateY(var(--si_nokia_lift)) scaleY(1.02) }
+        65% { transform: translateY(0) scaleY(.82); color: #155bff }
+        81% { transform: translateY(-.23px) scaleY(1.06) }
+        92% { transform: translateY(0) scaleY(.98) }
+      }
+      @keyframes si_nokia_orbit {
+        0% { transform: rotate(0) }
+        14% { transform: rotate(-22deg) }
+        66% { transform: rotate(386deg) }
+        84% { transform: rotate(353deg) }
+        100% { transform: rotate(360deg) }
+      }
+      .si_nokia_send, svg.si_nokia:hover .si_nokia_echo {
+        transform-origin: 12px 14.1px;
+        animation: si_nokia_signal 480ms ease-in-out var(--si_nokia_start);
+      }
+      .si_nokia_spin, svg.si_nokia:hover .si_nokia_respin {
+        transform-origin: 8.25px 12px;
+        animation: si_nokia_orbit 480ms ease-in-out var(--si_nokia_start);
+      }
+      svg.si_nokia:hover .si_nokia_send, svg.si_nokia:hover .si_nokia_spin {
+        transform: none !important;
+        color: #155bff !important;
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" color="#155bff" stroke-width="1.04" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_nokia_send" style="--si_nokia_start:0ms;--si_nokia_lift:-1.3px">
+      <g class="si_nokia_echo">
+        <path stroke="currentColor" d="M1.58 13.58V10.42L4.27 13.58"/>
+        <path fill="#38adff" d="M1.06 11.65v-1.23a.52.52 0 0 1 .916-.337l.51.6c.15.18.06.376-.15.35-.58-.077-.959.143-1.276.617Z"/>
+      </g>
+    </g>
+    <g class="si_nokia_send" style="--si_nokia_start:80ms;--si_nokia_lift:-2.15px">
+      <g class="si_nokia_echo">
+        <circle cx="8.25" cy="12" r="1.6" stroke="currentColor"/>
+        <g class="si_nokia_spin">
+          <g class="si_nokia_respin">
+            <path stroke="#38adff" d="M6.81 11.3a1.6 1.6 0 0 1 1.51-.898"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_nokia_send" style="--si_nokia_start:160ms;--si_nokia_lift:-1.65px">
+      <g class="si_nokia_echo">
+        <path stroke="currentColor" d="M14.15 10.42 12.22 12l1.93 1.58"/>
+        <path fill="#38adff" d="M12.68 10.952 13.82 10.018a.52.52 0 0 1 .66.804c-.275.224-.62.244-1.03.176-.313-.052-.543-.072-.77-.046Z"/>
+      </g>
+    </g>
+    <g class="si_nokia_send" style="--si_nokia_start:240ms;--si_nokia_lift:-2.55px">
+      <g class="si_nokia_echo">
+        <path stroke="currentColor" d="M16.51 10.42v3.16"/>
+        <path fill="#38adff" d="M15.99 11.68v-1.26a.52.52 0 0 1 1.04 0c0 .657-.703.59-1.04 1.26Z"/>
+      </g>
+    </g>
+    <g class="si_nokia_send" style="--si_nokia_start:320ms;--si_nokia_lift:-1.75px">
+      <g class="si_nokia_echo">
+        <path stroke="currentColor" d="m18.91 13.58.49-.93h2.47M20.68 10.42l1.68 3.16"/>
+        <path fill="#38adff" d="M20.22 10.664a.52.52 0 0 1 .92-.488l.539 1.014c-.416-.222-.753-.265-1.099-.213-.167.025-.252-.108-.36-.313Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
