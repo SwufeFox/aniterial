@@ -2338,5 +2338,6 @@ const simpleIcons = {
 "si_playerdotme":{"title":"Player.me","slug":"playerdotme","hex":"C0379A","source":"https://player.me/p/about-us","group":7,"jelly":"Location"},
 "si_playstation":{"title":"PlayStation","slug":"playstation","hex":"0070D1","source":"https://www.playstation.com/en-us/","group":5,"jelly":"Play"},
 "si_playstation2":{"title":"PlayStation 2","slug":"playstation2","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_2_logo.svg","group":5,"jelly":"Link"},
-"si_playstation3":{"title":"PlayStation 3","slug":"playstation3","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_3_Logo_neu.svg#/media/File:PS3.svg","group":5,"jelly":"Workflow"}
+"si_playstation3":{"title":"PlayStation 3","slug":"playstation3","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_3_Logo_neu.svg#/media/File:PS3.svg","group":5,"jelly":"Workflow"},
+"si_playstation4":{"title":"PlayStation 4","slug":"playstation4","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_4_logo_and_wordmark.svg","group":5,"jelly":"Expand"}
 }
