@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_ollama" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_ollama_tall   { --si_ollama_motion: si_ollama_rise; --si_ollama_origin: 9px 12.5px }
+      .si_ollama_short  { --si_ollama_motion: si_ollama_echo; --si_ollama_origin: 15px 12.5px }
+      .si_ollama_bubble { --si_ollama_motion: si_ollama_pop; --si_ollama_origin: 12px 15px }
+      .si_ollama_first  { --si_ollama_motion: si_ollama_write; --si_ollama_origin: 6px 12px }
+      .si_ollama_last   { --si_ollama_motion: si_ollama_finish; --si_ollama_origin: 6px 16px }
+      .si_ollama_play, svg.si_ollama:hover .si_ollama_play > g {
+        transform-origin: var(--si_ollama_origin);
+        animation: var(--si_ollama_motion) 800ms ease-in-out;
+      }
+      svg.si_ollama:hover .si_ollama_play {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+      }
+      @keyframes si_ollama_pop {
+        0%   { transform: translateY(1.25px) scale(.81,.74) }
+        17%  { transform: translateY(-.38px) scale(1.055,1.068) }
+        32%  { transform: translateY(.21px) scale(.978,.94) }
+        50%  { transform: translateY(-.1px) scale(1.014,1.023) }
+        72%,100% { transform: translateY(0) scale(1,1) }
+      }
+      @keyframes si_ollama_rise {
+        0%,7% { transform: scale(1.06,.12) }
+        29%   { transform: scale(.97,1.085) }
+        46%   { transform: scale(1.05,.82) }
+        64%   { transform: scale(.985,1.043) }
+        81%   { transform: scale(1.01,.976) }
+        100%  { transform: scale(1,1) }
+      }
+      @keyframes si_ollama_echo {
+        0%,17% { transform: scale(1.06,.12) }
+        40%    { transform: scale(.95,1.22) }
+        57%    { transform: scale(1.05,.8) }
+        76%    { transform: scale(.98,1.105) }
+        90%    { transform: scale(1.01,.971) }
+        100%   { transform: scale(1,1) }
+      }
+      @keyframes si_ollama_write {
+        0%,29% { opacity: 0; stroke-dashoffset: 12; transform: scaleX(1) }
+        33%    { opacity: 1 }
+        56%    { stroke-dashoffset: 0; transform: scaleX(1.075) }
+        69%,100% { opacity: 1; stroke-dashoffset: 0; transform: scaleX(1) }
+      }
+      @keyframes si_ollama_finish {
+        0%,54% { opacity: 0; stroke-dashoffset: 7; transform: scaleX(1) }
+        59%    { opacity: 1 }
+        79%    { stroke-dashoffset: 0; transform: scaleX(1.15) }
+        91%    { transform: scaleX(.97) }
+        100%   { opacity: 1; stroke-dashoffset: 0; transform: scaleX(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#df1352">
+    <g class="si_ollama_play si_ollama_tall">
+      <g><rect x="7" y="1.75" width="4" height="10.75" rx="2"/></g>
+    </g>
+    <g class="si_ollama_play si_ollama_short">
+      <g><rect x="13" y="3.75" width="4" height="8.75" rx="2"/></g>
+    </g>
+  </g>
+  <g class="si_ollama_play si_ollama_bubble">
+    <g>
+      <path fill="#ff4569" d="M6.4 8h11.2A4.4 4.4 0 0 1 22 12.4v3.2a4.4 4.4 0 0 1-4.4 4.4H8.95c-.58 0-.98.18-1.43.57l-1.65 1.46c-.77.68-1.87.24-1.87-.79v-1.45c0-.31-.1-.49-.34-.68A4.4 4.4 0 0 1 2 15.6v-3.2A4.4 4.4 0 0 1 6.4 8Z"/>
+      <g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round">
+        <g class="si_ollama_play si_ollama_first" stroke-dasharray="12 28">
+          <g><path d="M6 12h11"/></g>
+        </g>
+        <g class="si_ollama_play si_ollama_last" stroke-dasharray="7 20">
+          <g><path d="M6 16h6.5"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
