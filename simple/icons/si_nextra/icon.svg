@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nextra" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_nextra_pull {
+        0%, 100% { transform: rotate(45deg) scale(1) rotate(-45deg) }
+        19% { transform: rotate(45deg) scale(.57,.91) rotate(-45deg) }
+        39% { transform: rotate(45deg) scale(1.068,.69) rotate(-45deg) }
+        57% { transform: rotate(45deg) scale(.89,1.065) rotate(-45deg) }
+        73% { transform: rotate(45deg) scale(1.036,.94) rotate(-45deg) }
+        87% { transform: rotate(45deg) scale(.987,1.02) rotate(-45deg) }
+      }
+      @keyframes si_nextra_ripple {
+        0%, 10%, 100% { transform: translateY(0) rotate(0deg) scaleY(1) }
+        28% { transform: translateY(.45px) rotate(3deg) scaleY(1.86) }
+        48% { transform: translateY(-1.6px) rotate(-4deg) scaleY(.46) }
+        65% { transform: translateY(.2px) rotate(2deg) scaleY(1.36) }
+        81% { transform: translateY(-.16px) rotate(-.7deg) scaleY(.82) }
+        92% { transform: translateY(0) rotate(.25deg) scaleY(1.06) }
+      }
+      .si_nextra_pull, svg.si_nextra:hover .si_nextra_pull > g {
+        transform-origin: 12px 12px;
+        animation: si_nextra_pull 750ms cubic-bezier(.42,0,.32,1);
+      }
+      .si_nextra_ripple, svg.si_nextra:hover .si_nextra_ripple > g {
+        transform-origin: 12px 12.4px;
+        animation: si_nextra_ripple 800ms cubic-bezier(.35,0,.34,1);
+      }
+      svg.si_nextra:hover .si_nextra_pull, svg.si_nextra:hover .si_nextra_ripple {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_nextra_outline">
+      <path d="M3.3 1.84 3.8 2.34
+        C8.58 7.12 15.42 7.12 20.2 2.34
+        L20.7 1.84 C21.68 .86 23.14 2.32 22.16 3.3 L21.66 3.8
+        C16.88 8.58 16.88 15.42 21.66 20.2
+        L22.16 20.7 C23.14 21.68 21.68 23.14 20.7 22.16 L20.2 21.66
+        C15.42 16.88 8.58 16.88 3.8 21.66
+        L3.3 22.16 C2.32 23.14 .86 21.68 1.84 20.7 L2.34 20.2
+        C7.12 15.42 7.12 8.58 2.34 3.8
+        L1.84 3.3 C.86 2.32 2.32 .86 3.3 1.84Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nextra_pull">
+    <g>
+      <g clip-path="url(#si_nextra_outline)">
+        <rect width="24" height="24" fill="#9A7BFF"/>
+        <g transform="rotate(-45 12 12)">
+          <g class="si_nextra_ripple">
+            <g>
+              <path fill="#704AF4" d="M-9 15 C1 9.2 4.8 14.35 12 14.35 S23 9.2 33 15 V60 H-9Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
