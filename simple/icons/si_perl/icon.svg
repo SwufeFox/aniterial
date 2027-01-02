@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_perl" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_perl_orbit, .si_perl_orbit > g { transform-origin: 12px 12px }
+      .si_perl_dune, .si_perl_dune > g, .si_perl_wind, .si_perl_wind > g { transform-origin: 7.6px 14.8px }
+      .si_perl_orbit, svg.si_perl:hover .si_perl_orbit > g { animation: si_perl_roll .8s ease-in-out }
+      .si_perl_dune, svg.si_perl:hover .si_perl_dune > g { animation: si_perl_drift .8s ease-in-out }
+      .si_perl_wind, svg.si_perl:hover .si_perl_wind > g { animation: si_perl_curl .8s ease-in-out }
+      svg.si_perl:hover .si_perl_orbit, svg.si_perl:hover .si_perl_dune, svg.si_perl:hover .si_perl_wind { transform: none !important }
+      @keyframes si_perl_roll {
+        0% { transform: rotate(-16deg) scale(.76,.87) }
+        27% { transform: rotate(9deg) scale(1.045,.925) }
+        52% { transform: rotate(-4deg) scale(.97,1.042) }
+        74% { transform: rotate(1.4deg) scale(1.012,.987) }
+        94%, 100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_perl_drift {
+        0% { transform: scale(.59,.38) }
+        32% { transform: scale(.78,1.24) }
+        57% { transform: scale(1.17,.86) }
+        79% { transform: scale(.95,1.04) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_perl_curl {
+        0%, 14% { transform: skewX(-13deg) scale(.82,.5) }
+        46% { transform: skewX(-9deg) scale(1.05,1.17) }
+        70% { transform: skewX(4deg) scale(.97,.88) }
+        87% { transform: skewX(-2deg) scale(1.015,1.045) }
+        100% { transform: skewX(0deg) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_perl_horizon">
+      <circle cx="12" cy="12" r="9.5"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_perl_orbit">
+    <g>
+      <g clip-path="url(#si_perl_horizon)" fill="#47B6FF">
+        <g class="si_perl_dune">
+          <g>
+            <path d="M-12 14.8H7.6C11.65 14.8 13.25 8.7 17.5 8.7C21.8 8.7 22.3 13 27 13H38V36H-12Z"/>
+          </g>
+        </g>
+        <g class="si_perl_wind">
+          <g>
+            <path d="M7.6 14.8C6.63 14.8 6.06 14.47 6.06 13.89C6.06 12.66 9.48 12.34 9.48 9.92C9.48 8.25 8.05 7.4 6.63 7.4C5.56 7.4 5.49 8.69 6.44 8.99C7.1 9.2 7.42 9.44 7.42 9.86C7.42 10.91 3.53 11.16 2.64 13.85L-8 13.85V25H7.6Z"/>
+          </g>
+        </g>
+      </g>
+      <path fill="#086FDF" fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 1 0 21a10.5 10.5 0 1 1 0-21ZM12 2.9a8.65 8.65 0 1 1 0 17.3a8.65 8.65 0 1 1 0-17.3Z"/>
+    </g>
+  </g>
+</svg>
