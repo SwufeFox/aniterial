@@ -2006,5 +2006,6 @@ const simpleIcons = {
 "si_namuwiki":{"title":"Namu Wiki","slug":"namuwiki","hex":"008275","source":"https://namu.wiki/w/%ED%8C%8C%EC%9D%BC:%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4%20%EC%95%84%EC%9D%B4%EC%BD%98.svg","aliases":{"loc":{"ko-KR":"나무위키"}},"group":5,"jelly":"Invite"},
 "si_nano":{"title":"Nano","slug":"nano","hex":"209CE9","source":"https://nano.org/en/currency","group":5,"jelly":"Close"},
 "si_nanostores":{"title":"Nano Stores","slug":"nanostores","hex":"000000","source":"https://github.com/nanostores/nanostores/blob/7fb5cd871fa00f484ebc866fdf330b56cab2aa20/img/logo-auto.svg","license":{"type":"MIT"},"group":8,"jelly":"Model"},
-"si_napster":{"title":"Napster","slug":"napster","hex":"2259FF","source":"https://www.napster.com/us/wp-content/uploads/sites/5/2022/03/logo-napster.svg","group":5,"jelly":"Monitor"}
+"si_napster":{"title":"Napster","slug":"napster","hex":"2259FF","source":"https://www.napster.com/us/wp-content/uploads/sites/5/2022/03/logo-napster.svg","group":5,"jelly":"Monitor"},
+"si_nasa":{"title":"NASA","slug":"nasa","hex":"E03C31","source":"https://commons.wikimedia.org/wiki/File:NASA_Worm_logo.svg","guidelines":"https://www.nasa.gov/multimedia/guidelines/index.html","group":1,"jelly":"Checkpoint"}
 }
