@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_picsart">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_picsart_paint {
+        0% { stroke-dashoffset: 49 }
+        25% { stroke-dashoffset: 40 }
+        74% { stroke-dashoffset: 9 }
+        100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_picsart_press {
+        0% { transform: scale(1.12,.82) }
+        28% { transform: scale(.92,1.04) }
+        56% { transform: scale(1.02,.98) }
+        72% { transform: scale(1.1,.88) }
+        86% { transform: scale(.965,1.035) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_picsart_tint {
+        0%,22% { transform: rotate(-14deg) }
+        64% { transform: rotate(25deg) }
+        84% { transform: rotate(-6deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_picsart_focus {
+        0%,32% { transform: rotate(-76deg) }
+        62% { transform: rotate(34deg) }
+        80% { transform: rotate(-10deg) }
+        92% { transform: rotate(3deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_picsart_flash {
+        0%,32% { transform: scale(0) }
+        50% { transform: scale(.93) }
+        65% { transform: scale(.6) }
+        77% { transform: scale(1.55) }
+        90% { transform: scale(.82) }
+        100% { transform: scale(1) }
+      }
+      .si_picsart_press,.si_picsart_press > g { transform-origin: 12px 12px }
+      .si_picsart_tint,.si_picsart_tint > g,.si_picsart_focus,.si_picsart_focus > g { transform-origin: 12px 9px }
+      .si_picsart_flash,.si_picsart_flash > circle { transform-origin: 15.9px 4.45px }
+      .si_picsart_paint,svg.si_picsart:hover .si_picsart_paint > path { animation: si_picsart_paint .54s linear }
+      .si_picsart_press,svg.si_picsart:hover .si_picsart_press > g { animation: si_picsart_press .75s ease-in-out }
+      .si_picsart_tint,svg.si_picsart:hover .si_picsart_tint > g { animation: si_picsart_tint .72s ease-in-out }
+      .si_picsart_focus,svg.si_picsart:hover .si_picsart_focus > g { animation: si_picsart_focus .8s ease-in-out }
+      .si_picsart_flash,svg.si_picsart:hover .si_picsart_flash > circle { animation: si_picsart_flash .8s ease-in-out }
+      svg.si_picsart:hover .si_picsart_paint { stroke-dashoffset: 0 !important }
+      svg.si_picsart:hover :is(.si_picsart_press,.si_picsart_tint,.si_picsart_focus,.si_picsart_flash) { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_picsart_ink" maskUnits="userSpaceOnUse" x="-12" y="-12" width="48" height="48">
+      <g class="si_picsart_paint">
+        <path d="M6 20.95V9a6 6 0 1 1 6 6 6 6 0 0 1-6-6" fill="none" stroke="white" stroke-width="3.1" stroke-linecap="round" stroke-dasharray="52 56"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_picsart_press">
+    <g>
+      <g mask="url(#si_picsart_ink)">
+        <path fill="#9376FA" d="M0 0H24V24H0Z"/>
+        <g class="si_picsart_tint">
+          <g>
+            <path fill="#EE20B8" d="M-2 12C3.2 12 3.9 5 7.2 5Q9 5 10 7L12 12C14.3 15.8 18.6 14.5 21 10L27 7V-6H-2Z"/>
+          </g>
+        </g>
+        <g class="si_picsart_focus">
+          <g>
+            <g class="si_picsart_flash">
+              <circle cx="15.9" cy="4.45" r=".9" fill="#FFE2F7"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

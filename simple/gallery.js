@@ -2304,5 +2304,6 @@ const simpleIcons = {
 "si_picartodottv":{"title":"Picarto.TV","slug":"picartodottv","hex":"1DA456","source":"https://picarto.tv/site/press","group":4,"jelly":"Play"},
 "si_picnic":{"title":"Picnic","slug":"picnic","hex":"E1171E","source":"https://picnic.app/nl/feestdagen/","group":1,"jelly":"Cart"},
 "si_picpay":{"title":"PicPay","slug":"picpay","hex":"21C25E","source":"https://www.picpay.com/site/sobre-nos","group":4,"jelly":"Wallet"},
-"si_picrew":{"title":"Picrew","slug":"picrew","hex":"FFBD16","source":"https://picrew.me","group":3,"jelly":"User"}
+"si_picrew":{"title":"Picrew","slug":"picrew","hex":"FFBD16","source":"https://picrew.me","group":3,"jelly":"User"},
+"si_picsart":{"title":"Picsart","slug":"picsart","hex":"C209C1","source":"https://picsart.com","guidelines":"https://picsart.com/press-kit","group":7,"jelly":"Camera"}
 }
