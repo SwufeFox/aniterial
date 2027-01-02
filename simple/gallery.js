@@ -2091,5 +2091,6 @@ const simpleIcons = {
 "si_nounproject":{"title":"Noun Project","slug":"nounproject","hex":"000000","source":"https://thenounproject.com","group":8,"jelly":"Group"},
 "si_novu":{"title":"Novu","slug":"novu","hex":"000000","source":"https://handbook.novu.co/logos-assets","group":8,"jelly":"Repost"},
 "si_now":{"title":"NOW","slug":"now","hex":"001211","source":"https://www.nowtv.com","group":8,"jelly":"Activity"},
-"si_nrwl":{"title":"Nrwl","slug":"nrwl","hex":"96D7E8","source":"https://nrwl.io","group":5,"jelly":"RunLog"}
+"si_nrwl":{"title":"Nrwl","slug":"nrwl","hex":"96D7E8","source":"https://nrwl.io","group":5,"jelly":"RunLog"},
+"si_nsis":{"title":"NSIS","slug":"nsis","hex":"01B0F0","source":"https://github.com/idleberg/nsis-logo/blob/885ba2fd08a6ff450c6f7cbd675563b5df728d38/src/Logo/below%2024x24/mono-flat.svg","aliases":{"aka":["Nullsoft Scriptable Install System"]},"group":5,"jelly":"Workspace"}
 }
