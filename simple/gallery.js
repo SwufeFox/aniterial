@@ -2032,5 +2032,6 @@ const simpleIcons = {
 "si_netcup":{"title":"netcup","slug":"netcup","hex":"056473","source":"https://www.netcup.de/static/assets/images/favicons/favicon.svg","guidelines":"https://www.netcup.eu/ueber-netcup/werbemittel","group":5,"jelly":"RunLog"},
 "si_netdata":{"title":"Netdata","slug":"netdata","hex":"00AB44","source":"https://www.netdata.cloud","group":4,"jelly":"Check"},
 "si_neteasecloudmusic":{"title":"NetEase Cloud Music","slug":"neteasecloudmusic","hex":"D43C33","source":"https://y.music.163.com/m","aliases":{"loc":{"zh-CN":"网易云音乐"}},"group":1,"jelly":"Mention"},
-"si_netflix":{"title":"Netflix","slug":"netflix","hex":"E50914","source":"https://brand.netflix.com/en/assets/logos","guidelines":"https://brand.netflix.com/en/assets/logos","group":1,"jelly":"Pin"}
+"si_netflix":{"title":"Netflix","slug":"netflix","hex":"E50914","source":"https://brand.netflix.com/en/assets/logos","guidelines":"https://brand.netflix.com/en/assets/logos","group":1,"jelly":"Pin"},
+"si_netgear":{"title":"NETGEAR","slug":"netgear","hex":"2C262D","source":"https://www.powershift.netgear.de/images/powershift/collateral/logos-visio-icons/brandguideline_partner_2018.pdf","guidelines":"https://www.netgear.com/about/trademarks","group":6,"jelly":"Board"}
 }
