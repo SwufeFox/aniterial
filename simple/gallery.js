@@ -2206,5 +2206,6 @@ const simpleIcons = {
 "si_osano":{"title":"Osano","slug":"osano","hex":"7764FA","source":"https://www.osano.com/company/assets","group":5,"jelly":"Eye"},
 "si_osf":{"title":"OSF","slug":"osf","hex":"2CB9F1","source":"https://github.com/CenterForOpenScience/osf.io/blob/de170682924278eba1db9d6e1c50166bf43700e0/website/static/img/circle_logo.png","aliases":{"aka":["Open Science Framework"],"dup":[{"title":"Center for Open Science","source":"https://www.cos.io/initiatives/top-guidelines"}]},"group":5,"jelly":"Group"},
 "si_osgeo":{"title":"OSGeo","slug":"osgeo","hex":"4CB05B","source":"https://www.osgeo.org","guidelines":"https://www.osgeo.org/about/branding-material/","group":4,"jelly":"Globe"},
-"si_oshkosh":{"title":"Oshkosh","slug":"oshkosh","hex":"E6830F","source":"https://oshkoshdefense.com/media/photos/","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Priority"}
+"si_oshkosh":{"title":"Oshkosh","slug":"oshkosh","hex":"E6830F","source":"https://oshkoshdefense.com/media/photos/","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Priority"},
+"si_osmand":{"title":"OsmAnd","slug":"osmand","hex":"FF8800","source":"https://github.com/osmandapp/OsmAnd-misc/blob/9ec3bacebf580d0862ded5813a4aa934d0862302/logo/osmand/symbol_osmand.svg","group":2,"jelly":"Location"}
 }
