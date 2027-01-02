@@ -2340,5 +2340,6 @@ const simpleIcons = {
 "si_playstation2":{"title":"PlayStation 2","slug":"playstation2","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_2_logo.svg","group":5,"jelly":"Link"},
 "si_playstation3":{"title":"PlayStation 3","slug":"playstation3","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_3_Logo_neu.svg#/media/File:PS3.svg","group":5,"jelly":"Workflow"},
 "si_playstation4":{"title":"PlayStation 4","slug":"playstation4","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_4_logo_and_wordmark.svg","group":5,"jelly":"Expand"},
-"si_playstation5":{"title":"PlayStation 5","slug":"playstation5","hex":"003791","source":"https://www.playstation.com/en-us/ps5/","group":5,"jelly":"Sort"}
+"si_playstation5":{"title":"PlayStation 5","slug":"playstation5","hex":"003791","source":"https://www.playstation.com/en-us/ps5/","group":5,"jelly":"Sort"},
+"si_playstationportable":{"title":"PlayStation Portable","slug":"playstationportable","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PSP_Logo.svg","aliases":{"aka":["PSP"]},"group":5,"jelly":"Smartphone"}
 }

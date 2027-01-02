@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_playstationportable" width="128" height="128" viewBox="0 0 24 24" fill="none" color="#7372F8">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_playstationportable_send {
+        0%, 55%, 100% { transform: none; color: #7372F8 }
+        12% { transform: translateY(-1.55px) scale(.94,1.14); color: #45B7FF }
+        25% { transform: translateY(.22px) scale(1.05,.91); color: #22CAFC }
+        37% { transform: translateY(-.55px) scale(.98,1.06); color: #667EFC }
+        47% { transform: translateY(.08px) scale(1.01,.98) }
+      }
+      @keyframes si_playstationportable_relay {
+        0%, 21%, 71%, 100% { transform: none; color: #7372F8 }
+        33% { transform: scale(1.03,.74); color: #49AFFF }
+        46% { transform: scale(.94,1.28); color: #22CAFC }
+        56% { transform: scale(1.02,.91); color: #647FFC }
+        64% { transform: scale(.99,1.035) }
+      }
+      @keyframes si_playstationportable_catch {
+        0%, 40%, 100% { transform: none; color: #7372F8 }
+        48% { transform: translateY(.24px) scale(1.035,.93); color: #4F9FFF }
+        61% { transform: translateY(-2.3px) scale(.92,1.18); color: #22CAFC }
+        75% { transform: translateY(.35px) scale(1.04,.92); color: #528FFF }
+        85% { transform: translateY(-.42px) scale(.98,1.055); color: #7075FA }
+        93% { transform: translateY(.09px) scale(1.01,.985) }
+      }
+      .si_playstationportable_left {
+        --si_playstationportable_action: si_playstationportable_send;
+        transform-origin: 4.65px 12.5px;
+      }
+      .si_playstationportable_step {
+        --si_playstationportable_action: si_playstationportable_relay;
+        transform-origin: 11.35px 15.5px;
+      }
+      .si_playstationportable_right {
+        --si_playstationportable_action: si_playstationportable_catch;
+        transform-origin: 19.35px 12.5px;
+      }
+      .si_playstationportable_letter,
+      svg.si_playstationportable:hover .si_playstationportable_letter > g {
+        animation: var(--si_playstationportable_action) 800ms ease-in-out;
+      }
+      svg.si_playstationportable:hover .si_playstationportable_letter {
+        transform: none !important;
+        color: #7372F8 !important;
+      }
+      .si_playstationportable_letter > g { transform-origin: inherit }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g stroke="#2464FA" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round">
+    <g class="si_playstationportable_letter si_playstationportable_left">
+      <g>
+        <path d="M2.15 15.5v-3"/>
+        <path stroke="currentColor" d="M2.15 12.5h5"/>
+        <path d="M2.15 9.5h5v3"/>
+      </g>
+    </g>
+    <g class="si_playstationportable_letter si_playstationportable_step">
+      <g>
+        <path stroke="currentColor" d="M11.35 15.5v-6"/>
+        <path d="M8.45 15.5h2.9M11.35 9.5h2.45"/>
+      </g>
+    </g>
+    <g class="si_playstationportable_letter si_playstationportable_right">
+      <g>
+        <path d="M16.85 15.5v-3"/>
+        <path stroke="currentColor" d="M16.85 12.5h5"/>
+        <path d="M16.85 9.5h5v3"/>
+      </g>
+    </g>
+  </g>
+</svg>
