@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_omarchy" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_omarchy_frame, .si_omarchy_frame > g { transform-origin: 12px 12px }
+      .si_omarchy_link, .si_omarchy_link > g { transform-origin: 12px 6px }
+      .si_omarchy_frame, svg.si_omarchy:hover .si_omarchy_frame > g {
+        animation: si_omarchy_spring 740ms ease-in-out;
+      }
+      .si_omarchy_route, svg.si_omarchy:hover .si_omarchy_route > g {
+        animation: si_omarchy_wind 720ms linear;
+      }
+      .si_omarchy_link, svg.si_omarchy:hover .si_omarchy_link > g {
+        animation: si_omarchy_lock 400ms ease-in-out var(--si_omarchy_delay) backwards;
+      }
+      svg.si_omarchy:hover .si_omarchy_auto {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_omarchy_spring {
+        0% { transform: scale(.90, .96) }
+        20% { transform: scale(1.07, .92) }
+        44% { transform: scale(.965, 1.055) }
+        66% { transform: scale(1.035, .975) }
+        84% { transform: scale(.99, 1.015) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_omarchy_wind {
+        0% { stroke-dashoffset: 50; opacity: 0 }
+        4% { stroke-dashoffset: 49; opacity: 1 }
+        82% { stroke-dashoffset: 4; opacity: 1 }
+        91% { stroke-dashoffset: 7.5; opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_omarchy_lock {
+        0% { transform: scale(1, 0) }
+        39% { transform: scale(.88, 1.2) }
+        63% { transform: scale(1.06, .79) }
+        81% { transform: scale(.97, 1.04) }
+        100% { transform: scale(1, 1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_omarchy_frame si_omarchy_auto" fill="#75AD1D"><g>
+    <path fill-rule="evenodd" d="M4.45 1.5H19.55Q22.5 1.5 22.5 4.45V19.55Q22.5 22.5 19.55 22.5H4.45Q1.5 22.5 1.5 19.55V4.45Q1.5 1.5 4.45 1.5Z
+      M4.85 3.75H19.15Q20.25 3.75 20.25 4.85V19.15Q20.25 20.25 19.15 20.25H14.65Q14.25 20.25 14.25 20.65Q14.25 21.25 13.65 21.25H13.35Q12.75 21.25 12.75 20.65V20.25H4.85Q3.75 20.25 3.75 19.15V4.85Q3.75 3.75 4.85 3.75Z"/>
+    <g class="si_omarchy_link si_omarchy_auto" style="--si_omarchy_delay: 60ms"><g>
+      <path d="M11.25 3.45h1.5V6h-1.5Z"/>
+    </g></g>
+    <g transform="rotate(-90 12 12)">
+      <g class="si_omarchy_link si_omarchy_auto" style="--si_omarchy_delay: 230ms"><g>
+        <path d="M11.25 3.45h1.5V6h-1.5Z"/>
+      </g></g>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <g class="si_omarchy_link si_omarchy_auto" style="--si_omarchy_delay: 400ms"><g>
+        <path d="M11.25 3.45h1.5V6h-1.5Z"/>
+      </g></g>
+    </g>
+    <g class="si_omarchy_route si_omarchy_auto" stroke-dasharray="50 60"><g>
+      <path d="M15 6H7.15Q6 6 6 7.15V16.85Q6 18 7.15 18H16.85Q18 18 18 16.85V6" fill="none" stroke="#8B6BF3" stroke-width="1.5" stroke-linecap="round"/>
+    </g></g>
+  </g></g>
+</svg>
