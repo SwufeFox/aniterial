@@ -2127,5 +2127,6 @@ const simpleIcons = {
 "si_oculus":{"title":"Oculus","slug":"oculus","hex":"1C1E20","source":"https://en.facebookbrand.com/oculus/assets/oculus?audience=oculus-landing","guidelines":"https://en.facebookbrand.com/oculus/","group":8,"jelly":"Monitor"},
 "si_odido":{"title":"Odido","slug":"odido","hex":"2C72FF","source":"https://www.odido.nl","guidelines":"https://merk.odido.nl/en/logo","group":5,"jelly":"More"},
 "si_odin":{"title":"Odin","slug":"odin","hex":"3882D2","source":"https://github.com/odin-lang/artwork/blob/5f887a73f3cc5a4b61971ec15854ae456b886426/logo/emblem-without-background.svg","group":5,"jelly":"Code"},
-"si_odnoklassniki":{"title":"Odnoklassniki","slug":"odnoklassniki","hex":"EE8208","source":"https://insideok.ru/brandbook","group":2,"jelly":"User"}
+"si_odnoklassniki":{"title":"Odnoklassniki","slug":"odnoklassniki","hex":"EE8208","source":"https://insideok.ru/brandbook","group":2,"jelly":"User"},
+"si_odoo":{"title":"Odoo","slug":"odoo","hex":"714B67","source":"https://www.odoo.com/page/brand-assets","guidelines":"https://www.odoo.com/page/brand-assets","group":7,"jelly":"Columns"}
 }
