@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pix" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pix_top { --si_pix_motion: si_pix_send; transform-origin: 12px 1.5px }
+      .si_pix_bottom { --si_pix_motion: si_pix_receive; transform-origin: 12px 22.5px }
+      .si_pix_link { --si_pix_motion: si_pix_link; transform-origin: 12px 12px }
+      .si_pix_light { --si_pix_motion: si_pix_transfer; transform-origin: 12px 12px }
+      .si_pix_flash { --si_pix_motion: si_pix_flash; transform-origin: 8.91px 5.14px }
+      .si_pix_replay { transform-origin: inherit }
+      .si_pix_play, svg.si_pix:hover .si_pix_replay {
+        animation: var(--si_pix_motion) 800ms cubic-bezier(.36,0,.24,1)
+      }
+      svg.si_pix:hover .si_pix_play { transform: none !important }
+      @keyframes si_pix_send {
+        0%, 89%, 100% { transform: translateY(0) scale(1) }
+        19% { transform: translateY(-.48px) scale(1.08,.78) }
+        42% { transform: translateY(-.32px) scale(.95,1.04) }
+        61% { transform: translateY(-.16px) scale(1.03,.95) }
+      }
+      @keyframes si_pix_receive {
+        0%, 20%, 94%, 100% { transform: translateY(0) scale(1) }
+        48% { transform: translateY(.52px) scale(1.09,.78) }
+        67% { transform: translateY(.36px) scale(.95,1.045) }
+        80% { transform: translateY(.1px) scale(1.025,.965) }
+      }
+      @keyframes si_pix_link {
+        0%, 92%, 100% { transform: scale(1) }
+        18% { transform: scale(.94,.87) }
+        40% { transform: scale(1.055,.96) }
+        58% { transform: scale(.97,.915) }
+        74% { transform: scale(1.02,1) }
+      }
+      @keyframes si_pix_transfer {
+        0%, 95%, 100% { transform: translateX(0) scaleX(1) }
+        22% { transform: translateX(-6px) scaleX(.36); animation-timing-function: ease-in }
+        39% { transform: translateX(0) scaleX(.62); animation-timing-function: ease-out }
+        56% { transform: translateX(6px) scaleX(.36) }
+        78% { transform: translateX(-.42px) scaleX(1.05) }
+      }
+      @keyframes si_pix_flash {
+        0%, 100% { transform: translate(0,0) scale(1) }
+        24%, 48% { transform: translate(-.38px,.38px) scale(.35) }
+        71% { transform: translate(.26px,-.26px) scale(1.18) }
+        85% { transform: translate(-.1px,.1px) scale(.94) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_pix_cap_mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <path fill="white" d="M6.12 6.04 9.75 2.41C10.99 1.17 13.01 1.17 14.25 2.41L17.88 6.04C16.74 6.04 16.14 6.39 15.45 6.99L12.49 9.57Q12 10 11.51 9.57L8.55 6.99C7.86 6.39 7.26 6.04 6.12 6.04Z"/>
+    </mask>
+    <g id="si_pix_cap" mask="url(#si_pix_cap_mask)">
+      <path fill="#00A38F" d="M5 1H19V11H5Z"/>
+      <path fill="#30DCC0" d="M12 1.5 6 11H18Z"/>
+    </g>
+    <mask id="si_pix_bridge_mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <path fill="white" d="M2.41 9.75 4.6 7.56H6.1Q6.89 7.56 7.56 8.16L10.45 10.67C11.32 11.44 12.68 11.44 13.55 10.67L16.44 8.16Q17.11 7.56 17.9 7.56H19.4L21.59 9.75C22.83 10.99 22.83 13.01 21.59 14.25L19.4 16.44H17.9Q17.11 16.44 16.44 15.84L13.55 13.33C12.68 12.56 11.32 12.56 10.45 13.33L7.56 15.84Q6.89 16.44 6.1 16.44H4.6L2.41 14.25C1.17 13.01 1.17 10.99 2.41 9.75Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pix_top si_pix_play">
+    <g class="si_pix_replay">
+      <use href="#si_pix_cap"/>
+      <g class="si_pix_flash si_pix_play">
+        <g class="si_pix_replay">
+          <path d="M8.35 5.7 9.47 4.58" fill="none" stroke="white" stroke-width="1" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_pix_link si_pix_play">
+    <g class="si_pix_replay">
+      <g mask="url(#si_pix_bridge_mask)">
+        <path fill="#00A38F" d="M1 7H23V17H1Z"/>
+        <g class="si_pix_light si_pix_play">
+          <g class="si_pix_replay">
+            <path fill="#30DCC0" d="M6.95 7C2.95 11 2.95 13 6.95 17H17.05C21.05 13 21.05 11 17.05 7Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_pix_bottom si_pix_play">
+    <g class="si_pix_replay">
+      <use href="#si_pix_cap" transform="translate(0 24) scale(1 -1)"/>
+    </g>
+  </g>
+</svg>
