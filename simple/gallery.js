@@ -2065,5 +2065,6 @@ const simpleIcons = {
 "si_nicehash":{"title":"NiceHash","slug":"nicehash","hex":"FBC342","source":"https://www.nicehash.com/nicehash-media","guidelines":"https://www.nicehash.com/nicehash-media","group":2,"jelly":"Coin"},
 "si_niconico":{"title":"niconico","slug":"niconico","hex":"231815","source":"https://www.nicovideo.jp","group":8,"jelly":"Monitor"},
 "si_nike":{"title":"Nike","slug":"nike","hex":"111111","source":"https://www.nike.com","group":8,"jelly":"Check"},
-"si_nikon":{"title":"Nikon","slug":"nikon","hex":"FFE100","source":"https://www.nikon.com","guidelines":"https://www.nikon.com/usage/group-info","group":3,"jelly":"Sun"}
+"si_nikon":{"title":"Nikon","slug":"nikon","hex":"FFE100","source":"https://www.nikon.com","guidelines":"https://www.nikon.com/usage/group-info","group":3,"jelly":"Sun"},
+"si_nim":{"title":"Nim","slug":"nim","hex":"FFE953","source":"https://nim-lang.org","group":3,"jelly":"Star"}
 }
