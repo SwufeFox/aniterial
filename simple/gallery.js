@@ -1967,5 +1967,6 @@ const simpleIcons = {
 "si_monzo":{"title":"Monzo","slug":"monzo","hex":"14233C","source":"https://monzo.com/press/","group":5,"jelly":"Wallet"},
 "si_moo":{"title":"Moo","slug":"moo","hex":"00945E","source":"https://www.moo.com/uk/about/press","group":4,"jelly":"Sprout"},
 "si_moodle":{"title":"Moodle","slug":"moodle","hex":"F98012","source":"https://moodle.com/trademarks","guidelines":"https://moodle.com/trademarks","group":2,"jelly":"GraduationCap"},
-"si_moonrepo":{"title":"Moonrepo","slug":"moonrepo","hex":"6F53F3","source":"https://moonrepo.dev","group":5,"jelly":"Moon"}
+"si_moonrepo":{"title":"Moonrepo","slug":"moonrepo","hex":"6F53F3","source":"https://moonrepo.dev","group":5,"jelly":"Moon"},
+"si_moonshotai":{"title":"Moonshot AI","slug":"moonshotai","hex":"000000","source":"https://www.moonshot.cn","group":8,"jelly":"Globe"}
 }
