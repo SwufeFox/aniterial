@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_neptune" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_neptune_disc,.si_neptune_wave{transform-origin:12px 12px}
+    .si_neptune_tide{transform-origin:12px 18px}
+    .si_neptune_dot{transform-origin:5.7px 15.9px}
+    @media (prefers-reduced-motion:no-preference){
+      .si_neptune_load,.si_neptune:hover .si_neptune_play{animation:var(--si_neptune_action) 800ms ease-in-out}
+      .si_neptune:hover .si_neptune_load{transform:none!important;stroke-dashoffset:0!important}
+      .si_neptune_disc{--si_neptune_action:si_neptune_beat}
+      .si_neptune_tide{--si_neptune_action:si_neptune_swell}
+      .si_neptune_wave{--si_neptune_action:si_neptune_amplitude}
+      .si_neptune_dot{--si_neptune_action:si_neptune_bounce}
+      .si_neptune_draw{--si_neptune_action:si_neptune_signal}
+      .si_neptune_draw.si_neptune_load,.si_neptune:hover .si_neptune_draw.si_neptune_play{animation-timing-function:linear}
+      @keyframes si_neptune_beat{
+        0%,59%,95%,100%{transform:none}
+        9%{transform:scale(1.045,.89)}
+        22%{transform:scale(.97,1.048)}
+        38%{transform:scale(1.022,.974)}
+        73%{transform:scale(1.025,.958)}
+        84%{transform:scale(.99,1.015)}
+      }
+      @keyframes si_neptune_swell{
+        0%,100%{transform:none}
+        18%{transform:translateY(-.4px) rotate(7deg)}
+        45%{transform:translateY(.25px) rotate(-8deg)}
+        70%{transform:translateY(-.22px) rotate(5deg)}
+        87%{transform:rotate(-2deg)}
+      }
+      @keyframes si_neptune_amplitude{
+        0%,100%{transform:none}
+        9%{transform:scaleY(.54)}
+        21%{transform:scaleY(1.12)}
+        36%{transform:scaleY(.85)}
+        52%{transform:scaleY(1.09)}
+        67%{transform:scaleY(.9)}
+        80%{transform:scaleY(1.055)}
+        91%{transform:scaleY(.985)}
+      }
+      @keyframes si_neptune_signal{
+        0%,8%{stroke-dashoffset:103}
+        76%,100%{stroke-dashoffset:0}
+      }
+      @keyframes si_neptune_bounce{
+        0%,100%{transform:none}
+        10%{transform:translateY(.38px) scale(1.26,.7)}
+        20%{transform:translate(-.26px,-.53px) scale(.88,1.18)}
+        34%{transform:translateY(.43px) scale(1.24,.78)}
+        48%{transform:translate(-.21px,-.52px) scale(.9,1.15)}
+        65%{transform:translateY(.39px) scale(1.22,.77)}
+        78%{transform:translateY(-.36px) scale(.95,1.13)}
+        90%{transform:translateY(.11px) scale(1.07,.92)}
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_neptune_rim"><circle cx="12" cy="12" r="10.5"/></clipPath>
+    <path id="si_neptune_curve" pathLength="100" d="M6.45 12.05C6.8 10.04 7.24 8.2 8.05 8.2C9.34 8.2 9.72 15.8 11 15.8S12.72 8.2 14 8.2S15.72 15.8 17 15.8C17.83 15.8 18.14 13.75 18.45 12.1"/>
+  </defs>
+  <g class="si_neptune_disc si_neptune_load">
+    <g class="si_neptune_disc si_neptune_play">
+      <g clip-path="url(#si_neptune_rim)">
+        <path fill="#5662DC" d="M0 0H24V24H0Z"/>
+        <g class="si_neptune_tide si_neptune_load">
+          <g class="si_neptune_tide si_neptune_play">
+            <path fill="#3D42C2" d="M-2 15.2C8 24.1 13.3 13.3 26 19.8V27H-2Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_neptune_wave si_neptune_load" fill="none" stroke-linecap="round">
+        <g class="si_neptune_wave si_neptune_play">
+          <use href="#si_neptune_curve" stroke="#8E9BF6" stroke-width="1.32"/>
+          <g class="si_neptune_draw si_neptune_load" stroke="#fff" stroke-width="1.54" stroke-dasharray="102 130">
+            <g class="si_neptune_draw si_neptune_play">
+              <use href="#si_neptune_curve"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g class="si_neptune_dot si_neptune_load">
+        <g class="si_neptune_dot si_neptune_play">
+          <circle cx="5.7" cy="15.9" r="1.04" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
