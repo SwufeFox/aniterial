@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_passport" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_passport_piece, .si_passport_piece > g {
+        transform-origin: var(--si_passport_pivot);
+      }
+      .si_passport_piece, svg.si_passport:hover .si_passport_piece > g {
+        animation: var(--si_passport_motion) cubic-bezier(.32,0,.23,1) backwards;
+      }
+      svg.si_passport:hover .si_passport_piece { transform: none !important }
+      @keyframes si_passport_rise {
+        0%   { transform: scale(1.12,0) }
+        42%  { transform: scale(.9,1.02) }
+        62%  { transform: scale(1.09,.9) }
+        81%  { transform: scale(.98,1.012) }
+        100% { transform: scale(1,1) }
+      }
+      @keyframes si_passport_arch {
+        0%   { transform: rotate(-38deg) scale(0,0) }
+        49%  { transform: rotate(-2deg) scale(.98,1.06) }
+        69%  { transform: rotate(-5deg) scale(.95,.94) }
+        86%  { transform: rotate(0deg) scale(1.012,1.014) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_passport_turn {
+        0%   { transform: rotate(-34deg) scale(0,0) }
+        46%  { transform: rotate(-4deg) scale(1.08,1.01) }
+        66%  { transform: rotate(1deg) scale(.93,.96) }
+        84%  { transform: rotate(-1deg) scale(1.018,1) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_passport_lock {
+        0%   { transform: rotate(-41deg) scale(0,0) }
+        46%  { transform: rotate(2deg) scale(1.06,.96) }
+        68%  { transform: rotate(-5deg) scale(.88,1.06) }
+        86%  { transform: rotate(1deg) scale(1.025,.99) }
+        100% { transform: rotate(0deg) scale(1,1) }
+      }
+      @keyframes si_passport_flash {
+        0%   { transform: translate(2.2px,-2.2px) }
+        44%  { transform: translate(-.45px,.42px) }
+        70%  { transform: translate(.19px,-.18px) }
+        100% { transform: translate(0,0) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_passport_stem">
+      <path d="M3.5 11.55Q3.5 10.8 4.25 10.8H7Q7.75 10.8 7.75 11.55V20.2Q7.75 20.92 7.1 21.23L4.67 22.4C4.07 22.69 3.5 22.36 3.5 21.7Z"/>
+    </clipPath>
+    <clipPath id="si_passport_left">
+      <path d="M3.65 8.4A8.5 8.5 0 0 1 10.4 1.65Q11.2 1.5 11.2 2.33V5.23Q11.2 5.78 10.65 5.97A4.25 4.25 0 0 0 7.97 8.65Q7.78 9.2 7.23 9.2H4.33Q3.5 9.2 3.65 8.4Z"/>
+    </clipPath>
+    <clipPath id="si_passport_right">
+      <path d="M12.8 2.33Q12.8 1.5 13.6 1.65A8.5 8.5 0 0 1 20.35 8.4Q20.5 9.2 19.67 9.2H16.77Q16.22 9.2 16.03 8.65A4.25 4.25 0 0 0 13.35 5.97Q12.8 5.78 12.8 5.23Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_passport_piece" style="--si_passport_pivot:5.625px 22px;--si_passport_motion:si_passport_rise 450ms">
+    <g>
+      <g clip-path="url(#si_passport_stem)">
+        <path fill="#009E85" d="M3 10H8V23H3Z"/>
+        <path fill="#007769" d="M3 20C4.2 18.65 5.3 19.64 8 16.84V23H3Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_passport_piece" style="--si_passport_pivot:5.6px 9.2px;--si_passport_motion:si_passport_arch 445ms 95ms">
+    <g>
+      <g clip-path="url(#si_passport_left)">
+        <path fill="#20C997" d="M3 1H12V10H3Z"/>
+        <path fill="#00AF7F" d="M3 7.2C5.36 8.2 6.04 4.67 8.23 4.97Q9.5 5.09 9.92 6.45V10H3Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_passport_piece" style="--si_passport_pivot:12.8px 3.7px;--si_passport_motion:si_passport_turn 445ms 190ms">
+    <g>
+      <g clip-path="url(#si_passport_right)">
+        <path fill="#2BDD77" d="M12 1H21V10H12Z"/>
+        <g class="si_passport_piece" style="--si_passport_pivot:17px 4px;--si_passport_motion:si_passport_flash 380ms 420ms">
+          <g>
+            <path fill="#FFC631" d="M14.5 1C13.87 3.63 15.81 4.26 17.06 4.75C18.64 5.38 18.4 7.04 19.84 6.5L21 5V.5Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_passport_piece" style="--si_passport_pivot:18.35px 10.8px;--si_passport_motion:si_passport_lock 465ms 285ms">
+    <g>
+      <path fill="#05BED6" d="M16.77 10.8H19.67Q20.5 10.8 20.35 11.6A8.5 8.5 0 0 1 12.8 18.46Q12 18.54 12 17.75V14.97Q12 14.33 12.65 14.2A4.25 4.25 0 0 0 16.03 11.35Q16.22 10.8 16.77 10.8Z"/>
+    </g>
+  </g>
+</svg>
