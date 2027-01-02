@@ -1995,5 +1995,6 @@ const simpleIcons = {
 "si_myanimelist":{"title":"MyAnimeList","slug":"myanimelist","hex":"2E51A2","source":"https://myanimelist.net/wrap-up/anime-logo-mobile.svg","aliases":{"aka":["MAL"]},"group":5,"jelly":"Knowledge"},
 "si_myget":{"title":"MyGet","slug":"myget","hex":"0C79CE","source":"https://docs.myget.org","group":5,"jelly":"Model"},
 "si_myob":{"title":"MYOB","slug":"myob","hex":"7B14EF","source":"https://www.myob.com","group":6,"jelly":"Wallet"},
-"si_myshows":{"title":"MyShows","slug":"myshows","hex":"CC0000","source":"https://myshows.me","group":1,"jelly":"Monitor"}
+"si_myshows":{"title":"MyShows","slug":"myshows","hex":"CC0000","source":"https://myshows.me","group":1,"jelly":"Monitor"},
+"si_myspace":{"title":"Myspace","slug":"myspace","hex":"030303","source":"https://myspace.com","group":8,"jelly":"Users"}
 }
