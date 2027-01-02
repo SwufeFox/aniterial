@@ -2240,5 +2240,6 @@ const simpleIcons = {
 "si_pandas":{"title":"pandas","slug":"pandas","hex":"150458","source":"https://pandas.pydata.org/about/citing.html","guidelines":"https://pandas.pydata.org/about/citing.html","group":5,"jelly":"Board"},
 "si_pandoc":{"title":"Pandoc","slug":"pandoc","hex":"4093DA","source":"https://github.com/tarleb/pandoc-logo/blob/1c547bbfaefa7e842c67e617775a44bc2342db8e/pandoc.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"File"},
 "si_pandora":{"title":"Pandora","slug":"pandora","hex":"224099","source":"https://www.pandoraforbrands.com","group":5,"jelly":"Pause"},
-"si_pangolin":{"title":"Pangolin","slug":"pangolin","hex":"F36118","source":"https://github.com/fosrl/pangolin/blob/b4c01349d19c65c60b189c735a3e3f7e9ab8f9f0/public/logo/pangolin_orange.svg","group":2,"jelly":"Flame"}
+"si_pangolin":{"title":"Pangolin","slug":"pangolin","hex":"F36118","source":"https://github.com/fosrl/pangolin/blob/b4c01349d19c65c60b189c735a3e3f7e9ab8f9f0/public/logo/pangolin_orange.svg","group":2,"jelly":"Flame"},
+"si_pantheon":{"title":"Pantheon","slug":"pantheon","hex":"FFDC28","source":"https://projects.invisionapp.com/boards/8UOJQWW2J3G5#/1145336","guidelines":"https://projects.invisionapp.com/boards/8UOJQWW2J3G5#/1145336","group":3,"jelly":"Bolt"}
 }
