@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_perplexity" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_perplexity_net, svg.si_perplexity:hover .si_perplexity_net > g {
+        transform-origin: 12px 12px;
+        animation: si_perplexity_breathe 740ms ease-in-out;
+      }
+      .si_perplexity_tip, svg.si_perplexity:hover .si_perplexity_tip > g {
+        transform-origin: 12px 16.25px;
+        animation: si_perplexity_answer 800ms ease-in-out;
+      }
+      .si_perplexity_route, svg.si_perplexity:hover .si_perplexity_route > g {
+        animation: si_perplexity_search 800ms linear;
+      }
+      .si_perplexity_fork, svg.si_perplexity:hover .si_perplexity_fork > g {
+        animation: si_perplexity_return 800ms linear;
+      }
+      .si_perplexity_spine, svg.si_perplexity:hover .si_perplexity_spine > g {
+        animation: si_perplexity_merge 800ms linear;
+      }
+      svg.si_perplexity:hover .si_perplexity_net, svg.si_perplexity:hover .si_perplexity_tip {
+        transform: none !important;
+      }
+      svg.si_perplexity:hover .si_perplexity_signal > g {
+        stroke-dashoffset: 7 !important;
+      }
+      @keyframes si_perplexity_breathe {
+        0%, 100% { transform: scale(1); }
+        12% { transform: scale(1.055,.84); }
+        31% { transform: scale(.96,1.055); }
+        48% { transform: scale(1.025,.965); }
+        64% { transform: scale(.99,1.02); }
+        80% { transform: scale(1.04,.925); }
+      }
+      @keyframes si_perplexity_search {
+        0% { stroke-dashoffset: 7; }
+        86%, 100% { stroke-dashoffset: -48; }
+      }
+      @keyframes si_perplexity_return {
+        0%, 32% { stroke-dashoffset: 7; }
+        64%, 100% { stroke-dashoffset: -17; }
+      }
+      @keyframes si_perplexity_merge {
+        0%, 40% { stroke-dashoffset: 7; }
+        74% { stroke-dashoffset: -1.5; }
+        86%, 100% { stroke-dashoffset: -8.5; }
+      }
+      @keyframes si_perplexity_answer {
+        0%, 58%, 100% { transform: scale(1); }
+        74% { transform: scale(1.16,.52); }
+        84% { transform: scale(.96,1.11); }
+        92% { transform: scale(1.03,.945); }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_perplexity_net" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <g stroke="#06838F">
+        <path d="M6 8.25V2.55L12 8.25L18 2.55V8.25"/>
+        <path d="M6 16.25H3V8.25H21V16.25H18"/>
+      </g>
+      <g stroke="#0FB6C8">
+        <path d="M12 8.25L6 14.15V21.45L12 16.25L18 21.45V14.15Z"/>
+        <path d="M12 2.3V16.25"/>
+        <g class="si_perplexity_tip">
+          <g><path d="M12 16.25V21.7"/></g>
+        </g>
+      </g>
+      <g class="si_perplexity_signal" stroke="#5AF4D5" stroke-width="1.12" stroke-dasharray="6.5 60" stroke-dashoffset="7">
+        <g class="si_perplexity_route">
+          <g>
+            <path d="M12 2.3V8.25L6 2.55V8.25H3V16.25H6V21.45L12 16.25M12 2.3V8.25L18 2.55V8.25H21V16.25H18V21.45L12 16.25"/>
+          </g>
+        </g>
+        <g class="si_perplexity_fork">
+          <g><path d="M6 8.25H12L6 14.15V16.25M18 8.25H12L18 14.15V16.25"/></g>
+        </g>
+        <g class="si_perplexity_spine">
+          <g><path d="M12 8.25V16.25"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
