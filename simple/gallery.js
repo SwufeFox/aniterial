@@ -2153,5 +2153,6 @@ const simpleIcons = {
 "si_opensourceinitiative":{"title":"Open Source Initiative","slug":"opensourceinitiative","hex":"3DA639","source":"https://opensource.org/logo-usage-guidelines","guidelines":"https://opensource.org/logo-usage-guidelines","group":4,"jelly":"Status"},
 "si_open3d":{"title":"Open3D","slug":"open3d","hex":"000000","source":"https://github.com/isl-org/Open3D/blob/2ae042aa74ad3917afd891e36798ffe687513662/cpp/apps/Open3DViewer/icon.svg","group":8,"jelly":"Gem"},
 "si_openaigym":{"title":"OpenAI Gym","slug":"openaigym","hex":"0081A5","source":"https://gym.openai.com","group":5,"jelly":"Model"},
-"si_openapiinitiative":{"title":"OpenAPI Initiative","slug":"openapiinitiative","hex":"6BA539","source":"https://www.openapis.org/faq/style-guide","guidelines":"https://www.openapis.org/faq/style-guide","group":4,"jelly":"Target"}
+"si_openapiinitiative":{"title":"OpenAPI Initiative","slug":"openapiinitiative","hex":"6BA539","source":"https://www.openapis.org/faq/style-guide","guidelines":"https://www.openapis.org/faq/style-guide","group":4,"jelly":"Target"},
+"si_openbao":{"title":"OpenBao","slug":"openbao","hex":"336D5C","source":"https://github.com/openbao/artwork/blob/8f75904040f9ca4fcba2b7a46581ecee536315b5/black/openbao-single-black.svg","guidelines":"https://openbao.org/docs/policies/brand/","license":{"type":"CC-BY-SA-4.0"},"group":4,"jelly":"Inbox"}
 }
