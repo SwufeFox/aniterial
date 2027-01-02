@@ -2023,5 +2023,6 @@ const simpleIcons = {
 "si_nec":{"title":"NEC","slug":"nec","hex":"1414A0","source":"https://commons.wikimedia.org/wiki/File:NEC_logo.svg","group":5,"jelly":"Terminal"},
 "si_nederlandsespoorwegen":{"title":"Nederlandse Spoorwegen","slug":"nederlandsespoorwegen","hex":"003082","source":"https://www.ns.nl/platform/fundamentals/icons.html","guidelines":"https://www.ns.nl/platform/fundamentals","group":5,"jelly":"Restore"},
 "si_neo4j":{"title":"Neo4j","slug":"neo4j","hex":"4581C3","source":"https://neo4j.com/brand/#logo","guidelines":"https://neo4j.com/brand/#logo","group":5,"jelly":"Branch"},
-"si_neon":{"title":"Neon","slug":"neon","hex":"34D59A","source":"https://neon.com/brand","guidelines":"https://neon.com/brand","group":4,"jelly":"Bookmark"}
+"si_neon":{"title":"Neon","slug":"neon","hex":"34D59A","source":"https://neon.com/brand","guidelines":"https://neon.com/brand","group":4,"jelly":"Bookmark"},
+"si_neovim":{"title":"Neovim","slug":"neovim","hex":"57A143","source":"https://neovim.io","license":{"type":"CC-BY-SA-3.0"},"group":4,"jelly":"Enter"}
 }

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_neovim" viewBox="0 0 24 24" width="128" height="128" role="img" aria-label="Neovim">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_neovim_left { transform-origin: 2.75px 6.64px }
+      .si_neovim_inset { transform-origin: 5.25px 14.3px }
+      .si_neovim_fold { transform-origin: 6.36px 2.96px }
+      .si_neovim_right { transform-origin: 21.25px 17.36px }
+      .si_neovim_start, svg.si_neovim:hover .si_neovim_replay {
+        animation: var(--si_neovim_action) 800ms cubic-bezier(.33,0,.2,1);
+      }
+      .si_neovim_left { --si_neovim_action: si_neovim_open }
+      .si_neovim_inset { --si_neovim_action: si_neovim_flash }
+      .si_neovim_fold { --si_neovim_action: si_neovim_unroll }
+      .si_neovim_right { --si_neovim_action: si_neovim_close }
+      svg.si_neovim:hover .si_neovim_start {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_neovim_open {
+        0% { transform: translateY(.6px) rotate(7deg) scale(.15,.76) }
+        32% { transform: rotate(2.2deg) scale(1.06,1.035) }
+        48% { transform: rotate(-.8deg) scale(.91,.97) }
+        63% { transform: rotate(.45deg) scale(1.018,1.009) }
+        78%,100% { transform: none }
+      }
+      @keyframes si_neovim_flash {
+        0%,12% { opacity: 0; transform: scale(.44,.1) }
+        31% { opacity: 1 }
+        40% { transform: scale(1.08,1.07) }
+        55% { transform: scale(.95,.96) }
+        73%,100% { transform: none }
+      }
+      @keyframes si_neovim_unroll {
+        0%,13% { opacity: 0; transform: rotate(58.1deg) scale(.07,.76) rotate(-58.1deg) }
+        23% { opacity: 1 }
+        56% { transform: rotate(58.1deg) scale(1.042,.94) rotate(-58.1deg) }
+        69% { transform: rotate(58.1deg) scale(.965,1.03) rotate(-58.1deg) }
+        81% { transform: rotate(58.1deg) scale(1.009,.99) rotate(-58.1deg) }
+        93%,100% { transform: rotate(58.1deg) scale(1) rotate(-58.1deg) }
+      }
+      @keyframes si_neovim_close {
+        0%,41% { opacity: 0; transform: translateY(-.6px) rotate(7deg) scale(.12,.72) }
+        53% { opacity: 1 }
+        71% { transform: rotate(2.5deg) scale(1.055,1.038) }
+        84% { transform: rotate(-1deg) scale(.91,.966) }
+        94% { transform: rotate(.34deg) scale(1.019,1.009) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_neovim_left si_neovim_start">
+    <g class="si_neovim_left si_neovim_replay">
+      <path fill="#137FF4" d="M2.75 7.18Q2.75 6.64 3.12 6.27L3.19 6.2Q3.6 5.79 3.94 6.33L7.54 12.1Q7.75 12.44 7.75 12.95V21.35C7.75 22.22 7.12 22.45 6.49 21.82L3.15 18.48Q2.75 18.08 2.75 17.51Z"/>
+      <g class="si_neovim_inset si_neovim_start">
+        <g class="si_neovim_inset si_neovim_replay">
+          <path fill="#5BC3FF" d="M4.02 9.7C4.02 9.29 4.43 9.16 4.68 9.56L6.38 12.29Q6.55 12.56 6.55 12.91V18.95Q6.55 19.63 6.05 19.13L4.31 17.39Q4.02 17.1 4.02 16.64Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_neovim_fold si_neovim_start">
+    <g class="si_neovim_fold si_neovim_replay">
+      <path fill="#17C899" d="M5.12 4.2L7.1 2.22C7.79 1.53 8.31 1.67 8.8 2.47L18.98 18.82Q19.32 19.36 18.88 19.8L16.9 21.78C16.21 22.47 15.69 22.33 15.2 21.53L5.02 5.18Q4.68 4.64 5.12 4.2Z"/>
+    </g>
+  </g>
+  <g class="si_neovim_right si_neovim_start">
+    <g class="si_neovim_right si_neovim_replay">
+      <path fill="#45BE42" d="M21.25 16.82Q21.25 17.36 20.88 17.73L20.81 17.8Q20.4 18.21 20.06 17.67L16.46 11.9Q16.25 11.56 16.25 11.05V2.65C16.25 1.78 16.88 1.55 17.51 2.18L20.85 5.52Q21.25 5.92 21.25 6.49Z"/>
+    </g>
+  </g>
+</svg>
