@@ -2100,5 +2100,6 @@ const simpleIcons = {
 "si_nuke":{"title":"Nuke","slug":"nuke","hex":"000000","source":"https://www.foundry.com/products/nuke","group":8,"jelly":"Warning"},
 "si_numba":{"title":"Numba","slug":"numba","hex":"00A3E0","source":"https://github.com/numba/numba/blob/0db8a2bcd0f53c0d0ad8a798432fb3f37f14af27/docs/_static/numba-blue-icon-rgb.svg","group":5,"jelly":"Bolt"},
 "si_numpy":{"title":"NumPy","slug":"numpy","hex":"013243","source":"https://numpy.org/press-kit/","guidelines":"https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md","group":5,"jelly":"Model"},
-"si_nunjucks":{"title":"Nunjucks","slug":"nunjucks","hex":"1C4913","source":"https://github.com/mozilla/nunjucks/blob/fd500902d7c88672470c87170796de52fc0f791a/docs/img/favicon.png","group":4,"jelly":"Columns"}
+"si_nunjucks":{"title":"Nunjucks","slug":"nunjucks","hex":"1C4913","source":"https://github.com/mozilla/nunjucks/blob/fd500902d7c88672470c87170796de52fc0f791a/docs/img/favicon.png","group":4,"jelly":"Columns"},
+"si_nushell":{"title":"Nushell","slug":"nushell","hex":"4E9A06","source":"https://github.com/nushell/nushell/blob/3016d7a64ccb2c2eac9f735f6144fc896ea724a5/assets/icons/nushell-original.png","group":4,"jelly":"Prompt"}
 }
