@@ -2235,5 +2235,6 @@ const simpleIcons = {
 "si_pagseguro":{"title":"PagSeguro","slug":"pagseguro","hex":"FFC801","source":"https://pagseguro.uol.com.br","group":3,"jelly":"Coin"},
 "si_palantir":{"title":"Palantir","slug":"palantir","hex":"101113","source":"https://github.com/palantir/conjure/blob/1b0d450dc52c4822b4c9d1da8c61ad7f78855fe5/docs/media/palantir-logo.svg","group":8,"jelly":"Eye"},
 "si_paloaltonetworks":{"title":"Palo Alto Networks","slug":"paloaltonetworks","hex":"F04E23","source":"https://www.paloaltonetworks.com","guidelines":"https://www.paloaltonetworks.com/company/brand","group":1,"jelly":"Priority"},
-"si_paloaltosoftware":{"title":"Palo Alto Software","slug":"paloaltosoftware","hex":"83DA77","source":"https://www.paloalto.com","group":4,"jelly":"Chevron"}
+"si_paloaltosoftware":{"title":"Palo Alto Software","slug":"paloaltosoftware","hex":"83DA77","source":"https://www.paloalto.com","group":4,"jelly":"Chevron"},
+"si_panasonic":{"title":"Panasonic","slug":"panasonic","hex":"0049AB","source":"https://www.panasonic.com","guidelines":"https://holdings.panasonic/global/terms-of-use.html","group":5,"jelly":"Columns"}
 }
