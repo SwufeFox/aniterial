@@ -14,9 +14,10 @@
       }
       svg.si_litecoin:hover .si_litecoin_load {
         transform: none !important;
-        opacity: 1 !important;
         stroke-dashoffset: 0 !important
       }
+      svg.si_litecoin:hover .si_litecoin_face.si_litecoin_load,
+      svg.si_litecoin:hover .si_litecoin_bar.si_litecoin_load { opacity: 1 !important }
       @keyframes si_litecoin_flip {
         0%, 100% { transform: none }
         13% { transform: translateY(.65px) rotate(-9deg) scale(1.045,.935) }
@@ -27,9 +28,10 @@
       }
       @keyframes si_litecoin_turn {
         0%, 13%, 100% { transform: none }
-        33% { transform: translateX(2.25px) scaleX(.78) }
-        38% { transform: translateX(0) scaleX(.04) }
-        43% { transform: translateX(-2.25px) scaleX(.78) }
+        33% { transform: translateX(2.25px) scaleX(.78); opacity: 1 }
+        36.5%, 39.5% { opacity: 0 }
+        38% { transform: translateX(0) scaleX(.4) }
+        43% { transform: translateX(-2.25px) scaleX(.78); opacity: 1 }
         64% { transform: translateX(.18px) rotate(4deg) }
         82% { transform: translateX(-.08px) rotate(-2deg) }
       }
