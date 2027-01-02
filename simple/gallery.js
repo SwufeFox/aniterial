@@ -2230,5 +2230,6 @@ const simpleIcons = {
 "si_paddypower":{"title":"Paddy Power","slug":"paddypower","hex":"004833","source":"https://www.paddypower.com","group":4,"jelly":"Check"},
 "si_padlet":{"title":"Padlet","slug":"padlet","hex":"FF4081","source":"https://legal.padlet.com/trademark","guidelines":"https://legal.padlet.com/trademark","group":7,"jelly":"Share"},
 "si_pagekit":{"title":"Pagekit","slug":"pagekit","hex":"212121","source":"https://pagekit.com/logo-guide","guidelines":"https://pagekit.com/logo-guide","group":8,"jelly":"File"},
-"si_pagerduty":{"title":"PagerDuty","slug":"pagerduty","hex":"06AC38","source":"https://www.pagerduty.com/brand/","guidelines":"https://www.pagerduty.com/brand/","group":4,"jelly":"Plan"}
+"si_pagerduty":{"title":"PagerDuty","slug":"pagerduty","hex":"06AC38","source":"https://www.pagerduty.com/brand/","guidelines":"https://www.pagerduty.com/brand/","group":4,"jelly":"Plan"},
+"si_pagespeedinsights":{"title":"PageSpeed Insights","slug":"pagespeedinsights","hex":"4285F4","source":"https://developers.google.com/web/fundamentals/performance/speed-tools/","group":5,"jelly":"Monitor"}
 }
