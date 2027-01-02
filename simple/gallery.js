@@ -2277,5 +2277,6 @@ const simpleIcons = {
 "si_perforce":{"title":"Perforce","slug":"perforce","hex":"4C00FF","source":"https://brandfolder.com/perforce/public-logos","group":6,"jelly":"Link"},
 "si_perl":{"title":"Perl","slug":"perl","hex":"0073A1","source":"https://github.com/metacpan/perl-assets/blob/56b555711934dde8fd0b20ec29ecc3bf81a3d493/blessed/src/010.svg","group":5,"jelly":"Globe"},
 "si_perplexity":{"title":"Perplexity","slug":"perplexity","hex":"1FB8CD","source":"https://www.perplexity.ai","group":5,"jelly":"Expand"},
-"si_persistent":{"title":"Persistent","slug":"persistent","hex":"FD5F07","source":"https://www.persistent.com/company-overview/branding-guidelines/#nav-persistent-logo","guidelines":"https://www.persistent.com/company-overview/branding-guidelines/#nav-persistent-logo","group":2,"jelly":"Link"}
+"si_persistent":{"title":"Persistent","slug":"persistent","hex":"FD5F07","source":"https://www.persistent.com/company-overview/branding-guidelines/#nav-persistent-logo","guidelines":"https://www.persistent.com/company-overview/branding-guidelines/#nav-persistent-logo","group":2,"jelly":"Link"},
+"si_personio":{"title":"Personio","slug":"personio","hex":"000000","source":"https://www.personio.com","group":8,"jelly":"Edit"}
 }

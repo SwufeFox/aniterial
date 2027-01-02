@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_personio" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_personio_pen, .si_personio_pen > g { transform-origin: 11.4px 12px }
+      .si_personio_dot, .si_personio_dot > g { transform-origin: 15.25px 18.4px }
+      .si_personio_line, .si_personio_line > g { transform-origin: 4px 21.5px }
+      .si_personio_pen, svg.si_personio:hover .si_personio_pen > g {
+        animation: si_personio_flex 600ms ease-in-out
+      }
+      .si_personio_stem, svg.si_personio:hover .si_personio_stem > g {
+        animation: si_personio_write 138ms cubic-bezier(.4,0,.32,1) backwards
+      }
+      .si_personio_bowl, svg.si_personio:hover .si_personio_bowl > g {
+        animation: si_personio_write 307ms cubic-bezier(.24,.04,.62,1) 138ms backwards
+      }
+      .si_personio_dot, svg.si_personio:hover .si_personio_dot > g {
+        animation: si_personio_tap 303ms ease-in-out 429ms backwards
+      }
+      .si_personio_line, svg.si_personio:hover .si_personio_line > g {
+        animation: si_personio_sign 245ms ease-out 555ms backwards
+      }
+      svg.si_personio:hover :is(.si_personio_pen,.si_personio_dot,.si_personio_line,.si_personio_stem,.si_personio_bowl) {
+        transform: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important
+      }
+      @keyframes si_personio_write {
+        0% { stroke-dashoffset: 101; opacity: 0 }
+        8% { opacity: 1 }
+        100% { stroke-dashoffset: 0; opacity: 1 }
+      }
+      @keyframes si_personio_flex {
+        0%,100% { transform: scale(1) }
+        21% { transform: scale(.97,1.055) }
+        33% { transform: scale(1.025,.965) }
+        53% { transform: scale(1.035,1.032) }
+        75% { transform: scale(.968,1.018) }
+        88% { transform: scale(1.012,.985) }
+      }
+      @keyframes si_personio_tap {
+        0% { opacity: 0; transform: translate(-.55px,-2.9px) scale(.14,.14) }
+        20% { opacity: 1; transform: translate(-.1px,-.8px) scale(.86,1.18) }
+        33% { transform: translate(0,.17px) scale(1.31,.69) }
+        54% { transform: translate(0,-.69px) scale(.9,1.11) }
+        72% { transform: translate(0,.08px) scale(1.09,.91) }
+        87% { transform: translate(0,-.12px) scale(.98,1.03) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+      @keyframes si_personio_sign {
+        0% { stroke-dashoffset: 101; opacity: 0; transform: scale(1,1) }
+        10% { opacity: 1 }
+        60% { stroke-dashoffset: 0; transform: scale(1.087,.86) }
+        80% { transform: scale(.97,1.12) }
+        100% { stroke-dashoffset: 0; opacity: 1; transform: scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <path id="si_personio_down" pathLength="100" d="M13.18 7.1Q11.4 12.6 9.78 17.41"/>
+    <path id="si_personio_loop" pathLength="100" d="M3.91 11.69C1.3 11.8 3.04 9.57 5.48 7.92C9.91 4.92 15.58 2.52 18.65 2.52C20.58 2.52 21.4 3.13 21.4 4.09C21.4 6.32 16.39 9.67 13.37 11.34C10.8 12.76 8.05 13.99 7.35 13.58"/>
+    <mask id="si_personio_overlap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <use href="#si_personio_down" fill="none" stroke="white" stroke-width="2.18"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke="#FFB925" stroke-linecap="round" stroke-dasharray="101 210">
+    <g class="si_personio_pen">
+      <g>
+        <g class="si_personio_stem" stroke-width="2.18">
+          <g><use href="#si_personio_down"/></g>
+        </g>
+        <g class="si_personio_bowl" stroke-width="1.98">
+          <g>
+            <use href="#si_personio_loop"/>
+            <use href="#si_personio_loop" mask="url(#si_personio_overlap)" stroke="#F58B14"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_personio_line" stroke="#F58B14" stroke-width="1.88">
+      <g><path pathLength="100" d="M4 21.5H20"/></g>
+    </g>
+  </g>
+  <g class="si_personio_dot" fill="#F58B14">
+    <g><circle cx="15.25" cy="17.08" r="1.32"/></g>
+  </g>
+</svg>
