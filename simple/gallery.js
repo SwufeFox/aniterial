@@ -2226,5 +2226,6 @@ const simpleIcons = {
 "si_packer":{"title":"Packer","slug":"packer","hex":"02A8EF","source":"https://www.hashicorp.com/brand","guidelines":"https://www.hashicorp.com/brand","group":5,"jelly":"Knowledge"},
 "si_packt":{"title":"Packt","slug":"packt","hex":"F37143","source":"https://www.packtpub.com","group":2,"jelly":"Code"},
 "si_paddle":{"title":"Paddle","slug":"paddle","hex":"FDDD35","source":"https://www.paddle.com","group":3,"jelly":"Sparkles"},
-"si_paddlepaddle":{"title":"PaddlePaddle","slug":"paddlepaddle","hex":"0062B0","source":"https://www.paddlepaddle.org.cn/en","group":5,"jelly":"RunLog"}
+"si_paddlepaddle":{"title":"PaddlePaddle","slug":"paddlepaddle","hex":"0062B0","source":"https://www.paddlepaddle.org.cn/en","group":5,"jelly":"RunLog"},
+"si_paddypower":{"title":"Paddy Power","slug":"paddypower","hex":"004833","source":"https://www.paddypower.com","group":4,"jelly":"Check"}
 }

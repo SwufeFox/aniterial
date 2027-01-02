@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_paddypower" role="img" aria-label="Paddy Power">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_paddypower_letter {
+        --si_paddypower_origin: 5.5px 19.4px;
+        --si_paddypower_action: si_paddypower_pop 540ms ease-in-out var(--si_paddypower_lag, 0ms);
+      }
+      .si_paddypower_stripe {
+        --si_paddypower_origin: 5.5px 13.8px;
+        --si_paddypower_action: si_paddypower_wave 580ms ease-in-out var(--si_paddypower_lag, 0ms);
+      }
+      .si_paddypower_stop {
+        --si_paddypower_origin: 20.8px 18.3px;
+        --si_paddypower_action: si_paddypower_bounce 800ms ease-in-out;
+      }
+      .si_paddypower_auto, svg.si_paddypower:hover .si_paddypower_auto > g {
+        transform-origin: var(--si_paddypower_origin);
+        animation: var(--si_paddypower_action);
+      }
+      svg.si_paddypower:hover .si_paddypower_auto { transform: none !important }
+      @keyframes si_paddypower_pop {
+        0%, 100% { transform: translateY(0) rotate(0deg) scale(1) }
+        12% { transform: translateY(.1px) rotate(0deg) scale(1.04,.84) }
+        30% { transform: translateY(-1.55px) rotate(-2deg) scale(.92,1.09) }
+        50% { transform: translateY(0) rotate(1deg) scale(1.04,.89) }
+        67% { transform: translateY(-.42px) rotate(-.7deg) scale(.98,1.035) }
+        83% { transform: translateY(0) rotate(0deg) scale(1.01,.98) }
+      }
+      @keyframes si_paddypower_wave {
+        0%, 100% { transform: translateY(0) rotate(0deg) }
+        16% { transform: translateY(-.5px) rotate(-5deg) }
+        36% { transform: translateY(.7px) rotate(7deg) }
+        56% { transform: translateY(-.4px) rotate(-4deg) }
+        77% { transform: translateY(.15px) rotate(1deg) }
+      }
+      @keyframes si_paddypower_bounce {
+        0%, 24%, 100% { transform: translate(0,0) scale(1) }
+        30% { transform: translate(0,.3px) scale(1.19,.7) }
+        39% { transform: translate(.55px,-1.45px) scale(.94,1.03) }
+        48% { transform: translate(.25px,.76px) scale(.87,1.2) }
+        55% { transform: translate(0,1.24px) scale(1.31,.64) }
+        71% { transform: translate(.26px,-.54px) scale(.96,1.04) }
+        83% { transform: translate(0,.14px) scale(1.09,.9) }
+        93% { transform: translate(0,-.12px) scale(.99,1.02) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_paddypower_p">
+      <path clip-rule="evenodd" d="M1.46 6.97Q1.36 5.87 2.52 5.74L5.17 5.48C8.02 5.2 9.98 6.82 10.19 9.52C10.45 12.44 8.75 14.46 5.74 14.75L5.36 14.79L5.65 17.99Q5.76 19.2 4.45 19.33L3.92 19.38Q2.7 19.5 2.58 18.25ZM4.5 8.51Q4.47 8.19 4.78 8.16L5.48 8.09C6.68 7.97 7.36 8.66 7.45 9.8C7.57 11.16 6.91 11.99 5.78 12.1L5.12 12.16Q4.86 12.19 4.83 11.91Z"/>
+    </clipPath>
+    <g id="si_paddypower_swell">
+      <path fill="#007457" d="M-2 17C2.5 11.5 7.6 15.8 14 8V23H-2Z"/>
+      <path fill="#1ace95" d="M-2 16.3C2.5 10.8 7.6 15.1 14 7.3V8.95C7.6 16.75 2.5 12.45-2 17.95Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_paddypower_auto si_paddypower_letter">
+    <g>
+      <g clip-path="url(#si_paddypower_p)">
+        <path fill="#009b62" d="M0 4H11V20H0Z"/>
+        <g class="si_paddypower_auto si_paddypower_stripe">
+          <g><use href="#si_paddypower_swell"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(10.08 -.88)" style="--si_paddypower_lag:150ms">
+    <g class="si_paddypower_auto si_paddypower_letter">
+      <g>
+        <g clip-path="url(#si_paddypower_p)">
+          <path fill="#009b62" d="M0 4H11V20H0Z"/>
+          <g class="si_paddypower_auto si_paddypower_stripe">
+            <g><use href="#si_paddypower_swell"/></g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_paddypower_auto si_paddypower_stop">
+    <g><circle cx="20.8" cy="16.55" r="1.75" fill="#1ace95"/></g>
+  </g>
+</svg>
