@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_passbolt" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Passbolt">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_passbolt_lock, .si_passbolt_lock > g { transform-origin: 12px 12px }
+      .si_passbolt_key, .si_passbolt_key > g { transform-origin: 7px 12px }
+      .si_passbolt_pin, .si_passbolt_pin > g { transform-origin: 3.75px 12px }
+      .si_passbolt_lock, svg.si_passbolt:hover .si_passbolt_lock > g {
+        animation: si_passbolt_turn 750ms ease-in-out;
+      }
+      .si_passbolt_key, svg.si_passbolt:hover .si_passbolt_key > g {
+        animation: si_passbolt_insert 800ms ease-in-out;
+      }
+      .si_passbolt_pin, svg.si_passbolt:hover .si_passbolt_pin > g {
+        animation: si_passbolt_click 800ms ease-in-out;
+      }
+      svg.si_passbolt:hover :is(.si_passbolt_lock, .si_passbolt_key, .si_passbolt_pin) {
+        transform: none !important;
+      }
+      @keyframes si_passbolt_turn {
+        0%   { transform: translateX(1.4px) rotate(-14deg) scale(.84,.9) }
+        17%  { transform: translateX(2px) rotate(-10deg) scale(.8,1.02) }
+        39%  { transform: translateX(.45px) rotate(0deg) scale(.98,.96) }
+        50%  { transform: translateX(.23px) rotate(4deg) scale(1.025,.93) }
+        67%  { transform: translateX(-.12px) rotate(-2deg) scale(.985,1.035) }
+        84%  { transform: translateX(.07px) rotate(.7deg) scale(1.01,.99) }
+        100% { transform: none }
+      }
+      @keyframes si_passbolt_insert {
+        0%, 20% { transform: scale(.65,.92) }
+        45%  { transform: scale(1.17,.95) }
+        62%  { transform: scale(.92,1.06) }
+        79%  { transform: scale(1.035,.98) }
+        91%  { transform: scaleX(.99) }
+        100% { transform: none }
+      }
+      @keyframes si_passbolt_click {
+        0%   { transform: translate(-1.25px,3px) scale(.66) }
+        18%  { transform: translate(-1.1px,.85px) scale(.82,.99) }
+        36%  { transform: translate(.85px,0) scale(.84,1.12) }
+        51%  { transform: translate(-.48px,0) scale(1.11,.9) }
+        68%  { transform: translate(.25px,0) scale(.94,1.05) }
+        85%  { transform: translate(-.1px,0) scale(1.025,.98) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_passbolt_slot" maskUnits="userSpaceOnUse" x="-6" y="-6" width="36" height="36">
+      <rect x="-6" y="-6" width="36" height="36" fill="#fff"/>
+      <g class="si_passbolt_key">
+        <g>
+          <path fill="#000" d="M5.5 10.75H15.25Q16.3 10.75 16.3 11.8V12.2Q16.3 13.25 15.25 13.25H14.75V14.47Q14.75 15.55 13.67 15.55H12.62Q11.55 15.55 11.55 14.47V13.25H5.5Z"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_passbolt_lock">
+    <g>
+      <path fill="#E81D27" mask="url(#si_passbolt_slot)" d="M5.72 7.34 10.14 2.83C11.23 1.72 12.69 1.67 13.86 2.79L21.59 10.2C22.8 11.36 22.8 12.64 21.59 13.8L13.86 21.21C12.69 22.33 11.23 22.28 10.14 21.17L5.72 16.66Q5.23 16.16 5.83 15.88C9.12 14.22 9.12 9.78 5.83 8.12Q5.23 7.84 5.72 7.34Z"/>
+    </g>
+  </g>
+  <g class="si_passbolt_pin">
+    <g>
+      <circle cx="3.75" cy="12" r="2.22" fill="#FFC13F"/>
+    </g>
+  </g>
+</svg>
