@@ -2285,5 +2285,6 @@ const simpleIcons = {
 "si_pfsense":{"title":"pfSense","slug":"pfsense","hex":"212121","source":"https://www.pfsense.org","group":8,"jelly":"Terminal"},
 "si_phabricator":{"title":"Phabricator","slug":"phabricator","hex":"4A5F88","source":"https://github.com/phacility/phabricator/blob/0a3093ef9c1898913196564435346e4daa9d2538/webroot/rsrc/image/logo/light-eye.png","guidelines":"https://phacility.com/trademarks/","group":5,"jelly":"Settings"},
 "si_philipshue":{"title":"Philips Hue","slug":"philipshue","hex":"0065D3","source":"https://www.philips-hue.com/en-us/support/faq","group":5,"jelly":"Lightbulb"},
-"si_phoenixframework":{"title":"Phoenix Framework","slug":"phoenixframework","hex":"FD4F00","source":"https://github.com/phoenixframework/phoenix/blob/e9f1975d5aa15bee22bab6a4acae8f543886b17a/installer/templates/phx_assets/logo.svg","group":2,"jelly":"Flame"}
+"si_phoenixframework":{"title":"Phoenix Framework","slug":"phoenixframework","hex":"FD4F00","source":"https://github.com/phoenixframework/phoenix/blob/e9f1975d5aa15bee22bab6a4acae8f543886b17a/installer/templates/phx_assets/logo.svg","group":2,"jelly":"Flame"},
+"si_phonepe":{"title":"PhonePe","slug":"phonepe","hex":"5F259F","source":"https://www.phonepe.com/press/","group":6,"jelly":"Wallet"}
 }
