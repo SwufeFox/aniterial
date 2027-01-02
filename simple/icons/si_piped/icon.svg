@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_piped" width="128" height="128" viewBox="0 0 24 24" fill="#ff4a32">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_piped_stem { --si_piped_motion: si_piped_pump; transform-origin: 9.25px 19.4px }
+      .si_piped_elbow { --si_piped_motion: si_piped_fit; transform-origin: 11.6px 7.65px }
+      .si_piped_inlet { --si_piped_motion: si_piped_intake; transform-origin: 11.6px 3.65px }
+      .si_piped_outlet { --si_piped_motion: si_piped_release; transform-origin: 11.6px 11.7px }
+      .si_piped_base { --si_piped_motion: si_piped_pop; transform-origin: 6.9px 21.54px }
+      .si_piped_turn { --si_piped_motion: si_piped_bend }
+      .si_piped_drop { --si_piped_motion: si_piped_down }
+      .si_piped_play > g { transform-origin: inherit }
+      .si_piped_play, svg.si_piped:hover .si_piped_play > g {
+        animation: var(--si_piped_motion) .8s cubic-bezier(.32,0,.24,1)
+      }
+      svg.si_piped:hover .si_piped_play {
+        transform: none !important;
+        stroke-dashoffset: 6 !important
+      }
+      @keyframes si_piped_fit {
+        0% { transform: translate(3.35px,1.4px) rotate(-12deg) scale(.88,.81) }
+        18% { transform: scale(.86,1.07) }
+        34% { transform: translateX(.42px) scale(1.09,.97) }
+        53% { transform: scale(.98,1.02) }
+        72%,100% { transform: none }
+      }
+      @keyframes si_piped_pump {
+        0%,12% { transform: none }
+        22% { transform: translateX(-.62px) scale(1.08,.93) }
+        36% { transform: scale(.93,1.03) }
+        50% { transform: none }
+        62% { transform: translateX(-.23px) scale(1.09,.95) }
+        76% { transform: scale(.96,1.018) }
+        91%,100% { transform: none }
+      }
+      @keyframes si_piped_intake {
+        0%,9% { transform: none }
+        20% { transform: scale(.68,1.08) }
+        32% { transform: scale(1.13,.88) }
+        47%,100% { transform: none }
+      }
+      @keyframes si_piped_release {
+        0%,38% { transform: none }
+        48% { transform: scale(.72,.87) }
+        56% { transform: scale(1.12,1.11) }
+        70%,100% { transform: none }
+      }
+      @keyframes si_piped_pop {
+        0%,63% { transform: none }
+        73% { transform: translateY(.13px) scale(.88,1.12) }
+        83% { transform: translateY(.55px) scale(1.2,.74) }
+        92% { transform: translateY(.12px) scale(.95,1.07) }
+        100% { transform: none }
+      }
+      @keyframes si_piped_bend {
+        0%,19% { stroke-dashoffset: 6; animation-timing-function: linear }
+        56%,100% { stroke-dashoffset: -13 }
+      }
+      @keyframes si_piped_down {
+        0%,51% { stroke-dashoffset: 6; animation-timing-function: linear }
+        82%,100% { stroke-dashoffset: -9 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_piped_play si_piped_stem">
+    <g>
+      <path d="M4.55 2.93C4.55 1.02 9.25 1.02 9.25 2.93V19.46Q9.25 19.83 8.92 19.67C7.8 19.11 6 19.11 4.88 19.67Q4.55 19.83 4.55 19.46Z"/>
+      <g class="si_piped_play si_piped_drop" stroke-dashoffset="6">
+        <g>
+          <path d="M6.9 11.65V17.76" stroke="#ffad67" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="4 28"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_piped_play si_piped_base" fill="#df3024">
+    <g><ellipse cx="6.9" cy="21.54" rx="2.35" ry=".96"/></g>
+  </g>
+  <g class="si_piped_play si_piped_elbow">
+    <g>
+      <path d="M13.48 1.54C16.83 1.62 19.45 4.42 19.45 7.71C19.45 11.21 16.97 13.79 13.48 13.89Q13.16 13.9 13.34 13.61C14.17 12.44 14.17 10.82 13.34 9.72Q13.17 9.5 13.48 9.46C14.72 9.31 15.56 8.6 15.56 7.6C15.56 6.63 14.7 5.91 13.48 5.73Q13.17 5.68 13.34 5.46C14.17 4.43 14.17 2.86 13.34 1.82Q13.16 1.53 13.48 1.54Z"/>
+      <g class="si_piped_play si_piped_turn" stroke-dashoffset="6">
+        <g>
+          <path d="M15.22 3.94C18.46 5.29 18.46 10.08 15.22 11.38" stroke="#ffad67" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="4 28" fill="none"/>
+        </g>
+      </g>
+      <g class="si_piped_play si_piped_inlet" fill="#df3024">
+        <g><ellipse cx="11.6" cy="3.65" rx=".91" ry="2.04"/></g>
+      </g>
+      <g class="si_piped_play si_piped_outlet" fill="#df3024">
+        <g><ellipse cx="11.6" cy="11.7" rx=".91" ry="2.18"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
