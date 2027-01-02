@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pino" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Pino">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pino_base { --si_pino_action: si_pino_root; --si_pino_pivot: 12px 22.6px }
+      .si_pino_left { --si_pino_action: si_pino_unfold; --si_pino_pivot: 8.6px 18.2px }
+      .si_pino_right { --si_pino_action: si_pino_branch; --si_pino_pivot: 17.7px 18.2px }
+      .si_pino_tip { --si_pino_action: si_pino_bud; --si_pino_pivot: 12px 9.75px }
+      .si_pino_part, svg.si_pino:hover .si_pino_part > g {
+        transform-origin: var(--si_pino_pivot);
+        animation: var(--si_pino_action) 800ms cubic-bezier(.34,0,.25,1);
+      }
+      svg.si_pino:hover .si_pino_part { transform: none !important; opacity: 1 !important }
+      @keyframes si_pino_root {
+        0% { transform: scale(.54,.83) }
+        14% { transform: scale(1.1,.72) }
+        30% { transform: scale(.95,1.05) }
+        50% { transform: scale(1.03,.94) }
+        72%,100% { transform: scale(1) }
+      }
+      @keyframes si_pino_unfold {
+        0%,7% { transform: translateX(1.4px) scale(.45,.18) }
+        37% { transform: translateX(-.32px) scale(.96,1.085) }
+        56% { transform: translateX(0) scale(1.02,.953) }
+        73% { transform: translateX(-.06px) scale(.99,1.018) }
+        90%,100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_pino_branch {
+        0%,15% { transform: translateX(-1.1px) scale(.42,.16) }
+        46% { transform: translateX(.24px) scale(.92,1.09) }
+        63% { transform: translateX(.05px) scale(1.02,.945) }
+        80% { transform: translateX(.07px) scale(.99,1.02) }
+        94%,100% { transform: translateX(0) scale(1) }
+      }
+      @keyframes si_pino_bud {
+        0%,26% { transform: translateY(1.3px) rotate(9deg) scale(.2,.1); opacity: 0 }
+        33% { opacity: 1 }
+        56% { transform: translateY(0) rotate(-3deg) scale(.92,1.065) }
+        71% { transform: translateY(.06px) rotate(2deg) scale(1.045,.91) }
+        85% { transform: translateY(0) rotate(-1deg) scale(.98,1.03) }
+        100% { transform: translateY(0) rotate(0deg) scale(1); opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pino_part si_pino_base" fill="#21c891">
+    <g>
+      <path d="M6.93 19.72H17.07Q17.71 19.72 18.01 20.29L18.64 21.48Q19.23 22.6 17.96 22.6H6.04Q4.77 22.6 5.36 21.48L5.99 20.29Q6.29 19.72 6.93 19.72Z"/>
+    </g>
+  </g>
+  <g class="si_pino_part si_pino_left" fill="#05aa79">
+    <g>
+      <path d="M8 7.71Q8.58 6.63 9.16 7.71L14.23 17.07Q14.84 18.2 13.56 18.2H3.68Q2.16 18.2 2.88 16.86Z"/>
+    </g>
+  </g>
+  <g class="si_pino_part si_pino_right" fill="#05aa79">
+    <g>
+      <path d="M14.84 7.71Q15.42 6.63 16 7.71L21.12 16.86Q21.84 18.2 20.32 18.2H17.23Q16.61 18.2 16.32 17.65L13.07 11.67Q12.88 11.32 13.07 10.97Z"/>
+    </g>
+  </g>
+  <g class="si_pino_part si_pino_tip" fill="#21c891">
+    <g>
+      <path d="M11.36 1.94Q12 .72 12.64 1.94L14.34 5.1Q14.55 5.5 14.34 5.9L12.55 9.24Q12 10.26 11.45 9.24L9.66 5.9Q9.45 5.5 9.66 5.1Z"/>
+    </g>
+  </g>
+</svg>
