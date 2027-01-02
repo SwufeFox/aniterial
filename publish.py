@@ -72,11 +72,21 @@ simple_total = len(json.loads(git('show',rev+':simple/brands.json')))
 simple_tag = '<script src="simple/gallery.js"></script>'
 assert html.count(simple_tag)==1
 html = html.replace(simple_tag, '<script>'+simple_index.replace('<',r'\u003c')+'</script>')
-# An edge can serve the new index before it has all the files in that wave.
-# Include recent exports in each library, with a fixed limit independent of catalog size.
+# A new index can reach an edge before its exports. Keep the latest additions
+# and any older artwork revised in the last few commits available in the page.
+paths=simple_paths | {f'icons/{name}/icon.{ext}' for name in names for ext in ['svg','png']}
+folders = (['icons/'+n for n in names[-3:]] +
+           ['simple/icons/'+n for n in list(simple)[-6:]])
+limit = len(folders) + 6
+recent_changes = git('log','--first-parent','-6','--format=','--name-only',rev)
+for path in recent_changes.decode().splitlines():
+ if path in paths:
+  folder = path.rsplit('/',1)[0]
+  if folder not in folders:
+   folders.append(folder)
+   if len(folders) == limit: break
 recent_types = {}
-for folder in (['icons/'+n for n in names[-3:]] +
-               ['simple/icons/'+n for n in list(simple)[-6:]]):
+for folder in folders:
  for ext, mime in [('svg', 'image/svg+xml'), ('png', 'image/png')]:
   path = f'{folder}/icon.{ext}'
   recent_types[path] = mime
@@ -91,7 +101,6 @@ assert 'concept.png' not in html
  'simpleIcons':len(simple),'simpleTotal':simple_total}))
 licenses=('NOTICE','LICENSE','refs/LICENSE','material/LICENSE','simple/LICENSE.md','simple/DISCLAIMER.md')
 (assets/'LICENSE.txt').write_bytes(b'\n\n'.join(data for _,data in blobs(licenses)))
-paths=simple_paths | {f'icons/{name}/icon.{ext}' for name in names for ext in ['svg','png']}
 expected=paths|{'index.html','version.json','LICENSE.txt'}
 for p in assets.rglob('*'):
  if p.is_file() and str(p.relative_to(assets)) not in expected:
