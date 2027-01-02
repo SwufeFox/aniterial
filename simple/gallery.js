@@ -2085,5 +2085,6 @@ const simpleIcons = {
 "si_norwegian":{"title":"Norwegian","slug":"norwegian","hex":"D81939","source":"https://www.norwegian.com/ie/travel-info/on-board/in-flight-entertainment/magazine/","group":1,"jelly":"Share"},
 "si_note":{"title":"Note","slug":"note","hex":"000000","source":"https://www.help-note.com/hc/ja/articles/360000235582","guidelines":"https://note.jp/n/nfd19f7246947","group":8,"jelly":"File"},
 "si_notebooklm":{"title":"NotebookLM","slug":"notebooklm","hex":"000000","source":"https://notebooklm.google","group":8,"jelly":"Voice"},
-"si_notepadplusplus":{"title":"Notepad++","slug":"notepadplusplus","hex":"90E59A","source":"https://github.com/notepad-plus-plus/notepad-plus-plus/blob/1f2c63cce173e3e1dc5922637c81a851693e2856/PowerEditor/misc/chameleon/chameleon-pencil.eps","group":4,"jelly":"Edit"}
+"si_notepadplusplus":{"title":"Notepad++","slug":"notepadplusplus","hex":"90E59A","source":"https://github.com/notepad-plus-plus/notepad-plus-plus/blob/1f2c63cce173e3e1dc5922637c81a851693e2856/PowerEditor/misc/chameleon/chameleon-pencil.eps","group":4,"jelly":"Edit"},
+"si_notesnook":{"title":"Notesnook","slug":"notesnook","hex":"000000","source":"https://github.com/streetwriters/notesnook/blob/20bbb6dd5b8d9fa0b3924f20d315babe0e3f6173/apps/web/public/favicon.svg","group":8,"jelly":"Bookmark"}
 }
