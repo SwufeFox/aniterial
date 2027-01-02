@@ -31,6 +31,22 @@
       svg.si_elk:hover .si_elk_root {transform:none!important}
       .si_elk_tine {animation:si_elk_sprout var(--si_elk_time) cubic-bezier(.28,.04,.23,1.54) var(--si_elk_delay) backwards}
       svg.si_elk:hover .si_elk_tine {animation-name:si_elk_sprout,si_elk_unfurl}
+      @supports not (d: path("M0 0L1 1")) {
+        /* Match the beam's slope at each fork so both ends stay anchored. */
+        .si_elk_near {transform-origin:13.55px 14.2px; --si_elk_fold:skewY(7deg) scaleY(.59)}
+        .si_elk_middle {transform-origin:6.56px 10.16px; --si_elk_fold:skewY(11.15deg) scaleY(.63)}
+        .si_elk_far {transform-origin:1.56px 7.2px; --si_elk_fold:skewY(14.25deg) scaleY(.57)}
+        @keyframes si_elk_grow {
+          from {transform:var(--si_elk_fold)}
+          to {transform:skewY(0deg) scaleY(1)}
+        }
+        @keyframes si_elk_regrow {
+          from {transform:var(--si_elk_fold)}
+          to {transform:skewY(0deg) scaleY(1)}
+        }
+        .si_elk_tine {animation-name:si_elk_grow}
+        svg.si_elk:hover .si_elk_tine {animation-name:si_elk_grow,si_elk_regrow}
+      }
     }
   </style>
   <g class="si_elk_root" fill="#F9A323">
