@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_notist" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_notist_write {
+        0% { stroke-dashoffset: 115 }
+        30% { stroke-dashoffset: 82 }
+        35% { stroke-dashoffset: 80 }
+        62% { stroke-dashoffset: 50 }
+        85% { stroke-dashoffset: 29 }
+        100% { stroke-dashoffset: 10 }
+      }
+      @keyframes si_notist_press {
+        0% { transform: skewX(-3deg) scale(.93,1.08) }
+        25% { transform: skewX(2deg) scale(1.045,.87) }
+        49% { transform: skewX(-1deg) scale(.97,1.065) }
+        66% { transform: skewX(1deg) scale(1.022,.92) }
+        82% { transform: skewX(-1.6deg) scale(.986,1.035) }
+        100% { transform: skewX(0deg) scale(1,1) }
+      }
+      @keyframes si_notist_flick {
+        0%,43% { transform: rotate(32deg) skewY(0deg) scaleX(1) rotate(-32deg) }
+        63% { transform: rotate(32deg) skewY(10deg) scaleX(.93) rotate(-32deg) }
+        78% { transform: rotate(32deg) skewY(-14deg) scaleX(.91) rotate(-32deg) }
+        90% { transform: rotate(32deg) skewY(4deg) scaleX(1.01) rotate(-32deg) }
+        100% { transform: rotate(32deg) skewY(0deg) scaleX(1) rotate(-32deg) }
+      }
+      .si_notist_pen, svg.si_notist:hover .si_notist_pen > path {
+        animation: si_notist_write 650ms linear;
+      }
+      .si_notist_body, .si_notist_body > g { transform-origin: 12px 19px }
+      .si_notist_body, svg.si_notist:hover .si_notist_body > g {
+        animation: si_notist_press 750ms ease-in-out;
+      }
+      .si_notist_tail, .si_notist_tail > g { transform-origin: 15.37px 11.68px }
+      .si_notist_tail, svg.si_notist:hover .si_notist_tail > g {
+        animation: si_notist_flick 800ms ease-in-out;
+      }
+      svg.si_notist:hover .si_notist_body, svg.si_notist:hover .si_notist_tail {
+        transform: none !important;
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_notist_ink" maskUnits="userSpaceOnUse" x="-5" y="-5" width="34" height="34">
+      <g class="si_notist_pen" fill="none" stroke="white" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="100" stroke-dasharray="115 180" d="M6.7 1.55C6.91 6.32 5.07 12.07 4.34 17.36C5.54 11.1 10.32 6.44 14.62 6.44C18.28 6.44 14.71 12.1 14.71 15.27Q14.71 17.47 17.08 17.47Q19.92 17.47 22.25 13.63"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_notist_body">
+    <g>
+      <g mask="url(#si_notist_ink)">
+        <g class="si_notist_tail">
+          <g>
+            <path fill="#1553EB" d="M18.78 6.22C19.08 6.76 19.18 7.26 19.18 7.93C19.18 9.76 17.87 12.04 17.87 13.83C17.87 15.11 18.48 15.56 19.36 15.56C20.51 15.56 21.08 14.13 21.86 14.13C22.45 14.13 22.71 14.73 22.28 15.43C20.97 17.58 18.58 19.25 15.88 19.25C13.92 19.25 12.56 18.48 11.96 17.14C12.72 12.55 15.24 8.14 18.78 6.22Z"/>
+          </g>
+        </g>
+        <path fill="#109DFA" d="M3.29 7.16C2.96 6.09 3.46 5.66 4.45 5.32C5.61 4.92 7.14 4.73 8.16 4.73C9.71 4.73 9.99 5.47 9.39 7.78C11.3 6.1 13.42 4.73 15.72 4.73C17.3 4.73 18.25 5.25 18.78 6.22C19.02 11.9 12.66 13.97 11.96 17.14C11.75 16.66 11.66 16.16 11.66 15.51C11.66 13.38 13.15 10.7 13.15 9.34C13.15 8.58 12.75 8.08 12.07 8.08C9.82 8.08 7.7 13.58 7.16 17.89C7.06 18.71 6.81 18.96 6.02 19L2.83 19.21C1.65 19.29 1.32 18.84 1.55 17.42C1.99 14.7 3.91 9.15 3.29 7.16Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
