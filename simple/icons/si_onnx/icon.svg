@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_onnx" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_onnx_recoil {
+      0%, 51%, 100% { transform: translateX(0) scale(1); }
+      11% { transform: translateX(-.24px) scale(.94,1.025); }
+      28% { transform: translateX(.16px) scale(1.025,.975); }
+      71% { transform: translateX(.16px) scale(.98,1.02); }
+      82% { transform: translateX(.1px) scale(1.026,.965); }
+      94% { transform: translateX(0) scale(.99,1.008); }
+    }
+    @keyframes si_onnx_transmit {
+      from { stroke-dashoffset: 15; }
+      to { stroke-dashoffset: -103; }
+    }
+    @keyframes si_onnx_receive {
+      0%, 100% { transform: scale(1); fill: #24a8ff; }
+      10% { transform: scale(.84,1.08); fill: #53d7ff; }
+      24% { transform: scale(1.28,1.22); fill: #ffcf43; }
+      39% { transform: scale(1.12,1.17); fill: #ffbf36; }
+      56% { transform: scale(.92,.88); fill: #50ceff; }
+      76% { transform: scale(1.06,1.03); fill: #24a8ff; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_onnx_net, svg.si_onnx:hover .si_onnx_net > g {
+        transform-origin: 12px 12px;
+        animation: si_onnx_recoil 740ms ease-in-out;
+      }
+      .si_onnx_signal, svg.si_onnx:hover .si_onnx_signal > g {
+        animation: si_onnx_transmit 590ms linear 30ms;
+      }
+      .si_onnx_node, svg.si_onnx:hover .si_onnx_node > g {
+        transform-origin: var(--si_onnx_pivot);
+        animation: si_onnx_receive 275ms ease-in-out var(--si_onnx_time);
+      }
+      svg.si_onnx:hover .si_onnx_net { transform: none !important; }
+      svg.si_onnx:hover .si_onnx_signal { stroke-dashoffset: 15 !important; }
+      svg.si_onnx:hover .si_onnx_node { transform: none !important; fill: #24a8ff !important; }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_onnx_net">
+    <g>
+      <g fill="none" stroke="#1468ef" stroke-width="1.12" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M3 11.6 8.9 3.25 17 5 21 12.25 16.15 20.75 6.4 19.5Z"/>
+        <path d="M8.9 3.25 7.85 9 6.4 19.5 15.4 15.8 17 5 7.85 9M3 11.6 7.85 9 15.4 15.8 21 12.25M15.4 15.8 16.15 20.75"/>
+        <g class="si_onnx_signal" stroke="#ffca3d" stroke-width="1.22" stroke-dasharray="12 116" stroke-dashoffset="15">
+          <g>
+            <path pathLength="100" d="M3 11.6 8.9 3.25 17 5 21 12.25"/>
+            <path pathLength="100" d="M3 11.6 7.85 9 15.4 15.8 21 12.25"/>
+            <path pathLength="100" d="M3 11.6 6.4 19.5 16.15 20.75 21 12.25"/>
+          </g>
+        </g>
+      </g>
+      <g fill="#24a8ff">
+        <g class="si_onnx_node" style="--si_onnx_pivot:3px 11.6px;--si_onnx_time:0ms">
+          <g><circle cx="3" cy="11.6" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:7.85px 9px;--si_onnx_time:125ms">
+          <g><circle cx="7.85" cy="9" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:6.4px 19.5px;--si_onnx_time:165ms">
+          <g><circle cx="6.4" cy="19.5" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:8.9px 3.25px;--si_onnx_time:200ms">
+          <g><circle cx="8.9" cy="3.25" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:16.15px 20.75px;--si_onnx_time:340ms">
+          <g><circle cx="16.15" cy="20.75" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:17px 5px;--si_onnx_time:355ms">
+          <g><circle cx="17" cy="5" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:15.4px 15.8px;--si_onnx_time:365ms">
+          <g><circle cx="15.4" cy="15.8" r="1.45"/></g>
+        </g>
+        <g class="si_onnx_node" style="--si_onnx_pivot:21px 12.25px;--si_onnx_time:525ms">
+          <g><circle cx="21" cy="12.25" r="1.45"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

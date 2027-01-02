@@ -2139,5 +2139,6 @@ const simpleIcons = {
 "si_omarchy":{"title":"Omarchy","slug":"omarchy","hex":"9ECE6A","source":"https://omarchy.org","license":{"type":"MIT"},"group":4,"jelly":"Expand"},
 "si_onestream":{"title":"OneStream","slug":"onestream","hex":"000000","source":"https://brand.onestream.com/logo","guidelines":"https://brand.onestream.com/logo","group":8,"jelly":"Workflow"},
 "si_onlyfans":{"title":"OnlyFans","slug":"onlyfans","hex":"00AFF0","source":"https://onlyfans.com/brand","guidelines":"https://onlyfans.com/brand","group":5,"jelly":"Key"},
-"si_onlyoffice":{"title":"ONLYOFFICE","slug":"onlyoffice","hex":"444444","source":"https://www.onlyoffice.com/en/press-downloads.aspx","group":8,"jelly":"Model"}
+"si_onlyoffice":{"title":"ONLYOFFICE","slug":"onlyoffice","hex":"444444","source":"https://www.onlyoffice.com/en/press-downloads.aspx","group":8,"jelly":"Model"},
+"si_onnx":{"title":"ONNX","slug":"onnx","hex":"005CED","source":"https://github.com/onnx/onnx.github.io/blob/382e7036b616ce1555499ac41730245a2478513c/images/ONNX-ICON.svg","group":5,"jelly":"Connect"}
 }
