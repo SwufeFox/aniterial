@@ -1993,5 +1993,6 @@ const simpleIcons = {
 "si_musicbrainz":{"title":"MusicBrainz","slug":"musicbrainz","hex":"BA478F","source":"https://metabrainz.org/projects","group":7,"jelly":"Music"},
 "si_mxlinux":{"title":"MX Linux","slug":"mxlinux","hex":"000000","source":"https://mxlinux.org/art/","license":{"type":"GPL-3.0-only"},"group":8,"jelly":"Monitor"},
 "si_myanimelist":{"title":"MyAnimeList","slug":"myanimelist","hex":"2E51A2","source":"https://myanimelist.net/wrap-up/anime-logo-mobile.svg","aliases":{"aka":["MAL"]},"group":5,"jelly":"Knowledge"},
-"si_myget":{"title":"MyGet","slug":"myget","hex":"0C79CE","source":"https://docs.myget.org","group":5,"jelly":"Model"}
+"si_myget":{"title":"MyGet","slug":"myget","hex":"0C79CE","source":"https://docs.myget.org","group":5,"jelly":"Model"},
+"si_myob":{"title":"MYOB","slug":"myob","hex":"7B14EF","source":"https://www.myob.com","group":6,"jelly":"Wallet"}
 }
