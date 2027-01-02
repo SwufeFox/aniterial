@@ -2192,5 +2192,6 @@ const simpleIcons = {
 "si_opera":{"title":"Opera","slug":"opera","hex":"FF1B2D","source":"https://brand.opera.com/1472-2/opera-logos/","guidelines":"https://brand.opera.com","group":1,"jelly":"Stop"},
 "si_operagx":{"title":"Opera GX","slug":"operagx","hex":"EE2950","source":"https://brand.opera.com/1472-2/opera-logos/","guidelines":"https://brand.opera.com","group":1,"jelly":"Target"},
 "si_opnsense":{"title":"OPNsense","slug":"opnsense","hex":"E44A20","source":"https://github.com/opnsense/core/blob/f4b69b9b565d2747eb40d7d23e060f4a3c81a071/src/opnsense/www/themes/opnsense/build/images/icon-logo.svg","group":1,"jelly":"Expand"},
-"si_opsgenie":{"title":"Opsgenie","slug":"opsgenie","hex":"172B4D","source":"https://www.atlassian.com/company/news/press-kit","group":5,"jelly":"User"}
+"si_opsgenie":{"title":"Opsgenie","slug":"opsgenie","hex":"172B4D","source":"https://www.atlassian.com/company/news/press-kit","group":5,"jelly":"User"},
+"si_opslevel":{"title":"OpsLevel","slug":"opslevel","hex":"0A53E0","source":"https://www.opslevel.com","group":5,"jelly":"Workflow"}
 }

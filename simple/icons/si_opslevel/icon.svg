@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_opslevel" width="128" height="128" viewBox="0 0 24 24">
+  <title>OpsLevel</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_opslevel_left, .si_opslevel_left > g { transform-origin: 11.25px 12px }
+      .si_opslevel_right, .si_opslevel_right > g { transform-origin: 12.75px 12px }
+      .si_opslevel_fold, .si_opslevel_fold > g { transform-origin: 8.7px 4.5px }
+      .si_opslevel_left, svg.si_opslevel:hover .si_opslevel_left > g {
+        animation: si_opslevel_dock 750ms ease-in-out
+      }
+      .si_opslevel_right, svg.si_opslevel:hover .si_opslevel_right > g {
+        animation: si_opslevel_catch 750ms ease-in-out
+      }
+      .si_opslevel_fold, svg.si_opslevel:hover .si_opslevel_fold > g {
+        animation: si_opslevel_snap 800ms ease-in-out
+      }
+      svg.si_opslevel:hover :is(.si_opslevel_left,.si_opslevel_right,.si_opslevel_fold) {
+        transform: none !important
+      }
+      @keyframes si_opslevel_dock {
+        0% { transform: translate(-2.2px,-1.6px) rotate(-6deg) scale(.78,.8) }
+        16% { transform: translate(-2.95px,-1.15px) rotate(-9deg) scale(.75,.85) }
+        46% { transform: translate(0,.12px) rotate(0deg) scale(.92,1.044) }
+        63% { transform: translate(-.66px,-.21px) rotate(-1.4deg) scale(1.045,.975) }
+        82% { transform: translate(0,.04px) rotate(0deg) scale(.986,1.008) }
+        100% { transform: none }
+      }
+      @keyframes si_opslevel_catch {
+        0% { transform: translate(2.55px,1.75px) rotate(7deg) scale(.77,.8) }
+        12% { transform: translate(2.91px,1.38px) rotate(8deg) scale(.76,.84) }
+        46% { transform: translate(0,.09px) rotate(0deg) scale(.92,1.044) }
+        68% { transform: translate(.45px,.14px) rotate(1deg) scale(1.026,.972) }
+        85% { transform: translate(0,-.06px) rotate(0deg) scale(.99,1.011) }
+        100% { transform: none }
+      }
+      @keyframes si_opslevel_snap {
+        0%,35% { transform: translateY(3.2px) scaleY(.66) }
+        54% { transform: translateY(-.82px) scaleY(1.12) }
+        71% { transform: translateY(.48px) scaleY(.94) }
+        86% { transform: translateY(-.17px) scaleY(1.02) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_opslevel_band">
+      <path d="M8.7 3.39 Q8.7 3.01 9.03 2.82 L10.67 1.87 Q12 1.1 13.33 1.87
+        L20.08 5.76 Q21.45 6.55 21.45 8.14 V15.87 Q21.45 17.46 20.08 18.25
+        L13.34 22.14 Q12.75 22.48 12.75 21.8 V17.45 Q12.75 17.07 13.08 16.88
+        L16.02 15.18 Q16.75 14.76 16.75 13.92 V10.08 Q16.75 9.24 16.02 8.82
+        L12.73 6.92 Q12 6.5 11.27 6.92 L9.29 8.06 Q8.7 8.4 8.7 7.72 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_opslevel_left">
+    <g>
+      <path fill="#118DFA" d="M7.2 4.55 V13.89 Q7.2 14.73 7.93 15.15
+        L10.92 16.88 Q11.25 17.07 11.25 17.45 V21.8 Q11.25 22.48 10.66 22.14
+        L3.92 18.25 Q2.55 17.46 2.55 15.87 V8.14 Q2.55 6.55 3.92 5.76
+        L6.61 4.21 Q7.2 3.87 7.2 4.55 Z"/>
+    </g>
+  </g>
+  <g class="si_opslevel_right">
+    <g>
+      <g clip-path="url(#si_opslevel_band)">
+        <rect x="8" y="1" width="14" height="22" fill="#195EF2"/>
+        <g class="si_opslevel_fold">
+          <g>
+            <path fill="#293BD1" d="M7 3.4 C8.97 3.4 8.24 4.96 9.62 5.76
+              L10.72 6.39 C11.57 6.88 12.72 6.47 13 9.26 V11 H7 Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
