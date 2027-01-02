@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_oyo" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="OYO">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_oyo_left  { --si_oyo_motion: si_oyo_leap; transform-origin: 4.75px 12px }
+      .si_oyo_fork  { --si_oyo_motion: si_oyo_toss; transform-origin: 12px 12px }
+      .si_oyo_right { --si_oyo_motion: si_oyo_skip; transform-origin: 4.75px 12px }
+      .si_oyo_tip   { --si_oyo_motion: si_oyo_swell; transform-origin: 12px 15.2px }
+      .si_oyo_play > g { transform-origin: inherit }
+      .si_oyo_play, svg.si_oyo:hover .si_oyo_play > g {
+        animation: var(--si_oyo_motion) .8s ease-in-out;
+      }
+      svg.si_oyo:hover .si_oyo_play { transform: none !important }
+      @keyframes si_oyo_toss {
+        0%, 91%, 100% { transform: none }
+        11% { transform: translateY(.66px) rotate(0deg) scale(.97,.79) }
+        25% { transform: translateY(-1.8px) rotate(-9deg) scale(.91,1.17) }
+        40% { transform: translateY(-1.15px) rotate(9deg) scale(.95,1.08) }
+        54% { transform: translateY(.47px) rotate(0deg) scale(1,.85) }
+        66% { transform: translateY(-.35px) rotate(-3deg) scale(.97,1.08) }
+        78% { transform: translateY(.12px) rotate(1deg) scale(1,.96) }
+      }
+      @keyframes si_oyo_leap {
+        0%, 92%, 100% { transform: none }
+        15% { transform: translate(-.42px,.68px) scale(1.08,.79) rotate(9deg); animation-timing-function: ease-out }
+        36% { transform: translate(-.68px,-3.95px) scale(.94,1.1) rotate(-51deg); animation-timing-function: ease-in }
+        54% { transform: translate(-.43px,.61px) scale(1.09,.81) rotate(-18deg) }
+        67% { transform: translate(-.29px,-.78px) scale(.96,1.07) rotate(13deg) }
+        79% { transform: translate(-.12px,.14px) scale(1.02,.96) rotate(-5deg) }
+      }
+      @keyframes si_oyo_skip {
+        0%, 100% { transform: none }
+        11% { transform: translate(.26px,.23px) scale(1,.94) rotate(4deg) }
+        23% { transform: translate(.12px,-.21px) scale(.98,1.03) rotate(1deg) }
+        34% { transform: translate(.43px,.59px) scale(1.08,.82) rotate(-12deg); animation-timing-function: ease-out }
+        54% { transform: translate(.65px,-2.96px) scale(.89,1.17) rotate(39deg); animation-timing-function: ease-in }
+        70% { transform: translate(.42px,.57px) scale(1.09,.82) rotate(20deg) }
+        82% { transform: translate(.31px,-.67px) scale(.96,1.08) rotate(-14deg) }
+        91% { transform: translate(.11px,.13px) scale(1.02,.96) rotate(4deg) }
+      }
+      @keyframes si_oyo_swell {
+        0%, 95%, 100% { transform: none }
+        16%, 59% { transform: translateY(-.65px) }
+        33%, 73% { transform: translateY(.31px) }
+        84% { transform: translateY(-.15px) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_oyo_o">
+      <path clip-rule="evenodd" d="M4.75 8.75a3.25 3.25 0 1 1 0 6.5 3.25 3.25 0 1 1 0-6.5ZM4.75 10.63a1.37 1.37 0 1 0 0 2.74 1.37 1.37 0 1 0 0-2.74Z"/>
+    </clipPath>
+    <g id="si_oyo_ring" clip-path="url(#si_oyo_o)">
+      <path fill="#ef3027" d="M1 8H9V16H1Z"/>
+      <path fill="#ff5962" d="M1 13.95C2.5 12.91 3.18 14.04 4.75 14.04S7 12.91 8.5 13.95V16H1Z"/>
+    </g>
+    <clipPath id="si_oyo_y">
+      <path d="M9.05 10.34C8.57 9.57 9.11 8.75 9.96 8.75C10.4 8.75 10.72 8.92 10.95 9.3L11.81 10.7Q12 11.02 12.19 10.7L13.05 9.3C13.28 8.92 13.6 8.75 14.04 8.75C14.89 8.75 15.43 9.57 14.95 10.34L13.27 12.91Q13.18 13.05 13.18 13.24V14.2Q13.18 15.2 12.18 15.2H11.82Q10.82 15.2 10.82 14.2V13.24Q10.82 13.05 10.73 12.91Z"/>
+    </clipPath>
+  </defs>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_oyo_play si_oyo_left">
+    <g><use href="#si_oyo_ring"/></g>
+  </g>
+  <g class="si_oyo_play si_oyo_fork">
+    <g>
+      <g clip-path="url(#si_oyo_y)">
+        <path fill="#ef3027" d="M8 8H16V16H8Z"/>
+        <g class="si_oyo_play si_oyo_tip">
+          <g><path fill="#ff5962" d="M10 15Q12 12.76 14 15V17H10Z"/></g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(14.5)">
+    <g class="si_oyo_play si_oyo_right">
+      <g><use href="#si_oyo_ring"/></g>
+    </g>
+  </g>
+</svg>
