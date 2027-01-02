@@ -2159,5 +2159,6 @@ const simpleIcons = {
 "si_opencage":{"title":"OpenCage","slug":"opencage","hex":"1A8865","source":"https://opencagedata.com/branding","guidelines":"https://opencagedata.com/branding","group":4,"jelly":"Globe"},
 "si_opencode":{"title":"OpenCode","slug":"opencode","hex":"000000","source":"https://github.com/anomalyco/opencode/blob/1251a870cb384543c150c4a72fb101b55eec971b/packages/identity/mark.svg","group":8,"jelly":"File"},
 "si_opencritic":{"title":"OpenCritic","slug":"opencritic","hex":"FC3E04","source":"https://commons.wikimedia.org/wiki/File:OpenCritic_logo.svg","group":2,"jelly":"Target"},
-"si_opencv":{"title":"OpenCV","slug":"opencv","hex":"5C3EE8","source":"https://opencv.org/resources/media-kit/","guidelines":"https://opencv.org/resources/media-kit/","group":5,"jelly":"Workflow"}
+"si_opencv":{"title":"OpenCV","slug":"opencv","hex":"5C3EE8","source":"https://opencv.org/resources/media-kit/","guidelines":"https://opencv.org/resources/media-kit/","group":5,"jelly":"Workflow"},
+"si_openfaas":{"title":"OpenFaaS","slug":"openfaas","hex":"3B5EE9","source":"https://docs.openfaas.com","group":5,"jelly":"Inbox"}
 }
