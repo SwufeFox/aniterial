@@ -2281,5 +2281,6 @@ const simpleIcons = {
 "si_personio":{"title":"Personio","slug":"personio","hex":"000000","source":"https://www.personio.com","group":8,"jelly":"Edit"},
 "si_petsathome":{"title":"Pets at Home","slug":"petsathome","hex":"00AA28","source":"https://petsathome.com","group":4,"jelly":"Users"},
 "si_peugeot":{"title":"Peugeot","slug":"peugeot","hex":"000000","source":"https://www.peugeot.co.uk","group":8,"jelly":"Approval"},
-"si_pexels":{"title":"Pexels","slug":"pexels","hex":"05A081","source":"https://www.pexels.com","group":4,"jelly":"Image"}
+"si_pexels":{"title":"Pexels","slug":"pexels","hex":"05A081","source":"https://www.pexels.com","group":4,"jelly":"Image"},
+"si_pfsense":{"title":"pfSense","slug":"pfsense","hex":"212121","source":"https://www.pfsense.org","group":8,"jelly":"Terminal"}
 }
