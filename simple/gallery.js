@@ -2324,5 +2324,6 @@ const simpleIcons = {
 "si_pixelfed":{"title":"Pixelfed","slug":"pixelfed","hex":"6366F1","source":"https://pixelfed.org","group":5,"jelly":"Reply"},
 "si_pixiv":{"title":"pixiv","slug":"pixiv","hex":"0096FA","source":"https://policies.pixiv.net/en.html#brand","guidelines":"https://policies.pixiv.net/en.html#brand","group":5,"jelly":"Image"},
 "si_pixlr":{"title":"Pixlr","slug":"pixlr","hex":"3EBBDF","source":"https://pixlr.com","group":5,"jelly":"Edit"},
-"si_pkgsrc":{"title":"pkgsrc","slug":"pkgsrc","hex":"FF6600","source":"https://pkgsrc.org","group":2,"jelly":"Archive"}
+"si_pkgsrc":{"title":"pkgsrc","slug":"pkgsrc","hex":"FF6600","source":"https://pkgsrc.org","group":2,"jelly":"Archive"},
+"si_plane":{"title":"Plane","slug":"plane","hex":"121212","source":"https://plane.so/brand-logos/logo-with-wordmark.svg","group":8,"jelly":"Sidebar"}
 }

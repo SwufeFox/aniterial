@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_plane" width="128" height="128" viewBox="0 0 24 24" fill="#9075fa">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_plane_unfold {
+        0%, 100% { transform: translateY(0) scale(1) skewY(0deg) }
+        21% { transform: translateY(.85px) scale(var(--si_plane_fold,.59),.88) skewY(-18deg) }
+        46% { transform: translateY(-1.15px) scale(1.09,1.06) skewY(4deg) }
+        67% { transform: translateY(.4px) scale(.96,.94) skewY(-2deg) }
+        84% { transform: translateY(-.15px) scale(1.015,1.02) skewY(.6deg) }
+      }
+      .si_plane_left { transform-origin: 7px 12px }
+      .si_plane_middle { transform-origin: 12px 12px; --si_plane_wait: .1s; --si_plane_fold: .82 }
+      .si_plane_right { transform-origin: 17px 12px; --si_plane_wait: .2s }
+      .si_plane_play, svg.si_plane:hover .si_plane_replay {
+        animation: si_plane_unfold .6s cubic-bezier(.36,0,.28,1) var(--si_plane_wait,0s);
+      }
+      .si_plane_replay { transform-origin: inherit }
+      svg.si_plane:hover .si_plane_play { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_plane_play si_plane_left">
+    <g class="si_plane_replay">
+      <path d="M1.5 6.25a.85.85 0 0 1 1.23-.76L7 7.625v5.195c0 .8.45 1.53 1.16 1.885l2.99 1.495v1.55a.85.85 0 0 1-1.23.76l-7.26-3.63A2.1 2.1 0 0 1 1.5 13Z"/>
+    </g>
+  </g>
+  <g class="si_plane_play si_plane_middle" fill="#6353ec">
+    <g class="si_plane_replay">
+      <path d="M7 6.25a.85.85 0 0 1 1.23-.76l4.62 2.31v5.195c0 .8.45 1.53 1.16 1.885L17 16.375v1.375a.85.85 0 0 1-1.23.76l-4.62-2.31v-5.195c0-.8-.45-1.53-1.16-1.885L7 7.625Z"/>
+    </g>
+  </g>
+  <g class="si_plane_play si_plane_right">
+    <g class="si_plane_replay">
+      <path d="M22.5 17.75a.85.85 0 0 1-1.23.76L17 16.375v-5.195c0-.8-.45-1.53-1.16-1.885l-2.99-1.495V6.25a.85.85 0 0 1 1.23-.76l7.26 3.63A2.1 2.1 0 0 1 22.5 11Z"/>
+    </g>
+  </g>
+</svg>
