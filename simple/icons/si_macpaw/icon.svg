@@ -11,7 +11,8 @@
         100% { transform: none }
       }
       @keyframes si_macpaw_pop {
-        0%   { transform: translate(-.4px,.34px) scale(.12) }
+        0%   { transform: translate(-.4px,.34px) scale(.12); opacity: 0 }
+        6%   { opacity: 1 }
         33%  { transform: translate(.31px,-.14px) scale(1.22,1.1) }
         56%  { transform: translateY(.09px) scale(.93,.84) }
         79%  { transform: scale(1.04,1.07) }
@@ -21,7 +22,7 @@
       .si_macpaw_auto, svg.si_macpaw:hover .si_macpaw_auto > g {
         animation: var(--si_macpaw_motion) cubic-bezier(.34,0,.23,1) backwards
       }
-      svg.si_macpaw:hover .si_macpaw_auto { transform: none !important }
+      svg.si_macpaw:hover .si_macpaw_auto { transform: none !important; opacity: 1 !important }
     }
   </style>
   <defs>
