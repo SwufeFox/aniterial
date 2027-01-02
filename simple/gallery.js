@@ -2049,5 +2049,6 @@ const simpleIcons = {
 "si_nexon":{"title":"NEXON","slug":"nexon","hex":"000000","source":"https://brand.nexon.com/en/ci-brand-guidelines/primary-identity","guidelines":"https://brand.nexon.com","group":8,"jelly":"Sidebar"},
 "si_nextbike":{"title":"nextbike","slug":"nextbike","hex":"0046D7","source":"https://www.nextbike.net/en/press","guidelines":"https://www.nextbike.net/style-guide","group":5,"jelly":"Sprout"},
 "si_nextbilliondotai":{"title":"NextBillion.ai","slug":"nextbilliondotai","hex":"8D5A9E","source":"https://nextbillion.ai","group":6,"jelly":"Workflow"},
-"si_nextcloud":{"title":"Nextcloud","slug":"nextcloud","hex":"0082C9","source":"https://nextcloud.com/press/","guidelines":"https://nextcloud.com/trademarks/","group":5,"jelly":"Link"}
+"si_nextcloud":{"title":"Nextcloud","slug":"nextcloud","hex":"0082C9","source":"https://nextcloud.com/press/","guidelines":"https://nextcloud.com/trademarks/","group":5,"jelly":"Link"},
+"si_nextdns":{"title":"NextDNS","slug":"nextdns","hex":"007BFF","source":"https://github.com/simple-icons/simple-icons/pull/9150#issuecomment-1856317201","group":5,"jelly":"Approval"}
 }
