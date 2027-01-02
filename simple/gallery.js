@@ -2125,5 +2125,6 @@ const simpleIcons = {
 "si_octoprint":{"title":"OctoPrint","slug":"octoprint","hex":"13C100","source":"https://github.com/OctoPrint/OctoPrint/blob/53b9b6185781c07e8c4744a6e28462e96448f249/src/octoprint/static/img/mask.svg","group":4,"jelly":"Memory"},
 "si_octopusdeploy":{"title":"Octopus Deploy","slug":"octopusdeploy","hex":"2F93E0","source":"https://octopus.com/company/brand","guidelines":"https://octopus.com/company/brand","group":5,"jelly":"Upload"},
 "si_oculus":{"title":"Oculus","slug":"oculus","hex":"1C1E20","source":"https://en.facebookbrand.com/oculus/assets/oculus?audience=oculus-landing","guidelines":"https://en.facebookbrand.com/oculus/","group":8,"jelly":"Monitor"},
-"si_odido":{"title":"Odido","slug":"odido","hex":"2C72FF","source":"https://www.odido.nl","guidelines":"https://merk.odido.nl/en/logo","group":5,"jelly":"More"}
+"si_odido":{"title":"Odido","slug":"odido","hex":"2C72FF","source":"https://www.odido.nl","guidelines":"https://merk.odido.nl/en/logo","group":5,"jelly":"More"},
+"si_odin":{"title":"Odin","slug":"odin","hex":"3882D2","source":"https://github.com/odin-lang/artwork/blob/5f887a73f3cc5a4b61971ec15854ae456b886426/logo/emblem-without-background.svg","group":5,"jelly":"Code"}
 }
