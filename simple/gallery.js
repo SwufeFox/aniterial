@@ -2181,5 +2181,6 @@ const simpleIcons = {
 "si_opensuse":{"title":"openSUSE","slug":"opensuse","hex":"73BA25","source":"https://github.com/openSUSE/artwork/blob/33e94aa76837c09f03d1712705949b71a246a53b/logos/buttons/button-colour.svg","guidelines":"https://en.opensuse.org/Portal:Artwork","group":4,"jelly":"Sprout"},
 "si_opentelemetry":{"title":"OpenTelemetry","slug":"opentelemetry","hex":"000000","source":"https://cncf-branding.netlify.app/projects/opentelemetry/","guidelines":"https://cncf-branding.netlify.app/projects/opentelemetry/","license":{"type":"CC-BY-4.0"},"aliases":{"aka":["OTel"]},"group":8,"jelly":"Connect"},
 "si_opentext":{"title":"OpenText","slug":"opentext","hex":"000000","source":"https://www.opentext.com","aliases":{"aka":["Micro Focus"]},"group":8,"jelly":"File"},
-"si_opentofu":{"title":"OpenTofu","slug":"opentofu","hex":"FFDA18","source":"https://github.com/opentofu/brand-artifacts/blob/0d4d0d6050ca0ff06471400bc3249a64c145f659/symbol-only/transparent/SVG/on-light-mono.svg","aliases":{"aka":["OpenTF","Terraform"]},"group":3,"jelly":"Archive"}
+"si_opentofu":{"title":"OpenTofu","slug":"opentofu","hex":"FFDA18","source":"https://github.com/opentofu/brand-artifacts/blob/0d4d0d6050ca0ff06471400bc3249a64c145f659/symbol-only/transparent/SVG/on-light-mono.svg","aliases":{"aka":["OpenTF","Terraform"]},"group":3,"jelly":"Archive"},
+"si_opentui":{"title":"OpenTUI","slug":"opentui","hex":"000000","source":"https://github.com/anomalyco/opentui/blob/5969eee9b44b16a64a77ffa917e98daf08bb44f9/packages/web/public/favicon.svg","group":8,"jelly":"Terminal"}
 }

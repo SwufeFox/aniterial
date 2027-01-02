@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_opentui" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_opentui_case{--si_opentui_fx:si_opentui_press;transform-origin:12px 15px}
+    .si_opentui_base{--si_opentui_fx:si_opentui_echo;transform-origin:12px 11px}
+    .si_opentui_caret{--si_opentui_fx:si_opentui_type;transform-origin:7.35px 15.7px}
+    .si_opentui_first{--si_opentui_fx:si_opentui_key1;transform-origin:7.35px 11.7px}
+    .si_opentui_second{--si_opentui_fx:si_opentui_key2;transform-origin:12.15px 11.7px}
+    .si_opentui_key{transform:scale(0)}
+    .si_opentui_again{transform-origin:inherit}
+    @media (prefers-reduced-motion:no-preference){
+      .si_opentui_play,svg.si_opentui:hover .si_opentui_again{animation:var(--si_opentui_fx) .8s cubic-bezier(.32,.04,.26,1)}
+      svg.si_opentui:hover .si_opentui_play{transform:none!important}
+      svg.si_opentui:hover .si_opentui_key>.si_opentui_again{transform:scale(0)}
+      @keyframes si_opentui_press{
+        0%,51%,92%,100%{transform:scale(1)}
+        10%,32%{transform:scale(1.045,.91)}
+        21%,43%{transform:scale(.982,1.036)}
+        61%{transform:scale(1.06,.86)}
+        75%{transform:scale(.968,1.064)}
+        84%{transform:scale(1.016,.976)}
+      }
+      @keyframes si_opentui_echo{
+        0%,8%,30%,53%,100%{transform:scaleY(1)}
+        16%,38%{transform:scaleY(1.085)}
+        25%,47%{transform:scaleY(.965)}
+        68%{transform:scaleY(1.13)}
+        80%{transform:scaleY(.95)}
+        91%{transform:scaleY(1.028)}
+      }
+      @keyframes si_opentui_type{
+        0%,100%{transform:translateX(0) scale(1)}
+        10%{transform:translateX(-.22px) scale(1.22,.56)}
+        21%{transform:translateX(5.06px) scale(.91,1.09)}
+        26%{transform:translateX(4.8px) scale(1)}
+        32%{transform:translateX(4.8px) scale(1.16,.63)}
+        43%{transform:translateX(9.88px) scale(.91,1.09)}
+        51%,55%{transform:translateX(9.6px) scale(1)}
+        63%{transform:translateX(9.6px) scale(1.22,.28)}
+        77%{transform:translateX(-.46px) scale(.94,1.13)}
+        86%{transform:translateX(.16px) scale(1.07,.9)}
+        94%{transform:translateX(0) scale(.98,1.027)}
+      }
+      @keyframes si_opentui_key1{
+        0%,20%,65%,100%{transform:scale(0)}
+        28%{transform:scale(1.16)}
+        35%,57%{transform:scale(1)}
+      }
+      @keyframes si_opentui_key2{
+        0%,42%,62%,100%{transform:scale(0)}
+        49%{transform:scale(1.16)}
+        54%{transform:scale(1)}
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_opentui_input" maskUnits="userSpaceOnUse" x="-3" y="-3" width="30" height="30">
+      <rect x="-3" y="-3" width="30" height="30" fill="white"/>
+      <g fill="black">
+        <g class="si_opentui_play si_opentui_key si_opentui_first">
+          <g class="si_opentui_again"><circle cx="7.35" cy="11.7" r="1.19"/></g>
+        </g>
+        <g class="si_opentui_play si_opentui_key si_opentui_second">
+          <g class="si_opentui_again"><circle cx="12.15" cy="11.7" r="1.19"/></g>
+        </g>
+        <g class="si_opentui_play si_opentui_caret">
+          <g class="si_opentui_again"><rect x="5.75" y="7.4" width="3.2" height="8.45" rx=".72"/></g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_opentui_play si_opentui_case">
+    <g class="si_opentui_again">
+      <g mask="url(#si_opentui_input)">
+        <g class="si_opentui_play si_opentui_base">
+          <g class="si_opentui_again"><rect x="1.68" y="5" width="20.64" height="16.5" rx="4.75" fill="#0866F6"/></g>
+        </g>
+        <rect x="1.55" y="2.5" width="20.9" height="17.45" rx="4.8" fill="#239BFF"/>
+      </g>
+    </g>
+  </g>
+</svg>
