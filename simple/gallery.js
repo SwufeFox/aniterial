@@ -2291,5 +2291,6 @@ const simpleIcons = {
 "si_photobucket":{"title":"Photobucket","slug":"photobucket","hex":"1C47CB","source":"https://photobucket.com","group":5,"jelly":"Camera"},
 "si_photocrowd":{"title":"Photocrowd","slug":"photocrowd","hex":"3DAD4B","source":"https://www.photocrowd.com","group":4,"jelly":"Group"},
 "si_photon":{"title":"Photon","slug":"photon","hex":"004480","source":"https://www.photonengine.com","group":5,"jelly":"Sun"},
-"si_photopea":{"title":"Photopea","slug":"photopea","hex":"18A497","source":"https://github.com/photopea/photopea/blob/d5c532e8ad8ece246e2ea8646aac7df768407c64/logo.svg","group":5,"jelly":"Image"}
+"si_photopea":{"title":"Photopea","slug":"photopea","hex":"18A497","source":"https://github.com/photopea/photopea/blob/d5c532e8ad8ece246e2ea8646aac7df768407c64/logo.svg","group":5,"jelly":"Image"},
+"si_phpbb":{"title":"phpBB","slug":"phpbb","hex":"009BDF","source":"https://www.phpbb.com/about/logos","group":5,"jelly":"Reply"}
 }
