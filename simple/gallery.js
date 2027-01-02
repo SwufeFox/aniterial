@@ -2008,5 +2008,6 @@ const simpleIcons = {
 "si_nanostores":{"title":"Nano Stores","slug":"nanostores","hex":"000000","source":"https://github.com/nanostores/nanostores/blob/7fb5cd871fa00f484ebc866fdf330b56cab2aa20/img/logo-auto.svg","license":{"type":"MIT"},"group":8,"jelly":"Model"},
 "si_napster":{"title":"Napster","slug":"napster","hex":"2259FF","source":"https://www.napster.com/us/wp-content/uploads/sites/5/2022/03/logo-napster.svg","group":5,"jelly":"Monitor"},
 "si_nasa":{"title":"NASA","slug":"nasa","hex":"E03C31","source":"https://commons.wikimedia.org/wiki/File:NASA_Worm_logo.svg","guidelines":"https://www.nasa.gov/multimedia/guidelines/index.html","group":1,"jelly":"Checkpoint"},
-"si_nationalgrid":{"title":"National Grid","slug":"nationalgrid","hex":"00148C","source":"https://www.nationalgrid.com","group":5,"jelly":"Link"}
+"si_nationalgrid":{"title":"National Grid","slug":"nationalgrid","hex":"00148C","source":"https://www.nationalgrid.com","group":5,"jelly":"Link"},
+"si_nationalrail":{"title":"National Rail","slug":"nationalrail","hex":"003366","source":"https://www.nationalrailguidelines.co.uk","guidelines":"https://www.nationalrailguidelines.co.uk","group":5,"jelly":"Repost"}
 }
