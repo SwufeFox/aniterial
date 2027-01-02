@@ -2327,5 +2327,6 @@ const simpleIcons = {
 "si_pkgsrc":{"title":"pkgsrc","slug":"pkgsrc","hex":"FF6600","source":"https://pkgsrc.org","group":2,"jelly":"Archive"},
 "si_plane":{"title":"Plane","slug":"plane","hex":"121212","source":"https://plane.so/brand-logos/logo-with-wordmark.svg","group":8,"jelly":"Sidebar"},
 "si_planet":{"title":"Planet","slug":"planet","hex":"009DB1","source":"https://www.planet.com/explorer/","group":5,"jelly":"Globe"},
-"si_planetscale":{"title":"PlanetScale","slug":"planetscale","hex":"000000","source":"https://planetscale.com","group":8,"jelly":"Expand"}
+"si_planetscale":{"title":"PlanetScale","slug":"planetscale","hex":"000000","source":"https://planetscale.com","group":8,"jelly":"Expand"},
+"si_plangrid":{"title":"PlanGrid","slug":"plangrid","hex":"0085DE","source":"https://app.plangrid.com","group":5,"jelly":"Board"}
 }

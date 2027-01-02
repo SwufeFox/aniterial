@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_plangrid" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_plangrid_case { transform-origin:12px 12px; --si_plangrid_move:si_plangrid_flex }
+    .si_plangrid_tape { transform-origin:19.6px 19px; --si_plangrid_move:si_plangrid_measure }
+    .si_plangrid_reel { transform-origin:19.8px 19.6px; --si_plangrid_move:si_plangrid_lift }
+    .si_plangrid_eye { transform-origin:17.65px 17.45px; --si_plangrid_move:si_plangrid_click }
+    .si_plangrid_again { transform-origin:inherit }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_plangrid_start, svg.si_plangrid:hover .si_plangrid_again {
+        animation:var(--si_plangrid_move) .8s cubic-bezier(.35,0,.36,1)
+      }
+      svg.si_plangrid:hover .si_plangrid_start { transform:none!important }
+      @keyframes si_plangrid_flex {
+        0%,94%,100% { transform:scale(1) }
+        12% { transform:scale(.965,1.035) }
+        39% { transform:scale(1.048,.96) }
+        55% { transform:scale(1.02,.986) }
+        71% { transform:scale(.955,1.04) }
+        82% { transform:scale(1.02,.98) }
+      }
+      @keyframes si_plangrid_measure {
+        0%,8%,97%,100% { transform:translateX(0) }
+        39% { transform:translateX(-11.4px) }
+        48%,54% { transform:translateX(-11px); animation-timing-function:cubic-bezier(.55,0,.8,.45) }
+        70% { transform:translateX(.45px) }
+        80% { transform:translateX(-1.35px) }
+        89% { transform:translateX(.16px) }
+      }
+      @keyframes si_plangrid_lift {
+        0%,94%,100% { transform:translateY(0) scale(1) }
+        10% { transform:translateY(.17px) scale(1.018,.965) }
+        37% { transform:translateY(-1.42px) scale(.87) }
+        52% { transform:translateY(-1.24px) scale(.89) }
+        72% { transform:translateY(.4px) scale(1.014,.96) }
+        83% { transform:translateY(-.25px) scale(.99,1.014) }
+      }
+      @keyframes si_plangrid_click {
+        0%,11%,46%,67%,100% { transform:scale(1) }
+        26% { transform:scale(.79) }
+        74% { transform:scale(1.29) }
+        84% { transform:scale(.86) }
+        93% { transform:scale(1.06) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_plangrid_slot">
+      <path d="M2 15H19.6V19.2Q19.6 20.55 18.25 20.55H2Z"/>
+    </clipPath>
+  </defs>
+  <g class="si_plangrid_case si_plangrid_start" fill="#0085de">
+    <g class="si_plangrid_again">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="5.2"/>
+      <g clip-path="url(#si_plangrid_slot)">
+        <g class="si_plangrid_tape si_plangrid_start">
+          <g class="si_plangrid_again">
+            <path fill="#ffc548" d="M15.25 17.12a.8.8 0 0 1 1.6 0v.23q0 .48.48.48H32v3H16.9q-1.65 0-1.65-1.65Z"/>
+            <path stroke="#0085de" stroke-width=".85" stroke-linecap="round" d="M20.5 21v-1.82M23.15 21v-1.15M25.8 21v-1.82M28.45 21v-1.15"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_plangrid_reel si_plangrid_start">
+        <g class="si_plangrid_again">
+          <path fill="white" d="M19.85 11.75v5.73a2.12 2.12 0 0 1-2.12 2.12H12a7.85 7.85 0 1 1 7.85-7.85Z"/>
+          <circle cx="12" cy="11.75" r="6"/>
+          <g class="si_plangrid_eye si_plangrid_start">
+            <g class="si_plangrid_again">
+              <circle cx="17.65" cy="17.45" r="1"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
