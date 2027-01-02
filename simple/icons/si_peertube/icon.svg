@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_peertube">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_peertube_peer, .si_peertube_peer > g { transform-origin: 6.65px 6.4px }
+      .si_peertube_play, .si_peertube_play > g { transform-origin: 16.5px 12px }
+      .si_peertube_peer, svg.si_peertube:hover .si_peertube_peer > g {
+        animation: si_peertube_send 720ms cubic-bezier(.42,0,.24,1);
+      }
+      .si_peertube_second, svg.si_peertube:hover .si_peertube_second > g { animation-delay: 56ms }
+      .si_peertube_play, svg.si_peertube:hover .si_peertube_play > g {
+        animation: si_peertube_launch 800ms cubic-bezier(.4,0,.28,1);
+      }
+      svg.si_peertube:hover .si_peertube_peer, svg.si_peertube:hover .si_peertube_play {
+        transform: none !important;
+      }
+      @keyframes si_peertube_send {
+        0%, 100% { transform: translate(0,0) rotate(0deg) scale(1) }
+        19% { transform: translate(-2px,-.28px) rotate(4deg) scale(.8,1.035) }
+        43% { transform: translate(.82px,-.22px) rotate(-4deg) scale(1.1,.88) }
+        61% { transform: translate(-.63px,-.15px) rotate(2deg) scale(.92,1.025) }
+        79% { transform: translate(.14px,0) rotate(-1deg) scale(1.025,.985) }
+      }
+      @keyframes si_peertube_launch {
+        0%, 100% { transform: translateX(0) scale(1) }
+        21% {
+          transform: translateX(-2px) scale(.78,1.09);
+          animation-timing-function: cubic-bezier(.21,.7,.34,1);
+        }
+        43% { transform: translateX(1.8px) scale(1.13,.87) }
+        65% { transform: translateX(-.43px) scale(.89,1.07) }
+        82% { transform: translateX(.45px) scale(1.045,.97) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_peertube_peer" fill="#1260ED">
+    <g>
+      <path d="M3 2.96C3 1.62 3.94 1.1 5.08 1.85L10.46 5.4C11.4 6.02 11.39 6.96 10.42 7.55L5 10.9C3.89 11.59 3 11.08 3 9.77Z"/>
+    </g>
+  </g>
+  <g transform="translate(0 24) scale(1 -1)" fill="#339DFA">
+    <g class="si_peertube_peer si_peertube_second">
+      <g>
+        <path d="M3 2.96C3 1.62 3.94 1.1 5.08 1.85L10.46 5.4C11.4 6.02 11.39 6.96 10.42 7.55L5 10.9C3.89 11.59 3 11.08 3 9.77Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_peertube_play" fill="#F96D0B">
+    <g>
+      <path d="M12.5 8.49C12.5 7.15 13.42 6.6 14.56 7.28L20.15 10.72C21.22 11.38 21.22 12.62 20.15 13.28L14.56 16.72C13.42 17.4 12.5 16.85 12.5 15.51Z"/>
+    </g>
+  </g>
+</svg>

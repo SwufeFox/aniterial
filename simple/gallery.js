@@ -2266,5 +2266,6 @@ const simpleIcons = {
 "si_pdq":{"title":"PDQ","slug":"pdq","hex":"231F20","source":"https://pdq.com","group":8,"jelly":"Columns"},
 "si_peakdesign":{"title":"Peak Design","slug":"peakdesign","hex":"1C1B1C","source":"https://www.peakdesign.com","group":8,"jelly":"Link"},
 "si_pearson":{"title":"Pearson","slug":"pearson","hex":"000000","source":"https://www.pearson.com","aliases":{"dup":[{"title":"Pearson VUE","hex":"008FB4"}]},"group":8,"jelly":"Reasoning"},
-"si_peerlist":{"title":"Peerlist","slug":"peerlist","hex":"00AA45","source":"https://peerlist.io","guidelines":"https://peerlist.io/legal/peerlist-terms-conditions.pdf","group":4,"jelly":"Approval"}
+"si_peerlist":{"title":"Peerlist","slug":"peerlist","hex":"00AA45","source":"https://peerlist.io","guidelines":"https://peerlist.io/legal/peerlist-terms-conditions.pdf","group":4,"jelly":"Approval"},
+"si_peertube":{"title":"PeerTube","slug":"peertube","hex":"F1680D","source":"https://joinpeertube.org","license":{"type":"CC-BY-SA-4.0"},"group":2,"jelly":"Play"}
 }
