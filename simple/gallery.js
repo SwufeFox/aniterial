@@ -2090,5 +2090,6 @@ const simpleIcons = {
 "si_notist":{"title":"Notist","slug":"notist","hex":"333333","source":"https://noti.st","group":8,"jelly":"Knowledge"},
 "si_nounproject":{"title":"Noun Project","slug":"nounproject","hex":"000000","source":"https://thenounproject.com","group":8,"jelly":"Group"},
 "si_novu":{"title":"Novu","slug":"novu","hex":"000000","source":"https://handbook.novu.co/logos-assets","group":8,"jelly":"Repost"},
-"si_now":{"title":"NOW","slug":"now","hex":"001211","source":"https://www.nowtv.com","group":8,"jelly":"Activity"}
+"si_now":{"title":"NOW","slug":"now","hex":"001211","source":"https://www.nowtv.com","group":8,"jelly":"Activity"},
+"si_nrwl":{"title":"Nrwl","slug":"nrwl","hex":"96D7E8","source":"https://nrwl.io","group":5,"jelly":"RunLog"}
 }
