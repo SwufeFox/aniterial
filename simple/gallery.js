@@ -2162,5 +2162,6 @@ const simpleIcons = {
 "si_opencv":{"title":"OpenCV","slug":"opencv","hex":"5C3EE8","source":"https://opencv.org/resources/media-kit/","guidelines":"https://opencv.org/resources/media-kit/","group":5,"jelly":"Workflow"},
 "si_openfaas":{"title":"OpenFaaS","slug":"openfaas","hex":"3B5EE9","source":"https://docs.openfaas.com","group":5,"jelly":"Inbox"},
 "si_opengl":{"title":"OpenGL","slug":"opengl","hex":"5586A4","source":"https://www.khronos.org/legal/trademarks","guidelines":"https://www.khronos.org/files/legal/Khronos-Logo-Usage-Guide.pdf","group":5,"jelly":"Globe"},
-"si_openhab":{"title":"openHAB","slug":"openhab","hex":"E64A19","source":"https://www.openhab.org/artwork.html","guidelines":"https://www.openhab.org/about/trademark.html","group":2,"jelly":"Home"}
+"si_openhab":{"title":"openHAB","slug":"openhab","hex":"E64A19","source":"https://www.openhab.org/artwork.html","guidelines":"https://www.openhab.org/about/trademark.html","group":2,"jelly":"Home"},
+"si_openid":{"title":"OpenID","slug":"openid","hex":"F78C40","source":"https://openid.net/add-openid/logos/","group":2,"jelly":"Restore"}
 }

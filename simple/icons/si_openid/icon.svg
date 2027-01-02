@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openid" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_openid_loop { transform-origin: 12px 21.6px; --si_openid_move: si_openid_looping }
+      .si_openid_arrow { transform-origin: 12.4px 9.2px; --si_openid_move: si_openid_return }
+      .si_openid_post { transform-origin: 12.4px 21.65px; --si_openid_move: si_openid_nod }
+      .si_openid_signal { --si_openid_move: si_openid_send }
+      .si_openid_tick { --si_openid_move: si_openid_accept }
+      .si_openid_auto, svg.si_openid:hover .si_openid_again {
+        animation: var(--si_openid_move) .8s cubic-bezier(.36,0,.3,1);
+      }
+      svg.si_openid:hover .si_openid_auto { transform: none !important }
+      svg.si_openid:hover .si_openid_auto.si_openid_signal { stroke-dashoffset: 7px !important }
+      svg.si_openid:hover .si_openid_auto.si_openid_tick { stroke-dashoffset: 9px !important }
+      @keyframes si_openid_looping {
+        0%, 93%, 100% { transform: scale(1) }
+        15% { transform: scale(.77,.93) }
+        35% { transform: scale(1.065,.89) }
+        52% { transform: scale(.985,1.08) }
+        69% { transform: scale(1.02,.97) }
+      }
+      @keyframes si_openid_send {
+        0%, 9% { stroke-dashoffset: 7px }
+        55%, 100% { stroke-dashoffset: -26px }
+      }
+      @keyframes si_openid_return {
+        0%, 96%, 100% { transform: rotate(0deg) scale(1) }
+        13% { transform: rotate(7deg) scale(.94,1.06) }
+        34%, 46% { transform: rotate(-23deg) scale(.12,.2) }
+        63% { transform: rotate(8deg) scale(1.065,1.04) }
+        77% { transform: rotate(-4deg) scale(.965,.96) }
+        88% { transform: rotate(1.5deg) scale(1.01,1) }
+      }
+      @keyframes si_openid_nod {
+        0%, 100% { transform: scale(1) }
+        15% { transform: scale(1.14,.85) }
+        36% { transform: scale(.94,1.054) }
+        51% { transform: scale(1) }
+        65% { transform: scale(1.1,.9) }
+        79% { transform: scale(.96,1.033) }
+        90% { transform: scale(1.02,.985) }
+      }
+      @keyframes si_openid_accept {
+        0%, 58% { stroke-dashoffset: 9px }
+        76%, 84% { stroke-dashoffset: 0px }
+        100% { stroke-dashoffset: -9px }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#1BC591">
+    <g class="si_openid_loop si_openid_auto">
+      <g class="si_openid_loop si_openid_again">
+        <path d="M11.24 21.63C5.66 21.46 1.5 18.53 1.5 14.86C1.5 10.98 6.16 7.93 12.22 7.93V10.45C7.85 10.45 4.58 12.45 4.58 14.86S7.54 19.02 11.24 19.13Z"/>
+        <g class="si_openid_signal si_openid_auto" stroke-dashoffset="7">
+          <g class="si_openid_signal si_openid_again">
+            <path d="M12 20.4C7.07 20.4 3.04 18.03 3.04 14.86S7.07 9.19 12 9.19" fill="none" stroke="#96F7D5" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5 36"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="si_openid_arrow si_openid_auto">
+      <g class="si_openid_arrow si_openid_again">
+        <path d="M12 7.93C15.24 7.93 17.98 8.66 20.08 9.97L21.22 9.24C21.68 8.95 22.25 9.24 22.28 9.78L22.51 13.32C22.55 13.92 22.03 14.36 21.46 14.21L17.24 13.1C16.62 12.94 16.53 12.15 17.07 11.83L17.83 11.38C16.27 10.74 14.36 10.45 12 10.45Z"/>
+      </g>
+    </g>
+  </g>
+  <g class="si_openid_post si_openid_auto">
+    <g class="si_openid_post si_openid_again">
+      <path fill="#FF7E24" d="M10.49 4.55C10.49 4.02 10.78 3.55 11.25 3.32L13.36 2.26C13.9 1.99 14.53 2.37 14.53 2.98V19.29C14.53 19.83 14.25 20.27 13.77 20.51L11.67 21.57C11.13 21.84 10.49 21.47 10.49 20.85Z"/>
+    </g>
+  </g>
+  <g class="si_openid_tick si_openid_auto" stroke-dashoffset="9">
+    <g class="si_openid_tick si_openid_again">
+      <path d="M16.79 18.72L18.32 20.23L21.5 16.99" fill="none" stroke="#1BC591" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 20"/>
+    </g>
+  </g>
+</svg>
