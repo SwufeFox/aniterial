@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_numba" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    .si_numba_ribbon { transform-origin:12px 12px }
+    .si_numba_tip { transform-origin:10px 18.2px }
+    .si_numba_flash.si_numba_load,svg.si_numba:hover .si_numba_flash.si_numba_again { stroke-dashoffset:18 }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_numba_ribbon.si_numba_load,svg.si_numba:hover .si_numba_ribbon.si_numba_again {
+        animation:si_numba_dash 750ms cubic-bezier(.36,0,.18,1)
+      }
+      .si_numba_tip.si_numba_load,svg.si_numba:hover .si_numba_tip.si_numba_again {
+        animation:si_numba_strike 800ms cubic-bezier(.36,0,.22,1)
+      }
+      .si_numba_flash.si_numba_load,svg.si_numba:hover .si_numba_flash.si_numba_again {
+        animation:si_numba_current 800ms cubic-bezier(.42,0,.85,.68)
+      }
+      svg.si_numba:hover .si_numba_load { transform:none!important }
+    }
+    @keyframes si_numba_dash {
+      0%,100% { transform:translate(0,0) skewX(0deg) scale(1) }
+      18% { transform:translate(.66px,.1px) skewX(6deg) scale(.94,.84) }
+      38% { transform:translate(-.64px,.39px) skewX(-5deg) scale(1.04,1.035) }
+      58% { transform:translate(.24px,-.32px) skewX(2deg) scale(.98,.96) }
+      78% { transform:translate(-.1px,.12px) skewX(-1deg) scale(1.01) }
+    }
+    @keyframes si_numba_strike {
+      0%,21%,100% { transform:skewX(0deg) scaleY(1) }
+      38% { transform:skewX(19deg) scaleY(.48) }
+      54% { transform:skewX(-11deg) scaleY(1.24) }
+      70% { transform:skewX(6deg) scaleY(.91) }
+      85% { transform:skewX(-3deg) scaleY(1.04) }
+    }
+    @keyframes si_numba_current {
+      0%,10% { stroke-dashoffset:18 }
+      55%,100% { stroke-dashoffset:-102 }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_numba_ribbon si_numba_load">
+    <g class="si_numba_ribbon si_numba_again">
+      <path fill="#00A8E3" d="M19.57 1.61Q20.58 1.32 20.11 2.22L18.77 4.72Q18.56 5.12 18.08 5.25L8.66 7.95C7.16 8.38 6.55 9.18 6.55 10.05C6.55 11.04 7.36 11.4 8.64 11.01L15.18 9.02C18.6 7.98 20.82 9.43 20.82 12.38Q20.82 13.06 19.96 13.06L17.79 12.82C17.63 11.97 16.9 11.39 15.24 11.88L8.62 13.83C5.18 14.84 3.06 13.01 3.06 10.3C3.06 7.49 5.38 5.64 8.49 4.76Z"/>
+      <g fill="#1755ED">
+        <g class="si_numba_tip si_numba_load">
+          <g class="si_numba_tip si_numba_again">
+            <path d="M9.65 17.32H13.74L6.71 22.34Q6.3 22.65 6.06 22.43Q5.87 22.25 6.13 21.89Z"/>
+          </g>
+        </g>
+        <path d="M15.24 11.88C17.6 11.18 20.82 10.14 20.82 12.38C20.82 15.68 17.28 18.2 13.28 18.2H6.85Q6.05 18.2 6.54 17.46L7.53 16.01Q7.9 15.47 8.61 15.47H13.28C15.37 15.47 17.16 14.31 17.16 13.12C17.16 12.23 16.35 11.55 15.24 11.88Z"/>
+      </g>
+      <g class="si_numba_flash si_numba_load">
+        <g class="si_numba_flash si_numba_again">
+          <path d="M18.34 3.67L8.28 6.49C3.37 7.88 3.79 13.81 8.59 12.41L15.63 10.32C20.7 8.82 19.97 16.82 13.22 16.82H8.69" fill="none" stroke="#8AEAFF" stroke-width="1.04" stroke-linecap="round" pathLength="100" stroke-dasharray="16 120"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
