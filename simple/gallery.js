@@ -2310,5 +2310,6 @@ const simpleIcons = {
 "si_pimcore":{"title":"Pimcore","slug":"pimcore","hex":"6428B4","source":"https://pimcore.com/en/media-kit","guidelines":"https://pimcore.com/en/media-kit","group":6,"jelly":"Link"},
 "si_pinboard":{"title":"Pinboard","slug":"pinboard","hex":"0000FF","source":"https://commons.wikimedia.org/wiki/File:Feedbin-Icon-share-pinboard.svg","group":5,"jelly":"Pin"},
 "si_pinescript":{"title":"Pine Script","slug":"pinescript","hex":"00B453","source":"https://github.com/tradingview/documentation-guidelines/blob/0d7a2d014818ebdd03540c5fd7b97fe493cd056c/images/pine/PineScript_logo.svg","group":4,"jelly":"Activity"},
-"si_pingdom":{"title":"Pingdom","slug":"pingdom","hex":"FFF000","source":"https://www.pingdom.com/resources/brand-assets/","guidelines":"https://www.pingdom.com/resources/brand-assets/","group":3,"jelly":"Bolt"}
+"si_pingdom":{"title":"Pingdom","slug":"pingdom","hex":"FFF000","source":"https://www.pingdom.com/resources/brand-assets/","guidelines":"https://www.pingdom.com/resources/brand-assets/","group":3,"jelly":"Bolt"},
+"si_pinia":{"title":"Pinia","slug":"pinia","hex":"FFD859","source":"https://www.figma.com/design/0GQLuLctSsqYOVJZGEf7WR/Pinia-tests","group":3,"jelly":"Sprout"}
 }
