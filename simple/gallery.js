@@ -2204,5 +2204,6 @@ const simpleIcons = {
 "si_origin":{"title":"Origin","slug":"origin","hex":"F56C2D","source":"https://www.origin.com/gbr/en-us/store","group":2,"jelly":"Flame"},
 "si_ory":{"title":"Ory","slug":"ory","hex":"4F46E5","source":"https://www.ory.com/brand","guidelines":"https://www.ory.com/brand","group":5,"jelly":"Sort"},
 "si_osano":{"title":"Osano","slug":"osano","hex":"7764FA","source":"https://www.osano.com/company/assets","group":5,"jelly":"Eye"},
-"si_osf":{"title":"OSF","slug":"osf","hex":"2CB9F1","source":"https://github.com/CenterForOpenScience/osf.io/blob/de170682924278eba1db9d6e1c50166bf43700e0/website/static/img/circle_logo.png","aliases":{"aka":["Open Science Framework"],"dup":[{"title":"Center for Open Science","source":"https://www.cos.io/initiatives/top-guidelines"}]},"group":5,"jelly":"Group"}
+"si_osf":{"title":"OSF","slug":"osf","hex":"2CB9F1","source":"https://github.com/CenterForOpenScience/osf.io/blob/de170682924278eba1db9d6e1c50166bf43700e0/website/static/img/circle_logo.png","aliases":{"aka":["Open Science Framework"],"dup":[{"title":"Center for Open Science","source":"https://www.cos.io/initiatives/top-guidelines"}]},"group":5,"jelly":"Group"},
+"si_osgeo":{"title":"OSGeo","slug":"osgeo","hex":"4CB05B","source":"https://www.osgeo.org","guidelines":"https://www.osgeo.org/about/branding-material/","group":4,"jelly":"Globe"}
 }
