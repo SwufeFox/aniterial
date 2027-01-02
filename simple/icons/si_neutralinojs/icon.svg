@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="si_neutralinojs" width="128" height="128" viewBox="0 0 24 24">
   <style>
-    .si_neutralinojs_charge { stroke-dashoffset: var(--si_neutralinojs_phase) }
+    .si_neutralinojs_equator { stroke-dashoffset: 58px }
+    .si_neutralinojs_diagonal { stroke-dashoffset: 8px }
     @media (prefers-reduced-motion: no-preference) {
       .si_neutralinojs_atom, .si_neutralinojs_atom > g,
       .si_neutralinojs_core, .si_neutralinojs_core > g { transform-origin: 12px 12px }
       .si_neutralinojs_atom, svg.si_neutralinojs:hover .si_neutralinojs_atom > g {
         animation: si_neutralinojs_wobble 750ms ease-in-out
       }
-      .si_neutralinojs_charge, svg.si_neutralinojs:hover .si_neutralinojs_charge > g {
+      .si_neutralinojs_equator, svg.si_neutralinojs:hover .si_neutralinojs_equator > g {
+        animation: si_neutralinojs_equatorial_orbit 760ms cubic-bezier(.35,0,.52,1)
+      }
+      .si_neutralinojs_diagonal, svg.si_neutralinojs:hover .si_neutralinojs_diagonal > g {
         animation: si_neutralinojs_orbit 760ms cubic-bezier(.35,0,.52,1)
       }
       .si_neutralinojs_core, svg.si_neutralinojs:hover .si_neutralinojs_core > g {
@@ -15,12 +19,19 @@
       }
       svg.si_neutralinojs:hover .si_neutralinojs_atom,
       svg.si_neutralinojs:hover .si_neutralinojs_core { transform: none !important }
-      svg.si_neutralinojs:hover .si_neutralinojs_charge { stroke-dashoffset: var(--si_neutralinojs_phase) !important }
+      svg.si_neutralinojs:hover .si_neutralinojs_equator { stroke-dashoffset: 58px !important }
+      svg.si_neutralinojs:hover .si_neutralinojs_diagonal { stroke-dashoffset: 8px !important }
+      @keyframes si_neutralinojs_equatorial_orbit {
+        0% { stroke-dashoffset: 158px }
+        82% { stroke-dashoffset: 55.5px }
+        94% { stroke-dashoffset: 58.5px }
+        100% { stroke-dashoffset: 58px }
+      }
       @keyframes si_neutralinojs_orbit {
-        0% { stroke-dashoffset: calc(var(--si_neutralinojs_phase) + 100) }
-        82% { stroke-dashoffset: calc(var(--si_neutralinojs_phase) - 2.5) }
-        94% { stroke-dashoffset: calc(var(--si_neutralinojs_phase) + .5) }
-        100% { stroke-dashoffset: var(--si_neutralinojs_phase) }
+        0% { stroke-dashoffset: 108px }
+        82% { stroke-dashoffset: 5.5px }
+        94% { stroke-dashoffset: 8.5px }
+        100% { stroke-dashoffset: 8px }
       }
       @keyframes si_neutralinojs_wobble {
         0%, 100% { transform: none }
@@ -48,13 +59,13 @@
         <ellipse cx="12" cy="12" rx="9.9" ry="3.55"/>
       </g>
       <g fill="none" stroke="#FFC735" stroke-width="2.56" stroke-linecap="round" stroke-dasharray=".01 99.99">
-        <g class="si_neutralinojs_charge" style="--si_neutralinojs_phase:58">
+        <g class="si_neutralinojs_equator">
           <g><path pathLength="100" d="M21.9 12a9.9 3.55 0 1 1-19.8 0a9.9 3.55 0 1 1 19.8 0Z"/></g>
         </g>
-        <g class="si_neutralinojs_charge" transform="rotate(-57 12 12)" style="--si_neutralinojs_phase:8">
+        <g class="si_neutralinojs_diagonal" transform="rotate(-57 12 12)">
           <g><path pathLength="100" d="M21.9 12a9.9 3.55 0 1 1-19.8 0a9.9 3.55 0 1 1 19.8 0Z"/></g>
         </g>
-        <g class="si_neutralinojs_charge" transform="rotate(57 12 12)" style="--si_neutralinojs_phase:8">
+        <g class="si_neutralinojs_diagonal" transform="rotate(57 12 12)">
           <g><path pathLength="100" d="M21.9 12a9.9 3.55 0 1 1-19.8 0a9.9 3.55 0 1 1 19.8 0Z"/></g>
         </g>
       </g>
