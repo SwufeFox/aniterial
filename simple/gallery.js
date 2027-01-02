@@ -2096,5 +2096,6 @@ const simpleIcons = {
 "si_ntfy":{"title":"ntfy","slug":"ntfy","hex":"317F6F","source":"https://ntfy.sh","group":4,"jelly":"Terminal"},
 "si_nubank":{"title":"Nubank","slug":"nubank","hex":"820AD1","source":"https://nubank.com.br/en/press/","group":6,"jelly":"Workflow"},
 "si_nucleo":{"title":"Nucleo","slug":"nucleo","hex":"252B2D","source":"https://nucleoapp.com","group":5,"jelly":"Model"},
-"si_nuget":{"title":"NuGet","slug":"nuget","hex":"004880","source":"https://github.com/NuGet/Media/blob/89f7c87245e52e8ce91d94c0a47f44c6576e3a0d/Images/MainLogo/Vector/nuget.svg","group":5,"jelly":"Camera"}
+"si_nuget":{"title":"NuGet","slug":"nuget","hex":"004880","source":"https://github.com/NuGet/Media/blob/89f7c87245e52e8ce91d94c0a47f44c6576e3a0d/Images/MainLogo/Vector/nuget.svg","group":5,"jelly":"Camera"},
+"si_nuke":{"title":"Nuke","slug":"nuke","hex":"000000","source":"https://www.foundry.com/products/nuke","group":8,"jelly":"Warning"}
 }
