@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_norton" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_norton_ring, .si_norton_ring_replay { transform-origin: 12px 12px }
+      .si_norton_tick, .si_norton_tick_replay { transform-origin: 12.05px 14.35px }
+      .si_norton_ring, svg.si_norton:hover .si_norton_ring_replay {
+        animation: si_norton_sweep 800ms ease-in-out;
+      }
+      .si_norton_tick, svg.si_norton:hover .si_norton_tick_replay {
+        animation: si_norton_confirm 760ms ease-in-out;
+      }
+      svg.si_norton:hover .si_norton_load {
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+        opacity: 1 !important;
+      }
+      @keyframes si_norton_sweep {
+        0% { transform: rotate(-48deg) scale(.82,.78); stroke-dashoffset: 39 }
+        34% { transform: rotate(4deg) scale(1.045,.94); stroke-dashoffset: 0 }
+        52% { transform: rotate(-1deg) scale(.986,1.01) }
+        70% { transform: rotate(0deg) scale(1.046,1.045) }
+        85% { transform: rotate(0deg) scale(.987,.987) }
+        100% { transform: rotate(0deg) scale(1) }
+      }
+      @keyframes si_norton_confirm {
+        0%, 14% { opacity: 0; stroke-dashoffset: 19.2; transform: scale(.88) }
+        19% { opacity: 1; stroke-dashoffset: 18.6 }
+        39% { stroke-dashoffset: 13.55; transform: scale(1.045,.89) }
+        69% { stroke-dashoffset: 0; transform: scale(1.07,1.078) }
+        84% { transform: scale(.966,.966) }
+        100% { transform: scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_norton_load si_norton_ring">
+    <g class="si_norton_ring_replay">
+      <path d="M21.07 10.45A9.2 9.2 0 1 1 15.05 3.32" stroke="#ffca12" stroke-width="2.6" stroke-dasharray="52 56"/>
+    </g>
+  </g>
+  <g class="si_norton_load si_norton_tick">
+    <g class="si_norton_tick_replay">
+      <path d="M8.1 10.65 12.05 14.35 20 4.1" stroke="#058699" stroke-width="2.9" stroke-dasharray="19 26"/>
+    </g>
+  </g>
+</svg>
