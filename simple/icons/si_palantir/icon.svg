@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_palantir" width="128" height="128" viewBox="0 0 24 24" fill="#40B7FE">
+  <style>
+    @keyframes si_palantir_drop {
+      0%   { transform: translateY(-2.5px) scale(.69,.74); animation-timing-function: cubic-bezier(.48,0,.84,.53) }
+      22%  { transform: translateY(.88px) scale(.85,.954); animation-timing-function: ease-out }
+      33%  { transform: translateY(2.43px) scale(1.155,.76) }
+      48%  { transform: translateY(-.18px) scale(.914,1.033); animation-timing-function: ease-out }
+      58%  { transform: translateY(-1.14px) scale(.97,.91); animation-timing-function: ease-in }
+      73%  { transform: translateY(.98px) scale(1.065,.92) }
+      89%  { transform: translateY(-.36px) scale(.99,1.016) }
+      100% { transform: translateY(0) scale(1) }
+    }
+    @keyframes si_palantir_roll {
+      0%   { transform: rotate(-119deg); animation-timing-function: ease-out }
+      35%  { transform: rotate(24deg) }
+      63%  { transform: rotate(-12deg) }
+      82%  { transform: rotate(4deg) }
+      100% { transform: rotate(0) }
+    }
+    @keyframes si_palantir_catch {
+      0%,15% { transform: translateY(0) scale(.9,1.11) }
+      36%    { transform: translateY(1.15px) scale(1.16,.71) }
+      54%    { transform: translateY(-.46px) scale(.94,1.15) }
+      76%    { transform: translateY(.46px) scale(1.055,.88) }
+      91%    { transform: translateY(-.12px) scale(.985,1.04) }
+      100%   { transform: translateY(0) scale(1) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_palantir_ring, .si_palantir_rim { transform-origin: 12px 9.4px }
+      .si_palantir_base { transform-origin: 12px 20px }
+      .si_palantir_ring.si_palantir_load, svg.si_palantir:hover .si_palantir_ring.si_palantir_play { animation: si_palantir_drop .8s ease-in-out }
+      .si_palantir_rim.si_palantir_load, svg.si_palantir:hover .si_palantir_rim.si_palantir_play { animation: si_palantir_roll .8s ease-in-out }
+      .si_palantir_base.si_palantir_load, svg.si_palantir:hover .si_palantir_base.si_palantir_play { animation: si_palantir_catch .8s ease-in-out }
+      svg.si_palantir:hover .si_palantir_load { transform: none !important }
+    }
+  </style>
+  <defs>
+    <mask id="si_palantir_circle" maskUnits="userSpaceOnUse" x="-12" y="-15" width="48" height="48">
+      <circle cx="12" cy="9.4" r="6.7" fill="none" stroke="white" stroke-width="2.6"/>
+    </mask>
+    <mask id="si_palantir_chevron" maskUnits="userSpaceOnUse" x="-4" y="12" width="32" height="16">
+      <path fill="white" d="M4.46 17.92Q4.79 17.33 5.44 17.56L11.68 19.88Q12 20 12.32 19.88L18.56 17.56Q19.21 17.33 19.54 17.92L20.09 18.94Q20.41 19.58 19.7 19.86L12.55 22.5Q12 22.7 11.45 22.5L4.3 19.86Q3.59 19.58 3.91 18.94Z"/>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_palantir_ring si_palantir_load">
+    <g class="si_palantir_ring si_palantir_play">
+      <g mask="url(#si_palantir_circle)">
+        <rect x="2" y="-1" width="20" height="21"/>
+        <g class="si_palantir_rim si_palantir_load">
+          <g class="si_palantir_rim si_palantir_play">
+            <path fill="#3F75FA" d="M3 8.2C5.7 17.35 18.3 17.35 21 8.2V19H3Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="si_palantir_base si_palantir_load">
+    <g class="si_palantir_base si_palantir_play">
+      <g mask="url(#si_palantir_chevron)">
+        <rect x="2" y="16" width="20" height="8"/>
+        <path fill="#3F75FA" d="M2 18C11.34 21.65 12.66 21.65 22 18V24H2Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

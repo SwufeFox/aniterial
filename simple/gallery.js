@@ -2232,5 +2232,6 @@ const simpleIcons = {
 "si_pagekit":{"title":"Pagekit","slug":"pagekit","hex":"212121","source":"https://pagekit.com/logo-guide","guidelines":"https://pagekit.com/logo-guide","group":8,"jelly":"File"},
 "si_pagerduty":{"title":"PagerDuty","slug":"pagerduty","hex":"06AC38","source":"https://www.pagerduty.com/brand/","guidelines":"https://www.pagerduty.com/brand/","group":4,"jelly":"Plan"},
 "si_pagespeedinsights":{"title":"PageSpeed Insights","slug":"pagespeedinsights","hex":"4285F4","source":"https://developers.google.com/web/fundamentals/performance/speed-tools/","group":5,"jelly":"Monitor"},
-"si_pagseguro":{"title":"PagSeguro","slug":"pagseguro","hex":"FFC801","source":"https://pagseguro.uol.com.br","group":3,"jelly":"Coin"}
+"si_pagseguro":{"title":"PagSeguro","slug":"pagseguro","hex":"FFC801","source":"https://pagseguro.uol.com.br","group":3,"jelly":"Coin"},
+"si_palantir":{"title":"Palantir","slug":"palantir","hex":"101113","source":"https://github.com/palantir/conjure/blob/1b0d450dc52c4822b4c9d1da8c61ad7f78855fe5/docs/media/palantir-logo.svg","group":8,"jelly":"Eye"}
 }
