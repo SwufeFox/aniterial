@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nebula" width="128" height="128" viewBox="0 0 24 24" fill="#23ABFA">
+  <style>
+    .si_nebula_flash { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nebula_burst, .si_nebula_burst > g { transform-origin: 12px 12px }
+      .si_nebula_fork, .si_nebula_fork > g { transform-origin: 12px 8.7px }
+      .si_nebula_tail, .si_nebula_tail > g { transform-origin: 12px 14.7px }
+      .si_nebula_flash, .si_nebula_flash > g { transform-origin: 13.8px 9.7px }
+      .si_nebula_burst, svg.si_nebula:hover .si_nebula_burst > g { animation: si_nebula_pop 740ms ease-in-out }
+      .si_nebula_fork, svg.si_nebula:hover .si_nebula_fork > g { animation: si_nebula_flick 750ms ease-in-out }
+      .si_nebula_tail, svg.si_nebula:hover .si_nebula_tail > g { animation: si_nebula_drop 800ms ease-in-out }
+      .si_nebula_flash, svg.si_nebula:hover .si_nebula_flash > g { animation: si_nebula_glint 800ms ease-in-out }
+      svg.si_nebula:hover :is(.si_nebula_burst,.si_nebula_fork,.si_nebula_tail,.si_nebula_flash) { transform: none !important }
+      svg.si_nebula:hover .si_nebula_flash { opacity: 1 !important }
+      svg.si_nebula:hover .si_nebula_flash > g { opacity: 0 }
+      @keyframes si_nebula_pop {
+        0% { transform: rotate(-10deg) scale(.78,.88) }
+        17% { transform: translateY(.85px) rotate(-5deg) scale(1.045,.78) }
+        40% { transform: rotate(2deg) scale(.92,1.034) }
+        62% { transform: rotate(-1deg) scale(1.035,.956) }
+        81% { transform: scale(.985,1.014) }
+        100% { transform: none }
+      }
+      @keyframes si_nebula_flick {
+        0% { transform: skewX(-13deg) scaleY(.83) }
+        22% { transform: skewX(10deg) scaleY(.74) }
+        43% { transform: skewX(-8deg) scaleY(1.08) }
+        66% { transform: skewX(4deg) scaleY(.944) }
+        84% { transform: skewX(-2deg) scaleY(1.024) }
+        100% { transform: none }
+      }
+      @keyframes si_nebula_drop {
+        0% { transform: skewX(-12deg) scaleY(.63) }
+        27% { transform: skewX(15deg) scaleY(.75) }
+        48% { transform: skewX(-9deg) scaleY(1.112) }
+        68% { transform: skewX(5deg) scaleY(.91) }
+        84% { transform: skewX(-2deg) scaleY(1.04) }
+        100% { transform: none }
+      }
+      @keyframes si_nebula_glint {
+        0%, 35% { opacity: 0; transform: translate(-5px,1.55px) rotate(-55deg) scale(.1) }
+        59% { opacity: 1; transform: rotate(0deg) scale(1.05) }
+        72% { opacity: .96; transform: translate(.92px,-1.12px) rotate(22deg) scale(.62) }
+        94%, 100% { opacity: 0; transform: translate(2px,-3.9px) rotate(90deg) scale(0) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nebula_burst">
+    <g>
+      <g class="si_nebula_tail" fill="#087DF4">
+        <g>
+          <path d="M8 14.7Q8.93 14.7 9.22 15.63L10.96 21.05C11.38 22.38 12.62 22.38 13.04 21.05L14.78 15.63Q15.07 14.7 16 14.7L14 13.65H10Z"/>
+        </g>
+      </g>
+      <path fill="#087DF4" d="M2.17 12.86C1.05 13.71 1.58 14.7 2.81 14.7H16.2L15.2 13.3Q10.54 10.34 7.39 11.15Z"/>
+      <g class="si_nebula_fork">
+        <g>
+          <path d="M7.52 8.7C7.52 8.23 6.27 4.94 5.89 3.66C5.41 2.04 6.35 1.49 7.6 2.41L11.27 5.32Q12 5.92 12.73 5.32L16.4 2.41C17.65 1.49 18.59 2.04 18.11 3.66C17.73 4.94 16.48 8.23 16.48 8.7L15.4 10H8.6Z"/>
+        </g>
+      </g>
+      <path d="M7.52 8.7Q7.52 9.03 6.95 9.44L2.17 12.86C3.93 15.45 7.42 10.71 11.28 12.91C13.04 13.91 13.71 14.7 16.2 14.7H21.19C22.42 14.7 22.95 13.71 21.83 12.86L17.05 9.44Q16.48 9.03 16.48 8.7L15.1 7.6H8.9Z"/>
+      <g class="si_nebula_flash" fill="#D2F6FF">
+        <g>
+          <path d="M13.8 7.12C14.21 8.95 14.55 9.29 16.38 9.7C14.55 10.11 14.21 10.45 13.8 12.28C13.39 10.45 13.05 10.11 11.22 9.7C13.05 9.29 13.39 8.95 13.8 7.12Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

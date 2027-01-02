@@ -2018,5 +2018,6 @@ const simpleIcons = {
 "si_nbc":{"title":"NBC","slug":"nbc","hex":"222222","source":"https://www.nbcnews.com","group":8,"jelly":"Group"},
 "si_ndi":{"title":"NDI","slug":"ndi","hex":"000000","source":"https://docs.ndi.video/brand/brand-elements/logo","group":8,"jelly":"Columns"},
 "si_ndr":{"title":"NDR","slug":"ndr","hex":"0C1754","source":"https://www.ndr.de","group":5,"jelly":"Download"},
-"si_near":{"title":"NEAR","slug":"near","hex":"000000","source":"https://near.org/brand","group":8,"jelly":"Connect"}
+"si_near":{"title":"NEAR","slug":"near","hex":"000000","source":"https://near.org/brand","group":8,"jelly":"Connect"},
+"si_nebula":{"title":"Nebula","slug":"nebula","hex":"2CADFE","source":"https://nebula.tv","group":5,"jelly":"Star"}
 }
