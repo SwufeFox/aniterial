@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_moqups" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_moqups_tile, .si_moqups_tile > g { transform-origin: 12px 12px }
+      .si_moqups_tile, svg.si_moqups:hover .si_moqups_tile > g { animation: si_moqups_press 740ms ease-in-out }
+      .si_moqups_edge, .si_moqups_edge > path { transform-origin: 22.4px 22.4px }
+      .si_moqups_edge, svg.si_moqups:hover .si_moqups_edge > path { animation: si_moqups_wave 800ms ease-in-out }
+      .si_moqups_tail, .si_moqups_tail > g { transform-origin: 13.55px 10.5px }
+      .si_moqups_tail, svg.si_moqups:hover .si_moqups_tail > g { animation: si_moqups_flick 800ms ease-in-out }
+      svg.si_moqups:hover .si_moqups_tile, svg.si_moqups:hover .si_moqups_edge, svg.si_moqups:hover .si_moqups_tail { transform: none !important }
+      .si_moqups_pen, svg.si_moqups:hover .si_moqups_pen > path {
+        animation: si_moqups_write var(--si_moqups_time) linear var(--si_moqups_delay) backwards
+      }
+      @keyframes si_moqups_press {
+        0% { transform: rotate(-4deg) scale(.87,.92) }
+        18% { transform: translateY(.44px) scale(1.055,.92) }
+        36% { transform: translateY(-.2px) scale(.975,1.045) }
+        57% { transform: scale(1.016,.98) }
+        75% { transform: scale(.994,1.011) }
+        100% { transform: none }
+      }
+      @keyframes si_moqups_write {
+        from { stroke-dashoffset: 111 }
+        to { stroke-dashoffset: 10 }
+      }
+      @keyframes si_moqups_flick {
+        0%, 70% { transform: none }
+        82% { transform: rotate(-5deg) scale(1.065,.95) }
+        92% { transform: rotate(2deg) scale(.975,1.036) }
+        100% { transform: none }
+      }
+      @keyframes si_moqups_wave {
+        0%, 38% { transform: translate(1.8px,2px) }
+        74% { transform: translate(-.36px,-.62px) }
+        88% { transform: translate(.15px,.24px) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_moqups_square">
+      <path d="M8.3 1.6h7.4c4.64 0 6.7 2.06 6.7 6.7v7.4c0 4.64-2.06 6.7-6.7 6.7H8.3c-4.64 0-6.7-2.06-6.7-6.7V8.3c0-4.64 2.06-6.7 6.7-6.7Z"/>
+    </clipPath>
+    <clipPath id="si_moqups_lead">
+      <path d="M4.2 9.67C4.2 9.27 4.43 9.03 4.87 8.93C5.81 8.72 6.45 7.56 7.95 7.56C9.22 7.56 9.68 8.53 9.33 10.04L7.93 15.76Q7.78 16.4 7.11 16.4H6.29C5.76 16.4 5.5 16.06 5.64 15.54L6.93 10.35C7.08 9.73 6.91 9.51 6.53 9.51C5.95 9.51 5.56 10.38 4.83 10.38C4.43 10.38 4.2 10.08 4.2 9.67Z"/>
+    </clipPath>
+    <clipPath id="si_moqups_arch">
+      <path d="M8.03 10.87C8.84 9.03 10.55 7.56 12.12 7.56C13.54 7.56 14.05 8.55 13.7 10.04L12.3 15.76Q12.15 16.4 11.48 16.4H10.66C10.13 16.4 9.87 16.06 10.01 15.54L11.3 10.35C11.45 9.73 11.28 9.54 10.87 9.54C10.04 9.54 9.14 10.58 8.84 11.8Z"/>
+    </clipPath>
+    <clipPath id="si_moqups_hook">
+      <path d="M12.4 10.87C13.21 9.03 14.92 7.56 16.49 7.56C18.05 7.56 18.54 8.66 18.08 10.51L17.29 13.69C17.12 14.35 17.35 14.57 17.77 14.57C18.47 14.57 18.83 13.63 19.37 13.63C19.87 13.63 20.14 14.17 19.89 14.63C19.28 15.76 18.17 16.52 16.8 16.52C15.14 16.52 14.54 15.44 14.97 13.67L15.67 10.35C15.82 9.73 15.65 9.54 15.24 9.54C14.41 9.54 13.51 10.58 13.21 11.8Z"/>
+    </clipPath>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_moqups_tile">
+    <g>
+      <g clip-path="url(#si_moqups_square)">
+        <path fill="#056BE7" d="M0 0H24V24H0Z"/>
+        <g class="si_moqups_edge">
+          <path fill="#34BEFF" d="M5 24C8.68 19.02 13.77 22.63 18.37 19.76C21.33 17.91 22.29 14.82 22.56 10H24V24Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="none" stroke="white" stroke-linecap="round" stroke-width="3.3" stroke-dasharray="110 220">
+    <g class="si_moqups_pen" style="--si_moqups_time:200ms;--si_moqups_delay:28ms" clip-path="url(#si_moqups_lead)">
+      <path pathLength="100" d="M2.44 9.76H4.65C5.6 9.76 6.52 8.52 7.56 8.52C8.41 8.52 8.31 9.35 8.1 10.22L6.62 16.31"/>
+    </g>
+    <g class="si_moqups_pen" style="--si_moqups_time:204ms;--si_moqups_delay:220ms" clip-path="url(#si_moqups_arch)">
+      <path pathLength="100" d="M7.35 12.62C8.12 10.27 10.04 8.52 11.91 8.52C12.78 8.52 12.68 9.35 12.47 10.22L10.99 16.31"/>
+    </g>
+    <g class="si_moqups_tail">
+      <g>
+        <g class="si_moqups_pen" style="--si_moqups_time:267ms;--si_moqups_delay:417ms" clip-path="url(#si_moqups_hook)">
+          <path pathLength="100" d="M11.72 12.62C12.49 10.27 14.41 8.52 16.28 8.52C17.15 8.52 17.11 9.28 16.87 10.29L16.03 13.88C15.49 16.21 18.28 15.98 19.46 14.22"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
