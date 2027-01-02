@@ -29,6 +29,19 @@
       91% { transform:scale(.97,1.22); opacity:1; animation-timing-function:ease-in-out }
       98%,100% { transform:scale(1); opacity:1 }
     }
+    @media (max-width:32px) {
+      svg.si_appsmith:root > g {
+        transform-origin:12px 12px;
+        transform:scaleY(1.45);
+      }
+      svg.si_appsmith:root > g[stroke] path { stroke-width:.66 }
+      svg.si_appsmith:root .si_appsmith_dot circle { r:.46px }
+      svg.si_appsmith:root .si_appsmith_cursor rect {
+        y:13.34px;
+        height:.86px;
+        rx:.43px;
+      }
+    }
     @media (prefers-reduced-motion:no-preference) {
       svg.si_appsmith .si_appsmith_part {
         --si_appsmith_action:si_appsmith_type;
