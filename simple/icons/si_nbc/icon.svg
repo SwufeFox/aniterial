@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nbc" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nbc_inner {
+        --si_nbc_pivot: 10.96px 14.65px;
+        --si_nbc_fold: -28deg;
+        --si_nbc_lag: -12deg;
+        --si_nbc_stretch: .97, 1.1;
+      }
+      .si_nbc_mid {
+        --si_nbc_pivot: 9.06px 15.76px;
+        --si_nbc_fold: -49deg;
+        --si_nbc_lag: -22deg;
+        --si_nbc_stretch: 1.075, 1.075;
+      }
+      .si_nbc_outer {
+        --si_nbc_pivot: 8.55px 18.09px;
+        --si_nbc_fold: -72deg;
+        --si_nbc_lag: -33deg;
+        --si_nbc_stretch: 1.095, .97;
+      }
+      .si_nbc_blade, svg.si_nbc:hover .si_nbc_blade > g {
+        transform-origin: var(--si_nbc_pivot);
+        animation: si_nbc_unfold var(--si_nbc_time) cubic-bezier(.32,0,.27,1) var(--si_nbc_delay) backwards;
+      }
+      svg.si_nbc:hover .si_nbc_blade { transform: none !important }
+      @keyframes si_nbc_unfold {
+        0%   { transform: rotate(var(--si_nbc_fold)) scale(.2) }
+        23%  { transform: rotate(var(--si_nbc_lag)) scale(.53,.44) }
+        53%  { transform: rotate(.35deg) scale(var(--si_nbc_stretch)) }
+        71%  { transform: rotate(-1.7deg) scale(.95,.96) }
+        87%  { transform: rotate(.2deg) scale(1.016) }
+        100% { transform: none }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_nbc_blade si_nbc_outer" style="--si_nbc_time:620ms;--si_nbc_delay:150ms">
+    <g><path fill="#FFBF00" d="M3.5 18.5a2 2 0 1 1 1.13-3.65l4.16 2.86c.35.24.18.79-.25.79Z"/></g>
+  </g>
+  <g class="si_nbc_blade si_nbc_mid" style="--si_nbc_time:640ms;--si_nbc_delay:75ms">
+    <g><path fill="#FF791A" d="M4.06 12.62a1.92 1.92 0 1 1 2.84-2.39l2.49 5.3c.17.37-.23.72-.56.49Z"/></g>
+  </g>
+  <g class="si_nbc_blade si_nbc_inner" style="--si_nbc_time:660ms;--si_nbc_delay:0ms">
+    <g><path fill="#FF4365" d="M11.3 7.45a1.9 1.9 0 1 0-3.62.81l2.95 6.52c.16.36.67.28.67-.12Z"/></g>
+  </g>
+  <g transform="translate(24 0) scale(-1 1)">
+    <g class="si_nbc_blade si_nbc_inner" style="--si_nbc_time:660ms;--si_nbc_delay:30ms">
+      <g><path fill="#9247FA" d="M11.3 7.45a1.9 1.9 0 1 0-3.62.81l2.95 6.52c.16.36.67.28.67-.12Z"/></g>
+    </g>
+    <g class="si_nbc_blade si_nbc_mid" style="--si_nbc_time:640ms;--si_nbc_delay:105ms">
+      <g><path fill="#1685FA" d="M4.06 12.62a1.92 1.92 0 1 1 2.84-2.39l2.49 5.3c.17.37-.23.72-.56.49Z"/></g>
+    </g>
+    <g class="si_nbc_blade si_nbc_outer" style="--si_nbc_time:620ms;--si_nbc_delay:180ms">
+      <g><path fill="#23CB59" d="M3.5 18.5a2 2 0 1 1 1.13-3.65l4.16 2.86c.35.24.18.79-.25.79Z"/></g>
+    </g>
+  </g>
+</svg>
