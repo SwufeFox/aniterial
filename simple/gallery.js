@@ -2083,5 +2083,6 @@ const simpleIcons = {
 "si_normalizedotcss":{"title":"Normalize.css","slug":"normalizedotcss","hex":"E3695F","source":"https://github.com/necolas/normalize.css/blob/3a60304f90870c6087d226f53e02a7523c907a35/logo.svg","group":1,"jelly":"Bolt"},
 "si_norton":{"title":"Norton","slug":"norton","hex":"FFE01A","source":"https://us.norton.com","group":3,"jelly":"Check"},
 "si_norwegian":{"title":"Norwegian","slug":"norwegian","hex":"D81939","source":"https://www.norwegian.com/ie/travel-info/on-board/in-flight-entertainment/magazine/","group":1,"jelly":"Share"},
-"si_note":{"title":"Note","slug":"note","hex":"000000","source":"https://www.help-note.com/hc/ja/articles/360000235582","guidelines":"https://note.jp/n/nfd19f7246947","group":8,"jelly":"File"}
+"si_note":{"title":"Note","slug":"note","hex":"000000","source":"https://www.help-note.com/hc/ja/articles/360000235582","guidelines":"https://note.jp/n/nfd19f7246947","group":8,"jelly":"File"},
+"si_notebooklm":{"title":"NotebookLM","slug":"notebooklm","hex":"000000","source":"https://notebooklm.google","group":8,"jelly":"Voice"}
 }
