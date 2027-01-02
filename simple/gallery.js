@@ -2035,5 +2035,6 @@ const simpleIcons = {
 "si_netflix":{"title":"Netflix","slug":"netflix","hex":"E50914","source":"https://brand.netflix.com/en/assets/logos","guidelines":"https://brand.netflix.com/en/assets/logos","group":1,"jelly":"Pin"},
 "si_netgear":{"title":"NETGEAR","slug":"netgear","hex":"2C262D","source":"https://www.powershift.netgear.de/images/powershift/collateral/logos-visio-icons/brandguideline_partner_2018.pdf","guidelines":"https://www.netgear.com/about/trademarks","group":6,"jelly":"Board"},
 "si_netim":{"title":"Netim","slug":"netim","hex":"FE8427","source":"https://www.netim.com","group":2,"jelly":"Workflow"},
-"si_nette":{"title":"Nette","slug":"nette","hex":"3484D2","source":"https://nette.org/en/logo","guidelines":"https://nette.org/en/logo","group":5,"jelly":"Share"}
+"si_nette":{"title":"Nette","slug":"nette","hex":"3484D2","source":"https://nette.org/en/logo","guidelines":"https://nette.org/en/logo","group":5,"jelly":"Share"},
+"si_netto":{"title":"Netto","slug":"netto","hex":"FFE500","source":"https://www.netto-online.de/INTERSHOP/static/WFS/Plus-NettoDE-Site/-/-/de_DE/css/images/netto-logo.svg","group":3,"jelly":"Tag"}
 }
