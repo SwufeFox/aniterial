@@ -2129,5 +2129,6 @@ const simpleIcons = {
 "si_odin":{"title":"Odin","slug":"odin","hex":"3882D2","source":"https://github.com/odin-lang/artwork/blob/5f887a73f3cc5a4b61971ec15854ae456b886426/logo/emblem-without-background.svg","group":5,"jelly":"Code"},
 "si_odnoklassniki":{"title":"Odnoklassniki","slug":"odnoklassniki","hex":"EE8208","source":"https://insideok.ru/brandbook","group":2,"jelly":"User"},
 "si_odoo":{"title":"Odoo","slug":"odoo","hex":"714B67","source":"https://www.odoo.com/page/brand-assets","guidelines":"https://www.odoo.com/page/brand-assets","group":7,"jelly":"Columns"},
-"si_odysee":{"title":"Odysee","slug":"odysee","hex":"EF1970","source":"https://odysee.com/@OdyseeHelp:b/odyseepresskit:b","group":7,"jelly":"Rocket"}
+"si_odysee":{"title":"Odysee","slug":"odysee","hex":"EF1970","source":"https://odysee.com/@OdyseeHelp:b/odyseepresskit:b","group":7,"jelly":"Rocket"},
+"si_ohdear":{"title":"Oh Dear","slug":"ohdear","hex":"FF3900","source":"https://ohdear.app/logos","group":1,"jelly":"Connect"}
 }
