@@ -363,6 +363,8 @@ for(let i=0;i<names.length;i+=batchSize){
 }
 const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'})
 function normalize(s){
+ // Match O₂, (ISC)² and full-width input against the same brand names as ordinary keyboard text.
+ if(simpleMode)s=s.normalize('NFKC')
  const key=s.toLowerCase().replace(/[+＋]/g,'plus').replace(/[ _-]/g,'')
  if(!simpleMode)return key
  // Match keyboard variants such as L'Équipe and L’Équipe without changing the displayed query.
