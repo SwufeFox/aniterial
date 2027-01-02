@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nikon" viewBox="0 0 24 24" width="128" height="128">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_nikon_shutter {
+        0%, 100% { transform: scale(1,1); fill: #ffda05 }
+        19% { transform: scale(1.045,.53); fill: #ffc12a }
+        39% { transform: scale(.978,1.066); fill: #fff6ba }
+        59% { transform: scale(1.018,.937); fill: #ffdf10 }
+        78% { transform: scale(.995,1.018); fill: #ffda05 }
+      }
+      @keyframes si_nikon_light {
+        0% { stroke-dashoffset: 36; stroke-width: .42; stroke: #fffced }
+        54% { stroke-dashoffset: 0; stroke-width: 2.32; stroke: #fffced }
+        77% { stroke-dashoffset: 0; stroke-width: 1.12; stroke: #ffe96a }
+        100% { stroke-dashoffset: 0; stroke-width: 1.45; stroke: #ffed8e }
+      }
+      .si_nikon_plate.si_nikon_auto,
+      svg.si_nikon:hover .si_nikon_plate.si_nikon_again {
+        transform-origin: 12px 12px;
+        animation: si_nikon_shutter 740ms ease-in-out;
+      }
+      .si_nikon_ray.si_nikon_auto,
+      svg.si_nikon:hover .si_nikon_ray.si_nikon_again {
+        animation: si_nikon_light 550ms cubic-bezier(.36,0,.25,1) var(--si_nikon_hold) backwards;
+      }
+      svg.si_nikon:hover .si_nikon_plate.si_nikon_auto {
+        transform: none !important;
+        fill: #ffda05 !important;
+      }
+      svg.si_nikon:hover .si_nikon_ray.si_nikon_auto {
+        stroke-dashoffset: 0 !important;
+        stroke-width: 1.45 !important;
+        stroke: #ffed8e !important;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_nikon_frame">
+      <rect x="1.77" y="1.77" width="20.46" height="20.46" rx="4.03"/>
+    </clipPath>
+  </defs>
+  <g class="si_nikon_plate si_nikon_auto" fill="#ffda05">
+    <g class="si_nikon_plate si_nikon_again">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="4.3" fill="#ffb716"/>
+      <g clip-path="url(#si_nikon_frame)">
+        <rect width="24" height="24"/>
+        <g fill="none" stroke="#ffed8e" stroke-width="1.45" stroke-dasharray="36 42" stroke-linecap="round">
+          <g class="si_nikon_ray si_nikon_auto" style="--si_nikon_hold:110ms">
+            <path class="si_nikon_ray si_nikon_again" d="M-1 16.2C6.7 10.3 15.6 6.3 25 2.2"/>
+          </g>
+          <g class="si_nikon_ray si_nikon_auto" style="--si_nikon_hold:180ms">
+            <path class="si_nikon_ray si_nikon_again" d="M-1 19.5C7.8 12.9 15.6 9.3 25 5.85"/>
+          </g>
+          <g class="si_nikon_ray si_nikon_auto" style="--si_nikon_hold:250ms">
+            <path class="si_nikon_ray si_nikon_again" d="M-1 22.6C8 15.8 15.3 12.4 25 9.6"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#20142d">
+    <path d="M2.54 14.65 3.67 9.44Q3.7 9.3 3.85 9.3H4.9Q5.02 9.3 5.06 9.42L5.89 12.1 6.46 9.44Q6.49 9.3 6.64 9.3H7.61Q7.77 9.3 7.73 9.47L6.6 14.68Q6.57 14.82 6.42 14.82H5.42Q5.29 14.82 5.25 14.7L4.37 11.98 3.8 14.68Q3.77 14.82 3.62 14.82H2.66Q2.5 14.82 2.54 14.65Z"/>
+    <path d="M7.11 14.65 7.88 11.13Q7.91 10.99 8.06 10.99H9Q9.16 10.99 9.12 11.16L8.35 14.68Q8.32 14.82 8.17 14.82H7.23Q7.07 14.82 7.11 14.65ZM8.67 10.4C8.23 10.4 8.01 10.14 8.08 9.77 8.15 9.37 8.48 9.13 8.95 9.13 9.36 9.13 9.58 9.4 9.51 9.75 9.44 10.15 9.12 10.4 8.67 10.4Z"/>
+    <path d="M8.88 14.65 10.01 9.44Q10.04 9.3 10.19 9.3H11.12Q11.28 9.3 11.24 9.47L10.64 12.26 11.7 11.09Q11.79 10.99 11.92 10.99H13Q13.2 10.99 13.06 11.16L11.76 12.61 12.42 14.64Q12.48 14.82 12.29 14.82H11.28Q11.14 14.82 11.1 14.68L10.49 12.96 10.12 14.68Q10.09 14.82 9.94 14.82H9Q8.84 14.82 8.88 14.65Z"/>
+    <path fill-rule="evenodd" d="M14.61 14.94C13.3 14.94 12.65 14.15 12.93 12.84 13.19 11.6 14.03 10.87 15.36 10.87 16.61 10.87 17.22 11.7 16.97 12.94 16.7 14.24 15.92 14.94 14.61 14.94ZM14.7 13.91C15.14 13.91 15.42 13.61 15.55 13.01L15.62 12.67C15.73 12.16 15.59 11.91 15.21 11.91 14.78 11.91 14.52 12.21 14.39 12.78L14.3 13.18C14.19 13.65 14.33 13.91 14.7 13.91Z"/>
+    <path d="M17.05 14.65 17.82 11.13Q17.85 10.99 18 10.99H18.92Q19.06 10.99 19.03 11.13L18.96 11.48C19.36 11.07 19.84 10.88 20.36 10.88 21.24 10.88 21.65 11.46 21.45 12.38L20.94 14.68Q20.91 14.82 20.76 14.82H19.81Q19.65 14.82 19.69 14.65L20.13 12.62C20.22 12.2 20.08 11.99 19.75 11.99 19.28 11.99 18.9 12.34 18.79 12.83L18.38 14.68Q18.35 14.82 18.2 14.82H17.17Q17.01 14.82 17.05 14.65Z"/>
+  </g>
+</svg>
