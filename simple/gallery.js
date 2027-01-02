@@ -2116,5 +2116,6 @@ const simpleIcons = {
 "si_obsidian":{"title":"Obsidian","slug":"obsidian","hex":"7C3AED","source":"https://obsidian.md","guidelines":"https://obsidian.md/brand","group":6,"jelly":"Model"},
 "si_obtainium":{"title":"Obtainium","slug":"obtainium","hex":"D2BCFD","source":"https://github.com/ImranR98/Obtainium/blob/e5afe7521347c73382534a013c070b9c1da716c5/assets/graphics/icon.svg","group":6,"jelly":"Download"},
 "si_ocaml":{"title":"OCaml","slug":"ocaml","hex":"EC6813","source":"https://ocaml.org/logo","guidelines":"https://ocaml.org/logo","license":{"type":"Unlicense"},"group":2,"jelly":"Tag"},
-"si_oceanbase":{"title":"OceanBase","slug":"oceanbase","hex":"0181FD","source":"https://github.com/oceanbase/oceanbase/blob/9098aa6be373240e180ec628a886f39ad0047b7c/images/logo.svg","guidelines":"https://en.oceanbase.com/legal/service-agreement","group":5,"jelly":"Table"}
+"si_oceanbase":{"title":"OceanBase","slug":"oceanbase","hex":"0181FD","source":"https://github.com/oceanbase/oceanbase/blob/9098aa6be373240e180ec628a886f39ad0047b7c/images/logo.svg","guidelines":"https://en.oceanbase.com/legal/service-agreement","group":5,"jelly":"Table"},
+"si_oclc":{"title":"OCLC","slug":"oclc","hex":"007DBA","source":"https://oclc.org","guidelines":"https://oclc.org/en/news/media-kit.html","group":5,"jelly":"Context"}
 }

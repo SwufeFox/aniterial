@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_oclc" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_oclc_back { --si_oclc_wave: si_oclc_expand 740ms; transform-origin: 10.55px 9.95px }
+      .si_oclc_mid { --si_oclc_wave: si_oclc_pass 760ms; transform-origin: 15.35px 13.43px }
+      .si_oclc_front { --si_oclc_wave: si_oclc_echo 800ms; transform-origin: 12.6px 17.8px }
+      .si_oclc_replay { transform-origin: inherit }
+      .si_oclc_load, svg.si_oclc:hover .si_oclc_replay {
+        animation: var(--si_oclc_wave) cubic-bezier(.42,0,.35,1);
+      }
+      svg.si_oclc:hover .si_oclc_load { transform: none !important }
+      @keyframes si_oclc_expand {
+        0%,100% { transform: translate(0,0) scale(1) }
+        17% { transform: translate(.82px,1.1px) scale(.82,.76) }
+        40% { transform: translate(-.4px,-.05px) scale(1.087,1.084) }
+        61% { transform: translate(.1px,.28px) scale(.972,.95) }
+        80% { transform: translate(-.1px,-.06px) scale(1.012,1.015) }
+      }
+      @keyframes si_oclc_pass {
+        0%,12%,100% { transform: translate(0,0) scale(1) }
+        29% { transform: translate(-.7px,-.54px) scale(.82,.76) }
+        50% { transform: translate(.58px,.08px) scale(1.128,1.062) }
+        70% { transform: translate(-.26px,.1px) scale(.95,1.025) }
+        85% { transform: translate(.05px,.02px) scale(1.02,.986) }
+      }
+      @keyframes si_oclc_echo {
+        0%,26%,100% { transform: translate(0,0) scale(1) }
+        42% { transform: translate(.62px,-.94px) scale(.79,.74) }
+        61% { transform: translate(-.31px,.24px) scale(1.058,1.13) }
+        75% { transform: translate(.08px,-.22px) scale(1.035,.92) }
+        87% { transform: translate(0,.08px) scale(.983,1.027) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_oclc_midCut" maskUnits="userSpaceOnUse" x="-3" y="-3" width="30" height="30">
+      <rect x="-3" y="-3" width="30" height="30" fill="white"/>
+      <g class="si_oclc_mid si_oclc_load">
+        <g class="si_oclc_replay"><circle cx="15.35" cy="13.43" r="6.02" fill="black"/></g>
+      </g>
+    </mask>
+    <mask id="si_oclc_frontCut" maskUnits="userSpaceOnUse" x="-3" y="-3" width="30" height="30">
+      <rect x="-3" y="-3" width="30" height="30" fill="white"/>
+      <g class="si_oclc_front si_oclc_load">
+        <g class="si_oclc_replay"><circle cx="12.6" cy="17.8" r="4.2" fill="black"/></g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill-rule="evenodd" fill="#007DBA">
+    <g mask="url(#si_oclc_frontCut)">
+      <g mask="url(#si_oclc_midCut)">
+        <g class="si_oclc_back si_oclc_load">
+          <g class="si_oclc_replay">
+            <path d="M10.55 1.5a8.45 8.45 0 1 1 0 16.9a8.45 8.45 0 1 1 0-16.9ZM10.65 4.18a6.48 6.48 0 1 0 0 12.96a6.48 6.48 0 1 0 0-12.96Z"/>
+          </g>
+        </g>
+      </g>
+      <g class="si_oclc_mid si_oclc_load" fill="#00BDB7">
+        <g class="si_oclc_replay">
+          <path d="M15.35 6.88a6.55 6.55 0 1 1 0 13.1a6.55 6.55 0 1 1 0-13.1ZM15.16 8.9a4.94 4.94 0 1 0 0 9.88a4.94 4.94 0 1 0 0-9.88Z"/>
+        </g>
+      </g>
+    </g>
+    <g class="si_oclc_front si_oclc_load">
+      <g class="si_oclc_replay">
+        <path d="M12.6 13.1a4.7 4.7 0 1 1 0 9.4a4.7 4.7 0 1 1 0-9.4ZM12.51 14.69a3.33 3.33 0 1 0 0 6.66a3.33 3.33 0 1 0 0-6.66Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
