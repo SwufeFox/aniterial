@@ -2166,5 +2166,6 @@ const simpleIcons = {
 "si_openid":{"title":"OpenID","slug":"openid","hex":"F78C40","source":"https://openid.net/add-openid/logos/","group":2,"jelly":"Restore"},
 "si_openjdk":{"title":"OpenJDK","slug":"openjdk","hex":"000000","source":"https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg","license":{"type":"BSD-3-Clause"},"group":8,"jelly":"Rocket"},
 "si_openjsfoundation":{"title":"OpenJS Foundation","slug":"openjsfoundation","hex":"0075C9","source":"https://github.com/openjs-foundation/artwork/blob/270575392800eb17a02612203f6f0d5868c634a7/openjs_foundation/openjs_foundation-icon-black.svg","guidelines":"https://trademark-policy.openjsf.org","group":5,"jelly":"Gem"},
-"si_openlayers":{"title":"Openlayers","slug":"openlayers","hex":"1F6B75","source":"https://github.com/openlayers/openlayers.github.io/blob/5b93e18b8d302eb49a812fb96abb529895ceb7a2/assets/logo.svg","group":5,"jelly":"Model"}
+"si_openlayers":{"title":"Openlayers","slug":"openlayers","hex":"1F6B75","source":"https://github.com/openlayers/openlayers.github.io/blob/5b93e18b8d302eb49a812fb96abb529895ceb7a2/assets/logo.svg","group":5,"jelly":"Model"},
+"si_openmediavault":{"title":"openmediavault","slug":"openmediavault","hex":"5DACDF","source":"https://github.com/openmediavault/openmediavault/blob/12f8ef70f19f967733b744d6fb6156a4181f1ddc/deb/openmediavault/workbench/src/favicon.svg","group":5,"jelly":"Queue"}
 }

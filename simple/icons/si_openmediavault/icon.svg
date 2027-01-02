@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openmediavault" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_openmediavault_rack {
+        0% { transform: translateY(0) scale(.96) }
+        13% { transform: translateY(.44px) scale(1.045,.945) }
+        32% { transform: translateY(-.32px) scale(.985,1.055) }
+        48% { transform: translateY(.18px) scale(1.032,.973) }
+        64% { transform: translateY(-.12px) scale(.992,1.024) }
+        81% { transform: translateY(.06px) scale(1.011,.99) }
+        100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_openmediavault_insert {
+        0%,8% { stroke-dashoffset: 11.55 }
+        46% { stroke-dashoffset: .2 }
+        61% { stroke-dashoffset: 1.45 }
+        76% { stroke-dashoffset: .3 }
+        89%,100% { stroke-dashoffset: .4 }
+      }
+      @keyframes si_openmediavault_ready {
+        0%,8% { transform: translateX(10.55px) scale(.7); fill: #0989ec }
+        46% { transform: translateX(-.2px) scale(.94); fill: #0989ec }
+        61% { transform: translateX(1.05px) scale(1.22); fill: #fff }
+        76% { transform: translateX(-.1px) scale(.84); fill: #fff }
+        89% { transform: translateX(0) scale(1.08); fill: #0989ec }
+        100% { transform: translateX(0) scale(1); fill: #0989ec }
+      }
+      .si_openmediavault_auto, svg.si_openmediavault:hover .si_openmediavault_replay {
+        transform-origin: var(--si_openmediavault_origin,12px 12px);
+        animation: var(--si_openmediavault_action,si_openmediavault_rack) var(--si_openmediavault_time,740ms) ease-in-out var(--si_openmediavault_delay,0ms) backwards;
+      }
+      svg.si_openmediavault:hover .si_openmediavault_auto {
+        transform: none !important;
+        stroke-dashoffset: .4 !important;
+        fill: #0989ec !important;
+      }
+      .si_openmediavault_drives { --si_openmediavault_time: 560ms; --si_openmediavault_action: si_openmediavault_insert }
+      .si_openmediavault_led { --si_openmediavault_action: si_openmediavault_ready }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openmediavault_auto">
+    <g class="si_openmediavault_replay">
+      <rect x="2.3" y="3" width="19.4" height="18" rx="2.65" fill="none" stroke="#48b5fb" stroke-width="1.6"/>
+      <g class="si_openmediavault_drives" stroke="#0989ec" stroke-width="3.6" stroke-linecap="round" stroke-dashoffset=".4">
+        <g style="--si_openmediavault_origin:7px 7px">
+          <g class="si_openmediavault_auto">
+            <g class="si_openmediavault_replay">
+              <path d="M17.6 7H6.1" stroke-dasharray="11.6 20"/>
+            </g>
+          </g>
+          <g class="si_openmediavault_led" fill="#0989ec" stroke="white" stroke-width=".68">
+            <g class="si_openmediavault_auto">
+              <g class="si_openmediavault_replay"><circle cx="7" cy="7" r=".86"/></g>
+            </g>
+          </g>
+        </g>
+        <g style="--si_openmediavault_origin:7px 12px;--si_openmediavault_delay:120ms">
+          <g class="si_openmediavault_auto">
+            <g class="si_openmediavault_replay">
+              <path d="M17.6 12H6.1" stroke-dasharray="11.6 20"/>
+            </g>
+          </g>
+          <g class="si_openmediavault_led" fill="#0989ec" stroke="white" stroke-width=".68">
+            <g class="si_openmediavault_auto">
+              <g class="si_openmediavault_replay"><circle cx="7" cy="12" r=".86"/></g>
+            </g>
+          </g>
+        </g>
+        <g style="--si_openmediavault_origin:7px 17px;--si_openmediavault_delay:240ms">
+          <g class="si_openmediavault_auto">
+            <g class="si_openmediavault_replay">
+              <path d="M17.6 17H6.1" stroke-dasharray="11.6 20"/>
+            </g>
+          </g>
+          <g class="si_openmediavault_led" fill="#0989ec" stroke="white" stroke-width=".68">
+            <g class="si_openmediavault_auto">
+              <g class="si_openmediavault_replay"><circle cx="7" cy="17" r=".86"/></g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
