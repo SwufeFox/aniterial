@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openverse" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Openverse">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_openverse_load, svg.si_openverse:hover .si_openverse_replay {
+        transform-origin: 0 0;
+        animation: var(--si_openverse_action, si_openverse_unfold) 640ms cubic-bezier(.4,0,.22,1) var(--si_openverse_delay, 0ms);
+      }
+      svg.si_openverse:hover .si_openverse_load { transform: none !important }
+      .si_openverse_top { --si_openverse_side: 1 }
+      .si_openverse_bottom { --si_openverse_side: -1 }
+      .si_openverse_middle { --si_openverse_delay: 80ms }
+      .si_openverse_end { --si_openverse_delay: 160ms; --si_openverse_action: si_openverse_roll }
+      @keyframes si_openverse_unfold {
+        0%,100% { transform: translateY(0) scale(1,1) }
+        23% { transform: translateY(calc(2.15px * var(--si_openverse_side))) scale(.3,.46) }
+        51% { transform: translateY(calc(-.95px * var(--si_openverse_side))) scale(1.115,1.13) }
+        70% { transform: translateY(calc(.18px * var(--si_openverse_side))) scale(.91,.93) }
+        86% { transform: translateY(calc(-.16px * var(--si_openverse_side))) scale(1.035,1.025) }
+      }
+      @keyframes si_openverse_roll {
+        0%,100% { transform: translateY(0) scale(1,1) rotate(0deg) }
+        22% { transform: translateY(calc(2.25px * var(--si_openverse_side))) scale(.74,.41) rotate(calc(56deg * var(--si_openverse_side))) }
+        48% { transform: translateY(calc(-1.16px * var(--si_openverse_side))) scale(.9,1.13) rotate(calc(-22deg * var(--si_openverse_side))) }
+        66% { transform: translateY(calc(.24px * var(--si_openverse_side))) scale(1.1,.895) rotate(calc(10deg * var(--si_openverse_side))) }
+        83% { transform: translateY(calc(-.23px * var(--si_openverse_side))) scale(.97,1.045) rotate(calc(-4deg * var(--si_openverse_side))) }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="si_openverse_edge">
+      <path d="M0-3.65C0-4-.31-4.25-.65-4.2A4.25 4.25 0 0 0-.65 4.2C-.31 4.25 0 4 0 3.65Z"/>
+    </clipPath>
+    <clipPath id="si_openverse_round">
+      <circle r="4.25"/>
+    </clipPath>
+    <g id="si_openverse_half" clip-path="url(#si_openverse_edge)">
+      <path fill="#FFC337" d="M-5-5H1V5H-5Z"/>
+      <path fill="#FA8809" d="M-4.25.42C-3.44 1.82-1.55 3.1 0 2.36L1 2V5H-5V0Z"/>
+    </g>
+    <g id="si_openverse_disc" clip-path="url(#si_openverse_round)">
+      <path fill="#FFC337" d="M-5-5H5V5H-5Z"/>
+      <path fill="#FA8809" d="M-4.25.5C-2.52 3.67 2.52 3.67 4.25.5L5 0V5H-5V0Z"/>
+    </g>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openverse_top" transform="translate(0 6.8)">
+    <g transform="translate(5.85)">
+      <g class="si_openverse_load"><g class="si_openverse_replay"><use href="#si_openverse_half"/></g></g>
+    </g>
+    <g class="si_openverse_middle" transform="translate(12)">
+      <g class="si_openverse_load"><g class="si_openverse_replay"><use href="#si_openverse_half"/></g></g>
+    </g>
+    <g class="si_openverse_end" transform="translate(18.15)">
+      <g class="si_openverse_load"><g class="si_openverse_replay"><use href="#si_openverse_disc"/></g></g>
+    </g>
+  </g>
+  <g class="si_openverse_bottom" transform="translate(0 17.2)">
+    <g transform="translate(5.85)">
+      <g class="si_openverse_load"><g class="si_openverse_replay"><use href="#si_openverse_half"/></g></g>
+    </g>
+    <g class="si_openverse_middle" transform="translate(12)">
+      <g class="si_openverse_load"><g class="si_openverse_replay"><use href="#si_openverse_half"/></g></g>
+    </g>
+    <g class="si_openverse_end" transform="translate(18.15)">
+      <g class="si_openverse_load"><g class="si_openverse_replay"><use href="#si_openverse_disc"/></g></g>
+    </g>
+  </g>
+</svg>
