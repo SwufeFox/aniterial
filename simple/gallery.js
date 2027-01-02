@@ -2015,5 +2015,6 @@ const simpleIcons = {
 "si_naver":{"title":"Naver","slug":"naver","hex":"03C75A","source":"https://developers.naver.com/docs/login/bi/bi.md","guidelines":"https://developers.naver.com/docs/login/bi/bi.md","aliases":{"loc":{"ja-JP":"ネイバー","ko-KR":"네이버"}},"group":4,"jelly":"Approval"},
 "si_nba":{"title":"NBA","slug":"nba","hex":"253B73","source":"https://nba.com","group":5,"jelly":"User"},
 "si_nbb":{"title":"NBB","slug":"nbb","hex":"FF7100","source":"https://presse.notebooksbilliger.de/presskits/style-guide","group":2,"jelly":"Export"},
-"si_nbc":{"title":"NBC","slug":"nbc","hex":"222222","source":"https://www.nbcnews.com","group":8,"jelly":"Group"}
+"si_nbc":{"title":"NBC","slug":"nbc","hex":"222222","source":"https://www.nbcnews.com","group":8,"jelly":"Group"},
+"si_ndi":{"title":"NDI","slug":"ndi","hex":"000000","source":"https://docs.ndi.video/brand/brand-elements/logo","group":8,"jelly":"Columns"}
 }
