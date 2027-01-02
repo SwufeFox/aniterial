@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 24 24" class="si_neon">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_neon_spring {
+        0% { transform: translateY(2.6px) scale(.82,.64) }
+        24% { transform: scale(.975,1.04) }
+        41% { transform: scale(1.035,.965) }
+        60% { transform: scale(.968,1.045) }
+        78% { transform: translateY(.55px) scale(1.052,.915) }
+        90% { transform: scale(.984,1.024) }
+        100% { transform: none }
+      }
+      @keyframes si_neon_trace {
+        0% { stroke-dashoffset: 48; stroke-opacity: 0 }
+        3% { stroke-opacity: 1 }
+        45%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_neon_drop {
+        0%,41% { stroke-dashoffset: 14; stroke-opacity: 0 }
+        43% { stroke-opacity: 1 }
+        55%,100% { stroke-dashoffset: 0 }
+      }
+      @keyframes si_neon_fold {
+        0%,53% { stroke-dashoffset: 19; stroke-opacity: 0; transform: scale(.78,.36) }
+        55% { stroke-opacity: 1 }
+        68% { transform: scale(1.055,1.21) }
+        74% { stroke-dashoffset: 0 }
+        80% { transform: scale(.986,.906) }
+        91% { transform: scale(1.008,1.033) }
+        100% { stroke-dashoffset: 0; transform: none }
+      }
+      .si_neon_body, .si_neon_body > g { transform-origin: 12px 12px }
+      .si_neon_tip, .si_neon_tip > g { transform-origin: 20.8px 20.8px }
+      .si_neon_body, svg.si_neon:hover .si_neon_body > g { animation: si_neon_spring 752ms ease-in-out }
+      .si_neon_frame, svg.si_neon:hover .si_neon_frame > g { animation: si_neon_trace 800ms linear }
+      .si_neon_edge, svg.si_neon:hover .si_neon_edge > g { animation: si_neon_drop 800ms linear }
+      .si_neon_tip, svg.si_neon:hover .si_neon_tip > g { animation: si_neon_fold 800ms ease-in-out }
+      svg.si_neon:hover .si_neon_body, svg.si_neon:hover .si_neon_tip { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_neon_body" fill="none" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <g class="si_neon_frame" stroke="#2AD195" stroke-dasharray="48 96">
+        <g>
+          <path d="M12.65 20.8H7.5C4.5 20.8 3.2 19.5 3.2 16.5V7.5C3.2 4.5 4.5 3.2 7.5 3.2H16.5C19.5 3.2 20.8 4.5 20.8 7.5V8.2"/>
+        </g>
+      </g>
+      <g class="si_neon_edge" stroke="#00B3B8" stroke-dasharray="14 32">
+        <g>
+          <path d="M20.8 7.4V20"/>
+        </g>
+      </g>
+      <g class="si_neon_tip" stroke="#00B3B8" stroke-dasharray="19 42">
+        <g>
+          <path d="M20.8 20 13 13.15V20.8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
