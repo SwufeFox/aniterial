@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pastebin" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_pastebin_press {
+        0%   { transform: translate(.4px,-1.1px) rotate(13deg) scale(.83,.91) }
+        18%  { transform: translate(.2px,-.85px) rotate(16deg) scale(.91,.82) }
+        43%  { transform: translate(-.1px,.52px) rotate(-3deg) scale(1.025,.95) }
+        59%  { transform: translate(.08px,-.15px) rotate(1.4deg) scale(.98,1.03) }
+        77%  { transform: translate(0,.08px) rotate(-.6deg) scale(1.01,.987) }
+        100% { transform: none }
+      }
+      @keyframes si_pastebin_paste {
+        0%   { transform: translateY(-.65px) scale(.83,.58); opacity: 0 }
+        48%  { transform: translateY(.06px) scale(1.02,1.06); opacity: 1 }
+        73%  { transform: translateY(-.04px) scale(.99,.96) }
+        100% { transform: none }
+      }
+      @keyframes si_pastebin_curl {
+        0%, 36% { transform: scaleY(.23) }
+        60%     { transform: scaleY(1.14) }
+        74%     { transform: scaleY(.87) }
+        88%     { transform: scaleY(1.045) }
+        100%    { transform: scaleY(1) }
+      }
+      .si_pastebin_sheet, svg.si_pastebin:hover .si_pastebin_sheet > g {
+        transform-origin: 12px 12px;
+        animation: si_pastebin_press 730ms ease-in-out;
+      }
+      .si_pastebin_row, svg.si_pastebin:hover .si_pastebin_row > g {
+        transform-origin: 12px var(--si_pastebin_y);
+        animation: si_pastebin_paste 300ms ease-out var(--si_pastebin_wait) backwards;
+      }
+      .si_pastebin_fold, svg.si_pastebin:hover .si_pastebin_fold > g {
+        transform-origin: 0 0;
+        animation: si_pastebin_curl 800ms ease-in-out;
+      }
+      svg.si_pastebin:hover .si_pastebin_auto {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+  <path fill="transparent" d="M0 0H24V24H0Z"/>
+  <g class="si_pastebin_sheet si_pastebin_auto">
+    <g>
+      <g transform="rotate(-18 12 12)">
+        <path fill="#1179DF" d="M6.4 2.85H17.6C19.58 2.85 20.6 3.87 20.6 5.85V16.35L15.8 21.15H6.4C4.42 21.15 3.4 20.13 3.4 18.15V5.85C3.4 3.87 4.42 2.85 6.4 2.85Z"/>
+        <g fill="none" stroke="#fff" stroke-width=".98" stroke-linecap="round" stroke-linejoin="round">
+          <g class="si_pastebin_row si_pastebin_auto" style="--si_pastebin_y:6.7px;--si_pastebin_wait:120ms">
+            <g>
+              <path d="M6 5.2C4.53 5.2 4.53 8.2 6 8.2S7.47 5.2 6 5.2Z
+                       M10 5.2C8.53 5.2 8.53 8.2 10 8.2S11.47 5.2 10 5.2Z"/>
+              <path d="M13 5.89L14.06 5.2V8.2M13.12 8.2H14.98
+                       M17 5.89L18.06 5.2V8.2M17.12 8.2H18.98"/>
+            </g>
+          </g>
+          <g class="si_pastebin_row si_pastebin_auto" style="--si_pastebin_y:12px;--si_pastebin_wait:212ms">
+            <g>
+              <path d="M5 11.19L6.06 10.5V13.5M5.12 13.5H6.98"/>
+              <path d="M10 10.5C8.53 10.5 8.53 13.5 10 13.5S11.47 10.5 10 10.5Z
+                       M14 10.5C12.53 10.5 12.53 13.5 14 13.5S15.47 10.5 14 10.5Z
+                       M18 10.5C16.53 10.5 16.53 13.5 18 13.5S19.47 10.5 18 10.5Z"/>
+            </g>
+          </g>
+          <g class="si_pastebin_row si_pastebin_auto" style="--si_pastebin_y:17.3px;--si_pastebin_wait:304ms">
+            <g>
+              <path d="M4.9 16.49L5.96 15.8V18.8M5.02 18.8H6.88
+                       M9.85 15.8C8.38 15.8 8.38 18.8 9.85 18.8S11.32 15.8 9.85 15.8Z
+                       M12.75 16.49L13.81 15.8V18.8M12.87 18.8H14.73"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(18.2 18.75) rotate(-45)">
+          <g class="si_pastebin_fold si_pastebin_auto">
+            <g>
+              <path fill="#A1D9FF" d="M-3.4 0C-2.28-1.12-1.94-2.35 0-2.35S2.28-1.12 3.4 0C2.81.59 1.93.8 0 .8S-2.81.59-3.4 0Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

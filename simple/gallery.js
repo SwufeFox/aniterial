@@ -2251,5 +2251,6 @@ const simpleIcons = {
 "si_parrotsecurity":{"title":"Parrot Security","slug":"parrotsecurity","hex":"15E0ED","source":"https://gitlab.com/parrotsec/project/documentation/-/blob/d1d426b9cb3ea0efd16a2b34056c1ebb21bb9af9/static/img/parrot-logo.svg","group":5,"jelly":"Rocket"},
 "si_parsedotly":{"title":"Parse.ly","slug":"parsedotly","hex":"5BA745","source":"https://www.parse.ly/press-kit","guidelines":"https://www.parse.ly/press-kit","group":4,"jelly":"Sprout"},
 "si_passbolt":{"title":"Passbolt","slug":"passbolt","hex":"D40101","source":"https://www.passbolt.com/credits/press-kit","guidelines":"https://www.passbolt.com/credits/brand-guidelines","group":1,"jelly":"Key"},
-"si_passport":{"title":"Passport","slug":"passport","hex":"34E27A","source":"https://www.passportjs.org","group":4,"jelly":"Context"}
+"si_passport":{"title":"Passport","slug":"passport","hex":"34E27A","source":"https://www.passportjs.org","group":4,"jelly":"Context"},
+"si_pastebin":{"title":"Pastebin","slug":"pastebin","hex":"02456C","source":"https://pastebin.com","group":5,"jelly":"File"}
 }
