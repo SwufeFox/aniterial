@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_pleroma" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_pleroma_rail { transform-origin: 8.05px 12px; --si_pleroma_motion: si_pleroma_pulse }
+      .si_pleroma_new { transform-origin: 15.95px 1.5px; --si_pleroma_motion: si_pleroma_insert }
+      .si_pleroma_old { transform-origin: 15.95px 22.5px; --si_pleroma_motion: si_pleroma_scroll }
+      .si_pleroma_load > g { transform-origin: inherit }
+      .si_pleroma_load, svg.si_pleroma:hover .si_pleroma_load > g {
+        animation: var(--si_pleroma_motion) .8s ease-in-out;
+      }
+      svg.si_pleroma:hover .si_pleroma_load { transform: none !important; opacity: 1 !important }
+      @keyframes si_pleroma_pulse {
+        0% { transform: translateY(0) scale(.94,.86) }
+        12% { transform: translateY(-1.6px) scale(1.1,.75) }
+        29% { transform: translateY(0) scale(.92,1.05) }
+        45% { transform: translateY(.48px) scale(1.06,.94) }
+        61% { transform: translateY(-.2px) scale(.98,1.025) }
+        76% { transform: translateY(.1px) scale(1.01,.99) }
+        91%,100% { transform: translateY(0) scale(1) }
+      }
+      @keyframes si_pleroma_insert {
+        0%,22% { opacity: 0; transform: scale(.56,.04) }
+        30% { opacity: 1 }
+        48% { transform: scale(.92,1.115) }
+        63% { transform: scale(1.08,.9) }
+        79% { transform: scale(.98,1.04) }
+        95%,100% { transform: scale(1) }
+      }
+      @keyframes si_pleroma_scroll {
+        0% { transform: translateY(-15.3px) scale(1) }
+        12% { transform: translateY(-15.5px) scale(1.08,.82); animation-timing-function: ease-in }
+        29% { transform: translateY(-6.9px) scale(.88,1.17); animation-timing-function: ease-out }
+        45% { transform: translateY(.65px) scale(1.16,.78) }
+        61% { transform: translateY(-1.8px) scale(.94,1.045) }
+        75% { transform: translateY(.22px) scale(1.075,.91) }
+        88% { transform: translateY(-.35px) scale(.985,1.03) }
+        100% { transform: translateY(0) scale(1) }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_pleroma_load si_pleroma_rail" fill="#FF9F47">
+    <g>
+      <path d="M5.4 3.7A2.2 2.2 0 0 1 7.6 1.5H10.3Q10.7 1.5 10.7 1.9V22.1Q10.7 22.5 10.3 22.5H5.8Q5.4 22.5 5.4 22.1Z"/>
+    </g>
+  </g>
+  <g class="si_pleroma_load si_pleroma_new" fill="#FF7219">
+    <g>
+      <path d="M13.7 1.5H18.2Q18.6 1.5 18.6 1.9V9.8A2.2 2.2 0 0 1 16.4 12H13.7Q13.3 12 13.3 11.6V1.9Q13.3 1.5 13.7 1.5Z"/>
+    </g>
+  </g>
+  <g class="si_pleroma_load si_pleroma_old" fill="#FF7219">
+    <g>
+      <path d="M13.7 17.2H18.2Q18.6 17.2 18.6 17.6V20.3A2.2 2.2 0 0 1 16.4 22.5H13.7Q13.3 22.5 13.3 22.1V17.6Q13.3 17.2 13.7 17.2Z"/>
+    </g>
+  </g>
+</svg>
