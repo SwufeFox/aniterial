@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_oxygen" width="128" height="128" viewBox="0 0 24 24" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_oxygen_turn, .si_oxygen_ring { transform-origin: 12px 12px }
+      .si_oxygen_orb { transform-origin: 21px 12px }
+      .si_oxygen_turn.si_oxygen_load, svg.si_oxygen:hover .si_oxygen_turn.si_oxygen_replay {
+        animation: si_oxygen_orbit 800ms ease-in-out
+      }
+      .si_oxygen_ring.si_oxygen_load, svg.si_oxygen:hover .si_oxygen_ring.si_oxygen_replay {
+        animation: si_oxygen_recoil 740ms ease-in-out
+      }
+      .si_oxygen_orb.si_oxygen_load, svg.si_oxygen:hover .si_oxygen_orb.si_oxygen_replay {
+        animation: si_oxygen_capture 800ms ease-in-out
+      }
+      svg.si_oxygen:hover .si_oxygen_load { transform: none !important }
+      @keyframes si_oxygen_orbit {
+        0% { transform: rotate(-270deg); animation-timing-function: cubic-bezier(.44,0,.67,.67) }
+        45% { transform: rotate(-61deg); animation-timing-function: cubic-bezier(.32,.44,.58,1) }
+        65% { transform: rotate(7deg) }
+        78% { transform: rotate(-2.6deg) }
+        90% { transform: rotate(.7deg) }
+        100% { transform: rotate(0deg) }
+      }
+      @keyframes si_oxygen_recoil {
+        0% { transform: scale(.89) }
+        30% { transform: scale(1.025) }
+        59% { transform: scale(.95,1) }
+        73% { transform: scale(1.065,.94) }
+        87% { transform: scale(.98,1.016) }
+        100% { transform: scale(1) }
+      }
+      @keyframes si_oxygen_capture {
+        0% { transform: translateX(-7.9px) scale(.54) }
+        20% { transform: translateX(-5px) scale(.74,.62) }
+        45% { transform: translateX(-1.65px) scale(.7,.9) }
+        53% { transform: translateX(-1.05px) scale(.82,.9) }
+        64% { transform: translateX(.2px) scale(.84,1.16) }
+        76% { transform: translateX(-.34px) scale(1.1,.93) }
+        89% { transform: translateX(.1px) scale(.97,1.04) }
+        100% { transform: translateX(0) scale(1) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_oxygen_hole" maskUnits="userSpaceOnUse" x="-20" y="-20" width="64" height="64">
+      <rect x="-20" y="-20" width="64" height="64" fill="white"/>
+      <g class="si_oxygen_orb si_oxygen_load">
+        <g class="si_oxygen_orb si_oxygen_replay">
+          <circle cx="21" cy="12" r="2.92" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g transform="rotate(42.5 12 12)">
+    <g class="si_oxygen_turn si_oxygen_load">
+      <g class="si_oxygen_turn si_oxygen_replay">
+        <g mask="url(#si_oxygen_hole)">
+          <g class="si_oxygen_ring si_oxygen_load">
+            <g class="si_oxygen_ring si_oxygen_replay">
+              <circle cx="12" cy="12" r="9.38" stroke="#713EF2" stroke-width="2.02"/>
+            </g>
+          </g>
+        </g>
+        <g class="si_oxygen_orb si_oxygen_load">
+          <g class="si_oxygen_orb si_oxygen_replay">
+            <circle cx="21" cy="12" r="2.92" stroke="#9B7BFF" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
