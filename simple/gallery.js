@@ -1979,5 +1979,6 @@ const simpleIcons = {
 "si_mpv":{"title":"mpv","slug":"mpv","hex":"691F69","source":"https://github.com/mpv-player/mpv/blob/da400ed3a9b54408d1b5112855a7281380a1ef52/etc/mpv.svg","group":7,"jelly":"Play"},
 "si_mqtt":{"title":"MQTT","slug":"mqtt","hex":"660066","source":"https://mqtt.org","group":7,"jelly":"Voice"},
 "si_msi":{"title":"MSI","slug":"msi","hex":"FF0000","source":"https://www.msi.com/page/brochure","aliases":{"aka":["Micro-Star International"]},"group":1,"jelly":"Memory"},
-"si_msibusiness":{"title":"MSI Business","slug":"msibusiness","hex":"9A8555","source":"https://www.msi.com/Business-Productivity","group":2,"jelly":"Monitor"}
+"si_msibusiness":{"title":"MSI Business","slug":"msibusiness","hex":"9A8555","source":"https://www.msi.com/Business-Productivity","group":2,"jelly":"Monitor"},
+"si_mta":{"title":"MTA","slug":"mta","hex":"0039A6","source":"https://mta.info","group":5,"jelly":"Send"}
 }

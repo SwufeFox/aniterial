@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_mta" width="128" height="128" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="si_mta_disc"><circle cx="12" cy="12" r="10.5"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_mta_arrive {
+        0%   { transform: translate(-.45px,-.83px) scale(1.023,.983) }
+        19%  { transform: translate(0,.06px) scale(.986,1.06) }
+        34%  { transform: translate(-.25px,.38px) scale(1.057,.87) }
+        57%  { transform: translate(-.08px,-.31px) scale(.985,1.04) }
+        76%  { transform: translate(0,.19px) scale(1.022,.965) }
+        90%  { transform: translate(0,-.07px) scale(.996,1.012) }
+        100% { transform: translate(0,0) scale(1) }
+      }
+      @keyframes si_mta_roll {
+        0%, 7% { transform: rotate(124deg) }
+        44%  { transform: rotate(-32deg) }
+        66%  { transform: rotate(12deg) }
+        84%  { transform: rotate(-4deg) }
+        100% { transform: rotate(0) }
+      }
+      .si_mta_arrival, svg.si_mta:hover .si_mta_return {
+        transform-origin: 12px 12px;
+        animation: si_mta_arrive .6s cubic-bezier(.33,.06,.35,1)
+      }
+      .si_mta_cap, svg.si_mta:hover .si_mta_flash {
+        transform-origin: 12px 12px;
+        animation: si_mta_roll .8s cubic-bezier(.32,.02,.28,1)
+      }
+      svg.si_mta:hover .si_mta_arrival, svg.si_mta:hover .si_mta_cap { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_mta_arrival">
+    <g class="si_mta_return">
+      <g clip-path="url(#si_mta_disc)">
+        <path fill="#124FD8" d="M0 0H24V24H0Z"/>
+        <g class="si_mta_cap">
+          <g class="si_mta_flash">
+            <path fill="#339FFF" d="M-5-5H29V8.3C16.4 7.3 5.8 4.5-5-3Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g fill="#fff">
+        <path d="M3 8.35Q3 8.03 3.14 7.73L3.82 6.48Q3.98 6.18 4.34 6.24L5.94 6.52Q6.26 6.57 6.31 6.9L7.05 12.24Q7.09 12.48 7.15 12.24L8.04 7.23Q8.1 6.89 8.44 6.96L10.6 7.34Q10.95 7.4 10.95 7.76V16.41Q10.95 16.76 10.6 16.82L9.4 17.03Q9.04 17.09 9.04 16.73V11.51Q9.04 11.32 8.98 11.51L8 16.97Q7.95 17.28 7.64 17.34L6.57 17.53Q6.25 17.58 6.18 17.24L5.12 11.35Q5.06 11.15 5.06 11.36V17.45Q5.06 17.79 4.71 17.85L4.38 17.91Q4.04 17.97 3.86 17.67L3.16 16.42Q3 16.12 3 15.8Z"/>
+        <path d="M12 8Q12 7.59 12.38 7.66L16.02 8.3Q16.34 8.36 16.34 8.68V10.04Q16.34 10.34 16.04 10.31L15.12 10.22V15.67Q15.12 16.02 14.78 16.08L13.62 16.28Q13.23 16.35 13.23 15.98V10.05L12.34 9.97Q12 9.94 12 9.6Z"/>
+        <path fill-rule="evenodd" d="M16.13 15.46L17.36 8.86Q17.42 8.51 17.77 8.57L18.9 8.77Q19.19 8.82 19.25 9.12L20.45 14.72Q20.51 15.03 20.2 15.09L19.57 15.2Q19.27 15.25 19.21 14.95L19.08 14.29L17.66 14.45L17.52 15.27Q17.47 15.57 17.17 15.62L16.48 15.74Q16.06 15.81 16.13 15.46ZM18.25 10.56L17.81 13.06L18.89 12.99L18.44 10.56Q18.34 10.2 18.25 10.56Z"/>
+  </g>
+</svg>
