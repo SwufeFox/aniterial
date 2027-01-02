@@ -2067,5 +2067,6 @@ const simpleIcons = {
 "si_nike":{"title":"Nike","slug":"nike","hex":"111111","source":"https://www.nike.com","group":8,"jelly":"Check"},
 "si_nikon":{"title":"Nikon","slug":"nikon","hex":"FFE100","source":"https://www.nikon.com","guidelines":"https://www.nikon.com/usage/group-info","group":3,"jelly":"Sun"},
 "si_nim":{"title":"Nim","slug":"nim","hex":"FFE953","source":"https://nim-lang.org","group":3,"jelly":"Star"},
-"si_niri":{"title":"niri","slug":"niri","hex":"D55C44","source":"https://yalter.github.io/niri/logo/niri-icon-smol.svg","guidelines":"https://yalter.github.io/niri/Name-and-Logo.html","license":{"type":"CC-BY-SA-4.0"},"group":1,"jelly":"Flame"}
+"si_niri":{"title":"niri","slug":"niri","hex":"D55C44","source":"https://yalter.github.io/niri/logo/niri-icon-smol.svg","guidelines":"https://yalter.github.io/niri/Name-and-Logo.html","license":{"type":"CC-BY-SA-4.0"},"group":1,"jelly":"Flame"},
+"si_nissan":{"title":"Nissan","slug":"nissan","hex":"C3002F","source":"https://www.nissan.ie","group":1,"jelly":"Location"}
 }

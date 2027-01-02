@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_nissan" width="128" height="128" viewBox="0 0 24 24" role="img" aria-label="Nissan">
+  <style>
+    .si_nissan_rim, .si_nissan_rim > g { transform-origin: 12px 7.35px }
+    .si_nissan_lap { stroke: #cd053b; stroke-dasharray: 24 76; stroke-dashoffset: -54 }
+    @media (prefers-reduced-motion: no-preference) {
+      .si_nissan_upper { --si_nissan_time: 740ms 0ms }
+      .si_nissan_lower { --si_nissan_time: 720ms 80ms }
+      .si_nissan_rim, svg.si_nissan:hover .si_nissan_rim > g {
+        animation: si_nissan_suspension var(--si_nissan_time) ease-in-out;
+      }
+      .si_nissan_lap, svg.si_nissan:hover .si_nissan_lap > g {
+        animation: si_nissan_spin var(--si_nissan_time) ease-in-out;
+      }
+      svg.si_nissan:hover .si_nissan_rim { transform: none !important }
+      svg.si_nissan:hover .si_nissan_lap { stroke-dashoffset: -54 !important }
+      @keyframes si_nissan_suspension {
+        0%, 100% { transform: translateY(0) scale(1) }
+        19% { transform: translateY(.23px) scale(1.065,.69) }
+        44% { transform: translateY(-.44px) scale(.92,1.17) }
+        65% { transform: translateY(.12px) scale(1.03,.91) }
+        82% { transform: translateY(-.09px) scale(.99,1.04) }
+      }
+      @keyframes si_nissan_spin {
+        0% { stroke-dashoffset: -54 }
+        18% { stroke-dashoffset: -42; animation-timing-function: cubic-bezier(.5,0,.19,1) }
+        71% { stroke-dashoffset: -166 }
+        87% { stroke-dashoffset: -151 }
+        100% { stroke-dashoffset: -154 }
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke="#ff4565" stroke-width="1.9">
+      <g class="si_nissan_upper si_nissan_rim">
+        <g>
+          <path d="M2.55 7.35h1.62q.38 0 .59-.33a8.75 8.75 0 0 1 14.48 0q.21.33.59.33h1.62"/>
+          <g class="si_nissan_lap">
+            <g>
+              <path pathLength="100" d="M2.55 7.35h1.62q.38 0 .59-.33a8.75 8.75 0 0 1 14.48 0q.21.33.59.33h1.62"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="rotate(180 12 12)">
+        <g class="si_nissan_lower si_nissan_rim">
+          <g>
+            <path d="M2.55 7.35h1.62q.38 0 .59-.33a8.75 8.75 0 0 1 14.48 0q.21.33.59.33h1.62"/>
+            <g class="si_nissan_lap">
+              <g>
+                <path pathLength="100" d="M2.55 7.35h1.62q.38 0 .59-.33a8.75 8.75 0 0 1 14.48 0q.21.33.59.33h1.62"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g stroke="#ea1546" stroke-width=".96">
+      <path d="M1.42 14.14v-3.78l2.25 3.78v-3.78M5.5 10.36v3.78"/>
+      <path d="M9.57 10.36H8.28q-.86 0-.86.86v.3q0 .86.86.86h.51q.84 0 .84.84v.08q0 .84-.84.84H7.47"/>
+      <path d="M13.57 10.36h-1.29q-.86 0-.86.86v.3q0 .86.86.86h.51q.84 0 .84.84v.08q0 .84-.84.84h-1.32"/>
+      <path d="m15.32 14.14 1.59-3.78 1.59 3.78m-2.71-1.07h2.24"/>
+      <path d="M20.33 14.14v-3.78l2.25 3.78v-3.78"/>
+    </g>
+  </g>
+</svg>
