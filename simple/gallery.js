@@ -2170,5 +2170,6 @@ const simpleIcons = {
 "si_openmediavault":{"title":"openmediavault","slug":"openmediavault","hex":"5DACDF","source":"https://github.com/openmediavault/openmediavault/blob/12f8ef70f19f967733b744d6fb6156a4181f1ddc/deb/openmediavault/workbench/src/favicon.svg","group":5,"jelly":"Queue"},
 "si_openmined":{"title":"OpenMined","slug":"openmined","hex":"ED986C","source":"https://www.openmined.org","guidelines":"https://www.openmined.org","group":2,"jelly":"Sparkles"},
 "si_opennebula":{"title":"OpenNebula","slug":"opennebula","hex":"0097C2","source":"https://opennebula.io/docs/","group":5,"jelly":"Cloud"},
-"si_openproject":{"title":"OpenProject","slug":"openproject","hex":"0770B8","source":"https://www.openproject.org/press/","group":5,"jelly":"Link"}
+"si_openproject":{"title":"OpenProject","slug":"openproject","hex":"0770B8","source":"https://www.openproject.org/press/","group":5,"jelly":"Link"},
+"si_openrouter":{"title":"OpenRouter","slug":"openrouter","hex":"94A3B8","source":"https://openrouter.ai","group":5,"jelly":"Branch"}
 }

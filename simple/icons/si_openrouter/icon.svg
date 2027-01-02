@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openrouter" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @keyframes si_openrouter_feed {
+      0%,100% { transform:scale(1) }
+      30% { transform:scale(.88,1.09) }
+      62% { transform:scale(1.035,.96) }
+      84% { transform:scale(.99,1.01) }
+    }
+    @keyframes si_openrouter_route {
+      from { stroke-dashoffset:4 }
+      to { stroke-dashoffset:-19.5 }
+    }
+    @keyframes si_openrouter_send {
+      0%,100% { transform:translateX(0) scale(1) }
+      24% { transform:translateX(-.72px) scale(.82,1.12) }
+      43% { transform:translateX(.38px) scale(1.08,.89) }
+      64% { transform:translateX(-.24px) scale(.95,1.05) }
+      82% { transform:translateX(.09px) scale(1.02,.98) }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .si_openrouter_feed, .si_openrouter_feed > g { transform-origin:9px 12px }
+      .si_openrouter_upper, .si_openrouter_upper > g { transform-origin:16.2px 6.7px }
+      .si_openrouter_lower, .si_openrouter_lower > g { transform-origin:16.2px 17.3px }
+      .si_openrouter_second { --si_openrouter_lag:180ms }
+      .si_openrouter_feed, svg.si_openrouter:hover .si_openrouter_feed > g {
+        animation:si_openrouter_feed 300ms ease-in-out
+      }
+      .si_openrouter_packet, svg.si_openrouter:hover .si_openrouter_packet > path {
+        animation:si_openrouter_route 365ms linear calc(15ms + var(--si_openrouter_lag,0ms))
+      }
+      .si_openrouter_head, svg.si_openrouter:hover .si_openrouter_head > g {
+        animation:si_openrouter_send 485ms ease-in-out calc(135ms + var(--si_openrouter_lag,0ms))
+      }
+      svg.si_openrouter:hover .si_openrouter_feed,
+      svg.si_openrouter:hover .si_openrouter_head { transform:none!important }
+      svg.si_openrouter:hover .si_openrouter_packet { stroke-dashoffset:4!important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openrouter_feed">
+    <g>
+      <path fill="#FF4569" d="M4 10.25C7.2 10.25 8.65 4.95 14.15 4.95H17.45V8.45H14.15C11.52 8.45 10.1 10.55 8 12L5 12.7 3.6 12Z"/>
+      <path fill="#8044FB" d="M4 13.75C7.2 13.75 8.65 19.05 14.15 19.05H17.45V15.55H14.15C11.52 15.55 10.1 13.45 8 12L5 11.3 3.6 12Z"/>
+      <path fill="#A126AD" d="M3.25 10.25H4C5.75 10.25 6.95 11.28 8 12 6.95 12.72 5.75 13.75 4 13.75H3.25A1.75 1.75 0 0 1 3.25 10.25Z"/>
+      <g class="si_openrouter_head si_openrouter_upper">
+        <g>
+          <path fill="#FF4569" d="M16.2 3.78C16.2 3.03 17.04 2.59 17.66 3L22 5.91C22.58 6.29 22.58 7.11 22 7.49L17.66 10.4C17.04 10.81 16.2 10.37 16.2 9.62Z"/>
+        </g>
+      </g>
+      <g class="si_openrouter_head si_openrouter_lower si_openrouter_second">
+        <g>
+          <path fill="#8044FB" d="M16.2 14.38C16.2 13.63 17.04 13.19 17.66 13.6L22 16.51C22.58 16.89 22.58 17.71 22 18.09L17.66 21C17.04 21.41 16.2 20.97 16.2 20.22Z"/>
+        </g>
+      </g>
+      <g fill="none" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2.5 36" stroke-dashoffset="4">
+        <g class="si_openrouter_packet" stroke="#FFE7D8">
+          <path d="M3.25 12H4C8.35 12 9.55 6.7 14.15 6.7H19.9"/>
+        </g>
+        <g class="si_openrouter_packet si_openrouter_second" stroke="#E1D5FF">
+          <path d="M3.25 12H4C8.35 12 9.55 17.3 14.15 17.3H19.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
