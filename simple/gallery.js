@@ -2150,5 +2150,6 @@ const simpleIcons = {
 "si_opencollective":{"title":"Open Collective","slug":"opencollective","hex":"7FADF2","source":"https://docs.opencollective.com/help/about#media-logo","group":5,"jelly":"Context"},
 "si_opencontainersinitiative":{"title":"Open Containers Initiative","slug":"opencontainersinitiative","hex":"262261","source":"https://github.com/opencontainers/artwork/blob/d8ccfe94471a0236b1d4a3f0f90862c4fe5486ce/oci/icon/black/oci-icon-black.svg","group":5,"jelly":"Sidebar"},
 "si_opensourcehardware":{"title":"Open Source Hardware","slug":"opensourcehardware","hex":"0099B0","source":"https://www.oshwa.org/open-source-hardware-logo","guidelines":"https://www.oshwa.org/open-source-hardware-logo","license":{"type":"CC-BY-SA-4.0"},"aliases":{"aka":["OSHWA"]},"group":5,"jelly":"Settings"},
-"si_opensourceinitiative":{"title":"Open Source Initiative","slug":"opensourceinitiative","hex":"3DA639","source":"https://opensource.org/logo-usage-guidelines","guidelines":"https://opensource.org/logo-usage-guidelines","group":4,"jelly":"Status"}
+"si_opensourceinitiative":{"title":"Open Source Initiative","slug":"opensourceinitiative","hex":"3DA639","source":"https://opensource.org/logo-usage-guidelines","guidelines":"https://opensource.org/logo-usage-guidelines","group":4,"jelly":"Status"},
+"si_open3d":{"title":"Open3D","slug":"open3d","hex":"000000","source":"https://github.com/isl-org/Open3D/blob/2ae042aa74ad3917afd891e36798ffe687513662/cpp/apps/Open3DViewer/icon.svg","group":8,"jelly":"Gem"}
 }
