@@ -2099,5 +2099,6 @@ const simpleIcons = {
 "si_nuget":{"title":"NuGet","slug":"nuget","hex":"004880","source":"https://github.com/NuGet/Media/blob/89f7c87245e52e8ce91d94c0a47f44c6576e3a0d/Images/MainLogo/Vector/nuget.svg","group":5,"jelly":"Camera"},
 "si_nuke":{"title":"Nuke","slug":"nuke","hex":"000000","source":"https://www.foundry.com/products/nuke","group":8,"jelly":"Warning"},
 "si_numba":{"title":"Numba","slug":"numba","hex":"00A3E0","source":"https://github.com/numba/numba/blob/0db8a2bcd0f53c0d0ad8a798432fb3f37f14af27/docs/_static/numba-blue-icon-rgb.svg","group":5,"jelly":"Bolt"},
-"si_numpy":{"title":"NumPy","slug":"numpy","hex":"013243","source":"https://numpy.org/press-kit/","guidelines":"https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md","group":5,"jelly":"Model"}
+"si_numpy":{"title":"NumPy","slug":"numpy","hex":"013243","source":"https://numpy.org/press-kit/","guidelines":"https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md","group":5,"jelly":"Model"},
+"si_nunjucks":{"title":"Nunjucks","slug":"nunjucks","hex":"1C4913","source":"https://github.com/mozilla/nunjucks/blob/fd500902d7c88672470c87170796de52fc0f791a/docs/img/favicon.png","group":4,"jelly":"Columns"}
 }
