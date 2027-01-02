@@ -10,8 +10,8 @@
         87% { transform:scale(1.007,.993) }
       }
       @keyframes si_homeassistant_connect {
-        from { stroke-dashoffset:var(--run) }
-        to { stroke-dashoffset:0 }
+        from { stroke-dasharray:var(--run) 24; stroke-dashoffset:var(--run) }
+        to { stroke-dasharray:var(--run) 24; stroke-dashoffset:0 }
       }
       @keyframes si_homeassistant_wake {
         0% { transform:translate(var(--in)) scale(.74); fill:#82defb }
@@ -27,7 +27,6 @@
       svg.si_homeassistant:hover .si_homeassistant_part { transform:none!important }
       .si_homeassistant_wire {
         --motion:si_homeassistant_connect var(--time,218ms) linear var(--wait);
-        stroke-dasharray:var(--run) 24;
       }
       .si_homeassistant_node { --motion:si_homeassistant_wake 380ms ease-in-out var(--wait) }
     }
