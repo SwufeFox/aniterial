@@ -2164,5 +2164,6 @@ const simpleIcons = {
 "si_opengl":{"title":"OpenGL","slug":"opengl","hex":"5586A4","source":"https://www.khronos.org/legal/trademarks","guidelines":"https://www.khronos.org/files/legal/Khronos-Logo-Usage-Guide.pdf","group":5,"jelly":"Globe"},
 "si_openhab":{"title":"openHAB","slug":"openhab","hex":"E64A19","source":"https://www.openhab.org/artwork.html","guidelines":"https://www.openhab.org/about/trademark.html","group":2,"jelly":"Home"},
 "si_openid":{"title":"OpenID","slug":"openid","hex":"F78C40","source":"https://openid.net/add-openid/logos/","group":2,"jelly":"Restore"},
-"si_openjdk":{"title":"OpenJDK","slug":"openjdk","hex":"000000","source":"https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg","license":{"type":"BSD-3-Clause"},"group":8,"jelly":"Rocket"}
+"si_openjdk":{"title":"OpenJDK","slug":"openjdk","hex":"000000","source":"https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg","license":{"type":"BSD-3-Clause"},"group":8,"jelly":"Rocket"},
+"si_openjsfoundation":{"title":"OpenJS Foundation","slug":"openjsfoundation","hex":"0075C9","source":"https://github.com/openjs-foundation/artwork/blob/270575392800eb17a02612203f6f0d5868c634a7/openjs_foundation/openjs_foundation-icon-black.svg","guidelines":"https://trademark-policy.openjsf.org","group":5,"jelly":"Gem"}
 }

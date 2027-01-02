@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_openjsfoundation" width="128" height="128" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .si_openjsfoundation_mesh {stroke-dasharray:54 64}
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_openjsfoundation_spring {
+        0%   {transform:rotate(-9deg) scale(.93,.9)}
+        15%  {transform:rotate(-5deg) scale(1.07,.78)}
+        39%  {transform:rotate(3deg) scale(.965,1.05)}
+        64%  {transform:rotate(-1deg) scale(1.032,.96)}
+        83%  {transform:rotate(.4deg) scale(.987,1.014)}
+        100% {transform:rotate(0deg) scale(1)}
+      }
+      @keyframes si_openjsfoundation_weave {
+        from {stroke-dashoffset:55}
+        to   {stroke-dashoffset:0}
+      }
+      @keyframes si_openjsfoundation_connect {
+        0%   {transform:scale(.06);opacity:0}
+        18%  {opacity:1}
+        52%  {transform:scale(1.035)}
+        73%  {transform:scale(.91)}
+        89%  {transform:scale(1.012)}
+        100% {transform:scale(1)}
+      }
+      .si_openjsfoundation_frame {--si_openjsfoundation_motion:si_openjsfoundation_spring 740ms ease-in-out}
+      .si_openjsfoundation_up    {--si_openjsfoundation_motion:si_openjsfoundation_weave 420ms 55ms cubic-bezier(.4,0,.3,1) backwards}
+      .si_openjsfoundation_down  {--si_openjsfoundation_motion:si_openjsfoundation_weave 420ms 125ms cubic-bezier(.4,0,.3,1) backwards}
+      .si_openjsfoundation_axis  {--si_openjsfoundation_motion:si_openjsfoundation_connect 370ms 330ms ease-out backwards}
+      .si_openjsfoundation_rise  {--si_openjsfoundation_motion:si_openjsfoundation_connect 370ms 380ms ease-out backwards}
+      .si_openjsfoundation_fall  {--si_openjsfoundation_motion:si_openjsfoundation_connect 370ms 430ms ease-out backwards}
+      .si_openjsfoundation_auto, svg.si_openjsfoundation:hover .si_openjsfoundation_replay {
+        transform-origin:12px 12px;
+        animation:var(--si_openjsfoundation_motion)
+      }
+      svg.si_openjsfoundation:hover .si_openjsfoundation_auto {
+        transform:none!important;
+        opacity:1!important;
+        stroke-dashoffset:0!important
+      }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_openjsfoundation_frame si_openjsfoundation_auto">
+    <g class="si_openjsfoundation_replay">
+      <g class="si_openjsfoundation_mesh" stroke="#279CF2" stroke-width=".96">
+        <g class="si_openjsfoundation_up si_openjsfoundation_auto">
+          <path class="si_openjsfoundation_replay" d="M12 2 20.66 17H3.34Z"/>
+        </g>
+        <g class="si_openjsfoundation_down si_openjsfoundation_auto">
+          <path class="si_openjsfoundation_replay" d="M12 22 3.34 7H20.66Z"/>
+        </g>
+      </g>
+      <g stroke="#14BCE3" stroke-width=".9">
+        <g class="si_openjsfoundation_axis si_openjsfoundation_auto">
+          <path class="si_openjsfoundation_replay" d="M12 2V22"/>
+        </g>
+        <g class="si_openjsfoundation_rise si_openjsfoundation_auto">
+          <path class="si_openjsfoundation_replay" d="M3.34 17 20.66 7"/>
+        </g>
+        <g class="si_openjsfoundation_fall si_openjsfoundation_auto">
+          <path class="si_openjsfoundation_replay" d="M3.34 7 20.66 17"/>
+        </g>
+      </g>
+      <path stroke="#087AD3" stroke-width="1.28" d="M12 2 20.66 7V17L12 22 3.34 17V7Z"/>
+    </g>
+  </g>
+</svg>
