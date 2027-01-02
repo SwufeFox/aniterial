@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_oculus" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_oculus_start, .si_oculus_replay { transform-origin: 12px 12px }
+      .si_oculus_rim { --si_oculus_motion: si_oculus_squeeze }
+      .si_oculus_iris { --si_oculus_motion: si_oculus_focus }
+      .si_oculus_glass { --si_oculus_motion: si_oculus_reflect }
+      .si_oculus_start, svg.si_oculus:hover .si_oculus_replay {
+        animation: var(--si_oculus_motion) .8s cubic-bezier(.4,0,.25,1);
+      }
+      svg.si_oculus:hover .si_oculus_start { transform: none !important }
+      @keyframes si_oculus_squeeze {
+        0%, 88%, 100% { transform: scale(1) }
+        18% { transform: scale(1.06,.77) }
+        39% { transform: scale(.94,1.14) }
+        58% { transform: scale(1.025,.95) }
+        74% { transform: scale(.99,1.02) }
+      }
+      @keyframes si_oculus_focus {
+        0%, 92%, 100% { transform: translateX(0) scale(1) }
+        19% { transform: translateX(-1.25px) scale(.48,.49) }
+        38% { transform: translateX(-1.6px) scale(.78,1.29) }
+        57% { transform: translateX(1.45px) scale(.94,1.06) }
+        75% { transform: translateX(-.35px) scale(1.05,.96) }
+      }
+      @keyframes si_oculus_reflect {
+        0%, 10%, 100% { transform: translate(0,0) }
+        32% { transform: translate(1.6px,.8px) }
+        55% { transform: translate(-3.2px,-.9px) }
+        73% { transform: translate(.7px,.32px) }
+        87% { transform: translate(-.3px,-.08px) }
+      }
+    }
+  </style>
+  <defs>
+    <mask id="si_oculus_lens" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32">
+      <rect x="1.5" y="5.7" width="21" height="12.6" rx="6.3" fill="white"/>
+      <g class="si_oculus_iris si_oculus_start">
+        <g class="si_oculus_replay">
+          <rect x="5.7" y="9.9" width="12.6" height="4.2" rx="2.1" fill="black"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect width="24" height="24" fill="transparent"/>
+  <g class="si_oculus_rim si_oculus_start">
+    <g class="si_oculus_replay">
+      <g mask="url(#si_oculus_lens)">
+        <rect width="24" height="24" fill="#249AFF"/>
+        <g class="si_oculus_glass si_oculus_start">
+          <g class="si_oculus_replay">
+            <path fill="#1052FA" d="M0 18.9C14.6 17.8 21.2 16.5 22.6 7L27 7V22H0Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
