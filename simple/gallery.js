@@ -2087,5 +2087,6 @@ const simpleIcons = {
 "si_notebooklm":{"title":"NotebookLM","slug":"notebooklm","hex":"000000","source":"https://notebooklm.google","group":8,"jelly":"Voice"},
 "si_notepadplusplus":{"title":"Notepad++","slug":"notepadplusplus","hex":"90E59A","source":"https://github.com/notepad-plus-plus/notepad-plus-plus/blob/1f2c63cce173e3e1dc5922637c81a851693e2856/PowerEditor/misc/chameleon/chameleon-pencil.eps","group":4,"jelly":"Edit"},
 "si_notesnook":{"title":"Notesnook","slug":"notesnook","hex":"000000","source":"https://github.com/streetwriters/notesnook/blob/20bbb6dd5b8d9fa0b3924f20d315babe0e3f6173/apps/web/public/favicon.svg","group":8,"jelly":"Bookmark"},
-"si_notist":{"title":"Notist","slug":"notist","hex":"333333","source":"https://noti.st","group":8,"jelly":"Knowledge"}
+"si_notist":{"title":"Notist","slug":"notist","hex":"333333","source":"https://noti.st","group":8,"jelly":"Knowledge"},
+"si_nounproject":{"title":"Noun Project","slug":"nounproject","hex":"000000","source":"https://thenounproject.com","group":8,"jelly":"Group"}
 }
