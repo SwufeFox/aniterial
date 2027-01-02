@@ -2260,5 +2260,6 @@ const simpleIcons = {
 "si_payloadcms":{"title":"Payload CMS","slug":"payloadcms","hex":"000000","source":"https://payloadcms.com","group":8,"jelly":"Gem"},
 "si_payoneer":{"title":"Payoneer","slug":"payoneer","hex":"FF4800","source":"https://www.payoneer.com","group":2,"jelly":"Check"},
 "si_paysafe":{"title":"Paysafe","slug":"paysafe","hex":"5A28FF","source":"https://brand.paysafe.com","guidelines":"https://brand.paysafe.com","aliases":{"dup":[{"title":"PaysafeCard","hex":"0036C2","guidelines":"https://brand.paysafe.com/paysafecard"}]},"group":5,"jelly":"Play"},
-"si_paytm":{"title":"Paytm","slug":"paytm","hex":"20336B","source":"https://paytm.com","group":5,"jelly":"Wallet"}
+"si_paytm":{"title":"Paytm","slug":"paytm","hex":"20336B","source":"https://paytm.com","group":5,"jelly":"Wallet"},
+"si_pcgamingwiki":{"title":"PCGamingWiki","slug":"pcgamingwiki","hex":"556DB3","source":"https://www.pcgamingwiki.com/wiki/Home","group":5,"jelly":"Monitor"}
 }
