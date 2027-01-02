@@ -2345,5 +2345,6 @@ const simpleIcons = {
 "si_playstationvita":{"title":"PlayStation Vita","slug":"playstationvita","hex":"003791","source":"https://commons.wikimedia.org/wiki/File:PlayStation_Vita_logo.svg","group":5,"jelly":"Voice"},
 "si_pleroma":{"title":"Pleroma","slug":"pleroma","hex":"FBA457","source":"https://pleroma.social","license":{"type":"custom","url":"https://git.pleroma.social/pleroma/pleroma/-/blob/develop/COPYING"},"group":2,"jelly":"Columns"},
 "si_plesk":{"title":"Plesk","slug":"plesk","hex":"52BBE6","source":"https://www.plesk.com/brand/","guidelines":"https://www.plesk.com/brand/","group":5,"jelly":"Terminal"},
-"si_plex":{"title":"Plex","slug":"plex","hex":"EBAF00","source":"https://brand.plex.tv","guidelines":"https://brand.plex.tv","group":3,"jelly":"Chevron"}
+"si_plex":{"title":"Plex","slug":"plex","hex":"EBAF00","source":"https://brand.plex.tv","guidelines":"https://brand.plex.tv","group":3,"jelly":"Chevron"},
+"si_plotly":{"title":"Plotly","slug":"plotly","hex":"7A76FF","source":"https://plotly.com/brand-guidelines","guidelines":"https://plotly.com/brand-guidelines","group":5,"jelly":"Views"}
 }

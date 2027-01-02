@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_plotly" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes si_plotly_rise {
+        0%   { transform: scale(1.04,var(--start)) }
+        11%  { transform: scale(1.14,var(--press)) }
+        46%  { transform: scale(.935,1.06) }
+        66%  { transform: scale(1.045,.948) }
+        83%  { transform: scale(.985,1.017) }
+        96%,100% { transform: scale(1,1) }
+      }
+      @keyframes si_plotly_bounce {
+        0%   { transform: translateY(var(--lift)) scale(1,1) }
+        11%  { transform: translateY(calc(var(--lift) + .55px)) scale(1.14,.82) }
+        46%  { transform: translateY(-.24px) scale(.88,1.13) }
+        55%  { transform: translateY(-.68px) scale(1.04,.98) }
+        73%  { transform: translateY(.56px) scale(1.12,.87) }
+        87%  { transform: translateY(-.19px) scale(.965,1.04) }
+        100% { transform: translateY(0) scale(1,1) }
+      }
+      .si_plotly_bar { --motion: si_plotly_rise; --y: 22.5px }
+      .si_plotly_dot { --motion: si_plotly_bounce; --y: 3.1px }
+      .si_plotly .si_plotly_column > g,
+      svg.si_plotly:hover .si_plotly_column > g > * {
+        transform-origin: var(--x) var(--y);
+        animation: var(--motion) 608ms ease-in-out var(--lag) backwards;
+      }
+      svg.si_plotly:hover .si_plotly_column > g { transform: none !important }
+    }
+  </style>
+  <rect width="24" height="24" fill="transparent"/>
+  <g fill="#7968fa" style="--start: .49; --press: .42">
+    <g class="si_plotly_column" style="--x: 3px; --lag: 0ms">
+      <g class="si_plotly_bar"><rect x="1.3" y="13.5" width="3.4" height="9" rx="1.7"/></g>
+      <g class="si_plotly_dot" style="--y: 9.1px; --lift: 5px"><circle cx="3" cy="9.1" r="1.6" fill="#9e7dfd"/></g>
+      <g class="si_plotly_dot" style="--lag: 24ms; --lift: 4.9px"><circle cx="3" cy="3.1" r="1.6" fill="#9e7dfd"/></g>
+    </g>
+    <g class="si_plotly_column" style="--x: 9px; --lag: 64ms; --start: .294; --press: .252">
+      <g class="si_plotly_bar"><rect x="7.3" y="7.5" width="3.4" height="15" rx="1.7"/></g>
+      <g class="si_plotly_dot" style="--lift: 11px"><circle cx="9" cy="3.1" r="1.6" fill="#9e7dfd"/></g>
+    </g>
+    <g class="si_plotly_column" style="--x: 15px; --lag: 128ms">
+      <g class="si_plotly_bar"><rect x="13.3" y="13.5" width="3.4" height="9" rx="1.7"/></g>
+      <g class="si_plotly_dot" style="--y: 9.1px; --lift: 5px"><circle cx="15" cy="9.1" r="1.6" fill="#9e7dfd"/></g>
+      <g class="si_plotly_dot" style="--lag: 152ms; --lift: 4.9px"><circle cx="15" cy="3.1" r="1.6" fill="#9e7dfd"/></g>
+    </g>
+    <g class="si_plotly_column" style="--x: 21px; --lag: 192ms; --start: .294; --press: .252">
+      <g class="si_plotly_bar"><rect x="19.3" y="7.5" width="3.4" height="15" rx="1.7"/></g>
+      <g class="si_plotly_dot" style="--lift: 11px"><circle cx="21" cy="3.1" r="1.6" fill="#9e7dfd"/></g>
+    </g>
+  </g>
+</svg>
