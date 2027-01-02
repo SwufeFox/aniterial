@@ -2238,5 +2238,6 @@ const simpleIcons = {
 "si_paloaltosoftware":{"title":"Palo Alto Software","slug":"paloaltosoftware","hex":"83DA77","source":"https://www.paloalto.com","group":4,"jelly":"Chevron"},
 "si_panasonic":{"title":"Panasonic","slug":"panasonic","hex":"0049AB","source":"https://www.panasonic.com","guidelines":"https://holdings.panasonic/global/terms-of-use.html","group":5,"jelly":"Columns"},
 "si_pandas":{"title":"pandas","slug":"pandas","hex":"150458","source":"https://pandas.pydata.org/about/citing.html","guidelines":"https://pandas.pydata.org/about/citing.html","group":5,"jelly":"Board"},
-"si_pandoc":{"title":"Pandoc","slug":"pandoc","hex":"4093DA","source":"https://github.com/tarleb/pandoc-logo/blob/1c547bbfaefa7e842c67e617775a44bc2342db8e/pandoc.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"File"}
+"si_pandoc":{"title":"Pandoc","slug":"pandoc","hex":"4093DA","source":"https://github.com/tarleb/pandoc-logo/blob/1c547bbfaefa7e842c67e617775a44bc2342db8e/pandoc.svg","license":{"type":"CC-BY-SA-4.0"},"group":5,"jelly":"File"},
+"si_pandora":{"title":"Pandora","slug":"pandora","hex":"224099","source":"https://www.pandoraforbrands.com","group":5,"jelly":"Pause"}
 }
