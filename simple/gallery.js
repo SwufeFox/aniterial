@@ -2056,5 +2056,6 @@ const simpleIcons = {
 "si_nextra":{"title":"Nextra","slug":"nextra","hex":"000000","source":"https://nextra.site","guidelines":"https://nextra.site/about#design-assets","group":8,"jelly":"Expand"},
 "si_nfcore":{"title":"nf-core","slug":"nfcore","hex":"24B064","source":"https://github.com/nf-core/logos/blob/c9c0e328d2a1b2b584a017d97cae0921ab998299/nf-core-logos/nf-core-logo-square-mono.svg","guidelines":"https://nf-co.re/docs/guidelines/graphic_design/logo","group":4,"jelly":"Sprout"},
 "si_nfc":{"title":"NFC","slug":"nfc","hex":"002E5F","source":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","guidelines":"https://nfc-forum.org/our-work/nfc-branding/n-mark/guidelines-and-brand-assets/","group":5,"jelly":"Connect"},
-"si_nginx":{"title":"NGINX","slug":"nginx","hex":"009639","source":"https://www.nginx.com/press/","guidelines":"https://www.nginx.com/press/","group":4,"jelly":"Approval"}
+"si_nginx":{"title":"NGINX","slug":"nginx","hex":"009639","source":"https://www.nginx.com/press/","guidelines":"https://www.nginx.com/press/","group":4,"jelly":"Approval"},
+"si_nginxproxymanager":{"title":"Nginx Proxy Manager","slug":"nginxproxymanager","hex":"F15833","source":"https://github.com/NginxProxyManager/nginx-proxy-manager/blob/2a06384a4aa597777931d38cef49cf89540392e6/docs/.vuepress/public/logo.svg","group":1,"jelly":"Settings"}
 }
