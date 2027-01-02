@@ -2102,5 +2102,6 @@ const simpleIcons = {
 "si_numpy":{"title":"NumPy","slug":"numpy","hex":"013243","source":"https://numpy.org/press-kit/","guidelines":"https://github.com/numpy/numpy/blob/main/branding/logo/logoguidelines.md","group":5,"jelly":"Model"},
 "si_nunjucks":{"title":"Nunjucks","slug":"nunjucks","hex":"1C4913","source":"https://github.com/mozilla/nunjucks/blob/fd500902d7c88672470c87170796de52fc0f791a/docs/img/favicon.png","group":4,"jelly":"Columns"},
 "si_nushell":{"title":"Nushell","slug":"nushell","hex":"4E9A06","source":"https://github.com/nushell/nushell/blob/3016d7a64ccb2c2eac9f735f6144fc896ea724a5/assets/icons/nushell-original.png","group":4,"jelly":"Prompt"},
-"si_nutanix":{"title":"Nutanix","slug":"nutanix","hex":"024DA1","source":"https://www.nutanix.com/content/dam/nutanix/en/cmn/documents/nutanix-brandbook.pdf","group":5,"jelly":"Close"}
+"si_nutanix":{"title":"Nutanix","slug":"nutanix","hex":"024DA1","source":"https://www.nutanix.com/content/dam/nutanix/en/cmn/documents/nutanix-brandbook.pdf","group":5,"jelly":"Close"},
+"si_nvidia":{"title":"NVIDIA","slug":"nvidia","hex":"76B900","source":"https://www.nvidia.com/en-us","group":4,"jelly":"Eye"}
 }
