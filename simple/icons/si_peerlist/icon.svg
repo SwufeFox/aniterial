@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="si_peerlist" width="128" height="128" viewBox="0 0 24 24">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .si_peerlist_press, .si_peerlist_press > g { transform-origin: 12px 18.5px }
+      .si_peerlist_rim, .si_peerlist_rim > g { transform-origin: 12px 12px }
+      .si_peerlist_stamp, .si_peerlist_stamp > g { transform-origin: 12px 11.5px }
+      .si_peerlist_press, svg.si_peerlist:hover .si_peerlist_press > g {
+        animation: si_peerlist_push 750ms cubic-bezier(.35,0,.25,1)
+      }
+      .si_peerlist_rim, svg.si_peerlist:hover .si_peerlist_rim > g {
+        animation: si_peerlist_pulse 800ms ease-in-out
+      }
+      .si_peerlist_stamp, svg.si_peerlist:hover .si_peerlist_stamp > g {
+        animation: si_peerlist_imprint 780ms ease-in-out
+      }
+      svg.si_peerlist:hover :is(.si_peerlist_press,.si_peerlist_rim,.si_peerlist_stamp) {
+        transform: none !important
+      }
+      @keyframes si_peerlist_push {
+        0%, 14%, 100% { transform: scale(1) }
+        32% { transform: scale(1.065,.81) }
+        51% { transform: scale(.96,1.04) }
+        68% { transform: scale(1.025,.964) }
+        84% { transform: scale(.991,1.012) }
+      }
+      @keyframes si_peerlist_imprint {
+        0%, 100% { transform: translate(0,0) }
+        11% { transform: translate(.28px,-.48px) }
+        26%, 35% { transform: translate(-1px,1px) }
+        52% { transform: translate(.4px,-.6px) }
+        69% { transform: translate(-.33px,.36px) }
+        85% { transform: translate(.09px,-.12px) }
+      }
+      @keyframes si_peerlist_pulse {
+        0%, 23%, 100% { transform: scale(1) }
+        34% { transform: scale(.928) }
+        49% { transform: scale(1.043) }
+        67% { transform: scale(.972) }
+        83% { transform: scale(1.01) }
+      }
+    }
+  </style>
+  <g class="si_peerlist_press">
+    <g>
+      <path fill="#10c47b" d="M12 1.5C20.54 1.5 22.5 3.46 22.5 12S20.54 22.5 12 22.5 1.5 20.54 1.5 12 3.46 1.5 12 1.5Z"/>
+      <g class="si_peerlist_rim">
+        <g>
+          <path fill="none" stroke="#a8ffda" stroke-width=".68" d="M12 2.8C19.65 2.8 21.2 4.35 21.2 12S19.65 21.2 12 21.2 2.8 19.65 2.8 12 4.35 2.8 12 2.8Z"/>
+        </g>
+      </g>
+      <path fill="#007c48" fill-rule="evenodd" d="M8.15 6.85H12.1C14.8 6.85 16.7 8.72 16.7 11.3S14.8 15.75 12.1 15.75H10V17.5Q10 18.65 8.85 18.65H8.15Q7 18.65 7 17.5V8Q7 6.85 8.15 6.85ZM10 9.35V13.25H11.95C13.16 13.25 13.95 12.48 13.95 11.3S13.16 9.35 11.95 9.35Z"/>
+      <g class="si_peerlist_stamp">
+        <g>
+          <path fill="#fff" fill-rule="evenodd" d="M9.15 5.85H13.1C15.8 5.85 17.7 7.72 17.7 10.3S15.8 14.75 13.1 14.75H11V16.5Q11 17.65 9.85 17.65H9.15Q8 17.65 8 16.5V7Q8 5.85 9.15 5.85ZM11 8.35V12.25H12.95C14.16 12.25 14.95 11.48 14.95 10.3S14.16 8.35 12.95 8.35Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

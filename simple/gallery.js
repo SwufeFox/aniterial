@@ -2265,5 +2265,6 @@ const simpleIcons = {
 "si_pdm":{"title":"PDM","slug":"pdm","hex":"AC75D7","source":"https://github.com/pdm-project/pdm/blob/68abaae63e8d8fc8eb0c101285fd7dcb5cd9798a/docs/docs/assets/logo.svg","group":6,"jelly":"Model"},
 "si_pdq":{"title":"PDQ","slug":"pdq","hex":"231F20","source":"https://pdq.com","group":8,"jelly":"Columns"},
 "si_peakdesign":{"title":"Peak Design","slug":"peakdesign","hex":"1C1B1C","source":"https://www.peakdesign.com","group":8,"jelly":"Link"},
-"si_pearson":{"title":"Pearson","slug":"pearson","hex":"000000","source":"https://www.pearson.com","aliases":{"dup":[{"title":"Pearson VUE","hex":"008FB4"}]},"group":8,"jelly":"Reasoning"}
+"si_pearson":{"title":"Pearson","slug":"pearson","hex":"000000","source":"https://www.pearson.com","aliases":{"dup":[{"title":"Pearson VUE","hex":"008FB4"}]},"group":8,"jelly":"Reasoning"},
+"si_peerlist":{"title":"Peerlist","slug":"peerlist","hex":"00AA45","source":"https://peerlist.io","guidelines":"https://peerlist.io/legal/peerlist-terms-conditions.pdf","group":4,"jelly":"Approval"}
 }
