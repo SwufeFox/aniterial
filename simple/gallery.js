@@ -2248,5 +2248,6 @@ const simpleIcons = {
 "si_paradoxinteractive":{"title":"Paradox Interactive","slug":"paradoxinteractive","hex":"101010","source":"https://www.paradoxinteractive.com","group":8,"jelly":"Settings"},
 "si_paramountplus":{"title":"Paramount+","slug":"paramountplus","hex":"0064FF","source":"https://www.paramount.com/brand/paramount-plus","group":5,"jelly":"Star"},
 "si_paritysubstrate":{"title":"Parity Substrate","slug":"paritysubstrate","hex":"282828","source":"https://substrate.dev","group":8,"jelly":"Sort"},
-"si_parrotsecurity":{"title":"Parrot Security","slug":"parrotsecurity","hex":"15E0ED","source":"https://gitlab.com/parrotsec/project/documentation/-/blob/d1d426b9cb3ea0efd16a2b34056c1ebb21bb9af9/static/img/parrot-logo.svg","group":5,"jelly":"Rocket"}
+"si_parrotsecurity":{"title":"Parrot Security","slug":"parrotsecurity","hex":"15E0ED","source":"https://gitlab.com/parrotsec/project/documentation/-/blob/d1d426b9cb3ea0efd16a2b34056c1ebb21bb9af9/static/img/parrot-logo.svg","group":5,"jelly":"Rocket"},
+"si_parsedotly":{"title":"Parse.ly","slug":"parsedotly","hex":"5BA745","source":"https://www.parse.ly/press-kit","guidelines":"https://www.parse.ly/press-kit","group":4,"jelly":"Sprout"}
 }
