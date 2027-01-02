@@ -1996,5 +1996,6 @@ const simpleIcons = {
 "si_myget":{"title":"MyGet","slug":"myget","hex":"0C79CE","source":"https://docs.myget.org","group":5,"jelly":"Model"},
 "si_myob":{"title":"MYOB","slug":"myob","hex":"7B14EF","source":"https://www.myob.com","group":6,"jelly":"Wallet"},
 "si_myshows":{"title":"MyShows","slug":"myshows","hex":"CC0000","source":"https://myshows.me","group":1,"jelly":"Monitor"},
-"si_myspace":{"title":"Myspace","slug":"myspace","hex":"030303","source":"https://myspace.com","group":8,"jelly":"Users"}
+"si_myspace":{"title":"Myspace","slug":"myspace","hex":"030303","source":"https://myspace.com","group":8,"jelly":"Users"},
+"si_n26":{"title":"N26","slug":"n26","hex":"48AC98","source":"https://n26.com","group":4,"jelly":"Plan"}
 }
